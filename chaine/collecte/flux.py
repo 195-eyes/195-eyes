@@ -1,0 +1,353 @@
+"""Lire les flux RSS des journaux, là où GDELT voit peu. Jamais la page d'un article.
+
+    python chaine/collecte/flux.py chercher <dossier> [pays ...]    # cherche les flux et relève les permissions
+    python chaine/collecte/flux.py lire <sortie.jsonl.gz>           # lit les flux de referentiel/flux.json
+
+Chercher : robots.txt, puis la page d'accueil, la réserve TDMRep, les conditions du site, et le flux. Ce qui parle
+de robots, de flux ou de reprise dans les conditions est gardé dans <dossier>, hors du dépôt, pour être lu.
+Un « peut-être » vaut « non ».
+"""
+import concurrent.futures
+import datetime
+import email.utils
+import gzip
+import html
+import html.parser
+import json
+import pathlib
+import re
+import sys
+import urllib.parse
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+import reseau  # noqa: E402
+import robots  # noqa: E402
+import titres  # noqa: E402
+from registre import Media, Registre  # noqa: E402
+
+FICHIER = pathlib.Path(__file__).resolve().parents[2] / "referentiel/flux.json"
+PAGE, FLUX = 4 * 1024 * 1024, 6 * 1024 * 1024
+AGE = datetime.timedelta(hours=48)
+ENSEMBLE = 24
+TYPES = ("application/rss+xml", "application/atom+xml", "application/rdf+xml")
+# Les intitulés exacts des pages de conditions. Un lien qui dit autre chose n'est jamais ouvert : ce pourrait être un article.
+CONDITIONS = frozenset(titres._cle(x) for x in """
+terms|terms of use|terms of service|terms and conditions|terms & conditions|terms conditions|terms and conditions of use|conditions of use|terms of use and privacy policy|terms use|website terms|website terms of use|website terms and conditions
+|site terms|user agreement|legal|legal notice|legal notices|legal information|legal terms|legal disclaimer|copyright|copyright policy|copyright notice|copyright information|disclaimer|disclaimers|t&c|t&cs|tos|terms privacy|terms and privacy|use policy|terms condition
+|rss|rss feeds|rss feed|rss terms|syndication|republish|republishing guidelines|reprints and permissions
+|conditions d'utilisation|conditions générales|conditions générales d'utilisation|conditions générales d'utilisation et de vente|cgu|cgu cgv|cgv cgu|mentions légales|mention légale|informations légales|mentions légales et cgu|flux rss
+|aviso legal|términos y condiciones|términos y condiciones de uso|términos de uso|términos de servicio|términos|términos legales|condiciones de uso|condiciones generales|condiciones|nota legal|aviso legal y condiciones de uso|política de uso
+|termos de uso|termos e condições|termos e condições de uso|termos|termos de serviço|condições de uso|condições gerais|condições de utilização|termos de utilização
+|agb|impressum|nutzungsbedingungen|rechtliche hinweise|rechtliches|note legali|termini e condizioni|termini di utilizzo|termini d'uso|condizioni d'uso|condizioni generali|condizioni di utilizzo
+|algemene voorwaarden|gebruiksvoorwaarden|voorwaarden|colofon|vilkår|brugervilkår|brugerbetingelser|handelsbetingelser|brukervilkår|vilkår for bruk|villkor|användarvillkor|allmänna villkor|käyttöehdot|skilmálar|notendaskilmálar|treytir
+|regulamin|regulamin serwisu|podmínky užití|podmínky užívání|obchodní podmínky|podmienky používania|pogoji uporabe|splošni pogoji|uvjeti korištenja|uvjeti korišćenja|opći uvjeti|uslovi korišćenja|uslovi korištenja|uslovi|pravila korišćenja|impresum|pravne informacije
+|услови коришћења|услови за користење|импресум|termeni și condiții|termeni şi condiţii|termeni de utilizare|condiții de utilizare|felhasználási feltételek|impresszum|jogi nyilatkozat|jogi információk|ászf|kushtet e përdorimit|termat dhe kushtet|kushtet
+|naudojimo sąlygos|naudojimosi taisyklės|taisyklės|lietošanas noteikumi|noteikumi|kasutustingimused|kasutajatingimused
+|правила использования|правила использования материалов|условия использования|условия использования материалов|использование материалов|пользовательское соглашение|правовая информация|авторские права|правила сайта|правила користування|умови використання|умови користування|правила використання матеріалів|угода користувача|общи условия|условия за ползване
+|пайдалану ережелері|материалдарды пайдалану ережелері|сайтты пайдалануу эрежелери|үйлчилгээний нөхцөл|kullanım koşulları|kullanım şartları|künye|istifadə qaydaları|istifadə şərtləri|foydalanish shartlari|foydalanish qoidalari
+|όροι χρήσης|όροι και προϋποθέσεις|წესები და პირობები|მოხმარების პირობები|საავტორო უფლებები|օգտագործման պայմաններ
+|شروط الاستخدام|الشروط والأحكام|الشروط والاحكام|شروط الخدمة|شروط وأحكام|اتفاقية الاستخدام|سياسة الاستخدام|حقوق النشر|إخلاء المسؤولية|اخلاء مسؤولية|شرایط استفاده|قوانین و مقررات|قوانین|شرایط و قوانین|תנאי שימוש|תקנון
+|syarat dan ketentuan|syarat & ketentuan|ketentuan layanan|ketentuan penggunaan|pedoman media siber|disclaimer pedoman media siber|terma dan syarat|terma penggunaan|vigezo na masharti|điều khoản sử dụng|điều khoản|ข้อกำหนดและเงื่อนไข|เงื่อนไขการใช้งาน|ข้อตกลงการใช้งาน|លក្ខខណ្ឌ​ប្រើប្រាស់
+|الأحكام والشروط|شروط البيع والاستخدام|avís legal|terms and condition|condition d'utilisation|condiciones del servicio|términos de uso y privacidad|términos y políticas|저작권규약|splošnimi pogoji|օգտագործման կարգ|հրապարակման կանոններ|правила|amategeko agenga imikoreshereze
+|版权声明|版權聲明|法律声明|法律聲明|使用条款|使用條款|服务条款|服務條款|免责声明|免責聲明|利用規約|著作権|著作権について|이용약관|저작권|저작권 정책|नियम और शर्तें|शर्तें|শর্তাবলী|ব্যবহারের শর্তাবলি|নিয়ম ও শর্তাবলী
+""".replace("\n", "").split("|") if x.strip())
+SUJETS = re.compile(
+    r"data.?min|text and data|fouille|scrap|crawl|spider|robot|\bbots?\b|automat|\brss\b|syndicat|aggregat|agr[ée]gat|artificial intel|intelligence artif|inteligencia artif|inteligência artif"
+    r"|künstliche intel|machine learning|headline|\btitres\b|titular|manchete|framing|deep.?link|hyperlink|minería|mineração|робот|автоматич|искусственн|агрегат|خلاصات|آلي|الذكاء|روبوت|机器人|爬虫|抓取|人工智能|クローラ|로봇|크롤"
+    # L'usage permis, la copie et l'accord préalable, dans les langues de la presse que nous lisons.
+    r"|personal,? (and |or )?(non|use)|non.?commercial|private use|republish|reproduc|(prior|written|express) (written )?(consent|permission|authori[sz]|approval)|without (our )?permission"
+    r"|usage (strictement )?(personnel|privé)|non commercial|autoris[ée]|accord (préalable|écrit)|uso (personal|privado|pessoal|personale)|no comercial|não comercial|autori[zs]|permiso|consentimiento por escrito|riprodu"
+    r"|genehmig|zustimmung|privaten gebrauch|vervielfält|toestemming|persoonlijk gebruik|verveelvoud|overgenomen|tillatelse|tilladelse|tillstånd|samtykke|personlig bru|leyfi|samþykki|endurbirt|kirjalli|henkilökohtai"
+    r"|zgod[ayę]|użytek|przedruk|souhlas|súhlas|dovoljenj|dozvol|odobrenj|suglasnost|saglasnost|prenos|preuzim|дозвол|сагласност|согласност|преузим|презем|разреш|съгласи|согласи|перепеч|гиперссыл|цитир|передрук"
+    r"|acordul (scris|prealabil)|permisiun|preluare|engedély|hozzájárul|idéz|\blej[eëu]|sutikim|leidim|atļauj|piekrišan|pārpublic|nõusolek|\bloata?\b|άδεια|συγκατάθεση|αναδημοσ|\bizin|\bizni|alıntı|icazə|ruxsat|рұқсат|сілтеме|уруксат|шилтеме"
+    r"|إذن|موافقة|تصريح|إعادة نشر|إعادة النشر|اقتباس|اجازه|مجوز|ذکر منبع|بازنشر|רשות|שימוש אישי|tanpa izin|mengutip|kebenaran bertulis|xin phép|bằng văn bản|ghi rõ nguồn|อนุญาต|คัดลอก|授权|授權|许可|許可|转载|轉載|許諾|無断|転載|무단|전재|अनुमति|অনুমতি|ნებართვ|თანხმობ|թույլտվ|հղում", re.I)
+
+
+class _Page(html.parser.HTMLParser):
+    """Ce que la page d'accueil déclare : ses flux, sa réserve de fouille, le lien vers ses conditions."""
+
+    def __init__(self):
+        super().__init__()
+        self.flux: list[str] = []
+        self.liens: list[tuple[str, str]] = []
+        self.reserve = False
+        self.textes: list[str] = []
+        self._muet, self._lien = 0, None
+
+    def handle_starttag(self, tag, attrs):
+        a = {k: v or "" for k, v in attrs}
+        if tag in ("script", "style", "noscript", "template"):
+            self._muet += 1
+        elif tag == "link" and "alternate" in a.get("rel", "").lower().split() and a.get("type", "").lower().strip() in TYPES and a.get("href"):
+            self.flux.append(a["href"].strip())
+        elif tag == "meta" and a.get("name", "").lower() == "tdm-reservation" and a.get("content", "").strip() != "0":
+            self.reserve = True
+        elif tag == "a" and a.get("href"):
+            self.liens.append((a["href"].strip(), ""))
+            self._lien = len(self.liens) - 1
+
+    def handle_startendtag(self, tag, attrs):
+        if tag not in ("script", "style", "noscript", "template"):
+            self.handle_starttag(tag, attrs)
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript", "template"):
+            self._muet = max(0, self._muet - 1)
+        elif tag == "a":
+            self._lien = None
+
+    def handle_data(self, data):
+        if self._muet:
+            return
+        if self._lien is not None:
+            url, t = self.liens[self._lien]
+            self.liens[self._lien] = (url, (t + " " + data)[:200])
+        if data.strip():
+            self.textes.append(data.strip())
+
+
+def _lettres(contenu: bytes, tetes: dict) -> str:
+    m = re.search(rb"charset=[\"']?([\w-]+)", tetes.get("content-type", "").encode() + b" " + contenu[:2048], re.I)
+    try:
+        return contenu.decode(m[1].decode() if m else "utf-8", "replace")
+    except LookupError:
+        return contenu.decode("utf-8", "replace")
+
+
+def comprendre_page(contenu: bytes, tetes: dict) -> _Page:
+    p = _Page()
+    p.feed(_lettres(contenu, tetes))
+    p.reserve = p.reserve or tetes.get("tdm-reservation", "0").strip() != "0"
+    return p
+
+
+def _date(texte: str | None) -> datetime.datetime | None:
+    t = (texte or "").strip()
+    for lire_date in (datetime.datetime.fromisoformat, email.utils.parsedate_to_datetime):
+        try:
+            d = lire_date(t)
+            return (d if d.tzinfo else d.replace(tzinfo=datetime.UTC)).astimezone(datetime.UTC)
+        except (ValueError, TypeError, IndexError, OverflowError):
+            continue
+    return None
+
+
+def _arbre(contenu: bytes) -> ET.Element:
+    """Le flux en arbre. Beaucoup de journaux écrivent un XML un peu faux : une seule réparation, puis on renonce."""
+    contenu = contenu.lstrip(b"\xef\xbb\xbf \t\r\n")
+    if b"<!ENTITY" in contenu[:20000].upper():
+        raise reseau.Refus("flux piégé")
+    try:
+        return ET.fromstring(contenu)  # noqa: S314 (sans entité déclarée, rien ne peut gonfler)
+    except (ET.ParseError, ValueError, LookupError):
+        texte = _lettres(contenu, {}) if b"encoding" not in contenu[:200] else contenu.decode((re.search(rb"encoding=[\"']([\w-]+)", contenu[:200]) or [b"", b"utf-8"])[1].decode(), "replace")
+    texte = re.sub(r"^<\?xml[^>]*\?>", "", re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]", "", texte))
+    texte = re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)(\w+;)?", lambda m: html.escape(html.unescape(m[0])) if m[1] else "&amp;", texte)
+    try:
+        return ET.fromstring(texte)  # noqa: S314
+    except (ET.ParseError, ValueError) as e:
+        raise reseau.Refus("flux illisible") from e
+
+
+def _nom(e: ET.Element) -> str:
+    return e.tag.rsplit("}", 1)[-1].lower() if isinstance(e.tag, str) else ""
+
+
+def comprendre_flux(contenu: bytes) -> tuple[str, list[dict]]:
+    """La langue annoncée et les articles : titre, adresse, résumé, date. RSS, RDF ou Atom."""
+    racine = _arbre(contenu)
+    if _nom(racine) not in ("rss", "rdf", "feed"):
+        raise reseau.Refus("ce n'est pas un flux")
+    langue, articles = racine.get("{http://www.w3.org/XML/1998/namespace}lang", ""), []
+    for e in racine.iter():
+        if _nom(e) == "language" and not langue:
+            langue = (e.text or "").strip()
+        if _nom(e) not in ("item", "entry"):
+            continue
+        x: dict[str, str] = {}
+        for f in e:
+            n, t = _nom(f), "".join(f.itertext()).strip()
+            if n == "link":
+                t = t or (f.get("href", "") if f.get("rel", "alternate") == "alternate" else "")
+            cle = {"title": "titre", "link": "u", "description": "resume", "summary": "resume", "pubdate": "t", "published": "t", "date": "t", "updated": "maj"}.get(n)
+            if cle and t and "yahoo.com/mrss" not in str(f.tag):
+                x.setdefault(cle, t)
+        articles.append(x)
+    return titres.langue(langue.replace("_", "-").split("-")[0]), articles
+
+
+def articles_du_flux(contenu: bytes, m: Media, adresse_flux: str, maintenant: datetime.datetime) -> list[dict]:
+    """La même forme qu'un article de GDELT. Sans date, trop vieux ou venu du futur : écarté."""
+    annonce, bruts = comprendre_flux(contenu)
+    # Beaucoup de sites laissent « en-US » par défaut : le registre connaît mieux la langue du journal.
+    langue = annonce if annonce in m.langues or len(m.langues) != 1 else m.langues[0]
+    hote = urllib.parse.urlsplit(adresse_flux).hostname
+    r = {}
+    for x in bruts:
+        quand, titre = _date(x.get("t") or x.get("maj")), titres.propre(x.get("titre"), 300)
+        if not quand or not maintenant - AGE <= quand <= maintenant + datetime.timedelta(minutes=90) or len(titre) < 8:
+            continue
+        u = _lier(adresse_flux, x.get("u", ""))
+        if u.startswith("http://") and urllib.parse.urlsplit(u).hostname == hote:
+            u = "https" + u[4:]  # le flux lui-même vient d'être lu en https à cette adresse
+        if not x.get("u") or not u or _chemin(u) == "/" or not (u := titres.adresse(u, m.domaine)):
+            continue
+        r.setdefault(u, {"u": u, "site": m.domaine, "media": m.nom, "l": langue, "titre": titre, "resume": titres.propre(x.get("resume"), 400),
+                         "t": min(quand, maintenant).strftime("%Y-%m-%dT%H:%MZ")})
+    return list(r.values())
+
+
+def _lier(base: str, lien: str) -> str:
+    """L'adresse entière d'un lien. Un lien mal écrit (« http://[… ») ne vaut rien, et n'arrête rien."""
+    try:
+        u = urllib.parse.urljoin(base, lien)
+        return u if urllib.parse.urlsplit(u).hostname else ""
+    except ValueError:
+        return ""
+
+
+def _chemin(url: str) -> str:
+    p = urllib.parse.urlsplit(url)
+    return (p.path or "/") + (f"?{p.query}" if p.query else "")
+
+
+def permis(url: str, vus: dict) -> str:
+    """Rien si le site permet de lire cette adresse ; sinon, la raison."""
+    hote = urllib.parse.urlsplit(url).hostname or ""
+    if hote not in vus:
+        vus[hote] = robots.regles(hote)
+    r = vus[hote]
+    if not r.lu:
+        return "robots.txt fermé ou muet"
+    if not r.permet(_chemin(url)):
+        return "robots.txt"
+    if not r.usage:
+        return "signal d'usage"
+    return "réserve TDMRep" if robots.reserve_du_site(hote, _chemin(url)) else ""
+
+
+def _lire(url: str, maximum: int, vus: dict, essais: int = 2) -> tuple[bytes, dict]:
+    """Lire chez un journal : chaque renvoi repasse par ses permissions."""
+    return reseau.lire(url, maximum, delai=20, essais=essais, refuse=lambda u: permis(u, vus))
+
+
+def _conditions(url: str, texte: str) -> bool:
+    """Ce lien mène-t-il aux conditions du site ? Son texte, ou la fin de son adresse, doit le dire exactement."""
+    fin = urllib.parse.unquote(urllib.parse.urlsplit(url).path).rstrip("/").rsplit("/", 1)[-1]
+    return any(titres._cle(x) in CONDITIONS for x in (texte, re.sub(r"\.(html?|php|aspx?|jsp)$", "", fin)))
+
+
+def _phrases(textes: list[str]) -> list[str]:
+    """Les phrases des conditions qui parlent de robots, de flux ou de reprise."""
+    entier, r = re.sub(r"\s+", " ", " ".join(textes)), []
+    for p in re.split(r"(?<=[.!?。؟;])\s+", entier):
+        fin = -1
+        for m in SUJETS.finditer(p):  # une phrase sans fin (un menu, une licence) : on garde ce qui entoure chaque mot
+            if m.start() >= fin:
+                r.append(p[max(0, m.start() - 300) : (fin := m.end() + 400)].strip())
+    return r[:60]
+
+
+def chercher(m: Media, connus: list[str], maintenant: datetime.datetime) -> dict:
+    """Tout ce qu'il faut savoir avant de lire un journal chaque jour."""
+    r: dict = {"domaine": m.domaine, "pays": m.pays, "nom": m.nom, "verdict": "", "flux": None, "conditions": [], "phrases": []}
+    vus: dict = {}
+    accueil = f"https://{m.domaine}/"
+    try:
+        if raison := permis(accueil, vus):
+            return r | {"verdict": raison}
+        try:
+            contenu, tetes = _lire(accueil, PAGE, vus)
+        except reseau.Refus:
+            accueil = f"https://www.{m.domaine}/"
+            if raison := permis(accueil, vus):
+                return r | {"verdict": raison}
+            contenu, tetes = _lire(accueil, PAGE, vus)
+        page = comprendre_page(contenu, tetes)
+        if page.reserve:
+            return r | {"verdict": "réserve TDM dans la page"}
+        lies = {}
+        for u, t in page.liens:
+            a = urllib.parse.urldefrag(_lier(accueil, u))[0]
+            if a and titres.adresse(a, m.domaine) and _conditions(a, t):
+                lies.setdefault(a, t.strip()[:80])
+        for a in list(lies)[:3]:
+            if permis(a, vus):
+                continue
+            try:
+                p = comprendre_page(*_lire(a, PAGE, vus, 1))
+            except reseau.Refus:
+                continue
+            r["conditions"].append(a)
+            r["phrases"] += _phrases(p.textes)
+            if p.reserve:
+                return r | {"verdict": "réserve TDM dans les conditions"}
+        essais = [_lier(accueil, u) for u in page.flux if not re.search(r"comment|/oembed|author|/tag/", u, re.I)][:3] + connus + [urllib.parse.urljoin(accueil, c) for c in ("/feed/", "/rss.xml")]
+        for u in dict.fromkeys(e for e in essais if e and titres.adresse(e, m.domaine)):
+            if permis(u, vus):
+                continue
+            try:
+                contenu, tetes = _lire(u, FLUX, vus, 1)
+                if tetes.get("tdm-reservation", "0").strip() != "0":
+                    return r | {"verdict": "réserve TDM du flux"}
+                n = len(articles_du_flux(contenu, m, u, maintenant))
+            except reseau.Refus:
+                continue
+            if n > (r["flux"] or {"articles": 0})["articles"]:
+                r["flux"] = {"u": u, "articles": n, "langue": comprendre_flux(contenu)[0]}
+            if n >= 10:
+                break
+    except reseau.Refus as e:
+        return r | {"verdict": f"site : {e}"}
+    return r | {"verdict": "à lire" if r["flux"] else "aucun flux vivant"}
+
+
+def lire_un(x: dict, G: Registre, maintenant: datetime.datetime) -> tuple[str, list[dict]]:
+    m = G.trouver(x["domaine"])
+    if not m or not m.reconnu:
+        return "plus au registre", []
+    try:
+        vus: dict = {}
+        if raison := permis(x["flux"], vus):
+            return raison, []
+        contenu, tetes = _lire(x["flux"], FLUX, vus)
+        if tetes.get("tdm-reservation", "0").strip() != "0":
+            return "réserve TDM", []
+        return "", articles_du_flux(contenu, m, x["flux"], maintenant)
+    except reseau.Refus as e:
+        return str(e), []
+
+
+def principal() -> int:
+    maintenant = datetime.datetime.now(datetime.UTC)
+    G = Registre()
+    with concurrent.futures.ThreadPoolExecutor(ENSEMBLE) as ex:
+        if sys.argv[1] == "chercher":
+            dossier, pays = pathlib.Path(sys.argv[2]), set(sys.argv[3:])
+            dossier.mkdir(parents=True, exist_ok=True)
+            sortie = dossier / "recherche.jsonl"
+            faits = {json.loads(l)["domaine"] for l in sortie.open(encoding="utf-8")} if sortie.exists() else set()
+            connus = json.loads((dossier / "flux-connus.json").read_text(encoding="utf-8")) if (dossier / "flux-connus.json").exists() else {}
+            aller = [m for m in G.medias.values() if m.reconnu and (not pays or m.pays in pays) and m.domaine not in faits and G.trouver(m.domaine)]
+            with sortie.open("a", encoding="utf-8", newline="\n") as f:
+                for r in concurrent.futures.as_completed([ex.submit(chercher, m, connus.get(m.domaine, []), maintenant) for m in aller]):
+                    f.write(json.dumps(r.result(), ensure_ascii=False) + "\n")
+                    f.flush()
+            print(f"{len(aller)} médias visités")
+            return 0
+        liste = json.loads(FICHIER.read_text(encoding="utf-8"))["flux"]
+        rendus = list(ex.map(lambda x: lire_un(x, G, maintenant), liste))
+    cible = pathlib.Path(sys.argv[2])
+    cible.parent.mkdir(parents=True, exist_ok=True)
+    articles = [a for _, xs in rendus for a in xs]
+    with gzip.open(cible.with_name(cible.name + ".partiel"), "wt", encoding="utf-8", newline="\n") as f:
+        f.writelines(json.dumps(a, ensure_ascii=False, separators=(",", ":")) + "\n" for a in articles)
+    cible.with_name(cible.name + ".partiel").replace(cible)
+    muets = sum(bool(raison) for raison, _ in rendus)
+    print(f"Flux : {len(liste) - muets} lus, {muets} fermés ou muets, {len(articles)} articles")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal())

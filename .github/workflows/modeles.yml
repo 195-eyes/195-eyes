@@ -1,0 +1,39 @@
+name: Modèles
+
+# Refaire notre copie figée des modèles publics : prendre l'original, vérifier son empreinte, le couper, le joindre à la version « modeles-1 ».
+# À la main seulement, le jour où la version manque ou change. Le second juge, entraîné par nous, est joint à part.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: modeles
+  cancel-in-progress: false
+
+jobs:
+  copier:
+    name: Copier (${{ matrix.modele }})
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        modele: [grand, petit]
+    permissions:
+      contents: write # joindre les morceaux à la version
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Prendre, vérifier, couper, joindre
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODELE: ${{ matrix.modele }}
+        run: |
+          python3 chaine/modeles.py "$RUNNER_TEMP/entier" "$MODELE"
+          python3 chaine/modeles.py couper "$RUNNER_TEMP/entier" "$RUNNER_TEMP/morceaux" "$MODELE"
+          for f in "$RUNNER_TEMP"/morceaux/*; do
+            gh release upload modeles-1 "$f" --repo "$GITHUB_REPOSITORY" --clobber || { sleep 30; gh release upload modeles-1 "$f" --repo "$GITHUB_REPOSITORY" --clobber; }
+          done

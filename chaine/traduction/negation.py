@@ -64,11 +64,11 @@ _SIGNES = {
 }
 # Des mots qui ont la forme d'une négation, et qui n'en sont pas une, ou qui se disent sans nier dans une autre langue.
 _FIGES = {
-    "fr": r"\bno\.? ?\d|pas[- ]de[- ]calais|(?:premiers?|grands?|faux|un|le|petits?|des|les|ses|à|deux|au) pas\b(?! (?:de|d'|un|le|la|les|encore|assez|que))|\bpas à pas|sans[- ](?:abri|papiers|faute|emploi|domicile|fil|plomb)\w*|plus que jamais|(?:match|score|bilan|résultat)s? nuls?|non[- ]lieu|sans (?:doute|cesse|précédent|surprise)|ni plus ni moins",
-    "en": r"\bno[.s]*\s?\d|no-fly|\bno\. |not only|without precedent|nothing but|no matter|no longer|nothing less|no wonder|no doubt",
-    "es": r"sin (?:techo|hogar|papeles|precedentes?|duda|parar|cesar)|sinhogar|no (?:s[oó]lo|solamente)|\bno\.? ?\d|más que nunca|ni m[aá]s ni menos",
-    "pt": r"sem[- ](?:teto|abrigo|terra|precedentes?|d[uú]vida|parar|fio)|não s[oó]\b|mais do que nunca|mais que nunca|nem mais nem menos",
-    "de": r"nicht nur|mehr denn je|ohne zweifel|nichts als",
+    "fr": r"\bno\.? ?\d|pas[- ]de[- ]calais|(?:premiers?|grands?|faux|un|le|petits?|des|les|ses|à|deux|au) pas\b(?! (?:de|d'|un|le|la|les|encore|assez|que))|\bpas à pas|sans[- ](?:abri|papiers|faute|emploi|domicile|fil|plomb)\w*|que jamais|(?:match|score|bilan|résultat)s? nuls?|non[- ]lieu|sans pilote|sans (?:doute|cesse|précédent|surprise)|ni plus ni moins",
+    "en": r"\bno[.s]*\s?\d|no-fly|\bno\. |not only|without precedent|nothing but|no matter|nothing less|no[- ]confidence|no wonder|no doubt",
+    "es": r"sin (?:techo|hogar|papeles|precedentes?|duda|parar|cesar)|sinhogar|no (?:s[oó]lo|solamente)|\bno\.? ?\d|que nunca|sin embargo|ni m[aá]s ni menos",
+    "pt": r"sem[- ](?:teto|abrigo|terra|precedentes?|d[uú]vida|parar|fio)|não s[oó]\b|(?:do )?que nunca|nem mais nem menos",
+    "de": r"nicht nur|(?:wie|denn) nie(?: zuvor)?|mehr denn je|ohne zweifel|nichts als",
     "ar": r"(?:بدون|دون|بلا|من دون|غير) (?:طيار|طيارين|مأهول\w*|مسبوق\w*|شك|توقف|انقطاع)|بلا حدود|ليس فقط|لا (?:يقل|تقل|سيما)(?!\w)|غير مسبوق\w*",
     "it": r"senza(?:tetto| tetto| precedenti| dubbio| sosta)|non solo|più che mai",
     "nl": r"niet alleen|meer dan ooit",

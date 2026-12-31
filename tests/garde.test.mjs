@@ -8,7 +8,7 @@ import { after, before, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const GARDE = fileURLToPath(new URL('../scripts/garde.mjs', import.meta.url));
-const LISTE = JSON.stringify(['camille exemple', 'projet-secret']);
+const LISTE = JSON.stringify(['camille exemple', 'projet-secret', 'zoé exemple']);
 const ROBOT = { nom: '195-eyes-robot[bot]', mail: '1+195-eyes-robot[bot]@users.noreply.github.com' };
 let racine;
 
@@ -46,6 +46,7 @@ const refus = {
   'un secret écrit en dur': [{ 'a.js': `const token = "${'b'.repeat(40)}"` }, 'secret écrit en dur'],
   'un fichier .env': [{ '.env.local': 'X=1' }, 'fichier qui ne doit pas être publié'],
   'un fichier .env en capitales': [{ '.ENV.Local': 'X=1' }, 'fichier qui ne doit pas être publié'],
+  'un mot accentué en ANSI': [{ 'a.txt': Buffer.from('vu par zo\xe9 exemple', 'latin1') }, 'mot interdit'],
   'un mot interdit en UTF-16': [{ 'a.txt': Buffer.from('\ufeffvu par camille exemple', 'utf16le') }, 'mot interdit'],
   'un mot interdit en UTF-16 inversé': [{ 'a.txt': Buffer.from('\ufeffvu par camille exemple', 'utf16le').swap16() }, 'mot interdit'],
   'un mot interdit en UTF-16 décalé d’un octet': [{ 'a.bin': Buffer.concat([Buffer.from([7]), Buffer.from(' projet-secret ', 'utf16le')]) }, 'mot interdit'],

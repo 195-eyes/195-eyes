@@ -64,7 +64,7 @@ const controlerTexte = (ou, texte) => { for (const r of raisons(texte)) signaler
 // archive ou un texte en UTF-16. On cherche dans toutes les lectures possibles.
 function lectures(o) {
   const utf16 = o.includes(0) || (o[0] === 0xff && o[1] === 0xfe) || (o[0] === 0xfe && o[1] === 0xff);
-  if (!utf16) return [o.toString('utf8')];
+  if (!utf16) return [o.toString('utf8'), new TextDecoder('windows-1252').decode(o)];
   const pair = (b) => b.subarray(0, b.length - (b.length % 2));
   const inverse = (b) => Buffer.from(pair(b)).swap16();
   return [o.toString('latin1'), o.toString('utf8'), ...[o, o.subarray(1)].flatMap((b) => [pair(b).toString('utf16le'), inverse(b).toString('utf16le')])];

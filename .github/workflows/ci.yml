@@ -8,8 +8,9 @@ on:
 permissions: {}
 
 concurrency:
-  group: controles-${{ github.ref }}
-  cancel-in-progress: true
+  # Sur main, chaque envoi garde son propre contrôle : aucun n'est annulé ni remplacé.
+  group: controles-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   essais:
@@ -44,12 +45,10 @@ jobs:
           MOTS_INTERDITS: ${{ secrets.MOTS_INTERDITS }}
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
           TETE: ${{ github.event.pull_request.head.sha || github.sha }}
+        # Le garde-fou qui juge est celui de la version déjà approuvée, jamais celui de la PR.
         run: |
-          if git cat-file -e "$BASE^{commit}" 2>/dev/null; then
-            node scripts/garde.mjs commits "$BASE..$TETE"
-          else
-            node scripts/garde.mjs commits "$TETE"
-          fi
+          git show "$BASE:scripts/garde.mjs" > "$RUNNER_TEMP/garde.mjs"
+          node "$RUNNER_TEMP/garde.mjs" commits "$BASE..$TETE"
 
   workflows:
     name: Sécurité des workflows

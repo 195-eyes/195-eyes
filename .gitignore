@@ -1,0 +1,25 @@
+# Secrets : jamais dans le depot
+.env*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*.p12
+
+# Construction et dependances
+node_modules/
+dist/
+.cache/
+.wrangler/
+.astro/
+coverage/
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Donnees de travail : aucun titre de presse n'entre dans le depot
+/donnees/
+*.gal.json.gz
+*.log

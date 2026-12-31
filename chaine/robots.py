@@ -172,15 +172,15 @@ def comprendre(texte: str) -> Regles:
     ouverts: dict[str, list[tuple[str, str]]] = {}
     orphelins: list[tuple[str, str]] = []  # des refus écrits avant tout « User-agent » : ils visent tout le monde
     en_tete, vu, doute = False, False, False
-    # Un commentaire et des espaces en trop ne disent rien ; ce qui suit une coupure est un « morceau » de rang 1 ou plus.
+    # Un commentaire et des espaces en trop ne disent rien.
     propres = (" ".join(l.lstrip("\ufeff").split("#", 1)[0].replace("：", ":").split()) for l in texte.splitlines())
-    for ligne, rang in ((m, rang) for l in propres for rang, m in enumerate(_COUPE.split(l))):
+    for ligne, coupee in ((m, len(ms) > 1) for ms in map(_COUPE.split, propres) for m in ms):
         ligne = ligne.strip()
         cle, val = _ligne(ligne[:LONGUE])
         if cle and len(ligne) > LONGUE:
             return Regles(lu=False)
-        if cle == "allow" and (rang or doute or not vu):
-            continue  # une permission mal placée n'en est pas une
+        if cle == "allow" and (coupee or doute or not vu):
+            continue  # une permission mal placée, ou écrite sur une ligne coupée (« Allow: /<lang>/a »), n'en est pas une
         if cle == "court":
             # « Robots: noindex », « Crawler: slow » : est-ce un en-tête ou une remarque ? Les refus qui suivent comptent encore pour nous, plus les permissions.
             doute = not (_est_nous(val) or _pour_tous(_noms(val)))

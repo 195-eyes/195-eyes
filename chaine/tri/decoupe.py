@@ -12,6 +12,7 @@ import re
 LISTE = pathlib.Path(__file__).resolve().parents[2] / "referentiel/mots-chinois.txt.gz"
 SUITE = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
 LONG = 8
+PENDANT = re.compile("(?:会谈|會談|谈判|談判|会议|會議|记者会|記者會|发布会|發布會|听证会|聽證會|采访|採訪|演习|演習|选举|選舉|冲突|衝突|战争|戰爭|决赛|決賽|比赛|比賽|交易|竞争|競爭|改革|演说|演說)$")
 VILLE, CHEF = "市省县縣州区區", "长長委府政"
 
 
@@ -51,8 +52,8 @@ class Decoupe:
         Deux pays en deux signes (« 韩美 ») ne sont pas non plus le début d'un mot plus long ; « 中德 | 总理 » se lit bien, lui."""
         if paire and any(a <= debut and b > fin for a, b in self.bornes(texte)):
             return True
-        # « 会谈中国务卿强调 » : pendant les pourparlers, le secrétaire d'État… « 中 » collé à un autre mot peut vouloir dire « pendant ».
-        pendant = texte[debut] == "中" and debut > 0 and bool(SUITE.match(texte[debut - 1]))
+        # « 会谈中国务卿强调 » : pendant les pourparlers, le secrétaire d'État… Après un tel mot, « 中 » veut dire « pendant ».
+        pendant = texte[debut] == "中" and bool(PENDANT.search(texte[:debut]))
         return any(a < debut < b < fin or (debut < a < fin < b and (pendant and a == fin - 1 or not self._suite(texte, a, b, fin)) and not (paire and b - fin > 1 and texte[fin:b] in self.poids)) for a, b in self.bornes(texte))
 
     def _suite(self, texte: str, a: int, b: int, fin: int) -> bool:

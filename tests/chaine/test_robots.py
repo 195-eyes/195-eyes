@@ -209,6 +209,10 @@ class Fautes(unittest.TestCase):
                 self.assertFalse(C(f"User-agent: *\nContent-Signal: {signal}").usage)
         self.assertTrue(C("User-agent: *\nContent-Signal: ai-train=no; search=yes, ai-input=yes").usage)
 
+    def test_permission_coupee(self):
+        for permission in ("Allow: /<lang>/about", "Allow: /<br>", "<p>Allow: /</p>"):
+            self.assertFalse(C(f"User-agent: *\nDisallow: /\n{permission}").permet("/rss"), permission)
+
     def test_en_tete_ou_remarque(self):
         for remarque in ("Robots: noindex", "Crawler: slow", "Bots: blocked", "Block agent: yes", "Agent: AutreRobot"):
             for debut in ("User-agent: *", "User-agent: 195EyesBot"):

@@ -56,6 +56,19 @@ class Regles(unittest.TestCase):
         self.assertTrue(C("User-agent: *\nContent-Signal: search=yes, ai-train=no\nAllow: /").usage)
         self.assertTrue(C("User-agent: autre\nContent-Signal: search=no\nAllow: /\nUser-agent: *\nAllow: /").usage)
 
+    def test_un_signal_abime_n_est_pas_une_permission(self):
+        for signal in ("ai-train=no\ufffd, search=no", "search=n\ufffd", "s\ufffdarch=no", "search=", "search", "ai-input=non"):
+            with self.subTest(signal):
+                self.assertFalse(C(f"User-agent: *\nContent-Signal: {signal}\nAllow: /").usage)
+        self.assertTrue(C("User-agent: *\nContent-Signal: ai-train=no\ufffd, search=yes\nAllow: /").usage)
+
+    def test_un_refus_ecrit_avec_une_etoile_l_emporte(self):
+        for refus in ("*", "/*", "/**"):
+            with self.subTest(refus):
+                self.assertFalse(C(f"User-agent: *\nAllow: /\nDisallow: {refus}").permet("/rss"))
+                self.assertFalse(C(f"User-agent: *\nDisallow: {refus}").permet("/"))
+        self.assertTrue(C("User-agent: *\nDisallow: /*\nAllow: /rss").permet("/rss"))
+
     def test_un_signal_ne_coupe_pas_un_en_tete(self):
         self.assertFalse(C("User-agent: *\nContent-Signal: search=yes\nUser-agent: autre\nDisallow: /").permet("/a"))
 

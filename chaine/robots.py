@@ -60,8 +60,8 @@ class Regles:
 
     @property
     def usage(self) -> bool:
-        """Faux si le site refuse que ses contenus soient cherchés ou donnés à une machine qui lit et traduit."""
-        return not any(cle in ("search", "ai-input") and val == "no" for cle, val in self.signaux)
+        """Faux si le site refuse que ses contenus soient cherchés ou donnés à une machine qui lit et traduit. Seul un « yes » clair permet."""
+        return not any((cle in ("search", "ai-input") or "\ufffd" in cle) and val != "yes" for cle, val in self.signaux)
 
     @property
     def nous_refuse(self) -> bool:
@@ -108,17 +108,17 @@ def comprendre(texte: str) -> Regles:
                 groupes[agent].append(ouverts[agent])
         elif cle:
             # « /café » écrit dans un autre alphabet : on lit jusqu'au premier signe illisible, et la permission, elle, tombe.
-            if "\ufffd" in val:
+            if "\ufffd" in val and cle != "signal":
                 cle, val = ("", "") if cle == "allow" else (cle, val.split("\ufffd")[0] or "/")
-            if cle == "disallow" and val in ("*", "/*"):
-                val = "/"
+            if cle == "disallow" and val == "*":
+                val = "/*"  # plus long que « Allow: / » : le refus l'emporte
             en_tete = en_tete and cle == "signal"
             for g in ouverts.values():
                 if cle:
                     g.append((cle, val))
     notres = groupes[NOUS] or groupes["*"]
     # Certains hébergeurs collent « Allow: / » devant le fichier du site. Si le site, lui, ferme tout, c'est lui qu'on écoute.
-    ferme = any(("disallow", "/") in g and ("allow", "/") not in g for g in notres)
+    ferme = any((("disallow", "/") in g or ("disallow", "/*") in g) and ("allow", "/") not in g for g in notres)
     lignes = [x for g in notres for x in g if not (ferme and x == ("allow", "/"))]
     return Regles(
         tuple(dict.fromkeys((cle == "allow", _forme(val)) for cle, val in lignes if val and cle != "signal")),

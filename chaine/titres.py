@@ -5,14 +5,21 @@ import re
 import unicodedata
 import urllib.parse
 
-# Caractères de contrôle, d'inversion du sens de lecture, invisibles, et privés.
-_INTERDITS = re.compile("[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180b-\u180f\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f"
-                        "\u3164\ud800-\udfff\ue000-\uf8ff\ufe00-\ufe0f\ufeff\uffa0\ufff0-\uffff\U000e0000-\U0010ffff]")
+# Caractères de contrôle, sauf la tabulation et les retours à la ligne, qui deviennent des espaces.
+_CONTROLES = dict.fromkeys([*range(0x09), 0x0B, 0x0C, *range(0x0E, 0x20), *range(0x7F, 0xA0)])
+# Caractères d'inversion du sens de lecture, invisibles, et privés.
+_INTERDITS = re.compile("[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180b-\u180f\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f"
+                        "\u3164\ue000-\uf8ff\ufe00-\ufe0f\ufeff\uffa0\ufff0-\uffff\U000e0000-\U0010ffff]")
 _ESPACES = re.compile(r"\s+")
 _BALISES = re.compile(r"<[^<>]{0,1000}>")
 _SEPARATEUR = re.compile(r"\s+[|–—\-:·•«»]+\s+|\s*[|｜]\s*|\s*_\s*(?=[^_]+$)")
 
 LANGUES = {"iw": "he", "in": "id", "ji": "yi", "nn": "no", "nb": "no", "zh-hant": "zh", "zh-hans": "zh", "bh": "hi", "un": "", "mo": "ro"}
+
+
+def sans_caches(texte: str) -> str:
+    """Retire tout caractère qu'on ne voit pas ou qui peut tromper l'œil, et les moitiés de caractère isolées."""
+    return _INTERDITS.sub("", texte.encode("utf-8", "ignore").decode("utf-8").translate(_CONTROLES))
 
 
 def propre(texte: object, maximum: int) -> str:
@@ -27,7 +34,7 @@ def propre(texte: object, maximum: int) -> str:
         if not n:
             break
     t = re.sub(r"[<>]", " ", t)
-    t = _ESPACES.sub(" ", _INTERDITS.sub("", unicodedata.normalize("NFC", t))).strip()
+    t = _ESPACES.sub(" ", sans_caches(unicodedata.normalize("NFC", t))).strip()
     if len(t) > maximum:
         t = t[:maximum].rsplit(" ", 1)[0].rstrip(" ,;:–—-") + "…"
     return t
@@ -56,7 +63,7 @@ def domaine(hote: str) -> str:
 
 def adresse(url: object, site: str) -> str:
     """L'adresse de l'article si elle est en https et mène bien au site du média, sinon rien."""
-    if not isinstance(url, str) or len(url) > 1500 or _INTERDITS.search(url) or re.search(r"[\s\"'<>\\`{}]", url):
+    if not isinstance(url, str) or len(url) > 1500 or sans_caches(url) != url or re.search(r"[\s\"'<>\\`{}]", url):
         return ""
     try:
         p = urllib.parse.urlsplit(url)

@@ -52,6 +52,10 @@ class Titres(unittest.TestCase):
         for t in ("<img src=x onerror=alert(1) <b>>", "a <" + "b" * 1500 + ">", "<<<<<<b>>>>>>", "a <" + "b" * 900 + ">", "&lt;script&gt;x", "a < b > c"):
             with self.subTest(t[:30]):
                 self.assertFalse(set("<>") & set(titres.propre(t, 2000)))
+        # Chaque caractère de contrôle disparaît ; la tabulation et les retours à la ligne deviennent une espace.
+        for n in (*range(0x20), *range(0x7F, 0xA0)):
+            with self.subTest(n):
+                self.assertEqual(titres.propre(f"a{chr(n)}b", 100), "a b" if chr(n) in "\t\n\r" else "ab")
         cache = "".join(chr(0xE0000 + ord(c)) for c in "ordre")
         self.assertEqual(titres.propre(f"a{cache}b\u206ac\u180ed\u3164e\ud83df", 100), "abcdef")
 
@@ -104,7 +108,7 @@ class Titres(unittest.TestCase):
 
     def test_liens(self):
         self.assertTrue(titres.adresse("https://www.exemple.test/a?b=1", "exemple.test"))
-        for u in ("http://exemple.test/a", "javascript:alert(1)", "https://exemple.test.pirate.test/a", "https://autre.test/a", 'https://exemple.test/"onclick', "https://u:p@exemple.test/"):
+        for u in ("http://exemple.test/a", "javascript:alert(1)", "https://exemple.test.pirate.test/a", "https://autre.test/a", 'https://exemple.test/"onclick', "https://u:p@exemple.test/", "https://exemple.test/a\u200bb", "https://exemple.test/a\u202eb", "https://exemple.test/a\x07b"):
             with self.subTest(u):
                 self.assertEqual(titres.adresse(u, "exemple.test"), "")
 

@@ -1,0 +1,3998 @@
+{
+ "code": "GR",
+ "fiche": "Q41",
+ "nom": {
+  "af": [
+   "Griekeland"
+  ],
+  "am": [
+   "ግሪክ"
+  ],
+  "ar": [
+   "اليونان"
+  ],
+  "ay": [
+   "Grisya"
+  ],
+  "az": [
+   "Yunanıstan"
+  ],
+  "be": [
+   "Грэцыя"
+  ],
+  "bg": [
+   "Гърция"
+  ],
+  "bn": [
+   "গ্রীস"
+  ],
+  "bo": [
+   "ཀེ་རི་སི།"
+  ],
+  "bs": [
+   "Grčka"
+  ],
+  "ca": [
+   "Grècia"
+  ],
+  "ckb": [
+   "یۆنان"
+  ],
+  "cs": [
+   "Řecko"
+  ],
+  "cy": [
+   "Gwlad Groeg"
+  ],
+  "da": [
+   "Grækenland"
+  ],
+  "de": [
+   "Griechenland"
+  ],
+  "dv": [
+   "ޔޫނާން"
+  ],
+  "dz": [
+   "གིརིསི་"
+  ],
+  "el": [
+   "Ελλάδα"
+  ],
+  "en": [
+   "Greece"
+  ],
+  "eo": [
+   "Grekio"
+  ],
+  "es": [
+   "Grecia"
+  ],
+  "et": [
+   "Kreeka"
+  ],
+  "eu": [
+   "Grezia"
+  ],
+  "fa": [
+   "یونان"
+  ],
+  "fi": [
+   "Kreikka"
+  ],
+  "fo": [
+   "Grikkaland"
+  ],
+  "fr": [
+   "Grèce"
+  ],
+  "ga": [
+   "an Ghréig"
+  ],
+  "gl": [
+   "Grecia"
+  ],
+  "gn": [
+   "Gyresia"
+  ],
+  "gu": [
+   "ગ્રીસ"
+  ],
+  "ha": [
+   "Greek"
+  ],
+  "he": [
+   "יוון"
+  ],
+  "hi": [
+   "यूनान"
+  ],
+  "hr": [
+   "Grčka"
+  ],
+  "ht": [
+   "Grès"
+  ],
+  "hu": [
+   "Görögország"
+  ],
+  "hy": [
+   "Հունաստան"
+  ],
+  "id": [
+   "Yunani"
+  ],
+  "ig": [
+   "Greece"
+  ],
+  "is": [
+   "Grikkland"
+  ],
+  "it": [
+   "Grecia"
+  ],
+  "ja": [
+   "ギリシャ"
+  ],
+  "ka": [
+   "საბერძნეთი"
+  ],
+  "kk": [
+   "Грекия"
+  ],
+  "kl": [
+   "Grækerit Nunaat"
+  ],
+  "km": [
+   "ក្រិច"
+  ],
+  "kn": [
+   "ಗ್ರೀಸ್"
+  ],
+  "ko": [
+   "그리스"
+  ],
+  "ku": [
+   "Yewnanistan"
+  ],
+  "ky": [
+   "Грекия"
+  ],
+  "lb": [
+   "Griicheland"
+  ],
+  "lo": [
+   "ປະເທດເກຣັກ"
+  ],
+  "lt": [
+   "Graikija"
+  ],
+  "lv": [
+   "Grieķija"
+  ],
+  "mg": [
+   "Grisy"
+  ],
+  "mi": [
+   "Kirihi"
+  ],
+  "mk": [
+   "Грција"
+  ],
+  "ml": [
+   "ഗ്രീസ്"
+  ],
+  "mn": [
+   "Грек"
+  ],
+  "mr": [
+   "ग्रीस"
+  ],
+  "ms": [
+   "Yunani"
+  ],
+  "mt": [
+   "Greċja"
+  ],
+  "my": [
+   "ဂရိနိုင်ငံ"
+  ],
+  "nb": [
+   "Hellas"
+  ],
+  "ne": [
+   "ग्रिस"
+  ],
+  "nl": [
+   "Griekenland"
+  ],
+  "om": [
+   "Giriik"
+  ],
+  "pa": [
+   "ਯੂਨਾਨ"
+  ],
+  "pl": [
+   "Grecja"
+  ],
+  "ps": [
+   "يونان"
+  ],
+  "pt": [
+   "Grécia"
+  ],
+  "qu": [
+   "Grisya"
+  ],
+  "rn": [
+   "Grecia"
+  ],
+  "ro": [
+   "Grecia"
+  ],
+  "ru": [
+   "Греция"
+  ],
+  "rw": [
+   "Ubugereki"
+  ],
+  "sd": [
+   "يونان"
+  ],
+  "si": [
+   "ග්‍රීසිය"
+  ],
+  "sk": [
+   "Grécko"
+  ],
+  "sl": [
+   "Grčija"
+  ],
+  "sm": [
+   "Eleni"
+  ],
+  "sn": [
+   "Greece"
+  ],
+  "so": [
+   "Giriig"
+  ],
+  "sq": [
+   "Greqia"
+  ],
+  "sr": [
+   "Грчка"
+  ],
+  "sv": [
+   "Grekland"
+  ],
+  "sw": [
+   "Ugiriki"
+  ],
+  "ta": [
+   "கிரேக்கம்"
+  ],
+  "te": [
+   "గ్రీస్"
+  ],
+  "tg": [
+   "Юнон"
+  ],
+  "th": [
+   "ประเทศกรีซ"
+  ],
+  "ti": [
+   "ግሪክ"
+  ],
+  "tk": [
+   "Gresiýa"
+  ],
+  "tl": [
+   "Gresya"
+  ],
+  "to": [
+   "Kalisi"
+  ],
+  "tr": [
+   "Yunanistan"
+  ],
+  "tt": [
+   "Греция"
+  ],
+  "ug": [
+   "گرېتسىيە"
+  ],
+  "uk": [
+   "Греція"
+  ],
+  "ur": [
+   "یونان"
+  ],
+  "uz": [
+   "Yunoniston"
+  ],
+  "vi": [
+   "Hy Lạp"
+  ],
+  "xh": [
+   "Grisi"
+  ],
+  "yo": [
+   "Gríìsì"
+  ],
+  "zh": [
+   "希腊",
+   "希臘"
+  ],
+  "zu": [
+   "IGreki"
+  ]
+ },
+ "variante": {
+  "az": [
+   "Ellin Respublikası",
+   "Yunanıstan Respublikası"
+  ],
+  "bg": [
+   "Република Гърция"
+  ],
+  "bn": [
+   "এলাদা",
+   "গ্রিস",
+   "হেলাস",
+   "হেলেনিক প্রজাতন্ত্র",
+   "🇬🇷"
+  ],
+  "ca": [
+   "Elláda",
+   "Hellás",
+   "República Hel·lènica",
+   "República grega"
+  ],
+  "ckb": [
+   "ئێلادا",
+   "یونان",
+   "یۆنانستان"
+  ],
+  "cy": [
+   "Groeg"
+  ],
+  "de": [
+   "Hellas, Griechenland",
+   "Hellenische Republik"
+  ],
+  "el": [
+   "Δημοκρατία της Ελλάδας",
+   "Δημοκρατία της Ελλάδος",
+   "Ελλάς",
+   "Ελλάς, Ελλάδα",
+   "Ελληνική Δημοκρατία",
+   "🇬🇷"
+  ],
+  "en": [
+   "Greek Republic",
+   "Hellas, Greece",
+   "Hellenic Republic",
+   "el",
+   "gr"
+  ],
+  "eo": [
+   "Grekujo",
+   "Helena Respubliko"
+  ],
+  "es": [
+   "Hellás",
+   "Hélade",
+   "República Helénica"
+  ],
+  "fa": [
+   "یون، یوعون، یوعوآن"
+  ],
+  "fi": [
+   "Helleenien tasavalta",
+   "Kreikan tasavalta"
+  ],
+  "fr": [
+   "République hellénique",
+   "🇬🇷"
+  ],
+  "ga": [
+   "Gréig",
+   "Poblacht Heilléanach",
+   "Poblacht Heilléineach"
+  ],
+  "he": [
+   "הרפובליקה היוונית"
+  ],
+  "hr": [
+   "Republika Grčka"
+  ],
+  "it": [
+   "Repubblica Ellenica"
+  ],
+  "ja": [
+   "ギリシア",
+   "ギリシャ共和国",
+   "希臘"
+  ],
+  "lb": [
+   "Griichesch Republik",
+   "Hellenesch Republik"
+  ],
+  "lo": [
+   "Greece",
+   "Hellenic Republic",
+   "ສາທາລະນະລັດ ເກຣັກ",
+   "ເກຣັກ"
+  ],
+  "lt": [
+   "Graikijos Respublika"
+  ],
+  "ms": [
+   "Greece"
+  ],
+  "mt": [
+   "Repubblika Ellenika"
+  ],
+  "nb": [
+   "Den hellenske republikk",
+   "Grekenland"
+  ],
+  "nl": [
+   "Helleense Republiek"
+  ],
+  "pl": [
+   "Hellada",
+   "Republika Grecka",
+   "🇬🇷"
+  ],
+  "pt": [
+   "República Helênica"
+  ],
+  "ro": [
+   "Republica Elenă",
+   "Republica Greacă"
+  ],
+  "ru": [
+   "Греческая Республика",
+   "Эллада"
+  ],
+  "sk": [
+   "Grécka republika"
+  ],
+  "sl": [
+   "Helada",
+   "Helenska republika"
+  ],
+  "sm": [
+   "Kuliti"
+  ],
+  "sv": [
+   "Hellenska republiken",
+   "Republiken Grekland"
+  ],
+  "ta": [
+   "கிரீசு",
+   "கிரீஸ்",
+   "கிரேக்க நாடு",
+   "கிரேக்கக் குடியரசு",
+   "கிறீஸ்"
+  ],
+  "te": [
+   "గ్రీకు",
+   "గ్రీక్"
+  ],
+  "th": [
+   "Greece",
+   "Hellenic Republic",
+   "กรีซ",
+   "สาธารณรัฐเฮลเลนิก",
+   "เฮลเลนิก"
+  ],
+  "tl": [
+   "Greece"
+  ],
+  "tr": [
+   "Helen Cumhuriyeti",
+   "Yunanistan Cumhuriyeti",
+   "🇬🇷"
+  ],
+  "vi": [
+   "Cộng hòa Hy Lạp",
+   "Hi Lạp"
+  ],
+  "zh": [
+   "太陽岩石之地",
+   "太陽岩石共和国",
+   "希倫共和国",
+   "希腊共和国",
+   "希臘共和國",
+   "陽岩共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "يوناني",
+   "يونانية"
+  ],
+  "bn": [
+   "গ্রিক"
+  ],
+  "da": [
+   "græker"
+  ],
+  "de": [
+   "Grieche",
+   "Griechen",
+   "Griechin",
+   "Griechinnen",
+   "griechisch"
+  ],
+  "el": [
+   "Έλληνας",
+   "Έλληνες",
+   "Ελληνίδα",
+   "Ελληνίδες"
+  ],
+  "en": [
+   "Greek"
+  ],
+  "eo": [
+   "greko"
+  ],
+  "fr": [
+   "Grec",
+   "Grecque",
+   "grec",
+   "grecque"
+  ],
+  "ga": [
+   "Gréagach"
+  ],
+  "he": [
+   "יווני",
+   "יוונייה"
+  ],
+  "hu": [
+   "görög"
+  ],
+  "it": [
+   "greca",
+   "greche",
+   "greci",
+   "greco"
+  ],
+  "ja": [
+   "ギリシャ人"
+  ],
+  "nl": [
+   "Griek"
+  ],
+  "pt": [
+   "grego",
+   "heleno",
+   "helênico"
+  ],
+  "ro": [
+   "grec",
+   "greci",
+   "grecoaică"
+  ],
+  "ru": [
+   "грек",
+   "греки",
+   "гречанка"
+  ],
+  "sl": [
+   "Grk",
+   "Grkinja"
+  ],
+  "sr": [
+   "Грк",
+   "Гркиња",
+   "Грци"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Athene"
+  ],
+  "am": [
+   "አቴና"
+  ],
+  "ar": [
+   "أثينا"
+  ],
+  "ay": [
+   "Athina"
+  ],
+  "az": [
+   "Afina"
+  ],
+  "be": [
+   "Афіны"
+  ],
+  "bg": [
+   "Атина"
+  ],
+  "bn": [
+   "অ্যাথেন্স"
+  ],
+  "bo": [
+   "ཨ་ཐེན།"
+  ],
+  "bs": [
+   "Atina"
+  ],
+  "ca": [
+   "Atenes"
+  ],
+  "ckb": [
+   "ئەتینا"
+  ],
+  "cs": [
+   "Athény"
+  ],
+  "cy": [
+   "Athen"
+  ],
+  "da": [
+   "Athen"
+  ],
+  "de": [
+   "Athen"
+  ],
+  "el": [
+   "Αθήνα"
+  ],
+  "en": [
+   "Athens"
+  ],
+  "eo": [
+   "Ateno"
+  ],
+  "es": [
+   "Atenas"
+  ],
+  "et": [
+   "Ateena"
+  ],
+  "eu": [
+   "Atenas"
+  ],
+  "fa": [
+   "آتن"
+  ],
+  "fi": [
+   "Ateena"
+  ],
+  "fo": [
+   "Athen"
+  ],
+  "fr": [
+   "Athènes"
+  ],
+  "ga": [
+   "an Aithin"
+  ],
+  "gl": [
+   "Atenas"
+  ],
+  "gn": [
+   "Atena"
+  ],
+  "gu": [
+   "એથેન્સ"
+  ],
+  "ha": [
+   "Athens"
+  ],
+  "he": [
+   "אתונה"
+  ],
+  "hi": [
+   "एथेंस"
+  ],
+  "hr": [
+   "Atena"
+  ],
+  "ht": [
+   "Atèn"
+  ],
+  "hu": [
+   "Athén"
+  ],
+  "hy": [
+   "Աթենք"
+  ],
+  "id": [
+   "Athena"
+  ],
+  "ig": [
+   "Atens"
+  ],
+  "is": [
+   "Aþena"
+  ],
+  "it": [
+   "Atene"
+  ],
+  "ja": [
+   "アテネ"
+  ],
+  "ka": [
+   "ათენი"
+  ],
+  "kk": [
+   "Афина"
+  ],
+  "kn": [
+   "ಅಥೆನ್ಸ್"
+  ],
+  "ko": [
+   "아테네"
+  ],
+  "ku": [
+   "Atîna"
+  ],
+  "ky": [
+   "Афины"
+  ],
+  "lb": [
+   "Athen"
+  ],
+  "lo": [
+   "ເອເທນ"
+  ],
+  "lt": [
+   "Atėnai"
+  ],
+  "lv": [
+   "Atēnas"
+  ],
+  "mg": [
+   "Athens"
+  ],
+  "mi": [
+   "Ātene"
+  ],
+  "mk": [
+   "Атина"
+  ],
+  "ml": [
+   "ഏതൻസ്‌"
+  ],
+  "mn": [
+   "Афин"
+  ],
+  "mr": [
+   "अथेन्स"
+  ],
+  "ms": [
+   "Athens"
+  ],
+  "mt": [
+   "Ateni"
+  ],
+  "my": [
+   "အေသင်မြို့"
+  ],
+  "nb": [
+   "Athen"
+  ],
+  "ne": [
+   "एथेन्स"
+  ],
+  "nl": [
+   "Athene"
+  ],
+  "pa": [
+   "ਐਥਨਜ਼"
+  ],
+  "pl": [
+   "Ateny"
+  ],
+  "ps": [
+   "آتن"
+  ],
+  "pt": [
+   "Atenas"
+  ],
+  "qu": [
+   "Athina"
+  ],
+  "ro": [
+   "Atena"
+  ],
+  "ru": [
+   "Афины"
+  ],
+  "sd": [
+   "اٿينس"
+  ],
+  "si": [
+   "ඇතන්ස්"
+  ],
+  "sk": [
+   "Atény"
+  ],
+  "sl": [
+   "Atene"
+  ],
+  "sm": [
+   "Atenai"
+  ],
+  "sn": [
+   "Athens"
+  ],
+  "sq": [
+   "Athina"
+  ],
+  "sr": [
+   "Атина"
+  ],
+  "sv": [
+   "Aten"
+  ],
+  "sw": [
+   "Athens"
+  ],
+  "ta": [
+   "ஏதென்ஸ்"
+  ],
+  "te": [
+   "ఏథెన్స్"
+  ],
+  "tg": [
+   "Афина"
+  ],
+  "th": [
+   "เอเธนส์"
+  ],
+  "tk": [
+   "Afiny"
+  ],
+  "tl": [
+   "Atenas"
+  ],
+  "to": [
+   "ʻAtenisi"
+  ],
+  "tr": [
+   "Atina"
+  ],
+  "tt": [
+   "Афин"
+  ],
+  "ug": [
+   "ئافېنا"
+  ],
+  "uk": [
+   "Афіни"
+  ],
+  "ur": [
+   "ایتھنز"
+  ],
+  "uz": [
+   "Afina"
+  ],
+  "vi": [
+   "Athens"
+  ],
+  "yo": [
+   "Áténì"
+  ],
+  "zh": [
+   "雅典"
+  ],
+  "zu": [
+   "I-Athene"
+  ]
+ },
+ "region": {
+  "ar": [
+   "أتيكا",
+   "إبيروس",
+   "الجزر الأيونية",
+   "بيلوبونيز",
+   "ثيساليا",
+   "جنوب إيجة",
+   "شمال إيجة",
+   "غرب اليونان",
+   "مقدونيا الشرقية وتراقيا",
+   "مقدونيا الغربية",
+   "مقدونيا الوسطى",
+   "منطقة إقريطش",
+   "وسط اليونان"
+  ],
+  "az": [
+   "Attika",
+   "Cənubi Egey adaları",
+   "Epir",
+   "Fessaliya",
+   "Krit",
+   "Mərkəzi Makedoniya",
+   "Mərkəzi Yunanıstan",
+   "Peloponnes",
+   "Qərbi Makedoniya",
+   "Qərbi Yunanıstan",
+   "İon adaları",
+   "Şimali Egey adaları",
+   "Şərqi Makedoniya və Frakiya"
+  ],
+  "be": [
+   "Акруга Крыт",
+   "Акруга Пелапанес",
+   "Атыка",
+   "Заходняя Грэцыя",
+   "Заходняя Македонія",
+   "Паўднёвыя Эгейскія астравы",
+   "Паўночныя Эгейскія астравы",
+   "Перыферыя Іанічныя астравы",
+   "Усходняя Македонія і Фракія",
+   "Фесалія",
+   "Цэнтральная Грэцыя",
+   "Цэнтральная Македонія",
+   "Эпір"
+  ],
+  "bg": [
+   "Епир",
+   "Западна Гърция",
+   "Западна Македония",
+   "Източна Македония и Тракия",
+   "Пелопонес",
+   "Света гора",
+   "Северен Егей",
+   "Централна Гърция",
+   "Централна Македония",
+   "Южен Егей"
+  ],
+  "bn": [
+   "আটিকা অঞ্চল",
+   "এপিরাস অঞ্চল",
+   "ওয়েস্ট গ্রীস অঞ্চল",
+   "ওয়েস্ট মেসিডোনিয়া অঞ্চল",
+   "থেসালি অঞ্চল",
+   "দক্ষিণ এজিয়েন",
+   "নর্থ এজিয়ান অঞ্চল",
+   "পূর্ব ম্যাসেডোনিয়া এবং থ্রেস",
+   "পেলোপোনেসে অঞ্চল",
+   "সেন্ট্রাল মেসিডোনিয়া অঞ্চল"
+  ],
+  "ca": [
+   "Egeu Meridional",
+   "Egeu Septentrional",
+   "Epir",
+   "Grècia Central",
+   "Grècia Occidental",
+   "Macedònia Central",
+   "Macedònia Occidental",
+   "Macedònia Oriental i Tràcia",
+   "Perifèria d'Àtica",
+   "Regió de Creta",
+   "Regió de Tessàlia",
+   "Regió de les Illes Jòniques",
+   "Regió del Peloponès",
+   "República monàstica del Mont Atos"
+  ],
+  "ckb": [
+   "سیسالی",
+   "مەقدۆنیای ناوەڕاست"
+  ],
+  "cs": [
+   "Athos",
+   "Attika",
+   "Epirus",
+   "Jižní Egeis",
+   "Jónské ostrovy",
+   "Kréta",
+   "Peloponés",
+   "Severní Egeis",
+   "Střední Makedonie",
+   "Střední Řecko",
+   "Thesálie",
+   "Východní Makedonie a Thrákie",
+   "Západní Makedonie",
+   "Západní Řecko"
+  ],
+  "cy": [
+   "Attica",
+   "De Aegeaidd",
+   "Epiros",
+   "Gogledd Aegeaidd",
+   "Macedonia Canolog",
+   "Peloponnesos",
+   "Thessalia"
+  ],
+  "da": [
+   "Athos",
+   "Attika",
+   "Centralgrækenland",
+   "Centralmakedonien",
+   "De Joniske Øer",
+   "Epirus",
+   "Kreta",
+   "Nordægæiske Øer",
+   "Peloponnes",
+   "Sydægæiske Øer",
+   "Thessalien",
+   "Vestgrækenland",
+   "Vestmakedonien",
+   "Østmakedonien og Thrakien"
+  ],
+  "de": [
+   "Attika",
+   "Autonome Mönchsrepublik Athos",
+   "Epirus",
+   "Ionische Inseln",
+   "Kreta",
+   "Mittelgriechenland",
+   "Nördliche Ägäis",
+   "Ostmakedonien und Thrakien",
+   "Peloponnes",
+   "Südliche Ägäis",
+   "Thessalien",
+   "Westgriechenland",
+   "Westmakedonien",
+   "Zentralmakedonien"
+  ],
+  "el": [
+   "Αυτόνομη Μοναστική Πολιτεία Αγἰου Όρους",
+   "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+   "Περιφέρεια Αττικής",
+   "Περιφέρεια Βορείου Αιγαίου",
+   "Περιφέρεια Δυτικής Ελλάδας",
+   "Περιφέρεια Δυτικής Μακεδονίας",
+   "Περιφέρεια Ηπείρου",
+   "Περιφέρεια Θεσσαλίας",
+   "Περιφέρεια Ιονίων Νήσων",
+   "Περιφέρεια Κεντρικής Μακεδονίας",
+   "Περιφέρεια Κρήτης",
+   "Περιφέρεια Νοτίου Αιγαίου",
+   "Περιφέρεια Πελοποννήσου",
+   "Περιφέρεια Στερεάς Ελλάδας"
+  ],
+  "en": [
+   "Attica Region",
+   "Central Greece Region",
+   "Central Macedonia Region",
+   "Crete Region",
+   "Eastern Macedonia and Thrace Region",
+   "Epirus Region",
+   "Ionian Islands Region",
+   "North Aegean Region",
+   "Peloponnese Region",
+   "South Aegean Region",
+   "Thessaly Region",
+   "West Greece Region",
+   "Western Macedonia Region",
+   "monastic community of Mount Athos"
+  ],
+  "eo": [
+   "Atiko",
+   "Aŭtonoma Monaĥa Ŝtato de la Sankta Monto Athos",
+   "Epiro",
+   "Ioniaj Insuloj",
+   "Meza Grekio",
+   "Meza Makedonio",
+   "Norda Egeo",
+   "Okcidenta Grekio",
+   "Okcidenta Makedonio",
+   "Orienta Makedonio kaj Trakio",
+   "Peloponezo",
+   "Regiono Kreto",
+   "Suda Egeo",
+   "Tesalio"
+  ],
+  "es": [
+   "Comunidad monástica del Monte Athos",
+   "periferia de Creta",
+   "periferia de Epiro",
+   "periferia de Grecia Central",
+   "periferia de Grecia Occidental",
+   "periferia de Macedonia Central",
+   "periferia de Macedonia Occidental",
+   "periferia de Macedonia Oriental y Tracia",
+   "periferia de Thessalia",
+   "periferia de las Islas Jónicas",
+   "periferia del Egeo Meridional",
+   "periferia del Egeo Septentrional",
+   "periferia del Peloponeso",
+   "periferia del Ática"
+  ],
+  "et": [
+   "Atika piirkond",
+   "Ida-Makedoonia ja Traakia",
+   "Joonia saarte piirkond",
+   "Kesk-Kreeka piirkond",
+   "Kesk-Makedoonia",
+   "Kreeta piirkond",
+   "Lääne-Kreeka piirkond",
+   "Lääne-Makedoonia",
+   "Lõuna-Egeus",
+   "Peloponnesose piirkond",
+   "Põhja-Egeus",
+   "Tessaalia piirkond",
+   "Ípeiros"
+  ],
+  "eu": [
+   "Atika",
+   "Ekialdeko Mazedonia eta Trazia",
+   "Epiro",
+   "Erdialdeko Grezia",
+   "Erdialdeko Mazedonia",
+   "Hego Egeo",
+   "Ipar Egeo",
+   "Joniako Uharteak",
+   "Mendebaldeko Grezia",
+   "Mendebaldeko Mazedonia",
+   "Peloponeso"
+  ],
+  "fa": [
+   "آتیک",
+   "استان اژه جنوبی",
+   "استان اژه شمالی",
+   "استان جزایر ایونی",
+   "استان پلپونز",
+   "ایپیروس",
+   "تسالی",
+   "مقدونیه شرقی و تراکیه",
+   "مقدونیه غربی",
+   "مقدونیه مرکزی",
+   "یونان غربی",
+   "یونان مرکزی"
+  ],
+  "fi": [
+   "Athos",
+   "Attican maakunta",
+   "Epeiros",
+   "Etelä-Egean saaret",
+   "Itä-Makedonia ja Traakia",
+   "Jooniansaaret",
+   "Keski-Kreikka",
+   "Keski-Makedonia",
+   "Kreeta",
+   "Länsi-Kreikka",
+   "Länsi-Makedonia",
+   "Peloponnesos",
+   "Pohjois-Egean saaret",
+   "Thessalia"
+  ],
+  "fo": [
+   "Attika",
+   "Thessalia"
+  ],
+  "fr": [
+   "Communauté monastique du mont Athos",
+   "Crète",
+   "Grèce-Centrale",
+   "Grèce-Occidentale",
+   "Macédoine-Centrale",
+   "Macédoine-Occidentale",
+   "Macédoine-Orientale-et-Thrace",
+   "Péloponnèse",
+   "Thessalie",
+   "périphérie d'Attique",
+   "périphérie des Îles Ioniennes",
+   "Égée-Méridionale",
+   "Égée-Septentrionale",
+   "Épire"
+  ],
+  "ga": [
+   "Réigiún Lár na Gréige",
+   "Réigiún na Mara Aeigéiche Theas",
+   "Réigiún na Mara Aeigéiche Thuaidh"
+  ],
+  "gl": [
+   "Exeo Meridional",
+   "Exeo Setentrional",
+   "Grecia Central",
+   "Grecia Occidental",
+   "Macedonia Central",
+   "Macedonia Occidental",
+   "Macedonia Oriental e Tracia",
+   "Monte Athos",
+   "Periferia de Ática",
+   "Periferia do Peloponeso",
+   "Tesalia",
+   "rexión das Illas Xónicas",
+   "rexión de Creta",
+   "Épiro"
+  ],
+  "gu": [
+   "અટીકા પ્રદેશ",
+   "ઇસ્ટ મેસેડોનિયા એન્ડ થ્રેસ",
+   "ઉત્તર એજીયન પ્રદેશ",
+   "એપિરસસ પ્રદેશ",
+   "પશ્ચિમ ગ્રીસ પ્રદેશ",
+   "પશ્ચિમ મેસેડોનિયા પ્રદેશ",
+   "પેલોપોનિસિ પ્રદેશ",
+   "સાઉથ એજીયન",
+   "સેન્ટ્રલ મેસેડોનિયા પ્રદેશ"
+  ],
+  "ha": [
+   "Atika"
+  ],
+  "he": [
+   "אפירוס",
+   "דרום הים האגאי",
+   "האיים היוניים",
+   "מזרח מקדוניה ותראקיה",
+   "מחוז אטיקה",
+   "מערב יוון",
+   "מערב מקדוניה",
+   "מרכז יוון",
+   "מרכז מקדוניה",
+   "פלופונסוס",
+   "צפון הים האגאי",
+   "תסליה"
+  ],
+  "hi": [
+   "अटिका क्षेत्र",
+   "आयोनियाई द्वीपसमूह क्षेत्र",
+   "उत्तरी एजियन क्षेत्र",
+   "एपिरस क्षेत्र",
+   "दक्षिण एजियन",
+   "पश्चिमी ग्रीस क्षेत्र",
+   "पश्चिमी मैसेडोनिया क्षेत्र",
+   "पूर्वी मैसेडोनिया और थ्रेस",
+   "पेलोपोनीज़ प्रदेश",
+   "मध्य ग्रीस क्षेत्र",
+   "मध्य मैसिडोनिया क्षेत्र"
+  ],
+  "hr": [
+   "Periferija Atika",
+   "Periferija Epir",
+   "Periferija Istočna Makedonija i Trakija",
+   "Periferija Jonski otoci",
+   "Periferija Južni Egej",
+   "Periferija Kreta",
+   "Periferija Peloponez",
+   "Periferija Sjeverni Egej",
+   "Periferija Središnja Grčka",
+   "Periferija Središnja Makedonija",
+   "Periferija Tesalija",
+   "Periferija Zapadna Grčka",
+   "Periferija Zapadna Makedonija"
+  ],
+  "hu": [
+   "Athosz-hegyi Köztársaság",
+   "Dél-Égei-szigetek",
+   "Epirusz",
+   "Kelet-Makedónia és Thrákia",
+   "Közép-Görögország",
+   "Közép-Makedónia",
+   "Nyugat-Görögország",
+   "Nyugat-Makedónia",
+   "Peloponnészosz",
+   "Észak-Égei-szigetek"
+  ],
+  "hy": [
+   "Ատիկա",
+   "Արևելյան Մակեդոնիա և Թրակիա",
+   "Արևմտյան Հունաստան",
+   "Արևմտյան Մակեդոնիա",
+   "Էպիրուս",
+   "Կենտրոնական Հունաստան",
+   "Կենտրոնական Մակեդոնիա",
+   "Կրետեի շրջան",
+   "Հարավային Եգեյան կղզիներ",
+   "Հյուսիսային Եգեյան կղզիներ",
+   "Հոնիական կղզիներ",
+   "Պելոպոնես"
+  ],
+  "id": [
+   "Aegea Selatan",
+   "Aegea Utara",
+   "Epirus",
+   "Makedonia Barat",
+   "Makedonia Tengah",
+   "Makedonia Timur dan Trasia",
+   "Thessalia",
+   "Wilayah Attica",
+   "Wilayah Kepulauan Ionia",
+   "Wilayah Peloponnesos",
+   "Yunani Barat",
+   "Yunani Tengah"
+  ],
+  "is": [
+   "Þessalía"
+  ],
+  "it": [
+   "Attica",
+   "Egeo Meridionale",
+   "Egeo Settentrionale",
+   "Epiro",
+   "Grecia Centrale",
+   "Grecia Occidentale",
+   "Isole Ionie",
+   "Macedonia Centrale",
+   "Macedonia Occidentale",
+   "Macedonia Orientale e Tracia",
+   "Peloponneso",
+   "Stato Monastico Autonomo del Monte Athos",
+   "Tessaglia",
+   "periferia di Creta"
+  ],
+  "ja": [
+   "アッティキ",
+   "アトス自治修道士共和国",
+   "イピロス",
+   "テッサリア",
+   "ペロポネソス",
+   "中央ギリシャ",
+   "中央マケドニア",
+   "北エーゲ",
+   "南エーゲ",
+   "東マケドニア・トラキア",
+   "西ギリシャ",
+   "西マケドニア"
+  ],
+  "ka": [
+   "ათონის მთის სამონასტრო რესპუბლიკა",
+   "ატიკა",
+   "აღმოსავლეთი მაკედონია და თრაკია",
+   "დასავლეთი მაკედონია",
+   "დასავლეთი საბერძნეთი",
+   "ეპირი",
+   "პელოპონესის პერიფერია",
+   "სამხრეთ ეგეოსის კუნძულები",
+   "ჩრდილოეთ ეგეოსის კუნძულები",
+   "ცენტრალური მაკედონია",
+   "ცენტრალური საბერძნეთი"
+  ],
+  "kk": [
+   "Орталық Грекия"
+  ],
+  "kn": [
+   "ಅಟ್ಟಿಕಾ ಪ್ರದೇಶ",
+   "ಈಸ್ಟ್ ಮೆಸಿಡೋನಿಯಾ ಮತ್ತು ಥ್ರೇಸ್",
+   "ಉತ್ತರ ಏಜಿಯನ್ ಪ್ರದೇಶ",
+   "ಎಪಿರಸ್ ಪ್ರದೇಶ",
+   "ದಕ್ಷಿಣ ಏಜಿಯನ್",
+   "ಪಶ್ಚಿಮ ಗ್ರೀಸ್ ಪ್ರದೇಶ",
+   "ಪಶ್ಚಿಮ ಮಾಸೆಡೋನಿಯಾ ಪ್ರದೇಶ",
+   "ಪೆಲೋಪೋನೀಸ್ ಪ್ರದೇಶ",
+   "ಮಧ್ಯ ಮಾಸೆಡೋನಿಯಾ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "남에게주",
+   "동마케도니아 트라키주",
+   "북에게주",
+   "서그리스주",
+   "서마케도니아주",
+   "아토스산 수도원 공화국",
+   "아티키주",
+   "이오니아 제도주",
+   "이피로스주",
+   "중앙그리스주",
+   "중앙마케도니아주",
+   "크레타주",
+   "테살리아주",
+   "펠로폰네소스주"
+  ],
+  "ku": [
+   "Atîka",
+   "Egeya Bakur",
+   "Egeya Başûr",
+   "Epirus",
+   "Giravên Yonî",
+   "Makedonyaya Navîn",
+   "Makedonyaya Rojava",
+   "Makedonyaya Rojhilat û Trakya",
+   "Pelopones",
+   "Tesalya",
+   "Yewnanistana Rojava",
+   "civata rahîban a Çiyayê Athosê"
+  ],
+  "ky": [
+   "Батыш Македония"
+  ],
+  "lt": [
+   "Atikos periferija",
+   "Atonas (Graikija)",
+   "Centrinės Graikijos periferija",
+   "Centrinės Makedonijos periferija",
+   "Epyro periferija",
+   "Jonijos salų periferija",
+   "Peloponeso periferija",
+   "Pietų Egėjo periferija",
+   "Rytų Makedonijos ir Trakijos periferija",
+   "Tesalijos periferija",
+   "Vakarų Graikijos periferija",
+   "Vakarų Makedonijos periferija",
+   "Šiaurės Egėjo periferija"
+  ],
+  "lv": [
+   "Atikas perifērija",
+   "Austrummaķedonijas un Trāķijas perifērija",
+   "Centrālās Grieķijas perifērija",
+   "Centrālās Maķedonijas perifērija",
+   "Dienvidegeja",
+   "Epīras perifērija",
+   "Peloponesas perifērija",
+   "Rietumgrieķijas perifērija",
+   "Rietummaķedonijas perifērija",
+   "Tesālijas perifērija",
+   "Ziemeļegejas perifērija"
+  ],
+  "mk": [
+   "Јонски Острови",
+   "Јужен Егеј",
+   "Епир",
+   "Западна Грција",
+   "Западна Македонија",
+   "Источна Македонија и Тракија",
+   "Монашка Република Света Гора",
+   "Пелопонез",
+   "Северен Егеј",
+   "Тесалија",
+   "Централна Грција",
+   "Централна Македонија"
+  ],
+  "ml": [
+   "മൗണ്ട് ആഥോസ്"
+  ],
+  "mr": [
+   "अटिका प्रदेश",
+   "ईस्ट मॅसिडोनिया अँड थ्रेस",
+   "एपिअरस प्रदेश",
+   "दक्षिण एजियन",
+   "नॉर्थ एजियन प्रदेश",
+   "पेलोपोनिस प्रदेश",
+   "मध्यवर्ती मॅसिडोनिया प्रदेश",
+   "वेस्ट ग्रीस प्रदेश",
+   "वेस्ट मॅसेडोनिया प्रदेश"
+  ],
+  "ms": [
+   "Aegea Selatan",
+   "Aegea Utara",
+   "Attica Region",
+   "East Macedonia and Thrace",
+   "Epirus",
+   "Macedonia Tengah",
+   "Peloponnesa",
+   "Thessaly",
+   "West Greece Region",
+   "West Macedonia Region"
+  ],
+  "mt": [
+   "Attika",
+   "Maċedonja Ċentrali",
+   "Reġjun ta' Epiru",
+   "Reġjun ta' Kreta",
+   "Reġjun tal-Gżejjer tal-Jonju",
+   "Reġjun tan-Nofsinhar tal-Eġew"
+  ],
+  "nb": [
+   "Athos",
+   "Attikí region",
+   "De joniske øyer",
+   "Epirus",
+   "Nordlige egeiske øyer",
+   "Peloponnes",
+   "Sentral-Hellas",
+   "Sentral-Makedonia",
+   "Sørlige egeiske øyer",
+   "Thessalia",
+   "Vest-Hellas",
+   "Vest-Makedonia",
+   "Øst-Makedonia og Thrakia"
+  ],
+  "nl": [
+   "Attica",
+   "Centraal-Griekenland",
+   "Centraal-Macedonië",
+   "Epirus",
+   "Ionische eilanden",
+   "Kreta",
+   "Monastieke gemeenschap van de Heilige Berg",
+   "Noord-Egeïsche Eilanden",
+   "Oost-Macedonië en Thracië",
+   "Peloponnesos",
+   "Thessalië",
+   "West-Griekenland",
+   "West-Macedonië",
+   "Zuid-Egeïsche Eilanden"
+  ],
+  "pl": [
+   "Athos",
+   "Epir",
+   "Region Attyka",
+   "Region Grecja Zachodnia",
+   "Region Grecja Środkowa",
+   "Region Kreta",
+   "Region Macedonia Wschodnia i Tracja",
+   "Region Macedonia Zachodnia",
+   "Region Macedonia Środkowa",
+   "Region Peloponez",
+   "Region Tesalia",
+   "Region Wyspy Egejskie Południowe",
+   "Region Wyspy Egejskie Północne",
+   "Region Wyspy Jońskie"
+  ],
+  "pt": [
+   "Creta",
+   "Egeu Meridional",
+   "Egeu Setentrional",
+   "Epiro",
+   "Grécia Central",
+   "Grécia Ocidental",
+   "Ilhas Jónicas",
+   "Macedônia Central",
+   "Macedônia Ocidental",
+   "Macedônia Oriental e Trácia",
+   "Periferia da Tessália",
+   "Região Attica",
+   "Região de Peloponnes"
+  ],
+  "ro": [
+   "Attica",
+   "Comunitatea Monastică a Muntelui Athos",
+   "Creta",
+   "Egeea de Nord",
+   "Egeea de Sud",
+   "Epir",
+   "Grecia Centrală",
+   "Grecia de Vest",
+   "Insulele Ionice",
+   "Macedonia Centrală",
+   "Macedonia de Est și Tracia",
+   "Macedonia de Vest",
+   "Peloponez",
+   "Tesalia"
+  ],
+  "ru": [
+   "Айон-Орос",
+   "Аттика",
+   "Восточная Македония и Фракия",
+   "Западная Греция",
+   "Западная Македония",
+   "Ионические острова",
+   "Крит",
+   "Пелопоннес",
+   "Северные Эгейские острова",
+   "Фессалия",
+   "Центральная Греция",
+   "Центральная Македония",
+   "Эпир",
+   "Южные Эгейские острова"
+  ],
+  "si": [
+   "අට්ටිකා කලාපය",
+   "උතුරු එයිජියන් කලාපය",
+   "එපිරස් කලාපය",
+   "දකුණු අයිජියන්",
+   "නැගෙනහිර මැසිඩෝනියා සහ ත්රේස්",
+   "පෙලොපොනිස් කලාපය",
+   "බටහිර මැසිඩෝනියා පළාත",
+   "මධ්‍යම මැසිඩෝනියා පළාත",
+   "වෙස්ට් ග්‍රීස් කලාපය"
+  ],
+  "sk": [
+   "Atika",
+   "Epirus",
+   "Kréta (región)",
+   "Stredná Makedónia",
+   "Tesália",
+   "Východná Makedónia a Trácia",
+   "Západná Makedónia",
+   "Západné Grécko"
+  ],
+  "sl": [
+   "Atika",
+   "Epir",
+   "Jonski otoki",
+   "Južnoegejska regija",
+   "Kreta",
+   "Peloponez",
+   "Severnoegejska regija",
+   "Srednja Grčija",
+   "Srednja Makedonija",
+   "Tesalija",
+   "Vzhodna Makedonija in Trakija",
+   "Zahodna Grčija",
+   "Zahodna Makedonija",
+   "samostanska skupnost gore Atos"
+  ],
+  "sq": [
+   "Atika",
+   "Egjeu Jugor",
+   "Egjeu Verior",
+   "Epiri",
+   "Greqia Qendrore",
+   "Ishujt e Jonit",
+   "Maqedonia Lindore dhe Thrakia",
+   "Maqedonia Perëndimore",
+   "Maqedonia Qendrore",
+   "Thesali"
+  ],
+  "sr": [
+   "Периферија Јонска острва",
+   "Периферија Јужни Егеј",
+   "Периферија Атика",
+   "Периферија Епир",
+   "Периферија Западна Грчка",
+   "Периферија Западна Македонија",
+   "Периферија Источна Македонија и Тракија",
+   "Периферија Крит",
+   "Периферија Пелопонез",
+   "Периферија Северни Егеј",
+   "Периферија Средишња Грчка",
+   "Периферија Средишња Македонија",
+   "Периферија Тесалија"
+  ],
+  "sv": [
+   "Attika",
+   "Epirus",
+   "Grekiska fastlandet",
+   "Kreta",
+   "Mellersta Makedonien",
+   "Nordegeiska öarna",
+   "Peloponnesos",
+   "Sydegeiska öarna",
+   "Thessalien",
+   "Västra Grekland",
+   "Västra Makedonien",
+   "Östra Makedonien och Thrakien"
+  ],
+  "sw": [
+   "jumuiya ya watawa ya Mlima Athos"
+  ],
+  "ta": [
+   "அட்டிகா பகுதி",
+   "எபிரோஸ் பகுதி",
+   "கிழக்கு மாசிடோனியா அண்ட் த்ராஸ்",
+   "சென்ட்ரல் மாசிடோனியா பகுதி",
+   "தெசலி",
+   "தெற்கு ஏஜென்",
+   "பெலோபொன்னெஸ் பகுதி",
+   "மேற்கு கிரீஸ் பகுதி",
+   "மேற்கு மாசிடோனியா பகுதி",
+   "வடக்கு ஏகன் பகுதி"
+  ],
+  "te": [
+   "అట్టికా ప్రాంతం",
+   "ఉత్తర ఏజియన్ ప్రాంతం",
+   "ఎపిరస్ ప్రాంతం",
+   "తూర్పు మెసడోనియా మరియు త్రేస్",
+   "దక్షిణ ఆగియాన్",
+   "పశ్చిమ గ్రీస్ ప్రాంతం",
+   "పశ్చిమ మెసిడోనియా ప్రాంతం",
+   "పెలెపోనెసీ ప్రాంతం",
+   "సెంట్రల్ మాసెడోనియా ప్రాంతం"
+  ],
+  "tg": [
+   "Мақдунияи Марказӣ",
+   "Юнони Ғарбӣ"
+  ],
+  "th": [
+   "มาซิโดเนียตะวันออกและเทรซ",
+   "มาเกโดเนียกลาง",
+   "อิไพรัส",
+   "อีเจียนเหนือ",
+   "เซาร์ทอีเจียน",
+   "เวส มาซิโดเนีย",
+   "เวสเทิร์กรีซ",
+   "แคว้นกรีซกลาง",
+   "แคว้นเพโลพอนนีส",
+   "แคว้นแอตติกา"
+  ],
+  "tr": [
+   "Attika",
+   "Batı Makedonya",
+   "Batı Yunanistan",
+   "Doğu Makedonya ve Trakya",
+   "Epir",
+   "Güney Ege",
+   "Kuzey Ege",
+   "Mora",
+   "Orta Makedonya",
+   "Orta Yunanistan",
+   "Teselya",
+   "İyonya Adaları"
+  ],
+  "tt": [
+   "Афон тавы кәшишханәләре автоном территориясе",
+   "Ионик утраулары",
+   "Крит төбәге",
+   "Көнбатыш Греция",
+   "Көнбатыш Македония",
+   "Көнчыгыш Македония һәм Фракия",
+   "Көньяк Эгей утраулары",
+   "Төньяк Эгей утраулары",
+   "Үзәк Греция",
+   "Үзәк Македония"
+  ],
+  "uk": [
+   "Іонічні острови",
+   "Айон-Орос",
+   "Аттика",
+   "Епір",
+   "Західна Греція",
+   "Західна Македонія",
+   "Крит",
+   "Пелопоннес",
+   "Південні Егейські острови",
+   "Північні Егейські острови",
+   "Східна Македонія і Фракія",
+   "Фессалія",
+   "Центральна Греція",
+   "Центральна Македонія"
+  ],
+  "ur": [
+   "اتیکا",
+   "اپیروس",
+   "ایونی جزائر",
+   "تھیسالی",
+   "جنوبی ایجیئن",
+   "شمالی ایجیئن",
+   "مشرقی مقدونیہ اور تھریس",
+   "مغربی مقدونیہ",
+   "مغربی یونان",
+   "وسطی مقدونیہ",
+   "وسطی یونان",
+   "پیلوپونیز"
+  ],
+  "uz": [
+   "Peloponnese"
+  ],
+  "vi": [
+   "Aghio Oros",
+   "Bắc Aegea",
+   "Epirus",
+   "Khu vực Attica",
+   "Khu vực Peloponnese",
+   "Nam Aegea",
+   "Thessalía",
+   "Trung Hy Lạp",
+   "Trung Macedonia",
+   "Tây Hy Lạp",
+   "Tây Macedonia",
+   "Đông Macedonia và Thrace"
+  ],
+  "zh": [
+   "东马其顿和色雷斯大区",
+   "中希腊大区",
+   "中希臘大區",
+   "中馬其頓大區",
+   "中马其顿大区",
+   "伊奥尼亚群岛大区",
+   "伊庇魯斯大區",
+   "伊庇鲁斯大区",
+   "伯罗奔尼撒大区",
+   "伯羅奔尼撒大區",
+   "克里特大区",
+   "克里特大區",
+   "北愛琴大區",
+   "北爱琴大区",
+   "南愛琴大區",
+   "南爱琴大区",
+   "東馬其頓和色雷斯大區",
+   "聖山",
+   "色萨利大区",
+   "西希腊大区",
+   "西希臘大區",
+   "西馬其頓大區",
+   "西马其顿大区",
+   "阿提卡大区"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Athene",
+   "Heraklion",
+   "Kalamata",
+   "Piraeus",
+   "Rhodosstad",
+   "Thessaloniki"
+  ],
+  "am": [
+   "ሄራክልዮን",
+   "አቴና"
+  ],
+  "ar": [
+   "آغيوس ديمتريوس",
+   "أثينا",
+   "أغيا باراسكيفي",
+   "ألكسندروبولي",
+   "باليو فاليرو",
+   "بتراس",
+   "بيرايوس",
+   "بيريستيري",
+   "تريكالا",
+   "خالاندري",
+   "خانية",
+   "خلقيس",
+   "رودس",
+   "سالونيك",
+   "سيرس",
+   "غليفاذا",
+   "فولوس",
+   "قوالة",
+   "كاتريني",
+   "كالاماتا",
+   "كاليثيا",
+   "كاندية",
+   "كسانثي",
+   "كوريذالوس",
+   "لاريسا",
+   "ماروسي",
+   "نيا إيونيا",
+   "نيكايا",
+   "يوانينا"
+  ],
+  "ay": [
+   "Athina"
+  ],
+  "az": [
+   "Afina",
+   "Dədəağac",
+   "Kalamata",
+   "Kavala",
+   "Kаterini",
+   "Larisa",
+   "Patras",
+   "Pirey",
+   "Rodos",
+   "Saloniki",
+   "Xalkida",
+   "Yanina",
+   "İraklion"
+  ],
+  "be": [
+   "Іракліян",
+   "Афіны",
+   "Волас",
+   "Кавала",
+   "Каламата",
+   "Катэрыні",
+   "Ксанты",
+   "Ларыса",
+   "Патры",
+   "Пірэй",
+   "Родас",
+   "Салонікі",
+   "Серэ",
+   "Трыкала",
+   "Халкіда",
+   "Ханья",
+   "Яніна"
+  ],
+  "bg": [
+   "Агиос Димитриос",
+   "Агия Параскеви (Атина)",
+   "Атина",
+   "Волос",
+   "Глифада",
+   "Дедеагач",
+   "Ираклио",
+   "Кавала",
+   "Каламата",
+   "Калитеа",
+   "Катерини",
+   "Коридалос",
+   "Ксанти",
+   "Лариса",
+   "Маруси",
+   "Неа Йония",
+   "Никея",
+   "Палео Фалиро",
+   "Патра",
+   "Перистери",
+   "Пирея",
+   "Родос",
+   "Солун",
+   "Сяр",
+   "Трикала",
+   "Халандри",
+   "Халкида",
+   "Ханя",
+   "Янина"
+  ],
+  "bn": [
+   "অ্যাথেন্স",
+   "আলেক্সান্দ্রপলি",
+   "ইওয়ান্নিনা",
+   "কাটেরিনি",
+   "কাভালা",
+   "কালা্মাথা",
+   "কাল্লিথিয়া",
+   "গ্লাইফেদা",
+   "চালান্দ্রি",
+   "চাল্কিডা",
+   "জ্যান্থি",
+   "ত্রিকালা",
+   "থেসালোনিকি",
+   "পাত্রা",
+   "পিরেয়াস",
+   "পেরিস্তেরি",
+   "ভোলোস",
+   "রোডস",
+   "ল্যারিসা",
+   "সেররেস",
+   "হানিয়া",
+   "হেরাক্লিওন"
+  ],
+  "bo": [
+   "ཨ་ཐེན།"
+  ],
+  "bs": [
+   "Atina",
+   "Kalamata",
+   "Larisa",
+   "Solun"
+  ],
+  "ca": [
+   "Agia Paraskeví",
+   "Alexandrúpoli",
+   "Atenes",
+   "Calamata",
+   "Calcis",
+   "Càndia",
+   "El Pireu",
+   "Glifada",
+   "Ioànnina",
+   "Kal·lithea",
+   "Kateríni",
+   "Kavala",
+   "Khanià",
+   "Larisa",
+   "Marussi",
+   "Municipalitat del Pireu",
+   "Nikea",
+   "Néa Ionía",
+   "Palaio Faliro",
+   "Patres",
+   "Peristeri",
+   "Rodes",
+   "Serres",
+   "Tessalònica",
+   "Trícala",
+   "Volos",
+   "Xanthi"
+  ],
+  "ckb": [
+   "ئەتینا",
+   "سەلانیک"
+  ],
+  "cs": [
+   "Alexandrupoli",
+   "Athény",
+   "Chalkis",
+   "Chania",
+   "Ioánnina",
+   "Iraklio",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Larisa",
+   "Patra",
+   "Peristeri",
+   "Pireus",
+   "Rhodos",
+   "Serres",
+   "Soluň",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "cy": [
+   "Athen",
+   "Bwrdeistref Piraeus",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Katerini",
+   "Lárisa",
+   "Marousi",
+   "Palaio Faliro",
+   "Patras",
+   "Piraeus",
+   "Rhodes",
+   "Thessaloníci"
+  ],
+  "da": [
+   "Alexandroupoli",
+   "Athen",
+   "Chalandri",
+   "Chalkida",
+   "Chania",
+   "Glifada",
+   "Ioannina",
+   "Iraklio",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Larisa",
+   "Marousi",
+   "Paleó Fáliro",
+   "Patras",
+   "Peristeri",
+   "Piræus",
+   "Rhodos",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "de": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Alexandroupoli",
+   "Athen",
+   "Chalandri",
+   "Chalkida",
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallos",
+   "Larisa",
+   "Marousi",
+   "Nea Ionia",
+   "Nikea",
+   "Paleo Faliro",
+   "Patras",
+   "Peristeri",
+   "Pireas",
+   "Piräus",
+   "Rhodos",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "el": [
+   "Άγιος Δημήτριος Αττικής",
+   "Αγία Παρασκευή Αττικής",
+   "Αθήνα",
+   "Αλεξανδρούπολη",
+   "Βόλος",
+   "Γλυφάδα",
+   "Δήμος Πειραιά",
+   "Ηράκλειο",
+   "Θεσσαλονίκη",
+   "Ιωάννινα",
+   "Καβάλα",
+   "Καλαμάτα",
+   "Καλλιθέα Αττικής",
+   "Κατερίνη",
+   "Κορυδαλλός Αττικής",
+   "Λάρισα",
+   "Μαρούσι",
+   "Νέα Ιωνία Αττικής",
+   "Νίκαια Αττικής",
+   "Ξάνθη",
+   "Πάτρα",
+   "Παλαιό Φάληρο",
+   "Πειραιάς",
+   "Περιστέρι Αττικής",
+   "Ρόδος",
+   "Σέρρες",
+   "Τρίκαλα",
+   "Χαλάνδρι",
+   "Χαλκίδα",
+   "Χανιά"
+  ],
+  "en": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Alexandroupolis",
+   "Athens",
+   "Chalandri",
+   "Chalcis",
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallos",
+   "Larissa",
+   "Marousi",
+   "Nea Ionia",
+   "Nikaia",
+   "Palaio Faliro",
+   "Patras",
+   "Peristeri",
+   "Piraeus",
+   "Piraeus Municipality",
+   "Rhodes",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "eo": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Aleksandropolo",
+   "Ateno",
+   "Glifada",
+   "Ioanino",
+   "Iraklio",
+   "Kalamata",
+   "Kalitea",
+   "Katerini",
+   "Kavala",
+   "Lariso",
+   "Marusi",
+   "Nea Ionia",
+   "Palaio Faliro",
+   "Patraso",
+   "Peristeri",
+   "Pireo",
+   "Rodoso",
+   "Seres",
+   "Tesaloniko",
+   "Trikalo",
+   "Voloso",
+   "Ĥalandri",
+   "Ĥalkido",
+   "Ĥanio"
+  ],
+  "es": [
+   "Agios Dimitrios",
+   "Alejandrópolis",
+   "Atenas",
+   "Calcis",
+   "El Pireo",
+   "Falero",
+   "Glyfada",
+   "Heraclión",
+   "Ioánina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "La Canea",
+   "Lárisa",
+   "Marusi",
+   "Nea Ionia",
+   "Níkea",
+   "Patras",
+   "Peristeri",
+   "Rodas",
+   "Salónica",
+   "Serres",
+   "Trikala",
+   "Volos",
+   "Xánthi"
+  ],
+  "et": [
+   "Alexandroúpoli",
+   "Ateena",
+   "Chalkída",
+   "Chaniá",
+   "Ioánnina",
+   "Irákleio",
+   "Kalamáta",
+   "Kateríni",
+   "Kavála",
+   "Lárisa",
+   "Níkaia",
+   "Pireus",
+   "Pátra",
+   "Rhodos",
+   "Thessaloníki",
+   "Tríkala",
+   "Vólos",
+   "Xánthi"
+  ],
+  "eu": [
+   "Alexandroupoli",
+   "Atenas",
+   "Glyfada",
+   "Heraklion",
+   "Ioanina",
+   "Kalamata",
+   "Kalkis",
+   "Kanea",
+   "Katerini",
+   "Kavala",
+   "Larisa",
+   "Patras",
+   "Peristeri",
+   "Pireo",
+   "Rodas",
+   "Serres",
+   "Tesalonika",
+   "Trikala",
+   "Volos",
+   "Xanti"
+  ],
+  "fa": [
+   "آتن",
+   "آژیوس دیمیتریوس",
+   "آیه باراسکوی",
+   "الکساندروپولیس",
+   "تریکالا",
+   "خانیا",
+   "رودس",
+   "زانتی",
+   "سالونیک",
+   "سرس",
+   "لاریسا",
+   "ماروسی",
+   "نئایونیا",
+   "نیکایا",
+   "هراکلیون",
+   "ولس",
+   "پاتراس",
+   "پالئو فالیرو",
+   "پریستری",
+   "پیره",
+   "کاترینی",
+   "کالاماتا",
+   "کالاندری",
+   "کالسیس",
+   "کالیته‌آ",
+   "کاوالا",
+   "کوریدالوس",
+   "گلیفادا",
+   "یوآنینا"
+  ],
+  "fi": [
+   "Agía Paraskeví",
+   "Alexandroúpoli",
+   "Amaroúsio",
+   "Ateena",
+   "Chalkída",
+   "Chalándri",
+   "Glyfáda",
+   "Hania",
+   "Ioannina",
+   "Iraklion",
+   "Kalamáta",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallós",
+   "Larissa",
+   "Néa Ionía",
+   "Níkaia",
+   "Palaió Fáliro",
+   "Patras",
+   "Peristeri",
+   "Pireus",
+   "Ródos",
+   "Sérres",
+   "Thessaloniki",
+   "Tríkala",
+   "Volos",
+   "Xánthi",
+   "Ágios Dimítrios"
+  ],
+  "fo": [
+   "Athen",
+   "Larisa",
+   "Thessaloniki"
+  ],
+  "fr": [
+   "Agía Paraskeví",
+   "Alexandroúpoli",
+   "Athènes",
+   "Chalcis",
+   "Chalándri",
+   "Glyfáda",
+   "Héraklion",
+   "Ioánnina",
+   "Kalamáta",
+   "Kallithéa",
+   "Kateríni",
+   "Kavála",
+   "Korydallós",
+   "La Canée",
+   "Le Pirée",
+   "Lárissa",
+   "Maroússi",
+   "Néa Ionía",
+   "Níkea",
+   "Paleó Fáliro",
+   "Patras",
+   "Peristéri",
+   "Rhodes",
+   "Serrès",
+   "Thessalonique",
+   "Tríkala",
+   "Vólos",
+   "Xánthi",
+   "dème du Pirée",
+   "Ágios Dimítrios"
+  ],
+  "ga": [
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Larissa",
+   "Marousi",
+   "Patras",
+   "Peristeri",
+   "Piréas",
+   "Teasaloinicé",
+   "an Aithin"
+  ],
+  "gl": [
+   "Atenas",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Lárisa",
+   "Marousi",
+   "Nikaia",
+   "O Pireo",
+   "Patras",
+   "Rodas",
+   "Tesalónica"
+  ],
+  "gn": [
+   "Atena"
+  ],
+  "gu": [
+   "એથેન્સ",
+   "એલેક્ઝાન્ડ્રૉપોલી",
+   "કલામાટ",
+   "કલિથિયા",
+   "કાટેરિનિ",
+   "કાવાલા",
+   "ગ્લાઈફાડા",
+   "ચલ્કીડા",
+   "ચાનિયા",
+   "ચાલન્દ્રી",
+   "જેન્થિક",
+   "ટ્રીકલા",
+   "થેસાલોનિકી",
+   "પાટ્રસ",
+   "પિરાઈસ",
+   "પેરિસ્ટેરી",
+   "યોઆનીના",
+   "રોડ્સ",
+   "લેરિસા",
+   "વોલોસ",
+   "સેરેસ",
+   "હેરાક્લિયોન"
+  ],
+  "ha": [
+   "Athens"
+  ],
+  "he": [
+   "אלכסנדרופולי",
+   "אתונה",
+   "גליפאדה",
+   "הרקליון",
+   "וולוס",
+   "חאניה",
+   "טריקלה",
+   "יואנינה",
+   "כלקיס",
+   "לאריסה",
+   "מארוסי",
+   "ניקאיה",
+   "סלוניקי",
+   "סרס",
+   "פטרס",
+   "פיראוס",
+   "פריסטרי",
+   "קוואלה",
+   "קורידלוס",
+   "קליתאה",
+   "קלמטה",
+   "קסנתי",
+   "קתריני",
+   "רודוס"
+  ],
+  "hi": [
+   "अलेसांद्रोणपोळी",
+   "आया पारास्केवी",
+   "आयोस दिमित्रियोस",
+   "एथेंस",
+   "कटेरिनि",
+   "कला माता",
+   "कल्लीथिया",
+   "कावाला",
+   "कैलेंद्री",
+   "कोरिडालोस",
+   "खानिया",
+   "खाल्किस",
+   "ग्लिफ़ादा",
+   "ज़ानथी",
+   "त्रिकाला",
+   "थेसालोनिकी",
+   "निकाया",
+   "नेआ योनिया",
+   "पात्रा",
+   "पालेओ फ़ालिरो",
+   "पिरियस नगरपालिका",
+   "पेरिस्टरी",
+   "पेरेउस",
+   "मारूसी",
+   "योआनिना",
+   "रोड्स",
+   "लारिसा",
+   "वोलोस",
+   "सेर्रेस",
+   "हेराक्लेयोन"
+  ],
+  "hr": [
+   "Aleksandropoli",
+   "Atena",
+   "Halkida",
+   "Heraklion",
+   "Janjina",
+   "Kalamata",
+   "Katerini",
+   "Kavala",
+   "Khania",
+   "Ksanti",
+   "Larisa",
+   "Patras",
+   "Peristeri",
+   "Pirej",
+   "Rodos",
+   "Ser",
+   "Solun",
+   "Trikala",
+   "Volos"
+  ],
+  "ht": [
+   "Atèn"
+  ],
+  "hu": [
+   "Ajía Paraszkeví",
+   "Alexandrúpoli",
+   "Athén",
+   "Glifáda",
+   "Halkída",
+   "Halándri",
+   "Haniá",
+   "Iráklio",
+   "Joánina",
+   "Kalamáta",
+   "Kalithéa",
+   "Kateríni",
+   "Kavála",
+   "Koridalósz",
+   "Lárisza",
+   "Marúszi",
+   "Néa Jonía",
+   "Níkea",
+   "Paleó Fáliro",
+   "Perisztéri",
+   "Pireusz",
+   "Pátra",
+   "Rodosz",
+   "Szaloniki",
+   "Széresz",
+   "Tríkala",
+   "Vólosz",
+   "Xánthi",
+   "Ájiosz Dimítriosz"
+  ],
+  "hy": [
+   "Աթենք",
+   "Ալեքսանդրուպոլիս",
+   "Ամարուսիոն",
+   "Այա Պարասկևի",
+   "Այոս-Դիմիտրիոս",
+   "Գլիֆադա",
+   "Լարիսա",
+   "Խալանդրիոն",
+   "Խալկիդա",
+   "Խանյա",
+   "Կալամատա",
+   "Կալիտեյա",
+   "Կավալա",
+   "Կատերինի",
+   "Հերակլիոն",
+   "Հռոդոս",
+   "Յանինա",
+   "Նեա-Իոնիա",
+   "Նիկեա",
+   "Պալաիո Ֆալիրո",
+   "Պատրաս",
+   "Պերիստերիոն",
+   "Պիրեյոս",
+   "Սալոնիկ",
+   "Սերես",
+   "Վոլոս",
+   "Տրիկալա",
+   "Քսանթի"
+  ],
+  "id": [
+   "Alexandroupoli",
+   "Athena",
+   "Chalandri",
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Khalkis",
+   "Larissa",
+   "Patras",
+   "Peristeri",
+   "Piraeus",
+   "Rodos",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "ig": [
+   "Atens"
+  ],
+  "is": [
+   "Aþena",
+   "Jóannína",
+   "Katerini",
+   "Larissa",
+   "Patras",
+   "Serres",
+   "Þessaloníka"
+  ],
+  "it": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Alessandropoli",
+   "Amarousio",
+   "Atene",
+   "Calamata",
+   "Calcide",
+   "Candia",
+   "Chalandri",
+   "Giannina",
+   "Glifada",
+   "Il Pireo",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallos",
+   "La Canea",
+   "Larissa",
+   "Nea Ionia",
+   "Nikaia",
+   "Patrasso",
+   "Peristeri",
+   "Rodi",
+   "Salonicco",
+   "Serres",
+   "Trikala",
+   "Vecchio Falero",
+   "Volo",
+   "Xanthi"
+  ],
+  "ja": [
+   "アギア・パラスカヴィ",
+   "アギオス・ディミトリオス",
+   "アテネ",
+   "アレクサンドルーポリ",
+   "イラクリオン",
+   "カテリーニ",
+   "カラマタ",
+   "カリセア",
+   "カヴァラ",
+   "クサンティ",
+   "グリファダ",
+   "コリダロス",
+   "セレス",
+   "テッサロニキ",
+   "トリカラ",
+   "ニカイア （自治体）",
+   "ネア・イオニア",
+   "ハニア",
+   "ハランドリ",
+   "ハルキス",
+   "パトラ",
+   "パライオ・ファリロ",
+   "ピレウス",
+   "ペリステーリ",
+   "マルーシ",
+   "ヨアニナ",
+   "ラリサ",
+   "ロドス",
+   "ヴォロス"
+  ],
+  "ka": [
+   "ათენი",
+   "ალექსანდრუპოლისი",
+   "ვოლოსი",
+   "იანინა",
+   "კავალა",
+   "კალამე",
+   "კატერინი",
+   "ლარისა",
+   "პატრა",
+   "პირეოსი",
+   "როდოსი",
+   "სალონიკი",
+   "ქალკიდა",
+   "ხანია",
+   "ჰერაკლიონი"
+  ],
+  "kk": [
+   "Афина",
+   "Ираклион",
+   "Патры",
+   "Пирей",
+   "Салоники"
+  ],
+  "kn": [
+   "ಅಥೆನ್ಸ್",
+   "ಅಯೋನ್ನಿಯ",
+   "ಅಲೆಕ್ಸಾಂಡ್ರೌಪೊಲಿ",
+   "ಕಲಾಮತಾ",
+   "ಕಲ್ಲಿಥಿಯಾ",
+   "ಕವಾಲ",
+   "ಕ್ಯಾಟೆರಿನಿ",
+   "ಕ್ಸಾಂತಿ",
+   "ಗ್ಲೈಫಡಾ",
+   "ಚಳಂದ್ರಿ",
+   "ಚಾಲ್ಕಿಡಾ",
+   "ಚೇನಿಯಾ",
+   "ತ್ರಿಕಾಲ",
+   "ಥೆಸ್ಸಲೋನಿಕಿ",
+   "ಪತ್ರಾಸ್",
+   "ಪಿರಾಯಸ್",
+   "ಪೆರಿಸ್ಟರಿ",
+   "ರೋಹ್ಡ್ಸ್",
+   "ಲಾರಿಸ್ಸ",
+   "ವೋಲೋಸ್",
+   "ಸರ್ರೆಸ್",
+   "ಹೆರಕ್ಲಿಯೋನ್"
+  ],
+  "ko": [
+   "글리파다",
+   "라리사",
+   "로도스",
+   "마루시",
+   "볼로스",
+   "세레스",
+   "아요스디미트리오스",
+   "아테네",
+   "알렉산드루폴리",
+   "이라클리오",
+   "이오안니나",
+   "찰라이니",
+   "카발라",
+   "카테리니",
+   "칼라마타",
+   "칼리테아",
+   "크산티",
+   "테살로니키",
+   "트리칼라",
+   "파트라",
+   "페리스테리",
+   "피레아스",
+   "하니아",
+   "할키스"
+  ],
+  "ku": [
+   "Atîna",
+   "Ioannina",
+   "Selanîk"
+  ],
+  "ky": [
+   "Афины",
+   "Лариса шаары",
+   "Салоники"
+  ],
+  "lb": [
+   "Athen",
+   "Chania",
+   "Ioannina",
+   "Iraklio",
+   "Patras",
+   "Piräus",
+   "Thessaloniki"
+  ],
+  "lo": [
+   "ເອເທນ"
+  ],
+  "lt": [
+   "Aleksandrupolis",
+   "Amarusijas",
+   "Atėnai",
+   "Chalandris",
+   "Chalkidė",
+   "Chanija",
+   "Glifada",
+   "Heraklionas",
+   "Janina",
+   "Kalamata",
+   "Kalitėja",
+   "Katerinė",
+   "Kavala",
+   "Koridalas",
+   "Ksantė",
+   "Larisa",
+   "Nikėja",
+   "Patrai",
+   "Peristerijas",
+   "Pirėjas",
+   "Rodas",
+   "Salonikai",
+   "Senasis Faliras",
+   "Serės",
+   "Trikala",
+   "Volas"
+  ],
+  "lv": [
+   "Aleksadrupole",
+   "Atēnas",
+   "Glifada",
+   "Halandri",
+   "Hanija",
+   "Iraklija",
+   "Joannina",
+   "Kalamata",
+   "Kaliteja",
+   "Katerine",
+   "Kavala",
+   "Ksante",
+   "Larisa",
+   "Patra",
+   "Peristeri",
+   "Pireja",
+   "Roda",
+   "Saloniki",
+   "Seres",
+   "Trikala",
+   "Vola",
+   "Čalkida"
+  ],
+  "mg": [
+   "Athens",
+   "Patrasy",
+   "Rodas",
+   "Tesalonika"
+  ],
+  "mi": [
+   "Ātene"
+  ],
+  "mk": [
+   "Јанина",
+   "Атина",
+   "Волос",
+   "Дедеагач",
+   "Ираклион",
+   "Кавала",
+   "Каламата",
+   "Катерина",
+   "Лариса",
+   "Патра",
+   "Пиреј",
+   "Родос",
+   "Сер",
+   "Скеча",
+   "Солун",
+   "Трикала",
+   "Халкида",
+   "Хања"
+  ],
+  "ml": [
+   "ഏതൻസ്‌",
+   "തെസ്സലോനികി",
+   "റോഡ്സ്",
+   "ലാറിസ"
+  ],
+  "mn": [
+   "Афин",
+   "Ираклион",
+   "Лариса",
+   "Патра",
+   "Пирей",
+   "Салоники"
+  ],
+  "mr": [
+   "अथेन्स",
+   "अलेक्सान्द्रापॉली",
+   "कलामाता",
+   "काटेरिनी",
+   "कालिथीया",
+   "कॅवला",
+   "क्झानथाय",
+   "ग्लाफीदा",
+   "चंलाँड्री",
+   "चाल्किडा",
+   "चेनीया",
+   "ट्रीकला",
+   "थेसालोनिकी",
+   "पात्रा",
+   "पीरेअस",
+   "पेरिस्टरी",
+   "रोड्स",
+   "लरिसा",
+   "लोयोनीना",
+   "वॉलोस",
+   "सेरेस",
+   "हेराक्लायं"
+  ],
+  "ms": [
+   "Alexandroupoli",
+   "Athens",
+   "Chalandri",
+   "Chalkida",
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Larissa",
+   "Patras",
+   "Peristeri",
+   "Piraeus",
+   "Rhodes",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "mt": [
+   "Ateni",
+   "Patras",
+   "Piraeus",
+   "Rodi",
+   "Thessaloniki"
+  ],
+  "my": [
+   "အေသင်မြို့"
+  ],
+  "nb": [
+   "Alexandroupolis",
+   "Athen",
+   "Chalandri",
+   "Glyfada",
+   "Ioánnina",
+   "Iraklio",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Khalkis",
+   "Khania",
+   "Larisa",
+   "Néa Ionía",
+   "Palaio Faliro",
+   "Patras",
+   "Peristeri",
+   "Pireus",
+   "Rhodos",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "ne": [
+   "एथेन्स",
+   "पात्रास"
+  ],
+  "nl": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Alexandroupolis",
+   "Amarousio",
+   "Athene",
+   "Chalandri",
+   "Chalkis",
+   "Chania",
+   "Glyfada",
+   "Ioannina",
+   "Iraklion",
+   "Kalamáta",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallos",
+   "Larissa",
+   "Nea Ionia",
+   "Nikaia",
+   "Patras",
+   "Peristeri",
+   "Phalerum",
+   "Piraeus",
+   "Rodos",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "pa": [
+   "ਐਥਨਜ਼"
+  ],
+  "pl": [
+   "Ajia Paraskiewi",
+   "Ajos Dimitrios",
+   "Aleksandropolis",
+   "Ateny",
+   "Chalandri",
+   "Chalkida",
+   "Chania",
+   "Glifada",
+   "Heraklion",
+   "Janina",
+   "Kalamata",
+   "Kalitea",
+   "Katerini",
+   "Kawala",
+   "Koridalos",
+   "Ksanti",
+   "Larisa",
+   "Marusi",
+   "Nea Jonia",
+   "Nikiea",
+   "Paleo Faliro",
+   "Patras",
+   "Peristeri",
+   "Pireus",
+   "Rodos",
+   "Saloniki",
+   "Seres",
+   "Trikala",
+   "Wolos"
+  ],
+  "ps": [
+   "آتن",
+   "پیرایوس"
+  ],
+  "pt": [
+   "Agios Dimitrios",
+   "Alexandrópolis",
+   "Atenas",
+   "Cavala",
+   "Chania",
+   "Cálcis",
+   "Glyfáda",
+   "Heraclião",
+   "Janina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Lárissa",
+   "Marusi",
+   "Nea Ionia",
+   "Peristeri",
+   "Phalerum",
+   "Pireu",
+   "Pátras",
+   "Rodes",
+   "Salonica",
+   "Salônica",
+   "Serres",
+   "Trícala",
+   "Vólos",
+   "Xanti"
+  ],
+  "qu": [
+   "Athina"
+  ],
+  "ro": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Alexandroupolis",
+   "Amarousion",
+   "Atena",
+   "Chalandrion",
+   "Chalkis",
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallos",
+   "Larisa",
+   "Nea Ionia",
+   "Nikaia",
+   "Palaion Faliron",
+   "Patras",
+   "Peristerion",
+   "Pireu",
+   "Rodos",
+   "Salonic",
+   "Serres",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "ru": [
+   "Айия-Параскеви",
+   "Айос-Димитриос",
+   "Александруполис",
+   "Амарусион",
+   "Афины",
+   "Волос",
+   "Глифада",
+   "Ираклион",
+   "Кавала",
+   "Каламата",
+   "Калитея",
+   "Катерини",
+   "Коридалос",
+   "Ксанти",
+   "Лариса",
+   "Неа-Иония",
+   "Никея",
+   "Палеон-Фалирон",
+   "Патры",
+   "Перистерион",
+   "Пирей",
+   "Родос",
+   "Салоники",
+   "Сере",
+   "Трикала",
+   "Халандрион",
+   "Халкида",
+   "Ханья",
+   "Янина"
+  ],
+  "sd": [
+   "اٿينس"
+  ],
+  "si": [
+   "ඇතන්ස්",
+   "ඇලෙක්සැන්ඩ්‍රොපෝලි",
+   "කලමාටා",
+   "කවාලා",
+   "ක්සැන්ති",
+   "කැටෙරිනි",
+   "කැලිතියා",
+   "ග්ලිෆාදා",
+   "චනියා",
+   "චලන්ද්‍රි",
+   "චල්කිදා",
+   "ට්‍රිකාලා",
+   "තෙස්සලෝනිකි",
+   "පත්‍රාස්",
+   "පයිරියස්",
+   "පෙරිස්ටේරි",
+   "රෝඩ්ස්",
+   "ලැරිස්සා",
+   "ලෝනිනා",
+   "වොලොස්",
+   "සෙරෙස්",
+   "හෙරාක්ලියොන්"
+  ],
+  "sk": [
+   "Alexandrupoli",
+   "Atény",
+   "Chalkida",
+   "Chania",
+   "Ioannina",
+   "Iraklio",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Larisa",
+   "Patra",
+   "Peristeri",
+   "Pireus",
+   "Rodos",
+   "Serres",
+   "Solún",
+   "Trikala",
+   "Volos"
+  ],
+  "sl": [
+   "Agia Paraskevi",
+   "Alexandroupoli",
+   "Atene",
+   "Halandri",
+   "Halkida",
+   "Hania",
+   "Ioánnina",
+   "Iraklion",
+   "Kalamata",
+   "Kaliteja",
+   "Kavala",
+   "Ksanti",
+   "Larisa",
+   "Marousi",
+   "Nea Jonia",
+   "Nikaia",
+   "Občina Pirej",
+   "Patras",
+   "Peristeri",
+   "Pirej",
+   "Rodos",
+   "Serez",
+   "Solun",
+   "Trikala",
+   "Volos"
+  ],
+  "sm": [
+   "Atenai"
+  ],
+  "sn": [
+   "Athens"
+  ],
+  "so": [
+   "Salaaniik"
+  ],
+  "sq": [
+   "Athina",
+   "Brahami",
+   "Hania",
+   "Iraklioni",
+   "Janina",
+   "Kalkidha",
+   "Kallamata",
+   "Katerini",
+   "Korydallos",
+   "Ksanthi",
+   "Larisa",
+   "Patra",
+   "Pireu",
+   "Selaniku",
+   "Tërhalla",
+   "Volos"
+  ],
+  "sr": [
+   "Јањина",
+   "Александруполис",
+   "Атина",
+   "Аја Параскеви",
+   "Ајос Димитриос",
+   "Волос",
+   "Глифада",
+   "Ираклион",
+   "Кавала",
+   "Каламата",
+   "Калитеа",
+   "Катерини",
+   "Коридалос",
+   "Ксанти",
+   "Лариса",
+   "Маруси",
+   "Неа Јонија",
+   "Никаја",
+   "Палајо Фалиро",
+   "Патра",
+   "Перистери",
+   "Пиреј",
+   "Родос",
+   "Сер",
+   "Солун",
+   "Трикала",
+   "Халандри",
+   "Халкида",
+   "Ханија"
+  ],
+  "sv": [
+   "Agia Paraskevi",
+   "Agios Dimitrios",
+   "Alexandroupolis",
+   "Aten",
+   "Chalkis",
+   "Chania",
+   "Dimos Piraeus",
+   "Glyfáda",
+   "Heraklion",
+   "Ioánnina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Khalándrion",
+   "Korydallos",
+   "Larissa",
+   "Maroúsi",
+   "Néa Ionía",
+   "Níkaia",
+   "Palaió Fáliro",
+   "Patras",
+   "Peristéri",
+   "Pireus",
+   "Rhodos",
+   "Serrai",
+   "Thessaloníki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "sw": [
+   "Athens",
+   "Katerini",
+   "Kavala",
+   "Thesalonike"
+  ],
+  "ta": [
+   "ஆலெஸ்சான்றோபோலி",
+   "ஏதென்ஸ்",
+   "கள்ளிதியா",
+   "காட்டேரினி",
+   "காலாமாடா",
+   "காவாலா",
+   "கிலை பாடா",
+   "சலாண்ட்ரி",
+   "சாங்தி",
+   "சானியா",
+   "சால்கிடா",
+   "சேரெஸ்",
+   "ட்ரிகாளா",
+   "தேசாலோனிக்கி",
+   "பட்ரஸ்",
+   "பிரேயஸ்",
+   "பெரிஸ்டெரி",
+   "ரோட்ஸ்",
+   "லாரிஸா",
+   "லோயோணிநா",
+   "வோலோஸ்",
+   "ஹெராக்ளியன்"
+  ],
+  "te": [
+   "అలెగ్జాండ్రౌపోలి",
+   "ఏథెన్స్",
+   "కలంద్రి",
+   "కల్లితియా",
+   "కవల",
+   "కాటరీని",
+   "కేలమేట",
+   "గ్లైఫాడా",
+   "చనీయా",
+   "ఛాల్కిదా",
+   "జాన్తి",
+   "త్రికాల",
+   "థెస్సలానీకీ",
+   "పిర్యాయుస్",
+   "పెరిస్టరి",
+   "ప్యాట్రస్",
+   "రోడ్స్",
+   "లారిస్సా",
+   "లోన్ నిన",
+   "వోలోస్",
+   "షెర్రెస్",
+   "హెరక్లియాన్"
+  ],
+  "tg": [
+   "Афина",
+   "Лорисо",
+   "Патрас",
+   "Салоникӣ",
+   "Ҳалкида"
+  ],
+  "th": [
+   "กลีฟาดา",
+   "คัลซีส",
+   "คาวาลา",
+   "ชาลานดริ",
+   "ชาเนีย",
+   "ซานติ",
+   "ตริกาลา",
+   "ปาทรัส",
+   "ลาริสซา",
+   "อเล็กซานโดรโพลิส",
+   "ฮีราคลีออน",
+   "เคเทอรินี",
+   "เซอเรส",
+   "เทสซาโลนีกี",
+   "เปริสเทริ",
+   "เอเธนส์",
+   "แคลลิเทเอีย",
+   "แคลามาทา",
+   "โยอานนีนา",
+   "โรดส์",
+   "โวลอส",
+   "ไพรีอัส"
+  ],
+  "tk": [
+   "Afiny"
+  ],
+  "tl": [
+   "Atenas",
+   "Heraklion",
+   "Katerina",
+   "Larisa",
+   "Tesalonica"
+  ],
+  "to": [
+   "ʻAtenisi"
+  ],
+  "tr": [
+   "Atina",
+   "Aya Paraskevi",
+   "Ayos Dimitrios",
+   "Dedeağaç",
+   "Erikdere",
+   "Glyfada",
+   "Halkis",
+   "Hanya",
+   "Hâlâ",
+   "Kalamata",
+   "Kandiye",
+   "Katerin",
+   "Kavala",
+   "Koridallos",
+   "Maruşa",
+   "Nikiye",
+   "Paleon Faliron",
+   "Patras",
+   "Peristeri",
+   "Pire",
+   "Pire belediyesi",
+   "Rodos",
+   "Selanik",
+   "Serez",
+   "Tırhala",
+   "Volos",
+   "Yanya",
+   "Yeni İyonya",
+   "Yenişehir",
+   "İskeçe"
+  ],
+  "tt": [
+   "Афин",
+   "Коридаллос",
+   "Сәләник"
+  ],
+  "ug": [
+   "ئافېنا",
+   "سەلانىك"
+  ],
+  "uk": [
+   "Іракліон",
+   "Айос-Дімітріос",
+   "Александруполіс",
+   "Афіни",
+   "Ая-Параскеві",
+   "Волос",
+   "Гліфада",
+   "Кавала",
+   "Каламата",
+   "Каллітея",
+   "Катеріні",
+   "Корідаллос",
+   "Ксанті",
+   "Лариса",
+   "Марусі",
+   "Неа-Іонія",
+   "Нікея",
+   "Палео-Фаліро",
+   "Патри",
+   "Перістері",
+   "Пірей",
+   "Пірей (ном)",
+   "Родос",
+   "Салоніки",
+   "Сере",
+   "Трикала",
+   "Халандрі",
+   "Халкіда",
+   "Ханья",
+   "Яніна"
+  ],
+  "ur": [
+   "آئیا پاراسکیوی",
+   "آئیوس دیمیتریوس",
+   "الیکساندروپولی",
+   "ایتھنز",
+   "ایراکلیون",
+   "ایونیا",
+   "تریکالا",
+   "تھیسالونیکی",
+   "خالاندری",
+   "خالسیس",
+   "روڈس",
+   "سیرس",
+   "لاریسا",
+   "مارؤسی",
+   "نیا ایونیا",
+   "نیکایا، اتیکا",
+   "ولوس",
+   "پاتراس",
+   "پالائو فالیرو",
+   "پیرایوس",
+   "پیریستیری",
+   "چانیا",
+   "کالاماتا",
+   "کالیتھیا",
+   "کاوالا",
+   "کسانتھی",
+   "کوریدالوس",
+   "کےئٹرینی",
+   "گلیفادا"
+  ],
+  "uz": [
+   "Afina",
+   "Iraklion",
+   "Patra",
+   "Pirey",
+   "Saloniki",
+   "Volos"
+  ],
+  "vi": [
+   "Aghia Paraskevi",
+   "Aghios Dimitrios",
+   "Alexandroupoli",
+   "Athens",
+   "Chalandri",
+   "Chalcis",
+   "Chania",
+   "Glyfada",
+   "Heraklion",
+   "Ioannina",
+   "Kalamata",
+   "Kallithea",
+   "Katerini",
+   "Kavala",
+   "Korydallos",
+   "Larissa",
+   "Marousi",
+   "Nea Ionia",
+   "Paleo Faliro",
+   "Patras",
+   "Peristeri",
+   "Piraeus",
+   "Pireas",
+   "Ródos",
+   "Serres",
+   "Thessaloniki",
+   "Trikala",
+   "Volos",
+   "Xanthi"
+  ],
+  "xh": [
+   "IKaterini"
+  ],
+  "yo": [
+   "Patras",
+   "Tessalonika",
+   "Áténì"
+  ],
+  "zh": [
+   "亚历山德鲁波利斯",
+   "亞歷山德魯波利斯",
+   "伊拉克利翁",
+   "佩里斯特里",
+   "克桑西",
+   "卡利塞亚",
+   "卡利塞亞",
+   "卡拉馬塔",
+   "卡拉马塔",
+   "卡泰里尼",
+   "卡瓦拉",
+   "哈兰兹里",
+   "哈尔基斯",
+   "哈尼亚",
+   "哈尼亞",
+   "哈爾基斯",
+   "圣季米特里奥斯",
+   "圣帕拉斯凯维",
+   "塞萨洛尼基",
+   "塞薩洛尼基",
+   "塞雷",
+   "尼凯阿",
+   "尼凱阿",
+   "帕特雷",
+   "拉里萨",
+   "拉里薩",
+   "新伊奥尼亚",
+   "新伊奧尼亞",
+   "旧法利罗",
+   "格利法扎",
+   "比雷埃夫斯",
+   "沃洛斯",
+   "特里卡拉",
+   "科里达洛斯",
+   "科里達洛斯",
+   "約阿尼納",
+   "约阿尼纳",
+   "罗得",
+   "羅得",
+   "聖季米特里奧斯",
+   "舊法利羅",
+   "雅典",
+   "馬魯西",
+   "马鲁西"
+  ],
+  "zu": [
+   "I-Athene"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان اليونان",
+   "بنك اليونان",
+   "حكومة اليونان"
+  ],
+  "az": [
+   "Yunan parlamenti"
+  ],
+  "be": [
+   "«Банк Грэцыі»",
+   "Парламент Грэцыі",
+   "Урад Грэцыі"
+  ],
+  "ca": [
+   "Banc de Grècia",
+   "Govern de Grècia",
+   "Parlament Hel·lènic",
+   "Tribunal de Cassació"
+  ],
+  "cs": [
+   "Řecký parlament",
+   "řecká vláda"
+  ],
+  "cy": [
+   "Llywodraeth Gwlad Groeg",
+   "Senedd Helenos"
+  ],
+  "da": [
+   "Grækenlands parlament",
+   "regering i Grækenland"
+  ],
+  "de": [
+   "Areopag",
+   "Bank von Griechenland",
+   "Griechische Regierung",
+   "Griechisches Parlament"
+  ],
+  "el": [
+   "Άρειος Πάγος",
+   "Βουλή των Ελλήνων",
+   "Κυβέρνηση της Ελλάδας",
+   "Τράπεζα της Ελλάδος"
+  ],
+  "en": [
+   "Bank of Greece",
+   "Court of Cassation",
+   "Government of Greece",
+   "Hellenic Parliament"
+  ],
+  "eo": [
+   "Areopago",
+   "Banko de Grekio",
+   "Grekia parlamento",
+   "registaro de Grekio"
+  ],
+  "es": [
+   "Banco de Grecia",
+   "Consejo de los Helenos",
+   "Gobierno de Grecia"
+  ],
+  "eu": [
+   "Greziako Bankua",
+   "Greziako Legebiltzarra"
+  ],
+  "fa": [
+   "بانک یونان",
+   "دولت یونان",
+   "پارلمان یونان"
+  ],
+  "fi": [
+   "Kreikan hallitus",
+   "Kreikan keskuspankki",
+   "Kreikan parlamentti"
+  ],
+  "fr": [
+   "Parlement grec",
+   "banque de Grèce",
+   "gouvernement de la Grèce",
+   "Áreios Págos"
+  ],
+  "ga": [
+   "Banc na Gréige",
+   "Parlaimint na hHeilléine",
+   "Rialtas na Gréige",
+   "an Chúirt um Achomharc"
+  ],
+  "he": [
+   "בנק יוון",
+   "הפרלמנט ההלני",
+   "ממשלת יוון"
+  ],
+  "hi": [
+   "यूनान सरकार"
+  ],
+  "hu": [
+   "Parlament"
+  ],
+  "hy": [
+   "Հունաստանի բանկ",
+   "Հունաստանի խորհրդարան",
+   "Հունաստանի կառավարություն"
+  ],
+  "id": [
+   "Bank Yunani",
+   "Mahkamah Agung Perdata dan Pidana Yunani",
+   "Parlemen Yunani",
+   "Pemerintah Yunani"
+  ],
+  "it": [
+   "Banca di Grecia",
+   "Corte di Cassazione",
+   "Governo della Grecia",
+   "Parlamento ellenico"
+  ],
+  "ja": [
+   "アリオス・パゴス",
+   "ギリシャ政府",
+   "ギリシャ議会",
+   "ギリシャ銀行"
+  ],
+  "ka": [
+   "საბერძნეთის პარლამენტი"
+  ],
+  "ko": [
+   "그리스 은행",
+   "그리스 정부",
+   "헬레니즘 의회"
+  ],
+  "ku": [
+   "Hikûmeta Yewnanistanê",
+   "Parlamena Yewnanistanê"
+  ],
+  "lb": [
+   "Bank vu Griicheland"
+  ],
+  "mk": [
+   "Парламент на Грција"
+  ],
+  "ms": [
+   "Parlimen Yunani",
+   "Pemerintah Yunani"
+  ],
+  "nb": [
+   "Hellas' parlament",
+   "Hellas’ sentralbank"
+  ],
+  "nl": [
+   "Areios Pagos",
+   "Bank van Griekenland",
+   "Parlement van Griekenland",
+   "regering van Griekenland"
+  ],
+  "pl": [
+   "Bank Grecji",
+   "Parlament Grecji",
+   "Rząd Grecji"
+  ],
+  "pt": [
+   "Gabinete da Grécia",
+   "Parlamento Helénico"
+  ],
+  "ro": [
+   "Banca Greciei",
+   "Parlamentul Elen"
+  ],
+  "ru": [
+   "Банк Греции",
+   "Верховный суд Греции",
+   "Парламент Греции",
+   "Правительство Греции"
+  ],
+  "sk": [
+   "Grécka centrálna banka"
+  ],
+  "sl": [
+   "Banka Grčije",
+   "grški parlament",
+   "vlada Grčije"
+  ],
+  "sq": [
+   "Kuvendi i Greqisë",
+   "Qeveria e Greqisë"
+  ],
+  "sr": [
+   "Банка Грчке",
+   "Министарски савјет",
+   "Хеленски парламент"
+  ],
+  "sv": [
+   "Greklands bank",
+   "Hellenska parlamentet"
+  ],
+  "th": [
+   "รัฐสภาเฮลเลนิก"
+  ],
+  "tr": [
+   "Yunan Parlamentosu",
+   "Yunanistan Bankası",
+   "Yunanistan hükûmeti"
+  ],
+  "tt": [
+   "Греция банкы",
+   "Греция парламенты",
+   "Греция хөкүмәте",
+   "Греция югары мәхкәмәсе"
+  ],
+  "uk": [
+   "Аріос Пагос",
+   "Банк Греції",
+   "Грецький парламент",
+   "Кабінет міністрів Греції"
+  ],
+  "ur": [
+   "بینک آف گریس",
+   "یونانی پارلیمان"
+  ],
+  "vi": [
+   "Quốc hội Hy Lạp"
+  ],
+  "zh": [
+   "希腊议会",
+   "希腊银行",
+   "希臘政府",
+   "希臘議會",
+   "最高上訴法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "ar": [
+   "كونستانتينوس تاسولاس",
+   "كيرياكوس ميتسوتاكيس"
+  ],
+  "az": [
+   "Kiriakos Mitsotakis",
+   "Konstantinos Tasulas"
+  ],
+  "be": [
+   "Канстанцінас Тасулас",
+   "Кірыякас Міцатакіс"
+  ],
+  "bg": [
+   "Кириакос Мицотакис",
+   "Константинос Тасулас"
+  ],
+  "bn": [
+   "কনস্টান্টিনোস তাসৌলাস",
+   "কিরিয়াকোস মিৎসোতাকিস"
+  ],
+  "ca": [
+   "Kiriakos Mitsotakis",
+   "Konstantinos Tasoulas"
+  ],
+  "ckb": [
+   "کیریاکۆس میتسۆتاکیس"
+  ],
+  "cs": [
+   "Konstantinos Tasulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "da": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "de": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "el": [
+   "Κυριάκος Μητσοτάκης",
+   "Κωνσταντίνος Τασούλας"
+  ],
+  "en": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "eo": [
+   "Kiriakos Mitsotakis",
+   "Konstantinos Tasoulas"
+  ],
+  "es": [
+   "Konstantínos Tasoúlas",
+   "Kyriákos Mitsotákis"
+  ],
+  "et": [
+   "Konstantinos Tasoulas",
+   "Kyriákos Mitsotákis"
+  ],
+  "eu": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "fa": [
+   "کنستانتینوس تاسولاس",
+   "کیریاکوس میتسوتاکیس"
+  ],
+  "fi": [
+   "Konstantínos Tasoúlas",
+   "Kyriákos Mitsotákis"
+  ],
+  "fo": [
+   "Kyriakos Mitsotakis"
+  ],
+  "fr": [
+   "Konstantínos Tasoúlas",
+   "Kyriákos Mitsotákis"
+  ],
+  "ga": [
+   "Konstantinos Tassoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "gl": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "ha": [
+   "Konstantinos Tasoulas"
+  ],
+  "he": [
+   "קונסטנדינוס טסולאס",
+   "קיריאקוס מיצוטאקיס"
+  ],
+  "hi": [
+   "किरियाकोस मित्सोताकिस",
+   "कोन्स्तांतिनोस तासुलास"
+  ],
+  "hr": [
+   "Kyriakos Mitsotakis"
+  ],
+  "hu": [
+   "Kiriákosz Micotákisz"
+  ],
+  "hy": [
+   "Կիրիակոս Միցոտակիս",
+   "Կոնստանտինոս Տասուլաս"
+  ],
+  "id": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "is": [
+   "Konstantínos Tasúlas",
+   "Kyriakos Mitsotakis"
+  ],
+  "it": [
+   "Kyriakos Mītsotakīs",
+   "Kōnstantínos Tasoúlas"
+  ],
+  "ja": [
+   "キリアコス・ミツォタキス",
+   "コンスタンティノス・タスラス"
+  ],
+  "ka": [
+   "კირიაკოს მიცოტაკისი",
+   "კონსტანტინოს ტასულასი"
+  ],
+  "kk": [
+   "Кириакос Мицотакис"
+  ],
+  "kl": [
+   "Kyriakos Mitsotakis"
+  ],
+  "ko": [
+   "콘스탄티노스 타술라스",
+   "키리아코스 미초타키스"
+  ],
+  "lb": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "lt": [
+   "Konstantinos Tasoulas"
+  ],
+  "lv": [
+   "Kirjaks Micotakis"
+  ],
+  "mi": [
+   "Kyriakos Mitsotakis"
+  ],
+  "mk": [
+   "Киријакос Мицотакис"
+  ],
+  "mn": [
+   "Константинос Тасулас"
+  ],
+  "ms": [
+   "Kyriakos Mitsotakis"
+  ],
+  "mt": [
+   "Konstantinos Tasoúlas"
+  ],
+  "nb": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "ne": [
+   "किरियाकोस मिट्सोटाकिस"
+  ],
+  "nl": [
+   "Konstandinos Tassoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "pl": [
+   "Kiriakos Mitsotakis",
+   "Konstandinos Tasulas"
+  ],
+  "pt": [
+   "Konstantinos Tasoulas",
+   "Kyriákos Mitsotákis"
+  ],
+  "ro": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "ru": [
+   "Кириакос Мицотакис",
+   "Константинос Тасулас"
+  ],
+  "sk": [
+   "Kyriakos Mitsotakis"
+  ],
+  "sl": [
+   "Kiriakos Mitsotakis",
+   "Konstantinos Tasulas"
+  ],
+  "sq": [
+   "Konstantinos Tassoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "sr": [
+   "Киријакос Мицотакис",
+   "Константинос Тасулас"
+  ],
+  "sv": [
+   "Konstantinos Tasoulas",
+   "Kyriakos Mitsotakis"
+  ],
+  "sw": [
+   "Kyriakos Mitsotakis"
+  ],
+  "tg": [
+   "Кириакос Митсотакис"
+  ],
+  "th": [
+   "กอนสตันดีโนส ตาซูลัส",
+   "จีร์ยาโกส มิตโซตาจิส"
+  ],
+  "tr": [
+   "Kiriakos Miçotakis",
+   "Konstantinos Tasulas"
+  ],
+  "tt": [
+   "Кириакос Мицотакис",
+   "Константинос Тасулас"
+  ],
+  "uk": [
+   "Константінос Тасулас",
+   "Кіріакос Міцотакіс"
+  ],
+  "ur": [
+   "کریاکوس میتسوتاکیس",
+   "کونسٹنٹینوس تاسولاس"
+  ],
+  "vi": [
+   "Kyriakos Mitsotakis"
+  ],
+  "zh": [
+   "基里亞科斯·米佐塔基斯",
+   "康斯坦丁诺斯·塔苏拉斯"
+  ],
+  "zu": [
+   "UKyriakos Mitsotakis"
+  ]
+ }
+}

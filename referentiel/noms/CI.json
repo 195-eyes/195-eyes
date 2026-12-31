@@ -1,0 +1,3250 @@
+{
+ "code": "CI",
+ "fiche": "Q1008",
+ "nom": {
+  "af": [
+   "Ivoorkus"
+  ],
+  "am": [
+   "ኮት ዲቯር"
+  ],
+  "ar": [
+   "ساحل العاج"
+  ],
+  "az": [
+   "Kot-d'İvuar"
+  ],
+  "be": [
+   "Кот-д’Івуар"
+  ],
+  "bg": [
+   "Кот д'Ивоар"
+  ],
+  "bn": [
+   "কোত দিভোয়ার"
+  ],
+  "bo": [
+   "ཀོ་ཊི་ཌི་ཨའི་བོ་རི།"
+  ],
+  "bs": [
+   "Obala Slonovače"
+  ],
+  "ca": [
+   "Costa d'Ivori"
+  ],
+  "ckb": [
+   "کۆتدیڤوار"
+  ],
+  "cs": [
+   "Pobřeží slonoviny"
+  ],
+  "cy": [
+   "Y Traeth Ifori"
+  ],
+  "da": [
+   "Elfenbenskysten"
+  ],
+  "de": [
+   "Elfenbeinküste"
+  ],
+  "dv": [
+   "އައިވަރީ ކޯސްޓު"
+  ],
+  "dz": [
+   "ཀོཊ་ ཌི་ཝཱ།"
+  ],
+  "el": [
+   "Ακτή Ελεφαντοστού"
+  ],
+  "en": [
+   "Ivory Coast"
+  ],
+  "eo": [
+   "Ebur-Bordo"
+  ],
+  "es": [
+   "Costa de Marfil"
+  ],
+  "et": [
+   "Elevandiluurannik"
+  ],
+  "eu": [
+   "Boli Kosta"
+  ],
+  "fa": [
+   "ساحل عاج"
+  ],
+  "fi": [
+   "Norsunluurannikko"
+  ],
+  "fo": [
+   "Fílabeinsstrondin"
+  ],
+  "fr": [
+   "Côte d'Ivoire"
+  ],
+  "ga": [
+   "an Cósta Eabhair"
+  ],
+  "gl": [
+   "Costa do Marfil"
+  ],
+  "gn": [
+   "Marfil Rembe'y"
+  ],
+  "gu": [
+   "કોટ ડી'આઈવર"
+  ],
+  "ha": [
+   "Ivory Coast"
+  ],
+  "he": [
+   "חוף השנהב"
+  ],
+  "hi": [
+   "कोत दिव्वार"
+  ],
+  "hr": [
+   "Obala Bjelokosti"
+  ],
+  "ht": [
+   "Kòt divwa"
+  ],
+  "hu": [
+   "Elefántcsontpart"
+  ],
+  "hy": [
+   "Կոտ դ'Իվուար"
+  ],
+  "id": [
+   "Pantai Gading"
+  ],
+  "ig": [
+   "Côte d'Ivoire"
+  ],
+  "is": [
+   "Fílabeinsströndin"
+  ],
+  "it": [
+   "Costa d'Avorio"
+  ],
+  "ja": [
+   "コートジボワール"
+  ],
+  "ka": [
+   "კოტ-დ’ივუარი"
+  ],
+  "kk": [
+   "Кот-д-Ивуар"
+  ],
+  "kn": [
+   "ಕೋತ್ ದ್'ಇವಾರ್"
+  ],
+  "ko": [
+   "코트디부아르"
+  ],
+  "ku": [
+   "Peravê Diranfîl"
+  ],
+  "ky": [
+   "Кот-д-Ивуар"
+  ],
+  "lb": [
+   "Elfebeeküst"
+  ],
+  "lo": [
+   "ປະເທດກົດດີວົວ"
+  ],
+  "lt": [
+   "Dramblio Kaulo Krantas"
+  ],
+  "lv": [
+   "Kotdivuāra"
+  ],
+  "mg": [
+   "Côte d'Ivoire"
+  ],
+  "mi": [
+   "Te Tai Rei"
+  ],
+  "mk": [
+   "Брег на Слоновата Коска"
+  ],
+  "ml": [
+   "ഐവറി കോസ്റ്റ്"
+  ],
+  "mn": [
+   "Кот д'Ивуар"
+  ],
+  "mr": [
+   "कोत द'ईवोआर"
+  ],
+  "ms": [
+   "Ivory Coast"
+  ],
+  "mt": [
+   "Kosta tal-Avorju"
+  ],
+  "my": [
+   "အိုင်ဗရီကို့စ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Elfenbenskysten"
+  ],
+  "ne": [
+   "आइभरी कोस्ट"
+  ],
+  "nl": [
+   "Ivoorkust"
+  ],
+  "om": [
+   "Kootdivo’aar"
+  ],
+  "pa": [
+   "ਕੋਟੇ ਡੀ ਆਈਵਰ"
+  ],
+  "pl": [
+   "Wybrzeże Kości Słoniowej"
+  ],
+  "ps": [
+   "عاج ساحل"
+  ],
+  "pt": [
+   "Costa do Marfim"
+  ],
+  "qu": [
+   "Marphil Chala"
+  ],
+  "ro": [
+   "Coasta de Fildeș"
+  ],
+  "ru": [
+   "Кот-д’Ивуар"
+  ],
+  "rw": [
+   "Kote Divuwari"
+  ],
+  "sd": [
+   "آئيوري ڪوسٽ"
+  ],
+  "si": [
+   "අයිවරි කෝස්ට්"
+  ],
+  "sk": [
+   "Pobrežie Slonoviny"
+  ],
+  "sl": [
+   "Slonokoščena obala"
+  ],
+  "sm": [
+   "Côte d'Ivoire"
+  ],
+  "sn": [
+   "Côte d'Ivoire"
+  ],
+  "so": [
+   "Xeebta Foolmaroodi"
+  ],
+  "sq": [
+   "Bregu i Fildishtë"
+  ],
+  "sr": [
+   "Обала Слоноваче"
+  ],
+  "st": [
+   "Côte d'Ivoire"
+  ],
+  "sv": [
+   "Elfenbenskusten"
+  ],
+  "sw": [
+   "Cote d'Ivoire"
+  ],
+  "ta": [
+   "கோட் டிவார்"
+  ],
+  "te": [
+   "కోటె డి ఐవొరి"
+  ],
+  "tg": [
+   "Кот-д'Ивуар"
+  ],
+  "th": [
+   "ประเทศโกตดิวัวร์"
+  ],
+  "ti": [
+   "ኣይቮሪ ኮስት"
+  ],
+  "tk": [
+   "Kot-d’Iwuar"
+  ],
+  "tl": [
+   "Côte d'Ivoire"
+  ],
+  "tn": [
+   "Ivory Coast"
+  ],
+  "tr": [
+   "Fildişi Sahili"
+  ],
+  "tt": [
+   "Кот-д’Ивуар"
+  ],
+  "ug": [
+   "پىل چىشى قىرغىغى"
+  ],
+  "uk": [
+   "Кот-д'Івуар"
+  ],
+  "ur": [
+   "کوت داوواغ"
+  ],
+  "uz": [
+   "Fil Suyak Sohili"
+  ],
+  "vi": [
+   "Bờ Biển Ngà"
+  ],
+  "yo": [
+   "Côte d'Ivoire"
+  ],
+  "zh": [
+   "科特迪瓦",
+   "象牙海岸"
+  ],
+  "zu": [
+   "Ugu Emhlophe"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية ساحل العاج",
+   "جمهورية كوت ديفوار",
+   "كوت ديفوار"
+  ],
+  "be": [
+   "Бераг Слановай Касці",
+   "Кот-д'Івуар"
+  ],
+  "bn": [
+   "আইভরি কোস্ট",
+   "আইভরি কোস্ট প্রজাতন্ত্র",
+   "কোত দিভোয়ার প্রজাতন্ত্র"
+  ],
+  "ca": [
+   "República de Costa d'Ivori"
+  ],
+  "el": [
+   "Δημοκρατία της Ακτής Ελεφαντοστού"
+  ],
+  "en": [
+   "Cote Ivoire",
+   "Cote d'Ivoire",
+   "Cote d'lvoire",
+   "Cote-d'Ivoire",
+   "Côte-d'Ivoire",
+   "Republic of Cote d'Ivoire",
+   "Republic of Côte d'Ivoire",
+   "Republic of Ivory Coast",
+   "Republic of the Ivory Coast",
+   "The Ivory Coast",
+   "ci"
+  ],
+  "eo": [
+   "Eburbordo",
+   "Respubliko Ebur-Bordo"
+  ],
+  "es": [
+   "República de Costa de Marfil"
+  ],
+  "et": [
+   "Côte d'Ivoire'i Vabariik"
+  ],
+  "eu": [
+   "Côte-d'Ivoire"
+  ],
+  "fi": [
+   "Norsunluurannikon tasavalta"
+  ],
+  "fr": [
+   "Cote d'ivoire",
+   "Côte-d'Ivoire",
+   "Côte-d’Ivoire",
+   "république de Côte d’Ivoire"
+  ],
+  "ga": [
+   "An Cósta Eabhair"
+  ],
+  "hi": [
+   "गजदंत तट"
+  ],
+  "hu": [
+   "Elefántcsontparti Köztársaság"
+  ],
+  "it": [
+   "Repubblica di Costa d'Avorio"
+  ],
+  "ja": [
+   "コートジボアール",
+   "コートジボワール共和国"
+  ],
+  "ko": [
+   "아이보리코스트"
+  ],
+  "lv": [
+   "Kotdivuāras Republika",
+   "Ziloņkaula Krasts",
+   "🇨🇮"
+  ],
+  "mi": [
+   "Tai Rei"
+  ],
+  "ms": [
+   "Republik Côte d'Ivoire",
+   "Republik Ivory Coast"
+  ],
+  "mt": [
+   "Cote d'Ivoire",
+   "Repubblika tal-Kosta tal-Avorju"
+  ],
+  "nb": [
+   "Elfenbeinskysten",
+   "Republikken Elfenbeinskysten",
+   "Republikken Elfenbenskysten"
+  ],
+  "nl": [
+   "Cote d'Ivoire",
+   "Republiek Ivoorkust"
+  ],
+  "pa": [
+   "ਕੋਟੇ ਡਿ ਆਈਵਰ"
+  ],
+  "ro": [
+   "Republica Coasta de Fildeș"
+  ],
+  "ru": [
+   "БСК",
+   "Берег Слоновой Кости",
+   "Республика Берег Слоновой Кости",
+   "Республика Кот-д’Ивуар"
+  ],
+  "sd": [
+   "ڪوٽ ڊي آئيور",
+   "ڪوٽ ڊي آئيور جي جمهوريه"
+  ],
+  "sk": [
+   "Republika Pobrežia Slonoviny"
+  ],
+  "sv": [
+   "Cote d'Ivoire",
+   "Republiken Elfenbenskusten"
+  ],
+  "tk": [
+   "Kot d'Iwuar"
+  ],
+  "tr": [
+   "Kotdivuar"
+  ],
+  "uk": [
+   "Берег Слонової Кістки",
+   "Республіка Кот-д'Івуар"
+  ],
+  "vi": [
+   "Cộng hòa Bờ Biển Ngà",
+   "Cộng hòa Côte d'Ivoire"
+  ],
+  "zh": [
+   "科特迪瓦共和国",
+   "科特迪瓦共和國",
+   "象牙海岸",
+   "象牙海岸共和国",
+   "象牙海岸共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إيفواري",
+   "إيفوارية",
+   "إيفواريون"
+  ],
+  "bn": [
+   "আইভোরীয়"
+  ],
+  "ca": [
+   "ivoriana",
+   "ivorianes",
+   "ivorians",
+   "ivorià"
+  ],
+  "da": [
+   "ivorianer"
+  ],
+  "en": [
+   "Ivoirian",
+   "Ivorian"
+  ],
+  "eo": [
+   "Ebur-Bordano"
+  ],
+  "es": [
+   "marfileña",
+   "marfileño"
+  ],
+  "fr": [
+   "Ivoirien",
+   "Ivoirienne"
+  ],
+  "he": [
+   "מחוף השנהב"
+  ],
+  "hu": [
+   "elefántcsontparti"
+  ],
+  "it": [
+   "ivoriana",
+   "ivoriane",
+   "ivoriani",
+   "ivoriano"
+  ],
+  "pt": [
+   "costa-marfinense",
+   "ebúrneo",
+   "marfinense",
+   "marfiniano"
+  ],
+  "ro": [
+   "ivorian",
+   "ivoriană",
+   "ivorieni"
+  ],
+  "ru": [
+   "ивуариец",
+   "ивуарийка",
+   "ивуарийцы"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Yamoussoukro"
+  ],
+  "am": [
+   "ያሙሱክሮ"
+  ],
+  "ar": [
+   "ياموسوكرو"
+  ],
+  "az": [
+   "Yamosukro"
+  ],
+  "be": [
+   "Ямусукра"
+  ],
+  "bg": [
+   "Ямусукро"
+  ],
+  "bn": [
+   "ইয়ামুসুক্রো"
+  ],
+  "bo": [
+   "ཡམ་སོ་ཁེ་རོ།"
+  ],
+  "bs": [
+   "Yamoussoukro"
+  ],
+  "ca": [
+   "Yamoussoukro"
+  ],
+  "ckb": [
+   "یامووسووکرۆ"
+  ],
+  "cs": [
+   "Yamoussoukro"
+  ],
+  "cy": [
+   "Yamoussoukro"
+  ],
+  "da": [
+   "Yamoussoukro"
+  ],
+  "de": [
+   "Yamoussoukro"
+  ],
+  "el": [
+   "Γιαμουσουκρό"
+  ],
+  "en": [
+   "Yamoussoukro"
+  ],
+  "eo": [
+   "Jamusukro"
+  ],
+  "es": [
+   "Yamusukro"
+  ],
+  "et": [
+   "Yamoussoukro"
+  ],
+  "eu": [
+   "Jamusukro"
+  ],
+  "fa": [
+   "یاموسوکرو"
+  ],
+  "fi": [
+   "Yamoussoukro"
+  ],
+  "fr": [
+   "Yamoussoukro"
+  ],
+  "ga": [
+   "Yamoussoukro"
+  ],
+  "gl": [
+   "Yamoussoukro"
+  ],
+  "gn": [
+   "Iamusúkoro"
+  ],
+  "gu": [
+   "યામોસ્સોક્રો"
+  ],
+  "ha": [
+   "Yamoussoukro"
+  ],
+  "he": [
+   "יאמוסוקרו"
+  ],
+  "hi": [
+   "यामुसूक्रो"
+  ],
+  "hr": [
+   "Yamoussoukro"
+  ],
+  "ht": [
+   "Yamousoukro"
+  ],
+  "hu": [
+   "Yamoussoukro"
+  ],
+  "hy": [
+   "Յամուսուկրո"
+  ],
+  "id": [
+   "Yamoussoukro"
+  ],
+  "ig": [
+   "Yamoussoukro"
+  ],
+  "is": [
+   "Yamoussoukro"
+  ],
+  "it": [
+   "Yamoussoukro"
+  ],
+  "ja": [
+   "ヤムスクロ"
+  ],
+  "ka": [
+   "იამუსუკრო"
+  ],
+  "kk": [
+   "Ямусукро"
+  ],
+  "kn": [
+   "ಯಮೌಸೌಕ್ರೋ"
+  ],
+  "ko": [
+   "야무수크로"
+  ],
+  "ku": [
+   "Yamussukro"
+  ],
+  "ky": [
+   "Ямусукро"
+  ],
+  "lb": [
+   "Yamoussoukro"
+  ],
+  "lt": [
+   "Jamusukras"
+  ],
+  "lv": [
+   "Jamusukro"
+  ],
+  "mg": [
+   "Yamoussoukro"
+  ],
+  "mk": [
+   "Јамусукро"
+  ],
+  "ml": [
+   "യമൂസ്സൂക്രോ"
+  ],
+  "mn": [
+   "Ямусукро хот"
+  ],
+  "mr": [
+   "यामूसूक्रो"
+  ],
+  "ms": [
+   "Yamoussoukro"
+  ],
+  "nb": [
+   "Yamoussoukro"
+  ],
+  "nl": [
+   "Yamoussoukro"
+  ],
+  "pa": [
+   "ਯਾਮੂਸੂਕਰੋ"
+  ],
+  "pl": [
+   "Jamusukro"
+  ],
+  "ps": [
+   "یاموسوکرو"
+  ],
+  "pt": [
+   "Iamussucro",
+   "Yamoussoukro"
+  ],
+  "qu": [
+   "Yamusukru"
+  ],
+  "ro": [
+   "Yamoussoukro"
+  ],
+  "ru": [
+   "Ямусукро"
+  ],
+  "sd": [
+   "يامسوڪرو"
+  ],
+  "si": [
+   "යාමොසුක්‍රෝ"
+  ],
+  "sk": [
+   "Yamoussoukro"
+  ],
+  "sl": [
+   "Yamoussoukro"
+  ],
+  "sn": [
+   "Yamoussoukro"
+  ],
+  "so": [
+   "Yamoussoukro"
+  ],
+  "sq": [
+   "Jamusukro"
+  ],
+  "sr": [
+   "Јамусукро"
+  ],
+  "sv": [
+   "Yamoussoukro"
+  ],
+  "sw": [
+   "Yamoussoukro"
+  ],
+  "ta": [
+   "யாமூசூக்ரோ"
+  ],
+  "te": [
+   "యామోసూక్రో"
+  ],
+  "tg": [
+   "Ямусукро"
+  ],
+  "th": [
+   "ยามูซูโกร"
+  ],
+  "tk": [
+   "Ýamusukro"
+  ],
+  "tl": [
+   "Yamoussoukro"
+  ],
+  "tr": [
+   "Yamoussoukro"
+  ],
+  "ug": [
+   "يامۇسسۇكرو"
+  ],
+  "uk": [
+   "Ямусукро"
+  ],
+  "ur": [
+   "یاموسسوکرو"
+  ],
+  "uz": [
+   "Yamusukro"
+  ],
+  "vi": [
+   "Yamoussoukro"
+  ],
+  "yo": [
+   "Yamoussoukro"
+  ],
+  "zh": [
+   "亚穆苏克罗"
+  ],
+  "zu": [
+   "i-Yamoussoukro"
+  ]
+ },
+ "region": {
+  "ar": [
+   "أغنيبي",
+   "إقليم إنزي كوميه",
+   "إقليم بافينغ",
+   "إقليم زانزان",
+   "إقليم لاغونس",
+   "إقليم لاكس",
+   "إقليم ماراهوي",
+   "ديكس-هيت مونتاغنس",
+   "سود كوموي",
+   "سود-باندما",
+   "فروماجر",
+   "منطقة سافانا (ساحل العاج)",
+   "موين-كافالي",
+   "موين-كوموي",
+   "هوت-ساساندرا",
+   "ورودوغو"
+  ],
+  "be": [
+   "Лагюн",
+   "Рэгіён Агнебі",
+   "Рэгіён Ба-Сасандра",
+   "Рэгіён Бафінг",
+   "Рэгіён Варадугу",
+   "Рэгіён Дыз-юіт Мантань",
+   "Рэгіён Занзан",
+   "Рэгіён Лак",
+   "Рэгіён Мараўэ",
+   "Рэгіён Муаен-Кавалі",
+   "Рэгіён Муаен-Камаэ",
+   "Рэгіён Нзі-Камаэ",
+   "Рэгіён О-Сасандра",
+   "Рэгіён Саван",
+   "Рэгіён Сюд-Бандама",
+   "Рэгіён Сюд-Камаэ",
+   "Рэгіён Фрамажэ",
+   "рэгіён Вале-дзю-Бандама",
+   "рэгіён Дэнгеле"
+  ],
+  "bg": [
+   "Аниеби",
+   "Ба-Сасандра",
+   "Бафинг",
+   "Вале дю Бандама",
+   "Вородугу",
+   "Денгеле",
+   "Диз-юит Монтан",
+   "Занзан",
+   "Лагюн",
+   "Лак",
+   "Марауе",
+   "Моайен Кавайи",
+   "Моайен-Комое",
+   "Н'зи-Комое",
+   "О-Сасандра",
+   "Саван",
+   "Сюд Бандама",
+   "Сюд Комое",
+   "Фромажер"
+  ],
+  "bn": [
+   "আগনেবি",
+   "ওরংডগু",
+   "জানজান অঞ্চল",
+   "জি-কোমোয়",
+   "ডিক্স-হুইট মন্টাগ্নেস",
+   "ফ্রওমাজের",
+   "বাফিং অঞ্চল",
+   "মারাহো অঞ্চল",
+   "মোয়েন-কোমো",
+   "মোয়েন-ক্যাভ্যালি",
+   "লাক অঞ্চল",
+   "লাগুনেস অঞ্চল",
+   "সাদ কুমে",
+   "সুদ-বান্দামা",
+   "হাঊট সাসান্ড্রা"
+  ],
+  "ca": [
+   "Alt Sassandra",
+   "Bafing",
+   "Comoé Meridional",
+   "Gôh",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Comoé",
+   "N'Zi",
+   "Vallée du Bandama",
+   "Worodougou"
+  ],
+  "cs": [
+   "Agnéby",
+   "Bafing",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "da": [
+   "Agnéby",
+   "Bafing Region",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs Region",
+   "Lagunes Region",
+   "Marahoué Region",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Worodougou",
+   "Zanzan Region"
+  ],
+  "de": [
+   "Agnéby",
+   "Denguélé",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Region Bafing",
+   "Region Bas-Sassandra",
+   "Region Marahoué",
+   "Region Vallée du Bandama",
+   "Region Zanzan",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Worodougou"
+  ],
+  "el": [
+   "Ανιεμπί",
+   "Βαλέ ντυ Μπανταμά",
+   "Ζανζάν",
+   "Λαγκύν",
+   "Λακ",
+   "Μαραουέ",
+   "Μουαγιάν-Καβαλί",
+   "Μουαγιάν-Κομοέ",
+   "Μπα-Σασαντρά",
+   "Μπαφίνγκ",
+   "Νζι-Κομοέ",
+   "Ντενγκελέ",
+   "Ντιζ-Ουίτ Μοντάνι",
+   "Ουοροντουγκού",
+   "Σαβάν",
+   "Συντ-Κομοέ",
+   "Συντ-Μπανταμά",
+   "Φρομαζέ",
+   "Ω-Σασαντρά"
+  ],
+  "en": [
+   "Agnéby",
+   "Bafing Region",
+   "Bas-Sassandra Region",
+   "Denguélé Region",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs Region",
+   "Lagunes region",
+   "Marahoué Region",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Savanes Region",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama Region",
+   "Worodougou",
+   "Zanzan Region"
+  ],
+  "eo": [
+   "Bafing (Ebur-Bordo)"
+  ],
+  "es": [
+   "Agnéby",
+   "Bafing",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Región de las Sabanas",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Valle de Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "eu": [
+   "Agneby",
+   "Bafing (eskualdea)",
+   "Bas-Sassandra",
+   "Denguele",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoue",
+   "Moyen-Cavally",
+   "Moyen-Comoe",
+   "N'zi-Comoe",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoe",
+   "Vallee du Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "fi": [
+   "Agnébyn alue",
+   "Bafingin alue",
+   "Bas-Sassandran alue",
+   "Denguélén alue",
+   "Dix-Huit Montagnesin alue",
+   "Fromagerin alue",
+   "Haut-Sassandran alue",
+   "Lacsin alue",
+   "Lagunesin alue",
+   "Marahouén alue",
+   "Moyen-Cavallyn alue",
+   "Moyen-Comoén alue",
+   "N’zi-Comoé",
+   "Savanesin alue",
+   "Sud-Bandaman alue",
+   "Sud-Comoén alue",
+   "Vallée du Bandaman alue",
+   "Worodougoun alue",
+   "Zanzanin alue"
+  ],
+  "fr": [
+   "Agnébi",
+   "Bafing",
+   "Bas-Sassandra",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Région du Denguélé",
+   "Région du Zanzan",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou"
+  ],
+  "gl": [
+   "Agnéby",
+   "Bafing",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "gu": [
+   "અગ્નેબી",
+   "ઝાંઝાન પ્રદેશ",
+   "ડિક્સ-હુઈટ મોન્ટાગ્નેસ",
+   "ન્ઝી-કોમોએ",
+   "ફ્રોમેગર",
+   "બેફિંગ પ્રદેશ",
+   "મારહોઉ પ્રદેશ",
+   "મોયેન-કેવલી",
+   "મોયેન-કોમોઇ",
+   "લગુનસ પ્રાંત",
+   "લેક્સ પ્રદેશ",
+   "વોરોડૌગૌ",
+   "સુડ-કોમોએ",
+   "સુદ-બાંદમા",
+   "હૌટ-સસાન્દ્રા"
+  ],
+  "ha": [
+   "Yankin Lacs"
+  ],
+  "he": [
+   "אגנבי",
+   "בס ססנדרה",
+   "דנגואל",
+   "וולה דו בנדמה",
+   "וורודוגו",
+   "מויין קבלי",
+   "מויין קומו",
+   "נזי קומו",
+   "סבנס",
+   "פרומז'ר"
+  ],
+  "hi": [
+   "एग्नेबी",
+   "एन'जी-कोमोए",
+   "ज़नजान प्रदेश",
+   "डिक्स-हुइत मोंटेनेस",
+   "फ्रोमगेर",
+   "बाफिंग क्षेत्र",
+   "मराहुए प्रदेश",
+   "मोयेन-कोमोई",
+   "मोयेन-सेवली",
+   "लगुनेस प्रदेश",
+   "लैक्स प्रदेश",
+   "वोरोडूगू",
+   "सड-कोमो",
+   "सड-बांदमा",
+   "हौट-ससैंद्रा"
+  ],
+  "id": [
+   "Agnéby",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Wilayah Bafing",
+   "Wilayah Lacs",
+   "Wilayah Lagunes",
+   "Wilayah Marahoué",
+   "Wilayah Zanzan",
+   "Worodougou"
+  ],
+  "it": [
+   "Regione di Haut-Sassandra",
+   "regione dei Laghi",
+   "regione del Bandama Sud",
+   "regione del Basso Sassandra",
+   "regione del Medio Cavally",
+   "regione del Medio Comoé",
+   "regione della Valle del Bandama",
+   "regione delle Lagune",
+   "regione delle Montagne",
+   "regione delle Savane",
+   "regione di Agnéby",
+   "regione di Bafing",
+   "regione di Denguélé",
+   "regione di Fromager",
+   "regione di Marahoué",
+   "regione di N'zi-Comoé",
+   "regione di Sud-Comoé",
+   "regione di Worodougou",
+   "regione di Zanzan"
+  ],
+  "ja": [
+   "アニェビ州",
+   "ウォロドゥーグー州",
+   "サヴァヌ州",
+   "ザンザン州",
+   "デンゲレ州",
+   "バフィン州",
+   "バンダマ渓谷州",
+   "フロマジェ州",
+   "マラウェ州",
+   "ラギューヌ州",
+   "ラック州",
+   "ンジ＝コモエ州",
+   "中カヴァリ州",
+   "中コモエ州",
+   "低サッサンドラ州",
+   "十八山州",
+   "南コモエ州",
+   "南バンダマ州",
+   "高サッサンドラ州"
+  ],
+  "kk": [
+   "Агнеби",
+   "Ба-Сассандра",
+   "Бафинг",
+   "Валле-дю-Бандама",
+   "Вородугу",
+   "Денгеле",
+   "Занзан",
+   "Лагюн",
+   "Лак",
+   "Марауэ",
+   "Монтань",
+   "Муайен-Кавелли",
+   "Муайен-Комоэ",
+   "Нзи-Комоэ",
+   "О-Сассандра",
+   "Саван",
+   "Сюд-Бандама",
+   "Сюд-Комоэ",
+   "Фромаже"
+  ],
+  "kn": [
+   "ಅಗ್ನೆಬಿ",
+   "ಎನ್ಜಿ-ಕೋಮೋ",
+   "ಝಾನ್ಜನ್ ಪ್ರದೇಶ",
+   "ಡಿಕ್ಸ್-ಹ್ಯೂಟ್ ಮಾಂಟೆಗ್ನೆಸ್",
+   "ಫ್ರಾಂಜರ್",
+   "ಬಾಫಿಂಗ್ ಪ್ರದೇಶ",
+   "ಮರಾಹೌವ್ ಪ್ರದೇಶ",
+   "ಮೊಯೆನ್-ಕಾವಲಿ",
+   "ಮೊಯೆನ್-ಕೊಮೊ",
+   "ಲಗುನ್ಸ್ ಪ್ರದೇಶ",
+   "ಲ್ಯಾಕ್ಸ್ ಪ್ರದೇಶ",
+   "ವರ್ಡೊಗೌ",
+   "ಸುಡ್-ಕೋಮೋ",
+   "ಸುದ್-ಬಾಂಡಮಾ",
+   "ಹೌಟ್-ಸಸ್ಸಂದ್ರ"
+  ],
+  "ko": [
+   "뎅겔레주",
+   "디쥐트몽타뉴주",
+   "라귄주",
+   "라크주",
+   "마라우에주",
+   "무아얭카발리주",
+   "무아얭코모에주",
+   "바사상드라 주",
+   "바핑주",
+   "발레뒤방다마주",
+   "사반주",
+   "쉬드방다마주",
+   "쉬드코모에주",
+   "아그네비 주",
+   "오트사상드라 주",
+   "워로두구주",
+   "은지코모에주",
+   "장잔 주",
+   "프로마제주"
+  ],
+  "lt": [
+   "Anjebis",
+   "Aukštutinė Sasandra",
+   "Aštuoniolikos Kalnų regionas",
+   "Bafingas (regionas)",
+   "Bandamos Slėnis",
+   "Dengelė",
+   "Ežerų regionas",
+   "Fromažė",
+   "Lagūnų regionas",
+   "Marauė",
+   "Nzi-Komoė",
+   "Pietų Bandama",
+   "Pietų Komoė",
+   "Savanų regionas",
+   "Vidurinė Kaveli",
+   "Vidurinė Komoė",
+   "Vorodugu",
+   "Zanzanas",
+   "Žemutinė Sasandra"
+  ],
+  "lv": [
+   "Agnebī",
+   "Augšsassandra",
+   "Bafingas reģions",
+   "Dienvidbandama",
+   "Dienvidkomoe",
+   "Fromadžera",
+   "Lagūnas reģions",
+   "Laks reģions",
+   "Marahue reģions",
+   "Moijen-Kavalli",
+   "Montaņa",
+   "Nzi-Komoe",
+   "Vidus komoe",
+   "Voroduga",
+   "Zanzānas reģions"
+  ],
+  "mr": [
+   "अगेंबे",
+   "झानझन प्रदेश",
+   "डिक्स-हित मोंटेग्नेस",
+   "नझी-कॉमोई",
+   "फ्रॉमअगर",
+   "बॅफिंग प्रदेश",
+   "मारहोउ प्रदेश",
+   "मोयन-कॅवले",
+   "मोयेन-कोमोई",
+   "लाख प्रदेश",
+   "लागुन्स प्रदेश",
+   "वोरोडौगौ",
+   "सूद-कोमोजी",
+   "सूद-बॅंडमा",
+   "हॉट-सशंद्रा"
+  ],
+  "ms": [
+   "Agneby",
+   "Bafing Region",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs Region",
+   "Lagunes Region",
+   "Marahoue Region",
+   "Moyen-Cavally",
+   "Moyen-Comoe",
+   "N'zi-Comoe",
+   "Sud-Bandama",
+   "Sud-Comoe",
+   "Worodougou",
+   "Zanzan Region"
+  ],
+  "mt": [
+   "Sud-Comoé"
+  ],
+  "nb": [
+   "18 Montagnes",
+   "Agnéby",
+   "Bafing",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "Nzi-Comoé",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "nl": [
+   "Agnéby",
+   "Bafing",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "pl": [
+   "Agnéby",
+   "Dix-Huit Montagnes",
+   "Dolna Sassandra",
+   "Fromager",
+   "Haut-Sassandra",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Region Bafing",
+   "Region Lacs",
+   "Region Lagunes",
+   "Region Marahoué",
+   "Region Zanzan",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Worodougou"
+  ],
+  "pt": [
+   "Agnéby",
+   "Bafing",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Lagunes",
+   "Marahoué",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou",
+   "Zanzan"
+  ],
+  "ro": [
+   "Regiunea Agnéby",
+   "Regiunea Bafing",
+   "Regiunea Bas-Sassandra",
+   "Regiunea Denguélé",
+   "Regiunea Dix-Huit Montagnes",
+   "Regiunea Fromager",
+   "Regiunea Haut-Sassandra",
+   "Regiunea Lacs",
+   "Regiunea Lagunes",
+   "Regiunea Marahoué",
+   "Regiunea Moyen-Cavally",
+   "Regiunea Moyen-Comoé",
+   "Regiunea N'zi-Comoé",
+   "Regiunea Savanes, Coasta de Fildeș",
+   "Regiunea Sud-Bandama",
+   "Regiunea Sud-Comoé",
+   "Regiunea Vallée du Bandama",
+   "Regiunea Worodougou",
+   "Regiunea Zanzan"
+  ],
+  "ru": [
+   "Агнеби",
+   "Ба-Сассандра",
+   "Бафинг",
+   "Валле-дю-Бандама",
+   "Вородугу",
+   "Денгеле",
+   "Занзан",
+   "Лагюн",
+   "Лак",
+   "Марауэ",
+   "Монтань",
+   "Муайен-Кавелли",
+   "Муайен-Комоэ",
+   "Нзи-Комоэ",
+   "О-Сассандра",
+   "Саван",
+   "Сюд-Бандама",
+   "Сюд-Комоэ",
+   "Фромаже"
+  ],
+  "si": [
+   "අග්නෙබි",
+   "එන්සි -කොමොයි",
+   "ඩික්ස්-හුයිට් මොන්ටග්නිස්",
+   "බෆින්ග් කලාපය",
+   "මරහුවේ කලාපය",
+   "මොයෙන්-කවලි",
+   "මොයෙන්-කොමොඑ",
+   "ලාක්ස් කලාපය",
+   "ලැගුන්ස් කලාපය",
+   "වෝරෝඩොගු",
+   "සඩ්-කොමොඑ",
+   "සන්සන් කලාපය",
+   "සුඩ්-බන්ඩමා",
+   "හවුට් සසන්ද්‍රා",
+   "ෆ්රොමගර්"
+  ],
+  "sl": [
+   "Agnéby",
+   "Bas-Sassandra",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lagun",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Savanes",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou"
+  ],
+  "sv": [
+   "Agnéby",
+   "Bas-Sassandra",
+   "Denguélé",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs",
+   "Marahoué",
+   "Moyen-Cavally",
+   "N'zi-Comoé",
+   "Region Bafing",
+   "Region Lagunes",
+   "Region Moyen-Comoé",
+   "Region Zanzan",
+   "Savanes",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Vallée du Bandama",
+   "Worodougou"
+  ],
+  "sw": [
+   "Mkoa wa Agnéby",
+   "Mkoa wa Bafing",
+   "Mkoa wa Bas-Sassandra",
+   "Mkoa wa Denguélé",
+   "Mkoa wa Fromager",
+   "Mkoa wa Haut-Sassandra",
+   "Mkoa wa Lacs",
+   "Mkoa wa Lagunes",
+   "Mkoa wa Marahoué",
+   "Mkoa wa Montagnes",
+   "Mkoa wa Moyen-Cavally",
+   "Mkoa wa Moyen-Comoé",
+   "Mkoa wa N'zi-Comoé",
+   "Mkoa wa Savanes",
+   "Mkoa wa Sud-Bandama",
+   "Mkoa wa Sud-Comoé",
+   "Mkoa wa Vallée du Bandama",
+   "Mkoa wa Worodougou",
+   "Mkoa wa Zanzan"
+  ],
+  "ta": [
+   "அக்னேபிய",
+   "ஒரொடௌகௌ",
+   "சான்சன் பகுதி",
+   "சுட -பண்டமா",
+   "சுட்-கோமோ",
+   "டிஸ் -ஹுய்ட் Montagnes",
+   "ன் 'ஜி -கோமோ",
+   "பாபிங் பகுதி",
+   "பிரேமஜெர்",
+   "மாறஹௌயே பகுதி",
+   "மொயீன் -காவாலி",
+   "மொயீன் -கோமோ",
+   "லாக்ஸ் ரீஜியன்",
+   "லேகுன்ஸ் பகுதி",
+   "ஹூட் -சசசன்றா"
+  ],
+  "te": [
+   "అగ్నెబీ",
+   "ఎన్జీ-కోమో",
+   "జంజన్ ప్రాంతం",
+   "డిక్స్-హ్యూట్ మాంటేగ్నెస్",
+   "ఫ్రామేజర్",
+   "బాఫింగ్ ప్రాంతం",
+   "మారాహోవ్ ప్రాంతం",
+   "మోయెన్-కావల్లీ",
+   "మోయెన్-కోమో",
+   "లాక్స్ ప్రాంతం",
+   "లాగ్యూన్స్ ప్రాంతం",
+   "వోరోడౌగో",
+   "సద్-కోమో",
+   "సుద్-బందామా",
+   "హాట్-ససాండ్రా"
+  ],
+  "th": [
+   "ซานซาน",
+   "ซุด-บันดามา",
+   "ดิก ฮิว มอนเตกเนส",
+   "บาฟิง",
+   "มาราฮัว",
+   "สุด-โคมอร์",
+   "อังเนบี",
+   "เขตการ์ต",
+   "เอ็น ซี โคโมอ์",
+   "แคว้นโอ-ซาซ็องดรา",
+   "แลคซ์",
+   "โฟรเมเจอ",
+   "โมเย็น คาวัลลี",
+   "โเยน โคโม"
+  ],
+  "tr": [
+   "Agneby",
+   "Bafing Region",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Lacs Region",
+   "Lagunes Region",
+   "Marahoué Bölgesi",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Wowodougou",
+   "Zanzan Bölgesi"
+  ],
+  "uk": [
+   "Агнебі",
+   "Верхня Сасандра",
+   "Вородугу",
+   "Лаґюн",
+   "Марауе",
+   "Нзі-Комое",
+   "Нижня Сассандра",
+   "Південна Бандама",
+   "Південна Комое",
+   "Регіон Бафінг",
+   "Регіон Дізюіт-Монтань",
+   "Регіон Занзан",
+   "Регіон Лак",
+   "Середня Каваллі",
+   "Середня Комое",
+   "Фромаже"
+  ],
+  "ur": [
+   "اجنیبی",
+   "بافینج ریجن",
+   "جنوبی کوموے",
+   "حاوت-ساساندرا",
+   "دیز-حویت مونتاجنیس",
+   "زانزان ریجن",
+   "سود-بانداما",
+   "فروماجیر",
+   "لاکس ریجن",
+   "لگونیس ریجن",
+   "مراحووی ریجن",
+   "مویین-کاوالی",
+   "مویین-کوموی",
+   "ورودووجوو",
+   "ں ’ زی-کوموی"
+  ],
+  "vi": [
+   "Agnéby",
+   "Dix-Huit Montagnes",
+   "Fromager",
+   "Haut-Sassandra",
+   "Khu vực Bafing",
+   "Khu vực Lacs",
+   "Khu vực Lagunes",
+   "Khu vực Marahoué",
+   "Khu vực Zanzan",
+   "Moyen-Cavally",
+   "Moyen-Comoé",
+   "N'zi-Comoé",
+   "Sud-Bandama",
+   "Sud-Comoé",
+   "Worodougou"
+  ],
+  "zh": [
+   "上萨桑德拉区",
+   "上薩桑德拉區",
+   "下萨桑德拉区",
+   "中卡瓦利区",
+   "中卡瓦利區",
+   "中科莫埃区",
+   "十八山区",
+   "十八山區",
+   "南科莫埃区",
+   "南科莫埃區",
+   "南邦达马区",
+   "南邦達馬區",
+   "巴芬区",
+   "弗罗马格尔区",
+   "弗羅馬格爾區",
+   "恩济-科莫埃区",
+   "恩濟-科莫埃區",
+   "沃罗杜古区",
+   "沃羅杜古區",
+   "泻湖",
+   "湖泊区",
+   "湖泊區",
+   "潟湖區",
+   "登盖莱区",
+   "萨瓦纳区",
+   "薩瓦納區",
+   "赞赞区",
+   "邦达马河谷区",
+   "邦達馬河谷區",
+   "阿涅比区",
+   "馬拉韋區",
+   "马拉韦区"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "am": [
+   "አቢጃን",
+   "ያሙሱክሮ"
+  ],
+  "ar": [
+   "أبنغورو",
+   "أبيدجان",
+   "أغبوفيل",
+   "أومي",
+   "باوافل",
+   "بواكي",
+   "بينجرفيل",
+   "جراند بسام",
+   "دابو",
+   "ديفو، ساحل العاج",
+   "سان بيدرو",
+   "سوبري",
+   "غانيوا",
+   "كورهوغو",
+   "مان",
+   "ياموسوكرو"
+  ],
+  "az": [
+   "Abican",
+   "Buake",
+   "Qrand-Bassam",
+   "Yamosukro"
+  ],
+  "be": [
+   "Абенгуру",
+   "Абіджан",
+   "Адзапэ",
+   "Буаке",
+   "Буафле",
+   "Бінжэрвіль",
+   "Дыво",
+   "Караго",
+   "Ямусукра"
+  ],
+  "bg": [
+   "Абиджан",
+   "Бонуа",
+   "Вавоуа",
+   "Синфра",
+   "Ямусукро"
+  ],
+  "bn": [
+   "আগবোভিলি",
+   "আবিজান",
+   "আবেনগৌড়ু",
+   "ইয়ামুসুক্রো",
+   "উমে",
+   "কোরহোগো",
+   "গাগনোয়া",
+   "ডিভো, আইভরি কোস্ট",
+   "বুয়াকে",
+   "সোব্রে",
+   "স্লাভুনস্কি ব্রড"
+  ],
+  "bo": [
+   "ཡམ་སོ་ཁེ་རོ།"
+  ],
+  "bs": [
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "ca": [
+   "Abengourou",
+   "Abidjan",
+   "Bingerville",
+   "Bondoukou",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Ferkéssédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Lakota",
+   "San-Pédro",
+   "Yamoussoukro"
+  ],
+  "ckb": [
+   "ئابیجان",
+   "یامووسووکرۆ"
+  ],
+  "cs": [
+   "Abidžan",
+   "Bouaké",
+   "Danané",
+   "Divo",
+   "Duékoué",
+   "Gagnoa",
+   "Grand Bassam",
+   "Korhogo",
+   "Man",
+   "San-Pédro",
+   "Yamoussoukro"
+  ],
+  "cy": [
+   "Abidjan",
+   "Bingerville",
+   "Soubré",
+   "Yamoussoukro"
+  ],
+  "da": [
+   "Abengourou",
+   "Abidjan",
+   "Agboville",
+   "Bondoukou",
+   "Bouaké",
+   "Dabou",
+   "Divo, Ivory Coast",
+   "Gagnoa",
+   "Grand Bassam",
+   "Korhogo",
+   "Man",
+   "Oumé",
+   "San Pédro",
+   "Soubré",
+   "Yamoussoukro"
+  ],
+  "de": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Korhogo",
+   "Lakota",
+   "Man",
+   "San-Pédro",
+   "Sinfra",
+   "Soubré",
+   "Vavoua",
+   "Yamoussoukro"
+  ],
+  "el": [
+   "Αγκμποβίλ",
+   "Αμπενγκουρού",
+   "Αμπιτζάν",
+   "Αντζοπέ",
+   "Βαβουά",
+   "Γιαμουσουκρό",
+   "Γκανιοά",
+   "Γκραν-Μπασάμ",
+   "Ισιά",
+   "Κορογκό",
+   "Λακοτά",
+   "Μαν",
+   "Μπανζερβίλ",
+   "Μπλολεκέν",
+   "Μπονουά",
+   "Μποντουκού",
+   "Μπουακέ",
+   "Μπουαφλέ",
+   "Νταμπού",
+   "Ντιβό",
+   "Ντυεκουέ",
+   "Ουμέ",
+   "Σαν-Πεντρό",
+   "Σινφρά",
+   "Σουμπρέ",
+   "Φερκεσεντουγκού"
+  ],
+  "en": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia",
+   "Korhogo",
+   "Lakota",
+   "Man",
+   "Méagui",
+   "Oumé",
+   "San-Pédro",
+   "Sinfra",
+   "Soubré",
+   "Tabou",
+   "Vavoua",
+   "Yamoussoukro"
+  ],
+  "eo": [
+   "Abengourou",
+   "Abiĝano",
+   "Bouaké",
+   "Divo",
+   "Gagnoa",
+   "Jamusukro",
+   "Korhogo",
+   "Man",
+   "San Pédro",
+   "Soubré"
+  ],
+  "es": [
+   "Abengourou",
+   "Abiyán",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia",
+   "Korhogo",
+   "Lakota",
+   "Man",
+   "Méagui",
+   "Oumé",
+   "San-Pédro",
+   "Sinfra",
+   "Soubré",
+   "Tabou",
+   "Vavoua",
+   "Yamusukro"
+  ],
+  "et": [
+   "Abengourou",
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "eu": [
+   "Abidjan",
+   "Adzopé",
+   "Jamusukro"
+  ],
+  "fa": [
+   "آبیجان",
+   "ابنگورو",
+   "اگباویل",
+   "بوآکه",
+   "سن-پدرو، ساحل عاج",
+   "گنووا",
+   "یاموسوکرو"
+  ],
+  "fi": [
+   "Abengourou",
+   "Abidjan",
+   "Agboville",
+   "Bingerville",
+   "Bouaké",
+   "Dabou",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Korhogo",
+   "Man",
+   "Oumé",
+   "San-Pédro",
+   "Soubré",
+   "Tabou",
+   "Yamoussoukro"
+  ],
+  "fr": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia",
+   "Korhogo",
+   "Lakota",
+   "Man",
+   "Méagui",
+   "Oumé",
+   "San-Pédro",
+   "Sinfra",
+   "Soubré",
+   "Tabou",
+   "Vavoua",
+   "Yamoussoukro"
+  ],
+  "ga": [
+   "Abidjan",
+   "Bouaké",
+   "Korhogo",
+   "Oumé",
+   "Yamoussoukro"
+  ],
+  "gl": [
+   "Abidjan",
+   "Duékoué",
+   "Grand-Bassam",
+   "Korhogo",
+   "Yamoussoukro"
+  ],
+  "gn": [
+   "Ambijã",
+   "Iamusúkoro",
+   "Mbuake"
+  ],
+  "gu": [
+   "અબિદ્જાન",
+   "અબેંગોરૌ",
+   "એગ્બોવિલે",
+   "ઑમે",
+   "કોરહોગો",
+   "ગેગ્નોઆ",
+   "દિવો, આઇવરી કોસ્ટ",
+   "બ્યૂકે",
+   "મેન",
+   "યામોસ્સોક્રો",
+   "સૌબ્રે"
+  ],
+  "ha": [
+   "Abidjan",
+   "Bouaké",
+   "Grand-Bassam",
+   "Yamoussoukro"
+  ],
+  "he": [
+   "אביג'אן",
+   "אבנגורו",
+   "אדזופה",
+   "אומה",
+   "איסיה",
+   "בואפלה",
+   "בואקה",
+   "בונדוקו",
+   "בונואה",
+   "בינגרוויל",
+   "גנגיונאה",
+   "גראן-בסאם",
+   "דאבו",
+   "דיבו",
+   "יאמוסוקרו",
+   "לקוטה",
+   "מן",
+   "סן פדרו (חוף השנהב)",
+   "קורוגו"
+  ],
+  "hi": [
+   "अद्ज़ोपे",
+   "अबाँगुरु",
+   "अबिदजान",
+   "इसिया",
+   "उमी",
+   "एगबोविल्ले",
+   "कोरोगो",
+   "गान्योआ",
+   "गुइग्लो",
+   "ग्रां-बासाम",
+   "ताबू",
+   "दानाने",
+   "दाबू",
+   "दीवो",
+   "दुएकोए",
+   "फ़ेर्केसेदुगु",
+   "बिंगरविल",
+   "बुआफ़्ले",
+   "बोंदुकु",
+   "बोनोआ",
+   "ब्लोलेक्विन",
+   "ब्वाके",
+   "माँ",
+   "मेआगी",
+   "यामुसूक्रो",
+   "लकोटा",
+   "वावुआ",
+   "सान-पेद्रो",
+   "सिनफ्रा",
+   "सुब्र"
+  ],
+  "hr": [
+   "Abengourou",
+   "Abidjan",
+   "Agboville",
+   "Bondoukou",
+   "Bouaflé",
+   "Bouaké",
+   "Divo",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Korhogo",
+   "Man",
+   "San Pédro",
+   "Yamoussoukro"
+  ],
+  "ht": [
+   "Abidjan",
+   "Yamousoukro"
+  ],
+  "hu": [
+   "Abidjan",
+   "Bouaké",
+   "Man",
+   "San-Pédro",
+   "Yamoussoukro"
+  ],
+  "hy": [
+   "Աբիջան",
+   "Ագբովիլ",
+   "Աձոպե",
+   "Բուակե",
+   "Դաբոու",
+   "Յամուսուկրո",
+   "Սուբրե"
+  ],
+  "id": [
+   "Abengourou",
+   "Abidjan",
+   "Agboville",
+   "Bingerville",
+   "Bouaké",
+   "Divo, Pantai Gading",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Korhogo",
+   "Man",
+   "Oumé",
+   "San-Pédro",
+   "Soubré",
+   "Yamoussoukro"
+  ],
+  "ig": [
+   "Bondoukou",
+   "Yamoussoukro"
+  ],
+  "is": [
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "it": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Dipartimento di Sinfra",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia",
+   "Korhogo",
+   "Lakota",
+   "Man",
+   "Méagui",
+   "Oumé",
+   "San Pédro",
+   "Soubré",
+   "Tabou (Costa d'Avorio)",
+   "Vavoua",
+   "Yamoussoukro"
+  ],
+  "ja": [
+   "アグボビル",
+   "アゾペ",
+   "アバングールー",
+   "アビジャン",
+   "イッシア",
+   "ウメ",
+   "ガニョア",
+   "ギグロ",
+   "グラン・バッサム",
+   "コロゴ",
+   "サン＝ペドロ",
+   "スブレ",
+   "ダブ",
+   "ディボ",
+   "デュエクエ",
+   "バンジェルヴィル",
+   "フェルケセドゥグ",
+   "ブアケ",
+   "ブアフレ",
+   "ボヌア",
+   "ボンドゥク",
+   "マン",
+   "ヤムスクロ",
+   "ラコタ"
+  ],
+  "ka": [
+   "აბიჯანი",
+   "ბუაკე",
+   "გაგნოა",
+   "გრან-ბასამი",
+   "იამუსუკრო",
+   "კოროგო",
+   "მანი",
+   "სან-პედრო"
+  ],
+  "kk": [
+   "Абенгуру",
+   "Абиджан",
+   "Агбовиль",
+   "Адзопе",
+   "Бинжервиль",
+   "Бондуку",
+   "Бонуа",
+   "Буаке",
+   "Буафле",
+   "Ганьоа",
+   "Гигло",
+   "Гран-Басам",
+   "Дабу",
+   "Данане",
+   "Диво",
+   "Дуэкуэ",
+   "Исиа",
+   "Корого",
+   "Ман",
+   "Сан-Педро",
+   "Субре",
+   "Уме",
+   "Феркеседугу",
+   "Ямусукро"
+  ],
+  "kn": [
+   "ಅಗ್ಬೋವಿಲ್ಲೆ",
+   "ಅಬಿಜಾನ್",
+   "ಅಬೆಂಗೌರೋ",
+   "ಒಮೆ",
+   "ಕೊರೊಗೊ",
+   "ಗಗ್ನೋವಾ",
+   "ಡಿವೊ, ಐವರಿ ಕೋಸ್ಟ್",
+   "ಬೌಕೆ",
+   "ಮ್ಯಾನ್",
+   "ಯಮೌಸೌಕ್ರೋ",
+   "ಸೌಬರ್"
+  ],
+  "ko": [
+   "가그노아",
+   "그랑바상",
+   "디보",
+   "봉두쿠",
+   "부아케",
+   "상페드로",
+   "수브레",
+   "아그보빌",
+   "아방구루",
+   "아비장",
+   "야무수크로",
+   "우미",
+   "코로고",
+   "페르케세두구"
+  ],
+  "ku": [
+   "Yamussukro"
+  ],
+  "ky": [
+   "Абиджан шаары",
+   "Буаке",
+   "Ямусукро"
+  ],
+  "lb": [
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "lt": [
+   "Abenguru",
+   "Abidžanas",
+   "Adzopė",
+   "Agbovilis",
+   "Bingervilis",
+   "Bonduku",
+   "Buaflė",
+   "Bvakė",
+   "Dabu",
+   "Divas",
+   "Dvekvė",
+   "Ferkesedugu",
+   "Ganjoa",
+   "Giljas",
+   "Gran Basamas",
+   "Isija",
+   "Jamusukras",
+   "Korhogas",
+   "Manas",
+   "Oumė",
+   "San Pedras",
+   "Subrė"
+  ],
+  "lv": [
+   "Abenguru",
+   "Abidžana",
+   "Agbovile",
+   "Buake",
+   "Divo, Kotdivuāra",
+   "Gaņoa",
+   "Jamusukro",
+   "Korhoga",
+   "Mana",
+   "Oume",
+   "Subre"
+  ],
+  "mg": [
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "mk": [
+   "Јамусукро",
+   "Абиџан"
+  ],
+  "ml": [
+   "അബിജാൻ",
+   "മാൻ",
+   "യമൂസ്സൂക്രോ"
+  ],
+  "mn": [
+   "Абижан хот",
+   "Ямусукро хот"
+  ],
+  "mr": [
+   "अगोबोली",
+   "अबेंगोरू",
+   "आबिजान",
+   "ओमे",
+   "कोरहोगो",
+   "ग्नानोआ",
+   "दिवो, आयव्हरी कोस्ट",
+   "ब्यूएक",
+   "मॅन",
+   "यामूसूक्रो",
+   "सौबर"
+  ],
+  "ms": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouake",
+   "Dabou",
+   "Danané",
+   "Divo, Ivory Coast",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia, Ivory Coast",
+   "Korhogo",
+   "Man, Ivory Coast",
+   "Méagui",
+   "Oumé",
+   "San-Pédro",
+   "Sinfra",
+   "Soubré",
+   "Tabou",
+   "Vavoua",
+   "Yamoussoukro"
+  ],
+  "mt": [
+   "Bouaké",
+   "Grand-Bassam"
+  ],
+  "nb": [
+   "Abengourou",
+   "Abidjan",
+   "Agboville",
+   "Bingerville",
+   "Bondoukou",
+   "Bouaflé",
+   "Bouaké",
+   "Divo",
+   "Gagnoa",
+   "Grand Bassam",
+   "Guiglo",
+   "Korhogo",
+   "Man",
+   "Oume",
+   "San-pédro",
+   "Soubre",
+   "Yamoussoukro"
+  ],
+  "ne": [
+   "ग्रयाण्ड-बस्सम"
+  ],
+  "nl": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia Department",
+   "Korhogo",
+   "Man",
+   "Oumé",
+   "San-Pédro",
+   "Soubré",
+   "Yamoussoukro"
+  ],
+  "pa": [
+   "ਅਬੀਜਾਨ",
+   "ਯਾਮੂਸੂਕਰੋ"
+  ],
+  "pl": [
+   "Abengourou",
+   "Abidżan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand Bassam",
+   "Guiglo",
+   "Issia",
+   "Jamusukro",
+   "Korhogo",
+   "Lakota (Wybrzeże Kości Słoniowej)",
+   "Man",
+   "Méagui",
+   "Oumé",
+   "San Pédro",
+   "Soubré",
+   "Tabou",
+   "Vavoua"
+  ],
+  "ps": [
+   "ابیجان",
+   "یاموسوکرو"
+  ],
+  "pt": [
+   "Abengourou",
+   "Abidjan",
+   "Abidjã",
+   "Agboville",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Divo",
+   "Ferquessedugu",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Iamussucro",
+   "Korhogo",
+   "Man",
+   "Oumé",
+   "Soubré",
+   "Yamoussoukro"
+  ],
+  "qu": [
+   "Yamusukru"
+  ],
+  "ro": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bloléquin",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Divo, Coasta de Fildeș",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand Bassam",
+   "Guiglo",
+   "Issia",
+   "Korhogo",
+   "Man, Coasta de Fildeș",
+   "Méagui",
+   "Oumé",
+   "San Pédro",
+   "Soubré",
+   "Tabou, Coasta de Fildeș",
+   "Yamoussoukro"
+  ],
+  "ru": [
+   "Абенгуру",
+   "Абиджан",
+   "Агбовиль",
+   "Адзопе",
+   "Бинжервиль",
+   "Блолекен",
+   "Бондуку",
+   "Бонуа",
+   "Буаке",
+   "Буафле",
+   "Вавуа",
+   "Ганьоа",
+   "Гигло",
+   "Гран-Басам",
+   "Дабу",
+   "Данане",
+   "Диво",
+   "Дуэкуэ",
+   "Исиа",
+   "Корого",
+   "Лакота",
+   "Ман",
+   "Сан-Педро",
+   "Синфра",
+   "Субре",
+   "Табу",
+   "Уме",
+   "Феркеседугу",
+   "Ямусукро"
+  ],
+  "rw": [
+   "Abidjan"
+  ],
+  "sd": [
+   "ابينگوئرو",
+   "ديوو، آئيوري ڪوسٽ",
+   "سان پيڊرو، آئيوري ڪوسٽ",
+   "سوئبري",
+   "عابدجان",
+   "يامسوڪرو",
+   "گئگنوئا"
+  ],
+  "si": [
+   "අග්බෝවිලි",
+   "අබිජාන්",
+   "අබේන්ගොඋරු",
+   "ඔඋමේ",
+   "කොර්තෝගෝ",
+   "ගැග් නොවා",
+   "ඩිවෝ අයිවරි කෝස්ට්",
+   "බෝකේ",
+   "මාන්",
+   "යාමොසුක්‍රෝ",
+   "සෞබ්රේ"
+  ],
+  "sk": [
+   "Abidjan",
+   "Bouaké",
+   "Man",
+   "Yamoussoukro"
+  ],
+  "sl": [
+   "Abengourou",
+   "Abidžan",
+   "Agboville",
+   "Bingerville",
+   "Bouaké",
+   "Dabou",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Korhogo",
+   "Man",
+   "San-Pédro",
+   "Soubré",
+   "Yamoussoukro"
+  ],
+  "sn": [
+   "Yamoussoukro"
+  ],
+  "so": [
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "sq": [
+   "Abidjan",
+   "Jamusukro"
+  ],
+  "sr": [
+   "Јамусукро",
+   "Абиџан"
+  ],
+  "sv": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bingerville",
+   "Bondoukou",
+   "Bonoua",
+   "Bouaflé",
+   "Bouaké",
+   "Dabou",
+   "Danané",
+   "Divo",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia",
+   "Korhogo",
+   "Lakota",
+   "Man",
+   "Oumé",
+   "San-Pédro",
+   "Sinfra",
+   "Soubré",
+   "Tabou",
+   "Vavoua",
+   "Yamoussoukro"
+  ],
+  "sw": [
+   "Abengourou",
+   "Abidjan",
+   "Adzopé (mji)",
+   "Agboville",
+   "Bingerville",
+   "Bondoukou",
+   "Bouaké",
+   "Dabou",
+   "Danané (mji)",
+   "Duékoué",
+   "Ferkessédougou",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Guiglo",
+   "Issia (mji)",
+   "Korhogo",
+   "Man",
+   "Oumé (mji)",
+   "Sinfra (mji)",
+   "Soubré",
+   "Tarafa ya Bonoua",
+   "Tarafa ya San-Pédro",
+   "Yamoussoukro",
+   "tarafa ya Méagui"
+  ],
+  "ta": [
+   "அஃபோவில்லே",
+   "அபிஜான்",
+   "அபேங்கோவுரோவு",
+   "கஃநோயா",
+   "கொர்ஹோகோ",
+   "சோவுப்ரே",
+   "டிவோ , ஐவோரி கோஸ்ட்",
+   "பியூஎக்",
+   "மண்",
+   "யாமூசூக்ரோ",
+   "வுமே"
+  ],
+  "te": [
+   "అగ్బోవిల్లె",
+   "అబిద్ జాన్",
+   "అబెంగౌరౌ",
+   "కోర్హోగో",
+   "గగన్ఒఅ",
+   "డివో, ఐవరీ కోస్ట్",
+   "బువాకే",
+   "మాన్",
+   "యామోసూక్రో",
+   "వుమీ",
+   "సుబ్ర"
+  ],
+  "tg": [
+   "Абиджан",
+   "Буаке",
+   "Ганёа",
+   "Диво",
+   "Корҳого",
+   "Сан-Педро (Кот-д’Ивуар)",
+   "Ямусукро"
+  ],
+  "th": [
+   "คอร์โฮโก",
+   "ซูบร็อง",
+   "ดีโว",
+   "บัวเก",
+   "มะนิลา",
+   "ยามูซูโกร",
+   "อักโบวิล",
+   "อาบีจาน",
+   "อเบนกัวรูว",
+   "ฮิวมา",
+   "เจนัว"
+  ],
+  "tk": [
+   "Abidjan",
+   "Ýamusukro"
+  ],
+  "tl": [
+   "Abengourou",
+   "Abidjan",
+   "Yamoussoukro"
+  ],
+  "tr": [
+   "Abengouro",
+   "Abidjan",
+   "Adzopé",
+   "Agboville",
+   "Bondoukou",
+   "Bouaké",
+   "Divo, Fildişi Sahili",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Korhoga",
+   "Man",
+   "Oume",
+   "Soubre",
+   "Tabu",
+   "Yamoussoukro"
+  ],
+  "tt": [
+   "Абиҗан"
+  ],
+  "ug": [
+   "يامۇسسۇكرو"
+  ],
+  "uk": [
+   "Абенгуру",
+   "Абіджан",
+   "Агбовіль",
+   "Адзопе",
+   "Бондуку",
+   "Бонуа",
+   "Буаке",
+   "Бінжервіль",
+   "Вавуа",
+   "Дабу",
+   "Данане",
+   "Дуекуе",
+   "Діво",
+   "Короґо",
+   "Ман",
+   "Меаґі",
+   "Сан-Педро",
+   "Субре",
+   "Сінфра",
+   "Табу (Кот-д'Івуар)",
+   "Уме",
+   "Феркеседуґу",
+   "Ямусукро",
+   "Ґаньоа",
+   "Ґран-Басам",
+   "Ґіґло"
+  ],
+  "ur": [
+   "آبدجان",
+   "ابینگؤرؤ",
+   "ادزوپے",
+   "اگبوویل",
+   "بؤافلے",
+   "بنجرویل",
+   "بوندؤکؤ",
+   "بوواکے",
+   "دابؤ",
+   "دوئکؤے",
+   "دیوو، آئیوری کوسٹ",
+   "سؤبرے",
+   "سان-پیدرو، آئیوری کوسٹ",
+   "فیکیسیدؤگؤ",
+   "من",
+   "وومی",
+   "ڈانانے",
+   "کورہوگو",
+   "گاگنوا",
+   "گرینڈ-باسم",
+   "گویگلو",
+   "یاموسسوکرو"
+  ],
+  "uz": [
+   "Abengourou",
+   "Abidjan",
+   "Buake",
+   "Yamusukro"
+  ],
+  "vi": [
+   "Abengourou",
+   "Abidjan",
+   "Agboville",
+   "Bouake",
+   "Divo, Bờ Biển Ngà",
+   "Gagnoa",
+   "Grand-Bassam",
+   "Korhogo",
+   "Man",
+   "Oume",
+   "Soubre",
+   "Yamoussoukro"
+  ],
+  "yo": [
+   "Abidjan",
+   "Grand Bassam",
+   "Yamoussoukro"
+  ],
+  "zh": [
+   "乌梅",
+   "亚穆苏克罗",
+   "伊西亞",
+   "加尼奧阿",
+   "吉格洛",
+   "圣佩德罗",
+   "大巴萨姆",
+   "大巴薩姆",
+   "布瓦凯",
+   "布瓦凱",
+   "布瓦夫莱",
+   "布瓦夫萊",
+   "曼鎮",
+   "曼镇",
+   "烏梅",
+   "班熱維爾",
+   "瓦武阿",
+   "科霍戈",
+   "聖佩德羅",
+   "苏布雷",
+   "蘇布雷",
+   "費爾凱塞杜古",
+   "费尔凯塞杜古",
+   "达布",
+   "迪埃奎",
+   "迪沃",
+   "達布",
+   "達納內",
+   "邦杜庫",
+   "阿佐佩",
+   "阿博維爾",
+   "阿博维尔",
+   "阿必尚",
+   "阿本古魯",
+   "阿本古鲁",
+   "阿比让"
+  ],
+  "zu": [
+   "i-Yamoussoukro"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي لدول غرب إفريقيا",
+   "برلمان ساحل العاج"
+  ],
+  "be": [
+   "Парламент Кот-д’Івуара"
+  ],
+  "bn": [
+   "পশ্চিম আফ্রিকান রাজ্যের কেন্দ্রীয় ব্যাংক"
+  ],
+  "ca": [
+   "Banc Central dels Estats d'Àfrica Occidental",
+   "Parlament de Costa d'Ivori"
+  ],
+  "cy": [
+   "Senedd y Traeth Ifori"
+  ],
+  "de": [
+   "Parlament der Elfenbeinküste",
+   "Westafrikanische Zentralbank"
+  ],
+  "el": [
+   "Κεντρική Τράπεζα της Δυτικής Αφρικής",
+   "Κοινοβούλιο της Ακτής Ελεφαντοστού"
+  ],
+  "en": [
+   "Central Bank of West African States",
+   "Parliament of Ivory Coast"
+  ],
+  "eo": [
+   "Centra Banko de Okcident-Afrikaj Ŝtatoj"
+  ],
+  "es": [
+   "Banco Central de los Estados de África Occidental",
+   "Parlamento de Costa de Marfil"
+  ],
+  "eu": [
+   "Boli Kostako Parlamentua"
+  ],
+  "fi": [
+   "Länsi-Afrikan valtioiden keskuspankki",
+   "Norsunluurannikon parlamentti"
+  ],
+  "fr": [
+   "Banque centrale des États de l'Afrique de l'Ouest",
+   "Parlement de la Côte d'Ivoire"
+  ],
+  "ga": [
+   "Banque centrale des États de l'Afrique de l'Ouest",
+   "Parlaimint an Chósta Eabhair"
+  ],
+  "he": [
+   "הבנק המרכזי של מדינות מערב אפריקה",
+   "הפרלמנט של חוף השנהב"
+  ],
+  "hy": [
+   "Արևմտյան Աֆրիկայի պետությունների կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Negara-Negara Afrika Barat",
+   "Parlemen Pantai Gading"
+  ],
+  "ig": [
+   "Central Bank nke West African States"
+  ],
+  "it": [
+   "Banca centrale degli Stati dell'Africa Occidentale",
+   "Parlamento della Costa d'Avorio"
+  ],
+  "ja": [
+   "コートジボワール議会",
+   "西アフリカ諸国中央銀行"
+  ],
+  "ka": [
+   "დასავლეთ აფრიკის ქვეყნების ცენტრალური ბანკი"
+  ],
+  "ko": [
+   "서아프리카 중앙은행"
+  ],
+  "lb": [
+   "Zentralbank vun de Westafrikanesche Staaten"
+  ],
+  "nb": [
+   "Sentralbanken for de vestafrikanske statene"
+  ],
+  "nl": [
+   "Parlement van Ivoorkust"
+  ],
+  "pl": [
+   "Centralny Bank Państw Afryki Zachodniej",
+   "Parlament Wybrzeża Kości Słoniowej"
+  ],
+  "pt": [
+   "Banco Central dos Estados da África Ocidental"
+  ],
+  "ro": [
+   "Banca Centrală a Statelor Africii de Vest",
+   "Parlamentul Coastei de Fildeș"
+  ],
+  "ru": [
+   "Парламент Кот-д’Ивуара",
+   "Центральный банк государств Западной Африки"
+  ],
+  "sd": [
+   "آئيوري ڪوسٽ جي پارليامينٽ"
+  ],
+  "sk": [
+   "Centrálna banka západoafrických štátov"
+  ],
+  "sl": [
+   "Centralna banka Zahodnoafriških držav",
+   "Parlament Slonokoščene obale"
+  ],
+  "sr": [
+   "Централна банка западноафричких држава"
+  ],
+  "tr": [
+   "Batı Afrika Devletleri Merkez Bankası"
+  ],
+  "tt": [
+   "Кот-д’Ивуар парламенты",
+   "Көнбатыш Африка дәүләтләре үзәк банкы"
+  ],
+  "uk": [
+   "Центральний банк держав Західної Африки"
+  ],
+  "uz": [
+   "Gʻarbiy Afrika davlatlari Markaziy banki"
+  ],
+  "zh": [
+   "西非国家中央银行",
+   "西非國家中央銀行",
+   "议会 (科特迪瓦)"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Alassane Ouattara"
+  ],
+  "ar": [
+   "الحسن واتارا",
+   "روبرت بوجري مامبي"
+  ],
+  "az": [
+   "Alassan Uattara"
+  ],
+  "be": [
+   "Аласан Уатара"
+  ],
+  "bn": [
+   "আলাসান ওয়াতারা"
+  ],
+  "ca": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "cs": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "da": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "de": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "el": [
+   "Αλασάν Ουαταρά",
+   "Ρομπέρ Μπεγκρέ Μαμπέ"
+  ],
+  "en": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "eo": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "es": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "et": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "eu": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "fa": [
+   "آلاسان واتارا"
+  ],
+  "fi": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "fr": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "ga": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "gl": [
+   "Alassane Ouattara"
+  ],
+  "ha": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "he": [
+   "אלאסן ואטארה",
+   "רובר בגרה ממבה"
+  ],
+  "hi": [
+   "अलासान वातारा",
+   "रोबेर बोग्रे माम्बे"
+  ],
+  "hu": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "hy": [
+   "Ալասան Ուատտարա"
+  ],
+  "id": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "is": [
+   "Robert Beugré Mambé"
+  ],
+  "it": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "ja": [
+   "アラサン・ワタラ",
+   "ロベール・マンベ"
+  ],
+  "ka": [
+   "ალასან უატარა"
+  ],
+  "kk": [
+   "Алассан Драман Уаттара"
+  ],
+  "kl": [
+   "Robert Beugré Mambé"
+  ],
+  "ko": [
+   "로베르 뵈그레 망베",
+   "알라산 우아타라"
+  ],
+  "lb": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "lt": [
+   "Alassane Ouattara"
+  ],
+  "lv": [
+   "Alasans Uatara"
+  ],
+  "mr": [
+   "आलासान वातारा"
+  ],
+  "ms": [
+   "Alassane Ouattara"
+  ],
+  "nb": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "nl": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "pl": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "ps": [
+   "الحسن واتارا"
+  ],
+  "pt": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "ro": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "ru": [
+   "Алассан Уаттара",
+   "Робер Мамбе"
+  ],
+  "sk": [
+   "Alassane Ouattara"
+  ],
+  "sl": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "sq": [
+   "Alassane Dramane Ouattara"
+  ],
+  "sr": [
+   "Аласан Утара"
+  ],
+  "sv": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "sw": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "ta": [
+   "அலசான் வட்டாரா"
+  ],
+  "tg": [
+   "Алассан Уаттара"
+  ],
+  "th": [
+   "รอแบร์ เบอเกร ม็องเบ",
+   "อาลาซาน วาตารา"
+  ],
+  "tn": [
+   "Alassane ouattara"
+  ],
+  "tr": [
+   "Alassane Ouattara",
+   "Robert Beugré Mambé"
+  ],
+  "tt": [
+   "Робер Бёгре Мамбе"
+  ],
+  "uk": [
+   "Алассан Уаттара",
+   "Робер Мамбе"
+  ],
+  "ur": [
+   "الحسن اوتارا"
+  ],
+  "vi": [
+   "Alassane Ouattara"
+  ],
+  "yo": [
+   "Alassane Ouattara"
+  ],
+  "zh": [
+   "罗贝尔·伯格雷·芒贝",
+   "羅伯特·伯格雷·孟貝",
+   "阿拉萨内·瓦塔拉"
+  ]
+ }
+}

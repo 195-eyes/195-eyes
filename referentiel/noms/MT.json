@@ -1,0 +1,2933 @@
+{
+ "code": "MT",
+ "fiche": "Q233",
+ "nom": {
+  "af": [
+   "Malta"
+  ],
+  "am": [
+   "ማልታ"
+  ],
+  "ar": [
+   "مالطا"
+  ],
+  "az": [
+   "Malta"
+  ],
+  "be": [
+   "Мальта"
+  ],
+  "bg": [
+   "Малта"
+  ],
+  "bn": [
+   "মাল্টা"
+  ],
+  "bo": [
+   "མལ་ཏ།"
+  ],
+  "bs": [
+   "Malta"
+  ],
+  "ca": [
+   "Malta"
+  ],
+  "ckb": [
+   "ماڵتا"
+  ],
+  "cs": [
+   "Malta"
+  ],
+  "cy": [
+   "Malta"
+  ],
+  "da": [
+   "Malta"
+  ],
+  "de": [
+   "Malta"
+  ],
+  "dv": [
+   "މޯލްޓާ"
+  ],
+  "dz": [
+   "མཱོལ་ཊ།"
+  ],
+  "el": [
+   "Μάλτα"
+  ],
+  "en": [
+   "Malta"
+  ],
+  "eo": [
+   "Malto"
+  ],
+  "es": [
+   "Malta"
+  ],
+  "et": [
+   "Malta"
+  ],
+  "eu": [
+   "Malta"
+  ],
+  "fa": [
+   "مالت"
+  ],
+  "fi": [
+   "Malta"
+  ],
+  "fj": [
+   "Melita"
+  ],
+  "fo": [
+   "Malta"
+  ],
+  "fr": [
+   "Malte"
+  ],
+  "ga": [
+   "Málta"
+  ],
+  "gl": [
+   "Malta"
+  ],
+  "gn": [
+   "Malta"
+  ],
+  "gu": [
+   "માલ્ટા"
+  ],
+  "ha": [
+   "Malta"
+  ],
+  "he": [
+   "מלטה"
+  ],
+  "hi": [
+   "माल्टा"
+  ],
+  "hr": [
+   "Malta"
+  ],
+  "ht": [
+   "Malt"
+  ],
+  "hu": [
+   "Málta"
+  ],
+  "hy": [
+   "Մալթա"
+  ],
+  "id": [
+   "Malta"
+  ],
+  "ig": [
+   "Malta"
+  ],
+  "is": [
+   "Malta"
+  ],
+  "it": [
+   "Malta"
+  ],
+  "ja": [
+   "マルタ"
+  ],
+  "ka": [
+   "მალტა"
+  ],
+  "kk": [
+   "Мальта"
+  ],
+  "kl": [
+   "Malta"
+  ],
+  "km": [
+   "ម៉ាល់តា"
+  ],
+  "kn": [
+   "ಮಾಲ್ಟ"
+  ],
+  "ko": [
+   "몰타"
+  ],
+  "ku": [
+   "Malta"
+  ],
+  "ky": [
+   "Мальта"
+  ],
+  "lb": [
+   "Malta"
+  ],
+  "lo": [
+   "ປະເທດມັນ"
+  ],
+  "lt": [
+   "Malta"
+  ],
+  "lv": [
+   "Malta"
+  ],
+  "mg": [
+   "Malta"
+  ],
+  "mi": [
+   "Mārata"
+  ],
+  "mk": [
+   "Малта"
+  ],
+  "ml": [
+   "മാൾട്ട"
+  ],
+  "mn": [
+   "Мальта"
+  ],
+  "mr": [
+   "माल्टा"
+  ],
+  "ms": [
+   "Malta"
+  ],
+  "mt": [
+   "Malta"
+  ],
+  "my": [
+   "မော်လတာနိုင်ငံ"
+  ],
+  "nb": [
+   "Malta"
+  ],
+  "ne": [
+   "माल्टा"
+  ],
+  "nl": [
+   "Malta"
+  ],
+  "om": [
+   "Mooltaa"
+  ],
+  "pa": [
+   "ਮਾਲਟਾ"
+  ],
+  "pl": [
+   "Malta"
+  ],
+  "ps": [
+   "مالټا"
+  ],
+  "pt": [
+   "Malta"
+  ],
+  "qu": [
+   "Malta"
+  ],
+  "ro": [
+   "Malta"
+  ],
+  "ru": [
+   "Мальта"
+  ],
+  "rw": [
+   "Malita"
+  ],
+  "sd": [
+   "مالٽا"
+  ],
+  "si": [
+   "මෝල්ටාව"
+  ],
+  "sk": [
+   "Malta"
+  ],
+  "sl": [
+   "Malta"
+  ],
+  "sm": [
+   "Melita"
+  ],
+  "sn": [
+   "Malta"
+  ],
+  "so": [
+   "Malta"
+  ],
+  "sq": [
+   "Malta"
+  ],
+  "sr": [
+   "Малта"
+  ],
+  "sv": [
+   "Malta"
+  ],
+  "sw": [
+   "Malta"
+  ],
+  "ta": [
+   "மால்ட்டா"
+  ],
+  "te": [
+   "మాల్టా"
+  ],
+  "tg": [
+   "Малта"
+  ],
+  "th": [
+   "ประเทศมอลตา"
+  ],
+  "tk": [
+   "Malta"
+  ],
+  "tl": [
+   "Malta"
+  ],
+  "to": [
+   "Malita"
+  ],
+  "tr": [
+   "Malta"
+  ],
+  "tt": [
+   "Мальта"
+  ],
+  "ug": [
+   "مالتا"
+  ],
+  "uk": [
+   "Мальта"
+  ],
+  "ur": [
+   "مالطہ"
+  ],
+  "uz": [
+   "Malta"
+  ],
+  "vi": [
+   "Malta"
+  ],
+  "xh": [
+   "Maltha"
+  ],
+  "yo": [
+   "Máltà"
+  ],
+  "zh": [
+   "馬耳他",
+   "马耳他"
+  ],
+  "zu": [
+   "IMalta"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية مالطا"
+  ],
+  "az": [
+   "Malta Respublikası"
+  ],
+  "bg": [
+   "Република Малта"
+  ],
+  "ca": [
+   "República de Malta"
+  ],
+  "el": [
+   "Δημοκρατία της Μάλτας"
+  ],
+  "en": [
+   "Republic of Malta"
+  ],
+  "eo": [
+   "Respubliko Malto"
+  ],
+  "es": [
+   "República de Malta"
+  ],
+  "fi": [
+   "Maltan tasavalta",
+   "Republic of Malta"
+  ],
+  "fr": [
+   "la République de Malte"
+  ],
+  "hu": [
+   "Máltai Köztársaság"
+  ],
+  "it": [
+   "Repubblica di Malta"
+  ],
+  "ja": [
+   "マルタ共和国"
+  ],
+  "km": [
+   "ម៉ាល់ត៍",
+   "សាធារណរដ្ឋម៉ាល់តា"
+  ],
+  "ko": [
+   "몰타 공화국",
+   "🇲🇹"
+  ],
+  "mt": [
+   "Repubblika ta’ Malta"
+  ],
+  "nb": [
+   "Republikken Malta"
+  ],
+  "ne": [
+   "माल्टा (देश)"
+  ],
+  "nl": [
+   "Republiek Malta"
+  ],
+  "pl": [
+   "Republika Malty"
+  ],
+  "pt": [
+   "República de Malta"
+  ],
+  "ro": [
+   "Republica Malta"
+  ],
+  "ru": [
+   "Malta",
+   "Республика Мальта"
+  ],
+  "sk": [
+   "Maltská republika"
+  ],
+  "sl": [
+   "Republika Malta",
+   "🇲🇹"
+  ],
+  "sm": [
+   "Le Ripapelika o Melita"
+  ],
+  "sr": [
+   "Република Малта"
+  ],
+  "sv": [
+   "Republiken Malta"
+  ],
+  "ur": [
+   "مالٹا"
+  ],
+  "zh": [
+   "馬爾他",
+   "马耳他"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "مالطي",
+   "مالطية",
+   "مالطيون"
+  ],
+  "bn": [
+   "মাল্টীয়"
+  ],
+  "de": [
+   "Malteser",
+   "Malteserin",
+   "Malteserinnen"
+  ],
+  "en": [
+   "Maltese"
+  ],
+  "eo": [
+   "Maltano"
+  ],
+  "fr": [
+   "Maltais",
+   "Maltaise"
+  ],
+  "ga": [
+   "Máltach"
+  ],
+  "he": [
+   "מלטזי",
+   "מלטזית"
+  ],
+  "hu": [
+   "máltai"
+  ],
+  "it": [
+   "maltese",
+   "maltesi"
+  ],
+  "pl": [
+   "Maltanka",
+   "Maltańczyk"
+  ],
+  "pt": [
+   "maltense"
+  ],
+  "ro": [
+   "maltez",
+   "maltezi",
+   "malteză"
+  ],
+  "ru": [
+   "мальтийцы"
+  ],
+  "sl": [
+   "Maltežan",
+   "Maltežanka"
+  ],
+  "uk": [
+   "мальтійка",
+   "мальтійці",
+   "мальтієць"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Valletta"
+  ],
+  "am": [
+   "ቫሌታ"
+  ],
+  "ar": [
+   "البلد"
+  ],
+  "az": [
+   "Valletta"
+  ],
+  "be": [
+   "Валета"
+  ],
+  "bg": [
+   "Валета"
+  ],
+  "bn": [
+   "ভাল্লেত্তা"
+  ],
+  "bo": [
+   "ཝ་ལེ་ཐ།"
+  ],
+  "bs": [
+   "Valletta"
+  ],
+  "ca": [
+   "La Valletta"
+  ],
+  "ckb": [
+   "ڤالێتا"
+  ],
+  "cs": [
+   "Valletta"
+  ],
+  "cy": [
+   "Valletta"
+  ],
+  "da": [
+   "Valletta"
+  ],
+  "de": [
+   "Valletta"
+  ],
+  "el": [
+   "Βαλέτα"
+  ],
+  "en": [
+   "Valletta"
+  ],
+  "eo": [
+   "La-Valeto"
+  ],
+  "es": [
+   "La Valeta"
+  ],
+  "et": [
+   "Valletta"
+  ],
+  "eu": [
+   "Valleta"
+  ],
+  "fa": [
+   "والتا"
+  ],
+  "fi": [
+   "Valletta"
+  ],
+  "fr": [
+   "La Valette"
+  ],
+  "ga": [
+   "Vaileite"
+  ],
+  "gl": [
+   "A Valeta"
+  ],
+  "gu": [
+   "વેલેટા"
+  ],
+  "ha": [
+   "Valletta"
+  ],
+  "he": [
+   "ולטה"
+  ],
+  "hi": [
+   "वैलेटा"
+  ],
+  "hr": [
+   "Valletta"
+  ],
+  "ht": [
+   "La Valèt"
+  ],
+  "hu": [
+   "Valletta"
+  ],
+  "hy": [
+   "Վալետա"
+  ],
+  "id": [
+   "Valletta"
+  ],
+  "is": [
+   "Valletta"
+  ],
+  "it": [
+   "La Valletta"
+  ],
+  "ja": [
+   "バレッタ"
+  ],
+  "ka": [
+   "ვალეტა"
+  ],
+  "kk": [
+   "Валлетта"
+  ],
+  "kn": [
+   "ವೆಲೆಟ್ಟ"
+  ],
+  "ko": [
+   "발레타"
+  ],
+  "ku": [
+   "La Valet"
+  ],
+  "ky": [
+   "Валлетта"
+  ],
+  "lb": [
+   "Valletta"
+  ],
+  "lt": [
+   "Valeta"
+  ],
+  "lv": [
+   "Valleta"
+  ],
+  "mg": [
+   "Valetta"
+  ],
+  "mi": [
+   "Whāreta"
+  ],
+  "mk": [
+   "Валета"
+  ],
+  "ml": [
+   "വലേറ്റ"
+  ],
+  "mn": [
+   "Валлетта"
+  ],
+  "mr": [
+   "व्हॅलेटा"
+  ],
+  "ms": [
+   "Valletta"
+  ],
+  "mt": [
+   "Valletta"
+  ],
+  "my": [
+   "ဗယ်လက်တာမြို့"
+  ],
+  "nb": [
+   "Valletta"
+  ],
+  "ne": [
+   "भलेट"
+  ],
+  "nl": [
+   "Valletta"
+  ],
+  "pa": [
+   "ਵਲੈਟਾ"
+  ],
+  "pl": [
+   "Valletta"
+  ],
+  "ps": [
+   "والتا"
+  ],
+  "pt": [
+   "Valeta"
+  ],
+  "qu": [
+   "Valletta"
+  ],
+  "ro": [
+   "Valletta"
+  ],
+  "ru": [
+   "Валлетта"
+  ],
+  "sd": [
+   "ويليٽا"
+  ],
+  "si": [
+   "වැලේටා"
+  ],
+  "sk": [
+   "Valletta"
+  ],
+  "sl": [
+   "Valletta"
+  ],
+  "sn": [
+   "Valletta"
+  ],
+  "so": [
+   "Valletta"
+  ],
+  "sq": [
+   "Valeta"
+  ],
+  "sr": [
+   "Валета"
+  ],
+  "sv": [
+   "Valletta"
+  ],
+  "sw": [
+   "Valletta"
+  ],
+  "ta": [
+   "வல்லெட்டா"
+  ],
+  "te": [
+   "వల్లెట్టా"
+  ],
+  "tg": [
+   "Валлетта"
+  ],
+  "th": [
+   "วัลเลตตา"
+  ],
+  "tk": [
+   "Walletta"
+  ],
+  "tl": [
+   "Valletta"
+  ],
+  "to": [
+   "Valeta"
+  ],
+  "tr": [
+   "Valletta"
+  ],
+  "tt": [
+   "Валлетта"
+  ],
+  "uk": [
+   "Валлетта"
+  ],
+  "ur": [
+   "البلد"
+  ],
+  "uz": [
+   "Valletta"
+  ],
+  "vi": [
+   "Valletta"
+  ],
+  "xh": [
+   "Valletta"
+  ],
+  "yo": [
+   "Valletta"
+  ],
+  "zh": [
+   "瓦莱塔",
+   "瓦萊塔"
+  ],
+  "zu": [
+   "i-Valletta"
+  ]
+ },
+ "region": {
+  "ar": [
+   "المنطقة الجنوبية",
+   "المنطقة الشمالية",
+   "غودش"
+  ],
+  "ca": [
+   "Gozo",
+   "Nord",
+   "Oriental",
+   "Regió Occidental",
+   "Regió del Port",
+   "Regió del Sud"
+  ],
+  "cs": [
+   "Jižní region",
+   "Region Gozo",
+   "Severní region"
+  ],
+  "de": [
+   "Nördliche Region",
+   "Region Gozo",
+   "Südliche Region, Malta"
+  ],
+  "en": [
+   "Eastern Region",
+   "Gozo Region",
+   "Northern Region",
+   "Port Region",
+   "Southern Region",
+   "Western Region"
+  ],
+  "eo": [
+   "Regiono havena",
+   "Regiono norda",
+   "Regiono okcidenta",
+   "Regiono orienta",
+   "Regiono suda",
+   "regiono Gozo"
+  ],
+  "es": [
+   "Región de Gozo"
+  ],
+  "fa": [
+   "منطقه جنوبی مالت",
+   "منطقه شمالی مالت",
+   "منطقه گوزو"
+  ],
+  "fr": [
+   "Gozo",
+   "région Est",
+   "région Nord",
+   "région Ouest",
+   "région Sud",
+   "région du Port"
+  ],
+  "hy": [
+   "Գոցո",
+   "Հյուսիսային շրջան, Մալթա"
+  ],
+  "it": [
+   "Regione Meridionale",
+   "Regione Occidentale",
+   "Regione Orientale",
+   "Regione Settentrionale",
+   "Regione del Porto (Malta)",
+   "regione di Gozo"
+  ],
+  "ja": [
+   "ゴゾ地方",
+   "北部地域",
+   "南部地方"
+  ],
+  "lv": [
+   "Dienvidu reģions (Malta)"
+  ],
+  "mt": [
+   "Għawdex",
+   "Reġjun tal-Lvant",
+   "Reġjun tal-Port, Malta",
+   "Reġjun tal-Punent, Malta",
+   "Reġjun tan-Nofsinnhar",
+   "Tramuntana"
+  ],
+  "nb": [
+   "Reġjun Għawdex",
+   "Reġjun Nofsinhar",
+   "Reġjun Tramuntana"
+  ],
+  "nl": [
+   "Gozo"
+  ],
+  "ro": [
+   "Regiunea Gozo",
+   "Regiunea Nordică",
+   "Regiunea Portuară",
+   "Regiunea Sudică",
+   "Regiunea de Est",
+   "Regiunea de Vest"
+  ],
+  "ru": [
+   "Восточный регион",
+   "Гоцо",
+   "Западный регион",
+   "Северный регион",
+   "Южный регион"
+  ],
+  "sl": [
+   "Gozo",
+   "Južna regija",
+   "Pristaniška regija",
+   "Severna regija",
+   "Vzhodna regija",
+   "Zahodna regija"
+  ],
+  "tt": [
+   "Көнбатыш төбәге",
+   "Көнчыгыш төбәге",
+   "Көньяк төбәге",
+   "Төньяк тәбәге"
+  ],
+  "uk": [
+   "Гоцо",
+   "Південний регіон",
+   "Північний регіон"
+  ],
+  "ur": [
+   "جنوبی علاقہ، مالٹا",
+   "شمالی علاقہ، مالٹا",
+   "گوزو علاقہ"
+  ],
+  "zh": [
+   "哥佐地區",
+   "戈佐地区",
+   "馬耳他北部地區",
+   "馬耳他南部區域",
+   "马耳他北部地区",
+   "马耳他南部区域"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Birkirkara",
+   "Fgura",
+   "Valletta"
+  ],
+  "am": [
+   "ቢርኪርካራ",
+   "ቫሌታ"
+  ],
+  "ar": [
+   "البلد",
+   "الجزيرة",
+   "الرباط",
+   "الرحل الجديد",
+   "الزراق",
+   "الزيتون",
+   "الشعراء",
+   "الفكورة",
+   "المرسى",
+   "المصيدة",
+   "الموسطة",
+   "النشار",
+   "بئر زبوجة",
+   "بئر كركرة",
+   "جبار",
+   "حمرون",
+   "رحل الزبوج",
+   "رحل طرشان",
+   "سان جليان",
+   "سان جوان",
+   "سانتا فينيرا",
+   "سجاوي",
+   "سليمة",
+   "عطار",
+   "كورمي",
+   "لوقا",
+   "وادي العين"
+  ],
+  "az": [
+   "Attard",
+   "Birkirkara",
+   "Marsa",
+   "Slima",
+   "Valletta",
+   "Zabbar"
+  ],
+  "be": [
+   "Бірзебуджа",
+   "Біркіркара",
+   "Валета",
+   "Вікторыя",
+   "Забар",
+   "Зебудж",
+   "Зейтун",
+   "Зурык",
+   "Кормі",
+   "Лука",
+   "Марса",
+   "Моста",
+   "Паала",
+   "Рабат",
+   "Сент-Джуліянс",
+   "Сліма",
+   "Хамрун",
+   "Шаара"
+  ],
+  "bg": [
+   "Биркиркара",
+   "Валета",
+   "Зурик",
+   "Моста",
+   "Паола",
+   "Сент Джулианс",
+   "Слима"
+  ],
+  "bn": [
+   "আতার্ড",
+   "কর্মী",
+   "জাঘ্রা",
+   "জাব্বার",
+   "জিরা",
+   "জুরিক",
+   "জেতোন",
+   "জেব্বুগ",
+   "টারক্সিয়েন",
+   "নাক্সার",
+   "পাওলা",
+   "ফেগুরা",
+   "ফ্লামুন",
+   "বিরকিরকারা",
+   "বির্জেব্বুগা",
+   "ভাল্লেত্তা",
+   "ভিক্টোরিয়া",
+   "মারসাস্কালা",
+   "মোস্তা",
+   "রাবাত",
+   "লুকা",
+   "সান গোয়ান",
+   "সিজ্ঞিবি",
+   "সিডা",
+   "সেন্ট জুলিয়ান",
+   "স্যান্টা ভেনেরা",
+   "স্লিয়েমা"
+  ],
+  "bo": [
+   "ཝ་ལེ་ཐ།"
+  ],
+  "bs": [
+   "Fgura",
+   "Sliema",
+   "Valletta",
+   "Żurrieq"
+  ],
+  "ca": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "La Valletta",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Rabat",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Victòria",
+   "Xagħra",
+   "Ħal Qormi",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "ckb": [
+   "ئاتارد",
+   "ئیمسیدا",
+   "بیرزێبوجا",
+   "بیرکیرکارا",
+   "تارشین",
+   "حامرون، ماڵتا",
+   "زابار",
+   "زوریق",
+   "زێبوج",
+   "زەیتوون، ماڵتا",
+   "سان جوان",
+   "سان جیلیان",
+   "سانتا ڤێنێرا",
+   "سلیما",
+   "سیجیوی",
+   "فگورا",
+   "قۆرمی",
+   "لوقا",
+   "مارسا",
+   "مارساسکالا",
+   "مۆستا",
+   "ناشار",
+   "پاوۆلا",
+   "ڕابات، ماڵتا",
+   "ڤالێتا",
+   "ڤیکتۆریا، ماڵتا",
+   "گزیرا"
+  ],
+  "cs": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Qormi",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Sliema",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żurrieq"
+  ],
+  "cy": [
+   "Fgura",
+   "Valletta",
+   "Victoria"
+  ],
+  "da": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gezira",
+   "Luqa",
+   "Marsaskala",
+   "Misida",
+   "Mosta",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xagħra",
+   "Zurrieq",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun"
+  ],
+  "de": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "el": [
+   "Ατάρντ",
+   "Βαλέτα",
+   "Βικτώρια",
+   "Γκζίρα",
+   "Ζέμπουγκ",
+   "Ζέτζτουν",
+   "Ζαμπάρ",
+   "Ζουριέκ",
+   "Κόρμι",
+   "Λούκα",
+   "Μάρσα",
+   "Μαρσασκάλα",
+   "Μπιρζεμπούγκα",
+   "Μπιρκιρκάρα",
+   "Μσίντα",
+   "Μόστα",
+   "Νάκσαρ",
+   "Πάολα",
+   "Ραμπάτ",
+   "Σάγκχρα",
+   "Σάντα Βενέρα",
+   "Σαν Γκουάν",
+   "Σεντ Τζούλιανς",
+   "Σιγκιέβι",
+   "Σλιέμα",
+   "Τάρκσιεν",
+   "Φγκούρα",
+   "Χαμρούν"
+  ],
+  "en": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "eo": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "La-Valeto",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Viktorio",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "es": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "La Valeta",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Julián",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Ħaż-Żebbuġ",
+   "Żabbar",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "et": [
+   "Birkirkara",
+   "Fgura",
+   "Luqa",
+   "Msida",
+   "Qormi",
+   "Sliema",
+   "Valletta",
+   "Victoria"
+  ],
+  "eu": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valleta",
+   "Victòria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "fa": [
+   "آتارد",
+   "بیرزبوگا",
+   "بیرکیرکارا",
+   "ترزین",
+   "ربات",
+   "زابار",
+   "زاگرا",
+   "زبوگ",
+   "زوریک",
+   "زیتون",
+   "سان گوان",
+   "سانتا ونرا",
+   "سلیما",
+   "سن جولیان",
+   "سیگیوی",
+   "فگورا",
+   "لاکا",
+   "مارسا",
+   "مرسسکلا",
+   "مسیدا",
+   "موستا",
+   "ناسار",
+   "هارون",
+   "والتا",
+   "ویکتوریا",
+   "پائولا",
+   "کورمی",
+   "گزیرا"
+  ],
+  "fi": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian’s",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "fo": [
+   "Fgura"
+  ],
+  "fr": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Hamrun",
+   "La Valette",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Xagħra",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "ga": [
+   "Birkirkara",
+   "Rabat",
+   "Sliema",
+   "St. Julian's",
+   "Vaileite",
+   "Victoria",
+   "Ħamrun"
+  ],
+  "gl": [
+   "A Valeta",
+   "Fgura",
+   "Luqa",
+   "Paola",
+   "Tarxien",
+   "Xagħra"
+  ],
+  "gu": [
+   "એટર્ડ",
+   "કોરમી",
+   "ગઝીરા",
+   "ઝબ્બાર",
+   "ઝાઘ્રા",
+   "ઝુરેઈક",
+   "ઝેજતુન",
+   "ઝેબુગ",
+   "તાર્ક્સિએન",
+   "નક્સર",
+   "પાઓલા",
+   "ફગુરા",
+   "બિર્કીરકારા",
+   "બ્રીઝેબુગા",
+   "મરસાસકાલા",
+   "મસીદા",
+   "મોસ્ટા",
+   "રબટ",
+   "લુકા",
+   "વિક્ટોરિયા",
+   "વેલેટા",
+   "સાન ગ્વાન",
+   "સાન્ટા વેનેરા",
+   "સિગીએવી",
+   "સેન્ટ જુલીયન્સ",
+   "સ્લિએમા",
+   "હામરુન"
+  ],
+  "ha": [
+   "Luqa",
+   "Qormi",
+   "Tarxien",
+   "Valletta"
+  ],
+  "he": [
+   "אטארד",
+   "איז-זיתון",
+   "בירזבוג'ה",
+   "בירקירקארה",
+   "ויקטוריה",
+   "ולטה",
+   "זאבר",
+   "זבוג'",
+   "טרשין",
+   "לואה",
+   "מוסטה",
+   "מסידה",
+   "מרסה",
+   "סלימה",
+   "סנט ג'וליאן",
+   "פאולה",
+   "קורמי",
+   "רבאט"
+  ],
+  "hi": [
+   "अटार्ड",
+   "कोरमी",
+   "ज़ब्बार",
+   "ज़िरा",
+   "ज़ुर्रीक़",
+   "ज़ेबुग",
+   "ज़ेयतन",
+   "तरशीन",
+   "नक्सर",
+   "पाओला",
+   "फागुरा",
+   "बिज़ेबुगा",
+   "बीरकीरकारा",
+   "मर्सस्कला",
+   "मार्सा",
+   "मोस्टा",
+   "रबात",
+   "लुका",
+   "विक्टोरिया",
+   "वैलेटा",
+   "शारा",
+   "सान ज्वान्न",
+   "सिग्युए",
+   "सीडा",
+   "सेंट जूलियंस",
+   "सैंटा वेनेरा",
+   "स्लिमा",
+   "हम्र्न"
+  ],
+  "hr": [
+   "Attard",
+   "Birkirkara",
+   "Fgura",
+   "Luqa",
+   "Marsa",
+   "Mosta",
+   "Rabat",
+   "Sliema",
+   "St. Julian's",
+   "Valletta"
+  ],
+  "ht": [
+   "La Valèt"
+  ],
+  "hu": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Valletta",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "hy": [
+   "Ատտարդ",
+   "Բիրզեբուջա",
+   "Բիրկիրկարա",
+   "Գզիրա",
+   "Զաբար",
+   "Զաբուջ",
+   "Զեյթուն",
+   "Զուռիկ",
+   "Լուկա",
+   "Համրուն",
+   "Մարսա",
+   "Մարսասկալա",
+   "Մոստա",
+   "Նաշար",
+   "Շահրա",
+   "Ռաբաթ",
+   "Սանտա Վեներա",
+   "Սեյնթ Ջուլիանս",
+   "Սիգիևի",
+   "Սիլեմա",
+   "Վալետա",
+   "Վիկտորիա",
+   "Օրմի",
+   "Ֆգուրա"
+  ],
+  "id": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "is": [
+   "Birkirkara",
+   "Fgura",
+   "Valletta"
+  ],
+  "it": [
+   "Attard",
+   "Birchircara",
+   "Birzebbugia",
+   "Figura",
+   "Gżira",
+   "La Valletta",
+   "Luca",
+   "Marsa",
+   "Marsascala",
+   "Msida",
+   "Musta",
+   "Nasciaro",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Giovanni",
+   "Santa Venera",
+   "Siggeui",
+   "Sliema",
+   "St. Julian's",
+   "Tarscen",
+   "Xagħra",
+   "Zabbar",
+   "Zurrico",
+   "Ħamrun",
+   "Żebbuġ",
+   "Żejtun"
+  ],
+  "ja": [
+   "アタード",
+   "イムシーダ",
+   "オルミ",
+   "グジラ",
+   "サンジュワン",
+   "サンタヴェネラ",
+   "ザッパール",
+   "シッジウィー",
+   "シャーラ",
+   "スリーマ",
+   "ズッリー",
+   "センジュリアン",
+   "ゼイトゥン",
+   "ゼブージ",
+   "タルシーン",
+   "ナッシャー",
+   "ハムルーン",
+   "バレッタ",
+   "パウラ",
+   "ビルキルカラ",
+   "ビルゼブジャ",
+   "フグーラ",
+   "マルサ",
+   "マルサスカラ",
+   "モスタ",
+   "ラバト",
+   "ルア"
+  ],
+  "ka": [
+   "ვალეტა",
+   "სლიმა"
+  ],
+  "kk": [
+   "Валлетта"
+  ],
+  "kn": [
+   "ಅಟ್ಟಾರ್ಡ್",
+   "ಕ್ರೋಮಿ",
+   "ಕ್ಸಘ್ರಾ",
+   "ಗ್ಜ್ಜಿರಾ",
+   "ಝಬ್ಬರ್",
+   "ಝೆಜ್ಟೌನ್",
+   "ಝೆಬ್ಬುಗ್",
+   "ಝೆರಿಕ್",
+   "ಟ್ಯಾಕ್ಸೀನ್",
+   "ನಕ್ಸಾರ್",
+   "ಪಾವೊಲಾ",
+   "ಫಾಗೂರ",
+   "ಬರ್ಕಿರ್ಕರ",
+   "ಬರ್ಝೆಬ್ಬು",
+   "ಮರ್ಸ್ಕಲಾ",
+   "ಮಿಸಿದಾ",
+   "ಮೋಸ್ಟ",
+   "ರಬತ್",
+   "ಲುಕಾ",
+   "ವಿಕ್ಟೋರಿಯ",
+   "ವೆಲೆಟ್ಟ",
+   "ಸಂತ ವೆನೆರಾ",
+   "ಸಿಗ್ಗಿಏವಿ",
+   "ಸೇಂಟ್ ಜೂಲಿಯನ್ಸ್",
+   "ಸ್ಯಾನ್ ಗ್ವಾನ್",
+   "ಸ್ಲೀಮಾ",
+   "ಹಮ್ರುನ್"
+  ],
+  "ko": [
+   "그지라",
+   "나샤르",
+   "라바트",
+   "루아",
+   "마르사",
+   "마르사스칼라",
+   "모스타",
+   "므시다",
+   "발레타",
+   "비르제부자",
+   "비르키르카라",
+   "빅토리아",
+   "산즈완",
+   "산질리안",
+   "산타베네라",
+   "샤라",
+   "슬리마",
+   "시지위",
+   "아타르트",
+   "오르미",
+   "자바르",
+   "제부치",
+   "제이툰",
+   "주리",
+   "타르신",
+   "파올라",
+   "프구라",
+   "함룬"
+  ],
+  "ku": [
+   "La Valet"
+  ],
+  "ky": [
+   "Валлетта"
+  ],
+  "lb": [
+   "Birkirkara",
+   "Fgura",
+   "Marsaskala",
+   "Sliema",
+   "Valletta",
+   "Żabbar",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "lt": [
+   "Atardas",
+   "Birkirkara",
+   "Birzebudžia",
+   "Fgura",
+   "Gzira",
+   "Hamrūnas",
+   "Kormis",
+   "Luka",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Našaras",
+   "Paola",
+   "Rabatas",
+   "San Gvanas",
+   "Santa Venera",
+   "Sent Džuliansas",
+   "Sidživis",
+   "Slima",
+   "Taršinas",
+   "Valeta",
+   "Viktorija",
+   "Zabaras",
+   "Zebudžas",
+   "Zeitūnas",
+   "Zurikas",
+   "Šagra"
+  ],
+  "lv": [
+   "Atarda",
+   "Birkirkara",
+   "Birzebudžia",
+   "Fgura",
+   "Gzira",
+   "Hamrūna",
+   "Kormi",
+   "Luka",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Našara",
+   "Paola",
+   "Rabata",
+   "Sangvana",
+   "Santa Venera",
+   "Sentdžuliansa",
+   "Sidživija",
+   "Sliema",
+   "Taršina",
+   "Valleta",
+   "Viktorija",
+   "Zabara",
+   "Zebuča",
+   "Zejtuna",
+   "Zurrī",
+   "Šagra"
+  ],
+  "mg": [
+   "San Giljan",
+   "Valetta"
+  ],
+  "mi": [
+   "Whāreta"
+  ],
+  "mk": [
+   "Биркиркара",
+   "Валета",
+   "Гзира",
+   "Забар",
+   "Имсида",
+   "Моста",
+   "Слима"
+  ],
+  "ml": [
+   "വലേറ്റ",
+   "വിക്ടോറിയ"
+  ],
+  "mn": [
+   "Валлетта"
+  ],
+  "mr": [
+   "अटर्ड",
+   "अमारुन",
+   "आबबर",
+   "एग्जटुन",
+   "कोरमी",
+   "क्साघार",
+   "जस्सीरा",
+   "झब्बुग्ज",
+   "झर्यियेक",
+   "टर्क्सिएन",
+   "नॅक्सर",
+   "पावला",
+   "फगुरं",
+   "बोर्झेब्बुग",
+   "ब्रिकीरकारा",
+   "मसीद",
+   "मार्सस्कॅला",
+   "मार्सा",
+   "मोस्टा",
+   "रबात",
+   "लुका",
+   "व्हिक्टोरिया",
+   "व्हॅलेटा",
+   "सांता व्हेनेरा",
+   "सिग्गीऐवी",
+   "सॅन ग्वन",
+   "सेंट ज्युलियनचे",
+   "स्लिमा"
+  ],
+  "ms": [
+   "Attard",
+   "Birkirkara",
+   "Birzebbuga",
+   "Fgura",
+   "Gzira",
+   "Hamrun",
+   "Luqa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Gwann",
+   "Santa Venera",
+   "Siggiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xaghra",
+   "Zabbar",
+   "Zebbug",
+   "Zejtun",
+   "Zurrieq"
+  ],
+  "mt": [
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "L-Imsida",
+   "Marsa",
+   "Mosta",
+   "Naxxar",
+   "Rabat",
+   "Raħal Ġdid",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Tas-Sliema",
+   "Valletta",
+   "Wied il-Għajn",
+   "Xagħra",
+   "Ħ'Attard",
+   "Ħal Luqa",
+   "Ħal Qormi",
+   "Ħal Tarxien",
+   "Ħamrun",
+   "Ħaż-Żabbar",
+   "Ħaż-Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "my": [
+   "ဗယ်လက်တာမြို့"
+  ],
+  "nb": [
+   "Attard",
+   "Birkirkara",
+   "Bizebbuga",
+   "Fgura",
+   "Gzira",
+   "Gżira",
+   "Iz-Zejtun",
+   "Luqa",
+   "Marsa",
+   "Marsakala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Gwann",
+   "San Ġiljan",
+   "Santa Venera",
+   "Siggiewi",
+   "Sliema",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xaghra",
+   "Zebbug",
+   "Zurrieq",
+   "Żabbar"
+  ],
+  "ne": [
+   "भलेट"
+  ],
+  "nl": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġiljan",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "pa": [
+   "ਵਲੈਟਾ"
+  ],
+  "pl": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "ps": [
+   "بیرکیرکارا",
+   "ترزین",
+   "زابار",
+   "زوریک",
+   "زيتون",
+   "سان ګوان",
+   "سليمه",
+   "مسيدا",
+   "موستا",
+   "هامرون",
+   "والتا",
+   "ویکتوریا",
+   "کورمي"
+  ],
+  "pt": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Siġġiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valeta",
+   "Victoria",
+   "Xagħra",
+   "Ħamrun",
+   "Żabbar",
+   "Żebbuġ",
+   "Żejtun",
+   "Żurrieq"
+  ],
+  "qu": [
+   "Valletta"
+  ],
+  "ro": [
+   "Birkirkara",
+   "Birżebbuġa",
+   "Fgura",
+   "Mosta",
+   "Paola",
+   "Rabat",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Ħamrun",
+   "Żejtun"
+  ],
+  "ru": [
+   "Аттард",
+   "Бирзеббуджа",
+   "Биркиркара",
+   "Валлетта",
+   "Виктория",
+   "Гзира",
+   "Заббар",
+   "Зеббудж",
+   "Зейтун",
+   "Зуррик",
+   "Корми",
+   "Лука",
+   "Марса",
+   "Марсаскала",
+   "Моста",
+   "Мсида",
+   "Нашар",
+   "Паола",
+   "Рабат",
+   "Сан-Гванн",
+   "Санта-Венера",
+   "Сент-Джулианс",
+   "Сиджиуи",
+   "Слима",
+   "Таршин",
+   "Фгура",
+   "Хамрун",
+   "Шаара"
+  ],
+  "sd": [
+   "ويليٽا"
+  ],
+  "si": [
+   "අට්ටාර්ඩ්",
+   "එක්සග්‍රා",
+   "එෆ්ගුරා",
+   "කොර්මී",
+   "ග්සිරා",
+   "ටක්සියෙන්",
+   "නක්සාර්",
+   "පඕලා",
+   "බර්කර්කරා",
+   "බර්සෙබ්බුගා",
+   "ම්සිඩා",
+   "මාර්සකලා",
+   "මොස්ටා",
+   "රබට්",
+   "ලුකා",
+   "වැලේටා",
+   "වික්ටෝරියා",
+   "ශාන්ත ජූලියන්ස්",
+   "සබ්බාර්",
+   "ස්ලීමා",
+   "සැන ග්වොන්",
+   "සැන්ටා වෙනේරා",
+   "සිග්ගිවී",
+   "සූරික්",
+   "සෙබ්බග්",
+   "සේජ්ටන්",
+   "ෆ්ලම්රන්"
+  ],
+  "sk": [
+   "Birkirkara",
+   "Fgura",
+   "Naxxar",
+   "Paola",
+   "San Ġiljan",
+   "Valletta",
+   "Victoria",
+   "Żabbar",
+   "Żebbuġ"
+  ],
+  "sl": [
+   "Birkirkara",
+   "Fgura",
+   "Gżira",
+   "Luqa",
+   "Mosta",
+   "Msida",
+   "Rabat",
+   "San Ġwann",
+   "Siggiewi",
+   "Sliema",
+   "St. Julian's",
+   "Valletta",
+   "Victoria",
+   "Żurrieq"
+  ],
+  "sn": [
+   "Valletta"
+  ],
+  "so": [
+   "Valletta"
+  ],
+  "sq": [
+   "Birkirkara",
+   "Fgura",
+   "Valeta"
+  ],
+  "sr": [
+   "Биркиркара",
+   "Валета",
+   "Викторија",
+   "Забар",
+   "Зебуг",
+   "Зејтун",
+   "Корми",
+   "Рабат",
+   "Сан Ђиљан",
+   "Сигијеви",
+   "Слијема"
+  ],
+  "sv": [
+   "Attard",
+   "Birkirkara",
+   "Birżebbuġa",
+   "Il-Fgura",
+   "Il-Gżira",
+   "Il-Marsa",
+   "Il-Ħamrun",
+   "In-Naxxar",
+   "Is-Siġġiewi",
+   "Ix-Xagħra",
+   "Iż-Żejtun",
+   "Iż-Żurrieq",
+   "Luqa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Ġwann",
+   "Santa Venera",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Ħaż-Żebbuġ",
+   "Żabbar"
+  ],
+  "sw": [
+   "Valletta"
+  ],
+  "ta": [
+   "ஆட்டர்ட்",
+   "கிஆர்மி",
+   "கிஸிர",
+   "சலியேம",
+   "சாண்டா வெனீரா",
+   "சான் குவான்",
+   "சாப்பார்",
+   "சிகியேவி",
+   "சேக்ஹ்ரா",
+   "சேஜ்துன்",
+   "டர்க்ஸின்",
+   "நஸ்க்சார்",
+   "பவுலா",
+   "பிகுரா",
+   "பிரகிரகரா",
+   "பிரஸிப்புக",
+   "பிளம்ரூன்",
+   "மார்சஸ்களை",
+   "மேசிட",
+   "மோஸ்தா",
+   "ரோபாட்",
+   "லுகிஆ",
+   "வல்லெட்டா",
+   "விக்டோரியா",
+   "ஸிப்புக",
+   "ஸுரியக்",
+   "ஸ்ட . ஜூலியன் 'ஸ்"
+  ],
+  "te": [
+   "అటార్డ్",
+   "ఎఫ్‌గురా",
+   "ఖోర్మి",
+   "జబ్బార్",
+   "జాగ్రా",
+   "జిజీరా",
+   "జురియెక్",
+   "జెజ్‌టన్",
+   "జెబగ్",
+   "టార్జియెన్",
+   "నక్సార్",
+   "పావోలా",
+   "బికిర్కారా",
+   "బిర్జెబ్బూగా",
+   "మర్సాస్కా",
+   "మిసైడా",
+   "మోస్టా",
+   "రాబట్",
+   "లూఖా",
+   "వల్లెట్టా",
+   "విక్టోరియా",
+   "సాంటా వెనెరా",
+   "సాన్ గ్వాన్",
+   "సిగ్గీవీ",
+   "సెయింట్ జూలియన్స్",
+   "స్లియేమా",
+   "హామ్రన్"
+  ],
+  "tg": [
+   "Биркиркара",
+   "Валлетта",
+   "Моста"
+  ],
+  "th": [
+   "กซีรา",
+   "ซาน กวานน์",
+   "ซานต้า วีเนรา",
+   "ซาเกร็บ",
+   "ซิกกีวี",
+   "ทาร์เซียน",
+   "บิร์เซ็บบูกา",
+   "บีร์กีร์การา",
+   "ฟกูรา",
+   "มซิดา",
+   "มาร์ซาสกาลา",
+   "ลุคกา",
+   "วัลเลตตา",
+   "วิคตอเรีย",
+   "สเลียม่า",
+   "ฮัซซับบาร์",
+   "เขตนาคาปิริปิริท",
+   "เซจตัน",
+   "เซบบูค",
+   "เซอร์ริกค์",
+   "เปาลา",
+   "เมืองคอร์มิ",
+   "เมืองนักซาร์",
+   "เมืองราบัต",
+   "เมืองเซนต์จูเลียน",
+   "แฮมรัน",
+   "โมสตาร์"
+  ],
+  "tk": [
+   "Walletta"
+  ],
+  "tl": [
+   "Valletta"
+  ],
+  "to": [
+   "Valeta"
+  ],
+  "tr": [
+   "Attard",
+   "Birkirkara",
+   "Birzebbuga",
+   "Fgura",
+   "Gzira",
+   "Hamrun",
+   "Luqa",
+   "Marsa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Gwann",
+   "Santa Venera",
+   "Siggiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xaghra",
+   "Zabbar",
+   "Zebbug",
+   "Zejtun",
+   "Zurrieq"
+  ],
+  "tt": [
+   "Валлетта",
+   "Виктория (Мальта)",
+   "Зеббуҗ",
+   "Сент-Джулианс"
+  ],
+  "uk": [
+   "Аттард",
+   "Бірзеббуджа",
+   "Біркіркара",
+   "Валлетта",
+   "Вікторія",
+   "Гзіра",
+   "Заббар",
+   "Зеббудж",
+   "Зейтун",
+   "Зуррік",
+   "Кормі",
+   "Лука",
+   "Марса",
+   "Марсаскала",
+   "Моста",
+   "Мсіда",
+   "Нашар",
+   "Паола",
+   "Рабат",
+   "Сан Джіліан",
+   "Сан-Гванн",
+   "Санта-Венера",
+   "Сліма",
+   "Сіґґієві",
+   "Таршіен",
+   "Фгура",
+   "Хамрун",
+   "Шаара"
+  ],
+  "ur": [
+   "آتار",
+   "آورمی",
+   "البلد",
+   "بیرزیبوجا",
+   "بیرکیرکارا",
+   "تارشیئن",
+   "حامرون",
+   "رابات",
+   "زابار",
+   "زوریئا",
+   "زیبوج",
+   "زیتون",
+   "سان جوان",
+   "سانتا وینیرا",
+   "سلیما",
+   "سیججیوی",
+   "سینٹ یولیان",
+   "شارا",
+   "فگورا",
+   "لوآ",
+   "مارسا",
+   "مارساسکالا",
+   "مسیدا",
+   "موستا",
+   "ناشار",
+   "وکٹوریہ، گوزو",
+   "پاولا",
+   "گزیرہ"
+  ],
+  "uz": [
+   "Valletta"
+  ],
+  "vi": [
+   "Attard",
+   "Birkirkara",
+   "Birzebbuga",
+   "Fgura",
+   "Gzira",
+   "Hamrun",
+   "Luqa",
+   "Marsaskala",
+   "Mosta",
+   "Msida",
+   "Naxxar",
+   "Paola",
+   "Qormi",
+   "Rabat",
+   "San Gwann",
+   "Santa Venera",
+   "Siggiewi",
+   "Sliema",
+   "St. Julian's",
+   "Tarxien",
+   "Valletta",
+   "Victoria",
+   "Xaghra",
+   "Zabbar",
+   "Zebbug",
+   "Zejtun",
+   "Zurrieq"
+  ],
+  "xh": [
+   "Gżira",
+   "Hamrun",
+   "ISanta Venera",
+   "Valletta"
+  ],
+  "yo": [
+   "Valletta"
+  ],
+  "zh": [
+   "保拉",
+   "卢加",
+   "哈姆伦",
+   "哈姆倫",
+   "圣季万",
+   "圣朱利安斯",
+   "圣韦内拉",
+   "塔尔欣",
+   "塔爾欣",
+   "姆西达",
+   "姆西達",
+   "弗古拉",
+   "戈尔米",
+   "戈爾米",
+   "扎巴尔",
+   "扎巴爾",
+   "拉巴特",
+   "斯利馬",
+   "斯利马",
+   "格济拉",
+   "榟橔",
+   "比尔基卡拉",
+   "比尔泽布贾",
+   "比爾基卡拉",
+   "沙拉",
+   "泽布季",
+   "澤布季",
+   "瓦莱塔",
+   "瓦萊塔",
+   "盧加",
+   "祖里格",
+   "納沙爾",
+   "維多利亞",
+   "纳沙尔",
+   "维多利亚",
+   "聖朱利安斯",
+   "聖韋內拉",
+   "莫斯塔",
+   "錫傑維",
+   "锡杰维",
+   "阿塔尔德",
+   "阿塔爾德",
+   "馬爾薩",
+   "馬爾薩斯卡拉",
+   "马尔萨",
+   "马尔萨斯卡拉"
+  ],
+  "zu": [
+   "i-Valletta"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان مالطة",
+   "بنك مالطة المركزي",
+   "حكومة مالطة",
+   "محكمة مالطة الدستورية"
+  ],
+  "az": [
+   "Malta parlamenti",
+   "Maltanın dövlət quruluşu"
+  ],
+  "be": [
+   "Парламент Мальты",
+   "Урад Мальты"
+  ],
+  "bs": [
+   "Centralna banka Malte",
+   "Parlament Malte"
+  ],
+  "ca": [
+   "Banc Central de Malta",
+   "Govern de Malta",
+   "Parlament de Malta"
+  ],
+  "cs": [
+   "Maltský parlament"
+  ],
+  "cy": [
+   "Llywodraeth Malta",
+   "Senedd Malta"
+  ],
+  "da": [
+   "Maltas parlament"
+  ],
+  "de": [
+   "Regierung Maltas",
+   "Repräsentantenhaus",
+   "Zentralbank von Malta"
+  ],
+  "el": [
+   "Κεντρική Τράπεζα της Μάλτας",
+   "Κοινοβούλιο της Μάλτας",
+   "Κυβέρνηση της Μάλτας"
+  ],
+  "en": [
+   "Central Bank of Malta",
+   "Constitutional Court of Malta",
+   "Government of Malta",
+   "Parliament of Malta"
+  ],
+  "eo": [
+   "Centra Banko de Malto",
+   "Parlamento de Malto",
+   "Registaro de Malto"
+  ],
+  "es": [
+   "Banco Central de Malta",
+   "Cámara de Representantes de Malta",
+   "Gobierno de Malta"
+  ],
+  "et": [
+   "Malta parlament"
+  ],
+  "eu": [
+   "Maltako Parlamentua"
+  ],
+  "fa": [
+   "بانک مرکزی مالت",
+   "پارلمان مالت"
+  ],
+  "fi": [
+   "Maltan keskuspankki",
+   "Maltan parlamentti"
+  ],
+  "fr": [
+   "Chambre des représentants",
+   "banque centrale de Malte",
+   "gouvernement de Malte"
+  ],
+  "ga": [
+   "Banc Ceannais Mhálta",
+   "Cúirt Bhunreachtúil Mhálta",
+   "Parlaimint Mhálta",
+   "Rialtas Mhálta"
+  ],
+  "he": [
+   "הפרלמנט של מלטה",
+   "ממשלת מלטה"
+  ],
+  "hu": [
+   "Málta kormánya"
+  ],
+  "hy": [
+   "Մալթայի խորհրդարան",
+   "Մալթայի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Malta",
+   "Parlemen Malta"
+  ],
+  "it": [
+   "Banca centrale di Malta",
+   "Governo della Repubblica di Malta",
+   "Parlamento di Malta"
+  ],
+  "ja": [
+   "マルタ中央銀行",
+   "マルタ政府",
+   "代議院"
+  ],
+  "ka": [
+   "მალტის პარლამენტი"
+  ],
+  "ko": [
+   "몰타 의회"
+  ],
+  "lv": [
+   "Maltas parlaments"
+  ],
+  "mk": [
+   "Парламент на Малта"
+  ],
+  "mt": [
+   "Bank Ċentrali ta' Malta",
+   "Gvern ta' Malta",
+   "Kamra tad-Deputati ta' Malta"
+  ],
+  "nb": [
+   "Maltas sentralbank"
+  ],
+  "nl": [
+   "Centrale Bank van Malta",
+   "Parlement van Malta"
+  ],
+  "pl": [
+   "Bank Centralny Malty",
+   "Izba Reprezentantów",
+   "Rząd Malty",
+   "Sąd Konstytucyjny Malty"
+  ],
+  "pt": [
+   "Parlamento de Malta"
+  ],
+  "ro": [
+   "Bancă Centrală a Maltei",
+   "Curtea Constituțională a Maltei",
+   "Guvernul Maltei",
+   "Parlamentul Maltei"
+  ],
+  "ru": [
+   "Парламент Мальты",
+   "Правительство Мальты",
+   "Центральный банк Мальты"
+  ],
+  "sk": [
+   "Centrálna banka Malty"
+  ],
+  "sl": [
+   "Centralna banka Malte",
+   "Parlament Malte",
+   "Ustavno sodišče Malte",
+   "Vlada Malte"
+  ],
+  "sq": [
+   "Parlamenti i Maltës",
+   "Qeveria e Maltës"
+  ],
+  "sr": [
+   "Парламент Малте",
+   "Централна банка Малте"
+  ],
+  "sv": [
+   "Maltas centralbank",
+   "Maltas parlament",
+   "Maltas regering"
+  ],
+  "th": [
+   "รัฐสภามอลตา"
+  ],
+  "tl": [
+   "Kapulungan ng mga Kinatawan ng Malta"
+  ],
+  "tr": [
+   "Malta Parlamentosu"
+  ],
+  "tt": [
+   "Мальта конституция мәхкәмәсе",
+   "Мальта парламенты",
+   "Мальта хөкүмәте",
+   "Мальта үзәк банкы"
+  ],
+  "uk": [
+   "Парламент Мальти",
+   "Центральний банк Мальти",
+   "уряд Мальти"
+  ],
+  "zh": [
+   "馬耳他政府",
+   "马耳他中央银行",
+   "马耳他议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "ar": [
+   "روبرت أبيلا",
+   "ميريام سبيتيري ديبونو"
+  ],
+  "be": [
+   "Мірыям Спітэры Дэбона",
+   "Роберт Абела"
+  ],
+  "bg": [
+   "Мириам Спитери Дебоно",
+   "Робърт Абела"
+  ],
+  "ca": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "cs": [
+   "Myriam Spiteriová Debonová",
+   "Robert Abela"
+  ],
+  "de": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "el": [
+   "Μίριαμ Σπιτέρι Ντεμπόνο",
+   "Ρόμπερτ Αμπέλα"
+  ],
+  "en": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "eo": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "es": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "et": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "eu": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "fa": [
+   "روبرت آبلا",
+   "میریام اسپیتری دبونو"
+  ],
+  "fi": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "fr": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "ga": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "ha": [
+   "Myriam Spiteri Debono"
+  ],
+  "he": [
+   "רוברט אבלה"
+  ],
+  "hi": [
+   "मिरियाम स्पितेरी देबोनो"
+  ],
+  "hu": [
+   "Robert Abela"
+  ],
+  "hy": [
+   "Միրիամ Սպիտերի Դեբոնո",
+   "Ռոբերտ Աբելա"
+  ],
+  "id": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "is": [
+   "Myriam Spiteri Debono"
+  ],
+  "it": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "ja": [
+   "ミリアム・スピテリ・デボノ",
+   "ロベルト・アベーラ"
+  ],
+  "ka": [
+   "მირიამ სპიტერი დებონო",
+   "რობერტ აბელა"
+  ],
+  "ko": [
+   "로버트 아벨라",
+   "미리암 스피테리 데보노"
+  ],
+  "lb": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "lv": [
+   "Roberts Abela"
+  ],
+  "mk": [
+   "Миријам Спитери Дебоно"
+  ],
+  "mr": [
+   "मिरियम स्पितेरी देबोनो",
+   "रॉबर्ट अबेला"
+  ],
+  "ms": [
+   "Robert Abela"
+  ],
+  "mt": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "nb": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "nl": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "pl": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "pt": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "ro": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "ru": [
+   "Мириам Спитери Дебоно",
+   "Роберт Абела"
+  ],
+  "sk": [
+   "Myriam Spiteriová Debonová",
+   "Robert Abela"
+  ],
+  "sl": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "sq": [
+   "Robert Abela"
+  ],
+  "sr": [
+   "Роберт Абела"
+  ],
+  "sv": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "tl": [
+   "Robert Abela"
+  ],
+  "tr": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "tt": [
+   "Мириам Спитери Дебоно",
+   "Роберт Абела"
+  ],
+  "uk": [
+   "Міріам Спітері Дебоно",
+   "Роберт Абела"
+  ],
+  "uz": [
+   "Myriam Spiteri Debono",
+   "Robert Abela"
+  ],
+  "vi": [
+   "Robert Abela"
+  ],
+  "zh": [
+   "米丽娅姆·斯皮泰里·德博诺",
+   "羅伯特·阿貝拉"
+  ]
+ }
+}

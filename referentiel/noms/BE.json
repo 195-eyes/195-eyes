@@ -1,0 +1,3036 @@
+{
+ "code": "BE",
+ "fiche": "Q31",
+ "nom": {
+  "af": [
+   "België"
+  ],
+  "am": [
+   "ቤልጅግ"
+  ],
+  "ar": [
+   "بلجيكا"
+  ],
+  "ay": [
+   "Bilkiya"
+  ],
+  "az": [
+   "Belçika"
+  ],
+  "be": [
+   "Бельгія"
+  ],
+  "bg": [
+   "Белгия"
+  ],
+  "bn": [
+   "বেলজিয়াম"
+  ],
+  "bo": [
+   "པེར་ཅིན།"
+  ],
+  "bs": [
+   "Belgija"
+  ],
+  "ca": [
+   "Bèlgica"
+  ],
+  "ckb": [
+   "بەلجیکا"
+  ],
+  "cs": [
+   "Belgie"
+  ],
+  "cy": [
+   "Gwlad Belg"
+  ],
+  "da": [
+   "Belgien"
+  ],
+  "de": [
+   "Belgien"
+  ],
+  "dv": [
+   "ބެލްޖިއަމް"
+  ],
+  "dz": [
+   "བེལ་ཇིཡམ"
+  ],
+  "el": [
+   "Βέλγιο"
+  ],
+  "en": [
+   "Belgium"
+  ],
+  "eo": [
+   "Belgio"
+  ],
+  "es": [
+   "Bélgica"
+  ],
+  "et": [
+   "Belgia"
+  ],
+  "eu": [
+   "Belgika"
+  ],
+  "fa": [
+   "بلژیک"
+  ],
+  "fi": [
+   "Belgia"
+  ],
+  "fo": [
+   "Belgia"
+  ],
+  "fr": [
+   "Belgique"
+  ],
+  "ga": [
+   "an Bheilg"
+  ],
+  "gl": [
+   "Bélxica"
+  ],
+  "gn": [
+   "Véyhika"
+  ],
+  "gu": [
+   "બેલ્જિયમ"
+  ],
+  "ha": [
+   "Beljik"
+  ],
+  "he": [
+   "בלגיה"
+  ],
+  "hi": [
+   "बेल्जियम"
+  ],
+  "hr": [
+   "Belgija"
+  ],
+  "ht": [
+   "Bèljik"
+  ],
+  "hu": [
+   "Belgium"
+  ],
+  "hy": [
+   "Բելգիա"
+  ],
+  "id": [
+   "Belgia"
+  ],
+  "ig": [
+   "Belgium"
+  ],
+  "is": [
+   "Belgía"
+  ],
+  "it": [
+   "Belgio"
+  ],
+  "ja": [
+   "ベルギー"
+  ],
+  "ka": [
+   "ბელგია"
+  ],
+  "kk": [
+   "Бельгия"
+  ],
+  "kl": [
+   "Belgia"
+  ],
+  "km": [
+   "បែលស៊ិក"
+  ],
+  "kn": [
+   "ಬೆಲ್ಜಿಯಂ"
+  ],
+  "ko": [
+   "벨기에"
+  ],
+  "ku": [
+   "Belçîka"
+  ],
+  "ky": [
+   "Бельгия"
+  ],
+  "lb": [
+   "Belsch"
+  ],
+  "lo": [
+   "ປະເທດແບນຊິກ"
+  ],
+  "lt": [
+   "Belgija"
+  ],
+  "lv": [
+   "Beļģija"
+  ],
+  "mg": [
+   "Belzika"
+  ],
+  "mi": [
+   "Pehiamu"
+  ],
+  "mk": [
+   "Белгија"
+  ],
+  "ml": [
+   "ബെൽജിയം"
+  ],
+  "mn": [
+   "Бельги"
+  ],
+  "mr": [
+   "बेल्जियम"
+  ],
+  "ms": [
+   "Belgium"
+  ],
+  "mt": [
+   "Belġju"
+  ],
+  "my": [
+   "ဘယ်လ်ဂျီယမ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Belgia"
+  ],
+  "ne": [
+   "बेल्जियम"
+  ],
+  "nl": [
+   "België"
+  ],
+  "om": [
+   "Beeljiyeem"
+  ],
+  "pa": [
+   "ਬੈਲਜੀਅਮ"
+  ],
+  "pl": [
+   "Belgia"
+  ],
+  "ps": [
+   "بېلجيم"
+  ],
+  "pt": [
+   "Bélgica"
+  ],
+  "qu": [
+   "Bilhika"
+  ],
+  "rn": [
+   "Ububirigi"
+  ],
+  "ro": [
+   "Belgia"
+  ],
+  "ru": [
+   "Бельгия"
+  ],
+  "rw": [
+   "Ububiligi"
+  ],
+  "sd": [
+   "بيلجيم"
+  ],
+  "si": [
+   "බෙල්ජියම"
+  ],
+  "sk": [
+   "Belgicko"
+  ],
+  "sl": [
+   "Belgija"
+  ],
+  "sm": [
+   "Peleseuma"
+  ],
+  "sn": [
+   "Belgium"
+  ],
+  "so": [
+   "Beljim"
+  ],
+  "sq": [
+   "Belgjika"
+  ],
+  "sr": [
+   "Белгија"
+  ],
+  "sv": [
+   "Belgien"
+  ],
+  "sw": [
+   "Ubelgiji"
+  ],
+  "ta": [
+   "பெல்ஜியம்"
+  ],
+  "te": [
+   "బెల్జియం"
+  ],
+  "tg": [
+   "Белгия"
+  ],
+  "th": [
+   "ประเทศเบลเยียม"
+  ],
+  "tk": [
+   "Belgiýa"
+  ],
+  "tl": [
+   "Belhika"
+  ],
+  "to": [
+   "Pelesiume"
+  ],
+  "tr": [
+   "Belçika"
+  ],
+  "tt": [
+   "Бельгия"
+  ],
+  "ug": [
+   "بېلگىيە"
+  ],
+  "uk": [
+   "Бельгія"
+  ],
+  "ur": [
+   "بیلجیئم"
+  ],
+  "uz": [
+   "Belgiya"
+  ],
+  "vi": [
+   "Bỉ"
+  ],
+  "xh": [
+   "Bheljiyam"
+  ],
+  "yo": [
+   "Bẹ́ljíọ̀m"
+  ],
+  "zh": [
+   "比利时",
+   "比利時"
+  ],
+  "zu": [
+   "i-Belgium"
+  ]
+ },
+ "variante": {
+  "bg": [
+   "Кралство Белгия"
+  ],
+  "bn": [
+   "কোনিগ্রেচ বেলজিয়ান",
+   "কোনিনক্রিজক বেলজিয়া",
+   "বেলজিয়াম রাজ্য",
+   "বেলজিয়েন"
+  ],
+  "ca": [
+   "Bélgica",
+   "Estat belga",
+   "Regne de Bèlgica"
+  ],
+  "ckb": [
+   "بەلژیک",
+   "بەلژیکا"
+  ],
+  "cs": [
+   "Belgické království"
+  ],
+  "da": [
+   "Belgique",
+   "Kongeriget Belgien",
+   "Koninkrijk België",
+   "Royaume de Belgique"
+  ],
+  "de": [
+   "Königreich Belgien"
+  ],
+  "el": [
+   "Βασίλειο του Βελγίου"
+  ],
+  "en": [
+   "Kingdom of Belgium"
+  ],
+  "eo": [
+   "Belgujo",
+   "Reĝlando Belgio",
+   "Reĝlando Belgujo"
+  ],
+  "es": [
+   "Reino de Bélgica"
+  ],
+  "fa": [
+   "بلجیم"
+  ],
+  "fi": [
+   "Belgian kuningaskunta"
+  ],
+  "fr": [
+   "Belg.",
+   "Royaume de Belgique"
+  ],
+  "ga": [
+   "An Bheilg"
+  ],
+  "hr": [
+   "Kraljevina Belgija"
+  ],
+  "hy": [
+   "Բելգիայի Թագավորություն"
+  ],
+  "it": [
+   "Regno del Belgio"
+  ],
+  "ja": [
+   "ベルギー王国",
+   "白耳義"
+  ],
+  "km": [
+   "បែលហ្សិក",
+   "បែលហ្ស៊ិក"
+  ],
+  "ko": [
+   "벨기에 왕국",
+   "벨기에왕국"
+  ],
+  "ku": [
+   "Belgiya"
+  ],
+  "lb": [
+   "Kinnekräich Belsch"
+  ],
+  "lo": [
+   "ປະເທດເບລຢຽມ"
+  ],
+  "mk": [
+   "Кралство Белгија"
+  ],
+  "mt": [
+   "Renju tal-Belġju"
+  ],
+  "nb": [
+   "Kongeriket Belgia"
+  ],
+  "nl": [
+   "Belgie",
+   "Koninkrijk België"
+  ],
+  "pa": [
+   "ਬੈਲਜੀਅਮ ਦਾ ਰਾਜ"
+  ],
+  "pl": [
+   "Królestwo Belgii"
+  ],
+  "ps": [
+   "بېلجیم"
+  ],
+  "pt": [
+   "Reino da Bélgica"
+  ],
+  "ro": [
+   "Regatul Belgiei"
+  ],
+  "ru": [
+   "Belgique",
+   "Королевство Бельгия"
+  ],
+  "sk": [
+   "Belgické kráľovstvo"
+  ],
+  "sl": [
+   "Kraljevina Belgija"
+  ],
+  "ta": [
+   "பெல்சியம்",
+   "பெல்ஜிய பேரரசு"
+  ],
+  "th": [
+   "ประเทศเบลเยี่ยม",
+   "ราชอาณาจักรเบลเยียม",
+   "ราชอาณาจักรเบลเยี่ยม",
+   "เบลเยียม",
+   "เบลเยี่ยม"
+  ],
+  "tl": [
+   "Belgium"
+  ],
+  "tr": [
+   "Belçika Krallığı"
+  ],
+  "uk": [
+   "Королівство Бельгія"
+  ],
+  "ur": [
+   "بلجئیم",
+   "بیلجیم",
+   "مملکت بیلجیئم"
+  ],
+  "vi": [
+   "Vương quốc Bỉ"
+  ],
+  "zh": [
+   "比利时",
+   "比利时王国",
+   "比利時王國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "بلجيكي",
+   "بلجيكية",
+   "بلجيكيون"
+  ],
+  "ca": [
+   "belga"
+  ],
+  "da": [
+   "belgier"
+  ],
+  "de": [
+   "Belgier",
+   "Belgierin",
+   "Belgierinnen"
+  ],
+  "en": [
+   "Belgian"
+  ],
+  "eo": [
+   "belgo"
+  ],
+  "es": [
+   "belga"
+  ],
+  "fr": [
+   "Belge"
+  ],
+  "ga": [
+   "Beilgeach"
+  ],
+  "he": [
+   "בלגי",
+   "בלגית"
+  ],
+  "hr": [
+   "belgijanac",
+   "belgijanci",
+   "belgijanka",
+   "belgijanke"
+  ],
+  "hu": [
+   "belga"
+  ],
+  "it": [
+   "belga",
+   "belghe",
+   "belgi"
+  ],
+  "lb": [
+   "Belsch"
+  ],
+  "nl": [
+   "Belg",
+   "Belgische"
+  ],
+  "pt": [
+   "belga",
+   "bélgico"
+  ],
+  "ro": [
+   "belgian",
+   "belgiancă",
+   "belgieni"
+  ],
+  "ru": [
+   "бельгийцы"
+  ],
+  "sk": [
+   "Belgičan"
+  ],
+  "sv": [
+   "belgisk"
+  ],
+  "ta": [
+   "பெல்ஜியர்"
+  ],
+  "uk": [
+   "бельгійка",
+   "бельгійці",
+   "бельгієць"
+  ],
+  "ur": [
+   "بیلج"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Brussel"
+  ],
+  "am": [
+   "ብሩክሴል ከተማ"
+  ],
+  "ar": [
+   "مدينة بروكسل"
+  ],
+  "ay": [
+   "Brussel"
+  ],
+  "az": [
+   "Brüssel"
+  ],
+  "be": [
+   "Брусель"
+  ],
+  "bg": [
+   "Брюксел"
+  ],
+  "bn": [
+   "ব্রাসেলস"
+  ],
+  "bs": [
+   "Bruxelles"
+  ],
+  "ca": [
+   "Brussel·les"
+  ],
+  "ckb": [
+   "شاری بروکسل"
+  ],
+  "cs": [
+   "Brusel"
+  ],
+  "cy": [
+   "Dinas Brwsel"
+  ],
+  "da": [
+   "Bruxelles"
+  ],
+  "de": [
+   "Brüssel"
+  ],
+  "el": [
+   "Βρυξέλλες"
+  ],
+  "en": [
+   "Brussels"
+  ],
+  "eo": [
+   "Bruselo"
+  ],
+  "es": [
+   "Bruselas"
+  ],
+  "et": [
+   "Brüssel"
+  ],
+  "eu": [
+   "Brusela"
+  ],
+  "fa": [
+   "شهر بروکسل"
+  ],
+  "fi": [
+   "Bryssel"
+  ],
+  "fo": [
+   "Brussel"
+  ],
+  "fr": [
+   "Bruxelles"
+  ],
+  "ga": [
+   "Cathair na Bruiséile"
+  ],
+  "gl": [
+   "Bruxelas"
+  ],
+  "gn": [
+   "Vuruséla"
+  ],
+  "gu": [
+   "બ્રસેલ્સ"
+  ],
+  "ha": [
+   "Brussels"
+  ],
+  "he": [
+   "בריסל"
+  ],
+  "hi": [
+   "ब्रसेल्स"
+  ],
+  "hr": [
+   "Bruxelles"
+  ],
+  "ht": [
+   "Briksèl"
+  ],
+  "hu": [
+   "Brüsszel"
+  ],
+  "hy": [
+   "Բրյուսել"
+  ],
+  "id": [
+   "Kota Brussel"
+  ],
+  "is": [
+   "Brussel"
+  ],
+  "it": [
+   "Bruxelles"
+  ],
+  "ja": [
+   "ブリュッセル市"
+  ],
+  "ka": [
+   "ბრიუსელი"
+  ],
+  "kk": [
+   "Брюссель"
+  ],
+  "kl": [
+   "Bruxelles"
+  ],
+  "kn": [
+   "ಬ್ರಸ್ಸೆಲ್ಸ್"
+  ],
+  "ko": [
+   "브뤼셀"
+  ],
+  "ku": [
+   "Bruksel"
+  ],
+  "ky": [
+   "Брюссель"
+  ],
+  "lb": [
+   "Bréissel"
+  ],
+  "lt": [
+   "Briuselis"
+  ],
+  "lv": [
+   "Brisele"
+  ],
+  "mg": [
+   "Brussel"
+  ],
+  "mi": [
+   "Paruhi"
+  ],
+  "mk": [
+   "Брисел"
+  ],
+  "ml": [
+   "ബ്രസൽസ് നഗരം"
+  ],
+  "mn": [
+   "Брюссель"
+  ],
+  "mr": [
+   "ब्रसेल्स"
+  ],
+  "ms": [
+   "Brussel"
+  ],
+  "mt": [
+   "Brussell"
+  ],
+  "my": [
+   "ဘရပ်ဆဲလ်မြို့"
+  ],
+  "nb": [
+   "Brussel"
+  ],
+  "ne": [
+   "ब्रसेल्स"
+  ],
+  "nl": [
+   "Brussel"
+  ],
+  "pa": [
+   "ਬਰੱਸਲਸ"
+  ],
+  "pl": [
+   "Bruksela"
+  ],
+  "pt": [
+   "Bruxelas",
+   "Cidade de Bruxelas"
+  ],
+  "qu": [
+   "Brussel"
+  ],
+  "ro": [
+   "Bruxelles"
+  ],
+  "ru": [
+   "Брюссель"
+  ],
+  "sd": [
+   "بروسیلز"
+  ],
+  "si": [
+   "බෲසෙල්ස්"
+  ],
+  "sk": [
+   "Brusel"
+  ],
+  "sl": [
+   "Bruselj"
+  ],
+  "sn": [
+   "Brussels"
+  ],
+  "so": [
+   "Boroksel"
+  ],
+  "sq": [
+   "Brukseli"
+  ],
+  "sr": [
+   "Брисел"
+  ],
+  "sv": [
+   "Bryssel"
+  ],
+  "sw": [
+   "Brussels"
+  ],
+  "ta": [
+   "பிரெஸ்சல்ஸ் மாநகரம்"
+  ],
+  "te": [
+   "బ్రసెల్స్"
+  ],
+  "tg": [
+   "Брюссел"
+  ],
+  "th": [
+   "นครบรัสเซลส์"
+  ],
+  "tk": [
+   "Brussel"
+  ],
+  "tl": [
+   "Lungsod ng Bruselas"
+  ],
+  "to": [
+   "Palāselo"
+  ],
+  "tr": [
+   "Brüksel Şehri"
+  ],
+  "tt": [
+   "Брюссель"
+  ],
+  "ug": [
+   "Bryussél"
+  ],
+  "uk": [
+   "Брюссель"
+  ],
+  "ur": [
+   "برسلز شہر"
+  ],
+  "uz": [
+   "Bryussel"
+  ],
+  "vi": [
+   "Bruxelles"
+  ],
+  "zh": [
+   "布魯塞爾",
+   "布鲁塞尔"
+  ],
+  "zu": [
+   "i-City of Brussels"
+  ]
+ },
+ "region": {
+  "af": [
+   "Brusselse Hoofstedelike Gewes",
+   "Duitstalige Gemeenskap van België",
+   "Franse Gemeenskap van België",
+   "Vlaandere",
+   "Wallonië"
+  ],
+  "am": [
+   "ብሩክሴል"
+  ],
+  "ar": [
+   "الإقليم الفلامندي",
+   "الجالية الفرنسية في بلجيكا",
+   "بروكسل",
+   "مجتمع بلجيكي ناطق بالألمانية",
+   "مجتمع فلمنكي",
+   "وَلُونِية"
+  ],
+  "az": [
+   "Belçika Flamand İcması",
+   "Brüssel paytaxt vilayəti",
+   "Flamand regionu",
+   "Valloniya"
+  ],
+  "be": [
+   "Брусельскі сталічны рэгіён",
+   "Валонія",
+   "Нямецкамоўная супольнасць Бельгіі",
+   "Фламандская супольнасць",
+   "Фламандскі рэгіён",
+   "Французская супольнасць Бельгіі"
+  ],
+  "bg": [
+   "Брюксел",
+   "Валония",
+   "Германска общност в Белгия",
+   "Фламандска общност в Белгия",
+   "Фламандски регион",
+   "Френска общност в Белгия"
+  ],
+  "bn": [
+   "ফরাসি বেলজীয়",
+   "ব্রাসেল্‌স"
+  ],
+  "bo": [
+   "པུའུ་ལུའུ་སེལ​།"
+  ],
+  "bs": [
+   "Regija glavnog grada Bruxellesa",
+   "Valonija"
+  ],
+  "ca": [
+   "Comunitat Francesa de Bèlgica",
+   "Comunitat Germanòfona de Bèlgica",
+   "Comunitat flamenca",
+   "Regió de Brussel·les-Capital",
+   "Valònia",
+   "regió Flamenca"
+  ],
+  "ckb": [
+   "بروکسێل",
+   "والۆنیا"
+  ],
+  "cs": [
+   "Bruselský region",
+   "Německojazyčné společenství Belgie",
+   "Valonsko",
+   "Valonsko-bruselská federace",
+   "Vlámské společenství",
+   "Vlámský region"
+  ],
+  "cy": [
+   "Belgiaid Almaeneg",
+   "Rhanbarth Brwsel-Prifddinas",
+   "Walonia"
+  ],
+  "da": [
+   "Region Bruxelles",
+   "Vallonien"
+  ],
+  "de": [
+   "Deutschsprachige Gemeinschaft Belgiens",
+   "Flämische Gemeinschaft",
+   "Flämische Region",
+   "Französische Gemeinschaft Belgiens",
+   "Region Brüssel-Hauptstadt",
+   "Wallonische Region"
+  ],
+  "el": [
+   "Βαλλωνία",
+   "Γαλλική κοινότητα του Βελγίου",
+   "Γερμανόφωνη κοινότητα του Βελγίου",
+   "Περιοχή των Βρυξελλών",
+   "Φλαμανδική Περιοχή",
+   "Φλαμανδική κοινότητα του Βελγίου"
+  ],
+  "en": [
+   "Brussels-Capital Region",
+   "Flemish Community",
+   "Flemish Region",
+   "French Community",
+   "German-speaking Community",
+   "Wallonia"
+  ],
+  "eo": [
+   "Brusela Ĉefurba Regiono",
+   "Flandra Komunumo de Belgio",
+   "Flandra Regiono",
+   "Franclingva Komunumo de Belgio",
+   "Germanlingva Komunumo de Belgio",
+   "Valonio"
+  ],
+  "es": [
+   "Comunidad flamenca de Bélgica",
+   "Comunidad francesa de Bélgica",
+   "Comunidad germanófona de Bélgica",
+   "Región Flamenca",
+   "Región de Bruselas-Capital",
+   "Valonia"
+  ],
+  "et": [
+   "Flandria",
+   "Pealinna Brüsseli piirkond",
+   "Valloonia"
+  ],
+  "eu": [
+   "Belgikako hiztun-komunitate alemana",
+   "Brusela-Hiriburua eskualdea",
+   "Valonia"
+  ],
+  "fa": [
+   "بروکسل",
+   "جامعه آلمانی‌زبان بلژیک",
+   "جامعه فرانسوی بلژیک",
+   "جامعه فلاندری بلژیک",
+   "منطقه فلمیش",
+   "والونیا"
+  ],
+  "fi": [
+   "Belgian saksankielinen yhteisö",
+   "Brysselin pääkaupunkialue",
+   "Vallonia"
+  ],
+  "fr": [
+   "Communauté flamande",
+   "Fédération Wallonie-Bruxelles",
+   "Région de Bruxelles-Capitale",
+   "Région flamande",
+   "Région wallonne",
+   "communauté germanophone de Belgique"
+  ],
+  "ga": [
+   "An Bhruiséil",
+   "Comhphobal na Fraincise sa Bheilg",
+   "Pobal Gearmánach na Beilge",
+   "Réigiún Fhlóndras",
+   "an Comhphobal Pléimeannach",
+   "an Vallúin"
+  ],
+  "gl": [
+   "Comunidade Francesa de Bélxica",
+   "Comunidade flamenga",
+   "Comunidade xermanófona de Bélxica",
+   "Rexión Flamenga",
+   "Rexión de Bruxelas-Capital",
+   "Valonia"
+  ],
+  "gn": [
+   "Flandes"
+  ],
+  "gu": [
+   "બ્રસેલ્સ-કેપિટલ પ્રદેશ"
+  ],
+  "he": [
+   "בריסל",
+   "הקהילה דוברת הגרמנית",
+   "הקהילה הפלמית",
+   "הקהילה הצרפתית",
+   "ולוניה"
+  ],
+  "hi": [
+   "जर्मनभाषी समुदाय",
+   "फ्रांसीसी समुदाय",
+   "फ्लेमिश क्षेत्र",
+   "फ्लेमिश समुदाय",
+   "ब्रुसेल्स",
+   "वालोनिया"
+  ],
+  "hr": [
+   "Flamanska zajednica",
+   "Francuska zajednica u Belgiji",
+   "Njemačka zajednica u Belgiji",
+   "Regija glavnoga grada Bruxellesa",
+   "Valonija"
+  ],
+  "ht": [
+   "Briksèl"
+  ],
+  "hu": [
+   "Belgium német nyelvközössége",
+   "Brüsszel fővárosi régió",
+   "Flamand Közösség",
+   "Francia Közösség",
+   "Vallónia"
+  ],
+  "hy": [
+   "Բելգիայի գերմանախոս համայնք",
+   "Բելգիայի ֆրանսախոս համայնք",
+   "Բրյուսել",
+   "Վալոնիա",
+   "Ֆլամանադախոս համայնք",
+   "Ֆլանդրիա"
+  ],
+  "id": [
+   "Daerah Flandria",
+   "Daerah Ibu Kota Brussel",
+   "Komunitas Berbahasa Jerman di Belgia",
+   "Komunitas Flanders",
+   "Masyarakat Prancis di Belgia",
+   "Wallonia"
+  ],
+  "is": [
+   "Brussel",
+   "Vallónía"
+  ],
+  "it": [
+   "Comunità fiamminga del Belgio",
+   "Regione Fiamminga",
+   "Regione di Bruxelles-Capitale",
+   "Vallonia",
+   "comunità francofona del Belgio",
+   "comunità germanofona del Belgio"
+  ],
+  "ja": [
+   "ドイツ語共同体",
+   "フラマン語共同体",
+   "フランス語共同体",
+   "フランデレン地域",
+   "ブリュッセル首都圏地域",
+   "ワロン地域"
+  ],
+  "ka": [
+   "ბრიუსელის რეგიონი",
+   "ვალონია",
+   "ფლანდრია"
+  ],
+  "kk": [
+   "Брюссель"
+  ],
+  "kn": [
+   "ಬ್ರಸೆಲ್ಸ್"
+  ],
+  "ko": [
+   "벨기에 독일어 공동체",
+   "벨기에 프랑스어 공동체",
+   "브뤼셀",
+   "왈롱",
+   "플라망 지역",
+   "플라망어 공동체"
+  ],
+  "ku": [
+   "Bruksel",
+   "Herêma Flemanî",
+   "Walonya"
+  ],
+  "ky": [
+   "Бельгиянын немис тилдүү жамааты",
+   "Валлония",
+   "Фламанд аймагы"
+  ],
+  "lb": [
+   "Däitschsproocheg Communautéit vun der Belsch",
+   "Flämesch Communautéit vun der Belsch",
+   "Flämesch Regioun",
+   "Franséisch Communautéit vun der Belsch",
+   "Haaptstadregioun Bréissel",
+   "Wallounien"
+  ],
+  "lt": [
+   "Briuselio-sostinės regionas",
+   "Flamandų bendruomenė",
+   "Flandrija",
+   "Valonija"
+  ],
+  "lv": [
+   "Briseles galvaspilsētas reģions",
+   "Valonija"
+  ],
+  "mi": [
+   "Paruhi"
+  ],
+  "mk": [
+   "Брисел",
+   "Валонија",
+   "Германојазична заедница во Белгија",
+   "Фламанска Област",
+   "Фламанска заедница во Белгија",
+   "Француска заедница во Белгија"
+  ],
+  "ml": [
+   "ബ്രസൽസ്"
+  ],
+  "mn": [
+   "Брюссель"
+  ],
+  "mr": [
+   "ब्रसेल्स",
+   "वालोनी"
+  ],
+  "ms": [
+   "Brussels",
+   "Komuniti Flemish",
+   "Walonia"
+  ],
+  "mt": [
+   "Fjandri",
+   "Reġjun ta' Bruxelles-Capitale",
+   "Wallonja"
+  ],
+  "my": [
+   "ဘရပ်ဆဲလ်မြို့"
+  ],
+  "nb": [
+   "Brussel",
+   "Det flamske fellesskap",
+   "Fédération Wallonie-Bruxelles",
+   "Vallonia"
+  ],
+  "ne": [
+   "ब्रसेल्स राजधानी क्षेत्र",
+   "वालुन क्षेत्र"
+  ],
+  "nl": [
+   "Brussels Hoofdstedelijk Gewest",
+   "Duitstalige Gemeenschap",
+   "Franse Gemeenschap",
+   "Vlaams Gewest",
+   "Vlaamse Gemeenschap",
+   "Waals Gewest"
+  ],
+  "pa": [
+   "ਬਰੂਸਲ"
+  ],
+  "pl": [
+   "Niemieckojęzyczna Wspólnota Belgii",
+   "Region Flamandzki",
+   "Region Stołeczny Brukseli",
+   "Walonia",
+   "Wspólnota flamandzka Belgii",
+   "Wspólnota francuska Belgii"
+  ],
+  "ps": [
+   "بروکسل"
+  ],
+  "pt": [
+   "Bruxelas",
+   "Comunidade flamenga",
+   "Comunidade francesa da Bélgica",
+   "Comunidade germanófona da Bélgica",
+   "Região de Bruxelas-Capital",
+   "Valónia",
+   "Valônia"
+  ],
+  "ro": [
+   "Regiunea Flamandă",
+   "Regiunea Valonă",
+   "comunitatea flamandă din Belgia",
+   "comunitatea franceză din Belgia",
+   "comunitatea germanofonă din Belgia",
+   "regiunea Bruxelles-Capitală"
+  ],
+  "ru": [
+   "Брюссельский столичный регион",
+   "Валлония",
+   "Немецкоязычное сообщество Бельгии",
+   "Фламандский регион",
+   "Фламандское сообщество",
+   "Французское сообщество Бельгии"
+  ],
+  "sd": [
+   "والونيا"
+  ],
+  "si": [
+   "බ්‍රසල්ස්-කැපිටල් කලාපය",
+   "වොලෝනියා කලාපය, බෙල්ජියම",
+   "ෆ්ලෙමිෂ් කලාපය, බෙල්ජියම"
+  ],
+  "sk": [
+   "Flámske spoločenstvo",
+   "Flámsky región",
+   "Francúzske spoločenstvo Belgicka",
+   "Nemecky hovoriace spoločenstvo Belgicka",
+   "Región Brusel-hlavné mesto",
+   "Valónsko"
+  ],
+  "sl": [
+   "Flamska regija",
+   "Flamska skupnost",
+   "Francoska skupnost v Belgiji",
+   "Regija Bruselj – glavno mesto",
+   "Valonija",
+   "nemško govoreča skupnost Belgije"
+  ],
+  "sn": [
+   "Brussels"
+  ],
+  "sq": [
+   "Brukseli",
+   "Komuniteti Francez i Belgjikës",
+   "Komuniteti flaman",
+   "Komuniteti gjermanishtfolës i Belgjikës",
+   "Valonia"
+  ],
+  "sr": [
+   "Валонија",
+   "Регион главног града Брисела"
+  ],
+  "sv": [
+   "Brysselregionen",
+   "Flamländska gemenskapen",
+   "Flandern",
+   "Franska gemenskapen i Belgien",
+   "Tyskspråkiga gemenskapen i Belgien",
+   "Vallonien"
+  ],
+  "sw": [
+   "Brussels",
+   "Wallonia"
+  ],
+  "ta": [
+   "பிரஸ்செல்ஸ்",
+   "வால்லொனியா"
+  ],
+  "te": [
+   "బ్రసెల్స్-రాజధాని ప్రాంతం"
+  ],
+  "tg": [
+   "Брюссел"
+  ],
+  "th": [
+   "บรัสเซลส์",
+   "ประชาคมผู้พูดภาษาเยอรมันแห่งเบลเยียม",
+   "ประชาคมฝรั่งเศสแห่งเบลเยียม",
+   "ประชาคมเฟลมิช",
+   "แคว้นวอลลูน",
+   "แคว้นเฟลมิช"
+  ],
+  "tl": [
+   "Valonia"
+  ],
+  "tr": [
+   "Belçika Almanca Konuşan Topluluğu",
+   "Belçika Fransızca Konuşan Topluluğu",
+   "Brüksel Başkent Bölgesi",
+   "Flaman Bölgesi",
+   "Flaman Topluluğu",
+   "Valonya"
+  ],
+  "tt": [
+   "Бельгиянең немец телле җәмгыяте",
+   "Бельгиянең фламанд телле җәмгыяте",
+   "Бельгиянең француз телле җәмгыяте",
+   "Брюссель башкала төбәге",
+   "Фламанд төбәге"
+  ],
+  "ug": [
+   "Bryussél"
+  ],
+  "uk": [
+   "Брюссельський столичний регіон",
+   "Валлонія",
+   "Німецькомовна громада Бельгії",
+   "Фламандська громада",
+   "Фламандський регіон",
+   "Французька громада Бельгії"
+  ],
+  "ur": [
+   "برسلز",
+   "بیلجئیم کی جرمن-متکلم کمیونٹی",
+   "بیلجئیم کی فرانسیسی کمیونٹی",
+   "فلیمش علاقہ",
+   "فلیمش کمیونٹی",
+   "والونیا"
+  ],
+  "uz": [
+   "Brussel Poytaxt Regioni",
+   "Flamand regioni"
+  ],
+  "vi": [
+   "Bruxelles",
+   "Cộng đồng Vlaanderen",
+   "Cộng đồng người Bỉ nói tiếng Pháp",
+   "Cộng đồng nói tiếng Đức tại Bỉ",
+   "Vùng Flemish",
+   "Wallonie"
+  ],
+  "yo": [
+   "Brussels"
+  ],
+  "zh": [
+   "佛萊明大區",
+   "布魯塞爾首都大區",
+   "布鲁塞尔首都大区",
+   "弗拉芒大区",
+   "弗拉芒社群",
+   "比利时法语社群",
+   "比利時德語社群",
+   "比利時法語社群",
+   "瓦隆",
+   "瓦隆大区"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Anderlecht",
+   "Bouillon",
+   "Brugge",
+   "Brussel",
+   "Charleroi",
+   "Gent",
+   "Leuven",
+   "Luik",
+   "Namur",
+   "Sint-Jans-Molenbeek",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "am": [
+   "ብሩክሴል ከተማ",
+   "ናሙር"
+  ],
+  "ar": [
+   "أندرلخت",
+   "بروج",
+   "تونغيرين",
+   "خنت",
+   "سينت-يانس-مولينبيك",
+   "شارلوروا",
+   "فيلفورد",
+   "لوفن",
+   "لييج",
+   "مدينة بروكسل",
+   "نامور"
+  ],
+  "ay": [
+   "Brussel"
+  ],
+  "az": [
+   "Anderlext",
+   "Brügge",
+   "Brüssel",
+   "Gent",
+   "Leuven",
+   "Lyej",
+   "Namür",
+   "Vilvorde",
+   "Şarlerua"
+  ],
+  "be": [
+   "Андэрлехт",
+   "Бастонь",
+   "Бруге",
+   "Брусель",
+   "Буён",
+   "Вілвардэ",
+   "Гент",
+   "Льеж",
+   "Лёвен",
+   "Намюр",
+   "Рыксансар",
+   "Тонгерэн",
+   "Шарлеруа"
+  ],
+  "bg": [
+   "Андерлехт",
+   "Бастон",
+   "Брюге",
+   "Брюксел",
+   "Буйон",
+   "Вилворде",
+   "Гент",
+   "Дюрбюи",
+   "Коксейде",
+   "Лиеж",
+   "Льовен",
+   "Намюр",
+   "Обанж",
+   "Отон",
+   "Риксансар",
+   "Синт Янс - Моленбек",
+   "Тонгерен",
+   "Флоранвил",
+   "Шарлероа"
+  ],
+  "bn": [
+   "একেরেন",
+   "চার্লেরোই",
+   "জেন্ট",
+   "নামোর",
+   "ব্রাসেলস",
+   "ব্রুজস",
+   "লিয়েজ",
+   "ল্যোভেন"
+  ],
+  "bs": [
+   "Anderlecht",
+   "Brugge",
+   "Bruxelles"
+  ],
+  "ca": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Bruges",
+   "Brussel·les",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gant",
+   "Hotton",
+   "Koksijde",
+   "La Louvière",
+   "Lieja",
+   "Lovaina",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "ckb": [
+   "شاری بروکسل",
+   "نامور",
+   "گێنت"
+  ],
+  "cs": [
+   "Anderlecht",
+   "Bastogne",
+   "Bouillon",
+   "Bruggy",
+   "Brusel",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Koksijde",
+   "Lovaň",
+   "Lutych",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "cy": [
+   "Anderlecht",
+   "Bouillon",
+   "Brugge",
+   "Charleroi",
+   "Dinas Brwsel",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean / Sint-Jans-Molenbeek",
+   "Namur",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "da": [
+   "Anderlecht",
+   "Bastogne",
+   "Bouillon",
+   "Brugge",
+   "Bruxelles",
+   "Charleroi",
+   "Ekeren",
+   "Gent",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "de": [
+   "Anderlecht",
+   "Bastogne",
+   "Brügge",
+   "Brüssel",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Ibingen",
+   "Koksijde",
+   "La Louvière",
+   "Löwen",
+   "Lüttich",
+   "Namur",
+   "Rixensart",
+   "Tongern",
+   "Vilvoorde"
+  ],
+  "el": [
+   "Άντερλεχτ",
+   "Βίλβορντε",
+   "Βρυξέλλες",
+   "Γάνδη",
+   "Λέβεν",
+   "Λιέγη",
+   "Μπαστόν",
+   "Μπρυζ",
+   "Ναμύρ",
+   "Σαρλερουά",
+   "Τόνγκερεν",
+   "Ωμπάνζ"
+  ],
+  "en": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bruges",
+   "Brussels",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Ghent",
+   "Hotton",
+   "Koksijde",
+   "La Louvière",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean/Sint-Jans-Molenbeek",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "eo": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Bruselo",
+   "Bruĝo",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gento",
+   "Hotton",
+   "Koksijde",
+   "Lieĝo",
+   "Loveno",
+   "Molenbeek-Saint-Jean/Sint-Jans-Molenbeek",
+   "Namuro",
+   "Rixensart",
+   "Tungro",
+   "Vilvoorde"
+  ],
+  "es": [
+   "Anderlecht",
+   "Aubange",
+   "Bastoña",
+   "Bouillon",
+   "Brujas",
+   "Bruselas",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gante",
+   "Hotton",
+   "Koksijde",
+   "Lieja",
+   "Lovaina",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "et": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouilloni vald",
+   "Brugge",
+   "Brüssel",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur"
+  ],
+  "eu": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brujas",
+   "Brusela",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gante",
+   "Hotton",
+   "Koksijde",
+   "Lieja",
+   "Lovaina",
+   "Namur",
+   "Rixensart",
+   "Sint-Jans-Molenbeek",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "fa": [
+   "آندرلشت",
+   "اوبانژ",
+   "اوتون",
+   "اکرن",
+   "بروخه",
+   "بستونی",
+   "بوین",
+   "تنژران",
+   "دوربی",
+   "ریکسانسر",
+   "سن-ژان-مولانبئک",
+   "شارلروآ",
+   "شهر بروکسل",
+   "فلوران ویل",
+   "لوون",
+   "لیژ",
+   "نمور",
+   "ویلوورد",
+   "کوکسیژد",
+   "گنت"
+  ],
+  "fi": [
+   "Anderlecht",
+   "Bastogne",
+   "Brugge",
+   "Bryssel",
+   "Charleroi",
+   "Durbuy",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren"
+  ],
+  "fo": [
+   "Anderlecht",
+   "Brussel",
+   "Rixensart"
+  ],
+  "fr": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bruges",
+   "Bruxelles",
+   "Coxyde",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gand",
+   "Hotton",
+   "La Louvière",
+   "Liège",
+   "Louvain",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongres",
+   "Vilvorde"
+  ],
+  "ga": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brugge",
+   "Cathair na Bruiséile",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "La Louvière",
+   "Liège",
+   "Lováin",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "gl": [
+   "Anderlecht",
+   "Bruxas",
+   "Bruxelas",
+   "Charleroi",
+   "Ekeren",
+   "Gante",
+   "Liexa",
+   "Lovaina",
+   "Molenbeek-Saint-Jean",
+   "Namur"
+  ],
+  "gn": [
+   "Vuruséla"
+  ],
+  "gu": [
+   "ઘેન્ટ",
+   "ચાર્લોરોઈ",
+   "નામુર",
+   "બ્રસેલ્સ",
+   "બ્રુગેસ",
+   "લીજ",
+   "લ્યુવેન"
+  ],
+  "ha": [
+   "Brussels"
+  ],
+  "he": [
+   "אנדרלכט",
+   "בסטון",
+   "ברוז'",
+   "בריסל",
+   "גנט",
+   "וילוורדה",
+   "וילון",
+   "טונגרן",
+   "לה לובייר",
+   "לוון",
+   "לייז'",
+   "מולנבק",
+   "נאמור",
+   "קוקזידה",
+   "שרלרואה"
+  ],
+  "hi": [
+   "आंडरलेख़्ट",
+   "एकरेन",
+   "ओबांज",
+   "कोक्सिजदे",
+   "गेंट",
+   "टोंगेरेन",
+   "डुर्बुए",
+   "नामुर",
+   "फ्लोरनविल",
+   "बास्तोन",
+   "ब्रसेल्स",
+   "ब्रुज",
+   "मोलनबेक",
+   "रिक्सेंसार्ट",
+   "ला लूवियेर",
+   "लियेज",
+   "लोवन",
+   "विल्वोर्दे",
+   "शार्लर्वा",
+   "होटन"
+  ],
+  "hr": [
+   "Anderlecht",
+   "Brugge",
+   "Bruxelles",
+   "Charleroi",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Namur",
+   "Sint-Jans-Molenbeek"
+  ],
+  "ht": [
+   "Briksèl"
+  ],
+  "hu": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brugge",
+   "Brüsszel",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "hy": [
+   "Անդերլեխտ",
+   "Բաստոն",
+   "Բռյուգե",
+   "Բրյուսել",
+   "Գենտ",
+   "Էքերեն",
+   "Լիեժ",
+   "Լյուվեն",
+   "Մոլենբեեկ-Սան-Ժան",
+   "Նամյուր",
+   "Շառլեռուա",
+   "Տոնխերեն"
+  ],
+  "id": [
+   "Anderlecht",
+   "Bastogne",
+   "Brugge",
+   "Charleroi",
+   "Durbuy",
+   "Gent",
+   "Kota Brussel",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean - Sint-Jans-Molenbeek",
+   "Namur",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "is": [
+   "Brugge",
+   "Brussel",
+   "Charleroi",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Namur"
+  ],
+  "it": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bruges",
+   "Bruxelles",
+   "Buglione",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gand",
+   "Hotton",
+   "Koksijde",
+   "Liegi",
+   "Lovanio",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "ja": [
+   "アンデルレヒト",
+   "エーケレン",
+   "コクスアイデ",
+   "シャルルロワ",
+   "シント＝ヤンス＝モーレンベーク",
+   "デュルビュイ",
+   "トンヘレン",
+   "ナミュール",
+   "バストーニュ",
+   "フィルフォールド",
+   "フロランヴィル",
+   "ブイヨン",
+   "ブリュッセル市",
+   "ブルッヘ",
+   "ヘント",
+   "ホットン",
+   "リエージュ",
+   "リクサンサール",
+   "ルーヴェン"
+  ],
+  "ka": [
+   "ანდერლეხტი",
+   "ბრიუგე",
+   "ბრიუსელი",
+   "გენტი",
+   "ვილვორდე",
+   "ლევენი",
+   "ლიეჟი",
+   "სენ-ჟან-მოლენბეკი",
+   "შარლერუა"
+  ],
+  "kk": [
+   "Брюссель",
+   "Льеж",
+   "Тонгерен"
+  ],
+  "kl": [
+   "Anderlecht",
+   "Bruxelles",
+   "Rixensart"
+  ],
+  "kn": [
+   "ಘೆಂಟ್",
+   "ಚಾರ್ಲೆರೊಯ್",
+   "ನಾಮುರ್",
+   "ಬ್ರಸ್ಸೆಲ್ಸ್",
+   "ಬ್ರೂಜಸ್",
+   "ಲಿಯುವೆನ್",
+   "ಲೀಜ್"
+  ],
+  "ko": [
+   "나뮈르",
+   "뒤르비",
+   "뢰번",
+   "리에주",
+   "몰렌베이크",
+   "바스토뉴",
+   "부용",
+   "브뤼셀",
+   "브뤼허",
+   "샤를루아",
+   "안데를레흐트",
+   "콕세이더",
+   "통에런",
+   "헨트"
+  ],
+  "ku": [
+   "Bruksel"
+  ],
+  "ky": [
+   "Брюгге",
+   "Брюссель",
+   "Гент",
+   "Льеж"
+  ],
+  "lb": [
+   "Anderlecht",
+   "Baaschtnech",
+   "Bouillon",
+   "Bruges",
+   "Bréissel",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Léck",
+   "Léiwen",
+   "Molenbeek-Saint-Jean",
+   "Namouer",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde",
+   "Éibeng"
+  ],
+  "lt": [
+   "Anderlechtas",
+   "Bastonė",
+   "Briugė",
+   "Briuselis",
+   "Diurbiuji",
+   "Gentas",
+   "Koksijdė",
+   "Levenas",
+   "Lježas",
+   "Namiūras",
+   "Tongerenas",
+   "Vilvordė",
+   "Šarlerua"
+  ],
+  "lv": [
+   "Bastoņa",
+   "Brige",
+   "Brisele",
+   "Gente",
+   "Kokseide",
+   "Ljēža",
+   "Lēvena",
+   "Namīra",
+   "Vilvorde",
+   "Šarlruā"
+  ],
+  "mg": [
+   "Bruges",
+   "Brussel",
+   "Liège"
+  ],
+  "mi": [
+   "Paruhi"
+  ],
+  "mk": [
+   "Бастоња",
+   "Брисел",
+   "Брухе",
+   "Бујон",
+   "Гент",
+   "Левен",
+   "Лиеж",
+   "Моленбек Сен Жан",
+   "Намир",
+   "Тонгерен",
+   "Шарлероа"
+  ],
+  "ml": [
+   "ബ്രസൽസ് നഗരം"
+  ],
+  "mn": [
+   "Брюссель",
+   "Гент"
+  ],
+  "mr": [
+   "अँडरलेच्ट",
+   "गेंट",
+   "चार्लेरोई",
+   "नमूर",
+   "ब्रसेल्स",
+   "ब्रूज",
+   "लीज",
+   "ल्यूव्हेन"
+  ],
+  "ms": [
+   "Anderlecht",
+   "Brugge",
+   "Brussel",
+   "Charleroi",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Namur"
+  ],
+  "mt": [
+   "Bruges",
+   "Brussell",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Namur"
+  ],
+  "my": [
+   "ဂင့်မြို့",
+   "ဘရပ်ဆဲလ်မြို့",
+   "လိဂျမြို့"
+  ],
+  "nb": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brugge",
+   "Brussel",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "ne": [
+   "ब्रसेल्स"
+  ],
+  "nl": [
+   "Anderlecht",
+   "Aubange",
+   "Bastenaken",
+   "Brugge",
+   "Brussel",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "La Louvière",
+   "Leuven",
+   "Luik",
+   "Namen",
+   "Rixensart",
+   "Sint-Jans-Molenbeek",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "pa": [
+   "ਬਰੱਸਲਸ"
+  ],
+  "pl": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brugia",
+   "Bruksela",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gandawa",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "pt": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Bruges",
+   "Bruxelas",
+   "Charleroi",
+   "Cidade de Bruxelas",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gante",
+   "Hotton",
+   "Koksijde",
+   "Liège",
+   "Lovaina",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "qu": [
+   "Brussel"
+  ],
+  "ro": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Bruges",
+   "Bruxelles",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "ru": [
+   "Андерлехт",
+   "Бастонь",
+   "Брюгге",
+   "Брюссель",
+   "Буйон",
+   "Вилворде",
+   "Гент",
+   "Дюрбюи",
+   "Коксейде",
+   "Ла-Лувьер",
+   "Льеж",
+   "Лёвен",
+   "Моленбек-Сен-Жан",
+   "Намюр",
+   "Обанж",
+   "Отон",
+   "Риксансар",
+   "Тонгерен",
+   "Флоранвиль",
+   "Шарлеруа"
+  ],
+  "sd": [
+   "بروسیلز"
+  ],
+  "si": [
+   "ඝෙන්ට්",
+   "චාලෙරෝයි",
+   "නමුර්",
+   "බ්රුගස්",
+   "බෲසෙල්ස්",
+   "ලියුවෙන්",
+   "ලේයිගේ"
+  ],
+  "sk": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Bruggy",
+   "Brusel",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "sl": [
+   "Anderlecht",
+   "Bouillon",
+   "Brugge",
+   "Bruselj",
+   "Charleroi",
+   "Florenville",
+   "Gent",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek",
+   "Namur",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "sn": [
+   "Brussels"
+  ],
+  "so": [
+   "Boroksel"
+  ],
+  "sq": [
+   "Brukseli",
+   "Gent",
+   "Leuven",
+   "Liège"
+  ],
+  "sr": [
+   "Андерлехт",
+   "Бастоњ",
+   "Бриж",
+   "Брисел",
+   "Вилворде",
+   "Гент",
+   "Левен",
+   "Лијеж",
+   "Моланбек Сен Жан",
+   "Намир",
+   "Шарлроа"
+  ],
+  "sv": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brygge",
+   "Bryssel",
+   "Charleroi",
+   "Durbuy",
+   "Ekeren",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "La Louvière",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "sw": [
+   "Brugge",
+   "Brussels",
+   "Charleroi",
+   "Gent",
+   "Leuven",
+   "Liège",
+   "Namur",
+   "Vilvoorde"
+  ],
+  "ta": [
+   "சார்லரோய்",
+   "ஜிஹெண்ட்",
+   "நம்முர்",
+   "பாஸ்டோன்",
+   "பிரெஸ்சல்ஸ் மாநகரம்",
+   "ப்ருக்ஸ்",
+   "லியேஜ்",
+   "லீயுவென்"
+  ],
+  "te": [
+   "ఘెంట్",
+   "నాముర్",
+   "బ్రసెల్స్",
+   "బ్రుగేస్",
+   "లీజ్",
+   "ల్యువెన్",
+   "షార్లేర్వా"
+  ],
+  "tg": [
+   "Брюссел"
+  ],
+  "th": [
+   "ชาร์เลอรัว",
+   "นครบรัสเซลส์",
+   "นามูร์",
+   "บรูช",
+   "ลีแยฌ",
+   "อันเดอร์เลคต์",
+   "เกนต์",
+   "เลอเฟิน",
+   "โตงเงอเริน"
+  ],
+  "tk": [
+   "Brussel"
+  ],
+  "tl": [
+   "Brugge",
+   "Gante",
+   "Lungsod ng Bruselas"
+  ],
+  "to": [
+   "Palāselo"
+  ],
+  "tr": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brugge",
+   "Brüksel Şehri",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Namur",
+   "Rixensart",
+   "Sint-Jans-Molenbeek",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "tt": [
+   "Брюссель",
+   "Брүгге",
+   "Вилворде",
+   "Гент",
+   "Льеж",
+   "Лөвен",
+   "Шарлеруа"
+  ],
+  "ug": [
+   "Bryussél",
+   "Gant"
+  ],
+  "uk": [
+   "Андерлехт",
+   "Бастонь",
+   "Брюгге",
+   "Брюссель",
+   "Буйон",
+   "Вілворде",
+   "Гент",
+   "Дюрбюї",
+   "Коксейде",
+   "Левен",
+   "Льєж",
+   "Моленбек-Сен-Жан",
+   "Намюр",
+   "Обанж",
+   "Ріксансар",
+   "Тонгерен",
+   "Шарлеруа"
+  ],
+  "ur": [
+   "آندرلیخت",
+   "اوبانجے",
+   "ایکیرین",
+   "باسٹوگنے",
+   "برسلز شہر",
+   "بروخے",
+   "بوئیلن، بیلجیم",
+   "تونگرین",
+   "رکسنسارٹ",
+   "سینت یانس مولنبیک",
+   "شالروا",
+   "فلورین ویل",
+   "لووین",
+   "لییجی",
+   "نامور",
+   "ویلورڈے",
+   "ڈربوئی",
+   "کوکسائیڈ",
+   "گینٹ",
+   "ہوٹن"
+  ],
+  "uz": [
+   "Bryugge",
+   "Bryussel",
+   "Ekeren",
+   "Gent",
+   "Lyej",
+   "Namur"
+  ],
+  "vi": [
+   "Anderlecht",
+   "Aubange",
+   "Bastogne",
+   "Bouillon",
+   "Brugge",
+   "Bruxelles",
+   "Charleroi",
+   "Durbuy",
+   "Florenville",
+   "Gent",
+   "Hotton",
+   "Koksijde",
+   "Leuven",
+   "Liège",
+   "Molenbeek-Saint-Jean",
+   "Namur",
+   "Rixensart",
+   "Tongeren",
+   "Vilvoorde"
+  ],
+  "zh": [
+   "列日",
+   "圣扬斯-莫伦贝克",
+   "埃克伦",
+   "埃克倫",
+   "夏勒哇",
+   "奥通",
+   "奧通",
+   "安德莱赫特",
+   "安德萊赫特",
+   "巴斯托涅",
+   "布永",
+   "布魯塞爾",
+   "布魯日",
+   "布鲁塞尔",
+   "布鲁日",
+   "弗洛朗维尔",
+   "拉卢维耶尔",
+   "根特",
+   "欧邦日",
+   "沙勒罗瓦",
+   "科克賽德",
+   "科克赛德",
+   "維爾福德",
+   "维尔福德",
+   "聖揚斯-莫倫貝克",
+   "迪尔比",
+   "迪爾比",
+   "通厄伦",
+   "通厄倫",
+   "那慕尔",
+   "那慕爾",
+   "里克桑萨尔",
+   "魯汶",
+   "鲁汶"
+  ],
+  "zu": [
+   "i-City of Brussels"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني البلجيكي",
+   "برلمان بلجيكيا الفدرالي"
+  ],
+  "be": [
+   "Федэральны парламент Бельгіі"
+  ],
+  "bg": [
+   "Национална банка на Белгия",
+   "Федерален парламент на Белгия"
+  ],
+  "bs": [
+   "Nacionalna banka Belgije"
+  ],
+  "ca": [
+   "Banc Nacional de Bèlgica",
+   "Cort Constitucional de Bèlgica",
+   "Parlament Federal de Bèlgica",
+   "govern federal de Bèlgica"
+  ],
+  "ckb": [
+   "بانکی نیشتمانیی بەلجیکا"
+  ],
+  "cs": [
+   "Federální parlament Belgie",
+   "Federální vláda Belgie"
+  ],
+  "cy": [
+   "Banc Cenedlaethol Gwlad Belg",
+   "Llywodraeth Ffederal Gwlad Belg",
+   "Senedd Ffederal Gwlad Belg"
+  ],
+  "da": [
+   "Belgiens Nationalbank",
+   "Belgiens føderale parlament"
+  ],
+  "de": [
+   "Belgische Nationalbank",
+   "Föderales Parlament",
+   "Föderalregierung Belgiens",
+   "Kassationshof",
+   "Staatsrat",
+   "Verfassungsgerichtshof"
+  ],
+  "el": [
+   "Εθνική Τράπεζα του Βελγίου"
+  ],
+  "en": [
+   "Belgian Court of Cassation",
+   "Belgian Federal Parliament",
+   "Constitutional Court of Belgium",
+   "Council of State",
+   "Federal Government of Belgium",
+   "National Bank of Belgium"
+  ],
+  "eo": [
+   "Belga Federacia Parlamento",
+   "Konstitucia tribunalo de Belgio",
+   "Kortumo de Kasacio",
+   "Nacia Banko de Belgio",
+   "federacia registaro de Belgio"
+  ],
+  "es": [
+   "Banco Nacional de Bélgica",
+   "Gobierno Federal de Bélgica",
+   "Parlamento Federal de Bélgica"
+  ],
+  "eu": [
+   "Belgiako Parlamentu Federala"
+  ],
+  "fa": [
+   "بانک ملی بلژیک",
+   "دولت فدرال بلژیک",
+   "پارلمان فدرال بلژیک"
+  ],
+  "fi": [
+   "Belgian kansallispankki",
+   "Belgian parlamentti"
+  ],
+  "fr": [
+   "Banque nationale de Belgique",
+   "Conseil d'État",
+   "Cour constitutionnelle",
+   "Cour de cassation de Belgique",
+   "Parlement fédéral belge",
+   "gouvernement fédéral de Belgique"
+  ],
+  "ga": [
+   "Banc Náisiúnta na Beilge",
+   "Comhairle Stáit na Beilge",
+   "Cúirt Bhunreachtúil na Beilge",
+   "Cúirt um Achomharc na Beilge"
+  ],
+  "gl": [
+   "Banco Nacional de Bélxica",
+   "Consello de Estado belga",
+   "Goberno Federal de Bélxica",
+   "Parlamento Federal Belga",
+   "Tribunal constitucional de Bélxica",
+   "Tribunal de casación belga"
+  ],
+  "he": [
+   "הבנק הלאומי של בלגיה",
+   "הממשל הפדרלי של בלגיה",
+   "הפרלמנט הפדרלי של בלגיה"
+  ],
+  "hu": [
+   "Belga Nemzeti Bank",
+   "Belga Szövetségi Parlament"
+  ],
+  "hy": [
+   "Բելգիայի ազգային բանկ",
+   "Բելգիայի դաշնային խորհրդարան"
+  ],
+  "id": [
+   "Bank Nasional Belgia",
+   "Mahkamah Konstitusi Belgia",
+   "Parlemen Federal Belgia"
+  ],
+  "it": [
+   "Banca nazionale del Belgio",
+   "Consiglio di Stato del Belgio",
+   "Corte costituzionale del Belgio",
+   "Governo federale del Belgio",
+   "Parlamento Federale del Belgio"
+  ],
+  "ja": [
+   "ベルギー国立銀行",
+   "ベルギー憲法裁判所",
+   "連邦政府",
+   "連邦議会"
+  ],
+  "ko": [
+   "벨기에 국립은행",
+   "벨기에 연방의회"
+  ],
+  "lb": [
+   "Federaalt Parlament vun der Belsch",
+   "Federalregierung",
+   "Kassatiounshaff",
+   "Nationalbank vun der Belsch",
+   "Staatsrot",
+   "Verfassungsgeriicht"
+  ],
+  "lt": [
+   "Belgijos Konstitucinis Teismas",
+   "Belgijos nacionalinis bankas"
+  ],
+  "mk": [
+   "Државен совет",
+   "Касациски суд",
+   "Уставен суд на Белгија"
+  ],
+  "nb": [
+   "Belgias føderale parlament",
+   "Belgias nasjonalbank"
+  ],
+  "nl": [
+   "Belgische federale regering",
+   "Federaal Parlement van België",
+   "Grondwettelijk Hof",
+   "Hof van Cassatie van België",
+   "Nationale Bank van België",
+   "Raad van State"
+  ],
+  "pl": [
+   "Belgijski Bank Narodowy",
+   "Parlament Federalny Belgii"
+  ],
+  "pt": [
+   "Banco Nacional da Bélgica",
+   "Parlamento Federal da Bélgica"
+  ],
+  "ro": [
+   "Banca Națională a Belgiei",
+   "Curtea de Casație din Belgia",
+   "Parlamentul Belgiei"
+  ],
+  "ru": [
+   "Конституционный суд Бельгии",
+   "Национальный банк Бельгии",
+   "Федеральное правительство Бельгии",
+   "Федеральный парламент Бельгии"
+  ],
+  "sk": [
+   "Belgická národná banka"
+  ],
+  "sl": [
+   "Zvezna vlada Belgije",
+   "Zvezni parlament Belgije"
+  ],
+  "sq": [
+   "Qeveria e Belgjikës"
+  ],
+  "sr": [
+   "Влада Краљевине Белгије",
+   "Државни савјет",
+   "Касациони суд",
+   "Народна банка Белгије",
+   "Савезна скупштина Белгије",
+   "Уставни суд Белгије"
+  ],
+  "sv": [
+   "Belgiens federala parlament",
+   "Belgiens federala regering",
+   "Belgiens nationalbank"
+  ],
+  "th": [
+   "รัฐบาลกลางเบลเยียม",
+   "รัฐสภากลางเบลเยียม"
+  ],
+  "tt": [
+   "Бельгия кассация мәхкәмәсе",
+   "Бельгия конституция мәхкәмәсе",
+   "Бельгия милли банкы",
+   "Бельгия федераль парламенты",
+   "Бельгия федераль хөкүмәте",
+   "Дәүләт советы"
+  ],
+  "uk": [
+   "Конституційний суд (Бельгія)",
+   "Національний банк Бельгії",
+   "Федеральний парламент Бельгії",
+   "Федеральний уряд Бельгії"
+  ],
+  "vi": [
+   "Nghị viện Liên bang Bỉ"
+  ],
+  "zh": [
+   "國務委員會",
+   "比利时联邦政府",
+   "比利时联邦议会",
+   "比利時國家銀行",
+   "比利時憲法法院",
+   "比利時最高法院",
+   "比利時聯邦政府",
+   "比利時聯邦議會"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Bart De Wever",
+   "Filip van België"
+  ],
+  "ar": [
+   "بارت دي فيفير",
+   "فيليب ملك بلجيكا"
+  ],
+  "az": [
+   "Filip"
+  ],
+  "be": [
+   "Барт Дэ Вевер",
+   "Філіп"
+  ],
+  "bg": [
+   "Барт Де Вевер",
+   "Филип"
+  ],
+  "bs": [
+   "Filip, vojvoda od Brabanta"
+  ],
+  "ca": [
+   "Bart de Wever",
+   "Felip I de Bèlgica"
+  ],
+  "ckb": [
+   "فلیپی بەلجیکا"
+  ],
+  "cs": [
+   "Bart De Wever",
+   "Filip Belgický"
+  ],
+  "cy": [
+   "Bart De Wever",
+   "Philippe, brenin Gwlad Belg"
+  ],
+  "da": [
+   "Bart De Wever",
+   "Philippe I af Belgien"
+  ],
+  "de": [
+   "Bart De Wever",
+   "Philippe I von Belgien"
+  ],
+  "el": [
+   "Μπαρτ Ντε Βέβερ",
+   "Φίλιππος του Βελγίου"
+  ],
+  "en": [
+   "Bart De Wever",
+   "Philippe of Belgium"
+  ],
+  "eo": [
+   "Bart De Wever",
+   "Filipo de Belgio"
+  ],
+  "es": [
+   "Bart De Wever",
+   "Felipe I de Bélgica"
+  ],
+  "et": [
+   "Philippe"
+  ],
+  "eu": [
+   "Bart De Weber",
+   "Filipe Belgikakoa"
+  ],
+  "fa": [
+   "بارت دی وور",
+   "فیلیپ بلژیک"
+  ],
+  "fi": [
+   "Bart De Wever",
+   "Philippe"
+  ],
+  "fr": [
+   "Bart De Wever",
+   "Philippe de Belgique"
+  ],
+  "ga": [
+   "Bart De Wever",
+   "Pilib na mBeilgeach"
+  ],
+  "gl": [
+   "Bart De Wever",
+   "Filipe de Bélxica"
+  ],
+  "he": [
+   "בארט דה ובר",
+   "פיליפ, מלך הבלגים"
+  ],
+  "hi": [
+   "फ़िलिप, बेल्जियाइयों के राजा"
+  ],
+  "hr": [
+   "Filip od Belgije"
+  ],
+  "hu": [
+   "Bart De Wever",
+   "Fülöp belga király"
+  ],
+  "hy": [
+   "Բարտ Դե Վևեր",
+   "Ֆիլիպ"
+  ],
+  "id": [
+   "Philippe dari Belgia"
+  ],
+  "is": [
+   "Bart De Wever",
+   "Filippus, hertoginn af Brabant"
+  ],
+  "it": [
+   "Bart De Wever",
+   "Filippo del Belgio"
+  ],
+  "ja": [
+   "バルト・デウェーフェル",
+   "フィリップ・ド・ベルジック"
+  ],
+  "ka": [
+   "ბარტ დე ვევერი",
+   "ფილიპე (ბელგია)"
+  ],
+  "ko": [
+   "바르트 더 베버르",
+   "벨기에의 필립"
+  ],
+  "ku": [
+   "Filipê Belçîkayê"
+  ],
+  "lb": [
+   "Bart De Wever",
+   "Philippe vun der Belsch"
+  ],
+  "lt": [
+   "Bart De Wever"
+  ],
+  "lv": [
+   "Barts de Vēvers",
+   "Filips (Beļģija)"
+  ],
+  "mg": [
+   "Philippe (Belzika)"
+  ],
+  "mk": [
+   "Филип (крал на Белгија)"
+  ],
+  "ms": [
+   "Philippe dari Belgium"
+  ],
+  "mt": [
+   "Filippu tal-Belġju"
+  ],
+  "my": [
+   "ဖီးလစ်ပ် ဘုရင်"
+  ],
+  "nb": [
+   "Bart De Wever",
+   "Philippe"
+  ],
+  "nl": [
+   "Bart De Wever",
+   "Filip van België"
+  ],
+  "pl": [
+   "Bart De Wever",
+   "Filip I Koburg"
+  ],
+  "ps": [
+   "د بلجیم فیلیپ"
+  ],
+  "pt": [
+   "Bart De Wever",
+   "Filipe da Bélgica",
+   "Filipe, Duque de Brabante"
+  ],
+  "ro": [
+   "Bart de Wever",
+   "Filip al Belgiei"
+  ],
+  "ru": [
+   "Барт Де Вевер",
+   "Филипп"
+  ],
+  "si": [
+   "බෙල්ජියමේ පිලිප් රජ"
+  ],
+  "sk": [
+   "Filip (Belgicko)"
+  ],
+  "sl": [
+   "Bart De Wever",
+   "Filip Belgijski"
+  ],
+  "sq": [
+   "Bart De Wever",
+   "Filip van België"
+  ],
+  "sr": [
+   "Барт де Вевер",
+   "Филип, војвода од Брабанта"
+  ],
+  "sv": [
+   "Bart De Wever",
+   "Philippe av Belgien"
+  ],
+  "th": [
+   "บาร์ต เดอ เวเฟอร์",
+   "สมเด็จพระราชาธิบดีฟีลิปแห่งเบลเยียม"
+  ],
+  "tr": [
+   "Philippe"
+  ],
+  "tt": [
+   "Филипп I Бельгияле"
+  ],
+  "uk": [
+   "Барт де Вевер",
+   "Філіп"
+  ],
+  "ur": [
+   "فیلیپ شاہ بلجئیم"
+  ],
+  "uz": [
+   "Bart De Vever",
+   "Filipp"
+  ],
+  "vi": [
+   "Thái tử Philippe, Công tước của Brabant"
+  ],
+  "zh": [
+   "巴尔特·德韦弗",
+   "巴爾特·德韋佛",
+   "菲利普",
+   "菲利普王储"
+  ]
+ }
+}

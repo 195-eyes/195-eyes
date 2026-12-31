@@ -1,0 +1,2631 @@
+{
+ "code": "JO",
+ "fiche": "Q810",
+ "nom": {
+  "af": [
+   "Jordanië"
+  ],
+  "am": [
+   "ጆርዳን"
+  ],
+  "ar": [
+   "الأردن"
+  ],
+  "az": [
+   "İordaniya"
+  ],
+  "be": [
+   "Іарданія"
+  ],
+  "bg": [
+   "Йордания"
+  ],
+  "bn": [
+   "জর্ডান"
+  ],
+  "bo": [
+   "རྗོར་ཌན།"
+  ],
+  "bs": [
+   "Jordan"
+  ],
+  "ca": [
+   "Jordània"
+  ],
+  "ckb": [
+   "ئوردن"
+  ],
+  "cs": [
+   "Jordánsko"
+  ],
+  "cy": [
+   "Gwlad Iorddonen"
+  ],
+  "da": [
+   "Jordan"
+  ],
+  "de": [
+   "Jordanien"
+  ],
+  "dv": [
+   "އުރުދުން"
+  ],
+  "dz": [
+   "ཇོར་ཌན།"
+  ],
+  "el": [
+   "Ιορδανία"
+  ],
+  "en": [
+   "Jordan"
+  ],
+  "eo": [
+   "Jordanio"
+  ],
+  "es": [
+   "Jordania"
+  ],
+  "et": [
+   "Jordaania"
+  ],
+  "eu": [
+   "Jordania"
+  ],
+  "fa": [
+   "اردن"
+  ],
+  "fi": [
+   "Jordania"
+  ],
+  "fo": [
+   "Jordan"
+  ],
+  "fr": [
+   "Jordanie"
+  ],
+  "ga": [
+   "an Iordáin"
+  ],
+  "gl": [
+   "Xordania"
+  ],
+  "gn": [
+   "Horytaña"
+  ],
+  "gu": [
+   "જૉર્ડન"
+  ],
+  "ha": [
+   "Jordan"
+  ],
+  "he": [
+   "ירדן"
+  ],
+  "hi": [
+   "जॉर्डन"
+  ],
+  "hr": [
+   "Jordan"
+  ],
+  "ht": [
+   "Jòdani"
+  ],
+  "hu": [
+   "Jordánia"
+  ],
+  "hy": [
+   "Հորդանան"
+  ],
+  "id": [
+   "Yordania"
+  ],
+  "ig": [
+   "Jọdan"
+  ],
+  "is": [
+   "Jórdanía"
+  ],
+  "it": [
+   "Giordania"
+  ],
+  "ja": [
+   "ヨルダン"
+  ],
+  "ka": [
+   "იორდანია"
+  ],
+  "kk": [
+   "Үрдін"
+  ],
+  "kl": [
+   "Jordan"
+  ],
+  "km": [
+   "ហ្សកដង់"
+  ],
+  "kn": [
+   "ಜೋರ್ಡಾನ್"
+  ],
+  "ko": [
+   "요르단"
+  ],
+  "ku": [
+   "Urdun"
+  ],
+  "ky": [
+   "Иордания"
+  ],
+  "lb": [
+   "Jordanien"
+  ],
+  "lo": [
+   "ປະເທດຊອກດານີ"
+  ],
+  "lt": [
+   "Jordanija"
+  ],
+  "lv": [
+   "Jordānija"
+  ],
+  "mg": [
+   "Jordania"
+  ],
+  "mi": [
+   "Hōrano"
+  ],
+  "mk": [
+   "Јордан"
+  ],
+  "ml": [
+   "ജോർദാൻ"
+  ],
+  "mn": [
+   "Йордан"
+  ],
+  "mr": [
+   "जॉर्डन"
+  ],
+  "ms": [
+   "Jordan"
+  ],
+  "mt": [
+   "Ġordan"
+  ],
+  "my": [
+   "ဂျော်ဒန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Jordan"
+  ],
+  "ne": [
+   "जोर्डन"
+  ],
+  "nl": [
+   "Jordanië"
+  ],
+  "om": [
+   "Joordaan"
+  ],
+  "pa": [
+   "ਜਾਰਡਨ"
+  ],
+  "pl": [
+   "Jordania"
+  ],
+  "ps": [
+   "اردن"
+  ],
+  "pt": [
+   "Jordânia"
+  ],
+  "qu": [
+   "Hurdanya"
+  ],
+  "ro": [
+   "Iordania"
+  ],
+  "ru": [
+   "Иордания"
+  ],
+  "rw": [
+   "Yorudani"
+  ],
+  "sd": [
+   "اردن"
+  ],
+  "si": [
+   "ජෝර්දානය"
+  ],
+  "sk": [
+   "Jordánsko"
+  ],
+  "sl": [
+   "Jordanija"
+  ],
+  "sm": [
+   "Ioritana"
+  ],
+  "sn": [
+   "Jordan"
+  ],
+  "so": [
+   "Urdun"
+  ],
+  "sq": [
+   "Jordania"
+  ],
+  "sr": [
+   "Јордан"
+  ],
+  "sv": [
+   "Jordanien"
+  ],
+  "sw": [
+   "Yordani"
+  ],
+  "ta": [
+   "யோர்தான்"
+  ],
+  "te": [
+   "జోర్డాన్"
+  ],
+  "tg": [
+   "Иордания"
+  ],
+  "th": [
+   "ประเทศจอร์แดน"
+  ],
+  "tk": [
+   "Iordaniýa"
+  ],
+  "tl": [
+   "Jordan"
+  ],
+  "to": [
+   "Soatane"
+  ],
+  "tr": [
+   "Ürdün"
+  ],
+  "tt": [
+   "Өрден"
+  ],
+  "ug": [
+   "ئىئوردانىيە"
+  ],
+  "uk": [
+   "Йорданія"
+  ],
+  "ur": [
+   "اردن"
+  ],
+  "uz": [
+   "Iordaniya"
+  ],
+  "vi": [
+   "Jordan"
+  ],
+  "yo": [
+   "Jọ́rdánì"
+  ],
+  "zh": [
+   "約旦",
+   "约旦"
+  ],
+  "zu": [
+   "i-Jordan"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الاردن",
+   "المملكة الأردنيّة الهاشميّة"
+  ],
+  "ca": [
+   "Regne Haiximita de Jordània"
+  ],
+  "cs": [
+   "Jordánské hášimovské království"
+  ],
+  "cy": [
+   "Iorddonen"
+  ],
+  "en": [
+   "Giordania",
+   "HKJ",
+   "Hashemite Kingdom of Jordan",
+   "ISO 3166-1:JO",
+   "Kingdom of Jordan",
+   "State of Jordan",
+   "Yarden"
+  ],
+  "eo": [
+   "Reĝlando Jordanio"
+  ],
+  "es": [
+   "Reino Hachemita de Jordania"
+  ],
+  "et": [
+   "Jordaania Hašimiidi Kuningriik"
+  ],
+  "fi": [
+   "Jordanian hašemiittinen kuningaskunta"
+  ],
+  "fr": [
+   "Jord.",
+   "Royaume hachémite de Jordanie"
+  ],
+  "ga": [
+   "An Iordáin"
+  ],
+  "he": [
+   "הממלכה הירדנית ההאשמית"
+  ],
+  "hu": [
+   "Jordán Hásimita Királyság"
+  ],
+  "hy": [
+   "Անդրհորդանան"
+  ],
+  "id": [
+   "Kerajaan Hasyimiyah Yordania"
+  ],
+  "ja": [
+   "ヨルダン・ハシェミット王国"
+  ],
+  "mt": [
+   "Renju Ħaxemita tal-Ġordan"
+  ],
+  "nb": [
+   "Det hasjimittiske kongerike Jordan",
+   "Det hasjimittiske kongeriket Jordan"
+  ],
+  "nl": [
+   "Hasjemitisch Koninkrijk Jordanië",
+   "Jordanie"
+  ],
+  "ru": [
+   "Иорданское Хашимитское Королевство"
+  ],
+  "sk": [
+   "Jordánske hášimovské kráľovstvo"
+  ],
+  "sv": [
+   "Hashimitiska kungadömet Jordanien",
+   "Hashimitiska kungariket Jordanien"
+  ],
+  "ta": [
+   "ஜோர்தான்"
+  ],
+  "ur": [
+   "جارڈن",
+   "جورڈن",
+   "مملکت اردن"
+  ],
+  "zh": [
+   "约旦"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "أردني",
+   "أردنية",
+   "أردنيون"
+  ],
+  "bn": [
+   "জর্দানীয়"
+  ],
+  "de": [
+   "Jordanier",
+   "Jordanierin"
+  ],
+  "en": [
+   "Jordanian"
+  ],
+  "fr": [
+   "Jordanien",
+   "Jordanienne"
+  ],
+  "ga": [
+   "Iordánach"
+  ],
+  "he": [
+   "ירדני",
+   "ירדנית"
+  ],
+  "hu": [
+   "jordán"
+  ],
+  "it": [
+   "giordana",
+   "giordane",
+   "giordani",
+   "giordano"
+  ],
+  "ro": [
+   "iordanian",
+   "iordaniană",
+   "iordanieni"
+  ],
+  "ru": [
+   "иорданцы"
+  ],
+  "sl": [
+   "Jordanec",
+   "Jordanka"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Amman"
+  ],
+  "am": [
+   "አማን"
+  ],
+  "ar": [
+   "عَمَّان"
+  ],
+  "az": [
+   "Amman"
+  ],
+  "be": [
+   "Аман"
+  ],
+  "bg": [
+   "Аман"
+  ],
+  "bn": [
+   "আম্মান"
+  ],
+  "bo": [
+   "ཨམ་མན།"
+  ],
+  "bs": [
+   "Aman"
+  ],
+  "ca": [
+   "Amman"
+  ],
+  "ckb": [
+   "عەممان"
+  ],
+  "cs": [
+   "Ammán"
+  ],
+  "cy": [
+   "Amman"
+  ],
+  "da": [
+   "Amman"
+  ],
+  "de": [
+   "Amman"
+  ],
+  "el": [
+   "Αμμάν"
+  ],
+  "en": [
+   "Amman"
+  ],
+  "eo": [
+   "Amano"
+  ],
+  "es": [
+   "Amán"
+  ],
+  "et": [
+   "Amman"
+  ],
+  "eu": [
+   "Amman"
+  ],
+  "fa": [
+   "امان"
+  ],
+  "fi": [
+   "Amman"
+  ],
+  "fo": [
+   "Amman"
+  ],
+  "fr": [
+   "Amman"
+  ],
+  "ga": [
+   "Amman"
+  ],
+  "gl": [
+   "Amán"
+  ],
+  "gn": [
+   "Amã"
+  ],
+  "gu": [
+   "અમ્માન"
+  ],
+  "ha": [
+   "Amman"
+  ],
+  "he": [
+   "עמאן"
+  ],
+  "hi": [
+   "अम्मान"
+  ],
+  "hr": [
+   "Amman"
+  ],
+  "ht": [
+   "Amàn"
+  ],
+  "hu": [
+   "Ammán"
+  ],
+  "hy": [
+   "Ամման"
+  ],
+  "id": [
+   "Amman"
+  ],
+  "is": [
+   "Amman"
+  ],
+  "it": [
+   "Amman"
+  ],
+  "ja": [
+   "アンマン"
+  ],
+  "ka": [
+   "ამანი"
+  ],
+  "kk": [
+   "Амман"
+  ],
+  "kl": [
+   "Amman"
+  ],
+  "kn": [
+   "ಅಮ್ಮಾನ್"
+  ],
+  "ko": [
+   "암만"
+  ],
+  "ku": [
+   "Eman"
+  ],
+  "ky": [
+   "Амман"
+  ],
+  "lb": [
+   "Amman"
+  ],
+  "lt": [
+   "Amanas"
+  ],
+  "lv": [
+   "Ammāna"
+  ],
+  "mg": [
+   "Amman"
+  ],
+  "mk": [
+   "Аман"
+  ],
+  "ml": [
+   "അമ്മാൻ"
+  ],
+  "mn": [
+   "Амман"
+  ],
+  "mr": [
+   "अम्मान"
+  ],
+  "ms": [
+   "Amman"
+  ],
+  "mt": [
+   "Amman"
+  ],
+  "my": [
+   "အမ်မန်မြို့"
+  ],
+  "nb": [
+   "Amman"
+  ],
+  "ne": [
+   "अम्मान"
+  ],
+  "nl": [
+   "Amman"
+  ],
+  "pa": [
+   "ਅਮਾਨ"
+  ],
+  "pl": [
+   "Amman"
+  ],
+  "ps": [
+   "آمان"
+  ],
+  "pt": [
+   "Amã"
+  ],
+  "qu": [
+   "Amman"
+  ],
+  "ro": [
+   "Amman"
+  ],
+  "ru": [
+   "Амман"
+  ],
+  "sd": [
+   "اممان"
+  ],
+  "si": [
+   "අම්මාන්"
+  ],
+  "sk": [
+   "Ammán"
+  ],
+  "sl": [
+   "Aman"
+  ],
+  "sn": [
+   "Amman"
+  ],
+  "sq": [
+   "Amman"
+  ],
+  "sr": [
+   "Аман"
+  ],
+  "sv": [
+   "Amman"
+  ],
+  "sw": [
+   "Amman"
+  ],
+  "ta": [
+   "அம்மான்"
+  ],
+  "te": [
+   "అమ్మన్"
+  ],
+  "tg": [
+   "Аммон"
+  ],
+  "th": [
+   "อัมมาน"
+  ],
+  "tk": [
+   "Amman"
+  ],
+  "tl": [
+   "Amman"
+  ],
+  "to": [
+   "Amani"
+  ],
+  "tr": [
+   "Amman"
+  ],
+  "tt": [
+   "Амман"
+  ],
+  "ug": [
+   "ئاممان"
+  ],
+  "uk": [
+   "Амман"
+  ],
+  "ur": [
+   "عمان"
+  ],
+  "uz": [
+   "Amman"
+  ],
+  "vi": [
+   "Amman"
+  ],
+  "yo": [
+   "Amman"
+  ],
+  "zh": [
+   "安曼"
+  ],
+  "zu": [
+   "i-Amman"
+  ]
+ },
+ "region": {
+  "ar": [
+   "محافظة إربد",
+   "محافظة البلقاء",
+   "محافظة الزرقاء",
+   "محافظة الطفيلة",
+   "محافظة العقبة",
+   "محافظة الكرك",
+   "محافظة المفرق",
+   "محافظة جرش",
+   "محافظة عجلون",
+   "محافظة عمان",
+   "محافظة مادبا",
+   "محافظة معان"
+  ],
+  "az": [
+   "Məan mühafəzəsi"
+  ],
+  "be": [
+   "Аман",
+   "Эз-Зарка"
+  ],
+  "bg": [
+   "Мадаба"
+  ],
+  "bn": [
+   "আকাবা গভর্নোরেট",
+   "আজলুন গভর্নোরেট",
+   "আম্মান গভর্নোরেট",
+   "ইরবিদ গভর্নোরেট",
+   "কারাক গভর্নোরেট",
+   "জারকা গভর্নোরেট",
+   "জারাশ গভর্নোরেট",
+   "তাফিলাহ গভর্নোরেট",
+   "বাল্কা গভর্নোরেট",
+   "মা'আন গভার্নোরেট",
+   "মাদাবা গভর্নোরেট",
+   "মাফ্রাক গভর্নোরেট"
+  ],
+  "ca": [
+   "Al-Balqa",
+   "Governació d'Ajlun",
+   "Governació d'Amman",
+   "Governació d'Irbid",
+   "Governació de Maan",
+   "Governació de Madaba",
+   "Governació de Mafraq",
+   "Governació de Zarqa",
+   "governació d'Àqaba",
+   "governació de Karak"
+  ],
+  "ckb": [
+   "پارێزگای بەلقا",
+   "پارێزگای زەرقا",
+   "پارێزگای عەممان",
+   "پارێزگای مادبا",
+   "پارێزگای مەعان"
+  ],
+  "cs": [
+   "Adžlún",
+   "Balká",
+   "Džaraš",
+   "Irbid",
+   "Ma'án",
+   "Mafrak",
+   "Tafila",
+   "Zarká"
+  ],
+  "cy": [
+   "Ardal Lywodraethol Ajlwn",
+   "Ardal Lywodraethol Amman",
+   "Ardal Lywodraethol Aqaba",
+   "Ardal Lywodraethol Irbid",
+   "Ardal Lywodraethol Karak",
+   "Ardal Lywodraethol Ma'an",
+   "Ardal Lywodraethol Madaba",
+   "Ardal Lywodraethol Zarqa"
+  ],
+  "da": [
+   "Ajloun Governorate",
+   "Amman Governorate",
+   "Aqaba Governorate",
+   "Balqa Governorate",
+   "Irbid Governorate",
+   "Jerash Governorate",
+   "Kerak",
+   "Ma'in Governorate",
+   "Madaba Governorate",
+   "Mafraq Governorate",
+   "Tafilah Governorate",
+   "Zarqa Governorate"
+  ],
+  "de": [
+   "Aqaba",
+   "Gouvernement Adschlun",
+   "Gouvernement Amman",
+   "Gouvernement Dscharasch",
+   "Gouvernement Irbid",
+   "Gouvernement Karak",
+   "Gouvernement Ma'an",
+   "Gouvernement Madaba",
+   "Gouvernement Mafraq",
+   "Gouvernement Zarqa",
+   "Gouvernement al-Balqa",
+   "Gouvernement at-Tafila"
+  ],
+  "el": [
+   "Κυβερνείο Άκαμπα",
+   "Κυβερνείο Αμμάν",
+   "Κυβερνείο Ατζλούν",
+   "Κυβερνείο Ζάρκα",
+   "Κυβερνείο Ιρμπίντ",
+   "Κυβερνείο Καράκ",
+   "Κυβερνείο Μάφρακ",
+   "Κυβερνείο Μήδαβας",
+   "Κυβερνείο Μαάν",
+   "Κυβερνείο Μπάλκα",
+   "Κυβερνείο Ταφιλάχ",
+   "Κυβερνείο του Τζεράς"
+  ],
+  "en": [
+   "Ajloun Governorate",
+   "Amman Governorate",
+   "Aqaba Governorate",
+   "Balqa Governorate",
+   "Irbid Governorate",
+   "Jerash Governorate",
+   "Karak Governorate",
+   "Ma'an Governorate",
+   "Madaba Governorate",
+   "Mafraq Governorate",
+   "Tafilah Governorate",
+   "Zarqa Governorate"
+  ],
+  "eo": [
+   "Akabo",
+   "Amano",
+   "Aĝlun",
+   "Balkao",
+   "Irbido",
+   "Karako",
+   "Maano",
+   "Madabo",
+   "Mafrako",
+   "Tafilaho",
+   "Zarkao",
+   "Ĵeraso"
+  ],
+  "es": [
+   "Gobernación de Ajlun",
+   "Gobernación de Ammán",
+   "Gobernación de Aqaba",
+   "Gobernación de Balqa'",
+   "Gobernación de Gerasa",
+   "Gobernación de Irbid",
+   "Gobernación de Karak",
+   "Gobernación de Ma'an",
+   "Gobernación de Madaba",
+   "Gobernación de Mafraq",
+   "Gobernación de Tafila",
+   "Gobernación de Zarká"
+  ],
+  "eu": [
+   "Ajlun Gobernazioa",
+   "Amman Gobernazioa",
+   "Aqaba Gobernazioa",
+   "Balqa Gobernazioa",
+   "Irbid Gobernazioa",
+   "Jerax Gobernazioa",
+   "Karak Gobernazioa",
+   "Ma'an Gobernazioa",
+   "Madaba Gobernazioa",
+   "Mafraq Gobernazioa",
+   "Tafilah Gobernazioa",
+   "Zarqa Gobernazioa"
+  ],
+  "fa": [
+   "استان اربد",
+   "استان امان",
+   "استان جرش",
+   "استان عجلون",
+   "استان عقبه",
+   "استان مادبا",
+   "استان معان",
+   "استان کرک",
+   "بلقاء",
+   "زرقاء",
+   "طفیله",
+   "مفرق"
+  ],
+  "fi": [
+   "Ajlun",
+   "Al 'Aqabah",
+   "Al Balqa'",
+   "Al Karak",
+   "Al Mafraq",
+   "Amman",
+   "At Tafilah",
+   "Az Zarqa",
+   "Irbid",
+   "Jarash",
+   "Ma'an",
+   "Madaba"
+  ],
+  "fr": [
+   "Ajlun",
+   "Amman",
+   "Aqaba",
+   "Balqa",
+   "Irbid",
+   "Jerash",
+   "Karak",
+   "Ma'an",
+   "Madaba",
+   "Mafraq",
+   "Tafilah",
+   "Zarqa"
+  ],
+  "ga": [
+   "Gobharnóireacht Aqaba",
+   "Gobharnóireacht Ma'an"
+  ],
+  "gu": [
+   "અજલોન ગવર્નોરેટ",
+   "અમ્માન ગવર્નોરેટ",
+   "ઇરબિડ ગવર્નોરેટ",
+   "ઍકાબા ગવર્નરેટ",
+   "કરાક ગવર્નોરેટ",
+   "જરાશ ગવર્નોરેટ",
+   "ઝારકા ગવર્નોરેટ",
+   "તાફીલા ગવર્નોરેટ",
+   "બાલ્કા ગવર્નોરેટ",
+   "મડાબા ગવર્નોરેટ",
+   "મફ્રાક ગવર્નોરેટ",
+   "માંન ગવર્નોરેટ"
+  ],
+  "he": [
+   "בלקא",
+   "טפילה",
+   "מחוז אירביד",
+   "מחוז ג'רש",
+   "מחוז זרקא",
+   "מחוז כרכ",
+   "מחוז מידבא",
+   "מחוז מעאן",
+   "מחוז מפרק",
+   "מחוז עמאן",
+   "עג'לון",
+   "עקבה"
+  ],
+  "hi": [
+   "अकाबा गवर्नरेट",
+   "अजलुन",
+   "अम्मान गवर्नरेट",
+   "आइरबिड गवर्नरेट",
+   "करक गवर्नरेट",
+   "ज़ारका गवर्नरेट",
+   "जेराश",
+   "तफिला गवर्नरेट",
+   "बालका गवर्नरेट",
+   "मदाबा गवर्नरेट",
+   "मान गवर्नरेट",
+   "माफराक गवर्नरेट"
+  ],
+  "hu": [
+   "Adzslún kormányzóság",
+   "Akaba kormányzóság",
+   "Balká kormányzóság",
+   "Dzseras kormányzóság",
+   "Főváros kormányzóság",
+   "Irbid kormányzóság",
+   "Karak kormányzóság",
+   "Mafrak kormányzóság",
+   "Maán kormányzóság",
+   "Mádaba kormányzóság",
+   "Tafíla kormányzóság",
+   "Zarká kormányzóság"
+  ],
+  "hy": [
+   "Ալ-Մաֆրակի մարզ",
+   "Ալ-Տաֆիլայի մարզ",
+   "Ակաբայի մարզ",
+   "Ամմանի մարզ",
+   "Աջլունի մարզ",
+   "Զարքայի մարզ",
+   "Իրբիդի մարզ",
+   "Մաանի մարզ",
+   "Մադաբայի մարզ",
+   "Ջարաշի մարզ",
+   "Քարաքի մարզ"
+  ],
+  "id": [
+   "Kegubernuran Ajloun",
+   "Kegubernuran Amman",
+   "Kegubernuran Aqaba",
+   "Kegubernuran Balqa",
+   "Kegubernuran Irbid",
+   "Kegubernuran Jerash",
+   "Kegubernuran Karak",
+   "Kegubernuran Ma'an",
+   "Kegubernuran Madaba",
+   "Kegubernuran Mafraq",
+   "Kegubernuran Tafilah",
+   "Kegubernuran Zarqa"
+  ],
+  "it": [
+   "governatorato di Ajlun",
+   "governatorato di Amman",
+   "governatorato di Aqaba",
+   "governatorato di Balqa",
+   "governatorato di Irbid",
+   "governatorato di Jerash",
+   "governatorato di Ma'an",
+   "governatorato di Madaba",
+   "governatorato di Mafraq",
+   "governatorato di al-Karak",
+   "governatorato di al-Tafila",
+   "governatorato di al-Zarqa"
+  ],
+  "ja": [
+   "アカバ県",
+   "アジュルン県",
+   "アンマン県",
+   "イルビド県",
+   "カラク県",
+   "ザルカ県",
+   "ジェラシュ県",
+   "タフィラ県",
+   "バルカ県",
+   "マアーン県",
+   "マダバ県",
+   "マフラク県"
+  ],
+  "kn": [
+   "ಅಖಾಬಾ ಗವರ್ನೇಟ್",
+   "ಅಜ್ಲೊನ್ ಗವರ್ನೇಟ್",
+   "ಅಮ್ಮನ್ ಗವರ್ನೇಟ್",
+   "ಇರ್ಬಿಡ್ ಗವರ್ನೇಟ್",
+   "ಕರಾಕ್ ಗವರ್ನೇಟ್",
+   "ಜೆರಾಶ್ ಗವರ್ನೇಟ್",
+   "ಝರ್ಖಾ ಗವರ್ನೇಟ್",
+   "ಟಫಿಲಾ ಗವರ್ನೇಟ್",
+   "ಬಲ್ಕಾ ಗವರ್ನೇಟ್",
+   "ಮಡಬಾ ಗವರ್ನೇಟ್",
+   "ಮಾಫ್ರಾಕ್ ಗವರ್ನೇಟ್",
+   "ಮಾಯಾನ್ ಗವರ್ನೇಟ್"
+  ],
+  "ko": [
+   "마다바주",
+   "마안주",
+   "마프라크주",
+   "발카주",
+   "아질룬주",
+   "아카바주",
+   "암만주",
+   "이르비드주",
+   "자르카주",
+   "제라시주",
+   "카라크주",
+   "타필라주"
+  ],
+  "ku": [
+   "Parêzgeha Ma'an"
+  ],
+  "ky": [
+   "Аджлун мухафазасы",
+   "Акаба мухафазасы",
+   "Амман мухафазасы",
+   "Жараш мухафазасы",
+   "Ирбид мухафазасы",
+   "Маан мухафазасы",
+   "Мадаба мухафазасы",
+   "Эз-Зарка мухафазасы",
+   "Эль-Балка мухафазасы",
+   "Эль-Карак мухафазасы",
+   "Эль-Мафрак мухафазасы",
+   "Эт-Тафила мухафазасы"
+  ],
+  "lt": [
+   "Adžluno muchafaza",
+   "Akabos muchafaza",
+   "Amano muchafaza",
+   "Balkos muchafaza",
+   "Džarašo muchafaza",
+   "Irbido muchafaza",
+   "Karako muchafaza",
+   "Maano muchafaza",
+   "Madabos muchafaza",
+   "Mafrako muchafaza",
+   "Tafilos muchafaza",
+   "Zarkos muchafaza"
+  ],
+  "lv": [
+   "Adžlūnas muhāfaza",
+   "Akabas muhāfaza",
+   "Ammānas muhāfaza",
+   "Balkas muhāfaza",
+   "Džerasas muhāfaza",
+   "Irbidas muhāfaza",
+   "Kerākas muhāfaza",
+   "Maānas muhāfaza",
+   "Mefrakas muhāfaza",
+   "Mādebas muhāfaza",
+   "Tafilas muhāfaza",
+   "Zerkas muhāfaza"
+  ],
+  "mr": [
+   "अकाबा गव्हर्नोरेट",
+   "अजलॉन गव्हर्नोरेट",
+   "अम्मन गव्हर्नोरेट",
+   "इर्बिड गव्हर्नोरेट",
+   "कराक गव्हर्नोरेट",
+   "जेरेश गव्हर्नोरेट",
+   "झर्क गव्हर्नोरेट",
+   "ताफीला गव्हर्नोरेट",
+   "बालका गव्हर्नोरेट",
+   "मफ्राक गव्हर्नोरेट",
+   "माडाबा गव्हर्नोरेट",
+   "मान गोव्हर्नोरेट"
+  ],
+  "ms": [
+   "Kegabenoran Ajloun",
+   "Kegabenoran Amman",
+   "Kegabenoran Aqaba",
+   "Kegabenoran Balqa",
+   "Kegabenoran Irbid",
+   "Kegabenoran Jerash",
+   "Kegabenoran Karak",
+   "Kegabenoran Ma'an",
+   "Kegabenoran Madaba",
+   "Kegabenoran Mafraq",
+   "Kegabenoran Tafilah",
+   "Kegabenoran Zarqa"
+  ],
+  "mt": [
+   "Governorat ta' Balqa"
+  ],
+  "nb": [
+   "Ailoun",
+   "Amman Governorate",
+   "Aqaba Givernorate",
+   "Balqa",
+   "Irbid",
+   "Jerash",
+   "Karak Governorate",
+   "Maan Governorate",
+   "Madaba Governorate",
+   "Magraq",
+   "Tafilah Governorate",
+   "Zarqa"
+  ],
+  "nl": [
+   "Ajlun",
+   "Akaba",
+   "Amman",
+   "Balka",
+   "Irbid",
+   "Jerash",
+   "Kerak",
+   "Ma'an",
+   "Madaba",
+   "Mafrak",
+   "Tafilah",
+   "Zarka"
+  ],
+  "pl": [
+   "Adżlun",
+   "Akaba",
+   "Al-Balka",
+   "Al-Karak",
+   "Al-Mafrak",
+   "Amman",
+   "At-Tafila",
+   "Az-Zarka",
+   "Dżarasz",
+   "Irbid",
+   "Ma'an",
+   "Madaba"
+  ],
+  "pt": [
+   "Amã",
+   "Balqa",
+   "Governadoria Maan",
+   "Governamento de Tafilah",
+   "Governorado de Aqaba",
+   "Governorado de Gérasa",
+   "Governorado de Irbid",
+   "Governorado de Zarqa",
+   "Governorato de Ajloun",
+   "Karak",
+   "Madaba",
+   "Mafraq"
+  ],
+  "ro": [
+   "Guvernoratul Ajloun",
+   "Guvernoratul Amman",
+   "Guvernoratul Aqaba",
+   "Guvernoratul Balqa",
+   "Guvernoratul Irbid",
+   "Guvernoratul Jerash",
+   "Guvernoratul Karak",
+   "Guvernoratul Ma'an",
+   "Guvernoratul Madaba",
+   "Guvernoratul Mafraq",
+   "Guvernoratul Tafilah",
+   "Guvernoratul Zarqa"
+  ],
+  "ru": [
+   "Аджлун",
+   "Акаба",
+   "Амман",
+   "Джараш",
+   "Ирбид",
+   "Маан",
+   "Мадаба",
+   "Эз-Зарка",
+   "Эль-Балка",
+   "Эль-Карак",
+   "Эль-Мафрак",
+   "Эт-Тафила"
+  ],
+  "sd": [
+   "امان گورنري",
+   "معان گورنري"
+  ],
+  "si": [
+   "අකබා පළාත",
+   "අජ්ලොඋන් පළාත",
+   "අම්මාන් පළාත",
+   "ඉර්බිඩ් පළාත",
+   "කරක් පළාත",
+   "ජෙරාෂ් පළාත",
+   "ටෆිලා පළාත",
+   "බල්කා පරිපාලන කොට්ටාශය",
+   "මඩබා පළාත",
+   "මෆ්රාක් පරිපාලන කොට්ටාශය",
+   "මාන් පළාත",
+   "සරකා පළාත"
+  ],
+  "sk": [
+   "Akaba",
+   "Ammán"
+  ],
+  "sl": [
+   "Guvernat Akaba",
+   "guvernat Džeraš"
+  ],
+  "sq": [
+   "Governorati Ajloun",
+   "Governorati Balqa",
+   "Governorati Jerash",
+   "Governorati Mafrak",
+   "Governorati i Irbidit"
+  ],
+  "sv": [
+   "Ajlun",
+   "Aqaba",
+   "Huvudstadsprovinsen",
+   "Irbid",
+   "Jarash",
+   "Maan",
+   "Madaba",
+   "al-Balqa",
+   "al-Karak",
+   "al-Mafraq",
+   "at-Tafila",
+   "az-Zarqa"
+  ],
+  "ta": [
+   "அகிஆபா கோவெர்னோரேட்",
+   "அஜ்லவுன் கவர்னரேட்",
+   "அம்மன் கோவெர்னோராட்",
+   "இர்பிட் கோவெர்னோராட்",
+   "கரக் கோவெர்னோரேட்",
+   "சார்கியா கோவெர்னோரே",
+   "ஜெராஷ் கோவெர்னோரே",
+   "டபிலாஹ் கோவெர்னோகைட்",
+   "பால்கா கவர்னரேட்",
+   "மதாபா கோவெர்னோகைட்",
+   "மபிராக் கோவெர்னோரே",
+   "மான் கோவெர்னோரேட்"
+  ],
+  "te": [
+   "అకాబా గవర్నరేట్",
+   "అజ్‌లౌన్ గవర్నరేట్",
+   "అమ్మన్ గవర్నరేట్",
+   "ఇర్బిడ్ గవర్నరేట్",
+   "కార్డ‌క్ గవర్నరేట్",
+   "జర్ఖా గవర్నరేట్",
+   "జెరాష్ గవర్నరేట్",
+   "టాఫిలా గవర్నరేట్",
+   "బాల్ఖా గవర్నరేట్",
+   "మడాబా గవర్నరేట్",
+   "మఫ్రాక్ గవర్నరేట్",
+   "మాన్ గవర్నరేట్"
+  ],
+  "th": [
+   "เขตผู้ว่าราชการญะร็อช",
+   "เขตผู้ว่าราชการมะอาน",
+   "เขตผู้ว่าราชการมาดะบา",
+   "เขตผู้ว่าราชการอัจญ์ลูน",
+   "เขตผู้ว่าราชการอัซซัรกออ์",
+   "เขตผู้ว่าราชการอัฏเฏาะฟีละฮ์",
+   "เขตผู้ว่าราชการอัมมาน",
+   "เขตผู้ว่าราชการอัลกะร็อก",
+   "เขตผู้ว่าราชการอัลบัลกออ์",
+   "เขตผู้ว่าราชการอัลมัฟร็อก",
+   "เขตผู้ว่าราชการอิรบิด",
+   "เขตผู้ว่าราชการแอคะบา"
+  ],
+  "tr": [
+   "Ajloun Yönetimi",
+   "Amman ili",
+   "Aqaba Yönetimi",
+   "Balqa Yönetimi",
+   "Irbid Yönetimi",
+   "Jerash Yönetimi",
+   "Karak Yönetimi",
+   "Ma'an Valiliği",
+   "Madaba Yönetimi",
+   "Mafraq Yönetimi",
+   "Tafilah Yönetimi",
+   "Zarqa Yönetimi"
+  ],
+  "uk": [
+   "Провінція Ірбід",
+   "Провінція Аджлун",
+   "Провінція Акаба",
+   "Провінція Джераш",
+   "Провінція Ез-Зарка",
+   "Провінція Ель-Асіма",
+   "Провінція Ель-Балка",
+   "Провінція Ель-Карак",
+   "Провінція Ель-Мафрак",
+   "Провінція Ет-Тафіла",
+   "Провінція Маан",
+   "Провінція Мадаба"
+  ],
+  "ur": [
+   "محافظہ اربد",
+   "محافظہ بلقاء",
+   "محافظہ جرش",
+   "محافظہ زرقاء",
+   "محافظہ طفیلہ",
+   "محافظہ عجلون",
+   "محافظہ عقبہ",
+   "محافظہ عمان",
+   "محافظہ مادبا",
+   "محافظہ معان",
+   "محافظہ مفرق",
+   "محافظہ کرک"
+  ],
+  "uz": [
+   "Ajloun gubernatorligi",
+   "Irbid gubernatorligi"
+  ],
+  "vi": [
+   "Khu vực hành chính Karak",
+   "Tỉnh Ajloun",
+   "Tỉnh Amman",
+   "Tỉnh Aqaba",
+   "Tỉnh Balqa",
+   "Tỉnh Irbid",
+   "Tỉnh Jerash",
+   "Tỉnh Ma'an",
+   "Tỉnh Madaba",
+   "Tỉnh Mafraq",
+   "Tỉnh Tafilah",
+   "Tỉnh Zarqa"
+  ],
+  "zh": [
+   "亚喀巴省",
+   "亞喀巴省",
+   "伊尔比德省",
+   "伊爾比德省",
+   "傑拉什省",
+   "卡拉克省",
+   "塔菲拉省",
+   "安曼省",
+   "扎尔卡省",
+   "扎爾卡省",
+   "拜勒加省",
+   "杰拉什省",
+   "阿傑隆省",
+   "阿杰隆省",
+   "馬代巴省",
+   "馬安省",
+   "馬弗拉克省",
+   "马代巴省",
+   "马安省",
+   "马弗拉克省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Akaba",
+   "Amman"
+  ],
+  "am": [
+   "አማን"
+  ],
+  "ar": [
+   "إربد",
+   "الحصن",
+   "الرصيفة",
+   "الرمثا",
+   "الزرقاء",
+   "السلط",
+   "السيلة الحارثية",
+   "الطرة",
+   "الطفيلة",
+   "العقبة",
+   "الكرك",
+   "ايدون",
+   "جرش",
+   "ساكب",
+   "عجلون",
+   "عَمَّان",
+   "معان",
+   "وادي السير"
+  ],
+  "az": [
+   "Amman",
+   "Aqaba",
+   "Məan",
+   "İrbid"
+  ],
+  "be": [
+   "Ірбід",
+   "Акаба",
+   "Аман",
+   "Джараш",
+   "Эз-Зарка",
+   "Эр-Русайфа"
+  ],
+  "bg": [
+   "Ажлун",
+   "Акаба",
+   "Аман",
+   "Ар Рамта",
+   "Зарка",
+   "Ирбид",
+   "Карак",
+   "Русеифа",
+   "Салт"
+  ],
+  "bn": [
+   "আইবিড",
+   "আকাবা",
+   "আম্মান",
+   "জারকা",
+   "সাকিব",
+   "সিলাত আল হারিসিয়া"
+  ],
+  "bo": [
+   "ཨམ་མན།"
+  ],
+  "bs": [
+   "Aman"
+  ],
+  "ca": [
+   "Ajlun",
+   "Al-Salt",
+   "Amman",
+   "Ar Ramtha",
+   "Irbid",
+   "Jerash",
+   "Maan",
+   "Russeifa",
+   "Silat al-Harithiya",
+   "Zarqa",
+   "al-Karak",
+   "Àqaba"
+  ],
+  "ckb": [
+   "زەرقا",
+   "عەقەبە",
+   "عەممان"
+  ],
+  "cs": [
+   "Adžlún",
+   "Akaba",
+   "Ammán",
+   "Džaraš",
+   "Irbid",
+   "Kerak",
+   "Ma'án",
+   "Ramsa",
+   "Rusajfa",
+   "Salt",
+   "Tafila",
+   "Zarká"
+  ],
+  "cy": [
+   "Acaba",
+   "Ajlwn",
+   "Al-Karak",
+   "Amman",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Rwseiffa",
+   "Wadi as-Ser",
+   "Zarqa"
+  ],
+  "da": [
+   "Akaba",
+   "Al-Karak",
+   "Amman",
+   "Irbid",
+   "Ma'an",
+   "Zarqa"
+  ],
+  "de": [
+   "Ajloun",
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Jarash",
+   "Maʿan",
+   "Russeifa",
+   "Salt",
+   "Tafilah",
+   "Wadi as-Sir",
+   "Zarqa",
+   "al-Karak",
+   "ar-Ramtha"
+  ],
+  "el": [
+   "Άκαμπα",
+   "Ίρμπιντ",
+   "Αλ Καράκ",
+   "Αλ Χουσούν",
+   "Αμμάν",
+   "Αρ-Ραμθά",
+   "Ατζλούν",
+   "Γέρασα",
+   "Ζάρκα",
+   "Μα'άν",
+   "Ρουσέιφα",
+   "Σαλτ"
+  ],
+  "en": [
+   "Ajloun",
+   "Al Husn",
+   "Al-Karak",
+   "Al-Turra",
+   "Amman",
+   "Aqaba",
+   "Ar Ramtha",
+   "Aydoun",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Russeifa",
+   "Sakib",
+   "Salt",
+   "Silat al-Harithiya",
+   "Tafilah",
+   "Wadi Al-Seer",
+   "Zarqa"
+  ],
+  "eo": [
+   "Akabo",
+   "Amano",
+   "Irbid",
+   "Kerak",
+   "Rusaifa",
+   "Vadi as-Sir",
+   "Zarkao",
+   "Ĝeraŝ"
+  ],
+  "es": [
+   "Ajlun",
+   "Al Husun",
+   "Al Karak",
+   "Amán",
+   "Ar Ramtha",
+   "As Salt",
+   "At-Turrah",
+   "Aydun",
+   "Gerasa",
+   "Irbid",
+   "Ma'an",
+   "Russeifa",
+   "Sakib",
+   "Tafilah",
+   "Wadi as-Ser",
+   "Zarqa",
+   "Áqaba"
+  ],
+  "et": [
+   "Al-‘Aqabah",
+   "Amman",
+   "Jerash"
+  ],
+  "eu": [
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Jerax",
+   "Karak",
+   "Russeifa",
+   "Zarqa"
+  ],
+  "fa": [
+   "اربد",
+   "الحصن",
+   "الرصیفه",
+   "الرمثا",
+   "السلط",
+   "الطفيلة",
+   "امان",
+   "ایدون (اردن)",
+   "جرش",
+   "زرقاء",
+   "ساکب",
+   "عجلون",
+   "عقبه",
+   "معان",
+   "وادی السیر",
+   "کرک"
+  ],
+  "fi": [
+   "Ajlun",
+   "Akaba",
+   "Al-Hisn (Jordania)",
+   "Al-Karak",
+   "Al-Salt",
+   "Amman",
+   "Ar-Ramtha",
+   "At Tafilah",
+   "Irbid",
+   "Jerash",
+   "Ma’an",
+   "Rusaifa",
+   "Zarqa"
+  ],
+  "fo": [
+   "Amman"
+  ],
+  "fr": [
+   "Ajlun",
+   "Al Husn",
+   "Al-Karak",
+   "Amman",
+   "Aqaba",
+   "Ar Ramtha",
+   "Irbid",
+   "Jerash",
+   "Maʿan",
+   "Russeifa",
+   "Sakib",
+   "Salt",
+   "Silat al-Harithiya",
+   "Tafilah",
+   "Zarka"
+  ],
+  "ga": [
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Russeifa",
+   "Zarqa"
+  ],
+  "gl": [
+   "Al-Salt",
+   "Amán",
+   "Aqaba",
+   "Xerasa",
+   "Zarqa"
+  ],
+  "gn": [
+   "Amã",
+   "Irbid"
+  ],
+  "gu": [
+   "અકાબા",
+   "અમ્માન",
+   "ઇરબિડ",
+   "ઝારકા"
+  ],
+  "ha": [
+   "Al-Salt",
+   "Amman"
+  ],
+  "he": [
+   "א-רמת'א",
+   "אירביד",
+   "אל חיסן",
+   "אל-טורה",
+   "ג'רש",
+   "ואדי אל-סרע",
+   "זרקא",
+   "טפילה",
+   "כרכ",
+   "מעאן",
+   "סאקיב",
+   "סילת אל-חארית'יה",
+   "סלט",
+   "עג'לון",
+   "עיידון",
+   "עמאן",
+   "עקבה",
+   "רוסייפה"
+  ],
+  "hi": [
+   "अकाबा",
+   "अजलून",
+   "अम्मान",
+   "अर रमथा",
+   "अल हुसन",
+   "अल-कराक",
+   "अल-तुर्रा",
+   "इरबिद",
+   "ऐदून",
+   "ज़ारका",
+   "जेराश",
+   "तफ़ीला",
+   "मआन",
+   "रुसेफ़ा",
+   "वादी अल-सीर",
+   "साकिब",
+   "सिलात अल-हारिथिया",
+   "सॉल्ट"
+  ],
+  "hr": [
+   "Akaba",
+   "Al-Salt",
+   "Amman"
+  ],
+  "ht": [
+   "Amàn"
+  ],
+  "hu": [
+   "Akaba",
+   "Ammán",
+   "Dzseras",
+   "Irbid",
+   "Maán"
+  ],
+  "hy": [
+   "Ալ Կարակ",
+   "Ալ-Ռամթա",
+   "Ալ-Տաֆիլա",
+   "Ակաբա",
+   "Ամման",
+   "Զարկա",
+   "Իրբիդ",
+   "Մաան",
+   "Ջարաշ"
+  ],
+  "id": [
+   "Ajloun",
+   "Al-Karak",
+   "Al-Salt",
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Tafilah",
+   "Zarqa"
+  ],
+  "is": [
+   "Amman"
+  ],
+  "it": [
+   "Ajlun",
+   "Al-Karak",
+   "Al-Salt",
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Sakib",
+   "Wadi Al-Seer",
+   "Zarqa"
+  ],
+  "ja": [
+   "アカバ",
+   "アジュルン",
+   "アル・ラムサ",
+   "アンマン",
+   "イルビド",
+   "カラク",
+   "サルト",
+   "ザルカ",
+   "ジェラシュ",
+   "タフィラ",
+   "マアーン",
+   "ルセイファ",
+   "ワディ・アル・シール"
+  ],
+  "ka": [
+   "აკაბა",
+   "ამანი",
+   "ირბიდი"
+  ],
+  "kk": [
+   "Акаба қаласы",
+   "Амман",
+   "Ар-Русайфа қаласы",
+   "Ас-Сальт қаласы",
+   "Джараш қаласы",
+   "Ирбид қаласы",
+   "Маан қаласы",
+   "Эз-Зарка қаласы",
+   "Эль-Карак"
+  ],
+  "kl": [
+   "Amman",
+   "Ar Ramtha",
+   "Irbid",
+   "Russeifa",
+   "Zarqa"
+  ],
+  "kn": [
+   "ಅಕಾಬಾ",
+   "ಅಮ್ಮಾನ್",
+   "ಅಸ್-ಸಾಲ್ಟ್",
+   "ಇರಿಬಿಡ್",
+   "ಏ.ಆರ್ ರಮ್ತಾ",
+   "ಝಾರ್ಕಾ"
+  ],
+  "ko": [
+   "마안",
+   "살트",
+   "아르람타",
+   "아질룬",
+   "아카바",
+   "암만",
+   "이르비드",
+   "자르카",
+   "제라시",
+   "카라크",
+   "타필라"
+  ],
+  "ku": [
+   "Eman"
+  ],
+  "ky": [
+   "Амман"
+  ],
+  "lb": [
+   "Amman",
+   "Aqaba"
+  ],
+  "lt": [
+   "Adžlunas",
+   "Akaba",
+   "Amanas",
+   "Džarašas",
+   "Irbidas",
+   "Karakas",
+   "Maanas",
+   "Ruseifa",
+   "Saltas",
+   "Tafila",
+   "Zarka"
+  ],
+  "lv": [
+   "Akaba",
+   "Ammāna",
+   "Irbida",
+   "Zarka"
+  ],
+  "mg": [
+   "Amman"
+  ],
+  "mk": [
+   "Аман"
+  ],
+  "ml": [
+   "അക്വാബ",
+   "അമ്മാൻ",
+   "ജെറാഷ്",
+   "റുസെയ്ഫ",
+   "സർഖ"
+  ],
+  "mn": [
+   "Амман"
+  ],
+  "mr": [
+   "अकाबा",
+   "अम्मान",
+   "इर्बिड",
+   "जर्का"
+  ],
+  "ms": [
+   "Ajloun",
+   "Al-Karak",
+   "Al-Salt",
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Tafilah",
+   "Zarqa"
+  ],
+  "mt": [
+   "Amman",
+   "Aqaba",
+   "As-Salt"
+  ],
+  "my": [
+   "အမ်မန်မြို့"
+  ],
+  "nb": [
+   "Akaba",
+   "Al Karak",
+   "Amman",
+   "Ar Ramtha",
+   "As-Salt",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Russeifa",
+   "Zarqa"
+  ],
+  "ne": [
+   "अम्मान",
+   "जेरास"
+  ],
+  "nl": [
+   "Ajlun",
+   "Akaba",
+   "Al Husn",
+   "Amman",
+   "Ar Ramtha",
+   "Aţ Ţurrah",
+   "Irbid",
+   "Jerash",
+   "Kerak",
+   "Ma'an",
+   "Russeifa",
+   "Sakib",
+   "Salt",
+   "Silat al-Harithiya",
+   "Tafilah",
+   "Wadi Al-Seer",
+   "Zarka"
+  ],
+  "pa": [
+   "ਅਮਾਨ"
+  ],
+  "pl": [
+   "Adżlun",
+   "Akaba",
+   "Al-Hisn",
+   "Al-Karak",
+   "Amman",
+   "Ar-Ramsa",
+   "Ar-Rusajfa",
+   "As-Salt",
+   "At-Tafila",
+   "Az-Zarka",
+   "Dżarasz",
+   "Irbid",
+   "Ma'an",
+   "Sakib",
+   "Silat al-Harisijja",
+   "Wadi as-Sir"
+  ],
+  "ps": [
+   "آمان"
+  ],
+  "pt": [
+   "Ajloun",
+   "Al Karak",
+   "Amã",
+   "Aqaba",
+   "Ar Ramtha",
+   "Gérasa",
+   "Irbid",
+   "Ma'an",
+   "Russeifa",
+   "Salt",
+   "Zarqa"
+  ],
+  "qu": [
+   "Amman"
+  ],
+  "ro": [
+   "Ajloun",
+   "Al Husn",
+   "Al Karak",
+   "Amman",
+   "Aqaba",
+   "Ar Ramtha",
+   "Aydoun",
+   "Irbid",
+   "Jerash",
+   "Ma'an",
+   "Russeifa",
+   "Salt, Iordania",
+   "Tafilah",
+   "Wadi al-Seer",
+   "Zarqa"
+  ],
+  "ru": [
+   "Аджлун",
+   "Акаба",
+   "Амман",
+   "Ар-Русайфа",
+   "Вади-эс-Сир",
+   "Джараш",
+   "Ирбид",
+   "Маан",
+   "Сакиб",
+   "Силат-эль-Харисия",
+   "Эз-Зарка",
+   "Эль-Карак",
+   "Эль-Хусн",
+   "Эр-Рамта",
+   "Эс-Салт",
+   "Эт-Тафила"
+  ],
+  "sd": [
+   "اممان"
+  ],
+  "si": [
+   "අකබා",
+   "අම්මාන්",
+   "ඉර්බිඩ්",
+   "සර්කා"
+  ],
+  "sk": [
+   "Akaba",
+   "Ammán",
+   "Salt"
+  ],
+  "sl": [
+   "Ajlun",
+   "Akaba",
+   "Al-Karak",
+   "Aman",
+   "Džeraš",
+   "Irbid",
+   "Zarqa"
+  ],
+  "sn": [
+   "Amman"
+  ],
+  "sq": [
+   "Ajloun",
+   "Akaba",
+   "Al Husn",
+   "Al-Salt",
+   "Amman",
+   "Ar Ramtha",
+   "Irbid",
+   "Jerash",
+   "Kerak",
+   "Ma'an",
+   "Russeifa",
+   "Sakib",
+   "Tafilah",
+   "Zarqa"
+  ],
+  "sr": [
+   "Џераш",
+   "Акаба",
+   "Аман",
+   "Ел Карак"
+  ],
+  "sv": [
+   "Ajlun",
+   "Amman",
+   "Aqaba",
+   "Ar Ramthā",
+   "Aydūn",
+   "Aţ Ţurrah",
+   "Irbid",
+   "Jarash",
+   "Maan",
+   "Rusayfa",
+   "Sākib",
+   "Wadi as-Sir",
+   "al-Karak",
+   "as-Salt",
+   "at-Tafila",
+   "az-Zarqa"
+  ],
+  "sw": [
+   "Amman"
+  ],
+  "ta": [
+   "அகிஆபா",
+   "அம்மான்",
+   "இருபிட்",
+   "சாகிப்",
+   "சால்ட்",
+   "ஜர்கா",
+   "மான்"
+  ],
+  "te": [
+   "అకాబ",
+   "అమ్మన్",
+   "ఇర్బిడ్",
+   "జార్క",
+   "జెరాష్"
+  ],
+  "tg": [
+   "Аммон",
+   "Ақаба",
+   "Аҷлун",
+   "Зарқо",
+   "Ирбид",
+   "Карак",
+   "Маон",
+   "Ҷараш"
+  ],
+  "th": [
+   "ญะร็อช",
+   "มะอาน",
+   "อัจญ์ลูน",
+   "อัซซัรกออ์",
+   "อัฏเฏาะฟีละฮ์",
+   "อัมมาน",
+   "อัลกะร็อก",
+   "อัลอะเกาะบะฮ์",
+   "อัสซัลฏ์",
+   "อิรบิด"
+  ],
+  "tk": [
+   "Amman"
+  ],
+  "tl": [
+   "Amman",
+   "Jerash"
+  ],
+  "to": [
+   "Amani"
+  ],
+  "tr": [
+   "Aclun",
+   "Akabe",
+   "Amman",
+   "Ceraş",
+   "El Husun",
+   "Er Remse",
+   "Es-Salt",
+   "Kerek",
+   "Ma'an",
+   "Ruseyfa",
+   "Tafile",
+   "Vadi's-Sir",
+   "Zerka",
+   "İrbid"
+  ],
+  "tt": [
+   "Амман",
+   "Җараш каласы",
+   "Әс-Салт каласы"
+  ],
+  "ug": [
+   "ئاممان",
+   "ئەيلە"
+  ],
+  "uk": [
+   "Ірбід",
+   "Аджлун",
+   "Айдун",
+   "Акаба",
+   "Амман",
+   "Ваді-ес-Сір",
+   "Джераш",
+   "Ез-Зарка",
+   "Ель-Карак",
+   "Ель-Хусун",
+   "Ер-Рамса",
+   "Ер-Руссайфа",
+   "Ес-Салт",
+   "Ет-Тафіла",
+   "Маан"
+  ],
+  "ur": [
+   "اربد",
+   "الرمثا",
+   "الکرک",
+   "جرش",
+   "رصیفہ",
+   "زرقاء",
+   "سلط",
+   "طفیلہ",
+   "عجلون",
+   "عقبہ",
+   "عمان",
+   "معان",
+   "وادی السیر"
+  ],
+  "uz": [
+   "Amman",
+   "Aqaba",
+   "Az-zarqa",
+   "El Karak",
+   "Irbid",
+   "Maon"
+  ],
+  "vi": [
+   "Al-Salt",
+   "Amman",
+   "Aqaba",
+   "Irbid",
+   "Zarqa"
+  ],
+  "yo": [
+   "Amman"
+  ],
+  "zh": [
+   "亚喀巴",
+   "亞喀巴",
+   "伊尔比德",
+   "伊爾比德",
+   "傑拉什",
+   "卡拉克",
+   "安曼",
+   "扎尔卡",
+   "扎爾卡",
+   "杰拉什",
+   "薩爾特",
+   "賴姆薩",
+   "赖姆萨",
+   "阿傑隆",
+   "阿杰隆",
+   "馬安",
+   "马安",
+   "魯賽法",
+   "鲁赛法"
+  ],
+  "zu": [
+   "i-Amman"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي الأردني",
+   "مجلس الأمة الأردني"
+  ],
+  "bn": [
+   "জর্ডানের সংসদ"
+  ],
+  "ca": [
+   "Banc Central de Jordània",
+   "Parlament de Jordània"
+  ],
+  "cs": [
+   "Parlament Jordánská"
+  ],
+  "cy": [
+   "Senedd Gwlad Iorddonen"
+  ],
+  "de": [
+   "Central Bank of Jordan",
+   "Madschlis al-Umma"
+  ],
+  "el": [
+   "Κοινοβούλιο της Ιορδανίας"
+  ],
+  "en": [
+   "Central Bank of Jordan",
+   "Parliament of Jordan"
+  ],
+  "eo": [
+   "Centra Banko de Jordanio"
+  ],
+  "es": [
+   "Banco Central de Jordania",
+   "Parlamento de Jordania"
+  ],
+  "eu": [
+   "Jordaniako Parlamentua"
+  ],
+  "fa": [
+   "بانک مرکزی اردن",
+   "مجلس اردن"
+  ],
+  "fi": [
+   "Jordanian parlamentti"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Banque centrale de Jordanie"
+  ],
+  "ga": [
+   "Banc Ceannais na hIordáine",
+   "Parlaimint na hIordáine"
+  ],
+  "he": [
+   "הבנק המרכזי של ירדן",
+   "הפרלמנט הירדני"
+  ],
+  "hy": [
+   "Հորդանանի խորհրդարան",
+   "Հորդանանի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Parlemen Yordania"
+  ],
+  "it": [
+   "Banca centrale di Giordania"
+  ],
+  "ja": [
+   "ヨルダン議会"
+  ],
+  "nb": [
+   "Jordans sentralbank"
+  ],
+  "pt": [
+   "Parlamento da Jordânia"
+  ],
+  "ro": [
+   "Banca Centrală a Iordaniei"
+  ],
+  "ru": [
+   "Народное собрание Иордании",
+   "Центральный банк Иордании"
+  ],
+  "sk": [
+   "Centrálna banka Jordánska"
+  ],
+  "sl": [
+   "Centralna banka Jordanije",
+   "parlament Jordanije"
+  ],
+  "sr": [
+   "Централна банка Јордана"
+  ],
+  "sv": [
+   "Jordaniens centralbank",
+   "Jordaniens parlament"
+  ],
+  "tr": [
+   "Ürdün Meclisi"
+  ],
+  "tt": [
+   "Үрдүн халык җыелышы",
+   "Үрдүн үзәк банкы"
+  ],
+  "uk": [
+   "Центральний банк Йорданії"
+  ],
+  "ur": [
+   "اردنی مرکزی بینک"
+  ],
+  "vi": [
+   "Quốc hội Jordan"
+  ],
+  "zh": [
+   "約旦中央銀行",
+   "約旦國會",
+   "约旦中央银行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Abdoellah II van Jordanië"
+  ],
+  "am": [
+   "አብዱላህ ኢ"
+  ],
+  "ar": [
+   "جعفر حسان",
+   "عبد الله الثاني بن الحسين"
+  ],
+  "az": [
+   "II Abdullah"
+  ],
+  "be": [
+   "Абдала II"
+  ],
+  "bg": [
+   "Абдула II"
+  ],
+  "bn": [
+   "জাফর হাসান",
+   "দ্বিতীয় আবদুল্লাহ, জর্ডানের রাজা"
+  ],
+  "bs": [
+   "Abdulah II, kralj Jordana"
+  ],
+  "ca": [
+   "Abd-Al·lah II de Jordània"
+  ],
+  "ckb": [
+   "عەبدوڵڵای دووەم"
+  ],
+  "cs": [
+   "Abdalláh II."
+  ],
+  "cy": [
+   "Abdullah II, brenin Iorddonen"
+  ],
+  "da": [
+   "Abdullah 2. af Jordan"
+  ],
+  "de": [
+   "Abdullah II. bin al-Hussein",
+   "Jafar Hassan"
+  ],
+  "el": [
+   "Αμπντάλα Β΄ της Ιορδανίας",
+   "Τζαφάρ Χασάν"
+  ],
+  "en": [
+   "Abdullah II of Jordan",
+   "Jafar Hassan"
+  ],
+  "eo": [
+   "Abdullah la 2-a de Jordanio"
+  ],
+  "es": [
+   "Abdalá II de Jordania",
+   "Jafar Hassan"
+  ],
+  "et": [
+   "‘Abd Allāh II"
+  ],
+  "eu": [
+   "Abdullah II.a Jordaniakoa"
+  ],
+  "fa": [
+   "جعفر حسان",
+   "ملک عبدالله دوم"
+  ],
+  "fi": [
+   "Abdullah II",
+   "Jafar Hassan"
+  ],
+  "fr": [
+   "Abdallah II de Jordanie",
+   "Jafar Hassan"
+  ],
+  "gl": [
+   "Abdullah II de Xordania"
+  ],
+  "ha": [
+   "Abdullah na biyu na Jordan"
+  ],
+  "he": [
+   "ג'עפר חסאן",
+   "עבדאללה השני, מלך ירדן"
+  ],
+  "hr": [
+   "Abdulah II."
+  ],
+  "hu": [
+   "II. Abdullah jordán király"
+  ],
+  "hy": [
+   "Աբդալլահ II"
+  ],
+  "id": [
+   "Abdullah II dari Yordania",
+   "Jafar Hassan"
+  ],
+  "is": [
+   "Abdúlla 2. Jórdaníukonungur"
+  ],
+  "it": [
+   "Abd Allah II di Giordania",
+   "Jafar Hassan"
+  ],
+  "ja": [
+   "アブドゥッラー2世",
+   "ジャアファル・ハッサーン"
+  ],
+  "ka": [
+   "აბდულა II"
+  ],
+  "kk": [
+   "Абдалла II"
+  ],
+  "km": [
+   "អាប់ឌុលឡាទី ២ នៃហ្សកដានី"
+  ],
+  "ko": [
+   "압둘라 2세"
+  ],
+  "lb": [
+   "Abdullah II. bin al-Hussein",
+   "Jafar Hassan"
+  ],
+  "lo": [
+   "ສົມເດັດພຣະລາຊາທິບະດີອັບດຸນເລາະທີ່ 2 ແຫ່ງອູໂດນີ"
+  ],
+  "lv": [
+   "Abdulla II Hašimīts"
+  ],
+  "mg": [
+   "Abdullah II bin al-Hussein"
+  ],
+  "mk": [
+   "Абдула II"
+  ],
+  "mn": [
+   "II Абдалла"
+  ],
+  "mr": [
+   "अब्दुल्ला दुसरा"
+  ],
+  "ms": [
+   "Abdullah II dari Jordan"
+  ],
+  "my": [
+   "ဒုတိယ အဗ္ဗဒူလာ"
+  ],
+  "nb": [
+   "Abdullah II",
+   "Jafar Hassan"
+  ],
+  "nl": [
+   "Abdoellah II van Jordanië",
+   "Jafar A Hassan"
+  ],
+  "pl": [
+   "Abd Allah II ibn Husajn",
+   "Jafar Hassan"
+  ],
+  "ps": [
+   "د اردن دویم عبدالله"
+  ],
+  "pt": [
+   "Abdullah II da Jordânia",
+   "Jafar Hassan"
+  ],
+  "qu": [
+   "Abdullah II"
+  ],
+  "ro": [
+   "Abdullah al II-lea",
+   "Jafar Hassan"
+  ],
+  "ru": [
+   "Абдалла II",
+   "Джафар Хассан"
+  ],
+  "sl": [
+   "Abdulah bin Al-Hussein"
+  ],
+  "sq": [
+   "Abdullah II i Jordanisë"
+  ],
+  "sr": [
+   "Абдулах II од Јордана"
+  ],
+  "sv": [
+   "Abdullah II av Jordanien"
+  ],
+  "ta": [
+   "இரண்டாம் அப்துல்லா, ஜோர்தான்"
+  ],
+  "tg": [
+   "Абдуллоҳи II ибни Ҳусайн"
+  ],
+  "th": [
+   "ญะอ์ฟัร ฮัสซาน",
+   "สมเด็จพระราชาธิบดีอับดุลลอฮ์ที่ 2"
+  ],
+  "tr": [
+   "Cafer Hasan",
+   "II. Abdullah"
+  ],
+  "tt": [
+   "Габдулла II"
+  ],
+  "uk": [
+   "Абдалла II"
+  ],
+  "ur": [
+   "عبداللہ دوم"
+  ],
+  "uz": [
+   "Abdulloh II bin Talol"
+  ],
+  "vi": [
+   "Abdullah II của Jordan"
+  ],
+  "yo": [
+   "Abdullah Kejì ilẹ̀ Jọ́rdánì"
+  ],
+  "zh": [
+   "贾法尔·哈桑",
+   "阿卜杜拉二世"
+  ]
+ }
+}

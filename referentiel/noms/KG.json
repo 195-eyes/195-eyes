@@ -1,0 +1,2707 @@
+{
+ "code": "KG",
+ "fiche": "Q813",
+ "nom": {
+  "af": [
+   "Kirgisië"
+  ],
+  "am": [
+   "ኪርጊዝስታን"
+  ],
+  "ar": [
+   "قرغيزستان"
+  ],
+  "az": [
+   "Qırğızıstan"
+  ],
+  "be": [
+   "Кыргызстан"
+  ],
+  "bg": [
+   "Киргизстан"
+  ],
+  "bn": [
+   "কিরগিজস্তান"
+  ],
+  "bo": [
+   "ཀེ་རེ་གེཛུ་སུཏེན།"
+  ],
+  "bs": [
+   "Kirgistan"
+  ],
+  "ca": [
+   "Kirguizstan"
+  ],
+  "ckb": [
+   "قرغیزستان"
+  ],
+  "cs": [
+   "Kyrgyzstán"
+  ],
+  "cy": [
+   "Cirgistan"
+  ],
+  "da": [
+   "Kirgisistan"
+  ],
+  "de": [
+   "Kirgisistan"
+  ],
+  "dv": [
+   "ކިރިގިސްތާން"
+  ],
+  "dz": [
+   "ཀིར་གིས་ཏཱན།"
+  ],
+  "el": [
+   "Κιργιζία"
+  ],
+  "en": [
+   "Kyrgyzstan"
+  ],
+  "eo": [
+   "Kirgizio"
+  ],
+  "es": [
+   "Kirguistán"
+  ],
+  "et": [
+   "Kõrgõzstan"
+  ],
+  "eu": [
+   "Kirgizistan"
+  ],
+  "fa": [
+   "قرقیزستان"
+  ],
+  "fi": [
+   "Kirgisia"
+  ],
+  "fo": [
+   "Kirgisistan"
+  ],
+  "fr": [
+   "Kirghizistan"
+  ],
+  "ga": [
+   "an Chirgeastáin"
+  ],
+  "gl": [
+   "Kirguizistán"
+  ],
+  "gn": [
+   "Kirigitã"
+  ],
+  "gu": [
+   "કીરગીઝસ્તાન"
+  ],
+  "ha": [
+   "Kyrgystan"
+  ],
+  "he": [
+   "קירגיזסטן"
+  ],
+  "hi": [
+   "किर्गिज़स्तान"
+  ],
+  "hr": [
+   "Kirgistan"
+  ],
+  "ht": [
+   "Kirgistan"
+  ],
+  "hu": [
+   "Kirgizisztán"
+  ],
+  "hy": [
+   "Ղրղզստան"
+  ],
+  "id": [
+   "Kirgizstan"
+  ],
+  "is": [
+   "Kirgisistan"
+  ],
+  "it": [
+   "Kirghizistan"
+  ],
+  "ja": [
+   "キルギス"
+  ],
+  "ka": [
+   "ყირგიზეთი"
+  ],
+  "kk": [
+   "Қырғызстан"
+  ],
+  "km": [
+   "កៀគីស្ថាន"
+  ],
+  "kn": [
+   "ಕಿರ್ಗಿಸ್ಥಾನ್"
+  ],
+  "ko": [
+   "키르기스스탄"
+  ],
+  "ku": [
+   "Qirgizistan"
+  ],
+  "ky": [
+   "Кыргызстан"
+  ],
+  "lb": [
+   "Kirgisistan"
+  ],
+  "lo": [
+   "ປະເທດກຽກກິດສະຖານ"
+  ],
+  "lt": [
+   "Kirgizija"
+  ],
+  "lv": [
+   "Kirgizstāna"
+  ],
+  "mg": [
+   "Kirgizistana"
+  ],
+  "mi": [
+   "Kehitāna"
+  ],
+  "mk": [
+   "Киргистан"
+  ],
+  "ml": [
+   "കിർഗ്ഗിസ്ഥാൻ"
+  ],
+  "mn": [
+   "Киргиз"
+  ],
+  "mr": [
+   "किर्गिझस्तान"
+  ],
+  "ms": [
+   "Kyrgyzstan"
+  ],
+  "mt": [
+   "Kirgiżistan"
+  ],
+  "my": [
+   "ကာဂျစ္စတန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Kirgisistan"
+  ],
+  "ne": [
+   "किर्गिजस्तान"
+  ],
+  "nl": [
+   "Kirgizië"
+  ],
+  "om": [
+   "Kirgistaan"
+  ],
+  "pa": [
+   "ਕਿਰਗਿਜ਼ਸਤਾਨ"
+  ],
+  "pl": [
+   "Kirgistan"
+  ],
+  "ps": [
+   "قرغزستان"
+  ],
+  "pt": [
+   "Quirguistão"
+  ],
+  "qu": [
+   "Kirkisuyu"
+  ],
+  "ro": [
+   "Kârgâzstan"
+  ],
+  "ru": [
+   "Кыргызстан"
+  ],
+  "rw": [
+   "Kirigizisitani"
+  ],
+  "sd": [
+   "ڪِرگزِستانُ"
+  ],
+  "si": [
+   "කීර්ගිස්තානය"
+  ],
+  "sk": [
+   "Kirgizsko"
+  ],
+  "sl": [
+   "Kirgizistan"
+  ],
+  "sm": [
+   "Kegisitani"
+  ],
+  "sn": [
+   "Kyrgyzstan"
+  ],
+  "so": [
+   "Qargistan"
+  ],
+  "sq": [
+   "Kirgistani"
+  ],
+  "sr": [
+   "Киргистан"
+  ],
+  "sv": [
+   "Kirgizistan"
+  ],
+  "sw": [
+   "Kirgizia"
+  ],
+  "ta": [
+   "கிர்கிசுத்தான்"
+  ],
+  "te": [
+   "కిర్గిజిస్తాన్"
+  ],
+  "tg": [
+   "Қирғизистон"
+  ],
+  "th": [
+   "ประเทศคีร์กีซสถาน"
+  ],
+  "tk": [
+   "Gyrgyzystan"
+  ],
+  "tl": [
+   "Kyrgyzstan"
+  ],
+  "to": [
+   "Kīkisitani"
+  ],
+  "tr": [
+   "Kırgızistan"
+  ],
+  "tt": [
+   "Кыргызстан"
+  ],
+  "ug": [
+   "قىرغىزىستان"
+  ],
+  "uk": [
+   "Киргизстан"
+  ],
+  "ur": [
+   "کرغیزستان"
+  ],
+  "uz": [
+   "Qirgʻiziston"
+  ],
+  "vi": [
+   "Kyrgyzstan"
+  ],
+  "yo": [
+   "Kirgistani"
+  ],
+  "zh": [
+   "吉尔吉斯斯坦",
+   "吉爾吉斯"
+  ],
+  "zu": [
+   "i-Kyrgyzstan"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "قرغيزيا",
+   "قيرغيزستان"
+  ],
+  "az": [
+   "Qırğız Respublikası"
+  ],
+  "bg": [
+   "Киргизия"
+  ],
+  "ca": [
+   "Kirguizistan"
+  ],
+  "de": [
+   "Kirgisien",
+   "Kirgistan"
+  ],
+  "el": [
+   "Κιργιζιστάν"
+  ],
+  "en": [
+   "Kyrgyz Republic",
+   "kg"
+  ],
+  "eo": [
+   "Kirgizistano",
+   "Kirgizujo"
+  ],
+  "es": [
+   "Kirguisia",
+   "Kirguizistán",
+   "República Kirguisa"
+  ],
+  "et": [
+   "Kirgiisi Vabariik"
+  ],
+  "fi": [
+   "Kirgisian tasavalta",
+   "Kirgisistan",
+   "Kirgisistanin tasavalta",
+   "Kirgistan"
+  ],
+  "fr": [
+   "Kirghizie",
+   "Kirghizstan",
+   "République kirghize"
+  ],
+  "ga": [
+   "An Chirgeastáin"
+  ],
+  "hu": [
+   "Kirgiz Köztársaság"
+  ],
+  "it": [
+   "Chirghisistan",
+   "Chirghizistan",
+   "Repubblica Chirghisa",
+   "Repubblica Kirghisa"
+  ],
+  "ja": [
+   "キルギス共和国"
+  ],
+  "kk": [
+   "Қырғыз Республикасы",
+   "🇰🇬"
+  ],
+  "km": [
+   "កៀហ្ស៊ីស៊ីស្ថាន",
+   "ប្រទេសកៀគីស្ថាន",
+   "សាធារណរដ្ឋកៀគីស្ថាន"
+  ],
+  "ko": [
+   "키르기즈",
+   "키르기즈 공화국"
+  ],
+  "ky": [
+   "КР",
+   "Кыргыз Республикасы"
+  ],
+  "mn": [
+   "Бүгд Найрамдах Киргиз Улс",
+   "Кыргызстан"
+  ],
+  "mt": [
+   "Repubblika Kirgiża"
+  ],
+  "nb": [
+   "Den kirgisiske republikk"
+  ],
+  "nl": [
+   "Kirgistan",
+   "Kirgizische Republiek",
+   "Kirgizistan",
+   "Kirgizstan"
+  ],
+  "pt": [
+   "Quirguizistão",
+   "Quirguízia",
+   "República Quirguiz"
+  ],
+  "ro": [
+   "Kirghizstan",
+   "Kîrgîzstan"
+  ],
+  "ru": [
+   "КР",
+   "Киргизия",
+   "Киргизская Республика",
+   "Киргизстан",
+   "Кыргызская Республика",
+   "Республика Киргизия",
+   "Республика Кыргызстан"
+  ],
+  "sk": [
+   "Kirgizská republika"
+  ],
+  "sl": [
+   "Kirgizija",
+   "Kirgiška republika",
+   "kg",
+   "🇰🇬"
+  ],
+  "sv": [
+   "Republiken Kirgizistan"
+  ],
+  "tt": [
+   "Кыргыз Республикасы",
+   "Кыргызия"
+  ],
+  "zh": [
+   "吉尔吉斯共和国",
+   "吉爾吉斯",
+   "吉爾吉斯共和國",
+   "吉爾吉斯斯坦"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "قيرغيزستاني",
+   "قيرغيزستانية",
+   "قيرغيزستانيون"
+  ],
+  "bn": [
+   "কিরগিজ/কিরগিস্তানী"
+  ],
+  "en": [
+   "Kyrgyz",
+   "Kyrgyzstani"
+  ],
+  "fr": [
+   "Kirghiz",
+   "Kirghize"
+  ],
+  "ga": [
+   "Cirgeasach"
+  ],
+  "he": [
+   "קירגיזי",
+   "קירגיזית"
+  ],
+  "hu": [
+   "kirgiz"
+  ],
+  "it": [
+   "kirghisa",
+   "kirghise",
+   "kirghisi",
+   "kirghiso"
+  ],
+  "pl": [
+   "Kirgiz",
+   "Kirgizi",
+   "Kirgizka",
+   "Kirgizki"
+  ],
+  "pt": [
+   "quirguistanês",
+   "quirguiz"
+  ],
+  "ro": [
+   "kârgâz",
+   "kârgâze",
+   "kârgâzi",
+   "kârgâză"
+  ],
+  "ru": [
+   "кыргызстанец",
+   "кыргызстанка",
+   "кыргызстанцы"
+  ],
+  "sl": [
+   "Kirgizistanec",
+   "Kirgizistanka"
+  ],
+  "tg": [
+   "қирғиз"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Bisjkek"
+  ],
+  "am": [
+   "ቢሽኬክ"
+  ],
+  "ar": [
+   "بيشكك"
+  ],
+  "az": [
+   "Bişkek"
+  ],
+  "be": [
+   "Бішкек"
+  ],
+  "bg": [
+   "Бишкек"
+  ],
+  "bn": [
+   "বিশকেক"
+  ],
+  "bo": [
+   "པི་སི་ཁེག"
+  ],
+  "bs": [
+   "Bishkek"
+  ],
+  "ca": [
+   "Bixkek"
+  ],
+  "ckb": [
+   "بیشکێک"
+  ],
+  "cs": [
+   "Biškek"
+  ],
+  "cy": [
+   "Bishkek"
+  ],
+  "da": [
+   "Bisjkek"
+  ],
+  "de": [
+   "Bischkek"
+  ],
+  "el": [
+   "Μπισκέκ"
+  ],
+  "en": [
+   "Bishkek"
+  ],
+  "eo": [
+   "Biŝkeko"
+  ],
+  "es": [
+   "Biskek"
+  ],
+  "et": [
+   "Biškek"
+  ],
+  "eu": [
+   "Bixkek"
+  ],
+  "fa": [
+   "بیشکک"
+  ],
+  "fi": [
+   "Biškek"
+  ],
+  "fo": [
+   "Bisjkek"
+  ],
+  "fr": [
+   "Bichkek"
+  ],
+  "ga": [
+   "Bishkek"
+  ],
+  "gl": [
+   "Bixkek"
+  ],
+  "gn": [
+   "Biskek"
+  ],
+  "gu": [
+   "બિશ્કેક"
+  ],
+  "ha": [
+   "Bishkek"
+  ],
+  "he": [
+   "בישקק"
+  ],
+  "hi": [
+   "बिश्केक"
+  ],
+  "hr": [
+   "Biškek"
+  ],
+  "ht": [
+   "Bichkek"
+  ],
+  "hu": [
+   "Biskek"
+  ],
+  "hy": [
+   "Բիշքեկ"
+  ],
+  "id": [
+   "Bishkek"
+  ],
+  "is": [
+   "Bishkek"
+  ],
+  "it": [
+   "Biškek"
+  ],
+  "ja": [
+   "ビシュケク"
+  ],
+  "ka": [
+   "ბიშკეკი"
+  ],
+  "kk": [
+   "Бішкек"
+  ],
+  "kn": [
+   "ಬಿಷ್ಕೆಕ್"
+  ],
+  "ko": [
+   "비슈케크"
+  ],
+  "ku": [
+   "Bîşkek"
+  ],
+  "ky": [
+   "Бишкек"
+  ],
+  "lb": [
+   "Bischkek"
+  ],
+  "lo": [
+   "ບິສເຄກ"
+  ],
+  "lt": [
+   "Biškekas"
+  ],
+  "lv": [
+   "Biškeka"
+  ],
+  "mg": [
+   "Bishkek"
+  ],
+  "mi": [
+   "Pīhikeke"
+  ],
+  "mk": [
+   "Бишкек"
+  ],
+  "ml": [
+   "ബിഷ്കെക്ക്"
+  ],
+  "mn": [
+   "Бишкек"
+  ],
+  "mr": [
+   "बिश्केक"
+  ],
+  "ms": [
+   "Bishkek"
+  ],
+  "mt": [
+   "Bishkek"
+  ],
+  "my": [
+   "ဘီရှကက်မြို့"
+  ],
+  "nb": [
+   "Bisjkek"
+  ],
+  "ne": [
+   "विस्केक"
+  ],
+  "nl": [
+   "Bisjkek"
+  ],
+  "pa": [
+   "ਬਿਸ਼ਕੇਕ"
+  ],
+  "pl": [
+   "Biszkek"
+  ],
+  "ps": [
+   "بشکیک"
+  ],
+  "pt": [
+   "Bisqueque"
+  ],
+  "ro": [
+   "Bișkek"
+  ],
+  "ru": [
+   "Бишкек"
+  ],
+  "sd": [
+   "بشڪيڪ"
+  ],
+  "si": [
+   "බිෂ්කෙක්"
+  ],
+  "sk": [
+   "Biškek"
+  ],
+  "sl": [
+   "Biškek"
+  ],
+  "sn": [
+   "Bishkek"
+  ],
+  "sq": [
+   "Bishkek"
+  ],
+  "sr": [
+   "Бишкек"
+  ],
+  "sv": [
+   "Bisjkek"
+  ],
+  "sw": [
+   "Bishkek"
+  ],
+  "ta": [
+   "பிசுக்கெக்"
+  ],
+  "te": [
+   "బిశ్కెక్"
+  ],
+  "tg": [
+   "Бишкек"
+  ],
+  "th": [
+   "บิชเคก"
+  ],
+  "tk": [
+   "Bişkek"
+  ],
+  "tl": [
+   "Bishkek"
+  ],
+  "to": [
+   "Pisikeki"
+  ],
+  "tr": [
+   "Bişkek"
+  ],
+  "tt": [
+   "Бишкәк"
+  ],
+  "ug": [
+   "Bishkek"
+  ],
+  "uk": [
+   "Бішкек"
+  ],
+  "ur": [
+   "بشکیک"
+  ],
+  "uz": [
+   "Bishkek"
+  ],
+  "vi": [
+   "Bishkek"
+  ],
+  "yo": [
+   "Bishkek"
+  ],
+  "zh": [
+   "比什凯克",
+   "比什凱克"
+  ],
+  "zu": [
+   "i-Bishkek"
+  ]
+ },
+ "region": {
+  "af": [
+   "Bisjkek"
+  ],
+  "am": [
+   "ቢሽኬክ"
+  ],
+  "ar": [
+   "بيشكك"
+  ],
+  "az": [
+   "Bişkek"
+  ],
+  "be": [
+   "Бішкек"
+  ],
+  "bg": [
+   "Бишкек"
+  ],
+  "bn": [
+   "বিশকেক"
+  ],
+  "bo": [
+   "པི་སི་ཁེག"
+  ],
+  "bs": [
+   "Bishkek"
+  ],
+  "ca": [
+   "Bixkek"
+  ],
+  "ckb": [
+   "بیشکێک"
+  ],
+  "cs": [
+   "Biškek"
+  ],
+  "cy": [
+   "Bishkek"
+  ],
+  "da": [
+   "Bisjkek"
+  ],
+  "de": [
+   "Bischkek"
+  ],
+  "el": [
+   "Μπισκέκ"
+  ],
+  "en": [
+   "Bishkek"
+  ],
+  "eo": [
+   "Biŝkeko"
+  ],
+  "es": [
+   "Biskek"
+  ],
+  "et": [
+   "Biškek"
+  ],
+  "eu": [
+   "Bixkek"
+  ],
+  "fa": [
+   "بیشکک"
+  ],
+  "fi": [
+   "Biškek"
+  ],
+  "fo": [
+   "Bisjkek"
+  ],
+  "fr": [
+   "Bichkek"
+  ],
+  "ga": [
+   "Bishkek"
+  ],
+  "gl": [
+   "Bixkek"
+  ],
+  "gn": [
+   "Biskek"
+  ],
+  "gu": [
+   "બિશ્કેક"
+  ],
+  "ha": [
+   "Bishkek"
+  ],
+  "he": [
+   "בישקק"
+  ],
+  "hi": [
+   "बिश्केक"
+  ],
+  "hr": [
+   "Biškek"
+  ],
+  "ht": [
+   "Bichkek"
+  ],
+  "hu": [
+   "Biskek"
+  ],
+  "hy": [
+   "Բիշքեկ"
+  ],
+  "id": [
+   "Bishkek"
+  ],
+  "is": [
+   "Bishkek"
+  ],
+  "it": [
+   "Biškek"
+  ],
+  "ja": [
+   "ビシュケク"
+  ],
+  "ka": [
+   "ბიშკეკი"
+  ],
+  "kk": [
+   "Бішкек"
+  ],
+  "kn": [
+   "ಬಿಷ್ಕೆಕ್"
+  ],
+  "ko": [
+   "비슈케크"
+  ],
+  "ku": [
+   "Bîşkek"
+  ],
+  "ky": [
+   "Бишкек"
+  ],
+  "lb": [
+   "Bischkek"
+  ],
+  "lo": [
+   "ບິສເຄກ"
+  ],
+  "lt": [
+   "Biškekas"
+  ],
+  "lv": [
+   "Biškeka"
+  ],
+  "mg": [
+   "Bishkek"
+  ],
+  "mi": [
+   "Pīhikeke"
+  ],
+  "mk": [
+   "Бишкек"
+  ],
+  "ml": [
+   "ബിഷ്കെക്ക്"
+  ],
+  "mn": [
+   "Бишкек"
+  ],
+  "mr": [
+   "बिश्केक"
+  ],
+  "ms": [
+   "Bishkek"
+  ],
+  "mt": [
+   "Bishkek"
+  ],
+  "my": [
+   "ဘီရှကက်မြို့"
+  ],
+  "nb": [
+   "Bisjkek"
+  ],
+  "ne": [
+   "विस्केक"
+  ],
+  "nl": [
+   "Bisjkek"
+  ],
+  "pa": [
+   "ਬਿਸ਼ਕੇਕ"
+  ],
+  "pl": [
+   "Biszkek"
+  ],
+  "ps": [
+   "بشکیک"
+  ],
+  "pt": [
+   "Bisqueque"
+  ],
+  "ro": [
+   "Bișkek"
+  ],
+  "ru": [
+   "Бишкек"
+  ],
+  "sd": [
+   "بشڪيڪ"
+  ],
+  "si": [
+   "බිෂ්කෙක්"
+  ],
+  "sk": [
+   "Biškek"
+  ],
+  "sl": [
+   "Biškek"
+  ],
+  "sn": [
+   "Bishkek"
+  ],
+  "sq": [
+   "Bishkek"
+  ],
+  "sr": [
+   "Бишкек"
+  ],
+  "sv": [
+   "Bisjkek"
+  ],
+  "sw": [
+   "Bishkek"
+  ],
+  "ta": [
+   "பிசுக்கெக்"
+  ],
+  "te": [
+   "బిశ్కెక్"
+  ],
+  "tg": [
+   "Бишкек"
+  ],
+  "th": [
+   "บิชเคก"
+  ],
+  "tk": [
+   "Bişkek"
+  ],
+  "tl": [
+   "Bishkek"
+  ],
+  "to": [
+   "Pisikeki"
+  ],
+  "tr": [
+   "Bişkek"
+  ],
+  "tt": [
+   "Бишкәк"
+  ],
+  "ug": [
+   "Bishkek"
+  ],
+  "uk": [
+   "Бішкек"
+  ],
+  "ur": [
+   "بشکیک"
+  ],
+  "uz": [
+   "Bishkek"
+  ],
+  "vi": [
+   "Bishkek"
+  ],
+  "yo": [
+   "Bishkek"
+  ],
+  "zh": [
+   "比什凯克",
+   "比什凱克"
+  ],
+  "zu": [
+   "i-Bishkek"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bisjkek"
+  ],
+  "am": [
+   "ቢሽኬክ"
+  ],
+  "ar": [
+   "أورلوفكا",
+   "أوزكند",
+   "أوش",
+   "باليكتشي",
+   "بيشكك",
+   "تالاس",
+   "توقتوغول",
+   "توكموك",
+   "جلال آباد",
+   "شولبون آتا",
+   "قرة قول",
+   "قره بالتا",
+   "كيمين",
+   "نارين"
+  ],
+  "az": [
+   "Aydarken",
+   "Batken",
+   "Bazar-Korqon",
+   "Bişkek",
+   "Kara-Kul",
+   "Manas",
+   "Narın",
+   "Oş",
+   "Prjevalsk",
+   "Talas",
+   "Taş-Kumır",
+   "Tokmak",
+   "Özkənd"
+  ],
+  "be": [
+   "Айдаркен",
+   "Арлоўка (Кыргызстан)",
+   "Балыкчы",
+   "Баткен",
+   "Бішкек",
+   "Кара-Балта",
+   "Кара-Куль",
+   "Кара-Суу",
+   "Каракол",
+   "Качкор-Ата",
+   "Каінды",
+   "Кемін",
+   "Кербен",
+   "Кызыл-Кія",
+   "Кёк-Джангак",
+   "Майлуу-Суу",
+   "Манас",
+   "Нарын",
+   "Ош",
+   "Разакаў",
+   "Сулюкта",
+   "Такмак",
+   "Тактагул",
+   "Талас",
+   "Таш-Кумыр",
+   "Узген",
+   "Чалпон-Ата",
+   "Шопакаў"
+  ],
+  "bg": [
+   "Айдаркен",
+   "Баликчи",
+   "Баткен",
+   "Бишкек",
+   "Исфана",
+   "Каракул",
+   "Кьок Джангак",
+   "Майлуу-Суу",
+   "Манас",
+   "Нарин",
+   "Ош",
+   "Сулюкта",
+   "Талас",
+   "Таш Кюмюр",
+   "Токмок",
+   "Токтогул",
+   "Узген",
+   "Шопоков"
+  ],
+  "bn": [
+   "ওশ",
+   "কারাকোল",
+   "জালাল-আবাদ",
+   "নারিন",
+   "বিশকেক"
+  ],
+  "bo": [
+   "པི་སི་ཁེག"
+  ],
+  "bs": [
+   "Bishkek"
+  ],
+  "ca": [
+   "Aidarken",
+   "Batken",
+   "Bixkek",
+   "Kaindy",
+   "Karakol",
+   "Kökjanggak",
+   "Manas",
+   "Narín",
+   "Oix",
+   "Talas",
+   "Tokmak",
+   "Uzkend"
+  ],
+  "ckb": [
+   "ئۆرلۆڤقا، قرغیزستان",
+   "ئۆزگوێن",
+   "ئیسفانا",
+   "باتکێن",
+   "بازاڕ-قۆرغۆن",
+   "بالقچی",
+   "بیشکێک",
+   "تاشکوێمویر",
+   "تۆقتۆغول",
+   "تۆقمۆق",
+   "خایدارقان",
+   "سویلویکتوی",
+   "شۆپۆقۆڤ، قرغیزستان",
+   "قارا-بالتا",
+   "قارا-سو",
+   "قاراقۆل",
+   "قاینگدی، قرغیزستان",
+   "قزل-قیا",
+   "قۆچقۆر-ئاتا",
+   "ماناس",
+   "مایلو-سو",
+   "نارن",
+   "چۆلپۆن-ئاتا",
+   "کوێک-جانغاق",
+   "کێمین"
+  ],
+  "cs": [
+   "Balykčy",
+   "Bazar-Korgon",
+   "Biškek",
+   "Karakol",
+   "Manas",
+   "Naryn",
+   "Oš",
+   "Talas (město)",
+   "Tokmok",
+   "Uzgen"
+  ],
+  "cy": [
+   "Bishkek",
+   "Manas",
+   "Osh, Kyrgyzstan"
+  ],
+  "da": [
+   "Bisjkek",
+   "Karakol",
+   "Mailuu-Suu",
+   "Manas",
+   "Naryn",
+   "Osj",
+   "Sjopokov",
+   "Tokmok"
+  ],
+  "de": [
+   "Aidarken",
+   "Balyktschy",
+   "Basar-Korgon",
+   "Batken",
+   "Bischkek",
+   "Isfana",
+   "Kajyngdy",
+   "Karabalta",
+   "Karakol",
+   "Karaköl",
+   "Karasuu",
+   "Kemin",
+   "Kerben",
+   "Kotschkor-Ata",
+   "Kysyl-Kyja",
+   "Kökdschanggak",
+   "Mailuusuu",
+   "Manas",
+   "Naryn",
+   "Orlowka (Gebiet Tschüi)",
+   "Osch",
+   "Schopokow",
+   "Sülüktü",
+   "Talas",
+   "Tasch-Kömür",
+   "Tokmok",
+   "Toktogul",
+   "Tscholponata",
+   "Ösgön"
+  ],
+  "el": [
+   "Καρά-Μπαλτά",
+   "Καρακόλ",
+   "Κεμίν",
+   "Κιζίλ-Κιγιά",
+   "Μανάς",
+   "Μπαλικτσί",
+   "Μπατκέν",
+   "Μπισκέκ",
+   "Ναρίν",
+   "Ος",
+   "Ουζγκέν",
+   "Ταλάς",
+   "Τοκμάκ",
+   "Χαϊνταρκάν"
+  ],
+  "en": [
+   "Aydarken",
+   "Balykchy",
+   "Batken",
+   "Bazar-Korgon",
+   "Bishkek",
+   "Kara-Balta",
+   "Kara-Suu",
+   "Karakol",
+   "Karaköl",
+   "Kayyngdy",
+   "Kemin",
+   "Kerben",
+   "Kochkor-Ata",
+   "Kyzyl-Kiya",
+   "Kökjanggak",
+   "Mailuu-Suu",
+   "Manas",
+   "Naryn",
+   "Orlovka",
+   "Osh",
+   "Razzakov",
+   "Sülüktü",
+   "Talas",
+   "Tash-Kömür",
+   "Tokmok",
+   "Toktogul",
+   "Çolpon-Ata",
+   "Özgön",
+   "Şopokov"
+  ],
+  "eo": [
+   "Balikĉi",
+   "Batken",
+   "Biŝkeko",
+   "Karakol",
+   "Manas",
+   "Narin",
+   "Oŝ",
+   "Talas",
+   "Tokmok",
+   "Uzgen",
+   "Ĉolponata"
+  ],
+  "es": [
+   "Aidarken",
+   "Balikci",
+   "Batken",
+   "Biskek",
+   "Cholpon-Ata",
+   "Isfana",
+   "Kaingdy",
+   "Kara-Balta",
+   "Kara-Suu",
+   "Karakol",
+   "Kemin",
+   "Kyzyl-Kiya",
+   "Kökjanggak",
+   "Manas",
+   "Naryn",
+   "Orlovka (Kirguistán)",
+   "Osh",
+   "Shopokov",
+   "Suliukta",
+   "Talas",
+   "Tash-Kömür",
+   "Tokmak",
+   "Uzgen"
+  ],
+  "et": [
+   "Balõktšõ",
+   "Batken",
+   "Bazarkorgon",
+   "Biškek",
+   "Karabalta",
+   "Karakol",
+   "Karaköl",
+   "Karasuu",
+   "Kerben",
+   "Kotškorata",
+   "Kõzõlkõja",
+   "Kökdžanggak",
+   "Majluusuu",
+   "Manas",
+   "Narõn",
+   "Oš",
+   "Razzakov",
+   "Sülüktü",
+   "Talas",
+   "Taš-Kömür",
+   "Tokmok",
+   "Toktogul",
+   "Tšolponata",
+   "Özgön",
+   "Šopokov"
+  ],
+  "eu": [
+   "Batken",
+   "Bixkek",
+   "Karakol",
+   "Manas",
+   "Naryn",
+   "Ox",
+   "Talas (Kirgizistan)",
+   "Tokmok"
+  ],
+  "fa": [
+   "اورلوفقا، قرقیزستان",
+   "اوزگند",
+   "اوش",
+   "ایسفانا، قرقیزستان",
+   "باتکن، قرقیزستان",
+   "بازار-قورغون",
+   "بالیکچی",
+   "بیشکک",
+   "تاشکومور، قرقیزستان",
+   "تراز، قرقیزستان",
+   "توقتوغول، قرقیزستان",
+   "توقموق، قرقیزستان",
+   "جلال‌آباد",
+   "خایدارقان، قرقیزستان",
+   "سولوکتو، قرقیزستان",
+   "شوپوقوف، قرقیزستان",
+   "قارابالتا، قرقیزستان",
+   "قاراسو، قرقیزستان",
+   "قاراقول، قرقیزستان",
+   "قایینگدی، قرقیزستان",
+   "قره‌کول (استان جلال‌آباد)",
+   "قوچقوراتا، قرقیزستان",
+   "قیزیلقیا، قرقیزستان",
+   "مایلوسو، قرقیزستان",
+   "نارین، قرقیزستان",
+   "چولپوناتا، قرقیزستان",
+   "کاروان، قرقیزستان",
+   "کمین، قرقیزستان",
+   "کوکژانگاک"
+  ],
+  "fi": [
+   "Aidarken",
+   "Balyktšy",
+   "Batken",
+   "Biškek",
+   "Kaiyŋdy",
+   "Kara-Köl",
+   "Kara-Suu",
+   "Karakul",
+   "Kemin",
+   "Kotškor-Ata",
+   "Kyzyl-Kyja",
+   "Kök-Žaŋgak",
+   "Mailuu-Suu",
+   "Manas",
+   "Naryn",
+   "Orlovka",
+   "Oš",
+   "Razzakov",
+   "Sülüktü",
+   "Talas",
+   "Taš-Kömür",
+   "Tokmok",
+   "Toktogul",
+   "Tšolpon-Ata",
+   "Özgön",
+   "Šopokov"
+  ],
+  "fo": [
+   "Bisjkek"
+  ],
+  "fr": [
+   "Aydarken",
+   "Balyktchy",
+   "Batken",
+   "Bazar-Korgon",
+   "Bichkek",
+   "Chopokov",
+   "Kara-Suu",
+   "Karabalta",
+   "Karakol",
+   "Karaköl",
+   "Kayyngdy",
+   "Kemin",
+   "Kerben",
+   "Kotchkor-Ata",
+   "Kyzyl-Kiya",
+   "Kökjanggak",
+   "Manas",
+   "Maïlouou-Souou",
+   "Naryn",
+   "Och",
+   "Orlovka",
+   "Razzakov",
+   "Sulukta",
+   "Tach-Koumyr",
+   "Talas",
+   "Tcholponata",
+   "Tokmok",
+   "Toktogul",
+   "Uzgen"
+  ],
+  "ga": [
+   "Batken",
+   "Bishkek",
+   "Kara-Balta",
+   "Kemin",
+   "Kyzyl-Kiya",
+   "Kökjanggak",
+   "Osh",
+   "Razzakov",
+   "Talas",
+   "Tokmok"
+  ],
+  "gl": [
+   "Baliksi",
+   "Bixkek",
+   "Cholpon-Ata",
+   "Krakol",
+   "Manas",
+   "Osh",
+   "Tokmok",
+   "Özgön"
+  ],
+  "gn": [
+   "Biskek"
+  ],
+  "gu": [
+   "ઓશ",
+   "કારકોલ",
+   "જલાલ-આબાદ",
+   "નારીન",
+   "બિશ્કેક"
+  ],
+  "ha": [
+   "Bishkek",
+   "Kochkor-Ata",
+   "Manas"
+  ],
+  "he": [
+   "אוש",
+   "בטקן",
+   "בישקק",
+   "ג'לאל-אבאד",
+   "טלס",
+   "נרין",
+   "קארקול",
+   "קוחקור-אתה",
+   "קרה בלתה",
+   "תוקמק"
+  ],
+  "hi": [
+   "ऐदारकेन",
+   "ओज़गोन",
+   "ओर्लोव्का",
+   "ओश",
+   "करकोल",
+   "कायिंग्डी",
+   "कारा-बाल्टा",
+   "कारा-सू",
+   "काराकोल",
+   "केमिन",
+   "केरबेन",
+   "कोक्जांगक",
+   "कोचकोर-अता",
+   "क्यज़िल-किया",
+   "चोलपोन-अता",
+   "जलालाबाद",
+   "टोक्टोगुल",
+   "तलास",
+   "ताश-कोमुर",
+   "तोकमोक",
+   "नारीन",
+   "बाज़ार-कोरगोन",
+   "बातकेन",
+   "बालिकची",
+   "बिश्केक",
+   "मैलुउ-सू",
+   "रज़ाकोव",
+   "शोपोकोव",
+   "सुलुक्तू"
+  ],
+  "hr": [
+   "Biškek",
+   "Karakol",
+   "Manas",
+   "Oš",
+   "Talas"
+  ],
+  "ht": [
+   "Bichkek"
+  ],
+  "hu": [
+   "Balikcsi",
+   "Bazarkorgon",
+   "Biskek",
+   "Csolpon-Ata",
+   "Karabalta",
+   "Karakol",
+   "Kizilkija",
+   "Majluu-Szuu",
+   "Manas",
+   "Narin",
+   "Os",
+   "Talasz",
+   "Tas-Kömür",
+   "Tokmok",
+   "Özgön"
+  ],
+  "hy": [
+   "Այդարկեն",
+   "Բիշքեկ",
+   "Կարա-Կոլ",
+   "Նարին",
+   "Ուզգեն",
+   "Չոլպոն-Աթա",
+   "Ջալալ Աբադ",
+   "Տոկտոգուլ",
+   "Օշ"
+  ],
+  "id": [
+   "Batken",
+   "Bishkek",
+   "Karakol",
+   "Mailuu-Suu",
+   "Manas",
+   "Naryn",
+   "Osh",
+   "Talas, Kirgizstan",
+   "Tokmok"
+  ],
+  "is": [
+   "Bishkek"
+  ],
+  "it": [
+   "Balykčy",
+   "Batken",
+   "Bazar-Korgon",
+   "Biškek",
+   "Kajyngdy",
+   "Kara-Balta",
+   "Kara-Suu",
+   "Karakol",
+   "Kemin",
+   "Kerben",
+   "Kočkor-Ata",
+   "Kyzyl-Kyja",
+   "Manas",
+   "Naryn",
+   "Oš",
+   "Razzakov",
+   "Talas",
+   "Taš-Kömur",
+   "Tokmok",
+   "Toktogul",
+   "Uzgen",
+   "Čolponata"
+  ],
+  "ja": [
+   "アイダルケン",
+   "ウズゲン",
+   "オシ",
+   "カインディ",
+   "カラコル",
+   "カラスウ (キルギス)",
+   "カラバルタ",
+   "カラ・クル",
+   "キジル＝キヤ",
+   "ケルベン",
+   "コク・ジャンガク",
+   "コチコルアタ",
+   "シュリュクタ",
+   "タシ・ケムル",
+   "タラス",
+   "チョルポン＝アタ",
+   "トクトグル",
+   "トクマク",
+   "ナルン",
+   "バトケン",
+   "バルイクチ",
+   "ビシュケク",
+   "マイリ・スウ",
+   "マナス",
+   "ラザコフ"
+  ],
+  "ka": [
+   "ბიშკეკი",
+   "თალასი",
+   "თოქმაქი",
+   "ოში",
+   "ტოქტოგული",
+   "ყარაქოლი",
+   "ჩოლპონ-ატა"
+  ],
+  "kk": [
+   "Айдаркен",
+   "Базарқорған",
+   "Балықшы",
+   "Баткен",
+   "Бішкек",
+   "Кемін",
+   "Кербен",
+   "Көкжаңғақ",
+   "Майлысу",
+   "Манас",
+   "Нарын",
+   "Орловка (Шу облысы)",
+   "Ош",
+   "Раззақов",
+   "Сүлікті",
+   "Талас",
+   "Тас-Көмір",
+   "Тоқмақ",
+   "Тоқтоғұл",
+   "Чолпо́н-Ата́",
+   "Шопоков",
+   "Қайыңды (Шу облысы)",
+   "Қарабалта",
+   "Қаракөл (қала, Қырғызстан)",
+   "Қарасу (қала, Ош облысы)",
+   "Қарақол",
+   "Қошқарата (қала)",
+   "Қызыл-Қия",
+   "Өзген"
+  ],
+  "kn": [
+   "ಓಶ್",
+   "ಕರಾಕೋಲ್",
+   "ಜಲಾಲ್-ಅಬಾದ್",
+   "ನರಿನ್",
+   "ಬಿಷ್ಕೆಕ್"
+  ],
+  "ko": [
+   "나린",
+   "발릭치",
+   "밧켄",
+   "비슈케크",
+   "오시",
+   "우즈겐",
+   "잘랄아바트",
+   "촐폰아타",
+   "카라콜",
+   "탈라스",
+   "톡마크"
+  ],
+  "ku": [
+   "Bîşkek"
+  ],
+  "ky": [
+   "Айдаркен",
+   "Базар-Коргон",
+   "Балыкчы шаары",
+   "Баткен",
+   "Бишкек",
+   "Кайыңды",
+   "Кара-Балта",
+   "Кара-Көл",
+   "Кара-Суу шаары",
+   "Каракол",
+   "Кемин",
+   "Кербен",
+   "Кочкор-Ата",
+   "Кызыл-Кыя шаары",
+   "Көк Жаңгак",
+   "Майлы-Суу",
+   "Манас",
+   "Нарын",
+   "Орловка",
+   "Ош",
+   "Раззаков",
+   "Сүлүктү",
+   "Талас шаары",
+   "Таш-Көмүр",
+   "Токмок",
+   "Токтогул шаарчасы",
+   "Чолпон-Ата",
+   "Шопоков шаары",
+   "Өзгөн"
+  ],
+  "lb": [
+   "Batken",
+   "Bischkek",
+   "Manas",
+   "Naryn",
+   "Osch",
+   "Talas"
+  ],
+  "lo": [
+   "ບິສເຄກ"
+  ],
+  "lt": [
+   "Balykči",
+   "Batkenas",
+   "Biškekas",
+   "Isfana",
+   "Kara Balta",
+   "Kara Kulis",
+   "Kara Su",
+   "Karakolas",
+   "Kerbenas",
+   "Kok Džangakas",
+   "Kočkor Ata",
+   "Kyzyl Kija",
+   "Mailu Su",
+   "Manas",
+   "Narynas",
+   "Ošas",
+   "Suliukta",
+   "Talasas",
+   "Taš Kumyras",
+   "Tokmakas",
+   "Uzgenas",
+   "Čolpon Ata",
+   "Šopokovas"
+  ],
+  "lv": [
+   "Batkena",
+   "Biškeka",
+   "Karakola",
+   "Manas",
+   "Narina",
+   "Oša",
+   "Talasa",
+   "Tokmoka"
+  ],
+  "mg": [
+   "Bishkek"
+  ],
+  "mi": [
+   "Pīhikeke"
+  ],
+  "mk": [
+   "Бишкек",
+   "Каракол",
+   "Манас"
+  ],
+  "ml": [
+   "ഇസ്‍ഫാനാ",
+   "ഓഷ്",
+   "ടൊക്മോക്",
+   "ബിഷ്കെക്ക്"
+  ],
+  "mn": [
+   "Балагч",
+   "Бишкек",
+   "Кызылкыя",
+   "Манас",
+   "Нарийн хот",
+   "Ош",
+   "Талас хот",
+   "Токмок",
+   "Харбалт",
+   "Харгол",
+   "Өзгөн"
+  ],
+  "mr": [
+   "ओश",
+   "करकोल",
+   "जलाल-आबाद",
+   "नॅरान",
+   "बाटकेन",
+   "बिश्केक"
+  ],
+  "ms": [
+   "Bishkek",
+   "Karakol",
+   "Manas",
+   "Naryn",
+   "Osh"
+  ],
+  "mt": [
+   "Bishkek",
+   "Osh"
+  ],
+  "my": [
+   "ဘီရှကက်မြို့"
+  ],
+  "nb": [
+   "Balyktsjy",
+   "Bisjkek",
+   "Isfana",
+   "Karakol",
+   "Manas",
+   "Naryn",
+   "Osj",
+   "Tsjolpon-Ata"
+  ],
+  "ne": [
+   "विस्केक"
+  ],
+  "nl": [
+   "Balykchy",
+   "Batken",
+   "Bazar-Korgon",
+   "Bisjkek",
+   "Isfana",
+   "Kaindy",
+   "Kara-Balta",
+   "Kara-Suu",
+   "Karakol",
+   "Karaköl",
+   "Kemin",
+   "Kerben",
+   "Khaidarkan",
+   "Kochkor-Ata",
+   "Kyzyl-Kiya",
+   "Kökjanggak",
+   "Mailuu-Suu",
+   "Manas",
+   "Naryn",
+   "Orlovka",
+   "Osj",
+   "Shopokov",
+   "Sulukta",
+   "Talas",
+   "Tash-Kömür",
+   "Tokmok",
+   "Toktogul",
+   "Uzgen",
+   "Čolponata"
+  ],
+  "pa": [
+   "ਓਸ਼",
+   "ਬਿਸ਼ਕੇਕ"
+  ],
+  "pl": [
+   "Ajdarken",
+   "Batken",
+   "Bazarkorgon",
+   "Bałykczy",
+   "Biszkek",
+   "Czołponata",
+   "Isfana",
+   "Kajyngdy",
+   "Karabałta",
+   "Karakoł",
+   "Karaköl",
+   "Karasuu",
+   "Kemin",
+   "Kerben",
+   "Koczkorata",
+   "Kyzyłkyja",
+   "Kökdżanggak",
+   "Majłuu-Suu",
+   "Manas",
+   "Naryn",
+   "Orłowka",
+   "Osz",
+   "Szopokow",
+   "Sülüktü",
+   "Tasz-Kömür",
+   "Tałas",
+   "Tokmok",
+   "Toktoguł",
+   "Özgön"
+  ],
+  "ps": [
+   "بشکیک"
+  ],
+  "pt": [
+   "Balykchy",
+   "Batken",
+   "Bisqueque",
+   "Cholpon-Ata",
+   "Kara-Balta",
+   "Karakol",
+   "Kochkor-Ata",
+   "Manas",
+   "Naryn",
+   "Osh",
+   "Talas",
+   "Tokmok",
+   "Uzgen"
+  ],
+  "ro": [
+   "Batken",
+   "Bișkek",
+   "Karakol",
+   "Manas",
+   "Oș",
+   "Tokmok"
+  ],
+  "ru": [
+   "Айдаркен",
+   "Базар-Коргон",
+   "Балыкчи",
+   "Баткен",
+   "Бишкек",
+   "Каинды",
+   "Кара-Балта",
+   "Кара-Куль",
+   "Кара-Суу",
+   "Каракол",
+   "Кемин",
+   "Кербен",
+   "Кочкор-Ата",
+   "Кызыл-Кыя",
+   "Кёк-Джангак",
+   "Майлуу-Суу",
+   "Манас",
+   "Нарын",
+   "Орловка",
+   "Ош",
+   "Раззаков",
+   "Сулюкта",
+   "Талас",
+   "Таш-Кумыр",
+   "Токмак",
+   "Токтогул",
+   "Узген",
+   "Чолпон-Ата",
+   "Шопоков"
+  ],
+  "sd": [
+   "بشڪيڪ"
+  ],
+  "si": [
+   "ඔෂ්",
+   "කරකොල්",
+   "ජලාල් - අබ්ඩ්",
+   "නරින්",
+   "බිෂ්කෙක්"
+  ],
+  "sk": [
+   "Biškek",
+   "Oš"
+  ],
+  "sl": [
+   "Balikči",
+   "Biškek",
+   "Karakol",
+   "Oš",
+   "Uzgen"
+  ],
+  "sn": [
+   "Bishkek"
+  ],
+  "sq": [
+   "Bishkek",
+   "Karakol",
+   "Osh",
+   "Tokmok"
+  ],
+  "sr": [
+   "Бишкек",
+   "Каракол",
+   "Манас",
+   "Ош",
+   "Талас (Киргистан)"
+  ],
+  "sv": [
+   "Ajdarken",
+   "Balyktjy",
+   "Batken",
+   "Bazar-Korgon",
+   "Bisjkek",
+   "Bystrovka",
+   "Kajyngdy",
+   "Kara Suu",
+   "Kara-Balta",
+   "Kara-Kul'",
+   "Karakol",
+   "Kerben",
+   "Kotjkor-Ata",
+   "Kyzyl-Kyia",
+   "Kök-Zjanggak",
+   "Manas",
+   "Naryn",
+   "Orlovka",
+   "Osj",
+   "Razzakov",
+   "Sjopokov",
+   "Sülüktü",
+   "Talas",
+   "Tasj-Kumyr",
+   "Tjolpon-Ata",
+   "Tokmok",
+   "Toktogul",
+   "Uzgen"
+  ],
+  "sw": [
+   "Bishkek"
+  ],
+  "ta": [
+   "உஷ்",
+   "கரக்கோல்",
+   "ஜலால்-அபாட்",
+   "நரின்",
+   "பிசுக்கெக்"
+  ],
+  "te": [
+   "ఓష్",
+   "కరకోల్",
+   "జలాల్-అబాద్",
+   "నారిన్",
+   "బిశ్కెక్"
+  ],
+  "tg": [
+   "Балиқчӣ",
+   "Бишкек",
+   "Бозор-Қӯрғон",
+   "Ботканд",
+   "Исфана",
+   "Кемин",
+   "Корвон (шаҳр)",
+   "Майлув-Су",
+   "Манас",
+   "Норин",
+   "Орловка (вилояти Чуй)",
+   "Сулукта",
+   "Талас",
+   "Тахмоқ",
+   "Тош-Кумур",
+   "Тоқтуғул",
+   "Уш",
+   "Чолпон-Ота",
+   "Қайинди",
+   "Қаро-Болта",
+   "Қаро-Кӯл",
+   "Қаро-Сув (шаҳр)",
+   "Қарокӯл",
+   "Қизил-Кия",
+   "Қучқор-Ота",
+   "Ҳайдаркон",
+   "Ӯзканд"
+  ],
+  "th": [
+   "การาโกล",
+   "ตาลัส",
+   "นารึน",
+   "บัตเกน",
+   "บิชเคก",
+   "มานัส",
+   "เอิซเกิน",
+   "โอช"
+  ],
+  "tk": [
+   "Bişkek",
+   "Oş"
+  ],
+  "tl": [
+   "Bishkek",
+   "Manas",
+   "Osh"
+  ],
+  "to": [
+   "Pisikeki"
+  ],
+  "tr": [
+   "Balıkçı",
+   "Batken",
+   "Bazar-Korgon",
+   "Bişkek",
+   "Kara-Balta",
+   "Kara-Su",
+   "Karakol",
+   "Karaköl",
+   "Kemin",
+   "Kerben",
+   "Khaidarkan",
+   "Koçkor-Ata",
+   "Kökcangak",
+   "Kаyınğdı",
+   "Manas",
+   "Narın, Kırgızistan",
+   "Oş",
+   "Razzakov",
+   "Sülüklü",
+   "Talas",
+   "Taş-Kömür",
+   "Tokmok",
+   "Toktogul",
+   "Çolpon-Ata",
+   "Özkent"
+  ],
+  "tt": [
+   "Айдаркән",
+   "Балыкчы",
+   "Баткән",
+   "Бишкәк",
+   "Исфәнә",
+   "Каенлы",
+   "Карабалта",
+   "Каракол",
+   "Каракүл",
+   "Карасу",
+   "Кимин",
+   "Кучкар-Ата",
+   "Кызылкыя",
+   "Күкъяңгак",
+   "Кәрвән",
+   "Майлысу",
+   "Манас",
+   "Нарын",
+   "Орловка",
+   "Ош",
+   "Сөлекле",
+   "Талас",
+   "Таш-Күмер",
+   "Тукмак",
+   "Туктагыл",
+   "Чулпан-Ата",
+   "Шапаков",
+   "Үзгән"
+  ],
+  "ug": [
+   "Bishkek",
+   "ئوش",
+   "توقماق"
+  ],
+  "uk": [
+   "Ісфана",
+   "Айдаркен",
+   "Базар-Коргон",
+   "Баликчі",
+   "Баткен",
+   "Бішкек",
+   "Кайинди",
+   "Кара-Балта",
+   "Кара-Куль",
+   "Кара-Суу",
+   "Каракол",
+   "Кемін",
+   "Кербен",
+   "Кизил-Кія",
+   "Кочкор-Ата",
+   "Манас",
+   "Нарин (місто)",
+   "Ош",
+   "Сулюкта",
+   "Талас",
+   "Таш-Кумир",
+   "Токмак",
+   "Токтогул",
+   "Узген",
+   "Чолпон-Ата"
+  ],
+  "ur": [
+   "اؤزگن",
+   "اسفانا",
+   "اوش",
+   "بادکند",
+   "بالیقچی",
+   "بشکیک",
+   "تراز",
+   "توکتوگل",
+   "توکموک",
+   "جلال-آباد",
+   "قارا بالتا",
+   "قیزیل قیا",
+   "نارین",
+   "کارا-سو",
+   "کراکول",
+   "کوچکور-آتا",
+   "کیمن"
+  ],
+  "uz": [
+   "Bishkek",
+   "Botken",
+   "Bozorqoʻrgʻon",
+   "Choʻlpon-Ota",
+   "Kemin",
+   "Kerben",
+   "Koʻk-Yongʻoq",
+   "Manas",
+   "Moylisoy",
+   "Norin",
+   "Orlovka",
+   "Oʻsh",
+   "Oʻzgan",
+   "Qayindi",
+   "Qizilqiya",
+   "Qorabolta",
+   "Qoraqoʻl",
+   "Qorasuv",
+   "Qoʻchqor-Ota",
+   "Razzoqov",
+   "Sulukta",
+   "Talas",
+   "Tosh-Koʻmir",
+   "Toʻqmoq",
+   "Toʻqtoʻgʻul",
+   "Xaydarkon"
+  ],
+  "vi": [
+   "Balykchy",
+   "Batken",
+   "Bishkek",
+   "Karakol",
+   "Manas",
+   "Naryn",
+   "Osh",
+   "Toktogul"
+  ],
+  "yo": [
+   "Bishkek"
+  ],
+  "zh": [
+   "乌兹根",
+   "乔尔蓬阿塔",
+   "伊斯法納",
+   "伊斯法纳",
+   "克孜勒基亚",
+   "克孜勒基亞",
+   "凯尔本",
+   "凯明",
+   "凱明",
+   "凱爾本",
+   "卡拉巴塔",
+   "卡拉巴尔塔",
+   "卡拉巴爾塔",
+   "卡拉庫爾",
+   "卡拉科尔",
+   "卡拉科爾",
+   "卡拉苏",
+   "卡拉蘇",
+   "喬爾蓬阿塔",
+   "塔什库梅尔",
+   "塔什庫梅爾",
+   "塔拉斯",
+   "奥什",
+   "奧什",
+   "巴扎尔库尔干",
+   "巴特肯",
+   "巴雷克奇",
+   "托克托古爾",
+   "托克馬克",
+   "托克马克",
+   "比什凯克",
+   "比什凱克",
+   "烏茲根",
+   "玛纳斯",
+   "科克揚加克",
+   "科奇科尔阿塔",
+   "科奇科爾阿塔",
+   "納倫",
+   "紹波科夫",
+   "纳伦",
+   "绍波科夫",
+   "苏柳克塔",
+   "蘇柳克塔",
+   "賈拉拉巴德",
+   "贾拉拉巴德",
+   "邁盧蘇"
+  ],
+  "zu": [
+   "i-Bishkek"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني لجمهورية قيرغيزستان",
+   "المجلس الأعلى في قيرغيزستان",
+   "حكومة قيرغيزستان"
+  ],
+  "az": [
+   "Qırğızıstan Respublikasının Joqorku Keneşi"
+  ],
+  "be": [
+   "Урад Кыргызстана"
+  ],
+  "bg": [
+   "Жогорку Кенгеш"
+  ],
+  "ca": [
+   "Banc Nacional de la República de Kirguizistan",
+   "Consell Suprem",
+   "Govern del Kirguizstan"
+  ],
+  "cs": [
+   "Nejvyšší rada (Kyrgyzstán)"
+  ],
+  "cy": [
+   "Cabinet Gweinidogion Cirgistan",
+   "Y Cyngor Goruchaf"
+  ],
+  "de": [
+   "Dschogorku Kenesch",
+   "Zentralbank von Kirgisistan"
+  ],
+  "el": [
+   "Ανώτατο Συμβούλιο"
+  ],
+  "en": [
+   "Cabinet of Ministers of Kyrgyzstan",
+   "National Bank of the Kyrgyz Republic",
+   "Supreme Council"
+  ],
+  "eo": [
+   "Nacia Banko de la Respubliko Kirgizio",
+   "Supera Konsilio de Kirgizio"
+  ],
+  "es": [
+   "Banco Nacional de la República Kirguisa",
+   "Consejo Supremo de Kirguistán",
+   "Gobierno de Kirguistán"
+  ],
+  "et": [
+   "Džogorku Kengeš"
+  ],
+  "eu": [
+   "Kirgizistango Kontseilu Gorena"
+  ],
+  "fa": [
+   "بانک ملی جمهوری قرقیزستان",
+   "شورای عالی قرقیزستان"
+  ],
+  "fi": [
+   "Kirgisian korkein neuvosto"
+  ],
+  "fr": [
+   "Banque nationale du Kirghizistan",
+   "Zhogorku Kengesh"
+  ],
+  "ga": [
+   "Banc Náisiúnta Phoblacht na Cirgise"
+  ],
+  "gl": [
+   "Banco Nacional da República Kirguiz",
+   "Consello Supremo"
+  ],
+  "he": [
+   "הבנק הלאומי של הרפובליקה הקירגיזית",
+   "המועצה העליונה"
+  ],
+  "hy": [
+   "Ղրղզստանի ազգային բանկ"
+  ],
+  "id": [
+   "Dewan Agung"
+  ],
+  "it": [
+   "Banca nazionale della Repubblica del Kirghizistan",
+   "Consiglio supremo del Kirghizistan"
+  ],
+  "ja": [
+   "キルギス共和国閣僚会議",
+   "キルギス国立銀行",
+   "ジョゴルク・ケネシ"
+  ],
+  "ka": [
+   "ჟოგორკუ-კენეში"
+  ],
+  "kk": [
+   "Жоғарғы Кеңес (Қырғызстан)",
+   "Қырғыз Республикасының Ұлттық банкі",
+   "Қырғызстан Министрлер Кабинеті"
+  ],
+  "ko": [
+   "키르기스 공화국 국립은행",
+   "키르기스스탄 최고평의회"
+  ],
+  "ky": [
+   "Кыргыз Республикасынын Жогорку Кеңеши",
+   "Кыргыз Республикасынын Улуттук банкы",
+   "Кыргыз Республикасынын Өкмөтү"
+  ],
+  "mn": [
+   "Киргизийн парламент"
+  ],
+  "nb": [
+   "Kirgisistans nasjonalbank"
+  ],
+  "nl": [
+   "Supreme Council"
+  ],
+  "pl": [
+   "Rada Najwyższa"
+  ],
+  "pt": [
+   "Conselho Supremo"
+  ],
+  "ro": [
+   "Banca Națională a Republicii Kârgâze",
+   "Consiliul Suprem"
+  ],
+  "ru": [
+   "Жогорку Кенеш",
+   "Кабинет министров Кыргызстана",
+   "Национальный банк Кыргызской Республики"
+  ],
+  "sk": [
+   "Národná banka Kirgizskej republiky"
+  ],
+  "sl": [
+   "Vrhovni svet",
+   "kabinet Kirgizistana"
+  ],
+  "sr": [
+   "Национална банка Републике Киргистан"
+  ],
+  "sv": [
+   "Kirgizistans parlament"
+  ],
+  "tg": [
+   "Жогорку Кенеш"
+  ],
+  "tl": [
+   "Kataas-taasang Konseho ng Kirgistan"
+  ],
+  "tr": [
+   "Kırgızistan Cumhuriyeti Ulusal Bankası",
+   "Yüksek Meclis"
+  ],
+  "tt": [
+   "Жогорку Кеңеш",
+   "Кыргыз Республикасы Милли банкы",
+   "Кыргыз республикасы министрлар кабинеты"
+  ],
+  "uk": [
+   "Жогорку Кенеш",
+   "Національний банк Киргизької Республіки",
+   "Уряд Киргизької Республіки"
+  ],
+  "ur": [
+   "جمہوریہ کرغیز کی وزارء کی کابینہ"
+  ],
+  "uz": [
+   "Jogorku Kengesh",
+   "Qirg'iziston Milliy banki"
+  ],
+  "zh": [
+   "吉尔吉斯共和国国家银行",
+   "吉尔吉斯斯坦政府",
+   "吉尔吉斯斯坦最高会议"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Sadyr Japarof"
+  ],
+  "ar": [
+   "صدير جاباروف"
+  ],
+  "az": [
+   "Adılbek Kasımaliyev",
+   "Sadır Japarov"
+  ],
+  "be": [
+   "Садыр Жапараў"
+  ],
+  "bg": [
+   "Садир Джапаров"
+  ],
+  "ca": [
+   "Sadyr Japárov"
+  ],
+  "cs": [
+   "Sadyr Žaparov"
+  ],
+  "da": [
+   "Sadyr Zjaparov"
+  ],
+  "de": [
+   "Adylbek Kassymalijew",
+   "Sadyr Dschaparow"
+  ],
+  "el": [
+   "Αντιλμπέκ Κασιμάλιεφ",
+   "Σαντίρ Τζαπάροφ"
+  ],
+  "en": [
+   "Adylbek Kasymaliev",
+   "Sadyr Japarov"
+  ],
+  "eo": [
+   "Adilbek Kasimaliev",
+   "Sadir Ĵaparov"
+  ],
+  "es": [
+   "Adylbek Kasymaliev",
+   "Sadyr Zhaparov"
+  ],
+  "et": [
+   "Sadõr Džaparov"
+  ],
+  "eu": [
+   "Sadyr Zhaparov"
+  ],
+  "fa": [
+   "صدر جباروف",
+   "عادل بیگ قاسم علیف"
+  ],
+  "fi": [
+   "Sadyr Žaparov"
+  ],
+  "fr": [
+   "Adylbek Kasymaliev",
+   "Sadyr Japarov"
+  ],
+  "ga": [
+   "Adylbek Kasymaliev",
+   "Sadyr Zhaparov"
+  ],
+  "gl": [
+   "Sadyr Japarov"
+  ],
+  "he": [
+   "אדילבק קסימאלייב",
+   "סאדיר ג'פארוב"
+  ],
+  "hy": [
+   "Սադիր Ժապարով"
+  ],
+  "id": [
+   "Sadyr Japarov"
+  ],
+  "it": [
+   "Sadır Japarov"
+  ],
+  "ja": [
+   "サディル・ジャパロフ"
+  ],
+  "ka": [
+   "ადილბექ ქასიმალიევი",
+   "სადირ ჟაპაროვი"
+  ],
+  "kk": [
+   "Садыр Нұрғожаұлы Жапаров",
+   "Әділбек Әлешұлы Қасымәлиев"
+  ],
+  "ko": [
+   "사디르 자파로프"
+  ],
+  "ky": [
+   "Жапаров Садыр Нургожо уулу",
+   "Касымалиев Адылбек Алешович"
+  ],
+  "lb": [
+   "Adylbek Kassymalijew",
+   "Sadyr Dschaparow"
+  ],
+  "lt": [
+   "Sadyras Žaparovas"
+  ],
+  "lv": [
+   "Sadirs Džaparovs"
+  ],
+  "mn": [
+   "Садыр Жапаров"
+  ],
+  "ms": [
+   "Sadyr Japarov"
+  ],
+  "nb": [
+   "Adylbek Kasymaliev",
+   "Sadyr Japarov"
+  ],
+  "nl": [
+   "Sadyr Japarov"
+  ],
+  "pl": [
+   "Adyłbek Kasymalijew",
+   "Sadyr Dżaparow"
+  ],
+  "pt": [
+   "Adylbek Kasymaliev",
+   "Sadyr Japarov"
+  ],
+  "ro": [
+   "Adîlbek Kasîmaliev",
+   "Sadîr Japarov"
+  ],
+  "ru": [
+   "Касымалиев, Адылбек Алешович",
+   "Садыр Жапаров"
+  ],
+  "sl": [
+   "Sadir Žaparov"
+  ],
+  "sr": [
+   "Садир Жапаров"
+  ],
+  "sv": [
+   "Sadyr Zjaparov"
+  ],
+  "tg": [
+   "Одилбек Алешович Қосималиев",
+   "Содир Ҷабборов"
+  ],
+  "th": [
+   "ซาดือร์ จาปาโรฟ"
+  ],
+  "tl": [
+   "Sadyr Japarov"
+  ],
+  "tr": [
+   "Adılbek Kasımaliyev",
+   "Sadır Caparov"
+  ],
+  "tt": [
+   "Адылбәк Касымалиев",
+   "Садыр Жапаров"
+  ],
+  "uk": [
+   "Жапаров Садир Нургожойович",
+   "Касималієв Адилбек Алешович"
+  ],
+  "ur": [
+   "صدر جاپاروف"
+  ],
+  "uz": [
+   "Adilbek Kasimaliyev",
+   "Sadir Japarov"
+  ],
+  "vi": [
+   "Sadyr Japarov"
+  ],
+  "zh": [
+   "萨德尔·扎帕罗夫"
+  ]
+ }
+}

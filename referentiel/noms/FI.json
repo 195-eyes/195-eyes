@@ -1,0 +1,4693 @@
+{
+ "code": "FI",
+ "fiche": "Q33",
+ "nom": {
+  "af": [
+   "Finland"
+  ],
+  "am": [
+   "ፊንላንድ"
+  ],
+  "ar": [
+   "فنلندا"
+  ],
+  "ay": [
+   "Phini suyu"
+  ],
+  "az": [
+   "Finlandiya"
+  ],
+  "be": [
+   "Фінляндыя"
+  ],
+  "bg": [
+   "Финландия"
+  ],
+  "bn": [
+   "ফিনল্যান্ড"
+  ],
+  "bo": [
+   "ཧྥིན་ལན།"
+  ],
+  "bs": [
+   "Finska"
+  ],
+  "ca": [
+   "Finlàndia"
+  ],
+  "ckb": [
+   "فینلاند"
+  ],
+  "cs": [
+   "Finsko"
+  ],
+  "cy": [
+   "Y Ffindir"
+  ],
+  "da": [
+   "Finland"
+  ],
+  "de": [
+   "Finnland"
+  ],
+  "dv": [
+   "ފިންލޭންޑު"
+  ],
+  "dz": [
+   "ཕིན་ལེནཌ།"
+  ],
+  "el": [
+   "Φινλανδία"
+  ],
+  "en": [
+   "Finland"
+  ],
+  "eo": [
+   "Finnlando"
+  ],
+  "es": [
+   "Finlandia"
+  ],
+  "et": [
+   "Soome"
+  ],
+  "eu": [
+   "Finlandia"
+  ],
+  "fa": [
+   "فنلاند"
+  ],
+  "fi": [
+   "Suomi"
+  ],
+  "fj": [
+   "Finiladi"
+  ],
+  "fo": [
+   "Finnland"
+  ],
+  "fr": [
+   "Finlande"
+  ],
+  "ga": [
+   "an Fhionlainn"
+  ],
+  "gl": [
+   "Finlandia"
+  ],
+  "gn": [
+   "Hĩlandia"
+  ],
+  "gu": [
+   "ફીનલેંડ"
+  ],
+  "ha": [
+   "Finland"
+  ],
+  "he": [
+   "פינלנד"
+  ],
+  "hi": [
+   "फ़िनलैण्ड"
+  ],
+  "hr": [
+   "Finska"
+  ],
+  "ht": [
+   "Fenlann"
+  ],
+  "hu": [
+   "Finnország"
+  ],
+  "hy": [
+   "Ֆինլանդիա"
+  ],
+  "id": [
+   "Finlandia"
+  ],
+  "ig": [
+   "Finland"
+  ],
+  "is": [
+   "Finnland"
+  ],
+  "it": [
+   "Finlandia"
+  ],
+  "ja": [
+   "フィンランド"
+  ],
+  "ka": [
+   "ფინეთი"
+  ],
+  "kk": [
+   "Финляндия"
+  ],
+  "kl": [
+   "Finlandi"
+  ],
+  "km": [
+   "ប្រទេសហ្វាំងឡង់"
+  ],
+  "kn": [
+   "ಫಿನ್ ಲ್ಯಾಂಡ್"
+  ],
+  "ko": [
+   "핀란드"
+  ],
+  "ku": [
+   "Fînlenda"
+  ],
+  "ky": [
+   "Финляндия"
+  ],
+  "lb": [
+   "Finnland"
+  ],
+  "lo": [
+   "ປະເທດແຟງລັງ"
+  ],
+  "lt": [
+   "Suomija"
+  ],
+  "lv": [
+   "Somija"
+  ],
+  "mg": [
+   "Finlandy"
+  ],
+  "mi": [
+   "Hinerangi"
+  ],
+  "mk": [
+   "Финска"
+  ],
+  "ml": [
+   "ഫിൻലാന്റ്"
+  ],
+  "mn": [
+   "Финланд"
+  ],
+  "mr": [
+   "फिनलंड"
+  ],
+  "ms": [
+   "Finland"
+  ],
+  "mt": [
+   "Finlandja"
+  ],
+  "my": [
+   "ဖင်လန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Finland"
+  ],
+  "ne": [
+   "फिनल्यान्ड"
+  ],
+  "nl": [
+   "Finland"
+  ],
+  "om": [
+   "Fiinlaandi"
+  ],
+  "pa": [
+   "ਫ਼ਿਨਲੈਂਡ"
+  ],
+  "pl": [
+   "Finlandia"
+  ],
+  "ps": [
+   "فينلينډ"
+  ],
+  "pt": [
+   "Finlândia"
+  ],
+  "qu": [
+   "Phinsuyu"
+  ],
+  "rn": [
+   "Finilande"
+  ],
+  "ro": [
+   "Finlanda"
+  ],
+  "ru": [
+   "Финляндия"
+  ],
+  "rw": [
+   "Finilande"
+  ],
+  "sd": [
+   "فن لينڊ"
+  ],
+  "si": [
+   "ෆින්ලන්තය"
+  ],
+  "sk": [
+   "Fínsko"
+  ],
+  "sl": [
+   "Finska"
+  ],
+  "sm": [
+   "Finelani"
+  ],
+  "sn": [
+   "Finland"
+  ],
+  "so": [
+   "Finland"
+  ],
+  "sq": [
+   "Finlanda"
+  ],
+  "sr": [
+   "Финска"
+  ],
+  "st": [
+   "Finland"
+  ],
+  "sv": [
+   "Finland"
+  ],
+  "sw": [
+   "Ufini"
+  ],
+  "ta": [
+   "பின்லாந்து"
+  ],
+  "te": [
+   "ఫిన్ లాండ్"
+  ],
+  "tg": [
+   "Финланд"
+  ],
+  "th": [
+   "ประเทศฟินแลนด์"
+  ],
+  "ti": [
+   "የፊንላንድ"
+  ],
+  "tk": [
+   "Finlýandiýa"
+  ],
+  "tl": [
+   "Finland"
+  ],
+  "tn": [
+   "Finland"
+  ],
+  "to": [
+   "Finilani"
+  ],
+  "tr": [
+   "Finlandiya"
+  ],
+  "tt": [
+   "Финляндия"
+  ],
+  "ug": [
+   "فىنلاندىيە"
+  ],
+  "uk": [
+   "Фінляндія"
+  ],
+  "ur": [
+   "فن لینڈ"
+  ],
+  "uz": [
+   "Finlandiya"
+  ],
+  "vi": [
+   "Phần Lan"
+  ],
+  "xh": [
+   "IFinland"
+  ],
+  "yo": [
+   "Fínlándì"
+  ],
+  "zh": [
+   "芬兰",
+   "芬蘭"
+  ],
+  "zu": [
+   "IFinlandi"
+  ]
+ },
+ "variante": {
+  "az": [
+   "Finlandiya Respublikası"
+  ],
+  "bg": [
+   "Република Финландия"
+  ],
+  "bn": [
+   "ফিন",
+   "ফিনল্যান্ড প্রজাতন্ত্র",
+   "ফিনিয়া",
+   "ফিন্নিয়া",
+   "রিপাবলিকেন ফিনল্যান্ড",
+   "সুওমি",
+   "সুওমেন তাসাভলতা",
+   "হাজার হ্রদের দেশ",
+   "🇫🇮"
+  ],
+  "bs": [
+   "Republika Finska"
+  ],
+  "ca": [
+   "Estat finès",
+   "República de Finlàndia"
+  ],
+  "ckb": [
+   "فینلەندا"
+  ],
+  "cy": [
+   "Gweriniaeth Ffindir"
+  ],
+  "da": [
+   "Republikken Finland"
+  ],
+  "de": [
+   "Finland",
+   "Republik Finnland",
+   "Republiken Finland",
+   "Suomen tasavalta"
+  ],
+  "dz": [
+   "ཕིན་ལེནཌ"
+  ],
+  "el": [
+   "Δημοκρατία της Φινλανδίας"
+  ],
+  "en": [
+   "Finnia",
+   "Land of Thousand Lakes",
+   "Republic of Finland",
+   "Republiken Finland",
+   "Suomen tasavalta",
+   "fi"
+  ],
+  "eo": [
+   "Finnio",
+   "Finnujo",
+   "Respubliko Finnlando",
+   "Respubliko Suomio",
+   "Suomio",
+   "Suomujo"
+  ],
+  "es": [
+   "República de Finlandia"
+  ],
+  "et": [
+   "Soome Vabariik"
+  ],
+  "fi": [
+   "Suomen tasavalta"
+  ],
+  "fr": [
+   "Fin.",
+   "Finl.",
+   "la République de Finlande"
+  ],
+  "ga": [
+   "An Fhionlainn"
+  ],
+  "hr": [
+   "Republika Finska"
+  ],
+  "hy": [
+   "Ֆինլանդիայի Հանրապետություն"
+  ],
+  "ja": [
+   "フィンランド共和国"
+  ],
+  "km": [
+   "ហ្វាំងឡង់"
+  ],
+  "ku": [
+   "Fînland"
+  ],
+  "mi": [
+   "Whinarangi",
+   "Whinirana"
+  ],
+  "mt": [
+   "Repubblika tal-Finlandja"
+  ],
+  "nb": [
+   "Republikken Finland"
+  ],
+  "nl": [
+   "Republiek Finland"
+  ],
+  "ps": [
+   "فېنلانډ"
+  ],
+  "pt": [
+   "República da Finlândia"
+  ],
+  "ro": [
+   "Republica Finlanda"
+  ],
+  "ru": [
+   "Суоми",
+   "Финляндская Республика"
+  ],
+  "sk": [
+   "Fínska republika",
+   "Krajina tisícich jazier"
+  ],
+  "sm": [
+   "Finalagi"
+  ],
+  "sv": [
+   "Republiken Finland"
+  ],
+  "ta": [
+   "ஃபின்லாண்ட்",
+   "ஃபின்லாந்து",
+   "சுவோமி"
+  ],
+  "th": [
+   "Finland",
+   "ซูโอมิ",
+   "ฟินแลนด์",
+   "สาธารณรัฐฟินแลนด์"
+  ],
+  "tl": [
+   "Finlandia",
+   "Pinlandiya"
+  ],
+  "tr": [
+   "Finlandiya Cumhuriyeti"
+  ],
+  "tt": [
+   "Finlyandiya",
+   "Finlândiä"
+  ],
+  "vi": [
+   "Cộng hòa Phần Lan"
+  ],
+  "zh": [
+   "芬兰",
+   "芬兰共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "فنلندي",
+   "فنلندية",
+   "فنلنديون"
+  ],
+  "bn": [
+   "ফিনিশীয়"
+  ],
+  "ca": [
+   "finlandesa",
+   "finlandès"
+  ],
+  "da": [
+   "finlænder",
+   "finne"
+  ],
+  "de": [
+   "Finne",
+   "Finnen",
+   "Finnin",
+   "Finninnen"
+  ],
+  "en": [
+   "Finn",
+   "Finnish"
+  ],
+  "eo": [
+   "finno"
+  ],
+  "es": [
+   "finesa",
+   "finesas",
+   "fineses",
+   "finlandesa",
+   "finlandesas",
+   "finlandeses",
+   "finlandés",
+   "finés"
+  ],
+  "et": [
+   "soomlased"
+  ],
+  "fi": [
+   "suomalainen"
+  ],
+  "fr": [
+   "Finlandais",
+   "Finlandaise"
+  ],
+  "ga": [
+   "Fionlannach"
+  ],
+  "he": [
+   "פיני",
+   "פינית"
+  ],
+  "hu": [
+   "finn"
+  ],
+  "it": [
+   "finlandese",
+   "finlandesi"
+  ],
+  "nb": [
+   "finne"
+  ],
+  "nl": [
+   "Fin"
+  ],
+  "pt": [
+   "finense",
+   "finlandês",
+   "fino",
+   "finês",
+   "fínico"
+  ],
+  "ro": [
+   "finlandez",
+   "finlandezi",
+   "finlandeză"
+  ],
+  "ru": [
+   "финн",
+   "финны"
+  ],
+  "sv": [
+   "finländare",
+   "finländskt"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Helsinki"
+  ],
+  "am": [
+   "ሄልሲንኪ"
+  ],
+  "ar": [
+   "هلسنكي"
+  ],
+  "ay": [
+   "Helsinki"
+  ],
+  "az": [
+   "Helsinki"
+  ],
+  "be": [
+   "Хельсінкі"
+  ],
+  "bg": [
+   "Хелзинки"
+  ],
+  "bn": [
+   "হেলসিঙ্কি"
+  ],
+  "bo": [
+   "ཧེལ་སིན་ཀི།"
+  ],
+  "bs": [
+   "Helsinki"
+  ],
+  "ca": [
+   "Hèlsinki"
+  ],
+  "ckb": [
+   "ھێلسینکی"
+  ],
+  "cs": [
+   "Helsinky"
+  ],
+  "cy": [
+   "Helsinki"
+  ],
+  "da": [
+   "Helsinki"
+  ],
+  "de": [
+   "Helsinki"
+  ],
+  "el": [
+   "Ελσίνκι"
+  ],
+  "en": [
+   "Helsinki"
+  ],
+  "eo": [
+   "Helsinko"
+  ],
+  "es": [
+   "Helsinki"
+  ],
+  "et": [
+   "Helsingi"
+  ],
+  "eu": [
+   "Helsinki"
+  ],
+  "fa": [
+   "هلسینکی"
+  ],
+  "fi": [
+   "Helsinki"
+  ],
+  "fj": [
+   "Helsinki"
+  ],
+  "fo": [
+   "Helsinki"
+  ],
+  "fr": [
+   "Helsinki"
+  ],
+  "ga": [
+   "Heilsincí"
+  ],
+  "gl": [
+   "Helsinqui"
+  ],
+  "gn": [
+   "Helisingi"
+  ],
+  "gu": [
+   "હેલસિંકી"
+  ],
+  "ha": [
+   "Helsinki"
+  ],
+  "he": [
+   "הלסינקי"
+  ],
+  "hi": [
+   "हेलसिंकी"
+  ],
+  "hr": [
+   "Helsinki"
+  ],
+  "ht": [
+   "Èlzinki"
+  ],
+  "hu": [
+   "Helsinki"
+  ],
+  "hy": [
+   "Հելսինկի"
+  ],
+  "id": [
+   "Helsinki"
+  ],
+  "ig": [
+   "Helsinki"
+  ],
+  "is": [
+   "Helsinki"
+  ],
+  "it": [
+   "Helsinki"
+  ],
+  "ja": [
+   "ヘルシンキ"
+  ],
+  "ka": [
+   "ჰელსინკი"
+  ],
+  "kk": [
+   "Хельсинки"
+  ],
+  "kl": [
+   "Helsinki"
+  ],
+  "kn": [
+   "ಹೆಲ್ಸಿಂಕಿ"
+  ],
+  "ko": [
+   "헬싱키"
+  ],
+  "ku": [
+   "Helsînkî"
+  ],
+  "ky": [
+   "Хельсинки"
+  ],
+  "lb": [
+   "Helsinki"
+  ],
+  "lo": [
+   "ເຮວຊິນກິ"
+  ],
+  "lt": [
+   "Helsinkis"
+  ],
+  "lv": [
+   "Helsinki"
+  ],
+  "mg": [
+   "Helsinki"
+  ],
+  "mi": [
+   "Herehingiki"
+  ],
+  "mk": [
+   "Хелсинки"
+  ],
+  "ml": [
+   "ഹെൽസിങ്കി"
+  ],
+  "mn": [
+   "Хельсинки"
+  ],
+  "mr": [
+   "हेलसिंकी"
+  ],
+  "ms": [
+   "Helsinki"
+  ],
+  "mt": [
+   "Ħelsinki"
+  ],
+  "my": [
+   "ဟယ်လ်ဆင်ကီမြို့"
+  ],
+  "nb": [
+   "Helsingfors"
+  ],
+  "ne": [
+   "हेल्सिन्की"
+  ],
+  "nl": [
+   "Helsinki"
+  ],
+  "om": [
+   "Helsinki"
+  ],
+  "pa": [
+   "ਹੈਲਸਿੰਕੀ"
+  ],
+  "pl": [
+   "Helsinki"
+  ],
+  "ps": [
+   "هیلسنکي"
+  ],
+  "pt": [
+   "Helsinque",
+   "Helsínquia"
+  ],
+  "qu": [
+   "Helsinki"
+  ],
+  "rn": [
+   "Helsinki"
+  ],
+  "ro": [
+   "Helsinki"
+  ],
+  "ru": [
+   "Хельсинки"
+  ],
+  "rw": [
+   "Helsinki"
+  ],
+  "sd": [
+   "هلسنڪي"
+  ],
+  "si": [
+   "හෙල්සින්කි"
+  ],
+  "sk": [
+   "Helsinki"
+  ],
+  "sl": [
+   "Helsinki"
+  ],
+  "sn": [
+   "Helsinki"
+  ],
+  "so": [
+   "Helsinki"
+  ],
+  "sq": [
+   "Helsinki"
+  ],
+  "sr": [
+   "Хелсинки"
+  ],
+  "st": [
+   "Helsinki"
+  ],
+  "sv": [
+   "Helsingfors"
+  ],
+  "sw": [
+   "Helsinki"
+  ],
+  "ta": [
+   "ஹெல்சின்கி"
+  ],
+  "te": [
+   "హెల్సింకీ"
+  ],
+  "tg": [
+   "Ҳелсинкӣ"
+  ],
+  "th": [
+   "เฮลซิงกิ"
+  ],
+  "tk": [
+   "Helsinki"
+  ],
+  "tl": [
+   "Lungsod ng Helsinki"
+  ],
+  "to": [
+   "Helesingikī"
+  ],
+  "tr": [
+   "Helsinki"
+  ],
+  "tt": [
+   "Һелсинки"
+  ],
+  "ug": [
+   "Xélsinki"
+  ],
+  "uk": [
+   "Гельсінкі"
+  ],
+  "ur": [
+   "ہلسنکی"
+  ],
+  "uz": [
+   "Helsinki"
+  ],
+  "vi": [
+   "Helsinki"
+  ],
+  "xh": [
+   "I-Helsinki"
+  ],
+  "yo": [
+   "Helsinki"
+  ],
+  "zh": [
+   "赫尔辛基",
+   "赫爾辛基"
+  ],
+  "zu": [
+   "i-Helsinki"
+  ]
+ },
+ "region": {
+  "af": [
+   "Lapland",
+   "Noord-Pohjanmaa",
+   "Satakunta",
+   "Suid-Pohjanmaa",
+   "Suidwes-Finland",
+   "Uusimaa",
+   "Åland"
+  ],
+  "am": [
+   "ኦላንድ ደሴቶች"
+  ],
+  "ar": [
+   "أوسيما",
+   "إقليم لابي",
+   "بايات هامي",
+   "بوهيانما",
+   "بوهيانما الجنوبية",
+   "بوهيانما الشمالية",
+   "بوهيانما الوسطى",
+   "بيركنما",
+   "جزر أولاند",
+   "سافو الجنوبية",
+   "سافو الشمالية",
+   "ستاكونتا",
+   "فارسينايس سوومي",
+   "فنلندا الوسطى",
+   "كاريليا الجنوبية",
+   "كاريليا الشمالية",
+   "كانتا هامي",
+   "كاينو",
+   "كومنلاكسو"
+  ],
+  "az": [
+   "Aland adaları",
+   "Cənub-qərbi Finlandiya",
+   "Cənubi Kareliya",
+   "Cənubi Ostrobotniya",
+   "Cənubi Savoniya",
+   "Kanta-Hyame",
+   "Kaynuu",
+   "Kyumenlaakso",
+   "Laplandiya",
+   "Mərkəzi Finlandiya",
+   "Mərkəzi Ostrobotniya",
+   "Ostrobotniya",
+   "Pirkanmaa",
+   "Pyayat-Hame",
+   "Satakunta",
+   "Uusimaa",
+   "Şimali Kareliya",
+   "Şimali Ostrobotniya",
+   "Şimali Savoniya"
+  ],
+  "be": [
+   "Аландскія астравы",
+   "Астработнія",
+   "Кайнуу",
+   "Канта-Хяме",
+   "Кюменлаакса",
+   "Лапландыя",
+   "Паўднёва-Заходняя Фінляндыя",
+   "Паўднёвае Сава",
+   "Паўднёвая Астработнія",
+   "Паўднёвая Карэлія",
+   "Паўночнае Сава",
+   "Паўночная Астработнія",
+   "Паўночная Карэлія",
+   "Пяят-Хямэ",
+   "Пірканмаа",
+   "Сатакунта",
+   "Усіма",
+   "Цэнтральная Пох'янмаа",
+   "Цэнтральная Фінляндыя"
+  ],
+  "bg": [
+   "Кйменлаксо",
+   "Лапландия",
+   "Оландски острови",
+   "Пирканма",
+   "Сатакунта",
+   "Уусимаа",
+   "Централна Финландия"
+  ],
+  "bn": [
+   "অলান্দ দ্বীপপুঞ্জ",
+   "উত্তর ওস্ট্রোবোথনিয়া",
+   "উত্তর কারেলিয়া",
+   "উত্তর সাভোনিয়া",
+   "উসিমা",
+   "কাইনু",
+   "কান্তা-হ্যামে",
+   "ক্যমেনলাক্সো",
+   "দক্ষিণ ওস্ট্রোবোথনিয়া",
+   "দক্ষিণ কারেলিয়া",
+   "দক্ষিণ সাভোনিয়া",
+   "পির্কানমা",
+   "প্যাইয়্যাত-হ্যামে",
+   "ফিনল্যান্ড প্রপার",
+   "সাতাকুন্তা",
+   "সেন্ট্রাল অস্ট্রোবোথনিয়া",
+   "সেন্ট্রাল ফিনল্যান্ড"
+  ],
+  "bs": [
+   "Centralna Finska",
+   "Centralna Ostrobotnija",
+   "Jugozapadna Finska",
+   "Južna Karelija",
+   "Južna Ostrobotnija",
+   "Južna Savonija",
+   "Kainuu",
+   "Kymenlaakso",
+   "Laponija",
+   "Ostrobotnija",
+   "Pirkanmaa",
+   "Prava Tavastija",
+   "Päijänne Tavastija",
+   "Satakunta",
+   "Sjeverna Karelija",
+   "Sjeverna Ostrobotnija",
+   "Sjeverna Savonija",
+   "Uusimaa",
+   "Ålandska ostrva"
+  ],
+  "ca": [
+   "Carèlia Meridional",
+   "Carèlia Septentrional",
+   "Finlàndia Central",
+   "Finlàndia Pròpia",
+   "Kainuu",
+   "Ostrobòtnia Central",
+   "Ostrobòtnia del Nord",
+   "Ostrobòtnia del Sud",
+   "Pirkanmaa",
+   "Província de Lapònia",
+   "Päijät-Häme",
+   "Regió d'Ostrobòtnia",
+   "Satakunta",
+   "Savònia del Nord",
+   "Savònia del Sud",
+   "Tavastia Pròpia",
+   "Uusimaa",
+   "Vall de Kymi",
+   "illes Åland"
+  ],
+  "ckb": [
+   "ئۆلەند"
+  ],
+  "cs": [
+   "Alandy",
+   "Jižní Karélie",
+   "Jižní Pohjanmaa",
+   "Jižní Savo",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Laponsko",
+   "Ostrobotnija",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "Severní Karélie",
+   "Severní Pohjanmaa",
+   "Severní Savo",
+   "Střední Finsko",
+   "Střední Pohjanmaa",
+   "Uusimaa",
+   "Vlastní Finsko"
+  ],
+  "cy": [
+   "Uusimaa",
+   "Åland"
+  ],
+  "da": [
+   "Birkaland",
+   "Egentliga Finland",
+   "Egentliga Tavastland",
+   "Kajanaland",
+   "Keski-Suomi",
+   "Kymmenedalen",
+   "Lapin maakunta",
+   "Mellersta Österbotten",
+   "Norra Karelen",
+   "Norra Savolax",
+   "Norra Österbotten",
+   "Nyland",
+   "Päijänne-Tavastland",
+   "Satakunda",
+   "Södra Karelen",
+   "Södra Savolax",
+   "Södra Österbotten",
+   "Åland",
+   "Österbotten"
+  ],
+  "de": [
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Lappland",
+   "Mittelfinnland",
+   "Mittelösterbotten",
+   "Nordkarelien",
+   "Nordsavo",
+   "Nordösterbotten",
+   "Ostbottnien",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "Südkarelien",
+   "Südsavo",
+   "Südösterbotten",
+   "Uusimaa",
+   "Varsinais-Suomi",
+   "Åland"
+  ],
+  "el": [
+   "Ώλαντ",
+   "Βόρεια Καρελία",
+   "Βόρεια Οστροβοθνία",
+   "Βόρεια Σαβονία",
+   "Καϊνού",
+   "Κεντρική Οστροβοθνία",
+   "Κεντρική Φινλανδία",
+   "Κιμενλαάκσο",
+   "Λαπωνία",
+   "Νοτιοδυτική Φινλανδία",
+   "Νότια Καρελία",
+   "Νότια Οστροβοθνία",
+   "Ούουσιμαα",
+   "Πίρκανμαα",
+   "Παϊτζάνε Ταβάστια",
+   "Σατακούντα",
+   "Ταβάστια Πρόπερ"
+  ],
+  "en": [
+   "Central Finland",
+   "Central Ostrobothnia",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Lapland",
+   "North Karelia",
+   "North Ostrobothnia",
+   "North Savo",
+   "Ostrobothnia",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "South Karelia",
+   "South Ostrobothnia",
+   "South Savo",
+   "Southwest Finland",
+   "Uusimaa",
+   "Åland"
+  ],
+  "eo": [
+   "Alando",
+   "Finna Laponio",
+   "Kainuu",
+   "Kymenlaakso",
+   "Meza Finnlando",
+   "Meza Ostrobotnio",
+   "Norda Karelio",
+   "Norda Ostrobotnio",
+   "Norda Savonio",
+   "Origina Finnlando",
+   "Origina Tavastio",
+   "Ostrobotnio",
+   "Pirkanmaa",
+   "Päijänne-Tavastio",
+   "Satakunta",
+   "Suda Karelio",
+   "Suda Ostrobotnio",
+   "Suda Savonio",
+   "Uusimaa"
+  ],
+  "es": [
+   "Carelia del Norte",
+   "Finlandia Central",
+   "Finlandia Propia",
+   "Kainuu",
+   "Karelia del Sur",
+   "Kymenlaakso",
+   "Laponia finlandesa",
+   "Ostrobotnia",
+   "Ostrobotnia Central",
+   "Ostrobotnia del Norte",
+   "Ostrobotnia del Sur",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Savonia del Norte",
+   "Savonia del Sur",
+   "Tavastia Propia",
+   "Uusimaa",
+   "Åland"
+  ],
+  "et": [
+   "Ahvenamaa",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kesk-Pohjanmaa",
+   "Kesk-Soome",
+   "Kymenlaakso",
+   "Lapi maakond",
+   "Lõuna-Karjala",
+   "Lõuna-Pohjanmaa",
+   "Lõuna-Savo",
+   "Pirkanmaa",
+   "Pohjanmaa",
+   "Päijät-Häme",
+   "Päris-Soome",
+   "Põhja-Karjala",
+   "Põhja-Pohjanmaa",
+   "Põhja-Savo",
+   "Satakunta",
+   "Uusimaa"
+  ],
+  "eu": [
+   "Erdialdeko Finlandia",
+   "Erdialdeko Ostrobotnia",
+   "Hego Karelia",
+   "Hego Ostrobotnia",
+   "Hego Savonia",
+   "Ipar Karelia",
+   "Ipar Ostrobotnia",
+   "Ipar Savonia",
+   "Jatorrizko Finlandia",
+   "Jatorrizko Tavastia",
+   "Kainuu",
+   "Kymenlaakso",
+   "Lappi",
+   "Nilandia",
+   "Ostrobotnia eskualdea",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Åland"
+  ],
+  "fa": [
+   "اوستروبوتنیا",
+   "اوستروبوتنیای جنوبی",
+   "اوستروبوتنیای شمالی",
+   "اوستروبوتنیای مرکزی",
+   "اوسیما",
+   "تاواستیای اصلی",
+   "جزایر الند",
+   "ساتاکونتا",
+   "ساوونیای جنوبی",
+   "ساوونیای شمالی",
+   "فنلاند اصلی",
+   "فنلاند مرکزی",
+   "لاپلند",
+   "پیرکانما",
+   "پی‌ینه تاواستیا",
+   "کارلیای جنوبی",
+   "کارلیای شمالی",
+   "کاینو",
+   "کیمنلاکسو"
+  ],
+  "fi": [
+   "Ahvenanmaan maakunta",
+   "Etelä-Karjalan maakunta",
+   "Etelä-Pohjanmaan maakunta",
+   "Etelä-Savon maakunta",
+   "Kainuun maakunta",
+   "Kanta-Hämeen maakunta",
+   "Keski-Pohjanmaan maakunta",
+   "Keski-Suomen maakunta",
+   "Kymenlaakson maakunta",
+   "Lapin maakunta",
+   "Pirkanmaan maakunta",
+   "Pohjanmaan maakunta",
+   "Pohjois-Karjalan maakunta",
+   "Pohjois-Pohjanmaan maakunta",
+   "Pohjois-Savon maakunta",
+   "Päijät-Hämeen maakunta",
+   "Satakunnan maakunta",
+   "Uudenmaan maakunta",
+   "Varsinais-Suomen maakunta"
+  ],
+  "fo": [
+   "Áland"
+  ],
+  "fr": [
+   "Carélie du Nord",
+   "Carélie du Sud",
+   "Finlande centrale",
+   "Finlande-Propre",
+   "Kainuu",
+   "Kanta-Häme",
+   "Laponie",
+   "Ostrobotnie",
+   "Ostrobotnie du Nord",
+   "Ostrobotnie du Sud",
+   "Ostrobotnie-Centrale",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "Savonie du Nord",
+   "Savonie du Sud",
+   "Uusimaa",
+   "Vallée de la Kymi",
+   "Åland"
+  ],
+  "ga": [
+   "An Chairéil Theas",
+   "An Chairéil Thuaidh",
+   "An Nualainn",
+   "An Ostrabóitne",
+   "An Ostrabóitne Theas",
+   "An Ostrabóitne Thuaidh",
+   "An tSabhóin Theas",
+   "An tSabhóin Thuaidh",
+   "Bun na Tabhastlainne",
+   "Gleann Kymi",
+   "Iardheisceart na Fionlainne",
+   "Kainuu",
+   "Laplainn na Fionlainne",
+   "Lár na Fionlainne",
+   "Lár na hOstrabóitne",
+   "Oileáin Åland",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta"
+  ],
+  "gl": [
+   "Carelia do Norte",
+   "Carelia do Sur",
+   "Finlandia Central",
+   "Finlandia Propia",
+   "Kainuu",
+   "Kymenlaakso",
+   "Laponia, Finlandia",
+   "Ostrobotnia",
+   "Ostrobotnia Central",
+   "Ostrobotnia do Norte",
+   "Ostrobotnia do Sur",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Savonia do Norte",
+   "Savonia do Sur",
+   "Tavastia Propia",
+   "Uusimaa",
+   "Åland"
+  ],
+  "gu": [
+   "ઉસિમા",
+   "એલેન્ડ આઇલેન્ડ્સ",
+   "કીમેનલાક્સો",
+   "કૈનુ",
+   "તવાસ્તિયા પ્રોપર",
+   "નધર્ન ઓસ્ટ્રોબોથનિયા",
+   "નોર્થ કેરેલિયા",
+   "નોર્ધન સાવોનિયા",
+   "પિર્કાનમા",
+   "પેજને તાવસ્તિયા",
+   "ફિનલેન્ડ પ્રોપર",
+   "સતકુંતા",
+   "સધર્ન ઓસ્ટ્રોબોથનિયા",
+   "સધર્ન સેવોનિયા",
+   "સાઉથ કારેલિયા",
+   "સેન્ટ્રલ ઑસ્ટ્રોબોથનિઆ",
+   "સેન્ટ્રલ ફિનલેન્ડ"
+  ],
+  "ha": [
+   "Åland"
+  ],
+  "he": [
+   "אולנד",
+   "אוסטרובוטניה",
+   "אוסטרובוטניה הדרומית",
+   "אוסטרובוטניה המרכזית",
+   "אוסטרובוטניה הצפונית",
+   "אוסימה",
+   "דרום קרליה",
+   "דרום-מערב פינלנד",
+   "לפלנד",
+   "מרכז-פינלנד",
+   "סאבו הדרומית",
+   "סאבו הצפונית",
+   "סאטקונטה",
+   "פירקאנמה",
+   "צפון קרליה",
+   "קאינו",
+   "קאנטה-המה",
+   "קימנלאקסו"
+  ],
+  "hi": [
+   "उत्तरी ओस्ट्रोबोथनिया",
+   "उत्तरी करेलिया",
+   "उत्तरी सवोनिया",
+   "उशिमा",
+   "ऑलैण्ड द्वीपसमूह",
+   "केनुउ",
+   "क्यमेंलाक्सो",
+   "तवास्टिया प्रॉपर",
+   "दक्षिण केरलिया",
+   "दक्षिणी ऑस्ट्रोबोथनिया",
+   "दक्षिणी सवोनिया",
+   "परकनमा",
+   "पेयेन तवास्तिया",
+   "फ़िनलैंड प्रॉपर",
+   "मध्य ओस्ट्रोबोथनिया",
+   "सताकुंता",
+   "सेंट्रल फिनलैंड"
+  ],
+  "hr": [
+   "Uusimaa",
+   "Ålandski otoci"
+  ],
+  "hu": [
+   "Dél-Karjala",
+   "Dél-Savo",
+   "Kainuu",
+   "Lappföld",
+   "Nyland tartomány",
+   "Pirkanmaa",
+   "Pohjanmaa",
+   "Satakunta tartomány",
+   "Åland",
+   "Észak-Karjala",
+   "Észak-Pohjanmaa",
+   "Észak-Savo"
+  ],
+  "hy": [
+   "Ալանդյան կղզիներ",
+   "Լապլանդիա",
+   "Կաինուու",
+   "Կանտա-Խյամե",
+   "Կենտրոնական Օստրոբոտնիա",
+   "Կենտրոնական Ֆինլանդիա",
+   "Կյումենլաակսո",
+   "Հարավային Կարելիա",
+   "Հարավային Սավո",
+   "Հարավային Օստրոբոտնիա",
+   "Հյուսիսային Կարելիա",
+   "Հյուսիսային Սավո",
+   "Հյուսիսային Օստրոբոտնիա",
+   "Ուուսիմաա",
+   "Պիրկանմաա",
+   "Պյայատ-Հյամե",
+   "Սատակունա",
+   "Վարսինայս-Սուոմի",
+   "Օստրոբոտնիա"
+  ],
+  "id": [
+   "Finlandia Sejati",
+   "Finlandia Tengah",
+   "Kainuu",
+   "Karelia Selatan",
+   "Karelia Utara",
+   "Kepulauan Åland",
+   "Kymenlaakso",
+   "Laplandia",
+   "Ostrobothnia",
+   "Ostrobothnia Selatan",
+   "Ostrobothnia Tengah",
+   "Ostrobothnia Utara",
+   "Pirkanmaa",
+   "Satakunta",
+   "Savonia Selatan",
+   "Savonia Utara",
+   "Tavastia Päijänne",
+   "Tavastia Sejati",
+   "Uusimaa"
+  ],
+  "is": [
+   "Austurbotn",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Lappland",
+   "Mið-Austurbotn",
+   "Mið-Finnland",
+   "Norður-Austurbotn",
+   "Norður-Karelía",
+   "Norður-Savonía",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "Suður-Austurbotn",
+   "Suður-Karelía",
+   "Suður-Savonía",
+   "Suðvestur-Finnland",
+   "Uusimaa",
+   "Álandseyjar"
+  ],
+  "it": [
+   "Carelia Meridionale",
+   "Carelia Settentrionale",
+   "Finlandia Centrale",
+   "Isole Åland",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Lapponia",
+   "Ostrobotnia",
+   "Ostrobotnia Centrale",
+   "Ostrobotnia Meridionale",
+   "Ostrobotnia Settentrionale",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "Savo Meridionale",
+   "Savo Settentrionale",
+   "Uusimaa",
+   "Varsinais-Suomi"
+  ],
+  "ja": [
+   "ウーシマー県",
+   "オーランド諸島",
+   "カイヌー県",
+   "カンタ＝ハメ県",
+   "キュメンラークソ県",
+   "サタクンタ県",
+   "パイヤト＝ハメ県",
+   "ピルカンマー県",
+   "ポフヤンマー県",
+   "ラッピ県",
+   "中央スオミ県",
+   "中部ポフヤンマー県",
+   "北カルヤラ県",
+   "北サヴォ県",
+   "北ポフヤンマー県",
+   "南カルヤラ県",
+   "南サヴォ県",
+   "南ポフヤンマー県",
+   "南西スオミ県"
+  ],
+  "ka": [
+   "ალანდის კუნძულები",
+   "ვარსინაის-სუომი",
+   "კაინუუ",
+   "კანტა-ჰიამე",
+   "კიმენლააკსო",
+   "ლაპლანდია",
+   "ოსტრობოტნია",
+   "პიაიატ-ჰიამე",
+   "პირკანმაა",
+   "სამხრეთი კარელია",
+   "სამხრეთი ოსტრობოტნია",
+   "სამხრეთი სავონია",
+   "სატაკუნტა",
+   "უუსიმაა",
+   "ჩრდილოეთი კარელია",
+   "ჩრდილოეთი ოსტრობოტნია",
+   "ჩრდილოეთი სავონია",
+   "ცენტრალური ოსტრობოტნია",
+   "ცენტრალური ფინეთი"
+  ],
+  "kk": [
+   "Аланд аралдары"
+  ],
+  "kn": [
+   "ಆಲ್ಯಾಂಡ್ ದ್ವೀಪಗಳು",
+   "ಉತ್ತರ ಓಸ್ಟ್ರೊಬೋಥ್ನಿಯಾ",
+   "ಉತ್ತರ ಕರೇಲಿಯಾ",
+   "ಉತ್ತರ ಸವೊನಿಯಾ",
+   "ಕೈನು",
+   "ಕ್ಯುಮೆನ್ಲಾಕೊ",
+   "ತವಾಸ್ಟಿಯಾ ಸರಿಯಾದ",
+   "ದಕ್ಷಿಣ ಓಸ್ಟ್ರೊಬೋಥ್ನಿಯಾ",
+   "ದಕ್ಷಿಣ ಕರೇಲಿಯಾ",
+   "ದಕ್ಷಿಣ ಸವೊನಿಯಾ",
+   "ಪಿರ್ಕಾನ್ಮಾ",
+   "ಪೈಜೇನ್ ಟಿವಸ್ಟಿಯಾ",
+   "ಫಿನ್ಲ್ಯಾಂಡ್ ಸರಿಯಾದ",
+   "ಯುಸಿಮಾಮಾ",
+   "ಸತಕುಂತ",
+   "ಸೆಂಟ್ರಲ್ ಓಸ್ಟ್ರೊಬೋಥ್ನಿಯಾ",
+   "ಸೆಂಟ್ರಲ್ ಫಿನ್ಲ್ಯಾಂಡ್"
+  ],
+  "ko": [
+   "남사보 지역",
+   "남서수오미 지역",
+   "남카리알라 지역",
+   "남포흐얀마 지역",
+   "라피 지역",
+   "북사보 지역",
+   "북카리알라 지역",
+   "북포흐얀마 지역",
+   "사타쿤타 지역",
+   "올란드 제도",
+   "우시마 지역",
+   "중부 포흐얀마 지역",
+   "중앙수오미 지역",
+   "카이누 지역",
+   "칸타헤메 지역",
+   "퀴멘락소 지역",
+   "페이예트헤메 지역",
+   "포흐얀마 지역",
+   "피르칸마 지역"
+  ],
+  "ku": [
+   "Ålenda"
+  ],
+  "ky": [
+   "Аланд аралдары",
+   "Сатакунта"
+  ],
+  "lb": [
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Lappland",
+   "Mëttelfinnland",
+   "Mëttelösterbotten",
+   "Nordkarelien",
+   "Nordsavo",
+   "Nordösterbotten",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Satakunta",
+   "Südkarelien",
+   "Südsavo",
+   "Südösterbotten",
+   "Uusimaa",
+   "Varsinais-Suomi",
+   "Åland",
+   "Österbotten"
+  ],
+  "lt": [
+   "Alandai",
+   "Kainū",
+   "Kiumenlaksas",
+   "Lapija",
+   "Peijenės Hemė",
+   "Pietvakarių Suomija",
+   "Pietų Karelija",
+   "Pietų Pohjanma",
+   "Pietų Savas",
+   "Pirkanma",
+   "Pohjanma",
+   "Satakunta",
+   "Vidurio Hemė",
+   "Vidurio Pohjanma",
+   "Vidurio Suomija",
+   "Šiaurės Karelija",
+   "Šiaurės Pohjanma",
+   "Šiaurės Savas",
+   "Ūsima"
+  ],
+  "lv": [
+   "Dienvidkarēlija",
+   "Dienvidpohjanmā",
+   "Dienvidrietumsomija",
+   "Dienvidsavo",
+   "Kainū",
+   "Kantaheme",
+   "Kjumenlākso",
+   "Lapzeme",
+   "Olande",
+   "Peijetheme",
+   "Pirkanmā",
+   "Pohjanmā",
+   "Satakunta",
+   "Viduspohjanmā",
+   "Vidussomija",
+   "Ziemeļkarēlija",
+   "Ziemeļpohjanmā",
+   "Ziemeļsavo",
+   "Ūsimā"
+  ],
+  "mi": [
+   "Ārana"
+  ],
+  "mk": [
+   "Pirkanmaa",
+   "Југозападна Финска",
+   "Каину",
+   "Лапонија",
+   "Оланд",
+   "Северна Карелија",
+   "Северна Остроботнија",
+   "Северна Савонија",
+   "Усима"
+  ],
+  "ml": [
+   "അലാന്ദ് ദ്വീപുകൾ"
+  ],
+  "mr": [
+   "उत्तर ओस्ट्रोबॉथनिआ",
+   "उशिमा",
+   "ऑलंड द्वीपसमूह",
+   "काइनी",
+   "कॅमेंलॅस्को",
+   "तवस्त्रिया प्रॉपर",
+   "दक्षिण केरेलिया",
+   "नॉर्थ केरेलिया",
+   "नॉर्दर्न सवोनो",
+   "पर्कमामा",
+   "पेजनन तावास्तिया",
+   "फिनलंड प्रॉपर",
+   "साउदर्न सवोनो",
+   "साऊथर्न ओस्ट्रोबॉथनिआ",
+   "सातकुंडा",
+   "सेंट्रल ओस्ट्रोबॉथनिआ",
+   "सेंट्रल फिनलंड"
+  ],
+  "ms": [
+   "Central Ostrobothnia",
+   "Finland Proper",
+   "Finland Tengah",
+   "Kainuu",
+   "Karelia Selatan",
+   "Kymenlaakso",
+   "Lapland, Finland",
+   "North Karelia",
+   "Northern Savonia",
+   "Ostrobothnia Utara",
+   "Paijanne Tavastia",
+   "Pirkanmaa",
+   "Satakunta",
+   "Savonia Selatan",
+   "Southern Ostrobothnia",
+   "Tavastia Proper",
+   "Uusimaa",
+   "Åland"
+  ],
+  "mt": [
+   "Gżejjer Åland",
+   "Lapland"
+  ],
+  "nb": [
+   "Birkaland",
+   "Egentliga Finland",
+   "Egentliga Tavastland",
+   "Kajanaland",
+   "Kymmenedalen",
+   "Lappland",
+   "Mellersta Finland",
+   "Mellersta Österbotten",
+   "Norra Karelen",
+   "Norra Savolax",
+   "Norra Österbotten",
+   "Nyland",
+   "Päijänne-Tavastland",
+   "Satakunta",
+   "Södra Karelen",
+   "Södra Savolax",
+   "Södra Österbotten",
+   "Åland",
+   "Österbotten"
+  ],
+  "ne": [
+   "ओस्ट्रोबोथनिया"
+  ],
+  "nl": [
+   "Etelä-Karjala",
+   "Etelä-Pohjanmaa",
+   "Etelä-Savo",
+   "Kainuu",
+   "Kanta-Häme",
+   "Keski-Pohjanmaa",
+   "Kymenlaakso",
+   "Lapland",
+   "Midden-Finland",
+   "Noord-Karelië",
+   "Pirkanmaa",
+   "Pohjois-Pohjanmaa",
+   "Pohjois-Savo",
+   "Päijät-Häme",
+   "Satakunta",
+   "Uusimaa",
+   "Zuidwest-Finland",
+   "Åland",
+   "Österbotten"
+  ],
+  "no": [
+   "Lappland"
+  ],
+  "pa": [
+   "ਓਲਾਂਦ ਟਾਪੂ"
+  ],
+  "pl": [
+   "Finlandia Południowo-Zachodnia",
+   "Finlandia Środkowa",
+   "Kainuu",
+   "Kanta-Häme",
+   "Karelia Południowa",
+   "Karelia Północna",
+   "Kymenlaakso",
+   "Laponia",
+   "Ostrobotnia",
+   "Ostrobotnia Południowa",
+   "Ostrobotnia Środkowa",
+   "Pirkanmaa",
+   "Pohjois-Pohjanmaa",
+   "Pohjois-Savo",
+   "Päijät-Häme",
+   "Satakunta",
+   "Sawonia Południowa",
+   "Uusimaa",
+   "Wyspy Alandzkie"
+  ],
+  "ps": [
+   "اولنډ"
+  ],
+  "pt": [
+   "Carélia do Norte",
+   "Carélia do Sul",
+   "Finlândia Central",
+   "Finlândia Própria",
+   "Kainuu",
+   "Kymenlaakso",
+   "Lapônia",
+   "Ostrobótnia",
+   "Ostrobótnia Central",
+   "Ostrobótnia do Norte",
+   "Ostrobótnia do Sul",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Savónia do Norte",
+   "Savónia do Sul",
+   "Savônia do Norte",
+   "Savônia do Sul",
+   "Tavastia Própria",
+   "Uusimaa",
+   "Åland"
+  ],
+  "qu": [
+   "Åland"
+  ],
+  "ro": [
+   "Carelia de Nord",
+   "Carelia de Sud",
+   "Finlanda Centrală",
+   "Insulele Åland",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Laponia",
+   "Ostrobotnia",
+   "Ostrobotnia Centrală",
+   "Ostrobotnia de Nord",
+   "Ostrobotnia de Sud",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Savonia de Nord",
+   "Savonia de Sud",
+   "Sud-vestul Finlandei",
+   "Uusimaa"
+  ],
+  "ru": [
+   "Аландские острова",
+   "Варсинайс-Суоми",
+   "Кайнуу",
+   "Канта-Хяме",
+   "Кюменлааксо",
+   "Лапландия",
+   "Остроботния",
+   "Пирканмаа",
+   "Пяйят-Хяме",
+   "Сатакунта",
+   "Северная Карелия",
+   "Северная Остроботния",
+   "Северное Саво",
+   "Уусимаа",
+   "Центральная Остроботния",
+   "Центральная Финляндия",
+   "Южная Карелия",
+   "Южная Остроботния",
+   "Южное Саво"
+  ],
+  "rw": [
+   "Ibirwa by’Alande"
+  ],
+  "sd": [
+   "آلند ٻيٽ"
+  ],
+  "si": [
+   "ආලන්ඩ් දූපත්",
+   "උතුරු කරෙලියා",
+   "උතුරු සවොනියා",
+   "ඌසිමා",
+   "කයිනූ",
+   "කයිමෙන්ලාක්සෝ",
+   "ටවස්ටියා ප්‍රොපර්",
+   "තුරු ඔස්ත්රෝබෝත්නියා",
+   "දකුණු ඔස්ට්රෝබෝත්නියා",
+   "දකුණු කරෙලියා",
+   "දකුණු සැවොනියා",
+   "පයිජන්නේ ටවස්ටියා",
+   "පර්කන්මා",
+   "මද්‍යම ඔස්ට්රෝබොත්නියා",
+   "මද්‍යම ෆින්ලන්තය",
+   "සටකුන්ටා",
+   "ෆින්ලන්ත ප්‍රොපර්"
+  ],
+  "sk": [
+   "Alandy",
+   "Etelä-Karjala",
+   "Etelä-Pohjanmaa",
+   "Etelä-Savo",
+   "Kainuu",
+   "Kanta-Häme",
+   "Keski-Pohjanmaa",
+   "Keski-Suomi",
+   "Kymenlaakso",
+   "Laponsko",
+   "Ostrobotnija",
+   "Pirkanmaa",
+   "Pohjois-Karjala",
+   "Pohjois-Pohjanmaa",
+   "Pohjois-Savo",
+   "Päijät-Häme",
+   "Satakunta",
+   "Uusimaa",
+   "Varsinais-Suomi"
+  ],
+  "sl": [
+   "Alandski otoki",
+   "Jugozahodna Finska",
+   "Južna Karelija",
+   "Južna Ostrobotnija",
+   "Južna Savonija",
+   "Kainuu",
+   "Kanta-Häme",
+   "Kymenlaakso",
+   "Laponska",
+   "Osrednja Finska",
+   "Osrednja Ostrobotnija",
+   "Ostrobotnija",
+   "Pirkanmaa",
+   "Päijät-Häme",
+   "Severna Karelija",
+   "Severna Ostrobotnija",
+   "Severna Savonija",
+   "Uusimaa"
+  ],
+  "sq": [
+   "Finlanda Jugperëndimore",
+   "Finlanda Qendrore",
+   "Ishujt Åland",
+   "Kainuu",
+   "Karelia Jugore",
+   "Karelia Veriore",
+   "Kymenlaakso",
+   "Lapland",
+   "Ostrobothnia",
+   "Ostrobothnia Jugore",
+   "Ostrobothnia Qendrore",
+   "Ostrobothnia Veriore",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Savonia Jugore",
+   "Savonia Veriore",
+   "Tavastia Proper",
+   "Uusimaa"
+  ],
+  "sr": [
+   "Јужна Карелија",
+   "Јужна Остроботнија",
+   "Јужна Савонија",
+   "Кајину",
+   "Кименска Долина",
+   "Лапонија",
+   "Нова Земља",
+   "Оландска острва",
+   "Остроботнија",
+   "Пејенска Тавастија",
+   "Пирканска Земља",
+   "Сатакунта",
+   "Северна Карелија",
+   "Северна Остроботнија",
+   "Северна Савонија",
+   "Средишња Остроботнија",
+   "Средишња Финска",
+   "Ужа Тавастија",
+   "Ужа Финска"
+  ],
+  "sv": [
+   "Birkaland",
+   "Egentliga Finland",
+   "Egentliga Tavastland",
+   "Kajanaland",
+   "Kymmenedalen",
+   "Lappland",
+   "Mellersta Finland",
+   "Mellersta Österbotten",
+   "Norra Karelen",
+   "Norra Savolax",
+   "Norra Österbotten",
+   "Nyland",
+   "Päijänne-Tavastland",
+   "Satakunta",
+   "Södra Karelen",
+   "Södra Savolax",
+   "Södra Österbotten",
+   "Åland",
+   "Österbotten"
+  ],
+  "sw": [
+   "Visiwa vya Aland"
+  ],
+  "ta": [
+   "எலந்து",
+   "கைனுக்கு",
+   "க்கியமெனளாக்ஸோ",
+   "சதன் சவோனியா",
+   "சாட்டைக்குண்டா",
+   "சென்ட்ரல் ஒஸ்ட்ரோபோதினிற்",
+   "சென்ட்ரல் பின்லாந்து",
+   "தவஸ்தியா ப்ரோபெர்",
+   "தெற்கு ஆஸ்ட்ரோபோத்நியா",
+   "தெற்கு கரேலியா",
+   "பின்லாந்து ப்ரொபேர்",
+   "பிரகன்மா",
+   "பைஜன்னே டவசதியா",
+   "யூசிமா",
+   "வடக்கு ஒஸ்ட்ரோபோதினியா",
+   "வடக்கு கரேலியா",
+   "வடக்கு சவோனியா"
+  ],
+  "te": [
+   "ఆలండ్ దీవులు",
+   "ఉత్త్తర ఓస్ట్రోబోత్నియా",
+   "ఉత్త్తర సవోనియా",
+   "కైనూ",
+   "కైమెన్లాస్కో",
+   "టవాస్టియా ప్రాపర్",
+   "దక్షిణ ఓస్ట్రోబోతినా",
+   "దక్షిణ కరేలియా",
+   "దక్షిణ సావోనియా",
+   "నార్త్ కరేలియా",
+   "పాయిజాన్ టావాస్టియా",
+   "పిర్కన్మా",
+   "ఫిన్లాండ్ ప్రాపర్",
+   "యూసిమా",
+   "సాటుకుంట",
+   "సెంట్రల్ ఫిన్లాండ్",
+   "సెంట్రల్్ ఓస్ట్రోబోతినా"
+  ],
+  "tg": [
+   "Аланд",
+   "Конто-Ҳоме",
+   "Сатакунта",
+   "Уусимаа"
+  ],
+  "th": [
+   "คาเรเลีย",
+   "ซาตาคุนคา",
+   "ทาวาสเทีย โพรเพอ",
+   "นอร์ทเทิร์น ออสโทรบอทเนีย",
+   "นอร์ทแคร์เรีย",
+   "นอร์เทิร์นซาโวเนีย",
+   "ยูยูสิม่า",
+   "หมู่เกาะโอลันด์",
+   "เซนทรัล ฟินแลนด์",
+   "เซาร์เทิร์น ซาโวเนีย",
+   "เซาเทิร์น ออสโตรบอธเนีย",
+   "เซ็นทรัลออสโตรบอสเนีย",
+   "เพอคานมา",
+   "ไคนูน์",
+   "ไคเมนลาค์โซ",
+   "ไปจานนี ทาวาสเทีย"
+  ],
+  "tl": [
+   "Kapuluan ng Åland"
+  ],
+  "tr": [
+   "Güney Karelya",
+   "Güney Ostrobothnia",
+   "Güney Savonya",
+   "Güneybatı Finlandiya",
+   "Kainuu",
+   "Kuzey Karelya",
+   "Kuzey Ostrobothnia",
+   "Kuzey Savonya",
+   "Kymenlaakso",
+   "Lappi",
+   "Orta Finlandiya",
+   "Orta Ostrobothnia",
+   "Ostrobothnia",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Tavastia Proper",
+   "Uusimaa",
+   "Åland"
+  ],
+  "tt": [
+   "Аланд утраулары",
+   "Канта-Һәме",
+   "Көньяк Карелия",
+   "Үзәк Остроботния",
+   "Үзәк Финляндия"
+  ],
+  "uk": [
+   "Аландські острови",
+   "Кайнуу",
+   "Канта-Гяме",
+   "Кюменлааксо",
+   "Лапландія",
+   "Пог'янмаа",
+   "Пяйят-Гяме",
+   "Південна Карелія",
+   "Південна Пог'янмаа",
+   "Південна Савонія",
+   "Південно-Західна Фінляндія",
+   "Північна Карелія",
+   "Північна Пог'янмаа",
+   "Північна Савонія",
+   "Пірканмаа",
+   "Сатакунта",
+   "Уусімаа",
+   "Центральна Пог'янмаа",
+   "Центральна Фінляндія"
+  ],
+  "ur": [
+   "اوستروبوثنیہ",
+   "تاواستیا پروپر",
+   "جزائر ایلانڈ",
+   "جنوب مغربی فن لینڈ",
+   "جنوبی اوستروبوثنیہ",
+   "جنوبی کاریلیا",
+   "ساتاکونتا",
+   "سدرن ساوونیا",
+   "شمالی اوستروبوثنیہ",
+   "شمالی ساوونیا",
+   "شمالی کاریلیا",
+   "لاپلند",
+   "وسطی اوستروبوثنیہ",
+   "وسطی فن لینڈ",
+   "وسیما",
+   "پائینے تاواستیا",
+   "پیرکانما",
+   "کاینو",
+   "کومنلاکسو"
+  ],
+  "uz": [
+   "Aland orollari"
+  ],
+  "vi": [
+   "Bắc Karelia",
+   "Finland Proper",
+   "Kainuu",
+   "Kymenlaakso",
+   "Lapland",
+   "Miền Trung Ostrobothnia",
+   "Miền Trung Phần Lan",
+   "Nam Karelia",
+   "Nam Savo",
+   "Ostrobothnia",
+   "Phía Bắc Ostrobothnia",
+   "Phía Bắc Savonia",
+   "Phía Nam Ostrobothnia",
+   "Pirkanmaa",
+   "Päijänne Tavastia",
+   "Satakunta",
+   "Tavastia Proper",
+   "Uusimaa",
+   "Åland"
+  ],
+  "yo": [
+   "Àwọn Erékùṣù Åland"
+  ],
+  "zh": [
+   "中波赫扬马区",
+   "中芬蘭區",
+   "凯努区",
+   "凱努區",
+   "北卡累利阿区",
+   "北卡累利阿區",
+   "北波赫扬马区",
+   "北波赫揚馬區",
+   "北萨沃区",
+   "南卡累利阿区",
+   "南卡累利阿區",
+   "南波赫扬马区",
+   "南萨沃区",
+   "坎塔海梅区",
+   "坎塔海梅區",
+   "奥兰",
+   "奧蘭",
+   "屈米河谷区",
+   "拉普蘭區",
+   "新地区",
+   "波赫扬马区",
+   "派耶特海梅区",
+   "派耶特海梅區",
+   "皮尔坎马区",
+   "芬兰本部区",
+   "芬蘭本部區",
+   "萨塔昆塔区",
+   "薩塔昆塔區"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Espoo",
+   "Helsinki",
+   "Joensuu",
+   "Jyväskylä",
+   "Kuopio",
+   "Lahti",
+   "Oulu",
+   "Rauma",
+   "Rovaniemi",
+   "Tampere",
+   "Turku",
+   "Vantaa"
+  ],
+  "am": [
+   "ሄልሲንኪ",
+   "ቱርኩ",
+   "ታምፔር"
+  ],
+  "ar": [
+   "أولو",
+   "إسبو",
+   "بوري",
+   "تامبيري",
+   "توركو",
+   "راوما",
+   "روفانييمي",
+   "سالو",
+   "سينايوكي",
+   "فآسا",
+   "فانتا",
+   "كآرينا",
+   "كايآني",
+   "كناسألا",
+   "كوتكا",
+   "كوفولا",
+   "كوكولا",
+   "كووبيو",
+   "كيرافا",
+   "لابينرنتا",
+   "لاهتي",
+   "لوهيا",
+   "ميكيلي",
+   "نوكيا",
+   "هامينلينا",
+   "هلسنكي",
+   "هوفينكا",
+   "يارفنبا",
+   "يوفاسكولا",
+   "يوينسو"
+  ],
+  "ay": [
+   "Helsinki",
+   "Joensuu",
+   "Kuopio",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Tampere",
+   "Turku"
+  ],
+  "az": [
+   "Espoo",
+   "Helsinki",
+   "Kotka",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Oulu",
+   "Tampere",
+   "Turku",
+   "Vantaa",
+   "Yüvəskülə"
+  ],
+  "be": [
+   "Ёэнсу",
+   "Ванта",
+   "Васа",
+   "Каарына",
+   "Кангасала",
+   "Каяні",
+   "Керава",
+   "Кокала",
+   "Котка",
+   "Коўвала",
+   "Куапіа",
+   "Лапеэнранта",
+   "Лахты",
+   "Лох’я",
+   "Мікелі",
+   "Нокія",
+   "Оўлу",
+   "Поры",
+   "Раўма",
+   "Рованіемі",
+   "Сала",
+   "Сейняёкі",
+   "Тамперэ",
+   "Турку",
+   "Хельсінкі",
+   "Хювінкя",
+   "Хяменліна",
+   "Эспаа",
+   "Ювяскюля",
+   "Ярвенпяа"
+  ],
+  "bg": [
+   "Вантаа",
+   "Еспоо",
+   "Йоенсуу",
+   "Керава",
+   "Котка",
+   "Куопио",
+   "Лапеенранта",
+   "Лахти",
+   "Микели",
+   "Оулу",
+   "Пори",
+   "Рованиеми",
+   "Сало",
+   "Сейняйоки",
+   "Тампере",
+   "Турку",
+   "Хелзинки",
+   "Ювяскюля"
+  ],
+  "bn": [
+   "ইয়োয়েনসু",
+   "ইয়্যভ্যাস্ক্যল্যা",
+   "এস্পো",
+   "ওউলু",
+   "কুওপিও",
+   "কোউভোলা",
+   "টুর্কু",
+   "তামপেরে",
+   "নোকিয়া, ফিনল্যান্ড",
+   "পোরি",
+   "ভানতা",
+   "ভাসা",
+   "রোভানিয়েমি",
+   "লাপ্পেনরান্তা",
+   "লাহতি",
+   "সেইন্যাইয়োকি",
+   "হেলসিঙ্কি",
+   "হ্যামেনলিন্না"
+  ],
+  "bo": [
+   "ཧེལ་སིན་ཀི།"
+  ],
+  "bs": [
+   "Espoo",
+   "Helsinki",
+   "Jyväskylä",
+   "Kuopio",
+   "Lahti",
+   "Oulu",
+   "Tampere",
+   "Turku",
+   "Vantaa"
+  ],
+  "ca": [
+   "Espoo",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Hèlsinki",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "ckb": [
+   "تامپێرێ",
+   "تورکو",
+   "ھێلسینکی"
+  ],
+  "cs": [
+   "Espoo",
+   "Helsinky",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "cy": [
+   "Helsinki",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa"
+  ],
+  "da": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinge",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Kajaani",
+   "Kangasala",
+   "Kervo",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lojo",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Raumo",
+   "Rovaniemi",
+   "S:t Karins",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Träskända",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "de": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "el": [
+   "Έσποο",
+   "Όουλου",
+   "Βάασα",
+   "Βάνταα",
+   "Γιουβάσκουλα",
+   "Γιόενσουου",
+   "Ελσίνκι",
+   "Κάγιανι",
+   "Κέραβα",
+   "Κανγκασαλά",
+   "Κουόπιο",
+   "Κούβολα",
+   "Κόκκολα",
+   "Κότκα",
+   "Λάχτι",
+   "Λαππεενράντα",
+   "Λόχγια",
+   "Μίκκελι",
+   "Πόρι",
+   "Ράουμα",
+   "Ροβανιέμι",
+   "Σάλο",
+   "Σεϊναγιόκι",
+   "Τάμπερε",
+   "Τούρκου",
+   "Χάμεενλινα"
+  ],
+  "en": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "eo": [
+   "Espoo",
+   "Helsinko",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Raŭmo",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "es": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "et": [
+   "Espoo",
+   "Helsingi",
+   "Hyvinkää linn",
+   "Hämeenlinna",
+   "Joensuu linn",
+   "Jyväskylä linn",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani linn",
+   "Kangasala vald",
+   "Kerava",
+   "Kokkola linn",
+   "Kotka linn",
+   "Kouvola",
+   "Kuopio linn",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja linn",
+   "Mikkeli linn",
+   "Nokia",
+   "Oulu linn",
+   "Pori",
+   "Rauma linn",
+   "Rovaniemi linn",
+   "Salo linn",
+   "Seinäjoki linn",
+   "Tampere",
+   "Turu",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "eu": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Kajaani",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "fa": [
+   "اسپو",
+   "اولو، فنلاند",
+   "تامپری",
+   "تورکو",
+   "راوما",
+   "رووانیمی",
+   "سالو، فنلاند",
+   "سینایوکی",
+   "لاختی",
+   "لاپرنتا",
+   "لوهیا",
+   "میکلی",
+   "نوکیا، فنلاند",
+   "هامنلینا",
+   "هلسینکی",
+   "هیوینکا",
+   "واسا",
+   "وانتا",
+   "پوری",
+   "کارینا",
+   "کانگاس‌آلا",
+   "کایانی",
+   "کراوا",
+   "کوتکا",
+   "کوولا",
+   "کووپیو",
+   "کوکولا",
+   "یارونپا",
+   "یوئنسو",
+   "ییواسکیلا"
+  ],
+  "fi": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "fj": [
+   "Espoo",
+   "Helsinki",
+   "Joensuu",
+   "Jyväskylä",
+   "Kuopio",
+   "Oulu",
+   "Tampere",
+   "Turku",
+   "Vantaa"
+  ],
+  "fo": [
+   "Helsinki",
+   "Jyväskylä",
+   "Kuopio",
+   "Tampere",
+   "Åbo"
+  ],
+  "fr": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "ga": [
+   "Espoo",
+   "Heilsincí",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Túrcú",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "gl": [
+   "Espoo",
+   "Helsinqui",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "gn": [
+   "Helisingi"
+  ],
+  "gu": [
+   "એસ્પૂ",
+   "ઔલૂ",
+   "કૂઓપિયો",
+   "કૌવોલા",
+   "જોયેનસુ",
+   "જ્યાવાસ્કાયલા",
+   "ટેમ્પેરે",
+   "તુર્કુ",
+   "પોરી",
+   "લાટી",
+   "લેપિન્રાંટા",
+   "વાન્ટા",
+   "વાસા",
+   "સેનાજોકી",
+   "હેમિનલિના",
+   "હેલસિંકી"
+  ],
+  "ha": [
+   "Helsinki",
+   "Jyväskylä",
+   "Kuopio",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Tampere",
+   "Turku",
+   "Vaasa"
+  ],
+  "he": [
+   "אואולו",
+   "אספו",
+   "היווינקה",
+   "הלסינקי",
+   "המנלינה",
+   "ואסה",
+   "ונטה",
+   "טורקו",
+   "טמפרה",
+   "יואנסו",
+   "ייבסקילה",
+   "לאהטי",
+   "לאפנראנטה",
+   "לויה",
+   "מיקלי",
+   "נוקיה",
+   "סאלו",
+   "סייניוקי",
+   "פורי",
+   "קאיאני",
+   "קארינה",
+   "קואופיו",
+   "קובולה",
+   "קוטקה",
+   "קוקולה",
+   "קרווה",
+   "ראומה",
+   "רובניימי"
+  ],
+  "hi": [
+   "एस्पो",
+   "औलू",
+   "कांगासाला",
+   "काजानी",
+   "कारीना",
+   "कुओपिओ",
+   "केरावा",
+   "कोक्कोला",
+   "कोत्का",
+   "कौवोला",
+   "टुरकु",
+   "टेम्पेरे",
+   "नोकिया",
+   "पोरी",
+   "मिक्केली",
+   "यार्वेनपा",
+   "युवैस्कुलै",
+   "योएनसू",
+   "राउमा",
+   "रोवानिएमी",
+   "लाप्पेनरांता",
+   "लाह्ति",
+   "लोहा",
+   "वांटा",
+   "वासा",
+   "सालो",
+   "सिनाजोकी",
+   "हेलसिंकी",
+   "हैमेनलिन्ना",
+   "ह्यविंकाä"
+  ],
+  "hr": [
+   "Espoo",
+   "Helsinki",
+   "Jyväskylä",
+   "Kuopio",
+   "Lahti",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Tampere",
+   "Turku",
+   "Vaasa"
+  ],
+  "ht": [
+   "Oulu",
+   "Tampere",
+   "Èlzinki"
+  ],
+  "hu": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "hy": [
+   "Էսպոո",
+   "Լահթի",
+   "Լապենրանտա",
+   "Կայաանի",
+   "Կերավա",
+   "Կոկկոլա",
+   "Կոտկա",
+   "Կուոպիո",
+   "Հելսինկի",
+   "Հյամեէնլիննա",
+   "Միկկելի",
+   "Յարվենպյաա",
+   "Յոենսուու",
+   "Յուվյասկյուլյա",
+   "Նոկիա",
+   "Պոռի",
+   "Ռովանիեմի",
+   "Սալո",
+   "Վաասա",
+   "Վանտաա",
+   "Տամպերե",
+   "Տուրկու",
+   "Օուլու"
+  ],
+  "id": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kajaani",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "ig": [
+   "Helsinki"
+  ],
+  "is": [
+   "Espoo",
+   "Helsinki",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Vantaa",
+   "Vasa",
+   "Åbo"
+  ],
+  "it": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "ja": [
+   "エスポー",
+   "オウル",
+   "カヤーニ",
+   "カンガサラ",
+   "カーリナ",
+   "クオピオ",
+   "ケラヴァ",
+   "コウヴォラ",
+   "コッコラ",
+   "コトカ",
+   "サロ",
+   "セイナヨキ",
+   "タンペレ",
+   "トゥルク",
+   "ノキア",
+   "ハメーンリンナ",
+   "ヒュヴィンカー",
+   "ヘルシンキ",
+   "ポリ",
+   "ミッケリ",
+   "ヤルヴェンパー",
+   "ユヴァスキュラ",
+   "ヨエンスー",
+   "ラウマ",
+   "ラッペーンランタ",
+   "ラハティ",
+   "ロホヤ",
+   "ロヴァニエミ",
+   "ヴァンター",
+   "ヴァーサ"
+  ],
+  "ka": [
+   "ესპოო",
+   "ვაალა",
+   "ვანტაა",
+   "იარვენპია",
+   "იოენსუუ",
+   "კაიაანი",
+   "კანგასალა",
+   "კოტკა",
+   "კუოპიო",
+   "ლაპეენრანტა",
+   "ლაჰტი",
+   "მიკელი",
+   "ნოკია",
+   "ოულუ",
+   "პორი",
+   "როვანიემი",
+   "სალა",
+   "სეინიაიოკი",
+   "ტამპერე",
+   "ტურკუ",
+   "ჰელსინკი"
+  ],
+  "kk": [
+   "Йүвәскүлә",
+   "Турку",
+   "Хельсинки"
+  ],
+  "kl": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "kn": [
+   "ಎಸ್ಪೂ",
+   "ಔಲು",
+   "ಕೋವ್ವೊಲಾ",
+   "ಕ್ಯುಓಪಿಯೋ",
+   "ಜಯ್ವಾಸ್ಕೈಲ",
+   "ಜೋಎನ್ಸೂಯು",
+   "ಟಮ್ಪೆರೆ",
+   "ತುರ್ಕು",
+   "ಪೋರಿ",
+   "ಲಾಹ್ಟಿ",
+   "ಲ್ಯಾಪ್ ಪೀ ನ್ ರಾಂ ಟ",
+   "ವಂಟಾ",
+   "ವಾಸಾ",
+   "ಸೇನಾಜೋಕಿ",
+   "ಹೆಲ್ಸಿಂಕಿ",
+   "ಹೇಮೀನ್ಲಿನ್ನ"
+  ],
+  "ko": [
+   "노키아",
+   "라우마",
+   "라펜란타",
+   "라흐티",
+   "로바니에미",
+   "로흐야",
+   "미켈리",
+   "바사",
+   "반타",
+   "살로",
+   "세이네요키",
+   "야르벤파",
+   "에스포",
+   "오울루",
+   "요엔수",
+   "이위베스퀼레",
+   "카리나",
+   "카야니",
+   "케라바",
+   "코우볼라",
+   "코콜라",
+   "코트카",
+   "쿠오피오",
+   "탐페레",
+   "투르쿠",
+   "포리",
+   "헤멘린나",
+   "헬싱키",
+   "휘빈캐"
+  ],
+  "ku": [
+   "Espoo",
+   "Helsînkî",
+   "Kuopio",
+   "Tampere",
+   "Vaasa"
+  ],
+  "ky": [
+   "Вантаа",
+   "Йүвяскүля",
+   "Хельсинки"
+  ],
+  "lb": [
+   "Espoo",
+   "Helsinki",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Kajaani",
+   "Kokkola",
+   "Kotka",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Mikkeli",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "lo": [
+   "ເຮວຊິນກິ"
+  ],
+  "lt": [
+   "Espas",
+   "Helsinkis",
+   "Hemenlina",
+   "Hiuvinkė",
+   "Jervenpė",
+   "Joensū",
+   "Juveskiulė",
+   "Kajanis",
+   "Kangasala",
+   "Karina",
+   "Kerava",
+   "Kokola",
+   "Kotka",
+   "Kouvola",
+   "Kuopijas",
+   "Lahtis",
+   "Lapenranta",
+   "Lohja",
+   "Mikelis",
+   "Nokija",
+   "Oulu",
+   "Poris",
+   "Rauma",
+   "Rovaniemis",
+   "Salo",
+   "Seinejokis",
+   "Tamperė",
+   "Turku",
+   "Vanta",
+   "Vasa"
+  ],
+  "lv": [
+   "Espo",
+   "Hamēnlinna",
+   "Helsinki",
+   "Hivinkē",
+   "Jiveskile",
+   "Joensū",
+   "Kajāni",
+   "Karina",
+   "Kokola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lapēnranta",
+   "Lohja",
+   "Mikeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinajoki",
+   "Tampere",
+   "Turku",
+   "Vantā",
+   "Vāsa"
+  ],
+  "mg": [
+   "Helsinki"
+  ],
+  "mi": [
+   "Espoo",
+   "Herehingiki",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "mk": [
+   "Јивескиле",
+   "Ванта",
+   "Васа",
+   "Еспо",
+   "Кангасала",
+   "Лахти",
+   "Оулу",
+   "Пори",
+   "Тампере",
+   "Турку",
+   "Хелсинки",
+   "Хеменлина"
+  ],
+  "ml": [
+   "ഹെൽസിങ്കി"
+  ],
+  "mn": [
+   "Вааса",
+   "Вантаа",
+   "Котка",
+   "Куопио",
+   "Лахти",
+   "Оулу",
+   "Пори",
+   "Рованиеми",
+   "Тампере",
+   "Турку",
+   "Хельсинки",
+   "Эспоо",
+   "Ювяскюля"
+  ],
+  "mr": [
+   "एस्पो",
+   "ओउलू",
+   "कौवोला",
+   "क्यूआपियो",
+   "जोएनसूयू",
+   "ज्यावस्कायला",
+   "तांपेरे",
+   "तुर्कू",
+   "पोरी",
+   "लाटी",
+   "लॅपिनरांटा",
+   "वासा",
+   "व्हंटा",
+   "सेनाजोकी",
+   "हेमिनलिंना",
+   "हेलसिंकी"
+  ],
+  "ms": [
+   "Espoo",
+   "Hameenlinna",
+   "Helsinki",
+   "Joensuu",
+   "Jyväskylä",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Mikkeli",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Seinajoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "mt": [
+   "Espoo",
+   "Jyväskylä",
+   "Kotka",
+   "Kuopio",
+   "Lahti",
+   "Mikkeli",
+   "Pori",
+   "Tampere",
+   "Turku",
+   "Ħelsinki"
+  ],
+  "my": [
+   "တားကူးမြို့",
+   "ယူဗာစကူးလားမြို့",
+   "ဟယ်လ်ဆင်ကီမြို့"
+  ],
+  "nb": [
+   "Björneborg",
+   "Esbo",
+   "Helsingfors",
+   "Hyvinge",
+   "Joensuu",
+   "Jyväskylä",
+   "Kajana",
+   "Kangasala",
+   "Karleby",
+   "Kervo",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahtis",
+   "Lojo",
+   "Nokia",
+   "Raumo",
+   "Rovaniemi",
+   "S:t Michel",
+   "Salo",
+   "Seinäjoki",
+   "Sːt Karins",
+   "Tammerfors",
+   "Tavastehus",
+   "Träskända",
+   "Uleåborg",
+   "Vanda",
+   "Vasa",
+   "Villmanstrand",
+   "Åbo"
+  ],
+  "ne": [
+   "कुओपियो",
+   "टुर्कु",
+   "ताम्पेरे",
+   "हेल्सिन्की"
+  ],
+  "nl": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "om": [
+   "Helsinki",
+   "Tampere"
+  ],
+  "pa": [
+   "ਹੈਲਸਿੰਕੀ"
+  ],
+  "pl": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "ps": [
+   "هیلسنکي"
+  ],
+  "pt": [
+   "Espoo",
+   "Helsinque",
+   "Helsínquia",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "qu": [
+   "Espoo",
+   "Helsinki",
+   "Kuopio",
+   "Lahti",
+   "Oulu",
+   "Tampere",
+   "Turku",
+   "Vantaa"
+  ],
+  "rn": [
+   "Helsinki",
+   "Tampere"
+  ],
+  "ro": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "ru": [
+   "Вааса",
+   "Вантаа",
+   "Йоэнсуу",
+   "Йювяскюля",
+   "Каарина",
+   "Кангасала",
+   "Каяани",
+   "Керава",
+   "Коккола",
+   "Котка",
+   "Коувола",
+   "Куопио",
+   "Лаппеэнранта",
+   "Лахти",
+   "Лохья",
+   "Миккели",
+   "Нокиа",
+   "Оулу",
+   "Пори",
+   "Раума",
+   "Рованиеми",
+   "Сало",
+   "Сейняйоки",
+   "Тампере",
+   "Турку",
+   "Хельсинки",
+   "Хювинкяа",
+   "Хямеэнлинна",
+   "Эспоо",
+   "Ярвенпяа"
+  ],
+  "rw": [
+   "Helsinki"
+  ],
+  "sd": [
+   "هلسنڪي",
+   "ھئمين لينا"
+  ],
+  "si": [
+   "එස්පූ",
+   "ඕලු",
+   "කොවෝලා",
+   "කෝපියෝ",
+   "ජිවාස්කයිලා",
+   "ජෝසෙන්සු",
+   "ටම්පෙරේ",
+   "ටර්කු",
+   "නොකියා නගරය",
+   "පෝරි",
+   "ලහ්ටි",
+   "ලැපීන් රන්ටා",
+   "වන්ටා",
+   "වාසා",
+   "සියෙනාජෝකි",
+   "හාමින්ලින්නා",
+   "හෙල්සින්කි"
+  ],
+  "sk": [
+   "Espoo",
+   "Helsinki",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kokkola",
+   "Kotka",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rovaniemi",
+   "Salo",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "sl": [
+   "Espoo",
+   "Helsinki",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kajaani",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "sn": [
+   "Helsinki"
+  ],
+  "so": [
+   "Helsinki",
+   "Salo"
+  ],
+  "sq": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "sr": [
+   "Јервенпе",
+   "Јивескиле",
+   "Јоенсу",
+   "Ванта",
+   "Васа",
+   "Еспо",
+   "Кангасала",
+   "Карина",
+   "Кајани",
+   "Керава",
+   "Кокола",
+   "Котка",
+   "Коувола",
+   "Куопио",
+   "Лапенранта",
+   "Лахти",
+   "Лохја",
+   "Микели",
+   "Нокија",
+   "Оулу",
+   "Пори",
+   "Раума",
+   "Рованијеми",
+   "Сало",
+   "Сејнејоки",
+   "Тампере",
+   "Турку",
+   "Хелсинки",
+   "Хеменлина",
+   "Хивинке"
+  ],
+  "st": [
+   "Helsinki",
+   "Kuopio",
+   "Oulu",
+   "Tampere",
+   "Turku"
+  ],
+  "sv": [
+   "Björneborg",
+   "Esbo",
+   "Helsingfors",
+   "Hyvinge",
+   "Joensuu",
+   "Jyväskylä",
+   "Kajana",
+   "Kangasala",
+   "Karleby",
+   "Kervo",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahtis",
+   "Lojo",
+   "Nokia",
+   "Raumo",
+   "Rovaniemi",
+   "S:t Karins",
+   "S:t Michel",
+   "Salo",
+   "Seinäjoki",
+   "Tammerfors",
+   "Tavastehus",
+   "Träskända",
+   "Uleåborg",
+   "Vanda",
+   "Vasa",
+   "Villmanstrand",
+   "Åbo"
+  ],
+  "sw": [
+   "Helsinki",
+   "Kouvola",
+   "Kuopio",
+   "Tampere",
+   "Turku"
+  ],
+  "ta": [
+   "ஓலு",
+   "காவோளா",
+   "குஆபிஓ",
+   "சேய்நாஜோகி",
+   "ஜய்வசக்கயிலா",
+   "ஜோஹென்ஸு",
+   "ட்டம்ப்ரேய",
+   "துர்க்கு",
+   "பொறி",
+   "யெஸ்ப்பூ",
+   "லாடி",
+   "லாப்பீன்லேண்ட்டா",
+   "வாசா",
+   "வாண்டா",
+   "ஹமீன்லின்னா",
+   "ஹெல்சின்கி"
+  ],
+  "te": [
+   "ఎస్పో",
+   "ఔలు",
+   "కుయోపీయో",
+   "కౌవోల",
+   "జివైస్కల",
+   "జొఎన్సు",
+   "టాంపెరె",
+   "టూర్కూ",
+   "పోరీ",
+   "లప్పీంరంత",
+   "లాహ్తి",
+   "వాంటా",
+   "వాసా",
+   "సైనజోకి",
+   "హామీన్లైనా",
+   "హెల్సింకీ"
+  ],
+  "tg": [
+   "Вааса",
+   "Порӣ",
+   "Сало",
+   "Тампере",
+   "Ҳелсинкӣ"
+  ],
+  "th": [
+   "กอตกา",
+   "กัวปิโอ",
+   "คูโวลา",
+   "ตัมเปเร",
+   "ตุรกุ",
+   "มิกเกลี",
+   "ยือแว็สกือแล",
+   "ลัปเปนรันตา",
+   "ลาห์ตี",
+   "วันตา",
+   "วาซา",
+   "ฮามีนลีนน่า",
+   "ฮือวินกา",
+   "เซย์นาโจคิ",
+   "เอ็สโป",
+   "เฮลซิงกิ",
+   "โจเอินซู",
+   "โปรี",
+   "โรวานิเยมี",
+   "โอวลุ"
+  ],
+  "tk": [
+   "Helsinki",
+   "Kuopio",
+   "Lappeenranta",
+   "Tampere",
+   "Turku"
+  ],
+  "tl": [
+   "Hyvinge",
+   "Lungsod ng Helsinki"
+  ],
+  "to": [
+   "Helesingikī"
+  ],
+  "tr": [
+   "Espoo",
+   "Helsinki",
+   "Hyvinkää",
+   "Hämeenlinna",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kangasala",
+   "Kerava",
+   "Kokkola",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "tt": [
+   "Вааса",
+   "Вантаа",
+   "Йоэнсуу",
+   "Йювяскюля",
+   "Котка",
+   "Коувола",
+   "Куопио",
+   "Лаппеэнранта",
+   "Лаһти",
+   "Миккели",
+   "Оулу",
+   "Пори",
+   "Рованиеми",
+   "Сейнәйоки",
+   "Тампере",
+   "Турку",
+   "Эспоо",
+   "Ярвенпәә",
+   "Һелсинки",
+   "Һәмеэнлинна"
+  ],
+  "ug": [
+   "Xélsinki"
+  ],
+  "uk": [
+   "Вааса",
+   "Вантаа",
+   "Гельсінкі",
+   "Гювінкяа",
+   "Еспоо",
+   "Йоенсуу",
+   "Кааріна",
+   "Канґасала",
+   "Каяані",
+   "Керава",
+   "Коккола",
+   "Котка",
+   "Коувола",
+   "Куопіо",
+   "Лаппеенранта",
+   "Лахті",
+   "Лог'я",
+   "Міккелі",
+   "Нокіа",
+   "Оулу",
+   "Порі",
+   "Раума",
+   "Рованіємі",
+   "Сало",
+   "Сейняйокі",
+   "Тампере",
+   "Турку",
+   "Х'яменлінна",
+   "Ювяскюля",
+   "Ярвенпяа"
+  ],
+  "ur": [
+   "اولُو",
+   "ایسپو",
+   "ترکو",
+   "جاروینپاا",
+   "رؤمہ",
+   "رووا نی اے می",
+   "سالو، فن لینڈ",
+   "سیئنایوکی",
+   "لاہتی",
+   "لوہ یا",
+   "لپین رنتا",
+   "میکیلی",
+   "نوکیا، فن لینڈ",
+   "وآسا",
+   "وانتا",
+   "ٹیمپیر",
+   "پوری",
+   "کارینا",
+   "کایانی",
+   "کنگاسالا",
+   "کواوپیو",
+   "کوتکا",
+   "کوولا",
+   "کوکولا",
+   "کیراوا",
+   "ہلسنکی",
+   "ہمین لننا",
+   "ہوینکا",
+   "یوئنسو",
+   "یواسکولا"
+  ],
+  "uz": [
+   "Abo",
+   "Helsinki",
+   "Joensuu",
+   "Jyvaskyla",
+   "Kokkola",
+   "Kotka",
+   "Kuopio",
+   "Laxti",
+   "Mikkeli",
+   "Rauma, Finlyandiya",
+   "Seinäjoki",
+   "Tampere"
+  ],
+  "vi": [
+   "Espoo",
+   "Hameenlinna",
+   "Helsinki",
+   "Hyvinkää",
+   "Joensuu",
+   "Jyväskylä",
+   "Järvenpää",
+   "Kaarina",
+   "Kajaani",
+   "Kerava",
+   "Kotka",
+   "Kouvola",
+   "Kuopio",
+   "Lahti",
+   "Lappeenranta",
+   "Lohja",
+   "Mikkeli",
+   "Nokia, Phần Lan",
+   "Oulu",
+   "Pori",
+   "Rauma",
+   "Rovaniemi",
+   "Salo",
+   "Seinäjoki",
+   "Tampere",
+   "Turku",
+   "Vaasa",
+   "Vantaa"
+  ],
+  "xh": [
+   "I-Helsinki",
+   "ITampere"
+  ],
+  "yo": [
+   "Helsinki",
+   "Kuopio",
+   "Tampere"
+  ],
+  "zh": [
+   "万塔",
+   "于韋斯屈萊",
+   "于韦斯屈莱",
+   "凯拉瓦",
+   "凱拉瓦",
+   "劳马",
+   "勞馬",
+   "卡亚尼",
+   "卡亞尼",
+   "卡里納",
+   "卡里纳",
+   "图尔库",
+   "圖爾庫",
+   "坦佩雷",
+   "埃斯波",
+   "塞伊奈约基",
+   "奥卢",
+   "奧盧",
+   "库奥皮奥",
+   "庫奧皮奧",
+   "康阿斯阿拉",
+   "拉彭兰塔",
+   "拉彭蘭塔",
+   "拉赫蒂",
+   "波里",
+   "洛赫亚",
+   "洛赫亞",
+   "海門林納",
+   "海门林纳",
+   "瓦萨",
+   "瓦薩",
+   "科沃拉",
+   "科特卡",
+   "科科拉",
+   "米凯利",
+   "米凱利",
+   "約恩蘇",
+   "约恩苏",
+   "罗瓦涅米",
+   "羅瓦涅米",
+   "耶尔文佩",
+   "耶爾文佩",
+   "萨洛",
+   "萬塔",
+   "薩洛",
+   "許溫凱",
+   "諾基亞",
+   "许温凯",
+   "诺基亚",
+   "赫尔辛基",
+   "赫爾辛基"
+  ],
+  "zu": [
+   "Espoo",
+   "Kuopio",
+   "Tampere",
+   "i-Helsinki"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "المحكمة الإدارية العليا الفنلندية",
+   "المحكمة العليا الفنلندية",
+   "برلمان فنلندا",
+   "بنك فنلندا",
+   "مجلس الدولة الفنلندي"
+  ],
+  "az": [
+   "Finlandiya parlamenti"
+  ],
+  "be": [
+   "Вярхоўны адміністрацыйны суд Фінляндыі",
+   "Дзяржаўны савет Фінляндыі",
+   "Эдускунта"
+  ],
+  "bs": [
+   "Banka Finske",
+   "Parlament Finske",
+   "Vlada Finske",
+   "Vrhovni sud Finske"
+  ],
+  "ca": [
+   "Banc de Finlàndia",
+   "Cort Suprema de Finlàndia",
+   "Eduskunta",
+   "govern finlandès"
+  ],
+  "cs": [
+   "Finský parlament",
+   "vláda Finska"
+  ],
+  "cy": [
+   "Llywodraeth y Ffindir",
+   "Senedd y Ffindir"
+  ],
+  "da": [
+   "Finlands Bank",
+   "Finlands regering",
+   "Finlands rigsdag"
+  ],
+  "de": [
+   "Finnisches Parlament",
+   "Oberster Gerichtshof von Finnland",
+   "Oberstes Verwaltungsgericht (Finnland)",
+   "Suomen Pankki - Finlands Bank",
+   "finnische Regierung"
+  ],
+  "el": [
+   "Κοινοβούλιο της Φινλανδίας",
+   "Κυβέρνηση της Φινλανδίας",
+   "Τράπεζα της Φινλανδίας"
+  ],
+  "en": [
+   "Bank of Finland",
+   "Finnish Government",
+   "Parliament of Finland",
+   "Supreme Administrative Court of Finland",
+   "Supreme Court of Finland"
+  ],
+  "eo": [
+   "Banko de Finnlando",
+   "Finnlanda parlamento",
+   "Plejalta Administrad-Tribunalo de Finnlando",
+   "Plejalta Kortumo de Finnlando",
+   "registaro de Finnlando"
+  ],
+  "es": [
+   "Banco de Finlandia",
+   "Corte Suprema de Finlandia",
+   "Gobierno Finlandés",
+   "Parlamento de Finlandia",
+   "Tribunal Supremo Administrativo de Finlandia"
+  ],
+  "et": [
+   "Eduskund",
+   "Soome Ülemkohus"
+  ],
+  "eu": [
+   "Eduskunta"
+  ],
+  "fa": [
+   "بانک فنلاند",
+   "دولت فنلاند",
+   "مجلس فنلاند"
+  ],
+  "fi": [
+   "Korkein hallinto-oikeus",
+   "Korkein oikeus",
+   "Suomen Pankki",
+   "Suomen valtioneuvosto",
+   "eduskunta"
+  ],
+  "fr": [
+   "Conseil d'État",
+   "Cour administrative suprême de Finlande",
+   "Cour suprême de Finlande",
+   "Eduskunta",
+   "banque de Finlande"
+  ],
+  "ga": [
+   "Ard-Chúirt Riaracháin na Fionlainne",
+   "Banc na Fionlainne",
+   "Cúirt Uachtarach na Fionlainne",
+   "Parlaimint na Fionlainne",
+   "Rialtas na Fionlainne"
+  ],
+  "gl": [
+   "Banco de Finlandia",
+   "Parlamento de Finlandia"
+  ],
+  "he": [
+   "בית המשפט העליון של פינלנד",
+   "בנק פינלנד",
+   "הפרלמנט הפיני",
+   "ממשלת פינלנד"
+  ],
+  "hi": [
+   "फ़िनलैंड सरकार"
+  ],
+  "hu": [
+   "Suomen Pankki",
+   "finn kormány"
+  ],
+  "hy": [
+   "Էդուսկունտա",
+   "Ֆինլանդիայի բանկ",
+   "Ֆինլանդիայի կառավարություն"
+  ],
+  "id": [
+   "Bank Finlandia",
+   "Parlemen Finlandia"
+  ],
+  "it": [
+   "Banca di Finlandia",
+   "Corte suprema della Finlandia",
+   "Parlamento finlandese",
+   "governo finlandese"
+  ],
+  "ja": [
+   "エドゥスクンタ",
+   "フィンランド銀行",
+   "国家評議会",
+   "最高裁判所"
+  ],
+  "ka": [
+   "ფინეთის პარლამენტი"
+  ],
+  "ko": [
+   "국가평의회",
+   "핀란드 느금마은행",
+   "핀란드 의회"
+  ],
+  "ku": [
+   "Parlamena Fînlendayê"
+  ],
+  "lb": [
+   "Suomen Pankki - Finlands Bank"
+  ],
+  "lt": [
+   "Eduskunta",
+   "Suomijos bankas"
+  ],
+  "lv": [
+   "Eduskunta"
+  ],
+  "mk": [
+   "Банка на Финска"
+  ],
+  "ms": [
+   "Eduskunta",
+   "Pemerintah Finland"
+  ],
+  "nb": [
+   "Finlands Bank",
+   "Finlands regjering",
+   "Finlands riksdag",
+   "Högsta förvaltningsdomstolen",
+   "korkein oikeus"
+  ],
+  "nl": [
+   "Bank van Finland",
+   "Eduskunta",
+   "Finse regering",
+   "Hooggerechtshof van Finland"
+  ],
+  "pa": [
+   "ਫਿਨਲੈਂਡ ਦੀ ਸੰਸਦ"
+  ],
+  "pl": [
+   "Bank Finlandii",
+   "eduskunta"
+  ],
+  "pt": [
+   "Banco da Finlândia",
+   "Governo da Finlândia",
+   "Parlamento da Finlândia"
+  ],
+  "ro": [
+   "Banca Finlandei",
+   "Parlamentul Finlandei"
+  ],
+  "ru": [
+   "Банк Финляндии",
+   "Верховный административный суд Финляндии",
+   "Верховный суд Финляндии",
+   "Государственный совет Финляндии",
+   "Эдускунта"
+  ],
+  "sk": [
+   "Fínska banka"
+  ],
+  "sl": [
+   "Banka Finske",
+   "Finska vlada",
+   "parlament Finske"
+  ],
+  "sq": [
+   "Qeveria e Finlandës"
+  ],
+  "sr": [
+   "Банка Финске",
+   "Врховни суд Финске",
+   "Државни савјет",
+   "Едускунта"
+  ],
+  "sv": [
+   "Finlands Bank",
+   "Finlands riksdag",
+   "Finlands statsråd",
+   "Högsta domstolen",
+   "högsta förvaltningsdomstolen"
+  ],
+  "th": [
+   "รัฐสภาฟินแลนด์"
+  ],
+  "tl": [
+   "Gobyerno ng Pinlandya"
+  ],
+  "tr": [
+   "Eduskunta",
+   "Finlandiya Bankası"
+  ],
+  "uk": [
+   "Банк Фінляндії",
+   "Державна рада",
+   "Едускунта"
+  ],
+  "uz": [
+   "Finlandiya banki"
+  ],
+  "vi": [
+   "Chính phủ Phần Lan",
+   "Quốc hội Phần Lan"
+  ],
+  "zh": [
+   "芬兰最高法院",
+   "芬兰最高行政法院",
+   "芬兰议会",
+   "芬蘭政府",
+   "芬蘭最高法院",
+   "芬蘭最高行政法院",
+   "芬蘭議會",
+   "芬蘭銀行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Petteri Orpo"
+  ],
+  "ar": [
+   "ألكسندر ستوب",
+   "بيتري أوربو"
+  ],
+  "az": [
+   "Aleksandr Stubb",
+   "Petteri Orpo"
+  ],
+  "be": [
+   "Александэр Стуб",
+   "Петэры Орпа"
+  ],
+  "bg": [
+   "Александер Стуб"
+  ],
+  "bn": [
+   "আলেকজান্ডার স্টাব",
+   "পেত্তেরি ওর্পো"
+  ],
+  "ca": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "ckb": [
+   "پێتێری ئۆرپۆ"
+  ],
+  "cs": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "da": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "de": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "el": [
+   "Αλεξάντερ Στουμπ",
+   "Πέτερι Όρπο"
+  ],
+  "en": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "eo": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "es": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "et": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "eu": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "fa": [
+   "الکساندر اشتوب",
+   "پتری اورپو"
+  ],
+  "fi": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "fo": [
+   "Petteri Orpo"
+  ],
+  "fr": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "ga": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "he": [
+   "אלכסנדר סטוב",
+   "פטרי אורפו"
+  ],
+  "hi": [
+   "आलेक्सांदैर स्तुब"
+  ],
+  "hu": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "hy": [
+   "Ալեքսանդր Ստուբ"
+  ],
+  "id": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "is": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "it": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "ja": [
+   "アレクサンデル・ストゥブ",
+   "ペッテリ・オルポ"
+  ],
+  "ka": [
+   "ალექსანდრ სტუბი",
+   "პეტერი ორპო"
+  ],
+  "ko": [
+   "알렉산데르 스투브",
+   "페테리 오르포"
+  ],
+  "lb": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "lt": [
+   "Alexander Stubb"
+  ],
+  "lv": [
+   "Aleksanders Stubs",
+   "Peteri Orpo"
+  ],
+  "mk": [
+   "Александар Стуб"
+  ],
+  "mn": [
+   "Александер Стубб"
+  ],
+  "ms": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "nb": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "nl": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "pl": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "pt": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "ro": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "ru": [
+   "Александр Стубб",
+   "Петтери Орпо"
+  ],
+  "sk": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "sl": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "sq": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "sr": [
+   "Александар Стуб",
+   "Петери Орпо"
+  ],
+  "sv": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "th": [
+   "อาเล็กซันเดอร์ สตึบบ์",
+   "เป็ตเตรี ออร์โป"
+  ],
+  "tr": [
+   "Alexander Stubb",
+   "Petteri Orpo"
+  ],
+  "tt": [
+   "Александр Стубб",
+   "Петтери Орпо"
+  ],
+  "uk": [
+   "Александер Стубб",
+   "Петтері Орпо"
+  ],
+  "uz": [
+   "Alexander Stubb"
+  ],
+  "vi": [
+   "Alexander Stubb"
+  ],
+  "zh": [
+   "亚历山大·斯图布",
+   "彼得里·奥尔波"
+  ]
+ }
+}

@@ -1,0 +1,1962 @@
+{
+ "code": "AD",
+ "fiche": "Q228",
+ "nom": {
+  "af": [
+   "Andorra"
+  ],
+  "am": [
+   "አንዶራ"
+  ],
+  "ar": [
+   "أندورا"
+  ],
+  "ay": [
+   "Andurra"
+  ],
+  "az": [
+   "Andorra"
+  ],
+  "be": [
+   "Андора"
+  ],
+  "bg": [
+   "Андора"
+  ],
+  "bn": [
+   "অ্যান্ডোরা"
+  ],
+  "bo": [
+   "ཨན་ཌོར་ར།"
+  ],
+  "bs": [
+   "Andora"
+  ],
+  "ca": [
+   "Andorra"
+  ],
+  "ckb": [
+   "ئەندۆرا"
+  ],
+  "cs": [
+   "Andorra"
+  ],
+  "cy": [
+   "Andorra"
+  ],
+  "da": [
+   "Andorra"
+  ],
+  "de": [
+   "Andorra"
+  ],
+  "dv": [
+   "އެންޑޯރާ"
+  ],
+  "dz": [
+   "ཨེན་ཌོ་ར"
+  ],
+  "el": [
+   "Ανδόρρα"
+  ],
+  "en": [
+   "Andorra"
+  ],
+  "eo": [
+   "Andoro"
+  ],
+  "es": [
+   "Andorra"
+  ],
+  "et": [
+   "Andorra"
+  ],
+  "eu": [
+   "Andorra"
+  ],
+  "fa": [
+   "آندورا"
+  ],
+  "fi": [
+   "Andorra"
+  ],
+  "fo": [
+   "Andorra"
+  ],
+  "fr": [
+   "Andorre"
+  ],
+  "ga": [
+   "Andóra"
+  ],
+  "gl": [
+   "Andorra"
+  ],
+  "gn": [
+   "Andorra"
+  ],
+  "gu": [
+   "એન્ડોરા"
+  ],
+  "ha": [
+   "Andorra"
+  ],
+  "he": [
+   "אנדורה"
+  ],
+  "hi": [
+   "अण्डोरा"
+  ],
+  "hr": [
+   "Andora"
+  ],
+  "ht": [
+   "Andora"
+  ],
+  "hu": [
+   "Andorra"
+  ],
+  "hy": [
+   "Անդորրա"
+  ],
+  "id": [
+   "Andorra"
+  ],
+  "ig": [
+   "Andorra"
+  ],
+  "is": [
+   "Andorra"
+  ],
+  "it": [
+   "Andorra"
+  ],
+  "ja": [
+   "アンドラ"
+  ],
+  "ka": [
+   "ანდორა"
+  ],
+  "kk": [
+   "Андорра"
+  ],
+  "kl": [
+   "Andorra"
+  ],
+  "km": [
+   "អង់ដូរ៉ា"
+  ],
+  "kn": [
+   "ಅಂಡೋರ"
+  ],
+  "ko": [
+   "안도라"
+  ],
+  "ku": [
+   "Andorra"
+  ],
+  "ky": [
+   "Андорра"
+  ],
+  "lb": [
+   "Andorra"
+  ],
+  "lo": [
+   "ປະເທດອັງໂດລາ"
+  ],
+  "lt": [
+   "Andora"
+  ],
+  "lv": [
+   "Andora"
+  ],
+  "mg": [
+   "Andora"
+  ],
+  "mi": [
+   "Ānatōra"
+  ],
+  "mk": [
+   "Андора"
+  ],
+  "ml": [
+   "അൻഡോറ"
+  ],
+  "mn": [
+   "Андорра"
+  ],
+  "mr": [
+   "अँडोरा"
+  ],
+  "ms": [
+   "Andorra"
+  ],
+  "mt": [
+   "Andorra"
+  ],
+  "my": [
+   "အင်ဒိုရာနိုင်ငံ"
+  ],
+  "nb": [
+   "Andorra"
+  ],
+  "ne": [
+   "एन्डोरा"
+  ],
+  "nl": [
+   "Andorra"
+  ],
+  "om": [
+   "Andooraa"
+  ],
+  "pa": [
+   "ਅੰਡੋਰਾ"
+  ],
+  "pl": [
+   "Andora"
+  ],
+  "ps": [
+   "اندورا"
+  ],
+  "pt": [
+   "Andorra"
+  ],
+  "qu": [
+   "Andurra"
+  ],
+  "ro": [
+   "Andorra"
+  ],
+  "ru": [
+   "Андорра"
+  ],
+  "rw": [
+   "Andora"
+  ],
+  "sd": [
+   "انڊورا"
+  ],
+  "si": [
+   "ඇන්ඩෝරා"
+  ],
+  "sk": [
+   "Andorra"
+  ],
+  "sl": [
+   "Andora"
+  ],
+  "sm": [
+   "Anatora"
+  ],
+  "sn": [
+   "Andorra"
+  ],
+  "so": [
+   "Andorra"
+  ],
+  "sq": [
+   "Andorra"
+  ],
+  "sr": [
+   "Андора"
+  ],
+  "sv": [
+   "Andorra"
+  ],
+  "sw": [
+   "Andorra"
+  ],
+  "ta": [
+   "அண்டோரா"
+  ],
+  "te": [
+   "అండొర్రా"
+  ],
+  "tg": [
+   "Андорра"
+  ],
+  "th": [
+   "ประเทศอันดอร์รา"
+  ],
+  "tk": [
+   "Andorra"
+  ],
+  "tl": [
+   "Andorra"
+  ],
+  "to": [
+   "ʻAnitola"
+  ],
+  "tr": [
+   "Andorra"
+  ],
+  "tt": [
+   "Андорра"
+  ],
+  "ug": [
+   "ئاندوررا"
+  ],
+  "uk": [
+   "Андорра"
+  ],
+  "ur": [
+   "انڈورا"
+  ],
+  "uz": [
+   "Andorra"
+  ],
+  "vi": [
+   "Andorra"
+  ],
+  "xh": [
+   "Andorra"
+  ],
+  "yo": [
+   "Àndórà"
+  ],
+  "zh": [
+   "安道尔",
+   "安道爾"
+  ],
+  "zu": [
+   "I-Andora"
+  ]
+ },
+ "variante": {
+  "bg": [
+   "Княжество Андора"
+  ],
+  "bn": [
+   "আন্দোরা"
+  ],
+  "ca": [
+   "Estat andorrà",
+   "Principat d'Andorra",
+   "Valls d'Andorra"
+  ],
+  "cs": [
+   "Andorrské knížectví"
+  ],
+  "en": [
+   "Principality of Andorra",
+   "Principality of the Valleys of Andorra"
+  ],
+  "eo": [
+   "Princlando Andoro"
+  ],
+  "es": [
+   "Principado de Andorra"
+  ],
+  "fi": [
+   "Andorran ruhtinaskunta"
+  ],
+  "fr": [
+   "Principauté d'Andorre",
+   "la Principauté d’Andorre"
+  ],
+  "gl": [
+   "Principado de Andorra",
+   "Principat d'Andorra"
+  ],
+  "gu": [
+   "પ્રિન્સિપાલિટી ઓફ એન્ડોરા"
+  ],
+  "hu": [
+   "Andorrai Fejedelemség",
+   "Andorrai Hercegség",
+   "Andorrai Völgység"
+  ],
+  "hy": [
+   "Անդորրայի հովիտ"
+  ],
+  "id": [
+   "Kepangeranan Andorra",
+   "Kepangeranan Lembah-Lembah Andorra"
+  ],
+  "ja": [
+   "アンドラ公国"
+  ],
+  "lo": [
+   "ປະເທດແອນດໍລາ"
+  ],
+  "mt": [
+   "Prinċipat ta’ Andorra"
+  ],
+  "nb": [
+   "Fyrstedømmet Andorra"
+  ],
+  "nl": [
+   "Vorstendom Andorra"
+  ],
+  "pl": [
+   "Księstwo Andory"
+  ],
+  "pt": [
+   "Principado de Andorra",
+   "Principado dos Vales de Andorra",
+   "Principat d'Andorra",
+   "ad"
+  ],
+  "ru": [
+   "Княжество Андорра"
+  ],
+  "sk": [
+   "Andorrské kniežatstvo"
+  ],
+  "sl": [
+   "Kneževina Andora",
+   "Principat d'Andorra"
+  ],
+  "sr": [
+   "Кнежевина Андора"
+  ],
+  "sv": [
+   "Furstendömet Andorra"
+  ],
+  "th": [
+   "พรินซิพาลิตีอันดอร์รา",
+   "ราชรัฐอันดอร์รา",
+   "อันดอร์รา"
+  ],
+  "zh": [
+   "安道尔公国",
+   "安道爾公國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "أندوري",
+   "أندورية",
+   "أندوريون"
+  ],
+  "bn": [
+   "অ্যান্ডোরীয়"
+  ],
+  "ca": [
+   "andorrana",
+   "andorrà"
+  ],
+  "cs": [
+   "Andořan",
+   "Andořanka"
+  ],
+  "da": [
+   "andorraner"
+  ],
+  "en": [
+   "Andorran"
+  ],
+  "eo": [
+   "Andorano"
+  ],
+  "es": [
+   "andorrana",
+   "andorrano"
+  ],
+  "fr": [
+   "Andorran",
+   "Andorrane",
+   "andorran",
+   "andorrane",
+   "andorranes",
+   "andorrans"
+  ],
+  "ga": [
+   "Andórach"
+  ],
+  "he": [
+   "אנדורי",
+   "אנדורית"
+  ],
+  "hu": [
+   "andorrai"
+  ],
+  "it": [
+   "andorrana",
+   "andorrane",
+   "andorrani",
+   "andorrano"
+  ],
+  "ja": [
+   "アンドラ人"
+  ],
+  "ko": [
+   "안도라인"
+  ],
+  "pt": [
+   "andorrano",
+   "andorrense",
+   "andorriano"
+  ],
+  "ru": [
+   "андоррец",
+   "андоррка",
+   "андоррцы"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Andorra la Vella"
+  ],
+  "am": [
+   "አንዶራ ላ ቬላ"
+  ],
+  "ar": [
+   "أندورا لا فيلا"
+  ],
+  "az": [
+   "Andorra la Vella"
+  ],
+  "be": [
+   "Андора-ла-Велья"
+  ],
+  "bg": [
+   "Андора ла Веля"
+  ],
+  "bn": [
+   "আন্দরা লা ভেলিয়া"
+  ],
+  "bo": [
+   "ཨན་ཌོར་ར་གྲོང་ཁྱེར།"
+  ],
+  "bs": [
+   "Andorra la Vella"
+  ],
+  "ca": [
+   "Andorra la Vella"
+  ],
+  "ckb": [
+   "ئەندۆرا لا ڤێلا"
+  ],
+  "cs": [
+   "Andorra la Vella"
+  ],
+  "cy": [
+   "Andorra la Vella"
+  ],
+  "da": [
+   "Andorra la Vella"
+  ],
+  "de": [
+   "Andorra la Vella"
+  ],
+  "el": [
+   "Ανδόρρα λα Βέλια"
+  ],
+  "en": [
+   "Andorra la Vella"
+  ],
+  "eo": [
+   "Andoro Malnova"
+  ],
+  "es": [
+   "Andorra la Vieja"
+  ],
+  "et": [
+   "Andorra la Vella"
+  ],
+  "eu": [
+   "Andorra la Vella"
+  ],
+  "fa": [
+   "آندورا لاولا"
+  ],
+  "fi": [
+   "Andorra la Vella"
+  ],
+  "fr": [
+   "Andorre-la-Vieille"
+  ],
+  "ga": [
+   "Andorra la Vella"
+  ],
+  "gl": [
+   "Andorra la Vella"
+  ],
+  "gu": [
+   "એન્ડોરા લા વેલ્લા"
+  ],
+  "ha": [
+   "Andorra la Vella"
+  ],
+  "he": [
+   "אנדורה לה ולה"
+  ],
+  "hi": [
+   "अण्डोरा ला वेला"
+  ],
+  "hr": [
+   "Andorra la Vella"
+  ],
+  "ht": [
+   "Andò-la-Vyèy"
+  ],
+  "hu": [
+   "Andorra la Vella"
+  ],
+  "hy": [
+   "Անդորրա լա Վելյա"
+  ],
+  "id": [
+   "Andorra la Vella"
+  ],
+  "is": [
+   "Andorra la Vella"
+  ],
+  "it": [
+   "Andorra la Vella"
+  ],
+  "ja": [
+   "アンドラ・ラ・ベリャ"
+  ],
+  "ka": [
+   "ანდორა-ლა-ველა"
+  ],
+  "kk": [
+   "Андорра-ла-Велья"
+  ],
+  "kl": [
+   "Andorra la Vella"
+  ],
+  "kn": [
+   "ಅಂಡೋರಾ ಲಾ ವೆಲ್ಲಾ"
+  ],
+  "ko": [
+   "안도라라벨랴"
+  ],
+  "ku": [
+   "Andorra la Vella"
+  ],
+  "ky": [
+   "Андорра-Ла-Вилья"
+  ],
+  "lb": [
+   "Andorra la Vella"
+  ],
+  "lt": [
+   "Andora"
+  ],
+  "lv": [
+   "Andora la Velja"
+  ],
+  "mg": [
+   "Andorra la Vella"
+  ],
+  "mi": [
+   "Andorra la Vella"
+  ],
+  "mk": [
+   "Андора ла Веља"
+  ],
+  "ml": [
+   "അൻഡോറ ല വെല്ല"
+  ],
+  "mn": [
+   "Андорра-ла-Велья"
+  ],
+  "mr": [
+   "अँडोरा ला व्हेल्या"
+  ],
+  "ms": [
+   "Andorra la Vella"
+  ],
+  "mt": [
+   "Andorra la Vella"
+  ],
+  "my": [
+   "အင်ဒိုရာလာဗီလာမြို့"
+  ],
+  "nb": [
+   "Andorra la Vella"
+  ],
+  "nl": [
+   "Andorra la Vella"
+  ],
+  "pa": [
+   "ਅੰਡੋਰਾ ਲਾ ਵੇਲਾ"
+  ],
+  "pl": [
+   "Andora"
+  ],
+  "ps": [
+   "آندورا لاولا"
+  ],
+  "pt": [
+   "Andorra-a-Velha"
+  ],
+  "qu": [
+   "Andorra la Vella"
+  ],
+  "ro": [
+   "Andorra la Vella"
+  ],
+  "ru": [
+   "Андорра-ла-Велья"
+  ],
+  "rw": [
+   "Andorra la Vella"
+  ],
+  "sd": [
+   "اينڊورا لا ويلا"
+  ],
+  "si": [
+   "ඇන්ඩෝරා ලා වෙල්ලා"
+  ],
+  "sk": [
+   "Andorra la Vella"
+  ],
+  "sl": [
+   "Andorra la Vella"
+  ],
+  "sm": [
+   "Anatora la Vela"
+  ],
+  "sn": [
+   "Andorra la Vella"
+  ],
+  "sq": [
+   "Andorra la Vella"
+  ],
+  "sr": [
+   "Андора ла Веља"
+  ],
+  "sv": [
+   "Andorra la Vella"
+  ],
+  "sw": [
+   "Andorra la Vella"
+  ],
+  "ta": [
+   "அன்டோரா லா வெல்லா"
+  ],
+  "te": [
+   "అండోరా లా వెలా"
+  ],
+  "tg": [
+   "Андорра-ла-Веля"
+  ],
+  "th": [
+   "อันดอร์ราลาเวยา"
+  ],
+  "tl": [
+   "Lungsod ng Andorra la Vella"
+  ],
+  "to": [
+   "ʻAnitola la Vela"
+  ],
+  "tr": [
+   "Andorra la Vella"
+  ],
+  "tt": [
+   "Andorra la Vella"
+  ],
+  "ug": [
+   "ئاندوررا كەنتى"
+  ],
+  "uk": [
+   "Андорра-ла-Велья"
+  ],
+  "ur": [
+   "انڈورا لا ویلا"
+  ],
+  "uz": [
+   "Andorra-la-Velya"
+  ],
+  "vi": [
+   "Andorra la Vella"
+  ],
+  "yo": [
+   "Andorra la Vella"
+  ],
+  "zh": [
+   "安道尔城",
+   "老安道爾"
+  ],
+  "zu": [
+   "i-Andorra la Vella"
+  ]
+ },
+ "region": {
+  "ar": [
+   "أندورا لا فيلا",
+   "أوردينو",
+   "إسكالديس أنجوردني",
+   "انكامب",
+   "سانت جوليا دي لوريا",
+   "كانيلو",
+   "لامسانا"
+  ],
+  "az": [
+   "Eskaldes-Enqordan",
+   "Ordino"
+  ],
+  "bg": [
+   "Енкам",
+   "Ескалдес-Енгордан",
+   "Канильо",
+   "Ла Масана",
+   "Ордино",
+   "Сан Джулия де Лория"
+  ],
+  "bn": [
+   "অর্ডিনো",
+   "একেম্প",
+   "এস্ক্যাল্ডেস-এঙ্গোরোদ",
+   "ক্যানিল্লো",
+   "লা মাসসানা",
+   "সান্ট জুলিয়া ডে লোরিয়া"
+  ],
+  "bs": [
+   "Canillo"
+  ],
+  "ca": [
+   "Andorra la Vella",
+   "Canillo",
+   "Encamp",
+   "Ordino",
+   "Sant Julià de Lòria",
+   "la Massana",
+   "les Escaldes i Engordany"
+  ],
+  "cs": [
+   "Andorra la Vella",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "da": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "de": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "el": [
+   "Ανδόρρα λα Βέλια",
+   "Ενκάμ",
+   "Εσκάλντες-Ενγκορντάνι",
+   "Κανίλιο",
+   "Λα Μασάνα",
+   "Ορντίνο",
+   "Σαντ Ζουλιά ντε Λόρια"
+  ],
+  "en": [
+   "Andorra la Vella",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "eo": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "es": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Parroquia de Andorra la Vella",
+   "San Julián de Loria"
+  ],
+  "et": [
+   "Canillo vald"
+  ],
+  "eu": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "fa": [
+   "اسکالدز-انگوردانی",
+   "انکمپ",
+   "اوردینو",
+   "سنت حولیا ده لوریا",
+   "لا ماسانا",
+   "کانیلو"
+  ],
+  "fi": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "fr": [
+   "Andorre-la-Vieille",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "gl": [
+   "Andorra la Vella",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "gu": [
+   "એન્કેમ્પ",
+   "એસ્કાલ્ડેસ-એન્ગ્રોર્ડની",
+   "ઓર્ડિનો",
+   "કેનિલો",
+   "લા માસાના",
+   "સેંત જુલિયા દે લોરીયા"
+  ],
+  "he": [
+   "אורדינו",
+   "אנקאם",
+   "אסקלדס-אנגורדני",
+   "לה מסנה",
+   "סן ג'וליה דה לוריה",
+   "קאנילו"
+  ],
+  "hi": [
+   "एन्कम्प पल्ली",
+   "एस्कल्देस-एङोर्दन्य पल्ली",
+   "ओर्दिनो पल्ली",
+   "कनिल्लो पल्ली",
+   "ला मसाना पल्ली",
+   "संत जूलिया डी लोरिया पल्ली"
+  ],
+  "hr": [
+   "Canillo",
+   "Encamp"
+  ],
+  "hu": [
+   "Andorra la Vella közösség",
+   "Canillo közösség",
+   "Encamp",
+   "Escaldes-Engordany közösség",
+   "La Massana közösség",
+   "Ordino közösség",
+   "Sant Julià de Lòria közösség"
+  ],
+  "hy": [
+   "Էնկամպ",
+   "Էսքալդես-Էնդորգան",
+   "Լա Մասսանա",
+   "Կանիլո",
+   "Սանթ Ժուլիա դե Լորիա",
+   "Օրդինո"
+  ],
+  "id": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "it": [
+   "Sant Julià de Lòria",
+   "parrocchia di Andorra la Vella",
+   "parrocchia di Canillo",
+   "parrocchia di Encamp",
+   "parrocchia di Escaldes-Engordany",
+   "parrocchia di La Massana",
+   "parrocchia di Ordino"
+  ],
+  "ja": [
+   "アンカム教区",
+   "アンドラ・ラ・ベリャ教区",
+   "エスカルデス＝エンゴルダニ教区",
+   "オルディノ教区",
+   "カニーリョ教区",
+   "サン・ジュリア・デ・ロリア教区",
+   "ラ・マサナ教区"
+  ],
+  "ka": [
+   "ენკამპი",
+   "ესკალდეს-ენგორდანი",
+   "კანილო",
+   "ლა-მასანა",
+   "ორდინო",
+   "სანტ-ჟულია-დე-ლორია"
+  ],
+  "kn": [
+   "ಆರ್ಡಿನೋ",
+   "ಎನ್ಕಾಂಪ್",
+   "ಎಸ್ಕಾಲ್ಡೆಸ್-ಎಂಗಾರ್ಡಿನಿ",
+   "ಕ್ಯಾನಿಲ್ಲೊ",
+   "ಲಾ ಮಸಾನಾ",
+   "ಸ್ಯಾಂಟ್ ಜೂಲಿಯಾ ಡೆ ಲೊರಿಯಾ"
+  ],
+  "ko": [
+   "라마사나",
+   "산줄리아데로리아",
+   "안도라라벨랴",
+   "에스칼데스엔고르단",
+   "엥캄",
+   "우르디누",
+   "카닐료"
+  ],
+  "lb": [
+   "Escaldes-Engordany",
+   "Sant Julià de Lòria"
+  ],
+  "lt": [
+   "Enkampas",
+   "Eskaldesas-Engordanias",
+   "Kaniljas",
+   "La Masana",
+   "Ordinas",
+   "Sant Chulija de Lorija"
+  ],
+  "lv": [
+   "Enkampa",
+   "Eskaldesa-Engordaņa",
+   "Kaniljo",
+   "Lamasana",
+   "Ordino",
+   "Santžulija de Lorija"
+  ],
+  "mk": [
+   "Анкам",
+   "Аскалдес-Ангурдањ",
+   "Каниљу",
+   "Ла Масана",
+   "Сан Жулија да Лорија",
+   "Урдину"
+  ],
+  "mr": [
+   "एन्कॅम्प",
+   "एस्कॅलदेस-एन्गोर्डानी",
+   "ऑर्डिनो",
+   "कॅनिलो",
+   "ला मसनाना",
+   "संत जुलिया दे लॉरीआ"
+  ],
+  "ms": [
+   "Andorra la Vella",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julia de Loria"
+  ],
+  "nb": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "nl": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Parochie Andorra la Vella",
+   "Sant Julià de Lòria"
+  ],
+  "pl": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "pt": [
+   "Andorra-a-Velha",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "ro": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "ru": [
+   "Андорра-ла-Велья",
+   "Канильо",
+   "Ла-Масана",
+   "Ордино",
+   "Сан-Джулия-де-Лория",
+   "Энкамп",
+   "Эскальдес-Энгордань"
+  ],
+  "si": [
+   "එන්කාම්ප්",
+   "එස්කල්ඩෙස්-එන්ගොර්ඩෙනි",
+   "ඔර්ඩිනෝ",
+   "කැනිලෝ",
+   "ලා මස්සනා",
+   "සැන්ට් ජුලිය ඩි ලෝරියා"
+  ],
+  "sk": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "sl": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany"
+  ],
+  "sq": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "sr": [
+   "Енкамп",
+   "Канило",
+   "Ла Масана",
+   "Ордино",
+   "Сент Ђулија де Лорија"
+  ],
+  "sv": [
+   "Andorra la Vella",
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "ta": [
+   "எஸ்கேல்ட்ஸ் -எங்கோர்தானி",
+   "ஏகாம்ப்",
+   "ஒர்டினோ",
+   "காணிலோ",
+   "சாண்ட் ஜூலியா டி லோரியா",
+   "லா மஸ்ஸனா"
+  ],
+  "te": [
+   "ఆర్డినో",
+   "ఎన్‌క్యాంప్",
+   "ఎస్కాల్డెస్-ఎంగోర్డానీ",
+   "కానిలో",
+   "లా మసానా",
+   "సంత్ జూలియా డి లోరియా"
+  ],
+  "th": [
+   "เขตกานิลยู",
+   "เขตซันฌูลิอาดาลอริอา",
+   "เขตลามาซานา",
+   "เขตอังกัม",
+   "เขตอันดอร์ราลาเวยา",
+   "เขตอัสกัลดัส–อังกูร์ดัญ",
+   "เขตอูร์ดินู"
+  ],
+  "tl": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "tr": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "uk": [
+   "Енкамп",
+   "Ескальдес-Енгордань",
+   "Канільйо",
+   "Ла-Массана",
+   "Ордіно",
+   "Сант-Жулія-де-Лорія"
+  ],
+  "ur": [
+   "اسکالدیس-انگوردانی",
+   "انکامپ",
+   "اوردینو",
+   "سانت جولیا در لوریا",
+   "لا ماسانا",
+   "کانیلو"
+  ],
+  "vi": [
+   "Canillo",
+   "Encamp",
+   "Escaldes-Engordany",
+   "La Massana",
+   "Ordino",
+   "Sant Julià de Lòria"
+  ],
+  "zh": [
+   "卡尼略",
+   "圣胡利娅-德洛里亚",
+   "埃斯卡尔德斯-恩戈尔达尼",
+   "奥尔迪诺",
+   "恩坎普",
+   "马萨纳"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Andorra la Vella"
+  ],
+  "am": [
+   "አንዶራ ላ ቬላ"
+  ],
+  "ar": [
+   "أندورا لا فيلا"
+  ],
+  "az": [
+   "Andorra la Vella"
+  ],
+  "be": [
+   "Андора-ла-Велья"
+  ],
+  "bg": [
+   "Андора ла Веля"
+  ],
+  "bn": [
+   "আন্দরা লা ভেলিয়া"
+  ],
+  "bo": [
+   "ཨན་ཌོར་ར་གྲོང་ཁྱེར།"
+  ],
+  "bs": [
+   "Andorra la Vella"
+  ],
+  "ca": [
+   "Andorra la Vella"
+  ],
+  "ckb": [
+   "ئەندۆرا لا ڤێلا"
+  ],
+  "cs": [
+   "Andorra la Vella"
+  ],
+  "cy": [
+   "Andorra la Vella"
+  ],
+  "da": [
+   "Andorra la Vella"
+  ],
+  "de": [
+   "Andorra la Vella"
+  ],
+  "el": [
+   "Ανδόρρα λα Βέλια"
+  ],
+  "en": [
+   "Andorra la Vella"
+  ],
+  "eo": [
+   "Andoro Malnova"
+  ],
+  "es": [
+   "Andorra la Vieja"
+  ],
+  "et": [
+   "Andorra la Vella"
+  ],
+  "eu": [
+   "Andorra la Vella"
+  ],
+  "fa": [
+   "آندورا لاولا"
+  ],
+  "fi": [
+   "Andorra la Vella"
+  ],
+  "fr": [
+   "Andorre-la-Vieille"
+  ],
+  "ga": [
+   "Andorra la Vella"
+  ],
+  "gl": [
+   "Andorra la Vella"
+  ],
+  "gu": [
+   "એન્ડોરા લા વેલ્લા"
+  ],
+  "ha": [
+   "Andorra la Vella"
+  ],
+  "he": [
+   "אנדורה לה ולה"
+  ],
+  "hi": [
+   "अण्डोरा ला वेला"
+  ],
+  "hr": [
+   "Andorra la Vella"
+  ],
+  "ht": [
+   "Andò-la-Vyèy"
+  ],
+  "hu": [
+   "Andorra la Vella"
+  ],
+  "hy": [
+   "Անդորրա լա Վելյա"
+  ],
+  "id": [
+   "Andorra la Vella"
+  ],
+  "is": [
+   "Andorra la Vella"
+  ],
+  "it": [
+   "Andorra la Vella"
+  ],
+  "ja": [
+   "アンドラ・ラ・ベリャ"
+  ],
+  "ka": [
+   "ანდორა-ლა-ველა"
+  ],
+  "kk": [
+   "Андорра-ла-Велья"
+  ],
+  "kl": [
+   "Andorra la Vella"
+  ],
+  "kn": [
+   "ಅಂಡೋರಾ ಲಾ ವೆಲ್ಲಾ"
+  ],
+  "ko": [
+   "안도라라벨랴"
+  ],
+  "ku": [
+   "Andorra la Vella"
+  ],
+  "ky": [
+   "Андорра-Ла-Вилья"
+  ],
+  "lb": [
+   "Andorra la Vella"
+  ],
+  "lt": [
+   "Andora"
+  ],
+  "lv": [
+   "Andora la Velja"
+  ],
+  "mg": [
+   "Andorra la Vella"
+  ],
+  "mi": [
+   "Andorra la Vella"
+  ],
+  "mk": [
+   "Андора ла Веља"
+  ],
+  "ml": [
+   "അൻഡോറ ല വെല്ല"
+  ],
+  "mn": [
+   "Андорра-ла-Велья"
+  ],
+  "mr": [
+   "अँडोरा ला व्हेल्या"
+  ],
+  "ms": [
+   "Andorra la Vella"
+  ],
+  "mt": [
+   "Andorra la Vella"
+  ],
+  "my": [
+   "အင်ဒိုရာလာဗီလာမြို့"
+  ],
+  "nb": [
+   "Andorra la Vella"
+  ],
+  "nl": [
+   "Andorra la Vella"
+  ],
+  "pa": [
+   "ਅੰਡੋਰਾ ਲਾ ਵੇਲਾ"
+  ],
+  "pl": [
+   "Andora"
+  ],
+  "ps": [
+   "آندورا لاولا"
+  ],
+  "pt": [
+   "Andorra-a-Velha"
+  ],
+  "qu": [
+   "Andorra la Vella"
+  ],
+  "ro": [
+   "Andorra la Vella"
+  ],
+  "ru": [
+   "Андорра-ла-Велья"
+  ],
+  "rw": [
+   "Andorra la Vella"
+  ],
+  "sd": [
+   "اينڊورا لا ويلا"
+  ],
+  "si": [
+   "ඇන්ඩෝරා ලා වෙල්ලා"
+  ],
+  "sk": [
+   "Andorra la Vella"
+  ],
+  "sl": [
+   "Andorra la Vella"
+  ],
+  "sm": [
+   "Anatora la Vela"
+  ],
+  "sn": [
+   "Andorra la Vella"
+  ],
+  "sq": [
+   "Andorra la Vella"
+  ],
+  "sr": [
+   "Андора ла Веља"
+  ],
+  "sv": [
+   "Andorra la Vella"
+  ],
+  "sw": [
+   "Andorra la Vella"
+  ],
+  "ta": [
+   "அன்டோரா லா வெல்லா"
+  ],
+  "te": [
+   "అండోరా లా వెలా"
+  ],
+  "tg": [
+   "Андорра-ла-Веля"
+  ],
+  "th": [
+   "อันดอร์ราลาเวยา"
+  ],
+  "tl": [
+   "Lungsod ng Andorra la Vella"
+  ],
+  "to": [
+   "ʻAnitola la Vela"
+  ],
+  "tr": [
+   "Andorra la Vella"
+  ],
+  "tt": [
+   "Andorra la Vella"
+  ],
+  "ug": [
+   "ئاندوررا كەنتى"
+  ],
+  "uk": [
+   "Андорра-ла-Велья"
+  ],
+  "ur": [
+   "انڈورا لا ویلا"
+  ],
+  "uz": [
+   "Andorra-la-Velya"
+  ],
+  "vi": [
+   "Andorra la Vella"
+  ],
+  "yo": [
+   "Andorra la Vella"
+  ],
+  "zh": [
+   "安道尔城",
+   "老安道爾"
+  ],
+  "zu": [
+   "i-Andorra la Vella"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "المجلس التنفيذي لأندورا",
+   "المجلس العام لأندورا"
+  ],
+  "be": [
+   "Генеральны Савет Андоры"
+  ],
+  "ca": [
+   "Autoritat Financera Andorrana",
+   "Consell General d'Andorra",
+   "Govern d'Andorra"
+  ],
+  "cy": [
+   "Llywodraeth Andorra",
+   "Y Cyngor Cyffredinol"
+  ],
+  "da": [
+   "Consell General"
+  ],
+  "de": [
+   "Consell General de les Valls",
+   "Govern d'Andorra"
+  ],
+  "el": [
+   "Γενικό Συμβούλιο της Ανδόρρας"
+  ],
+  "en": [
+   "Andorran Financial Authority",
+   "Executive Council of Andorra",
+   "General Council of Andorra"
+  ],
+  "eo": [
+   "kabineto de Andoro",
+   "Ĝenerala Konsilio de Andoro"
+  ],
+  "es": [
+   "Consejo General de Andorra",
+   "Gobierno de Andorra",
+   "Instituto Nacional Andorrano de Finanzas"
+  ],
+  "eu": [
+   "Andorrako Kontseilu Nagusia",
+   "Govern d'Andorra"
+  ],
+  "fa": [
+   "پارلمان آندورا"
+  ],
+  "fi": [
+   "Andorran parlamentti"
+  ],
+  "fr": [
+   "Conseil général",
+   "gouvernement d'Andorre"
+  ],
+  "ga": [
+   "Ard-Chomhairle Andóra",
+   "Comhairle Feidhmiúcháin Andóra",
+   "Údarás Airgeadais Andóra"
+  ],
+  "gl": [
+   "Consello Xeral de Andorra",
+   "Goberno de Andorra"
+  ],
+  "he": [
+   "המועצה הכללית של העמקים",
+   "המועצה המבצעת של אנדורה"
+  ],
+  "hu": [
+   "Völgyek Általános Tanácsa"
+  ],
+  "hy": [
+   "Անդորրայի ֆինանսական վարչություն"
+  ],
+  "id": [
+   "Majelis Umum Andorra"
+  ],
+  "it": [
+   "Consell General d'Andorra",
+   "Govern d'Andorra"
+  ],
+  "ja": [
+   "大評議会"
+  ],
+  "ko": [
+   "안도라 대평의회"
+  ],
+  "ms": [
+   "Majlis Umum Andorra",
+   "Pihak Berkuasa Kewangan Andorra"
+  ],
+  "nb": [
+   "Andorras regjering",
+   "Consell General"
+  ],
+  "nl": [
+   "Consell General de les Valls",
+   "Govern d'Andorra"
+  ],
+  "pl": [
+   "Rada Generalna",
+   "Rada Wykonawcza (Andora)"
+  ],
+  "pt": [
+   "Conselho Geral de Andorra",
+   "Govern d'Andorra"
+  ],
+  "ro": [
+   "Autoritatea Financiară Andorrană",
+   "Consiliul General"
+  ],
+  "ru": [
+   "Генеральный совет долин Андорры"
+  ],
+  "sk": [
+   "Andorrský finančný úrad"
+  ],
+  "sl": [
+   "Generalni svet Andore"
+  ],
+  "sv": [
+   "Andorras parlament"
+  ],
+  "tl": [
+   "Pangkalahatang Konseho ng Andorra"
+  ],
+  "tt": [
+   "Андорра финанс идарәсе",
+   "Андорра хөкүмәте",
+   "Андорра үзәннәренең генераль шурасы"
+  ],
+  "uk": [
+   "Генеральна рада долин Андорри",
+   "Уряд Андорри"
+  ],
+  "zh": [
+   "安道尔总委员会",
+   "安道尔金融管理局",
+   "安道爾政府"
+  ]
+ },
+ "dirigeant": {
+  "am": [
+   "ኤማንዌል ማክሮን"
+  ],
+  "ar": [
+   "إيمانويل ماكرون",
+   "جوزيب لويس سيرانو",
+   "كزافييه إسبوت زامورا"
+  ],
+  "az": [
+   "Emmanuel Makron",
+   "Xosep-Lyuis Serrano Pentinat",
+   "Şavyer Espot"
+  ],
+  "be": [
+   "Хаўер Эспат Самара",
+   "Эмануэль Макрон"
+  ],
+  "bg": [
+   "Еманюел Макрон",
+   "Шавиер Еспот Замора"
+  ],
+  "bn": [
+   "এমানুয়েল মাক্রোঁ"
+  ],
+  "bs": [
+   "Emmanuel Macron"
+  ],
+  "ca": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "ckb": [
+   "ئێمانوێل ماکرۆن"
+  ],
+  "cs": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "de": [
+   "Emmanuel Macron",
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "el": [
+   "Εμμανουέλ Μακρόν",
+   "Ζαβιέρ Εσπότ Ζαμόρα",
+   "Ζοζέπ Λουίς Σεράνο Πεντινάτ"
+  ],
+  "en": [
+   "Emmanuel Macron",
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "eo": [
+   "Emmanuel Macron",
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "es": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "et": [
+   "Emmanuel Macron",
+   "Xavier Espot Zamora"
+  ],
+  "eu": [
+   "Emmanuel Macron",
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "fa": [
+   "امانوئل مکرون",
+   "خاویر اسپوت زامورا"
+  ],
+  "fi": [
+   "Xavier Espot Zamora"
+  ],
+  "fo": [
+   "Emmanuel Macron"
+  ],
+  "fr": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "ga": [
+   "Xavier Espot Zamora"
+  ],
+  "gl": [
+   "Xavier Espot Zamora"
+  ],
+  "ha": [
+   "Emmanuel Macron"
+  ],
+  "he": [
+   "ז'וזפ-ליואיס סראנו פנטינאט",
+   "עמנואל מקרון",
+   "שאווייר אספוט זמורה"
+  ],
+  "hi": [
+   "एमानुएल माक्रों"
+  ],
+  "hu": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "hy": [
+   "Էմանուել Մակրոն",
+   "Քսավիեր Էսպոտ Սամորա"
+  ],
+  "id": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "it": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "ja": [
+   "エマニュエル・マクロン",
+   "シャビエル・エスポット・サモーラ"
+  ],
+  "ka": [
+   "ემანუელ მაკრონი",
+   "ჟოზეპ-ლუის სერანო პენტინატი"
+  ],
+  "kk": [
+   "Эммануэль Макрон"
+  ],
+  "km": [
+   "​អេម៉ានុយអែល ម៉ាក្រុង​"
+  ],
+  "kn": [
+   "ಇಮ್ಮಾನ್ಯುವೆಲ್ ಮಾಕ್ರೋನ್"
+  ],
+  "ko": [
+   "에마뉘엘 마크롱",
+   "자비에 에스팟 자모라"
+  ],
+  "ku": [
+   "Emmanuel Macron"
+  ],
+  "ky": [
+   "Эммануэль Макрон"
+  ],
+  "lb": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "lo": [
+   "ແອມານູເອລ ມາຄຣັອງ"
+  ],
+  "lt": [
+   "Emmanuel Macron",
+   "Josep-Lluís Serrano Pentinat"
+  ],
+  "lv": [
+   "Emanuels Makrons"
+  ],
+  "mg": [
+   "Emmanuel Macron"
+  ],
+  "mk": [
+   "Џузеп-Љуис Серано Пентинат",
+   "Емануел Макрон"
+  ],
+  "ml": [
+   "ഇമ്മാനുവൽ മാക്രോൺ"
+  ],
+  "mn": [
+   "Эммануэль Макрон"
+  ],
+  "mr": [
+   "इमॅन्युएल मॅक्राँ"
+  ],
+  "ms": [
+   "Emmanuel Macron",
+   "Xavier Espot Zamora"
+  ],
+  "mt": [
+   "Emmanuel Macron"
+  ],
+  "my": [
+   "အီမန်နျူရယ် မက်ခရွန်"
+  ],
+  "nb": [
+   "Xavier Espot"
+  ],
+  "ne": [
+   "एमानुएल म्याक्रोन"
+  ],
+  "nl": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "pa": [
+   "ਇਮੈਨੂਅਲ ਮੈਕਰੋਨ"
+  ],
+  "pl": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "ps": [
+   "اېموانوېل مکرون"
+  ],
+  "pt": [
+   "Emmanuel Macron",
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "qu": [
+   "Emmanuel Macron"
+  ],
+  "ro": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "ru": [
+   "Хосеп-Льюис Серрано Пентинат",
+   "Шавье Эспот Самора",
+   "Эмманюэль Макрон"
+  ],
+  "sk": [
+   "Xavier Espot Zamora"
+  ],
+  "sl": [
+   "Xavier Espot Zamora"
+  ],
+  "so": [
+   "Emmanuel Macron"
+  ],
+  "sq": [
+   "Xavier Espot Zamora"
+  ],
+  "sr": [
+   "Гзавијер Еспот Замора",
+   "Емануел Макрон"
+  ],
+  "sv": [
+   "Xavier Espot Zamora"
+  ],
+  "sw": [
+   "Emmanuel Macron"
+  ],
+  "ta": [
+   "இம்மானுவேல் மாக்ரோன்"
+  ],
+  "te": [
+   "ఇమ్మాన్యుయేల్ మాక్రాన్",
+   "జోసెప్-లూయిస్ సెరానో పెంటినాట్"
+  ],
+  "tg": [
+   "Эммануэл Макрон"
+  ],
+  "th": [
+   "ฌูแซ็ป-ยูอิส เซร์ราโน ปันตินัต",
+   "แอมานุแอล มาครง"
+  ],
+  "tk": [
+   "Emmanuel Makron"
+  ],
+  "tl": [
+   "Emmanuel Macron"
+  ],
+  "tr": [
+   "Josep-Lluís Serrano Pentinat",
+   "Xavier Espot Zamora"
+  ],
+  "tt": [
+   "Шавье Эспот Самора",
+   "Эммануел Макрон"
+  ],
+  "ug": [
+   "ئېممانۇئېل ماكرون"
+  ],
+  "uk": [
+   "Еммануель Макрон",
+   "Жузеп-Луїс Серрано Пентінат",
+   "Шав'є Еспот Самора"
+  ],
+  "ur": [
+   "امینیول میکخواں",
+   "جوزپ لوئیس سیرانو پینتینات"
+  ],
+  "uz": [
+   "Emmanuel Macron"
+  ],
+  "vi": [
+   "Xavier Espot Zamora"
+  ],
+  "zh": [
+   "哈維爾·埃斯波特·薩莫拉",
+   "哈维尔·埃斯波特·萨莫拉",
+   "埃马纽埃尔·马克龙",
+   "艾曼紐·馬克宏",
+   "若瑟-类斯·塞拉诺·旁尼达"
+  ],
+  "zu": [
+   "Emmanuel Macron"
+  ]
+ }
+}

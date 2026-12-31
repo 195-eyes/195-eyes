@@ -1,0 +1,4010 @@
+{
+ "code": "ZA",
+ "fiche": "Q258",
+ "nom": {
+  "af": [
+   "Suid-Afrika"
+  ],
+  "am": [
+   "ደቡብ አፍሪካ"
+  ],
+  "ar": [
+   "جنوب إفريقيا"
+  ],
+  "az": [
+   "Cənubi Afrika Respublikası"
+  ],
+  "be": [
+   "Паўднёва-Афрыканская Рэспубліка"
+  ],
+  "bg": [
+   "Република Южна Африка"
+  ],
+  "bn": [
+   "দক্ষিণ আফ্রিকা"
+  ],
+  "bo": [
+   "ལྷོ་ཨ་ཧྥེ་རི་ཁ།"
+  ],
+  "bs": [
+   "Južnoafrička Republika"
+  ],
+  "ca": [
+   "Sud-àfrica"
+  ],
+  "ckb": [
+   "ئەفریقای باشوور"
+  ],
+  "cs": [
+   "Jihoafrická republika"
+  ],
+  "cy": [
+   "De Affrica"
+  ],
+  "da": [
+   "Sydafrika"
+  ],
+  "de": [
+   "Südafrika"
+  ],
+  "dv": [
+   "ދެކުނު އެފްރިކާ"
+  ],
+  "dz": [
+   "སའུཐ་ཨཕ་རི་ཀ་"
+  ],
+  "el": [
+   "Νότια Αφρική"
+  ],
+  "en": [
+   "South Africa"
+  ],
+  "eo": [
+   "Sud-Afriko"
+  ],
+  "es": [
+   "Sudáfrica"
+  ],
+  "et": [
+   "Lõuna-Aafrika Vabariik"
+  ],
+  "eu": [
+   "Hegoafrika"
+  ],
+  "fa": [
+   "آفریقای جنوبی"
+  ],
+  "fi": [
+   "Etelä-Afrikka"
+  ],
+  "fj": [
+   "Ceva kei Aferika"
+  ],
+  "fo": [
+   "Suðurafrika"
+  ],
+  "fr": [
+   "Afrique du Sud"
+  ],
+  "ga": [
+   "an Afraic Theas"
+  ],
+  "gl": [
+   "Suráfrica"
+  ],
+  "gn": [
+   "Yvyafrika"
+  ],
+  "gu": [
+   "દક્ષિણ આફ્રિકા"
+  ],
+  "ha": [
+   "Afirka ta kudu"
+  ],
+  "he": [
+   "דרום אפריקה"
+  ],
+  "hi": [
+   "दक्षिण अफ़्रीका"
+  ],
+  "hr": [
+   "Južnoafrička Republika"
+  ],
+  "ht": [
+   "Afrik disid"
+  ],
+  "hu": [
+   "Dél-afrikai Köztársaság"
+  ],
+  "hy": [
+   "Հարավաֆրիկյան Հանրապետություն"
+  ],
+  "id": [
+   "Afrika Selatan"
+  ],
+  "ig": [
+   "South Africa"
+  ],
+  "is": [
+   "Suður-Afríka"
+  ],
+  "it": [
+   "Sudafrica"
+  ],
+  "ja": [
+   "南アフリカ共和国"
+  ],
+  "ka": [
+   "სამხრეთ აფრიკის რესპუბლიკა"
+  ],
+  "kk": [
+   "Оңтүстік Африка Республикасы"
+  ],
+  "km": [
+   "អាហ្វ្រិកខាងត្បូង"
+  ],
+  "kn": [
+   "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ"
+  ],
+  "ko": [
+   "남아프리카 공화국"
+  ],
+  "ku": [
+   "Afrîkaya Başûr"
+  ],
+  "ky": [
+   "Түштүк-Африка Республикасы"
+  ],
+  "lb": [
+   "Südafrika"
+  ],
+  "lo": [
+   "ປະເທດອາຟຣິກາໃຕ້"
+  ],
+  "lt": [
+   "Pietų Afrikos Respublika"
+  ],
+  "lv": [
+   "Dienvidāfrika"
+  ],
+  "mg": [
+   "Afrika Atsimo"
+  ],
+  "mi": [
+   "Āwherika-ki-te-tonga"
+  ],
+  "mk": [
+   "ЈАР"
+  ],
+  "ml": [
+   "ദക്ഷിണാഫ്രിക്ക"
+  ],
+  "mn": [
+   "Өмнөд Африкийн Бүгд Найрамдах Улс"
+  ],
+  "mr": [
+   "दक्षिण आफ्रिका"
+  ],
+  "ms": [
+   "Afrika Selatan"
+  ],
+  "mt": [
+   "Afrika t'Isfel"
+  ],
+  "my": [
+   "တောင်အာဖရိကနိုင်ငံ"
+  ],
+  "nb": [
+   "Sør-Afrika"
+  ],
+  "ne": [
+   "दक्षिण अफ्रिका"
+  ],
+  "nl": [
+   "Zuid-Afrika"
+  ],
+  "om": [
+   "Aafrikaa Kibbaa"
+  ],
+  "pa": [
+   "ਦੱਖਣ ਅਫ਼ਰੀਕਾ"
+  ],
+  "pl": [
+   "Południowa Afryka"
+  ],
+  "ps": [
+   "سوېلي افريقا"
+  ],
+  "pt": [
+   "África do Sul"
+  ],
+  "qu": [
+   "Urin Aphrika"
+  ],
+  "ro": [
+   "Africa de Sud"
+  ],
+  "ru": [
+   "ЮАР"
+  ],
+  "rw": [
+   "Afurika y’Epfo"
+  ],
+  "sd": [
+   "ڏکڻ آفريڪا"
+  ],
+  "si": [
+   "දකුණු අප්‍රිකාව"
+  ],
+  "sk": [
+   "Juhoafrická republika"
+  ],
+  "sl": [
+   "Južna Afrika"
+  ],
+  "sm": [
+   "Aferika i Saute"
+  ],
+  "sn": [
+   "South Africa"
+  ],
+  "so": [
+   "Koonfur Afrika"
+  ],
+  "sq": [
+   "Republika Jugafrikane"
+  ],
+  "sr": [
+   "Јужноафричка Република"
+  ],
+  "st": [
+   "Afrika Borwa"
+  ],
+  "sv": [
+   "Sydafrika"
+  ],
+  "sw": [
+   "Afrika Kusini"
+  ],
+  "ta": [
+   "தென்னாப்பிரிக்கா"
+  ],
+  "te": [
+   "దక్షిణ ఆఫ్రికా"
+  ],
+  "tg": [
+   "Африқои Ҷанубӣ"
+  ],
+  "th": [
+   "ประเทศแอฟริกาใต้"
+  ],
+  "ti": [
+   "ደቡብ ኣፍሪቃ"
+  ],
+  "tk": [
+   "Günorta Afrika Respublikasy"
+  ],
+  "tl": [
+   "Timog Aprika"
+  ],
+  "tn": [
+   "Aferika Borwa"
+  ],
+  "to": [
+   "ʻAfilika Tonga"
+  ],
+  "tr": [
+   "Güney Afrika"
+  ],
+  "tt": [
+   "Көньяк Африка Җөмһүрияте"
+  ],
+  "ug": [
+   "جەنۇبىي ئافرىقا"
+  ],
+  "uk": [
+   "Південно-Африканська Республіка"
+  ],
+  "ur": [
+   "جنوبی افریقا"
+  ],
+  "uz": [
+   "Janubiy Afrika Respublikasi"
+  ],
+  "vi": [
+   "Nam Phi"
+  ],
+  "xh": [
+   "UMzantsi Afrika"
+  ],
+  "yo": [
+   "Gúúsù Áfríkà"
+  ],
+  "zh": [
+   "南非"
+  ],
+  "zu": [
+   "IRiphabliki yaseNingizimu Afrika"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Republiek van Suid-Afrika"
+  ],
+  "am": [
+   "ደቡብ አፍሪቃ"
+  ],
+  "ar": [
+   "جنوب أفريقيا"
+  ],
+  "be": [
+   "ПАР"
+  ],
+  "bg": [
+   "РЮА",
+   "ЮАР"
+  ],
+  "bn": [
+   "দ. আফ্রিকা",
+   "দক্ষিণ আফ্রিকা প্রজাতন্ত্র"
+  ],
+  "ca": [
+   "Estat sud-africà",
+   "República de Sud-àfric",
+   "República sud-africana",
+   "Sud-Àfrica",
+   "Sudàfrica"
+  ],
+  "cs": [
+   "JAR",
+   "Jižní Afrika"
+  ],
+  "de": [
+   "Republik Südafrika",
+   "Suedafrika"
+  ],
+  "el": [
+   "Δημοκρατία της Νότιας Αφρικής"
+  ],
+  "en": [
+   "R.S.A.",
+   "RSA",
+   "Republic of South Africa",
+   "SA",
+   "zaf"
+  ],
+  "eo": [
+   "RSA",
+   "Respubliko Sud-Afriko",
+   "Respubliko Sudafriko",
+   "Sudafriko"
+  ],
+  "es": [
+   "República de Sudáfrica"
+  ],
+  "et": [
+   "LAV"
+  ],
+  "fi": [
+   "Etelä-Afrikan tasavalta"
+  ],
+  "fr": [
+   "République d’Afrique du Sud",
+   "République sud-africaine",
+   "république d’Afrique du Sud",
+   "république sud-africaine"
+  ],
+  "ga": [
+   "An Afraic Theas"
+  ],
+  "gl": [
+   "África do Sur"
+  ],
+  "id": [
+   "Afsel",
+   "Republik Afrika Selatan"
+  ],
+  "it": [
+   "Repubblica del Sudafrica",
+   "Sud Africa"
+  ],
+  "ja": [
+   "南アフリカ"
+  ],
+  "ka": [
+   "სამხრეთი აფრიკა",
+   "სარ"
+  ],
+  "ko": [
+   "남아공",
+   "남아프리카"
+  ],
+  "lv": [
+   "Dienvidāfrikas Republika",
+   "DĀR"
+  ],
+  "mk": [
+   "Јужна Африка",
+   "Јужноафриканска Република"
+  ],
+  "ml": [
+   "സൗത്ത് ആഫ്രിക്ക"
+  ],
+  "mt": [
+   "Repubblika tal-Afrika t’Isfel"
+  ],
+  "nb": [
+   "Republikken Sør-Afrika"
+  ],
+  "ne": [
+   "दक्षिण अफ्रीका"
+  ],
+  "nl": [
+   "Republiek Zuid-Afrika",
+   "ZA",
+   "ZAF",
+   "Zuid Afrika"
+  ],
+  "pa": [
+   "ਜਨੂਬ ਅਫ਼ਰੀਕਾ",
+   "ਜਨੂਬ ਅਫ੍ਰੀਕਾ",
+   "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+   "ਸਾਊਥ ਅਫਰੀਕਾ",
+   "ਸਾਊਥ ਅਫ਼ਰੀਕਾ"
+  ],
+  "pl": [
+   "RPA",
+   "Republika Południowej Afryki"
+  ],
+  "pt": [
+   "RSA",
+   "República da África do Sul",
+   "SA"
+  ],
+  "ru": [
+   "Азания",
+   "Южная Африка",
+   "Южно-Африканская Республика"
+  ],
+  "sk": [
+   "JAR",
+   "Južná Afrika"
+  ],
+  "sl": [
+   "Južnoafriška republika",
+   "Mzanzi",
+   "RSA",
+   "Republika Južna Afrika",
+   "SA"
+  ],
+  "sr": [
+   "Јужна Африка"
+  ],
+  "st": [
+   "Afrika Boroa"
+  ],
+  "sv": [
+   "Republiken Sydafrika"
+  ],
+  "ta": [
+   "தென் ஆப்பிரிக்கா"
+  ],
+  "tr": [
+   "Güney Afrika Cumhuriyeti"
+  ],
+  "uk": [
+   "ПАР",
+   "Південна Африка"
+  ],
+  "ur": [
+   "جنوبی افریقہ"
+  ],
+  "vi": [
+   "Cộng hoà Nam Phi",
+   "Cộng hòa Nam Phi"
+  ],
+  "xh": [
+   "IRiphabliki yaseMzantsi Afrika"
+  ],
+  "zh": [
+   "南非共和国"
+  ],
+  "zu": [
+   "uMzansi"
+  ]
+ },
+ "habitant": {
+  "af": [
+   "Suid-Afrikaner"
+  ],
+  "ar": [
+   "جنوب أفريقي",
+   "جنوب أفريقية",
+   "جنوب أفريقيون"
+  ],
+  "bn": [
+   "দক্ষিণ আফ্রিকান"
+  ],
+  "de": [
+   "Südafrikaner",
+   "Südafrikanerin"
+  ],
+  "en": [
+   "South African"
+  ],
+  "eo": [
+   "Sud-Afrikano"
+  ],
+  "fr": [
+   "Sud-Africain",
+   "Sud-Africaine",
+   "Sud-africain",
+   "Sud-africaine"
+  ],
+  "he": [
+   "דרום אפריקאי",
+   "דרום אפריקאית"
+  ],
+  "hu": [
+   "dél-afrikai"
+  ],
+  "it": [
+   "sudafricana",
+   "sudafricane",
+   "sudafricani",
+   "sudafricano"
+  ],
+  "mk": [
+   "Јужноафриканец",
+   "Јужноафриканка",
+   "Јужноафриканци"
+  ],
+  "nb": [
+   "sørafrikanere"
+  ],
+  "nl": [
+   "Zuid-Afrikaan"
+  ],
+  "pt": [
+   "austro-africano",
+   "sul-africano"
+  ],
+  "ro": [
+   "sud-african",
+   "sud-africancă",
+   "sud-africani"
+  ],
+  "sl": [
+   "Južnoafričan",
+   "Južnoafričanka"
+  ],
+  "uk": [
+   "південноафриканець",
+   "південноафриканка",
+   "південноафриканці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Bloemfontein",
+   "Kaapstad",
+   "Pretoria"
+  ],
+  "am": [
+   "ብሉምፎንቴይን",
+   "ኬፕ ታውን",
+   "ፕሪቶሪያ"
+  ],
+  "ar": [
+   "بريتوريا",
+   "بلومفونتين",
+   "كيب تاون"
+  ],
+  "az": [
+   "Blumfonteyn",
+   "Keyptaun",
+   "Pretoriya"
+  ],
+  "be": [
+   "Блумфантэйн",
+   "Кейптаўн",
+   "Прэторыя"
+  ],
+  "bg": [
+   "Блумфонтейн",
+   "Кейптаун",
+   "Претория"
+  ],
+  "bn": [
+   "কেপ টাউন",
+   "প্রিটোরিয়া",
+   "ব্লুমফন্টেইন"
+  ],
+  "bo": [
+   "ཕི་རི་ཐོ་རི་ཡ།"
+  ],
+  "bs": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ca": [
+   "Bloemfontein",
+   "Ciutat del Cap",
+   "Pretòria"
+  ],
+  "ckb": [
+   "بلوومفۆنتەین",
+   "پرێتۆریا",
+   "کەیپ تاون"
+  ],
+  "cs": [
+   "Bloemfontein",
+   "Kapské Město",
+   "Pretorie"
+  ],
+  "cy": [
+   "Bloemfontein",
+   "Pretoria",
+   "Tref y Penrhyn"
+  ],
+  "da": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "de": [
+   "Bloemfontein",
+   "Kapstadt",
+   "Pretoria"
+  ],
+  "el": [
+   "Κέιπ Τάουν",
+   "Μπλουμφοντέιν",
+   "Πρετόρια"
+  ],
+  "en": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "eo": [
+   "Bloemfontein",
+   "Kaburbo",
+   "Pretorio"
+  ],
+  "es": [
+   "Bloemfontein",
+   "Ciudad del Cabo",
+   "Pretoria"
+  ],
+  "et": [
+   "Bloemfontein",
+   "Kaplinn",
+   "Pretoria"
+  ],
+  "eu": [
+   "Bloemfontein",
+   "Lurmutur Hiria",
+   "Pretoria"
+  ],
+  "fa": [
+   "بلومفونتن",
+   "پرتوریا",
+   "کیپ‌تاون"
+  ],
+  "fi": [
+   "Bloemfontein",
+   "Kapkaupunki",
+   "Pretoria"
+  ],
+  "fo": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "fr": [
+   "Bloemfontein",
+   "Le Cap",
+   "Pretoria"
+  ],
+  "ga": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "gl": [
+   "Bloemfontein",
+   "Cidade do Cabo",
+   "Pretoria"
+  ],
+  "gn": [
+   "Bloemfontein",
+   "Pretoria",
+   "Yvy akua Táva"
+  ],
+  "gu": [
+   "કેપ ટાઉન",
+   "પ્રિટોરિયા",
+   "બ્લોમફોન્ટેન"
+  ],
+  "ha": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "he": [
+   "בלומפונטיין",
+   "פרטוריה",
+   "קייפטאון"
+  ],
+  "hi": [
+   "केप टाउन",
+   "प्रिटोरिया",
+   "ब्लूमफ़ोनटेन"
+  ],
+  "hr": [
+   "Bloemfontein",
+   "Kaapstad",
+   "Pretoria"
+  ],
+  "ht": [
+   "Li Kap",
+   "Pretoria"
+  ],
+  "hu": [
+   "Bloemfontein",
+   "Fokváros",
+   "Pretoria"
+  ],
+  "hy": [
+   "Բլումֆոնտեյն",
+   "Պրետորիա",
+   "Քեյփթաուն"
+  ],
+  "id": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ig": [
+   "Cape Town"
+  ],
+  "is": [
+   "Bloemfontein",
+   "Höfðaborg",
+   "Pretoría"
+  ],
+  "it": [
+   "Bloemfontein",
+   "Città del Capo",
+   "Pretoria"
+  ],
+  "ja": [
+   "ケープタウン",
+   "ブルームフォンテーン",
+   "プレトリア"
+  ],
+  "ka": [
+   "ბლუმფონტეინი",
+   "კეიპტაუნი",
+   "პრეტორია"
+  ],
+  "kk": [
+   "Блумфонтейн",
+   "Кейптаун",
+   "Претория"
+  ],
+  "kn": [
+   "ಕೇಪ್ ಟೌನ್",
+   "ಪ್ರಿಟೋರಿಯಾ",
+   "ಬ್ಲಾಎಂಫಾಂಟೆನ್"
+  ],
+  "ko": [
+   "블룸폰테인",
+   "케이프타운",
+   "프리토리아"
+  ],
+  "ku": [
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ky": [
+   "Кейптаун",
+   "Претория"
+  ],
+  "lb": [
+   "Bloemfontein",
+   "Kapstad",
+   "Pretoria"
+  ],
+  "lt": [
+   "Blumfonteinas",
+   "Keiptaunas",
+   "Pretorija"
+  ],
+  "lv": [
+   "Blumfonteina",
+   "Keiptauna",
+   "Pretorija"
+  ],
+  "mg": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "mi": [
+   "Kēpa Tāone",
+   "Piritōria",
+   "Pūrumiwhōniniti"
+  ],
+  "mk": [
+   "Блумфонтејн",
+   "Кејптаун",
+   "Преторија"
+  ],
+  "ml": [
+   "കേപ് ടൗൺ",
+   "പ്രിട്ടോറിയ",
+   "ബ്ലൂംഫൌണ്ടെയിൻ"
+  ],
+  "mn": [
+   "Кейптаун",
+   "Преториа"
+  ],
+  "mr": [
+   "केपटाउन",
+   "प्रिटोरिया",
+   "ब्लूमफाँटेन"
+  ],
+  "ms": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "mt": [
+   "Cape Town",
+   "Pretoria"
+  ],
+  "my": [
+   "ကိပ်တောင်းမြို့"
+  ],
+  "nb": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ne": [
+   "केप टाउन",
+   "प्रिटोरीया"
+  ],
+  "nl": [
+   "Bloemfontein",
+   "Kaapstad",
+   "Pretoria"
+  ],
+  "pa": [
+   "ਕੇਪਟਾਊਨ",
+   "ਪ੍ਰਿਟੋਰੀਆ",
+   "ਬਲੂਮਫੋਂਟੈਨ"
+  ],
+  "pl": [
+   "Bloemfontein",
+   "Kapsztad",
+   "Pretoria"
+  ],
+  "ps": [
+   "پرتوریا",
+   "کيپ ټاؤن"
+  ],
+  "pt": [
+   "Bloemfontein",
+   "Cidade do Cabo",
+   "Pretória"
+  ],
+  "qu": [
+   "Priturya"
+  ],
+  "ro": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ru": [
+   "Блумфонтейн",
+   "Кейптаун",
+   "Претория"
+  ],
+  "sd": [
+   "بلومفونٽين",
+   "پريٽوريا",
+   "ڪيپ ٽائون"
+  ],
+  "si": [
+   "කේප් ටවුන්",
+   "ප්‍රිටෝරියා",
+   "බ්ලොම්ෆොන්ටීන්"
+  ],
+  "sk": [
+   "Bloemfontein",
+   "Kapské Mesto",
+   "Pretória"
+  ],
+  "sl": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "sn": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "so": [
+   "Bloemfontein",
+   "Kab town",
+   "Pretoria"
+  ],
+  "sq": [
+   "Bloemfontein",
+   "Kepi",
+   "Pretoria"
+  ],
+  "sr": [
+   "Блумфонтејн",
+   "Кејптаун",
+   "Преторија"
+  ],
+  "st": [
+   "Mangaung",
+   "Motse Kapa"
+  ],
+  "sv": [
+   "Bloemfontein",
+   "Kapstaden",
+   "Pretoria"
+  ],
+  "sw": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ta": [
+   "கேப் டவுன்",
+   "பிரிட்டோரியா",
+   "புளும்பொன்டின்"
+  ],
+  "te": [
+   "కేప్ టౌన్",
+   "ప్రిటోరియా",
+   "బ్లామ్ ఫాంటేయిన్"
+  ],
+  "tg": [
+   "Блумфонтейн",
+   "Кейптаун",
+   "Претория"
+  ],
+  "th": [
+   "บลูมฟอนเทน",
+   "พริทอเรีย",
+   "เคปทาวน์"
+  ],
+  "tk": [
+   "Keýptaun"
+  ],
+  "tl": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "tn": [
+   "Bloemfontein",
+   "Cape Town"
+  ],
+  "to": [
+   "Kēpatauni",
+   "Palitōlia",
+   "Pūlumifonitini"
+  ],
+  "tr": [
+   "Bloemfontein",
+   "Kap Şehri",
+   "Pretoria"
+  ],
+  "tt": [
+   "Pretoriä",
+   "Кейптаун"
+  ],
+  "ug": [
+   "Kapétown",
+   "Prétoriye"
+  ],
+  "uk": [
+   "Блумфонтейн",
+   "Кейптаун",
+   "Преторія"
+  ],
+  "ur": [
+   "بلومفونٹین",
+   "پریٹوریا",
+   "کیپ ٹاؤن"
+  ],
+  "uz": [
+   "Keyptaun",
+   "Pretoriya"
+  ],
+  "vi": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "xh": [
+   "E-Pitoli",
+   "EBloemfontein",
+   "IKapa"
+  ],
+  "yo": [
+   "Bloemfontein",
+   "Cape Town",
+   "Pretoria"
+  ],
+  "zh": [
+   "布隆方丹",
+   "开普敦",
+   "普勒托利亞",
+   "比勒陀利亚",
+   "開普敦"
+  ],
+  "zu": [
+   "IBloemfontein",
+   "IKapa",
+   "IPitoli"
+  ]
+ },
+ "region": {
+  "af": [
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Noord-Kaap",
+   "Noordwes",
+   "Oos-Kaap",
+   "Vrystaat",
+   "Wes-Kaap"
+  ],
+  "ar": [
+   "الشمالية الغربية",
+   "الولاية الحرة",
+   "خاوتينغ",
+   "كوازولو ناتال",
+   "كيب الشرقية",
+   "كيب الشمالية",
+   "كيب الغربية",
+   "ليمبوبو",
+   "مبومالانجا"
+  ],
+  "az": [
+   "Fri-Steyt vilayəti",
+   "Kvazulu-Natal",
+   "Limpopo vilayəti",
+   "Mpumalanqa vilayəti",
+   "Qautenq vilayəti",
+   "Qərbi Kap vilayəti",
+   "Şimal-Qərb vilayəti",
+   "Şimali Kap vilayəti",
+   "Şərqi Kap vilayəti"
+  ],
+  "be": [
+   "Гаўтэнг",
+   "Заходне-Капская правінцыя",
+   "Паўночна-Заходняя правінцыя",
+   "Паўночна-Капская правінцыя",
+   "Правінцыя Квазулу-Натал",
+   "Правінцыя Лімпопа",
+   "Правінцыя Мпумаланга",
+   "Усходне-Капская правінцыя",
+   "Фры-Стэйт"
+  ],
+  "bg": [
+   "Гаутенг",
+   "Западен Кейп",
+   "Източен Кейп",
+   "Квазулу-Натал",
+   "Лимпопо",
+   "Мпумаланга",
+   "Северен Кейп",
+   "Северозападна провинция",
+   "Фрайстат"
+  ],
+  "bn": [
+   "ইম্পুমালাঙ্গা",
+   "উত্তর কেপ প্রদেশ",
+   "উত্তর পশ্চিম প্রদেশ",
+   "কোয়া-জুলু নাটাল প্রদেশ",
+   "গুটেং",
+   "পশ্চিম কেপ",
+   "পূর্ব কেপ",
+   "ফ্রি অঙ্গরাজ্য",
+   "লিম্পোপো"
+  ],
+  "ca": [
+   "Cap Occidental",
+   "Cap Oriental",
+   "Cap Septentrional",
+   "Estat Lliure",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Mpumalanga",
+   "Província de Limpopo",
+   "Província del Nord-oest"
+  ],
+  "cs": [
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Severní Kapsko",
+   "Severozápadní provincie",
+   "Svobodný stát",
+   "Východní Kapsko",
+   "Západní Kapsko"
+  ],
+  "cy": [
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal"
+  ],
+  "da": [
+   "Fristatprovinsen",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Nord-Kapprovinsen",
+   "Nordvest",
+   "Vest-Kapprovinsen",
+   "Øst-Kapprovinsen"
+  ],
+  "de": [
+   "Freistaat",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Nordkap",
+   "Ostkap",
+   "Provinz Nordwest",
+   "Westkap"
+  ],
+  "el": [
+   "Ανατολικότερο Ακρωτήριο",
+   "Βορειοδυτική Περιφέρεια, Νότια Αφρική",
+   "Βορειότερο Ακρωτήριο",
+   "Γκαουτένγκ",
+   "Δυτικότερο Ακρωτήριο",
+   "Ελεύθερο Κράτος της Οράγγης",
+   "Κουαζούλου-Νατάλ",
+   "Λιμπόπο",
+   "Μπουμαλάνγκα"
+  ],
+  "en": [
+   "Eastern Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "North West",
+   "Northern Cape",
+   "Western Cape"
+  ],
+  "eo": [
+   "Kvazulu-Natalo",
+   "Liberŝtato",
+   "Mpumalanga",
+   "Norda Kablando",
+   "Nordokcidenta Provinco",
+   "Okcidenta Kablando",
+   "Orienta Kablando",
+   "Provinco Limpopo",
+   "Ĥaŭtengo"
+  ],
+  "es": [
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Mpumalanga",
+   "Provincia Occidental del Cabo",
+   "Provincia Oriental del Cabo",
+   "Provincia Septentrional del Cabo",
+   "Provincia de Limpopo",
+   "Provincia del Estado Libre",
+   "Provincia del Noroeste"
+  ],
+  "et": [
+   "Free State",
+   "Gauteng",
+   "Ida-Kapimaa",
+   "KwaZulu-Natal",
+   "Limpopo provints",
+   "Loodeprovints",
+   "Lääne-Kapimaa",
+   "Mpumalanga",
+   "Põhja-Kapimaa"
+  ],
+  "eu": [
+   "Estatu Askea",
+   "Gauteng",
+   "Ipar-mendebaldea",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Lurmutur Ekialdea",
+   "Lurmutur Iparraldea",
+   "Lurmutur Mendebaldea",
+   "Mpumalanga"
+  ],
+  "fa": [
+   "امپومالانگا",
+   "ایالت آزاد",
+   "شمال غربی",
+   "لیمپوپو",
+   "کوازولو-ناتال",
+   "کیپ شرقی",
+   "کیپ شمالی",
+   "کیپ غربی",
+   "گائوتنگ"
+  ],
+  "fi": [
+   "Eastern Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopon provinssi",
+   "Mpumalanga",
+   "North West",
+   "Northern Cape",
+   "Western Cape"
+  ],
+  "fo": [
+   "Eastern Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Mpumalanga",
+   "North West",
+   "Northern Cape",
+   "Western Cape"
+  ],
+  "fr": [
+   "Cap-Nord",
+   "Cap-Occidental",
+   "Cap-Oriental",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Province du Nord-Ouest",
+   "État libre"
+  ],
+  "ga": [
+   "KwaZulu-Natal",
+   "Rinn Thuaidh",
+   "an Saorstát Oráisteach"
+  ],
+  "gl": [
+   "Cabo Occidental",
+   "Cabo Setentrional",
+   "Estado Libre",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Noroeste",
+   "O Cabo Oriental"
+  ],
+  "gu": [
+   "ઇસ્ટર્ન કેપ",
+   "એમપુમલંગા",
+   "ક્વાઝુલુ-નાતાલ",
+   "ગ્વાટેંગ",
+   "નોર્થ વેસ્ટ",
+   "નોર્ધન કેપ",
+   "ફ્રી સ્ટેટ",
+   "લિમ્પોપો",
+   "વેસ્ટર્ન કેપ"
+  ],
+  "he": [
+   "הכף המזרחי",
+   "הכף המערבי",
+   "הכף הצפוני",
+   "המדינה החופשית",
+   "הפרובינציה הצפון-מערבית",
+   "חאוטנג",
+   "לימפופו",
+   "מפומלנגה",
+   "קוואזולו-נטאל"
+  ],
+  "hi": [
+   "अमपूमलांगा प्रान्त",
+   "उत्तरी केप प्रान्त",
+   "क्वाज़ूलू-नताल प्रान्त",
+   "ख़ाउतेन्ग प्रान्त",
+   "पश्चिमी केप प्रान्त",
+   "पश्चिमोत्तर प्रान्त",
+   "पूर्वी केप प्रान्त",
+   "फ़्री स्टेट प्रान्त",
+   "लिम्पोपो प्रान्त"
+  ],
+  "hr": [
+   "Eastern Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "North West",
+   "Northern Cape",
+   "Western Cape"
+  ],
+  "hu": [
+   "Gauteng",
+   "Kelet-Fokföld",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Nyugat-Fokföld",
+   "Szabadállam",
+   "Észak-Fokföld",
+   "Északnyugati Tartomány"
+  ],
+  "hy": [
+   "Արևելյան Կապ",
+   "Արևմտյան Կապ",
+   "Գաուտենգ",
+   "Լիմպոպո",
+   "Կվազուլու-Նատալ",
+   "Հյուսիսային Կապ",
+   "Հյուսիսարևմտյան նահանգ",
+   "Մպումալանգա",
+   "Ֆրի Սթեյթ"
+  ],
+  "id": [
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "North West",
+   "Tanjung Timur",
+   "Tanjung Utara",
+   "Western Cape"
+  ],
+  "it": [
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Mpumalanga",
+   "Stato libero",
+   "provincia del Capo Occidentale",
+   "provincia del Capo Orientale",
+   "provincia del Capo Settentrionale",
+   "provincia del Limpopo",
+   "provincia del Nordovest"
+  ],
+  "ja": [
+   "クワズール・ナタール州",
+   "ハウテン州",
+   "フリー・ステイト州",
+   "ムプマランガ州",
+   "リンポポ州",
+   "北ケープ州",
+   "北西州",
+   "東ケープ州",
+   "西ケープ州"
+  ],
+  "ka": [
+   "აღმოსავლეთი კაპლანდი",
+   "გაუტენგი",
+   "დასავლეთი კაპლანდი",
+   "კვაზულუ-ნატალი",
+   "ლიმპოპო",
+   "მპუმალანგა",
+   "ფრი-სტეიტი",
+   "ჩრდილო-დასავლეთი",
+   "ჩრდილოეთი კაპლანდი"
+  ],
+  "kk": [
+   "Гаутенг"
+  ],
+  "kn": [
+   "ಉತ್ತರ ಕೇಪ್",
+   "ಕ್ವಾಝುಲು-ನಟಾಲ್",
+   "ಗೌಟೆಂಗ್",
+   "ಪೂರ್ವ ಕೇಪ್",
+   "ಮಪುಮಾಲಂಗಾ",
+   "ಮುಕ್ತ ರಾಜ್ಯ",
+   "ಲಿಂಪೊಪೋ",
+   "ವಾಯುವ್ಯ ದ. ಆಫ್ರಿಕಾ ಪ್ರದೇಶ",
+   "ವೆಸ್ಟರ್ನ್ ಕೇಪ್"
+  ],
+  "ko": [
+   "노던케이프주",
+   "노스웨스트주",
+   "림포포주",
+   "웨스턴케이프주",
+   "음푸말랑가주",
+   "이스턴케이프주",
+   "콰줄루나탈주",
+   "프리스테이트주",
+   "하우텡주"
+  ],
+  "lb": [
+   "KwaZulu-Natal",
+   "Westkap"
+  ],
+  "lt": [
+   "Fristeitas",
+   "Gautengas",
+   "Kvazulu-Natalis",
+   "Limpopas",
+   "Mpumalanga",
+   "Rytų Kyšulys",
+   "Vakarų Kyšulys",
+   "Šiaurės Kyšulys",
+   "Šiaurės Vakarai"
+  ],
+  "lv": [
+   "Austrumkāpa",
+   "Frīsteita",
+   "Hautena",
+   "Kvazulu-Natāla",
+   "Limpopo",
+   "Mpumalanga",
+   "Rietumkāpa",
+   "Ziemeļkāpa",
+   "Ziemeļrietumi"
+  ],
+  "mg": [
+   "Eastern Cape",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Mpumalanga",
+   "Western Cape"
+  ],
+  "mk": [
+   "Гаутенг",
+   "Западен Кејп",
+   "Источен Кејп",
+   "Лимпопо",
+   "Мпумаланга",
+   "Натал",
+   "Северен Кејп",
+   "Северозапад",
+   "Фристејт"
+  ],
+  "ml": [
+   "കിഴക്കൻ കേപ്",
+   "ക്വാസുളു-നറ്റാൽ",
+   "ഗൗറ്റെങ്",
+   "പടിഞ്ഞാറൻ കേപ്",
+   "പുമാലൻഗ",
+   "ഫ്രീ സ്റ്റേറ്റ്",
+   "ലിംപോപോ"
+  ],
+  "mr": [
+   "ईस्टर्न केप",
+   "उम्पुमालांगा",
+   "क्वाझुलू-नाताल",
+   "ग्वाटेंग",
+   "नॉर्थ वेस्ट",
+   "नॉर्दर्न केप",
+   "फ्री स्टेट",
+   "लिम्पोपो",
+   "वेस्टर्न केप"
+  ],
+  "ms": [
+   "Cape Barat",
+   "Cape Timur",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "North West, Afrika Selatan",
+   "Northern Cape"
+  ],
+  "my": [
+   "ဩရိန်းပြည်နယ်"
+  ],
+  "nb": [
+   "Bokone Bophirima",
+   "Freistata",
+   "Gauteng",
+   "IKwaZulu-Natali",
+   "IMpuma-Koloni",
+   "IMpumalanga",
+   "Limpopo",
+   "Noord-Kaap",
+   "Wes-Kaap"
+  ],
+  "nl": [
+   "Gauteng",
+   "KwaZoeloe-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Noord-Kaap",
+   "Noordwest-Provincie",
+   "Oost-Kaap",
+   "Vrijstaat",
+   "West-Kaap"
+  ],
+  "pl": [
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Prowincja Przylądkowa Północna",
+   "Prowincja Przylądkowa Wschodnia",
+   "Prowincja Przylądkowa Zachodnia",
+   "Prowincja Północno-Zachodnia",
+   "Wolne Państwo"
+  ],
+  "ps": [
+   "خپلواک ايالت"
+  ],
+  "pt": [
+   "Cabo Ocidental",
+   "Cabo Oriental",
+   "Cabo Setentrional",
+   "Cuazulo-Natal",
+   "Estado Livre",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mepumalanga",
+   "Mpumalanga",
+   "Noroeste"
+  ],
+  "ro": [
+   "provincia Eastern Cape",
+   "provincia Free State",
+   "provincia Gauteng",
+   "provincia KwaZulu-Natal",
+   "provincia Limpopo",
+   "provincia Mpumalanga",
+   "provincia North West",
+   "provincia Northern Cape",
+   "provincia Western Cape"
+  ],
+  "ru": [
+   "Восточно-Капская провинция",
+   "Гаутенг",
+   "Западно-Капская провинция",
+   "Квазулу-Натал",
+   "Лимпопо",
+   "Мпумаланга",
+   "Северо-Западная провинция",
+   "Северо-Капская провинция",
+   "Фри-Стейт"
+  ],
+  "si": [
+   "උතුරු කේප්",
+   "උතුරු බටහිර",
+   "එම්පුමලන්ගා",
+   "ක්වාසුලු-නටාල්",
+   "ගවුටෙන්ග්",
+   "නැගෙනහිර කේප්",
+   "නිදහස් රාජ්‍ය",
+   "බටහිර කේප්",
+   "ලිම්පොපෝ"
+  ],
+  "sk": [
+   "Gauteng",
+   "Kwa-Zulu Natal",
+   "Limpopo",
+   "Severné Kapsko",
+   "Západné Kapsko"
+  ],
+  "sl": [
+   "Eastern Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "North West",
+   "Northern Cape",
+   "Western Cape"
+  ],
+  "sn": [
+   "Firisteti",
+   "Gauteng",
+   "Kepi ye Mabvirazuva",
+   "KwaZulu-Natali"
+  ],
+  "so": [
+   "Eastern Cape Province",
+   "Free State Province",
+   "Gauteng Province",
+   "KwaZulu-Natal Province",
+   "Limpopo Province",
+   "Mpumalanga Province",
+   "North West Province",
+   "Northern Cape Province",
+   "Western Cape Province"
+  ],
+  "sr": [
+   "Западни Кејп",
+   "Источни Кејп",
+   "Квазулу-Натал",
+   "Лимпопо",
+   "Мпумаланга",
+   "Северни Кејп",
+   "Северозападна покрајина",
+   "Фри Стејт",
+   "Хаутенг"
+  ],
+  "st": [
+   "Freistata",
+   "Gauteng",
+   "Kapa Bophirimela",
+   "Kapa Botjhabela",
+   "Kapa Leboya",
+   "Kwazulu-Natala",
+   "Leboya Bophirimela",
+   "Limpopo",
+   "Mpumalanga"
+  ],
+  "sv": [
+   "Fristatsprovinsen",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopoprovinsen",
+   "Mpumalanga",
+   "Nordvästprovinsen",
+   "Norra Kapprovinsen",
+   "Västra Kapprovinsen",
+   "Östra Kapprovinsen"
+  ],
+  "sw": [
+   "Dola Huru",
+   "Gauteng",
+   "Kaskazini-Magharibi",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Rasi ya Kaskazini",
+   "Rasi ya Magharibi",
+   "Rasi ya Mashariki"
+  ],
+  "ta": [
+   "இம்புமலாங்கா",
+   "கவுதெங்",
+   "கிழக்கு கேப்",
+   "குவாசுலு-நதால்",
+   "மேற்கு கேப்",
+   "லிம்போபோ",
+   "வட மேற்கு",
+   "வடக்கு கேப்",
+   "விடுதலை இராச்சியம்"
+  ],
+  "te": [
+   "ఉత్తర కేప్",
+   "ఎంపుమలాంగా",
+   "క్వాజులు-నేటల్",
+   "గౌటెంగ్",
+   "తూర్పు కేప్",
+   "నార్త్ వెస్ట్",
+   "ఫ్రీ స్టేట్",
+   "లింపోపో",
+   "వెస్టర్న్ కేప్"
+  ],
+  "tg": [
+   "Гаутенг",
+   "Квазулу-Натал",
+   "Кейпи Шарқӣ",
+   "Лимпопо",
+   "Фрӣ-Стейт",
+   "вилояти Шимолу Ғарбӣ"
+  ],
+  "th": [
+   "กัวเตง",
+   "ควาซูลู นาทาล",
+   "นอร์ทเทิร์น แคป",
+   "นอร์ธเวสท์",
+   "ฟรีสเตต",
+   "ลิมโปโป",
+   "อีสเทิร์น เคป",
+   "เขตราชษาฮี",
+   "เวสเทิร์น เคป"
+  ],
+  "tn": [
+   "Bokone Bophirim",
+   "Eastern Cape",
+   "Foreistata",
+   "Gauteng",
+   "Kapa Bokone",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Western Cape"
+  ],
+  "tr": [
+   "Batı Kap",
+   "Doğu Kap",
+   "Gauteng",
+   "Kuzey Kap",
+   "Kuzeybatı",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Özgür Devlet"
+  ],
+  "tt": [
+   "Көнбатыш-Кап провинциясе",
+   "Көнчыгыш Кап провинциясе",
+   "Төньяк Кап провинциясе",
+   "Төньяк-Көнбатыш провинциясе"
+  ],
+  "uk": [
+   "Гаутенг",
+   "Західнокапська провінція",
+   "Квазулу-Наталь",
+   "Лімпопо",
+   "Мпумаланга",
+   "Північно-Західна провінція",
+   "Північнокапська провінція",
+   "Східнокапська провінція",
+   "Фрі-Стейт"
+  ],
+  "ur": [
+   "آزاد ریاست",
+   "شمال مغربی",
+   "شمالی کیپ",
+   "لیمپوپو",
+   "ماپومالانگا",
+   "مشرقی کیپ",
+   "مغربی کیپ",
+   "کوازولو نیٹل",
+   "گاؤتنگ"
+  ],
+  "uz": [
+   "Limpopo"
+  ],
+  "vi": [
+   "Bắc Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Tây Bắc",
+   "Tây Cape",
+   "Đông Cape"
+  ],
+  "xh": [
+   "IPhondo yaFreyistata",
+   "IPhondo yaKwaZulu-Natala",
+   "IPhondo yaLimpopo",
+   "IPhondo yaMpuma-Koloni",
+   "IPhondo yaMpumalanga",
+   "IPhondo yaNtshona-Koloni",
+   "IPhondo yaRhawuti",
+   "IPhondo yaseMntla-Koloni",
+   "IPhondo yaseMntla-Ntshona"
+  ],
+  "yo": [
+   "Eastern Cape",
+   "Free State",
+   "Gauteng",
+   "KwaZulu-Natal",
+   "Limpopo",
+   "Mpumalanga",
+   "Northern Cape",
+   "Western Cape",
+   "Àríwá-Ìwọòrùn"
+  ],
+  "zh": [
+   "东开普省",
+   "北开普省",
+   "北開普省",
+   "夸祖魯-納塔爾省",
+   "夸祖鲁-纳塔尔省",
+   "姆普馬蘭加省",
+   "姆普马兰加省",
+   "東開普省",
+   "林波波省",
+   "自由邦省",
+   "西北省",
+   "西开普省",
+   "西開普省",
+   "豪滕省",
+   "豪登省"
+  ],
+  "zu": [
+   "IFleyistata",
+   "IGauteng",
+   "ILimpopo",
+   "IMpumalanga Kapa",
+   "INtshonalanga Kapa",
+   "INyakatho Kapa",
+   "KwaZulu-Natal",
+   "Mpumalanga",
+   "Nyakatho-Ntshonalanga"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durban",
+   "George",
+   "Johannesburg",
+   "Kaapstad",
+   "Kimberley",
+   "Knysna",
+   "Mosselbaai",
+   "Mthatha",
+   "Nelspruit",
+   "Oos-Londen",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "am": [
+   "ብሉምፎንቴይን",
+   "ኔልስፕሩዊት",
+   "ኬፕ ታውን",
+   "ደርባን",
+   "ጆሃንስበርግ",
+   "ፕሪቶሪያ",
+   "ፖርት ኤልሳቤጥ"
+  ],
+  "ar": [
+   "آبنغتون",
+   "إيست لندن",
+   "بارل",
+   "بريتوريا",
+   "بلومفونتين",
+   "بوتشيفستروم",
+   "بورت إليزابيث",
+   "بينوني",
+   "جورج",
+   "جوهانسبرغ",
+   "خليج موسيل",
+   "ديربان",
+   "راندبورغ",
+   "روديبورت",
+   "ستيلينبوش",
+   "سويتو",
+   "فاندربيجلبارك",
+   "فيرينخن",
+   "كنيسنا",
+   "كيب تاون",
+   "كيمبرلي",
+   "مثاتا",
+   "نيلسبرويت",
+   "وورسيستر",
+   "يوتينهاغ"
+  ],
+  "az": [
+   "Benoni",
+   "Blumfonteyn",
+   "Durban",
+   "Keyptaun",
+   "Kimberli",
+   "Mbombela",
+   "Port-Elizabet",
+   "Pretoriya",
+   "Rudepurt",
+   "Soveto",
+   "Yohannesburq"
+  ],
+  "be": [
+   "Іст-Лондан",
+   "Блумфантэйн",
+   "Бэноні",
+   "Вустэр",
+   "Дурбан",
+   "Кейптаўн",
+   "Кімберлі",
+   "Мбомбела",
+   "Порт-Элізабет",
+   "Прэторыя",
+   "Рудэпурт",
+   "Саўэта",
+   "Яганэсбург"
+  ],
+  "bg": [
+   "Бенони",
+   "Блумфонтейн",
+   "Дърбан",
+   "Източен Лондон",
+   "Йоханесбург",
+   "Кейптаун",
+   "Кимбърли",
+   "Мосъл Бей",
+   "Мтхатха",
+   "Нелспройт",
+   "Оудсхорн",
+   "Парл",
+   "Порт Елизабет",
+   "Претория",
+   "Совето",
+   "Тхохояндоу",
+   "Ютънхах"
+  ],
+  "bn": [
+   "আপিংটন",
+   "ইস্ট লন্ডন",
+   "কিমবার্লি",
+   "কেপ টাউন",
+   "জোহানেসবার্গ",
+   "ডারবান",
+   "তাতা",
+   "নেলসপ্রূট",
+   "পার্ল",
+   "পোর্ট এলিজাবেথ",
+   "প্রিটোরিয়া",
+   "ব্লুমফন্টেইন",
+   "ভেরেনিজিং",
+   "রুডেপোর্ট",
+   "রেন্ডবার্গ",
+   "সোয়েতো"
+  ],
+  "bo": [
+   "ཕི་རི་ཐོ་རི་ཡ།"
+  ],
+  "bs": [
+   "Bloemfontein",
+   "Cape Town",
+   "Johannesburg",
+   "Pretoria"
+  ],
+  "ca": [
+   "Benoni",
+   "Bloemfontein",
+   "Ciutat del Cap",
+   "Durban",
+   "East London",
+   "George",
+   "Gqeberha",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Oudtshoorn",
+   "Paarl",
+   "Potchefstroom",
+   "Pretòria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Umtata",
+   "Vanderbijlpark",
+   "Vereeniging"
+  ],
+  "ckb": [
+   "بلوومفۆنتەین",
+   "جۆھانسبێرگ",
+   "دووربان",
+   "كوردي",
+   "پرێتۆریا",
+   "کەیپ تاون"
+  ],
+  "cs": [
+   "Bloemfontein",
+   "Centurion",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kapské Město",
+   "Kimberley",
+   "Mbombela",
+   "Mossel Bay",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretorie",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Worcester"
+  ],
+  "cy": [
+   "Bloemfontein",
+   "Durban",
+   "George",
+   "Johannesburg",
+   "Kimberley",
+   "Mthatha",
+   "Paarl",
+   "Port Elizabeth",
+   "Pretoria",
+   "Tref y Penrhyn",
+   "Vereeniging"
+  ],
+  "da": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upington",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "de": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Gqeberha",
+   "Johannesburg",
+   "Kapstadt",
+   "Kariega",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "el": [
+   "Άπινγκτον",
+   "Ανατολικό Λονδίνο",
+   "Βαντερμπίλπαρκ",
+   "Γιοχάνεσμπουργκ",
+   "Γκεμπέχα",
+   "Κέιπ Τάουν",
+   "Κίμπερλεϊ",
+   "Μπενόνι",
+   "Μπλουμφοντέιν",
+   "Μπόμπελα",
+   "Ντέρμπαν",
+   "Ουμτάτα",
+   "Παρλ",
+   "Πρετόρια",
+   "Ράντμπουργκ",
+   "Ρούντερπορτ",
+   "Σοβέτο",
+   "Στέλλενμπος",
+   "Φερένιγκινγκ"
+  ],
+  "en": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Gqeberha",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "eo": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durbano",
+   "George",
+   "Johanesburgo",
+   "Kaburbo",
+   "Kimberley",
+   "Knajsno",
+   "Mbombela",
+   "Mossel Bay",
+   "Orient-Londono",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretorio",
+   "Randburg",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "es": [
+   "Benoni",
+   "Bloemfontein",
+   "Centurion",
+   "Ciudad del Cabo",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesburgo",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mosselbaai",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Potchefstroom",
+   "Pretoria",
+   "Puerto Elizabeth",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "et": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesburg",
+   "Kaplinn",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "eu": [
+   "Bloemfontein",
+   "Durban",
+   "Johannesburg",
+   "Kimberley",
+   "Lurmutur Hiria",
+   "Mbombela",
+   "Paarl",
+   "Port Elizabeth",
+   "Pretoria",
+   "Soweto",
+   "Stellenbosch",
+   "Vereeniging"
+  ],
+  "fa": [
+   "استلنبوش",
+   "البرتون، گاوتنگ",
+   "اویتنهاگ",
+   "بلومفونتن",
+   "دوربان",
+   "سووتو",
+   "لندن شرقی، کیپ شرقی",
+   "متاتا",
+   "نلسپرویت",
+   "ورینیگینگ",
+   "وندربیجلپرک",
+   "پرتوریا",
+   "پورت الیزابت",
+   "ژوهانسبورگ",
+   "کیمبرلی",
+   "کیپ‌تاون"
+  ],
+  "fi": [
+   "Alberton",
+   "Bloemfontein",
+   "Durban",
+   "East London",
+   "George",
+   "Gqeberha",
+   "Johannesburg",
+   "Kapkaupunki",
+   "Kimberley",
+   "Mbombela",
+   "Mthatha",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upington",
+   "Vereeniging"
+  ],
+  "fo": [
+   "Bloemfontein",
+   "Cape Town",
+   "Johannesburg",
+   "Pretoria"
+  ],
+  "fr": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesbourg",
+   "Kimberley",
+   "Knysna",
+   "Le Cap",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "ga": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "George",
+   "Johannesburg",
+   "Mbombela",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Uitenhage",
+   "Upington"
+  ],
+  "gl": [
+   "Bloemfontein",
+   "Brakpan",
+   "Cidade do Cabo",
+   "Durban",
+   "East London",
+   "Kimberley",
+   "Mbombela",
+   "Porto Elizabeth",
+   "Pretoria",
+   "Soweto",
+   "Stellenbosch",
+   "Xohanesburgo"
+  ],
+  "gn": [
+   "Bloemfontein",
+   "Johannesburgo",
+   "Pretoria",
+   "Yvy akua Táva"
+  ],
+  "gu": [
+   "અપિંગ્ટન",
+   "ઇસ્ટ લંડન",
+   "કિમ્બર્લે",
+   "કેપ ટાઉન",
+   "જોહાનિસબર્ગ",
+   "ડર્બન",
+   "નેલ્સ્પ્રુટ",
+   "પોર્ટ એલિઝાબેથ",
+   "પ્રિટોરિયા",
+   "બ્લોમફોન્ટેન",
+   "મથથા",
+   "રૂડેપોર્ટ",
+   "રેન્ડબર્ગ",
+   "વેરિનિજીંગ",
+   "સોવેટો"
+  ],
+  "ha": [
+   "Bloemfontein",
+   "Cape Town",
+   "Durban",
+   "Johannesburg",
+   "Mossel Bay",
+   "Port Elizabeth",
+   "Pretoria",
+   "Upington"
+  ],
+  "he": [
+   "אאודטסהורן",
+   "איסט לונדון",
+   "אלברטון",
+   "אפינגטון",
+   "באנוני",
+   "בלומפונטיין",
+   "ג'ורג'",
+   "דרבן",
+   "ואנדרבילפארק",
+   "ווסטר",
+   "יוהנסבורג",
+   "יוטאנך",
+   "מוסל ביי",
+   "נייסנה",
+   "נלספרייט",
+   "סווטו",
+   "סטנלבוש",
+   "פארל",
+   "פוצ'פסטרום",
+   "פורט אליזבת",
+   "פרטוריה",
+   "קייפטאון",
+   "קימברלי",
+   "רודפורט",
+   "תוהויאנדו"
+  ],
+  "hi": [
+   "अपिंगटन",
+   "अल्बर्टन",
+   "ईस्ट लन्दन",
+   "ओड्सटॉर्न",
+   "किम्बरली",
+   "केप टाउन",
+   "जॉर्ज",
+   "जोहानिसबर्ग",
+   "डर्बन",
+   "था था",
+   "थोहोयांडो",
+   "नाइसना",
+   "नेल्सप्रूइत",
+   "पार्ल",
+   "पोचेफस्ट्रूम",
+   "पोर्ट एलिज़ाबेथ",
+   "प्रिटोरिया",
+   "बेनोनी, गौतेंग",
+   "ब्रेकपैन",
+   "ब्लूमफ़ोनटेन",
+   "मोसेल बे",
+   "रैंडबर्ग",
+   "रोएडपोोर्ट",
+   "वेंडरबिजलपार्क",
+   "वेरीनीगिंग",
+   "वॉर्सेस्टर",
+   "सेंचुरियन, गौतेंग",
+   "सॉवेटो",
+   "स्टेलनबॉश"
+  ],
+  "hr": [
+   "Bloemfontein",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kaapstad",
+   "Kimberley, Južnoafrička Republika",
+   "Mbombela",
+   "Mthatha",
+   "Port Elizabeth",
+   "Pretoria",
+   "Soweto"
+  ],
+  "ht": [
+   "Li Kap",
+   "Pretoria"
+  ],
+  "hu": [
+   "Benoni",
+   "Bloemfontein",
+   "Centurion",
+   "Durban",
+   "Fokváros",
+   "George",
+   "Gqeberha",
+   "Johannesburg",
+   "Kimberley",
+   "KuGompo",
+   "Mbombela",
+   "Mossel Bay",
+   "Paarl",
+   "Potchefstroom",
+   "Pretoria",
+   "Soweto"
+  ],
+  "hy": [
+   "Բենոնի",
+   "Բլումֆոնտեյն",
+   "Դուրբան",
+   "Իստ-Լոնդոն",
+   "Մբոմբելա",
+   "Մոսսել Բեյ",
+   "Յոհաննեսբուրգ",
+   "Նայսնե",
+   "Ումտատա",
+   "Պոչտեֆստրում",
+   "Պորտ Էլիզաբեթ",
+   "Պրետորիա",
+   "Ջորջ",
+   "Սթելենբոս",
+   "Սոուետո",
+   "Վուստեր",
+   "Քեյփթաուն",
+   "Քիմբերլի",
+   "Օուդսհորն"
+  ],
+  "id": [
+   "Bloemfontein",
+   "Cape Town",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kimberley, Afrika Selatan",
+   "Mbombela",
+   "Mthatha",
+   "Paarl",
+   "Port Elizabeth, Afrika Selatan",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Teluk Mossel",
+   "Upington",
+   "Vereeniging"
+  ],
+  "ig": [
+   "Cape Town",
+   "Gqeberha"
+  ],
+  "is": [
+   "Bloemfontein",
+   "Durban",
+   "Höfðaborg",
+   "Jóhannesarborg",
+   "Port Elizabeth",
+   "Pretoría"
+  ],
+  "it": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Città del Capo",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "ja": [
+   "アピントン",
+   "アルバートン",
+   "イースト・ロンドン",
+   "ウムタタ",
+   "ウースター",
+   "オイテンハーヘ",
+   "オウツフルン",
+   "キンバリー",
+   "ケープタウン",
+   "ジョージ",
+   "ステレンボッシュ",
+   "センチュリオン",
+   "ソウェト",
+   "ダーバン",
+   "トホイアンドゥー",
+   "ナイズナ",
+   "ネルスプロイト",
+   "パール",
+   "フェリーニヒング",
+   "ブラクパン",
+   "ブルームフォンテーン",
+   "プレトリア",
+   "ベノーニ",
+   "ポチェフストルーム",
+   "ポート・エリザベス",
+   "モーセルベイ",
+   "ヨハネスブルグ",
+   "ランドバーグ",
+   "ロードポート",
+   "ヴァンデルビジルパーク"
+  ],
+  "ka": [
+   "ბლუმფონტეინი",
+   "გებეჰა",
+   "დურბანი",
+   "იოჰანესბურგი",
+   "ისტ-ლონდონი",
+   "კეიპტაუნი",
+   "პრეტორია",
+   "სოვეტო"
+  ],
+  "kk": [
+   "Блумфонтейн",
+   "Дурбан",
+   "Йоханнесбург",
+   "Кейптаун",
+   "Претория"
+  ],
+  "kn": [
+   "ಅಪಿಂಗ್ಟನ್",
+   "ಕಿಂಬರ್ಲಿ",
+   "ಕೇಪ್ ಟೌನ್",
+   "ಜೊಹಾನ್ಸ್‌ಬರ್ಗ್‌",
+   "ಡರ್ಬನ್",
+   "ಥಾಥ ,",
+   "ನೆಲ್ಸ್ ಪ್ರುಇಟ್",
+   "ಪೂರ್ವ ಲಂಡನ್",
+   "ಪೋರ್ಟ್ ಎಲಿಜಬೆತ್",
+   "ಪ್ರಿಟೋರಿಯಾ",
+   "ಬ್ಲಾಎಂಫಾಂಟೆನ್",
+   "ರಾಂಡ್ಬರ್ಗ್",
+   "ರೂಡ್ ಪೋರ್ಟ್",
+   "ವಿರೀನಿಜಿಂಗ್",
+   "ಸೌಏತೋ"
+  ],
+  "ko": [
+   "게베하",
+   "더반",
+   "랜드버그",
+   "로데포르트",
+   "마타타",
+   "블룸폰테인",
+   "소웨토",
+   "스텔렌보스",
+   "어핑턴",
+   "요하네스버그",
+   "음봄벨라",
+   "이스트런던",
+   "조지",
+   "케이프타운",
+   "킴벌리",
+   "페레이니힝",
+   "포체프스트롬",
+   "프리토리아"
+  ],
+  "ku": [
+   "Cape Town",
+   "Pretoria"
+  ],
+  "ky": [
+   "Йоханнесбург",
+   "Кейптаун",
+   "Претория"
+  ],
+  "lb": [
+   "Bloemfontein",
+   "Durban",
+   "Johannesbuerg",
+   "Kapstad",
+   "Pretoria",
+   "Soweto",
+   "Stellenbosch",
+   "Vanderbijlpark",
+   "Worcester"
+  ],
+  "lt": [
+   "Apingtonas",
+   "Benoni",
+   "Blumfonteinas",
+   "Brakpanas",
+   "Durbanas",
+   "Johanesburgas",
+   "Keiptaunas",
+   "Kimberlis",
+   "Mbombela",
+   "Mtata",
+   "Port Elizabetas",
+   "Pretorija",
+   "Randburgas",
+   "Rodeportas",
+   "Sovetas",
+   "Stelenbosas",
+   "Vanderbeilparkas",
+   "Verenigingas",
+   "Yst Londonas"
+  ],
+  "lv": [
+   "Apingtona",
+   "Blumfonteina",
+   "Durbana",
+   "Johannesburga",
+   "Keiptauna",
+   "Kimberlija",
+   "Mbombela",
+   "Mtata",
+   "Portelizabeta",
+   "Pretorija",
+   "Randburga",
+   "Rūdeporta",
+   "Soueto",
+   "Verēniginga",
+   "Īstlondona"
+  ],
+  "mg": [
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "Johannesburg",
+   "Knysna",
+   "Mossel Bay",
+   "Mthatha",
+   "Nelspruit",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging"
+  ],
+  "mi": [
+   "Hoanipāka",
+   "Kimari",
+   "Kēpa Tāone",
+   "Piritōria",
+   "Pūrumiwhōniniti"
+  ],
+  "mk": [
+   "Јоханесбург",
+   "Блумфонтејн",
+   "Дурбан",
+   "Источен Лондон",
+   "Кејптаун",
+   "Моселбај",
+   "Нелспруит",
+   "Порт Елизабет",
+   "Преторија",
+   "Стеленбос"
+  ],
+  "ml": [
+   "കിംബേർലി",
+   "കേപ് ടൗൺ",
+   "ജൊഹാനസ്‌ബർഗ്",
+   "ജോർജ്",
+   "ഡർബൻ",
+   "പൊച്ചെഫെസ്ട്രൂം",
+   "പോർട്ട് എലിസബത്ത്",
+   "പ്രിട്ടോറിയ",
+   "ബെനോനി",
+   "ബ്ലൂംഫൌണ്ടെയിൻ",
+   "സെഞ്ചൂറിയൻ"
+  ],
+  "mn": [
+   "Йоханнесбург",
+   "Кейптаун",
+   "Преториа"
+  ],
+  "mr": [
+   "अपिंग्टन",
+   "ईस्ट लंडन",
+   "किम्बर्ली",
+   "केपटाउन",
+   "जोहान्सबर्ग",
+   "डर्बन",
+   "पार्ल",
+   "पॉचेफस्ट्रूम",
+   "पोर्ट एलिझाबेथ",
+   "प्रिटोरिया",
+   "फांडरबीलपार्क",
+   "बेनोनी",
+   "ब्लूमफाँटेन",
+   "मथाथा",
+   "मॉसेल बे",
+   "म्बोम्बेला",
+   "रँडबुर्ग",
+   "रुडेपुर्ट",
+   "वेरिंनिगिंग",
+   "सेंच्युरियन",
+   "सोव्हिटो"
+  ],
+  "ms": [
+   "Bloemfontein",
+   "Cape Town",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kimberley",
+   "Mbombela",
+   "Mthatha",
+   "Port Elizabeth",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Upington",
+   "Vereeniging"
+  ],
+  "mt": [
+   "Cape Town",
+   "Durban",
+   "Johannesburg",
+   "Pretoria"
+  ],
+  "my": [
+   "ကိပ်တောင်းမြို့",
+   "ဂျိုဟန္နက်စဗတ်မြို့",
+   "ဒါဘန်မြို့"
+  ],
+  "nb": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mbombela",
+   "Mossel Bay",
+   "Mthatha",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upintong",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester i Western Cape"
+  ],
+  "ne": [
+   "किमबर्ली",
+   "केप टाउन",
+   "प्रिटोरीया"
+  ],
+  "nl": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durban",
+   "George",
+   "Johannesburg",
+   "Kaapstad",
+   "Kimberley",
+   "Knysna",
+   "Mosselbaai",
+   "Mthatha",
+   "Nelspruit",
+   "Oost-Londen",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "pa": [
+   "ਕੇਪਟਾਊਨ",
+   "ਜੋਹਾਨਿਸਬਰਗ",
+   "ਡਰਬਨ",
+   "ਪ੍ਰਿਟੋਰੀਆ",
+   "ਬਲੂਮਫੋਂਟੈਨ",
+   "ਸੰਚਰੀਆਨ"
+  ],
+  "pl": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George",
+   "Johannesburg",
+   "Kapsztad",
+   "Kimberley",
+   "Knysna",
+   "Mossel Bay",
+   "Mthatha",
+   "Nelspruit",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "ps": [
+   "پرتوریا",
+   "ژوهانسبورگ",
+   "کيپ ټاؤن"
+  ],
+  "pt": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cidade do Cabo",
+   "Durban",
+   "East London",
+   "George",
+   "Joanesburgo",
+   "Kimberley",
+   "Knysna",
+   "Mossel Bay",
+   "Mthatha",
+   "Nelspruit",
+   "Porto Elizabeth",
+   "Potchefstroom",
+   "Pretória",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "qu": [
+   "Priturya"
+  ],
+  "ro": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George, Wes-Kaap",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mosselbaai",
+   "Nelspruit",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Uitenhage",
+   "Umtata",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "ru": [
+   "Альбертон",
+   "Апингтон",
+   "Бенони",
+   "Блумфонтейн",
+   "Бракпан",
+   "Вустер",
+   "Гцгебеха",
+   "Джордж",
+   "Дурбан",
+   "Ист-Лондон",
+   "Йоханнесбург",
+   "Кейптаун",
+   "Кимберли",
+   "Мбомбела",
+   "Моссел Бей",
+   "Найсне",
+   "Оудсхурн",
+   "Паарл",
+   "Потчефструм",
+   "Претория",
+   "Рандбург",
+   "Рудепурт",
+   "Соуэто",
+   "Стелленбос",
+   "Тхохояндоу",
+   "Умтата",
+   "Фандербейлпак",
+   "Феринихинг",
+   "Эйтенхахе"
+  ],
+  "sd": [
+   "بلومفونٽين",
+   "جوهانسبرگ",
+   "پريٽوريا",
+   "ڊربن",
+   "ڪيپ ٽائون"
+  ],
+  "si": [
+   "උපින්ග්ටන්",
+   "කිම්බර්ලි",
+   "කේප් ටවුන්",
+   "ජොහැන්නස්බර්ග්",
+   "ඩර්බන්",
+   "නැගෙනහිර ලන්ඩනය",
+   "නෙල්ස්පෘයිට්",
+   "ප්‍රිටෝරියා",
+   "පෝර්ට් එලිසබෙත්",
+   "බ්ලොම්ෆොන්ටීන්",
+   "ම්තතා",
+   "රැන්ඩ්බර්ග්",
+   "රූඩේපූර්ට්",
+   "වෙරීනිජින්ග්",
+   "සොවෙටෝ"
+  ],
+  "sk": [
+   "Bloemfontein",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kapské Mesto",
+   "Kimberley",
+   "Mossel Bay",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretória",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Worcester"
+  ],
+  "sl": [
+   "Alberton, Južna Afrika",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Durban",
+   "East London",
+   "Gqeberha",
+   "Johannesburg",
+   "Kimberley",
+   "Mossel Bay",
+   "Oudtshoorn",
+   "Potchefstroom",
+   "Pretoria",
+   "Soweto",
+   "Stellenbosch",
+   "Thohoyandou",
+   "Upington",
+   "Utienhage",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "sn": [
+   "Bloemfontein",
+   "Cape Town",
+   "Durban",
+   "East London",
+   "George, Western Cape",
+   "Johannesburg",
+   "Mthatha",
+   "Nelspruit",
+   "Port Elizabeth",
+   "Pretoria",
+   "Soweto",
+   "Thohoyandou",
+   "Worcester, Western Cape"
+  ],
+  "so": [
+   "Bloemfontein",
+   "Johannesburg",
+   "Kab town",
+   "Pretoria"
+  ],
+  "sq": [
+   "Bloemfontein",
+   "Durban",
+   "Johannesburg",
+   "Kepi",
+   "Nelspruit",
+   "Pretoria",
+   "Vereeniging"
+  ],
+  "sr": [
+   "Јоханезбург",
+   "Блумфонтејн",
+   "Веренигинг",
+   "Дурбан",
+   "Источни Лондон",
+   "Кејптаун",
+   "Кимберли",
+   "Мбомбела",
+   "Порт Елизабет",
+   "Преторија",
+   "Совето",
+   "Фандербајпарк"
+  ],
+  "st": [
+   "Baye",
+   "East London",
+   "Kimberley",
+   "Mangaung",
+   "Motse Kapa",
+   "Nelspruit",
+   "Soweto",
+   "Thekong",
+   "Uitenhage",
+   "Vanderbijlpark",
+   "Vereeniging"
+  ],
+  "sv": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Durban",
+   "East London",
+   "George",
+   "Gqeberha",
+   "Johannesburg",
+   "Kapstaden",
+   "Kimberley",
+   "Knysna",
+   "Mossel Bay",
+   "Mthatha",
+   "Nelspruit",
+   "Oudtshoorn",
+   "Paarl",
+   "Potchefstroom",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upington",
+   "Vereeniging",
+   "Worcester"
+  ],
+  "sw": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "East London",
+   "George, Rasi ya Magharibi",
+   "Johannesburg",
+   "Kimberley",
+   "Knysna",
+   "Mossel Bay",
+   "Mthatha",
+   "Nelspruit",
+   "Oudtshoorn",
+   "Paarl",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Soweto",
+   "Stellenbosch",
+   "Uitenhage",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Worcester, Rasi ya Magharibi"
+  ],
+  "ta": [
+   "உபின்க்ட்டன்",
+   "எலிசபெத் துறைமுகம்",
+   "கிம்பெறலே",
+   "கிழக்கு லண்டன்",
+   "கேப் டவுன்",
+   "சோயிட்டோ",
+   "ஜார்ஜ் டவுன், தென்னாப்பிரிக்கா",
+   "ஜோகானஸ்பேர்க்",
+   "டர்பன்",
+   "நெல்ஸப்ரூட்",
+   "பிரிட்டோரியா",
+   "புளும்பொன்டின்",
+   "ம்தாதா",
+   "ரூடிபூர்ட்",
+   "ரேண்ட்பர்க்",
+   "வெறீனீங்கிங்"
+  ],
+  "te": [
+   "ఈస్ట్ లండన్",
+   "ఉపింగ్టన్",
+   "కింబర్లీ",
+   "కేప్ టౌన్",
+   "జోహాన్స్బర్గ్",
+   "డర్బన్",
+   "నెల్స్ ప్రుయిట్",
+   "పోర్ట్ ఎలిజబెత్",
+   "ప్రిటోరియా",
+   "బ్లామ్ ఫాంటేయిన్",
+   "మథాథా",
+   "రాండ్బర్గ్",
+   "రూడేపోర్ట్",
+   "వెరీనిగింగ్",
+   "సోవెటో"
+  ],
+  "tg": [
+   "Блумфонтейн",
+   "Дурбан",
+   "Йоҳаннесбург",
+   "Кейптаун",
+   "Кимберли",
+   "Претория",
+   "Соуэто"
+  ],
+  "th": [
+   "คิม เบอรี่",
+   "บลูมฟอนเทน",
+   "พริทอเรีย",
+   "พอร์ตเอลิซาเบท",
+   "ราเดบูร์ก",
+   "ออยเทนฮาเก",
+   "อัปพิงตัน",
+   "อีสต์ลอนดอน",
+   "อึมบอมเบลา",
+   "เคปทาวน์",
+   "เดอร์บัน",
+   "เอ็มทาทา",
+   "แวนเดอไบล์พาร์ก",
+   "โจฮันเนสเบิร์ก",
+   "โซเวโต",
+   "โรเดอโปร์ต"
+  ],
+  "tk": [
+   "Keýptaun",
+   "Ýohannesburg"
+  ],
+  "tl": [
+   "Benoni",
+   "Bloemfontein",
+   "Cape Town",
+   "Johannesburg",
+   "Pretoria"
+  ],
+  "tn": [
+   "Alberton",
+   "Benoni",
+   "Bloemfontein",
+   "Brakpan",
+   "Cape Town",
+   "Centurion",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kimberley",
+   "Mthatha",
+   "Nelspruit",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Rodipoto"
+  ],
+  "to": [
+   "Kēpatauni",
+   "Palitōlia",
+   "Pūlumifonitini"
+  ],
+  "tr": [
+   "Bloemfontein",
+   "Durban",
+   "East London",
+   "Johannesburg",
+   "Kap Şehri",
+   "Kimberley",
+   "Mossel Bay",
+   "Mthatha",
+   "Nelspruit",
+   "Oudtshoorn",
+   "Port Elizabeth",
+   "Potchefstroom",
+   "Pretoria",
+   "Rendburg",
+   "Roodepoort",
+   "Soweto",
+   "Stellenbosch",
+   "Upington",
+   "Vereeniging"
+  ],
+  "tt": [
+   "Pretoriä",
+   "Йоһаннесбург",
+   "Кейптаун"
+  ],
+  "ug": [
+   "Kapétown",
+   "Prétoriye",
+   "Yohannésburg"
+  ],
+  "uk": [
+   "Іст-Лондон",
+   "Апінгтон",
+   "Беноні",
+   "Блумфонтейн",
+   "Джордж",
+   "Дурбан",
+   "Ейтенхахе",
+   "Йоганнесбург",
+   "Кейптаун",
+   "Книсна",
+   "Кімберлі",
+   "Мбомбела",
+   "Моссел-Бей",
+   "Мтата",
+   "Порт-Елізабет",
+   "Преторія",
+   "Рандбург",
+   "Рудепурт",
+   "Совето",
+   "Стелленбош",
+   "Тхохояндоу",
+   "Фандербейлпарк",
+   "Ферінігінг"
+  ],
+  "ur": [
+   "البرٹن، جنوبی افریقہ",
+   "اوڈٹشورن",
+   "ایسٹ لندن، مشرقی کیپ",
+   "بریکپن",
+   "بلومفونٹین",
+   "بینونی، گاؤٹینگ",
+   "تھوہویانڈو",
+   "جارج، جنوبی افریقہ",
+   "جوہانسبرگ",
+   "راندبورج",
+   "رودیپورت",
+   "سوویتو",
+   "سٹیلن بوش",
+   "سینچورین، گاؤٹینگ",
+   "متھاتھا",
+   "موسل بے",
+   "نلسپرویت",
+   "ورسیسٹر، ویسٹرن کیپ",
+   "وپینجتون",
+   "ویرینیجنگ",
+   "وینڈربیجلپارک",
+   "پارل",
+   "پاٹشیفٹسروم",
+   "پریٹوریا",
+   "پورٹ الزبتھ",
+   "ڈربن",
+   "کمبرلی",
+   "کنائیسنا",
+   "کیپ ٹاؤن",
+   "یوٹینہیج"
+  ],
+  "uz": [
+   "Benoni",
+   "Durban",
+   "Keyptaun",
+   "Kimberli",
+   "Port-elizabet",
+   "Pretoriya",
+   "Yoxannesburg"
+  ],
+  "vi": [
+   "Bloemfontein",
+   "Cape Town",
+   "Durban",
+   "Gqeberha",
+   "Johannesburg",
+   "Kimberley",
+   "Mthatha",
+   "Nelspruit",
+   "Pretoria",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Upington",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "Đông London"
+  ],
+  "xh": [
+   "Alberton",
+   "Benoni",
+   "Brakpan",
+   "Centurion",
+   "E-Pitoli",
+   "EBloemfontein",
+   "EGoli",
+   "EMonti",
+   "EThekwini",
+   "IBhayi",
+   "IKapa",
+   "IKhimbali",
+   "Mbombela",
+   "Mthatha",
+   "Paarl",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Vanderbijlpark",
+   "Vereeniging"
+  ],
+  "yo": [
+   "Bloemfontein",
+   "Cape Town",
+   "Durban",
+   "Johannesburg",
+   "Kimberley",
+   "Mbombela",
+   "Mthatha",
+   "Port Elizabeth",
+   "Pretoria"
+  ],
+  "zh": [
+   "东伦敦",
+   "乌姆塔塔",
+   "乌平通",
+   "伍斯特",
+   "伍斯特 (西開普省)",
+   "伯諾尼",
+   "伯诺尼",
+   "克尼斯納",
+   "克尼斯纳",
+   "兰德堡",
+   "内尔斯普雷特",
+   "吉科巴哈",
+   "喬治",
+   "喬治 (西開普省)",
+   "奥茨胡恩",
+   "奧茨胡恩",
+   "尤丹赫支",
+   "尤坦黑格",
+   "尼爾斯普魯特",
+   "布拉克潘",
+   "布隆方丹",
+   "帕阿尔",
+   "帕阿爾",
+   "开普敦",
+   "弗里尼欣",
+   "德班",
+   "托霍延杜",
+   "斯泰伦博斯",
+   "斯泰倫博斯",
+   "普勒托利亞",
+   "東倫敦",
+   "格貝哈",
+   "森丘里恩",
+   "比勒陀利亚",
+   "波切夫斯特魯姆",
+   "波切夫斯特鲁姆",
+   "烏姆塔塔",
+   "烏平通",
+   "約翰尼斯堡",
+   "索韋托",
+   "索韦托",
+   "约翰内斯堡",
+   "艾伯頓",
+   "范德拜尔帕克",
+   "范德拜爾帕克",
+   "莫塞尔贝",
+   "莫塞爾貝",
+   "蘭德堡",
+   "金伯利",
+   "金巴利",
+   "開普敦",
+   "魯德普特"
+  ],
+  "zu": [
+   "Alberton",
+   "Brakpan",
+   "Centurion",
+   "East London, Eastern Cape",
+   "I-Oudtshoorn",
+   "I-Upington",
+   "IBloemfontein",
+   "IGeorge, INtshonalanga Kapa",
+   "IKapa",
+   "IKnysna",
+   "IMossel Bay",
+   "IPaarl, INtshonalanga Kapa",
+   "IPitoli",
+   "IPotchefstroom",
+   "IStellenbosch",
+   "ITheku",
+   "IThohoyandou",
+   "IWorcester, INtshonalanga Kapa",
+   "Ibhayi",
+   "Kimberley",
+   "Mbombela",
+   "Mthatha",
+   "Randburg",
+   "Roodepoort",
+   "Soweto",
+   "Uitenhage",
+   "Vanderbijlpark",
+   "Vereeniging",
+   "iGoli"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Konstitusionele Hof van Suid-Afrika",
+   "Parlement van Suid-Afrika",
+   "Regering van Suid-Afrika",
+   "Suid-Afrikaanse Reserwebank"
+  ],
+  "ar": [
+   "برلمان جنوب إفريقيا",
+   "بنك جنوب إفريقيا الاحتياطي",
+   "حكومة جنوب إفريقيا"
+  ],
+  "ca": [
+   "Banc de la Reserva de Sud-àfrica",
+   "Parlament de Sud-àfrica",
+   "Tribunal Constitucional de Sud-àfrica",
+   "govern de Sud-àfrica"
+  ],
+  "cy": [
+   "Llywodraeth De Affrica",
+   "Senedd De Affrica"
+  ],
+  "de": [
+   "Regierung von Südafrika",
+   "South African Reserve Bank",
+   "Südafrikanisches Parlament",
+   "Verfassungsgericht der Republik Südafrika"
+  ],
+  "en": [
+   "Constitutional Court of South Africa",
+   "Government of South Africa",
+   "Parliament of South Africa",
+   "South African Reserve Bank"
+  ],
+  "eo": [
+   "Konstitucia Kortumo de Sud-Afriko",
+   "Parlamento de Sud-Afriko",
+   "Sud-Afrika Rezerba Banko",
+   "registaro de Sud-Afriko"
+  ],
+  "es": [
+   "Banco de la Reserva de Sudáfrica",
+   "Gobierno de Sudáfrica",
+   "Parlamento de Sudáfrica",
+   "Tribunal Constitucional de Sudáfrica"
+  ],
+  "eu": [
+   "Hegoafrikako Konstituzio Auzitegia",
+   "Hegoafrikako Parlamentua"
+  ],
+  "fa": [
+   "دادگاه قانون اساسی آفریقای جنوبی",
+   "پارلمان آفریقای جنوبی"
+  ],
+  "fi": [
+   "Etelä-Afrikan parlamentti",
+   "South African Reserve Bank"
+  ],
+  "fr": [
+   "Cour constitutionnelle d'Afrique du Sud",
+   "Gouvernement d'Afrique du Sud",
+   "Parlement d'Afrique du Sud",
+   "banque centrale sud-africaine"
+  ],
+  "ga": [
+   "Banc Cúlchiste na hAfraice Theas",
+   "Cúirt Bhunreachtúil na hAfraice Theas",
+   "Parlaimint na hAfraice Theas",
+   "Rialtas na hAfraice Theas"
+  ],
+  "gl": [
+   "Banco da Reserva de Suráfrica"
+  ],
+  "he": [
+   "בית המשפט החוקתי של דרום אפריקה",
+   "הבנק המרכזי של דרום אפריקה",
+   "הפרלמנט של דרום אפריקה",
+   "ממשלת דרום אפריקה"
+  ],
+  "hu": [
+   "Dél-afrikai Tartalékbank"
+  ],
+  "hy": [
+   "Հարավաֆրիկյան Հանրապետության Սահմանադրական դատարան",
+   "Հարավաֆրիկյան Հանրապետության խորհրդարան",
+   "Հարավաֆրիկյան Հանրապետության կառավարություն",
+   "Հարավաֆրիկյան պահուստային բանկ"
+  ],
+  "id": [
+   "Mahkamah Konstitusi Afrika Selatan",
+   "Parlemen Afrika Selatan"
+  ],
+  "it": [
+   "Banca centrale sudafricana",
+   "Corte costituzionale del Sudafrica",
+   "Governo del Sudafrica",
+   "Parlamento del Sudafrica"
+  ],
+  "ja": [
+   "アフリカの政府",
+   "南アフリカ共和国の議会",
+   "南アフリカ準備銀行",
+   "憲法裁判所"
+  ],
+  "ko": [
+   "남아프리카 공화국 의회",
+   "남아프리카 준비은행"
+  ],
+  "mk": [
+   "Парламент на ЈАР",
+   "Резервна банка на ЈАР",
+   "Уставен суд на ЈАР",
+   "влада на ЈАР"
+  ],
+  "nb": [
+   "Sør-Afrikas parlament",
+   "Sør-Afrikas sentralbank"
+  ],
+  "nl": [
+   "Grondwettelijk Hof van Zuid-Afrika",
+   "Parlement van Zuid-Afrika",
+   "Regering van Zuid-Afrika",
+   "Zuid-Afrikaanse Reservebank"
+  ],
+  "pl": [
+   "Parlament Południowej Afryki",
+   "Południowoafrykański Bank Rezerw"
+  ],
+  "pt": [
+   "Banco Reserva da África do Sul",
+   "Corte Constitucional da África do Sul",
+   "Governo da África do Sul",
+   "Parlamento da África do Sul",
+   "governo da África do Sul"
+  ],
+  "ro": [
+   "Banca de Rezervă a Africii de Sud",
+   "Parlamentul Africii de Sud"
+  ],
+  "ru": [
+   "Конституционный суд Южноафриканской Республики",
+   "Парламент Южно-Африканской Республики",
+   "Южно-Африканский резервный банк",
+   "правительство ЮАР"
+  ],
+  "sk": [
+   "Juhoafrická centrálna banka"
+  ],
+  "sl": [
+   "Južnoafriška rezervna banka",
+   "Parlament Južne Afrike",
+   "Ustavno sodišče Južne Afrike",
+   "Vlada Južne Afrike"
+  ],
+  "sr": [
+   "Јужноафричка банка резерви",
+   "Уставни суд Јужноафричке Републике"
+  ],
+  "st": [
+   "Banka ya Risefe ya Afrika Borwa",
+   "Lekgotla la Dinyewe la Molaotheo"
+  ],
+  "sv": [
+   "Sydafrikas parlament"
+  ],
+  "th": [
+   "รัฐสภาแอฟริกาใต้"
+  ],
+  "tn": [
+   "Bankakgolo ya Aforikaborwa",
+   "Kgotlatshekelo ya Molaotheo"
+  ],
+  "tr": [
+   "Güney Afrika Parlamentosu"
+  ],
+  "tt": [
+   "Көньяк Африка Республикасы конституция мәхкәмәсе",
+   "Көньяк Африка Республикасы парламенты",
+   "Көньяк Африка Республикасы резерв банкы",
+   "Көньяк Африка Республикасы хөкүмәте"
+  ],
+  "uk": [
+   "Парламент Південно-Африканської Республіки",
+   "Південно-Африканський резервний банк"
+  ],
+  "ur": [
+   "جنوبی افریقا پارلیمان",
+   "حکومت جنوبی افریقا"
+  ],
+  "uz": [
+   "Janubiy Afrika Zaxira banki"
+  ],
+  "vi": [
+   "Nghị viện Nam Phi"
+  ],
+  "xh": [
+   "Urhulumente waseMzantsi Afrika",
+   "iBhanki enguVimba yoMzantsi Afrika",
+   "iNkundla yoMgaqo-siseko"
+  ],
+  "zh": [
+   "南非储备银行",
+   "南非儲備銀行",
+   "南非憲法法院",
+   "南非政府",
+   "南非議會",
+   "南非议会"
+  ],
+  "zu": [
+   "IBhange Lombuso LaseNingizimu Afrika",
+   "IPhalamende laseNingizimu Afrika",
+   "UHulumeni waseNingizimu Afrika",
+   "iNkantolo yoMthethosisekelo"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Cyril Ramaphosa"
+  ],
+  "ar": [
+   "سيريل رامافوزا"
+  ],
+  "az": [
+   "Siril Ramafosa"
+  ],
+  "be": [
+   "Сірыл Рамафоса"
+  ],
+  "bg": [
+   "Сирил Рамафоса"
+  ],
+  "bn": [
+   "সিরিল রামাফোসা"
+  ],
+  "bs": [
+   "Cyril Ramaphosa"
+  ],
+  "ca": [
+   "Cyril Ramaphosa"
+  ],
+  "ckb": [
+   "سیریل ڕامافۆسا"
+  ],
+  "cs": [
+   "Cyril Ramaphosa"
+  ],
+  "cy": [
+   "Cyril Ramaphosa"
+  ],
+  "da": [
+   "Cyril Ramaphosa"
+  ],
+  "de": [
+   "Cyril Ramaphosa"
+  ],
+  "el": [
+   "Σίριλ Ραμαφόζα"
+  ],
+  "en": [
+   "Cyril Ramaphosa"
+  ],
+  "eo": [
+   "Cyril Ramaphosa"
+  ],
+  "es": [
+   "Cyril Ramaphosa"
+  ],
+  "et": [
+   "Cyril Ramaphosa"
+  ],
+  "eu": [
+   "Cyril Ramaphosa"
+  ],
+  "fa": [
+   "سیریل راماپوسا"
+  ],
+  "fi": [
+   "Cyril Ramaphosa"
+  ],
+  "fr": [
+   "Cyril Ramaphosa"
+  ],
+  "ga": [
+   "Cyril Ramaphosa"
+  ],
+  "gl": [
+   "Cyril Ramaphosa"
+  ],
+  "gu": [
+   "સિરિલ રામાફોસા"
+  ],
+  "ha": [
+   "Cyril Ramaphosa"
+  ],
+  "he": [
+   "סיריל רמפוזה"
+  ],
+  "hi": [
+   "सीरिल रामाफोसा"
+  ],
+  "hr": [
+   "Cyril Ramaphosa"
+  ],
+  "hu": [
+   "Cyril Ramaphosa"
+  ],
+  "hy": [
+   "Սիրիլ Ռամաֆոսա"
+  ],
+  "id": [
+   "Cyril Ramaphosa"
+  ],
+  "is": [
+   "Cyril Ramaphosa"
+  ],
+  "it": [
+   "Cyril Ramaphosa"
+  ],
+  "ja": [
+   "シリル・ラマポーザ"
+  ],
+  "ka": [
+   "სირილ რამაფოსა"
+  ],
+  "ko": [
+   "시릴 라마포사"
+  ],
+  "lb": [
+   "Cyril Ramaphosa"
+  ],
+  "lt": [
+   "Cyril Ramaphosa"
+  ],
+  "lv": [
+   "Sirils Ramafosa"
+  ],
+  "mg": [
+   "Cyril Ramaphosa"
+  ],
+  "mk": [
+   "Сирил Рамафоса"
+  ],
+  "ml": [
+   "സിറിൽ റമഫോസ"
+  ],
+  "mr": [
+   "सिरिल रामाफोसा"
+  ],
+  "ms": [
+   "Cyril Ramaphosa"
+  ],
+  "nb": [
+   "Cyril Ramaphosa"
+  ],
+  "ne": [
+   "सिरिल रामापोसा"
+  ],
+  "nl": [
+   "Cyril Ramaphosa"
+  ],
+  "pa": [
+   "ਸਿਰੇਲ ਰਾਮਫੋਸਾ"
+  ],
+  "pl": [
+   "Cyril Ramaphosa"
+  ],
+  "ps": [
+   "سیریل رامافوسا"
+  ],
+  "pt": [
+   "Cyril Ramaphosa"
+  ],
+  "ro": [
+   "Cyril Ramaphosa"
+  ],
+  "ru": [
+   "Сирил Рамафоса"
+  ],
+  "sk": [
+   "Cyril Ramaphosa"
+  ],
+  "sl": [
+   "Cyril Ramaphosa"
+  ],
+  "sn": [
+   "Cyril Ramaphosa"
+  ],
+  "so": [
+   "Cyril Ramaphosa"
+  ],
+  "sq": [
+   "Matamela Cyril Ramaphosa"
+  ],
+  "sr": [
+   "Сирил Рамафоса"
+  ],
+  "st": [
+   "Cyril Ramaphosa"
+  ],
+  "sv": [
+   "Cyril Ramaphosa"
+  ],
+  "sw": [
+   "Cyril Ramaphosa"
+  ],
+  "ta": [
+   "சிறில் ரமபோசா"
+  ],
+  "tg": [
+   "Сирил Рамафоса"
+  ],
+  "th": [
+   "ไซริล รามาโฟซา"
+  ],
+  "tn": [
+   "Cyril Ramaphosa"
+  ],
+  "tr": [
+   "Cyril Ramaphosa"
+  ],
+  "tt": [
+   "Сирил Рамафоса"
+  ],
+  "uk": [
+   "Матамела Сиріл Рамафоса"
+  ],
+  "ur": [
+   "سیریل رامافوسا"
+  ],
+  "uz": [
+   "Cyril Ramaphosa"
+  ],
+  "vi": [
+   "Cyril Ramaphosa"
+  ],
+  "xh": [
+   "UCyril Ramaphosa"
+  ],
+  "yo": [
+   "Cyril Ramaphosa"
+  ],
+  "zh": [
+   "西里尔·拉马福萨",
+   "西里爾·拉瑪佛沙",
+   "西里爾·拉馬福薩"
+  ],
+  "zu": [
+   "Cyril Ramaphosa"
+  ]
+ }
+}

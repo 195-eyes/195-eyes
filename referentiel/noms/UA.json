@@ -1,0 +1,5490 @@
+{
+ "code": "UA",
+ "fiche": "Q212",
+ "nom": {
+  "af": [
+   "Oekraïne"
+  ],
+  "am": [
+   "ዩክሬን"
+  ],
+  "ar": [
+   "أوكرانيا"
+  ],
+  "ay": [
+   "Ukraniya"
+  ],
+  "az": [
+   "Ukrayna"
+  ],
+  "be": [
+   "Украіна"
+  ],
+  "bg": [
+   "Украйна"
+  ],
+  "bn": [
+   "ইউক্রেন"
+  ],
+  "bo": [
+   "ཨུཀ་རཡི་ནི།"
+  ],
+  "bs": [
+   "Ukrajina"
+  ],
+  "ca": [
+   "Ucraïna"
+  ],
+  "ckb": [
+   "ئوکراینا"
+  ],
+  "cs": [
+   "Ukrajina"
+  ],
+  "cy": [
+   "Wcráin"
+  ],
+  "da": [
+   "Ukraine"
+  ],
+  "de": [
+   "Ukraine"
+  ],
+  "dv": [
+   "ޔުކްރެއިން"
+  ],
+  "dz": [
+   "ཡུ་ཀེ་རེན།"
+  ],
+  "el": [
+   "Ουκρανία"
+  ],
+  "en": [
+   "Ukraine"
+  ],
+  "eo": [
+   "Ukrainio"
+  ],
+  "es": [
+   "Ucrania"
+  ],
+  "et": [
+   "Ukraina"
+  ],
+  "eu": [
+   "Ukraina"
+  ],
+  "fa": [
+   "اوکراین"
+  ],
+  "fi": [
+   "Ukraina"
+  ],
+  "fj": [
+   "Ukraine"
+  ],
+  "fo": [
+   "Ukraina"
+  ],
+  "fr": [
+   "Ukraine"
+  ],
+  "ga": [
+   "an Úcráin"
+  ],
+  "gl": [
+   "Ucraína"
+  ],
+  "gn": [
+   "Ukyaña"
+  ],
+  "gu": [
+   "યુક્રેન"
+  ],
+  "ha": [
+   "Ukraniya"
+  ],
+  "he": [
+   "אוקראינה"
+  ],
+  "hi": [
+   "यूक्रेन"
+  ],
+  "hr": [
+   "Ukrajina"
+  ],
+  "ht": [
+   "Ikrèn"
+  ],
+  "hu": [
+   "Ukrajna"
+  ],
+  "hy": [
+   "Ուկրաինա"
+  ],
+  "id": [
+   "Ukraina"
+  ],
+  "ig": [
+   "Yukrain"
+  ],
+  "is": [
+   "Úkraína"
+  ],
+  "it": [
+   "Ucraina"
+  ],
+  "ja": [
+   "ウクライナ"
+  ],
+  "ka": [
+   "უკრაინა"
+  ],
+  "kk": [
+   "Украина"
+  ],
+  "kl": [
+   "Ukraine"
+  ],
+  "km": [
+   "អ៊ុយក្រែន"
+  ],
+  "kn": [
+   "ಯುಕ್ರೇನ್"
+  ],
+  "ko": [
+   "우크라이나"
+  ],
+  "ku": [
+   "Ûkrayna"
+  ],
+  "ky": [
+   "Украина"
+  ],
+  "lb": [
+   "Ukrain"
+  ],
+  "lo": [
+   "ປະເທດອູແກຣນ"
+  ],
+  "lt": [
+   "Ukraina"
+  ],
+  "lv": [
+   "Ukraina"
+  ],
+  "mg": [
+   "Okraina"
+  ],
+  "mi": [
+   "Ūkareinga"
+  ],
+  "mk": [
+   "Украина"
+  ],
+  "ml": [
+   "ഉക്രൈൻ"
+  ],
+  "mn": [
+   "Украйн"
+  ],
+  "mr": [
+   "युक्रेन"
+  ],
+  "ms": [
+   "Ukraine"
+  ],
+  "mt": [
+   "Ukrajna"
+  ],
+  "my": [
+   "ယူကရိန်းနိုင်ငံ"
+  ],
+  "nb": [
+   "Ukraina"
+  ],
+  "ne": [
+   "युक्रेन"
+  ],
+  "nl": [
+   "Oekraïne"
+  ],
+  "om": [
+   "Yuukireen"
+  ],
+  "pa": [
+   "ਯੂਕ੍ਰੇਨ"
+  ],
+  "pl": [
+   "Ukraina"
+  ],
+  "ps": [
+   "اوکراين"
+  ],
+  "pt": [
+   "Ucrânia"
+  ],
+  "qu": [
+   "Ukranya"
+  ],
+  "ro": [
+   "Ucraina"
+  ],
+  "ru": [
+   "Украина"
+  ],
+  "rw": [
+   "Ikerene"
+  ],
+  "sd": [
+   "يوڪرين"
+  ],
+  "si": [
+   "යුක්‍රේනය"
+  ],
+  "sk": [
+   "Ukrajina"
+  ],
+  "sl": [
+   "Ukrajina"
+  ],
+  "sm": [
+   "Iukureini"
+  ],
+  "sn": [
+   "Ukraine"
+  ],
+  "so": [
+   "Ukrain"
+  ],
+  "sq": [
+   "Ukraina"
+  ],
+  "sr": [
+   "Украјина"
+  ],
+  "st": [
+   "Ukraine"
+  ],
+  "sv": [
+   "Ukraina"
+  ],
+  "sw": [
+   "Ukraine"
+  ],
+  "ta": [
+   "உக்ரைன்"
+  ],
+  "te": [
+   "ఉక్రెయిన్"
+  ],
+  "tg": [
+   "Украина"
+  ],
+  "th": [
+   "ประเทศยูเครน"
+  ],
+  "ti": [
+   "ዩክሬን"
+  ],
+  "tk": [
+   "Ukraina"
+  ],
+  "tl": [
+   "Ukranya"
+  ],
+  "tn": [
+   "Ukraine"
+  ],
+  "to": [
+   "ʻŪkalaʻine"
+  ],
+  "tr": [
+   "Ukrayna"
+  ],
+  "tt": [
+   "Украина"
+  ],
+  "ug": [
+   "ئۇكرائىنا"
+  ],
+  "uk": [
+   "Україна"
+  ],
+  "ur": [
+   "یوکرائن"
+  ],
+  "uz": [
+   "Ukraina"
+  ],
+  "vi": [
+   "Ukraina"
+  ],
+  "xh": [
+   "Ukraine"
+  ],
+  "yo": [
+   "Ukréìn"
+  ],
+  "zh": [
+   "乌克兰",
+   "烏克蘭"
+  ],
+  "zu": [
+   "IYukreyini"
+  ]
+ },
+ "variante": {
+  "bn": [
+   "উক্রাইনা"
+  ],
+  "ca": [
+   "República d'Ucraïna"
+  ],
+  "ckb": [
+   "ئوکراین",
+   "ئۆکرانیا",
+   "ئۆکراینا"
+  ],
+  "cy": [
+   "Iwcrain",
+   "Wcrain",
+   "yr Wcráin"
+  ],
+  "en": [
+   "Ukr.",
+   "Ukrainia",
+   "Ukraïna"
+  ],
+  "eo": [
+   "Ukrainujo"
+  ],
+  "es": [
+   "Ucraina",
+   "Ukrainia"
+  ],
+  "fr": [
+   "Ukr."
+  ],
+  "ja": [
+   "ウクライナ共和国"
+  ],
+  "ko": [
+   "우크라이나 공화국"
+  ],
+  "nl": [
+   "Oekraiene",
+   "Oekraine"
+  ],
+  "pl": [
+   "Україна"
+  ],
+  "pt": [
+   "Ukr.",
+   "Ukrainia",
+   "ua"
+  ],
+  "si": [
+   "යුක්රේනය"
+  ],
+  "tg": [
+   "Укроин",
+   "Укроина",
+   "Укройин",
+   "Укройн"
+  ],
+  "th": [
+   "อูกรายีนา"
+  ],
+  "ti": [
+   "ua",
+   "ኡክራይና",
+   "ዩክረይን"
+  ],
+  "uk": [
+   "Ukraïna",
+   "ua",
+   "Вкраїна"
+  ],
+  "ur": [
+   "یوکرین"
+  ],
+  "vi": [
+   "U-crai-na",
+   "Ucraina",
+   "Uy Kiên",
+   "Ô Khắc Lan"
+  ],
+  "zh": [
+   "乌克兰"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "أوكراني",
+   "أوكرانية",
+   "أوكرانيون"
+  ],
+  "bn": [
+   "ইউক্রেনীয়"
+  ],
+  "ca": [
+   "ucraïnesa",
+   "ucraïnesos",
+   "ucraïnès"
+  ],
+  "cs": [
+   "Ukrajinec",
+   "Ukrajinka"
+  ],
+  "de": [
+   "Ukrainer",
+   "Ukrainerin",
+   "Ukrainerinnen"
+  ],
+  "en": [
+   "Ukrainian"
+  ],
+  "eo": [
+   "ukraino"
+  ],
+  "es": [
+   "ucraniana",
+   "ucraniano"
+  ],
+  "et": [
+   "ukrainlane"
+  ],
+  "fr": [
+   "Ukrainien",
+   "Ukrainienne"
+  ],
+  "ga": [
+   "Úcránach"
+  ],
+  "he": [
+   "אוקראיני",
+   "אוקראינית"
+  ],
+  "hu": [
+   "ukrán"
+  ],
+  "it": [
+   "ucraina",
+   "ucraine",
+   "ucraini",
+   "ucraino"
+  ],
+  "nl": [
+   "Oekraïner",
+   "Oekraïners"
+  ],
+  "pl": [
+   "Ukrainiec",
+   "Ukrainka"
+  ],
+  "pt": [
+   "ucraniano"
+  ],
+  "ro": [
+   "ucrainean",
+   "ucraineancă",
+   "ucraineni"
+  ],
+  "ru": [
+   "украинец",
+   "украинка",
+   "украинцы"
+  ],
+  "uk": [
+   "українець",
+   "українка",
+   "українці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Kijif"
+  ],
+  "am": [
+   "ኪየቭ"
+  ],
+  "ar": [
+   "كييف"
+  ],
+  "az": [
+   "Kiyev"
+  ],
+  "be": [
+   "Кіеў"
+  ],
+  "bg": [
+   "Киев"
+  ],
+  "bn": [
+   "কিয়েভ"
+  ],
+  "bo": [
+   "ཀིབ།"
+  ],
+  "bs": [
+   "Kijev"
+  ],
+  "ca": [
+   "Kíiv"
+  ],
+  "ckb": [
+   "کیێڤ"
+  ],
+  "cs": [
+   "Kyjev"
+  ],
+  "cy": [
+   "Kyiv"
+  ],
+  "da": [
+   "Kyiv"
+  ],
+  "de": [
+   "Kiew"
+  ],
+  "el": [
+   "Κίεβο"
+  ],
+  "en": [
+   "Kyiv"
+  ],
+  "eo": [
+   "Kievo"
+  ],
+  "es": [
+   "Kiev"
+  ],
+  "et": [
+   "Kiiev"
+  ],
+  "eu": [
+   "Kiev"
+  ],
+  "fa": [
+   "کی‌یف"
+  ],
+  "fi": [
+   "Kiova"
+  ],
+  "fo": [
+   "Kyiv"
+  ],
+  "fr": [
+   "Kiev"
+  ],
+  "ga": [
+   "Cív"
+  ],
+  "gl": [
+   "Kíiv"
+  ],
+  "gn": [
+   "Kiev"
+  ],
+  "gu": [
+   "ક્યીવ"
+  ],
+  "ha": [
+   "Kiev"
+  ],
+  "he": [
+   "קייב"
+  ],
+  "hi": [
+   "कीव"
+  ],
+  "hr": [
+   "Kijev"
+  ],
+  "ht": [
+   "Kyèv"
+  ],
+  "hu": [
+   "Kijev"
+  ],
+  "hy": [
+   "Կիև"
+  ],
+  "id": [
+   "Kyiv"
+  ],
+  "is": [
+   "Kænugarður"
+  ],
+  "it": [
+   "Kiev"
+  ],
+  "ja": [
+   "キーウ"
+  ],
+  "ka": [
+   "კიევი"
+  ],
+  "kk": [
+   "Киев"
+  ],
+  "kl": [
+   "Kyiv"
+  ],
+  "km": [
+   "កៀវ"
+  ],
+  "kn": [
+   "ಕೀವ್"
+  ],
+  "ko": [
+   "키이우"
+  ],
+  "ku": [
+   "Kyiv"
+  ],
+  "ky": [
+   "Киев"
+  ],
+  "lb": [
+   "Kyjiw"
+  ],
+  "lo": [
+   "ຄີຟ"
+  ],
+  "lt": [
+   "Kijevas"
+  ],
+  "lv": [
+   "Kijiva"
+  ],
+  "mg": [
+   "Kiev"
+  ],
+  "mi": [
+   "Kieu"
+  ],
+  "mk": [
+   "Киев"
+  ],
+  "ml": [
+   "കീവ്"
+  ],
+  "mn": [
+   "Киев"
+  ],
+  "mr": [
+   "क्यीव"
+  ],
+  "ms": [
+   "Kyiv"
+  ],
+  "mt": [
+   "Kiev"
+  ],
+  "my": [
+   "ကီးယက်မြို့"
+  ],
+  "nb": [
+   "Kyiv"
+  ],
+  "ne": [
+   "किभ"
+  ],
+  "nl": [
+   "Kiev"
+  ],
+  "pa": [
+   "ਕੀਵ"
+  ],
+  "pl": [
+   "Kijów"
+  ],
+  "ps": [
+   "کيېف"
+  ],
+  "pt": [
+   "Kiev"
+  ],
+  "qu": [
+   "Kiyiw"
+  ],
+  "ro": [
+   "Kiev"
+  ],
+  "ru": [
+   "Киев"
+  ],
+  "rw": [
+   "Kyiv"
+  ],
+  "sd": [
+   "ڪيف"
+  ],
+  "si": [
+   "කිව්"
+  ],
+  "sk": [
+   "Kyjev"
+  ],
+  "sl": [
+   "Kijev"
+  ],
+  "sn": [
+   "Kyiv"
+  ],
+  "sq": [
+   "Kievi"
+  ],
+  "sr": [
+   "Кијев"
+  ],
+  "st": [
+   "Kyїv"
+  ],
+  "sv": [
+   "Kiev"
+  ],
+  "sw": [
+   "Kiev"
+  ],
+  "ta": [
+   "கீவ்"
+  ],
+  "te": [
+   "క్యివ్"
+  ],
+  "tg": [
+   "Киив"
+  ],
+  "th": [
+   "เคียฟ"
+  ],
+  "ti": [
+   "ኪየቭ"
+  ],
+  "tk": [
+   "Kyýiw"
+  ],
+  "tl": [
+   "Kyiv"
+  ],
+  "to": [
+   "Kiivi"
+  ],
+  "tr": [
+   "Kiev"
+  ],
+  "tt": [
+   "Киев"
+  ],
+  "ug": [
+   "كىيېۋ"
+  ],
+  "uk": [
+   "Київ"
+  ],
+  "ur": [
+   "کیف"
+  ],
+  "uz": [
+   "Kiyev"
+  ],
+  "vi": [
+   "Kyiv"
+  ],
+  "xh": [
+   "Kyiv"
+  ],
+  "yo": [
+   "Kiev"
+  ],
+  "zh": [
+   "基輔",
+   "基辅"
+  ],
+  "zu": [
+   "IKiyevi"
+  ]
+ },
+ "region": {
+  "af": [
+   "Charkif-oblast",
+   "Cherson-oblast",
+   "Chmelnitski-oblast",
+   "Dnipropetrofsk-oblast",
+   "Donetsk-oblast",
+   "Iwano-Frankifsk-oblast",
+   "Kijif",
+   "Kirowohrad-oblast",
+   "Kiëf-oblast",
+   "Loehansk-oblast",
+   "Lwif-oblast",
+   "Mikolajif-oblast",
+   "Odessa-oblast",
+   "Outonome Republiek Krim",
+   "Poltawa-oblast",
+   "Riwne-oblast",
+   "Saporisja-oblast",
+   "Sewastopol",
+   "Sjitomir-oblast",
+   "Soemi-oblast",
+   "Ternopil-oblast",
+   "Transkarpatië-oblast",
+   "Tsjerkasi-oblast",
+   "Tsjerniftsi-oblast",
+   "Tsjernihif-oblast",
+   "Winnitsja-oblast",
+   "Wolhinië-oblast"
+  ],
+  "am": [
+   "ኪየቭ"
+  ],
+  "ar": [
+   "أوبلاست أوديسا",
+   "أوبلاست دونيتسك",
+   "إيفانو فرانكيفسك أوبلاست",
+   "ترنوبل أُبلَست",
+   "تشيرنيفتسي أوبلاست",
+   "جمهورية القرم ذاتية الحكم",
+   "خاركيف أوبلاست",
+   "خملنيتسكي أوبلاست",
+   "خيرسون أوبلاست",
+   "دنيبروبتروفسك أوبلاست",
+   "ريفنا أوبلاست",
+   "زاكارباتيا أوبلاست",
+   "زبرجية أُبلَست",
+   "زيتومير أوبلاست",
+   "سومي أوبلاست",
+   "سيفاستوبول",
+   "فولين أوبلاست",
+   "كيروفوهراد أوبلاست",
+   "كييف",
+   "كييف أوبلاست",
+   "لوهانسك أوبلاست",
+   "مقاطعة بولتافا",
+   "مقاطعة تشرنيهيف",
+   "مقاطعة تشيركاسي",
+   "مقاطعة فينيتسا",
+   "مقاطعة لفيف",
+   "ميكولايف أوبلاست"
+  ],
+  "az": [
+   "Dnepropetrovsk vilayəti",
+   "Donetsk vilayəti",
+   "Jitomir vilayəti",
+   "Kirovoqrad vilayəti",
+   "Kiyev",
+   "Kiyev vilayəti",
+   "Krım Muxtar Respublikası",
+   "Luqansk vilayəti",
+   "Lvov vilayəti",
+   "Nikolayev vilayəti",
+   "Odessa vilayəti",
+   "Poltava vilayəti",
+   "Rovno vilayəti",
+   "Sevastopol",
+   "Sumı vilayəti",
+   "Ternopil vilayəti",
+   "Vinnitsya vilayəti",
+   "Volın vilayəti",
+   "Xarkov vilayəti",
+   "Xerson vilayəti",
+   "Xmelnitski vilayəti",
+   "Zakarpattya vilayəti",
+   "Zaporojya vilayəti",
+   "Çerkası vilayəti",
+   "Çerniqov vilayəti",
+   "Çernivtsı vilayəti",
+   "İvano-Frankivsk vilayəti"
+  ],
+  "be": [
+   "Івана-Франкоўская вобласць",
+   "Адэская вобласць",
+   "Аўтаномная Рэспубліка Крым",
+   "Валынская вобласць",
+   "Вінніцкая вобласць",
+   "Данецкая вобласць",
+   "Днепрапятроўская вобласць",
+   "Жытомірская вобласць",
+   "Закарпацкая вобласць",
+   "Запарожская вобласць",
+   "Кіеў",
+   "Кіеўская вобласць",
+   "Кіраваградская вобласць",
+   "Луганская вобласць",
+   "Львоўская вобласць",
+   "Мікалаеўская вобласць",
+   "Палтаўская вобласць",
+   "Ровенская вобласць",
+   "Севастопаль",
+   "Сумская вобласць",
+   "Харкаўская вобласць",
+   "Херсонская вобласць",
+   "Хмяльніцкая вобласць",
+   "Цярнопальская вобласць",
+   "Чаркаская вобласць",
+   "Чарнавіцкая вобласць",
+   "Чарнігаўская вобласць"
+  ],
+  "bg": [
+   "Автономна република Крим",
+   "Виницка област",
+   "Волинска област",
+   "Днепропетровска област",
+   "Донецка област",
+   "Житомирска област",
+   "Закарпатска област",
+   "Запорожка област",
+   "Ивано-Франкивска област",
+   "Киев",
+   "Киевска област",
+   "Кировоградска област",
+   "Лвовска област",
+   "Луганска област",
+   "Николаевска област",
+   "Одеска област",
+   "Полтавска област",
+   "Ровненска област",
+   "Севастопол",
+   "Сумска област",
+   "Тернополска област",
+   "Харковска област",
+   "Херсонска област",
+   "Хмелницка област",
+   "Черкаска област",
+   "Черниговска област",
+   "Черновицка област"
+  ],
+  "bn": [
+   "ইভানো-ফ্রাঙ্কিভস্ক ওব্লাস্ট",
+   "ওডেস্যা ওব্লাস্ট",
+   "কারকিভ ওব্লাস্ট",
+   "কিভ ওব্লাস্ট",
+   "কিয়েভ",
+   "কিরোভোরাদ ওব্লাস্ট",
+   "খেমেলনিতস্কি ওব্লাস্ট",
+   "খেরসন ওব্লাস্ট",
+   "চেরকাসি ওব্লাস্ট",
+   "চের্নিভিৎসি ওব্লাস্ট",
+   "চের্নিহিভ ওব্লাস্ট",
+   "জাকারপাত্তিয়া ওব্লাস্ট",
+   "জ্যটোমার ওপল্লাস্ট",
+   "জ্যাপরিঝিঝিয়া ওব্লাস্ট",
+   "টের্নোপিল ওব্লাস্ট",
+   "ডোনেস্ক ওব্লাস্ট",
+   "নিপ্রপেত্রভস্ক ওব্লাস্ট",
+   "পোল্টাভা ওব্লাস্ট",
+   "ভিনিৎসিয়া ওব্লাস্ট",
+   "ভোলিন ওব্লাস্ট",
+   "মাইকোলাইভ ওব্লাস্ট",
+   "রিভনে ওব্লাস্ট",
+   "লিভিভ ওব্লাস্ট",
+   "লুহানস্ক ওব্লাস্ট",
+   "সুম্যি ওব্লাস্ট",
+   "সেভাস্তোপোল",
+   "স্বায়ত্তশাসিত প্রজাতন্ত্রী ক্রিমিয়া"
+  ],
+  "bo": [
+   "ཀིབ།"
+  ],
+  "bs": [
+   "Autonomna Republika Krim",
+   "Dnjipropetrovska oblast",
+   "Donjecka oblast",
+   "Harkivska oblast",
+   "Hersonska oblast",
+   "Hmeljnička oblast",
+   "Ivano-Frankivska oblast",
+   "Kijev",
+   "Kijevska oblast",
+   "Kirovogradska oblast",
+   "Lavovska oblast",
+   "Luganska oblast",
+   "Mikolajivska oblast",
+   "Odeska oblast",
+   "Poltavska oblast",
+   "Rivanjska oblast",
+   "Sevastopolj",
+   "Sumska oblast",
+   "Ternopiljska oblast",
+   "Vinička oblast",
+   "Volinjska oblast",
+   "Zakarpatska oblast",
+   "Zaporiška oblast",
+   "Čerkaška oblast",
+   "Černjihivska oblast",
+   "Černjivačka oblast",
+   "Žitomirska oblast"
+  ],
+  "ca": [
+   "Kíiv",
+   "República Autònoma de Crimea",
+   "Sebastòpol",
+   "Transcarpàcia",
+   "óblast d'Ivano-Frankivsk",
+   "óblast d'Odessa",
+   "óblast de Dnipropetrovsk",
+   "óblast de Donetsk",
+   "óblast de Jitòmir",
+   "óblast de Kherson",
+   "óblast de Khmelnitski",
+   "óblast de Khàrkiv",
+   "óblast de Kirovohrad",
+   "óblast de Kíiv",
+   "óblast de Luhansk",
+   "óblast de Lviv",
+   "óblast de Mikolaiv",
+   "óblast de Poltava",
+   "óblast de Rivne",
+   "óblast de Sumi",
+   "óblast de Ternòpil",
+   "óblast de Txerkassi",
+   "óblast de Txernivtsí",
+   "óblast de Txerníhiv",
+   "óblast de Volín",
+   "óblast de Vínnitsia",
+   "óblast de Zaporíjia"
+  ],
+  "ckb": [
+   "ئۆدێسا ئۆبلاست",
+   "ئیڤانۆ-فرانکیڤسک ئۆبلاست",
+   "تێرنۆپیل ئۆبلاست",
+   "خارکیڤ ئۆبلاست",
+   "خمێلنیتسکی ئۆبلاست",
+   "خێرسۆن ئۆبلاست",
+   "دنیپرۆپێترۆڤسک ئۆبلاست",
+   "زاپۆریژیا ئۆبلاست",
+   "زەکەرپاتیا ئۆبلاست",
+   "سومی ئۆبلاست",
+   "سیڤاستۆپۆڵ",
+   "لوھانسک ئۆبلاست",
+   "لڤیڤ ئۆبلاست",
+   "میکۆلایڤ ئۆبلاست",
+   "پۆلتاڤا ئۆبلاست",
+   "چێرنیھێڤس ئۆبلاست",
+   "چێرکاسی ئۆبلاست",
+   "ڕێڤنا ئۆبلاست",
+   "ژیتۆمیر ئۆبلاست",
+   "ڤۆلین ئۆبلاست",
+   "ڤینیتسیا ئۆبلاست",
+   "کیرۆڤۆھراد ئۆبلاست",
+   "کیێڤ",
+   "کیێڤ ئۆبلاست"
+  ],
+  "cs": [
+   "Autonomní republika Krym",
+   "Charkovská oblast",
+   "Chersonská oblast",
+   "Chmelnycká oblast",
+   "Dněpropetrovská oblast",
+   "Doněcká oblast",
+   "Ivanofrankivská oblast",
+   "Kirovohradská oblast",
+   "Kyjev",
+   "Kyjevská oblast",
+   "Luhanská oblast",
+   "Lvovská oblast",
+   "Mykolajivská oblast",
+   "Oděská oblast",
+   "Poltavská oblast",
+   "Rovenská oblast",
+   "Sevastopol",
+   "Sumská oblast",
+   "Ternopilská oblast",
+   "Vinnycká oblast",
+   "Volyňská oblast",
+   "Zakarpatská oblast",
+   "Záporožská oblast",
+   "Čerkaská oblast",
+   "Černihivská oblast",
+   "Černovická oblast",
+   "Žytomyrská oblast"
+  ],
+  "cy": [
+   "Gweriniaeth Hunanlywodraethol y Crimea",
+   "Kyiv",
+   "Sefastopol",
+   "Zhytomyr Oblast"
+  ],
+  "da": [
+   "Autonome Republik Krim",
+   "Dnipropetrovsk oblast",
+   "Donetsk oblast",
+   "Ivano-Frankivsk oblast",
+   "Kharkiv oblast",
+   "Kherson oblast",
+   "Khmelnytskyj oblast",
+   "Kirovohrad oblast",
+   "Kyiv",
+   "Kyiv oblast",
+   "Luhansk oblast",
+   "Lviv oblast",
+   "Mykolajiv oblast",
+   "Odessa oblast",
+   "Poltava oblast",
+   "Rivne oblast",
+   "Sevastopol",
+   "Sumy oblast",
+   "Ternopil oblast",
+   "Tjerkaska oblast",
+   "Tjernihiv oblast",
+   "Tjernivtsi oblast",
+   "Vinnytska oblast",
+   "Volyn oblast",
+   "Zakarpatska oblast",
+   "Zaporizjzja oblast",
+   "Zjytomyr oblast"
+  ],
+  "de": [
+   "Autonome Republik Krim",
+   "Kiew",
+   "Oblast Charkiw",
+   "Oblast Cherson",
+   "Oblast Chmelnyzkyj",
+   "Oblast Dnipropetrowsk",
+   "Oblast Donezk",
+   "Oblast Iwano-Frankiwsk",
+   "Oblast Kirowohrad",
+   "Oblast Kyjiw",
+   "Oblast Luhansk",
+   "Oblast Lwiw",
+   "Oblast Mykolajiw",
+   "Oblast Odessa",
+   "Oblast Poltawa",
+   "Oblast Riwne",
+   "Oblast Saporischschja",
+   "Oblast Schytomyr",
+   "Oblast Sumy",
+   "Oblast Ternopil",
+   "Oblast Transkarpatien",
+   "Oblast Tscherkassy",
+   "Oblast Tschernihiw",
+   "Oblast Tscherniwzi",
+   "Oblast Winnyzja",
+   "Oblast Wolhynien",
+   "Sewastopol"
+  ],
+  "el": [
+   "Όμπλαστ Βινίτσια",
+   "Όμπλαστ Βολίν",
+   "Όμπλαστ Ζαπορίζια",
+   "Όμπλαστ Ιβάνο-Φρανκίβσκ",
+   "Όμπλαστ Κιέβου",
+   "Όμπλαστ Κιροβόχραντ",
+   "Όμπλαστ Λβιβ",
+   "Όμπλαστ Ρίβνε",
+   "Όμπλαστ Σούμι",
+   "Όμπλαστ Τερνόπιλ",
+   "Όμπλαστ Τσερκάσι",
+   "Όμπλαστ Τσερνίχιβ",
+   "Όμπλαστ Χερσώνας",
+   "Όμπλαστ Χμελνίτσκι",
+   "Όμπλαστ της Οδησσού",
+   "Όμπλαστ της Πολτάβα",
+   "Όμπλαστ της Υπερκαρπαθίας",
+   "Όμπλαστ του Ζιτομίρ",
+   "Όμπλαστ του Μικολάιβ",
+   "Όμπλαστ του Ντνιπροπετρόβσκ",
+   "Όμπλαστ του Ντονέτσκ",
+   "Όμπλαστ του Τσερνιβτσί",
+   "Όμπλαστ του Χάρκιβ",
+   "Αυτόνομη Δημοκρατία της Κριμαίας",
+   "Κίεβο",
+   "Περιφέρεια Λουγκάνσκ",
+   "Σεβαστούπολη"
+  ],
+  "en": [
+   "Autonomous Republic of Crimea",
+   "Cherkasy Oblast",
+   "Chernihiv Oblast",
+   "Chernivtsi Oblast",
+   "Dnipropetrovsk Oblast",
+   "Donetsk Oblast",
+   "Ivano-Frankivsk Oblast",
+   "Kharkiv Oblast",
+   "Kherson Oblast",
+   "Khmelnytskyi Oblast",
+   "Kirovohrad Oblast",
+   "Kyiv",
+   "Kyiv Oblast",
+   "Luhansk Oblast",
+   "Lviv Oblast",
+   "Mykolaiv Oblast",
+   "Odesa Oblast",
+   "Poltava Oblast",
+   "Rivne Oblast",
+   "Sevastopol",
+   "Sumy Oblast",
+   "Ternopil Oblast",
+   "Vinnytsia Oblast",
+   "Volyn Oblast",
+   "Zakarpattia Oblast",
+   "Zaporizhzhia Oblast",
+   "Zhytomyr Oblast"
+  ],
+  "eo": [
+   "Aŭtonoma Respubliko Krimeo",
+   "Dnipropetrovska provinco",
+   "Donecka provinco",
+   "Ivano-Frankivska provinco",
+   "Kieva provinco",
+   "Kievo",
+   "Kirovohrada provinco",
+   "Luhanska provinco",
+   "Lviva provinco",
+   "Mikolajeva provinco",
+   "Odesa provinco",
+   "Poltava provinco",
+   "Rivna provinco",
+   "Sebastopolo",
+   "Sumia provinco",
+   "Ternopila provinco",
+   "Transkarpata provinco",
+   "Vinica provinco",
+   "Volina provinco",
+   "Zaporiĵa provinco",
+   "Ĉerkasa provinco",
+   "Ĉernihiva provinco",
+   "Ĉernivca provinco",
+   "Ĥarkiva provinco",
+   "Ĥersona provinco",
+   "Ĥmelnicka provinco",
+   "Ĵitomira provinco"
+  ],
+  "es": [
+   "Jersón",
+   "Kiev",
+   "Oblast de Lugansk",
+   "República autónoma de Crimea",
+   "Sebastopol",
+   "Óblast de Cherkasy",
+   "Óblast de Chernivtsi",
+   "Óblast de Chernígov",
+   "Óblast de Dnipropetrovsk",
+   "Óblast de Donetsk",
+   "Óblast de Ivano-Frankivsk",
+   "Óblast de Jmelnitski",
+   "Óblast de Járkov",
+   "Óblast de Kiev",
+   "Óblast de Kirovogrado",
+   "Óblast de Leópolis",
+   "Óblast de Mikoláyiv",
+   "Óblast de Odesa",
+   "Óblast de Poltava",
+   "Óblast de Rivne",
+   "Óblast de Sumy",
+   "Óblast de Ternópil",
+   "Óblast de Transcarpacia",
+   "Óblast de Volyn",
+   "Óblast de Vínnytsia",
+   "Óblast de Zaporiyia",
+   "Óblast de Zhitómir"
+  ],
+  "et": [
+   "Dnipropetrovski oblast",
+   "Donetski oblast",
+   "Harkivi oblast",
+   "Hersoni oblast",
+   "Hmelnõtskõi oblast",
+   "Ivano-Frankivski oblast",
+   "Kiiev",
+   "Kiievi oblast",
+   "Kirovohradi oblast",
+   "Krimmi Autonoomne Vabariik",
+   "Luhanski oblast",
+   "Lvivi oblast",
+   "Mõkolajivi oblast",
+   "Odessa oblast",
+   "Poltava oblast",
+   "Rivne oblast",
+   "Sevastopol",
+   "Sumõ oblast",
+   "Taga-Karpaatia",
+   "Ternopili oblast",
+   "Tšerkassõ oblast",
+   "Tšernihivi oblast",
+   "Tšernivtsi oblast",
+   "Vinnõtsja oblast",
+   "Volõõnia oblast",
+   "Zaporižžja oblast",
+   "Žõtomõri oblast"
+  ],
+  "eu": [
+   "Dnipropetrovskeko oblasta",
+   "Donetskeko oblasta",
+   "Ivano-Frankivskeko oblasta",
+   "Kharkiveko oblasta",
+   "Khersongo oblasta",
+   "Khmelnytskyko oblasta",
+   "Kiev",
+   "Kieveko oblasta",
+   "Kirovohradeko oblasta",
+   "Krimeako Errepublika Autonomoa",
+   "Luhanskeko oblasta",
+   "Lviveko oblasta",
+   "Mykolaiveko oblasta",
+   "Odesako oblasta",
+   "Poltavako oblasta",
+   "Rivneko oblasta",
+   "Sebastopol",
+   "Sumyko oblasta",
+   "Ternopilgo oblasta",
+   "Transkarpatiako oblasta",
+   "Txerkasyko oblasta",
+   "Txernihiveko oblasta",
+   "Txernivtsiko oblasta",
+   "Vinnytsiako oblasta",
+   "Voliniako oblasta",
+   "Zaporizhiako oblasta",
+   "Zhytomyrko oblasta"
+  ],
+  "fa": [
+   "استان اودسا",
+   "استان ایوانو فرانکیسوک",
+   "استان ترنوپیل",
+   "استان خارکف",
+   "استان خرسون",
+   "استان خملنیتسکی",
+   "استان دنیپروپتروفسک",
+   "استان دونتسک",
+   "استان ریونه",
+   "استان زاپروژیا",
+   "استان زاکارپیتا",
+   "استان سومی",
+   "استان لوهانسک",
+   "استان لووف",
+   "استان میکولائیف",
+   "استان ولین",
+   "استان وینیتسیا",
+   "استان پولتاوا",
+   "استان چرنیهیو",
+   "استان چرنیوتسی",
+   "استان چرکاسی",
+   "استان ژیتومیر",
+   "استان کیرووهراد",
+   "استان کیف",
+   "جمهوری خودمختار کریمه",
+   "سواستوپول",
+   "کی‌یف"
+  ],
+  "fi": [
+   "Dnipropetrovskin alue",
+   "Donetskin alue",
+   "Harkovan alue",
+   "Hersonin alue",
+   "Hmelnitskyin alue",
+   "Ivano-Frankivskin alue",
+   "Kiova",
+   "Kiovan alue",
+   "Kirovohradin alue",
+   "Krimin autonominen tasavalta",
+   "Luhanskin alue",
+   "Lvivin alue",
+   "Mykolajivin alue",
+   "Odessan alue",
+   "Pultavan alue",
+   "Rivnen alue",
+   "Sevastopol",
+   "Sumyn alue",
+   "Taka-Karpatian alue",
+   "Ternopilin alue",
+   "Tšerkasyn alue",
+   "Tšernihivin alue",
+   "Tšernivtsin alue",
+   "Vinnytsjan alue",
+   "Volynian alue",
+   "Zaporižžjan alue",
+   "Žytomyrin alue"
+  ],
+  "fo": [
+   "Kyiv"
+  ],
+  "fr": [
+   "Kiev",
+   "Sébastopol",
+   "oblast d'Ivano-Frankivsk",
+   "oblast d'Odessa",
+   "oblast de Dnipropetrovsk",
+   "oblast de Donetsk",
+   "oblast de Jytomyr",
+   "oblast de Kharkiv",
+   "oblast de Kherson",
+   "oblast de Khmelnytskyï",
+   "oblast de Kiev",
+   "oblast de Kirovohrad",
+   "oblast de Louhansk",
+   "oblast de Lviv",
+   "oblast de Mykolaiv",
+   "oblast de Poltava",
+   "oblast de Rivne",
+   "oblast de Soumy",
+   "oblast de Tcherkassy",
+   "oblast de Tchernihiv",
+   "oblast de Tchernivtsi",
+   "oblast de Ternopil",
+   "oblast de Transcarpatie",
+   "oblast de Vinnytsia",
+   "oblast de Volhynie",
+   "oblast de Zaporijjia",
+   "république autonome de Crimée"
+  ],
+  "ga": [
+   "Cív",
+   "Cúige Cherkasy",
+   "Cúige Kherson",
+   "Cúige Luhansk",
+   "Cúige Shumy",
+   "Cúige Zaporizhia",
+   "Poblacht Fhéinrialaitheach na Crimé",
+   "Sevastopol",
+   "Zhytomyrska Oblast"
+  ],
+  "gl": [
+   "Kíiv",
+   "Oblast de Poltava",
+   "Oblast de Vinnitsia",
+   "República Autónoma de Crimea",
+   "Rexión de Dnipropetrovsk",
+   "Rexión de Mykolaiv",
+   "Rexión de Ternopil",
+   "Sebastopol",
+   "provincia de Lviv",
+   "Óblast de Cherkasy",
+   "Óblast de Chernivtsi",
+   "Óblast de Khárkiv",
+   "Óblast de Odesa",
+   "Óblast de Zakarpatia",
+   "óblast de Kíiv"
+  ],
+  "gn": [
+   "Kiev"
+  ],
+  "gu": [
+   "ઇવાનો-ફ્રેન્કીસ્ક ઓબ્લાસ્ટ",
+   "ઓડેસ્સા ઓબ્લાસ્ટ",
+   "કિરોવોહ્રાદ ઓબ્લાસ્ટ",
+   "ક્યીવ",
+   "ક્યીવ ઓબ્લાસ્ટ",
+   "ખાર્કીવ ઓબ્લાસ્ટ",
+   "ખેર્સન ઓબ્લાસ્ટ",
+   "ખ્મેલિન્ત્સ્ક ઓબ્લાસ્ટ",
+   "ચેર્કાસી ઓબ્લાસ્ટ",
+   "ચેર્નિવત્સકી ઓબ્લાસ્ટ",
+   "ચેર્નીહીવ ઓબ્લાસ્ટ",
+   "ઝકારપેટ્ટીયા ઓબ્લાસ્ટ",
+   "ઝિટોમીર ઓબ્લાસ્ટ",
+   "ઝેપોરિઝઝયા ઓબ્લાસ્ટ",
+   "ટેર્નોપિલ ઓબ્લાસ્ટ",
+   "ડીનીપ્રોપેટ્રોવસ્ક ઓબ્લાસ્ટ",
+   "ડોનેટ્સ્ક ઓબ્લાસ્ટ",
+   "પોલ્ટાવા ઓબ્લાસ્ટ",
+   "માયકોલાઈવ ઓબ્લાસ્ટ",
+   "રિવ્ને ઓબ્લાસ્ટ",
+   "લુહાન્સ્ક ઓબ્લાસ્ટ",
+   "લ્વિવ ઓબ્લાસ્ટ",
+   "વિનિટ્સિયા ઓબ્લાસ્ટ",
+   "વોલિન ઓબ્લાસ્ટ",
+   "સુમી ઓબ્લાસ્ટ",
+   "સેવાસ્તોપોલ"
+  ],
+  "ha": [
+   "Kiev"
+  ],
+  "he": [
+   "דנפרופטרובסק",
+   "הרפובליקה האוטונומית של קרים",
+   "זפורוז'יה",
+   "זקרפטיה",
+   "מחוז אודסה",
+   "מחוז איוואנו-פרנקיבסק",
+   "מחוז דונצק",
+   "מחוז ווהלין",
+   "מחוז ויניצה",
+   "מחוז ז'יטומיר",
+   "מחוז חמלניצקי",
+   "מחוז חרסון",
+   "מחוז חרקיב",
+   "מחוז טרנופול",
+   "מחוז לבוב",
+   "מחוז לוהנסק",
+   "מחוז מיקולאייב",
+   "מחוז סומי",
+   "מחוז צ'רנוביץ",
+   "מחוז צ'רניהיב",
+   "מחוז צ'רקאסי",
+   "מחוז קייב",
+   "מחוז קירובוגרד",
+   "סבסטופול",
+   "פולטבה",
+   "קייב",
+   "רובנו"
+  ],
+  "hi": [
+   "इवैनो-फ्रैंकिव्स्क ओब्लास्ट",
+   "ओडेसा ओब्लास्ट",
+   "किरोवोरॉड ओब्लास्ट",
+   "कीव",
+   "कीव ओब्लास्ट",
+   "खार्किव ओब्लास्ट",
+   "खेर्सौन ओब्लास्ट",
+   "ख्मेलनिट्सकी ओब्लास्ट",
+   "चेमिव्त्सी ओब्लास्ट",
+   "चेरकासी ओब्लास्ट",
+   "चेरनिहाइव ओब्लास्ट",
+   "ज़कारपटिया ओब्लास्ट",
+   "ज़ायटोमीर ओब्लास्ट",
+   "ज़ैपोरिझ्झया ओब्लास्ट",
+   "टेमोपिल ओब्लास्ट",
+   "डोनेत्स्क ओब्लास्ट",
+   "नीप्रोपेट्रोव्स्क ओब्लास्ट",
+   "पोल्टावा ओब्लास्ट",
+   "मायकोलेव ओब्लास्ट",
+   "रिव्ने ओब्लास्ट",
+   "लवीव ओब्लास्ट",
+   "लुहान्स्क ओब्लास्ट",
+   "विनित्सिया ओब्लास्ट",
+   "वोलिन ओब्लास्ट",
+   "सुमी ओब्लास्ट",
+   "सेवस्तोपोल"
+  ],
+  "hr": [
+   "Autonomna Republika Krim",
+   "Dnjipropetrovska oblast",
+   "Donjecka oblast",
+   "Harkivska oblast",
+   "Hersonska oblast",
+   "Hmeljnička oblast",
+   "Ivano-Frankivska oblast",
+   "Kijev",
+   "Kijevska oblast",
+   "Kirovohradska oblast",
+   "Lavovska oblast",
+   "Luganska oblast",
+   "Mikolajivska oblast",
+   "Odeška oblast",
+   "Poltavska oblast",
+   "Rivanjska oblast",
+   "Sevastopolj",
+   "Sumska oblast",
+   "Ternopiljska oblast",
+   "Vinička oblast",
+   "Volinjska oblast",
+   "Zakarpatska oblast",
+   "Zaporiška oblast",
+   "Čerkaška oblast",
+   "Černihivska oblast",
+   "Černivecka oblast",
+   "Žitomirska oblast"
+  ],
+  "ht": [
+   "Kyèv"
+  ],
+  "hu": [
+   "Cserkaszi terület",
+   "Csernyihivi terület",
+   "Csernyivci terület",
+   "Dnyipropetrovszki terület",
+   "Donecki terület",
+   "Harkivi terület",
+   "Herszoni terület",
+   "Hmelnickiji terület",
+   "Ivano-frankivszki terület",
+   "Kijev",
+   "Kijevi terület",
+   "Kirovohradi terület",
+   "Krími Autonóm Köztársaság",
+   "Kárpátalja",
+   "Luhanszki terület",
+   "Lvivi terület",
+   "Mikolajivi terület",
+   "Odesszai terület",
+   "Poltavai terület",
+   "Rivnei terület",
+   "Szevasztopol",
+   "Szumi terület",
+   "Ternopili terület",
+   "Vinnicjai terület",
+   "Volinyi terület",
+   "Zaporizzsjai terület",
+   "Zsitomiri terület"
+  ],
+  "hy": [
+   "Անդրկարպատյան մարզ",
+   "Դնեպրոպետրովսկի մարզ",
+   "Դոնեցկի մարզ",
+   "Զապորոժիեի մարզ",
+   "Ժիտոմիրի մարզ",
+   "Իվանո-Ֆրանկովսկի մարզ",
+   "Լուգանսկի մարզ",
+   "Լվովի մարզ",
+   "Խարկովի մարզ",
+   "Խերսոնի մարզ",
+   "Խմելնիցկիի մարզ",
+   "Կիրովոգրադի մարզ",
+   "Կիև",
+   "Կիևի մարզ",
+   "Ղրիմի Ինքնավար Հանրապետություն",
+   "Նիկոլաևի մարզ",
+   "Չեռնիգովի մարզ",
+   "Չեռնովցիի մարզ",
+   "Չերկասիի մարզ",
+   "Պոլտավայի մարզ",
+   "Ռովնոյի մարզ",
+   "Սումիի մարզ",
+   "Սևաստոպոլ",
+   "Վիննիցայի մարզ",
+   "Վոլինի մարզ",
+   "Տերնոպոլի մարզ",
+   "Օդեսայի մարզ"
+  ],
+  "id": [
+   "Kyiv",
+   "Oblast Cherkasy",
+   "Oblast Chernihiv",
+   "Oblast Chernivtsi",
+   "Oblast Dnipropetrovsk",
+   "Oblast Donetsk",
+   "Oblast Ivano-Frankivsk",
+   "Oblast Kharkiv",
+   "Oblast Kherson",
+   "Oblast Khmelnytskyi",
+   "Oblast Kirovohrad",
+   "Oblast Kyiv",
+   "Oblast Luhansk",
+   "Oblast Lviv",
+   "Oblast Mykolaiv",
+   "Oblast Odessa",
+   "Oblast Poltava",
+   "Oblast Rivne",
+   "Oblast Sumy",
+   "Oblast Ternopil",
+   "Oblast Vinnytsia",
+   "Oblast Volyn",
+   "Oblast Zakarpattia",
+   "Oblast Zaporizhia",
+   "Oblast Zhytomyr",
+   "Republik Otonom Krimea",
+   "Sevastopol"
+  ],
+  "is": [
+   "Dníprópetrovskfylki",
+   "Donetska Oblast",
+   "Kharkívfylki",
+   "Khersonfylki",
+   "Khmelnytskyjfylki",
+   "Kyrovohradfylki",
+   "Kænugarðsfylki",
+   "Kænugarður",
+   "Lvívfylki",
+   "Lúhanska Oblast",
+   "Mykolajívfylki",
+   "Odesafylki",
+   "Poltavafylki",
+   "Rívnefylki",
+   "Sevastópol",
+   "Sumska oblast",
+   "Ternopílska oblast",
+   "Tsjerkasyfylki",
+   "Tsjerníhívfylki",
+   "Tsjernívtsífylki",
+   "Volynskfylki",
+   "Vínnytsjafylki",
+   "Zakarpatska-fylki",
+   "Zapórizjyskfylki",
+   "Zjytómýrfylki",
+   "Ívano-Frankívskfylki"
+  ],
+  "it": [
+   "Kiev",
+   "Repubblica autonoma di Crimea",
+   "Sebastopoli",
+   "oblast' della Transcarpazia",
+   "oblast' di Charkiv",
+   "oblast' di Cherson",
+   "oblast' di Chmel'nyc'kyj",
+   "oblast' di Dnipropetrovs'k",
+   "oblast' di Donec'k",
+   "oblast' di Ivano-Frankivs'k",
+   "oblast' di Kiev",
+   "oblast' di Kirovohrad",
+   "oblast' di Leopoli",
+   "oblast' di Luhans'k",
+   "oblast' di Mykolaïv",
+   "oblast' di Odessa",
+   "oblast' di Poltava",
+   "oblast' di Rivne",
+   "oblast' di Sumy",
+   "oblast' di Ternopil'",
+   "oblast' di Vinnycja",
+   "oblast' di Volinia",
+   "oblast' di Zaporižžja",
+   "oblast' di Čerkasy",
+   "oblast' di Černihiv",
+   "oblast' di Černivci",
+   "oblast' di Žytomyr"
+  ],
+  "ja": [
+   "イヴァーノ＝フランキーウシク州",
+   "オデーサ州",
+   "キロヴォフラード州",
+   "キーウ",
+   "キーウ州",
+   "クリミア自治共和国",
+   "ザカルパッチャ州",
+   "ザポリージャ州",
+   "ジトームィル州",
+   "スームィ州",
+   "セヴァストポリ",
+   "チェルカースィ州",
+   "チェルニウツィー州",
+   "チェルニーヒウ州",
+   "テルノーピリ州",
+   "ドニプロペトロウシク州",
+   "ドネツィク州",
+   "ハルキウ州",
+   "フメリヌィーツィクィイ州",
+   "ヘルソン州",
+   "ポルタヴァ州",
+   "ムィコラーイウ州",
+   "リウネ州",
+   "リヴィウ州",
+   "ルハーンシク州",
+   "ヴィーンヌィツャ州",
+   "ヴォルィーニ州"
+  ],
+  "ka": [
+   "დნიპროპეტროვსკის ოლქი",
+   "დონეცკის ოლქი",
+   "ვინიციის ოლქი",
+   "ვოლინის ოლქი",
+   "ზაპორიჟიის ოლქი",
+   "ივანო-ფრანკივსკის ოლქი",
+   "კიევი",
+   "კიევის ოლქი",
+   "კიროვოჰრადის ოლქი",
+   "ლვივის ოლქი",
+   "ლუჰანსკის ოლქი",
+   "მიკოლაივის ოლქი",
+   "ოდესის ოლქი",
+   "პოლტავის ოლქი",
+   "ჟიტომირის ოლქი",
+   "რივნეს ოლქი",
+   "სევასტოპოლი",
+   "სუმის ოლქი",
+   "ტერნოპილის ოლქი",
+   "ტრანსკარპატიის ოლქი",
+   "ყირიმის ავტონომიური რესპუბლიკა",
+   "ჩერკასის ოლქი",
+   "ჩერნივცის ოლქი",
+   "ჩერნიჰივის ოლქი",
+   "ხარკივის ოლქი",
+   "ხერსონის ოლქი",
+   "ხმელნიცკის ოლქი"
+  ],
+  "kk": [
+   "Ақиар",
+   "Винница облысы",
+   "Волынь облысы",
+   "Днепропетровск облысы",
+   "Донецк облысы",
+   "Житомир облысы",
+   "Закарпатье облысы",
+   "Запорожье облысы",
+   "Ивано-Франковск облысы",
+   "Киев",
+   "Киев облысы",
+   "Кировоград облысы",
+   "Луганск облысы",
+   "Львов облысы",
+   "Николаев облысы",
+   "Одесса облысы",
+   "Полтава облысы",
+   "Ровно облысы",
+   "Сумы облысы",
+   "Тернополь облысы",
+   "Харьков облысы",
+   "Херсон облысы",
+   "Хмельницкий облысы",
+   "Черкассы облысы",
+   "Чернигов облысы",
+   "Черновцы облысы",
+   "Қырым Автономиялық Республикасы"
+  ],
+  "kl": [
+   "Kyiv",
+   "Sevastopol"
+  ],
+  "km": [
+   "កៀវ"
+  ],
+  "kn": [
+   "ಇವಾನೋ-ಫ್ರಾಂಕಿವ್ಸ್ಕ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಎಲ್ವಿವ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಒಡೆಸ್ಸಾ ಒಬ್ಲಾಸ್ಟ್",
+   "ಕಿರೊವೊಹ್ರಾಡ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಕೀವ್",
+   "ಕೈವ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಖಾರ್ಕಿವ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಖೆರ್ಸೋನ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಖ್ಮೆಲ್ನಿಟ್ಸ್ಕಿ ಒಬ್ಲಾಸ್ಟ್",
+   "ಚೆರ್ಕಾಸೀ ಒಬ್ಲಾಸ್ಟ್",
+   "ಚೆರ್ನಿವಟ್ಸಿ ಒಬ್ಲಾಸ್ಟ್",
+   "ಚೆರ್ನಿಹಿವ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಜಕಾರ್ಪಟ್ಯಾ ಒಬ್ಲಾಸ್ಟ್",
+   "ಜಪೊರಿಝ್ಝ್ಲಾ ಒಬ್ಲಾಸ್ಟ್",
+   "ಜೈಥೊಮಿರ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಡೊನೆಟ್ಸ್ಕ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ತರ್ನೋಫಿಲ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ದ್ನಿಪ್ರೋಪೆತ್ರೋವ್ಸ್ಕ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಪೊಲ್ಟಾವಾ ಒಬ್ಲಾಸ್ಟ್",
+   "ಮೈಕೊಲೈವ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ರಿವ್ನೆ ಒಬ್ಲಾಸ್ಟ್",
+   "ಲುಹನ್ಸ್ಕ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ವಿನ್ನಿತ್ಸಿಯಾ ಒಬ್ಲಾಸ್ಟ್",
+   "ವೋಲಿನ್ ಒಬ್ಲಾಸ್ಟ್",
+   "ಸುಮಿ ಒಬ್ಲಾಸ್ಟ್",
+   "ಸೆವಸ್ಟಾಪೋಲ್"
+  ],
+  "ko": [
+   "도네츠크주",
+   "드니프로페트로우스크주",
+   "루한스크주",
+   "르비우주",
+   "리우네주",
+   "미콜라이우주",
+   "볼린주",
+   "빈니차주",
+   "세바스토폴",
+   "수미주",
+   "오데사주",
+   "이바노프란키우스크주",
+   "자카르파탸주",
+   "자포리자주",
+   "지토미르주",
+   "체르니우치주",
+   "체르니히우주",
+   "체르카시주",
+   "크림 자치 공화국",
+   "키로보흐라드주",
+   "키예프주",
+   "키이우",
+   "테르노필주",
+   "폴타바주",
+   "하르키우주",
+   "헤르손주",
+   "흐멜니츠키주"
+  ],
+  "ku": [
+   "Komara Xweser a Krîmê",
+   "Kyiv",
+   "Oblasta Dnîpropetrovskê",
+   "Oblasta Donetskê",
+   "Oblasta Jitomirê",
+   "Oblasta Kyivê",
+   "Oblasta Kîrovohradê",
+   "Oblasta Luhanskê",
+   "Oblasta Lvîvê",
+   "Oblasta Mikolayîvê",
+   "Oblasta Odesayê",
+   "Oblasta Poltavayê",
+   "Oblasta Rîvneyê",
+   "Oblasta Sûmiyê",
+   "Oblasta Ternopîlê",
+   "Oblasta Volinê",
+   "Oblasta Vînitsiyayê",
+   "Oblasta Xarkîvê",
+   "Oblasta Xersonê",
+   "Oblasta Xmelnitskiyê",
+   "Oblasta Zakarpatyayê",
+   "Oblasta Çerkasî",
+   "Oblasta Çernîhîvê",
+   "Oblasta Çernîvtsiyê",
+   "Oblasta Îvano-Frankîvskê",
+   "oblasta Zaporîjyayê"
+  ],
+  "ky": [
+   "Винница облусу",
+   "Волынь облусу",
+   "Днепропетровск облусу",
+   "Донецк облусу",
+   "Житомир облусу",
+   "Закарпатье облусу",
+   "Запорожье облусу",
+   "Ивано-Франковск облусу",
+   "Киев",
+   "Киев облусу",
+   "Кировоград облусу",
+   "Крым Республикасы",
+   "Луганск облусу",
+   "Львов облусу",
+   "Николаев облусу",
+   "Одесса облусу",
+   "Полтава облусу",
+   "Ровно облусу",
+   "Севастополь",
+   "Сумы облусу",
+   "Тернополь облусу",
+   "Харьков облусу",
+   "Херсон облусу",
+   "Хмельницкий облусу",
+   "Черкассы облусу",
+   "Чернигов облусу",
+   "Черновцы облусу"
+  ],
+  "lb": [
+   "Autonom Republik Krim",
+   "Kyjiw",
+   "Oblast Charkiw",
+   "Oblast Cherson",
+   "Oblast Chmelnyzkyj",
+   "Oblast Dnipropetrowsk",
+   "Oblast Donezk",
+   "Oblast Iwano-Frankiwsk",
+   "Oblast Kiew",
+   "Oblast Kirowohrad",
+   "Oblast Luhansk",
+   "Oblast Lwiw",
+   "Oblast Mykolajiw",
+   "Oblast Odessa",
+   "Oblast Poltawa",
+   "Oblast Riwne",
+   "Oblast Saporischschja",
+   "Oblast Schytomyr",
+   "Oblast Sumy",
+   "Oblast Ternopil",
+   "Oblast Transkarpatien",
+   "Oblast Tscherkassy",
+   "Oblast Tschernihiw",
+   "Oblast Tscherniwzi",
+   "Oblast Winnyzja",
+   "Oblast Wolyn",
+   "Sewastopol"
+  ],
+  "lo": [
+   "ຄີຟ",
+   "ແຄວ້ນໂອ​ເດ​ຊາ"
+  ],
+  "lt": [
+   "Charkovo sritis",
+   "Chersono sritis",
+   "Chmelnyckio sritis",
+   "Dniepropetrovsko sritis",
+   "Donecko sritis",
+   "Ivano Frankivsko sritis",
+   "Kijevas",
+   "Kijevo sritis",
+   "Kirovohrado sritis",
+   "Krymo autonominė respublika",
+   "Luhansko sritis",
+   "Lvovo sritis",
+   "Mykolajivo sritis",
+   "Odesos sritis",
+   "Poltavos sritis",
+   "Rivnės sritis",
+   "Sevastopolis",
+   "Sumų sritis",
+   "Ternopilio sritis",
+   "Užkarpatės sritis",
+   "Vinycios sritis",
+   "Voluinės sritis",
+   "Zaporožės sritis",
+   "Čerkasų sritis",
+   "Černigovo sritis",
+   "Černivcių sritis",
+   "Žytomyro sritis"
+  ],
+  "lv": [
+   "Aizkarpatu apgabals",
+   "Doneckas apgabals",
+   "Dņipropetrovskas apgabals",
+   "Harkivas apgabals",
+   "Hersonas apgabals",
+   "Hmeļnickas apgabals",
+   "Ivanofrankivskas apgabals",
+   "Kijiva",
+   "Kijivas apgabals",
+   "Kirovohradas apgabals",
+   "Krimas Autonomā Republika",
+   "Luhanskas apgabals",
+   "Mikolajivas apgabals",
+   "Odesas apgabals",
+   "Poltavas apgabals",
+   "Rivnes apgabals",
+   "Sevastopole",
+   "Sumu apgabals",
+   "Ternopiļas apgabals",
+   "Vinnicas apgabals",
+   "Volīnijas apgabals",
+   "Zaporižjas apgabals",
+   "Čerkasu apgabals",
+   "Čerņihivas apgabals",
+   "Čerņivcu apgabals",
+   "Ļvivas apgabals",
+   "Žitomiras apgabals"
+  ],
+  "mg": [
+   "Kiev",
+   "Repoblika Mizakatenan' i Krimea",
+   "Sevastopol"
+  ],
+  "mi": [
+   "Kieu"
+  ],
+  "mk": [
+   "Автономна Република Крим",
+   "Виницка област",
+   "Волинска Област",
+   "Днепропетровска Област",
+   "Донечка Област",
+   "Житомирска Област",
+   "Закарпатска Област",
+   "Запорошка област",
+   "Ивано-франковска Област",
+   "Киев",
+   "Киевска Област",
+   "Кировоградска област",
+   "Лавовска Област",
+   "Луганска Област",
+   "Николаевска област",
+   "Одеска Област",
+   "Полтавска област",
+   "Ривненска Област",
+   "Севастопол",
+   "Сумска Област",
+   "Тернопиљска Област",
+   "Харковска Област",
+   "Херсонска Област",
+   "Хмелницка област",
+   "Черкаска област",
+   "Черниговска Област",
+   "Черновечка Област"
+  ],
+  "ml": [
+   "ഓട്ടോണോമസ് റിപ്പബ്ലിക് ഓഫ് ക്രിമിയ",
+   "കീവ്",
+   "കീവ് ഒബ്ലാസ്റ്റ്",
+   "സെവാസ്റ്റോപോൾ"
+  ],
+  "mn": [
+   "Бүгд Найрамдах Өөртөө Засах Крым Улс",
+   "Винниц муж",
+   "Волынь муж",
+   "Днепропетровск муж",
+   "Донецк муж",
+   "Житомир муж",
+   "Закарпат муж",
+   "Запорожье муж",
+   "Ивано-Франковск муж",
+   "Киев",
+   "Киев муж",
+   "Кировоград муж",
+   "Луганск муж",
+   "Львов муж",
+   "Николаев муж",
+   "Одесс муж",
+   "Полтав муж",
+   "Ровно муж",
+   "Севастополь",
+   "Сумы муж",
+   "Тернополь муж",
+   "Харьков муж",
+   "Херсон муж",
+   "Хмельницкий муж",
+   "Черкас муж",
+   "Чернигов муж",
+   "Черновцы муж"
+  ],
+  "mr": [
+   "इव्हानो-फ्रांकिव्ह्स्क ओब्लास्त",
+   "ओदेसा ओब्लास्त",
+   "किरोव्होराद ओब्लास्त",
+   "क्यीव",
+   "क्यीव ओब्लास्त",
+   "खार्कीव्ह ओब्लास्त",
+   "खेर्सन ओब्लास्त",
+   "ख्मेल्नित्स्की ओब्लास्त",
+   "चेर्कासी ओब्लास्त",
+   "चेर्निव्हत्सी ओब्लास्त",
+   "चेर्निहिव्ह ओब्लास्त",
+   "झाकारपत्तिया ओब्लास्त",
+   "झापोरिझिया ओब्लास्त",
+   "झितोमिर ओब्लास्त",
+   "तेर्नोपिल ओब्लास्त",
+   "दोनेत्स्क ओब्लास्त",
+   "द्नेप्रोपेत्रोव्स्क ओब्लास्त",
+   "पोल्ताव्हा ओब्लास्त",
+   "मिकोलाइव्ह ओब्लास्त",
+   "रिव्ह्ने ओब्लास्त",
+   "लिव्हिव ओब्लास्त",
+   "लुहान्स्क ओब्लास्त",
+   "व्हिनित्सिया ओब्लास्त",
+   "व्होलिन ओब्लास्त",
+   "सुमी ओब्लास्त",
+   "सेव्हास्तोपोल"
+  ],
+  "ms": [
+   "Donetsk Oblast",
+   "Ivano-Frankivsk Oblast",
+   "Kharkiv Oblast",
+   "Khmelnytsky Oblast",
+   "Kirovohrad Oblast",
+   "Kyiv",
+   "Luhansk Oblast",
+   "Oblast Cherkasy",
+   "Oblast Chernihiv",
+   "Oblast Chernivtsi",
+   "Oblast Dnipropetrovsk",
+   "Oblast Kherson",
+   "Oblast Kiev",
+   "Oblast Lviv",
+   "Oblast Mykolaiv",
+   "Oblast Rivne",
+   "Oblast Volyn",
+   "Odessa Oblast",
+   "Poltava Oblast",
+   "Republik Autonomi Krimea",
+   "Sevastopol",
+   "Sumy Oblast",
+   "Ternopil Oblast",
+   "Vinnytsia Oblast",
+   "Zakarpattia Oblast",
+   "Zaporizhzhya Oblast",
+   "Zhytomyr Oblast"
+  ],
+  "mt": [
+   "Kiev",
+   "Oblast ta' Donetsk",
+   "Oblast ta' Kiev",
+   "Oblast ta' Lviv",
+   "Repubblika Awtonoma tal-Krimea",
+   "Sevastopol"
+  ],
+  "my": [
+   "ကီးယက်မြို့",
+   "ဆီပတ်စတိုပိုမြို့"
+  ],
+  "nb": [
+   "Den autonome republikken Krim",
+   "Dnipropetrovsk oblast",
+   "Donetsk oblast",
+   "Ivano-Frankivsk oblast",
+   "Kharkiv oblast",
+   "Kherson oblast",
+   "Khmelnytskyj oblast",
+   "Kirovohrad oblast",
+   "Kyiv",
+   "Kyiv oblast",
+   "Luhansk oblast",
+   "Lviv oblast",
+   "Mykolajiv oblast",
+   "Odesa oblast",
+   "Poltava oblast",
+   "Rivne oblast",
+   "Sevastopol",
+   "Sumy oblast",
+   "Ternopil oblast",
+   "Tsjerkasy oblast",
+   "Tsjernihiv oblast",
+   "Tsjernivtsi oblast",
+   "Vinnytsia oblast",
+   "Volyn oblast",
+   "Zakarpatska oblast",
+   "Zaporizjzja oblast",
+   "Zjytomyr oblast"
+  ],
+  "ne": [
+   "किभ"
+  ],
+  "nl": [
+   "Autonome Republiek van de Krim",
+   "Kiev",
+   "Oblast Charkov",
+   "Oblast Cherson",
+   "Oblast Chmelnytsky",
+   "Oblast Dnjepropetrovsk",
+   "Oblast Donetsk",
+   "Oblast Ivano-Frankivsk",
+   "Oblast Kiev",
+   "Oblast Kirovohrad",
+   "Oblast Loehansk",
+   "Oblast Lviv",
+   "Oblast Mykolajiv",
+   "Oblast Odessa",
+   "Oblast Poltava",
+   "Oblast Rivne",
+   "Oblast Soemy",
+   "Oblast Ternopil",
+   "Oblast Transkarpatië",
+   "Oblast Tsjerkasy",
+   "Oblast Tsjernihiv",
+   "Oblast Tsjernivtsi",
+   "Oblast Vinnytsja",
+   "Oblast Wolynië",
+   "Oblast Zaporizja",
+   "Oblast Zjytomyr",
+   "Sebastopol"
+  ],
+  "pa": [
+   "ਕੀਵ",
+   "ਸੇਵਾਸਤੋਪੋਲ"
+  ],
+  "pl": [
+   "Autonomiczna Republika Krymu",
+   "Kijów",
+   "Sewastopol",
+   "obwód charkowski",
+   "obwód chersoński",
+   "obwód chmielnicki",
+   "obwód czerkaski",
+   "obwód czernihowski",
+   "obwód czerniowiecki",
+   "obwód dniepropetrowski",
+   "obwód doniecki",
+   "obwód iwanofrankiwski",
+   "obwód kijowski",
+   "obwód kirowohradzki",
+   "obwód lwowski",
+   "obwód mikołajowski",
+   "obwód odeski",
+   "obwód połtawski",
+   "obwód rówieński",
+   "obwód sumski",
+   "obwód tarnopolski",
+   "obwód winnicki",
+   "obwód wołyński",
+   "obwód zakarpacki",
+   "obwód zaporoski",
+   "obwód ługański",
+   "obwód żytomierski"
+  ],
+  "ps": [
+   "زاکارپاتيا ولايت",
+   "سواستوپول",
+   "کيېف"
+  ],
+  "pt": [
+   "Kiev",
+   "Oblast da Transcarpátia",
+   "Oblast de Carcóvia",
+   "Oblast de Chercássi",
+   "Oblast de Chernivtsi",
+   "Oblast de Dnipropetrovsk",
+   "Oblast de Donetsk",
+   "Oblast de Ivano-Frankivsk",
+   "Oblast de Jitomir",
+   "Oblast de Kharkiv",
+   "Oblast de Kherson",
+   "Oblast de Khmelnitski",
+   "Oblast de Kiev",
+   "Oblast de Kirovogrado",
+   "Oblast de Lugansk",
+   "Oblast de Lviv",
+   "Oblast de Micolaíve",
+   "Oblast de Odessa",
+   "Oblast de Poltava",
+   "Oblast de Quérson",
+   "Oblast de Rivne",
+   "Oblast de Sumi",
+   "Oblast de Tcherkássi",
+   "Oblast de Tchernihiv",
+   "Oblast de Ternopil",
+   "Oblast de Vinnytsia",
+   "Oblast de Volínia",
+   "Oblast de Zaporíjia",
+   "República Autónoma da Crimeia",
+   "República Autônoma da Crimeia",
+   "Sebastopol",
+   "oblast de Poltava"
+  ],
+  "qu": [
+   "Kiyiw"
+  ],
+  "ro": [
+   "Kiev",
+   "Republica Autonomă Crimeea",
+   "Sevastopol",
+   "regiunea Cerkasî",
+   "regiunea Cernigov",
+   "regiunea Cernăuți",
+   "regiunea Dnepropetrovsk",
+   "regiunea Donețk",
+   "regiunea Harkov",
+   "regiunea Herson",
+   "regiunea Hmelnîțkîi",
+   "regiunea Ivano-Frankivsk",
+   "regiunea Jîtomîr",
+   "regiunea Kiev",
+   "regiunea Kirovohrad",
+   "regiunea Liov",
+   "regiunea Lugansk",
+   "regiunea Mîkolaiiv",
+   "regiunea Odesa",
+   "regiunea Poltava",
+   "regiunea Rivne",
+   "regiunea Sumî",
+   "regiunea Ternopil",
+   "regiunea Transcarpatia",
+   "regiunea Vinița",
+   "regiunea Volînia",
+   "regiunea Zaporijjea"
+  ],
+  "ru": [
+   "Автономная Республика Крым",
+   "Винницкая область",
+   "Волынская область",
+   "Днепропетровская область",
+   "Донецкая область",
+   "Житомирская область",
+   "Закарпатская область",
+   "Запорожская область",
+   "Ивано-Франковская область",
+   "Киев",
+   "Киевская область",
+   "Кировоградская область",
+   "Луганская область",
+   "Львовская область",
+   "Николаевская область",
+   "Одесская область",
+   "Полтавская область",
+   "Ровненская область",
+   "Севастополь",
+   "Сумская область",
+   "Тернопольская область",
+   "Харьковская область",
+   "Херсонская область",
+   "Хмельницкая область",
+   "Черкасская область",
+   "Черниговская область",
+   "Черновицкая область"
+  ],
+  "rw": [
+   "Kyiv"
+  ],
+  "sd": [
+   "خيرسون اوبلاسٽ",
+   "زپوريزيا اوبلاسٽ",
+   "سيواستوپول",
+   "وولن اوبلاسٽ",
+   "کميل نٽسڪاء اوبلاسٽ",
+   "ڪيف"
+  ],
+  "si": [
+   "ඉවානෝ ෆ්රන්කිව්ස්ක් ප්‍රාන්තය",
+   "එල්විව් ප්‍රාන්තය",
+   "ඔඩෙසා ප්‍රාන්තය",
+   "කර්කිව් ප්‍රාන්තය",
+   "ක්මෙල්නිට්ස්කි ප්‍රාන්තය",
+   "කිරෝවෝහ්රාඩ් ප්‍රාන්තය",
+   "කිව්",
+   "කිව් දිස්ත්‍රික්කය",
+   "කෙර්සොන් ප්‍රාන්තය",
+   "චර්කසි පළාත",
+   "චෙනිව්ට්සි ප්‍රාන්තය",
+   "චෙනිහිව් ප්‍රාන්තය",
+   "ටර්නොපිල් ප්‍රාන්තය",
+   "ඩ්නිප්රෝපෙට්‍රෝව්ස්ක් ප්‍රාන්තය",
+   "ඩොනේට්ස්ක් ප්‍රාන්තය",
+   "පොල්ටවා ප්‍රාන්තය",
+   "මිකොලයිව් ප්‍රාන්තය",
+   "රිව්නේ ප්‍රාන්තය",
+   "ලුහන්ස්ක් ප්‍රාන්තය",
+   "විනිට්සියා ප්‍රාන්තය",
+   "වොලින් ප්‍රාන්තය",
+   "සකර්පට්ටියා ප්‍රාන්තය",
+   "සාමි ප්‍රාන්තය",
+   "සැපොරිස්ශ්‍යා ප්‍රාන්තය",
+   "සිටෝමීර් ප්‍රාන්තය",
+   "සේවස්ටෝපොල්"
+  ],
+  "sk": [
+   "Charkovská oblasť",
+   "Chersonská oblasť",
+   "Chmeľnycká oblasť",
+   "Dnepropetrovská oblasť",
+   "Donecká oblasť",
+   "Ivanofrankivská oblasť",
+   "Kirovohradská oblasť",
+   "Krymská autonómna republika",
+   "Kyjev",
+   "Kyjevská oblasť",
+   "Luhanská oblasť",
+   "Mykolajivská oblasť",
+   "Odeská oblasť",
+   "Poltavská oblasť",
+   "Rivnenská oblasť",
+   "Sevastopoľ",
+   "Sumská oblasť",
+   "Ternopiľská oblasť",
+   "Vinnycká oblasť",
+   "Volynská oblasť",
+   "Zakarpatská oblasť",
+   "Záporožská oblasť",
+   "Čerkaská oblasť",
+   "Černihivská oblasť",
+   "Černovická oblasť",
+   "Ľvovská oblasť",
+   "Žytomyrská oblasť"
+  ],
+  "sl": [
+   "Avtonomna republika Krim",
+   "Dnepropetrovska oblast",
+   "Donecka oblast",
+   "Harkovska oblast",
+   "Hersonska oblast",
+   "Hmelnicka oblast",
+   "Ivano-frankivska oblast",
+   "Kijev",
+   "Kijevska oblast",
+   "Kirovogradska oblast",
+   "Luganska oblast",
+   "Lvovska oblast",
+   "Mikolajivska oblast",
+   "Odeška oblast",
+   "Poltavska oblast",
+   "Rivnenska oblast",
+   "Sevastopol",
+   "Sumska oblast",
+   "Ternopilska oblast",
+   "Viniška oblast",
+   "Volinska oblast",
+   "Zakarpatska oblast",
+   "Zaporoška oblast",
+   "Čerkasijska oblast",
+   "Černigovska oblast",
+   "Črnoviška oblast",
+   "Žitomirska oblast"
+  ],
+  "sn": [
+   "Kyiv"
+  ],
+  "sq": [
+   "Kievi",
+   "Odesa Oblast",
+   "Rajoni i Donetskut",
+   "Rajoni i Hersonit",
+   "Rajoni i Kievit",
+   "Rajoni i Luhanskut",
+   "Rajoni i Zaporizhias",
+   "Republika Autonome e Krimesë",
+   "Sevastopoli"
+  ],
+  "sr": [
+   "Аутономна Република Крим",
+   "Виничка област",
+   "Волињска област",
+   "Доњецка област",
+   "Дњепропетровска област",
+   "Житомирска област",
+   "Закарпатска област",
+   "Запорошка област",
+   "Ивано-Франковска област",
+   "Кировоградска област",
+   "Кијев",
+   "Кијевска област",
+   "Лавовска област",
+   "Луганска област",
+   "Николајевска област",
+   "Одеска област",
+   "Полтавска област",
+   "Ровењска област",
+   "Севастопољ",
+   "Сумска област",
+   "Тернопољска област",
+   "Харковска област",
+   "Херсонска област",
+   "Хмељничка област",
+   "Черкашка област",
+   "Черниговска област",
+   "Черновачка област"
+  ],
+  "st": [
+   "Kyїv"
+  ],
+  "sv": [
+   "Autonoma republiken Krim",
+   "Charkiv oblast",
+   "Cherson oblast",
+   "Chmelnytskyj oblast",
+   "Dnipropetrovsk oblast",
+   "Donetsk oblast",
+   "Ivano-Frankivsk oblast",
+   "Kiev",
+   "Kiev oblast",
+   "Kirovohrad oblast",
+   "Luhansk oblast",
+   "Lviv oblast",
+   "Mykolajiv oblast",
+   "Odessa oblast",
+   "Poltava oblast",
+   "Rivne oblast",
+   "Sevastopol",
+   "Sumy oblast",
+   "Ternopil oblast",
+   "Tjerkasy oblast",
+   "Tjernihiv oblast",
+   "Tjernivtsi oblast",
+   "Transkarpatiens oblast",
+   "Vinnytsia oblast",
+   "Volyn oblast",
+   "Zaporizjzja oblast",
+   "Zjytomyr oblast"
+  ],
+  "sw": [
+   "Kiev",
+   "Sevastopol"
+  ],
+  "ta": [
+   "இவனோ -பிரான்கிவ்ஸ்க் ஒப்ளாஸ்ட்",
+   "ஒடிசா ஒப்ளாஸ்ட்",
+   "கார்க்கிவ் ஒப்ளாஸ்ட்",
+   "கிரிமியா தன்னாட்சிக் குடியரசு",
+   "கிரோவோஹ்ராட் ஒப்ளாஸ்ட்",
+   "கிளிவ் ஒப்ளாஸ்ட்",
+   "கீவ்",
+   "க்ஹமெளனிட்ஸ்க் ஓப்ளாஸ்ட்",
+   "க்ஹெர்சோன் ஒப்ளாஸ்ட்",
+   "சக்கர்பட்டிய ஓப்ளாஸ்ட்",
+   "சபோரிலலயா ஒப்ளாஸ்ட்",
+   "சுமி ஒப்ளாஸ்ட்",
+   "செர்னிவடசி ஓப்ளாஸ்ட்",
+   "செர்னிஹிவ் ஒப்ளாஸ்ட்",
+   "செவஸ்டோபோல்",
+   "சேர்க்கஸி ஒப்ளாஸ்ட்",
+   "டணிப்ரோபெட்ரோவ்ஸ்க் ஒப்ளாஸ்ட்",
+   "டெர்னோபிள் ஒப்ளாஸ்ட்",
+   "தோனெத்ஸ்க் மாகாணம்",
+   "போல்ட்டாவா ஓப்ளாஸ்ட்",
+   "மிக்கோளைவ் ஒப்ளாஸ்ட்",
+   "ரிவனே ஒப்ளாஸ்ட்",
+   "லிவிவ் ஒப்ளாஸ்ட்",
+   "லுஹான்ஸ்க் ஒப்ளாஸ்ட்",
+   "ழயடோமிர் ஒப்ளாஸ்ட்",
+   "வின்னிட்ஸ்யா ஒப்ளாஸ்ட்",
+   "வோலின் ஒப்ளாஸ்ட்"
+  ],
+  "te": [
+   "ఇవానో-ఫ్రాంకివస్క్ ఓబ్లాస్ట్",
+   "ఒడెస్సా ఓబ్లాస్ట్",
+   "కిరోవోహ్రాడ్ ఓబ్లాస్ట్",
+   "క్యివ్",
+   "క్రిమియా",
+   "ఖెర్సన్ ఓబ్లాస్ట్",
+   "ఖ్మెల్నిట్స్కీ ఓబ్లాస్ట్",
+   "ఖ్యివ్",
+   "చెర్కేసీ ఓబ్లాస్ట్",
+   "చెర్నివట్సీ ఓబ్లాస్ట్",
+   "చెర్నివ్ ఓబ్లాస్ట్",
+   "జకార్పాటియా ఓబ్లాస్ట్",
+   "జాపొరీజిహియా ఓబ్లాస్ట్",
+   "జైటోమిర్ ఓబ్లాస్ట్",
+   "టెర్నోపోలి మున్సిపాలిటీ",
+   "డానెస్క్",
+   "డినెప్రొపెట్రోవస్క్ ఓబ్లాస్ట్",
+   "పోల్టావా ఓబ్లాస్ట్",
+   "మైకోలావ్ ఓబ్లాస్ట్",
+   "రివ్నె ఓబ్లాస్ట్",
+   "లూహాంక్స్ ఓబ్లాస్ట్",
+   "లెవివ్ ఓబ్లాస్ట్",
+   "విన్నిట్సియా ఓబ్లాస్ట్",
+   "వోలిన్ ఓబ్లాస్ట్",
+   "సుమీ ఓబ్లాస్ట్",
+   "సెవాస్టోపోల్",
+   "హార్కివ్ ఓబ్లాస్ట్"
+  ],
+  "tg": [
+   "Вилояти Виннитса",
+   "Вилояти Волин",
+   "Вилояти Донетск",
+   "Вилояти Закарпатйе",
+   "Вилояти Запорожйе",
+   "Вилояти Ивано-Франковск",
+   "Вилояти Киев",
+   "Вилояти Кировоград",
+   "Вилояти Лвов",
+   "Вилояти Луганск",
+   "Вилояти Миколайев",
+   "Вилояти Одесса",
+   "Вилояти Полтава",
+   "Вилояти Ровно",
+   "Вилояти Сумск",
+   "Вилояти Тернопол",
+   "Вилояти Харков",
+   "Вилояти Херсон",
+   "Вилояти Хмелнитск",
+   "Вилояти Черкаск",
+   "Вилояти Чернивитси",
+   "Вилояти Чернигов",
+   "Киив",
+   "Севастопол",
+   "Устони Днепропетровск",
+   "вилояти Житомир",
+   "Ҷумҳурии Худмухтори Қрим"
+  ],
+  "th": [
+   "สาธารณรัฐปกครองตนเองไครเมีย",
+   "เคียฟ",
+   "เซวัสโตปอล",
+   "แคว้นกีรอวอฮรัด",
+   "แคว้นคาร์กิว",
+   "แคว้นคแมลนึตสกึย",
+   "แคว้นซาการ์ปัจจา",
+   "แคว้นซาปอริฌเฌีย",
+   "แคว้นซูมือ",
+   "แคว้นฌือตอมือร์",
+   "แคว้นดนีปรอแปตร็อวสก์",
+   "แคว้นดอแนตสก์",
+   "แคว้นปอลตาวา",
+   "แคว้นมือกอลายิว",
+   "แคว้นริวแน",
+   "แคว้นลวิว",
+   "แคว้นลูฮันสก์",
+   "แคว้นวอลึญ",
+   "แคว้นวินนึตเซีย",
+   "แคว้นออแดซา",
+   "แคว้นอีวานอ-ฟรันกิวสก์",
+   "แคว้นเคียฟ",
+   "แคว้นแคร์ซอน",
+   "แคว้นแชร์กาซือ",
+   "แคว้นแชร์นิวต์ซี",
+   "แคว้นแชร์นีฮิว",
+   "แคว้นแตร์นอปิล"
+  ],
+  "ti": [
+   "ኪየቭ"
+  ],
+  "tk": [
+   "Awtonom Respublikasy Krym",
+   "Kyýiw",
+   "Lwiw sebiti",
+   "Sewastopol"
+  ],
+  "tl": [
+   "Kyiv",
+   "Nagsasariling Republika ng Crimea",
+   "Sevastopol"
+  ],
+  "to": [
+   "Kiivi"
+  ],
+  "tr": [
+   "Dnipropetrovsk Oblastı",
+   "Donetsk Oblastı",
+   "Harkiv Oblastı",
+   "Herson Oblastı",
+   "Hmelnitski Oblastı",
+   "Jitomir Oblastı",
+   "Kiev",
+   "Kiev Oblastı",
+   "Kirovograd Oblastı",
+   "Kırım Özerk Cumhuriyeti",
+   "Luhansk Oblastı",
+   "Lviv Oblastı",
+   "Mıkolayiv Oblastı",
+   "Odessa Oblastı",
+   "Poltava Oblastı",
+   "Rivne Oblastı",
+   "Sivastopol",
+   "Sumi Oblastı",
+   "Ternopil Oblastı",
+   "Vinnitsa Oblastı",
+   "Volın Oblastı",
+   "Zakarpatya Oblastı",
+   "Zaporijya Oblastı",
+   "Çerkası Oblastı",
+   "Çernigov Oblastı",
+   "Çernovtsi Oblastı",
+   "İvano-Frankivsk Oblastı"
+  ],
+  "tt": [
+   "Акъяр",
+   "Винница өлкәсе",
+   "Волын өлкәсе",
+   "Днепропетровск өлкәсе",
+   "Донецк өлкәсе",
+   "Житомир өлкәсе",
+   "Запорожье өлкәсе",
+   "Ивано-Франковск өлкәсе",
+   "Карпат арты өлкәсе",
+   "Киев",
+   "Киев өлкәсе",
+   "Кировоград өлкәсе",
+   "Кырым Автономияле Җөмһүрияте",
+   "Луганск өлкәсе",
+   "Львов өлкәсе",
+   "Николаев өлкәсе",
+   "Одесса өлкәсе",
+   "Палтау өлкәсе",
+   "Ровно өлкәсе",
+   "Сумы өлкәсе",
+   "Тернополь өлкәсе",
+   "Харкау өлкәсе",
+   "Херсон өлкәсе",
+   "Хмельницки өлкәсе",
+   "Черкассы өлкәсе",
+   "Чернигов өлкәсе",
+   "Черновцы өлкәсе"
+  ],
+  "ug": [
+   "كىيېۋ"
+  ],
+  "uk": [
+   "Івано-Франківська область",
+   "Автономна Республіка Крим",
+   "Волинська область",
+   "Вінницька область",
+   "Дніпропетровська область",
+   "Донецька область",
+   "Житомирська область",
+   "Закарпатська область",
+   "Запорізька область",
+   "Київ",
+   "Київська область",
+   "Кіровоградська область",
+   "Луганська область",
+   "Львівська область",
+   "Миколаївська область",
+   "Одеська область",
+   "Полтавська область",
+   "Рівненська область",
+   "Севастополь",
+   "Сумська область",
+   "Тернопільська область",
+   "Харківська область",
+   "Херсонська область",
+   "Хмельницька область",
+   "Черкаська область",
+   "Чернівецька область",
+   "Чернігівська область"
+  ],
+  "ur": [
+   "اودیسا اوبلاست",
+   "ایوانو-فرانکیوسک اوبلاست",
+   "تیرنوپیل اوبلاست",
+   "خارکیو اوبلاست",
+   "خمیلنیتسکی اوبلاست",
+   "خود مختار جمہوریہ کریمیا",
+   "خیرسون اوبلاست",
+   "دنیپروپیترووسک اوبلاست",
+   "دونیتسک اوبلاست",
+   "ریونہ اوبلاست",
+   "زاپوریژیا اوبلاست",
+   "زاکارپتیا اوبلاست",
+   "سواستوپول",
+   "سومی اوبلاست",
+   "لوہانسک اوبلاست",
+   "لویئو اوبلاست",
+   "میکولائیو اوبلاست",
+   "ولین اوبلاست",
+   "وینیتسیا اوبلاست",
+   "پولتاوا اوبلاست",
+   "چیرنیوتسی اوبلاست",
+   "چیرنیہیو اوبلاست",
+   "چیرکاسی اوبلاست",
+   "ژیتومیر اوبلاست",
+   "کیرووہراد اوبلاست",
+   "کیف",
+   "کیف اوبلاست"
+  ],
+  "uz": [
+   "Cherkasi viloyati",
+   "Chernigiv viloyati",
+   "Chernivsi viloyati",
+   "Dnepropetrovsk viloyati",
+   "Donetsk viloyati",
+   "Ivano-frankivsk viloyati",
+   "Jitomir viloyati",
+   "Kirovograd viloyati",
+   "Kiyev",
+   "Kiyev viloyati",
+   "Lugansk viloyati",
+   "Lviv viloyati",
+   "Mikolayiv viloyati",
+   "Odessa viloyati",
+   "Poltava viloyati",
+   "Qrim Muxtor Respublikasi",
+   "Rovno viloyati",
+   "Sevastopol",
+   "Sumi viloyati",
+   "Ternopol viloyati",
+   "Vinnitsa viloyati",
+   "Volin viloyati",
+   "Xarkiv viloyati",
+   "Xerson viloyati",
+   "Xmelnitskiy viloyati",
+   "Zakarpatye viloyati",
+   "Zaporijya viloyati"
+  ],
+  "vi": [
+   "Cherkasy",
+   "Chernihiv",
+   "Chernivtsi",
+   "Cộng hòa Tự trị Krym",
+   "Dnipropetrovsk",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Kharkiv",
+   "Kherson",
+   "Khmelnytskyi",
+   "Kiev",
+   "Kirovohrad",
+   "Kyiv",
+   "Luhansk",
+   "Lviv",
+   "Mykolaiv",
+   "Odessa",
+   "Poltava",
+   "Rivne",
+   "Sevastopol",
+   "Sumi",
+   "Ternopil",
+   "Vinnytsia",
+   "Volyn",
+   "Vùng Zakarpattia",
+   "Zaporizhia",
+   "Zhytomyr"
+  ],
+  "xh": [
+   "Kyiv"
+  ],
+  "yo": [
+   "Kiev"
+  ],
+  "zh": [
+   "伊万诺-弗兰基夫斯克州",
+   "伊萬諾-弗蘭基夫斯克州",
+   "克里米亚自治共和国",
+   "克里米亞自治共和國",
+   "切尔卡瑟州",
+   "切尔尼夫齐州",
+   "切尔尼希夫州",
+   "切爾卡瑟州",
+   "切爾尼夫齊州",
+   "切爾尼希夫州",
+   "利沃夫州",
+   "卢甘斯克州",
+   "哈尔科夫州",
+   "哈爾科夫州",
+   "基洛沃赫拉德州",
+   "基輔",
+   "基輔州",
+   "基辅",
+   "基辅州",
+   "塞瓦斯托波尔",
+   "塞瓦斯托波爾",
+   "外喀尔巴阡州",
+   "外喀爾巴阡州",
+   "奧德薩州",
+   "尼古拉耶夫州",
+   "扎波罗热州",
+   "扎波羅熱州",
+   "捷尔诺波尔州",
+   "捷爾諾波爾州",
+   "敖德萨州",
+   "文尼察州",
+   "日托米尔州",
+   "日托米爾州",
+   "沃伦州",
+   "沃倫州",
+   "波尔塔瓦州",
+   "波爾塔瓦州",
+   "泰尔诺皮尔州",
+   "盧甘斯克州",
+   "第聂伯罗彼得罗夫斯克州",
+   "第聶伯羅彼得羅夫斯克州",
+   "罗夫诺州",
+   "羅夫諾州",
+   "苏梅州",
+   "蘇梅州",
+   "赫尔松州",
+   "赫梅利尼茨基州",
+   "赫爾松州",
+   "頓涅茨克州",
+   "顿涅茨克州"
+  ],
+  "zu": [
+   "IKiyevi"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Dnipro",
+   "Donetsk",
+   "Iwano-Frankifsk",
+   "Loetsk",
+   "Lwif",
+   "Sewastopol",
+   "Simferopol",
+   "Slowiansk",
+   "Ternopil",
+   "Winnitsja"
+  ],
+  "am": [
+   "ልቪቭ",
+   "ዲኒሮ"
+  ],
+  "ar": [
+   "أوجهورود",
+   "إيفانو-فرانكيفسك",
+   "إيفباتوريا",
+   "بخموت",
+   "بيرديانسك",
+   "ترنوبل",
+   "تشيرنوفتسي",
+   "توكماك",
+   "جميرينكا",
+   "دروزهكيفكا، فولغوغراد",
+   "دنبرة",
+   "دونيتسك",
+   "زاباروجيا",
+   "سلوفيانسك",
+   "سيفاستوبول",
+   "سيمفروبول",
+   "فينيتسا",
+   "كامينيتس",
+   "كراماتورسك",
+   "كريفي ريه",
+   "كيرتش",
+   "لفيف",
+   "لوتسك",
+   "نيكوبول",
+   "ياسينوفاتا"
+  ],
+  "az": [
+   "Aluştinski şəhər soveti",
+   "Baxmut",
+   "Dnepr",
+   "Donetsk",
+   "Evpatoriya",
+   "Kamenets-Podolski",
+   "Kerç",
+   "Kramatorsk",
+   "Krivoy Roq",
+   "Lutsk",
+   "Lvov",
+   "Sevastopol",
+   "Simferopol",
+   "Simferopol şəhər şurası",
+   "Slovyansk",
+   "Ternopıl",
+   "Ujqorod",
+   "Vinnitsa",
+   "Yalta Şəhər Şurası",
+   "Zaporojya",
+   "Çernovtsı",
+   "Çistyakovo",
+   "İvano-Frankovsk"
+  ],
+  "be": [
+   "Івана-Франкоўск",
+   "Алушцінскі гарсавет",
+   "Бахмут",
+   "Бярдзянск",
+   "Вінніца",
+   "Данецк",
+   "Дніпро",
+   "Дружкіўка",
+   "Еўпаторыя",
+   "Жмэрынка",
+   "Запарожжа",
+   "Камянец-Падольскі",
+   "Керч",
+   "Краматорск",
+   "Крывы Рог",
+   "Луцк",
+   "Львоў",
+   "Нікапаль",
+   "Севастопаль",
+   "Славянск",
+   "Сімферопаль",
+   "Сімферопальскі гарсавет",
+   "Такмак",
+   "Ужгарад",
+   "Цярнопаль",
+   "Чарнаўцы",
+   "Чысцяковэ",
+   "Ялцінскі гарсавет",
+   "Ясынувата"
+  ],
+  "bg": [
+   "Алущински район",
+   "Бахмут",
+   "Бердянск",
+   "Виница",
+   "Днипро",
+   "Донецк",
+   "Дружковка",
+   "Евпатория",
+   "Жмеринка",
+   "Запорожие",
+   "Ивано-Франкивск",
+   "Каменец Подолски",
+   "Керч",
+   "Краматорск",
+   "Кривой рог",
+   "Лвов",
+   "Луцк",
+   "Никопол",
+   "Севастопол",
+   "Симферопол",
+   "Славянск",
+   "Тернопол",
+   "Токмак",
+   "Ужгород",
+   "Чернивци",
+   "Чистяково",
+   "Ялтенски район"
+  ],
+  "bn": [
+   "ইউপাটোরিয়া",
+   "ইভানু-ফ্রানকিস্ক",
+   "উঝহরোড",
+   "কামা্টোস্ক",
+   "কামিনেটস পোডিসি",
+   "কেচ",
+   "ক্রিওয়িজ রিহ",
+   "চেরনিভতস্কি",
+   "জাপরিজজিয়া",
+   "তের্নোপিল",
+   "দোনেৎস্ক",
+   "নিকোপল",
+   "নিপ্রো",
+   "বাখমুট",
+   "বারদিয়ানস্ক",
+   "ভিনিৎসিয়া",
+   "লিভিভ",
+   "লুস্ক",
+   "সিম্ফেরোপুল",
+   "সেভাস্তোপোল",
+   "স্লোভিয়ানস্ক"
+  ],
+  "bs": [
+   "Bahmut",
+   "Dnjipro",
+   "Donjeck",
+   "Lavov",
+   "Sevastopolj",
+   "Zaporožje",
+   "Černivci"
+  ],
+  "ca": [
+   "Bakhmut",
+   "Berdiansk",
+   "Dniprò",
+   "Donetsk",
+   "Drujkivka",
+   "Iassinuvata",
+   "Ievpatòria",
+   "Ivano-Frankivsk",
+   "Jmèrinka",
+   "Kertx",
+   "Kramatorsk",
+   "Kriví Rih",
+   "Kàmianets-Podilski",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sebastòpol",
+   "Simferòpol",
+   "Sloviansk",
+   "Ternòpil",
+   "Tokmak",
+   "Txernivtsí",
+   "Txistiakove",
+   "Vínnitsia",
+   "Zaporíjia",
+   "municipi de Ialta",
+   "Újhorod"
+  ],
+  "ckb": [
+   "دنیپرۆ",
+   "دۆنێتسک",
+   "سیڤاستۆپۆڵ",
+   "لڤیڤ"
+  ],
+  "cs": [
+   "Bachmut",
+   "Berďansk",
+   "Dnipro",
+   "Doněck",
+   "Družkivka",
+   "Ivano-Frankivsk",
+   "Jasynuvata",
+   "Jevpatorija",
+   "Kamenec Podolský",
+   "Kerč",
+   "Kramatorsk",
+   "Kryvyj Rih",
+   "Luck",
+   "Lvov",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slovjansk",
+   "Ternopil",
+   "Tokmak",
+   "Užhorod",
+   "Vinnycja",
+   "Záporoží",
+   "Černovice",
+   "Čysťakove",
+   "Žmerynka"
+  ],
+  "cy": [
+   "Berdiansk",
+   "Chernivtsi",
+   "Cyngor Dinas Alushta",
+   "Cyngor Dinesig Simferopol",
+   "Dnipro",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Sefastopol",
+   "Simferopol",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yevpatoria",
+   "Zaporizhzhya"
+  ],
+  "da": [
+   "Bakhmut",
+   "Berdjansk",
+   "Dnipro",
+   "Donetsk",
+   "Druzjkivka",
+   "Ivano-Frankivsk",
+   "Jasynuvata",
+   "Jevpatorija",
+   "Kamenets-Podolsk",
+   "Kertj",
+   "Kramatorsk",
+   "Kryvyj Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slavjansk",
+   "Ternopil",
+   "Tjernivtsi",
+   "Tjystjakavove",
+   "Tokmak",
+   "Uzjhorod",
+   "Vinnytsja",
+   "Zaporizjzja",
+   "Zjmerynka"
+  ],
+  "de": [
+   "Aluschta",
+   "Bachmut",
+   "Berdjansk",
+   "Czernowitz",
+   "Dnipro",
+   "Donezk",
+   "Druschkiwka",
+   "Iwano-Frankiwsk",
+   "Jalta",
+   "Jassynuwata",
+   "Jewpatorija",
+   "Kamjanez-Podilskyj",
+   "Kertsch",
+   "Kramatorsk",
+   "Krywyj Rih",
+   "Luzk",
+   "Lwiw",
+   "Nikopol",
+   "Saporischschja",
+   "Schmerynka",
+   "Sewastopol",
+   "Simferopol",
+   "Slowjansk",
+   "Ternopil",
+   "Tokmak",
+   "Tschystjakowe",
+   "Uschhorod",
+   "Winnyzja"
+  ],
+  "el": [
+   "Βίννιτσια",
+   "Γιασινουβάτα",
+   "Ευπατορία",
+   "Ζαπορίζια",
+   "Ιβανό-Φρανκίβσκ",
+   "Κάμιανετς-Ποντίλσκι",
+   "Κερτς",
+   "Κραματόρσκ",
+   "Κριβί Ριχ",
+   "Λβιβ",
+   "Λουτσκ",
+   "Μπαχμούτ",
+   "Μπερντιάνσκ",
+   "Νικόπολη",
+   "Ντνίπρο",
+   "Ντονέτσκ",
+   "Ούζχοροντ",
+   "Σεβαστούπολη",
+   "Σλοβιάνσκ",
+   "Συμφερόπολη",
+   "Τερνόπιλ",
+   "Τοκμάκ (Ζαπορίζια)",
+   "Τσερνιβτσί",
+   "Τσιστιακόβε"
+  ],
+  "en": [
+   "Alushta city council",
+   "Bakhmut",
+   "Berdiansk",
+   "Chernivtsi",
+   "Chystiakove",
+   "Dnipro",
+   "Donetsk",
+   "Druzhkivka",
+   "Ivano-Frankivsk",
+   "Ivano-Frankivsk municipality",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Simferopol municipality council",
+   "Sloviansk",
+   "Ternopil",
+   "Tokmak",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yalta Municipality",
+   "Yasynuvata",
+   "Yevpatoriya",
+   "Zaporizhzhia",
+   "Zhmerynka"
+  ],
+  "eo": [
+   "Aluŝta municipo",
+   "Baĥmut",
+   "Berdjansko",
+   "Dnipro",
+   "Donecko",
+   "Druĵkivka",
+   "Eŭpatorio",
+   "Ivano-Frankivsk",
+   "Jalta municipo",
+   "Jasinuvata",
+   "Kamjanec-Podilskij",
+   "Kerĉo",
+   "Kramatorsk",
+   "Krivij Rih",
+   "Lucko",
+   "Lvivo",
+   "Nikopol",
+   "Sebastopolo",
+   "Simferopola municipo",
+   "Simferopolo",
+   "Slovjansko",
+   "Ternopilo",
+   "Tokmak",
+   "Uĵhorodo",
+   "Vinico",
+   "Zaporiĵo",
+   "Ĉernivco",
+   "Ĉistjakove",
+   "Ĵmerinka"
+  ],
+  "es": [
+   "Bajmut",
+   "Berdiansk",
+   "Chernivetsi",
+   "Chistiakove",
+   "Dnipró",
+   "Donetsk",
+   "Druzhkivka",
+   "Eupatoria",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatórsk",
+   "Krivói Rog",
+   "Leópolis",
+   "Lutsk",
+   "Municipio de Alushta",
+   "Municipio de Simferopol",
+   "Níkopol",
+   "Sebastopol",
+   "Simferópol",
+   "Sloviánsk",
+   "Ternópil",
+   "Tokmak (Ucrania)",
+   "Vínnitsa",
+   "Yalta",
+   "Yasinuvata",
+   "Zaporiyia",
+   "Zhmerynka",
+   "Úzhgorod"
+  ],
+  "et": [
+   "Bahmut",
+   "Berdjansk",
+   "Dnipro",
+   "Donetsk",
+   "Družkivka",
+   "Ivano-Frankivsk",
+   "Jassõnuvata",
+   "Jevpatorija",
+   "Kamjanets-Podilskõi",
+   "Kertš",
+   "Kramatorsk",
+   "Krõvõi Rig",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slovjansk",
+   "Ternopil",
+   "Tokmak",
+   "Tšernivtsi",
+   "Tšõstjakove",
+   "Užgorod",
+   "Vinnõtsja",
+   "Zaporižžja",
+   "Žmerõnka"
+  ],
+  "eu": [
+   "Bakhmut",
+   "Berdiansk",
+   "Dnipro",
+   "Donetsk",
+   "Eupatoria",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilsky",
+   "Kertx",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sebastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Txernivtsi",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Zaporizhia"
+  ],
+  "fa": [
+   "اسلوفیانسک",
+   "اوژهورود",
+   "ایوانو-فرانکیفسک",
+   "باهموت",
+   "بردیانسک",
+   "ترنوپیل",
+   "تورز",
+   "توکماک، اوکراین",
+   "دروژکیفکا",
+   "دنیپرو",
+   "دونتسک",
+   "زاپروژیا",
+   "سواستوپول",
+   "سیمفروپول",
+   "شهر الوشتا",
+   "شهرداری یالتا",
+   "لوتسک",
+   "لووف",
+   "نیکوپول، اوکراین",
+   "وینیتسا",
+   "چرنیوتسی",
+   "ژمرینکا",
+   "کامیانتس-پودیلسکیی",
+   "کراماتورسک",
+   "کرچ",
+   "کریفیی ریه",
+   "یاسینوفاتا",
+   "یفپاتوریا"
+  ],
+  "fi": [
+   "Bah’mut",
+   "Berdjansk",
+   "Dnipro",
+   "Donetsk",
+   "Družkivka",
+   "Ivano-Frankivsk",
+   "Jasynuvata",
+   "Jevpatorija",
+   "Kamjanets-Podilskyi",
+   "Kertš",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slovjansk",
+   "Ternopil",
+   "Tokmak",
+   "Tšernivtsi",
+   "Tšystjakove",
+   "Užhorod",
+   "Vinnytsja",
+   "Zaporižžja",
+   "Žmerynka"
+  ],
+  "fo": [
+   "Donetsk",
+   "Ljviv"
+  ],
+  "fr": [
+   "Alouchta",
+   "Bakhmout",
+   "Berdiansk",
+   "Dnipro",
+   "Donetsk",
+   "Droujkivka",
+   "Eupatoria",
+   "Iassynouvata",
+   "Ivano-Frankivsk",
+   "Jmerynka",
+   "Kamianets-Podilskyï",
+   "Kertch",
+   "Kramatorsk",
+   "Kryvyï Rih",
+   "Loutsk",
+   "Lviv",
+   "Nikopol",
+   "Oujhorod",
+   "Simferopol",
+   "Sloviansk",
+   "Sébastopol",
+   "Tchernivtsi",
+   "Tchystiakove",
+   "Ternopil",
+   "Tokmak",
+   "Vinnytsia",
+   "Yalta",
+   "Zaporijjia"
+  ],
+  "ga": [
+   "Bakhmut",
+   "Berdiansk",
+   "Chernivtsi",
+   "Dnipro",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Saporoísia",
+   "Sevastopol",
+   "Tokmak",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yevpatoria"
+  ],
+  "gl": [
+   "Bakhmut",
+   "Chernivtsi",
+   "Dnipro",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Lutsk",
+   "Lviv",
+   "Sebastopol",
+   "Simferópol",
+   "Ternópil",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yasinuvata",
+   "Zaporizhzhia"
+  ],
+  "gu": [
+   "ઇવાનો-ફ્રેન્કીસ્ક",
+   "ઉઝહોરોડ",
+   "કમિઅનેટ્સ-પોડીલ્સકિ",
+   "કર્ચ",
+   "ક્રામાતોર્સ્ક",
+   "ક્રિવયી રિહ",
+   "ચેર્નીવત્સી",
+   "ઝાપોરીજીયા",
+   "ટેરનોપિલ",
+   "ડોનિપ્રો",
+   "ડોનેટ્સ્ક",
+   "નિકોપોલ",
+   "બર્ડીઅન્સ્ક",
+   "યેવપેટોરિયા",
+   "લુત્સ્ક",
+   "લ્વિવ",
+   "વિનિતસિયા",
+   "સિમ્ફેરોપોલ",
+   "સેવાસ્તોપોલ",
+   "સ્લોવિયનસ્ક"
+  ],
+  "ha": [
+   "Dnipro",
+   "Donetsk",
+   "Lviv"
+  ],
+  "he": [
+   "אוז'הורוד",
+   "איוואנו-פרנקיבסק",
+   "באחמוט",
+   "ברדיאנסק",
+   "דונצק",
+   "דניפרו",
+   "המועצה המונציפלית של סימפרופול",
+   "ויניצה",
+   "ז'מרינקה",
+   "זפוריז'יה",
+   "טוקמק",
+   "טורעץ",
+   "טרנופול",
+   "יבפטוריה",
+   "לבוב",
+   "לוצק",
+   "ניקופול",
+   "סבסטופול",
+   "סימפרופול",
+   "סלוביאנסק",
+   "עיריית יאלטה",
+   "צ'רנוביץ",
+   "קמניץ-פודולסקי",
+   "קראמטורסק",
+   "קריבי ריה",
+   "קרץ'"
+  ],
+  "hi": [
+   "अलुश्ता नगर परिषद",
+   "इवानो-फ़्रांकिव्स्क",
+   "इवानो-फ़्रांकिव्स्क नगरपालिका",
+   "उजहहोरोड",
+   "करयवयी रीह",
+   "कर्च",
+   "कामियनेट्स-पोडलस्की",
+   "क्य्स्त्याकोवे",
+   "क्रामातोर्स्क",
+   "चेरनिवत्सी",
+   "जापोरिज़्हया",
+   "झमेरिंका",
+   "डोनेट्स्क",
+   "तेरनोपिल",
+   "तोकमाक",
+   "द्रुज़्हकिवका",
+   "निकोपोल",
+   "निप्रॉ",
+   "बर्डियान्स्क",
+   "बाख़मुत",
+   "याल्टा नगरपालिका",
+   "यासिनुवाता",
+   "येव्पेतोरिआ",
+   "लुत्स्क",
+   "लुव्यूव",
+   "विंनयतसिया",
+   "सिमफेरोपोल",
+   "सिम्फ़ेरोपोल नगरपालिका परिषद",
+   "सेवस्तोपोल",
+   "स्लोविआंस्क"
+  ],
+  "hr": [
+   "Bahmut",
+   "Dnjipro",
+   "Donjeck",
+   "Eupatorija",
+   "Ivano-Frankivsk",
+   "Kamenec-Podol’skij",
+   "Kerč",
+   "Kramators'k",
+   "Krivij Rih",
+   "Lavov",
+   "Luck",
+   "Sevastopolj",
+   "Simferopolj",
+   "Slov\"jans'k",
+   "Ternopilj",
+   "Užgorod",
+   "Vinica",
+   "Zaporožje",
+   "Černivci"
+  ],
+  "ht": [
+   "Dnipro"
+  ],
+  "hu": [
+   "Bahmut",
+   "Bergyanszk",
+   "Csernyivci",
+   "Csisztyakove",
+   "Dnyipro",
+   "Doneck",
+   "Druzskivka",
+   "Ivano-Frankivszk",
+   "Jaszinuvata",
+   "Jevpatorija",
+   "Kamjanec-Pogyilszkij",
+   "Kercs",
+   "Kramatorszk",
+   "Krivij Rih",
+   "Luck",
+   "Lviv",
+   "Nyikopol",
+   "Szevasztopol",
+   "Szimferopol",
+   "Szlovjanszk",
+   "Ternopil",
+   "Tokmak",
+   "Ungvár",
+   "Vinnicja",
+   "Zaporizzsja",
+   "Zsmerinka"
+  ],
+  "hy": [
+   "Ալուշտայի քաղաքային խորհուրդ",
+   "Բախմուտ",
+   "Բերդյանսկ",
+   "Դնեպր",
+   "Դոնեցկ",
+   "Դրուժկովկա",
+   "Եվպատորիա",
+   "Զապորոժիե",
+   "Ժմերինկա",
+   "Իվանո-Ֆրանկովսկ",
+   "Լուցկ",
+   "Լվով",
+   "Կամենեց-Պոդոլսկի",
+   "Կերչ",
+   "Կրամատորսկ",
+   "Կրիվոյ Ռոգ",
+   "Յալթայի քաղաքային խորհուրդ",
+   "Յասինովատայա",
+   "Նիկոպոլ",
+   "Ուժգորոդ",
+   "Չեռնովցի",
+   "Չիստյակովո",
+   "Սիմֆերոպոլ",
+   "Սիմֆերոպոլի քաղաքային խորհուրդ",
+   "Սլովանսկ",
+   "Սևաստոպոլ",
+   "Վիննիցա",
+   "Տերնոպոլ",
+   "Տոկմակ"
+  ],
+  "id": [
+   "Bakhmut",
+   "Berdyansk",
+   "Chernivtsi",
+   "Dnipro",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yevpatoria",
+   "Zaporizhzhia"
+  ],
+  "ig": [
+   "Dnipro",
+   "Donetsk"
+  ],
+  "is": [
+   "Bakhmút",
+   "Dnipro",
+   "Donetsk",
+   "Kramatorsk",
+   "Krívíj Rjig",
+   "Lviv",
+   "Lútsk",
+   "Saporízja",
+   "Sevastópol",
+   "Slovjansk",
+   "Símferopol",
+   "Vinnytsia",
+   "Ívanó-Frankívsk"
+  ],
+  "it": [
+   "Bachmut",
+   "Berdjans'k",
+   "Comune di Alušta",
+   "Comune di Jalta",
+   "Comune di Sinferopoli",
+   "Dnipro",
+   "Donec’k",
+   "Družkivka",
+   "Ivano-Frankivs'k",
+   "Jasynuvata",
+   "Jevpatorija",
+   "Kam'janec'-Podil's'kyj",
+   "Kerč",
+   "Kramators'k",
+   "Kryvyj Rih",
+   "Leopoli",
+   "Luc'k",
+   "Nikopol'",
+   "Sebastopoli",
+   "Sinferopoli",
+   "Slov\"jans'k",
+   "Ternopil'",
+   "Tokmak",
+   "Užhorod",
+   "Vinnycja",
+   "Zaporižžja",
+   "Černivci",
+   "Čystjakove",
+   "Žmerynka"
+  ],
+  "ja": [
+   "イェウパトーリヤ",
+   "イヴァーノ＝フランキーウシク",
+   "ウージュホロド",
+   "カームヤネツィ＝ポジーリシクィイ",
+   "クラマトールシク",
+   "クルィヴィーイ・リーフ",
+   "ケルチ",
+   "ザポリージャ",
+   "シンフェロポリ",
+   "シンフェロポリ (基礎自治体",
+   "ジュメールィンカ",
+   "スラヴャンスク",
+   "セヴァストポリ",
+   "チェルニウツィー",
+   "テルノーピリ",
+   "トクマク (ウクライナ)",
+   "トレーズ",
+   "ドニプロ",
+   "ドネツィク",
+   "ドルジュキーウカ",
+   "ニーコポリ",
+   "バフムート",
+   "ベルジャーンシク",
+   "ヤスィヌヴァータ",
+   "ヤルタ自治体",
+   "リヴィウ",
+   "ルーツィク",
+   "ヴィーンヌィツャ"
+  ],
+  "ka": [
+   "ბახმუტი",
+   "ბერდიანსკი",
+   "დნიპრო",
+   "დონეცკი",
+   "დრუჟკოვკა",
+   "ევპატორია",
+   "ვინიცია",
+   "ზაპორიჟია",
+   "იასინოვატაია",
+   "ივანო-ფრანკივსკი",
+   "კამიანეც-პოდილსკი",
+   "კრამატორსკი",
+   "კრივი-რიჰი",
+   "ლვივი",
+   "ლუცკი",
+   "ნიკოპოლი",
+   "ჟმერინკა",
+   "სევასტოპოლი",
+   "სიმფეროპოლი",
+   "სლოვიანსკი",
+   "ტერნოპილი",
+   "ტოკმაკი",
+   "უჟჰოროდი",
+   "ქერჩი",
+   "ჩერნივცი",
+   "ჩისტიაკოვო"
+  ],
+  "kk": [
+   "Ақиар",
+   "Ақмешіт (Қырым)",
+   "Бахмут",
+   "Винница",
+   "Днепр",
+   "Донецк",
+   "Жмеринка",
+   "Запорожье",
+   "Ивано-Франковск",
+   "Кривой Рог",
+   "Луцк",
+   "Львов",
+   "Тернополь",
+   "Ужгород",
+   "Черновцы"
+  ],
+  "kl": [
+   "Dnipro",
+   "Donetsk",
+   "Kryvyi Rih",
+   "Lviv",
+   "Sevastopol",
+   "Simferopol",
+   "Vinnytsia",
+   "Zaporizhzhia"
+  ],
+  "km": [
+   "ឌីនីគាំទ្រ"
+  ],
+  "kn": [
+   "ಇವಾನೋ-ಫ್ರಾಂಕಿವ್ಸ್ಕ್",
+   "ಉಝ್ಹೊರೋಡ್",
+   "ಕಾಮಿಯನೆಟ್ಸ್-ಪಾಡಿಲ್ಸ್ಕಿ",
+   "ಕೆರ್ಚ್",
+   "ಕ್ರಾಮೆಟರ್ಕ್",
+   "ಕ್ರೈವಿ ರಿಹ್",
+   "ಚೆರ್ನಿವಟ್ಸಿ",
+   "ಝಪೋರಿಜ್ಚ್ಜ್ಹ್ಯ",
+   "ಟೆರ್ನೋಪಿಲ್",
+   "ಡೊನೆಸ್ಟ್ಸ್",
+   "ದ್ನಿಪ್ರೊ",
+   "ನಿಕೊಪೊಲ್",
+   "ಬೆರ್ಡಿಯಾನ್ಸ್ಕ್",
+   "ಯೆವ್ಪಟೋರಿಯಾ",
+   "ಲವಿವ್",
+   "ಲುಟ್ಸ್ಕ್",
+   "ವಿನ್ನಿತ್ಸಿಯಾ",
+   "ಸಿಮ್ಫೆರೊಪೋಲ್",
+   "ಸೆವಸ್ಟಾಪೋಲ್",
+   "ಸ್ಲೋವಾನ್ಸ್ಕ್"
+  ],
+  "ko": [
+   "니코폴",
+   "도네츠크",
+   "드니프로",
+   "드루주키우카",
+   "루츠크",
+   "르비우",
+   "바흐무트",
+   "베르댠스크",
+   "빈니차",
+   "세바스토폴",
+   "슬로우얀스크",
+   "심페로폴",
+   "야시누바타",
+   "옙파토리야",
+   "우지호로드",
+   "이바노프란키우스크",
+   "자포리자",
+   "체르니우치",
+   "치스탸코베",
+   "카미야네치포딜스키",
+   "케르치",
+   "크라마토르스크",
+   "크리비리흐",
+   "테르노필"
+  ],
+  "ku": [
+   "Dnipro",
+   "Donetsk",
+   "Kryvyi Rih",
+   "Lvîv",
+   "Ternopîl",
+   "Zaporîjya"
+  ],
+  "ky": [
+   "Ак-Мечит",
+   "Винница",
+   "Днепр",
+   "Донецк",
+   "Жалта шаардык кеңеши",
+   "Запорожье",
+   "Ивано-Франковск",
+   "Керчь",
+   "Кривой Рог",
+   "Луцк",
+   "Львов",
+   "Никополь",
+   "Севастополь",
+   "Тернополь",
+   "Ужгород",
+   "Черновцы"
+  ],
+  "lb": [
+   "Bachmut",
+   "Dnipro",
+   "Donezk",
+   "Ivano-Frankiwsk",
+   "Jewpatorija",
+   "Kertsch",
+   "Luzk",
+   "Lwiw",
+   "Saporischschja",
+   "Sewastopol",
+   "Simferopol",
+   "Tscherniwzi",
+   "Ujhorod"
+  ],
+  "lo": [
+   "ມື້ສົ່ງເສີມ",
+   "ລະວີຟ"
+  ],
+  "lt": [
+   "Bachmutas",
+   "Berdianskas",
+   "Dnipras",
+   "Doneckas",
+   "Družkivka",
+   "Eupatorija",
+   "Ivano Frankivskas",
+   "Jasinuvatas",
+   "Kerčė",
+   "Kramatorskas",
+   "Kryvyj Rihas",
+   "Luckas",
+   "Lvivas",
+   "Nikopolis",
+   "Podolės Kamenecas",
+   "Sevastopolis",
+   "Simferopolis",
+   "Slovjanskas",
+   "Ternopilis",
+   "Užhorodas",
+   "Vinycia",
+   "Zaporožė",
+   "Černivciai",
+   "Čistiakovė",
+   "Žmerynka"
+  ],
+  "lv": [
+   "Bahmuta",
+   "Berdjanska",
+   "Dnipro",
+   "Donecka",
+   "Družkivka",
+   "Eipatorija",
+   "Ivanofrankivska",
+   "Jasinuvata",
+   "Kamjaneca-Podiļska",
+   "Kerča",
+   "Kramatorska",
+   "Krivijriha",
+   "Lucka",
+   "Sevastopole",
+   "Simferopole",
+   "Slovjanska",
+   "Ternopiļa",
+   "Tokmaka",
+   "Užhoroda",
+   "Vinnica",
+   "Zaporižja",
+   "Čerņivci",
+   "Čistjakove",
+   "Ļviva",
+   "Ņikopole",
+   "Žmerinka"
+  ],
+  "mg": [
+   "Bakhmut",
+   "Berdyansk",
+   "Chernivtsi",
+   "Dnipro",
+   "Donetsk",
+   "Eupatoria",
+   "Ivano-Frankivsk",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Zaporizhia",
+   "Zhmerynka"
+  ],
+  "mi": [
+   "Dnipro"
+  ],
+  "mk": [
+   "Алушта (општина)",
+   "Бахмут",
+   "Бердјанск",
+   "Виница",
+   "Днипро",
+   "Донецк",
+   "Евпаторија",
+   "Жмеринка",
+   "Запорожје",
+   "Ивано-Франковск",
+   "Камјанец Подилски",
+   "Керч",
+   "Лавов",
+   "Луцк",
+   "Севастопол",
+   "Симферопол",
+   "Славјанск",
+   "Тернопиљ",
+   "Ужгород",
+   "Черновци"
+  ],
+  "ml": [
+   "എൽവീവ്",
+   "ക്രൈവി റിഹ്",
+   "ഡൊണെറ്റ്സ്ക്",
+   "ദിനിപ്ര",
+   "നിക്കോപോൾ",
+   "ബാഖ്മുത്",
+   "വിന്നിത്സ",
+   "സപ്പോറിഷിയ",
+   "സിംഫെറോപോൾ",
+   "സെവാസ്റ്റോപോൾ"
+  ],
+  "mn": [
+   "Бахмут",
+   "Винниц",
+   "Днипро хот",
+   "Донецк хот",
+   "Жмеринка",
+   "Запорожье хот",
+   "Ивано-Франковск",
+   "Керчь",
+   "Краматорск",
+   "Кривой Рог",
+   "Луцк",
+   "Львов",
+   "Севастополь",
+   "Симфереполь",
+   "Славянск",
+   "Тернополь",
+   "Ужгород",
+   "Черновцы"
+  ],
+  "mr": [
+   "इवानो-फ्रँकीस्क",
+   "उझहोरॉड",
+   "कमीअनेट्स-पोडीस्कायइ",
+   "केर्च",
+   "क्रमटोर्स्क",
+   "क्रिवीइ रिह",
+   "चेर्नित्सि",
+   "झापोरिझिया",
+   "टेरोनोपिल",
+   "दोनेत्स्क",
+   "द्नेप्रोपेत्रोव्स्क",
+   "निकोपॉल",
+   "बेरडीनस्क",
+   "येवपॅटोरिया",
+   "लिव्हिव",
+   "लुटस्क",
+   "विनितसिया",
+   "सिंफेरोपोल",
+   "सेव्हास्तोपोल",
+   "स्लोव्हियनस्क"
+  ],
+  "ms": [
+   "Berdiansk",
+   "Chernivtsi",
+   "Chistyakove",
+   "Dnipro",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yevpatoria",
+   "Zaporizhzhya"
+  ],
+  "mt": [
+   "Dnipro",
+   "Donetsk",
+   "Kamianets-Podilskyi",
+   "Lutsk",
+   "Lviv",
+   "Sevastopol",
+   "Simferopol",
+   "Yevpatoria",
+   "Zhmerynka"
+  ],
+  "my": [
+   "ဆီပတ်စတိုပိုမြို့",
+   "နံပါတ်လိုလားသူ"
+  ],
+  "nb": [
+   "Bakhmut",
+   "Berdjansk",
+   "Dnipro",
+   "Donetsk",
+   "Druzjkivka",
+   "Ivano-Frankivsk",
+   "Jalta",
+   "Jasynuvata",
+   "Jevpatoria",
+   "Kamjanets-Podilskyj",
+   "Kertsj",
+   "Kramatorsk",
+   "Kryvyj Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slovjansk",
+   "Ternopil",
+   "Tokmak",
+   "Tsjernivtsi",
+   "Tsjystjakove",
+   "Uzjhorod",
+   "Vinnytsia",
+   "Zaporizjzja",
+   "Zjmerynka"
+  ],
+  "ne": [
+   "निप्र",
+   "ल्भिभ"
+  ],
+  "nl": [
+   "Alushta municipality",
+   "Bachmoet",
+   "Berdjansk",
+   "Dnipro",
+   "Donetsk",
+   "Druzhkivka",
+   "Ivano-Frankivsk",
+   "Jassynuwata",
+   "Jevpatorija",
+   "Kamjanets-Podilsky",
+   "Kertsj",
+   "Kramatorsk",
+   "Kryvy Rih",
+   "Loetsk",
+   "Lviv",
+   "Nikopol",
+   "Oezjhorod",
+   "Sebastopol",
+   "Simferopol",
+   "Simferopol municipality",
+   "Slovjansk",
+   "Ternopil",
+   "Tokmak",
+   "Tsjernivtsi",
+   "Tsjystjakove",
+   "Vinnytsja",
+   "Yalta municipality",
+   "Zaporizja",
+   "Zjmerynka"
+  ],
+  "pa": [
+   "ਡਾਈਪ੍ਰੋ",
+   "ਲਵੀਵ",
+   "ਸੇਵਾਸਤੋਪੋਲ"
+  ],
+  "pl": [
+   "Ałuszta",
+   "Bachmut",
+   "Berdiańsk",
+   "Czerniowce",
+   "Czystiakowe",
+   "Dniepr",
+   "Donieck",
+   "Drużkiwka",
+   "Eupatoria",
+   "Iwano-Frankiwsk",
+   "Jasynuwata",
+   "Kamieniec Podolski",
+   "Kercz",
+   "Kramatorsk",
+   "Krzywy Róg",
+   "Lwów",
+   "Nikopol",
+   "Sewastopol",
+   "Symferopol",
+   "Słowiańsk",
+   "Tarnopol",
+   "Tokmak",
+   "Użhorod",
+   "Winnica",
+   "Zaporoże",
+   "okręg Jałta",
+   "symferopolska rada miejska",
+   "Łuck",
+   "Żmerynka"
+  ],
+  "ps": [
+   "سمفروپول",
+   "سواستوپول",
+   "لووف",
+   "ډنپرو"
+  ],
+  "pt": [
+   "Bakhmut",
+   "Berdyansk",
+   "Chernivtsi",
+   "Chistyakove",
+   "Dnipro",
+   "Donetsk",
+   "Druzhkivka",
+   "Eupatória",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sebastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Tokmak",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yalta",
+   "Yasynuvata",
+   "Yevpatoria",
+   "Zaporizhzhya",
+   "Zaporíjia",
+   "Zhmerynka"
+  ],
+  "qu": [
+   "Lwiw"
+  ],
+  "ro": [
+   "Bahmut",
+   "Berdeansk",
+   "Camenița",
+   "Cernăuți",
+   "Ciîsteakove",
+   "Dnipro",
+   "Donețk",
+   "Drujkivka",
+   "Eupatoria",
+   "Iasînuvata",
+   "Ivano-Frankivsk",
+   "Jmerînka",
+   "Kerci",
+   "Kramatorsk",
+   "Krivoi Rog",
+   "Liov",
+   "Luțk",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slaviansk",
+   "Ternopil",
+   "Tokmak",
+   "Ujhorod",
+   "Vinița",
+   "Zaporojia",
+   "municipiul Alușta"
+  ],
+  "ru": [
+   "Алуштинский городской совет",
+   "Бахмут",
+   "Бердянск",
+   "Винница",
+   "Днепр",
+   "Донецк",
+   "Дружковка",
+   "Евпатория",
+   "Жмеринка",
+   "Запорожье",
+   "Ивано-Франковск",
+   "Ивано-Франковский городской совет",
+   "Каменец-Подольский",
+   "Керчь",
+   "Краматорск",
+   "Кривой Рог",
+   "Луцк",
+   "Львов",
+   "Никополь",
+   "Севастополь",
+   "Симферополь",
+   "Симферопольский городской совет",
+   "Славянск",
+   "Тернополь",
+   "Токмак",
+   "Торез",
+   "Ужгород",
+   "Черновцы",
+   "Ялтинский городской совет",
+   "Ясиноватая"
+  ],
+  "sd": [
+   "داتپرو",
+   "زپوريزيا",
+   "سيواستوپول",
+   "لوتسڪ",
+   "لويف"
+  ],
+  "si": [
+   "ඉවානෝ ෆ්‍රෑන්ක්විස්ක්",
+   "උස්හොරෝඩ්",
+   "කමියනේට්ස් පොඩිල්ස්කි",
+   "කරිවිරිහ්",
+   "ක්‍රමටොර්ස්ක්",
+   "කෙර්ච්",
+   "චර්නිව්ට්සි",
+   "ටර්නොපිල්",
+   "ඩෙනරෙටා",
+   "ඩොනෙට්ස්ක්",
+   "නිකොපොල්",
+   "බර්ඩියන්ස්ක්",
+   "යෙව්පටෝරියා",
+   "ල'විව්",
+   "ලුට්ස්ක්",
+   "විනිට්සියා",
+   "සපොරිසියා",
+   "ස්ලෝවිංස්ක්",
+   "සිම්ෆරෝපොල්",
+   "සේවස්ටෝපොල්"
+  ],
+  "sk": [
+   "Bachmut",
+   "Berďansk",
+   "Dnipro",
+   "Doneck",
+   "Ivano-Frankivsk",
+   "Jevpatorija",
+   "Kamianec-Podiľskyj",
+   "Kerč",
+   "Kramatorsk",
+   "Kryvyj Rih",
+   "Luck",
+   "Nikopol",
+   "Sevastopoľ",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopiľ",
+   "Tokmak",
+   "Užhorod",
+   "Vinnycia",
+   "Záporožie",
+   "Černovice",
+   "Ľvov",
+   "Žmerynka"
+  ],
+  "sl": [
+   "Aluški mestni svet",
+   "Bahmut",
+   "Berdjansk",
+   "Dnipro",
+   "Doneck",
+   "Družkivka",
+   "Ivano-Frankivsk",
+   "Jaltski mestni svet",
+   "Jasinuvata",
+   "Jevpatorija",
+   "Kamjanec-Podolski",
+   "Kerč",
+   "Kramatorsk",
+   "Krivi Rog",
+   "Luck",
+   "Lvov",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Simferopolski mestni svet",
+   "Slovjansk",
+   "Ternopil",
+   "Tokmak",
+   "Užgorod",
+   "Vinica",
+   "Zaporožje",
+   "Čistjakove",
+   "Črnovice",
+   "Žmerinka"
+  ],
+  "sm": [
+   "Dnipro"
+  ],
+  "sn": [
+   "Dnipro"
+  ],
+  "so": [
+   "Dnipro"
+  ],
+  "sq": [
+   "Bakmut",
+   "Dnipro",
+   "Donecki",
+   "Lutsk",
+   "Lvivi",
+   "Sevastopoli",
+   "Sloviansk"
+  ],
+  "sr": [
+   "Јасинувата",
+   "Јевпаторија",
+   "Бахмут",
+   "Бердјанск",
+   "Виница",
+   "Доњецк",
+   "Друшкивка",
+   "Дњипро",
+   "Жмеринка",
+   "Запорожје",
+   "Ивано-Франкивск",
+   "Камјањец-Подиљски",
+   "Керч",
+   "Краматорск",
+   "Криви Рог",
+   "Лавов",
+   "Луцк",
+   "Никопољ",
+   "Севастопољ",
+   "Симферопољ",
+   "Славјанск",
+   "Тернопољ",
+   "Токмак",
+   "Ужгород",
+   "Чернивци",
+   "Чистякове"
+  ],
+  "st": [
+   "Dnipro"
+  ],
+  "sv": [
+   "Bachmut",
+   "Berdjansk",
+   "Dnipro",
+   "Donetsk",
+   "Druzjkivka",
+   "Ivano-Frankivsk",
+   "Jasynuvata",
+   "Jevpatorija",
+   "Kamjanets-Podilskyj",
+   "Kertj",
+   "Kramatorsk",
+   "Kryvyj Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slovjansk",
+   "Ternopil",
+   "Tjernivtsi",
+   "Tjystiakove",
+   "Tokmak",
+   "Uzjhorod",
+   "Vinnytsia",
+   "Zaporizjzja",
+   "Zjmerynka"
+  ],
+  "sw": [
+   "Berdiansk",
+   "Chernivtsi",
+   "Dnipro",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol, Ukraine",
+   "Sevastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yevpatoria",
+   "Zaporizhia"
+  ],
+  "ta": [
+   "இவனோ -பிரான்கிவ்சக்",
+   "உழ்ஹோரோட்",
+   "எவ்படோரிய",
+   "கருவியி ரிஹ்",
+   "காமியநெட்ஸ் -பொட்டில்சக்யி",
+   "கிறமாடோர்சக்",
+   "கெர்ச்",
+   "சபோரிஜிய்யா",
+   "சிம்ஃபெரோப்போல்",
+   "செர்னிவ்சி",
+   "செவஸ்டோபோல்",
+   "டினிப்ரோ",
+   "டெர்னோபிள்",
+   "தோனெத்ஸ்க்",
+   "நிகோபால்",
+   "பக்மூத்",
+   "பெர்டிங்ஸ்க்",
+   "லட்ஸ்க்",
+   "லிவீவ்",
+   "வின்னிட்சியா",
+   "ஸ்லோவியான்ஸ்க்"
+  ],
+  "te": [
+   "ఇవానో-ఫ్రాన్కివ్స్క్",
+   "కమ్యానిట్స్-పోడిల్స్కీ",
+   "కెర్చ్",
+   "క్రమాటోర్స్క్",
+   "క్రివీ రిహ్",
+   "చేర్నివ్ట్సి",
+   "జాపోరిజ్హయా",
+   "డొనెస్క్",
+   "డ్నేప్రోపె",
+   "తెర్నోపిల్",
+   "నికోపోల్",
+   "బెర్డియాన్స్క్",
+   "యేవ్పేతొరియా",
+   "లివ్యూ",
+   "లుస్కు",
+   "విన్నీట్సియా",
+   "సింఫేరోపోల్",
+   "సెవాస్టోపోల్",
+   "స్లోవియాన్స్క్",
+   "హుజ్ హోరెడ్"
+  ],
+  "tg": [
+   "Виннитса",
+   "Днепр",
+   "Донетск",
+   "Запорижжя",
+   "Ивано-Франковск",
+   "Каменетс-Подолский",
+   "Керч",
+   "Кривий Риҳ",
+   "Лвив",
+   "Севастопол",
+   "Чернивтси"
+  ],
+  "th": [
+   "กรามาตอสก์",
+   "กรือวึยรีห์",
+   "กามิยาแนตส์-ปอดิลสกึย",
+   "ชึสจากอแว",
+   "ซาปอริฌเฌีย",
+   "ซิมเฟโรปอล",
+   "ฌแมรึนกา",
+   "ดนีปรอ",
+   "ดรุฌกิวกา",
+   "ดอแนตสก์",
+   "ตอกมัก",
+   "นีกอปอล",
+   "บัคมุต",
+   "ยาซือนูวาตา",
+   "ลวิว",
+   "ลุตสก์",
+   "วินนึตเซีย",
+   "สลอวิยันสก์",
+   "อีวานอ-ฟรันกิวสก์",
+   "อุฌฮอรอด",
+   "เคียร์ช",
+   "เซวัสโตปอล",
+   "แชร์นิวต์ซี",
+   "แตร์นอปิล",
+   "แบร์เดียนสก์",
+   "แยวปาตอรียา"
+  ],
+  "ti": [
+   "ዲኔፕሮፔትሮቭስክ"
+  ],
+  "tk": [
+   "Dnipro",
+   "Donesk",
+   "Lwiw",
+   "Sewastopol"
+  ],
+  "tl": [
+   "Dnipro",
+   "Donetsk",
+   "Ivano-Frankivsk",
+   "Lungsod ng Lviv",
+   "Sevastopol",
+   "Sloviansk"
+  ],
+  "tr": [
+   "Akmescit",
+   "Bahmut",
+   "Berdyansk",
+   "Dnipro",
+   "Donetsk",
+   "Drujkivka",
+   "Evpatorya",
+   "Kamaniçe",
+   "Kerç",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sivastopol",
+   "Sloviansk",
+   "Ternopil",
+   "Tokmak, Ukrayna",
+   "Ujgorod",
+   "Vinnitsya",
+   "Yasynuvata",
+   "Zaporijya",
+   "Zhmerynka",
+   "Çernivtsi",
+   "Çistyakove",
+   "İvano-Frankivsk"
+  ],
+  "tt": [
+   "Акмәсҗит",
+   "Акмәсҗит шәһәр шурасы",
+   "Акъяр",
+   "Алушта шәһәр шурасы",
+   "Бахмут",
+   "Бердянск",
+   "Винница",
+   "Днипро",
+   "Донецк",
+   "Дружкивка",
+   "Жмерынка",
+   "Запорожье",
+   "Ивано-Франковск",
+   "Каманича",
+   "Керчь",
+   "Кизләү",
+   "Краматорск",
+   "Кривой Рог",
+   "Лутск",
+   "Львов",
+   "Никополь",
+   "Словьянск",
+   "Тернопил",
+   "Токмак",
+   "Ужһород",
+   "Чернивси",
+   "Чыстәкове",
+   "Ялта шәһәр шурасы",
+   "Ясынувата"
+  ],
+  "ug": [
+   "كرىۋوي روگ",
+   "نىكوپول"
+  ],
+  "uk": [
+   "Євпаторія",
+   "Івано-Франківськ",
+   "Івано-Франківська міська рада",
+   "Алуштинська міська рада",
+   "Бахмут",
+   "Бердянськ",
+   "Вінниця",
+   "Дніпро",
+   "Донецьк",
+   "Дружківка",
+   "Жмеринка",
+   "Запоріжжя",
+   "Кам'янець-Подільський",
+   "Керч",
+   "Краматорськ",
+   "Кривий Ріг",
+   "Луцьк",
+   "Львів",
+   "Нікополь",
+   "Севастополь",
+   "Слов'янськ",
+   "Сімферополь",
+   "Сімферопольська міська рада",
+   "Тернопіль",
+   "Токмак",
+   "Ужгород",
+   "Чернівці",
+   "Чистякове",
+   "Ялтинська міська рада",
+   "Ясинувата"
+  ],
+  "ur": [
+   "الوشتا بلدیہ",
+   "ایوانو-فرانکیوسک",
+   "باخموت",
+   "بیردیانسک",
+   "توکماک",
+   "تیرنوپیل",
+   "دروژکیفکا",
+   "دنیپروپیترووسک",
+   "دونیتسک",
+   "زاپوریزحزحیا",
+   "سلوویانسک",
+   "سمفروپول",
+   "سمفروپول بلدیہ",
+   "سواستوپول",
+   "لوتسک",
+   "لیویو",
+   "نیکوپول، یوکرین",
+   "وزہورود",
+   "ویننیتسیا",
+   "چستیاکووے",
+   "چیرنیوتسی",
+   "ژمیرینکا",
+   "کامیانیتس-پودیلسکیی",
+   "کراماتورسک",
+   "کریوئی ریح",
+   "کیرچ",
+   "یالٹا میونسپلٹی",
+   "یسینواتا",
+   "یوپٹوریہ"
+  ],
+  "uz": [
+   "Baxmut",
+   "Berdyansk",
+   "Chernovsi",
+   "Chistiakove",
+   "Dnepr",
+   "Donetsk",
+   "Drujkivka",
+   "Ivano-frankovsk",
+   "Kamenets-podolskiy",
+   "Kerch",
+   "Kramatorsk",
+   "Krivoy rog",
+   "Lutsk",
+   "Lvov",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Slovyansk",
+   "Ternopol",
+   "Tokmak, Ukraina",
+   "Ujgorod",
+   "Vinnitsa",
+   "Yasinuvata",
+   "Yevpatoriya",
+   "Zaporojye",
+   "Zhmerynka"
+  ],
+  "vi": [
+   "Bakhmut",
+   "Berdyansk",
+   "Chernivtsi",
+   "Chystyakove",
+   "Dnipro",
+   "Donetsk",
+   "Druzhkivka",
+   "Ivano-Frankivsk",
+   "Kamianets-Podilskyi",
+   "Kerch",
+   "Kramatorsk",
+   "Kryvyi Rih",
+   "Lutsk",
+   "Lviv",
+   "Nikopol",
+   "Sevastopol",
+   "Simferopol",
+   "Sloviansk",
+   "Ternopil",
+   "Tokmak",
+   "Uzhhorod",
+   "Vinnytsia",
+   "Yasynuvata",
+   "Yevpatoria",
+   "Zaporizhia",
+   "Zhmerynka"
+  ],
+  "xh": [
+   "Dnipro"
+  ],
+  "yo": [
+   "Dnipro"
+  ],
+  "zh": [
+   "乌日霍罗德",
+   "亚西努瓦塔",
+   "亞西努瓦塔",
+   "伊万诺-弗兰基夫斯克",
+   "伊万诺-弗兰科夫斯克",
+   "伊萬諾-弗蘭基夫斯克",
+   "克拉馬托爾斯克",
+   "克拉马托尔斯克",
+   "克里維里赫",
+   "克里维里赫",
+   "切尔诺夫策",
+   "切爾諾夫策",
+   "利沃夫",
+   "利維夫",
+   "别尔江斯克",
+   "别爾江斯克",
+   "刻赤",
+   "卡緬涅茨-波多利斯基",
+   "卡缅涅茨-波多利斯基",
+   "卢茨克",
+   "叶夫帕托里亚",
+   "塞瓦斯托波尔",
+   "塞瓦斯托波爾",
+   "奇斯佳科韋",
+   "奇斯佳科韦",
+   "尼科波尔",
+   "尼科波爾",
+   "巴赫穆特",
+   "德魯日基夫卡",
+   "德鲁日基夫卡",
+   "扎波罗热",
+   "扎波羅熱",
+   "托克馬克",
+   "托克马克",
+   "捷尔诺波尔",
+   "捷爾诺波爾",
+   "文尼察",
+   "斯洛維揚斯克",
+   "斯洛维扬斯克",
+   "日梅林卡",
+   "烏日霍羅德",
+   "盧茨克",
+   "第聂伯罗",
+   "聶伯城",
+   "葉夫帕托里亞",
+   "辛菲罗波尔",
+   "辛菲罗波尔自治市",
+   "辛菲羅波爾",
+   "阿卢什塔市议会",
+   "雅尔塔自治市",
+   "頓內次克",
+   "顿涅茨克"
+  ],
+  "zu": [
+   "Dnipro"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني الأوكراني",
+   "المجلس الأعلى الأوكراني",
+   "حكومة أوكرانيا"
+  ],
+  "az": [
+   "Nazirlər Kabineti (Ukrayna)",
+   "Ukrayna Ali Radası",
+   "Ukrayna Konstitusiya Məhkəməsi"
+  ],
+  "be": [
+   "Вярхоўная Рада Украіны",
+   "Кабінет міністраў Украіны",
+   "Нацыянальны банк Украіны"
+  ],
+  "bg": [
+   "Върховна Рада",
+   "Кабинет на министрите на Украйна"
+  ],
+  "bs": [
+   "Nacionalna banka Ukrajine",
+   "Ustavni sud Ukrajine",
+   "Verhovna Rada Ukrajine",
+   "Vlada Ukrajine",
+   "Vrhovni sud Ukrajine"
+  ],
+  "ca": [
+   "Banc Nacional d'Ucraïna",
+   "Consell de Ministres d'Ucraïna",
+   "Rada Suprema",
+   "Tribunal Constitucional d'Ucraïna",
+   "Tribunal Suprem d'Ucraïna"
+  ],
+  "cs": [
+   "Národní banka Ukrajiny",
+   "Verchovna rada Ukrajiny",
+   "Vláda Ukrajiny"
+  ],
+  "cy": [
+   "Cabinet y Gweinidogion",
+   "Goruchaf Lys Wcrain",
+   "Verkhovna Rada"
+  ],
+  "da": [
+   "Ukraines Højesteret",
+   "Ukraines regering",
+   "Verkhovna Rada"
+  ],
+  "de": [
+   "Ministerkabinett der Ukraine",
+   "Nationalbank der Ukraine",
+   "Oberstes Gericht der Ukraine",
+   "Verfassungsgericht der Ukraine",
+   "Werchowna Rada"
+  ],
+  "el": [
+   "Ανώτατο Δικαστήριο της Ουκρανίας",
+   "Ανώτατο Συμβούλιο της Ουκρανίας",
+   "Εθνική Τράπεζα της Ουκρανίας",
+   "Κυβέρνηση της Ουκρανίας",
+   "Συνταγματικό Δικαστήριο της Ουκρανίας"
+  ],
+  "en": [
+   "Cabinet of Ministers of Ukraine",
+   "Constitutional Court of Ukraine",
+   "National Bank of Ukraine",
+   "Supreme Court of Ukraine",
+   "Verkhovna Rada"
+  ],
+  "eo": [
+   "Alta Kortumo de Ukrainio",
+   "Kabineto de Ministroj de Ukrainio",
+   "Konstitucia Kortumo de Ukrainio",
+   "Nacia Banko de Ukrainio",
+   "Verĥovna Rada"
+  ],
+  "es": [
+   "Banco Nacional de Ucrania",
+   "Consejo de Ministros de Ucrania",
+   "Corte Constitucional de Ucrania",
+   "Corte Suprema de Ucrania",
+   "Rada Suprema"
+  ],
+  "et": [
+   "Ukraina Konstitutsioonikohus",
+   "Ukraina Ministrite Kabinet",
+   "Ukraina Rahvuspank",
+   "Ukraina Ülemkohus",
+   "Ukraina Ülemraada"
+  ],
+  "eu": [
+   "Ukrainako Banku Nazionala",
+   "Ukrainako Gorte Gorena",
+   "Ukrainako Konstituzio Auzitegia",
+   "Verkhovna Rada"
+  ],
+  "fa": [
+   "بانک ملی اوکراین",
+   "دولت اوکراین",
+   "ورخوونا رادا"
+  ],
+  "fi": [
+   "Ukrainan kansallispankki",
+   "Ukrainan korkein oikeus",
+   "Verh’ovna Rada"
+  ],
+  "fr": [
+   "Banque nationale d'Ukraine",
+   "Cour constitutionnelle de l'Ukraine",
+   "Cour suprême d'Ukraine",
+   "Rada",
+   "gouvernement d'Ukraine"
+  ],
+  "ga": [
+   "Banc Náisiúnta na hÚcráine",
+   "Cúirt Bhunreachtúil na hÚcráine",
+   "Cúirt Uachtarach na hÚcráine"
+  ],
+  "gl": [
+   "Consello de Ministros de Ucraína",
+   "Rada Suprema",
+   "Tribunal Supremo de Ucraína"
+  ],
+  "he": [
+   "בית המשפט החוקתי של אוקראינה",
+   "בית המשפט העליון של אוקראינה",
+   "הבנק הלאומי של אוקראינה",
+   "הראדה העליונה",
+   "ממשלת אוקראינה"
+  ],
+  "hi": [
+   "यूक्रेन सरकार"
+  ],
+  "hr": [
+   "Verhovna Rada",
+   "Vlada Ukrajine"
+  ],
+  "hu": [
+   "Ukrán Alkotmánybíróság",
+   "Ukrán Legfelsőbb Bíróság",
+   "Ukrán Legfelsőbb Tanács",
+   "Ukrán Miniszteri Kabinet",
+   "Ukrán Nemzeti Bank"
+  ],
+  "hy": [
+   "Ուկրաինայի Գերագույն ռադա",
+   "Ուկրաինայի ազգային բանկ",
+   "Ուկրաինայի նախարարների կաբինետ"
+  ],
+  "id": [
+   "Bank Nasional Ukraina",
+   "Kabinet Ukraina",
+   "Mahkamah Agung Ukraina",
+   "Mahkamah Konstitusi Ukraina",
+   "Verkhovna Rada"
+  ],
+  "it": [
+   "Banca Nazionale dell'Ucraina",
+   "Corte Costituzionale dell'Ucraina",
+   "Corte Suprema dell'Ucraina",
+   "Governo dell'Ucraina",
+   "Verchovna Rada"
+  ],
+  "ja": [
+   "ウクライナ内閣",
+   "ウクライナ国立銀行",
+   "ウクライナ憲法裁判所",
+   "ウクライナ最高裁判所",
+   "ヴェルホーヴナ・ラーダ"
+  ],
+  "ka": [
+   "უკრაინის უმაღლესი რადა"
+  ],
+  "kk": [
+   "Верховна рада",
+   "Украина Министрлер Кабинеті"
+  ],
+  "kn": [
+   "ಉಕ್ರೇನ್ ಸರ್ಕಾರ",
+   "ಉಕ್ರೇನ್‌ನ ಸಾಂವಿಧಾನಿಕ ನ್ಯಾಯಾಲಯ",
+   "ಉಕ್ರೇನ್‌ನ ಸುಪ್ರೀಂ ಕೋರ್ಟ್"
+  ],
+  "ko": [
+   "우크라이나 국립은행",
+   "우크라이나 정부",
+   "최고 라다"
+  ],
+  "ky": [
+   "Украинанын Жогорку Кеңеши"
+  ],
+  "lb": [
+   "Nationalbank vun der Ukrain"
+  ],
+  "lt": [
+   "Ukrainos Aukščiausiasis Teismas",
+   "Ukrainos Aukščiausioji Rada",
+   "Ukrainos Konstitucinis Teismas",
+   "Ukrainos vyriausybė"
+  ],
+  "lv": [
+   "Augstākā rada",
+   "Ukrainas valdība"
+  ],
+  "mk": [
+   "Кабинет на Министрите на Украина",
+   "Национална банка на Украина"
+  ],
+  "mn": [
+   "Украины Дээд Рада"
+  ],
+  "ms": [
+   "Bank Negara Ukraine",
+   "Kabinet Menteri Ukraine",
+   "Verkhovna Rada"
+  ],
+  "nb": [
+   "Ukrainas nasjonalbank",
+   "Ukrainas regjering",
+   "Verkhovna Rada"
+  ],
+  "nl": [
+   "Constitutional Court of Ukraine",
+   "Nationale Bank van Oekraïne",
+   "Supreme Court of Ukraine",
+   "Verchovna Rada",
+   "regering in Oekraïne"
+  ],
+  "pl": [
+   "Narodowy Bank Ukrainy",
+   "Rada Najwyższa Ukrainy",
+   "Rząd Ukrainy",
+   "Sąd Konstytucyjny Ukrainy",
+   "Sąd Najwyższy"
+  ],
+  "ps": [
+   "د اوکراين ملي بانک"
+  ],
+  "pt": [
+   "Banco Nacional da Ucrânia",
+   "Conselho Supremo da Ucrânia",
+   "Corte Constitucional da Ucrânia",
+   "Governo da Ucrânia",
+   "Suprema Corte da Ucrânia",
+   "Verkhovna Rada"
+  ],
+  "ro": [
+   "Banca Națională a Ucrainei",
+   "Guvernul Ucrainei",
+   "Rada Supremă"
+  ],
+  "ru": [
+   "Верховная рада Украины",
+   "Верховный суд Украины",
+   "Кабинет министров Украины",
+   "Конституционный суд Украины",
+   "Национальный банк Украины"
+  ],
+  "sk": [
+   "Národná banka Ukrajiny",
+   "Verchovna rada Ukrajiny"
+  ],
+  "sl": [
+   "Nacionalna banka Ukrajine",
+   "Vrhovna rada",
+   "kabinet ministrov Ukrajine"
+  ],
+  "sq": [
+   "Qeveria e Ukrainës"
+  ],
+  "sr": [
+   "Влада Украјине",
+   "Врховна рада",
+   "Национална банка Украјине",
+   "Уставни суд Украјине"
+  ],
+  "sv": [
+   "Ukrainas regering",
+   "Verchovna Rada"
+  ],
+  "tl": [
+   "Kataas-taasang Konseho ng Ukranya"
+  ],
+  "tr": [
+   "Ukrayna hükûmeti",
+   "Verkhovna Rada"
+  ],
+  "tt": [
+   "Украина конституция мәхкәмәсе",
+   "Украина милли банкы",
+   "Украина министрлар кабинеты",
+   "Украина югары мәхкәмәсе",
+   "Украинаның Югары Радасы"
+  ],
+  "uk": [
+   "Верховна Рада України",
+   "Верховний Суд",
+   "Кабінет Міністрів України",
+   "Конституційний Суд України",
+   "Національний банк України"
+  ],
+  "ur": [
+   "یوکرینی اعلی کونسل"
+  ],
+  "vi": [
+   "Chính phủ Ukraina",
+   "Ngân hàng quốc gia Ukraina",
+   "Verkhovna Rada"
+  ],
+  "zh": [
+   "乌克兰国家银行",
+   "乌克兰宪法法院",
+   "乌克兰政府",
+   "乌克兰最高拉达",
+   "乌克兰最高法院",
+   "最高法院主席",
+   "烏克蘭國家銀行",
+   "烏克蘭憲法法院",
+   "烏克蘭政府",
+   "烏克蘭最高拉達",
+   "烏克蘭最高法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Volodymyr Zelenskyj"
+  ],
+  "am": [
+   "ቮልዲሚር ዘለንስኪ"
+  ],
+  "ar": [
+   "سيرغي كوريتسكي",
+   "فولوديمير زيلينسكي"
+  ],
+  "ay": [
+   "Volodímir Zelenski"
+  ],
+  "az": [
+   "Sergey Koretskiy",
+   "Volodimir Zelenski"
+  ],
+  "be": [
+   "Сяргей Фёдаравіч Карэцкі",
+   "Уладзімір Аляксандравіч Зяленскі"
+  ],
+  "bg": [
+   "Володимир Зеленски",
+   "Сергей Корецки"
+  ],
+  "bn": [
+   "ভলোদিমির জেলেনস্কি",
+   "সেরহি কোরেটস্কি"
+  ],
+  "bs": [
+   "Volodimir Zelenski"
+  ],
+  "ca": [
+   "Serhí Koretski",
+   "Volodímir Zelenski"
+  ],
+  "ckb": [
+   "ڤۆلۆدیمیر زێلێنسکی"
+  ],
+  "cs": [
+   "Serhij Fedorovyč Koreckyj",
+   "Volodymyr Olexandrovyč Zelenskyj"
+  ],
+  "cy": [
+   "Volodymyr Zelenskyy"
+  ],
+  "da": [
+   "Volodymyr Zelenskyj"
+  ],
+  "de": [
+   "Serhij Korezkyj",
+   "Wolodymyr Selenskyj"
+  ],
+  "el": [
+   "Βολοντιμίρ Ζελένσκι",
+   "Σέρχι Κορέτσκι"
+  ],
+  "en": [
+   "Serhii Koretskyi",
+   "Volodymyr Zelenskyy"
+  ],
+  "eo": [
+   "Volodimir Zelenskij"
+  ],
+  "es": [
+   "Sergii Koretskyi",
+   "Volodímir Zelenski"
+  ],
+  "et": [
+   "Serhi Koretskõi",
+   "Volodõmõr Zelenskõi"
+  ],
+  "eu": [
+   "Serhii Koretskyi",
+   "Volodymyr Zelensky"
+  ],
+  "fa": [
+   "سرهی کرتسکی",
+   "ولودیمر زلنسکی"
+  ],
+  "fi": [
+   "Serhi Koretskyi",
+   "Volodymyr Zelenskyi"
+  ],
+  "fo": [
+   "Volodymyr Zelensky"
+  ],
+  "fr": [
+   "Serhiï Koretskyï",
+   "Volodymyr Zelensky"
+  ],
+  "ga": [
+   "Volodymyr Zelensky"
+  ],
+  "gl": [
+   "Volodymyr Zelensky"
+  ],
+  "ha": [
+   "Volodymyr Zelensky"
+  ],
+  "he": [
+   "וולודימיר זלנסקי"
+  ],
+  "hi": [
+   "वोलोदिमिर ज़ेलेंस्की"
+  ],
+  "hr": [
+   "Volodimir Zelenskij"
+  ],
+  "hu": [
+   "Szerhij Fedorovics Koreckij",
+   "Volodimir Zelenszkij"
+  ],
+  "hy": [
+   "Սերգեյ Կորեցկի",
+   "Վոլոդիմիր Զելենսկի"
+  ],
+  "id": [
+   "Serhii Koretskyi",
+   "Volodymyr Zelensky"
+  ],
+  "is": [
+   "Volodimír Selenskij"
+  ],
+  "it": [
+   "Serhij Korec'kyj",
+   "Volodimir Zelens'kij‏"
+  ],
+  "ja": [
+   "ウォロディミル・ゼレンスキー",
+   "セルヒー・コレツキー"
+  ],
+  "ka": [
+   "ვოლოდიმირ ზელენსკი"
+  ],
+  "kk": [
+   "Володимир Олександрович Зеленський",
+   "Сергей Фёдорович Корецкий"
+  ],
+  "kl": [
+   "Vladimir Zelenskiy"
+  ],
+  "km": [
+   "វ៉ូឡូឌីមៀរ ហ្សេឡេនស្គី"
+  ],
+  "ko": [
+   "볼로디미르 젤렌스키"
+  ],
+  "ku": [
+   "Volodîmîr Zelenskî"
+  ],
+  "ky": [
+   "Володимир Зеленский"
+  ],
+  "lb": [
+   "Serhij Korezkyj",
+   "Wolodymyr Selenskyj"
+  ],
+  "lo": [
+   "ວອລອດືມືຣ໌ ແຊແລນສະກຶຍ"
+  ],
+  "lt": [
+   "Volodymyras Zelenskis"
+  ],
+  "lv": [
+   "Serhijs Koreckis",
+   "Volodimirs Zelenskis"
+  ],
+  "mg": [
+   "Volodymyr Zelensky"
+  ],
+  "mk": [
+   "Володимир Зеленски"
+  ],
+  "ml": [
+   "വൊളൊഡിമിർ സെലെൻസ്കി"
+  ],
+  "mn": [
+   "Володимир Зеленский"
+  ],
+  "mr": [
+   "वोलोडिमिर झेलेन्स्की"
+  ],
+  "ms": [
+   "Volodymyr Zelenskyy"
+  ],
+  "mt": [
+   "Volodymyr Zelenskyy"
+  ],
+  "my": [
+   "ဗိုလိုဒီမာ ဇီလန်စကီး"
+  ],
+  "nb": [
+   "Serhij Koretskyj",
+   "Volodymyr Zelenskyj"
+  ],
+  "ne": [
+   "भोलोडिमियर जेलेन्सकी"
+  ],
+  "nl": [
+   "Serhij Koretsky",
+   "Volodymyr Zelensky"
+  ],
+  "pa": [
+   "ਵੋਲੋਦੀਮੀਰ ਜ਼ੈਲੈਂਸਕੀ"
+  ],
+  "pl": [
+   "Serhij Korecki",
+   "Wołodymyr Zełenski"
+  ],
+  "ps": [
+   "ولادیمیر زیلنسکي"
+  ],
+  "pt": [
+   "Sergii Koretskyi",
+   "Volodymyr Zelenski"
+  ],
+  "qu": [
+   "Volodymyr Zelensky"
+  ],
+  "ro": [
+   "Serhii Korețki",
+   "Volodimir Zelenski"
+  ],
+  "ru": [
+   "Владимир Александрович Зеленский",
+   "Сергей Фёдорович Корецкий"
+  ],
+  "sd": [
+   "ولاديمير زلينسڪي"
+  ],
+  "si": [
+   "වොලොද්මියර් සෙලෙන්ස්කි"
+  ],
+  "sk": [
+   "Volodymyr Oleksandrovyč Zelenskyj"
+  ],
+  "sl": [
+   "Sergij Korecki",
+   "Volodimir Zelenski"
+  ],
+  "so": [
+   "Volodymyr Zelenskyy"
+  ],
+  "sq": [
+   "Volodymyr Zelenskiy"
+  ],
+  "sr": [
+   "Владимир Зеленски"
+  ],
+  "sv": [
+   "Serhij Koretskyj",
+   "Volodymyr Zelenskyj"
+  ],
+  "sw": [
+   "Volodymyr Zelensky"
+  ],
+  "ta": [
+   "வோலோடிமிர் ஜெலன்ஸ்கி"
+  ],
+  "te": [
+   "వొలొదిమిర్ జెలెన్‌స్కీ"
+  ],
+  "tg": [
+   "Володимир Зеленский"
+  ],
+  "th": [
+   "วอลอดือมือร์ แซแลนสกึย",
+   "แซร์ฮีย์ กอแรตส์กึย"
+  ],
+  "tl": [
+   "Volodymyr Zelenskyy"
+  ],
+  "tr": [
+   "Serhiy Koretski",
+   "Volodimir Zelenski"
+  ],
+  "tt": [
+   "Владимир Зеленский"
+  ],
+  "ug": [
+   "ۋولودىمىر زېلېنسكىي"
+  ],
+  "uk": [
+   "Володимир Олександрович Зеленський",
+   "Сергій Федорович Корецький"
+  ],
+  "ur": [
+   "ولودومیر زیلینسکی"
+  ],
+  "uz": [
+   "Volodimir Zelenskiy"
+  ],
+  "vi": [
+   "Volodymyr Zelensky"
+  ],
+  "zh": [
+   "弗拉基米尔·泽连斯基",
+   "弗拉基米爾·澤倫斯基",
+   "謝爾蓋·科列茨基"
+  ]
+ }
+}

@@ -1,0 +1,3412 @@
+{
+ "code": "MM",
+ "fiche": "Q836",
+ "nom": {
+  "af": [
+   "Mianmar"
+  ],
+  "am": [
+   "ምየንማ"
+  ],
+  "ar": [
+   "ميانمار"
+  ],
+  "ay": [
+   "Myanmar"
+  ],
+  "az": [
+   "Myanma"
+  ],
+  "be": [
+   "М’янма"
+  ],
+  "bg": [
+   "Мианмар"
+  ],
+  "bn": [
+   "মিয়ানমার"
+  ],
+  "bo": [
+   "བྷར་མ།"
+  ],
+  "bs": [
+   "Mijanmar"
+  ],
+  "ca": [
+   "Myanmar"
+  ],
+  "ckb": [
+   "میانمار"
+  ],
+  "cs": [
+   "Myanmar"
+  ],
+  "cy": [
+   "Myanmar"
+  ],
+  "da": [
+   "Myanmar"
+  ],
+  "de": [
+   "Myanmar"
+  ],
+  "dv": [
+   "ބަރުމާ"
+  ],
+  "dz": [
+   "མེ་མར་"
+  ],
+  "el": [
+   "Μιανμάρ"
+  ],
+  "en": [
+   "Myanmar"
+  ],
+  "eo": [
+   "Birmo"
+  ],
+  "es": [
+   "Birmania"
+  ],
+  "et": [
+   "Myanmar"
+  ],
+  "eu": [
+   "Myanmar"
+  ],
+  "fa": [
+   "میانمار"
+  ],
+  "fi": [
+   "Myanmar"
+  ],
+  "fo": [
+   "Burma"
+  ],
+  "fr": [
+   "Birmanie"
+  ],
+  "ga": [
+   "Maenmar"
+  ],
+  "gl": [
+   "Myanmar"
+  ],
+  "gn": [
+   "Miamar"
+  ],
+  "gu": [
+   "મ્યાનમાર"
+  ],
+  "ha": [
+   "Myanmar"
+  ],
+  "he": [
+   "מיאנמר"
+  ],
+  "hi": [
+   "म्यान्मार"
+  ],
+  "hr": [
+   "Mjanmar"
+  ],
+  "ht": [
+   "Bimani"
+  ],
+  "hu": [
+   "Mianmar"
+  ],
+  "hy": [
+   "Մյանմա"
+  ],
+  "id": [
+   "Myanmar"
+  ],
+  "is": [
+   "Mjanmar"
+  ],
+  "it": [
+   "Myanmar"
+  ],
+  "ja": [
+   "ミャンマー"
+  ],
+  "ka": [
+   "მიანმარი"
+  ],
+  "kk": [
+   "Мианма"
+  ],
+  "km": [
+   "មីយ៉ាន់ម៉ា"
+  ],
+  "kn": [
+   "ಮಯನ್ಮಾರ್"
+  ],
+  "ko": [
+   "미얀마"
+  ],
+  "ku": [
+   "Myanmar"
+  ],
+  "ky": [
+   "Мьянма"
+  ],
+  "lb": [
+   "Myanmar"
+  ],
+  "lo": [
+   "ປະເທດມຽນມາ"
+  ],
+  "lt": [
+   "Mianmaras"
+  ],
+  "lv": [
+   "Mjanma"
+  ],
+  "mg": [
+   "Myanmara"
+  ],
+  "mi": [
+   "Pēma"
+  ],
+  "mk": [
+   "Мјанмар"
+  ],
+  "ml": [
+   "മ്യാന്മാർ"
+  ],
+  "mn": [
+   "Мьянмар"
+  ],
+  "mr": [
+   "म्यानमार"
+  ],
+  "ms": [
+   "Myanmar"
+  ],
+  "mt": [
+   "Myanmar/Burma"
+  ],
+  "my": [
+   "မြန်မာ"
+  ],
+  "nb": [
+   "Myanmar"
+  ],
+  "ne": [
+   "म्यानमार"
+  ],
+  "nl": [
+   "Myanmar"
+  ],
+  "om": [
+   "Maaynamaar"
+  ],
+  "pa": [
+   "ਮਿਆਂਮਾਰ"
+  ],
+  "pl": [
+   "Mjanma"
+  ],
+  "ps": [
+   "ميانمار"
+  ],
+  "pt": [
+   "Birmânia",
+   "Myanmar"
+  ],
+  "qu": [
+   "Myanmar"
+  ],
+  "rn": [
+   "Burumaniya"
+  ],
+  "ro": [
+   "Myanmar"
+  ],
+  "ru": [
+   "Мьянма"
+  ],
+  "rw": [
+   "Mayanimari"
+  ],
+  "sd": [
+   "ميانمار"
+  ],
+  "si": [
+   "බුරුමය"
+  ],
+  "sk": [
+   "Mjanmarsko"
+  ],
+  "sl": [
+   "Mjanmar"
+  ],
+  "sm": [
+   "Myanmar"
+  ],
+  "sn": [
+   "Burma"
+  ],
+  "so": [
+   "Burma"
+  ],
+  "sq": [
+   "Birmania"
+  ],
+  "sr": [
+   "Мјанмар"
+  ],
+  "sv": [
+   "Myanmar"
+  ],
+  "sw": [
+   "Myanmar"
+  ],
+  "ta": [
+   "மியான்மர்"
+  ],
+  "te": [
+   "మయన్మార్"
+  ],
+  "tg": [
+   "Мянма"
+  ],
+  "th": [
+   "ประเทศพม่า"
+  ],
+  "tk": [
+   "Mýanma"
+  ],
+  "tl": [
+   "Myanmar"
+  ],
+  "to": [
+   "Mianimā"
+  ],
+  "tr": [
+   "Myanmar"
+  ],
+  "tt": [
+   "Мьянма"
+  ],
+  "ug": [
+   "بىرما"
+  ],
+  "uk": [
+   "М'янма"
+  ],
+  "ur": [
+   "میانمار"
+  ],
+  "uz": [
+   "Myanma"
+  ],
+  "vi": [
+   "Myanma"
+  ],
+  "yo": [
+   "Myanmar"
+  ],
+  "zh": [
+   "緬甸",
+   "缅甸"
+  ],
+  "zu": [
+   "i-Myanmar"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "اتحاد بورما",
+   "برمانيا",
+   "بورما",
+   "جمهورية اتحاد ميانمار"
+  ],
+  "be": [
+   "М'янма"
+  ],
+  "bg": [
+   "Бирма",
+   "Бирмански съюз",
+   "Република Съюз Мианмар"
+  ],
+  "bn": [
+   "বর্মা",
+   "বার্মা",
+   "ব্রহ্মদেশ",
+   "মায়ানমার"
+  ],
+  "ca": [
+   "Birmània"
+  ],
+  "cs": [
+   "Barma",
+   "Myanma",
+   "Republika Myanmarský svaz"
+  ],
+  "de": [
+   "Birmanien",
+   "Mjanmar",
+   "Myanma",
+   "Myanma Naingngan",
+   "Myanmarischer Staat",
+   "Pye Tawngsu Myanma Naingngan",
+   "Pyidaungsu Thamada Myanmar Naing-Ngan-Daw",
+   "Pyidaunzu Thanmăda Myăma Nainngandaw",
+   "Republik der Union Myanmar",
+   "Union Myanmar",
+   "Union von Myanmar"
+  ],
+  "el": [
+   "Βιρμανία",
+   "Μπούρμα",
+   "Μυανμάρ"
+  ],
+  "en": [
+   "Birmania",
+   "MM",
+   "MMR",
+   "Republic of the Union of Myanmar",
+   "Union of Burma"
+  ],
+  "eo": [
+   "Mjamao",
+   "Respubliko Unio Birmo",
+   "Unio Birmo"
+  ],
+  "es": [
+   "Miagmá",
+   "Miamá",
+   "Mianmá",
+   "República de la Unión de Myanmar",
+   "Unión de Myanmar"
+  ],
+  "et": [
+   "Myanmari Liidu Vabariik"
+  ],
+  "fi": [
+   "Myanmarin liiton tasavalta"
+  ],
+  "fr": [
+   "République de l'Union du Myanmar",
+   "République de l’Union de Birmanie"
+  ],
+  "gn": [
+   "Miama"
+  ],
+  "gu": [
+   "બર્મા",
+   "બ્રહ્મદેશ",
+   "મ્યાંમાર"
+  ],
+  "hi": [
+   "बर्मा",
+   "ब्रह्मदेश",
+   "म्यांमार"
+  ],
+  "hu": [
+   "Mianmari Államszövetség Köztársasága"
+  ],
+  "id": [
+   "Miangma",
+   "Miema",
+   "Republik Uni Miangma",
+   "Republik Uni Miema"
+  ],
+  "it": [
+   "Birmania",
+   "Repubblica dell'Unione della Birmania"
+  ],
+  "ja": [
+   "ビルマ",
+   "ミャンマー連邦共和国"
+  ],
+  "km": [
+   "ប្រទេសមីយ៉ាន់ម៉ា",
+   "ភូមា",
+   "សាធារណរដ្ឋនៃសហភាពមីយ៉ាន់ម៉ា"
+  ],
+  "ko": [
+   "버마"
+  ],
+  "mk": [
+   "Бурма"
+  ],
+  "ms": [
+   "Republik Kesatuan Myanmar"
+  ],
+  "mt": [
+   "Mjanmar"
+  ],
+  "my": [
+   "ပြည်ထောင်စု မြန်မာနိုင်ငံ",
+   "ပြည်ထောင်စု မြန်မာနိုင်ငံတော်",
+   "ပြည်ထောင်စု သမ္မတ မြန်မာနိုင်ငံ",
+   "ပြည်ထောင်စု သမ္မတ မြန်မာနိုင်ငံတော်",
+   "ပြည်ထောင်စုမြန်မာနိုင်ငံတော်",
+   "ပြည်ထောင်စုသမ္မတမြန်မာနိုင်ငံ",
+   "ပြည်ထောင်စုသမ္မတမြန်မာနိုင်ငံတော်",
+   "ဗမာပြည်",
+   "မြန်မာနိုင်ငံ",
+   "မြန်မာနိုင်ငံတော်",
+   "မြန်မာပြည်",
+   "🇲🇲"
+  ],
+  "nb": [
+   "Republikken Myanmarunionen"
+  ],
+  "nl": [
+   "Republiek Unie van Myanmar"
+  ],
+  "pt": [
+   "Birmânia",
+   "Mianmar",
+   "Mianmá",
+   "República da União de Mianmá",
+   "República da União de Myanmar",
+   "🇲🇲"
+  ],
+  "ru": [
+   "Бирма",
+   "Бирма (государство)",
+   "Бирманский Союз",
+   "Бирманский союз",
+   "Мьянмар",
+   "Республика Союз Мьянма",
+   "Союз Мьянма"
+  ],
+  "sk": [
+   "Mjanmarská zväzová republika"
+  ],
+  "sr": [
+   "Бурма",
+   "Република Мјанмар",
+   "Република Мјанмарска Унија"
+  ],
+  "sv": [
+   "Republiken Unionen Myanmar"
+  ],
+  "th": [
+   "ประเทศเมียนมา",
+   "พม่า",
+   "สาธารณรัฐแห่งสหภาพพม่า",
+   "สาธารณรัฐแห่งสหภาพเมียนมา",
+   "เมียนมา"
+  ],
+  "tl": [
+   "Birmanya",
+   "Miyangma",
+   "Miyëma"
+  ],
+  "ur": [
+   "برما"
+  ],
+  "uz": [
+   "Myanma Ittifoqi Respublikasi"
+  ],
+  "zh": [
+   "緬甸聯邦共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "مِيَنْمَارِيٌّ",
+   "مِيَنْمَارِيَّةٌ"
+  ],
+  "bn": [
+   "বর্মী"
+  ],
+  "ca": [
+   "birmana",
+   "birmà"
+  ],
+  "en": [
+   "Burmese",
+   "Myanma"
+  ],
+  "eo": [
+   "Birmano"
+  ],
+  "fr": [
+   "Birman",
+   "Birmane"
+  ],
+  "ga": [
+   "Maenmarach"
+  ],
+  "he": [
+   "בורמזי",
+   "בורמזית"
+  ],
+  "hu": [
+   "mianmari"
+  ],
+  "it": [
+   "birmana",
+   "birmane",
+   "birmani",
+   "birmano"
+  ],
+  "ru": [
+   "бирманец",
+   "бирманка",
+   "бирманцы"
+  ],
+  "sv": [
+   "myanmarier"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Naypyidaw"
+  ],
+  "am": [
+   "ኔፕዪዶ"
+  ],
+  "ar": [
+   "نايبيداو"
+  ],
+  "az": [
+   "Naypyida"
+  ],
+  "be": [
+   "Нейп’ідо"
+  ],
+  "bg": [
+   "Найпидо"
+  ],
+  "bn": [
+   "নেপিডো"
+  ],
+  "bs": [
+   "Naypyidaw"
+  ],
+  "ca": [
+   "Nepidò"
+  ],
+  "ckb": [
+   "نایپییدۆ"
+  ],
+  "cs": [
+   "Neipyijto"
+  ],
+  "cy": [
+   "Naypyidaw"
+  ],
+  "da": [
+   "Naypyidaw"
+  ],
+  "de": [
+   "Naypyidaw"
+  ],
+  "el": [
+   "Νέπιντο"
+  ],
+  "en": [
+   "Naypyidaw"
+  ],
+  "eo": [
+   "Nepjido"
+  ],
+  "es": [
+   "Naipyidó"
+  ],
+  "et": [
+   "Naypyidaw"
+  ],
+  "eu": [
+   "Naypyidaw"
+  ],
+  "fa": [
+   "نایپیداو"
+  ],
+  "fi": [
+   "Naypyidaw"
+  ],
+  "fr": [
+   "Naypyidaw"
+  ],
+  "ga": [
+   "Néipíadá"
+  ],
+  "gl": [
+   "Naypyidaw"
+  ],
+  "gu": [
+   "નેપિડો"
+  ],
+  "ha": [
+   "Naypyidaw"
+  ],
+  "he": [
+   "נייפידאו"
+  ],
+  "hi": [
+   "नाएप्यीडॉ"
+  ],
+  "hr": [
+   "Naypyidaw"
+  ],
+  "ht": [
+   "Naypyidaw"
+  ],
+  "hu": [
+   "Nepjida"
+  ],
+  "hy": [
+   "Նայպյիդաու"
+  ],
+  "id": [
+   "Naypyidaw"
+  ],
+  "is": [
+   "Naypyidaw"
+  ],
+  "it": [
+   "Naypyidaw"
+  ],
+  "ja": [
+   "ネピドー"
+  ],
+  "ka": [
+   "ნაიფიიდო"
+  ],
+  "kk": [
+   "Нейпьидо"
+  ],
+  "km": [
+   "នេពយីដោ"
+  ],
+  "kn": [
+   "ನೇಪ್ಯಿಡಾವ್"
+  ],
+  "ko": [
+   "네피도"
+  ],
+  "ky": [
+   "Найпьидо"
+  ],
+  "lo": [
+   "ເນປິດໍ"
+  ],
+  "lt": [
+   "Neipidas"
+  ],
+  "lv": [
+   "Nepjido"
+  ],
+  "mg": [
+   "Naypyidaw"
+  ],
+  "mi": [
+   "Nēpitoa"
+  ],
+  "mk": [
+   "Непјидо"
+  ],
+  "ml": [
+   "നേപ്യിഡോ"
+  ],
+  "mn": [
+   "Нейпьидо"
+  ],
+  "mr": [
+   "नेपिडो"
+  ],
+  "ms": [
+   "Naypyidaw"
+  ],
+  "my": [
+   "နေပြည်တော်မြို့"
+  ],
+  "nb": [
+   "Nay Pyi Taw"
+  ],
+  "ne": [
+   "नेपिडव"
+  ],
+  "nl": [
+   "Naypyidaw"
+  ],
+  "pl": [
+   "Naypyidaw"
+  ],
+  "ps": [
+   "نایپیداو"
+  ],
+  "pt": [
+   "Naypyidaw"
+  ],
+  "ro": [
+   "Naypyidaw"
+  ],
+  "ru": [
+   "Нейпьидо"
+  ],
+  "sd": [
+   "نئپيداو"
+  ],
+  "si": [
+   "නේපිදෝ"
+  ],
+  "sk": [
+   "Neipyijto"
+  ],
+  "sl": [
+   "Nepjido"
+  ],
+  "sn": [
+   "Naypyidaw"
+  ],
+  "sq": [
+   "Nepxhidou"
+  ],
+  "sr": [
+   "Нејпјидо"
+  ],
+  "sv": [
+   "Naypyidaw"
+  ],
+  "sw": [
+   "Pyinmana"
+  ],
+  "ta": [
+   "நைப்பியிதோ"
+  ],
+  "te": [
+   "నైపిడౌ"
+  ],
+  "tg": [
+   "Нейпйидо"
+  ],
+  "th": [
+   "เนปยีดอ"
+  ],
+  "tl": [
+   "Nepyido"
+  ],
+  "to": [
+   "Niēpitoa"
+  ],
+  "tr": [
+   "Naypyidaw"
+  ],
+  "tt": [
+   "Нейпьидо"
+  ],
+  "ug": [
+   "ناپيىداۋ"
+  ],
+  "uk": [
+   "Найп'їдо"
+  ],
+  "ur": [
+   "نیپیداو"
+  ],
+  "uz": [
+   "Neypido"
+  ],
+  "vi": [
+   "Naypyidaw"
+  ],
+  "yo": [
+   "Naypyidaw"
+  ],
+  "zh": [
+   "奈比多"
+  ],
+  "zu": [
+   "i-Naypyidaw"
+  ]
+ },
+ "region": {
+  "af": [
+   "Ayeyarwady Streek"
+  ],
+  "ar": [
+   "إقليم باغو",
+   "إقليم ساجينغ",
+   "إقليم ماغواي",
+   "اركان روهنجيا",
+   "منطقة أيياروادي",
+   "منطقة تانينثاري",
+   "منطقة ماندالاي",
+   "منطقة ناغا ذاتية الإدارة",
+   "منطقة يانغون",
+   "ولاية تشين",
+   "ولاية شان",
+   "ولاية كاشين",
+   "ولاية كاياه",
+   "ولاية كايين",
+   "ولاية مون"
+  ],
+  "az": [
+   "İravadi dairəsi",
+   "Şan (Myanma)"
+  ],
+  "be": [
+   "Іравадзі",
+   "Мандалай",
+   "Ракхайн",
+   "Сікайн",
+   "Танінтаі",
+   "Шан",
+   "Янгон"
+  ],
+  "bn": [
+   "ইয়াঙ্গুন অঞ্চল",
+   "ইরাবতী অঞ্চল",
+   "ওয়া স্ব-প্রশাসিত বিভাগ",
+   "কাচিন রাজ্য",
+   "কায়াহ রাজ্য",
+   "কায়িন রাজ্য",
+   "কোকাং স্ব-প্রশাসিত অঞ্চল",
+   "চিন রাজ্য",
+   "তনিন্থারি অঞ্চল",
+   "দানু স্ব-প্রশাসিত অঞ্চল",
+   "নাগা স্ব-প্রশাসিত অঞ্চল",
+   "নেপিডো কেন্দ্রশাসিত অঞ্চল",
+   "পা লাউং স্ব-প্রশাসিত অঞ্চল",
+   "পাও স্ব-প্রশাসিত অঞ্চল",
+   "বাগো অঞ্চল",
+   "মগওয়ে অঞ্চল",
+   "মন রাজ্য",
+   "মান্দালয় অঞ্চল",
+   "রাখাইন রাজ্য",
+   "শান রাজ্য",
+   "সাগাইং অঞ্চল"
+  ],
+  "ca": [
+   "Arakan",
+   "Divisió Auto-administrada de Wa",
+   "Divisió de Bago",
+   "Divisió de Magwe",
+   "Divisió de Mandalay",
+   "Divisió de Tanintharyi",
+   "Divisió de Yangon",
+   "Estat Shan",
+   "Kachin",
+   "Karen",
+   "Kayah",
+   "Mon",
+   "Territori de la Unió de Naypyidaw",
+   "Xin",
+   "Zona Auto-administrada de Danu",
+   "Zona Auto-administrada de Kokang",
+   "Zona Auto-administrada de Naga",
+   "Zona Auto-administrada de Pa Laung",
+   "Zona Auto-administrada de Pa-O",
+   "divisió d'Ayeyarwady",
+   "divisió de Sagaing"
+  ],
+  "ckb": [
+   "ناوچەی باگۆ",
+   "ناوچەی ماندالای",
+   "ویلایەتی شان",
+   "ویلایەتی مۆن",
+   "ویلایەتی چین",
+   "ویلایەتی کاشین",
+   "ویلایەتی کایاھ",
+   "ویلایەتی کاین"
+  ],
+  "cs": [
+   "Arakanský stát",
+   "Iravadská oblast",
+   "Kajaský stát",
+   "Karenský stát",
+   "Kačjinský stát",
+   "Makweiská oblast",
+   "Mandalajská oblast",
+   "Monský stát",
+   "Rangúnský kraj",
+   "Sakainská oblast",
+   "Tenaserimská oblast",
+   "Čjinský stát",
+   "Šanský stát"
+  ],
+  "cy": [
+   "Ardal Yangon",
+   "Talaith Kachin"
+  ],
+  "da": [
+   "Ayeyarwady Region",
+   "Bago",
+   "Chin",
+   "Kachin State",
+   "Kayah-regionen",
+   "Kayin State",
+   "Magway Region",
+   "Mandalay Region",
+   "Mon State",
+   "Rakhine State",
+   "Sagaing Region",
+   "Shan State",
+   "Tanintharyi Region",
+   "Yangon Region"
+  ],
+  "de": [
+   "Bago-Region",
+   "Chin-Staat",
+   "Irawadi-Region",
+   "Kachin-Staat",
+   "Kayah-Staat",
+   "Kayin-Staat",
+   "Magway-Region",
+   "Mandalay-Region",
+   "Mon-Staat",
+   "Pa'O Self-Administered Zone",
+   "Palaung Self-Administered Zone",
+   "Rakhaing-Staat",
+   "Sagaing-Region",
+   "Shan-Staat",
+   "Tanintharyi-Region",
+   "Unionsterritorium Naypyidaw",
+   "Yangon-Region"
+  ],
+  "el": [
+   "Αυτοδιοικούμενη Διαίρεση Βα",
+   "Αυτοδιοικούμενη Ζώνη Κοκάνγκ",
+   "Αυτοδιοικούμενη Ζώνη Νάγκα",
+   "Αυτοδιοικούμενη Ζώνη Ντανού",
+   "Αυτοδιοικούμενη Ζώνη Πα Λαούνγκ",
+   "Αυτοδιοικούμενη Ζώνη Πα-Ο",
+   "Γιάνγκον",
+   "Ενωσιακή Επικράτεια Νέπιντο",
+   "Επαρχία Αγιεγιαγουάντι",
+   "Κάγια",
+   "Καγίν",
+   "Κατσίν",
+   "Μάνταλεϊ",
+   "Μαγκγουέι",
+   "Μον",
+   "Μπάγκο",
+   "Ρακίνε",
+   "Σαγκάινγκ",
+   "Σαν",
+   "Τανινθάργι",
+   "Τσιν"
+  ],
+  "en": [
+   "Ayeyarwady Region",
+   "Bago Region",
+   "Chin State",
+   "Danu Self-Administered Zone",
+   "Kachin State",
+   "Kayah State",
+   "Kayin State",
+   "Kokang Self-Administered Zone",
+   "Magway Region",
+   "Mandalay Region",
+   "Mon State",
+   "Naga Self-Administered Zone",
+   "Naypyidaw Union Territory",
+   "Pa Laung Self-Administered Zone",
+   "Pa-O Self-Administered Zone",
+   "Rakhine State",
+   "Sagaing Region",
+   "Shan State",
+   "Tanintharyi Region",
+   "Wa Self-Administered Division",
+   "Yangon Region"
+  ],
+  "eo": [
+   "Kajaho",
+   "Kajino",
+   "Kaĉino",
+   "Raĥine",
+   "Regiono Jangono",
+   "Ŝanio",
+   "Ŝtato Ĉin"
+  ],
+  "es": [
+   "Ayeyarwady",
+   "Bago",
+   "Chin",
+   "Estado Kachin",
+   "Estado Mon",
+   "Kayah",
+   "Kayin",
+   "Magway",
+   "Rakhine",
+   "Región de Sagaing",
+   "Región de Yangon",
+   "Región del Mandalay",
+   "Shan",
+   "Tanintharyi",
+   "Territorio de la Unión de Naipyidó",
+   "Zona autoadministrada de Danu"
+  ],
+  "et": [
+   "Arakani osariik",
+   "Ayeyarwady piirkond",
+   "Bago piirkond",
+   "Kaja osariik",
+   "Kareni osariik",
+   "Katšini osariik",
+   "Magway piirkond",
+   "Mandalay piirkond",
+   "Moni osariik",
+   "Sagaingi piirkond",
+   "Tanintharyi piirkond",
+   "Tšini osariik",
+   "Yangoni piirkond",
+   "Šani osariik"
+  ],
+  "eu": [
+   "Ayeyarwady",
+   "Bago",
+   "Chin estatua",
+   "Katxin",
+   "Kayah",
+   "Kayin",
+   "Magway",
+   "Mandalay",
+   "Mon",
+   "Naypyidaw",
+   "Rakhine estatua",
+   "Sagaing",
+   "Shan estatua",
+   "Tanintharyi",
+   "Yangon"
+  ],
+  "fa": [
+   "ایالت راخین",
+   "ایالت شان",
+   "ایالت ماندلی",
+   "ایالت مون",
+   "ایالت چین",
+   "ایالت کاچین",
+   "ایالت کایا",
+   "ایالت کایین",
+   "ناحیه آیه‌یاروادی",
+   "ناحیه باگو",
+   "ناحیه تانینتاریی",
+   "ناحیه زاگاین",
+   "ناحیه ماگوای",
+   "ناحیه یانگون"
+  ],
+  "fi": [
+   "Ayeyarwady",
+   "Bago",
+   "Chin",
+   "Kachin",
+   "Kayah",
+   "Kayin",
+   "Magway",
+   "Mandalay",
+   "Mon",
+   "Rakhine",
+   "Sagaing",
+   "Shan",
+   "Tanintharyi",
+   "Yangon"
+  ],
+  "fr": [
+   "Ayeyarwady",
+   "Bago",
+   "Chin",
+   "Karen",
+   "Kayah",
+   "Magway",
+   "Mandalay",
+   "Môn",
+   "Naypyidaw",
+   "Rakhine",
+   "Rangoun",
+   "Sagaing",
+   "Shan",
+   "Tanintharyi",
+   "division auto-administrée Wa",
+   "zone auto-administrée Danu",
+   "État kachin"
+  ],
+  "gl": [
+   "Chin",
+   "Sagaing"
+  ],
+  "gu": [
+   "આયેયાર્વાડી પ્રદેશ",
+   "કાચિન સ્ટેટ",
+   "કેયાહ સ્ટેટ",
+   "કેયિન સ્ટેટ",
+   "ચિન સ્ટેટ",
+   "તાનિન્થાર્યી પ્રદેશ",
+   "બગો",
+   "માંડલે પ્રદેશ",
+   "મેગવે પ્રદેશ",
+   "મોન સ્ટેટ",
+   "યાંગોન પ્રદેશ",
+   "રખીન સ્ટેટ",
+   "શાન સ્ટેટ",
+   "સાગિંગ પ્રદેશ"
+  ],
+  "he": [
+   "מדינת מון",
+   "מדינת קאיין",
+   "מדינת קצ'ין",
+   "מחוז אייברטי",
+   "מחוז יאנגון",
+   "מחוז סאגאינג",
+   "ראקין"
+  ],
+  "hi": [
+   "अराकान",
+   "इरावदी मण्डल",
+   "कयाह राज्य",
+   "कयिन राज्य",
+   "काचीन राज्य",
+   "चिन राज्य",
+   "तनीन्थार्यी मण्डल",
+   "नागा स्वायत्त क्षेत्र",
+   "बगो मण्डल",
+   "मगवे मण्डल",
+   "माण्डले मण्डल",
+   "मोन राज्य",
+   "यांगोन मण्डल",
+   "शान राज्य",
+   "सगाइंग मण्डल"
+  ],
+  "hr": [
+   "Država Kachin"
+  ],
+  "hy": [
+   "Իրավադի",
+   "Կայա",
+   "Կաչին",
+   "Մոն",
+   "Յանգոն",
+   "Շան",
+   "Չին"
+  ],
+  "id": [
+   "Divisi Otonom Wa",
+   "Mon State",
+   "Naypyidaw Union Territory",
+   "Negara Bagian Chin",
+   "Negara Bagian Kachin",
+   "Negara Bagian Kayah",
+   "Negara Bagian Kayin",
+   "Negara Bagian Rakhine",
+   "Negara Bagian Shan",
+   "Region Ayeyarwady",
+   "Region Bago",
+   "Region Magway",
+   "Region Mandalay",
+   "Region Sagaing",
+   "Region Tanintharyi",
+   "Region Yangon",
+   "Zona Otonom Danu",
+   "Zona Otonom Kokang",
+   "Zona Otonom Naga",
+   "Zona Otonom Pa Laung",
+   "Zona Otonom Pa-O"
+  ],
+  "ig": [
+   "Steeti Kachin"
+  ],
+  "it": [
+   "Divisione auto-amministrata Wa",
+   "Stato Chin",
+   "Stato Kachin",
+   "Stato Karen",
+   "Stato Kayah",
+   "Stato Mon",
+   "Stato Rakhine",
+   "Stato Shan",
+   "Territorio dell'Unione di Naypyidaw",
+   "Zona auto-amministrata Danu",
+   "Zona auto-amministrata Kokang",
+   "Zona auto-amministrata Naga",
+   "Zona auto-amministrata Pa Laung",
+   "Zona auto-amministrata Pa'O",
+   "regione di Ayeyarwady",
+   "regione di Bago",
+   "regione di Magway",
+   "regione di Mandalay",
+   "regione di Sagaing",
+   "regione di Tanintharyi",
+   "regione di Yangon"
+  ],
+  "ja": [
+   "エーヤワディ管区",
+   "カチン州",
+   "カヤー州",
+   "カレン州",
+   "ザガイン管区",
+   "シャン州",
+   "タニンダーイー管区",
+   "ダヌ自治区",
+   "チン州",
+   "ナガ自治区",
+   "ネピドー連邦領",
+   "バゴー管区",
+   "パオ自治区",
+   "パラウン自治区",
+   "マグウェ管区",
+   "マンダレー管区",
+   "モン州",
+   "ヤンゴン管区",
+   "ラカイン州",
+   "ワ自治管区"
+  ],
+  "ka": [
+   "აიეიარვადის რეგიონი",
+   "ბაგოს რეგიონი",
+   "იანგონის რეგიონი",
+   "კაიაჰის შტატი",
+   "კაინის შტატი",
+   "კაჩინის შტატი",
+   "მაგვაის რეგიონი",
+   "მანდალაის რეგიონი",
+   "მონის შტატი",
+   "საგაინგის რეგიონი",
+   "შანის შტატი"
+  ],
+  "km": [
+   "តំបន់តានីនថារី",
+   "តំបន់បាហ្គោ",
+   "តំបន់ម៉ាន់ដាឡាយ",
+   "តំបន់យ៉ាំងហ្គូន",
+   "តំបន់សាហ្គាំង",
+   "ទឹកដីសហភាពណៃពិដោ",
+   "រដ្ឋកាឈីន",
+   "រដ្ឋកាយីន",
+   "រដ្ឋកាយ៉ា",
+   "រដ្ឋឈិន",
+   "រដ្ឋមន",
+   "រដ្ឋសាន"
+  ],
+  "kn": [
+   "ಅಯ್ಯರ್ವಾಡಿ ಪ್ರದೇಶ",
+   "ಅರಕಾನ್",
+   "ಕಚಿನ್",
+   "ಕರೆನಿ ರಾಜ್ಯ",
+   "ಕರೆನ್ ರಾಜ್ಯ",
+   "ಚಿನ್ ರಾಜ್ಯ",
+   "ತನಿಂಥರ್ಯ್ಈ ಪ್ರದೇಶ",
+   "ಬಾಗೋ",
+   "ಮೋನ್ ರಾಜ್ಯ",
+   "ಮ್ಯಾಂಡಲೆ ಪ್ರದೇಶ",
+   "ಮ್ಯಾಗ್ವೇ ಪ್ರದೇಶ",
+   "ಯಾಂಗೊನ್ ಪ್ರದೇಶ",
+   "ಶನ್ ರಾಜ್ಯ",
+   "ಸಾಗಾಂಗ್ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "나가 자치구",
+   "네피도 연방구",
+   "다누 자치구",
+   "라카인주",
+   "마궤 구",
+   "만달레이 구",
+   "몬주",
+   "바고 구",
+   "사가잉도",
+   "샨주",
+   "양곤 구",
+   "에야와디 구",
+   "와 자치지방",
+   "친주",
+   "카야 주",
+   "카인 주",
+   "카친 주",
+   "코캉 자치구",
+   "타닌타리 구",
+   "파오 자치구",
+   "팔라웅 자치구"
+  ],
+  "ky": [
+   "Карен",
+   "Качин",
+   "Кая",
+   "Магуэ",
+   "Мандалай",
+   "Мон",
+   "Ракхайн",
+   "Сикайн",
+   "Танинтайи"
+  ],
+  "lo": [
+   "ຂົງ​ເຂດ ຕະນິນທາຣີ",
+   "ລັດກະຈິນ",
+   "ລັດຊານ",
+   "ລັດຣາໄຄນ໌",
+   "ລັດ​ຈີນ"
+  ],
+  "lt": [
+   "Ajejarvadžio regionas",
+   "Bago regionas",
+   "Jangono regionas",
+   "Kajahų valstija",
+   "Kajinų valstija",
+   "Kačinų valstija",
+   "Magvės regionas",
+   "Mandalajaus regionas",
+   "Monų valstija",
+   "Rachinų valstija",
+   "Sagaino regionas",
+   "Tanintajio regionas",
+   "Činų valstija",
+   "Šanų valstija"
+  ],
+  "lv": [
+   "Ajejarvadžio reģions",
+   "Jangonas reģions",
+   "Kajas pavalsts",
+   "Karenas pavalsts",
+   "Kačinas pavalsts",
+   "Magves reģions",
+   "Mandalajas reģions",
+   "Monas pavalsts",
+   "Pegu",
+   "Rakhainas pavalsts",
+   "Sikainas reģions",
+   "Tanintaji reģions",
+   "Čina",
+   "Šanas pavalsts"
+  ],
+  "mk": [
+   "Јангон",
+   "Баго",
+   "Иравади",
+   "Карен",
+   "Качин",
+   "Каја",
+   "Магве",
+   "Мандалеј",
+   "Мон",
+   "Ракајн",
+   "Сагаин",
+   "Танинтаји",
+   "Чин",
+   "Шан"
+  ],
+  "ml": [
+   "ചിൻ സംസ്ഥാനം",
+   "റാഖൈൻ സംസ്ഥാനം",
+   "ഷാൻ സംസ്ഥാനം"
+  ],
+  "mr": [
+   "आययेर्वाडी प्रदेश",
+   "काचीन राज्य",
+   "कायह राज्य",
+   "कायिन राज्य",
+   "चिन राज्य",
+   "तन्थांरीय प्रदेश",
+   "नेप्यिडॉ केंद्रशासित प्रदेश",
+   "बेगो",
+   "मॅंडेले प्रदेश",
+   "मॅगवे प्रदेश",
+   "मोन राज्य",
+   "यांगॉन रिजन",
+   "रखिन राज्य",
+   "शान राज्य",
+   "सागायनिंग प्रदेश"
+  ],
+  "ms": [
+   "Bago",
+   "Chin State",
+   "Daerah Ayeyarwady",
+   "Kachin State",
+   "Kayah State",
+   "Kayin",
+   "Magway Region",
+   "Mandalay Region",
+   "Mon State",
+   "Negeri Rakhine",
+   "Sagaing Region",
+   "Shan State",
+   "Wilayah Tanintharyi",
+   "Yangon Region"
+  ],
+  "my": [
+   "ကချင်ပြည်နယ်",
+   "ကယားပြည်နယ်",
+   "ကရင်ပြည်နယ်",
+   "ကိုးကန့်ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+   "ချင်းပြည်နယ်‌",
+   "စစ်ကိုင်းတိုင်း",
+   "တနင်္သာရီတိုင်း",
+   "ဓနုကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+   "နာဂ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+   "နေပြည်တော် ပြည်ထောင်စုနယ်မြေ",
+   "ပလောင်ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+   "ပအိုဝ်းကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+   "ပဲခူးတိုင်း",
+   "မကွေးတိုင်း",
+   "မန္တလေးတိုင်း",
+   "မွန်ပြည်နယ်",
+   "ရခိုင်ပြည်နယ်",
+   "ရန်ကုန်တိုင်းဒေသကြီး",
+   "ရှမ်းပြည်နယ်",
+   "ဝကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရတိုင်း",
+   "ဧ​ရာဝတီတိုင်း"
+  ],
+  "nb": [
+   "Ayeyarwady",
+   "Bago",
+   "Chin",
+   "Danu-sonen",
+   "Kachin",
+   "Kayah",
+   "Kayin",
+   "Kokang-sonen",
+   "Magway",
+   "Mandalay",
+   "Mon",
+   "Naga-sonen",
+   "Nay Pyi Taw unionsterritorium",
+   "Pa Laung-sonen",
+   "Pa-O-sonen",
+   "Rakhine",
+   "Sagaing",
+   "Shan",
+   "Tanintharyi",
+   "Wa-divisjonen",
+   "Yangon"
+  ],
+  "ne": [
+   "एयावाडी क्षेत्र",
+   "कयाह राज्य",
+   "कयिन राज्य",
+   "काचिन राज्य",
+   "चिन राज्य",
+   "तानिन्थारी क्षेत्र",
+   "बागो क्षेत्र",
+   "मग्वे क्षेत्र",
+   "मन्डले क्षेत्र",
+   "मोन राज्य",
+   "याङ्गुन क्षेत्र",
+   "राखाइन राज्य",
+   "सगाइन क्षेत्र",
+   "सान राज्य"
+  ],
+  "nl": [
+   "Ayeyarwady",
+   "Bago",
+   "Chin",
+   "Danu Self-Administered Zone",
+   "Kachin",
+   "Kayah",
+   "Kayin",
+   "Magway",
+   "Mandalay",
+   "Mon",
+   "Naga Self-Administered Zone",
+   "Naypyidaw Union Territory",
+   "Pa Laung Self-Administered Zone",
+   "Pa-O Self-Administered Zone",
+   "Rakhine",
+   "Rangoon",
+   "Sagaing",
+   "Shan",
+   "Tanintharyi",
+   "Wa Self-Administered Division"
+  ],
+  "pa": [
+   "ਏਯਾਰਵਾਡੀ ਮੰਡਲ",
+   "ਕਾਇਆਹ ਰਾਜ",
+   "ਕਾਇਨ",
+   "ਕਾਚੀਨ ਸੂਬਾ",
+   "ਤਨੀਂਥਾਰਾਈ ਮੰਡਲ",
+   "ਮੋਨ ਸਟੇਟ",
+   "ਯਾਂਗੋਨ ਖੇਤਰ",
+   "ਸ਼ਾਨ ਰਾਜ"
+  ],
+  "pl": [
+   "Arakan",
+   "Czin",
+   "Irawadi",
+   "Kaczin",
+   "Kaja",
+   "Karen",
+   "Magwe",
+   "Mandalaj",
+   "Mon",
+   "Naypyidaw",
+   "Pegu",
+   "Rangun",
+   "Sikong",
+   "Szan",
+   "Taninthayi"
+  ],
+  "pt": [
+   "Arracão",
+   "Ayeyarwady",
+   "Bago",
+   "Chin",
+   "Cocangue (zona autoadministrada)",
+   "Danu (zona autoadministrada)",
+   "Kachin",
+   "Kayah",
+   "Kayin",
+   "Magway",
+   "Mandalay",
+   "Mon",
+   "Naga (zona autoadministrada)",
+   "Pa-O (zona autoadministrada)",
+   "Sagaing",
+   "Shan",
+   "Tanintharyi",
+   "Território da União de Naypyidaw",
+   "Wa (divisão auto-administrada)",
+   "Yangon"
+  ],
+  "ro": [
+   "Regiunea Mandalay",
+   "Statul Chin",
+   "Statul Kachin",
+   "Statul Kayah",
+   "Statul Kayin",
+   "Statul Shan"
+  ],
+  "ru": [
+   "Ва",
+   "Дану",
+   "Иравади",
+   "Карен",
+   "Качин",
+   "Кая",
+   "Коканг",
+   "Магуэ",
+   "Мандалай",
+   "Мон",
+   "Нага",
+   "Па-О",
+   "Палаунг",
+   "Пегу",
+   "Ракхайн",
+   "Сикайн",
+   "Танинтайи",
+   "Чин",
+   "Шан",
+   "Янгон"
+  ],
+  "si": [
+   "අයෙයාර්වඩි කලාපය",
+   "කචින් රාජ්‍ය",
+   "කයා රාජ්‍ය",
+   "කේ ඉන් රාජ්‍ය",
+   "චින් රාජ්‍ය",
+   "ටනින්තරි කලාපය",
+   "බගෝ",
+   "මැග්වේ කලාපය",
+   "මැන්ඩලේ කලාපය",
+   "මොන් රාජ්‍ය",
+   "යැන්ගොන් කලාපය",
+   "රකිනේ රාජ්‍ය",
+   "ශාන් රාජ්‍ය",
+   "සගයින් සගයින්ග් කලාපය"
+  ],
+  "sk": [
+   "Mandalaj",
+   "Rangún"
+  ],
+  "sl": [
+   "Kačin",
+   "Mon",
+   "Unijsko ozemelje Nepjido",
+   "Zvezna država Rakhine",
+   "Zvezna država Čin",
+   "Zvezna država Šan"
+  ],
+  "sr": [
+   "Карен",
+   "Качин",
+   "Каја",
+   "Мон",
+   "Ракајн",
+   "Чин",
+   "Шан"
+  ],
+  "sv": [
+   "Ayeyarwady",
+   "Bagoregionen",
+   "Chin",
+   "Kachin",
+   "Karen",
+   "Kayahstaten",
+   "Magwayregionen",
+   "Mandalayregionen",
+   "Mon",
+   "Nay Pyi Taw District",
+   "Rakhinestaten",
+   "Sagaingregionen",
+   "Shanstaten",
+   "Taninthayiregionen",
+   "Yangonregionen"
+  ],
+  "sw": [
+   "Dola la Rakhaing",
+   "Jimbo la Chin",
+   "Jimbo la Kachin",
+   "Jimbo la Kayah",
+   "Jimbo la Kayin",
+   "Jimbo la Mon",
+   "Jimbo la Shan",
+   "Mkoa wa Ayeyarwady",
+   "Mkoa wa Magway",
+   "Mkoa wa Sagaing",
+   "Mkoa wa Tanintharyi"
+  ],
+  "ta": [
+   "அயேயர்வாடி பகுதி",
+   "இராகினி மாநிலம்;",
+   "காய மாநிலம்",
+   "காயின் மாநிலம்",
+   "கொச்சின் மாநிலம்",
+   "கோகாங் சுயாட்சி மண்டலம்",
+   "சாகைங் பகுதி",
+   "சின் மாநிலம்",
+   "தணிந்தருயி பகுதி",
+   "தனு சுயாட்சி மண்டலம்",
+   "நைப்பியிதா யூனியன் பிரதேசம்",
+   "பா லாங் சுயாட்சி மண்டலம்",
+   "பா'ஒ சுயாட்சி மண்டலம்",
+   "பாகோ",
+   "மண்டலே பகுதி",
+   "மாகுவே மண்டலம்",
+   "மோன் மாநிலம்",
+   "யங்கொண் பகுதி",
+   "வா சுயாட்சிப் பிரிவு",
+   "ஷான் மாநிலம்"
+  ],
+  "te": [
+   "అయేయార్వాడీ ప్రాంతం",
+   "కచిన్ స్టేట్",
+   "కాయా రాష్ట్రం",
+   "కేయిన్ స్టేట్",
+   "చిన్ స్టేట్",
+   "టానింతార్యి ప్రాంతం",
+   "బాగో",
+   "మండాలే ప్రాంతం",
+   "మోన్ రాష్ట్రం",
+   "మ్యాగ్వే ప్రాంతం",
+   "యాంగోన్ ప్రాంతం",
+   "రాఖినె స్టేట్",
+   "షాన్ రాష్ట్రం",
+   "సాగెయింగ్ ప్రాంతం"
+  ],
+  "tg": [
+   "Качин",
+   "Ракхайн",
+   "Сикайн",
+   "Чин"
+  ],
+  "th": [
+   "ดินแดนสหภาพเนปยีดอ",
+   "พื้นที่ปกครองตนเองดะนุ",
+   "พื้นที่ปกครองตนเองนาคา",
+   "พื้นที่ปกครองตนเองปะหล่อง",
+   "พื้นที่ปกครองตนเองปะโอ",
+   "พื้นที่ปกครองตนเองโกก้าง",
+   "ภาคซะไกง์",
+   "ภาคตะนาวศรี",
+   "ภาคพะโค",
+   "ภาคมะเกว",
+   "ภาคมัณฑะเลย์",
+   "ภาคย่างกุ้ง",
+   "ภาคอิรวดี",
+   "รัฐกะชีน",
+   "รัฐกะยา",
+   "รัฐกะเหรี่ยง",
+   "รัฐฉาน",
+   "รัฐชีน",
+   "รัฐมอญ",
+   "รัฐยะไข่",
+   "เขตปกครองตนเองว้า"
+  ],
+  "tl": [
+   "Dibisyon ng Sariling Pangangasiwa ng Wa",
+   "Estado ng Chin",
+   "Estado ng Kachin",
+   "Estado ng Kayin",
+   "Estado ng Mon",
+   "Estado ng Rakhine",
+   "Kaisahang Teritoryo ng Naypyidaw",
+   "Rehiyon ng Ayeyarwady",
+   "Rehiyon ng Bago",
+   "Rehiyon ng Magway",
+   "Rehiyon ng Mandalay",
+   "Rehiyon ng Sagaing",
+   "Rehiyon ng Tanintharyi",
+   "Rehiyon ng Yangon",
+   "Sona ng Sariling Pangangasiwa ng Danu",
+   "Sona ng Sariling Pangangasiwa ng Kokang",
+   "Sona ng Sariling Pangangasiwa ng Naga",
+   "Sona ng Sariling Pangangasiwa ng Pa Laung",
+   "Sona ng Sariling Pangangasiwa ng Pa'O"
+  ],
+  "tr": [
+   "Arakan",
+   "Ayeryarwady Bölgesi",
+   "Bago",
+   "Chin Eyaleti",
+   "Kachin Eyaleti",
+   "Kayah Eyaleti",
+   "Kayin Eyaleti",
+   "Magway Bölgesi",
+   "Mandalay Bölgesi",
+   "Mon Eyaleti",
+   "Sagaing Bölgesi",
+   "Shan State",
+   "Tanintharyi Region",
+   "Yangon Bölgesi"
+  ],
+  "tt": [
+   "Мандалай төбәге"
+  ],
+  "uk": [
+   "Іраваді",
+   "Ва",
+   "Дану",
+   "Карен",
+   "Качин",
+   "Кая",
+   "Кокан",
+   "Магуе",
+   "Мандалай",
+   "Мон",
+   "Нага",
+   "Палаунг",
+   "Пао",
+   "Пегу",
+   "Ракхайн",
+   "Союзна територія Найп'їдо",
+   "Сікайн",
+   "Танінтаї",
+   "Чин",
+   "Шан",
+   "Янгон"
+  ],
+  "ur": [
+   "ایئیاروادی علاقہ",
+   "باگو علاقہ",
+   "تانینتھارئی علاقہ",
+   "راخائن ریاست",
+   "ریاست شان",
+   "ساگاینگ علاقہ",
+   "ماندالے علاقہ",
+   "ماگاوے علاقہ",
+   "مون ریاست",
+   "ناگا خود انتظام زون",
+   "نیپیداو متحدہ خطہ",
+   "چن ریاست",
+   "کاچین ریاست",
+   "کایئن ریاست",
+   "کایاہ ریاست",
+   "یانگون رگوں"
+  ],
+  "vi": [
+   "ARAKAN",
+   "Chin",
+   "Kachin",
+   "Kayah",
+   "Kayin",
+   "Lãnh thổ Liên bang Naypyidaw",
+   "Mon",
+   "Shan",
+   "Vùng Ayeyarwady",
+   "Vùng Bago",
+   "Vùng Magway",
+   "Vùng Mandalay",
+   "Vùng Sagaing",
+   "Vùng Tanintharyi",
+   "Vùng Yangon"
+  ],
+  "zh": [
+   "仰光省",
+   "伊洛瓦底省",
+   "佤自治州",
+   "克伦邦",
+   "克倫邦",
+   "克欽邦",
+   "克耶邦",
+   "克钦邦",
+   "內比都聯邦區",
+   "内比都联邦区",
+   "勃固省",
+   "勃欧自治区",
+   "孟邦",
+   "实皆省",
+   "實皆省",
+   "德努自治区",
+   "德努自治區",
+   "德昂自治区",
+   "德昂自治區",
+   "德林达依省",
+   "德林達依省",
+   "掸邦",
+   "撣邦",
+   "曼德勒省",
+   "果敢自治区",
+   "欽邦",
+   "若开邦",
+   "若開邦",
+   "那加自治区",
+   "那加自治區",
+   "钦邦",
+   "馬圭省",
+   "马圭省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Mandalay",
+   "Naypyidaw",
+   "Yangon"
+  ],
+  "am": [
+   "ኔፕዪዶ",
+   "ያንጎን"
+  ],
+  "ar": [
+   "با آن",
+   "باثين",
+   "باغو",
+   "بيابون",
+   "تاونغيي",
+   "داوي، ميانمار",
+   "ساجينغ",
+   "سيتوي",
+   "كينغتنغ",
+   "لاشيو",
+   "لويكاو",
+   "ماندالاي",
+   "ماولاميين",
+   "ماييك، ميانمار",
+   "مونيوا",
+   "ميتكيينا",
+   "نايبيداو",
+   "هاكا",
+   "يانغون",
+   "يي"
+  ],
+  "az": [
+   "Kenqtunq",
+   "Mandalay",
+   "Molamyayn",
+   "Naypyida",
+   "Yanqon"
+  ],
+  "be": [
+   "Малам’яйн",
+   "Мандалай",
+   "М’ёй",
+   "Нейп’ідо",
+   "Пха-ан",
+   "Сітуэ",
+   "Тавой",
+   "Янгон"
+  ],
+  "bg": [
+   "Лашио",
+   "Мандалей",
+   "Мичина",
+   "Мйеик",
+   "Найпидо",
+   "Патхеин",
+   "Пяпон",
+   "Хакха",
+   "Янгон"
+  ],
+  "bn": [
+   "ইয়াঙ্গুন",
+   "কেংতুং",
+   "টাউঙ্গী",
+   "দাউই",
+   "নেপিডো",
+   "প্যাথেইন",
+   "বাগো",
+   "মাইংয়েক",
+   "মান্দালয়",
+   "মৌন্যা",
+   "মৌলামাইন",
+   "ম্যিতক্যীনা",
+   "লইকা",
+   "লাশিও",
+   "সিতওয়ে",
+   "হা আন",
+   "হাখা"
+  ],
+  "bo": [
+   "ཡང་ཀོང་།"
+  ],
+  "bs": [
+   "Naypyidaw",
+   "Rangoon"
+  ],
+  "ca": [
+   "Amarapura",
+   "Dawei",
+   "Kengtung",
+   "Lashio",
+   "Loi-kaw",
+   "Mandalay",
+   "Mawlamyaing",
+   "Mergui",
+   "Mongkawng",
+   "Myitkyina",
+   "Nepidò",
+   "Pathein",
+   "Pegu",
+   "Pyapon",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "ckb": [
+   "ماندالای",
+   "نایپییدۆ",
+   "ھاکا",
+   "یانگۆن"
+  ],
+  "cs": [
+   "Lašio",
+   "Mandalaj",
+   "Monywa",
+   "Moulmein",
+   "Myitkyina",
+   "Neipyijto",
+   "Rangún",
+   "Sittwe",
+   "Taunggyi"
+  ],
+  "cy": [
+   "Naypyidaw",
+   "Yangon"
+  ],
+  "da": [
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Hpa-An",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "de": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Hpa-an",
+   "Keng Tung",
+   "Lashio",
+   "Loi-kaw",
+   "Mandalay",
+   "Mawlamyaing",
+   "Mergui",
+   "Monywa",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Rangun",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi"
+  ],
+  "dz": [
+   "མཱན་ཌ་ལེ། མ་ལེ་ཤི་ཡ། Mandalay, Myanmar",
+   "རང་གཱུན"
+  ],
+  "el": [
+   "Γιανγκόν",
+   "Γιε",
+   "Λάσιο",
+   "Λοϊκάου",
+   "Μανταλέι",
+   "Μαουλαμίνε",
+   "Μγέικ",
+   "Μγιτκγίνα",
+   "Μονίβα",
+   "Μπάγκο",
+   "Νέπιντο",
+   "Ντάβεϊ",
+   "Παθέιν",
+   "Σίτουε",
+   "Ταουντζί",
+   "Χάκχα",
+   "Χπα-Αν"
+  ],
+  "en": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Hpa-An",
+   "Kengtung",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Mogaung",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Pyapon",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon",
+   "Ye"
+  ],
+  "eo": [
+   "Bago",
+   "Davej",
+   "Jangono",
+   "Laŝio",
+   "Mandalajo",
+   "Mjejk",
+   "Mjiĉina",
+   "Mogaung",
+   "Molamjajn",
+   "Moniva",
+   "Nepjido",
+   "Pa-An",
+   "Patejn",
+   "Sagaing",
+   "Sitŭe",
+   "Taunĝi"
+  ],
+  "es": [
+   "Amarapura",
+   "Dawei",
+   "Hakha",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyaing",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naipyidó",
+   "Pa-An",
+   "Pathein",
+   "Pegu",
+   "Rangún",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi"
+  ],
+  "et": [
+   "Naypyidaw",
+   "Yangon"
+  ],
+  "eu": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Monywa",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pa-an",
+   "Pathein",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "fa": [
+   "امراپورا",
+   "باگو، میانمار",
+   "تانجی",
+   "داوی",
+   "زاگاین",
+   "سیتوه",
+   "لاشیئو",
+   "لویکاو",
+   "ماندالی",
+   "ماولامیاین",
+   "ماییتکینا",
+   "مونیوا",
+   "نایپیداو",
+   "پا-آن",
+   "پاتین",
+   "یانگون"
+  ],
+  "fi": [
+   "Bago",
+   "Dawei",
+   "Hpa-An",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "fr": [
+   "Amarapura",
+   "Hakha",
+   "Kengtung",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mergui",
+   "Mogaung",
+   "Monywa",
+   "Moulmein",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pa-An",
+   "Pathein",
+   "Pyapon",
+   "Pégou",
+   "Rangoun",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Tavoy",
+   "Ye"
+  ],
+  "ga": [
+   "Bago",
+   "Dawei",
+   "Hpa-An",
+   "Mandalay",
+   "Mawlamyine",
+   "Myitkyina",
+   "Néipíadá",
+   "Rangún",
+   "Sittwe"
+  ],
+  "gl": [
+   "Naypyidaw",
+   "Pegu",
+   "Yangon"
+  ],
+  "gu": [
+   "ટૌગયી",
+   "દાવેઈ",
+   "નેપિડો",
+   "પાથેન",
+   "બેગો",
+   "માંડલે",
+   "માયેક",
+   "માલામાઇન",
+   "મોનીવા",
+   "મ્યિટક્યિના",
+   "યાંગૂન",
+   "લાશિયો",
+   "લોઈકો",
+   "સીટવે",
+   "હ્પા-એન"
+  ],
+  "ha": [
+   "Naypyidaw",
+   "Yangon"
+  ],
+  "he": [
+   "באגו",
+   "האקה",
+   "טאווי",
+   "טאונגיי",
+   "יאנגון",
+   "לויקו",
+   "מוגאונג",
+   "מוולמיין",
+   "מוניווה",
+   "מייטקיינה",
+   "מנדלאי",
+   "נייפידאו",
+   "סיטווה",
+   "פא-אן",
+   "פאטיין"
+  ],
+  "hi": [
+   "अमरापुरा",
+   "केंगतुंग",
+   "डवे",
+   "तौन्गयी",
+   "नाएप्यीडॉ",
+   "पथेइन",
+   "प्यापोन",
+   "फा-आन",
+   "बगो",
+   "मएक",
+   "माण्डले",
+   "मोगाउंग",
+   "मौनय्वा",
+   "मौलाम्याइन",
+   "म्यित्चीना",
+   "यांगून",
+   "ये , मोन स्टेट",
+   "लाशिओ",
+   "ल्वाइकौ",
+   "सगाइंग",
+   "सितवे",
+   "हाखा"
+  ],
+  "hr": [
+   "Mandalay",
+   "Naypyidaw",
+   "Yangon"
+  ],
+  "ht": [
+   "Naypyidaw",
+   "Yangon"
+  ],
+  "hu": [
+   "Bago",
+   "Mandalaj",
+   "Molamjajn",
+   "Nepjida",
+   "Patein",
+   "Rangun"
+  ],
+  "hy": [
+   "Թաունջի",
+   "Մյիչինա",
+   "Մոլամյայն",
+   "Յանգոն",
+   "Նայպյիդաու"
+  ],
+  "id": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Hpa-An",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Mergui",
+   "Monywa",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "is": [
+   "Jangún",
+   "Mandalay",
+   "Naypyidaw"
+  ],
+  "it": [
+   "Amarapura",
+   "Hakha",
+   "Kengtung",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mergui",
+   "Mogaung",
+   "Monywa",
+   "Moulmein",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pa-An",
+   "Pathein",
+   "Pegu",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Tavoy",
+   "Yangon",
+   "Ye"
+  ],
+  "ja": [
+   "アマラプーラ",
+   "イェー",
+   "サガイン",
+   "シットウェ",
+   "タウンジー",
+   "ダウェイ",
+   "チャイントン",
+   "ネピドー",
+   "ハッカ",
+   "バゴー",
+   "パアン",
+   "パテイン",
+   "ピャーポン",
+   "マンダレー",
+   "ミェイク",
+   "ミッチーナー",
+   "モガウン",
+   "モンユワ",
+   "モーラミャイン",
+   "ヤンゴン",
+   "ラーショー",
+   "ロイコー"
+  ],
+  "ka": [
+   "იანგონი",
+   "მანდალაი",
+   "მიიჩინა",
+   "ნაიფიიდო",
+   "პეგუ",
+   "სიტუე"
+  ],
+  "kk": [
+   "Мандалай",
+   "Моламьяйн",
+   "Нейпьидо",
+   "Пегу",
+   "Янгон"
+  ],
+  "km": [
+   "នេពយីដោ",
+   "ម៉ាន់ដាឡាយ",
+   "យ៉ាំងហ្គូន"
+  ],
+  "kn": [
+   "ಎಚ್ಪಿ-ಎನ್",
+   "ಟ್ಯಾಂಗ್ಯಿ",
+   "ಡಾವೈ",
+   "ನೇಪ್ಯಿಡಾವ್",
+   "ಪಾಥೇಇನ್",
+   "ಬಗೊ",
+   "ಮಾವ್ಲಾಮೈನ್",
+   "ಮೈಯಿಕ್",
+   "ಮೈಯಿಟ್ಕೈನ",
+   "ಮೊನಿವಾ",
+   "ಮ್ಯಾಂಡಲೆ",
+   "ಯಾಂಗಾನ್",
+   "ಲಾಶಿಯೋ",
+   "ಲೋಯಿಕಾವ್",
+   "ಸಿಟ್ಟ್ವೆ"
+  ],
+  "ko": [
+   "네피도",
+   "다웨이",
+   "라시오",
+   "로이코",
+   "만달레이",
+   "메르귀",
+   "모가웅",
+   "모울메인",
+   "몽유와",
+   "미치나",
+   "바고 (미얀마)",
+   "사가잉",
+   "시트웨",
+   "아마라푸라",
+   "양곤",
+   "켕퉁",
+   "타웅지",
+   "파안",
+   "파테인",
+   "하카"
+  ],
+  "ky": [
+   "Мандалай",
+   "Найпьидо",
+   "Рангун"
+  ],
+  "lb": [
+   "Rangun"
+  ],
+  "lo": [
+   "ຊຽງຕຸງ",
+   "ມັນ​ດາ​ເລ",
+   "ຢ່າງກຸ້ງ",
+   "ເນປິດໍ"
+  ],
+  "lt": [
+   "Amarapura",
+   "Bagas",
+   "Davėjus",
+   "Hacha",
+   "Hpaanas",
+   "Je",
+   "Kentongas",
+   "Lašijas",
+   "Loikas",
+   "Mandalajus",
+   "Mjeikas",
+   "Mjičina",
+   "Molamjainas",
+   "Moniva",
+   "Neipidas",
+   "Patheinas",
+   "Rangūnas",
+   "Sagainas",
+   "Sitvė",
+   "Taundžis"
+  ],
+  "lv": [
+   "Bago",
+   "Hpāna",
+   "Jangona",
+   "Lašio",
+   "Loiko",
+   "Mandalaja",
+   "Mjeika",
+   "Mjičina",
+   "Molamjaina",
+   "Moniva",
+   "Nepjido",
+   "Patheina",
+   "Sitve",
+   "Taundži",
+   "Tavoja"
+  ],
+  "mg": [
+   "Naypyidaw",
+   "Rangun"
+  ],
+  "mi": [
+   "Iangona",
+   "Nēpitoa"
+  ],
+  "mk": [
+   "Јангон",
+   "Мандалеј",
+   "Мјејк",
+   "Мјичина",
+   "Непјидо"
+  ],
+  "ml": [
+   "അക്യാബ്",
+   "അമരപുര",
+   "ദാവെയ്",
+   "നേപ്യിഡോ",
+   "മണ്ഡലൈ",
+   "യംഗോൺ"
+  ],
+  "mn": [
+   "Мандалай",
+   "Нейпьидо",
+   "Янгон хот"
+  ],
+  "mr": [
+   "एचपीए-एन",
+   "डाॅविया",
+   "त्यांगाया",
+   "नेपिडो",
+   "पाथेइन",
+   "बेगो",
+   "मांडले",
+   "मायएक",
+   "मालामायिन",
+   "मोनीवा",
+   "म्यिटक्यिना",
+   "यांगून",
+   "लाशियो",
+   "लोइकॉ",
+   "सीटवे"
+  ],
+  "ms": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hpa-An",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "mt": [
+   "Yangon"
+  ],
+  "my": [
+   "ကျိုင်းတုံမြို့",
+   "စစ်ကိုင်းမြို့",
+   "စစ်တွေမြို့",
+   "တောင်ကြီးမြို့",
+   "ထားဝယ်မြို့",
+   "နေပြည်တော်မြို့",
+   "ပုသိမ်မြို့",
+   "ပဲခူးမြို့",
+   "ဖျာပုံမြို့",
+   "ဘားအံမြို့",
+   "မန္တလေးမြို့",
+   "မိုးကောင်းမြို့",
+   "မုံရွာ",
+   "မော်လမြိုင်",
+   "မြစ်ကြီးနားမြို့",
+   "မြိတ်မြို့",
+   "ရန်ကုန်",
+   "ရေးမြို့",
+   "လားရှိုးမြို့",
+   "လွိုင်ကော်မြို့",
+   "ဟားခါးမြို့",
+   "အမရပူရမြို့"
+  ],
+  "nb": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Hpa-An",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Nay Pyi Taw",
+   "Pathein",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "ne": [
+   "नेपिडव",
+   "माण्डले",
+   "रङ्गुन"
+  ],
+  "nl": [
+   "Amarapura",
+   "Dawei",
+   "Hakha",
+   "Hpa-an",
+   "Kengtung",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Mogaung",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Pegu",
+   "Pyapon",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon",
+   "Ye"
+  ],
+  "pa": [
+   "ਟਾਉਂਜੀ",
+   "ਰੰਗੂਨ"
+  ],
+  "pl": [
+   "Amayabuya",
+   "Ba-an",
+   "Basejn",
+   "Haka",
+   "Kengtung",
+   "Lasho",
+   "Lwaingkaw",
+   "Mandalaj",
+   "Mulmejn",
+   "Munywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pegu",
+   "Pyapon",
+   "Rangun",
+   "Sikong",
+   "Sittwe",
+   "Taunggyi",
+   "Tawè",
+   "Yay"
+  ],
+  "ps": [
+   "نایپیداو"
+  ],
+  "pt": [
+   "Amarapura",
+   "Dawei",
+   "Hakha",
+   "Hpa-An",
+   "Kengtung",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Monywa",
+   "Moulmein",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Pegu",
+   "Pyapon",
+   "Rangum",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Ye"
+  ],
+  "ro": [
+   "Mandalay",
+   "Naypyidaw",
+   "Tavoy",
+   "Yangon"
+  ],
+  "ru": [
+   "Амарапура",
+   "Бассейн",
+   "Лашо",
+   "Лойко",
+   "Мандалай",
+   "Моламьяйн",
+   "Моунъюа",
+   "Мьей",
+   "Мьичина",
+   "Нейпьидо",
+   "Пегу",
+   "Пхаан",
+   "Пхьяпоун",
+   "Сикайн",
+   "Ситуэ",
+   "Тавой",
+   "Таунджи",
+   "Хакха",
+   "Чёнгтун",
+   "Янгон"
+  ],
+  "sd": [
+   "نئپيداو",
+   "يانگون"
+  ],
+  "si": [
+   "ටොන්ගි",
+   "ඩවේ",
+   "නේපිදෝ",
+   "පැතෙයින්",
+   "බැගෝ",
+   "මයිට්කයින",
+   "මව්ලමයිනේ",
+   "ම්යෙක්",
+   "මැන්ඩලේ",
+   "මොනිවා",
+   "යැන්ගොන්",
+   "ලශියෝ",
+   "ලොයිකව්",
+   "සිට්වේ",
+   "හ්පා-අන්"
+  ],
+  "sk": [
+   "Mandalaj",
+   "Merguj",
+   "Neipyijto",
+   "Rangún"
+  ],
+  "sl": [
+   "Akjab",
+   "Amarapura",
+   "Bago",
+   "Jangon",
+   "Mandalaj",
+   "Mawlamyaing",
+   "Mogaung",
+   "Myitkyina",
+   "Nepjido",
+   "Sagaing"
+  ],
+  "sn": [
+   "Naypyidaw"
+  ],
+  "sq": [
+   "Jangon",
+   "Mandalay",
+   "Nepxhidou"
+  ],
+  "sr": [
+   "Мандалеј",
+   "Мичина",
+   "Могаунг",
+   "Моуламјин",
+   "Нејпјидо",
+   "Рангун",
+   "Таунџи"
+  ],
+  "sv": [
+   "Akyab",
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Hpa-an",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Mogaung",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Pyapon",
+   "Rangoon",
+   "Sagaing",
+   "Taunggyi"
+  ],
+  "sw": [
+   "Amarapura",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Lashio",
+   "Monywa",
+   "Myeik",
+   "Pyinmana",
+   "Yangon"
+  ],
+  "ta": [
+   "அமராபுரா",
+   "சாகைங்",
+   "சிட்வி",
+   "டாவெய்",
+   "தான்கை",
+   "நைப்பியிதோ",
+   "பத்தேன்",
+   "பெகு",
+   "மண்டலை",
+   "மவ்லாம்யினே",
+   "மீட்கியனா",
+   "மேய்க்க",
+   "மோனிவா",
+   "யங்கோன்",
+   "லாஷியோ",
+   "லோயிகா",
+   "ஹகா",
+   "ஹப்பா -அன்"
+  ],
+  "te": [
+   "ట్వాంగి",
+   "డవాయ్",
+   "నైపిడౌ",
+   "పాథేయిన్",
+   "ఫా-ఆన్",
+   "బాగో",
+   "మయట్కీన",
+   "మయెక్",
+   "మాండలే",
+   "మోన్యువా",
+   "మౌలామ్యాయిన్",
+   "యాంగోన్",
+   "లాషియో",
+   "లొవికో",
+   "సిట్వే"
+  ],
+  "tg": [
+   "Мавламин",
+   "Мандалай",
+   "Мейк",
+   "Нейпйидо",
+   "Сикайн",
+   "Тавой",
+   "Таунҷӣ",
+   "Янгон"
+  ],
+  "th": [
+   "ซะไกง์",
+   "ซิตตเว",
+   "ตองยี",
+   "ทวาย",
+   "พะสิม",
+   "พะอัน",
+   "พะโค",
+   "มยิจีนา",
+   "มะริด",
+   "มัณฑะเลย์",
+   "ย่างกุ้ง",
+   "ลอยแก้ว",
+   "ล่าเสี้ยว",
+   "อมรปุระ",
+   "ฮาคา",
+   "เชียงตุง",
+   "เนปยีดอ",
+   "เมาะลำเลิง",
+   "เย่",
+   "โมนยวา",
+   "โม่ก้อง"
+  ],
+  "tk": [
+   "Ýangon"
+  ],
+  "tl": [
+   "Amarapura",
+   "Kengtung",
+   "Loikaw",
+   "Mandalay",
+   "Nepyido",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "to": [
+   "Niēpitoa"
+  ],
+  "tr": [
+   "Bago",
+   "Dawei",
+   "Hpa-An",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Monywa",
+   "Myeik",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pathein",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "tt": [
+   "Нейпьидо"
+  ],
+  "ug": [
+   "Ran'gon",
+   "ناپيىداۋ"
+  ],
+  "uk": [
+   "Амарапура",
+   "Лашо",
+   "Лойко",
+   "М'єй",
+   "Мандалай",
+   "Молам'яйн",
+   "Моун'юа",
+   "Мьічина",
+   "Найп'їдо",
+   "Пантейн",
+   "Пегу",
+   "Пх'япоун",
+   "Пхаан",
+   "Сікайн",
+   "Сітуе",
+   "Тавой",
+   "Таунджи",
+   "Хакха",
+   "Янгон"
+  ],
+  "ur": [
+   "امرا پورہ",
+   "باگو، برما",
+   "تاونگئی",
+   "داوئی",
+   "ساگاینگ",
+   "لاشیو",
+   "لوئکاؤ",
+   "ماندالے",
+   "ماولامیئن",
+   "مونیوا",
+   "میئتکیئنا",
+   "میییک",
+   "نیپیداو",
+   "ویتوی",
+   "پاتھین",
+   "پھا-آن",
+   "پیابون",
+   "کینگتونگ",
+   "ہاکہا",
+   "یانگون",
+   "یہ"
+  ],
+  "uz": [
+   "Mandalay",
+   "Mogaung",
+   "Molamyayn",
+   "Neypido",
+   "Yangon"
+  ],
+  "vi": [
+   "Amarapura, Bellary",
+   "Bago",
+   "Dawei",
+   "Hakha",
+   "Lashio",
+   "Loikaw",
+   "Mandalay",
+   "Mawlamyine",
+   "Mergui",
+   "Monywa",
+   "Myitkyina",
+   "Naypyidaw",
+   "Pa-an",
+   "Pathein",
+   "Sagaing",
+   "Sittwe",
+   "Taunggyi",
+   "Yangon"
+  ],
+  "yo": [
+   "Naypyidaw"
+  ],
+  "zh": [
+   "东枝",
+   "丹老",
+   "仰光",
+   "勃固",
+   "勃生",
+   "哈卡",
+   "土瓦",
+   "垒固",
+   "壁磅",
+   "壘固",
+   "奈比多",
+   "实兑",
+   "实皆",
+   "密支那",
+   "實兌",
+   "實皆",
+   "帕安",
+   "景栋",
+   "景棟",
+   "曼德勒",
+   "東枝",
+   "椰市",
+   "毛淡棉",
+   "腊戍",
+   "臘戍",
+   "莫冈",
+   "蒙育瓦",
+   "阿摩羅補羅",
+   "阿玛拉普拉",
+   "阿瑪拉普拉"
+  ],
+  "zu": [
+   "i-Naypyidaw"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "بنك ميانمار المركزي"
+  ],
+  "be": [
+   "Асамблея Саюза"
+  ],
+  "bn": [
+   "মায়ানমারের কেন্দ্রীয় ব্যাংক"
+  ],
+  "ca": [
+   "Assemblea de la Unió",
+   "Banc Central de Myanmar"
+  ],
+  "cy": [
+   "Cynulliad yr Undeb"
+  ],
+  "de": [
+   "Zentralbank von Myanmar"
+  ],
+  "el": [
+   "Συνέλευση της Ένωσης"
+  ],
+  "en": [
+   "Assembly of the Union",
+   "Central Bank of Myanmar"
+  ],
+  "eo": [
+   "Centra Banko de Birmo",
+   "Parlamento de Birmo"
+  ],
+  "es": [
+   "Asamblea de la Unión",
+   "Banco Central de Myanmar"
+  ],
+  "eu": [
+   "Myanmar Batasunaren Batzarra"
+  ],
+  "fa": [
+   "قوه مقننه میانمار"
+  ],
+  "fi": [
+   "Myanmarin liittokokous"
+  ],
+  "fr": [
+   "Banque centrale de Birmanie",
+   "Pyidaungsu Hluttaw"
+  ],
+  "ga": [
+   "Banc Ceannais Mhaenmar",
+   "Comhthionól an Aontais"
+  ],
+  "he": [
+   "אספת האיחוד",
+   "הבנק המרכזי של מיאנמר"
+  ],
+  "id": [
+   "Bank Sentral Myanmar",
+   "Majelis Persatuan"
+  ],
+  "it": [
+   "Assemblea dell'Unione",
+   "Banca centrale della Birmania"
+  ],
+  "ja": [
+   "ミャンマー中央銀行",
+   "連邦議会"
+  ],
+  "km": [
+   "សភានៃសហភាព"
+  ],
+  "ko": [
+   "미얀마 연방의회",
+   "미얀마 중앙은행"
+  ],
+  "my": [
+   "ပြည်ထောင်စု လွှတ်တော်",
+   "မြန်မာနိုင်ငံတော်ဗဟိုဘဏ်"
+  ],
+  "nb": [
+   "Myanmars sentralbank",
+   "Pyidaungsu Hluttaw"
+  ],
+  "pt": [
+   "Assembleia da União"
+  ],
+  "ro": [
+   "Adunarea Uniunii",
+   "Banca Centrală a Myanmarului"
+  ],
+  "ru": [
+   "Ассамблея Союза",
+   "Центральный банк Мьянмы"
+  ],
+  "sk": [
+   "Centrálna banka Mjanmarska"
+  ],
+  "sl": [
+   "Centralna banka Mjanmara"
+  ],
+  "sr": [
+   "Централна банка Мјанмара"
+  ],
+  "sv": [
+   "Myanmars centralbank"
+  ],
+  "th": [
+   "รัฐสภาแห่งสหภาพ"
+  ],
+  "tt": [
+   "Берлек җыелышы",
+   "Мьянма үзәк банкы"
+  ],
+  "uk": [
+   "Центральний банк М'янми"
+  ],
+  "vi": [
+   "Ngân hàng Trung ương Myanma",
+   "Quốc hội Liên bang Myanmar"
+  ],
+  "zh": [
+   "緬甸聯邦議會",
+   "缅甸中央银行",
+   "缅甸联邦议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ar": [
+   "مين أونغ هلاينغ",
+   "مينت سوي"
+  ],
+  "az": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "be": [
+   "Мін Аўн Хлайн",
+   "М’ін Швэ"
+  ],
+  "bg": [
+   "Мин Аун Хлайн"
+  ],
+  "bn": [
+   "মিন অং হ্লাইং"
+  ],
+  "ca": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "cs": [
+   "Min Aun Hlain"
+  ],
+  "da": [
+   "Min Aung Hlaing"
+  ],
+  "de": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "dv": [
+   "މިން އަންގް ހިއިންގް އެވެ"
+  ],
+  "el": [
+   "Μίιντ Σουέ",
+   "Μιν Αούνγκ Χλάινγκ"
+  ],
+  "en": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "eo": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "es": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "et": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "eu": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "fa": [
+   "مین آنگ هلینگ",
+   "مینا سوی"
+  ],
+  "fi": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "fr": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ga": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "gl": [
+   "Min Aung Hlaing"
+  ],
+  "ha": [
+   "Min Aung Hlaing"
+  ],
+  "he": [
+   "מין אונג הלינג",
+   "מינט סווי"
+  ],
+  "hi": [
+   "मिन आंग ह्लाइंग"
+  ],
+  "hr": [
+   "Min Aung Hlaing"
+  ],
+  "hu": [
+   "Min Aun Hlaing"
+  ],
+  "hy": [
+   "Մին Աուն Հլայն",
+   "Մին Շվե"
+  ],
+  "id": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ig": [
+   "Min Aung Hlaing"
+  ],
+  "is": [
+   "Min Aung Hlaing"
+  ],
+  "it": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ja": [
+   "ミンスエ",
+   "ミン・アウン・フライン"
+  ],
+  "ka": [
+   "მინ აუნგ ჰლაინგი",
+   "მინ სვე"
+  ],
+  "kk": [
+   "Мин Аун Хлейн"
+  ],
+  "km": [
+   "មីន អ៊ុងឡាំង​",
+   "ម្យីន ស្វេ"
+  ],
+  "ko": [
+   "민 스웨",
+   "민 아웅 흘라잉"
+  ],
+  "ky": [
+   "Мин Аун Хлаинг",
+   "Мьин Шве"
+  ],
+  "lb": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "lo": [
+   "ມິນ ອອງລາຍ"
+  ],
+  "lt": [
+   "Min Aung Hlaing"
+  ],
+  "lv": [
+   "Mins Auns Hlains"
+  ],
+  "mg": [
+   "Min Aung Hlaing"
+  ],
+  "mk": [
+   "Мин Аунг Хлаинг"
+  ],
+  "ml": [
+   "മിൻ ആങ് ഹ്ലൈങ്"
+  ],
+  "mn": [
+   "Мин Аун Хлайн"
+  ],
+  "ms": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "my": [
+   "မင်းအောင်လှိုင်",
+   "မြင့်ဆွေ"
+  ],
+  "nb": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ne": [
+   "मिन आङ ह्लाइङ"
+  ],
+  "nl": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "pl": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ps": [
+   "مین اونګ هلیانګ"
+  ],
+  "pt": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ro": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "ru": [
+   "Мин Аун Хлайн",
+   "Мьин Шве"
+  ],
+  "si": [
+   "මින් අවුන් හ්ලයිං"
+  ],
+  "sk": [
+   "Min Aun Hlain"
+  ],
+  "sl": [
+   "Min Aung Hlaing"
+  ],
+  "so": [
+   "Min Aung Hlaing"
+  ],
+  "sq": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "sr": [
+   "Мин Аунг Хлајнг"
+  ],
+  "sv": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "sw": [
+   "Min Aung Hlaing"
+  ],
+  "ta": [
+   "மின் ஆங் ஹ்லைங்"
+  ],
+  "tg": [
+   "Миин Шве",
+   "Мин Аун Ҳлайн"
+  ],
+  "th": [
+   "มินต์ ส่วย",
+   "มี่นอองไลง์"
+  ],
+  "tk": [
+   "Min Aung Hlaing"
+  ],
+  "tl": [
+   "Min Aung Hlaing"
+  ],
+  "tr": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "tt": [
+   "Мин Аун Хлайн"
+  ],
+  "uk": [
+   "М'їн Шве",
+   "Мін Аун Хлайн"
+  ],
+  "ur": [
+   "مائنٹ سوی (جنرل)",
+   "مین آنگ ہلاینگ"
+  ],
+  "uz": [
+   "Min Aung Hlaing"
+  ],
+  "vi": [
+   "Min Aung Hlaing",
+   "Myint Swe"
+  ],
+  "xh": [
+   "Min Aung Hlaing"
+  ],
+  "yo": [
+   "Min Aung Hlaing"
+  ],
+  "zh": [
+   "敏昂來",
+   "敏昂莱",
+   "敏瑞"
+  ],
+  "zu": [
+   "Min Aung Hlaing"
+  ]
+ }
+}

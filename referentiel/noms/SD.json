@@ -1,0 +1,2940 @@
+{
+ "code": "SD",
+ "fiche": "Q1049",
+ "nom": {
+  "af": [
+   "Soedan"
+  ],
+  "am": [
+   "ሱዳን"
+  ],
+  "ar": [
+   "السودان"
+  ],
+  "ay": [
+   "Sudan"
+  ],
+  "az": [
+   "Sudan"
+  ],
+  "be": [
+   "Судан"
+  ],
+  "bg": [
+   "Судан"
+  ],
+  "bn": [
+   "সুদান"
+  ],
+  "bo": [
+   "སུའུ་ཏན།"
+  ],
+  "bs": [
+   "Sudan"
+  ],
+  "ca": [
+   "Sudan"
+  ],
+  "ckb": [
+   "سوودان"
+  ],
+  "cs": [
+   "Súdán"
+  ],
+  "cy": [
+   "Swdan"
+  ],
+  "da": [
+   "Sudan"
+  ],
+  "de": [
+   "Sudan"
+  ],
+  "dv": [
+   "ސޫދާން"
+  ],
+  "dz": [
+   "སུ་དཱན།"
+  ],
+  "el": [
+   "Σουδάν"
+  ],
+  "en": [
+   "Sudan"
+  ],
+  "eo": [
+   "Sudano"
+  ],
+  "es": [
+   "Sudán"
+  ],
+  "et": [
+   "Sudaan"
+  ],
+  "eu": [
+   "Sudan"
+  ],
+  "fa": [
+   "سودان"
+  ],
+  "fi": [
+   "Sudan"
+  ],
+  "fo": [
+   "Sudan"
+  ],
+  "fr": [
+   "Soudan"
+  ],
+  "ga": [
+   "an tSúdáin"
+  ],
+  "gl": [
+   "Sudán"
+  ],
+  "gn": [
+   "Sudano"
+  ],
+  "gu": [
+   "સુદાન"
+  ],
+  "ha": [
+   "Sudan"
+  ],
+  "he": [
+   "סודאן"
+  ],
+  "hi": [
+   "सूडान"
+  ],
+  "hr": [
+   "Sudan"
+  ],
+  "ht": [
+   "Soudan"
+  ],
+  "hu": [
+   "Szudán"
+  ],
+  "hy": [
+   "Սուդան"
+  ],
+  "id": [
+   "Sudan"
+  ],
+  "ig": [
+   "Sudan"
+  ],
+  "is": [
+   "Súdan"
+  ],
+  "it": [
+   "Sudan"
+  ],
+  "ja": [
+   "スーダン"
+  ],
+  "ka": [
+   "სუდანი"
+  ],
+  "kk": [
+   "Судан"
+  ],
+  "km": [
+   "ស៊ូដង់"
+  ],
+  "kn": [
+   "ಸುಡಾನ್"
+  ],
+  "ko": [
+   "수단"
+  ],
+  "ku": [
+   "Sûdan"
+  ],
+  "ky": [
+   "Судан"
+  ],
+  "lb": [
+   "Sudan"
+  ],
+  "lt": [
+   "Sudanas"
+  ],
+  "lv": [
+   "Sudāna"
+  ],
+  "mg": [
+   "Sodana"
+  ],
+  "mi": [
+   "Hūtāne"
+  ],
+  "mk": [
+   "Судан"
+  ],
+  "ml": [
+   "സുഡാൻ"
+  ],
+  "mn": [
+   "Судан"
+  ],
+  "mr": [
+   "सुदान"
+  ],
+  "ms": [
+   "Sudan"
+  ],
+  "mt": [
+   "Sudan"
+  ],
+  "my": [
+   "ဆူဒန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Sudan"
+  ],
+  "ne": [
+   "सुडान"
+  ],
+  "nl": [
+   "Soedan"
+  ],
+  "om": [
+   "Sudaan"
+  ],
+  "pa": [
+   "ਸੂਦਾਨ"
+  ],
+  "pl": [
+   "Sudan"
+  ],
+  "ps": [
+   "سوډان"
+  ],
+  "pt": [
+   "Sudão"
+  ],
+  "qu": [
+   "Sudan"
+  ],
+  "ro": [
+   "Sudan"
+  ],
+  "ru": [
+   "Судан"
+  ],
+  "rw": [
+   "Sudani"
+  ],
+  "sd": [
+   "سوڊان"
+  ],
+  "si": [
+   "සුඩානය"
+  ],
+  "sk": [
+   "Sudán"
+  ],
+  "sl": [
+   "Sudan"
+  ],
+  "sm": [
+   "Sudan"
+  ],
+  "sn": [
+   "Sudan"
+  ],
+  "so": [
+   "Suudaan"
+  ],
+  "sq": [
+   "Sudani"
+  ],
+  "sr": [
+   "Судан"
+  ],
+  "st": [
+   "Sudan"
+  ],
+  "sv": [
+   "Sudan"
+  ],
+  "sw": [
+   "Sudan"
+  ],
+  "ta": [
+   "சூடான்"
+  ],
+  "te": [
+   "సూడాన్"
+  ],
+  "tg": [
+   "Судон"
+  ],
+  "th": [
+   "ประเทศซูดาน"
+  ],
+  "ti": [
+   "ሱዳን"
+  ],
+  "tk": [
+   "Sudan"
+  ],
+  "tl": [
+   "Sudan"
+  ],
+  "tr": [
+   "Sudan"
+  ],
+  "tt": [
+   "Судан"
+  ],
+  "ug": [
+   "سۇدان"
+  ],
+  "uk": [
+   "Судан"
+  ],
+  "ur": [
+   "سوڈان"
+  ],
+  "uz": [
+   "Sudan"
+  ],
+  "vi": [
+   "Sudan"
+  ],
+  "yo": [
+   "Sudan"
+  ],
+  "zh": [
+   "苏丹",
+   "蘇丹"
+  ],
+  "zu": [
+   "ISudan"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية السودان"
+  ],
+  "bg": [
+   "Република Судан"
+  ],
+  "ca": [
+   "República del Sudan"
+  ],
+  "cs": [
+   "Súdánská republika"
+  ],
+  "de": [
+   "Republik Sudan"
+  ],
+  "en": [
+   "North Sudan",
+   "Republic of Sudan",
+   "Republic of the Sudan",
+   "SUD",
+   "Soudan",
+   "al-Sudan",
+   "as-Sudan",
+   "as-Sūdān",
+   "sd",
+   "the Sudan"
+  ],
+  "eo": [
+   "Nord-Sudano",
+   "Respubliko Sudano",
+   "SD"
+  ],
+  "es": [
+   "República de Sudán"
+  ],
+  "et": [
+   "Sudaani Vabariik"
+  ],
+  "fa": [
+   "سودان شمالی"
+  ],
+  "fi": [
+   "Sudanin tasavalta"
+  ],
+  "fr": [
+   "SD",
+   "la République du Soudan"
+  ],
+  "ga": [
+   "An tSúdáin",
+   "Poblacht na Súdáine"
+  ],
+  "gl": [
+   "República do Sudán"
+  ],
+  "hi": [
+   "उत्तर सूडान"
+  ],
+  "hu": [
+   "Szudáni Köztársaság"
+  ],
+  "it": [
+   "Repubblica del Sudan"
+  ],
+  "ja": [
+   "スーダン共和国"
+  ],
+  "kk": [
+   "Судан Республикасы",
+   "Сұдан"
+  ],
+  "lv": [
+   "Sudānas Republika",
+   "Ziemeļsudāna",
+   "🇸🇩"
+  ],
+  "mt": [
+   "Repubblika tas-Sudan"
+  ],
+  "nb": [
+   "Republikken Sudan"
+  ],
+  "nl": [
+   "Republiek Soedan",
+   "Republiek Sudan",
+   "SD",
+   "SDN",
+   "Sudan"
+  ],
+  "pa": [
+   "ਸੁਡਾਨ"
+  ],
+  "ru": [
+   "Республика Судан"
+  ],
+  "sk": [
+   "Sudánska republika"
+  ],
+  "sv": [
+   "Nordsudan",
+   "Republiken Sudan"
+  ],
+  "uk": [
+   "Республіка Судан"
+  ],
+  "vi": [
+   "Cộng hoà Sudan",
+   "Cộng hòa Sudan"
+  ],
+  "zh": [
+   "苏丹共和国",
+   "蘇丹",
+   "蘇丹共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "سوداني",
+   "سودانية",
+   "سودانيون"
+  ],
+  "bg": [
+   "Суданци"
+  ],
+  "bn": [
+   "সুদানী"
+  ],
+  "ca": [
+   "sudanesa",
+   "sudanès"
+  ],
+  "cy": [
+   "Swdan"
+  ],
+  "en": [
+   "Sudanese"
+  ],
+  "eo": [
+   "Sudanano"
+  ],
+  "fr": [
+   "Soudanais",
+   "Soudanaise"
+  ],
+  "ga": [
+   "Súdánach"
+  ],
+  "he": [
+   "סודאני",
+   "סודאנית"
+  ],
+  "hu": [
+   "szudáni"
+  ],
+  "it": [
+   "sudanese",
+   "sudanesi"
+  ],
+  "pt": [
+   "sudanês"
+  ],
+  "ro": [
+   "sudanez",
+   "sudanezi",
+   "sudaneză"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Khartoem"
+  ],
+  "am": [
+   "ካርቱም"
+  ],
+  "ar": [
+   "الخرطوم"
+  ],
+  "az": [
+   "Xartum"
+  ],
+  "be": [
+   "Хартум"
+  ],
+  "bg": [
+   "Хартум"
+  ],
+  "bn": [
+   "খার্তুম"
+  ],
+  "bo": [
+   "ཁར་ཏུམ།"
+  ],
+  "bs": [
+   "Kartum"
+  ],
+  "ca": [
+   "Khartum"
+  ],
+  "ckb": [
+   "خەرتووم"
+  ],
+  "cs": [
+   "Chartúm"
+  ],
+  "cy": [
+   "Khartoum"
+  ],
+  "da": [
+   "Khartoum"
+  ],
+  "de": [
+   "Chartum"
+  ],
+  "el": [
+   "Χαρτούμ"
+  ],
+  "en": [
+   "Khartoum"
+  ],
+  "eo": [
+   "Kartumo"
+  ],
+  "es": [
+   "Jartum"
+  ],
+  "et": [
+   "Hartum"
+  ],
+  "eu": [
+   "Khartum"
+  ],
+  "fa": [
+   "خارطوم"
+  ],
+  "fi": [
+   "Khartum"
+  ],
+  "fo": [
+   "Khartoum"
+  ],
+  "fr": [
+   "Khartoum"
+  ],
+  "ga": [
+   "Cartúm"
+  ],
+  "gl": [
+   "Khartún"
+  ],
+  "gu": [
+   "ખાર્તૂમ"
+  ],
+  "ha": [
+   "Khartoum"
+  ],
+  "he": [
+   "ח'רטום"
+  ],
+  "hi": [
+   "ख़ार्तूम"
+  ],
+  "hr": [
+   "Khartoum"
+  ],
+  "ht": [
+   "Kartoum"
+  ],
+  "hu": [
+   "Kartúm"
+  ],
+  "hy": [
+   "Խարթում"
+  ],
+  "id": [
+   "Khartoum"
+  ],
+  "is": [
+   "Kartúm"
+  ],
+  "it": [
+   "Khartum"
+  ],
+  "ja": [
+   "ハルツーム"
+  ],
+  "ka": [
+   "ხარტუმი"
+  ],
+  "kk": [
+   "Хартум"
+  ],
+  "km": [
+   "ខាទូម"
+  ],
+  "kn": [
+   "‍ಖಾರ್ಟ್ಯೂಮ್"
+  ],
+  "ko": [
+   "하르툼"
+  ],
+  "ku": [
+   "Xartûm"
+  ],
+  "ky": [
+   "Хартум"
+  ],
+  "lb": [
+   "Khartum"
+  ],
+  "lt": [
+   "Chartumas"
+  ],
+  "lv": [
+   "Hartūma"
+  ],
+  "mg": [
+   "Khartoum"
+  ],
+  "mk": [
+   "Картум"
+  ],
+  "ml": [
+   "ഖാർത്തൂം"
+  ],
+  "mn": [
+   "Хартум"
+  ],
+  "mr": [
+   "खार्टूम"
+  ],
+  "ms": [
+   "Khartoum"
+  ],
+  "mt": [
+   "Khartoum"
+  ],
+  "my": [
+   "ခါတွမ်းမြို့"
+  ],
+  "nb": [
+   "Khartoum"
+  ],
+  "nl": [
+   "Khartoem"
+  ],
+  "om": [
+   "Kaartum"
+  ],
+  "pa": [
+   "ਖ਼ਰਤੂਮ"
+  ],
+  "pl": [
+   "Chartum"
+  ],
+  "ps": [
+   "خرطوم"
+  ],
+  "pt": [
+   "Cartum"
+  ],
+  "qu": [
+   "Khartum"
+  ],
+  "ro": [
+   "Khartoum"
+  ],
+  "ru": [
+   "Хартум"
+  ],
+  "sd": [
+   "خرطوم"
+  ],
+  "si": [
+   "කාටුම්"
+  ],
+  "sk": [
+   "Chartúm"
+  ],
+  "sl": [
+   "Kartum"
+  ],
+  "sn": [
+   "Khartoum"
+  ],
+  "so": [
+   "Khartuum"
+  ],
+  "sq": [
+   "Kartum"
+  ],
+  "sr": [
+   "Картум"
+  ],
+  "sv": [
+   "Khartoum"
+  ],
+  "sw": [
+   "Khartoum"
+  ],
+  "ta": [
+   "கர்த்தூம்"
+  ],
+  "te": [
+   "ఖర్తూం"
+  ],
+  "tg": [
+   "Хартум"
+  ],
+  "th": [
+   "คาร์ทูม"
+  ],
+  "tk": [
+   "Hartum"
+  ],
+  "tl": [
+   "Khartoum"
+  ],
+  "tr": [
+   "Hartum"
+  ],
+  "tt": [
+   "Хартум"
+  ],
+  "ug": [
+   "خارتۇم"
+  ],
+  "uk": [
+   "Хартум"
+  ],
+  "ur": [
+   "خرطوم"
+  ],
+  "uz": [
+   "Xartum"
+  ],
+  "vi": [
+   "Khartoum"
+  ],
+  "yo": [
+   "Khartoum"
+  ],
+  "zh": [
+   "喀土穆"
+  ],
+  "zu": [
+   "i-Khartoum"
+  ]
+ },
+ "region": {
+  "am": [
+   "ስናር"
+  ],
+  "ar": [
+   "الولاية الشمالية",
+   "غرب دارفور",
+   "ولاية البحر الأحمر",
+   "ولاية الجزيرة",
+   "ولاية الخرطوم",
+   "ولاية القضارف",
+   "ولاية النيل الأبيض",
+   "ولاية النيل الأزرق",
+   "ولاية جنوب دارفور",
+   "ولاية جنوب كردفان",
+   "ولاية سنار اقليم النيل الازرق",
+   "ولاية شمال دارفور",
+   "ولاية شمال كردفان",
+   "ولاية كسلا",
+   "ولاية نهر النيل"
+  ],
+  "az": [
+   "Nil vilayəti",
+   "Xartum"
+  ],
+  "be": [
+   "Ніл",
+   "Паўднёвы Дарфур",
+   "Хартум",
+   "Чырвонае Мора"
+  ],
+  "bg": [
+   "Ал Кадариф",
+   "Ал-Джазира",
+   "Бели Нил",
+   "Западен Дарфур",
+   "Касала",
+   "Река Нил",
+   "Северен Дарфур",
+   "Северен Курдуфан",
+   "Северна провинция",
+   "Сенар",
+   "Сини Нил",
+   "Хартум",
+   "Червено море",
+   "Южен Дарфур",
+   "Южен Курдуфан"
+  ],
+  "bn": [
+   "আন-নীল আল-আজরাক",
+   "আল কাদারিফ",
+   "আল জাজিরা",
+   "উত্তর কুর্দফান",
+   "উত্তর দারফুর",
+   "কাসালা",
+   "খার্তুম",
+   "দক্ষিণ কুরদুফান",
+   "দক্ষিণ দারফুর",
+   "নীলনদ",
+   "পশ্চিম দারফুর",
+   "লোহিত সাগর",
+   "সামালিয়াহ্ রাজ্য",
+   "সেনার",
+   "হোয়াইট নিল"
+  ],
+  "ca": [
+   "Estat de Gedarif",
+   "Estat de Kassala",
+   "Estat del Nil Blanc",
+   "Gezira",
+   "Gharb Darfur",
+   "Janob Darfur",
+   "Khartum",
+   "Kordofan del Nord",
+   "Kordofan del Sud",
+   "Nahr an-Nil",
+   "Nil Blau",
+   "Sennar",
+   "Shamal Darfur",
+   "estat de la Mar Roja",
+   "estat del Nord"
+  ],
+  "cs": [
+   "Al Qadarif",
+   "Jižní Kordofán",
+   "Modrý Nil"
+  ],
+  "da": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Blå Nil",
+   "Hvide Nil",
+   "Kassala",
+   "Khartoum",
+   "Nilen",
+   "Norddarfur",
+   "Nordkordofan",
+   "Nordlige Sudan",
+   "Røde Hav",
+   "Sennar",
+   "Syddarfur",
+   "Sydkordofan",
+   "Vestdarfur"
+  ],
+  "de": [
+   "Al-Bahr al-ahmar",
+   "Al-Chartum",
+   "Al-Dschazira",
+   "Al-Qadarif",
+   "An-Nil al-abyad",
+   "An-Nil al-azraq",
+   "Asch-Schamaliyya",
+   "Dschanub Darfur",
+   "Dschanub Kurdufan",
+   "Gharb Darfur",
+   "Kassala",
+   "Nahr an-Nil",
+   "Sannar",
+   "Schamal Darfur",
+   "Schamal Kurdufan"
+  ],
+  "el": [
+   "Αλ Κανταρίφ",
+   "Αλ Τζαζίρα",
+   "Βόρειο Κορντοφάν",
+   "Βόρειο Νταρφούρ",
+   "Δυτικό Νταρφούρ",
+   "Ερυθρά Θάλασσα",
+   "Κάσσαλα",
+   "Κρατίδιο του Νείλου Ποταμού",
+   "Λευκός Νείλος",
+   "Μπλε Νείλος",
+   "Νόρθερν",
+   "Νότιο Κορντοφάν",
+   "Νότιο Νταρφούρ",
+   "Σένναρ",
+   "Χαρτούμ"
+  ],
+  "en": [
+   "Al Qadarif",
+   "Blue Nile State",
+   "Gezira",
+   "Kassala",
+   "Khartoum",
+   "North Darfur",
+   "North Kordofan",
+   "Northern State",
+   "Red Sea",
+   "River Nile",
+   "Sennar",
+   "South Darfur",
+   "South Kordofan",
+   "West Darfur",
+   "White Nile"
+  ],
+  "eo": [
+   "Al Ĝazira",
+   "Blanka Nilo",
+   "Blua Nilo",
+   "Gedaref",
+   "Kassala",
+   "Nilo",
+   "Norda",
+   "Norda Darfuro",
+   "Norda Kurdufano",
+   "Okcidenta Darfuro",
+   "Ruĝa Maro",
+   "Sennar",
+   "Suda Darfuro",
+   "Suda Kurdufano",
+   "Ĥartumo"
+  ],
+  "es": [
+   "Darfur del Norte",
+   "Darfur del Oeste",
+   "Darfur del Sur",
+   "Gadarif",
+   "Gezira",
+   "Jartum",
+   "Kasala",
+   "Kordofán del Norte",
+   "Kordofán del Sur",
+   "Mar Rojo",
+   "Nilo Azul",
+   "Nilo Blanco",
+   "Norte",
+   "Río Nilo",
+   "Sennar"
+  ],
+  "et": [
+   "Al-Baḩr al-Aḩmari provints",
+   "Hartumi provints"
+  ],
+  "eu": [
+   "Iparraldeko estatua"
+  ],
+  "fa": [
+   "استان خارطوم",
+   "استان کسلا",
+   "القضارف",
+   "جزیره",
+   "دارفور جنوبی",
+   "دارفور شمالی",
+   "دارفور غربی",
+   "دریای سرخ",
+   "رود نیل",
+   "سنار",
+   "شمالیه",
+   "نیل آبی",
+   "نیل سفید",
+   "کردفان جنوبی",
+   "کردفان شمالی"
+  ],
+  "fi": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Al-Bahr al-Ahmar",
+   "An-Nil al-Abyad",
+   "An-Nil al-Azraq",
+   "Aš-Šamaliya",
+   "Etelä-Darfur",
+   "Etelä-Kordofan",
+   "Kassala",
+   "Khartoum",
+   "Länsi-Darfur",
+   "Nahr an-Nil",
+   "Pohjois-Darfur",
+   "Pohjois-Kordofan",
+   "Sennar"
+  ],
+  "fr": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Darfour du Nord",
+   "Darfour du Sud",
+   "Darfour-Occidental",
+   "Kassala",
+   "Khartoum",
+   "Kordofan du Nord",
+   "Kordofan du Sud",
+   "Mer Rouge",
+   "Nil",
+   "Nil Blanc",
+   "Nil Bleu",
+   "Sannar",
+   "État du Nord"
+  ],
+  "ga": [
+   "Cartúm"
+  ],
+  "gl": [
+   "Estado do Río Nilo"
+  ],
+  "gu": [
+   "અલ કાદારીફ",
+   "અલ જાઝીરાહ",
+   "કસાલા",
+   "ખાર્ટૂમ",
+   "નોર્થ કુર્દૂફાન",
+   "નોર્થ ડાર્ફુર",
+   "નોર્થન",
+   "બ્લુ નાઇલ",
+   "રિવર નાઇલ",
+   "રેડ સી",
+   "વેસ્ટ ડર્ફર",
+   "વ્હાઇટ નીલ",
+   "સાઉથ કોર્ડોફેન",
+   "સાઉથ ડાર્ફુર",
+   "સેનાર"
+  ],
+  "ha": [
+   "Blue Nile"
+  ],
+  "he": [
+   "א-שימאליה",
+   "אל קדארף",
+   "אל-בחר אל-אחמר",
+   "אל-ג'זירה",
+   "דרום דארפור",
+   "דרום קורדופאן",
+   "הנילוס הכחול",
+   "הנילוס הלבן",
+   "ח'רטום",
+   "כסלא",
+   "מערב סודאן",
+   "נהר הנילוס",
+   "סנאר",
+   "צפון דארפור",
+   "צפון קורדופאן"
+  ],
+  "hi": [
+   "अल कादरीफ",
+   "अल जज़ीरा",
+   "उत्तर कुर्दुफान",
+   "उत्तरी",
+   "उत्तरी दार्फुर",
+   "कसाला",
+   "खार्तूम",
+   "दक्षिण दारफुर",
+   "दक्षिणी कोर्डोफैन",
+   "नील नदी",
+   "पश्चिम दारफुर",
+   "ब्लू नाइल",
+   "लाल सागर",
+   "सफ़ेद नील",
+   "सेनणार"
+  ],
+  "hr": [
+   "Gedaref (vilajet)",
+   "Gezira (vilajet)",
+   "Južni Kordofan",
+   "Nil (vilajet)"
+  ],
+  "hu": [
+   "Dél-Kordofán"
+  ],
+  "hy": [
+   "Խարթում",
+   "Հարավային Դարֆուր",
+   "Հարավային Կորդոֆան"
+  ],
+  "id": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Asy-Syamaliyah",
+   "Darfur Barat",
+   "Darfur Selatan",
+   "Darfur Utara",
+   "Kassala",
+   "Khartum",
+   "Kurdufan Selatan",
+   "Kurdufan Utara",
+   "Laut Merah",
+   "Nil Biru",
+   "Nil Putih",
+   "Sannar",
+   "Sungai Nil"
+  ],
+  "it": [
+   "Cassala",
+   "Darfur Meridionale",
+   "Darfur Occidentale",
+   "Darfur Settentrionale",
+   "Gadaref",
+   "Gezira",
+   "Khartum",
+   "Kordofan Meridionale",
+   "Kordofan Settentrionale",
+   "Mar Rosso",
+   "Nilo",
+   "Nilo Azzurro",
+   "Nilo Bianco",
+   "Nord",
+   "Sennar"
+  ],
+  "ja": [
+   "カッサラ州",
+   "ガダーレフ州",
+   "ジャジーラ州",
+   "センナール州",
+   "ナイル川州",
+   "ハルツーム州",
+   "北コルドファン州",
+   "北ダルフール州",
+   "北部州",
+   "南コルドファン州",
+   "南ダルフール州",
+   "白ナイル州",
+   "紅海州",
+   "西ダルフール州",
+   "青ナイル州"
+  ],
+  "ka": [
+   "ალ-ქადარიფის შტატი",
+   "ალ-ჯაზირის შტატი",
+   "დასავლეთი დარფური",
+   "თეთრი ნილოსის შტატი",
+   "კასალის შტატი",
+   "ნილოსის შტატი",
+   "სამხრეთი დარფური",
+   "სამხრეთი კორდოფანი",
+   "სენარის შტატი",
+   "ჩრდილოეთი დარფური",
+   "ჩრდილოეთი კორდოფანი",
+   "ჩრდილოეთის შტატი",
+   "ცისფერი ნილოსის შტატი",
+   "წითელი ზღვის შტატი",
+   "ხარტუმის შტატი"
+  ],
+  "kk": [
+   "Гедареф қаласы"
+  ],
+  "kn": [
+   "ಅಲ್ ಖದರಿಫ್",
+   "ಅಲ್ ಜಝಿರಾಹ್",
+   "ಉತ್ತರ ಕರ್ಡುಫನ್",
+   "ಉತ್ತರ ಡಾರ್ಫರ್",
+   "ಉತ್ತರದ",
+   "ಕಸ್ಸಲಾ",
+   "ಕೆಂಪು ಸಮುದ್ರ",
+   "ಖಾರ್ಟೌಮ್",
+   "ದಕ್ಷಿಣ ಕೊರ್ಡೊಫಾನ್",
+   "ನೈಲ್ ನದಿ",
+   "ಬ್ಲೂ ನೈಲ್",
+   "ವೆಸ್ಟ್ ಡಾರ್ಫರ್",
+   "ವೈಟ್ ನೈಲ್",
+   "ಸೆನ್ನರ್",
+   "ಸೌತ್ ಡಾರ್ಫರ್"
+  ],
+  "ko": [
+   "나일주",
+   "남다르푸르주",
+   "남쿠르두판주",
+   "백나일주",
+   "북다르푸르주",
+   "북부주",
+   "북쿠르두판주",
+   "서다르푸르주",
+   "센나르주",
+   "알자지라주",
+   "알카다리프주",
+   "청나일주",
+   "카살라주",
+   "하르툼주",
+   "홍해주"
+  ],
+  "lt": [
+   "Baltojo Nilo vilajetas",
+   "Chartumas",
+   "Džezira",
+   "Kadarifas",
+   "Kasala",
+   "Nilo Upės vilajetas",
+   "Pietų Darfūras",
+   "Pietų Kordofanas",
+   "Raudonosios Jūros vilajetas",
+   "Senaras",
+   "Vakarų Darfūras",
+   "Šiaurės Darfūras",
+   "Šiaurės Kordofanas",
+   "Šiaurės vilajetas",
+   "Žydrojo Nilo vilajetas"
+  ],
+  "lv": [
+   "Baltās Nīlas vilājs",
+   "Dienviddārfūra",
+   "Dienvidkordofāna",
+   "Džazīra",
+   "Gadārifa",
+   "Hartūma",
+   "Kasala",
+   "Nīlas vilājs",
+   "Rietumdārfūra",
+   "Sarkanā jūra",
+   "Senara",
+   "Ziemeļdārfūra",
+   "Ziemeļkordofāna",
+   "Ziemeļu vilājs",
+   "Zilās Nīlas vilājs"
+  ],
+  "mr": [
+   "अल कादरीफ",
+   "अल जाजीराह",
+   "कासला",
+   "खार्टूम",
+   "नॉर्थ कुर्दुफान",
+   "नॉर्थ दारफुर",
+   "नॉर्थर्न",
+   "पश्चिम दारफुर",
+   "ब्लू नाईल",
+   "रिव्हर नाईल",
+   "रेड सी",
+   "व्हाईट नील",
+   "साऊथ कॉर्डोफॅन",
+   "साऊथ दारफुर",
+   "सेन्नार"
+  ],
+  "ms": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Asy-Syamaliyah",
+   "Darfur Barat",
+   "Darfur Selatan",
+   "Darfur Utara",
+   "Kassala",
+   "Khartoum",
+   "Kurdufan Selatan",
+   "Kurdufan Utara",
+   "Laut Merah",
+   "Nil Biru",
+   "Nil Putih",
+   "Sennar",
+   "Sungai Nil"
+  ],
+  "nb": [
+   "Al Jazirah",
+   "Al-Qadarif",
+   "An-Nil al-Azraq",
+   "Hvite nil",
+   "Kassala",
+   "Khartoum",
+   "Nil elven",
+   "Nord",
+   "Nord Kurdufan",
+   "Nord-Darfur",
+   "Rød sjøen",
+   "Sennar",
+   "Sør Darfur",
+   "Sør Kordofan",
+   "Vest Dafur"
+  ],
+  "nl": [
+   "Al-Bahr-al-Ahmar",
+   "Al-Jazirah",
+   "Al-Qadarif",
+   "An-Nil-al-Abyad",
+   "An-Nil-al-Azraq",
+   "Ash-Shamaliyah",
+   "Gharb-Darfur",
+   "Janub-Darfur",
+   "Janub-Kordofan",
+   "Kassala",
+   "Khartoem",
+   "Nahr-an-Nil",
+   "Sennar",
+   "Shamal-Darfur",
+   "Shamal-Kordofan"
+  ],
+  "pa": [
+   "ਕੱਸਾਲਾ ਸੂਬਾ",
+   "ਖ਼ਰਤੂਮ ਸੂਬਾ",
+   "ਨੀਲਾ ਨੀਲ ਸੂਬਾ"
+  ],
+  "pl": [
+   "Al-Dżazira",
+   "Al-Kadarif",
+   "Chartum",
+   "Darfur Południowy",
+   "Darfur Północny",
+   "Darfur Zachodni",
+   "Kassala",
+   "Kordofan Południowy",
+   "Kordofan Północny",
+   "Nil",
+   "Nil Biały",
+   "Nil Błękitny",
+   "Prowincja Morza Czerwonego",
+   "Prowincja Północna",
+   "Sannar"
+  ],
+  "pt": [
+   "Al Jazirah",
+   "Cartum",
+   "Cordofão do Norte",
+   "Cordofão do Sul",
+   "Darfur Ocidental",
+   "Darfur do Norte",
+   "Darfur do Sul",
+   "Estado do Norte",
+   "Gadarife",
+   "Kassala",
+   "Mar Vermelho",
+   "Nilo Azul",
+   "Nilo Branco",
+   "Rio Nilo",
+   "Sennar"
+  ],
+  "ro": [
+   "Kassala",
+   "Statul Al Jazirah",
+   "Statul Darfur de Nord",
+   "Statul Darfur de Sud",
+   "Statul Darfur de Vest",
+   "Statul Gedarif",
+   "Statul Khartoum",
+   "Statul Kordofan de Nord",
+   "Statul Kordofan de Sud",
+   "Statul Marea Roșie",
+   "Statul Nilul Alb",
+   "Statul Nilul Albastru",
+   "Statul Râul Nil",
+   "Statul Sennar",
+   "Statul de Nord"
+  ],
+  "ru": [
+   "Белый Нил",
+   "Гедареф",
+   "Голубой Нил",
+   "Западный Дарфур",
+   "Кассала",
+   "Красное Море",
+   "Нил",
+   "Северная провинция",
+   "Северный Дарфур",
+   "Северный Кордофан",
+   "Сеннар",
+   "Хартум",
+   "Эль-Гезира",
+   "Южный Дарфур",
+   "Южный Кордофан"
+  ],
+  "si": [
+   "අල් කඩරිෆ්",
+   "අල් ජසීරා",
+   "උතුරු කුර්දුෆාන්",
+   "උතුරු ඩාර්ෆුර්",
+   "කස්සලා",
+   "කාර්ටෝඋම්",
+   "දකුණු කොර්ඩෝෆාන්",
+   "දකුණු ඩාර්ෆුර්",
+   "නයිල් ගංගාව",
+   "නිල් නයිල්",
+   "නොදර්න්",
+   "බටහිර ඩාර්ෆුර්",
+   "රතු මුහුද",
+   "සුදු නයිල්",
+   "සෙන්නර්"
+  ],
+  "sk": [
+   "Chartúm",
+   "Níl"
+  ],
+  "sl": [
+   "Al Qadarif",
+   "Gezira",
+   "Južni Kordofan",
+   "Kartum",
+   "Kassala",
+   "Rdeče morje",
+   "Severna država",
+   "Severni Darfur",
+   "Severni Kordofan",
+   "Zahodni Darfur"
+  ],
+  "sr": [
+   "Јужни Дарфур",
+   "Јужни Кордофан",
+   "Западни Дарфур",
+   "Плави Нил",
+   "Северни Дарфур"
+  ],
+  "sv": [
+   "Al-Bahr al-Ahmar",
+   "Al-Qadarif",
+   "An-Nil al-Abyad",
+   "An-Nil al-Azraq",
+   "Gharb Darfur",
+   "Janub Darfur",
+   "Janub Kurdufan",
+   "Kassala",
+   "Khartoum",
+   "Nahr an-Nil",
+   "Sennar",
+   "Shamal Darfur",
+   "Shamal Kurdufan",
+   "al-Jazira",
+   "ash-Shamaliyya"
+  ],
+  "sw": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Bahari ya Shamu",
+   "Bluu Nile",
+   "Kaskazini",
+   "Kaskazini Darfur",
+   "Kaskazini Kurdufan",
+   "Kassala",
+   "Khartoum",
+   "Kusini Darfur",
+   "Kusini Kurdufan",
+   "Magharibi Darfur",
+   "Mto Nile",
+   "Nile nyeupe",
+   "Sennar"
+  ],
+  "ta": [
+   "அல் கிடரிப்பி",
+   "அல் ஜஸீரா",
+   "கஸ்ஸலா",
+   "கார்டூம்",
+   "சென்னார்",
+   "தெற்கு கோர்டோபான்",
+   "தெற்கு டார்பர்",
+   "ப்ளூ நில",
+   "மேற்கு டார்பர்",
+   "ரிவேர் நில்",
+   "ரெட் ஸீ",
+   "வடக்கு",
+   "வடக்கு குர்துபான்",
+   "வடக்கு டார்பர்",
+   "வைட் நிலே"
+  ],
+  "te": [
+   "అల్ ఖడారిఫ్",
+   "అల్ జజీరా",
+   "ఉత్తర",
+   "ఉత్తర డార్ఫూర్",
+   "ఉత్తరం కుర్దుఫాన్",
+   "ఎర్ర సముద్రం",
+   "కస్సాలా",
+   "ఖార్టోమ్",
+   "దక్షిణ కోర్డోఫాన్",
+   "దక్షిణ డార్ఫుర్",
+   "పశ్చిమ డార్ఫూర్",
+   "బ్లూ నైల్",
+   "రివర్ నైల్",
+   "వైట్ నైల్",
+   "సెన్నార్"
+  ],
+  "tg": [
+   "Наҳр-ан-Нил",
+   "Хартум"
+  ],
+  "th": [
+   "รัฐกัสซะลา",
+   "รัฐคาร์ทูม",
+   "รัฐฆ็อรบ์ดารฟูร",
+   "รัฐชะมาลกุรดุฟาน",
+   "รัฐชะมาลดารฟูร",
+   "รัฐซินนาร",
+   "รัฐญะนูบกุรดุฟาน",
+   "รัฐญะนูบดารฟูร",
+   "รัฐนะฮ์รุนนีล",
+   "รัฐอัชชะมาลียะฮ์",
+   "รัฐอันนีลุลอัซร็อก",
+   "รัฐอันนีลุลอับยัฎ",
+   "รัฐอัลญะซีเราะฮ์",
+   "รัฐอัลบะห์รุลอะห์มัร",
+   "รัฐอัลเกาะฎอริฟ"
+  ],
+  "tr": [
+   "Batı Darfur",
+   "Beyaz Nil Eyaleti",
+   "El Cezire Eyaleti",
+   "El Kadarif Eyaleti",
+   "Güney Darfur",
+   "Güney Kordofan",
+   "Hartum Eyaleti",
+   "Kassala Eyaleti",
+   "Kuzey Darfur",
+   "Kuzey Eyaleti",
+   "Kuzey Kordofan",
+   "Kızıl Deniz Eyaleti",
+   "Mavi Nil Eyaleti",
+   "Nil Nehri Eyaleti",
+   "Sennar Eyaleti"
+  ],
+  "tt": [
+   "Ак Нил",
+   "Зәңгәр Нил",
+   "Кызыл Диңгез",
+   "Көнбатыш Дарфур",
+   "Көньяк Дарфур",
+   "Көньяк Кордофан",
+   "Төньяк Дарфур",
+   "Төньяк Кордофан",
+   "Төньяк штат"
+  ],
+  "uk": [
+   "Блакитний Ніл",
+   "Білий Ніл",
+   "Гедареф",
+   "Ель-Гезіра",
+   "Західний Дарфур",
+   "Кассала",
+   "Ніл",
+   "Південний Дарфур",
+   "Південний Кордофан",
+   "Північний Дарфур",
+   "Північний Кордофан",
+   "Північний штат",
+   "Сеннар",
+   "Хартум",
+   "Червоне море"
+  ],
+  "ur": [
+   "الجزیرہ",
+   "القضارف",
+   "بحیرہ احمر",
+   "جنوبی دارفور",
+   "جنوبی کردفان",
+   "خرطوم",
+   "دریائے نیل",
+   "سنار",
+   "شمالی",
+   "شمالی دارفور",
+   "شمالی کردفان",
+   "مغربی دارفور",
+   "نیل ابیض",
+   "نیل ازرق",
+   "کسلا"
+  ],
+  "vi": [
+   "Al Jazirah",
+   "Al Qadarif",
+   "Bang West Darfur",
+   "Biển Đỏ",
+   "Bắc Darfur",
+   "Bắc Kurdufan",
+   "Kassala",
+   "Khartoum",
+   "Khu vực Phía Bắc",
+   "Nam Darfur",
+   "Nam Kordofan",
+   "Nin Trắng",
+   "Nin Xanh",
+   "Sennar",
+   "Sông Nin"
+  ],
+  "zh": [
+   "傑濟拉州",
+   "加达里夫州",
+   "加達里夫州",
+   "北方州",
+   "北科尔多凡州",
+   "北科爾多凡州",
+   "北达尔富尔州",
+   "北達爾富爾州",
+   "北部州",
+   "南科尔多凡州",
+   "南科爾多凡州",
+   "南达尔富尔州",
+   "南達爾富爾州",
+   "卡萨拉州",
+   "卡薩拉州",
+   "喀土穆州",
+   "尼罗州",
+   "尼羅州",
+   "杰济拉州",
+   "森納爾州",
+   "森纳尔州",
+   "白尼罗州",
+   "白尼羅州",
+   "紅海州",
+   "红海州",
+   "西达尔富尔州",
+   "西達爾富爾州",
+   "青尼罗州",
+   "青尼羅州"
+  ],
+  "zu": [
+   "Al Qadarif",
+   "Blue Nile",
+   "Gezira",
+   "Kassala",
+   "Khartoum",
+   "North Darfur",
+   "North Kordofan",
+   "Northern (isifundazwe), Sudan",
+   "Red Sea",
+   "River Nile",
+   "Sennar",
+   "South Darfur",
+   "South Kordofan",
+   "West Darfur",
+   "White Nile"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bahri",
+   "Khartoem",
+   "Omdoerman"
+  ],
+  "am": [
+   "ካርቱም"
+  ],
+  "ar": [
+   "أبو حمد",
+   "أم درمان",
+   "أم روابة",
+   "الأبيض",
+   "الباوقة",
+   "الخرطوم",
+   "الخرطوم بحري",
+   "الرهد",
+   "الفاشر",
+   "القضارف",
+   "المناقل",
+   "بورتسودان",
+   "زالنجي",
+   "سواكن",
+   "عطبرة",
+   "كبكابية",
+   "كتم",
+   "كسلا",
+   "كوستي",
+   "مليط",
+   "نيالا"
+  ],
+  "az": [
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Xartum",
+   "Əl-Faşər",
+   "Əl-Ubeyd"
+  ],
+  "be": [
+   "Амдурман",
+   "Гедарэф",
+   "Касала",
+   "Косты",
+   "Ньяла",
+   "Паўночны Хартум",
+   "Порт-Судан",
+   "Хартум"
+  ],
+  "bg": [
+   "Гедареф",
+   "Залингеи",
+   "Обейд",
+   "Омдурман",
+   "Порт Судан",
+   "Хартум"
+  ],
+  "bn": [
+   "আটবারা",
+   "আবু হামাদ",
+   "আল কাদেরি",
+   "আল ফাশির",
+   "আল-উবাইঈদ",
+   "ওমডুরম্যান",
+   "কস্টি",
+   "কা্সালা",
+   "কুতুম",
+   "খার্তুম",
+   "জালিঞ্জেই",
+   "নায়ালাা",
+   "পোর্ট সুদান",
+   "সাকিন"
+  ],
+  "bo": [
+   "ཁར་ཏུམ།"
+  ],
+  "bs": [
+   "Kartum"
+  ],
+  "ca": [
+   "Abu Hamed",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbara",
+   "Gedarif",
+   "Kassala",
+   "Khartum",
+   "Khartum Nord",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin"
+  ],
+  "ckb": [
+   "خەرتووم"
+  ],
+  "cs": [
+   "Al-Qadarif",
+   "Al-Ubayyid",
+   "Atbara",
+   "Chartúm",
+   "Chartúm Bahrí",
+   "Fášir",
+   "Kassala",
+   "Nyala",
+   "Omdurmán",
+   "Port Sudan",
+   "Suakin"
+  ],
+  "cy": [
+   "El-Obeid",
+   "Khartoum"
+  ],
+  "da": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbara",
+   "Kassala",
+   "Khartoum",
+   "Kusti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Zalingei"
+  ],
+  "de": [
+   "Abu Hamad",
+   "Al-Chartum Bahri",
+   "Al-Faschir",
+   "Al-Qadarif",
+   "Al-Ubayyid",
+   "Atbara",
+   "Bur Sudan",
+   "Chartum",
+   "Kabkabiya",
+   "Kassala",
+   "Kusti",
+   "Kutum",
+   "Melit",
+   "Nyala",
+   "Omdurman",
+   "Sawakin",
+   "Umm Rawāba",
+   "Zalindschi",
+   "al-Managil",
+   "ar-Rahad"
+  ],
+  "el": [
+   "Όμντουρμαν",
+   "Αλ Κανταρίφ",
+   "Αλ Ουμπαΐντ",
+   "Αλ-Φασίρ",
+   "Αμπού Χαμάντ",
+   "Ατμπάρα",
+   "Ζάλινγκεϊ",
+   "Κάσσαλα",
+   "Κουτούμ",
+   "Κόστι",
+   "Νιάλα",
+   "Πορτ-Σουδάν",
+   "Σουακίν",
+   "Χαρτούμ"
+  ],
+  "en": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "AlBauga",
+   "Ar Rahad",
+   "Atbarah",
+   "El Manaqil",
+   "El-Obeid",
+   "Kassala",
+   "Kebkabiya",
+   "Khartoum",
+   "Khartoum North",
+   "Kosti",
+   "Kutum",
+   "Mellit",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Umm Ruwaba",
+   "Zalingei"
+  ],
+  "eo": [
+   "Abu-Hamado",
+   "Al Faŝir",
+   "Al Managil",
+   "Atbarah",
+   "El Obeid",
+   "Gedaref",
+   "Kartumo",
+   "Kassala",
+   "Kosti",
+   "Njalo",
+   "Norda Ĥartumo",
+   "Omdurman",
+   "Sudanhavenurbo"
+  ],
+  "es": [
+   "Abu Hamad",
+   "Atbara",
+   "El Fasher",
+   "El Obeid",
+   "Er Rahad",
+   "Gadarif",
+   "Jartum",
+   "Jartum Norte",
+   "Kasala",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurmán",
+   "Puerto Sudán",
+   "Suakin",
+   "Umm Ruwaba"
+  ],
+  "et": [
+   "Al-Fāshir",
+   "Al-Qaḑārif",
+   "Al-Ubayyiḑ",
+   "Hartum",
+   "Kassalā",
+   "Kūstī",
+   "Nyala",
+   "Port Sudan",
+   "Põhja-Hartum",
+   "Umm Durmān",
+   "‘Aţbarah"
+  ],
+  "eu": [
+   "Al-Fashir",
+   "Al-Qadarif",
+   "Al-Ubayyid",
+   "Ipar Khartum",
+   "Kassala",
+   "Khartum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan"
+  ],
+  "fa": [
+   "ابو حامد",
+   "الابیض",
+   "الرهد",
+   "الفاشر",
+   "القضارف",
+   "المناقل",
+   "ام درمان",
+   "ام روابه",
+   "بور سودان",
+   "خارطوم",
+   "خارطوم بحری",
+   "زالنجی",
+   "سواکن",
+   "شهرستان کبکابیا",
+   "عطبره",
+   "نیاله",
+   "کتم",
+   "کسلا",
+   "کوستی"
+  ],
+  "fi": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Atbara",
+   "Chabahar",
+   "El Obeid",
+   "Kassala",
+   "Khartum",
+   "Kosti",
+   "Kutum",
+   "Omdurman",
+   "Pohjois-Khartum",
+   "Port Sudan",
+   "Suakin",
+   "Zalingei"
+  ],
+  "fo": [
+   "Khartoum"
+  ],
+  "fr": [
+   "Abu Hamad",
+   "Al-Qadarif",
+   "Atbara",
+   "Bahri",
+   "El Fasher",
+   "El Obeid",
+   "Kassala",
+   "Kebkabiya",
+   "Khartoum",
+   "Kosti",
+   "Kutum",
+   "Mellit",
+   "Nyala",
+   "Omdourman",
+   "Port-Soudan",
+   "Suakin",
+   "Zalingei"
+  ],
+  "ga": [
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbarah",
+   "Cartúm",
+   "Cartúm Thuaidh",
+   "Kassala",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Zalingei"
+  ],
+  "gl": [
+   "Atbara",
+   "El Obeid",
+   "Khartún"
+  ],
+  "gu": [
+   "અબુ હમદ",
+   "અલ કાદરીફ",
+   "અલ-ઉબાયિદ",
+   "અલ-ફાશીર",
+   "એટબારાહ",
+   "ઓમ્દુર્મમાન",
+   "કાસલા",
+   "કુતુમ",
+   "કોસ્ટી",
+   "ખાર્તૂમ",
+   "ઝેલિંગે",
+   "ન્યાલા",
+   "પોર્ટ સુદાન",
+   "સુકિન"
+  ],
+  "ha": [
+   "Atbara",
+   "Khartoum",
+   "Khartoum ta Arewa",
+   "Omdurman",
+   "Tashar jiragen ruwa ta Sudan"
+  ],
+  "he": [
+   "אומדורמאן",
+   "אטברה",
+   "אל-אבייד",
+   "אל-קדריף",
+   "זלינגיי",
+   "ח'רטום",
+   "כסלא",
+   "ניאלה",
+   "סואכין",
+   "פאשיר",
+   "פורט סודאן",
+   "צפון ח'רטום",
+   "קוטום"
+  ],
+  "hi": [
+   "अटबारह",
+   "अबू हमद",
+   "अर-रहाद",
+   "अल ओबेद",
+   "अल क़दरीफ",
+   "अल-फशीर",
+   "अल-मनाक़िल",
+   "आमदुर्मेन",
+   "उम्म रुवाबा",
+   "कसाला",
+   "कुटम",
+   "केबकाबिया",
+   "कोस्ती",
+   "ख़ार्तूम",
+   "खार्तूम नॉर्थ",
+   "ज़िलेन्गे",
+   "नियाला",
+   "पोर्ट सूडान",
+   "मेलित",
+   "सुआकीं"
+  ],
+  "hr": [
+   "Gedaref",
+   "Khartoum",
+   "Kosti (grad)",
+   "Omdurman",
+   "Port Sudan",
+   "Zalingej"
+  ],
+  "ht": [
+   "Kartoum"
+  ],
+  "hu": [
+   "Al Fashir",
+   "El-Obeid",
+   "Kartúm",
+   "Kaszala",
+   "Kuszti",
+   "Nyala",
+   "Omdurmán",
+   "Port Szudán",
+   "Észak-Kartúm"
+  ],
+  "hy": [
+   "Գեդարեֆ",
+   "Էլ Օբեյդ",
+   "Էլ Ֆաշիր",
+   "Խարթում",
+   "Կասալա",
+   "Հյուսիսային Խարթում",
+   "Նյալա",
+   "Պորտ Սուդան",
+   "Սուակին",
+   "Օմդուրման"
+  ],
+  "id": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbarah",
+   "Kassala",
+   "Khartoum",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Zalingei"
+  ],
+  "is": [
+   "Kartúm"
+  ],
+  "it": [
+   "Abu Hamad",
+   "Al Khartum Bahrī",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbara",
+   "Cassala",
+   "Gadaref",
+   "Khartum",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Porto Sudan",
+   "Suakin",
+   "Umm Ruwaba",
+   "Zalingei"
+  ],
+  "ja": [
+   "アトバラ",
+   "アブー・ハマド",
+   "アル・ハルツーム・バフリ",
+   "エル＝ファーシル",
+   "オベイド",
+   "オムドゥルマン",
+   "カッサラ",
+   "カブカビヤ",
+   "ガダーレフ",
+   "クトゥム",
+   "コスティー",
+   "ザリンゲイ",
+   "スアキン",
+   "ニャラ",
+   "ハルツーム",
+   "ポートスーダン"
+  ],
+  "ka": [
+   "ომდურმანი",
+   "ჩრდილოეთი ხარტუმი",
+   "ხარტუმი"
+  ],
+  "kk": [
+   "Омдурман қаласы",
+   "Порт-Судан",
+   "Солтүстік Хартум",
+   "Суакин қаласы",
+   "Хартум"
+  ],
+  "km": [
+   "ខាទូម"
+  ],
+  "kn": [
+   "ಅಟ್ಬರಾಹ್",
+   "ಅಬು ಹಮಾದ್",
+   "ಅಲ್ ಖದರಿಫ್",
+   "ಅಲ್-ಉಬಯಿದ್ದ್",
+   "ಅಲ್-ಫಾಶಿರ್",
+   "ಓಮ್ದುರ್ಮನ್",
+   "ಕಸ್ಸಲಾ",
+   "ಕುತುಮ್",
+   "ಕೊಸ್ಟಿ",
+   "ಝಲಿಂಗೈ",
+   "ನೈಲಾ",
+   "ಪೋರ್ಟ್ ಸುಡಾನ್",
+   "ಸುವಾಕಿನ್",
+   "‍ಖಾರ್ಟ್ಯೂಮ್"
+  ],
+  "ko": [
+   "니알라",
+   "북하르툼",
+   "수아킨",
+   "아브리",
+   "아트바라",
+   "알 카다리프",
+   "알파시르",
+   "엘오베이드",
+   "옴두르만",
+   "잘링게이",
+   "카살라",
+   "코스티",
+   "쿠툼",
+   "포트수단",
+   "하르툼"
+  ],
+  "ku": [
+   "Xartûm"
+  ],
+  "ky": [
+   "Омдурман",
+   "Хартум"
+  ],
+  "lb": [
+   "Al-Ubayyid",
+   "Khartum"
+  ],
+  "lt": [
+   "Abu Hamdas",
+   "Al Kadarifas",
+   "Atbara",
+   "Chartumas",
+   "Faširas",
+   "Kasala",
+   "Kustis",
+   "Kutumas",
+   "Njala",
+   "Obeidas",
+   "Omdurmanas",
+   "Port Sudanas",
+   "Suakinas",
+   "Zalingėjus",
+   "Šiaurės Chartumas"
+  ],
+  "lv": [
+   "Abu Hamda",
+   "Atbara",
+   "Elobeida",
+   "Fašira",
+   "Gadārifa",
+   "Hartūma",
+   "Kasala",
+   "Kutuma",
+   "Kūstī",
+   "Njala",
+   "Omdurmāna",
+   "Portsudāna",
+   "Suakina",
+   "Zalingeja"
+  ],
+  "mg": [
+   "Khartoum"
+  ],
+  "mk": [
+   "Картум"
+  ],
+  "ml": [
+   "ഖാർത്തൂം"
+  ],
+  "mn": [
+   "Хартум"
+  ],
+  "mr": [
+   "अटबारह",
+   "अबू हमद",
+   "अल कादरीफ",
+   "अल-उबेयिड",
+   "अल-फाशीर",
+   "ओंदुर्मान",
+   "कासला",
+   "कुतुम",
+   "कोस्टी",
+   "खार्टूम",
+   "झालींगेय",
+   "न्याला",
+   "पोर्ट सूडान",
+   "सुकिन"
+  ],
+  "ms": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Atbarah",
+   "El-Obeid",
+   "Kassala",
+   "Khartoum",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Zalingei"
+  ],
+  "mt": [
+   "El Obeid",
+   "Khartoum"
+  ],
+  "my": [
+   "ခါတွမ်းမြို့"
+  ],
+  "nb": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbara",
+   "Kassala",
+   "Khartoum",
+   "Khartoum North",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Port Sudan",
+   "Suakin",
+   "Umm Durmān",
+   "Zalingei"
+  ],
+  "nl": [
+   "Abu Hamad",
+   "Al Manāqil",
+   "Al-Fashir",
+   "Al-Qadarif",
+   "Ar Rahad",
+   "Atbarah",
+   "El Obeid",
+   "Kassala",
+   "Khartoem",
+   "Khartoem-Noord",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Sawakin",
+   "Umm Ruwaba",
+   "Zalingei"
+  ],
+  "om": [
+   "Kaartum"
+  ],
+  "pa": [
+   "ਅਮ ਦਰਮਾਨ",
+   "ਖ਼ਰਤੂਮ",
+   "ਬਹਿਰੀ ਖ਼ਰਤੂਮ"
+  ],
+  "pl": [
+   "Abu Hamad",
+   "Al-Faszir",
+   "Al-Kadarif",
+   "Al-Manakil",
+   "Al-Ubajid",
+   "Ar-Rahad",
+   "Atbara",
+   "Chartum",
+   "Chartum Północny",
+   "Kabkabijja",
+   "Kassala",
+   "Kusti",
+   "Kutum",
+   "Millit",
+   "Nijala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Umm Ruwaba",
+   "Zalinje"
+  ],
+  "ps": [
+   "ام درمان",
+   "خرطوم"
+  ],
+  "pt": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbara",
+   "Cartum",
+   "Cartum do Norte",
+   "Kassala",
+   "Kosti",
+   "Kutum",
+   "Niala",
+   "Omdurman",
+   "Porto Sudão",
+   "Suaquém",
+   "Zalingei"
+  ],
+  "qu": [
+   "Al-Ubayyid",
+   "Khartum"
+  ],
+  "ro": [
+   "Al Fashir",
+   "Al Qadarif",
+   "Al Ubayyid",
+   "Atbara",
+   "Kassala",
+   "Khartoum",
+   "Khartoum Nord",
+   "Kusti",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin"
+  ],
+  "ru": [
+   "Абу-Хамад",
+   "Атбара",
+   "Гедареф",
+   "Залингей",
+   "Кабкабия",
+   "Кассала",
+   "Кости",
+   "Кутум",
+   "Меллит",
+   "Ньяла",
+   "Омдурман",
+   "Порт-Судан",
+   "Северный Хартум",
+   "Суакин",
+   "Умм-Руваба",
+   "Хартум",
+   "Эль-Менакил",
+   "Эль-Обейд",
+   "Эль-Фашир",
+   "Эр-Рахад"
+  ],
+  "sd": [
+   "خرطوم"
+  ],
+  "si": [
+   "අබු හමාඩ්",
+   "අල කදරිෆ්",
+   "අල් -ෆශිර්",
+   "අල් උබෙයිඩ්",
+   "ඇට්බරා",
+   "එන්යලා",
+   "ඕම්ඩර්මාන්",
+   "කස්සලා",
+   "කාටුම්",
+   "කුටුම්",
+   "කෝස්ටි සුඩානය",
+   "පොර්ට් සුඩාන්",
+   "සලින්ගෙයි",
+   "සුඅකින්"
+  ],
+  "sk": [
+   "Chartúm",
+   "Umm Durmán"
+  ],
+  "sl": [
+   "Al Fašir",
+   "Al Qadarif",
+   "El Obeid",
+   "Kartum",
+   "Kassala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin"
+  ],
+  "sn": [
+   "Khartoum"
+  ],
+  "so": [
+   "Khartuum",
+   "Omdurman",
+   "Port Sudan"
+  ],
+  "sq": [
+   "Kartum"
+  ],
+  "sr": [
+   "Атбара",
+   "Ел Обеид",
+   "Картум",
+   "Омдурман",
+   "Порт Судан"
+  ],
+  "sv": [
+   "Abu Hamad",
+   "Al-Fashir",
+   "Al-Qadarif",
+   "Al-Ubayyid",
+   "Atbara",
+   "Kassala",
+   "Khartoum",
+   "Kosti",
+   "Kutum",
+   "Norra Khartoum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Sawakin",
+   "Zalingei"
+  ],
+  "sw": [
+   "Al Fashir",
+   "Al Manaqil",
+   "Atbara",
+   "Bahri",
+   "El Gadarif",
+   "El Obeid",
+   "Er Rahad",
+   "Kasala",
+   "Khartoum",
+   "Kusti",
+   "Nyala, Sudan",
+   "Omdurman",
+   "Port Sudan",
+   "Ruaba",
+   "Suakin",
+   "Zalingei"
+  ],
+  "ta": [
+   "அட்பாரா",
+   "அபு ஹம்மாத்",
+   "அல் கடரிப்",
+   "அல்-உபாயிட்",
+   "அல்-பாஷிர்",
+   "ஓமத்துர்மன்",
+   "கர்த்தூம்",
+   "கஸ்ஸலா",
+   "கூடும்",
+   "கோஸ்டி",
+   "சாலிங்ச்சி",
+   "சுவாகின்",
+   "ஞால",
+   "போர்ட் சூடான்"
+  ],
+  "te": [
+   "అట్బార్",
+   "అబూ హమాద్",
+   "అల్-ఉబయ్యిద్",
+   "ఆమ్దుర్మన్",
+   "ఆల్ ఖదీర్",
+   "ఆల్-ఫాషిర్",
+   "కస్సాలా",
+   "కుటుం",
+   "కోస్తి",
+   "ఖర్తూం",
+   "జైలింగే",
+   "న్యాలా",
+   "పోర్ట్ సుడాన్",
+   "సౌకిన్"
+  ],
+  "tg": [
+   "Ал-Убайид",
+   "Амдурмон",
+   "Атбара",
+   "Гедареф",
+   "Кассала",
+   "Нялам",
+   "Порт-Судон",
+   "Хартум",
+   "Эл-Фошир"
+  ],
+  "th": [
+   "กัสซะลา",
+   "คาร์ทูม",
+   "คูทัม",
+   "ซัวคิน",
+   "ซาลินญัย",
+   "นิยาลา",
+   "พอร์ตซูดาน",
+   "อบู ฮาหมัด",
+   "ออมเดอร์มาน",
+   "อัตบาร่า",
+   "อัลฟาชิร",
+   "อัลอับยัฎ",
+   "อัลเกาะฎอริฟ",
+   "โคสติ, ซูดาน"
+  ],
+  "tk": [
+   "Hartum"
+  ],
+  "tl": [
+   "Khartoum"
+  ],
+  "tr": [
+   "Abu Hamad",
+   "Al-Fashir",
+   "Atbarah",
+   "El Gadarif",
+   "El Ubeyd",
+   "Hartum",
+   "Kesela",
+   "Kosti",
+   "Kutum",
+   "Kuzey Hartum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Sevakin",
+   "Zalingei"
+  ],
+  "tt": [
+   "Төньяк Хартум",
+   "Хартум"
+  ],
+  "ug": [
+   "خارتۇم"
+  ],
+  "uk": [
+   "Абу-Гамад",
+   "Атбара",
+   "Гедареф",
+   "Ель-Обейд",
+   "Ель-Фашир",
+   "Залінгей",
+   "Кассала",
+   "Кості",
+   "Кутум",
+   "Ньяла",
+   "Омдурман",
+   "Порт-Судан",
+   "Північний Хартум",
+   "Суакін",
+   "Хартум"
+  ],
+  "ur": [
+   "ابو حمد",
+   "الابیض",
+   "الفاشر",
+   "القضارف",
+   "ام درمان",
+   "خرطوم",
+   "خرطوم بحری",
+   "زالینجیی",
+   "سواکین",
+   "عطبرہ",
+   "نیالا",
+   "پورٹ سوڈان",
+   "کسلا",
+   "کوتوم",
+   "کوستی"
+  ],
+  "uz": [
+   "Omdurman",
+   "Port-sudan",
+   "Xartum"
+  ],
+  "vi": [
+   "Abu Hamad",
+   "Al Qadarif",
+   "Al-Fashir",
+   "Al-Ubayyid",
+   "Atbarah",
+   "Kassala",
+   "Khartoum",
+   "Kosti",
+   "Kutum",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Umm Ruwaba",
+   "Zalingei"
+  ],
+  "yo": [
+   "Khartoum"
+  ],
+  "zh": [
+   "加达里夫",
+   "北喀土穆",
+   "卡薩拉",
+   "喀土穆",
+   "尼亚拉",
+   "尼亞拉",
+   "库特姆",
+   "恩图曼",
+   "恩圖曼",
+   "扎林盖",
+   "欧拜伊德",
+   "歐拜伊德",
+   "法希尔",
+   "法希爾",
+   "科斯提",
+   "苏丹港",
+   "萨瓦金",
+   "蘇丹港",
+   "阿布哈迈德",
+   "阿布哈马德",
+   "阿特巴拉"
+  ],
+  "zu": [
+   "Al-Fashir",
+   "Atbara",
+   "El-Gadarif",
+   "El-Obeid",
+   "Er Rahad",
+   "Kassala",
+   "Khartoum North",
+   "Kosti",
+   "Mellit District",
+   "Nyala",
+   "Omdurman",
+   "Port Sudan",
+   "Suakin",
+   "Umm Ruwaba",
+   "Zalingei",
+   "i-Khartoum"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "المجلس التشريعي السوداني",
+   "بنك السودان المركزي"
+  ],
+  "ca": [
+   "Banc Central del Sudan",
+   "Parlament del Sudan"
+  ],
+  "cy": [
+   "Corff Deddfu Genedlaethol"
+  ],
+  "de": [
+   "Parlament des Sudans",
+   "Zentralbank von Sudan"
+  ],
+  "en": [
+   "Bank of Sudan",
+   "National Legislature"
+  ],
+  "eo": [
+   "Banko de Sudano",
+   "Parlamento de Sudano"
+  ],
+  "es": [
+   "Banco Central de Sudán",
+   "Legislatura Nacional de Sudán"
+  ],
+  "eu": [
+   "Sudango Legegintza Nazionala"
+  ],
+  "fr": [
+   "Banque centrale du Soudan",
+   "Législature nationale"
+  ],
+  "ga": [
+   "Banc na Súdáine"
+  ],
+  "he": [
+   "בית המחוקקים הלאומי",
+   "הבנק של סודאן"
+  ],
+  "hy": [
+   "Սուդանի կենտրոնական բանկ"
+  ],
+  "it": [
+   "Banca centrale del Sudan"
+  ],
+  "ja": [
+   "スーダンの国会",
+   "スーダン銀行"
+  ],
+  "ko": [
+   "수단은행"
+  ],
+  "ms": [
+   "Badan Perundangan Kebangsaan (Sudan)"
+  ],
+  "nb": [
+   "Sudans bank"
+  ],
+  "nl": [
+   "Nationale Legislatuur van Soedan"
+  ],
+  "pl": [
+   "Centralny Bank Sudanu",
+   "Legislatura Narodowa"
+  ],
+  "ro": [
+   "Banca Centrală a Sudanului"
+  ],
+  "ru": [
+   "Национальное законодательное собрание Судана",
+   "Центральный банк Судана"
+  ],
+  "sk": [
+   "Sudánska banka"
+  ],
+  "sr": [
+   "Банка Судана"
+  ],
+  "tr": [
+   "Ulusal Yasama"
+  ],
+  "tt": [
+   "Судан милли канунбирү җыелышы",
+   "Судан үзәк банкы"
+  ],
+  "vi": [
+   "Ngân hàng Trung ương Sudan"
+  ],
+  "zh": [
+   "苏丹国会",
+   "苏丹银行"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "عبد الفتاح البرهان",
+   "عبد الله حمدوك"
+  ],
+  "az": [
+   "Əbdül Fateh Əl-Burhan"
+  ],
+  "be": [
+   "Абдала Хамдок",
+   "Абдэль Фатах аль-Бурхан"
+  ],
+  "bn": [
+   "আবদাল্লা হামদোক",
+   "আবদেল ফাত্তাহ আল-বুরহান"
+  ],
+  "ca": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "ckb": [
+   "عەبدولفەتاح بورھان",
+   "عەبدوڵڵا حەمدووک"
+  ],
+  "cs": [
+   "Abdalláh Hamduk"
+  ],
+  "da": [
+   "Abdel Fattah Burhan"
+  ],
+  "de": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Burhan"
+  ],
+  "el": [
+   "Αμπντάλα Χάμντοκ",
+   "Αμπντέλ Φατάχ Αλ Μπουρχάν"
+  ],
+  "en": [
+   "Abdalla Hamdok",
+   "Abdel Fattah al-Burhan"
+  ],
+  "eo": [
+   "Abdel Fattah al-Burhan"
+  ],
+  "es": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "et": [
+   "‘Abd al-Fattāḩ ‘Abd ar-Raḩmān al-Burhān"
+  ],
+  "fa": [
+   "عبدالفتاح البرهان",
+   "عبدالله حمدوک"
+  ],
+  "fi": [
+   "Abdalla Hamdok",
+   "Abdel Fattah al-Burhan"
+  ],
+  "fr": [
+   "Abdallah Hamdok",
+   "Abdel Fattah Abdelrahmane al-Burhan"
+  ],
+  "ga": [
+   "Abdalla Hamdok",
+   "Abdel Fattah al-Burhan"
+  ],
+  "ha": [
+   "Abdalla Hamdok"
+  ],
+  "he": [
+   "עבד אל-פתאח אל-בורהאן",
+   "עבדאללה חמדוכ"
+  ],
+  "hi": [
+   "अब्दुल्ला हमदोक"
+  ],
+  "hr": [
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "hu": [
+   "Abdalla Hamdok",
+   "Abdel Fattah al-Burhan"
+  ],
+  "hy": [
+   "Աբդալա Համդուկ",
+   "Աբդել Ֆաթահ ալ-Բուրհան"
+  ],
+  "id": [
+   "Abdalla Hamdok",
+   "Abdul Fattah al-Burhan"
+  ],
+  "is": [
+   "Abdalla Hamdok"
+  ],
+  "it": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "ja": [
+   "アブダラ・ハムドク",
+   "アブドゥルファッターハ・アブドッラフマーン・ブルハーン"
+  ],
+  "ka": [
+   "აბდელ ფატაჰ ალ-ბურჰანი"
+  ],
+  "ko": [
+   "압달라 함독",
+   "압델 파타 알부르한"
+  ],
+  "lb": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Burhan"
+  ],
+  "ms": [
+   "Abdalla Hamdok",
+   "Abdel Fattah al-Burhan"
+  ],
+  "nb": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "nl": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "pl": [
+   "Abd Allah Hamduk",
+   "Abd al-Fattah Abd er-Rahman Burhan"
+  ],
+  "pt": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "ro": [
+   "Abdel Fattah al-Burhan"
+  ],
+  "ru": [
+   "Абдалла Хамдук",
+   "Абдель Фаттах аль-Бурхан"
+  ],
+  "sl": [
+   "Abdalla Hamdok"
+  ],
+  "sq": [
+   "Abdalla Hamdok",
+   "Abdel Fattah al-Burhan"
+  ],
+  "sr": [
+   "Абдел Фатах Абделрахман Бурхан"
+  ],
+  "sv": [
+   "Abdalla Hamdok",
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "sw": [
+   "Abdel Fattah Abdelrahman Burhan"
+  ],
+  "ta": [
+   "அப்தல்லா அம்டோக்கு"
+  ],
+  "tg": [
+   "Абдуллоҳ Ҳамдук",
+   "Абдулфаттоҳ ал-Бурҳон"
+  ],
+  "th": [
+   "อับดุลฟัตตาห์ อัลบุรฮาน"
+  ],
+  "tr": [
+   "Abdullah Hamduk",
+   "Abdülfettah Burhan"
+  ],
+  "uk": [
+   "Абдалла Гамдок",
+   "Абдель Фаттах аль-Бурхан"
+  ],
+  "ur": [
+   "عبد الفتاح عبد الرحمن برہان",
+   "عبد اللہ حمدوک"
+  ],
+  "vi": [
+   "Abdel Fattah al-Burhan"
+  ],
+  "yo": [
+   "Abdalla Hamdok"
+  ],
+  "zh": [
+   "阿卜杜勒·法塔赫·阿卜杜勒拉赫曼·布尔汉",
+   "阿卜杜勒·法塔赫·阿卜杜勒拉赫曼·布林漢",
+   "阿卜杜拉·哈姆多克",
+   "阿卜杜拉·汉姆多克",
+   "阿卜杜拉·漢姆多克"
+  ]
+ }
+}

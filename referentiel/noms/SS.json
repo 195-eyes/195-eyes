@@ -1,0 +1,1908 @@
+{
+ "code": "SS",
+ "fiche": "Q958",
+ "nom": {
+  "af": [
+   "Suid-Soedan"
+  ],
+  "am": [
+   "ደቡብ ሱዳን"
+  ],
+  "ar": [
+   "جنوب السودان"
+  ],
+  "az": [
+   "Cənubi Sudan"
+  ],
+  "be": [
+   "Паўднёвы Судан"
+  ],
+  "bg": [
+   "Южен Судан"
+  ],
+  "bn": [
+   "দক্ষিণ সুদান"
+  ],
+  "bs": [
+   "Južni Sudan"
+  ],
+  "ca": [
+   "Sudan del Sud"
+  ],
+  "ckb": [
+   "سوودانی باشوور"
+  ],
+  "cs": [
+   "Jižní Súdán"
+  ],
+  "cy": [
+   "De Swdan"
+  ],
+  "da": [
+   "Sydsudan"
+  ],
+  "de": [
+   "Südsudan"
+  ],
+  "el": [
+   "Νότιο Σουδάν"
+  ],
+  "en": [
+   "South Sudan"
+  ],
+  "eo": [
+   "Sud-Sudano"
+  ],
+  "es": [
+   "Sudán del Sur"
+  ],
+  "et": [
+   "Lõuna-Sudaan"
+  ],
+  "eu": [
+   "Hego Sudan"
+  ],
+  "fa": [
+   "سودان جنوبی"
+  ],
+  "fi": [
+   "Etelä-Sudan"
+  ],
+  "fo": [
+   "Suðursudan"
+  ],
+  "fr": [
+   "Soudan du Sud"
+  ],
+  "ga": [
+   "an tSúdáin Theas"
+  ],
+  "gl": [
+   "Sudán do Sur"
+  ],
+  "gn": [
+   "Yvy Sundã"
+  ],
+  "gu": [
+   "દક્ષિણ સૂડાન"
+  ],
+  "ha": [
+   "Sudan ta Kudu"
+  ],
+  "he": [
+   "דרום סודאן"
+  ],
+  "hi": [
+   "दक्षिण सूडान"
+  ],
+  "hr": [
+   "Južni Sudan"
+  ],
+  "hu": [
+   "Dél-Szudán"
+  ],
+  "hy": [
+   "Հարավային Սուդան"
+  ],
+  "id": [
+   "Sudan Selatan"
+  ],
+  "ig": [
+   "South Sudan"
+  ],
+  "is": [
+   "Suður-Súdan"
+  ],
+  "it": [
+   "Sudan del Sud"
+  ],
+  "ja": [
+   "南スーダン"
+  ],
+  "ka": [
+   "სამხრეთი სუდანი"
+  ],
+  "kk": [
+   "Оңтүстік Судан"
+  ],
+  "km": [
+   "ស៊ូដង់ខាងត្បូង"
+  ],
+  "kn": [
+   "ದಕ್ಷಿಣ ಸುಡಾನ್"
+  ],
+  "ko": [
+   "남수단"
+  ],
+  "ku": [
+   "Sûdana Başûr"
+  ],
+  "ky": [
+   "Түштүк Судан"
+  ],
+  "lb": [
+   "Südsudan"
+  ],
+  "lt": [
+   "Pietų Sudanas"
+  ],
+  "lv": [
+   "Dienvidsudāna"
+  ],
+  "mg": [
+   "Sodàna Atsimo"
+  ],
+  "mi": [
+   "Hūtāne-ki-te-tonga"
+  ],
+  "mk": [
+   "Јужен Судан"
+  ],
+  "ml": [
+   "ദക്ഷിണ സുഡാൻ"
+  ],
+  "mn": [
+   "Өмнөд Судан"
+  ],
+  "mr": [
+   "दक्षिण सुदान"
+  ],
+  "ms": [
+   "Sudan Selatan"
+  ],
+  "mt": [
+   "Sudan t'Isfel"
+  ],
+  "my": [
+   "တောင်ဆူဒန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Sør-Sudan"
+  ],
+  "ne": [
+   "दक्षिण सुडान"
+  ],
+  "nl": [
+   "Zuid-Soedan"
+  ],
+  "om": [
+   "Sudaan Kibbaa"
+  ],
+  "pa": [
+   "ਦੱਖਣੀ ਸੂਡਾਨ"
+  ],
+  "pl": [
+   "Sudan Południowy"
+  ],
+  "ps": [
+   "سوېلي سوډان"
+  ],
+  "pt": [
+   "Sudão do Sul"
+  ],
+  "qu": [
+   "Urin Sudan"
+  ],
+  "ro": [
+   "Sudanul de Sud"
+  ],
+  "ru": [
+   "Южный Судан"
+  ],
+  "rw": [
+   "Sudani y’Amajyepfo"
+  ],
+  "sd": [
+   "ڏکڻ سوڊان"
+  ],
+  "si": [
+   "දකුණු සුඩානය"
+  ],
+  "sk": [
+   "Južný Sudán"
+  ],
+  "sl": [
+   "Južni Sudan"
+  ],
+  "sn": [
+   "South Sudan"
+  ],
+  "so": [
+   "Koonfur Suudaan"
+  ],
+  "sq": [
+   "Sudani i Jugut"
+  ],
+  "sr": [
+   "Јужни Судан"
+  ],
+  "st": [
+   "Sudan Borwa"
+  ],
+  "sv": [
+   "Sydsudan"
+  ],
+  "sw": [
+   "Sudan Kusini"
+  ],
+  "ta": [
+   "தெற்கு சூடான்"
+  ],
+  "te": [
+   "దక్షిణ సూడాన్"
+  ],
+  "tg": [
+   "Судони Ҷанубӣ"
+  ],
+  "th": [
+   "ประเทศเซาท์ซูดาน"
+  ],
+  "tk": [
+   "Günorta Sudan"
+  ],
+  "tl": [
+   "Timog Sudan"
+  ],
+  "tr": [
+   "Güney Sudan"
+  ],
+  "tt": [
+   "Көньяк Судан"
+  ],
+  "uk": [
+   "Південний Судан"
+  ],
+  "ur": [
+   "جنوبی سوڈان"
+  ],
+  "uz": [
+   "Janubiy Sudan"
+  ],
+  "vi": [
+   "Nam Sudan"
+  ],
+  "yo": [
+   "Gúúsù Sudan"
+  ],
+  "zh": [
+   "南苏丹",
+   "南蘇丹"
+  ],
+  "zu": [
+   "ISudan yaseNingizimu"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية جنوب السودان"
+  ],
+  "bg": [
+   "Република Южен Судан"
+  ],
+  "bn": [
+   "এসএসডি",
+   "দক্ষিণ সুদান প্রজাতন্ত্র"
+  ],
+  "ca": [
+   "República del Sudan del Sud"
+  ],
+  "ckb": [
+   "کۆماری سوودانی باشوور"
+  ],
+  "de": [
+   "Republik Südsudan"
+  ],
+  "en": [
+   "Republic of South Sudan",
+   "Southern Sudan",
+   "ss"
+  ],
+  "eo": [
+   "Respubliko Sud-Sudano"
+  ],
+  "es": [
+   "República de Sudán del Sur"
+  ],
+  "et": [
+   "Lõuna-Sudaani Vabariik"
+  ],
+  "fi": [
+   "Etelä-Sudanin tasavalta"
+  ],
+  "fr": [
+   "République du Soudan du Sud",
+   "Soudan-du-Sud",
+   "Sud Soudan",
+   "Sud-Soudan"
+  ],
+  "ga": [
+   "An tSúdáin Theas"
+  ],
+  "hu": [
+   "Dél-szudáni Köztársaság"
+  ],
+  "it": [
+   "Repubblica del Sud Sudan",
+   "Repubblica del Sudan del Sud",
+   "Sud Sudan"
+  ],
+  "ja": [
+   "南スーダン共和国"
+  ],
+  "mk": [
+   "Република Јужен Судан"
+  ],
+  "mt": [
+   "Repubblika tas-Sudan t’Isfel"
+  ],
+  "nb": [
+   "Republikken Sør-Sudan"
+  ],
+  "nl": [
+   "Republiek Zuid-Soedan",
+   "Republiek Zuid-Sudan",
+   "Zuid-Sudan"
+  ],
+  "pl": [
+   "Republika Sudanu Południowego"
+  ],
+  "pt": [
+   "República do Sudão do Sul",
+   "Sul do Sudão",
+   "ss",
+   "🇸🇸"
+  ],
+  "ru": [
+   "Республика Южный Судан"
+  ],
+  "sk": [
+   "Juhosudánska republika"
+  ],
+  "sv": [
+   "Republiken Sydsudan"
+  ],
+  "uk": [
+   "Республіка Південний Судан"
+  ],
+  "vi": [
+   "Cộng hòa Nam Sudan"
+  ],
+  "zh": [
+   "南苏丹",
+   "南苏丹共和国"
+  ]
+ },
+ "habitant": {
+  "de": [
+   "Südsudanese",
+   "Südsudanesin"
+  ],
+  "en": [
+   "South Sudanese"
+  ],
+  "eo": [
+   "Sud-Sudanano"
+  ],
+  "fr": [
+   "Sud-soudanais",
+   "Sud-soudanaise",
+   "Sudsoudanais",
+   "Sudsoudanaise"
+  ],
+  "he": [
+   "דרום-סודאני",
+   "דרום-סודאנית"
+  ],
+  "hu": [
+   "dél-szudáni"
+  ],
+  "it": [
+   "sudsudanese",
+   "sudsudanesi"
+  ],
+  "pt": [
+   "sul-sudanesa",
+   "sul-sudanês"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Joeba"
+  ],
+  "am": [
+   "ጁባ"
+  ],
+  "ar": [
+   "جوبا"
+  ],
+  "az": [
+   "Cuba"
+  ],
+  "be": [
+   "Джуба"
+  ],
+  "bg": [
+   "Джуба"
+  ],
+  "bn": [
+   "জুবা"
+  ],
+  "bs": [
+   "Juba"
+  ],
+  "ca": [
+   "Juba"
+  ],
+  "ckb": [
+   "جووبا"
+  ],
+  "cs": [
+   "Džuba"
+  ],
+  "cy": [
+   "Juba, De Sudan"
+  ],
+  "da": [
+   "Juba"
+  ],
+  "de": [
+   "Juba"
+  ],
+  "el": [
+   "Τζούμπα"
+  ],
+  "en": [
+   "Juba"
+  ],
+  "eo": [
+   "Ĝubao"
+  ],
+  "es": [
+   "Yuba"
+  ],
+  "et": [
+   "Juba"
+  ],
+  "eu": [
+   "Juba"
+  ],
+  "fa": [
+   "جوبا"
+  ],
+  "fi": [
+   "Juba"
+  ],
+  "fr": [
+   "Djouba"
+  ],
+  "ga": [
+   "Juba"
+  ],
+  "gl": [
+   "Juba"
+  ],
+  "gn": [
+   "Júva"
+  ],
+  "gu": [
+   "જુબા"
+  ],
+  "ha": [
+   "Juba"
+  ],
+  "he": [
+   "ג'ובה"
+  ],
+  "hi": [
+   "जूबा"
+  ],
+  "hr": [
+   "Juba, grad"
+  ],
+  "hu": [
+   "Juba"
+  ],
+  "hy": [
+   "Ջուբա"
+  ],
+  "id": [
+   "Juba, Sudan Selatan"
+  ],
+  "is": [
+   "Júba"
+  ],
+  "it": [
+   "Giuba"
+  ],
+  "ja": [
+   "ジュバ"
+  ],
+  "ka": [
+   "ჯუბა"
+  ],
+  "kk": [
+   "Джуба"
+  ],
+  "kn": [
+   "ಜೂಬ"
+  ],
+  "ko": [
+   "주바"
+  ],
+  "lb": [
+   "Dschuba"
+  ],
+  "lt": [
+   "Džuba"
+  ],
+  "lv": [
+   "Džūba"
+  ],
+  "mk": [
+   "Џуба"
+  ],
+  "ml": [
+   "ജൂബ"
+  ],
+  "mn": [
+   "Жуба"
+  ],
+  "mr": [
+   "जुबा"
+  ],
+  "ms": [
+   "Juba, Sudan Selatan"
+  ],
+  "mt": [
+   "Ġuba"
+  ],
+  "my": [
+   "ဂျူဘာမြို့"
+  ],
+  "nb": [
+   "Juba"
+  ],
+  "nl": [
+   "Djoeba"
+  ],
+  "pa": [
+   "ਜੂਬਾ"
+  ],
+  "pl": [
+   "Dżuba"
+  ],
+  "ps": [
+   "جوبا"
+  ],
+  "pt": [
+   "Juba"
+  ],
+  "ro": [
+   "Juba"
+  ],
+  "ru": [
+   "Джуба"
+  ],
+  "sd": [
+   "جوبا"
+  ],
+  "si": [
+   "ජුබා"
+  ],
+  "sk": [
+   "Juba"
+  ],
+  "sl": [
+   "Džuba"
+  ],
+  "sn": [
+   "Juba"
+  ],
+  "so": [
+   "Juba"
+  ],
+  "sq": [
+   "Xhuba"
+  ],
+  "sr": [
+   "Џуба"
+  ],
+  "sv": [
+   "Juba"
+  ],
+  "sw": [
+   "Juba, Sudan"
+  ],
+  "ta": [
+   "யூபா"
+  ],
+  "te": [
+   "యూబా"
+  ],
+  "tg": [
+   "Ҷуба"
+  ],
+  "th": [
+   "จูบา"
+  ],
+  "tl": [
+   "Juba, Timog Sudan"
+  ],
+  "tr": [
+   "Cuba"
+  ],
+  "uk": [
+   "Джуба"
+  ],
+  "ur": [
+   "جوبا"
+  ],
+  "uz": [
+   "Juba"
+  ],
+  "vi": [
+   "Juba, Nam Sudan"
+  ],
+  "zh": [
+   "朱巴"
+  ],
+  "zu": [
+   "Juba, Ningizimu Sudan"
+  ]
+ },
+ "region": {
+  "ar": [
+   "جونقلي",
+   "منطقة أبيي",
+   "منطقة روينغ الإدارية",
+   "ولاية أمادي",
+   "ولاية أويل",
+   "ولاية البحيرات الغربية",
+   "ولاية تونج",
+   "ولاية غبودوي",
+   "ولاية فانجاك",
+   "ولاية قوك",
+   "ولاية ليتش الجنوبية",
+   "ولاية ليتش الشمالية",
+   "ولاية ماريدي",
+   "ولاية نهر ياي",
+   "ولاية واو"
+  ],
+  "bg": [
+   "Джонглей"
+  ],
+  "bn": [
+   "জংলি"
+  ],
+  "ca": [
+   "Abyei",
+   "Jonglei",
+   "Lol"
+  ],
+  "cs": [
+   "Oblast Abyei"
+  ],
+  "da": [
+   "Abyei",
+   "Jonglei",
+   "Ruweng administrativt område"
+  ],
+  "de": [
+   "Abyei",
+   "Jonglei",
+   "Ruweng"
+  ],
+  "el": [
+   "Αμπιγί",
+   "Τζονγκλέι"
+  ],
+  "en": [
+   "Abyei",
+   "Amadi State",
+   "Aweil East State",
+   "Aweil State",
+   "Bieh State",
+   "Boma State",
+   "Eastern Lakes State",
+   "Eastern Nile State",
+   "Fangak State",
+   "Fashoda State",
+   "Gbudwe State",
+   "Gogrial State",
+   "Gok State",
+   "Imatong State",
+   "Jonglei",
+   "Jubek State",
+   "Kapoeta State",
+   "Latjoor State",
+   "Lol State",
+   "Maridi State",
+   "Northern Liech State",
+   "Ruweng Administrative Area",
+   "Southern Liech State",
+   "Terekeka State",
+   "Tonj State",
+   "Twic",
+   "Wau State",
+   "Western Lakes State",
+   "Yei River State"
+  ],
+  "eo": [
+   "Jonglei"
+  ],
+  "es": [
+   "Abyei",
+   "Estado de Amadi",
+   "Estado de Aweil",
+   "Estado de Aweil Oriental",
+   "Estado de Lol",
+   "Estado de Río Yei",
+   "Junqali",
+   "Área Administrativa de Ruweng"
+  ],
+  "et": [
+   "Abyei",
+   "Jonglei osariik"
+  ],
+  "eu": [
+   "Ipar Liech"
+  ],
+  "fa": [
+   "ابیی",
+   "استان جوبک",
+   "ایالت آمدی",
+   "ایالت ایماتونگ",
+   "ایالت بوما",
+   "ایالت بیه",
+   "ایالت دریاچه‌های شرقی",
+   "ایالت شرقی ایول",
+   "ایالت فشودا",
+   "ایالت فنگک",
+   "ایالت لاتور",
+   "ایالت نیل شرقی",
+   "ایالت کاپوتا",
+   "ایالت گبودو",
+   "ایالت گوک",
+   "جونقلی",
+   "شهرستان ایول",
+   "لیک جنوبی",
+   "لیک شمالی"
+  ],
+  "fi": [
+   "Abyei",
+   "Jonglei"
+  ],
+  "fr": [
+   "Jonglei",
+   "Région administrative spéciale de Ruweng",
+   "État d'Abiyé",
+   "État d'Amadi",
+   "État d'Aweil",
+   "État d'Aweil East",
+   "État d'Eastern Lakes",
+   "État d'Eastern Nile",
+   "État d'Imatong",
+   "État de Bieh",
+   "État de Boma",
+   "État de Fangak",
+   "État de Fashoda",
+   "État de Gbudwe",
+   "État de Gogrial",
+   "État de Gok",
+   "État de Jubek",
+   "État de Kapoeta",
+   "État de Latjoor",
+   "État de Lol",
+   "État de Maridi",
+   "État de Northern Liech",
+   "État de Southern Liech",
+   "État de Terekeka",
+   "État de Tonj",
+   "État de Twic",
+   "État de Wau",
+   "État de Western Lakes",
+   "État de Yei River"
+  ],
+  "gu": [
+   "જોંગલેઇ"
+  ],
+  "he": [
+   "אביי",
+   "ג'ונגליי"
+  ],
+  "hi": [
+   "जोंगली",
+   "रुवेंग प्रशासनिक क्षेत्र"
+  ],
+  "hy": [
+   "Ավեյլ",
+   "Ջոնգլեյ"
+  ],
+  "id": [
+   "Abyei",
+   "Junqali"
+  ],
+  "it": [
+   "Abyei",
+   "Amadi",
+   "Area amministrativa di Ruweng",
+   "Aweil",
+   "Aweil Orientale",
+   "Jonglei",
+   "Jubek",
+   "Maridi",
+   "Terekeka",
+   "Tonj"
+  ],
+  "ja": [
+   "Gbudwe州",
+   "Jubek州",
+   "Lol州",
+   "Namorunyang州",
+   "アウェル州",
+   "アビエイ",
+   "アマディ州",
+   "イェイ川州",
+   "イマトン州",
+   "ゴク州",
+   "ゴグリアル州",
+   "ジョングレイ州",
+   "テレケカ州",
+   "トゥィク州",
+   "トンジェ州",
+   "ファンガク州",
+   "ボーマ州",
+   "マリディ州",
+   "ラトゥジョール州",
+   "ルウェン州",
+   "ワーウ州",
+   "北部リエチュ州",
+   "南部リエチュ州",
+   "東アウェル州",
+   "東ビエー州",
+   "東部ナイル州",
+   "東部レイク州",
+   "西部ナイル州",
+   "西部レイク州"
+  ],
+  "ka": [
+   "აბიეი",
+   "ჯონგლი"
+  ],
+  "kn": [
+   "ಜೋಂಗ್ಲೀ"
+  ],
+  "ko": [
+   "고그리알주",
+   "고크주",
+   "그부드웨주",
+   "나모루냥주",
+   "남리에치주",
+   "동나일주",
+   "동레이크스주",
+   "동비에주",
+   "동아웨일주",
+   "라초르주",
+   "롤주",
+   "루웽주",
+   "마리디주",
+   "보마주",
+   "북리에치주",
+   "서나일주",
+   "서레이크스주",
+   "아마디주",
+   "아비에이",
+   "아웨일주",
+   "예이리버주",
+   "와우주",
+   "이마통주",
+   "종글레이주",
+   "주베크주",
+   "테레케카주",
+   "톤즈주",
+   "트위크주",
+   "팡가크주"
+  ],
+  "ky": [
+   "Жонглей",
+   "Рувенг административдик району"
+  ],
+  "lt": [
+   "Džonglėjus"
+  ],
+  "lv": [
+   "Džūnkalī"
+  ],
+  "mk": [
+   "Џонглеј"
+  ],
+  "mr": [
+   "जोंगली"
+  ],
+  "ms": [
+   "Jonglei"
+  ],
+  "nb": [
+   "Abyei",
+   "Jonglei"
+  ],
+  "nl": [
+   "Abyei",
+   "Jonglei"
+  ],
+  "pl": [
+   "Jonglei"
+  ],
+  "pt": [
+   "Abiei",
+   "Abyei",
+   "Boma",
+   "Juncáli",
+   "Lol",
+   "Ruweng",
+   "estado de Boma",
+   "Área Administrativa de Ruengue"
+  ],
+  "ro": [
+   "Abyei",
+   "Statul Jonglei"
+  ],
+  "ru": [
+   "Абьей",
+   "Джонглий",
+   "Иматонг",
+   "Намурянг",
+   "Рувенг"
+  ],
+  "si": [
+   "ජොන්ග්ලෙයි"
+  ],
+  "sr": [
+   "Џонглеј",
+   "Абјеј"
+  ],
+  "sv": [
+   "Abyei",
+   "Jonglei"
+  ],
+  "sw": [
+   "Abyei",
+   "Amadi",
+   "Aweil",
+   "Aweil East",
+   "Bieh",
+   "Boma",
+   "Eastern Lakes",
+   "Fangak",
+   "Fashoda",
+   "Gbudwe",
+   "Gogrial",
+   "Gok",
+   "Imatong",
+   "Jubek",
+   "Junqali",
+   "Kapoeta",
+   "Latjoor",
+   "Lol",
+   "Maridi",
+   "Northern Liech",
+   "Ruweng",
+   "Southern Liech",
+   "Terekeka",
+   "Tonj",
+   "Twic",
+   "Wau",
+   "Western Lakes",
+   "Yei River"
+  ],
+  "ta": [
+   "ஜொங்க்லெய்"
+  ],
+  "te": [
+   "జాంగ్లే"
+  ],
+  "th": [
+   "จงเหลย"
+  ],
+  "tr": [
+   "Jonglei"
+  ],
+  "uk": [
+   "Аб'єй",
+   "Джонглей",
+   "Капоета",
+   "Фашода"
+  ],
+  "ur": [
+   "جونقلی"
+  ],
+  "uz": [
+   "Jongli"
+  ],
+  "vi": [
+   "Abyei",
+   "Jonglei"
+  ],
+  "zh": [
+   "伊馬通州",
+   "凡加克州",
+   "北列奇州",
+   "南列奇州",
+   "卡波埃塔州",
+   "哥克州",
+   "哥格利亞州",
+   "拉喬爾州",
+   "朱貝克州",
+   "東尼羅州",
+   "東比耶州",
+   "東湖州",
+   "東阿維爾州",
+   "格布德韦州",
+   "波馬州",
+   "泰雷凯卡州",
+   "特維克州",
+   "琼莱州",
+   "瓊萊州",
+   "瓦烏州",
+   "羅爾州",
+   "耶伊河州",
+   "艾卜耶地區",
+   "西尼羅州",
+   "西湖州",
+   "通季州",
+   "阿卜耶伊地区",
+   "阿維爾州",
+   "阿馬迪州",
+   "馬里迪州",
+   "魯溫州"
+  ],
+  "zu": [
+   "Abyei Area",
+   "Jonglei",
+   "Ruweng Area"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Joeba",
+   "Wau"
+  ],
+  "am": [
+   "ጁባ"
+  ],
+  "ar": [
+   "أويل",
+   "بانتيو",
+   "بور",
+   "توريت",
+   "جوبا",
+   "فشودة",
+   "ملكال",
+   "واو"
+  ],
+  "az": [
+   "Cuba"
+  ],
+  "be": [
+   "Вау",
+   "Джуба"
+  ],
+  "bg": [
+   "Джуба",
+   "Кодок",
+   "Малакал",
+   "Уау"
+  ],
+  "bn": [
+   "আবিল, দক্ষিন সুদান",
+   "ওউ, দক্ষিন সুদান",
+   "জুবা",
+   "বর",
+   "বেন্তিউ",
+   "মালাকাল"
+  ],
+  "bs": [
+   "Juba"
+  ],
+  "ca": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "ckb": [
+   "جووبا"
+  ],
+  "cs": [
+   "Džuba",
+   "Kodok",
+   "Malakál",
+   "Wau"
+  ],
+  "cy": [
+   "Juba, De Sudan"
+  ],
+  "da": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Malakal",
+   "Torit",
+   "Waw"
+  ],
+  "de": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "el": [
+   "Αβέιλ",
+   "Μαλακάλ",
+   "Μπέντιου",
+   "Μπορ",
+   "Ουάου",
+   "Τζούμπα",
+   "Τορίτ"
+  ],
+  "en": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "eo": [
+   "Bor",
+   "Kodok",
+   "Malakal",
+   "Vav",
+   "Ĝubao"
+  ],
+  "es": [
+   "Bentiu",
+   "Bor",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Uwail",
+   "Wau",
+   "Yuba"
+  ],
+  "et": [
+   "Aweil",
+   "Bor",
+   "Juba",
+   "Malakal",
+   "Wau"
+  ],
+  "eu": [
+   "Bentiu",
+   "Juba"
+  ],
+  "fa": [
+   "بنتیو",
+   "جوبا",
+   "مالاکال"
+  ],
+  "fi": [
+   "Aweil, South Sudan",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "fr": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Djouba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "ga": [
+   "Bor",
+   "Juba",
+   "Malakal",
+   "Wau"
+  ],
+  "gl": [
+   "Juba",
+   "Malakal",
+   "Wau"
+  ],
+  "gn": [
+   "Júva"
+  ],
+  "gu": [
+   "અવેઈલ, સાઉથ સુદાન",
+   "જુબા",
+   "બેન્ટિઉ",
+   "બોર",
+   "મલાકાલ",
+   "વાઉ, સાઉથ સુદાન"
+  ],
+  "ha": [
+   "Juba",
+   "Kodok",
+   "Wau, Sudan ta Kudu"
+  ],
+  "he": [
+   "אבייל",
+   "בור",
+   "בנטיו",
+   "ג'ובה",
+   "ואו",
+   "טוריט",
+   "מלקאל",
+   "קודוק"
+  ],
+  "hi": [
+   "अवेइल",
+   "कोडोक",
+   "जूबा",
+   "टोरिट",
+   "बेंटियू",
+   "बोर",
+   "मलकल",
+   "वाउ"
+  ],
+  "hr": [
+   "Bor (Južni Sudan)",
+   "Juba, grad",
+   "Malakal"
+  ],
+  "hu": [
+   "Juba"
+  ],
+  "hy": [
+   "Մալակալ",
+   "Ջուբա",
+   "Վաու"
+  ],
+  "id": [
+   "Aweil, Sudan Selatan",
+   "Bentiu",
+   "Bor",
+   "Juba, Sudan Selatan",
+   "Katak puru",
+   "Malakal",
+   "Wau"
+  ],
+  "is": [
+   "Júba"
+  ],
+  "it": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Giuba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "ja": [
+   "アウェル",
+   "コドク",
+   "ジュバ",
+   "トリット",
+   "ベンティーウ",
+   "ボー",
+   "マラカル",
+   "ワーウ"
+  ],
+  "ka": [
+   "ავეილი",
+   "ბენტიუ",
+   "ბორი (სამხრეთი სუდანი)",
+   "ვაუ",
+   "მალაკალი",
+   "ჯუბა"
+  ],
+  "kk": [
+   "Джуба"
+  ],
+  "kn": [
+   "ಆವೀಲ್, ದಕ್ಷಿಣ ಸುಡಾನ್",
+   "ಜೂಬ",
+   "ಬೆಂಟಿಯು",
+   "ಬೊರ್",
+   "ಮಲಕಲ್",
+   "ವಾವ್, ದಕ್ಷಿಣ ಸುಡಾನ್"
+  ],
+  "ko": [
+   "말라칼",
+   "벤티우",
+   "보르",
+   "아웨일",
+   "와우",
+   "주바",
+   "코도크",
+   "토리트"
+  ],
+  "lb": [
+   "Aweil",
+   "Dschuba"
+  ],
+  "lt": [
+   "Aveilas",
+   "Bantio",
+   "Boras (Pietų Sudanas)",
+   "Džuba",
+   "Malakalis",
+   "Toritas",
+   "Vau"
+  ],
+  "lv": [
+   "Aveila",
+   "Bantio",
+   "Bora",
+   "Džūba",
+   "Malakala",
+   "Vau, Dienvidsudāna"
+  ],
+  "mk": [
+   "Џуба"
+  ],
+  "ml": [
+   "ജൂബ"
+  ],
+  "mn": [
+   "Жуба"
+  ],
+  "mr": [
+   "अवेईल, साऊथ सुदान",
+   "जुबा",
+   "बेंटिऊ",
+   "बोर",
+   "मलाकल",
+   "वाऊ, साऊथ सुदान"
+  ],
+  "ms": [
+   "Aweil, Sudan Selatan",
+   "Bentiu",
+   "Bor",
+   "Juba, Sudan Selatan",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "mt": [
+   "Ġuba"
+  ],
+  "my": [
+   "ဂျူဘာမြို့"
+  ],
+  "nb": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "ne": [
+   "वाउ"
+  ],
+  "nl": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Djoeba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "pa": [
+   "ਜੂਬਾ"
+  ],
+  "pl": [
+   "Aweil",
+   "Bantiu",
+   "Bor",
+   "Dżuba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "ps": [
+   "جوبا"
+  ],
+  "pt": [
+   "Aweil",
+   "Bentiu",
+   "Bor (Sudão do Sul)",
+   "Codoque",
+   "Juba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Torite",
+   "Uail",
+   "Uau",
+   "Wau"
+  ],
+  "ro": [
+   "Aweil",
+   "Bentiu",
+   "Bor, Sudanul de Sud",
+   "Juba",
+   "Malakal",
+   "Wau, Sudanul de Sud"
+  ],
+  "ru": [
+   "Авейль",
+   "Бентиу",
+   "Бор",
+   "Вау",
+   "Джуба",
+   "Кодок",
+   "Малакаль",
+   "Торит"
+  ],
+  "sd": [
+   "جوبا"
+  ],
+  "si": [
+   "අවෙල්, දකුණු සුඩානය",
+   "ජුබා",
+   "බෙන්ටියු",
+   "බොර්",
+   "මලකල්",
+   "වෝ, දකුණු සුඩානය"
+  ],
+  "sk": [
+   "Juba"
+  ],
+  "sl": [
+   "Avejl",
+   "Džuba",
+   "Kodok",
+   "Malakal",
+   "Vav"
+  ],
+  "sn": [
+   "Juba"
+  ],
+  "so": [
+   "Juba"
+  ],
+  "sq": [
+   "Xhuba"
+  ],
+  "sr": [
+   "Џуба",
+   "Авејл",
+   "Бентију",
+   "Бор (Јужни Судан)",
+   "Вав",
+   "Малакал",
+   "Торит"
+  ],
+  "sv": [
+   "Aweil",
+   "Bentiu",
+   "Bor",
+   "Juba",
+   "Kodok",
+   "Malakal",
+   "Torit",
+   "Wau"
+  ],
+  "sw": [
+   "Aweil",
+   "Bentiu",
+   "Bor, Sudan Kusini",
+   "Juba, Sudan",
+   "Malakal, Sudan Kusini",
+   "Torit"
+  ],
+  "ta": [
+   "அவெய்ல், தெற்கு சூடான்",
+   "பேன்டியு",
+   "போர்",
+   "மலாக்கள்",
+   "யூபா",
+   "வாவு, தெற்கு சூடான்"
+  ],
+  "te": [
+   "ఆవిల్, దక్షిణ సూడాన్",
+   "బెంటియూ",
+   "బోర్",
+   "మలకాల్",
+   "యూబా",
+   "వవ్"
+  ],
+  "tg": [
+   "Авейл",
+   "Бор (шаҳр)",
+   "Вау",
+   "Малакал",
+   "Торит",
+   "Ҷуба"
+  ],
+  "th": [
+   "จูบา",
+   "บอร์",
+   "มาลากุล",
+   "เขตเบตู"
+  ],
+  "tl": [
+   "Bentiu",
+   "Juba, Timog Sudan"
+  ],
+  "tr": [
+   "Aweil, Güney Sudan",
+   "Bentiu",
+   "Bor",
+   "Cuba",
+   "Faşoda",
+   "Malakal",
+   "Torit",
+   "Wau, Güney Sudan"
+  ],
+  "uk": [
+   "Авейль",
+   "Бантіо",
+   "Бор",
+   "Вау",
+   "Джуба",
+   "Кодок",
+   "Малакаль",
+   "Торит"
+  ],
+  "ur": [
+   "اویل، جنوبی سوڈان",
+   "بانتیو",
+   "بور، جنوبی سوڈان",
+   "توریت",
+   "جوبا",
+   "ملکال",
+   "واو، جنوبی سوڈان",
+   "کوڈوک"
+  ],
+  "uz": [
+   "Juba"
+  ],
+  "vi": [
+   "Aweil, Nam Sudan",
+   "Bentiu",
+   "Bor",
+   "Juba, Nam Sudan",
+   "Malakal",
+   "Torit",
+   "Wau, Nam Sudan"
+  ],
+  "zh": [
+   "博尔",
+   "博爾",
+   "托里特",
+   "本提乌",
+   "本提烏",
+   "朱巴",
+   "瓦乌",
+   "瓦烏",
+   "科多克",
+   "阿維爾",
+   "馬拉卡勒",
+   "马拉卡勒"
+  ],
+  "zu": [
+   "Aweil, Ningizimu Sudan",
+   "Bentiu",
+   "Bor, Ningizimu Sudan",
+   "Juba, Ningizimu Sudan",
+   "Malakal",
+   "Torit",
+   "Wau, Ningizimu Sudan"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان جنوب السودان",
+   "بنك جنوب السودان المركزي"
+  ],
+  "ca": [
+   "Banc del Sudan del Sud",
+   "Legislatura Nacional del Sudan del Sud"
+  ],
+  "cy": [
+   "Deddfwrfa Cenedlaethol De Swdan"
+  ],
+  "de": [
+   "Bank of South Sudan",
+   "Parlament des Südsudans"
+  ],
+  "en": [
+   "Bank of South Sudan",
+   "National Legislature of South Sudan"
+  ],
+  "eo": [
+   "Banko de Sud-Sudano",
+   "Nacia Leĝfarejo de Sud-Sudano"
+  ],
+  "es": [
+   "Banco de Sudán del Sur",
+   "Legislatura Nacional de Sudán del Sur"
+  ],
+  "eu": [
+   "Hego Sudango Legegintza Nazionala"
+  ],
+  "fi": [
+   "Etelä-Sudanin parlamentti"
+  ],
+  "fr": [
+   "Banque du Sud-Soudan",
+   "Législature nationale du Soudan du Sud"
+  ],
+  "ga": [
+   "Banc na Súdáine Theas"
+  ],
+  "gl": [
+   "Banco do Sudán do Sur"
+  ],
+  "he": [
+   "בית המחוקקים הלאומי של דרום סודאן",
+   "הבנק המרכזי של דרום סודאן"
+  ],
+  "hy": [
+   "Հարավային Սուդանի բանկ"
+  ],
+  "it": [
+   "Banca del Sudan del Sud",
+   "Legislatura Nazionale"
+  ],
+  "ja": [
+   "南スーダン銀行",
+   "国民議会"
+  ],
+  "nb": [
+   "Sør-Sudans sentralbank"
+  ],
+  "nl": [
+   "Nationale Legislatuur van Zuid-Soedan"
+  ],
+  "ro": [
+   "Banca Sudanului de Sud",
+   "Legislativul Național al Sudanului de Sud"
+  ],
+  "ru": [
+   "Банк Южного Судана"
+  ],
+  "sk": [
+   "Banka Južného Sudánu"
+  ],
+  "sr": [
+   "Банка Јужног Судана",
+   "Национално законодавство Јужног Судана"
+  ],
+  "tg": [
+   "Легислатураи миллии Судони Ҷанубӣ"
+  ],
+  "tt": [
+   "Көньяк Судан банкы",
+   "Көньяк Судан парламенты"
+  ],
+  "uk": [
+   "Банк Південного Судану",
+   "Парламент Південного Судану"
+  ],
+  "zh": [
+   "南苏丹国会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Salva Kiir Mayardit"
+  ],
+  "ar": [
+   "سالفا كير"
+  ],
+  "be": [
+   "Салва Кіір Маярдзіт"
+  ],
+  "bg": [
+   "Салва Кийр Маярдит"
+  ],
+  "ca": [
+   "Salva Kiir Mayardit"
+  ],
+  "ckb": [
+   "سالڤا کیر"
+  ],
+  "cs": [
+   "Salva Kiir Mayardit"
+  ],
+  "cy": [
+   "Salva Kiir Mayardit"
+  ],
+  "da": [
+   "Salva Kiir Mayardit"
+  ],
+  "de": [
+   "Salva Kiir Mayardit"
+  ],
+  "el": [
+   "Σάλβα Κιίρ Μαγιαρντίτ"
+  ],
+  "en": [
+   "Salva Kiir Mayardit"
+  ],
+  "eo": [
+   "Salva Kiir Mayardit"
+  ],
+  "es": [
+   "Salva Kiir Mayardit"
+  ],
+  "et": [
+   "Salva Kiir Mayardit"
+  ],
+  "eu": [
+   "Salva Kiir Mayardit"
+  ],
+  "fa": [
+   "سالوا کی‌یر مایاردیت"
+  ],
+  "fi": [
+   "Salva Kiir Mayardit"
+  ],
+  "fr": [
+   "Salva Kiir"
+  ],
+  "ga": [
+   "Salva Kiir Mayardit"
+  ],
+  "gl": [
+   "Salva Kiir Mayardit"
+  ],
+  "ha": [
+   "Salva Kiir Mayardit"
+  ],
+  "he": [
+   "סאלווה קיר מאיארדיט"
+  ],
+  "hr": [
+   "Salva Kiir Mayardit"
+  ],
+  "hu": [
+   "Salva Kiir Mayardit"
+  ],
+  "id": [
+   "Salva Kiir Mayardit"
+  ],
+  "is": [
+   "Salva Kiir Mayardit"
+  ],
+  "it": [
+   "Salva Kiir Mayardit"
+  ],
+  "ja": [
+   "サルバ・キール・マヤルディ"
+  ],
+  "ka": [
+   "სალვა კიირი"
+  ],
+  "ko": [
+   "살바 키르 마야르디트"
+  ],
+  "lb": [
+   "Salva Kiir Mayardit"
+  ],
+  "lt": [
+   "Salva Kiir Mayardit"
+  ],
+  "lv": [
+   "Salva Kīrs Majardits"
+  ],
+  "mk": [
+   "Салва Кир Мајардит"
+  ],
+  "ml": [
+   "സൽവാ കീർ മായർദിത്"
+  ],
+  "nb": [
+   "Salva Kiir Mayardit"
+  ],
+  "nl": [
+   "Salva Kiir Mayardit"
+  ],
+  "pl": [
+   "Salva Kiir Mayardit"
+  ],
+  "pt": [
+   "Salva Kiir Mayardit"
+  ],
+  "ro": [
+   "Salva Kir Mayardit"
+  ],
+  "ru": [
+   "Салва Киир"
+  ],
+  "sk": [
+   "Salva Kiir Mayardit"
+  ],
+  "sl": [
+   "Salva Kiir Mayardit"
+  ],
+  "so": [
+   "Salva Kiir Mayardit"
+  ],
+  "sr": [
+   "Салва Кир Мајардит"
+  ],
+  "sv": [
+   "Salva Kiir"
+  ],
+  "sw": [
+   "Salva Kiir Mayardit"
+  ],
+  "tg": [
+   "Салва Киир"
+  ],
+  "th": [
+   "ซัลวา กีร์ มายาร์ดิต"
+  ],
+  "tr": [
+   "Salva Kiir Mayardit"
+  ],
+  "tt": [
+   "Салва Киир Маярдит"
+  ],
+  "uk": [
+   "Салва Киїр"
+  ],
+  "ur": [
+   "سلوا کیر میاردیت"
+  ],
+  "vi": [
+   "Salva Kiir Mayardit"
+  ],
+  "yo": [
+   "Salva Kiir Mayardit"
+  ],
+  "zh": [
+   "萨尔瓦·基尔·马亚尔迪特"
+  ]
+ }
+}

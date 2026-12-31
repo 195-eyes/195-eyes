@@ -1,0 +1,2260 @@
+{
+ "code": "PA",
+ "fiche": "Q804",
+ "nom": {
+  "af": [
+   "Panama"
+  ],
+  "am": [
+   "ፓናማ"
+  ],
+  "ar": [
+   "بنما"
+  ],
+  "ay": [
+   "Panama"
+  ],
+  "az": [
+   "Panama"
+  ],
+  "be": [
+   "Панама"
+  ],
+  "bg": [
+   "Панама"
+  ],
+  "bn": [
+   "পানামা"
+  ],
+  "bo": [
+   "པ་ན་མ།"
+  ],
+  "bs": [
+   "Panama"
+  ],
+  "ca": [
+   "Panamà"
+  ],
+  "ckb": [
+   "پەنەما"
+  ],
+  "cs": [
+   "Panama"
+  ],
+  "cy": [
+   "Panamâ"
+  ],
+  "da": [
+   "Panama"
+  ],
+  "de": [
+   "Panama"
+  ],
+  "dv": [
+   "ޕެނަމާ"
+  ],
+  "dz": [
+   "པ་ན་མ།"
+  ],
+  "el": [
+   "Παναμάς"
+  ],
+  "en": [
+   "Panama"
+  ],
+  "eo": [
+   "Panamo"
+  ],
+  "es": [
+   "Panamá"
+  ],
+  "et": [
+   "Panama"
+  ],
+  "eu": [
+   "Panama"
+  ],
+  "fa": [
+   "پاناما"
+  ],
+  "fi": [
+   "Panama"
+  ],
+  "fo": [
+   "Panama"
+  ],
+  "fr": [
+   "Panama"
+  ],
+  "ga": [
+   "Panama"
+  ],
+  "gl": [
+   "Panamá"
+  ],
+  "gn": [
+   "Panama"
+  ],
+  "gu": [
+   "પનામા"
+  ],
+  "ha": [
+   "Panama"
+  ],
+  "he": [
+   "פנמה"
+  ],
+  "hi": [
+   "पनामा"
+  ],
+  "hr": [
+   "Panama"
+  ],
+  "ht": [
+   "Panama"
+  ],
+  "hu": [
+   "Panama"
+  ],
+  "hy": [
+   "Պանամա"
+  ],
+  "id": [
+   "Panama"
+  ],
+  "is": [
+   "Panama"
+  ],
+  "it": [
+   "Panama"
+  ],
+  "ja": [
+   "パナマ"
+  ],
+  "ka": [
+   "პანამა"
+  ],
+  "kk": [
+   "Панама"
+  ],
+  "km": [
+   "ប៉ាណាម៉ា"
+  ],
+  "kn": [
+   "ಪನಾಮಾ"
+  ],
+  "ko": [
+   "파나마"
+  ],
+  "ku": [
+   "Panama"
+  ],
+  "ky": [
+   "Панама"
+  ],
+  "lb": [
+   "Panama"
+  ],
+  "lt": [
+   "Panama"
+  ],
+  "lv": [
+   "Panama"
+  ],
+  "mg": [
+   "Panama"
+  ],
+  "mi": [
+   "Panama"
+  ],
+  "mk": [
+   "Панама"
+  ],
+  "ml": [
+   "പനാമ"
+  ],
+  "mn": [
+   "Панам"
+  ],
+  "mr": [
+   "पनामा"
+  ],
+  "ms": [
+   "Panama"
+  ],
+  "mt": [
+   "Panama"
+  ],
+  "my": [
+   "ပနားမားနိုင်ငံ"
+  ],
+  "nb": [
+   "Panama"
+  ],
+  "ne": [
+   "पानामा"
+  ],
+  "nl": [
+   "Panama"
+  ],
+  "om": [
+   "Panaamaa"
+  ],
+  "pa": [
+   "ਪਨਾਮਾ"
+  ],
+  "pl": [
+   "Panama"
+  ],
+  "ps": [
+   "پاناما"
+  ],
+  "pt": [
+   "Panamá"
+  ],
+  "qu": [
+   "Panama"
+  ],
+  "ro": [
+   "Panama"
+  ],
+  "ru": [
+   "Панама"
+  ],
+  "rw": [
+   "Panama"
+  ],
+  "sd": [
+   "پاناما"
+  ],
+  "si": [
+   "පැනමාව"
+  ],
+  "sk": [
+   "Panama"
+  ],
+  "sl": [
+   "Panama"
+  ],
+  "sm": [
+   "Panama"
+  ],
+  "sn": [
+   "Panama"
+  ],
+  "so": [
+   "Banama"
+  ],
+  "sq": [
+   "Panamaja"
+  ],
+  "sr": [
+   "Панама"
+  ],
+  "sv": [
+   "Panama"
+  ],
+  "sw": [
+   "Panama"
+  ],
+  "ta": [
+   "பனாமா"
+  ],
+  "te": [
+   "పనామా"
+  ],
+  "tg": [
+   "Панама"
+  ],
+  "th": [
+   "ประเทศปานามา"
+  ],
+  "tk": [
+   "Panama"
+  ],
+  "tl": [
+   "Panama"
+  ],
+  "to": [
+   "Panamā"
+  ],
+  "tr": [
+   "Panama"
+  ],
+  "tt": [
+   "Панама"
+  ],
+  "ug": [
+   "پاناما"
+  ],
+  "uk": [
+   "Панама"
+  ],
+  "ur": [
+   "پاناما"
+  ],
+  "uz": [
+   "Panama"
+  ],
+  "vi": [
+   "Panama"
+  ],
+  "yo": [
+   "Panamá"
+  ],
+  "zh": [
+   "巴拿馬",
+   "巴拿马"
+  ],
+  "zu": [
+   "i-Panama"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "باناما",
+   "جمهورية بنما"
+  ],
+  "ca": [
+   "República del Panamà",
+   "el Panamà"
+  ],
+  "de": [
+   "pa"
+  ],
+  "el": [
+   "Δημοκρατία του Παναμά"
+  ],
+  "en": [
+   "Republic of Panama",
+   "pa"
+  ],
+  "eo": [
+   "Respubliko Panamo"
+  ],
+  "es": [
+   "República de Panamá"
+  ],
+  "et": [
+   "Panama Vabariik"
+  ],
+  "fa": [
+   "پانامه"
+  ],
+  "fi": [
+   "Panaman tasavalta"
+  ],
+  "fr": [
+   "PM",
+   "République du Panama",
+   "la République du Panama",
+   "pa"
+  ],
+  "hu": [
+   "Panamai Köztársaság"
+  ],
+  "it": [
+   "Panamá",
+   "Repubblica di Panama"
+  ],
+  "ja": [
+   "パナマ共和国"
+  ],
+  "mt": [
+   "Repubblika tal-Panama"
+  ],
+  "nb": [
+   "Republikken Panama"
+  ],
+  "nl": [
+   "Republiek Panama"
+  ],
+  "pt": [
+   "República do Panamá",
+   "pa",
+   "🇵🇦"
+  ],
+  "ru": [
+   "Панамская республика",
+   "Республика Панама"
+  ],
+  "sk": [
+   "Panamská republika"
+  ],
+  "sv": [
+   "Republiken Panama"
+  ],
+  "tr": [
+   "Panama Cumhuriyeti"
+  ],
+  "zh": [
+   "巴拿马"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "بنمي",
+   "بنمية",
+   "بنميون"
+  ],
+  "bn": [
+   "পানামীয়"
+  ],
+  "en": [
+   "Panamanian"
+  ],
+  "eo": [
+   "Panamanano"
+  ],
+  "fr": [
+   "Panaméen",
+   "Panaméenne"
+  ],
+  "ga": [
+   "Panamach"
+  ],
+  "he": [
+   "פנמי",
+   "פנמית"
+  ],
+  "hu": [
+   "panamai"
+  ],
+  "it": [
+   "panamense",
+   "panamensi"
+  ],
+  "ja": [
+   "パナマ人"
+  ],
+  "pt": [
+   "panamenha",
+   "panamenho",
+   "panamense",
+   "panamiana",
+   "panamiano"
+  ],
+  "ro": [
+   "panamez",
+   "panamezi",
+   "panameză"
+  ],
+  "ru": [
+   "панамцы"
+  ],
+  "zh": [
+   "巴拿馬人",
+   "巴拿马人"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Panama-Stad"
+  ],
+  "am": [
+   "ፓናማ ከተማ"
+  ],
+  "ar": [
+   "مدينة بنما"
+  ],
+  "ay": [
+   "Panama marka"
+  ],
+  "az": [
+   "Panama"
+  ],
+  "be": [
+   "Панама"
+  ],
+  "bg": [
+   "Панама"
+  ],
+  "bn": [
+   "পানামা সিটি"
+  ],
+  "bo": [
+   "པ་ན་མ།"
+  ],
+  "bs": [
+   "Panama City"
+  ],
+  "ca": [
+   "Ciutat de Panamà"
+  ],
+  "ckb": [
+   "پەنەما سیتی"
+  ],
+  "cs": [
+   "Panamá"
+  ],
+  "cy": [
+   "Dinas Panama"
+  ],
+  "da": [
+   "Panama City"
+  ],
+  "de": [
+   "Panama-Stadt"
+  ],
+  "el": [
+   "Πόλη του Παναμά"
+  ],
+  "en": [
+   "Panama City"
+  ],
+  "eo": [
+   "Panamurbo"
+  ],
+  "es": [
+   "Ciudad de Panamá"
+  ],
+  "et": [
+   "Panamá"
+  ],
+  "eu": [
+   "Panama Hiria"
+  ],
+  "fa": [
+   "پاناماسیتی"
+  ],
+  "fi": [
+   "Panamá"
+  ],
+  "fr": [
+   "Panama"
+  ],
+  "ga": [
+   "Panamá"
+  ],
+  "gl": [
+   "Cidade de Panamá"
+  ],
+  "gn": [
+   "Táva Panama"
+  ],
+  "gu": [
+   "પનામા સિટી"
+  ],
+  "ha": [
+   "Panama"
+  ],
+  "he": [
+   "פנמה סיטי"
+  ],
+  "hi": [
+   "पनामा सिटी"
+  ],
+  "hr": [
+   "Panamá"
+  ],
+  "ht": [
+   "Panama"
+  ],
+  "hu": [
+   "Panamaváros"
+  ],
+  "hy": [
+   "Պանամա"
+  ],
+  "id": [
+   "Kota Panama"
+  ],
+  "is": [
+   "Panamaborg"
+  ],
+  "it": [
+   "Panama"
+  ],
+  "ja": [
+   "パナマ市"
+  ],
+  "ka": [
+   "პანამა"
+  ],
+  "kk": [
+   "Панама (қала)"
+  ],
+  "kn": [
+   "ಪನಾಮ ನಗರ"
+  ],
+  "ko": [
+   "파나마시티"
+  ],
+  "ky": [
+   "Панама шаары"
+  ],
+  "lb": [
+   "Panama-Stad"
+  ],
+  "lt": [
+   "Panama"
+  ],
+  "lv": [
+   "Panama"
+  ],
+  "mg": [
+   "Panama (tanàna)"
+  ],
+  "mk": [
+   "Панама"
+  ],
+  "ml": [
+   "പനാമ സിറ്റി"
+  ],
+  "mn": [
+   "Панама Хот"
+  ],
+  "mr": [
+   "पनामा सिटी"
+  ],
+  "ms": [
+   "Kota Panama"
+  ],
+  "mt": [
+   "Belt tal-Panama"
+  ],
+  "nb": [
+   "Panama by"
+  ],
+  "nl": [
+   "Panama-Stad"
+  ],
+  "pa": [
+   "ਪਨਾਮਾ ਸ਼ਹਿਰ"
+  ],
+  "pl": [
+   "Panama"
+  ],
+  "pt": [
+   "Cidade do Panamá"
+  ],
+  "qu": [
+   "Panama llaqta"
+  ],
+  "ro": [
+   "Ciudad de Panamá"
+  ],
+  "ru": [
+   "Панама"
+  ],
+  "sd": [
+   "پاناما شهر"
+  ],
+  "si": [
+   "පැනමා නගරය"
+  ],
+  "sk": [
+   "Panama"
+  ],
+  "sl": [
+   "Panama City"
+  ],
+  "sm": [
+   "Aai o Panama"
+  ],
+  "sn": [
+   "Panama City"
+  ],
+  "sq": [
+   "Qyteti i Panamasë"
+  ],
+  "sr": [
+   "Панама"
+  ],
+  "sv": [
+   "Panama City"
+  ],
+  "sw": [
+   "Panama City"
+  ],
+  "ta": [
+   "பனாமா நகரம்"
+  ],
+  "te": [
+   "పనామా నగరం"
+  ],
+  "tg": [
+   "Панама"
+  ],
+  "th": [
+   "ปานามาซิตี"
+  ],
+  "tk": [
+   "Panama"
+  ],
+  "tl": [
+   "Lungsod ng Panama"
+  ],
+  "to": [
+   "Panamā"
+  ],
+  "tr": [
+   "Panama"
+  ],
+  "tt": [
+   "Панама (шәһәр)"
+  ],
+  "uk": [
+   "Панама"
+  ],
+  "ur": [
+   "پاناما شہر"
+  ],
+  "uz": [
+   "Panama shahri"
+  ],
+  "vi": [
+   "Thành phố Panama"
+  ],
+  "yo": [
+   "Ìlú Panamá"
+  ],
+  "zh": [
+   "巴拿馬城",
+   "巴拿马城"
+  ],
+  "zu": [
+   "i-Panama City"
+  ]
+ },
+ "region": {
+  "ar": [
+   "غونا يالا",
+   "كوماركا امبيرا-وونان",
+   "محافظة بنما",
+   "محافظة بنما الغربية",
+   "محافظة بوكاس ديل تورو",
+   "محافظة تشيريكي",
+   "محافظة داريان",
+   "محافظة فيراغواس",
+   "محافظة كوكلي",
+   "محافظة كولون",
+   "محافظة لوس سانتوس",
+   "محافظة هيريرا",
+   "نجوب-بولجي كوماركا"
+  ],
+  "ay": [
+   "Bocas del Toro jach'a suyu"
+  ],
+  "az": [
+   "Panama əyaləti"
+  ],
+  "be": [
+   "Какле",
+   "Калон",
+   "Правінцыя Бокас-дэль-Тора",
+   "правінцыя Панама"
+  ],
+  "bg": [
+   "Бокас дел Торо",
+   "Верагуас",
+   "Дариен",
+   "Ембера",
+   "Ерера",
+   "Кокле",
+   "Колон",
+   "Куна Яла",
+   "Куна де Мадуганди",
+   "Куна де Уарганди",
+   "Лос Сантос",
+   "Нгьобе-Бугле",
+   "Панама",
+   "Панама Оесте",
+   "Чирики"
+  ],
+  "bn": [
+   "এম্বেরা-উনান কামারক্যা",
+   "কোক্লে প্রদেশ",
+   "কোলন প্রদেশ",
+   "গুনা ইয়ালা",
+   "চিরিকুই প্রদেশ",
+   "ডোরিয়েন প্রদেশ",
+   "নাগুবে বিউগল কুমাকা",
+   "বোকাস ডেল টোরো প্রদেশ",
+   "ভেরাগাস প্রদেশ",
+   "লস সান্টোস প্রদেশ",
+   "হেরেরা প্রদেশ"
+  ],
+  "ca": [
+   "Emberá-Wounaan",
+   "Kuna Yala",
+   "Madugandí",
+   "Ngöbe-Buglé",
+   "Província d'Herrera",
+   "Província de Bocas del Toro",
+   "Província de Chiriquí",
+   "Província de Colón",
+   "Província de Darién",
+   "Província de Los Santos",
+   "Província de Panamà",
+   "Província de Panamà Oest",
+   "Província de Veraguas",
+   "Wargandí",
+   "província de Coclé"
+  ],
+  "ckb": [
+   "پارێزگای پەنەما"
+  ],
+  "cs": [
+   "Bocas del Toro",
+   "Chiriquí",
+   "Coclé",
+   "Colón",
+   "Darién",
+   "Emberá-Wounaan",
+   "Herrera",
+   "Kuna Yala",
+   "Kuna de Madugandí",
+   "Kuna de Wargandí",
+   "Los Santos",
+   "Ngöbe-Buglé",
+   "Panama",
+   "Veraguas",
+   "Západní Panama"
+  ],
+  "cy": [
+   "Talaith Bocas del Toro",
+   "Talaith Chiriquí",
+   "Talaith Coclé",
+   "Talaith Colón",
+   "Talaith Darién",
+   "Talaith Herrera",
+   "Talaith Los Santos",
+   "Talaith Panamá",
+   "Talaith Veraguas"
+  ],
+  "da": [
+   "Bocas del Toro Province",
+   "Chiriquí Province",
+   "Coclé Province",
+   "Colón Province",
+   "Darién Province",
+   "Emberá-Wounaan Comarca",
+   "Guna Yala",
+   "Herrera Province",
+   "Los Santos Province",
+   "Ngöbe-Buglé Comarca",
+   "Veraguas Province"
+  ],
+  "de": [
+   "Emberá-Wounaan",
+   "Guna Yala",
+   "Kuna de Wargandí",
+   "Madugandí",
+   "Ngöbe-Buglé",
+   "Provinz Bocas del Toro",
+   "Provinz Chiriquí",
+   "Provinz Coclé",
+   "Provinz Colón",
+   "Provinz Darién",
+   "Provinz Herrera",
+   "Provinz Los Santos",
+   "Provinz Panamá",
+   "Provinz Panamá Oeste",
+   "Provinz Veraguas"
+  ],
+  "el": [
+   "Βεραγκούας",
+   "Γκούνα Γιάλα",
+   "Εμπερά-Γουναάν",
+   "Κοκλέ",
+   "Κολόν",
+   "Λος Σάντος",
+   "Μπόκας ντελ Τόρο",
+   "Νγκόμπε-Μπουγκλέ",
+   "Νταριέν",
+   "Τσιρίκι",
+   "Χερέρα"
+  ],
+  "en": [
+   "Bocas del Toro Province",
+   "Chiriquí Province",
+   "Coclé Province",
+   "Colón Province",
+   "Darién Province",
+   "Emberá-Wounaan Comarca",
+   "Guna Yala",
+   "Herrera Province",
+   "Kuna de Wargandí",
+   "Los Santos Province",
+   "Madugandí",
+   "Ngöbe-Buglé Comarca",
+   "Panamá Oeste Province",
+   "Panamá Province",
+   "Veraguas Province"
+  ],
+  "eo": [
+   "Bokas del Toro",
+   "Darieno",
+   "Embera-Ŭoŭnano",
+   "Herrera",
+   "Kokleo",
+   "Kolono",
+   "Kuna Yala",
+   "Los Santos",
+   "Ngabe-Bugleo",
+   "Okcidenta Panamo",
+   "Provinco Panamo",
+   "Vargandio",
+   "Veragŭo",
+   "Ĉirikio"
+  ],
+  "es": [
+   "Comarca Ngäbe-Buglé",
+   "Emberá-Wounaan",
+   "Guna Yala",
+   "Madugandí",
+   "Provincia de Bocas del Toro",
+   "Provincia de Chiriquí",
+   "Provincia de Coclé",
+   "Provincia de Colón",
+   "Provincia de Darién",
+   "Provincia de Herrera",
+   "Provincia de Los Santos",
+   "Provincia de Panamá",
+   "Provincia de Panamá Oeste",
+   "Provincia de Veraguas",
+   "Wargandí"
+  ],
+  "eu": [
+   "Bocas del Toroko probintzia",
+   "Chiriqui",
+   "Cocle",
+   "Colongo probintzia",
+   "Darién",
+   "Emberá-Wounaan",
+   "Guna Yala",
+   "Herrerako probintzia",
+   "Los Santosgo probintzia",
+   "Mendebaldeko Panama",
+   "Ngäbe-Buglé",
+   "Panamako probintzia",
+   "Veraguas"
+  ],
+  "fa": [
+   "استان اررا",
+   "استان بوکاس دل تورو",
+   "استان دارئین",
+   "استان لوس سانتوس",
+   "استان پاناما",
+   "استان پاناما اوسته",
+   "استان چیریکی",
+   "استان کلون",
+   "استان کوکله",
+   "ورگواس پروینک"
+  ],
+  "fi": [
+   "Bocas del Toro",
+   "Chiriquí",
+   "Coclén provinssi",
+   "Colón",
+   "Dariénin lääni",
+   "Emberá-Wounaan Comarca",
+   "Guna Yala",
+   "Herreran lääni",
+   "Kuna de Madugandí",
+   "Kuna de Wargandí",
+   "Los Santosin lääni",
+   "Ngöbe-Buglé Comarca",
+   "Veraguasin lääni"
+  ],
+  "fr": [
+   "Bocas del Toro",
+   "Chiriquí",
+   "Coclé",
+   "Colón",
+   "Darién",
+   "Emberá-Wounaan",
+   "Guna Yala",
+   "Herrera",
+   "Kuna de Madugandí",
+   "Kuna de Wargandí",
+   "Los Santos",
+   "Ngöbe-Buglé",
+   "Panama",
+   "Panama Ouest",
+   "Veraguas"
+  ],
+  "gl": [
+   "Comarca Emberá-Wounaan",
+   "Comarca Guna Yala",
+   "Provincia de Bocas del Toro",
+   "Provincia de Chiriquí",
+   "Provincia de Coclé",
+   "Provincia de Colón",
+   "Provincia de Darién",
+   "Provincia de Panamá",
+   "Provincia de Panamá Oeste",
+   "Provincia de Veraguas"
+  ],
+  "gu": [
+   "એન્ગોબે-બુગલ કોમાર્કા",
+   "એમ્બરા-વોઉનાન કોમાર્કા",
+   "કોક્લે પ્રાંત",
+   "કોલોન પ્રાંત",
+   "ગુના યલા",
+   "ચિરિકી પ્રાંત",
+   "ડેરેન પ્રાંત",
+   "બોકાસ ડેલ ટોરો પ્રાંત",
+   "લોસ સાન્ટોસ પ્રાંત",
+   "વેરાગુસ પ્રાંત",
+   "હેરેરા પ્રાંત"
+  ],
+  "he": [
+   "מחוז אררה",
+   "קולון"
+  ],
+  "hi": [
+   "एम्बेरा-वूनान कोमारका",
+   "एरेरा प्रांत",
+   "कोक्ले प्रांत",
+   "कोलोन प्रांत",
+   "गुना याला",
+   "गोब-ब्यूगल कोमारका",
+   "चिरिकी प्रांत",
+   "डैरिएन प्रांत",
+   "पनामा ओएस्ते प्रांत",
+   "बेराग्वास प्रांत",
+   "बोकास देल तोरो प्रांत",
+   "लोस सांतोस प्रांत"
+  ],
+  "hu": [
+   "Nyugat-Panama tartomány"
+  ],
+  "hy": [
+   "Արևմտյան Պանամա",
+   "Էմբերա Վոունաան",
+   "Կոլոն",
+   "Կունա Յալա",
+   "Կունա դե Մադուգանդի",
+   "Նգոբե Բուգլե",
+   "Չիրիկի",
+   "Պանամա նահանգ",
+   "Վերագուաս"
+  ],
+  "id": [
+   "Emberá-Wounaan Comarca",
+   "Guna Yala",
+   "Ngöbe-Buglé Comarca",
+   "Provinsi Bocas del Toro",
+   "Provinsi Chiriquí",
+   "Provinsi Coclé",
+   "Provinsi Colón",
+   "Provinsi Darién",
+   "Provinsi Herrera",
+   "Provinsi Los Santos",
+   "Provinsi Panamá",
+   "Provinsi Panamá Oeste",
+   "Provinsi Veraguas"
+  ],
+  "it": [
+   "Emberá-Wounaan",
+   "Kuna Yala",
+   "Kuna de Madugandí",
+   "Kuna de Wargandí",
+   "Ngäbe-Buglé",
+   "Provincia di Coclé",
+   "Provincia di Panama Ovest",
+   "provincia di Bocas del Toro",
+   "provincia di Chiriquí",
+   "provincia di Colón",
+   "provincia di Darién",
+   "provincia di Herrera",
+   "provincia di Los Santos",
+   "provincia di Panama",
+   "provincia di Veraguas"
+  ],
+  "ja": [
+   "エレーラ県",
+   "エンベラ自治区",
+   "クナ・ヤラ自治区",
+   "コクレ県",
+   "コロン県",
+   "ダリエン県",
+   "チリキ県",
+   "ノベ・ブグレ自治区",
+   "パナマ県",
+   "ベラグアス県",
+   "ボカス・デル・トーロ県",
+   "マドゥガンディ自治区",
+   "ロス・サントス県",
+   "ワルガンディ自治区",
+   "西パナマ県"
+  ],
+  "ka": [
+   "ბოკას-დელ-ტოროს პროვინცია",
+   "გუნა-იალა",
+   "დარიენის პროვინცია",
+   "ემბერა-ვოუნაანი",
+   "ერერას პროვინცია",
+   "ვერაგუასის პროვინცია",
+   "კოკლეს პროვინცია",
+   "კოლონის პროვინცია",
+   "კუნა-დე-ვარგანდი",
+   "კუნა-დე-მადუგანდი",
+   "ლოს-სანტოსის პროვინცია",
+   "ნგობე-ბუგლე",
+   "პანამის პროვინცია",
+   "ჩირიკის პროვინცია"
+  ],
+  "kn": [
+   "ಎಬೆರಾ-ವೌನಾನ್ ಕೊಮಾರ್ಕಾ",
+   "ಕೊಕ್ಲೆ ಪ್ರಾಂತ್ಯ",
+   "ಕೊಲೊನ್ ಪ್ರಾಂತ್ಯ",
+   "ಗುನಾ ಯಲಾ",
+   "ಚಿರ್ವಿವಿ ಪ್ರಾಂತ್ಯ",
+   "ಡೇರಿಯನ್ ಪ್ರಾಂತ್ಯ",
+   "ನೊಬೆ-ಬುಗ್ಲೆ ಕೊಮಾರ್ಕಾ",
+   "ಬೋಕಾಸ್ ಡೆಲ್ ಟೊರೊ ಪ್ರಾಂತ್ಯ",
+   "ಲಾಸ್ ಸ್ಯಾಂಟೋಸ್ ಪ್ರಾಂತ್ಯ",
+   "ವೆರ್ಗುವಾ ಪ್ರಾಂತ್ಯ",
+   "ಹೆರೆರಾ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "구나얄라 특구",
+   "다리엔주",
+   "로스산토스주",
+   "베라과스주",
+   "보카스델토로주",
+   "서파나마주",
+   "에레라주",
+   "엠베라워우난 특구",
+   "응가베부글레 특구",
+   "치리키주",
+   "코클레주",
+   "콜론주",
+   "쿠나데마두간디 특구",
+   "쿠나데와르간디 특구",
+   "파나마주"
+  ],
+  "ku": [
+   "parêzgeha Colónê",
+   "parêzgeha Panamayê",
+   "parêzgeha Panamá Oeste"
+  ],
+  "lt": [
+   "Bokas del Toro provincija",
+   "Darjeno provincija",
+   "Embera Vounaanas",
+   "Hereros provincija",
+   "Koklės provincija",
+   "Kolono provincija",
+   "Kuna Jala",
+   "Kuna de Madugandi",
+   "Kuna de Vargandi",
+   "Los Santoso provincija",
+   "Ngobė Buglė",
+   "Panamos provincija",
+   "Vakarų Panamos provincija",
+   "Veragvaso provincija",
+   "Čiriki provincija"
+  ],
+  "lv": [
+   "Bokasa del Toro",
+   "Darjena",
+   "Embera-Vounaana",
+   "Errera",
+   "Gunajala",
+   "Kokle",
+   "Kolona",
+   "Lossantosa",
+   "Ngobe-Bugle",
+   "Panama",
+   "Rietumpanama",
+   "Veragvasa",
+   "Čiriki"
+  ],
+  "mr": [
+   "एम्बरॅ-वोउनान कॉमार्च",
+   "कोक्ले प्रांत",
+   "कोलोन प्रांत",
+   "गुना यला",
+   "चिरिकि प्रांत",
+   "डॅरिएन प्रांत",
+   "नोबे-बुगल कोमारका",
+   "बोकास डेल टोरो प्रांत",
+   "लॉस सांतोस प्रांत",
+   "वरुगुआस प्रांत",
+   "हेरेरा प्रांत"
+  ],
+  "ms": [
+   "Bocas del Toro Province",
+   "Chiriqui Province",
+   "Cocle Province",
+   "Colon Province",
+   "Darien Province",
+   "Embera-Wounaan Comarca",
+   "Guna Yala",
+   "Herrera Province",
+   "Los Santos Province",
+   "Ngobe-Bugle Comarca",
+   "Veraguas Province"
+  ],
+  "nb": [
+   "Bocas del Toro",
+   "Chiriqui",
+   "Coclé",
+   "Colon provins",
+   "Darien provins",
+   "Embera Wounaan Comarca",
+   "Herrera Kommune",
+   "Kuna Yala",
+   "Los Santos Provins",
+   "Madugandí",
+   "Ngobe-Bugle Comarca",
+   "Panamá",
+   "Veraguas provins"
+  ],
+  "nl": [
+   "Bocas del Toro",
+   "Chiriquí",
+   "Coclé",
+   "Colón",
+   "Darién",
+   "Emberá-Wounaan",
+   "Herrera",
+   "Kuna Yala",
+   "Kuna de Madugandí",
+   "Kuna de Wargandí",
+   "Los Santos",
+   "Ngöbe-Buglé",
+   "Panama",
+   "Panama Oeste",
+   "Veraguas"
+  ],
+  "pl": [
+   "Bocas del Toro",
+   "Chiriquí",
+   "Coclé",
+   "Colón",
+   "Darién",
+   "Emberá-Wounaan",
+   "Herrera",
+   "Kuna Yala",
+   "Los Santos",
+   "Ngöbe-Buglé",
+   "Panama",
+   "Panama Zachodnia",
+   "Veraguas"
+  ],
+  "pt": [
+   "Bocas del Toro",
+   "Chiriqui",
+   "Coclé",
+   "Colón",
+   "Darién",
+   "Emberá",
+   "Herrera",
+   "Kuna Yala",
+   "Los Santos",
+   "Ngöbe-Buglé",
+   "Panamá",
+   "Panamá Oeste",
+   "Veráguas"
+  ],
+  "qu": [
+   "Bocas del Toro pruwinsya",
+   "Chiriquí pruwinsya",
+   "Coclé pruwinsya",
+   "Colón pruwinsya",
+   "Darién pruwinsya",
+   "Herrera pruwinsya",
+   "Los Santos pruwinsya",
+   "Panama pruwinsya",
+   "Veraguas pruwinsya"
+  ],
+  "ro": [
+   "Emberá-Wounaan",
+   "Guna Yala",
+   "Madungandi",
+   "Ngäbe-Buglé",
+   "Provincia Bocas del Toro",
+   "Provincia Chiriquí",
+   "Provincia Coclé",
+   "Provincia Colón",
+   "Provincia Darién",
+   "Provincia Herrera",
+   "Provincia Los Santos",
+   "Provincia Panamá",
+   "Provincia Veraguas",
+   "Wargandi"
+  ],
+  "ru": [
+   "Бокас-дель-Торо",
+   "Верагуас",
+   "Дарьен",
+   "Западная Панама",
+   "Кокле",
+   "Колон",
+   "Куна-Яла",
+   "Куна-де-Варганди",
+   "Куна-де-Мадуганди",
+   "Лос-Сантос",
+   "Нгобе-Бугле",
+   "Панама",
+   "Чирики",
+   "Эмбера-Воунаан",
+   "Эррера"
+  ],
+  "si": [
+   "එන්ගෝබේ-බුග්ලේ කොමර්කා",
+   "එම්බෙරා -වුනාන් කොමර්කා",
+   "කුනා ඩි වර්ගන්ඩි",
+   "කොක්ලේ පළාත",
+   "කොලෝන් පළාත",
+   "ගුණ යාල",
+   "චිරිකි පළාත",
+   "ඩැරියන් පළාත",
+   "පැනමා ඔස්ටේ පළාත",
+   "පැනමා පළාත",
+   "බොකාස් ඩෙල් ටොරෝ පළාත",
+   "මඩුගණ්ඩි",
+   "ලොස් සැන්ටෝස් පළාත",
+   "වේරාගුවාස් පළාත",
+   "හෙරේරා පළාත"
+  ],
+  "sk": [
+   "Panama"
+  ],
+  "sl": [
+   "Kuna Yala",
+   "Provinca Bocas del Toro",
+   "Provinca Panama",
+   "Provincia de Chiriquí",
+   "Provincia de Coclé",
+   "Provincia de Panamá Oeste"
+  ],
+  "sr": [
+   "Даријен"
+  ],
+  "sv": [
+   "Bocas del Toro",
+   "Chiriquí",
+   "Coclé",
+   "Colón",
+   "Darién",
+   "Emberá-Wounaan",
+   "Guna Yala",
+   "Herrera",
+   "Kuna de Madugandí",
+   "Kuna de Wargandí",
+   "Los Santos",
+   "Ngöbe-Buglé",
+   "Panamá",
+   "Veraguas"
+  ],
+  "sw": [
+   "Mkoa wa Bocas del Toro",
+   "Mkoa wa Chiriquí",
+   "Mkoa wa Coclé",
+   "Mkoa wa Colón",
+   "Mkoa wa Herrera",
+   "Mkoa wa Panamá",
+   "Mkoa wa Panamá Oeste",
+   "Mkoa wa Veraguas"
+  ],
+  "ta": [
+   "எம்பெறா -ஒயினான் காமரக்கா",
+   "குணா யாளா",
+   "கோகிலே மாகாணம்",
+   "கோலோன் மாகாணம்",
+   "ங்கோபி-புக்லெ கோமரக்கா",
+   "சிறிகுய் மாகாணம்",
+   "டைரியின் மாகாணம்",
+   "போகஸ் டெல் டோரோ மாகாணம்",
+   "லாஸ் சந்தோஷ் மாகாணம்",
+   "வேராகுவஸ் மாகாணம்",
+   "ஹெறீரா மாகாணம்"
+  ],
+  "te": [
+   "ఎంబెరా-వోనాన్ కామర్సా",
+   "ఎన్గోబ్ బూగుల్ కమార్సా",
+   "కాకల్ ప్రావిన్స్",
+   "కొలోన్ ప్రావిన్స్",
+   "గునా యాలా",
+   "చిరిక్వి ప్రావిన్స్",
+   "డారియెన్ ప్రావిన్స్",
+   "బోకాస్ డెల్ టోరో ప్రావిన్స్",
+   "లాస్ సాంటోస్ ప్రావిన్స్",
+   "వెరాగ్వస్ ప్రావిన్స్",
+   "హెర్రెరా ప్రావిన్స్"
+  ],
+  "th": [
+   "จังหวัดชิริกี",
+   "จังหวัดดาริเอน",
+   "จังหวัดปานามา",
+   "จังหวัดปานามาโอเอสเต",
+   "จังหวัดเบรากวส",
+   "จังหวัดเอร์เรรา",
+   "จังหวัดโกลอน",
+   "จังหวัดโกเกล",
+   "จังหวัดโบกัสเดลโตโร",
+   "จังหวัดโลสซานโตส",
+   "เทศมณฑลกูนายาลา",
+   "เทศมณฑลงอเบ-บูเกล",
+   "เทศมณฑลเอมเบรา-เวานาน"
+  ],
+  "tl": [
+   "Probinsya ng Panama"
+  ],
+  "tr": [
+   "Bocas del Toro",
+   "Chiriqui Province",
+   "Coclé Province",
+   "Colon Province",
+   "Darién",
+   "Embera-Wounaa Comarca",
+   "Guna Yala",
+   "Herrera Province",
+   "Los Santos Province",
+   "Ngöbe-Buglé County",
+   "Panama",
+   "Veraguas Province"
+  ],
+  "uk": [
+   "Бокас-дель-Торо",
+   "Верагуас",
+   "Дар'єн",
+   "Ембера-Воунаан",
+   "Еррера",
+   "Західна Панама",
+   "Кокле",
+   "Колон",
+   "Куна-де-Варґанді",
+   "Куна-де-Мадуґанді",
+   "Лос-Сантос",
+   "Нґобе-Буґле",
+   "Панама",
+   "Чирики",
+   "Ґуна-Яла"
+  ],
+  "ur": [
+   "بوکاس دیل تورو صوبہ",
+   "داریئن صوبہ",
+   "لاس سانتوس صوبہ",
+   "نگابے-بوگلے کومارکا",
+   "ویراگواس صوبہ",
+   "پاناما صوبہ",
+   "پاناما غربی صوبہ",
+   "چیرکی صوبہ",
+   "کولون صوبہ",
+   "کومارکا امبیرا-ووناو",
+   "کونا دے مادوگاندی",
+   "کونا دے وارگاندی",
+   "کوکل صوبہ",
+   "گونا یالا",
+   "ہیریرا صوبہ"
+  ],
+  "vi": [
+   "Bocas del Toro",
+   "Emberá-Wounaan Comarca",
+   "Guna Yala",
+   "Ngobe-Buglé Comarca",
+   "Panamá",
+   "Tỉnh Chiriquí",
+   "Tỉnh Coclé",
+   "Tỉnh Colón",
+   "Tỉnh Darién",
+   "Tỉnh Herrera",
+   "Tỉnh Los Santos",
+   "Veraguas"
+  ],
+  "zh": [
+   "博卡斯德尔托罗省",
+   "博卡斯德爾托羅省",
+   "古納亞拉原住民區",
+   "古纳亚拉原住民区",
+   "埃雷拉省",
+   "奇里基省",
+   "巴拿馬省",
+   "巴拿马省",
+   "恩戈韋-布格萊原住民區",
+   "恩戈韦-布格莱原住民区",
+   "恩貝拉-沃南原住民區",
+   "恩贝拉-沃南原住民区",
+   "洛斯桑托斯省",
+   "瓦尔甘迪原住民区",
+   "瓦爾甘迪原住民區",
+   "科克莱省",
+   "科克萊省",
+   "科隆省",
+   "西巴拿馬省",
+   "貝拉瓜斯省",
+   "贝拉瓜斯省",
+   "达连省",
+   "達連省",
+   "馬杜甘迪原住民區",
+   "马杜甘迪原住民区",
+   "马杜甘迪原住民區"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Panama-Stad"
+  ],
+  "am": [
+   "ፓናማ ከተማ"
+  ],
+  "ar": [
+   "بويرتو أرمويلس",
+   "سان ميغيليتو",
+   "سانتياغو دي فيراغواس",
+   "كولون",
+   "لاس تابلاس، لوس سانتوس",
+   "مدينة بنما",
+   "مقاطعة تشيتري"
+  ],
+  "ay": [
+   "Chitré",
+   "Colón",
+   "David marka",
+   "La Chorrera",
+   "Las Tablas",
+   "Panama marka",
+   "Penonomé",
+   "Santiago de Veraguas"
+  ],
+  "az": [
+   "Kolon",
+   "Panama"
+  ],
+  "be": [
+   "Давід",
+   "Калон",
+   "Ла-Чарэра",
+   "Панама",
+   "Пенаноме",
+   "Чытрэ"
+  ],
+  "bg": [
+   "Колон",
+   "Панама"
+  ],
+  "bn": [
+   "কোলন",
+   "পানামা সিটি"
+  ],
+  "bo": [
+   "པ་ན་མ།"
+  ],
+  "bs": [
+   "Panama City"
+  ],
+  "ca": [
+   "Chitré",
+   "Ciutat de Panamà",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Natá",
+   "Penonomé",
+   "Puerto Armuelles",
+   "Santiago de Veraguas"
+  ],
+  "ckb": [
+   "پەنەما سیتی"
+  ],
+  "cs": [
+   "Chitré",
+   "Colón",
+   "La Chorrera",
+   "Panamá",
+   "Penonomé",
+   "Santiago de Veraguas"
+  ],
+  "cy": [
+   "Dinas Panama",
+   "Penonomé"
+  ],
+  "da": [
+   "Chitré",
+   "Colón",
+   "Panama City",
+   "Penonomé",
+   "Santiago de Veraguas"
+  ],
+  "de": [
+   "Chitré",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Las Tablas",
+   "Natá",
+   "Panama-Stadt",
+   "Penonomé",
+   "San Miguelito",
+   "Santiago de Veraguas"
+  ],
+  "dz": [
+   "ཀོ་ལོན།",
+   "སཱན་ ཇོསེ་ཌི་ ཌི་ཝིཌ།"
+  ],
+  "el": [
+   "Κολόν",
+   "Λα Τσορέρα",
+   "Νταβίδ",
+   "Πουέρτο Αρμουέλλες",
+   "Πόλη του Παναμά",
+   "Τσιτρέ"
+  ],
+  "en": [
+   "Chitré",
+   "Colón City",
+   "David",
+   "La Chorrera",
+   "Las Cumbres",
+   "Las Tablas",
+   "Natá de los Caballeros",
+   "Pacora",
+   "Panama City",
+   "Penonomé",
+   "Puerto Armuelles",
+   "San Miguelito District",
+   "Santiago de Veraguas"
+  ],
+  "eo": [
+   "Chitré",
+   "David",
+   "Kolonurbo",
+   "La Chorrera",
+   "Las Tablas",
+   "Panamurbo",
+   "Penonomé",
+   "San Miguelito",
+   "Santiago de Veraguas"
+  ],
+  "es": [
+   "Chitré",
+   "Ciudad de Colón",
+   "Ciudad de Panamá",
+   "David",
+   "La Chorrera",
+   "Las Cumbres",
+   "Las Tablas",
+   "Natá de los Caballeros",
+   "Pacora",
+   "Penonomé",
+   "Puerto Armuelles",
+   "San Miguelito",
+   "Santiago de Veraguas"
+  ],
+  "et": [
+   "Colón",
+   "Panamá"
+  ],
+  "eu": [
+   "Panama Hiria"
+  ],
+  "fa": [
+   "داوید",
+   "سانتیاگو د وراگواس",
+   "لا چوررا",
+   "پاناماسیتی",
+   "پنونومه",
+   "چیتره",
+   "کلون"
+  ],
+  "fi": [
+   "Chitré",
+   "Colón",
+   "David",
+   "Las Tablas",
+   "Natá de los Caballeros",
+   "Panamá",
+   "Penonomé",
+   "Santiago de Veraguas"
+  ],
+  "fo": [
+   "Colón"
+  ],
+  "fr": [
+   "Chitré",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Las Cumbres",
+   "Las Tablas",
+   "Natá",
+   "Pacora",
+   "Panama",
+   "Penonomé",
+   "Puerto Armuelles",
+   "San Miguelito",
+   "Santiago de Veraguas"
+  ],
+  "ga": [
+   "Cathair Colón",
+   "David",
+   "Las Cumbres",
+   "Pacora",
+   "Panamá"
+  ],
+  "gl": [
+   "Cidade de Panamá",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Penonomé",
+   "Santiago de Veraguas"
+  ],
+  "gn": [
+   "Táva Panama"
+  ],
+  "gu": [
+   "કોલન",
+   "પનામા સિટી"
+  ],
+  "ha": [
+   "Panama"
+  ],
+  "he": [
+   "דוד",
+   "לה צ'וררה",
+   "פנמה סיטי",
+   "צ'יטרה",
+   "קולון"
+  ],
+  "hi": [
+   "कोलोन",
+   "चित्रे",
+   "दाबिद",
+   "नाता दे लोस काबाएरोस",
+   "पनामा सिटी",
+   "पाकोरा",
+   "पुएर्तो आर्मुएलेस",
+   "पेनोनोमे",
+   "ला चोरेरा",
+   "लास कुम्ब्रेस",
+   "लास ताब्लास",
+   "सैंटियागो दे वेरागुआस"
+  ],
+  "hr": [
+   "Colón",
+   "Panamá"
+  ],
+  "ht": [
+   "Panama"
+  ],
+  "hu": [
+   "Chitré",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Panamaváros",
+   "Santiago de Veraguas"
+  ],
+  "hy": [
+   "Դավիդ",
+   "Կոլոն",
+   "Պանամա",
+   "Սանտյագո դե Վարագուաս"
+  ],
+  "id": [
+   "Colón",
+   "David",
+   "Kota Panama"
+  ],
+  "is": [
+   "Colón",
+   "Panamaborg"
+  ],
+  "it": [
+   "Chitré",
+   "Colón",
+   "David",
+   "Las Cumbres",
+   "Las Tablas",
+   "Natá de los Caballeros",
+   "Pacora",
+   "Panama",
+   "Penonomé",
+   "Puerto Armuelles",
+   "Santiago de Veraguas",
+   "distretto di San Miguelito"
+  ],
+  "ja": [
+   "コロン",
+   "サンティアゴ・デ・ベラグアス",
+   "サン・ミゲリート",
+   "ダビッド",
+   "チトレ",
+   "パコラ",
+   "パナマ市",
+   "ペノノメ",
+   "ラス・クンブレス",
+   "ラス・タブラス",
+   "ラ・チョレラ"
+  ],
+  "ka": [
+   "დავიდი",
+   "კოლონი",
+   "ლა-ჩორერა",
+   "ლას-კუმბრესი",
+   "ნატა (კოკლე)",
+   "პაკორა",
+   "პანამა",
+   "პენონომე",
+   "პუერტო-არმუელიესი",
+   "სან-მიგელიტო",
+   "სანტიაგო-დე-ვერაგუასი",
+   "ჩიტრე"
+  ],
+  "kk": [
+   "Панама (қала)"
+  ],
+  "kn": [
+   "ಕೊಲೊನ್",
+   "ಪನಾಮ ನಗರ"
+  ],
+  "ko": [
+   "다비드",
+   "라스타블라스",
+   "라초레라",
+   "산티아고데베라과스",
+   "치트레",
+   "콜론",
+   "파나마시티",
+   "페노노메"
+  ],
+  "ky": [
+   "Панама шаары"
+  ],
+  "lb": [
+   "David",
+   "Panama-Stad"
+  ],
+  "lt": [
+   "Davidas",
+   "Kolonas",
+   "La Čorera",
+   "Las Tablasas",
+   "Nata",
+   "Panama",
+   "Penonomė",
+   "Puerto Armueljesas",
+   "San Migelitas",
+   "Veragvaso Santjagas",
+   "Čitrė"
+  ],
+  "lv": [
+   "Davida",
+   "Kolona",
+   "Panama",
+   "Penonome",
+   "Santjago de Veragvasa"
+  ],
+  "mg": [
+   "Panama (tanàna)",
+   "San Miguelito (Panama)"
+  ],
+  "mk": [
+   "Панама"
+  ],
+  "ml": [
+   "ഡേവിഡ്",
+   "പനാമ സിറ്റി"
+  ],
+  "mn": [
+   "Панама Хот"
+  ],
+  "mr": [
+   "कॉलोन",
+   "पनामा सिटी"
+  ],
+  "ms": [
+   "Colon",
+   "Kota Panama"
+  ],
+  "mt": [
+   "Belt tal-Panama"
+  ],
+  "nb": [
+   "Colón",
+   "David",
+   "Las Cumbres",
+   "Panama by",
+   "Penonomé",
+   "San Miguelito District"
+  ],
+  "nl": [
+   "Chitré",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Las Cumbres",
+   "Las Tablas",
+   "Natá",
+   "Pacora",
+   "Panama-Stad",
+   "Penonomé, Coclé",
+   "Puerto Armuelles",
+   "San Miguelito",
+   "Santiago de Veraguas"
+  ],
+  "pa": [
+   "ਪਨਾਮਾ ਸ਼ਹਿਰ"
+  ],
+  "pl": [
+   "Chitré",
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Las Cumbres",
+   "Las Tablas",
+   "Natá de los Caballeros",
+   "Pacora",
+   "Panama",
+   "Penonomé",
+   "Puerto Armuelles",
+   "San Miguelito",
+   "Santiago de Veraguas"
+  ],
+  "pt": [
+   "Chitré",
+   "Cidade do Panamá",
+   "Colón",
+   "David",
+   "Las Tablas",
+   "Penonomé",
+   "Puerto Armuelles",
+   "San Miguelito",
+   "Santiago de Veráguas"
+  ],
+  "qu": [
+   "Panama llaqta"
+  ],
+  "ro": [
+   "Ciudad de Panamá",
+   "David",
+   "Penonomé"
+  ],
+  "ru": [
+   "Давид",
+   "Колон",
+   "Ла-Чоррера",
+   "Лас-Таблас",
+   "Панама",
+   "Пенономе",
+   "Сан-Мигелито",
+   "Сантьяго-де-Верагуас",
+   "Читре"
+  ],
+  "sd": [
+   "پاناما شهر"
+  ],
+  "si": [
+   "කොලෝන්",
+   "පැනමා නගරය"
+  ],
+  "sk": [
+   "La Chorrera",
+   "Panama",
+   "Santiago de Veraguas"
+  ],
+  "sl": [
+   "Colón",
+   "David",
+   "La Chorrera",
+   "Panama City",
+   "Penonomé",
+   "Santiago de Veraguas"
+  ],
+  "sm": [
+   "Aai o Panama"
+  ],
+  "sn": [
+   "Panama City"
+  ],
+  "sq": [
+   "Qyteti i Panamasë"
+  ],
+  "sr": [
+   "Колон",
+   "Панама"
+  ],
+  "sv": [
+   "Chitré",
+   "Colón",
+   "Panama City",
+   "Penonomé"
+  ],
+  "sw": [
+   "Colón",
+   "David (Chiriquí)",
+   "La Chorrera (Panama)",
+   "Panama City",
+   "Santiago de Veraguas",
+   "Wilaya ya San Miguelito"
+  ],
+  "ta": [
+   "கொலோன்",
+   "பனாமா நகரம்"
+  ],
+  "te": [
+   "కోలోన్",
+   "పనామా నగరం"
+  ],
+  "tg": [
+   "Давид (Панама)",
+   "Колон (Панама)",
+   "Панама",
+   "Сантяго-де-Верагуас"
+  ],
+  "th": [
+   "ชิเตร",
+   "ซานเตียโกเดเบรากวส",
+   "ดาบิด",
+   "ปานามาซิตี",
+   "ลัสตาบลัส",
+   "ลาชอร์เรรา",
+   "เปโนโนเม",
+   "โกลอน"
+  ],
+  "tk": [
+   "Panama"
+  ],
+  "tl": [
+   "Lungsod ng Panama"
+  ],
+  "to": [
+   "Panamā"
+  ],
+  "tr": [
+   "Colón",
+   "Panama"
+  ],
+  "tt": [
+   "Давид",
+   "Колон",
+   "Ла-Чоррера",
+   "Панама (шәһәр)",
+   "Сантьяго-де-Верагвас"
+  ],
+  "uk": [
+   "Давид",
+   "Колон",
+   "Ла-Чоррера",
+   "Лас-Таблас",
+   "Панама",
+   "Пенономе",
+   "Сантяґо-де-Вераґуас",
+   "Читре"
+  ],
+  "ur": [
+   "سان میگولیتو ضلع",
+   "سانتیاگو دے ویراگواس",
+   "لا شوریرا، پناما",
+   "لاس ٹابلاس، لاس سانٹوس",
+   "لاس کومبریس",
+   "پاناما شہر",
+   "پینونومے، کوکلے",
+   "چیترے",
+   "ڈیوڈ، چیرکی",
+   "کولون"
+  ],
+  "uz": [
+   "Kolon",
+   "Panama shahri"
+  ],
+  "vi": [
+   "Colon",
+   "San Miguelito",
+   "Santiago de Veraguas",
+   "Thành phố Panama"
+  ],
+  "yo": [
+   "Ìlú Panamá"
+  ],
+  "zh": [
+   "佩诺诺梅",
+   "圣地亚哥-德贝拉瓜斯",
+   "圣地亚哥-的贝拉瓜斯",
+   "圣米格利托区",
+   "奇特雷",
+   "巴拿馬城",
+   "巴拿马城",
+   "帕科拉",
+   "戴维",
+   "拉斯塔布拉斯",
+   "拉斯昆布雷斯",
+   "拉祖利拉",
+   "科隆",
+   "納塔德洛斯卡巴列羅斯",
+   "聖地亞哥-德貝拉瓜斯",
+   "聖米格利托區",
+   "阿穆埃耶斯港"
+  ],
+  "zu": [
+   "i-Panama City"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "الجمعية الوطنية لبنما"
+  ],
+  "ca": [
+   "Assemblea Nacional de Panamà"
+  ],
+  "cs": [
+   "Národní shromáždění Panamy"
+  ],
+  "cy": [
+   "Cynulliad Cenedlaethol Panama"
+  ],
+  "de": [
+   "Nationalversammlung"
+  ],
+  "en": [
+   "National Assembly of Panama"
+  ],
+  "eo": [
+   "Nacia Asembleo de Panamo"
+  ],
+  "es": [
+   "Asamblea Nacional de Panamá"
+  ],
+  "eu": [
+   "Panamako Batzar Nazionala"
+  ],
+  "fr": [
+   "Assemblée nationale du Panama"
+  ],
+  "ga": [
+   "Comhthionól Náisiúnta Phanama"
+  ],
+  "he": [
+   "האספה הלאומית של פנמה"
+  ],
+  "hy": [
+   "Պանամայի Ազգային ասամբլեա"
+  ],
+  "id": [
+   "Majelis Nasional (Panama)"
+  ],
+  "it": [
+   "Assemblea nazionale"
+  ],
+  "ja": [
+   "国民議会"
+  ],
+  "ka": [
+   "პანამის ეროვნული ასამბლეა"
+  ],
+  "ko": [
+   "국민의회"
+  ],
+  "pt": [
+   "Assembleia Nacional do Panamá"
+  ],
+  "ru": [
+   "Национальная ассамблея Панамы"
+  ],
+  "sk": [
+   "Národné zhromaždenie Panamy"
+  ],
+  "sv": [
+   "Panamas nationalförsamling"
+  ],
+  "zh": [
+   "国民议会"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "خوسيه راؤول مولينو"
+  ],
+  "cs": [
+   "José Raúl Mulino"
+  ],
+  "de": [
+   "José Raúl Mulino"
+  ],
+  "el": [
+   "Χοσέ Ραούλ Μουλίνο"
+  ],
+  "en": [
+   "José Raúl Mulino"
+  ],
+  "eo": [
+   "José Raúl Mulino"
+  ],
+  "es": [
+   "José Raúl Mulino"
+  ],
+  "fi": [
+   "José Raúl Mulino"
+  ],
+  "fr": [
+   "José Raúl Mulino"
+  ],
+  "ga": [
+   "José Raúl Mulino"
+  ],
+  "he": [
+   "חוסה ראול מולינו"
+  ],
+  "hi": [
+   "ख़ोसे राउल मुलिनो"
+  ],
+  "id": [
+   "José Raúl Mulino"
+  ],
+  "it": [
+   "José Raúl Mulino"
+  ],
+  "ja": [
+   "ホセ・ラウル・ムリーノ"
+  ],
+  "ka": [
+   "ხოსე რაულ მულინო"
+  ],
+  "ko": [
+   "호세 라울 물리노"
+  ],
+  "lb": [
+   "José Raúl Mulino"
+  ],
+  "lv": [
+   "Hosē Rauls Mulino"
+  ],
+  "mg": [
+   "José Raul Mulino Quintero"
+  ],
+  "nb": [
+   "José Raúl Mulino"
+  ],
+  "nl": [
+   "José Raúl Mulino"
+  ],
+  "pl": [
+   "José Raúl Mulino"
+  ],
+  "pt": [
+   "José Raúl Mulino"
+  ],
+  "ro": [
+   "José Raúl Mulino"
+  ],
+  "ru": [
+   "Хосе Рауль Мулино"
+  ],
+  "th": [
+   "โฮเซ ราอุล มูลิโน"
+  ],
+  "tr": [
+   "José Raúl Mulino"
+  ],
+  "tt": [
+   "Хосе Рауль Мулино"
+  ],
+  "uk": [
+   "Хосе Рауль Муліно"
+  ],
+  "vi": [
+   "José Raúl Mulino"
+  ],
+  "zh": [
+   "何塞·劳尔·穆利诺"
+  ]
+ }
+}

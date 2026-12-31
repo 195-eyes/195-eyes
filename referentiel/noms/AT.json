@@ -1,0 +1,3508 @@
+{
+ "code": "AT",
+ "fiche": "Q40",
+ "nom": {
+  "af": [
+   "Oostenryk"
+  ],
+  "am": [
+   "ኦስትሪያ"
+  ],
+  "ar": [
+   "النمسا"
+  ],
+  "ay": [
+   "Austriya"
+  ],
+  "az": [
+   "Avstriya"
+  ],
+  "be": [
+   "Аўстрыя"
+  ],
+  "bg": [
+   "Австрия"
+  ],
+  "bn": [
+   "অস্ট্রিয়া"
+  ],
+  "bo": [
+   "ཨོ་སི་ཐྲི་ཡ།"
+  ],
+  "bs": [
+   "Austrija"
+  ],
+  "ca": [
+   "Àustria"
+  ],
+  "ckb": [
+   "نەمسا"
+  ],
+  "cs": [
+   "Rakousko"
+  ],
+  "cy": [
+   "Awstria"
+  ],
+  "da": [
+   "Østrig"
+  ],
+  "de": [
+   "Österreich"
+  ],
+  "dv": [
+   "އޮސްޓްރިއާ"
+  ],
+  "dz": [
+   "ཨས་ཊི་ཡ"
+  ],
+  "el": [
+   "Αυστρία"
+  ],
+  "en": [
+   "Austria"
+  ],
+  "eo": [
+   "Aŭstrio"
+  ],
+  "es": [
+   "Austria"
+  ],
+  "et": [
+   "Austria"
+  ],
+  "eu": [
+   "Austria"
+  ],
+  "fa": [
+   "اتریش"
+  ],
+  "fi": [
+   "Itävalta"
+  ],
+  "fj": [
+   "Austria"
+  ],
+  "fo": [
+   "Eysturríki"
+  ],
+  "fr": [
+   "Autriche"
+  ],
+  "ga": [
+   "an Ostair"
+  ],
+  "gl": [
+   "Austria"
+  ],
+  "gn": [
+   "Áuteria"
+  ],
+  "gu": [
+   "ઑસ્ટ્રિયા"
+  ],
+  "ha": [
+   "Austriya"
+  ],
+  "he": [
+   "אוסטריה"
+  ],
+  "hi": [
+   "ऑस्ट्रिया"
+  ],
+  "hr": [
+   "Austrija"
+  ],
+  "ht": [
+   "Otrich"
+  ],
+  "hu": [
+   "Ausztria"
+  ],
+  "hy": [
+   "Ավստրիա"
+  ],
+  "id": [
+   "Austria"
+  ],
+  "ig": [
+   "Austria"
+  ],
+  "is": [
+   "Austurríki"
+  ],
+  "it": [
+   "Austria"
+  ],
+  "ja": [
+   "オーストリア"
+  ],
+  "ka": [
+   "ავსტრია"
+  ],
+  "kk": [
+   "Аустрия"
+  ],
+  "kl": [
+   "Østrigi"
+  ],
+  "km": [
+   "អូទ្រីស"
+  ],
+  "kn": [
+   "ಆಸ್ಟ್ರಿಯ"
+  ],
+  "ko": [
+   "오스트리아"
+  ],
+  "ku": [
+   "Awistirya"
+  ],
+  "ky": [
+   "Австрия"
+  ],
+  "lb": [
+   "Éisträich"
+  ],
+  "lo": [
+   "ປະເທດໂອຕະລິດ"
+  ],
+  "lt": [
+   "Austrija"
+  ],
+  "lv": [
+   "Austrija"
+  ],
+  "mg": [
+   "Aotrisy"
+  ],
+  "mi": [
+   "Ateria"
+  ],
+  "mk": [
+   "Австрија"
+  ],
+  "ml": [
+   "ഓസ്ട്രിയ"
+  ],
+  "mn": [
+   "Австри"
+  ],
+  "mr": [
+   "ऑस्ट्रिया"
+  ],
+  "ms": [
+   "Austria"
+  ],
+  "mt": [
+   "Awstrija"
+  ],
+  "my": [
+   "သြစတြီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Østerrike"
+  ],
+  "ne": [
+   "अस्ट्रिया"
+  ],
+  "nl": [
+   "Oostenrijk"
+  ],
+  "om": [
+   "Oostiriyaa"
+  ],
+  "pa": [
+   "ਆਸਟਰੀਆ"
+  ],
+  "pl": [
+   "Austria"
+  ],
+  "ps": [
+   "اتريش"
+  ],
+  "pt": [
+   "Áustria"
+  ],
+  "qu": [
+   "Awstiriya"
+  ],
+  "ro": [
+   "Austria"
+  ],
+  "ru": [
+   "Австрия"
+  ],
+  "rw": [
+   "Ositiriya"
+  ],
+  "sd": [
+   "آسٽريا"
+  ],
+  "si": [
+   "ඔස්ට් රියාව"
+  ],
+  "sk": [
+   "Rakúsko"
+  ],
+  "sl": [
+   "Avstrija"
+  ],
+  "sm": [
+   "Oseteria"
+  ],
+  "sn": [
+   "Austria"
+  ],
+  "so": [
+   "Austriya"
+  ],
+  "sq": [
+   "Austria"
+  ],
+  "sr": [
+   "Аустрија"
+  ],
+  "st": [
+   "Austria"
+  ],
+  "sv": [
+   "Österrike"
+  ],
+  "sw": [
+   "Austria"
+  ],
+  "ta": [
+   "ஆஸ்திரியா"
+  ],
+  "te": [
+   "ఆస్ట్రియా"
+  ],
+  "tg": [
+   "Утриш"
+  ],
+  "th": [
+   "ประเทศออสเตรีย"
+  ],
+  "tk": [
+   "Awstriýa"
+  ],
+  "tl": [
+   "Austria"
+  ],
+  "to": [
+   "ʻAositulia"
+  ],
+  "tr": [
+   "Avusturya"
+  ],
+  "tt": [
+   "Австрия"
+  ],
+  "ug": [
+   "ئاۋستىرىيە"
+  ],
+  "uk": [
+   "Австрія"
+  ],
+  "ur": [
+   "آسٹریا"
+  ],
+  "uz": [
+   "Avstriya"
+  ],
+  "vi": [
+   "Áo"
+  ],
+  "yo": [
+   "Austríà"
+  ],
+  "zh": [
+   "奥地利",
+   "奧地利"
+  ],
+  "zu": [
+   "I-Ostriya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Republiek Oostenryk"
+  ],
+  "bg": [
+   "Република Австрия"
+  ],
+  "ca": [
+   "Estat austríac",
+   "Ostalriche",
+   "República Federal d'Àustria",
+   "República d'Àustria",
+   "Segona República d'Àustria"
+  ],
+  "ckb": [
+   "ئوتریش",
+   "ئۆستریا"
+  ],
+  "cs": [
+   "Rakouská republika"
+  ],
+  "de": [
+   "Republik Österreich",
+   "Zweite Republik"
+  ],
+  "el": [
+   "Δημοκρατία της Αυστρίας"
+  ],
+  "en": [
+   "Republic of Austria"
+  ],
+  "eo": [
+   "Aŭstrujo"
+  ],
+  "es": [
+   "República de Austria"
+  ],
+  "et": [
+   "Austria Vabariik"
+  ],
+  "fi": [
+   "Itävallan tasavalta"
+  ],
+  "fr": [
+   "République d'Autriche"
+  ],
+  "ga": [
+   "An Ostair"
+  ],
+  "gu": [
+   "રિપબ્લિક ઓફ ઓસ્ટ્રિયા"
+  ],
+  "hr": [
+   "Republika Austrija"
+  ],
+  "ht": [
+   "Repiblik Otrich"
+  ],
+  "ja": [
+   "オーストリア共和国",
+   "オーストリー"
+  ],
+  "kk": [
+   "Австрия",
+   "Австрия Республикасы",
+   "Аустрия Республикасы"
+  ],
+  "lb": [
+   "Republik Éisträich"
+  ],
+  "mk": [
+   "Република Австрија"
+  ],
+  "mt": [
+   "Repubblika tal-Awstrija"
+  ],
+  "nl": [
+   "republiek Oostenrijk"
+  ],
+  "pl": [
+   "Republika Austrii"
+  ],
+  "pt": [
+   "República da Áustria"
+  ],
+  "ro": [
+   "Republica Austria"
+  ],
+  "ru": [
+   "Австрийская Республика",
+   "Республика Австрия"
+  ],
+  "sd": [
+   "آسٽريا جي ريپبلڪ",
+   "جمھوريہ آسٽريا"
+  ],
+  "si": [
+   "‍‍ඔස්ට්‍රියාව"
+  ],
+  "sk": [
+   "Rakúska republika"
+  ],
+  "sm": [
+   "Austilia"
+  ],
+  "ta": [
+   "ஆசுத்திரியா",
+   "ஆஸ்ட்ரியா"
+  ],
+  "th": [
+   "Austria",
+   "สหพันธ์สาธารณรัฐออสเตรีย",
+   "สาธารณรัฐออสเตรีย",
+   "ออสเตรีย",
+   "เอิสเทอร์ไรช์"
+  ],
+  "tr": [
+   "Avusturya Cumhuriyeti"
+  ],
+  "uk": [
+   "Австрійська республіка",
+   "Республіка Австрія"
+  ],
+  "vi": [
+   "Cộng hoà Áo",
+   "Cộng hòa Áo"
+  ],
+  "zh": [
+   "奥地利共和国",
+   "奧地利共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "نمساوي",
+   "نمساوية",
+   "نمساويون"
+  ],
+  "bn": [
+   "অস্ট্রীয়"
+  ],
+  "da": [
+   "østriger"
+  ],
+  "de": [
+   "Österreicher",
+   "Österreicherin",
+   "Österreicherinnen"
+  ],
+  "en": [
+   "Austrian"
+  ],
+  "eo": [
+   "Aŭstrio"
+  ],
+  "es": [
+   "austriaco"
+  ],
+  "fr": [
+   "Autrichien",
+   "Autrichienne"
+  ],
+  "ga": [
+   "Ostarach"
+  ],
+  "he": [
+   "אוסטרי",
+   "אוסטרית"
+  ],
+  "hu": [
+   "osztrák"
+  ],
+  "it": [
+   "austriaca",
+   "austriache",
+   "austriaci",
+   "austriaco"
+  ],
+  "nl": [
+   "Oostenrijker"
+  ],
+  "pt": [
+   "austríaco"
+  ],
+  "ro": [
+   "austriac",
+   "austriacă",
+   "austrieci"
+  ],
+  "ru": [
+   "австриец",
+   "австрийка",
+   "австрийцы"
+  ],
+  "sv": [
+   "österrikare"
+  ],
+  "uk": [
+   "австрійка",
+   "австрійці",
+   "австріяка",
+   "австріяки",
+   "австріячка",
+   "австрієць"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Wene"
+  ],
+  "am": [
+   "ቪየና"
+  ],
+  "ar": [
+   "فيينا"
+  ],
+  "ay": [
+   "Wien"
+  ],
+  "az": [
+   "Vyana"
+  ],
+  "be": [
+   "Вена"
+  ],
+  "bg": [
+   "Виена"
+  ],
+  "bn": [
+   "ভিয়েনা"
+  ],
+  "bo": [
+   "ཝི་ཨེ་ན།"
+  ],
+  "bs": [
+   "Beč"
+  ],
+  "ca": [
+   "Viena"
+  ],
+  "ckb": [
+   "ڤیێنا"
+  ],
+  "cs": [
+   "Vídeň"
+  ],
+  "cy": [
+   "Fienna"
+  ],
+  "da": [
+   "Wien"
+  ],
+  "de": [
+   "Wien"
+  ],
+  "el": [
+   "Βιέννη"
+  ],
+  "en": [
+   "Vienna"
+  ],
+  "eo": [
+   "Vieno"
+  ],
+  "es": [
+   "Viena"
+  ],
+  "et": [
+   "Viin"
+  ],
+  "eu": [
+   "Viena"
+  ],
+  "fa": [
+   "وین"
+  ],
+  "fi": [
+   "Wien"
+  ],
+  "fo": [
+   "Wien"
+  ],
+  "fr": [
+   "Vienne"
+  ],
+  "ga": [
+   "Vín"
+  ],
+  "gl": [
+   "Viena"
+  ],
+  "gn": [
+   "Viéna"
+  ],
+  "gu": [
+   "વિયેના"
+  ],
+  "ha": [
+   "Vienna"
+  ],
+  "he": [
+   "וינה"
+  ],
+  "hi": [
+   "वियना"
+  ],
+  "hr": [
+   "Beč"
+  ],
+  "ht": [
+   "Vyèn"
+  ],
+  "hu": [
+   "Bécs"
+  ],
+  "hy": [
+   "Վիեննա"
+  ],
+  "id": [
+   "Wina"
+  ],
+  "is": [
+   "Vín"
+  ],
+  "it": [
+   "Vienna"
+  ],
+  "ja": [
+   "ウィーン"
+  ],
+  "ka": [
+   "ვენა"
+  ],
+  "kk": [
+   "Вена"
+  ],
+  "kl": [
+   "Wien"
+  ],
+  "kn": [
+   "ವಿಯೆನ್ನ"
+  ],
+  "ku": [
+   "Viyana"
+  ],
+  "ky": [
+   "Вена"
+  ],
+  "lb": [
+   "Wien"
+  ],
+  "lt": [
+   "Viena"
+  ],
+  "lv": [
+   "Vīne"
+  ],
+  "mg": [
+   "Vienna"
+  ],
+  "mi": [
+   "Whiena"
+  ],
+  "mk": [
+   "Виена"
+  ],
+  "ml": [
+   "വിയന്ന"
+  ],
+  "mn": [
+   "Вена"
+  ],
+  "mr": [
+   "व्हियेना"
+  ],
+  "ms": [
+   "Vienna"
+  ],
+  "mt": [
+   "Vjenna"
+  ],
+  "my": [
+   "ဗီယင်နာမြို့"
+  ],
+  "nb": [
+   "Wien"
+  ],
+  "ne": [
+   "भियना"
+  ],
+  "nl": [
+   "Wenen"
+  ],
+  "pa": [
+   "ਵਿਆਨਾ"
+  ],
+  "pl": [
+   "Wiedeń"
+  ],
+  "ps": [
+   "وين"
+  ],
+  "pt": [
+   "Viena"
+  ],
+  "qu": [
+   "Wien"
+  ],
+  "ro": [
+   "Viena"
+  ],
+  "ru": [
+   "Вена"
+  ],
+  "sd": [
+   "ويانا"
+  ],
+  "si": [
+   "වියානා"
+  ],
+  "sk": [
+   "Viedeň"
+  ],
+  "sl": [
+   "Dunaj"
+  ],
+  "sn": [
+   "Vienna"
+  ],
+  "so": [
+   "Fiyena"
+  ],
+  "sq": [
+   "Vjena"
+  ],
+  "sr": [
+   "Беч"
+  ],
+  "st": [
+   "Vienna"
+  ],
+  "sv": [
+   "Wien"
+  ],
+  "sw": [
+   "Vienna"
+  ],
+  "ta": [
+   "வியன்னா"
+  ],
+  "te": [
+   "వియెన్నా"
+  ],
+  "tg": [
+   "Вена"
+  ],
+  "th": [
+   "เวียนนา"
+  ],
+  "tk": [
+   "Wena"
+  ],
+  "tl": [
+   "Viena"
+  ],
+  "to": [
+   "Viena"
+  ],
+  "tr": [
+   "Viyana"
+  ],
+  "tt": [
+   "Вена"
+  ],
+  "ug": [
+   "Wyéna"
+  ],
+  "uk": [
+   "Відень"
+  ],
+  "ur": [
+   "ویانا"
+  ],
+  "uz": [
+   "Vena"
+  ],
+  "vi": [
+   "Viên"
+  ],
+  "xh": [
+   "EVienna"
+  ],
+  "yo": [
+   "Fienna"
+  ],
+  "zh": [
+   "維也納",
+   "维也纳"
+  ],
+  "zu": [
+   "i-Vienna"
+  ]
+ },
+ "region": {
+  "af": [
+   "Burgenland",
+   "Karinthië",
+   "Neder-Oostenryk",
+   "Opper-Oostenryk",
+   "Salzburg",
+   "Stiermarke",
+   "Tirool",
+   "Vorarlberg",
+   "Wene"
+  ],
+  "am": [
+   "ቪየና"
+  ],
+  "ar": [
+   "النمسا السفلى",
+   "النمسا العليا",
+   "بورغنلاند",
+   "تيرول",
+   "سالزبورغ",
+   "شتايرمارك",
+   "فورارلبرغ",
+   "فيينا",
+   "كيرنتن"
+  ],
+  "ay": [
+   "Wien"
+  ],
+  "az": [
+   "Aşağı Avstriya",
+   "Burqenland",
+   "Forarlberq",
+   "Karintiya",
+   "Tirol",
+   "Vyana",
+   "Yuxarı Avstriya",
+   "Zalsburq",
+   "Ştiriya"
+  ],
+  "be": [
+   "Бургенланд",
+   "Вена",
+   "Верхняя Аўстрыя",
+   "Зальцбург",
+   "Карынтыя",
+   "Ніжняя Аўстрыя",
+   "Форарльберг",
+   "Ціроль",
+   "Штырыя"
+  ],
+  "bg": [
+   "Бургенланд",
+   "Виена",
+   "Горна Австрия",
+   "Долна Австрия",
+   "Залцбург",
+   "Каринтия",
+   "Тирол",
+   "Форарлберг",
+   "Щирия"
+  ],
+  "bn": [
+   "ঊর্ধ্ব অস্ট্রিয়া",
+   "কের্ন্টেন",
+   "টিরোল",
+   "নিম্ন অস্ট্রিয়া",
+   "বুর্গেনলান্ড",
+   "ভিয়েনা",
+   "ভোরালবার্গ",
+   "সলজবুর্গ",
+   "স্টায়রিয়া"
+  ],
+  "bo": [
+   "ཝི་ཨེ་ན།"
+  ],
+  "bs": [
+   "Beč",
+   "Donja Austrija",
+   "Gornja Austrija",
+   "Gradišće",
+   "Koruška",
+   "Salzburg",
+   "Tirol",
+   "Vorarlberg",
+   "Štajerska"
+  ],
+  "ca": [
+   "Alta Àustria",
+   "Baixa Àustria",
+   "Burgenland",
+   "Caríntia",
+   "Estat del Tirol",
+   "Estíria",
+   "Viena",
+   "Vorarlberg",
+   "estat de Salzburg"
+  ],
+  "ckb": [
+   "سالزبۆرگ",
+   "ڤیێنا"
+  ],
+  "cs": [
+   "Burgenland",
+   "Dolní Rakousy",
+   "Horní Rakousy",
+   "Korutany",
+   "Salcbursko",
+   "Tyrolsko",
+   "Vorarlbersko",
+   "Vídeň",
+   "Štýrsko"
+  ],
+  "cy": [
+   "Awstria Isaf",
+   "Awstria Uchaf",
+   "Burgenland",
+   "Carinthia",
+   "Fienna",
+   "Styria",
+   "Tirol",
+   "Vorarlberg"
+  ],
+  "da": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg",
+   "Steiermark",
+   "Tyrol",
+   "Vorarlberg",
+   "Wien"
+  ],
+  "de": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg",
+   "Steiermark",
+   "Tirol",
+   "Vorarlberg",
+   "Wien"
+  ],
+  "el": [
+   "Άνω Αυστρία",
+   "Βιέννη",
+   "Κάτω Αυστρία",
+   "Καρινθία",
+   "Μπούργκενλαντ",
+   "Σάλτσμπουργκ",
+   "Στυρία",
+   "Τιρόλο",
+   "Φόραρλμπεργκ"
+  ],
+  "en": [
+   "Burgenland",
+   "Carinthia",
+   "Lower Austria",
+   "Salzburg",
+   "Styria",
+   "Tyrol",
+   "Upper Austria",
+   "Vienna",
+   "Vorarlberg"
+  ],
+  "eo": [
+   "Burgenlando",
+   "Karintio",
+   "Malsupra Aŭstrio",
+   "Salcburgio",
+   "Stirio",
+   "Supra Aŭstrio",
+   "Tirolo",
+   "Vieno",
+   "Vorarlbergo"
+  ],
+  "es": [
+   "Alta Austria",
+   "Baja Austria",
+   "Burgenland",
+   "Carintia",
+   "Estiria",
+   "Salzburgo",
+   "Tirol",
+   "Viena",
+   "Vorarlberg"
+  ],
+  "et": [
+   "Alam-Austria",
+   "Burgenland",
+   "Kärnteni liidumaa",
+   "Salzburgi liidumaa",
+   "Steiermargi liidumaa",
+   "Tirool",
+   "Viin",
+   "Vorarlberg",
+   "Ülem-Austria"
+  ],
+  "eu": [
+   "Austria Beherea",
+   "Austria Garaia",
+   "Burgenland",
+   "Estiria",
+   "Karintia",
+   "Salzburg",
+   "Tirol",
+   "Viena",
+   "Vorarlberg"
+  ],
+  "fa": [
+   "اشتایرمارک",
+   "اوبراسترایش",
+   "بورگن‌لاند",
+   "تیرول",
+   "زالتسبورگ",
+   "فورآرلبرگ",
+   "نیدراسترایش",
+   "وین",
+   "کرنتن"
+  ],
+  "fi": [
+   "Ala-Itävalta",
+   "Burgenland",
+   "Kärnten",
+   "Salzburg",
+   "Steiermark",
+   "Tiroli",
+   "Vorarlberg",
+   "Wien",
+   "Ylä-Itävalta"
+  ],
+  "fo": [
+   "Wien"
+  ],
+  "fr": [
+   "Basse-Autriche",
+   "Burgenland",
+   "Carinthie",
+   "Haute-Autriche",
+   "Salzbourg",
+   "Styrie",
+   "Tyrol",
+   "Vienne",
+   "Vorarlberg"
+  ],
+  "ga": [
+   "An Ostair Uachtarach",
+   "An Ostair Íochtarach",
+   "Burgenland",
+   "Carinthia",
+   "Salzburg",
+   "Styria",
+   "Vorarlberg",
+   "Vín",
+   "an Tioróil"
+  ],
+  "gl": [
+   "Alta Austria - Oberösterreich",
+   "Baixa Austria",
+   "Burgenland",
+   "Carintia",
+   "Estado de Tirol",
+   "Estiria",
+   "Salzburgo",
+   "Viena",
+   "Vorarlberg"
+  ],
+  "gn": [
+   "Viéna"
+  ],
+  "gu": [
+   "અપર ઑસ્ટ્રિયા",
+   "કાર્ટેન",
+   "ટાયરોલ",
+   "બર્ગેનલેન્ડ",
+   "લોઅર ઑસ્ટ્રિયા",
+   "વિયેના",
+   "વોરાર્લબર્ગ",
+   "સાલ્ઝબર્ગ",
+   "સ્ટાયરિયા"
+  ],
+  "ha": [
+   "Vienna"
+  ],
+  "he": [
+   "אוסטריה עילית",
+   "אוסטריה תחתית",
+   "בורגנלנד",
+   "וינה",
+   "זלצבורג",
+   "טירול",
+   "פורארלברג",
+   "קרינתיה",
+   "שטיריה"
+  ],
+  "hi": [
+   "ऊपरी ऑस्ट्रिया",
+   "केरिन्थिया",
+   "टिरोल",
+   "निचला ऑस्ट्रिया",
+   "फ़ोरार्लबर्ग",
+   "बुर्गेनलैंड",
+   "वियना",
+   "श्टायरमार्क",
+   "साल्त्सबर्ग"
+  ],
+  "hr": [
+   "Beč",
+   "Donja Austrija",
+   "Gornja Austrija",
+   "Gradišće",
+   "Koruška",
+   "Salzburg",
+   "Tirol",
+   "Vorarlberg",
+   "Štajerska"
+  ],
+  "ht": [
+   "Vyèn"
+  ],
+  "hu": [
+   "Alsó-Ausztria",
+   "Burgenland",
+   "Bécs",
+   "Felső-Ausztria",
+   "Karintia",
+   "Salzburg",
+   "Stájerország",
+   "Tirol",
+   "Vorarlberg"
+  ],
+  "hy": [
+   "Բուրգենլանդ",
+   "Զալցբուրգ",
+   "Կարինտիա",
+   "Շտիրիա",
+   "Ստորին Ավստրիա",
+   "Վերին Ավստրիա",
+   "Վիեննա",
+   "Տիրոլ",
+   "Ֆորարլբերգ"
+  ],
+  "id": [
+   "Austria Hilir",
+   "Austria Hulu",
+   "Burgenland",
+   "Kärnten",
+   "Salzburg",
+   "Stiria",
+   "Tirol",
+   "Vorarlberg",
+   "Wina"
+  ],
+  "is": [
+   "Burgenland",
+   "Efra-Austurríki",
+   "Kärnten",
+   "Neðra-Austurríki",
+   "Salzburg",
+   "Steiermark",
+   "Tirol",
+   "Vorarlberg",
+   "Vín"
+  ],
+  "it": [
+   "Alta Austria",
+   "Bassa Austria",
+   "Burgenland",
+   "Carinzia",
+   "Salisburghese",
+   "Stiria",
+   "Tirolo",
+   "Vienna",
+   "Vorarlberg"
+  ],
+  "ja": [
+   "ウィーン",
+   "オーバーエスターライヒ州",
+   "ケルンテン州",
+   "ザルツブルク州",
+   "シュタイアーマルク州",
+   "チロル州",
+   "ニーダーエスターライヒ州",
+   "フォアアールベルク州",
+   "ブルゲンラント州"
+  ],
+  "ka": [
+   "ბურგენლანდი",
+   "ვენა",
+   "ზალცბურგი",
+   "ზემო ავსტრია",
+   "კარინტია",
+   "ტიროლი",
+   "ფორარლბერგი",
+   "ქვემო ავსტრია",
+   "შტირია"
+  ],
+  "kk": [
+   "Вена",
+   "Төмеңгі Австрия"
+  ],
+  "kl": [
+   "Wien"
+  ],
+  "kn": [
+   "ಕಾರ್ನ್ಟೆನ್",
+   "ಕೆಳಗಿನ ಆಸ್ಟ್ರಿಯಾ",
+   "ಟೈರೋಲ್",
+   "ಬರ್ಗೆನ್ಲ್ಯಾಂಡ್",
+   "ಮೇಲ್ ಆಸ್ಟ್ರಿಯಾ",
+   "ವಿಯೆನ್ನ",
+   "ವೋರಾರ್ಲ್ ಬರ್ಗ್",
+   "ಸಾಲ್ಜ್ಬರ್ಗ್",
+   "ಸ್ಟಿರಿಯಾ"
+  ],
+  "ko": [
+   "니더외스터라이히주",
+   "부르겐란트주",
+   "슈타이어마르크주",
+   "오버외스터라이히주",
+   "잘츠부르크주",
+   "케른텐주",
+   "티롤주",
+   "포어아를베르크주"
+  ],
+  "ku": [
+   "Burgenland",
+   "Steiermark",
+   "Tîrol",
+   "Viyana"
+  ],
+  "ky": [
+   "Вена",
+   "Тирол"
+  ],
+  "lb": [
+   "Burgenland",
+   "Kärnten",
+   "Nidderéisträich",
+   "Salzburg",
+   "Steiermark",
+   "Tiroul",
+   "Ueweréisträich",
+   "Vorarlberg",
+   "Wien"
+  ],
+  "lt": [
+   "Aukštutinė Austrija",
+   "Burgenlandas",
+   "Forarlbergas",
+   "Karintija",
+   "Tirolis",
+   "Viena",
+   "Zalcburgas",
+   "Štirija",
+   "Žemutinė Austrija"
+  ],
+  "lv": [
+   "Augšaustrija",
+   "Burgenlande",
+   "Forarlberga",
+   "Karintija",
+   "Lejasaustrija",
+   "Tirole",
+   "Vīne",
+   "Zalcburga",
+   "Štīrija"
+  ],
+  "mg": [
+   "Aotrisy Ambany",
+   "Aotrisy Ambony",
+   "Carinthia",
+   "Styria",
+   "Vienna",
+   "Vorarlberg"
+  ],
+  "mi": [
+   "Whiena"
+  ],
+  "mk": [
+   "Виена",
+   "Горна Австрија",
+   "Градиште",
+   "Долна Австрија",
+   "Корушка",
+   "Предарлска",
+   "Салцбург",
+   "Тирол",
+   "Штаерска"
+  ],
+  "ml": [
+   "വിയന്ന"
+  ],
+  "mn": [
+   "Бургенланд",
+   "Вена",
+   "Доор Австри",
+   "Дээр Австри",
+   "Зальцбург муж",
+   "Каринт",
+   "Тироль",
+   "Штир"
+  ],
+  "mr": [
+   "ओबरओस्टराईश",
+   "क्यार्न्टन",
+   "जाल्त्सबुर्ग",
+   "तिरोल",
+   "नीडरओस्टराईश",
+   "फोरार्लबर्ग",
+   "बुर्गनलांड",
+   "व्हियेना",
+   "श्टायरमार्क"
+  ],
+  "ms": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg",
+   "Stiria",
+   "Tirol",
+   "Vienna",
+   "Vorarlberg"
+  ],
+  "mt": [
+   "Burgenland",
+   "Kärnten",
+   "L-Awstrija l-Baxxa",
+   "L-Awstrija l-Għolja",
+   "Salzburg",
+   "Steiermark",
+   "Tirol",
+   "Vjenna",
+   "Vorarlberg"
+  ],
+  "my": [
+   "ဗီယင်နာမြို့"
+  ],
+  "nb": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg",
+   "Steiermark",
+   "Tirol",
+   "Vorarlberg",
+   "Wien"
+  ],
+  "ne": [
+   "भियना",
+   "भोरालबर्ग"
+  ],
+  "nl": [
+   "Burgenland",
+   "Karinthië",
+   "Neder-Oostenrijk",
+   "Opper-Oostenrijk",
+   "Salzburg",
+   "Stiermarken",
+   "Tirol",
+   "Vorarlberg",
+   "Wenen"
+  ],
+  "pa": [
+   "ਵਿਆਨਾ"
+  ],
+  "pl": [
+   "Burgenland",
+   "Dolna Austria",
+   "Górna Austria",
+   "Karyntia",
+   "Salzburg",
+   "Styria",
+   "Tyrol",
+   "Vorarlberg",
+   "Wiedeń"
+  ],
+  "ps": [
+   "بورګن لاند",
+   "وين"
+  ],
+  "pt": [
+   "Alta Áustria",
+   "Baixa Áustria",
+   "Burgenland",
+   "Caríntia",
+   "Estíria",
+   "Salzburgo",
+   "Tirol",
+   "Viena",
+   "Vorarlberg"
+  ],
+  "qu": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg suyu",
+   "Steiermark",
+   "Tirol suyu",
+   "Vorarlberg",
+   "Wien"
+  ],
+  "ro": [
+   "Austria Inferioară",
+   "Austria Superioară",
+   "Burgenland",
+   "Carintia",
+   "Salzburg",
+   "Stiria",
+   "Tirol",
+   "Viena",
+   "Vorarlberg"
+  ],
+  "ru": [
+   "Бургенланд",
+   "Вена",
+   "Верхняя Австрия",
+   "Зальцбург",
+   "Каринтия",
+   "Нижняя Австрия",
+   "Тироль",
+   "Форарльберг",
+   "Штирия"
+  ],
+  "sd": [
+   "اسٽيريا",
+   "اپر آسٽريا",
+   "برجنلينڊ",
+   "سالزبرگ رياست",
+   "لوئر آسٽريا",
+   "وورارلبرگ",
+   "ويانا",
+   "ٽرول",
+   "ڪرينٿيا"
+  ],
+  "si": [
+   "ඉහල ඔස්ට්‍රියාව",
+   "කරින්තියා",
+   "ටයිරෝල්",
+   "පහල ඔස්ට්‍රියාව",
+   "බර්ගන්ලෑන්ඩ්",
+   "වියානා",
+   "වොරර්ල්බර්ග්",
+   "ස්ටය්රියා",
+   "සැල්ස්බර්ග්"
+  ],
+  "sk": [
+   "Burgenland",
+   "Dolné Rakúsko",
+   "Horné Rakúsko",
+   "Korutánsko",
+   "Salzbursko",
+   "Tirolsko",
+   "Viedeň",
+   "Vorarlbersko",
+   "Štajersko"
+  ],
+  "sl": [
+   "Dunaj",
+   "Gradiščanska",
+   "Koroška",
+   "Predarlska",
+   "Salzburg",
+   "Spodnja Avstrija",
+   "Tirolska",
+   "Zgornja Avstrija",
+   "Štajerska"
+  ],
+  "sn": [
+   "Vienna"
+  ],
+  "so": [
+   "Fiyena"
+  ],
+  "sq": [
+   "Austria e Epërme",
+   "Austria e Poshtme",
+   "Burgenland",
+   "Kärnten",
+   "Salzburgu",
+   "Stiria",
+   "Tiroli",
+   "Vjena",
+   "Vorarlberg"
+  ],
+  "sr": [
+   "Беч",
+   "Бургенланд",
+   "Горња Аустрија",
+   "Доња Аустрија",
+   "Корушка",
+   "Салцбург",
+   "Тирол",
+   "Форарлберг",
+   "Штајерска"
+  ],
+  "st": [
+   "Vienna"
+  ],
+  "sv": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg",
+   "Steiermark",
+   "Tyrolen",
+   "Vorarlberg",
+   "Wien"
+  ],
+  "sw": [
+   "Austria Chini",
+   "Austria Juu",
+   "Burgenland",
+   "Karinthia",
+   "Salzburg",
+   "Steiermark",
+   "Vienna",
+   "Vorarlberg"
+  ],
+  "ta": [
+   "அப்பர் ஆஸ்திரியா",
+   "காரின்திஆ",
+   "சலஸ்புரஃ",
+   "டிரோள்",
+   "பெர்ஜென்லாண்ட்",
+   "லோயர் ஆஸ்திரியா",
+   "வியன்னா",
+   "வோரால்பேர்க்",
+   "ஸ்டைரியா"
+  ],
+  "te": [
+   "అప్పర్ ఆస్ట్రియా",
+   "కెంర్టెన్",
+   "టైరోల్",
+   "బర్జెన్లాండ్",
+   "లోయర్ ఆస్ట్రియా",
+   "వియెన్నా",
+   "వోరార్ల్ బెర్గ్",
+   "సాల్జ్‌బర్గ్",
+   "స్టైరియా"
+  ],
+  "tg": [
+   "Вена",
+   "Иёлати Австрияи болоӣ",
+   "Иёлати Бургенланд",
+   "Иёлати Каринтия",
+   "Иёлати Тирол",
+   "Иёлати Форарлберг",
+   "Иёлати Штирия",
+   "Утриши Поёнӣ"
+  ],
+  "th": [
+   "รัฐคารินเทีย",
+   "รัฐซัลทซ์บวร์ค",
+   "รัฐทีโรล",
+   "รัฐนีเดอร์เอิสเตอร์ไรช์",
+   "รัฐบัวร์เกินลันท์",
+   "รัฐฟอร์อาร์ลแบร์ค",
+   "รัฐสตีเรีย",
+   "รัฐโอแบร์เอิสเตอร์ไรช์",
+   "เวียนนา"
+  ],
+  "tk": [
+   "Aşaky Awstriýa",
+   "Wena"
+  ],
+  "tl": [
+   "Burgenland",
+   "Carinthia",
+   "Mababang Austria",
+   "Mataas na Austria",
+   "Salzburg",
+   "Styria",
+   "Tyrol",
+   "Viena",
+   "Vorarlberg"
+  ],
+  "to": [
+   "Viena"
+  ],
+  "tr": [
+   "Aşağı Avusturya",
+   "Burgenland",
+   "Karintiya",
+   "Salzburg",
+   "Steiermark",
+   "Tirol",
+   "Viyana",
+   "Vorarlberg",
+   "Yukarı Avusturya"
+  ],
+  "tt": [
+   "Вена",
+   "Зальцбург",
+   "Түбән Австрия",
+   "Штирия",
+   "Югары Австрия"
+  ],
+  "ug": [
+   "Wyéna",
+   "سترىيە"
+  ],
+  "uk": [
+   "Бургенланд",
+   "Верхня Австрія",
+   "Відень",
+   "Зальцбург",
+   "Каринтія",
+   "Нижня Австрія",
+   "Тіроль",
+   "Форарльберг",
+   "Штирія"
+  ],
+  "ur": [
+   "بالائی آسٹریا",
+   "بورگنلینڈ",
+   "زیریں آسٹریا",
+   "سالزبرگ",
+   "سٹیریا",
+   "وورارلبرگ",
+   "ویانا",
+   "ٹیرول",
+   "کارنتھیا"
+  ],
+  "uz": [
+   "Karintiya",
+   "Shtiriya",
+   "Tirol",
+   "Vena"
+  ],
+  "vi": [
+   "Burgenland",
+   "Kärnten",
+   "Niederösterreich",
+   "Oberösterreich",
+   "Salzburg",
+   "Steiermark",
+   "Tirol",
+   "Viên",
+   "Vorarlberg"
+  ],
+  "xh": [
+   "EVienna"
+  ],
+  "yo": [
+   "Fienna"
+  ],
+  "zh": [
+   "上奥地利州",
+   "上奧地利州",
+   "上奧地利邦",
+   "下奥地利州",
+   "下奧地利",
+   "下奧地利州",
+   "克恩頓州",
+   "克恩顿州",
+   "布尔根兰州",
+   "提洛邦",
+   "施泰尔马克州",
+   "施泰爾馬克州",
+   "福拉尔贝格州",
+   "福拉爾貝格邦",
+   "維也納",
+   "维也纳",
+   "萨尔茨堡州",
+   "蒂罗尔州"
+  ],
+  "zu": [
+   "i-Vienna"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Linz",
+   "St. Pölten",
+   "Wene",
+   "Wiener Neustadt"
+  ],
+  "am": [
+   "ሳልጽቡርግ",
+   "ቪየና",
+   "እንስብሩክ",
+   "ግራጽ"
+  ],
+  "ar": [
+   "آيزنشتات",
+   "إنسبروك",
+   "براوناو أم إن",
+   "سالزبورغ",
+   "سانت بولتن",
+   "غراتس",
+   "غموندن",
+   "فيلاخ",
+   "فيلز",
+   "فينر نويشتات",
+   "فيينا",
+   "قاعة تيرول",
+   "كلاغنفورت",
+   "كلوسترنوبرغ",
+   "لينتس",
+   "ليينز"
+  ],
+  "ay": [
+   "Wien"
+  ],
+  "az": [
+   "Braunau-am-İnn",
+   "Klaqenfurt",
+   "Lienz",
+   "Lins",
+   "Qrats",
+   "Sankt-Pyolten",
+   "Viner-Noyştadt",
+   "Vyana",
+   "Zalsburq",
+   "İnsbruk"
+  ],
+  "be": [
+   "Інсбрук",
+   "Айзенштат",
+   "Браўнау-ам-Ін",
+   "Вельс",
+   "Вена",
+   "Вёргль",
+   "Вінер-Нойштат",
+   "Галь-ін-Ціроль",
+   "Гмундэн",
+   "Грац",
+   "Зальцбург",
+   "Клагенфурт",
+   "Клостэрнойбург",
+   "Ліенц",
+   "Лінц",
+   "Санкт-Пёльтэн",
+   "Філах"
+  ],
+  "bg": [
+   "Айзенщат",
+   "Браунау на Ин",
+   "Велс",
+   "Виена",
+   "Винер Нойщат",
+   "Вьоргъл",
+   "Гмунден",
+   "Грац",
+   "Залцбург",
+   "Инсбрук",
+   "Клагенфурт",
+   "Клостернойбург",
+   "Лиенц",
+   "Линц",
+   "Санкт Пьолтен",
+   "Филах",
+   "Хал ин Тирол"
+  ],
+  "bn": [
+   "আইজেনস্টাট",
+   "ইন্সব্রুক",
+   "ক্লাগেনফুর্ট",
+   "গ্রাজ",
+   "জালৎস্‌বুর্গ",
+   "ভিয়েনা",
+   "লীন্জ"
+  ],
+  "bo": [
+   "ཝི་ཨེ་ན།"
+  ],
+  "bs": [
+   "Beč",
+   "Bečko Novo Mjesto",
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Wels"
+  ],
+  "ca": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "Sankt Pölten",
+   "Viena",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "ckb": [
+   "ئینسبروک",
+   "سالزبۆرگ",
+   "لینتز",
+   "ڤیێنا",
+   "گراتس"
+  ],
+  "cs": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linec",
+   "Salcburk",
+   "St. Pölten",
+   "Villach",
+   "Vídeň",
+   "Vídeňské Nové Město",
+   "Wels",
+   "Wörgl",
+   "Štýrský Hradec"
+  ],
+  "cy": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Fienna",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt"
+  ],
+  "da": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wien",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "de": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "St. Pölten",
+   "Villach",
+   "Wels",
+   "Wien",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "el": [
+   "Άιζενστατ",
+   "Ίνσμπρουκ",
+   "Βίνερ Νόιστατ",
+   "Βελς",
+   "Βεργκλ",
+   "Βιέννη",
+   "Γκμούντεν",
+   "Γκρατς",
+   "Κλάγκενφουρτ",
+   "Κλοστερνόιμπουργκ",
+   "Λίεντς",
+   "Λιντς",
+   "Μπράουναου αμ Ιν",
+   "Σάλτσμπουργκ",
+   "Σανκτ Πέλτεν",
+   "Φίλλαχ",
+   "Χαλλ του Τυρόλου"
+  ],
+  "en": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "St. Pölten",
+   "Vienna",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "eo": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salcburgo",
+   "St. Pölten",
+   "Vieno",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "es": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburgo",
+   "Sankt Pölten",
+   "Viena",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "et": [
+   "Braunau Inni ääres",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Viin",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "eu": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburgo",
+   "Sankt Pölten",
+   "Viena",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "fa": [
+   "آیزن‌اشتات",
+   "اینسبروک",
+   "بران‌آئو ام این",
+   "زالتسبورگ",
+   "زانکت پولتن",
+   "فلدکیرشن این کرنتن",
+   "فیلاخ",
+   "لاکیرشن",
+   "لینتس",
+   "لیینتس",
+   "هال این تیرول",
+   "ورگل",
+   "ولز",
+   "وین",
+   "وینر نویشتات",
+   "کلاگن‌فورت",
+   "کلوسترنویبورگ",
+   "گراتس",
+   "گمودن"
+  ],
+  "fi": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Gmunden",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wien",
+   "Wiener Neustadt"
+  ],
+  "fo": [
+   "Graz",
+   "Innsbruck",
+   "Wien"
+  ],
+  "fr": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall en Tyrol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzbourg",
+   "Sankt Pölten",
+   "Vienne",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "ga": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Vín",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "gl": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Gmunden",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Linz",
+   "Salzburgo",
+   "St. Pölten",
+   "Viena",
+   "Wiener Neustadt"
+  ],
+  "gn": [
+   "Viéna"
+  ],
+  "gu": [
+   "ઈન્સબ્રુક",
+   "ક્લાજેનફર્ટ",
+   "ગ્રાઝ",
+   "લિન્ઝ",
+   "વિયેના",
+   "સાલ્ઝબર્ગ"
+  ],
+  "ha": [
+   "Graz",
+   "Linz",
+   "Vienna",
+   "Villach",
+   "Wels"
+  ],
+  "he": [
+   "אייזנשטאדט",
+   "אינסברוק",
+   "בראונאו אם אין",
+   "גמונדן",
+   "גראץ",
+   "וינה",
+   "וינר נוישטאדט",
+   "ולס",
+   "ורגל",
+   "זלצבורג",
+   "לאקירכן",
+   "ליינץ",
+   "לינץ",
+   "סנקט פלטן",
+   "פילאך",
+   "פלדקירשן אין קארנטן",
+   "קלגנפורט",
+   "קלוסטרנויבורג"
+  ],
+  "hi": [
+   "आइज़नशटाट",
+   "इंसब्रुक",
+   "क्लागनफ़ुर्ट",
+   "क्लोस्टरनॉयबर्ग",
+   "ग्मुंडेन",
+   "ग्रात्स",
+   "फ़िलाख़",
+   "फ़ेल्डकिर्शेन इन केर्नटेन",
+   "ब्राउनाउ एम इन",
+   "लाककिर्खेन",
+   "लिंत्स",
+   "लिएंत्स",
+   "वियना",
+   "वीनर नॉयश्टाट",
+   "वेल्स",
+   "वोर्गल",
+   "सांक्त पोल्टन",
+   "साल्त्सबर्ग",
+   "हॉल इन टायरॉल"
+  ],
+  "hr": [
+   "Beč",
+   "Bečko Novo Mjesto",
+   "Braunau am Inn",
+   "Gmunden",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Lienz",
+   "Linz",
+   "Sveti Hipolit",
+   "Villach",
+   "Wels",
+   "Željezno"
+  ],
+  "ht": [
+   "Vyèn"
+  ],
+  "hu": [
+   "Braunau am Inn",
+   "Bécs",
+   "Bécsújhely",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Kismarton",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wörgl"
+  ],
+  "hy": [
+   "Այզենշտադ",
+   "Բրաունաու ամ Ին",
+   "Գմունդեն",
+   "Գրաց",
+   "Զալցբուրգ",
+   "Ինսբրուք",
+   "Լիենց",
+   "Լինց",
+   "Կլագենֆուրտ",
+   "Կլոստերնեոբուրգ",
+   "Հոլ ին Տիրոլ",
+   "Սանկտ Պյոլտեն",
+   "Վելս",
+   "Վիեննա",
+   "Վիներ-Նոյշտադտ",
+   "Վյորգլ",
+   "Ֆիլլախ"
+  ],
+  "id": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Lienz",
+   "Linz",
+   "St. Pölten",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wina",
+   "Wörgl"
+  ],
+  "ig": [
+   "Eisenstadt"
+  ],
+  "is": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Linz",
+   "Salzburg",
+   "Sankt Pölten",
+   "Villach",
+   "Vín",
+   "Wels",
+   "Wiener Neustadt"
+  ],
+  "it": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salisburgo",
+   "Sankt Pölten",
+   "Vienna",
+   "Villaco",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "ja": [
+   "アイゼンシュタット",
+   "インスブルック",
+   "ウィーナー・ノイシュタット",
+   "ウィーン",
+   "クラーゲンフルト",
+   "クロスターノイブルク",
+   "グムンデン",
+   "グラーツ",
+   "ザルツブルク",
+   "ザンクト・ペルテン",
+   "ハル・イン・チロル",
+   "フィラッハ",
+   "フェルトキルヒェン・イン・ケルンテン",
+   "ブラウナウ・アム・イン",
+   "リエンツ",
+   "リンツ",
+   "ヴェルグル",
+   "ヴェルス"
+  ],
+  "ka": [
+   "აიზენშტადტი",
+   "გმუნდენი",
+   "გრაცი",
+   "ველსი",
+   "ვენა",
+   "ვერგლი",
+   "ვინერ-ნოიშტადტი",
+   "ზალცბურგი",
+   "ინის ბრაუნაუ",
+   "ინსბრუკი",
+   "კლაგენფურტი",
+   "კლოსტერნოიბურგი",
+   "ლიენცი",
+   "ლინცი",
+   "სანქტ-პელტენი",
+   "ფელდკირხენი",
+   "ფილახი",
+   "ჰალ-ინ-ტიროლი"
+  ],
+  "kk": [
+   "Айзенштадт",
+   "Браунау-ам-Инн",
+   "Вельс",
+   "Вена",
+   "Винер-Нойштадт",
+   "Вёргль",
+   "Гмунден",
+   "Грац",
+   "Зальцбург",
+   "Инсбрук",
+   "Клагенфурт",
+   "Клостернойбург",
+   "Лакирхен",
+   "Лиенц",
+   "Санкт-Пёльтен",
+   "Фельдкирхен",
+   "Филлах",
+   "Халль-ин-Тироль"
+  ],
+  "kl": [
+   "Wien"
+  ],
+  "kn": [
+   "ಇನ್ನ್ಸ್ಬ್ರುಕ್",
+   "ಕ್ಲಾಜೆನ್ಫ಼ರ್ಟ್",
+   "ಗ್ರಾಜ್",
+   "ಲಿಂಜ್",
+   "ವಿಯೆನ್ನ",
+   "ಸಾಲ್ಜ್‌ಬರ್ಗ್‌"
+  ],
+  "ko": [
+   "그라츠",
+   "그문덴",
+   "라키르헨",
+   "리엔츠",
+   "린츠",
+   "벨스",
+   "브라우나우암인",
+   "비너노이슈타트",
+   "아이젠슈타트",
+   "인스브루크",
+   "잘츠부르크",
+   "장크트푈텐",
+   "클라겐푸르트",
+   "클로스터노이부르크",
+   "펠트키르헨인케른텐",
+   "필라흐",
+   "할인티롤"
+  ],
+  "ku": [
+   "Graz",
+   "Innsbruck",
+   "Viyana"
+  ],
+  "ky": [
+   "Вена",
+   "Инсбурк",
+   "Линц"
+  ],
+  "lb": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Gmunden",
+   "Graz",
+   "Innsbruck",
+   "Klosterneuburg",
+   "Linz",
+   "St. Pölten",
+   "Villach",
+   "Wels",
+   "Wien",
+   "Wiener Neustadt"
+  ],
+  "lt": [
+   "Braunau prie Ino",
+   "Eizenštatas",
+   "Feldkirchenas",
+   "Filachas",
+   "Gmundenas",
+   "Gracas",
+   "Halis",
+   "Insbrukas",
+   "Klagenfurtas",
+   "Klosternoiburgas",
+   "Liencas",
+   "Lincas",
+   "Sankt Peltenas",
+   "Velsas",
+   "Verglis",
+   "Viena",
+   "Vyner Noištatas",
+   "Zalcburgas"
+  ],
+  "lv": [
+   "Braunava pie Innas",
+   "Eizenštate",
+   "Fillaha",
+   "Grāca",
+   "Insbruka",
+   "Klosterneiburga",
+   "Klāgenfurte",
+   "Linca",
+   "Līenca",
+   "Sanktpeltene",
+   "Velsa",
+   "Vīne",
+   "Vīnerneištate",
+   "Zalcburga"
+  ],
+  "mg": [
+   "Linz",
+   "Vienna",
+   "Villach"
+  ],
+  "mi": [
+   "Whiena"
+  ],
+  "mk": [
+   "Браунау на Ин",
+   "Виена",
+   "Винер Нојштат",
+   "Гмунден",
+   "Грац",
+   "Инсбрук",
+   "Клагенфурт",
+   "Лиенц",
+   "Линц",
+   "Салцбург",
+   "Санкт Пелтен",
+   "Филах"
+  ],
+  "ml": [
+   "വിയന്ന",
+   "സാൽസ്ബുർഗ്"
+  ],
+  "mn": [
+   "Вельс",
+   "Вена",
+   "Грац",
+   "Зальцбург",
+   "Инсбрук",
+   "Клагенфурт",
+   "Линц",
+   "Санкт-Пёльтен",
+   "Филлах"
+  ],
+  "mr": [
+   "आयझेनश्टाड",
+   "इन्सब्रुक",
+   "क्लागेनफुर्ट",
+   "ग्राझ",
+   "जांक्ट प्योल्टन",
+   "जाल्त्सबुर्ग",
+   "लिंत्स",
+   "व्हियेना"
+  ],
+  "ms": [
+   "Eisenstadt",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Linz",
+   "St. Pölten",
+   "Vienna",
+   "Wiener Neustadt"
+  ],
+  "mt": [
+   "Feldkirchen in Kärnten",
+   "Graz",
+   "Innsbruck",
+   "Villach",
+   "Vjenna"
+  ],
+  "my": [
+   "ဗီယင်နာမြို့"
+  ],
+  "nb": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wien",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "ne": [
+   "क्लाजेनफुर्त",
+   "भियना"
+  ],
+  "nl": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wenen",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "pa": [
+   "ਵਿਆਨਾ"
+  ],
+  "pl": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "St. Pölten",
+   "Villach",
+   "Wels",
+   "Wiedeń",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "ps": [
+   "اینسبروک",
+   "سالڅبورګ",
+   "لینڅ",
+   "وين",
+   "گراڅ"
+  ],
+  "pt": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburgo",
+   "Sankt Pölten",
+   "Viena",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "qu": [
+   "Graz",
+   "Innsbruck",
+   "Linz",
+   "Wien"
+  ],
+  "ro": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Gmunden",
+   "Graz",
+   "Hall în Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Lienz",
+   "Linz",
+   "Sankt Pölten",
+   "Viena",
+   "Villach",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "ru": [
+   "Айзенштадт",
+   "Браунау-ам-Инн",
+   "Вельс",
+   "Вена",
+   "Винер-Нойштадт",
+   "Вёргль",
+   "Гмунден",
+   "Грац",
+   "Зальцбург",
+   "Инсбрук",
+   "Клагенфурт-ам-Вёртерзе",
+   "Клостернойбург",
+   "Лакирхен",
+   "Лиенц",
+   "Линц",
+   "Санкт-Пёльтен",
+   "Фельдкирхен",
+   "Филлах",
+   "Халль-ин-Тироль"
+  ],
+  "sd": [
+   "آئزن اسٽڊٽ",
+   "انسبروڪ",
+   "سلزبرگ",
+   "سنڪٽ پولٽن",
+   "ويانا",
+   "ڪليگنفرٽ",
+   "گراتس"
+  ],
+  "si": [
+   "අයිසන්ස්ටැඩ්, ඔස්ට්‍රියාව",
+   "ඉන්ස්බ්‍රක්",
+   "ක්ලාගෙන්ෆර්ට්",
+   "ග්‍රාස්",
+   "ලිනස්",
+   "වියානා",
+   "සලස්බර්ග්",
+   "සැන්ක්ට් පෝල්ටන්, ඔස්ට්‍රියාව"
+  ],
+  "sk": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt am Wörthersee",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "Sankt Pölten",
+   "Viedenské Nové Mesto",
+   "Viedeň",
+   "Villach",
+   "Wels",
+   "Wörgl"
+  ],
+  "sl": [
+   "Beljak",
+   "Braunau am Inn",
+   "Celovec",
+   "Dunaj",
+   "Dunajsko Novo mesto",
+   "Gmunden",
+   "Gradec",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klosterneuburg",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "St. Pölten",
+   "Trg",
+   "Wels",
+   "Wörgl",
+   "Železno"
+  ],
+  "sn": [
+   "Vienna"
+  ],
+  "so": [
+   "Fiyena"
+  ],
+  "sq": [
+   "Eisenstadt",
+   "Gmunden",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Linz",
+   "Salcburgu",
+   "Sankt Pölten",
+   "Villach",
+   "Vjena"
+  ],
+  "sr": [
+   "Ајзенштат",
+   "Беч",
+   "Браунау на Ину",
+   "Велс",
+   "Вергл",
+   "Винер Нојштат",
+   "Гмунден",
+   "Грац",
+   "Инзбрук",
+   "Клагенфурт",
+   "Клостернојбург",
+   "Линц",
+   "Лијенц",
+   "Салцбург",
+   "Санкт Пелтен",
+   "Фелдкирхен",
+   "Филах",
+   "Хал у Тиролу"
+  ],
+  "st": [
+   "Vienna"
+  ],
+  "sv": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "Sankt Pölten",
+   "Villach",
+   "Wels",
+   "Wien",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "sw": [
+   "Eisenstadt",
+   "Graz",
+   "Innsbruck",
+   "Klagenfurt",
+   "Linz",
+   "Sankt Pölten",
+   "Vienna",
+   "Villach"
+  ],
+  "ta": [
+   "இன்ஸ்ப்ருக்",
+   "கிரேஸ்",
+   "க்ளஜெண்பெர்ட்",
+   "சால்ஸபர்க்",
+   "லின்ஸ்",
+   "வியன்னா"
+  ],
+  "te": [
+   "ఇన్స్ బృక్",
+   "క్లాగెన్ఫర్ట్",
+   "గ్రాజ్",
+   "లింట్స్",
+   "వియెన్నా",
+   "సాల్జ్ బర్గ్"
+  ],
+  "tg": [
+   "Вена",
+   "Грас",
+   "Инсбрук",
+   "Иёлати Залтсбург"
+  ],
+  "th": [
+   "กมุนเดิน",
+   "กราทซ์",
+   "คลาเกินฟวร์ท",
+   "ซังคท์เพิลเทิน",
+   "ซัลทซ์บวร์ค",
+   "ฟิลลัค",
+   "ลินทซ์",
+   "อินส์บรุค",
+   "เบราเนาอัมอิน",
+   "เวียนนา",
+   "เว็ลส์",
+   "โคลสเทอร์น็อยบวร์ค",
+   "ไอเซินชตัท"
+  ],
+  "tk": [
+   "Linz",
+   "Wena",
+   "Zalsburg"
+  ],
+  "tl": [
+   "Graz",
+   "Viena"
+  ],
+  "to": [
+   "Viena"
+  ],
+  "tr": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Linz",
+   "Salzburg",
+   "St. Pölten",
+   "Villach",
+   "Viyana",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "tt": [
+   "Айзенштадт",
+   "Браунау-ам-Инн",
+   "Вельс",
+   "Вена",
+   "Винер-Нойштадт",
+   "Вёргль",
+   "Гмунден",
+   "Грац",
+   "Зальцбург",
+   "Иннсбрук",
+   "Клагенфурт",
+   "Клостернойбург",
+   "Лакирхен",
+   "Лиенц",
+   "Линц",
+   "Санкт-Пөлтен",
+   "Фельдкирхен-ин-Кернтен",
+   "Филлах",
+   "Һалль-ин-Тироль"
+  ],
+  "ug": [
+   "Saltzburg",
+   "Wyéna",
+   "گراز"
+  ],
+  "uk": [
+   "Інсбрук",
+   "Айзенштадт",
+   "Браунау-на-Інні",
+   "Вельс",
+   "Вергль",
+   "Відень",
+   "Вінер-Нойштадт",
+   "Галль-ін-Тіроль",
+   "Гмунден",
+   "Грац",
+   "Зальцбург",
+   "Клагенфурт-ам-Вертерзее",
+   "Клостернойбург",
+   "Лаакірхен",
+   "Лінц",
+   "Лієнц",
+   "Санкт-Пельтен",
+   "Фельдкірхен",
+   "Філлах"
+  ],
+  "ur": [
+   "آیزنشٹڈ",
+   "انسبروک",
+   "براناؤ ام این",
+   "سالزبرگ",
+   "سانکت پولٹن",
+   "فیلاخ",
+   "لینتز",
+   "لینز",
+   "ولز",
+   "ویانا",
+   "وینر نیوشٹڈ",
+   "کلیگنفرٹ",
+   "کوسٹرنیوبرگ",
+   "گراتز",
+   "گمنڈن"
+  ],
+  "uz": [
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Grats",
+   "Hall in Tirol",
+   "Insbruk",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Lienz",
+   "Lins",
+   "Vena",
+   "Villach",
+   "Wörgl",
+   "Zalsburg"
+  ],
+  "vi": [
+   "Braunau am Inn",
+   "Eisenstadt",
+   "Feldkirchen in Kärnten",
+   "Gmunden",
+   "Graz",
+   "Hall in Tirol",
+   "Innsbruck",
+   "Klagenfurt",
+   "Klosterneuburg",
+   "Laakirchen",
+   "Linz",
+   "St. Pölten",
+   "Villach",
+   "Viên",
+   "Wels",
+   "Wiener Neustadt",
+   "Wörgl"
+  ],
+  "xh": [
+   "EVienna"
+  ],
+  "yo": [
+   "Fienna"
+  ],
+  "zh": [
+   "克拉根福",
+   "克洛斯特新堡",
+   "利恩茨",
+   "因斯布魯克",
+   "因斯布鲁克",
+   "因河畔布劳瑙",
+   "因河畔布勞瑙",
+   "圣珀尔滕",
+   "拉基兴",
+   "林茨",
+   "林茲",
+   "格拉茨",
+   "格蒙登",
+   "沃格尔",
+   "沃格爾",
+   "維也納",
+   "維也納新城",
+   "维也纳",
+   "维也纳新城",
+   "聖珀爾滕",
+   "艾森斯塔特",
+   "菲拉赫",
+   "萨尔茨堡",
+   "蒂罗尔州哈尔",
+   "蒂罗尔州霍尔",
+   "蒂羅爾州霍爾",
+   "薩爾茨堡",
+   "費爾德基興",
+   "费尔德基兴",
+   "韋爾斯",
+   "韦尔斯"
+  ],
+  "zu": [
+   "i-Vienna"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي النمساوي",
+   "المحكمة الدستورية",
+   "برلمان النمسا",
+   "حكومة النمسا"
+  ],
+  "az": [
+   "Avstriya Milli Bankı"
+  ],
+  "be": [
+   "Канстытуцыйны суд Аўстрыі",
+   "Парламент Аўстрыі",
+   "Федэральны Урад Аўстрыі"
+  ],
+  "bs": [
+   "Nacionalna banka Austrije"
+  ],
+  "ca": [
+   "Banc Nacional d'Àustria",
+   "Govern Federal Austríac",
+   "Parlament Austríac",
+   "Tribunal Constitucional d'Àustria"
+  ],
+  "cs": [
+   "Rakouská národní banka",
+   "Rakouský parlament",
+   "Spolková vláda Rakouska",
+   "Ústavní soud Rakouska"
+  ],
+  "cy": [
+   "Llywodraeth Ffederal Awstria",
+   "Senedd Awstria"
+  ],
+  "da": [
+   "Verfassungsgerichtshof",
+   "Østrigs Nationalbank",
+   "Østrigs forbundsregering",
+   "Østrigs parlament"
+  ],
+  "de": [
+   "Bundesregierung",
+   "Oesterreichische Nationalbank",
+   "Verfassungsgerichtshof",
+   "Österreichisches Parlament"
+  ],
+  "el": [
+   "Εθνική Τράπεζα της Αυστρίας",
+   "Κυβέρνηση της Αυστρίας"
+  ],
+  "en": [
+   "Austrian Federal Government",
+   "Austrian National Bank",
+   "Austrian Parliament",
+   "Constitutional Court of Austria"
+  ],
+  "eo": [
+   "Konstitucia Kortumo de Aŭstrio",
+   "Nacia Banko de Aŭstrio",
+   "Parlamento de Aŭstrio",
+   "federacia registaro de Aŭstrio"
+  ],
+  "es": [
+   "Banco Nacional de Austria",
+   "Gobierno federal austríaco",
+   "Parlamento de Austria",
+   "Tribunal Constitucional de Austria"
+  ],
+  "et": [
+   "Austria föderaalvalitsus",
+   "Austria parlament"
+  ],
+  "eu": [
+   "Austriako Banku Nazionala",
+   "Austriako Parlamentua"
+  ],
+  "fa": [
+   "دولت اتریش"
+  ],
+  "fi": [
+   "Itävallan kansallispankki",
+   "Itävallan parlamentti",
+   "Itävallan perustuslakituomioistuin"
+  ],
+  "fr": [
+   "Banque nationale d'Autriche",
+   "Cour constitutionnelle d'Autriche",
+   "Parlement autrichien",
+   "gouvernement fédéral autrichien"
+  ],
+  "ga": [
+   "Banc Náisiúnta na hOstaire",
+   "Cúirt Bhunreachtúil na hOstaire",
+   "Rialtas Feidearálach na hOstaire"
+  ],
+  "gl": [
+   "Banco Nacional de Austria",
+   "Goberno federal austríaco",
+   "Parlamento de Austria",
+   "Tribunal Constitucional de Austria"
+  ],
+  "he": [
+   "בית המשפט החוקתי",
+   "הבנק הלאומי של אוסטריה",
+   "הממשל הפדרלי של אוסטריה",
+   "הפרלמנט האוסטרי"
+  ],
+  "hu": [
+   "Ausztria parlamentje",
+   "Oesterreichische Nationalbank",
+   "osztrák szövetségi kormány"
+  ],
+  "hy": [
+   "Ավստրիայի ազգային բանկ",
+   "Ավստրիայի դաշնային կառավարություն",
+   "Ավստրիայի խորհրդարան"
+  ],
+  "id": [
+   "Mahkamah Konstitusi Austria",
+   "Oesterreichische Nationalbank",
+   "Parlemen Austria"
+  ],
+  "it": [
+   "Assemblea Federale (Austria)",
+   "Banca Nazionale Austriaca",
+   "Corte costituzionale dell'Austria",
+   "Governo federale dell'Austria"
+  ],
+  "ja": [
+   "オーストリアの議会",
+   "オーストリア国立銀行",
+   "オーストリア憲法裁判所",
+   "連邦政府"
+  ],
+  "ko": [
+   "오스트리아 의회"
+  ],
+  "lb": [
+   "Nationalbank vun Éisträich"
+  ],
+  "lt": [
+   "Austrijos nacionalinis bankas"
+  ],
+  "mk": [
+   "Австриски парламент",
+   "Народна банка на Австрија"
+  ],
+  "ms": [
+   "Parlimen Austria"
+  ],
+  "nb": [
+   "Forfatningsdomstolen i Østerrike",
+   "Østerrikes nasjonalbank",
+   "Østerrikes parlament",
+   "Østerrikes regjering"
+  ],
+  "nl": [
+   "Oostenrijkse Nationale Bank",
+   "Oostenrijkse federale regering"
+  ],
+  "pl": [
+   "Austriacki Bank Narodowy",
+   "Parlament Austrii",
+   "Rząd federalny Austrii",
+   "Trybunał Konstytucyjny (Austria)"
+  ],
+  "pt": [
+   "Banco Nacional Austríaco",
+   "Governo Federal Austríaco",
+   "Parlamento Austríaco"
+  ],
+  "ro": [
+   "Banca Națională a Austriei",
+   "Curtea Constituțională a Republicii Austria",
+   "Parlamentul Austriei"
+  ],
+  "ru": [
+   "Конституционный суд Австрии",
+   "Национальный банк Австрии",
+   "Парламент Австрии",
+   "Федеральное правительство Австрии"
+  ],
+  "sk": [
+   "Rakúska národná banka",
+   "Rakúsky parlament"
+  ],
+  "sl": [
+   "Avstrijska narodna banka",
+   "Avstrijski parlament",
+   "zvezna vlada Avstrije"
+  ],
+  "sq": [
+   "Qeveria e Austrisë"
+  ],
+  "sr": [
+   "Аустријски парламент",
+   "Влада Аустрије",
+   "Народна банка Аустрије"
+  ],
+  "sv": [
+   "Oesterreichische Nationalbank",
+   "Österrikes parlament",
+   "Österrikes regering"
+  ],
+  "sw": [
+   "Mahakama ya Katiba ya Austria"
+  ],
+  "th": [
+   "รัฐสภาออสเตรีย"
+  ],
+  "tk": [
+   "Awstriýanyň Merkezi banky"
+  ],
+  "tr": [
+   "Avusturya Parlamentosu"
+  ],
+  "tt": [
+   "Австрия конституция мәхкәмәсе",
+   "Австрия милли банкы",
+   "Австрия парламенты",
+   "Австрия федераль хөкүмәте"
+  ],
+  "uk": [
+   "Конституційний суд Австрії",
+   "Національний банк Австрії",
+   "Парламент Австрії",
+   "Федеральний уряд Австрії"
+  ],
+  "uz": [
+   "Avstriya milliy banki"
+  ],
+  "vi": [
+   "Quốc hội Áo",
+   "Tòa án Hiến pháp"
+  ],
+  "zh": [
+   "奧地利國家銀行",
+   "奧地利國會",
+   "奧地利憲法法院",
+   "奧地利政府"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Alexander Van der Bellen"
+  ],
+  "ar": [
+   "ألكسندر فان دير بيلين",
+   "كريستيان شتوكر"
+  ],
+  "az": [
+   "Aleksandr Van der Bellen"
+  ],
+  "be": [
+   "Аляксандр Ван дэр Бэлен",
+   "Крысціян Штокер"
+  ],
+  "bg": [
+   "Александър Ван дер Белен",
+   "Кристиан Щокер"
+  ],
+  "bs": [
+   "Alexander Van der Bellen"
+  ],
+  "ca": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "ckb": [
+   "ئەلێکسەندەر ڤان دیر بێلێن"
+  ],
+  "cs": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "cy": [
+   "Alexander Van der Bellen"
+  ],
+  "da": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "de": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "el": [
+   "Αλεξάντερ Φαν ντερ Μπέλεν",
+   "Κρίστιαν Στόκερ"
+  ],
+  "en": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "eo": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "es": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "et": [
+   "Alexander van der Bellen"
+  ],
+  "eu": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "fa": [
+   "الکساندر فن در بلن",
+   "کریستین اشتوکر"
+  ],
+  "fi": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "fr": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "ga": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "gl": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "he": [
+   "אלכסנדר ואן דר בלן",
+   "כריסטיאן שטוקר"
+  ],
+  "hi": [
+   "अलेक्जेंडर वान डेर बेलन"
+  ],
+  "hr": [
+   "Alexander Van der Bellen"
+  ],
+  "hu": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "hy": [
+   "Ալեքսանդր Վան դել Բելեն",
+   "Քրիստիան Սթոքեր"
+  ],
+  "id": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "is": [
+   "Alexander Van der Bellen"
+  ],
+  "it": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "ja": [
+   "アレキサンダー・ファン・デル・ベレン",
+   "クリスティアン・ストッカー"
+  ],
+  "ka": [
+   "ალექსანდერ ვან დერ ბელენი",
+   "კრისტიან შტოკერი"
+  ],
+  "kk": [
+   "Александр Ван дер Беллен"
+  ],
+  "ko": [
+   "알렉산더 판데어벨렌",
+   "크리스티안 슈토커"
+  ],
+  "ku": [
+   "Alexander Van der Bellen"
+  ],
+  "lb": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "lt": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "lv": [
+   "Aleksandrs van der Bellens",
+   "Kristians Štokers"
+  ],
+  "mg": [
+   "Alexander Van der Bellen"
+  ],
+  "mk": [
+   "Александар Ван дер Белен"
+  ],
+  "mn": [
+   "Александр Ван дер Беллен"
+  ],
+  "ms": [
+   "Alexander Van der Bellen"
+  ],
+  "nb": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "nl": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "pl": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "ps": [
+   "الکساندر فن در بلن"
+  ],
+  "pt": [
+   "Alexander van der Bellen",
+   "Christian Stocker"
+  ],
+  "ro": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "ru": [
+   "Александр Ван дер Беллен",
+   "Кристиан Штокер"
+  ],
+  "sk": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "sl": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "sq": [
+   "Aleksandër Van der Bellen"
+  ],
+  "sr": [
+   "Александер Фан дер Белен",
+   "Кристијан Стокер"
+  ],
+  "sv": [
+   "Alexander Van der Bellen",
+   "Christian Stocker"
+  ],
+  "sw": [
+   "Alexander Van der Bellen"
+  ],
+  "tg": [
+   "Александр Ван дер Беллен"
+  ],
+  "th": [
+   "คริสทีอัน ชต็อคเคอร์",
+   "อเล็คซันเดอร์ ฟัน แดร์ เบ็ลเลิน"
+  ],
+  "tr": [
+   "Alexander Van der Bellen"
+  ],
+  "tt": [
+   "Александр Ван дер Беллен"
+  ],
+  "uk": [
+   "Александер ван дер Беллен",
+   "Крістіан Штокер"
+  ],
+  "uz": [
+   "Alexander Van der Bellen"
+  ],
+  "vi": [
+   "Alexander Van der Bellen"
+  ],
+  "yo": [
+   "Alexander Van der Bellen"
+  ],
+  "zh": [
+   "亞歷山大·范德貝倫",
+   "克里斯蒂安·施托克尔"
+  ],
+  "zu": [
+   "Alexander Van der Bellen"
+  ]
+ }
+}

@@ -1,0 +1,3833 @@
+{
+ "code": "BG",
+ "fiche": "Q219",
+ "nom": {
+  "af": [
+   "Bulgarye"
+  ],
+  "am": [
+   "ቡልጋሪያ"
+  ],
+  "ar": [
+   "بلغاريا"
+  ],
+  "ay": [
+   "Bulkariya"
+  ],
+  "az": [
+   "Bolqarıstan"
+  ],
+  "be": [
+   "Балгарыя"
+  ],
+  "bg": [
+   "България"
+  ],
+  "bn": [
+   "বুলগেরিয়া"
+  ],
+  "bo": [
+   "པུ་ར་ག་རི་ཡ།"
+  ],
+  "bs": [
+   "Bugarska"
+  ],
+  "ca": [
+   "Bulgària"
+  ],
+  "ckb": [
+   "بولگاریا"
+  ],
+  "cs": [
+   "Bulharsko"
+  ],
+  "cy": [
+   "Bwlgaria"
+  ],
+  "da": [
+   "Bulgarien"
+  ],
+  "de": [
+   "Bulgarien"
+  ],
+  "dv": [
+   "ބަލްގޭރިއާ"
+  ],
+  "dz": [
+   "བཱུལ་གཱ་རི་ཡ།"
+  ],
+  "el": [
+   "Βουλγαρία"
+  ],
+  "en": [
+   "Bulgaria"
+  ],
+  "eo": [
+   "Bulgario"
+  ],
+  "es": [
+   "Bulgaria"
+  ],
+  "et": [
+   "Bulgaaria"
+  ],
+  "eu": [
+   "Bulgaria"
+  ],
+  "fa": [
+   "بلغارستان"
+  ],
+  "fi": [
+   "Bulgaria"
+  ],
+  "fo": [
+   "Bulgaria"
+  ],
+  "fr": [
+   "Bulgarie"
+  ],
+  "ga": [
+   "an Bhulgáir"
+  ],
+  "gl": [
+   "Bulgaria"
+  ],
+  "gn": [
+   "Vugaria"
+  ],
+  "gu": [
+   "બલ્ગેરિયા"
+  ],
+  "ha": [
+   "Bulgairiya"
+  ],
+  "he": [
+   "בולגריה"
+  ],
+  "hi": [
+   "बुल्गारिया"
+  ],
+  "hr": [
+   "Bugarska"
+  ],
+  "ht": [
+   "Bilgari"
+  ],
+  "hu": [
+   "Bulgária"
+  ],
+  "hy": [
+   "Բուլղարիա"
+  ],
+  "id": [
+   "Bulgaria"
+  ],
+  "ig": [
+   "Bulgaria"
+  ],
+  "is": [
+   "Búlgaría"
+  ],
+  "it": [
+   "Bulgaria"
+  ],
+  "ja": [
+   "ブルガリア"
+  ],
+  "ka": [
+   "ბულგარეთი"
+  ],
+  "kk": [
+   "Болгария"
+  ],
+  "kl": [
+   "Bulgaria"
+  ],
+  "km": [
+   "ប៊ុលហ្ការី"
+  ],
+  "kn": [
+   "ಝಓಕ್ವಿನ್ಗ್"
+  ],
+  "ko": [
+   "불가리아"
+  ],
+  "ku": [
+   "Bulgaristan"
+  ],
+  "ky": [
+   "Болгария"
+  ],
+  "lb": [
+   "Bulgarien"
+  ],
+  "lo": [
+   "ປະເທດບູນກາລີ"
+  ],
+  "lt": [
+   "Bulgarija"
+  ],
+  "lv": [
+   "Bulgārija"
+  ],
+  "mg": [
+   "Biolgaria"
+  ],
+  "mi": [
+   "Purukāria"
+  ],
+  "mk": [
+   "Бугарија"
+  ],
+  "ml": [
+   "ബൾഗേറിയ"
+  ],
+  "mn": [
+   "Болгар"
+  ],
+  "mr": [
+   "बल्गेरिया"
+  ],
+  "ms": [
+   "Bulgaria"
+  ],
+  "mt": [
+   "Bulgarija"
+  ],
+  "my": [
+   "ဘူလ်ဂေးရီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Bulgaria"
+  ],
+  "ne": [
+   "बुल्गेरिया"
+  ],
+  "nl": [
+   "Bulgarije"
+  ],
+  "om": [
+   "Bulgeeriyaa"
+  ],
+  "pa": [
+   "ਬਲਜੈਰੀਆ"
+  ],
+  "pl": [
+   "Bułgaria"
+  ],
+  "ps": [
+   "بلغاریا"
+  ],
+  "pt": [
+   "Bulgária"
+  ],
+  "qu": [
+   "Bulgarya"
+  ],
+  "rn": [
+   "Bulgaria"
+  ],
+  "ro": [
+   "Bulgaria"
+  ],
+  "ru": [
+   "Болгария"
+  ],
+  "rw": [
+   "Bulugariya"
+  ],
+  "sd": [
+   "بلغاريه"
+  ],
+  "si": [
+   "බල්ගේරියාව"
+  ],
+  "sk": [
+   "Bulharsko"
+  ],
+  "sl": [
+   "Bolgarija"
+  ],
+  "sm": [
+   "Pulutalia"
+  ],
+  "sn": [
+   "Bulgaria"
+  ],
+  "so": [
+   "Bulgaria"
+  ],
+  "sq": [
+   "Bullgaria"
+  ],
+  "sr": [
+   "Бугарска"
+  ],
+  "st": [
+   "Bulgaria"
+  ],
+  "sv": [
+   "Bulgarien"
+  ],
+  "sw": [
+   "Bulgaria"
+  ],
+  "ta": [
+   "பல்காரியா"
+  ],
+  "te": [
+   "బల్గేరియా"
+  ],
+  "tg": [
+   "Булғористон"
+  ],
+  "th": [
+   "ประเทศบัลแกเรีย"
+  ],
+  "tk": [
+   "Bolgariýa"
+  ],
+  "tl": [
+   "Bulgarya"
+  ],
+  "to": [
+   "Pulukalia"
+  ],
+  "tr": [
+   "Bulgaristan"
+  ],
+  "tt": [
+   "Болгария"
+  ],
+  "ug": [
+   "بۇلغارىيە"
+  ],
+  "uk": [
+   "Болгарія"
+  ],
+  "ur": [
+   "بلغاریہ"
+  ],
+  "uz": [
+   "Bolgariya"
+  ],
+  "vi": [
+   "Bulgaria"
+  ],
+  "xh": [
+   "IBulgariya"
+  ],
+  "yo": [
+   "Bùlgáríà"
+  ],
+  "zh": [
+   "保加利亚",
+   "保加利亞"
+  ],
+  "zu": [
+   "IBulgariya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Bulgarië"
+  ],
+  "am": [
+   "ቡልጋርያ",
+   "ቡልጌሪያ"
+  ],
+  "ar": [
+   "البلغاري",
+   "بلغاري",
+   "بلغارية",
+   "بلقاريا"
+  ],
+  "az": [
+   "Bolqarıstan Respublikası"
+  ],
+  "be": [
+   "Баўгарыя"
+  ],
+  "bg": [
+   "БГ",
+   "Република България",
+   "бг"
+  ],
+  "bn": [
+   "বুলগারিয়া"
+  ],
+  "bo": [
+   "པའོ་ཅ་ལི་ཡ",
+   "པུ་ར་ག་རི་ཡ",
+   "པུ་ར་ག་རི་ཡ་",
+   "པུར་ག་རི་ཡ",
+   "པོ་ཅ་ལི་ཡ",
+   "བྷུལ་ག་རི་ཡ།"
+  ],
+  "ca": [
+   "Burdjan",
+   "Búlgara",
+   "Estat búlgar",
+   "República de Bulgària"
+  ],
+  "cs": [
+   "Bulharská republika"
+  ],
+  "cy": [
+   "Gweriniaeth Bwlgaria"
+  ],
+  "da": [
+   "Republikken Bulgarien"
+  ],
+  "el": [
+   "Boύλγαροι"
+  ],
+  "en": [
+   "Bulgarian Republic",
+   "Republic of Bulgaria"
+  ],
+  "eo": [
+   "Bulgarujo",
+   "Respubliko Bulgario",
+   "🇧🇬"
+  ],
+  "es": [
+   "República de Bulgaria"
+  ],
+  "et": [
+   "Bulgaaria Vabariik"
+  ],
+  "fa": [
+   "بلغاریا"
+  ],
+  "fi": [
+   "Bulgarian tasavalta"
+  ],
+  "fr": [
+   "Bulg.",
+   "République de Bulgarie"
+  ],
+  "ga": [
+   "An Bhulgáir"
+  ],
+  "he": [
+   "בולגרי"
+  ],
+  "hi": [
+   "बल्गारिया"
+  ],
+  "hr": [
+   "Republika Bugarska"
+  ],
+  "hu": [
+   "Bolgár Köztársaság",
+   "Bolgár Népköztársaság"
+  ],
+  "id": [
+   "Republik Bulgaria"
+  ],
+  "ja": [
+   "ブルガリア共和国",
+   "ブルガリヤ",
+   "勃牙利"
+  ],
+  "kk": [
+   "Бұлғаристан",
+   "Бұлғарстан"
+  ],
+  "kl": [
+   "Bulgarien"
+  ],
+  "ko": [
+   "벌가리아",
+   "벌가리야",
+   "불가리아 공화국"
+  ],
+  "lo": [
+   "ປະເທດບັລແກເຣຍ"
+  ],
+  "lt": [
+   "Bulgarijos Respublika"
+  ],
+  "lv": [
+   "Bulgārijas Republika"
+  ],
+  "mi": [
+   "Parakēria",
+   "Pukēria",
+   "Purukēria"
+  ],
+  "mt": [
+   "Repubblika tal-Bulgarija"
+  ],
+  "my": [
+   "ဘူဂေးရီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Bulgar",
+   "Bulgarar",
+   "Bulgarerne",
+   "Republikken Bulgaria"
+  ],
+  "nl": [
+   "Republiek Bulgarije"
+  ],
+  "pa": [
+   "ਬੁਲਗਾਰਿਆ",
+   "ਬੁਲਗਾਰੀਆ"
+  ],
+  "pl": [
+   "Republika Bułgarii"
+  ],
+  "ps": [
+   "بلغاريا",
+   "بلغاريه"
+  ],
+  "pt": [
+   "República da Bulgária"
+  ],
+  "qu": [
+   "Bulgariya"
+  ],
+  "ro": [
+   "Republica Bulgaria"
+  ],
+  "ru": [
+   "Республика Болгария"
+  ],
+  "rw": [
+   "Buligariya"
+  ],
+  "sk": [
+   "Bulharská republika"
+  ],
+  "sl": [
+   "Bălgarija",
+   "Republika Bolgarija"
+  ],
+  "sq": [
+   "Bullgari",
+   "Bullgarisë"
+  ],
+  "sr": [
+   "Бугарска држава",
+   "Република Бугарска"
+  ],
+  "ta": [
+   "பல்கேரியா"
+  ],
+  "th": [
+   "Republic of Bulgaria",
+   "บัลแกเรีย",
+   "บุลแกเรีย",
+   "ประเทศบัลกาเรีย",
+   "ประเทศบัลเกเรีย",
+   "สาธารณรัฐบัลแกเรีย"
+  ],
+  "tl": [
+   "Bulgara",
+   "Bulgares",
+   "Bulgaresa",
+   "Bulgareso",
+   "Bulgarian",
+   "Bulgaro",
+   "Bulgaryan",
+   "Bulgaryana",
+   "Bulgaryano",
+   "Taga-Bulgaria",
+   "Taga-Bulgarya"
+  ],
+  "tr": [
+   "Bulgaristan Cumhuriyeti"
+  ],
+  "tt": [
+   "Болгария Республикасы",
+   "Болгария Җөмһүрияте"
+  ],
+  "ug": [
+   "Bulghariye"
+  ],
+  "uk": [
+   "Болгарщина",
+   "Республіка Болгарія"
+  ],
+  "vi": [
+   "Bulgari",
+   "Bulgary",
+   "Bun ga ri",
+   "Bun-ga-ri",
+   "Bungari",
+   "Bungaria",
+   "Bungary",
+   "Bảo Gia Lợi",
+   "Cộng hòa Bulgaria"
+  ],
+  "yo": [
+   "Republic of Bulgaria"
+  ],
+  "zh": [
+   "保加利亞"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "بلغاري",
+   "بلغارية",
+   "بلغاريون"
+  ],
+  "bg": [
+   "бъ̀лгари",
+   "бъ̀лгарин",
+   "бъ̀лгарка"
+  ],
+  "bn": [
+   "বুলগেরীয়"
+  ],
+  "ca": [
+   "búlgar",
+   "búlgars"
+  ],
+  "da": [
+   "bulgarer"
+  ],
+  "de": [
+   "Bulgare",
+   "Bulgaren",
+   "Bulgarin",
+   "Bulgarinnen"
+  ],
+  "en": [
+   "Bulgarian"
+  ],
+  "eo": [
+   "bulgaro"
+  ],
+  "fr": [
+   "Bulgare",
+   "bulgare",
+   "bulgares"
+  ],
+  "ga": [
+   "Bulgárach"
+  ],
+  "he": [
+   "בולגרי",
+   "בולגרייה"
+  ],
+  "hu": [
+   "bolgár"
+  ],
+  "it": [
+   "bulgara",
+   "bulgare",
+   "bulgari",
+   "bulgaro"
+  ],
+  "nl": [
+   "Bulgaar"
+  ],
+  "pt": [
+   "búlgaro"
+  ],
+  "ro": [
+   "bulgar",
+   "bulgari",
+   "bulgăroaică"
+  ],
+  "ru": [
+   "болгарин",
+   "болгарка",
+   "болгары"
+  ],
+  "sl": [
+   "Bolgar",
+   "Bolgarka"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Sofia"
+  ],
+  "am": [
+   "ሶፊያ"
+  ],
+  "ar": [
+   "صوفيا"
+  ],
+  "az": [
+   "Sofiya"
+  ],
+  "be": [
+   "Сафія"
+  ],
+  "bg": [
+   "София"
+  ],
+  "bn": [
+   "সফিয়া"
+  ],
+  "bo": [
+   "སོ་ཧྥི་ཡ།"
+  ],
+  "bs": [
+   "Sofija"
+  ],
+  "ca": [
+   "Sofia"
+  ],
+  "ckb": [
+   "سۆفیا"
+  ],
+  "cs": [
+   "Sofie"
+  ],
+  "cy": [
+   "Sofia"
+  ],
+  "da": [
+   "Sofia"
+  ],
+  "de": [
+   "Sofia"
+  ],
+  "el": [
+   "Σόφια"
+  ],
+  "en": [
+   "Sofia"
+  ],
+  "eo": [
+   "Sofio"
+  ],
+  "es": [
+   "Sofía"
+  ],
+  "et": [
+   "Sofia"
+  ],
+  "eu": [
+   "Sofia"
+  ],
+  "fa": [
+   "صوفیه"
+  ],
+  "fi": [
+   "Sofia"
+  ],
+  "fo": [
+   "Sofia"
+  ],
+  "fr": [
+   "Sofia"
+  ],
+  "ga": [
+   "Sóifia"
+  ],
+  "gl": [
+   "Sofía"
+  ],
+  "gu": [
+   "સોફિયા"
+  ],
+  "ha": [
+   "Sofiya"
+  ],
+  "he": [
+   "סופיה"
+  ],
+  "hi": [
+   "सोफिया"
+  ],
+  "hr": [
+   "Sofija"
+  ],
+  "ht": [
+   "Sofia"
+  ],
+  "hu": [
+   "Szófia"
+  ],
+  "hy": [
+   "Սոֆիա"
+  ],
+  "id": [
+   "Sofia"
+  ],
+  "is": [
+   "Sófía"
+  ],
+  "it": [
+   "Sofia"
+  ],
+  "ja": [
+   "ソフィア"
+  ],
+  "ka": [
+   "სოფია"
+  ],
+  "kk": [
+   "София"
+  ],
+  "kl": [
+   "Sofia"
+  ],
+  "kn": [
+   "ಸೋಫಿಯಾ"
+  ],
+  "ko": [
+   "소피아"
+  ],
+  "ku": [
+   "Sofia"
+  ],
+  "ky": [
+   "София"
+  ],
+  "lb": [
+   "Sofia"
+  ],
+  "lt": [
+   "Sofija"
+  ],
+  "lv": [
+   "Sofija"
+  ],
+  "mg": [
+   "Sofia"
+  ],
+  "mi": [
+   "Sofia"
+  ],
+  "mk": [
+   "Софија"
+  ],
+  "ml": [
+   "സോഫിയ"
+  ],
+  "mn": [
+   "Софи"
+  ],
+  "mr": [
+   "सोफिया"
+  ],
+  "ms": [
+   "Sofia"
+  ],
+  "mt": [
+   "Sofija"
+  ],
+  "nb": [
+   "Sofia"
+  ],
+  "ne": [
+   "सोफिया"
+  ],
+  "nl": [
+   "Sofia"
+  ],
+  "pa": [
+   "ਸੋਫ਼ੀਆ"
+  ],
+  "pl": [
+   "Sofia"
+  ],
+  "ps": [
+   "صوفیه"
+  ],
+  "pt": [
+   "Sófia"
+  ],
+  "qu": [
+   "Sofiya"
+  ],
+  "ro": [
+   "Sofia"
+  ],
+  "ru": [
+   "София"
+  ],
+  "rw": [
+   "Sofiya"
+  ],
+  "sd": [
+   "صوفيا"
+  ],
+  "si": [
+   "සොෆියා"
+  ],
+  "sk": [
+   "Sofia"
+  ],
+  "sl": [
+   "Sofija"
+  ],
+  "sm": [
+   "Sofia"
+  ],
+  "sn": [
+   "Sofia"
+  ],
+  "so": [
+   "Sofiya"
+  ],
+  "sq": [
+   "Sofja"
+  ],
+  "sr": [
+   "Софија"
+  ],
+  "sv": [
+   "Sofia"
+  ],
+  "sw": [
+   "Sofia"
+  ],
+  "ta": [
+   "சோஃவியா"
+  ],
+  "te": [
+   "సోఫియా"
+  ],
+  "tg": [
+   "София"
+  ],
+  "th": [
+   "โซเฟีย"
+  ],
+  "tk": [
+   "Sofiýa"
+  ],
+  "tl": [
+   "Sofia"
+  ],
+  "to": [
+   "Sōfia"
+  ],
+  "tr": [
+   "Sofya"
+  ],
+  "tt": [
+   "София"
+  ],
+  "ug": [
+   "سوفىيە"
+  ],
+  "uk": [
+   "Софія"
+  ],
+  "ur": [
+   "صوفیہ"
+  ],
+  "uz": [
+   "Sofiya"
+  ],
+  "vi": [
+   "Sofia"
+  ],
+  "yo": [
+   "Sofia"
+  ],
+  "zh": [
+   "索菲亞",
+   "索非亚"
+  ],
+  "zu": [
+   "i-Sofia"
+  ]
+ },
+ "region": {
+  "ar": [
+   "قضاء برغاس",
+   "قضاء زغرة العتيقة",
+   "مقاطعة برنيك",
+   "مقاطعة بزارجق",
+   "مقاطعة بلاغويفغراد",
+   "مقاطعة بلفن",
+   "مقاطعة بلوفديف",
+   "مقاطعة تارغوفيشته",
+   "مقاطعة ترنوة",
+   "مقاطعة خاسكوفو",
+   "مقاطعة دوبريتش",
+   "مقاطعة رازغراد",
+   "مقاطعة روسه",
+   "مقاطعة سليفن",
+   "مقاطعة سموليان",
+   "مقاطعة سيليسترا",
+   "مقاطعة شومن",
+   "مقاطعة صوفيا",
+   "مقاطعة غابروفو",
+   "مقاطعة فارنا",
+   "مقاطعة فراتسا",
+   "مقاطعة فيدين",
+   "مقاطعة كرجالي",
+   "مقاطعة كيوستنديل",
+   "مقاطعة لوفتش",
+   "مقاطعة مدينة صوفيا",
+   "مقاطعة مونتانا",
+   "مقاطعة يامبول"
+  ],
+  "az": [
+   "Blaqoyevqrad vilayəti",
+   "Veliko Tarnovo vilayəti",
+   "Vidin vilayəti",
+   "Vratsa vilayəti",
+   "Yambol vilayəti"
+  ],
+  "be": [
+   "Благоеўградская вобласць",
+   "Бургаская вобласць",
+   "Варненская вобласць",
+   "Вялікатырноўская вобласць",
+   "Відынская вобласць",
+   "Габраўская вобласць",
+   "Дабрыцкая вобласць",
+   "Кюсцендыльская вобласць",
+   "Кірджалійская вобласць",
+   "Ловецкая вобласць",
+   "Мантанская вобласць",
+   "Пазарджыкская вобласць",
+   "Пернікская вобласць",
+   "Плевенская вобласць",
+   "Плоўдзіўская вобласць",
+   "Разградская вобласць",
+   "Русенская вобласць",
+   "Сафійская вобласць",
+   "Слівенская вобласць",
+   "Смалянская вобласць",
+   "Старазагорская вобласць",
+   "Сілістрэнская вобласць",
+   "Тырговішцкая вобласць",
+   "Урачанская вобласць",
+   "Хаскаўская вобласць",
+   "Шуменская вобласць",
+   "Ямбальская вобласць",
+   "гарадская вобласць Сафія"
+  ],
+  "bg": [
+   "Благоевград",
+   "Бургас",
+   "Варна",
+   "Велико Търново",
+   "Видин",
+   "Враца",
+   "Габрово",
+   "Добрич",
+   "Кърджали",
+   "Кюстендил",
+   "Ловеч",
+   "Монтана",
+   "Пазарджик",
+   "Перник",
+   "Плевен",
+   "Пловдив",
+   "Разград",
+   "Русе",
+   "Силистра",
+   "Сливен",
+   "Смолян",
+   "Софийска",
+   "София Столица",
+   "Стара Загора",
+   "Търговище",
+   "Хасково",
+   "Шумен",
+   "Ямбол"
+  ],
+  "bn": [
+   "ইয়াম্বোল প্রদেশ",
+   "কার্ডঝালি প্রদেশ",
+   "কুস্টেন্ডিল প্রদেশ",
+   "গ্যাব্রোভো প্রদেশ",
+   "টার্গভিস্তে প্রদেশ",
+   "ডোবরিক প্রদেশ",
+   "পসর্নিক প্রদেশ",
+   "পাজারদঝিক প্রদেশ",
+   "প্লেভেন প্রদেশ",
+   "প্লোভদিভ প্রদেশ",
+   "বুরগাস প্রদেশ",
+   "ব্লাগোভগ্রাড প্রদেশ",
+   "ভিডিন প্রদেশ",
+   "ভেলিকো টার্নোভো",
+   "ভ্রাসা প্রদেশ",
+   "রাজগ্রাদ প্রদেশ",
+   "রূজ প্রদেশ",
+   "লোভেচ প্রদেশ",
+   "শুমেন প্রদেশ",
+   "সিলিস্ত্রা প্রদেশ",
+   "সোফিয়া প্রদেশ",
+   "স্টারা জাগোরা প্রদেশ",
+   "স্মলিয়ান প্রদেশ",
+   "স্লিভেন প্রদেশ",
+   "হাস্কোভো প্রদেশ"
+  ],
+  "bs": [
+   "Oblast Blagoevgrad",
+   "Oblast Burgas",
+   "Oblast Dobrič",
+   "Oblast Gabrovo",
+   "Oblast Haskovo",
+   "Oblast Jambol",
+   "Oblast Krdžali",
+   "Oblast Loveč",
+   "Oblast Montana",
+   "Oblast Pazardžik",
+   "Oblast Pernik",
+   "Oblast Pleven",
+   "Oblast Plovdiv",
+   "Oblast Razgrad",
+   "Oblast Ruse",
+   "Oblast Silistra",
+   "Oblast Sliven",
+   "Oblast Smoljan",
+   "Oblast Sofija",
+   "Oblast Sofija-grad",
+   "Oblast Stara Zagora",
+   "Oblast Trgovište",
+   "Oblast Varna",
+   "Oblast Veliko Trnovo",
+   "Oblast Vidin",
+   "Oblast Vraca",
+   "Oblast Ćustendil",
+   "Oblast Šumen"
+  ],
+  "ca": [
+   "Província de Blagoevgrad",
+   "Província de Burgàs",
+   "Província de Dòbritx",
+   "Província de Gabrovo",
+   "Província de Lovetx",
+   "Província de Pazardzhik",
+   "Província de Pernik",
+   "Província de Razgrad",
+   "Província de Ruse",
+   "Província de Sofia",
+   "Província de Varna",
+   "Província de Veliko Tàrnovo",
+   "Província de Vidin",
+   "Província de Vratsa",
+   "Província de Xumen",
+   "província de Iambol",
+   "província de Kardjali",
+   "província de Khàskovo",
+   "província de Kiustendil",
+   "província de Montana",
+   "província de Pleven",
+   "província de Plòvdiv",
+   "província de Silistra",
+   "província de Sliven",
+   "província de Smolian",
+   "província de Sofia-Ciutat",
+   "província de Stara Zagora",
+   "província de Targovixte"
+  ],
+  "ckb": [
+   "پارێزگای بلاگۆئێڤگراد",
+   "پارێزگای بورگاس",
+   "پارێزگای تارگۆڤیشتێ",
+   "پارێزگای خاسکۆڤۆ",
+   "پارێزگای دۆبریچ",
+   "پارێزگای ستارا زاگۆرا",
+   "پارێزگای سمۆلیان",
+   "پارێزگای سۆفیا",
+   "پارێزگای سیلیسترا",
+   "پارێزگای شاری سۆفیا",
+   "پارێزگای شومێن",
+   "پارێزگای لۆڤچ",
+   "پارێزگای مۆنتانا",
+   "پارێزگای پلۆڤدیڤ",
+   "پارێزگای پلێڤێن",
+   "پارێزگای پێرنیک",
+   "پارێزگای ڕازگراد",
+   "پارێزگای ڕوسێ",
+   "پارێزگای ڤارنا",
+   "پارێزگای ڤراتسا",
+   "پارێزگای ڤیدین",
+   "پارێزگای ڤێلیکۆ تارنۆڤۆ",
+   "پارێزگای کارجالی",
+   "پارێزگای کیوستێندیل",
+   "پارێزگای گابرۆڤۆ",
+   "پارێزگای یامبۆڵ"
+  ],
+  "cs": [
+   "Blagoevgradská oblast",
+   "Burgaská oblast",
+   "Chaskovská oblast",
+   "Dobričská oblast",
+   "Gabrovská oblast",
+   "Jambolská oblast",
+   "Kardžalijská oblast",
+   "Kjustendilská oblast",
+   "Lovečská oblast",
+   "Montanská oblast",
+   "Oblast Sofie",
+   "Pazardžická oblast",
+   "Pernická oblast",
+   "Plevenská oblast",
+   "Plovdivská oblast",
+   "Razgradská oblast",
+   "Rusenská oblast",
+   "Silisterská oblast",
+   "Slivenská oblast",
+   "Smoljanská oblast",
+   "Sofijská oblast",
+   "Starozagorská oblast",
+   "Targovišťská oblast",
+   "Varenská oblast",
+   "Velikotarnovská oblast",
+   "Vidinská oblast",
+   "Vracká oblast",
+   "Šumenská oblast"
+  ],
+  "cy": [
+   "Rhanbarth Kardzhali",
+   "Talaith Blagoevgrad",
+   "Talaith Burgas",
+   "Talaith Dobrich",
+   "Talaith Gabrovo",
+   "Talaith Haskovo",
+   "Talaith Kyustendil",
+   "Talaith Lovech",
+   "Talaith Montana",
+   "Talaith Pazardzhik",
+   "Talaith Pernik",
+   "Talaith Pleven",
+   "Talaith Plovdiv",
+   "Talaith Razgrad",
+   "Talaith Ruse",
+   "Talaith Shumen",
+   "Talaith Silistra",
+   "Talaith Sliven",
+   "Talaith Smolyan",
+   "Talaith Sofia",
+   "Talaith Stara Zagora",
+   "Talaith Targovishte",
+   "Talaith Varna",
+   "Talaith Veliko Tarnovo",
+   "Talaith Vidin",
+   "Talaith Vratsa",
+   "Talaith Yambol"
+  ],
+  "da": [
+   "Blagoevgrad",
+   "Burgas",
+   "Dobritj",
+   "Gabrovo",
+   "Haskovo",
+   "Jambol",
+   "Kardzjali",
+   "Kjustendil",
+   "Lovetj",
+   "Montana",
+   "Pazardsjik",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Ruse",
+   "Silistra",
+   "Sjumen",
+   "Sliven",
+   "Smoljan",
+   "Sofia",
+   "Sofia by",
+   "Stara Zagora",
+   "Targovisjte",
+   "Varna",
+   "Veliko Tarnovo",
+   "Vidin",
+   "Vratsa"
+  ],
+  "de": [
+   "Oblast Blagoewgrad",
+   "Oblast Burgas",
+   "Oblast Chaskowo",
+   "Oblast Dobritsch",
+   "Oblast Gabrowo",
+   "Oblast Jambol",
+   "Oblast Kardschali",
+   "Oblast Kjustendil",
+   "Oblast Lowetsch",
+   "Oblast Montana",
+   "Oblast Pasardschik",
+   "Oblast Pernik",
+   "Oblast Plewen",
+   "Oblast Plowdiw",
+   "Oblast Rasgrad",
+   "Oblast Russe",
+   "Oblast Schumen",
+   "Oblast Silistra",
+   "Oblast Sliwen",
+   "Oblast Smoljan",
+   "Oblast Sofia",
+   "Oblast Sofia-Stadt",
+   "Oblast Stara Sagora",
+   "Oblast Targowischte",
+   "Oblast Warna",
+   "Oblast Weliko Tarnowo",
+   "Oblast Widin",
+   "Oblast Wraza"
+  ],
+  "el": [
+   "Βράτσα",
+   "Γιάμπολ",
+   "Γκάμπροβο",
+   "Επαρχία Βάρνας",
+   "Επαρχία Βέλικο Τάρνοβο",
+   "Επαρχία Κιουστεντίλ",
+   "Επαρχία Μοντάνα",
+   "Επαρχία Μπλαγκόεβγκραντ",
+   "Επαρχία Μπουργκάς",
+   "Επαρχία Φιλιππούπολης",
+   "Επαρχία του Βίντιν",
+   "Κάρτζαλι",
+   "Λόβετς",
+   "Μητροπολιτική περιοχή Σόφιας",
+   "Ντόμπριτς",
+   "Πάζαρτζικ",
+   "Πέρνικ",
+   "Πλέβεν",
+   "Ράζγκραντ",
+   "Ρούσε",
+   "Σιλίστρα",
+   "Σλίβεν",
+   "Σμόλιαν",
+   "Σούμεν",
+   "Στάρα Ζαγόρα",
+   "Σόφια",
+   "Ταργκόβιστε",
+   "Χάσκοβο"
+  ],
+  "en": [
+   "Blagoevgrad Province",
+   "Burgas Province",
+   "Dobrich Province",
+   "Gabrovo Province",
+   "Haskovo Province",
+   "Kardzhali Province",
+   "Kyustendil Province",
+   "Lovech Province",
+   "Montana Province",
+   "Pazardzhik Province",
+   "Pernik Province",
+   "Pleven Province",
+   "Plovdiv Province",
+   "Razgrad Province",
+   "Ruse Province",
+   "Shumen Province",
+   "Silistra Province",
+   "Sliven Province",
+   "Smolyan Province",
+   "Sofia City Province",
+   "Sofia Province",
+   "Stara Zagora Province",
+   "Targovishte Province",
+   "Varna Province",
+   "Veliko Tarnovo Province",
+   "Vidin Province",
+   "Vratsa Province",
+   "Yambol Province"
+  ],
+  "eo": [
+   "Provinco Blagoevgrad",
+   "Provinco Burgas",
+   "Provinco Dobriĉ",
+   "Provinco Gabrovo",
+   "Provinco Jambol",
+   "Provinco Kardĵali",
+   "Provinco Kjustendil",
+   "Provinco Loveĉ",
+   "Provinco Montana",
+   "Provinco Pazarĝik",
+   "Provinco Pernik",
+   "Provinco Pleven",
+   "Provinco Plovdiv",
+   "Provinco Razgrad",
+   "Provinco Ruse",
+   "Provinco Silistra",
+   "Provinco Sliven",
+   "Provinco Smoljan",
+   "Provinco Sofio",
+   "Provinco Stara Zagora",
+   "Provinco Targoviŝte",
+   "Provinco Varna",
+   "Provinco Veliko Tarnovo",
+   "Provinco Vidin",
+   "Provinco Vraca",
+   "Provinco Ĥaskovo",
+   "Provinco Ŝumen",
+   "provinco Sofio-urbo"
+  ],
+  "es": [
+   "Blagoevgrad",
+   "Burgas",
+   "Dobrich",
+   "Gabrovo",
+   "Haskovo",
+   "Kardzhali",
+   "Kiustendil",
+   "Lovech",
+   "Pazardzhik",
+   "Pleven",
+   "Plovdiv",
+   "Provincia de Montana",
+   "Provincia de Smolyan",
+   "Razgrad",
+   "Ruse",
+   "Shumen",
+   "Silistra",
+   "Sliven",
+   "Sofía",
+   "Sofía-Ciudad",
+   "Stara Zagora",
+   "Tărgovište",
+   "Varna",
+   "Vidin",
+   "Vratsa",
+   "Yambol",
+   "provincia de Pernik",
+   "provincia de Veliko Tarnovo"
+  ],
+  "et": [
+   "Blagoevgradi piirkond",
+   "Burgasi piirkond",
+   "Dobriči piirkond",
+   "Gabrovo piirkond",
+   "Haskovo piirkond",
+   "Jamboli piirkond",
+   "Kjustendili piirkond",
+   "Kǎrdžali piirkond",
+   "Loveči piirkond",
+   "Montana piirkond",
+   "Pazardžiki piirkond",
+   "Perniki piirkond",
+   "Pleveni piirkond",
+   "Plovdivi piirkond",
+   "Razgradi piirkond",
+   "Ruse piirkond",
+   "Silistra piirkond",
+   "Sliveni piirkond",
+   "Smoljani piirkond",
+   "Sofia piirkond",
+   "Sofija-grad",
+   "Stara Zagora piirkond",
+   "Tǎrgovište piirkond",
+   "Varna piirkond",
+   "Veliko Tărnovo piirkond",
+   "Vidini piirkond",
+   "Vraca piirkond",
+   "Šumeni piirkond"
+  ],
+  "eu": [
+   "Blagoevgrad probintzia",
+   "Burgas probintzia",
+   "Dobritx probintzia",
+   "Gabrovo",
+   "Haskovo probintzia",
+   "Jambol probintzia",
+   "Kardzhali probintzia",
+   "Kiustendil probintzia",
+   "Lovetx probintzia",
+   "Montana probintzia",
+   "Pazardzhik probintzia",
+   "Pernik probintzia",
+   "Pleven probintzia",
+   "Plovdiv probintzia",
+   "Razgrad probintzia",
+   "Ruse probintzia",
+   "Silistra probintzia",
+   "Sliven probintzia",
+   "Smolian probintzia",
+   "Sofia probintzia",
+   "Sofia-hiria probintzia",
+   "Stara Zagora probintzia",
+   "Targovixte probintzia",
+   "Varna probintzia",
+   "Veliko Tarnovo probintzia",
+   "Vidin probintzia",
+   "Vratsa probintzia",
+   "Xumen probintzia"
+  ],
+  "fa": [
+   "استان استارا زاگورا",
+   "استان اسلیون",
+   "استان اسمولیان",
+   "استان بلاگووگراد",
+   "استان بورگاس",
+   "استان ترگوویشته",
+   "استان دوبریچ",
+   "استان رازگراد",
+   "استان روسه",
+   "استان سیلیسترا",
+   "استان شومن",
+   "استان صوفیه",
+   "استان صوفیه سیتی",
+   "استان لووچ",
+   "استان مونتانا",
+   "استان هاسکوو",
+   "استان وارنا",
+   "استان وراتسا",
+   "استان ولیکو ترنوو",
+   "استان ویدین",
+   "استان پازارجیک",
+   "استان پرنیک",
+   "استان پلون",
+   "استان پلوودیو",
+   "استان کرجالی",
+   "استان کیوستندیل",
+   "استان گابرووو",
+   "استان یامبول"
+  ],
+  "fi": [
+   "Blagoevgradin alue",
+   "Burgasin alue",
+   "Dobritšin alue",
+   "Gabrovon alue",
+   "Haskovon alue",
+   "Jambolin alue",
+   "Kjustendilin alue",
+   "Kărdžalin alue",
+   "Lovetšin alue",
+   "Montanan alue",
+   "Pazardžikin alue",
+   "Pernikin alue",
+   "Plevenin alue",
+   "Plovdivin alue",
+   "Razgradin alue",
+   "Rusen alue",
+   "Silistran alue",
+   "Slivenin alue",
+   "Smoljanin alue",
+   "Sofian alue",
+   "Stara Zagoran alue",
+   "Tărgovišten alue",
+   "Varnan alue",
+   "Veliko Tărnovon alue",
+   "Vidinin alue",
+   "Vratsan alue",
+   "Šumenin alue"
+  ],
+  "fr": [
+   "Blagoevgrad",
+   "Choumen",
+   "Dobritch",
+   "Gabrovo",
+   "Haskovo",
+   "Kardjali",
+   "Kyoustendil",
+   "Lovetch",
+   "Montana",
+   "Pazardjik",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Roussé",
+   "Silistra",
+   "Sliven",
+   "Smolyan",
+   "Sofia",
+   "Sofia-ville",
+   "Stara Zagora",
+   "Targovichté",
+   "Varna",
+   "Veliko Tarnovo",
+   "Vidin",
+   "Vratsa",
+   "Yambol",
+   "oblast de Bourgas"
+  ],
+  "ga": [
+   "Cúige Blagoevgrad",
+   "Cúige Burgas",
+   "Cúige Chathair Shóifia",
+   "Cúige Dobrich",
+   "Cúige Gabrovo",
+   "Cúige Haskovo",
+   "Cúige Kardzhali",
+   "Cúige Kyustendil",
+   "Cúige Lovech",
+   "Cúige Montana",
+   "Cúige Pazardzhik",
+   "Cúige Pernik",
+   "Cúige Pleven",
+   "Cúige Plovdiv",
+   "Cúige Razgrad",
+   "Cúige Ruse",
+   "Cúige Shumen",
+   "Cúige Silistra",
+   "Cúige Sliven",
+   "Cúige Smolyan",
+   "Cúige Sofia",
+   "Cúige Stara Zagora",
+   "Cúige Targovishte",
+   "Cúige Varna",
+   "Cúige Veliko Tarnovo",
+   "Cúige Vidin",
+   "Cúige Vratsa",
+   "Cúige Yambol"
+  ],
+  "gl": [
+   "Dobrich",
+   "Gabrovo",
+   "Kardzhali",
+   "Kiustendil",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Provincia de Ruse",
+   "Provincia de Sofía-Cidade",
+   "Provincia de Varna",
+   "Stara Zagora",
+   "provincia de Blagoevgrad",
+   "provincia de Burgas",
+   "provincia de Razgrad",
+   "provincia de Vidin"
+  ],
+  "gu": [
+   "કાર્દઝાલી પ્રાંત",
+   "ક્યુન્સ્ટેન્ડીલ પ્રાંત",
+   "ગેબ્રોવો પ્રાંત",
+   "ટાર્ગોવિસ્ટ પ્રાંત",
+   "ડોબ્રિચ પ્રાંત",
+   "પર્નિક પ્રાંત",
+   "પેઝાર્ડઝિક પ્રાંત",
+   "પ્લેવેન પ્રાંત",
+   "પ્લોવડિવ પ્રાંત",
+   "બર્ગસ પ્રાંત",
+   "બ્લાગોવગ્રૅડ પ્રાંત",
+   "યમ્બોલ પ્રાંત",
+   "રઝગ્રેડ પ્રાંત",
+   "રુરે પ્રાંત",
+   "લોવેચ પ્રાંત",
+   "વિડીન પ્રાંત",
+   "વેલિકો ટર્નોવો પ્રાંત",
+   "વ્રતસા પ્રાંત",
+   "શુમેન પ્રાંત",
+   "સિલિસ્ટ્રા પ્રાંત",
+   "સોફિયા પ્રાંત",
+   "સ્ટારા ઝાગોરા પ્રાંત",
+   "સ્મોલ્યન પ્રાંત",
+   "સ્લિવેન પ્રાંત",
+   "હસ્કોવો પ્રાંત"
+  ],
+  "he": [
+   "מחוז בורגס",
+   "מחוז בלגואבגרד",
+   "מחוז גברובו",
+   "מחוז דובריץ'",
+   "מחוז וארנה",
+   "מחוז וידין",
+   "מחוז וליקו טרנובו",
+   "מחוז וראצה",
+   "מחוז חאסקובו",
+   "מחוז טרגובישטה",
+   "מחוז ימבול",
+   "מחוז לובץ'",
+   "מחוז מונטנה",
+   "מחוז סופיה",
+   "מחוז סטארה זאגורה",
+   "מחוז סיליסטרה",
+   "מחוז סליבן",
+   "מחוז סמוליאן",
+   "מחוז פאזארדז'יק",
+   "מחוז פלבן",
+   "מחוז פלובדיב",
+   "מחוז פרניק",
+   "מחוז קיוסטנדיל",
+   "מחוז קרדז'אלי",
+   "מחוז ראזגרד",
+   "מחוז רוסה",
+   "מחוז שומן"
+  ],
+  "hi": [
+   "कर्दझली प्रांत",
+   "क्यूसटेंडिल प्रांत",
+   "गैब्रोवो प्रांत",
+   "टैगोविस्टी प्रांत",
+   "डोब्रिच प्रांत",
+   "पज़ार्दज्हिक प्रांत",
+   "पर्निक प्रांत",
+   "प्लेवेन प्रांत",
+   "प्लोवदिव प्रांत",
+   "बुर्गास प्रांत",
+   "ब्लेगोवग्रेड प्रांत",
+   "याम्बोल प्रांत",
+   "रूज प्रांत",
+   "रैज़ग्रेड प्रांत",
+   "लोवेक प्रांत",
+   "विदीन प्रांत",
+   "वेलिको तर्नोवो प्रांत",
+   "व्रतसा प्रांत",
+   "शुमेन प्रांत",
+   "समोलियाँ प्रांत",
+   "सिलिस्ट्रा प्रांत",
+   "सोफ़िया नगर प्रांत",
+   "सोफिया प्रांत",
+   "स्टारा ज़गोरा प्रांत",
+   "स्लिवेन प्रांत",
+   "हस्कोवो प्रांत"
+  ],
+  "hr": [
+   "Oblast Blagoevgrad",
+   "Oblast Burgas",
+   "Oblast Dobrič",
+   "Oblast Gabrovo",
+   "Oblast Haskovo",
+   "Oblast Jambol",
+   "Oblast Krdžali",
+   "Oblast Loveč",
+   "Oblast Montana",
+   "Oblast Pazardžik",
+   "Oblast Pernik",
+   "Oblast Pleven",
+   "Oblast Plovdiv",
+   "Oblast Razgrad",
+   "Oblast Ruse",
+   "Oblast Silistra",
+   "Oblast Sliven",
+   "Oblast Smoljan",
+   "Oblast Sofija",
+   "Oblast Stara Zagora",
+   "Oblast Trgovište",
+   "Oblast Varna",
+   "Oblast Veliko Trnovo",
+   "Oblast Vidin",
+   "Oblast Vraca",
+   "Oblast Ćustendil",
+   "Oblast Šumen",
+   "Sofijska oblast"
+  ],
+  "hu": [
+   "Blagoevgrad megye",
+   "Burgasz megye",
+   "Dobrics megye",
+   "Gabrovo megye",
+   "Haszkovo megye",
+   "Jambol megye",
+   "Kardzsali megye",
+   "Kjusztendil megye",
+   "Lovecs megye",
+   "Montana megye",
+   "Pazardzsik megye",
+   "Pernik megye",
+   "Pleven megye",
+   "Plovdiv megye",
+   "Razgrad megye",
+   "Rusze megye",
+   "Sumen megye",
+   "Szilisztra megye",
+   "Szliven megye",
+   "Szmoljan megye",
+   "Sztara Zagora megye",
+   "Szófia főváros",
+   "Szófia megye",
+   "Targoviste megye",
+   "Veliko Tarnovo megye",
+   "Vidin megye",
+   "Vraca megye",
+   "Várna megye"
+  ],
+  "hy": [
+   "Բլագոևգրադի մարզ",
+   "Բուրգասի մարզ",
+   "Գաբրովոյի մարզ",
+   "Դոբրիչի մարզ",
+   "Լովեչի մարզ",
+   "Կարջալիի մարզ",
+   "Կյուստենդիլի մարզ",
+   "Հասկովոյի մարզ",
+   "Մոնտանայի մարզ",
+   "Յամբոլի մարզ",
+   "Շումենի մարզ",
+   "Պազարջիկի մարզ",
+   "Պեռնիկի մարզ",
+   "Պլովդիվի մարզ",
+   "Պլևենի մարզ",
+   "Ռազգրադի մարզ",
+   "Ռուսեի մարզ",
+   "Սիլիստրայի մարզ",
+   "Սլիվենի մարզ",
+   "Սմոլյանի մարզ",
+   "Սոֆիա",
+   "Սոֆիայի մարզ",
+   "Ստարա Զագորայի մարզ",
+   "Վարնայի մարզ",
+   "Վելիկո Տիրնովոյի մարզ",
+   "Վիդինի մարզ",
+   "Վրաչայի մարզ",
+   "Տարգովիշտեի մարզ"
+  ],
+  "id": [
+   "Oblast Sofia",
+   "Provinsi Blagoevgrad",
+   "Provinsi Burgas",
+   "Provinsi Dobrich",
+   "Provinsi Gabrovo",
+   "Provinsi Haskovo",
+   "Provinsi Kardzhali",
+   "Provinsi Kyustendil",
+   "Provinsi Lovetch",
+   "Provinsi Montana",
+   "Provinsi Pazardzhik",
+   "Provinsi Pernik",
+   "Provinsi Pleven",
+   "Provinsi Plovdiv",
+   "Provinsi Razgrad",
+   "Provinsi Ruse",
+   "Provinsi Shumen",
+   "Provinsi Silistra",
+   "Provinsi Sliven",
+   "Provinsi Smolyan",
+   "Provinsi Stara Zagora",
+   "Provinsi Targovishte",
+   "Provinsi Varna",
+   "Provinsi Veliko Tarnovo",
+   "Provinsi Vidin",
+   "Provinsi Vratsa",
+   "Provinsi Yambol"
+  ],
+  "it": [
+   "distretto di Blagoevgrad",
+   "distretto di Burgas",
+   "distretto di Dobrič",
+   "distretto di Gabrovo",
+   "distretto di Haskovo",
+   "distretto di Jambol",
+   "distretto di Kjustendil",
+   "distretto di Kărdžali",
+   "distretto di Loveč",
+   "distretto di Montana",
+   "distretto di Pazardžik",
+   "distretto di Pernik",
+   "distretto di Pleven",
+   "distretto di Plovdiv",
+   "distretto di Razgrad",
+   "distretto di Ruse",
+   "distretto di Silistra",
+   "distretto di Sliven",
+   "distretto di Smoljan",
+   "distretto di Sofia",
+   "distretto di Sofia città",
+   "distretto di Stara Zagora",
+   "distretto di Tărgovište",
+   "distretto di Varna",
+   "distretto di Veliko Tărnovo",
+   "distretto di Vidin",
+   "distretto di Vraca",
+   "distretto di Šumen"
+  ],
+  "ja": [
+   "ガブロヴォ州",
+   "キュステンディル州",
+   "クルジャリ州",
+   "シュメン州",
+   "シリストラ州",
+   "スタラ・ザゴラ州",
+   "スモリャン州",
+   "スリヴェン州",
+   "ソフィア州",
+   "ソフィア市州",
+   "トゥルゴヴィシテ州",
+   "ドブリチ州",
+   "ハスコヴォ州",
+   "パザルジク州",
+   "ブラゴエヴグラト州",
+   "ブルガス州",
+   "プレヴェン州",
+   "プロヴディフ州",
+   "ペルニク州",
+   "モンタナ州",
+   "ヤンボル州",
+   "ラズグラト州",
+   "ルセ州",
+   "ロヴェチ州",
+   "ヴァルナ州",
+   "ヴィディン州",
+   "ヴェリコ・タルノヴォ州",
+   "ヴラツァ州"
+  ],
+  "ka": [
+   "ბლაგოევგრადის ოლქი",
+   "ბურგასის ოლქი",
+   "გაბროვოს ოლქი",
+   "დობრიჩის ოლქი",
+   "ვარნის ოლქი",
+   "ველიკო-ტირნოვოს ოლქი",
+   "ვიდინის ოლქი",
+   "ვრაცის ოლქი",
+   "იამბოლის ოლქი",
+   "კირჯალის ოლქი",
+   "კიუსტენდილის ოლქი",
+   "ლოვეჩის ოლქი",
+   "მონტანის ოლქი",
+   "პაზარჯიკის ოლქი",
+   "პერნიკის ოლქი",
+   "პლევენის ოლქი",
+   "პლოვდივის ოლქი",
+   "რაზგრადის ოლქი",
+   "რუსეს ოლქი",
+   "სილისტრის ოლქი",
+   "სლივენის ოლქი",
+   "სმოლიანის ოლქი",
+   "სოფიის ოლქი",
+   "სტარა-ზაგორის ოლქი",
+   "ტარგოვიშტეს ოლქი",
+   "შუმენის ოლქი",
+   "ჰასკოვოს ოლქი"
+  ],
+  "kk": [
+   "Враца облысы"
+  ],
+  "kn": [
+   "ಕರ್ಡ್ಝಾಲಿ ಪ್ರಾಂತ್ಯ",
+   "ಕ್ಯೂಸ್ಟೆಂಡಿಲ್ ಪ್ರಾಂತ್ಯ",
+   "ಗ್ಯಾಬ್ರೊವೊ ಪ್ರಾಂತ್ಯ",
+   "ಟರ್ಗೋವಿಶ್ಟೆ ಪ್ರಾಂತ್ಯ",
+   "ಡೊಬ್ರಿಚ್ ಪ್ರಾಂತ್ಯ",
+   "ಪಝಾರ್ಝಿಕ್ ಪ್ರಾಂತ್ಯ",
+   "ಪೆರ್ನಿಕ್ ಪ್ರಾಂತ್ಯ",
+   "ಪ್ಲೆವೆನ್ ಪ್ರಾಂತ್ಯ",
+   "ಪ್ಲೋವ್ಡಿವ್ ಪ್ರಾಂತ್ಯ",
+   "ಬರ್ಗಸ್ ಪ್ರಾಂತ್ಯ",
+   "ಬ್ಲಾಗೋವ್ಗ್ರಾಡ್ ಪ್ರಾಂತ್ಯ",
+   "ಯಂಬೋಲ್ ಪ್ರಾಂತ್ಯ",
+   "ರಜ್ಗ್ರಡ್ ಪ್ರಾಂತ್ಯ",
+   "ರೂಸ್ ಪ್ರಾಂತ್ಯ",
+   "ಲವ್ಚ್ ಪ್ರಾಂತ್ಯ",
+   "ವಿಡಿನ್ ಪ್ರಾಂತ್ಯ",
+   "ವೆಲಿಕೊ ಟರ್ನೋವೊ ಪ್ರಾಂತ್ಯ",
+   "ವ್ರಾಟ್ಸಾ ಪ್ರಾಂತ್ಯ",
+   "ಷುಮೆನ್ ಪ್ರಾಂತ್ಯ",
+   "ಸಿಲಿಸ್ಟ್ರಾ ಪ್ರಾಂತ್ಯ",
+   "ಸೋಫಿಯಾ ಪ್ರಾಂತ್ಯ",
+   "ಸ್ಟ್ರಾ ಝಗೋರಾ ಪ್ರಾಂತ್ಯ",
+   "ಸ್ಮೋಲಿಯನ್ ಪ್ರಾಂತ್ಯ",
+   "ಸ್ಲಿವೆನ್ ಪ್ರಾಂತ್ಯ",
+   "ಹಸ್ಕೊವೊ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "가브로보주",
+   "도브리치주",
+   "라즈그라드주",
+   "로베치주",
+   "루세주",
+   "몬타나 주",
+   "바르나주",
+   "벨리코터르노보주",
+   "부르가스주",
+   "브라차주",
+   "블라고에브그라드주",
+   "비딘주",
+   "소피아시주",
+   "소피아주",
+   "슈멘주",
+   "스몰랸주",
+   "스타라자고라주",
+   "슬리벤주",
+   "실리스트라주",
+   "얌볼주",
+   "커르잘리주",
+   "큐스텐딜주",
+   "터르고비슈테주",
+   "파자르지크주",
+   "페르니크주",
+   "플레벤주",
+   "플로브디프주",
+   "하스코보주"
+  ],
+  "ky": [
+   "Догдурлук аймак"
+  ],
+  "lb": [
+   "Plewen",
+   "oblast Warna"
+  ],
+  "lt": [
+   "Blagojevgrado sritis",
+   "Burgaso sritis",
+   "Chaskovo sritis",
+   "Dobričo sritis",
+   "Gabrovo sritis",
+   "Jambolo sritis",
+   "Kirdžalų sritis",
+   "Kiustendilo sritis",
+   "Lovečo sritis",
+   "Montanos sritis",
+   "Pazardžiko sritis",
+   "Perniko sritis",
+   "Pleveno sritis",
+   "Plovdivo sritis",
+   "Razgrado sritis",
+   "Rusės sritis",
+   "Silistros sritis",
+   "Sliveno sritis",
+   "Smoliano sritis",
+   "Sofijos sritis",
+   "Stara Zagoros sritis",
+   "Tergovištės sritis",
+   "Varnos sritis",
+   "Veliko Tirnovo sritis",
+   "Vidino sritis",
+   "Vracos sritis",
+   "Šumeno sritis"
+  ],
+  "lv": [
+   "Blagojevgrandas apgabals",
+   "Burgasas apgabals",
+   "Dobričas apgabals",
+   "Gabrovas apgabals",
+   "Haskovas apgabals",
+   "Jambolas apgabals",
+   "Kardžali apgabals",
+   "Kjustendilas apgabals",
+   "Lovečas apgabals",
+   "Montanas apgabals",
+   "Pazardžikas apgabals",
+   "Pernikas apgabals",
+   "Plevenas apgabals",
+   "Plovdivas apgabals",
+   "Razgradas apgabals",
+   "Ruses apgabals",
+   "Silistras apgabals",
+   "Slivenas apgabals",
+   "Smoļanas province",
+   "Sofijas apgabals",
+   "Sofijas pilsētas apgabals",
+   "Stara Zagoras apgabals",
+   "Targovištes apgabals",
+   "Varnas apgabals",
+   "Veliko Tarnovas apgabals",
+   "Vidinas apgabals",
+   "Vracas apgabals",
+   "Šumenas apgabals"
+  ],
+  "mk": [
+   "Јамболска област",
+   "Ќустендилска област",
+   "Благоевградска област",
+   "Бургаска област",
+   "Варненска област",
+   "Великотрновска област",
+   "Видинска област",
+   "Врачанска област",
+   "Габровска област",
+   "Добричка област",
+   "Крџалиска област",
+   "Ловечка област",
+   "Монтанска област",
+   "Пазарџичка област",
+   "Перничка област",
+   "Плевенска област",
+   "Пловдивска област",
+   "Разградска област",
+   "Русенска област",
+   "Силистренска област",
+   "Сливенска област",
+   "Смољанска област",
+   "Софија",
+   "Софија-град",
+   "Старозагорска област",
+   "Трговишка област",
+   "Хасковска област",
+   "Шуменска област"
+  ],
+  "mn": [
+   "Благоевград аймаг",
+   "Бургас аймаг",
+   "Варна аймаг",
+   "Велико-Тырново аймаг",
+   "Видин аймаг",
+   "Враца аймаг",
+   "Габрово аймаг",
+   "Добрич аймаг",
+   "Кыржали аймаг",
+   "Кюстендил аймаг",
+   "Ловеч аймаг",
+   "Монтана аймаг",
+   "Пазаржик аймаг",
+   "Перник аймаг",
+   "Плевен аймаг",
+   "Пловдив аймаг",
+   "Разград аймаг",
+   "Русе аймаг",
+   "Силистра аймаг",
+   "Сливен аймаг",
+   "Смолян аймаг",
+   "Софи аймаг",
+   "Стара-Загора аймаг",
+   "Тырговиште аймаг",
+   "Хасково аймаг",
+   "Шумен аймаг",
+   "Ямбол аймаг"
+  ],
+  "mr": [
+   "एम्बॉल प्रांत",
+   "कार्द्झली प्रांत",
+   "क्यूस्टेंडील प्रांत",
+   "गॅबरो प्रांत",
+   "टॅगोव्हिस्त प्रांत",
+   "डोब्रिच प्रांत",
+   "पर्निक प्रांत",
+   "पॅझार्डझिक प्रांत",
+   "प्लेव्हें प्रांत",
+   "प्लोवदीव्ह प्रांत",
+   "बरगॅस प्रांत",
+   "ब्लोगोव्हग्रॅड प्रांत",
+   "रुस प्रांत",
+   "रेजग्रॅड प्रांत",
+   "लवच प्रांत",
+   "विडीं प्रांत",
+   "वेलिको टारनोवो प्रांत",
+   "व्रतसा प्रांत",
+   "शुमेन प्रांत",
+   "सिलिस्ट्रा प्रांत",
+   "सोफिया प्रांत",
+   "स्टारा झगोरा प्रांत",
+   "स्मोल्यां प्रांत",
+   "स्लिवेन प्रांत",
+   "हस्स्कोवो प्रांत"
+  ],
+  "ms": [
+   "Burgas Province",
+   "Gabrovo Province",
+   "Haskovo Province",
+   "Kardzhali Province",
+   "Kyustendil Province",
+   "Lovech Province",
+   "Pazardzhik Province",
+   "Pernik Province",
+   "Pleven Province",
+   "Plovdiv Province",
+   "Razgrad Province",
+   "Ruse Province",
+   "Shumen Province",
+   "Silistra Province",
+   "Sliven Province",
+   "Smolyan Province",
+   "Sofia Province",
+   "Stara Zagora Province",
+   "Targovishte Province",
+   "Veliko Tarnovo Province",
+   "Vidin Province",
+   "Vratsa Province",
+   "Wilayah Blagoevgrad",
+   "Wilayah Dobrich",
+   "Yambol Province"
+  ],
+  "mt": [
+   "Provinċja ta' Burgas"
+  ],
+  "nb": [
+   "Blagoevgrad oblast",
+   "Burgas oblast",
+   "Dobritsj oblast",
+   "Gabrovo oblast",
+   "Haskovo oblast",
+   "Jambol oblast",
+   "Kardzhali provins",
+   "Kyustendil provins",
+   "Lovetsj oblast",
+   "Montana oblast",
+   "Pazardzhik provins",
+   "Pernik oblast",
+   "Pleven oblast",
+   "Plovdiv oblast",
+   "Razgrad oblast",
+   "Ruse oblast",
+   "Silistra oblast",
+   "Sjumen oblast",
+   "Sliven oblast",
+   "Smoljan oblast",
+   "Sofia provins",
+   "Stara Zagora oblast",
+   "Targovishte provins",
+   "Varna oblast",
+   "Veliko Tarnovo oblast",
+   "Vidin oblast",
+   "Vratsa oblast"
+  ],
+  "nl": [
+   "Blagoëvgrad",
+   "Boergas",
+   "Chaskovo",
+   "Dobritsj",
+   "Gabrovo",
+   "Jambol",
+   "Kardzjali",
+   "Kjoestendil",
+   "Lovetsj",
+   "Montana",
+   "Pazardzjik",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Roese",
+   "Silistra",
+   "Sjoemen",
+   "Sliven",
+   "Smoljan",
+   "Sofia",
+   "Stara Zagora",
+   "Targovisjte",
+   "Varna",
+   "Veliko Tarnovo",
+   "Vidin",
+   "Vratsa"
+  ],
+  "pl": [
+   "Obwód Burgas",
+   "Obwód Błagojewgrad",
+   "Obwód Chaskowo",
+   "Obwód Dobricz",
+   "Obwód Gabrowo",
+   "Obwód Jamboł",
+   "Obwód Kiustendił",
+   "Obwód Kyrdżali",
+   "Obwód Montana",
+   "Obwód Pazardżik",
+   "Obwód Pernik",
+   "Obwód Plewen",
+   "Obwód Płowdiw",
+   "Obwód Razgrad",
+   "Obwód Ruse",
+   "Obwód Silistra",
+   "Obwód Sliwen",
+   "Obwód Smolan",
+   "Obwód Stara Zagora",
+   "Obwód Szumen",
+   "Obwód Tyrgowiszte",
+   "Obwód Warna",
+   "Obwód Widin",
+   "Obwód Wielkie Tyrnowo",
+   "Obwód Wraca",
+   "Obwód miejski Sofia",
+   "Obwód sofijski",
+   "Obwód Łowecz"
+  ],
+  "pt": [
+   "Blagoevgrad",
+   "Burgas",
+   "Dobrich",
+   "Gabrovo",
+   "Haskovo",
+   "Kardzhali",
+   "Kyustendil",
+   "Lovech",
+   "Montana (província)",
+   "Pazardzhik",
+   "Pazardzhik (província)",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Ruse",
+   "Shumen",
+   "Silistra",
+   "Sliven",
+   "Smolyan",
+   "Stara Zagora",
+   "Sófia",
+   "Targovishte",
+   "Varna",
+   "Veliko Tarnovo",
+   "Vidin",
+   "Vratsa",
+   "Yambol"
+  ],
+  "ro": [
+   "Blagoevgrad",
+   "Burgas",
+   "Dobrici",
+   "Gabrovo",
+   "Haskovo",
+   "Iambol",
+   "Kiustendil",
+   "Kărdjali",
+   "Loveci",
+   "Montana",
+   "Pazardjik",
+   "Pernik",
+   "Plevna",
+   "Plovdiv",
+   "Razgrad",
+   "Ruse",
+   "Sliven",
+   "Smolean",
+   "Sofia",
+   "Sofia-capitala",
+   "Stara Zagora",
+   "Tărgoviște",
+   "Varna",
+   "Veliko Tărnovo",
+   "Vidin",
+   "Vrața",
+   "regiunea Silistra",
+   "Șumen"
+  ],
+  "ru": [
+   "Благоевградская область",
+   "Бургасская область",
+   "Варненская область",
+   "Великотырновская область",
+   "Видинская область",
+   "Врацкая область",
+   "Габровская область",
+   "Добричская область",
+   "Кырджалийская область",
+   "Кюстендилская область",
+   "Ловечская область",
+   "Монтанская область",
+   "Пазарджикская область",
+   "Перникская область",
+   "Плевенская область",
+   "Пловдивская область",
+   "Разградская область",
+   "Русенская область",
+   "Силистренская область",
+   "Сливенская область",
+   "Смолянская область",
+   "Софийская область",
+   "София",
+   "Старозагорская область",
+   "Тырговиштская область",
+   "Хасковская область",
+   "Шуменская область",
+   "Ямболская область"
+  ],
+  "si": [
+   "එස්ටාරා සගොරා පළාත",
+   "එස්මොල්යාන් පළාත",
+   "කර්ද්ශාලි පළාත",
+   "ක්යුස්ටේන්ඩිල් පළාත",
+   "ගරබෝවෝ පළාත",
+   "ටර්ගොවිශ්ටේ පළාත",
+   "ඩොබ්‍රිච් පළාත",
+   "පර්නික් පලාත",
+   "පසර්ඩ්සික් පළාත",
+   "ප්ලෙවෙන් පළාත",
+   "ප්ලොඩිව් පළාත",
+   "බර්ගාස් පළාත",
+   "බ්ලගෝඉව්ග්රඩ් පළාත",
+   "මොන්ටානා පළාත, බල්ගේරියාව",
+   "යම්බෝල් පළාත",
+   "රස්ග්රඩ් පළාත",
+   "රසේ පළාත",
+   "ලොවෙච් පළාත",
+   "වර්නා පළාත, බල්ගේරියාව",
+   "ව්රස්ටා කලාපය",
+   "විඩින් පළාත",
+   "වෙලිකෝ ටර්නොවෝ පළාත",
+   "ශුමෙන් පළාත",
+   "ස්ලිවෙන් පළාත",
+   "සිල්ස්ට්‍රා පළාත",
+   "සොෆියා නගර පළාත, බල්ගේරියාව",
+   "සොෆියා පළාත",
+   "හස්කොවෝ පළාත"
+  ],
+  "sk": [
+   "Blagoevgrad",
+   "Burgas",
+   "Chaskovo",
+   "Dobrič",
+   "Gabrovo",
+   "Jambol",
+   "Kjustendil",
+   "Kărdžali",
+   "Loveč",
+   "Montana",
+   "Pazardžik",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Ruse",
+   "Silistra",
+   "Sliven",
+   "Smoľan",
+   "Sofia",
+   "Stará Zagora",
+   "Tărgovište",
+   "Varna",
+   "Veliko Tărnovo",
+   "Vidin",
+   "Vraca",
+   "Šumen"
+  ],
+  "sl": [
+   "Oblast Gabrovo",
+   "Oblast Haskovo",
+   "Oblast Jambol",
+   "Oblast Loveč",
+   "Oblast Plovdiv",
+   "Oblast Razgrad",
+   "Oblast Sliven",
+   "Oblast Sofija",
+   "Oblast Stara Zagora",
+   "Oblast Vraca",
+   "Sofijska oblast",
+   "oblast Blagoevgrad",
+   "oblast Burgas",
+   "oblast Dobrič",
+   "oblast Kjustendil",
+   "oblast Krdžali",
+   "oblast Montana",
+   "oblast Pazardžik",
+   "oblast Pernik",
+   "oblast Pleven",
+   "oblast Ruse",
+   "oblast Silistra",
+   "oblast Smoljan",
+   "oblast Trgovište",
+   "oblast Varna",
+   "oblast Veliko Trnovo",
+   "oblast Vidin",
+   "oblast Šumen"
+  ],
+  "sq": [
+   "Provinca Blagojevgrad",
+   "Provinca Burgas",
+   "Provinca Dobriç",
+   "Provinca Gabrovo",
+   "Provinca Haskovo",
+   "Provinca Jambol",
+   "Provinca Kjustendill",
+   "Provinca Kërxhali",
+   "Provinca Loveç",
+   "Provinca Montana",
+   "Provinca Pazarxhik",
+   "Provinca Pernik",
+   "Provinca Pleven",
+   "Provinca Plovdiv",
+   "Provinca Razgrad",
+   "Provinca Rusje",
+   "Provinca Shumen",
+   "Provinca Silistra",
+   "Provinca Sliven",
+   "Provinca Smoljan",
+   "Provinca Sofia",
+   "Provinca Stara Zagora",
+   "Provinca Tërgovishçe",
+   "Provinca Varna",
+   "Provinca Veliko Tërnovo",
+   "Provinca Vidin",
+   "Provinca Vraca",
+   "Sofia kryeqytet"
+  ],
+  "sr": [
+   "Јамболска област",
+   "Ћустендилска област",
+   "Благоевградска област",
+   "Бургаска област",
+   "Варненска област",
+   "Великотрновска област",
+   "Видинска област",
+   "Врачанска област",
+   "Габровска област",
+   "Добричка област",
+   "Крџалијска област",
+   "Ловечка област",
+   "Монтанска област",
+   "Област Софија",
+   "Пазарџичка област",
+   "Перничка област",
+   "Плевенска област",
+   "Пловдивска област",
+   "Разградска област",
+   "Русенска област",
+   "Силистранска област",
+   "Сливенска област",
+   "Смољанска област",
+   "Софијска област",
+   "Старозагорска област",
+   "Трговишка област",
+   "Хасковска област",
+   "Шуменска област"
+  ],
+  "sv": [
+   "Blagoevgrad",
+   "Burgas",
+   "Chaskovo",
+   "Dobritj",
+   "Gabrovo",
+   "Jambol",
+   "Kjustendil",
+   "Kărdzjali",
+   "Lovetj",
+   "Montana",
+   "Pazardzjik",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Ruse",
+   "Silistra",
+   "Sjumen",
+   "Sliven",
+   "Smoljan",
+   "Sofia",
+   "Sofia (huvudstad)",
+   "Stara Zagora",
+   "Targovisjte",
+   "Varna",
+   "Veliko Tarnovo",
+   "Vidin",
+   "Vratsa"
+  ],
+  "ta": [
+   "கப்ரோவோ மாகாணம்",
+   "கார்டசாலி மாகாணம்",
+   "கிளிஸ்டரா மாகாணம்",
+   "க்யுஸ்டேண்டில் மாகாணம்",
+   "சோபியா மாகாணம்",
+   "டர்கோவிஸ்ட் மாகாணம்",
+   "டோபிரிச் மாகாணம்",
+   "பசார்டஜிக் மாகாணம்",
+   "பலகோயிவ்க்ராட் மாகாணம்",
+   "பிரகாஸ் மாகாணம்",
+   "பெர்னிக் மாகாணம்",
+   "ப்லெவேன் மாகாணம்",
+   "ப்ளோவ்டிவ் மாகாணம்",
+   "யம்போல் மாகாணம்",
+   "ராஸ்க்ராட் மாகாணம்",
+   "ருஸ் மாகாணம்",
+   "லோவ்ச் மாகாணம்",
+   "வரட்சா மாகாணம்",
+   "விடின் மாகாணம்",
+   "வெளிக்கோ தரனோவோ மாகாணம்",
+   "ஷுமேன் மாகாணம்",
+   "ஸ்டாரா சாகுறா மாகாணம்",
+   "ஸ்மோல்யன் மாகாணம்",
+   "ஸ்லிவேன் மாகாணம்",
+   "ஹகோவோ மாகாணம்"
+  ],
+  "te": [
+   "కార్డ‌జాలై పావిన్స్",
+   "క్యూస్టెండిల్ ప్రావిన్స్",
+   "గాబ్రోవో ప్రావిన్స్",
+   "టర్గోవిష్టె ప్రావిన్స్",
+   "డాబ్రిచ్ ప్రావిన్స్",
+   "పజార్డిజిక్ ప్రావిన్స్",
+   "పెర్నిక్ ప్రావిన్స్",
+   "ప్రోవ్డివ్ ప్రావిన్స్",
+   "ప్లెవెన్ ప్రావిన్స్",
+   "బుర్గాస్ ప్రావిన్స్",
+   "బ్లాగోవ్‌గ్రాడ్ ప్రావిన్స్",
+   "యాంబోల్ ప్రావిన్స్",
+   "రాజ్‌గ్రాడ్ ప్రావిన్స్",
+   "రూజ్ ప్రావిన్స్",
+   "లోవెచ్ ప్రావిన్స్",
+   "విడ్లిన్ ప్రావిన్స్",
+   "వెలికో టార్నావో ప్రావిన్స్",
+   "వ్రాట్సా ప్రావిన్స్",
+   "షూమెన్ ప్రావిన్స్",
+   "సిలిస్ట్రా ప్రావిన్స్",
+   "సిల్వెన్ ప్రావిన్స్",
+   "సోపియా ప్రావిన్స్",
+   "స్మోటారా జోగారా ప్రావిన్స్",
+   "స్మోల్యాన్ ప్రావిన్స్",
+   "హస్కోవో ప్రావిన్స్"
+  ],
+  "tg": [
+   "Вилояти Благоевград",
+   "Вилояти Бургас",
+   "Вилояти Варна",
+   "Вилояти Велико Турново",
+   "Вилояти Видин",
+   "Вилояти Вратса",
+   "Вилояти Габрово",
+   "Вилояти Добрич",
+   "Вилояти Курджали",
+   "Вилояти Кюстендил",
+   "Вилояти Ловеч",
+   "Вилояти Монтана",
+   "Вилояти Пазарджик",
+   "Вилояти Перник",
+   "Вилояти Плевен",
+   "Вилояти Пловдив",
+   "Вилояти Разград",
+   "Вилояти Русе",
+   "Вилояти Силистра",
+   "Вилояти Сливен",
+   "Вилояти Смолян",
+   "Вилояти София",
+   "Вилояти Стара Загора",
+   "Вилояти Тарговиште",
+   "Вилояти Хасково",
+   "Вилояти Шумен",
+   "Вилояти Ямбол",
+   "вилояти София"
+  ],
+  "th": [
+   "จังหวัดกาโบรโว",
+   "จังหวัดคัสโกโว",
+   "จังหวัดชูเมน",
+   "จังหวัดซีลิสตรา",
+   "จังหวัดดอบริช",
+   "จังหวัดตาร์โกวิชเต",
+   "จังหวัดปลอฟดิฟ",
+   "จังหวัดพลีเวน",
+   "จังหวัดพาซาร์ชิค",
+   "จังหวัดยัมโบล",
+   "จังหวัดรัซกราด",
+   "จังหวัดวราคา",
+   "จังหวัดวิดิน",
+   "จังหวัดสตารา ซาโกรา",
+   "จังหวัดสลิเวน",
+   "จังหวัดสโมเลียน",
+   "จังหวัดเกอร์จาลี",
+   "จังหวัดเพร์นิก",
+   "จังหวัดเวลีคอเทอร์โนโว",
+   "จังหวัดโซเฟีย",
+   "จังหวัดโลเวช",
+   "ซินเดอร์",
+   "บลาโกเอฟกราด",
+   "เขตปกครองพิเศษเฟเดอรัลแคพิทอลเทร์ริทอรี",
+   "เมืองคุยสเตนดิล"
+  ],
+  "tr": [
+   "Burgaz ili",
+   "Dobriç ili",
+   "Eski Cuma ili",
+   "Eski Zağra ili",
+   "Filibe ili",
+   "Gabrova ili",
+   "Hasköy ili",
+   "Kutluviçe ili",
+   "Köstendil ili",
+   "Kırcaali ili",
+   "Lofça ili",
+   "Paşmaklı ili",
+   "Pernik ili",
+   "Plevne ili",
+   "Razgrad ili",
+   "Rusçuk ili",
+   "Silistre ili",
+   "Sofya ili",
+   "Sofya şehri ili",
+   "Tatarpazarcığı",
+   "Tırnova ili",
+   "Varna ili",
+   "Vidin ili",
+   "Yanbolu ili",
+   "Yukarı Cuma ili",
+   "İslimiye ili",
+   "İvraca ili",
+   "Şumnu ili"
+  ],
+  "uk": [
+   "Благоєвградська область",
+   "Бургаська область",
+   "Варненська область",
+   "Великотирновська область",
+   "Видинська область",
+   "Врачанська область",
+   "Габровська область",
+   "Добрицька область",
+   "Кирджалійська область",
+   "Кюстендильська область",
+   "Ловецька область",
+   "Монтанська область",
+   "Пазарджицька область",
+   "Перницька область",
+   "Плевенська область",
+   "Пловдивська область",
+   "Разградська область",
+   "Русенська область",
+   "Сливенська область",
+   "Смолянська область",
+   "Софійська область",
+   "Софія-град",
+   "Старозагорська область",
+   "Сілістринська область",
+   "Тирговиштська область",
+   "Хасковська область",
+   "Шуменська область",
+   "Ямбольська область"
+  ],
+  "ur": [
+   "بلاگووگراد صوبہ",
+   "بورگاس صوبہ",
+   "ترگوویشتے صوبہ",
+   "خاسکوو صوبہ",
+   "دوبریچ صوبہ",
+   "رازگراڈ صوبہ",
+   "روسے صوبہ",
+   "ستارا زاگورا صوبہ",
+   "سمولیان صوبہ",
+   "سیلوین صوبہ",
+   "سیلیسترا صوبہ",
+   "شومن صوبہ",
+   "صوفیہ شہر صوبہ",
+   "صوفیہ صوبہ",
+   "لوویچ صوبہ",
+   "مونٹانا صوبہ",
+   "وارنا صوبہ",
+   "وراتسا صوبہ",
+   "ویدین صوبہ",
+   "ویلیکو تارنوو صوبہ",
+   "پازارجیک صوبہ",
+   "پلوودیف صوبہ",
+   "پلیوین صوبہ",
+   "پیرنک صوبہ",
+   "کاردژالی صوبہ",
+   "کیوستندیل صوبہ",
+   "گابروو صوبہ",
+   "یامبول صوبہ"
+  ],
+  "uz": [
+   "Burgas",
+   "Dobrich provinsiyasi",
+   "Gabrovo provinsiyasi",
+   "Kyustendil provinsiyasi",
+   "Vidin provinsiyasi"
+  ],
+  "vi": [
+   "Blagoevgrad",
+   "Burgas",
+   "Dobrich",
+   "Gabrovo",
+   "Haskovo",
+   "Kardzhali",
+   "Kyustendil",
+   "Lovech",
+   "Montana (tỉnh)",
+   "Pazardzhik",
+   "Pernik",
+   "Pleven",
+   "Plovdiv",
+   "Razgrad",
+   "Ruse",
+   "Shumen",
+   "Silistra (tỉnh)",
+   "Sliven",
+   "Smolyan",
+   "Stara Zagora",
+   "Targovishte",
+   "Tỉnh Sofia",
+   "Varna",
+   "Veliko Tarnovo",
+   "Vidin",
+   "Vratsa",
+   "Yambol"
+  ],
+  "zh": [
+   "丘斯滕迪尔州",
+   "丘斯滕迪爾州",
+   "佩尔尼克州",
+   "佩爾尼克州",
+   "克尔贾利州",
+   "克爾賈利州",
+   "加布罗沃州",
+   "加布羅沃州",
+   "哈斯科沃州",
+   "多布里奇州",
+   "大特尔诺沃州",
+   "大特爾諾沃州",
+   "布尔加斯州",
+   "布拉戈耶夫格勒州",
+   "布爾加斯州",
+   "帕扎尔吉克州",
+   "帕扎爾吉克州",
+   "弗拉察州",
+   "扬博尔州",
+   "拉兹格勒州",
+   "揚博爾州",
+   "斯利文州",
+   "斯莫梁州",
+   "旧扎戈拉州",
+   "普列文州",
+   "普罗夫迪夫州",
+   "普羅夫迪夫州",
+   "洛維奇州",
+   "洛维奇州",
+   "特尔戈维什特州",
+   "特爾戈維什特州",
+   "瓦尔纳州",
+   "瓦爾納州",
+   "索菲亚州",
+   "索菲亞州",
+   "索菲亞市州",
+   "維丁州",
+   "维丁州",
+   "舊扎戈拉州",
+   "舒門州",
+   "舒门州",
+   "蒙塔納州",
+   "錫利斯特拉州",
+   "锡利斯特拉州",
+   "魯塞州",
+   "鲁塞州"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Boergas",
+   "Sofia"
+  ],
+  "am": [
+   "ሶፊያ"
+  ],
+  "ar": [
+   "برغاس",
+   "بلفن",
+   "روسه",
+   "زغرة العتيقة",
+   "سليفن",
+   "صوفيا"
+  ],
+  "az": [
+   "Burqas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofiya",
+   "Stara Zaqora"
+  ],
+  "be": [
+   "Бургас",
+   "Плевен",
+   "Русэ",
+   "Сафія",
+   "Слівен",
+   "Стара-Загора"
+  ],
+  "bg": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "София",
+   "Стара Загора"
+  ],
+  "bn": [
+   "প্লেভেন",
+   "বুর্গাস",
+   "রোইজ",
+   "সফিয়া",
+   "স্টারা জাগোরা",
+   "স্লিভেন"
+  ],
+  "bo": [
+   "སོ་ཧྥི་ཡ།"
+  ],
+  "bs": [
+   "Burgas",
+   "Sofija"
+  ],
+  "ca": [
+   "Burgàs",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "ckb": [
+   "بورگاس",
+   "ستارا زاگۆرا",
+   "سلیڤێن",
+   "سۆفیا",
+   "پلێڤێن",
+   "ڕوسێ"
+  ],
+  "cs": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofie",
+   "Stara Zagora"
+  ],
+  "cy": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "da": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "de": [
+   "Burgas",
+   "Plewen",
+   "Russe",
+   "Sliwen",
+   "Sofia",
+   "Stara Sagora"
+  ],
+  "el": [
+   "Μπουργκάς",
+   "Πλέβεν",
+   "Ρούσε",
+   "Σλίβεν",
+   "Στάρα Ζαγόρα",
+   "Σόφια"
+  ],
+  "en": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "eo": [
+   "Burgaso",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofio",
+   "Stara Zagora"
+  ],
+  "es": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofía",
+   "Stara Zagora"
+  ],
+  "et": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "eu": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "fa": [
+   "استارا زاگورا",
+   "اسلیون",
+   "بورگاس",
+   "روسه، بلغارستان",
+   "صوفیه",
+   "پلون (بلغارستان)"
+  ],
+  "fi": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "fo": [
+   "Sofia"
+  ],
+  "fr": [
+   "Bourgas",
+   "Pleven",
+   "Roussé",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "ga": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Stara Zagora",
+   "Sóifia"
+  ],
+  "gl": [
+   "Burgas",
+   "Pleven",
+   "Sofía",
+   "Stara Zagora"
+  ],
+  "gu": [
+   "પ્લેવેન",
+   "બર્ગાસ",
+   "રૂસ",
+   "સોફિયા",
+   "સ્ટારા ઝાગોરા",
+   "સ્લિવેન"
+  ],
+  "ha": [
+   "Sofiya"
+  ],
+  "he": [
+   "בורגס",
+   "סופיה",
+   "סטארה זאגורה",
+   "סליבן",
+   "פלבן",
+   "רוסה"
+  ],
+  "hi": [
+   "प्लेवेन",
+   "बुरगास",
+   "रूस",
+   "सोफिया",
+   "स्टारा जगोरा",
+   "स्लिवेन"
+  ],
+  "hr": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofija",
+   "Stara Zagora"
+  ],
+  "ht": [
+   "Sofia"
+  ],
+  "hu": [
+   "Burgasz",
+   "Pleven",
+   "Rusze",
+   "Szliven",
+   "Sztara Zagora",
+   "Szófia"
+  ],
+  "hy": [
+   "Բուրգաս",
+   "Պլևեն",
+   "Ռուսե",
+   "Սլիվեն",
+   "Սոֆիա",
+   "Ստարա Զագորա"
+  ],
+  "id": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "is": [
+   "Burgas",
+   "Sófía"
+  ],
+  "it": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "ja": [
+   "スタラ・ザゴラ",
+   "スリヴェン",
+   "ソフィア",
+   "ブルガス",
+   "プレヴェン",
+   "ルセ"
+  ],
+  "ka": [
+   "ბურგასი",
+   "პლევენი",
+   "რუსე",
+   "სლივენი",
+   "სოფია",
+   "სტარა-ზაგორა"
+  ],
+  "kk": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "София",
+   "Стара-Загора"
+  ],
+  "kl": [
+   "Sofia"
+  ],
+  "kn": [
+   "ಪ್ಲೆವೆನ್",
+   "ಬುರ್ಗಾಸ್",
+   "ರೂಸ್",
+   "ಸೋಫಿಯಾ",
+   "ಸ್ಟಾರಾ ಝಗೋರಾ",
+   "ಸ್ಲೀವೆನ್"
+  ],
+  "ko": [
+   "루세",
+   "부르가스",
+   "소피아",
+   "스타라자고라",
+   "슬리벤",
+   "플레벤"
+  ],
+  "ku": [
+   "Slîven",
+   "Sofia"
+  ],
+  "ky": [
+   "Бургас",
+   "София"
+  ],
+  "lb": [
+   "Burgas",
+   "Plewen",
+   "Russe",
+   "Sliwen",
+   "Sofia",
+   "Stara Sagora"
+  ],
+  "lt": [
+   "Burgasas",
+   "Plevenas",
+   "Rusė",
+   "Slivenas",
+   "Sofija",
+   "Stara Zagora"
+  ],
+  "lv": [
+   "Burgasa",
+   "Plevena",
+   "Ruse",
+   "Slivena",
+   "Sofija",
+   "Stara Zagora"
+  ],
+  "mg": [
+   "Sofia"
+  ],
+  "mi": [
+   "Sofia"
+  ],
+  "mk": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "Софија",
+   "Стара Загора"
+  ],
+  "ml": [
+   "സോഫിയ"
+  ],
+  "mn": [
+   "Бургас хот",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "Софи",
+   "Стара-Загора"
+  ],
+  "mr": [
+   "प्लीव्हन",
+   "बुर्गास",
+   "रुसे",
+   "सोफिया",
+   "स्टारा ज़गोरा",
+   "स्लायवन"
+  ],
+  "ms": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "mt": [
+   "Burgas",
+   "Ruse",
+   "Sliven",
+   "Sofija"
+  ],
+  "nb": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "ne": [
+   "सोफिया"
+  ],
+  "nl": [
+   "Boergas",
+   "Pleven",
+   "Roese",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "pa": [
+   "ਸੋਫ਼ੀਆ"
+  ],
+  "pl": [
+   "Burgas",
+   "Plewen",
+   "Ruse",
+   "Sliwen",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "ps": [
+   "صوفیه"
+  ],
+  "pt": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Stara Zagora",
+   "Sófia"
+  ],
+  "qu": [
+   "Sofiya"
+  ],
+  "ro": [
+   "Burgas",
+   "Plevna",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "ru": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "София",
+   "Стара-Загора"
+  ],
+  "rw": [
+   "Sofiya"
+  ],
+  "sd": [
+   "صوفيا"
+  ],
+  "si": [
+   "ප්ලේව්න්",
+   "බර්ගස්",
+   "රූස්",
+   "ස්ටාරා සගොරා",
+   "සිල්වන්",
+   "සොෆියා"
+  ],
+  "sk": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stará Zagora"
+  ],
+  "sl": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofija",
+   "Stara Zagora"
+  ],
+  "sm": [
+   "Sofia"
+  ],
+  "sn": [
+   "Sofia"
+  ],
+  "so": [
+   "Sofiya"
+  ],
+  "sq": [
+   "Pleven",
+   "Ruse",
+   "Sofja",
+   "Stara Zagora"
+  ],
+  "sr": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "Софија",
+   "Стара Загора"
+  ],
+  "sv": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "sw": [
+   "Burgas",
+   "Sofia"
+  ],
+  "ta": [
+   "சோஃவியா",
+   "பர்காஸ்",
+   "பிலிவெண்",
+   "ருஸ்",
+   "ஸ்டாரா சாகோரா",
+   "ஸ்லிவன்"
+  ],
+  "te": [
+   "ప్లెవెన్",
+   "బుర్గస్",
+   "రూస్",
+   "సోఫియా",
+   "స్టారా జగోరా",
+   "స్లివెన్"
+  ],
+  "tg": [
+   "София"
+  ],
+  "th": [
+   "พลีเวน",
+   "รูเซ",
+   "สตารา ซาโกรา",
+   "สลิเวน",
+   "เบอร์กาส",
+   "โซเฟีย"
+  ],
+  "tk": [
+   "Burgas",
+   "Plewen",
+   "Ruse",
+   "Sliwen",
+   "Sofiýa",
+   "Stara-Zagora"
+  ],
+  "tl": [
+   "Sofia"
+  ],
+  "to": [
+   "Sōfia"
+  ],
+  "tr": [
+   "Burgaz",
+   "Eski Zağra",
+   "Plevne",
+   "Rusçuk",
+   "Sofya",
+   "İslimye"
+  ],
+  "tt": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "София",
+   "Стара-Загора"
+  ],
+  "ug": [
+   "سوفىيە"
+  ],
+  "uk": [
+   "Бургас",
+   "Плевен",
+   "Русе",
+   "Сливен",
+   "Софія",
+   "Стара Загора"
+  ],
+  "ur": [
+   "بورگاس",
+   "روسے، بلغاریہ",
+   "ستارا زاگورا",
+   "سیلوین",
+   "صوفیہ",
+   "پلیوین"
+  ],
+  "uz": [
+   "Burgas",
+   "Pleven",
+   "Sliven",
+   "Sofiya",
+   "Starazagora"
+  ],
+  "vi": [
+   "Burgas",
+   "Pleven",
+   "Ruse",
+   "Sliven",
+   "Sofia",
+   "Stara Zagora"
+  ],
+  "yo": [
+   "Sofia"
+  ],
+  "zh": [
+   "布尔加斯",
+   "布爾加斯",
+   "斯利文",
+   "旧扎戈拉",
+   "普列文",
+   "索菲亞",
+   "索非亚",
+   "舊扎戈拉",
+   "魯塞",
+   "鲁塞"
+  ],
+  "zu": [
+   "i-Sofia"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك البلغاري الوطني",
+   "جمعية بلغاريا الوطنية",
+   "حكومة بلغاريا"
+  ],
+  "be": [
+   "Народны сход Балгарыі"
+  ],
+  "bg": [
+   "Българска народна банка",
+   "Министерски съвет на България",
+   "Народно събрание"
+  ],
+  "bn": [
+   "বুলগেরিয়া সরকার"
+  ],
+  "bs": [
+   "Nacionalna banka Bugarske"
+  ],
+  "ca": [
+   "Assemblea Nacional",
+   "Banc Nacional de Bulgària",
+   "Govern de Bulgària"
+  ],
+  "ckb": [
+   "ئەنجومەنی نیشتمانی بولگاریا",
+   "ئەنجومەنی وەزیران"
+  ],
+  "cs": [
+   "Bulharská národní banka",
+   "Národní shromáždění Bulharska",
+   "Vláda Bulharska"
+  ],
+  "cy": [
+   "Cyngor y Gweinidogion",
+   "Y Cynulliad Cenedlaethol"
+  ],
+  "da": [
+   "Bulgariens parlament"
+  ],
+  "de": [
+   "Bulgarska Narodna Banka",
+   "Narodno Sabranie"
+  ],
+  "el": [
+   "Βουλγαρική Εθνική Τράπεζα",
+   "Εθνοσυνέλευση της Βουλγαρίας"
+  ],
+  "en": [
+   "Bulgarian National Bank",
+   "Council of Ministers of Bulgaria",
+   "National Assembly of Bulgaria"
+  ],
+  "eo": [
+   "Bulgara Nacia Banko",
+   "Nacia Asembleo de Bulgario",
+   "ministraro de Bulgario"
+  ],
+  "es": [
+   "Asamblea Nacional de Bulgaria",
+   "Banco Nacional de Bulgaria",
+   "consejo de ministros de Bulgaria"
+  ],
+  "et": [
+   "Rahvuskogu (Bulgaaria)"
+  ],
+  "eu": [
+   "Bulgariako Banku Nazionala",
+   "Bulgariako Biltzar Nazionala"
+  ],
+  "fa": [
+   "بانک ملی بلغارستان",
+   "دولت بلغارستان",
+   "مجلس ملی بلغارستان"
+  ],
+  "fi": [
+   "Bulgarian kansalliskokous",
+   "Bulgarian kansallispankki"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Conseil des ministres",
+   "banque nationale de Bulgarie"
+  ],
+  "ga": [
+   "Banc Náisiúnta na Bulgáire",
+   "Comhthionól Náisiúnta na Bulgáire"
+  ],
+  "gl": [
+   "Asemblea Nacional de Bulgaria",
+   "Consello de Ministros de Bulgaria"
+  ],
+  "he": [
+   "האספה הלאומית הבולגרית",
+   "הבנק הלאומי של בולגריה",
+   "ממשלת בולגריה"
+  ],
+  "hu": [
+   "Bolgár Nemzeti Bank",
+   "Nemzetgyűlés"
+  ],
+  "hy": [
+   "Բուլղարիայի ազգային բանկ",
+   "Բուլղարիայի խորհրդարան",
+   "Բուլղարիայի կառավարություն"
+  ],
+  "id": [
+   "Bank Nasional Bulgaria",
+   "Majelis Nasional (Bulgaria)"
+  ],
+  "it": [
+   "Assemblea Nazionale della Bulgaria",
+   "Banca nazionale bulgara",
+   "Consiglio dei ministri della Bulgaria"
+  ],
+  "ja": [
+   "ブルガリア国立銀行",
+   "ブルガリア政府",
+   "国民議会"
+  ],
+  "ko": [
+   "불가리아 국립은행",
+   "불가리아 국민의회"
+  ],
+  "lb": [
+   "Bulgarska Narodna Banka"
+  ],
+  "mk": [
+   "Бугарска народна банка",
+   "Министерски совет на Бугарија",
+   "Народно собрание на Бугарија"
+  ],
+  "nb": [
+   "Bulgarias nasjonalbank",
+   "Bulgarias parlament"
+  ],
+  "nl": [
+   "Narodno Sobranie",
+   "Nationale Bank van Bulgarije",
+   "regering van Bulgarije"
+  ],
+  "pl": [
+   "Narodowy Bank Bułgarii",
+   "Zgromadzenie Narodowe"
+  ],
+  "pt": [
+   "Assembleia Nacional da Bulgária",
+   "Bulgarian National Bank"
+  ],
+  "ro": [
+   "Adunarea Națională a Bulgariei",
+   "Banca Națională a Bulgariei",
+   "Guvernul Bulgariei"
+  ],
+  "ru": [
+   "Болгарский народный банк",
+   "Народное собрание Болгарии",
+   "Правительство Болгарии"
+  ],
+  "sk": [
+   "Bulharská národná banka"
+  ],
+  "sl": [
+   "Bolgarska narodna banka",
+   "Narodna skupščina Bolgarije",
+   "Svet ministrov Bolgarije"
+  ],
+  "sq": [
+   "Asambleja Kombëtare (Bullgari)",
+   "Qeveria e Bullgarisë"
+  ],
+  "sr": [
+   "Бугарска народна банка",
+   "Министарски савјет Републике Бугарске",
+   "Народно собрање Републике Бугарске"
+  ],
+  "sv": [
+   "Bulgariens nationalförsamling",
+   "Bulgariska nationalbanken"
+  ],
+  "tr": [
+   "Bulgaristan Başbakanlık Binası",
+   "Bulgaristan Ulusal Bankası",
+   "Ulusal Meclis"
+  ],
+  "tt": [
+   "Болгария милли банкы",
+   "Болгария милли җыелышы",
+   "Болгария министрлар советы"
+  ],
+  "uk": [
+   "Болгарський народний банк",
+   "Народні збори Болгарії",
+   "Уряд Болгарії"
+  ],
+  "uz": [
+   "Bolgariya Milliy banki"
+  ],
+  "vi": [
+   "Quốc hội Bulgaria",
+   "ngân hàng quốc gia Bulgaria"
+  ],
+  "zh": [
+   "保加利亚国民议会",
+   "保加利亚政府",
+   "保加利亞國家銀行"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "إليانا إيوتوفا",
+   "رومن راديف"
+  ],
+  "az": [
+   "Rumen Radev",
+   "İliana Yotova"
+  ],
+  "be": [
+   "Іліяна Ётава",
+   "Румен Радзеў"
+  ],
+  "bg": [
+   "Илияна Йотова",
+   "Румен Радев"
+  ],
+  "bn": [
+   "ইলিয়ানা ইওতোভা"
+  ],
+  "ca": [
+   "Iliana Iòtova",
+   "Rumen Ràdev"
+  ],
+  "ckb": [
+   "ئیلیانا ئیۆتۆڤا",
+   "ڕومێن ڕادێڤ"
+  ],
+  "cs": [
+   "Ilijana Jotovová",
+   "Rumen Radev"
+  ],
+  "cy": [
+   "Iliana Iotova"
+  ],
+  "da": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "de": [
+   "Ilijana Jotowa",
+   "Rumen Radew"
+  ],
+  "el": [
+   "Ιλιάνα Γιότοβα",
+   "Ρούμεν Ράντεφ"
+  ],
+  "en": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "eo": [
+   "Ilijana Jotova",
+   "Rumen Radev"
+  ],
+  "es": [
+   "Iliana Yotova",
+   "Rumen Radev"
+  ],
+  "et": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "eu": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "fa": [
+   "ایلیانا آیوتوا",
+   "رومن رادف"
+  ],
+  "fi": [
+   "Ilijana Jotova",
+   "Rumen Radev"
+  ],
+  "fo": [
+   "Rumen Radew"
+  ],
+  "fr": [
+   "Iliana Iotova",
+   "Roumen Radev"
+  ],
+  "ga": [
+   "Iliana Yotova",
+   "Rumen Radev"
+  ],
+  "gl": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "he": [
+   "איליאנה יוטובה",
+   "רומן ראדב"
+  ],
+  "hi": [
+   "इलियाना योतोवा",
+   "रुमेन राडव"
+  ],
+  "hr": [
+   "Ilijana Iotova",
+   "Rumen Radev"
+  ],
+  "hu": [
+   "Ilijana Jotova",
+   "Rumen Radev"
+  ],
+  "hy": [
+   "Իլիանա Յոտովա",
+   "Ռումեն Ռադև"
+  ],
+  "id": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "ig": [
+   "Iliana Iotova"
+  ],
+  "is": [
+   "Rumen Radev",
+   "Ílíjana Jotova"
+  ],
+  "it": [
+   "Ilijana Jotova",
+   "Rumen Radev"
+  ],
+  "ja": [
+   "イリアナ・イオトヴァ",
+   "ルメン・ラデフ"
+  ],
+  "ka": [
+   "ილიანა იოტოვა",
+   "რუმენ რადევი"
+  ],
+  "kk": [
+   "Илияна Йотова"
+  ],
+  "kl": [
+   "Rumen Radew"
+  ],
+  "kn": [
+   "ಇಲಿಯಾನ ಇಯೊಟೊವಾ"
+  ],
+  "ko": [
+   "루멘 라데프",
+   "일리야나 요토바"
+  ],
+  "lb": [
+   "Ilijana Jotowa",
+   "Rumen Radew"
+  ],
+  "lv": [
+   "Ilijana Iotova",
+   "Rumens Radevs"
+  ],
+  "mk": [
+   "Илијана Јотова"
+  ],
+  "mn": [
+   "Илияна Йотова"
+  ],
+  "ms": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "nb": [
+   "Ilijana Jotova",
+   "Rumen Radev"
+  ],
+  "nl": [
+   "Iliana Jotova",
+   "Roemen Radev"
+  ],
+  "pl": [
+   "Ilijana Jotowa",
+   "Rumen Radew"
+  ],
+  "ps": [
+   "رومن رادف"
+  ],
+  "pt": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "ro": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "ru": [
+   "Илияна Йотова"
+  ],
+  "sl": [
+   "Ilijana Jotova",
+   "Rumen Radev"
+  ],
+  "sq": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "sr": [
+   "Илијана Малинова Јотова",
+   "Румен Радев"
+  ],
+  "sv": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "sw": [
+   "Rumen Radev"
+  ],
+  "th": [
+   "รูแมน ราแดฟ",
+   "อีลียานา ยอตอวา"
+  ],
+  "tl": [
+   "Iliana Iotova",
+   "Rumen Radev"
+  ],
+  "tr": [
+   "Iliana Yotova",
+   "Rumen Padev"
+  ],
+  "tt": [
+   "Илияна Йотова"
+  ],
+  "uk": [
+   "Іліяна Йотова"
+  ],
+  "uz": [
+   "Rumen Radev"
+  ],
+  "vi": [
+   "Rumen Radev"
+  ],
+  "zh": [
+   "伊利安納·依奧托娃",
+   "魯門·雷德夫"
+  ]
+ }
+}

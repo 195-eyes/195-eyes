@@ -1,0 +1,4720 @@
+{
+ "code": "NL",
+ "fiche": "Q55",
+ "nom": {
+  "af": [
+   "Nederland"
+  ],
+  "am": [
+   "ሆላንድ"
+  ],
+  "ar": [
+   "هولندا"
+  ],
+  "ay": [
+   "Aynacha Jach'a Markanaka"
+  ],
+  "az": [
+   "Niderland"
+  ],
+  "be": [
+   "Нідэрланды"
+  ],
+  "bg": [
+   "Нидерландия"
+  ],
+  "bn": [
+   "নেদারল্যান্ডস"
+  ],
+  "bo": [
+   "ཧོ་ལན།"
+  ],
+  "bs": [
+   "Nizozemska"
+  ],
+  "ca": [
+   "Països Baixos"
+  ],
+  "ckb": [
+   "ھۆڵەندا"
+  ],
+  "cs": [
+   "Nizozemsko"
+  ],
+  "cy": [
+   "Yr Iseldiroedd"
+  ],
+  "da": [
+   "Holland"
+  ],
+  "de": [
+   "Niederlande"
+  ],
+  "dv": [
+   "ނެދަލޭންޑު"
+  ],
+  "dz": [
+   "ནེ་དར་ལེནཌསི་"
+  ],
+  "el": [
+   "Ολλανδία"
+  ],
+  "en": [
+   "Netherlands"
+  ],
+  "eo": [
+   "Nederlando"
+  ],
+  "es": [
+   "Países Bajos"
+  ],
+  "et": [
+   "Holland"
+  ],
+  "eu": [
+   "Herbehereak"
+  ],
+  "fa": [
+   "هلند"
+  ],
+  "fi": [
+   "Alankomaat"
+  ],
+  "fj": [
+   "Holland"
+  ],
+  "fo": [
+   "Niðurlond"
+  ],
+  "fr": [
+   "Pays-Bas"
+  ],
+  "ga": [
+   "an Ísiltír"
+  ],
+  "gl": [
+   "Países Baixos"
+  ],
+  "gn": [
+   "Holanda"
+  ],
+  "gu": [
+   "નેધરલેંડ"
+  ],
+  "ha": [
+   "Holand"
+  ],
+  "he": [
+   "הולנד"
+  ],
+  "hi": [
+   "नीदरलैण्ड"
+  ],
+  "hr": [
+   "Nizozemska"
+  ],
+  "ht": [
+   "Peyiba"
+  ],
+  "hu": [
+   "Hollandia"
+  ],
+  "hy": [
+   "Նիդերլանդներ"
+  ],
+  "id": [
+   "Belanda"
+  ],
+  "ig": [
+   "Netherlands"
+  ],
+  "is": [
+   "Holland"
+  ],
+  "it": [
+   "Paesi Bassi"
+  ],
+  "ja": [
+   "オランダ"
+  ],
+  "ka": [
+   "ნიდერლანდები"
+  ],
+  "kk": [
+   "Нидерланд"
+  ],
+  "kl": [
+   "Hollandi"
+  ],
+  "km": [
+   "ហុល្លង់"
+  ],
+  "kn": [
+   "ನೆದರ್‍ಲ್ಯಾಂಡ್ಸ್"
+  ],
+  "ko": [
+   "네덜란드"
+  ],
+  "ku": [
+   "Holenda"
+  ],
+  "ky": [
+   "Нидерланд"
+  ],
+  "lb": [
+   "Holland"
+  ],
+  "lo": [
+   "ປະເທດໂຮນລັງ"
+  ],
+  "lt": [
+   "Nyderlandai"
+  ],
+  "lv": [
+   "Nīderlande"
+  ],
+  "mg": [
+   "Nederlandy"
+  ],
+  "mi": [
+   "Hōrana"
+  ],
+  "mk": [
+   "Холандија"
+  ],
+  "ml": [
+   "നെതർലന്റ്സ്"
+  ],
+  "mn": [
+   "Нидерланд"
+  ],
+  "mr": [
+   "नेदरलँड्स"
+  ],
+  "ms": [
+   "Belanda"
+  ],
+  "mt": [
+   "Netherlands"
+  ],
+  "my": [
+   "နယ်သာလန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Nederland"
+  ],
+  "ne": [
+   "नेदरल्यान्ड्स"
+  ],
+  "nl": [
+   "Nederland"
+  ],
+  "om": [
+   "Neezerlaandi"
+  ],
+  "pa": [
+   "ਨੀਦਰਲੈਂਡ"
+  ],
+  "pl": [
+   "Holandia"
+  ],
+  "ps": [
+   "هالنډ"
+  ],
+  "pt": [
+   "Países Baixos"
+  ],
+  "qu": [
+   "Urasuyu"
+  ],
+  "rn": [
+   "Ubuholandi"
+  ],
+  "ro": [
+   "Țările de Jos"
+  ],
+  "ru": [
+   "Нидерланды"
+  ],
+  "rw": [
+   "Ubuholandi"
+  ],
+  "sd": [
+   "نيدرلينڊز"
+  ],
+  "si": [
+   "නෙදර්ලන්තය"
+  ],
+  "sk": [
+   "Holandsko"
+  ],
+  "sl": [
+   "Nizozemska"
+  ],
+  "sm": [
+   "Netalani"
+  ],
+  "sn": [
+   "Netherlands"
+  ],
+  "so": [
+   "Holland"
+  ],
+  "sq": [
+   "Holanda"
+  ],
+  "sr": [
+   "Холандија"
+  ],
+  "st": [
+   "Hôlanê"
+  ],
+  "sv": [
+   "Nederländerna"
+  ],
+  "sw": [
+   "Uholanzi"
+  ],
+  "ta": [
+   "நெதர்லாந்து"
+  ],
+  "te": [
+   "నెదర్లాండ్"
+  ],
+  "tg": [
+   "Ҳоланд"
+  ],
+  "th": [
+   "ประเทศเนเธอร์แลนด์"
+  ],
+  "ti": [
+   "ኔዘርላንድ"
+  ],
+  "tk": [
+   "Niderlandiýa"
+  ],
+  "tl": [
+   "Netherlands"
+  ],
+  "to": [
+   "Hōlani"
+  ],
+  "tr": [
+   "Hollanda"
+  ],
+  "tt": [
+   "Нидерланд"
+  ],
+  "ug": [
+   "گوللاندىيە"
+  ],
+  "uk": [
+   "Нідерланди"
+  ],
+  "ur": [
+   "نیدرلینڈز"
+  ],
+  "uz": [
+   "Niderlandlar"
+  ],
+  "vi": [
+   "Hà Lan"
+  ],
+  "xh": [
+   "ENetherlands"
+  ],
+  "yo": [
+   "Nẹ́dálándì"
+  ],
+  "zh": [
+   "荷兰",
+   "荷蘭"
+  ],
+  "zu": [
+   "i-Netherlands"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "نذرلندا"
+  ],
+  "az": [
+   "Fələməng",
+   "Hollandiya",
+   "Niderland krallığı"
+  ],
+  "bg": [
+   "Кралство Нидерландия",
+   "Холандия"
+  ],
+  "bn": [
+   "নেদারল্যান্ড",
+   "নেদারল্যান্ডস (১৯৪৫ পরবর্তী)",
+   "নেদারল্যান্ড্‌স",
+   "হল্যান্ড"
+  ],
+  "bs": [
+   "Holandija"
+  ],
+  "ca": [
+   "Holanda"
+  ],
+  "ckb": [
+   "ھۆڵەند"
+  ],
+  "cy": [
+   "nl"
+  ],
+  "da": [
+   "Nederlandene"
+  ],
+  "de": [
+   "die Niederlande"
+  ],
+  "el": [
+   "Κάτω Χώρες"
+  ],
+  "en": [
+   "Nederlanden",
+   "de Nederlanden",
+   "the Netherlands"
+  ],
+  "es": [
+   "Holanda",
+   "Los Paises Bajos",
+   "Los Países Bajos",
+   "Neerlandia",
+   "Paises Bajos"
+  ],
+  "fi": [
+   "Hollanti"
+  ],
+  "fr": [
+   "Hollande",
+   "P-B",
+   "P.-B.",
+   "P.B."
+  ],
+  "ga": [
+   "an Ollainn"
+  ],
+  "hr": [
+   "Holandija"
+  ],
+  "ht": [
+   "Peyi-ba"
+  ],
+  "it": [
+   "HOL"
+  ],
+  "ja": [
+   "オランダ本国",
+   "ネーデルラント",
+   "ネーデルランド",
+   "ホラント",
+   "ホランド",
+   "阿蘭陀"
+  ],
+  "ka": [
+   "ნიდერლანდი"
+  ],
+  "km": [
+   "ប្រទេសហូឡង់",
+   "ហូឡង់"
+  ],
+  "ky": [
+   "Нидерланддар"
+  ],
+  "lt": [
+   "Olandija"
+  ],
+  "lv": [
+   "Holande"
+  ],
+  "mt": [
+   "Pajjiżi Baxxi",
+   "Renju tan-Netherlands"
+  ],
+  "nl": [
+   "de Nederlanden",
+   "nl"
+  ],
+  "pa": [
+   "ਹੌਲੈਂਡ"
+  ],
+  "pl": [
+   "Niderlandy"
+  ],
+  "pt": [
+   "Holanda",
+   "Países Baixos",
+   "os Países Baixos"
+  ],
+  "ru": [
+   "Голландия"
+  ],
+  "sd": [
+   "دي نيڌرلينڊز",
+   "نيدرليند",
+   "ھالينڊ"
+  ],
+  "sl": [
+   "Holandija"
+  ],
+  "tg": [
+   "Ҳуланд"
+  ],
+  "th": [
+   "Netherlands",
+   "ประเทศฮอลันดา",
+   "ประเทศฮอลแลนด์",
+   "ฮอลันดา",
+   "ฮอลแลนด์",
+   "เนเธอร์แลนด์"
+  ],
+  "ti": [
+   "ሆላንድ",
+   "ነዘርላንድስ",
+   "ኔዘርላንድስ"
+  ],
+  "tk": [
+   "Niderland Patyşalygy",
+   "Niderlandlar Korollygy"
+  ],
+  "tt": [
+   "Голландия",
+   "Нидерландлар",
+   "Һолландия"
+  ],
+  "uk": [
+   "Голландія"
+  ],
+  "ur": [
+   "ولندستان",
+   "ولندیز",
+   "ہالینڈ"
+  ],
+  "zh": [
+   "和蘭",
+   "尼德兰",
+   "尼德兰王国",
+   "尼德蘭",
+   "尼德蘭王國",
+   "紅毛蕃"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "هولنديون"
+  ],
+  "bn": [
+   "ওলন্দাজ"
+  ],
+  "ca": [
+   "neerlandesa",
+   "neerlandesos",
+   "neerlandès"
+  ],
+  "da": [
+   "nederlænder"
+  ],
+  "de": [
+   "Niederländer",
+   "Niederländerin",
+   "Niederländerinnen"
+  ],
+  "el": [
+   "Ολλανδός"
+  ],
+  "en": [
+   "Dutch"
+  ],
+  "eo": [
+   "nederlandano"
+  ],
+  "es": [
+   "neerlandesa",
+   "neerlandés"
+  ],
+  "fr": [
+   "néerlandais",
+   "néerlandaise",
+   "néerlandaises"
+  ],
+  "ga": [
+   "Ollannach",
+   "Ísiltíreach"
+  ],
+  "he": [
+   "הולנדי",
+   "הולנדיות",
+   "הולנדים",
+   "הולנדית"
+  ],
+  "hu": [
+   "holland"
+  ],
+  "it": [
+   "olandese",
+   "olandesi"
+  ],
+  "ja": [
+   "オランダ人"
+  ],
+  "lb": [
+   "Hollänner",
+   "Hollännerin"
+  ],
+  "nb": [
+   "nederlender"
+  ],
+  "nl": [
+   "Nederlander"
+  ],
+  "pt": [
+   "holandês",
+   "neerlandês"
+  ],
+  "ru": [
+   "голландец",
+   "голландка",
+   "голландцы",
+   "нидерландец",
+   "нидерландка",
+   "нидерландцы"
+  ],
+  "sl": [
+   "Nizozemec"
+  ],
+  "sr": [
+   "Холанђани",
+   "Холанђанин",
+   "Холанђанка"
+  ],
+  "uk": [
+   "голандець",
+   "голандка",
+   "голандці",
+   "нідерландець",
+   "нідерландка",
+   "нідерландці"
+  ],
+  "ur": [
+   "ولندیزی",
+   "ڈچ"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Amsterdam"
+  ],
+  "am": [
+   "አምስተርዳም"
+  ],
+  "ar": [
+   "أمستردام"
+  ],
+  "az": [
+   "Amsterdam"
+  ],
+  "be": [
+   "Амстэрдам"
+  ],
+  "bg": [
+   "Амстердам"
+  ],
+  "bn": [
+   "আমস্টারডাম"
+  ],
+  "bo": [
+   "ཨེམ་སི་ཊར་ཌམ།"
+  ],
+  "bs": [
+   "Amsterdam"
+  ],
+  "ca": [
+   "Amsterdam"
+  ],
+  "ckb": [
+   "ئەمستەردام"
+  ],
+  "cs": [
+   "Amsterdam"
+  ],
+  "cy": [
+   "Amsterdam"
+  ],
+  "da": [
+   "Amsterdam"
+  ],
+  "de": [
+   "Amsterdam"
+  ],
+  "dz": [
+   "ཨམས་ཊར་ཌམ།"
+  ],
+  "el": [
+   "Άμστερνταμ"
+  ],
+  "en": [
+   "Amsterdam"
+  ],
+  "eo": [
+   "Amsterdamo"
+  ],
+  "es": [
+   "Ámsterdam"
+  ],
+  "et": [
+   "Amsterdam"
+  ],
+  "eu": [
+   "Amsterdam"
+  ],
+  "fa": [
+   "آمستردام"
+  ],
+  "fi": [
+   "Amsterdam"
+  ],
+  "fj": [
+   "Amsterdam"
+  ],
+  "fo": [
+   "Amsterdam"
+  ],
+  "fr": [
+   "Amsterdam"
+  ],
+  "ga": [
+   "Amstardam"
+  ],
+  "gl": [
+   "Ámsterdam"
+  ],
+  "gn": [
+   "Amterdam"
+  ],
+  "gu": [
+   "એમ્સ્ટર્ડમ"
+  ],
+  "ha": [
+   "Amsterdam"
+  ],
+  "he": [
+   "אמסטרדם"
+  ],
+  "hi": [
+   "ऐम्स्टर्डैम"
+  ],
+  "hr": [
+   "Amsterdam"
+  ],
+  "ht": [
+   "Amstèdam"
+  ],
+  "hu": [
+   "Amszterdam"
+  ],
+  "hy": [
+   "Ամստերդամ"
+  ],
+  "id": [
+   "Amsterdam"
+  ],
+  "is": [
+   "Amsterdam"
+  ],
+  "it": [
+   "Amsterdam"
+  ],
+  "ja": [
+   "アムステルダム"
+  ],
+  "ka": [
+   "ამსტერდამი"
+  ],
+  "kk": [
+   "Амстердам"
+  ],
+  "kn": [
+   "ಆಂಸ್ಟರ್ಡ್ಯಾಮ್"
+  ],
+  "ko": [
+   "암스테르담"
+  ],
+  "ku": [
+   "Amsterdam"
+  ],
+  "ky": [
+   "Амстердам"
+  ],
+  "lb": [
+   "Amsterdam"
+  ],
+  "lo": [
+   "ອຳສະເຕີດຳ"
+  ],
+  "lt": [
+   "Amsterdamas"
+  ],
+  "lv": [
+   "Amsterdama"
+  ],
+  "mg": [
+   "Amsterdam"
+  ],
+  "mi": [
+   "Pāpuniāmita"
+  ],
+  "mk": [
+   "Амстердам"
+  ],
+  "ml": [
+   "ആംസ്റ്റർഡാം"
+  ],
+  "mn": [
+   "Амстердам"
+  ],
+  "mr": [
+   "ॲम्स्टरडॅम"
+  ],
+  "ms": [
+   "Amsterdam"
+  ],
+  "mt": [
+   "Amsterdam"
+  ],
+  "my": [
+   "အမ်စတာဒမ်မြို့"
+  ],
+  "nb": [
+   "Amsterdam"
+  ],
+  "ne": [
+   "आम्स्टर्डम"
+  ],
+  "nl": [
+   "Amsterdam"
+  ],
+  "pa": [
+   "ਅਮਸਤਰਦਮ"
+  ],
+  "pl": [
+   "Amsterdam"
+  ],
+  "ps": [
+   "امسټرډام"
+  ],
+  "pt": [
+   "Amesterdão",
+   "Amsterdã"
+  ],
+  "qu": [
+   "Amsterdam"
+  ],
+  "ro": [
+   "Amsterdam"
+  ],
+  "ru": [
+   "Амстердам"
+  ],
+  "sd": [
+   "ايمسٽرڊيم"
+  ],
+  "si": [
+   "ඈම්ස්ටර්ඩෑම්"
+  ],
+  "sk": [
+   "Amsterdam"
+  ],
+  "sl": [
+   "Amsterdam"
+  ],
+  "sn": [
+   "Amsterdam"
+  ],
+  "so": [
+   "Amistardam"
+  ],
+  "sq": [
+   "Amsterdami"
+  ],
+  "sr": [
+   "Амстердам"
+  ],
+  "st": [
+   "Amsterdam"
+  ],
+  "sv": [
+   "Amsterdam"
+  ],
+  "sw": [
+   "Amsterdam"
+  ],
+  "ta": [
+   "ஆம்ஸ்டர்டம்"
+  ],
+  "te": [
+   "ఆమ్స్టర్డ్యామ్"
+  ],
+  "tg": [
+   "Амстердам"
+  ],
+  "th": [
+   "อัมสเตอร์ดัม"
+  ],
+  "ti": [
+   "ኣምስተርዳም"
+  ],
+  "tk": [
+   "Amsterdam"
+  ],
+  "tl": [
+   "Amsterdam"
+  ],
+  "to": [
+   "ʻAmisetami"
+  ],
+  "tr": [
+   "Amsterdam"
+  ],
+  "tt": [
+   "Амстердам"
+  ],
+  "ug": [
+   "ئامستېردام"
+  ],
+  "uk": [
+   "Амстердам"
+  ],
+  "ur": [
+   "ایمسٹرڈیم"
+  ],
+  "uz": [
+   "Amsterdam"
+  ],
+  "vi": [
+   "Amsterdam"
+  ],
+  "xh": [
+   "IAmsterdam"
+  ],
+  "yo": [
+   "Amsterdam"
+  ],
+  "zh": [
+   "阿姆斯特丹"
+  ],
+  "zu": [
+   "I-Amsterdami"
+  ]
+ },
+ "region": {
+  "af": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Suid-Holland",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "ar": [
+   "أترخت",
+   "أُفرَيْسِل",
+   "بونير",
+   "جنوب هولندا",
+   "خلدرلند",
+   "دَرِنتَة",
+   "زيلاندا",
+   "سابا",
+   "سينت أوستاتيوس",
+   "شمال بربنت",
+   "شمال هولندا",
+   "فريزلند",
+   "فليفولند",
+   "لِمبُرخ",
+   "مقاطعة خَرُنِنغِن"
+  ],
+  "az": [
+   "Boneyr adası",
+   "Cənubi Hollandiya",
+   "Frislandiya",
+   "Limburq",
+   "Overijssel",
+   "Saba",
+   "Sint-Estatius",
+   "Utrext",
+   "Xroninqen",
+   "Şimali Brabant",
+   "Şimali Hollandiya"
+  ],
+  "be": [
+   "Аверэйсел",
+   "Востраў Банайрэ",
+   "Востраў Саба",
+   "Востраў Сінт-Эстаціус",
+   "Дрэнтэ",
+   "Зеландыя",
+   "Лімбург",
+   "Паўднёвая Галандыя",
+   "Паўночная Галандыя",
+   "Паўночны Брабант",
+   "Флеваланд",
+   "Фрысландыя",
+   "правінцыя Гелдэрланд",
+   "правінцыя Гронінген",
+   "правінцыя Утрэхт"
+  ],
+  "bg": [
+   "Бонер",
+   "Гелдерланд",
+   "Гронинген",
+   "Дренте",
+   "Зеландия",
+   "Лимбург",
+   "Оверейсел",
+   "Саба",
+   "Свети Евстатиус",
+   "Северен Брабант",
+   "Северна Холандия",
+   "Утрехт",
+   "Флеволанд",
+   "Фризия",
+   "Южна Холандия"
+  ],
+  "bn": [
+   "উট্রেখট",
+   "উত্তর ব্রাবান্ট",
+   "উত্তর হল্যান্ড",
+   "ওভেরিসসেল",
+   "গেল্ডারল্যান্ড",
+   "গ্রোনিনজেন",
+   "জিল্যান্ড",
+   "ড্রেন্তে",
+   "দক্ষিণ হল্যান্ড",
+   "ফ্রাইসল্যান্ড",
+   "ফ্রিলে ফ্লেভোল্যান্ড",
+   "বোনাইর",
+   "লিম্বার্গ",
+   "সাবা",
+   "সিন্ট এউস্তাতিউস"
+  ],
+  "bo": [
+   "བྷོ་ནཱ་རི་"
+  ],
+  "bs": [
+   "Bonaire",
+   "Saba",
+   "Sveti Eustahije"
+  ],
+  "ca": [
+   "Bonaire",
+   "Brabant del Nord",
+   "Drenthe",
+   "Flevoland",
+   "Gelderland",
+   "Holanda del Nord",
+   "Holanda del Sud",
+   "Limburg",
+   "Overijssel",
+   "Província de Frísia",
+   "Província de Groningen",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zelanda"
+  ],
+  "ckb": [
+   "ئوترێخت",
+   "ئۆڤێرایسڵ",
+   "باشووری ھۆڵەند",
+   "باکووری ھۆڵەند",
+   "بۆنێر",
+   "خێڵدێرلاند",
+   "درێنتە",
+   "زیلاند",
+   "فریسلاند",
+   "فلێڤۆڵاند"
+  ],
+  "cs": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Frísko",
+   "Gelderland",
+   "Groningen",
+   "Jižní Holandsko",
+   "Limburg",
+   "Overijssel",
+   "Saba",
+   "Severní Brabantsko",
+   "Severní Holandsko",
+   "Svatý Eustach",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "cy": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "da": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Frisland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "de": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Nordbrabant",
+   "Nordholland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Südholland",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "el": [
+   "Άγιος Ευστάθιος",
+   "Βόρεια Βραβάντη",
+   "Βόρεια Ολλανδία",
+   "Ζηλανδία",
+   "Λιμβουργία",
+   "Μποναίρ",
+   "Ντρέντε",
+   "Νότια Ολλανδία",
+   "Ουτρέχτη",
+   "Οφεράισσελ",
+   "Σάμπα",
+   "Φλέβολαντ",
+   "Φρίσλαντ",
+   "Χέλντερλαντ",
+   "Χρόνινγκεν"
+  ],
+  "en": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "North Brabant",
+   "North Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "South Holland",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "eo": [
+   "Bonaire",
+   "Drento",
+   "Flevolando",
+   "Frislando",
+   "Gelderlando",
+   "Groningo",
+   "Limburgo",
+   "Nord-Brabanto",
+   "Nord-Holando",
+   "Overiselo",
+   "Saba",
+   "Sint Eustatius",
+   "Sud-Holando",
+   "Utreĥto",
+   "Zelando"
+  ],
+  "es": [
+   "Bonaire",
+   "Brabante Septentrional",
+   "Drente",
+   "Flevolanda",
+   "Frisia",
+   "Groninga",
+   "Güeldres",
+   "Holanda Meridional",
+   "Holanda Septentrional",
+   "Limburgo",
+   "Overijssel",
+   "Saba",
+   "San Eustaquio",
+   "Utrecht",
+   "Zelanda"
+  ],
+  "et": [
+   "Bonaire",
+   "Drenthe provints",
+   "Flevoland",
+   "Friisimaa provints",
+   "Gelderlandi provints",
+   "Groningeni provints",
+   "Limburgi provints",
+   "Lõuna-Holland",
+   "Overijsseli provints",
+   "Põhja-Brabant",
+   "Põhja-Holland",
+   "Saba saar",
+   "Sint-Eustatius",
+   "Utrecht",
+   "Zeelandi provints"
+  ],
+  "eu": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Frisia",
+   "Gelderland",
+   "Groningen",
+   "Hego Holanda",
+   "Ipar Brabante",
+   "Ipar Holanda",
+   "Limburg",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeelanda"
+  ],
+  "fa": [
+   "استان اوترخت",
+   "افریسل",
+   "برابانت شمالی",
+   "بونیر",
+   "خرونینگن",
+   "خلدرلاند",
+   "درنته",
+   "زیلاند",
+   "سیبا",
+   "سینت یوستیشس",
+   "فریسلاند",
+   "فلیوولاند",
+   "لیمبورخ",
+   "هلند جنوبی",
+   "هلند شمالی"
+  ],
+  "fi": [
+   "Bonaire",
+   "Drenthe",
+   "Etelä-Holland",
+   "Flevoland",
+   "Friisinmaa",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Overijssel",
+   "Pohjois-Brabant",
+   "Pohjois-Holland",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "fo": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "fr": [
+   "Bonaire",
+   "Brabant-Septentrional",
+   "Drenthe",
+   "Flevoland",
+   "Frise",
+   "Groningue",
+   "Gueldre",
+   "Hollande-Méridionale",
+   "Hollande-Septentrionale",
+   "Limbourg",
+   "Overijssel",
+   "Saba",
+   "Saint-Eustache",
+   "Utrecht",
+   "Zélande"
+  ],
+  "ga": [
+   "An tSéalainn",
+   "Bonaire",
+   "Brabant Thuaidh",
+   "Drenthe",
+   "Flevoland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "an Fhreaslainn",
+   "an Ollainn Theas",
+   "an Ollainn Thuaidh"
+  ],
+  "gl": [
+   "Bonaire",
+   "Brabante do Norte",
+   "Drenthe",
+   "Flevoland",
+   "Frisia",
+   "Groninga",
+   "Gueldria",
+   "Holanda Meridional",
+   "Holanda Setentrional",
+   "Limburgo",
+   "Overijssel",
+   "Saba",
+   "Santo Eustaquio",
+   "Utrecht",
+   "Zelandia"
+  ],
+  "gu": [
+   "ઉટ્રેક્ટ",
+   "ઓવરજ્સેલ",
+   "ગેલ્ડરલેન્ડ",
+   "ગ્રૉનિન્જેન",
+   "ઝીલેન્ડ",
+   "ડ્રેન્થે",
+   "નોર્થ બ્રેબેન્ટ",
+   "નોર્થ હોલેન્ડ",
+   "ફ્રાઈસલેન્ડ",
+   "ફ્લેવોલેન્ડ",
+   "બોનારે",
+   "લિમ્બર્ગ",
+   "સાઉથ હોલેન્ડ",
+   "સિન્ટ ઓસ્ટેટિયસ"
+  ],
+  "ha": [
+   "Utrecht"
+  ],
+  "he": [
+   "אוברייסל",
+   "אוטרכט",
+   "בונייר",
+   "דרום הולנד",
+   "דרנתה",
+   "זיילנד",
+   "חלדרלנד",
+   "חרונינגן",
+   "לימבורג",
+   "סאבא",
+   "סנט אוסטטיוס",
+   "פלבולנד",
+   "פריסלנד",
+   "צפון בראבנט",
+   "צפון הולנד"
+  ],
+  "hi": [
+   "उत्तर हॉलैंड",
+   "उत्तरी ब्राबांट",
+   "ओवरेइसल",
+   "गेल्डरलैंड",
+   "ग्रोनिंगन",
+   "ज़ीलैंड",
+   "ड्रेंटे",
+   "दक्षिण हॉलैंड",
+   "फ़्रीसलैंड",
+   "फ़्लेवोलैंड",
+   "बोनेयेर",
+   "यूट्रेक्ट",
+   "लिम्बर्ग",
+   "साबा",
+   "सिंट यूस्टेशियस"
+  ],
+  "hr": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Južna Holandija",
+   "Limburg",
+   "Overijssel",
+   "Saba",
+   "Sjeverna Holandija",
+   "Sjeverni Brabant",
+   "Sveti Eustasius",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "ht": [
+   "Drent"
+  ],
+  "hu": [
+   "Bonaire",
+   "Drenthe",
+   "Dél-Holland",
+   "Flevoland",
+   "Frízföld",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Észak-Brabant",
+   "Észak-Holland"
+  ],
+  "hy": [
+   "Բոնեյրե",
+   "Դրենթե",
+   "Զեյլանդ",
+   "Լիմբուրգ",
+   "Խելդեռլանդ",
+   "Խրոնինգեն",
+   "Հարավային Հոլանդիա",
+   "Հյուսիսային Բրաբանդ",
+   "Հյուսիսային Հոլանդիա",
+   "Ուտրեխտ",
+   "Սաբա կղզի",
+   "Սինտ Էվստատիուս",
+   "Օվերեյսել",
+   "Ֆլևոլանդ",
+   "Ֆրիսլանդիա"
+  ],
+  "id": [
+   "Bonaire",
+   "Brabant Utara",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Holland Selatan",
+   "Holland Utara",
+   "Limburg",
+   "Overijssel",
+   "Pulau Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "is": [
+   "Drenthe",
+   "Flevoland",
+   "Frísland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Norður-Brabant",
+   "Norður-Holland",
+   "Overijssel",
+   "Sjáland",
+   "Suður-Holland",
+   "Utrecht"
+  ],
+  "it": [
+   "Bonaire",
+   "Brabante Settentrionale",
+   "Drenthe",
+   "Flevoland",
+   "Frisia",
+   "Gheldria",
+   "Groninga",
+   "Limburgo",
+   "Olanda Meridionale",
+   "Olanda Settentrionale",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zelanda"
+  ],
+  "ja": [
+   "オーファーアイセル州",
+   "サバ島",
+   "シント・ユースタティウス島",
+   "ゼーラント州",
+   "ドレンテ州",
+   "フリースラント州",
+   "フレヴォラント州",
+   "フローニンゲン州",
+   "ヘルダーラント州",
+   "ボネール島",
+   "ユトレヒト州",
+   "リンブルフ州",
+   "北ブラバント州",
+   "北ホラント州",
+   "南ホラント州"
+  ],
+  "ka": [
+   "ბონეირი",
+   "გელდერლანდი",
+   "გრონინგენის პროვინცია",
+   "დრენთე",
+   "ზელანდიის პროვინცია",
+   "ლიმბურგის პროვინცია",
+   "ოვერეისელი",
+   "საბა",
+   "სამხრეთი ჰოლანდია",
+   "სინტ-ესტატიუსი",
+   "უტრეხტის პროვინცია",
+   "ფლევოლანდი",
+   "ფრისლანდია",
+   "ჩრდილოეთი ბრაბანტი",
+   "ჩრდილოეთი ჰოლანდია"
+  ],
+  "kk": [
+   "Бонэйр",
+   "Саба",
+   "Синт-Эстатиус"
+  ],
+  "kn": [
+   "ಉಟ್ರೆಕ್ಟ್",
+   "ಉತ್ತರ ಹಾಲೆಂಡ್",
+   "ಓವರ್ಜಿಸೆಲ್",
+   "ಗೆಲ್ಡರ್ಲ್ಯಾಂಡ್",
+   "ಗ್ರೊನಿನ್ಗೆನ್",
+   "ಜೀಲ್ಯಾಂಡ್",
+   "ಡ್ರೆಂಟೆ",
+   "ನಾರ್ತ್ ಬ್ರಬಂಟ್",
+   "ಫ್ರೈಸ್ಲ್ಯಾಂಡ್",
+   "ಫ್ಲೀವೋಲ್ಯಾಂಡ್",
+   "ಬೊನೈರ್",
+   "ಲಿಂಬರ್ಗ್",
+   "ಸಿಂಟ್ ಯೂಸ್ಟಾಟಿಯಸ್",
+   "ಸೌತ್ ಹಾಲೆಂಡ್"
+  ],
+  "ko": [
+   "노르트브라반트주",
+   "노르트홀란트주",
+   "드렌터주",
+   "림뷔르흐주",
+   "보네르섬",
+   "사바섬",
+   "신트외스타티위스섬",
+   "오버레이설주",
+   "위트레흐트주",
+   "자위트홀란트주",
+   "제일란트주",
+   "프리슬란트주",
+   "플레볼란트주",
+   "헬데를란트주",
+   "흐로닝언주"
+  ],
+  "ku": [
+   "Brabanta Bakur",
+   "Drenthe",
+   "Flevoland",
+   "Frîzya",
+   "Gelderland",
+   "Groningen",
+   "Holenda Bakur",
+   "Holenda Başûr",
+   "Limburg, Holenda",
+   "Overijssel",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "ky": [
+   "Бонайре"
+  ],
+  "lb": [
+   "Bonaire",
+   "Friesland",
+   "Provënz Drenthe",
+   "Provënz Flevoland",
+   "Provënz Gelderland",
+   "Provënz Groningen",
+   "Provënz Limburg",
+   "Provënz Nordbrabant",
+   "Provënz Nordholland",
+   "Provënz Overijssel",
+   "Provënz Südholland",
+   "Provënz Zeeland",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht"
+  ],
+  "lt": [
+   "Boneras",
+   "Drentė",
+   "Flevolandas",
+   "Fryzija",
+   "Gelderlandas",
+   "Groningeno provincija",
+   "Limburgo provincija",
+   "Overeiselis",
+   "Pietų Olandija",
+   "Saba",
+   "Sint Eustatijus",
+   "Utrechto",
+   "Zelandijos provincija",
+   "Šiaurės Brabantas",
+   "Šiaurės Olandija"
+  ],
+  "lv": [
+   "Bonaire",
+   "Dienvidholande",
+   "Drente",
+   "Flevolande",
+   "Frīzlande",
+   "Gelderlande",
+   "Groningena",
+   "Limburga",
+   "Overeisela",
+   "Saba",
+   "Sintēstatiusa",
+   "Utrehta",
+   "Ziemeļbrabante",
+   "Ziemeļholande",
+   "Zēlande"
+  ],
+  "mg": [
+   "Brabant Avaratra",
+   "Gelderland",
+   "Noord-Holland",
+   "Utrecht",
+   "Zelandy",
+   "Zuid-Holland"
+  ],
+  "mi": [
+   "Hōrana-te-raki",
+   "Hōrana-te-tonga"
+  ],
+  "mk": [
+   "Јужна Холандија",
+   "Бонер",
+   "Гелдерланд",
+   "Гронинген",
+   "Дренте",
+   "Зеланд",
+   "Лимбург",
+   "Оверајсел",
+   "Саба",
+   "Свети Евстахиј",
+   "Северен Брабант",
+   "Северна Холандија",
+   "Утрехт",
+   "Флеволанд",
+   "Фризија"
+  ],
+  "mn": [
+   "Гелдерланд",
+   "Умар Брабант",
+   "Умар Холланд",
+   "Өмнө Холланд"
+  ],
+  "mr": [
+   "उट्रेख्त",
+   "ओव्हराईजल",
+   "गेल्डरलांड",
+   "ग्रोनिंगन",
+   "झाउड-हॉलंड",
+   "झीलंड",
+   "द्रेंथ",
+   "नूर्द-ब्राबांत",
+   "नूर्द-हॉलंड",
+   "फ्रीसलंड",
+   "फ्लेव्होलांड",
+   "बोनरे",
+   "लिमबर्ग",
+   "सिंट उस्ताशिअस"
+  ],
+  "ms": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "mt": [
+   "Overijssel"
+  ],
+  "nb": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Nord-Brabant",
+   "Nord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Sør-Holland",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "ne": [
+   "उट्रेच्ट",
+   "उत्तरी हल्यान्ड",
+   "ओभेरिज्स्सेल",
+   "गेल्डरल्यान्ड",
+   "ग्रोनिजेन",
+   "जिल्यान्ड",
+   "ड्रेन्थे",
+   "दक्षिण हल्यान्ड",
+   "फ्राइजल्यान्ड",
+   "फ्लेभोल्यान्ड",
+   "लिमबर्ग"
+  ],
+  "nl": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "pa": [
+   "ਬੋਨੇਅਰ",
+   "ਸਾਬਾ",
+   "ਸਿੰਟ ਯੂਸਟੇਸ਼ਸ"
+  ],
+  "pl": [
+   "Bonaire",
+   "Brabancja Północna",
+   "Drenthe",
+   "Flevoland",
+   "Fryzja",
+   "Geldria",
+   "Groningen",
+   "Holandia Południowa",
+   "Holandia Północna",
+   "Limburgia",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zelandia"
+  ],
+  "ps": [
+   "افریسل",
+   "خلدرلنډ",
+   "درنته",
+   "سویلي هالنډ",
+   "سیبا",
+   "شمالي برابانټ",
+   "شمالي هالنډ",
+   "ځیلاند"
+  ],
+  "pt": [
+   "Bonaire",
+   "Brabante do Norte",
+   "Drente",
+   "Flevolândia",
+   "Frísia",
+   "Groninga",
+   "Guéldria",
+   "Holanda do Norte",
+   "Holanda do Sul",
+   "Limburgo",
+   "Overissel",
+   "Saba",
+   "Santo Eustáquio",
+   "Utrecht",
+   "Utreque",
+   "Zelândia"
+  ],
+  "qu": [
+   "Drenthe pruwinsya",
+   "Flevoland pruwinsya",
+   "Fryslân pruwinsya",
+   "Gelderland",
+   "Groningen pruwinsya",
+   "Limburg pruwinsya",
+   "Noord-Brabant pruwinsya",
+   "Noord-Holland pruwinsya",
+   "Overijssel pruwinsya",
+   "Urin Urasuyu",
+   "Utrecht",
+   "Zeeland pruwinsya"
+  ],
+  "ro": [
+   "Bonaire",
+   "Brabantul de Nord",
+   "Drenthe",
+   "Flevoland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Olanda de Nord",
+   "Olanda de Sud",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeelanda",
+   "provincia Frizia"
+  ],
+  "ru": [
+   "Бонайре",
+   "Гелдерланд",
+   "Гронинген",
+   "Дренте",
+   "Зеландия",
+   "Лимбург",
+   "Оверэйссел",
+   "Саба",
+   "Северная Голландия",
+   "Северный Брабант",
+   "Синт-Эстатиус",
+   "Утрехт",
+   "Флеволанд",
+   "Фрисландия",
+   "Южная Голландия"
+  ],
+  "si": [
+   "උට්‍රෙච්ට්",
+   "උතුරු ඕලන්දය",
+   "උතුරු බ්‍රබන්ට්",
+   "ඔවෙරිජෙස්සෙල්",
+   "ග්රෝනින්ජෙන්",
+   "ගෙලඩර්ලන්තය",
+   "ඩ්රෙන්තේ",
+   "දකුණු ඕලන්දය",
+   "බොනයිරේ",
+   "ලිම්බර්ග්",
+   "සබා",
+   "සින්ට් යුස්ටේෂස්",
+   "සීලන්ඩ්",
+   "ෆ්ලෙවෝලන්ඩ්",
+   "ෆ්‍රීස්ලන්ත්"
+  ],
+  "sk": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Frízsko",
+   "Gelderland",
+   "Groningen",
+   "Južný Holland",
+   "Limbursko",
+   "Overijssel",
+   "Saba",
+   "Severné Brabantsko",
+   "Severný Holland",
+   "Svätý Eustach",
+   "Utrecht",
+   "Zéland"
+  ],
+  "sl": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Frizija",
+   "Gelderland",
+   "Groningen",
+   "Južna Holandija",
+   "Limburg",
+   "Overijssel",
+   "Saba",
+   "Severna Holandija",
+   "Severni Brabant",
+   "Sveti Evstahij",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "sm": [
+   "Sila"
+  ],
+  "sn": [
+   "North Holland"
+  ],
+  "so": [
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Groningen",
+   "Koofurta Holland",
+   "Limburg",
+   "Overijssel",
+   "Utrecht",
+   "Waqooyiga Brabant",
+   "Waqooyiga Holland",
+   "Zeeland"
+  ],
+  "sq": [
+   "Brabanta Veriore",
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Groningen",
+   "Hollanda e Jugut",
+   "Hollanda e Veriut",
+   "Limburgu",
+   "Overijssel",
+   "Utrecht",
+   "Zeeland"
+  ],
+  "sr": [
+   "Јужна Холандија",
+   "Бонер",
+   "Гронинген",
+   "Дренте",
+   "Зеланд",
+   "Лимбург",
+   "Оверејсел",
+   "Саба",
+   "Свети Еустахије",
+   "Северна Холандија",
+   "Северни Брабант",
+   "Утрехт",
+   "Флеволанд",
+   "Фризија",
+   "Хелдерланд"
+  ],
+  "sv": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Friesland",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Nordholland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "sw": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Limburg, Uholanzi",
+   "Mkoa wa Groningen",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "ta": [
+   "ஃபிலொவோலாந்து",
+   "ஓவர்ரிஜ்செல்",
+   "கிரோனிஞென்",
+   "கெல்டர்லாந்து",
+   "சின்டு யுசுடாசியசு",
+   "சீலாந்து",
+   "சேபா",
+   "டிரென்த்",
+   "தெற்கு ஹாலந்து",
+   "பிரைஸ்லாந்து",
+   "பொனெய்ர்",
+   "யூடிரெக்ட்",
+   "லிம்பெர்க்",
+   "வட ஹாலந்து",
+   "வடக்கு பிரபான்ட்"
+  ],
+  "te": [
+   "ఉత్తర బ్రాబంట్",
+   "ఉత్తర హాలాండ్",
+   "ఓవరిజ్సెల్",
+   "గెల్డర్లాండ్",
+   "గ్రోనింగెన్",
+   "జీలాండ్",
+   "డ్రెంతె",
+   "ద7ిణ హాలండ్",
+   "ఫ్రెవోలాండ్",
+   "ఫ్రైస్ లాండ్",
+   "బోనెయిర్",
+   "యూట్రెక్ట్",
+   "లింబర్గ్",
+   "సింట్ యూస్టేటియస్"
+  ],
+  "tg": [
+   "Вилояти Гелдерланд",
+   "Вилояти Дренте",
+   "Вилояти Зеландия",
+   "Вилояти Лимбург",
+   "Вилояти Оверэйсел",
+   "Вилояти Флеволанд",
+   "Вилояти Фрисландия",
+   "Вилояти Шимоли Брабант",
+   "Вилояти Шимоли Ҳолландия",
+   "Утрехт",
+   "Ҳоланди Ҷанубӣ"
+  ],
+  "th": [
+   "จังหวัดนอร์ทบราแบนต์",
+   "จังหวัดนอร์ทฮอลแลนด์",
+   "จังหวัดฟรีสลันด์",
+   "จังหวัดยูเทรกต์",
+   "จังหวัดลิมบืร์ค",
+   "จังหวัดเกลเดอร์ลันด์",
+   "จังหวัดเซลันด์",
+   "จังหวัดเซาท์ฮอลแลนด์",
+   "จังหวัดเดรนเทอ",
+   "จังหวัดเฟลโฟลันด์",
+   "จังหวัดโกรนิงเงิน",
+   "จังหวัดโอเฟอไรส์เซิล",
+   "ซาบา",
+   "ซินต์เอิสตาซียึส",
+   "โบแนเรอ"
+  ],
+  "tl": [
+   "Bonaire",
+   "Saba"
+  ],
+  "tr": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Frizya",
+   "Gelderland",
+   "Groningen",
+   "Güney Hollanda",
+   "Kuzey Brabant",
+   "Kuzey Hollanda",
+   "Limburg, Hollanda",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zelanda"
+  ],
+  "tt": [
+   "Көньяк Һолландия",
+   "Төньяк Брабант",
+   "Төньяк Һолландия",
+   "Утрехт"
+  ],
+  "uk": [
+   "Бонайре",
+   "Гелдерланд",
+   "Гронінген",
+   "Дренте",
+   "Зеландія",
+   "Лімбург",
+   "Оверейсел",
+   "Південна Голландія",
+   "Північна Голландія",
+   "Північний Брабант",
+   "Саба",
+   "Сінт-Естатіус",
+   "Утрехт",
+   "Флеволанд",
+   "Фрисландія"
+  ],
+  "ur": [
+   "اوتریخت",
+   "اوفریسل",
+   "بونایر",
+   "جنوبی ہولانت",
+   "خرونیگین",
+   "خیلدرلنت",
+   "درینتے",
+   "زی لینڈ",
+   "سینٹ ایوسٹائیس",
+   "شمالی برابانٹ",
+   "شمالی ہولانت",
+   "صبا",
+   "فریسلانت",
+   "فلیولانت",
+   "لمبرخ"
+  ],
+  "uz": [
+   "Bonayre",
+   "Drenthe",
+   "Gelderland",
+   "Groningen",
+   "Sint-Estatius"
+  ],
+  "vi": [
+   "Bonaire",
+   "Drenthe",
+   "Flevoland",
+   "Fryslân",
+   "Gelderland",
+   "Groningen",
+   "Limburg",
+   "Noord-Brabant",
+   "Noord-Holland",
+   "Overijssel",
+   "Saba",
+   "Sint Eustatius",
+   "Utrecht",
+   "Zeeland",
+   "Zuid-Holland"
+  ],
+  "yo": [
+   "Bonaire"
+  ],
+  "zh": [
+   "上艾瑟尔省",
+   "乌得勒支省",
+   "北布拉班特",
+   "北布拉班特省",
+   "北荷兰省",
+   "北荷蘭省",
+   "南荷兰省",
+   "南荷蘭省",
+   "博奈尔",
+   "圣尤斯特歇斯",
+   "弗莱福兰省",
+   "弗里斯兰省",
+   "弗里斯蘭省",
+   "德伦特省",
+   "林堡省",
+   "格罗宁根省",
+   "波奈",
+   "泽兰省",
+   "海尔德兰省",
+   "澤蘭省",
+   "烏特勒支省",
+   "萨巴",
+   "薩巴"
+  ]
+ },
+ "ville": {
+  "af": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "am": [
+   "ለይድን",
+   "ሮተርዳም",
+   "አምስተርዳም",
+   "ደን ሃግ"
+  ],
+  "ar": [
+   "آرنم",
+   "آلميره",
+   "آيندهوفن",
+   "أبلدورن",
+   "أمستردام",
+   "أمستلفين",
+   "أنسخديه",
+   "بريدا",
+   "بورميراند",
+   "تيلبورخ",
+   "خَرُنِنغِن",
+   "دلفت",
+   "دوردريخت",
+   "روتردام",
+   "روسيندال",
+   "زفوله",
+   "زوترمير",
+   "سخيدام",
+   "سرتوخنبوس",
+   "فلاردينجن",
+   "لاهاي",
+   "ليدن",
+   "ليوواردن",
+   "ماستريخت",
+   "هارلم",
+   "هيلفرسوم",
+   "هيلموند",
+   "هينجيلو"
+  ],
+  "az": [
+   "Amsterdam",
+   "Arnem",
+   "Breda",
+   "Delft",
+   "Dordrext",
+   "Ensxede",
+   "Eyndhoven",
+   "Haaqa",
+   "Harlem",
+   "Leyden",
+   "Leyvarden",
+   "Maastrixt",
+   "Qroningen",
+   "Rotterdam",
+   "Tilburq",
+   "Zvolle"
+  ],
+  "be": [
+   "Алмерэ",
+   "Амстэлвен",
+   "Амстэрдам",
+   "Арнем",
+   "Брэда",
+   "Влардынген",
+   "Гаага",
+   "Гронінген",
+   "Дордрэхт",
+   "Дэлфт",
+   "Зволле",
+   "Зутэрмер",
+   "Лейдэн",
+   "Леўвардэн",
+   "Маастрыхт",
+   "Ротэрдам",
+   "Східам",
+   "Тылбург",
+   "Харлем",
+   "Хелманд",
+   "Хенгела",
+   "Хертагенбас",
+   "Хілверсюм",
+   "Эйндхавен",
+   "Энсхедэ"
+  ],
+  "bg": [
+   "'c-Хертогенбос",
+   "Алмере",
+   "Амстердам",
+   "Арнем",
+   "Бреда",
+   "Гронинген",
+   "Делфт",
+   "Дордрехт",
+   "Ейндховен",
+   "Енсхеде",
+   "Зволе",
+   "Зутермер",
+   "Лайден",
+   "Леуварден",
+   "Маастрихт",
+   "Пюрмеренд",
+   "Ротердам",
+   "Тилбург",
+   "Хага",
+   "Харлем",
+   "Хелмонд",
+   "Хенгело"
+  ],
+  "bn": [
+   "অ্যাপেলডুম",
+   "আইনডুভেন",
+   "আন্যাম",
+   "আমস্টারডাম",
+   "আমস্টেলভিন",
+   "আমেরে",
+   "এন্সকেডি",
+   "এস- হারটজেনবস্ক",
+   "খ্রোনিঙেন",
+   "জুটারমির",
+   "জোলে",
+   "ডরড্রেখট",
+   "ডেলফট",
+   "তিলবার্গ",
+   "ব্রেডা",
+   "মাস্ট্রিট",
+   "রটার্ডাম",
+   "লাইডেন",
+   "লিবার্ডেন",
+   "হারলেম",
+   "হেগ"
+  ],
+  "bo": [
+   "ཨེམ་སི་ཊར་ཌམ།"
+  ],
+  "bs": [
+   "Amsterdam",
+   "Den Haag",
+   "Rotterdam"
+  ],
+  "ca": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "La Haia",
+   "Leiden",
+   "Ljouwert",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "ckb": [
+   "ئایندھۆڤن",
+   "ئەمستەردام",
+   "ئەمستەلڤێن",
+   "دۆردرێخت",
+   "دێڵفت",
+   "زڤۆڵە",
+   "لاھای",
+   "ماستریخت",
+   "ڕۆتەردام",
+   "ھیلڤێرسۆم"
+  ],
+  "cs": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "cy": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Roosendaal",
+   "Rotterdam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "da": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "de": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnheim",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Herzogenbusch",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "dz": [
+   "ཨམས་ཊར་ཌམ།"
+  ],
+  "el": [
+   "Άμστερνταμ",
+   "Άπελντουμ",
+   "Άρνεμ",
+   "Ένσχεντε",
+   "Αλμέρε",
+   "Αμστελβέεν",
+   "Αϊντχόφεν",
+   "Βλάαρντινγκεν",
+   "Ζβόλε",
+   "Ζοετερμίρ",
+   "Λέιντεν",
+   "Λέουαρντεν",
+   "Μάαστριχτ",
+   "Μπρέντα",
+   "Ντελφτ",
+   "Ντόρντρεχτ",
+   "Ουτρέχτη",
+   "Ρότερνταμ",
+   "Σέρτοχενμπος",
+   "Σχιντάμ",
+   "Τίλμπουρχ",
+   "Χάαρλεμ",
+   "Χάγη",
+   "Χέλμοντ",
+   "Χίλφερσουμ",
+   "Χρόνινγκεν"
+  ],
+  "en": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "The Hague",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "eo": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdamo",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Hago",
+   "Harlemo",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Mastriĥto",
+   "Purmerend",
+   "Roterdamo",
+   "Schiedam",
+   "Tilburg",
+   "Utreĥto",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "es": [
+   "Almere",
+   "Amstelveen",
+   "Apeldoorn",
+   "Arnhem",
+   "Bolduque",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groninga",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "La Haya",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Róterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "Ámsterdam"
+  ],
+  "et": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Rotterdam",
+   "Tilburg",
+   "Zwolle"
+  ],
+  "eu": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Haga",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "fa": [
+   "آرنهم",
+   "آلمیره",
+   "آمستردام",
+   "آمستل‌فین",
+   "آیندهوون",
+   "اسخیدام",
+   "انسخده",
+   "اپلدورن",
+   "بردا",
+   "تیلبورخ",
+   "خرونینگن",
+   "دلفت",
+   "دوردرخت",
+   "رتردام",
+   "روزن‌دال",
+   "زوترمیر",
+   "زووله",
+   "سرتوخن‌بوس",
+   "فلاردینگن",
+   "لاهه",
+   "لیدن",
+   "لیوواردن",
+   "ماستریخت",
+   "هارلم",
+   "هلموند",
+   "هنگلو",
+   "هیلفرسوم",
+   "پورمرند"
+  ],
+  "fi": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "’s-Hertogenbosch"
+  ],
+  "fj": [
+   "Amsterdam",
+   "Groningen",
+   "Rotterdam"
+  ],
+  "fo": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amsterdam",
+   "Arnhem",
+   "Dordrecht",
+   "Haag",
+   "Haarlem",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Rotterdam",
+   "Zwolle"
+  ],
+  "fr": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Bois-le-Duc",
+   "Bréda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Flardingue",
+   "Groningue",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "La Haye",
+   "Leuvarde",
+   "Leyde",
+   "Maastricht",
+   "Purmerend",
+   "Rosendael",
+   "Rotterdam",
+   "Schiedam",
+   "Tilbourg",
+   "Utrecht",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "ga": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstardam",
+   "Amstelveen",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leiden",
+   "Ljouwert",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "an Háig"
+  ],
+  "gl": [
+   "'s-Hertogenbosch",
+   "A Haia",
+   "Almere",
+   "Amstelveen",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groninga",
+   "Haarlem",
+   "Helmond",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Roosendaal",
+   "Rotterdam",
+   "Tilburg",
+   "Zoetermeer",
+   "Zwolle",
+   "Ámsterdam"
+  ],
+  "gn": [
+   "Amterdam"
+  ],
+  "gu": [
+   "અલમેરે",
+   "આઇન્ડહોવન",
+   "આર્નહેમ",
+   "એન્સચેડે",
+   "એપેલડૂર્ન",
+   "એમ્સ્ટર્ડમ",
+   "એસ-હેર્ટોગેનબોશ",
+   "ગ્રૉનિન્જેન",
+   "ઝોટેરમીર",
+   "ઝ્વોલ",
+   "ટિલબર્ગ",
+   "ડેલ્ફ્ટ",
+   "ડોરડ્રેચ્ટ",
+   "બ્રેડા",
+   "માસ્ટ્રીચ્ટ",
+   "રોટરડેમ",
+   "લીઉવાર્ડન",
+   "લીડેન",
+   "હાર્લેમ",
+   "હેગ"
+  ],
+  "ha": [
+   "'s-Hertogenbosch",
+   "Amsterdam",
+   "Hague",
+   "Rotterdam"
+  ],
+  "he": [
+   "אדה",
+   "אוטרכט",
+   "איינדהובן",
+   "אלמיירה",
+   "אמסטלפיין",
+   "אמסטרדם",
+   "אנסחדה",
+   "אפלדורן",
+   "ארנהם",
+   "ברדה",
+   "דורדרכט",
+   "דלפט",
+   "דן בוס",
+   "האג",
+   "הארלם",
+   "הילברסום",
+   "הלמונד",
+   "הנגלו",
+   "ולארדינגן",
+   "זוולה",
+   "זוטרמר",
+   "חרונינגן",
+   "טילבורך",
+   "ליידן",
+   "לייוורדן",
+   "מאסטריכט",
+   "סכידאם",
+   "פורמרנד",
+   "רוטרדם"
+  ],
+  "hi": [
+   "अपेल्दयूर्ण",
+   "अर्न्हेम",
+   "आम्सटलवेन",
+   "आलमेरे",
+   "एंस्ख़डे",
+   "एइंडहोवन",
+   "एदे",
+   "ऐम्स्टर्डैम",
+   "ग्रोनिंगेन",
+   "ज़ोएटरमीर",
+   "ज़्वॉले",
+   "टिलबर्ग",
+   "डेल्फ़्ट",
+   "डॉर्ड्रेख़्ट",
+   "पुर्मरेंड",
+   "ब्रेडा",
+   "मास्ट्रिख़्ट",
+   "यूट्रेक्ट",
+   "रॉटरडाम",
+   "रोज़ेंडाल",
+   "लेइडेन",
+   "लेवार्डन",
+   "व्लार्डिंगन",
+   "सेर्टोगनबोस",
+   "स्ख़ीडाम",
+   "हार्लेम",
+   "हिल्वरसुम",
+   "हेंगलो",
+   "हेग",
+   "हेल्मोंड"
+  ],
+  "hr": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Rotterdam",
+   "Zwolle"
+  ],
+  "ht": [
+   "Amstèdam",
+   "Dordrecht",
+   "Eindhoven",
+   "Layè"
+  ],
+  "hu": [
+   "Almere",
+   "Amstelveen",
+   "Amszterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Hága",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "’s-Hertogenbosch"
+  ],
+  "hy": [
+   "Ալմերե",
+   "Ամստելվեյն",
+   "Ամստերդամ",
+   "Ապելդորն",
+   "Արնհեմ",
+   "Բրեդա",
+   "Գրոնինգեն",
+   "Դելֆտ",
+   "Դորդրեխտ",
+   "Զուտերմեյր",
+   "Զվոլե",
+   "Էյնդհովեն",
+   "Էնշխեյդե",
+   "Թիլբուրխ",
+   "Լեյդեն",
+   "Լեուվարդեն",
+   "Հաագա",
+   "Հաառլեմ",
+   "Հելմոնդ",
+   "Հենգելո",
+   "Հերթոխենբոշ",
+   "Հիլվերսում",
+   "Մաստրիխտ",
+   "Շխիդամ",
+   "Պուրմերենդ",
+   "Ռոտերդամ",
+   "Վլարդինգեն"
+  ],
+  "id": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Bosch",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "is": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Hertogenbosch",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Rotterdam",
+   "Tilburg",
+   "Zwolle"
+  ],
+  "it": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoom",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groninga",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "L'Aia",
+   "Leeuwarden",
+   "Leida",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "ja": [
+   "アイントホーフェン",
+   "アムステルダム",
+   "アムステルフェーン",
+   "アルメレ",
+   "アーネム",
+   "エンスヘデ",
+   "エーデ",
+   "スキーダム",
+   "スヘルトーヘンボス",
+   "ズヴォレ",
+   "ズーテルメール",
+   "ティルブルフ",
+   "デルフト",
+   "デン・ハーグ",
+   "ドルトレヒト",
+   "ハールレム",
+   "ヒルフェルスム",
+   "フラールディング",
+   "フローニンゲン",
+   "ブレダ",
+   "プルメレント",
+   "ヘルモント",
+   "ヘンゲロー",
+   "マーストリヒト",
+   "ユトレヒト",
+   "ライデン",
+   "レーワルデン",
+   "ロッテルダム",
+   "ローゼンダール"
+  ],
+  "ka": [
+   "ალმერე",
+   "ამსტერდამი",
+   "არნემი",
+   "ბრედა",
+   "გრონინგენი",
+   "დელფტი",
+   "დორდრეხტი",
+   "ეინდჰოვენი",
+   "ენსხედე",
+   "ზვოლე",
+   "ზუტერმერი",
+   "ლეიდენი",
+   "ლეუვარდენი",
+   "მაასტრიხტი",
+   "პიურმერენდი",
+   "როტერდამი",
+   "სხიდამი",
+   "ტილბურგი",
+   "ჰააგა",
+   "ჰაარლემი",
+   "ჰენგელო",
+   "ჰერტოგენბოსი",
+   "ჰილვერსუმი"
+  ],
+  "kk": [
+   "Алмере",
+   "Амстелвен",
+   "Амстердам",
+   "Арнем",
+   "Бреда",
+   "Гаага",
+   "Гронинген",
+   "Делфт",
+   "Зволле",
+   "Зутермер",
+   "Роттердам",
+   "Эйндховен"
+  ],
+  "kl": [
+   "Amstelveen",
+   "Maastricht"
+  ],
+  "kn": [
+   "ಅಪೆಲ್ಡಾರ್ನ್",
+   "ಅಲ್ಮೆರೆ",
+   "ಆಂಸ್ಟರ್ಡ್ಯಾಮ್",
+   "ಆರ್ನ್ಹೆಮ್",
+   "ಎಂಢೊವೆನ್",
+   "ಎನ್ಸ್ಕೆಡೆ",
+   "ಎಸ್-ಹೆರ್ಟೊಜೆನ್ಬಾಶ್",
+   "ಗ್ರೊನಿನ್ಗೆನ್",
+   "ಜ್ವಾಲೆ",
+   "ಝೊಟೆರ್ಮೀರ್",
+   "ಟಿಲ್ಬರ್ಗ್",
+   "ಡೆಲ್ಫ್ಟ್",
+   "ಡೋರ್ಡ್ರೆಕ್ಟ್",
+   "ದ ಹೇಗ್",
+   "ಬ್ರೆಡ್",
+   "ಮಾಸ್ಟ್ರಿಚ್",
+   "ರಾಟರ್ಡ್ಯಾಮ್",
+   "ಲೀಡೆನ್",
+   "ಲೀಯುವರ್ಡೆನ್",
+   "ಹಾರ್ಲೆಮ್"
+  ],
+  "ko": [
+   "델프트",
+   "도르드레흐트",
+   "레이던",
+   "레이우아르던",
+   "로센달",
+   "로테르담",
+   "마스트리흐트",
+   "브레다",
+   "스헤르토헨보스",
+   "스히담",
+   "아른험",
+   "아펠도른",
+   "알메러",
+   "암스테르담",
+   "암스텔베인",
+   "에인트호번",
+   "엔스헤더",
+   "주테르메이르",
+   "즈볼러",
+   "틸뷔르흐",
+   "퓌르메런트",
+   "플라르딩언",
+   "하를럼",
+   "헤이그",
+   "헬몬트",
+   "헹엘로",
+   "흐로닝언",
+   "힐베르쉼"
+  ],
+  "ku": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "ky": [
+   "Амстердам",
+   "Гаага",
+   "Роттердам"
+  ],
+  "lb": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "lo": [
+   "ອຳສະເຕີດຳ"
+  ],
+  "lt": [
+   "Almerė",
+   "Amstelvenas",
+   "Amsterdamas",
+   "Apeldornas",
+   "Arnhemas",
+   "Breda",
+   "Delftas",
+   "Dordrechtas",
+   "Eindhovenas",
+   "Enschedė",
+   "Groningenas",
+   "Haga",
+   "Harlemas",
+   "Helmondas",
+   "Hengelas",
+   "Hertogenbosas",
+   "Hilversiumas",
+   "Leidenas",
+   "Leuvardenas",
+   "Mastrichtas",
+   "Piurmerendas",
+   "Roterdamas",
+   "Rozendalis",
+   "Schidamas",
+   "Tilburgas",
+   "Vlardingenas",
+   "Zutermeras",
+   "Zvolė"
+  ],
+  "lv": [
+   "Almere",
+   "Amstelvēna",
+   "Amsterdama",
+   "Apeldorna",
+   "Arnema",
+   "Breda",
+   "Delfta",
+   "Dordrehta",
+   "Eindhovena",
+   "Enshede",
+   "Groningena",
+   "Helmonda",
+   "Hengelo",
+   "Hertogenbosa",
+   "Hilversuma",
+   "Hāga",
+   "Hārlema",
+   "Leidene",
+   "Leuvardena",
+   "Māstrihta",
+   "Purmerenda",
+   "Roterdama",
+   "Shīdama",
+   "Tilburga",
+   "Zutermera",
+   "Zvolle"
+  ],
+  "mg": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Maastricht",
+   "Rotterdam",
+   "Zwolle"
+  ],
+  "mi": [
+   "Pāpuniāmita",
+   "Roterama",
+   "Te Hēke"
+  ],
+  "mk": [
+   "Алмере",
+   "Амстелвен",
+   "Амстердам",
+   "Арнем",
+   "Бреда",
+   "Гронинген",
+   "Делфт",
+   "Дордрехт",
+   "Енсхеде",
+   "Ејндховен",
+   "Зволе",
+   "Зутермер",
+   "Леуварден",
+   "Лејден",
+   "Мастрихт",
+   "Розендал",
+   "Ротердам",
+   "Схидам",
+   "Тилбург",
+   "Хаг",
+   "Харлем",
+   "Хелмонд",
+   "Хертогенбос",
+   "Хилверсум"
+  ],
+  "ml": [
+   "ആംസ്റ്റർഡാം",
+   "ഹേഗ്"
+  ],
+  "mn": [
+   "Алмере",
+   "Амстердам",
+   "Арнем",
+   "Бреда хот",
+   "Гааг хот",
+   "Гронинген хот",
+   "Маастрихт",
+   "Роттердам",
+   "Тилбург",
+   "Хаарлем",
+   "Эйндховен хот"
+  ],
+  "mr": [
+   "आइंडहोवन",
+   "आर्नहेम",
+   "आल्मीर",
+   "एन्सेडे",
+   "एपेल्डूर्न",
+   "एस-हेटेरोजेबास",
+   "ग्रोनिंगन",
+   "झोटीमईर",
+   "झ्वोला",
+   "टिलबर्ग",
+   "डेल्फ़्ट",
+   "डॉरडरेच",
+   "ब्रेडा",
+   "मास्ट्रिख्ट",
+   "रॉटरडॅम",
+   "लीयुवार्डेन",
+   "लेडन",
+   "शिडम",
+   "हार्लेम",
+   "हेग",
+   "ॲमस्टेलवीन",
+   "ॲम्स्टरडॅम"
+  ],
+  "ms": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Bosch",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "mt": [
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Delft",
+   "Eindhoven",
+   "Groningen",
+   "Haarlem",
+   "L-Aja",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Rotterdam",
+   "Utrecht",
+   "Zwolle"
+  ],
+  "my": [
+   "ရော်တာဒမ်မြို့",
+   "ဟိတ်မြို့တော်",
+   "အမ်စတာဒမ်မြို့"
+  ],
+  "nb": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrech",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "’s-Hertogenbosch"
+  ],
+  "ne": [
+   "आम्स्टर्डम",
+   "ज्वोल्ले",
+   "डेल्फ्ट",
+   "मास्ट्रिख्ट",
+   "हार्लम"
+  ],
+  "nl": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "pa": [
+   "ਅਮਸਤਰਦਮ",
+   "ਹੇਗ"
+  ],
+  "pl": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Haga",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Lejda",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "’s-Hertogenbosch"
+  ],
+  "ps": [
+   "آرنهم",
+   "امسټرډام",
+   "برِدا",
+   "خرونینګن",
+   "دِلفت",
+   "دِن هاخ",
+   "روتردام",
+   "زووله",
+   "سهر توګن بوش",
+   "لیوواردن",
+   "ماستریخت",
+   "هارلم (هالنډ)",
+   "هېلموند"
+  ],
+  "pt": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amesterdão",
+   "Amstelveen",
+   "Amsterdã",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groninga",
+   "Haarlem",
+   "Haia",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Roterdã",
+   "Roterdão",
+   "Schiedam",
+   "Tilburgo",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "qu": [
+   "'s-Hertogenbosch",
+   "Amsterdam",
+   "Arnhem",
+   "Delft",
+   "Den Haag",
+   "Eindhoven",
+   "Groningen",
+   "Haarlem",
+   "Leeuwarden",
+   "Maastricht",
+   "Rotterdam",
+   "Tilburg",
+   "Zwolle"
+  ],
+  "ro": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Haga",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "ru": [
+   "Алмере",
+   "Амстелвен",
+   "Амстердам",
+   "Апелдорн",
+   "Арнем",
+   "Бреда",
+   "Влардинген",
+   "Гаага",
+   "Гронинген",
+   "Делфт",
+   "Дордрехт",
+   "Зволле",
+   "Зутермер",
+   "Лейден",
+   "Леуварден",
+   "Маастрихт",
+   "Пюрмеренд",
+   "Розендал",
+   "Роттердам",
+   "Схидам",
+   "Тилбург",
+   "Утрехт",
+   "Харлем",
+   "Хелмонд",
+   "Хенгело",
+   "Хертогенбос",
+   "Хилверсюм",
+   "Эде",
+   "Эйндховен",
+   "Энсхеде"
+  ],
+  "rw": [
+   "Arnhem"
+  ],
+  "sd": [
+   "ايمسٽرڊيم",
+   "روٽرڊم",
+   "هيگ"
+  ],
+  "si": [
+   "ආන්හෙම්",
+   "ඇපල්ඩුර්න්",
+   "ඇල්මියර්",
+   "ඈම්ස්ටර්ඩෑම්",
+   "එන්චිඩේ",
+   "එයින්ඩ්හොවන්",
+   "ග්රෝනින්ජෙන්",
+   "ටිල්බර්ග්",
+   "ටෝජෙන්බොස්",
+   "ඩෙල්ෆ්ට්",
+   "ඩොර්ඩ්රෙච්",
+   "ද හේග්",
+   "බ්‍රෙදා",
+   "මාස්ට්‍රිච්ට්",
+   "රොටර්ඩෑම්",
+   "ලීවුවෝර්ඩ්න්",
+   "ලේයිඩන්",
+   "ස්වොලේ",
+   "සොයෙටමීර්",
+   "හාර්ලෙම්"
+  ],
+  "sk": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Helmond",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "’s-Hertogenbosch"
+  ],
+  "sl": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Ede",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "sn": [
+   "Amsterdam"
+  ],
+  "so": [
+   "Almere",
+   "Amistardam",
+   "Breda",
+   "Den Bosch",
+   "Den Haag",
+   "Eindhoven",
+   "Haarlem",
+   "Maastricht",
+   "Rotterdam",
+   "Tilburg"
+  ],
+  "sq": [
+   "'s-Hertogenbosch",
+   "Ajntovën",
+   "Almere",
+   "Amstelveen",
+   "Amsterdami",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Haga",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Lejdeni",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Roterdami",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "sr": [
+   "Алмере",
+   "Амстелвен",
+   "Амстердам",
+   "Арнем",
+   "Ајндховен",
+   "Бреда",
+   "Гронинген",
+   "Делфт",
+   "Дордрехт",
+   "Енсхеде",
+   "Зволе",
+   "Зутермер",
+   "Лајден",
+   "Леуварден",
+   "Мастрихт",
+   "Пурмеренд",
+   "Розендал",
+   "Ротердам",
+   "Тилбург",
+   "Хаг",
+   "Харлем",
+   "Хелмонд",
+   "Хенгело",
+   "Хертогенбос",
+   "Хилверсум"
+  ],
+  "st": [
+   "Amsterdam",
+   "Breda",
+   "Eindhoven"
+  ],
+  "sv": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haag",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leidens kommun",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Utrecht",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "sw": [
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle",
+   "’s-Hertogenbosch"
+  ],
+  "ta": [
+   "அபெல்டூரன்",
+   "ஆம்ஸ்டர்டம்",
+   "ஆர்ன்ஹெம்",
+   "ஆள்மீர்",
+   "எய்ந்தோவன்",
+   "எஸ் - ஹெர்டோஜென்போஸ்",
+   "எஸ்செதே",
+   "கிரோனின்ஜென்",
+   "சுவோல்",
+   "டென் ஹாக்",
+   "டெல்ஃப்ட்",
+   "டோர்ட்ரெச்ட்",
+   "தில்பர்க்",
+   "பிரெடா",
+   "மாஸ்ட்ரிக்ட்",
+   "ராட்டர்டேம்",
+   "லியூவார்டன்",
+   "லைடன்",
+   "ஸ்ஓட்டர்மீர்",
+   "ஹார்லெம்"
+  ],
+  "te": [
+   "అపేల్దూర్న్",
+   "అర్న్హెమ్",
+   "అల్మేర్",
+   "ఆమ్స్టర్డ్యామ్",
+   "ఇన్స్కెడె",
+   "ఎండోవెన్",
+   "ఎస్-హెర్టోజేన్బోస్చ్",
+   "గ్రానిన్జేన్",
+   "జోయెటర్ మీర్",
+   "జ్వోల్లె",
+   "టిల్బుర్గ్",
+   "డెల్ఫ్ట్",
+   "డోడ్రెక్ట్",
+   "ది హాగ్",
+   "బ్రీడ",
+   "మాస్ట్రిచ్",
+   "రోటర్ డ్యామ్",
+   "లీయువార్డెన్",
+   "లైడెన్",
+   "హార్లీమ్"
+  ],
+  "tg": [
+   "Амстердам",
+   "Бредо",
+   "Вилояти Гронинген",
+   "Гаага",
+   "Делфт",
+   "Дордрехт",
+   "Лейден",
+   "Роттердам",
+   "Утрехт"
+  ],
+  "th": [
+   "ซูเทอร์เมร์",
+   "ซโวลเลอ",
+   "ดอร์เดรชท์",
+   "ติลบืร์ค",
+   "ปืร์เมอแร็นด์",
+   "มาสทริชท์",
+   "รอตเทอร์ดาม",
+   "วลาร์ดิงเงิน",
+   "สกีดาม",
+   "อัมสเตอร์ดัม",
+   "อัมสเติลเวน",
+   "อัลเมียร์",
+   "อาร์เนม",
+   "อาเพลโดร์น",
+   "ฮาร์เลม",
+   "ฮิลเวอร์ซัม",
+   "เซร์โทเคนบอส",
+   "เดลฟท์",
+   "เดอะเฮก",
+   "เบรดา",
+   "เลวาร์เดิน",
+   "เอ็นสเคอเด",
+   "เฮงเงโล",
+   "เฮลมอนด์",
+   "โกรนิงเกน",
+   "โรเซนดาล",
+   "ไลเดิน",
+   "ไอนด์โฮเวน"
+  ],
+  "ti": [
+   "ኣምስተርዳም"
+  ],
+  "tk": [
+   "Amsterdam"
+  ],
+  "tl": [
+   "Amsterdam",
+   "Breda",
+   "Eindhoven",
+   "Rotterdam",
+   "The Hague"
+  ],
+  "to": [
+   "Teni-haaki",
+   "ʻAmisetami"
+  ],
+  "tr": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Lahey",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "tt": [
+   "Алмере",
+   "Амстердам",
+   "Арнем",
+   "Бреда",
+   "Грониңен",
+   "Делфт",
+   "Дордрехт",
+   "Зволле",
+   "Зутермер",
+   "Лейден",
+   "Леуварден",
+   "Маастрихт",
+   "Пүрмеренд",
+   "Розендал",
+   "Роттердам",
+   "Тилбург",
+   "Эде",
+   "Эйндһовен",
+   "Энсхеде",
+   "Һааг",
+   "Һарлем",
+   "Һелмонд",
+   "Һертогенбос",
+   "Һеңело",
+   "Һилверсүм"
+  ],
+  "ug": [
+   "Arném",
+   "Rottérdam",
+   "Xagwé",
+   "ئامستېردام"
+  ],
+  "uk": [
+   "Алмере",
+   "Амстелвен",
+   "Амстердам",
+   "Апелдорн",
+   "Арнем",
+   "Бреда",
+   "Влардінген",
+   "Гаага",
+   "Гарлем",
+   "Гелмонд",
+   "Генґело",
+   "Гертогенбос",
+   "Гронінген",
+   "Гілверсум",
+   "Делфт",
+   "Дордрехт",
+   "Еде",
+   "Ейндговен",
+   "Енсхеде",
+   "Зволле",
+   "Зутермер",
+   "Лейден",
+   "Леуварден",
+   "Маастрихт",
+   "Пюрмеренд",
+   "Розендал",
+   "Роттердам",
+   "Східам",
+   "Тілбург"
+  ],
+  "ur": [
+   "ارنہم",
+   "المیرا",
+   "امستلوین",
+   "انسخدئے",
+   "اپیلدورن",
+   "ایمسٹرڈیم",
+   "اینتہوون",
+   "بریدا",
+   "خرونیگین",
+   "دوردریخت",
+   "راٹرڈیم",
+   "روسینڈال",
+   "زوترمیر",
+   "زوولے",
+   "سخیدام",
+   "سیرتوخنبوس",
+   "لائڈن",
+   "لییوواردین",
+   "ماستریخت",
+   "ولارڈنگن",
+   "ٹلبورگ",
+   "پرمرینڈ",
+   "ڈیلفٹ",
+   "ہارلیم",
+   "ہلورسم",
+   "ہیلمونڈ",
+   "ہینگیلو",
+   "ہیگ"
+  ],
+  "uz": [
+   "Amsterdam",
+   "Arnem",
+   "Eyndxoven",
+   "Gaaga",
+   "Garlem",
+   "Groningen",
+   "Leyden",
+   "Rotterdam"
+  ],
+  "vi": [
+   "'s-Hertogenbosch",
+   "Almere",
+   "Amstelveen",
+   "Amsterdam",
+   "Apeldoorn",
+   "Arnhem",
+   "Breda",
+   "Delft",
+   "Den Haag",
+   "Dordrecht",
+   "Eindhoven",
+   "Enschede",
+   "Groningen",
+   "Haarlem",
+   "Helmond",
+   "Hengelo",
+   "Hilversum",
+   "Leeuwarden",
+   "Leiden",
+   "Maastricht",
+   "Purmerend",
+   "Roosendaal",
+   "Rotterdam",
+   "Schiedam",
+   "Tilburg",
+   "Vlaardingen",
+   "Zoetermeer",
+   "Zwolle"
+  ],
+  "xh": [
+   "IAmsterdam"
+  ],
+  "yo": [
+   "Amsterdam",
+   "Tilburg"
+  ],
+  "zh": [
+   "乌得勒支",
+   "亨厄洛",
+   "代尔夫特",
+   "代爾夫特",
+   "兹沃勒",
+   "利瓦頓",
+   "吕伐登",
+   "哈倫",
+   "哈勒姆",
+   "埃因霍温",
+   "多德雷赫特",
+   "布雷达",
+   "布雷達",
+   "希尔弗瑟姆",
+   "希爾弗瑟姆",
+   "弗拉尔丁恩",
+   "弗拉爾丁恩",
+   "恩斯赫德",
+   "恩荷芬",
+   "斯希丹",
+   "斯海尔托亨博斯",
+   "斯海托亨博斯",
+   "格罗宁根",
+   "格羅寧根",
+   "海尔蒙德",
+   "海爾蒙德",
+   "海牙",
+   "皮尔默伦德",
+   "皮爾默倫德",
+   "祖特梅尔",
+   "祖特梅爾",
+   "罗森达尔",
+   "羅森達爾",
+   "莱顿",
+   "萊頓",
+   "蒂尔堡",
+   "蒂爾堡",
+   "赫爾蒙德",
+   "阿姆斯特丹",
+   "阿姆斯特尔芬",
+   "阿姆斯特爾芬",
+   "阿尔梅勒",
+   "阿爾梅勒",
+   "阿珀尔多伦",
+   "阿納姆",
+   "阿纳姆",
+   "阿陪爾頓",
+   "馬斯特里赫特",
+   "马斯特里赫特",
+   "鹿特丹"
+  ],
+  "zu": [
+   "Amstelveen",
+   "Dordrecht",
+   "I-Amsterdami",
+   "Rotterdam",
+   "Zwolle"
+  ]
+ },
+ "institution": {
+  "af": [
+   "State-Generaal van Nederland"
+  ],
+  "ar": [
+   "البنك المركزي الهولندي",
+   "المحكمة العليا الهولندية",
+   "برلمان هولندا",
+   "حكومة هولندا"
+  ],
+  "be": [
+   "Генеральныя Штаты Нідэрландаў"
+  ],
+  "bg": [
+   "Генерални щати на Холандия"
+  ],
+  "ca": [
+   "Banc dels Països Baixos",
+   "Estats Generals dels Països Baixos",
+   "Govern dels Països Baixos",
+   "Tribunal Suprem dels Països Baixos"
+  ],
+  "cs": [
+   "Generální stavy",
+   "Nizozemská banka",
+   "Vláda Nizozemska"
+  ],
+  "cy": [
+   "Llywodraeth yr Iseldiroedd",
+   "Senedd y Staten-Generaal"
+  ],
+  "da": [
+   "De Nederlandsche Bank",
+   "Generalstaterne",
+   "Hollands regering"
+  ],
+  "de": [
+   "De Nederlandsche Bank",
+   "Generalstaaten",
+   "Hoher Rat der Niederlande",
+   "Regierung der Niederlande"
+  ],
+  "el": [
+   "Κυβέρνηση της Ολλανδίας"
+  ],
+  "en": [
+   "De Nederlandsche Bank",
+   "Government of the Netherlands",
+   "States General",
+   "Supreme Court of the Netherlands"
+  ],
+  "eo": [
+   "Alta Kortumo de Nederlando",
+   "La Nederlanda Banko",
+   "nederlanda registaro",
+   "Ĝeneralaj Statoj de la Reĝlando Nederlando"
+  ],
+  "es": [
+   "Banco de los Países Bajos",
+   "Corte Suprema de los Países Bajos",
+   "Estados Generales",
+   "Gobierno de los Países Bajos"
+  ],
+  "et": [
+   "Hollandi parlament"
+  ],
+  "eu": [
+   "Herbehereetako Estatu Orokorrak",
+   "Herbeheretako Auzitegi Gorena"
+  ],
+  "fa": [
+   "دیوان عالی هلند",
+   "پارلمان هلند"
+  ],
+  "fi": [
+   "Alankomaiden korkein oikeus",
+   "Alankomaiden parlamentti",
+   "De Nederlandsche Bank"
+  ],
+  "fr": [
+   "Banque des Pays-Bas",
+   "Cour suprême des Pays-Bas",
+   "gouvernement des Pays-Bas",
+   "États généraux des Pays-Bas"
+  ],
+  "ga": [
+   "Cúirt Uachtarach na hÍsiltíre",
+   "De Nederlandsche Bank",
+   "Rialtas na hÍsiltíre"
+  ],
+  "gl": [
+   "Estados Xerais dos Países Baixos",
+   "Goberno dos Países Baixos",
+   "Tribunal Supremo dos Países Baixos"
+  ],
+  "he": [
+   "בית המשפט העליון של הולנד",
+   "דה נדרלנדשה בנק",
+   "הפרלמנט של הולנד",
+   "ממשלת הולנד"
+  ],
+  "hu": [
+   "De Nederlandsche Bank",
+   "Staten-Generaal"
+  ],
+  "hy": [
+   "Նիդերլանդների բանկ"
+  ],
+  "id": [
+   "De Nederlandsche Bank",
+   "Dewan Negara Belanda",
+   "Mahkamah Agung Belanda"
+  ],
+  "it": [
+   "Banca dei Paesi Bassi",
+   "Stati Generali dei Paesi Bassi"
+  ],
+  "ja": [
+   "オランダ最高裁判所",
+   "オランダ銀行",
+   "スターテン・ヘネラール"
+  ],
+  "ko": [
+   "네덜란드 은행",
+   "네덜란드 의회",
+   "네덜란드 최고재판소"
+  ],
+  "lb": [
+   "De Nederlandsche Bank"
+  ],
+  "mk": [
+   "Собрание на Холандија",
+   "Холандска банка"
+  ],
+  "ms": [
+   "Jendral-Negara Belanda"
+  ],
+  "nb": [
+   "Generalstatene",
+   "Nederlands bank",
+   "Nederlands høyesterett"
+  ],
+  "nl": [
+   "De Nederlandsche Bank",
+   "Hoge Raad der Nederlanden",
+   "Nederlandse regering",
+   "Staten-Generaal"
+  ],
+  "pl": [
+   "Bank Holenderski",
+   "Stany Generalne",
+   "Sąd Najwyższy (Holandia)"
+  ],
+  "pt": [
+   "De Nederlandsche Bank",
+   "Estados Gerais dos Países Baixos",
+   "Governo dos Países Baixos"
+  ],
+  "ro": [
+   "Banca Olandeză",
+   "Curtea Supremă a Olandei",
+   "Guvernul Țărilor de Jos",
+   "Stările Generale ale Țărilor de Jos"
+  ],
+  "ru": [
+   "Верховный суд Нидерландов",
+   "Генеральные штаты",
+   "Нидерландский банк",
+   "правительство Нидерландов"
+  ],
+  "sk": [
+   "Holandská banka"
+  ],
+  "sl": [
+   "De Nederlandsche Bank",
+   "Generalni stanovi",
+   "Vlada Nizozemske"
+  ],
+  "sr": [
+   "Банка Холандије",
+   "Врховни суд Холандије",
+   "Сталешке скупштине Низоземља"
+  ],
+  "sv": [
+   "De Nederlandsche Bank",
+   "Generalstaterna"
+  ],
+  "ta": [
+   "நெதர்லாந்து வங்கி"
+  ],
+  "tr": [
+   "Hollanda Bankası",
+   "Hollanda Meclisi"
+  ],
+  "tt": [
+   "Нидерланд банкы",
+   "Нидерланд генераль штатлары",
+   "Нидерланд хөкүмәте",
+   "Нидерланд югары мәхкәмәсе"
+  ],
+  "uk": [
+   "Верховний Суд Нідерландів",
+   "Генеральні штати",
+   "Нідерландський банк"
+  ],
+  "uz": [
+   "Niderlandiya banki"
+  ],
+  "vi": [
+   "Ngân hàng Hà Lan",
+   "Quốc hội Hà Lan",
+   "Tòa án tối cao Hà Lan"
+  ],
+  "zh": [
+   "荷兰中央银行",
+   "荷兰最高法院",
+   "荷蘭國會",
+   "荷蘭政府",
+   "荷蘭最高法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Rob Jetten",
+   "Willem-Alexander, Prins van Oranje"
+  ],
+  "ar": [
+   "روب يتن",
+   "فيليم ألكسندر"
+  ],
+  "az": [
+   "Rob Jetten",
+   "Villem-Aleksandr"
+  ],
+  "be": [
+   "Вілем-Аляксандр",
+   "Роб Етэн"
+  ],
+  "bg": [
+   "Вилем-Александър Орански",
+   "Роб Йетен"
+  ],
+  "bn": [
+   "উইলেম আলেকজান্ডার",
+   "রব জেটেন"
+  ],
+  "bs": [
+   "Willem-Alexander, kralj Holandije"
+  ],
+  "ca": [
+   "Guillem Alexandre dels Països Baixos",
+   "Rob Jetten"
+  ],
+  "ckb": [
+   "ویلیەم ئەلێکساندەر",
+   "ڕۆپ یێتە"
+  ],
+  "cs": [
+   "Rob Jetten",
+   "Vilém-Alexandr Nizozemský"
+  ],
+  "cy": [
+   "Willem-Alexander, brenin yr Iseldiroedd"
+  ],
+  "da": [
+   "Rob Jetten",
+   "Willem-Alexander af Nederlandene"
+  ],
+  "de": [
+   "Rob Jetten",
+   "Willem-Alexander"
+  ],
+  "el": [
+   "Γουλιέλμος Αλέξανδρος της Ολλανδίας",
+   "Ροπ Γέτεν"
+  ],
+  "en": [
+   "Rob Jetten",
+   "William Alexander of the Netherlands"
+  ],
+  "eo": [
+   "Rob Jetten",
+   "Vilhelmo-Aleksandro"
+  ],
+  "es": [
+   "Guillermo Alejandro de los Países Bajos",
+   "Rob Jetten"
+  ],
+  "et": [
+   "Rob Jetten",
+   "Willem-Alexander"
+  ],
+  "eu": [
+   "Gilen Alexandro Herbehereetakoa",
+   "Rob Jetten"
+  ],
+  "fa": [
+   "رب یتن",
+   "ویلم الکساندر"
+  ],
+  "fi": [
+   "Rob Jetten",
+   "Willem-Alexander"
+  ],
+  "fo": [
+   "Willem-Alexander"
+  ],
+  "fr": [
+   "Rob Jetten",
+   "Willem-Alexander des Pays-Bas"
+  ],
+  "ga": [
+   "Willem-Alexander na hÍsiltíre"
+  ],
+  "gl": [
+   "Guillerme Alexandre de Orange-Nassau",
+   "Rob Jetten"
+  ],
+  "he": [
+   "וילם-אלכסנדר",
+   "רוב יטן"
+  ],
+  "hi": [
+   "रॉब जेटन",
+   "विलम आलेक्सांडर, नीदरलैंड के राजा"
+  ],
+  "hr": [
+   "Willem - Alexander, princ od Oranje-Nassaua"
+  ],
+  "hu": [
+   "Rob Jetten",
+   "Vilmos Sándor holland király"
+  ],
+  "hy": [
+   "Ռոբ Յետտեն",
+   "Վիլեմ Ալեքսանդր"
+  ],
+  "id": [
+   "Rob Jetten",
+   "Willem-Alexander dari Belanda"
+  ],
+  "is": [
+   "Rob Jetten",
+   "Vilhjálmur Alexander Hollandsprins"
+  ],
+  "it": [
+   "Guglielmo Alessandro dei Paesi Bassi",
+   "Rob Jetten"
+  ],
+  "ja": [
+   "ウィレム＝アレクサンダー",
+   "ロブ・イェッテン"
+  ],
+  "ka": [
+   "ვილემ-ალექსანდერი"
+  ],
+  "ko": [
+   "롭 예턴",
+   "빌럼알렉산더르"
+  ],
+  "ku": [
+   "Willem-Alexander"
+  ],
+  "lb": [
+   "Rob Jetten",
+   "Willem-Alexander vun Holland"
+  ],
+  "lt": [
+   "Willem-Alexander"
+  ],
+  "lv": [
+   "Rob Jetten",
+   "Vilems Aleksandrs"
+  ],
+  "mk": [
+   "Роб Јетен"
+  ],
+  "ml": [
+   "നെതർലാന്റ്സിലെ വില്ലം-അലക്സാണ്ടർ"
+  ],
+  "ms": [
+   "Willem-Alexander dari Belanda"
+  ],
+  "nb": [
+   "Rob Jetten",
+   "Willem-Alexander av Nederland"
+  ],
+  "ne": [
+   "विलियम अलेक्जेन्डर"
+  ],
+  "nl": [
+   "Rob Jetten",
+   "Willem-Alexander der Nederlanden"
+  ],
+  "pl": [
+   "Rob Jetten",
+   "Wilhelm Aleksander"
+  ],
+  "pt": [
+   "Guilherme Alexandre dos Países Baixos",
+   "Rob Jetten"
+  ],
+  "ro": [
+   "Rob Jetten",
+   "Willem-Alexander al Țărilor de Jos"
+  ],
+  "ru": [
+   "Виллем-Александр",
+   "Роб Йеттен"
+  ],
+  "sk": [
+   "Rob Jetten",
+   "Willem-Alexander Holandský"
+  ],
+  "sl": [
+   "Rob Jetten",
+   "Viljem-Aleksander Nizozemski"
+  ],
+  "sq": [
+   "Rob Jetten",
+   "Willem-Alexander of the Netherlands"
+  ],
+  "sr": [
+   "Вилем-Александер од Холандије",
+   "Роб Јетен"
+  ],
+  "sv": [
+   "Rob Jetten",
+   "Willem-Alexander av Nederländerna"
+  ],
+  "ta": [
+   "வில்லியம் அலெக்சாண்டர்"
+  ],
+  "tg": [
+   "Виллем-Александр"
+  ],
+  "th": [
+   "สมเด็จพระราชาธิบดีวิลเลม-อเล็กซานเดอร์แห่งเนเธอร์แลนด์",
+   "โรป แย็ตเติน"
+  ],
+  "tr": [
+   "Rob Jetten",
+   "Willem-Alexander"
+  ],
+  "tt": [
+   "Виллем-Александр"
+  ],
+  "uk": [
+   "Віллем-Олександр",
+   "Роб Єттен"
+  ],
+  "ur": [
+   "ولیم الیکساندر"
+  ],
+  "uz": [
+   "Willem-Alexander"
+  ],
+  "vi": [
+   "Rob Jetten",
+   "Willem-Alexander, Hoàng tử xứ Orange"
+  ],
+  "zh": [
+   "威廉-亚历山大",
+   "威廉-亞歷山大",
+   "罗布·耶滕"
+  ]
+ }
+}

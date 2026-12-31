@@ -1,0 +1,2669 @@
+{
+ "code": "CG",
+ "fiche": "Q971",
+ "nom": {
+  "af": [
+   "Republiek die Kongo"
+  ],
+  "am": [
+   "ኮንጎ ሪፐብሊክ"
+  ],
+  "ar": [
+   "جمهورية الكونغو"
+  ],
+  "az": [
+   "Konqo Respublikası"
+  ],
+  "be": [
+   "Рэспубліка Конга"
+  ],
+  "bg": [
+   "Република Конго"
+  ],
+  "bn": [
+   "কঙ্গো প্রজাতন্ত্র"
+  ],
+  "bo": [
+   "ཀོང་གོ་སྤྱི་མཐུན་རྒྱལ་ཁབ།"
+  ],
+  "bs": [
+   "Republika Kongo"
+  ],
+  "ca": [
+   "República del Congo"
+  ],
+  "ckb": [
+   "کۆماری کۆنگۆ"
+  ],
+  "cs": [
+   "Konžská republika"
+  ],
+  "cy": [
+   "Gweriniaeth y Congo"
+  ],
+  "da": [
+   "Republikken Congo"
+  ],
+  "de": [
+   "Republik Kongo"
+  ],
+  "dv": [
+   "ކޮންގޯ"
+  ],
+  "el": [
+   "Δημοκρατία του Κονγκό"
+  ],
+  "en": [
+   "Republic of the Congo"
+  ],
+  "eo": [
+   "Respubliko Kongo"
+  ],
+  "es": [
+   "Congo"
+  ],
+  "et": [
+   "Kongo Vabariik"
+  ],
+  "eu": [
+   "Kongoko Errepublika"
+  ],
+  "fa": [
+   "جمهوری کنگو"
+  ],
+  "fi": [
+   "Kongon tasavalta"
+  ],
+  "fo": [
+   "Kongo"
+  ],
+  "fr": [
+   "République du Congo"
+  ],
+  "ga": [
+   "Poblacht an Chongó"
+  ],
+  "gl": [
+   "República do Congo"
+  ],
+  "gn": [
+   "Tavakuairetã Kóngo"
+  ],
+  "gu": [
+   "રિપબ્લિક ઓફ ધ કોંગો"
+  ],
+  "ha": [
+   "Jamhuriyar Kwango"
+  ],
+  "he": [
+   "הרפובליקה של קונגו"
+  ],
+  "hi": [
+   "कांगो गणराज्य"
+  ],
+  "hr": [
+   "Republika Kongo"
+  ],
+  "ht": [
+   "Kongo"
+  ],
+  "hu": [
+   "Kongói Köztársaság"
+  ],
+  "hy": [
+   "Կոնգոյի Հանրապետություն"
+  ],
+  "id": [
+   "Republik Kongo"
+  ],
+  "ig": [
+   "Republic of the Congo"
+  ],
+  "is": [
+   "Vestur-Kongó"
+  ],
+  "it": [
+   "Repubblica del Congo"
+  ],
+  "ja": [
+   "コンゴ共和国"
+  ],
+  "ka": [
+   "კონგოს რესპუბლიკა"
+  ],
+  "kk": [
+   "Конго Республикасы"
+  ],
+  "km": [
+   "សាធារណរដ្ឋកុងហ្គោ"
+  ],
+  "kn": [
+   "ಕಾಂಗೋ ಗಣರಾಜ್ಯ"
+  ],
+  "ko": [
+   "콩고 공화국"
+  ],
+  "ku": [
+   "Komara Kongoyê"
+  ],
+  "ky": [
+   "Конго Республикасы"
+  ],
+  "lb": [
+   "Republik Kongo"
+  ],
+  "lo": [
+   "ສາທາລະນະລັດກົງໂກ"
+  ],
+  "lt": [
+   "Kongo Respublika"
+  ],
+  "lv": [
+   "Kongo Republika"
+  ],
+  "mg": [
+   "Repoblikan'i Kongo"
+  ],
+  "mi": [
+   "Kōngo"
+  ],
+  "mk": [
+   "Република Конго"
+  ],
+  "ml": [
+   "റിപ്പബ്ലിക്ക് ഓഫ് കോംഗോ"
+  ],
+  "mn": [
+   "Бүгд Найрамдах Конго Улс"
+  ],
+  "mr": [
+   "काँगोचे प्रजासत्ताक"
+  ],
+  "ms": [
+   "Republik Congo"
+  ],
+  "mt": [
+   "Kongo"
+  ],
+  "my": [
+   "ကွန်ဂိုသမ္မတနိုင်ငံ"
+  ],
+  "nb": [
+   "Republikken Kongo"
+  ],
+  "ne": [
+   "गणतन्त्र कङ्गो"
+  ],
+  "nl": [
+   "Congo-Brazzaville"
+  ],
+  "om": [
+   "Riippabiliika Koongoo"
+  ],
+  "pa": [
+   "ਕਾਂਗੋ ਗਣਰਾਜ"
+  ],
+  "pl": [
+   "Kongo"
+  ],
+  "ps": [
+   "کانګو جمهوريت"
+  ],
+  "pt": [
+   "República do Congo"
+  ],
+  "qu": [
+   "Kungu Republika"
+  ],
+  "ro": [
+   "Republica Congo"
+  ],
+  "ru": [
+   "Республика Конго"
+  ],
+  "rw": [
+   "Kongo"
+  ],
+  "sd": [
+   "جمهوريا ڪانگو"
+  ],
+  "si": [
+   "කොංගෝ ජනරජය"
+  ],
+  "sk": [
+   "Kongo-Brazzaville"
+  ],
+  "sl": [
+   "Zahodni Kongo"
+  ],
+  "sm": [
+   "Ripapelika o Congo"
+  ],
+  "sn": [
+   "Republic of the Congo"
+  ],
+  "so": [
+   "Jamhuuriyadda Kongo"
+  ],
+  "sq": [
+   "Republika e Kongos"
+  ],
+  "sr": [
+   "Република Конго"
+  ],
+  "st": [
+   "Rephabliki ya Kongo"
+  ],
+  "sv": [
+   "Kongo-Brazzaville"
+  ],
+  "sw": [
+   "Jamhuri ya Kongo"
+  ],
+  "ta": [
+   "கொங்கோ குடியரசு"
+  ],
+  "te": [
+   "కాంగో రిపబ్లిక్"
+  ],
+  "tg": [
+   "Ҷумҳӯрии Конго"
+  ],
+  "th": [
+   "สาธารณรัฐคองโก"
+  ],
+  "tk": [
+   "Kongo Respublikasy"
+  ],
+  "tl": [
+   "Republika ng Konggo"
+  ],
+  "tn": [
+   "Republic of the Congo"
+  ],
+  "tr": [
+   "Kongo"
+  ],
+  "tt": [
+   "Конго Республикасы"
+  ],
+  "ug": [
+   "كونگو جۇمھۇرىيىتى"
+  ],
+  "uk": [
+   "Республіка Конго"
+  ],
+  "ur": [
+   "جمہوریہ کانگو"
+  ],
+  "uz": [
+   "Kongo Respublikasi"
+  ],
+  "vi": [
+   "Cộng hòa Congo"
+  ],
+  "yo": [
+   "Orílẹ̀-èdè Olómìnira ilẹ̀ Kóngò"
+  ],
+  "zh": [
+   "刚果共和国",
+   "剛果共和國"
+  ],
+  "zu": [
+   "IRiphabliki weKongo"
+  ]
+ },
+ "variante": {
+  "bn": [
+   "কঙ্গো",
+   "কঙ্গো রিপাবলিক",
+   "কঙ্গো-ব্রাজাভিল"
+  ],
+  "ca": [
+   "Congo Brazzaville",
+   "Congo Francès",
+   "R. Congo",
+   "República Popular del Congo"
+  ],
+  "cs": [
+   "Kongo-Brazzaville"
+  ],
+  "cy": [
+   "Congo (Brazzaville)"
+  ],
+  "de": [
+   "Departements der Republik Kongo",
+   "Französisch-Kongo",
+   "Kongo",
+   "Kongo (Republik)",
+   "Kongo-Brazzaville"
+  ],
+  "en": [
+   "Congo (Brazzaville)",
+   "Congo Republic",
+   "Rep. Congo",
+   "Republic of Congo",
+   "Republique du Congo",
+   "République du Congo",
+   "cg"
+  ],
+  "eo": [
+   "Kongo (Brazavila)",
+   "Kongo Brazavila",
+   "Kongo-Brazavilo",
+   "Resp. Kongo"
+  ],
+  "es": [
+   "Congo Brazzaville",
+   "República del Congo"
+  ],
+  "fi": [
+   "Brazzavillen Kongo",
+   "Kongo-Brazzaville"
+  ],
+  "fr": [
+   "Congo Brazza",
+   "RC"
+  ],
+  "hu": [
+   "Kongó"
+  ],
+  "ja": [
+   "コンゴ・ブラザヴィル"
+  ],
+  "kn": [
+   "ಕಾಂಗೊ ಗಣರಾಜ್ಯ"
+  ],
+  "lv": [
+   "Kongo (Brazavila)",
+   "Kongo-Brazavila",
+   "🇨🇬"
+  ],
+  "mt": [
+   "Repubblika tal-Kongo"
+  ],
+  "nb": [
+   "Kongo-Brazzaville"
+  ],
+  "nl": [
+   "Congo (Brazzaville)",
+   "Republiek Congo"
+  ],
+  "pl": [
+   "Republika Konga"
+  ],
+  "pt": [
+   "Congo-Brazavile"
+  ],
+  "ru": [
+   "Конго",
+   "Конго-Браззавиль"
+  ],
+  "sk": [
+   "Konžská republika"
+  ],
+  "sl": [
+   "Republika Kongo"
+  ],
+  "sv": [
+   "Kongo",
+   "Republiken Kongo"
+  ],
+  "tt": [
+   "Конго Җөмһүрияте",
+   "Конго-Браззавиль"
+  ],
+  "uk": [
+   "Конго-Браззавіль"
+  ],
+  "vi": [
+   "Cộng hòa Dân chủ Congo"
+  ],
+  "zh": [
+   "刚果",
+   "刚果 (布)",
+   "刚果共和国",
+   "刚果（布）",
+   "布拉柴维尔刚果"
+  ],
+  "zu": [
+   "IKongo"
+  ]
+ },
+ "habitant": {
+  "bn": [
+   "কঙ্গোলীয়"
+  ],
+  "en": [
+   "Congolese"
+  ],
+  "eo": [
+   "Respublikkongano"
+  ],
+  "fr": [
+   "Congolais",
+   "Congolaise"
+  ],
+  "ga": [
+   "Congólach"
+  ],
+  "he": [
+   "קונגולזי",
+   "קונגולזית"
+  ],
+  "hu": [
+   "kongói"
+  ],
+  "it": [
+   "congolese (Repubblica del Congo)",
+   "congolesi (Repubblica del Congo)"
+  ],
+  "ro": [
+   "congolez",
+   "congolezi",
+   "congoleză"
+  ],
+  "zh": [
+   "刚果人"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Brazzaville"
+  ],
+  "am": [
+   "ብራዛቪል"
+  ],
+  "ar": [
+   "برازافيل"
+  ],
+  "az": [
+   "Brazzavil"
+  ],
+  "be": [
+   "Бразавіль"
+  ],
+  "bg": [
+   "Бразавил"
+  ],
+  "bn": [
+   "ব্রাজাভিল"
+  ],
+  "bo": [
+   "བ་ར་ཛ་བི་ལི།"
+  ],
+  "bs": [
+   "Brazzaville"
+  ],
+  "ca": [
+   "Brazzaville"
+  ],
+  "ckb": [
+   "برازاڤیل"
+  ],
+  "cs": [
+   "Brazzaville"
+  ],
+  "cy": [
+   "Brazzaville"
+  ],
+  "da": [
+   "Brazzaville"
+  ],
+  "de": [
+   "Brazzaville"
+  ],
+  "el": [
+   "Μπραζαβίλ"
+  ],
+  "en": [
+   "Brazzaville"
+  ],
+  "eo": [
+   "Brazavilo"
+  ],
+  "es": [
+   "Brazzaville"
+  ],
+  "et": [
+   "Brazzaville"
+  ],
+  "eu": [
+   "Brazzaville"
+  ],
+  "fa": [
+   "برازاویل"
+  ],
+  "fi": [
+   "Brazzaville"
+  ],
+  "fr": [
+   "Brazzaville"
+  ],
+  "ga": [
+   "Brazzaville"
+  ],
+  "gl": [
+   "Brazzaville"
+  ],
+  "gn": [
+   "Brazzaville"
+  ],
+  "gu": [
+   "બ્રાઝાવિલ"
+  ],
+  "ha": [
+   "Brazzaville"
+  ],
+  "he": [
+   "ברזוויל"
+  ],
+  "hi": [
+   "ब्राजाविल"
+  ],
+  "hr": [
+   "Brazzaville"
+  ],
+  "ht": [
+   "Brazavil"
+  ],
+  "hu": [
+   "Brazzaville"
+  ],
+  "hy": [
+   "Բրազավիլ"
+  ],
+  "id": [
+   "Brazzaville"
+  ],
+  "is": [
+   "Brazzaville"
+  ],
+  "it": [
+   "Brazzaville"
+  ],
+  "ja": [
+   "ブラザヴィル"
+  ],
+  "ka": [
+   "ბრაზავილი"
+  ],
+  "kk": [
+   "Браззавиль"
+  ],
+  "km": [
+   "ប្រាហ្សាវីល"
+  ],
+  "kn": [
+   "ಬ್ರೆಜಾವಿಲ್ಲೆ"
+  ],
+  "ko": [
+   "브라자빌"
+  ],
+  "ku": [
+   "Brazzaville"
+  ],
+  "ky": [
+   "Браззавиль"
+  ],
+  "lb": [
+   "Brazzaville"
+  ],
+  "lt": [
+   "Brazavilis"
+  ],
+  "lv": [
+   "Brazavila"
+  ],
+  "mg": [
+   "Brazzavile"
+  ],
+  "mk": [
+   "Бразавил"
+  ],
+  "ml": [
+   "ബ്രാസവില്ലെ"
+  ],
+  "mn": [
+   "Браззавиль"
+  ],
+  "mr": [
+   "ब्राझाव्हिल"
+  ],
+  "ms": [
+   "Brazzaville"
+  ],
+  "my": [
+   "ဘရာဇာဗီးလ်မြို့"
+  ],
+  "nb": [
+   "Brazzaville"
+  ],
+  "nl": [
+   "Brazzaville"
+  ],
+  "pa": [
+   "ਬ੍ਰਾਜ਼ਾਵਿਲ"
+  ],
+  "pl": [
+   "Brazzaville"
+  ],
+  "ps": [
+   "برازاویل"
+  ],
+  "pt": [
+   "Brazavile"
+  ],
+  "qu": [
+   "Brazzaville"
+  ],
+  "ro": [
+   "Brazzaville"
+  ],
+  "ru": [
+   "Браззавиль"
+  ],
+  "rw": [
+   "Brazzaville"
+  ],
+  "sd": [
+   "برازاويل"
+  ],
+  "si": [
+   "බ්‍රසවිලි"
+  ],
+  "sk": [
+   "Brazzaville"
+  ],
+  "sl": [
+   "Brazzaville"
+  ],
+  "sn": [
+   "Brazzaville"
+  ],
+  "so": [
+   "Barasafille"
+  ],
+  "sq": [
+   "Brazzaville"
+  ],
+  "sr": [
+   "Бразавил"
+  ],
+  "sv": [
+   "Brazzaville"
+  ],
+  "sw": [
+   "Brazzaville"
+  ],
+  "ta": [
+   "பிராசவில்லி"
+  ],
+  "te": [
+   "బ్రేజావిల్లె"
+  ],
+  "tg": [
+   "Браззавил"
+  ],
+  "th": [
+   "บราซาวีล"
+  ],
+  "tl": [
+   "Brazzaville"
+  ],
+  "tr": [
+   "Brazzaville"
+  ],
+  "uk": [
+   "Браззавіль"
+  ],
+  "ur": [
+   "برازاویلے"
+  ],
+  "uz": [
+   "Brazzavil"
+  ],
+  "vi": [
+   "Brazzaville"
+  ],
+  "xh": [
+   "IBrazzaville"
+  ],
+  "yo": [
+   "Brazzaville"
+  ],
+  "zh": [
+   "布拉柴維爾",
+   "布拉柴维尔"
+  ],
+  "zu": [
+   "i-Brazzaville"
+  ]
+ },
+ "region": {
+  "af": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "am": [
+   "ብራዛቪል"
+  ],
+  "ar": [
+   "أدارة كوفيت-كويست",
+   "إدارة بلاتيوكس",
+   "إدارة بول",
+   "إدارة بوينزا",
+   "إدارة سانغا",
+   "إدارة كوفيت",
+   "إدارة كويلو",
+   "إدارة ليكوالا",
+   "إدارة ليكومو",
+   "إدارة نياري",
+   "برازافيل",
+   "بوانت-نوار"
+  ],
+  "az": [
+   "Brazzavil",
+   "Küvet departamenti",
+   "Point-Noyr",
+   "Pul departamenti"
+  ],
+  "be": [
+   "Бразавіль",
+   "Пуэнт-Нуар"
+  ],
+  "bg": [
+   "Бразавил",
+   "Буенза",
+   "Куилу",
+   "Кювет",
+   "Кювет Уест",
+   "Лекуму",
+   "Ликуала",
+   "Ниари",
+   "Плато",
+   "Поант Ноар",
+   "Пол",
+   "Санга"
+  ],
+  "bn": [
+   "কুইলু বিভাগ",
+   "কুবেতে বিভাগ",
+   "নিয়ারি বিভাগ",
+   "পুল বিভাগ",
+   "পোয়াঁত-নোয়ার",
+   "প্লেটুক্স বিভাগ",
+   "বুয়েঞ্জা বিভাগ",
+   "ব্রাজাভিল",
+   "লিকুউলা বিভাগ",
+   "লেকুমৌ বিভাগ",
+   "সাংহা বিভাগ"
+  ],
+  "bo": [
+   "བ་ར་ཛ་བི་ལི།"
+  ],
+  "bs": [
+   "Brazzaville"
+  ],
+  "ca": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette",
+   "Likouala",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "ckb": [
+   "برازاڤیل"
+  ],
+  "cs": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "cy": [
+   "Brazzaville"
+  ],
+  "da": [
+   "Bouenza Department",
+   "Brazzaville",
+   "Cuvette Department",
+   "Cuvette-Ouest Department",
+   "Kouilou Department",
+   "Lekoumou Department",
+   "Likouala Department",
+   "Niari Department",
+   "Plateaux Department",
+   "Pointe-Noire",
+   "Pool Department",
+   "Sangha Department"
+  ],
+  "de": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "el": [
+   "Κουιλού",
+   "Κυβέτ",
+   "Κυβέτ-Ουέστ",
+   "Λεκουμού",
+   "Λικουαλά",
+   "Μπουενζά",
+   "Μπραζαβίλ",
+   "Νιαρί",
+   "Πλατώ",
+   "Πουέντ-Νουάρ",
+   "Πουλ",
+   "Σανγκά"
+  ],
+  "en": [
+   "Bouenza Department",
+   "Brazzaville",
+   "Congo-Oubangui Department",
+   "Cuvette Department",
+   "Cuvette-Ouest Department",
+   "Djoué-Léfini Department",
+   "Kouilou Department",
+   "Likouala Department",
+   "Lékoumou Department",
+   "Niari Department",
+   "Nkéni-Alima Department",
+   "Plateaux Department",
+   "Pointe-Noire",
+   "Pool Department",
+   "Sangha Department"
+  ],
+  "eo": [
+   "Bouenza",
+   "Brazavilo",
+   "Cuvette",
+   "Cuvette okcidenta",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "es": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette-Oeste",
+   "Departamento de Cuvette",
+   "Departamento de Pool",
+   "Departamento de Sangha",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Plateaux",
+   "Pointe-Noire"
+  ],
+  "et": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "eu": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "fa": [
+   "بخش بوئنزا",
+   "بخش لکومو",
+   "بخش نیاری",
+   "بخش پول",
+   "بخش کووت",
+   "بخش کووت اوست",
+   "بخش کویلو",
+   "برازاویل",
+   "لیکوالا",
+   "ناحیه سنگا",
+   "ناحیه پلاتیوکس (جمهوری کنگو)",
+   "پوینته نویر"
+  ],
+  "fi": [
+   "Bouenzan departmentti",
+   "Brazzaville",
+   "Cuvette-Ouestn departmentti",
+   "Cuvetten departmentti",
+   "Kouiloun depatermentti",
+   "Likouala",
+   "Lékoumoun departmentti",
+   "Niarin hallintoalue",
+   "Plateauxin departmentti",
+   "Pointe-Noire",
+   "Poolin departmentti",
+   "Sangha"
+  ],
+  "fr": [
+   "Bouenza",
+   "Brazzaville",
+   "Congo-Oubangui",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Djoué-Léfini",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Nkéni-Alima",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "département de la Sangha"
+  ],
+  "ga": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "gl": [
+   "Brazzaville",
+   "Departamento de Bouenza",
+   "Departamento de Cuvette",
+   "Departamento de Cuvette-Ouest",
+   "Departamento de Kouilou",
+   "Departamento de Likouala",
+   "Departamento de Lékoumou",
+   "Departamento de Niari",
+   "Departamento de Plateaux",
+   "Departamento de Pool",
+   "Departamento de Sangha",
+   "Pointe-Noire"
+  ],
+  "gn": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "gu": [
+   "કુવેટ- ક્પશ્ચિમ વિભાગ",
+   "કૌઇલૌ વિભાગ",
+   "ક્યુવેટ વિભાગ",
+   "નિઆરી વિભાગ",
+   "પૂલ વિભાગ",
+   "પોઇન્ટ-નોઇર",
+   "પ્લેટોક્સ વિભાગ",
+   "બોઉંએન્ઝા વિભાગ",
+   "બ્રાઝાવિલ",
+   "લિકૌલા વિભાગ",
+   "લેકૌમો વિભાગ",
+   "સાંઘા વિભાગ"
+  ],
+  "ha": [
+   "Brazzaville",
+   "Pointe-Noire",
+   "Sashen Pool"
+  ],
+  "he": [
+   "ברזוויל",
+   "פואנט נואר",
+   "קובט מערב"
+  ],
+  "hi": [
+   "कुइलू विभाग",
+   "कुवेटे-आउस्ट विभाग",
+   "क्यूवेट विभाग",
+   "नियारी विभाग",
+   "पूल विभाग",
+   "पॉइंट - नुआ",
+   "प्लेटो विभाग",
+   "बुएँज़ा विभाग",
+   "ब्राजाविल",
+   "लिकूमू विभाग",
+   "लिकौला विभाग",
+   "संघ विभाग"
+  ],
+  "hr": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "ht": [
+   "Brazavil"
+  ],
+  "hu": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "hy": [
+   "Բրազավիլ",
+   "Պուեն Նուար"
+  ],
+  "id": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette-Ouest",
+   "Kouilou",
+   "Likouala Department",
+   "Lékoumou",
+   "Niari Department",
+   "Plateaux Department",
+   "Pointe-Noire",
+   "Pool Department",
+   "Sangha Department",
+   "Wilayah Cuvette"
+  ],
+  "is": [
+   "Brazzaville"
+  ],
+  "it": [
+   "Brazzaville",
+   "Dipartimento degli Altopiani",
+   "Dipartimento di Bouenza",
+   "Dipartimento di Cuvette",
+   "Dipartimento di Cuvette-Ovest",
+   "Dipartimento di Kouilou",
+   "Dipartimento di Likouala",
+   "Dipartimento di Lékoumou",
+   "Dipartimento di Niari",
+   "Dipartimento di Pool",
+   "Dipartimento di Sangha",
+   "Pointe-Noire"
+  ],
+  "ja": [
+   "キュヴェト地方",
+   "クイル地方",
+   "サンガ地方",
+   "ニアリ地方",
+   "ブエンザ地方",
+   "ブラザヴィル",
+   "プラトー地方",
+   "プール地方",
+   "ポワントノワール",
+   "リクアラ地方",
+   "レクム地方",
+   "西キュヴェト地方"
+  ],
+  "ka": [
+   "ბრაზავილი",
+   "ბუენზის დეპარტამენტი",
+   "დასავლეთ კიუვეტის დეპარტამენტი",
+   "კიუვეტის დეპარტამენტი",
+   "კუილუს დეპარტამენტი",
+   "ლეკუმუს დეპარტამენტი",
+   "ლიკუალის დეპარტამენტი",
+   "ნიარის დეპარტამენტი",
+   "პლატოს დეპარტამენტი",
+   "პოოლის დეპარტამენტი",
+   "პუენტ-ნუარი",
+   "სანგის დეპარტამენტი"
+  ],
+  "kk": [
+   "Браззавиль",
+   "Пуэнт-Нуар"
+  ],
+  "km": [
+   "ប្រាហ្សាវីល"
+  ],
+  "kn": [
+   "ಕುವೆಟ್ಟೆ ಇಲಾಖೆ",
+   "ಕೌಯಿಲೊ ಇಲಾಖೆ",
+   "ಕ್ವೆವೆಟ್-ಔಯೆಸ್ಟ್ ಇಲಾಖೆ",
+   "ನಿಯಾರಿ ಇಲಾಖೆ",
+   "ಪಾಯಿಂಟ್-ನೊಯಿರ್",
+   "ಪೂಲ್ ಡಿಪಾರ್ಟ್ಮೆಂಟ್",
+   "ಪ್ಲೇಟೆಕ್ಸ್ ಡಿಪಾರ್ಟ್ಮೆಂಟ್",
+   "ಬೋವೆಂಜ ಇಲಾಖೆ",
+   "ಬ್ರೆಜಾವಿಲ್ಲೆ",
+   "ಲಿಕುವಾಲಾ ಇಲಾಖೆ",
+   "ಲೆಕೌಮ ಇಲಾಖೆ",
+   "ಸಂಘ ಇಲಾಖೆ"
+  ],
+  "ko": [
+   "니아리주",
+   "레쿠무주",
+   "리쿠알라주",
+   "부엔자주",
+   "브라자빌",
+   "상가주",
+   "쿠일루주",
+   "퀴베트우에스트주",
+   "퀴베트주",
+   "푸앵트누아르",
+   "풀주",
+   "플라토주"
+  ],
+  "ku": [
+   "Brazzaville"
+  ],
+  "ky": [
+   "Браззавиль",
+   "Пуэнт-Нуар"
+  ],
+  "lb": [
+   "Brazzaville"
+  ],
+  "lt": [
+   "Baseino regionas",
+   "Brazavilis",
+   "Buenzos regionas",
+   "Kuvetės regionas",
+   "Kvilu regionas",
+   "Lekumu regionas",
+   "Likualos regionas",
+   "Niario regionas",
+   "Plato regionas",
+   "Puent Nuaras",
+   "Sangos regionas",
+   "Vakarų Kuvetės regionas"
+  ],
+  "lv": [
+   "Brazavila",
+   "Buenzas departaments",
+   "Kivetas departaments",
+   "Kuilu departaments",
+   "Lekumu novads",
+   "Likvalas departaments",
+   "Niari departaments",
+   "Plato departaments",
+   "Puentnara",
+   "Pulas departaments",
+   "Rietumkivetas departaments",
+   "Sangas departaments"
+  ],
+  "mg": [
+   "Brazzavile",
+   "Pointe-Noire"
+  ],
+  "mk": [
+   "Бразавил"
+  ],
+  "ml": [
+   "ബ്രാസവില്ലെ"
+  ],
+  "mn": [
+   "Браззавиль"
+  ],
+  "mr": [
+   "कौइलोऊ विभाग",
+   "क्युव्हेट विभाग",
+   "क्युव्हेटी-ऑस्ट विभाग",
+   "नियारी विभाग",
+   "पूल विभाग",
+   "पॉइंट-नॉयर",
+   "प्लेटोक्स विभाग",
+   "बॉऊएन्झा विभाग",
+   "ब्राझाव्हिल",
+   "लिकौला विभाग",
+   "लेकौमुऊ विभाग",
+   "संघ विभाग"
+  ],
+  "ms": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette-Ouest Department",
+   "Jabatan Lekoumou",
+   "Kouilou Department",
+   "Likouala Department",
+   "Niari Department",
+   "Plateaux Department",
+   "Pointe-Noire",
+   "Pool Department",
+   "Sangha Department",
+   "Wilayah Cuvette"
+  ],
+  "mt": [
+   "Pointe-Noire"
+  ],
+  "my": [
+   "ဘရာဇာဗီးလ်မြို့"
+  ],
+  "nb": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "nl": [
+   "Bouenza",
+   "Brazzaville",
+   "Congo-Oubangui",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Djoué-Léfini",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Nkéni-Alima",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "pa": [
+   "ਬ੍ਰਾਜ਼ਾਵਿਲ"
+  ],
+  "pl": [
+   "Brazzaville",
+   "Departament Bouenza",
+   "Departament Cuvette",
+   "Departament Cuvette-Ouest",
+   "Departament Kouilou",
+   "Departament Likouala",
+   "Departament Lékoumou",
+   "Departament Niari",
+   "Departament Plateaux",
+   "Departament Pool",
+   "Departament Sangha",
+   "Pointe-Noire"
+  ],
+  "ps": [
+   "برازاویل"
+  ],
+  "pt": [
+   "Bouenza",
+   "Brazavile",
+   "Congo-Oubangui",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Djoué-Léfini",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Nkéni-Alima",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "qu": [
+   "Brazzaville"
+  ],
+  "ro": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Departamentul Lékoumou",
+   "Departamentul Plateaux, Republica Congo",
+   "Departamentul Pool",
+   "Kouilou",
+   "Likouala",
+   "Niari",
+   "Pointe-Noire",
+   "Sangha"
+  ],
+  "ru": [
+   "Браззавиль",
+   "Буэнза",
+   "Западный Кювет",
+   "Куилу",
+   "Кювет",
+   "Лекуму",
+   "Ликуала",
+   "Ниари",
+   "Плато",
+   "Пул",
+   "Пуэнт-Нуар",
+   "Санга"
+  ],
+  "rw": [
+   "Brazzaville"
+  ],
+  "sd": [
+   "برازاويل"
+  ],
+  "si": [
+   "කුවෙට්ටේ දෙපාර්තමේන්තුව",
+   "කුවෙටේ-අවුස්ට් දෙපාර්තමේන්තුව",
+   "කොයිලු දෙපාර්තමේන්තුව",
+   "නියාරි දෙපාර්තමේන්තුව",
+   "ප්ලටේඋක්ස්‌ දෙපාර්තමේන්තුව",
+   "පූල් දිස්ත්‍රික්කය",
+   "පොයින්ටේ නොයිර්",
+   "බ්‍රසවිලි",
+   "බෝඑන්සා දෙපාර්තමේන්තුව",
+   "ලිකොඅලා දෙපාර්තමේන්තුව",
+   "ලෙකෞමෞ දෙපාර්තමේන්තුව",
+   "සැන්ගා දෙපාර්තමේන්තුව"
+  ],
+  "sk": [
+   "Brazzaville"
+  ],
+  "sl": [
+   "Brazzaville",
+   "Niari",
+   "Pointe-Noire"
+  ],
+  "sn": [
+   "Brazzaville"
+  ],
+  "so": [
+   "Barasafille",
+   "Pointe-Noire",
+   "Waaxda Pool"
+  ],
+  "sq": [
+   "Brazzaville"
+  ],
+  "sr": [
+   "Бразавил",
+   "Поант Ноар"
+  ],
+  "sv": [
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette",
+   "Cuvette-Ouest",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Plateaux (departement i Kongo-Brazzaville)",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "sw": [
+   "Brazzaville",
+   "Mkoa wa Niari",
+   "Pointe-Noire"
+  ],
+  "ta": [
+   "கோயிலூ துறை",
+   "சங்க துறை",
+   "சுவேட்டே -ஆயுஸ்ட் துறை",
+   "சுவேட்டே துறை",
+   "நீஅறி துறை",
+   "பாயிண்டே-நோயிரே",
+   "பிராசவில்லி",
+   "பிலடீஸ் துறை",
+   "பூல் துறை",
+   "போன்ஜா துறை",
+   "லிகோலா துறை",
+   "லெகோமோஉ துறை"
+  ],
+  "te": [
+   "కవెట్-క్వెస్ట్ డిపార్ట్మెంట్",
+   "కువెట్ డిపార్ట్మెంట్",
+   "కోయిలోవ్ డిపార్ట్మెంట్",
+   "నియారి డిపార్ట్మెంట్",
+   "పాయింట్-నోయిర్",
+   "పూల్ డిపార్ట్మెంట్",
+   "ప్లాటూక్స్ డిపార్ట్మెంట్",
+   "బోయెంజా డిపార్ట్మెంట్",
+   "బ్రేజావిల్లె",
+   "లికువాలా డిపార్ట్మెంట్",
+   "లెకోమూ డిపార్ట్మెంట్",
+   "సంఘా డిపార్ట్మెంట్"
+  ],
+  "tg": [
+   "Браззавил",
+   "Вилояти Боуенза",
+   "Вилояти Коуилоу",
+   "Вилояти Куветте",
+   "Вилояти Лекоумоу",
+   "Вилояти Ликоуала",
+   "Вилояти Ниари",
+   "Вилояти Платеау",
+   "Вилояти Поол",
+   "Вилояти Санға",
+   "Вилояти Шақри Куветте",
+   "Пуэнт-Нуар"
+  ],
+  "th": [
+   "จังหวัดกูว์แวตูแอ็สต์",
+   "จังหวัดปลาโต",
+   "ซังกา",
+   "นียารี",
+   "บราซาวีล",
+   "บูอองซา",
+   "ปวงต์-นัวร์",
+   "ลีกูอาลา",
+   "เขตกูแวต",
+   "เขตพลู",
+   "เมืองคูลุย",
+   "เมืองเลกูมู"
+  ],
+  "tl": [
+   "Brazzaville"
+  ],
+  "tr": [
+   "Batı Cuvette",
+   "Bouenza",
+   "Brazzaville",
+   "Cuvette",
+   "Kouilou",
+   "Likouala",
+   "Lékoumou",
+   "Niari",
+   "Plateaux",
+   "Pointe-Noire",
+   "Pool",
+   "Sangha"
+  ],
+  "tt": [
+   "Куилу департаменты",
+   "Көнбатыш Кювет",
+   "Пул департаменты"
+  ],
+  "uk": [
+   "Браззавіль",
+   "Куілу",
+   "Лекуму",
+   "Ніарі",
+   "Пуент-Нуар",
+   "Пул",
+   "Регіон Буенза",
+   "Регіон Західний Кювет",
+   "Регіон Кувет",
+   "Регіон Лікуала",
+   "Регіон Плато",
+   "Регіон Санга"
+  ],
+  "ur": [
+   "بؤینزا محکمہ",
+   "برازاویلے",
+   "سانگا محکمہ",
+   "لیکؤمؤ محکمہ",
+   "لیکوالا محکمہ",
+   "نیاری محکمہ",
+   "پلاتو محکمہ",
+   "پوانت-نوار",
+   "پول محکمہ",
+   "کؤیت محکمہ",
+   "کؤیت-مغربی محکمہ",
+   "کؤیلؤ محکمہ"
+  ],
+  "uz": [
+   "Brazzavil",
+   "Puent-nuar"
+  ],
+  "vi": [
+   "Brazzaville",
+   "Cuvette",
+   "Khu hành chính Lékoumou",
+   "Khu vực hành chính Bouenza",
+   "Khu vực hành chính Cuvette-Ouest",
+   "Khu vực hành chính Kouilou",
+   "Khu vực hành chính Likouala",
+   "Khu vực hành chính Niari",
+   "Khu vực hành chính Plateaux",
+   "Khu vực hành chính Pool",
+   "Khu vực hành chính Sangha",
+   "Pointe-Noire"
+  ],
+  "xh": [
+   "IBrazzaville"
+  ],
+  "yo": [
+   "Brazzaville"
+  ],
+  "zh": [
+   "利夸拉省",
+   "奎卢省",
+   "奎盧省",
+   "尼阿里省",
+   "布恩扎省",
+   "布拉柴維爾",
+   "布拉柴维尔",
+   "普尔省",
+   "普爾省",
+   "桑加省",
+   "盆地省",
+   "莱库穆省",
+   "萊庫穆省",
+   "西盆地省",
+   "高原省",
+   "黑角"
+  ],
+  "zu": [
+   "Bouenza Department",
+   "Cuvette Department",
+   "Cuvette-Ouest Department",
+   "Kouilou Department",
+   "Likouala Department",
+   "Lékoumou Department",
+   "Niari Department",
+   "Plateaux Department, Khongo-Brazzaville",
+   "Pointe-Noire",
+   "Pool Department",
+   "Sangha Department, Khongo-Brazzaville",
+   "i-Brazzaville"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "am": [
+   "ብራዛቪል"
+  ],
+  "ar": [
+   "أتومبي",
+   "أواندو",
+   "أويسو",
+   "إيمبغوندوا",
+   "إيو",
+   "برازافيل",
+   "بوانت-نوار",
+   "دوليسي",
+   "سينتي",
+   "كينكالا",
+   "ماكوا",
+   "ميندولي"
+  ],
+  "az": [
+   "Brazzavil",
+   "Point-Noyr"
+  ],
+  "be": [
+   "Бразавіль",
+   "Пуэнт-Нуар"
+  ],
+  "bg": [
+   "Бразавил",
+   "Долисие",
+   "Етумби",
+   "Поант Ноар"
+  ],
+  "bn": [
+   "ইম্পফোন্ড",
+   "ওয়ানডু",
+   "ঔসো",
+   "কিনকালা",
+   "ডলিসি",
+   "পোয়াঁত-নোয়ার",
+   "ব্রাজাভিল",
+   "সিবিতি"
+  ],
+  "bo": [
+   "བ་ར་ཛ་བི་ལི།"
+  ],
+  "bs": [
+   "Brazzaville"
+  ],
+  "ca": [
+   "Brazzaville",
+   "Etoumbi",
+   "Ouesso",
+   "Owando",
+   "Pointe-Noire"
+  ],
+  "ckb": [
+   "برازاڤیل"
+  ],
+  "cs": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Pointe-Noire"
+  ],
+  "cy": [
+   "Brazzaville"
+  ],
+  "da": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Impfondo",
+   "Kinkala",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "de": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "el": [
+   "Εουό",
+   "Ετούμπι",
+   "Ιμπφοντό",
+   "Κινκαλά",
+   "Μαντινγκού",
+   "Μπραζαβίλ",
+   "Ντολιζί",
+   "Οβάντο",
+   "Ουεσό",
+   "Πουέντ-Νουάρ",
+   "Σιμπιτί"
+  ],
+  "en": [
+   "Boundji",
+   "Brazzaville",
+   "Dolisie",
+   "Dongou",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Mindouli",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "eo": [
+   "Brazavilo",
+   "Dolisie",
+   "Etumbio",
+   "Ewo",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Nkayi",
+   "Ouesso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "es": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "et": [
+   "Brazzaville",
+   "Etoumbi",
+   "Pointe-Noire"
+  ],
+  "eu": [
+   "Brazzaville",
+   "Etoumbi",
+   "Owando",
+   "Pointe-Noire"
+  ],
+  "fa": [
+   "اتومبی",
+   "برازاویل",
+   "پوینته نویر"
+  ],
+  "fi": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "fr": [
+   "Boundji",
+   "Brazzaville",
+   "Dolisie",
+   "Dongou",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Mindouli",
+   "Nkayi",
+   "Ouesso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "ga": [
+   "Brazzaville",
+   "Etoumbi",
+   "Pointe-Noire"
+  ],
+  "gl": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "gn": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "gu": [
+   "ઇમ્ફોન્ડો",
+   "ઓયુઝો",
+   "ઓવેન્ડો",
+   "કિન્કલા",
+   "ડોલીસીએ",
+   "પોઇન્ટ-નોઇર",
+   "બ્રાઝાવિલ",
+   "સિબિટી"
+  ],
+  "ha": [
+   "Brazzaville",
+   "Pointe-Noire"
+  ],
+  "he": [
+   "אבו",
+   "אוואנדו",
+   "אטומבי",
+   "אימפפונדו",
+   "ברזוויל",
+   "סיביטי",
+   "פואנט נואר"
+  ],
+  "hi": [
+   "इंपफ़ोंडो",
+   "एतुम्बी",
+   "एन्कायी",
+   "एवो",
+   "ओवंडो",
+   "ओवैसो",
+   "कंकला",
+   "गैंबोमा",
+   "डोंगू",
+   "डोलइसी",
+   "पॉइंट - नुआ",
+   "बौंजी",
+   "ब्राजाविल",
+   "माकूआ",
+   "मादिंगू",
+   "मिंदौली",
+   "लूडीमा",
+   "सीबीटी"
+  ],
+  "hr": [
+   "Brazzaville",
+   "Dolisie",
+   "Nkayi",
+   "Pointe-Noire"
+  ],
+  "ht": [
+   "Brazavil"
+  ],
+  "hu": [
+   "Brazzaville",
+   "Etoumbi",
+   "Pointe-Noire"
+  ],
+  "hy": [
+   "Բրազավիլ",
+   "Պուեն Նուար"
+  ],
+  "id": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Impfondo",
+   "Kinkala",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "is": [
+   "Brazzaville",
+   "Etoumbi"
+  ],
+  "it": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Makoua",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "ja": [
+   "アンフォンド",
+   "ウェッソ",
+   "エウォ",
+   "エトゥンビ",
+   "オワンド",
+   "ガンボマ",
+   "キンカラ",
+   "シビティ",
+   "ドリシー",
+   "ネイ (コンゴ共和国)",
+   "ブラザヴィル",
+   "ブンジ",
+   "ポワントノワール",
+   "マクア",
+   "マディング"
+  ],
+  "ka": [
+   "ბრაზავილი",
+   "პუენტ-ნუარი"
+  ],
+  "kk": [
+   "Браззавиль",
+   "Пуэнт-Нуар"
+  ],
+  "km": [
+   "ប្រាហ្សាវីល"
+  ],
+  "kn": [
+   "ಇಂಫೊಂಡೋ",
+   "ಒಯೆಸೊ",
+   "ಒವಾಂಡೋ",
+   "ಕಿಂಕಲಾ",
+   "ಡೊಲಿಸಿ",
+   "ಪಾಯಿಂಟ್-ನೊಯಿರ್",
+   "ಬ್ರೆಜಾವಿಲ್ಲೆ",
+   "ಸಿಬಿಟಿ"
+  ],
+  "ko": [
+   "돌리지",
+   "브라자빌",
+   "시비티",
+   "에툼비",
+   "오완도",
+   "우에소",
+   "임퐁도",
+   "킨칼라",
+   "푸앵트누아르"
+  ],
+  "ku": [
+   "Brazzaville"
+  ],
+  "ky": [
+   "Браззавиль",
+   "Пуэнт-Нуар"
+  ],
+  "lb": [
+   "Brazzaville"
+  ],
+  "lt": [
+   "Brazavilis",
+   "Dolisje",
+   "Etumbis",
+   "Evas",
+   "Impfondas",
+   "Kinkala",
+   "Madingu",
+   "Nkajis",
+   "Ovandas",
+   "Puent Nuaras",
+   "Sibitis",
+   "Veso"
+  ],
+  "lv": [
+   "Brazavila",
+   "Dolizi",
+   "Impfondo",
+   "Kinkala",
+   "Ovando",
+   "Puentnara",
+   "Sibitija",
+   "Veso"
+  ],
+  "mg": [
+   "Brazzavile",
+   "Makoua",
+   "Pointe-Noire"
+  ],
+  "mk": [
+   "Бразавил"
+  ],
+  "ml": [
+   "ബ്രാസവില്ലെ"
+  ],
+  "mn": [
+   "Браззавиль"
+  ],
+  "mr": [
+   "इम्पफोंडो",
+   "ओयूससो",
+   "ओवंडो",
+   "किंकाला",
+   "डोलीसीए",
+   "पॉइंट-नॉयर",
+   "ब्राझाव्हिल",
+   "सिबिती"
+  ],
+  "ms": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Impfondo",
+   "Kinkala",
+   "Ouesso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "mt": [
+   "Pointe-Noire"
+  ],
+  "my": [
+   "ဘရာဇာဗီးလ်မြို့"
+  ],
+  "nb": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "nl": [
+   "Boundji",
+   "Brazzaville",
+   "Dolisie",
+   "Dongou",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Mindouli",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "pa": [
+   "ਬ੍ਰਾਜ਼ਾਵਿਲ"
+  ],
+  "pl": [
+   "Boundji",
+   "Brazzaville",
+   "Dolisie",
+   "Dongou",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Mindouli",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "ps": [
+   "برازاویل"
+  ],
+  "pt": [
+   "Brazavile",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Makoua",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "qu": [
+   "Brazzaville"
+  ],
+  "ro": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Madingou",
+   "Makoua",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "ru": [
+   "Браззавиль",
+   "Весо",
+   "Гамбома",
+   "Долизи",
+   "Импфондо",
+   "Кинкала",
+   "Мадингу",
+   "Овандо",
+   "Пуэнт-Нуар",
+   "Сибити",
+   "Эво",
+   "Этумби"
+  ],
+  "rw": [
+   "Brazzaville"
+  ],
+  "sd": [
+   "برازاويل"
+  ],
+  "si": [
+   "ඉම්ප්ෆොන්ඩෝ",
+   "ඕවන්ඩෝ",
+   "ඖඑස්සෝ",
+   "කින්කලා",
+   "ඩොලිසයි",
+   "පොයින්ටේ නොයිර්",
+   "බ්‍රසවිලි",
+   "සිබිටි"
+  ],
+  "sk": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi"
+  ],
+  "sl": [
+   "Brazzaville",
+   "Dolisie",
+   "Pointe-Noire"
+  ],
+  "sn": [
+   "Brazzaville"
+  ],
+  "so": [
+   "Barasafille",
+   "Pointe-Noire"
+  ],
+  "sq": [
+   "Brazzaville"
+  ],
+  "sr": [
+   "Бразавил",
+   "Етумби",
+   "Поант Ноар"
+  ],
+  "sv": [
+   "Brazzaville",
+   "Dolisie",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Nkayi",
+   "Ouesso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "sw": [
+   "Boundji",
+   "Brazzaville",
+   "Dolisie",
+   "Dongou",
+   "Etoumbi",
+   "Ewo",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Mindouli",
+   "Nkayi",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire"
+  ],
+  "ta": [
+   "அவ்எஸ்ஸோ",
+   "இம்பபோண்டோ",
+   "ஓவாண்டோ",
+   "கிங்களா",
+   "டொலிசி",
+   "பாயிண்டே-நோயிரே",
+   "பிராசவில்லி",
+   "ஸிபிடி"
+  ],
+  "te": [
+   "ఐమ్పఫాండో",
+   "ఓవాండో",
+   "ఓవైసో",
+   "కింకల",
+   "డోల్ఇసీ",
+   "పాయింట్-నోయిర్",
+   "బ్రేజావిల్లె",
+   "సిబిటి"
+  ],
+  "tg": [
+   "Браззавил",
+   "Долизи",
+   "Пуэнт-Нуар",
+   "Уэссо"
+  ],
+  "th": [
+   "คินคาลา",
+   "ซิบิทิ",
+   "บราซาวีล",
+   "ปวงต์-นัวร์",
+   "อิม ฟอน โด",
+   "อูสซง",
+   "เอวอนเดล",
+   "โดลิซี่"
+  ],
+  "tl": [
+   "Brazzaville"
+  ],
+  "tr": [
+   "Brazzaville",
+   "Dolisie",
+   "Impfondo",
+   "Kinkala",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "tt": [
+   "Etoumbi"
+  ],
+  "uk": [
+   "Імпфондо",
+   "Браззавіль",
+   "Гамбома",
+   "Долізі",
+   "Етумбі",
+   "Кінкала",
+   "Овандо",
+   "Пуент-Нуар",
+   "Сібіті",
+   "Уесс"
+  ],
+  "ur": [
+   "امپفوندو",
+   "اوواندو",
+   "اویو",
+   "ایٹؤمبی",
+   "بؤنجی",
+   "برازاویلے",
+   "دولیسی",
+   "سیبیتی",
+   "ماکؤا",
+   "میڈینگو، بوینزا",
+   "نکایی، جمہوریہ کانگو",
+   "ویسو",
+   "پوانت-نوار",
+   "ڈونگؤ",
+   "کنکالا",
+   "گامبوما"
+  ],
+  "uz": [
+   "Brazzavil",
+   "Puent-nuar"
+  ],
+  "vi": [
+   "Brazzaville",
+   "Dolisie",
+   "Impfondo",
+   "Kinkala",
+   "Ouesso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti"
+  ],
+  "xh": [
+   "IBrazzaville"
+  ],
+  "yo": [
+   "Brazzaville",
+   "Gamboma",
+   "Mindouli"
+  ],
+  "zh": [
+   "因普丰多",
+   "因普豐多",
+   "埃沃",
+   "埃通比",
+   "多利西",
+   "奥旺多",
+   "奧旺多",
+   "布拉柴維爾",
+   "布拉柴维尔",
+   "恩卡伊",
+   "本吉",
+   "棟古",
+   "甘博馬",
+   "甘博马",
+   "盧迪馬",
+   "金卡拉",
+   "錫比提",
+   "韋索",
+   "馬丁古",
+   "馬夸",
+   "黑角"
+  ],
+  "zu": [
+   "Boundji",
+   "Dolisie",
+   "Dongou",
+   "Etoumbi",
+   "Ewo, Khongo-Brazzaville",
+   "Gamboma",
+   "Impfondo",
+   "Kinkala",
+   "Loudima",
+   "Madingou",
+   "Makoua",
+   "Mindouli",
+   "Nkayi, Khongo-Brazzaville",
+   "Ouésso",
+   "Owando",
+   "Pointe-Noire",
+   "Sibiti",
+   "i-Brazzaville"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي لدول وسط إفريقيا",
+   "برلمان جمهورية الكونغو"
+  ],
+  "bg": [
+   "Банка на централноафриканските държави"
+  ],
+  "ca": [
+   "Banc dels Estats d'Àfrica Central",
+   "Parlament de la República del Congo"
+  ],
+  "cy": [
+   "Llywodraeth Gweriniaeth y Congo"
+  ],
+  "da": [
+   "Centralbanken for de centralafrikanske stater"
+  ],
+  "de": [
+   "Parlament der Republik Kongo",
+   "Zentralafrikanische Zentralbank"
+  ],
+  "el": [
+   "Κοινοβούλιο της Δημοκρατίας του Κονγκό"
+  ],
+  "en": [
+   "Bank of Central African States",
+   "Makosso government",
+   "Parliament of the Republic of the Congo"
+  ],
+  "eo": [
+   "Banko de Ŝtatoj de Centra Afriko",
+   "Parlamento de Respubliko Kongo"
+  ],
+  "es": [
+   "Banco de los Estados de África Central",
+   "Parlamento de la República del Congo"
+  ],
+  "eu": [
+   "Kongoko Errepublikako Parlamentua"
+  ],
+  "fi": [
+   "Kongon tasavallan parlamentti"
+  ],
+  "fr": [
+   "Banque des États de l'Afrique centrale",
+   "Parlement de la République du Congo",
+   "gouvernement Anatole Collinet Makosso"
+  ],
+  "ga": [
+   "Banque des États de l'Afrique centrale",
+   "Parlaimint Phoblacht an Chongó"
+  ],
+  "gl": [
+   "Banco dos Estados de África Central",
+   "Parlamento da República do Congo"
+  ],
+  "he": [
+   "בנק מדינות מרכז אפריקה",
+   "הפרלמנט של רפובליקת קונגו"
+  ],
+  "hy": [
+   "Կենտրոնական Աֆրիկայի պետությունների բանկ"
+  ],
+  "id": [
+   "Bank Sentral Negara-Negara Afrika Tengah"
+  ],
+  "ig": [
+   "Bank of Central African States"
+  ],
+  "it": [
+   "Banca degli Stati dell'Africa Centrale"
+  ],
+  "ja": [
+   "中部アフリカ諸国銀行",
+   "共和国議会"
+  ],
+  "ko": [
+   "중앙아프리카 은행"
+  ],
+  "nb": [
+   "Sentralbanken for de sentralafrikanske statene"
+  ],
+  "nl": [
+   "Parlement van de Republiek Congo"
+  ],
+  "pl": [
+   "Bank Państw Afryki Środkowej",
+   "Parlament Konga",
+   "Pierwszy rząd Anatole Collinet Makosso"
+  ],
+  "pt": [
+   "Banco dos Estados da África Central"
+  ],
+  "ro": [
+   "Banca Statelor Africii Centrale"
+  ],
+  "ru": [
+   "Банк государств Центральной Африки",
+   "Парламент Республики Конго"
+  ],
+  "sk": [
+   "Banka stredoafrických štátov"
+  ],
+  "sl": [
+   "Banka srednjeafriških držav",
+   "Makossova vlada",
+   "parlament Zahodnega Konga"
+  ],
+  "sv": [
+   "Kongos parlament"
+  ],
+  "tr": [
+   "Orta Afrika Devletleri Merkez Bankası"
+  ],
+  "tt": [
+   "Конго Республикасы парламенты",
+   "Үзәк Африка дәүләтләре банкы"
+  ],
+  "uk": [
+   "Банк держав Центральної Африки",
+   "Парламент Республіки Конго",
+   "уряд Макоссо"
+  ],
+  "uz": [
+   "Markaziy Afrika davlatlari banki"
+  ],
+  "zh": [
+   "中非国家银行",
+   "刚果共和国议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Denis Sassou Nguesso"
+  ],
+  "ar": [
+   "ديني ساسو نغيسو"
+  ],
+  "az": [
+   "Anatol Kolline Makosso",
+   "Deni Sassu-Nqesso"
+  ],
+  "be": [
+   "Дэні Сасу-Нгесо"
+  ],
+  "bn": [
+   "ডেনিস সাসও ঙ্গিসো"
+  ],
+  "ca": [
+   "Denis Sassou-Nguesso"
+  ],
+  "cs": [
+   "Denis Sassou-Nguesso"
+  ],
+  "da": [
+   "Denis Sassou-Nguesso"
+  ],
+  "de": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "el": [
+   "Ανατόλ Κολινέ Μακοσό",
+   "Ντενί Σασού Νγκουέσσο"
+  ],
+  "en": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "eo": [
+   "Denis Sassou Nguesso"
+  ],
+  "es": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "et": [
+   "Denis Sassou-Nguesso"
+  ],
+  "eu": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "fa": [
+   "دنیس ساسو نگسو"
+  ],
+  "fi": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou Nguesso"
+  ],
+  "fr": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "ga": [
+   "Anatole Collinet Makosso"
+  ],
+  "gl": [
+   "Denis Sassou-Nguesso"
+  ],
+  "ha": [
+   "Denis Sassou-Nguesso"
+  ],
+  "he": [
+   "אנטולה קולינט מקוסו",
+   "דניס ססו-נגוסו"
+  ],
+  "hi": [
+   "डेनिस ससौ नगेसो"
+  ],
+  "hu": [
+   "Denis Sassou-Nguesso"
+  ],
+  "hy": [
+   "Դենի Սասսու Նգեսսո"
+  ],
+  "id": [
+   "Denis Sassou-Nguesso"
+  ],
+  "it": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou Nguesso"
+  ],
+  "ja": [
+   "アナトール・コリネ・マコソ",
+   "ドニ・サスヌゲソ"
+  ],
+  "ka": [
+   "დენი სასუ-ნგესო"
+  ],
+  "km": [
+   "ដេនីស សាស៊ូ ងូហ្គេសូ"
+  ],
+  "ko": [
+   "드니 사수 응게소"
+  ],
+  "lb": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "lo": [
+   "ເດນິສ ຊາສຊູ ເງສໂຊ"
+  ],
+  "lt": [
+   "Denis Sassou-Nguesso"
+  ],
+  "lv": [
+   "Denī Sasū Ngeso"
+  ],
+  "mg": [
+   "Denis Sassou-Nguesso"
+  ],
+  "ml": [
+   "ഡെനിസ് സാസു നഗ്വിസോ"
+  ],
+  "mr": [
+   "डेनिस सास्सू-न्ग्वेस्सो"
+  ],
+  "my": [
+   "ဒင်းနစ် ဆာဆူး အန်ဂွေဆို"
+  ],
+  "nb": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "nl": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "pl": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "ps": [
+   "دنیس ساسو نګسو"
+  ],
+  "pt": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "ro": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "ru": [
+   "Анатоль Макоссо",
+   "Дени Сассу-Нгессо"
+  ],
+  "rw": [
+   "Denis Sassou Nguesso"
+  ],
+  "sk": [
+   "Denis Sassou-Nguesso"
+  ],
+  "sl": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "so": [
+   "Denis Sassou Nguesso"
+  ],
+  "sr": [
+   "Дени Сасу Нгесо"
+  ],
+  "sv": [
+   "Denis Sassou-Nguesso"
+  ],
+  "sw": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou-Nguesso"
+  ],
+  "th": [
+   "เดอนี ซาซู-อึนแกโซ"
+  ],
+  "tr": [
+   "Anatole Collinet Makosso",
+   "Denis Sassou Nguesso"
+  ],
+  "tt": [
+   "Анатоль Коллине Макоссо"
+  ],
+  "uk": [
+   "Анатоль Колліне Макоссо",
+   "Дені Сассу-Нгессо"
+  ],
+  "ur": [
+   "ایناٹول کولینٹ ماکوسو",
+   "دنیس ساسو نگیسو"
+  ],
+  "vi": [
+   "Denis Sassou Nguesso"
+  ],
+  "yo": [
+   "Denis Sassou-Nguesso"
+  ],
+  "zh": [
+   "德尼·萨苏-恩格索",
+   "阿纳托尔·科利内·马科索"
+  ]
+ }
+}

@@ -1,0 +1,6408 @@
+{
+ "code": "FR",
+ "fiche": "Q142",
+ "nom": {
+  "af": [
+   "Frankryk"
+  ],
+  "am": [
+   "ፈረንሣይ"
+  ],
+  "ar": [
+   "فرنسا"
+  ],
+  "ay": [
+   "Phransiya"
+  ],
+  "az": [
+   "Fransa"
+  ],
+  "be": [
+   "Францыя"
+  ],
+  "bg": [
+   "Франция"
+  ],
+  "bn": [
+   "ফ্রান্স"
+  ],
+  "bo": [
+   "ཧྥ་རན་སི།"
+  ],
+  "bs": [
+   "Francuska"
+  ],
+  "ca": [
+   "França"
+  ],
+  "ckb": [
+   "فەڕەنسا"
+  ],
+  "cs": [
+   "Francie"
+  ],
+  "cy": [
+   "Ffrainc"
+  ],
+  "da": [
+   "Frankrig"
+  ],
+  "de": [
+   "Frankreich"
+  ],
+  "dv": [
+   "ފަރަންސޭސިވިލާތް"
+  ],
+  "dz": [
+   "ཕརཱནསི་"
+  ],
+  "el": [
+   "Γαλλία"
+  ],
+  "en": [
+   "France"
+  ],
+  "eo": [
+   "Francio"
+  ],
+  "es": [
+   "Francia"
+  ],
+  "et": [
+   "Prantsusmaa"
+  ],
+  "eu": [
+   "Frantzia"
+  ],
+  "fa": [
+   "فرانسه"
+  ],
+  "fi": [
+   "Ranska"
+  ],
+  "fj": [
+   "Varanise"
+  ],
+  "fo": [
+   "Frakland"
+  ],
+  "fr": [
+   "France"
+  ],
+  "ga": [
+   "an Fhrainc"
+  ],
+  "gl": [
+   "Francia"
+  ],
+  "gn": [
+   "Hyãsia"
+  ],
+  "gu": [
+   "ફ્રાન્સ"
+  ],
+  "ha": [
+   "Faransa"
+  ],
+  "he": [
+   "צרפת"
+  ],
+  "hi": [
+   "फ़्रान्स"
+  ],
+  "hr": [
+   "Francuska"
+  ],
+  "ht": [
+   "Frans"
+  ],
+  "hu": [
+   "Franciaország"
+  ],
+  "hy": [
+   "Ֆրանսիա"
+  ],
+  "id": [
+   "Prancis"
+  ],
+  "ig": [
+   "France"
+  ],
+  "is": [
+   "Frakkland"
+  ],
+  "it": [
+   "Francia"
+  ],
+  "ja": [
+   "フランス"
+  ],
+  "ka": [
+   "საფრანგეთი"
+  ],
+  "kk": [
+   "Франция"
+  ],
+  "kl": [
+   "Franskit Nunaat"
+  ],
+  "km": [
+   "បារាំង"
+  ],
+  "kn": [
+   "ಫ್ರಾನ್ಸ್"
+  ],
+  "ko": [
+   "프랑스"
+  ],
+  "ku": [
+   "Fransa"
+  ],
+  "ky": [
+   "Франция"
+  ],
+  "lb": [
+   "Frankräich"
+  ],
+  "lo": [
+   "ປະເທດຝຣັ່ງ"
+  ],
+  "lt": [
+   "Prancūzija"
+  ],
+  "lv": [
+   "Francija"
+  ],
+  "mg": [
+   "Frantsa"
+  ],
+  "mi": [
+   "Wīwī"
+  ],
+  "mk": [
+   "Франција"
+  ],
+  "ml": [
+   "ഫ്രാൻസ്"
+  ],
+  "mn": [
+   "Франц"
+  ],
+  "mr": [
+   "फ्रान्स"
+  ],
+  "ms": [
+   "Perancis"
+  ],
+  "mt": [
+   "Franza"
+  ],
+  "my": [
+   "ပြင်သစ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Frankrike"
+  ],
+  "ne": [
+   "फ्रान्स"
+  ],
+  "nl": [
+   "Frankrijk"
+  ],
+  "om": [
+   "Firaansi"
+  ],
+  "pa": [
+   "ਫ਼ਰਾਂਸ"
+  ],
+  "pl": [
+   "Francja"
+  ],
+  "ps": [
+   "فرانسه"
+  ],
+  "pt": [
+   "França"
+  ],
+  "qu": [
+   "Ransiya"
+  ],
+  "rn": [
+   "Ubufaransa"
+  ],
+  "ro": [
+   "Franța"
+  ],
+  "ru": [
+   "Франция"
+  ],
+  "rw": [
+   "Ubufaransa"
+  ],
+  "sd": [
+   "فرانس"
+  ],
+  "si": [
+   "ප්‍රංශය"
+  ],
+  "sk": [
+   "Francúzsko"
+  ],
+  "sl": [
+   "Francija"
+  ],
+  "sm": [
+   "Farani"
+  ],
+  "sn": [
+   "France"
+  ],
+  "so": [
+   "Faransiiska"
+  ],
+  "sq": [
+   "Francë"
+  ],
+  "sr": [
+   "Француска"
+  ],
+  "st": [
+   "Fora"
+  ],
+  "sv": [
+   "Frankrike"
+  ],
+  "sw": [
+   "Ufaransa"
+  ],
+  "ta": [
+   "பிரான்சு"
+  ],
+  "te": [
+   "ఫ్రాన్స్"
+  ],
+  "tg": [
+   "Фаронса"
+  ],
+  "th": [
+   "ประเทศฝรั่งเศส"
+  ],
+  "ti": [
+   "ፈረንሳ"
+  ],
+  "tk": [
+   "Fransiýa"
+  ],
+  "tl": [
+   "Fransiya"
+  ],
+  "tn": [
+   "Fora"
+  ],
+  "to": [
+   "Falanisē"
+  ],
+  "tr": [
+   "Fransa"
+  ],
+  "tt": [
+   "Франция"
+  ],
+  "ug": [
+   "فرانسىيە"
+  ],
+  "uk": [
+   "Франція"
+  ],
+  "ur": [
+   "فرانس"
+  ],
+  "uz": [
+   "Fransiya"
+  ],
+  "vi": [
+   "Pháp"
+  ],
+  "xh": [
+   "Fransi"
+  ],
+  "yo": [
+   "Fránsì"
+  ],
+  "zh": [
+   "法国",
+   "法國"
+  ],
+  "zu": [
+   "iFulansi"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Franse Republiek"
+  ],
+  "am": [
+   "ፍራንስ"
+  ],
+  "az": [
+   "Beşinci Fransa Respublikası",
+   "Beşinci Respublika",
+   "Fransa Respublikası"
+  ],
+  "bg": [
+   "Република Франция",
+   "Френска република"
+  ],
+  "bo": [
+   "ཕ་རན་སི",
+   "ཕ་རན་སི་",
+   "ཕ་རན་སི།",
+   "ཧྥ་གོ",
+   "ཧྥ་རན་ས",
+   "ཧྥ་རན་སི་",
+   "ཧྥ་རན་སིའི་",
+   "ཧྥ་རན་སེའི་",
+   "ཧྥ་རིན་སིའི་"
+  ],
+  "ca": [
+   "Estat francès",
+   "França Metropolitana",
+   "República Francesa",
+   "República de França"
+  ],
+  "ckb": [
+   "فەرەنسا",
+   "فەڕانسە"
+  ],
+  "cs": [
+   "Francouzská republika"
+  ],
+  "cy": [
+   "Ffrengig",
+   "Gweriniaeth Ffrainc"
+  ],
+  "de": [
+   "Französische Republik",
+   "RF"
+  ],
+  "el": [
+   "Γαλλική Δημοκρατία"
+  ],
+  "en": [
+   "French Republic"
+  ],
+  "eo": [
+   "Franca Respubliko",
+   "Francujo",
+   "Respubliko Francio"
+  ],
+  "es": [
+   "República Francesa"
+  ],
+  "fa": [
+   "جمهوري فرانسه",
+   "جمهوری فرانسه",
+   "شبهای سفید",
+   "شب‌های سفید",
+   "فرانسوی",
+   "کشور فرانسه"
+  ],
+  "fi": [
+   "Ranskan tasavalta"
+  ],
+  "fr": [
+   "Fr.",
+   "L'Hexagone",
+   "La France",
+   "RF",
+   "la République française"
+  ],
+  "ga": [
+   "An Fhrainc",
+   "An Frainc",
+   "Fhrainc",
+   "Frainc"
+  ],
+  "gl": [
+   "República Francesa",
+   "República de Francia"
+  ],
+  "gn": [
+   "Fránsia"
+  ],
+  "hi": [
+   "फ़्राँस",
+   "फ़्रांस",
+   "फ्राँस",
+   "फ्रांस",
+   "फ्रान्स"
+  ],
+  "hr": [
+   "Francuska republika",
+   "Republika Francuska"
+  ],
+  "ht": [
+   "Repiblik fransèz"
+  ],
+  "hu": [
+   "Francia Köztársaság"
+  ],
+  "hy": [
+   "Ֆրանսա",
+   "Ֆրանսիական",
+   "Ֆրանսիայի հանրապետություն"
+  ],
+  "id": [
+   "La France"
+  ],
+  "it": [
+   "Repubblica Francese",
+   "Repubblica francese"
+  ],
+  "ja": [
+   "フランス共和国",
+   "仏国",
+   "仏蘭西",
+   "佛蘭西",
+   "法朗西"
+  ],
+  "km": [
+   "សាធារណរដ្ឋបារាំង"
+  ],
+  "kn": [
+   "ಪ್ರಾಂಸ್",
+   "ಫ್ರಾಂಸ್",
+   "ಫ್ರಾನ್ಸ್‌",
+   "ಫ್ರಾನ್ಸ್‌‌"
+  ],
+  "ko": [
+   "법국",
+   "불란서",
+   "프랑스 공화국"
+  ],
+  "ku": [
+   "Frensa"
+  ],
+  "lo": [
+   "ປະເທດຝະຣັ່ງ"
+  ],
+  "lt": [
+   "Prancuzija",
+   "Prancūzijos Respublika"
+  ],
+  "lv": [
+   "Francijas Republika"
+  ],
+  "mi": [
+   "Parani",
+   "Wiwi"
+  ],
+  "ml": [
+   "ഫ്രഞ്ച് റിപ്പബ്ലിക്",
+   "ഫ്രാൻസ്‌",
+   "ഫ്രാൻ‌സ്"
+  ],
+  "mn": [
+   "Франц улс"
+  ],
+  "mt": [
+   "Repubblika Franċiża"
+  ],
+  "my": [
+   "ပြင်သစ်"
+  ],
+  "nb": [
+   "Republikken Frankrike"
+  ],
+  "nl": [
+   "Franse Republiek"
+  ],
+  "pl": [
+   "Francji",
+   "Republika Francji",
+   "Republika Francuska"
+  ],
+  "pt": [
+   "República Francesa",
+   "República da França"
+  ],
+  "qu": [
+   "Fransiya",
+   "Fransya",
+   "Phransiya",
+   "Phransya",
+   "Ransis Ripuwlika",
+   "Ransya"
+  ],
+  "ro": [
+   "Republica Franceză"
+  ],
+  "ru": [
+   "Пятая Французская Республика",
+   "Республика Франция",
+   "ФР",
+   "Французская Республика",
+   "Французская республика"
+  ],
+  "rw": [
+   "Bufaransa"
+  ],
+  "si": [
+   "ප් රංශය"
+  ],
+  "sk": [
+   "Francúzska republika"
+  ],
+  "sl": [
+   "Francoska republika"
+  ],
+  "sq": [
+   "Franca",
+   "Republika e Francës",
+   "Republika franceze"
+  ],
+  "sr": [
+   "Данашња Француска",
+   "Ла Франс",
+   "Република Француска",
+   "Франција",
+   "Француска Република",
+   "🇫🇷"
+  ],
+  "sv": [
+   "Franska republiken",
+   "La France",
+   "Republiken Frankrike"
+  ],
+  "te": [
+   "ఫ్రాఁస్",
+   "ఫ్రాంస్",
+   "ఫ్రాన్సు"
+  ],
+  "th": [
+   "ฝรั่งเศส",
+   "สาธารณรัฐฝรั่งเศส"
+  ],
+  "ti": [
+   "ሪፓብሊክ ፈረንሳ",
+   "ፈረንሳዊት ሪፓብሊክ",
+   "ፈረንሳይ"
+  ],
+  "tl": [
+   "Prancia",
+   "Pransia",
+   "Pransiya",
+   "Pransya",
+   "Pransés",
+   "Republika ng Pransiya",
+   "Republika ng Pransya",
+   "Republikang Pranses"
+  ],
+  "tr": [
+   "Fransa Cumhuriyeti",
+   "Fransız Cumhuriyeti"
+  ],
+  "ug": [
+   "ڧرانسىيە"
+  ],
+  "uk": [
+   "Республіка Франція",
+   "Французька республіка"
+  ],
+  "ur": [
+   "فرانسیہ"
+  ],
+  "vi": [
+   "Cộng hòa Pháp",
+   "Pha-lang-sa",
+   "Pháp Lan Tây",
+   "Phú Lang Sa",
+   "nước Pháp"
+  ],
+  "yo": [
+   "Faranse",
+   "Fransi",
+   "Furansi",
+   "Fúrànsì"
+  ],
+  "zh": [
+   "法兰西",
+   "法兰西共和国",
+   "法国",
+   "法蘭西",
+   "法蘭西共和國"
+  ],
+  "zu": [
+   "eFulansi",
+   "iFrance"
+  ]
+ },
+ "habitant": {
+  "af": [
+   "Franse"
+  ],
+  "ar": [
+   "فرنسي",
+   "فرنسية",
+   "فرنسيون"
+  ],
+  "be": [
+   "француз"
+  ],
+  "bg": [
+   "френски"
+  ],
+  "bn": [
+   "ফরাসি"
+  ],
+  "ca": [
+   "francesa",
+   "francès"
+  ],
+  "cs": [
+   "Francouz",
+   "Francouzka"
+  ],
+  "cy": [
+   "Ffrances",
+   "Ffrancwr",
+   "Ffrancwyr"
+  ],
+  "da": [
+   "franskmand"
+  ],
+  "de": [
+   "Franzose",
+   "Franzosen",
+   "Französin",
+   "Französinnen"
+  ],
+  "en": [
+   "French"
+  ],
+  "es": [
+   "francesa",
+   "francés"
+  ],
+  "fr": [
+   "Français",
+   "Française",
+   "françaises"
+  ],
+  "ga": [
+   "Francach"
+  ],
+  "gl": [
+   "francesa",
+   "francés"
+  ],
+  "he": [
+   "צרפתי",
+   "צרפתיות",
+   "צרפתייה",
+   "צרפתים"
+  ],
+  "hu": [
+   "francia"
+  ],
+  "it": [
+   "francese",
+   "francesi"
+  ],
+  "ja": [
+   "フランス人"
+  ],
+  "nl": [
+   "Fransman",
+   "Française"
+  ],
+  "pt": [
+   "francesa",
+   "francês"
+  ],
+  "ro": [
+   "francez",
+   "francezi",
+   "franțuzoaică"
+  ],
+  "ru": [
+   "француженка",
+   "француз",
+   "французы"
+  ],
+  "sl": [
+   "Francoz",
+   "Francozinja"
+  ],
+  "sr": [
+   "Француз"
+  ],
+  "sv": [
+   "fransk",
+   "franskt",
+   "fransman",
+   "fransyska"
+  ],
+  "uk": [
+   "француженка",
+   "француз",
+   "французи"
+  ],
+  "ur": [
+   "فرانسیسی"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Parys"
+  ],
+  "am": [
+   "ፓሪስ"
+  ],
+  "ar": [
+   "باريس"
+  ],
+  "ay": [
+   "Paris"
+  ],
+  "az": [
+   "Paris"
+  ],
+  "be": [
+   "Парыж"
+  ],
+  "bg": [
+   "Париж"
+  ],
+  "bn": [
+   "প্যারিস"
+  ],
+  "bo": [
+   "ཕ་རི།"
+  ],
+  "bs": [
+   "Pariz"
+  ],
+  "ca": [
+   "París"
+  ],
+  "ckb": [
+   "پاریس"
+  ],
+  "cs": [
+   "Paříž"
+  ],
+  "cy": [
+   "Paris"
+  ],
+  "da": [
+   "Paris"
+  ],
+  "de": [
+   "Paris"
+  ],
+  "dz": [
+   "པེ་རིས།"
+  ],
+  "el": [
+   "Παρίσι"
+  ],
+  "en": [
+   "Paris"
+  ],
+  "eo": [
+   "Parizo"
+  ],
+  "es": [
+   "París"
+  ],
+  "et": [
+   "Pariis"
+  ],
+  "eu": [
+   "Paris"
+  ],
+  "fa": [
+   "پاریس"
+  ],
+  "fi": [
+   "Pariisi"
+  ],
+  "fj": [
+   "Parisi"
+  ],
+  "fo": [
+   "Paris"
+  ],
+  "fr": [
+   "Paris"
+  ],
+  "ga": [
+   "Páras"
+  ],
+  "gl": [
+   "París"
+  ],
+  "gn": [
+   "Parĩ"
+  ],
+  "gu": [
+   "પૅરિસ"
+  ],
+  "ha": [
+   "Faris"
+  ],
+  "he": [
+   "פריז"
+  ],
+  "hi": [
+   "पेरिस"
+  ],
+  "hr": [
+   "Pariz"
+  ],
+  "ht": [
+   "Pari"
+  ],
+  "hu": [
+   "Párizs"
+  ],
+  "hy": [
+   "Փարիզ"
+  ],
+  "id": [
+   "Paris"
+  ],
+  "ig": [
+   "Paris"
+  ],
+  "is": [
+   "París"
+  ],
+  "it": [
+   "Parigi"
+  ],
+  "ja": [
+   "パリ"
+  ],
+  "ka": [
+   "პარიზი"
+  ],
+  "kk": [
+   "Париж"
+  ],
+  "kl": [
+   "Paris"
+  ],
+  "km": [
+   "ប៉ារីស"
+  ],
+  "kn": [
+   "ಪ್ಯಾರಿಸ್"
+  ],
+  "ko": [
+   "파리"
+  ],
+  "ku": [
+   "Parîs"
+  ],
+  "ky": [
+   "Париж"
+  ],
+  "lb": [
+   "Paräis"
+  ],
+  "lo": [
+   "ປາຣີ"
+  ],
+  "lt": [
+   "Paryžius"
+  ],
+  "lv": [
+   "Parīze"
+  ],
+  "mg": [
+   "Paris"
+  ],
+  "mi": [
+   "Parī"
+  ],
+  "mk": [
+   "Париз"
+  ],
+  "ml": [
+   "പാരിസ്"
+  ],
+  "mn": [
+   "Парис"
+  ],
+  "mr": [
+   "पॅरिस"
+  ],
+  "ms": [
+   "Paris"
+  ],
+  "mt": [
+   "Pariġi"
+  ],
+  "my": [
+   "ပါရီမြို့"
+  ],
+  "nb": [
+   "Paris"
+  ],
+  "ne": [
+   "पेरिस"
+  ],
+  "nl": [
+   "Parijs"
+  ],
+  "om": [
+   "Paaris"
+  ],
+  "pa": [
+   "ਪੈਰਿਸ"
+  ],
+  "pl": [
+   "Paryż"
+  ],
+  "ps": [
+   "پاريس"
+  ],
+  "pt": [
+   "Paris"
+  ],
+  "qu": [
+   "Paris"
+  ],
+  "rn": [
+   "Paris"
+  ],
+  "ro": [
+   "Paris"
+  ],
+  "ru": [
+   "Париж"
+  ],
+  "rw": [
+   "Paris"
+  ],
+  "sd": [
+   "پيرس"
+  ],
+  "si": [
+   "පැරිස්"
+  ],
+  "sk": [
+   "Paríž"
+  ],
+  "sl": [
+   "Pariz"
+  ],
+  "sm": [
+   "Pale"
+  ],
+  "sn": [
+   "Paris"
+  ],
+  "so": [
+   "Baariis"
+  ],
+  "sq": [
+   "Parisi"
+  ],
+  "sr": [
+   "Париз"
+  ],
+  "st": [
+   "Paris"
+  ],
+  "sv": [
+   "Paris"
+  ],
+  "sw": [
+   "Paris"
+  ],
+  "ta": [
+   "பாரிஸ்"
+  ],
+  "te": [
+   "పారిస్"
+  ],
+  "tg": [
+   "Порис"
+  ],
+  "th": [
+   "ปารีส"
+  ],
+  "tk": [
+   "Pariž"
+  ],
+  "tl": [
+   "Paris"
+  ],
+  "to": [
+   "Palesi"
+  ],
+  "tr": [
+   "Paris"
+  ],
+  "tt": [
+   "Париж"
+  ],
+  "ug": [
+   "پارىژ"
+  ],
+  "uk": [
+   "Париж"
+  ],
+  "ur": [
+   "پیرس"
+  ],
+  "uz": [
+   "Parij"
+  ],
+  "vi": [
+   "Paris"
+  ],
+  "xh": [
+   "Paris"
+  ],
+  "yo": [
+   "Parisi"
+  ],
+  "zh": [
+   "巴黎"
+  ],
+  "zu": [
+   "IParisi"
+  ]
+ },
+ "region": {
+  "af": [
+   "Auvergne-Rhône-Alpes",
+   "Boergondië-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clipperton",
+   "Frans-Guyana",
+   "Frans-Polinesië",
+   "Franse Suidelike en Antarktiese Gebiede",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Nieu-Akwitanië",
+   "Nieu-Kaledonië",
+   "Normandië",
+   "Oksitanië",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre en Miquelon",
+   "Wallis en Futuna",
+   "Île-de-France"
+  ],
+  "am": [
+   "ማርቲኒክ",
+   "ማዮት",
+   "ሬዩንዮን",
+   "ሰን-ፕዬርና ሚክሎን",
+   "ሶንትር-ቫል ደ ሏር",
+   "ብረታኝ",
+   "ኑቨል ካሌዶኒ",
+   "ኑቨል-አኪተን",
+   "ኢል-ደ-ፍራንስ",
+   "ኮርሲካ",
+   "ዋሊስ እና ፉቱና",
+   "የፈረንሳይ ፖሊኔዥያ",
+   "ጊያን",
+   "ጓድሉፕ"
+  ],
+  "ar": [
+   "أراض فرنسية جنوبية وأنتارتيكية",
+   "أقطانية الجديدة",
+   "أو دو فرانس",
+   "أوفرن-رون ألب",
+   "إيل دو فرانس",
+   "الشرق الكبير",
+   "الوسط وادي اللوار",
+   "بايي دو لا لوار",
+   "برطانية",
+   "برغونية فرانش كونتيه",
+   "بروفانس ألب كوت دازور",
+   "بولنيزيا الفرنسية",
+   "تجمع سان مارتين",
+   "جزيرة كليبرتون",
+   "ريونيون",
+   "سان بارتيلمي",
+   "سان بيير وميكلون",
+   "غوادلوب",
+   "غويانا الفرنسية",
+   "قسطانية",
+   "كاليدونيا الجديدة",
+   "كورسيكا",
+   "مارتينيك",
+   "مايوت",
+   "نرمندية",
+   "واليس وفوتونا"
+  ],
+  "ay": [
+   "Bretagne suyu",
+   "Centre suyu",
+   "Corse suyu",
+   "Guyane",
+   "Mayotte suyu",
+   "Nouvelle-Aquitaine suyu",
+   "Pays de la Loire suyu",
+   "Provence-Alpes-Côte d'Azur suyu",
+   "Île-de-France suyu"
+  ],
+  "az": [
+   "Bretan",
+   "Burqundiya—Franş—Konte",
+   "Fransa Polineziyası",
+   "Fransa Qvianası",
+   "Fransanın Cənub və Antarktika əraziləri",
+   "Klipperton adası",
+   "Korsika",
+   "Lanqedok-Russillyon-Midi-Pirenei",
+   "Martinika",
+   "Mayotta",
+   "Normandiya",
+   "O-de-Frans",
+   "Overn-Rona-Alp",
+   "Pei-de-la-Luar",
+   "Provans-Alp-Kot d'Azur",
+   "Qrand Est",
+   "Qvadelupa",
+   "Reünyon",
+   "Sen-Bartelemi",
+   "Sent Martin",
+   "Sent Pyer və Mikelon",
+   "Sentr",
+   "Uollis və Futuna",
+   "Yeni Akvitaniya",
+   "Yeni Kaledoniya",
+   "İl-de-Frans"
+  ],
+  "be": [
+   "Аксітанія",
+   "Бургундыя — Франш-Кантэ",
+   "Востраў Кліпертон",
+   "Востраў Маёта",
+   "Гвадэлупа",
+   "Гранд-Эст",
+   "Марцініка",
+   "Новая Каледонія",
+   "О-дэ-Франс",
+   "Рэюньён",
+   "Сен-Бартэльмі",
+   "Сен-Мартэн",
+   "Сен-П'ер і Мікелон",
+   "Уоліс і Футуна",
+   "Французская Гвіяна",
+   "Французская Палінезія",
+   "Французскія Паўднёвыя і Антарктычныя тэрыторыі",
+   "рэгіён Іль-дэ-Франс",
+   "рэгіён Авернь — Рона — Альпы",
+   "рэгіён Брэтань",
+   "рэгіён Корсіка",
+   "рэгіён Нармандыя",
+   "рэгіён Новая Аквітанія",
+   "рэгіён Пеі-дэ-ла-Луар",
+   "рэгіён Праванс — Альпы — Лазурны Бераг",
+   "рэгіён Цэнтр — Даліна Луары"
+  ],
+  "bg": [
+   "Бретан",
+   "Бургундия-Франш Конте",
+   "Гваделупа",
+   "Гранд Ест",
+   "Ил дьо Франс",
+   "Клипертон",
+   "Корсика",
+   "Майот",
+   "Мартиника",
+   "Нова Аквитания",
+   "Нова Каледония",
+   "Нормандия",
+   "О дьо Франс",
+   "Оверн-Рона-Алпи",
+   "Окситания",
+   "Пеи дьо ла Лоар",
+   "Прованс-Алпи-Лазурен бряг",
+   "Реюнион",
+   "Сен Бартелми",
+   "Сен Мартен",
+   "Сен Пиер и Микелон",
+   "Уолис и Футуна",
+   "Френска Гвиана",
+   "Френска Полинезия",
+   "Френски южни и антарктически територии",
+   "Център-Вал дьо Лоар"
+  ],
+  "bn": [
+   "অক্সিতানি",
+   "ইল্‌-দ্য-ফ্রঁস",
+   "ও-দ্য-ফ্রঁস",
+   "ওভের্ন-রোন-আল্প",
+   "ওয়ালিস ও ফুটুনা",
+   "কর্স",
+   "ক্লিপারটন দ্বীপপুঞ্জ",
+   "গুয়াদলুপ",
+   "গ্রঁতেস্ত",
+   "নতুন ক্যালিডোনিয়া",
+   "নরমঁদি",
+   "নুভেল-আকিতেন",
+   "পেই দ্য লা লোয়ার",
+   "প্রোভঁস-আল্প-কোত দাজ্যুর",
+   "ফরাসি গায়ানা",
+   "ফরাসি পলিনেশিয়া",
+   "বুর্গোইন-ফ্রঁশ-কোঁতে",
+   "ব্রতাইন",
+   "মায়োত",
+   "মার্তিনিক",
+   "রেউনিওঁ",
+   "সঁত্র-ভাল দ্য লোয়ার",
+   "সাঁ পিয়ের ও মিক‌লোঁ",
+   "সেন্ট-বার্থেলেমি"
+  ],
+  "bo": [
+   "ཁེ་ལེབ་ཕུ་ཏེན་གླིང་ཕྲན་",
+   "ཁོར་སི་ཁ་གླིང་ཕྲན།",
+   "ཕོ་རོའོ་ཝང་སི་ཝལ་ཕེས་ཁོ་ཏེ་ད་ཟུར།"
+  ],
+  "bs": [
+   "Bretanja",
+   "Centre",
+   "Francuska Gvajana",
+   "Francuska Polinezija",
+   "Gvadalupe",
+   "Korzika",
+   "Martinik",
+   "Mayotte",
+   "Nova Kaledonija",
+   "Ostrvo Clipperton",
+   "Réunion",
+   "Saint Martin",
+   "Sveti Bartolomej",
+   "Sveti Petar i Mikelon",
+   "Wallis i Futuna",
+   "Île-de-France"
+  ],
+  "ca": [
+   "Alts de França",
+   "Alvèrnia-Roine-Alps",
+   "Borgonya-Franc Comtat",
+   "Bretanya",
+   "Centre-Vall del Loira",
+   "Còrsega",
+   "Gran Est",
+   "Guadalupe",
+   "Guaiana Francesa",
+   "Illa de França",
+   "Illa de la Reunió",
+   "Martinica",
+   "Mayotte",
+   "Normandia",
+   "Nova Aquitània",
+   "Nova Caledònia",
+   "Occitània",
+   "País del Loira",
+   "Polinèsia Francesa",
+   "Provença-Alps-Costa Blava",
+   "Saint Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre i Miquelon",
+   "Terres Australs i Antàrtiques Franceses",
+   "Wallis i Futuna",
+   "illa Clipperton"
+  ],
+  "ckb": [
+   "سەینت بارتێلێمی",
+   "سەینت پیێر و میکێلۆن",
+   "مارتینیک",
+   "نۆوڤیلا-ئاکویتن",
+   "والیس و فوتونا",
+   "پۆلینێزیای فەڕەنسی",
+   "ڕیۆنیۆن",
+   "کورسیکا",
+   "کۆمەڵەی ھەرێمیی سەینت مارتن",
+   "گوادلۆپ",
+   "گویانای فەڕەنسی"
+  ],
+  "cs": [
+   "Auvergne-Rhône-Alpes",
+   "Bretaň",
+   "Burgundsko-Franche-Comté",
+   "Centre-Val de Loire",
+   "Clippertonův ostrov",
+   "Francouzská Guyana",
+   "Francouzská Polynésie",
+   "Francouzská jižní a antarktická území",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinik",
+   "Mayotte",
+   "Normandie",
+   "Nová Akvitánie",
+   "Nová Kaledonie",
+   "Okcitánie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Pierre a Miquelon",
+   "Svatý Bartoloměj",
+   "Svatý Martin",
+   "Wallis a Futuna",
+   "Île-de-France"
+  ],
+  "cy": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Breizh",
+   "Caledonia Newydd",
+   "Centre",
+   "Corsica",
+   "Cymuned Saint Martin Ffrengig",
+   "Grand Est",
+   "Guadeloupe",
+   "Guyane",
+   "Hauts-de-France",
+   "Martinique",
+   "Mayotte",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Ocsitania",
+   "Pays de la Loire",
+   "Polynesia Ffrengig",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint-Pierre-et-Miquelon",
+   "Tiroedd Deheuol ac Antarctig Ffrainc",
+   "Wallis a Futuna",
+   "Ynys Clipperton",
+   "Île-de-France"
+  ],
+  "da": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clippertonøen",
+   "Fransk Guyana",
+   "Fransk Polynesien",
+   "Franske Sydlige og Antarktiske Territorier",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Ny Kaledonien",
+   "Occitanie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre og Miquelon",
+   "Wallis og Futuna",
+   "Île-de-France"
+  ],
+  "de": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clipperton-Insel",
+   "Französisch-Guayana",
+   "Französisch-Polynesien",
+   "Französische Süd- und Antarktisgebiete",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Neukaledonien",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Okzitanien",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d’Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre und Miquelon",
+   "Wallis und Futuna",
+   "Île-de-France"
+  ],
+  "dv": [
+   "ނިއު ކެލެޑޯނިއާ",
+   "ރިޔޫނިއަން",
+   "ވާލީ އަދި ފުތޫނާ",
+   "މާޓިނީކޫ",
+   "ފަރަންސޭސި ގީނާ",
+   "ފަރަންސޭސި ޕޮލިނޭޝިއާ",
+   "ގޯޑިލޫޕު",
+   "ސަންތި ޕިއޭރޭ އާއި މިކުއެލޯން"
+  ],
+  "el": [
+   "Άγιος Βαρθολομαίος",
+   "Άγιος Μαρτίνος",
+   "Βουργουνδία-Φρανς-Κοντέ",
+   "Βρετάνη",
+   "Γαλλικά Νότια και Ανταρκτικά Εδάφη",
+   "Γαλλική Γουιάνα",
+   "Γαλλική Πολυνησία",
+   "Γκραντ Εστ",
+   "Γουαδελούπη",
+   "Ιλ-ντε-Φρανς",
+   "Κορσική",
+   "Μαγιότ",
+   "Μαρτινίκα",
+   "Νέα Ακουιτανία",
+   "Νέα Καληδονία",
+   "Νήσος Κλίπερτον",
+   "Νορμανδία",
+   "Οξιτανία",
+   "Ουαλίς και Φουτουνά",
+   "Περιοχές του Λίγηρα",
+   "Προβηγκία-Άλπεις-Κυανή Ακτή",
+   "Ρεϋνιόν",
+   "Σαιν-Πιερ και Μικελόν",
+   "Σαντρ-Βαλ ντε Λουάρ",
+   "Ω-ντε-Φρανς",
+   "Ωβέρνη-Ρον-Αλπ"
+  ],
+  "en": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Brittany",
+   "Centre-Val de Loire",
+   "Clipperton Island",
+   "Corsica",
+   "French Guiana",
+   "French Polynesia",
+   "French Southern and Antarctic Lands",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Martinique",
+   "Mayotte",
+   "New Caledonia",
+   "Normandy",
+   "Nouvelle-Aquitaine",
+   "Occitania",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint Pierre and Miquelon",
+   "Saint-Martin",
+   "Wallis and Futuna",
+   "Île-de-France"
+  ],
+  "eo": [
+   "Aŭvernjo-Rodano-Alpoj",
+   "Bretonio",
+   "Burgonjo-Franĉkonteo",
+   "Centro-Valo de Luaro",
+   "Franca Gujano",
+   "Franca Polinezio",
+   "Francaj Sudaj kaj Antarktaj Teritorioj",
+   "Francilio",
+   "Grand Est",
+   "Gvadelupo",
+   "Hauts-de-France",
+   "Klipertono",
+   "Korsiko",
+   "Luarlandoj",
+   "Majoto",
+   "Martiniko",
+   "Normandio",
+   "Nov-Kaledonio",
+   "Nova Akvitanio",
+   "Okcitanio",
+   "Provenco-Alpoj-Bordo Lazura",
+   "Reunio",
+   "Saint-Barthélemy",
+   "Sankt-Marteno",
+   "Sankta-Piero kaj Mikelono",
+   "Valiso kaj Futuno"
+  ],
+  "es": [
+   "Alta Francia",
+   "Auvernia-Ródano-Alpes",
+   "Borgoña-Franco Condado",
+   "Bretaña",
+   "Centro-Valle de Loira",
+   "Córcega",
+   "Gran Este",
+   "Guadalupe",
+   "Guayana Francesa",
+   "Isla Clipperton",
+   "Isla de Francia",
+   "Martinica",
+   "Mayotte",
+   "Normandía",
+   "Nueva Aquitania",
+   "Nueva Caledonia",
+   "Occitania",
+   "Países del Loira",
+   "Polinesia Francesa",
+   "Provenza-Alpes-Costa Azul",
+   "Reunión",
+   "San Bartolomé",
+   "San Martín",
+   "San Pedro y Miquelón",
+   "Tierras Australes y Antárticas Francesas",
+   "Wallis y Futuna"
+  ],
+  "et": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Clipperton",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Keskpiirkond",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Normandia",
+   "Nouvelle-Aquitaine",
+   "Oksitaania",
+   "Pays de la Loire",
+   "Prantsuse Guajaana",
+   "Prantsuse Lõunaalad",
+   "Prantsuse Polüneesia",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre ja Miquelon",
+   "Uus-Kaledoonia",
+   "Wallis ja Futuna",
+   "Île-de-France"
+  ],
+  "eu": [
+   "Akitania Berria",
+   "Auvernia-Rodano-Alpeak",
+   "Borgoina-Franche-Comté",
+   "Bretainia",
+   "Clipperton uhartea",
+   "Ekialde Handia",
+   "Erdialdea-Loira Harana",
+   "Frantzia Garaia",
+   "Frantziaren lurralde austral eta antartikoak",
+   "Guadalupe",
+   "Guyana Frantsesa",
+   "Kaledonia Berria",
+   "Korsika",
+   "Loirerria",
+   "Martinika",
+   "Mayotte",
+   "Normandia",
+   "Okzitania",
+   "Polinesia Frantsesa",
+   "Proventza-Alpeak-Kosta Urdina",
+   "Réunion",
+   "Saint-Pierre eta Mikelune",
+   "San Bartolome",
+   "San Martin",
+   "Wallis eta Futuna",
+   "Île-de-France"
+  ],
+  "fa": [
+   "آکیتن-لیموزن-پواتو-شرانت",
+   "اوورنی-رون-آلپ",
+   "اکسیتنی",
+   "ایل-دو-فرانس",
+   "بریتانی",
+   "بورگوین-فرانش-کنته",
+   "جزیره کلیپرتون",
+   "جزیره گوادلوپ",
+   "رئونیون",
+   "سانتر-وال دو لوآر",
+   "سرزمین‌های جنوبی و جنوبگانی فرانسه",
+   "سن پیر و میکلن",
+   "سنت بارثلمی",
+   "سنت مارتین فرانسه",
+   "مارتینیک",
+   "مایوت",
+   "نرماندی",
+   "نور-پا-دو-کاله-پیکاردی",
+   "والیس و فوتونا",
+   "پروانس آلپ‌-کوت دازور",
+   "پلی‌نزی فرانسه",
+   "پیی دو لا لوآر",
+   "کالدونیای جدید",
+   "کُرس",
+   "گرانت است",
+   "گویان فرانسه"
+  ],
+  "fi": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clippertoninsaari",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Normandia",
+   "Oksitania",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d’Azur",
+   "Ranskan Guayana",
+   "Ranskan Polynesia",
+   "Ranskan eteläiset ja antarktiset alueet",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre ja Miquelon",
+   "Uusi-Akvitania",
+   "Uusi-Kaledonia",
+   "Wallis ja Futuna",
+   "Île-de-France"
+  ],
+  "fj": [
+   "Niu Kaletonia",
+   "Varanise Guiana"
+  ],
+  "fo": [
+   "Franska Gujana",
+   "Franska Polynesia",
+   "Guadeloupe",
+   "Martinique",
+   "Nýkaledónia",
+   "Saint-Pierre og Miquelon"
+  ],
+  "fr": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Corse",
+   "Grand Est",
+   "Guadeloupe",
+   "Guyane",
+   "Hauts-de-France",
+   "La Passion–Clipperton",
+   "La Réunion",
+   "Martinique",
+   "Mayotte",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Nouvelle-Calédonie",
+   "Occitanie",
+   "Pays de la Loire",
+   "Polynésie française",
+   "Provence-Alpes-Côte d'Azur",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre-et-Miquelon",
+   "Terres australes et antarctiques françaises",
+   "Wallis-et-Futuna",
+   "Île-de-France"
+  ],
+  "ga": [
+   "An Normainn",
+   "An Ocsatáin",
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Centre-Val de Loire",
+   "Grand Est",
+   "Guadalúip",
+   "Guáin na Fraince",
+   "Hauts-de-France",
+   "La Réunion",
+   "Martinique",
+   "Mayotte",
+   "Nouvelle-Aquitaine",
+   "Pays de la Loire",
+   "Polainéis na Fraince",
+   "Provence-Alpes-Côte d'Azur",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre-et-Miquelon",
+   "Vailís agus Futúna",
+   "an Bhriotáin",
+   "an Chorsaic",
+   "an Nua-Chaladóin",
+   "Île-de-France"
+  ],
+  "gl": [
+   "Altos de Francia",
+   "Auvernia-Ródano-Alpes",
+   "Borgoña-Franco Condado",
+   "Bretaña",
+   "Centro-Val de Loira",
+   "Córsega",
+   "Gran Leste",
+   "Guadalupe",
+   "Güiana Francesa",
+   "Illa Clipperton",
+   "Illa de Francia",
+   "Martinica",
+   "Mayotte",
+   "Normandía",
+   "Nova Aquitania",
+   "Nova Caledonia",
+   "Occitania",
+   "Países do Loira",
+   "Polinesia Francesa",
+   "Provenza-Alpes-Costa Azul",
+   "Reunión",
+   "Saint-Barthélemy",
+   "San Martiño",
+   "San Pedro e Miquelón",
+   "Terras Austrais e Antárticas Francesas",
+   "Wallis e Futuna"
+  ],
+  "gn": [
+   "Gujána Hyãsiapegua"
+  ],
+  "gu": [
+   "ક્લિપેરટન આઇલેન્ડ",
+   "ગ્વાડેલોપ",
+   "ન્યુ કેલેડોનિયા",
+   "ફ્રેંચ પોલિનેશિયા",
+   "ફ્રેન્ચ ગુયાના",
+   "ફ્રેન્ચ સધર્ન એન્ડ એન્ટાર્કટિક લેન્ડ્સ",
+   "માર્ટીનીક",
+   "મેયોટ",
+   "રિયુનિયન",
+   "વાલીસ એન્ડ ફુટુના",
+   "સેંટ-બાર્થેલેમી",
+   "સેન્ટ પીઅર એન્ડ મિકેલોન"
+  ],
+  "ha": [
+   "Bourgogne-Franche-Comté",
+   "Korsika",
+   "Martinique",
+   "Normandie",
+   "Occitanie",
+   "Pays de la Loire"
+  ],
+  "he": [
+   "או-דה-פראנס",
+   "אוברן-רון-אלפ",
+   "אוקסיטניה",
+   "איל-דה-פראנס",
+   "אקיטן החדשה",
+   "בורגון-פראנש-קונטה",
+   "ברטאן",
+   "גוואדלופ",
+   "גיאנה הצרפתית",
+   "גראנד אסט",
+   "הארצות הדרומיות והאנטארקטיות של צרפת",
+   "ואליס ופוטונה",
+   "מיוט",
+   "מרטיניק",
+   "נורמנדי",
+   "סאנטר-עמק הלואר",
+   "סן ברתלמי",
+   "סן מרטן",
+   "סן-פייר ומיקלון",
+   "פולינזיה הצרפתית",
+   "פיי דה לה לואר",
+   "פרובאנס-אלפ-קוט ד'אזור",
+   "קורסיקה",
+   "קלדוניה החדשה",
+   "קליפרטון",
+   "ראוניון"
+  ],
+  "hi": [
+   "ईल-द-फ़्राँस",
+   "ओ-द-फ़्राँस",
+   "ओक्सितानी",
+   "ओवेर्न्य-रोन-आल्प",
+   "कोर्सिका",
+   "क्लिपरटन द्वीप",
+   "गुआदेलूप",
+   "ग्राँद एस्त",
+   "दक्षिण फ्रांसीसी और अंटार्कटिक लैंड",
+   "नया कैलेडोनिया",
+   "नुवेल-अकितेन",
+   "नोर्मंडी",
+   "पेई द ला ल्वार",
+   "प्रोवाँस-आल्प-कोत दाज़ुर",
+   "फ़्रान्सीसी गुयाना",
+   "फ़्रान्सीसी पॉलिनेशिया",
+   "बुर्गोन्य-फ़्राँश-कोंते",
+   "मार्टीनिक",
+   "मेयोट",
+   "रेयूनियों",
+   "वालिस और फ़्यूचूना",
+   "सन्त पियर और मिकलान",
+   "साँत्र-वाल द ल्वार",
+   "सेंट बार्थेलेमी",
+   "सेंट मार्टिन की सामूहिकता"
+  ],
+  "hr": [
+   "Auvergne-Rona-Alpe",
+   "Bretanja",
+   "Burgundija-Franche-Comté",
+   "Centre-Val de Loire",
+   "Francuska Gvajana",
+   "Francuska Polinezija",
+   "Francuski južni i antarktički teritoriji",
+   "Grand Est",
+   "Gvadalupa",
+   "Hauts-de-France",
+   "Korzika",
+   "Martinik",
+   "Mayotte",
+   "Normandija",
+   "Nova Akvitanija",
+   "Nova Kaledonija",
+   "Otok Clipperton",
+   "Provansa-Alpe-Azurna obala",
+   "Regija Loire",
+   "Réunion",
+   "Saint Barthélemy",
+   "Sveti Petar i Mikelon",
+   "Wallis i Futuna",
+   "Île-de-France"
+  ],
+  "ht": [
+   "Giyàn franse",
+   "Gwadloup",
+   "Kors",
+   "La Reyinyon",
+   "Matinik",
+   "Nouvèl Kaledoni",
+   "Oksitani"
+  ],
+  "hu": [
+   "Auvergne-Rhône-Alpes",
+   "Bretagne",
+   "Burgundia-Franche-Comté",
+   "Centre-Val de Loire",
+   "Clipperton-sziget",
+   "Francia Guyana",
+   "Francia Polinézia",
+   "Francia déli és antarktiszi területek",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korzika",
+   "Loire mente",
+   "Martinique",
+   "Mayotte",
+   "Normandia",
+   "Okcitánia",
+   "Provence-Alpes-Côte d’Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre és Miquelon",
+   "Wallis és Futuna",
+   "Île-de-France",
+   "Új-Aquitania",
+   "Új-Kaledónia"
+  ],
+  "hy": [
+   "Բուգունդիա – Ֆրանշ Կոնտե",
+   "Բրետան",
+   "Գվադելուպա",
+   "Գրանդ Էստ",
+   "Իլ դը Ֆրանս",
+   "Լուարայի երկիր",
+   "Լուարի Կենտրոնական Հովիտ",
+   "Կլիպպերտոն",
+   "Կորսիկա",
+   "Մայոտ",
+   "Մարտինիկա",
+   "Նոր Ակվիտանիա",
+   "Նոր Կալեդոնիա",
+   "Նորմանդիա",
+   "Ուոլիս և Ֆուտունա",
+   "Պրովանս-Ալպեր-Լազուր ափ",
+   "Ռեյունյոն",
+   "Սեն Մարտեն",
+   "Սեն Պիեռ և Միքելոն",
+   "Սուրբ Բարդուղիմեոսի կղզի",
+   "Օ-դը-Ֆրանս",
+   "Օկսիտանիա",
+   "Օվրեն-Ռոն-Ալպեր",
+   "Ֆրանսիական Գվիանա",
+   "Ֆրանսիական Պոլինեզիա"
+  ],
+  "id": [
+   "Aquitaine-Baru",
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretonia",
+   "Centre",
+   "Daratan Selatan dan Antarktika Perancis",
+   "Grand Est",
+   "Guadeloupe",
+   "Guyana Prancis",
+   "Hauts-de-France",
+   "Kaledonia Baru",
+   "Korsika",
+   "Mayotte",
+   "Normandia",
+   "Occitania",
+   "Pays de la Loire",
+   "Polinesia Prancis",
+   "Provence-Alpes-Côte d'Azur",
+   "Pulau Clipperton",
+   "Pulau Martinik",
+   "Réunion",
+   "Saint Martin",
+   "Saint Pierre dan Miquelon",
+   "Saint-Barthélemy",
+   "Wallis dan Futuna",
+   "Île-de-France"
+  ],
+  "ig": [
+   "Mayotte",
+   "Réunion"
+  ],
+  "is": [
+   "Auvergne-Rhône-Alpes",
+   "Bretanía",
+   "Búrgund-Franche-Comté",
+   "Centre-Val de Loire",
+   "Clipperton-eyja",
+   "Franska Gvæjana",
+   "Franska Pólýnesía",
+   "Frönsku suðlægu landsvæðin",
+   "Grand Est",
+   "Gvadelúpeyjar",
+   "Hauts-de-France",
+   "Korsíka",
+   "Martinique",
+   "Mayotte",
+   "Normandí",
+   "Nýja-Akvitanía",
+   "Nýja-Kaledónía",
+   "Occitanie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Sankti Pierre og Miquelon",
+   "Wallis- og Fútúnaeyjar",
+   "Île-de-France"
+  ],
+  "it": [
+   "Alta Francia",
+   "Alvernia-Rodano-Alpi",
+   "Borgogna-Franca Contea",
+   "Bretagna",
+   "Centro-Valle della Loira",
+   "Corsica",
+   "Grand Est",
+   "Guadalupa",
+   "Guyana francese",
+   "Isola Clipperton",
+   "Martinica",
+   "Mayotte",
+   "Normandia",
+   "Nuova Aquitania",
+   "Nuova Caledonia",
+   "Occitania",
+   "Paesi della Loira",
+   "Polinesia francese",
+   "Provenza-Alpi-Costa Azzurra",
+   "Riunione",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre e Miquelon",
+   "Terre Australi e Antartiche Francesi",
+   "Wallis e Futuna",
+   "Île-de-France"
+  ],
+  "ja": [
+   "イル＝ド＝フランス地域圏",
+   "ウォリス・フツナ",
+   "オクシタニア地域圏",
+   "オーヴェルニュ＝ローヌ＝アルプ地域圏",
+   "オー＝ド＝フランス地域圏",
+   "クリッパートン島",
+   "グアドループ",
+   "グラン・テスト地域圏",
+   "コルシカ島",
+   "サントル＝ヴァル・ド・ロワール",
+   "サンピエール島・ミクロン島",
+   "サン・バルテルミー島",
+   "サン・マルタン",
+   "ニューカレドニア",
+   "ヌーヴェル＝アキテーヌ地域圏",
+   "ノルマンディー地域圏",
+   "フランス領ギアナ",
+   "フランス領ポリネシア",
+   "フランス領南方・南極地域",
+   "ブルゴーニュ＝フランシュ＝コンテ地域圏",
+   "ブルターニュ地域圏",
+   "プロヴァンス＝アルプ＝コート・ダジュール地域圏",
+   "ペイ・ド・ラ・ロワール地域圏",
+   "マヨット",
+   "マルティニーク",
+   "レユニオン"
+  ],
+  "ka": [
+   "ახალი კალედონია",
+   "ბრეტანი",
+   "გვადელუპა",
+   "ილ-დე-ფრანსი",
+   "კლიპერტონი",
+   "კორსიკა",
+   "ლუარის რეგიონი",
+   "მაიოტა",
+   "მარტინიკა",
+   "ნორმანდია",
+   "ოვერნი-რონა-ალპები",
+   "პროვანსი-ალპები-ლაჟვარდოვანი ნაპირი",
+   "რეიუნიონი",
+   "საფრანგეთის გვიანა",
+   "საფრანგეთის პოლინეზია",
+   "საფრანგეთის სამხრეთული და ანტარქტიდული ტერიტორია",
+   "სენ-ბართელმი",
+   "სენ-მარტენი",
+   "სენ-პიერი და მიკელონი",
+   "უოლისი და ფუტუნა",
+   "ცენტრი"
+  ],
+  "kk": [
+   "Бретань",
+   "Бургундия — Франш-Конте",
+   "Гваделупа",
+   "Гранд-Эст",
+   "Жаңа Аквитания",
+   "Жаңа Каледония",
+   "Иль-де-Франс",
+   "Клиппертон",
+   "Корсика аралы",
+   "Майотт",
+   "Мартиника",
+   "Нормандия",
+   "О-де-Франс",
+   "Овернь — Рона — Альпі",
+   "Окситания",
+   "Орталық — Луара алқабы",
+   "Пеи-де-ла-Луар",
+   "Прованс — Альпі — Лазур жағалауы",
+   "Реюньон",
+   "Сен-Бартелеми",
+   "Сен-Мартен",
+   "Сен-Пьер және Микелон",
+   "Уоллис және Футуна",
+   "Франция Полинезиясы",
+   "Францияның оңтүстік және Антарктикалық аймақтары",
+   "Француз Гвианасы"
+  ],
+  "km": [
+   "អ៊ីលដឺហ្រ្វែន"
+  ],
+  "kn": [
+   "ಕಾರ್ಸಿಕ",
+   "ಕ್ಲಿಪ್ಪರ್ಟನ್ ದ್ವೀಪ",
+   "ಗುಡೆಲೋಪ್",
+   "ನ್ಯೂ ಕ್ಯಾಲೆಡೋನಿಯಾ",
+   "ಫ್ರೆಂಚ್ ಗಯಾನ",
+   "ಫ್ರೆಂಚ್ ದಕ್ಷಿಣ ಮತ್ತು ಅಂಟಾರ್ಕ್ಟಿಕ್ ಭೂಪ್ರದೇಶಗಳು",
+   "ಫ್ರೆಂಚ್ ಪಾಲಿನೇಷ್ಯಾ",
+   "ಮಯೊಟ್ಟೆ",
+   "ಮಾರ್ಟಿನಿಕ್",
+   "ರೀಯೂನಿಯನ್",
+   "ವಾಲ್ಲಿಸ್ ಮತ್ತು ಫುಟುನಾ",
+   "ಸೇಂಟ್ ಪಿಯರೆ ಮತ್ತು ಮಿಕೆಲನ್",
+   "ಸೇಂಟ್-ಬಾರ್ಥೆಲೆಮಿ"
+  ],
+  "ko": [
+   "과들루프",
+   "그랑테스트",
+   "노르망디",
+   "누벨아키텐",
+   "누벨칼레도니",
+   "레위니옹",
+   "마르티니크",
+   "마요트",
+   "부르고뉴프랑슈콩테",
+   "브르타뉴",
+   "상트르",
+   "생마르탱",
+   "생바르텔레미",
+   "생피에르 미클롱",
+   "오드프랑스",
+   "오베르뉴론알프",
+   "옥시타니",
+   "왈리스 푸투나",
+   "일드프랑스",
+   "코르시카",
+   "클리퍼턴섬",
+   "페이드라루아르",
+   "프랑스령 기아나",
+   "프랑스령 남방 및 남극 지역",
+   "프랑스령 폴리네시아",
+   "프로방스알프코트다쥐르"
+  ],
+  "ku": [
+   "Bourgogne-Franche-Comté",
+   "Bretanya",
+   "Centre",
+   "Grand Est",
+   "Guadeloupe",
+   "Guyaneya Fransî",
+   "Hauts-de-France",
+   "Kaledonyaya Nû",
+   "Korsîka",
+   "Martînîk",
+   "Normandî",
+   "Occitanie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Reunyon",
+   "Saint-Pierre û Miquelon",
+   "Île-de-France"
+  ],
+  "ky": [
+   "Бретан",
+   "Гваделупа",
+   "Гвиана",
+   "Жаңы Каледония",
+   "Клиппертон",
+   "Корсика",
+   "Майотта",
+   "Мартиника",
+   "Полинезия",
+   "Реюньон департаменти",
+   "Сен-Бартелеми",
+   "Сенпьер жана Микелон",
+   "Уоллис жана Футуна"
+  ],
+  "lb": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Departement Guadeloupe",
+   "Departement La Réunion",
+   "Departement Martinique",
+   "Departement Mayotte",
+   "Franséisch Süd- an Antarktisgebidder",
+   "Franséisch-Polynesien",
+   "Grand Est",
+   "Guyane",
+   "Hauts-de-France",
+   "Korsika",
+   "Nei-Aquitaine",
+   "Neikaledonien",
+   "Normandie",
+   "Occitanie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre a Miquelon",
+   "Wallis a Futuna",
+   "Île-de-France"
+  ],
+  "lo": [
+   "ກຸຍຢານຝຣັ່ງ",
+   "ໂປລີເນຊີ ຝຣັ່ງ"
+  ],
+  "lt": [
+   "Aukštutinė Prancūzija",
+   "Bretanė",
+   "Burgundija–Franš Kontė",
+   "Centras",
+   "Didieji Rytai",
+   "Gvadelupa",
+   "Il de Fransas",
+   "Klipertono sala",
+   "Korsika",
+   "Luaros kraštas",
+   "Majotas",
+   "Martinika",
+   "Naujoji Akvitanija",
+   "Naujoji Kaledonija",
+   "Oksitanija",
+   "Overnė-Rona-Alpės",
+   "Prancūzijos Gviana",
+   "Prancūzijos Pietų Sritys",
+   "Prancūzijos Polinezija",
+   "Provansas-Alpės-Žydrasis Krantas",
+   "Reunjonas",
+   "San Martenas",
+   "Sen Pjeras ir Mikelonas",
+   "Volisas ir Futūna",
+   "Šv. Bartolomėjaus sala"
+  ],
+  "lv": [
+   "Bretaņa",
+   "Burgundija—Franškontē",
+   "Centrs-Valdeluāra",
+   "Francijas Dienvidjūru un Antarktikas Zemes",
+   "Franču Polinēzija",
+   "Grandesta",
+   "Gvadelupa",
+   "Gviāna",
+   "Ildefransa",
+   "Jaunakvitānija",
+   "Jaunkaledonija",
+   "Klipertona sala",
+   "Korsika",
+   "Luāra",
+   "Majota",
+   "Martinika",
+   "Normandija",
+   "Odefransa",
+   "Oksitānija",
+   "Overņa-Rona-Alpi",
+   "Provansa-Alpi-Azūra Krasts",
+   "Reinjona",
+   "Senbartelmī",
+   "Senmartēna",
+   "Senpjēra un Mikelona",
+   "Volisa un Futuna"
+  ],
+  "mg": [
+   "Centre",
+   "Guadeloupe",
+   "Guyane",
+   "Kaledônia-Vaovao",
+   "Kôrsa",
+   "La Réunion",
+   "Martinique",
+   "Mayotte",
+   "Polinezia frantsay",
+   "Provence-Alpes-Côte d'Azur",
+   "Île-de-France"
+  ],
+  "mi": [
+   "Corsica",
+   "Kaiana Wīwī",
+   "Kuarerupe",
+   "Niu Karetōnia",
+   "Nouvelle-Aquitaine",
+   "Porinīhia Wīwī",
+   "Réunion",
+   "Wārihi me Whutuna"
+  ],
+  "mk": [
+   "Бретања",
+   "Бургундија-Франш Конте",
+   "Валис и Футуна",
+   "Гваделуп",
+   "Голем Исток",
+   "Горна Франција",
+   "Ил-де Франс",
+   "Клипертон",
+   "Корзика",
+   "Лоарски Крај",
+   "Мартиник",
+   "Мајот",
+   "Нова Аквитанија",
+   "Нова Каледонија",
+   "Нормандија",
+   "Оверњ-Рона-Алпи",
+   "Окситанија",
+   "Прованса-Алпи-Азурен Брег",
+   "Реинион",
+   "Свети Вартоломеј",
+   "Свети Мартин",
+   "Свети Петар и Микелон",
+   "Француска Гвајана",
+   "Француска Полинезија",
+   "Француски Јужни и Антарктички Земји",
+   "Центар-Долина на Лоара"
+  ],
+  "ml": [
+   "ഇൽ-ദ്-ഫ്രാൻസ്",
+   "ഗ്വാദെലൂപ്",
+   "ന്യൂ കാലിഡോണിയ",
+   "ഫ്രഞ്ച് ഗയാന",
+   "ഫ്രഞ്ച് പോളിനേഷ്യ",
+   "മായോട്ടെ",
+   "റീയൂണിയൻ"
+  ],
+  "mn": [
+   "Бретань муж",
+   "Бургунд муж",
+   "Гранд Эст",
+   "Иль-де-Франс",
+   "Корсика",
+   "Майотте",
+   "Норманди",
+   "Нувел-Аквитани",
+   "О-де-Франс",
+   "Овернь-Рона-Альп",
+   "Окситани",
+   "Пеи де ла Луар",
+   "Прованс-Альп-Номин эрэг",
+   "Реюньон",
+   "Сен-Пьер ба Микелон",
+   "Төв-Вал де Луар",
+   "Францын Гвиана",
+   "Францын Полинез",
+   "Шинэ Каледони"
+  ],
+  "mr": [
+   "इल-दा-फ्रान्स",
+   "ऑक्सितानी",
+   "ऑत-दा-फ्रान्स",
+   "ऑव्हेर्न्य-रोन-आल्प",
+   "कॉर्स",
+   "क्लिपरटोन आइसलँड",
+   "ग्रांद एस्त",
+   "ग्वादेलोप",
+   "नुव्हेल-अ‍ॅकितेन",
+   "नॉर्मंदी",
+   "न्यू कॅलिडोनिया",
+   "पेई दा ला लोआर",
+   "प्रोव्हाँस-आल्प-कोत देझ्युर",
+   "फ्रान्सचे दक्षिणी व अंटार्क्टिक भूभाग",
+   "फ्रेंच गयाना",
+   "फ्रेंच पॉलिनेशिया",
+   "बूर्गान्य-फ्रांश-कोंते",
+   "ब्रत्तान्य",
+   "मायोत",
+   "मार्टिनिक",
+   "रेयूनियों",
+   "वालिस व फुतुना",
+   "साँत्र",
+   "सेंट पियेर व मिकेलो",
+   "सेंट बार्थेलेमी",
+   "सेंट मार्टिन"
+  ],
+  "ms": [
+   "Bretagne",
+   "Centre",
+   "Corse",
+   "Grand Est",
+   "Guadeloupe",
+   "Guiana Perancis",
+   "Martinique",
+   "Mayotte",
+   "New Caledonia",
+   "Nouvelle-Aquitaine",
+   "Occitania",
+   "Pays de la Loire",
+   "Polinesia Perancis",
+   "Provence-Alpes-Côte d'Azur",
+   "Pulau Clipperton",
+   "Réunion",
+   "Saint Pierre dan Miquelon",
+   "Saint-Barthelemy",
+   "Selatan Perancis dan Tanah Antartika",
+   "Wallis dan Futuna",
+   "Île-de-France"
+  ],
+  "mt": [
+   "Auvergne-Rhône-Alpes",
+   "Clipperton",
+   "Grand Est",
+   "Guadeloupe",
+   "Guyana Franċiża",
+   "Gżejjer tan-Nofsinhar u Ibħra Awstrali Franċiżi",
+   "Ile-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "New Caledonia",
+   "Normandija",
+   "Nouvelle-Aquitaine",
+   "Occitanie",
+   "Polineżja Franċiża",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint Martin",
+   "Saint Pierre u Miquelon",
+   "Wallis u Futuna"
+  ],
+  "my": [
+   "ကော်စီကာ",
+   "ဂရံတဲ့စ်တ်တိုင်း",
+   "ဂွါဒလ်ကျွန်း",
+   "ဆံတရ-ဗာလ် ဒ လွာရ်တိုင်း",
+   "နယူးကလီဒိုနီးယား",
+   "နူဗဲလ်-အာကီတဲန်တိုင်း",
+   "နောရ်မံဒီတိုင်း",
+   "ပယ်အီ ဒ လာ လွာရ်တိုင်း",
+   "ပရောဗံ့စ်-အာလ်ပ်-ကို့တ် ဒါဂျူရ်တိုင်း",
+   "ပြင်သစ်ပိုင် ဂီယာနာ",
+   "ဘရတာညီတိုင်း",
+   "ဘူရ်ဂေါ်ညီ-ဖရံရှ်-ကောင်တေတိုင်း",
+   "မာတီနစ်",
+   "ဝေါလစ်နှင့်ဖူကျူးနား",
+   "အိုဗဲရ်ညီ-ရွန်-အာလ်ပ်တိုင်း",
+   "အို့-ဒ-ဖရံ့စ်တိုင်း",
+   "အီလ်-ဒ-ဖရံ့စ်တိုင်း",
+   "အော့က်ဆီတာနီတိုင်း"
+  ],
+  "nb": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre",
+   "Clipperton",
+   "De franske sørterritorier",
+   "Fransk Guyana",
+   "Fransk Polynesia",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Ny-Caledonia",
+   "Occitanie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre og Miquelon",
+   "Wallis- og Futunaøyene",
+   "Île-de-France"
+  ],
+  "ne": [
+   "ग्वाडलप",
+   "फ्रेन्च गुयना",
+   "रेयुनियोँ",
+   "सेन्ट मार्टिन"
+  ],
+  "nl": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clipperton",
+   "Corsica",
+   "Frans-Guyana",
+   "Frans-Polynesië",
+   "Franse Zuidelijke Gebieden",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Martinique",
+   "Mayotte",
+   "Nieuw-Caledonië",
+   "Normandië",
+   "Nouvelle-Aquitaine",
+   "Occitanië",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Pierre en Miquelon",
+   "Sint-Maarten",
+   "Wallis en Futuna",
+   "Île-de-France"
+  ],
+  "om": [
+   "Fireenchi Giyaanaa"
+  ],
+  "pa": [
+   "ਕਾਰਸਿਕਾ",
+   "ਗੁਆਡਲੂਪ",
+   "ਨਿਊ ਕੈਲੇਡੋਨੀਆ",
+   "ਪ੍ਰੋਵਾਂਸ-ਆਲਪ-ਅਸਮਾਨੀ ਤਟ",
+   "ਫ਼ਰਾਂਸ ਦਾ ਟਾਪੂ",
+   "ਫ਼ਰਾਂਸੀਸੀ ਗੁਈਆਨਾ",
+   "ਫ਼ਰਾਂਸੀਸੀ ਪਾਲੀਨੇਸ਼ੀਆ",
+   "ਮਾਰਟੀਨੀਕ",
+   "ਮੈਯੋਤ",
+   "ਰੇਊਨੀਓਂ",
+   "ਲੋਆਰ ਦੀ ਧਰਤੀ",
+   "ਵਾਲਿਸ ਅਤੇ ਫ਼ੁਤੂਨਾ",
+   "ਸੇਂਟ ਪੀਏਰ ਅਤੇ ਮੀਕਲੋਂ",
+   "ਸੌਂਤਰ"
+  ],
+  "pl": [
+   "Bretania",
+   "Burgundia-Franche-Comté",
+   "Francuskie Terytoria Południowe i Antarktyczne",
+   "Grand Est",
+   "Gujana Francuska",
+   "Gwadelupa",
+   "Hauts-de-France",
+   "Korsyka",
+   "Kraj Loary",
+   "Majotta",
+   "Martynika",
+   "Normandia",
+   "Nowa Akwitania",
+   "Nowa Kaledonia",
+   "Oksytania",
+   "Owernia-Rodan-Alpy",
+   "Polinezja Francuska",
+   "Prowansja-Alpy-Lazurowe Wybrzeże",
+   "Region Centralny-Dolina Loary",
+   "Reunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre i Miquelon",
+   "Wallis i Futuna",
+   "Wyspa Clippertona",
+   "Île-de-France"
+  ],
+  "ps": [
+   "رېيونين",
+   "سينټ مارټين",
+   "فرانسوي پوليزيا",
+   "فرانسوي ګيانا",
+   "مايوت",
+   "والیس او فوتونا",
+   "کروسيکا",
+   "ګوادېلوپ"
+  ],
+  "pt": [
+   "Altos da França",
+   "Auvérnia-Ródano-Alpes",
+   "Borgonha-Franco-Condado",
+   "Bretanha",
+   "Centro",
+   "Centro-Vale do Loire",
+   "Córsega",
+   "Grande Leste",
+   "Guadalupe",
+   "Guiana Francesa",
+   "Ilha de Clipperton",
+   "Ilha de França",
+   "Martinica",
+   "Mayotte",
+   "Normandia",
+   "Nova Aquitânia",
+   "Nova Caledónia",
+   "Nova Caledônia",
+   "Occitânia",
+   "País do Loire",
+   "Polinésia Francesa",
+   "Provença-Alpes-Costa Azul",
+   "Reunião",
+   "Saint-Pierre e Miquelon",
+   "São Bartolomeu",
+   "São Martinho",
+   "Terras Austrais e Antárticas Francesas",
+   "Wallis e Futuna"
+  ],
+  "qu": [
+   "Auvergne-Rhône-Alpes",
+   "Bretagne",
+   "Centre",
+   "Corse",
+   "Kanaki",
+   "Martinik",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Ransis Pulinisya",
+   "Ransis Wayana",
+   "Riyunyun",
+   "Wathalupi",
+   "Île-de-France"
+  ],
+  "ro": [
+   "Auvergne-Ron-Alpi",
+   "Bretania",
+   "Burgundia-Franche-Comté",
+   "Centre-Val de Loire",
+   "Corsica",
+   "Grand Est",
+   "Guadelupa",
+   "Guyana Franceză",
+   "Hauts-de-France",
+   "Insula Clipperton",
+   "Martinica",
+   "Mayotte",
+   "Normandia",
+   "Noua Caledonie",
+   "Nouvelle-Aquitaine",
+   "Occitania",
+   "Pays de la Loire",
+   "Polinezia Franceză",
+   "Provența-Alpi-Coasta de Azur",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint Pierre și Miquelon",
+   "Saint-Martin",
+   "Teritoriile Australe și Antarctice Franceze",
+   "Wallis și Futuna",
+   "Île-de-France"
+  ],
+  "ru": [
+   "Бретань",
+   "Бургундия — Франш-Конте",
+   "Гваделупа",
+   "Гранд-Эст",
+   "Иль-де-Франс",
+   "Клиппертон",
+   "Корсика",
+   "Майотта",
+   "Мартиника",
+   "Новая Аквитания",
+   "Новая Каледония",
+   "Нормандия",
+   "О-де-Франс",
+   "Овернь — Рона — Альпы",
+   "Окситания",
+   "Пеи-де-ла-Луар",
+   "Прованс — Альпы — Лазурный Берег",
+   "Реюньон",
+   "Сен-Бартелеми",
+   "Сен-Мартен",
+   "Сен-Пьер и Микелон",
+   "Уоллис и Футуна",
+   "Французская Гвиана",
+   "Французская Полинезия",
+   "Французские Южные и Антарктические территории",
+   "Центр — Долина Луары"
+  ],
+  "rw": [
+   "Guyane Nyamfaransa",
+   "Gwadelupe",
+   "Ibihugu by’Amajyepfo Nyamfaransa",
+   "Maritike",
+   "Mayoti",
+   "Mutagatifu Petero na Mikeloni",
+   "Nuveli Kalidoniya",
+   "Polinesiya Nyamfaransa",
+   "Reyiniyo",
+   "Walisi na Fatuna"
+  ],
+  "sd": [
+   "ال دي فرانس",
+   "او دئ فرانس",
+   "اوورن-رون-آلپس",
+   "اوڪسيتانيا",
+   "برغونئ فرانشي ڪميته",
+   "ري يونين",
+   "سينٽ بارٿيليمي",
+   "سينٽر-وال ڊي لوار",
+   "فرينچ گيانا",
+   "مئيوٽ",
+   "مارٽينيڪ",
+   "نارمنڊي",
+   "نوويلئ-اڪويٽين",
+   "نيو ڪيليڊونيا",
+   "پروونس-الپس-ڪوٽ ڊي ازور",
+   "پيز ڊي لا لوائر",
+   "ڪورسيڪا",
+   "گران ايست",
+   "گواڊيلوپ"
+  ],
+  "si": [
+   "ක්ලිපර්ටන් දූපත",
+   "කෝසිකා",
+   "ග්වාඩලූප්",
+   "නව කලෙඩොනියා",
+   "ප්‍රංශ දකුණු සහ ඇන්ටාක්ටිකා භූමිය",
+   "ප්‍රංශ පොලිනේසියා",
+   "ප්‍ශ ගයනා",
+   "මයෝට්",
+   "මාර්ටිනික්",
+   "රීයූනියන්",
+   "වලිස් සහ ෆුටානා",
+   "ශාන්ත පියරේ සහ මිකෙලොන්",
+   "ශාන්ත බර්තෙලමි",
+   "ශාන්ත මාටින්"
+  ],
+  "sk": [
+   "Auvergne-Rhône-Alpes",
+   "Bretónsko",
+   "Burgundsko-Franche-Comté",
+   "Centre-Val de Loire",
+   "Clippertonov ostrov",
+   "Francúzska Guyana",
+   "Francúzska Polynézia",
+   "Francúzske južné územie",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korzika",
+   "Martinik",
+   "Mayotte",
+   "Normandia",
+   "Nová Kaledónia",
+   "Nové Akvitánsko",
+   "Occitánia",
+   "Pays-de-la-Loire",
+   "Provence-Alpes-Côte d’Azur",
+   "Réunion",
+   "Saint Martin",
+   "Saint Pierre a Miquelon",
+   "Svätý Bartolomej",
+   "Wallis a Futuna",
+   "Île-de-France"
+  ],
+  "sl": [
+   "Auvergne - Rona - Alpe",
+   "Bretanja",
+   "Burgundija - Franche-Comté",
+   "Center - Dolina Loare",
+   "Clippertonov otok",
+   "Francoska Gvajana",
+   "Francoska Polinezija",
+   "Francoska južna in antarktična ozemlja",
+   "Grand Est",
+   "Gvadelup",
+   "Hauts-de-France",
+   "Korzika",
+   "Loire",
+   "Majot",
+   "Martinik",
+   "Normandija",
+   "Nova Akvitanija",
+   "Nova Kaledonija",
+   "Okcitanija",
+   "Provansa - Alpe - Azurna obala",
+   "Reinjon",
+   "Sveta Peter in Mihael",
+   "Sveti Bartolomej",
+   "Sveti Martin",
+   "Wallis in Futuna",
+   "Île-de-France"
+  ],
+  "sm": [
+   "Farani Guiana",
+   "Farani Polenisia",
+   "Niu Kaletonia",
+   "Wallis and Futuna"
+  ],
+  "sn": [
+   "French Guiana",
+   "French Polynesia",
+   "Musande Petro ne Mikeroni",
+   "New Caledonia",
+   "Wallis and Futuna"
+  ],
+  "so": [
+   "Coorsica",
+   "Faransiis Guyana",
+   "Mayotte"
+  ],
+  "sq": [
+   "Akuitania e Re",
+   "Auvernia-Rhône-Alpes",
+   "Bretagne",
+   "Burgonja-Franche-Comté",
+   "Centre",
+   "Epërmet e Francës",
+   "Guadalupa",
+   "Guajana Franceze",
+   "Kaledonia e Re",
+   "Korsika",
+   "Lindja e madhe",
+   "Majoti",
+   "Martinika",
+   "Normandia",
+   "Oksitania",
+   "Pays de la Loire",
+   "Polinezia franceze",
+   "Provence-Alpes-Côte d'Azur",
+   "Reunioni",
+   "Shën Barthélemy",
+   "Shën Pierre dhe Miquelon",
+   "Wallis dhe Futuna",
+   "Île-de-France"
+  ],
+  "sr": [
+   "Centre-Val de Loire",
+   "Il de Frans",
+   "Бретања",
+   "Бургундија-Франш-Конте",
+   "Валис и Футуна",
+   "Гваделуп",
+   "Гран ест",
+   "Корзика",
+   "Мартиник",
+   "Мајот",
+   "Нова Аквитанија",
+   "Нова Каледонија",
+   "О де Франс",
+   "Оверња-Рона-Алпи",
+   "Окситанија",
+   "Острво Клипертон",
+   "Острво Свети Бартоломеј",
+   "Прованса-Алпи-Азурна обала",
+   "Регион Лоара",
+   "Реинион",
+   "Свети Мартин",
+   "Сен Пјер и Микелон",
+   "Француска Гвајана",
+   "Француска Полинезија",
+   "Француске јужне и антарктичке земље"
+  ],
+  "st": [
+   "Mayotte"
+  ],
+  "sv": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clippertonön",
+   "Franska Guyana",
+   "Franska Polynesien",
+   "Franska sydterritorierna",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Nya Kaledonien",
+   "Occitanien",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Martin",
+   "Saint-Barthélemy",
+   "Saint-Pierre och Miquelon",
+   "Wallis- och Futunaöarna",
+   "Île-de-France"
+  ],
+  "sw": [
+   "Auvergne-Rhône-Alpes",
+   "Bretagne",
+   "Clipperton",
+   "Guadeloupe",
+   "Guyana ya Kifaransa",
+   "Kaledonia Mpya",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Mkoa wa Centre",
+   "Pays de la Loire",
+   "Polynesia ya Kifaransa",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Martin",
+   "Saint-Barth",
+   "Saint-Pierre na Miquelon",
+   "Wallis na Futuna",
+   "Île-de-France"
+  ],
+  "ta": [
+   "இல் ட பிரான்சு",
+   "கிளிப்பேர்டோன் ஐஸ்லாந்து",
+   "குவாதலூப்பே",
+   "கோர்சிகா",
+   "செயிண்ட் ப்யேர் அண்ட் மீகேலோன்",
+   "செயிண்ட் மார்டின் தொகுப்பு",
+   "செயிண்ட்-பார்த்தலெமி",
+   "நார்மாண்டி",
+   "நியூ கலிடோனியா",
+   "பிரெஞ்சு கயானா",
+   "பிரெஞ்சு தென்னக நிலங்களும் அண்டார்க்டிக் நிலமும்",
+   "பிரெஞ்சு பொலினீசியா",
+   "மயோட்டே",
+   "மர்தினிக்கு",
+   "ரீயூனியன்",
+   "வலிசும் புட்டூனாவும்"
+  ],
+  "te": [
+   "క్లిప్పర్టన్ దీవులు",
+   "గ్వాడెలోప్",
+   "న్యూ కాలెడోనియా",
+   "ఫ్రెంచి పాలినేషియా",
+   "ఫ్రెంచ్ ఘుఈన",
+   "ఫ్రెంచ్ సదరన్ మరియు అంటార్కిటిక్ లాండ్స్",
+   "మయాటి",
+   "మార్టినిక్",
+   "రీయూనియన్",
+   "వాలిస్ మరియు ఫుటూనా",
+   "సెయింట్ పియర్ అండ్ మికెలాన్",
+   "సెయింట్-బార్తెలెమీ"
+  ],
+  "tg": [
+   "Бретан",
+   "Гваделупа",
+   "Гранд-Эст",
+   "Ил-де-Франс",
+   "Мартиники",
+   "Полинезияи Фаронса"
+  ],
+  "th": [
+   "กัวเดอลุป",
+   "คอร์ซิกา",
+   "นิวแคลิโดเนีย",
+   "มายอต",
+   "มาร์ตีนิก",
+   "วอลิสและฟูตูนา",
+   "อาณานิคมแซ็ง-มาร์แต็ง",
+   "เกาะกลีแปร์ตอน",
+   "เฟรนช์พอลินีเชีย",
+   "เฟรนช์เกียนา",
+   "เฟรนช์เซาเทิร์นและแอนตาร์กติกแลนดส์",
+   "เรอูว์นียง",
+   "แคว้นกร็องแต็สต์",
+   "แคว้นซ็องทร์-วาลเดอลัวร์",
+   "แคว้นนอร์ม็องดี",
+   "แคว้นนูแวลากีแตน",
+   "แคว้นบูร์กอญ-ฟร็องช์-กงเต",
+   "แคว้นพรอว็องซาลป์-โกตดาซูร์",
+   "แคว้นอีล-เดอ-ฟร็องส์",
+   "แคว้นอ็อกซีตานี",
+   "แคว้นเบรอตาญ",
+   "แคว้นเปอีเดอลาลัวร์",
+   "แคว้นโอดฟร็องส์",
+   "แคว้นโอแวร์ญ-โรนาลป์",
+   "แซงปีแยร์และมีเกอลง",
+   "แซ็ง-บาร์เตเลมี"
+  ],
+  "tk": [
+   "Maýotta",
+   "Sen-Pýer we Mikelon"
+  ],
+  "tl": [
+   "Bagong Caledonia",
+   "Corsica",
+   "French Guiana",
+   "French Polynesia",
+   "Guadalupe",
+   "Lupang Katimugan at Antartiko ng Pransiya",
+   "Martinique",
+   "Mayotte",
+   "Réunion",
+   "Saint-Pierre at Miquelon",
+   "San Martin",
+   "Wallis at Futuna",
+   "Île-de-France"
+  ],
+  "to": [
+   "Kuatalupe",
+   "Kuiana fakafalanisē",
+   "Mātiniki",
+   "Niu Kaletōnia",
+   "Polinisia fakafalanisē",
+   "Sā Patēlemi",
+   "Sā Piea mo Mikeloni",
+   "ʻUvea mo Futuna"
+  ],
+  "tr": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretonya",
+   "Clipperton Adası",
+   "Fransız Guyanası",
+   "Fransız Güney ve Antarktika Toprakları",
+   "Fransız Polinezyası",
+   "Grand Est",
+   "Guadeloupe",
+   "Hauts-de-France",
+   "Korsika",
+   "Martinique",
+   "Mayotte",
+   "Merkez-Val de Loire",
+   "Normandiya",
+   "Nouvelle-Aquitaine",
+   "Occitanie",
+   "Pays de la Loire",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint Martin",
+   "Saint Pierre and Miquelon",
+   "Wallis ve Futuna Adaları",
+   "Yeni Kaledonya",
+   "Île-de-France"
+  ],
+  "tt": [
+   "Бретань ярымутравы",
+   "Бургундия-Фраңш-Коңте",
+   "Воллис һәм Футуна",
+   "Гваделупа",
+   "Граңд-Эст",
+   "Ил-де-Франс",
+   "Клиппертон утравы",
+   "Корсика",
+   "Майотта",
+   "Мартиника",
+   "Нормандия",
+   "О-де-Фраңс",
+   "Оверн-Рона-Әлп",
+   "Окситания",
+   "Пеи-де-ла-Лвар",
+   "Проваңс-Әлп-Кот д'Азур",
+   "Реюньон",
+   "Сен-Бартелеми",
+   "Сен-Пьер һәм Микелон",
+   "Франса Гвиянәсе",
+   "Франциянең Көньяк һәм Антарктик территорияләре",
+   "Француз Полинезиясе",
+   "Яңа Аквитания",
+   "Яңа Каледония",
+   "Үзәк-Луара үзәне"
+  ],
+  "ug": [
+   "سېن-پيېر ۋە مىكېلون",
+   "سېنت بارتھېلەمي ئاراللىرى",
+   "فرانسىيىگە قاراشلىق پولىنېزىيە",
+   "فرانسىيىگە قاراشلىق گۋىئانا",
+   "كورسىكا ئارىلى",
+   "مارتىنىكا",
+   "يېڭى كالېدونىيە",
+   "گۇئادەلوپە",
+   "ۋاللىس ۋە فۇتۇنا تاقىم ئاراللىرى"
+  ],
+  "uk": [
+   "Іль-де-Франс",
+   "Бретань",
+   "Бургундія-Франш-Конте",
+   "Верхня Франція",
+   "Волліс і Футуна",
+   "Гваделупа",
+   "Гранд-Ест",
+   "Кліппертон",
+   "Корсика",
+   "Майотта",
+   "Мартиніка",
+   "Нова Аквітанія",
+   "Нова Каледонія",
+   "Нормандія",
+   "Овернь-Рона-Альпи",
+   "Окситанія",
+   "Пеї-де-ла-Луар",
+   "Прованс — Альпи — Лазурний Берег",
+   "Реюньйон",
+   "Сен-Бартельмі",
+   "Сен-Мартен",
+   "Сен-П'єр і Мікелон",
+   "Французька Гвіана",
+   "Французька Полінезія",
+   "Французькі Південні і Антарктичні території",
+   "Центр — Долина Луари"
+  ],
+  "ur": [
+   "آکسیٹانیا",
+   "او دے فرانس",
+   "اوویغنئے-غون-آلپ",
+   "ایل-دو-فرانس",
+   "بریتانیہ",
+   "بورغونئے-فغانش-کومتے",
+   "جزیرہ کلپرٹن",
+   "سانتر-وال دو لوار",
+   "سرزمین جنوبی فرانسیسیہ و انٹارکٹیکا",
+   "سینٹ بارتھیملے",
+   "سینٹ مارٹن",
+   "سینٹ پیئر و میکیلون",
+   "غے یونیوں",
+   "فرانسیسی پولینیشیا",
+   "فرانسیسی گیانا",
+   "مارٹینیک",
+   "مایوٹ",
+   "نورمینڈی",
+   "نوویل-ایکیتین",
+   "نیو کیلیڈونیا",
+   "والس و فتونہ",
+   "پئی دو لا لوار",
+   "پروانس-آلپ-کوت دازور",
+   "کورسیکا",
+   "گرایت است",
+   "گواڈیلوپ"
+  ],
+  "uz": [
+   "Bretan",
+   "Fransiya Gvianasi",
+   "Fransuz Polineziyasi",
+   "Gvadelupa",
+   "Il-de-Frans",
+   "Korsika",
+   "Martinika",
+   "Mayotta",
+   "Reyunion",
+   "Sen-Bartelemi",
+   "Sen-Pyer va Mikelon",
+   "Uollis va Futuna",
+   "Yangi Akvitaniya",
+   "Yangi kaledoniya"
+  ],
+  "vi": [
+   "Auvergne-Rhône-Alpes",
+   "Bourgogne-Franche-Comté",
+   "Bretagne",
+   "Centre-Val de Loire",
+   "Clipperton",
+   "Corse",
+   "Grand Est",
+   "Guadeloupe",
+   "Guyane thuộc Pháp",
+   "Hauts-de-France",
+   "Martinique",
+   "Mayotte",
+   "Normandie",
+   "Nouvelle-Aquitaine",
+   "Nouvelle-Calédonie",
+   "Occitanie",
+   "Pays de la Loire",
+   "Polynésie thuộc Pháp",
+   "Provence-Alpes-Côte d'Azur",
+   "Réunion",
+   "Saint-Barthélemy",
+   "Saint-Martin",
+   "Saint-Pierre và Miquelon",
+   "Vùng đất phía Nam và châu Nam Cực thuộc Pháp",
+   "Wallis và Futuna",
+   "Île-de-France"
+  ],
+  "xh": [
+   "Amazwe aseFransi aseMazantsi kunye ne-Antarctic",
+   "Clipperton"
+  ],
+  "yo": [
+   "Erékùṣù Clipperton",
+   "Guadeloupe",
+   "Gùyánà Fránsì",
+   "Kalẹdóníà Tuntun",
+   "Mayotte",
+   "Mártíníkì",
+   "Polinésíà Fránsì",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint Pierre àti Mìkẹ́lọ̀n",
+   "Wallis àti Futuna",
+   "Àwọn Agbègbè Apágúúsù àti Antárktìkì Fránsì",
+   "Ìkólẹ̀jọ Saint Martin"
+  ],
+  "zh": [
+   "上法兰西大区",
+   "上法蘭西大區",
+   "中央-卢瓦尔河谷大区",
+   "中央-盧瓦爾河谷大區",
+   "中央-羅亞爾河谷大區",
+   "克利珀頓島",
+   "克利珀顿岛",
+   "勃艮第-弗朗什-孔泰大区",
+   "勃艮第-弗朗什-孔泰大區",
+   "勃艮第-法蘭琪-康堤大區",
+   "卢瓦尔河地区大区",
+   "圣巴泰勒米",
+   "圣皮埃尔和密克隆",
+   "大东部大区",
+   "大東部大區",
+   "奥克西塔尼大区",
+   "奥弗涅-罗讷-阿尔卑斯大区",
+   "奧克西塔尼大區",
+   "奧弗涅-羅訥-阿爾卑斯大區",
+   "奧弗涅-隆-阿爾卑斯大區",
+   "布列塔尼大区",
+   "布列塔尼大區",
+   "新亞奎丹大區",
+   "新喀里多尼亚",
+   "新喀里多尼亞",
+   "新阿基坦大区",
+   "普罗旺斯-阿尔卑斯-蔚蓝海岸大区",
+   "普羅旺斯-阿爾卑斯-蔚藍海岸大區",
+   "法兰西岛大区",
+   "法属南部和南极领地",
+   "法属圣马丁",
+   "法属圭亚那",
+   "法属波利尼西亚",
+   "法屬南部和南極領地",
+   "法屬圭亞那",
+   "法屬玻里尼西亞",
+   "法屬聖馬丁",
+   "法蘭西島大區",
+   "瓜德罗普",
+   "瓜德羅普",
+   "瓦利斯和富图纳",
+   "瓦利斯和富圖納",
+   "留尼旺",
+   "留尼汪",
+   "科西嘉",
+   "羅亞爾河地區大區",
+   "聖巴泰勒米",
+   "聖巴瑟米",
+   "聖皮埃與密克隆群島",
+   "諾曼第大區",
+   "诺曼底大区",
+   "馬丁尼克",
+   "馬提尼克",
+   "马提尼克",
+   "马约特"
+  ],
+  "zu": [
+   "IMayotte",
+   "IRiyunion"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Parys",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Straatsburg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "am": [
+   "ሊል",
+   "ልዮን",
+   "ማርሴ",
+   "ሞንፐልዬ",
+   "ስትራዝቡርግ",
+   "ቦርዶ",
+   "ቱሉሰ",
+   "ኒስ",
+   "ናንት",
+   "አንዤ",
+   "ግረኖብል",
+   "ፓሪስ"
+  ],
+  "ar": [
+   "آكس أون بروفانس",
+   "أميان",
+   "أنجيه",
+   "باريس",
+   "بريست",
+   "بوردو",
+   "تور",
+   "تولوز",
+   "تولون",
+   "ديجون",
+   "رانس",
+   "رين",
+   "سان دوني",
+   "سان ديني",
+   "سانت إتيان",
+   "ستراسبورغ",
+   "غرونوبل",
+   "فيلوربان",
+   "كليرمون فيران",
+   "لو مان",
+   "لو هافر",
+   "ليل",
+   "ليون",
+   "مرسيليا",
+   "منطقة ليون الحضرية",
+   "مونبلييه",
+   "نانت",
+   "نيس",
+   "نيم"
+  ],
+  "ay": [
+   "Bordeaux",
+   "Dijon",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Nantes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Strasbourg",
+   "Toulouse"
+  ],
+  "az": [
+   "Amyen",
+   "Anje",
+   "Bordo",
+   "Brest",
+   "Dijon",
+   "Eks-an-Provans",
+   "Havr",
+   "Klermon-Feran",
+   "Le-Man",
+   "Lill",
+   "Lion",
+   "Lion metropoliyası",
+   "Marsel",
+   "Monpelye",
+   "Nant",
+   "Nim",
+   "Nitsa",
+   "Paris",
+   "Qrönobl",
+   "Ren",
+   "Reyms",
+   "Sen-Deni",
+   "Sen-Deni (Sena-Sen-Deni)",
+   "Sent-Etyen",
+   "Strasburq",
+   "Tulon",
+   "Tuluza",
+   "Tur"
+  ],
+  "be": [
+   "Ам’ен",
+   "Анжэ",
+   "Бардо",
+   "Брэст",
+   "Віёрбан",
+   "Гаўр",
+   "Грэнобль",
+   "Дыжон",
+   "Клермон-Феран",
+   "Ле-Ман",
+   "Ліль",
+   "Ліён",
+   "Ліёнская метраполія",
+   "Манпелье",
+   "Марсель",
+   "Метраполія Бардо",
+   "Нант",
+   "Нім",
+   "Ніца",
+   "Парыж",
+   "Рэймс",
+   "Рэн",
+   "Сен-Дэні",
+   "Сен-Дэні (Сен-Сен-Дэні)",
+   "Сент-Эцьен",
+   "Страсбур",
+   "Тулон",
+   "Тулуза",
+   "Тур",
+   "Экс-ан-Праванс"
+  ],
+  "bg": [
+   "Амиен",
+   "Анже",
+   "Бордо",
+   "Брест",
+   "Вилюрбан",
+   "Гренобъл",
+   "Дижон",
+   "Екс ан Прованс",
+   "Клермон-Феран",
+   "Лил",
+   "Лион",
+   "Льо Ман",
+   "Марсилия",
+   "Монпелие",
+   "Нант",
+   "Ним",
+   "Ница",
+   "Париж",
+   "Реймс",
+   "Рен",
+   "Сен Дени",
+   "Сен Дьони",
+   "Сент Етиен",
+   "Страсбург",
+   "Тулон",
+   "Тулуза",
+   "Тур",
+   "Хавър"
+  ],
+  "bn": [
+   "অঁজে",
+   "আমিয়াঁ",
+   "এক্স-অঁ-প্রোভঁস",
+   "ক্লের্মোঁ-ফেরঁ",
+   "গ্রনোবল",
+   "তুর",
+   "তুলুজ",
+   "তুলোঁ",
+   "দিজোঁ",
+   "নঁত",
+   "নিম, ফ্রান্স",
+   "নিস",
+   "প্যারিস",
+   "বর্দো",
+   "ব্রেস্ত",
+   "ভিলরবান",
+   "মার্সেই",
+   "মোঁপেলিয়ে",
+   "রঁস",
+   "রেন",
+   "লিওঁ",
+   "লিল",
+   "ল্য আভ্র",
+   "ল্য মঁস",
+   "সাঁ দ্যনি",
+   "সাঁ-দ্যনি, সেন-সাঁ-দ্যনি",
+   "সাঁতেতিয়েন",
+   "স্ত্রাসবুর"
+  ],
+  "bo": [
+   "ཊོའུ་ལོའུ་སེ།",
+   "དི་ཇཱོན།",
+   "ཕ་རི།",
+   "བེ་རེ་སི་ཊི།",
+   "ལི་ཡོང་།",
+   "སི་ཐི་རཱ་སི་བུར །",
+   "ཨེག་སི་-ཨེན་-ཕོ་རོའོ་ཝང་སི།"
+  ],
+  "bs": [
+   "Clermont-Ferrand",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nica",
+   "Pariz",
+   "Rennes",
+   "Saint-Denis",
+   "Strasbourg",
+   "Toulouse"
+  ],
+  "ca": [
+   "Ais de Provença",
+   "Amiens",
+   "Angers",
+   "Bordeus",
+   "Brest",
+   "Clarmont d'Alvèrnia",
+   "Dijon",
+   "Estrasburg",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lilla",
+   "Lió",
+   "Marsella",
+   "Montpeller",
+   "Nantes",
+   "Nimes",
+   "Niça",
+   "París",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Tolosa de Llenguadoc",
+   "Toló",
+   "Tours",
+   "Villeurbanne",
+   "metròpoli de Bordeus",
+   "metròpoli de Lió"
+  ],
+  "ckb": [
+   "ئەنجێرز",
+   "بۆردۆ",
+   "توور",
+   "توولووز",
+   "تۆلۆن",
+   "دیجۆن",
+   "سترازبێرگ",
+   "سەینت دێنیس",
+   "لو ھاڤرە",
+   "لیل",
+   "لیۆن",
+   "مارسیلیا",
+   "مۆنپیلییە",
+   "نانت",
+   "نیس",
+   "پاریس",
+   "ڕێن",
+   "گرێنۆبڵ"
+  ],
+  "cs": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paříž",
+   "Remeš",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne",
+   "Štrasburk"
+  ],
+  "cy": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Bordeaux Métropole",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Metropolis Lyon",
+   "Montpellier",
+   "Naoned",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Roazhon",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbwrg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "da": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "de": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Communauté Urbaine de Bordeaux",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nizza",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Straßburg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "dz": [
+   "པེ་རིས།"
+  ],
+  "el": [
+   "Αιξ-αν-Προβάνς",
+   "Αμιένη",
+   "Ανζέ",
+   "Αστική Κοινότητα του Μπορντώ",
+   "Βιλερμπάν",
+   "Βρέστη",
+   "Γκρενόμπλ",
+   "Κλερμόν-Φεράν",
+   "Λε Μαν",
+   "Λιλ",
+   "Λυών",
+   "Μασσαλία",
+   "Μητρόπολη της Λυών",
+   "Μονπελιέ",
+   "Μπορντώ",
+   "Νάντη",
+   "Νίκαια",
+   "Νιμ",
+   "Ντιζόν",
+   "Παρίσι",
+   "Ρεν",
+   "Ρενς",
+   "Σαιν-Ντενί",
+   "Σαιν-Ντενί (Σεν-Σαιν-Ντενί)",
+   "Σαιντ-Ετιέν",
+   "Στρασβούργο",
+   "Τουλούζη",
+   "Τουλόν",
+   "Τουρ",
+   "Χάβρη"
+  ],
+  "en": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Bordeaux Métropole",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Metropolis of Lyon",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "eo": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Diĵono",
+   "Grenoblo",
+   "Havro",
+   "Le Mans",
+   "Lillo",
+   "Liono",
+   "Marsejlo",
+   "Metropolo Liono",
+   "Monpeljero",
+   "Nanto",
+   "Nico",
+   "Nimo",
+   "Parizo",
+   "Reims",
+   "Renno",
+   "Sankt-Denizo",
+   "Sankta-Stefano",
+   "Strasburgo",
+   "Toulon",
+   "Tours",
+   "Tuluzo",
+   "Villeurbanne"
+  ],
+  "es": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux Métropole",
+   "Brest",
+   "Burdeos",
+   "Clermont-Ferrand",
+   "Dijon",
+   "El Havre",
+   "Estrasburgo",
+   "Grenoble",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marsella",
+   "Metrópoli de Lyon",
+   "Montpellier",
+   "Nantes",
+   "Nimes",
+   "Niza",
+   "París",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Tolón",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "et": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Pariis",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "eu": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux Métropole",
+   "Bordele",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Estrasburgo",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Lyongo Metropolia",
+   "Marseilla",
+   "Montpellier",
+   "Nantes",
+   "Nimes",
+   "Niza",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Tolosa Okzitania",
+   "Toulon",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "fa": [
+   "آنژه",
+   "استراسبورگ",
+   "امیان",
+   "اکس‌آن‌پروانس",
+   "برست",
+   "بوردو",
+   "تور",
+   "تولوز",
+   "تولون",
+   "دیژون",
+   "رن",
+   "رنس",
+   "سن-اتین",
+   "سن-دنی، سن-سن-دنی",
+   "سن-دونی",
+   "لو اور",
+   "لو مان",
+   "لیل",
+   "لیون",
+   "مارسی",
+   "مون‌پلیه",
+   "نانت",
+   "نیس",
+   "نیم",
+   "ویوربن",
+   "پاریس",
+   "کلان‌شهر لیون",
+   "کلرمون فران",
+   "گرونوبل"
+  ],
+  "fi": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nizza",
+   "Nîmes",
+   "Pariisi",
+   "Reims",
+   "Rennes",
+   "Saint-Denis de la Réunion",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "fj": [
+   "Bodo",
+   "Maseli",
+   "Monipeli",
+   "Parisi",
+   "Tolosa"
+  ],
+  "fo": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "fr": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Bordeaux Métropole",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "ga": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Naoned",
+   "Nice",
+   "Nîmes",
+   "Páras",
+   "Reims",
+   "Roazhon",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "gl": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeos",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Estrasburgo",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lión",
+   "Marsella",
+   "Montpellier",
+   "Nantes",
+   "Niza",
+   "Nîmes",
+   "París",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Tolosa",
+   "Toulon",
+   "Tours",
+   "Villeurbanne",
+   "metrópole de Lión"
+  ],
+  "gn": [
+   "Liõ",
+   "Marsella",
+   "Parĩ"
+  ],
+  "gu": [
+   "એક્સ-એન-પ્રોવેન્સ",
+   "એન્જર્સ",
+   "એમીન્સ",
+   "ક્લેરમોન્ટ-ફેરાન્ડ",
+   "ગ્રેનોબલ",
+   "ટૂર્સ",
+   "ટૂલોન",
+   "ડીજોન",
+   "તુલૂઝ",
+   "નાઈસ",
+   "નિમ્સ",
+   "નૅંટ્સ",
+   "પૅરિસ",
+   "બોર્ડેક્સ",
+   "બ્રેસ્ટ",
+   "માર્સેલી",
+   "મોન્ટપેલિયર",
+   "રીમ્સ",
+   "રેનેસ",
+   "લિયોન",
+   "લીલી",
+   "લે માન્સ",
+   "લે હાવ્રે",
+   "વિલેર્બને",
+   "સેન્ટ-એટીન",
+   "સેન્ટ-ડેનિસ",
+   "સ્ટ્રાસબોર્ગ"
+  ],
+  "ha": [
+   "Angers",
+   "Birnin Lille",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Faris",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Reims",
+   "Rennes",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "he": [
+   "אמיין",
+   "אנז'ה",
+   "אקס-אן-פרובאנס",
+   "בורדו",
+   "ברסט",
+   "גרנובל",
+   "דיז'ון",
+   "וילרבאן",
+   "טולוז",
+   "טולון",
+   "טור",
+   "לה האבר",
+   "לה מאן",
+   "ליון",
+   "ליל",
+   "מונפלייה",
+   "מטרופולין ליון",
+   "מרסיי",
+   "נאנט",
+   "נים",
+   "ניס",
+   "סן-דני",
+   "סן-דני (איל-דה-פראנס)",
+   "סנט אטיין",
+   "פריז",
+   "קלרמון-פראן",
+   "ריימס",
+   "רן",
+   "שטרסבורג"
+  ],
+  "hi": [
+   "अमियाँ",
+   "आँजे",
+   "ए-आँ-प्रोवाँस",
+   "क्लेरमाँ फ़ेराँ",
+   "ग्रनोब्ल",
+   "तुर",
+   "तुलूज़",
+   "तुलों",
+   "दीजों",
+   "नाँत",
+   "नीम",
+   "नीस",
+   "पेरिस",
+   "बोर्दो",
+   "ब्रैस्त",
+   "मार्सेय",
+   "मोंपलिये",
+   "रेंस",
+   "रेन",
+   "ल आव्र",
+   "ल माँ",
+   "लील",
+   "ल्यों",
+   "विलोर्बान",
+   "सें दनी",
+   "सेंत-एतियेन",
+   "स्त्रासबुर"
+  ],
+  "hr": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nica",
+   "Nîmes",
+   "Pariz",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "ht": [
+   "Anje",
+   "Bordo",
+   "Estrasbou",
+   "Grenòb",
+   "Lil",
+   "Lyon (vil)",
+   "Masèy",
+   "Nant",
+   "Pari",
+   "Sen Deni",
+   "Toulouz"
+  ],
+  "hu": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Bordeaux metropolisz",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nizza",
+   "Nîmes",
+   "Párizs",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "hy": [
+   "Ամյեն",
+   "Անժե",
+   "Բորդո",
+   "Բրեստ",
+   "Գրենոբլ",
+   "Դիժոն",
+   "Էքս-ան-Պրովանս",
+   "Թուլուզ",
+   "Լե Ման",
+   "Լիլ",
+   "Լիոն",
+   "Լիոնի մետրոպոլիա",
+   "Կլերմոն Ֆերան",
+   "Հավր",
+   "Մարսել",
+   "Մոնպելիե",
+   "Նանտ",
+   "Նիմ",
+   "Նիս",
+   "Ռեյմս",
+   "Ռեն",
+   "Սեն Դենի",
+   "Սեն Դենի (կոմունա)",
+   "Սենտ Էտիեն",
+   "Ստրասբուրգ",
+   "Վիյորբան",
+   "Տուլոն",
+   "Տուր",
+   "Փարիզ"
+  ],
+  "id": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest, Prancis",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Metropolis Lyon",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "ig": [
+   "Paris"
+  ],
+  "is": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "París",
+   "Reims",
+   "Rennes",
+   "Saint-Étienne",
+   "Sankti Denis",
+   "Strassborg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "it": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Digione",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lilla",
+   "Lione",
+   "Marsiglia",
+   "Metropoli di Lione",
+   "Montpellier",
+   "Nantes",
+   "Nizza",
+   "Nîmes",
+   "Parigi",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasburgo",
+   "Tolone",
+   "Tolosa",
+   "Tours",
+   "Villeurbanne",
+   "metropoli di Bordeaux"
+  ],
+  "ja": [
+   "アミアン",
+   "アンジェ",
+   "エクス＝アン＝プロヴァンス",
+   "クレルモン＝フェラン",
+   "グルノーブル",
+   "サン＝テティエンヌ",
+   "サン＝ドニ",
+   "ストラスブール",
+   "ディジョン",
+   "トゥール",
+   "トゥールーズ",
+   "トゥーロン",
+   "ナント",
+   "ニース",
+   "ニーム",
+   "パリ",
+   "ブレスト",
+   "ボルドー",
+   "ボルドー都市共同体",
+   "マルセイユ",
+   "メトロポール・ド・リヨン",
+   "モンペリエ",
+   "ランス",
+   "リヨン",
+   "リール",
+   "ル・アーヴル",
+   "ル・マン",
+   "レンヌ",
+   "ヴィルールバンヌ"
+  ],
+  "ka": [
+   "ამიენი",
+   "ანჟე",
+   "ბორდო",
+   "ბრესტი",
+   "გრენობლი",
+   "დიჟონი",
+   "ექს-ან-პროვანსი",
+   "ვილერბანი",
+   "კლერმონ-ფერანი",
+   "ლე-მანი",
+   "ლილი",
+   "ლიონი",
+   "ლიონის მეტროპოლია",
+   "მარსელი",
+   "მონპელიე",
+   "ნანტი",
+   "ნიმი",
+   "ნიცა",
+   "პარიზი",
+   "რეიმსი",
+   "რენი",
+   "სენ-დენი",
+   "სენტ-ეტიენი",
+   "სტრასბური",
+   "ტულონი",
+   "ტულუზა",
+   "ტური",
+   "ჰავრი"
+  ],
+  "kk": [
+   "Амьен",
+   "Бордо",
+   "Брест",
+   "Гавр",
+   "Гренобль",
+   "Дижон",
+   "Лилль",
+   "Лион",
+   "Марсель",
+   "Монпелье",
+   "Нант",
+   "Ним",
+   "Ницца",
+   "Париж",
+   "Реймс",
+   "Ренн",
+   "Сен-Дени",
+   "Сен-Дени (Сена-Сен-Дени)",
+   "Сент-Этьен",
+   "Страсбург",
+   "Тулон",
+   "Тулуза"
+  ],
+  "kl": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "km": [
+   "Toulon",
+   "ប៉ារីស",
+   "លីយ៉ុង"
+  ],
+  "kn": [
+   "ಅಂಗೆರ್ಸ್",
+   "ಅಮಿಯೆನ್ಸ್",
+   "ಏಕ್ಸ್ ಏನ್ ಪ್ರಾವಿನ್ಸ್",
+   "ಕ್ಲರ್ಮೊಂಟ್ ಫೆರ್ರೋನ್ಡ್",
+   "ಗ್ರೆನೊಬಲ್",
+   "ಟೂರ್ಸ್",
+   "ಟೌಲೌಸ್",
+   "ಡಿಜೋನ್",
+   "ತೌಲೊನ್",
+   "ನಾಂಟೆಸ್",
+   "ನಿಮ್ಸ್",
+   "ನೈಸ್",
+   "ಪ್ಯಾರಿಸ್",
+   "ಬೋರ್ಡೆಕ್ಸ್",
+   "ಬ್ರೆಸ್ಟ್",
+   "ಮರ್ಸಿಯ್ಲ್",
+   "ಮಾಂಟ್ಪೆಲ್ಲಿಯರ್",
+   "ರೆನ್ನೆಸ್",
+   "ರೇಯ್ಮ್ಸ್",
+   "ಲಿಯೋನ್",
+   "ಲಿಲ್",
+   "ಲೆ ಹ್ಯಾವ್ರೆ",
+   "ಲೇ ಮನ್ಸ್",
+   "ವಿಲ್ಲೆರ್ಬರ್ನ್",
+   "ಸೇಂಟ್ ಡೆನಿಸ್",
+   "ಸೈನ್ಟ್ ಎಟಿಎನ್",
+   "ಸ್ಟ್ರಾಸ್ಬೋರ್ಗ್"
+  ],
+  "ko": [
+   "그르노블",
+   "낭트",
+   "니스",
+   "디종",
+   "랭스",
+   "르망",
+   "르아브르",
+   "리옹",
+   "리옹 광역시",
+   "마르세유",
+   "몽펠리에",
+   "보르도",
+   "브레스트",
+   "빌뢰르반",
+   "생드니",
+   "생테티엔",
+   "스트라스부르",
+   "아미앵",
+   "앙제",
+   "엑상프로방스",
+   "클레르몽페랑",
+   "투르",
+   "툴롱",
+   "툴루즈",
+   "파리"
+  ],
+  "ku": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordo",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Lille",
+   "Liyon",
+   "Marsîlya",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Parîs",
+   "Reims",
+   "Rennes",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulouse",
+   "Tours",
+   "metropola Bordeaux"
+  ],
+  "ky": [
+   "Бордо",
+   "Гавр",
+   "Лилль",
+   "Лион",
+   "Марсель",
+   "Ним (дарак)",
+   "Ницца",
+   "Париж",
+   "Тулуза"
+  ],
+  "lb": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenobel",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Metropol Lyon",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paräis",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Stroossbuerg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "lo": [
+   "ບອກໂດ",
+   "ປາຣີ"
+  ],
+  "lt": [
+   "Amjenas",
+   "Anžė",
+   "Bordo",
+   "Brestas",
+   "Dižonas",
+   "Grenoblis",
+   "Havras",
+   "Klermonas-Feranas",
+   "Le Manas",
+   "Lilis",
+   "Lionas",
+   "Marselis",
+   "Monpeljė",
+   "Nantas",
+   "Nica",
+   "Nimas",
+   "Paryžius",
+   "Provanso Eksas",
+   "Reimsas",
+   "Renas",
+   "Sen Deni",
+   "Sent Etjenas",
+   "Strasbūras",
+   "Tulonas",
+   "Tulūza",
+   "Tūras",
+   "Vilerbanas"
+  ],
+  "lv": [
+   "Amjēna",
+   "Anžē",
+   "Bordo",
+   "Bresta",
+   "Dižona",
+   "Grenoble",
+   "Havra",
+   "Klermonferāna",
+   "Lemāna",
+   "Lille",
+   "Liona",
+   "Lionas metropole",
+   "Marseļa",
+   "Monpeljē",
+   "Nante",
+   "Nica",
+   "Nīma",
+   "Parīze",
+   "Reimsa",
+   "Renna",
+   "Sendenī",
+   "Sentetjēna",
+   "Strasbūra",
+   "Tulona",
+   "Tulūza",
+   "Tūra",
+   "Vilērbāna",
+   "Ēksanprovansa"
+  ],
+  "mg": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "mi": [
+   "Bordeaux",
+   "Lyon",
+   "Nīhi",
+   "Parī"
+  ],
+  "mk": [
+   "Авр",
+   "Амјен",
+   "Анже",
+   "Бордо",
+   "Брест",
+   "Вилербан",
+   "Гренобл",
+   "Дижон",
+   "Екс-ан-Прованс",
+   "Клермон Феран",
+   "Ле Ман",
+   "Лил",
+   "Лион",
+   "Марсеј",
+   "Метропола Лион",
+   "Монпелје",
+   "Нант",
+   "Ним",
+   "Ница",
+   "Париз",
+   "Ремс",
+   "Рен",
+   "Сен Дени",
+   "Сент Етјен",
+   "Стразбур",
+   "Тулон",
+   "Тулузa",
+   "Тур"
+  ],
+  "ml": [
+   "ടൂളാൻ",
+   "ടൂളൂസ്",
+   "പാരിസ്",
+   "ബോർഡോ",
+   "മാർസേയ്",
+   "ലിയോൺ",
+   "സ്ട്രാസ്ബർഗ്"
+  ],
+  "mn": [
+   "Анже",
+   "Бордо",
+   "Брест (Франц)",
+   "Гавр",
+   "Гренобль",
+   "Лиль",
+   "Лион",
+   "Марсель",
+   "Монпелье",
+   "Нант",
+   "Ницца",
+   "Парис",
+   "Реймс",
+   "Ренн",
+   "Сен-Дени",
+   "Сент-Этьен",
+   "Страсбург",
+   "Тулон",
+   "Тулуз"
+  ],
+  "mr": [
+   "अँजी",
+   "आमियां",
+   "एक्स-एन-प्रोवेंस",
+   "क्लेरमाँ-फेराँ",
+   "ग्रेनोबल",
+   "तुर, फ्रान्स",
+   "तुलाँ",
+   "तुलूझ",
+   "दिजाँ",
+   "नाँत",
+   "निम्स",
+   "नीस",
+   "पॅरिस",
+   "बोर्दू",
+   "ब्रेस्त",
+   "माँतपेलिए",
+   "मार्सेल",
+   "रेंस",
+   "ऱ्हेन",
+   "ला आव्र",
+   "लील",
+   "ले मां",
+   "ल्यों",
+   "विलेबॅने",
+   "सेंट डेनिस",
+   "सेंत-एत्येन",
+   "सेंत-देनिस",
+   "स्त्रासबुर्ग"
+  ],
+  "ms": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest, Perancis",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "mt": [
+   "Aix-en-Provence",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Lille",
+   "Lyon",
+   "Marsilja",
+   "Metropoli ta' Bordeaux",
+   "Metropoli ta' Lyon",
+   "Montpellier",
+   "Nantes",
+   "Nizza",
+   "Nîmes",
+   "Pariġi",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasburgu",
+   "Toulon",
+   "Toulouse",
+   "Tours"
+  ],
+  "my": [
+   "စတရာ့စ်ဘူရ်",
+   "တူလူ့ဇ်",
+   "ဒီဂျောင်မြို့",
+   "နိမြို့",
+   "နံ့တ်",
+   "ပါရီမြို့",
+   "ဘောရ်ဒိုး",
+   "မာဆေးမြို့",
+   "မောင်ပယ်လျေ",
+   "လီယွန်းမြို့",
+   "လီးလ်"
+  ],
+  "nb": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "ne": [
+   "पेरिस",
+   "ब्रेस्ट",
+   "यात्रा",
+   "रेन्नेस",
+   "लियोन",
+   "लिल्ले"
+  ],
+  "nl": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Parijs",
+   "Reims",
+   "Rennes",
+   "Rijsel",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Straatsburg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Urban Community of Bordeaux",
+   "Villeurbanne"
+  ],
+  "om": [
+   "Liyoon",
+   "Paaris"
+  ],
+  "pa": [
+   "ਟੁਲੂਜ਼",
+   "ਨੀਸ",
+   "ਨੌਂਤ",
+   "ਪੈਰਿਸ",
+   "ਬੋਰਦੋ",
+   "ਮਾਰਸੇਈ",
+   "ਲਿਓਂ",
+   "ਲੀਲ",
+   "ਸਟਰਾਸਬਰਗ"
+  ],
+  "pl": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Hawr",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marsylia",
+   "Metropolia Lyonu",
+   "Montpellier",
+   "Nantes",
+   "Nicea",
+   "Nîmes",
+   "Paryż",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasburg",
+   "Tours",
+   "Tulon",
+   "Tuluza",
+   "Villeurbanne"
+  ],
+  "ps": [
+   "بورډو",
+   "لیون",
+   "پاريس"
+  ],
+  "pt": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordéus",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Estrasburgo",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marselha",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "São Dinis",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne",
+   "metrópole de Lyon"
+  ],
+  "qu": [
+   "Aix-en-Provence",
+   "Angers",
+   "Bordeaux",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse"
+  ],
+  "rn": [
+   "Paris"
+  ],
+  "ro": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marsilia",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nisa",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "ru": [
+   "Амьен",
+   "Анже",
+   "Бордо",
+   "Брест",
+   "Вийёрбан",
+   "Гавр",
+   "Гренобль",
+   "Дижон",
+   "Клермон-Ферран",
+   "Ле-Ман",
+   "Лилль",
+   "Лион",
+   "Лионская метрополия",
+   "Марсель",
+   "Метрополия Бордо",
+   "Монпелье",
+   "Нант",
+   "Ним",
+   "Ницца",
+   "Париж",
+   "Реймс",
+   "Рен",
+   "Сен-Дени",
+   "Сент-Этьен",
+   "Страсбург",
+   "Тулон",
+   "Тулуза",
+   "Тур",
+   "Экс-ан-Прованс"
+  ],
+  "rw": [
+   "Marseille",
+   "Paris"
+  ],
+  "sd": [
+   "ليون، فرانس",
+   "مارسيلئ",
+   "پيرس"
+  ],
+  "si": [
+   "අයික්සෙන් පළාත",
+   "ඇන්ගර්ස්",
+   "ඒමියන්ස්",
+   "ක්ලර්මොන්ට්-ෆෙරන්ඩ්",
+   "ග්ර්නොබ්ල්",
+   "ටුවර්ස්",
+   "ටූලෝන්",
+   "ටෝවුලූස්",
+   "ඩිජොන්",
+   "නයිස්",
+   "නැන්ටෙස්",
+   "නිම්ස්",
+   "පැරිස්",
+   "බ්‍රෙස්ට්",
+   "බොර්ඩේඔක්ස්",
+   "මාර්සේල්ස්",
+   "මොන්ටෙපෙලියර්",
+   "රෙන්නේස්",
+   "රෙයිම්ස්",
+   "ලියොන්",
+   "ලිලේ",
+   "ලෙ හව්රේ",
+   "ලේ මෑන්ස්",
+   "විලියුර්බන්නේ",
+   "ශාන්ත අයිටීන්",
+   "ස්ට්‍රස්බොර්ග්",
+   "සාන්ත ඩෙනිස්"
+  ],
+  "sk": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paríž",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne",
+   "Štrasburg"
+  ],
+  "sl": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Bordeaux Métropole",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Metropola Lyon",
+   "Montpellier",
+   "Nantes",
+   "Nica",
+   "Nîmes",
+   "Pariz",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "sm": [
+   "Pale"
+  ],
+  "sn": [
+   "Paris",
+   "Saint-Denis"
+  ],
+  "so": [
+   "Baariis",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Rennes",
+   "Saint-Denis",
+   "Toulouse"
+  ],
+  "sq": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lion",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Parisi",
+   "Reims",
+   "Rennes",
+   "Saint-Étienne",
+   "Shën Denis",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "sr": [
+   "Авр",
+   "Амјен",
+   "Анже",
+   "Бордо",
+   "Брест",
+   "Вилербан",
+   "Гренобл",
+   "Дижон",
+   "Екс ан Прованс",
+   "Клермон Феран",
+   "Ле Ман",
+   "Лил",
+   "Лион",
+   "Марсељ",
+   "Монпеље",
+   "Нант",
+   "Ним",
+   "Ница",
+   "Париз",
+   "Ремс",
+   "Рен",
+   "Сен Дени",
+   "Сент Етјен",
+   "Стразбур",
+   "Тулон",
+   "Тулуза",
+   "Тур"
+  ],
+  "st": [
+   "Paris"
+  ],
+  "sv": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Métropole de Lyon",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "sw": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "ta": [
+   "அம்மயன்ஸ்",
+   "ஆஞ்சர்ஸ்",
+   "எக்ஸ்-என்-ப்ரொவென்ஸ்",
+   "கிரனோபிள்",
+   "கிலோர்மெண்ட் பிளாரன்ட்",
+   "சான்-ஏத்தியென்",
+   "சான்-டெனி",
+   "சான்-டெனீ",
+   "டிஜான்",
+   "டூர்ஸ்",
+   "துலூஸ்",
+   "துலொன்",
+   "நாந்து",
+   "நீமெஸ்",
+   "நீஸ்",
+   "பாரிஸ்",
+   "பிரெஸ்ட்",
+   "பொர்தோ",
+   "மர்சேய்",
+   "மோண்ட்பெல்லியீர்",
+   "ரெய்ம்ஸ்",
+   "ரேன்",
+   "லியோன்",
+   "லீ மென்ஸ்",
+   "லீல்",
+   "லே ஆவர்",
+   "வில்லுர்பேன்",
+   "ஸ்ட்ராஸ்பேக்"
+  ],
+  "te": [
+   "అమియన్స్",
+   "ఎక్స్-ఎన్-ప్రోవెన్స్",
+   "ఏంజర్స్",
+   "క్లెర్మంట్-ఫెరాండ్",
+   "గ్రెనోబుల్",
+   "టులూజ్",
+   "టూర్స్",
+   "డిజోన్",
+   "తులున్",
+   "నాంట్",
+   "నీమ్",
+   "నీస్",
+   "పారిస్",
+   "బోర్డియక్స్",
+   "బ్రెస్ట్",
+   "మాంట్పెల్లియర్",
+   "మార్సే",
+   "రీమ్స్",
+   "రెన్నెస్",
+   "లియాన్",
+   "లీల్",
+   "లే మాన్స్",
+   "లే హవరే",
+   "విల్లెర్బన్నే",
+   "సెయింట్-ఎటియెన్",
+   "సెయింట్-డెనిస్",
+   "స్ట్రాస్ బర్గ్"
+  ],
+  "tg": [
+   "Амйен",
+   "Бурду",
+   "Гренобл",
+   "Дижун",
+   "Лион",
+   "Марсел",
+   "Монпелле",
+   "Нант",
+   "Нис",
+   "Порис",
+   "Страсбург",
+   "Тур"
+  ],
+  "th": [
+   "ดีฌง",
+   "ตูร์",
+   "ตูลง",
+   "ตูลูซ",
+   "นิส",
+   "นีม",
+   "น็องต์",
+   "บอร์โด",
+   "ปารีส",
+   "มงเปอลีเย",
+   "มาร์แซย์",
+   "ลียง",
+   "ลีล",
+   "วีเลอร์บาน",
+   "สทราซบูร์",
+   "อาเมียง",
+   "อ็องเฌ",
+   "เกรอนอบล์",
+   "เลอม็อง",
+   "เลออาฟวร์",
+   "แกลร์มง-แฟร็อง",
+   "แซ็ง-เดอนี",
+   "แซ็งเตเตียน",
+   "แบร็สต์",
+   "แรน",
+   "แร็งส์",
+   "แอ็กซ็องพรอว็องส์"
+  ],
+  "tk": [
+   "Bordeaux",
+   "Brest",
+   "Grenoble",
+   "Lyon",
+   "Montpellier",
+   "Pariž",
+   "Sent-Denis",
+   "Toulouse"
+  ],
+  "tl": [
+   "Burdeos",
+   "Clermont Ferrand",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marsella",
+   "Nice",
+   "Paris",
+   "Saint-Étienne",
+   "San-Denis",
+   "Strasbourg",
+   "Tolon",
+   "Tolosa",
+   "Tours"
+  ],
+  "to": [
+   "Palesi"
+  ],
+  "tr": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Lyon Metropolü",
+   "Marsilya",
+   "Montpellier",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strazburg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "tt": [
+   "Амьен",
+   "Анже",
+   "Бордо",
+   "Брест",
+   "Вийербан",
+   "Гренобль",
+   "Дижон",
+   "Клермон-Ферран",
+   "Ле-Ман",
+   "Лилль",
+   "Лион",
+   "Марсель",
+   "Монпелье",
+   "Нант",
+   "Ним",
+   "Ницца",
+   "Париж",
+   "Реймс",
+   "Ренн",
+   "Сен-Дени",
+   "Сент-Этьен",
+   "Страсбург",
+   "Тулон",
+   "Тулуза",
+   "Тур",
+   "Экс-ан-Прованс",
+   "Һавр"
+  ],
+  "ug": [
+   "Bordo",
+   "Lil",
+   "Lion",
+   "Nis",
+   "Rénn Shehiri",
+   "Strasburg",
+   "پارىژ"
+  ],
+  "uk": [
+   "Ам'єн",
+   "Анже",
+   "Бордо",
+   "Брест",
+   "Віллербанн",
+   "Гавр",
+   "Гренобль",
+   "Діжон",
+   "Екс-ан-Прованс",
+   "Клермон-Ферран",
+   "Ле-Ман",
+   "Лілль",
+   "Ліон",
+   "Марсель",
+   "Монпельє",
+   "Нант",
+   "Нім",
+   "Ніцца",
+   "Париж",
+   "Реймс",
+   "Ренн",
+   "Сен-Дені",
+   "Сен-Дені (Сена-Сен-Дені)",
+   "Сент-Етьєн",
+   "Страсбург",
+   "Тулон",
+   "Тулуза",
+   "Тур"
+  ],
+  "ur": [
+   "آنژہ",
+   "امیان",
+   "ایز-ین-پرووینکی",
+   "بریسٹ، فرانس",
+   "بورڈو",
+   "بورڈو میٹروپول",
+   "تؤغ",
+   "تولوز",
+   "تولون",
+   "دیجون",
+   "رمس",
+   "رین",
+   "ساں-دونی",
+   "ستراسبورگ",
+   "سینٹ-ایٹیینے",
+   "سینٹ-ڈینس، رانوں",
+   "لو آور",
+   "لو مان",
+   "لیل",
+   "لیون",
+   "مارسیلز",
+   "مونپیلیے",
+   "نانت",
+   "نیس",
+   "نیم",
+   "ویوربن",
+   "پیرس",
+   "کلیرمون فیران",
+   "گرونوبل"
+  ],
+  "uz": [
+   "Amiens",
+   "Anje",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Gavr",
+   "Grenoble",
+   "Le-man",
+   "Lill",
+   "Lion",
+   "Lion metropolisi",
+   "Marsel",
+   "Montpellier",
+   "Nant",
+   "Nice",
+   "Nîmes",
+   "Parij",
+   "Rennes",
+   "Reyms",
+   "Saint-Étienne",
+   "Sen-Deni",
+   "Strasburg",
+   "Toulon",
+   "Tours",
+   "Tuluza",
+   "Villeurbanne"
+  ],
+  "vi": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Dijon",
+   "Grenoble",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Montpellier",
+   "Mạc-xây",
+   "Nantes",
+   "Nice",
+   "Nîmes",
+   "Paris",
+   "Reims",
+   "Rennes",
+   "Saint-Denis",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "Villeurbanne"
+  ],
+  "xh": [
+   "Paris"
+  ],
+  "yo": [
+   "Bordeaux",
+   "Lille",
+   "Marseille",
+   "Parisi",
+   "Saint-Denis"
+  ],
+  "zh": [
+   "亚眠",
+   "亞眠",
+   "克莱蒙费朗",
+   "克萊蒙-費朗",
+   "兰斯",
+   "利哈佛",
+   "勒芒",
+   "勒阿弗尔",
+   "南特",
+   "史特拉斯堡",
+   "图卢兹",
+   "图尔",
+   "圖盧茲",
+   "土伦",
+   "土倫",
+   "圣但尼",
+   "圣艾蒂安",
+   "尼姆",
+   "尼斯",
+   "巴黎",
+   "布雷斯特",
+   "斯特拉斯堡",
+   "昂傑",
+   "昂热",
+   "普罗旺斯地区艾克斯",
+   "普羅旺斯地區艾克斯",
+   "格勒諾布爾",
+   "格勒诺布尔",
+   "波尔多",
+   "波尔多都会区",
+   "波爾多",
+   "波爾多都會區",
+   "漢斯",
+   "第戎",
+   "維勒班",
+   "维勒班",
+   "聖但尼",
+   "聖德田",
+   "蒙彼利埃",
+   "蒙皮立",
+   "都爾",
+   "里尔",
+   "里昂",
+   "里昂大都会",
+   "里耳",
+   "雷恩",
+   "馬賽",
+   "马赛"
+  ],
+  "zu": [
+   "Aix-en-Provence",
+   "Amiens",
+   "Angers",
+   "Bordeaux",
+   "Brest",
+   "Clermont-Ferrand",
+   "Grenoble",
+   "IParisi",
+   "Le Havre",
+   "Le Mans",
+   "Lille",
+   "Lyon",
+   "Marseille",
+   "Montpellier",
+   "Nantes",
+   "Nîmes",
+   "Reims",
+   "Rennes",
+   "Saint-Étienne",
+   "Strasbourg",
+   "Toulon",
+   "Toulouse",
+   "Tours",
+   "i-Dijon"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Franse parlement",
+   "Regering van Frankryk"
+  ],
+  "ar": [
+   "المجلس الدستوري الفرنسي",
+   "بنك فرنسا",
+   "حكومة فرنسا",
+   "مجلس الدولة",
+   "مجلس النواب الفرنسي",
+   "محكمة النقض",
+   "محكمة مراجعي الحسابات"
+  ],
+  "az": [
+   "Dövlət Şurası (Fransa)",
+   "Fransa Mərkəzi Bankı",
+   "Fransa hökuməti",
+   "Fransa parlamenti",
+   "Fransanın Konstitusiya Şurası"
+  ],
+  "be": [
+   "Парламент Францыі",
+   "Урад Францыі"
+  ],
+  "bg": [
+   "Касационен съд на Франция",
+   "Парламент на Франция",
+   "Сметна палата на Франция"
+  ],
+  "bn": [
+   "ফ্রান্স সরকার"
+  ],
+  "bs": [
+   "Banka Francuske"
+  ],
+  "ca": [
+   "Banc de França",
+   "Consell Constitucional",
+   "Consell d'Estat de França",
+   "Govern de França",
+   "Parlament francès",
+   "Tribunal de Cassació de França",
+   "Tribunal de Comptes"
+  ],
+  "cs": [
+   "Banque de France",
+   "Kasační dvůr",
+   "francouzská vláda",
+   "parlament Francie",
+   "Ústavní rada",
+   "Účetní dvůr"
+  ],
+  "cy": [
+   "Llywodraeth Ffrainc",
+   "Senedd Ffrainc"
+  ],
+  "da": [
+   "Banque de France",
+   "Cour de cassation",
+   "Frankrigs Forfatningsråd",
+   "Frankrigs parlament",
+   "Frankrigs regering"
+  ],
+  "de": [
+   "Banque de France",
+   "Conseil constitutionnel",
+   "Conseil d’État",
+   "Cour des Comptes",
+   "Französisches Parlament",
+   "Gerichtshof der Republik",
+   "Kassationshof",
+   "Regierung der Französischen Republik"
+  ],
+  "el": [
+   "Ακυρωτικό δικαστήριο",
+   "Γαλλικό Κοινοβούλιο",
+   "Γαλλικό Συνταγματικό Συμβούλιο",
+   "Κυβέρνηση της Γαλλίας",
+   "Συμβούλιο της Επικρατείας της Γαλλίας",
+   "Τράπεζα της Γαλλίας"
+  ],
+  "en": [
+   "Bank of France",
+   "Conseil d'État",
+   "Constitutional Council of France",
+   "Cour de Justice de la République",
+   "Court of Audit",
+   "Court of Cassation",
+   "French Parliament",
+   "Government of the French Republic"
+  ],
+  "eo": [
+   "Banko de Francio",
+   "Franca Parlamento",
+   "Kasacia Kortumo",
+   "Konstitucia Konsilio de Francio",
+   "Revizora Kortumo",
+   "Supra Kortumo pri Ministroj",
+   "franca registaro",
+   "Ŝtatokonsilio"
+  ],
+  "es": [
+   "Banco de Francia",
+   "Consejo Constitucional de la República Francesa",
+   "Consejo de Estado de Francia",
+   "Corte de Casación de Francia",
+   "Gobierno de Francia",
+   "Parlamento francés"
+  ],
+  "et": [
+   "Prantsuse parlament",
+   "Prantsuse valitsus"
+  ],
+  "eu": [
+   "Errepublikako Justizia Gortea",
+   "Estatu Kontseilua",
+   "Frantziako Bankua",
+   "Frantziako Gobernua",
+   "Frantziako Kasazio Auzitegia",
+   "Frantziako Parlamentua",
+   "Kontseilu Konstituzionala",
+   "Kontuen Auzitegia"
+  ],
+  "fa": [
+   "بانک فرانسه",
+   "دولت فرانسه",
+   "شورای قانون اساسی",
+   "شورای کشور (فرانسه)",
+   "فرجام‌خواهی (فرانسه)",
+   "پارلمان فرانسه"
+  ],
+  "fi": [
+   "Banque de France",
+   "Conseil d'État",
+   "Kassaatio",
+   "Ranskan hallitus",
+   "Ranskan parlamentti",
+   "Ranskan perustuslakineuvosto"
+  ],
+  "fr": [
+   "Banque de France",
+   "Conseil constitutionnel",
+   "Conseil d'État",
+   "Cour de cassation",
+   "Cour de justice de la République",
+   "Cour des comptes",
+   "Parlement français",
+   "gouvernement de la République française"
+  ],
+  "ga": [
+   "Banc na Fraince",
+   "Comhairle Bhunreachtúil na Fraince",
+   "Conseil d'État",
+   "Cour de Justice de la République",
+   "Cúirt Iniúchóireachta na Fraince",
+   "Cúirt um Achomharc na Fraince",
+   "Parlaimint na Fraince",
+   "Rialtas na Fraince"
+  ],
+  "gl": [
+   "Banco de Francia",
+   "Goberno de Francia",
+   "Parlamento de Francia"
+  ],
+  "ha": [
+   "Kotun Kashewa (Faransa)"
+  ],
+  "he": [
+   "בית המשפט לביקורת של צרפת",
+   "בית המשפט לערעורים של צרפת",
+   "בנק דה פראנס",
+   "המועצה החוקתית של צרפת",
+   "הפרלמנט הצרפתי",
+   "מועצת המדינה של צרפת",
+   "ממשלת צרפת"
+  ],
+  "hi": [
+   "फ़्रान्स सरकार"
+  ],
+  "hr": [
+   "Banque de France",
+   "Cour des comptes",
+   "Kasacijski sud"
+  ],
+  "hu": [
+   "Banque de France",
+   "Francia parlament",
+   "Franciaország kormánya",
+   "Államtanács (Franciaország)"
+  ],
+  "hy": [
+   "Սահմանադրական խորհուրդ",
+   "Ֆրանսիայի բանկ",
+   "Ֆրանսիայի կառավարություն"
+  ],
+  "id": [
+   "Banque de France",
+   "Mahkamah Kasasi",
+   "Parlemen Prancis"
+  ],
+  "is": [
+   "Franska þingið"
+  ],
+  "it": [
+   "Banca di Francia",
+   "Consiglio costituzionale",
+   "Consiglio di Stato della Repubblica francese",
+   "Corte dei conti",
+   "Parlamento francese",
+   "corte di cassazione",
+   "governo francese"
+  ],
+  "ja": [
+   "フランス会計院",
+   "フランス政府",
+   "フランス銀行",
+   "国会",
+   "国務院",
+   "憲法評議会",
+   "破毀院"
+  ],
+  "ka": [
+   "საფრანგეთის მთავრობა"
+  ],
+  "ko": [
+   "감사원",
+   "국참사원",
+   "파기원",
+   "프랑스 은행",
+   "프랑스 의회",
+   "프랑스 정부",
+   "프랑스 헌법위원회"
+  ],
+  "lb": [
+   "Banque de France",
+   "Franséischt Parlament"
+  ],
+  "lt": [
+   "Kasacinis teismas",
+   "Konstitucinė Taryba",
+   "Prancūzijos bankas",
+   "Prancūzijos parlamentas",
+   "Prancūzijos vyriausybė",
+   "Valstybės Taryba (Prancūzija)"
+  ],
+  "mk": [
+   "Банка на Франција",
+   "Влада на Франција",
+   "Парламент на Франција"
+  ],
+  "ml": [
+   "ഫ്രഞ്ച് റിപ്പബ്ലിക്കിന്റെ സർക്കാർ"
+  ],
+  "mn": [
+   "Францын Банк",
+   "Францын Засгийн газар",
+   "Францын Парламент"
+  ],
+  "ms": [
+   "Bank Perancis",
+   "Majlis Negara (Perancis)",
+   "Majlis Perlembagaan Perancis",
+   "Parlimen Perancis",
+   "Pemerintah Perancis"
+  ],
+  "nb": [
+   "Banque de France",
+   "Conseil constitutionnel",
+   "Frankrikes parlament",
+   "Frankrikes regjering"
+  ],
+  "nl": [
+   "Bank van Frankrijk",
+   "Cour de Justice de la République",
+   "Court of Audit",
+   "Frans Parlement",
+   "Franse regering",
+   "Grondwettelijke Raad",
+   "Hof van Cassatie van Frankrijk",
+   "Raad van State"
+  ],
+  "pl": [
+   "Banque de France",
+   "Parlament Francji",
+   "Rada Konstytucyjna",
+   "Rada Stanu",
+   "Sąd Kasacyjny",
+   "Trybunał Obrachunkowy",
+   "rząd Francji"
+  ],
+  "ps": [
+   "د فرانسې حکومت"
+  ],
+  "pt": [
+   "Banco da França",
+   "Conselho Constitucional da França",
+   "Conselho de Estado (França)",
+   "Corte de Cassação da França",
+   "Parlamento da França",
+   "governo francês"
+  ],
+  "ro": [
+   "Banca Franței",
+   "Consiliul Constituțional al Franței",
+   "Consiliul de Stat",
+   "Curtea de Casație",
+   "Curtea de Conturi a Franței",
+   "Curtea de Justiție a Republicii",
+   "Guvernul Franței",
+   "Parlamentul Franței"
+  ],
+  "ru": [
+   "Банк Франции",
+   "Государственный совет Франции",
+   "Кассационный суд Франции",
+   "Конституционный совет Франции",
+   "Парламент Франции",
+   "Правительство Франции",
+   "Счётная палата"
+  ],
+  "sk": [
+   "Cour des comptes",
+   "Francúzska centrálna banka"
+  ],
+  "sl": [
+   "Banka Francije",
+   "Državni svet",
+   "Francoski parlament",
+   "Kasacijsko sodišče",
+   "Računsko sodišče",
+   "Sodišče Republike",
+   "Ustavni svet Francije",
+   "vlada Francije"
+  ],
+  "sq": [
+   "Qeveria e Francës"
+  ],
+  "sr": [
+   "Банка Француске",
+   "Влада Француске",
+   "Касациони суд",
+   "Парламент Француске",
+   "Уставни суд Француске"
+  ],
+  "sv": [
+   "Conseil constitutionnel",
+   "Conseil d'État",
+   "Frankrikes bank",
+   "Frankrikes parlament",
+   "franska regeringen"
+  ],
+  "th": [
+   "การปกครองประเทศฝรั่งเศส",
+   "ธนาคารแห่งประเทศฝรั่งเศส",
+   "รัฐสภาฝรั่งเศส",
+   "ศาลตรวจเงินแผ่นดินภาค",
+   "ศาลปกครองสูงสุด"
+  ],
+  "ti": [
+   "ፈረንሳዊ ፓርላማ"
+  ],
+  "tr": [
+   "Anayasa Konseyi (Fransa)",
+   "Danıştay (Fransa)",
+   "Fransa Bankası",
+   "Fransa Parlamentosu",
+   "Fransız hükümeti"
+  ],
+  "uk": [
+   "Банк Франції",
+   "Державна рада",
+   "Конституційна рада Франції",
+   "Палата аудиторів",
+   "Парламент Франції",
+   "Уряд Франції"
+  ],
+  "ur": [
+   "حکومت فرانس",
+   "فرانس کی پارلیمان"
+  ],
+  "uz": [
+   "Frantsiya banki"
+  ],
+  "vi": [
+   "Chính phủ Pháp",
+   "Conseil d'État",
+   "Hội đồng Bảo hiến Pháp",
+   "Nghị viện Pháp"
+  ],
+  "zh": [
+   "审计法院 (法国)",
+   "法兰西银行",
+   "法国国会",
+   "法国宪法委员会",
+   "法国最高法院",
+   "法国最高行政法院",
+   "法國內閣",
+   "法國國會",
+   "法國政府",
+   "法國最高法院",
+   "法國最高行政法院"
+  ],
+  "zu": [
+   "IPhalamende yaseFulansi"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Sébastien Lecornu"
+  ],
+  "am": [
+   "ኤማንዌል ማክሮን"
+  ],
+  "ar": [
+   "إيمانويل ماكرون",
+   "سيباستيان لوكورنو"
+  ],
+  "az": [
+   "Emmanuel Makron",
+   "Sebastyen Lekornyu"
+  ],
+  "be": [
+   "Себасцьян Лекарню",
+   "Эмануэль Макрон"
+  ],
+  "bg": [
+   "Еманюел Макрон",
+   "Себастиен Льокорню"
+  ],
+  "bn": [
+   "এমানুয়েল মাক্রোঁ",
+   "সেবাস্তিয়ান লেকর্নু"
+  ],
+  "bs": [
+   "Emmanuel Macron"
+  ],
+  "ca": [
+   "Sébastien Lecornu"
+  ],
+  "ckb": [
+   "ئێمانوێل ماکرۆن"
+  ],
+  "cs": [
+   "Sébastien Lecornu"
+  ],
+  "cy": [
+   "Sébastien Lecornu"
+  ],
+  "da": [
+   "Sébastien Lecornu"
+  ],
+  "de": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "el": [
+   "Εμμανουέλ Μακρόν",
+   "Σεμπαστιέν Λεκορνύ"
+  ],
+  "en": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "eo": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "es": [
+   "Sébastien Lecornu"
+  ],
+  "et": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "eu": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "fa": [
+   "امانوئل مکرون",
+   "سباستین لکورنو"
+  ],
+  "fi": [
+   "Sébastien Lecornu"
+  ],
+  "fo": [
+   "Emmanuel Macron"
+  ],
+  "fr": [
+   "Sébastien Lecornu"
+  ],
+  "ga": [
+   "Sébastien Lecornu"
+  ],
+  "gl": [
+   "Sébastien Lecornu"
+  ],
+  "ha": [
+   "Emmanuel Macron"
+  ],
+  "he": [
+   "סבסטיאן לקורני",
+   "עמנואל מקרון"
+  ],
+  "hi": [
+   "एमानुएल माक्रों",
+   "सेबास्तियें लकोर्नू"
+  ],
+  "hr": [
+   "Sébastien Lecornu"
+  ],
+  "hu": [
+   "Sébastien Lecornu"
+  ],
+  "hy": [
+   "Էմանուել Մակրոն",
+   "Սեբաստիան Լեկորնյու"
+  ],
+  "id": [
+   "Sébastien Lecornu"
+  ],
+  "is": [
+   "Sébastien Lecornu"
+  ],
+  "it": [
+   "Sébastien Lecornu"
+  ],
+  "ja": [
+   "エマニュエル・マクロン",
+   "セバスチャン・ルコルニュ"
+  ],
+  "ka": [
+   "ემანუელ მაკრონი"
+  ],
+  "kk": [
+   "Эммануэль Макрон"
+  ],
+  "km": [
+   "​អេម៉ានុយអែល ម៉ាក្រុង​"
+  ],
+  "kn": [
+   "ಇಮ್ಮಾನ್ಯುವೆಲ್ ಮಾಕ್ರೋನ್"
+  ],
+  "ko": [
+   "세바스티앵 르코르뉘",
+   "에마뉘엘 마크롱"
+  ],
+  "ku": [
+   "Emmanuel Macron"
+  ],
+  "ky": [
+   "Эммануэль Макрон"
+  ],
+  "lb": [
+   "Sébastien Lecornu"
+  ],
+  "lo": [
+   "ແອມານູເອລ ມາຄຣັອງ"
+  ],
+  "lt": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "lv": [
+   "Emanuels Makrons",
+   "Sébastien Lecornu"
+  ],
+  "mg": [
+   "Emmanuel Macron"
+  ],
+  "mk": [
+   "Емануел Макрон",
+   "Себастјен Лекорни"
+  ],
+  "ml": [
+   "ഇമ്മാനുവൽ മാക്രോൺ"
+  ],
+  "mn": [
+   "Себастьен Лекорню",
+   "Эммануэль Макрон"
+  ],
+  "mr": [
+   "इमॅन्युएल मॅक्राँ"
+  ],
+  "ms": [
+   "Emmanuel Macron"
+  ],
+  "mt": [
+   "Emmanuel Macron"
+  ],
+  "my": [
+   "အီမန်နျူရယ် မက်ခရွန်"
+  ],
+  "nb": [
+   "Sébastien Lecornu"
+  ],
+  "ne": [
+   "एमानुएल म्याक्रोन"
+  ],
+  "nl": [
+   "Sébastien Lecornu"
+  ],
+  "pa": [
+   "ਇਮੈਨੂਅਲ ਮੈਕਰੋਨ"
+  ],
+  "pl": [
+   "Sébastien Lecornu"
+  ],
+  "ps": [
+   "اېموانوېل مکرون"
+  ],
+  "pt": [
+   "Emmanuel Macron",
+   "Sébastien Lecornu"
+  ],
+  "qu": [
+   "Emmanuel Macron"
+  ],
+  "ro": [
+   "Sébastien Lecornu"
+  ],
+  "ru": [
+   "Себастьен Лекорню",
+   "Эмманюэль Макрон"
+  ],
+  "sk": [
+   "Sébastien Lecornu"
+  ],
+  "sl": [
+   "Sébastien Lecornu"
+  ],
+  "so": [
+   "Emmanuel Macron"
+  ],
+  "sq": [
+   "Sébastien Lecornu"
+  ],
+  "sr": [
+   "Емануел Макрон",
+   "Себастијан Лекорну"
+  ],
+  "sv": [
+   "Sébastien Lecornu"
+  ],
+  "sw": [
+   "Emmanuel Macron"
+  ],
+  "ta": [
+   "இம்மானுவேல் மாக்ரோன்"
+  ],
+  "te": [
+   "ఇమ్మాన్యుయేల్ మాక్రాన్"
+  ],
+  "tg": [
+   "Эммануэл Макрон"
+  ],
+  "th": [
+   "เซบัสเตียง เลอกอร์นูว์",
+   "แอมานุแอล มาครง"
+  ],
+  "tk": [
+   "Emmanuel Makron"
+  ],
+  "tl": [
+   "Emmanuel Macron"
+  ],
+  "tr": [
+   "Sébastien Lecornu"
+  ],
+  "tt": [
+   "Эммануел Макрон"
+  ],
+  "ug": [
+   "ئېممانۇئېل ماكرون"
+  ],
+  "uk": [
+   "Еммануель Макрон",
+   "Себастьян Лекорню"
+  ],
+  "ur": [
+   "امینیول میکخواں"
+  ],
+  "uz": [
+   "Emmanuel Macron"
+  ],
+  "vi": [
+   "Sébastien Lecornu"
+  ],
+  "zh": [
+   "埃马纽埃尔·马克龙",
+   "塞巴斯蒂安·勒科尔尼",
+   "艾曼紐·馬克宏"
+  ],
+  "zu": [
+   "Emmanuel Macron"
+  ]
+ }
+}

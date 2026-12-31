@@ -1,0 +1,3233 @@
+{
+ "code": "HU",
+ "fiche": "Q28",
+ "nom": {
+  "af": [
+   "Hongarye"
+  ],
+  "am": [
+   "ሀንጋሪ"
+  ],
+  "ar": [
+   "المجر"
+  ],
+  "ay": [
+   "Hunkariya"
+  ],
+  "az": [
+   "Macarıstan"
+  ],
+  "be": [
+   "Венгрыя"
+  ],
+  "bg": [
+   "Унгария"
+  ],
+  "bn": [
+   "হাঙ্গেরি"
+  ],
+  "bo": [
+   "ཧུང་གྷ་རི།"
+  ],
+  "bs": [
+   "Mađarska"
+  ],
+  "ca": [
+   "Hongria"
+  ],
+  "ckb": [
+   "ھەنگاریا"
+  ],
+  "cs": [
+   "Maďarsko"
+  ],
+  "cy": [
+   "Hwngari"
+  ],
+  "da": [
+   "Ungarn"
+  ],
+  "de": [
+   "Ungarn"
+  ],
+  "dv": [
+   "ހަންގޭރީ"
+  ],
+  "dz": [
+   "ཧང་གྷ་རི།"
+  ],
+  "el": [
+   "Ουγγαρία"
+  ],
+  "en": [
+   "Hungary"
+  ],
+  "eo": [
+   "Hungario"
+  ],
+  "es": [
+   "Hungría"
+  ],
+  "et": [
+   "Ungari"
+  ],
+  "eu": [
+   "Hungaria"
+  ],
+  "fa": [
+   "مجارستان"
+  ],
+  "fi": [
+   "Unkari"
+  ],
+  "fo": [
+   "Ungarn"
+  ],
+  "fr": [
+   "Hongrie"
+  ],
+  "ga": [
+   "an Ungáir"
+  ],
+  "gl": [
+   "Hungría"
+  ],
+  "gn": [
+   "Hungyria"
+  ],
+  "gu": [
+   "હંગેરી"
+  ],
+  "ha": [
+   "Hungariya"
+  ],
+  "he": [
+   "הונגריה"
+  ],
+  "hi": [
+   "हंगरी"
+  ],
+  "hr": [
+   "Mađarska"
+  ],
+  "ht": [
+   "Ongri"
+  ],
+  "hu": [
+   "Magyarország"
+  ],
+  "hy": [
+   "Հունգարիա"
+  ],
+  "id": [
+   "Hungaria"
+  ],
+  "ig": [
+   "Hungary"
+  ],
+  "is": [
+   "Ungverjaland"
+  ],
+  "it": [
+   "Ungheria"
+  ],
+  "ja": [
+   "ハンガリー"
+  ],
+  "ka": [
+   "უნგრეთი"
+  ],
+  "kk": [
+   "Мажарстан"
+  ],
+  "kl": [
+   "Ungarni"
+  ],
+  "km": [
+   "ប្រទេសហុងគ្រី"
+  ],
+  "kn": [
+   "ಹಂಗೇರಿ"
+  ],
+  "ko": [
+   "헝가리"
+  ],
+  "ku": [
+   "Mecaristan"
+  ],
+  "ky": [
+   "Венгрия"
+  ],
+  "lb": [
+   "Ungarn"
+  ],
+  "lo": [
+   "ປະເທດຮົງກາລີ"
+  ],
+  "lt": [
+   "Vengrija"
+  ],
+  "lv": [
+   "Ungārija"
+  ],
+  "mg": [
+   "Hongaria"
+  ],
+  "mi": [
+   "Hanekeria"
+  ],
+  "mk": [
+   "Унгарија"
+  ],
+  "ml": [
+   "ഹംഗറി"
+  ],
+  "mn": [
+   "Унгар"
+  ],
+  "mr": [
+   "हंगेरी"
+  ],
+  "ms": [
+   "Hungary"
+  ],
+  "mt": [
+   "Ungerija"
+  ],
+  "my": [
+   "ဟန်ဂေရီနိုင်ငံ"
+  ],
+  "nb": [
+   "Ungarn"
+  ],
+  "ne": [
+   "हङ्गेरी"
+  ],
+  "nl": [
+   "Hongarije"
+  ],
+  "om": [
+   "Hangaarii"
+  ],
+  "pa": [
+   "ਹੰਗਰੀ"
+  ],
+  "pl": [
+   "Węgry"
+  ],
+  "ps": [
+   "هنګري"
+  ],
+  "pt": [
+   "Hungria"
+  ],
+  "qu": [
+   "Unriya"
+  ],
+  "ro": [
+   "Ungaria"
+  ],
+  "ru": [
+   "Венгрия"
+  ],
+  "rw": [
+   "Hongiriya"
+  ],
+  "sd": [
+   "ھنگري"
+  ],
+  "si": [
+   "හන්ගේරියානු සමුහාණ්ඩුව"
+  ],
+  "sk": [
+   "Maďarsko"
+  ],
+  "sl": [
+   "Madžarska"
+  ],
+  "sm": [
+   "Hanikeri"
+  ],
+  "sn": [
+   "Hungary"
+  ],
+  "so": [
+   "Hungaria"
+  ],
+  "sq": [
+   "Hungaria"
+  ],
+  "sr": [
+   "Мађарска"
+  ],
+  "st": [
+   "Hungary"
+  ],
+  "sv": [
+   "Ungern"
+  ],
+  "sw": [
+   "Hungaria"
+  ],
+  "ta": [
+   "அங்கேரி"
+  ],
+  "te": [
+   "హంగేరి"
+  ],
+  "tg": [
+   "Маҷористон"
+  ],
+  "th": [
+   "ประเทศฮังการี"
+  ],
+  "tk": [
+   "Wengriýa"
+  ],
+  "tl": [
+   "Hungary"
+  ],
+  "to": [
+   "Hungakalia"
+  ],
+  "tr": [
+   "Macaristan"
+  ],
+  "tt": [
+   "Маҗарстан"
+  ],
+  "ug": [
+   "ۋېنگرىيە"
+  ],
+  "uk": [
+   "Угорщина"
+  ],
+  "ur": [
+   "ہنگری"
+  ],
+  "uz": [
+   "Mojariston"
+  ],
+  "vi": [
+   "Hungary"
+  ],
+  "xh": [
+   "Hangari"
+  ],
+  "yo": [
+   "Húngárì"
+  ],
+  "zh": [
+   "匈牙利"
+  ],
+  "zu": [
+   "IHungariya"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "هنجاريا",
+   "هنغاريا"
+  ],
+  "bg": [
+   "Република Унгария"
+  ],
+  "ca": [
+   "República d'Hongria"
+  ],
+  "eo": [
+   "Hungarujo"
+  ],
+  "fa": [
+   "هنگری"
+  ],
+  "fr": [
+   "la Hongrie"
+  ],
+  "ga": [
+   "An Ungáir"
+  ],
+  "hr": [
+   "Madžarska"
+  ],
+  "hu": [
+   "Magyar Köztársaság",
+   "Mo.",
+   "harmadik magyar köztársaság"
+  ],
+  "id": [
+   "Hongaria"
+  ],
+  "km": [
+   "ហុងគ្រី"
+  ],
+  "kn": [
+   "ಹಂಗರಿ"
+  ],
+  "ky": [
+   "Мажарстан"
+  ],
+  "ml": [
+   "റിപ്പബ്ലിക്ക് ഓഫ് ഹംഗറി"
+  ],
+  "my": [
+   "Hungary"
+  ],
+  "ps": [
+   "هانګري هېواد",
+   "هنګری"
+  ],
+  "sl": [
+   "Republika Madžarska"
+  ],
+  "sr": [
+   "Маџарска",
+   "Хунгарија"
+  ],
+  "ta": [
+   "ஹங்கேரி"
+  ],
+  "th": [
+   "Hungary",
+   "สาธารณรัฐฮังการี",
+   "ฮังการี"
+  ],
+  "uk": [
+   "Мадярщина"
+  ],
+  "vi": [
+   "Hung Gia Lợi",
+   "Hung-ga-ri",
+   "Hungari"
+  ],
+  "zh": [
+   "匈牙利共和国",
+   "匈牙利共和國"
+  ]
+ },
+ "habitant": {
+  "af": [
+   "Hongaarse"
+  ],
+  "ar": [
+   "مجري",
+   "مجرية",
+   "مجريون"
+  ],
+  "bg": [
+   "унгарец",
+   "унгарка",
+   "унгарци"
+  ],
+  "bn": [
+   "হাঙ্গেরীয়"
+  ],
+  "ca": [
+   "hongaresa",
+   "hongaresos",
+   "hongarès"
+  ],
+  "de": [
+   "Ungar",
+   "Ungarin",
+   "Ungarinnen",
+   "Ungarn"
+  ],
+  "el": [
+   "Ουγγαρέζα",
+   "Ουγγαρέζες",
+   "Ούγγροι",
+   "Ούγγρος"
+  ],
+  "en": [
+   "Hungarian"
+  ],
+  "eo": [
+   "hungaro"
+  ],
+  "fr": [
+   "Hongrois",
+   "Hongroise"
+  ],
+  "ga": [
+   "Ungárach"
+  ],
+  "he": [
+   "הונגרי",
+   "הונגרייה"
+  ],
+  "hr": [
+   "mađar",
+   "mađarica"
+  ],
+  "hu": [
+   "magyar"
+  ],
+  "it": [
+   "ungherese",
+   "ungheresi"
+  ],
+  "nl": [
+   "Hongaar"
+  ],
+  "pt": [
+   "húngaro",
+   "magiar"
+  ],
+  "ro": [
+   "maghiar",
+   "maghiari",
+   "maghiară"
+  ],
+  "ru": [
+   "венгерка",
+   "венгр",
+   "венгры"
+  ],
+  "sl": [
+   "Madžar",
+   "Madžarka"
+  ],
+  "sv": [
+   "ungersk"
+  ],
+  "uk": [
+   "мадяр",
+   "мадяри",
+   "мадярка",
+   "угорець",
+   "угорка",
+   "угорці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Boedapest"
+  ],
+  "am": [
+   "ቡዳፔስት"
+  ],
+  "ar": [
+   "بودابست"
+  ],
+  "ay": [
+   "Budapest"
+  ],
+  "az": [
+   "Budapeşt"
+  ],
+  "be": [
+   "Будапешт"
+  ],
+  "bg": [
+   "Будапеща"
+  ],
+  "bn": [
+   "বুদাপেস্ট"
+  ],
+  "bo": [
+   "བུ་ད་ཕེ་སིད།"
+  ],
+  "bs": [
+   "Budimpešta"
+  ],
+  "ca": [
+   "Budapest"
+  ],
+  "ckb": [
+   "بوداپێست"
+  ],
+  "cs": [
+   "Budapešť"
+  ],
+  "cy": [
+   "Budapest"
+  ],
+  "da": [
+   "Budapest"
+  ],
+  "de": [
+   "Budapest"
+  ],
+  "el": [
+   "Βουδαπέστη"
+  ],
+  "en": [
+   "Budapest"
+  ],
+  "eo": [
+   "Budapeŝto"
+  ],
+  "es": [
+   "Budapest"
+  ],
+  "et": [
+   "Budapest"
+  ],
+  "eu": [
+   "Budapest"
+  ],
+  "fa": [
+   "بوداپست"
+  ],
+  "fi": [
+   "Budapest"
+  ],
+  "fo": [
+   "Budapest"
+  ],
+  "fr": [
+   "Budapest"
+  ],
+  "ga": [
+   "Búdaipeist"
+  ],
+  "gl": [
+   "Budapest"
+  ],
+  "gn": [
+   "Budapest"
+  ],
+  "gu": [
+   "બુડાપેસ્ટ"
+  ],
+  "ha": [
+   "Budapest"
+  ],
+  "he": [
+   "בודפשט"
+  ],
+  "hi": [
+   "बुडापेस्ट"
+  ],
+  "hr": [
+   "Budimpešta"
+  ],
+  "ht": [
+   "Boudapès"
+  ],
+  "hu": [
+   "Budapest"
+  ],
+  "hy": [
+   "Բուդապեշտ"
+  ],
+  "id": [
+   "Budapest"
+  ],
+  "is": [
+   "Búdapest"
+  ],
+  "it": [
+   "Budapest"
+  ],
+  "ja": [
+   "ブダペスト"
+  ],
+  "ka": [
+   "ბუდაპეშტი"
+  ],
+  "kk": [
+   "Будапешт"
+  ],
+  "kl": [
+   "Budapest"
+  ],
+  "kn": [
+   "ಬುಡಾಪೆಸ್ಟ್"
+  ],
+  "ko": [
+   "부다페스트"
+  ],
+  "ku": [
+   "Budapeşt"
+  ],
+  "ky": [
+   "Будапешт"
+  ],
+  "lb": [
+   "Budapest"
+  ],
+  "lt": [
+   "Budapeštas"
+  ],
+  "lv": [
+   "Budapešta"
+  ],
+  "mg": [
+   "Budapest"
+  ],
+  "mi": [
+   "Putapēhi"
+  ],
+  "mk": [
+   "Будимпешта"
+  ],
+  "ml": [
+   "ബുഡാപെസ്റ്റ്"
+  ],
+  "mn": [
+   "Будапешт"
+  ],
+  "mr": [
+   "बुडापेस्ट"
+  ],
+  "ms": [
+   "Budapest"
+  ],
+  "mt": [
+   "Budapest"
+  ],
+  "my": [
+   "ဗူးဒပက်မြို့"
+  ],
+  "nb": [
+   "Budapest"
+  ],
+  "ne": [
+   "बुडापेस्ट"
+  ],
+  "nl": [
+   "Boedapest"
+  ],
+  "pa": [
+   "ਬੁਦਾਪੈਸਤ"
+  ],
+  "pl": [
+   "Budapeszt"
+  ],
+  "ps": [
+   "بوډاپسټ"
+  ],
+  "pt": [
+   "Budapeste"
+  ],
+  "qu": [
+   "Budapest"
+  ],
+  "ro": [
+   "Budapesta"
+  ],
+  "ru": [
+   "Будапешт"
+  ],
+  "rw": [
+   "Budapest"
+  ],
+  "sd": [
+   "بوڊاپيسٽ"
+  ],
+  "si": [
+   "බුඩාපෙස්ට්"
+  ],
+  "sk": [
+   "Budapešť"
+  ],
+  "sl": [
+   "Budimpešta"
+  ],
+  "sm": [
+   "Budapest"
+  ],
+  "sn": [
+   "Bhudhapesti"
+  ],
+  "so": [
+   "Budapest"
+  ],
+  "sq": [
+   "Budapesti"
+  ],
+  "sr": [
+   "Будимпешта"
+  ],
+  "st": [
+   "Budapest"
+  ],
+  "sv": [
+   "Budapest"
+  ],
+  "sw": [
+   "Budapest"
+  ],
+  "ta": [
+   "புடாபெஸ்ட்"
+  ],
+  "te": [
+   "బుడాపెస్ట్"
+  ],
+  "tg": [
+   "Будапешт"
+  ],
+  "th": [
+   "บูดาเปสต์"
+  ],
+  "tk": [
+   "Budapeşt"
+  ],
+  "tl": [
+   "Budapest"
+  ],
+  "to": [
+   "Putapesi"
+  ],
+  "tr": [
+   "Budapeşte"
+  ],
+  "tt": [
+   "Будапешт"
+  ],
+  "ug": [
+   "Budapésht"
+  ],
+  "uk": [
+   "Будапешт"
+  ],
+  "ur": [
+   "بوداپست"
+  ],
+  "uz": [
+   "Budapesht"
+  ],
+  "vi": [
+   "Budapest"
+  ],
+  "yo": [
+   "Budapest"
+  ],
+  "zh": [
+   "布达佩斯",
+   "布達佩斯"
+  ],
+  "zu": [
+   "i-Budapest"
+  ]
+ },
+ "region": {
+  "af": [
+   "Boedapest"
+  ],
+  "am": [
+   "ቡዳፔስት"
+  ],
+  "ar": [
+   "بودابست",
+   "مقاطعة باتش-كيشكون",
+   "مقاطعة بارانيا",
+   "مقاطعة بشت",
+   "مقاطعة بكيش",
+   "مقاطعة بورسود-آبائوي-زمبلن",
+   "مقاطعة تولنا",
+   "مقاطعة جرنغراتة",
+   "مقاطعة ديور-موشون-سوبرون",
+   "مقاطعة زابولكس-زاتمار-بيريج",
+   "مقاطعة زالا",
+   "مقاطعة شومود",
+   "مقاطعة فاس",
+   "مقاطعة فسبرم",
+   "مقاطعة فيير",
+   "مقاطعة كوماروم-إستركوم",
+   "مقاطعة نوغراد",
+   "مقاطعة هايدو-بيهار",
+   "مقاطعة هفش",
+   "مقاطعة ياس-نادكون-سولنك"
+  ],
+  "ay": [
+   "Budapest"
+  ],
+  "az": [
+   "Baranya əyaləti",
+   "Baç-Kişkun",
+   "Bekeş medyesi",
+   "Borşod-Abauy-Zemplen",
+   "Budapeşt",
+   "Dyör-Moşon-Şopron",
+   "Feyer medyesi",
+   "Haydu-Bihar medyesi",
+   "Komarom-Esterqom",
+   "Noqrad",
+   "Peşt medyesi",
+   "Sabolç-Satmar-Bereq",
+   "Tolna",
+   "Vaş medyesi",
+   "Vesprem",
+   "Xeveş",
+   "Yas-Nadkun-Solnok",
+   "Zala",
+   "Çonqrad",
+   "Şomod"
+  ],
+  "be": [
+   "Баранья",
+   "Бач-Кішкун",
+   "Будапешт",
+   "Дзьёр-Мошан-Шопран",
+   "Ноград",
+   "Сабальч-Сатмар-Берэг",
+   "Хайду-Біхар",
+   "Яс-Надзькун-Сольнак",
+   "медзье Бекеш",
+   "медзье Боршад-Абауй-Земплен",
+   "медзье Ваш",
+   "медзье Веспрэм",
+   "медзье Зала",
+   "медзье Комарам-Эстэргам",
+   "медзье Пешт",
+   "медзье Тольна",
+   "медзье Феер",
+   "медзье Хевеш",
+   "медзье Чанград",
+   "медзье Шомадзь"
+  ],
+  "bg": [
+   "Бараня",
+   "Бач-Кишкун",
+   "Бекеш",
+   "Боршод-Абауй-Земплен",
+   "Будапеща",
+   "Ваш",
+   "Веспрем",
+   "Дьор-Мошон-Шопрон",
+   "Зала",
+   "Комаром-Естергом",
+   "Ноград",
+   "Пещ",
+   "Саболч-Сатмар-Берег",
+   "Толна",
+   "Фейер",
+   "Хайду-Бихар",
+   "Хевеш",
+   "Чонград",
+   "Шомод",
+   "Яс-Надкун-Солнок"
+  ],
+  "bn": [
+   "কোমারম-এজতারগম কাউন্টি",
+   "গিওর-মোসন-সোপ্রন কাউন্টি",
+   "চোংরাদ-চনাদ কাউন্টি",
+   "জায-নাগিকুন-জোলনক কাউন্টি",
+   "জালা কাউন্টি",
+   "টোলনা কাউন্টি",
+   "নোগ্রাড কাউন্টি",
+   "ফেযেঁর কাউন্টি",
+   "বাকস-কিস্কুন কাউন্টি",
+   "বুদাপেস্ট",
+   "বেকস কাউন্টি",
+   "বোরোসদ-আবাউদ-জেমপ্লেন কাউন্টি",
+   "ভাস কাউন্টি",
+   "ভেস্প্রেম কাউন্টি",
+   "সবোলচ-সৎমার-বেরেগ কাউন্টি",
+   "সোমোগি কাউন্টি",
+   "হজদু-বিহার কাউন্টি",
+   "হেভেস কাউন্টি"
+  ],
+  "bo": [
+   "བུ་ད་ཕེ་སིད།"
+  ],
+  "bs": [
+   "Budimpešta"
+  ],
+  "ca": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Comtat de Tolna",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Gyõr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Vas",
+   "Veszprém",
+   "Zala",
+   "comtat de Békés"
+  ],
+  "ckb": [
+   "بوداپێست"
+  ],
+  "cs": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapešť",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "cy": [
+   "Budapest",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Sir Baranya",
+   "Sir Borsod-Abaúj-Zemplén",
+   "Sir Bács-Kiskun",
+   "Sir Békés",
+   "Sir Csongrád-Csanád",
+   "Sir Hajdú-Bihar",
+   "Sir Heves",
+   "Sir Jász-Nagykun-Szolnok",
+   "Sir Komárom-Esztergom",
+   "Sir Nógrád",
+   "Sir Pest",
+   "Sir Somogy",
+   "Sir Szabolcs-Szatmár-Bereg",
+   "Sir Tolna",
+   "Sir Vas",
+   "Sir Veszprém",
+   "Sir Zala"
+  ],
+  "da": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "de": [
+   "Budapest",
+   "Komitat Baranya",
+   "Komitat Borsod-Abaúj-Zemplén",
+   "Komitat Bács-Kiskun",
+   "Komitat Békés",
+   "Komitat Csongrád-Csanád",
+   "Komitat Fejér",
+   "Komitat Győr-Moson-Sopron",
+   "Komitat Hajdú-Bihar",
+   "Komitat Heves",
+   "Komitat Jász-Nagykun-Szolnok",
+   "Komitat Komárom-Esztergom",
+   "Komitat Nógrád",
+   "Komitat Pest",
+   "Komitat Somogy",
+   "Komitat Szabolcs-Szatmár-Bereg",
+   "Komitat Tolna",
+   "Komitat Vas",
+   "Komitat Veszprém",
+   "Komitat Zala"
+  ],
+  "el": [
+   "Βας",
+   "Βουδαπέστη",
+   "Γκιόρ-Μοσόν-Σοπρόν",
+   "Ζάλα",
+   "Κομητεία Βέσπρεμ",
+   "Κομητεία Τόλνα",
+   "Κσονγκράντ",
+   "Κόμαρομ-Έστεργκομ",
+   "Μπατς-Κίσκουν",
+   "Μπεκές",
+   "Μπόρσοντ-Αμπαούτζ-Ζεμπλέν",
+   "Νόγκραντ",
+   "Σζαμπόλκς-Σζατμάρ-Μπερέκ",
+   "Σόμοτζι",
+   "Τζασζ-Ναγκίκουν-Σζόλνοκ",
+   "Χάτζντου-Μπιχάρ",
+   "Χέβςς",
+   "κομητεία Φέγιερ"
+  ],
+  "en": [
+   "Baranya County",
+   "Borsod-Abaúj-Zemplén County",
+   "Budapest",
+   "Bács-Kiskun County",
+   "Békés County",
+   "Csongrád-Csanád County",
+   "Fejér County",
+   "Győr-Moson-Sopron County",
+   "Hajdú-Bihar County",
+   "Heves County",
+   "Jász-Nagykun-Szolnok County",
+   "Komárom-Esztergom County",
+   "Nógrád County",
+   "Pest County",
+   "Somogy County",
+   "Szabolcs-Szatmár-Bereg County",
+   "Tolna County",
+   "Vas County",
+   "Veszprém County",
+   "Zala County"
+  ],
+  "eo": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapeŝto",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Departemento Fejér",
+   "Departemento Tolna",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "es": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "et": [
+   "Baranya komitaat",
+   "Borsod-Abaúj-Zempléni komitaat",
+   "Budapest",
+   "Bács-Kiskuni komitaat",
+   "Békési komitaat",
+   "Csongrád-Csanádi komitaat",
+   "Fejéri komitaat",
+   "Győr-Moson-Soproni komitaat",
+   "Hajdú-Bihari komitaat",
+   "Hevesi komitaat",
+   "Jász-Nagykun-Szolnoki komitaat",
+   "Komárom-Esztergomi komitaat",
+   "Nógrádi komitaat",
+   "Pesti komitaat",
+   "Somogyi komitaat",
+   "Szabolcs-Szatmár-Beregi komitaat",
+   "Tolna komitaat",
+   "Vasi komitaat",
+   "Veszprémi komitaat",
+   "Zala komitaat"
+  ],
+  "eu": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest konderria",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas konderria",
+   "Veszprém",
+   "Zala konderria"
+  ],
+  "fa": [
+   "باتس-کیسکون",
+   "بارانیا",
+   "بوداپست",
+   "بورسود-اباوج-زیمپلن",
+   "بیکیس",
+   "تولنا",
+   "جاسز-ناگیکون-زولنوک",
+   "زابولکس-زاتمار-بریج",
+   "زالا",
+   "سوموگی",
+   "سونگراد",
+   "شهرستان واس",
+   "فیجر",
+   "نوگراد",
+   "هاجدو-بیهار",
+   "هیویس",
+   "وزپریم",
+   "پست کانتی",
+   "کوماروم-ایسترگوم",
+   "گیور-موسون-سوپرون"
+  ],
+  "fi": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "fo": [
+   "Budapest"
+  ],
+  "fr": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "ga": [
+   "Búdaipeist",
+   "Contae Baranya",
+   "Contae Fejér"
+  ],
+  "gl": [
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Condado de Baranya",
+   "Condado de Békés",
+   "Condado de Csongrád-Csanád",
+   "Condado de Heves",
+   "Condado de Nógrád",
+   "Condado de Pest",
+   "Condado de Tolna",
+   "Condado de Veszprém",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Vas",
+   "Zala"
+  ],
+  "gn": [
+   "Budapest"
+  ],
+  "gu": [
+   "કોમેરોમ-એઝટેર્ગોમ કાઉન્ટી",
+   "ગ્યોર-મોસૉન-સોપ્રોન કાઉન્ટી",
+   "જાસ્ઝ-નાગીકુન-ઝોલનોક કાઉન્ટી",
+   "ઝાબોલ્ક્સ-ઝાટમાર-બેરેગ કાઉન્ટી",
+   "ઝાલા કાઉન્ટી",
+   "ટોલના કાઉન્ટી",
+   "નોગ્રેડ કાઉન્ટી",
+   "ફેજેર કાઉન્ટી",
+   "બુડાપેસ્ટ",
+   "બૅક્સ-કિસ્કુન કાઉન્ટી",
+   "બેકેઝ કાઉન્ટી",
+   "બૉર્સોડ-અબૌજ-ઝેમપ્લેન કાઉન્ટી",
+   "વાસ કાઉન્ટી",
+   "વેસ્ઝપ્રેમ કાઉન્ટી",
+   "સિસોંગ્રેડ કાઉન્ટી",
+   "સોમોગી કાઉન્ટી",
+   "હાજદુ-બિહાર કાઉન્ટી",
+   "હેવેસ કાઉન્ટી"
+  ],
+  "ha": [
+   "Budapest",
+   "Hajdú-Bihar County"
+  ],
+  "he": [
+   "באץ'-קישקון",
+   "באראניה",
+   "בודפשט",
+   "בורשוד-אבאוי-זמפלן",
+   "בקש",
+   "גיור-מושון-שופרון",
+   "הווש",
+   "היידו-ביהר",
+   "זאלה",
+   "יאס-נאג'קון-סולנוק",
+   "מחוז ואש",
+   "מחוז וספרם",
+   "מחוז טולנה",
+   "מחוז פייר",
+   "מחוז פשט",
+   "נוגראד",
+   "סבולץ'-סטמאר-ברג",
+   "צ'ונגראד-צ'נאד",
+   "קומארום-אסטרגום",
+   "שומוג'"
+  ],
+  "hi": [
+   "कोमारोम-एस्तेरगोम प्रांत",
+   "ग्योर-मोशोन-शोपरोन प्रांत",
+   "चोनग्राद-चानाद प्रांत",
+   "जस्ज़-नाजिकुन-सज़ोल्नोक काउंटी",
+   "ज़ाला प्रांत",
+   "तोलना प्रांत",
+   "नोग्राद प्रांत",
+   "पेश्त प्रांत",
+   "फ़ेयेर प्रांत",
+   "बारान्या प्रांत",
+   "बाश-किश्कुन प्रांत",
+   "बुडापेस्ट",
+   "बेकेश प्रांत",
+   "बोर्शोद-अबाऊय-ज़ेंप्लेन प्रांत",
+   "वाश प्रांत",
+   "वेसप्रेम प्रांत",
+   "साबोल्च-सातमार-बेरेग प्रांत",
+   "सोमोग्य प्रांत",
+   "हायदू-बिहार प्रांत",
+   "हेवेश प्रांत"
+  ],
+  "hr": [
+   "Baranjska županija",
+   "Bačko-kiškunska županija",
+   "Bekeška županija",
+   "Bila županija",
+   "Boršod-abaújsko-zemplénska županija",
+   "Budimpešta",
+   "Hajdu-biharska županija",
+   "Heveška županija",
+   "Jaziško-velikokumansko-szolnočka županija",
+   "Komoransko-ostrogonska županija",
+   "Nogradska županija",
+   "Peštanska županija",
+   "Szabolčko-szatmársko-bereška županija",
+   "Tolnanska županija",
+   "Vesprimska županija",
+   "Zalska županija",
+   "Čongradsko-čanadska županija",
+   "Đursko-mošonjsko-šopronska županija",
+   "Šomođska županija",
+   "Željezna županija"
+  ],
+  "ht": [
+   "Boudapès"
+  ],
+  "hu": [
+   "Baranya megye",
+   "Borsod-Abaúj-Zemplén megye",
+   "Budapest",
+   "Bács-Kiskun megye",
+   "Békés megye",
+   "Csongrád-Csanád megye",
+   "Fejér megye",
+   "Győr-Moson-Sopron megye",
+   "Hajdú-Bihar megye",
+   "Heves megye",
+   "Jász-Nagykun-Szolnok megye",
+   "Komárom-Esztergom megye",
+   "Nógrád megye",
+   "Pest megye",
+   "Somogy megye",
+   "Szabolcs-Szatmár-Bereg megye",
+   "Tolna megye",
+   "Vas megye",
+   "Veszprém megye",
+   "Zala megye"
+  ],
+  "hy": [
+   "Բաչ-Կիշկուն",
+   "Բարանյա",
+   "Բեքեշ",
+   "Բորշոդ-Աբաույ-Զեմպլեն",
+   "Բուդապեշտ",
+   "Դյոր-Մոշոն-Շոպրոն",
+   "Թոլնա",
+   "Կոմարոմ-Էստերգոմ",
+   "Հևեշ",
+   "Յաս-Նադկուն-Սոլնոկ",
+   "Չոնգրադ",
+   "Պեշտ",
+   "Սաբոլճ-Սատմար-Բերեգ շրջան",
+   "Սոմոգի",
+   "Վաս",
+   "Վեսպրեմ",
+   "Ֆեյեր"
+  ],
+  "id": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "is": [
+   "Búdapest"
+  ],
+  "it": [
+   "Budapest",
+   "contea di Baranya",
+   "contea di Borsod-Abaúj-Zemplén",
+   "contea di Bács-Kiskun",
+   "contea di Csongrád-Csanád",
+   "contea di Győr-Moson-Sopron",
+   "contea di Hajdú-Bihar",
+   "contea di Heves",
+   "contea di Pest",
+   "contea di Szabolcs-Szatmár-Bereg",
+   "provincia di Békés",
+   "provincia di Fejér",
+   "provincia di Jász-Nagykun-Szolnok",
+   "provincia di Komárom-Esztergom",
+   "provincia di Nógrád",
+   "provincia di Somogy",
+   "provincia di Tolna",
+   "provincia di Vas",
+   "provincia di Veszprém",
+   "provincia di Zala"
+  ],
+  "ja": [
+   "コマーロム・エステルゴム県",
+   "サボルチ・サトマール・ベレグ県",
+   "ザラ県",
+   "ショモジ県",
+   "ジェール・モション・ショプロン県",
+   "チョングラード・チャナード県",
+   "トルナ県",
+   "ノーグラード県",
+   "ハイドゥー・ビハール県",
+   "バラニャ県",
+   "バーチ・キシュクン県",
+   "フェイェール県",
+   "ブダペスト",
+   "ヘヴェシュ県",
+   "ベーケーシュ県",
+   "ペシュト県",
+   "ボルショド・アバウーイ・ゼンプレーン県",
+   "ヤース・ナジクン・ソルノク県",
+   "ヴァシュ県",
+   "ヴェスプレーム県"
+  ],
+  "ka": [
+   "ბარანიის მედიე",
+   "ბაჩ-კიშკუნის მედიე",
+   "ბეკეშის მედიე",
+   "ბორშოდ-აბაუი-ზემგლენის მედიე",
+   "ბუდაპეშტი",
+   "დიორ-მოშონ-შოპრონის მედიე",
+   "ვაშის მედიე",
+   "ვესპრემის მედიე",
+   "ზალის მედიე",
+   "იას-ნადკუნ-სოლნოკის მედიე",
+   "კომარომ-ესტერგომის მედიე",
+   "ნოგრადის მედიე",
+   "პეშტის მედიე",
+   "საბოლჩ-სატმარ-ბერეგის მედიე",
+   "ტოლნის მედიე",
+   "ფეიერის მედიე",
+   "შომოდის მედიე",
+   "ჩონგრადის მედიე",
+   "ხევეშის მედიე",
+   "ჰაიდუ-ბიჰარის მედიე"
+  ],
+  "kk": [
+   "Будапешт"
+  ],
+  "kl": [
+   "Budapest"
+  ],
+  "kn": [
+   "ಕೊಮೊರೊಮ್-ಎಸ್ಝೆರ್ಗೊಮ್ ಕೌಂಟಿ",
+   "ಗ್ಯೋರ್-ಮೋಸನ್-ಸೋಪ್ರಾನ್ ಕೌಂಟಿ",
+   "ಜಾಸ್ಜ್-ನಾಗ್ಕುನ್-ಸ್ಝೊಲ್ನೋಕ್ ಕೌಂಟಿ",
+   "ಝಲಾ ಕೌಂಟಿ",
+   "ಟೋಲ್ನಾ ಕೌಂಟಿ",
+   "ನೊಗ್ರಾಡ್ ಕೌಂಟಿ",
+   "ಫೆಜರ್ ಕೌಂಟಿ",
+   "ಬುಡಾಪೆಸ್ಟ್",
+   "ಬೆಕೆಸ್ ಕೌಂಟಿ",
+   "ಬೋರ್ಸೋಡ್-ಅಬೌಜ್-ಝೆಂಪ್ಲೆನ್ ಕೌಂಟಿ",
+   "ಬ್ಯಾಕ್ಸ್-ಕಿಸ್ಕುನ್ ಕೌಂಟಿ",
+   "ವಾಸ್ ಕೌಂಟಿ",
+   "ವೆಸ್ಜ್ಪ್ರೆಮ್ ಕೌಂಟಿ",
+   "ಸಿಂಗ್ರಾಡ್ ಕೌಂಟಿ",
+   "ಸೊಮೊಗಿ ಕೌಂಟಿ",
+   "ಸ್ಝಾಬಾಲ್ಕ್ಸ್-ಸ್ಜತ್ಮಾರ್-ಬೆರೆಗ್ ಕೌಂಟಿಯು",
+   "ಹಜ್ದು-ಬಿಹಾರ ಕೌಂಟಿ",
+   "ಹೆವೆಸ್ ಕೌಂಟಿ"
+  ],
+  "ko": [
+   "노그라드주",
+   "바치키슈쿤주",
+   "버러녀주",
+   "버시주",
+   "베스프렘주",
+   "베케시주",
+   "보르쇼드어버우이젬플렌주",
+   "부다페스트",
+   "서볼치서트마르베레그주",
+   "쇼모지주",
+   "야스너지쿤솔노크주",
+   "절러주",
+   "죄르모숀쇼프론주",
+   "촌그라드처나드주",
+   "코마롬에스테르곰주",
+   "톨너주",
+   "페슈트주",
+   "페예르주",
+   "허이두비허르주",
+   "헤베시주"
+  ],
+  "ku": [
+   "Budapeşt"
+  ],
+  "ky": [
+   "Будапешт"
+  ],
+  "lb": [
+   "Budapest",
+   "Győr-Moson-Sopron",
+   "Vas"
+  ],
+  "lt": [
+   "Barania",
+   "Bač Kiškūnas",
+   "Boršodas-Abaujus-Zemplėnas",
+   "Budapeštas",
+   "Bėkėšas",
+   "Dėras-Mošonas-Šopronas",
+   "Fejėras",
+   "Haidū Biharas",
+   "Hevešas",
+   "Jasas-Nadkūnas-Solnokas",
+   "Komaromas-Estergomas",
+   "Nogradas",
+   "Peštas",
+   "Sabolčas-Satmaras-Beregas",
+   "Tolna",
+   "Vašas",
+   "Vesprėmas",
+   "Zala",
+   "Čongradas",
+   "Šomodis"
+  ],
+  "lv": [
+   "Baraņas meģe",
+   "Boršodas-Abaūjas-Zemplēna meģe",
+   "Budapešta",
+   "Bāčas-Kiškunas meģe",
+   "Bēkēšas meģe",
+   "Fejēras meģe",
+   "Hajdū-Biharas meģe",
+   "Hevešas meģe",
+   "Jāsas-Naģkunas-Solnokas meģe",
+   "Komāromas-Estergomas meģe",
+   "Nogrādas meģe",
+   "Peštas meģe",
+   "Sabolčas-Satmāras-Beregas meģe",
+   "Tolnas meģe",
+   "Vašas meģe",
+   "Vesprēmas meģe",
+   "Zalas meģe",
+   "Čongrādas meģe",
+   "Ģēras-Mošonas-Šopronas meģe",
+   "Šomoģas meģe"
+  ],
+  "mg": [
+   "Budapest"
+  ],
+  "mi": [
+   "Putapēhi"
+  ],
+  "mk": [
+   "Ѓер-Мошон-Шопрон",
+   "Јас-Наѓкун-Солнок",
+   "Барања",
+   "Бач-Кишкун",
+   "Бекеш",
+   "Боршод-Абауј-Земплен",
+   "Будимпешта",
+   "Ваш",
+   "Веспрем",
+   "Зала",
+   "Комаром-Естергом",
+   "Ноград",
+   "Пешта",
+   "Саболч-Сатмар-Берег",
+   "Толна",
+   "Фејер",
+   "Хајду-Бихар",
+   "Хевеш",
+   "Чонград",
+   "Шомоѓ"
+  ],
+  "ml": [
+   "ബുഡാപെസ്റ്റ്"
+  ],
+  "mn": [
+   "Баранья",
+   "Бач-Кишкун",
+   "Будапешт",
+   "Ваш",
+   "Веспрем хошуу",
+   "Дьёр-Мошон-Шопрон",
+   "Зала",
+   "Комаром-Эстергом",
+   "Пешт",
+   "Тольна",
+   "Фейер",
+   "Шомодь",
+   "Яс-Надькун-Сольнок"
+  ],
+  "mr": [
+   "कॉमरोम-एसझेटर्गोम काउंटी",
+   "कोंगार्ड काउंटी",
+   "ग्योर-मोसोन-सोप्रोन काउंटी",
+   "जस्स-नाजिकुक-सोलोन्क काउंटी",
+   "झला काउंटी",
+   "टोलना काउंटी",
+   "नॉरग्रेड काउंटी",
+   "फेजर काउंटी",
+   "बुडापेस्ट",
+   "बेकिस काउंटी",
+   "बेक्स-किस्कुन काउंटी",
+   "बोर्सोड-अबुज-झेंप्लेन काउंटी",
+   "वास काउंटी",
+   "वेस्झप्रिम काउंटी",
+   "सोमोगी काउंटी",
+   "स्झबॉल्क्स-झाटमार-बेयग काउंटी",
+   "हजदु-बिहार काउंटी",
+   "हेव्हस काउंटी"
+  ],
+  "ms": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "mt": [
+   "Budapest",
+   "Kontea ta' Baranya",
+   "Kontea ta' Nógrád"
+  ],
+  "my": [
+   "ဗူးဒပက်မြို့"
+  ],
+  "nb": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "ne": [
+   "बुडापेस्ट"
+  ],
+  "nl": [
+   "Baranya",
+   "Boedapest",
+   "Borsod-Abaúj-Zemplén",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "pa": [
+   "ਬੁਦਾਪੈਸਤ"
+  ],
+  "pl": [
+   "Budapeszt",
+   "Komitat Baranya",
+   "Komitat Borsod-Abaúj-Zemplén",
+   "Komitat Bács-Kiskun",
+   "Komitat Békés",
+   "Komitat Csongrád-Csanád",
+   "Komitat Fejér",
+   "Komitat Győr-Moson-Sopron",
+   "Komitat Hajdú-Bihar",
+   "Komitat Heves",
+   "Komitat Jász-Nagykun-Szolnok",
+   "Komitat Komárom-Esztergom",
+   "Komitat Nógrád",
+   "Komitat Pest",
+   "Komitat Somogy",
+   "Komitat Szabolcs-Szatmár-Bereg",
+   "Komitat Tolna",
+   "Komitat Vas",
+   "Komitat Veszprém",
+   "Komitat Zala"
+  ],
+  "ps": [
+   "بوډاپسټ"
+  ],
+  "pt": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapeste",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "qu": [
+   "Baranya suyu",
+   "Budapest",
+   "Bács-Kiskun",
+   "Heves suyu",
+   "Pest suyu"
+  ],
+  "ro": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapesta",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pesta",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala",
+   "județul Jász-Nagykun-Szolnok",
+   "județul Somogy"
+  ],
+  "ru": [
+   "Баранья",
+   "Бач-Кишкун",
+   "Бекеш",
+   "Боршод-Абауй-Земплен",
+   "Будапешт",
+   "Ваш",
+   "Веспрем",
+   "Дьёр-Мошон-Шопрон",
+   "Зала",
+   "Комаром-Эстергом",
+   "Ноград",
+   "Пешт",
+   "Сабольч-Сатмар-Берег",
+   "Тольна",
+   "Фейер",
+   "Хайду-Бихар",
+   "Хевеш",
+   "Чонград",
+   "Шомодь",
+   "Яс-Надькун-Сольнок"
+  ],
+  "rw": [
+   "Budapest"
+  ],
+  "sd": [
+   "بوڊاپيسٽ"
+  ],
+  "si": [
+   "ක්සොන්ග්රඩ් ප්‍රාන්තය",
+   "කොමාරොම් එස්ටර්ගොම් ප්‍රාන්තය",
+   "ග්යෝර්-මොසෝන්-සොප්රෝන් ප්‍රාන්තය",
+   "ජාස්-නගිකුන් -ස්ලොනොක් ප්‍රාන්තය",
+   "ටොල්නා ප්‍රාන්තය",
+   "නොග්රාඩ් ප්‍රාන්තය",
+   "බාක්ස්-කිස්කන් ප්‍රාන්තය",
+   "බුඩාපෙස්ට්",
+   "බෙකෙස් ප්‍රාන්තය",
+   "බොර්සොඩ්-අබෞජ්-සෙම්ප්ලේන් ප්‍රාන්තය",
+   "වාස් ප්‍රාන්තය",
+   "වෙස්ප්‍රේම් ප්‍රාන්තය",
+   "ස්කබෝල්ක්ස්-සට්මාර්-බෙරෙග් ප්‍රාන්තය",
+   "සාලා ප්‍රාන්තය",
+   "සොමෝගී ප්‍රාන්තය",
+   "හජ්දු-බිහාර්",
+   "හෙවෙස් ප්‍රාන්තය",
+   "ෆෙජෙර් ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Baranská župa",
+   "Boršodsko-abovsko-zemplínska župa",
+   "Budapešť",
+   "Báčsko-malokumánska župa",
+   "Békešská župa",
+   "Hajducko-bihárska župa",
+   "Hevešská župa",
+   "Jasovsko-veľkokumánsko-solnocká župa",
+   "Komárňansko-ostrihomská župa",
+   "Novohradská župa",
+   "Peštianska župa",
+   "Rábsko-mošonsko-šopronská župa",
+   "Sabolčsko-satmársko-berežská župa",
+   "Stoličnobelehradská župa",
+   "Tolnianska župa",
+   "Vašská župa",
+   "Vesprémska župa",
+   "Zalianska župa",
+   "Čongrádska župa",
+   "Šomoďská župa"
+  ],
+  "sl": [
+   "Budimpešta",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Nógrád",
+   "Pešta",
+   "Tolna",
+   "Šomodska županija",
+   "Železna županija",
+   "Županija Baranja",
+   "Županija Borsod - Abaúj - Zemplén",
+   "Županija Győr - Moson - Sopron",
+   "Županija Komárom - Esztergom",
+   "Županija Szabolcs-Szatmár-Bereg",
+   "Županija Veszprém",
+   "Županija Zala"
+  ],
+  "sm": [
+   "Budapest"
+  ],
+  "sn": [
+   "Bhudhapesti"
+  ],
+  "so": [
+   "Budapest"
+  ],
+  "sq": [
+   "Budapesti"
+  ],
+  "sr": [
+   "Ђер-Мошон-Шопрон",
+   "Јас-Нађкун-Солнок",
+   "Барања",
+   "Бач-Кишкун",
+   "Бекеш",
+   "Боршод-Абауј-Земплен",
+   "Будимпешта",
+   "Ваш",
+   "Веспрем",
+   "Зала",
+   "Комаром-Естергом",
+   "Ноград",
+   "Пешта",
+   "Саболч-Сатмар-Берег",
+   "Толна",
+   "Фејер",
+   "Хајду-Бихар",
+   "Хевеш",
+   "Чонград",
+   "Шомођ"
+  ],
+  "st": [
+   "Budapest"
+  ],
+  "sv": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "sw": [
+   "Baranya",
+   "Borsod-Abaúj-Zemplén",
+   "Budapest",
+   "Bács-Kiskun",
+   "Békés",
+   "Csongrád-Csanád",
+   "Fejér",
+   "Győr-Moson-Sopron",
+   "Hajdú-Bihar",
+   "Heves",
+   "Jász-Nagykun-Szolnok",
+   "Komárom-Esztergom",
+   "Nógrád",
+   "Pest",
+   "Somogy",
+   "Szabolcs-Szatmár-Bereg",
+   "Tolna",
+   "Vas",
+   "Veszprém",
+   "Zala"
+  ],
+  "ta": [
+   "கிசோங்கிறட் கவுண்டி",
+   "கியோர் -மோசான்-சொப்ரோன் கவுண்டி",
+   "கோமாறோம்-ஸ்ஸ்ட்பேர்கோம் கவுண்டி",
+   "சசபல்க்ஸ் -சசாத்மர்-பேரெக் கவுண்டி",
+   "சாலா கவுண்டி",
+   "சோமோகி கவுண்டி",
+   "ஜாஸிஸ்-நகிகுண்-ஸ்ஸ்வ்ள்நோக்க கவுண்டி",
+   "தொல்ந கவுண்டி",
+   "நோக்ராட் கவுண்டி",
+   "பஜ்ர் கவுண்டி",
+   "பாக்ஸ் -கிஸ்க்கும் கவுண்டி",
+   "பாற்சோட்-அபாஉஜ்-ஸிம்ப்ளென் கவுண்டி",
+   "புடாபெஸ்ட்",
+   "பேக்ஸ் கவுண்டி",
+   "வாஸ் கவுண்டி",
+   "வெஸ்ஸ்ப்ரேம் கவுண்டி",
+   "ஹஜ்ஜிடு -பீகார் கவுண்டி",
+   "ஹெவ்ஸ் கவுண்டி"
+  ],
+  "te": [
+   "కసోన్‌గ్రాడ్ కౌంటీ",
+   "కోమారోమ్-ఎస్టర్గోమ్ కౌంటీ",
+   "గ్యోర్-మోసన్-సోప్రోన్ కౌంటీ",
+   "జస్జ్-నాగ్యాకున్-జోల్నోక్ కౌంటీ",
+   "జాబోల్క్-సాట్మర్-బెరెగ్ కౌంటీ",
+   "జాలా కౌంటీ",
+   "టోల్నా కౌంటీ",
+   "నోగ్రాడ్ కౌంటీ",
+   "ఫెజెర్ కౌంటీ",
+   "బాక్స్-కిస్కున్ కౌెంటీ",
+   "బుడాపెస్ట్",
+   "బెకెస్ కౌంటీ",
+   "బోర్సోద్-అబావుజ్-జెంప్లిన్ కౌంటీ",
+   "వాస్ కౌంటీ",
+   "వెస్‌ప్రెమ్ కౌంటీ",
+   "సోమోగి కౌంటీ",
+   "హజ్దు-బీహార్ కౌంటీ",
+   "హెవెస్ కౌంటీ"
+  ],
+  "tg": [
+   "Баршод-Абауй-Земплен",
+   "Бекеш",
+   "Будапешт",
+   "Золо"
+  ],
+  "th": [
+   "บาช-คิชคุน",
+   "บูดาเปสต์",
+   "มณฑลโตลน่า",
+   "ฮัจดุส ไบฮา ครันทรี่",
+   "เขตปกครองซาล่า",
+   "เขตปกครองแวส",
+   "เขตปกครองโซโมกี",
+   "เทศมณฑลซอบ็อลตช์-ซ็อตมาร์-แบแร็ก",
+   "เทศมณฑลบอรอญอ",
+   "เทศมณฑลยาส-น็อจกุน-โซลโนก",
+   "เทศมณฑลเบเกช",
+   "เทศมณฑลเฟเจอร์",
+   "เทศมณฑลเยอร์-โมโชน-โชโปรน",
+   "เทศมณฑลแว็สเปรม",
+   "เทศมณฑลแฮแว็ช",
+   "เทศมณฑลโกมาโรม-แอ็สแตร์โกม",
+   "เทศมณฑลโชงกราด-ชอนาด",
+   "เทศมณฑลโนกราด",
+   "เทศมณฑลโบร์โชด-ออบออูย-แซ็มเปลน"
+  ],
+  "tk": [
+   "Budapeşt"
+  ],
+  "tl": [
+   "Budapest"
+  ],
+  "to": [
+   "Putapesi"
+  ],
+  "tr": [
+   "Baranya ili",
+   "Bekeş ili",
+   "Borsod-Abaúj-Zemplén ili",
+   "Budapeşte",
+   "Bács-Kiskun ili",
+   "Csongrád-Csanád ili",
+   "Fejér ili",
+   "Győr-Moson-Sopron ili",
+   "Hajdú-Bihar ili",
+   "Heves ili",
+   "Jász-Nagykun-Szolnok ili",
+   "Komárom-Esztergom ili",
+   "Nógrád ili",
+   "Pest ili",
+   "Somogy ili",
+   "Szabolcs-Szatmár-Bereg ili",
+   "Tolna ili",
+   "Vas ili",
+   "Vesprim ili",
+   "Zala ili"
+  ],
+  "tt": [
+   "Будапешт"
+  ],
+  "ug": [
+   "Budapésht"
+  ],
+  "uk": [
+   "Бараня",
+   "Бач-Кішкун",
+   "Бекеш",
+   "Боршод-Абауй-Земплен",
+   "Будапешт",
+   "Ваш",
+   "Веспрем",
+   "Гайду-Бігар",
+   "Гевеш",
+   "Дьєр-Мошон-Шопрон",
+   "Зала",
+   "Комаром-Естергом",
+   "Ноґрад",
+   "Пешт",
+   "Саболч-Сатмар-Берег",
+   "Толна",
+   "Феєр",
+   "Чонград",
+   "Шомодь",
+   "Яс-Надькун-Сольнок"
+  ],
+  "ur": [
+   "باتش-کیشکون کاؤنٹی",
+   "بارانیا کاؤنٹی",
+   "بوداپست",
+   "بورشود-اباوی-زیمپلین کاؤنٹی",
+   "بیکیش کاؤنٹی",
+   "تولنا کاؤنٹی",
+   "جاسز-نگیکن-سزولنوک کاؤنٹی",
+   "جیور-موشون-شوپرون کاؤنٹی",
+   "زالا کاؤنٹی",
+   "سابولچ-ساتمار-بیریگ کاؤنٹی",
+   "شوموج کاؤنٹی",
+   "فیئیر کاؤنٹی",
+   "نوگراد کاؤنٹی",
+   "واش کاؤنٹی",
+   "ویسپریم کاؤنٹی",
+   "پاشت کاؤنٹی",
+   "چونگراد کاؤنٹی",
+   "کوماروم-ایسترگوم کاؤنٹی",
+   "ہایدو-بیہار کاؤنٹی",
+   "ہیویش کاؤنٹی"
+  ],
+  "uz": [
+   "Budapesht"
+  ],
+  "vi": [
+   "Budapest",
+   "Hajdu-Bihar",
+   "Hạt Borsod-Abaúj-Zemplén",
+   "Hạt Bács-Kiskun",
+   "Hạt Békés",
+   "Hạt Csongrád-Csanád",
+   "Hạt Fejér",
+   "Hạt Gyor-Moson-Sopron",
+   "Hạt Heves",
+   "Hạt Jász-Nagykun-Szolnok",
+   "Hạt Komárom-Esztergom",
+   "Hạt Nógrád",
+   "Hạt Somogy",
+   "Hạt Szabolcs-Szatmár-Bereg",
+   "Hạt Tolna",
+   "Hạt Vas",
+   "Hạt Veszprém",
+   "Hạt Zala"
+  ],
+  "yo": [
+   "Budapest"
+  ],
+  "zh": [
+   "亚斯-瑙吉孔-索尔诺克州",
+   "亞斯-瑙吉孔-索爾諾克州",
+   "佐洛州",
+   "佩斯州",
+   "傑爾-莫雄-肖普朗州",
+   "包尔绍德-奥包乌伊-曾普伦州",
+   "包爾紹德-奧包烏伊-曾普倫州",
+   "巴兰尼亚州",
+   "巴奇-基什孔州",
+   "巴蘭尼亞州",
+   "布达佩斯",
+   "布達佩斯",
+   "托尔瑙州",
+   "托爾瑙州",
+   "杰尔-莫雄-肖普朗州",
+   "沃什州",
+   "焦爾-莫松-肖普朗州",
+   "琼格拉德-乔纳德州",
+   "瓊格拉德-喬納德州",
+   "科馬羅姆-埃斯泰爾戈姆州",
+   "科马罗姆-埃斯泰尔戈姆州",
+   "索博尔奇-索特马尔-拜赖格州",
+   "索博爾奇-索特馬爾-拜賴格州",
+   "紹莫吉州",
+   "維斯普雷姆州",
+   "绍莫吉州",
+   "维斯普雷姆州",
+   "諾格拉德州",
+   "诺格拉德州",
+   "豪伊杜-比豪尔州",
+   "豪伊杜-比豪爾州",
+   "貝凱什州",
+   "費耶爾州",
+   "贝凯什州",
+   "费耶尔州",
+   "赫維什州",
+   "赫维什州"
+  ],
+  "zu": [
+   "i-Budapest"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged"
+  ],
+  "ar": [
+   "بيتش",
+   "سيجد",
+   "سيكشفهيرفار",
+   "كيشكاميت",
+   "ميشكولتس",
+   "نيرغهازا"
+  ],
+  "az": [
+   "Budakesi",
+   "Keçkemet",
+   "Mişkolç",
+   "Niredxaza",
+   "Peç",
+   "Sekeşfexervar",
+   "Seqed"
+  ],
+  "be": [
+   "Будакесі",
+   "Гёд",
+   "Кечкемет",
+   "Мішкальц",
+   "Ньірэдзьхаза",
+   "Печ",
+   "Сегед",
+   "Секешфехервар"
+  ],
+  "bg": [
+   "Будакесзи",
+   "Гьод",
+   "Кечкемет",
+   "Мишколц",
+   "Ниредхаза",
+   "Печ",
+   "Сегед",
+   "Секешфехервар"
+  ],
+  "bn": [
+   "কেক্সকেমিট",
+   "জেকেসফেরহেভার",
+   "নিরজহাজা",
+   "পিকস",
+   "মিসকস",
+   "সেগেদ"
+  ],
+  "bs": [
+   "Pečuh",
+   "Székesfehérvár"
+  ],
+  "ca": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "cs": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Segedín",
+   "Székesfehérvár"
+  ],
+  "cy": [
+   "Göd",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "da": [
+   "Budakeszi",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "de": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "el": [
+   "Κέτσκεμετ",
+   "Μίσκολτς",
+   "Νίρεγκχαζα",
+   "Πετς",
+   "Σέγκεντ",
+   "Σέκεσφεχερβαρ"
+  ],
+  "en": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "eo": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "es": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "et": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "eu": [
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "fa": [
+   "بوداکسی",
+   "سگد",
+   "سیکشفهروار",
+   "میشکولتس",
+   "نیرگهزا",
+   "پچ",
+   "کچکمیت"
+  ],
+  "fi": [
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "fo": [
+   "Kecskemét",
+   "Miskolc"
+  ],
+  "fr": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "ga": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "gl": [
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "gu": [
+   "કેક્સકેમેંટ",
+   "ઝેકેસફેહરવાર",
+   "નાઇરીગેહાઝા",
+   "પેક્સ",
+   "મિસ્કોલ્ક",
+   "સેગેડ"
+  ],
+  "he": [
+   "בודקסי",
+   "גד",
+   "מישקולץ",
+   "נירג'האזה",
+   "סגד",
+   "סקשפהרוואר",
+   "פץ'",
+   "קצ'קמט"
+  ],
+  "hi": [
+   "केच्केमेत",
+   "गोड",
+   "न्यीरेग्यहाज़ा",
+   "पेच",
+   "बुडाकेसी",
+   "मिश्कोल्त्स",
+   "सेकेशफ़ेहेरवार",
+   "सेगेद"
+  ],
+  "hr": [
+   "Kečkemet",
+   "Miškolc",
+   "Nyíregyháza",
+   "Pečuh",
+   "Segedin",
+   "Stolni Biograd"
+  ],
+  "hu": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "hy": [
+   "Կեչկեմետ",
+   "Միշկոլց",
+   "Նյիրեդխազա",
+   "Պեչ",
+   "Սեգեդ",
+   "Սեկաշֆեհերվար"
+  ],
+  "id": [
+   "Budakeszi",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "is": [
+   "Szeged"
+  ],
+  "it": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Seghedino",
+   "Székesfehérvár"
+  ],
+  "ja": [
+   "ケチケメート",
+   "ゲド",
+   "セゲド",
+   "セーケシュフェヘールヴァール",
+   "ニーレジハーザ",
+   "ブダケシ",
+   "ペーチ",
+   "ミシュコルツ"
+  ],
+  "ka": [
+   "კეჩკემეტი",
+   "მიშკოლცი",
+   "ნირედჰაზა",
+   "პეჩი",
+   "სეგედი",
+   "სეკეშფეჰერვარი"
+  ],
+  "kk": [
+   "Кечкемет",
+   "Мишкольц",
+   "Пежш",
+   "Сегед",
+   "Секешфехервар"
+  ],
+  "kn": [
+   "ಕೇಕ್ಸ್ಕೇಮೆಟ್",
+   "ಜಗೆಡ್",
+   "ಝೆಕ್ಎಸ್ಫೆಹೇರ್ವಾರ್",
+   "ನೈರೆಜಿಹಾಝ",
+   "ಪೆಕ್ಸ್",
+   "ಮಿಸ್ಕೋಲ್ಕ್"
+  ],
+  "ko": [
+   "니레지하저",
+   "미슈콜츠",
+   "부더케시",
+   "세게드",
+   "세케슈페헤르바르",
+   "케치케메트",
+   "페치"
+  ],
+  "ky": [
+   "Мишкольц"
+  ],
+  "lb": [
+   "Nyíregyháza",
+   "Pécs"
+  ],
+  "lt": [
+   "Kečkemėtas",
+   "Miškolcas",
+   "Nyredhaza",
+   "Pėčas",
+   "Segedas",
+   "Sėkešfehėrvaras"
+  ],
+  "lv": [
+   "Kečkemēta",
+   "Miškolca",
+   "Pēča",
+   "Segeda",
+   "Sēkešfehērvāra",
+   "Ņīreģhāza"
+  ],
+  "mk": [
+   "Њиреѓхаза",
+   "Кечкемет",
+   "Мишколц",
+   "Печ",
+   "Сегед",
+   "Секешфехервар"
+  ],
+  "mn": [
+   "Мишкольц",
+   "Печ"
+  ],
+  "mr": [
+   "केक्‍सकेमेट",
+   "झेकेसफेहरवर",
+   "नायरीजीहझा",
+   "पेक्स",
+   "मिस्कोल्क",
+   "सेगेड"
+  ],
+  "ms": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "mt": [
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "nb": [
+   "Kecskemet",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "nl": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "pl": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miszkolc",
+   "Nyíregyháza",
+   "Pecz",
+   "Segedyn",
+   "Székesfehérvár"
+  ],
+  "ps": [
+   "سګد",
+   "سیکشفهروار",
+   "میشکولتس",
+   "نیرګهزا",
+   "پچ",
+   "کچکمیت"
+  ],
+  "pt": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "qu": [
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "ro": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Seghedin",
+   "Székesfehérvár"
+  ],
+  "ru": [
+   "Будакеси",
+   "Гёд",
+   "Кечкемет",
+   "Мишкольц",
+   "Ньиредьхаза",
+   "Печ",
+   "Сегед",
+   "Секешфехервар"
+  ],
+  "si": [
+   "කෙක්ස්කෙමට්",
+   "නයිරේගීහසා",
+   "පෙක්ස්",
+   "මිස්කොල්ක්",
+   "සෙගෙඩ්",
+   "සේකෙස්ෆෙර්වාර්"
+  ],
+  "sk": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miškovec",
+   "Níreďháza",
+   "Pécs",
+   "Segedín",
+   "Stoličný Belehrad"
+  ],
+  "sl": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "sq": [
+   "Miskolc",
+   "Pécs",
+   "Szeged"
+  ],
+  "sr": [
+   "Њиређхаза",
+   "Будакеси",
+   "Гед",
+   "Кечкемет",
+   "Мишколц",
+   "Печуј",
+   "Сегедин",
+   "Столни Београд"
+  ],
+  "sv": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "sw": [
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "ta": [
+   "இரேஜியாஜா",
+   "கேக்ஸ்க்மேட்",
+   "செஜெட்",
+   "பேக்ஸ்",
+   "மிஸ்க்கோல்க்",
+   "ஸிகேஸ்பிஹெர்வார்"
+  ],
+  "te": [
+   "కెక్స్సేమేట్",
+   "జగేడ్",
+   "జెకెస్ఫెహేర్వార్",
+   "నయిరేగయహాజా",
+   "పీస్",
+   "మిస్కోల్చ్"
+  ],
+  "tg": [
+   "Секешфеҳервор"
+  ],
+  "th": [
+   "ญีแร็จฮาซอ",
+   "มิชโกลส์",
+   "เซเกด",
+   "เซแก็ชแฟเฮร์วาร์",
+   "เปช",
+   "แก็ชแกเมต"
+  ],
+  "tr": [
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Peçuy",
+   "Segedin",
+   "İstolni Belgrad"
+  ],
+  "tt": [
+   "Кечкемет",
+   "Мишкольц",
+   "Ньиредьһаза",
+   "Печ",
+   "Сегед",
+   "Секешфеһервар"
+  ],
+  "uk": [
+   "Будакесі",
+   "Кечкемет",
+   "Мішкольц",
+   "Ньїредьгаза",
+   "Печ",
+   "Сегед",
+   "Секешфегервар"
+  ],
+  "ur": [
+   "سزیجید",
+   "سزیکیسفیحیروار",
+   "مشکولک",
+   "نییریجیحازا",
+   "پیکس",
+   "کیکسکیمیت",
+   "گوڈ"
+  ],
+  "uz": [
+   "Kecskemét",
+   "Mishkols",
+   "Niredxaza",
+   "Pech",
+   "Seged",
+   "Sekeshfexervar"
+  ],
+  "vi": [
+   "Budakeszi",
+   "Göd",
+   "Kecskemét",
+   "Miskolc",
+   "Nyíregyháza",
+   "Pécs",
+   "Szeged",
+   "Székesfehérvár"
+  ],
+  "zh": [
+   "佩奇",
+   "凯奇凯梅特",
+   "凱奇凱梅特",
+   "塞克什白堡",
+   "塞格德",
+   "尼賴吉哈佐",
+   "尼赖吉哈佐",
+   "布达凯西",
+   "布達凱西",
+   "格德",
+   "米什科尔茨",
+   "米什科爾茨"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني الهنغاري",
+   "الجمعية الوطنية المجرية",
+   "المحكمة الدستورية للمجر",
+   "حكومة المجر"
+  ],
+  "az": [
+   "Macarıstan Konstitusiya Məhkəməsi",
+   "Macarıstan Milli Bankı",
+   "Macarıstan hökuməti",
+   "Macarıstan parlamenti"
+  ],
+  "be": [
+   "Венгерскі нацыянальны банк",
+   "Канстытуцыйны суд Венгрыі",
+   "Нацыянальны Сход Венгрыі"
+  ],
+  "bs": [
+   "Nacionalna banka Mađarske"
+  ],
+  "ca": [
+   "Assemblea Nacional d'Hongria",
+   "Banc Nacional d'Hongria",
+   "Govern d'Hongria",
+   "Tribunal Constitucional d'Hongria"
+  ],
+  "cs": [
+   "Magyar Nemzeti Bank",
+   "Maďarský parlament",
+   "vláda Maďarska"
+  ],
+  "cy": [
+   "Banc Cenedlaethol Hwngari",
+   "Cynulliad Cenedlaethol Hwngari",
+   "Llywodraeth Hwngari"
+  ],
+  "da": [
+   "Ungarns parlament"
+  ],
+  "de": [
+   "Magyar Nemzeti Bank",
+   "Regierung von Ungarn",
+   "Ungarisches Parlament",
+   "Verfassungsgericht von Ungarn"
+  ],
+  "el": [
+   "Εθνική Συνέλευση της Ουγγαρίας",
+   "Ουγγαρική Εθνική Τράπεζα",
+   "Συνταγματικό Δικαστήριο της Ουγγαρίας",
+   "κυβέρνηση της Ουγγαρίας"
+  ],
+  "en": [
+   "Constitutional Court of Hungary",
+   "Government of Hungary",
+   "Hungarian National Bank",
+   "National Assembly"
+  ],
+  "eo": [
+   "Hungara Nacia Banko",
+   "Konstitucia Kortumo de Hungario",
+   "Nacia Asembleo de Hungario",
+   "registaro de Hungario"
+  ],
+  "es": [
+   "Asamblea Nacional",
+   "Banco Nacional de Hungría",
+   "Gobierno de Hungría",
+   "Tribunal Constitucional de Hungría"
+  ],
+  "et": [
+   "Rahvuskogu (Ungari)"
+  ],
+  "eu": [
+   "Hungariako Biltzar Nazionala",
+   "Hungariako Konstituzio Auzitegia"
+  ],
+  "fa": [
+   "بانک ملی مجارستان"
+  ],
+  "fi": [
+   "Unkarin kansallispankki",
+   "Unkarin parlamentti",
+   "Unkarin perustuslakituomioistuin"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Cour constitutionnelle de Hongrie",
+   "Gouvernement de la Hongrie",
+   "Magyar Nemzeti Bank"
+  ],
+  "ga": [
+   "Banc Náisiúnta na hUngáire",
+   "Cúirt Bhunreachtúil na hUngáire",
+   "Rialtas na hUngáire"
+  ],
+  "gl": [
+   "Banco Nacional de Hungría"
+  ],
+  "he": [
+   "בית המשפט החוקתי של הונגריה",
+   "האספה הלאומית",
+   "הבנק הלאומי ההונגרי",
+   "ממשלת הונגריה"
+  ],
+  "hi": [
+   "हंगेरियाई राष्ट्रीय बैंक"
+  ],
+  "hr": [
+   "Mađarski parlament",
+   "Ustavni sud Mađarske",
+   "Vlada Mađarske"
+  ],
+  "hu": [
+   "Alkotmánybíróság",
+   "Magyar Nemzeti Bank",
+   "Magyarország kormánya",
+   "Országgyűlés"
+  ],
+  "hy": [
+   "Հունգարիայի Հանրապետության Ազգային ժողով",
+   "Հունգարիայի Սահմանադրական դատարան",
+   "Հունգարիայի ազգային բանկ",
+   "Հունգարիայի կառավարություն"
+  ],
+  "id": [
+   "Bank Nasional Hongaria",
+   "Mahkamah Konstitusi Hongaria",
+   "Majelis Nasional"
+  ],
+  "it": [
+   "Assemblea nazionale dell'Ungheria",
+   "Banca nazionale ungherese",
+   "Corte Costituzionale dell'Ungheria",
+   "Governo dell'Ungheria"
+  ],
+  "ja": [
+   "ハンガリー国立銀行",
+   "ハンガリー憲法裁判所",
+   "ハンガリー政府",
+   "国民議会"
+  ],
+  "ka": [
+   "უნგრეთის ეროვნული ასამბლეა"
+  ],
+  "ko": [
+   "국민의회",
+   "헝가리 국립은행"
+  ],
+  "lb": [
+   "Magyar Nemzeti Bank"
+  ],
+  "lt": [
+   "Vengrijos Konstitucinis Teismas",
+   "Vengrijos Nacionalinis Bankas"
+  ],
+  "lv": [
+   "Ungārijas Nacionālā banka",
+   "Ungārijas parlaments"
+  ],
+  "mk": [
+   "Национално собрание на Унгарија"
+  ],
+  "nb": [
+   "Ungarns parlament",
+   "Ungarns sentralbank"
+  ],
+  "nl": [
+   "Nationale Bank Hongarije",
+   "Wetgevende Vergadering",
+   "regering van Hongarije"
+  ],
+  "pl": [
+   "Narodowy Bank Węgier",
+   "Trybunał Konstytucyjny",
+   "Zgromadzenie Narodowe"
+  ],
+  "pt": [
+   "Assembleia Nacional da Hungria",
+   "Banco Nacional Húngaro",
+   "Governo da Hungria"
+  ],
+  "ro": [
+   "Adunarea Națională",
+   "Banca Națională a Ungariei",
+   "Guvernul Ungariei"
+  ],
+  "ru": [
+   "Венгерский национальный банк",
+   "Государственное собрание Венгрии",
+   "Конституционный суд Венгрии",
+   "Правительство Венгрии"
+  ],
+  "sk": [
+   "Maďarská národná banka",
+   "Maďarský parlament"
+  ],
+  "sl": [
+   "Državni zbor Madžarske",
+   "Madžarska narodna banka",
+   "Ustavno sodišče Madžarske",
+   "Vlada Madžarske"
+  ],
+  "sq": [
+   "Qeveria e Hungarisë"
+  ],
+  "sr": [
+   "Мађарска национална банка",
+   "Народна скупштина Мађарске"
+  ],
+  "sv": [
+   "Magyar Nemzeti Bank",
+   "Ungerns parlament",
+   "Ungerns regering"
+  ],
+  "tl": [
+   "Pambansang Asembleya ng Hungriya"
+  ],
+  "tr": [
+   "Macaristan Anayasa Mahkemesi",
+   "Macaristan Ulusal Bankası",
+   "Macaristan Ulusal Meclisi"
+  ],
+  "tt": [
+   "Маҗарстан хөкүмәте"
+  ],
+  "uk": [
+   "Конституційний Суд Угорщини",
+   "Парламент Угорщини",
+   "Угорський національний банк",
+   "Уряд Угорщини"
+  ],
+  "ur": [
+   "ہنگری قومی بینک"
+  ],
+  "vi": [
+   "Chính phủ Hungary",
+   "Quốc hội Hungary"
+  ],
+  "zh": [
+   "匈牙利国会",
+   "匈牙利国家银行",
+   "匈牙利國會",
+   "匈牙利宪法法院",
+   "匈牙利憲法法院",
+   "匈牙利政府"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "أندراس باكا",
+   "بيتر ماغيار"
+  ],
+  "az": [
+   "Peter Macar"
+  ],
+  "be": [
+   "Петэр Мадзьяр"
+  ],
+  "bg": [
+   "Андраш Бака",
+   "Петер Мадяр"
+  ],
+  "bn": [
+   "আন্দ্রাশ বাকা",
+   "পিটার ম্যাগিয়ার"
+  ],
+  "ckb": [
+   "پیتەر ماگیار"
+  ],
+  "cs": [
+   "András Baka",
+   "Péter Magyar"
+  ],
+  "de": [
+   "András Baka",
+   "Péter Magyar"
+  ],
+  "dv": [
+   "ޕީޓަރ މަގްޔާރ އެވެ"
+  ],
+  "el": [
+   "Άντρας Μπάκα",
+   "Πέτερ Μάγιαρ"
+  ],
+  "en": [
+   "András Baka"
+  ],
+  "eu": [
+   "András Baka"
+  ],
+  "fa": [
+   "آندراش باکا",
+   "پتر مادیار"
+  ],
+  "fr": [
+   "Andras Baka"
+  ],
+  "he": [
+   "אנדראש באקה",
+   "פטר מדיאר"
+  ],
+  "hi": [
+   "अंद्राश बाका",
+   "पेतेर माग्यार"
+  ],
+  "hu": [
+   "Baka András",
+   "Magyar Péter"
+  ],
+  "hy": [
+   "Պետեր Մագյար"
+  ],
+  "is": [
+   "András Baka"
+  ],
+  "ja": [
+   "バカ・アンドラーシュ",
+   "マジャル・ペーテル"
+  ],
+  "ka": [
+   "ანდრაშ ბაკა",
+   "პეტერ მადიარი"
+  ],
+  "kk": [
+   "Петер Мадияр"
+  ],
+  "km": [
+   "ពេត្រុស ម៉ាហ្គី"
+  ],
+  "ko": [
+   "머저르 페테르",
+   "버커 언드라시"
+  ],
+  "ky": [
+   "Петр Мадяр"
+  ],
+  "lo": [
+   "ເປເຕີ ແມກຢາ"
+  ],
+  "lv": [
+   "Pēters Maģars"
+  ],
+  "mk": [
+   "Петер Маѓар"
+  ],
+  "ml": [
+   "പീറ്റർ മാഗ്യാർ"
+  ],
+  "mn": [
+   "Петр Мажар"
+  ],
+  "my": [
+   "ပီတာ ဟန်ဂေရီ"
+  ],
+  "ne": [
+   "पिटर मग्यार"
+  ],
+  "nl": [
+   "Peter Magyar"
+  ],
+  "ps": [
+   "پیټر ماګیار"
+  ],
+  "ru": [
+   "Андраш Бака",
+   "Петер Мадьяр"
+  ],
+  "si": [
+   "පීටර් මැග්යාර්"
+  ],
+  "sk": [
+   "András Baka",
+   "Péter Magyar"
+  ],
+  "sq": [
+   "Andras Baka"
+  ],
+  "sr": [
+   "Андраш Бака",
+   "Петер Мађар"
+  ],
+  "ta": [
+   "பீட்டர் மாக்யார்"
+  ],
+  "tg": [
+   "Петр Мадяр"
+  ],
+  "th": [
+   "อ็อนดราช บอกอ",
+   "เปแตร์ ม็อดยอร์"
+  ],
+  "uk": [
+   "Андраш Бака",
+   "Петер Мадяр"
+  ],
+  "ur": [
+   "پیٹر میگیار"
+  ],
+  "vi": [
+   "Magyar Péter"
+  ],
+  "zh": [
+   "毛焦尔·彼得",
+   "鲍卡·安德拉什"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+"""Lire la liste mondiale des articles de GDELT (GAL).
+
+    python chaine/collecte/gal.py <sortie.jsonl.gz> <début> <fin>      # heures UTC, AAAAMMJJHHMM
+
+GDELT publie un fichier par minute, mais seules quelques minutes de chaque quart d'heure existent.
+Une ligne par article : adresse, site, média, langue, titre, résumé (pour le tri seulement), heure.
+Le journal ne montre que des nombres : jamais un titre.
+"""
+import datetime
+import gzip
+import io
+import json
+import pathlib
+import sys
+import zlib
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+import reseau  # noqa: E402
+import titres  # noqa: E402
+
+BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv3/gal/"
+MINUTES = (1, 2, 16, 17, 31, 32, 46, 47)
+OUVERT = 200 * 1024 * 1024
+
+
+def ouvrir(paquet: bytes, maximum: int = OUVERT) -> bytes:
+    """Décompresse sans dépasser une taille : un petit fichier piégé peut en cacher un énorme."""
+    try:
+        with gzip.GzipFile(fileobj=io.BytesIO(paquet)) as f:
+            contenu = f.read(maximum + 1)
+    except (OSError, EOFError, zlib.error) as e:
+        raise reseau.Refus("fichier abîmé") from e
+    if len(contenu) > maximum:
+        raise reseau.Refus("trop lourd une fois ouvert")
+    return contenu
+
+
+def article(ligne: bytes) -> dict | None:
+    """Une ligne de GDELT, nettoyée. Rien si elle n'a pas la forme attendue."""
+    try:
+        d = json.loads(ligne)
+    except (ValueError, RecursionError):
+        return None
+    if not isinstance(d, dict):
+        return None
+    site = titres.domaine(str(d.get("domain") or ""))
+    titre = titres.propre(d.get("title"), 300)
+    try:
+        quand = datetime.datetime.fromisoformat(str(d.get("date"))).astimezone(datetime.UTC)
+    except ValueError:
+        return None
+    if not site or len(titre) < 8 or not isinstance(d.get("url"), str):
+        return None
+    return {
+        "u": titres.adresse(d["url"], site), "cle": d["url"][:1500], "site": site,
+        "media": titres.propre(d.get("outletName"), 80), "l": titres.langue(d.get("lang")),
+        "titre": titre, "resume": titres.propre(d.get("desc"), 400), "t": quand.strftime("%Y-%m-%dT%H:%MZ"),
+    }
+
+
+def minutes(debut: datetime.datetime, fin: datetime.datetime) -> list[datetime.datetime]:
+    d = debut.replace(second=0, microsecond=0)
+    return [d + datetime.timedelta(minutes=n) for n in range(int((fin - d).total_seconds() // 60)) if (d + datetime.timedelta(minutes=n)).minute in MINUTES]
+
+
+def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[dict], dict]:
+    vus: dict[str, dict] = {}
+    bilan = {"fichiers": 0, "absents": 0, "lignes": 0, "ecartees": 0}
+    for m in minutes(debut, fin):
+        try:
+            paquet, _ = reseau.lire(f"{BASE}{m:%Y%m%d%H%M}00.gal.json.gz")
+            contenu = ouvrir(paquet)
+        except reseau.Refus:
+            bilan["absents"] += 1
+            continue
+        bilan["fichiers"] += 1
+        for ligne in contenu.splitlines():
+            if not ligne.strip():
+                continue
+            bilan["lignes"] += 1
+            a = article(ligne)
+            if a is None:
+                bilan["ecartees"] += 1
+            else:
+                vus.setdefault(a["cle"], a)
+    articles = list(vus.values())
+    connus = titres.enseignes(articles)
+    for a in articles:
+        a["titre"] = titres.sans_enseigne(a["titre"], a["media"], a["site"], connus.get(a["site"], set()))
+        del a["cle"]
+    # Un fichier dont la moitié des lignes ne se lit plus a changé de forme : on ne publie pas n'importe quoi.
+    if bilan["lignes"] and bilan["ecartees"] > bilan["lignes"] * 0.5:
+        raise SystemExit("GDELT a changé de forme : rien n'est gardé")
+    return articles, bilan
+
+
+def principal() -> int:
+    sortie, debut, fin = sys.argv[1:4]
+    bornes = [datetime.datetime.strptime(x, "%Y%m%d%H%M").replace(tzinfo=datetime.UTC) for x in (debut, fin)]
+    articles, bilan = collecter(*bornes)
+    pathlib.Path(sortie).parent.mkdir(parents=True, exist_ok=True)
+    with gzip.open(sortie, "wt", encoding="utf-8", newline="\n") as f:
+        for a in articles:
+            f.write(json.dumps(a, ensure_ascii=False, separators=(",", ":")) + "\n")
+    print(f"GDELT : {bilan['fichiers']} fichiers lus, {bilan['absents']} absents, {len(articles)} articles, {bilan['ecartees']} lignes écartées")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal())

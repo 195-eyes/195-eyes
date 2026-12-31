@@ -1,0 +1,4582 @@
+{
+ "code": "EG",
+ "fiche": "Q79",
+ "nom": {
+  "af": [
+   "Egipte"
+  ],
+  "am": [
+   "ግብፅ"
+  ],
+  "ar": [
+   "مصر"
+  ],
+  "ay": [
+   "Iqiptu"
+  ],
+  "az": [
+   "Misir"
+  ],
+  "be": [
+   "Егіпет"
+  ],
+  "bg": [
+   "Египет"
+  ],
+  "bn": [
+   "মিশর"
+  ],
+  "bo": [
+   "ཨའི་ཅི།"
+  ],
+  "bs": [
+   "Egipat"
+  ],
+  "ca": [
+   "Egipte"
+  ],
+  "ckb": [
+   "میسر"
+  ],
+  "cs": [
+   "Egypt"
+  ],
+  "cy": [
+   "Yr Aifft"
+  ],
+  "da": [
+   "Egypten"
+  ],
+  "de": [
+   "Ägypten"
+  ],
+  "dv": [
+   "މިޞްރު"
+  ],
+  "dz": [
+   "ཨི་ཇིབཊ།"
+  ],
+  "el": [
+   "Αίγυπτος"
+  ],
+  "en": [
+   "Egypt"
+  ],
+  "eo": [
+   "Egiptio"
+  ],
+  "es": [
+   "Egipto"
+  ],
+  "et": [
+   "Egiptus"
+  ],
+  "eu": [
+   "Egipto"
+  ],
+  "fa": [
+   "مصر"
+  ],
+  "fi": [
+   "Egypti"
+  ],
+  "fj": [
+   "Ijipta"
+  ],
+  "fo": [
+   "Egyptaland"
+  ],
+  "fr": [
+   "Égypte"
+  ],
+  "ga": [
+   "an Éigipt"
+  ],
+  "gl": [
+   "Exipto"
+  ],
+  "gn": [
+   "Ehipto"
+  ],
+  "gu": [
+   "ઇજિપ્ત"
+  ],
+  "ha": [
+   "Misra"
+  ],
+  "he": [
+   "מצרים"
+  ],
+  "hi": [
+   "मिस्र"
+  ],
+  "hr": [
+   "Egipat"
+  ],
+  "ht": [
+   "Ejip"
+  ],
+  "hu": [
+   "Egyiptom"
+  ],
+  "hy": [
+   "Եգիպտոս"
+  ],
+  "id": [
+   "Mesir"
+  ],
+  "ig": [
+   "Egypt"
+  ],
+  "is": [
+   "Egyptaland"
+  ],
+  "it": [
+   "Egitto"
+  ],
+  "ja": [
+   "エジプト"
+  ],
+  "ka": [
+   "ეგვიპტე"
+  ],
+  "kk": [
+   "Мысыр"
+  ],
+  "kl": [
+   "Egypt"
+  ],
+  "km": [
+   "អេហ្ស៊ីប"
+  ],
+  "kn": [
+   "ಈಜಿಪ್ಟ್"
+  ],
+  "ko": [
+   "이집트"
+  ],
+  "ku": [
+   "Misir"
+  ],
+  "ky": [
+   "Египет"
+  ],
+  "lb": [
+   "Egypten"
+  ],
+  "lo": [
+   "ປະເທດເອຢິບ"
+  ],
+  "lt": [
+   "Egiptas"
+  ],
+  "lv": [
+   "Ēģipte"
+  ],
+  "mg": [
+   "Ejipta"
+  ],
+  "mi": [
+   "Īhipa"
+  ],
+  "mk": [
+   "Египет"
+  ],
+  "ml": [
+   "ഈജിപ്റ്റ്‌"
+  ],
+  "mn": [
+   "Египет"
+  ],
+  "mr": [
+   "इजिप्त"
+  ],
+  "ms": [
+   "Mesir"
+  ],
+  "mt": [
+   "Eġittu"
+  ],
+  "my": [
+   "အီဂျစ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Egypt"
+  ],
+  "ne": [
+   "इजिप्ट"
+  ],
+  "nl": [
+   "Egypte"
+  ],
+  "om": [
+   "Ijiipti"
+  ],
+  "pa": [
+   "ਮਿਸਰ"
+  ],
+  "pl": [
+   "Egipt"
+  ],
+  "ps": [
+   "مصر"
+  ],
+  "pt": [
+   "Egito"
+  ],
+  "qu": [
+   "Ihiptu"
+  ],
+  "rn": [
+   "Egipto"
+  ],
+  "ro": [
+   "Egipt"
+  ],
+  "ru": [
+   "Египет"
+  ],
+  "rw": [
+   "Misiri"
+  ],
+  "sd": [
+   "مصر"
+  ],
+  "si": [
+   "ඊජිප්තුව"
+  ],
+  "sk": [
+   "Egypt"
+  ],
+  "sl": [
+   "Egipt"
+  ],
+  "sm": [
+   "Aikupito"
+  ],
+  "sn": [
+   "Egypt"
+  ],
+  "so": [
+   "Masar"
+  ],
+  "sq": [
+   "Egjipti"
+  ],
+  "sr": [
+   "Египат"
+  ],
+  "st": [
+   "Egepeta"
+  ],
+  "sv": [
+   "Egypten"
+  ],
+  "sw": [
+   "Misri"
+  ],
+  "ta": [
+   "எகிப்து"
+  ],
+  "te": [
+   "ఈజిప్టు"
+  ],
+  "tg": [
+   "Миср"
+  ],
+  "th": [
+   "ประเทศอียิปต์"
+  ],
+  "ti": [
+   "ግብጺ"
+  ],
+  "tk": [
+   "Müsür"
+  ],
+  "tl": [
+   "Ehipto"
+  ],
+  "tn": [
+   "Egypt"
+  ],
+  "to": [
+   "ʻIsipite"
+  ],
+  "tr": [
+   "Mısır"
+  ],
+  "tt": [
+   "Мисыр"
+  ],
+  "ug": [
+   "مىسىر"
+  ],
+  "uk": [
+   "Єгипет"
+  ],
+  "ur": [
+   "مصر"
+  ],
+  "uz": [
+   "Misr"
+  ],
+  "vi": [
+   "Ai Cập"
+  ],
+  "xh": [
+   "Jiphethe"
+  ],
+  "yo": [
+   "Ẹ́gíptì"
+  ],
+  "zh": [
+   "埃及"
+  ],
+  "zu": [
+   "IGibhithe"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهوريّة مصر العربيّة"
+  ],
+  "az": [
+   "Misir Ərəb Respublikası"
+  ],
+  "bg": [
+   "Арабска република Египет"
+  ],
+  "ca": [
+   "República d'Egipte",
+   "República Àrab d'Egipte"
+  ],
+  "cs": [
+   "Egyptská arabská republika"
+  ],
+  "cy": [
+   "Yr Aipht"
+  ],
+  "da": [
+   "Ægypten"
+  ],
+  "de": [
+   "Arabische Republik Ägypten"
+  ],
+  "el": [
+   "Αραβική Δημοκρατία της Αιγύπτου"
+  ],
+  "en": [
+   "Arab Rep. Egypt",
+   "Arab Republic of Egypt",
+   "Misr",
+   "Rep. Egypt",
+   "Republic of Egypt"
+  ],
+  "eo": [
+   "Araba Respubliko Egiptio",
+   "Araba Respubliko Egiptujo",
+   "Egiptujo",
+   "Respubliko Egiptio",
+   "Respubliko Egiptujo"
+  ],
+  "es": [
+   "República Árabe de Egipto"
+  ],
+  "fi": [
+   "Egyptin arabitasavalta",
+   "Egyptin tasavalta"
+  ],
+  "fr": [
+   "République arabe d'Égypte",
+   "Ég."
+  ],
+  "ga": [
+   "An Éigipt"
+  ],
+  "gl": [
+   "República Árabe de Exipto"
+  ],
+  "gu": [
+   "મિસર"
+  ],
+  "hu": [
+   "Egyiptomi Arab Köztársaság"
+  ],
+  "id": [
+   "Mishr",
+   "Republik Arab Mesir",
+   "Republik Mesir"
+  ],
+  "it": [
+   "Repubblica Araba d'Egitto",
+   "Stato dell'Africa settentionale"
+  ],
+  "ja": [
+   "エジプト・アラブ共和国",
+   "ミスライム",
+   "ミスル",
+   "埃及",
+   "埃国"
+  ],
+  "kk": [
+   "Мысыр Араб Республикасы"
+  ],
+  "ko": [
+   "애급"
+  ],
+  "ky": [
+   "Египет Араб Республикасы",
+   "Мисир"
+  ],
+  "lb": [
+   "Arabesch Republik Egypten",
+   "Arabesch Republik Ägypten",
+   "Republik Egypten",
+   "Republik Ägypten",
+   "Ägypten"
+  ],
+  "mk": [
+   "Арапска Република Египет",
+   "Република Египет"
+  ],
+  "ms": [
+   "Republik Arab Mesir",
+   "Republik Mesir",
+   "🇪🇬"
+  ],
+  "mt": [
+   "Repubblika Għarbija tal-Eġittu",
+   "Repubblika tal-Eġittu"
+  ],
+  "nb": [
+   "Den arabiske republikken Egypt",
+   "Egypten"
+  ],
+  "nl": [
+   "Arabische Republiek Egypte"
+  ],
+  "pl": [
+   "Arabska Republika Egiptu"
+  ],
+  "pt": [
+   "Egipto",
+   "Republica Arabe do Egipto",
+   "Republica Arabe do Egito",
+   "República Árabe do Egipto",
+   "República Árabe do Egito"
+  ],
+  "ru": [
+   "АРЕ",
+   "Арабская Республика Египет"
+  ],
+  "sd": [
+   "ايجپٽ"
+  ],
+  "si": [
+   "ඊජිප්තු අරාබි ජනරජය"
+  ],
+  "sk": [
+   "Egyptská arabská republika"
+  ],
+  "sv": [
+   "Arabrepubliken Egypten"
+  ],
+  "ti": [
+   "ዓረባዊት ሪፓብሊክ ግብጺ"
+  ],
+  "uk": [
+   "Арабська Республіка Єгипет"
+  ],
+  "vi": [
+   "Cộng hoà Ai Cập",
+   "Cộng hoà Ả Rập Ai Cập",
+   "Cộng hòa Ai Cập",
+   "Cộng hòa Ả Rập Ai Cập"
+  ],
+  "zh": [
+   "阿拉伯埃及共和国",
+   "阿拉伯埃及共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "مِصْرِيُّونَ",
+   "مِصْرِيّ",
+   "مِصْرّيَّة"
+  ],
+  "bn": [
+   "মিশরীয়"
+  ],
+  "cs": [
+   "Egypťan",
+   "Egypťanka",
+   "Egypťanky",
+   "Egypťané"
+  ],
+  "da": [
+   "egypter",
+   "ægypter"
+  ],
+  "de": [
+   "Ägypter",
+   "Ägypterin",
+   "Ägypterinnen"
+  ],
+  "en": [
+   "Egyptian"
+  ],
+  "fr": [
+   "Égyptien",
+   "Égyptienne"
+  ],
+  "ga": [
+   "Éigipteach"
+  ],
+  "he": [
+   "מצרי",
+   "מצרית"
+  ],
+  "hu": [
+   "egyiptomi"
+  ],
+  "it": [
+   "egiziana",
+   "egiziane",
+   "egiziani",
+   "egiziano"
+  ],
+  "ms": [
+   "orang Mesir"
+  ],
+  "pt": [
+   "egipciano",
+   "egipcíaco",
+   "egípcio"
+  ],
+  "ro": [
+   "egiptean",
+   "egipteancă",
+   "egipteni"
+  ],
+  "ru": [
+   "египтяне"
+  ],
+  "uk": [
+   "єгиптяни",
+   "єгиптянин",
+   "єгиптянка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Kaïro"
+  ],
+  "am": [
+   "ካይሮ"
+  ],
+  "ar": [
+   "القاهرة"
+  ],
+  "az": [
+   "Qahirə"
+  ],
+  "be": [
+   "Каір"
+  ],
+  "bg": [
+   "Кайро"
+  ],
+  "bn": [
+   "কায়রো"
+  ],
+  "bo": [
+   "ཁ་ཡི་རོ"
+  ],
+  "bs": [
+   "Kairo"
+  ],
+  "ca": [
+   "el Caire"
+  ],
+  "ckb": [
+   "قاھیرە"
+  ],
+  "cs": [
+   "Káhira"
+  ],
+  "cy": [
+   "Cairo"
+  ],
+  "da": [
+   "Kairo"
+  ],
+  "de": [
+   "Kairo"
+  ],
+  "el": [
+   "Κάιρο"
+  ],
+  "en": [
+   "Cairo"
+  ],
+  "eo": [
+   "Kairo"
+  ],
+  "es": [
+   "El Cairo"
+  ],
+  "et": [
+   "Kairo"
+  ],
+  "eu": [
+   "Kairo"
+  ],
+  "fa": [
+   "قاهره"
+  ],
+  "fi": [
+   "Kairo"
+  ],
+  "fo": [
+   "Keiro"
+  ],
+  "fr": [
+   "Le Caire"
+  ],
+  "ga": [
+   "Caireo"
+  ],
+  "gl": [
+   "O Cairo"
+  ],
+  "gn": [
+   "Káiro"
+  ],
+  "gu": [
+   "કાઈરો"
+  ],
+  "ha": [
+   "Kairo"
+  ],
+  "he": [
+   "קהיר"
+  ],
+  "hi": [
+   "क़ाहिरा"
+  ],
+  "hr": [
+   "Kairo"
+  ],
+  "ht": [
+   "Li Kè"
+  ],
+  "hu": [
+   "Kairó"
+  ],
+  "hy": [
+   "Կահիրե"
+  ],
+  "id": [
+   "Kairo"
+  ],
+  "is": [
+   "Kaíró"
+  ],
+  "it": [
+   "Il Cairo"
+  ],
+  "ja": [
+   "カイロ"
+  ],
+  "ka": [
+   "კაირო"
+  ],
+  "kk": [
+   "Каир"
+  ],
+  "kl": [
+   "Cairo"
+  ],
+  "kn": [
+   "ಕೈರೋ"
+  ],
+  "ko": [
+   "카이로"
+  ],
+  "ku": [
+   "Qahîre"
+  ],
+  "ky": [
+   "Каир"
+  ],
+  "lb": [
+   "Kairo"
+  ],
+  "lo": [
+   "ໄຄໂຣ"
+  ],
+  "lt": [
+   "Kairas"
+  ],
+  "lv": [
+   "Kaira"
+  ],
+  "mg": [
+   "Kairo"
+  ],
+  "mi": [
+   "Kairo"
+  ],
+  "mk": [
+   "Каиро"
+  ],
+  "ml": [
+   "കെയ്റോ"
+  ],
+  "mn": [
+   "Каир"
+  ],
+  "mr": [
+   "कैरो"
+  ],
+  "ms": [
+   "Kaherah"
+  ],
+  "mt": [
+   "Kajr"
+  ],
+  "my": [
+   "ကိုင်ရိုမြို့"
+  ],
+  "nb": [
+   "Kairo"
+  ],
+  "ne": [
+   "कायरो"
+  ],
+  "nl": [
+   "Caïro"
+  ],
+  "pa": [
+   "ਕੈਰੋ"
+  ],
+  "pl": [
+   "Kair"
+  ],
+  "ps": [
+   "قاهره"
+  ],
+  "pt": [
+   "Cairo"
+  ],
+  "qu": [
+   "Qahira"
+  ],
+  "ro": [
+   "Cairo"
+  ],
+  "ru": [
+   "Каир"
+  ],
+  "sd": [
+   "قاھرہ"
+  ],
+  "si": [
+   "කයිරෝව"
+  ],
+  "sk": [
+   "Káhira"
+  ],
+  "sl": [
+   "Kairo"
+  ],
+  "sn": [
+   "Cairo"
+  ],
+  "so": [
+   "Qaahiro"
+  ],
+  "sq": [
+   "Kajro"
+  ],
+  "sr": [
+   "Каиро"
+  ],
+  "sv": [
+   "Kairo"
+  ],
+  "sw": [
+   "Kairo"
+  ],
+  "ta": [
+   "காகிறா"
+  ],
+  "te": [
+   "కైరో"
+  ],
+  "tg": [
+   "Қоҳира"
+  ],
+  "th": [
+   "ไคโร"
+  ],
+  "tk": [
+   "Kair"
+  ],
+  "tl": [
+   "Cairo"
+  ],
+  "to": [
+   "Kailo"
+  ],
+  "tr": [
+   "Kahire"
+  ],
+  "tt": [
+   "Каһирә"
+  ],
+  "ug": [
+   "قاھىرە"
+  ],
+  "uk": [
+   "Каїр"
+  ],
+  "ur": [
+   "قاہرہ"
+  ],
+  "uz": [
+   "Qohira"
+  ],
+  "vi": [
+   "Cairo"
+  ],
+  "yo": [
+   "Káírò"
+  ],
+  "zh": [
+   "开罗",
+   "開羅"
+  ],
+  "zu": [
+   "i-Cairo"
+  ]
+ },
+ "region": {
+  "ar": [
+   "محافظة أسوان",
+   "محافظة أسيوط",
+   "محافظة الأقصر",
+   "محافظة الإسكندرية",
+   "محافظة الإسماعيلية",
+   "محافظة البحر الأحمر",
+   "محافظة البحيرة",
+   "محافظة الجيزة",
+   "محافظة الدقهلية",
+   "محافظة السويس",
+   "محافظة الشرقية",
+   "محافظة الغربية",
+   "محافظة الفيوم",
+   "محافظة القاهرة",
+   "محافظة القليوبية",
+   "محافظة المنوفية",
+   "محافظة المنيا",
+   "محافظة الوادي الجديد",
+   "محافظة بني سويف",
+   "محافظة بورسعيد",
+   "محافظة جنوب سيناء",
+   "محافظة حلوان",
+   "محافظة دمياط",
+   "محافظة سوهاج",
+   "محافظة شمال سيناء",
+   "محافظة قنا",
+   "محافظة كفر الشيخ",
+   "محافظة مطروح"
+  ],
+  "az": [
+   "Bəni Süveyf mühafəzəsi",
+   "Cənubi Sina mühafəzəsi",
+   "Dümyat mühafəzəsi",
+   "Kəfr əş-Şeyx mühafəzəsi",
+   "Mətruh mühafəzəsi",
+   "Port-Səid mühafəzəsi",
+   "Qina mühafəzəsi",
+   "Qırmızı dəniz mühafəzəsi",
+   "Sövhac mühafəzəsi",
+   "Süveyş mühafəzəsi",
+   "Yeni Vadi mühafəzəsi",
+   "İskəndəriyyə mühafəzəsi",
+   "Şimali Sina mühafəzəsi",
+   "Əl-Büheyrə mühafəzəsi",
+   "Əl-İsmailiyyə mühafəzəsi",
+   "Əsvan mühafəzəsi",
+   "Əsyut mühafəzəsi",
+   "əd-Dəqəhliyyə mühafəzəsi",
+   "əl-Cizə mühafəzəsi",
+   "əl-Fəyyum mühafəzəsi",
+   "əl-Minufiyyə mühafəzəsi",
+   "əl-Minya mühafəzəsi",
+   "əl-Qahirə mühafəzəsi",
+   "əl-Qəlyubiyyə mühafəzəsi",
+   "əl-Qərbiyyə mühafəzəsi",
+   "əl-Üqsür mühafəzəsi",
+   "əş-Şərqiyyə mühafəzəsi"
+  ],
+  "be": [
+   "Ісмаілія",
+   "Дакахлія",
+   "Дум'ят",
+   "Кафр-эль-Шэйх",
+   "Кена",
+   "Луксор",
+   "Мухафаза Александрыя",
+   "Мухафаза Асуан",
+   "Мухафаза Асьют",
+   "Мухафаза Бені-Суэйф",
+   "Мухафаза Бухейра",
+   "Мухафаза Каір",
+   "Мухафаза Порт-Саід",
+   "Мухафаза Хелуан",
+   "Мінуфія",
+   "Эль-Гіза",
+   "Эль-Мінья",
+   "мухафаза Гарбія"
+  ],
+  "bg": [
+   "Александрия",
+   "Асуан",
+   "Асют",
+   "Бени Суеф",
+   "Бухайра",
+   "Гарбия",
+   "Гиза",
+   "Дакахлия",
+   "Дамиета",
+   "Исмаилия",
+   "Кайро",
+   "Калюбия",
+   "Кафър ел-Шейх",
+   "Кена",
+   "Луксор",
+   "Матрух",
+   "Минуфия",
+   "Миня",
+   "Порт Саид",
+   "Северен Синай",
+   "Суец",
+   "Сухадж",
+   "Уади ал Джадид",
+   "Фаюм",
+   "Червено море",
+   "Шаркия",
+   "Южен Синай"
+  ],
+  "bn": [
+   "আল শারকিয়া গভর্নোরেট",
+   "আলেক্সান্দ্রিয়া গভর্নোরেট",
+   "আসুত গভর্নোরেট",
+   "ইস্মাইলিয়া গভর্নোরেট",
+   "কাফ্র এল-শেইখ গভর্নোরেট",
+   "কায়রো গভর্নোরেট",
+   "কালুবিয়া গভর্নোরেট",
+   "কেনা গভর্নোরেট",
+   "গিজা গভর্নোরেট",
+   "ঘারবিয়া গভর্নোরেট",
+   "ডাকাহ্লিয়া গভর্নোরেট",
+   "দক্ষিন সিনাই গভর্নোরেট",
+   "দামিয়েট্টা গভর্নোরেট",
+   "নর্থ সিনাই গভর্নোরেট",
+   "নিউ ভ্যালি গভর্নোরেট",
+   "পোর্ট সঈদ গভর্নোরেট",
+   "বানি সুয়েফ গভর্নোরেট",
+   "বেহিরা গভর্নোরেট",
+   "মনুফিয়া গভর্নোরেট",
+   "মাত্রুহ গভর্নোরেট",
+   "মিন্যা গভর্নোরেট",
+   "লোহিত সাগর গভর্নোরেট",
+   "সুয়েজ গভর্নোরেট",
+   "সোহাগ গভর্নোরেট"
+  ],
+  "bs": [
+   "Aleksandrija",
+   "Asuan",
+   "Asyut",
+   "Beheira",
+   "Beni Suef",
+   "Crveno more",
+   "Dakahlia",
+   "Damietta",
+   "Faiyum",
+   "Gharbia",
+   "Giza",
+   "Ismailija",
+   "Južni Sinaj",
+   "Kafr el-Sheikh",
+   "Kairo",
+   "Luxor",
+   "Matrouh",
+   "Minya",
+   "Monufia",
+   "Nova Dolina",
+   "Port Said",
+   "Qalyubia",
+   "Qena",
+   "Sharqia",
+   "Sjeverni Sinaj",
+   "Sohag",
+   "Suez"
+  ],
+  "ca": [
+   "Governació d'el Faium",
+   "Governació de Luxor",
+   "governació d'Al-Daqahliyah",
+   "governació d'Al-Gharbiya",
+   "governació d'Al-Minya",
+   "governació d'Alexandria",
+   "governació d'Assuan",
+   "governació d'Asyut",
+   "governació d'Ismaïlia",
+   "governació de Beni Suef",
+   "governació de Buhayra",
+   "governació de Damiata",
+   "governació de Guiza",
+   "governació de Helwan",
+   "governació de Kafr al-Sheikh",
+   "governació de Matruh",
+   "governació de Menufeya",
+   "governació de Port Saïd",
+   "governació de Qalyubia",
+   "governació de Qena",
+   "governació de Sharqia",
+   "governació de Sohag",
+   "governació de Suez",
+   "governació de Wadi al Jadid",
+   "governació de la Mar Roja",
+   "governació del Caire",
+   "governació del Sinaí del Nord",
+   "governació del Sinaí del Sud"
+  ],
+  "ckb": [
+   "پارێزگای ئەسکەندەریە",
+   "پارێزگای باکووری سینا",
+   "پارێزگای قاھیرە",
+   "پارێزگای پۆرت سەعید"
+  ],
+  "cs": [
+   "Al-Bahr al-Ahmar",
+   "Al-Vádí al-Gadíd",
+   "Alexandrie",
+   "Asijút",
+   "Asuán",
+   "Baní Suwajf",
+   "Buhajra",
+   "Daqahlíja",
+   "Dumját",
+   "Fajjúm",
+   "Gharbíja",
+   "Gíza",
+   "Ismailia",
+   "Jižní Sinaj",
+   "Kafr aš-Šajch",
+   "Kaljúbíja",
+   "Kená",
+   "Káhira",
+   "Luxor",
+   "Matrúh",
+   "Minjá",
+   "Minúfija",
+   "Port Said",
+   "Severní Sinaj",
+   "Suez",
+   "Súhág",
+   "Šarkíja"
+  ],
+  "cy": [
+   "Gharbia Governorate",
+   "Llywodraethiaeth Cairo",
+   "Llywodraethiaeth Suez"
+  ],
+  "da": [
+   "Ad Daqahliyah",
+   "Al Buhayrah",
+   "Al Fayyum",
+   "Al Gharbiyah",
+   "Al Isma'iliyah",
+   "Al Jizah",
+   "Al Minufiyah",
+   "Al Minya",
+   "Al Qahirah",
+   "Al Qalyubiyah",
+   "Al-Bahr al-Ahmar",
+   "Alexandria",
+   "Ash Sharqiyah",
+   "Aswan",
+   "Asyut",
+   "Bani Suwayf",
+   "Bur Sa'id",
+   "Dumyat",
+   "Janub Sina'",
+   "Kafr ash Shaykh",
+   "Luxor",
+   "Matruh",
+   "New Valley Governorate",
+   "Qina",
+   "Shamal Sina'",
+   "Sohag Governorate",
+   "Suez Governorate"
+  ],
+  "de": [
+   "Aswan",
+   "Asyut",
+   "Bani Suwaif",
+   "Bur Saʿid",
+   "Dschanub Sina",
+   "Dumyat",
+   "Gouvernement Alexandria",
+   "Gouvernement Ismailia",
+   "Gouvernement Kairo",
+   "Gouvernement Matruh",
+   "Gouvernement Rotes Meer",
+   "Gouvernement Suez",
+   "Helwan",
+   "Kafr asch-Schaich",
+   "Qina",
+   "Sauhadsch",
+   "Schimal Sina",
+   "ad-Daqahliyya",
+   "al-Buhaira",
+   "al-Dschiza",
+   "al-Fayyum",
+   "al-Gharbiyya",
+   "al-Minufiyya",
+   "al-Minya",
+   "al-Qalyubiyya",
+   "al-Uqsur",
+   "al-Wadi al-dschadid",
+   "asch-Scharqiyya"
+  ],
+  "el": [
+   "Ας Σαρκίγια",
+   "Κυβερνείο Αλεξάνδρειας",
+   "Κυβερνείο Ασιούτ",
+   "Κυβερνείο Ασουάν",
+   "Κυβερνείο Βορείου Σινά",
+   "Κυβερνείο Γαρμπία",
+   "Κυβερνείο Γκίζας",
+   "Κυβερνείο Δαμιέτης",
+   "Κυβερνείο Ερυθράς Θάλασσας",
+   "Κυβερνείο Ισμαηλίας",
+   "Κυβερνείο Κένα",
+   "Κυβερνείο Καΐρου",
+   "Κυβερνείο Καλγιούμπια",
+   "Κυβερνείο Καφρ ελ Σεΐχ",
+   "Κυβερνείο Λούξορ",
+   "Κυβερνείο Μίνια",
+   "Κυβερνείο Ματρούχ",
+   "Κυβερνείο Μενούφια",
+   "Κυβερνείο Μπένι Σουέφ",
+   "Κυβερνείο Μπεχέιρα",
+   "Κυβερνείο Νέας Κοιλάδας",
+   "Κυβερνείο Νοτίου Σινά",
+   "Κυβερνείο Ντακάχλια",
+   "Κυβερνείο Σουέζ",
+   "Κυβερνείο Σοχάγκ",
+   "Κυβερνείο Φαγιούμ",
+   "Κυβερνείο Χελουάν",
+   "Πορτ Σαΐντ"
+  ],
+  "en": [
+   "Alexandria Governorate",
+   "Aswan Governorate",
+   "Asyut Governorate",
+   "Beheira Governorate",
+   "Beni Suef Governorate",
+   "Cairo Governorate",
+   "Dakahlia Governorate",
+   "Damietta Governorate",
+   "Faiyum Governorate",
+   "Gharbia Governorate",
+   "Giza Governorate",
+   "Ismailia Governorate",
+   "Kafr el-Sheikh Governorate",
+   "Luxor Governorate",
+   "Matruh Governorate",
+   "Minya Governorate",
+   "Monufia Governorate",
+   "New Valley Governorate",
+   "North Sinai Governorate",
+   "Port Said Governorate",
+   "Qalyubia Governorate",
+   "Qena Governorate",
+   "Red Sea Governorate",
+   "Sharqia Governorate",
+   "Sohag Governorate",
+   "South Sinai Governorate",
+   "Suez Governorate"
+  ],
+  "eo": [
+   "provinco Aleksandrio",
+   "provinco Asjut",
+   "provinco Asuano",
+   "provinco Beni Suef",
+   "provinco Buhajra",
+   "provinco Dakahlija",
+   "provinco Dumjat",
+   "provinco Fajum",
+   "provinco Garbija",
+   "provinco Gizo",
+   "provinco Helŭan",
+   "provinco Ismailija",
+   "provinco Kafr aŝ-Ŝejĥ",
+   "provinco Kairo",
+   "provinco Kaljubija",
+   "provinco Kina",
+   "provinco Luksoro",
+   "provinco Matruh",
+   "provinco Minja",
+   "provinco Minufija",
+   "provinco Norda Sinajo",
+   "provinco Nova Valo",
+   "provinco Port Said",
+   "provinco Ruĝa Maro",
+   "provinco Saŭhaĝ",
+   "provinco Suda Sinajo",
+   "provinco Suezo",
+   "provinco Ŝarkija"
+  ],
+  "es": [
+   "Alejandría",
+   "Asiut",
+   "Asuán",
+   "Behera",
+   "Beni Suef",
+   "Caliubia",
+   "Dacalia",
+   "Damieta",
+   "Fayún",
+   "Gobernación de El Cairo",
+   "Gobernación de Lúxor",
+   "Gobernación de Matrú",
+   "Gobernación de Suez",
+   "Gobernación del Mar Rojo",
+   "Guiza",
+   "Helwan",
+   "Ismailia",
+   "Kafr el Sheij",
+   "Menia",
+   "Menufia",
+   "Nuevo Valle",
+   "Occidental",
+   "Oriental",
+   "Puerto Saíd",
+   "Quena",
+   "Sinaí del Norte",
+   "Sinaí del Sur",
+   "Suhag"
+  ],
+  "et": [
+   "Al-Baḩr al-Aḩmari kubernerkond",
+   "Al-Buḩayrāti kubernerkond",
+   "Al-Wādī al-Jadīdi kubernerkond",
+   "Aleksandria kubernerkond",
+   "Aswāni kubernerkond",
+   "Asyūţi kubernerkond",
+   "Giza kubernerkond",
+   "Luxori kubernerkond",
+   "Lõuna-Siinai kubernerkond",
+   "Põhja-Siinai kubernerkond",
+   "Qinā kubernerkond"
+  ],
+  "eu": [
+   "Faiyum",
+   "Gizako gobernadore-herria",
+   "Itsaso Gorria",
+   "Kairoko gobernazioa",
+   "Qaliubiya",
+   "Sharqia Gobernazioa",
+   "Sinai iparraldeko gobernadore-herria"
+  ],
+  "fa": [
+   "استان اسماعیلیه",
+   "استان اسوان",
+   "استان اسکندریه",
+   "استان اسیوط",
+   "استان اقصر",
+   "استان بحرالاحمر",
+   "استان بحیره",
+   "استان بنی‌سویف",
+   "استان جیزه",
+   "استان حلوان",
+   "استان دقهلیه",
+   "استان دمیاط",
+   "استان سوئز",
+   "استان سوهاج",
+   "استان سینای جنوبی",
+   "استان سینای شمالی",
+   "استان شرقیه",
+   "استان غربیه",
+   "استان فیوم",
+   "استان قاهره",
+   "استان قلیوبیه",
+   "استان قنا",
+   "استان مطروح",
+   "استان منوفیه",
+   "استان منیا",
+   "استان وادی‌الجدید",
+   "استان پورت‌سعید",
+   "استان کفرالشیخ"
+  ],
+  "fi": [
+   "Al-Bahr al-Ahmar",
+   "Al-Buhaira",
+   "Al-Daqahliyya",
+   "Al-Fayyumin kuvernementti",
+   "Al-Gharbiyyan kuvernementti",
+   "Al-Minufiyya",
+   "Al-Minyan kuvernementti",
+   "Al-Qalyubiyya",
+   "Al-Wadi al-Gadid",
+   "Al-Šarqiyya",
+   "Aleksandrian kuvernementti",
+   "Assuanin kuvernementti",
+   "Asyutin kuvernementti",
+   "Bani Suwaifin kuvernementti",
+   "Damiettan kuvernementti",
+   "Gizan kuvernoraatti",
+   "Ismailian kuvernementti",
+   "Janub Sina’",
+   "Kafr al-Šaykh",
+   "Kairon kuvernementti",
+   "Luxorin kuvernementti",
+   "Matruhin kuvernementti",
+   "Port Saidin kuvernementti",
+   "Qinan kuvernementti",
+   "Sohagin kuvernementti",
+   "Suezin kuvernementti",
+   "Šamal Sina’"
+  ],
+  "fr": [
+   "Ach-Charqiya",
+   "Alexandrie",
+   "Assiout",
+   "Assouan",
+   "Beheira",
+   "Beni Souef",
+   "Dakahleya",
+   "Damiette",
+   "Fayoum",
+   "Gharbeya",
+   "Gizeh",
+   "Gouvernorat d'Ismaïlia",
+   "Gouvernorat de Helwan",
+   "Gouvernorat de Kafr el-Cheik",
+   "Gouvernorat de Matrouh",
+   "Louxor",
+   "Menufeya",
+   "Minya",
+   "Port-Saïd",
+   "Qalyubiya",
+   "Qena",
+   "Sinaï Nord",
+   "Sinaï Sud",
+   "Sohag",
+   "gouvernorat de Suez",
+   "gouvernorat de la Mer-Rouge",
+   "gouvernorat du Caire",
+   "la Nouvelle-Vallée"
+  ],
+  "ga": [
+   "Gobharnóireacht Al Sharqia",
+   "Gobharnóireacht Aswan",
+   "Gobharnóireacht Asyút",
+   "Gobharnóireacht Beheira",
+   "Gobharnóireacht Beni Suef",
+   "Gobharnóireacht Chaireo",
+   "Gobharnóireacht Chathair Alastair",
+   "Gobharnóireacht Dakahlia",
+   "Gobharnóireacht Damietta",
+   "Gobharnóireacht Faiyum",
+   "Gobharnóireacht Gharbia",
+   "Gobharnóireacht Giza",
+   "Gobharnóireacht Ismailia",
+   "Gobharnóireacht Kafr el-Sheikh",
+   "Gobharnóireacht Lucsar",
+   "Gobharnóireacht Matrouh",
+   "Gobharnóireacht Minya",
+   "Gobharnóireacht Monufia",
+   "Gobharnóireacht Port Said",
+   "Gobharnóireacht Qalyubia",
+   "Gobharnóireacht Qena",
+   "Gobharnóireacht Shuais",
+   "Gobharnóireacht Shíonáí Theas",
+   "Gobharnóireacht Shíonáí Thuaidh",
+   "Gobharnóireacht Sohag",
+   "Gobharnóireacht an Ghleanna Nua",
+   "Gobharnóireacht na Mara Rua"
+  ],
+  "gl": [
+   "Alexandría",
+   "Asuán",
+   "Gobernación de Luxor",
+   "Gobernación do Mar Vermello",
+   "Sinaí do Sur",
+   "gobernación de Guiza",
+   "gobernación de Qaliubia",
+   "gobernación do Cairo"
+  ],
+  "gu": [
+   "અલ શારકિયા ગવર્નોરેટ",
+   "અસ્યુત ગવર્નોરેટ",
+   "ઇસ્માઇલિયા ગવર્નોરેટ",
+   "એલેક્ઝાન્ડ્રિયા ગવર્નોરેટ",
+   "કાફર અલ-શેખ ગવર્નોરેટ",
+   "કૈરો ગવર્નોરેટ",
+   "ક્વાલિબિયા ગવર્નોરેટ",
+   "ક્વેના ગવર્નોરેટ",
+   "ગિઝા ગવર્નોરેટ",
+   "ઘારબીયા ગવર્નમેંટ",
+   "ડાકાહલિઆ ગવર્નોરેટ",
+   "ડેમિએટા ગવર્નોરેટ",
+   "નોર્થ સિનાઇ ગવર્નોરેટ",
+   "ન્યૂ વેલી ગવર્નોરેટ",
+   "પોર્ટ સેડ ગવર્નોરેટ",
+   "બીહેઇરા ગવર્નોરેટ",
+   "બેની સુએફ ગવર્નોરેટ",
+   "મટ્રોહ ગવર્નોરેટ",
+   "મિન્યા ગવર્નોરેટ",
+   "મોનુફિયા ગવર્નોરેટ",
+   "રેડ સી ગવર્નોરેટ",
+   "સાઉથ સિનાઇ ગવર્નોરેટ",
+   "સુએઝ ગવર્નોરેટ",
+   "સોહગ ગવર્નોરેટ"
+  ],
+  "ha": [
+   "Gwamnatin Port Said",
+   "Qalyubiyya Governorate"
+  ],
+  "he": [
+   "א-דקהלייה",
+   "א-שרקיה",
+   "אל-גיזה",
+   "אל-מִנופיה",
+   "אל-פיום",
+   "אסואן",
+   "דמיאט",
+   "דרום סיני",
+   "כפר א-שייח'",
+   "מחוז אל-אסמאעיליה",
+   "מחוז אל-בחירה",
+   "מחוז אל-ואדי אל-גדיד",
+   "מחוז אל-מיניא",
+   "מחוז אל-ע'רביה",
+   "מחוז אל-קליוביה",
+   "מחוז אלכסנדריה",
+   "מחוז אסיוט",
+   "מחוז בני סויף",
+   "מחוז ים סוף",
+   "מחוז לוקסור",
+   "מחוז מטרוח",
+   "מחוז סוהאג",
+   "מחוז פורט סעיד",
+   "מחוז צפון סיני",
+   "מחוז קהיר",
+   "מחוז קינא",
+   "סואץ"
+  ],
+  "hi": [
+   "अल-शरक़िया मुहाफ़ज़ाह",
+   "अस्यूत प्रांत",
+   "अस्वान प्रांत",
+   "इस्माइलिया प्रांत",
+   "उत्तर सीनाई मुहाफ़ज़ाह",
+   "कफ़्र अल-शेख़ मुहाफ़ज़ाह",
+   "क़ल्यूबीया मुहाफ़ज़ाह",
+   "क़ाहिरा प्रांत",
+   "क़ेना मुहाफ़ज़ाह",
+   "ग़र्बिया प्रांत",
+   "गीज़ा प्रांत",
+   "दक़हलिया प्रांत",
+   "दक्षिण सीनाई प्रांत",
+   "दुमयात प्रांत",
+   "नई घाटी प्रांत",
+   "पोर्ट सईद मुहाफ़ज़ाह",
+   "फ़ैयूम प्रांत",
+   "बनी स्वेफ़ प्रांत",
+   "बेहेरा प्रांत",
+   "मत्रूह प्रांत",
+   "मिन्या मुहाफ़ज़ाह",
+   "मोनूफ़िया मुहाफ़ज़ाह",
+   "लक्सर प्रांत",
+   "लाल सागर प्रांत",
+   "सिकन्दरिया मुहाफ़ज़ाह",
+   "सोहाग प्रांत",
+   "स्वेज़ प्रांत"
+  ],
+  "hr": [
+   "Al Wadi al Jadid",
+   "Beheira",
+   "Južni Sinaj"
+  ],
+  "hu": [
+   "Alexandria kormányzóság",
+   "Asszuán kormányzóság",
+   "Aszjút kormányzóság",
+   "Dél-Sínai kormányzóság",
+   "Gharbijja",
+   "Helwan kormányzóság",
+   "Matrúh",
+   "Szohág kormányzóság"
+  ],
+  "hy": [
+   "Ալ-Գիզա",
+   "Ալ-Ֆայում",
+   "Ալեքսանդրիա",
+   "Ասյութ",
+   "Ասուան",
+   "Բենի Սուեյֆ",
+   "Բուհեյրա",
+   "Դակահլիա",
+   "Դումյաթ",
+   "Էլ Մինյա",
+   "Իսմայիլիա",
+   "Լուքսոր",
+   "Կահիրե",
+   "Կանա նահանգ",
+   "Կարմիր ծով",
+   "Կաֆր աշ-Շեյխ",
+   "Հարավային Սինայ",
+   "Հյուսիսային Սինայ",
+   "Ղարբիա",
+   "Մատրուխ",
+   "Մինուֆիա",
+   "Նոր Հովտի նահանգ",
+   "Շարկիա",
+   "Պորտ Սաիդ",
+   "Սուեզ",
+   "Քալյուբիա"
+  ],
+  "id": [
+   "Al Minya",
+   "Al Wadi al Jadid",
+   "Janub Sina'",
+   "Kegubernuran Ad Daqahliyah",
+   "Kegubernuran Al Gharbiyah",
+   "Kegubernuran Al Minufiyah",
+   "Kegubernuran Al Qalyubiyah",
+   "Kegubernuran Aleksandria",
+   "Kegubernuran Aswan",
+   "Kegubernuran Asy Syarqiyah",
+   "Kegubernuran Asyut",
+   "Kegubernuran Beheira",
+   "Kegubernuran Beni Suef",
+   "Kegubernuran Bur Sa'id",
+   "Kegubernuran Giza",
+   "Kegubernuran Ismailia",
+   "Kegubernuran Kafr El Sheikh",
+   "Kegubernuran Kairo",
+   "Kegubernuran Laut Merah",
+   "Kegubernuran Luxor",
+   "Kegubernuran Matruh",
+   "Kegubernuran Qina",
+   "Kegubernuran Suez",
+   "Kegubernuran Suhaj",
+   "Kegubernuran Syamal Sina'",
+   "Kegubernuran Tamiat"
+  ],
+  "it": [
+   "Governatorato del Cairo",
+   "Governatorato del Mar Rosso",
+   "Governatorato del Sinai del Nord",
+   "Governatorato del Sinai del Sud",
+   "Governatorato di Alessandria",
+   "Governatorato di Assuan",
+   "Governatorato di Asyut",
+   "Governatorato di Beni Suef",
+   "Governatorato di Buhayra",
+   "Governatorato di Damietta",
+   "Governatorato di Daqahliyya",
+   "Governatorato di Faiyum",
+   "Governatorato di Gharbiyya",
+   "Governatorato di Giza",
+   "Governatorato di Helwan",
+   "Governatorato di Ismailia",
+   "Governatorato di Kafr el-Sheikh",
+   "Governatorato di Luxor",
+   "Governatorato di Matruh",
+   "Governatorato di Minya",
+   "Governatorato di Porto Said",
+   "Governatorato di Qena",
+   "Governatorato di Sharqiyya",
+   "Governatorato di Sohag",
+   "Governatorato di Suez",
+   "Governatorato di Wadi al-Jadid",
+   "Governatorato di al-Manufiyya",
+   "Governatorato di al-Qalyūbiyya"
+  ],
+  "ja": [
+   "アシュート県",
+   "アスワン県",
+   "アレクサンドリア県",
+   "イスマイリア県",
+   "カイロ県",
+   "カフル・アッシャイフ県",
+   "カリュービーヤ県",
+   "ガルビーヤ県",
+   "ギーザ県",
+   "ケナ県",
+   "シャルキーヤ県",
+   "スエズ県",
+   "ソハーグ県",
+   "ダカフリーヤ県",
+   "ディムヤート県",
+   "ニューバレー県",
+   "ファイユーム県",
+   "ブハイラ県",
+   "ヘルワーン県",
+   "ベニ・スエフ県",
+   "ポートサイド県",
+   "マトルーフ県",
+   "ミニヤー県",
+   "ミヌーフィーヤ県",
+   "ルクソール県",
+   "北シナイ県",
+   "南シナイ県",
+   "紅海県"
+  ],
+  "ka": [
+   "ალექსანდრიის მუჰაფაზა",
+   "ასიუტის მუჰაფაზა",
+   "ასუანის მუჰაფაზა",
+   "ახალი ველის მუჰაფაზა",
+   "ბანი-სუაფის მუჰაფაზა",
+   "ბეჰეირის მუჰაფაზა",
+   "გარბიის მუჰაფაზა",
+   "გიზის მუჰაფაზა",
+   "დაკაჰლიის მუჰაფაზა",
+   "დუმიატის მუჰაფაზა",
+   "ელ-მინიის მუჰაფაზა",
+   "ელ-ფაიუმის მუჰაფაზა",
+   "ისმაილიის მუჰაფაზა",
+   "კაიროს მუჰაფაზა",
+   "კალიუბიის მუჰაფაზა",
+   "კენის მუჰაფაზა",
+   "ლუქსორის მუჰაფაზა",
+   "მატრუჰის მუჰაფაზა",
+   "მონუფიის მუჰაფაზა",
+   "პორტ-საიდის მუჰაფაზა",
+   "სამხრეთ სინაის მუჰაფაზა",
+   "სუეცის მუჰაფაზა",
+   "სუჰაგის მუჰაფაზა",
+   "ქაფრ-ელ-შაიხის მუჰაფაზა",
+   "შარკიის მუჰაფაზა",
+   "ჩრდილოეთ სინაის მუჰაფაზა",
+   "წითელი ზღვის მუჰაფაზა",
+   "ჰელუანის მუჰაფაზა"
+  ],
+  "kn": [
+   "ಅಲೆಕ್ಸಾಂಡ್ರಿಯಾ ಗವರ್ನೇಟ್",
+   "ಅಲ್ ಶಾರ್ಖಿಯ ಗವರ್ನೇಟ್",
+   "ಅಸ್ಯುತ್ ಗವರ್ನೇಟ್",
+   "ಇಸ್ಮೇಲಿಯಾ ಗವರ್ನೇಟ್",
+   "ಉತ್ತರ ಸಿನೈ ಗವರ್ನೇಟ್",
+   "ಕಾಫ್ರ್ ಎಲ್-ಶೇಖ್ ಗವರ್ನೇಟ್",
+   "ಕೆಂಪು ಸಮುದ್ರ ಗವರ್ನರ್",
+   "ಕೈರೋ ಗವರ್ನೇಟ್",
+   "ಕ್ಯೂನಾ ಗವರ್ನೇಟ್",
+   "ಕ್ಲ್ಯಾಲಿಯಾಬಿ ಗವರ್ನೇಟ್",
+   "ಗೀಜಾ ಗವರ್ನೇಟ್",
+   "ಘರ್ಬಿಯಾ ಗವರ್ನೇಟ್",
+   "ಡಕಾಹ್ಲಿಯಾ ಗವರ್ನೇಟ್",
+   "ಡಾಮಿತಾ ಗವರ್ನೇಟ್",
+   "ನ್ಯೂ ವ್ಯಾಲಿ ಗವರ್ನೇಟ್",
+   "ಪೋರ್ಟ್ ಗವರ್ನೇಟ್ ಸೇಡ್",
+   "ಬೆನಿ ಸುಯೆಫ್ ಗವರ್ನೇಟ್",
+   "ಬೆಹಿರಾ ಗವರ್ನೇಟ್",
+   "ಮಾಥೌರ್ ಗವರ್ನೇಟ್",
+   "ಮಿನ್ಯ ಗವರ್ನೇಟ್",
+   "ಮೊನುಫಿಯ ಗವರ್ನೇಟ್",
+   "ಸುಯೆಜ್ ಗವರ್ನೇಟ್",
+   "ಸೊಹಾಗ್ ಗವರ್ನೇಟ್",
+   "ಸೌತ್ ಸಿನೈ ಗವರ್ನೇಟ್"
+  ],
+  "ko": [
+   "가르비야주",
+   "기자주",
+   "다미에타주",
+   "다칼리야주",
+   "룩소르주",
+   "마트루주",
+   "무누피아주",
+   "미니아주",
+   "베니수에프주",
+   "베헤이라주",
+   "샤르키야주",
+   "샤말시나주",
+   "소하그주",
+   "수에즈주",
+   "아스완주",
+   "아시우트주",
+   "알렉산드리아주",
+   "알와디알자디드주",
+   "이스마일리아주",
+   "자누브시나주",
+   "카이로주",
+   "카프르엘셰이크주",
+   "칼리우비야주",
+   "케나주",
+   "파이윰주",
+   "포트사이드주",
+   "헬완주",
+   "홍해주"
+  ],
+  "ku": [
+   "Parêzgeha Qahîreyê"
+  ],
+  "ky": [
+   "Минья"
+  ],
+  "lt": [
+   "Aleksandrijos muchafaza",
+   "Asjuto muchafaza",
+   "Asuano muchafaza",
+   "Beheiros muchafaza",
+   "Beni Sueifo muchafaza",
+   "Dakahlijos muchafaza",
+   "Dumjato muchafaza",
+   "Fajumo muchafaza",
+   "Garbijos muchafaza",
+   "Gizos muchafaza",
+   "Ismailijos muchafaza",
+   "Kafr eš Šeicho muchafaza",
+   "Kairo muchafaza",
+   "Kaljubijos muchafaza",
+   "Kenos muchafaza",
+   "Luksoro muchafaza",
+   "Matruho muchafaza",
+   "Minjos muchafaza",
+   "Minufijos muchafaza",
+   "Naujojo Slėnio muchafaza",
+   "Pietų Sinajaus muchafaza",
+   "Port Saido muchafaza",
+   "Raudonosios Jūros muchafaza",
+   "Sohago muchafaza",
+   "Sueco muchafaza",
+   "Šarkijos muchafaza",
+   "Šiaurės Sinajaus muchafaza"
+  ],
+  "lv": [
+   "Aleksandrijas muhāfaza",
+   "Asjūtas muhāfaza",
+   "Asuānas muhāfaza",
+   "Benī Sueifas muhāfaza",
+   "Buheirātas muhāfaza",
+   "Dekahlījas muhāfaza",
+   "Dienvidsīnāja muhāfaza",
+   "Dumjātas muhāfaza",
+   "Faijūmas muhāfaza",
+   "Garbijas muhāfaza",
+   "Gīzas muhāfaza",
+   "Ismaīlījas muhāfaza",
+   "Kairas muhāfaza",
+   "Kaljūbījas muhāfaza",
+   "Kefr eš Šeihas muhāfaza",
+   "Kinas muhāfaza",
+   "Matrūhas muhāfaza",
+   "Minjas muhāfaza",
+   "Minūfījas muhāfaza",
+   "Portsaīdas muhāfaza",
+   "Sarkanās jūras muhāfaza",
+   "Sauhāgas muhāfaza",
+   "Suecas muhāfaza",
+   "Vādīelgedīdas muhāfaza",
+   "Ziemeļu Sinajas muhāfaza",
+   "Šerkījas muhāfaza"
+  ],
+  "mk": [
+   "Јужен Синај",
+   "Асуан",
+   "Бени Суејф",
+   "Гувернерат Бухеира",
+   "Исмаилија",
+   "Луксор",
+   "Матрух",
+   "Северен Синај",
+   "Суец",
+   "Црвено Море"
+  ],
+  "ml": [
+   "ബനീ സുവൈഫ്",
+   "മത്രോഹ് ഗവർണ്ണറേറ്റ്"
+  ],
+  "mr": [
+   "अल वाडी अल जदिद प्रदेश",
+   "अल शर्किया गव्हर्नोरेट",
+   "अलेग्ज़ॅंड्रिया गव्हर्नोरेट",
+   "अस्युत गव्हर्नोरेट",
+   "इस्माईलिया गव्हर्नोरेट",
+   "कफर एल-शेख गव्हर्नोरेट",
+   "कल्याबिया गव्हर्नोरेट",
+   "कायदे गव्हर्नोरेट",
+   "कैरो गव्हर्नोरेट",
+   "गिझा गव्हर्नोरेट",
+   "घर्बिया गव्हरनेटेट",
+   "डाख्लिया गव्हर्नोरेट",
+   "डॅमिएटटा गव्हरनेटेट",
+   "दक्षिण सिनाई गव्हर्नोरेट",
+   "नॉर्थ सिनाई गव्हर्नोरेट",
+   "पोर्ट सेड गव्हर्नोरेट",
+   "बेनी सुएफ गव्हरनेटेट",
+   "बेहेरा गव्हरनेट",
+   "मिनिया गव्हर्नोरेट",
+   "मॅटरफ गव्हर्नोरेट",
+   "मोनूफिया गव्हर्नोरेट",
+   "रेड सी गव्हर्नोरेट",
+   "सुएझ गव्हर्नोरेट",
+   "सोहाग गव्हर्नोरेट"
+  ],
+  "ms": [
+   "Kegabenoran Aswan",
+   "Kegabenoran Asyut",
+   "Kegabenoran Beheira",
+   "Kegabenoran Beni Suef",
+   "Kegabenoran Dakahlia",
+   "Kegabenoran Damietta",
+   "Kegabenoran Faiyum",
+   "Kegabenoran Gharbia",
+   "Kegabenoran Giza",
+   "Kegabenoran Iskandariah",
+   "Kegabenoran Ismailia",
+   "Kegabenoran Kafr El Sheikh",
+   "Kegabenoran Kaherah",
+   "Kegabenoran Laut Merah",
+   "Kegabenoran Lembah Baru",
+   "Kegabenoran Luxor",
+   "Kegabenoran Matrouh",
+   "Kegabenoran Minya",
+   "Kegabenoran Monufia",
+   "Kegabenoran Port Said",
+   "Kegabenoran Qalyubia",
+   "Kegabenoran Qena",
+   "Kegabenoran Sharqia",
+   "Kegabenoran Sinai Selatan",
+   "Kegabenoran Sinai Utara",
+   "Kegabenoran Suez",
+   "Kegabenoran Suhaj"
+  ],
+  "mt": [
+   "Governorat tal-Kajr"
+  ],
+  "nb": [
+   "Ad Daqahliyah",
+   "Al Qalyubiyah",
+   "As Suways",
+   "Ash Sharqiyah",
+   "Aswan",
+   "Asyut",
+   "Bur Sa'id",
+   "Guvernementet Al Buhayrah",
+   "Guvernementet Al Fayyum",
+   "Guvernementet Al Gharbiyah",
+   "Guvernementet Al Iskandariyah",
+   "Guvernementet Al Isma'iliyah",
+   "Guvernementet Al Jizah",
+   "Guvernementet Al Minufiyah",
+   "Guvernementet Al Minya",
+   "Guvernementet Al Qahirah",
+   "Guvernementet Al Wadi al Jadid",
+   "Guvernementet Al-Bahr al-Ahmar",
+   "Guvernementet Bani Suwayf",
+   "Guvernementet Dumyat",
+   "Guvernementet Janub Sina'",
+   "Guvernementet Luxor",
+   "Guvernementet Matruh",
+   "Guvernementet Qina",
+   "Guvernementet Shamal Sina'",
+   "Kafr ash Shaykh",
+   "Suhaj"
+  ],
+  "nl": [
+   "Ad Daqahliyah",
+   "Al Buhayrah",
+   "Al Gharbiyah",
+   "Al Minufiyah",
+   "Al Qalyubiyah",
+   "Alexandrië",
+   "Ash Sharqiyah",
+   "Assioet",
+   "Aswan",
+   "Beni Suef",
+   "Damietta",
+   "Fajoem",
+   "Gizeh",
+   "Gouvernement Caïro",
+   "Helwan",
+   "Ismaïlia",
+   "Kafr el Sheikh",
+   "Luxor",
+   "Matruh",
+   "Minya",
+   "Nieuwe Vallei",
+   "Noord-Sinaï",
+   "Port Said",
+   "Qina",
+   "Rode Zee",
+   "Suez",
+   "Suhaj",
+   "Zuid-Sinaï"
+  ],
+  "pl": [
+   "Ad-Dakahlijja",
+   "Al-Buhajra",
+   "Al-Kaljubijja",
+   "Al-Minja",
+   "Al-Minufijja",
+   "Aleksandria",
+   "Asjut",
+   "Asuan",
+   "Bani Suwajf",
+   "Damietta",
+   "Fajum",
+   "Giza",
+   "Heluan",
+   "Ismailia",
+   "Kafr asz-Szajch",
+   "Kair",
+   "Kina",
+   "Luksor",
+   "Matruh",
+   "Nowa Dolina",
+   "Port Said",
+   "Prowincja Morza Czerwonego",
+   "Prowincja Wschodnia",
+   "Prowincja Zachodnia",
+   "Sauhadż",
+   "Suez",
+   "Synaj Południowy",
+   "Synaj Północny"
+  ],
+  "ps": [
+   "جيزه ولايت"
+  ],
+  "pt": [
+   "Al-Buhaira",
+   "Alexandria",
+   "Assiut",
+   "Assuão",
+   "Beni Suef",
+   "Cairo",
+   "Dakahlia",
+   "Damieta",
+   "Faium",
+   "Garbia",
+   "Governamento de Porto Said",
+   "Guizé",
+   "Ismaília",
+   "Kafr el-Sheikh",
+   "Luxor",
+   "Mar Vermelho",
+   "Matruh",
+   "Minya",
+   "Monufia",
+   "Qaliubia",
+   "Qina",
+   "Sinai do Norte",
+   "Sinai do Sul",
+   "Sohag",
+   "Suez",
+   "Vale Novo",
+   "Xarqia"
+  ],
+  "ro": [
+   "Ad Daqahliyah",
+   "Al Gharbiyah",
+   "Al Iskandariyah",
+   "Al Isma'iliyah",
+   "Al Jizah",
+   "Al Minufiyah",
+   "Al Minya",
+   "Al Qahirah",
+   "Al Qalyubiyah",
+   "Al Wadi al Jadid",
+   "As Suways",
+   "Ash Sharqiyah",
+   "Bani Suwayf",
+   "Bur Sa'id",
+   "Dumyat",
+   "Guvernoratul Helwan",
+   "Janub Sina'",
+   "Matruh",
+   "Sinaiul de Nord",
+   "guvernoratul Al Bahr al Ahmar",
+   "guvernoratul Al Fayyum",
+   "guvernoratul Aswan",
+   "guvernoratul Asyut",
+   "guvernoratul Beheira",
+   "guvernoratul Kafr el-Sheikh",
+   "guvernoratul Luxor",
+   "guvernoratul Qena",
+   "guvernoratul Sohag"
+  ],
+  "ru": [
+   "Александрия",
+   "Асуан",
+   "Асьют",
+   "Бени-Суэйф",
+   "Бухейра",
+   "Гарбия",
+   "Дакахлия",
+   "Думьят",
+   "Исмаилия",
+   "Каир",
+   "Кальюбия",
+   "Кафр-эш-Шейх",
+   "Кена",
+   "Красное Море",
+   "Луксор",
+   "Матрух",
+   "Минуфия",
+   "Новая Долина",
+   "Порт-Саид",
+   "Северный Синай",
+   "Сохаг",
+   "Суэц",
+   "Хелуан",
+   "Шаркия",
+   "Эль-Гиза",
+   "Эль-Минья",
+   "Эль-Файюм",
+   "Южный Синай"
+  ],
+  "sd": [
+   "قينا"
+  ],
+  "si": [
+   "අල් ශකියා පළාත",
+   "අස්යුට් පළාත",
+   "ඇලෙක්සැන්ඩ්‍රියා පළාත",
+   "ඉස්මයිලියා පළාත",
+   "උතුරු සිනයි පළාත",
+   "කයිරෝ පළාත",
+   "කලියුබියා පළාත",
+   "කෆ්ර් එල්-ෂෙයික් පළාත",
+   "කෙනා පළාත",
+   "ගීසා පළාත",
+   "ඝර්බියා පළාත",
+   "ඩකහිලා පළාත",
+   "ඩමීඑට්ටා පළාත",
+   "දකුණු සිනයි පළාත",
+   "නිව් වැලි පළාත",
+   "පොර්ට් සෙඩ් පළාත",
+   "බෙනි සුඑෆ් පළාත",
+   "බෙහෙරියා පළාත",
+   "මට්‍රෝ පළාත",
+   "මින්යා පළාත",
+   "මොනුෆියා පළාත",
+   "රතු මුහුද පළාත",
+   "සුඑස් පළාත",
+   "සොහාග් පළාත"
+  ],
+  "sk": [
+   "Al-Bahr al-Ahmar",
+   "Al-Buhajra",
+   "Al-Ismá’ílíja",
+   "Al-Wádí al-Džadíd",
+   "Alexandria",
+   "Asjút",
+   "Kafr aš-Šajch",
+   "Káhira",
+   "Sawhádž",
+   "Suez"
+  ],
+  "sl": [
+   "Guvernat Aleksandrija",
+   "Guvernat Beheira",
+   "Guvernat Dakalija",
+   "Guvernat Damieta",
+   "Guvernat Fajum",
+   "Guvernat Giza",
+   "Guvernat Helwan",
+   "Guvernat Ismailija",
+   "Guvernat Južni Sinaj",
+   "Guvernat Kairo",
+   "Guvernat Luksor",
+   "Guvernat Matruh",
+   "Guvernat Minya",
+   "Guvernat Port Said",
+   "Guvernat Qalyubia",
+   "Guvernat Rdeče morje",
+   "Guvernat Severni Sinaj",
+   "Guvernat Suez",
+   "Guvernat Šarkija",
+   "guvernat Kena"
+  ],
+  "so": [
+   "Alexandria Governorate",
+   "Aswan Governorate"
+  ],
+  "sr": [
+   "Јужни Синај",
+   "Александрија",
+   "Асуан",
+   "Асјут",
+   "Бени Суејф",
+   "Бухејра",
+   "Гарбија",
+   "Гиза",
+   "Дакахлија",
+   "Дамијета",
+   "Исмаилија",
+   "Каиро",
+   "Кафр еш Шејх",
+   "Каљубија",
+   "Кена",
+   "Луксор",
+   "Матрух",
+   "Минуфија",
+   "Миња",
+   "Нова Долина",
+   "Порт Саид",
+   "Северни Синај",
+   "Сохаг",
+   "Суец",
+   "Фајум",
+   "Црвено море",
+   "Шаркија"
+  ],
+  "sv": [
+   "Ad-Daqahliyya",
+   "Al-Qalyubiyya",
+   "Al-Wadi al-Jadid",
+   "Alexandria",
+   "Assuan",
+   "Asyut",
+   "Bani Suwayf",
+   "Dumyat",
+   "Giza",
+   "Guvernementet Al-Minufiyya",
+   "Helwan",
+   "Ismailia",
+   "Kafr ash-Shaykh",
+   "Kairo",
+   "Luxor",
+   "Matruh",
+   "Norra Sinai",
+   "Port Said",
+   "Qina",
+   "Sohag",
+   "Suez",
+   "Södra Sinai",
+   "al-Bahr al-Ahmar",
+   "al-Buhayra",
+   "al-Fayyum",
+   "al-Gharbiyya",
+   "al-Minya",
+   "ash-Sharqiyya"
+  ],
+  "sw": [
+   "Mkoa wa Aleksandria",
+   "Mkoa wa Aswan",
+   "Mkoa wa Asyut",
+   "Mkoa wa Bahari ya Shamu",
+   "Mkoa wa Beheira",
+   "Mkoa wa Beni Suef",
+   "Mkoa wa Bonde la Mpya",
+   "Mkoa wa Dakahlia",
+   "Mkoa wa Damietta",
+   "Mkoa wa Faiyum",
+   "Mkoa wa Gharbia",
+   "Mkoa wa Giza",
+   "Mkoa wa Helwan",
+   "Mkoa wa Ismailia",
+   "Mkoa wa Kairo",
+   "Mkoa wa Luxor",
+   "Mkoa wa Matruh",
+   "Mkoa wa Minya",
+   "Mkoa wa Monufia",
+   "Mkoa wa Port Said",
+   "Mkoa wa Qena",
+   "Mkoa wa Sharqia",
+   "Mkoa wa Sinai Kaskazini",
+   "Mkoa wa Sinai Kusini",
+   "Mkoa wa Sohag",
+   "Mkoa wa Suez"
+  ],
+  "ta": [
+   "Dakahliaa கோவெர்னோரேட்",
+   "அலெக்சாண்ட்ரியா கோவெர்னோரே",
+   "அல் ஷார்க்கியா கோவெர்னோரேட்",
+   "அஸ்யூட் கோவெர்னோரே",
+   "இஸ்மாயிலிஆ கோவெர்னோராட்",
+   "காபிர் எல் -ஷேக் கோவெர்னோரேட்",
+   "காரபீஆ கோவெர்னோரே",
+   "கிசா கோவெர்னோரே",
+   "கிப்லயுபீஆ கோவெர்னோராட்",
+   "கியேனா கோவெர்னோரே",
+   "கெய்ரோ கோவெர்னோரேட்",
+   "சூயஸ் Governorate",
+   "சோகக் கோவெர்னோரேட்",
+   "தமியேட்டா கோவெர்னோகைட்",
+   "தெற்கு சினாய் கோவெர்னோரே",
+   "நியூ வாலே கோவெர்னோரேட்",
+   "பெனி சுயபி கோவெர்னோரே",
+   "பெஹெயிரா கோவெர்னோரே",
+   "போர்ட் சேட் கோவெர்னோரே",
+   "மற்றொருஹ் கோவெர்னோரே",
+   "மின்னியா கோவெர்னோரே",
+   "மொநுபியா கோவெர்னோரே",
+   "ரெட் செபட கோவெர்னோராட்",
+   "வடக்கு சினாய் கோவெர்னோரே"
+  ],
+  "te": [
+   "అల్ షర్ఖియా గవర్నరేట్",
+   "అస్యుత్ గవర్నరేట్",
+   "ఆలెక్సాండ్రియా గవర్నరేట్",
+   "ఇస్మాయిలియా గవర్నరేట్",
+   "కాఫర్ ఎల్-షేక్ గవర్నరేట్",
+   "కెయిరో గవర్నరేట్",
+   "ఖాల్యుబియా గవర్నరేట్",
+   "ఖేనా గవర్నరేట్",
+   "గార్బియా గవర్నరేట్",
+   "గీజా గవర్నరేట్",
+   "డాకాహిలా గవర్నరేట్",
+   "డామియెట్టా గవర్నరేట్",
+   "దక్షిణ సినాయి గవర్నరేట్",
+   "నార్త్ సినాయి గవర్నరేట్",
+   "న్యూ వ్యాలీ గవర్నరేట్",
+   "పోర్ట్ సెయిద్ గవర్నరేట్",
+   "బెహీరా గవర్నరేట్",
+   "బేని సుయెఫ్ గవర్నరేట్",
+   "మాట్రో గవర్నరేట్",
+   "మిన్యా గవర్నరేట్",
+   "మోనూఫియా గవర్నరేట్",
+   "రెడ్ సీ గవర్నరేట్",
+   "లక్సోర్ గవర్నరేట్",
+   "సూయెజ్ గవర్నరేట్",
+   "సోహాగ్ గవర్నరేట్"
+  ],
+  "tg": [
+   "Ақсар",
+   "Вилояти Асвон",
+   "Вилояти Асют",
+   "Вилояти Банӣ-Сувайф",
+   "Вилояти Буҳайра",
+   "Вилояти Дақаҳлия",
+   "Вилояти Думёт",
+   "Вилояти Искандария",
+   "Вилояти Исмоилия",
+   "Вилояти Матруҳ",
+   "Вилояти Минуфия",
+   "Вилояти Минё",
+   "Вилояти Порт-Саид",
+   "Вилояти Файюм",
+   "Вилояти Шарқия",
+   "Вилояти Ғарбия",
+   "Вилояти Қалюбия",
+   "Вилояти Қино",
+   "Устони Суҳоҷ",
+   "Устони Ҷиза",
+   "Қоҳира"
+  ],
+  "th": [
+   "เขตผู้ว่าการกัฟรุชชัยค์",
+   "เขตผู้ว่าการกินา",
+   "เขตผู้ว่าการกีซา",
+   "เขตผู้ว่าการชะมาลซีนาอ์",
+   "เขตผู้ว่าการซูฮาจญ์",
+   "เขตผู้ว่าการญะนูบซีนาอ์",
+   "เขตผู้ว่าการดาเมียตตา",
+   "เขตผู้ว่าการบะนีซุวัยฟ์",
+   "เขตผู้ว่าการพอร์ตซาอิด",
+   "เขตผู้ว่าการมัฏรูห์",
+   "เขตผู้ว่าการลักซอร์",
+   "เขตผู้ว่าการสุเอซ",
+   "เขตผู้ว่าการอะเล็กซานเดรีย",
+   "เขตผู้ว่าการอัชชัรกียะฮ์",
+   "เขตผู้ว่าการอัดดะเกาะฮ์ลียะฮ์",
+   "เขตผู้ว่าการอัลก็อลยูบียะฮ์",
+   "เขตผู้ว่าการอัลฆ็อรบียะฮ์",
+   "เขตผู้ว่าการอัลบะห์รุลอะห์มัร",
+   "เขตผู้ว่าการอัลบุฮัยเราะฮ์",
+   "เขตผู้ว่าการอัลฟัยยูม",
+   "เขตผู้ว่าการอัลมินยา",
+   "เขตผู้ว่าการอัลมุนูฟียะฮ์",
+   "เขตผู้ว่าการอัลวาดีลญะดีด",
+   "เขตผู้ว่าการอัสยูฏ",
+   "เขตผู้ว่าการอัสวาน",
+   "เขตผู้ว่าการอิสเมอิลีอา",
+   "เขตผู้ว่าการไคโร"
+  ],
+  "tl": [
+   "Gobernasyon ng Cairo"
+  ],
+  "tr": [
+   "Asvan",
+   "Asyut",
+   "Beni Suveyf",
+   "Buheyre",
+   "Dekahliye",
+   "Dimyat",
+   "Feyyum",
+   "Garbiya",
+   "Gize",
+   "Güney Sina",
+   "Hilvan",
+   "Kafrü'ş-Şeyh",
+   "Kahire",
+   "Kalyubiye",
+   "Kina, Mısır",
+   "Kuzey Sina",
+   "Kızıldeniz",
+   "Luksor",
+   "Matruh",
+   "Menufiye",
+   "Minye",
+   "Port Said",
+   "Sevhac",
+   "Süveyş",
+   "Yeni Vadi",
+   "İskenderiye",
+   "İsmailiye",
+   "Şarkiye"
+  ],
+  "tt": [
+   "Каһирә провинциясе",
+   "Кена провинциясе",
+   "Кызыл Диңгез",
+   "Көньяк Синай",
+   "Луксор провинциясе",
+   "Төньяк Синай",
+   "Яңа Үзән",
+   "Әл-Гизә провинциясе",
+   "Әл-Файум провинциясе"
+  ],
+  "ug": [
+   "ئەسيۇت"
+  ],
+  "uk": [
+   "Ісмаїлія",
+   "Александрія",
+   "Аль-Ваді-аль-Джадід",
+   "Асуан",
+   "Асьют",
+   "Бені-Суейф",
+   "Бухейра",
+   "Гарбія",
+   "Гіза",
+   "Дакахлія",
+   "Дум'ят",
+   "Ель-Фаюм",
+   "Кальюбія",
+   "Кафр-еш-Шейх",
+   "Каїр",
+   "Кена",
+   "Луксор",
+   "Матрух",
+   "Мінуфія",
+   "Мінья",
+   "Порт-Саїд",
+   "Південний Синай",
+   "Північний Синай",
+   "Согаґ",
+   "Суец",
+   "Хелуан",
+   "Червоне Море",
+   "Шаркія"
+  ],
+  "ur": [
+   "محافظہ اسماعیلیہ",
+   "محافظہ اسوان",
+   "محافظہ اسکندریہ",
+   "محافظہ اسیوط",
+   "محافظہ الاقصر",
+   "محافظہ الشرقیہ",
+   "محافظہ بحر احمر",
+   "محافظہ بحیرہ",
+   "محافظہ بنی سیوف",
+   "محافظہ جنوبی سینا",
+   "محافظہ جیزہ",
+   "محافظہ حلوان",
+   "محافظہ دقہلیہ",
+   "محافظہ دمیاط",
+   "محافظہ سوئیز",
+   "محافظہ سوہاج",
+   "محافظہ شمالی سینا",
+   "محافظہ غربیہ",
+   "محافظہ فیوم",
+   "محافظہ قاہرہ",
+   "محافظہ قلیوبیہ",
+   "محافظہ قنا",
+   "محافظہ مطروح",
+   "محافظہ منوفیہ",
+   "محافظہ منیا",
+   "محافظہ وادی جدید",
+   "محافظہ پورٹ سعید",
+   "محافظہ کفر الشیخ"
+  ],
+  "uz": [
+   "Fayyum muhofazasi",
+   "Giza muhofazasi",
+   "Gʻarbiya muhofazasi",
+   "Helvan gubernatorligi",
+   "Ismoiliya muhofazasi",
+   "Janubiy Sinay muhofazasi",
+   "Matroʻh muhofazasi",
+   "Port Said Gubernatorligi",
+   "Sharqiy viloyat"
+  ],
+  "vi": [
+   "Alexandria",
+   "Aswan",
+   "Biển Đỏ",
+   "Cairo",
+   "Giza",
+   "Tỉnh Al Sharqia",
+   "Tỉnh Asyut",
+   "Tỉnh Beheira",
+   "Tỉnh Beni Suef",
+   "Tỉnh Bắc Sinai",
+   "Tỉnh Damietta",
+   "Tỉnh Gharbia",
+   "Tỉnh Ismailia",
+   "Tỉnh Kafr el-Sheikh",
+   "Tỉnh Matrouh",
+   "Tỉnh Minya",
+   "Tỉnh Monufia",
+   "Tỉnh Nam Sinai",
+   "Tỉnh New Valley",
+   "Tỉnh Port Said",
+   "Tỉnh Qalyubia",
+   "Tỉnh Qena",
+   "Tỉnh Sohag",
+   "Tỉnh Suez",
+   "tỉnh Dakahlia"
+  ],
+  "zh": [
+   "东部省",
+   "亚历山大省",
+   "亞歷山大省",
+   "代盖赫利耶省",
+   "代蓋赫利耶省",
+   "伊斯梅利亚省",
+   "北西奈省",
+   "南西奈省",
+   "卢克索省",
+   "吉萨省",
+   "吉薩省",
+   "基納省",
+   "基纳省",
+   "塞得港省",
+   "布海拉省",
+   "开罗省",
+   "新河谷省",
+   "明亚省",
+   "明亞省",
+   "杜姆亚特省",
+   "杜姆亞特省",
+   "東部省",
+   "法尤姆省",
+   "盖卢比尤省",
+   "盧克索省",
+   "米努夫省",
+   "索哈傑省",
+   "索哈杰省",
+   "红海省",
+   "艾斯尤特省",
+   "苏伊士省",
+   "蓋盧比尤省",
+   "蘇伊士省",
+   "西部省",
+   "謝赫村省",
+   "谢赫村省",
+   "贝尼苏韦夫省",
+   "赫勒万省",
+   "赫勒萬省",
+   "阿斯旺省",
+   "馬特魯省",
+   "马特鲁省"
+  ],
+  "zu": [
+   "Alexandria Governorate",
+   "Aswan Governorate",
+   "Asyut Governorate",
+   "Beheira Governorate",
+   "Beni Suef Governorate",
+   "Cairo Governorate",
+   "Dakahlia Governorate",
+   "Damietta Governorate",
+   "Faiyum Governorate",
+   "Gharbia Governorate",
+   "Giza Governorate",
+   "Ismailia Governorate",
+   "Kafr El Sheikh Governorate",
+   "Luxor Governorate",
+   "Matrouh Governorate",
+   "Minya Governorate",
+   "Monufia Governorate",
+   "New Valley Governorate",
+   "North Sinai Governorate",
+   "Port Said Governorate",
+   "Qalyubiyya Governorate",
+   "Qena Governorate",
+   "Red Sea Governorate",
+   "Sharqia Governorate",
+   "Sohag Governorate",
+   "South Sinai Governorate",
+   "Suez Governorate"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Alexandrië",
+   "Aswan",
+   "Gizeh",
+   "Kaïro",
+   "Port Said",
+   "Shubra El-Kheima",
+   "Suez"
+  ],
+  "am": [
+   "አስዩት",
+   "እስክንድርያ",
+   "ካይሮ"
+  ],
+  "ar": [
+   "أسوان",
+   "أسيوط",
+   "إسنا",
+   "الإسكندرية",
+   "الإسماعيلية",
+   "الجيزة",
+   "الزقازيق",
+   "السويس",
+   "الفيوم",
+   "القاهرة",
+   "القاهرة الجديدة",
+   "المحلة الكبرى",
+   "المنصورة",
+   "بسيون",
+   "بورسعيد",
+   "حلوان",
+   "دار السلام",
+   "دمنهور",
+   "ديروط",
+   "سمنود",
+   "سنورس",
+   "شبرا الخيمة",
+   "شبين القناطر",
+   "طلخا",
+   "طنطا",
+   "كوم أمبو",
+   "مدينة السادس من أكتوبر",
+   "مدينة الشروق",
+   "مدينة العاشر من رمضان",
+   "منفلوط"
+  ],
+  "az": [
+   "Cizə",
+   "Dəmənhur",
+   "Esna",
+   "Mənsurə",
+   "Port-Səid",
+   "Qahirə",
+   "Süveyş",
+   "Tənta",
+   "Yeni Qahirə",
+   "İsgəndəriyyə",
+   "Şübra əl-Xeymə",
+   "Əl-Fəyyum",
+   "Əl-Məhəllə əl-Kübra",
+   "Əl-İsmailiyyə",
+   "Əsvan",
+   "Əsyut",
+   "Əz-Zəqaziq"
+  ],
+  "be": [
+   "Ісмаілія",
+   "Існа",
+   "Александрыя",
+   "Асуан",
+   "Асьют",
+   "Гіза",
+   "Дайрут",
+   "Даманхур",
+   "Дар-эль-Салям",
+   "Каір",
+   "Ком Амбу",
+   "Манфалют",
+   "Нью-Кайра",
+   "Порт-Саід",
+   "Самануд",
+   "Суэц",
+   "Сіннурыс",
+   "Тальха",
+   "Танта",
+   "Хелуан",
+   "Шубра-Эль-Хейма",
+   "Шыбін-эль-Канатэр",
+   "Эль-Ашыр-мін-Рамадан",
+   "Эль-Мансура",
+   "Эль-Махала-эль-Кубра",
+   "Эль-Фаюм"
+  ],
+  "bg": [
+   "Александрия",
+   "Асуан",
+   "Асют",
+   "Гиза",
+   "Даманхур",
+   "Ел-Махала Ел-Кубра",
+   "Есна",
+   "Заказик",
+   "Исмаилия",
+   "Кайро",
+   "Ком Омбо",
+   "Мадинат ас-Садис мин Уктубар",
+   "Мансура",
+   "Ново Кайро",
+   "Порт Саид",
+   "Суец",
+   "Танта",
+   "Фаюм",
+   "Шубра ал-Хайма"
+  ],
+  "bn": [
+   "আলেকজান্দ্রিয়া",
+   "আসওয়ান",
+   "আসিউত",
+   "ইসমাইলিয়া",
+   "এল মাহাল্লা এল কুবরা",
+   "কায়রো",
+   "গিজা",
+   "টান্টা",
+   "ডামাানহার",
+   "নতুন কায়রো",
+   "ফাইইয়োম",
+   "মনসুরা, মিশর",
+   "শুবরা এল খেইমা",
+   "সাইদ বন্দর",
+   "সুয়েজ",
+   "হেলওয়ান",
+   "১০ম রামাদান শহর"
+  ],
+  "bo": [
+   "ཁ་ཡི་རོ",
+   "ཡ་ལི་ཧྲན་ད"
+  ],
+  "bs": [
+   "Aleksandrija",
+   "Asuan",
+   "Giza",
+   "Kairo",
+   "Suec"
+  ],
+  "ca": [
+   "Al-Mahalla al-Kubra",
+   "Alexandria",
+   "Assiut",
+   "Assuan",
+   "Ciutat 6 d'Octubre",
+   "Damanhūr",
+   "El Faium",
+   "Esna",
+   "Guiza",
+   "Helwan",
+   "Ismaïlia",
+   "Kom Ombo",
+   "Mansura",
+   "Port Saïd",
+   "Sebenitos",
+   "Shubrā al-Khaymah",
+   "Suez",
+   "Tantā",
+   "Zagazig",
+   "el Caire",
+   "la Nova Capital"
+  ],
+  "ckb": [
+   "ئەسوان",
+   "ئەسکەندەریە",
+   "قاھیرە",
+   "پۆرت سەعید",
+   "گیزە"
+  ],
+  "cs": [
+   "Alexandrie",
+   "Asijút",
+   "Asuán",
+   "Cebneceret",
+   "Damanhúr",
+   "El Mahalla El Kubra",
+   "Esna",
+   "Fajjúm",
+   "Gíza",
+   "Helwán",
+   "Ismailia",
+   "Káhira",
+   "Manfalút",
+   "Město 6. října",
+   "Nová Káhira",
+   "Port Said",
+   "Suez",
+   "Tanta",
+   "Zakázík",
+   "al-Mansúra",
+   "Šubrá al-Chejma"
+  ],
+  "cy": [
+   "Alecsandria",
+   "Assiout",
+   "Cairo",
+   "Faiyum",
+   "Giza",
+   "Port Said"
+  ],
+  "da": [
+   "10th of Ramadan City",
+   "Al Fayyum",
+   "Al-Mahalla al-Kubra",
+   "Al-Mansura",
+   "Alexandria",
+   "Aswan",
+   "Asyut",
+   "Damanhur",
+   "Giza",
+   "Ismailia",
+   "Kairo",
+   "Madinat Sittah Uktubar",
+   "Manfalut",
+   "New Cairo",
+   "Port Said",
+   "Shubra al-Khayma",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "de": [
+   "Alexandria",
+   "Assuan",
+   "Asyut",
+   "Dairūṭ",
+   "Damanhur",
+   "Esna",
+   "Gizeh",
+   "Helwan",
+   "Ismailia",
+   "Kairo",
+   "Kom Ombo",
+   "Madinat as-Sadis min Uktubar",
+   "Mahalla al-Kubra",
+   "Manfalut",
+   "Neu-Kairo",
+   "Port Said",
+   "Samannud",
+   "Schubra al-Chaima",
+   "Sinnuris",
+   "Stadt des 10. Ramadan",
+   "Sues",
+   "Talcha",
+   "Tanta",
+   "Zagazig",
+   "al-Fayyūm",
+   "al-Mansura",
+   "asch-Schuruq"
+  ],
+  "el": [
+   "Έσνα",
+   "Αλεξάνδρεια",
+   "Ασιούτ",
+   "Ασσουάν",
+   "Γκίζα",
+   "Ελ Μαχάλα ελ Κούμπρα",
+   "Ελ Σορούκ",
+   "Ζαγαζίγ",
+   "Ισμαηλία",
+   "Κάιρο",
+   "Κομ Όμπο",
+   "Μανσούρα",
+   "Νέο Κάιρο",
+   "Νταμανχούρ",
+   "Πορτ Σαΐντ",
+   "Πόλη 10ης Ραμαντάν",
+   "Πόλη 6ης Οκτωβρίου",
+   "Σιμπίν ελ Κανατίρ",
+   "Σοπρα ελ Χέμα",
+   "Σουέζ",
+   "Τάλχα",
+   "Τάντα",
+   "Φαγιούμ",
+   "Χελουάν"
+  ],
+  "en": [
+   "10th of Ramadan City",
+   "6th of October City",
+   "Alexandria",
+   "Aswan",
+   "Asyut",
+   "Basyoun",
+   "Cairo",
+   "Dairut",
+   "Damanhur",
+   "Dar El Salam",
+   "El Mahalla El Kubra",
+   "Esna",
+   "Faiyum",
+   "Giza",
+   "Helwan",
+   "Ismailia",
+   "Kom Ombo",
+   "Manfalut",
+   "Mansoura",
+   "New Cairo",
+   "Port Said",
+   "Samannud",
+   "Shibin el-Qanater",
+   "Shobra Elkhema",
+   "Shorouk city",
+   "Sinnuris",
+   "Suez",
+   "Talkha",
+   "Tanta",
+   "Zagazig"
+  ],
+  "eo": [
+   "Al-Mahalla al-Kubra",
+   "Aleksandrio",
+   "Asjuto",
+   "Asuano",
+   "Damanhuro",
+   "Dejrut",
+   "Esna",
+   "Fajumo",
+   "Gizo",
+   "Helŭan",
+   "Ismailio",
+   "Kairo",
+   "Kom Ombo",
+   "Manfalut",
+   "Mansuro",
+   "Nova Kairo",
+   "Port Said",
+   "Sinnuris",
+   "Suezo",
+   "Talĥa",
+   "Tanta",
+   "Urbo Sesa de Oktobro",
+   "Urbo de la Deka de Ramadano",
+   "Zagazigo",
+   "Ŝubra al Ĥejma"
+  ],
+  "es": [
+   "Alejandría",
+   "Ash-Shurūq",
+   "Asiut",
+   "Asuán",
+   "Ciudad del Ramadon 10",
+   "Damanhur",
+   "Dār as-Salām",
+   "El Cairo",
+   "El Mansurá",
+   "El-Mahalla El-Kubra",
+   "Esna",
+   "Fayún",
+   "Guiza",
+   "Helwan",
+   "Ismailía",
+   "Kom Ombo",
+   "New Cairo",
+   "Puerto Saíd",
+   "Sebennitos",
+   "Seis de Octubre",
+   "Shubrā al-Khaymah",
+   "Suez",
+   "Tanta",
+   "Zaqaziq"
+  ],
+  "et": [
+   "Al-Fayyūm",
+   "Al-Ismā’īlīyah",
+   "Al-Manşūrah",
+   "Al-Maḩallah al-Kubrá",
+   "Aleksandria",
+   "Aswān",
+   "Asyūţ",
+   "Az-Zaqāzīq",
+   "Giza",
+   "Kairo",
+   "Port Said",
+   "Shubrā al-Khaymah",
+   "Suess",
+   "Ţanţā"
+  ],
+  "eu": [
+   "Alexandria",
+   "Asiut",
+   "Aswan",
+   "Esna",
+   "Faiyum",
+   "Giza",
+   "Helwan",
+   "Ismailia",
+   "Kairo",
+   "Kom Ombo",
+   "Mansura",
+   "Port Said",
+   "Sebennitos",
+   "Suez",
+   "Tanta",
+   "Xubra el-Khaima"
+  ],
+  "fa": [
+   "اسنا",
+   "اسوان",
+   "اسکندریه",
+   "اسیوط",
+   "بسیون",
+   "جیزه",
+   "حلوان",
+   "دمنهور",
+   "دیروط",
+   "زقازیق",
+   "سلام (شهر)",
+   "سمنود",
+   "سنورس",
+   "سوئز",
+   "شبر الخیمه",
+   "شبین القناطر",
+   "ششم اکتبر",
+   "شهر اسماعیلیه",
+   "طلخا",
+   "طنطا",
+   "عاشر من رمضان",
+   "فیوم",
+   "قاهره",
+   "قاهره جدید",
+   "محله الکبری",
+   "منصوره",
+   "منفلوط",
+   "پورت‌سعید",
+   "کوم امبو"
+  ],
+  "fi": [
+   "10th of Ramadan City",
+   "Al-Fayyum",
+   "Al-Mahalla al-Kubra",
+   "Al-Mansura",
+   "Aleksandria",
+   "Assiut",
+   "Assuan",
+   "Damanhur",
+   "Giza",
+   "Helwan",
+   "Ismaïlia",
+   "Kairo",
+   "Kom Ombo",
+   "New Cairo",
+   "Port Said",
+   "Samannud",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "fo": [
+   "Alexandria",
+   "Keiro"
+  ],
+  "fr": [
+   "Alexandrie",
+   "Assiout",
+   "Assouan",
+   "Basyoun",
+   "Damanhur",
+   "Dar El Salam",
+   "El Shorouk",
+   "El-Mahalla El-Koubra",
+   "Esna",
+   "Gizeh",
+   "Helwan",
+   "Ismaïlia",
+   "Kôm Ombo",
+   "Le Caire",
+   "Manfalut",
+   "Mansourah",
+   "Médinet el-Fayoum",
+   "Nouveau Caire",
+   "Port-Saïd",
+   "Sebennytos",
+   "Shibin el-Qanater",
+   "Shubra El-Kheima",
+   "Sinnuris",
+   "Suez",
+   "Talkha",
+   "Tanta",
+   "Ville de 10 Ramadan",
+   "Ville du 6 Octobre",
+   "Zagazig"
+  ],
+  "ga": [
+   "Aswan",
+   "Asyút",
+   "Caireo",
+   "Cathair 6ú Deireadh Fómhair",
+   "Cathair Alastair",
+   "Damanhur",
+   "El-Mahalla El-Kubra",
+   "Fayyum",
+   "Gíza",
+   "Helwan",
+   "Ismailia",
+   "Manfalut",
+   "Mansoura",
+   "New Cairo",
+   "Port Said",
+   "Shubra El-Kheima",
+   "Suais",
+   "Tanta",
+   "Zagazig"
+  ],
+  "gl": [
+   "Alexandría",
+   "Asuán",
+   "Damanhur",
+   "Gizeh",
+   "Ismailia",
+   "Kom Ombo - كوم أمبو",
+   "Mansura",
+   "O Cairo",
+   "Porto Saíd"
+  ],
+  "gn": [
+   "Káiro"
+  ],
+  "gu": [
+   "અસ્યુત",
+   "અસ્વાન",
+   "એલેક્ઝાન્ડ્રિયા",
+   "કાઈરો",
+   "ગિઝા",
+   "ટેન્થ ઓફ રમાદાન શહેર",
+   "તંતા",
+   "દમણહુર",
+   "ન્યૂ કૈરો",
+   "પોર્ટ સૈડ",
+   "ફેઇયમ",
+   "મેનસોરા",
+   "સુએઝ"
+  ],
+  "ha": [
+   "Alexandria",
+   "Aswan, Egypt",
+   "Faiyum",
+   "Giza",
+   "Kairo",
+   "Mansoura, Misira",
+   "Port Said",
+   "Samannud",
+   "Shibin El Qanater",
+   "Shubra El Kheima",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "he": [
+   "איסנא",
+   "אל-מחלה אל-כוברא",
+   "אל-מנצורה",
+   "אלכסנדריה",
+   "אסואן",
+   "אסיוט",
+   "אסמאעיליה",
+   "באסיון",
+   "גיזה",
+   "דיירוט",
+   "דמנהור",
+   "זקאזיק",
+   "חלואן",
+   "טנטא",
+   "מנפלוט",
+   "נבת",
+   "סואץ",
+   "סמאנוד",
+   "עשרה ברמדאן",
+   "פורט סעיד",
+   "פיום",
+   "קהיר",
+   "קהיר החדשה",
+   "שוברא אל-ח'ימה",
+   "שישה באוקטובר"
+  ],
+  "hi": [
+   "10वाँ रमज़ान",
+   "अल-महल्ला अल-कुबरा",
+   "अस्यूत",
+   "अस्वान",
+   "इस्माइलिया",
+   "एस्ना",
+   "क़ाहिरा",
+   "कोम ओम्बो",
+   "गीज़ा",
+   "ज़गाज़ीग",
+   "तंता",
+   "तलखा",
+   "दामान्हुर",
+   "दार अल सलाम",
+   "दैरूत",
+   "न्यू काइरो",
+   "पोर्ट सईद",
+   "फ़ैयूम",
+   "बासयून",
+   "मंसूरा, लाहौर",
+   "मनफ़लूत",
+   "शिबीन अल-क़नातिर",
+   "शुबरा अल-खैमा",
+   "शुरूक शहर",
+   "समन्नूद",
+   "सिकन्दरिया",
+   "सिक्सथ ऑफ अक्टूबर सिटी",
+   "सिन्नुरिस",
+   "स्वेज़",
+   "हेलवान"
+  ],
+  "hr": [
+   "Al Fayyum",
+   "Aleksandrija",
+   "Asjut",
+   "Asuan",
+   "Giza",
+   "Helwan",
+   "Ismaïlia",
+   "Kairo",
+   "Port Said",
+   "Shubra El-Kheima",
+   "Suez",
+   "Zagazig"
+  ],
+  "ht": [
+   "Li Kè"
+  ],
+  "hu": [
+   "Alexandria",
+   "Asszuán",
+   "Aszjút",
+   "Damanhur",
+   "Eszna",
+   "Fajjúm",
+   "Gíza",
+   "Iszmáilija",
+   "Kairó",
+   "Kom Ombo",
+   "Manszúra",
+   "Október 6. város",
+   "Port Szaíd",
+   "Shubra El-Kheima",
+   "Szuez",
+   "Tanta",
+   "Zagázíg",
+   "Új-Kairó"
+  ],
+  "hy": [
+   "Ալեքսանդրիա",
+   "Ասյուտ",
+   "Ասուան",
+   "Գիզա",
+   "Դամանհուր",
+   "Զակազիկ",
+   "Իսմայիլիա",
+   "Իսնա",
+   "Կահիրե",
+   "Հելուան",
+   "Մանսուրա",
+   "Նոր Կահիրե",
+   "Շուբրա ալ Խեյմա",
+   "Պորտ Սաիդ",
+   "Սուեզ",
+   "Տանտա",
+   "Ֆայում",
+   "ալ-Մահալլա ալ-Քուբրա"
+  ],
+  "id": [
+   "Al Fayyum",
+   "Aleksandria",
+   "Aswan",
+   "Asyuth",
+   "Bur Said",
+   "Damanhur",
+   "Esna",
+   "Giza",
+   "Helwan",
+   "Ismailia",
+   "Kairo",
+   "Kom Ombo",
+   "Kota 10 Ramadan",
+   "Kota 6 Oktober",
+   "Mansoura, Mesir",
+   "New Cairo",
+   "Sebennytos",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "ig": [
+   "Asyut"
+  ],
+  "is": [
+   "Alexandría",
+   "Kaíró",
+   "Port Saíd",
+   "Súes"
+  ],
+  "it": [
+   "Alessandria d'Egitto",
+   "Assuan",
+   "Asyūṭ",
+   "Basyoun",
+   "Città del 6 ottobre",
+   "Città del decimo Ramadan",
+   "Dairut",
+   "Damanhur",
+   "Djebnetjer",
+   "El-Mahalla El-Kubra",
+   "Esna",
+   "Fayyum",
+   "Giza",
+   "Helwan",
+   "Il Cairo",
+   "Ismailia",
+   "Kom Ombo",
+   "Manfalut",
+   "Mansura",
+   "Nuovo Cairo",
+   "Porto Said",
+   "Shubra El-Khema",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "ja": [
+   "10月6日市",
+   "アシュート",
+   "アスワン",
+   "アレクサンドリア",
+   "イスマイリア",
+   "エスナ",
+   "エル＝マハッラ・エル＝コブラ",
+   "カイロ",
+   "ギーザ",
+   "コム・オンボ",
+   "ザガジグ",
+   "ショブラ・エル・ケイマ",
+   "スエズ",
+   "セベニトス",
+   "タンタ",
+   "ダマンフール",
+   "ニューカイロ",
+   "ファイユーム",
+   "ヘルワン",
+   "ポートサイド",
+   "マンスーラ",
+   "マンファルート",
+   "ラマダーン10日シティ"
+  ],
+  "ka": [
+   "6 ოქტომბერი",
+   "ალექსანდრია",
+   "ასიუტი",
+   "ასუანი",
+   "გიზა",
+   "დაირუტი",
+   "დამანჰური",
+   "ელ-ზაკაზიკი",
+   "ელ-მანსურა",
+   "ელ-მაჰალა-ელ-ქუბრა",
+   "ელ-ფაიუმი",
+   "ისმაილია",
+   "ისნა",
+   "კაირო",
+   "მანფალუტი",
+   "პორტ-საიდი",
+   "სუეცი",
+   "ტანტა",
+   "ქომ-ომბო",
+   "შიბინ-ელ-კანატირი",
+   "შუბრა-ელ-ჰეიმა",
+   "ჰელუანი"
+  ],
+  "kk": [
+   "Александрия",
+   "Асуан",
+   "Басьюн қаласы",
+   "Каир",
+   "Манфалут қаласы",
+   "Порт-Саид",
+   "Саманнуд қаласы",
+   "Тальха қаласы",
+   "Шибин-эль-Канатир қаласы",
+   "Эль-Ашир-мин-Рамадан",
+   "Эсна қаласы"
+  ],
+  "kl": [
+   "Alexandria",
+   "Cairo",
+   "Giza",
+   "Port Said",
+   "Shubra El-Kheima",
+   "Suez"
+  ],
+  "kn": [
+   "ಅಲೆಕ್ಸಾಂಡ್ರಿಯ",
+   "ಅಸ್ಯುತ್",
+   "ಆಸ್ವಾನ್",
+   "ಕೈರೋ",
+   "ಗೀಝ",
+   "ತಂತಾ",
+   "ದಮಾನ್ಹೂರ್",
+   "ಪೋರ್ಟ್ ಸೆಡ್",
+   "ಫಯ್ಯಮ್",
+   "ಮಾಂಸೌರ",
+   "ರಮದಾನ್ ೧೦ ನೇ ದಿನದ ನಗರ",
+   "ಸೂಯೆಜ್",
+   "ಹೊಸ ಕೈರೋ"
+  ],
+  "ko": [
+   "10월 6일시",
+   "기자",
+   "뉴카이로",
+   "다만후르",
+   "라마단 10일시",
+   "마할라알쿠브라",
+   "만수라",
+   "만팔루트",
+   "수에즈",
+   "슈브라 엘 케이마",
+   "아스완",
+   "아시우트",
+   "알렉산드리아",
+   "에스나",
+   "이스마일리아",
+   "자가지그",
+   "카이로",
+   "콤 옴보",
+   "탄타",
+   "파이윰",
+   "포트사이드",
+   "헬완"
+  ],
+  "ku": [
+   "Eswan",
+   "Qahîre",
+   "Îskenderiye"
+  ],
+  "ky": [
+   "Александрия",
+   "Асуан",
+   "Гиза",
+   "Каир",
+   "Порт-Саид"
+  ],
+  "lb": [
+   "Alexandria",
+   "Gizeh",
+   "Kairo"
+  ],
+  "lo": [
+   "ໄຄໂຣ"
+  ],
+  "lt": [
+   "10-asis Ramadanas",
+   "Aleksandrija",
+   "Asjutas",
+   "Asuanas",
+   "Damanhūras",
+   "Esna",
+   "Fajumas",
+   "Giza",
+   "Heluanas",
+   "Ismailija",
+   "Kairas",
+   "Kom Ombas",
+   "Mahala el Kubra",
+   "Mansura",
+   "Naujasis Kairas",
+   "Port Saidas",
+   "Suecas",
+   "Tanta",
+   "Zakazikas",
+   "Šubra el Cheima"
+  ],
+  "lv": [
+   "10. Ramadāna",
+   "Aleksandrija",
+   "Asjūta",
+   "Asuāna",
+   "Damanhūra",
+   "Fajuma",
+   "Gīza",
+   "Kaira",
+   "Mānsūra",
+   "Portsaīda",
+   "Suvaisa",
+   "Tanta",
+   "Ņukairo"
+  ],
+  "mg": [
+   "Al Maḩallah al Kubrá",
+   "Alexandria",
+   "Aswan",
+   "Basyūn",
+   "Damanhūr",
+   "Dayrūţ",
+   "Giza",
+   "Ismailia",
+   "Isnā",
+   "Kairo",
+   "Madīnat Sittah Uktūbar",
+   "Manfalūţ",
+   "New Cairo",
+   "Port Said",
+   "Samannūd",
+   "Suez",
+   "Tanda",
+   "Zagazig",
+   "Ţalkhā"
+  ],
+  "mi": [
+   "Arekehānaria",
+   "Herewana",
+   "Hewene",
+   "Kairo",
+   "Wāpu Said"
+  ],
+  "mk": [
+   "Александрија",
+   "Асуан",
+   "Гиза",
+   "Есна",
+   "Каиро",
+   "Суец"
+  ],
+  "ml": [
+   "അലക്സാണ്ട്രിയ",
+   "അസ്വാൻ",
+   "കെയ്റോ",
+   "ന്യൂ കെയ്റോ"
+  ],
+  "mn": [
+   "Александрия",
+   "Гиза хот",
+   "Каир"
+  ],
+  "mr": [
+   "अलेक्झांड्रिया, इजिप्त",
+   "अशुट",
+   "आस्वान",
+   "कैरो",
+   "गिझा",
+   "झगाझिग",
+   "तंता",
+   "दमणहर",
+   "न्यू कॅरो",
+   "फेय्यूम",
+   "बुर सैद",
+   "मॅनसौरा",
+   "रमजान शहरातील १० वा",
+   "सुएझ"
+  ],
+  "ms": [
+   "10th of Ramadan City",
+   "Aswan",
+   "Asyut",
+   "Bandar 6 Oktober",
+   "Damanhur",
+   "Faiyum",
+   "Giza",
+   "Iskandariah",
+   "Ismailia",
+   "Kaherah",
+   "Mansoura",
+   "New Cairo",
+   "Port Said",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "mt": [
+   "Giza",
+   "Kajr",
+   "Lixandra",
+   "Suez"
+  ],
+  "my": [
+   "ကိုင်ရိုမြို့",
+   "အလက်ဇန္ဒရီးယားမြို့"
+  ],
+  "nb": [
+   "10ende Ramadan By",
+   "Alexandria",
+   "Aswan",
+   "Asyut",
+   "Damanhur",
+   "El Mahalla El Kubra",
+   "Faiyum",
+   "Giza",
+   "Helwan",
+   "Ismailia",
+   "Kairo",
+   "Kom Ombo",
+   "Madinat Sittah Uktubar",
+   "Manfalut",
+   "Mansura",
+   "Nye Cairo",
+   "Port Said",
+   "Shubra El Kheima",
+   "Sinnuris",
+   "Suez",
+   "Talkha",
+   "Tanta",
+   "Zaqaziq"
+  ],
+  "ne": [
+   "अलेक्जेन्ड्रिया",
+   "कायरो",
+   "पोर्ट सायद"
+  ],
+  "nl": [
+   "10e Ramadan stad",
+   "Al Shorouk City",
+   "Alexandrië",
+   "Assioet",
+   "Aswan",
+   "Basyoun",
+   "Caïro",
+   "Dairut",
+   "Damanhur",
+   "El-Fajoem",
+   "El-Mahalla El-Kubra",
+   "El-Mansoera",
+   "Esna",
+   "Gizeh",
+   "Helwan",
+   "Ismailia",
+   "Kom Ombo",
+   "Manfalut",
+   "New Cairo",
+   "Port Said",
+   "Sebennytos",
+   "Shibin el-Qanater",
+   "Shubra El Khema",
+   "Suez",
+   "Talkha",
+   "Tanta",
+   "Zagazig",
+   "Zes Oktober"
+  ],
+  "pa": [
+   "ਕੈਰੋ",
+   "ਜੀਜ਼ਾ",
+   "ਬੋਰ ਸਈਦ",
+   "ਸ਼ਬਰਾ ਅਲ-ਖ਼ੇਮਾ",
+   "ਸਿਕੰਦਰੀਆ"
+  ],
+  "pl": [
+   "Al-Mahalla al-Kubra",
+   "Al-Mansura",
+   "Aleksandria",
+   "Asjut",
+   "Asuan",
+   "Asz-Szuruk",
+   "Az-Zakazik",
+   "Basjun",
+   "Dairut",
+   "Damanhur",
+   "Esna",
+   "Fajum",
+   "Giza",
+   "Heluan",
+   "Ismailia",
+   "Kair",
+   "Kom Ombo",
+   "Madinat Al Ashir min Ramadan",
+   "Madinat as-Sadis min Uktubar",
+   "Manfalut",
+   "Nowy Kair",
+   "Port Said",
+   "Samannud",
+   "Sinnuris",
+   "Suez",
+   "Szibin al-Kanatir",
+   "Szubra al-Chajma",
+   "Talcha",
+   "Tanta"
+  ],
+  "ps": [
+   "اسماعيليه",
+   "اسکندریه",
+   "جيزه",
+   "قاهره",
+   "پورټ سعید"
+  ],
+  "pt": [
+   "Al-Mahalla Al-Kubra",
+   "Alexandria",
+   "Almançora",
+   "Assiut",
+   "Assuão",
+   "Cairo",
+   "Cidade do Ramadão",
+   "Damanhur",
+   "Esna",
+   "Faium",
+   "Gizé",
+   "Heluã",
+   "Ismaília",
+   "Kom Ombo",
+   "Novo Cairo",
+   "Porto Said",
+   "Sebennytos",
+   "Shubra El-Kheima",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "qu": [
+   "Iskandariya",
+   "Qahira"
+  ],
+  "ro": [
+   "6 Octombrie",
+   "Al Fayyum",
+   "Alexandria",
+   "Assiut",
+   "Assuan",
+   "Cairo",
+   "Giza",
+   "Port Said",
+   "Suez"
+  ],
+  "ru": [
+   "Александрия",
+   "Асуан",
+   "Асьют",
+   "Басьюн",
+   "Город им. 6 Октября",
+   "Даманхур",
+   "Дейрут",
+   "Исмаилия",
+   "Каир",
+   "Ком-Омбо",
+   "Манфалут",
+   "Новый Каир",
+   "Порт-Саид",
+   "Себеннит",
+   "Синнурис",
+   "Суэц",
+   "Тальха",
+   "Танта",
+   "Хелуан",
+   "Шибин-эль-Канатир",
+   "Шубра-Эль-Хейма",
+   "Эз-Заказик",
+   "Эль-Ашир-мин-Рамадан",
+   "Эль-Гиза",
+   "Эль-Мансура",
+   "Эль-Махалла-эль-Кубра",
+   "Эль-Файюм",
+   "Эсна"
+  ],
+  "sd": [
+   "اليگزينڊريا",
+   "قاھرہ"
+  ],
+  "si": [
+   "අස්යුට්",
+   "අස්වාන්",
+   "ඇලෙක්සැන්ඩ්‍රියාව",
+   "කයිරෝව",
+   "ගීසා",
+   "ටන්ටා",
+   "ඩමන්හ්ර්",
+   "දසවන රාමදාන් නගරය",
+   "නව කයිරෝ",
+   "පෝර්ට් සයිඩ්",
+   "මන්සෝරා",
+   "සූවස්",
+   "ෆයිඋම්"
+  ],
+  "sk": [
+   "Al-Džíza",
+   "Alexandria",
+   "Asjút",
+   "Aswán",
+   "Esna",
+   "Fajjúm",
+   "Heluán",
+   "Káhira",
+   "Madínat as-Sádis min Uktúbar",
+   "Port Said",
+   "Sebennytos",
+   "Suez"
+  ],
+  "sl": [
+   "Aleksandrija",
+   "Asjut",
+   "Asuan",
+   "Damanhur",
+   "Esna",
+   "Fajum",
+   "Giza",
+   "Helwan",
+   "Ismailija",
+   "Kairo",
+   "Kom Ombo",
+   "Madinat as-Sadis min Uktubar",
+   "Mansura",
+   "Novi Kairo",
+   "Port Said",
+   "Sebenit",
+   "Suez",
+   "Zagazig"
+  ],
+  "sn": [
+   "Alexandria",
+   "Cairo"
+  ],
+  "so": [
+   "Askandariya",
+   "Qaahiro"
+  ],
+  "sq": [
+   "Aleksandria",
+   "Giza",
+   "Ismailia",
+   "Kajro",
+   "Suezi"
+  ],
+  "sr": [
+   "Александрија",
+   "Асуан",
+   "Асјут",
+   "Басјун",
+   "Гиза",
+   "Даманхур",
+   "Ел Ашер",
+   "Заказик",
+   "Исмаилија",
+   "Каиро",
+   "Ком Омбо",
+   "Мадинат ас-Садис мин Уктубар",
+   "Мансура",
+   "Махала ел Кубра",
+   "Порт Саид",
+   "Суец",
+   "Танта",
+   "Фајум",
+   "Шубра ел Кејма"
+  ],
+  "sv": [
+   "Al-Mahalla al-Kubra",
+   "Alexandria",
+   "Assuan",
+   "Asyut",
+   "Basyūn",
+   "Damanhur",
+   "Dayrūţ",
+   "Esna",
+   "Giza",
+   "Helwan",
+   "Ismailia",
+   "Kairo",
+   "Kom Ombo",
+   "Madinat Sittah Uktobar",
+   "Madinat al-Ashir min Ramadân",
+   "Manfalut",
+   "Mansura",
+   "Nya Kairo",
+   "Port Said",
+   "Samannūd",
+   "Shibīn al Qanāţir",
+   "Shubra al-Khayma",
+   "Suez",
+   "Talkha",
+   "Tanta",
+   "Zagazig",
+   "al-Fayyum"
+  ],
+  "sw": [
+   "Aleksandria",
+   "Aswan",
+   "Asyut",
+   "Damanhur",
+   "El Mahalla El Kubra",
+   "Esna",
+   "Faiyum",
+   "Giza",
+   "Ismaïlia",
+   "Kairo",
+   "Madinat Sitta Uktubar",
+   "Mansoura",
+   "Port Said",
+   "Shubra El Kheima",
+   "Suez",
+   "Tanta",
+   "Zagazig"
+  ],
+  "ta": [
+   "10வது ராமதான் நகரம்",
+   "அலெக்சாந்திரியா",
+   "அஸ்யூட்",
+   "அஸ்வான்",
+   "இசுமாலியா நகரம்",
+   "எதையும்",
+   "காகிறா",
+   "கிசா",
+   "சுவிஸ்",
+   "டன்டா",
+   "டமன்ஹுர்",
+   "நியூ கைரோ",
+   "போர்ட் செட்",
+   "மன்சவுறா"
+  ],
+  "te": [
+   "10 వ రమదాన్ నగరం",
+   "అలెగ్జాండ్రియా",
+   "అస్యూట్",
+   "అస్వాన్",
+   "కైరో",
+   "గిజ",
+   "డామన్ హుర్",
+   "తంతా",
+   "న్యూ కైరో",
+   "పోర్ట్ సెడ్",
+   "ఫాయుమ్",
+   "మన్సురా",
+   "సూయజ్"
+  ],
+  "tg": [
+   "Аз-Зақозиқ",
+   "Ал-Исмоилия",
+   "Ал-Мансура",
+   "Ал-Файюм",
+   "Ас-Суис",
+   "Асвон",
+   "Асют",
+   "Даманҳур",
+   "Искандария",
+   "Исно",
+   "Ком-Омбо",
+   "Маҳаллат-ул-Кубро",
+   "Порт-Саид",
+   "Танто",
+   "Шубро-ал-Хайма",
+   "Қоҳира",
+   "Қоҳираи Нав",
+   "Ҷиза"
+  ],
+  "th": [
+   "กีซา",
+   "ชุบรออัลค็อยมะฮ์",
+   "ซะมันนูด",
+   "ฏ็อนฏอ",
+   "ดะมันฮูร",
+   "บัสยูน",
+   "พอร์ตซาอิด",
+   "สุเอซ",
+   "อะเล็กซานเดรีย",
+   "อัซซะกอซีก",
+   "อัลฟัยยูม",
+   "อัลมะฮัลละตุลกุบรอ",
+   "อัลมันศูเราะฮ์",
+   "อัสยูฏ",
+   "อัสวาน",
+   "อิสเมอิลีอา",
+   "เนปยีดอ",
+   "เฮลวาน",
+   "ไคโร",
+   "ไคโร(นิวยอร์ก)"
+  ],
+  "tk": [
+   "Kair"
+  ],
+  "tl": [
+   "Alehandriya",
+   "Cairo"
+  ],
+  "to": [
+   "Kailo"
+  ],
+  "tr": [
+   "10 Ramazan Şehri",
+   "6 Ekim Şehri",
+   "Asvan",
+   "Asyut",
+   "Basyun",
+   "Demenhur",
+   "Esna",
+   "Feyyum",
+   "Gize",
+   "Helvan",
+   "Kahire",
+   "Kom Ombo",
+   "Mahalletülkübrâ",
+   "Mansure",
+   "New Cairo",
+   "Port Said",
+   "Süveyş",
+   "Tanta",
+   "Zagazig",
+   "İskenderiye",
+   "İsmailiye",
+   "Şübre El-Heyma"
+  ],
+  "tt": [
+   "6 Үктәбер исемендәге шәһәр",
+   "Дәмәнһур",
+   "Искәндәрия",
+   "Каһирә",
+   "Сүәеш"
+  ],
+  "ug": [
+   "ئىسكەندەرىيە",
+   "ئىسمائىلىيە",
+   "ئەسۋان",
+   "جىزە",
+   "قاھىرە"
+  ],
+  "uk": [
+   "Ісмаїлія",
+   "Александрія",
+   "Асуан",
+   "Асьют",
+   "Гіза",
+   "Дамангур",
+   "Ель-Ашир-мін-Рамадан",
+   "Ель-Мансура",
+   "Ель-Махалла-ель-Кубра",
+   "Есна",
+   "Заказік",
+   "Каїр",
+   "Ком-Омбо",
+   "Місто ім. 6 Жовтня",
+   "Нью-Кайро",
+   "Порт-Саїд",
+   "Себенніт",
+   "Суец",
+   "Тальха",
+   "Танта",
+   "Фаюм",
+   "Хелуан",
+   "Шубра-ель-Хейма"
+  ],
+  "ur": [
+   "10 رمضان شہر",
+   "6 اکتوبر شہر",
+   "اسماعیلیہ",
+   "اسنا",
+   "اسوان",
+   "اسکندریہ",
+   "اسیوط",
+   "الشروق",
+   "المحلہ الکبری",
+   "بسیون",
+   "جیزہ",
+   "حلوان",
+   "دمنہور",
+   "ديروط",
+   "زگزیگ",
+   "سمنود",
+   "سوئیز",
+   "شبرا الخیمہ",
+   "شبین القناطر",
+   "طلخا",
+   "طنطا",
+   "فیوم",
+   "قاہرہ",
+   "منصورہ، مصر",
+   "منفلوط",
+   "نیو کایرو",
+   "پورٹ سعید",
+   "کوم امبو"
+  ],
+  "uz": [
+   "Aleksandriya",
+   "Asvon",
+   "Asyut",
+   "Az-zaqoziq",
+   "Basyun",
+   "Dairut",
+   "Damanhur",
+   "Fayyum",
+   "Giza",
+   "Ismoiliya",
+   "Mahallat ul-kubro",
+   "Manfalut",
+   "Mansura",
+   "Port-Said",
+   "Qohira",
+   "Samannud",
+   "Shibin al-Qanatir",
+   "Shubra al-Xayma",
+   "Sinnuris",
+   "Suvaysh",
+   "Tanto"
+  ],
+  "vi": [
+   "Alexandria",
+   "Aswan",
+   "Asyut",
+   "Cairo",
+   "Damanhur",
+   "El Mansoura",
+   "Faiyum",
+   "Giza",
+   "Ismailia",
+   "Manfalut",
+   "New Cairo",
+   "Port Said",
+   "Shubra El-Kheima",
+   "Suez",
+   "Tanta",
+   "Thành phố 10th of Ramadan",
+   "Thành phố Ngày Sáu Tháng Mười"
+  ],
+  "yo": [
+   "Káírò"
+  ],
+  "zh": [
+   "亚历山大",
+   "亞歷山卓",
+   "代魯特",
+   "代鲁特",
+   "伊斯梅利亚",
+   "伊斯梅利亞",
+   "伊斯納",
+   "伊斯纳",
+   "十月六日城",
+   "吉萨",
+   "吉薩",
+   "坦塔",
+   "塞得港",
+   "塞本尼托斯",
+   "大迈哈莱",
+   "大邁哈萊",
+   "宰加济格",
+   "巴斯尤恩",
+   "开罗",
+   "斋月十日城",
+   "斋月市第十",
+   "新开罗",
+   "新開羅",
+   "曼苏拉",
+   "曼蘇拉",
+   "曼費盧特",
+   "曼费卢特",
+   "法尤姆",
+   "考姆翁布",
+   "舒卜拉海迈",
+   "舒卜拉海邁",
+   "舒鲁克",
+   "艾斯尤特",
+   "苏伊士",
+   "蘇伊士",
+   "赫勒万",
+   "赫樂萬",
+   "达曼胡尔",
+   "達曼胡爾",
+   "開羅",
+   "阿斯旺"
+  ],
+  "zu": [
+   "10th of Ramadan",
+   "6th of October",
+   "Alexandria, Gibhithe",
+   "Aswan",
+   "Asyut",
+   "Basyoun",
+   "Dairut",
+   "Damanhur",
+   "El Mahalla El Kubra",
+   "El Shorouk",
+   "Esna, Gibhithe",
+   "Faiyum",
+   "Giza",
+   "Ismailia",
+   "Kom Ombo",
+   "Manfalut",
+   "Mansoura, Gibhithe",
+   "New Cairo",
+   "Port Said",
+   "Samannud",
+   "Shibin El Qanater",
+   "Shubra El Kheima",
+   "Sinnuris",
+   "Suez",
+   "Talkha",
+   "Tanta",
+   "Zagazig",
+   "i-Cairo"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البرلمان المصري",
+   "البنك المركزي المصري",
+   "المحكمة الدستورية العليا المصرية",
+   "مجلس الوزراء المصري"
+  ],
+  "az": [
+   "Misir Ali Konstitusiya Məhkəməsi"
+  ],
+  "be": [
+   "Парламент Егіпта"
+  ],
+  "ca": [
+   "Banc Central d'Egipte",
+   "Parlament d'Egipte",
+   "Tribunal Suprem Constitucional",
+   "gabinet d'Egipte"
+  ],
+  "ckb": [
+   "ئەنجومەنی وەزیرانی میسر"
+  ],
+  "cs": [
+   "Parlament Egypta"
+  ],
+  "cy": [
+   "Llywodraeth yr Aifft"
+  ],
+  "de": [
+   "Central Bank of Egypt",
+   "Kabinett von Ägypten",
+   "Oberstes Verfassungsgericht Ägyptens",
+   "Parlament Ägyptens"
+  ],
+  "el": [
+   "Κεντρική Τράπεζα της Αιγύπτου",
+   "Υπουργικό Συμβούλιο της Αιγύπτου"
+  ],
+  "en": [
+   "Cabinet of Egypt",
+   "Central Bank of Egypt",
+   "Parliament of Egypt",
+   "Supreme Constitutional Court of Egypt"
+  ],
+  "eo": [
+   "Centra Banko de Egiptio",
+   "Kortumo Konstitucia Supra de Egiptio",
+   "Parlamento de Egiptio",
+   "kabineto de Egiptio"
+  ],
+  "es": [
+   "Banco Central de Egipto",
+   "Parlamento de Egipto",
+   "gabinete de Egipto"
+  ],
+  "eu": [
+   "Egiptoko Konstituzio Auzitegi Gorena",
+   "Egiptoko Parlamentua"
+  ],
+  "fa": [
+   "بانک مرکزی مصر",
+   "مجلس نمایندگان مصر"
+  ],
+  "fi": [
+   "Egyptin parlamentti"
+  ],
+  "fr": [
+   "Banque centrale d'Égypte",
+   "Cour constitutionnelle suprême",
+   "Parlement de l'Égypte",
+   "gouvernement de l’Égypte"
+  ],
+  "ga": [
+   "Ard-Chúirt Bhunreachtúil na hÉigipte",
+   "Banc Ceannais na hÉigipte",
+   "Parlaimint na hÉigipte"
+  ],
+  "gl": [
+   "Banco Central de Exipto"
+  ],
+  "ha": [
+   "Babban Bankin Masar"
+  ],
+  "he": [
+   "בית המשפט החוקתי העליון של מצרים",
+   "הבנק המרכזי של מצרים",
+   "הפרלמנט המצרי",
+   "ממשלת מצרים"
+  ],
+  "hi": [
+   "मिस्र का मंत्रिमंडल"
+  ],
+  "hy": [
+   "Եգիպտոսի խորհրդարան",
+   "Եգիպտոսի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Mesir",
+   "Kabinet Mesir",
+   "Mahkamah Konstitusi Agung Mesir",
+   "Parlemen Mesir"
+  ],
+  "ig": [
+   "Central Bank nke Egypt"
+  ],
+  "it": [
+   "Banca centrale d'Egitto",
+   "Parlamento egiziano",
+   "Suprema Corte Costituzionale dell'Egitto"
+  ],
+  "ja": [
+   "エジプトの内閣",
+   "エジプト中央銀行",
+   "エジプト議会",
+   "最高憲法裁判所"
+  ],
+  "ko": [
+   "이집트 의회",
+   "이집트 중앙은행"
+  ],
+  "lt": [
+   "Egipto Aukščiausiasis Teismas"
+  ],
+  "lv": [
+   "Ēģiptes Centrālā banka"
+  ],
+  "ms": [
+   "Bank Pusat Mesir"
+  ],
+  "nb": [
+   "Egypts sentralbank"
+  ],
+  "nl": [
+   "Central Bank of Egypt",
+   "Parlement van Egypte",
+   "Supreme Constitutional Court of Egypt"
+  ],
+  "pl": [
+   "Centralny Bank Egiptu",
+   "Parlament Egiptu"
+  ],
+  "pt": [
+   "Banco Central do Egito",
+   "Parlamento do Egito"
+  ],
+  "ro": [
+   "Banca Centrală a Egiptului"
+  ],
+  "ru": [
+   "Высший конституционный суд Египта",
+   "Кабинет Министров Египта",
+   "Парламент Египта",
+   "Центральный банк Египта"
+  ],
+  "sk": [
+   "Egyptská centrálna banka"
+  ],
+  "sl": [
+   "ministrski svet Egipta"
+  ],
+  "sr": [
+   "Централна банка Египта"
+  ],
+  "sv": [
+   "Egyptens parlament"
+  ],
+  "ta": [
+   "எகிப்து உச்ச நீதிமன்றம்"
+  ],
+  "tr": [
+   "Mısır Kabinesi",
+   "Mısır Merkez Bankası",
+   "Mısır Parlamentosu",
+   "Mısır Yüksek Anayasa Mahkemesi"
+  ],
+  "tt": [
+   "Мисыр министрлар кабинеты",
+   "Мисыр парламенты",
+   "Мисыр югары конституция мәхкәмәсе",
+   "Мисыр үзәк банкы"
+  ],
+  "uk": [
+   "Вищий конституційний суд Єгипту",
+   "Парламент Єгипту",
+   "Уряд Єгипту",
+   "Центральний банк Єгипту"
+  ],
+  "ur": [
+   "مصر کی اعلی آئینی عدالت",
+   "مصر کی کابینہ"
+  ],
+  "uz": [
+   "Misr Markaziy banki"
+  ],
+  "vi": [
+   "Quốc hội Ai Cập"
+  ],
+  "zh": [
+   "埃及中央銀行",
+   "埃及内阁",
+   "埃及最高憲法法院",
+   "埃及議會",
+   "埃及議院",
+   "埃及议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Abdel Fattah el-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "am": [
+   "አብደል ፋታህ አል ሲሲ"
+  ],
+  "ar": [
+   "عبد الفتاح السيسي",
+   "مصطفى مدبولي"
+  ],
+  "az": [
+   "Mustafa Mədbuli",
+   "Əbdülfəttah əs-Sisi"
+  ],
+  "be": [
+   "Абдул Фатах ас-Сісі"
+  ],
+  "bg": [
+   "Абдел Фатах Сиси"
+  ],
+  "bn": [
+   "আবদেল ফাত্তাহ আল-সিসি",
+   "মোস্তফা মাদবৌলী"
+  ],
+  "ca": [
+   "Abdelfatah al-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "ckb": [
+   "عەبدولفەتاح ئەلسیسی",
+   "مستەفا مەدبوولی"
+  ],
+  "cs": [
+   "Abd al-Fattáh as-Sísí",
+   "Mustafa Madbúlí"
+  ],
+  "da": [
+   "Abdul Fatah al-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "de": [
+   "Abd al-Fattah as-Sisi",
+   "Mustafa Madbuli"
+  ],
+  "el": [
+   "Αμπντούλ Φατάχ αλ Σίσι",
+   "Μουσταφά Μαντμπουλί"
+  ],
+  "en": [
+   "Abdel Fattah el-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "eo": [
+   "Abdel Fattah el-Sisi",
+   "Mustafa Madbuli"
+  ],
+  "es": [
+   "Abdul Fatah Khalil Al-Sisi",
+   "Mostafá Madbuli"
+  ],
+  "et": [
+   "Muşţafā Madbūlī",
+   "‘Abd al-Fattāḩ Khalīl as-Sīsī"
+  ],
+  "eu": [
+   "Abdel Fatah al-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "fa": [
+   "عبدالفتاح السیسی",
+   "مصطفی مدبولی"
+  ],
+  "fi": [
+   "Abdel Fattah al-Sisi",
+   "Mustafa Madbuli"
+  ],
+  "fr": [
+   "Abdel Fattah al-Sissi",
+   "Moustafa Madbouli"
+  ],
+  "ga": [
+   "Abdel Fattah el-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "gl": [
+   "Abdel Fatah al-Sisi",
+   "Mustafa Madbuli"
+  ],
+  "ha": [
+   "Abdul Fatah el-Sisi"
+  ],
+  "he": [
+   "מוסטפא מדבולי",
+   "עבד אל-פתאח א-סיסי"
+  ],
+  "hi": [
+   "अब्देल फतेह अल-सिसी",
+   "मोस्तफ़ा मदबूली"
+  ],
+  "hr": [
+   "Abdel Fatah al-Sisi"
+  ],
+  "hu": [
+   "Abd el-Fattáh esz-Szíszi"
+  ],
+  "hy": [
+   "Աբդել Ֆաթթահ Ալ-Սիսի",
+   "Մուստաֆա Մադբուլի"
+  ],
+  "id": [
+   "Abdul Fattah as-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "is": [
+   "Abd al-Fattah as-Sisi"
+  ],
+  "it": [
+   "Abd al-Fattah al-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "ja": [
+   "アブドルファッターフ・アッ＝シーシー",
+   "ムスタファ・マドブーリー"
+  ],
+  "ka": [
+   "აბდულ-ფათაჰ ალ-სისი"
+  ],
+  "ko": [
+   "무스타파 마드불리",
+   "압둘팟타흐 시시"
+  ],
+  "lb": [
+   "Abdel Fattah al-Sissi",
+   "Mustafa Madbuli"
+  ],
+  "lt": [
+   "Abdel Fattah el-Sisi"
+  ],
+  "lv": [
+   "Abdelfatāhs es Sīsī"
+  ],
+  "mk": [
+   "Абдел Фатах ел-Сиси"
+  ],
+  "ml": [
+   "അബ്ദൾ ഫത്ത അൽസിസി"
+  ],
+  "mr": [
+   "अब्देल फताह एल-सिसी"
+  ],
+  "ms": [
+   "Abdel Fattah al-Sisi"
+  ],
+  "nb": [
+   "Abdel Fattah al-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "ne": [
+   "अब्देल फतेह अल-सिसी",
+   "मुस्तफा मदबोली"
+  ],
+  "nl": [
+   "Abdel Fatah al-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "pa": [
+   "ਅਬਦਲ ਫਾਤਹ ਅਲ-ਸੀਸੀ"
+  ],
+  "pl": [
+   "Abd al-Fattah as-Sisi",
+   "Mustafa Madbuli"
+  ],
+  "ps": [
+   "عبدالفتاح السیسی"
+  ],
+  "pt": [
+   "Abdul Fatah Khalil Al-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "ro": [
+   "Abdel Fattah el-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "ru": [
+   "Абдель Фаттах Халиль ас-Сиси",
+   "Мустафа Мадбули"
+  ],
+  "sd": [
+   "عبد الفتاح السيسى"
+  ],
+  "sk": [
+   "Abd al-Fattáh as-Sísí"
+  ],
+  "sl": [
+   "Abd Al-Fattah Al-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "so": [
+   "Abdel Fattah el-Sisi"
+  ],
+  "sq": [
+   "Abd El-Fattah El-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "sr": [
+   "Абдел Фатах ел Сиси",
+   "Мустафа Мадбули"
+  ],
+  "sv": [
+   "Abdul Fatah al-Sisi",
+   "Moustafa Madbouly"
+  ],
+  "sw": [
+   "Abdel Fattah el-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "ta": [
+   "அப்துல் பத்தா அல்-சிசி"
+  ],
+  "tg": [
+   "Абдулфаттоҳ Сисӣ",
+   "Мустафо Мадбулӣ"
+  ],
+  "th": [
+   "อับดุลฟัตตาห์ อัสซีซี"
+  ],
+  "tl": [
+   "Abdel Fattah el-Sisi"
+  ],
+  "tr": [
+   "Abdülfettah Sisi",
+   "Mustafa Medbuli"
+  ],
+  "tt": [
+   "Габделфәттах әс-Сиси",
+   "Мостафа Мәдбули"
+  ],
+  "uk": [
+   "Абдель Фаттах Ас-Сісі",
+   "Мустафа Мадбулі"
+  ],
+  "ur": [
+   "عبدالفتح السیسی",
+   "مصطفی مدبولی"
+  ],
+  "uz": [
+   "Abdulfattoh as-Sisiy",
+   "Mustafo Madboʻliy"
+  ],
+  "vi": [
+   "Abdel Fattah el-Sisi",
+   "Mostafa Madbouly"
+  ],
+  "zh": [
+   "穆斯塔法·马德布利",
+   "阿卜杜勒-法塔赫·塞西"
+  ]
+ }
+}

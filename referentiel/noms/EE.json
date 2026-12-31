@@ -1,0 +1,2631 @@
+{
+ "code": "EE",
+ "fiche": "Q191",
+ "nom": {
+  "af": [
+   "Estland"
+  ],
+  "am": [
+   "ኤስቶኒያ"
+  ],
+  "ar": [
+   "إستونيا"
+  ],
+  "ay": [
+   "Istuña"
+  ],
+  "az": [
+   "Estoniya"
+  ],
+  "be": [
+   "Эстонія"
+  ],
+  "bg": [
+   "Естония"
+  ],
+  "bn": [
+   "এস্তোনিয়া"
+  ],
+  "bo": [
+   "ཨིསུ་ཊོ་ནིཡ།"
+  ],
+  "bs": [
+   "Estonija"
+  ],
+  "ca": [
+   "Estònia"
+  ],
+  "ckb": [
+   "ئیستۆنیا"
+  ],
+  "cs": [
+   "Estonsko"
+  ],
+  "cy": [
+   "Estonia"
+  ],
+  "da": [
+   "Estland"
+  ],
+  "de": [
+   "Estland"
+  ],
+  "dz": [
+   "ཨིསི་ཊོ་ནི་ཡ།"
+  ],
+  "el": [
+   "Εσθονία"
+  ],
+  "en": [
+   "Estonia"
+  ],
+  "eo": [
+   "Estonio"
+  ],
+  "es": [
+   "Estonia"
+  ],
+  "et": [
+   "Eesti"
+  ],
+  "eu": [
+   "Estonia"
+  ],
+  "fa": [
+   "استونی"
+  ],
+  "fi": [
+   "Viro"
+  ],
+  "fo": [
+   "Estland"
+  ],
+  "fr": [
+   "Estonie"
+  ],
+  "ga": [
+   "an Eastóin"
+  ],
+  "gl": [
+   "Estonia"
+  ],
+  "gn": [
+   "Etóña"
+  ],
+  "gu": [
+   "ઈસ્ટોનિયા"
+  ],
+  "ha": [
+   "Istoniya"
+  ],
+  "he": [
+   "אסטוניה"
+  ],
+  "hi": [
+   "एस्टोनिया"
+  ],
+  "hr": [
+   "Estonija"
+  ],
+  "ht": [
+   "Estoni"
+  ],
+  "hu": [
+   "Észtország"
+  ],
+  "hy": [
+   "Էստոնիա"
+  ],
+  "id": [
+   "Estonia"
+  ],
+  "ig": [
+   "Estoniya"
+  ],
+  "is": [
+   "Eistland"
+  ],
+  "it": [
+   "Estonia"
+  ],
+  "ja": [
+   "エストニア"
+  ],
+  "ka": [
+   "ესტონეთი"
+  ],
+  "kk": [
+   "Эстония"
+  ],
+  "kl": [
+   "Estlandi"
+  ],
+  "km": [
+   "អេស្តូនី"
+  ],
+  "kn": [
+   "ಎಸ್ಟೊನಿಯ"
+  ],
+  "ko": [
+   "에스토니아"
+  ],
+  "ku": [
+   "Estonya"
+  ],
+  "ky": [
+   "Эстония"
+  ],
+  "lb": [
+   "Estland"
+  ],
+  "lo": [
+   "ປະເທດແອັດສະໂຕນີ"
+  ],
+  "lt": [
+   "Estija"
+  ],
+  "lv": [
+   "Igaunija"
+  ],
+  "mg": [
+   "Estonia"
+  ],
+  "mi": [
+   "Etonia"
+  ],
+  "mk": [
+   "Естонија"
+  ],
+  "ml": [
+   "എസ്റ്റോണിയ"
+  ],
+  "mn": [
+   "Эстон"
+  ],
+  "mr": [
+   "एस्टोनिया"
+  ],
+  "ms": [
+   "Estonia"
+  ],
+  "mt": [
+   "Estonja"
+  ],
+  "my": [
+   "အက်စ်တိုးနီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Estland"
+  ],
+  "ne": [
+   "इस्टोनिया"
+  ],
+  "nl": [
+   "Estland"
+  ],
+  "om": [
+   "Istooniyaa"
+  ],
+  "pa": [
+   "ਏਸਟੋਨੀਆ"
+  ],
+  "pl": [
+   "Estonia"
+  ],
+  "ps": [
+   "اېستونيا"
+  ],
+  "pt": [
+   "Estónia",
+   "Estônia"
+  ],
+  "qu": [
+   "Istunya"
+  ],
+  "ro": [
+   "Estonia"
+  ],
+  "ru": [
+   "Эстония"
+  ],
+  "rw": [
+   "Esitoniya"
+  ],
+  "sd": [
+   "اسٽونيا"
+  ],
+  "si": [
+   "එස්ටෝනියා"
+  ],
+  "sk": [
+   "Estónsko"
+  ],
+  "sl": [
+   "Estonija"
+  ],
+  "sm": [
+   "Esitonia"
+  ],
+  "sn": [
+   "Estonia"
+  ],
+  "so": [
+   "Estoniya"
+  ],
+  "sq": [
+   "Estonia"
+  ],
+  "sr": [
+   "Естонија"
+  ],
+  "st": [
+   "Estonia"
+  ],
+  "sv": [
+   "Estland"
+  ],
+  "sw": [
+   "Estonia"
+  ],
+  "ta": [
+   "எசுத்தோனியா"
+  ],
+  "te": [
+   "ఎస్టోనియా"
+  ],
+  "tg": [
+   "Эстония"
+  ],
+  "th": [
+   "ประเทศเอสโตเนีย"
+  ],
+  "tk": [
+   "Estoniýa"
+  ],
+  "tl": [
+   "Estonia"
+  ],
+  "to": [
+   "'Esitonia"
+  ],
+  "tr": [
+   "Estonya"
+  ],
+  "tt": [
+   "Эстония"
+  ],
+  "ug": [
+   "ئېستونىيە"
+  ],
+  "uk": [
+   "Естонія"
+  ],
+  "ur": [
+   "استونیا"
+  ],
+  "uz": [
+   "Estoniya"
+  ],
+  "vi": [
+   "Estonia"
+  ],
+  "xh": [
+   "Estoniya"
+  ],
+  "yo": [
+   "Estóníà"
+  ],
+  "zh": [
+   "愛沙尼亞",
+   "爱沙尼亚"
+  ],
+  "zu": [
+   "I-Estoniya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Republiek van Estland"
+  ],
+  "ar": [
+   "استونيا",
+   "جمهورية إستونيا"
+  ],
+  "bn": [
+   "এস্টোনিয়া গণরাজ্য"
+  ],
+  "ca": [
+   "República d'Estònia"
+  ],
+  "cs": [
+   "Estonská republika"
+  ],
+  "da": [
+   "Eesti Vabariik",
+   "Republikken Estland"
+  ],
+  "de": [
+   "Republik Estland"
+  ],
+  "en": [
+   "Eesti Vabariik",
+   "Estland",
+   "Republic of Estonia",
+   "ee"
+  ],
+  "eo": [
+   "Estonujo",
+   "Respubliko Estonio"
+  ],
+  "es": [
+   "República de Estonia"
+  ],
+  "et": [
+   "Eesti Vabariik",
+   "🇪🇪"
+  ],
+  "fi": [
+   "Viron tasavalta"
+  ],
+  "fr": [
+   "Esthonie",
+   "République d'Estonie",
+   "la République d'Estonie"
+  ],
+  "ga": [
+   "An Eastóin"
+  ],
+  "gn": [
+   "Estonia"
+  ],
+  "hi": [
+   "एस्टोनिया गणराज्य"
+  ],
+  "hu": [
+   "Észt Köztársaság"
+  ],
+  "id": [
+   "Republik Estonia"
+  ],
+  "ja": [
+   "エストニア共和国",
+   "エストラント"
+  ],
+  "ko": [
+   "에스토니아 공화국"
+  ],
+  "lo": [
+   "ສາທາລະນະລັດ ແອັດສະໂຕນີ"
+  ],
+  "lt": [
+   "Estijos Respublika"
+  ],
+  "ms": [
+   "Republik Estonia"
+  ],
+  "mt": [
+   "Repubblika tal-Estonja"
+  ],
+  "nb": [
+   "Republikken Estland"
+  ],
+  "nl": [
+   "Republiek Estland"
+  ],
+  "pl": [
+   "Republika Estonii",
+   "ee",
+   "🇪🇪"
+  ],
+  "pt": [
+   "Eesti Vabariik",
+   "Estonia",
+   "Estônia",
+   "República da Estónia",
+   "República da Estônia"
+  ],
+  "ro": [
+   "Eesti Vabariik",
+   "Republica Estonia"
+  ],
+  "ru": [
+   "Республика Эстония",
+   "Эстонская Республика",
+   "Ээсти"
+  ],
+  "sk": [
+   "Estónska republika"
+  ],
+  "sl": [
+   "Republika Estonija",
+   "ee",
+   "🇪🇪"
+  ],
+  "sv": [
+   "Republiken Estland"
+  ],
+  "th": [
+   "สาธารณรัฐเอสโตเนีย"
+  ],
+  "tl": [
+   "Estonya"
+  ],
+  "tr": [
+   "Estonya Cumhuriyeti",
+   "ee",
+   "🇪🇪"
+  ],
+  "vi": [
+   "Cộng hoà Estonia",
+   "Cộng hòa Estonia"
+  ],
+  "zh": [
+   "爱沙尼亚共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إستوني",
+   "إستونية",
+   "إستونيون"
+  ],
+  "bn": [
+   "এস্তোনীয়"
+  ],
+  "ca": [
+   "estoniana",
+   "estonià"
+  ],
+  "da": [
+   "ester",
+   "estlænder"
+  ],
+  "de": [
+   "Este",
+   "Esten",
+   "Estin",
+   "Estinnen",
+   "estnisch"
+  ],
+  "el": [
+   "Εσθονή",
+   "Εσθονοί",
+   "Εσθονός"
+  ],
+  "en": [
+   "Estonian"
+  ],
+  "et": [
+   "eestlased"
+  ],
+  "fi": [
+   "virolaiset"
+  ],
+  "fr": [
+   "Estonien",
+   "Estonienne"
+  ],
+  "ga": [
+   "Eastónach"
+  ],
+  "he": [
+   "אסטוני",
+   "אסטונית"
+  ],
+  "hu": [
+   "észt"
+  ],
+  "it": [
+   "estone",
+   "estoni"
+  ],
+  "lv": [
+   "igauņi"
+  ],
+  "nl": [
+   "Est"
+  ],
+  "pt": [
+   "estoniano",
+   "estônio"
+  ],
+  "ro": [
+   "estonian",
+   "estoniană",
+   "estonieni"
+  ],
+  "ru": [
+   "эстонец",
+   "эстонка",
+   "эстонки",
+   "эстонцы"
+  ],
+  "sl": [
+   "Estonec",
+   "Estonka"
+  ],
+  "uk": [
+   "естонець",
+   "естонка",
+   "естонці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Tallinn"
+  ],
+  "am": [
+   "ታሊን"
+  ],
+  "ar": [
+   "تالين"
+  ],
+  "ay": [
+   "Tallin"
+  ],
+  "az": [
+   "Tallin"
+  ],
+  "be": [
+   "Талін"
+  ],
+  "bg": [
+   "Талин"
+  ],
+  "bn": [
+   "তালিন"
+  ],
+  "bo": [
+   "ཏཱལ་་ལིན།"
+  ],
+  "bs": [
+   "Tallinn"
+  ],
+  "ca": [
+   "Tallinn"
+  ],
+  "ckb": [
+   "تاڵین"
+  ],
+  "cs": [
+   "Tallinn"
+  ],
+  "cy": [
+   "Tallinn"
+  ],
+  "da": [
+   "Tallinn"
+  ],
+  "de": [
+   "Tallinn"
+  ],
+  "el": [
+   "Τάλιν"
+  ],
+  "en": [
+   "Tallinn"
+  ],
+  "eo": [
+   "Talino"
+  ],
+  "es": [
+   "Tallin"
+  ],
+  "et": [
+   "Tallinn"
+  ],
+  "eu": [
+   "Tallinn"
+  ],
+  "fa": [
+   "تالین"
+  ],
+  "fi": [
+   "Tallinna"
+  ],
+  "fo": [
+   "Tallinn"
+  ],
+  "fr": [
+   "Tallinn"
+  ],
+  "ga": [
+   "Taillinn"
+  ],
+  "gl": [
+   "Talín"
+  ],
+  "gn": [
+   "Talin"
+  ],
+  "gu": [
+   "ટાલીન"
+  ],
+  "ha": [
+   "Tallinn"
+  ],
+  "he": [
+   "טאלין"
+  ],
+  "hi": [
+   "ताल्लिन"
+  ],
+  "hr": [
+   "Tallinn"
+  ],
+  "ht": [
+   "Talin"
+  ],
+  "hu": [
+   "Tallinn"
+  ],
+  "hy": [
+   "Տալլին"
+  ],
+  "id": [
+   "Tallinn"
+  ],
+  "ig": [
+   "Tallinn"
+  ],
+  "is": [
+   "Tallinn"
+  ],
+  "it": [
+   "Tallinn"
+  ],
+  "ja": [
+   "タリン"
+  ],
+  "ka": [
+   "ტალინი"
+  ],
+  "kk": [
+   "Таллин"
+  ],
+  "kl": [
+   "Tallinn"
+  ],
+  "kn": [
+   "ಟ್ಯಾಲಿನ್"
+  ],
+  "ko": [
+   "탈린"
+  ],
+  "ku": [
+   "Tallinn"
+  ],
+  "ky": [
+   "Таллин"
+  ],
+  "lb": [
+   "Tallinn"
+  ],
+  "lo": [
+   "ຕາລິນ"
+  ],
+  "lt": [
+   "Talinas"
+  ],
+  "lv": [
+   "Tallina"
+  ],
+  "mg": [
+   "Tallinn"
+  ],
+  "mi": [
+   "Tallinn"
+  ],
+  "mk": [
+   "Талин"
+  ],
+  "ml": [
+   "ടാലിൻ"
+  ],
+  "mn": [
+   "Таллин"
+  ],
+  "mr": [
+   "तालिन"
+  ],
+  "ms": [
+   "Tallinn"
+  ],
+  "mt": [
+   "Tallinn"
+  ],
+  "nb": [
+   "Tallinn"
+  ],
+  "ne": [
+   "ताल्लिन"
+  ],
+  "nl": [
+   "Tallinn"
+  ],
+  "pa": [
+   "ਤਾਲਿਨ"
+  ],
+  "pl": [
+   "Tallinn"
+  ],
+  "ps": [
+   "تالین"
+  ],
+  "pt": [
+   "Tallinn"
+  ],
+  "qu": [
+   "Tallinn"
+  ],
+  "ro": [
+   "Tallinn"
+  ],
+  "ru": [
+   "Таллин"
+  ],
+  "rw": [
+   "Tallinn"
+  ],
+  "sd": [
+   "تالن"
+  ],
+  "si": [
+   "ටලින්"
+  ],
+  "sk": [
+   "Tallinn"
+  ],
+  "sl": [
+   "Talin"
+  ],
+  "sn": [
+   "Tallinn"
+  ],
+  "sq": [
+   "Talini"
+  ],
+  "sr": [
+   "Талин"
+  ],
+  "st": [
+   "Tallinn"
+  ],
+  "sv": [
+   "Tallinn"
+  ],
+  "sw": [
+   "Tallinn"
+  ],
+  "ta": [
+   "தாலின்"
+  ],
+  "te": [
+   "టాల్లిన్"
+  ],
+  "tg": [
+   "Таллин"
+  ],
+  "th": [
+   "ทาลลินน์"
+  ],
+  "tk": [
+   "Tallin"
+  ],
+  "tl": [
+   "Tallinn"
+  ],
+  "to": [
+   "Talini"
+  ],
+  "tr": [
+   "Tallinn"
+  ],
+  "tt": [
+   "Таллинн"
+  ],
+  "ug": [
+   "تاللىن"
+  ],
+  "uk": [
+   "Таллінн"
+  ],
+  "ur": [
+   "ٹالن"
+  ],
+  "uz": [
+   "Tallinn"
+  ],
+  "vi": [
+   "Tallinn"
+  ],
+  "yo": [
+   "Tallinn"
+  ],
+  "zh": [
+   "塔林"
+  ],
+  "zu": [
+   "i-Tallinn"
+  ]
+ },
+ "region": {
+  "ar": [
+   "مقاطعة إيدا فيرو",
+   "مقاطعة بارنو",
+   "مقاطعة بولفا",
+   "مقاطعة تارتو",
+   "مقاطعة رابلا",
+   "مقاطعة سار",
+   "مقاطعة فالغا",
+   "مقاطعة فورو",
+   "مقاطعة فيلياندي",
+   "مقاطعة لانا",
+   "مقاطعة لين-فيرو",
+   "مقاطعة هاريو",
+   "مقاطعة هيو",
+   "مقاطعة يارفا",
+   "مقاطعة يوجيفا"
+  ],
+  "az": [
+   "Haryumaa",
+   "Hiyumаа",
+   "Lyaene-Virumaa",
+   "Lyaenеmаа",
+   "Pyarnumаа",
+   "Pılvаmаа",
+   "Raplamaa",
+   "Sааrеmаа",
+   "Tаrtumаа",
+   "Vilyandimаа",
+   "Vırumаа",
+   "Vаlqаmаа",
+   "Yarvamaa",
+   "Yıgеvаmаа",
+   "İdа-Virumаа"
+  ],
+  "be": [
+   "Павет Валга",
+   "Павет Выру",
+   "Павет Вільяндзі",
+   "Павет Йыгева",
+   "Павет Ляэнэ",
+   "Павет Ляэнэ-Віру",
+   "Павет Пылва",
+   "Павет Пярну",
+   "Павет Рапла",
+   "Павет Саарэ",
+   "Павет Хійу",
+   "Павет Ярва",
+   "Хар’юмаа",
+   "павет Іда-Віру",
+   "павет Тарту"
+  ],
+  "bg": [
+   "Валга",
+   "Вилянди",
+   "Въру",
+   "Ида-Виру",
+   "Йъгева",
+   "Ляяне",
+   "Ляяне-Виру",
+   "Пълва",
+   "Пярну",
+   "Рапла",
+   "Сааре",
+   "Тарту",
+   "Харю",
+   "Хииу",
+   "Ярва"
+  ],
+  "bn": [
+   "ইদা-ভিরু কাউন্টি",
+   "ওয়াগা কাউন্টি",
+   "জাভা কাউন্টি",
+   "জোগেভা",
+   "তার্তু কাউন্টি",
+   "পারনু কাউন্টি",
+   "পোল্ভা কাউন্টি",
+   "ভিলজান্ডি কাউন্টি",
+   "ভোঁরু কাউন্টি",
+   "রাপ্লা কাউন্টি",
+   "লাআন কাউন্টি",
+   "লাআনে-ভিরু কাউন্টি",
+   "সারে কাউন্টি",
+   "হার্জু কাউন্টি",
+   "হিউ কাউন্টি"
+  ],
+  "bs": [
+   "Okrug Harjumaa",
+   "Okrug Hiiumaa",
+   "Okrug Ida-Virumaa",
+   "Okrug Järvamaa",
+   "Okrug Jõgevamaa",
+   "Okrug Lääne-Virumaa",
+   "Okrug Läänemaa",
+   "Okrug Pärnumaa",
+   "Okrug Põlvamaa",
+   "Okrug Raplamaa",
+   "Okrug Saaremaa",
+   "Okrug Tartumaa",
+   "Okrug Valgamaa",
+   "Okrug Viljandimaa",
+   "Okrug Võrumaa"
+  ],
+  "ca": [
+   "Comtat de Harju",
+   "Comtat de Hiiu",
+   "Comtat de Saare",
+   "Comtat de Tartu",
+   "Comtat de Valga",
+   "Comtat de Võru",
+   "comtat d'Ida-Viru",
+   "comtat de Järva",
+   "comtat de Jõgeva",
+   "comtat de Lääne",
+   "comtat de Lääne-Viru",
+   "comtat de Pärnu",
+   "comtat de Põlva",
+   "comtat de Rapla",
+   "comtat de Viljandi"
+  ],
+  "cs": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "cy": [
+   "Sir Harju",
+   "Sir Hiiu",
+   "Sir Ida-Viru",
+   "Sir Järva",
+   "Sir Jõgeva",
+   "Sir Lääne",
+   "Sir Lääne-Viru",
+   "Sir Pärnu",
+   "Sir Põlva",
+   "Sir Rapla",
+   "Sir Saare",
+   "Sir Tartu",
+   "Sir Valga",
+   "Sir Viljandi",
+   "Sir Võru"
+  ],
+  "da": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "de": [
+   "Kreis",
+   "Kreis Harju",
+   "Kreis Ida-Viru",
+   "Kreis Järva",
+   "Kreis Jõgeva",
+   "Kreis Lääne",
+   "Kreis Lääne-Viru",
+   "Kreis Pärnu",
+   "Kreis Põlva",
+   "Kreis Rapla",
+   "Kreis Saare",
+   "Kreis Tartu",
+   "Kreis Valga",
+   "Kreis Viljandi",
+   "Kreis Võru"
+  ],
+  "el": [
+   "Επαρχία Ίντα-Βίρου",
+   "Επαρχία Βάλγκα",
+   "Επαρχία Βιλγιάντι",
+   "Επαρχία Βόρου",
+   "Επαρχία Γιέρβα",
+   "Επαρχία Γιογκέβα",
+   "Επαρχία Λέενε",
+   "Επαρχία Λέενε-Βίρου",
+   "Επαρχία Πάρνου",
+   "Επαρχία Πόλβα",
+   "Επαρχία Ράπλα",
+   "Επαρχία Σάαρε",
+   "Επαρχία Τάρτου",
+   "Επαρχία Χάργιου",
+   "Επαρχία Χιίου"
+  ],
+  "en": [
+   "Harju County",
+   "Hiiu County",
+   "Ida-Viru County",
+   "Järva County",
+   "Jõgeva County",
+   "Lääne County",
+   "Lääne-Viru County",
+   "Pärnu County",
+   "Põlva County",
+   "Rapla County",
+   "Saare County",
+   "Tartu County",
+   "Valga County",
+   "Viljandi County",
+   "Võru County"
+  ],
+  "eo": [
+   "Distrikto Ida-Viru",
+   "Harjumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "es": [
+   "Condado de Harju",
+   "Condado de Hiiu",
+   "Condado de Ida-Viru",
+   "Condado de Järva",
+   "Condado de Jõgeva",
+   "Condado de Lääne",
+   "Condado de Lääne-Viru",
+   "Condado de Pärnu",
+   "Condado de Põlva",
+   "Condado de Rapla",
+   "Condado de Saare",
+   "Condado de Tartu",
+   "Condado de Viljandi",
+   "Condado de Võru",
+   "condado de Valga"
+  ],
+  "et": [
+   "Harju maakond",
+   "Hiiu maakond",
+   "Ida-Viru maakond",
+   "Järva maakond",
+   "Jõgeva maakond",
+   "Lääne maakond",
+   "Lääne-Viru maakond",
+   "Pärnu maakond",
+   "Põlva maakond",
+   "Rapla maakond",
+   "Saare maakond",
+   "Tartu maakond",
+   "Valga maakond",
+   "Viljandi maakond",
+   "Võru maakond"
+  ],
+  "eu": [
+   "Harjuko konderria",
+   "Hiiu konderria",
+   "Ida-Viru konderria",
+   "Järvako konderria",
+   "Jõgevako konderria",
+   "Lääne-Viruko konderria",
+   "Lääneko konderria",
+   "Pärnu konderria",
+   "Põlvako konderria",
+   "Raplako konderria",
+   "Saareko konderria",
+   "Tartu konderria",
+   "Valgako konderria",
+   "Viljandiko konderria",
+   "Võruko konderria"
+  ],
+  "fa": [
+   "شهرستان ایدا-ویرو",
+   "شهرستان تارتو",
+   "شهرستان رپلا",
+   "شهرستان ساره",
+   "شهرستان لنه",
+   "شهرستان لنه-ویرو",
+   "شهرستان هاریو",
+   "شهرستان هیو",
+   "شهرستان والگا",
+   "شهرستان وورو",
+   "شهرستان ویلیاندی",
+   "شهرستان پارنو",
+   "شهرستان پولوا",
+   "شهرستان یاروا",
+   "شهرستان یوگوا"
+  ],
+  "fi": [
+   "Harjumaa",
+   "Hiidenmaa",
+   "Itä-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Länsi-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saarenmaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "fo": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "fr": [
+   "Harju",
+   "Hiiu",
+   "Järva",
+   "Jõgeva",
+   "Lääne",
+   "Pärnu",
+   "Põlva",
+   "Rapla",
+   "Saare",
+   "Tartu",
+   "Valga",
+   "Viljandi",
+   "Viru occidental",
+   "Viru oriental",
+   "Võru"
+  ],
+  "ga": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Virumaa Thiar",
+   "Virumaa Thoir",
+   "Võrumaa"
+  ],
+  "gl": [
+   "Condado de Harju",
+   "Condado de Hiiu",
+   "Condado de Ida-Viru",
+   "Condado de Järva",
+   "Condado de Jõgeva",
+   "Condado de Lääne",
+   "Condado de Lääne-Viru",
+   "Condado de Pärnu",
+   "Condado de Põlva",
+   "Condado de Rapla",
+   "Condado de Saare",
+   "Condado de Tartu",
+   "Condado de Valga",
+   "Condado de Viljandi",
+   "Condado de Võru"
+  ],
+  "gn": [
+   "Výru Konderenda"
+  ],
+  "gu": [
+   "ઇદા-વીરુ કાઉન્ટી",
+   "જાર્વા કાઉન્ટી",
+   "જોજેવા કાઉન્ટી",
+   "ટાર્ટુ કાઉન્ટી",
+   "પરનુ કાઉન્ટી",
+   "પોલવા કાઉન્ટી",
+   "રેપલ કાઉન્ટી",
+   "લાન કાઉન્ટી",
+   "લાને-વીરુ કાઉન્ટી",
+   "વાલ્ગા કાઉન્ટી",
+   "વિલ્જાન્ડી કાઉન્ટી",
+   "વોરુ કાઉન્ટી",
+   "હાર્જુ કાઉન્ટી",
+   "હીઉ કાઉન્ટી"
+  ],
+  "he": [
+   "אידה-וירו",
+   "האריו",
+   "היו",
+   "יארבה",
+   "לאנה",
+   "לאנה-וירו",
+   "מחוז וורו",
+   "מחוז ויליאנדי",
+   "מחוז ולגה",
+   "מחוז טרטו",
+   "מחוז ייגבה",
+   "מחוז סארה",
+   "מחוז פילבה",
+   "מחוז פרנו",
+   "ראפלה"
+  ],
+  "hi": [
+   "इदा-विरु प्रांत",
+   "तार्तू प्रांत",
+   "पैर्नू प्रांत",
+   "पोलवा प्रांत",
+   "यैर्वा प्रांत",
+   "योगेवा प्रांत",
+   "रापला प्रांत",
+   "लैने प्रांत",
+   "लैने-विरु प्रांत",
+   "वाल्गा प्रांत",
+   "विल्यांदी प्रांत",
+   "वोरू प्रांत",
+   "सारे प्रांत",
+   "हार्यू प्रांत",
+   "हीऊ प्रांत"
+  ],
+  "hr": [
+   "Okrug Harjumaa",
+   "Okrug Hiiumaa",
+   "Okrug Ida-Virumaa",
+   "Okrug Järvamaa",
+   "Okrug Jõgevamaa",
+   "Okrug Lääne-Virumaa",
+   "Okrug Läänemaa",
+   "Okrug Pärnumaa",
+   "Okrug Põlvamaa",
+   "Okrug Raplamaa",
+   "Okrug Saaremaa",
+   "Okrug Tartumaa",
+   "Okrug Valgamaa",
+   "Okrug Viljandimaa",
+   "Okrug Võrumaa"
+  ],
+  "hu": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "hy": [
+   "Իդա-Վիրումաա",
+   "Լյաենե-Վիրումաա",
+   "Լյաենեմաա",
+   "Հարյումաա",
+   "Հիյումաա",
+   "Յարվամաա",
+   "Յիգևամաա",
+   "Պիլվամաա",
+   "Պյարնումաա",
+   "Ռապլամաա",
+   "Սաարեմաա",
+   "Վալգամաա",
+   "Վիլյանդիմաա",
+   "Վիրումաա",
+   "Տարտումաա"
+  ],
+  "id": [
+   "County Harju",
+   "County Hiiu",
+   "County Ida-Viru",
+   "County Järva",
+   "County Jõgeva",
+   "County Lääne",
+   "County Lääne-Viru",
+   "County Pärnu",
+   "County Põlva",
+   "County Rapla",
+   "County Saare",
+   "County Tartu",
+   "County Valga",
+   "County Viljandi",
+   "County Võru"
+  ],
+  "it": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "ja": [
+   "イェルヴァ県",
+   "イダ＝ヴィル県",
+   "サーレ県",
+   "タルトゥ県",
+   "ハリュ県",
+   "ヒーウ県",
+   "ペルヌ県",
+   "ポルヴァ県",
+   "ヨゲヴァ県",
+   "ラプラ県",
+   "レーネ県",
+   "レーネ＝ヴィル県",
+   "ヴァルガ県",
+   "ヴィリャンディ県",
+   "ヴォル県"
+  ],
+  "ka": [
+   "ვალგამაა",
+   "ვილიანდიმაა",
+   "ვირუმაა",
+   "იარვამაა",
+   "იდა-ვირუმაა",
+   "იიგევამაა",
+   "ლიაენე-ვირუმაა",
+   "ლიაენემაა",
+   "პიარნუმაა",
+   "პილვამაა",
+   "რაპლამაა",
+   "საარემაა",
+   "ტარტუმაა",
+   "ჰარიუმაა",
+   "ჰიიუმაა"
+  ],
+  "kk": [
+   "Вильяндимаа",
+   "Тартумаа"
+  ],
+  "kn": [
+   "ಇಡಾ-ವೀರು ಕೌಂಟಿ",
+   "ಕೌಂಟಿ ಕೌಂಟಿ",
+   "ಜಾರ್ವಾ ಕೌಂಟಿ",
+   "ಜೊಗ್ವಾ ಕೌಂಟಿ",
+   "ಟಾರ್ಟು ಕೌಂಟಿ",
+   "ಪರ್ನು ಕೌಂಟಿ",
+   "ಪೊಲ್ವಾ ಕೌಂಟಿ",
+   "ರಾಪ್ಲಾ ಕೌಂಟಿ",
+   "ಲಾನ್ ಕೌಂಟಿ",
+   "ಲಾನ್-ವಿರು ಕೌಂಟಿ",
+   "ವಿಲ್ಜಂಡಿ ಕೌಂಟಿ",
+   "ವ್ಯಾಲ್ಗಾ ಕೌಂಟಿ",
+   "ಹರ್ಜು ಕೌಂಟಿ",
+   "ಹೈಯು ಕೌಂಟಿ"
+  ],
+  "ko": [
+   "라플라주",
+   "래네비루주",
+   "래네주",
+   "발가주",
+   "버루주",
+   "빌리안디주",
+   "사레주",
+   "얘르바주",
+   "여게바주",
+   "이다비루주",
+   "타르투주",
+   "패르누주",
+   "펄바주",
+   "하리우주",
+   "히우주"
+  ],
+  "lb": [
+   "Harju",
+   "Hiiu",
+   "Ida-Viru",
+   "Järva",
+   "Jõgeva",
+   "Lääne",
+   "Lääne-Viru",
+   "Pärnu",
+   "Põlva",
+   "Rapla",
+   "Saare",
+   "Tartu",
+   "Valga",
+   "Viljandi",
+   "Võru"
+  ],
+  "lt": [
+   "Harju apskritis",
+   "Hyju apskritis",
+   "Jegevos apskritis",
+   "Jervos apskritis",
+   "Lenės apskritis",
+   "Pelvos apskritis",
+   "Pernu apskritis",
+   "Raplos apskritis",
+   "Rytų Viru apskritis",
+   "Sarės apskritis",
+   "Tartu apskritis",
+   "Vakarų Viru apskritis",
+   "Valgos apskritis",
+   "Veru apskritis",
+   "Viljandžio apskritis"
+  ],
+  "lv": [
+   "Austrumviru apriņķis",
+   "Harju apriņķis",
+   "Hījumā apriņķis",
+   "Jegevas apriņķis",
+   "Jervas apriņķis",
+   "Lēnes apriņķis",
+   "Pelvas apriņķis",
+   "Pērnavas apriņķis",
+   "Raplas apriņķis",
+   "Rietumviru apriņķis",
+   "Sāremā apriņķis",
+   "Tartu apriņķis",
+   "Valgas apriņķis",
+   "Veru apriņķis",
+   "Viljandi apriņķis"
+  ],
+  "mk": [
+   "Јерва",
+   "Јигева",
+   "Валга",
+   "Вилјанди",
+   "Виру",
+   "Ида-Виру",
+   "Лене",
+   "Лене-Виру",
+   "Перну",
+   "Пилва",
+   "Рапла",
+   "Саре",
+   "Тарту",
+   "Харју",
+   "Хују"
+  ],
+  "mr": [
+   "आयडा-वीरू काउंटी",
+   "जोएव्वा काउंटी",
+   "ज्वाला काउंटी",
+   "टार्टू काउंटी",
+   "परनु काउंटी",
+   "पोलाव्ह काउंटी",
+   "रॅपल काउंटी",
+   "लोन काउंटी",
+   "लोन-विरु काउंटी",
+   "वाल्गा काउंटी",
+   "विलजानंदी काउंटी",
+   "वोरु काउंटी",
+   "हरजू काउंटी",
+   "हायियू काउंटी"
+  ],
+  "ms": [
+   "County Harju",
+   "County Hiiu",
+   "County Ida-Viru",
+   "County Järva",
+   "County Jõgeva",
+   "County Lääne",
+   "County Lääne-Viru",
+   "County Pärnu",
+   "County Põlva",
+   "County Rapla",
+   "County Saare",
+   "County Tartu",
+   "County Valga",
+   "County Viljandi",
+   "County Võru"
+  ],
+  "mt": [
+   "Kontea ta' Harju"
+  ],
+  "nb": [
+   "Harju",
+   "Hiiu",
+   "Ida-Viru",
+   "Järva",
+   "Jõgeva",
+   "Lääne",
+   "Lääne-Viru",
+   "Pärnu",
+   "Põlva",
+   "Rapla",
+   "Saare",
+   "Tartu",
+   "Valga",
+   "Viljandi",
+   "Võru"
+  ],
+  "nl": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "pl": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Saaremaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "ps": [
+   "ایدا"
+  ],
+  "pt": [
+   "Harjumaa",
+   "Hiiumaa",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnumaa",
+   "Põlvamaa",
+   "Raplamaa",
+   "Tartumaa",
+   "Valgamaa",
+   "Viljandimaa",
+   "Võrumaa"
+  ],
+  "ro": [
+   "comitatul Harju",
+   "comitatul Hiiu",
+   "comitatul Ida-Viru",
+   "comitatul Järva",
+   "comitatul Jõgeva",
+   "comitatul Lääne",
+   "comitatul Lääne-Viru",
+   "comitatul Pärnu",
+   "comitatul Põlva",
+   "comitatul Rapla",
+   "comitatul Saare",
+   "comitatul Tartu",
+   "comitatul Valga",
+   "comitatul Viljandi",
+   "comitatul Võru"
+  ],
+  "ru": [
+   "Валгамаа",
+   "Вильяндимаа",
+   "Вырумаа",
+   "Ида-Вирумаа",
+   "Йыгевамаа",
+   "Ляэне-Вирумаа",
+   "Ляэнемаа",
+   "Пылвамаа",
+   "Пярнумаа",
+   "Рапламаа",
+   "Сааремаа",
+   "Тартумаа",
+   "Харьюмаа",
+   "Хийумаа",
+   "Ярвамаа"
+  ],
+  "si": [
+   "ඉඩා-විරු ප්‍රාන්තය",
+   "ජාවා ප්‍රාන්තය",
+   "ජෝගේවා ප්‍රාන්තය",
+   "ටර්ටු ප්‍රාන්තය",
+   "පාමු ප්‍රාන්තය",
+   "පෝල්වා ප්‍රාන්තය",
+   "රප්ලා ප්‍රාන්තය",
+   "ලානේ -විරූ කලාපය",
+   "ලානේ ප්‍රාන්තය",
+   "වල්ගා ප්‍රාන්තය",
+   "විල්ජන්ඩි ප්‍රාන්තය",
+   "වෝරු ප්‍රාන්තය",
+   "හර්ජු ප්‍රාන්තය",
+   "හියු ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Harju maakond"
+  ],
+  "sl": [
+   "Harju maakond",
+   "Lääne-Viru maakond",
+   "Okrožje Hiiu",
+   "Okrožje Pärnu",
+   "Okrožje Võru",
+   "Põlva maakond",
+   "Tartu maakond",
+   "Valga maakond",
+   "Viljandi"
+  ],
+  "sq": [
+   "Qarku Ida-Viru"
+  ],
+  "sr": [
+   "Јигева",
+   "Љаене-Виру",
+   "Валга",
+   "Виру",
+   "Виљанди",
+   "Ида-Виру",
+   "Ланема",
+   "Парнума",
+   "Пилва",
+   "Рапла",
+   "Саре",
+   "Тарту",
+   "Харва",
+   "Харју",
+   "Хију"
+  ],
+  "sv": [
+   "Harjumaa",
+   "Hiiu län",
+   "Ida-Virumaa",
+   "Järvamaa",
+   "Jõgevamaa",
+   "Lääne-Virumaa",
+   "Läänemaa",
+   "Pärnu län",
+   "Põlva län",
+   "Rapla län",
+   "Saare län",
+   "Tartumaa",
+   "Valga län",
+   "Viljandi län",
+   "Võru län"
+  ],
+  "ta": [
+   "அர்ஜு கவுண்டி",
+   "ஐடா -விறு கவுண்டி",
+   "ஜெர்வா கவுண்டி",
+   "ஜோகேவா கவுண்டி",
+   "டார்டு கவுண்டி",
+   "பார்னு கவுண்டி",
+   "போல்வா கவுண்டி",
+   "ராப்லா கவுண்டி",
+   "லானே கவுண்டி",
+   "ளானே -விறு கவுண்டி",
+   "வாகா கவுண்டி",
+   "விலஜாண்டி கவுண்டி",
+   "வொரு கவுண்டி",
+   "ஹியு கவுண்டி"
+  ],
+  "te": [
+   "ఇడా-వీరు కౌంటీ",
+   "జార్వా కౌంటీ",
+   "జోగేవా కౌంటీ",
+   "టార్టు కౌంటీ",
+   "పార్ను కౌంటీ",
+   "పోల్వా కౌంటీ",
+   "రాప్లా కౌంటీ",
+   "లానె కౌంటీ",
+   "లానే-వీరు కౌంటీ",
+   "వాాల్గా కౌంటీ",
+   "విల్జండి కౌంటీ",
+   "వోరు కౌంటీ",
+   "హయూ కౌంటీ",
+   "హార్జు కౌంటీ"
+  ],
+  "th": [
+   "มณฑลตาร์ตู",
+   "มณฑลแยร์วา",
+   "ลาพรา คันทรี่",
+   "วัลก้า คันทรี่",
+   "วิลจันดี",
+   "ฮาร์ยู",
+   "ฮียู คันทรี่",
+   "เขตลานวิรุน",
+   "เทศมณฑลโวรู",
+   "เมืองลาเน",
+   "เมืองแปร์นู",
+   "โจเกวา",
+   "โพลวา",
+   "ไอดา วิรู"
+  ],
+  "tr": [
+   "Harju ili",
+   "Hiiu ili",
+   "Ida-Viru ili",
+   "Järva ili",
+   "Jõgeva ili",
+   "Lääne ili",
+   "Lääne-Viru ili",
+   "Pärnu ili",
+   "Põlva ili",
+   "Rapla ili",
+   "Saare ili",
+   "Tartu ili",
+   "Valga ili",
+   "Viljandi ili",
+   "Võru ili"
+  ],
+  "tt": [
+   "Егевамаа",
+   "Пылвамаа"
+  ],
+  "uk": [
+   "Іда-Вірумаа",
+   "Валгамаа",
+   "Вирумаа",
+   "Вільяндімаа",
+   "Гар'юмаа",
+   "Гіюмаа",
+   "Йигевамаа",
+   "Ляене-Вірумаа",
+   "Ляенемаа",
+   "Пилвамаа",
+   "Пярнумаа",
+   "Рапламаа",
+   "Сааремаа",
+   "Тартумаа",
+   "Ярвамаа"
+  ],
+  "ur": [
+   "ایدا-ویرو کاؤنٹی",
+   "تارتو کاؤنٹی",
+   "جاروا کاؤنٹی",
+   "رپلا کاؤنٹی",
+   "سارے کاؤنٹی",
+   "لانی کاؤنٹی",
+   "لانی-ویرو کاؤنٹی",
+   "والگا کاؤنٹی",
+   "وورو کاؤنٹی",
+   "ویلیاندی کاؤنٹی",
+   "پارنو کاؤنٹی",
+   "پولوا کاؤنٹی",
+   "ہاریو کاؤنٹی",
+   "ہییو کاؤنٹی",
+   "یوگاوا کاؤنٹی"
+  ],
+  "uz": [
+   "Pärnu tumani"
+  ],
+  "vi": [
+   "Harju",
+   "Hiiu",
+   "Ida-Viru",
+   "Järva",
+   "Jõgeva",
+   "Lääne",
+   "Lääne-Viru",
+   "Pärnu",
+   "Põlva",
+   "Rapla",
+   "Saare",
+   "Tartu",
+   "Valga",
+   "Viljandi",
+   "Võru"
+  ],
+  "zh": [
+   "东维鲁县",
+   "哈尔尤县",
+   "哈爾尤縣",
+   "塔尔图县",
+   "塔爾圖縣",
+   "希乌县",
+   "希烏縣",
+   "拉普拉县",
+   "拉普拉縣",
+   "東維魯縣",
+   "沃魯縣",
+   "沃鲁县",
+   "派尔努县",
+   "派爾努縣",
+   "珀尔瓦县",
+   "珀爾瓦縣",
+   "瓦尔加县",
+   "瓦爾加縣",
+   "約蓋瓦縣",
+   "維爾揚迪縣",
+   "约盖瓦县",
+   "维尔扬迪县",
+   "耶尔瓦县",
+   "耶爾瓦縣",
+   "莱内县",
+   "萊內縣",
+   "萨雷县",
+   "薩雷縣",
+   "西維魯縣",
+   "西维鲁县"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Tallinn"
+  ],
+  "am": [
+   "ታሊን"
+  ],
+  "ar": [
+   "تالين"
+  ],
+  "ay": [
+   "Tallin"
+  ],
+  "az": [
+   "Tallin"
+  ],
+  "be": [
+   "Талін"
+  ],
+  "bg": [
+   "Талин"
+  ],
+  "bn": [
+   "তালিন"
+  ],
+  "bo": [
+   "ཏཱལ་་ལིན།"
+  ],
+  "bs": [
+   "Tallinn"
+  ],
+  "ca": [
+   "Tallinn"
+  ],
+  "ckb": [
+   "تاڵین"
+  ],
+  "cs": [
+   "Tallinn"
+  ],
+  "cy": [
+   "Tallinn"
+  ],
+  "da": [
+   "Tallinn"
+  ],
+  "de": [
+   "Tallinn"
+  ],
+  "el": [
+   "Τάλιν"
+  ],
+  "en": [
+   "Tallinn"
+  ],
+  "eo": [
+   "Talino"
+  ],
+  "es": [
+   "Tallin"
+  ],
+  "et": [
+   "Tallinn"
+  ],
+  "eu": [
+   "Tallinn"
+  ],
+  "fa": [
+   "تالین"
+  ],
+  "fi": [
+   "Tallinna"
+  ],
+  "fo": [
+   "Tallinn"
+  ],
+  "fr": [
+   "Tallinn"
+  ],
+  "ga": [
+   "Taillinn"
+  ],
+  "gl": [
+   "Talín"
+  ],
+  "gn": [
+   "Talin"
+  ],
+  "gu": [
+   "ટાલીન"
+  ],
+  "ha": [
+   "Tallinn"
+  ],
+  "he": [
+   "טאלין"
+  ],
+  "hi": [
+   "ताल्लिन"
+  ],
+  "hr": [
+   "Tallinn"
+  ],
+  "ht": [
+   "Talin"
+  ],
+  "hu": [
+   "Tallinn"
+  ],
+  "hy": [
+   "Տալլին"
+  ],
+  "id": [
+   "Tallinn"
+  ],
+  "ig": [
+   "Tallinn"
+  ],
+  "is": [
+   "Tallinn"
+  ],
+  "it": [
+   "Tallinn"
+  ],
+  "ja": [
+   "タリン"
+  ],
+  "ka": [
+   "ტალინი"
+  ],
+  "kk": [
+   "Таллин"
+  ],
+  "kl": [
+   "Tallinn"
+  ],
+  "kn": [
+   "ಟ್ಯಾಲಿನ್"
+  ],
+  "ko": [
+   "탈린"
+  ],
+  "ku": [
+   "Tallinn"
+  ],
+  "ky": [
+   "Таллин"
+  ],
+  "lb": [
+   "Tallinn"
+  ],
+  "lo": [
+   "ຕາລິນ"
+  ],
+  "lt": [
+   "Talinas"
+  ],
+  "lv": [
+   "Tallina"
+  ],
+  "mg": [
+   "Tallinn"
+  ],
+  "mi": [
+   "Tallinn"
+  ],
+  "mk": [
+   "Талин"
+  ],
+  "ml": [
+   "ടാലിൻ"
+  ],
+  "mn": [
+   "Таллин"
+  ],
+  "mr": [
+   "तालिन"
+  ],
+  "ms": [
+   "Tallinn"
+  ],
+  "mt": [
+   "Tallinn"
+  ],
+  "nb": [
+   "Tallinn"
+  ],
+  "ne": [
+   "ताल्लिन"
+  ],
+  "nl": [
+   "Tallinn"
+  ],
+  "pa": [
+   "ਤਾਲਿਨ"
+  ],
+  "pl": [
+   "Tallinn"
+  ],
+  "ps": [
+   "تالین"
+  ],
+  "pt": [
+   "Tallinn"
+  ],
+  "qu": [
+   "Tallinn"
+  ],
+  "ro": [
+   "Tallinn"
+  ],
+  "ru": [
+   "Таллин"
+  ],
+  "rw": [
+   "Tallinn"
+  ],
+  "sd": [
+   "تالن"
+  ],
+  "si": [
+   "ටලින්"
+  ],
+  "sk": [
+   "Tallinn"
+  ],
+  "sl": [
+   "Talin"
+  ],
+  "sn": [
+   "Tallinn"
+  ],
+  "sq": [
+   "Talini"
+  ],
+  "sr": [
+   "Талин"
+  ],
+  "st": [
+   "Tallinn"
+  ],
+  "sv": [
+   "Tallinn"
+  ],
+  "sw": [
+   "Tallinn"
+  ],
+  "ta": [
+   "தாலின்"
+  ],
+  "te": [
+   "టాల్లిన్"
+  ],
+  "tg": [
+   "Таллин"
+  ],
+  "th": [
+   "ทาลลินน์"
+  ],
+  "tk": [
+   "Tallin"
+  ],
+  "tl": [
+   "Tallinn"
+  ],
+  "to": [
+   "Talini"
+  ],
+  "tr": [
+   "Tallinn"
+  ],
+  "tt": [
+   "Таллинн"
+  ],
+  "ug": [
+   "تاللىن"
+  ],
+  "uk": [
+   "Таллінн"
+  ],
+  "ur": [
+   "ٹالن"
+  ],
+  "uz": [
+   "Tallinn"
+  ],
+  "vi": [
+   "Tallinn"
+  ],
+  "yo": [
+   "Tallinn"
+  ],
+  "zh": [
+   "塔林"
+  ],
+  "zu": [
+   "i-Tallinn"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "بنك إستونيا",
+   "حكومة إستونيا",
+   "ريجيكوغو"
+  ],
+  "az": [
+   "Estoniya Mərkəzi Bankı",
+   "Estoniya hökuməti",
+   "Riygikoqu"
+  ],
+  "be": [
+   "Банк Эстоніі",
+   "Вярхоўны Суд Эстонскай Рэспублікі",
+   "Рыйгікогу",
+   "Урад Эстоніі"
+  ],
+  "bg": [
+   "Рийгиког"
+  ],
+  "bs": [
+   "Banka Estonije",
+   "Vlada Estonije"
+  ],
+  "ca": [
+   "Banc d'Estònia",
+   "Govern de la República d'Estònia",
+   "Riigikogu",
+   "Tribunal Suprem d'Estònia"
+  ],
+  "cs": [
+   "Eesti Pank",
+   "Nejvyšší soud Estonska",
+   "Riigikogu",
+   "estonská vláda"
+  ],
+  "cy": [
+   "Llywodraeth Gweriniaeth Estonia"
+  ],
+  "da": [
+   "Estlands bank",
+   "Estlands regering",
+   "Riigikogu"
+  ],
+  "de": [
+   "Eesti Pank",
+   "Regierung der Republik Estland",
+   "Riigikogu",
+   "Riigikohus"
+  ],
+  "el": [
+   "Ανώτατο Δικαστήριο της Εσθονίας",
+   "Κυβέρνηση της Εσθονίας",
+   "Τράπεζα της Εσθονίας",
+   "κοινοβούλιο της Εσθονίας"
+  ],
+  "en": [
+   "Bank of Estonia",
+   "Government of Estonia",
+   "Riigikogu",
+   "Supreme Court of Estonia"
+  ],
+  "eo": [
+   "Banko de Estonio",
+   "Parlamento de Estonio",
+   "Registaro de Respubliko Estonio"
+  ],
+  "es": [
+   "Banco de Estonia",
+   "Corte Suprema de Estonia",
+   "Gobierno de Estonia",
+   "Riigikogu"
+  ],
+  "et": [
+   "Eesti Pank",
+   "Eesti valitsus",
+   "Riigikogu",
+   "Riigikohus"
+  ],
+  "eu": [
+   "Estoniako Auzitegi Gorena",
+   "Estoniako Bankua",
+   "Estoniako Gobernua",
+   "Riigikogu"
+  ],
+  "fa": [
+   "بانک استونی",
+   "دولت استونی",
+   "دیوان عالی استونی",
+   "مجلس استونی"
+  ],
+  "fi": [
+   "Eesti Pank",
+   "Riigikogu",
+   "Viron hallitus",
+   "Viron korkein oikeus"
+  ],
+  "fr": [
+   "Cour d'État d'Estonie",
+   "Riigikogu",
+   "banque d'Estonie",
+   "gouvernement de l'Estonie"
+  ],
+  "ga": [
+   "Banc na hEastóine",
+   "Cúirt Uachtarach na hEastóine",
+   "Rialtas na hEastóine"
+  ],
+  "gl": [
+   "Corte Suprema de Estonia",
+   "Goberno de Estonia",
+   "Riigikogu"
+  ],
+  "he": [
+   "בנק אסטוניה",
+   "הפרלמנט של אסטוניה",
+   "ממשלת אסטוניה"
+  ],
+  "hr": [
+   "Riigikogu"
+  ],
+  "hu": [
+   "Eesti Pank",
+   "Riigikogu",
+   "Észtország kormánya"
+  ],
+  "hy": [
+   "Էստոնիայի բանկ",
+   "Էստոնիայի կառավարություն",
+   "Ռիյգիկոգու"
+  ],
+  "id": [
+   "Bank Estonia",
+   "Riigikogu"
+  ],
+  "it": [
+   "Banca d'Estonia",
+   "Governo dell’Estonia",
+   "Riigikogu"
+  ],
+  "ja": [
+   "エストニア政府",
+   "エストニア最高裁判所",
+   "エストニア銀行",
+   "リーギコグ"
+  ],
+  "ka": [
+   "ესტონეთის ბანკი",
+   "ესტონეთის უზენაესი სასამართლო",
+   "რიიგიკოგუ"
+  ],
+  "ko": [
+   "리기코구",
+   "에스토니아 은행"
+  ],
+  "lt": [
+   "Estijos bankas",
+   "Riigikogu"
+  ],
+  "lv": [
+   "Igaunijas Banka",
+   "Igaunijas valdība",
+   "Rīgikogu"
+  ],
+  "mn": [
+   "Рийгикогу"
+  ],
+  "ms": [
+   "Bank Estonia",
+   "Riigikogu"
+  ],
+  "mt": [
+   "Riigikogu"
+  ],
+  "nb": [
+   "Estlands bank",
+   "Estlands høyesterett",
+   "Estlands regjering",
+   "Riigikogu"
+  ],
+  "nl": [
+   "Bank van Estland",
+   "Riigikogu"
+  ],
+  "pl": [
+   "Bank Estonii",
+   "Rząd Estonii",
+   "Sąd Najwyższy Estonii",
+   "Zgromadzenie Państwowe"
+  ],
+  "pt": [
+   "Governo da República da Estónia",
+   "Riigikogu"
+  ],
+  "ro": [
+   "Banca Estoniei",
+   "Riigikogu"
+  ],
+  "ru": [
+   "Банк Эстонии",
+   "Верховный суд Эстонии",
+   "Правительство Эстонии",
+   "Рийгикогу"
+  ],
+  "sk": [
+   "Estónska banka",
+   "Riigikogu"
+  ],
+  "sl": [
+   "Banka Estonije",
+   "Riigikogu",
+   "Vlada Estonije",
+   "Vrhovno sodišče Estonije"
+  ],
+  "sq": [
+   "Qeveria e Estonisë"
+  ],
+  "sr": [
+   "Банка Естоније"
+  ],
+  "sv": [
+   "Eesti Pank",
+   "Estlands högsta domstol",
+   "Estlands regering",
+   "Riigikogu"
+  ],
+  "th": [
+   "รีกิโกกู"
+  ],
+  "tr": [
+   "Riigikogu"
+  ],
+  "tt": [
+   "Riygikogu",
+   "Эстония банкы",
+   "Эстония хөкүмәте"
+  ],
+  "uk": [
+   "Банк Естонії",
+   "Верховний суд Естонії",
+   "Естонський уряд",
+   "Рійгікогу"
+  ],
+  "uz": [
+   "Estoniya banki"
+  ],
+  "vi": [
+   "Chính phủ Estonia",
+   "Nghị viện Estonia"
+  ],
+  "zh": [
+   "國會",
+   "愛沙尼亞政府",
+   "爱沙尼亚国会",
+   "爱沙尼亚最高法院",
+   "爱沙尼亚银行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Kristen Michal"
+  ],
+  "ar": [
+   "أولي ماديس",
+   "كريستين ميشال"
+  ],
+  "be": [
+   "Крыстэн Міхал"
+  ],
+  "bg": [
+   "Юле Мадисе"
+  ],
+  "ca": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "cs": [
+   "Kristen Michal",
+   "Ülle Madiseová"
+  ],
+  "da": [
+   "Kristen Michal"
+  ],
+  "de": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "el": [
+   "Ύλε Μάντισε",
+   "Κρίστεν Μίχαλ"
+  ],
+  "en": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "es": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "et": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "eu": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "fa": [
+   "اوله مادیسه",
+   "کریستن میخال"
+  ],
+  "fi": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "fr": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "ga": [
+   "Kristen Michal"
+  ],
+  "gl": [
+   "Kristen Michal"
+  ],
+  "he": [
+   "אילה מדיסה",
+   "קריסטן מיחאל"
+  ],
+  "hr": [
+   "Kristen Michal"
+  ],
+  "hu": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "hy": [
+   "Քրիստեն Միխալ"
+  ],
+  "id": [
+   "Kristen Michal"
+  ],
+  "is": [
+   "Ülle Madise"
+  ],
+  "it": [
+   "Kristen Michal"
+  ],
+  "ja": [
+   "ウッレ・マディセ",
+   "クリステン・ミカル"
+  ],
+  "ka": [
+   "იულე მადისე",
+   "კრისტენ მიჰალი"
+  ],
+  "km": [
+   "អ៊ូល ម៉ាឌីស"
+  ],
+  "ko": [
+   "윌레 마디세",
+   "크리스텐 미할"
+  ],
+  "lb": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "lo": [
+   "ອຸລເລ ມາດີເຊ"
+  ],
+  "lt": [
+   "Kristen Michal"
+  ],
+  "lv": [
+   "Ille Madise",
+   "Kristens Mihals"
+  ],
+  "mg": [
+   "Kristen Michal"
+  ],
+  "mn": [
+   "Кристен Михал"
+  ],
+  "ms": [
+   "Kristen Michal"
+  ],
+  "my": [
+   "ယူလေ မာဒီဆီ"
+  ],
+  "nb": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "nl": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "pl": [
+   "Kristen Michal"
+  ],
+  "pt": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "ro": [
+   "Kristen Michal"
+  ],
+  "ru": [
+   "Кристен Михал",
+   "Юлле Мадизе"
+  ],
+  "sk": [
+   "Kristen Michal",
+   "Ülle Madiseová"
+  ],
+  "sl": [
+   "Kristen Michal"
+  ],
+  "sq": [
+   "Kristen Michal"
+  ],
+  "sr": [
+   "Кристен Михал"
+  ],
+  "sv": [
+   "Kristen Michal",
+   "Ülle Madise"
+  ],
+  "th": [
+   "กริสเต็น มีห์ฮัล",
+   "อึลเล มาดิเซ"
+  ],
+  "tr": [
+   "Kristen Michal"
+  ],
+  "tt": [
+   "Кристен Михал"
+  ],
+  "uk": [
+   "Крістен Міхал",
+   "Юлле Мадісе"
+  ],
+  "vi": [
+   "Ülle Madise"
+  ],
+  "zh": [
+   "于勒·马迪塞",
+   "克里斯滕·米哈尔"
+  ]
+ }
+}

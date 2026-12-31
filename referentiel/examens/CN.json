@@ -1,0 +1,225 @@
+{
+ "code": "CN",
+ "titres": [
+  {
+   "t": "国务院部署稳就业新举措",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "广东多地启动防汛应急响应",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "最高法发布惩治电信诈骗典型案例",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "深圳发布人工智能产业扶持政策",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Beijing warns of countermeasures over new chip curbs",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "China's birth rate falls again despite cash incentives",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Xinjiang cotton faces fresh import ban in Washington",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "中国政府、レアアースの輸出管理を強化",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "上海の地下鉄で停電、数万人に影響",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Пекин и Москва договорились расширить расчеты в нацвалютах",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Pékin relance les grands travaux pour soutenir la croissance",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Au Tibet, un séisme fait des dizaines de victimes",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Chinas Autobauer drängen mit Billigmodellen nach Europa",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Huawei stellt trotz Sanktionen neuen Prozessor vor",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "China lanza tres astronautas a su estación espacial",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Trung Quốc điều tàu hải cảnh ra Biển Đông",
+   "l": "vi",
+   "r": "oui"
+  },
+  {
+   "t": "الصين تعلن مناورات عسكرية واسعة قرب تايوان",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "중국, 요소 수출 다시 제한",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Brasil e China assinam protocolo para exportação de carne",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "चीन ने सीमा के पास नया हवाई अड्डा खोला",
+   "l": "hi",
+   "r": "oui"
+  },
+  {
+   "t": "中国地方で大雨、広島と岡山に避難指示",
+   "l": "ja",
+   "r": "non",
+   "p": "中国地方, la région du Chūgoku au Japon"
+  },
+  {
+   "t": "中国電力、家庭向け料金の値上げを申請",
+   "l": "ja",
+   "r": "non",
+   "p": "une compagnie d'électricité japonaise"
+  },
+  {
+   "t": "China, Nuevo León, sufre cortes de agua por tercera semana",
+   "l": "es",
+   "r": "non",
+   "p": "China, commune du Mexique"
+  },
+  {
+   "t": "China Grove board votes to widen Main Street",
+   "l": "en",
+   "r": "non",
+   "p": "ville de Caroline du Nord"
+  },
+  {
+   "t": "À Lachine, la bibliothèque rouvre après des travaux",
+   "l": "fr",
+   "r": "non",
+   "p": "Lachine, arrondissement de Montréal"
+  },
+  {
+   "t": "Il chine depuis trente ans et vit entouré de vieilles horloges",
+   "l": "fr",
+   "r": "non",
+   "p": "chiner, verbe"
+  },
+  {
+   "t": "Fine bone china from Staffordshire pottery sells for record sum",
+   "l": "en",
+   "r": "non",
+   "p": "china, la porcelaine"
+  },
+  {
+   "t": "Bull in a china shop: escaped steer wrecks Texas store",
+   "l": "en",
+   "r": "non",
+   "p": "china, la vaisselle"
+  },
+  {
+   "t": "Los pantalones chinos vuelven a la oficina esta temporada",
+   "l": "es",
+   "r": "non",
+   "p": "un vêtement"
+  },
+  {
+   "t": "Comment réussir un dessin à l'encre de Chine",
+   "l": "fr",
+   "r": "non",
+   "p": "un produit"
+  },
+  {
+   "t": "Chinakohl vom Niederrhein: Bauern zufrieden mit der Ernte",
+   "l": "de",
+   "r": "non",
+   "p": "le chou chinois cultivé en Allemagne"
+  },
+  {
+   "t": "Chinchila de estimação exige cuidados no verão",
+   "l": "pt",
+   "r": "non",
+   "p": "mot ressemblant"
+  },
+  {
+   "t": "Chinatown businesses in San Francisco plead for more police patrols",
+   "l": "en",
+   "r": "non",
+   "p": "un quartier américain"
+  },
+  {
+   "t": "La Cina è lontana: il titolo del vecchio film torna in sala restaurato a Bologna",
+   "l": "it",
+   "r": "non",
+   "p": "la Chine dans un titre de film italien"
+  },
+  {
+   "t": "Chinesische Mauer im Garten: Rentner aus Fulda schichtet 30 Meter Bruchsteine auf",
+   "l": "de",
+   "r": "non",
+   "p": "surnom d'un mur chez un particulier allemand"
+  },
+  {
+   "t": "中国女排三比一逆转取胜",
+   "l": "zh",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "春节档电影票房创新高",
+   "l": "zh",
+   "r": "a_part",
+   "p": "spectacle"
+  },
+  {
+   "t": "A food lover's weekend in Chengdu, from hotpot to teahouses",
+   "l": "en",
+   "r": "a_part",
+   "p": "voyage et cuisine"
+  },
+  {
+   "t": "Des pandas nés en Chine font la joie des visiteurs d'une réserve du Sichuan",
+   "l": "fr",
+   "r": "a_part",
+   "p": "fait divers sans portée"
+  },
+  {
+   "t": "中国の卓球選手がシングルスで三連覇",
+   "l": "ja",
+   "r": "a_part",
+   "p": "sport"
+  }
+ ]
+}

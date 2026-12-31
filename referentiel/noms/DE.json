@@ -1,0 +1,6044 @@
+{
+ "code": "DE",
+ "fiche": "Q183",
+ "nom": {
+  "af": [
+   "Duitsland"
+  ],
+  "am": [
+   "ጀርመን"
+  ],
+  "ar": [
+   "ألمانيا"
+  ],
+  "ay": [
+   "Alimaña"
+  ],
+  "az": [
+   "Almaniya"
+  ],
+  "be": [
+   "Германія"
+  ],
+  "bg": [
+   "Германия"
+  ],
+  "bn": [
+   "জার্মানি"
+  ],
+  "bo": [
+   "འཇར་མན།"
+  ],
+  "bs": [
+   "Njemačka"
+  ],
+  "ca": [
+   "Alemanya"
+  ],
+  "ckb": [
+   "ئەڵمانیا"
+  ],
+  "cs": [
+   "Německo"
+  ],
+  "cy": [
+   "Yr Almaen"
+  ],
+  "da": [
+   "Tyskland"
+  ],
+  "de": [
+   "Deutschland"
+  ],
+  "dv": [
+   "ޖަރުމަނުވިލާތް"
+  ],
+  "dz": [
+   "ཇཱར་མ་ནི་"
+  ],
+  "el": [
+   "Γερμανία"
+  ],
+  "en": [
+   "Germany"
+  ],
+  "eo": [
+   "Germanio"
+  ],
+  "es": [
+   "Alemania"
+  ],
+  "et": [
+   "Saksamaa"
+  ],
+  "eu": [
+   "Alemania"
+  ],
+  "fa": [
+   "آلمان"
+  ],
+  "fi": [
+   "Saksa"
+  ],
+  "fj": [
+   "Jamani"
+  ],
+  "fo": [
+   "Týskland"
+  ],
+  "fr": [
+   "Allemagne"
+  ],
+  "ga": [
+   "an Ghearmáin"
+  ],
+  "gl": [
+   "Alemaña"
+  ],
+  "gn": [
+   "Alemaña"
+  ],
+  "gu": [
+   "જર્મની"
+  ],
+  "ha": [
+   "Jamus"
+  ],
+  "he": [
+   "גרמניה"
+  ],
+  "hi": [
+   "जर्मनी"
+  ],
+  "hr": [
+   "Njemačka"
+  ],
+  "ht": [
+   "Almay"
+  ],
+  "hu": [
+   "Németország"
+  ],
+  "hy": [
+   "Գերմանիա"
+  ],
+  "id": [
+   "Jerman"
+  ],
+  "ig": [
+   "Jémanị"
+  ],
+  "is": [
+   "Þýskaland"
+  ],
+  "it": [
+   "Germania"
+  ],
+  "ja": [
+   "ドイツ"
+  ],
+  "ka": [
+   "გერმანია"
+  ],
+  "kk": [
+   "Германия"
+  ],
+  "kl": [
+   "Tyskland"
+  ],
+  "km": [
+   "អាល្លឺម៉ង់"
+  ],
+  "kn": [
+   "ಜರ್ಮನಿ"
+  ],
+  "ko": [
+   "독일"
+  ],
+  "ku": [
+   "Almanya"
+  ],
+  "ky": [
+   "Германия"
+  ],
+  "lb": [
+   "Däitschland"
+  ],
+  "lo": [
+   "ປະເທດເຢຍລະມັນ"
+  ],
+  "lt": [
+   "Vokietija"
+  ],
+  "lv": [
+   "Vācija"
+  ],
+  "mg": [
+   "Alemaina"
+  ],
+  "mi": [
+   "Tiamana"
+  ],
+  "mk": [
+   "Германија"
+  ],
+  "ml": [
+   "ജർമ്മനി"
+  ],
+  "mn": [
+   "Герман"
+  ],
+  "mr": [
+   "जर्मनी"
+  ],
+  "ms": [
+   "Jerman"
+  ],
+  "mt": [
+   "Ġermanja"
+  ],
+  "my": [
+   "ဂျာမနီနိုင်ငံ"
+  ],
+  "nb": [
+   "Tyskland"
+  ],
+  "ne": [
+   "जर्मनी"
+  ],
+  "nl": [
+   "Duitsland"
+  ],
+  "om": [
+   "Jarmanii"
+  ],
+  "pa": [
+   "ਜਰਮਨੀ"
+  ],
+  "pl": [
+   "Niemcy"
+  ],
+  "ps": [
+   "جرمني"
+  ],
+  "pt": [
+   "Alemanha"
+  ],
+  "qu": [
+   "Alimania"
+  ],
+  "rn": [
+   "Ubudagi"
+  ],
+  "ro": [
+   "Germania"
+  ],
+  "ru": [
+   "Германия"
+  ],
+  "rw": [
+   "Ubudage"
+  ],
+  "sd": [
+   "جرمني"
+  ],
+  "si": [
+   "ජර්මනිය"
+  ],
+  "sk": [
+   "Nemecko"
+  ],
+  "sl": [
+   "Nemčija"
+  ],
+  "sm": [
+   "Siamani"
+  ],
+  "sn": [
+   "Germany"
+  ],
+  "so": [
+   "Jarmalka"
+  ],
+  "sq": [
+   "Gjermania"
+  ],
+  "sr": [
+   "Немачка"
+  ],
+  "st": [
+   "Jeremane"
+  ],
+  "sv": [
+   "Tyskland"
+  ],
+  "sw": [
+   "Ujerumani"
+  ],
+  "ta": [
+   "செருமனி"
+  ],
+  "te": [
+   "జర్మనీ"
+  ],
+  "tg": [
+   "Олмон"
+  ],
+  "th": [
+   "ประเทศเยอรมนี"
+  ],
+  "ti": [
+   "ጀርመን"
+  ],
+  "tk": [
+   "Germaniýa"
+  ],
+  "tl": [
+   "Alemanya"
+  ],
+  "to": [
+   "Siamane"
+  ],
+  "tr": [
+   "Almanya"
+  ],
+  "tt": [
+   "Германия"
+  ],
+  "ug": [
+   "گېرمانىيە"
+  ],
+  "uk": [
+   "Німеччина"
+  ],
+  "ur": [
+   "جرمنی"
+  ],
+  "uz": [
+   "Germaniya"
+  ],
+  "vi": [
+   "Đức"
+  ],
+  "xh": [
+   "IJamani"
+  ],
+  "yo": [
+   "Jẹ́mánì"
+  ],
+  "zh": [
+   "德国",
+   "德國"
+  ],
+  "zu": [
+   "IJalimani"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Bondsrepubliek Duitsland",
+   "Bondsrepubliek van Duitsland",
+   "Federale Republiek van Duitsland"
+  ],
+  "am": [
+   "ዶይችላንድ"
+  ],
+  "ar": [
+   "جمهورية ألمانيا اﻻتحادية"
+  ],
+  "az": [
+   "Almaniya Federativ Respublikası"
+  ],
+  "be": [
+   "ФРГ",
+   "Федэратыўная Рэспубліка Германія"
+  ],
+  "bg": [
+   "ФРГ",
+   "Федерална република Германия"
+  ],
+  "bn": [
+   "সংযুক্ত প্রজাতন্ত্রী জার্মানি"
+  ],
+  "ca": [
+   "República Federal d'Alemanya"
+  ],
+  "cs": [
+   "NSR",
+   "SRN",
+   "Spolková republika Německo"
+  ],
+  "cy": [
+   "Gweriniaeth Ffederal yr Almaen"
+  ],
+  "de": [
+   "BR Deutschland",
+   "Bundesrepublik Deutschland"
+  ],
+  "dz": [
+   "ཇཱར་མ་ནི"
+  ],
+  "el": [
+   "Ομοσπονδιακή Δημοκρατία της Γερμανίας"
+  ],
+  "en": [
+   "BRD",
+   "DE",
+   "DEU",
+   "FRG",
+   "Federal Republic of Germany"
+  ],
+  "eo": [
+   "Federacia Respubliko Germanio",
+   "Germanujo"
+  ],
+  "es": [
+   "República Federal de Alemania"
+  ],
+  "et": [
+   "SLV",
+   "Saksamaa Liitvabariik"
+  ],
+  "fa": [
+   "جمهوری فدرال آلمان"
+  ],
+  "fi": [
+   "Saksan liittotasavalta"
+  ],
+  "fr": [
+   "All.",
+   "R. F. A.",
+   "RFA",
+   "République fédérale allemande",
+   "République fédérale d'Allemagne",
+   "la République fédérale d’Allemagne"
+  ],
+  "ga": [
+   "Gearmáin",
+   "Poblacht Chónaidhme na Gearmáine"
+  ],
+  "he": [
+   "הרפובליקה הפדרלית של גרמניה"
+  ],
+  "hu": [
+   "Német Szövetségi Köztársaság"
+  ],
+  "hy": [
+   "Գերմանիայի Դաշնային Հանրապետություն"
+  ],
+  "it": [
+   "Repubblica Federale di Germania"
+  ],
+  "ja": [
+   "ドイツ連邦共和国",
+   "独国"
+  ],
+  "ka": [
+   "გერმანიის ფედერაციული რესპუბლიკა"
+  ],
+  "kk": [
+   "Германия Федеративтік Республикасы"
+  ],
+  "kl": [
+   "Tyskit Nunaat"
+  ],
+  "ko": [
+   "도이칠란트",
+   "독일연방공화국"
+  ],
+  "ku": [
+   "Elmanya"
+  ],
+  "lo": [
+   "ສະຫະພັນ ສາທາລະນະລັດ ເຢຍລະມັນ",
+   "ເຢຍລະມັນ"
+  ],
+  "mi": [
+   "Hāmene"
+  ],
+  "mk": [
+   "СР Германија",
+   "Сојузна Република Германија"
+  ],
+  "ml": [
+   "ഫെഡറൽ റിപ്പബ്ലിക് ഓഫ്‌ ജർമ്മനി"
+  ],
+  "mt": [
+   "Repubblika Federali tal-Ġermanja"
+  ],
+  "my": [
+   "ဂျာမဏီ",
+   "ဂျာမနီဖက်ဒရယ်သမ္မတနိုင်ငံ",
+   "ဘီအာဒီ"
+  ],
+  "nb": [
+   "Forbundsrepublikken Tyskland"
+  ],
+  "nl": [
+   "Bondsrepubliek",
+   "Bondsrepubliek Duitsland",
+   "DE"
+  ],
+  "pl": [
+   "Republika Federalna Niemiec"
+  ],
+  "ps": [
+   "المان"
+  ],
+  "pt": [
+   "FRG",
+   "República Federal da Alemanha"
+  ],
+  "qu": [
+   "Alimaniya",
+   "Alimanya",
+   "Qirmaniya",
+   "Tantasqa Ripuwlika Alimania",
+   "Tantasqa Ripuwlika Alimanya"
+  ],
+  "rn": [
+   "Ubudage"
+  ],
+  "ro": [
+   "RFG",
+   "Republica Federală Germania"
+  ],
+  "ru": [
+   "Дойчланд",
+   "ФРГ",
+   "Федеративная Республика Германия"
+  ],
+  "sk": [
+   "NSR",
+   "Nemecká spolková republika",
+   "SRN",
+   "Spolková republika Nemecko"
+  ],
+  "sl": [
+   "Zvezna republika Nemčija"
+  ],
+  "sr": [
+   "FRG",
+   "Њемачка",
+   "Германија",
+   "Дојчланд",
+   "Савезна Република Њемачка"
+  ],
+  "sv": [
+   "Förbundsrepubliken Tyskland"
+  ],
+  "sw": [
+   "Jamuhuri ya shirikisho la ya Ujerumani"
+  ],
+  "ta": [
+   "ஜெர்மனி"
+  ],
+  "tg": [
+   "Ҷумҳурии Федералии Олмон",
+   "Ҷумҳурии Федеролии Олмон"
+  ],
+  "th": [
+   "ด็อยทช์ลันท์",
+   "สหพันธ์สาธารณรัฐเยอรมนี",
+   "เยอรมนี"
+  ],
+  "ti": [
+   "ፈደራላዊት ሪፓብሊክ ጀርመን"
+  ],
+  "tk": [
+   "Almaniýa"
+  ],
+  "tr": [
+   "Almanya Federal Cumhuriyeti"
+  ],
+  "tt": [
+   "АФР",
+   "Алман Федератив Республикасы",
+   "Алман иле",
+   "Алмания",
+   "Алмания Федератив Җөмһүрияте",
+   "Алманиә",
+   "Герман иле",
+   "Германиә",
+   "Федератив Герман Республикасы"
+  ],
+  "uk": [
+   "ФРН",
+   "Федеративна Республіка Німеччина"
+  ],
+  "vi": [
+   "A-lê-ma-nha",
+   "Cộng hoà Liên bang Đức",
+   "Cộng hòa Liên bang Đức"
+  ],
+  "zh": [
+   "德国",
+   "德意志",
+   "德意志联邦",
+   "德意志联邦共和国",
+   "德意志聯邦",
+   "德意志聯邦共和國",
+   "獨逸"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "ألمان",
+   "ألماني",
+   "ألمانية"
+  ],
+  "bg": [
+   "немски"
+  ],
+  "bn": [
+   "জার্মান"
+  ],
+  "ca": [
+   "alemany",
+   "alemanya",
+   "alemanys"
+  ],
+  "cs": [
+   "Němci",
+   "Němec",
+   "Němka",
+   "Němky"
+  ],
+  "cy": [
+   "Almaenes",
+   "Almaenwr",
+   "Almaenwyr"
+  ],
+  "da": [
+   "tysker"
+  ],
+  "de": [
+   "Deutsche",
+   "Deutscher",
+   "deutsch"
+  ],
+  "el": [
+   "γερμανίδα",
+   "γερμανίδες",
+   "γερμανοί",
+   "γερμανός"
+  ],
+  "en": [
+   "German"
+  ],
+  "eo": [
+   "germano"
+  ],
+  "es": [
+   "alemana",
+   "alemanas",
+   "alemanes",
+   "alemán"
+  ],
+  "et": [
+   "sakslane",
+   "sakslased"
+  ],
+  "fr": [
+   "Allemand",
+   "Allemande",
+   "Allemandes",
+   "Allemands",
+   "allemand",
+   "allemande"
+  ],
+  "ga": [
+   "Gearmánach"
+  ],
+  "he": [
+   "גרמני",
+   "גרמנייה"
+  ],
+  "hu": [
+   "német"
+  ],
+  "it": [
+   "tedesca",
+   "tedesche",
+   "tedeschi",
+   "tedesco"
+  ],
+  "ja": [
+   "ドイツ人"
+  ],
+  "ka": [
+   "გერმანელი"
+  ],
+  "nb": [
+   "tysker"
+  ],
+  "nl": [
+   "Duits",
+   "Duitse",
+   "Duitser",
+   "Duitsers"
+  ],
+  "pt": [
+   "alemânico",
+   "alemã",
+   "alemão",
+   "germano",
+   "germânico",
+   "tudesco"
+  ],
+  "ro": [
+   "german",
+   "germane",
+   "germani",
+   "germană"
+  ],
+  "ru": [
+   "немец",
+   "немка",
+   "немки",
+   "немцы"
+  ],
+  "sq": [
+   "gjerman",
+   "gjermane",
+   "gjermanë"
+  ],
+  "sr": [
+   "Немац",
+   "Немица",
+   "Немци"
+  ],
+  "sv": [
+   "tysk",
+   "tyskar"
+  ],
+  "uk": [
+   "німець",
+   "німкеня",
+   "німці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Berlyn"
+  ],
+  "am": [
+   "በርሊን"
+  ],
+  "ar": [
+   "برلين"
+  ],
+  "ay": [
+   "Berlin"
+  ],
+  "az": [
+   "Berlin"
+  ],
+  "be": [
+   "Берлін"
+  ],
+  "bg": [
+   "Берлин"
+  ],
+  "bn": [
+   "বার্লিন"
+  ],
+  "bo": [
+   "པེར་ལིན །"
+  ],
+  "bs": [
+   "Berlin"
+  ],
+  "ca": [
+   "Berlín"
+  ],
+  "ckb": [
+   "بەرلین"
+  ],
+  "cs": [
+   "Berlín"
+  ],
+  "cy": [
+   "Berlin"
+  ],
+  "da": [
+   "Berlin"
+  ],
+  "de": [
+   "Berlin"
+  ],
+  "el": [
+   "Βερολίνο"
+  ],
+  "en": [
+   "Berlin"
+  ],
+  "eo": [
+   "Berlino"
+  ],
+  "es": [
+   "Berlín"
+  ],
+  "et": [
+   "Berliin"
+  ],
+  "eu": [
+   "Berlin"
+  ],
+  "fa": [
+   "برلین"
+  ],
+  "fi": [
+   "Berliini"
+  ],
+  "fj": [
+   "Berlin"
+  ],
+  "fo": [
+   "Berlin"
+  ],
+  "fr": [
+   "Berlin"
+  ],
+  "ga": [
+   "Beirlín"
+  ],
+  "gl": [
+   "Berlín"
+  ],
+  "gn": [
+   "Berlin"
+  ],
+  "gu": [
+   "બર્લિન"
+  ],
+  "ha": [
+   "Berlin"
+  ],
+  "he": [
+   "ברלין"
+  ],
+  "hi": [
+   "बर्लिन"
+  ],
+  "hr": [
+   "Berlin"
+  ],
+  "ht": [
+   "Bèlen"
+  ],
+  "hu": [
+   "Berlin"
+  ],
+  "hy": [
+   "Բեռլին"
+  ],
+  "id": [
+   "Berlin"
+  ],
+  "is": [
+   "Berlín"
+  ],
+  "it": [
+   "Berlino"
+  ],
+  "ja": [
+   "ベルリン"
+  ],
+  "ka": [
+   "ბერლინი"
+  ],
+  "kk": [
+   "Берлин"
+  ],
+  "kl": [
+   "Berlin"
+  ],
+  "km": [
+   "ប៊ែរឡាំង"
+  ],
+  "kn": [
+   "ಬರ್ಲಿನ್"
+  ],
+  "ko": [
+   "베를린"
+  ],
+  "ku": [
+   "Berlîn"
+  ],
+  "ky": [
+   "Берлин"
+  ],
+  "lb": [
+   "Berlin"
+  ],
+  "lo": [
+   "ເບີລິນ"
+  ],
+  "lt": [
+   "Berlynas"
+  ],
+  "lv": [
+   "Berlīne"
+  ],
+  "mg": [
+   "Berlin"
+  ],
+  "mi": [
+   "Pearīni"
+  ],
+  "mk": [
+   "Берлин"
+  ],
+  "ml": [
+   "ബെർലിൻ"
+  ],
+  "mn": [
+   "Берлин"
+  ],
+  "mr": [
+   "बर्लिन"
+  ],
+  "ms": [
+   "Berlin"
+  ],
+  "mt": [
+   "Berlin"
+  ],
+  "my": [
+   "ဘာလင်မြို့"
+  ],
+  "nb": [
+   "Berlin"
+  ],
+  "ne": [
+   "बर्लिन"
+  ],
+  "nl": [
+   "Berlijn"
+  ],
+  "om": [
+   "Barliin"
+  ],
+  "pa": [
+   "ਬਰਲਿਨ"
+  ],
+  "pl": [
+   "Berlin"
+  ],
+  "ps": [
+   "برلين"
+  ],
+  "pt": [
+   "Berlim"
+  ],
+  "qu": [
+   "Berlin"
+  ],
+  "rn": [
+   "Berlin"
+  ],
+  "ro": [
+   "Berlin"
+  ],
+  "ru": [
+   "Берлин"
+  ],
+  "rw": [
+   "Berlin"
+  ],
+  "sd": [
+   "برلن، جرمني"
+  ],
+  "si": [
+   "බර්ලිනය"
+  ],
+  "sk": [
+   "Berlín"
+  ],
+  "sl": [
+   "Berlin"
+  ],
+  "sm": [
+   "Perelini"
+  ],
+  "so": [
+   "Baarliin"
+  ],
+  "sq": [
+   "Berlin"
+  ],
+  "sr": [
+   "Берлин"
+  ],
+  "st": [
+   "Berlin"
+  ],
+  "sv": [
+   "Berlin"
+  ],
+  "sw": [
+   "Berlin"
+  ],
+  "ta": [
+   "பெர்லின்"
+  ],
+  "te": [
+   "బెర్లిన్"
+  ],
+  "tg": [
+   "Берлин"
+  ],
+  "th": [
+   "เบอร์ลิน"
+  ],
+  "ti": [
+   "በርሊን"
+  ],
+  "tk": [
+   "Berlin"
+  ],
+  "tl": [
+   "Berlin"
+  ],
+  "to": [
+   "Pēlini"
+  ],
+  "tr": [
+   "Berlin"
+  ],
+  "tt": [
+   "Берлин"
+  ],
+  "ug": [
+   "Bérlin"
+  ],
+  "uk": [
+   "Берлін"
+  ],
+  "ur": [
+   "برلن"
+  ],
+  "uz": [
+   "Berlin"
+  ],
+  "vi": [
+   "Berlin"
+  ],
+  "xh": [
+   "I-Berlin"
+  ],
+  "yo": [
+   "Berlin"
+  ],
+  "zh": [
+   "柏林"
+  ],
+  "zu": [
+   "IBerlini"
+  ]
+ },
+ "region": {
+  "af": [
+   "Baden-Württemberg",
+   "Beiere",
+   "Berlyn",
+   "Brandenburg",
+   "Hamburg",
+   "Hesse",
+   "Mecklenburg-Voorpommere",
+   "Nedersakse",
+   "Noordryn-Wesfale",
+   "Rynland-Palts",
+   "Saarland",
+   "Sakse",
+   "Sakse-Anhalt",
+   "Sleeswyk-Holstein",
+   "Thüringen",
+   "Vrye Hansestad Bremen"
+  ],
+  "am": [
+   "ሃምቡርግ",
+   "ሄሠ",
+   "መክለንቡርክ-ፎርፖመርን",
+   "ራይንላንት-ፕፋልጽ",
+   "ሽለስቭክ-ሖልሽታይን",
+   "በርሊን",
+   "ባቫሪያ",
+   "ባደን-ቩርተምቡርግ",
+   "ብራንደንቡርግ",
+   "ብሬመን ክፍላገር",
+   "ቲውሪንገን",
+   "ኒደርዛክስን",
+   "ኖርድራይን-ቬስትፋለን",
+   "ዛክስን",
+   "ዛክስን-አንሃልት",
+   "ዛዓርላንት"
+  ],
+  "ar": [
+   "بادن-فورتمبيرغ",
+   "بافاريا",
+   "براندنبورغ",
+   "برلين",
+   "تورينغن",
+   "راينلند بالاتينات",
+   "سارلاند",
+   "سكسونيا",
+   "سكسونيا أنهالت",
+   "سكسونيا السفلى",
+   "شلسفيغ هولشتاين",
+   "شمال الراين-وستفاليا",
+   "مكلنبورغ فوربومرن",
+   "هامبورغ",
+   "هسن",
+   "ولاية بريمن"
+  ],
+  "ay": [
+   "Baden-Württemberg suyu",
+   "Bayern suyu",
+   "Berlin",
+   "Brandenburg suyu",
+   "Bremen",
+   "Hamburg suyu",
+   "Hessen suyu",
+   "Mecklenburg-Vorpommern suyu",
+   "Niedersachsen suyu",
+   "Nordrhein-Westfalen suyu",
+   "Rheinland-Pfalz suyu",
+   "Saarland suyu",
+   "Sachsen",
+   "Sachsen-Anhalt suyu",
+   "Schleswig-Holstein suyu",
+   "Thüringen suyu"
+  ],
+  "az": [
+   "Aşağı Saksoniya",
+   "Baden-Vürtemberq",
+   "Bavariya",
+   "Berlin",
+   "Brandenburq",
+   "Bremen əyaləti",
+   "Hamburq",
+   "Hessen",
+   "Meklenburq-Ön Pomeraniya",
+   "Reynland-Pfalts",
+   "Saarland",
+   "Saksoniya",
+   "Saksoniya-Anhalt",
+   "Türingiya",
+   "Şimali Reyn-Vestfaliya",
+   "Şlezviq-Holşteyn"
+  ],
+  "be": [
+   "Баварыя",
+   "Бадэн-Вюртэмберг",
+   "Берлін",
+   "Брандэнбург",
+   "Вольны ганзейскі горад Брэмен",
+   "Гамбург",
+   "Гесэн",
+   "Мекленбург-Пярэдняя Памеранія",
+   "Ніжняя Саксонія",
+   "Паўночны Рэйн-Вестфалія",
+   "Рэйнланд-Пфальц",
+   "Саар",
+   "Саксонія",
+   "Саксонія-Ангальт",
+   "Цюрынгія",
+   "Шлезвіг-Гольштэйн"
+  ],
+  "bg": [
+   "Бавария",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен",
+   "Долна Саксония",
+   "Мекленбург-Предна Померания",
+   "Рейнланд-Пфалц",
+   "Саарланд",
+   "Саксония",
+   "Саксония-Анхалт",
+   "Северен Рейн-Вестфалия",
+   "Тюрингия",
+   "Хамбург",
+   "Хесен",
+   "Шлезвиг-Холщайн"
+  ],
+  "bn": [
+   "জাখসেন",
+   "জাখসেন-আনহাল্ট",
+   "জারলান্ড",
+   "টুরিঙেন",
+   "নর্টরাইন-ভেস্টফালেন",
+   "নিডারজাখসেন",
+   "বাডেন-ভুর্টেমবের্গ",
+   "বায়ার্ন",
+   "বার্লিন",
+   "ব্রান্ডেনবুর্গ",
+   "মুক্ত হানসেয়াটিক শহর ব্রেমেন",
+   "মেকলেনবুর্গ-ফোর্পোমের্ন",
+   "রাইনলান্ড-ফালৎস",
+   "শ্লেসভিগ-হলস্টাইন",
+   "হামবুর্গ",
+   "হেসেন"
+  ],
+  "bo": [
+   "པེར་ལིན །"
+  ],
+  "bs": [
+   "Baden-Württemberg",
+   "Bavarska",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Donja Saksonija",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Zapadno Pomorje",
+   "Porajnje-Falačka",
+   "Saarland",
+   "Saksonija",
+   "Saksonija-Anhalt",
+   "Schleswig-Holstein",
+   "Sjeverna Rajna-Vestfalija",
+   "Tiringija"
+  ],
+  "ca": [
+   "Baden-Württemberg",
+   "Baixa Saxònia",
+   "Baviera",
+   "Berlín",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg - Pomerània Occidental",
+   "Renània-Palatinat",
+   "Rin del Nord - Westfàlia",
+   "Saarland",
+   "Saxònia",
+   "Saxònia-Anhalt",
+   "Slesvig-Holstein",
+   "Turíngia"
+  ],
+  "ckb": [
+   "بادن-ڤویرتمبێرگ",
+   "باڤاریا",
+   "براندنبورگ",
+   "بەرلین",
+   "تویرینگن",
+   "زارلاند",
+   "ساکسۆنیا",
+   "ساکسۆنیا-ئەنھالت",
+   "ساکسۆنیی خواروو",
+   "شلێسڤیگ-ھۆلشتاین",
+   "مێکلنبورگ-فۆرپۆمەرن",
+   "ویلایەتی برێمن",
+   "ڕاینلەند-پالاتینات",
+   "ڕاینی باکوور-وێستفالیا",
+   "ھامبورگ",
+   "ھێسن"
+  ],
+  "cs": [
+   "Bavorsko",
+   "Berlín",
+   "Braniborsko",
+   "Bádensko-Württembersko",
+   "Dolní Sasko",
+   "Durynsko",
+   "Hamburk",
+   "Hesensko",
+   "Meklenbursko-Přední Pomořansko",
+   "Porýní-Falc",
+   "Sasko",
+   "Sasko-Anhaltsko",
+   "Severní Porýní-Vestfálsko",
+   "Svobodné hanzovní město Brémy",
+   "Sársko",
+   "Šlesvicko-Holštýnsko"
+  ],
+  "cy": [
+   "Baden-Württemberg",
+   "Bafaria",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "da": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamborg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Slesvig-Holsten",
+   "Thüringen"
+  ],
+  "de": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Freie Hansestadt Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "el": [
+   "Έσση",
+   "Αμβούργο",
+   "Βάδη-Βυρτεμβέργη",
+   "Βαυαρία",
+   "Βερολίνο",
+   "Βρέμη",
+   "Βρανδεμβούργο",
+   "Βόρεια Ρηνανία-Βεστφαλία",
+   "Θουριγγία",
+   "Κάτω Σαξονία",
+   "Μεκλεμβούργο-Δυτική Πομερανία",
+   "Ρηνανία-Παλατινάτο",
+   "Σάαρλαντ",
+   "Σαξονία",
+   "Σαξονία-Άνχαλτ",
+   "Σλέσβιχ-Χόλσταϊν"
+  ],
+  "en": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hesse",
+   "Lower Saxony",
+   "Mecklenburg-Vorpommern",
+   "North Rhine-Westphalia",
+   "Rhineland-Palatinate",
+   "Saarland",
+   "Saxony",
+   "Saxony-Anhalt",
+   "Schleswig-Holstein",
+   "Thuringia"
+  ],
+  "eo": [
+   "Baden-Virtembergo",
+   "Bavario",
+   "Berlino",
+   "Brandenburgio",
+   "Hamburgo",
+   "Hesio",
+   "Libera hansa urbo Bremeno",
+   "Malsupra Saksio",
+   "Meklenburgo-Antaŭpomerio",
+   "Nordrejn-Vestfalio",
+   "Rejnlando-Palatinato",
+   "Saksio",
+   "Saksio-Anhalto",
+   "Sarlando",
+   "Turingio",
+   "Ŝlesvigo-Holstinio"
+  ],
+  "es": [
+   "Baden-Wurtemberg",
+   "Baja Sajonia",
+   "Baviera",
+   "Berlín",
+   "Brandemburgo",
+   "Bremen",
+   "Hamburgo",
+   "Hesse",
+   "Mecklemburgo-Pomerania Occidental",
+   "Renania del Norte-Westfalia",
+   "Renania-Palatinado",
+   "Sajonia",
+   "Sajonia-Anhalt",
+   "Sarre",
+   "Schleswig-Holstein",
+   "Turingia"
+  ],
+  "et": [
+   "Alam-Saksi",
+   "Baden-Württemberg",
+   "Baieri",
+   "Berliin",
+   "Brandenburg",
+   "Bremeni liidumaa",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarimaa",
+   "Saksi-Anhalt",
+   "Saksimaa",
+   "Schleswig-Holstein",
+   "Tüüringi"
+  ],
+  "eu": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburgo",
+   "Bremen",
+   "Hanburgo",
+   "Hessen",
+   "Ipar Renania-Westfalia",
+   "Mecklenburg-Aurrepomerania",
+   "Renania-Palatinatua",
+   "Sarre",
+   "Saxonia",
+   "Saxonia Beherea",
+   "Saxonia-Anhalt",
+   "Schleswig-Holstein",
+   "Turingia"
+  ],
+  "fa": [
+   "اشلسویگ-هولشتاین",
+   "بادن-وورتم‌برگ",
+   "بایرن",
+   "براندنبورگ",
+   "برلین",
+   "برمن",
+   "تورینگن",
+   "راینلاند-فالتس",
+   "زارلند",
+   "زاکسن",
+   "زاکسن-آنهالت",
+   "مکلنبورگ-فورپومرن",
+   "نوردراین-وستفالن",
+   "نیدرزاکسن",
+   "هامبورگ",
+   "هسن"
+  ],
+  "fi": [
+   "Ala-Saksi",
+   "Baden-Württemberg",
+   "Baijeri",
+   "Berliini",
+   "Brandenburg",
+   "Bremen",
+   "Hampuri",
+   "Hessen",
+   "Mecklenburg-Etu-Pommeri",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Saksi",
+   "Saksi-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "fj": [
+   "Berlin",
+   "Hamburg"
+  ],
+  "fo": [
+   "Baden-Württemberg",
+   "Berlin",
+   "Brandenburg",
+   "Hamburg",
+   "Hessen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein"
+  ],
+  "fr": [
+   "Bade-Wurtemberg",
+   "Basse-Saxe",
+   "Bavière",
+   "Berlin",
+   "Brandebourg",
+   "Hambourg",
+   "Hesse",
+   "Mecklembourg-Poméranie-Occidentale",
+   "Rhénanie-Palatinat",
+   "Rhénanie-du-Nord-Westphalie",
+   "Sarre",
+   "Saxe",
+   "Saxe-Anhalt",
+   "Schleswig-Holstein",
+   "Thuringe",
+   "land de Brême"
+  ],
+  "ga": [
+   "An tSacsain",
+   "An tSacsain-Anhalt",
+   "Baden-Württemberg",
+   "Beirlín",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Rheinland-Pfalz",
+   "Schleswig-Holstein",
+   "Thüringen",
+   "Tuaisceart na Réine agus an Viostfáil",
+   "an Bhaváir",
+   "an tSacsain Íochtarach",
+   "an tSárlainn"
+  ],
+  "gl": [
+   "Baden-Württemberg",
+   "Baixa Saxonia",
+   "Baviera",
+   "Berlín",
+   "Brandeburgo",
+   "Estado de Bremen",
+   "Hamburgo",
+   "Hessen",
+   "Mecklemburgo-Antepomerania",
+   "Renania do Norte-Westfalia - Nordrhein-Westfalen",
+   "Renania-Palatinado",
+   "Sarre",
+   "Saxonia - Sachsen",
+   "Saxonia-Anhalt - Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Turinxia"
+  ],
+  "gn": [
+   "Baden-Wurtemberg",
+   "Baviera",
+   "Berlin",
+   "Brandeburgo",
+   "Bremen",
+   "Guy Sahoña",
+   "Hamburgo",
+   "Hesse",
+   "Mecklemburgo-Kuarahyreike Pomerania",
+   "Rrenania-Palatinado",
+   "Sahoña",
+   "Sahoña-Anhalt",
+   "Sarre",
+   "Schleswig-Holstein",
+   "Turingia",
+   "Yvate Rrenania-Westfalia"
+  ],
+  "gu": [
+   "થુરિન્જિયા",
+   "નોર્થ રાઇન-વેસ્ટફાલિયા",
+   "બર્લિન",
+   "બાવેરિયા",
+   "બેડેન-વ્યુર્ટેમબર્ગ",
+   "બ્રાન્ડેનબર્ગ",
+   "બ્રેનનું ફ્રી હેન્સિયાટિક શહેર",
+   "મેક્લેનબર્ગ-વોર્પોમ્મેર્ન",
+   "રાઈનલેન્ડ-પેલેટિનેટ",
+   "લોવર સેક્સોની",
+   "સારલેન્ડ",
+   "સેક્સોની",
+   "સેક્સોની- એન્હાલ્ટ",
+   "સ્કલેસ્વિગ-હોલસ્ટેઇન",
+   "હેમ્બર્ગ",
+   "હેસે"
+  ],
+  "ha": [
+   "Berlin",
+   "Hamburg",
+   "Lower Saxony"
+  ],
+  "he": [
+   "באדן-וירטמברג",
+   "בוואריה",
+   "ברלין",
+   "ברמן",
+   "ברנדנבורג",
+   "המבורג",
+   "הסן",
+   "חבל הסאר",
+   "מקלנבורג-מערב פומרניה",
+   "נורדריין-וסטפאליה",
+   "סקסוניה",
+   "סקסוניה התחתונה",
+   "סקסוניה-אנהלט",
+   "ריינלנד-פפאלץ",
+   "שלזוויג-הולשטיין",
+   "תורינגיה"
+  ],
+  "hi": [
+   "उत्तर राइन-वेस्टफ़ालन",
+   "ठुरुंगिया",
+   "निचला सैक्सनी",
+   "बर्लिन",
+   "बाडन-वुर्टमबर्ग",
+   "बायर्न",
+   "ब्रांडनबर्ग",
+   "ब्रेमेन",
+   "मेक्लनबर्ग-फ़ोरपॉमर्न",
+   "राइनलांड-प्फ़ाल्त्स",
+   "श्लेसविग-होलश्टाइन",
+   "सार प्रदेश",
+   "सैक्सनी",
+   "सैक्सनी-अनहाल्ट",
+   "हेसे",
+   "हैम्बर्ग"
+  ],
+  "hr": [
+   "Baden-Württemberg",
+   "Bavarska",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Donja Saska",
+   "Falačko Porajnje",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Zapadno Pomorje",
+   "Saarska",
+   "Saska",
+   "Saska-Anhalt",
+   "Schleswig-Holstein",
+   "Sjeverna Rajna-Vestfalija",
+   "Tiringija"
+  ],
+  "ht": [
+   "Bèlen"
+  ],
+  "hu": [
+   "Alsó-Szászország",
+   "Baden-Württemberg",
+   "Bajorország",
+   "Berlin",
+   "Brandenburg",
+   "Bréma",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Elő-Pomeránia",
+   "Rajna-vidék-Pfalz",
+   "Saar-vidék",
+   "Schleswig-Holstein",
+   "Szász-Anhalt",
+   "Szászország",
+   "Türingia",
+   "Észak-Rajna-Vesztfália"
+  ],
+  "hy": [
+   "Բադեն-Վյուրթեմբերգ",
+   "Բավարիա",
+   "Բեռլին",
+   "Բրանդենբուրգ",
+   "Բրեմեն",
+   "Թուրինգիա",
+   "Համբուրգ",
+   "Հեսսեն",
+   "Հյուսիսային Հռենոս-Վեստֆալիա",
+   "Մեկլենբուրգ-Առաջավոր Պոմերանիա",
+   "Շլեզվիգ-Հոլշտայն",
+   "Ռայնլանդ Պֆալց",
+   "Սաարլանդ",
+   "Սաքսոնիա",
+   "Սաքսոնիա-Անհալթ",
+   "Ստորին Սաքսոնիա"
+  ],
+  "id": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hesse",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen-Anhalt",
+   "Saxonia",
+   "Schleswig-Holstein",
+   "Thuringia"
+  ],
+  "is": [
+   "Baden-Württemberg",
+   "Berlín",
+   "Brandenborg",
+   "Bremen",
+   "Bæjaraland",
+   "Hamborg",
+   "Hessen",
+   "Mecklenborg-Vorpommern",
+   "Neðra-Saxland",
+   "Norðurrín-Vestfalía",
+   "Rínarland-Pfalz",
+   "Saarland",
+   "Saxland",
+   "Saxland-Anhalt",
+   "Slésvík-Holtsetaland",
+   "Þýringaland"
+  ],
+  "it": [
+   "Amburgo",
+   "Assia",
+   "Baden-Württemberg",
+   "Bassa Sassonia",
+   "Baviera",
+   "Berlino",
+   "Brandeburgo",
+   "Brema",
+   "Meclemburgo-Pomerania Anteriore",
+   "Renania Settentrionale-Vestfalia",
+   "Renania-Palatinato",
+   "Saarland",
+   "Sassonia",
+   "Sassonia-Anhalt",
+   "Schleswig-Holstein",
+   "Turingia"
+  ],
+  "ja": [
+   "ザクセン州",
+   "ザクセン＝アンハルト州",
+   "ザールラント州",
+   "シュレースヴィヒ＝ホルシュタイン州",
+   "テューリンゲン州",
+   "ノルトライン＝ヴェストファーレン州",
+   "ハンブルク",
+   "バイエルン州",
+   "バーデン＝ヴュルテンベルク州",
+   "ブランデンブルク州",
+   "ブレーメン州",
+   "ヘッセン州",
+   "ベルリン",
+   "メクレンブルク＝フォアポンメルン州",
+   "ラインラント＝プファルツ州",
+   "下ザクセン州"
+  ],
+  "ka": [
+   "ბადენ-ვიურტემბერგი",
+   "ბავარია",
+   "ბერლინი",
+   "ბრანდენბურგი",
+   "ბრემენი",
+   "ზაარლანდი",
+   "თიურინგია",
+   "მეკლენბურგ-წინა პომერანია",
+   "რაინლანდ-პფალცი",
+   "საქსონია",
+   "საქსონია-ანჰალტი",
+   "ქვემო საქსონია",
+   "შლეზვიგ-ჰოლშტაინი",
+   "ჩრდილოეთი რაინ-ვესტფალია",
+   "ჰამბურგი",
+   "ჰესენი"
+  ],
+  "kk": [
+   "Бавария",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен",
+   "Гамбург",
+   "Гессен",
+   "Мекленбург-Алдыңғы Померания",
+   "Рейнланд-Пфальц",
+   "Саар",
+   "Саксония еркін мемлекеті",
+   "Саксония-Анхальт",
+   "Солтүстік Рейн-Вестфалия",
+   "Тюрингия",
+   "Төменгі Саксония",
+   "Шлезвиг-Гольштейн"
+  ],
+  "kl": [
+   "Berlin"
+  ],
+  "km": [
+   "ប៊ែរឡាំង"
+  ],
+  "kn": [
+   "ಉತ್ತರ ರೈನ್-ವೆಸ್ಟ್ಫಾಲಿಯಾ",
+   "ತುರಿಂಗಿಯ",
+   "ಬರ್ಲಿನ್",
+   "ಬವೇರಿಯಾ",
+   "ಬಾಡೆನ್-ವುರ್ಟೆಂಬರ್ಗ್",
+   "ಬ್ರೆಮೆನ್ ಮುಕ್ತ ಹ್ಯಾನ್ಸಿಯಾಟಿಕ್ ನಗರ",
+   "ಬ್ರ್ಯಾಂಡನ್ಬರ್ಗ್",
+   "ಮೆಕ್ಲೆನ್ಬರ್ಗ್-ವೋರ್ಪೊಮೆರ್ನ್",
+   "ರೈನ್ ಲ್ಯಾಂಡ್-ಪಲಟಿನೇಟ್",
+   "ಲೋಯರ್ ಸ್ಯಾಕ್ಸೋನಿ",
+   "ಶ್ಲೆಸ್ವಿಗ್-ಹೋಲ್ಸ್ಟೈನ್",
+   "ಸಾರ್ಲ್ಯಾಂಡ್",
+   "ಸ್ಯಾಕ್ಸೋನಿ",
+   "ಸ್ಯಾಕ್ಸೋನಿ-ಅನ್ಹಾಲ್ಟ್",
+   "ಹೆಸ್ಸೆ",
+   "ಹ್ಯಾಂಬರ್ಗ್"
+  ],
+  "ko": [
+   "노르트라인베스트팔렌주",
+   "니더작센주",
+   "라인란트팔츠주",
+   "메클렌부르크포어포메른주",
+   "바덴뷔르템베르크주",
+   "바이에른주",
+   "베를린",
+   "브란덴부르크주",
+   "브레멘주",
+   "슐레스비히홀슈타인주",
+   "자를란트주",
+   "작센안할트주",
+   "작센주",
+   "튀링겐주",
+   "함부르크",
+   "헤센주"
+  ],
+  "ku": [
+   "Baden-Württemberg",
+   "Bavyera",
+   "Berlîn",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen-Anhalt",
+   "Saksonya",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "ky": [
+   "Бавария",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Гамбург",
+   "Гессен",
+   "Заксен-Анхальт",
+   "Саар",
+   "Саксония",
+   "Тюрингия",
+   "Түндүк Рейн-Вестфалия",
+   "Шлесвик-Гөлштейн"
+  ],
+  "lb": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niddersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "lo": [
+   "ເບີລິນ"
+  ],
+  "lt": [
+   "Badenas-Viurtembergas",
+   "Bavarija",
+   "Berlynas",
+   "Brandenburgas",
+   "Brėmenas",
+   "Hamburgas",
+   "Hesenas",
+   "Meklenburgas-Pomeranija",
+   "Reino kraštas-Pfalcas",
+   "Saksonija",
+   "Saksonija-Anhaltas",
+   "Saro kraštas",
+   "Tiuringija",
+   "Šiaurės Reinas-Vestfalija",
+   "Šlėzvigas-Holšteinas",
+   "Žemutinė Saksonija"
+  ],
+  "lv": [
+   "Bavārija",
+   "Berlīne",
+   "Brandenburga",
+   "Brēmene",
+   "Bādene-Virtemberga",
+   "Hamburga",
+   "Hesene",
+   "Lejassaksija",
+   "Mēklenburga-Priekšpomerānija",
+   "Reinzeme-Pfalca",
+   "Saksija",
+   "Saksija-Anhalte",
+   "Tīringene",
+   "Ziemeļreina-Vestfālene",
+   "Zāra",
+   "Šlēsviga-Holšteina"
+  ],
+  "mg": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "mi": [
+   "Hamupēke",
+   "Pearīni"
+  ],
+  "mk": [
+   "Баварија",
+   "Баден-Виртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен",
+   "Долна Саксонија",
+   "Мекленбург-Западна Померанија",
+   "Рајнска област-Пфалц",
+   "Саксонија",
+   "Саксонија-Анхалт",
+   "Сар",
+   "Северна Рајна-Вестфалија",
+   "Тирингија",
+   "Хамбург",
+   "Хесен",
+   "Шлезвиг-Холштајн"
+  ],
+  "ml": [
+   "തുറിഞ്ചിയ",
+   "നോർത്ത് റൈൻ-വെസ്റ്റ്ഫാലിയ",
+   "ബവേറിയ",
+   "ബാഡൻ-വ്യൂർട്ടംബർഗ്",
+   "ബെർലിൻ",
+   "ബ്രാൻഡൻബർഗ്",
+   "മെക്ക്ലെൻബുർഗ്-ഫൊർപ്പോമേൻ",
+   "റൈൻലാൻഡ്-പലാറ്റിനേറ്റ്",
+   "ലോവർ സാക്സണി",
+   "ഷ്ലെസ്വിഗ്-ഹോൾസ്റ്റൈൻ",
+   "സാക്സണി",
+   "സാക്സണി-അൻഹാൾട്ട്",
+   "സാർലാൻഡ്",
+   "ഹാംബർഗ്"
+  ],
+  "mn": [
+   "Бавар",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен муж",
+   "Доор Саксон",
+   "Заарланд",
+   "Мекленбург – Өрнө Померан",
+   "Райнланд-Пфальц",
+   "Саксон",
+   "Саксон-Анхальт",
+   "Тюринг",
+   "Умар Райн-Вестфален",
+   "Хамбург",
+   "Хессен",
+   "Шлесвиг-Хольштайн"
+  ],
+  "mr": [
+   "जाक्सन",
+   "जाक्सन-आनहाल्ट",
+   "जारलांड",
+   "थ्युरिंगेन",
+   "नीडर जाक्सन",
+   "नोर्डऱ्हाइन-वेस्टफालन",
+   "बर्लिन",
+   "बाडेन-व्युर्टेंबर्ग",
+   "बायर्न",
+   "ब्रांडेनबुर्ग",
+   "ब्रेमन",
+   "मेक्लेनबुर्ग-फोरपोमेर्न",
+   "र्‍हाइनलांड-फाल्त्स",
+   "श्लेस्विग-होल्श्टाइन",
+   "हांबुर्ग",
+   "हेसेन"
+  ],
+  "ms": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hesse",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "mt": [
+   "Amburgu",
+   "Baden-Württemberg",
+   "Bavarja",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sassonja",
+   "Sassonja t’Isfel",
+   "Sassonja-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "my": [
+   "ဘာဗေးရီးယားပြည်နယ်",
+   "ဘာလင်မြို့",
+   "ဟမ်းဗတ်မြို့"
+  ],
+  "nb": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "ne": [
+   "ठुरुंगिया",
+   "नर्थ राइन वेस्टफेलिया",
+   "बर्लिन",
+   "बाडेन-वुर्टेम्बर्ग",
+   "बाभारिया",
+   "ब्रेमेन",
+   "ब्रैंडेनबर्ग",
+   "मेक्लेनबर्ग-वोर्पोमेर्न",
+   "राइनल्यान्ड पालाटिनेट",
+   "श्लेसविग-होल्सटीन",
+   "सारल्यान्ड",
+   "स्याक्सोनी",
+   "हेसे",
+   "ह्याम्बर्ग"
+  ],
+  "nl": [
+   "Baden-Württemberg",
+   "Beieren",
+   "Berlijn",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Voor-Pommeren",
+   "Nedersaksen",
+   "Noordrijn-Westfalen",
+   "Rijnland-Palts",
+   "Saarland",
+   "Saksen",
+   "Saksen-Anhalt",
+   "Sleeswijk-Holstein",
+   "Thüringen"
+  ],
+  "om": [
+   "Barliin"
+  ],
+  "pa": [
+   "ਉੱਤਰੀ ਰਾਈਨ-ਪੱਛਮੀ ਫ਼ਾਲਨ",
+   "ਜ਼ਾਕਸਨ",
+   "ਜ਼ਾਰਲਾਂਡ",
+   "ਬਰਲਿਨ",
+   "ਬਾਈਆਨ",
+   "ਬਾਡਨ-ਵਰਟਮਬਰਕ",
+   "ਬ੍ਰਾਂਡਨਬੁਰਗ",
+   "ਬ੍ਰੈਮਨ",
+   "ਹਾਮਬੁਰਗ",
+   "ਹੈੱਸਨ"
+  ],
+  "pl": [
+   "Badenia-Wirtembergia",
+   "Bawaria",
+   "Berlin",
+   "Brandenburgia",
+   "Brema",
+   "Dolna Saksonia",
+   "Hamburg",
+   "Hesja",
+   "Meklemburgia-Pomorze Przednie",
+   "Nadrenia Północna-Westfalia",
+   "Nadrenia-Palatynat",
+   "Saara",
+   "Saksonia",
+   "Saksonia-Anhalt",
+   "Szlezwik-Holsztyn",
+   "Turyngia"
+  ],
+  "ps": [
+   "بادن ورتمبرګ",
+   "بایرن",
+   "براندېنبورګ",
+   "برلين",
+   "برېمن",
+   "تورینګن",
+   "زاخسن",
+   "زاخسن-انهالت",
+   "سارلينډ",
+   "شلسویګ-هولشتاین",
+   "مکلنبورګ-فورپومرن",
+   "نوردراین-وستفالن",
+   "نیدرزاخسن",
+   "هامبورگ",
+   "هسن"
+  ],
+  "pt": [
+   "Baden-Württemberg",
+   "Baixa Saxônia",
+   "Baviera",
+   "Berlim",
+   "Brandemburgo",
+   "Brandenburg",
+   "Bremen",
+   "Hamburgo",
+   "Hesse",
+   "Mecklemburgo-Pomerânia Ocidental",
+   "Renânia do Norte-Vestfália",
+   "Renânia-Palatinado",
+   "Sarre",
+   "Saxónia",
+   "Saxónia-Anhalt",
+   "Saxônia",
+   "Saxônia-Anhalt",
+   "Schleswig-Holstein",
+   "Turíngia"
+  ],
+  "qu": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen suyu",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "rn": [
+   "Berlin"
+  ],
+  "ro": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessa",
+   "Mecklenburg-Pomerania Inferioară",
+   "Renania de Nord-Westfalia",
+   "Renania-Palatinat",
+   "Saarland",
+   "Saxonia",
+   "Saxonia Inferioară",
+   "Saxonia-Anhalt",
+   "Schleswig-Holstein",
+   "Turingia"
+  ],
+  "ru": [
+   "Бавария",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен",
+   "Гамбург",
+   "Гессен",
+   "Мекленбург-Передняя Померания",
+   "Нижняя Саксония",
+   "Рейнланд-Пфальц",
+   "Саар",
+   "Саксония",
+   "Саксония-Анхальт",
+   "Северный Рейн-Вестфалия",
+   "Тюрингия",
+   "Шлезвиг-Гольштейн"
+  ],
+  "rw": [
+   "Berlin"
+  ],
+  "sd": [
+   "برانڊن برگ",
+   "برلن، جرمني",
+   "بويريا",
+   "بيڊن ورٽمبرگ",
+   "رائن لينڊ پئليٽينيٽ",
+   "سئڪسني",
+   "سئڪسني اينھالٽ",
+   "سارلنڊ",
+   "شليس وگ ھوليسٽن",
+   "لوئر سئڪسني",
+   "ميڪلن برگ فرو پامرن",
+   "نارٿ رائن وستڦيليا",
+   "ٿورنجيا",
+   "ھئمبرگ(شھر)",
+   "ھيسن"
+  ],
+  "si": [
+   "උතුරු රයිනේ- වෙස්ට්ෆාලියා",
+   "තුරින්ජියා",
+   "පහල සැක්සොනි",
+   "බර්ලිනය",
+   "බවයිරා",
+   "බ්‍රන්ඩෙන්බර්ග්",
+   "බාඩෙන්-වුට්ටම්බර්ග්",
+   "මෙකෙලන්බර්ග් -වොර්පොම්මෙම්",
+   "රයින්ලන්ඩ් පිෆආල්ස්",
+   "ශ්ලෙස්විග්-හොල්ස්ටයින්",
+   "සාර්ලන්ඩ්",
+   "සැක්සොනි",
+   "සැක්සොනි-අන්හල්ට්",
+   "හැම්බර්ග්",
+   "හෙසේ",
+   "ෆ්‍රී හන්සියටික් බ්‍රිමෙන් නගරය"
+  ],
+  "sk": [
+   "Bavorsko",
+   "Berlín",
+   "Brandenbursko",
+   "Brémy",
+   "Bádensko-Württembersko",
+   "Dolné Sasko",
+   "Durínsko",
+   "Hamburg",
+   "Hesensko",
+   "Meklenbursko-Predpomoransko",
+   "Porýnie-Falcko",
+   "Sasko",
+   "Sasko-Anhaltsko",
+   "Severné Porýnie-Vestfálsko",
+   "Sársko",
+   "Šlezvicko-Holštajnsko"
+  ],
+  "sl": [
+   "Baden - Württemberg",
+   "Bavarska",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg - Predpomorjanska",
+   "Porenje - Pfalška",
+   "Posarje",
+   "Saška",
+   "Saška - Anhalt",
+   "Schleswig - Holstein",
+   "Severno Porenje - Vestfalija",
+   "Spodnja Saška",
+   "Turingija"
+  ],
+  "sm": [
+   "Perelini"
+  ],
+  "so": [
+   "Baarliin",
+   "Niedersachsen"
+  ],
+  "sq": [
+   "Baden-Vyrtemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburgu",
+   "Hesia",
+   "Mecklenburg-Vorpommern",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Saksonia",
+   "Saksonia Anhalt",
+   "Saksonia e Ulët",
+   "Schleswig-Holstein",
+   "Turingia"
+  ],
+  "sr": [
+   "Баварска",
+   "Баден-Виртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен",
+   "Доња Саксонија",
+   "Мекленбург-Западна Померанија",
+   "Рајна-Палатинат",
+   "Саксонија",
+   "Саксонија-Анхалт",
+   "Сарланд",
+   "Северна Рајна-Вестфалија",
+   "Тирингија",
+   "Хамбург",
+   "Хесен",
+   "Шлезвиг-Холштајн"
+  ],
+  "st": [
+   "Berlin"
+  ],
+  "sv": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "sw": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Hamburg",
+   "Hesse",
+   "Jimbo la Bremen",
+   "Mecklenburg-Pomerini Magharibi",
+   "Rhine Kaskazini-Westfalia",
+   "Rhine-Palatino",
+   "Saar",
+   "Saksonia",
+   "Saksonia Chini",
+   "Saksonia-Anhalt",
+   "Schleswig-Holstein",
+   "Thuringia"
+  ],
+  "ta": [
+   "கெஸ்சன்",
+   "சாக்ஸ்சனி",
+   "சாக்ஸ்சனி-அன்ஹால்ட்",
+   "சார்லாந்து",
+   "சிலெஸ்விக்-ஹொல்ஸ்டெயின்",
+   "துரின்ஜியா",
+   "பவேரியா",
+   "பிரான்டென்பர்க்",
+   "பிரெமென்",
+   "பெர்லின்",
+   "பேடன்-வர்ட்டென்பர்க்",
+   "மெக்லென்பர்க்-வொர்ப்பொம்மெர்ன்",
+   "ரைன்லாந்து-பலென்டினேட்",
+   "லோயர் சாக்ஸ்சனி",
+   "வட ரைன்-வெஸ்ட்ஃபாலியா",
+   "ஹாம்பெர்க்"
+  ],
+  "te": [
+   "తురింగియా",
+   "నార్త్‌ రైన్-వెస్ట్‌ఫాలియా",
+   "ఫ్రీ హాన్సీటిక్ సిటీ ఆఫ్ బ్రెమెన్",
+   "బవేరియా",
+   "బాడెన్-వుటెంబర్గ్",
+   "బెర్లిన్",
+   "బ్రాండెన్బర్గ్",
+   "మెక్లెన్బర్గ్-వోర్పెమెమ్",
+   "రైన్లాండ్-పాలాటినేట్",
+   "లోవర్ సాక్సోనీ",
+   "ష్లెస్విగ్-హోల్‌స్టీన్",
+   "సాక్సోనీ",
+   "సాక్సోనీ-అన్హాల్ట్",
+   "సార్లాండ్",
+   "హెస్",
+   "హ్యాంబర్గ్"
+  ],
+  "tg": [
+   "Бавария",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен",
+   "Заар",
+   "Мекленбург-Форпоммерн",
+   "Райнланд-Пфалс",
+   "Рейн-Вестфалияи Шимолӣ",
+   "Саксония",
+   "Саксония-Анҳалт",
+   "Саксонияи Поин",
+   "Тӯринген",
+   "Шлезвиг-Ҳолштайн",
+   "Ҳамбург",
+   "Ҳессен"
+  ],
+  "th": [
+   "รัฐชเลสวิช-ฮ็อลชไตน์",
+   "รัฐซัคเซิน",
+   "รัฐซาร์ลันท์",
+   "รัฐทือริงเงิน",
+   "รัฐนอร์ทไรน์-เว็สท์ฟาเลิน",
+   "รัฐนีเดอร์ซัคเซิน",
+   "รัฐบรันเดินบวร์ค",
+   "รัฐบาเดิน-เวือร์ทเทิมแบร์ค",
+   "รัฐเบรเมิน",
+   "รัฐเมคเลินบวร์ค-ฟอร์พ็อมเมิร์น",
+   "รัฐเฮ็สเซิน",
+   "รัฐแซกโซนี-อันฮัลต์",
+   "รัฐไบเอิร์น",
+   "รัฐไรน์ลันท์-ฟัลทซ์",
+   "ฮัมบวร์ค",
+   "เบอร์ลิน"
+  ],
+  "ti": [
+   "በርሊን"
+  ],
+  "tk": [
+   "Baden-Württemberg",
+   "Bawariýa",
+   "Berlin",
+   "Gamburg",
+   "Hessen"
+  ],
+  "tl": [
+   "Baden-Wurtemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hesse",
+   "Hilagang Renania-Westfalia",
+   "Mababang Sahonya",
+   "Mecklenburg-Vorpommern",
+   "Renania-Palatinado",
+   "Saarland",
+   "Sahonya",
+   "Sahonya-Anhalt",
+   "Schleswig-Holstein",
+   "Turingia"
+  ],
+  "to": [
+   "Hamipuki",
+   "Pēlini"
+  ],
+  "tr": [
+   "Aşağı Saksonya",
+   "Baden-Württemberg",
+   "Bavyera",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Kuzey Ren-Vestfalya",
+   "Mecklenburg-Vorpommern",
+   "Renanya-Palatina",
+   "Saarland",
+   "Saksonya",
+   "Saksonya-Anhalt",
+   "Schleswig-Holstein",
+   "Türingiya"
+  ],
+  "tt": [
+   "Бавария",
+   "Баден-Вюртемберг",
+   "Берлин",
+   "Бранденбург",
+   "Бремен җире",
+   "Мекленбург-Алгы Померания",
+   "Райнланд-Пфальц",
+   "Саар",
+   "Саксония ирекле дәүләте",
+   "Саксония-Анһальт",
+   "Түбән Саксония",
+   "Түрингия",
+   "Төньяк Райн-Вестфалия",
+   "Шлезвиг-Һольштейн",
+   "Һамбург",
+   "Һессен"
+  ],
+  "ug": [
+   "Bérlin",
+   "Hamburg"
+  ],
+  "uk": [
+   "Баварія",
+   "Баден-Вюртемберг",
+   "Берлін",
+   "Бранденбург",
+   "Бремен",
+   "Гамбург",
+   "Гессен",
+   "Мекленбург — Передня Померанія",
+   "Нижня Саксонія",
+   "Північний Рейн — Вестфалія",
+   "Рейнланд-Пфальц",
+   "Саарланд",
+   "Саксонія",
+   "Саксонія-Ангальт",
+   "Тюрингія",
+   "Шлезвіг-Гольштейн"
+  ],
+  "ur": [
+   "بادن-وورتمبرگ",
+   "برلن",
+   "برمن",
+   "برندنبرگ",
+   "بواریا",
+   "تورینگن",
+   "رائن لینڈ-پلاتینیت",
+   "زاکسن",
+   "زاکسن-آنہالت",
+   "سارلنڈ",
+   "شلسویگ-ہولشتائن",
+   "مکلنبرگ-ورپورمرن",
+   "نوردرائن-ویسٹ فالیا",
+   "نیدرزاکسن",
+   "ہامبرگ",
+   "ہیسے"
+  ],
+  "uz": [
+   "Baden-Vyurtemberg",
+   "Bavariya",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Gamburg",
+   "Hessen",
+   "Meklenburg-Old Pomeraniya",
+   "Niedersachsen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Saksoniya",
+   "Saksoniya-Anhalt",
+   "Schleswig-Holstein",
+   "Shimoliy Reyn-Vestfaliya",
+   "Turingiya"
+  ],
+  "vi": [
+   "Baden-Württemberg",
+   "Bayern",
+   "Berlin",
+   "Brandenburg",
+   "Bremen",
+   "Hamburg",
+   "Hessen",
+   "Mecklenburg-Vorpommern",
+   "Niedersachsen",
+   "Nordrhein-Westfalen",
+   "Rheinland-Pfalz",
+   "Saarland",
+   "Sachsen",
+   "Sachsen-Anhalt",
+   "Schleswig-Holstein",
+   "Thüringen"
+  ],
+  "xh": [
+   "Hamburg",
+   "I-Berlin"
+  ],
+  "yo": [
+   "Baden-Württemberg",
+   "Bavaria",
+   "Berlin",
+   "Brandenburg",
+   "Free Hanseatic City of Bremen",
+   "Hamburg",
+   "Hesse",
+   "Lower Saxony",
+   "Mecklenburg-Western Pomerania",
+   "North Rhine-Westphalia",
+   "Rhineland-Palatinate",
+   "Saarland",
+   "Saxony",
+   "Saxony-Anhalt",
+   "Schleswig-Holstein",
+   "Thuringia"
+  ],
+  "zh": [
+   "下萨克森州",
+   "下薩克森州",
+   "不來梅州",
+   "不来梅州",
+   "什列斯威-霍爾斯坦",
+   "勃兰登堡州",
+   "勃蘭登堡州",
+   "北莱茵-威斯特法伦州",
+   "北萊茵-威斯特法連邦",
+   "图林根州",
+   "圖林根州",
+   "巴伐利亚州",
+   "巴伐利亞州",
+   "巴登-符腾堡州",
+   "柏林",
+   "梅克伦堡－前波美拉尼亚",
+   "梅克倫堡－前波美拉尼亞",
+   "汉堡",
+   "漢堡",
+   "石勒苏益格-荷尔斯泰因",
+   "莱茵兰-普法尔茨州",
+   "萊因蘭-法爾茲",
+   "萨克森-安哈尔特州",
+   "萨克森州",
+   "萨克森自由州",
+   "萨尔兰州",
+   "薩克森-安哈爾特州",
+   "薩克森州",
+   "薩爾蘭州",
+   "黑森州"
+  ],
+  "zu": [
+   "Baden-Württemberg",
+   "Brandenburg",
+   "Hamburg",
+   "IBerlini"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Aken",
+   "Augsburg",
+   "Berlyn",
+   "Bielefeld",
+   "Bochum, Duitsland",
+   "Bonn",
+   "Bremen",
+   "Brunswyk",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Keulen",
+   "Kiel, Duitsland",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Neurenberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal, Duitsland"
+  ],
+  "am": [
+   "ሃምቡርግ",
+   "ሃኖቨር",
+   "ላይፕጽግ",
+   "ሙኒክ",
+   "ማንሃይም",
+   "ሽቱትጋርት",
+   "በርሊን",
+   "ብሬመን",
+   "ቦን",
+   "ቪስባድን",
+   "ኑረምበርግ",
+   "አኽን",
+   "ኧስን",
+   "ኪል",
+   "ኮልን",
+   "ዱይስቡርግ፣ ጀርመን",
+   "ዲውስልዶርፍ",
+   "ድረስደን",
+   "ዶርትሙንት",
+   "ፍራንክፉርት"
+  ],
+  "ar": [
+   "آخن",
+   "آوغسبورغ",
+   "ألطونة",
+   "إسن",
+   "براونشفايغ",
+   "برلين",
+   "بريمن",
+   "بوخوم",
+   "بون",
+   "بيلفلد",
+   "درسدن",
+   "دورتموند",
+   "دوسلدورف",
+   "دويسبورغ",
+   "شتوتغارت",
+   "غلزنكيرشن",
+   "فرانكفورت",
+   "فوبرتال",
+   "فيسبادن",
+   "كارلسروه",
+   "كولونيا",
+   "كيل",
+   "لايبزيغ",
+   "منهايم",
+   "مونستر",
+   "مونشنغلادباخ",
+   "ميونخ",
+   "نورنبرغ",
+   "هامبورغ",
+   "هانوفر"
+  ],
+  "ay": [
+   "Berlin",
+   "Bonn",
+   "Bremen",
+   "Dresden",
+   "Düsseldorf",
+   "Hamburg suyu",
+   "Hannover",
+   "Kiel",
+   "München",
+   "Stuttgart",
+   "Wiesbaden"
+  ],
+  "az": [
+   "Aaxen",
+   "Auqsburq",
+   "Berlin",
+   "Bielefeld",
+   "Bonn",
+   "Boxum",
+   "Braunşveyq",
+   "Bremen",
+   "Dortmund",
+   "Drezden",
+   "Duysburq",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt-Mayn",
+   "Gelzenkirxen",
+   "Hamburq",
+   "Hannover",
+   "Karlsrue",
+   "Kil",
+   "Köln",
+   "Leypsiq",
+   "Manhaym",
+   "Mönxenqladbax",
+   "Münster",
+   "Münxen",
+   "Nürnberq",
+   "Visbaden",
+   "Vuppertal",
+   "Ştutqart"
+  ],
+  "be": [
+   "Альтона",
+   "Ахен",
+   "Аўгсбург",
+   "Берлін",
+   "Бон",
+   "Бохум",
+   "Браўншвайг",
+   "Брэмен",
+   "Білефельд",
+   "Вуперталь",
+   "Вісбадэн",
+   "Гамбург",
+   "Гановер",
+   "Гельзенкірхен",
+   "Дзюсельдорф",
+   "Дортмунд",
+   "Дрэздэн",
+   "Дуйсбург",
+   "Карлсруэ",
+   "Кёльн",
+   "Кіль",
+   "Лейпцыг",
+   "Мангейм",
+   "Мюнстэр",
+   "Мюнхен",
+   "Мёнхенгладбах",
+   "Нюрнберг",
+   "Франкфурт-на-Майне",
+   "Штутгарт",
+   "Эсэн"
+  ],
+  "bg": [
+   "Аахен",
+   "Алтона",
+   "Аугсбург",
+   "Берлин",
+   "Билефелд",
+   "Бон",
+   "Бохум",
+   "Брауншвайг",
+   "Бремен",
+   "Висбаден",
+   "Вупертал",
+   "Гелзенкирхен",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дюселдорф",
+   "Есен",
+   "Карлсруе",
+   "Кил",
+   "Кьолн",
+   "Лайпциг",
+   "Манхайм",
+   "Мьонхенгладбах",
+   "Мюнстер",
+   "Мюнхен",
+   "Нюрнберг",
+   "Франкфурт на Майн",
+   "Хамбург",
+   "Хановер",
+   "Щутгарт"
+  ],
+  "bn": [
+   "আউগসবুর্গ",
+   "আখেন",
+   "উইচবাডেন",
+   "উপার্টাল",
+   "এসেন",
+   "কার্লসরুহে",
+   "কিল",
+   "কোলন",
+   "গেলচেনকিকেন",
+   "ডর্টমুন্ড",
+   "ডুসেলডর্ফ",
+   "ড্রেসডেন",
+   "দুইচবার্গ",
+   "নুরেমবার্গ",
+   "ফ্রাঙ্কফুর্ট",
+   "বন",
+   "বার্লিন",
+   "বীলেফেল্ড",
+   "বোখুম",
+   "ব্রঞ্চউইগ",
+   "ব্রেমেন",
+   "মনকানগ্লাদবা",
+   "মানহাইম",
+   "মিউনিখ",
+   "মুনস্টার",
+   "লাইপ্‌ৎসিশ",
+   "স্টুটগার্ট",
+   "হানোফার",
+   "হামবুর্গ"
+  ],
+  "bo": [
+   "པེར་ལིན །",
+   "བྷོ་ཨིན།"
+  ],
+  "bs": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bonn",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt na Majni",
+   "Hamburg",
+   "Hannover",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "München",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden"
+  ],
+  "ca": [
+   "Altona",
+   "Aquisgrà",
+   "Augsburg",
+   "Berlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brunsvic",
+   "Colònia",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt del Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "Múnic",
+   "Münster",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ckb": [
+   "ئاخن",
+   "ئاوگسبۆرگ",
+   "ئێسن",
+   "براونشڤایگ",
+   "برێمن",
+   "بۆخوم",
+   "بۆن، ئەڵمانیا",
+   "بیلفێلد",
+   "بەرلین",
+   "درێسدن",
+   "دوسلدۆرف",
+   "دویسبورگ",
+   "دۆرتموند",
+   "شتوتگارت",
+   "فرانکفورت",
+   "لایپزیگ",
+   "مانھایم",
+   "مونستەر",
+   "مونشنگلادباخ",
+   "میونشن",
+   "نۆریمبێرگ",
+   "ووپارتال",
+   "ڤیسبادن",
+   "کارلسرووە",
+   "کۆلن",
+   "کیل",
+   "گێلزنکیرشن",
+   "ھامبورگ",
+   "ھانۆفەر"
+  ],
+  "cs": [
+   "Altona",
+   "Augsburg",
+   "Berlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Brémy",
+   "Cáchy",
+   "Dortmund",
+   "Drážďany",
+   "Duisburg",
+   "Düsseldorf",
+   "Frankfurt nad Mohanem",
+   "Gelsenkirchen",
+   "Hamburk",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Kolín nad Rýnem",
+   "Lipsko",
+   "Mannheim",
+   "Mnichov",
+   "Mönchengladbach",
+   "Münster",
+   "Norimberk",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "cy": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Cwlen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "da": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamborg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "de": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "el": [
+   "Άαχεν",
+   "Άλτονα",
+   "Άουγκσμπουργκ",
+   "Έσσεν",
+   "Αμβούργο",
+   "Αννόβερο",
+   "Βίζμπαντεν",
+   "Βερολίνο",
+   "Βούπερταλ",
+   "Βρέμη",
+   "Βόννη",
+   "Γκελζενκίρχεν",
+   "Δρέσδη",
+   "Κίελο",
+   "Καρλσρούη",
+   "Κολωνία",
+   "Λειψία",
+   "Μάνχαϊμ",
+   "Μενχενγκλάντμπαχ",
+   "Μπίλεφελντ",
+   "Μπράουνσβαϊγκ",
+   "Μπόχουμ",
+   "Μόναχο",
+   "Μύνστερ",
+   "Ντούισμπουργκ",
+   "Ντόρτμουντ",
+   "Ντύσσελντορφ",
+   "Νυρεμβέργη",
+   "Στουτγκάρδη",
+   "Φρανκφούρτη"
+  ],
+  "en": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brunswick",
+   "Cologne",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hanover",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Munich",
+   "Mönchengladbach",
+   "Münster",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "eo": [
+   "Aachen",
+   "Altona",
+   "Aŭgsburgo",
+   "Berlino",
+   "Bielefeld",
+   "Bochum",
+   "Bonno",
+   "Bremeno",
+   "Brunsvigo",
+   "Dortmundo",
+   "Dresdeno",
+   "Duisburg",
+   "Duseldorfo",
+   "Essen",
+   "Frankfurto ĉe Majno",
+   "Gelsenkirchen",
+   "Hamburgo",
+   "Hanovro",
+   "Karlsruhe",
+   "Kiel",
+   "Kolonjo",
+   "Leipzig",
+   "Mannheim",
+   "Munkeno",
+   "Mönchengladbach",
+   "Münster",
+   "Nurenbergo",
+   "Stutgarto",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "es": [
+   "Aquisgrán",
+   "Augsburgo",
+   "Berlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brunswick",
+   "Colonia",
+   "Dortmund",
+   "Dresde",
+   "Duisburgo",
+   "Düsseldorf",
+   "Essen",
+   "Fráncfort del Meno",
+   "Gelsenkirchen",
+   "Hamburgo",
+   "Hamburgo-Altona",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "Múnich",
+   "Münster",
+   "Núremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "et": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berliin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "eu": [
+   "Akisgran",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brunswick",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hanburgo",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Kolonia",
+   "Leipzig",
+   "Mannheim",
+   "Munich",
+   "Mönchengladbach",
+   "Münster",
+   "Nurenberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "fa": [
+   "آخن",
+   "آوگسبورگ",
+   "اسن",
+   "اشتوتگارت",
+   "التونا",
+   "براونشوایگ",
+   "برلین",
+   "برمن",
+   "بن",
+   "بوخوم",
+   "بیله‌فلد",
+   "درسدن",
+   "دورتموند",
+   "دوسلدورف",
+   "دویسبورگ",
+   "فرانکفورت آم ماین",
+   "لایپزیگ",
+   "مانهایم",
+   "مونستر",
+   "مونشن‌گلادباخ",
+   "مونیخ",
+   "نورنبرگ",
+   "هامبورگ",
+   "هانوفر",
+   "ووپرتال",
+   "ویسبادن",
+   "کارلسروهه",
+   "کلن",
+   "کیل",
+   "گلزنکیرشن"
+  ],
+  "fi": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berliini",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hampuri",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "fj": [
+   "Augsburg",
+   "Berlin",
+   "Bonn",
+   "Dresden",
+   "Hamburg",
+   "Leipzig",
+   "Munich"
+  ],
+  "fo": [
+   "Berlin",
+   "Bonn",
+   "Frankfurt am Main",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "München",
+   "Stuttgart",
+   "Wiesbaden"
+  ],
+  "fr": [
+   "Aix-la-Chapelle",
+   "Augsbourg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Brunswick",
+   "Brême",
+   "Cologne",
+   "Dortmund",
+   "Dresde",
+   "Duisbourg",
+   "Düsseldorf",
+   "Essen",
+   "Francfort-sur-le-Main",
+   "Gelsenkirchen",
+   "Hambourg",
+   "Hambourg-Altona",
+   "Hanovre",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Munich",
+   "Mönchengladbach",
+   "Münster",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ga": [
+   "Aachen",
+   "Augsburg",
+   "Beirlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brunswick",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "gl": [
+   "Altona",
+   "Aquisgrán",
+   "Augsburgo",
+   "Berlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Colonia",
+   "Dortmund",
+   "Dresden",
+   "Duisburgo",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburgo",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "Múnic",
+   "Münster",
+   "Núremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "gn": [
+   "Berlin",
+   "Hamburgo",
+   "Múnich"
+  ],
+  "gu": [
+   "આકેન",
+   "એસેન",
+   "ઓગ્સબર્ગ",
+   "કાર્લ્સરુહ",
+   "કિએલ",
+   "કોલોગ્ને",
+   "ગેલ્સેનકિચેન",
+   "ડુઈસબર્ગ",
+   "ડુસેલડૉર્ફ",
+   "ડોર્ટમુંડ",
+   "ડ્રેસ્ડેન",
+   "ન્યુરેમ્બર્ગ",
+   "ફ્રેંકફર્ટ",
+   "બર્લિન",
+   "બીલેફેલ્ડ",
+   "બોકમ",
+   "બોન",
+   "બ્રેમેન",
+   "બ્રૌન્ચવેગ",
+   "મૅનહેમ",
+   "મોનચેનગ્લાડબાક",
+   "મ્યૂનિખ",
+   "લેઇપઝિગ",
+   "વીસબાડેન",
+   "વુપેર્ટલ",
+   "સ્ટુટગાર્ટ",
+   "હેનોવર",
+   "હેમ્બર્ગ"
+  ],
+  "ha": [
+   "Berlin",
+   "Bielefeld",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hanover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "München",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "he": [
+   "אאוגסבורג",
+   "אאכן",
+   "אלטונה",
+   "אסן",
+   "בוכום",
+   "בון",
+   "בילפלד",
+   "בראונשווייג",
+   "ברלין",
+   "ברמן",
+   "גלזנקירכן",
+   "דורטמונד",
+   "דיסבורג",
+   "דיסלדורף",
+   "דרזדן",
+   "המבורג",
+   "הנובר",
+   "וופרטל",
+   "ויסבאדן",
+   "לייפציג",
+   "מינכן",
+   "מינסטר",
+   "מנהיים",
+   "מנשנגלדבך",
+   "נירנברג",
+   "פרנקפורט על המיין",
+   "קיל",
+   "קלן",
+   "קרלסרוהה",
+   "שטוטגרט"
+  ],
+  "hi": [
+   "आउग्सबर्ग",
+   "आख़न",
+   "एस्सेन",
+   "कार्ल्सरूहे",
+   "कील",
+   "कोलोन",
+   "गेलसेनकिर्चेन",
+   "डसेलडॉर्फ़",
+   "डुइसबुर्ग",
+   "डॉर्टमुंड",
+   "ड्रेसडेन",
+   "नूर्नबर्ग",
+   "फ़्रैंकफ़र्ट",
+   "बर्लिन",
+   "बीएलफेल्ड",
+   "बॉन",
+   "बोख़ुम",
+   "ब्राउनश्वाइग",
+   "ब्रेमेन",
+   "मानहाइम",
+   "मुंस्टर",
+   "मोन्शनग्लाडबाख़",
+   "म्यूनिख",
+   "लाइपत्सिग",
+   "वीसबाडन",
+   "वुपरटाल",
+   "श्टुटगार्ट",
+   "हनोवर",
+   "हैम्बर्ग"
+  ],
+  "hr": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt na Majni",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ht": [
+   "Bèlen",
+   "Frankfurt",
+   "Munich"
+  ],
+  "hu": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bréma",
+   "Dortmund",
+   "Drezda",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Lipcse",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "hy": [
+   "Աախեն",
+   "Ալտոնա",
+   "Աուգսբուրգ",
+   "Բեռլին",
+   "Բիլեֆելդ",
+   "Բոխում",
+   "Բոնն",
+   "Բրաունշվայգ",
+   "Բրեմեն",
+   "Գելզենկիրխեն",
+   "Դյուսելդորֆ",
+   "Դորտմունդ",
+   "Դույսբուրգ",
+   "Դրեզդեն",
+   "Էսսեն",
+   "Լայպցիգ",
+   "Կարլսռուե",
+   "Համբուրգ",
+   "Հաննովեր",
+   "Մանհայմ",
+   "Մյոնխենգլադբախ",
+   "Մյունխեն",
+   "Մյունստեր",
+   "Նյուրնբերգ",
+   "Շտուտգարտ",
+   "Վիսբադեն",
+   "Վուպերտալ",
+   "Քիլ",
+   "Քյոլն",
+   "Ֆրանկֆուրտ"
+  ],
+  "id": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Munich",
+   "Mönchengladbach",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "is": [
+   "Aachen",
+   "Berlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brúnsvík",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamborg",
+   "Hannover",
+   "Karlsruhe",
+   "Kíl",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal",
+   "Ágsborg"
+  ],
+  "it": [
+   "Altona",
+   "Amburgo",
+   "Aquisgrana",
+   "Augusta",
+   "Berlino",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Brema",
+   "Colonia",
+   "Dortmund",
+   "Dresda",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Francoforte sul Meno",
+   "Gelsenkirchen",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Lipsia",
+   "Mannheim",
+   "Monaco di Baviera",
+   "Mönchengladbach",
+   "Münster",
+   "Norimberga",
+   "Stoccarda",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ja": [
+   "アウクスブルク",
+   "アーヘン",
+   "エッセン",
+   "カールスルーエ",
+   "キール",
+   "ケルン",
+   "ゲルゼンキルヒェン",
+   "シュトゥットガルト",
+   "デュッセルドルフ",
+   "デュースブルク",
+   "ドルトムント",
+   "ドレスデン",
+   "ニュルンベルク",
+   "ハノーファー",
+   "ハンブルク",
+   "ハンブルク＝アルトナ",
+   "ビーレフェルト",
+   "フランクフルト・アム・マイン",
+   "ブラウンシュヴァイク",
+   "ブレーメン",
+   "ベルリン",
+   "ボン",
+   "ボーフム",
+   "マンハイム",
+   "ミュンスター",
+   "ミュンヘン",
+   "メンヒェングラートバッハ",
+   "ライプツィヒ",
+   "ヴィースバーデン",
+   "ヴッパータール"
+  ],
+  "ka": [
+   "აახენი",
+   "ალტონა",
+   "აუგსბურგი",
+   "ბერლინი",
+   "ბილეფილდი",
+   "ბონი",
+   "ბოხუმი",
+   "ბრაუნშვაიგი",
+   "ბრემენი",
+   "გელზენკირხენი",
+   "დიუსელდორფი",
+   "დორტმუნდი",
+   "დრეზდენი",
+   "დუისბურგი",
+   "ესენი",
+   "ვისბადენი",
+   "ვუპერტალი",
+   "კარლსრუე",
+   "კილი",
+   "კიოლნი",
+   "ლაიფციგი",
+   "მაინის ფრანკფურტი",
+   "მანჰაიმი",
+   "მიონხენგლადბახი",
+   "მიუნსტერი",
+   "მიუნხენი",
+   "ნიურნბერგი",
+   "შტუტგარტი",
+   "ჰამბურგი",
+   "ჰანოვერი"
+  ],
+  "kk": [
+   "Аугсбург",
+   "Ахен",
+   "Берлин",
+   "Билефельд",
+   "Бонн",
+   "Бохум",
+   "Брауншвейг",
+   "Бремен",
+   "Висбаден",
+   "Вупперталь",
+   "Гамбург",
+   "Ганновер",
+   "Гельзенкирхен",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дюссельдорф",
+   "Карлсруэ",
+   "Киль",
+   "Кёльн",
+   "Лейпциг",
+   "Майндағы Франкфурт",
+   "Мангейм",
+   "Мюнстер",
+   "Мюнхен",
+   "Мёнхенгладбах",
+   "Нюрнберг",
+   "Штутгарт",
+   "Эссен"
+  ],
+  "kl": [
+   "Berlin",
+   "Wiesbaden"
+  ],
+  "km": [
+   "ប៊ែរឡាំង"
+  ],
+  "kn": [
+   "ಆಗ್ಸ್ಬರ್ಗ್",
+   "ಆಚೆನ್",
+   "ಎಸ್ಸೆನ್",
+   "ಕಲೋನ್",
+   "ಕಾರ್ಲ್ಸ್ರುಹೆ",
+   "ಕಿಯೆಲ್",
+   "ಗೆಲ್ಸೆನ್ಕಿರ್ಚೆನ್",
+   "ಡಸೆಲ್ಡಾರ್ಫ್",
+   "ಡಾರ್ಟ್ಮುಂಡ್",
+   "ಡುಯಿಸ್ಬರ್ಗ್",
+   "ಡ್ರೆಸ್ಡೆನ್",
+   "ನ್ಯೂರೆಂಬರ್ಗ್",
+   "ಫ್ರಾಂಕ್‌ಫರ್ಟ್",
+   "ಬರ್ಲಿನ್",
+   "ಬಾನ್ನ್",
+   "ಬೈಲ್ಫೆಲ್ಡ್",
+   "ಬೋಚಮ್",
+   "ಬ್ರಾನ್ಜ್ವಿಕ್",
+   "ಬ್ರೆಮೆನ್",
+   "ಮನ್ಹೇಮ್",
+   "ಮೊನ್ಚೆನ್ಗ್ಲ್ಯಾಡ್ಬ್ಯಾಕ್",
+   "ಮ್ಯೂನಿಕ್",
+   "ಲೈಪ್ಜಿಗ್",
+   "ವುಪ್ಪರ್ಟಲ್",
+   "ವೈಸ್ಬಾಡನ್",
+   "ಸ್ಟಟ್ಗಾರ್ಟ್",
+   "ಹ್ಯಾಂಬರ್ಗ್",
+   "ಹ್ಯಾನೋವರ್"
+  ],
+  "ko": [
+   "겔젠키르헨",
+   "뉘른베르크",
+   "도르트문트",
+   "뒤셀도르프",
+   "뒤스부르크",
+   "드레스덴",
+   "라이프치히",
+   "만하임",
+   "묀헨글라트바흐",
+   "뮌스터",
+   "뮌헨",
+   "베를린",
+   "보훔",
+   "부퍼탈",
+   "브라운슈바이크",
+   "브레멘",
+   "비스바덴",
+   "빌레펠트",
+   "슈투트가르트",
+   "아우크스부르크",
+   "아헨",
+   "알토나",
+   "에센",
+   "카를스루에",
+   "쾰른",
+   "프랑크푸르트암마인",
+   "하노버",
+   "함부르크"
+  ],
+  "ku": [
+   "Aachen",
+   "Augsburg",
+   "Berlîn",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Koln",
+   "Leipzig",
+   "Mannheim",
+   "Munîh",
+   "Mönchengladbach",
+   "Münster, Westfalen",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ky": [
+   "Аугсбург",
+   "Ахен",
+   "Берлин",
+   "Билефельд",
+   "Бонн",
+   "Бохум",
+   "Брауншвейг",
+   "Бремен",
+   "Висбаден",
+   "Вупперталь",
+   "Гамбург",
+   "Ганновер",
+   "Гельзенкирхен",
+   "Дортмунд",
+   "Дрезден шаары",
+   "Дуйсбург",
+   "Дүсселдорф",
+   "Карлсруэ",
+   "Киль",
+   "Көлн",
+   "Лейпциг",
+   "Майндагы Франкфурт",
+   "Мүнстер",
+   "Мүнхен",
+   "Мөнхенгладбах",
+   "Нюрнберг",
+   "Штутгарт",
+   "Эссен"
+  ],
+  "lb": [
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Oochen",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "lo": [
+   "ເບີລິນ"
+  ],
+  "lt": [
+   "Achenas",
+   "Altona",
+   "Augsburgas",
+   "Berlynas",
+   "Bochumas",
+   "Bona",
+   "Braunšveigas",
+   "Brėmenas",
+   "Bylefeldas",
+   "Diuseldorfas",
+   "Dortmundas",
+   "Dresdenas",
+   "Duisburgas",
+   "Esenas",
+   "Frankfurtas prie Maino",
+   "Gelzenkirchenas",
+   "Hamburgas",
+   "Hanoveris",
+   "Karlsrūjė",
+   "Kelnas",
+   "Kylis",
+   "Leipcigas",
+   "Manheimas",
+   "Menchengladbachas",
+   "Miunchenas",
+   "Miunsteris",
+   "Niurnbergas",
+   "Vupertalis",
+   "Vysbadenas",
+   "Štutgartas"
+  ],
+  "lv": [
+   "Augsburga",
+   "Berlīne",
+   "Bohuma",
+   "Bonna",
+   "Braunšveiga",
+   "Brēmene",
+   "Bīlefelde",
+   "Diseldorfa",
+   "Dortmunde",
+   "Drēzdene",
+   "Dīsburga",
+   "Esene",
+   "Frankfurte pie Mainas",
+   "Gelzenkirhene",
+   "Hamburga",
+   "Hannovere",
+   "Karlsrūe",
+   "Leipciga",
+   "Manheima",
+   "Menhengladbaha",
+   "Minhene",
+   "Minstere",
+   "Nirnberga",
+   "Vupertāle",
+   "Vīsbādene",
+   "Āhene",
+   "Ķelne",
+   "Ķīle",
+   "Štutgarte"
+  ],
+  "mg": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Franckfort/Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "mi": [
+   "Hamupēke",
+   "Mūniki",
+   "Parewhiti",
+   "Pearīni",
+   "Pono"
+  ],
+  "mk": [
+   "Алтона",
+   "Аугсбург",
+   "Ахен",
+   "Берлин",
+   "Билефелд",
+   "Бон",
+   "Бохум",
+   "Брауншвајг",
+   "Бремен",
+   "Висбаден",
+   "Вупертал",
+   "Гелзенкирхен",
+   "Дисбург",
+   "Диселдорф",
+   "Дортмунд",
+   "Дрезден",
+   "Есен",
+   "Карлсруе",
+   "Келн",
+   "Кил",
+   "Лајпциг",
+   "Манхајм",
+   "Менхенгладбах",
+   "Минстер",
+   "Минхен",
+   "Нирнберг",
+   "Франкфурт на Мајна",
+   "Хамбург",
+   "Хановер",
+   "Штутгарт"
+  ],
+  "ml": [
+   "ആക്കൻ",
+   "എസ്സെൻ",
+   "കാൾസ്റൂഹെ",
+   "കീൽ",
+   "കൊളോൺ",
+   "ഗെൽസെൻകിർചെൻ",
+   "ഡൂസൽഡോർഫ്",
+   "ഡോർട്ട്മുണ്ട്",
+   "ഡ്രെസ്ഡെൻ",
+   "ന്യൂറംബർഗ്",
+   "ഫ്രാൻഫർട്ട്",
+   "ബെർലിൻ",
+   "ബോൺ",
+   "ബ്രമൻ",
+   "മാൻഹൈം",
+   "മ്യൂണിച്ച്",
+   "മ്വെൺസ്റ്റെർ",
+   "ലീപ്സിഗ്",
+   "വീസ്ബാഡൻ",
+   "സ്റ്റുട്ട്ഗാർട്ട്",
+   "ഹാംബർഗ്",
+   "ഹാനോവർ"
+  ],
+  "mn": [
+   "Аугсбург",
+   "Ахен",
+   "Берлин",
+   "Билефельд",
+   "Бонн",
+   "Бохум",
+   "Брауншвайг",
+   "Бремен",
+   "Висбаден",
+   "Вупперталь",
+   "Гельзенкирхен",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дюссельдорф",
+   "Карлсруэ",
+   "Киль",
+   "Кёльн",
+   "Лайпциг",
+   "Майн дахь Франкфурт",
+   "Манхайм",
+   "Мюнстер",
+   "Мюнхен",
+   "Мёнхенгладбах",
+   "Нюрнберг хот",
+   "Хамбург",
+   "Ханновер",
+   "Штуттгарт",
+   "Эссен"
+  ],
+  "mr": [
+   "आउग्सबुर्ग",
+   "आखन",
+   "एसेन",
+   "कार्ल्सरूह",
+   "कील",
+   "क्योल्न",
+   "गेल्सनकर्शन",
+   "डुइसबुर्ग",
+   "डॉर्टमुंड",
+   "ड्युसेलडॉर्फ",
+   "ड्रेस्डेन",
+   "न्युर्नबर्ग",
+   "फ्रांकफुर्ट",
+   "बर्लिन",
+   "बीलेफेल्ड",
+   "बॉन",
+   "बोखुम",
+   "ब्राउनश्वाइग",
+   "ब्रेमन",
+   "मानहाइम",
+   "म्युन्शेन",
+   "म्युन्स्टर",
+   "म्योन्शनग्लाडबाख",
+   "लाइपझिश",
+   "वीसबाडेन",
+   "वुपर्टाल",
+   "श्टुटगार्ट",
+   "हांबुर्ग",
+   "हानोफर"
+  ],
+  "ms": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Cologne",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hanover",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Munich",
+   "Mönchengladbach",
+   "Münster",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "mt": [
+   "Aachen",
+   "Altona",
+   "Amburgu",
+   "Augsburg",
+   "Berlin",
+   "Bonn",
+   "Bremen",
+   "Brunswick",
+   "Dortmund",
+   "Dresden",
+   "Düsseldorf",
+   "Frankfurt",
+   "Hannover",
+   "Karlsruhe",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Munich",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "my": [
+   "ကိုလုန်းမြို့",
+   "ဒပ်ဆဲလ်ဒေါ့ဖ်မြို့",
+   "ဒရက်စဒန်မြို့",
+   "ဖရန့်ဖွတ်မြို့",
+   "ဘရီမန်မြို့",
+   "ဘာလင်မြို့",
+   "မြူးနစ်ချ်မြို့",
+   "လိုက်ပဆစ်မြို့",
+   "ဟန်နိုဗာနယ်",
+   "ဟမ်းဗတ်မြို့"
+  ],
+  "nb": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ne": [
+   "Karlsruhe",
+   "काइल",
+   "कोलोग्ने",
+   "डसेलडॉर्फ़",
+   "डुइसबर्ग",
+   "ड्रेसडेन",
+   "फ्र्याङ्कफर्ट",
+   "बर्लिन",
+   "बोन",
+   "म्यूनिख",
+   "लेइपजिग",
+   "स्टटगर्ट",
+   "हेनोवर",
+   "ह्याम्बर्ग"
+  ],
+  "nl": [
+   "Aken",
+   "Augsburg",
+   "Berlijn",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hamburg-Altona",
+   "Hannover",
+   "Karlsruhe",
+   "Keulen",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Neurenberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "om": [
+   "Barliin"
+  ],
+  "pa": [
+   "ਐੱਸਨ",
+   "ਕਲਨ",
+   "ਕੀਲ",
+   "ਡਰੈਸਡਨ",
+   "ਫ਼ਰਾਂਕਫ਼ੁਰਟ",
+   "ਬਰਲਿਨ",
+   "ਬਰੇਮਨ",
+   "ਬੌਨ",
+   "ਮਿਊਨਿਖ",
+   "ਲਾਈਪਸਿਸ਼",
+   "ਸ਼ਟੁੱਟਗਾਟ",
+   "ਹਾਮਬੁਰਗ",
+   "ਹੈਨੋਫ਼ਾ"
+  ],
+  "pl": [
+   "Akwizgran",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Brema",
+   "Brunszwik",
+   "Dortmund",
+   "Drezno",
+   "Duisburg",
+   "Düsseldorf",
+   "Frankfurt nad Menem",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hanower",
+   "Karlsruhe",
+   "Kilonia",
+   "Kolonia",
+   "Lipsk",
+   "Mannheim",
+   "Monachium",
+   "Mönchengladbach",
+   "Münster",
+   "Norymberga",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ps": [
+   "آخن",
+   "آسِن",
+   "برلين",
+   "بوخوم",
+   "بون",
+   "درسدن",
+   "دورتموند",
+   "دوسلدورف",
+   "فرانکفورت",
+   "هامبورگ",
+   "هانوور",
+   "کولن"
+  ],
+  "pt": [
+   "Aachen",
+   "Altona",
+   "Augsburgo",
+   "Berlim",
+   "Bielefeld",
+   "Bochum",
+   "Bona",
+   "Bonn",
+   "Bremen",
+   "Brunsvique",
+   "Colónia",
+   "Colônia",
+   "Dortmund",
+   "Dresden",
+   "Duisburgo",
+   "Düsseldorf",
+   "Essen",
+   "Estugarda",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburgo",
+   "Hanôver",
+   "Karlsruhe",
+   "Kiel",
+   "Leipzig",
+   "Mannheim",
+   "Munique",
+   "Mönchengladbach",
+   "Münster",
+   "Nuremberg",
+   "Nuremberga",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "qu": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "München",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "rn": [
+   "Berlin"
+  ],
+  "ro": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresda",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt pe Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hanovra",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ru": [
+   "Альтона",
+   "Аугсбург",
+   "Ахен",
+   "Берлин",
+   "Билефельд",
+   "Бонн",
+   "Бохум",
+   "Брауншвейг",
+   "Бремен",
+   "Висбаден",
+   "Вупперталь",
+   "Гамбург",
+   "Ганновер",
+   "Гельзенкирхен",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дюссельдорф",
+   "Карлсруэ",
+   "Киль",
+   "Кёльн",
+   "Лейпциг",
+   "Мангейм",
+   "Мюнстер",
+   "Мюнхен",
+   "Мёнхенгладбах",
+   "Нюрнберг",
+   "Франкфурт-на-Майне",
+   "Штутгарт",
+   "Эссен"
+  ],
+  "rw": [
+   "Berlin",
+   "Dresden",
+   "Stuttgart"
+  ],
+  "sd": [
+   "آئسن",
+   "اسٽٽگارٽ",
+   "برلن، جرمني",
+   "بريمن",
+   "بون",
+   "فرينڪفرٽ",
+   "ليپزگ",
+   "ميونخ",
+   "نورمبرگ",
+   "ڊارٽمنڊ",
+   "ڊريسڊن",
+   "ڊزلڊورف",
+   "ڪولون",
+   "ھئمبرگ(شھر)",
+   "ھنور"
+  ],
+  "si": [
+   "ආචෙන්",
+   "එසන්",
+   "ඔග්ස්බර්ග්",
+   "කලෝන්",
+   "ක්ල්ශ්රුහි",
+   "කීල්",
+   "ගෙල්සෙන්කර්චෙන්",
+   "ඩස්ල්ඩොර්ෆ්",
+   "ඩ්රෙස්ඩන්",
+   "ඩුයිස්බර්ග්",
+   "ඩොර්ට්මන්ඩ්",
+   "නුරෙම්බර්ග්",
+   "බර්ලිනය",
+   "බ්‍රේමන්",
+   "බ්‍රෝන්ෂ්විග්",
+   "බීල්ෆෙල්ඩ්",
+   "බොන",
+   "බෝචම්",
+   "මෑන්හයිම්",
+   "මියුනික්",
+   "මෝන්චෙන්ග්ලඩ්බැච්",
+   "ලේයිප්සිග්",
+   "වීස්බේඩන්",
+   "වුපටල්",
+   "සටට්ගාර්ට්",
+   "හැනොවර්",
+   "හැම්බර්ග්",
+   "ෆ්‍රෑන්ක්ෆර්ට්"
+  ],
+  "sk": [
+   "Aachen",
+   "Augsburg",
+   "Berlín",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Brémy",
+   "Dortmund",
+   "Drážďany",
+   "Duisburg",
+   "Düsseldorf",
+   "Frankfurt nad Mohanom",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Kolín nad Rýnom",
+   "Lipsko",
+   "Mannheim",
+   "Mníchov",
+   "Mönchengladbach",
+   "Münster",
+   "Norimberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "sl": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt ob Majni",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "sm": [
+   "Perelini"
+  ],
+  "so": [
+   "Baarliin",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Düsseldorf",
+   "Frankfurt",
+   "München"
+  ],
+  "sq": [
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Boni",
+   "Braunshvajgi",
+   "Bremeni",
+   "Dortmundi",
+   "Dresden",
+   "Duisburg",
+   "Dyzeldorfi",
+   "Essen",
+   "Frankfurti mbi Main",
+   "Gelzenkirheni",
+   "Hamburgu",
+   "Hanoveri",
+   "Karlsruhe",
+   "Kiel",
+   "Këlni",
+   "Lajpcigu",
+   "Manhajmi",
+   "Mynihu",
+   "Mönchengladbach",
+   "Münster",
+   "Nyrëmberg",
+   "Shtutgarti",
+   "Wiesbaden"
+  ],
+  "sr": [
+   "Аугзбург",
+   "Ахен",
+   "Берлин",
+   "Билефелд",
+   "Бон",
+   "Бохум",
+   "Брауншвајг",
+   "Бремен",
+   "Визбаден",
+   "Вупертал",
+   "Гелзенкирхен",
+   "Диселдорф",
+   "Дортмунд",
+   "Дрезден",
+   "Дуизбург",
+   "Есен",
+   "Карлсруе",
+   "Келн",
+   "Кил",
+   "Лајпциг",
+   "Манхајм",
+   "Менхенгладбах",
+   "Минстер",
+   "Минхен",
+   "Нирнберг",
+   "Франкфурт на Мајни",
+   "Хамбург",
+   "Хановер",
+   "Штутгарт"
+  ],
+  "st": [
+   "Berlin",
+   "Düsseldorf"
+  ],
+  "sv": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hamburg-Altona",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "sw": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "ta": [
+   "அல்டோனா",
+   "ஆஃகன்",
+   "இசுடுட்கார்ட்",
+   "உப்பிபேர்டல்",
+   "எசன்",
+   "ஔசுபூர்கு",
+   "கார்ல்சுருஹ்",
+   "கீல்",
+   "கெல்சென்கிர்சென்",
+   "கோல்ன்",
+   "டார்ட்மண்ட்",
+   "டுசல்டோர்ஃப்",
+   "டூயிஸ்பேர்க்",
+   "ட்ரெஸ்டென்",
+   "நியூரம்பெர்க்",
+   "பான்",
+   "பிஏலேபில்ட்",
+   "பிராங்க்ஃபுர்ட்",
+   "பிரான்ஷ்விக்",
+   "பிரேமன்",
+   "பெர்லின்",
+   "போசும்",
+   "மண்ஹேஈம்",
+   "மன்ஸ்டர்",
+   "மியூனிக்",
+   "மொன்சென்கிலாட்பேக்",
+   "லைப்சிக்",
+   "விஎஸ்பாடன்",
+   "ஹனோவர்",
+   "ஹாம்பெர்க்"
+  ],
+  "te": [
+   "ఆకెన్",
+   "ఉప్పెర్టాల్",
+   "ఎస్సెన్",
+   "ఔజ్ స్పుర్గ్",
+   "కార్ల్స్రుహె",
+   "కీల్",
+   "కొలోన్",
+   "గెలిసేంకిర్చేన్",
+   "డస్సెల్డార్ఫ్",
+   "డార్ట్ ముండ్",
+   "డ్యూస్ బర్గ్",
+   "డ్రెస్డెన్",
+   "నురేమ్బెర్గ్",
+   "ఫ్రాంక్ఫుర్ట్",
+   "బియెలెఫిల్డ్",
+   "బెర్లిన్",
+   "బొన్",
+   "బోకుమ్",
+   "బ్రెమన్",
+   "బ్రౌన్ స్వైగ్",
+   "మాంఛెన్గ్లాడ్బ్యాక్",
+   "మ్యాన్హైమ్",
+   "మ్యూనిక్",
+   "లేఇప్జిగ్",
+   "వీస్ బడెన్",
+   "ష్టుట్గార్ట్",
+   "హానోవర్",
+   "హ్యాంబర్గ్"
+  ],
+  "tg": [
+   "Аахен",
+   "Аугсбург",
+   "Берлин",
+   "Бонн",
+   "Брауншвейг",
+   "Висбаден",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дюсселдорф",
+   "Кил",
+   "Корлсруҳе",
+   "Кёлн",
+   "Лейпзиг",
+   "Монҳойм",
+   "Мюнстер",
+   "Мюнхен",
+   "Нюрнберг",
+   "Франкфурт",
+   "Штуттгарт",
+   "Ҳамбург",
+   "Ҳаннофер"
+  ],
+  "th": [
+   "คาลส์รูเออ",
+   "คีล",
+   "ชตุทการ์ท",
+   "ดอร์ทมุนท์",
+   "ดึสเซิลดอร์ฟ",
+   "ดืสบวร์ค",
+   "บีเลอเฟ็ลท์",
+   "บ็อน",
+   "มันไฮม์",
+   "มิวนิก",
+   "มึนส์เทอร์",
+   "วีสบาเดิน",
+   "วุพเพอร์ทาล",
+   "อาเคิน",
+   "ฮันโนเฟอร์",
+   "ฮัมบวร์ค",
+   "เก็ลเซินเคียร์เชิน",
+   "เดรสเดิน",
+   "เนือร์นแบร์ค",
+   "เบราน์ชไวค์",
+   "เบรเมิน",
+   "เบอร์ลิน",
+   "เมินเชินกลัทบัค",
+   "เอาคส์บวร์ค",
+   "เอ็สเซิน",
+   "แฟรงก์เฟิร์ต",
+   "โคโลญ",
+   "โบคุม",
+   "ไลพ์ซิช"
+  ],
+  "ti": [
+   "በርሊን"
+  ],
+  "tk": [
+   "Berlin",
+   "Drezden",
+   "Gamburg",
+   "Karlsrue",
+   "Mýunhen"
+  ],
+  "tl": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Cologne",
+   "Dortmund",
+   "Dresde",
+   "Duisburgo",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Hamburg",
+   "Hannover",
+   "Leipzig",
+   "Munich",
+   "Nuremberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "to": [
+   "Falanefūti",
+   "Hamipuki",
+   "Keulini",
+   "Muniki",
+   "Pēlini"
+  ],
+  "tr": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Brunswick",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "Münih",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "tt": [
+   "Nürnberg",
+   "Аугсбург",
+   "Ахен",
+   "Берлин",
+   "Билефелд",
+   "Бонн",
+   "Бохум",
+   "Брауншвейг",
+   "Бремен",
+   "Висбаден",
+   "Вупперталь",
+   "Гелзенкирхен",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дүсселдорф",
+   "Карлсруэ",
+   "Кил",
+   "Көлн",
+   "Лейпциг",
+   "Маннһейм",
+   "Мүнстер",
+   "Мүнхен",
+   "Мөнхенгладбах",
+   "Франкфурт",
+   "Штутгарт",
+   "Эссен",
+   "Һамбург",
+   "Һанновер"
+  ],
+  "ug": [
+   "Bonn",
+   "Braunshwéyg",
+   "Brémén",
+   "Bérlin",
+   "Drézdén",
+   "Frankfort",
+   "Hamburg",
+   "Hanofér",
+   "Kolon",
+   "Léypzig",
+   "Man'géym",
+   "Myunxén",
+   "Nyurnbérg",
+   "Shtutgart",
+   "Ésén"
+  ],
+  "uk": [
+   "Аахен",
+   "Альтона",
+   "Аугсбург",
+   "Берлін",
+   "Бонн",
+   "Бохум",
+   "Брауншвейг",
+   "Бремен",
+   "Білефельд",
+   "Вупперталь",
+   "Вісбаден",
+   "Гамбург",
+   "Ганновер",
+   "Гельзенкірхен",
+   "Дортмунд",
+   "Дрезден",
+   "Дуйсбург",
+   "Дюссельдорф",
+   "Ессен",
+   "Карлсруе",
+   "Кельн",
+   "Кіль",
+   "Лейпциг",
+   "Мангайм",
+   "Менхенгладбах",
+   "Мюнстер",
+   "Мюнхен",
+   "Нюрнберг",
+   "Франкфурт-на-Майні",
+   "Штутгарт"
+  ],
+  "ur": [
+   "آچن",
+   "الٹونا، ہیمبرگ",
+   "اوجسبورج",
+   "ایسین",
+   "برانشویگ",
+   "برلن",
+   "بریمین",
+   "بوخم",
+   "بون",
+   "بیئلفیلڈ",
+   "جیلسینکیرچین",
+   "شٹوٹگارٹ",
+   "فرینکفرٹ",
+   "لائپزش",
+   "مانہایم",
+   "موئنشنگلاباخ",
+   "میونخ",
+   "میونسٹر",
+   "نورنبرگ",
+   "ووپاٹال",
+   "وییسبادین",
+   "ڈریسڈن",
+   "ڈسلڈورف",
+   "ڈورٹمنڈ",
+   "ڈیسبورگ",
+   "کائل",
+   "کالسروئے",
+   "کولن",
+   "ہامبرگ",
+   "ہانوور"
+  ],
+  "uz": [
+   "Aachen",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bonn",
+   "Boxum",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Drezden",
+   "Dusseldorf",
+   "Duysburg",
+   "Essen",
+   "Frankfurt am Main",
+   "Gamburg",
+   "Gelsenkirchen",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Kyoln",
+   "Leipzig",
+   "Mannheim",
+   "Myunxen",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Vuppertal",
+   "Wiesbaden"
+  ],
+  "vi": [
+   "Aachen",
+   "Altona",
+   "Augsburg",
+   "Berlin",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Braunschweig",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Frankfurt am Main",
+   "Gelsenkirchen",
+   "Hamburg",
+   "Hannover",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "München",
+   "Münster",
+   "Nürnberg",
+   "Stuttgart",
+   "Wiesbaden",
+   "Wuppertal"
+  ],
+  "xh": [
+   "Frankfurt",
+   "Hamburg",
+   "I-Berlin",
+   "IHanoveri"
+  ],
+  "yo": [
+   "Berlin",
+   "Bremen",
+   "Dresden",
+   "Düsseldorf",
+   "Frankfurt",
+   "Hamburg",
+   "Hanover",
+   "Kiel",
+   "Munich",
+   "Stuttgart",
+   "Wiesbaden"
+  ],
+  "zh": [
+   "不伦瑞克",
+   "不倫瑞克",
+   "不来梅",
+   "亚琛",
+   "伍珀塔尔",
+   "伍珀塔爾",
+   "卡尔斯鲁厄",
+   "卡爾斯魯厄",
+   "埃森",
+   "基尔",
+   "基爾",
+   "多特蒙德",
+   "奥格斯堡",
+   "奧格斯堡",
+   "威斯巴登",
+   "布萊梅",
+   "德累斯頓市",
+   "德累斯顿",
+   "德累斯顿市",
+   "慕尼黑",
+   "斯图加特",
+   "斯圖加特",
+   "明斯特",
+   "曼海姆",
+   "杜伊斯堡",
+   "杜塞爾多夫",
+   "杜塞道夫",
+   "柏林",
+   "比勒費爾德",
+   "比勒费尔德",
+   "汉堡",
+   "汉诺威",
+   "波恩",
+   "波鴻",
+   "波鸿",
+   "漢堡",
+   "漢諾威",
+   "盖尔森基兴",
+   "科隆",
+   "紐倫堡",
+   "纽伦堡",
+   "美因河畔法兰克福",
+   "美茵河畔法蘭克福",
+   "莱比锡",
+   "萊比錫",
+   "蓋爾森基興",
+   "門興格拉德巴赫",
+   "门兴格拉德巴赫",
+   "阿亨",
+   "阿尔托纳区",
+   "阿尔托那",
+   "阿爾托那"
+  ],
+  "zu": [
+   "Aachen",
+   "Augsburg",
+   "Bielefeld",
+   "Bochum",
+   "Bonn",
+   "Bremen",
+   "Dortmund",
+   "Dresden",
+   "Duisburg",
+   "Düsseldorf",
+   "Essen",
+   "Hamburg",
+   "IBerlini",
+   "Karlsruhe",
+   "Kiel",
+   "Köln",
+   "Leipzig",
+   "Mannheim",
+   "Mönchengladbach",
+   "Münster",
+   "Nürnberg",
+   "Wiesbaden",
+   "Wuppertal"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Bundesbank",
+   "Bundestag"
+  ],
+  "ar": [
+   "البنك الاتحادي الألماني",
+   "البوندسرات",
+   "المحكمة الإدارية الاتحادية",
+   "المحكمة الاجتماعية الاتحادية (ألمانيا)",
+   "المحكمة الدستورية الألمانية",
+   "المحكمة المالية الاتحادية (ألمانيا)",
+   "بوندستاغ",
+   "مجلس الوزراء الألماني",
+   "محكمة العدل الاتحادية (ألمانيا)",
+   "محكمة العمل الاتحادية (ألمانيا)"
+  ],
+  "az": [
+   "Alman Federal Bankı",
+   "Almaniya federal hökuməti",
+   "Bundesrat",
+   "Bundestaq"
+  ],
+  "be": [
+   "Бундэсбанк",
+   "Канстытуцыйны суд Германіі",
+   "Федэральны Урад Германіі",
+   "бундэсрат, Германія",
+   "бундэстаг"
+  ],
+  "bg": [
+   "Бундесрат",
+   "Бундестаг",
+   "Федерален финансов съд на Германия"
+  ],
+  "bn": [
+   "বুন্ডেসটাগ"
+  ],
+  "bs": [
+   "Bundestag"
+  ],
+  "ca": [
+   "Banc Federal Alemany",
+   "Bundesrat",
+   "Bundestag",
+   "Tribunal Administratiu Federal",
+   "Tribunal Constitucional d'Alemanya",
+   "Tribunal Federal de Finances",
+   "Tribunal Suprem Federal Alemany",
+   "gabinet federal d'Alemanya"
+  ],
+  "ckb": [
+   "بوندێستاگ",
+   "بووندێسراتی ئەڵمانیا"
+  ],
+  "cs": [
+   "Německá spolková banka",
+   "Německý spolkový sněm",
+   "Spolková rada",
+   "Spolkový soudní dvůr Německa",
+   "Spolkový ústavní soud",
+   "vláda Spolkové republiky Německo"
+  ],
+  "cy": [
+   "Bundestag yr Almaen",
+   "Cabinet Gweriniaeth Ffederal yr Almaen"
+  ],
+  "da": [
+   "Bundesverwaltungsgericht",
+   "Deutsche Bundesbank",
+   "Forbundsdagen",
+   "Forbundsrådet",
+   "Højesteret",
+   "Tysklands forfatningsdomstol",
+   "Tysklands regeringer"
+  ],
+  "de": [
+   "Bundesarbeitsgericht",
+   "Bundesfinanzhof",
+   "Bundesgerichtshof",
+   "Bundesrat",
+   "Bundesregierung",
+   "Bundessozialgericht",
+   "Bundesverfassungsgericht",
+   "Bundesverwaltungsgericht",
+   "Deutsche Bundesbank",
+   "Deutscher Bundestag"
+  ],
+  "el": [
+   "Γερμανική Ομοσπονδιακή Τράπεζα",
+   "Γερμανικό Ομοσπονδιακό Συνταγματικό Δικαστήριο",
+   "Κυβέρνηση της Γερμανίας",
+   "Μπούντεσταγκ",
+   "Ομοσπονδιακό Συμβούλιο της Γερμανίας"
+  ],
+  "en": [
+   "Bundesrat",
+   "Federal Administrative Court",
+   "Federal Constitutional Court",
+   "Federal Court of Justice of Germany",
+   "Federal Fiscal Court",
+   "Federal Labour Court of Germany",
+   "Federal Social Court",
+   "German Bundestag",
+   "German Federal Bank",
+   "Government of the Federal Republic of Germany"
+  ],
+  "eo": [
+   "Federacia Konsilio",
+   "Federacia Konstitucia Kortumo de Germanio",
+   "Federacia Parlamento",
+   "Federacia laborjura tribunalo de Germanio",
+   "Federaciadministradkortumo",
+   "Federacikortumo de Germanio",
+   "Federacisocialkortumo",
+   "Germana Federacia Banko",
+   "federacia kabineto de Germanio"
+  ],
+  "es": [
+   "Banco Federal Alemán",
+   "Bundesrat",
+   "Bundestag",
+   "Corte Federal Contencioso-administrativa",
+   "Gobierno federal de Alemania",
+   "Tribunal Constitucional de Alemania",
+   "Tribunal Federal de Justicia de Alemania",
+   "Tribunal Federal del Trabajo"
+  ],
+  "et": [
+   "Liidunõukogu",
+   "Liidupäev",
+   "Saksamaa Föderaalkohus",
+   "Saksamaa valitsus"
+  ],
+  "eu": [
+   "Alemaniako Gobernu Federala",
+   "Alemaniako Konstituzio Auzitegia",
+   "Bundesrat",
+   "Bundestag"
+  ],
+  "fa": [
+   "بانک فدرال آلمان",
+   "بوندستاگ",
+   "بوندسرات",
+   "دادگاه قانون اساسی فدرال آلمان",
+   "دولت فدرال آلمان"
+  ],
+  "fi": [
+   "Bundesgerichtshof",
+   "Bundesverwaltungsgericht",
+   "Saksan keskuspankki",
+   "Saksan liittohallitus",
+   "Saksan liittoneuvosto",
+   "Saksan liittopäivät",
+   "Saksan perustuslakituomioistuin"
+  ],
+  "fr": [
+   "Banque fédérale d'Allemagne",
+   "Bundesrat",
+   "Bundestag",
+   "Cour constitutionnelle fédérale",
+   "Cour fédérale",
+   "Cour fédérale des finances",
+   "Tribunal administratif fédéral",
+   "gouvernement fédéral",
+   "tribunal fédéral du travail",
+   "tribunal social fédéral"
+  ],
+  "ga": [
+   "Bundesbank",
+   "Bundesrat",
+   "Cúirt Bhunreachtúil na Cónaidhme",
+   "Cúirt Fheidearálach Bhreithiúnais na Gearmáine",
+   "Rialtas Poblacht Chónaidhme na Gearmáine",
+   "an Chúirt Chónaidhme Fhioscach",
+   "an Chúirt Fheidearálach Shóisialta"
+  ],
+  "gl": [
+   "Banco Federal Alemán",
+   "Bundesrat",
+   "Bundestag",
+   "Goberno federal de Alemaña",
+   "Tribunal Constitucional de Alemaña"
+  ],
+  "he": [
+   "בונדסטאג",
+   "בונדסראט",
+   "בית המשפט החוקתי הפדרלי של גרמניה",
+   "בית המשפט העליון של גרמניה",
+   "דויטשה בונדסבנק",
+   "הקבינט של גרמניה"
+  ],
+  "hi": [
+   "डॉयचे बुंडेसबैंक",
+   "बुंडसटाग"
+  ],
+  "hr": [
+   "Bundesrat",
+   "Bundestag",
+   "Njemačka savezna banka"
+  ],
+  "hu": [
+   "Bundesrat",
+   "Bundestag",
+   "Német Szövetségi Bank",
+   "Németország szövetségi kormánya"
+  ],
+  "hy": [
+   "Բունդեսթագ",
+   "Բունդեսրատ",
+   "Գերմանիայի դաշնային բանկ",
+   "Գերմանիայի դաշնային սահմանադրական դատարան"
+  ],
+  "id": [
+   "Bank Federal Jerman",
+   "Bundesrat (Jerman)",
+   "Bundestag",
+   "Kabinet Jerman"
+  ],
+  "it": [
+   "Banca Federale Tedesca",
+   "Bundesrat",
+   "Bundestag",
+   "Corte costituzionale federale tedesca",
+   "Corte federale di giustizia",
+   "Governo della Germania",
+   "corte Amministrativa Federale"
+  ],
+  "ja": [
+   "ドイツ連邦政府",
+   "ドイツ連邦行政裁判所",
+   "ドイツ連邦議会",
+   "ドイツ連邦通常裁判所",
+   "ドイツ連邦銀行",
+   "連邦労働裁判所",
+   "連邦参議院",
+   "連邦憲法裁判所",
+   "連邦社会裁判所",
+   "連邦財政裁判所"
+  ],
+  "ka": [
+   "ბუნდესრატი",
+   "ბუნდესტაგი"
+  ],
+  "kk": [
+   "Бундесрат",
+   "Бундестаг"
+  ],
+  "ko": [
+   "독일 연방내각",
+   "독일 연방노동법원",
+   "독일 연방대법원",
+   "독일 연방상원",
+   "독일 연방은행",
+   "독일 연방의회",
+   "독일 연방행정법원",
+   "연방헌법재판소"
+  ],
+  "ku": [
+   "Bundesrata Almanyayê",
+   "Bundestag"
+  ],
+  "ky": [
+   "Немис федералдык банкы"
+  ],
+  "lb": [
+   "Bundesverfassungsgericht",
+   "Däitsche Bundestag"
+  ],
+  "lt": [
+   "Bundestagas",
+   "Vokietijos Aukščiausiasis Teismas",
+   "Vokietijos Bundesbankas",
+   "Vokietijos Bundesratas",
+   "Vokietijos Federalinis Administracinis Teismas",
+   "Vokietijos Federalinis Darbo Teismas",
+   "Vokietijos Federalinis Finansų Teismas",
+   "Vokietijos Federalinis Socialinis Teismas",
+   "Vokietijos Konstitucinis Teismas",
+   "Vokietijos Vyriausybė"
+  ],
+  "lv": [
+   "Bundesrāts",
+   "Bundestāgs"
+  ],
+  "mk": [
+   "Бундесбанка",
+   "Бундесрат",
+   "Бундестаг",
+   "Влада на Германија"
+  ],
+  "mn": [
+   "Бундестаг",
+   "Германы Холбооны банк"
+  ],
+  "mr": [
+   "बुंडेश्टाग"
+  ],
+  "ms": [
+   "Bundesrat",
+   "Bundestag",
+   "Deutsche Bundesbank",
+   "Kabinet Jerman",
+   "Mahkamah Perlembagaan Persekutuan"
+  ],
+  "nb": [
+   "Bundesarbeitsgericht",
+   "Bundesfinanzhof",
+   "Bundesgerichtshof",
+   "Bundessozialgericht",
+   "Bundesverfassungsgericht",
+   "Bundesverwaltungsgericht",
+   "Deutsche Bundesbank",
+   "Forbundsdagen",
+   "Forbundsrådet",
+   "Tysklands regjering"
+  ],
+  "ne": [
+   "बुन्देस्त्याग"
+  ],
+  "nl": [
+   "Bondsdag",
+   "Bondsraad",
+   "Bondsregering",
+   "Bundesarbeitsgericht",
+   "Bundesfinanzhof",
+   "Bundesgerichtshof",
+   "Bundessozialgericht",
+   "Bundesverfassungsgericht",
+   "Duitse Federale Bank"
+  ],
+  "pl": [
+   "Bundesrat",
+   "Bundestag",
+   "Federalny Sąd Administracyjny",
+   "Federalny Sąd Pracy",
+   "Federalny Sąd Socjalny",
+   "Federalny Trybunał Finansowy",
+   "Federalny Trybunał Konstytucyjny",
+   "Federalny Trybunał Sprawiedliwości",
+   "Niemiecki Bank Federalny",
+   "Rząd federalny Niemiec"
+  ],
+  "pt": [
+   "Bundesrat",
+   "Bundessozialgericht",
+   "Bundestag",
+   "Deutsche Bundesbank",
+   "Governo Federal da Alemanha",
+   "Tribunal Administrativo Federal da Alemanha",
+   "Tribunal Constitucional Federal da Alemanha",
+   "Tribunal Federal das Finanças da Alemanha",
+   "Tribunal Federal do Trabalho da Alemanha",
+   "Tribunal de Justiça Federal da Alemanha"
+  ],
+  "ro": [
+   "Banca Federală a Germaniei",
+   "Bundesrat",
+   "Bundestagul German",
+   "Curtea Constituțională Federală a Germaniei",
+   "Guvernul Republicii Federale Germania"
+  ],
+  "ru": [
+   "Верховный суд Германии",
+   "Конституционный суд Германии",
+   "Немецкий федеральный банк",
+   "Федеральное правительство Германии",
+   "Федеральный административный суд Германии",
+   "Федеральный социальный суд Германии",
+   "Федеральный трудовой суд Германии",
+   "Федеральный финансовый суд Германии",
+   "бундесрат",
+   "бундестаг"
+  ],
+  "sk": [
+   "Najvyšší súd",
+   "Nemecká spolková banka",
+   "Nemecký spolkový snem",
+   "Ústavný súd"
+  ],
+  "sl": [
+   "Bundesrat",
+   "Bundestag",
+   "Nemška zvezna banka",
+   "Zvezno finančno sodišče",
+   "Zvezno sodišče Nemčije",
+   "Zvezno ustavno sodišče",
+   "kabinet Zvezne republike Nemčije"
+  ],
+  "sq": [
+   "Banka Federale Gjermane",
+   "Bundestag",
+   "Kabineti i Gjermanisë"
+  ],
+  "sr": [
+   "Бундесрат",
+   "Бундестаг",
+   "Савезна банка Немачке",
+   "Савезни уставни суд Немачке"
+  ],
+  "sv": [
+   "Förbundsdagen",
+   "Högsta domstolen",
+   "Högsta förvaltningsdomstolen",
+   "Tyska förbundsbanken",
+   "Tysklands förbundsregering",
+   "Tysklands förbundsråd",
+   "Tysklands författningsdomstol"
+  ],
+  "ta": [
+   "இடாய்ச்சு நடுவண் வங்கி"
+  ],
+  "tg": [
+   "Бундестаг"
+  ],
+  "th": [
+   "คณะรัฐมนตรีเยอรมนี",
+   "ธนาคารกลางเยอรมัน",
+   "บุนเดิสราท",
+   "ศาลปกครองกลางแห่งเยอรมนี",
+   "ศาลรัฐธรรมนูญกลาง",
+   "ศาลารัษฎากรสหพันธ์ (เยอรมนี)",
+   "ศาลาศาลยุติธรรมสหพันธ์ (เยอรมนี)",
+   "สภาผู้แทนราษฎรเยอรมนี"
+  ],
+  "tl": [
+   "Bundestag"
+  ],
+  "tr": [
+   "Alman Federal Bankası",
+   "Almanya Federal Adalet Mahkemesi",
+   "Almanya Federal Anayasa Mahkemesi",
+   "Almanya Federal Finans Mahkemesi",
+   "Almanya Federal Konseyi",
+   "Almanya Federal Meclisi",
+   "Almanya Federal Çalışma Mahkemesi",
+   "Almanya Federal İdare Mahkemesi",
+   "Almanya hükûmeti",
+   "Federal Toplum Mahkemesi"
+  ],
+  "tt": [
+   "Алмания федераль хөкүмәте",
+   "Бундестаг"
+  ],
+  "uk": [
+   "Німецький Бундесбанк",
+   "Федеральний адміністративний суд Німеччини",
+   "Федеральний верховний суд Німеччини",
+   "Федеральний конституційний суд Німеччини",
+   "Федеральний соціальний суд Німеччини",
+   "Федеральний уряд Німеччини",
+   "Федеральний фінансовий суд Німеччини",
+   "бундесрат",
+   "бундестаг"
+  ],
+  "uz": [
+   "Bundestag gfr parlamentidagi quyi palata",
+   "Nemis Bundesbanki"
+  ],
+  "vi": [
+   "Chính phủ Đức",
+   "Hội đồng Liên bang Đức",
+   "Quốc hội Liên bang Đức",
+   "Tòa án Hiến pháp Liên bang Đức",
+   "Tòa án Hành chính Liên bang Đức",
+   "Tòa án liên bang tối cao Đức"
+  ],
+  "zh": [
+   "德国联邦参议院",
+   "德国联邦宪法法院",
+   "德国联邦最高法院",
+   "德国联邦最高社会法院",
+   "德国联邦最高行政法院",
+   "德国联邦最高财政法院",
+   "德国联邦议院",
+   "德國聯邦參議院",
+   "德國聯邦政府",
+   "德國聯邦最高勞工法院",
+   "德國聯邦最高法院",
+   "德國聯邦最高社會法院",
+   "德國聯邦最高行政法院",
+   "德國聯邦議院",
+   "德國聯邦銀行",
+   "德意志联邦银行",
+   "聯邦最高財政法院",
+   "聯邦財政院"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "فرانك-فالتر شتاينماير",
+   "فريدرش ميرتس"
+  ],
+  "az": [
+   "Frank-Valter Ştaynmayer",
+   "Fridrix Merts"
+  ],
+  "be": [
+   "Франк-Вальтэр Штайнмаер",
+   "Фрыдрых Мерц"
+  ],
+  "bg": [
+   "Франк-Валтер Щайнмайер",
+   "Фридрих Мерц"
+  ],
+  "bn": [
+   "ফ্রাঙ্ক-ভাল্টার স্টাইনমায়ার",
+   "ফ্রিডরিখ মেরৎস"
+  ],
+  "ckb": [
+   "فرانک ڤالتەر شتاینمایەر",
+   "فریدریش مێرتس"
+  ],
+  "cs": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "cy": [
+   "Friedrich Merz"
+  ],
+  "da": [
+   "Friedrich Merz"
+  ],
+  "de": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "el": [
+   "Φρίντριχ Μερτς",
+   "Φρανκ-Βάλτερ Στάινμαϊερ"
+  ],
+  "en": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "eo": [
+   "Friedrich Merz"
+  ],
+  "es": [
+   "Friedrich Merz"
+  ],
+  "et": [
+   "Friedrich Merz"
+  ],
+  "eu": [
+   "Friedrich Merz"
+  ],
+  "fa": [
+   "فرانک والتر اشتاین‌مایر",
+   "فریدریش مرتس"
+  ],
+  "fi": [
+   "Friedrich Merz"
+  ],
+  "fo": [
+   "Friedrich Merz"
+  ],
+  "fr": [
+   "Friedrich Merz"
+  ],
+  "ga": [
+   "Friedrich Merz"
+  ],
+  "gl": [
+   "Friedrich Merz"
+  ],
+  "ha": [
+   "Friedrich Merz"
+  ],
+  "he": [
+   "פרידריך מרץ",
+   "פרנק-ואלטר שטיינמאייר"
+  ],
+  "hi": [
+   "फ़्रांक-वाल्टर श्टाइनमायर",
+   "फ़्रीडरिश मेर्त्स"
+  ],
+  "hr": [
+   "Friedrich Merz"
+  ],
+  "hu": [
+   "Friedrich Merz"
+  ],
+  "hy": [
+   "Ֆրանկ-Վալտեր Շթայնմայեր",
+   "Ֆրիդրիխ Մերց"
+  ],
+  "id": [
+   "Friedrich Merz"
+  ],
+  "is": [
+   "Friedrich Merz"
+  ],
+  "it": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "ja": [
+   "フランク＝ヴァルター・シュタインマイアー",
+   "フリードリヒ・メルツ"
+  ],
+  "ka": [
+   "ფრანკ-ვალტერ შტაინმაიერი",
+   "ფრიდრიხ მერცი"
+  ],
+  "kk": [
+   "Франк-Вальтер Штайнмайер",
+   "Фридрих Мерц"
+  ],
+  "ko": [
+   "프랑크발터 슈타인마이어",
+   "프리드리히 메르츠"
+  ],
+  "lb": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "lo": [
+   "ຟຣິດຣິກ ເມີຊ໌"
+  ],
+  "lt": [
+   "Friedrich Merz"
+  ],
+  "lv": [
+   "Franks Valters Šteinmeiers",
+   "Frīdrihs Mercs"
+  ],
+  "mg": [
+   "Friedrich Merz"
+  ],
+  "mi": [
+   "Friedrich Merz"
+  ],
+  "mk": [
+   "Франк-Валтер Штајнмајер",
+   "Фридрих Мерц"
+  ],
+  "mn": [
+   "Франк-Валтер Штайнмаейр",
+   "Фридрих Мерц"
+  ],
+  "mr": [
+   "फ्रांक-वाल्टर श्टाईनमायर"
+  ],
+  "ms": [
+   "Friedrich Merz"
+  ],
+  "mt": [
+   "Friedrich Merz"
+  ],
+  "nb": [
+   "Friedrich Merz"
+  ],
+  "ne": [
+   "फ्राँक-भाल्टर स्टाइनमायर",
+   "फ्रेडरिक मर्ज"
+  ],
+  "nl": [
+   "Friedrich Merz"
+  ],
+  "pl": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "ps": [
+   "فرانک والتر شتاین مایر"
+  ],
+  "pt": [
+   "Friedrich Merz"
+  ],
+  "ro": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "ru": [
+   "Франк-Вальтер Штайнмайер",
+   "Фридрих Мерц"
+  ],
+  "sk": [
+   "Friedrich Merz"
+  ],
+  "sl": [
+   "Friedrich Merz"
+  ],
+  "sq": [
+   "Friedrich Merz"
+  ],
+  "sr": [
+   "Франк Валтер Штајнмајер / Frank Valter Štajnmajer",
+   "Фридрих Мерц"
+  ],
+  "sv": [
+   "Friedrich Merz"
+  ],
+  "sw": [
+   "Friedrich Merz"
+  ],
+  "ta": [
+   "பிராங் வால்டர் சென்மர்"
+  ],
+  "tg": [
+   "Франк-Валтер Штайнмайер",
+   "Фридрих Мертс"
+  ],
+  "th": [
+   "ฟรังค์-วัลเทอร์ ชไตน์ไมเออร์",
+   "ฟรีดริช แมทซ์"
+  ],
+  "tr": [
+   "Frank-Walter Steinmeier",
+   "Friedrich Merz"
+  ],
+  "tt": [
+   "Франк-Вальтер Штайнмайер",
+   "Фридрих Мерц"
+  ],
+  "uk": [
+   "Франк-Вальтер Штайнмаєр",
+   "Фрідріх Мерц"
+  ],
+  "ur": [
+   "فریڈرک مرز"
+  ],
+  "vi": [
+   "Friedrich Merz"
+  ],
+  "yo": [
+   "Friedrich Merz"
+  ],
+  "zh": [
+   "弗兰克-瓦尔特·施泰因迈尔",
+   "弗里德里希·默茨",
+   "法蘭克-華特·史坦麥爾"
+  ],
+  "zu": [
+   "Friedrich Merz"
+  ]
+ }
+}

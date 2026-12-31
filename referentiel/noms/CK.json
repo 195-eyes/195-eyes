@@ -1,0 +1,986 @@
+{
+ "code": "CK",
+ "fiche": "Q26988",
+ "nom": {
+  "af": [
+   "Cookeilande"
+  ],
+  "am": [
+   "ኩክ ደሴቶች"
+  ],
+  "ar": [
+   "جزر كوك"
+  ],
+  "az": [
+   "Kuk adaları"
+  ],
+  "be": [
+   "Астравы Кука"
+  ],
+  "bg": [
+   "Острови Кук"
+  ],
+  "bn": [
+   "কুক দ্বীপপুঞ্জ"
+  ],
+  "bo": [
+   "ཁོ་ཁེ་གླིང་ཚོམ།"
+  ],
+  "bs": [
+   "Kukova ostrva"
+  ],
+  "ca": [
+   "illes Cook"
+  ],
+  "cs": [
+   "Cookovy ostrovy"
+  ],
+  "cy": [
+   "Ynysoedd Cook"
+  ],
+  "da": [
+   "Cookøerne"
+  ],
+  "de": [
+   "Cookinseln"
+  ],
+  "dv": [
+   "ކުކް ޖަޒީރާ"
+  ],
+  "el": [
+   "Νήσοι Κουκ"
+  ],
+  "en": [
+   "Cook Islands"
+  ],
+  "eo": [
+   "Kukinsuloj"
+  ],
+  "es": [
+   "Islas Cook"
+  ],
+  "et": [
+   "Cooki saared"
+  ],
+  "eu": [
+   "Cook Uharteak"
+  ],
+  "fa": [
+   "جزایر کوک"
+  ],
+  "fi": [
+   "Cookinsaaret"
+  ],
+  "fr": [
+   "Îles Cook"
+  ],
+  "ga": [
+   "Oileáin Cook"
+  ],
+  "gl": [
+   "Illas Cook"
+  ],
+  "gu": [
+   "કુક આઇલેન્ડ્સ"
+  ],
+  "ha": [
+   "Tsibirin Cook"
+  ],
+  "he": [
+   "איי קוק"
+  ],
+  "hi": [
+   "कुक द्वीपसमूह"
+  ],
+  "hr": [
+   "Cookovo Otočje"
+  ],
+  "ht": [
+   "Il Kouk"
+  ],
+  "hu": [
+   "Cook-szigetek"
+  ],
+  "hy": [
+   "Կուկի կղզիներ"
+  ],
+  "id": [
+   "Kepulauan Cook"
+  ],
+  "is": [
+   "Cooks-eyjar"
+  ],
+  "it": [
+   "Isole Cook"
+  ],
+  "ja": [
+   "クック諸島"
+  ],
+  "ka": [
+   "კუკის კუნძულები"
+  ],
+  "kk": [
+   "Кук аралдары"
+  ],
+  "kn": [
+   "ಕುಕ್ ದ್ವೀಪಗಳು"
+  ],
+  "ko": [
+   "쿡 제도"
+  ],
+  "ku": [
+   "Giravên Cook"
+  ],
+  "ky": [
+   "Кук аралдары"
+  ],
+  "lb": [
+   "Cook-Inselen"
+  ],
+  "lo": [
+   "ໝູ່ເກາະກຸກ"
+  ],
+  "lt": [
+   "Kuko Salos"
+  ],
+  "lv": [
+   "Kuka Salas"
+  ],
+  "mg": [
+   "Nosy Koky"
+  ],
+  "mi": [
+   "Kuki Airani"
+  ],
+  "mk": [
+   "Кукови Острови"
+  ],
+  "ml": [
+   "കുക്ക് ദ്വീപുകൾ"
+  ],
+  "mn": [
+   "Күүкийн арлууд"
+  ],
+  "mr": [
+   "कूक द्वीपसमूह"
+  ],
+  "ms": [
+   "Kepulauan Cook"
+  ],
+  "mt": [
+   "Gżejjer Cook"
+  ],
+  "my": [
+   "ကွတ်ကျွန်းစု"
+  ],
+  "nb": [
+   "Cookøyene"
+  ],
+  "ne": [
+   "कुक टापु"
+  ],
+  "nl": [
+   "Cookeilanden"
+  ],
+  "pa": [
+   "ਕੁੱਕ ਟਾਪੂ"
+  ],
+  "pl": [
+   "Wyspy Cooka"
+  ],
+  "ps": [
+   "کوک ټاپوګان"
+  ],
+  "pt": [
+   "Ilhas Cook",
+   "ilhas Cook"
+  ],
+  "ro": [
+   "Insulele Cook"
+  ],
+  "ru": [
+   "Острова Кука"
+  ],
+  "rw": [
+   "Ibirwa bya Kuke"
+  ],
+  "sd": [
+   "ڪڪ آئيلينڊز"
+  ],
+  "si": [
+   "කුක් දිවයින්"
+  ],
+  "sk": [
+   "Cookove ostrovy"
+  ],
+  "sl": [
+   "Cookovi otoki"
+  ],
+  "sm": [
+   "Atu Kuki"
+  ],
+  "sn": [
+   "Cook Islands"
+  ],
+  "sq": [
+   "Ishujt Kuk"
+  ],
+  "sr": [
+   "Кукова Острва"
+  ],
+  "sv": [
+   "Cooköarna"
+  ],
+  "sw": [
+   "Visiwa vya Cook"
+  ],
+  "ta": [
+   "குக் தீவுகள்"
+  ],
+  "te": [
+   "కుక్ దీవులు"
+  ],
+  "tg": [
+   "Ҷазираҳои Кук"
+  ],
+  "th": [
+   "หมู่เกาะคุก"
+  ],
+  "tl": [
+   "Kapuluang Cook"
+  ],
+  "to": [
+   "ʻOtu motu Kuki"
+  ],
+  "tr": [
+   "Cook Adaları"
+  ],
+  "tt": [
+   "Кук утраулары"
+  ],
+  "ug": [
+   "Kuk Taqim Aralliri"
+  ],
+  "uk": [
+   "Острови Кука"
+  ],
+  "ur": [
+   "جزائر کک"
+  ],
+  "uz": [
+   "Kuk orollari"
+  ],
+  "vi": [
+   "Quần đảo Cook"
+  ],
+  "yo": [
+   "Àwọn Erékùṣù Cook"
+  ],
+  "zh": [
+   "库克群岛",
+   "庫克群島"
+  ],
+  "zu": [
+   "i-Cook Islands"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Cook-eilande"
+  ],
+  "bg": [
+   "Кукови острови",
+   "Островна група Кук"
+  ],
+  "bo": [
+   "ཁོ་ཁེ་གླིང་ཚོམ་"
+  ],
+  "bs": [
+   "Kukovi otoci"
+  ],
+  "cs": [
+   "Herveyho ostrovy",
+   "Mangaiské ostrovy"
+  ],
+  "da": [
+   "Cook øerne",
+   "Cook-Islands",
+   "Cook-øerne"
+  ],
+  "de": [
+   "Cook Inseln",
+   "Cook-Inseln",
+   "Hervey-Inseln"
+  ],
+  "el": [
+   "Κουκ Νήσοι"
+  ],
+  "en": [
+   "Cook Group",
+   "Hervey Islands",
+   "ck"
+  ],
+  "eo": [
+   "Insularo Cook",
+   "Kuk-Insularo",
+   "Kukinsularo",
+   "La Kukinsuloj"
+  ],
+  "eu": [
+   "Cook uharte"
+  ],
+  "fi": [
+   "Cook-saaret",
+   "Cookin saaret",
+   "Cooksaaret"
+  ],
+  "fr": [
+   "Archipel Cook",
+   "Cook",
+   "Iles Cook",
+   "Kūki 'Āirani",
+   "Îles-Cook"
+  ],
+  "hr": [
+   "Cookovi Otoci",
+   "Kukovi Otoci"
+  ],
+  "is": [
+   "Cookeyjar",
+   "Cookseyjar"
+  ],
+  "ko": [
+   "쿡아일랜드",
+   "쿡제도"
+  ],
+  "lv": [
+   "Kuka salas"
+  ],
+  "mi": [
+   "Ngaputoru",
+   "Reo Māori Kūki Airani",
+   "Te reo Māori Kuki Airani",
+   "Te reo Māori Kūki Airani"
+  ],
+  "mr": [
+   "कुक द्वीपसमूह",
+   "कुक बेटे",
+   "कूक द्विपे",
+   "कूक द्वीपे"
+  ],
+  "nb": [
+   "Cook-øyene"
+  ],
+  "nl": [
+   "Cook Eilanden"
+  ],
+  "pl": [
+   "🇨🇰"
+  ],
+  "ru": [
+   "Кука Острова"
+  ],
+  "sl": [
+   "Cookovo otočje"
+  ],
+  "sr": [
+   "ck",
+   "Острва Кук"
+  ],
+  "sv": [
+   "Herveyöarna"
+  ],
+  "tl": [
+   "Arkipelago ng Cook",
+   "Arkipelagong Cook",
+   "Isla ng Cook",
+   "Kaislahan ng Cook",
+   "Mga Isla ng Cook",
+   "Mga Pulo ng Cook",
+   "Pulo ng Cook"
+  ],
+  "tr": [
+   "Cook Adası"
+  ],
+  "ug": [
+   "كۇك تاقىم ئاراللىرى"
+  ],
+  "ur": [
+   "The Cook Islands"
+  ],
+  "yo": [
+   "The Cook Islands"
+  ],
+  "zh": [
+   "庫克群島",
+   "科克群岛",
+   "科克群島"
+  ]
+ },
+ "habitant": {
+  "en": [
+   "Cook Islander"
+  ],
+  "eo": [
+   "Kukinsulano"
+  ],
+  "it": [
+   "cookese",
+   "cookesi"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Avarua"
+  ],
+  "ar": [
+   "آواروآ"
+  ],
+  "az": [
+   "Avarua"
+  ],
+  "be": [
+   "Аваруа"
+  ],
+  "bg": [
+   "Аваруа"
+  ],
+  "bo": [
+   "ཨ་ཝ་རུ་ཨ།"
+  ],
+  "bs": [
+   "Avarua"
+  ],
+  "ca": [
+   "Avarua"
+  ],
+  "cs": [
+   "Avarua"
+  ],
+  "cy": [
+   "Avarua"
+  ],
+  "da": [
+   "Avarua"
+  ],
+  "de": [
+   "Avarua"
+  ],
+  "el": [
+   "Αβαρούα"
+  ],
+  "en": [
+   "Avarua"
+  ],
+  "eo": [
+   "Avaruo"
+  ],
+  "es": [
+   "Avarua"
+  ],
+  "et": [
+   "Avarua"
+  ],
+  "eu": [
+   "Avarua"
+  ],
+  "fa": [
+   "آواروآ"
+  ],
+  "fi": [
+   "Avarua"
+  ],
+  "fr": [
+   "Avarua"
+  ],
+  "ga": [
+   "Avarua"
+  ],
+  "gl": [
+   "Avarua"
+  ],
+  "he": [
+   "אוורואה"
+  ],
+  "hi": [
+   "अवारुआ"
+  ],
+  "hr": [
+   "Avarua"
+  ],
+  "hu": [
+   "Avarua"
+  ],
+  "hy": [
+   "Ավարուա"
+  ],
+  "id": [
+   "Avarua"
+  ],
+  "is": [
+   "Avarúa"
+  ],
+  "it": [
+   "Avarua"
+  ],
+  "ja": [
+   "アバルア"
+  ],
+  "ka": [
+   "ავარუა"
+  ],
+  "kk": [
+   "Аваруа"
+  ],
+  "ko": [
+   "아바루아"
+  ],
+  "lb": [
+   "Avarua"
+  ],
+  "lt": [
+   "Avarua"
+  ],
+  "lv": [
+   "Avarua"
+  ],
+  "mk": [
+   "Аваруа"
+  ],
+  "mr": [
+   "अव्हारुआ"
+  ],
+  "ms": [
+   "Avarua"
+  ],
+  "nb": [
+   "Avarua"
+  ],
+  "ne": [
+   "आभारुआ"
+  ],
+  "nl": [
+   "Avarua"
+  ],
+  "pl": [
+   "Avarua"
+  ],
+  "ps": [
+   "اواروا"
+  ],
+  "pt": [
+   "Avarua"
+  ],
+  "ro": [
+   "Avarua"
+  ],
+  "ru": [
+   "Аваруа"
+  ],
+  "sk": [
+   "Avarua"
+  ],
+  "sl": [
+   "Avarua"
+  ],
+  "sn": [
+   "Avarua"
+  ],
+  "sr": [
+   "Аваруа"
+  ],
+  "sv": [
+   "Avarua"
+  ],
+  "ta": [
+   "அவாருவா"
+  ],
+  "tg": [
+   "Аваруа"
+  ],
+  "th": [
+   "อาวารัว"
+  ],
+  "tl": [
+   "Avarua"
+  ],
+  "to": [
+   "ʻAvalua"
+  ],
+  "tr": [
+   "Avarua"
+  ],
+  "tt": [
+   "Аваруа"
+  ],
+  "uk": [
+   "Аваруа"
+  ],
+  "ur": [
+   "آواریا"
+  ],
+  "uz": [
+   "Avarua"
+  ],
+  "vi": [
+   "Avarua"
+  ],
+  "zh": [
+   "阿瓦魯阿",
+   "阿瓦鲁阿"
+  ],
+  "zu": [
+   "i-Avarua"
+  ]
+ },
+ "region": {},
+ "ville": {},
+ "institution": {
+  "ca": [
+   "Parlament de les illes Cook"
+  ],
+  "de": [
+   "Parlament der Cookinseln"
+  ],
+  "el": [
+   "Κοινοβούλιο των Νήσων Κουκ"
+  ],
+  "en": [
+   "Parliament of the Cook Islands"
+  ],
+  "eo": [
+   "parlamento de Kuk-Insularo"
+  ],
+  "fr": [
+   "Parlement des îles Cook"
+  ],
+  "ga": [
+   "Parlaimint Oileáin Cook"
+  ],
+  "he": [
+   "הפרלמנט של איי קוק"
+  ],
+  "ja": [
+   "クック諸島議会"
+  ],
+  "lt": [
+   "Kuko Salų parlamentas"
+  ],
+  "ru": [
+   "Парламент Островов Кука"
+  ],
+  "sl": [
+   "parlament Cookovih otokov"
+  ],
+  "th": [
+   "รัฐสภาหมู่เกาะคุก"
+  ],
+  "tt": [
+   "Кук утраулары парламенты"
+  ],
+  "zh": [
+   "库克群岛议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Charles III van die Verenigde Koninkryk"
+  ],
+  "am": [
+   "ቻርለስ ሦስተኛ"
+  ],
+  "ar": [
+   "تشارلز الثالث"
+  ],
+  "az": [
+   "III Çarlz",
+   "Mark Braun"
+  ],
+  "be": [
+   "Карл III"
+  ],
+  "bg": [
+   "Чарлз III"
+  ],
+  "bn": [
+   "তৃতীয় চার্লস",
+   "মার্ক ব্রাউন"
+  ],
+  "bs": [
+   "Charles III"
+  ],
+  "ca": [
+   "Carles III del Regne Unit",
+   "Mark Brown"
+  ],
+  "ckb": [
+   "چارڵسی سێیەم"
+  ],
+  "cs": [
+   "Karel III. Britský"
+  ],
+  "cy": [
+   "Charles III, brenin Lloegr"
+  ],
+  "da": [
+   "Charles 3. af Storbritannien",
+   "Mark Brown"
+  ],
+  "de": [
+   "Charles III.",
+   "Mark Brown"
+  ],
+  "dv": [
+   "ޗާލްސް ތިންވަނަ"
+  ],
+  "el": [
+   "Κάρολος Γ΄ του Ηνωμένου Βασιλείου",
+   "Μαρκ Μπράουν"
+  ],
+  "en": [
+   "Charles III",
+   "Mark Brown"
+  ],
+  "eo": [
+   "Karlo la 3-a"
+  ],
+  "es": [
+   "Carlos III del Reino Unido",
+   "Mark Brown"
+  ],
+  "et": [
+   "Charles III",
+   "Mark Brown"
+  ],
+  "eu": [
+   "Charles III.a Erresuma Batukoa"
+  ],
+  "fa": [
+   "چارلز سوم"
+  ],
+  "fi": [
+   "Charles III"
+  ],
+  "fo": [
+   "Charles III kongur"
+  ],
+  "fr": [
+   "Charles III",
+   "Mark Brown"
+  ],
+  "ga": [
+   "Séarlas III"
+  ],
+  "gl": [
+   "Carlos III do Reino Unido"
+  ],
+  "gu": [
+   "પ્રિન્સ ચાર્લ્સ"
+  ],
+  "ha": [
+   "Charles III"
+  ],
+  "he": [
+   "מארק בראון",
+   "צ'ארלס השלישי, מלך הממלכה המאוחדת"
+  ],
+  "hi": [
+   "चार्ल्स तृतीय"
+  ],
+  "hr": [
+   "Karlo III."
+  ],
+  "ht": [
+   "Charles III (wa Wayòm Ini)"
+  ],
+  "hu": [
+   "III. Károly brit király"
+  ],
+  "hy": [
+   "Չարլզ III"
+  ],
+  "id": [
+   "Charles III dari Inggris Raya",
+   "Mark Brown"
+  ],
+  "is": [
+   "Karl 3. Bretakonungur"
+  ],
+  "it": [
+   "Carlo III del Regno Unito",
+   "Mark Brown (politico)"
+  ],
+  "ja": [
+   "チャールズ3世",
+   "マーク・ブラウン"
+  ],
+  "ka": [
+   "ჩარლზ მაუნტბატენ-უინძორი"
+  ],
+  "kk": [
+   "III Чарльз"
+  ],
+  "km": [
+   "ឆាលស៍ទី ៣"
+  ],
+  "ko": [
+   "마크 브라운",
+   "찰스 3세"
+  ],
+  "ku": [
+   "Charles III"
+  ],
+  "ky": [
+   "Чарльз III"
+  ],
+  "lb": [
+   "Charles III.",
+   "Mark Brown"
+  ],
+  "lo": [
+   "ສົມເດັດພະເຈົ້າຊາລລ໌ທີ 3 ແຫ່ງສະຫະລາຊະອານາຈັກ"
+  ],
+  "lt": [
+   "Karolis III"
+  ],
+  "lv": [
+   "Čārlzs III Vindzors"
+  ],
+  "mg": [
+   "Charles III."
+  ],
+  "mi": [
+   "Tāre te Tuatoru"
+  ],
+  "mk": [
+   "Чарлс III"
+  ],
+  "ml": [
+   "ചാൾസ് മൂന്നാമൻ"
+  ],
+  "mn": [
+   "Уэльсийн хунтайж Чарльз"
+  ],
+  "mr": [
+   "वेल्सचा युवराज चार्ल्स"
+  ],
+  "ms": [
+   "Charles III"
+  ],
+  "mt": [
+   "Karlu III"
+  ],
+  "my": [
+   "တတိယမြောက် ချားလ်စ်"
+  ],
+  "nb": [
+   "Charles III av Storbritannia",
+   "Mark Brown"
+  ],
+  "ne": [
+   "संयुक्त अधिराज्यका तृतीय चार्ल्स"
+  ],
+  "nl": [
+   "Charles III van het Verenigd Koninkrijk",
+   "Mark Brown"
+  ],
+  "pa": [
+   "ਚਾਰਲਸ ਤੀਜਾ"
+  ],
+  "pl": [
+   "Karol III",
+   "Mark Brown"
+  ],
+  "ps": [
+   "چارلس درېیم"
+  ],
+  "pt": [
+   "Carlos III do Reino Unido",
+   "Charles III do Reino Unido",
+   "Mark Brown"
+  ],
+  "ro": [
+   "Charles al III-lea",
+   "Mark Brown"
+  ],
+  "ru": [
+   "Карл III",
+   "Марк Браун"
+  ],
+  "sd": [
+   "چارلس ٽيون"
+  ],
+  "si": [
+   "චාල්ස් කුමාරයා"
+  ],
+  "sk": [
+   "Karol III."
+  ],
+  "sl": [
+   "Karel III.",
+   "Mark Brown"
+  ],
+  "sm": [
+   "Sale III"
+  ],
+  "sq": [
+   "Karli III"
+  ],
+  "sr": [
+   "Чарлс III"
+  ],
+  "sv": [
+   "Charles III av Storbritannien",
+   "Mark Brown"
+  ],
+  "sw": [
+   "Charles III wa Uingereza"
+  ],
+  "ta": [
+   "மூன்றாம் சார்லசு"
+  ],
+  "te": [
+   "చార్లెస్ III"
+  ],
+  "tg": [
+   "Чарлзи III"
+  ],
+  "th": [
+   "สมเด็จพระเจ้าชาลส์ที่ 3 แห่งสหราชอาณาจักร"
+  ],
+  "tl": [
+   "Charles III"
+  ],
+  "tn": [
+   "Charles III"
+  ],
+  "tr": [
+   "III. Charles",
+   "Mark Brown"
+  ],
+  "tt": [
+   "III Карл",
+   "Марк Браун"
+  ],
+  "uk": [
+   "Чарльз III"
+  ],
+  "ur": [
+   "چارلس سوم"
+  ],
+  "uz": [
+   "Charles III"
+  ],
+  "vi": [
+   "Charles III"
+  ],
+  "yo": [
+   "Charlesì Kẹta"
+  ],
+  "zh": [
+   "查尔斯三世",
+   "查爾斯三世",
+   "馬克·布朗"
+  ]
+ }
+}

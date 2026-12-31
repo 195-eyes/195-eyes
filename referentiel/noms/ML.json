@@ -1,0 +1,2393 @@
+{
+ "code": "ML",
+ "fiche": "Q912",
+ "nom": {
+  "af": [
+   "Mali"
+  ],
+  "am": [
+   "ማሊ"
+  ],
+  "ar": [
+   "مالي"
+  ],
+  "az": [
+   "Mali"
+  ],
+  "be": [
+   "Малі"
+  ],
+  "bg": [
+   "Мали"
+  ],
+  "bn": [
+   "মালি"
+  ],
+  "bo": [
+   "མ་ལི།"
+  ],
+  "bs": [
+   "Mali"
+  ],
+  "ca": [
+   "Mali"
+  ],
+  "ckb": [
+   "مالی"
+  ],
+  "cs": [
+   "Mali"
+  ],
+  "cy": [
+   "Mali"
+  ],
+  "da": [
+   "Mali"
+  ],
+  "de": [
+   "Mali"
+  ],
+  "dv": [
+   "މާލީ"
+  ],
+  "el": [
+   "Μάλι"
+  ],
+  "en": [
+   "Mali"
+  ],
+  "eo": [
+   "Malio"
+  ],
+  "es": [
+   "Mali"
+  ],
+  "et": [
+   "Mali"
+  ],
+  "eu": [
+   "Mali"
+  ],
+  "fa": [
+   "مالی"
+  ],
+  "fi": [
+   "Mali"
+  ],
+  "fo": [
+   "Mali"
+  ],
+  "fr": [
+   "Mali"
+  ],
+  "ga": [
+   "Mailí"
+  ],
+  "gl": [
+   "Malí"
+  ],
+  "gn": [
+   "Mali"
+  ],
+  "gu": [
+   "માલી"
+  ],
+  "ha": [
+   "Mali"
+  ],
+  "he": [
+   "מאלי"
+  ],
+  "hi": [
+   "माली"
+  ],
+  "hr": [
+   "Mali"
+  ],
+  "ht": [
+   "Mali"
+  ],
+  "hu": [
+   "Mali"
+  ],
+  "hy": [
+   "Մալի"
+  ],
+  "id": [
+   "Mali"
+  ],
+  "ig": [
+   "Mali"
+  ],
+  "is": [
+   "Malí"
+  ],
+  "it": [
+   "Mali"
+  ],
+  "ja": [
+   "マリ共和国"
+  ],
+  "ka": [
+   "მალი"
+  ],
+  "kk": [
+   "Мали"
+  ],
+  "km": [
+   "ម៉ាលី"
+  ],
+  "kn": [
+   "ಮಾಲಿ"
+  ],
+  "ko": [
+   "말리"
+  ],
+  "ku": [
+   "Malî"
+  ],
+  "ky": [
+   "Мали"
+  ],
+  "lb": [
+   "Mali"
+  ],
+  "lo": [
+   "ມາລີ"
+  ],
+  "lt": [
+   "Malis"
+  ],
+  "lv": [
+   "Mali"
+  ],
+  "mg": [
+   "Mali"
+  ],
+  "mi": [
+   "Māri"
+  ],
+  "mk": [
+   "Мали"
+  ],
+  "ml": [
+   "മാലി"
+  ],
+  "mn": [
+   "Мали"
+  ],
+  "mr": [
+   "माली"
+  ],
+  "ms": [
+   "Mali"
+  ],
+  "mt": [
+   "Mali"
+  ],
+  "my": [
+   "မာလီနိုင်ငံ"
+  ],
+  "nb": [
+   "Mali"
+  ],
+  "ne": [
+   "माली"
+  ],
+  "nl": [
+   "Mali"
+  ],
+  "om": [
+   "Maalii"
+  ],
+  "pa": [
+   "ਮਾਲੀ"
+  ],
+  "pl": [
+   "Mali"
+  ],
+  "ps": [
+   "مالي"
+  ],
+  "pt": [
+   "Mali"
+  ],
+  "qu": [
+   "Mali"
+  ],
+  "ro": [
+   "Mali"
+  ],
+  "ru": [
+   "Мали"
+  ],
+  "rw": [
+   "Mali"
+  ],
+  "sd": [
+   "مالي"
+  ],
+  "si": [
+   "මාලි"
+  ],
+  "sk": [
+   "Mali"
+  ],
+  "sl": [
+   "Mali"
+  ],
+  "sn": [
+   "Mali"
+  ],
+  "so": [
+   "Maali"
+  ],
+  "sq": [
+   "Mali"
+  ],
+  "sr": [
+   "Мали"
+  ],
+  "st": [
+   "Mali"
+  ],
+  "sv": [
+   "Mali"
+  ],
+  "sw": [
+   "Mali"
+  ],
+  "ta": [
+   "மாலி"
+  ],
+  "te": [
+   "మాలి"
+  ],
+  "tg": [
+   "Малӣ"
+  ],
+  "th": [
+   "ประเทศมาลี"
+  ],
+  "ti": [
+   "ማሊ"
+  ],
+  "tk": [
+   "Mali"
+  ],
+  "tl": [
+   "Mali"
+  ],
+  "tn": [
+   "Mali"
+  ],
+  "tr": [
+   "Mali"
+  ],
+  "tt": [
+   "Мали"
+  ],
+  "ug": [
+   "مالى"
+  ],
+  "uk": [
+   "Малі"
+  ],
+  "ur": [
+   "مالی"
+  ],
+  "uz": [
+   "Mali"
+  ],
+  "vi": [
+   "Mali"
+  ],
+  "xh": [
+   "Mali"
+  ],
+  "yo": [
+   "Málì"
+  ],
+  "zh": [
+   "馬利",
+   "马里"
+  ],
+  "zu": [
+   "IMali"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية مالي"
+  ],
+  "ca": [
+   "República de Mali"
+  ],
+  "de": [
+   "Republik Mali",
+   "Republique du Mali",
+   "République du Mali"
+  ],
+  "el": [
+   "Δημοκρατία του Μάλι",
+   "Δημοκρατία του Μαλί"
+  ],
+  "en": [
+   "Republic of Mali",
+   "ml"
+  ],
+  "es": [
+   "Malí",
+   "República de Mali",
+   "República de Malí"
+  ],
+  "et": [
+   "Mali Vabariik"
+  ],
+  "fi": [
+   "Malin kuningaskunta",
+   "Malin tasavalta"
+  ],
+  "fr": [
+   "République du Mali"
+  ],
+  "hu": [
+   "Francia-Szudán",
+   "Mali Köztársaság"
+  ],
+  "it": [
+   "Repubblica del Mali"
+  ],
+  "ja": [
+   "マリ",
+   "馬里"
+  ],
+  "mt": [
+   "Repubblika tal-Mali"
+  ],
+  "nb": [
+   "Republikken Mali"
+  ],
+  "nl": [
+   "Republiek Mali"
+  ],
+  "pt": [
+   "Máli",
+   "República do Mali"
+  ],
+  "ru": [
+   "Республика Мали"
+  ],
+  "sk": [
+   "Malijská republika"
+  ],
+  "sl": [
+   "Republika Mali",
+   "ml",
+   "🇲🇱"
+  ],
+  "sv": [
+   "Republiken Mali"
+  ],
+  "uk": [
+   "Республіка Малі"
+  ],
+  "vi": [
+   "Cộng hoà Mali",
+   "Cộng hòa Mali"
+  ],
+  "zh": [
+   "馬利共和國",
+   "馬里共和國",
+   "马里共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "مالي",
+   "مالية",
+   "ماليون"
+  ],
+  "bn": [
+   "মালীয়"
+  ],
+  "ca": [
+   "maliana",
+   "malianes",
+   "malians",
+   "malià"
+  ],
+  "de": [
+   "Malier",
+   "Malierin"
+  ],
+  "en": [
+   "Malian"
+  ],
+  "eo": [
+   "Maliano"
+  ],
+  "fr": [
+   "Malien",
+   "Malienne"
+  ],
+  "ga": [
+   "Mailíoch"
+  ],
+  "he": [
+   "מאלי",
+   "מאלית"
+  ],
+  "hu": [
+   "mali"
+  ],
+  "it": [
+   "maliana",
+   "maliane",
+   "maliani",
+   "maliano"
+  ],
+  "pt": [
+   "maliano",
+   "malinês"
+  ],
+  "ro": [
+   "malian",
+   "maliană",
+   "malieni"
+  ],
+  "ru": [
+   "малийцы"
+  ],
+  "sl": [
+   "Malijec",
+   "Malijka"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Bamako"
+  ],
+  "am": [
+   "ባማኮ"
+  ],
+  "ar": [
+   "باماكو"
+  ],
+  "az": [
+   "Bamako"
+  ],
+  "be": [
+   "Бамако"
+  ],
+  "bg": [
+   "Бамако"
+  ],
+  "bn": [
+   "বামাকো"
+  ],
+  "bo": [
+   "བ་མ་ཀོ།"
+  ],
+  "bs": [
+   "Bamako"
+  ],
+  "ca": [
+   "Bamako"
+  ],
+  "ckb": [
+   "باماکۆ"
+  ],
+  "cs": [
+   "Bamako"
+  ],
+  "cy": [
+   "Bamako"
+  ],
+  "da": [
+   "Bamako"
+  ],
+  "de": [
+   "Bamako"
+  ],
+  "el": [
+   "Μπαμακό"
+  ],
+  "en": [
+   "Bamako"
+  ],
+  "eo": [
+   "Bamako"
+  ],
+  "es": [
+   "Bamako"
+  ],
+  "et": [
+   "Bamako"
+  ],
+  "eu": [
+   "Bamako"
+  ],
+  "fa": [
+   "باماکو"
+  ],
+  "fi": [
+   "Bamako"
+  ],
+  "fr": [
+   "Bamako"
+  ],
+  "ga": [
+   "Bamako"
+  ],
+  "gl": [
+   "Bamaco"
+  ],
+  "gn": [
+   "Vámako"
+  ],
+  "gu": [
+   "બામાકો"
+  ],
+  "ha": [
+   "Bamako"
+  ],
+  "he": [
+   "במקו"
+  ],
+  "hi": [
+   "बमाको"
+  ],
+  "hr": [
+   "Bamako"
+  ],
+  "ht": [
+   "Bamako"
+  ],
+  "hu": [
+   "Bamako"
+  ],
+  "hy": [
+   "Բամակո"
+  ],
+  "id": [
+   "Bamako"
+  ],
+  "is": [
+   "Bamakó"
+  ],
+  "it": [
+   "Bamako"
+  ],
+  "ja": [
+   "バマコ"
+  ],
+  "ka": [
+   "ბამაკო"
+  ],
+  "kk": [
+   "Бамако"
+  ],
+  "kn": [
+   "ಬಮಾಕೋ"
+  ],
+  "ko": [
+   "바마코"
+  ],
+  "ku": [
+   "Bamako"
+  ],
+  "ky": [
+   "Бамако"
+  ],
+  "lb": [
+   "Bamako"
+  ],
+  "lt": [
+   "Bamakas"
+  ],
+  "lv": [
+   "Bamako"
+  ],
+  "mg": [
+   "Bamako"
+  ],
+  "mi": [
+   "Pamako"
+  ],
+  "mk": [
+   "Бамако"
+  ],
+  "ml": [
+   "ബാമാകോ"
+  ],
+  "mn": [
+   "Бамако"
+  ],
+  "mr": [
+   "बमाको"
+  ],
+  "ms": [
+   "Bamako"
+  ],
+  "mt": [
+   "Bamako"
+  ],
+  "nb": [
+   "Bamako"
+  ],
+  "nl": [
+   "Bamako"
+  ],
+  "pa": [
+   "ਬਮਾਕੋ"
+  ],
+  "pl": [
+   "Bamako"
+  ],
+  "ps": [
+   "باماکو"
+  ],
+  "pt": [
+   "Bamaco",
+   "Bamako"
+  ],
+  "ro": [
+   "Bamako"
+  ],
+  "ru": [
+   "Бамако"
+  ],
+  "rw": [
+   "Bamako"
+  ],
+  "sd": [
+   "بماڪو"
+  ],
+  "si": [
+   "බමාකෝ"
+  ],
+  "sk": [
+   "Bamako"
+  ],
+  "sl": [
+   "Bamako"
+  ],
+  "sn": [
+   "Bamako"
+  ],
+  "so": [
+   "Bamako"
+  ],
+  "sq": [
+   "Bamako"
+  ],
+  "sr": [
+   "Бамако"
+  ],
+  "sv": [
+   "Bamako"
+  ],
+  "sw": [
+   "Bamako"
+  ],
+  "ta": [
+   "பமாக்கோ"
+  ],
+  "te": [
+   "బమాకో"
+  ],
+  "tg": [
+   "Бамако"
+  ],
+  "th": [
+   "บามาโก"
+  ],
+  "tk": [
+   "Bamako"
+  ],
+  "tl": [
+   "Bamako"
+  ],
+  "tr": [
+   "Bamako"
+  ],
+  "uk": [
+   "Бамако"
+  ],
+  "ur": [
+   "بماکو"
+  ],
+  "uz": [
+   "Bamako"
+  ],
+  "vi": [
+   "Bamako"
+  ],
+  "yo": [
+   "Bamako"
+  ],
+  "zh": [
+   "巴馬科",
+   "巴马科"
+  ],
+  "zu": [
+   "i-Bamako"
+  ]
+ },
+ "region": {
+  "af": [
+   "Bamako"
+  ],
+  "am": [
+   "ባማኮ"
+  ],
+  "ar": [
+   "باماكو",
+   "منطقة تمبكتو",
+   "منطقة تودني",
+   "منطقة سيغو",
+   "منطقة سيكاسو",
+   "منطقة كاغو",
+   "منطقة كايس",
+   "منطقة كوليكورو",
+   "منطقة كيدال",
+   "منطقة موبتي",
+   "منطقة ميناكا"
+  ],
+  "az": [
+   "Bamako",
+   "Kayes",
+   "Qao",
+   "Sikaso",
+   "Tombuktu"
+  ],
+  "be": [
+   "Бамако",
+   "Кулікора",
+   "Мопці",
+   "Сікасо"
+  ],
+  "bg": [
+   "Бамако",
+   "Гао",
+   "Кайес",
+   "Кидал",
+   "Куликоро",
+   "Мопти"
+  ],
+  "bn": [
+   "কউলিকুরো অঞ্চল",
+   "কায়েস অঞ্চল",
+   "কিডাল অঞ্চল",
+   "গাও অঞ্চল",
+   "তম্বুকতু অঞ্চল",
+   "বামাকো",
+   "মুপ্তি অঞ্চল",
+   "সিকাসো অঞ্চল",
+   "সেগুউ অঞ্চল"
+  ],
+  "bo": [
+   "བ་མ་ཀོ།"
+  ],
+  "bs": [
+   "Bamako"
+  ],
+  "ca": [
+   "Bamako",
+   "Gao",
+   "Regió de Kayes",
+   "Regió de Kidal",
+   "Regió de Koulikoro",
+   "Sikasso",
+   "regió de Mopti",
+   "regió de Ségou",
+   "regió de Timbuctu"
+  ],
+  "ckb": [
+   "باماکۆ"
+  ],
+  "cs": [
+   "Bamako",
+   "Ségou"
+  ],
+  "cy": [
+   "Bamako",
+   "Rhanbarth Tombouctou",
+   "rhanbarth Mopti"
+  ],
+  "da": [
+   "Bamako",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Koulikoro",
+   "Mopti",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "de": [
+   "Bamako",
+   "Region Bandiagara",
+   "Region Bougouni",
+   "Region Dioila",
+   "Region Douentza",
+   "Region Gao",
+   "Region Kayes",
+   "Region Kidal",
+   "Region Kita",
+   "Region Koulikoro",
+   "Region Koutiala",
+   "Region Mopti",
+   "Region Ménaka",
+   "Region Nara",
+   "Region Nioro",
+   "Region San",
+   "Region Sikasso",
+   "Region Ségou",
+   "Region Taoudénit",
+   "Region Timbuktu"
+  ],
+  "el": [
+   "Γκαό",
+   "Καγιές",
+   "Κιντάλ",
+   "Κουλικορό",
+   "Μοπτί",
+   "Μπαμακό",
+   "Περιοχή της Μενακά",
+   "Περιοχή του Ταουντενίτ",
+   "Σεγκού",
+   "Σικασό",
+   "Τομπουκτού"
+  ],
+  "en": [
+   "Bamako",
+   "Bandiagara Region",
+   "Bougouni Region",
+   "Dioila Region",
+   "Douentza Region",
+   "Gao Region",
+   "Kayes Region",
+   "Kidal Region",
+   "Kita Region",
+   "Koulikoro Region",
+   "Koutiala Region",
+   "Mopti Region",
+   "Ménaka Region",
+   "Nara Region",
+   "Nioro Region",
+   "San Region",
+   "Sikasso Region",
+   "Ségou Region",
+   "Taoudénit Region",
+   "Timbuktu Region"
+  ],
+  "eo": [
+   "Bamako",
+   "Regiono Gao",
+   "Regiono Kayes",
+   "Regiono Kidal",
+   "Regiono Koulikoro",
+   "Regiono Mopti",
+   "Regiono Sikasso",
+   "Regiono Ségou",
+   "Regiono Tombouctou"
+  ],
+  "es": [
+   "Bamako",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Kulikoró",
+   "Región de Kita",
+   "Región de Mopti",
+   "Región de Ménaka",
+   "Región de Nioro",
+   "Región de Taoudeni",
+   "Segú",
+   "Sikasso",
+   "Tombuctú"
+  ],
+  "et": [
+   "Bamako",
+   "Gao piirkond",
+   "Kayesi piirkond",
+   "Kidali piirkond",
+   "Koulikoro piirkond",
+   "Mopti piirkond",
+   "Sikasso piirkond",
+   "Ségou piirkond",
+   "Tombouctou piirkond"
+  ],
+  "eu": [
+   "Bamako",
+   "Gao eskualdea",
+   "Kayes eskualdea",
+   "Kidal eskualdea",
+   "Kulikoroko eskualdea",
+   "Menakako eskualdea",
+   "Mopti eskualdea",
+   "Sikasso eskualdea",
+   "Ségou eskualdea",
+   "Taoudeniteko eskualdea",
+   "Tonbuktu eskualdea"
+  ],
+  "fa": [
+   "استان تمبوکتو",
+   "استان توئودنیت",
+   "استان سگو",
+   "استان سیکاسو",
+   "استان مناکا",
+   "استان موپتی",
+   "استان کایس",
+   "استان کولیکورو",
+   "استان کیدال",
+   "استان گائو",
+   "باماکو"
+  ],
+  "fi": [
+   "Bamako",
+   "Gaon alue",
+   "Kayesin alue",
+   "Kidalin alue",
+   "Koulikoron alue",
+   "Moptin alue",
+   "Ménakan alue",
+   "Sikasson alue",
+   "Ségoun alue",
+   "Taoudénitin alue",
+   "Timbuktun alue"
+  ],
+  "fr": [
+   "Bamako",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Koulikoro",
+   "Mopti",
+   "Région de Bandiagara",
+   "Région de Bougouni",
+   "Région de Dioïla",
+   "Région de Douentza",
+   "Région de Kita",
+   "Région de Koutiala",
+   "Région de Ménaka",
+   "Région de Nara",
+   "Région de Nioro du Sahel",
+   "Région de Sikasso",
+   "Région de Taoudénit",
+   "région de San",
+   "région de Ségou",
+   "région de Tombouctou"
+  ],
+  "ga": [
+   "Bamako",
+   "Réigiún Thimbeactú"
+  ],
+  "gl": [
+   "Bamaco",
+   "Koulikoro",
+   "rexión de Mopti"
+  ],
+  "gn": [
+   "Vámako"
+  ],
+  "gu": [
+   "કાયેસ પ્રદેશ",
+   "કિડલ પ્રદેશ",
+   "કૌલીકોરો પ્રદેશ",
+   "ગાઓ પ્રદેશ",
+   "ટોમ્બૌક્ટોઉ પ્રદેશ",
+   "બામાકો",
+   "મોપ્ટી પ્રદેશ",
+   "સિકાસો પ્રદેશ",
+   "સેગોઉ પ્રદેશ"
+  ],
+  "ha": [
+   "Bamako",
+   "Yankin Kidal"
+  ],
+  "he": [
+   "במקו",
+   "מחוז טימבוקטו"
+  ],
+  "hi": [
+   "कायेस क्षेत्र",
+   "किडाल प्रदेश",
+   "कोइलिकोरो क्षेत्र",
+   "गाओ क्षेत्र",
+   "टॉम्बौक्टाउ क्षेत्र",
+   "बमाको",
+   "मोपटी क्षेत्र",
+   "सिकासो क्षेत्र",
+   "सेगोऊ क्षेत्र"
+  ],
+  "hr": [
+   "Bamako"
+  ],
+  "ht": [
+   "Bamako"
+  ],
+  "hu": [
+   "Bamako",
+   "Gao régió",
+   "Kayes régió",
+   "Kidal régió",
+   "Koulikoro régió",
+   "Sikasso régió"
+  ],
+  "hy": [
+   "Բամակո"
+  ],
+  "id": [
+   "Bamako",
+   "Region Gao",
+   "Region Kayes",
+   "Region Kidal",
+   "Region Koulikoro",
+   "Region Mopti",
+   "Region Sikasso",
+   "Region Ségou",
+   "Region Timbuktu"
+  ],
+  "is": [
+   "Bamakó"
+  ],
+  "it": [
+   "Bamako",
+   "regione di Gao",
+   "regione di Kayes",
+   "regione di Kidal",
+   "regione di Koulikoro",
+   "regione di Mopti",
+   "regione di Sikasso",
+   "regione di Ségou",
+   "regione di Timbuctù"
+  ],
+  "ja": [
+   "カイ州",
+   "ガオ州",
+   "キタ州",
+   "キダル州",
+   "クリコロ州",
+   "クーティアラ州",
+   "サン州",
+   "シカソ州",
+   "セグー州",
+   "タウデニ州",
+   "ディオイラ州",
+   "トンブクトゥ州",
+   "ドゥエンツァ州",
+   "ナラ州",
+   "ニオロ州",
+   "バマコ",
+   "バンディアガラ州",
+   "ブグニ州",
+   "メナカ州",
+   "モプティ州"
+  ],
+  "ka": [
+   "ბამაკო",
+   "გაოს რეგიონი",
+   "კაესის რეგიონი",
+   "კიდალის რეგიონი",
+   "კულიკოროს რეგიონი",
+   "მოპტის რეგიონი",
+   "სეგუს რეგიონი",
+   "სიკასოს რეგიონი",
+   "ტომბუქტუს რეგიონი"
+  ],
+  "kk": [
+   "Бамако"
+  ],
+  "kn": [
+   "ಕಿಡಾಲ್ ಪ್ರದೇಶ",
+   "ಕೇಯ್ಸ್ ಪ್ರದೇಶ",
+   "ಕೌಲಿಕೊರೋ ಪ್ರದೇಶ",
+   "ಗಾವೊ ಪ್ರದೇಶ",
+   "ಟೊಂಬೌಕ್ಟೌ ಪ್ರದೇಶ",
+   "ಬಮಾಕೋ",
+   "ಮೊಪ್ಟಿ ಪ್ರದೇಶ",
+   "ಸಿಕಸ್ಸೊ ಪ್ರದೇಶ",
+   "ಸೆಗಾವ್ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "가오주",
+   "몹티주",
+   "바마코",
+   "세구주",
+   "시카소주",
+   "케스주",
+   "쿨리코로주",
+   "키달주",
+   "통북투주"
+  ],
+  "ku": [
+   "Bamako"
+  ],
+  "ky": [
+   "Бамако"
+  ],
+  "lb": [
+   "Bamako"
+  ],
+  "lt": [
+   "Bamakas",
+   "Bandiagaros regionas",
+   "Bugunio regionas",
+   "Djoilos regionas",
+   "Duensos regionas",
+   "Gao regionas",
+   "Kajeso regionas",
+   "Kidalio regionas",
+   "Kitos regionas",
+   "Kulikoro regionas",
+   "Kutialos regionas",
+   "Menakos regionas",
+   "Mopčio regionas",
+   "Naros regionas",
+   "Nioro du Sahelio regionas",
+   "Sano regionas",
+   "Segu regionas",
+   "Sikaso regionas",
+   "Taudenio regionas",
+   "Tombuktu regionas"
+  ],
+  "lv": [
+   "Bamako",
+   "Bandiagaras reģions",
+   "Buguni reģions",
+   "Djoilas reģions",
+   "Duencas reģions",
+   "Gao reģions",
+   "Kajesas reģions",
+   "Kidalas reģions",
+   "Kitas reģions",
+   "Kulikoro reģions",
+   "Kutialas reģions",
+   "Menakas reģions",
+   "Mopti reģions",
+   "Naras reģions",
+   "Sanas reģions",
+   "Segu reģions",
+   "Sikaso reģions",
+   "Taudenni reģions",
+   "Tombuktu reģions",
+   "Ņoro reģions"
+  ],
+  "mg": [
+   "Bamako"
+  ],
+  "mi": [
+   "Pamako"
+  ],
+  "mk": [
+   "Бамако"
+  ],
+  "ml": [
+   "ബാമാകോ"
+  ],
+  "mn": [
+   "Бамако"
+  ],
+  "mr": [
+   "कायेस प्रदेश",
+   "किदील प्रदेश",
+   "कोलिको प्रांत",
+   "गाओ प्रदेश",
+   "टॉम्बॉक्टौ प्रदेश",
+   "बमाको",
+   "मोपटी प्रदेश",
+   "सिकासो प्रदेश",
+   "सेगो प्रदेश"
+  ],
+  "ms": [
+   "Bamako",
+   "Daerah Kidal",
+   "Gao Region",
+   "Kayes Region",
+   "Koulikoro Region",
+   "Mopti Region",
+   "Segou Region",
+   "Sikasso Region",
+   "Tombouctou Region"
+  ],
+  "mt": [
+   "Bamako",
+   "Reġjun ta' Timbuktu"
+  ],
+  "nb": [
+   "Bamako",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Koulikoro",
+   "Mopti",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "nl": [
+   "Bamako",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Koulikoro",
+   "Mopti",
+   "Ménaka",
+   "Regio Timboektoe",
+   "Sikasso",
+   "Ségou",
+   "Taoudénit"
+  ],
+  "pa": [
+   "ਬਮਾਕੋ"
+  ],
+  "pl": [
+   "Bamako",
+   "Region Gao",
+   "Region Kayes",
+   "Region Kidal",
+   "Region Koulikoro",
+   "Region Mopti",
+   "Region Sikasso",
+   "Region Ségou",
+   "Region Timbuktu"
+  ],
+  "ps": [
+   "باماکو",
+   "تومبوکتو"
+  ],
+  "pt": [
+   "Bamaco",
+   "Bamako",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Koulikoro",
+   "Mopti",
+   "Sikasso",
+   "Ségou",
+   "Tombouctou"
+  ],
+  "ro": [
+   "Bamako",
+   "Regiunea Gao",
+   "Regiunea Kayes",
+   "Regiunea Kidal",
+   "Regiunea Koulikoro",
+   "Regiunea Mopti",
+   "Regiunea Sikasso",
+   "Regiunea Ségou",
+   "Regiunea Tombouctou"
+  ],
+  "ru": [
+   "Бамако",
+   "Гао",
+   "Каес",
+   "Кидаль",
+   "Куликоро",
+   "Менака",
+   "Мопти",
+   "Сегу",
+   "Сикасо",
+   "Таоденни",
+   "Томбукту"
+  ],
+  "rw": [
+   "Bamako"
+  ],
+  "sd": [
+   "بماڪو"
+  ],
+  "si": [
+   "කිඩල් කලාපය",
+   "කේයස් ප්‍රාන්තය",
+   "කොවුලිකොරෝ කලාපය",
+   "ගාඕ කලාපය",
+   "ටෝම්බෝක්ටු කලාපය",
+   "බමාකෝ",
+   "මොප්ටි කලාපය",
+   "සිකස්සෝ කලාපය",
+   "සෙගෞ කලාපය"
+  ],
+  "sk": [
+   "Bamako"
+  ],
+  "sl": [
+   "Bamako",
+   "Kayes",
+   "Koulikoro",
+   "Regija Gao",
+   "Regija Kidal",
+   "Regija Mopti",
+   "Regija Sikasso",
+   "Regija Ségou",
+   "Regija Timbuktu"
+  ],
+  "sn": [
+   "Bamako"
+  ],
+  "so": [
+   "Bamako"
+  ],
+  "sq": [
+   "Bamako"
+  ],
+  "sr": [
+   "Бамако"
+  ],
+  "sv": [
+   "Bamako",
+   "Douentza",
+   "Gao",
+   "Kayes",
+   "Kidal",
+   "Koulikoro",
+   "Mopti",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "sw": [
+   "Bamako",
+   "Mkoa wa Gao",
+   "Mkoa wa Kayes",
+   "Mkoa wa Kidal",
+   "Mkoa wa Koulikoro",
+   "Mkoa wa Menaka",
+   "Mkoa wa Mopti",
+   "Mkoa wa Segou",
+   "Mkoa wa Sikasso",
+   "Mkoa wa Taoudenit",
+   "Mkoa wa Timbuktu"
+  ],
+  "ta": [
+   "காவோ பகுதி",
+   "கிடல் பகுதி",
+   "கேஎஸ் பகுதி",
+   "கோழிகோரோ பகுதி",
+   "சிகாஸோ பகுதி",
+   "செகௌ பகுதி",
+   "டாம்போவுக்டோக்கு பகுதி",
+   "பமாக்கோ",
+   "மோப்டி பகுதி"
+  ],
+  "te": [
+   "కిడాల్ ప్రాంతం",
+   "కేయెస్ ప్రాంతం",
+   "కోలికోరో ప్రాంతం",
+   "గావ్ ప్రాంతం",
+   "టాంబోక్టోవ్ ప్రాంతం",
+   "బమాకో",
+   "మోప్టి ప్రాంతం",
+   "సికాసో ప్రాంతం",
+   "సెగౌ ప్రాంతం"
+  ],
+  "tg": [
+   "Бамако"
+  ],
+  "th": [
+   "บามาโก",
+   "แคว้นกาย",
+   "แคว้นกาโอ",
+   "แคว้นกีดาล",
+   "แคว้นกูลีกอโร",
+   "แคว้นซีกาโซ",
+   "แคว้นตงบุกตู",
+   "แคว้นตาอูเดนี",
+   "แคว้นม็อปตี",
+   "แคว้นเซกู",
+   "แคว้นเมนากา"
+  ],
+  "tk": [
+   "Bamako"
+  ],
+  "tl": [
+   "Bamako"
+  ],
+  "tr": [
+   "Bamako",
+   "Gao",
+   "Kayes Bölgesi",
+   "Kidal Region",
+   "Koulikoro Bölgesi",
+   "Mopti Region",
+   "Sikasso Bölgesi",
+   "Ségou Bölgesi",
+   "Tombouctou Bölgesi"
+  ],
+  "tt": [
+   "Гао төбәге",
+   "Кидаль төбәге",
+   "Томбукту төбәге"
+  ],
+  "uk": [
+   "Бамако",
+   "Гао",
+   "Каєс",
+   "Кулікоро",
+   "Кідаль",
+   "Мопті",
+   "Сегу",
+   "Сікасо",
+   "Тімбукту"
+  ],
+  "ur": [
+   "بماکو",
+   "علاقہ سیکاسو",
+   "علاقہ سیگو",
+   "علاقہ موپٹی",
+   "علاقہ ٹمبکٹو",
+   "علاقہ کولیکورو",
+   "علاقہ کڈال",
+   "علاقہ کیز",
+   "علاقہ گاو"
+  ],
+  "uz": [
+   "Bamako",
+   "Tombouctou Region"
+  ],
+  "vi": [
+   "Bamako",
+   "Khu vực Gao",
+   "Khu vực Kayes",
+   "Khu vực Kidal",
+   "Khu vực Koulikoro",
+   "Khu vực Mopti",
+   "Khu vực Sikasso",
+   "Khu vực Ségou",
+   "Khu vực Tombouctou"
+  ],
+  "yo": [
+   "Bamako"
+  ],
+  "zh": [
+   "加奥区",
+   "加奧區",
+   "卡伊区",
+   "卡伊區",
+   "基达尔区",
+   "基達爾區",
+   "塞古区",
+   "塞古區",
+   "巴馬科",
+   "巴马科",
+   "库利科罗区",
+   "莫普提区",
+   "莫普提區",
+   "通布图区",
+   "通布圖區",
+   "錫卡索區",
+   "锡卡索区",
+   "陶代尼区",
+   "馬里行政區"
+  ],
+  "zu": [
+   "i-Bamako"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bamako",
+   "Sikasso",
+   "Timboektoe"
+  ],
+  "am": [
+   "ባማኮ"
+  ],
+  "ar": [
+   "باماكو",
+   "تمبكتو",
+   "ديري",
+   "سيغو",
+   "سيكاسو"
+  ],
+  "az": [
+   "Bamako",
+   "Timbuktu"
+  ],
+  "be": [
+   "Бамако",
+   "Сегу",
+   "Сікаса",
+   "Тамбукту"
+  ],
+  "bg": [
+   "Бамако",
+   "Тимбукту"
+  ],
+  "bn": [
+   "তিমবুকতু",
+   "বামাকো",
+   "সিকাসসো",
+   "সেগোউ"
+  ],
+  "bo": [
+   "བ་མ་ཀོ།"
+  ],
+  "bs": [
+   "Bamako",
+   "Timbuktu"
+  ],
+  "ca": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuctu"
+  ],
+  "ckb": [
+   "باماکۆ"
+  ],
+  "cs": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "cy": [
+   "Bamako",
+   "Ségou",
+   "Tombouctou"
+  ],
+  "da": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "de": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "el": [
+   "Μπαμακό",
+   "Ντιρέ",
+   "Σεγκού",
+   "Σικασσό",
+   "Τιμπουκτού"
+  ],
+  "en": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "eo": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktuo"
+  ],
+  "es": [
+   "Bamako",
+   "Diré",
+   "Segú",
+   "Sikasso",
+   "Tombuctú"
+  ],
+  "et": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Tombouctou"
+  ],
+  "eu": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "fa": [
+   "باماکو",
+   "تمبوکتو",
+   "دیره",
+   "سگو",
+   "سیکاسو"
+  ],
+  "fi": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "fr": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Tombouctou"
+  ],
+  "ga": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbeactú"
+  ],
+  "gl": [
+   "Bamaco",
+   "Tombouctou"
+  ],
+  "gn": [
+   "Vámako"
+  ],
+  "gu": [
+   "ટિમ્બક્ટુ",
+   "બામાકો",
+   "સિકાસો",
+   "સેગોઉ"
+  ],
+  "ha": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "he": [
+   "במקו",
+   "טימבוקטו",
+   "סגו",
+   "סיקאסו"
+  ],
+  "hi": [
+   "टिम्बकटू",
+   "डिरे",
+   "बमाको",
+   "सिकासो",
+   "सेगू"
+  ],
+  "hr": [
+   "Bamako",
+   "Timbuktu"
+  ],
+  "ht": [
+   "Bamako"
+  ],
+  "hu": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "hy": [
+   "Բամակո",
+   "Սեգու",
+   "Սիկասո",
+   "Տոմբուկտու"
+  ],
+  "id": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "is": [
+   "Bamakó",
+   "Timbúktú"
+  ],
+  "it": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timbuctù"
+  ],
+  "ja": [
+   "シカソ",
+   "セグー",
+   "ディレ",
+   "トンブクトゥ",
+   "バマコ"
+  ],
+  "ka": [
+   "ბამაკო",
+   "სეგუ",
+   "სიკასო",
+   "ტომბუქტუ"
+  ],
+  "kk": [
+   "Бамако",
+   "Тимбукту"
+  ],
+  "kn": [
+   "ಟಿಂಬಕ್ಟು",
+   "ಬಮಾಕೋ",
+   "ಸಿಕಾಸ್ಸೊ",
+   "ಸೆಗೊ"
+  ],
+  "ko": [
+   "바마코",
+   "세구",
+   "시카소",
+   "팀북투"
+  ],
+  "ku": [
+   "Bamako"
+  ],
+  "ky": [
+   "Бамако"
+  ],
+  "lb": [
+   "Bamako",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "lt": [
+   "Bamakas",
+   "Segu",
+   "Sikasas",
+   "Timbuktu"
+  ],
+  "lv": [
+   "Bamako",
+   "Segu",
+   "Sikaso",
+   "Timbuktu"
+  ],
+  "mg": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "mi": [
+   "Pamako"
+  ],
+  "mk": [
+   "Бамако"
+  ],
+  "ml": [
+   "ബാമാകോ",
+   "റ്റിംബക്റ്റൂ"
+  ],
+  "mn": [
+   "Бамако"
+  ],
+  "mr": [
+   "टिंबक्टू",
+   "बमाको",
+   "सिकासो",
+   "सेगो"
+  ],
+  "ms": [
+   "Bamako",
+   "Segou",
+   "Sikasso",
+   "Timbuktu"
+  ],
+  "mt": [
+   "Bamako",
+   "Timbuktu"
+  ],
+  "nb": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "ne": [
+   "तिमबुक्तु"
+  ],
+  "nl": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timboektoe"
+  ],
+  "pa": [
+   "ਤਿੰਬਕਤੂ",
+   "ਬਮਾਕੋ"
+  ],
+  "pl": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "ps": [
+   "باماکو"
+  ],
+  "pt": [
+   "Bamaco",
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Tombuctu"
+  ],
+  "ro": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Tombouctou"
+  ],
+  "ru": [
+   "Бамако",
+   "Дире",
+   "Сегу",
+   "Сикасо",
+   "Томбукту"
+  ],
+  "rw": [
+   "Bamako"
+  ],
+  "sd": [
+   "بماڪو",
+   "ٽمبڪٽو"
+  ],
+  "si": [
+   "ටිම්බක්ටු",
+   "බමාකෝ",
+   "සිකාසෝ",
+   "සෙගෞ"
+  ],
+  "sk": [
+   "Bamako",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "sl": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "sn": [
+   "Bamako"
+  ],
+  "so": [
+   "Bamako"
+  ],
+  "sq": [
+   "Bamako"
+  ],
+  "sr": [
+   "Бамако",
+   "Тимбукту"
+  ],
+  "sv": [
+   "Bamako",
+   "Sikasso",
+   "Ségou",
+   "Timbuktu"
+  ],
+  "sw": [
+   "Bamako",
+   "Segou",
+   "Sikasso",
+   "Timbuktu"
+  ],
+  "ta": [
+   "கங்கன்",
+   "சிகாஸோ",
+   "திம்பக்து",
+   "பமாக்கோ"
+  ],
+  "te": [
+   "టింబక్టు",
+   "బమాకో",
+   "సికాసో",
+   "సేగూ"
+  ],
+  "tg": [
+   "Бамако",
+   "Сегу",
+   "Сикасо",
+   "Тимбукту"
+  ],
+  "th": [
+   "ซีกาโซ",
+   "ทิมบักตู",
+   "บามาโก",
+   "เซกู"
+  ],
+  "tk": [
+   "Bamako"
+  ],
+  "tl": [
+   "Bamako",
+   "Sikasso",
+   "Timbuktu"
+  ],
+  "tr": [
+   "Bamako",
+   "Segou",
+   "Sikasso",
+   "Timbuktu"
+  ],
+  "tt": [
+   "Тимбукту шәһәре"
+  ],
+  "uk": [
+   "Бамако",
+   "Сегу",
+   "Сікасо",
+   "Тімбукту"
+  ],
+  "ur": [
+   "بماکو",
+   "سیکاسو",
+   "سیگو",
+   "ٹمبکٹو"
+  ],
+  "uz": [
+   "Bamako",
+   "Diré",
+   "Sikasso",
+   "Ségou",
+   "Tombuktu"
+  ],
+  "vi": [
+   "Bamako",
+   "Segou",
+   "Sikasso",
+   "Timbuktu"
+  ],
+  "yo": [
+   "Bamako",
+   "Timbuktu"
+  ],
+  "zh": [
+   "塞古",
+   "巴馬科",
+   "巴马科",
+   "迪雷",
+   "通布图",
+   "錫卡索",
+   "锡卡索"
+  ],
+  "zu": [
+   "i-Bamako"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي لدول غرب إفريقيا",
+   "جمعية مالي الوطنية"
+  ],
+  "be": [
+   "Нацыянальны Сход Малі"
+  ],
+  "bn": [
+   "পশ্চিম আফ্রিকান রাজ্যের কেন্দ্রীয় ব্যাংক"
+  ],
+  "ca": [
+   "Assemblea Nacional de Mali",
+   "Banc Central dels Estats d'Àfrica Occidental"
+  ],
+  "cy": [
+   "Cynulliad Cenedlaethol"
+  ],
+  "de": [
+   "Nationalversammlung",
+   "Westafrikanische Zentralbank"
+  ],
+  "el": [
+   "Εθνοσυνέλευση",
+   "Κεντρική Τράπεζα της Δυτικής Αφρικής"
+  ],
+  "en": [
+   "Central Bank of West African States",
+   "National Assembly"
+  ],
+  "eo": [
+   "Centra Banko de Okcident-Afrikaj Ŝtatoj",
+   "Nacia Asembleo de Malio"
+  ],
+  "es": [
+   "Asamblea Nacional",
+   "Banco Central de los Estados de África Occidental"
+  ],
+  "et": [
+   "Mali rahvaassamblee"
+  ],
+  "eu": [
+   "Maliko Batzar Nazionala"
+  ],
+  "fi": [
+   "Länsi-Afrikan valtioiden keskuspankki",
+   "Malin kansalliskokous"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Banque centrale des États de l'Afrique de l'Ouest"
+  ],
+  "ga": [
+   "Banque centrale des États de l'Afrique de l'Ouest"
+  ],
+  "he": [
+   "האספה הלאומית",
+   "הבנק המרכזי של מדינות מערב אפריקה"
+  ],
+  "hy": [
+   "Արևմտյան Աֆրիկայի պետությունների կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Negara-Negara Afrika Barat",
+   "Majelis Nasional (Mali)"
+  ],
+  "ig": [
+   "Central Bank nke West African States"
+  ],
+  "it": [
+   "Assemblea nazionale",
+   "Banca centrale degli Stati dell'Africa Occidentale"
+  ],
+  "ja": [
+   "国民議会",
+   "西アフリカ諸国中央銀行"
+  ],
+  "ka": [
+   "დასავლეთ აფრიკის ქვეყნების ცენტრალური ბანკი"
+  ],
+  "ko": [
+   "서아프리카 중앙은행"
+  ],
+  "lb": [
+   "Zentralbank vun de Westafrikanesche Staaten"
+  ],
+  "nb": [
+   "Sentralbanken for de vestafrikanske statene"
+  ],
+  "nl": [
+   "Nationale Vergadering (Mali)"
+  ],
+  "pl": [
+   "Centralny Bank Państw Afryki Zachodniej",
+   "Zgromadzenie Narodowe"
+  ],
+  "pt": [
+   "Assembleia Nacional",
+   "Banco Central dos Estados da África Ocidental"
+  ],
+  "ro": [
+   "Banca Centrală a Statelor Africii de Vest"
+  ],
+  "ru": [
+   "Национальное собрание Мали",
+   "Центральный банк государств Западной Африки"
+  ],
+  "sk": [
+   "Centrálna banka západoafrických štátov"
+  ],
+  "sl": [
+   "Centralna banka Zahodnoafriških držav",
+   "Narodna skupščina"
+  ],
+  "sr": [
+   "Централна банка западноафричких држава"
+  ],
+  "sv": [
+   "Nationalförsamlingen"
+  ],
+  "tr": [
+   "Batı Afrika Devletleri Merkez Bankası"
+  ],
+  "tt": [
+   "Көнбатыш Африка дәүләтләре үзәк банкы",
+   "Мали милли җыелышы"
+  ],
+  "uk": [
+   "Центральний банк держав Західної Африки"
+  ],
+  "uz": [
+   "Gʻarbiy Afrika davlatlari Markaziy banki"
+  ],
+  "zh": [
+   "国民议会",
+   "西非国家中央银行",
+   "西非國家中央銀行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "ar": [
+   "أسيمي غويتا"
+  ],
+  "az": [
+   "Assimi Goita"
+  ],
+  "be": [
+   "Асімі Гаіта"
+  ],
+  "bg": [
+   "Асими Гойта"
+  ],
+  "bn": [
+   "আব্দুলায়ে মাইগা",
+   "আসিমি গোইতা"
+  ],
+  "bs": [
+   "Assimi Goïta"
+  ],
+  "ca": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "cs": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "cy": [
+   "Abdoulaye Maïga"
+  ],
+  "da": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "de": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "dv": [
+   "އަސީމީ ގޮއިޓާ އެވެ"
+  ],
+  "el": [
+   "Αμπντουλάγιε Μαϊγκά",
+   "Ασιμί Γκοϊτά"
+  ],
+  "en": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "eo": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "es": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "et": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "eu": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "fa": [
+   "آسیمی گویتا",
+   "عبدالله مایگا (سیاستمدار)"
+  ],
+  "fi": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "fr": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "ga": [
+   "Abdoulaye Maïga"
+  ],
+  "gl": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "ha": [
+   "Abdoulaye Maiga (officer)",
+   "Assimi Goita"
+  ],
+  "he": [
+   "אסימי גויטה",
+   "עבדוליי מאיגה"
+  ],
+  "hi": [
+   "अब्दुलाय माइगा",
+   "असीमी गोइता"
+  ],
+  "hr": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "hu": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "hy": [
+   "Ասիմի Գոիտա"
+  ],
+  "id": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "ig": [
+   "Assimi Goïta"
+  ],
+  "is": [
+   "Assimi Goïta"
+  ],
+  "it": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "ja": [
+   "アシミ・ゴイタ",
+   "アブドゥライ・マイガ"
+  ],
+  "ka": [
+   "აბდულაიე მაიგა",
+   "ასიმი გოიტა"
+  ],
+  "kk": [
+   "Ассими Гоита"
+  ],
+  "km": [
+   "អាស៊ីមី ហ្គោអ៊ីតា"
+  ],
+  "ko": [
+   "아시미 고이타",
+   "압둘라이 마이가"
+  ],
+  "ky": [
+   "Ассими Гоита"
+  ],
+  "lb": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "lo": [
+   "ອາຊິມີ ໂກຕາ"
+  ],
+  "lt": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "lv": [
+   "Abdoulaye Maïga",
+   "Asimi Goita"
+  ],
+  "mg": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "mk": [
+   "Асими Гоита"
+  ],
+  "ml": [
+   "അസിമി ഗോയ്റ്റ"
+  ],
+  "mn": [
+   "Ассими Гоита"
+  ],
+  "ms": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "nb": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "ne": [
+   "असिमी गोइटा"
+  ],
+  "nl": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "pl": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "ps": [
+   "اسیمي ګویتا"
+  ],
+  "pt": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "ro": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "ru": [
+   "Абдулай Майга",
+   "Ассими Гоита"
+  ],
+  "si": [
+   "අස්සිමි ගොයිටා"
+  ],
+  "sk": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "sl": [
+   "Assimi Goïta"
+  ],
+  "sq": [
+   "Assimi Goïta"
+  ],
+  "sr": [
+   "Асими Гоита"
+  ],
+  "sv": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "sw": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ],
+  "ta": [
+   "அசிமி கோய்தா"
+  ],
+  "te": [
+   "అస్సిమి గోయిటా"
+  ],
+  "tg": [
+   "Ассими Гоита"
+  ],
+  "th": [
+   "อับดูลาเยอ มาอิกา (เจ้าหน้าที่)"
+  ],
+  "tk": [
+   "Assimi Goïta"
+  ],
+  "tl": [
+   "Assimi Goïta"
+  ],
+  "tr": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "uk": [
+   "Ассімі Гойта"
+  ],
+  "ur": [
+   "عاصمی گوئٹا"
+  ],
+  "uz": [
+   "Assimi Goïta"
+  ],
+  "vi": [
+   "Abdoulaye Maïga",
+   "Assimi Goita"
+  ],
+  "xh": [
+   "Assimi Goïta"
+  ],
+  "yo": [
+   "Assimi Goïta"
+  ],
+  "zh": [
+   "阿西米·戈伊塔"
+  ],
+  "zu": [
+   "Abdoulaye Maïga",
+   "Assimi Goïta"
+  ]
+ }
+}

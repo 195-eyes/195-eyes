@@ -1,0 +1,480 @@
+{
+ "code": "CY",
+ "fiche": "Q644636",
+ "nom": {
+  "af": [
+   "Siprus"
+  ],
+  "ar": [
+   "قبرص"
+  ],
+  "az": [
+   "Kipr"
+  ],
+  "be": [
+   "Востраў Кіпр"
+  ],
+  "bg": [
+   "Кипър"
+  ],
+  "ca": [
+   "Xipre"
+  ],
+  "cs": [
+   "Kypr"
+  ],
+  "da": [
+   "Cypern"
+  ],
+  "de": [
+   "Zypern"
+  ],
+  "el": [
+   "Κύπρος"
+  ],
+  "en": [
+   "Cyprus"
+  ],
+  "eo": [
+   "Kipro"
+  ],
+  "es": [
+   "Isla de Chipre"
+  ],
+  "et": [
+   "Küprose saar"
+  ],
+  "eu": [
+   "Zipre"
+  ],
+  "fi": [
+   "Kypros"
+  ],
+  "fr": [
+   "Chypre"
+  ],
+  "ga": [
+   "an Chipir"
+  ],
+  "gl": [
+   "Illa de Chipre"
+  ],
+  "he": [
+   "קפריסין"
+  ],
+  "hr": [
+   "Cipar"
+  ],
+  "hu": [
+   "Ciprus"
+  ],
+  "hy": [
+   "Կիպրոս"
+  ],
+  "id": [
+   "Siprus"
+  ],
+  "it": [
+   "Cipro"
+  ],
+  "ja": [
+   "キプロス島"
+  ],
+  "kk": [
+   "Кипр аралы"
+  ],
+  "ko": [
+   "키프로스섬"
+  ],
+  "lv": [
+   "Kipra"
+  ],
+  "mg": [
+   "Nosy ny Kipra"
+  ],
+  "nb": [
+   "Kypros"
+  ],
+  "nl": [
+   "Cyprus"
+  ],
+  "pl": [
+   "Cypr"
+  ],
+  "pt": [
+   "Chipre"
+  ],
+  "ro": [
+   "Cipru"
+  ],
+  "ru": [
+   "Кипр"
+  ],
+  "sk": [
+   "Cyprus"
+  ],
+  "sl": [
+   "Ciper"
+  ],
+  "sv": [
+   "Cypern"
+  ],
+  "tr": [
+   "Kıbrıs"
+  ],
+  "tt": [
+   "Кипр утравы"
+  ],
+  "uk": [
+   "Кіпр"
+  ],
+  "uz": [
+   "Qibris"
+  ],
+  "zh": [
+   "塞浦路斯島",
+   "賽普勒斯島"
+  ]
+ },
+ "variante": {
+  "az": [
+   "Kipr adası"
+  ],
+  "ca": [
+   "Illa d'Xipre"
+  ],
+  "cs": [
+   "ostrov Kypr"
+  ],
+  "en": [
+   "Cyprus (island)",
+   "Island of Cyprus",
+   "Yadnana"
+  ],
+  "es": [
+   "Chipre"
+  ],
+  "fr": [
+   "Ile de Chypre",
+   "Kıbrıs Adası",
+   "Île de Chypre",
+   "île de Chypre"
+  ],
+  "ga": [
+   "Chipir"
+  ],
+  "it": [
+   "isola di Cipro"
+  ],
+  "ja": [
+   "キュプロス島"
+  ],
+  "lv": [
+   "Kipras sala"
+  ],
+  "pt": [
+   "Ilha do Chipre"
+  ],
+  "sl": [
+   "Ciper (otok)",
+   "otok Ciper"
+  ],
+  "tr": [
+   "Kıbrıs Adası",
+   "Yeşilada"
+  ],
+  "uz": [
+   "Жанубий Кипр"
+  ]
+ },
+ "habitant": {},
+ "capitale": {
+  "af": [
+   "Nicosia"
+  ],
+  "am": [
+   "ሌፍኮዚያ"
+  ],
+  "ar": [
+   "نيقوسيا"
+  ],
+  "az": [
+   "Nikosiya"
+  ],
+  "be": [
+   "Нікасія"
+  ],
+  "bg": [
+   "Никозия"
+  ],
+  "bn": [
+   "নিকোসিয়া"
+  ],
+  "bo": [
+   "ནེ་ཁོ་ཤི་ཡ།"
+  ],
+  "bs": [
+   "Nikozija"
+  ],
+  "ca": [
+   "Nicòsia"
+  ],
+  "ckb": [
+   "نیکۆسیا"
+  ],
+  "cs": [
+   "Nikósie"
+  ],
+  "cy": [
+   "Nicosia"
+  ],
+  "da": [
+   "Nicosia"
+  ],
+  "de": [
+   "Nikosia"
+  ],
+  "el": [
+   "Λευκωσία"
+  ],
+  "en": [
+   "Nicosia"
+  ],
+  "eo": [
+   "Nikozio"
+  ],
+  "es": [
+   "Nicosia"
+  ],
+  "et": [
+   "Nikosia"
+  ],
+  "eu": [
+   "Nikosia"
+  ],
+  "fa": [
+   "نیکوزیا"
+  ],
+  "fi": [
+   "Nikosia"
+  ],
+  "fo": [
+   "Nikosia"
+  ],
+  "fr": [
+   "Nicosie"
+  ],
+  "ga": [
+   "an Leafcóis"
+  ],
+  "gl": [
+   "Nicosia"
+  ],
+  "gn": [
+   "Nikósia"
+  ],
+  "gu": [
+   "નિકોસિયા"
+  ],
+  "ha": [
+   "Nicosia"
+  ],
+  "he": [
+   "ניקוסיה"
+  ],
+  "hi": [
+   "निकोसिया"
+  ],
+  "hr": [
+   "Nikozija"
+  ],
+  "ht": [
+   "Nikozi"
+  ],
+  "hu": [
+   "Nicosia"
+  ],
+  "hy": [
+   "Նիկոսիա"
+  ],
+  "id": [
+   "Nikosia"
+  ],
+  "is": [
+   "Nikósía"
+  ],
+  "it": [
+   "Nicosia"
+  ],
+  "ja": [
+   "ニコシア"
+  ],
+  "ka": [
+   "ნიქოზია"
+  ],
+  "kk": [
+   "Никосия"
+  ],
+  "kl": [
+   "Nicosia"
+  ],
+  "kn": [
+   "ನಿಕೋಸಿಯ"
+  ],
+  "ko": [
+   "니코시아"
+  ],
+  "ku": [
+   "Nîkosya"
+  ],
+  "ky": [
+   "Лефкоша"
+  ],
+  "lb": [
+   "Nikosia"
+  ],
+  "lt": [
+   "Nikosija"
+  ],
+  "lv": [
+   "Nikosija"
+  ],
+  "mg": [
+   "Nicosia"
+  ],
+  "mi": [
+   "Nicosia"
+  ],
+  "mk": [
+   "Никозија"
+  ],
+  "ml": [
+   "നിക്കോഷ്യ"
+  ],
+  "mn": [
+   "Никози"
+  ],
+  "mr": [
+   "निकोसिया"
+  ],
+  "ms": [
+   "Nicosia"
+  ],
+  "mt": [
+   "Nikosija"
+  ],
+  "nb": [
+   "Nikosia"
+  ],
+  "ne": [
+   "निकोसिया"
+  ],
+  "nl": [
+   "Nicosia"
+  ],
+  "pa": [
+   "ਨਿਕੋਸੀਆ"
+  ],
+  "pl": [
+   "Nikozja"
+  ],
+  "ps": [
+   "نيکوزيا"
+  ],
+  "pt": [
+   "Nicósia"
+  ],
+  "ro": [
+   "Nicosia"
+  ],
+  "ru": [
+   "Никосия"
+  ],
+  "rw": [
+   "Nikosiya"
+  ],
+  "sd": [
+   "نڪوسيا"
+  ],
+  "si": [
+   "නිකොසියා"
+  ],
+  "sk": [
+   "Nikózia"
+  ],
+  "sl": [
+   "Nikozija"
+  ],
+  "sn": [
+   "Nicosia"
+  ],
+  "sq": [
+   "Nicosia"
+  ],
+  "sr": [
+   "Никозија"
+  ],
+  "sv": [
+   "Nicosia"
+  ],
+  "sw": [
+   "Nikosia"
+  ],
+  "ta": [
+   "நிக்கோசியா"
+  ],
+  "te": [
+   "నికోసియా"
+  ],
+  "tg": [
+   "Никосия"
+  ],
+  "th": [
+   "นิโคเซีย"
+  ],
+  "tk": [
+   "Lefkoşa"
+  ],
+  "tl": [
+   "Nicosia"
+  ],
+  "to": [
+   "Nikosia"
+  ],
+  "tr": [
+   "Lefkoşa"
+  ],
+  "tt": [
+   "Никосия"
+  ],
+  "ug": [
+   "نىكوسىيە"
+  ],
+  "uk": [
+   "Нікосія"
+  ],
+  "ur": [
+   "نیکوسیا"
+  ],
+  "uz": [
+   "Nikosiya"
+  ],
+  "vi": [
+   "Nicosia"
+  ],
+  "yo": [
+   "Nicosia"
+  ],
+  "zh": [
+   "尼古西亞",
+   "尼科西亚"
+  ],
+  "zu": [
+   "i-Nicosia"
+  ]
+ },
+ "region": {},
+ "ville": {},
+ "institution": {},
+ "dirigeant": {}
+}

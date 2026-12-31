@@ -1,0 +1,3779 @@
+{
+ "code": "GE",
+ "fiche": "Q230",
+ "nom": {
+  "af": [
+   "Georgië"
+  ],
+  "am": [
+   "ጂዮርጂያ"
+  ],
+  "ar": [
+   "جورجيا"
+  ],
+  "ay": [
+   "Kartulsuyu"
+  ],
+  "az": [
+   "Gürcüstan"
+  ],
+  "be": [
+   "Грузія"
+  ],
+  "bg": [
+   "Грузия"
+  ],
+  "bn": [
+   "জর্জিয়া"
+  ],
+  "bo": [
+   "འཇོར་ཇི་ཡ།"
+  ],
+  "bs": [
+   "Gruzija"
+  ],
+  "ca": [
+   "Geòrgia"
+  ],
+  "ckb": [
+   "گورجستان"
+  ],
+  "cs": [
+   "Gruzie"
+  ],
+  "cy": [
+   "Georgia"
+  ],
+  "da": [
+   "Georgien"
+  ],
+  "de": [
+   "Georgien"
+  ],
+  "dv": [
+   "ޖޯޖިޔާ"
+  ],
+  "dz": [
+   "ཇཽ་ཇཱ"
+  ],
+  "el": [
+   "Γεωργία"
+  ],
+  "en": [
+   "Georgia"
+  ],
+  "eo": [
+   "Kartvelio"
+  ],
+  "es": [
+   "Georgia"
+  ],
+  "et": [
+   "Gruusia"
+  ],
+  "eu": [
+   "Georgia"
+  ],
+  "fa": [
+   "گرجستان"
+  ],
+  "fi": [
+   "Georgia"
+  ],
+  "fj": [
+   "Georgia"
+  ],
+  "fo": [
+   "Georgia"
+  ],
+  "fr": [
+   "Géorgie"
+  ],
+  "ga": [
+   "an tSeoirsia"
+  ],
+  "gl": [
+   "Xeorxia"
+  ],
+  "gn": [
+   "Georgia"
+  ],
+  "gu": [
+   "જ્યોર્જીયા"
+  ],
+  "ha": [
+   "Georgia"
+  ],
+  "he": [
+   "גאורגיה"
+  ],
+  "hi": [
+   "जॉर्जिया"
+  ],
+  "hr": [
+   "Gruzija"
+  ],
+  "ht": [
+   "Jeoji"
+  ],
+  "hu": [
+   "Grúzia"
+  ],
+  "hy": [
+   "Վրաստան"
+  ],
+  "id": [
+   "Georgia"
+  ],
+  "is": [
+   "Georgía"
+  ],
+  "it": [
+   "Georgia"
+  ],
+  "ja": [
+   "ジョージア"
+  ],
+  "ka": [
+   "საქართველო"
+  ],
+  "kk": [
+   "Грузия"
+  ],
+  "kl": [
+   "Georgia"
+  ],
+  "km": [
+   "ចចជី"
+  ],
+  "kn": [
+   "ಜಾರ್ಜಿಯ"
+  ],
+  "ko": [
+   "조지아"
+  ],
+  "ku": [
+   "Gurcistan"
+  ],
+  "ky": [
+   "Грузия"
+  ],
+  "lb": [
+   "Georgien"
+  ],
+  "lo": [
+   "ປະເທດຊອກຊີ"
+  ],
+  "lt": [
+   "Sakartvelas"
+  ],
+  "lv": [
+   "Gruzija"
+  ],
+  "mg": [
+   "Jeorjia"
+  ],
+  "mi": [
+   "Hōria"
+  ],
+  "mk": [
+   "Грузија"
+  ],
+  "ml": [
+   "ജോർജ്ജിയ"
+  ],
+  "mn": [
+   "Гүрж"
+  ],
+  "mr": [
+   "जॉर्जिया"
+  ],
+  "ms": [
+   "Georgia"
+  ],
+  "mt": [
+   "Georgia"
+  ],
+  "my": [
+   "ဂျော်ဂျီယာနိုင်ငံ"
+  ],
+  "nb": [
+   "Georgia"
+  ],
+  "ne": [
+   "जर्जिया"
+  ],
+  "nl": [
+   "Georgië"
+  ],
+  "om": [
+   "Ji'oorjiyaa"
+  ],
+  "pa": [
+   "ਜਾਰਜੀਆ"
+  ],
+  "pl": [
+   "Gruzja"
+  ],
+  "ps": [
+   "ګرجستان"
+  ],
+  "pt": [
+   "Geórgia"
+  ],
+  "qu": [
+   "Kartulsuyu"
+  ],
+  "ro": [
+   "Georgia"
+  ],
+  "ru": [
+   "Грузия"
+  ],
+  "rw": [
+   "Geworugiya"
+  ],
+  "sd": [
+   "جارجيا"
+  ],
+  "si": [
+   "ජෝර්ජියා"
+  ],
+  "sk": [
+   "Gruzínsko"
+  ],
+  "sl": [
+   "Gruzija"
+  ],
+  "sm": [
+   "Siaosia"
+  ],
+  "sn": [
+   "Georgia"
+  ],
+  "so": [
+   "Joorjiya"
+  ],
+  "sq": [
+   "Gjeorgjia"
+  ],
+  "sr": [
+   "Грузија"
+  ],
+  "sv": [
+   "Georgien"
+  ],
+  "sw": [
+   "Georgia"
+  ],
+  "ta": [
+   "சியார்சியா"
+  ],
+  "te": [
+   "జార్జియా"
+  ],
+  "tg": [
+   "Гурҷистон"
+  ],
+  "th": [
+   "ประเทศจอร์เจีย"
+  ],
+  "ti": [
+   "ጆርጂያ"
+  ],
+  "tk": [
+   "Gruziýa"
+  ],
+  "tl": [
+   "Georgia"
+  ],
+  "to": [
+   "Seōsia"
+  ],
+  "tr": [
+   "Gürcistan"
+  ],
+  "tt": [
+   "Гөрҗистан"
+  ],
+  "ug": [
+   "گرۇزىيە"
+  ],
+  "uk": [
+   "Грузія"
+  ],
+  "ur": [
+   "جارجیا"
+  ],
+  "uz": [
+   "Gurjiston"
+  ],
+  "vi": [
+   "Gruzia"
+  ],
+  "yo": [
+   "Georgia"
+  ],
+  "zh": [
+   "喬治亞",
+   "格鲁吉亚"
+  ],
+  "zu": [
+   "i-Georgia"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية جورجيا",
+   "جورجي",
+   "جيورجا",
+   "غرجستان",
+   "كرجستان"
+  ],
+  "az": [
+   "Gürcü dövləti",
+   "Gürcüstan Respublikası"
+  ],
+  "bg": [
+   "Република Грузия"
+  ],
+  "ca": [
+   "República de Geòrgia"
+  ],
+  "ckb": [
+   "جۆرجیا"
+  ],
+  "de": [
+   "Grusien",
+   "Grusinien",
+   "Republik Georgien"
+  ],
+  "en": [
+   "Georgia (Sakartvelo)",
+   "Georgia (country)",
+   "Republic of Georgia",
+   "Sakartvelo"
+  ],
+  "eo": [
+   "Respubliko Kartvelio"
+  ],
+  "es": [
+   "República de Georgia"
+  ],
+  "eu": [
+   "Georgiako Errepublika",
+   "Sakartvelo"
+  ],
+  "fi": [
+   "Georgian tasavalta",
+   "Gruusia"
+  ],
+  "fr": [
+   "Georgie",
+   "Géorg.",
+   "Géorgie (pays)",
+   "République de Géorgie"
+  ],
+  "he": [
+   "גורג'יה",
+   "גורג'יסטן",
+   "גיאורגיה",
+   "גרוזיה",
+   "סַכָּרְתְבֵלוֹ",
+   "סכרתוולו",
+   "סקרטבלו",
+   "סקרטוולו"
+  ],
+  "id": [
+   "Republik Georgia"
+  ],
+  "it": [
+   "Repubblica di Georgia"
+  ],
+  "ja": [
+   "グルジア",
+   "サカルトベロ",
+   "サカルトヴェロ",
+   "ジョルジア",
+   "ジョージア (国)",
+   "ジョージア国"
+  ],
+  "ka": [
+   "საქართველოს რესპუბლიკა"
+  ],
+  "ko": [
+   "사카르트벨로",
+   "유럽 조지아",
+   "조지아 (국가)",
+   "조지아 공화국",
+   "🇬🇪"
+  ],
+  "ky": [
+   "Гүржүстан"
+  ],
+  "lb": [
+   "Republik Georgien"
+  ],
+  "lo": [
+   "ປະເທດຈໍເຈຍ"
+  ],
+  "lt": [
+   "Gruzija"
+  ],
+  "mk": [
+   "Република Грузија",
+   "Сакартвело"
+  ],
+  "mt": [
+   "il-Georgia",
+   "Ġeorġja"
+  ],
+  "nb": [
+   "Georgien"
+  ],
+  "nl": [
+   "Sakartvelo"
+  ],
+  "ro": [
+   "Republica Georgia"
+  ],
+  "ru": [
+   "Республика Грузия",
+   "Сакартвело"
+  ],
+  "sr": [
+   "Република Грузија"
+  ],
+  "uk": [
+   "Картвелія",
+   "Сакартвело"
+  ],
+  "vi": [
+   "Gioóc-gia",
+   "Gru-di-a",
+   "Gru-zi-a",
+   "Grudia"
+  ],
+  "zh": [
+   "喬治亞",
+   "格魯吉亞",
+   "格鲁吉亚共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "جورجي",
+   "جورجية",
+   "جورجيون"
+  ],
+  "bn": [
+   "জর্জীয়"
+  ],
+  "ca": [
+   "georgiana",
+   "georgià"
+  ],
+  "da": [
+   "georgier"
+  ],
+  "de": [
+   "Georgier",
+   "Georgierin",
+   "Georgierinnen"
+  ],
+  "en": [
+   "Georgian"
+  ],
+  "eo": [
+   "kartvelo"
+  ],
+  "fr": [
+   "Géorgien",
+   "Géorgienne",
+   "Géorgiens",
+   "géorgien"
+  ],
+  "ga": [
+   "Seoirseach"
+  ],
+  "he": [
+   "גאורגי",
+   "גאורגית"
+  ],
+  "hu": [
+   "grúz"
+  ],
+  "it": [
+   "georgiana",
+   "georgiane",
+   "georgiani",
+   "georgiano"
+  ],
+  "ka": [
+   "ქართველი"
+  ],
+  "pt": [
+   "georgiano"
+  ],
+  "ro": [
+   "georgian",
+   "georgiană",
+   "georgieni"
+  ],
+  "ru": [
+   "грузин",
+   "грузинка"
+  ],
+  "uk": [
+   "грузин",
+   "грузини",
+   "грузинка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Tbilisi"
+  ],
+  "am": [
+   "ትብሊሲ"
+  ],
+  "ar": [
+   "تبليسي"
+  ],
+  "ay": [
+   "Tbilisi"
+  ],
+  "az": [
+   "Tbilisi"
+  ],
+  "be": [
+   "Тбілісі"
+  ],
+  "bg": [
+   "Тбилиси"
+  ],
+  "bn": [
+   "তিবিলিসি"
+  ],
+  "bo": [
+   "ཁྲེ་བྷི་ལི་སི།"
+  ],
+  "bs": [
+   "Tbilisi"
+  ],
+  "ca": [
+   "Tbilisi"
+  ],
+  "ckb": [
+   "تبلیس"
+  ],
+  "cs": [
+   "Tbilisi"
+  ],
+  "cy": [
+   "Tbilisi"
+  ],
+  "da": [
+   "Tbilisi"
+  ],
+  "de": [
+   "Tiflis"
+  ],
+  "dz": [
+   "ཊི་བི་ལི་སི"
+  ],
+  "el": [
+   "Τιφλίδα"
+  ],
+  "en": [
+   "Tbilisi"
+  ],
+  "eo": [
+   "Tbiliso"
+  ],
+  "es": [
+   "Tiflis"
+  ],
+  "et": [
+   "Thbilisi"
+  ],
+  "eu": [
+   "Tbilisi"
+  ],
+  "fa": [
+   "تفلیس"
+  ],
+  "fi": [
+   "Tbilisi"
+  ],
+  "fj": [
+   "Tbilisi"
+  ],
+  "fo": [
+   "Tbilisi"
+  ],
+  "fr": [
+   "Tbilissi"
+  ],
+  "ga": [
+   "Tbilisi"
+  ],
+  "gl": [
+   "Tbilisi"
+  ],
+  "gn": [
+   "Tivilísi"
+  ],
+  "gu": [
+   "ટિબિલિસિ"
+  ],
+  "he": [
+   "טביליסי"
+  ],
+  "hi": [
+   "त्बिलिसी"
+  ],
+  "hr": [
+   "Tbilisi"
+  ],
+  "ht": [
+   "Tbilisi"
+  ],
+  "hu": [
+   "Tbiliszi"
+  ],
+  "hy": [
+   "Թբիլիսի"
+  ],
+  "id": [
+   "Tbilisi"
+  ],
+  "is": [
+   "Tíblisi"
+  ],
+  "it": [
+   "Tbilisi"
+  ],
+  "ja": [
+   "トビリシ"
+  ],
+  "ka": [
+   "თბილისი"
+  ],
+  "kk": [
+   "Тбилиси"
+  ],
+  "kl": [
+   "Tbilisi"
+  ],
+  "km": [
+   "ទីប៊ីលីស៊ី"
+  ],
+  "kn": [
+   "ಟಿಬಿಲಿಸಿ"
+  ],
+  "ko": [
+   "트빌리시"
+  ],
+  "ku": [
+   "Tibîlîsî"
+  ],
+  "ky": [
+   "Тбилиси"
+  ],
+  "lb": [
+   "Tiflis"
+  ],
+  "lt": [
+   "Tbilisis"
+  ],
+  "lv": [
+   "Tbilisi"
+  ],
+  "mg": [
+   "Tbilisi"
+  ],
+  "mi": [
+   "Tbilisi"
+  ],
+  "mk": [
+   "Тбилиси"
+  ],
+  "ml": [
+   "റ്റ്ബിലിസി"
+  ],
+  "mn": [
+   "Тбилис"
+  ],
+  "mr": [
+   "त्बिलिसी"
+  ],
+  "ms": [
+   "Tbilisi"
+  ],
+  "mt": [
+   "Tbilisi"
+  ],
+  "nb": [
+   "Tbilisi"
+  ],
+  "ne": [
+   "तिब्लिसी"
+  ],
+  "nl": [
+   "Tbilisi"
+  ],
+  "pa": [
+   "ਤਬੀਲਿਸੀ"
+  ],
+  "pl": [
+   "Tbilisi"
+  ],
+  "ps": [
+   "تفلیس"
+  ],
+  "pt": [
+   "Tiblíssi"
+  ],
+  "qu": [
+   "Tbilisi"
+  ],
+  "ro": [
+   "Tbilisi"
+  ],
+  "ru": [
+   "Тбилиси"
+  ],
+  "rw": [
+   "Tbilisi"
+  ],
+  "sd": [
+   "تبليسي"
+  ],
+  "si": [
+   "ටිබිලිසි"
+  ],
+  "sk": [
+   "Tbilisi"
+  ],
+  "sl": [
+   "Tbilisi"
+  ],
+  "sn": [
+   "Tbilisi"
+  ],
+  "sq": [
+   "Tbilisi"
+  ],
+  "sr": [
+   "Тбилиси"
+  ],
+  "sv": [
+   "Tbilisi"
+  ],
+  "sw": [
+   "Tbilisi"
+  ],
+  "ta": [
+   "திபிலீசி"
+  ],
+  "te": [
+   "తిబిల్సి"
+  ],
+  "tg": [
+   "Тифлис"
+  ],
+  "th": [
+   "ทบิลีซี"
+  ],
+  "tk": [
+   "Tbilisi"
+  ],
+  "tl": [
+   "Tbilisi"
+  ],
+  "to": [
+   "Tipilisi"
+  ],
+  "tr": [
+   "Tiflis"
+  ],
+  "tt": [
+   "Тбилиси"
+  ],
+  "ug": [
+   "تبىلىسى"
+  ],
+  "uk": [
+   "Тбілісі"
+  ],
+  "ur": [
+   "تفلیس"
+  ],
+  "uz": [
+   "Tbilisi"
+  ],
+  "vi": [
+   "Tbilisi"
+  ],
+  "yo": [
+   "Tbilisi"
+  ],
+  "zh": [
+   "提比里斯",
+   "第比利斯"
+  ],
+  "zu": [
+   "i-Tbilisi"
+  ]
+ },
+ "region": {
+  "af": [
+   "Adzjarië",
+   "Tbilisi"
+  ],
+  "am": [
+   "ትብሊሲ"
+  ],
+  "ar": [
+   "أجاريا",
+   "إيميريتي",
+   "تبليسي",
+   "حكومة جمهورية أبخازيا المتمتعة بالحكم الذاتي",
+   "راتشا-ليخخومي وكفيمو سفانيتي",
+   "سامتسخه-جافاخيتي",
+   "سامغريلو زيمو سفانيتي",
+   "شيدا كارتلي",
+   "غوريا",
+   "كفيمو كارتلي",
+   "متسخيتا-متيانيتي",
+   "منطقة كاخيتي"
+  ],
+  "ay": [
+   "Tbilisi"
+  ],
+  "az": [
+   "Abxaziya Muxtar Respublikası",
+   "Acarıstan Muxtar Respublikası",
+   "Aşağı Kartli",
+   "Kaxetiya",
+   "Mtsxeta-Mtianeti",
+   "Quriya",
+   "Raça-Leçxumi və Aşağı Svaneti diyarı",
+   "Sameqrelo-Yuxarı Svaneti diyarı",
+   "Samtsxe-Cavaxeti",
+   "Tbilisi",
+   "İmereti",
+   "Şida Kartli"
+  ],
+  "be": [
+   "Імерэція",
+   "Аджарыя",
+   "Аўтаномная Рэспубліка Абхазія",
+   "Гурыя",
+   "Кахетыя",
+   "Квема Картлі",
+   "Мцхета-Мтыянеці",
+   "Рача-Лечхумі і Квема Сванеці",
+   "Самегрэла-Зема Сванеці",
+   "Самцхе-Джавахеці",
+   "Тбілісі",
+   "Шыда Картлі"
+  ],
+  "bg": [
+   "Аджария",
+   "Вътрешна Картли",
+   "Гурия",
+   "Долна Картли",
+   "Имеретия",
+   "Кахетия",
+   "Мегрелия - Горна Сванетия",
+   "Мцхетия-Мтианетия",
+   "Рача-Лечхуми и Долна Сванетия",
+   "Самцхе-Джавахети",
+   "Тбилиси"
+  ],
+  "bn": [
+   "আদজারা স্বায়ত্তশাসিত প্রজাতন্ত্র",
+   "ইমেরেতি",
+   "এম টি স্কেটা এমতিয়ানে",
+   "কাখেটি",
+   "কাভমো কার্তলি",
+   "গুরিয়া",
+   "তিবিলিসি",
+   "রচা- লেচুমি এবং কিভোম ভেনেটি",
+   "সাঁমটস্কে-জাভাকেটি",
+   "সিদা কার্টলি",
+   "সেমগ্রেলো-জেমো ভেনাতি"
+  ],
+  "bo": [
+   "ཁྲེ་བྷི་ལི་སི།"
+  ],
+  "bs": [
+   "Adžarija",
+   "Tbilisi"
+  ],
+  "ca": [
+   "Adjària",
+   "Gúria",
+   "Imerècia",
+   "Kakhètia",
+   "Kvemo Kartli",
+   "Mingrèlia - Alta Svanètia",
+   "Mtskheta-Mtianeti",
+   "Ratxa-Letxkhumi i Baixa Svanètia",
+   "República Autònoma d'Abkhàzia",
+   "Samtskhé-Djavakheti",
+   "Tbilisi",
+   "Xida Kartli"
+  ],
+  "ckb": [
+   "تبلیس"
+  ],
+  "cs": [
+   "Adžárie",
+   "Autonomní republika Abcházie",
+   "Gurie",
+   "Imeretie",
+   "Kachetie",
+   "Kvemo Kartli",
+   "Mccheta-Mtianetie",
+   "Rača Lečchumi a Kvemo Svaneti",
+   "Samcche-Džavachetie",
+   "Samegrelo-Horní Svanetie",
+   "Tbilisi",
+   "Šida Kartli"
+  ],
+  "cy": [
+   "Ajaria",
+   "Gweriniaeth Ymreolaethol Abchasia",
+   "Imereti",
+   "Tbilisi"
+  ],
+  "da": [
+   "Adjarien",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi og Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "de": [
+   "Adscharien",
+   "Autonome Republik Abchasien",
+   "Gurien",
+   "Imeretien",
+   "Innerkartlien",
+   "Kachetien",
+   "Mingrelien und Oberswanetien",
+   "Mzcheta-Mtianeti",
+   "Niederkartlien",
+   "Ratscha-Letschchumi und Niederswanetien",
+   "Samzche-Dschawachetien",
+   "Tiflis"
+  ],
+  "dz": [
+   "ཊི་བི་ལི་སི"
+  ],
+  "el": [
+   "Ατζαρία",
+   "Αυτόνομη Δημοκρατία της Αμπχαζίας",
+   "Γκούρια",
+   "Ιμερετία",
+   "Καχετία",
+   "Κβέμο Κάρτλι",
+   "Μιγγρελία-Άνω Σβανία",
+   "Μτσχέτα-Μτιανέτι",
+   "Ράτσα-Λετσκούμι και Κβέμο Σβανέτι",
+   "Σάμτσχε-Τζαβαχέτι",
+   "Σίντα Καρτλί",
+   "Τιφλίδα"
+  ],
+  "en": [
+   "Autonomous Republic of Abkhazia",
+   "Autonomous Republic of Adjara",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe–Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "eo": [
+   "Aĝario",
+   "Aŭtonoma Respubliko Abĥazio",
+   "Gurio",
+   "Imeretio",
+   "Kaĥeti",
+   "Kvemo Kartli",
+   "Mcĥeta-Mtianeti",
+   "Raĉa-Leĉĥumi kaj Kvemo Svaneti",
+   "Samcĥe-Javaĥeti",
+   "Samegrelo-Zemo Svaneti",
+   "Tbiliso",
+   "Ŝida Kartli"
+  ],
+  "es": [
+   "Ayaria",
+   "Guria",
+   "Imericia",
+   "Kajetia",
+   "Kvemo Kartli",
+   "Mtsjeta-Mtianeti",
+   "Racha-Lechjumi y Kvemo Svaneti",
+   "República Autónoma de Abjasia",
+   "Samegrelo-Zemo Svaneti",
+   "Samtsje-Yavajeti",
+   "Shida Kartli",
+   "Tiflis"
+  ],
+  "et": [
+   "Adžaaria",
+   "Guria",
+   "Imerethi",
+   "Kahhethi",
+   "Khvemo Kharthli",
+   "Mtshetha-Mthianethi",
+   "Ratša-Letšhumi ja Khvemo Svanethi",
+   "Samegrelo–Zemo Svanethi",
+   "Samtshe-Džavahhethi",
+   "Thbilisi",
+   "Šida Kharthli"
+  ],
+  "eu": [
+   "Adjaria",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Ratxa-Letxkhumi eta Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Tbilisi",
+   "Xida Kartli"
+  ],
+  "fa": [
+   "آجارستان",
+   "ایمرتی",
+   "تفلیس",
+   "راچا-لچخومی و کومو سوانتی",
+   "سامتسخه-جاواختی",
+   "سامگرلو-زمو سوانتی",
+   "شیدا کارتلی",
+   "متسختا-متیانتی",
+   "کاختی",
+   "کومو کارتلی",
+   "گوریا"
+  ],
+  "fi": [
+   "Abhasian autonominen tasavalta",
+   "Adžaria",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Ratša-Letškhumi ja Kvemo Svaneti",
+   "Samegrelo ja Zemo Svaneti",
+   "Samtskhe-Džavakheti",
+   "Tbilisi",
+   "Šida Kartli"
+  ],
+  "fj": [
+   "Tbilisi"
+  ],
+  "fo": [
+   "Tbilisi"
+  ],
+  "fr": [
+   "Adjarie",
+   "Basse Kartlie",
+   "Gourie",
+   "Iméréthie",
+   "Kakhétie",
+   "Kartlie intérieure",
+   "Mingrélie-Haute Svanétie",
+   "Mtskheta-Mtianeti",
+   "Ratcha-Letchkhoumie et Basse-Svanétie",
+   "Samtskhé-Djavakhétie",
+   "Tbilissi",
+   "gouvernement de la république autonome d'Abkhazie"
+  ],
+  "ga": [
+   "Tbilisi"
+  ],
+  "gl": [
+   "Adjara",
+   "Guria",
+   "Kakheti",
+   "República Autónoma de Abkhazia",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "gn": [
+   "Tivilísi"
+  ],
+  "gu": [
+   "ઈમેરેટી",
+   "એજારા ઓટોનોમસ રિપબ્લિક",
+   "કાખેટી",
+   "કેવેમો કાર્ટલી",
+   "ગુરિયા",
+   "ટિબિલિસિ",
+   "મત્સખેટા-મટિઆનેટી",
+   "રચા-લેચ્ખુમી એન્ડ ક્વેમો સ્વાનેતી",
+   "શિડા કાર્ટલી",
+   "સમ્ટસખે-જવાખેટી",
+   "સેમગ્રેલો-ઝેમો સ્વનેટી"
+  ],
+  "ha": [
+   "Adjara",
+   "Guria",
+   "Imereti"
+  ],
+  "he": [
+   "אג'ריה",
+   "אימרתי",
+   "גוריה",
+   "הממשל דה יורה של אבחזיה",
+   "טביליסי",
+   "כארתלי הפנימית",
+   "כארתלי תחתית",
+   "מצחתה מתיאנתי",
+   "סאמצחה-ג'אוואחתי",
+   "סמגרלו וסוואנתי עילית",
+   "קאחתי",
+   "רצ'ה-לצ'חומי וסוואנתי תחתית"
+  ],
+  "hi": [
+   "अजारा",
+   "इमेरेती",
+   "ककेती",
+   "केवोमो कार्टली",
+   "गुरिया",
+   "त्बिलिसी",
+   "मत्सखेता-मटियानेटी",
+   "रचा-लेचुखुमी और क्वेमो स्वानेती",
+   "शिडा कर्टली",
+   "समग्रेलो-ज़मो स्वानेती",
+   "सम्सकी-जावखेती"
+  ],
+  "hr": [
+   "Adžarija",
+   "Gurija",
+   "Imeretija",
+   "Kahetija",
+   "Kvemo Kartli",
+   "Megrelija-Gornja Svanetija",
+   "Samche-Džavahetija",
+   "Tbilisi",
+   "Unutarnji Kartli"
+  ],
+  "ht": [
+   "Tbilisi"
+  ],
+  "hu": [
+   "Adzsaria",
+   "Alsó-Kartli",
+   "Felső-Kartli",
+   "Guria",
+   "Imereti",
+   "Kaheti",
+   "Mcheta-Mtianeti",
+   "Racsa-Lecshumi és Alsó-Szvanéti",
+   "Szamche-Dzsavaheti",
+   "Szamegrelo-Felső-Szvanéti",
+   "Tbiliszi"
+  ],
+  "hy": [
+   "Աբխազիայի Ինքնավար Հանրապետություն",
+   "Աջարիա",
+   "Գուրիայի մարզ",
+   "Թբիլիսի",
+   "Իմերեթի մարզ",
+   "Կախեթի մարզ",
+   "Մցխեթ-Մթիանեթ",
+   "Շիդա Քարթլիի մարզ",
+   "Ռաճա-Լեչխում և Քվեմո Սվանեթ",
+   "Սամեգրելո-Զեմո Սվանեթ",
+   "Սամցխե-Ջավախեթի մարզ",
+   "Քվեմո Քարթլիի մարզ"
+  ],
+  "id": [
+   "Ajaria",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi dan Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "is": [
+   "Tíblisi"
+  ],
+  "it": [
+   "Agiaria",
+   "Cachezia",
+   "Guria",
+   "Imerezia",
+   "Kvemo Kartli",
+   "Mingrelia-Alta Svanezia",
+   "Mtskheta-Mtianeti",
+   "Rach'a-Lechkhumi e Kvemo Svaneti",
+   "Repubblica Autonoma d'Abcasia",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "ja": [
+   "アジャリア自治共和国",
+   "アブハジア自治共和国",
+   "イメレティ州",
+   "カヘティ州",
+   "クヴェモ・カルトリ州",
+   "グリア州",
+   "サムツヘ＝ジャヴァヘティ州",
+   "サメグレロ＝ゼモ・スヴァネティ州",
+   "シダ・カルトリ州",
+   "トビリシ",
+   "ムツヘタ＝ムティアネティ州",
+   "ラチャ＝レチフミおよびクヴェモ・スヴァネティ州"
+  ],
+  "ka": [
+   "აფხაზეთის ავტონომიური რესპუბლიკა",
+   "აჭარის ავტონომიური რესპუბლიკა",
+   "გურიის მხარე",
+   "თბილისი",
+   "იმერეთის მხარე",
+   "კახეთის მხარე",
+   "მცხეთა-მთიანეთის მხარე",
+   "რაჭა-ლეჩხუმისა და ქვემო სვანეთის მხარე",
+   "სამეგრელო-ზემო სვანეთის მხარე",
+   "სამცხე-ჯავახეთის მხარე",
+   "ქვემო ქართლის მხარე",
+   "შიდა ქართლის მხარე"
+  ],
+  "kk": [
+   "Абхазия Автономиялық Республикасы",
+   "Имеретия патшалығы",
+   "Тбилиси"
+  ],
+  "kl": [
+   "Tbilisi"
+  ],
+  "km": [
+   "ទីប៊ីលីស៊ី"
+  ],
+  "kn": [
+   "ಅಡ್ಜರಾ ಸ್ವಾಯತ್ತ ಗಣರಾಜ್ಯ",
+   "ಇಮೆರೆಟಿ",
+   "ಕಾಖೆತಿ",
+   "ಕ್ವೆಮೊ ಕಾರ್ಟ್ಲಿ",
+   "ಗುರಿಯಾ",
+   "ಟಿಬಿಲಿಸಿ",
+   "ಮಿತ್ಸೆತಾ-ಮಿಟಿಯೆನಿ",
+   "ರಾಚಾ-ಲೆಖುಕುಮಿ ಮತ್ತು ಕ್ವೆಮೊ ಸವೆಟ್ಟಿ",
+   "ಶಿದಾ ಕಾರ್ಟ್ಲಿ",
+   "ಸಮ್ಮೆರೆಲೋ-ಝೆಮೊ ಸವೆಟ್ಟಿ",
+   "ಸ್ಯಾಮ್ತ್ಕೆ-ಜಾವಾಖೆತಿ"
+  ],
+  "ko": [
+   "구리아주",
+   "라차레츠후미크베모스바네티주",
+   "므츠헤타므티아네티주",
+   "사메그렐로제모스바네티주",
+   "삼츠헤자바헤티주",
+   "시다카르틀리주",
+   "아자리야 공화국",
+   "압하지야 자치 공화국",
+   "이메레티주",
+   "카헤티주",
+   "크베모카르틀리주",
+   "트빌리시"
+  ],
+  "ku": [
+   "Acaristan",
+   "Tibîlîsî"
+  ],
+  "ky": [
+   "Ажария",
+   "Тбилиси"
+  ],
+  "lb": [
+   "Tiflis"
+  ],
+  "lt": [
+   "Adžarija",
+   "Gurija",
+   "Imeretija",
+   "Kachetija",
+   "Kvemo Kartlis",
+   "Mccheta-Mtianetija",
+   "Rača-Lečchumis ir Kvemo Svanetija",
+   "Samcchė-Džavachetija",
+   "Samegrelas - Zemo Svanetija",
+   "Tbilisis",
+   "Šida Kartlis"
+  ],
+  "lv": [
+   "Adžārija",
+   "Gurija",
+   "Iekšējā Kartlija",
+   "Imeretija",
+   "Kahetija",
+   "Lejaskartlija",
+   "Mcheta-Mtianeti",
+   "Megrelija-Augšvanetija",
+   "Rača-Lečhumi un Lejassventija",
+   "Samche-Džavahetija",
+   "Tbilisi"
+  ],
+  "mg": [
+   "Tbilisi"
+  ],
+  "mi": [
+   "Tbilisi"
+  ],
+  "mk": [
+   "Аџарија",
+   "Внатрешен Картли",
+   "Гурија",
+   "Долна Картли",
+   "Имеретија",
+   "Кахетија",
+   "Мегрелија-Горна Сванетија",
+   "Мцхета-Мтијанетија",
+   "Рача-Лечхуми и Долна Сванетија",
+   "Самцхе-Џавахетија",
+   "Тбилиси"
+  ],
+  "ml": [
+   "അജാറ",
+   "ഇമെറെതി",
+   "കാഖേറ്റി",
+   "ക്വെമോ കാർട്ട്‌ലി",
+   "ഗുരിയ",
+   "മ്റ്റിസ്ഖേറ്റ-മ്റ്റിയാനേറ്റി",
+   "റച്ച-ലെച്ച്കുമി ആൻഡ് ക്വെമൊ സ്വനെറ്റി",
+   "റ്റ്ബിലിസി",
+   "ഷിദ കാർട്‌ലി",
+   "സാംറ്റ്സ്കെ ജവാഖേറ്റി",
+   "സാമെഗ്രെലോ-സെമോ സ്വാനെറ്റി"
+  ],
+  "mn": [
+   "Автономит Ажарa улс",
+   "Тбилис"
+  ],
+  "mr": [
+   "आझारा ऑटोनॉमस रिपब्लिक",
+   "इमेरती",
+   "काखेंती",
+   "केवमो कार्ती",
+   "गुरीया",
+   "त्बिलिसी",
+   "मत्सेखा-मतियांनी",
+   "राखा-लेखखुमी अँड केवमो संवेत्सी",
+   "शिडा कार्ती",
+   "समग्रेलो-झेंमो स्वेव्हेटी",
+   "समष्टखे-जवखेती"
+  ],
+  "ms": [
+   "Ajaria",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "mt": [
+   "Mtskheta-Mtianeti",
+   "Tbilisi"
+  ],
+  "nb": [
+   "Adsjaria",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi og Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "ne": [
+   "तिब्लिसी"
+  ],
+  "nl": [
+   "Adzjarië",
+   "Autonomous Republic of Abkhazia",
+   "Goeria",
+   "Imereti",
+   "Kacheti",
+   "Kvemo Kartli",
+   "Mtscheta-Mtianeti",
+   "Ratsja-Letsjchoemi en Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtsche-Dzjavacheti",
+   "Sjida Kartli",
+   "Tbilisi"
+  ],
+  "pa": [
+   "ਤਬੀਲਿਸੀ"
+  ],
+  "pl": [
+   "Adżaria",
+   "Dolna Kartlia",
+   "Guria",
+   "Imeretia",
+   "Kachetia",
+   "Mccheta-Mtianetia",
+   "Megrelia i Górna Swanetia",
+   "Racza-Leczchumi i Dolna Swanetia",
+   "Samcche-Dżawachetia",
+   "Tbilisi",
+   "Wewnętrzna Kartlia"
+  ],
+  "ps": [
+   "تفلیس"
+  ],
+  "pt": [
+   "Adjara",
+   "Caquécia",
+   "Governo da República Autônoma da Abecásia",
+   "Guria",
+   "Imereti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi e Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tiblíssi"
+  ],
+  "qu": [
+   "Guria suyu",
+   "Hanan Kharthli suyu",
+   "Imereti suyu",
+   "Kakheti suyu",
+   "Mtsketha-Mthianethi suyu",
+   "Ratša-Letšhumi wan Khvemo Svanethi suyu",
+   "Samegrelo–Zemo Svanethi suyu",
+   "Samtskhe-Javakheti suyu",
+   "Tbilisi",
+   "Urin Kharthli suyu"
+  ],
+  "ro": [
+   "Adjaria",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mțheta-Mtianeti",
+   "Racha-Lechkhumi și Kvemo Svaneti",
+   "Republica Autonomă Abhazia",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "ru": [
+   "Автономная Республика Абхазия",
+   "Аджария",
+   "Гурия",
+   "Имеретия",
+   "Кахетия",
+   "Квемо-Картли",
+   "Мцхета-Мтианети",
+   "Рача-Лечхуми и Нижняя Сванетия",
+   "Самегрело-Верхняя Сванетия",
+   "Самцхе-Джавахети",
+   "Тбилиси",
+   "Шида-Картли"
+  ],
+  "rw": [
+   "Ajara",
+   "Tbilisi"
+  ],
+  "sd": [
+   "تبليسي"
+  ],
+  "si": [
+   "අද්ජරා ස්වාධින රාජ්‍ය",
+   "ඉමේරෙටි",
+   "කකෙටි",
+   "ක්වෙමෝ කර්ට්ලි",
+   "ගුරියා",
+   "ටිබිලිසි",
+   "ම්ට්ස්කෙටා ම්ටයානෙටි",
+   "රාචා-ලෙක්හුමී සහ ක්වෙමෝස්වාන්ති",
+   "ශිඩා කර්ට්ලි",
+   "සම්ට්ස්කේ-ජවක්හෙටි",
+   "සමෙග්රේලෝ-සෙමෝ ස්වනෙටි"
+  ],
+  "sk": [
+   "Adžarsko",
+   "Tbilisi"
+  ],
+  "sl": [
+   "Adžarija",
+   "Avtonomna republika Abhazija",
+   "Gurija",
+   "Imereti",
+   "Kahetija",
+   "Mingrelija in Zgornja Svanetija",
+   "Mtšketa - Mitaneti",
+   "Notranja Kartlija",
+   "Rača - Lečhumi in Spodnja Svanetija",
+   "Samče-Džavahetija",
+   "Spodnja Kartlija",
+   "Tbilisi"
+  ],
+  "sn": [
+   "Tbilisi"
+  ],
+  "sq": [
+   "Axhara",
+   "Tbilisi"
+  ],
+  "sr": [
+   "Аџарија",
+   "Гурија",
+   "Доњи Картли",
+   "Имеретија",
+   "Кахетија",
+   "Мегрелија-Горња Сванетија",
+   "Мцхета-Мтијанетија",
+   "Рача-Лечхуми и Доња Сванетија",
+   "Самцхе-Џавахетија",
+   "Тбилиси",
+   "Унутрашњи Картли"
+  ],
+  "sv": [
+   "Adzjarien",
+   "Autonoma republiken Abchazien",
+   "Gurien",
+   "Imeretien",
+   "Inre Kartlien",
+   "Kachetien",
+   "Megrelien-Övre Svanetien",
+   "Mtscheta-Mtianeti",
+   "Nedre Kartlien",
+   "Ratja-Letjchumi och Nedre Svanetien",
+   "Samtsche-Dzjavachetien",
+   "Tbilisi"
+  ],
+  "sw": [
+   "Tbilisi"
+  ],
+  "ta": [
+   "அடஜரா ஆடோனோமோஸ் ரிபப்லிக்",
+   "இமெரிடி",
+   "கஃஹெட்டி",
+   "குறியா",
+   "க்வேமா கார்ட்டலி",
+   "சமட்ஸ்கேஹீ -ஜவக்ஹெட்டி",
+   "சமேக்ரேலோ -ஸிமோ சிவநெடி",
+   "திபிலீசி",
+   "மேட்ச்கஹெடா -மதினெட்டி",
+   "ராசா -லீச்க்ஹுமி அண்ட் க்வேமோ சிவனேடி",
+   "ஷிடா கர்ட்டலி"
+  ],
+  "te": [
+   "అడ్జారా అటానమస్ రిపబ్లిక్",
+   "ఇమెరెటి",
+   "కాఖేటి",
+   "క్వెమో కార్టిలీ",
+   "గురియా",
+   "తిబిల్సి",
+   "మిట్సికేటా-జియనేటి",
+   "రాచా-లెచ్కుమి మరియు క్వెమో స్వనేటి",
+   "షిడా కార్టిలి",
+   "సాంస్ఖ్-జావాఖేడి",
+   "సామెగ్రెలో-జెమో స్వానెటి"
+  ],
+  "tg": [
+   "Кохетӣ",
+   "Мтсхето-Мтионетӣ",
+   "Тифлис"
+  ],
+  "th": [
+   "ทบิลีซี",
+   "สาธารณรัฐปกครองตนเองอาจารา",
+   "แคว้นกาเฆที",
+   "แคว้นกูรีอา",
+   "แคว้นคเวมอคาร์ทลี",
+   "แคว้นชีดาคาร์ทลี",
+   "แคว้นซัมท์สเฆ-จาวาเฆที",
+   "แคว้นซาเมเกรลอ-เซมอสวาเนที",
+   "แคว้นมสเฆทา-มทีอาเนที",
+   "แคว้นราจา-เลชฆูมีและคเวมอสวาเนที",
+   "แคว้นอีเมเรที"
+  ],
+  "tk": [
+   "Tbilisi"
+  ],
+  "tl": [
+   "Tbilisi"
+  ],
+  "to": [
+   "Tipilisi"
+  ],
+  "tr": [
+   "Abhazya Özerk Cumhuriyeti",
+   "Acara",
+   "Guria",
+   "Kaheti",
+   "Kvemo Kartli",
+   "Mtsheta-Mtianeti",
+   "Raca-Leçhumi ve Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtshe-Cavaheti",
+   "Tiflis",
+   "İmereti",
+   "Şida Kartli"
+  ],
+  "tt": [
+   "Аҗария Автономияле Республикасы",
+   "Гурия төбәге",
+   "Кахетия",
+   "Мцхета-Мтианети төбәге",
+   "Самегрело — Земо-Сванети төбәге",
+   "Тбилиси"
+  ],
+  "ug": [
+   "ئابخاز ئاپتونوم جۇمھۇرىيىتى",
+   "تبىلىسى"
+  ],
+  "uk": [
+   "Імеретія",
+   "Абхазька Автономна Республіка",
+   "Аджарія",
+   "Гурія",
+   "Кахетія",
+   "Квемо-Картлі",
+   "Мцхета-Мтіанеті",
+   "Рача-Лечхумі та Квемо-Сванеті",
+   "Самегрело-Земо-Сванеті",
+   "Самцхе-Джавахеті",
+   "Тбілісі",
+   "Шида-Картлі"
+  ],
+  "ur": [
+   "ایجارا",
+   "ایمرتی",
+   "تفلیس",
+   "راچا-لچخومی و کومو سوانتی",
+   "سامتسخے-جاواختی",
+   "سامگرلو-زمو سوانتی",
+   "شیدا کارتلی",
+   "متسختا-متیانتی",
+   "کاختی",
+   "کویمو کارتلی",
+   "گوریا"
+  ],
+  "uz": [
+   "Ajariya",
+   "Guria",
+   "Imeretiya",
+   "Kaxeti",
+   "Kvemo-Kartli",
+   "Mtsxeta-Mtianeti",
+   "Racha-Lechxumi va Quyi Svanetiya",
+   "Samegrelo-Yuqori Svanetiya",
+   "Samtsxe-Javaxeti",
+   "Shida-Kartli",
+   "Tbilisi"
+  ],
+  "vi": [
+   "Adjara",
+   "Guria",
+   "Imereti",
+   "Kakheti",
+   "Kvemo Kartli",
+   "Mtskheta-Mtianeti",
+   "Racha-Lechkhumi và Kvemo Svaneti",
+   "Samegrelo-Zemo Svaneti",
+   "Samtskhe-Javakheti",
+   "Shida Kartli",
+   "Tbilisi"
+  ],
+  "yo": [
+   "Adjara",
+   "Tbilisi"
+  ],
+  "zh": [
+   "下卡尔特利",
+   "下卡爾特利",
+   "伊梅雷蒂",
+   "內卡爾特利",
+   "内卡尔特利",
+   "卡赫蒂",
+   "古里亚",
+   "姆茨赫塔-姆蒂亚内蒂",
+   "姆茨赫塔-姆蒂亞內蒂",
+   "拉恰-列其呼米和下斯瓦内蒂",
+   "提比里斯",
+   "第比利斯",
+   "萨姆茨赫-贾瓦赫蒂",
+   "萨梅格雷洛-上斯瓦内蒂",
+   "薩梅格雷洛-上斯瓦內蒂",
+   "阿布哈兹自治共和国政府",
+   "阿扎尔自治共和国",
+   "阿扎爾自治共和國"
+  ],
+  "zu": [
+   "i-Tbilisi"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Batoemi",
+   "Koetaisi",
+   "Soechoemi",
+   "Tbilisi",
+   "Zchinwali"
+  ],
+  "am": [
+   "ትብሊሲ"
+  ],
+  "ar": [
+   "آخالتسيخه",
+   "أوزورجيتي",
+   "باطوم",
+   "بوتي، جورجيا",
+   "بورجومي",
+   "تبليسي",
+   "تسخينفالي",
+   "تسقالتوبو",
+   "تكيبولي",
+   "تلاوي",
+   "جارداباني",
+   "خاشوري",
+   "خوني",
+   "روستاوي",
+   "زوغديدي",
+   "ساجاريجو",
+   "سامتريديا",
+   "سوخومي",
+   "سيناكي",
+   "شياتورا",
+   "غاغرا",
+   "غوري",
+   "كاسبي",
+   "كفاريلي",
+   "كوبوليتي",
+   "كوتايسي",
+   "مارنولي"
+  ],
+  "ay": [
+   "Tbilisi"
+  ],
+  "az": [
+   "Axalsıx",
+   "Axmeta",
+   "Batumi",
+   "Borjomi",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lançxuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Qaqra",
+   "Qaratəpə",
+   "Qori",
+   "Rustavi",
+   "Samtredia",
+   "Saqareco",
+   "Senaki",
+   "Suxumi",
+   "Tbilisi",
+   "Telavi",
+   "Tkibuli",
+   "Tsxaltubo",
+   "Tsxinvali",
+   "Xaşuri",
+   "Xoni",
+   "Zuqdidi",
+   "Çiatura"
+  ],
+  "be": [
+   "Азургеці",
+   "Ахалцыхе",
+   "Ахмета",
+   "Баржомі",
+   "Батумі",
+   "Гагра",
+   "Гардабані",
+   "Горы",
+   "Зугдыды",
+   "Кабулеці",
+   "Каспі",
+   "Кварэлі",
+   "Кутаісі",
+   "Марнеулі",
+   "Поці",
+   "Руставі",
+   "Сагарэджа",
+   "Самтрэдыя",
+   "Сенакі",
+   "Сухумі",
+   "Тбілісі",
+   "Ткібулі",
+   "Тэлаві",
+   "Хашуры",
+   "Хоні",
+   "Цхалтуба",
+   "Цхінвалі",
+   "Чыятура"
+  ],
+  "bg": [
+   "Ахалцихе",
+   "Ахмета",
+   "Батуми",
+   "Борджоми",
+   "Гагра",
+   "Гардабани",
+   "Гори",
+   "Дедоплис-Цкаро",
+   "Зугдиди",
+   "Каспи",
+   "Кварели",
+   "Кобулети",
+   "Кутаиси",
+   "Ланчкхути",
+   "Марнеули",
+   "Озургети",
+   "Поти",
+   "Рустави",
+   "Самтредия",
+   "Сенаки",
+   "Сухуми",
+   "Тбилиси",
+   "Телави",
+   "Ткибули",
+   "Хашури",
+   "Хони",
+   "Цхалтубо",
+   "Цхинвали",
+   "Чиатура"
+  ],
+  "bn": [
+   "কুতাইচি",
+   "গাগ্‌রা",
+   "গোরি",
+   "জাগদিদি",
+   "তঁসাখিনভালি",
+   "তিবিলিসি",
+   "তেলাভি",
+   "পতি",
+   "বাটোমি",
+   "রোস্টাফি",
+   "সোকো্মি"
+  ],
+  "bo": [
+   "ཁྲེ་བྷི་ལི་སི།"
+  ],
+  "bs": [
+   "Gagra",
+   "Poti",
+   "Suhumi",
+   "Tbilisi",
+   "Tskhinvali"
+  ],
+  "ca": [
+   "Akhaltsikhe",
+   "Akhmeta",
+   "Batumi",
+   "Bordjomi",
+   "Dedoplistsqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Khoni",
+   "Khàixuri",
+   "Kobuleti",
+   "Kutaissi",
+   "Kvareli",
+   "Lantxkhuti",
+   "Marneuli",
+   "Ozurgueti",
+   "Poti",
+   "Rustavi",
+   "Samtrèdia",
+   "Senaki",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali",
+   "Zúgdidi"
+  ],
+  "ckb": [
+   "باتومی",
+   "تبلیس",
+   "سوخومی",
+   "کوتایسی"
+  ],
+  "cs": [
+   "Achalciche",
+   "Achmeta",
+   "Batumi",
+   "Bordžomi",
+   "Cchaltubo",
+   "Cchinvali",
+   "Chašuri",
+   "Choni",
+   "Dedopliscqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lančchuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagaredžo",
+   "Samtredia",
+   "Senaki",
+   "Suchumi",
+   "Tbilisi",
+   "Telavi",
+   "Tkibuli",
+   "Zugdidi",
+   "Čiatura"
+  ],
+  "cy": [
+   "Akhaltsikhe",
+   "Batumi",
+   "Gagra",
+   "Khoni",
+   "Kutaisi",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali"
+  ],
+  "da": [
+   "Batumi",
+   "Bordzjomi",
+   "Gagra",
+   "Gori",
+   "Khashuri",
+   "Kobuleti",
+   "Kutaisi",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Samtredia",
+   "Senaki",
+   "Sugdidi",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tjiatura",
+   "Tskaltubo",
+   "Tskhinvali"
+  ],
+  "de": [
+   "Achalziche",
+   "Achmeta",
+   "Batumi",
+   "Bordschomi",
+   "Chaschuri",
+   "Choni",
+   "Dedopliszqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaissi",
+   "Lantschchuti",
+   "Marneuli",
+   "Osurgeti",
+   "Poti",
+   "Qwareli",
+   "Rustawi",
+   "Sagaredscho",
+   "Samtredia",
+   "Senaki",
+   "Sochumi",
+   "Sugdidi",
+   "Telawi",
+   "Tiflis",
+   "Tqibuli",
+   "Tschiatura",
+   "Zchinwali",
+   "Zqaltubo"
+  ],
+  "dz": [
+   "ཊི་བི་ལི་སི"
+  ],
+  "el": [
+   "Αχαλτσίχ",
+   "Αχμέτα",
+   "Γκάγκρα",
+   "Γκόρι",
+   "Ζουγκντίντι",
+   "Κβάρελι",
+   "Κομπουλέτι",
+   "Κουτάισι",
+   "Μπατούμι",
+   "Μπορτζόμι",
+   "Ντεντοπλίστσκαρο",
+   "Οζουργκέτι",
+   "Πότι",
+   "Ρουστάβι",
+   "Σαμτρέντια",
+   "Σενάκι",
+   "Σουχούμι",
+   "Τελάβι",
+   "Τιφλίδα",
+   "Τκιμπούλι",
+   "Τσιατούρα",
+   "Τσχινβάλι",
+   "Χασούρι",
+   "Χόνι"
+  ],
+  "en": [
+   "Akhaltsikhe",
+   "Akhmeta",
+   "Batumi",
+   "Borjomi",
+   "Chiatura",
+   "Dedoplistsqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Khashuri",
+   "Khoni",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lanchkhuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagarejo",
+   "Samtredia",
+   "Senaki",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tkibuli",
+   "Tskhinvali",
+   "Tsqaltubo",
+   "Zugdidi"
+  ],
+  "eo": [
+   "Aĥalciĥo",
+   "Aĥmeta",
+   "Batumi",
+   "Cĥinvalo",
+   "Gagra",
+   "Gori",
+   "Kobuleti",
+   "Kutaiso",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Senaki",
+   "Suĥumo",
+   "Tbiliso",
+   "Telavi",
+   "Zugdidi",
+   "Ĉiatura"
+  ],
+  "es": [
+   "Ajaltsije",
+   "Ajmeta",
+   "Batumi",
+   "Boryomi",
+   "Chiatura",
+   "Dedoplistskaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Jashuri",
+   "Joni",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lanchjuti",
+   "Marneuli",
+   "Ozurgueti",
+   "Poti",
+   "Rustavi",
+   "Sagareyo",
+   "Samtredia",
+   "Senaki",
+   "Sujumi",
+   "Telavi",
+   "Tiflis",
+   "Tkibuli",
+   "Tsjinval",
+   "Tsqaltubo",
+   "Zugdidi"
+  ],
+  "et": [
+   "Ahhaltsihhe",
+   "Ahmeta",
+   "Bathumi",
+   "Bordžomi",
+   "Dedophlistskaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Hašuri",
+   "Honi",
+   "Kaspi",
+   "Khobulethi",
+   "Khuthaisi",
+   "Kvareli",
+   "Lantšhuthi",
+   "Marneuli",
+   "Ozurgethi",
+   "Phothi",
+   "Rusthavi",
+   "Sagaredžo",
+   "Samtredia",
+   "Senaki",
+   "Suhhumi",
+   "Thbilisi",
+   "Thelavi",
+   "Tkibuli",
+   "Tshinvali",
+   "Tskaltubo",
+   "Tšiathura",
+   "Zugdidi"
+  ],
+  "eu": [
+   "Akhaltsikhe",
+   "Batumi",
+   "Gagra",
+   "Gori",
+   "Khaxuri",
+   "Kobuleti",
+   "Kutaisi",
+   "Lantxkhuti",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sokhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "fa": [
+   "آخالتسیخه",
+   "آخمتا",
+   "ازورگتی",
+   "باتومی",
+   "برجومی",
+   "تسخینوالی",
+   "تسقالتوبو",
+   "تفلیس",
+   "تقیبولی",
+   "تلاوی",
+   "خاشوری",
+   "خنی",
+   "ددوپلیس تسقارو",
+   "روستاوی",
+   "زوگدیدی",
+   "سامتردیا",
+   "ساگارجو",
+   "سناکی",
+   "سوخومی",
+   "لانچخوتی",
+   "مارنئولی",
+   "پوتی",
+   "چیاتورا",
+   "کاسپی",
+   "کبولتی",
+   "کوارلی",
+   "کوتائیسی",
+   "گاردابانی",
+   "گاگرا",
+   "گوری"
+  ],
+  "fi": [
+   "Akhaltsikhe",
+   "Batumi",
+   "Bordžomi",
+   "Dedoplistsqaro",
+   "Gagra",
+   "Gori",
+   "Khašuri",
+   "Kutaisi",
+   "Poti",
+   "Rustavi",
+   "Samtredia",
+   "Senaki",
+   "Suhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tqibuli",
+   "Tskhinvali",
+   "Tsqaltubo",
+   "Tšiatura",
+   "Zugdidi"
+  ],
+  "fj": [
+   "Tbilisi"
+  ],
+  "fo": [
+   "Tbilisi"
+  ],
+  "fr": [
+   "Akhaltsikhe",
+   "Akhmeta",
+   "Batoumi",
+   "Borjomi",
+   "Dedoplistskaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Khachouri",
+   "Khoni",
+   "Kobuleti",
+   "Koutaïssi",
+   "Kwareli",
+   "Lantchkhouti",
+   "Marneouli",
+   "Ozourguéti",
+   "Poti",
+   "Roustavi",
+   "Sagaredjo",
+   "Samtredia",
+   "Senaki",
+   "Soukhoumi",
+   "Tbilissi",
+   "Tchiatoura",
+   "Telavi",
+   "Tkibuli",
+   "Tskhaltubo",
+   "Tskhinvali",
+   "Zougdidi"
+  ],
+  "ga": [
+   "Batumi",
+   "Gori",
+   "Kobuleti",
+   "Kutaisi",
+   "Rustavi",
+   "Sukhumi",
+   "Tbilisi",
+   "Tskhinvali"
+  ],
+  "gl": [
+   "Akhaltsikhe",
+   "Batumi",
+   "Borjomi - ბორჯომი",
+   "Gori",
+   "Kobuleti",
+   "Kutaisi",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali"
+  ],
+  "gn": [
+   "Kutaisi",
+   "Tivilísi"
+  ],
+  "gu": [
+   "કુતૈસી",
+   "ગોરી",
+   "ઝુગડીડી",
+   "ટિબિલિસિ",
+   "તેલાવી",
+   "પોટી",
+   "બાતુમી",
+   "રુસ્તવી",
+   "સુખુમી",
+   "સ્ખીન્વલી"
+  ],
+  "ha": [
+   "Batumi",
+   "Sukhumi"
+  ],
+  "he": [
+   "אוזורגתי",
+   "אחלציחה",
+   "אחמטה",
+   "בורג'ומי",
+   "בתומי",
+   "גארדאבאני",
+   "גגרה",
+   "גורי",
+   "זוגדידי",
+   "חאשורי",
+   "חוני",
+   "טביליסי",
+   "טקיבולי",
+   "כובולתי",
+   "כותאיסי",
+   "לנצ'חותי",
+   "מרנאולי",
+   "סגארג'ו",
+   "סוחומי",
+   "סמטרדיה",
+   "סנקי",
+   "פותי",
+   "צ'יאתורה",
+   "צחינוואלי",
+   "צקאלטובו",
+   "קאספי",
+   "קווארלי",
+   "רוסתווי",
+   "תלאווי"
+  ],
+  "hi": [
+   "अख़मेटा",
+   "अख़ाल्त्सिखे",
+   "ओज़ुर्गेती",
+   "कास्पी",
+   "कुताइसी",
+   "कोबुलेती",
+   "क्वारेली",
+   "खाशुरी",
+   "खिनवाली",
+   "खोनी",
+   "गागरा",
+   "गार्दाबानी",
+   "गोरी",
+   "चिआतुरा",
+   "जुगड़िड़ी",
+   "तकिबुली",
+   "तेलवाई",
+   "त्बिलिसी",
+   "त्सकाल्तुबो",
+   "देदोप्लिस्त्सकारो",
+   "पोती",
+   "बातुमी",
+   "बोर्जोमी",
+   "मार्नेउली",
+   "रुस्तवी",
+   "लांचखुटी",
+   "सागारेजो",
+   "सामट्रेडिया",
+   "सेनाकी",
+   "सोखुमी"
+  ],
+  "hr": [
+   "Ahalcihe",
+   "Batumi",
+   "Chinvali",
+   "Gagra",
+   "Gori",
+   "Kutaisi",
+   "Ozurgeti",
+   "Rustavi",
+   "Suhumi",
+   "Tbilisi",
+   "Telavi",
+   "Zugdidi"
+  ],
+  "ht": [
+   "Tbilisi"
+  ],
+  "hu": [
+   "Batumi",
+   "Borzsomi",
+   "Chiatura",
+   "Chinvali",
+   "Gagra",
+   "Gori",
+   "Hasuri",
+   "Kutaiszi",
+   "Kvareli",
+   "Ozurgeti",
+   "Poti",
+   "Rusztavi",
+   "Szamtredia",
+   "Szenaki",
+   "Szuhumi",
+   "Tbiliszi",
+   "Telavi",
+   "Zugdidi"
+  ],
+  "hy": [
+   "Ախալցխա",
+   "Ախմետա",
+   "Բաթում",
+   "Բորժոմ",
+   "Գագրա",
+   "Գարդաբան",
+   "Գորի",
+   "Դեդոփլիս Ծղարո",
+   "Զուգդիդ",
+   "Թբիլիսի",
+   "Թելավ",
+   "Լանչխութ",
+   "Խաշուր",
+   "Խոնի",
+   "Ծղալտուբո",
+   "Կասպի",
+   "Ղվարել",
+   "Ճիաթուրա",
+   "Մառնեուլ",
+   "Ռուսթավ",
+   "Սագարեջո",
+   "Սամտրեդիա",
+   "Սենակ",
+   "Սուխում",
+   "Տղիբուլ",
+   "Ցխինվալ",
+   "Փոթի",
+   "Քոբուլեթ",
+   "Քութայիս",
+   "Օզուրգեթ"
+  ],
+  "id": [
+   "Akhaltsikhe",
+   "Batumi",
+   "Borjomi",
+   "Chiatura",
+   "Gagra",
+   "Gori",
+   "Kutaisi",
+   "Poti",
+   "Rustavi",
+   "Senaki",
+   "Sukhum",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "is": [
+   "Súkúmí",
+   "Tskinval",
+   "Tíblisi"
+  ],
+  "it": [
+   "Akhaltsikhe",
+   "Akhmet'a",
+   "Batumi",
+   "Borjomi",
+   "Ch'iatura",
+   "Dedoplistsqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "K'asp'i",
+   "Khashuri",
+   "Khoni",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lanchkhuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagarejo",
+   "Samtredia",
+   "Senak'i",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tkibuli",
+   "Tskhaltubo",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "ja": [
+   "アハルツィヘ",
+   "アフメタ",
+   "オズルゲティ",
+   "カスピ",
+   "ガグラ",
+   "ガルダバニ",
+   "クタイシ",
+   "クヴァレリ",
+   "コブレチ",
+   "ゴリ",
+   "サガレジョ",
+   "サムトレディア",
+   "スフミ",
+   "ズグディディ",
+   "セナキ",
+   "チアトゥラ",
+   "チャルトゥボ",
+   "ツヒンヴァリ",
+   "テラヴィ",
+   "デドプリスツカロ",
+   "トキブリ",
+   "トビリシ",
+   "ハシュリ",
+   "バトゥミ",
+   "ホニ",
+   "ボルジョミ",
+   "ポティ",
+   "マルネウリ",
+   "ランチフンティ",
+   "ルスタヴィ"
+  ],
+  "ka": [
+   "ახალციხე",
+   "ახმეტა",
+   "ბათუმი",
+   "ბორჯომი",
+   "გაგრა",
+   "გარდაბანი",
+   "გორი",
+   "დედოფლისწყარო",
+   "ზუგდიდი",
+   "თბილისი",
+   "თელავი",
+   "კასპი",
+   "ლანჩხუთი",
+   "მარნეული",
+   "ოზურგეთი",
+   "რუსთავი",
+   "საგარეჯო",
+   "სამტრედია",
+   "სენაკი",
+   "სოხუმი",
+   "ტყიბული",
+   "ფოთი",
+   "ქობულეთი",
+   "ქუთაისი",
+   "ყვარელი",
+   "ცხინვალი",
+   "წყალტუბო",
+   "ჭიათურა",
+   "ხაშური",
+   "ხონი"
+  ],
+  "kk": [
+   "Ахалцихе",
+   "Ахмета",
+   "Батуми",
+   "Боржоми",
+   "Гагра",
+   "Гардабани",
+   "Гори",
+   "Дедоплис-Цкаро",
+   "Зугдиди",
+   "Каспи",
+   "Кварели",
+   "Кутаиси",
+   "Ланчхути",
+   "Марнеули",
+   "Озургети",
+   "Поти",
+   "Рустави",
+   "Сагареджо",
+   "Самтредиа",
+   "Сенаки",
+   "Сухум",
+   "Тбилиси",
+   "Телави",
+   "Ткибули",
+   "Хашури",
+   "Хони",
+   "Цхалтубо",
+   "Цхинвал",
+   "Чиатура"
+  ],
+  "kl": [
+   "Tbilisi"
+  ],
+  "km": [
+   "ទីប៊ីលីស៊ី"
+  ],
+  "kn": [
+   "ಕುಟೈಸಿ",
+   "ಗೋರಿ",
+   "ಜುಗ್ಡಿಡಿ",
+   "ಟಿಬಿಲಿಸಿ",
+   "ಟಿಸ್ಕಿನ್ವಾಲಿ",
+   "ತೆಲವಿ",
+   "ಪೋಟಿ",
+   "ಬಟುಮಿ",
+   "ರಸ್ತವಿ",
+   "ಸುಖುಮಿ"
+  ],
+  "ko": [
+   "가그라",
+   "고리",
+   "루스타비",
+   "바투미",
+   "보르조미",
+   "삼트레디아",
+   "세나키",
+   "수후미",
+   "아할치헤",
+   "오주르게티",
+   "주그디디",
+   "츠할투보",
+   "츠힌발리",
+   "치아투라",
+   "코불레티",
+   "쿠타이시",
+   "텔라비",
+   "트빌리시",
+   "포티",
+   "하슈리"
+  ],
+  "ku": [
+   "Tibîlîsî"
+  ],
+  "ky": [
+   "Батеми",
+   "Гагра",
+   "Сухум",
+   "Тбилиси",
+   "Цхинвал"
+  ],
+  "lb": [
+   "Gori",
+   "Sochumi",
+   "Tiflis",
+   "Tschiatura",
+   "Zchinwali"
+  ],
+  "lt": [
+   "Achalcichė",
+   "Achmeta",
+   "Batumis",
+   "Boržomis",
+   "Cchaltubas",
+   "Cchinvalis",
+   "Chašuris",
+   "Chonis",
+   "Dedoflis Ckaro",
+   "Gagra",
+   "Gardabanis",
+   "Goris",
+   "Kaspis",
+   "Kobuletis",
+   "Kutaisis",
+   "Kvarelis",
+   "Lančchutis",
+   "Marneulis",
+   "Ozurgetis",
+   "Potis",
+   "Rustavis",
+   "Sagaredžas",
+   "Samtredija",
+   "Senakis",
+   "Suchumis",
+   "Tbilisis",
+   "Telavis",
+   "Tkibulis",
+   "Zugdidis",
+   "Čiatura"
+  ],
+  "lv": [
+   "Ahalcihe",
+   "Ahmeta",
+   "Batumi",
+   "Bordžomi",
+   "Chinvala",
+   "Ckaltubo",
+   "Dedoplisckaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Hašuri",
+   "Honi",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lančhuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagaredžo",
+   "Samtredija",
+   "Senaki",
+   "Suhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tkibuli",
+   "Zugdidi",
+   "Čiatura"
+  ],
+  "mg": [
+   "Tbilisi"
+  ],
+  "mi": [
+   "Tbilisi"
+  ],
+  "mk": [
+   "Ахалцихе",
+   "Батуми",
+   "Гагра",
+   "Гори (Грузија)",
+   "Зугдиди",
+   "Каспи",
+   "Кобулети",
+   "Кутаиси",
+   "Поти",
+   "Рустави",
+   "Самтредија",
+   "Сухуми",
+   "Тбилиси",
+   "Ткибули",
+   "Хони",
+   "Цхинвали"
+  ],
+  "ml": [
+   "അഖൽറ്റ്സിഖെ",
+   "ഒസുർഗെറ്റി",
+   "കുറ്റെയ്‌സി",
+   "ഖഷൂരി",
+   "ഖോനി",
+   "ഗോറി, ജോർജ്ജിയ",
+   "ചിയാതുര",
+   "ത്കിബുലി",
+   "പൊറ്റി",
+   "ബടൂമി",
+   "റുസ്തവി",
+   "റ്റ്ബിലിസി",
+   "റ്റ്‌സ്ഖാൽറ്റുബോ",
+   "സാംട്രേഡിയ",
+   "സുഖുമി",
+   "സുഗ്ദിദി"
+  ],
+  "mn": [
+   "Батуми",
+   "Боржоми",
+   "Гори",
+   "Кутаиси",
+   "Рустави",
+   "Сухуми",
+   "Тбилис",
+   "Цхинвал"
+  ],
+  "mr": [
+   "कुतैसी",
+   "गोरी",
+   "झुग्डिडी",
+   "तस्सिनवली",
+   "तेलवि",
+   "त्बिलिसी",
+   "पोटी",
+   "बातुमी",
+   "रुस्तवी",
+   "सुखुमी"
+  ],
+  "ms": [
+   "Batumi",
+   "Gagra",
+   "Gori",
+   "Khoni",
+   "Kutaisi",
+   "Poti",
+   "Rustavi",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "mt": [
+   "Batumi",
+   "Kutaisi",
+   "Tbilisi"
+  ],
+  "nb": [
+   "Akhaltsikhe",
+   "Batumi",
+   "Bordzjomi",
+   "Gagra",
+   "Gori",
+   "Kobuleti",
+   "Kutaisi",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sukhumi",
+   "Tbilisi",
+   "Telawi",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "ne": [
+   "तिब्लिसी"
+  ],
+  "nl": [
+   "Achaltsiche",
+   "Achmeta",
+   "Batoemi",
+   "Bordzjomi",
+   "Chasjoeri",
+   "Choni",
+   "Dedoplistskaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Koboeleti",
+   "Koetaisi",
+   "Kvareli",
+   "Lantsjchoeti",
+   "Marneoeli",
+   "Ozoergeti",
+   "Poti",
+   "Roestavi",
+   "Sagaredzjo",
+   "Samtredia",
+   "Senaki",
+   "Soechoemi",
+   "Tbilisi",
+   "Telavi",
+   "Tkiboeli",
+   "Tschinvali",
+   "Tsjiatoera",
+   "Tskaltoebo",
+   "Zoegdidi"
+  ],
+  "pa": [
+   "ਗੋਰੀ",
+   "ਤਬੀਲਿਸੀ",
+   "ਸਖ਼ਿਨਵਾਲੀ",
+   "ਸੁਖ਼ੂਮੀ"
+  ],
+  "pl": [
+   "Achalciche",
+   "Achmeta",
+   "Batumi",
+   "Bordżomi",
+   "Cchinwali",
+   "Chaszuri",
+   "Choni",
+   "Ckaltubo",
+   "Cziatura",
+   "Dedoplisckaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kwareli",
+   "Lanczchuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustawi",
+   "Sagaredżo",
+   "Samtredia",
+   "Senaki",
+   "Suchumi",
+   "Tbilisi",
+   "Telawi",
+   "Tkibuli",
+   "Zugdidi"
+  ],
+  "ps": [
+   "تسخینوالی",
+   "تفلیس",
+   "سوخومي"
+  ],
+  "pt": [
+   "Batumi",
+   "Borjomi",
+   "Gagra",
+   "Gori",
+   "Kobuleti",
+   "Kutaisi",
+   "Poti",
+   "Rustavi",
+   "Samtredia",
+   "Senaki",
+   "Sokhumi",
+   "Telavi",
+   "Tiblíssi",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "qu": [
+   "Batumi",
+   "Kutaisi",
+   "Tbilisi",
+   "Telavi"
+  ],
+  "ro": [
+   "Ahalțihe",
+   "Akhmeta",
+   "Batumi",
+   "Chiatura",
+   "Gagra",
+   "Gori",
+   "Hașuri",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Marneuli",
+   "Poti",
+   "Rustavi",
+   "Samtredia",
+   "Senaki",
+   "Suhumi",
+   "Tbilisi",
+   "Telavi",
+   "Zugdidi",
+   "Țhinvali"
+  ],
+  "ru": [
+   "Ахалцихе",
+   "Ахмета",
+   "Батуми",
+   "Боржоми",
+   "Гагра",
+   "Гардабани",
+   "Гори",
+   "Дедоплисцкаро",
+   "Зугдиди",
+   "Каспи",
+   "Кварели",
+   "Кобулети",
+   "Кутаиси",
+   "Ланчхути",
+   "Марнеули",
+   "Озургети",
+   "Поти",
+   "Рустави",
+   "Сагареджо",
+   "Самтредиа",
+   "Сенаки",
+   "Сухуми",
+   "Тбилиси",
+   "Телави",
+   "Ткибули",
+   "Хашури",
+   "Хони",
+   "Цхалтубо",
+   "Цхинвали",
+   "Чиатура"
+  ],
+  "rw": [
+   "Batumi",
+   "Sukumi",
+   "Tbilisi"
+  ],
+  "sd": [
+   "تبليسي"
+  ],
+  "si": [
+   "කුටයිසි",
+   "ගෝරි",
+   "ට්ස්කින්වලි",
+   "ටිබිලිසි",
+   "ටෙලවී",
+   "පෝටි",
+   "බතුමි",
+   "රස්ටාවී",
+   "සුකුමි",
+   "සුග්දිදී"
+  ],
+  "sk": [
+   "Batumi",
+   "Cchinvali",
+   "Gagra",
+   "Gori",
+   "Kutaisi",
+   "Rustavi",
+   "Samtredia",
+   "Sochumi",
+   "Tbilisi",
+   "Zugdidi"
+  ],
+  "sl": [
+   "Ahalcihe",
+   "Ahmeta",
+   "Batumi",
+   "Bordžomi",
+   "Chinval",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Hašuri",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lančhuti",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagaredžo",
+   "Senaki",
+   "Suhumi",
+   "Tbilisi",
+   "Telavi",
+   "Zugdidi"
+  ],
+  "sn": [
+   "Tbilisi"
+  ],
+  "sq": [
+   "Batumi",
+   "Chinvali",
+   "Gori",
+   "Kutaisi",
+   "Tbilisi"
+  ],
+  "sr": [
+   "Ахалцихе",
+   "Ахмета",
+   "Батуми",
+   "Боржоми",
+   "Гагра",
+   "Гардабани",
+   "Гори",
+   "Дедоплистскаро",
+   "Зугдиди",
+   "Каспи",
+   "Кварели",
+   "Кобулети",
+   "Кутаиси",
+   "Ланчхути",
+   "Марнеули",
+   "Озургети",
+   "Поти",
+   "Рустави",
+   "Сагарежо",
+   "Самтредија",
+   "Сенаки",
+   "Сухуми",
+   "Тбилиси",
+   "Телави",
+   "Ткибули",
+   "Хашури",
+   "Хони",
+   "Цхалтубо",
+   "Цхинвали",
+   "Чијатура"
+  ],
+  "sv": [
+   "Achaltsiche",
+   "Achmeta",
+   "Batumi",
+   "Bordzjomi",
+   "Chasjuri",
+   "Choni",
+   "Dedoplistsqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Lantjchuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Qvareli",
+   "Rustavi",
+   "Sagaredzjo",
+   "Samtredia",
+   "Senaki",
+   "Sochumi",
+   "Tbilisi",
+   "Telavi",
+   "Tjiatura",
+   "Tqibuli",
+   "Tschinvali",
+   "Tsqaltubo",
+   "Zugdidi"
+  ],
+  "sw": [
+   "Tbilisi"
+  ],
+  "ta": [
+   "கக்ரா நகரம்",
+   "குத்தாயிசி",
+   "கோரி",
+   "சுகுமி",
+   "டெலவி",
+   "திபிலீசி",
+   "திஸ்கின்வாலி",
+   "பத்தூமி",
+   "போட்டி",
+   "ருஷ்டாவி",
+   "ஸுக்டிடி"
+  ],
+  "te": [
+   "కుతఇసి",
+   "ఖిన్వాలి",
+   "గోరి",
+   "జుగ్ డిడి",
+   "తిబిల్సి",
+   "తెల్ఆవి",
+   "పోటి",
+   "బటుమీ",
+   "రుస్టావి",
+   "సుఖుమి"
+  ],
+  "tg": [
+   "Батеми",
+   "Борҷомӣ",
+   "Гагра",
+   "Гурӣ",
+   "Кворелӣ",
+   "Кутоисӣ",
+   "Рустави",
+   "Сухум",
+   "Схинволӣ",
+   "Тифлис",
+   "Хони"
+  ],
+  "th": [
+   "กอรี",
+   "กากรา",
+   "คอบูเลที",
+   "คูทาอีซี",
+   "ซคินวาลี",
+   "ซุกดีดี",
+   "ซูฮูมี",
+   "ทบิลีซี",
+   "บาทูมี",
+   "รุสทาวี",
+   "ออซูร์เกที",
+   "อาฆัลท์ซีเฆ",
+   "เทลาวี",
+   "โปติ"
+  ],
+  "tk": [
+   "Tbilisi"
+  ],
+  "tl": [
+   "Tbilisi",
+   "Tskhinvali"
+  ],
+  "to": [
+   "Tipilisi"
+  ],
+  "tr": [
+   "Ahmeta",
+   "Ahıska",
+   "Batum",
+   "Borjomi",
+   "Dedoplistskaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Haşuri",
+   "Honi",
+   "Kaspi",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lançhuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagareco",
+   "Samtredia",
+   "Senaki",
+   "Sohum",
+   "Telavi",
+   "Tiflis",
+   "Tkibuli",
+   "Tshinvali",
+   "Tskaltubo",
+   "Zugdidi",
+   "Çiatura"
+  ],
+  "tt": [
+   "Ахмета каласы",
+   "Батум",
+   "Гагра",
+   "Кутаиси",
+   "Ланчхути",
+   "Сухум",
+   "Тбилиси",
+   "Цхинвал"
+  ],
+  "ug": [
+   "تبىلىسى"
+  ],
+  "uk": [
+   "Ахалцихе",
+   "Ахмета",
+   "Батумі",
+   "Боржомі",
+   "Гардабані",
+   "Горі",
+   "Дедоплісцкаро",
+   "Зугдіді",
+   "Каспі",
+   "Кварелі",
+   "Кобулеті",
+   "Кутаїсі",
+   "Ланчхуті",
+   "Марнеулі",
+   "Озургеті",
+   "Поті",
+   "Руставі",
+   "Сагареджо",
+   "Самтредія",
+   "Сенакі",
+   "Сухумі",
+   "Тбілісі",
+   "Телаві",
+   "Ткібулі",
+   "Хашурі",
+   "Хоні",
+   "Цхалтубо",
+   "Цхінвалі",
+   "Чіатура",
+   "Ґаґра"
+  ],
+  "ur": [
+   "آخالتسیخہ",
+   "آخمتا",
+   "ازورگتی",
+   "باتومی",
+   "بورجومی",
+   "تسخینوالی",
+   "تفلیس",
+   "تلاوی",
+   "خاشوری",
+   "دیدوپلیس تسقارو",
+   "روستاوی",
+   "زوگدیدی",
+   "سامتردیا",
+   "سخومی",
+   "سناکی",
+   "لانچکھوٹی",
+   "مارنئولی",
+   "پوتی",
+   "چیاتورا",
+   "کاسپی",
+   "کوارلی",
+   "کوبولیتی",
+   "کوتائیسی",
+   "کھونی",
+   "گاگرا",
+   "گوری، جارجیا"
+  ],
+  "uz": [
+   "Akhmeta",
+   "Axalsixe",
+   "Batumi",
+   "Borjomi",
+   "Chiatura",
+   "Dedoplistsqaro",
+   "Gagra",
+   "Gardabani",
+   "Gori",
+   "Kobuleti",
+   "Kutaisi",
+   "Kvareli",
+   "Lanchkhuti",
+   "Marneuli",
+   "Ozurgeti",
+   "Poti",
+   "Rustavi",
+   "Sagarejo",
+   "Samtredia",
+   "Senaki",
+   "Suxumi",
+   "Sxinvali",
+   "Tbilisi",
+   "Telavi",
+   "Tkibuli",
+   "Tsqaltubo",
+   "Xashuri",
+   "Zugdidi"
+  ],
+  "vi": [
+   "Batumi",
+   "Borjomi",
+   "Gagra",
+   "Gori",
+   "Kutaisi",
+   "Poti",
+   "Rustavi",
+   "Samtredia",
+   "Sukhumi",
+   "Tbilisi",
+   "Telavi",
+   "Tskhinvali",
+   "Zugdidi"
+  ],
+  "yo": [
+   "Tbilisi"
+  ],
+  "zh": [
+   "代多普利斯茨卡罗",
+   "代多普利斯茨卡羅",
+   "克瓦雷利",
+   "兰奇胡蒂",
+   "加尔达巴尼",
+   "加格拉",
+   "加爾達巴尼",
+   "博尔若米",
+   "博爾若米",
+   "卡斯皮",
+   "哈舒里",
+   "哥里",
+   "塞納基",
+   "塞纳基",
+   "奇阿图拉",
+   "奇阿圖拉",
+   "奥祖尔盖蒂",
+   "奧祖爾蓋蒂",
+   "巴統",
+   "巴统",
+   "库塔伊西",
+   "庫塔伊西",
+   "提比里斯",
+   "波蒂",
+   "泰拉維",
+   "泰拉维",
+   "特基布利",
+   "祖格迪迪",
+   "科布莱蒂",
+   "科布萊蒂",
+   "第比利斯",
+   "艾哈迈德",
+   "苏呼米",
+   "茨卡尔图博",
+   "茨卡爾圖博",
+   "茨欣瓦利",
+   "萨加雷焦",
+   "萨姆特雷迪亚",
+   "薩加雷焦",
+   "薩姆特雷迪亞",
+   "蘇呼米",
+   "蘭奇胡蒂",
+   "阿哈尔齐赫",
+   "阿哈爾齊赫",
+   "霍尼",
+   "馬爾內烏利",
+   "魯斯塔維",
+   "鲁斯塔维"
+  ],
+  "zu": [
+   "i-Tbilisi",
+   "i-Tskhinvali"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان جورجيا",
+   "مجلس وزراء جورجيا"
+  ],
+  "az": [
+   "Gürcüstan Hökuməti",
+   "Gürcüstan Konstitusiya Məhkəməsi",
+   "Gürcüstan Parlamenti"
+  ],
+  "be": [
+   "Парламент Грузіі"
+  ],
+  "bs": [
+   "Vlada Gruzije"
+  ],
+  "ca": [
+   "Govern de Geòrgia",
+   "Parlament de Geòrgia",
+   "Tribunal Constitucional de Geòrgia"
+  ],
+  "cs": [
+   "Parlament Gruzie",
+   "vláda Gruzie"
+  ],
+  "cy": [
+   "Cabined Georgia",
+   "Senedd Georgia"
+  ],
+  "da": [
+   "Georgiens parlament"
+  ],
+  "de": [
+   "Parlament Georgiens",
+   "Regierung Georgiens",
+   "Verfassungsgericht Georgiens"
+  ],
+  "el": [
+   "Κοινοβούλιο της Γεωργίας",
+   "Κυβέρνηση της Γεωργίας"
+  ],
+  "en": [
+   "Constitutional Court of Georgia",
+   "Government of Georgia",
+   "Parliament of Georgia"
+  ],
+  "eo": [
+   "Konstitucia Kortumo de Kartvelio",
+   "parlamento de Kartvelio",
+   "registaro de Kartvelio"
+  ],
+  "es": [
+   "Gobierno de Georgia",
+   "Parlamento de Georgia",
+   "Tribunal Constitucional de Georgia"
+  ],
+  "eu": [
+   "Georgiako Auzitegi Konstituzionala",
+   "Georgiako Parlamentua"
+  ],
+  "fa": [
+   "مجلس گرجستان"
+  ],
+  "fi": [
+   "Georgian parlamentti"
+  ],
+  "fr": [
+   "Cour constitutionnelle de Géorgie",
+   "Gouvernement de la Géorgie",
+   "Parlement de Géorgie"
+  ],
+  "ga": [
+   "Cúirt Bhunreachtúil na Seoirsia",
+   "Parlaimint na Seoirsia",
+   "Rialtas na Seoirsia"
+  ],
+  "he": [
+   "בית המשפט החוקתי של גאורגיה",
+   "הפרלמנט של גאורגיה",
+   "ממשלת גאורגיה"
+  ],
+  "hr": [
+   "Parlament Gruzije"
+  ],
+  "hy": [
+   "Վրաստանի խորհրդարան",
+   "Վրաստանի կառավարություն",
+   "Վրաստանի սահմանադրական դատարան"
+  ],
+  "id": [
+   "Parlemen Georgia"
+  ],
+  "it": [
+   "Governo della Georgia",
+   "parlamento della Georgia"
+  ],
+  "ja": [
+   "ジョージアの内閣",
+   "ジョージア国会"
+  ],
+  "ka": [
+   "საქართველოს მთავრობა",
+   "საქართველოს პარლამენტი",
+   "საქართველოს საკონსტიტუციო სასამართლო"
+  ],
+  "ko": [
+   "조지아 의회"
+  ],
+  "lv": [
+   "Gruzijas parlaments"
+  ],
+  "mg": [
+   "Parlemanta ao Georgia"
+  ],
+  "mk": [
+   "Парламент на Грузија"
+  ],
+  "mn": [
+   "Гүржийн парламент"
+  ],
+  "ms": [
+   "Pemerintah Georgia"
+  ],
+  "nl": [
+   "Parlement van Georgië",
+   "Regering van Georgië"
+  ],
+  "pl": [
+   "Parlament Gruzji",
+   "Rząd Gruzji"
+  ],
+  "pt": [
+   "Parlamento da Geórgia",
+   "parlamento da Geórgia"
+  ],
+  "ro": [
+   "Guvernul Georgiei",
+   "Parlamentul Georgiei"
+  ],
+  "ru": [
+   "Конституционный суд Грузии",
+   "Парламент Грузии",
+   "Правительство Грузии"
+  ],
+  "sl": [
+   "Parlament Gruzije",
+   "Vlada Gruzije"
+  ],
+  "sq": [
+   "Parlamenti i Gjeorgjisë"
+  ],
+  "sr": [
+   "Скупштина Грузије"
+  ],
+  "sv": [
+   "Georgiens parlament",
+   "Georgiens regering"
+  ],
+  "tl": [
+   "Parlamento ng Heorhiya"
+  ],
+  "tr": [
+   "Gürcistan Hükûmeti",
+   "Gürcistan Parlamentosu"
+  ],
+  "tt": [
+   "Гөрҗистанның министрлар кабинеты"
+  ],
+  "uk": [
+   "Конституційний суд Грузії",
+   "Парламент Грузії",
+   "Уряд Грузії"
+  ],
+  "ur": [
+   "جارجیا کی حکومت"
+  ],
+  "vi": [
+   "Quốc hội Gruzia"
+  ],
+  "zh": [
+   "格鲁吉亚宪法法院",
+   "格鲁吉亚政府",
+   "格鲁吉亚议会"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "إيراكلي كوباخيدزه",
+   "ميخائيل كافالاشفيلي"
+  ],
+  "az": [
+   "Mixeil Kavelaşvili",
+   "İrakli Kobaxidze"
+  ],
+  "be": [
+   "Міхаіл Гурамавіч Кавелашвілі"
+  ],
+  "bg": [
+   "Иракли Кобахидзе",
+   "Михаил Кавелашвили"
+  ],
+  "bn": [
+   "মাইকেল কাভেলাশিভলি"
+  ],
+  "ca": [
+   "Irakli Kobachidze",
+   "Míkheil Kavelàixvili"
+  ],
+  "cs": [
+   "Irakli Kobachidze",
+   "Michail Kavelašvili"
+  ],
+  "cy": [
+   "Mikheil Kavelashvili"
+  ],
+  "da": [
+   "Irakli Kobakhidze"
+  ],
+  "de": [
+   "Irakli Kobachidse",
+   "Micheil Kawelaschwili"
+  ],
+  "el": [
+   "Ηρακλί Κομπαχίτζε",
+   "Μιχαήλ Καβελασβίλι"
+  ],
+  "en": [
+   "Irakli Kobakhidze",
+   "Mikheil Kavelashvili"
+  ],
+  "eo": [
+   "Irakli Kobaĥidze",
+   "Miĥail Kavelaŝvili"
+  ],
+  "es": [
+   "Irakli Kobakhidze",
+   "Mikhail Kavelashvili"
+  ],
+  "et": [
+   "Irakli Kobahhidze",
+   "Mihheil Kavelašvili"
+  ],
+  "fa": [
+   "ایراکلی کوباخیدزه",
+   "میخیل قاولاشویلی"
+  ],
+  "fi": [
+   "Irakli Kobakhidze",
+   "Mikheil Kavelašvili"
+  ],
+  "fr": [
+   "Irakli Kobakhidzé",
+   "Mikheïl Kavelachvili"
+  ],
+  "ga": [
+   "Irakli Kobakhidze",
+   "Mikhail Kavelashvili"
+  ],
+  "ha": [
+   "Mikhail Kavelashvili"
+  ],
+  "he": [
+   "איראקלי קובאחידזה",
+   "מיכאיל קאוולשווילי"
+  ],
+  "hu": [
+   "Irakli Kobahidze",
+   "Miheil Kavelasvili"
+  ],
+  "hy": [
+   "Իրակլի Կաբախիձե",
+   "Միխայիլ Կավելաշվիլի"
+  ],
+  "id": [
+   "Irakli Kobakhidze",
+   "Mikheil Kavelashvili"
+  ],
+  "it": [
+   "Irak'li K'obakhidze",
+   "Mikhail Q'avelashvili"
+  ],
+  "ja": [
+   "イラクリ・コバヒゼ",
+   "ミヘイル・カヴェラシュヴィリ"
+  ],
+  "ka": [
+   "ირაკლი კობახიძე",
+   "მიხეილ ყაველაშვილი"
+  ],
+  "kk": [
+   "Ираклий Георгиевич Кобахидзе",
+   "Михаил Гурамович Кавелашвили"
+  ],
+  "ko": [
+   "미헤일 카벨라슈빌리",
+   "이라클리 코바히제"
+  ],
+  "lb": [
+   "Irakli Kobachidse"
+  ],
+  "lt": [
+   "Micheilas Kavelašvilis"
+  ],
+  "lv": [
+   "Irakli Kobakhidze",
+   "Miheils Kavelašvili"
+  ],
+  "mk": [
+   "Иракли Кобахиѕе",
+   "Михаил Кавелашвили"
+  ],
+  "mn": [
+   "Ираклий Кобахидзе",
+   "Михаил Кавелашвили"
+  ],
+  "ms": [
+   "Irakli Kobakhidze"
+  ],
+  "nb": [
+   "Irakli Kobakhidze",
+   "Mikheil Kavelasjvili"
+  ],
+  "nl": [
+   "Irakli Kobachidze",
+   "Micheil Kavelasjvili"
+  ],
+  "pl": [
+   "Irakli Kobachidze",
+   "Micheil Kawelaszwili"
+  ],
+  "pt": [
+   "Irakli Kobakhidze",
+   "Mikhail Kavelashvili"
+  ],
+  "ro": [
+   "Irakli Kobahidze",
+   "Miheil Kavelașvili"
+  ],
+  "ru": [
+   "Ираклий Кобахидзе",
+   "Михаил Гурамович Кавелашвили"
+  ],
+  "sl": [
+   "Irakli Kobahidze"
+  ],
+  "sr": [
+   "Иракли Кобахидзе",
+   "Михаил Кавелашвили"
+  ],
+  "sv": [
+   "Irakli Kobachidze",
+   "Micheil Qavelasjvili"
+  ],
+  "th": [
+   "อีรากลี โฆบาฆีเซ"
+  ],
+  "tr": [
+   "Miheil Kavelaşvili",
+   "İrakli Kobahidze"
+  ],
+  "tt": [
+   "Ираклий Кобахидзе",
+   "Михаил Кавелашвили"
+  ],
+  "uk": [
+   "Іраклій Кобахідзе",
+   "Кавелашвілі Михаїл Гурамович"
+  ],
+  "ur": [
+   "ایراکلی کوباکھیڈزے"
+  ],
+  "uz": [
+   "Mixail Kavelashvili"
+  ],
+  "vi": [
+   "Irakli Kobakhidze"
+  ],
+  "zh": [
+   "伊拉克利·科巴希泽",
+   "米哈伊尔·卡韦拉什维利"
+  ]
+ }
+}

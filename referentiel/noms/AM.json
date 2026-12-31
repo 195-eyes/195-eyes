@@ -1,0 +1,2786 @@
+{
+ "code": "AM",
+ "fiche": "Q399",
+ "nom": {
+  "af": [
+   "Armenië"
+  ],
+  "am": [
+   "አርመኒያ"
+  ],
+  "ar": [
+   "أرمينيا"
+  ],
+  "az": [
+   "Ermənistan"
+  ],
+  "be": [
+   "Арменія"
+  ],
+  "bg": [
+   "Армения"
+  ],
+  "bn": [
+   "আর্মেনিয়া"
+  ],
+  "bo": [
+   "ཨར་མེ་ནི་ཡ།"
+  ],
+  "bs": [
+   "Armenija"
+  ],
+  "ca": [
+   "Armènia"
+  ],
+  "ckb": [
+   "ئەرمەنستان"
+  ],
+  "cs": [
+   "Arménie"
+  ],
+  "cy": [
+   "Armenia"
+  ],
+  "da": [
+   "Armenien"
+  ],
+  "de": [
+   "Armenien"
+  ],
+  "dv": [
+   "އަރުމީނިއާ"
+  ],
+  "dz": [
+   "ཨར་མེ་ནི་ཡ།"
+  ],
+  "el": [
+   "Αρμενία"
+  ],
+  "en": [
+   "Armenia"
+  ],
+  "eo": [
+   "Armenio"
+  ],
+  "es": [
+   "Armenia"
+  ],
+  "et": [
+   "Armeenia"
+  ],
+  "eu": [
+   "Armenia"
+  ],
+  "fa": [
+   "ارمنستان"
+  ],
+  "fi": [
+   "Armenia"
+  ],
+  "fo": [
+   "Armenia"
+  ],
+  "fr": [
+   "Arménie"
+  ],
+  "ga": [
+   "an Airméin"
+  ],
+  "gl": [
+   "Armenia"
+  ],
+  "gn": [
+   "Ayméña"
+  ],
+  "gu": [
+   "આર્મેનિયા"
+  ],
+  "ha": [
+   "Armeniya"
+  ],
+  "he": [
+   "ארמניה"
+  ],
+  "hi": [
+   "आर्मीनिया"
+  ],
+  "hr": [
+   "Armenija"
+  ],
+  "ht": [
+   "Ameni"
+  ],
+  "hu": [
+   "Örményország"
+  ],
+  "hy": [
+   "Հայաստան"
+  ],
+  "id": [
+   "Armenia"
+  ],
+  "is": [
+   "Armenía"
+  ],
+  "it": [
+   "Armenia"
+  ],
+  "ja": [
+   "アルメニア"
+  ],
+  "ka": [
+   "სომხეთი"
+  ],
+  "kk": [
+   "Армения"
+  ],
+  "kl": [
+   "Armenia"
+  ],
+  "km": [
+   "អាមេនី"
+  ],
+  "kn": [
+   "ಆರ್ಮೇನಿಯ"
+  ],
+  "ko": [
+   "아르메니아"
+  ],
+  "ku": [
+   "Ermenistan"
+  ],
+  "ky": [
+   "Армения"
+  ],
+  "lb": [
+   "Armenien"
+  ],
+  "lo": [
+   "ປະເທດອາກເມນີ"
+  ],
+  "lt": [
+   "Armėnija"
+  ],
+  "lv": [
+   "Armēnija"
+  ],
+  "mg": [
+   "Armenia"
+  ],
+  "mi": [
+   "Āmenia"
+  ],
+  "mk": [
+   "Ерменија"
+  ],
+  "ml": [
+   "അർമേനിയ"
+  ],
+  "mn": [
+   "Армен"
+  ],
+  "mr": [
+   "आर्मेनिया"
+  ],
+  "ms": [
+   "Armenia"
+  ],
+  "mt": [
+   "Armenja"
+  ],
+  "my": [
+   "အာမေးနီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Armenia"
+  ],
+  "ne": [
+   "आर्मेनिया"
+  ],
+  "nl": [
+   "Armenië"
+  ],
+  "om": [
+   "Armeeniyaa"
+  ],
+  "pa": [
+   "ਅਰਮੀਨੀਆ"
+  ],
+  "pl": [
+   "Armenia"
+  ],
+  "ps": [
+   "ارمنستان"
+  ],
+  "pt": [
+   "Arménia",
+   "Armênia"
+  ],
+  "qu": [
+   "Arminya"
+  ],
+  "ro": [
+   "Armenia"
+  ],
+  "ru": [
+   "Армения"
+  ],
+  "rw": [
+   "Arumeniya"
+  ],
+  "sd": [
+   "آرمينيا"
+  ],
+  "si": [
+   "ආර්මේනියාව"
+  ],
+  "sk": [
+   "Arménsko"
+  ],
+  "sl": [
+   "Armenija"
+  ],
+  "sm": [
+   "Amenia"
+  ],
+  "sn": [
+   "Armenia"
+  ],
+  "so": [
+   "Armania"
+  ],
+  "sq": [
+   "Armenia"
+  ],
+  "sr": [
+   "Јерменија"
+  ],
+  "sv": [
+   "Armenien"
+  ],
+  "sw": [
+   "Armenia"
+  ],
+  "ta": [
+   "ஆர்மீனியா"
+  ],
+  "te": [
+   "ఆర్మేనియా"
+  ],
+  "tg": [
+   "Арманистон"
+  ],
+  "th": [
+   "ประเทศอาร์มีเนีย"
+  ],
+  "tk": [
+   "Ermenistan"
+  ],
+  "tl": [
+   "Armenia"
+  ],
+  "to": [
+   "ʻAmēnia"
+  ],
+  "tr": [
+   "Ermenistan"
+  ],
+  "tt": [
+   "Әрмәнстан"
+  ],
+  "ug": [
+   "ئەرمېنىيە"
+  ],
+  "uk": [
+   "Вірменія"
+  ],
+  "ur": [
+   "آرمینیا"
+  ],
+  "uz": [
+   "Armaniston"
+  ],
+  "vi": [
+   "Armenia"
+  ],
+  "yo": [
+   "Arméníà"
+  ],
+  "zh": [
+   "亚美尼亚",
+   "亞美尼亞"
+  ],
+  "zu": [
+   "i-Armenia"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "أرمنيا",
+   "جمهورية أرمينيا"
+  ],
+  "az": [
+   "Ermənistan Respublikası"
+  ],
+  "bg": [
+   "Република Армения"
+  ],
+  "bn": [
+   "আর্মেনিয়া প্রজাতন্ত্র"
+  ],
+  "bs": [
+   "Ermenija",
+   "Jermenija"
+  ],
+  "ckb": [
+   "ئەرمینیا",
+   "کۆماری ئەرمینیا",
+   "کۆماری ئەرمەنستان",
+   "ھایاستان"
+  ],
+  "cy": [
+   "Gweriniaeth Armenia"
+  ],
+  "en": [
+   "Hayastani Hanrapetut’yun",
+   "Republic of Armenia",
+   "Հայաստան"
+  ],
+  "eo": [
+   "Respubliko Armenio"
+  ],
+  "es": [
+   "República de Armenia"
+  ],
+  "et": [
+   "Armeenia Vabariik"
+  ],
+  "fi": [
+   "Armenian tasavalta"
+  ],
+  "fr": [
+   "Armenie",
+   "République d'Arménie"
+  ],
+  "ga": [
+   "An Airméin"
+  ],
+  "gu": [
+   "આર્મેનિયા ગણરાજ્ય"
+  ],
+  "hr": [
+   "Hayastani Hanrapetut’yun",
+   "Republika Armenija",
+   "Հայաստան",
+   "Հայաստանի Հանրապետություն"
+  ],
+  "hu": [
+   "Örmény Köztársaság"
+  ],
+  "hy": [
+   "ՀՀ",
+   "Հայաստանի Հանրապետություն",
+   "Հայք"
+  ],
+  "it": [
+   "Repubblica di Armenia"
+  ],
+  "ja": [
+   "アルツ",
+   "アルメニア共和国"
+  ],
+  "ko": [
+   "아르메니아 공화국",
+   "하야스탄",
+   "하야스탄 공화국"
+  ],
+  "ky": [
+   "Apмения"
+  ],
+  "lo": [
+   "ປະເທດອາຣ໌ມີເນຍ"
+  ],
+  "mk": [
+   "Република Ерменија",
+   "Хајастан"
+  ],
+  "mt": [
+   "Repubblika tal-Armenja"
+  ],
+  "nl": [
+   "Armenie",
+   "Republiek Armenië"
+  ],
+  "pt": [
+   "Armênia",
+   "República da Armênia"
+  ],
+  "ro": [
+   "Republica Armenia"
+  ],
+  "ru": [
+   "Айастан",
+   "Республика Армения"
+  ],
+  "sk": [
+   "Arménska republika"
+  ],
+  "sl": [
+   "Republika Armenija"
+  ],
+  "sv": [
+   "Republiken Armenien"
+  ],
+  "th": [
+   "สาธารณรัฐอาร์มีเนีย",
+   "อาร์มีเนีย",
+   "อาร์เมเนีย",
+   "ฮายาสตาน",
+   "ฮายาสถาน"
+  ],
+  "tr": [
+   "Ermenistan Cumhuriyeti"
+  ],
+  "vi": [
+   "Ac-mê-ni",
+   "Acmênia",
+   "Cộng hòa Armenia",
+   "Ác-mê-ni",
+   "Ác-mê-ni-a",
+   "Ácmeni"
+  ],
+  "zh": [
+   "亚美尼亚",
+   "亚美尼亚共和国",
+   "亞美尼亞共和國",
+   "阿美尼亞"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "أرمني",
+   "أرمنية",
+   "أرمنيون"
+  ],
+  "bn": [
+   "আর্মেনীয়"
+  ],
+  "ca": [
+   "amenis",
+   "armeni",
+   "armènia",
+   "armènies"
+  ],
+  "cs": [
+   "Arménec",
+   "Arménka"
+  ],
+  "da": [
+   "armenier"
+  ],
+  "de": [
+   "Armenier",
+   "Armenierin",
+   "Armenierinnen"
+  ],
+  "en": [
+   "Armenian"
+  ],
+  "fr": [
+   "Arménien",
+   "Arménienne",
+   "Arméniens"
+  ],
+  "ga": [
+   "Airméanach"
+  ],
+  "he": [
+   "ארמני",
+   "ארמנית"
+  ],
+  "hu": [
+   "örmény"
+  ],
+  "it": [
+   "armena",
+   "armene",
+   "armeni",
+   "armeno"
+  ],
+  "pt": [
+   "armênio"
+  ],
+  "ro": [
+   "armean",
+   "armeancă",
+   "armeni"
+  ],
+  "ru": [
+   "армяне",
+   "армянин",
+   "армянка"
+  ],
+  "sl": [
+   "Armenec",
+   "Armenka",
+   "Armenke",
+   "Armenki"
+  ],
+  "uk": [
+   "вірмени",
+   "вірменин",
+   "вірменка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Jerewan"
+  ],
+  "am": [
+   "ዬሬቫን"
+  ],
+  "ar": [
+   "يريفان"
+  ],
+  "az": [
+   "İrəvan"
+  ],
+  "be": [
+   "Ерэван"
+  ],
+  "bg": [
+   "Ереван"
+  ],
+  "bn": [
+   "ইয়েরেভান"
+  ],
+  "bo": [
+   "ཡེ་རེ་ཝན།"
+  ],
+  "bs": [
+   "Jerevan"
+  ],
+  "ca": [
+   "Yerevan"
+  ],
+  "ckb": [
+   "یەریڤان"
+  ],
+  "cs": [
+   "Jerevan"
+  ],
+  "cy": [
+   "Yerevan"
+  ],
+  "da": [
+   "Jerevan"
+  ],
+  "de": [
+   "Jerewan"
+  ],
+  "el": [
+   "Γερεβάν"
+  ],
+  "en": [
+   "Yerevan"
+  ],
+  "eo": [
+   "Erevano"
+  ],
+  "es": [
+   "Ereván"
+  ],
+  "et": [
+   "Jerevan"
+  ],
+  "eu": [
+   "Erevan"
+  ],
+  "fa": [
+   "ایروان"
+  ],
+  "fi": [
+   "Jerevan"
+  ],
+  "fo": [
+   "Jerevan"
+  ],
+  "fr": [
+   "Erevan"
+  ],
+  "ga": [
+   "Eireaván"
+  ],
+  "gl": [
+   "Iereván"
+  ],
+  "gu": [
+   "યેરેવન"
+  ],
+  "ha": [
+   "Yerevan"
+  ],
+  "he": [
+   "ירוואן"
+  ],
+  "hi": [
+   "येरेवान"
+  ],
+  "hr": [
+   "Erevan"
+  ],
+  "ht": [
+   "Erevàn"
+  ],
+  "hu": [
+   "Jereván"
+  ],
+  "hy": [
+   "Երևան"
+  ],
+  "id": [
+   "Yerevan"
+  ],
+  "is": [
+   "Jerevan"
+  ],
+  "it": [
+   "Erevan"
+  ],
+  "ja": [
+   "イェレヴァン"
+  ],
+  "ka": [
+   "ერევანი"
+  ],
+  "kk": [
+   "Ереван"
+  ],
+  "km": [
+   "យេរេវ៉ាន"
+  ],
+  "kn": [
+   "ಯೆರೆವಾನ್"
+  ],
+  "ko": [
+   "예레반"
+  ],
+  "ku": [
+   "Êrîvan"
+  ],
+  "ky": [
+   "Ереван"
+  ],
+  "lb": [
+   "Eriwan"
+  ],
+  "lt": [
+   "Jerevanas"
+  ],
+  "lv": [
+   "Erevāna"
+  ],
+  "mg": [
+   "Yerevan"
+  ],
+  "mi": [
+   "Yerevan"
+  ],
+  "mk": [
+   "Ереван"
+  ],
+  "ml": [
+   "യെറിവാൻ"
+  ],
+  "mn": [
+   "Ереван"
+  ],
+  "mr": [
+   "येरेव्हान"
+  ],
+  "ms": [
+   "Yerevan"
+  ],
+  "mt": [
+   "Yerevan"
+  ],
+  "my": [
+   "ယေရေဗန်"
+  ],
+  "nb": [
+   "Jerevan"
+  ],
+  "ne": [
+   "येरवान प्रान्त"
+  ],
+  "nl": [
+   "Jerevan"
+  ],
+  "pa": [
+   "ਯੇਰਵਾਨ"
+  ],
+  "pl": [
+   "Erywań"
+  ],
+  "pt": [
+   "Erevan",
+   "Erevã"
+  ],
+  "qu": [
+   "Yiriwan"
+  ],
+  "ro": [
+   "Erevan"
+  ],
+  "ru": [
+   "Ереван"
+  ],
+  "rw": [
+   "Yerevan"
+  ],
+  "sd": [
+   "يريوان"
+  ],
+  "si": [
+   "යේරවාන්"
+  ],
+  "sk": [
+   "Jerevan"
+  ],
+  "sl": [
+   "Erevan"
+  ],
+  "sn": [
+   "Yerevan"
+  ],
+  "sq": [
+   "Jerevani"
+  ],
+  "sr": [
+   "Јереван"
+  ],
+  "sv": [
+   "Jerevan"
+  ],
+  "sw": [
+   "Yerevan"
+  ],
+  "ta": [
+   "யெரெவான்"
+  ],
+  "te": [
+   "యెరెవాన్"
+  ],
+  "tg": [
+   "Ереван"
+  ],
+  "th": [
+   "เยเรวาน"
+  ],
+  "tk": [
+   "Ýerewan"
+  ],
+  "tl": [
+   "Yerevan"
+  ],
+  "to": [
+   "ʻIelevāni"
+  ],
+  "tr": [
+   "Erivan"
+  ],
+  "tt": [
+   "Ереван"
+  ],
+  "ug": [
+   "يېرېۋان"
+  ],
+  "uk": [
+   "Єреван"
+  ],
+  "ur": [
+   "یریوان"
+  ],
+  "uz": [
+   "Yerevan"
+  ],
+  "vi": [
+   "Yerevan"
+  ],
+  "yo": [
+   "Yerevan"
+  ],
+  "zh": [
+   "埃里温",
+   "葉里溫"
+  ],
+  "zu": [
+   "i-Yerevan"
+  ]
+ },
+ "region": {
+  "af": [
+   "Jerewan"
+  ],
+  "am": [
+   "ዬሬቫን"
+  ],
+  "ar": [
+   "محافظة آراغاتسوتن",
+   "محافظة آرماوير",
+   "محافظة أرارات",
+   "محافظة تاووش",
+   "محافظة سيونيك",
+   "محافظة شيراك",
+   "محافظة كغاركونيك",
+   "محافظة كوتايك",
+   "محافظة لوري",
+   "محافظة وايوتس تسور",
+   "يريفان"
+  ],
+  "az": [
+   "Araqatsotn mərzi",
+   "Ararat mərzi",
+   "Armavir mərzi",
+   "Geğarkunik mərzi",
+   "Kotayk mərzi",
+   "Loru mərzi",
+   "Sünik mərzi",
+   "Tavuş mərzi",
+   "Vayots dzor mərzi",
+   "İrəvan",
+   "Şirak mərzi"
+  ],
+  "be": [
+   "Ерэван",
+   "Марз Арагацотн",
+   "Марз Арарат",
+   "Марз Армавір",
+   "Марз Ваёц-Дзор",
+   "Марз Гегаркунік",
+   "Марз Катайк",
+   "Марз Лары",
+   "Марз Сюнік",
+   "Марз Тавуш",
+   "Марз Шырак"
+  ],
+  "bg": [
+   "Арагацотн",
+   "Арарат",
+   "Армавир",
+   "Вайоц Дзор",
+   "Гегаркуник",
+   "Ереван",
+   "Котайк",
+   "Лори",
+   "Сюник",
+   "Тавуш",
+   "Ширак"
+  ],
+  "bn": [
+   "আরমাভির অঞ্চল",
+   "আরারাত প্রদেশ",
+   "আরাাগাটসন অঞ্চল",
+   "ইয়েরেভান",
+   "কোতায়েক অঞ্চল",
+   "গেঘারকুনিক প্রদেশ",
+   "তাবুশ অঞ্চল",
+   "ভায়োত জুর অঞ্চল",
+   "লরি অঞ্চল",
+   "শিরাক অঞ্চল",
+   "সায়ুনিক প্রদেশ"
+  ],
+  "bo": [
+   "ཡེ་རེ་ཝན།"
+  ],
+  "bs": [
+   "Aragacotn",
+   "Ararat",
+   "Armavir",
+   "Geharkunik",
+   "Jerevan",
+   "Kotajk",
+   "Lori",
+   "Sjunik",
+   "Tavuš",
+   "Vajots Dzor",
+   "Širak"
+  ],
+  "ca": [
+   "Ararat",
+   "Armavir",
+   "Lorí",
+   "Província d'Aragadzotn",
+   "Província de Siunik",
+   "Tavuix",
+   "Vaiots Dzor",
+   "Xirak",
+   "Yerevan",
+   "província de Guegharkunik",
+   "província de Kotaik"
+  ],
+  "ckb": [
+   "پارێزگای ئارارات",
+   "پارێزگای ئاراگاتسۆن",
+   "پارێزگای ئارماڤیر",
+   "پارێزگای تاڤوش",
+   "پارێزگای سیونیک",
+   "پارێزگای شیراک",
+   "پارێزگای لۆری",
+   "پارێزگای ڤایۆتس دزۆر",
+   "پارێزگای کۆتایک",
+   "پارێزگای گێغارکونیک",
+   "یەریڤان"
+  ],
+  "cs": [
+   "Aragacotn",
+   "Ararat",
+   "Armavir",
+   "Gegharkunik",
+   "Jerevan",
+   "Kotajk",
+   "Lorri",
+   "Sjunik",
+   "Tavuš",
+   "Vajoc Dzor",
+   "Širak"
+  ],
+  "cy": [
+   "Gegharkunik",
+   "Syunik",
+   "Talaith Ararat",
+   "Vayots Dzor",
+   "Yerevan"
+  ],
+  "da": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Gegharkunik",
+   "Jerevan",
+   "Kotajk",
+   "Lori",
+   "Siunik",
+   "Sjirak",
+   "Tavush",
+   "Vajots Dzor"
+  ],
+  "de": [
+   "Aragazotn",
+   "Armawir",
+   "Gegharkunik",
+   "Jerewan",
+   "Lori",
+   "Region Ararat",
+   "Region Kotajk",
+   "Schirak",
+   "Sjunik",
+   "Tawusch",
+   "Wajoz Dsor"
+  ],
+  "el": [
+   "Αραγκατσότν",
+   "Αρμαβίρ",
+   "Βαγιότς Ντζορ",
+   "Γερεβάν",
+   "Γκεγκαρκουνίκ",
+   "Επαρχία Αραράτ",
+   "Κοτάικ",
+   "Λορί",
+   "Σιουνίκ",
+   "Σιράκ",
+   "Ταβούς"
+  ],
+  "en": [
+   "Aragatsotn Province",
+   "Ararat Province",
+   "Armavir Province",
+   "Gegharkunik Province",
+   "Kotayk Province",
+   "Lori Province",
+   "Shirak Province",
+   "Syunik Province",
+   "Tavush Province",
+   "Vayots Dzor Province",
+   "Yerevan"
+  ],
+  "eo": [
+   "Aragacotno",
+   "Ararato",
+   "Armaviro",
+   "Erevano",
+   "Gegharkunik",
+   "Kotajko",
+   "Lori",
+   "Sjuniko",
+   "Tavuŝo",
+   "Vajoco-Dzoro",
+   "Ŝirako"
+  ],
+  "es": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Ereván",
+   "Geghark'unik'",
+   "Kotayk'",
+   "Lorri",
+   "Shirak",
+   "Syunik'",
+   "Tavush",
+   "Vayots' Dzor"
+  ],
+  "et": [
+   "Aragatsotni maakond",
+   "Ararati maakond",
+   "Armaviri maakond",
+   "Gegharkhunikhi maakond",
+   "Jerevan",
+   "Kotajkhi maakond",
+   "Lori maakond",
+   "Sjunikhi maakond",
+   "Tavuši maakond",
+   "Vajotsh Dzori maakond",
+   "Širaki maakond"
+  ],
+  "eu": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Erevan",
+   "Gegharkunik",
+   "Kotaik",
+   "Lori",
+   "Siunik",
+   "Tavux",
+   "Vajots Dzor",
+   "Xirak"
+  ],
+  "fa": [
+   "استان آرارات",
+   "استان آراگاتسوتن",
+   "استان آرماویر",
+   "استان تاووش",
+   "استان سیونیک",
+   "استان شیراک",
+   "استان لوری",
+   "استان وایوتس‌جور",
+   "استان کوتایک",
+   "ایروان",
+   "منطقه دریاچه سوان"
+  ],
+  "fi": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Geghark'unik'",
+   "Jerevan",
+   "Kotajk'",
+   "Lorri",
+   "Sjunik'",
+   "Tavuš",
+   "Vajots' Dzor",
+   "Širak"
+  ],
+  "fo": [
+   "Jerevan"
+  ],
+  "fr": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Erevan",
+   "Gegharkunik",
+   "Kotayk",
+   "Lorri",
+   "Shirak",
+   "Syunik",
+   "Tavush",
+   "Vayots Dzor"
+  ],
+  "ga": [
+   "Eireaván"
+  ],
+  "gl": [
+   "Iereván",
+   "Provincia de Aragatsotn",
+   "Provincia de Ararat",
+   "Provincia de Armavir",
+   "Provincia de Gegharkunik",
+   "Provincia de Kotayk",
+   "Provincia de Lorri",
+   "Provincia de Shirak",
+   "Provincia de Syunik",
+   "Provincia de Tavush",
+   "Provincia de Vayots Dzor"
+  ],
+  "gu": [
+   "અરરાટ પ્રાંત",
+   "અર્માવિર પ્રદેશ",
+   "એરાગાટ્સોટન પ્રદેશ",
+   "કોટાક પ્રાંત",
+   "ગેઘરક્યુનિક પ્રાંત",
+   "તાવુશ પ્રદેશ",
+   "યેરેવન",
+   "લોરી પ્રદેશ",
+   "વેયોઝ ડીઝોર પ્રદેશ",
+   "શિરક પ્રદેશ",
+   "સ્યુનિક પ્રાંત"
+  ],
+  "ha": [
+   "Yerevan"
+  ],
+  "he": [
+   "אראגצוטן",
+   "ירוואן",
+   "מחוז ארמוויר",
+   "מחוז אררט",
+   "מחוז גגהרקוניק",
+   "מחוז קוטאיק",
+   "סיוניק"
+  ],
+  "hi": [
+   "अरागत्सोत्न",
+   "अरारत प्रांत",
+   "अर्मावीर प्रांत",
+   "कोटायक प्रांत",
+   "गेघार्कुनिक प्रांत",
+   "तावूश",
+   "येरेवान",
+   "लोरी प्रांत",
+   "वायोत्स द्ज़ोर",
+   "शिराक प्रांत",
+   "स्युनिक प्रांत"
+  ],
+  "hr": [
+   "Aragacotn",
+   "Ararat",
+   "Armavir",
+   "Erevan",
+   "Gegharkunik",
+   "Kotajk",
+   "Lori",
+   "Sjunik",
+   "Tavuš",
+   "Vajots Dzor",
+   "Širak"
+  ],
+  "ht": [
+   "Erevàn"
+  ],
+  "hu": [
+   "Aragacotn tartomány",
+   "Ararat tartomány",
+   "Armavir tartomány",
+   "Gegarkunik tartomány",
+   "Jereván",
+   "Kotajk tartomány",
+   "Lori tartomány",
+   "Sirak tartomány",
+   "Szjunik tartomány",
+   "Tavus tartomány",
+   "Vajoc Dzor tartomány"
+  ],
+  "hy": [
+   "Արագածոտնի մարզ",
+   "Արարատի մարզ",
+   "Արմավիրի մարզ",
+   "Գեղարքունիքի մարզ",
+   "Երևան",
+   "Լոռի",
+   "Կոտայքի մարզ",
+   "Շիրակի մարզ",
+   "Սյունիքի մարզ",
+   "Վայոց ձորի մարզ",
+   "Տավուշի մարզ"
+  ],
+  "id": [
+   "Aragatsotn",
+   "Armavir",
+   "Kotayk",
+   "Lori",
+   "Provinsi Ararat",
+   "Provinsi Gegharkunik",
+   "Provinsi Tavush",
+   "Provinsi Vayots Dzor",
+   "Shirak",
+   "Syunik",
+   "Yerevan"
+  ],
+  "is": [
+   "Jerevan"
+  ],
+  "it": [
+   "Erevan",
+   "provincia di Aragaçotn",
+   "provincia di Ararat",
+   "provincia di Armavir",
+   "provincia di Geġark’ownik’",
+   "provincia di Kotayk'",
+   "provincia di Loṙi",
+   "provincia di Syunik",
+   "provincia di Tavowš",
+   "provincia di Vayoc’ Jor",
+   "provincia di Širak"
+  ],
+  "ja": [
+   "アラガツォトゥン地方",
+   "アララト地方",
+   "アルマヴィル地方",
+   "イェレヴァン",
+   "ゲガルクニク地方",
+   "コタイク地方",
+   "シュニク地方",
+   "シラク地方",
+   "タヴシュ地方",
+   "ロリ地方",
+   "ヴァヨツ・ゾル地方"
+  ],
+  "ka": [
+   "არაგაწოტნის პროვინცია",
+   "არარატის პროვინცია",
+   "არმავირის პროვინცია",
+   "გეღარქუნიქის პროვინცია",
+   "ერევანი",
+   "ვაიოცძორის პროვინცია",
+   "კოტაიქის პროვინცია",
+   "ლორეს პროვინცია",
+   "სიუნიქის პროვინცია",
+   "ტავუშის პროვინცია",
+   "შირაკის პროვინცია"
+  ],
+  "kk": [
+   "Ереван",
+   "Сюник облысы"
+  ],
+  "km": [
+   "យេរេវ៉ាន"
+  ],
+  "kn": [
+   "ಅರಗತ್ಸೊಟ್ನ್ ಪ್ರದೇಶ",
+   "ಅರರಾತ್ ಪ್ರಾಂತ್ಯ",
+   "ಆರ್ಮವೀ್ ಪ್ರದೇಶ",
+   "ಕೋಟ್ಯಾಕ್ ಪ್ರದೇಶ",
+   "ಜಿಘಾರ್ಕುನಿಕ್ ಪ್ರಾಂತ್ಯ",
+   "ತವಷ್ ಪ್ರದೇಶ",
+   "ಯೆರೆವಾನ್",
+   "ಲೋರಿ ಪ್ರದೇಶ",
+   "ವಾಯೋಟ್ಸ್ ಡಿಜೋರ್ ಪ್ರದೇಶ",
+   "ಶಿರಾಕ್ ಪ್ರದೇಶ",
+   "ಸೈನಿಕ್ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "게가르쿠니크주",
+   "로리주",
+   "바요츠조르주",
+   "슈니크주",
+   "시라크주",
+   "아라가초튼주",
+   "아라라트주",
+   "아르마비르주",
+   "예레반",
+   "코타이크주",
+   "타부시주"
+  ],
+  "ku": [
+   "Aragatson",
+   "Armawîr",
+   "Gêxarkûnîk",
+   "Kotayk",
+   "Lorî",
+   "Parêzgeha Ararat",
+   "Sûnîk",
+   "Tavûş",
+   "Vayots Dzor",
+   "Êrîvan",
+   "Şîrak"
+  ],
+  "ky": [
+   "Ереван"
+  ],
+  "lb": [
+   "Eriwan",
+   "Provënz Tawusch"
+  ],
+  "lt": [
+   "Aragacotno sritis",
+   "Ararato sritis",
+   "Armaviro sritis",
+   "Gegarkuniko sritis",
+   "Jerevanas",
+   "Kotaiko sritis",
+   "Lorio sritis",
+   "Siuniko sritis",
+   "Tavušo sritis",
+   "Vajocdzoro sritis",
+   "Širako sritis"
+  ],
+  "lv": [
+   "Aragacotnas marze",
+   "Ararata marze",
+   "Armaviras marze",
+   "Erevāna",
+   "Geharkunikas marze",
+   "Kotajkas marze",
+   "Loru marze",
+   "Sjunikas marze",
+   "Tavušas marze",
+   "Vajocdzoras marze",
+   "Širakas marze"
+  ],
+  "mg": [
+   "Yerevan"
+  ],
+  "mi": [
+   "Yerevan"
+  ],
+  "mk": [
+   "Арагацотн",
+   "Арарат",
+   "Армавир",
+   "Вајоц Ѕор",
+   "Гехаркуник",
+   "Ереван",
+   "Котајк",
+   "Лори",
+   "Сјуник",
+   "Тавуш",
+   "Ширак"
+  ],
+  "ml": [
+   "അരഗത്സോട്ൻ പ്രവിശ്യ",
+   "അരാരത്ത് പ്രവിശ്യ",
+   "അർമാവിർ പ്രവിശ്യ",
+   "കോട്ടയ്ക് പ്രവിശ്യ",
+   "ഗെഘാർകുനിക്",
+   "താവുഷ് പ്രവിശ്യ",
+   "യെറിവാൻ",
+   "ലോറി പ്രവിശ്യ",
+   "വയോത്സ് ഡ്സോർ പ്രവിശ്യ",
+   "ഷിറാക്ക് പ്രവിശ്യ",
+   "സ്യൂനിക് പ്രവിശ്യ"
+  ],
+  "mn": [
+   "Арагацотн аймаг",
+   "Арарат аймаг",
+   "Армавир аймаг",
+   "Вайоцзор аймаг",
+   "Гехаркуник аймаг",
+   "Ереван",
+   "Котайк аймаг",
+   "Лори аймаг",
+   "Сюник аймаг",
+   "Тавуш аймаг",
+   "Ширак аймаг"
+  ],
+  "mr": [
+   "अरारत प्रांत",
+   "अर्मावीर प्रदेश",
+   "अॅरामासॉटन प्रदेश",
+   "कोतक प्रदेश",
+   "गेघरक्युनिक प्रांत",
+   "तावश प्रदेश",
+   "येरेव्हान",
+   "लोरी प्रदेश",
+   "वायोट्स डोजोर प्रदेश",
+   "शिरक प्रदेश",
+   "स्युनिक प्रांत"
+  ],
+  "ms": [
+   "Gegharkunik",
+   "Kotayk",
+   "Lorri",
+   "Shirak",
+   "Wilayah Aragatsotn",
+   "Wilayah Ararat",
+   "Wilayah Armavir",
+   "Wilayah Syunik",
+   "Wilayah Tavush",
+   "Wilayah Vayots Dzor",
+   "Yerevan"
+  ],
+  "mt": [
+   "Yerevan"
+  ],
+  "my": [
+   "ယေရေဗန်"
+  ],
+  "nb": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Gegharkunik",
+   "Jerevan",
+   "Kotajk",
+   "Lori",
+   "Sjirak",
+   "Syunik",
+   "Tavusj",
+   "Vajots Dzor"
+  ],
+  "ne": [
+   "अरागत्सोत्न प्रान्त",
+   "अरारत प्रान्त",
+   "अर्मावीर प्रान्त",
+   "कोटायक प्रान्त",
+   "गेघार्कुनिक प्रान्त",
+   "तावूश प्रान्त",
+   "येरवान प्रान्त",
+   "लोरी प्रान्त",
+   "वायोत्स द्ज़ोर प्रान्त",
+   "शिराक प्रान्त",
+   "स्युनिक प्रान्त"
+  ],
+  "nl": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Gegharkoenik",
+   "Jerevan",
+   "Kotayk",
+   "Lori",
+   "Sjirak",
+   "Sjoenik",
+   "Tavoesj",
+   "Vayots Dzor"
+  ],
+  "pa": [
+   "ਅਰਮਾਵੀਰ ਸੂਬਾ",
+   "ਅਰਾਗਤਸੋਤਨ",
+   "ਕੋਟਾਇਕ",
+   "ਤਵੂਸ਼",
+   "ਯੇਰਵਾਨ",
+   "ਲੋਰੀ ਪ੍ਰਾਂਤ",
+   "ਵਾਇਓਤ ਜੋਰ ਸੂਬਾ",
+   "ਸ਼ਿਰਾਕ"
+  ],
+  "pl": [
+   "Erywań",
+   "Prowincja Aragacotn",
+   "Prowincja Ararat",
+   "Prowincja Armawir",
+   "Prowincja Gegharkunik",
+   "Prowincja Kotajk",
+   "Prowincja Lori",
+   "Prowincja Sjunik",
+   "Prowincja Szirak",
+   "Prowincja Tawusz",
+   "Prowincja Wajoc Dzor"
+  ],
+  "ps": [
+   "آرماویر"
+  ],
+  "pt": [
+   "Aragatsotn",
+   "Ararate",
+   "Armavir",
+   "Erevan",
+   "Erevã",
+   "Gegharkunik",
+   "Kotayk",
+   "Lorri",
+   "Shirak",
+   "Syunik",
+   "Tavush",
+   "Vayots Dzor"
+  ],
+  "qu": [
+   "Yiriwan"
+  ],
+  "ro": [
+   "Erevan",
+   "provincia Aragațotn",
+   "provincia Ararat",
+   "provincia Armavir",
+   "provincia Geharkunik",
+   "provincia Kotaik",
+   "provincia Lori",
+   "provincia Siunik",
+   "provincia Tavuș",
+   "provincia Vaioț Dzor",
+   "provincia Șirak"
+  ],
+  "ru": [
+   "Арагацотнская область",
+   "Араратская область",
+   "Армавирская область",
+   "Вайоцдзорская область",
+   "Гегаркуникская область",
+   "Ереван",
+   "Котайкская область",
+   "Лорийская область",
+   "Сюникская область",
+   "Тавушская область",
+   "Ширакская область"
+  ],
+  "rw": [
+   "Yerevan"
+  ],
+  "sd": [
+   "يريوان"
+  ],
+  "si": [
+   "අරගට්සොට්න් කලාපය",
+   "අරරට් පළාත",
+   "අර්මවිර් කලාපය",
+   "කොටයික් කලාපය",
+   "ගෙග්හාකුනික් පළාත",
+   "ටවුෂ් කලාපය",
+   "යේරවාන්",
+   "ලොරි කලාපය",
+   "වයෝට්ස් ඩිසොර් කලාපය",
+   "ශිරක් කලාපය",
+   "සයුනික් පළාත"
+  ],
+  "sk": [
+   "Jerevan"
+  ],
+  "sl": [
+   "Erevan",
+   "Pokrajina Ararat",
+   "Pokrajina Armavir",
+   "Pokrajina Sjunik"
+  ],
+  "sn": [
+   "Yerevan"
+  ],
+  "sq": [
+   "Jerevani"
+  ],
+  "sr": [
+   "Јереван",
+   "Арагацотн",
+   "Арарат",
+   "Армавир",
+   "Вајоц Џор",
+   "Гехаркуник",
+   "Котајк",
+   "Лори",
+   "Сјуник",
+   "Тавуш",
+   "Ширак"
+  ],
+  "sv": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Gegharkunik",
+   "Jerevan",
+   "Kotajk",
+   "Lori",
+   "Siunik",
+   "Sjirak",
+   "Tavusj",
+   "Vajots dzor"
+  ],
+  "sw": [
+   "Yerevan"
+  ],
+  "ta": [
+   "அராரட் மாகாணம்",
+   "அரைக்காட்சோடன் பகுதி",
+   "அர்மவீர் பகுதி",
+   "கேகார்குனிக் மாகாணம்",
+   "கொடய்க் பகுதி",
+   "சுயூனிக் மாகாணம்",
+   "தாவுஸ் பகுதி",
+   "யெரெவான்",
+   "லோரி மாகாணம்",
+   "வயோட்ஸ் டஸ்வ்ர் பகுதி",
+   "ஷிர்க் பகுதி"
+  ],
+  "te": [
+   "ఆరాగాట్సోటిన్ ప్రాంతం",
+   "ఆరారాట్ ప్రావిన్స్",
+   "ఆర్మవీర్ ప్రాంతం",
+   "కోటేక్",
+   "గెగార్కునిక్ ప్రావిన్స్",
+   "టావుష్ ప్రాంతం",
+   "యెరెవాన్",
+   "లోరి ప్రాంతం",
+   "వాయోట్స్ డిజోర్ ప్రాంతం",
+   "షిరాక్ ప్రాంతం",
+   "సైయూనిక్ ప్రావిన్స్"
+  ],
+  "tg": [
+   "Ереван"
+  ],
+  "th": [
+   "จังหวัดกอตัยค์",
+   "จังหวัดชีรัก",
+   "จังหวัดซียูนิค",
+   "จังหวัดตาวุช",
+   "จังหวัดลอรี",
+   "จังหวัดวายอทส์ซอร์",
+   "จังหวัดอารากัตซอเติน",
+   "จังหวัดอารารัต",
+   "จังหวัดอาร์มาวีร์",
+   "จังหวัดแกฆาร์คูนิค",
+   "เยเรวาน"
+  ],
+  "tk": [
+   "Ýerewan"
+  ],
+  "tl": [
+   "Lalawigan ng Aragatsotn",
+   "Lalawigan ng Ararat",
+   "Lalawigan ng Armavir",
+   "Lalawigan ng Gegharkunik",
+   "Lalawigan ng Kotayk",
+   "Lalawigan ng Lori",
+   "Lalawigan ng Shirak",
+   "Lalawigan ng Syunik",
+   "Lalawigan ng Tavush",
+   "Lalawigan ng Vayots Dzor",
+   "Yerevan"
+  ],
+  "to": [
+   "ʻIelevāni"
+  ],
+  "tr": [
+   "Alagöz",
+   "Develi",
+   "Erivan",
+   "Geğarkunik",
+   "Konakkıran",
+   "Kurdukulu",
+   "Lori",
+   "Sönük",
+   "Tavuş",
+   "Vayots Vadisi",
+   "Yelkovan"
+  ],
+  "tt": [
+   "Арарат төбәге",
+   "Ереван",
+   "Лори өлкәсе"
+  ],
+  "ug": [
+   "يېرېۋان"
+  ],
+  "uk": [
+   "Єреван",
+   "Арагацотн",
+   "Арарат",
+   "Армавір",
+   "Вайоц-Дзор",
+   "Гегаркунік",
+   "Котайк",
+   "Лорі",
+   "Сюнік",
+   "Тавуш",
+   "Ширак"
+  ],
+  "ur": [
+   "آرامویر صوبہ",
+   "آراگاتسوتن صوبہ",
+   "ارارات صوبہ",
+   "تاووش صوبہ",
+   "سیونیک صوبہ",
+   "شیراک صوبہ",
+   "لوری صوبہ",
+   "وایوتس جور صوبہ",
+   "کوتایک صوبہ",
+   "گیغارکونیک صوبہ",
+   "یریوان"
+  ],
+  "uz": [
+   "Andoza:Armavir viloyati",
+   "Lori viloyati",
+   "Shirak Viloyati",
+   "Tavush viloyati",
+   "Yerevan"
+  ],
+  "vi": [
+   "Aragatsotn",
+   "Ararat",
+   "Armavir",
+   "Gegharkunik",
+   "Kotayk",
+   "Lori",
+   "Shirak",
+   "Syunik",
+   "Tavush",
+   "Vayots Dzor",
+   "Yerevan"
+  ],
+  "yo": [
+   "Yerevan"
+  ],
+  "zh": [
+   "亚拉腊州",
+   "亞拉臘州",
+   "休尼克州",
+   "埃里温",
+   "塔武什州",
+   "希拉克州",
+   "格加尔库尼克州",
+   "格加爾庫尼克州",
+   "洛里州",
+   "瓦約茨佐爾州",
+   "瓦约茨佐尔州",
+   "科泰克州",
+   "葉里溫",
+   "阿尔马维尔州",
+   "阿拉加措特恩州",
+   "阿爾馬維爾州"
+  ],
+  "zu": [
+   "i-Yerevan"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Gjoemri",
+   "Jerewan"
+  ],
+  "am": [
+   "ዬሬቫን"
+  ],
+  "ar": [
+   "آلاوردي",
+   "أبوفيان، أرارات",
+   "غيومري",
+   "هرازدان",
+   "وانادزور",
+   "يريفان"
+  ],
+  "az": [
+   "Allahverdi",
+   "Böyük Qarakilsə",
+   "Ellər",
+   "Gümrü",
+   "Hrazdan",
+   "İrəvan"
+  ],
+  "be": [
+   "Абавян",
+   "Алаверды",
+   "Ванадзор",
+   "Гюмры",
+   "Ерэван",
+   "Раздан"
+  ],
+  "bg": [
+   "Абовян",
+   "Алаверди",
+   "Ванадзор",
+   "Гюмри",
+   "Ереван",
+   "Раздан"
+  ],
+  "bn": [
+   "ইয়েরেভান",
+   "এবোভিয়ানবারেভ ভনস্ক",
+   "গিউম্রি",
+   "ভানাজোর",
+   "হ্রাজদান"
+  ],
+  "bo": [
+   "ཡེ་རེ་ཝན།"
+  ],
+  "bs": [
+   "Jerevan"
+  ],
+  "ca": [
+   "Abovian",
+   "Alaverdí",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "ckb": [
+   "ئابۆڤیان",
+   "ئالاڤێردی",
+   "ڤانادزۆر",
+   "گیومری",
+   "ھرازدان",
+   "یەریڤان"
+  ],
+  "cs": [
+   "Abovjan",
+   "Alaverdi",
+   "Gjumri",
+   "Hrazdan",
+   "Jerevan",
+   "Vanadzor"
+  ],
+  "cy": [
+   "Gyumri",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "da": [
+   "Abovyan",
+   "Gjumri",
+   "Hrazdan",
+   "Jerevan",
+   "Vanadzor"
+  ],
+  "de": [
+   "Abowjan",
+   "Alawerdi",
+   "Gjumri",
+   "Hrasdan",
+   "Jerewan",
+   "Wanadsor"
+  ],
+  "el": [
+   "Αλαβερντί",
+   "Αμποβιάν",
+   "Βανατζόρ",
+   "Γερεβάν",
+   "Γκιουμρί",
+   "Χραζντάν"
+  ],
+  "en": [
+   "Abovyan",
+   "Alaverdi",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "eo": [
+   "Abovjan",
+   "Alaverdo",
+   "Erevano",
+   "Gjumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "es": [
+   "Abovyan",
+   "Alaverdi",
+   "Ereván",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "et": [
+   "Abovjan",
+   "Alaverdi",
+   "Gjumri",
+   "Hrazdan",
+   "Jerevan",
+   "Vanadzor"
+  ],
+  "eu": [
+   "Abovian",
+   "Erevan",
+   "Giumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "fa": [
+   "آبوویان",
+   "آلاوردی",
+   "ایروان",
+   "هرازدان",
+   "وانادزور",
+   "گیومری"
+  ],
+  "fi": [
+   "Abovjan",
+   "Alaverdi",
+   "Gjumri",
+   "Hrazdan",
+   "Jerevan",
+   "Vanadzor"
+  ],
+  "fo": [
+   "Jerevan"
+  ],
+  "fr": [
+   "Abovyan",
+   "Alaverdi",
+   "Erevan",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "ga": [
+   "Eireaván",
+   "Gyumri"
+  ],
+  "gl": [
+   "Abovian",
+   "Alaverdi",
+   "Iereván"
+  ],
+  "gu": [
+   "અબોવેનબરેવ વોનક",
+   "ગ્યુમરી",
+   "યેરેવન",
+   "વાનાદઝોર",
+   "હરાઝદાન"
+  ],
+  "ha": [
+   "Yerevan"
+  ],
+  "he": [
+   "אלאוורדי",
+   "גיומרי",
+   "הרזדאן",
+   "ונדזור",
+   "ירוואן"
+  ],
+  "hi": [
+   "अबवानबारेव वॉनक",
+   "अलावर्दी",
+   "ग्यूमरी",
+   "येरेवान",
+   "राज़दान",
+   "वनादजोर"
+  ],
+  "hr": [
+   "Abovjan",
+   "Erevan",
+   "Gjumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "ht": [
+   "Erevàn"
+  ],
+  "hu": [
+   "Gjumri",
+   "Hrazdan",
+   "Jereván",
+   "Vanadzor"
+  ],
+  "hy": [
+   "Աբովյան",
+   "Ալավերդի",
+   "Գյումրի",
+   "Երևան",
+   "Հրազդան",
+   "Վանաձոր"
+  ],
+  "id": [
+   "Abovyan",
+   "Alaverdi",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "is": [
+   "Jerevan"
+  ],
+  "it": [
+   "Abovyan",
+   "Alaverdi",
+   "Erevan",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "ja": [
+   "アボヴィアン",
+   "アラヴェルジ",
+   "イェレヴァン",
+   "ギュムリ",
+   "フラズダン",
+   "ヴァナゾル"
+  ],
+  "ka": [
+   "აბოვიანი",
+   "ალავერდი",
+   "გიუმრი",
+   "ერევანი",
+   "ვანაძორი",
+   "რაზდანი"
+  ],
+  "kk": [
+   "Абовян",
+   "Алаверди",
+   "Ванадзор",
+   "Гюмри",
+   "Ереван",
+   "Раздан"
+  ],
+  "km": [
+   "យេរេវ៉ាន"
+  ],
+  "kn": [
+   "ಅಬೊವ್ಯಾನ್ಬರೇವ್ ವೊಂಕ್",
+   "ಗ್ಯೂಮ್ರಿ",
+   "ಯೆರೆವಾನ್",
+   "ವನಾಡ್ಜೋರ್",
+   "ಹ್ರಜ್ದನ್"
+  ],
+  "ko": [
+   "귬리",
+   "바나조르",
+   "아보비안",
+   "알라베르디",
+   "예레반",
+   "흐라즈단"
+  ],
+  "ku": [
+   "Abovyan",
+   "Gyumrî",
+   "Hrazdan",
+   "Êrîvan"
+  ],
+  "ky": [
+   "Ереван",
+   "Ленинакан"
+  ],
+  "lb": [
+   "Eriwan",
+   "Wanadsor"
+  ],
+  "lt": [
+   "Abovianas",
+   "Alaverdi",
+   "Giumri",
+   "Hrazdanas",
+   "Jerevanas",
+   "Vanadzoras"
+  ],
+  "lv": [
+   "Abovjana",
+   "Erevāna",
+   "Gjumri",
+   "Hrazdana",
+   "Vanadzora"
+  ],
+  "mg": [
+   "Yerevan"
+  ],
+  "mi": [
+   "Yerevan"
+  ],
+  "mk": [
+   "Ѓумри",
+   "Ереван"
+  ],
+  "ml": [
+   "അബോവ്യാൻ",
+   "അലവെർഡി",
+   "ഗ്യൂമ്രി",
+   "യെറിവാൻ",
+   "വനാഡ്‌സോർ",
+   "ഹ്രസ്ദാൻ"
+  ],
+  "mn": [
+   "Ванадзор",
+   "Гюмри",
+   "Ереван",
+   "Раздан"
+  ],
+  "mr": [
+   "अबोवेनबरेव वॉनक",
+   "ग्युमरी",
+   "येरेव्हान",
+   "वनादझोर",
+   "हराझडॅन"
+  ],
+  "ms": [
+   "Abovyan",
+   "Alaverdi",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "mt": [
+   "Yerevan"
+  ],
+  "my": [
+   "ယေရေဗန်"
+  ],
+  "nb": [
+   "Abovyan",
+   "Alaverdi",
+   "Hrazdan",
+   "Jerevan",
+   "Kumajri",
+   "Vanadzor"
+  ],
+  "ne": [
+   "येरवान प्रान्त"
+  ],
+  "nl": [
+   "Abovyan",
+   "Alaverdi",
+   "Gjoemri",
+   "Hrazdan",
+   "Jerevan",
+   "Vanadzor"
+  ],
+  "pa": [
+   "ਗਯੁਮਰੀ",
+   "ਯੇਰਵਾਨ",
+   "ਵਨਾਦਜ਼ੋਰ",
+   "ਹਰਾਜਦਾਨ"
+  ],
+  "pl": [
+   "Abowian",
+   "Aławerdy",
+   "Erywań",
+   "Giumri",
+   "Hrazdan",
+   "Wanadzor"
+  ],
+  "ps": [
+   "آبوویان"
+  ],
+  "pt": [
+   "Abovyan",
+   "Alaverdi",
+   "Erevan",
+   "Erevã",
+   "Guiumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "qu": [
+   "Yiriwan"
+  ],
+  "ro": [
+   "Abovian",
+   "Alaverdi",
+   "Erevan",
+   "Ghiumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "ru": [
+   "Абовян",
+   "Алаверди",
+   "Ванадзор",
+   "Гюмри",
+   "Ереван",
+   "Раздан"
+  ],
+  "rw": [
+   "Yerevan"
+  ],
+  "sd": [
+   "يريوان"
+  ],
+  "si": [
+   "අබෝව් යාන් බරෙව් වොන්ක්",
+   "ග්යුම්රි",
+   "යේරවාන්",
+   "වනඩ්සොර්",
+   "හ්රාස්ඩන්"
+  ],
+  "sk": [
+   "Alaverdi",
+   "Jerevan"
+  ],
+  "sl": [
+   "Alaverdi",
+   "Erevan",
+   "Gjumri",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "sn": [
+   "Yerevan"
+  ],
+  "sq": [
+   "Jerevani",
+   "Vanadzor"
+  ],
+  "sr": [
+   "Јереван",
+   "Абовјан",
+   "Алаверди",
+   "Ванадзор",
+   "Гјумри",
+   "Храздан"
+  ],
+  "sv": [
+   "Abovjan",
+   "Alaverdi",
+   "Gjumri",
+   "Hrazdan",
+   "Jerevan",
+   "Vanadzor"
+  ],
+  "sw": [
+   "Abovyan",
+   "Alaverdi",
+   "Gyumri",
+   "Hrazdan",
+   "Yerevan"
+  ],
+  "ta": [
+   "அபாவ்யண்பரெவ் வொன்க்",
+   "ஆலாவெர்தி",
+   "ஜியூம்பிரி",
+   "யெரெவான்",
+   "வாநட்சோர்",
+   "ஹரஸ்டான்"
+  ],
+  "te": [
+   "అబోవియన్బరేవ్ వోన్క్",
+   "గ్యుమ్రి",
+   "యెరెవాన్",
+   "వనద్జోర్",
+   "హ్రాజ్దన్"
+  ],
+  "tg": [
+   "Ереван"
+  ],
+  "th": [
+   "กียุมรี",
+   "วานัดซอร์",
+   "เยเรวาน",
+   "เฮอรัซดัน"
+  ],
+  "tk": [
+   "Ýerewan"
+  ],
+  "tl": [
+   "Yerevan"
+  ],
+  "to": [
+   "ʻIelevāni"
+  ],
+  "tr": [
+   "Alaverdi",
+   "Eller",
+   "Erivan",
+   "Gümrü",
+   "Hrazdan",
+   "Vanadzor"
+  ],
+  "tt": [
+   "Алаверди каласы",
+   "Гөмре",
+   "Ереван"
+  ],
+  "ug": [
+   "يېرېۋان"
+  ],
+  "uk": [
+   "Єреван",
+   "Абовян",
+   "Алаверді",
+   "Ванадзор",
+   "Гюмрі",
+   "Раздан"
+  ],
+  "ur": [
+   "الاویردی، آرمینیا",
+   "اوویان",
+   "وانادزور",
+   "ہرازدان",
+   "یریوان"
+  ],
+  "uz": [
+   "Alaverdi, Armaniston",
+   "Gyumri",
+   "Razdan",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "vi": [
+   "Abovyan",
+   "Alaverdi",
+   "Gyumri",
+   "Hrazdan",
+   "Vanadzor",
+   "Yerevan"
+  ],
+  "yo": [
+   "Yerevan"
+  ],
+  "zh": [
+   "久姆里",
+   "埃里温",
+   "瓦納佐爾",
+   "瓦纳佐尔",
+   "葉里溫",
+   "赫拉兹丹",
+   "赫拉茲丹",
+   "阿博维扬",
+   "阿拉韋爾迪"
+  ],
+  "zu": [
+   "i-Yerevan"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "المحكمة الدستورية في أرمينيا",
+   "بنك أرمينيا المركزي",
+   "جمعية أرمينيا الوطنية",
+   "حكومة أرمينيا"
+  ],
+  "az": [
+   "Ermənistan Konstitusiya Məhkəməsi",
+   "Ermənistan Mərkəzi Bankı",
+   "Ermənistan Respublikasının Milli Məclisi"
+  ],
+  "be": [
+   "Нацыянальны Сход Арменіі",
+   "Цэнтральны банк Рэспублікі Арменія"
+  ],
+  "bs": [
+   "Centralna banka Ermenije"
+  ],
+  "ca": [
+   "Assemblea Nacional Armènia",
+   "Banc Central d'Armènia",
+   "Govern d'Armènia",
+   "Tribunal Constitucional d'Armènia"
+  ],
+  "ckb": [
+   "بانکی ناوەندیی ئەرمەنستان",
+   "حکومەتی ئەرمەنستان"
+  ],
+  "cy": [
+   "Cynulliad Cenedlaethol",
+   "Llywodraeth Armenia"
+  ],
+  "da": [
+   "Armeniens Nationalforsamling",
+   "Armeniens kabinet"
+  ],
+  "de": [
+   "Nationalversammlung",
+   "Regierung von Armenien",
+   "Zentralbank von Armenien"
+  ],
+  "el": [
+   "Εθνοσυνέλευση της Αρμενίας",
+   "Κεντρική Τράπεζα της Αρμενίας",
+   "Συνταγματικό Δικαστήριο της Αρμενίας"
+  ],
+  "en": [
+   "Central Bank of Armenia",
+   "Constitutional Court of Armenia",
+   "Government of Armenia",
+   "National Assembly of Armenia"
+  ],
+  "eo": [
+   "Centra Banko de Armenio",
+   "Nacia Asembleo de Respubliko Armenio",
+   "registaro de Armenio"
+  ],
+  "es": [
+   "Asamblea Nacional de Armenia",
+   "Banco Central de Armenia",
+   "Gobierno de Armenia",
+   "Tribunal Constitucional de Armenia"
+  ],
+  "et": [
+   "Rahvuskogu"
+  ],
+  "eu": [
+   "Armeniako Auzitegi Konstituzionala",
+   "Armeniako Banku Zentrala",
+   "Armeniako Biltzar Nazionala",
+   "Armeniako Gobernua"
+  ],
+  "fa": [
+   "بانک مرکزی ارمنستان",
+   "دادگاه قانون اساسی ارمنستان",
+   "دولت ارمنستان",
+   "مجلس ارمنستان"
+  ],
+  "fi": [
+   "Armenian kansalliskokous",
+   "Armenian keskuspankki"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Cour constitutionnelle de l'Arménie",
+   "banque centrale d'Arménie",
+   "gouvernement de l'Arménie"
+  ],
+  "ga": [
+   "Banc Ceannais na hAirméine",
+   "Comhthionól Náisiúnta na hAirméine",
+   "Rialtas na hAirméine"
+  ],
+  "gl": [
+   "Asemblea Nacional de Armenia",
+   "Goberno de Armenia",
+   "Tribunal Constitucional de Armenia"
+  ],
+  "he": [
+   "האספה הלאומית של ארמניה",
+   "הבנק המרכזי של ארמניה"
+  ],
+  "hr": [
+   "Narodna skupština Armenije"
+  ],
+  "hy": [
+   "Հայաստանի Ազգային ժողով",
+   "Հայաստանի Կառավարություն",
+   "Հայաստանի Սահմանադրական դատարան",
+   "Հայաստանի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Mahkamah Konstitusi Armenia",
+   "Majelis Nasional",
+   "Pemerintahan Armenia"
+  ],
+  "it": [
+   "Azgayin Zhoghov",
+   "Banca centrale dell'Armenia",
+   "Governo dell'Armenia"
+  ],
+  "ja": [
+   "アルメニア国民議会",
+   "アルメニア憲法裁判所",
+   "アルメニア政府"
+  ],
+  "ka": [
+   "სომხეთის ეროვნული კრება",
+   "სომხეთის საკონსტიტუციო სასამართლო",
+   "სომხეთის ცენტრალური ბანკი"
+  ],
+  "kk": [
+   "Армения Ұлттық жиналысы"
+  ],
+  "ko": [
+   "아르메니아 국민의회",
+   "아르메니아 중앙은행"
+  ],
+  "ku": [
+   "Parlamena Neteweyî ya Ermenistanê"
+  ],
+  "lt": [
+   "Armėnijos centrinis bankas"
+  ],
+  "lv": [
+   "Armēnijas Nacionālā asambleja"
+  ],
+  "mk": [
+   "Национално собрание на Ерменија",
+   "Уставен суд на Ерменија"
+  ],
+  "ms": [
+   "Pemerintah Armenia"
+  ],
+  "nb": [
+   "Armenias Nasjonalforsamling",
+   "Armenias sentralbank"
+  ],
+  "nl": [
+   "Grondwettelijk Hof van Armenië",
+   "Nationale Vergadering van Armenië"
+  ],
+  "pl": [
+   "Centralny Bank Armenii",
+   "Sąd Konstytucyjny (Armenia)",
+   "Zgromadzenie Narodowe"
+  ],
+  "pt": [
+   "Assembleia Nacional da Arménia",
+   "governo da Arménia"
+  ],
+  "ro": [
+   "Adunarea Națională a Armeniei",
+   "Banca Centrală a Armeniei"
+  ],
+  "ru": [
+   "Конституционный суд Армении",
+   "Национальное собрание Армении",
+   "Правительство Армении",
+   "Центральный банк Армении"
+  ],
+  "sk": [
+   "Centrálna banka Arménska"
+  ],
+  "sl": [
+   "Centralna banka Armenije",
+   "Narodna skupščina",
+   "Vlada Armenije"
+  ],
+  "sr": [
+   "Народна скупштина Јерменије",
+   "Уставни суд Јерменије",
+   "Централна банка Јерменије"
+  ],
+  "sv": [
+   "Armeniens centralbank",
+   "Armeniens nationalförsamling"
+  ],
+  "tl": [
+   "Pambansang Asembleya ng Armenya"
+  ],
+  "tr": [
+   "Ermenistan Anayasa Mahkemesi",
+   "Ermenistan Merkez Bankası",
+   "Ermenistan Parlamentosu"
+  ],
+  "tt": [
+   "Әрмәнстан конституция мәхкәмәсе",
+   "Әрмәнстан парламенты",
+   "Әрмәнстан хөкүмәте",
+   "Әрмәнстан үзәк банкы"
+  ],
+  "uk": [
+   "Конституційний суд Вірменії",
+   "Парламент Вірменії",
+   "Уряд Вірменії",
+   "Центральний банк Вірменії"
+  ],
+  "ur": [
+   "حکومت آرمینیا"
+  ],
+  "vi": [
+   "Quốc hội Armenia"
+  ],
+  "zh": [
+   "亚美尼亚政府",
+   "亞美尼亞中央銀行",
+   "亞美尼亞憲法法院",
+   "国民议会",
+   "國民議會"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Nikol Pashinyan",
+   "Wahagn Chatsjatoerjan"
+  ],
+  "ar": [
+   "فاهاجن خاتشاتوريان",
+   "نيكول باشينيان"
+  ],
+  "az": [
+   "Nikol Paşinyan",
+   "Vahaqn Xaçaturyan"
+  ],
+  "be": [
+   "Ваагн Гарнікавіч Хачатран",
+   "Нікол Пашыньян"
+  ],
+  "bg": [
+   "Вахагън Хачатурян",
+   "Никол Пашинян"
+  ],
+  "bn": [
+   "নিকোল পাশিনিয়ান"
+  ],
+  "ca": [
+   "Nikol Paixinian",
+   "Vahagn Khatxaturian"
+  ],
+  "ckb": [
+   "نیکۆڵ پاشینیان",
+   "ڤاھاگن خاچاتوریان"
+  ],
+  "cs": [
+   "Nikol Pašinjan",
+   "Vahagn Chačaturjan"
+  ],
+  "da": [
+   "Vahagn Khachaturyan"
+  ],
+  "de": [
+   "Nikol Paschinjan",
+   "Wahagn Chatschaturjan"
+  ],
+  "el": [
+   "Βαχάγκν Χατσατουριάν",
+   "Νικόλ Πασινιάν"
+  ],
+  "en": [
+   "Nikol Pashinyan",
+   "Vahagn Khachatryan"
+  ],
+  "eo": [
+   "Nikol Paŝinjan",
+   "Vahagn Ĥaĉaturjan"
+  ],
+  "es": [
+   "Nikol Pashinián",
+   "Vahagn Jachaturián"
+  ],
+  "et": [
+   "Nikol Pašinjan",
+   "Vahagn Hatšaturjan"
+  ],
+  "eu": [
+   "Nikol Paxinian",
+   "Vahagn Khatxaturian"
+  ],
+  "fa": [
+   "نیکول پاشینیان",
+   "واهاگن خاچاطوریان"
+  ],
+  "fi": [
+   "Nikol Pashinjan",
+   "Vahagn Hatšaturjan"
+  ],
+  "fr": [
+   "Nikol Pachinian",
+   "Vahagn Khatchatrian"
+  ],
+  "ga": [
+   "Nikol Pashinyan",
+   "Vahagn Khachatryan"
+  ],
+  "gl": [
+   "Nikol Pashinyan",
+   "Vahagn Khachaturyan"
+  ],
+  "he": [
+   "והאגן חאצ'טוריאן",
+   "ניקול פשיניאן"
+  ],
+  "hi": [
+   "निकोल पाशिन्यन"
+  ],
+  "hu": [
+   "Nikol Pasinján",
+   "Vahagn Hacsatrján"
+  ],
+  "hy": [
+   "Նիկոլ Փաշինյան",
+   "Վահագն Խաչատուրյան"
+  ],
+  "id": [
+   "Nikol Pashinyan",
+   "Vahagn Khachaturyan"
+  ],
+  "is": [
+   "Níkol Pasjinjan"
+  ],
+  "it": [
+   "Nikol Pashinyan",
+   "Vahagn Khachaturyan"
+  ],
+  "ja": [
+   "ニコル・パシニャン",
+   "ヴァハグン・ハチャトゥリアン"
+  ],
+  "ka": [
+   "ვაჰაგნ ხაჩატურიანი",
+   "ნიკოლ ფაშინიანი"
+  ],
+  "kk": [
+   "Ваагн Гарникович Хачатурян",
+   "Никол Воваевич Пашинян"
+  ],
+  "ko": [
+   "Vahagn Khachatryan",
+   "니콜 파시냔"
+  ],
+  "ku": [
+   "Nîkol Paşînyan",
+   "Vahagn Xaçaturyan"
+  ],
+  "ky": [
+   "Никол Пашинян"
+  ],
+  "lb": [
+   "Nikol Paschinjan",
+   "Wahagn Chatschaturjan"
+  ],
+  "lt": [
+   "Nikolas Pašinianas",
+   "Vahagnas Chačaturianas"
+  ],
+  "lv": [
+   "Nikols Pašinjans",
+   "Vahagns Hačaturjans"
+  ],
+  "mk": [
+   "Никол Пашињан"
+  ],
+  "mn": [
+   "Никол Пашинян"
+  ],
+  "ms": [
+   "Nikol Pashinyan",
+   "Vahagn Khachaturyan"
+  ],
+  "nb": [
+   "Nikol Pasjinjan",
+   "Vahagn Khatsjaturijan"
+  ],
+  "nl": [
+   "Nikol Pashinyan",
+   "Vahagn Khachatryan"
+  ],
+  "pl": [
+   "Nikol Paszinian",
+   "Wahagn Chaczaturian"
+  ],
+  "pt": [
+   "Nikol Pashinyan",
+   "Vahagn Khachaturyan"
+  ],
+  "ro": [
+   "Nikol Pașinian",
+   "Vahagn Haceaturian"
+  ],
+  "ru": [
+   "Никол Пашинян",
+   "Хачатурян, Ваагн Гарникович"
+  ],
+  "sk": [
+   "Nikol Pašinjan"
+  ],
+  "sl": [
+   "Nikol Pašinjan",
+   "Vahagn Hačaturjan"
+  ],
+  "sq": [
+   "Nikol Pashinyan"
+  ],
+  "sr": [
+   "Вахан Хачатурјан",
+   "Никол Пашињан"
+  ],
+  "sv": [
+   "Nikol Pasjinjan",
+   "Vahagn Chatjaturjan"
+  ],
+  "sw": [
+   "Nikol Pashinyan"
+  ],
+  "tg": [
+   "Ваагн Хачатурян",
+   "Никол Пашинян"
+  ],
+  "th": [
+   "นีกอล พาชินยัน",
+   "วาฮาเกิน ฆาชาตูร์ยัน"
+  ],
+  "tr": [
+   "Nikol Paşinyan",
+   "Vahan Haçaduryan"
+  ],
+  "tt": [
+   "Ваагн Хачатурян",
+   "Никол Пашинян"
+  ],
+  "uk": [
+   "Нікол Пашинян",
+   "Хачатрян Ваагн Гарнікович"
+  ],
+  "ur": [
+   "نکول پیشینیان",
+   "واہاگن کھاچاتوریان"
+  ],
+  "uz": [
+   "Nikol Pashinyan",
+   "Vaagn Xachaturyan"
+  ],
+  "vi": [
+   "Nikol Pashinyan"
+  ],
+  "zh": [
+   "尼可·帕希尼安",
+   "尼科尔·帕希尼扬",
+   "尼科爾·帕希尼揚",
+   "瓦哈根·哈恰图良",
+   "瓦哈根·哈恰圖良"
+  ]
+ }
+}

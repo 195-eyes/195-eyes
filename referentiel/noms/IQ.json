@@ -1,0 +1,4073 @@
+{
+ "code": "IQ",
+ "fiche": "Q796",
+ "nom": {
+  "af": [
+   "Irak"
+  ],
+  "am": [
+   "ኢራቅ"
+  ],
+  "ar": [
+   "العراق"
+  ],
+  "az": [
+   "İraq"
+  ],
+  "be": [
+   "Ірак"
+  ],
+  "bg": [
+   "Ирак"
+  ],
+  "bn": [
+   "ইরাক"
+  ],
+  "bo": [
+   "ཡི་ལའ་ཁོ།"
+  ],
+  "bs": [
+   "Irak"
+  ],
+  "ca": [
+   "Iraq"
+  ],
+  "ckb": [
+   "عێراق"
+  ],
+  "cs": [
+   "Irák"
+  ],
+  "cy": [
+   "Irac"
+  ],
+  "da": [
+   "Irak"
+  ],
+  "de": [
+   "Irak"
+  ],
+  "dv": [
+   "ޢިރާޤު"
+  ],
+  "el": [
+   "Ιράκ"
+  ],
+  "en": [
+   "Iraq"
+  ],
+  "eo": [
+   "Irako"
+  ],
+  "es": [
+   "Irak"
+  ],
+  "et": [
+   "Iraak"
+  ],
+  "eu": [
+   "Irak"
+  ],
+  "fa": [
+   "عراق"
+  ],
+  "fi": [
+   "Irak"
+  ],
+  "fo": [
+   "Irak"
+  ],
+  "fr": [
+   "Irak"
+  ],
+  "ga": [
+   "an Iaráic"
+  ],
+  "gl": [
+   "Iraq"
+  ],
+  "gn": [
+   "Irake"
+  ],
+  "gu": [
+   "ઈરાક"
+  ],
+  "ha": [
+   "Irak"
+  ],
+  "he": [
+   "עיראק"
+  ],
+  "hi": [
+   "इराक"
+  ],
+  "hr": [
+   "Irak"
+  ],
+  "ht": [
+   "Irak"
+  ],
+  "hu": [
+   "Irak"
+  ],
+  "hy": [
+   "Իրաք"
+  ],
+  "id": [
+   "Irak"
+  ],
+  "is": [
+   "Írak"
+  ],
+  "it": [
+   "Iraq"
+  ],
+  "ja": [
+   "イラク"
+  ],
+  "ka": [
+   "ერაყი"
+  ],
+  "kk": [
+   "Ирак"
+  ],
+  "kl": [
+   "Iraq"
+  ],
+  "km": [
+   "អ៊ីរ៉ាក់"
+  ],
+  "kn": [
+   "ಇರಾಕ್"
+  ],
+  "ko": [
+   "이라크"
+  ],
+  "ku": [
+   "Iraq"
+  ],
+  "ky": [
+   "Ирак"
+  ],
+  "lb": [
+   "Irak"
+  ],
+  "lt": [
+   "Irakas"
+  ],
+  "lv": [
+   "Irāka"
+  ],
+  "mg": [
+   "Iraka"
+  ],
+  "mi": [
+   "Īrāki"
+  ],
+  "mk": [
+   "Ирак"
+  ],
+  "ml": [
+   "ഇറാഖ്‌"
+  ],
+  "mn": [
+   "Ирак"
+  ],
+  "mr": [
+   "इराक"
+  ],
+  "ms": [
+   "Iraq"
+  ],
+  "mt": [
+   "Iraq"
+  ],
+  "my": [
+   "အီရတ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Irak"
+  ],
+  "ne": [
+   "इराक"
+  ],
+  "nl": [
+   "Irak"
+  ],
+  "om": [
+   "Iraaq"
+  ],
+  "pa": [
+   "ਇਰਾਕ"
+  ],
+  "pl": [
+   "Irak"
+  ],
+  "ps": [
+   "عراق"
+  ],
+  "pt": [
+   "Iraque"
+  ],
+  "qu": [
+   "Iraq"
+  ],
+  "ro": [
+   "Irak"
+  ],
+  "ru": [
+   "Ирак"
+  ],
+  "rw": [
+   "Irake"
+  ],
+  "sd": [
+   "عراق"
+  ],
+  "si": [
+   "ඉරාකය"
+  ],
+  "sk": [
+   "Irak"
+  ],
+  "sl": [
+   "Irak"
+  ],
+  "sm": [
+   "Iraki"
+  ],
+  "sn": [
+   "Iraq"
+  ],
+  "so": [
+   "Ciraaq"
+  ],
+  "sq": [
+   "Iraku"
+  ],
+  "sr": [
+   "Ирак"
+  ],
+  "sv": [
+   "Irak"
+  ],
+  "sw": [
+   "Iraq"
+  ],
+  "ta": [
+   "இராக்"
+  ],
+  "te": [
+   "ఇరాక్"
+  ],
+  "tg": [
+   "Ироқ"
+  ],
+  "th": [
+   "ประเทศอิรัก"
+  ],
+  "tk": [
+   "Yrak"
+  ],
+  "tl": [
+   "Iraq"
+  ],
+  "to": [
+   "ʻIlaki"
+  ],
+  "tr": [
+   "Irak"
+  ],
+  "tt": [
+   "Гыйрак"
+  ],
+  "ug": [
+   "ئىراق"
+  ],
+  "uk": [
+   "Ірак"
+  ],
+  "ur": [
+   "عراق"
+  ],
+  "uz": [
+   "Iroq"
+  ],
+  "vi": [
+   "Iraq"
+  ],
+  "yo": [
+   "Irak"
+  ],
+  "zh": [
+   "伊拉克"
+  ],
+  "zu": [
+   "I-Iraki"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الجمهورية العراقية",
+   "جمهورية العراق",
+   "جُمْهُوريَّة العِرَاق",
+   "عراق"
+  ],
+  "az": [
+   "İraq R",
+   "İraq Respublikası"
+  ],
+  "ca": [
+   "República de l'Iraq"
+  ],
+  "ckb": [
+   "ئێراق",
+   "عراق",
+   "عیراق",
+   "عێڕاق",
+   "وڵاتی عێراق",
+   "کۆماری عێراق"
+  ],
+  "cs": [
+   "Irácká republika"
+  ],
+  "en": [
+   "Republic of Iraq",
+   "iq"
+  ],
+  "eo": [
+   "Respubliko Irako"
+  ],
+  "es": [
+   "República de Irak",
+   "República de Iraq",
+   "iraquí"
+  ],
+  "et": [
+   "Iraagi Vabariik"
+  ],
+  "fa": [
+   "جمهوری عراق",
+   "🇮🇶"
+  ],
+  "fi": [
+   "Irakin tasavalta"
+  ],
+  "fr": [
+   "République d’Irak",
+   "al-‘Irāq"
+  ],
+  "ga": [
+   "An Iaráic",
+   "Iaráic"
+  ],
+  "gl": [
+   "República de Iraq"
+  ],
+  "he": [
+   "עירק"
+  ],
+  "hu": [
+   "Dzsumhúrija al-Irakijja",
+   "Iraki Köztársaság"
+  ],
+  "id": [
+   "Republik Irak"
+  ],
+  "it": [
+   "Repubblica d'Irak",
+   "Repubblica d'Iraq"
+  ],
+  "ja": [
+   "イラク共和国"
+  ],
+  "ku": [
+   "Iraqê",
+   "îraq"
+  ],
+  "ml": [
+   "ഇറാഖ്"
+  ],
+  "ms": [
+   "Republik Iraq",
+   "iq",
+   "🇮🇶"
+  ],
+  "mt": [
+   "Repubblika tal-Iraq"
+  ],
+  "nb": [
+   "Republikken Irak"
+  ],
+  "nl": [
+   "Republiek Irak"
+  ],
+  "pt": [
+   "República do Iraque"
+  ],
+  "ro": [
+   "Republica Irak"
+  ],
+  "ru": [
+   "Республика Ирак"
+  ],
+  "si": [
+   "ඉරාක ජනරජය"
+  ],
+  "sk": [
+   "Iracká republika"
+  ],
+  "sl": [
+   "Republika Irak"
+  ],
+  "sv": [
+   "Republiken Irak"
+  ],
+  "ta": [
+   "அல்-இராக்",
+   "இராக்கியக் குடியரசு",
+   "ஈராக்"
+  ],
+  "tl": [
+   "Irak"
+  ],
+  "uk": [
+   "Республіка Ірак"
+  ],
+  "vi": [
+   "Cộng hoà Iraq",
+   "Cộng hòa Iraq",
+   "I-rắc"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "عراقي",
+   "عراقية",
+   "عراقيون"
+  ],
+  "bn": [
+   "ইরাকী"
+  ],
+  "de": [
+   "Iraker",
+   "Irakerin"
+  ],
+  "en": [
+   "Iraqi"
+  ],
+  "eo": [
+   "irakano"
+  ],
+  "es": [
+   "Iraquí"
+  ],
+  "fr": [
+   "Irakien",
+   "Irakienne"
+  ],
+  "ga": [
+   "Iarácach"
+  ],
+  "he": [
+   "עיראקי",
+   "עיראקית"
+  ],
+  "hu": [
+   "iraki"
+  ],
+  "it": [
+   "irachena",
+   "irachene",
+   "iracheni",
+   "iracheno"
+  ],
+  "nl": [
+   "Iraki",
+   "Irakiër"
+  ],
+  "pt": [
+   "iraquiano"
+  ],
+  "ro": [
+   "irakian",
+   "irakiană",
+   "irakieni"
+  ],
+  "ru": [
+   "иракец",
+   "иракцы"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Bagdad"
+  ],
+  "am": [
+   "ባግዳድ"
+  ],
+  "ar": [
+   "بغداد"
+  ],
+  "az": [
+   "Bağdad"
+  ],
+  "be": [
+   "Багдад"
+  ],
+  "bg": [
+   "Багдад"
+  ],
+  "bn": [
+   "বাগদাদ"
+  ],
+  "bo": [
+   "པ་ག་ཏ"
+  ],
+  "bs": [
+   "Bagdad"
+  ],
+  "ca": [
+   "Bagdad"
+  ],
+  "ckb": [
+   "بەغدا"
+  ],
+  "cs": [
+   "Bagdád"
+  ],
+  "cy": [
+   "Baghdad"
+  ],
+  "da": [
+   "Bagdad"
+  ],
+  "de": [
+   "Bagdad"
+  ],
+  "dv": [
+   "ބަޣުދާދު"
+  ],
+  "el": [
+   "Βαγδάτη"
+  ],
+  "en": [
+   "Baghdad"
+  ],
+  "eo": [
+   "Bagdado"
+  ],
+  "es": [
+   "Bagdad"
+  ],
+  "et": [
+   "Bagdad"
+  ],
+  "eu": [
+   "Bagdad"
+  ],
+  "fa": [
+   "بغداد"
+  ],
+  "fi": [
+   "Bagdad"
+  ],
+  "fo": [
+   "Bagdad"
+  ],
+  "fr": [
+   "Bagdad"
+  ],
+  "ga": [
+   "Bagdad"
+  ],
+  "gl": [
+   "Bagdad"
+  ],
+  "gn": [
+   "Bagdad"
+  ],
+  "gu": [
+   "બગદાદ"
+  ],
+  "ha": [
+   "Bagdaza"
+  ],
+  "he": [
+   "בגדאד"
+  ],
+  "hi": [
+   "बग़दाद"
+  ],
+  "hr": [
+   "Bagdad"
+  ],
+  "ht": [
+   "Bagdad"
+  ],
+  "hu": [
+   "Bagdad"
+  ],
+  "hy": [
+   "Բաղդադ"
+  ],
+  "id": [
+   "Bagdad"
+  ],
+  "is": [
+   "Bagdad"
+  ],
+  "it": [
+   "Baghdad"
+  ],
+  "ja": [
+   "バグダード"
+  ],
+  "ka": [
+   "ბაღდადი"
+  ],
+  "kk": [
+   "Бағдат"
+  ],
+  "kl": [
+   "Baghdad"
+  ],
+  "kn": [
+   "ಬಾಗ್ದಾದ್"
+  ],
+  "ko": [
+   "바그다드"
+  ],
+  "ku": [
+   "Bexda"
+  ],
+  "ky": [
+   "Багдад"
+  ],
+  "lb": [
+   "Bagdad"
+  ],
+  "lt": [
+   "Bagdadas"
+  ],
+  "lv": [
+   "Bagdāde"
+  ],
+  "mg": [
+   "Baghdad"
+  ],
+  "mi": [
+   "Pākatata"
+  ],
+  "mk": [
+   "Багдад"
+  ],
+  "ml": [
+   "ബാഗ്ദാദ്"
+  ],
+  "mn": [
+   "Багдад"
+  ],
+  "mr": [
+   "बगदाद"
+  ],
+  "ms": [
+   "Baghdad"
+  ],
+  "mt": [
+   "Bagdad"
+  ],
+  "my": [
+   "ဘဂ္ဂဒက်မြို့"
+  ],
+  "nb": [
+   "Bagdad"
+  ],
+  "ne": [
+   "बगदाद"
+  ],
+  "nl": [
+   "Bagdad"
+  ],
+  "pa": [
+   "ਬਗਦਾਦ"
+  ],
+  "pl": [
+   "Bagdad"
+  ],
+  "ps": [
+   "بغداد"
+  ],
+  "pt": [
+   "Bagdá"
+  ],
+  "qu": [
+   "Bagdad"
+  ],
+  "ro": [
+   "Bagdad"
+  ],
+  "ru": [
+   "Багдад"
+  ],
+  "sd": [
+   "بغداد"
+  ],
+  "si": [
+   "බැග්ඩැඩ්"
+  ],
+  "sk": [
+   "Bagdad"
+  ],
+  "sl": [
+   "Bagdad"
+  ],
+  "sn": [
+   "Baghdad"
+  ],
+  "so": [
+   "Baqdaad"
+  ],
+  "sq": [
+   "Bagdadi"
+  ],
+  "sr": [
+   "Багдад"
+  ],
+  "sv": [
+   "Bagdad"
+  ],
+  "sw": [
+   "Baghdad"
+  ],
+  "ta": [
+   "பகுதாது"
+  ],
+  "te": [
+   "బాగ్దాద్"
+  ],
+  "tg": [
+   "Бағдод"
+  ],
+  "th": [
+   "แบกแดด"
+  ],
+  "tk": [
+   "Bagdat"
+  ],
+  "tl": [
+   "Baghdad"
+  ],
+  "to": [
+   "Pekitati"
+  ],
+  "tr": [
+   "Bağdat"
+  ],
+  "tt": [
+   "Багдад"
+  ],
+  "ug": [
+   "باغداد"
+  ],
+  "uk": [
+   "Багдад"
+  ],
+  "ur": [
+   "بغداد"
+  ],
+  "uz": [
+   "Bagʻdod"
+  ],
+  "vi": [
+   "Bagdad"
+  ],
+  "yo": [
+   "Baghdad"
+  ],
+  "zh": [
+   "巴格达",
+   "巴格達"
+  ],
+  "zu": [
+   "i-Baghdad"
+  ]
+ },
+ "region": {
+  "ar": [
+   "محافظة أربيل",
+   "محافظة الأنبار",
+   "محافظة البصرة",
+   "محافظة السليمانية",
+   "محافظة القادسية",
+   "محافظة المثنى",
+   "محافظة النجف",
+   "محافظة بابل",
+   "محافظة بغداد",
+   "محافظة دهوك",
+   "محافظة ديالى",
+   "محافظة ذي قار",
+   "محافظة صلاح الدين",
+   "محافظة كربلاء",
+   "محافظة كركوك",
+   "محافظة ميسان",
+   "محافظة نينوى",
+   "محافظة واسط"
+  ],
+  "az": [
+   "Babil mühafəzəsi",
+   "Bağdad mühafəzəsi",
+   "Bəsrə mühafəzəsi",
+   "Diyalə",
+   "Dəhuk mühafəzəsi",
+   "Kərbəla mühafəzəsi",
+   "Kərkük mühafəzəsi",
+   "Meysan",
+   "Neynəvə mühafəzəsi",
+   "Nəcəf mühafəzəsi",
+   "Süleymaniyyə mühafəzəsi",
+   "Səlahəddin mühafəzəsi",
+   "Vasit mühafəzəsi",
+   "Zi Qar mühafəzəsi",
+   "Əl-Anbar",
+   "Əl-Müsənna",
+   "Əl-Qədisiyə",
+   "Ərbil mühafəzəsi"
+  ],
+  "be": [
+   "Бабіль",
+   "Багдад",
+   "Басра",
+   "Васіт",
+   "Дыяла",
+   "Кіркук",
+   "Мухафаза Анбар",
+   "Мухафаза Сулейманія",
+   "Наджаф",
+   "Найнава",
+   "мухафаза Ды-Кар",
+   "мухафаза Майсан",
+   "мухафаза Салах-эд-Дзін"
+  ],
+  "bg": [
+   "Ал Анбар",
+   "Ал Мутана",
+   "Ал-Кадисия",
+   "Арбил",
+   "Бабил",
+   "Багдад",
+   "Басра",
+   "Дахук",
+   "Ди Кар",
+   "Дияла",
+   "Кербала",
+   "Киркук",
+   "Майсан",
+   "Наджаф",
+   "Нинава",
+   "Салах ад Дин",
+   "Сулеймания",
+   "Уасит"
+  ],
+  "bn": [
+   "আর্বিল প্রদেশ",
+   "আল আনবার প্রদেশ",
+   "আল মুসান্না প্রদেশ",
+   "আল-কাদিসিয়্যাহ প্রদেশ",
+   "আস সুলায়মানিয়াহ প্রদেশ",
+   "ওয়াসিত প্রদেশ",
+   "কারবালা প্রদেশ",
+   "কির্কুক প্রদেশ",
+   "জি কার প্রদেশ",
+   "দহুক প্রদেশ",
+   "দিয়ালা প্রদেশ",
+   "নাজাফ প্রদেশ",
+   "নিনাওয়া প্রদেশ",
+   "বাগদাদ প্রদেশ",
+   "বাবিল প্রদেশ",
+   "বাসরাহ প্রদেশ",
+   "মায়সান প্রদেশ",
+   "সালাহউদ্দিন প্রদেশ"
+  ],
+  "bo": [
+   "འདི་ན་ཡང་དྲག་ཏུ་མཆོང་ལྡིང་བྱེད་བཞིན་པའི་སྙིང་གསོན་པོ་ཞིག་འདུག"
+  ],
+  "ca": [
+   "Governació d'Al-Anbar",
+   "Governació d'Al-Qadisiyyah",
+   "Governació d'Erbil",
+   "Governació de Babil",
+   "Governació de Bagdad",
+   "Governació de Basra",
+   "Governació de Diyala",
+   "Governació de Duhok",
+   "Governació de Najaf",
+   "Governació de Nínive",
+   "Governació de Salah ad-Din",
+   "Governació de Sulaymaniyya",
+   "Governació de Wasit",
+   "Kirkuk",
+   "Maysan",
+   "Muthanna",
+   "governació de Dhi Qar"
+  ],
+  "ckb": [
+   "پارێزگای ئەنبار",
+   "پارێزگای بابل",
+   "پارێزگای بەسرە",
+   "پارێزگای بەغدا",
+   "پارێزگای دھۆک",
+   "پارێزگای دیالە",
+   "پارێزگای زیقار",
+   "پارێزگای سلێمانی",
+   "پارێزگای سەلاحەددین",
+   "پارێزگای قادسیە",
+   "پارێزگای موسەنا",
+   "پارێزگای میسان",
+   "پارێزگای نەجەف",
+   "پارێزگای نەینەوا",
+   "پارێزگای واسیت",
+   "پارێزگای کەربەلا",
+   "پارێزگای کەرکووک",
+   "پارێزگای ھەولێر"
+  ],
+  "cs": [
+   "Anbár",
+   "Arbíl",
+   "Babylón",
+   "Bagdád",
+   "Basra",
+   "Dahúk",
+   "Dhíkár",
+   "Dijála",
+   "Karbalá",
+   "Kirkúk",
+   "Kádisíja",
+   "Majsán",
+   "Mutanná",
+   "Nadžaf",
+   "Ninive",
+   "Saladdín",
+   "Sulejmánie",
+   "Wásit"
+  ],
+  "cy": [
+   "Al Anbar",
+   "Arbil",
+   "Basra",
+   "Bābil"
+  ],
+  "da": [
+   "Al Anbar",
+   "Al Basrah",
+   "Al Muthanna",
+   "Al Qadisiyah",
+   "Arbil",
+   "As Sulaymaniyah",
+   "Babil",
+   "Bagdad",
+   "Dahuk",
+   "Dhi Qar",
+   "Diyala",
+   "Karbala",
+   "Kirkuk",
+   "Maysan",
+   "Najaf",
+   "Ninawa",
+   "Salah ad Din",
+   "Wasit"
+  ],
+  "de": [
+   "Arbil",
+   "Babil",
+   "Basra",
+   "Dhi Qar",
+   "Gouvernement Dahuk",
+   "Gouvernement Nadschaf",
+   "Gouvernorat Bagdad",
+   "Governorat Diyala",
+   "Karbala",
+   "Kirkuk",
+   "Maisan",
+   "Ninawa",
+   "Salah ad-Din",
+   "al-Anbar",
+   "al-Muthanna",
+   "al-Qadisiyya",
+   "al-Wasit",
+   "as-Sulaimaniyya"
+  ],
+  "el": [
+   "Αλ Καντισιγιά Γκοβερνοράτε",
+   "Αλ Μουθάννα",
+   "Βάσιτ",
+   "Κάρμπαλα",
+   "Κυβερνείο Ανμπάρ",
+   "Κυβερνείο Βαβυλώνος",
+   "Κυβερνείο Κιρκούκ",
+   "Κυβερνείο Μπάσρα",
+   "Κυβερνείο Σαλαντίν",
+   "Κυβερνείο της Ερμπίλ",
+   "Μέισαν",
+   "Νατζάφ",
+   "Ντι Καρ",
+   "Ντιγιάλα",
+   "Ντουχόκ",
+   "Ντοχούκ",
+   "Σουλαϊμανιγιά"
+  ],
+  "en": [
+   "Al Anbar Governorate",
+   "Al Muthanna Governorate",
+   "Al-Qādisiyyah Governorate",
+   "Babylon Governorate",
+   "Baghdad Governorate",
+   "Basra Governorate",
+   "Dhi Qar Governorate",
+   "Diyala Governorate",
+   "Duhok Governorate",
+   "Erbil Governorate",
+   "Karbala Governorate",
+   "Kirkuk Governorate",
+   "Maysan Governorate",
+   "Najaf Governorate",
+   "Nineveh Governorate",
+   "Saladin Governorate",
+   "Sulaymaniyah Governorate",
+   "Wasit Governorate"
+  ],
+  "eo": [
+   "Gubernio Anbar",
+   "Gubernio Babil",
+   "Gubernio Bagdado",
+   "Gubernio Basra",
+   "Gubernio Dahuk",
+   "Gubernio Dhi Kar",
+   "Gubernio Dijala",
+   "Gubernio Kadisija",
+   "Gubernio Karbala",
+   "Gubernio Kirkuk",
+   "Gubernio Majsan",
+   "Gubernio Muthana",
+   "Gubernio Naĝaf",
+   "Gubernio Ninivo",
+   "Gubernio Saladino",
+   "Gubernio Sulajmanija",
+   "Gubernio Ŭasit",
+   "gubernio Arbil"
+  ],
+  "es": [
+   "Gobernación de Ambar",
+   "Gobernación de Babilonia",
+   "Gobernación de Bagdad",
+   "Gobernación de Basora",
+   "Gobernación de Cadisia",
+   "Gobernación de Di Car",
+   "Gobernación de Diala",
+   "Gobernación de Duhok",
+   "Gobernación de Erbil",
+   "Gobernación de Kerbala",
+   "Gobernación de Kirkuk",
+   "Gobernación de Mesena",
+   "Gobernación de Mutana",
+   "Gobernación de Nayaf",
+   "Gobernación de Nínive",
+   "Gobernación de Saladino",
+   "Gobernación de Solimania",
+   "Gobernación de Wasit"
+  ],
+  "et": [
+   "Al-Anbār",
+   "Al-Başrah' kubernerkond",
+   "Al-Muthanná",
+   "Al-Qādisīyah",
+   "An-Najafi kubernerkond",
+   "Arbīli kubernerkond",
+   "As-Sulaymānīyah' kubernerkond",
+   "Bagdadi kubernerkond",
+   "Bābil",
+   "Dahūki kubernerkond",
+   "Dhī Qār",
+   "Diyālá",
+   "Karbalā’ kubernerkond",
+   "Kirkūki kubernerkond",
+   "Maysān",
+   "Nīnawá",
+   "Wāsiţ",
+   "Şalāḩ ad-Dīni kubernerkond"
+  ],
+  "eu": [
+   "Al-Muthanna probintzia",
+   "Al-Qadisiya probintzia",
+   "Anbar probintzia",
+   "Arbil probintzia",
+   "At Ta'mim probintzia",
+   "Babilonia probintzia",
+   "Bagdad probintzia",
+   "Basorako probintzia",
+   "Dhi Qarreko probintzia",
+   "Dijala probintzia",
+   "Dohukeko probintzia",
+   "Karbalako probintzia",
+   "Maysango probintzia",
+   "Najafeko probintzia",
+   "Ninawa",
+   "Saladin probintzia",
+   "Sulaimaniya probintzia",
+   "Wasit probintzia"
+  ],
+  "fa": [
+   "استان اربیل",
+   "استان انبار",
+   "استان بابل",
+   "استان بصره",
+   "استان بغداد",
+   "استان دهوک",
+   "استان دیاله",
+   "استان ذی‌قار",
+   "استان سلیمانیه",
+   "استان صلاح‌الدین",
+   "استان قادسیه",
+   "استان مثنی",
+   "استان میسان",
+   "استان نجف",
+   "استان نینوا",
+   "استان واسط",
+   "استان کربلا",
+   "استان کرکوک"
+  ],
+  "fi": [
+   "Al-Anbar",
+   "Al-Muthanna",
+   "Babil",
+   "Bagdad",
+   "Basra",
+   "Dahuk",
+   "Dhi Qar",
+   "Diyala",
+   "Erbil",
+   "Karbalan maakunta",
+   "Kirkukin maakunta",
+   "Maysan",
+   "Najaf",
+   "Ninawa",
+   "Qadisiyya",
+   "Salah al-Din",
+   "Sulaymaniyya",
+   "Wasit"
+  ],
+  "fr": [
+   "Al-Anbar",
+   "Al-Basra",
+   "Al-Muthanna",
+   "Al-Qadisiyya",
+   "An-Najaf",
+   "As-Sulaymaniya",
+   "Babil",
+   "Bagdad",
+   "Dahuk",
+   "Dhi Qar",
+   "Diyala",
+   "Erbil",
+   "Karbala",
+   "Kirkouk",
+   "Maysan",
+   "Ninive",
+   "Salah ad-Din",
+   "Wasit"
+  ],
+  "gl": [
+   "Dhi Qar",
+   "Gobernación de Al-Muthanna",
+   "Gobernación de Babilonia",
+   "Gobernación de Saladino",
+   "Provincia de Bagdad",
+   "Provincia de Diala",
+   "Provincia de Maisan"
+  ],
+  "gu": [
+   "અલ અનબાર ગવર્નોરેટ",
+   "અલ મુથાના ગવર્નોરેટ",
+   "અલ-કાદસીયાહ ગવર્નોરેટ",
+   "એર્બિલ ગવર્નોરેટ",
+   "કરબલા ગવર્નોરેટ",
+   "કિર્કુક ગવર્નોરેટ",
+   "ડૂહોક ગવર્નોરેટ",
+   "દિયાલા ગવર્નોરેટ",
+   "દોહુક ગવર્નોરેટ",
+   "ધી કાર ગવર્નોરેટ",
+   "નજફ ગવર્નોરેટ",
+   "બસરા ગવર્નોરેટ",
+   "બેબીલોન ગવર્નોરેટ",
+   "મેસન ગવર્નોરેટ",
+   "વશિત ગવર્નોરેટ",
+   "સલાડિન ગવર્નોરેટ",
+   "સુલેમાનીયાહ ગવર્નોરેટ"
+  ],
+  "ha": [
+   "Karbala Governorate",
+   "Saladin Governorate"
+  ],
+  "he": [
+   "א-נג'ף",
+   "אל-אנבאר",
+   "אל-מות'נא",
+   "אל-קאדסיה",
+   "ד'י קאר",
+   "דהוכ",
+   "דיאלא",
+   "ואסט",
+   "כרכוכ",
+   "מחוז א-סולימאניה",
+   "מחוז ארביל",
+   "מחוז באבל",
+   "מחוז בגדאד",
+   "מחוז בצרה",
+   "מחוז כרבלא",
+   "מחוז נינוה",
+   "מחוז סלאח א-דין",
+   "מיסאן"
+  ],
+  "hi": [
+   "अनबार प्रान्त",
+   "अरबील प्रान्त",
+   "करकूक प्रान्त",
+   "करबला प्रान्त",
+   "क़ादिसियाह​ प्रान्त",
+   "ज़ी क़ार प्रान्त",
+   "दियाला प्रान्त",
+   "दोहूक प्रान्त",
+   "नजफ़ प्रान्त",
+   "नीनवा प्रान्त",
+   "बग़दाद प्रान्त",
+   "बसरा प्रान्त",
+   "बाबिल प्रान्त",
+   "मयसान प्रान्त",
+   "मुसन्ना प्रान्त",
+   "वासित प्रान्त",
+   "सलाहुद्दीन प्रान्त",
+   "सुलयमानियाह प्रान्त"
+  ],
+  "hr": [
+   "Ninivski guvernerat"
+  ],
+  "hu": [
+   "Anbár kormányzóság",
+   "Bagdad kormányzóság",
+   "Baszra kormányzóság",
+   "Bábil kormányzóság",
+   "Dahúk kormányzóság",
+   "Dijála kormányzóság",
+   "Dzi Kár kormányzóság",
+   "Erbíl kormányzóság",
+   "Kerbela kormányzóság",
+   "Kirkuk kormányzóság",
+   "Kádiszijja kormányzóság",
+   "Mejszán kormányzóság",
+   "Muszanna kormányzóság",
+   "Nedzsef kormányzóság",
+   "Ninive kormányzóság",
+   "Szaláh ed-Dín kormányzóság",
+   "Szulejmánijja kormányzóság",
+   "Vászit kormányzóság"
+  ],
+  "hy": [
+   "Ալ Մութաննա",
+   "Անբար",
+   "Բաբելոն",
+   "Բաղդադ",
+   "Բասրա",
+   "Էրբիլ",
+   "Նաջաֆի մարզ",
+   "Նինվեի մարզ",
+   "Սալահ ալ-Դինի մարզ",
+   "Սուլեյմանիե մարզ",
+   "Քարբալայի մարզ"
+  ],
+  "id": [
+   "Kegubernuran Al Anbar",
+   "Kegubernuran Al Muthanna",
+   "Kegubernuran Al-Qādisiyyah",
+   "Kegubernuran Arbil",
+   "Kegubernuran As Sulaymaniyah",
+   "Kegubernuran Babil",
+   "Kegubernuran Bagdad",
+   "Kegubernuran Basra",
+   "Kegubernuran Dahuk",
+   "Kegubernuran Dhi Qar",
+   "Kegubernuran Diyala",
+   "Kegubernuran Karbala",
+   "Kegubernuran Maysan",
+   "Kegubernuran Najaf",
+   "Kegubernuran Niniwe",
+   "Kegubernuran Salah ad Din",
+   "Kegubernuran Wasit",
+   "Provinsi Kirkuk"
+  ],
+  "it": [
+   "Governatorato di Kirkuk",
+   "Governatorato di al-Qadisiyya",
+   "governatorato di Arbil",
+   "governatorato di Babil",
+   "governatorato di Baghdad",
+   "governatorato di Bassora",
+   "governatorato di Dahuk",
+   "governatorato di Dhi Qar",
+   "governatorato di Diyala",
+   "governatorato di Kerbela",
+   "governatorato di Maysan",
+   "governatorato di Najaf",
+   "governatorato di Ninive",
+   "governatorato di Salah al-Din",
+   "governatorato di Sulaymaniyya",
+   "governatorato di Wasit",
+   "governatorato di al-Anbar",
+   "governatorato di al-Muthanna"
+  ],
+  "ja": [
+   "アルビール県",
+   "アンバール県",
+   "カルバラー県",
+   "カーディーシーヤ県",
+   "キルクーク県",
+   "サラーフッディーン県",
+   "ジーカール県",
+   "スレイマニヤ県",
+   "ディヤーラー県",
+   "ドホーク県",
+   "ナジャフ県",
+   "ニーナワー県",
+   "バグダード県",
+   "バスラ県",
+   "バービル県",
+   "マイサーン県",
+   "ムサンナー県",
+   "ワーシト県"
+  ],
+  "ka": [
+   "ანბარის მუჰაფაზა",
+   "ბაბილის მუჰაფაზა",
+   "ბასრის მუჰაფაზა",
+   "ბაღდადის მუჰაფაზა",
+   "დაჰუკის მუჰაფაზა",
+   "დი-ქარის მუჰაფაზა",
+   "დიიალის მუჰაფაზა",
+   "ერბილის მუჰაფაზა",
+   "ვასიტის მუჰაფაზა",
+   "კირკუკის მუჰაფაზა",
+   "მაისანის მუჰაფაზა",
+   "მუთანის მუჰაფაზა",
+   "ნაინავის მუჰაფაზა",
+   "ნაჯაფის მუჰაფაზა",
+   "სალაჰ-ედ-დინის მუჰაფაზა",
+   "სულეიმანიის მუჰაფაზა",
+   "ქადისიის მუჰაფაზა",
+   "ქარბალის მუჰაფაზა"
+  ],
+  "kk": [
+   "Дахук"
+  ],
+  "kn": [
+   "ಅಲ್ ಅನಬರ್ ಗವರ್ನೇಟ್",
+   "ಅಲ್ ಮುಥಣ್ಣ ಗವರ್ನೇಟ್",
+   "ಅಲ್-ಕದಿಶಿಯಾ ಗವರ್ನೇಟ್",
+   "ಎರ್ಬಿಲ್ ಗವರ್ನೇಟ್",
+   "ಕರ್ಬಲಾ ಗವರ್ನೇಟ್",
+   "ಕಿರ್ಕ್ಕುಕ್ ಗವರ್ನೇಟ್",
+   "ಡಿಯಾಲಾ ಗವರ್ನೇಟ್",
+   "ಡುಹೊಕ್ ಗವರ್ನೇಟ್",
+   "ಡೊಹಕ್ ಗವರ್ನೇಟ್",
+   "ಧಿ ಖಾರ್ ಗವರ್ನೇಟ್",
+   "ನಜಾಫ್ ಗವರ್ನೇಟ್",
+   "ಬಸ್ರಾ ಗವರ್ನೇಟ್",
+   "ಬ್ಯಾಬಿಲೋನ್ ಗವರ್ನೇಟ್",
+   "ಮೇಸಾನ್ ಗವರ್ನೇಟ್",
+   "ವಾಸಿತ್ ಗವರ್ನೇಟ್",
+   "ಸಲಾದಿನ್ ಗವರ್ನೇಟ್",
+   "ಸುಲೈಮಾನಿಯಾ ಗವರ್ನೇಟ್"
+  ],
+  "ko": [
+   "나자프주",
+   "니나와주",
+   "다후크주",
+   "디얄라주",
+   "디카르주",
+   "마이산주",
+   "무탄나주",
+   "바그다드주",
+   "바빌주",
+   "바스라주",
+   "살라딘주",
+   "술라이마니야주",
+   "아르빌주",
+   "안바르주",
+   "와시트주",
+   "카디시야주",
+   "카르발라주",
+   "키르쿠크주"
+  ],
+  "ku": [
+   "Babil",
+   "Besre",
+   "Bexdad",
+   "Dihok",
+   "Diyala",
+   "Enbar",
+   "Kerbela",
+   "Meysan",
+   "Musena",
+   "Necef",
+   "Neynewa",
+   "Parêzgeha Hewlêr",
+   "Parêzgeha Kerkûk",
+   "Parêzgeha Silêmaniyê",
+   "Qadisiye",
+   "Selahedîn",
+   "Wasit",
+   "Zîqar"
+  ],
+  "ky": [
+   "Анбар мухафазасы",
+   "Бабиль мухафазасы",
+   "Багдад мухафазасы",
+   "Басра мухафазасы",
+   "Васит мухафазасы",
+   "Дахук мухафазасы",
+   "Ди-Кар мухафазасы",
+   "Дияла мухафазасы",
+   "Кадисия мухафазасы",
+   "Кербела мухафазасы",
+   "Киркук мухафазасы",
+   "Майсан мухафазасы",
+   "Мутанна мухафазасы",
+   "Наджаф мухафазасы",
+   "Найнава мухафазасы",
+   "Салах-эд-Дин мухафазасы",
+   "Сулеймания мухафазасы",
+   "Эрбиль мухафазасы"
+  ],
+  "lt": [
+   "Al Ambar gubernija",
+   "Al Kadisijos gubernija",
+   "Al Mutanos gubernija",
+   "Babilono gubernija",
+   "Basra",
+   "Dahuko muchafaza",
+   "Di Karo gubernija",
+   "Dijalos gubernija",
+   "Erbilo gubernija",
+   "Kerbelos gubernija",
+   "Kirkuko gubernija",
+   "Maisano gubernija",
+   "Nadžafo gubernija",
+   "Ninevijos muchafaza",
+   "Saladino gubernija",
+   "Suleimanijos gubernija",
+   "Vasito gubernija"
+  ],
+  "lv": [
+   "Anbāras muhāfaza",
+   "Bagdādes muhāfaza",
+   "Basra",
+   "Bābilas muhāfaza",
+   "Dahukas muhafaza",
+   "Dijālas muhāfaza",
+   "Dīkāras muhāfaza",
+   "Erbīlas muhāfaza",
+   "Kerbelas muhāfaza",
+   "Kirkuko muhāfaza",
+   "Kādisījas muhāfaza",
+   "Meisānas muhāfaza",
+   "Mutanna muhāfaza",
+   "Nainavas muhafaza",
+   "Nedžefas muhāfaza",
+   "Salāh ed Dīnas muhāfaza",
+   "Suleimānījas muhāfaza",
+   "Vāsitas muhāfaza"
+  ],
+  "mk": [
+   "Басра",
+   "Ербил",
+   "Нинива"
+  ],
+  "ml": [
+   "അൻബാർ പ്രവിശ്യ",
+   "സലാ അ ദിൻ"
+  ],
+  "mr": [
+   "अर्बिल प्रांत",
+   "अल अनबर गव्हर्नोरेट",
+   "अल मुतांबाना गव्हर्नोरेट",
+   "अल-कादानियाय गव्हर्नोरेट",
+   "कार्बाला गव्हर्नोरेट",
+   "किर्कुक गव्हर्नोरेट",
+   "दीयाल गव्हर्नोरेट",
+   "दुहोक गव्हर्नोरेट",
+   "दोहुक गव्हर्नोरेट",
+   "धी कार गव्हर्नोरेट",
+   "नजफ गव्हर्नोरेट",
+   "बसरा गव्हर्नोरेट",
+   "बॅबिलो गव्हर्नोरेट",
+   "मेसन प्रशासकीय",
+   "वासिट गव्हर्नोरेट",
+   "सालादिन गोव्हर्नोरेट",
+   "सुलायमानियाह गव्हर्नोरेट"
+  ],
+  "ms": [
+   "Pentadbiran Al Anbar",
+   "Pentadbiran Al Muthanna",
+   "Pentadbiran Al-Qādisiyyah",
+   "Pentadbiran Arbil",
+   "Pentadbiran As Sulaymaniyah",
+   "Pentadbiran At-Ta'mim",
+   "Pentadbiran Babil",
+   "Pentadbiran Baghdad",
+   "Pentadbiran Basrah",
+   "Pentadbiran Dahuk",
+   "Pentadbiran Dhi Qar",
+   "Pentadbiran Diyala",
+   "Pentadbiran Karbala",
+   "Pentadbiran Maysan",
+   "Pentadbiran Najaf",
+   "Pentadbiran Ninawa",
+   "Pentadbiran Salah ad Din",
+   "Pentadbiran Wasit"
+  ],
+  "mt": [
+   "Governorat ta' Saladin"
+  ],
+  "nb": [
+   "Al-Qadisiyya",
+   "Anbar",
+   "Arbil",
+   "Babil",
+   "Bagdad",
+   "Basra",
+   "Dahuk",
+   "Dhi Qar",
+   "Diyala",
+   "Karbala",
+   "Kirkuk",
+   "Maysan",
+   "Muthanna",
+   "Najaf",
+   "Ninawa",
+   "Salah ad Din",
+   "Suleimania",
+   "Wasit"
+  ],
+  "nl": [
+   "Al-Anbar",
+   "Al-Muthanna",
+   "Al-Qadisiyah",
+   "An-Najaf",
+   "Arbil",
+   "Babil",
+   "Bagdad",
+   "Basra",
+   "Dhi Qar",
+   "Diyala",
+   "Duhok",
+   "Karbala",
+   "Kirkoek",
+   "Maysan",
+   "Ninawa",
+   "Salah ad Din",
+   "Sulaymaniyah",
+   "Wasit"
+  ],
+  "pa": [
+   "ਬਗ਼ਦਾਦ ਪ੍ਰਾਂਤ"
+  ],
+  "pl": [
+   "Al-Anbar",
+   "Al-Kadisijja",
+   "Al-Musanna",
+   "An-Nadżaf",
+   "As-Sulajmanijja",
+   "Babil",
+   "Bagdad",
+   "Basra",
+   "Dahuk",
+   "Dijala",
+   "Irbil",
+   "Karbala",
+   "Kirkuk",
+   "Majsan",
+   "Niniwa",
+   "Salah Ad-Din",
+   "Wasit",
+   "Zi Kar"
+  ],
+  "ps": [
+   "انبار"
+  ],
+  "pt": [
+   "Al-Anbar",
+   "Al-Muthanna",
+   "Al-Qadisiyyah",
+   "An-Najaf",
+   "Arbil",
+   "As-Sulaymaniyah",
+   "Babil",
+   "Bagdad",
+   "Baçorá",
+   "Dahuk",
+   "Dicar",
+   "Diyala",
+   "Karbala",
+   "Kirkuk",
+   "Maysan",
+   "Ninawa",
+   "Salah-ad-Din",
+   "Uacite"
+  ],
+  "ro": [
+   "Guvernoratul Al Anbar",
+   "Guvernoratul Al Muthanna",
+   "Guvernoratul Al-Qadisiyya",
+   "Guvernoratul Babilonului",
+   "Guvernoratul Bagdad",
+   "Guvernoratul Basra",
+   "Guvernoratul Dhi Qar",
+   "Guvernoratul Diyala",
+   "Guvernoratul Duhok",
+   "Guvernoratul Erbil",
+   "Guvernoratul Karbala",
+   "Guvernoratul Kirkuk",
+   "Guvernoratul Maysan",
+   "Guvernoratul Najaf",
+   "Guvernoratul Ninive",
+   "Guvernoratul Saladin",
+   "Guvernoratul Sulaymaniyah",
+   "Guvernoratul Wasit"
+  ],
+  "ru": [
+   "Анбар",
+   "Бабиль",
+   "Багдад",
+   "Басра",
+   "Васит",
+   "Дахук",
+   "Ди-Кар",
+   "Дияла",
+   "Кадисия",
+   "Кербела",
+   "Киркук",
+   "Майсан",
+   "Мутанна",
+   "Наджаф",
+   "Найнава",
+   "Салах-эд-Дин",
+   "Сулеймания",
+   "Эрбиль"
+  ],
+  "si": [
+   "අල් අන්බාර් පළාත",
+   "අල් කදිස්සියා පළාත",
+   "අල් මුතන්නා පළාත",
+   "එර්බිල් පළාත",
+   "කර්කක් පළාත",
+   "කර්බලා පළාත",
+   "ඩුහොක් පළාත",
+   "ඩොහුක් පළාත",
+   "දියලා පළාත",
+   "ධිකාර් පළාත",
+   "නජාෆ් පළාත",
+   "බස්රා ගවනොරෙට්",
+   "බෙබිලෝන් පළාත",
+   "මේසන් පළාත",
+   "වෙයිස්ට් පරිපාලන දිස්ත්‍රික්කය",
+   "සලඩින් පළාත",
+   "සුලේමනියා පළාත"
+  ],
+  "sk": [
+   "Al-Anbár",
+   "Al-Basra",
+   "Arbíl",
+   "Bagdad",
+   "Dijálá",
+   "Majsán",
+   "Saláh ad-Dín",
+   "Wásit"
+  ],
+  "sl": [
+   "Di Kar",
+   "Guvernat Al Anbar",
+   "Guvernat Al Muthana",
+   "Guvernat Babilon",
+   "Guvernat Bagdad",
+   "Guvernat Basra",
+   "Guvernat Dijala",
+   "Guvernat Duhok",
+   "Guvernat Erbil",
+   "Guvernat Majsan",
+   "Guvernat Ninive",
+   "Guvernat Saiah Ad Din",
+   "Guvernat Sulajmanija",
+   "Wásit"
+  ],
+  "so": [
+   "Nineveh Governorate"
+  ],
+  "sr": [
+   "Гувернорат Дахук",
+   "Гувернорат Ербил",
+   "Гувернорат Сулејманија",
+   "Ди Кар",
+   "Наџаф",
+   "Нинива",
+   "Саладин"
+  ],
+  "sv": [
+   "Al-Muthanna",
+   "Arbil",
+   "Babil",
+   "Basra",
+   "Dahuk",
+   "Dhi Qar",
+   "Diyala",
+   "Guvernementet Bagdad",
+   "Karbala",
+   "Kirkuk",
+   "Maysan",
+   "Najaf",
+   "Ninawa",
+   "Saladin",
+   "Sulaymaniyya",
+   "Wasit",
+   "al-Anbar",
+   "al-Qadisiyya"
+  ],
+  "ta": [
+   "அல் - காதிசிய மாகாணம்",
+   "அல் அன்பார் கோவெர்னோரே",
+   "எர்பில் மாகாணம்",
+   "கர்பலா மாகாணம்",
+   "கிர்குக் மாகாணம்",
+   "சலடின் மாகாணம்",
+   "சுலைமானியா மாகாணம்",
+   "டொஹுக் கோவெர்னோரேட்",
+   "தி கார் மாகாணம்",
+   "தியாலா மாகாணம்",
+   "நஜாப் மாகாணம்",
+   "நீனவா மாகாணம்",
+   "பாக்தாத் மாகாணம்",
+   "பாபில் கவர்னரேட்",
+   "பாஸ்ரா மாகாணம்",
+   "முத்தன்னா மாகாணம்",
+   "மேசான் மாகாணம்",
+   "வசிட் மாகாணம்"
+  ],
+  "te": [
+   "అల్ అంబర్ గవర్నరేట్",
+   "అల్ ముతానా గవర్నరేట్",
+   "అల్-ఖాడిసియ్యాహ్ గవర్నరేట్",
+   "ఎర్బిల్ గవర్నరేట్",
+   "కార్బాలా గవర్నరేట్",
+   "కిర్కుక్ గవర్నరేట్",
+   "డియాలా గవర్నరేట్",
+   "డుహోక్ గవర్నరేట్",
+   "డోహుక్ గవర్నరేట్",
+   "ఢి ఖార్ గవర్నరేట్",
+   "నాజఫ్ గవర్నరేట్",
+   "బస్రా గవర్నరేట్",
+   "బాబిలోన్ గవర్నరేట్",
+   "మేసాన్ గవర్నరేట్",
+   "వాసిట్ గవర్నరేట్",
+   "సలాదిన్ గవర్నరేట్",
+   "సులాయ్మానియా గవర్నరేట్"
+  ],
+  "tg": [
+   "Вилояти Анбор",
+   "Вилояти Арбел",
+   "Вилояти Басра",
+   "Вилояти Бағдод",
+   "Вилояти Бобил",
+   "Вилояти Восит",
+   "Вилояти Даҳук",
+   "Вилояти Диёла",
+   "Вилояти Зиқор",
+   "Вилояти Карбало",
+   "Вилояти Майсон",
+   "Вилояти Мусанно",
+   "Вилояти Наҷаф",
+   "Вилояти Нинаво",
+   "Вилояти Салоҳаддин",
+   "Вилояти Сулаймония",
+   "Вилояти Тамим",
+   "Вилояти Қодисия"
+  ],
+  "th": [
+   "เขตผู้ว่าการกัรบะลาอ์",
+   "เขตผู้ว่าการคีร์คูก",
+   "เขตผู้ว่าการดะฮูก",
+   "เขตผู้ว่าการดิยาลา",
+   "เขตผู้ว่าการนินิเวห์",
+   "เขตผู้ว่าการบัสรา",
+   "เขตผู้ว่าการบาบิล",
+   "เขตผู้ว่าการมัยซาน",
+   "เขตผู้ว่าการวาซิฏ",
+   "เขตผู้ว่าการษีกอร",
+   "เขตผู้ว่าการอัรบีล",
+   "เขตผู้ว่าการอัลกอดิซียะฮ์",
+   "เขตผู้ว่าการอัลมุษันนา",
+   "เขตผู้ว่าการอัลอันบาร",
+   "เขตผู้ว่าการอัสซุลัยมานียะฮ์",
+   "เขตผู้ว่าการเศาะลาฮุดดีน",
+   "เขตผู้ว่าการแนแจฟ",
+   "เขตผู้ว่าการแบกแดด"
+  ],
+  "tr": [
+   "Babil ili",
+   "Basra ili",
+   "Bağdat ili",
+   "Diyala ili",
+   "Duhok ili",
+   "Enbar",
+   "Erbil ili",
+   "Kadisiye ili",
+   "Kerbela ili",
+   "Kerkük ili",
+   "Meysan ili",
+   "Müsenna ili",
+   "Necef ili",
+   "Nineve ili",
+   "Selahaddin ili",
+   "Süleymaniye ili",
+   "Vasıt ili",
+   "Zi Kar İli"
+  ],
+  "uk": [
+   "Анбар",
+   "Бабіль",
+   "Багдад",
+   "Басра",
+   "Васит",
+   "Дахук",
+   "Ді-Кар",
+   "Діяла",
+   "Ербіль",
+   "Кадісія",
+   "Кербела",
+   "Кіркук",
+   "Майсан",
+   "Мутанна",
+   "Наджаф",
+   "Найнава",
+   "Салах-ед-Дін",
+   "Сулейманія"
+  ],
+  "ur": [
+   "محافظہ اربیل",
+   "محافظہ الانبار",
+   "محافظہ بابل",
+   "محافظہ بصرہ",
+   "محافظہ بغداد",
+   "محافظہ دھوک",
+   "محافظہ دیالی",
+   "محافظہ ذی قار",
+   "محافظہ سلیمانیہ",
+   "محافظہ صلاح الدین",
+   "محافظہ قادسیہ",
+   "محافظہ مثنی",
+   "محافظہ میسان",
+   "محافظہ نجف",
+   "محافظہ نینوی",
+   "محافظہ واسط",
+   "محافظہ کربلا",
+   "محافظہ کرکوک"
+  ],
+  "uz": [
+   "Al Anbar muhofazoti",
+   "Arbil muhofazasi",
+   "Basra muhofazasi",
+   "Bobil muhofazasi",
+   "Diyola muhofazasi",
+   "Duhok muhofazasi",
+   "Karbalo muhofazasi",
+   "Kirkuk muhofazasi",
+   "Mayson muhofazasi",
+   "Musanno muhofazasi",
+   "Najaf muhofazasi",
+   "Saladin muhofazoti",
+   "Vosit muhofazasi",
+   "Zi Qor muhofazasi"
+  ],
+  "vi": [
+   "Tỉnh Al Anbar",
+   "Tỉnh Al Muthanna",
+   "Tỉnh Al-Qadisiyyah",
+   "Tỉnh Babylon",
+   "Tỉnh Basra",
+   "Tỉnh Dhi Qar",
+   "Tỉnh Diyala",
+   "Tỉnh Dohuk",
+   "Tỉnh Erbil",
+   "Tỉnh Karbala",
+   "Tỉnh Kirkuk",
+   "Tỉnh Maysan",
+   "Tỉnh Najaf",
+   "Tỉnh Ninawa",
+   "Tỉnh Saladin",
+   "Tỉnh Sulaymaniyah",
+   "Tỉnh Wasit"
+  ],
+  "zh": [
+   "卡尔巴拉省",
+   "卡爾巴拉省",
+   "卡迪西亚省",
+   "卡迪西亞省",
+   "埃尔比勒省",
+   "埃爾比勒省",
+   "基尔库克省",
+   "基爾庫克省",
+   "安巴尔省",
+   "安巴爾省",
+   "尼尼微省",
+   "巴士拉省",
+   "巴格达省",
+   "巴格達省",
+   "巴比伦省",
+   "巴比倫省",
+   "杜胡克省",
+   "济加尔省",
+   "濟加爾省",
+   "瓦西特省",
+   "穆萨纳省",
+   "穆薩納省",
+   "米桑省",
+   "納傑夫省",
+   "纳杰夫省",
+   "苏莱曼尼亚省",
+   "萨拉赫丁省",
+   "薩拉赫丁省",
+   "蘇萊曼尼亞省",
+   "迪亚拉省",
+   "迪亞拉省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Arbil",
+   "Bagdad",
+   "Basra",
+   "Mosoel",
+   "Sulaymaniyah",
+   "Tikrit"
+  ],
+  "am": [
+   "ባግዳድ"
+  ],
+  "ar": [
+   "أربيل",
+   "أم قصر",
+   "البصرة",
+   "الحلة",
+   "الحي",
+   "الديوانية",
+   "الرمادي",
+   "الزبير",
+   "السليمانية",
+   "السماوة",
+   "العمارة",
+   "الفاو",
+   "الفلوجة",
+   "الكرمة",
+   "الكوت",
+   "الكوفة",
+   "الموصل",
+   "الناصرية",
+   "النجف",
+   "بعقوبة",
+   "بغداد",
+   "تكريت",
+   "تلعفر",
+   "دهوك",
+   "زاخو",
+   "سامراء",
+   "سميل",
+   "عفك",
+   "كربلاء",
+   "ناحية يثرب"
+  ],
+  "az": [
+   "Bağdad",
+   "Bəsrə",
+   "Bааkubа",
+   "Dəhük",
+   "Fəllucə",
+   "Hillə",
+   "Kufə",
+   "Kərbəla",
+   "Mosul",
+   "Nəcəf",
+   "Nəsiriyyə",
+   "Ramadi",
+   "Süleymaniyyə",
+   "Səmərra",
+   "Tikrit",
+   "Təlafər",
+   "Umm-Kəsr",
+   "Zaxo",
+   "Əd-Divaniyyə",
+   "Əl-Küt",
+   "Əl-Аmаrа",
+   "Ərbil",
+   "Əs-Səmavə",
+   "Əz-Zübeyr",
+   "Аfаk"
+  ],
+  "be": [
+   "Баакуба",
+   "Багдад",
+   "Басра",
+   "Дахук",
+   "Заху",
+   "Кербела",
+   "Кут (Ірак)",
+   "Масул",
+   "Насірыя",
+   "Рамадзі",
+   "Самара",
+   "Сулейманія",
+   "Тыкрыт",
+   "Хіла",
+   "Эль-Амара",
+   "Эль-Куфа",
+   "Эль-Фалуджа",
+   "Эн-Наджаф",
+   "Эрбіль"
+  ],
+  "bg": [
+   "Арбил",
+   "Багдад",
+   "Бакуба",
+   "Басра",
+   "Дахук",
+   "Дивания",
+   "Кербала",
+   "Кут",
+   "Куфа",
+   "Мосул",
+   "Наджаф",
+   "Насирия",
+   "Рамади",
+   "Самара",
+   "Сулеймания",
+   "Тал Афар",
+   "Тикрит",
+   "Ум Касър",
+   "Фалуджа",
+   "Хила"
+  ],
+  "bn": [
+   "আমারাহ",
+   "আয-যুবায়ের",
+   "আর্বিল",
+   "আল হায়",
+   "আল-কারমাহ",
+   "আল-ফাও",
+   "আলি দিয়ানিয়াহ",
+   "কারবালা",
+   "কুট",
+   "কুফা",
+   "তিকরিত",
+   "দোহুক",
+   "নাজাফ",
+   "নাসিরিয়াহ",
+   "ফালুজা",
+   "বসরা",
+   "বাকুবাহ",
+   "বাগদাদ",
+   "মসুল",
+   "রামান্ডি",
+   "সামাওয়াহ",
+   "সামাররা",
+   "সুলায়মানিয়াহ",
+   "হিল্লাহ"
+  ],
+  "bo": [
+   "པ་ག་ཏ"
+  ],
+  "bs": [
+   "Al Hillah",
+   "Bagdad",
+   "Basra",
+   "Erbil",
+   "Kufa",
+   "Mosul"
+  ],
+  "ca": [
+   "Al Diwaniyah",
+   "Al-Faw",
+   "Amara",
+   "Arbela",
+   "Az-Zubayr",
+   "Bagdad",
+   "Bakuba",
+   "Bàssora",
+   "Duhok",
+   "Falluja",
+   "Hilla",
+   "Karbala",
+   "Kufa",
+   "Kut al-Amara",
+   "Mossul",
+   "Najaf",
+   "Nasiriyah",
+   "Ramadi",
+   "Samarra",
+   "Sulaimaniya",
+   "Tal Afar",
+   "Tikrit",
+   "Zakho"
+  ],
+  "ckb": [
+   "ئەلحەی",
+   "بەسرە",
+   "بەعقووبە",
+   "بەغدا",
+   "تکریت",
+   "تەلەعفەر",
+   "حللە",
+   "دھۆک",
+   "دیوانییە",
+   "زاخۆ",
+   "سامەڕا",
+   "سلێمانی",
+   "سێمێل",
+   "سەماوە",
+   "عەفەک",
+   "عەمارە",
+   "فاو",
+   "فەلووجە",
+   "مووسڵ",
+   "ناسریە",
+   "نەجەف",
+   "ڕەمادی",
+   "کووت",
+   "کووفە",
+   "کەربەلا",
+   "ھەولێر"
+  ],
+  "cs": [
+   "Bagdád",
+   "Basra",
+   "Bákubá",
+   "Dahúk",
+   "Fallúdža",
+   "Hillah",
+   "Irbíl",
+   "Karbalá",
+   "Kúfa",
+   "Kút",
+   "Mosul",
+   "Nadžaf",
+   "Násiríja",
+   "Ramádí",
+   "Sulejmánie",
+   "Sámarrá",
+   "Tal Afar",
+   "Tikrít",
+   "Umm Kasr"
+  ],
+  "cy": [
+   "Al Hillah",
+   "Baghdad",
+   "Basra",
+   "Fallujah",
+   "Mosul",
+   "Samarra",
+   "Tikrit"
+  ],
+  "da": [
+   "Al Diwaniyah",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Karmah",
+   "Al-Rumadi",
+   "Amarah",
+   "Arbil",
+   "Az Zubayr",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Dahuk",
+   "Fallujah",
+   "Hilla",
+   "Karbala",
+   "Kufah",
+   "Kut",
+   "Mosul",
+   "Najaf",
+   "Nasiriyah",
+   "Samarra",
+   "Samawah",
+   "Sulaymaniyah",
+   "Tikrit",
+   "Umm Qasr"
+  ],
+  "de": [
+   "Afak",
+   "Amara",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Diwaniyya",
+   "Dohuk",
+   "Erbil",
+   "Falludscha",
+   "Faw",
+   "Hilla",
+   "Kerbela",
+   "Kufa",
+   "Kut",
+   "Mossul",
+   "Nadschaf",
+   "Nasiriya",
+   "Ramadi",
+   "Samarra",
+   "Samawa",
+   "Semel",
+   "Sulaimaniyya",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zaxo",
+   "Zubair"
+  ],
+  "dv": [
+   "ބަޣުދާދު",
+   "ކޫފާ"
+  ],
+  "el": [
+   "Αζ Ζουμπέρ",
+   "Αλ Ντιβανίγια",
+   "Αλ-Καρμάχ",
+   "Αλ-Φο",
+   "Αλ-Χέι",
+   "Αμάρα",
+   "Βαγδάτη",
+   "Ερμπίλ",
+   "Ζάχο",
+   "Καρμπάλα",
+   "Κουτ",
+   "Κούφα",
+   "Μοσούλη",
+   "Μπάσρα",
+   "Μπακούμπα",
+   "Νασιρίγια",
+   "Νατζάφ",
+   "Νταχούκ",
+   "Ραμάντι",
+   "Σαμάβα",
+   "Σαμάρα",
+   "Σιμέλε",
+   "Σουλεϊμανίγια",
+   "Τικρίτ",
+   "Φαλούτζα",
+   "Χίλλα"
+  ],
+  "en": [
+   "Afak",
+   "Al Diwaniyah",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Karmah",
+   "Amarah",
+   "Az Zubayr",
+   "Baghdad",
+   "Baqubah",
+   "Basra",
+   "Duhok",
+   "Erbil",
+   "Fallujah",
+   "Hillah",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Najaf",
+   "Nasiriyah",
+   "Ramadi",
+   "Samarra",
+   "Samawah",
+   "Semel",
+   "Sulaymaniyah",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Yathrib Subdistrict",
+   "Zakho"
+  ],
+  "eo": [
+   "Amara",
+   "Arbil",
+   "Bagdado",
+   "Bakuba",
+   "Basra",
+   "Dihok",
+   "Divanija",
+   "Faluĝa",
+   "Fao",
+   "Hilla",
+   "Karbalo",
+   "Kufa",
+   "Kut",
+   "Mosulo",
+   "Nasirija",
+   "Naĝafo",
+   "Ramadi",
+   "Samaro",
+   "Samava",
+   "Sulajmanija",
+   "Tal Afar",
+   "Tikrit",
+   "Um-Kasr",
+   "Zaĥo",
+   "Zubajr"
+  ],
+  "es": [
+   "Al-Fao",
+   "Al-Hillah",
+   "Amara",
+   "Az Zubayr",
+   "Bagdad",
+   "Baquba",
+   "Basora",
+   "Diwaniya",
+   "Erbil",
+   "Faluya",
+   "Kerbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Nasiriya",
+   "Nohadra",
+   "Náyaf",
+   "Ramadi",
+   "Samarra",
+   "Samawah",
+   "Solimania",
+   "Tal Afar",
+   "Tikrit",
+   "Um Kasar",
+   "Zakho"
+  ],
+  "et": [
+   "Ad-Dīwānīyah",
+   "Al-Başrah",
+   "Al-Fallūjah",
+   "Al-Fāw",
+   "Al-Kūfah",
+   "Al-Kūt",
+   "Al-Ḩayy",
+   "Al-Ḩillah",
+   "Al-‘Amārah",
+   "An-Najaf",
+   "An-Nāşirīyah",
+   "Ar-Ramādī",
+   "Arbīl",
+   "As-Samāwah",
+   "As-Sulaymānīyah",
+   "Az-Zubayr",
+   "Bagdad",
+   "Ba‘qūbah",
+   "Dahūk",
+   "Karbalā’",
+   "Mosul",
+   "Sāmarrā'",
+   "Tall ‘Afar",
+   "Tikrīt",
+   "Umm Qaşr",
+   "Zākhū"
+  ],
+  "eu": [
+   "Al-Hillah",
+   "Amara",
+   "Arbil",
+   "Bagdad",
+   "Baquba",
+   "Basora",
+   "Diwaniya",
+   "Falluja",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Najaf",
+   "Nasiriya",
+   "Ramadi",
+   "Samarra",
+   "Sulaimaniya",
+   "Tikrit",
+   "Umm Qasr"
+  ],
+  "fa": [
+   "اربیل",
+   "الحی",
+   "الفاو",
+   "الکرمة",
+   "ام قصر",
+   "بصره",
+   "بعقوبه",
+   "بغداد",
+   "تلعفر",
+   "تکریت",
+   "حله",
+   "دهوک",
+   "دیوانیه",
+   "رمادی",
+   "زاخو",
+   "زبیر",
+   "سامرا",
+   "سلیمانیه",
+   "سماوه",
+   "سیمل",
+   "عفک",
+   "عماره",
+   "فلوجه",
+   "موصل",
+   "ناصریه",
+   "نجف",
+   "کربلا",
+   "کوت",
+   "کوفه",
+   "یثرب"
+  ],
+  "fi": [
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Karmah",
+   "Al-Kut",
+   "Amara",
+   "Arbil",
+   "Az Zubayr",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Dahuk",
+   "Diwaniyya",
+   "Falluja",
+   "Hilla",
+   "Karbala",
+   "Kufa",
+   "Mosul",
+   "Najaf",
+   "Nasiriyya",
+   "Ramadi",
+   "Samarra",
+   "Samawa",
+   "Sulaimaniyya",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "fo": [
+   "Bagdad"
+  ],
+  "fr": [
+   "Afak",
+   "Al-Amara",
+   "Al-Hay",
+   "Al-Karmah",
+   "Az Zubayr",
+   "Bagdad",
+   "Bakouba",
+   "Bassorah",
+   "Dahuk",
+   "Diwaniya",
+   "Erbil",
+   "Falloujah",
+   "Fao",
+   "Hilla",
+   "Kerbala",
+   "Koufa",
+   "Kut",
+   "Mossoul",
+   "Nadjaf",
+   "Nassiriya",
+   "Ramadi",
+   "Samarra",
+   "Samawa",
+   "Semel",
+   "Souleimaniye",
+   "Tall Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "ga": [
+   "Al Diwaniyah",
+   "Al-Faw",
+   "Amarah",
+   "Bagdad",
+   "Baqubah",
+   "Basra",
+   "Duhok",
+   "Fallujah",
+   "Hewlêr",
+   "Hillah",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Najaf",
+   "Nasiriya",
+   "Ramadi",
+   "Samarra",
+   "Samawah",
+   "Sulaymaniyah",
+   "Tikrit",
+   "Umm Qasr"
+  ],
+  "gl": [
+   "Al-Hillah",
+   "Arbil",
+   "Bagdad",
+   "Basora",
+   "Faluxa",
+   "Mosul",
+   "Najaf",
+   "Samarra",
+   "Samawah",
+   "Tikrit",
+   "Zaxo"
+  ],
+  "gn": [
+   "Bagdad"
+  ],
+  "gu": [
+   "અમરાહ",
+   "અલ દિવાનીયાહ",
+   "અલ-કરમાહ",
+   "અલ-ફો",
+   "અલ-હે",
+   "એઝ ઝુબાયર",
+   "એરબિલ",
+   "કરબલા",
+   "કુટ",
+   "કુફા",
+   "તિક્રીત",
+   "દોહુક",
+   "નાસિરિયાહ",
+   "ફલૂજહ",
+   "બગદાદ",
+   "બાક્બાહ",
+   "મોસુલ",
+   "રામદી",
+   "સમારા",
+   "સમાવાહ",
+   "સુલેમાનયા",
+   "હિલ્લાહ"
+  ],
+  "ha": [
+   "Al-Faw",
+   "Bagdaza",
+   "Basra",
+   "Karbala",
+   "Kufa",
+   "Najaf"
+  ],
+  "he": [
+   "א-סמאווה",
+   "אום קאסר",
+   "אל דיואניה",
+   "אל-חי (עיראק)",
+   "אל-כות",
+   "אל-פאו",
+   "ארביל",
+   "בגדאד",
+   "בעקובה",
+   "בצרה",
+   "דהוכ",
+   "זאכו",
+   "זובייר",
+   "חילה",
+   "כופה",
+   "כרבלא",
+   "מוסול",
+   "נג'ף",
+   "נסיריה",
+   "סאמרא",
+   "סולימאניה",
+   "סימל",
+   "עמארה",
+   "פלוג'ה",
+   "רמאדי",
+   "תיכרית",
+   "תלעפר"
+  ],
+  "hi": [
+   "अज़ ज़ुबैर",
+   "अफ़ाक",
+   "अमाराह",
+   "अरबिल",
+   "अल -हैय",
+   "अल दीवानियाह",
+   "अल-करमाह",
+   "अल-फ़ॉ",
+   "उम्म कसर",
+   "करबला",
+   "कूट",
+   "कूफ़ा",
+   "ज़ाख़ो",
+   "टिकरीत",
+   "तल अफ़र",
+   "दोहुक",
+   "नजफ़",
+   "नासिरियाह",
+   "फालूजाह",
+   "बग़दाद",
+   "बसरा",
+   "बाकूबाह",
+   "मोसुल",
+   "यथरिब उप-ज़िला",
+   "रमादी",
+   "समावाह",
+   "सामर्रा",
+   "सुलेमानियाः",
+   "सेमेल",
+   "हिल्लाह"
+  ],
+  "hr": [
+   "Arbil",
+   "Bagdad",
+   "Basra",
+   "Mosul",
+   "Samarra",
+   "Sulejmanija",
+   "Tikrit"
+  ],
+  "ht": [
+   "Bagdad"
+  ],
+  "hu": [
+   "Amára",
+   "Baakúba",
+   "Bagdad",
+   "Baszra",
+   "Dahúk",
+   "Dívánijja",
+   "Erbíl",
+   "Fallúdzsa",
+   "Fao",
+   "Hilla",
+   "Kerbela",
+   "Kúfa",
+   "Kút",
+   "Moszul",
+   "Nedzsef",
+   "Nászirijja",
+   "Ramádi",
+   "Szamarra",
+   "Szamáva",
+   "Szulejmánijja",
+   "Tikrit",
+   "Umm Kászr",
+   "Zahó"
+  ],
+  "hy": [
+   "Բաղդադ",
+   "Բասրա",
+   "Բաքուբա",
+   "Էդ Դիվանիա",
+   "Էլ-Ամարա",
+   "Էլ-Քութ",
+   "Էն Նասիրիա",
+   "Էր-Ռամադի",
+   "Էրբիլ",
+   "Թիքրիթ",
+   "Հիլլա",
+   "Մոսուլ",
+   "Նաջաֆ",
+   "Սամավահ",
+   "Սամարրա",
+   "Սուլեյմանիա",
+   "Քարբալա",
+   "ալ-Քուֆա"
+  ],
+  "id": [
+   "Al Diwaniyah",
+   "Al-'Amarah",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Hillah",
+   "Al-Karmah",
+   "Al-Kut",
+   "An-Nashiriyah",
+   "Arbil",
+   "As-Sulaimaniyah",
+   "Az Zubayr",
+   "Ba'qubah",
+   "Bagdad",
+   "Basra",
+   "Dahuk",
+   "Fallujah",
+   "Karbala",
+   "Kufah",
+   "Mosul",
+   "Najaf",
+   "Ramadi",
+   "Samarra",
+   "Samawah",
+   "Tikrit",
+   "Umm Qashr"
+  ],
+  "is": [
+   "Arbil",
+   "Bagdad",
+   "Basra",
+   "Mósúl",
+   "Ramadi",
+   "Tikrit",
+   "Umm Qasr"
+  ],
+  "it": [
+   "Afak",
+   "Al-'Amara",
+   "Al-Diwaniyya",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Hilla",
+   "Al-Karmah",
+   "Al-Kut",
+   "Az-Zubayr",
+   "Ba'quba",
+   "Baghdad",
+   "Bassora",
+   "Dihok",
+   "Erbil",
+   "Falluja",
+   "Kerbela",
+   "Kufa",
+   "Mosul",
+   "Najaf",
+   "Nasiriyya",
+   "Ramadi",
+   "Samarra",
+   "Samawa",
+   "Sulaymaniyya",
+   "Tell Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "ja": [
+   "アマーラ",
+   "アルビール",
+   "アル・カルマ",
+   "アル・ハイ",
+   "アル＝ファオ",
+   "ウンム・カスル",
+   "カルバラー",
+   "クート",
+   "クーファ",
+   "サマーワ",
+   "サーマッラー",
+   "ザーホー",
+   "スレイマニヤ",
+   "ズバイル",
+   "タル・アファル",
+   "ティクリート",
+   "ディーワーニーヤ",
+   "ドホーク",
+   "ナジャフ",
+   "ナーシリーヤ",
+   "バアクーバ",
+   "バグダード",
+   "バスラ",
+   "ヒッラ",
+   "ファルージャ",
+   "モースル",
+   "ラマーディー"
+  ],
+  "ka": [
+   "ალ-დივანია",
+   "ალ-ზუბაირი",
+   "ბააქუბა",
+   "ბასრა",
+   "ბაღდადი",
+   "დაჰუკი",
+   "ელ-ამარა",
+   "ელ-კუთი",
+   "ერბილი",
+   "თიქრითი",
+   "მოსული",
+   "ნასირია",
+   "ნაჯაფი",
+   "რამადი",
+   "სამავა",
+   "სამარა",
+   "სულეიმანია",
+   "ფალუჯა",
+   "ქარბალა",
+   "ქუფა",
+   "ჰილა"
+  ],
+  "kk": [
+   "Баакуба қаласы",
+   "Басра",
+   "Бағдат",
+   "Заху",
+   "Кербела",
+   "Куфа",
+   "Мосул",
+   "Насирия",
+   "Нәджәф",
+   "Самарра",
+   "Талль-Афар",
+   "Тикрит",
+   "Умм-Каср",
+   "Эд-Дивания",
+   "Эз-Зубайр",
+   "Эль-Амара қаласы",
+   "Эль-Кут",
+   "Эль-Фаллуджа",
+   "Эр-Рамади",
+   "Эрбиль",
+   "Эс-Самава"
+  ],
+  "kl": [
+   "Arbil",
+   "Baghdad",
+   "Basra",
+   "Mosul",
+   "Najaf"
+  ],
+  "kn": [
+   "ಅಜ್ ಜುಬಾಯರ್",
+   "ಅಮರಾಹ್",
+   "ಅಲ್ ದಿವಾನಿಯಃ",
+   "ಅಲ್ ಹೇ",
+   "ಅಲ್-ಕರ್ಮ",
+   "ಅಲ್-ಫಾ",
+   "ಎರ್ಬಿಲ್",
+   "ಕಟ್",
+   "ಕರ್ಬಲಾ",
+   "ಕುಫಾ",
+   "ಟಿಕ್ರಿಟ್",
+   "ದೋಹುಕ್",
+   "ನಾಸಿರಿಯಾಹ್",
+   "ಫಾಲುಜಾ",
+   "ಬಾಕ್ಬಾಹ್",
+   "ಬಾಗ್ದಾದ್",
+   "ಮೊಸುಲ್",
+   "ರಾಮದಿ",
+   "ಸಮರ",
+   "ಸಮವಾ",
+   "ಸುಲೈಮಾನಿಯಾ",
+   "ಹಿಲ್ಲಾ"
+  ],
+  "ko": [
+   "나시리야",
+   "나자프",
+   "다후크",
+   "디와니야",
+   "라마디",
+   "모술",
+   "바그다드",
+   "바스라",
+   "바쿠바",
+   "사마라",
+   "사마와",
+   "술라이마니야",
+   "아르빌",
+   "아마라",
+   "알 카마하",
+   "알파우",
+   "알하이",
+   "움카스르",
+   "자호",
+   "주바이르",
+   "카르발라",
+   "쿠트",
+   "쿠파",
+   "탈아파르",
+   "티크리트",
+   "팔루자",
+   "힐라"
+  ],
+  "ku": [
+   "Besra",
+   "Bexda",
+   "Dihok",
+   "Hewlêr",
+   "Hîleh",
+   "Kerbela",
+   "Kufe",
+   "Mûsil",
+   "Nasiriye",
+   "Necef",
+   "Samerra",
+   "Silêmanî",
+   "Sêmêl",
+   "Telefer",
+   "Tikrît",
+   "Zaxo"
+  ],
+  "ky": [
+   "Багдад",
+   "Басра",
+   "Кербела",
+   "Мосeл",
+   "Эс-Самава"
+  ],
+  "lb": [
+   "Bagdad",
+   "Kufa"
+  ],
+  "lt": [
+   "Al Divanija",
+   "Al-Fou",
+   "Al-Hajus",
+   "Al-Karma",
+   "Amara",
+   "Az Zubairas",
+   "Bagdadas",
+   "Bakuba",
+   "Basra",
+   "Dochukas",
+   "Erbilis",
+   "Faludža",
+   "Hila",
+   "Kerbela",
+   "Kufa",
+   "Kutas",
+   "Mosulas",
+   "Nadžafas",
+   "Nasirija",
+   "Ramadis",
+   "Samara",
+   "Samava",
+   "Suleimanija",
+   "Tikritas",
+   "Um Kasras"
+  ],
+  "lv": [
+   "Alhaja",
+   "Amāra",
+   "Az Zubaira",
+   "Bagdāde",
+   "Bakuba",
+   "Basra",
+   "Dahuka",
+   "Dīvānīja",
+   "Erbīla",
+   "Faludža",
+   "Fao",
+   "Hilla",
+   "Karma",
+   "Kerbela",
+   "Kuta",
+   "Kūfa",
+   "Mosula",
+   "Nedžefa",
+   "Nāsirīja",
+   "Ramadi",
+   "Semāva",
+   "Suleimānija",
+   "Sāmarra",
+   "Tikrīta"
+  ],
+  "mg": [
+   "Baghdad",
+   "Bassora"
+  ],
+  "mi": [
+   "Arbil",
+   "Baqubah",
+   "Basra",
+   "Hillah",
+   "Mosul",
+   "Najaf",
+   "Nasiriyah",
+   "Pākatata",
+   "Suleymaniyah"
+  ],
+  "mk": [
+   "Багдад",
+   "Бакуба",
+   "Басра",
+   "Ербил",
+   "Мосул",
+   "Самара"
+  ],
+  "ml": [
+   "ഇർബിൽ",
+   "കൂഫ",
+   "കർബല",
+   "തിൿരീത്തു്",
+   "നജാഫ്",
+   "ഫല്ലൂജ",
+   "ബസറ",
+   "ബാഗ്ദാദ്",
+   "മൊസൂൾ",
+   "റമാദി",
+   "സുലൈമാനിയ"
+  ],
+  "mn": [
+   "Багдад",
+   "Басра",
+   "Мосул хот",
+   "Самарра"
+  ],
+  "mr": [
+   "अमरह",
+   "अर्बिल",
+   "अल दिवाणीयाह",
+   "अल-करमाह",
+   "अल-फॉ",
+   "अल-हय",
+   "एझ झुबैर",
+   "करबळा",
+   "कुट",
+   "कुफा",
+   "तिक्रीत",
+   "दोहुक",
+   "नजफ",
+   "नशीरीयाह",
+   "फुलुजा",
+   "बगदाद",
+   "बसरा",
+   "बाक्बाह",
+   "मोसुल",
+   "रामदी",
+   "समरा",
+   "सामवाह",
+   "सुलेमानिया",
+   "हिल्लाह"
+  ],
+  "ms": [
+   "Al Diwaniyah",
+   "Al-'Amarah",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Hillah",
+   "Al-Karmah",
+   "Al-Kut",
+   "Arbil",
+   "Az Zubayr",
+   "Baghdad",
+   "Baqubah",
+   "Basra",
+   "Dahuk",
+   "Fallujah",
+   "Karbala",
+   "Kufah",
+   "Mosul",
+   "Najaf",
+   "Nasiriyah",
+   "Ramadi",
+   "Samarra",
+   "Samawah",
+   "Sulaymaniyah",
+   "Tikrit",
+   "Umm Qasr"
+  ],
+  "mt": [
+   "Bagdad",
+   "Basra",
+   "Samarra"
+  ],
+  "my": [
+   "ကရ်ဘလာ",
+   "ဆမ်မာရာမြို့",
+   "ဘဂ္ဂဒက်မြို့"
+  ],
+  "nb": [
+   "Al-Amarah",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Hilla",
+   "Al-Karmah",
+   "Al-Ramadi",
+   "Arbil",
+   "Az Zubayr",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Dahuk",
+   "Diwaniya",
+   "Fallujah",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Najaf",
+   "Nasiriyah",
+   "Samarra",
+   "Samawah",
+   "Suleimania",
+   "Sumel",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "ne": [
+   "एर्बिल",
+   "कुफा",
+   "बगदाद",
+   "मोसुल"
+  ],
+  "nl": [
+   "Afak",
+   "Al Diwaniyah",
+   "Al Koet",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Karmah",
+   "Amarah",
+   "Arbil",
+   "As-Samawah",
+   "Az Zubayr",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Duhok",
+   "Fallujah",
+   "Hilla",
+   "Karbala",
+   "Koefa",
+   "Mosoel",
+   "Najaf",
+   "Nasiriyah",
+   "Ramadi",
+   "Samarra",
+   "Semel",
+   "Sulaymaniyah",
+   "Tel Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "pa": [
+   "ਅਰਬੀਲ",
+   "ਕਰਬਲਾ",
+   "ਕੂਫ਼ਾ",
+   "ਤਿਕਰੀਤ",
+   "ਨਜਫ਼",
+   "ਫ਼ਲੂਜਾ",
+   "ਬਗਦਾਦ",
+   "ਬਸਰਾ",
+   "ਮੋਸਲ",
+   "ਰਮਾਦੀ",
+   "ਸਾਮਰਾ"
+  ],
+  "pl": [
+   "Ad-Diwanijja",
+   "Afak",
+   "Al-Falludża",
+   "Al-Fau",
+   "Al-Hay",
+   "Al-Hilla",
+   "Al-Karmah",
+   "Al-Kufa",
+   "Al-Kut",
+   "Amara",
+   "An-Nadżaf",
+   "Ar-Ramadi",
+   "As-Sulajmanijja",
+   "Az-Zubajr",
+   "Bagdad",
+   "Bakuba",
+   "Basra",
+   "Dahuk",
+   "Irbil",
+   "Karbala",
+   "Mosul",
+   "Nasirijja",
+   "Sajmajl",
+   "Samarra",
+   "Samawa",
+   "Tall Afar",
+   "Tikrit",
+   "Umm Kasr",
+   "Zachu"
+  ],
+  "ps": [
+   "اربیل ولایت",
+   "بغداد",
+   "تکریت",
+   "حله",
+   "رمادي",
+   "کربلا"
+  ],
+  "pt": [
+   "Al-Faw",
+   "Al-Hillah",
+   "Amara",
+   "An-Najaf",
+   "Arbil",
+   "As-Sulaymaniyah",
+   "Bagdá",
+   "Baquba",
+   "Baçorá",
+   "Carbala",
+   "Cufa",
+   "Diwaniya",
+   "Dohuk",
+   "Falluja",
+   "Karbala",
+   "Kut",
+   "Mossul",
+   "Nassíria",
+   "Ramadi",
+   "Samarra",
+   "Samawa",
+   "Suleimânia",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "qu": [
+   "Bagdad"
+  ],
+  "ro": [
+   "Afak",
+   "Al Diwaniyah",
+   "Al Hillah",
+   "Amarah",
+   "Ar Ramadi",
+   "Arbil",
+   "As Sulaymaniyah",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Dahuk",
+   "Fallujah",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Najaf",
+   "Nassiriya",
+   "Samarra",
+   "Samawah",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho"
+  ],
+  "ru": [
+   "Афак",
+   "Баакуба",
+   "Багдад",
+   "Басра",
+   "Дахук",
+   "Заху",
+   "Карма",
+   "Кербела",
+   "Мосул",
+   "Насирия",
+   "Самарра",
+   "Сулеймания",
+   "Сумайиль",
+   "Талль-Афар",
+   "Тикрит",
+   "Умм-Каср",
+   "Эд-Дивания",
+   "Эз-Зубайр",
+   "Эль-Амара",
+   "Эль-Кут",
+   "Эль-Куфа",
+   "Эль-Фаллуджа",
+   "Эль-Фао",
+   "Эль-Хай",
+   "Эль-Хилла",
+   "Эн-Наджаф",
+   "Эр-Рамади",
+   "Эрбиль",
+   "Эс-Самава"
+  ],
+  "sd": [
+   "بصرو",
+   "بغداد",
+   "موصل شهر",
+   "ڪربلا",
+   "ڪوفو"
+  ],
+  "si": [
+   "අමාරා",
+   "අල් දිවනියා",
+   "අල් ෆාවෝ",
+   "අල්-කර්මාහ්",
+   "අල්-හේ",
+   "අස් සුබයිර්",
+   "එර්බිල්",
+   "කර්බලා",
+   "කුට්",
+   "කුෆා",
+   "ටික්රිට්",
+   "ඩොහුක්",
+   "නසිරියා",
+   "බකුබා",
+   "බැග්ඩැඩ්",
+   "මොසුල්",
+   "රමදී",
+   "සමර්රා",
+   "සමවා",
+   "සුලයිමනියා",
+   "හිලා",
+   "ෆෝලුජා"
+  ],
+  "sk": [
+   "An-Nadžaf",
+   "Arbíl",
+   "Bagdad",
+   "Basra",
+   "Mosul",
+   "Ramádí",
+   "Samarra"
+  ],
+  "sl": [
+   "Al Karmah",
+   "Amara",
+   "Arbil",
+   "Bagdad",
+   "Bakuba",
+   "Basra",
+   "Duhok",
+   "Faludža",
+   "Hila",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Nadžaf",
+   "Nasirija",
+   "Ramadi",
+   "Samara",
+   "Samava",
+   "Sulajmanija",
+   "Tikrit"
+  ],
+  "sn": [
+   "Baghdad"
+  ],
+  "so": [
+   "Baqdaad",
+   "Basra",
+   "Erbil",
+   "Karbalaa",
+   "Kuufa",
+   "Mowsil",
+   "Tikriit"
+  ],
+  "sq": [
+   "Bagdadi",
+   "Basra",
+   "Erbili",
+   "Kufe",
+   "Nexhef",
+   "Qerbelaja",
+   "Sulejmanije",
+   "Zaho"
+  ],
+  "sr": [
+   "Ramadi",
+   "Багдад",
+   "Басра",
+   "Ербил",
+   "Карбала",
+   "Куфа",
+   "Мосул",
+   "Насирија",
+   "Наџаф",
+   "Самара",
+   "Сулејманија",
+   "Тел Афар",
+   "Тикрит",
+   "Фалуџа"
+  ],
+  "sv": [
+   "Al Fāw",
+   "Al-Amara",
+   "Al-Diwaniyya",
+   "Al-Hai",
+   "Al-Hilla",
+   "Al-Karmah",
+   "Al-Kut",
+   "Al-Samawa",
+   "Arbil",
+   "Bagdad",
+   "Baquba",
+   "Basra",
+   "Dahuk",
+   "Karbala",
+   "Kufa",
+   "Mosul",
+   "Najaf",
+   "Samarra",
+   "Simele",
+   "Sulaymaniyya",
+   "Tal Afar",
+   "Tikrit",
+   "Umm Qasr",
+   "Zakho",
+   "al-Falluja",
+   "al-Ramadi",
+   "an-Nasiriyya",
+   "az-Zubayr",
+   "‘Afak"
+  ],
+  "sw": [
+   "Baghdad",
+   "Basra",
+   "Fallujah",
+   "Karbala",
+   "Kufa",
+   "Mosul",
+   "Najaf",
+   "Ramadi",
+   "Samarra",
+   "Sulaymaniyah",
+   "Tal Afar",
+   "Tikrit",
+   "Zakho"
+  ],
+  "ta": [
+   "அர்பில்",
+   "அல் டிவாநீயா",
+   "அல் நசிரியா",
+   "அல்-பாவ்",
+   "அல்-ஹாய்",
+   "அஸ் ஸுபையர்",
+   "ஆள்-கர்மஹ்",
+   "எமாரஹ்",
+   "கர்பலா",
+   "கில்லா",
+   "குட்",
+   "குபா",
+   "சமாவாஹ்",
+   "சாமர்ரா",
+   "சுலமனியா",
+   "டிக்ரிட்",
+   "டொஹுக்",
+   "நஜாப்",
+   "பகுதாது",
+   "பசுரா",
+   "பாகுபஹ்",
+   "பாலுஜாஹ்",
+   "மோசுல்",
+   "ராமடி"
+  ],
+  "te": [
+   "అజ్ జుబాయర్",
+   "అమరా",
+   "అల్ దివానియ",
+   "అల్-ఫ",
+   "అల్-హే",
+   "ఆల్-కర్మ",
+   "ఎర్బిల్",
+   "కర్బాలా",
+   "కుట్",
+   "కూఫా",
+   "టిక్ రీత్",
+   "దొహుక్",
+   "నసీరియా",
+   "ఫాల్లుజాహ్",
+   "బాకూబా",
+   "బాగ్దాద్",
+   "మౌసుల్",
+   "రమాది",
+   "సమర్రా",
+   "సమవ",
+   "సులేమనియాహ్",
+   "హిల్లా"
+  ],
+  "tg": [
+   "Арбил",
+   "Басра",
+   "Бағдод",
+   "Карбало",
+   "Куфа",
+   "Мавсил",
+   "Наҷаф",
+   "Носирия",
+   "Самова",
+   "Сомарро",
+   "Сулаймония",
+   "Ҳилла"
+  ],
+  "th": [
+   "กัรบะลาอ์",
+   "คูฟาฮ์",
+   "ซามารา",
+   "ดะฮูก",
+   "ตัลอะฟัร",
+   "ติกรีต",
+   "บะอ์กูบะฮ์",
+   "บัสรา",
+   "ฟัลลูจาห์",
+   "อัดดีวานียะฮ์",
+   "อันนาศิรียะฮ์",
+   "อัรบีล",
+   "อัรเราะมาดี",
+   "อัล ฟา",
+   "อัล เฮย์",
+   "อัล-คาร์มาฮ์",
+   "อัลกูต",
+   "อัลอะมาเราะฮ์",
+   "อัลฮิลละฮ์",
+   "อัสซะมาวะฮ์",
+   "อัสซุลัยมานียะฮ์",
+   "แนแจฟ",
+   "แบกแดด",
+   "แอซ ซูแบร์",
+   "โมซูล"
+  ],
+  "tk": [
+   "Bagdat"
+  ],
+  "tl": [
+   "Baghdad",
+   "Baqubah",
+   "Basra",
+   "Kërbëlâ",
+   "Nëdzëf"
+  ],
+  "to": [
+   "Pekitati"
+  ],
+  "tr": [
+   "Al-Hay",
+   "Al-Karmah",
+   "Amare",
+   "Bakuba",
+   "Basra",
+   "Bağdat",
+   "Divaniye",
+   "Duhok",
+   "El-Fav",
+   "Erbil",
+   "Ez-Zubeyr",
+   "Felluce",
+   "Hilla",
+   "Kerbela",
+   "Kufe",
+   "Kutülamare",
+   "Musul",
+   "Nasiriye",
+   "Necef",
+   "Ramadi",
+   "Samarra",
+   "Semave",
+   "Semel",
+   "Süleymaniye",
+   "Telafer",
+   "Tikrit",
+   "Um Kasr",
+   "Zaho"
+  ],
+  "tt": [
+   "Багдад",
+   "Бәкубә",
+   "Бәсрә",
+   "Гамәрә",
+   "Дәһук",
+   "Зөбәер (шәһәр)",
+   "Күфә",
+   "Кәрбәлаэ",
+   "Көт (шәһәр)",
+   "Мосул",
+   "Насыйрия",
+   "Нәҗәф",
+   "Рәмади",
+   "Самәрраэ",
+   "Сәмавә",
+   "Сөләймания",
+   "Тикрит",
+   "Тәл-Гафәр",
+   "Фәллуҗә",
+   "Хиллә",
+   "Әл-Дивания",
+   "Әрбил",
+   "Өмм-Каср"
+  ],
+  "ug": [
+   "ئەربىل",
+   "باغداد",
+   "سۇلەيمانىيە",
+   "سەماۋە",
+   "كۇفە",
+   "كەربەلا",
+   "مەۋسىل",
+   "نەجەف"
+  ],
+  "uk": [
+   "Аз-Зубайр",
+   "Аль-Діванія",
+   "Аль-Кут",
+   "Баакуба",
+   "Багдад",
+   "Басра",
+   "Дахук",
+   "Ель-Амара",
+   "Ель-Карма",
+   "Ель-Фао",
+   "Ель-Хай",
+   "Ен-Наджаф",
+   "Ер-Рамаді",
+   "Ербіль",
+   "Заху",
+   "Кербела",
+   "Куфа",
+   "Мосул",
+   "Насірія",
+   "Самава",
+   "Самарра",
+   "Сулейманія",
+   "Таль-Афар",
+   "Тікрит",
+   "Умм-Каср",
+   "Фаллуджа",
+   "Хілла"
+  ],
+  "ur": [
+   "اربیل",
+   "ال-فاو",
+   "ال-کارماح",
+   "الحی، عراق",
+   "العمارہ",
+   "ام قصر",
+   "بصرہ",
+   "بعقوبہ",
+   "بغداد",
+   "تلعفر",
+   "تکریت",
+   "حلہ",
+   "دہوک",
+   "دیوانیہ",
+   "رمادی",
+   "زاخو",
+   "زبیر",
+   "سامراء",
+   "سلیمانیہ",
+   "سماوہ",
+   "فلوجہ",
+   "موصل",
+   "ناصریہ",
+   "نجف",
+   "کربلا",
+   "کوت العمارہ",
+   "کوفہ",
+   "یثرب، عراق"
+  ],
+  "uz": [
+   "Afak",
+   "Al-Fav",
+   "Al-Hay",
+   "Al-Zubayr",
+   "Arbil",
+   "Bagʻdod",
+   "Basra",
+   "Duhok",
+   "Karbalo",
+   "Kufa",
+   "Mosul",
+   "Najaf",
+   "Nosiriya",
+   "Samarra",
+   "Samova",
+   "Simele",
+   "Sulaymoniya"
+  ],
+  "vi": [
+   "Al Diwaniyah",
+   "Al-Faw",
+   "Al-Hay",
+   "Al-Karmah",
+   "Amarah",
+   "Az Zubayr",
+   "Bagdad",
+   "Baqubah",
+   "Basra",
+   "Dohuk",
+   "Erbil",
+   "Fallujah",
+   "Hillah",
+   "Karbala",
+   "Kufa",
+   "Kut",
+   "Mosul",
+   "Nasiriyah",
+   "Ramadi",
+   "Samarra",
+   "Samawah",
+   "Sulaymaniyah",
+   "Tikrit"
+  ],
+  "yo": [
+   "Baghdad"
+  ],
+  "zh": [
+   "乌姆盖萨尔",
+   "卡尔巴拉",
+   "卡爾巴拉",
+   "埃尔比勒",
+   "巴古拜",
+   "巴士拉",
+   "巴斯拉",
+   "巴格达",
+   "巴格達",
+   "希拉",
+   "库特",
+   "库费",
+   "庫特",
+   "庫瑪",
+   "庫費",
+   "扎胡",
+   "拉馬迪",
+   "拉马迪",
+   "提克里特",
+   "摩苏尔",
+   "摩蘇爾",
+   "法奥",
+   "法奧",
+   "泰勒阿費爾",
+   "泰勒阿费尔",
+   "烏姆蓋薩爾",
+   "祖拜爾",
+   "納傑夫",
+   "納杰夫",
+   "纳杰夫",
+   "纳西里耶",
+   "艾比爾",
+   "艾黑",
+   "苏莱曼尼亚",
+   "萨玛沃",
+   "萨迈拉",
+   "薩瑪沃",
+   "薩邁拉",
+   "蘇萊曼尼亞",
+   "西米勒",
+   "費盧傑",
+   "费卢杰",
+   "达霍克",
+   "迪瓦尼耶",
+   "達霍克",
+   "阿法克",
+   "阿馬拉",
+   "阿马拉"
+  ],
+  "zu": [
+   "i-Baghdad"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي العراقي",
+   "مجلس النواب العراقي"
+  ],
+  "bn": [
+   "ইরাকের কেন্দ্রীয় ব্যাংক"
+  ],
+  "ca": [
+   "Banc Central de l'Iraq",
+   "Parlament Iraquià"
+  ],
+  "ckb": [
+   "ئەنجومەنی نوێنەرانی عێراق",
+   "بانکی ناوەندیی عێراق"
+  ],
+  "cs": [
+   "Irácká centrální banka",
+   "Poslanecký sněm Iráku"
+  ],
+  "cy": [
+   "Cyngor Cynrychiolwyr Irac"
+  ],
+  "de": [
+   "Repräsentantenrat des Irak",
+   "Zentralbank des Irak"
+  ],
+  "el": [
+   "Κεντρική Τράπεζα του Ιράκ",
+   "Συμβούλιο των Αντιπροσώπων του Ιράκ"
+  ],
+  "en": [
+   "Central Bank of Iraq",
+   "Council of Representatives of Iraq"
+  ],
+  "eo": [
+   "Centra Banko de Irako",
+   "Konsilio de Reprezentantoj de Irako"
+  ],
+  "es": [
+   "Banco Central de Irak",
+   "Consejo de Representantes de Irak"
+  ],
+  "et": [
+   "Iraagi parlament"
+  ],
+  "eu": [
+   "Irakeko Ordezkarien Kontseilua"
+  ],
+  "fa": [
+   "بانک مرکزی عراق",
+   "مجلس نمایندگان عراق"
+  ],
+  "fi": [
+   "Irakin parlamentti"
+  ],
+  "fr": [
+   "Banque centrale d'Irak",
+   "Conseil des représentants"
+  ],
+  "ga": [
+   "Banc Ceannais na hIaráice"
+  ],
+  "he": [
+   "בית הנבחרים של עיראק",
+   "הבנק המרכזי של עיראק"
+  ],
+  "hy": [
+   "Իրաքի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Majelis Perwakilan Irak"
+  ],
+  "it": [
+   "Banca centrale dell'Iraq",
+   "Consiglio dei rappresentanti"
+  ],
+  "ja": [
+   "国民議会"
+  ],
+  "ka": [
+   "ერაყის წარმომადგენელთა საბჭო"
+  ],
+  "ko": [
+   "이라크 국민의회"
+  ],
+  "mk": [
+   "Централна банка на Ирак"
+  ],
+  "ms": [
+   "Bank Pusat Iraq",
+   "Majlis Perwakilan Iraq"
+  ],
+  "nb": [
+   "Iraks representantråd",
+   "Iraks sentralbank"
+  ],
+  "nl": [
+   "Parlement van Irak"
+  ],
+  "pl": [
+   "Rada Reprezentantów"
+  ],
+  "ro": [
+   "Banca Centrală a Irakului"
+  ],
+  "ru": [
+   "Совет представителей Ирака",
+   "Центральный банк Ирака"
+  ],
+  "sk": [
+   "Iracká centrálna banka"
+  ],
+  "sl": [
+   "Centralna banka Iraka",
+   "Predstavniški svet Iraka"
+  ],
+  "sr": [
+   "Централна банка Ирака"
+  ],
+  "sv": [
+   "Iraks representantråd"
+  ],
+  "ta": [
+   "இராக்கிய நடுவண் வங்கி"
+  ],
+  "th": [
+   "สภาผู้แทนราษฎรอิรัก"
+  ],
+  "tr": [
+   "Irak Merkez Bankası",
+   "Irak Temsilciler Konseyi"
+  ],
+  "tt": [
+   "Гыйрак вәкилләре советы",
+   "Гыйрак үзәк банкы"
+  ],
+  "uk": [
+   "Рада представників Іраку"
+  ],
+  "ur": [
+   "مرکزی بینک عراق"
+  ],
+  "uz": [
+   "Iroq Markaziy banki"
+  ],
+  "vi": [
+   "Quốc hội Iraq"
+  ],
+  "zh": [
+   "伊拉克中央銀行",
+   "伊拉克中央银行",
+   "伊拉克国民议会"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "محمد شياع السوداني",
+   "نزار آميدي"
+  ],
+  "az": [
+   "Məhəmməd Şiə Əl-Sudani"
+  ],
+  "be": [
+   "Мухамед Шыа ас-Судані"
+  ],
+  "bg": [
+   "Мохамед Шия Судани"
+  ],
+  "bn": [
+   "নিজার আমিদি",
+   "মোহাম্মদ শিয়া আল সুদানী"
+  ],
+  "ca": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "ckb": [
+   "محەممەد شیاع سوودانی",
+   "نزار ئامێدی"
+  ],
+  "cs": [
+   "Muhammad Šijá as-Súdání"
+  ],
+  "de": [
+   "Mohammed Schia' as-Sudani"
+  ],
+  "el": [
+   "Μοχάμεντ Σιά Αλ Σουντανί",
+   "Νιζάρ Αμιντί"
+  ],
+  "en": [
+   "Muhammad Shia' al-Sudani",
+   "Nizar Amidi"
+  ],
+  "eo": [
+   "Nizar Amidi"
+  ],
+  "es": [
+   "Mohammed Shia' Al Sudani",
+   "Nizar Amidi"
+  ],
+  "fa": [
+   "محمد شیاع السودانی",
+   "نزار آمیدی"
+  ],
+  "fi": [
+   "Mohammed Shia al-Sudani"
+  ],
+  "fr": [
+   "Mohammed Chia al-Soudani",
+   "Nizar Mohammed Saïd Amidi"
+  ],
+  "ga": [
+   "Mohammed Shia' Al Sudani",
+   "Nazar Muhammad Saeed"
+  ],
+  "ha": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "he": [
+   "מוחמד שייע אל סודאני",
+   "ניזאר אמידי"
+  ],
+  "hi": [
+   "निज़ार आमीदी"
+  ],
+  "hu": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "id": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "it": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "ja": [
+   "ニザール・アミディ",
+   "モハメド・シーア・アル・スダニ"
+  ],
+  "ka": [
+   "მოჰამედ შია ალ-სუდანი",
+   "ნიზარ ამიდი"
+  ],
+  "ko": [
+   "니자르 아미디",
+   "모하메드 시아 알수다니"
+  ],
+  "ku": [
+   "Nîzar Amêdî"
+  ],
+  "lb": [
+   "Mohammed Schia' as-Sudani"
+  ],
+  "nb": [
+   "Mohammed Shia’ al-Sudani",
+   "Nizar Amidi"
+  ],
+  "nl": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "pl": [
+   "Muhammad Szija as-Sudani"
+  ],
+  "pt": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "ro": [
+   "Mohammed Șia al-Sudani"
+  ],
+  "ru": [
+   "Мухаммед Шиа Аль-Судани",
+   "Низар Амиди"
+  ],
+  "sr": [
+   "Мухамед Шија Ал Судани",
+   "Низар Амиди"
+  ],
+  "sv": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "sw": [
+   "Mohammed Shia' Al Sudani",
+   "Nizar Amedi"
+  ],
+  "tg": [
+   "Муҳаммад Шиа ас-Судонӣ"
+  ],
+  "tr": [
+   "Muhammed Şii Sudani",
+   "Nizar Amidi"
+  ],
+  "tt": [
+   "Мөхәммәд Шиа Аль-Судани"
+  ],
+  "uk": [
+   "Мухаммед Шіа ас-Судані",
+   "Нізар Аміді"
+  ],
+  "ur": [
+   "محمد شیاع السودانی",
+   "نزار امیدی"
+  ],
+  "vi": [
+   "Mohammed Shia' Al Sudani"
+  ],
+  "zh": [
+   "尼扎尔·阿梅迪",
+   "穆罕默德·希亚·苏达尼",
+   "穆罕默德·希亞·蘇達尼"
+  ]
+ }
+}

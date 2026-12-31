@@ -1,0 +1,4842 @@
+{
+ "code": "IE",
+ "fiche": "Q27",
+ "nom": {
+  "af": [
+   "Republiek Ierland"
+  ],
+  "am": [
+   "አየርላንድ ሪፑብሊክ"
+  ],
+  "ar": [
+   "أيرلندا"
+  ],
+  "ay": [
+   "Irlandiya"
+  ],
+  "az": [
+   "İrlandiya"
+  ],
+  "be": [
+   "Ірландыя"
+  ],
+  "bg": [
+   "Ирландия"
+  ],
+  "bn": [
+   "আয়ারল্যান্ড"
+  ],
+  "bo": [
+   "ཨར་ལེན་ཌ།"
+  ],
+  "bs": [
+   "Irska"
+  ],
+  "ca": [
+   "Irlanda"
+  ],
+  "ckb": [
+   "کۆماری ئیرلەندا"
+  ],
+  "cs": [
+   "Irsko"
+  ],
+  "cy": [
+   "Iwerddon"
+  ],
+  "da": [
+   "Irland"
+  ],
+  "de": [
+   "Irland"
+  ],
+  "dv": [
+   "އަޔަލޭންޑުގެ ޖުމްހޫރިއްޔާ"
+  ],
+  "dz": [
+   "ཨའིརི་ལེནཌ"
+  ],
+  "el": [
+   "Ιρλανδία"
+  ],
+  "en": [
+   "Republic of Ireland"
+  ],
+  "eo": [
+   "Irlando"
+  ],
+  "es": [
+   "Irlanda"
+  ],
+  "et": [
+   "Iirimaa"
+  ],
+  "eu": [
+   "Irlandako Errepublika"
+  ],
+  "fa": [
+   "ایرلند"
+  ],
+  "fi": [
+   "Irlanti"
+  ],
+  "fj": [
+   "Ailadi"
+  ],
+  "fo": [
+   "Írland"
+  ],
+  "fr": [
+   "Irlande"
+  ],
+  "ga": [
+   "Éire"
+  ],
+  "gl": [
+   "Irlanda"
+  ],
+  "gn": [
+   "Irilánda"
+  ],
+  "gu": [
+   "આયર્લેન્ડ"
+  ],
+  "ha": [
+   "Ireland"
+  ],
+  "he": [
+   "אירלנד"
+  ],
+  "hi": [
+   "आयरलैण्ड"
+  ],
+  "hr": [
+   "Irska"
+  ],
+  "ht": [
+   "Ilann"
+  ],
+  "hu": [
+   "Írország"
+  ],
+  "hy": [
+   "Իռլանդիա"
+  ],
+  "id": [
+   "Republik Irlandia"
+  ],
+  "ig": [
+   "Ireland"
+  ],
+  "is": [
+   "Írska lýðveldið"
+  ],
+  "it": [
+   "Irlanda"
+  ],
+  "ja": [
+   "アイルランド"
+  ],
+  "ka": [
+   "ირლანდიის რესპუბლიკა"
+  ],
+  "kk": [
+   "Ирландия"
+  ],
+  "kl": [
+   "Irlandi"
+  ],
+  "km": [
+   "សាធារណរដ្ឋអៀរឡង់"
+  ],
+  "kn": [
+   "ಐರ್ಲೆಂಡ್ ಗಣರಾಜ್ಯ"
+  ],
+  "ko": [
+   "아일랜드"
+  ],
+  "ku": [
+   "Komara Îrlendayê"
+  ],
+  "ky": [
+   "Ирландия"
+  ],
+  "lb": [
+   "Irland"
+  ],
+  "lo": [
+   "ປະເທດອຽກລັງ"
+  ],
+  "lt": [
+   "Airija"
+  ],
+  "lv": [
+   "Īrija"
+  ],
+  "mg": [
+   "Irlanda"
+  ],
+  "mi": [
+   "Airangi"
+  ],
+  "mk": [
+   "Ирска"
+  ],
+  "ml": [
+   "റിപ്പബ്ലിക്ക് ഓഫ് അയർലണ്ട്"
+  ],
+  "mn": [
+   "Ирланд"
+  ],
+  "mr": [
+   "आयर्लंडचे प्रजासत्ताक"
+  ],
+  "ms": [
+   "Ireland"
+  ],
+  "mt": [
+   "Irlanda"
+  ],
+  "my": [
+   "အိုင်ယာလန်သမ္မတနိုင်ငံ"
+  ],
+  "nb": [
+   "Irland"
+  ],
+  "ne": [
+   "गणतन्त्र आयरल्यान्ड"
+  ],
+  "nl": [
+   "Ierland"
+  ],
+  "no": [
+   "Irland"
+  ],
+  "om": [
+   "Aayerlaandi"
+  ],
+  "pa": [
+   "ਆਇਰਲੈਂਡ"
+  ],
+  "pl": [
+   "Irlandia"
+  ],
+  "ps": [
+   "ايرلينډ جمهوريت"
+  ],
+  "pt": [
+   "Irlanda"
+  ],
+  "qu": [
+   "Irhallp'a"
+  ],
+  "rn": [
+   "Irlanda"
+  ],
+  "ro": [
+   "Irlanda"
+  ],
+  "ru": [
+   "Ирландия"
+  ],
+  "rw": [
+   "Irilande"
+  ],
+  "sd": [
+   "ريپبلڪ آف آئرلينڊ"
+  ],
+  "si": [
+   "අයර්ලන්ත ජනරජය"
+  ],
+  "sk": [
+   "Írsko"
+  ],
+  "sl": [
+   "Irska"
+  ],
+  "sm": [
+   "Ripapelika o Aialani"
+  ],
+  "sn": [
+   "Ireland"
+  ],
+  "so": [
+   "Ireland"
+  ],
+  "sq": [
+   "Republika e Irlandës"
+  ],
+  "sr": [
+   "Република Ирска"
+  ],
+  "sv": [
+   "Irland"
+  ],
+  "sw": [
+   "Eire"
+  ],
+  "ta": [
+   "அயர்லாந்து குடியரசு"
+  ],
+  "te": [
+   "రిపబ్లిక్ ఆఫ్ ఐర్లాండ్"
+  ],
+  "tg": [
+   "Ҷумҳурии Ирландия"
+  ],
+  "th": [
+   "ประเทศไอร์แลนด์"
+  ],
+  "tk": [
+   "Irlandiýa"
+  ],
+  "tl": [
+   "Irlanda"
+  ],
+  "to": [
+   "ʻAealani"
+  ],
+  "tr": [
+   "İrlanda"
+  ],
+  "tt": [
+   "Ирландия"
+  ],
+  "uk": [
+   "Ірландія"
+  ],
+  "ur": [
+   "جمہوریہ آئرلینڈ"
+  ],
+  "uz": [
+   "Irlandiya"
+  ],
+  "vi": [
+   "Ireland"
+  ],
+  "yo": [
+   "Írẹ́lándì"
+  ],
+  "zh": [
+   "愛爾蘭",
+   "愛爾蘭共和國",
+   "爱尔兰"
+  ],
+  "zu": [
+   "I-Ayilendi"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Ierland",
+   "Ierse Republiek"
+  ],
+  "ar": [
+   "آرسنال",
+   "آيرلندية",
+   "إيرلنده",
+   "إيرلندي",
+   "الجمهورية الأيرلندية",
+   "ايرلاندية",
+   "جمهورية آيرلندا",
+   "جمهورية أيرلندا",
+   "جمهورية أيرلندة",
+   "جمهورية إيرلندا",
+   "جمهورية إيرلندة",
+   "جمهورية ايرلاندا",
+   "جمهورية ايرلندا",
+   "جمهورية ايرلندة",
+   "جمهوريه أيرلندا"
+  ],
+  "az": [
+   "İrlandiya Respublikası"
+  ],
+  "be": [
+   "Рэспубліка Ірландыя"
+  ],
+  "bg": [
+   "Ейре"
+  ],
+  "bn": [
+   "আয়ারল্যান্ড (রাষ্ট্র)",
+   "দক্ষিণ আয়ারল্যান্ড",
+   "প্রজাতন্ত্রী আয়ারল্যান্ড"
+  ],
+  "bo": [
+   "ཨའི་རི་ལེནཌི།",
+   "ཨར་ལེན་ཌ་"
+  ],
+  "bs": [
+   "Republika Irska"
+  ],
+  "ca": [
+   "República d'Irlanda"
+  ],
+  "ckb": [
+   "ئیرلەند",
+   "کۆماری ئێرلەندا"
+  ],
+  "cs": [
+   "Irská republika",
+   "Poblacht na hÉireann"
+  ],
+  "cy": [
+   "Gweriniaeth Iwerddon",
+   "Iwerddon Rydd",
+   "yr Iwerddon"
+  ],
+  "de": [
+   "Republik Irland"
+  ],
+  "el": [
+   "Δημοκρατία της Ιρλανδίας"
+  ],
+  "en": [
+   "Irish Republic",
+   "Southern Ireland"
+  ],
+  "eo": [
+   "Ejro",
+   "Respubliko Irlando"
+  ],
+  "es": [
+   "República de Irlanda"
+  ],
+  "et": [
+   "Iiri",
+   "Iiri Vabariik"
+  ],
+  "fa": [
+   "ايرلند",
+   "ايرلند جنوبي",
+   "ايرلندي",
+   "ایرلند جنوبی",
+   "ایرلندی",
+   "جمهوري ايرلند",
+   "جمهوری ایرلند"
+  ],
+  "fi": [
+   "Irlannin tasavalta"
+  ],
+  "fo": [
+   "Írsk mentan",
+   "Írska Republikkin"
+  ],
+  "fr": [
+   "Irl.",
+   "République d'Irlande",
+   "République irlandaise",
+   "l'Irlande"
+  ],
+  "ga": [
+   "Poblacht na hÉireann"
+  ],
+  "gl": [
+   "República de Irlanda"
+  ],
+  "he": [
+   "אייר",
+   "איירה",
+   "אירי",
+   "אירים",
+   "דרום אירלנד",
+   "הרפובליקה האירית",
+   "הרפובליקה של אירלנד"
+  ],
+  "hi": [
+   "आयरलैंड",
+   "आयरलैण्ड गणतंत्र"
+  ],
+  "hr": [
+   "Republika Irska"
+  ],
+  "ht": [
+   "Repiblik Ilann"
+  ],
+  "hu": [
+   "Ír Királyság",
+   "Ír Köztársaság"
+  ],
+  "hy": [
+   "Իռլանդիայի Հանրապետություն",
+   "Իրլանդիա"
+  ],
+  "is": [
+   "Írland"
+  ],
+  "it": [
+   "Repubblica d'Irlanda"
+  ],
+  "ja": [
+   "アイリッシュ",
+   "アイルランド共和国",
+   "エーラ",
+   "エール共和国",
+   "ヒベルニア",
+   "愛蘭"
+  ],
+  "ka": [
+   "ირლანდია"
+  ],
+  "kk": [
+   "Ейре",
+   "Ирландия Республикасы"
+  ],
+  "kl": [
+   "Irland"
+  ],
+  "ko": [
+   "아이얼랜드",
+   "아일랜드 공화국",
+   "아일랜드공화국",
+   "에이레"
+  ],
+  "ku": [
+   "Komara Îrlanda",
+   "Îrlenda"
+  ],
+  "lb": [
+   "Republik Irland"
+  ],
+  "lt": [
+   "Airijos Respublika"
+  ],
+  "lv": [
+   "Īrijas republika"
+  ],
+  "mi": [
+   "Aerana",
+   "Aerani",
+   "Airani"
+  ],
+  "ml": [
+   "അയർലന്റ്",
+   "അയർലാന്റ്",
+   "ഐർലാന്റ്",
+   "റിപ്പബ്ലിക് ഓഫ് അയർലണ്ട്",
+   "റിപ്പബ്ലിക്ക് ഓഫ് അയർലാന്റ്"
+  ],
+  "mn": [
+   "Бүгд Найрамдах Ирланд Улс",
+   "Ирландын Бүгд Найрамдах Улс"
+  ],
+  "ms": [
+   "Airland",
+   "Republik Ireland",
+   "Republik Éireann"
+  ],
+  "mt": [
+   "Repubblika Irlandiża",
+   "Repubblika tal-Irlanda"
+  ],
+  "my": [
+   "အယ်ရာနိုင်ငံ",
+   "အိုင်ယာလန်နိုင်ငံ"
+  ],
+  "nb": [
+   "republikken Irland"
+  ],
+  "ne": [
+   "आयरल्याण्ड"
+  ],
+  "nl": [
+   "Republiek Ierland"
+  ],
+  "pl": [
+   "Republika Irlandii"
+  ],
+  "ps": [
+   "آيرلينډ"
+  ],
+  "pt": [
+   "República da Irlanda"
+  ],
+  "qu": [
+   "Irlanta"
+  ],
+  "ro": [
+   "Republica irlanda"
+  ],
+  "ru": [
+   "Республика Ирландия"
+  ],
+  "sd": [
+   "جمھوريہ آئرلينڊ",
+   "جھموريا آئرلينڊ",
+   "جھموريه آئرلينڊ"
+  ],
+  "si": [
+   "අයර්ලන්ත සමූහාණ්ඩුව"
+  ],
+  "sk": [
+   "Írska republika"
+  ],
+  "sl": [
+   "Hibernija",
+   "Irska republika",
+   "Irsko",
+   "Republika Irska"
+  ],
+  "sq": [
+   "Irland"
+  ],
+  "sr": [
+   "Irska",
+   "ie",
+   "ireland",
+   "Јужна Ирска",
+   "Ибернија",
+   "Ирска",
+   "Хибернија"
+  ],
+  "sv": [
+   "Republiken Irland"
+  ],
+  "ta": [
+   "அயர்லாந்துக் குடியரசு"
+  ],
+  "tg": [
+   "Ирланди ҷанубӣ",
+   "Ирланди ҷанӯбӣ",
+   "Ирландия",
+   "Ҷумҳрии Ирландия",
+   "Ҷумҳӯрии Ирландия"
+  ],
+  "th": [
+   "ประเทศสาธารณรัฐไอร์แลนด์",
+   "สาธารณรัฐไอร์แลนด์"
+  ],
+  "tk": [
+   "Irlandiýa Respublikasy"
+  ],
+  "tl": [
+   "Bansang Irlanda",
+   "Irish Republic",
+   "Republika ng Ireland",
+   "Republika ng Irlanda",
+   "Republikang Irlandes"
+  ],
+  "tr": [
+   "İrlanda Cumhuriyeti"
+  ],
+  "tt": [
+   "Ирландия Җөмһүрияте",
+   "Республика Ирландия"
+  ],
+  "uk": [
+   "Ірландська Республіка",
+   "Ірляндія",
+   "Республіка Ірландія"
+  ],
+  "ur": [
+   "آئر لینڈ",
+   "آئرستان",
+   "آئرلینڈ",
+   "جمہوریہ آئرستان"
+  ],
+  "vi": [
+   "Cộng hòa Ireland",
+   "Nam Ireland"
+  ],
+  "yo": [
+   "Irelandi",
+   "The Republic of Ireland"
+  ],
+  "zh": [
+   "愛爾蘭",
+   "愛爾蘭共和國",
+   "爱尔兰",
+   "爱尔兰共和国"
+  ],
+  "zu": [
+   "Celts",
+   "I-Ayilandi"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "أيرلندي",
+   "أيرلندية",
+   "أيرلنديون"
+  ],
+  "cs": [
+   "Ir",
+   "Irka"
+  ],
+  "de": [
+   "Ire",
+   "Iren",
+   "Irin",
+   "Irinnen"
+  ],
+  "el": [
+   "Ιρλανδή",
+   "Ιρλανδός"
+  ],
+  "en": [
+   "Irish"
+  ],
+  "eo": [
+   "Irlandano"
+  ],
+  "fr": [
+   "Irlandais",
+   "Irlandaise"
+  ],
+  "ga": [
+   "Éireannach",
+   "Éireannaigh"
+  ],
+  "he": [
+   "אירי",
+   "אירית"
+  ],
+  "hu": [
+   "ír"
+  ],
+  "it": [
+   "irlandese",
+   "irlandesi"
+  ],
+  "nl": [
+   "Ier"
+  ],
+  "pl": [
+   "Irlandczycy",
+   "Irlandczyk",
+   "Irlandka"
+  ],
+  "pt": [
+   "irlandês"
+  ],
+  "ro": [
+   "irlandez",
+   "irlandezi",
+   "irlandeză"
+  ],
+  "ru": [
+   "ирландцы"
+  ],
+  "sl": [
+   "Irec",
+   "Irka"
+  ],
+  "uk": [
+   "ірландець",
+   "ірландка",
+   "ірландці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Dublin"
+  ],
+  "am": [
+   "ደብሊን"
+  ],
+  "ar": [
+   "دبلن"
+  ],
+  "ay": [
+   "Dublin"
+  ],
+  "az": [
+   "Dublin"
+  ],
+  "be": [
+   "Дублін"
+  ],
+  "bg": [
+   "Дъблин"
+  ],
+  "bn": [
+   "ডাবলিন"
+  ],
+  "bo": [
+   "དུབ་ལིན།"
+  ],
+  "bs": [
+   "Dublin"
+  ],
+  "ca": [
+   "Dublín"
+  ],
+  "ckb": [
+   "دبلن"
+  ],
+  "cs": [
+   "Dublin"
+  ],
+  "cy": [
+   "Dulyn"
+  ],
+  "da": [
+   "Dublin"
+  ],
+  "de": [
+   "Dublin"
+  ],
+  "el": [
+   "Δουβλίνο"
+  ],
+  "en": [
+   "Dublin"
+  ],
+  "eo": [
+   "Dublino"
+  ],
+  "es": [
+   "Dublín"
+  ],
+  "et": [
+   "Dublin"
+  ],
+  "eu": [
+   "Dublin"
+  ],
+  "fa": [
+   "دوبلین"
+  ],
+  "fi": [
+   "Dublin"
+  ],
+  "fo": [
+   "Dublin"
+  ],
+  "fr": [
+   "Dublin"
+  ],
+  "ga": [
+   "Baile Átha Cliath"
+  ],
+  "gl": [
+   "Dublín"
+  ],
+  "gu": [
+   "ડબલિન"
+  ],
+  "ha": [
+   "Dublin"
+  ],
+  "he": [
+   "דבלין"
+  ],
+  "hi": [
+   "डबलिन"
+  ],
+  "hr": [
+   "Dublin"
+  ],
+  "ht": [
+   "Diblen"
+  ],
+  "hu": [
+   "Dublin"
+  ],
+  "hy": [
+   "Դուբլին"
+  ],
+  "id": [
+   "Dublin"
+  ],
+  "is": [
+   "Dyflinn"
+  ],
+  "it": [
+   "Dublino"
+  ],
+  "ja": [
+   "ダブリン"
+  ],
+  "ka": [
+   "დუბლინი"
+  ],
+  "kk": [
+   "Дублин"
+  ],
+  "kn": [
+   "ಡಬ್ಲಿನ್"
+  ],
+  "ko": [
+   "더블린"
+  ],
+  "ku": [
+   "Dublîn"
+  ],
+  "ky": [
+   "Дублин"
+  ],
+  "lb": [
+   "Dublin"
+  ],
+  "lo": [
+   "ດັບລິນ"
+  ],
+  "lt": [
+   "Dublinas"
+  ],
+  "lv": [
+   "Dublina"
+  ],
+  "mg": [
+   "Dublin"
+  ],
+  "mi": [
+   "Tapurini"
+  ],
+  "mk": [
+   "Даблин"
+  ],
+  "ml": [
+   "ഡബ്ലിൻ"
+  ],
+  "mn": [
+   "Дублин"
+  ],
+  "mr": [
+   "डब्लिन"
+  ],
+  "ms": [
+   "Dublin"
+  ],
+  "mt": [
+   "Dublin"
+  ],
+  "my": [
+   "ဒပ်ဗလင်မြို့"
+  ],
+  "nb": [
+   "Dublin"
+  ],
+  "nl": [
+   "Dublin"
+  ],
+  "om": [
+   "Dubliin"
+  ],
+  "pa": [
+   "ਡਬਲਿਨ"
+  ],
+  "pl": [
+   "Dublin"
+  ],
+  "ps": [
+   "دوبلين"
+  ],
+  "pt": [
+   "Dublin"
+  ],
+  "qu": [
+   "Baile Átha Cliath"
+  ],
+  "ro": [
+   "Dublin"
+  ],
+  "ru": [
+   "Дублин"
+  ],
+  "rw": [
+   "Dublin"
+  ],
+  "sd": [
+   "ڊبلن"
+  ],
+  "si": [
+   "ඩබ්ලින්"
+  ],
+  "sk": [
+   "Dublin"
+  ],
+  "sl": [
+   "Dublin"
+  ],
+  "sn": [
+   "Dublin"
+  ],
+  "so": [
+   "Dublin"
+  ],
+  "sq": [
+   "Dublini"
+  ],
+  "sr": [
+   "Даблин"
+  ],
+  "sv": [
+   "Dublin"
+  ],
+  "sw": [
+   "Dublin"
+  ],
+  "ta": [
+   "டப்லின்"
+  ],
+  "te": [
+   "డబ్లిన్"
+  ],
+  "tg": [
+   "Дублин"
+  ],
+  "th": [
+   "ดับลิน"
+  ],
+  "tk": [
+   "Dublin"
+  ],
+  "tl": [
+   "Dublin"
+  ],
+  "to": [
+   "Tapilini"
+  ],
+  "tr": [
+   "Dublin"
+  ],
+  "tt": [
+   "Дублин"
+  ],
+  "ug": [
+   "دۇبلىن"
+  ],
+  "uk": [
+   "Дублін"
+  ],
+  "ur": [
+   "ڈبلن"
+  ],
+  "uz": [
+   "Dublin"
+  ],
+  "vi": [
+   "Dublin"
+  ],
+  "yo": [
+   "Dublin"
+  ],
+  "zh": [
+   "都柏林"
+  ],
+  "zu": [
+   "i-Dublin"
+  ]
+ },
+ "region": {
+  "af": [
+   "Graafskap Kildare",
+   "Ulster"
+  ],
+  "ar": [
+   "أولستر",
+   "كوناكت",
+   "لينستر",
+   "مقاطعة أوفالي",
+   "مقاطعة تيبيراري",
+   "مقاطعة دبلن",
+   "مقاطعة دونيجال",
+   "مقاطعة روسكومون",
+   "مقاطعة سليجو",
+   "مقاطعة غالواي",
+   "مقاطعة كارلو",
+   "مقاطعة كافان",
+   "مقاطعة كري",
+   "مقاطعة كلير",
+   "مقاطعة كورك",
+   "مقاطعة كيلدير",
+   "مقاطعة كيلكيني",
+   "مقاطعة لاوث",
+   "مقاطعة لونجفورد",
+   "مقاطعة ليتريم",
+   "مقاطعة ليش",
+   "مقاطعة ليمريك",
+   "مقاطعة مايو",
+   "مقاطعة موناغان",
+   "مقاطعة ميث",
+   "مقاطعة وترفورد",
+   "مقاطعة وستميث",
+   "مقاطعة وكسفورد",
+   "مقاطعة ويكلاو",
+   "مونستر"
+  ],
+  "az": [
+   "Dublin qraflığı",
+   "Karlou qraflığı",
+   "Kerri",
+   "Kilder qraflığı",
+   "Kilkenni qraflığı",
+   "Kler qraflığı",
+   "Kork",
+   "Laut",
+   "Lenster",
+   "Limerik qraflığı",
+   "Manster",
+   "Meyo",
+   "Offali",
+   "Olster",
+   "Ueksford Qraflığı"
+  ],
+  "be": [
+   "Конахт",
+   "Ленстэр",
+   "Манстэр",
+   "Ольстэр",
+   "графства Голуэй",
+   "графства Донегал",
+   "графства Дублін",
+   "графства Каван",
+   "графства Карлау",
+   "графства Клэр",
+   "графства Корк",
+   "графства Кілдэр",
+   "графства Кілкені",
+   "графства Лаўт",
+   "графства Лонгфард",
+   "графства Лімерык",
+   "графства Літрым",
+   "графства Мэё",
+   "графства Міт",
+   "графства Офалі",
+   "графства Раскоман",
+   "графства Слайга",
+   "графства Тыперэры",
+   "графства Уотэрфард",
+   "графства Уэксфард",
+   "графства Уэстміт",
+   "графства Уіклау",
+   "графтсва Лііш"
+  ],
+  "bg": [
+   "Голуей",
+   "Донигал",
+   "Дъблин",
+   "Каван",
+   "Карлоу",
+   "Кери",
+   "Килдеър",
+   "Килкени",
+   "Клеър",
+   "Конахт",
+   "Корк",
+   "Лаут",
+   "Ленстър",
+   "Лийтрим",
+   "Лийш",
+   "Лимерик",
+   "Лонгфорд",
+   "Мейо",
+   "Мийт",
+   "Монахан",
+   "Мънстър",
+   "Офали",
+   "Роскомън",
+   "Слайгоу",
+   "Типърари",
+   "Уексфорд",
+   "Уестмийт",
+   "Уиклоу",
+   "Уотърфорд",
+   "Ълстър"
+  ],
+  "bn": [
+   "কাউন্টি উইকলো",
+   "কাউন্টি ওফ্যালি",
+   "কাউন্টি ওয়াটারফোর্ড",
+   "কাউন্টি ওয়েক্সফোর্ড",
+   "কাউন্টি ওয়েস্টমিদ",
+   "কাউন্টি কভেন",
+   "কাউন্টি কর্ক",
+   "কাউন্টি কারলো",
+   "কাউন্টি কিলকেনি",
+   "কাউন্টি কিল্ডার",
+   "কাউন্টি কেরি",
+   "কাউন্টি ক্লেয়ার",
+   "কাউন্টি গলওয়ে",
+   "কাউন্টি টিপেরারি",
+   "কাউন্টি ডোনেগাল",
+   "কাউন্টি মায়ো",
+   "কাউন্টি মিথ",
+   "কাউন্টি মোনাঘান",
+   "কাউন্টি রসকমন",
+   "কাউন্টি লংফোর্ড",
+   "কাউন্টি লাওইস",
+   "কাউন্টি লিত্রম",
+   "কাউন্টি লিমেরিক",
+   "কাউন্টি লৌথ",
+   "কাউন্টি স্লিগো"
+  ],
+  "bs": [
+   "Ulster"
+  ],
+  "ca": [
+   "Comtat de Carlow",
+   "Comtat de Clare",
+   "Comtat de Kildare",
+   "Connacht",
+   "Leinster",
+   "Munster",
+   "Ulster",
+   "comtat d'Offaly",
+   "comtat de Cavan",
+   "comtat de Cork",
+   "comtat de Donegal",
+   "comtat de Dublín",
+   "comtat de Galway",
+   "comtat de Kerry",
+   "comtat de Kilkenny",
+   "comtat de Laois",
+   "comtat de Leitrim",
+   "comtat de Limerick",
+   "comtat de Longford",
+   "comtat de Louth",
+   "comtat de Mayo",
+   "comtat de Meath",
+   "comtat de Monaghan",
+   "comtat de Roscommon",
+   "comtat de Sligo",
+   "comtat de Tipperary",
+   "comtat de Waterford",
+   "comtat de Westmeath",
+   "comtat de Wexford",
+   "comtat de Wicklow"
+  ],
+  "ckb": [
+   "ئۆلستەر",
+   "لێنستر",
+   "مونستەر",
+   "کاونتی دۆنیگال",
+   "کاونتی لۆس",
+   "کاونتی لیتریم",
+   "کاونتی مۆناگان",
+   "کاونتی کاڤان",
+   "کۆناکت",
+   "ھەرێمی کۆرک"
+  ],
+  "cs": [
+   "Connacht",
+   "Hrabství Carlow",
+   "Hrabství Cavan",
+   "Hrabství Clare",
+   "Hrabství Cork",
+   "Hrabství Donegal",
+   "Hrabství Dublin",
+   "Hrabství Galway",
+   "Hrabství Kerry",
+   "Hrabství Kildare",
+   "Hrabství Kilkenny",
+   "Hrabství Laois",
+   "Hrabství Leitrim",
+   "Hrabství Limerick",
+   "Hrabství Longford",
+   "Hrabství Louth",
+   "Hrabství Mayo",
+   "Hrabství Meath",
+   "Hrabství Monaghan",
+   "Hrabství Offaly",
+   "Hrabství Roscommon",
+   "Hrabství Sligo",
+   "Hrabství Tipperary",
+   "Hrabství Waterford",
+   "Hrabství Westmeath",
+   "Hrabství Wexford",
+   "Hrabství Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "cy": [
+   "Connachta",
+   "Cúige Mumhan",
+   "Laighin",
+   "Swydd An Iarmí",
+   "Swydd Carlow",
+   "Swydd Ciarraí",
+   "Swydd Cill Chainnigh",
+   "Swydd Cill Dara",
+   "Swydd Cill Mhantáin",
+   "Swydd Corcaigh",
+   "Swydd Dulyn",
+   "Swydd Dún na nGall",
+   "Swydd Gaillimh",
+   "Swydd Laois",
+   "Swydd Liatroim",
+   "Swydd Loch Garman",
+   "Swydd Louth",
+   "Swydd Luimneach",
+   "Swydd Maigh Eo",
+   "Swydd Muineachán",
+   "Swydd Port Láirge",
+   "Swydd Ros Comáin",
+   "Swydd Shligigh",
+   "Swydd Tiobraid Árann",
+   "Swydd Uíbh Fhailí",
+   "Swydd an Cabhán",
+   "Swydd an Clár",
+   "Swydd an Longfort",
+   "Swydd an Mhí",
+   "Ulster"
+  ],
+  "da": [
+   "Connacht",
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Leitrim",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "de": [
+   "Connacht",
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow",
+   "Kerry",
+   "Leinster",
+   "Leitrim",
+   "Monaghan",
+   "Munster",
+   "Provinz Ulster"
+  ],
+  "el": [
+   "Όλστερ",
+   "Κομητεία Μέιο",
+   "Κομητεία Μόναχαν",
+   "Κομητεία Σλάιγκο",
+   "Κομητεία Τιπερέρι",
+   "Κομητεία του Κορκ",
+   "Κόναχτ",
+   "Λένστερ",
+   "Μάνστερ",
+   "κομητεία Όφαλι",
+   "κομητεία Γκόλγουεϊ",
+   "κομητεία Δουβλίνου",
+   "κομητεία Κάβαν",
+   "κομητεία Κάρλοου",
+   "κομητεία Κέρι",
+   "κομητεία Κίλκενι",
+   "κομητεία Κιλντέιρ",
+   "κομητεία Κλέιρ",
+   "κομητεία Λάουδ",
+   "κομητεία Λέιοαϊς",
+   "κομητεία Λέιτριμ",
+   "κομητεία Λίμερικ",
+   "κομητεία Λόνγκφορντ",
+   "κομητεία Μιθ",
+   "κομητεία Ντονεγκάλ",
+   "κομητεία Ουΐκλοου",
+   "κομητεία Ουέξφορντ",
+   "κομητεία Ουέστμιθ",
+   "κομητεία Ουότερφορντ",
+   "κομητεία Ροσκόμον"
+  ],
+  "en": [
+   "Connacht",
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Leitrim",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "eo": [
+   "Connacht",
+   "Graflando Carlow",
+   "Graflando Cavan",
+   "Graflando Clare",
+   "Graflando Cork",
+   "Graflando Donegal",
+   "Graflando Dublino",
+   "Graflando Galway",
+   "Graflando Kerry",
+   "Graflando Kildare",
+   "Graflando Kilkenny",
+   "Graflando Laois",
+   "Graflando Leitrim",
+   "Graflando Limerick",
+   "Graflando Longford",
+   "Graflando Louth",
+   "Graflando Mayo",
+   "Graflando Meath",
+   "Graflando Monaghan",
+   "Graflando Offaly",
+   "Graflando Roscommon",
+   "Graflando Sligo",
+   "Graflando Tipperary",
+   "Graflando Waterford",
+   "Graflando Westmeath",
+   "Graflando Wexford",
+   "Graflando Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "es": [
+   "Condado de Carlow",
+   "Condado de Cavan",
+   "Condado de Clare",
+   "Condado de Cork",
+   "Condado de Donegal",
+   "Condado de Dublín",
+   "Condado de Galway",
+   "Condado de Kerry",
+   "Condado de Kildare",
+   "Condado de Kilkenny",
+   "Condado de Laois",
+   "Condado de Leitrim",
+   "Condado de Limerick",
+   "Condado de Longford",
+   "Condado de Mayo",
+   "Condado de Meath",
+   "Condado de Monaghan",
+   "Condado de Offaly",
+   "Condado de Roscommon",
+   "Condado de Sligo",
+   "Condado de Tipperary",
+   "Condado de Westmeath",
+   "Condado de Wexford",
+   "Condado de Wicklow",
+   "Connacht",
+   "Leinster",
+   "Munster",
+   "Waterford",
+   "condado de Louth",
+   "Úlster"
+  ],
+  "et": [
+   "Carlow' krahvkond",
+   "Cavani krahvkond",
+   "Clare'i krahvkond",
+   "Connachti provints",
+   "Corki krahvkond",
+   "Donegali krahvkond",
+   "Dublini krahvkond",
+   "Galway krahvkond",
+   "Kerry krahvkond",
+   "Kildare'i krahvkond",
+   "Kilkenny krahvkond",
+   "Laoisi krahvkond",
+   "Leinsteri provints",
+   "Leitrimi krahvkond",
+   "Limericki krahvkond",
+   "Longfordi krahvkond",
+   "Louthi krahvkond",
+   "Mayo krahvkond",
+   "Meathi krahvkond",
+   "Monaghani krahvkond",
+   "Munsteri provints",
+   "Offaly krahvkond",
+   "Roscommoni krahvkond",
+   "Sligo krahvkond",
+   "Tipperary krahvkond",
+   "Ulster",
+   "Waterfordi krahvkond",
+   "Westmeathi krahvkond",
+   "Wexfordi krahvkond",
+   "Wicklow' krahvkond"
+  ],
+  "eu": [
+   "Carlowko konderria",
+   "Cavan konderria",
+   "Clareko konderria",
+   "Connacht",
+   "Corkeko konderria",
+   "Donegalgo konderria",
+   "Dublingo konderria",
+   "Galwayko konderria",
+   "Kerryko konderria",
+   "Kildareko konderria",
+   "Kilkennyko konderria",
+   "Laoiseko konderria",
+   "Leinster",
+   "Leitrimeko konderria",
+   "Limerickeko konderria",
+   "Longfordeko konderria",
+   "Loutheko konderria",
+   "Mayoko konderria",
+   "Meatheko konderria",
+   "Monaghaneko konderria",
+   "Munster",
+   "Offalyko konderria",
+   "Roscommoneko konderria",
+   "Sligoko konderria",
+   "Tipperaryko konderria",
+   "Ulster",
+   "Waterfordeko konderria",
+   "Westmeatheko konderria",
+   "Wexfordeko konderria",
+   "Wicklowko konderria"
+  ],
+  "fa": [
+   "افلی",
+   "اولستر",
+   "شهراستان کیلدر",
+   "شهرستان اسلایگو",
+   "شهرستان تیپراری",
+   "شهرستان دانیگول",
+   "شهرستان دوبلین",
+   "شهرستان رسکومون",
+   "شهرستان لانگفورد",
+   "شهرستان لوث",
+   "شهرستان لیتریم",
+   "شهرستان لیش",
+   "شهرستان لیمریک",
+   "شهرستان مایو",
+   "شهرستان میث",
+   "شهرستان واترفورد",
+   "شهرستان وکسفورد",
+   "شهرستان ویکلو",
+   "شهرستان کاوان",
+   "شهرستان کری",
+   "شهرستان کلر",
+   "شهرستان کورک",
+   "شهرستان کیلکنی",
+   "شهرستان گالوی",
+   "لینستر",
+   "مانهن",
+   "مونستر (ایرلند)",
+   "وست میث",
+   "کارلو ( ایرلند)",
+   "کوناکت"
+  ],
+  "fi": [
+   "Carlow’n kreivikunta",
+   "Cavanin kreivikunta",
+   "Claren kreivikunta",
+   "Connacht",
+   "Corkin kreivikunta",
+   "Donegalin kreivikunta",
+   "Dublinin kreivikunta",
+   "Galwayn kreivikunta",
+   "Kerryn kreivikunta",
+   "Kildaren kreivikunta",
+   "Kilkennyn kreivikunta",
+   "Laois",
+   "Leinster",
+   "Leitrimin kreivikunta",
+   "Limerickin kreivikunta",
+   "Longfordin kreivikunta",
+   "Louthin kreivikunta",
+   "Mayon kreivikunta",
+   "Meath",
+   "Monaghanin kreivikunta",
+   "Munster",
+   "Offalyn kreivikunta",
+   "Roscommonin kreivikunta",
+   "Sligon kreivikunta",
+   "Tipperaryn kreivikunta",
+   "Ulster",
+   "Waterfordin kreivikunta",
+   "Westmeathin kreivikunta",
+   "Wexfordin kreivikunta",
+   "Wicklow’n kreivikunta"
+  ],
+  "fo": [
+   "Co. Meath",
+   "Connacht",
+   "County Louth",
+   "Leinster",
+   "Mayo (Írland)",
+   "Munster",
+   "Ulster"
+  ],
+  "fr": [
+   "Connacht",
+   "Leinster",
+   "Munster",
+   "Ulster",
+   "Wexford",
+   "comté d'Offaly",
+   "comté de Carlow",
+   "comté de Cavan",
+   "comté de Clare",
+   "comté de Cork",
+   "comté de Donegal",
+   "comté de Dublin",
+   "comté de Galway",
+   "comté de Kerry",
+   "comté de Kildare",
+   "comté de Kilkenny",
+   "comté de Laois",
+   "comté de Leitrim",
+   "comté de Limerick",
+   "comté de Longford",
+   "comté de Louth",
+   "comté de Mayo",
+   "comté de Meath",
+   "comté de Monaghan",
+   "comté de Roscommon",
+   "comté de Sligo",
+   "comté de Tipperary",
+   "comté de Waterford",
+   "comté de Westmeath",
+   "comté de Wicklow"
+  ],
+  "ga": [
+   "Contae Bhaile Átha Cliath",
+   "Contae Cheatharlach",
+   "Contae Chiarraí",
+   "Contae Chill Chainnigh",
+   "Contae Chill Dara",
+   "Contae Chill Mhantáin",
+   "Contae Chorcaí",
+   "Contae Dhún na nGall",
+   "Contae Laoise",
+   "Contae Liatroma",
+   "Contae Loch Garman",
+   "Contae Luimnigh",
+   "Contae Lú",
+   "Contae Mhaigh Eo",
+   "Contae Mhuineacháin",
+   "Contae Phort Láirge",
+   "Contae Ros Comáin",
+   "Contae Shligigh",
+   "Contae Thiobraid Árann",
+   "Contae Uíbh Fhailí",
+   "Contae an Chabháin",
+   "Contae an Chláir",
+   "Contae an Longfoirt",
+   "Contae na Gaillimhe",
+   "Contae na Mí",
+   "Contae na hIarmhí",
+   "Cúige Chonnacht",
+   "Cúige Laighean",
+   "Cúige Mumhan",
+   "Cúige Uladh"
+  ],
+  "gl": [
+   "Condado de Carlow",
+   "Condado de Cavan",
+   "Condado de Clare",
+   "Condado de Cork",
+   "Condado de Donegal",
+   "Condado de Dublín",
+   "Condado de Galway",
+   "Condado de Kerry",
+   "Condado de Kildare",
+   "Condado de Kilkenny",
+   "Condado de Laois",
+   "Condado de Leitrim",
+   "Condado de Limerick",
+   "Condado de Longford",
+   "Condado de Louth",
+   "Condado de Mayo",
+   "Condado de Meath",
+   "Condado de Monaghan",
+   "Condado de Offaly",
+   "Condado de Roscommon",
+   "Condado de Sligo",
+   "Condado de Tipperary",
+   "Condado de Waterford",
+   "Condado de Westmeath",
+   "Condado de Wexford",
+   "Condado de Wicklow",
+   "Connacht",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "gu": [
+   "કાઉન્ટી ઓફેલી",
+   "કાઉન્ટી કાર્લો",
+   "કાઉન્ટી કાવાન",
+   "કાઉન્ટી કિલકેની",
+   "કાઉન્ટી કિલ્ડર",
+   "કાઉન્ટી કેરી",
+   "કાઉન્ટી કૉર્ક",
+   "કાઉન્ટી ક્લેર",
+   "કાઉન્ટી ગેલવે",
+   "કાઉન્ટી ટિપરેરી",
+   "કાઉન્ટી ડોનેગલ",
+   "કાઉન્ટી મીથ",
+   "કાઉન્ટી મેયો",
+   "કાઉન્ટી મોનાઘન",
+   "કાઉન્ટી રોસકોમન",
+   "કાઉન્ટી લાઉથ",
+   "કાઉન્ટી લાઓઇસ",
+   "કાઉન્ટી લિમરિક",
+   "કાઉન્ટી લેટ્રીમ",
+   "કાઉન્ટી લોંગફોર્ડ",
+   "કાઉન્ટી વિકલો",
+   "કાઉન્ટી વેક્સફોર્ડ",
+   "કાઉન્ટી વેસ્ટમેથ",
+   "કાઉન્ટી વૉટરફોર્ડ",
+   "કાઉન્ટી સ્લાઇગો"
+  ],
+  "ha": [
+   "Ƙasar Westmeath"
+  ],
+  "he": [
+   "אלסטר",
+   "לנסטר",
+   "מחוז אופאלי",
+   "מחוז גולוויי",
+   "מחוז דבלין",
+   "מחוז דונגל",
+   "מחוז ווטרפורד",
+   "מחוז ווקספורד",
+   "מחוז ויקלו",
+   "מחוז וסטמית'",
+   "מחוז טיפררי",
+   "מחוז לאות'",
+   "מחוז לונגפורד",
+   "מחוז ליטרים",
+   "מחוז לייש",
+   "מחוז לימריק",
+   "מחוז מאיו",
+   "מחוז מונאהן",
+   "מחוז מית'",
+   "מחוז סלייגו",
+   "מחוז קאוואן",
+   "מחוז קורק",
+   "מחוז קילדייר",
+   "מחוז קילקני",
+   "מחוז קלייר",
+   "מחוז קרי",
+   "מחוז קרלו",
+   "מחוז רוסקומון",
+   "מנסטר",
+   "קונכט"
+  ],
+  "hi": [
+   "काउंटी ऑफेली",
+   "काउंटी किल्केनी",
+   "काउंटी किल्डेरे",
+   "काउंटी केरी",
+   "काउंटी कैवन",
+   "काउंटी कॉर्क",
+   "काउंटी क्लेयर",
+   "काउंटी गॉलवे",
+   "काउंटी डोनेगल",
+   "काउंटी मीथ",
+   "काउंटी मोनाघन",
+   "काउंटी लाउथ",
+   "काउंटी लाओइस",
+   "काउंटी लिमरिक",
+   "काउंटी लीट्रिम",
+   "काउंटी विकलो",
+   "काउंटी वेस्टमेथ",
+   "काउंटी वॉटरफोर्ड",
+   "काउंटी स्लीगो",
+   "कार्लो काउंटी",
+   "टिपरेरी काउंटी",
+   "मेयो काउंटी",
+   "रौसकॉमन काउंटी",
+   "लोंग्फोर्ड काउंटी",
+   "वेक्सफोर्ड काउंटी"
+  ],
+  "hr": [
+   "Clare (okrug)",
+   "Cork (okrug)",
+   "Cúige Chonnacht",
+   "Cúige Laighean",
+   "Cúige Mumhan",
+   "Cúige Uladh",
+   "Dhún na nGall",
+   "Meath (okrug)"
+  ],
+  "hu": [
+   "Carlow megye",
+   "Cavan megye",
+   "Clare megye",
+   "Connacht",
+   "Cork megye",
+   "Donegal megye",
+   "Galway megye",
+   "Kerry megye",
+   "Kildare megye",
+   "Kilkenny megye",
+   "Laois megye",
+   "Limerick megye",
+   "Longford megye",
+   "Louth megye",
+   "Mayo megye",
+   "Monaghan megye",
+   "Roscommon megye",
+   "Sligo megye",
+   "Tipperary megye",
+   "Ulster",
+   "Waterford megye",
+   "Wexford megye",
+   "Wicklow megye"
+  ],
+  "hy": [
+   "Գոլուեյ",
+   "Դուբլին",
+   "Լենստեր",
+   "Լիմերիկ",
+   "Կիլկենի",
+   "Կոննախտ",
+   "Կորկ",
+   "Մանսթեր",
+   "Մեյո",
+   "Միտ",
+   "Ուեքսֆորդ",
+   "Ուիքլոու",
+   "Ռոսքոմոն",
+   "Սլայգո",
+   "Քերի կոմսություն",
+   "Քիլդեր կոմսություն",
+   "Քլեր",
+   "Օլսթեր"
+  ],
+  "id": [
+   "Connacht",
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Leitrim",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow",
+   "Laighean",
+   "Munster",
+   "Ulster"
+  ],
+  "is": [
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Leitrim",
+   "County Mayo",
+   "County Roscommon",
+   "County Sligo",
+   "Ulster"
+  ],
+  "it": [
+   "Carlow",
+   "Cavan",
+   "Clare",
+   "Connacht",
+   "Cork",
+   "Donegal",
+   "Kerry",
+   "Kildare",
+   "Kilkenny",
+   "Laois",
+   "Leinster",
+   "Leitrim",
+   "Limerick",
+   "Longford",
+   "Louth",
+   "Mayo",
+   "Meath",
+   "Monaghan",
+   "Munster",
+   "Offaly",
+   "Roscommon",
+   "Sligo",
+   "Tipperary",
+   "Ulster",
+   "Waterford",
+   "Westmeath",
+   "Wexford",
+   "Wicklow",
+   "contea di Dublino",
+   "contea di Galway"
+  ],
+  "ja": [
+   "アルスター",
+   "ウィックロー県",
+   "ウェストミーズ県",
+   "ウェックスフォード県",
+   "ウォーターフォード県",
+   "オファリー県",
+   "カーロウ県",
+   "キャバン県",
+   "キルケニー県",
+   "キルデア県",
+   "クレア県",
+   "ケリー県",
+   "コノート",
+   "コーク県",
+   "ゴールウェイ県",
+   "スライゴ県",
+   "ダブリン県",
+   "ティペラリー県",
+   "ドニゴール県",
+   "マンスター",
+   "ミーズ県",
+   "メイヨー県",
+   "モナハン県",
+   "ラウス県",
+   "リムリック県",
+   "リーシュ県",
+   "リートリム県",
+   "レンスター",
+   "ロスコモン県",
+   "ロングフォード県"
+  ],
+  "ka": [
+   "გოლუეის საგრაფო",
+   "დონეგალის საგრაფო",
+   "დუბლინის საგრაფო",
+   "კავანის საგრაფო",
+   "კარლოუს საგრაფო",
+   "კერის საგრაფო",
+   "კილდერის საგრაფო",
+   "კილკენის საგრაფო",
+   "კლერის საგრაფო",
+   "კონაქტი",
+   "კორკის საგრაფო",
+   "ლაუტის საგრაფო",
+   "ლენსტერი",
+   "ლიმერიკის საგრაფო",
+   "ლიტრიმის საგრაფო",
+   "ლიშის საგრაფო",
+   "ლონგფორდის საგრაფო",
+   "მანსტერი",
+   "მეიოს საგრაფო",
+   "მითის საგრაფო",
+   "მონაჰანის საგრაფო",
+   "ოლსტერი",
+   "ოფალის საგრაფო",
+   "როსკომონის საგრაფო",
+   "სლაიგოს საგრაფო",
+   "ტიპერარის საგრაფო",
+   "უესტმითის საგრაფო",
+   "უექსფორდის საგრაფო",
+   "უიკლოუს საგრაფო",
+   "უოტერფორდის საგრაფო"
+  ],
+  "kk": [
+   "Дублин (графтық)",
+   "Карлоу (графтық)",
+   "Килдэйр",
+   "Килкенни",
+   "Мит (графтық)",
+   "Мунстер",
+   "Олстер",
+   "Оффали (графтық)",
+   "Уэстмит"
+  ],
+  "kn": [
+   "ಕೌಂಟಿ ಆಫಲಿ",
+   "ಕೌಂಟಿ ಕಾರ್ಕ್",
+   "ಕೌಂಟಿ ಕಾರ್ಲೊ",
+   "ಕೌಂಟಿ ಕಿಲ್ಕೆನಿ",
+   "ಕೌಂಟಿ ಕಿಲ್ಡೇರ್",
+   "ಕೌಂಟಿ ಕೆರ್ರಿ",
+   "ಕೌಂಟಿ ಕ್ಯಾವನ್",
+   "ಕೌಂಟಿ ಕ್ಲೇರ್",
+   "ಕೌಂಟಿ ಗಾಲ್ವೇ",
+   "ಕೌಂಟಿ ಟಿಪೆರರಿ",
+   "ಕೌಂಟಿ ಡೊನೆಗಲ್",
+   "ಕೌಂಟಿ ಮೀಥ್",
+   "ಕೌಂಟಿ ಮೇಯೊ",
+   "ಕೌಂಟಿ ಮೊನಾಘನ್",
+   "ಕೌಂಟಿ ರಾಸ್ಕಾಮನ್",
+   "ಕೌಂಟಿ ಲಾಂಗ್ಫೋರ್ಡ್",
+   "ಕೌಂಟಿ ಲಾವೋಯಿಸ್",
+   "ಕೌಂಟಿ ಲಿಮರಿಕ್",
+   "ಕೌಂಟಿ ಲೀಟ್ರಿಮ್",
+   "ಕೌಂಟಿ ಲೌತ್",
+   "ಕೌಂಟಿ ವಾಟರ್ಫೋರ್ಡ್",
+   "ಕೌಂಟಿ ವಿಕ್ಲೊ",
+   "ಕೌಂಟಿ ವೆಕ್ಸ್ಫರ್ಡ್",
+   "ಕೌಂಟಿ ವೆಸ್ಟ್ಮೀಥ್",
+   "ಕೌಂಟಿ ಸ್ಲಿಗೊ"
+  ],
+  "ko": [
+   "골웨이주",
+   "더블린주",
+   "도니골 주",
+   "라우스주",
+   "레이시주",
+   "렌스터",
+   "로스커먼주",
+   "롱퍼드주",
+   "리머릭주",
+   "리트림주",
+   "먼스터",
+   "메이요주",
+   "모나한 주",
+   "미스주",
+   "슬라이고주",
+   "얼스터",
+   "오펄리주",
+   "워터퍼드주",
+   "웨스트미스주",
+   "웩스퍼드주",
+   "위클로주",
+   "칼로주",
+   "캐번주",
+   "케리주",
+   "코노트",
+   "코크주",
+   "클래어주",
+   "킬데어주",
+   "킬케니주",
+   "티퍼레리주"
+  ],
+  "ku": [
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Leitrim",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow"
+  ],
+  "lb": [
+   "County Cork",
+   "County Kerry",
+   "County Meath"
+  ],
+  "lt": [
+   "Alsteris",
+   "Donegolo grafystė",
+   "Dublino grafystė",
+   "Golvėjaus grafystė",
+   "Karlou grafystė",
+   "Kavano grafystė",
+   "Kerio grafystė",
+   "Kildero grafystė",
+   "Kilkenio grafystė",
+   "Klero grafystė",
+   "Konachtas",
+   "Korko grafystė",
+   "Lauto grafystė",
+   "Leitrimo grafystė",
+   "Lensteris",
+   "Limeriko grafystė",
+   "Lišo grafystė",
+   "Longfordo grafystė",
+   "Mansteris",
+   "Mido grafystė",
+   "Monachano grafystė",
+   "Mėjo grafystė",
+   "Ofalio grafystė",
+   "Roskomono grafystė",
+   "Slaigo grafystė",
+   "Tipererio grafystė",
+   "Veksfordo grafystė",
+   "Vestmido grafystė",
+   "Viklou grafystė",
+   "Voterfordo grafystė"
+  ],
+  "lv": [
+   "Donegolas grāfiste",
+   "Dublinas grāfiste",
+   "Golvejas grāfiste",
+   "Kerri grāfiste",
+   "Kevanas grāfiste",
+   "Kildēras grāfiste",
+   "Kilkeni grāfiste",
+   "Klēras grāfiste",
+   "Konahta",
+   "Korkas grāfiste",
+   "Kārlovas grāfiste",
+   "Lautas grāfiste",
+   "Lenstera",
+   "Limerikas grāfiste",
+   "Litrimas grāfiste",
+   "Lišas grāfiste",
+   "Longfordas grāfiste",
+   "Manstera",
+   "Mejo grāfiste",
+   "Monahanas grāfiste",
+   "Mītas grāfiste",
+   "Ofali grāfiste",
+   "Olstera",
+   "Roskomono grāfiste",
+   "Slaigo grāfiste",
+   "Tiperēri grāfiste",
+   "Veksfordas grāfiste",
+   "Vestmītas grāfiste",
+   "Viklovas grāfiste",
+   "Voterfordas grāfiste"
+  ],
+  "mk": [
+   "Алстер",
+   "Вексфорд",
+   "Вестмит",
+   "Виклоу",
+   "Вотерфорд",
+   "Голвеј",
+   "Даблин",
+   "Донегол",
+   "Каван",
+   "Карлоу",
+   "Кери",
+   "Килдер",
+   "Килкени",
+   "Клер",
+   "Конахт",
+   "Корк",
+   "Лаут",
+   "Ленстер",
+   "Лимерик",
+   "Литрим",
+   "Лиш",
+   "Лонгфорд",
+   "Манстер",
+   "Мејо",
+   "Мит",
+   "Монахан",
+   "Офали",
+   "Роскомон",
+   "Слајго",
+   "Типерери"
+  ],
+  "mr": [
+   "काउंटी ऑफली",
+   "काउंटी कार्लो",
+   "काउंटी कावन",
+   "काउंटी किलकेनी",
+   "काउंटी केरी",
+   "काउंटी केल्ल्डर",
+   "काउंटी कॉर्क",
+   "काउंटी क्लेअर",
+   "काउंटी गॅलवे",
+   "काउंटी टिपरेरी",
+   "काउंटी डोनेगल",
+   "काउंटी मिथ",
+   "काउंटी मेयो",
+   "काउंटी मोनाघन",
+   "काउंटी रॉसकॉमन",
+   "काउंटी लिमरिक",
+   "काउंटी लीट्रिम",
+   "काउंटी लॉंगफोर्ड",
+   "काउंटी लॉईस",
+   "काउंटी लोऊथ",
+   "काउंटी विस्कॉ",
+   "काउंटी वेक्सफोर्ड",
+   "काउंटी वेस्टमेथ",
+   "काउंटी वॉटरफोर्ड",
+   "काउंटी स्लिगो"
+  ],
+  "ms": [
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Leitrim",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow"
+  ],
+  "nb": [
+   "Carlow",
+   "Cavan",
+   "Clare",
+   "Connacht",
+   "Cork",
+   "Donegal",
+   "Dublin",
+   "Galway",
+   "Kerry",
+   "Kildare",
+   "Kilkenny",
+   "Laois",
+   "Leinster",
+   "Leitrim",
+   "Limerick",
+   "Longford",
+   "Louth",
+   "Mayo",
+   "Meath",
+   "Monaghan",
+   "Munster",
+   "Offaly",
+   "Roscommon",
+   "Sligo",
+   "Tipperary",
+   "Ulster",
+   "Waterford",
+   "Westmeath",
+   "Wexford",
+   "Wicklow"
+  ],
+  "nl": [
+   "Connacht",
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Laois",
+   "County Leitrim",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "pl": [
+   "Carlow",
+   "Cavan",
+   "Clare",
+   "Connacht",
+   "Cork",
+   "Donegal",
+   "Dublin",
+   "Galway",
+   "Hrabstwo Shligigh",
+   "Kerry",
+   "Kildare",
+   "Kilkenny",
+   "Laois",
+   "Leinster",
+   "Leitrim",
+   "Limerick",
+   "Longford",
+   "Louth",
+   "Mayo",
+   "Meath",
+   "Monaghan",
+   "Munster",
+   "Offaly",
+   "Roscommon",
+   "Tipperary",
+   "Ulster",
+   "Waterford",
+   "Westmeath",
+   "Wexford",
+   "Wicklow"
+  ],
+  "ps": [
+   "اولسټر",
+   "لینستر",
+   "مونسټر (آیرلنډ)",
+   "کناخت"
+  ],
+  "pt": [
+   "Condado de Carlow",
+   "Condado de Cavan",
+   "Condado de Clare",
+   "Condado de Cork",
+   "Condado de Donegal",
+   "Condado de Dublin",
+   "Condado de Galway",
+   "Condado de Kerry",
+   "Condado de Kildare",
+   "Condado de Kilkenny",
+   "Condado de Laois",
+   "Condado de Leitrim",
+   "Condado de Limerick",
+   "Condado de Longford",
+   "Condado de Louth",
+   "Condado de Mayo",
+   "Condado de Meath",
+   "Condado de Monaghan",
+   "Condado de Offaly",
+   "Condado de Roscommon",
+   "Condado de Sligo",
+   "Condado de Tipperary",
+   "Condado de Waterford",
+   "Condado de Westmeath",
+   "Condado de Wexford",
+   "Condado de Wicklow",
+   "Connacht",
+   "Leinster",
+   "Munster",
+   "Ulster",
+   "Úlster"
+  ],
+  "qu": [
+   "Contae Bhaile Átha Cliath",
+   "Contae Cheatharlach",
+   "Contae Mhuineacháin",
+   "Contae an Chabháin"
+  ],
+  "ro": [
+   "Connacht",
+   "Leinster",
+   "Ulster",
+   "comitatul Carlow",
+   "comitatul Cavan",
+   "comitatul Clare",
+   "comitatul Cork",
+   "comitatul Donegal",
+   "comitatul Dublin",
+   "comitatul Galway",
+   "comitatul Kerry",
+   "comitatul Kildare",
+   "comitatul Kilkenny",
+   "comitatul Laois",
+   "comitatul Leitrim",
+   "comitatul Limerick",
+   "comitatul Longford",
+   "comitatul Louth",
+   "comitatul Mayo",
+   "comitatul Meath",
+   "comitatul Monaghan",
+   "comitatul Offaly",
+   "comitatul Roscommon",
+   "comitatul Sligo",
+   "comitatul Tipperary",
+   "comitatul Waterford",
+   "comitatul Westmeath",
+   "comitatul Wexford",
+   "comitatul Wicklow"
+  ],
+  "ru": [
+   "Голуэй",
+   "Донегол",
+   "Дублин",
+   "Каван",
+   "Карлоу",
+   "Керри",
+   "Килдэр",
+   "Килкенни",
+   "Клэр",
+   "Коннахт",
+   "Корк",
+   "Лаут",
+   "Ленстер",
+   "Лиишь",
+   "Лимерик",
+   "Литрим",
+   "Лонгфорд",
+   "Манстер",
+   "Мейо",
+   "Мит",
+   "Монахан",
+   "Ольстер",
+   "Оффали",
+   "Роскоммон",
+   "Слайго",
+   "Типперэри",
+   "Уиклоу",
+   "Уотерфорд",
+   "Уэксфорд",
+   "Уэстмит"
+  ],
+  "sd": [
+   "اولسٽر"
+  ],
+  "si": [
+   "ඔෆලේ ප්‍රාන්තය",
+   "ක්ලෙයාර් ප්‍රාන්තය",
+   "කාර්ලෝ ප්‍රාන්තය",
+   "කැවන් ප්‍රාන්තය",
+   "කිල්කෙනි ප්‍රාන්තය",
+   "කිල්දරේ ප්‍රාන්තය",
+   "කෙරී ප්‍රාන්තය",
+   "කොර්ක් ප්‍රාන්තය",
+   "ගල්වේ ප්‍රාන්තය",
+   "ටිපෙරේරි ප්‍රාන්තය",
+   "ඩොනේගල් ප්‍රාන්තය",
+   "මායෝ ප්‍රාන්තය",
+   "මිත්‍ ප්‍රාන්තය",
+   "මොනගන් ප්‍රාන්තය",
+   "රොස්කොමන් ප්‍රාන්තය",
+   "ලවුත් ප්‍රාන්තය",
+   "ලාඕයිස් ප්‍රාන්තය",
+   "ලිමිරෙක් ප්‍රාන්තය",
+   "ලේයිට්‍රීම් ප්‍රාන්තය",
+   "ලෝන්ග්ෆර්ඩ් ප්‍රාන්තය",
+   "වික්ලෝ ප්‍රාන්තය",
+   "වෙක්ස්ෆොර්ඩ් ප්‍රාන්තය",
+   "වෙස්ට්මිත් ප්‍රාන්තය",
+   "වොටර්ෆොර්ඩ් ප්‍රාන්තය",
+   "ස්ලිගෝ ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Cavan",
+   "Clare",
+   "Connacht",
+   "Contae Cheatharlach",
+   "Contae Chiarraí",
+   "Contae Chorcaí",
+   "Contae Ros Comáin",
+   "Donegal",
+   "Dublin",
+   "Galway",
+   "Grófstvo Laois",
+   "Grófstvo Louth",
+   "Kildare",
+   "Kilkenny",
+   "Leinster",
+   "Leitrim",
+   "Limerick",
+   "Longford",
+   "Mayo",
+   "Meath",
+   "Monaghan",
+   "Munster",
+   "Offaly",
+   "Sligo",
+   "Tipperary",
+   "Ulster",
+   "Waterford",
+   "Westmeath",
+   "Wexford",
+   "Wicklow"
+  ],
+  "sl": [
+   "Connacht",
+   "County Carlow",
+   "County Cavan",
+   "County Clare",
+   "County Cork",
+   "County Donegal",
+   "County Dublin",
+   "County Galway",
+   "County Kerry",
+   "County Kildare",
+   "County Kilkenny",
+   "County Limerick",
+   "County Longford",
+   "County Louth",
+   "County Mayo",
+   "County Meath",
+   "County Monaghan",
+   "County Offaly",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Waterford",
+   "County Westmeath",
+   "County Wexford",
+   "County Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "sq": [
+   "Carlow",
+   "Leinsteri",
+   "Munsteri",
+   "Qarku Cork",
+   "Qarku i Donegal"
+  ],
+  "sr": [
+   "Oкруга Схлигигх",
+   "Алстер",
+   "Вексфорд",
+   "Вестмид",
+   "Виклоу",
+   "Вотерфорд",
+   "Голвеј",
+   "Даблин",
+   "Донегол",
+   "Каван",
+   "Карлоу",
+   "Кери",
+   "Килдер",
+   "Килкени",
+   "Клер",
+   "Конот",
+   "Корк",
+   "Лауд",
+   "Ленстер",
+   "Лимерик",
+   "Литрим",
+   "Лиш",
+   "Лонгфорд",
+   "Манстер",
+   "Мејо",
+   "Мид",
+   "Монахан",
+   "Офали",
+   "Роскомон",
+   "Типерари"
+  ],
+  "sv": [
+   "Carlow",
+   "Cavan",
+   "Clare",
+   "Connacht",
+   "Cork",
+   "Donegal",
+   "Dublin",
+   "Galway",
+   "Kerry",
+   "Kildare",
+   "Kilkenny",
+   "Laois",
+   "Leinster",
+   "Leitrim",
+   "Limerick",
+   "Longford",
+   "Louth",
+   "Mayo",
+   "Meath",
+   "Monaghan",
+   "Munster",
+   "Offaly",
+   "Roscommon",
+   "Sligo",
+   "Tipperary",
+   "Ulster",
+   "Waterford",
+   "Westmeath",
+   "Wexford",
+   "Wicklow"
+  ],
+  "sw": [
+   "Wilaya ya Carlow",
+   "Wilaya ya Cavan",
+   "Wilaya ya Clare",
+   "Wilaya ya Cork",
+   "Wilaya ya Donegal",
+   "Wilaya ya Dublin",
+   "Wilaya ya Galway",
+   "Wilaya ya Kerry",
+   "Wilaya ya Kildare",
+   "Wilaya ya Kilkenny",
+   "Wilaya ya Laois",
+   "Wilaya ya Leitrim",
+   "Wilaya ya Limerick",
+   "Wilaya ya Longford",
+   "Wilaya ya Louth",
+   "Wilaya ya Mayo",
+   "Wilaya ya Meath",
+   "Wilaya ya Monaghan",
+   "Wilaya ya Offaly",
+   "Wilaya ya Roscommon",
+   "Wilaya ya Sligo",
+   "Wilaya ya Tipperary",
+   "Wilaya ya Waterford",
+   "Wilaya ya Westmeath",
+   "Wilaya ya Wexford",
+   "Wilaya ya Wicklow"
+  ],
+  "ta": [
+   "அல்ஸ்டர்",
+   "கவுண்டி ஆஃப்லய்",
+   "கவுண்டி கர்லோவ்",
+   "கவுண்டி கலர்",
+   "கவுண்டி கார்க்",
+   "கவுண்டி கால்வே",
+   "கவுண்டி காவல்",
+   "கவுண்டி கில்கென்னி",
+   "கவுண்டி கில்டர்",
+   "கவுண்டி கெர்ரி",
+   "கவுண்டி டிப்பெயரி",
+   "கவுண்டி டோனெகல்",
+   "கவுண்டி மாயோ",
+   "கவுண்டி மெத்",
+   "கவுண்டி மோனகாண்",
+   "கவுண்டி ரோஸ்கோம்மோன்",
+   "கவுண்டி லவ்ய்ஸ்",
+   "கவுண்டி லிமரிக்",
+   "கவுண்டி லூத்",
+   "கவுண்டி லேய்த்ரிம்",
+   "கவுண்டி லோங்போர்ட",
+   "கவுண்டி வாட்டரிபோர்ட",
+   "கவுண்டி விக்ளா",
+   "கவுண்டி வெஸ்டமேத்",
+   "கவுண்டி வெஸ்போர்ட",
+   "கவுண்டி ஸ்லிகொ"
+  ],
+  "te": [
+   "ఓఫాలీ కౌంటీ",
+   "కార్లోవ్ కౌంటీ",
+   "కిల్కెనీ కౌంటీ",
+   "కిల్డార్ కౌంటీ",
+   "కెర్రీ కౌంటీ",
+   "కౌంటీ కార్క్",
+   "కౌంటీ కేవాన్",
+   "కౌంటీ క్లేర్",
+   "కౌంటీ గాల్వే",
+   "కౌంటీ మియాత్",
+   "కౌంటీ లావోయిస్",
+   "కౌంటీ లిమరిక్",
+   "కౌంటీ స్లిగో",
+   "టిప్పరరీ కౌంటీ",
+   "డొనెగల్ కౌంటీ",
+   "మాయో కౌంటీ",
+   "మోనాగన్ కౌంటీ",
+   "రాసోకామన్ కౌంటీ",
+   "లాంగ్‌ఫోర్డ్ కౌంటీ",
+   "లీట్రిమ్ కౌంటీ",
+   "లౌత్ కౌంటీ",
+   "వాటర్ఫోర్డ్ కౌంటీ",
+   "విక్లో కౌంటీ",
+   "వెక్స్ ఫోర్డ్ కౌంటీ",
+   "వెస్ట్‌మీత్ కౌంటీ"
+  ],
+  "tg": [
+   "Вилояти Вестмийт",
+   "Вилояти Викло",
+   "Вилояти Голуэй",
+   "Вилояти Донегол",
+   "Вилояти Дублин",
+   "Вилояти Каван",
+   "Вилояти Карло",
+   "Вилояти Кери",
+   "Вилояти Килдея",
+   "Вилояти Килкени",
+   "Вилояти Клер",
+   "Вилояти Корк",
+   "Вилояти Лийтрим",
+   "Вилояти Лийш",
+   "Вилояти Лимерик",
+   "Вилояти Лонгфорд",
+   "Вилояти Лоуз",
+   "Вилояти Меат",
+   "Вилояти Мейо",
+   "Вилояти Моноған",
+   "Вилояти Офали",
+   "Вилояти Роскоммон",
+   "Вилояти Слиго",
+   "Вилояти Типперейри",
+   "Вилояти Уексфорд",
+   "Вилояти Уотерфорд",
+   "Ленстер",
+   "Манстер"
+  ],
+  "th": [
+   "คอนนอต",
+   "คันทรี่ มีทฮ์",
+   "คาสก้า",
+   "ดอนิกอล",
+   "ทิปเปอร์แรรี",
+   "มณฑลออฟฟาลี",
+   "มันสเตอร์",
+   "รอสส์คอมมัน",
+   "รัฐโอไฮโอ",
+   "ลองฟอร์ด",
+   "ลาวอิส คันทรี่",
+   "ลูธ",
+   "วอเตอร์ฟอร์ด",
+   "อัลสเตอร์",
+   "เคาตี เคอร์รี",
+   "เทศมณฑลคิลเคนนี",
+   "เทศมณฑลดับลิน",
+   "เทศมณฑลลิเมริค",
+   "เทศมณฑลวิกโลว์",
+   "เทศมณฑลสลิโก",
+   "เทศมณฑลเมโย",
+   "เมือกแวกฟอร์ด",
+   "เมืองคิลแดร์",
+   "เมืองหลวงกัลเวย์",
+   "เมืองหลวงคอร์ก",
+   "เมืองหลวงคาวาน",
+   "เมืองโมนักฮาน",
+   "เลนสเตอร์",
+   "แคลร์",
+   "โคโซวสกา คาเมนิซา"
+  ],
+  "tl": [
+   "County Donegal"
+  ],
+  "tr": [
+   "Carlow County",
+   "Cavan County",
+   "Clare County",
+   "Connacht",
+   "Cork Kontluğu",
+   "County Kildare",
+   "County Laois",
+   "County Limerick",
+   "County Louth",
+   "County Meath",
+   "County Roscommon",
+   "County Sligo",
+   "County Tipperary",
+   "County Westmeath",
+   "County Wicklow",
+   "Donegal Kontluğu",
+   "Dublin ili",
+   "Galway County",
+   "Kerry County",
+   "Kilkenny County",
+   "Leinster",
+   "Leitrim County",
+   "Longford County",
+   "Mayo County",
+   "Monaghan County",
+   "Munster",
+   "Offaly County",
+   "Ulster",
+   "Waterford County",
+   "Wexford County"
+  ],
+  "tt": [
+   "Ольстер"
+  ],
+  "uk": [
+   "Вексфорд",
+   "Вотерфорд",
+   "Віклов",
+   "Голвей",
+   "Донегол",
+   "Дублін",
+   "Західний Міт",
+   "Каван",
+   "Карлоу",
+   "Керрі",
+   "Клер",
+   "Коннахт",
+   "Корк",
+   "Кілдер",
+   "Кілкенні",
+   "Лаут",
+   "Ленстер",
+   "Лонгфорд",
+   "Лімерик",
+   "Літрім",
+   "Ліїш",
+   "Манстер",
+   "Мейо",
+   "Монахан",
+   "Міт",
+   "Ольстер",
+   "Оффалі",
+   "Роскоммон",
+   "Слайго",
+   "Тіпперері"
+  ],
+  "ur": [
+   "السٹر",
+   "لینسٹر",
+   "مونسٹر",
+   "کاؤنٹی اوفلی",
+   "کاؤنٹی راسکومن",
+   "کاؤنٹی سلایگوہ",
+   "کاؤنٹی لاوتھ",
+   "کاؤنٹی لونگفرڈ",
+   "کاؤنٹی لیش",
+   "کاؤنٹی لیمرک",
+   "کاؤنٹی لیٹریم",
+   "کاؤنٹی مونیہین",
+   "کاؤنٹی میدھ",
+   "کاؤنٹی میو",
+   "کاؤنٹی واٹرفرڈ",
+   "کاؤنٹی ویسٹمیدھ",
+   "کاؤنٹی ویکسفرڈ",
+   "کاؤنٹی ویکلو",
+   "کاؤنٹی ٹپاریری",
+   "کاؤنٹی ڈانیگول",
+   "کاؤنٹی ڈبلن",
+   "کاؤنٹی کارلو",
+   "کاؤنٹی کاوان",
+   "کاؤنٹی کلڈیئر",
+   "کاؤنٹی کلکینی",
+   "کاؤنٹی کلیئر",
+   "کاؤنٹی کورک",
+   "کاؤنٹی کیری",
+   "کاؤنٹی گالوے",
+   "کوناکٹ"
+  ],
+  "vi": [
+   "Connacht",
+   "Hạt Carlow",
+   "Hạt Cavan",
+   "Hạt Clare",
+   "Hạt Cork",
+   "Hạt Donegal",
+   "Hạt Dublin",
+   "Hạt Galway",
+   "Hạt Kerry",
+   "Hạt Kildare",
+   "Hạt Kilkenny",
+   "Hạt Laois",
+   "Hạt Leitrim",
+   "Hạt Limerick",
+   "Hạt Longford",
+   "Hạt Louth",
+   "Hạt Mayo",
+   "Hạt Meath",
+   "Hạt Monaghan",
+   "Hạt Offaly",
+   "Hạt Roscommon",
+   "Hạt Sligo",
+   "Hạt Tipperary",
+   "Hạt Waterford",
+   "Hạt Westmeath",
+   "Hạt Wexford",
+   "Hạt Wicklow",
+   "Leinster",
+   "Munster",
+   "Ulster"
+  ],
+  "zh": [
+   "伦斯特省",
+   "倫斯特省",
+   "克莱尔郡",
+   "克萊爾郡",
+   "凯里郡",
+   "凱里郡",
+   "利特里姆郡",
+   "利默里克郡",
+   "劳斯郡",
+   "勞斯郡",
+   "卡文郡",
+   "卡洛郡",
+   "基尔代尔郡",
+   "基尔肯尼郡",
+   "基爾代爾郡",
+   "基爾肯尼郡",
+   "多尼戈尔郡",
+   "多尼戈爾郡",
+   "奥法利郡",
+   "奧法利郡",
+   "威克洛郡",
+   "康諾特省",
+   "康诺特省",
+   "戈尔韦郡",
+   "戈爾韋郡",
+   "斯莱戈郡",
+   "斯萊戈郡",
+   "朗福德郡",
+   "梅奥郡",
+   "梅奧郡",
+   "沃特福德郡",
+   "瓦特福郡",
+   "科克郡",
+   "米斯郡",
+   "罗斯康芒郡",
+   "羅斯康芒郡",
+   "芒斯特省",
+   "莫納亨郡",
+   "莫纳亨郡",
+   "莱伊什郡",
+   "萊伊什郡",
+   "蒂珀雷里郡",
+   "都柏林地区",
+   "都柏林地區",
+   "阿尔斯特省",
+   "阿爾斯特省",
+   "韋克斯福德郡",
+   "韋斯特米斯郡",
+   "韦克斯福德郡",
+   "韦斯特米斯郡"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dún Laoghaire",
+   "Galway",
+   "Kilkenny",
+   "Killarney",
+   "Limerick",
+   "Waterford"
+  ],
+  "am": [
+   "ደብሊን"
+  ],
+  "ar": [
+   "بلاكروك",
+   "دبلن",
+   "دروهيدا",
+   "دوندالك",
+   "دونغارفن",
+   "سلايغو",
+   "شانون، كاونتي كلير",
+   "غالواي",
+   "كلونمل",
+   "كورك",
+   "كوف",
+   "كيلارني",
+   "كيلدير",
+   "كيلكيني",
+   "ليمريك",
+   "وترفورد",
+   "ويستبورت",
+   "ويكسفورد"
+  ],
+  "ay": [
+   "Dublin"
+  ],
+  "az": [
+   "Dandolk",
+   "Droheda",
+   "Dublin",
+   "Kilkenni",
+   "Knonmel",
+   "Kork",
+   "Limerik",
+   "Qoluey"
+  ],
+  "be": [
+   "Баліна",
+   "Голуэй",
+   "Дангарван",
+   "Дроэда",
+   "Дублін",
+   "Клонмел",
+   "Корк",
+   "Кіларні",
+   "Лімерык",
+   "Слайга",
+   "Уотэрфард",
+   "Уэксфард",
+   "Шэнан"
+  ],
+  "bg": [
+   "Адай",
+   "Балина",
+   "Голуей",
+   "Грейстоунс",
+   "Дроида",
+   "Дъблин",
+   "Дънгарван",
+   "Дъндолк",
+   "Карлоу",
+   "Киларни",
+   "Килдеър",
+   "Килкени",
+   "Клейн",
+   "Клонмел",
+   "Корк",
+   "Коув",
+   "Лийкслип",
+   "Лимерик",
+   "Мълингар",
+   "Слайгоу",
+   "Суордс",
+   "Тъламор",
+   "Уексфорд",
+   "Уестпорт",
+   "Уотърфорд",
+   "Шанън"
+  ],
+  "bn": [
+   "ওয়াটারফোর্ড",
+   "কর্ক",
+   "গালওয়ে",
+   "ডাবলিন",
+   "লিমেরিক"
+  ],
+  "bo": [
+   "དུབ་ལིན།"
+  ],
+  "bs": [
+   "Cork",
+   "Dublin"
+  ],
+  "ca": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublín",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "ckb": [
+   "دبلن",
+   "سلایگۆ",
+   "کۆرک"
+  ],
+  "cs": [
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "cy": [
+   "An Cóbh",
+   "An Muileann gCearr",
+   "Baile Átha Í",
+   "Ballina",
+   "Blackrock",
+   "Ceatharlach",
+   "Cill Airne",
+   "Cill Dara",
+   "Cluain Meala",
+   "Corc",
+   "Droichead Átha",
+   "Dulyn",
+   "Dundalk",
+   "Dún Garbhán",
+   "Dún Laoghaire",
+   "Gaillimh",
+   "Kilkenny",
+   "Loch Garman",
+   "Luimneach",
+   "Port Láirge",
+   "Sionainn",
+   "Sligeach",
+   "Sord Cholm Cille",
+   "Tullamore"
+  ],
+  "da": [
+   "Athy",
+   "Ballina",
+   "Carlow",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "de": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "el": [
+   "Αθάι",
+   "Γκόλγουεϊ",
+   "Γουότερφορντ",
+   "Δουβλίνο",
+   "Κίλκενι",
+   "Κιλάρνι",
+   "Κιλνταίρ",
+   "Κλόνμελ",
+   "Κομπ",
+   "Κορκ",
+   "Λίμερικ",
+   "Μπάλινα",
+   "Ντάνγκαρβαν",
+   "Νταντόλκ",
+   "Ντρόχεντα",
+   "Σάνον",
+   "Σλάιγκο",
+   "Σορντς",
+   "Τάλλαμορ"
+  ],
+  "en": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cork",
+   "Cóbh",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "eo": [
+   "Blackrock",
+   "Cill Airne",
+   "Cill Chainnigh",
+   "Clane",
+   "Cobh",
+   "Cork",
+   "Dublino",
+   "Dundalk",
+   "Dún Laoghaire",
+   "Galivo",
+   "Limerick",
+   "Sligo",
+   "Tullamore",
+   "Waterford",
+   "Wexford"
+  ],
+  "es": [
+   "Athy",
+   "Ballina",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublín",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon Town",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "et": [
+   "Carlow",
+   "Cobh",
+   "Cork",
+   "Dublin",
+   "Dundalk",
+   "Dún Laoghaire",
+   "Galway",
+   "Killarney",
+   "Limerick",
+   "Sligo",
+   "Waterford",
+   "Wexford"
+  ],
+  "eu": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "fa": [
+   "آتی",
+   "اسلایگو",
+   "اسوردز",
+   "بالینا",
+   "بالینکولیگ",
+   "بلکراک",
+   "تولامور",
+   "دانداک",
+   "دانلیری",
+   "دانگاروان",
+   "دراهیدا",
+   "دوبلین",
+   "شانون",
+   "لیمرک",
+   "لیکسلیپ",
+   "مولینگار",
+   "واترفورد",
+   "وستپورت",
+   "وکس فورد",
+   "کارلو",
+   "کبه",
+   "کلانمل",
+   "کورک",
+   "کیلارنی",
+   "کیلدار",
+   "کیلکنی",
+   "گالوی",
+   "گریستونز"
+  ],
+  "fi": [
+   "Blackrock",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dún Laoghaire",
+   "Galway",
+   "Kilkenny",
+   "Killarney",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Tullamore",
+   "Waterford",
+   "Wexford"
+  ],
+  "fo": [
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Galway",
+   "Limerick",
+   "Waterford",
+   "Westport"
+  ],
+  "fr": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "ga": [
+   "An Charraig Dhubh",
+   "An Cóbh",
+   "An Muileann gCearr",
+   "Baile an Chollaigh",
+   "Baile Átha Cliath",
+   "Baile Átha Í",
+   "Béal an Átha",
+   "Carraig Thuathail",
+   "Cathair na Mart",
+   "Ceatharlach",
+   "Cill Airne",
+   "Cill Chainnigh",
+   "Cill Dara",
+   "Claonadh",
+   "Cluain Meala",
+   "Corcaigh",
+   "Droichead Átha",
+   "Dún Dealgan",
+   "Dún Garbhán",
+   "Dún Laoghaire",
+   "Gaillimh",
+   "Loch Garman",
+   "Luimneach",
+   "Léim an Bhradáin",
+   "Na Clocha Liatha",
+   "Port Láirge",
+   "Sionainn",
+   "Sligeach",
+   "Sord",
+   "Tulach Mhór"
+  ],
+  "gl": [
+   "Ballina",
+   "Carlow",
+   "Clonmel",
+   "Cork",
+   "Drogheda",
+   "Dublín",
+   "Dundalk",
+   "Dungarvan - Dún Garbháin",
+   "Dún Laoghaire",
+   "Galway",
+   "Kilkenny",
+   "Killarney",
+   "Limerick",
+   "Mullingar",
+   "Sligo - Sligeach",
+   "Swords",
+   "Tullamore - Tulach Mhór",
+   "Waterford - Port Láirge",
+   "Westport - Cathair na Mart",
+   "Wexford - Loch Garman"
+  ],
+  "gu": [
+   "કૉર્ક",
+   "ગેલવે",
+   "ડબલિન",
+   "લિમરિક",
+   "વોટરફોર્ડ"
+  ],
+  "ha": [
+   "Dublin",
+   "Waterford"
+  ],
+  "he": [
+   "באלינה",
+   "בלקרוק",
+   "גולוויי",
+   "גרייסטון",
+   "דאנדוק",
+   "דבלין",
+   "דן לירי",
+   "דנגרוואן",
+   "דרוהדה",
+   "ווטרפורד",
+   "וקספורד",
+   "טולאמור",
+   "כלאן",
+   "לימריק",
+   "ליקסליפ",
+   "מולינגר",
+   "סוורדס",
+   "סלייגו",
+   "קארלאו",
+   "קוב",
+   "קורק",
+   "קילדאר",
+   "קילקני",
+   "קילרני",
+   "קלונמל",
+   "שאנון"
+  ],
+  "hi": [
+   "एथी",
+   "कार्लो",
+   "किलडेयर",
+   "किलार्नी",
+   "किल्केनी",
+   "कैरिगटूहिल",
+   "कॉर्क",
+   "कोभ",
+   "क्लेन",
+   "क्लोनमेल",
+   "गॉलवे",
+   "ग्रेस्टोन्स",
+   "डंडॉक",
+   "डन लेरी",
+   "डनगारवन",
+   "डबलिन",
+   "ड्रोगेडा",
+   "तुल्लामोर",
+   "बैलिनकॉलिग",
+   "बैलिना",
+   "ब्लैकरॉक",
+   "लिमरिक",
+   "लेक्सलिप",
+   "वाटरफोर्ड",
+   "वेक्सफ़ोर्ड",
+   "वेस्टपोर्ट",
+   "शैनन",
+   "स्लाइगो",
+   "स्वर्ड्स"
+  ],
+  "hr": [
+   "Cork",
+   "Dublin",
+   "Galway",
+   "Limerick",
+   "Waterford"
+  ],
+  "ht": [
+   "Diblen"
+  ],
+  "hu": [
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dún Laoghaire",
+   "Galway",
+   "Kilkenny",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Waterford"
+  ],
+  "hy": [
+   "Բալլինա",
+   "Բլեքրոք",
+   "Գոլուեյ",
+   "Դանգարվան",
+   "Դուբլին",
+   "Դրոեդա",
+   "Լիմերիկ",
+   "Կիլարնի",
+   "Կորկ",
+   "Մալինգար",
+   "Ուեքսֆորդ",
+   "Ուոթերֆորդ",
+   "Սլայգո",
+   "Քլոնմել"
+  ],
+  "id": [
+   "Athy",
+   "Ballina",
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport, Republik Irlandia",
+   "Wexford"
+  ],
+  "is": [
+   "Cork",
+   "Drogheda",
+   "Dyflinn",
+   "Galway",
+   "Hlymrek",
+   "Waterford"
+  ],
+  "it": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublino",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon Town",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "ja": [
+   "アシー",
+   "ウェストポート",
+   "ウェックスフォード",
+   "ウォーターフォード",
+   "カーロウ",
+   "キャリトヒル",
+   "キラーニー",
+   "キルケニー",
+   "キルデア",
+   "クロンメル",
+   "グレイストーンズ",
+   "コーク",
+   "コーヴ",
+   "ゴールウェイ",
+   "シャノン (アイルランド)",
+   "スウォーズ",
+   "スライゴ",
+   "タラモア",
+   "ダブリン",
+   "ダンガーヴァン",
+   "ダンドーク",
+   "ダン・レアリー",
+   "ドロヘダ",
+   "バリナー",
+   "バリンコリグ",
+   "ブラックロック",
+   "マリンガー",
+   "リムリック",
+   "リークスリップ"
+  ],
+  "ka": [
+   "ათაი",
+   "ბალინა",
+   "გოლუეი",
+   "გრეისტოუნსი",
+   "დანგარვანი",
+   "დანდოლკი",
+   "დუბლინი",
+   "კარლოუ",
+   "კილკენი",
+   "კლონმელი",
+   "კორკი",
+   "ლიმერიკი",
+   "მალინგარი",
+   "სლაიგო",
+   "ტალამორი",
+   "უესტპორტი",
+   "უექსფორდი",
+   "უოტერფორდი"
+  ],
+  "kk": [
+   "Дублин",
+   "Карлоу",
+   "Килкенни"
+  ],
+  "kn": [
+   "ಕಾರ್ಕ್",
+   "ಗಾಲ್ವೇ",
+   "ಡಬ್ಲಿನ್",
+   "ಲಿಮರಿಕ್",
+   "ವಾಟರ್ ಫೋರ್ಡ್"
+  ],
+  "ko": [
+   "골웨이",
+   "그레이스톤스",
+   "더블린",
+   "던가번",
+   "던도크",
+   "던레러",
+   "드로이다",
+   "리머릭",
+   "멀린가",
+   "밸리나",
+   "섀넌",
+   "스워즈",
+   "슬라이고",
+   "워터퍼드",
+   "웨스트포트",
+   "웩스퍼드",
+   "칼로",
+   "코브",
+   "코크",
+   "클론멜",
+   "킬라니",
+   "킬케니",
+   "털러모어"
+  ],
+  "ku": [
+   "County Waterford",
+   "Dublîn"
+  ],
+  "ky": [
+   "Дублин"
+  ],
+  "lb": [
+   "Cork",
+   "Dublin",
+   "Galway",
+   "Limerick",
+   "Tullamore"
+  ],
+  "lo": [
+   "ດັບລິນ"
+  ],
+  "lt": [
+   "Atajus",
+   "Balina",
+   "Balinkolingas",
+   "Blakrokas",
+   "Dan Lerė",
+   "Dandolkas",
+   "Droeda",
+   "Dublinas",
+   "Dungarvanas",
+   "Golvėjus",
+   "Greistonsas",
+   "Karigtohilis",
+   "Karlou",
+   "Kilarnis",
+   "Kilderas",
+   "Kilkenis",
+   "Klanė",
+   "Klonmelis",
+   "Korkas",
+   "Kovas",
+   "Leikslipas",
+   "Limerikas",
+   "Malingaras",
+   "Slaigo",
+   "Sordsas",
+   "Talamoras",
+   "Veksfordas",
+   "Vestportas",
+   "Voterfordas",
+   "Šanonas"
+  ],
+  "lv": [
+   "Dandolka",
+   "Danlīri",
+   "Droheda",
+   "Dublina",
+   "Golveja",
+   "Kilkeni",
+   "Klonmela",
+   "Korka",
+   "Kārlova",
+   "Limerika",
+   "Malingāra",
+   "Slaigo",
+   "Svordsa",
+   "Tulamora",
+   "Veksforda",
+   "Voterforda"
+  ],
+  "mg": [
+   "Dublin"
+  ],
+  "mi": [
+   "Tapurini"
+  ],
+  "mk": [
+   "Даблин",
+   "Дандолк",
+   "Корк",
+   "Слајго"
+  ],
+  "ml": [
+   "ഡബ്ലിൻ",
+   "ലിംറിക്"
+  ],
+  "mn": [
+   "Галвэй",
+   "Дроэда",
+   "Дублин",
+   "Килькенни",
+   "Корк",
+   "Лимерик",
+   "Маллингар",
+   "Слайго",
+   "Талламор",
+   "Уотерфорд"
+  ],
+  "mr": [
+   "कॉर्क",
+   "गॅलवे",
+   "डब्लिन",
+   "लिमरिक",
+   "वॉटरफोर्ड"
+  ],
+  "ms": [
+   "Clonmel",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Galway",
+   "Limerick",
+   "Mullingar",
+   "Tullamore",
+   "Waterford"
+  ],
+  "mt": [
+   "Cobh",
+   "Cork",
+   "Dublin",
+   "Dundalk",
+   "Galway",
+   "Limerick",
+   "Sligo",
+   "Westport"
+  ],
+  "my": [
+   "ဒပ်ဗလင်မြို့"
+  ],
+  "nb": [
+   "Athy",
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dún Laoghaire",
+   "Galway",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "nl": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "om": [
+   "Dubliin"
+  ],
+  "pa": [
+   "ਡਬਲਿਨ"
+  ],
+  "pl": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "ps": [
+   "دوبلين"
+  ],
+  "pt": [
+   "Athy",
+   "Ballina",
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Galway",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "qu": [
+   "Baile Átha Cliath"
+  ],
+  "ro": [
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Galway",
+   "Kilkenny",
+   "Limerick",
+   "Mullingar",
+   "Sligo",
+   "Tullamore",
+   "Waterford",
+   "Wexford"
+  ],
+  "ru": [
+   "Атай",
+   "Баллина",
+   "Баллинколлиг",
+   "Блэкрок",
+   "Голуэй",
+   "Грейстонс",
+   "Дангарван",
+   "Дандолк",
+   "Дроэда",
+   "Дублин",
+   "Дун-Лэаре",
+   "Карлоу",
+   "Карригтохилл",
+   "Килдэр",
+   "Килкенни",
+   "Килларни",
+   "Клейн",
+   "Клонмел",
+   "Ков",
+   "Корк",
+   "Лейкслип",
+   "Лимерик",
+   "Маллингар",
+   "Слайго",
+   "Сордс",
+   "Талламор",
+   "Уотерфорд",
+   "Уэксфорд",
+   "Уэстпорт",
+   "Шаннон"
+  ],
+  "rw": [
+   "Dublin"
+  ],
+  "sd": [
+   "ڊبلن"
+  ],
+  "si": [
+   "කෝක්",
+   "ගල්වේ",
+   "ඩබ්ලින්",
+   "ලිමරික්",
+   "වොටර්ෆොර්ඩ්"
+  ],
+  "sk": [
+   "Athy",
+   "Carlow",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "sl": [
+   "Athy",
+   "Carlow",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Galway",
+   "Kilkenny",
+   "Killarney",
+   "Limerick",
+   "Mullingar",
+   "Sligo",
+   "Swords",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "sn": [
+   "Dublin"
+  ],
+  "so": [
+   "Dublin"
+  ],
+  "sq": [
+   "Dublini",
+   "Galway",
+   "Kork"
+  ],
+  "sr": [
+   "Атај",
+   "Балина",
+   "Вексфорд",
+   "Вестпорт (Ирска)",
+   "Вотерфорд",
+   "Голвеј",
+   "Грејстонс",
+   "Даблин",
+   "Дан Лири",
+   "Дангарван",
+   "Дандалк",
+   "Дрогеда",
+   "Карлоу",
+   "Киларни",
+   "Килкени",
+   "Клонмел",
+   "Корк",
+   "Коув",
+   "Ликслип",
+   "Лимерик",
+   "Малингар",
+   "Свордс",
+   "Слајго",
+   "Таламор",
+   "Шенон"
+  ],
+  "sv": [
+   "Athy",
+   "Ballina",
+   "Ballincollig",
+   "Blackrock",
+   "Carlow",
+   "Carrigtwohill",
+   "Clane",
+   "Clonmel",
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dungarvan",
+   "Dún Laoghaire",
+   "Galway",
+   "Greystones",
+   "Kildare",
+   "Kilkenny",
+   "Killarney",
+   "Leixlip",
+   "Limerick",
+   "Mullingar",
+   "Shannon",
+   "Sligo",
+   "Swords",
+   "Tullamore",
+   "Waterford",
+   "Westport",
+   "Wexford"
+  ],
+  "sw": [
+   "Carlow",
+   "Clonmel",
+   "Cork",
+   "Dublin",
+   "Dundalk",
+   "Galway",
+   "Kilkenny",
+   "Limerick",
+   "Mullingar",
+   "Sligo",
+   "Tullamore",
+   "Waterford",
+   "Wexford"
+  ],
+  "ta": [
+   "கால்வே",
+   "கில்கென்னி",
+   "கோர்க்",
+   "டப்லின்",
+   "லிமரிக்",
+   "வாட்டர்போர்ட்"
+  ],
+  "te": [
+   "కోర్క్",
+   "గాల్వే",
+   "డబ్లిన్",
+   "లిమారిక్",
+   "వాటర్ఫర్డ్"
+  ],
+  "tg": [
+   "Голуэй",
+   "Дублин",
+   "Корк"
+  ],
+  "th": [
+   "กัลเวย์",
+   "คลอนเมล",
+   "คอร์ก",
+   "คาร์โลว์",
+   "ซอดส์",
+   "ดรอกเฮดา",
+   "ดันดอล์ก",
+   "ดับลิน",
+   "ดูนเลเร",
+   "ทูลลามอร์",
+   "มัลลิงการ์",
+   "ลิมริก",
+   "วอเตอร์ฟอร์ด",
+   "สไลโก",
+   "เรกซ์ฟอร์ด",
+   "โคฟ"
+  ],
+  "tk": [
+   "Dublin",
+   "Kork"
+  ],
+  "tl": [
+   "Dublin",
+   "Lungsod ng Cork",
+   "Waterford"
+  ],
+  "to": [
+   "Tapilini"
+  ],
+  "tr": [
+   "Cobh",
+   "Cork",
+   "Drogheda",
+   "Dublin",
+   "Dundalk",
+   "Dún Laoghaire",
+   "Galway",
+   "Kilkenny",
+   "Leixlip",
+   "Limerick",
+   "Shannon, İrlanda",
+   "Sligo",
+   "Tullamore",
+   "Waterford"
+  ],
+  "tt": [
+   "Вотерфорд",
+   "Голвей",
+   "Дандолк",
+   "Дроеда",
+   "Дублин",
+   "Корк",
+   "Лимерик",
+   "Сордс"
+  ],
+  "ug": [
+   "دۇبلىن"
+  ],
+  "uk": [
+   "Балліна",
+   "Вексфорд",
+   "Вестпорт",
+   "Вотерфорд",
+   "Голвей",
+   "Грейстонс",
+   "Дан Лері",
+   "Дандолк",
+   "Дроеда",
+   "Дублін",
+   "Карлоу",
+   "Клонмель",
+   "Ков",
+   "Корк",
+   "Кілкенні",
+   "Кілларні",
+   "Лімерик",
+   "Маллінгар",
+   "Слайго",
+   "Сордз",
+   "Талламор"
+  ],
+  "ur": [
+   "اتھائے",
+   "بالی کولیگ",
+   "بالینا",
+   "بلیک راک، ڈبلن",
+   "جالوای",
+   "سلائیگو",
+   "سورڈز",
+   "شینن",
+   "لیمرک",
+   "لیکسلیپ",
+   "مولنگار",
+   "واٹرفرڈ",
+   "ویسٹپورت",
+   "ویکسفرڈ",
+   "ٹولامور",
+   "ڈبلن",
+   "ڈراہیڈا",
+   "ڈنگارون",
+   "ڈون لاری",
+   "ڈونڈوک",
+   "کارلو",
+   "کلئین",
+   "کلونمیل",
+   "کلڈیئر",
+   "کلکینی",
+   "کورک",
+   "کوہوہ",
+   "کیریگٹوہل",
+   "کیلارنی",
+   "گرےسٹونز"
+  ],
+  "uz": [
+   "Dublin",
+   "Kork",
+   "Limerik"
+  ],
+  "vi": [
+   "Cork",
+   "Dublin",
+   "Galway",
+   "Limerick",
+   "Waterford"
+  ],
+  "yo": [
+   "Dublin"
+  ],
+  "zh": [
+   "克朗梅尔",
+   "克郎莫尔",
+   "克郎莫爾",
+   "利默里克",
+   "卡洛",
+   "哥爾威",
+   "基坎尼",
+   "基尔代尔镇",
+   "基尔肯尼",
+   "基拉尼",
+   "基爾代爾鎮",
+   "塔拉莫尔",
+   "塔拉莫爾",
+   "威斯波特",
+   "巴利纳",
+   "巴林科利格",
+   "布莱克罗克",
+   "德罗赫达",
+   "德羅赫達",
+   "戈尔韦",
+   "斯沃司",
+   "斯莱戈",
+   "斯萊戈",
+   "格雷斯通斯",
+   "沃特福德",
+   "瓦特福",
+   "科克",
+   "科芙",
+   "索茲",
+   "莱克斯利普",
+   "萊克斯利普",
+   "邓加文",
+   "邓多克",
+   "邓莱里",
+   "都柏林",
+   "鄧多克",
+   "鄧萊里",
+   "阿赛",
+   "韋克斯福德",
+   "韋斯特波特",
+   "韦克斯福德",
+   "香农镇",
+   "香農鎮",
+   "馬林加",
+   "马林加"
+  ],
+  "zu": [
+   "i-Dublin"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "أويرياشتاس",
+   "البنك المركزي الأيرلندي",
+   "حكومة جمهورية أيرلندا"
+  ],
+  "be": [
+   "Ойрахтас"
+  ],
+  "bn": [
+   "এরাখতাস"
+  ],
+  "ca": [
+   "Banc Central d'Irlanda",
+   "Govern d'Irlanda",
+   "Oireachtas",
+   "Tribunal Suprem d'Irlanda"
+  ],
+  "cs": [
+   "Oireachtas"
+  ],
+  "cy": [
+   "Goruchaf Lys Iwerddon",
+   "Llywodraeth yr Iwerddon",
+   "Oireachtas"
+  ],
+  "da": [
+   "Irlands Centralbank",
+   "Irlands regering",
+   "Oireachtas"
+  ],
+  "de": [
+   "Central Bank of Ireland",
+   "Irische Regierung",
+   "Oireachtas",
+   "Supreme Court"
+  ],
+  "el": [
+   "Έιρεχτας",
+   "Κεντρική Τράπεζα της Ιρλανδίας"
+  ],
+  "en": [
+   "Central Bank of Ireland",
+   "Government of Ireland",
+   "Oireachtas",
+   "Supreme Court of Ireland"
+  ],
+  "eo": [
+   "Centra Banko de Irlando",
+   "Parlamento de Irlando",
+   "Registaro de Irlando",
+   "Supera Kortumo de Respubliko Irlando"
+  ],
+  "es": [
+   "Banco Central de Irlanda",
+   "Gobierno de Irlanda",
+   "Oireachtas"
+  ],
+  "et": [
+   "Oireachtas"
+  ],
+  "eu": [
+   "Irlandako Auzitegi Gorena",
+   "Irlandako Banku Zentrala",
+   "Irlandako Gobernua",
+   "Oireachtas"
+  ],
+  "fa": [
+   "اویرختاس (پارلمان ایرلند)",
+   "بانک مرکزی ایرلند"
+  ],
+  "fi": [
+   "Irlannin keskuspankki",
+   "Oireachtas"
+  ],
+  "fr": [
+   "Central Bank and Financial Services Authority of Ireland",
+   "Cour suprême d'Irlande",
+   "Oireachtas",
+   "gouvernement de l'Irlande"
+  ],
+  "ga": [
+   "An Chúirt Uachtarach na hÉireann",
+   "Banc Ceannais na hÉireann",
+   "Rialtais na hÉireann",
+   "an tOireachtas"
+  ],
+  "gl": [
+   "Banco Central de Irlanda",
+   "Goberno Irlandés",
+   "Parlamento de Irlanda",
+   "Tribunal Supremo de Irlanda"
+  ],
+  "he": [
+   "אירכטס",
+   "בית המשפט העליון של אירלנד",
+   "הבנק המרכזי של אירלנד",
+   "ממשלת אירלנד"
+  ],
+  "hr": [
+   "Oireachtas"
+  ],
+  "hu": [
+   "Banc Ceannais agus Údarás Seirbhísí Airgeadais na hÉireann",
+   "Oireachtas",
+   "Írország kormánya"
+  ],
+  "hy": [
+   "Իռլանդիայի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Irlandia",
+   "Mahkamah Agung Irlandia",
+   "Oireachtas",
+   "Pemerintah Irlandia"
+  ],
+  "it": [
+   "Banca centrale d'Irlanda",
+   "Governo dell'Irlanda",
+   "Oireachtas"
+  ],
+  "ja": [
+   "アイルランド中央銀行・金融サービス機構",
+   "アイルランド政府",
+   "ウラクタス",
+   "最高裁判所"
+  ],
+  "ka": [
+   "ირლანდიის პარლამენტი"
+  ],
+  "ko": [
+   "아일랜드 중앙은행",
+   "에러크터스"
+  ],
+  "lb": [
+   "Iresch Zentralbank",
+   "Oireachtas",
+   "Supreme Court"
+  ],
+  "lt": [
+   "Airijos vyriausybė",
+   "Irachtas"
+  ],
+  "mk": [
+   "парламент на Ирска"
+  ],
+  "ms": [
+   "Oireachtas",
+   "Pemerintah Ireland"
+  ],
+  "nb": [
+   "Irlands sentralbank",
+   "Oireachtas"
+  ],
+  "nl": [
+   "Centrale Bank van Ierland",
+   "Oireachtas",
+   "regering van Ierland"
+  ],
+  "pl": [
+   "Central Bank of Ireland",
+   "Oireachtas",
+   "Rząd Irlandii"
+  ],
+  "pt": [
+   "Governo da República da Irlanda",
+   "Oireachtas",
+   "Supremo Tribunal da Irlanda"
+  ],
+  "ro": [
+   "Banca Centrală a Irlandei",
+   "Guvernul Irlandei",
+   "Oireachtas"
+  ],
+  "ru": [
+   "Парламент Ирландии",
+   "Правительство Ирландии",
+   "Центральный банк Ирландии"
+  ],
+  "sd": [
+   "اريڪتاس"
+  ],
+  "sk": [
+   "Centrálna banka Írska",
+   "Oireachtas"
+  ],
+  "sl": [
+   "Centralna banka Irske",
+   "Oireachtas",
+   "Vehovno sodišče Irske",
+   "vlada Irske"
+  ],
+  "sq": [
+   "Qeveria e Irlandës"
+  ],
+  "sr": [
+   "Врховни суд Ирске",
+   "Централна банка Ирске"
+  ],
+  "sv": [
+   "Central Bank of Ireland",
+   "Irlands regering",
+   "Oireachtas"
+  ],
+  "ta": [
+   "அயர்லாந்து உச்சநீதிமன்றம்"
+  ],
+  "th": [
+   "เอรัฆตัส"
+  ],
+  "tr": [
+   "Oireachtas",
+   "İrlanda Merkez Bankası"
+  ],
+  "tt": [
+   "Ирландия парламенты",
+   "Ирландия хөкүмәте",
+   "Ирландия югары мәхкәмәсе",
+   "Ирландия үзәк банкы"
+  ],
+  "uk": [
+   "Ерахтас",
+   "Уряд Ірландії",
+   "Центральний банк Ірландії"
+  ],
+  "ur": [
+   "اراکتس",
+   "حکومت آئرلینڈ",
+   "سنٹرل بینک آف آئرلینڈ"
+  ],
+  "uz": [
+   "Irlandiya parlamenti"
+  ],
+  "vi": [
+   "Quốc hội Cộng hòa Ireland",
+   "Tòa án tối cao Ireland"
+  ],
+  "zh": [
+   "愛爾蘭國會",
+   "愛爾蘭政府",
+   "愛爾蘭最高法院",
+   "爱尔兰中央银行",
+   "爱尔兰政府",
+   "爱尔兰最高法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "ar": [
+   "كاثرين كونولي",
+   "مايكل مارتن"
+  ],
+  "az": [
+   "Mixol Martin"
+  ],
+  "be": [
+   "Кэтрын Коналі",
+   "Міхал Марцін"
+  ],
+  "bg": [
+   "Катрин Конъли",
+   "Микал Мартин"
+  ],
+  "bn": [
+   "মিখাল মার্টিন"
+  ],
+  "ca": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "cs": [
+   "Catherine Connollyová",
+   "Micheál Martin"
+  ],
+  "cy": [
+   "Micheál Martin"
+  ],
+  "da": [
+   "Micheál Martin"
+  ],
+  "de": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "el": [
+   "Κάθριν Κόνολι",
+   "Μιχόλ Μάρτιν"
+  ],
+  "en": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "eo": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "es": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "et": [
+   "Micheál Martin"
+  ],
+  "eu": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "fa": [
+   "مایکل مارتین",
+   "کاترین کانلی"
+  ],
+  "fi": [
+   "Micheál Martin"
+  ],
+  "fo": [
+   "Micheál Martin"
+  ],
+  "fr": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "ga": [
+   "Caitríona Ní Chonghaile",
+   "Mícheál Ó Máirtín"
+  ],
+  "gl": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "he": [
+   "מיהאל מרטין",
+   "קתרין קונולי"
+  ],
+  "hi": [
+   "कैथरीन कॉनोली",
+   "माइकल मार्टिन"
+  ],
+  "hu": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "hy": [
+   "Միխոլ Մարտին"
+  ],
+  "id": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "is": [
+   "Micheál Martin"
+  ],
+  "it": [
+   "Micheál Martin"
+  ],
+  "ja": [
+   "キャサリン・コノリー",
+   "マイケル・マーティン"
+  ],
+  "ka": [
+   "კეთრინ კონოლი"
+  ],
+  "kk": [
+   "Кэтрин Коннолли"
+  ],
+  "ko": [
+   "미할 마틴",
+   "캐서린 코널리"
+  ],
+  "lb": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "lv": [
+   "Ketrīna Konolija"
+  ],
+  "mk": [
+   "Михал Мартин"
+  ],
+  "mr": [
+   "मिहॅल मार्टिन"
+  ],
+  "nb": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "nl": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "pl": [
+   "Micheál Martin"
+  ],
+  "pt": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "ro": [
+   "Micheál Martin"
+  ],
+  "ru": [
+   "Кэтрин Коннолли",
+   "Микал Мартин"
+  ],
+  "sk": [
+   "Catherine Connollyová",
+   "Micheál Martin"
+  ],
+  "sl": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "sq": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "sr": [
+   "Мишел Мартин"
+  ],
+  "sv": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "th": [
+   "แคทเธอริน คอนนอลลี",
+   "ไมเคิล มาร์ติน"
+  ],
+  "tr": [
+   "Catherine Connolly",
+   "Micheál Martin"
+  ],
+  "uk": [
+   "Кетрін Конноллі",
+   "Майкл Мартін"
+  ],
+  "ur": [
+   "کیتھرین کونولی"
+  ],
+  "vi": [
+   "Micheál Martin"
+  ],
+  "zh": [
+   "凱瑟琳·康諾利",
+   "米歇尔·马丁"
+  ]
+ }
+}

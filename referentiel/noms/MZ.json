@@ -1,0 +1,2945 @@
+{
+ "code": "MZ",
+ "fiche": "Q1029",
+ "nom": {
+  "af": [
+   "Mosambiek"
+  ],
+  "am": [
+   "ሞዛምቢክ"
+  ],
+  "ar": [
+   "موزمبيق"
+  ],
+  "ay": [
+   "Musambiki"
+  ],
+  "az": [
+   "Mozambik"
+  ],
+  "be": [
+   "Мазамбік"
+  ],
+  "bg": [
+   "Мозамбик"
+  ],
+  "bn": [
+   "মোজাম্বিক"
+  ],
+  "bo": [
+   "མོ་ཛམ་བིཀ།"
+  ],
+  "bs": [
+   "Mozambik"
+  ],
+  "ca": [
+   "Moçambic"
+  ],
+  "ckb": [
+   "مۆزامبیک"
+  ],
+  "cs": [
+   "Mosambik"
+  ],
+  "cy": [
+   "Mosambîc"
+  ],
+  "da": [
+   "Mozambique"
+  ],
+  "de": [
+   "Mosambik"
+  ],
+  "dv": [
+   "މުސިންބީ"
+  ],
+  "dz": [
+   "མོ་ཛམ་བིཀ།"
+  ],
+  "el": [
+   "Μοζαμβίκη"
+  ],
+  "en": [
+   "Mozambique"
+  ],
+  "eo": [
+   "Mozambiko"
+  ],
+  "es": [
+   "Mozambique"
+  ],
+  "et": [
+   "Mosambiik"
+  ],
+  "eu": [
+   "Mozambike"
+  ],
+  "fa": [
+   "موزامبیک"
+  ],
+  "fi": [
+   "Mosambik"
+  ],
+  "fo": [
+   "Mosambik"
+  ],
+  "fr": [
+   "Mozambique"
+  ],
+  "ga": [
+   "Poblacht Mhósaimbíc"
+  ],
+  "gl": [
+   "Mozambique"
+  ],
+  "gn": [
+   "Mosambike"
+  ],
+  "gu": [
+   "મોઝામ્બિક"
+  ],
+  "ha": [
+   "Mozambik"
+  ],
+  "he": [
+   "מוזמביק"
+  ],
+  "hi": [
+   "मोज़ाम्बीक"
+  ],
+  "hr": [
+   "Mozambik"
+  ],
+  "ht": [
+   "Mozanbik"
+  ],
+  "hu": [
+   "Mozambik"
+  ],
+  "hy": [
+   "Մոզամբիկ"
+  ],
+  "id": [
+   "Mozambik"
+  ],
+  "ig": [
+   "Mozambique"
+  ],
+  "is": [
+   "Mósambík"
+  ],
+  "it": [
+   "Mozambico"
+  ],
+  "ja": [
+   "モザンビーク"
+  ],
+  "ka": [
+   "მოზამბიკი"
+  ],
+  "kk": [
+   "Мозамбик"
+  ],
+  "km": [
+   "ម៉ូហ្សំប៉ិក"
+  ],
+  "kn": [
+   "ಮೊಜಾಂಬಿಕ್"
+  ],
+  "ko": [
+   "모잠비크"
+  ],
+  "ku": [
+   "Mozambîk"
+  ],
+  "ky": [
+   "Мозамбик"
+  ],
+  "lb": [
+   "Mosambik"
+  ],
+  "lt": [
+   "Mozambikas"
+  ],
+  "lv": [
+   "Mozambika"
+  ],
+  "mg": [
+   "Mozambika"
+  ],
+  "mi": [
+   "Mohapiki"
+  ],
+  "mk": [
+   "Мозамбик"
+  ],
+  "ml": [
+   "മൊസാംബിക്ക്"
+  ],
+  "mn": [
+   "Мозамбик"
+  ],
+  "mr": [
+   "मोझांबिक"
+  ],
+  "ms": [
+   "Mozambique"
+  ],
+  "mt": [
+   "Mozambique"
+  ],
+  "my": [
+   "မိုဇမ်ဘစ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Mosambik"
+  ],
+  "ne": [
+   "मोजाम्बिक"
+  ],
+  "nl": [
+   "Mozambique"
+  ],
+  "om": [
+   "Moozaambiik"
+  ],
+  "pa": [
+   "ਮੋਜ਼ੈਂਬੀਕ"
+  ],
+  "pl": [
+   "Mozambik"
+  ],
+  "ps": [
+   "موزامبيک"
+  ],
+  "pt": [
+   "Moçambique"
+  ],
+  "qu": [
+   "Musambik"
+  ],
+  "ro": [
+   "Mozambic"
+  ],
+  "ru": [
+   "Мозамбик"
+  ],
+  "rw": [
+   "Mozambike"
+  ],
+  "sd": [
+   "موزمبيق"
+  ],
+  "si": [
+   "මොසැම්බික්"
+  ],
+  "sk": [
+   "Mozambik"
+  ],
+  "sl": [
+   "Mozambik"
+  ],
+  "sm": [
+   "Mosamubike"
+  ],
+  "sn": [
+   "Mozambique"
+  ],
+  "so": [
+   "Musanbiig"
+  ],
+  "sq": [
+   "Mozambiku"
+  ],
+  "sr": [
+   "Мозамбик"
+  ],
+  "st": [
+   "Mozambiki"
+  ],
+  "sv": [
+   "Moçambique"
+  ],
+  "sw": [
+   "Msumbiji"
+  ],
+  "ta": [
+   "மொசாம்பிக்"
+  ],
+  "te": [
+   "మొజాంబిక్"
+  ],
+  "tg": [
+   "Мозамбик"
+  ],
+  "th": [
+   "ประเทศโมซัมบิก"
+  ],
+  "ti": [
+   "ሞዛምቢክ"
+  ],
+  "tk": [
+   "Mozambik"
+  ],
+  "tl": [
+   "Mozambique"
+  ],
+  "tn": [
+   "Mozambique"
+  ],
+  "to": [
+   "Mosēmipiki"
+  ],
+  "tr": [
+   "Mozambik"
+  ],
+  "tt": [
+   "Мозамбик"
+  ],
+  "ug": [
+   "موزامبىك"
+  ],
+  "uk": [
+   "Мозамбік"
+  ],
+  "ur": [
+   "موزنبیق"
+  ],
+  "uz": [
+   "Mozambik"
+  ],
+  "vi": [
+   "Mozambique"
+  ],
+  "xh": [
+   "Mozambikh"
+  ],
+  "yo": [
+   "Mòsámbìk"
+  ],
+  "zh": [
+   "莫三比克",
+   "莫桑比克"
+  ],
+  "zu": [
+   "IMozambiki"
+  ]
+ },
+ "variante": {
+  "ca": [
+   "Mozambic",
+   "Mozambique",
+   "Republic of Mozambique",
+   "República del Moçambic",
+   "mz"
+  ],
+  "ckb": [
+   "مۆزەمبیق"
+  ],
+  "de": [
+   "Mocambique",
+   "Republik Mosambik"
+  ],
+  "en": [
+   "Moçambique",
+   "Republic of Mozambique",
+   "República de Moçambique",
+   "mz"
+  ],
+  "eo": [
+   "Respubliko Mozambiko"
+  ],
+  "es": [
+   "República de Mozambique"
+  ],
+  "et": [
+   "Mosambiigi Vabariik"
+  ],
+  "fi": [
+   "Mosambikin tasavalta"
+  ],
+  "fr": [
+   "Moz.",
+   "la République du Mozambique",
+   "république du Mozambique"
+  ],
+  "hu": [
+   "Mozambiki Köztársaság"
+  ],
+  "id": [
+   "Republik Mozambik"
+  ],
+  "it": [
+   "Repubblica del Mozambico",
+   "Repubblica di Mozambico"
+  ],
+  "ja": [
+   "モザンビーク共和国"
+  ],
+  "lv": [
+   "Mozambikas Republika",
+   "🇲🇿"
+  ],
+  "ml": [
+   "റിപ്പബ്ലിക്ക് ഓഫ് മൊസാംബിക്ക്"
+  ],
+  "mt": [
+   "Możambik",
+   "Repubblika tal-Mozambique"
+  ],
+  "nb": [
+   "Republikken Mosambik"
+  ],
+  "nl": [
+   "Republiek Mozambique"
+  ],
+  "pt": [
+   "Mocambique",
+   "Republica de Mocambique",
+   "República de Moçambique",
+   "mz",
+   "🇲🇿"
+  ],
+  "ru": [
+   "Республика Мозамбик"
+  ],
+  "sk": [
+   "Mozambická republika"
+  ],
+  "sv": [
+   "Mocambique",
+   "Mozambique",
+   "Republiken Mocambique"
+  ],
+  "uk": [
+   "Республіка Мозамбік"
+  ],
+  "vi": [
+   "Cộng hoà Mozambique",
+   "Cộng hòa Mozambique"
+  ],
+  "zh": [
+   "莫三比克",
+   "莫三鼻给",
+   "莫国",
+   "莫桑比克",
+   "🇲🇿"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "مُوزَنْبِيقِيٌّ",
+   "مُوزَنْبِيقِيَّةٌ",
+   "مُوزَنْبِيقِيُّونَ"
+  ],
+  "bn": [
+   "মোজাম্বিকীয়"
+  ],
+  "ca": [
+   "moçambiquesa",
+   "moçambiquès"
+  ],
+  "en": [
+   "Mozambican"
+  ],
+  "eo": [
+   "Mozambikano"
+  ],
+  "fr": [
+   "Mozambicain",
+   "Mozambicaine"
+  ],
+  "ga": [
+   "Mósaimbíceach"
+  ],
+  "he": [
+   "מוזמביקי",
+   "מוזמביקית"
+  ],
+  "hu": [
+   "mozambiki"
+  ],
+  "it": [
+   "mozambicana",
+   "mozambicane",
+   "mozambicani",
+   "mozambicano"
+  ],
+  "pt": [
+   "moçambicano"
+  ],
+  "ro": [
+   "mozambican",
+   "mozambicani",
+   "mozambicană"
+  ],
+  "ru": [
+   "мозамбикцы"
+  ],
+  "zh": [
+   "莫桑比克人"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Maputo"
+  ],
+  "am": [
+   "ማፑቶ"
+  ],
+  "ar": [
+   "مابوتو"
+  ],
+  "az": [
+   "Maputu"
+  ],
+  "be": [
+   "Мапуту"
+  ],
+  "bg": [
+   "Мапуто"
+  ],
+  "bn": [
+   "মাপুতো"
+  ],
+  "bo": [
+   "མ་པུ་ཊོ།"
+  ],
+  "bs": [
+   "Maputo"
+  ],
+  "ca": [
+   "Maputo"
+  ],
+  "ckb": [
+   "ماپوتۆ"
+  ],
+  "cs": [
+   "Maputo"
+  ],
+  "cy": [
+   "Maputo"
+  ],
+  "da": [
+   "Maputo"
+  ],
+  "de": [
+   "Maputo"
+  ],
+  "el": [
+   "Μαπούτο"
+  ],
+  "en": [
+   "Maputo"
+  ],
+  "eo": [
+   "Maputo"
+  ],
+  "es": [
+   "Maputo"
+  ],
+  "et": [
+   "Maputo"
+  ],
+  "eu": [
+   "Maputo"
+  ],
+  "fa": [
+   "ماپوتو"
+  ],
+  "fi": [
+   "Maputo"
+  ],
+  "fr": [
+   "Maputo"
+  ],
+  "ga": [
+   "Maputo"
+  ],
+  "gl": [
+   "Maputo"
+  ],
+  "gu": [
+   "મૈપુટો"
+  ],
+  "ha": [
+   "Maputo"
+  ],
+  "he": [
+   "מפוטו"
+  ],
+  "hi": [
+   "मपूटो"
+  ],
+  "hr": [
+   "Maputo"
+  ],
+  "ht": [
+   "Mapouto"
+  ],
+  "hu": [
+   "Maputo"
+  ],
+  "hy": [
+   "Մապուտու"
+  ],
+  "id": [
+   "Maputo"
+  ],
+  "is": [
+   "Mapútó"
+  ],
+  "it": [
+   "Maputo"
+  ],
+  "ja": [
+   "マプト"
+  ],
+  "ka": [
+   "მაპუტუ"
+  ],
+  "kk": [
+   "Мапуту"
+  ],
+  "kn": [
+   "ಮಪುಟೋ"
+  ],
+  "ko": [
+   "마푸투"
+  ],
+  "ky": [
+   "Мапуту"
+  ],
+  "lb": [
+   "Maputo"
+  ],
+  "lt": [
+   "Maputu"
+  ],
+  "lv": [
+   "Maputu"
+  ],
+  "mg": [
+   "Maputo"
+  ],
+  "mi": [
+   "Maputo"
+  ],
+  "mk": [
+   "Мапуто"
+  ],
+  "ml": [
+   "മപൂട്ടോ"
+  ],
+  "mn": [
+   "Мапуто"
+  ],
+  "mr": [
+   "मापुतो"
+  ],
+  "ms": [
+   "Maputo"
+  ],
+  "mt": [
+   "Maputo"
+  ],
+  "nb": [
+   "Maputo"
+  ],
+  "nl": [
+   "Maputo"
+  ],
+  "pa": [
+   "ਮਾਪੂਤੋ"
+  ],
+  "pl": [
+   "Maputo"
+  ],
+  "pt": [
+   "Maputo"
+  ],
+  "qu": [
+   "Maputu"
+  ],
+  "ro": [
+   "Maputo"
+  ],
+  "ru": [
+   "Мапуту"
+  ],
+  "rw": [
+   "Maputo"
+  ],
+  "sd": [
+   "مپوتو"
+  ],
+  "si": [
+   "මපුටෝ"
+  ],
+  "sk": [
+   "Maputo"
+  ],
+  "sl": [
+   "Maputo"
+  ],
+  "sn": [
+   "Maputo"
+  ],
+  "so": [
+   "Mabuto"
+  ],
+  "sq": [
+   "Maputo"
+  ],
+  "sr": [
+   "Мапуто"
+  ],
+  "sv": [
+   "Maputo"
+  ],
+  "sw": [
+   "Maputo"
+  ],
+  "ta": [
+   "மபூட்டோ"
+  ],
+  "te": [
+   "మాపూటో"
+  ],
+  "tg": [
+   "Мапуту"
+  ],
+  "th": [
+   "มาปูตู"
+  ],
+  "tk": [
+   "Maputu"
+  ],
+  "tl": [
+   "Maputo"
+  ],
+  "tr": [
+   "Maputo"
+  ],
+  "uk": [
+   "Мапуту"
+  ],
+  "ur": [
+   "ماپوتو"
+  ],
+  "uz": [
+   "Maputu"
+  ],
+  "vi": [
+   "Maputo"
+  ],
+  "xh": [
+   "EMaputo"
+  ],
+  "yo": [
+   "Maputo"
+  ],
+  "zh": [
+   "馬普托",
+   "马普托"
+  ],
+  "zu": [
+   "i-Maputo"
+  ]
+ },
+ "region": {
+  "af": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Maputo Provinsie",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia"
+  ],
+  "am": [
+   "ማፑቶ"
+  ],
+  "ar": [
+   "مابوتو",
+   "محافظة إنهامبان",
+   "محافظة تيتي",
+   "محافظة زامبيزيا",
+   "محافظة سوفالا",
+   "محافظة غزة",
+   "محافظة كابو ديلغادو",
+   "محافظة مانيكا",
+   "محافظة نامبولا",
+   "محافظة نياسا"
+  ],
+  "az": [
+   "Maputu",
+   "Qaza",
+   "İnyambane əyaləti"
+  ],
+  "be": [
+   "Газа",
+   "Кабу-Дэлгаду",
+   "Мапуту"
+  ],
+  "bg": [
+   "Газа",
+   "Замбезия",
+   "Инямбане",
+   "Кабо Делгадо",
+   "Маника",
+   "Мапуто",
+   "Нампула",
+   "Няса",
+   "Провинция Мапуто",
+   "Софала",
+   "Тете"
+  ],
+  "bn": [
+   "ইনহাম্বানে প্রদেশ",
+   "ক্যাবো ডেল্গাদো প্রদেশ",
+   "গাজা প্রদেশ",
+   "জাম্বেজিয়া প্রদেশ",
+   "তেতে প্রদেশ",
+   "নম্পুলা প্রদেশ",
+   "নিয়াসসা প্রদেশ",
+   "মনিকা প্রদেশ",
+   "মাপুতো",
+   "সোফালা প্রদেশ"
+  ],
+  "bo": [
+   "མ་པུ་ཊོ།"
+  ],
+  "bs": [
+   "Maputo"
+  ],
+  "ca": [
+   "Cabo Delgado",
+   "Manica",
+   "Maputo",
+   "Província d'Inhambane",
+   "Província de Gaza",
+   "Província de Maputo",
+   "Província de Nampula",
+   "Província de Niassa",
+   "Província de Sofala",
+   "Província de Tete",
+   "Zambézia"
+  ],
+  "ckb": [
+   "ماپوتۆ"
+  ],
+  "cs": [
+   "Maputo"
+  ],
+  "cy": [
+   "Maputo",
+   "Talaith Cabo Delgado",
+   "Talaith Gaza",
+   "Talaith Inhambane",
+   "Talaith Manica",
+   "Talaith Maputo",
+   "Talaith Nampula",
+   "Talaith Niassa",
+   "Talaith Sofala",
+   "Talaith Tete",
+   "Talaith Zambezia"
+  ],
+  "da": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Maputo-provinsen",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia"
+  ],
+  "de": [
+   "Maputo",
+   "Provinz Cabo Delgado",
+   "Provinz Gaza",
+   "Provinz Inhambane",
+   "Provinz Manica",
+   "Provinz Maputo",
+   "Provinz Nampula",
+   "Provinz Niassa",
+   "Provinz Sofala",
+   "Provinz Tete",
+   "Provinz Zambézia"
+  ],
+  "el": [
+   "Γάζα",
+   "Επαρχία Ζαμβεζία",
+   "Επαρχία Μαπούτο",
+   "Επαρχία Ναμπούλα",
+   "Επαρχία Νιάσα",
+   "Επαρχία Τέτε",
+   "Ινιαμπάνε",
+   "Κάμπο Ντελγκάντο",
+   "Μανίκα",
+   "Μαπούτο",
+   "Σοφάλα"
+  ],
+  "en": [
+   "Cabo Delgado Province",
+   "Gaza Province",
+   "Inhambane Province",
+   "Manica Province",
+   "Maputo",
+   "Maputo Province",
+   "Nampula Province",
+   "Niassa Province",
+   "Sofala",
+   "Tete Province",
+   "Zambezia Province"
+  ],
+  "eo": [
+   "Maputo",
+   "provinco Cabo Delgado",
+   "provinco Gaza",
+   "provinco Inhambane",
+   "provinco Manica",
+   "provinco Maputo",
+   "provinco Nampula",
+   "provinco Niassa",
+   "provinco Sofala",
+   "provinco Tete",
+   "provinco Zambezia"
+  ],
+  "es": [
+   "Cabo Delgado",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Niassa",
+   "Provincia de Gaza",
+   "Provincia de Maputo",
+   "Provincia de Nampula",
+   "Provincia de Tete",
+   "Sofala",
+   "Zambezia"
+  ],
+  "et": [
+   "Gaza provints",
+   "Inhambane provints",
+   "Manica provints",
+   "Maputo",
+   "Sofala provints",
+   "Tete provints"
+  ],
+  "eu": [
+   "Cabo Delgado probintzia",
+   "Gaza probintzia",
+   "Inhambane probintzia",
+   "Manica probintzia",
+   "Maputo",
+   "Maputo probintzia",
+   "Nampula probintzia",
+   "Niassa probintzia",
+   "Sofala probintzia",
+   "Tete probintzia",
+   "Zambezia probintzia"
+  ],
+  "fa": [
+   "استان اینهامبانه",
+   "استان تته",
+   "استان زامبزیا",
+   "استان سوفالا",
+   "استان ماپوتو",
+   "استان نامپولا",
+   "استان کابو دلگادو",
+   "استان گازا",
+   "مانیکا",
+   "ماپوتو",
+   "نیاسا"
+  ],
+  "fi": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Maputon maakunta",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia"
+  ],
+  "fr": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Nampula",
+   "Niassa",
+   "Province de Maputo",
+   "Sofala",
+   "Tete",
+   "Zambézie"
+  ],
+  "ga": [
+   "Maputo"
+  ],
+  "gl": [
+   "Maputo",
+   "Provincia de Gaza",
+   "Provincia de Niassa",
+   "Provincia de Tete",
+   "Zambezia"
+  ],
+  "gu": [
+   "ઈન્હામબેન પ્રાંત",
+   "કાબો ડેલગાડો પ્રાંત",
+   "ગાઝા પ્રાંત",
+   "ઝામ્બઝિયા પ્રાંત",
+   "ટેટે પ્રાંત",
+   "નમ્પુલા પ્રાંત",
+   "નિઆસા પ્રાંત",
+   "મેનિકા પ્રાંત",
+   "મૈપુટો",
+   "સોફાલા પ્રાંત"
+  ],
+  "ha": [
+   "Maputo"
+  ],
+  "he": [
+   "גאזה",
+   "טטה",
+   "מחוז איניהמבנה",
+   "מחוז נמפולה",
+   "מחוז סופאלה",
+   "מחוז קאבו דלגאדו",
+   "מניקה",
+   "מפוטו"
+  ],
+  "hi": [
+   "इनैम्बाने प्रांत",
+   "काबो डेलगाडो प्रांत",
+   "गाजा प्रांत",
+   "ज़म्बेज़िया प्रांत",
+   "टेटे प्रांत",
+   "नम्पुला प्रांत",
+   "निआसा प्रांत",
+   "मपूटो",
+   "मानिका प्रांत",
+   "सोफला प्रांत"
+  ],
+  "hr": [
+   "Maputo"
+  ],
+  "ht": [
+   "Mapouto"
+  ],
+  "hu": [
+   "Cabo Delgado",
+   "Maputo"
+  ],
+  "hy": [
+   "Գազա",
+   "Մապուտո նահանգ",
+   "Մապուտու"
+  ],
+  "id": [
+   "Cabo Delgado",
+   "Maputo",
+   "Provinsi Gaza",
+   "Provinsi Inhambane",
+   "Provinsi Manica",
+   "Provinsi Maputo",
+   "Provinsi Nampula",
+   "Provinsi Niassa",
+   "Provinsi Sofala",
+   "Provinsi Tete",
+   "Provinsi Zambezia"
+  ],
+  "is": [
+   "Mapútó"
+  ],
+  "it": [
+   "Maputo",
+   "provincia di Cabo Delgado",
+   "provincia di Gaza",
+   "provincia di Inhambane",
+   "provincia di Manica",
+   "provincia di Maputo",
+   "provincia di Nampula",
+   "provincia di Niassa",
+   "provincia di Sofala",
+   "provincia di Tete",
+   "provincia di Zambezia"
+  ],
+  "ja": [
+   "イニャンバネ州",
+   "カボ・デルガード州",
+   "ガザ州",
+   "ザンベジア州",
+   "ソファラ州",
+   "テテ州",
+   "ナンプーラ州",
+   "ニアサ州",
+   "マニッカ州",
+   "マプト",
+   "マプート州"
+  ],
+  "ka": [
+   "გაზის პროვინცია",
+   "ზამბეზიის პროვინცია",
+   "ინიამბანეს პროვინცია",
+   "კაბუ-დელგადუს პროვინცია",
+   "მანიკის პროვინცია",
+   "მაპუტუ",
+   "მაპუტუს პროვინცია",
+   "ნამპულის პროვინცია",
+   "ნიასის პროვინცია",
+   "სოფალის პროვინცია",
+   "ტეტეს პროვინცია"
+  ],
+  "kk": [
+   "Мапуту"
+  ],
+  "kn": [
+   "ಇನ್ಹಾಂಬೇನ್ ಪ್ರಾಂತ್ಯ",
+   "ಕಾಬೊ ಡೆಲ್ಗಾಡೊ ಪ್ರಾಂತ್ಯ",
+   "ಗಾಜಾ ಪ್ರಾಂತ್ಯ",
+   "ಜಂಬೇಜಿಯಾ ಪ್ರಾಂತ್ಯ",
+   "ಟೆಟೆ ಪ್ರಾಂತ್ಯ",
+   "ನಂಪುಲಾ ಪ್ರಾಂತ್ಯ",
+   "ನಿಯಾಸಾ ಪ್ರಾಂತ್ಯ",
+   "ಮನಿಕಾ ಪ್ರಾಂತ್ಯ",
+   "ಮಪುಟೋ",
+   "ಸೋಫಾಲಾ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "가자주",
+   "남풀라주",
+   "니아사주",
+   "마니카주",
+   "마푸토 주",
+   "마푸투",
+   "소팔라주",
+   "이냠바느주",
+   "잠베지아주",
+   "카부델가두주",
+   "테트주"
+  ],
+  "ky": [
+   "Мапуту"
+  ],
+  "lb": [
+   "Maputo"
+  ],
+  "lt": [
+   "Gazos provincija",
+   "Injambanės provincija",
+   "Kabo Delgado provincija",
+   "Manikos provincija",
+   "Maputu",
+   "Maputu provincija",
+   "Nampulos provincija",
+   "Njasos provincija",
+   "Sofalos provincija",
+   "Tetės provincija",
+   "Zambezijos provincija"
+  ],
+  "lv": [
+   "Gazas province",
+   "Iņambanes province",
+   "Kabu Delgadu province",
+   "Manikas province",
+   "Maputu",
+   "Nampulas province",
+   "Sofalas province",
+   "Tetes province",
+   "Zambezijas province",
+   "Ņasas province"
+  ],
+  "mg": [
+   "Cabo Delgado",
+   "Gaza",
+   "Manica",
+   "Maputo",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Zambézia"
+  ],
+  "mi": [
+   "Maputo"
+  ],
+  "mk": [
+   "Њаса",
+   "Мапуто"
+  ],
+  "ml": [
+   "ക്യാബോ ദെൽഗാഡോ പ്രവിശ്യ",
+   "ഗാസ പ്രവിശ്യ",
+   "മപൂട്ടോ"
+  ],
+  "mn": [
+   "Мапуто"
+  ],
+  "mr": [
+   "इनम्बेन प्रांत",
+   "कॅबो डेलगाडो प्रांत",
+   "गाझा प्रांत",
+   "जांबेझिया प्रांत",
+   "टेटी प्रांत",
+   "नम्पुला प्रांत",
+   "नियास प्रांत",
+   "मानिका प्रांत",
+   "मापुतो",
+   "सोफला प्रांत"
+  ],
+  "ms": [
+   "Cabo Delgado",
+   "Daerah Zambezia",
+   "Inhambane Province",
+   "Manica Province",
+   "Maputo",
+   "Nampula Province",
+   "Niassa Province",
+   "Sofala Province",
+   "Tete Province",
+   "Wilayah Gaza"
+  ],
+  "mt": [
+   "Maputo"
+  ],
+  "nb": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Maputo provins",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia"
+  ],
+  "nl": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Maputo provincie",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia"
+  ],
+  "pa": [
+   "ਮਾਪੂਤੋ"
+  ],
+  "pl": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Nampula",
+   "Niasa",
+   "Prowincja Maputo",
+   "Sofala",
+   "Tete",
+   "Zambézia"
+  ],
+  "ps": [
+   "زامبېزيا ولايت",
+   "نیاسا"
+  ],
+  "pt": [
+   "Maputo",
+   "Província de Cabo Delgado",
+   "Província de Gaza",
+   "Província de Inhambane",
+   "Província de Manica",
+   "Província de Maputo",
+   "Província de Nampula",
+   "Província de Sofala",
+   "Província de Tete",
+   "Província do Niassa",
+   "Zambézia"
+  ],
+  "qu": [
+   "Maputu"
+  ],
+  "ro": [
+   "Gaza",
+   "Maputo",
+   "Provincia Cabo Delgado",
+   "Provincia Inhambane",
+   "Provincia Manica",
+   "Provincia Maputo",
+   "Provincia Nampula",
+   "Provincia Niassa",
+   "Provincia Sofala",
+   "Provincia Tete",
+   "Provincia Zambezia"
+  ],
+  "ru": [
+   "Газа",
+   "Замбезия",
+   "Иньямбане",
+   "Кабу-Делгаду",
+   "Маника",
+   "Мапуту",
+   "Нампула",
+   "Ньяса",
+   "Софала",
+   "Тете"
+  ],
+  "rw": [
+   "Maputo"
+  ],
+  "sd": [
+   "مپوتو"
+  ],
+  "si": [
+   "ඉන්හම්බනේ පළාත",
+   "කබෝ ඩෙල්ගඩෝ පළාත",
+   "ගාසා තීරය",
+   "ටෙටේ පළාත",
+   "නම්පුලා පළාත",
+   "නියස්සා පළාත",
+   "මනිකා කලාපය",
+   "මපුටෝ",
+   "මපුටෝ පළාත",
+   "සම්බෙසියා පළාත",
+   "සොෆලා පළාත"
+  ],
+  "sk": [
+   "Maputo"
+  ],
+  "sl": [
+   "Manica",
+   "Maputo",
+   "Provinca Gaza",
+   "Provinca Inhambane",
+   "Provinca Maputo",
+   "Sofala",
+   "Tete",
+   "Zambézia",
+   "provinca Cabo Delgado",
+   "provinca Nampula",
+   "provinca Niassa"
+  ],
+  "sn": [
+   "Maputo"
+  ],
+  "so": [
+   "Mabuto"
+  ],
+  "sq": [
+   "Maputo"
+  ],
+  "sr": [
+   "Мапуто"
+  ],
+  "sv": [
+   "Cabo Delgado",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Maputo-provinsen",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia"
+  ],
+  "sw": [
+   "Maputo",
+   "Mkoa wa Cabo Delgado",
+   "Mkoa wa Gaza",
+   "Mkoa wa Inhambane",
+   "Mkoa wa Manica",
+   "Mkoa wa Maputo",
+   "Mkoa wa Nampula",
+   "Mkoa wa Niassa",
+   "Mkoa wa Sofala",
+   "Mkoa wa Tete",
+   "Mkoa wa Zambezia"
+  ],
+  "ta": [
+   "இகம்பனே மாகாணம்",
+   "காஜா மாகாணம்",
+   "கோபோ டேல்கடோ மாகாணம்",
+   "சாம்பேஜிஆ மாகாணம்",
+   "சோபாலா மாகாணம்",
+   "டேட் மாகாணம்",
+   "நம்பூலா மாகாணம்",
+   "நிஅஸ்ஸா மாகாணம்",
+   "மணிக்கா மாகாணம்",
+   "மபூட்டோ"
+  ],
+  "te": [
+   "ఇన్హాంబేన్ ప్రావిన్స్",
+   "కాబో డెల్గాడో ప్రావిన్స్",
+   "గాజా ప్రావిన్స్",
+   "జాంబీజియా ప్రావిన్స్",
+   "టెటె ప్రావిన్స్",
+   "నంపులా ప్రావిన్స్",
+   "నియాసా ప్రావిన్స్",
+   "మానికా ప్రావిన్స్",
+   "మాపూటో",
+   "సోఫాలా ప్రావిన్స్"
+  ],
+  "tg": [
+   "Мапуту"
+  ],
+  "th": [
+   "จังหวัดกาซา",
+   "จังหวัดกาบูแดลกาดู",
+   "จังหวัดซังแบซียา",
+   "จังหวัดซูฟาลา",
+   "จังหวัดนัมปูลา",
+   "จังหวัดนียาซา",
+   "จังหวัดมานีกา",
+   "จังหวัดมาปูตู",
+   "จังหวัดอีญังบานึ",
+   "จังหวัดแตตึ",
+   "มาปูตู"
+  ],
+  "tk": [
+   "Maputu"
+  ],
+  "tl": [
+   "Maputo"
+  ],
+  "tr": [
+   "Cabo Delgado Bölgesi",
+   "Gaza Bölgesi",
+   "Inhambane Bölgesi",
+   "Manica Bölgesi",
+   "Maputo",
+   "Maputo Bölgesi",
+   "Nampula Bölgesi",
+   "Niassa Bölgesi",
+   "Sofala Bölgesi",
+   "Tete Bölgesi",
+   "Zambezia Bölgesi"
+  ],
+  "tt": [
+   "Кабу-Делгаду провинциясе",
+   "Мапуту провинциясе"
+  ],
+  "uk": [
+   "Іньямбане",
+   "Газа",
+   "Замбезія",
+   "Кабу-Делгаду",
+   "Маніка",
+   "Мапуту",
+   "Нампула",
+   "Ньяса",
+   "Провінція Мапуто",
+   "Софала",
+   "Тете"
+  ],
+  "ur": [
+   "انہامبان صوبہ",
+   "تیتے صوبہ",
+   "زامبیزیا صوبہ",
+   "سافولا صوبہ",
+   "غزہ صوبہ",
+   "مانیکا صوبہ",
+   "ماپوتو",
+   "ماپوتو صوبہ",
+   "نامپولا صوبہ",
+   "نیاسا صوبہ",
+   "کابو دیلگادو صوبہ"
+  ],
+  "uz": [
+   "Maputu"
+  ],
+  "vi": [
+   "Maputo",
+   "Tỉnh Cabo Delgado",
+   "Tỉnh Gaza",
+   "Tỉnh Inhambane",
+   "Tỉnh Manica",
+   "Tỉnh Nampula",
+   "Tỉnh Niassa",
+   "Tỉnh Sofala",
+   "Tỉnh Tete",
+   "Tỉnh Zambezia"
+  ],
+  "xh": [
+   "EMaputo"
+  ],
+  "yo": [
+   "Maputo"
+  ],
+  "zh": [
+   "伊尼扬巴内省",
+   "伊尼揚巴內省",
+   "加扎省",
+   "太特省",
+   "尼亚萨省",
+   "尼亞薩省",
+   "德尔加杜角省",
+   "德爾加杜角省",
+   "楠普拉省",
+   "索法拉省",
+   "贊比西亞省",
+   "赞比西亚省",
+   "馬尼卡省",
+   "馬普托",
+   "馬普托省",
+   "马尼卡省",
+   "马普托",
+   "马普托省"
+  ],
+  "zu": [
+   "Cabo Delgado",
+   "Gaza, Mozambiki",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambezia",
+   "i-Maputo"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Mocuba",
+   "Mosambiekeiland",
+   "Nacala",
+   "Nampula",
+   "Palma",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "am": [
+   "ማፑቶ"
+  ],
+  "ar": [
+   "إنهامبان",
+   "بالما",
+   "بيرا",
+   "بيمبا",
+   "تيتي",
+   "جزيرة موزنبيق",
+   "خاي خاي",
+   "شيمويو",
+   "كيليماني",
+   "ليشنجا",
+   "مابوتو",
+   "ماتولا",
+   "ماكسيكسي",
+   "موكيمبوا دا برايا",
+   "نامبولا",
+   "نكالا"
+  ],
+  "az": [
+   "Maputu",
+   "Mozambik adası",
+   "İnyambane"
+  ],
+  "be": [
+   "Бейра",
+   "Востраў Мазамбік",
+   "Келіманэ",
+   "Мапуту",
+   "Матоля",
+   "Нампула"
+  ],
+  "bg": [
+   "Бейра",
+   "Мапуто",
+   "Матола"
+  ],
+  "bn": [
+   "ইনহাম্বেন",
+   "কোয়ালিমা",
+   "চিমোইয়ো",
+   "তেতে",
+   "নাকালা",
+   "নাম্পোলা",
+   "পেম্বা",
+   "বেইরা",
+   "মাতোলা",
+   "মাপুতো",
+   "মোজাম্বিক দ্বীপ",
+   "ম্যাসিসে-মোজাম্বিক",
+   "লিচিঙ্গা",
+   "সংগো",
+   "সাই-সাই"
+  ],
+  "bo": [
+   "མ་པུ་ཊོ།"
+  ],
+  "bs": [
+   "Ilha de Moçambique",
+   "Maputo",
+   "Matola"
+  ],
+  "ca": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chókwè",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Quissico",
+   "Songo",
+   "Tete",
+   "Xai-Xai",
+   "illa de Moçambic"
+  ],
+  "ckb": [
+   "ماپوتۆ"
+  ],
+  "cs": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Mosambik",
+   "Nampula",
+   "Quelimane",
+   "Zavala"
+  ],
+  "cy": [
+   "Maputo",
+   "Ynys Mozambique"
+  ],
+  "da": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chokwé",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mozambique-øen",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "de": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chókwè",
+   "Ilha de Moçambique",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Mapai",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Songo",
+   "Tete",
+   "Xai-Xai",
+   "Zavala"
+  ],
+  "el": [
+   "Ινιαμπάνε",
+   "Κελιμάνε",
+   "Λιτσίνγκα",
+   "Μάτολα",
+   "Μαξίξε",
+   "Μαπούτο",
+   "Μπέιρα",
+   "Νακάλα",
+   "Ναμπούλα",
+   "Πέμπα",
+   "Σάι-Σάι",
+   "Τέτε",
+   "Τσιμόιο"
+  ],
+  "en": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chokwe",
+   "Inhambane",
+   "Island of Mozambique",
+   "Lichinga",
+   "Manhiça",
+   "Mapai",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Songo",
+   "Tete",
+   "Xai-Xai",
+   "Zavala"
+  ],
+  "eo": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mozambikinsulo",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "es": [
+   "Beira",
+   "Chimoio",
+   "Chinde",
+   "Chókwè",
+   "Inhambane",
+   "Isla de Mozambique",
+   "Lichinga",
+   "Manhiça",
+   "Mapai",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocimboa da Praia",
+   "Mocuba",
+   "Nacala",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Quissico",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "et": [
+   "Beira",
+   "Ilha de Moçambique",
+   "Maputo",
+   "Matola",
+   "Xai-Xai"
+  ],
+  "eu": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Mozambike uhartea",
+   "Namaacha",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "fa": [
+   "اینهامبانه",
+   "بریا، موزامبیک",
+   "تته",
+   "جزیره موزامبیک",
+   "زاوالا، موزامبیک",
+   "شای-شای",
+   "لیچینگا، موزامبیک",
+   "ماتولا، موزامبیک",
+   "ماپوتو",
+   "ماکسی، موزامبیک",
+   "موزیبو دا پریا، موزامبیک",
+   "موکوبا، موزامبیک",
+   "ناامچا، موزامبیک",
+   "نامپولا",
+   "ناکالا، موزامبیک",
+   "پالما، موزامبیک",
+   "پمبا، موزامبیک",
+   "چوک‌وی، موزامبیک",
+   "چیبوتو، موزامبیک",
+   "چیمو، موزامبیک",
+   "چینده، موزامبیک",
+   "کلیمنه، موزامبیک"
+  ],
+  "fi": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chócue",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mosambikin saari",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "fr": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chokwé",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Mapai",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai",
+   "Zavala",
+   "île de Mozambique"
+  ],
+  "ga": [
+   "Beira",
+   "Chimoio",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Nacala",
+   "Nampula",
+   "Oileán Mhósaimbíc",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "gl": [
+   "Beira",
+   "Illa de Mozambique",
+   "Maputo"
+  ],
+  "gu": [
+   "ઇન્હામબેન",
+   "ક્વેલીમેન",
+   "ચિમોઓ",
+   "ઝાઈ-ઝાઈ",
+   "ટેટે",
+   "નાકેલા",
+   "નામપુલા",
+   "પેમ્બા",
+   "બૈરા",
+   "મેક્સિક્સ, મોઝામ્બિક",
+   "મેટોલા",
+   "મૈપુટો",
+   "લીચિંગા"
+  ],
+  "ha": [
+   "Beira",
+   "Chinde",
+   "Maputo",
+   "Nampula",
+   "Tsibirin Mozambique"
+  ],
+  "he": [
+   "אינהמבנה",
+   "ביירה",
+   "טטה",
+   "ליצ'ינגה",
+   "מוזמביק",
+   "מטולה",
+   "מפוטו",
+   "נמפולה",
+   "נקאלה",
+   "פלמה",
+   "צ'ימויו",
+   "קווילימאנה",
+   "שאי-שאי"
+  ],
+  "hi": [
+   "इन्हम्बाने",
+   "किलिमाने",
+   "चिंडे",
+   "चिबुतो",
+   "चिमोओ",
+   "चोक्वे",
+   "ज़ावाला",
+   "ज़ैई-ज़ैई",
+   "तेते",
+   "नकाला",
+   "नामपूला",
+   "नामाचा",
+   "पाल्मा",
+   "पेम्बा",
+   "बीरा",
+   "मटोला",
+   "मपूटो",
+   "मानियसा",
+   "मापाई",
+   "मैक्सिक्स",
+   "मोकुबा",
+   "मोजा़म्बीक द्वीप",
+   "मोसिम्बोआ दा प्रिया",
+   "लिचिनगा",
+   "सोंगो"
+  ],
+  "hr": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chokwé",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mozambički otok",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "ht": [
+   "Mapouto"
+  ],
+  "hu": [
+   "Beira",
+   "Maputo",
+   "Palma",
+   "Pemba",
+   "Tete"
+  ],
+  "hy": [
+   "Բեյրա",
+   "Լիշինգա",
+   "Մապուտու",
+   "Մատոլա",
+   "Մոզամբիկ կղզի",
+   "Նամպուլա",
+   "Շիմոյո",
+   "Պեմբա",
+   "Քելիմանի"
+  ],
+  "id": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe, Mozambik",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Pulau Mozambik",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "is": [
+   "Mapútó"
+  ],
+  "it": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chokwe",
+   "Inhambane",
+   "Isola di Mozambico",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai",
+   "Zavala"
+  ],
+  "ja": [
+   "イニャンバネ市",
+   "ケリマネ",
+   "ザヴァラ (モザンビーク)",
+   "シモイオ",
+   "シャイシャイ",
+   "テテ",
+   "ナカラ",
+   "ナンプラ",
+   "パルマ (モザンビーク)",
+   "ベイラ",
+   "ペンバ",
+   "マシーシェ",
+   "マトラ",
+   "マプト",
+   "モクバ",
+   "モザンビーク島",
+   "モスィンボア・ダ・プライア",
+   "リシンガ"
+  ],
+  "ka": [
+   "ბეირა",
+   "ინიამბანე",
+   "კელიმანე",
+   "ლიშინგა",
+   "მაპუტუ",
+   "მატოლა",
+   "მაშიშე",
+   "მოზამბიკი",
+   "მოკუბა",
+   "მოსიმბოა-და-პრაია",
+   "ნაკალა",
+   "ნამპულა",
+   "პემბა",
+   "ტეტე",
+   "შაი-შაი",
+   "შიბუტუ",
+   "შიმოიო",
+   "შოკვე"
+  ],
+  "kk": [
+   "Бейра",
+   "Мапуту"
+  ],
+  "kn": [
+   "ಇನ್ಹಂಬಾನೆ",
+   "ಕಿಲಿಮಾನೆ",
+   "ಕ್ಸೈ-ಕ್ಸೈ",
+   "ಚಿಮೋಯೋ",
+   "ಟೆಟೆ",
+   "ನಂಪುಲ",
+   "ನಕಾಲಾ",
+   "ಪೆಂಬಾ",
+   "ಬೀರಾ",
+   "ಮತೋಲ",
+   "ಮಪುಟೋ",
+   "ಮ್ಯಾಕ್ಸಿಕ್ಸ್, ಮೊಜಾಂಬಿಕ್",
+   "ಲಿಚಿಂಗ"
+  ],
+  "ko": [
+   "나칼라",
+   "남풀라",
+   "리싱가",
+   "마시스",
+   "마톨라",
+   "마푸투",
+   "모잠비크섬",
+   "모킴보아다프라이아",
+   "베이라",
+   "샤이샤이",
+   "시모이우",
+   "이냠바느",
+   "켈리마느",
+   "테트",
+   "펨바"
+  ],
+  "ky": [
+   "Мапуту"
+  ],
+  "lb": [
+   "Maputo"
+  ],
+  "lt": [
+   "Beira",
+   "Injambanė",
+   "Kelimanė",
+   "Lišinga",
+   "Maputu",
+   "Matola",
+   "Mašišė",
+   "Mozambikas",
+   "Nakala",
+   "Nampula",
+   "Pemba",
+   "Songas",
+   "Tetė",
+   "Šai Šai",
+   "Šibutas",
+   "Šimojas"
+  ],
+  "lv": [
+   "Beira",
+   "Injambane",
+   "Kelimane",
+   "Lišinga",
+   "Maputu",
+   "Matola",
+   "Mašiše",
+   "Nakala",
+   "Nampula",
+   "Pemba",
+   "Tete",
+   "Šaišai",
+   "Šimoja"
+  ],
+  "mg": [
+   "Chibuto",
+   "Chimoio",
+   "Chokwé",
+   "Ilha de Moçambique",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Nacala",
+   "Nampula",
+   "Palma (Mozambika)",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "mi": [
+   "Beira",
+   "Maputo",
+   "Matola",
+   "Nampula"
+  ],
+  "mk": [
+   "Мапуто",
+   "Мозамбик"
+  ],
+  "ml": [
+   "മപൂട്ടോ"
+  ],
+  "mn": [
+   "Мапуто"
+  ],
+  "mr": [
+   "इनमबाने",
+   "क्युलिमें",
+   "क्साई-क्साई",
+   "चिमोओ",
+   "टेटे",
+   "नाकेला",
+   "नामपूला",
+   "पेम्बा",
+   "बेइरा",
+   "मापुतो",
+   "मॅक्सिएक्स, मोझांबिक",
+   "मॅटोला",
+   "लिचिंगा"
+  ],
+  "ms": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe, Mozambique",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Pulau Mozambique",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "mt": [
+   "Gżira ta' Mozambique",
+   "Maputo"
+  ],
+  "nb": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mosambikøya",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Songo",
+   "Tete",
+   "Xai-Xai",
+   "Zavala"
+  ],
+  "nl": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chokwe",
+   "Ilha de Moçambique",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Mapai",
+   "Maputo",
+   "Matola",
+   "Maxixe, Mozambique",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai",
+   "Zavala, Mozambique"
+  ],
+  "pa": [
+   "ਮਾਪੂਤੋ"
+  ],
+  "pl": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde (Mozambik)",
+   "Chokwé",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Mozambik",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma (Mozambik)",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "ps": [
+   "ماکسي"
+  ],
+  "pt": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chócue",
+   "Ilha de Moçambique",
+   "Inhambane",
+   "Lichinga",
+   "Manhiça",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala Porto",
+   "Namaacha",
+   "Nampula",
+   "Palma",
+   "Palma (Moçambique)",
+   "Pemba",
+   "Quelimane",
+   "Quissico",
+   "Songo (Moçambique)",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "qu": [
+   "Maputu"
+  ],
+  "ro": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chokwé",
+   "Ilha de Moçambique",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe, Mozambic",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Naamcha",
+   "Nacala",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai",
+   "Zavala, Mozambic"
+  ],
+  "ru": [
+   "Бейра",
+   "Иньямбане",
+   "Келимане",
+   "Лишинга",
+   "Мапуту",
+   "Матола",
+   "Машише",
+   "Мозамбик",
+   "Мосимбоа-да-Прая",
+   "Накала",
+   "Нампула",
+   "Палма",
+   "Пемба",
+   "Тете",
+   "Шаи-Шаи",
+   "Шимойо"
+  ],
+  "rw": [
+   "Maputo",
+   "Nampula"
+  ],
+  "sd": [
+   "مپوتو"
+  ],
+  "si": [
+   "ඉන්හම්බනේ",
+   "ක්වලිමාන්",
+   "ක්සායි - ක්සායි",
+   "චිමොයියෝ",
+   "ටෙටේ",
+   "නකලා",
+   "නම්පුලා",
+   "පෙම්බා",
+   "බෙයිරා",
+   "මපුටෝ",
+   "මැක්සික්සේ , මොසැම්බික්",
+   "මැටෝලා",
+   "ලිචින්ගා"
+  ],
+  "sk": [
+   "Beira",
+   "Inhambane",
+   "Maputo",
+   "Matola",
+   "Nampula"
+  ],
+  "sl": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Maputo",
+   "Matola",
+   "Namaacha",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Zavala, Mozambik"
+  ],
+  "sn": [
+   "Maputo"
+  ],
+  "so": [
+   "Chinde",
+   "Mabuto"
+  ],
+  "sq": [
+   "Maputo"
+  ],
+  "sr": [
+   "Беира",
+   "Мапуто",
+   "Мозамбик",
+   "Тете"
+  ],
+  "sv": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe",
+   "Moçambique",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "sw": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chokwé",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Msumbiji",
+   "Nacala",
+   "Nampula",
+   "Palma",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "ta": [
+   "இன்ஹாம்பன்ஸ்",
+   "கியூலிமானே",
+   "க்ஸாய்- க்ஸாய்",
+   "சிமோயோ",
+   "டேட்",
+   "நம்புலா",
+   "நாக்கால",
+   "பீபா",
+   "பேய்ரா",
+   "மடோலா",
+   "மபூட்டோ",
+   "மாக்ஸி மொசாம்பிக்",
+   "லீசிங்கா"
+  ],
+  "te": [
+   "ఇన్ హాఁబానే",
+   "క్యూలిమానే",
+   "గ్జయి-గ్జయి",
+   "చిమోలో",
+   "తెతే",
+   "నంపూల",
+   "నకల",
+   "పెంబ",
+   "బీరా",
+   "మటోల",
+   "మాపూటో",
+   "మ్యాక్సిక్సే",
+   "లీచింగా"
+  ],
+  "tg": [
+   "Бейра (Мозамбик)",
+   "Келимане",
+   "Лишинга",
+   "Мапуту",
+   "Матола",
+   "Машише",
+   "Накала",
+   "Нампула (шаҳр)",
+   "Тете (шаҳр)",
+   "Шимойо"
+  ],
+  "th": [
+   "กือลีมานึ",
+   "ชีโมยยู",
+   "นัมปูลา",
+   "มาซีเซ่, โมซัมบิค",
+   "มาตอลา",
+   "มาปูตู",
+   "ลีชิงกา",
+   "อีญังบานึ",
+   "เกาะนาคูลา",
+   "เป็งบา",
+   "แตตึ",
+   "ไช-ไช",
+   "ไบรา"
+  ],
+  "tk": [
+   "Maputu"
+  ],
+  "tl": [
+   "Lichinga",
+   "Maputo"
+  ],
+  "tr": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe, Mozambik",
+   "Mozambik Adası",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai"
+  ],
+  "tt": [
+   "Мозамбик утравы"
+  ],
+  "uk": [
+   "Інямбане",
+   "Бейра",
+   "Келімане",
+   "Лішинга",
+   "Мапуту",
+   "Матола",
+   "Машіше",
+   "Мозамбік",
+   "Мосімбоа-да-Прая",
+   "Накала",
+   "Нампула",
+   "Пальма",
+   "Пемба",
+   "Тете",
+   "Шаї-Шаї",
+   "Шимойо",
+   "Шинде"
+  ],
+  "ur": [
+   "انہامبان",
+   "بیئرا، موزمبیق",
+   "تیتے، موزمبیق",
+   "شای-شای",
+   "شیمویو",
+   "لیچینگا",
+   "ماتولا",
+   "مازیزی ، موزامبیقوی",
+   "ماپوتو",
+   "نامپولا",
+   "ناکالا",
+   "پیمبا، موزمبیق",
+   "چنڈے",
+   "کیلیمانی"
+  ],
+  "uz": [
+   "Beyra",
+   "Kelimane",
+   "Mapai (Mozambik)",
+   "Maputu",
+   "Matola",
+   "Zavala (Mozambik)"
+  ],
+  "vi": [
+   "Beira",
+   "Chimoio",
+   "Inhambane",
+   "Lichinga",
+   "Maputo",
+   "Matola",
+   "Maxixe, Mozambique",
+   "Nacala",
+   "Nampula",
+   "Pemba",
+   "Quelimane",
+   "Tete",
+   "Xai-Xai",
+   "Đảo Mozambique"
+  ],
+  "xh": [
+   "EMaputo",
+   "Nampula"
+  ],
+  "yo": [
+   "Erékùṣù Mozambique",
+   "Maputo"
+  ],
+  "zh": [
+   "伊尼扬巴内",
+   "伊尼揚巴內",
+   "克利馬內",
+   "克利马内",
+   "利欣加",
+   "太特",
+   "希布托",
+   "希莫尤",
+   "帕尔马",
+   "帕爾馬",
+   "彭巴",
+   "曼希薩",
+   "楠普拉",
+   "欣代",
+   "滨海莫辛布瓦",
+   "濱海莫辛布瓦",
+   "納卡拉",
+   "納馬沙",
+   "紹奎",
+   "纳卡拉",
+   "纳马沙",
+   "莫庫巴",
+   "莫桑比克岛",
+   "莫桑比克島",
+   "薩瓦拉",
+   "貝拉",
+   "賽賽",
+   "贝拉",
+   "赛赛",
+   "馬希謝",
+   "馬帕伊",
+   "馬托拉",
+   "馬普托",
+   "马帕伊",
+   "马托拉",
+   "马普托"
+  ],
+  "zu": [
+   "Beira",
+   "Chibuto",
+   "Chimoio",
+   "Chinde",
+   "Chokwe, Mozambiki",
+   "Inhambane",
+   "Lichinga",
+   "Matola",
+   "Maxixe",
+   "Mocuba",
+   "Mocímboa da Praia",
+   "Nacala",
+   "Namaacha",
+   "Nampula",
+   "Palma, Mozambiki",
+   "Pemba, Mozambiki",
+   "Quelimane",
+   "Tete, Mozambiki",
+   "Xai-Xai",
+   "Zavala, Mozambiki",
+   "i-Maputo"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Vergadering van die Republiek Mosambiek"
+  ],
+  "ar": [
+   "بنك موزنبيق",
+   "جمعية الجمهورية",
+   "حكومة موزنبيق",
+   "محكمة موزنبيق العليا"
+  ],
+  "ca": [
+   "Assemblea de la República",
+   "Banc de Moçambic",
+   "Govern de Moçambic",
+   "Tribunal Suprem de Moçambic"
+  ],
+  "cy": [
+   "Cynulliad y Weriniaeth",
+   "Llywodraeth Mosambîc"
+  ],
+  "de": [
+   "Bank von Mosambik",
+   "Regierung von Mosambik",
+   "Versammlung der Republik von Mosambik"
+  ],
+  "el": [
+   "Συνέλευση της Δημοκρατίας (Μοζαμβίκη)"
+  ],
+  "en": [
+   "Assembly of the Republic",
+   "Bank of Mozambique",
+   "Supreme Court of Mozambique",
+   "government of Mozambique"
+  ],
+  "eo": [
+   "Asembleo de la Respubliko",
+   "Banko de Mozambiko",
+   "registaro de Mozambiko"
+  ],
+  "es": [
+   "Asamblea de la República",
+   "Banco de Mozambique",
+   "Tribunal Supremo de Mozambique",
+   "gobierno de Mozambique"
+  ],
+  "eu": [
+   "Mozambikeko Auzitegi Gorena",
+   "Mozambikeko Errepublikako Batzarra"
+  ],
+  "fi": [
+   "Mosambikin hallitus",
+   "Mosambikin korkein oikeus",
+   "Mosambikin parlamentti"
+  ],
+  "fr": [
+   "Assemblée de la République",
+   "banque du Mozambique",
+   "gouvernement du Mozambique"
+  ],
+  "ga": [
+   "Banc Mhósaimbíc",
+   "Comhthionól na Poblachta",
+   "Cúirt Uachtarach Mhósaimbíc",
+   "Rialtas Mhósaimbíc"
+  ],
+  "he": [
+   "אספת הרפובליקה",
+   "בנק מוזמביק"
+  ],
+  "hy": [
+   "Մոզամբիկի բանկ"
+  ],
+  "it": [
+   "Assemblea della Repubblica",
+   "Banca del Mozambico"
+  ],
+  "ja": [
+   "モザンビーク銀行",
+   "共和国議会"
+  ],
+  "ka": [
+   "მოზამბიკის რესპუბლიკის ასამბლეა"
+  ],
+  "ko": [
+   "모잠비크 은행"
+  ],
+  "nb": [
+   "Mosambiks bank"
+  ],
+  "nl": [
+   "Vergadering van de Republiek (Mozambique)"
+  ],
+  "pl": [
+   "Rząd Mozambiku",
+   "Zgromadzenie Republiki Mozambiku"
+  ],
+  "pt": [
+   "Assembleia da República de Moçambique",
+   "Banco de Moçambique",
+   "Governo de Moçambique"
+  ],
+  "ro": [
+   "Banca Mozambicului"
+  ],
+  "ru": [
+   "Банк Мозамбика",
+   "Правительство Мозамбика",
+   "Собрание Республики"
+  ],
+  "sk": [
+   "Mozambická banka"
+  ],
+  "sr": [
+   "Парламент Мозамбика"
+  ],
+  "sv": [
+   "Moçambiques parlament",
+   "Moçambiques regering"
+  ],
+  "tt": [
+   "Мозамбик банкы",
+   "Мозамбик хөкүмәте",
+   "Мозамбик югары мәхкәмәсе",
+   "Республика җыелышы"
+  ],
+  "uk": [
+   "Банк Мозамбіку"
+  ],
+  "zh": [
+   "共和国议会",
+   "莫三比克銀行",
+   "莫桑比克银行"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "دانيال شابو",
+   "مارية بنفندة ليفي"
+  ],
+  "ca": [
+   "Maria Benvinda Levi"
+  ],
+  "cs": [
+   "Daniel Chapo"
+  ],
+  "de": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "el": [
+   "Μαρία Μπενβίντα Λεβί",
+   "Ντανιέλ Τσάπο"
+  ],
+  "en": [
+   "Daniel Chapo",
+   "Maria Benvinda Levy"
+  ],
+  "eo": [
+   "Daniel Chapo"
+  ],
+  "es": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "eu": [
+   "Maria Benvinda Levy"
+  ],
+  "fr": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "ga": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "ha": [
+   "Maria Benvinda Levy"
+  ],
+  "he": [
+   "דניאל שאפו",
+   "מריה בנווינדה לוי"
+  ],
+  "hu": [
+   "Daniel Chapo"
+  ],
+  "hy": [
+   "Մարիա Բենվինդա Լևի"
+  ],
+  "id": [
+   "Daniel Chapo"
+  ],
+  "it": [
+   "Daniel Chapo",
+   "Maria Benvinda Levy"
+  ],
+  "ja": [
+   "ダニエル・チャポ",
+   "マリア・ベンビンダ・レビ"
+  ],
+  "ka": [
+   "დანიელ ჩაპო",
+   "მარია ბენვინდა ლევი"
+  ],
+  "km": [
+   "ដានីញែល ឆាប៉ូ"
+  ],
+  "ko": [
+   "다니엘 샤푸"
+  ],
+  "lb": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "lo": [
+   "ດານຽວ ຊາໂປ"
+  ],
+  "my": [
+   "ဒန်နီယယ် ချာပို"
+  ],
+  "nb": [
+   "Daniel Chapo",
+   "Maria Benvinda Levy"
+  ],
+  "nl": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "pl": [
+   "Daniel Chapo",
+   "Maria Benvinda Levy"
+  ],
+  "pt": [
+   "Daniel Chapo",
+   "Maria Benvida Levy"
+  ],
+  "ru": [
+   "Даниэл Шапу"
+  ],
+  "sl": [
+   "Maria Benvida Levy"
+  ],
+  "sq": [
+   "Maria Benvida Levy"
+  ],
+  "sw": [
+   "Daniel Chapo",
+   "Maria Benvinda Levy"
+  ],
+  "th": [
+   "ดาเนียล คาโป"
+  ],
+  "tr": [
+   "Daniel Chapo",
+   "Maria Benvinda Levy"
+  ],
+  "uk": [
+   "Даніел Шапу"
+  ],
+  "vi": [
+   "Maria Benvinda Levy"
+  ],
+  "zh": [
+   "丹尼尔·查波"
+  ]
+ }
+}

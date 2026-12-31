@@ -1,0 +1,242 @@
+{
+ "code": "CL",
+ "titres": [
+  {
+   "t": "Chile aprueba la reforma que eleva las pensiones",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "La Moneda descarta un nuevo retiro de fondos previsionales",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Codelco reporta caída en la producción de cobre",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Temporal en el Biobío deja miles de viviendas sin luz",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Chile's central bank holds rate as inflation cools",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Santiago and Beijing sign lithium processing pact",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Chile decreta estado de emergência após incêndios em Valparaíso",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Le Chili veut expulser des milliers de migrants sans papiers",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Chile will Lithiumförderung in der Atacama stärker kontrollieren",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "智利铜矿工人开始罢工",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "チリ沖でマグニチュード7の地震、津波注意報",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "El Congreso de Valparaíso debate el fin del secreto bancario",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Antofagasta: fiscalía investiga muerte de dos mineros en faena",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Araucanía: nuevo atentado incendiario contra camiones forestales",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "تشيلي تعلن اكتشاف احتياطيات جديدة من النحاس",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Cile, la destra vince il ballottaggio presidenziale",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Чили усиливает военный контроль на северной границе",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Perú y Chile refuerzan vigilancia en la frontera de Tacna y Arica",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Drought forces water rationing plan for greater Santiago region of Chile",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "칠레 정부, 리튬 국영기업 설립 추진",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Carabineros desarticula banda de secuestradores en Maipú",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "La Roja cae en Barranquilla y se aleja del Mundial",
+   "l": "es",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Ten Chilean wines to try this spring",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Mit dem Camper durch Chile: Vulkane, Seen, Gletscher",
+   "l": "de",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Un roman chilien primé au festival de littérature de Saint-Malo",
+   "l": "fr",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Tenista chileno avanza a cuartos en Buenos Aires",
+   "l": "es",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Turista brasileiro fica ferido em passeio de esqui no Chile",
+   "l": "pt",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Texas chili cook-off raises thousands for firefighters",
+   "l": "en",
+   "r": "non",
+   "p": "plat"
+  },
+  {
+   "t": "Chilly night ahead as frost warning issued for Midlands",
+   "l": "en",
+   "r": "non",
+   "p": "froid, mot ressemblant"
+  },
+  {
+   "t": "Red chilli prices soar in Guntur market",
+   "l": "en",
+   "r": "non",
+   "p": "piment"
+  },
+  {
+   "t": "Chile en nogada, el platillo que Puebla presume cada septiembre",
+   "l": "es",
+   "r": "non",
+   "p": "plat mexicain"
+  },
+  {
+   "t": "Cosecha de chile jalapeño se desploma en Chihuahua",
+   "l": "es",
+   "r": "non",
+   "p": "piment au Mexique"
+  },
+  {
+   "t": "Chili's restaurant chain reports strong quarter",
+   "l": "en",
+   "r": "non",
+   "p": "chaîne de restaurants"
+  },
+  {
+   "t": "Harga cabai di Jakarta melonjak, pedagang chili mengeluh",
+   "l": "id",
+   "r": "non",
+   "p": "piment"
+  },
+  {
+   "t": "Dieta d'estate, come perdere tre chili in un mese",
+   "l": "it",
+   "r": "non",
+   "p": "chili : kilos en italien"
+  },
+  {
+   "t": "Chili-Festival in Erfurt lockt Freunde scharfer Speisen",
+   "l": "de",
+   "r": "non",
+   "p": "piment"
+  },
+  {
+   "t": "Chili con carne : la recette d'hiver de notre cuisinière",
+   "l": "fr",
+   "r": "non",
+   "p": "plat"
+  },
+  {
+   "t": "Red Hot Chili Peppers announce Dublin stadium show",
+   "l": "en",
+   "r": "non",
+   "p": "groupe de musique"
+  },
+  {
+   "t": "Chilean sea bass seized at Miami port in fraud case",
+   "l": "en",
+   "r": "non",
+   "p": "nom d'un poisson, affaire américaine"
+  },
+  {
+   "t": "Santiago de Compostela limita los pisos turísticos",
+   "l": "es",
+   "r": "non",
+   "p": "homonyme de la capitale"
+  },
+  {
+   "t": "Santiago de Cuba sufre apagón de doce horas",
+   "l": "es",
+   "r": "non",
+   "p": "homonyme de la capitale"
+  },
+  {
+   "t": "Santiago del Estero: el gobernador anuncia un bono navideño",
+   "l": "es",
+   "r": "non",
+   "p": "province argentine"
+  },
+  {
+   "t": "Chile pepper institute in New Mexico unveils new variety",
+   "l": "en",
+   "r": "non",
+   "p": "piment au Nouveau-Mexique"
+  }
+ ]
+}

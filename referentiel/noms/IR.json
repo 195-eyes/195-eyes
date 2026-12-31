@@ -1,0 +1,5581 @@
+{
+ "code": "IR",
+ "fiche": "Q794",
+ "nom": {
+  "af": [
+   "Iran"
+  ],
+  "am": [
+   "ፋርስ"
+  ],
+  "ar": [
+   "إيران"
+  ],
+  "az": [
+   "İran"
+  ],
+  "be": [
+   "Іран"
+  ],
+  "bg": [
+   "Иран"
+  ],
+  "bn": [
+   "ইরান"
+  ],
+  "bo": [
+   "ཡི་ལང་།"
+  ],
+  "bs": [
+   "Iran"
+  ],
+  "ca": [
+   "Iran"
+  ],
+  "ckb": [
+   "ئێران"
+  ],
+  "cs": [
+   "Írán"
+  ],
+  "cy": [
+   "Iran"
+  ],
+  "da": [
+   "Iran"
+  ],
+  "de": [
+   "Iran"
+  ],
+  "dv": [
+   "އީރާން"
+  ],
+  "dz": [
+   "ཨི་རཱན་"
+  ],
+  "el": [
+   "Ιράν"
+  ],
+  "en": [
+   "Iran"
+  ],
+  "eo": [
+   "Irano"
+  ],
+  "es": [
+   "Irán"
+  ],
+  "et": [
+   "Iraan"
+  ],
+  "eu": [
+   "Iran"
+  ],
+  "fa": [
+   "ایران"
+  ],
+  "fi": [
+   "Iran"
+  ],
+  "fj": [
+   "Iran"
+  ],
+  "fo": [
+   "Iran"
+  ],
+  "fr": [
+   "Iran"
+  ],
+  "ga": [
+   "an Iaráin"
+  ],
+  "gl": [
+   "Irán"
+  ],
+  "gn": [
+   "Irã"
+  ],
+  "gu": [
+   "ઈરાન"
+  ],
+  "ha": [
+   "Iran"
+  ],
+  "he": [
+   "איראן"
+  ],
+  "hi": [
+   "ईरान"
+  ],
+  "hr": [
+   "Iran"
+  ],
+  "ht": [
+   "Iran"
+  ],
+  "hu": [
+   "Irán"
+  ],
+  "hy": [
+   "Իրան"
+  ],
+  "id": [
+   "Iran"
+  ],
+  "is": [
+   "Íran"
+  ],
+  "it": [
+   "Iran"
+  ],
+  "ja": [
+   "イラン"
+  ],
+  "ka": [
+   "ირანი"
+  ],
+  "kk": [
+   "Иран"
+  ],
+  "kl": [
+   "Iran"
+  ],
+  "km": [
+   "អ៊ីរ៉ង់"
+  ],
+  "kn": [
+   "ಇರಾನ್"
+  ],
+  "ko": [
+   "이란"
+  ],
+  "ku": [
+   "Îran"
+  ],
+  "ky": [
+   "Иран"
+  ],
+  "lb": [
+   "Iran"
+  ],
+  "lo": [
+   "ປະເທດອີຣານ"
+  ],
+  "lt": [
+   "Iranas"
+  ],
+  "lv": [
+   "Irāna"
+  ],
+  "mg": [
+   "Iran"
+  ],
+  "mi": [
+   "Īrāna"
+  ],
+  "mk": [
+   "Иран"
+  ],
+  "ml": [
+   "ഇറാൻ"
+  ],
+  "mn": [
+   "Иран"
+  ],
+  "mr": [
+   "इराण"
+  ],
+  "ms": [
+   "Iran"
+  ],
+  "mt": [
+   "Iran"
+  ],
+  "my": [
+   "အီရန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Iran"
+  ],
+  "ne": [
+   "इरान"
+  ],
+  "nl": [
+   "Iran"
+  ],
+  "om": [
+   "Iraan"
+  ],
+  "pa": [
+   "ਇਰਾਨ"
+  ],
+  "pl": [
+   "Iran"
+  ],
+  "ps": [
+   "ايران"
+  ],
+  "pt": [
+   "Irã",
+   "Irão"
+  ],
+  "qu": [
+   "Iran"
+  ],
+  "rn": [
+   "Irani"
+  ],
+  "ro": [
+   "Iran"
+  ],
+  "ru": [
+   "Иран"
+  ],
+  "rw": [
+   "Irani"
+  ],
+  "sd": [
+   "ايران"
+  ],
+  "si": [
+   "ඉරානය"
+  ],
+  "sk": [
+   "Irán"
+  ],
+  "sl": [
+   "Iran"
+  ],
+  "sm": [
+   "Iran"
+  ],
+  "sn": [
+   "Iran"
+  ],
+  "so": [
+   "Iiraan"
+  ],
+  "sq": [
+   "Irani"
+  ],
+  "sr": [
+   "Иран"
+  ],
+  "st": [
+   "Iran"
+  ],
+  "sv": [
+   "Iran"
+  ],
+  "sw": [
+   "Uajemi"
+  ],
+  "ta": [
+   "ஈரான்"
+  ],
+  "te": [
+   "ఇరాన్"
+  ],
+  "tg": [
+   "Эрон"
+  ],
+  "th": [
+   "ประเทศอิหร่าน"
+  ],
+  "ti": [
+   "ኢራን"
+  ],
+  "tk": [
+   "Eýran"
+  ],
+  "tl": [
+   "Iran"
+  ],
+  "to": [
+   "ʻIlaani"
+  ],
+  "tr": [
+   "İran"
+  ],
+  "tt": [
+   "Иран"
+  ],
+  "ug": [
+   "ئىران"
+  ],
+  "uk": [
+   "Іран"
+  ],
+  "ur": [
+   "ایران"
+  ],
+  "uz": [
+   "Eron"
+  ],
+  "vi": [
+   "Iran"
+  ],
+  "xh": [
+   "IIran"
+  ],
+  "yo": [
+   "Ìránì"
+  ],
+  "zh": [
+   "伊朗"
+  ],
+  "zu": [
+   "I-Irani"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الجمهور الإسلامية الإيرانية",
+   "الجمهورية الإسلامية الإيرانية",
+   "الجمهورية الإسلامية الايرانية",
+   "الجمهورية الإسلامية في إيران",
+   "الجمهورية الاسلامية الايرانية",
+   "الديار الإيرانية",
+   "ايران",
+   "ايران الأکبر",
+   "ایران",
+   "جمهورية إيران",
+   "جمهورية إيران الإسلامية",
+   "جمهوريّة إيران الإسلامية",
+   "جمهوریة إیران الإسلامیة"
+  ],
+  "az": [
+   "İran İR",
+   "İran İslam Respublikası"
+  ],
+  "ca": [
+   "República Islàmica de l'Iran"
+  ],
+  "ckb": [
+   "ئیران",
+   "کۆماری ئیسلامیی ئێران"
+  ],
+  "cs": [
+   "Persie",
+   "Íránská islámská republika"
+  ],
+  "cy": [
+   "Gweriniaeth Islamaidd Iran",
+   "Irán"
+  ],
+  "da": [
+   "Persien"
+  ],
+  "de": [
+   "Islamische Republik Iran",
+   "Persien"
+  ],
+  "el": [
+   "Ισλαμική Δημοκρατία του Ιράν"
+  ],
+  "en": [
+   "IRI",
+   "Islamic Rep. Iran",
+   "Islamic Republic of Iran",
+   "ir"
+  ],
+  "eo": [
+   "IR Irano",
+   "Islama Respubliko Irano"
+  ],
+  "es": [
+   "República Islámica de Irán",
+   "República Islámica del Irán"
+  ],
+  "et": [
+   "Iraani Islamivabariik",
+   "Pärsia"
+  ],
+  "fa": [
+   "ایران‌زمین",
+   "جمهوری اسلامی ایران",
+   "پارس"
+  ],
+  "fi": [
+   "Iranin islamilainen tasavalta"
+  ],
+  "fr": [
+   "La République Islamique d’Iran",
+   "Perse",
+   "République islamique d'Iran",
+   "République islamique iranienne"
+  ],
+  "ga": [
+   "An Iaráin"
+  ],
+  "gl": [
+   "República Islámica de Irán"
+  ],
+  "he": [
+   "אירן"
+  ],
+  "hi": [
+   "ईरानी इस्लामिक गणराज्य"
+  ],
+  "hu": [
+   "Iráni Iszlám Köztársaság",
+   "Perzsia"
+  ],
+  "id": [
+   "Republik Islam Iran"
+  ],
+  "it": [
+   "Repubblica Islamica dell'Iran"
+  ],
+  "ja": [
+   "イラン・イスラム共和国"
+  ],
+  "kk": [
+   "Иран Ислам Республикасы",
+   "Парсы елі"
+  ],
+  "ko": [
+   "이란 이슬람 공화국"
+  ],
+  "ky": [
+   "Иран"
+  ],
+  "lb": [
+   "Islamesch Republik Iran",
+   "Persien"
+  ],
+  "lo": [
+   "ສາທາລະນະລັດ ອິດສະລາມ ອີຣານ",
+   "ເປີເຊຍ"
+  ],
+  "lv": [
+   "Irānas Islāma Republika"
+  ],
+  "mt": [
+   "Repubblika Iżlamika tal-Iran"
+  ],
+  "nb": [
+   "Den islamske republikk Iran"
+  ],
+  "nl": [
+   "Islamitische Republiek Iran"
+  ],
+  "pt": [
+   "Irã",
+   "República Islâmica do Irã",
+   "República Islâmica do Irão"
+  ],
+  "ru": [
+   "ИРИ",
+   "Исламская Республика Иран",
+   "Персия"
+  ],
+  "sd": [
+   "اسلامي جمھوريہ ايران",
+   "فارس"
+  ],
+  "sk": [
+   "Iránska islamská republika"
+  ],
+  "sl": [
+   "Islamska republika Iran",
+   "Perzija"
+  ],
+  "sv": [
+   "Islamiska republiken Iran"
+  ],
+  "te": [
+   "ఇరాన్ ఇస్లామిక్ రిపబ్లిక్",
+   "పర్షియా"
+  ],
+  "tg": [
+   "Ҷумҳурии Исломии Эрон"
+  ],
+  "th": [
+   "สาธารณรัฐอิสลามอิหร่าน"
+  ],
+  "tk": [
+   "Eýran Yslam Respublikasy"
+  ],
+  "uk": [
+   "Ісламська Республіка Іран",
+   "Джомгурі-йе Еслɒмі-йє Ірɒн",
+   "Персія"
+  ],
+  "uz": [
+   "Eron Islom Respublikasi",
+   "Fors"
+  ],
+  "vi": [
+   "Ba Tư",
+   "Cộng hoà Hồi giáo Iran",
+   "Cộng hòa Hồi giáo Iran",
+   "I-ran"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إيراني",
+   "إيرانية",
+   "إيرانيون"
+  ],
+  "bn": [
+   "ইরানী"
+  ],
+  "de": [
+   "Iraner",
+   "Iranerin",
+   "Iranisch"
+  ],
+  "el": [
+   "Ιρανός"
+  ],
+  "en": [
+   "Iranian",
+   "Persian"
+  ],
+  "eo": [
+   "iranano"
+  ],
+  "fa": [
+   "ایرانی"
+  ],
+  "fr": [
+   "Iranien",
+   "Iranienne",
+   "iranien"
+  ],
+  "ga": [
+   "Iaránach"
+  ],
+  "he": [
+   "איראני",
+   "איראנית"
+  ],
+  "hu": [
+   "iráni"
+  ],
+  "it": [
+   "iraniana",
+   "iraniane",
+   "iraniani",
+   "iraniano"
+  ],
+  "pt": [
+   "iraniano",
+   "irânico"
+  ],
+  "ro": [
+   "iranian",
+   "iraniană",
+   "iranieni"
+  ],
+  "ru": [
+   "иранец",
+   "иранка",
+   "иранцы"
+  ],
+  "sl": [
+   "Iranec",
+   "Iranka"
+  ],
+  "ur": [
+   "ایرانی"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Teheran"
+  ],
+  "am": [
+   "ቴህራን"
+  ],
+  "ar": [
+   "طهران"
+  ],
+  "az": [
+   "Tehran"
+  ],
+  "be": [
+   "Тэгеран"
+  ],
+  "bg": [
+   "Техеран"
+  ],
+  "bn": [
+   "তেহরান"
+  ],
+  "bo": [
+   "ཏེ་ཧི་རན​།"
+  ],
+  "bs": [
+   "Teheran"
+  ],
+  "ca": [
+   "Teheran"
+  ],
+  "ckb": [
+   "تاران"
+  ],
+  "cs": [
+   "Teherán"
+  ],
+  "cy": [
+   "Tehran"
+  ],
+  "da": [
+   "Teheran"
+  ],
+  "de": [
+   "Teheran"
+  ],
+  "el": [
+   "Τεχεράνη"
+  ],
+  "en": [
+   "Tehran"
+  ],
+  "eo": [
+   "Teherano"
+  ],
+  "es": [
+   "Teherán"
+  ],
+  "et": [
+   "Teheran"
+  ],
+  "eu": [
+   "Teheran"
+  ],
+  "fa": [
+   "تهران"
+  ],
+  "fi": [
+   "Teheran"
+  ],
+  "fo": [
+   "Teheran"
+  ],
+  "fr": [
+   "Téhéran"
+  ],
+  "ga": [
+   "Tehran"
+  ],
+  "gl": [
+   "Teherán"
+  ],
+  "gn": [
+   "Teerã"
+  ],
+  "gu": [
+   "તેહરાન"
+  ],
+  "ha": [
+   "Tehran"
+  ],
+  "he": [
+   "טהראן"
+  ],
+  "hi": [
+   "तेहरान"
+  ],
+  "hr": [
+   "Teheran"
+  ],
+  "ht": [
+   "Teheran"
+  ],
+  "hu": [
+   "Teherán"
+  ],
+  "hy": [
+   "Թեհրան"
+  ],
+  "id": [
+   "Teheran"
+  ],
+  "is": [
+   "Teheran"
+  ],
+  "it": [
+   "Teheran"
+  ],
+  "ja": [
+   "テヘラン"
+  ],
+  "ka": [
+   "თეირანი"
+  ],
+  "kk": [
+   "Тегеран"
+  ],
+  "kl": [
+   "Tehran"
+  ],
+  "km": [
+   "តេហេរ៉ង់"
+  ],
+  "kn": [
+   "ತೆಹ್ರಾನ್"
+  ],
+  "ko": [
+   "테헤란"
+  ],
+  "ku": [
+   "Tehran"
+  ],
+  "ky": [
+   "Тегеран"
+  ],
+  "lb": [
+   "Teheran"
+  ],
+  "lo": [
+   "ເຕເຮຣານ"
+  ],
+  "lt": [
+   "Teheranas"
+  ],
+  "lv": [
+   "Teherāna"
+  ],
+  "mg": [
+   "Teheran"
+  ],
+  "mi": [
+   "Terāna"
+  ],
+  "mk": [
+   "Техеран"
+  ],
+  "ml": [
+   "ടെഹ്റാൻ"
+  ],
+  "mn": [
+   "Тегеран"
+  ],
+  "mr": [
+   "तेहरान"
+  ],
+  "ms": [
+   "Tehran"
+  ],
+  "mt": [
+   "Tehran"
+  ],
+  "my": [
+   "တီဟီရန်မြို့"
+  ],
+  "nb": [
+   "Teheran"
+  ],
+  "ne": [
+   "तेहरान"
+  ],
+  "nl": [
+   "Teheran"
+  ],
+  "pa": [
+   "ਤਹਿਰਾਨ"
+  ],
+  "pl": [
+   "Teheran"
+  ],
+  "ps": [
+   "تهران"
+  ],
+  "pt": [
+   "Teerã",
+   "Teerão"
+  ],
+  "qu": [
+   "Tehran"
+  ],
+  "ro": [
+   "Teheran"
+  ],
+  "ru": [
+   "Тегеран"
+  ],
+  "sd": [
+   "تهران"
+  ],
+  "si": [
+   "ටෙහ්රාන්"
+  ],
+  "sk": [
+   "Teherán"
+  ],
+  "sl": [
+   "Teheran"
+  ],
+  "sn": [
+   "Tehran"
+  ],
+  "so": [
+   "Tahraan"
+  ],
+  "sq": [
+   "Teherani"
+  ],
+  "sr": [
+   "Техеран"
+  ],
+  "sv": [
+   "Teheran"
+  ],
+  "sw": [
+   "Tehran"
+  ],
+  "ta": [
+   "தெஹ்ரான்"
+  ],
+  "te": [
+   "టెహరాన్"
+  ],
+  "tg": [
+   "Теҳрон"
+  ],
+  "th": [
+   "เตหะราน"
+  ],
+  "tk": [
+   "Tähran"
+  ],
+  "tl": [
+   "Tehrān"
+  ],
+  "to": [
+   "Telāna"
+  ],
+  "tr": [
+   "Tahran"
+  ],
+  "tt": [
+   "Тәһран"
+  ],
+  "ug": [
+   "تېھران"
+  ],
+  "uk": [
+   "Тегеран"
+  ],
+  "ur": [
+   "تہران، ایران"
+  ],
+  "uz": [
+   "Tehron"
+  ],
+  "vi": [
+   "Tehran"
+  ],
+  "yo": [
+   "Tehran"
+  ],
+  "zh": [
+   "德黑兰",
+   "德黑蘭"
+  ],
+  "zu": [
+   "i-Tehran"
+  ]
+ },
+ "region": {
+  "af": [
+   "Hormozgan",
+   "Teheran Provinsie"
+  ],
+  "ar": [
+   "أصفهان",
+   "جهارمحال وبختياري",
+   "جيلان",
+   "خراسان الشمالية",
+   "خراسان جنوبي",
+   "خراسان رضوي",
+   "زنجان",
+   "سمنان",
+   "سيستان وبلوشستان",
+   "غلستان",
+   "فارس",
+   "قزوين",
+   "قم",
+   "كردستان",
+   "كرمان",
+   "كرمانشاه",
+   "كهكيلويه وبوير أحمد",
+   "لرستان",
+   "مازندران",
+   "محافظة أذربيجان الشرقية",
+   "محافظة أذربيجان الغربية",
+   "محافظة أردبيل",
+   "محافظة ألبرز",
+   "محافظة بوشهر",
+   "محافظة خوزستان",
+   "محافظة طهران",
+   "محافظة عيلام",
+   "مركزي",
+   "هرمزغان",
+   "همدان",
+   "يزد"
+  ],
+  "az": [
+   "Buşehr ostanı",
+   "Cənubi Xorasan ostanı",
+   "Fars ostanı",
+   "Gilan ostanı",
+   "Gülüstan ostanı",
+   "Hörmüzgan ostanı",
+   "Həmədan ostanı",
+   "Kirman ostanı",
+   "Kirmanşah ostanı",
+   "Kohgiluyə və Boyer-Əhməd ostanı",
+   "Kürdüstan ostanı",
+   "Luristan ostanı",
+   "Mazandaran ostanı",
+   "Mərkəzi ostanı",
+   "Qum ostanı",
+   "Qərbi Azərbaycan ostanı",
+   "Qəzvin ostanı",
+   "Rəzəvi Xorasan ostanı",
+   "Simnan ostanı",
+   "Sistan və Bəlucistan ostanı",
+   "Tehran ostanı",
+   "Xuzistan ostanı",
+   "Yəzd ostanı",
+   "Zəncan ostanı",
+   "Çahar-Mahal və Bəxtiyari ostanı",
+   "İlam ostanı",
+   "İsfahan ostanı",
+   "Şimali Xorasan ostanı",
+   "Şərqi Azərbaycan ostanı",
+   "Əlburz ostanı",
+   "Ərdəbil ostanı"
+  ],
+  "be": [
+   "Ардэбіль",
+   "Астан Казвін",
+   "Астан Мазендэран",
+   "Астан Паўднёвы Харасан",
+   "Астан Чахармахаль і Бахціярыя",
+   "Бушыр",
+   "Галестан",
+   "Гілян",
+   "Езд",
+   "Заходні Азербайджан",
+   "Зенджан",
+   "Керман",
+   "Керманшах",
+   "Курдыстан",
+   "Лурэстан",
+   "Марказі",
+   "Семнан",
+   "Усходні Азербайджан",
+   "Фарс",
+   "Хамадан",
+   "Хармазган",
+   "Хузестан",
+   "астан Ісфахан",
+   "астан Кум",
+   "астан Тэгеран"
+  ],
+  "bg": [
+   "Алборз",
+   "Ардабил",
+   "Бушехър",
+   "Гилян",
+   "Голестан",
+   "Занян",
+   "Западен Азербейджан",
+   "Източен Азербейджан",
+   "Илам",
+   "Исфахан",
+   "Казвин",
+   "Керман",
+   "Керманшах",
+   "Кордестан",
+   "Кохкилюен и Байер Ахмед",
+   "Кум",
+   "Лурестан",
+   "Мазандаран",
+   "Маркажи",
+   "Разави Хорасан",
+   "Северен Хорасан",
+   "Семнан",
+   "Систан и Белуджистан",
+   "Техеран",
+   "Фарс",
+   "Хамадан",
+   "Хормозган",
+   "Хузестан",
+   "Чахар Махал и Бахтияри",
+   "Южен Хорасан",
+   "Язд"
+  ],
+  "bn": [
+   "আর্দাবিল প্রদেশ",
+   "আলবুর্জ প্রদেশ",
+   "ইয়াজদ প্রদেশ",
+   "ইলম প্রদেশ",
+   "উত্তর খোরসন প্রদেশ",
+   "এসফাহন প্রদেশ",
+   "কাজভিন প্রদেশ",
+   "কের্মন প্রদেশ",
+   "কের্মনশহ প্রদেশ",
+   "কোম প্রদেশ",
+   "কোর্দেস্তন প্রদেশ",
+   "কোহগিলুইয়ে ও বুইয়ার আহমাদ প্রদেশ",
+   "খুজেস্তন প্রদেশ",
+   "গিলন প্রদেশ",
+   "গোলেস্তন প্রদেশ",
+   "চাহর-মাহাল ও বাখতেয়রি প্রদেশ",
+   "জান্‌জন প্রদেশ",
+   "তেহরন প্রদেশ",
+   "দক্ষিণ খোরসন প্রদেশ",
+   "পশ্চিম অজারবাইজন প্রদেশ",
+   "পূর্ব আজারবাইজন প্রদেশ",
+   "ফর্স প্রদেশ",
+   "বুশেহর প্রদেশ",
+   "মজান্দারন প্রদেশ",
+   "মার্কাজি প্রদেশ",
+   "রাজাভি খোরসন প্রদেশ",
+   "লোরেস্তন প্রদেশ",
+   "সিস্তন ও বালুচেস্তন প্রদেশ",
+   "সেম্‌নন প্রদেশ",
+   "হামাদন প্রদেশ",
+   "হোর্মোজগন প্রদেশ"
+  ],
+  "bs": [
+   "Fars",
+   "Isfahanska pokrajina",
+   "Kurdistanska pokrajina",
+   "Teheranska pokrajina"
+  ],
+  "ca": [
+   "Azerbaidjan Oest",
+   "Azerbaidjan Oriental",
+   "Chahar Mahall i Bakhtiari",
+   "Gilan",
+   "Khorasan Nord",
+   "Khorasan Sud",
+   "Kohgiluyeh i Boyer-Ahmad",
+   "Markazi",
+   "Mazanderan",
+   "Província d'Ardabil",
+   "Província d'Hamadan",
+   "Província d'Hormozgan",
+   "Província d'Ilam",
+   "Província de Golestan",
+   "Província de Qazvin",
+   "Província de Qom",
+   "Província de Semnan",
+   "Província de Yazd",
+   "Província de Zanjan",
+   "Razavi Khorasan",
+   "Sistan i Balutxistan",
+   "província d'Alborz",
+   "província d'Esfahan",
+   "província de Buixehr",
+   "província de Fars",
+   "província de Kerman",
+   "província de Kermansah",
+   "província de Lorestan",
+   "província de Teheran",
+   "província del Khuzestan",
+   "província del Kurdistan"
+  ],
+  "ckb": [
+   "پارێزگای ئازەربایجانی ڕۆژاوا",
+   "پارێزگای ئازەربایجانی ڕۆژھەڵات",
+   "پارێزگای ئیلام",
+   "پارێزگای ئەردەوێڵ",
+   "پارێزگای ئەسفەھان",
+   "پارێزگای ئەلبورز",
+   "پارێزگای بووشێھر",
+   "پارێزگای تاران",
+   "پارێزگای خووزستان",
+   "پارێزگای خۆراسانی باشوور",
+   "پارێزگای خۆراسانی باکوور",
+   "پارێزگای خۆراسانی ڕەزەوی",
+   "پارێزگای زەنگان",
+   "پارێزگای سمنان",
+   "پارێزگای سیستان و بەلۆچستان",
+   "پارێزگای فارس",
+   "پارێزگای قوم",
+   "پارێزگای قەزوین",
+   "پارێزگای لوڕستان",
+   "پارێزگای مازەندەران",
+   "پارێزگای مەرکەزی",
+   "پارێزگای چوارمەحاڵ و بەختیاری",
+   "پارێزگای کرماشان",
+   "پارێزگای کرمان",
+   "پارێزگای کوردستان",
+   "پارێزگای کۆھگیلوویە و بۆیەر ئەحمەد",
+   "پارێزگای گوڵستان",
+   "پارێزگای گێڵان",
+   "پارێزگای ھورمزگان",
+   "پارێزگای ھەمەدان",
+   "پارێزگای یەزد"
+  ],
+  "cs": [
+   "Alborz",
+   "Ardabíl",
+   "Búšehr",
+   "Chorásán Razaví",
+   "Chúzistán",
+   "Fárs",
+   "Golestán",
+   "Gílán",
+   "Hamadán",
+   "Hormozgán",
+   "Isfahán",
+   "Jazd",
+   "Jižní Chorásán",
+   "Kazvín",
+   "Kermán",
+   "Kermánšáh",
+   "Kohgíluje a Bójer-Ahmad",
+   "Kurdistán",
+   "Lorestán",
+   "Markazí",
+   "Mázandarán",
+   "Qom",
+   "Semnán",
+   "Severní Chorásán",
+   "Sístán a Balúčistán",
+   "Teherán",
+   "Východní Ázerbájdžán",
+   "Zandžán",
+   "Západní Ázerbájdžán",
+   "Ílám",
+   "Čahármahál a Bachtijárí"
+  ],
+  "cy": [
+   "Gīlān",
+   "Khūzestān",
+   "Lorestān",
+   "Markazi",
+   "Qom",
+   "Semnān",
+   "Sistan a Baluchestan",
+   "Talaith Alborz",
+   "Talaith Ardabil",
+   "Talaith Bushehr",
+   "Talaith Cwrdistan",
+   "Talaith Fars",
+   "Talaith Gogledd Khorasan",
+   "Talaith Golestan",
+   "Talaith Hamadan",
+   "Talaith Hormozgan",
+   "Talaith Ilam",
+   "Talaith Isfahan",
+   "Talaith Kerman",
+   "Talaith Kermanshah",
+   "Talaith Mazandaran",
+   "Talaith Qazvin",
+   "Talaith Razavi Khorasan",
+   "Talaith Yazd",
+   "Talaith Zanjan",
+   "Tehran"
+  ],
+  "da": [
+   "Alborz Province",
+   "Ardabil",
+   "Bushehr",
+   "Chahar Mahaal og Bakhtiari",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khusistan",
+   "Kohkiluyeh og Buyer Ahmad",
+   "Kurdistan",
+   "Luristan",
+   "Markazi",
+   "Mazandaran",
+   "Nord-Khorasan",
+   "Qazvin",
+   "Qom",
+   "Razavi Khorasan",
+   "Semnan",
+   "Sistan og Baluchistan",
+   "Syd-Khorasan",
+   "Teheran",
+   "Vest-Aserbajdsjan",
+   "Yazd",
+   "Zanjan",
+   "Øst-Aserbajdsjan"
+  ],
+  "de": [
+   "Alborz",
+   "Ardabil",
+   "Buschehr",
+   "Chuzestan",
+   "Fars",
+   "Ghom",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Kerman",
+   "Kermānschāh",
+   "Kohgiluye und Boyer Ahmad",
+   "Kurdistan",
+   "Luristan",
+   "Markazi",
+   "Mazandaran",
+   "Nord-Chorasan",
+   "Ost-Aserbaidschan",
+   "Qazvin",
+   "Razavi-Chorasan",
+   "Semnan",
+   "Sistan und Belutschistan",
+   "Süd-Chorasan",
+   "Teheran",
+   "Tschahār Mahāl und Bachtiyāri",
+   "West-Aserbaidschan",
+   "Yazd",
+   "Zandschan"
+  ],
+  "el": [
+   "Αλμπόρτζ",
+   "Ανατολικό Αζερμπαϊτζάν",
+   "Αρνταμπίλ",
+   "Βόρειο Χορασάν",
+   "Γκιλάν",
+   "Γκολεστάν",
+   "Δυτικό Αζερμπαϊτζάν",
+   "Επαρχία Γιαζντ",
+   "Επαρχία Κερμανσάχ",
+   "Επαρχία Σεμνάν",
+   "Επαρχία Τεχεράνης",
+   "Ζαντζάν",
+   "Ισφαχάν",
+   "Κέρμαν",
+   "Καζβίν",
+   "Κογιλουγέ και Μπογέρ Αχμάντ",
+   "Κομ",
+   "Κουρδιστάν",
+   "Λορεστάν",
+   "Μαζανταράν",
+   "Μαρκαζί",
+   "Νότιο Χορασάν",
+   "Ραζάβι Χορασάν",
+   "Σιστάν και Μπαλουτσεστάν",
+   "Τσαχαρμαχάλ και Μπαχτιαρί",
+   "Φαρς",
+   "Χαμαντάν",
+   "Χουζεστάν"
+  ],
+  "en": [
+   "Alborz Province",
+   "Ardabil Province",
+   "Bushehr Province",
+   "Chaharmahal and Bakhtiari Province",
+   "East Azerbaijan Province",
+   "Fars Province",
+   "Gilan Province",
+   "Golestan Province",
+   "Hamadan Province",
+   "Hormozgan Province",
+   "Ilam Province",
+   "Isfahan Province",
+   "Kerman Province",
+   "Kermanshah Province",
+   "Khuzestan Province",
+   "Kohgiluyeh and Boyer-Ahmad Province",
+   "Kurdistan Province",
+   "Lorestan Province",
+   "Markazi Province",
+   "Mazandaran Province",
+   "North Khorasan Province",
+   "Qazvin Province",
+   "Qom Province",
+   "Razavi Khorasan Province",
+   "Semnan Province",
+   "Sistan and Baluchestan Province",
+   "South Khorasan Province",
+   "Tehran Province",
+   "West Azerbaijan Province",
+   "Yazd Province",
+   "Zanjan Province"
+  ],
+  "eo": [
+   "Golestano",
+   "Provinco Alborz",
+   "Provinco Ardabilo",
+   "Provinco Buŝehro",
+   "Provinco Hamadano",
+   "Provinco Hormozgano",
+   "Provinco Ilamo",
+   "Provinco Isfahano",
+   "Provinco Jazdo",
+   "Provinco Kermano",
+   "Provinco Kermanŝaho",
+   "Provinco Kohkilujeh kaj Bujer Ahmad",
+   "Provinco Kurdistano",
+   "Provinco Lorestano",
+   "Provinco Norda Ĥorasano",
+   "Provinco Okcidenta Azerbajĝano",
+   "Provinco Rezaa Ĥorasano",
+   "Provinco Sistan kaj Beluĉistan",
+   "Provinco Suda Ĥorasano",
+   "Provinco Teherano",
+   "Provinco Ĥomo",
+   "provinco Farso",
+   "provinco Gilano",
+   "provinco Kazvino",
+   "provinco Markazio",
+   "provinco Mazandarano",
+   "provinco Orienta Azerbajĝano",
+   "provinco Semnano",
+   "provinco Zanĝano",
+   "Ĉahar Mahal kaj Baĥtijari",
+   "Ĥuzestano"
+  ],
+  "es": [
+   "Azerbaiyán Occidental",
+   "Azerbaiyán Oriental",
+   "Bushehr",
+   "Chahar y Bajtiari",
+   "Fars",
+   "Gilán",
+   "Golestán",
+   "Hamadán",
+   "Hormozgan",
+   "Ilam",
+   "Isfahán",
+   "Jorasán Razaví",
+   "Jorasán del Norte",
+   "Jorasán del Sur",
+   "Juzestán",
+   "Kermanshah",
+   "Kermán",
+   "Kohkiluyeh y Buyer Ahmad",
+   "Kurdistán",
+   "Lorestán",
+   "Markazi",
+   "Mazandarán",
+   "Provincia de Ardebil",
+   "Provincia de Elburz",
+   "Provincia de Qom",
+   "Provincia de Zanjan",
+   "Qazvin",
+   "Semnán",
+   "Sistán y Baluchistán",
+   "Teherán",
+   "Yazd"
+  ],
+  "et": [
+   "Alborzi provints",
+   "Ardabīli provints",
+   "Būshehri provints",
+   "Chahār Maḩāll va Bakhtīārī",
+   "Eşfahāni provints",
+   "Farsi provints",
+   "Golestān",
+   "Gīlāni provints",
+   "Hamadāni provints",
+   "Hormozgāni provints",
+   "Ida-Aserbaidžaan",
+   "Kermāni provints",
+   "Kermānshāhāni provints",
+   "Khūzestān",
+   "Kohkīlūyeh va Būyer Aḩmadī provints",
+   "Kurdistani provints",
+   "Lorestān",
+   "Lääne-Aserbaidžaan",
+   "Lõuna-Khorāsān",
+   "Markazī provints",
+   "Māzandarān",
+   "Põhja-Khorāsān",
+   "Qazvīni provints",
+   "Qomi provints",
+   "Razavi-Khorāsān",
+   "Semnāni provints",
+   "Sīstān va Balūchestān",
+   "Teherani provints",
+   "Yazdi provints",
+   "Zanjāni provints",
+   "Īlāmi provints"
+  ],
+  "eu": [
+   "Alborz",
+   "Ardabil",
+   "Bushehr",
+   "Chahar eta Bakhtiari",
+   "Ekialdeko Azerbaijan",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan probintzia",
+   "Hego Khorasan",
+   "Hormozgan",
+   "Ilam",
+   "Ipar Khorasan",
+   "Ispahan probintzia",
+   "Kerman",
+   "Kermanshah",
+   "Khuzestan",
+   "Kohkiluyeh eta Buyer Ahmad",
+   "Kurdistango probintzia",
+   "Lorestan",
+   "Markazi",
+   "Mazandaran",
+   "Mendebaldeko Azerbaijan",
+   "Qazvin",
+   "Qom",
+   "Razavi Khorasan",
+   "Semnan",
+   "Sistan eta Balutxistan",
+   "Teherango probintzia",
+   "Yazd",
+   "Zanjan"
+  ],
+  "fa": [
+   "استان آذربایجان شرقی",
+   "استان آذربایجان غربی",
+   "استان اردبیل",
+   "استان اصفهان",
+   "استان البرز",
+   "استان ایلام",
+   "استان بوشهر",
+   "استان تهران",
+   "استان خراسان جنوبی",
+   "استان خراسان رضوی",
+   "استان خراسان شمالی",
+   "استان خوزستان",
+   "استان زنجان",
+   "استان سمنان",
+   "استان سیستان و بلوچستان",
+   "استان فارس",
+   "استان قزوین",
+   "استان قم",
+   "استان لرستان",
+   "استان مازندران",
+   "استان مرکزی",
+   "استان هرمزگان",
+   "استان همدان",
+   "استان چهارمحال و بختیاری",
+   "استان کردستان",
+   "استان کرمان",
+   "استان کرمانشاه",
+   "استان کهگیلویه و بویراحمد",
+   "استان گلستان",
+   "استان گیلان",
+   "استان یزد"
+  ],
+  "fi": [
+   "Ardabīl",
+   "Boyer Ahmadī ja Kohkīlūyeh",
+   "Būšehr",
+   "Chahār Mahāl ja Bakhtīārī",
+   "Eṣfahān",
+   "Fārs",
+   "Golestanin provinssi",
+   "Gīlān",
+   "Hamadān",
+   "Hormozgān",
+   "Ilām",
+   "Kermān",
+   "Kermānšāh",
+   "Khorāsān-e Junoubi",
+   "Khorāsān-e Razavi",
+   "Khorāsān-e Shomali",
+   "Khūzestān",
+   "Kordestān",
+   "Lorestān",
+   "Markazī",
+   "Māzandarān",
+   "Qazvīn",
+   "Qom",
+   "Semnān",
+   "Sīstān ja Balūchestān",
+   "Tehrān",
+   "Yazd",
+   "Zanjān",
+   "Ālborz",
+   "Āzārbāyjān-e Gharbī",
+   "Āzārbāyjān-e Sharqī"
+  ],
+  "fr": [
+   "Alborz",
+   "Ardabil",
+   "Azerbaïdjan occidental",
+   "Azerbaïdjan oriental",
+   "Bouchehr",
+   "Fars",
+   "Golestan",
+   "Guilan",
+   "Hamedan",
+   "Hormozgan",
+   "Ilam",
+   "Kerman",
+   "Kermanchah",
+   "Khorassan Razavi",
+   "Khorassan du Nord",
+   "Khorassan du Sud",
+   "Khouzistan",
+   "Kohguilouyeh-et-Bouyer-Ahmad",
+   "Kurdistan",
+   "Lorestan",
+   "Mazandéran",
+   "Qazvin",
+   "Qom",
+   "Semnan",
+   "Sistan-et-Baloutchistan",
+   "Tchaharmahal et Bakhtiari",
+   "Zandjan",
+   "province d'Ispahan",
+   "province de Markazi",
+   "province de Téhéran",
+   "province de Yazd"
+  ],
+  "ga": [
+   "Cúige Tehran"
+  ],
+  "gl": [
+   "Azerbaidján Occidental",
+   "Kurdistán",
+   "Markazi",
+   "Mazandarán",
+   "Provincia de Alborz",
+   "Provincia de Esfahan",
+   "Provincia de Qom",
+   "Provincia de Semnan",
+   "Provincia de Teherán"
+  ],
+  "gu": [
+   "અર્ડાબિલ પ્રાંત",
+   "આલ્બોર્ઝ પ્રાંત",
+   "ઇસ્ફહન પ્રાંત",
+   "ઉત્તર ખોરાસન પ્રાંત",
+   "કર્મન પ્રાંત",
+   "કર્માનશાહ પ્રાંત",
+   "કાઝવિન પ્રાંત",
+   "કુર્દિસ્તાન પ્રાંત",
+   "કોગિલુયહ એન્ડ બોયર-અહમદ પ્રાંત",
+   "કોમ પ્રાંત",
+   "ખુઝેસ્તાન પ્રાંત",
+   "ગિલાન પ્રાંત",
+   "ગુલેસ્ટેન પ્રાંત",
+   "ચાહરમહલ એન્ડ બખ્તિઆરી પ્રાંત",
+   "તેહરાન પ્રાંત",
+   "દક્ષિણ ખોરાસન પ્રાંત",
+   "પશ્ચિમ અઝારબાઈજાન પ્રાંત",
+   "પૂર્વ અઝરબૈજાન પ્રાંત",
+   "ફાર્સ પ્રાંત",
+   "મઝાન્ડરન પ્રાંત",
+   "માકાઝી પ્રાંત",
+   "રઝાવી ખોરાસન પ્રાંત",
+   "લોરેસ્તાન પ્રાંત",
+   "સિસ્તાન એન્ડ બલુચિસ્તાન",
+   "હમાદાન પ્રાંત"
+  ],
+  "ha": [
+   "Isfahan"
+  ],
+  "he": [
+   "אילאם",
+   "בושהר",
+   "גולסתאן",
+   "גילאן",
+   "דרום ח'וראסאן",
+   "הורמוזגאן",
+   "זנג'אן",
+   "ח'וזסתאן",
+   "ח'וראסאן רזאווי",
+   "כהגילויה ובויראחמד",
+   "לורסתאן",
+   "מאזנדראן",
+   "מזרח אזרבייג'ן",
+   "מערב אזרבייג'ן",
+   "מרכזי",
+   "סיסתאן ובלוצ'סתאן",
+   "פרובינציית אלבורז",
+   "פרובינציית אספהאן",
+   "פרובינציית ארדביל",
+   "פרובינציית המדאן",
+   "פרובינציית טהראן",
+   "פרובינציית יזד",
+   "פרובינציית כורדיסתאן",
+   "פרובינציית כרמאן",
+   "פרובינציית כרמאנשאה",
+   "פרובינציית סמנאן",
+   "פרובינציית פארס",
+   "צ'הארמחאל ובח'תיארי",
+   "צפון ח'וראסאן",
+   "קום",
+   "קזווין"
+  ],
+  "hi": [
+   "अर्दबील प्रांत",
+   "अल्बोर्ज़ प्रांत",
+   "इस्फ़हान प्रांत",
+   "ईलम प्रांत",
+   "उत्तर ख़ोरासान प्रांत",
+   "करमान प्रांत",
+   "करमानशाह प्रांत",
+   "क़ज़्वीन प्रांत",
+   "क़ोम प्रांत",
+   "कुर्दिस्तान प्रांत",
+   "कोगिलुये और बोयर-अख़्मद प्रांत",
+   "ख़ूज़स्तान",
+   "गिलान प्रांत",
+   "गोलेस्तान",
+   "चहार्महाल और बाख़्तियारी प्रांत",
+   "ज़ंजन प्रांत",
+   "तेहरान प्रांत",
+   "दक्षिण ख़ोरासान प्रांत",
+   "पश्चिम अज़रबैजान प्रांत",
+   "पूर्व अज़रबैजान प्रांत",
+   "फ़ार्स",
+   "बुशहर प्रांत",
+   "मर्कज़ी प्रांत",
+   "माज़ंदरान प्रांत",
+   "यज़्द प्रांत",
+   "रज़ावी ख़ोरासान",
+   "लूरिस्तान",
+   "सिस्तान और बलूचिस्तान",
+   "सेमनान प्रांत",
+   "हमादान प्रांत",
+   "होर्मोज़्गान प्रांत"
+  ],
+  "hr": [
+   "Alborz",
+   "Ardabil",
+   "Bušer",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormuzgan",
+   "Huzestan",
+   "Ilam",
+   "Isfahanska pokrajina",
+   "Istočni Azarbajdžan",
+   "Jazd",
+   "Južni Horasan",
+   "Kazvinska pokrajina",
+   "Kerman",
+   "Kermanšah",
+   "Kom",
+   "Kuhgiluje i Bojer Ahmad",
+   "Kurdistan",
+   "Luristan",
+   "Markazi",
+   "Mazandaran",
+   "Razavi Horasan",
+   "Semnan",
+   "Sistan i Beludžistan",
+   "Sjeverni Horasan",
+   "Teheran",
+   "Zandžanska pokrajina",
+   "Zapadni Azarbajdžan",
+   "Čahar Mahal i Bahtijari"
+  ],
+  "hu": [
+   "Alborz tartomány",
+   "Ardabil tartomány",
+   "Busehr tartomány",
+   "Csahármahál és Bahtijári tartomány",
+   "Dél-Horászán tartomány",
+   "Fársz tartomány",
+   "Gilán tartomány",
+   "Golesztán tartomány",
+   "Hamadán tartomány",
+   "Hormozgán tartomány",
+   "Huzesztán tartomány",
+   "Ilám tartomány",
+   "Iszfahán tartomány",
+   "Jazd tartomány",
+   "Kazvin tartomány",
+   "Kelet-Azerbajdzsán tartomány",
+   "Kermán tartomány",
+   "Kermánsáh tartomány",
+   "Kohgiluje és Bujer Ahmad tartomány",
+   "Kom tartomány",
+   "Kurdisztán tartomány",
+   "Loresztán tartomány",
+   "Markazi tartomány",
+   "Mázandarán tartomány",
+   "Nyugat-Azerbajdzsán tartomány",
+   "Razavi Horászán tartomány",
+   "Szemnán tartomány",
+   "Szisztán és Beludzsisztán tartomány",
+   "Teherán tartomány",
+   "Zandzsán tartomány",
+   "Észak-Horászán tartomány"
+  ],
+  "hy": [
+   "Ալբորզի նահանգ",
+   "Արդաբիլ",
+   "Արևելյան Ադրբեջան",
+   "Արևմտյան Ադրբեջան",
+   "Բուշեր",
+   "Գիլան",
+   "Գոլեստան",
+   "Զանջան",
+   "Թեհրանի նահանգ",
+   "Իլամի նահանգ",
+   "Լոռեսթանի նահանգ",
+   "Խուզեսթան",
+   "Կենտրոնական նահանգ",
+   "Համադանի նահանգ",
+   "Հարավային Խորասան",
+   "Հյուսիսային Խորասան",
+   "Հորմոզգանի նահանգ",
+   "Ղազվինի նահանգ",
+   "Ղոմի նահանգ",
+   "Մազանդարան",
+   "Յազդի նահանգ",
+   "Չհարմահալ և Բախտիարի",
+   "Ռազավի Խորասան",
+   "Սեմնան",
+   "Սիստան և Բելուջիստան",
+   "Սպահանի նահանգ",
+   "Քերմանի նահանգ",
+   "Քերմանշահի նահանգ",
+   "Քոհգիլուե և Բոյեր-Ահմադ",
+   "Քուրդիստանի նահանգ",
+   "Ֆարս"
+  ],
+  "id": [
+   "Provinsi Alborz",
+   "Provinsi Ardabil",
+   "Provinsi Azarbaijan Barat",
+   "Provinsi Azerbaijan Timur",
+   "Provinsi Bushehr",
+   "Provinsi Chaharmahal dan Bakhtiari",
+   "Provinsi Fars",
+   "Provinsi Gilan",
+   "Provinsi Golestān",
+   "Provinsi Hamadān",
+   "Provinsi Hormozgān",
+   "Provinsi Isfahan",
+   "Provinsi Kermanshah",
+   "Provinsi Kermān",
+   "Provinsi Khorasan Selatan",
+   "Provinsi Khorasan Utara",
+   "Provinsi Khūzestān",
+   "Provinsi Kohgiluyeh dan Boyer-Ahmad",
+   "Provinsi Kurdistan",
+   "Provinsi Lorestān",
+   "Provinsi Markazi",
+   "Provinsi Mazandaran",
+   "Provinsi Qazvīn",
+   "Provinsi Qom",
+   "Provinsi Razavi Khorasan",
+   "Provinsi Semnān",
+   "Provinsi Sistan dan Baluchestan",
+   "Provinsi Tehran",
+   "Provinsi Yazd",
+   "Provinsi Zanjan",
+   "Provinsi Īlām"
+  ],
+  "is": [
+   "Semnan-hérað, Íran"
+  ],
+  "it": [
+   "Azerbaigian occidentale",
+   "Azerbaigian orientale",
+   "Golestan",
+   "Hormozgan",
+   "Khorasan meridionale",
+   "Khorasan settentrionale",
+   "Khūzestān",
+   "Lorestan",
+   "Mazandaran",
+   "Provincia del Kurdistan",
+   "Razavi Khorasan",
+   "Sistan e Baluchistan",
+   "provincia di Alborz",
+   "provincia di Ardabil",
+   "provincia di Bushehr",
+   "provincia di Chahar Mahal e Bakhtiari",
+   "provincia di Esfahan",
+   "provincia di Fars",
+   "provincia di Gilan",
+   "provincia di Hamadan",
+   "provincia di Ilam",
+   "provincia di Kerman",
+   "provincia di Kermanshah",
+   "provincia di Kohgiluyeh e Buyer Ahmad",
+   "provincia di Markazi",
+   "provincia di Qazvin",
+   "provincia di Qom",
+   "provincia di Semnan",
+   "provincia di Teheran",
+   "provincia di Yazd",
+   "provincia di Zanjan"
+  ],
+  "ja": [
+   "アルダビール州",
+   "アルボルズ州",
+   "イーラーム州",
+   "エスファハーン州",
+   "ガズヴィーン州",
+   "ギーラーン州",
+   "ケルマーンシャー州",
+   "ケルマーン州",
+   "コフギールーイェ・ブーイェル＝アフマド州",
+   "コルデスターン州",
+   "ゴム州",
+   "ゴレスターン州",
+   "ザンジャーン州",
+   "スィースターン・バルーチェスターン州",
+   "セムナーン州",
+   "チャハール＝マハール・バフティヤーリー州",
+   "テヘラン州",
+   "ハマダーン州",
+   "ファールス州",
+   "フーゼスターン州",
+   "ブーシェフル州",
+   "ホルモズガーン州",
+   "マルキャズィー州",
+   "マーザンダラーン州",
+   "ヤズド州",
+   "ラザヴィー・ホラーサーン州",
+   "ロレスターン州",
+   "北ホラーサーン州",
+   "南ホラーサーン州",
+   "東アーザルバーイジャーン州",
+   "西アーザルバーイジャーン州"
+  ],
+  "ka": [
+   "ალბორზის ოსტანი",
+   "არდაბილი",
+   "აღმოსავლეთი აზერბაიჯანი",
+   "ბუშირი",
+   "გილანი",
+   "გულისტანი",
+   "დასავლეთი აზერბაიჯანი",
+   "ზენჯანის ოსტანი",
+   "თეირანი",
+   "იაზდი",
+   "ილამი",
+   "ისპაჰანი",
+   "ლურისტანი",
+   "მაზანდარანი",
+   "მარკაზი",
+   "სამხრეთი ხორასანი",
+   "სემნანის ოსტანი",
+   "სისტანი და ბელუჯისტანი",
+   "ფარსი",
+   "ქერმანი",
+   "ქირმანშაჰი",
+   "ქოხგილუე და ბოიერაჰმედი",
+   "ქურთისტანის ოსტანი",
+   "ყაზვინის ოსტანი",
+   "ყუმი",
+   "ჩახარ-მახალი და ბახთიარია",
+   "ჩრდილოეთი ხორასანი",
+   "ხორასან-რეზავის ოსტანი",
+   "ხუზისტანი",
+   "ჰამადანი",
+   "ჰორმაზაგანი"
+  ],
+  "kk": [
+   "Ардебил",
+   "Батыс Әзірбайжан",
+   "Бушеһр",
+   "Исфаһан облысы",
+   "Фарс облысы"
+  ],
+  "kn": [
+   "ಅಲ್ಬೋರ್ಜ್ ಪ್ರಾಂತ್ಯ",
+   "ಆರ್ಡಬಿಲ್ ಪ್ರಾಂತ್ಯ",
+   "ಇಸ್ಫಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಉತ್ತರ ಖೊರಾಸಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಕರ್ಮನ್ ಪ್ರಾಂತ್ಯ",
+   "ಕುರ್ದಿಸ್ತಾನ ಪ್ರಾಂತ್ಯ",
+   "ಕೆರ್ಮನ್ಶಾ ಪ್ರಾಂತ್ಯ",
+   "ಕೋಹಿಲ್ಯುಯೆಹ್ ಮತ್ತು ಬೊಯೆರ್-ಅಹ್ಮದ್ ಪ್ರಾಂತ್ಯ",
+   "ಕ್ವೋಮ್ ಪ್ರಾಂತ್ಯ",
+   "ಖಜ್ವಿನ್ ಪ್ರಾಂತ್ಯ",
+   "ಖುಜೆಸ್ತಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಗಿಲಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಗೋಲಿಸ್ತಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಚಹರ್ಮಹಲ್ ಮತ್ತು ಬಖ್ತರಿ ಪ್ರಾಂತ್ಯ",
+   "ಟೆಹ್ರಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ದಕ್ಷಿಣ ಖೊರಾಸಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಪಶ್ಚಿಮ ಅಜರ್ಬೈಜಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಪೂರ್ವ ಅಜೆರ್ಬೈಜಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಫಾರ್ಸ್ ಪ್ರಾಂತ್ಯ",
+   "ಮಜಂದರನ್ ಪ್ರಾಂತ್ಯ",
+   "ಮಾರ್ಕಝಿ ಪ್ರಾಂತ್ಯ",
+   "ರಝವಿ ಖೊರಾಸನ್ ಪ್ರಾಂತ್ಯ",
+   "ಲೊರೆಸ್ತಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಸಿಸ್ತಾನ್ ಮತ್ತು ಬಾಲ್ಲುಚೆಥಾನ್",
+   "ಹಮಾದಾನ್ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "골레스탄주",
+   "길란주",
+   "동아제르바이잔주",
+   "로레스탄주",
+   "마르카지주",
+   "마잔다란주",
+   "부셰르주",
+   "서아제르바이잔주",
+   "셈난주",
+   "시스탄오발루체스탄주",
+   "아르다빌주",
+   "알보르즈주",
+   "야즈드주",
+   "이스파한주",
+   "일람주",
+   "잔잔주",
+   "차하르마할에바흐티아리주",
+   "카즈빈주",
+   "케르만샤주",
+   "케르만주",
+   "코길루예부예르아마드주",
+   "코르데스탄주",
+   "쿰주",
+   "테헤란주",
+   "파르스주",
+   "하마단주",
+   "호라산에라자비주",
+   "호라산에쇼말리 주",
+   "호라산에조누비 주",
+   "호르모즈간주",
+   "후제스탄주"
+  ],
+  "ku": [
+   "Azerbaycana Rojava",
+   "Azerbaycana Rojhilat",
+   "Bûşehr",
+   "Elborz",
+   "Erdebîl",
+   "Fars",
+   "Gulistan",
+   "Gîlan",
+   "Hemedan",
+   "Hurmizgan",
+   "Kirman",
+   "Kirmaşan",
+   "Kûgîluyî û Buwêr Ehmed",
+   "Luristan",
+   "Mazenderan",
+   "Merkezî",
+   "Parêzgeha Kurdistan",
+   "Qazwên",
+   "Qûm",
+   "Simnan",
+   "Sîstan û Belûçistan",
+   "Tehran",
+   "Xorasana Bakur",
+   "Xorasana Başûr",
+   "Xorasana Rezewî",
+   "Xûzistan",
+   "Yezd",
+   "Zengan",
+   "Çarmihal û Bextiyarî",
+   "Îlam",
+   "Îsfehan"
+  ],
+  "ky": [
+   "Гилян",
+   "Хүзестан"
+  ],
+  "lt": [
+   "Ardebilio provincija",
+   "Bušehro provincija",
+   "Chuzestano provincija",
+   "Elburso provincija",
+   "Farso provincija",
+   "Gilano provincija",
+   "Golestano provincija",
+   "Hamadano provincija",
+   "Hormozgano provincija",
+   "Ilamo provincija",
+   "Isfahano provincija",
+   "Jezdo provincija",
+   "Kazvino provincija",
+   "Kermano provincija",
+   "Kermanšaho provincija",
+   "Kohgilujės ir Bojerahmedo provincija",
+   "Kumo provincija",
+   "Kurdistano provincija",
+   "Lurestano provincija",
+   "Mazenderano provincija",
+   "Merkezio provincija",
+   "Pietų Chorasano provincija",
+   "Rezavio Chorasano provincija",
+   "Rytų Azerbaidžano provincija",
+   "Semnano provincija",
+   "Sistano ir Beludžistano provincija",
+   "Teherano provincija",
+   "Vakarų Azerbaidžano provincija",
+   "Zendžano provincija",
+   "Čeharmehalio ir Bachtiarijos provincija",
+   "Šiaurės Chorasano provincija"
+  ],
+  "lv": [
+   "Alborzas ostāns",
+   "Ardabīla",
+   "Austrumazerbaidžāna",
+   "Būšehra",
+   "Dienvidhorasāna",
+   "Fārsa",
+   "Golestāna",
+   "Gīlāna",
+   "Hamadāna",
+   "Hormozgāna",
+   "Hūzestāna",
+   "Isfahānas ostāns",
+   "Jezda",
+   "Kazvīna",
+   "Kermāna",
+   "Kermānšāha",
+   "Kohkīlūje un Būjerahmada",
+   "Kuma",
+   "Kurdistāna",
+   "Luristāna",
+   "Markazī",
+   "Māzenderāna",
+   "Rezāvi Horasāna",
+   "Rietumazerbaidžāna",
+   "Semnāna",
+   "Sīstāna un Beludžistāna",
+   "Teherāna",
+   "Zandžāna",
+   "Ziemeļhorasāna",
+   "Čahārmahāla un Bahtijārī",
+   "Īlāma"
+  ],
+  "mg": [
+   "Faritanin' i Alborz",
+   "Faritanin' i Ardabil",
+   "Faritanin' i Azerbaijan-e-Gharbi",
+   "Faritanin' i Azerbaijan-e-Sharghi",
+   "Faritanin' i Bushehr",
+   "Faritanin' i Chaharmahal sy Bakhtiari",
+   "Faritanin' i Golestan",
+   "Faritanin' i Isfahan",
+   "Faritanin' i Kerman",
+   "Faritanin' i Kermanshah",
+   "Faritanin' i Khorasan-e-Jonubi",
+   "Faritanin' i Khorasan-e-Razavi",
+   "Faritanin' i Khorasan-e-Shomali",
+   "Faritanin' i Kohgiluyeh-sy-Buyer-Ahmad",
+   "Faritanin' i Kurdistan",
+   "Faritanin' i Lorestan",
+   "Faritanin' i Markazi",
+   "Faritanin' i Mazandaran",
+   "Faritanin' i Qazvin",
+   "Faritanin' i Qom",
+   "Faritanin' i Semnan",
+   "Faritanin' i Teheran",
+   "Faritanin' i Yazd",
+   "Farsa",
+   "Gilan",
+   "Hamadān",
+   "Hormozgan",
+   "Ilām",
+   "Khuzestan",
+   "Sistan-o-Baluchestan",
+   "Zanjān"
+  ],
+  "mi": [
+   "Alborz Porowini",
+   "Ardabil Porowini",
+   "Atepaihānia-ki-te-rawhiti Porowini",
+   "Atepaihānia-ki-te-uru Porowini",
+   "Bushehr Porowini",
+   "Chaharmahaal me Bakhtiari Porowini",
+   "Fars Porowini",
+   "Gilan Porowini",
+   "Hamadan Porowini",
+   "Hetānga me Paruhetānga Porowini",
+   "Hormozgan Porowini",
+   "Ilam Porowini",
+   "Isfahan Porowini",
+   "Kerman Porowini",
+   "Kermanshah Porowini",
+   "Khorasan-ki-te-raki Porowini",
+   "Khorasan-ki-te-tonga Porowini",
+   "Kohgiluyeh me Boyer-Ahmad Porowini",
+   "Koretānga Porowini",
+   "Kuhetānga Porowini",
+   "Kurutānga Porowini",
+   "Markazi Porowini",
+   "Mazandaran Porowini",
+   "Qazvin Porowini",
+   "Qom Porowini",
+   "Razavi Khorasan Porowini",
+   "Roretānga Porowini",
+   "Semnan Porowini",
+   "Tehran Porowini",
+   "Yazd Porowini",
+   "Zanjan Porowini"
+  ],
+  "mk": [
+   "Јазд",
+   "Јужен Корасан",
+   "Алборз",
+   "Ардабил",
+   "Бушер",
+   "Газвин",
+   "Гилан",
+   "Голестан",
+   "Занџан",
+   "Западен Азербејџан",
+   "Илам",
+   "Источен Азербејџан",
+   "Исфахан",
+   "Керман",
+   "Керманшах",
+   "Ком",
+   "Кохкилуех и Бујер Ахмад",
+   "Кузестан",
+   "Курдистан",
+   "Лорестан",
+   "Мазендеран",
+   "Маркази",
+   "Разави Корасан",
+   "Северен Корасан",
+   "Семнан",
+   "Систан и Балуџистан",
+   "Техеран",
+   "Фарс",
+   "Хамадан",
+   "Хормозган",
+   "Чахар Махал и Бахтијари"
+  ],
+  "ml": [
+   "അർദാബിൽ പ്രവിശ്യ",
+   "ഇലാം പ്രവിശ്യ",
+   "ഇസ്ഫഹാൻ പ്രവിശ്യ",
+   "കിഴക്കൻ അസർബെയ്ജാൻ പ്രവിശ്യ",
+   "കുർദിസ്ഥാൻ പ്രവിശ്യ",
+   "കെർമാൻ പ്രവിശ്യ",
+   "കെർമാൻഷാ പ്രവിശ്യ",
+   "ഖാസ്വിൻ പ്രവിശ്യ",
+   "ഖുസെസ്ഥാൻ പ്രവിശ്യ",
+   "ഖ്വോം പ്രവിശ്യ",
+   "ഗിലാൻ പ്രവിശ്യ",
+   "ഗോലെസ്താൻ പ്രവിശ്യ",
+   "ചാഹർമഹൽ, ബഖ്തിയാരി പ്രവിശ്യ",
+   "ടെഹ്‌റാൻ പ്രവിശ്യ",
+   "ദക്ഷിണ ഖൊറാസാൻ പ്രവിശ്യ",
+   "പശ്ചിമ അസർബൈജാൻ പ്രവിശ്യ",
+   "ഫാർസ് പ്രവിശ്യ",
+   "ബുഷെഹ്ർ പ്രവിശ്യ",
+   "മാസന്ദരാൻ പ്രവിശ്യ",
+   "യാസ്ദ് പ്രവിശ്യ",
+   "റസാവി ഖൊറാസാൻ പ്രവിശ്യ",
+   "വടക്കൻ ഖൊറാസാൻ പ്രവിശ്യ",
+   "സഞ്ജാൻ പ്രവിശ്യ",
+   "സിസ്റ്റാൻ, ബലൂചെസ്താൻ പ്രവിശ്യ",
+   "ഹമദാൻ പ്രവിശ്യ",
+   "ഹോർമോസ്ഗാൻ പ്രവിശ്യ"
+  ],
+  "mn": [
+   "Альборз муж",
+   "Ардебиль муж",
+   "Гилян муж",
+   "Керманшах муж",
+   "Эсфахан муж"
+  ],
+  "mr": [
+   "अर्दाबिल प्रांत",
+   "आल्बोर्ज प्रांत",
+   "इलाम प्रांत",
+   "इस्फहान प्रांत",
+   "उत्तर खोरासान प्रांत",
+   "कर्मान प्रांत",
+   "कर्मानशाह प्रांत",
+   "काझविन प्रांत",
+   "कुर्दिस्तान प्रांत",
+   "कोगिलुये व बोयेर-अहमद प्रांत",
+   "कोम प्रांत",
+   "खुजस्तान प्रांत",
+   "गिलान प्रांत",
+   "गोलेस्तान प्रांत",
+   "चहर्महल अँड बख्तीरी प्रांत",
+   "झंजान प्रांत",
+   "तेहरान प्रांत",
+   "दक्षिण खोरासान प्रांत",
+   "पश्चिम अझरबैजान प्रांत",
+   "पूर्व अझरबैजान प्रांत",
+   "फार्स प्रांत",
+   "बुशहर प्रांत",
+   "मर्काझी प्रांत",
+   "माझांदारान प्रांत",
+   "याज प्रांत",
+   "रझावी खोरासान प्रांत",
+   "लोरेस्टाइन प्रांत",
+   "सिस्तान व बलुचिस्तान प्रांत",
+   "सेमनान प्रांत",
+   "हमादान प्रांत",
+   "होर्मोज्गान प्रांत"
+  ],
+  "ms": [
+   "Alborz Province",
+   "Ardabil",
+   "Azarbaijan Barat",
+   "Azarbaijan Timur",
+   "Bushehr",
+   "Chaharmahal dan Bakhtiari",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamedan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khorasan Selatan",
+   "Khorasan Utara",
+   "Khuzestan",
+   "Kohkiluyeh dan Buyer Ahmad",
+   "Kurdistan",
+   "Lorestan",
+   "Markazi",
+   "Mazandaran",
+   "Qazvin",
+   "Qom",
+   "Razavi Khorasan",
+   "Sistan dan Baluchestan",
+   "Teheran",
+   "Wilayah Semnan",
+   "Yazd",
+   "Zanjan"
+  ],
+  "mt": [
+   "Provinċja ta' Kerman",
+   "Provinċja ta' Yazd",
+   "Provinċja ta' Zanjan"
+  ],
+  "nb": [
+   "Alborz",
+   "Ardabil",
+   "Bushehr",
+   "Chahar Mahaal og Bakhtiari",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Kermanshah",
+   "Kermān",
+   "Khuzestan",
+   "Kohkiluyeh og Buyer Ahmad",
+   "Kurdistan",
+   "Luristan",
+   "Markazi",
+   "Mazandaran",
+   "Nord-Khorasan",
+   "Qazvin",
+   "Qom",
+   "Razavi-Khorasan",
+   "Semnan",
+   "Sistan og Balutsjistan",
+   "Sør-Khorasan",
+   "Teheran",
+   "Vest-Aserbajdsjan",
+   "Yazd",
+   "Zanjan",
+   "Øst-Aserbajdsjan"
+  ],
+  "ne": [
+   "इस्फहान प्रदेश",
+   "हामादान क्षेत्र"
+  ],
+  "nl": [
+   "Alborz",
+   "Ardebil",
+   "Bushehr",
+   "Chahar Mahaal en Bakhtiari",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khuzestan",
+   "Kohgiluyeh en Boyer Ahmad",
+   "Kordestan",
+   "Lorestan",
+   "Markazi",
+   "Mazandaran",
+   "Noord-Khorasan",
+   "Oost-Azerbeidzjan",
+   "Qazvin",
+   "Qom",
+   "Razavi-Khorasan",
+   "Semnan",
+   "Sistan en Beloetsjistan",
+   "Teheran",
+   "West-Azerbeidzjan",
+   "Yazd",
+   "Zanjan",
+   "Zuid-Khorasan"
+  ],
+  "pa": [
+   "ਅਲਬੁਰਜ਼ ਸੂਬਾ",
+   "ਉੱਤਰੀ ਖ਼ੁਰਾਸਾਨ ਸੂਬਾ",
+   "ਕੁਰਦਿਸਤਾਨ ਸੂਬਾ",
+   "ਖੁਜਿਸਤਾਨ ਰਿਆਸਤ",
+   "ਜ਼ਨਜਾਨ ਸੂਬਾ",
+   "ਪੂਰਬੀ ਅਜ਼ਰਬਾਈਜਾਨ ਸੂਬਾ",
+   "ਫ਼ਾਰਸ ਸੂਬਾ",
+   "ਬੁਸ਼ਹਿਰ ਸੂਬਾ",
+   "ਮਰਕਜ਼ੀ ਸੂਬਾ",
+   "ਯਜ਼ਦ ਸੂਬਾ"
+  ],
+  "pl": [
+   "Alborz",
+   "Ardabil",
+   "Azerbejdżan Wschodni",
+   "Azerbejdżan Zachodni",
+   "Buszehr",
+   "Chorasan Południowy",
+   "Chorasan Północny",
+   "Chorasan-e Rezawi",
+   "Chuzestan",
+   "Czahar Mahal wa Bachtijari",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Jazd",
+   "Kazwin",
+   "Kerman",
+   "Kermanszah",
+   "Kohgiluje wa Bujerahmad",
+   "Kom",
+   "Kurdystan",
+   "Lorestan",
+   "Markazi",
+   "Mazandaran",
+   "Semnan",
+   "Sistan i Beludżystan",
+   "Teheran",
+   "Zandżan"
+  ],
+  "ps": [
+   "اردبيل ولايت",
+   "البرز ولايت",
+   "ايلام ولايت",
+   "بوشهر ولايت",
+   "تهران ولايت",
+   "خوراسان، شمالي",
+   "خوزستان",
+   "د اصفهان ولايت",
+   "د رضوي خراسان ولايت",
+   "د سهېلي خراسان ولايت",
+   "د سيستان او بلوچستان ولايت",
+   "د فارس ولايت",
+   "د قم ولايت",
+   "د کرمان ولايت",
+   "د یزد ولایت",
+   "زنجان ولايت",
+   "سمنان ولايت",
+   "قزوين ولايت",
+   "لرستان ولایت",
+   "مازندارن",
+   "مرکزي",
+   "مشرقي ازربايجان",
+   "مغربي ازربايجان",
+   "هرمزگان",
+   "همدان ولايت",
+   "چار محل و بختياري",
+   "کردستان ولايت",
+   "کرمانشاه ولايت",
+   "کهگلويه و بويراحمد",
+   "گلستان ولایت",
+   "گيلان"
+  ],
+  "pt": [
+   "Alborz",
+   "Azerbaijão Ocidental",
+   "Azerbaijão Oriental",
+   "Bushehr",
+   "Carmânia",
+   "Chahar Mahaal e Bakhtiari",
+   "Coração Razavi",
+   "Coração do Norte",
+   "Coração do Sul",
+   "Curdistão",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadã",
+   "Hormozgan",
+   "Ilam",
+   "Ispaão",
+   "Kerman",
+   "Kermanshah",
+   "Khuzistão",
+   "Kohkiluyeh e Buyer Ahmad",
+   "Lorestão",
+   "Markazi",
+   "Mazandaran",
+   "Província de Ardabil",
+   "Qazvin",
+   "Qom",
+   "Semnan",
+   "Sistan e Baluchistão",
+   "Teerã",
+   "Teerão",
+   "Yazd",
+   "Zanjan"
+  ],
+  "ro": [
+   "provincia Alborz",
+   "provincia Ardabil",
+   "provincia Azarbaidjanul de Est",
+   "provincia Azerbaidjanul de Vest",
+   "provincia Bushehr",
+   "provincia Chaharmahal și Bakhtiari",
+   "provincia Fars",
+   "provincia Gilan",
+   "provincia Golestan",
+   "provincia Hamadān",
+   "provincia Hormozgan",
+   "provincia Ilam",
+   "provincia Isfahan",
+   "provincia Kerman",
+   "provincia Kermanshah",
+   "provincia Khorasan de Nord",
+   "provincia Khorasan de Sud",
+   "provincia Khuzestan",
+   "provincia Kohgiluyeh și Boyer-Ahmad",
+   "provincia Kurdistan",
+   "provincia Lorestan",
+   "provincia Markazi",
+   "provincia Mazandaran",
+   "provincia Qazvīn",
+   "provincia Qom",
+   "provincia Razavi Khorasan",
+   "provincia Semnan",
+   "provincia Sistan-Baluchestan",
+   "provincia Tehran",
+   "provincia Yazd",
+   "provincia Zanjan"
+  ],
+  "ru": [
+   "Альборз",
+   "Ардебиль",
+   "Бушир",
+   "Восточный Азербайджан",
+   "Гилян",
+   "Голестан",
+   "Западный Азербайджан",
+   "Зенджан",
+   "Илам",
+   "Исфахан",
+   "Йезд",
+   "Казвин",
+   "Керман",
+   "Керманшах",
+   "Кохгилуйе и Бойерахмед",
+   "Кум",
+   "Курдистан",
+   "Лурестан",
+   "Мазендеран",
+   "Северный Хорасан",
+   "Семнан",
+   "Систан и Белуджистан",
+   "Тегеран",
+   "Фарс",
+   "Хамадан",
+   "Хорасан-Резави",
+   "Хормозган",
+   "Хузестан",
+   "Центральный остан",
+   "Чехармехаль и Бахтиария",
+   "Южный Хорасан"
+  ],
+  "sd": [
+   "اصفھان صوبو",
+   "تهران صوبو",
+   "رضاوي خراسان صوبو",
+   "سيستان ۽ بلوچستان صوبو",
+   "فارس صوبو",
+   "هرمزگان صوبو"
+  ],
+  "si": [
+   "අර්ඩබිල් පළාත",
+   "අල්බොරෝස් පළාත",
+   "ඉස්ෆහන් පළාත",
+   "උතුරු කොරසාන් පළාත",
+   "කර්මන් පළාත",
+   "කර්මන්ශා පළාත",
+   "කස්වින් පළාත",
+   "කුර්දිස්තාන් පළාත",
+   "කුසේස්තාන් පළාත",
+   "කොගිලුයේ සහ බෝයෙර්-අහමඩ් පළාත",
+   "කොම් පළාත",
+   "ගිලන් පළාත",
+   "ගොලේස්තාන් පළාත",
+   "චහර්මහල් සහ බක්ටියරි පළාත",
+   "ටෙහ්රාන් පළාත",
+   "දකුණු කොරසාන් පළාත",
+   "නැගෙනහිර අසේර්බජාන් පළාත",
+   "බටහිර අසර්බජාන් පළාත",
+   "මර්කාසි පළාත",
+   "මසන්ඩරන් පළාත",
+   "රසවි කොරසන් පළාත",
+   "ලොරෙස්ටන් පළාත",
+   "සිස්ටන් සහ බලුචෙස්ටාන්",
+   "හමඩන් පළාත",
+   "ෆාර්ස් පළාත"
+  ],
+  "sk": [
+   "Teherán",
+   "provincia Isfahán"
+  ],
+  "sl": [
+   "Hormozgan",
+   "Južni Korasan",
+   "Kurdistan",
+   "Mazandaran",
+   "Provinca Alborz",
+   "Provinca Ardabil",
+   "Provinca Bušer",
+   "Provinca Fars",
+   "Provinca Gilan",
+   "Provinca Golestan",
+   "Provinca Gom",
+   "Provinca Hamadan",
+   "Provinca Ilam",
+   "Provinca Isfahan",
+   "Provinca Jazd",
+   "Provinca Kazvin",
+   "Provinca Kerman",
+   "Provinca Kermanaš",
+   "Provinca Kuhgiluje in Bojer Ahmad",
+   "Provinca Kuzistan",
+   "Provinca Lorestan",
+   "Provinca Markazi",
+   "Provinca Semnan",
+   "Provinca Teheran",
+   "Provinca Zandžan",
+   "Provinca Čahar Mahal in Bahtijari",
+   "Razavi Korasan",
+   "Severni Korasan",
+   "Sistan in Beludžistan",
+   "Vzhodni Azerbajdžan",
+   "Zahodni Azerbajdžan"
+  ],
+  "sq": [
+   "Horasani Jugor",
+   "Kohgiluje dhe Bojer-Ahmad",
+   "Provinca e Mazandaranit",
+   "Razavi Horasan"
+  ],
+  "sr": [
+   "Курдистан",
+   "Покрајина Јазд",
+   "Покрајина Јужни Корасан",
+   "Покрајина Алборз",
+   "Покрајина Ардабил",
+   "Покрајина Бушер",
+   "Покрајина Гилан",
+   "Покрајина Голестан",
+   "Покрајина Занџан",
+   "Покрајина Западни Азербејџан",
+   "Покрајина Илам",
+   "Покрајина Источни Азербејџан",
+   "Покрајина Исфахан",
+   "Покрајина Казвин",
+   "Покрајина Керман",
+   "Покрајина Керманшах",
+   "Покрајина Ком",
+   "Покрајина Кохкилујех и Бујер Ахмад",
+   "Покрајина Лорестан",
+   "Покрајина Мазандаран",
+   "Покрајина Маркази",
+   "Покрајина Разави Корасан",
+   "Покрајина Северни Корасан",
+   "Покрајина Семнан",
+   "Покрајина Систан и Белуџистан",
+   "Покрајина Техеран",
+   "Покрајина Фарс",
+   "Покрајина Хамадан",
+   "Покрајина Хормозган",
+   "Покрајина Хузестан",
+   "Покрајина Чахар Махал и Бактијари"
+  ],
+  "sv": [
+   "Alborz",
+   "Ardabil",
+   "Bushehr",
+   "Chahar Mahal och Bakhtiari",
+   "Esfahan",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Kerman",
+   "Kermanshah",
+   "Khuzestan",
+   "Kohgiluyeh och Buyer Ahmad",
+   "Kurdistan",
+   "Lorestan",
+   "Markazi",
+   "Mazandaran",
+   "Nordkhorasan",
+   "Qazvin",
+   "Qom",
+   "Razavikhorasan",
+   "Semnan",
+   "Sistan och Baluchistan",
+   "Sydkhorasan",
+   "Teheran",
+   "Västazarbaijan",
+   "Yazd",
+   "Zanjan",
+   "Östazarbaijan"
+  ],
+  "sw": [
+   "Mkoa wa Hormozgan",
+   "Mkoa wa Sistan na Baluchistan"
+  ],
+  "ta": [
+   "அமாதான் மாகாணம்",
+   "அர்டாபில் மாகாணம்",
+   "அல்போன்ஸ் மாகாணம்",
+   "இசுபான் மாகாணம்",
+   "இலாம் மாகாணம்",
+   "கஸ்வின் மாகாணம்",
+   "கிளன் மாகாணம்",
+   "கிழக்கு அஜர்பைஜான் மாகாணம்",
+   "குர்டிஸ்டான் மாகாணம்",
+   "கெர்மன் மாகாணம்",
+   "கெர்மன்ஷாஹ் மாகாணம்",
+   "கொம் மாகாணம்",
+   "கோகிலுயே, போயர்-அகமது மாகாணம்",
+   "கோலெஸ்டன் மாகாணம்",
+   "க்ஹுஸிஸ்டன் மாகாணம்",
+   "சஞ்சன் மாகாணம்",
+   "சஹ்ரமஹால் அண்ட் பாக்ஹ்டிரி மாகாணம்",
+   "சிச்தான் மற்றும் பலுசிஸ்த்தான் மாகாணம்",
+   "செம்னன் மாகாணம்",
+   "தெற்கு கஹோரசன் மாகாணம்",
+   "தெஹ்ரான் மாகாணம்",
+   "பார்ஸ் மாகாணம்",
+   "புஷெர் மாகாணம்",
+   "மாசாந்தரான் மாகாணம்",
+   "மார்கசி மாகாணம்",
+   "மேற்கு அசார்பைஜான் மாகாணம்",
+   "யாசுது மாகாணம்",
+   "ராசாவி க்ஹோரசன் மாகாணம்",
+   "லொரெஸ்டன் மாகாணம்",
+   "வடக்கு க்ஹோரசன் மாகாணம்",
+   "ஹொர்மொஸ்கான் மாகாணம்"
+  ],
+  "te": [
+   "అర్డాబిల్ ప్రావిన్స్",
+   "ఆల్బోర్జ్ ప్రావిన్స్",
+   "ఇస్ఫహాన్ ప్రావిన్స్",
+   "ఉత్తర ఖోరసాన్ ప్రావిన్స్",
+   "కుర్దిస్తాన్ ప్రావిన్స్",
+   "కెర్మన్ ప్రావిన్స్",
+   "కోహ్‌గులియే మరియు బోయర్-అహ్మద్ ప్రావిన్స్",
+   "ఖాజ్విన్ ప్రావిన్స్",
+   "ఖుజెస్తాన్ ప్రావిన్స్",
+   "ఖోమ్ ప్రావిన్స్",
+   "గిలాన్ ప్రావిన్స్",
+   "గోలిస్తాన్ ప్రావిన్స్",
+   "చాహర్మహల్ మరియు బఖ్తియారి ప్రావిన్స్",
+   "టెహ్రాన్ ప్రావిన్స్",
+   "తూర్పు అజర్ బైజాన్ ప్రావిన్స్",
+   "దక్షిణ ఖోరాసాన్ ప్రావిన్స్",
+   "పశ్చిమ అజర్‌బైజాన్ ప్రావిన్స్",
+   "ఫార్స్ ప్రావిన్స్",
+   "మజందరన్ ప్రావిన్స్",
+   "మార్కాజీ ప్రావిన్స్",
+   "రాజావి కోరోసన్ ప్రావిన్స్",
+   "లాయల్టీ దీవుల ప్రావిన్స్",
+   "లోరెస్టాన్ ప్రావిన్స్",
+   "సిస్టాన్ మరియు బలూచిస్తాన్",
+   "హమదన్ ప్రావిన్స్"
+  ],
+  "tg": [
+   "Устони Албурз",
+   "Устони Ардабел",
+   "Устони Бушеҳр",
+   "Устони Гелон",
+   "Устони Гулистон",
+   "Устони Занҷон",
+   "Устони Исфаҳон",
+   "Устони Кирмон",
+   "Устони Кирмоншоҳ",
+   "Устони Курдистон",
+   "Устони Куҳгилӯя ва Буйир Аҳмад",
+   "Устони Луристон",
+   "Устони Марказӣ",
+   "Устони Мозандарон",
+   "Устони Озарбойчони ғарбӣ",
+   "Устони Озарбойҷони шарқӣ",
+   "Устони Сестону Балӯчистон",
+   "Устони Симнон",
+   "Устони Теҳрон",
+   "Устони Хуросони шимолӣ",
+   "Устони Хуросони ҷанубӣ",
+   "Устони Хӯзистон",
+   "Устони Чаҳормаҳолу Бахтиёрӣ",
+   "Устони Элом",
+   "Устони Язд",
+   "Устони Қазвин",
+   "Устони Қум",
+   "Устони Ҳамадон",
+   "Устони Ҳурмузгон",
+   "устони Форс",
+   "устони Хуросони Разавӣ"
+  ],
+  "th": [
+   "จังหวัดกีลอน",
+   "จังหวัดฆูเซสถาน",
+   "จังหวัดซีสถานและบาโลชิสถาน",
+   "จังหวัดบูเชฮร์",
+   "จังหวัดฟอร์ส",
+   "จังหวัดมอแซนแดรอน",
+   "จังหวัดอาเซอร์ไบจานตะวันตก",
+   "จังหวัดอาเซอร์ไบจานตะวันออก",
+   "จังหวัดอีลอม",
+   "จังหวัดเคร์มอน",
+   "จังหวัดเคร์มอนชอฮ์",
+   "จังหวัดเคอร์ดิสถาน",
+   "จังหวัดเซมนอน",
+   "จังหวัดเตหะราน",
+   "จังหวัดเอสแฟฮอน",
+   "จังหวัดแกซวีน",
+   "จังหวัดแชฮอร์แมฮอลและแบฆทียอรี",
+   "จังหวัดแซนจอน",
+   "จังหวัดแมร์แคซี",
+   "จังหวัดแยซด์",
+   "จังหวัดแอร์แดบีล",
+   "จังหวัดแอลโบร์ซ",
+   "จังหวัดแฮแมดอน",
+   "จังหวัดโกม",
+   "จังหวัดโกเลสถาน",
+   "จังหวัดโคฮ์กีรูแยและบูเยแรฮ์แมด",
+   "จังหวัดโฆรอซอนเหนือ",
+   "จังหวัดโฆรอซอนใต้",
+   "จังหวัดโฆรอซอเนแรแซวี",
+   "จังหวัดโลเรสถาน",
+   "จังหวัดโฮร์โมซกอน"
+  ],
+  "tk": [
+   "Gülistan Welaýaty",
+   "Günbatar Azerbaýjan",
+   "Gündogar Azerbaýjan Welaýaty"
+  ],
+  "tl": [
+   "Fārs",
+   "Golestān",
+   "Hamadān",
+   "Kanlurang Aserbayan",
+   "Lalawigan ng Ardabil",
+   "Lalawigan ng Bushehr",
+   "Lalawigan ng Esfahān",
+   "Lalawigan ng Ilām",
+   "Lalawigan ng Kermān",
+   "Lalawigan ng Kermānshāh",
+   "Lalawigan ng Qazvin",
+   "Lalawigan ng Qom",
+   "Lalawigan ng Semnān",
+   "Lalawigan ng Tehrān",
+   "Lalawigan ng Yazd",
+   "Lalawigan ng Zanjān",
+   "Silangang Aserbayan"
+  ],
+  "tr": [
+   "Batı Azerbaycan Eyaleti",
+   "Buşehr Eyaleti",
+   "Doğu Azerbaycan Eyaleti",
+   "Elburz Eyaleti",
+   "Erdebil Eyaleti",
+   "Fars",
+   "Gilan",
+   "Gülistan Eyaleti",
+   "Güney Horasan Eyaleti",
+   "Hemedan Eyaleti",
+   "Huzistan",
+   "Hürmüzgan",
+   "Kazvin Eyaleti",
+   "Kirman Eyaleti",
+   "Kirmanşah Eyaleti",
+   "Kohgiluye ve Buyer Ahmed Eyaleti",
+   "Kum Eyaleti",
+   "Kuzey Horasan Eyaleti",
+   "Kürdistan Eyaleti",
+   "Luristan",
+   "Mazenderan Eyaleti",
+   "Merkezi",
+   "Rezevi Horasan Eyaleti",
+   "Simnan Eyaleti",
+   "Sistan ve Belucistan Eyaleti",
+   "Tahran Eyaleti",
+   "Yezd Eyaleti",
+   "Zencan Eyaleti",
+   "Çaharmahal ve Bahtiyari Eyaleti",
+   "İlam Eyaleti",
+   "İsfahan Eyaleti"
+  ],
+  "tt": [
+   "Бушеһр (устан)",
+   "Гилан",
+   "Гөлстан",
+   "Зәнҗан (устан)",
+   "Илам (устан)",
+   "Исфәһан (устан)",
+   "Йәзд (устан)",
+   "Казвин (устан)",
+   "Кирман (устан)",
+   "Кирманшаһ (устан)",
+   "Ком (устан)",
+   "Күһгилуя һәм Боер-Әхмәт",
+   "Көнбатыш Азәрбайҗан",
+   "Көнчыгыш Азәрбайҗан",
+   "Көньяк Хөрәсән",
+   "Көрдстан (устан)",
+   "Лурстан",
+   "Мазандаран",
+   "Мәркәзи",
+   "Рәзави-Хөрәсән",
+   "Симнан (устан)",
+   "Систан һәм Бәлуҗстан",
+   "Тәһран (устан)",
+   "Төньяк Хөрәсән",
+   "Фарс (устан)",
+   "Хузистан",
+   "Чәһармәхал вә Бәхтияри",
+   "Һәмәдан (устан)",
+   "Һөрмезган",
+   "Әлбурз",
+   "Әрдәбил (устан)"
+  ],
+  "ug": [
+   "ئىلام ۋىلايىتى",
+   "ئېسفەھان ۋىلايىتى",
+   "ئەردەبىل ۋىلايىتى",
+   "ئەلبورز ۋىلايىتى",
+   "بۇشەھر ۋىلايىتى",
+   "تېھران ۋىلايىتى",
+   "فارس ۋىلايىتى",
+   "گىلان ئۆلكىسى",
+   "ھورمۇزگان ئۆلكىسى"
+  ],
+  "uk": [
+   "Єзд",
+   "Ілам",
+   "Ісфахан",
+   "Альборз",
+   "Ардебіль",
+   "Бушир",
+   "Голестан",
+   "Гілян",
+   "Західний Азербайджан",
+   "Зенджан",
+   "Казвін",
+   "Керман",
+   "Керманшах",
+   "Кохгілує і Бойєрахмед",
+   "Кум",
+   "Курдистан",
+   "Лурестан",
+   "Мазендеран",
+   "Меркезі",
+   "Південний Хорасан",
+   "Північний Хорасан",
+   "Семнан",
+   "Систан і Белуджистан",
+   "Східний Азербайджан",
+   "Тегеран",
+   "Фарс",
+   "Хамадан",
+   "Хорасан-Резаві",
+   "Хормозган",
+   "Хузестан",
+   "Чехармехаль і Бахтиарія"
+  ],
+  "ur": [
+   "صوبہ آذربائیجان شرقی",
+   "صوبہ آذربائیجان غربی",
+   "صوبہ اردبیل",
+   "صوبہ اصفہان",
+   "صوبہ البرز",
+   "صوبہ ایلام",
+   "صوبہ بوشهر",
+   "صوبہ تہران",
+   "صوبہ جیلان",
+   "صوبہ خراسان جنوبی",
+   "صوبہ خراسان رضوی",
+   "صوبہ خراسان شمالی",
+   "صوبہ خوزستان",
+   "صوبہ زنجان",
+   "صوبہ سمنان",
+   "صوبہ سیستان و بلوچستان",
+   "صوبہ فارس",
+   "صوبہ قزوین",
+   "صوبہ قم",
+   "صوبہ لرستان",
+   "صوبہ مازندران",
+   "صوبہ چہارمحال و بختیاری",
+   "صوبہ کردستان",
+   "صوبہ کرمان",
+   "صوبہ کرمانشاہ",
+   "صوبہ کہگیلویہ و بویراحمد",
+   "صوبہ گلستان",
+   "صوبہ ہرمزگان",
+   "صوبہ ہمدان",
+   "مرکزی",
+   "یزد علاقہ"
+  ],
+  "uz": [
+   "Alburz ustoni",
+   "Ardabil ustoni",
+   "Bushahr ustoni",
+   "Chahormahol va Baxtiyoriy ustoni",
+   "Fors",
+   "Gilon",
+   "Guliston ustoni",
+   "Gʻarbiy Ozarbayjon ustoni",
+   "Hamadon ustoni",
+   "Hurmuzgon ustoni",
+   "Ilom ustoni",
+   "Isfahon viloyati",
+   "Janubiy Xuroson ustoni",
+   "Kirmon viloyati",
+   "Kirmonshoh viloyati",
+   "Koʻhgiluya va Buyir-Ahmad ustoni",
+   "Kurdiston ustoni",
+   "Luriston",
+   "Markaziy ustoni",
+   "Mozandaron",
+   "Qazvin province",
+   "Qum ustoni",
+   "Razaviy Xuroson ustoni",
+   "Sharqiy Ozarbayjon ustoni",
+   "Shimoliy Xuroson ustoni",
+   "Simnon ustoni",
+   "Siston va Balujiston ustoni",
+   "Tehron ustoni",
+   "Xuziston ustoni",
+   "Yazd viloyati",
+   "Zanjon ustoni"
+  ],
+  "vi": [
+   "Ardabil",
+   "Bushehr",
+   "Chaharmahal và Bakhtiari",
+   "Fars",
+   "Gilan",
+   "Golestan",
+   "Hamadan",
+   "Hormozgan",
+   "Ilam",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khuzestan",
+   "Kurdistan",
+   "Lorestan",
+   "Markazi",
+   "Mazandaran",
+   "Qazvin",
+   "Qom",
+   "Razavi Khorasan",
+   "Semnan",
+   "Tehran",
+   "Tây Azerbaijan",
+   "Tỉnh Alborz",
+   "Tỉnh Bắc Khorasan",
+   "Tỉnh Kohgiluyeh và Boyer-Ahmad",
+   "Tỉnh Nam Khorasan",
+   "Tỉnh Sistan và Baluchestan",
+   "Yazd",
+   "Zanjan",
+   "Đông Azarbaijan"
+  ],
+  "zh": [
+   "东阿塞拜疆省",
+   "中央省",
+   "亚兹德省",
+   "亞茲德省",
+   "伊拉姆省",
+   "伊斯法罕省",
+   "克尔曼沙阿省",
+   "克尔曼省",
+   "克爾曼沙阿省",
+   "克爾曼省",
+   "加兹温省",
+   "加茲溫省",
+   "北呼罗珊省",
+   "北呼羅珊省",
+   "南呼罗珊省",
+   "南呼羅珊省",
+   "厄尔布尔士省",
+   "厄爾布爾士省",
+   "吉兰省",
+   "吉蘭省",
+   "哈馬丹省",
+   "哈马丹省",
+   "塞姆南省",
+   "布什尔省",
+   "布什爾省",
+   "库姆省",
+   "库尔德斯坦省",
+   "庫姆省",
+   "庫爾德斯坦省",
+   "德黑兰省",
+   "德黑蘭省",
+   "恰哈馬哈勒－巴赫蒂亞里省",
+   "恰哈马哈勒－巴赫蒂亚里省",
+   "戈勒斯坦省",
+   "東阿塞拜疆省",
+   "法尔斯省",
+   "法爾斯省",
+   "洛雷斯坦省",
+   "礼萨呼罗珊省",
+   "科吉卢耶-博韦艾哈迈德省",
+   "科吉盧耶-博韋艾哈邁德省",
+   "胡齊斯坦省",
+   "胡齐斯坦省",
+   "西亞塞拜然省",
+   "西阿塞拜疆省",
+   "贊詹省",
+   "赞詹省",
+   "錫斯坦和俾路支斯坦省",
+   "锡斯坦和俾路支斯坦省",
+   "阿尔达比勒省",
+   "阿爾達比勒省",
+   "霍尔木兹甘省",
+   "霍爾木茲甘省",
+   "馬贊德蘭省",
+   "马赞德兰省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Ahvaz",
+   "Bandar Abbas",
+   "Isfahan",
+   "Nishapur",
+   "Teheran"
+  ],
+  "am": [
+   "ቴህራን",
+   "ኤስፈሃን"
+  ],
+  "ar": [
+   "آمل",
+   "أراك",
+   "أرومية",
+   "أصفهان",
+   "إسلام شهر",
+   "الأهواز",
+   "انديمشك",
+   "بابل",
+   "بروجرد",
+   "بندر عباس",
+   "جرجان",
+   "خرم آباد",
+   "خميني شهر",
+   "دزفول",
+   "رشت",
+   "زاهدان",
+   "زنجان",
+   "ساري",
+   "سبزوار",
+   "سنندج",
+   "طهران",
+   "قزوين",
+   "كاشان",
+   "كرمان",
+   "كرمانشاه",
+   "مدينة الري",
+   "نجف آباد",
+   "نيسابور",
+   "همدان",
+   "يزد"
+  ],
+  "az": [
+   "Amul",
+   "Babül",
+   "Bürucərd",
+   "Bəndər Abbas",
+   "Dezful",
+   "Həmədan",
+   "Kaşan",
+   "Kirman",
+   "Kirmanşah",
+   "Nişapur",
+   "Nəcəfabad",
+   "Qorqan",
+   "Qəzvin",
+   "Rey",
+   "Rəşt",
+   "Sari",
+   "Səbzivar",
+   "Sənəndəc",
+   "Tehran",
+   "Urmiya",
+   "Xomeynişəhr",
+   "Xürrəmabad",
+   "Yəzd",
+   "Zahidan",
+   "Zəncan",
+   "İsfahan",
+   "İslamşəhr",
+   "Əhvaz",
+   "Əndimeşk",
+   "Ərak"
+  ],
+  "be": [
+   "Ісфахан",
+   "Ахваз",
+   "Бендэр-Абас",
+   "Гарган",
+   "Дызфуль",
+   "Езд",
+   "Захедан",
+   "Зенджан",
+   "Казвін",
+   "Кашан",
+   "Керман",
+   "Керманшах",
+   "Неджэфабад",
+   "Нішапур",
+   "Рэй",
+   "Рэшт",
+   "Сары",
+   "Сенендэдж",
+   "Тэгеран",
+   "Урмія",
+   "Хамадан",
+   "Харэмабад",
+   "Эндымешк",
+   "Эрак"
+  ],
+  "bg": [
+   "Амол",
+   "Андимешк",
+   "Арак",
+   "Ахваз",
+   "Бабол",
+   "Бандар Абас",
+   "Боруджерд",
+   "Горган",
+   "Дезфул",
+   "Занджан",
+   "Захедан",
+   "Исфахан",
+   "Казвин",
+   "Кашан",
+   "Керман",
+   "Керманшах",
+   "Нишапур",
+   "Рей",
+   "Рещ",
+   "Сабзевар",
+   "Сари",
+   "Сенендедж",
+   "Техеран",
+   "Урмия",
+   "Хамадан",
+   "Хорамабад",
+   "Язд"
+  ],
+  "bn": [
+   "আহবাজ",
+   "ইয়াদ",
+   "ইসফাহান",
+   "উর্মিয়া",
+   "কেমান",
+   "কেরমানশাহ",
+   "কোয়াযভিন",
+   "খোররামাবাদ",
+   "গরগ্যান",
+   "জহেদন",
+   "জানঝান",
+   "তেহরান",
+   "নিশাপুর",
+   "বন্দর আব্বাস",
+   "রাস্ট",
+   "রেই",
+   "সানানডাজ",
+   "সাবজেবা",
+   "সারি",
+   "হামাদান"
+  ],
+  "bo": [
+   "ཏེ་ཧི་རན​།",
+   "ཨཱ་ཝཛ།"
+  ],
+  "bs": [
+   "Isfahan",
+   "Teheran"
+  ],
+  "ca": [
+   "Ahwaz",
+   "Amol",
+   "Arak",
+   "Babul",
+   "Bandar Abbas",
+   "Barudjird",
+   "Dezful",
+   "Esfahan",
+   "Gorgan",
+   "Hamadan",
+   "Kaixan",
+   "Kerman",
+   "Kermansah",
+   "Khurramabad",
+   "Najafabad",
+   "Nixapur",
+   "Qazvín",
+   "Raixt",
+   "Rayy",
+   "Sabzevar",
+   "Sari",
+   "Sine",
+   "Teheran",
+   "Urmia",
+   "Yezd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "ckb": [
+   "ئامۆل",
+   "ئیسلامشەھر",
+   "ئەراک",
+   "ئەسفەھان",
+   "ئەندیمشک",
+   "ئەھواز",
+   "بابۆل",
+   "بەندەر عەباس",
+   "تاران",
+   "خومەینی شەھر",
+   "خوڕەماوە",
+   "دژپێڵ",
+   "زاھیدان",
+   "زەنگان",
+   "ساری",
+   "سنە",
+   "سەبزەوار",
+   "قەزوین",
+   "نەجەف ئاباد",
+   "نەیشابوور",
+   "ورمێ",
+   "ورووگڕ",
+   "ڕەشت",
+   "ڕەی",
+   "کاشان",
+   "کرماشان",
+   "کرمان",
+   "گورگان",
+   "ھەمەدان",
+   "یەزد"
+  ],
+  "cs": [
+   "Ahváz",
+   "Amol",
+   "Arák",
+   "Bandar Abbás",
+   "Borúdžerd",
+   "Bábol",
+   "Chomejníšahr",
+   "Chorramábád",
+   "Dezfúl",
+   "Gorgán",
+   "Hamadán",
+   "Isfahán",
+   "Jazd",
+   "Kazvín",
+   "Kermán",
+   "Kermánšáh",
+   "Kášán",
+   "Níšápúr",
+   "Orumíje",
+   "Rašt",
+   "Sanandadž",
+   "Sárí",
+   "Teherán",
+   "Zandžán",
+   "Záhedán"
+  ],
+  "cy": [
+   "Arak",
+   "Hamadan",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Sanandaj",
+   "Sari",
+   "Tehran",
+   "Yazd"
+  ],
+  "da": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamedan",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khorramabad",
+   "Najafabad",
+   "Neyshabur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "de": [
+   "Ahvaz",
+   "Amol",
+   "Andimeschk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borudscherd",
+   "Chomeinischahr",
+   "Chorramabad",
+   "Dezful",
+   "Eslamschahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kaschan",
+   "Kerman",
+   "Kermanschah",
+   "Najafabad",
+   "Nischapur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabsevar",
+   "Sanandadsch",
+   "Sāri",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zandschan"
+  ],
+  "el": [
+   "Αμόλ",
+   "Αχβάζ",
+   "Γιαζντ",
+   "Γκοργκάν",
+   "Εσλαμσάχρ",
+   "Ζανάν",
+   "Ζαχεντάν",
+   "Ισφαχάν",
+   "Καζβίν",
+   "Κασάν",
+   "Κερμάν",
+   "Κερμανσάχ",
+   "Μπαμπόλ",
+   "Μπαντάρ Αμπάς",
+   "Νισαπούρ",
+   "Ούρμια",
+   "Ράστ",
+   "Ρέυ",
+   "Σάρι",
+   "Σαμπζεβάρ",
+   "Σαναντάτζ",
+   "Τεχεράνη",
+   "Χαμαντάν",
+   "Χοραμαμπάντ"
+  ],
+  "en": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeyni Shahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Tehran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "eo": [
+   "Ahvazo",
+   "Amol",
+   "Andimeŝk",
+   "Arako",
+   "Babol",
+   "Bandarabaso",
+   "Borunĝuko",
+   "Dezful",
+   "Gurgan",
+   "Hamadano",
+   "Isfahano",
+   "Islamŝahr",
+   "Jazdo",
+   "Kazvin",
+   "Kaŝano",
+   "Kermano",
+   "Kermanŝaho",
+   "Naĝafabad",
+   "Nejŝaburo",
+   "Raŝto",
+   "Sabzevar",
+   "Sanandaĝo",
+   "Sario",
+   "Teherano",
+   "Urmia",
+   "Zahedano",
+   "Zanĝan",
+   "Ĥomejniŝahr",
+   "Ĥoramabado",
+   "Ŝahr-e Rej"
+  ],
+  "es": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Bandar Abbas",
+   "Boruyerd",
+   "Dezful",
+   "Gorgán",
+   "Hamadán",
+   "Isfahán",
+   "Islamshahr",
+   "Jorramabad",
+   "Kashan",
+   "Kermanshah",
+   "Kermán",
+   "Khomeini Shahr",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Rayy",
+   "Sabzevar",
+   "Sanandaj",
+   "Sarí",
+   "Teherán",
+   "Urmía",
+   "Yazd",
+   "Zahedán",
+   "Zanjan"
+  ],
+  "et": [
+   "Ahvāz",
+   "Amol",
+   "Eşfahān",
+   "Gorgān",
+   "Neyshābūr",
+   "Qazvīn",
+   "Sārī",
+   "Teheran",
+   "Urmia",
+   "Yazd"
+  ],
+  "eu": [
+   "Ahwaz",
+   "Amol",
+   "Arak",
+   "Bandar Abbas",
+   "Eslamxahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kerman",
+   "Kermanxah",
+   "Khorramabad",
+   "Najafabad",
+   "Nixapur",
+   "Qazvin",
+   "Raxt",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "fa": [
+   "آمل",
+   "اراک",
+   "ارومیه",
+   "اسلام‌شهر",
+   "اصفهان",
+   "اندیمشک",
+   "اهواز",
+   "بابل",
+   "بروجرد",
+   "بندرعباس",
+   "تهران",
+   "خرم‌آباد",
+   "خمینی‌شهر",
+   "دزفول",
+   "رشت",
+   "زاهدان",
+   "زنجان",
+   "ساری",
+   "سبزوار",
+   "سنندج",
+   "شهر ری",
+   "قزوین",
+   "نجف‌آباد",
+   "نیشابور",
+   "همدان",
+   "کاشان",
+   "کرمان",
+   "کرمانشاه",
+   "گرگان",
+   "یزد"
+  ],
+  "fi": [
+   "Ahvāz",
+   "Amol",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Eṣfahān",
+   "Gorgān",
+   "Hamedan",
+   "Kashan",
+   "Kerman",
+   "Kermānšāh",
+   "Khomeynishahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nešabur",
+   "Qazvin",
+   "Ray",
+   "Rašt",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "fo": [
+   "Teheran"
+  ],
+  "fr": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Boroudjerd",
+   "Dezfoul",
+   "Eslamchahr",
+   "Gorgan",
+   "Hamadan",
+   "Ispahan",
+   "Kachan",
+   "Kerman",
+   "Kermanchah",
+   "Khomeynishahr",
+   "Khorramabad",
+   "Nadjafabad",
+   "Nishapur",
+   "Ourmia",
+   "Qazvin",
+   "Racht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Téhéran",
+   "Yazd",
+   "Zandjan",
+   "Zâhedân"
+  ],
+  "ga": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeyni Shahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Tehran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "gl": [
+   "Ahvaz",
+   "Arak - ساوه",
+   "Bandar Abbas - بندر عباس",
+   "Corramabade",
+   "Gorgan",
+   "Hamadán",
+   "Isfahán",
+   "Ray",
+   "Sari",
+   "Teherán",
+   "Urmia",
+   "Yazd"
+  ],
+  "gn": [
+   "Teerã"
+  ],
+  "gu": [
+   "ઇસ્ફહાન",
+   "ઉર્મિયા",
+   "કાઝવિન",
+   "કેરમેનશાહ",
+   "કેર્માન",
+   "ખોરામાબાદ",
+   "ગોર્ગન",
+   "ઝાંજન",
+   "ઝાહેદન",
+   "તેહરાન",
+   "યાઝ્ડ",
+   "રશ્ત",
+   "સાનંદજ",
+   "સારી",
+   "સેબઝેવાર",
+   "હમાદાન"
+  ],
+  "ha": [
+   "Ahvaz",
+   "Isfahan",
+   "Tehran"
+  ],
+  "he": [
+   "אהוואז",
+   "אורמיה",
+   "אמול",
+   "אנדימשק",
+   "אסלאמשהר",
+   "אספהאן",
+   "אראכ",
+   "באבול",
+   "בורוג'רד",
+   "בנדר עבאס",
+   "גורגאן",
+   "דזפול",
+   "המדאן",
+   "זאהדאן",
+   "זנג'אן",
+   "ח'ומיינישהר",
+   "ח'ורמאבאד",
+   "טהראן",
+   "יזד",
+   "כאשאן",
+   "כרמאן",
+   "כרמאנשאה",
+   "נג'אפבד",
+   "נישאפור",
+   "סארי",
+   "סבזוואר",
+   "סננדג'",
+   "קזווין",
+   "ריי",
+   "רשת"
+  ],
+  "hi": [
+   "अन्दिमेश्क",
+   "अमुल",
+   "अराक",
+   "अहवाज़",
+   "इस्फ़हान",
+   "इस्लामशहर",
+   "ओरुमिये",
+   "कज़्वीन",
+   "कर्मान",
+   "कर्मानशाह",
+   "काशान",
+   "खुमायनीशहर",
+   "खुर्रमाबाद",
+   "गोर्गान",
+   "ज़न्जान",
+   "ज़ाहेदान",
+   "तेहरान",
+   "देज़फूल",
+   "नजफाबाद",
+   "नीशापूर",
+   "बंदर अब्बास",
+   "बाबोल",
+   "बोरुजर्द",
+   "यज़्द",
+   "रश्त",
+   "रे",
+   "सनंदज",
+   "सब्ज़ेवार",
+   "सारी",
+   "हमदान"
+  ],
+  "hr": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Babol",
+   "Bandar Abas",
+   "Borudžerd",
+   "Dezful",
+   "Gorgan",
+   "Hamadan",
+   "Horamabad",
+   "Isfahan",
+   "Islamšaher",
+   "Jazd",
+   "Kazvin",
+   "Kašan",
+   "Kerman",
+   "Kermanšah",
+   "Nišapur",
+   "Raj",
+   "Rašt",
+   "Sanandadž",
+   "Sari",
+   "Teheran",
+   "Urmija",
+   "Zahedan",
+   "Zandžan"
+  ],
+  "ht": [
+   "Teheran"
+  ],
+  "hu": [
+   "Ahváz",
+   "Andimesk",
+   "Arák",
+   "Bandar-Abbász",
+   "Borudzserd",
+   "Bábol",
+   "Dezful",
+   "Gorgán",
+   "Hamadán",
+   "Homejnisahr",
+   "Horramábád",
+   "Iszfahán",
+   "Iszlamsahr",
+   "Jazd",
+   "Kazvin",
+   "Kermán",
+   "Kermánsáh",
+   "Kásán",
+   "Nadzsafábád",
+   "Neisápur",
+   "Rast",
+   "Szabzavár",
+   "Szanandadzs",
+   "Szári",
+   "Teherán",
+   "Urmia",
+   "Zandzsán",
+   "Záhedán",
+   "Ámol"
+  ],
+  "hy": [
+   "Ահվազ",
+   "Ամոլ",
+   "Անդիմեշք",
+   "Արաք",
+   "Բաբոլ",
+   "Բանդար Աբբաս",
+   "Բորուջերդ",
+   "Գորգան",
+   "Դեզֆուլ",
+   "Զահեդան",
+   "Զանջան",
+   "Թեհրան",
+   "Իսլամշեխր",
+   "Խոմեյնի Շահր",
+   "Խորամաբադ",
+   "Համադան",
+   "Ղազվին",
+   "Յազդ",
+   "Նաջաֆաբադ",
+   "Նիշապուր",
+   "Ուրմիա",
+   "Ռաշթ",
+   "Ռեյ",
+   "Սաբզեվառ",
+   "Սանանդաջ",
+   "Սարի",
+   "Սպահան",
+   "Քաշան",
+   "Քերման",
+   "Քերմանշահ"
+  ],
+  "id": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Bandar Abbas",
+   "Borujerd",
+   "Gorgan",
+   "Hamedan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khorramabad",
+   "Kota Isfahan",
+   "Naisaburi",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "is": [
+   "Teheran"
+  ],
+  "it": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borūjerd",
+   "Dezful",
+   "Esfahan",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeyni Shahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Rey",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "ja": [
+   "アフヴァーズ",
+   "アラーク",
+   "アンディーメシュク",
+   "アーモル",
+   "エスファハーン",
+   "エスラームシャフル",
+   "オルーミーイェ",
+   "カーシャーン",
+   "ガズヴィーン",
+   "ケルマーン",
+   "ケルマーンシャー",
+   "ゴルガーン",
+   "サナンダージ",
+   "サブゼヴァール",
+   "サーリー",
+   "ザンジャーン",
+   "ザーヘダーン",
+   "テヘラン",
+   "デズフール",
+   "ナジャファーバード",
+   "ニーシャープール",
+   "ハマダーン",
+   "バンダレ・アッバース",
+   "バーボル",
+   "ホッラマーバード",
+   "ホメイニー・シャフル",
+   "ボルージェルド",
+   "ヤズド",
+   "ラシュト",
+   "レイ"
+  ],
+  "ka": [
+   "არაქი",
+   "აჰვაზი",
+   "ბენდერ-აბასი",
+   "ბორუჯერდი",
+   "გორგანი",
+   "ზაჰედანი",
+   "ზენჯანი",
+   "თეირანი",
+   "იეზდი",
+   "ისლამშეჰრი",
+   "ისპაანი",
+   "ნიშაბური",
+   "რეშთი",
+   "საბზევარი",
+   "სანანდაჯი",
+   "სარი",
+   "ურმია",
+   "ქაშანი",
+   "ქერმანი",
+   "ქირმანშაჰი",
+   "ყაზვინი",
+   "ხორამაბადი",
+   "ჰამადანი"
+  ],
+  "kk": [
+   "Амоль",
+   "Андимешк",
+   "Ахваз",
+   "Баболь",
+   "Бендер-Аббас",
+   "Боруджерд",
+   "Горган",
+   "Дизфуль",
+   "Захедан",
+   "Зенджан",
+   "Исламшехр",
+   "Исфахан",
+   "Йезд",
+   "Казвин",
+   "Кашан",
+   "Керман",
+   "Керманшах",
+   "Наджафабад",
+   "Нишапур",
+   "Рей",
+   "Решт",
+   "Тегеран"
+  ],
+  "kl": [
+   "Amol",
+   "Isfahan",
+   "Tehran"
+  ],
+  "km": [
+   "តេហេរ៉ង់"
+  ],
+  "kn": [
+   "ಇಸ್ ಫಾಹನ್",
+   "ಊರ್ಮಿಯ",
+   "ಕೆರ್ಮನ್",
+   "ಕೆರ್ಮಾನ್ಶ",
+   "ಕ್ಯಾಜ್ವಿನ್",
+   "ಖೋರ್ರಾಬಾದ್",
+   "ಗೊರ್ಗನ್",
+   "ಝಹೀದನ್",
+   "ಝಾನ್ಜಾಂ",
+   "ತೆಹ್ರಾನ್",
+   "ಯಝ್ಡ್",
+   "ರಾಶ್ತ್",
+   "ಸನಂದಜ್",
+   "ಸಬ್ಝೇವರ್",
+   "ಸಾರಿ -ಇರಾನ್",
+   "ಹಮದಾನ್"
+  ],
+  "ko": [
+   "고르간",
+   "니샤푸르",
+   "데즈풀",
+   "라슈트",
+   "바볼",
+   "반다르아바스",
+   "사난다즈",
+   "사리",
+   "사파즈바르",
+   "샤흐레레이",
+   "아라크",
+   "아몰",
+   "아바즈",
+   "안디메슈크",
+   "야즈드",
+   "오루미예",
+   "이스파한",
+   "자헤단",
+   "잔잔",
+   "카샨",
+   "카즈빈",
+   "케르만",
+   "케르만샤",
+   "테헤란",
+   "하마단",
+   "호라마바드"
+  ],
+  "ku": [
+   "Amol",
+   "Babol",
+   "Bender Ebbas",
+   "Borûcerd",
+   "Dezfûl",
+   "Ehvaz",
+   "Endîmeşk",
+   "Erak",
+   "Eslamşehr",
+   "Gurgan",
+   "Hemedan",
+   "Kaşan",
+   "Kirman",
+   "Kirmaşan",
+   "Necefabad",
+   "Nîşabûr",
+   "Qazwên",
+   "Rey",
+   "Reşt",
+   "Sarî",
+   "Sebzevar",
+   "Sine",
+   "Tehran",
+   "Wirmê",
+   "Xomeynîşehr",
+   "Xurremabad",
+   "Yezd",
+   "Zahidan",
+   "Zengan",
+   "Îsfehan"
+  ],
+  "ky": [
+   "Ахваз",
+   "Исфахан",
+   "Кашан шаары",
+   "Керман",
+   "Керманшах",
+   "Тегеран"
+  ],
+  "lb": [
+   "Isfahan",
+   "Kerman",
+   "Teheran"
+  ],
+  "lo": [
+   "ເຕເຮຣານ"
+  ],
+  "lt": [
+   "Ahvazas",
+   "Amolis",
+   "Arakas",
+   "Babolis",
+   "Bender Abasas",
+   "Borudžerdas",
+   "Choremabadas",
+   "Dezfulis",
+   "Gorganas",
+   "Hamadanas",
+   "Isfahanas",
+   "Islamšahras",
+   "Jezdas",
+   "Kazvinas",
+   "Kašanas",
+   "Kermanas",
+   "Kermanšahas",
+   "Nadžafabadas",
+   "Nišapūras",
+   "Reštas",
+   "Rėjus",
+   "Sabzevaras",
+   "Saris",
+   "Senendedžas",
+   "Teheranas",
+   "Urmija",
+   "Zahedanas",
+   "Zandženas"
+  ],
+  "lv": [
+   "Ahvāza",
+   "Arāka",
+   "Bandarabāsa",
+   "Bābola",
+   "Gorgana",
+   "Hamadana",
+   "Horamabada",
+   "Isfahāna",
+   "Jezda",
+   "Kazvīna",
+   "Kermana",
+   "Kermānšāha",
+   "Neišābūra",
+   "Rešta",
+   "Sabzevāra",
+   "Sanandadža",
+   "Sārī",
+   "Teherāna",
+   "Urmija",
+   "Zahedana",
+   "Zandžāna",
+   "Āmola"
+  ],
+  "mg": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamedan",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeyni Shahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "mi": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Bandar Abbas",
+   "Gorgan",
+   "Hamadan",
+   "Ihawhahana",
+   "Kerman",
+   "Kermanshah",
+   "Khorramabad",
+   "Qazvin",
+   "Rasht",
+   "Sanandaj",
+   "Sari",
+   "Terāna",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "mk": [
+   "Јазд",
+   "Боруџерд",
+   "Занџан",
+   "Исфахан",
+   "Нишапур",
+   "Сенендеџ",
+   "Техеран"
+  ],
+  "ml": [
+   "അമോൽ",
+   "അറാക്ക്",
+   "അഹ്വാസ്",
+   "ആൻഡിമെഷ്‌ക്",
+   "ഇസ്ഫഹാൻ",
+   "ഊർമിയ",
+   "കെർമാൻഷാ",
+   "കെർമൻ",
+   "ഖാസ്വിൻ",
+   "ഖോറാമാബാദ്",
+   "ഗോർഗൻ",
+   "ടെഹ്റാൻ",
+   "ഡെസ്‌ഫൽ",
+   "നിഷാപൂർ",
+   "ബന്ദർ അബ്ബാസ്",
+   "യാസ്ദ്",
+   "റാഷ്ത്",
+   "റേ",
+   "സഞ്ജാൻ",
+   "സാനന്ദജ്",
+   "സാരി, ഇറാൻ",
+   "ഹമദാൻ"
+  ],
+  "mn": [
+   "Горган",
+   "Керманшах",
+   "Нишапур",
+   "Тегеран",
+   "Эсфахан"
+  ],
+  "mr": [
+   "इस्फहान",
+   "उर्मिआ",
+   "कॅझविन",
+   "कॅरमन",
+   "केरमनशाह",
+   "खोरामाबाद",
+   "गोरगन",
+   "झॅन्जन",
+   "झैदान",
+   "तेहरान",
+   "निशापूर",
+   "याझद",
+   "रश",
+   "सनंदाज",
+   "सारी",
+   "सॅबझेवार",
+   "ह्यॅमडॅन"
+  ],
+  "ms": [
+   "Ahvaz",
+   "Arak",
+   "Bandar Abbas",
+   "Borujerd",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeyni Shahr",
+   "Khorramabad",
+   "Qazvin",
+   "Rasht",
+   "Rayy",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Tehran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "mt": [
+   "Dezful",
+   "Isfahan",
+   "Khorramabad",
+   "Nishapur",
+   "Tehran",
+   "Yazd"
+  ],
+  "my": [
+   "တီဟီရန်မြို့"
+  ],
+  "nb": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kashan",
+   "Kermanshah",
+   "Kermān",
+   "Khomeinishahr",
+   "Khorramabad",
+   "Najafabad",
+   "Neyshabur",
+   "Qazvin",
+   "Rasht",
+   "Rayy",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zanjan",
+   "Zehedan"
+  ],
+  "ne": [
+   "इस्फाहान",
+   "तेहरान"
+  ],
+  "nl": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeyni Shahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nisjapoer",
+   "Qazvin",
+   "Rashjt",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "pa": [
+   "ਅਹਵਾਜ਼",
+   "ਇਸਫ਼ਹਾਨ",
+   "ਕਾਸ਼ਾਨ",
+   "ਤਹਿਰਾਨ",
+   "ਨਿਸ਼ਾਪੁਰ",
+   "ਹਮਦਾਨ"
+  ],
+  "pl": [
+   "Ahwaz",
+   "Amol",
+   "Andimeszk",
+   "Arak",
+   "Babol",
+   "Bandar-e Abbas",
+   "Borudżerd",
+   "Chomejniszahr",
+   "Chorramabad",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Jazd",
+   "Kaszan",
+   "Kazwin",
+   "Kerman",
+   "Kermanszah",
+   "Nadżafabad",
+   "Niszapur",
+   "Raszt",
+   "Rej",
+   "Sabzewar",
+   "Sanandadż",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Zahedan",
+   "Zandżan"
+  ],
+  "ps": [
+   "اصفهان ښار",
+   "بابول",
+   "بندر عباس",
+   "تهران",
+   "زاهدان",
+   "همدان",
+   "کرمان"
+  ],
+  "pt": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Corramabade",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadã",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeini-Shahr",
+   "Najafabad",
+   "Nishapur",
+   "Qazvin",
+   "Resht",
+   "Rey",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teerã",
+   "Teerão",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "qu": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Isfahan",
+   "Tehran"
+  ],
+  "ro": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeynishahr",
+   "Khorramabad",
+   "Najafabad",
+   "Nișapur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urumieh",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "ru": [
+   "Амоль",
+   "Ахваз",
+   "Баболь",
+   "Бендер-Аббас",
+   "Боруджерд",
+   "Горган",
+   "Дизфуль",
+   "Захедан",
+   "Зенджан",
+   "Исламшехр",
+   "Исфахан",
+   "Йезд",
+   "Казвин",
+   "Кашан",
+   "Керман",
+   "Керманшах",
+   "Неджефабад",
+   "Нишапур",
+   "Рей",
+   "Решт",
+   "Сари",
+   "Себзевар",
+   "Сенендедж",
+   "Тегеран",
+   "Урмия",
+   "Хамадан",
+   "Хомейнишехр",
+   "Хорремабад",
+   "Эндимешк",
+   "Эрак"
+  ],
+  "sd": [
+   "اصفھان",
+   "بندر عباس",
+   "تهران",
+   "خميني شھر",
+   "زاھدان",
+   "نجف آباد، اصفھان"
+  ],
+  "si": [
+   "ඉස්ෆහාන්",
+   "උර්මියා",
+   "කර්මන්ෂා",
+   "කර්මාන්",
+   "කාස්වින්",
+   "ඛෝරමාබාද්",
+   "ගොර්ගන්",
+   "ටෙහ්රාන්",
+   "යස්ඩ්",
+   "රාෂ්ට්",
+   "සනඩාජ්",
+   "සබ්සේවර්",
+   "සරි",
+   "සහෙඩන්",
+   "සැන්ජාන්",
+   "හැමඩන්"
+  ],
+  "sk": [
+   "Borúdžerd",
+   "Hamadán",
+   "Isfahán",
+   "Jazd",
+   "Kazvín",
+   "Níšápúr",
+   "Sárí",
+   "Teherán"
+  ],
+  "sl": [
+   "Ahvaz",
+   "Amol",
+   "Arak",
+   "Bandar Abas",
+   "Dezful",
+   "Gorgan",
+   "Hamadan",
+   "Homeini Šahr",
+   "Isfahan",
+   "Jazd",
+   "Kazvin",
+   "Kašan",
+   "Kerman",
+   "Kermānschāh",
+   "Koramabad",
+   "Nišapur",
+   "Raj",
+   "Rašt",
+   "Sanandadž",
+   "Sari",
+   "Teheran",
+   "Urmija",
+   "Zandžan"
+  ],
+  "sn": [
+   "Tehran"
+  ],
+  "so": [
+   "Asfahaan",
+   "Niisaabuur",
+   "Tahraan"
+  ],
+  "sq": [
+   "Amol",
+   "Isfahan",
+   "Nishapur",
+   "Teherani",
+   "Zanjan"
+  ],
+  "sr": [
+   "Јазд",
+   "Арак",
+   "Ахваз",
+   "Бендер Абас",
+   "Горган",
+   "Дезфул",
+   "Занџан",
+   "Захедан",
+   "Исламшехр",
+   "Исфахан",
+   "Казвин",
+   "Кашан",
+   "Керман",
+   "Керманшах",
+   "Нишапур",
+   "Рашт",
+   "Рај",
+   "Санандаџ",
+   "Сари",
+   "Техеран",
+   "Урмија",
+   "Хамадан",
+   "Хорамбад"
+  ],
+  "sv": [
+   "Ahvaz",
+   "Amol",
+   "Andimeshk",
+   "Arak",
+   "Babol",
+   "Bandar Abbas",
+   "Borujerd",
+   "Dezful",
+   "Esfahan",
+   "Eslamshahr",
+   "Gorgan",
+   "Hamadan",
+   "Kashan",
+   "Kerman",
+   "Kermanshah",
+   "Khomeynishahr",
+   "Khorramabad",
+   "Najafabad",
+   "Neyshabur",
+   "Qazvin",
+   "Rasht",
+   "Rayy",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Teheran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "sw": [
+   "Ahvaz",
+   "Amol",
+   "Bandar Abbas",
+   "Eslamshahr",
+   "Gorgan",
+   "Isfahan",
+   "Kashan",
+   "Kerman",
+   "Khorramabad",
+   "Qazvin",
+   "Rasht",
+   "Sanandaj",
+   "Sari",
+   "Tehran",
+   "Urmia",
+   "Yazd",
+   "Zahedan"
+  ],
+  "ta": [
+   "அன்டிமெசுக்கு",
+   "அமோல்",
+   "அராக்",
+   "ஆக்வாசு",
+   "இசுபகான்",
+   "இராசுத்து",
+   "இரே",
+   "உர்மியா",
+   "எசுலாம்சர்",
+   "காஸ்வின்",
+   "கெர்மன்",
+   "கெர்மான்ஷா",
+   "கோர்கான்",
+   "க்ஹோராமபாட்",
+   "சனன்டாஜ்",
+   "சப்செவர்",
+   "சாகிதன்",
+   "சாஞ்சன்",
+   "சாரி",
+   "டெசுபுல்",
+   "தெஹ்ரான்",
+   "நிசாபூர்",
+   "பந்தர் அப்பாஸ்",
+   "யாஸ்ட்",
+   "ஹாமடான்"
+  ],
+  "te": [
+   "ఇస్ఫహాన్",
+   "ఉర్మియా",
+   "కర్మన్",
+   "కాజ్విన్",
+   "కెర్మన్షా",
+   "ఖోర్రమాబాద్",
+   "గోర్గాన్",
+   "జంజన్ ప్రాంతం",
+   "జాహేదన్",
+   "టెహరాన్",
+   "యజ్ద్",
+   "రస్త్",
+   "సనందాజ్",
+   "సబ్జెవర్",
+   "సారి",
+   "హమెడాన్"
+  ],
+  "tg": [
+   "Андемишк",
+   "Арок",
+   "Аҳвоз",
+   "Бандар-Аббос",
+   "Бобул",
+   "Бурӯҷирд",
+   "Гургон",
+   "Дизфӯл",
+   "Занҷон",
+   "Зоҳидон",
+   "Исломшаҳр",
+   "Исфаҳон",
+   "Кирмон",
+   "Кирмоншоҳ",
+   "Кошон",
+   "Наҷафобод",
+   "Нишопур",
+   "Омул",
+   "Рай",
+   "Рашт",
+   "Сабзавор",
+   "Санандаҷ",
+   "Сорӣ",
+   "Теҳрон",
+   "Урумия",
+   "Хумийнӣшаҳр",
+   "Хуррамобод",
+   "Язд",
+   "Қазвин",
+   "Ҳамадон"
+  ],
+  "th": [
+   "ซอรี",
+   "ซอเฮดอน",
+   "นีชอบูร์",
+   "ออโมล",
+   "เคร์มอน",
+   "เคร์มอนชอฮ์",
+   "เดซฟูล",
+   "เตหะราน",
+   "เอสแฟฮอน",
+   "แกซวีน",
+   "แซนจอน",
+   "แซบเซวอร์",
+   "แซแนนแดจ",
+   "แนแจฟอบอด",
+   "แบนแดร์แอบบอส",
+   "แยซด์",
+   "แรชต์",
+   "แอรอก",
+   "แอฮ์วอซ",
+   "แฮแมดอน",
+   "โกร์กอน",
+   "โฆร์แรมอบอด",
+   "โบรูเจร์ด",
+   "โอรูมีแย"
+  ],
+  "tk": [
+   "Ahwaz",
+   "Gürgen",
+   "Tähran",
+   "Yspyhan"
+  ],
+  "tl": [
+   "Ahvaz",
+   "Amol",
+   "Ecbatana",
+   "Esfahān",
+   "Tehrān",
+   "Yazd"
+  ],
+  "to": [
+   "Telāna"
+  ],
+  "tr": [
+   "Ahvaz",
+   "Amül",
+   "Andimeşk",
+   "Babol",
+   "Benderabbas",
+   "Burucerd",
+   "Dizful",
+   "Erak",
+   "Esterabad",
+   "Hemedan",
+   "Humeynişehr",
+   "Hürremabad",
+   "Kazvin",
+   "Kaşan",
+   "Kirman",
+   "Kirmanşah",
+   "Necefabad",
+   "Nişabur",
+   "Rey",
+   "Reşt",
+   "Sari",
+   "Sebzevar",
+   "Senendec",
+   "Tahran",
+   "Urmiye",
+   "Yezd",
+   "Zahidan",
+   "Zencan",
+   "İsfahan",
+   "İslamşehr"
+  ],
+  "tt": [
+   "Амул",
+   "Бабөл",
+   "Бәндәре-Габбас",
+   "Бөрүҗирд",
+   "Гөрган",
+   "Дезфул",
+   "Заһидан",
+   "Зәнҗан",
+   "Исламшәһр",
+   "Исфәһан",
+   "Казвин",
+   "Кашан",
+   "Кирман",
+   "Кирманшаһ",
+   "Нишапур",
+   "Нәҗәфабад",
+   "Рәшт",
+   "Сабзәвар",
+   "Сари (шәһәр)",
+   "Сәнәндәҗ",
+   "Тәһран",
+   "Урмия (шәһәр)",
+   "Хомейнишәһр",
+   "Хөррәмабад",
+   "Язд",
+   "Һәмәдан",
+   "Әндимешк",
+   "Әрак",
+   "Әһваз"
+  ],
+  "ug": [
+   "ئېسفەھان",
+   "بەندەر ئابباس",
+   "تېھران",
+   "رەشت",
+   "ساری",
+   "قەزۋىن",
+   "نىشاپۇر",
+   "يەزد"
+  ],
+  "uk": [
+   "Єзд",
+   "Ісфаган",
+   "Амол",
+   "Андимешк",
+   "Ахваз",
+   "Бабол",
+   "Бендер-Аббас",
+   "Боруджерд",
+   "Гамадан",
+   "Горган",
+   "Дезфул",
+   "Ерак",
+   "Есламшахр",
+   "Захедан",
+   "Зенджан",
+   "Казвін",
+   "Кашан",
+   "Керман",
+   "Керманшах",
+   "Наджафабад",
+   "Нішапур",
+   "Рей",
+   "Решт",
+   "Сабзевар",
+   "Сарі",
+   "Сенендедж",
+   "Тегеран",
+   "Урмія",
+   "Хорремабад"
+  ],
+  "ur": [
+   "آمل، مازندران",
+   "اراک، ایران",
+   "ارومیہ، ایران",
+   "اسلام‌شہر، ایران",
+   "اصفہان",
+   "اندیمشک",
+   "اہواز",
+   "بابل، مازندران",
+   "بروجرد، ازنا",
+   "بندر عباس",
+   "تہران، ایران",
+   "خرم‌آباد، لرستان",
+   "خمینی‌ شہر",
+   "دزفول",
+   "رشت",
+   "رے",
+   "زاہدان",
+   "زنجان، ایران",
+   "ساری",
+   "سبزوار، سبزوار",
+   "سنندج",
+   "قزوین",
+   "نجف آباد",
+   "نیشاپور",
+   "کاشان",
+   "کرمان، کرمان",
+   "کرمانشاہ",
+   "گرگان",
+   "ھمدان",
+   "یزد، ایران"
+  ],
+  "uz": [
+   "Ahvoz",
+   "Arok",
+   "Babol shahri",
+   "Bandar-abbos",
+   "Borujerd",
+   "Dizpul",
+   "Goʻrgon",
+   "Hamadon",
+   "Isfahon",
+   "Islomshahr",
+   "Kirmon",
+   "Kirmonshoh",
+   "Koshon",
+   "Nishopur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Tehron",
+   "Urmiya",
+   "Yazd",
+   "Zanjon",
+   "Zohidon"
+  ],
+  "vi": [
+   "Ahvaz",
+   "Bandar-Abbas",
+   "Gorgan",
+   "Hamadan",
+   "Isfahan",
+   "Kerman",
+   "Kermanshah",
+   "Khorramabad",
+   "Nishapur",
+   "Qazvin",
+   "Rasht",
+   "Ray",
+   "Sabzevar",
+   "Sanandaj",
+   "Sari",
+   "Tehran",
+   "Urmia",
+   "Yazd",
+   "Zahedan",
+   "Zanjan"
+  ],
+  "yo": [
+   "Tehran"
+  ],
+  "zh": [
+   "乌尔米耶",
+   "亚兹德",
+   "亞茲德",
+   "伊斯法罕",
+   "克尔曼",
+   "克尔曼沙阿",
+   "克爾曼",
+   "克爾曼沙阿",
+   "內沙布爾",
+   "加兹温",
+   "加茲溫",
+   "博魯傑爾德",
+   "博鲁杰尔德",
+   "卡尚",
+   "哈馬丹",
+   "哈马丹",
+   "埃斯兰夏尔",
+   "埃斯蘭夏爾",
+   "安迪梅什克",
+   "尼沙普爾",
+   "巴博勒",
+   "德黑兰",
+   "德黑蘭",
+   "戈尔甘",
+   "戈爾甘",
+   "扎黑丹",
+   "拉什特",
+   "拉格斯",
+   "烏爾米耶",
+   "納傑法巴德",
+   "纳杰法巴德",
+   "萨南达季",
+   "萨卜泽瓦尔",
+   "萨里",
+   "薩南達季",
+   "薩卜澤瓦爾",
+   "薩里",
+   "贊詹",
+   "赞詹",
+   "迪兹富勒",
+   "迪茲富勒",
+   "阿巴斯港",
+   "阿拉克",
+   "阿瓦士",
+   "阿莫勒",
+   "霍拉馬巴德",
+   "霍拉马巴德",
+   "霍梅尼沙赫尔",
+   "霍梅尼沙赫爾"
+  ],
+  "zu": [
+   "i-Tehran"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي للجمهورية الإسلامية الإيرانية",
+   "حكومة الجمهورية الإسلامية الإيرانية",
+   "مجلس الشورى الإسلامي"
+  ],
+  "az": [
+   "İran Mərkəzi Bankı",
+   "İslam Şurası Məclisi"
+  ],
+  "be": [
+   "Ісламскі кансультацыйны савет"
+  ],
+  "bg": [
+   "Меджлис (Иран)",
+   "Централна банка на Иран"
+  ],
+  "bn": [
+   "ইরান সরকার",
+   "ইরানের কেন্দ্রীয় ব্যাংক",
+   "ইসলামি পরামর্শদায়ক সমাবেশ"
+  ],
+  "ca": [
+   "Assemblea Consultiva Islàmica",
+   "Banc Central de l'Iran",
+   "Govern de l'Iran"
+  ],
+  "ckb": [
+   "ئەنجومەنی ڕاوێژی ئیسلامی",
+   "بانکی ناوەندیی کۆماری ئیسلامیی ئێران",
+   "حکوومەتی کۆماری ئیسلامیی ئێران"
+  ],
+  "cs": [
+   "Islámské poradní shromáždění",
+   "Ústřední banka Íránské islámské republiky"
+  ],
+  "cy": [
+   "Cynulliad Ymgynghorol Islamaidd",
+   "Llywodraeth Iran"
+  ],
+  "da": [
+   "Irans parlament"
+  ],
+  "de": [
+   "Iranische Zentralbank",
+   "Madschles"
+  ],
+  "el": [
+   "Ισλαμική Συμβουλευτική Συνέλευση",
+   "Κεντρική Τράπεζα του Ιράν",
+   "Κυβέρνηση της Ισλαμικής Δημοκρατίας του Ιράν"
+  ],
+  "en": [
+   "Central Bank of Iran",
+   "Government of Iran",
+   "Islamic Consultative Assembly"
+  ],
+  "eo": [
+   "Asembleo Konsulta Islama",
+   "Centra Banko de Islama Respubliko Irano",
+   "registaro de Irano"
+  ],
+  "es": [
+   "Asamblea Consultiva Islámica",
+   "Banco Central de la República Islámica de Irán"
+  ],
+  "et": [
+   "Iraani keskpank"
+  ],
+  "eu": [
+   "Islamiar Kontsultarako Batzordea"
+  ],
+  "fa": [
+   "بانک مرکزی جمهوری اسلامی ایران",
+   "مجلس شورای اسلامی",
+   "نظام جمهوری اسلامی ایران"
+  ],
+  "fi": [
+   "Iranin keskuspankki"
+  ],
+  "fr": [
+   "Banque centrale d'Iran",
+   "Gouvernement d'Iran",
+   "Madjles"
+  ],
+  "ga": [
+   "Banc Ceannais na hIaráine",
+   "Rialtas na hIaráine"
+  ],
+  "he": [
+   "הבנק המרכזי של איראן",
+   "מג'לס",
+   "ממשלת איראן"
+  ],
+  "hi": [
+   "इस्लामी गणतंत्र ईरान की सरकार",
+   "इस्लामी परामर्शक सभा"
+  ],
+  "hy": [
+   "Իսլամական խորհրդակցական ժողով",
+   "Իրանի Իսլամական Հանրապետության կառավարություն",
+   "Իրանի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Republik Islam Iran",
+   "Majelis Permusyawaratan Islam",
+   "Pemerintah Iran"
+  ],
+  "is": [
+   "Íransþing"
+  ],
+  "it": [
+   "Central Bank of Iran",
+   "Majles dell'Iran"
+  ],
+  "ja": [
+   "イランの議会",
+   "イラン・イスラム共和国中央銀行",
+   "イラン・イスラム共和国政府"
+  ],
+  "ka": [
+   "ირანის მეჯლისი"
+  ],
+  "kk": [
+   "Иран үкіметі",
+   "Исламдық ақылдастық кеңес"
+  ],
+  "ko": [
+   "이란 의회",
+   "이란 이슬람 공화국 중앙은행",
+   "이란 정부"
+  ],
+  "lt": [
+   "Islamo Konsultacinė Asamblėja"
+  ],
+  "mg": [
+   "Majles (Iràna)"
+  ],
+  "mk": [
+   "Меџлис",
+   "Централна банка на Иран"
+  ],
+  "ml": [
+   "ഇറാൻ പാർലമെന്റ്"
+  ],
+  "mn": [
+   "Ираны парламент- Межлис"
+  ],
+  "ms": [
+   "Majlis Iran"
+  ],
+  "my": [
+   "အစ္စလာမ်မစ် အကြံပေးလွှတ်တော်"
+  ],
+  "nb": [
+   "Irans parlament",
+   "Irans sentralbank"
+  ],
+  "nl": [
+   "Majlis van Iran"
+  ],
+  "pl": [
+   "Islamskie Zgromadzenie Konsultatywne"
+  ],
+  "ps": [
+   "د ایران اسلامي جمهوري حکومت"
+  ],
+  "pt": [
+   "Governo do Irã",
+   "parlamento do Irã",
+   "parlamento do Irão"
+  ],
+  "ro": [
+   "Adunarea Consultativă Islamică",
+   "Banca Centrală a Iranului",
+   "Guvernul Iranului"
+  ],
+  "ru": [
+   "Исламский консультативный совет",
+   "Центральный банк Исламской Республики Иран",
+   "правительство Ирана"
+  ],
+  "sk": [
+   "Ústredná banka Iránskej islamskej republiky"
+  ],
+  "sl": [
+   "Centralna banka Irana",
+   "Medžlis",
+   "Vlada Irana"
+  ],
+  "sr": [
+   "Исламска савјетодавна скупштина"
+  ],
+  "sv": [
+   "Irans parlament"
+  ],
+  "ta": [
+   "ஈரான் நாடாளுமன்றம்"
+  ],
+  "th": [
+   "สภาที่ปรึกษาอิสลาม"
+  ],
+  "tl": [
+   "Asambleang Konsultibong Islamiko"
+  ],
+  "tr": [
+   "İran İslam Cumhuriyeti Merkez Bankası",
+   "İslami Şûra Meclisi"
+  ],
+  "tt": [
+   "Ислам консультатив советы"
+  ],
+  "uk": [
+   "Ісламська консультативна рада Ірану",
+   "Система Ісламської Республіки Іран",
+   "Центральний банк Ісламської Республіки Іран"
+  ],
+  "ur": [
+   "حکومت اسلامی جمہوریہ ایران",
+   "مجلس ایران"
+  ],
+  "uz": [
+   "Eron Markaziy banki"
+  ],
+  "vi": [
+   "Chính phủ Iran",
+   "Quốc hội Iran"
+  ],
+  "zh": [
+   "伊朗伊斯兰会议",
+   "伊朗伊斯兰共和国中央银行",
+   "伊朗伊斯蘭共和國政府",
+   "伊朗伊斯蘭會議"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Masoud Pezeshkian",
+   "Mojtaba Chamenei"
+  ],
+  "ar": [
+   "مجتبى الخامنئي",
+   "مسعود بزشكيان"
+  ],
+  "az": [
+   "Müctəba Xamenei",
+   "Məsud Pezeşkian"
+  ],
+  "be": [
+   "Маджтаба Хасейні Хаменеі",
+   "Масуд Пезешкіян"
+  ],
+  "bg": [
+   "Масуд Пезешкиан",
+   "Моджтаба Хаменеи"
+  ],
+  "bn": [
+   "মাসুদ পেজেশকিয়ান",
+   "মোজতবা খামেনি"
+  ],
+  "bs": [
+   "Masoud Pezeshkian"
+  ],
+  "ca": [
+   "Massud Pezeixkian"
+  ],
+  "ckb": [
+   "موجتەبا خامنەیی",
+   "مەسعوود پزیشکیان"
+  ],
+  "cs": [
+   "Masúd Pezeškján",
+   "Modžtabá Chámeneí"
+  ],
+  "da": [
+   "Masoud Pezeshkian"
+  ],
+  "de": [
+   "Massud Peseschkian",
+   "Modschtaba Chamenei"
+  ],
+  "dv": [
+   "މަސްޢޫދު ޕެޒެޝްކިއަން"
+  ],
+  "el": [
+   "Μασούντ Πεζεσκιάν",
+   "Μοτζταμπά Χαμενεΐ"
+  ],
+  "en": [
+   "Masoud Pezeshkian",
+   "Mojtaba Khamenei"
+  ],
+  "eo": [
+   "Masud Pezeŝkian",
+   "Moĝtaba Ĥamenei"
+  ],
+  "es": [
+   "Masoud Pezeshkian",
+   "Mochtabá Jameneí"
+  ],
+  "et": [
+   "Masoud Pezeshkian",
+   "Mojtabā Khāmene'ī"
+  ],
+  "eu": [
+   "Masoud Pezeshkian"
+  ],
+  "fa": [
+   "سید مجتبی خامنه‌ای",
+   "مسعود پزشکیان"
+  ],
+  "fi": [
+   "Masud Pezeškian"
+  ],
+  "fr": [
+   "Masoud Pezeshkian",
+   "Mojtaba Khamenei"
+  ],
+  "ga": [
+   "Masoud Pezeshkian"
+  ],
+  "gl": [
+   "Masoud Pezeshkian"
+  ],
+  "ha": [
+   "Masoud Pezeshkian"
+  ],
+  "he": [
+   "מוג'תבא ח'אמנאי",
+   "מסעוד פזשכיאן"
+  ],
+  "hi": [
+   "मसूद पेज़ेशकियान",
+   "मुजतबा ख़ामेनेई"
+  ],
+  "hr": [
+   "Masud Pezeškijan",
+   "Modžtaba Hamenei"
+  ],
+  "hu": [
+   "Maszúd Peszeskján",
+   "Modzstába Hámenei"
+  ],
+  "hy": [
+   "Մասուդ Փեզեշքիան",
+   "Մոջթաբա Խամենեի"
+  ],
+  "id": [
+   "Masoud Pezeshkian"
+  ],
+  "is": [
+   "Masoud Pezeshkian"
+  ],
+  "it": [
+   "Masoud Pezeshkian"
+  ],
+  "ja": [
+   "マスウード・ペゼシュキヤーン",
+   "モジュタバー・ハーメネイー"
+  ],
+  "ka": [
+   "მასუდ ფეზეშქიანი",
+   "მოჯთაბა ხამენეი"
+  ],
+  "kk": [
+   "Масуд Пезешкиан",
+   "Моджтаба Хаменеи"
+  ],
+  "km": [
+   "មោជតាបា ហាមេនៃ"
+  ],
+  "ko": [
+   "마수드 페제시키안",
+   "모즈타바 하메네이"
+  ],
+  "ku": [
+   "Mesûd Pezeşkiyan",
+   "Mucteba Xamineyî"
+  ],
+  "ky": [
+   "Масуд Пезешкиан"
+  ],
+  "lb": [
+   "Massud Peseschkian",
+   "Modschtaba Chamenei"
+  ],
+  "lo": [
+   "ໂມຈຕາບາ ຄາເມເນອີ"
+  ],
+  "lt": [
+   "Masud Pezeškian",
+   "Modžtaba Chamenėjus"
+  ],
+  "lv": [
+   "Masuds Pezeškiāns",
+   "Modžtaba Hāmenejī"
+  ],
+  "mg": [
+   "Massoud Pezechkian"
+  ],
+  "mk": [
+   "Масуд Пезешкијан",
+   "Моџтаба Хаменеи"
+  ],
+  "ml": [
+   "മസൂദ് പെസെഷ്കിയാൻ",
+   "മൊജ്തബ ഖാം‌നഇ"
+  ],
+  "mn": [
+   "Масуд Пезешкиан",
+   "Можтаба Хаменеи"
+  ],
+  "ms": [
+   "Masoud Pezeshkian"
+  ],
+  "my": [
+   "မာဆော့ ပါဇက်ရှ်ကီရမ်",
+   "မိုဂျ်တာဘာ ခါမေနီ"
+  ],
+  "nb": [
+   "Masoud Pezeshkian"
+  ],
+  "ne": [
+   "मोज्तबा खामेनेई"
+  ],
+  "nl": [
+   "Masoud Pezeshkian"
+  ],
+  "pl": [
+   "Masud Pezeszkian",
+   "Modżtaba Chamenei"
+  ],
+  "ps": [
+   "مسعود پزشکیان"
+  ],
+  "pt": [
+   "Masoud Pezeshkian"
+  ],
+  "qu": [
+   "Mochtaba Hamenei"
+  ],
+  "ro": [
+   "Masoud Pezeshkian",
+   "Mojtaba Khamenei"
+  ],
+  "ru": [
+   "Масуд Пезешкиан",
+   "Моджтаба Хосейни Хаменеи"
+  ],
+  "sk": [
+   "Masúd Pezeškján",
+   "Modžtaba Chameneí"
+  ],
+  "sl": [
+   "Masud Pezeškjan",
+   "Modžtaba Hamenej"
+  ],
+  "so": [
+   "Masoud Pezeshkian"
+  ],
+  "sq": [
+   "Masoud Pezeshkian"
+  ],
+  "sr": [
+   "Масуд Пезешкијан",
+   "Моџтаба Хамнеј"
+  ],
+  "sv": [
+   "Masoud Pezeshkian"
+  ],
+  "sw": [
+   "Masoud Pezeshkian"
+  ],
+  "ta": [
+   "மசூத் பெசஸ்கியான்",
+   "மோஜ்தபா காமெனி"
+  ],
+  "tg": [
+   "Масъуд Пизишкиён",
+   "Муҷтабо Хоманаӣ"
+  ],
+  "th": [
+   "แมสอูด เพเซชคียอน",
+   "โมจแทบอ ฆอเมเนอี"
+  ],
+  "tl": [
+   "Masoud Pezeshkian"
+  ],
+  "tr": [
+   "Mesud Pezeşkiyan",
+   "Mücteba Hamaney"
+  ],
+  "tt": [
+   "Моҗтаба Хаменеи",
+   "Мәсуд Пезешкиан"
+  ],
+  "ug": [
+   "مۇجتەبا خامىنىيى (ئاياتوللا)",
+   "مەسئۇد پېزېشكىيان"
+  ],
+  "uk": [
+   "Масуд Пезешкіян",
+   "Моджтаба Хаменеї"
+  ],
+  "ur": [
+   "مجتبی خامنہ ای",
+   "مسعود پزشکیان"
+  ],
+  "uz": [
+   "Masʼud Pizishkiyon",
+   "Mujtabo Xomanaiy"
+  ],
+  "vi": [
+   "Masoud Pezeshkian"
+  ],
+  "zh": [
+   "穆傑塔巴·哈梅內伊",
+   "馬蘇德·佩澤希齊揚",
+   "马苏德·佩泽希齐扬"
+  ]
+ }
+}

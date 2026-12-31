@@ -1,0 +1,4352 @@
+{
+ "code": "MD",
+ "fiche": "Q217",
+ "nom": {
+  "af": [
+   "Moldowa"
+  ],
+  "am": [
+   "ሞልዶቫ"
+  ],
+  "ar": [
+   "مولدوفا"
+  ],
+  "az": [
+   "Moldova"
+  ],
+  "be": [
+   "Малдова"
+  ],
+  "bg": [
+   "Молдова"
+  ],
+  "bn": [
+   "মলদোভা"
+  ],
+  "bo": [
+   "མོལ་དོ་ཝ།"
+  ],
+  "bs": [
+   "Moldavija"
+  ],
+  "ca": [
+   "Moldàvia"
+  ],
+  "ckb": [
+   "مۆلدۆڤا"
+  ],
+  "cs": [
+   "Moldavsko"
+  ],
+  "cy": [
+   "Moldofa"
+  ],
+  "da": [
+   "Moldova"
+  ],
+  "de": [
+   "Moldau"
+  ],
+  "dv": [
+   "މޮލްޑޯވާ"
+  ],
+  "dz": [
+   "མོལ་ཌོ་བྷ།"
+  ],
+  "el": [
+   "Μολδαβία"
+  ],
+  "en": [
+   "Moldova"
+  ],
+  "eo": [
+   "Moldavio"
+  ],
+  "es": [
+   "Moldavia"
+  ],
+  "et": [
+   "Moldova"
+  ],
+  "eu": [
+   "Moldavia"
+  ],
+  "fa": [
+   "مولداوی"
+  ],
+  "fi": [
+   "Moldova"
+  ],
+  "fo": [
+   "Moldova"
+  ],
+  "fr": [
+   "Moldavie"
+  ],
+  "ga": [
+   "an Mholdóiv"
+  ],
+  "gl": [
+   "Moldova"
+  ],
+  "gn": [
+   "Moyndávia"
+  ],
+  "gu": [
+   "મોલ્દોવા"
+  ],
+  "ha": [
+   "MOldufiniya"
+  ],
+  "he": [
+   "מולדובה"
+  ],
+  "hi": [
+   "मोल्दोवा"
+  ],
+  "hr": [
+   "Moldavija"
+  ],
+  "ht": [
+   "Moldavi"
+  ],
+  "hu": [
+   "Moldova"
+  ],
+  "hy": [
+   "Մոլդովա"
+  ],
+  "id": [
+   "Moldova"
+  ],
+  "ig": [
+   "Moldova"
+  ],
+  "is": [
+   "Moldóva"
+  ],
+  "it": [
+   "Moldavia"
+  ],
+  "ja": [
+   "モルドバ"
+  ],
+  "ka": [
+   "მოლდოვა"
+  ],
+  "kk": [
+   "Молдова"
+  ],
+  "kl": [
+   "Moldova"
+  ],
+  "km": [
+   "ម៉ុលដាវី"
+  ],
+  "kn": [
+   "ಮಾಲ್ಡೋವ"
+  ],
+  "ko": [
+   "몰도바"
+  ],
+  "ku": [
+   "Moldova"
+  ],
+  "ky": [
+   "Молдова"
+  ],
+  "lb": [
+   "Moldawien"
+  ],
+  "lo": [
+   "ປະເທດມອລໂດວາ"
+  ],
+  "lt": [
+   "Moldavija"
+  ],
+  "lv": [
+   "Moldova"
+  ],
+  "mg": [
+   "Môldavia"
+  ],
+  "mi": [
+   "Morotawa"
+  ],
+  "mk": [
+   "Молдавија"
+  ],
+  "ml": [
+   "മൊൾഡോവ"
+  ],
+  "mn": [
+   "Молдав"
+  ],
+  "mr": [
+   "मोल्दोव्हा"
+  ],
+  "ms": [
+   "Moldova"
+  ],
+  "mt": [
+   "Moldova"
+  ],
+  "my": [
+   "မော်လ်ဒိုဗာနိုင်ငံ"
+  ],
+  "nb": [
+   "Moldova"
+  ],
+  "ne": [
+   "मोल्दोवा"
+  ],
+  "nl": [
+   "Moldavië"
+  ],
+  "om": [
+   "Moldoovaa"
+  ],
+  "pa": [
+   "ਮੋਲਦੋਵਾ"
+  ],
+  "pl": [
+   "Mołdawia"
+  ],
+  "ps": [
+   "مولدووا"
+  ],
+  "pt": [
+   "Moldávia"
+  ],
+  "qu": [
+   "Mulduwa"
+  ],
+  "ro": [
+   "Republica Moldova"
+  ],
+  "ru": [
+   "Молдова"
+  ],
+  "rw": [
+   "Molidova"
+  ],
+  "sd": [
+   "مولدووا"
+  ],
+  "si": [
+   "මෝල්ඩෝවා ජනරජය"
+  ],
+  "sk": [
+   "Moldavsko"
+  ],
+  "sl": [
+   "Moldavija"
+  ],
+  "sm": [
+   "Molotova"
+  ],
+  "sn": [
+   "Moldova"
+  ],
+  "so": [
+   "Moldofa"
+  ],
+  "sq": [
+   "Molldavi"
+  ],
+  "sr": [
+   "Молдавија"
+  ],
+  "st": [
+   "Moldova"
+  ],
+  "sv": [
+   "Moldavien"
+  ],
+  "sw": [
+   "Moldova"
+  ],
+  "ta": [
+   "மல்தோவா"
+  ],
+  "te": [
+   "మోల్డోవా"
+  ],
+  "tg": [
+   "Молдова"
+  ],
+  "th": [
+   "ประเทศมอลโดวา"
+  ],
+  "ti": [
+   "ሞልዶቫ"
+  ],
+  "tk": [
+   "Moldawiýa"
+  ],
+  "tl": [
+   "Moldova"
+  ],
+  "to": [
+   "Molotova"
+  ],
+  "tr": [
+   "Moldova"
+  ],
+  "tt": [
+   "Молдова"
+  ],
+  "ug": [
+   "مولدوۋا"
+  ],
+  "uk": [
+   "Молдова"
+  ],
+  "ur": [
+   "مالدووا"
+  ],
+  "uz": [
+   "Moldova"
+  ],
+  "vi": [
+   "Moldova"
+  ],
+  "xh": [
+   "IMoldova"
+  ],
+  "yo": [
+   "Móldófà"
+  ],
+  "zh": [
+   "摩尔多瓦",
+   "摩爾多瓦"
+  ],
+  "zu": [
+   "IMoldova"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "إمارة البُغدان",
+   "البغدان",
+   "جمهورية مولدوفا",
+   "جمهورية مولدوڤا",
+   "مولدافيا"
+  ],
+  "az": [
+   "MR",
+   "Moldaviya",
+   "Moldova Respublikası"
+  ],
+  "bg": [
+   "Република Молдавия",
+   "Република Молдова"
+  ],
+  "ca": [
+   "República de Moldàvia"
+  ],
+  "ckb": [
+   "مۆڵدۆڤا"
+  ],
+  "cs": [
+   "Moldavská republika"
+  ],
+  "cy": [
+   "Besarabia"
+  ],
+  "de": [
+   "Moldawien",
+   "Republik Moldau"
+  ],
+  "el": [
+   "Δημοκρατία της Μολδαβίας",
+   "Μολδαβική Δημοκρατία"
+  ],
+  "en": [
+   "Republic of Moldova"
+  ],
+  "eo": [
+   "Moldava Respubliko",
+   "Respubliko Moldavio"
+  ],
+  "es": [
+   "República de Moldova",
+   "República de Moldovia"
+  ],
+  "fi": [
+   "Moldovan tasavalta"
+  ],
+  "fr": [
+   "République de Moldavie",
+   "République de Moldova",
+   "la République de Moldavie"
+  ],
+  "gl": [
+   "República Moldova"
+  ],
+  "hr": [
+   "Republika Moldavija",
+   "Republika Moldova"
+  ],
+  "hu": [
+   "Moldovai Köztársaság",
+   "Moldávia"
+  ],
+  "ja": [
+   "モルドバ共和国"
+  ],
+  "km": [
+   "ម៉ុលដូវ៉ា",
+   "សាធារណរដ្ឋម៉ុលដាវី"
+  ],
+  "ko": [
+   "몰다비아",
+   "몰도바 공화국"
+  ],
+  "mi": [
+   "Te Whenua o Morotawa"
+  ],
+  "mt": [
+   "Repubblika tal-Moldova"
+  ],
+  "nb": [
+   "Republikken Moldova"
+  ],
+  "nl": [
+   "Moldavie",
+   "Republiek Moldavië"
+  ],
+  "pt": [
+   "Republica Moldova",
+   "Republica da Moldavia",
+   "República Moldova",
+   "República da Moldávia",
+   "🇲🇩"
+  ],
+  "ro": [
+   "Moldavia",
+   "Moldova",
+   "R. Moldova",
+   "Rep. Moldova"
+  ],
+  "ru": [
+   "Молдавия",
+   "Республика Молдавия",
+   "Республика Молдова"
+  ],
+  "sk": [
+   "Moldavská republika"
+  ],
+  "sq": [
+   "Republika e Molldavisë"
+  ],
+  "sv": [
+   "Moldau",
+   "Republiken Moldavien"
+  ],
+  "tt": [
+   "Молдавия"
+  ],
+  "uk": [
+   "Молдавія"
+  ],
+  "vi": [
+   "Cộng hòa Moldova",
+   "md",
+   "mda"
+  ],
+  "zh": [
+   "摩尔多瓦"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "مُلْدَاوِيٌّ",
+   "مُلْدَاوِيَّةٌ",
+   "مُلْدَاوِيُّونَ"
+  ],
+  "bn": [
+   "মলদোভীয়"
+  ],
+  "ca": [
+   "moldau",
+   "moldaus",
+   "moldava"
+  ],
+  "de": [
+   "Moldauer",
+   "Moldauerin",
+   "Moldauerinnen"
+  ],
+  "en": [
+   "Moldavian",
+   "Moldovan"
+  ],
+  "eo": [
+   "moldavo"
+  ],
+  "fr": [
+   "Moldave"
+  ],
+  "ga": [
+   "Moldóvach"
+  ],
+  "he": [
+   "מולדובי",
+   "מולדובית"
+  ],
+  "hu": [
+   "moldáv"
+  ],
+  "it": [
+   "moldava",
+   "moldave",
+   "moldavi",
+   "moldavo"
+  ],
+  "pt": [
+   "moldavo",
+   "moldovo",
+   "moldávico",
+   "moldávio"
+  ],
+  "ro": [
+   "moldovean",
+   "moldoveancă",
+   "moldoveni"
+  ],
+  "ru": [
+   "молдаване",
+   "молдаванин",
+   "молдаванка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Chișinău"
+  ],
+  "am": [
+   "ኪሺንው"
+  ],
+  "ar": [
+   "كيشيناو"
+  ],
+  "az": [
+   "Kişinyov"
+  ],
+  "be": [
+   "Кішынёў"
+  ],
+  "bg": [
+   "Кишинев"
+  ],
+  "bn": [
+   "কিশিনাউ"
+  ],
+  "bo": [
+   "ཅི་སི་ནའུ།"
+  ],
+  "bs": [
+   "Chișinău"
+  ],
+  "ca": [
+   "Chisinau"
+  ],
+  "ckb": [
+   "کیشیناو"
+  ],
+  "cs": [
+   "Kišiněv"
+  ],
+  "cy": [
+   "Chișinău"
+  ],
+  "da": [
+   "Chișinău"
+  ],
+  "de": [
+   "Kischinau"
+  ],
+  "el": [
+   "Κισινάου"
+  ],
+  "en": [
+   "Chișinău"
+  ],
+  "eo": [
+   "Kiŝinevo"
+  ],
+  "es": [
+   "Chisináu"
+  ],
+  "et": [
+   "Chișinău"
+  ],
+  "eu": [
+   "Chisinau"
+  ],
+  "fa": [
+   "کیشیناو"
+  ],
+  "fi": [
+   "Chișinău"
+  ],
+  "fo": [
+   "Chișinău"
+  ],
+  "fr": [
+   "Chișinău"
+  ],
+  "ga": [
+   "Císineá"
+  ],
+  "gl": [
+   "Chișinău"
+  ],
+  "gn": [
+   "Chisináu"
+  ],
+  "gu": [
+   "કીશિનેવ"
+  ],
+  "ha": [
+   "Chisinau"
+  ],
+  "he": [
+   "קישינב"
+  ],
+  "hi": [
+   "चिशिनाउ"
+  ],
+  "hr": [
+   "Kišinjev"
+  ],
+  "ht": [
+   "Chisinaou"
+  ],
+  "hu": [
+   "Chișinău"
+  ],
+  "hy": [
+   "Քիշնև"
+  ],
+  "id": [
+   "Kishinev"
+  ],
+  "is": [
+   "Kisínev"
+  ],
+  "it": [
+   "Chișinău"
+  ],
+  "ja": [
+   "キシナウ"
+  ],
+  "ka": [
+   "კიშინიოვი"
+  ],
+  "kk": [
+   "Кишинев"
+  ],
+  "kn": [
+   "ಚಿಸಿನಾವ್"
+  ],
+  "ko": [
+   "키시너우"
+  ],
+  "ku": [
+   "Chișinău"
+  ],
+  "ky": [
+   "Кишинёв"
+  ],
+  "lb": [
+   "Chișinău"
+  ],
+  "lt": [
+   "Kišiniovas"
+  ],
+  "lv": [
+   "Kišiņeva"
+  ],
+  "mg": [
+   "Chișinău"
+  ],
+  "mi": [
+   "Chișinău"
+  ],
+  "mk": [
+   "Кишињев"
+  ],
+  "ml": [
+   "Chișinău"
+  ],
+  "mn": [
+   "Кишинёв"
+  ],
+  "mr": [
+   "चिशिनाउ"
+  ],
+  "ms": [
+   "Chişinău"
+  ],
+  "mt": [
+   "Chișinău"
+  ],
+  "nb": [
+   "Chișinău"
+  ],
+  "nl": [
+   "Chisinau"
+  ],
+  "pa": [
+   "ਕਿਸ਼ਨਾਓ"
+  ],
+  "pl": [
+   "Kiszyniów"
+  ],
+  "ps": [
+   "کیشیناو"
+  ],
+  "pt": [
+   "Chişinău",
+   "Chișinău"
+  ],
+  "qu": [
+   "Chișinău"
+  ],
+  "ro": [
+   "Chișinău"
+  ],
+  "ru": [
+   "Кишинёв"
+  ],
+  "sd": [
+   "ڪيشيناو"
+  ],
+  "si": [
+   "චිසිනාවු"
+  ],
+  "sk": [
+   "Kišiňov"
+  ],
+  "sl": [
+   "Kišinjev"
+  ],
+  "sn": [
+   "Chișinău"
+  ],
+  "sq": [
+   "Kishinau"
+  ],
+  "sr": [
+   "Кишињев"
+  ],
+  "sv": [
+   "Chișinău"
+  ],
+  "sw": [
+   "Kishineu"
+  ],
+  "ta": [
+   "சிஷினோ"
+  ],
+  "te": [
+   "చిషినో"
+  ],
+  "tg": [
+   "Кишинёв"
+  ],
+  "th": [
+   "คีชีเนา"
+  ],
+  "tk": [
+   "Kişinew"
+  ],
+  "tl": [
+   "Chişinău"
+  ],
+  "to": [
+   "Sīsiniau"
+  ],
+  "tr": [
+   "Kişinev"
+  ],
+  "tt": [
+   "Кишинёв"
+  ],
+  "ug": [
+   "كىشىنېۋ"
+  ],
+  "uk": [
+   "Кишинів"
+  ],
+  "ur": [
+   "کیشیناو"
+  ],
+  "uz": [
+   "Kishinyov"
+  ],
+  "vi": [
+   "Chișinău"
+  ],
+  "yo": [
+   "Chișinău"
+  ],
+  "zh": [
+   "基希涅夫",
+   "基希讷乌"
+  ],
+  "zu": [
+   "i-Chișinău"
+  ]
+ },
+ "region": {
+  "af": [
+   "Bender",
+   "Gagausië"
+  ],
+  "ar": [
+   "ترانسنيستريا",
+   "غاغاوزيا",
+   "مقاطعة أنيني نوي",
+   "مقاطعة أورهي",
+   "مقاطعة أونيتا",
+   "مقاطعة إيدينت",
+   "مقاطعة إيلوفيني",
+   "مقاطعة اونغيني",
+   "مقاطعة باسارابيسكا",
+   "مقاطعة بريسيني",
+   "مقاطعة تاراكليا",
+   "مقاطعة تشيميشليا",
+   "مقاطعة تيلينيشتي",
+   "مقاطعة دروتشيا",
+   "مقاطعة دوباساري",
+   "مقاطعة دوندوسيني",
+   "مقاطعة روشكاني",
+   "مقاطعة ريزاينا",
+   "مقاطعة ستراسيني",
+   "مقاطعة ستيفان فودا",
+   "مقاطعة سوروكا",
+   "مقاطعة سونجري",
+   "مقاطعة شولدانيشتي",
+   "مقاطعة غلوديني",
+   "مقاطعة فاليستي",
+   "مقاطعة فلوريستي",
+   "مقاطعة كالاراسي",
+   "مقاطعة كانتيمير",
+   "مقاطعة كاهول",
+   "مقاطعة كاوشيني",
+   "مقاطعة كريوليني",
+   "مقاطعة ليوفا",
+   "مقاطعة نيسبوريني",
+   "مقاطعة هينسيستي"
+  ],
+  "az": [
+   "Bender",
+   "Briçan rayonu",
+   "Dondüşan rayonu",
+   "Drokievsk rayonu",
+   "Dubasari rayonu",
+   "Faleşt rayonu",
+   "Hinçesti rayonu",
+   "Kantemir rayonu",
+   "Kauşanski rayonu",
+   "Novoannen rayonu",
+   "Qaqauziya"
+  ],
+  "be": [
+   "Архейскі раён",
+   "Аўтаномнае тэрытарыяльнае ўтварэнне з асаблівым прававым статусам Прыднястроўе",
+   "Брычанскі раён",
+   "Гагаузія",
+   "Дандзюшанскі раён",
+   "Дрокіеўскі раён",
+   "Едзінецкі раён",
+   "Каларашскі раён",
+   "Кахульскі раён",
+   "Каўшанскі раён",
+   "Кішынёўскі самаўрад",
+   "Окніцкі раён",
+   "Рышканскі раён",
+   "Страшэнскі раён",
+   "Сынжарэйскі раён",
+   "Тараклійскі раён",
+   "Фалешцкі раён",
+   "Фларэшцкі раён",
+   "Хынчэшцкі раён",
+   "Целянешцкі раён",
+   "муніцыпій Бэлць"
+  ],
+  "bg": [
+   "Бесарабски район",
+   "Бриченски район",
+   "Гагаузия",
+   "Голденски район",
+   "Дондушенски район",
+   "Дрокиевски район",
+   "Дубосарски район",
+   "Единецки район",
+   "Кантемирски район",
+   "Каушенски район",
+   "Кахулски район",
+   "Криуленски район",
+   "Кълърашки район",
+   "Леовски район",
+   "Ниспоренски район",
+   "Новоаненски район",
+   "Окницки район",
+   "Орхеевски район",
+   "Резински район",
+   "Ръшкански район",
+   "Сорокски район",
+   "Страшенски район",
+   "Сънджерейски район",
+   "Тараклийски район",
+   "Телнещки район",
+   "Унгенски район",
+   "Фалещки район",
+   "Флорещки район",
+   "Хънчещки район",
+   "Чимишлийски район",
+   "Шолданещки район",
+   "Щефанводски район",
+   "Яловенски район"
+  ],
+  "bn": [
+   "আনগেনি জেলা",
+   "আনেনি নোই জেলা",
+   "এডিনেত জেলা",
+   "ওকনিতা জেলা",
+   "ওরহেয় জেলা",
+   "কান্তেমির জেলা",
+   "কালারাসি জেলা",
+   "কাসেরি জেলা",
+   "কাহোল জেলা",
+   "কিমিসিলা জেলা",
+   "ক্রিলেনি জেলা",
+   "গাগাউজিয়া",
+   "গ্লুডেনি জেলা",
+   "ডনডোসেনি জেলা",
+   "ডোবাসারি জেলা",
+   "ড্রোকাইয়া জেলা",
+   "তারাকলিয়া জেলা",
+   "তেলেনেস্তি জেলা",
+   "নিস্পরেনি জেলা",
+   "ফালেস্তি জেলা",
+   "ফ্লরেস্তি জেলা",
+   "বাশারাবিয়াস্কা জেলা",
+   "ব্রিকেনি জেলা",
+   "রিসকানি জেলা",
+   "রেজিনা জেলা",
+   "লালোভেনি জেলা",
+   "লিওভা জেলা",
+   "সরোকা জেলা",
+   "সিঙ্গেরি জেলা",
+   "সোল্ডানেস্তি জেলা",
+   "স্টেফান ভোদা জেলা",
+   "স্ট্রাসেনি জেলা",
+   "হিনকেস্তি জেলা"
+  ],
+  "bs": [
+   "Bender"
+  ],
+  "ca": [
+   "Bender",
+   "Bălți",
+   "Chisinau",
+   "Districte d'Edineț",
+   "Districte de Cahul",
+   "Districte de Falești",
+   "Districte de Șoldănești",
+   "Districte de Ștefan Vodă",
+   "Gagaúsia",
+   "Unitats Administratives Territorials de la Ribera Esquerra del Dnièster",
+   "districte d'Anenii Noi",
+   "districte d'Ocnița",
+   "districte d'Orhei",
+   "districte d'Ungheni",
+   "districte de Basarabeasca",
+   "districte de Briceni",
+   "districte de Cantemir",
+   "districte de Cimișlia",
+   "districte de Criuleni",
+   "districte de Călărași",
+   "districte de Căușeni",
+   "districte de Dondușeni",
+   "districte de Drochia",
+   "districte de Dubăsari",
+   "districte de Florești",
+   "districte de Glodeni",
+   "districte de Hîncești",
+   "districte de Ialoveni",
+   "districte de Leova",
+   "districte de Nisporeni",
+   "districte de Rezina",
+   "districte de Rîșcani",
+   "districte de Soroca",
+   "districte de Strășeni",
+   "districte de Sîngerei",
+   "districte de Taraclia",
+   "districte de Telenești"
+  ],
+  "cs": [
+   "Autonomní územně správní jednotka se zvláštním statusem Podněstří",
+   "Bender",
+   "Gagauzsko",
+   "Kišiněvská municipalita",
+   "Okres Anenii Noi",
+   "Okres Basarabeasca",
+   "Okres Briceni",
+   "Okres Cahul",
+   "Okres Cantemir",
+   "Okres Cimișlia",
+   "Okres Criuleni",
+   "Okres Călărași",
+   "Okres Căușeni",
+   "Okres Dondușeni",
+   "Okres Drochia",
+   "Okres Dubăsari",
+   "Okres Edineț",
+   "Okres Florești",
+   "Okres Fălești",
+   "Okres Glodeni",
+   "Okres Hîncești",
+   "Okres Ialoveni",
+   "Okres Leova",
+   "Okres Nisporeni",
+   "Okres Ocnița",
+   "Okres Orhei",
+   "Okres Rezina",
+   "Okres Rîșcani",
+   "Okres Soroca",
+   "Okres Strășeni",
+   "Okres Sîngerei",
+   "Okres Taraclia",
+   "Okres Telenești",
+   "Okres Ungheni",
+   "Okres Șoldănești",
+   "Okres Ștefan Vodă"
+  ],
+  "cy": [
+   "Bender",
+   "Bwrdeistref Bălți",
+   "Bwrdeistref Chișinău",
+   "Gagauzia"
+  ],
+  "da": [
+   "Administrative territoriale enheder på venstre bred af Dnestr",
+   "Anenii Noi distrikt",
+   "Basarabeasca distrikt",
+   "Bender",
+   "Briceni distrikt",
+   "Bălți",
+   "Cahul distrikt",
+   "Cantemir distrikt",
+   "Chișinău",
+   "Cimișlia distrikt",
+   "Criuleni distrikt",
+   "Călărași distrikt",
+   "Căușeni distrikt",
+   "Dondușeni distrikt",
+   "Drochia distrikt",
+   "Dubăsari distrikt",
+   "Edineț distrikt",
+   "Florești distrikt",
+   "Fălești distrikt",
+   "Gagausien",
+   "Glodeni distrikt",
+   "Hîncești distrikt",
+   "Ialoveni distrikt",
+   "Leova distrikt",
+   "Nisporeni distrikt",
+   "Ocnița distrikt",
+   "Orhei distrikt",
+   "Rezina distrikt",
+   "Rîșcani distrikt",
+   "Soroca distrikt",
+   "Strășeni distrikt",
+   "Sîngerei distrikt",
+   "Taraclia distrikt",
+   "Telenești distrikt",
+   "Ungheni distrikt",
+   "Șoldănești distrikt",
+   "Ștefan Vodă distrikt"
+  ],
+  "de": [
+   "Bender",
+   "Gagausien",
+   "Rajon Anenii Noi",
+   "Rajon Basarabeasca",
+   "Rajon Briceni",
+   "Rajon Cahul",
+   "Rajon Cantemir",
+   "Rajon Cimișlia",
+   "Rajon Criuleni",
+   "Rajon Călărași",
+   "Rajon Căușeni",
+   "Rajon Dondușeni",
+   "Rajon Drochia",
+   "Rajon Dubăsari",
+   "Rajon Edineț",
+   "Rajon Florești",
+   "Rajon Fălești",
+   "Rajon Glodeni",
+   "Rajon Hîncești",
+   "Rajon Ialoveni",
+   "Rajon Leova",
+   "Rajon Nisporeni",
+   "Rajon Ocnița",
+   "Rajon Orhei",
+   "Rajon Rezina",
+   "Rajon Rîșcani",
+   "Rajon Soroca",
+   "Rajon Strășeni",
+   "Rajon Sîngerei",
+   "Rajon Taraclia",
+   "Rajon Telenești",
+   "Rajon Ungheni",
+   "Rajon Șoldănești",
+   "Rajon Ștefan Vodă"
+  ],
+  "el": [
+   "Ανένιι Νόι",
+   "Γκαγκαουζία",
+   "Δήμος Κισινάου",
+   "Εντινέτ",
+   "Επαρχία Σολντανέστι",
+   "Ιαλοβένι",
+   "Καλαράσι",
+   "Καντεμίρ",
+   "Καχούλ",
+   "Κιμισλία",
+   "Κοσένι",
+   "Κριουλένι",
+   "Λεόβα",
+   "Μπασαραμπεάσκα",
+   "Μπριτσένι",
+   "Νισπορένι",
+   "Ντοντουσένι",
+   "Ντουμπασάρι",
+   "Ντρότσια",
+   "Οκνίτα",
+   "Ορχέι",
+   "Ουνγκένι",
+   "Ραϊόν του Γκλοντένι",
+   "Ρεζίνα",
+   "Ρισκάνι",
+   "Σίνγκερεϊ",
+   "Σορόκα",
+   "Στεφάν Βόντα",
+   "Στρασένι",
+   "Ταρακλία",
+   "Τελενέστι",
+   "Φαλέστι",
+   "Φλορέστι",
+   "Χινκέστι"
+  ],
+  "en": [
+   "Administrative-Territorial Units of the Left Bank of the Dniester",
+   "Anenii Noi District",
+   "Basarabeasca District",
+   "Bender Municipality",
+   "Briceni District",
+   "Bălți Municipality",
+   "Cahul District",
+   "Cantemir District",
+   "Chișinău Municipality",
+   "Cimișlia District",
+   "Criuleni District",
+   "Călărași District",
+   "Căușeni District",
+   "Dondușeni District",
+   "Drochia District",
+   "Dubăsari District",
+   "Edineț District",
+   "Florești District",
+   "Fălești District",
+   "Gagauzia",
+   "Glodeni District",
+   "Hîncești District",
+   "Ialoveni District",
+   "Leova District",
+   "Nisporeni District",
+   "Ocnița District",
+   "Orhei District",
+   "Rezina District",
+   "Rîșcani District",
+   "Soroca District",
+   "Strășeni District",
+   "Sîngerei District",
+   "Taraclia District",
+   "Telenești District",
+   "Ungheni District",
+   "Șoldănești District",
+   "Ștefan Vodă District"
+  ],
+  "eo": [
+   "Administraj-Teritoriaj Unuoj de la Maldekstra Flanko de Dnestro",
+   "Bender",
+   "Gagauzio",
+   "distrikto Ialoveni"
+  ],
+  "es": [
+   "Bender",
+   "Distrito de Anenii Noi",
+   "Distrito de Basarabeasca",
+   "Distrito de Briceni",
+   "Distrito de Cahul",
+   "Distrito de Cantemir",
+   "Distrito de Cimișlia",
+   "Distrito de Criuleni",
+   "Distrito de Călărași",
+   "Distrito de Căușeni",
+   "Distrito de Dondușeni",
+   "Distrito de Drochia",
+   "Distrito de Dubăsari",
+   "Distrito de Edineț",
+   "Distrito de Florești",
+   "Distrito de Fălești",
+   "Distrito de Glodeni",
+   "Distrito de Hîncești",
+   "Distrito de Ialoveni",
+   "Distrito de Leova",
+   "Distrito de Nisporeni",
+   "Distrito de Ocnița",
+   "Distrito de Orhei",
+   "Distrito de Rezina",
+   "Distrito de Rîșcani",
+   "Distrito de Soroca",
+   "Distrito de Strășeni",
+   "Distrito de Sîngerei",
+   "Distrito de Taraclia",
+   "Distrito de Telenești",
+   "Distrito de Ungheni",
+   "Distrito de Șoldănești",
+   "Distrito de Ștefan Vodă",
+   "Gagaúzia",
+   "Unidad territorial autónoma con un estatus jurídico especial Transnistria"
+  ],
+  "et": [
+   "Basarabeasca rajoon",
+   "Bender",
+   "Dnestri vasakkalda autonoomne territoriaalüksus",
+   "Gagauusia",
+   "Taraclia rajoon",
+   "Ungheni maakond"
+  ],
+  "eu": [
+   "Bender",
+   "Gagauzia"
+  ],
+  "fa": [
+   "ناحیه اورهئی",
+   "ناحیه ایالوونی",
+   "ناحیه بریسنی",
+   "ناحیه تاراکلیا",
+   "ناحیه دروچیا",
+   "ناحیه دوبوساری",
+   "ناحیه رزینا",
+   "ناحیه ریچانی",
+   "ناحیه سوروکا",
+   "ناحیه فلورشتی",
+   "ناحیه نیسپورنی",
+   "ناحیه کانتمیر",
+   "ناحیه کریولنی",
+   "ناحیه گلودنی",
+   "واحدهای اداری-سرزمینی کرانه چپ دنیستر",
+   "گاگائوزیا"
+  ],
+  "fi": [
+   "Anenii Noin piiri",
+   "Basarabeascan piiri",
+   "Bender",
+   "Bricenin piiri",
+   "Cahulin piiri",
+   "Cantemirin piiri",
+   "Cimișlian piiri",
+   "Criulenin piiri",
+   "Călărașin piiri",
+   "Căușenin piiri",
+   "Dondușenin piiri",
+   "Drochian piiri",
+   "Dubăsarin piiri",
+   "Edinețin piiri",
+   "Floreștin piiri",
+   "Făleștin piiri",
+   "Gagauzia",
+   "Glodenin piiri",
+   "Hînceștin piiri",
+   "Ialovenin piiri",
+   "Leovan piiri",
+   "Nisporenin piiri",
+   "Ocnițan piiri",
+   "Orhein piiri",
+   "Rezinan piiri",
+   "Rîșcanin piiri",
+   "Sorocan piiri",
+   "Strășenin piiri",
+   "Sîngerein piiri",
+   "Taraclian piiri",
+   "Teleneștin piiri",
+   "Unghenin piiri",
+   "Șoldăneștin piiri",
+   "Ștefan Vodăn piiri"
+  ],
+  "fo": [
+   "Bender"
+  ],
+  "fr": [
+   "Anenii Noi",
+   "Basarabeasca",
+   "Briceni",
+   "Cahul",
+   "Cantemir",
+   "Cimișlia",
+   "Criuleni",
+   "Călărași",
+   "Căușeni",
+   "Dondușeni",
+   "Drochia",
+   "Dubăsari",
+   "Edineț",
+   "Falești",
+   "Florești",
+   "Gagaouzie",
+   "Glodeni",
+   "Hîncești",
+   "Ialoveni",
+   "Leova",
+   "Municipalité de Bender",
+   "Municipalité de Bălți",
+   "Municipalité de Chișinău",
+   "Nisporeni",
+   "Ocnița",
+   "Rezina",
+   "Rîșcani",
+   "Soroca",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Telenești",
+   "Transnistrie",
+   "Ungheni",
+   "raion d'Orhei",
+   "Șoldănești",
+   "Ștefan Vodă"
+  ],
+  "ga": [
+   "Bender"
+  ],
+  "gl": [
+   "Bender",
+   "Bălți",
+   "Distrito de Anenii Noi",
+   "Distrito de Basarabeasca",
+   "Distrito de Briceni",
+   "Distrito de Cahul",
+   "Distrito de Cantemir",
+   "Distrito de Călărași",
+   "Distrito de Căușeni",
+   "Distrito de Rîșcani",
+   "Distrito de Șoldănești",
+   "Gagauzia"
+  ],
+  "gu": [
+   "અનેની નોઇ જિલ્લો",
+   "ઈઅલોવેની જિલ્લો",
+   "ઉંઘેની જિલ્લો",
+   "એડિનેટ જિલ્લો",
+   "ઓરહેઇ જિલ્લો",
+   "ઓસ્નીટા જિલ્લો",
+   "કાઉસેની જિલ્લો",
+   "કાહુલ જિલ્લો",
+   "કેન્ટેમિર જિલ્લો",
+   "કેલારાસી જિલ્લો",
+   "ક્રિઉલેની જિલ્લો",
+   "ગાગાઉઝિયા",
+   "ગ્લોડેની જિલ્લો",
+   "ટેલેનેસ્ટી જિલ્લો",
+   "ડોન્ડ્યુસેની જિલ્લો",
+   "ડ્રોચિયા જિલ્લો",
+   "તરાક્લિયા જિલ્લો",
+   "દુબાસારી જિલ્લો",
+   "નિસ્પોરેની જિલ્લો",
+   "ફલેસ્ટી જિલ્લો",
+   "ફ્લોરેસ્ટી જિલ્લો",
+   "બાસારબેશા જિલ્લો",
+   "બ્રિસેની જિલ્લો",
+   "રિસની જિલ્લો",
+   "રેઝીના જિલ્લો",
+   "લિઓવા જિલ્લો",
+   "સિન્ગેરી જિલ્લો",
+   "સિમિસ્લિયા જિલ્લો",
+   "સોરોકા જિલ્લો",
+   "સોલ્ડેનેસ્ટી જિલ્લો",
+   "સ્ટેફન વોડા જિલ્લો",
+   "સ્ટ્રાસેની જિલ્લો",
+   "હિન્સેસ્ટી જિલ્લો"
+  ],
+  "ha": [
+   "Bender",
+   "Gundumar Dondușeni",
+   "Yankin Gudanarwa na Yankin Hagu na Dniester"
+  ],
+  "he": [
+   "אנני נוי",
+   "גגאוזיה",
+   "מחוז אונגני",
+   "קלאראשי"
+  ],
+  "hi": [
+   "अननीई नोई जिला",
+   "उंगेनी जिला",
+   "एडिनेट जिला",
+   "ऑकनिटा जिला",
+   "औरहेई ज़िला",
+   "कालारासी जिला",
+   "काहुल जिला",
+   "किमिस्लिया जिला",
+   "कैन्तेमिर जिला",
+   "कौसेनी जिला",
+   "क्रिऊलेनी जिला",
+   "गगाउज़िया",
+   "ग्लोडेनी जिला",
+   "टेराक्लाया जिला",
+   "टेलेनेस्टी जिला",
+   "दुबेसरी जिला",
+   "दोंदुसेनी जिला",
+   "द्रोचिया जिला",
+   "निस्पोरनी जिला",
+   "फैलेस्टी जिला",
+   "फ्लोरेस्टी जिला",
+   "बसाराबीसाका ज़िला",
+   "ब्रिसेनी जिला",
+   "रिस्कानी जिला",
+   "रेजिना जिला",
+   "लालोवेनी जिला",
+   "लिओवा जिला",
+   "सिंगेरी जिला",
+   "सोरोका जिला",
+   "सोल्डानेस्ती जिला",
+   "स्टेफन वोडा जिला",
+   "स्त्रसेनी जिला",
+   "हिंसेस्टी जिला"
+  ],
+  "hr": [
+   "Bender",
+   "Gagauzija"
+  ],
+  "ht": [
+   "Bender"
+  ],
+  "hu": [
+   "Anenii Noi járás",
+   "Basarabeasca járás",
+   "Bender",
+   "Briceni járás",
+   "Cahul járás",
+   "Cantemir járás",
+   "Cimișlia járás",
+   "Călărași járás",
+   "Căușeni járás",
+   "Gagauzia",
+   "Șoldănești járás"
+  ],
+  "hy": [
+   "Գագաուզիյա",
+   "Հնչեշտի շրջան",
+   "Սորոկի շրջան",
+   "Քիշինև",
+   "Օրգեևի շրջան",
+   "Ֆլորեստսկի շրջան"
+  ],
+  "id": [
+   "Bender",
+   "Gagauzia",
+   "Raionul Anenii Noi",
+   "Raionul Basarabeasca",
+   "Raionul Briceni",
+   "Raionul Cahul",
+   "Raionul Cantemir",
+   "Raionul Cimișlia",
+   "Raionul Criuleni",
+   "Raionul Călărași",
+   "Raionul Căușeni",
+   "Raionul Dondușeni",
+   "Raionul Drochia",
+   "Raionul Dubăsari",
+   "Raionul Edineț",
+   "Raionul Florești",
+   "Raionul Fălești",
+   "Raionul Glodeni",
+   "Raionul Hîncești",
+   "Raionul Ialoveni",
+   "Raionul Leova",
+   "Raionul Nisporeni",
+   "Raionul Ocnița",
+   "Raionul Orhei",
+   "Raionul Rezina",
+   "Raionul Rîșcani",
+   "Raionul Soroca",
+   "Raionul Strășeni",
+   "Raionul Sîngerei",
+   "Raionul Taraclia",
+   "Raionul Telenești",
+   "Raionul Ungheni",
+   "Raionul Șoldănești",
+   "Raionul Ștefan Vodă"
+  ],
+  "ig": [
+   "Bender"
+  ],
+  "is": [
+   "Bender",
+   "Gagásía"
+  ],
+  "it": [
+   "Bender",
+   "Bălți",
+   "Chișinău",
+   "Gagauzia",
+   "distretto di Anenii Noi",
+   "distretto di Basarabeasca",
+   "distretto di Briceni",
+   "distretto di Cahul",
+   "distretto di Cantemir",
+   "distretto di Cimișlia",
+   "distretto di Criuleni",
+   "distretto di Călărași",
+   "distretto di Căușeni",
+   "distretto di Dondușeni",
+   "distretto di Drochia",
+   "distretto di Dubăsari",
+   "distretto di Edineț",
+   "distretto di Florești",
+   "distretto di Fălești",
+   "distretto di Glodeni",
+   "distretto di Hîncești",
+   "distretto di Ialoveni",
+   "distretto di Leova",
+   "distretto di Nisporeni",
+   "distretto di Ocnița",
+   "distretto di Orhei",
+   "distretto di Rezina",
+   "distretto di Rîșcani",
+   "distretto di Soroca",
+   "distretto di Strășeni",
+   "distretto di Sîngerei",
+   "distretto di Taraclia",
+   "distretto di Telenești",
+   "distretto di Ungheni",
+   "distretto di Șoldănești",
+   "distretto di Ștefan Vodă",
+   "unità amministrative territoriali della sponda sinistra del Dnestr"
+  ],
+  "ja": [
+   "アネニイ・ノイ県",
+   "ウンゲニ県",
+   "エディネツ県",
+   "オクニタ県",
+   "オルゲイ県",
+   "カウシェニ県",
+   "カフル県",
+   "カララシ県",
+   "カンテミール県",
+   "ガガウズ自治区",
+   "クリウレニ県",
+   "グロデニ県",
+   "シュテファン・ボーダ県",
+   "シンジェレイ県",
+   "ストラセニ県",
+   "ソルダネシュティ県",
+   "ソロカ県",
+   "タラクリア県",
+   "チミシリア県",
+   "テレネシュティ県",
+   "ドゥベサリ県",
+   "ドロキア県",
+   "ドンドゥセニ県",
+   "ニスポレニ県",
+   "バサラベアスカ県",
+   "ヒンチェシュティ県",
+   "ファレシュティ県",
+   "フロレシュティ県",
+   "ブリチェニー県",
+   "ヤロベニ県",
+   "リスカニ県",
+   "レオバ県",
+   "レジナ県",
+   "沿ドニエストル地域"
+  ],
+  "ka": [
+   "ანენი-ნოის რაიონი",
+   "ბასარაბეასკის რაიონი",
+   "ბრიჩენის რაიონი",
+   "გაგაუზია",
+   "გლოდენის რაიონი",
+   "დონდუშენის რაიონი",
+   "დროკიის რაიონი",
+   "დუბესარის რაიონი",
+   "ედინეცის რაიონი",
+   "იალოვენის რაიონი",
+   "კაგულის რაიონი",
+   "კანტემირის რაიონი",
+   "კელერაშის რაიონი",
+   "კეუშენის რაიონი",
+   "კრიულენის რაიონი",
+   "ლეოვის რაიონი",
+   "ნისპორენის რაიონი",
+   "ოკნიცის რაიონი",
+   "ორჰეის რაიონი",
+   "რეზინის რაიონი",
+   "რიშკანის რაიონი",
+   "სინჯერეის რაიონი",
+   "სოროკის რაიონი",
+   "სტრეშენის რაიონი",
+   "ტარაკლიის რაიონი",
+   "ტელენეშტის რაიონი",
+   "უნგენის რაიონი",
+   "ფელეშტის რაიონი",
+   "ფლორეშტის რაიონი",
+   "შოლდენეშტის რაიონი",
+   "შტეფან-ვოდეს რაიონი",
+   "ჩიმიშლიის რაიონი",
+   "ჰინჩეშტის რაიონი"
+  ],
+  "kk": [
+   "Гәгәузия",
+   "Калараш ауданы"
+  ],
+  "kl": [
+   "Bender"
+  ],
+  "kn": [
+   "ಅನೆನಿ ನೋಯಿ ಜಿಲ್ಲೆ",
+   "ಉಂಗೆನಿ ಜಿಲ್ಲೆ",
+   "ಎಡಿನೆಟ್ ಜಿಲ್ಲೆ",
+   "ಐಲೋವೆನಿ ಜಿಲ್ಲೆ",
+   "ಒರೈ ಜಿಲ್ಲೆ",
+   "ಓಕ್ನಿಟಾ ಜಿಲ್ಲೆ",
+   "ಕಯೂಸ್ಸೆನಿ ಜಿಲ್ಲೆ",
+   "ಕಾಹುಲ್ ಜಿಲ್ಲೆ",
+   "ಕ್ಯಾಂಟೆಮಿರ್ ಜಿಲ್ಲೆ",
+   "ಕ್ಯಾಲಾರಾಶಿ ಜಿಲ್ಲೆ",
+   "ಕ್ರೂಲೆನಿ ಜಿಲ್ಲೆ",
+   "ಗಾಗುಜಿಯ",
+   "ಗ್ಲೋಡೆನಿ ಜಿಲ್ಲೆ",
+   "ಟರಾಕ್ಲಿಯಾ ಜಿಲ್ಲೆ",
+   "ಟೆಲೆನೆಸ್ತಿ ಜಿಲ್ಲೆ",
+   "ಡುಬಸರಿ ಜಿಲ್ಲೆ",
+   "ಡೋಂಡುಸ್ಸೆನಿ ಜಿಲ್ಲೆ",
+   "ಡ್ರೋಶಿಯಾ ಜಿಲ್ಲೆ",
+   "ನಿಸ್ಪೊರೆನಿ ಜಿಲ್ಲೆ",
+   "ಫಾಲೆಸ್ಟಿ ಜಿಲ್ಲೆ",
+   "ಫ್ಲೋರೆಸ್ಟಿ ಜಿಲ್ಲೆ",
+   "ಬಸಾರಬೀಸ್ಕಾ ಜಿಲ್ಲೆ",
+   "ಬ್ರಿಕೆನಿ ಜಿಲ್ಲೆ",
+   "ರಿಸ್ಕನಿ ಜಿಲ್ಲೆ",
+   "ರೆಝಿನಾ ಜಿಲ್ಲೆ",
+   "ಲೆವಾ ಜಿಲ್ಲೆ",
+   "ಸಲ್ಡಾನೆಸ್ಟಿ ಜಿಲ್ಲೆ",
+   "ಸಿಂಗೇರಿ ಜಿಲ್ಲೆ",
+   "ಸಿಮಿಸ್ಲಿಯಾ ಜಿಲ್ಲೆ",
+   "ಸೊರೊಕಾ ಜಿಲ್ಲೆ",
+   "ಸ್ಟೆಫಾನ್ ವೋಡಾ ಜಿಲ್ಲೆ",
+   "ಸ್ಟ್ರಾಷೆನಿ ಜಿಲ್ಲೆ",
+   "ಹಿನ್ಸ್ಟಿ ಜಿಲ್ಲೆ"
+  ],
+  "ko": [
+   "가가우지아",
+   "글로데니구",
+   "니스포레니구",
+   "돈두셰니구",
+   "두버사리구",
+   "드로키아구",
+   "레오바구",
+   "레지나구",
+   "르슈카니구",
+   "바사라베아스카구",
+   "브리체니구",
+   "소로카구",
+   "숄더네슈티구",
+   "슈테판보더구",
+   "스트러셰니구",
+   "슨제레이구",
+   "아네니노이구",
+   "에디네츠구",
+   "오르헤이구",
+   "오크니차구",
+   "운게니구",
+   "이알로베니구",
+   "치미슐리아구",
+   "카훌구",
+   "칸테미르구",
+   "커우셰니구",
+   "컬러라시구",
+   "크리울레니구",
+   "타라클리아구",
+   "텔레네슈티구",
+   "트란스니스트리아 자치 영토 단위",
+   "펄레슈티구",
+   "플로레슈티구",
+   "흔체슈티구"
+  ],
+  "ku": [
+   "Bender"
+  ],
+  "ky": [
+   "Гагаузия"
+  ],
+  "lb": [
+   "Bender"
+  ],
+  "lt": [
+   "Basarabiaskos rajonas",
+   "Bričenio rajonas",
+   "Dondušenio rajonas",
+   "Drokijos rajonas",
+   "Dubosarų rajonas",
+   "Feleščio rajonas",
+   "Floreščio rajonas",
+   "Gagaūzija",
+   "Glodenio rajonas",
+   "Hinčeščio rajonas",
+   "Jalovenio rajonas",
+   "Jedineco rajonas",
+   "Kahulio rajonas",
+   "Kantemyro rajonas",
+   "Kelerašio rajonas",
+   "Keušenio rajonas",
+   "Kišiniovo municipijus",
+   "Kriulenio rajonas",
+   "Leovos rajonas",
+   "Naujųjų Anėnų rajonas",
+   "Nisporenio rajonas",
+   "Oknicos rajonas",
+   "Orhėjaus rajonas",
+   "Raškanio rajonas",
+   "Rezinos rajonas",
+   "Sindžerėjaus rajonas",
+   "Sorokos rajonas",
+   "Strešenio rajonas",
+   "Taraklijos rajonas",
+   "Teleneščio rajonas",
+   "Ungenio rajonas",
+   "Čimišlijos rajonas",
+   "Šoldeneščio rajonas",
+   "Štefan Vodės rajonas"
+  ],
+  "lv": [
+   "Aneni Nojas rajons",
+   "Besarabjaskas rajons",
+   "Bričenu rajons",
+   "Dondušenu rajons",
+   "Drokijas rajons",
+   "Dubesaru rajons",
+   "Feleštu rajons",
+   "Floreštu rajons",
+   "Gagauzija",
+   "Glodenu rajons",
+   "Hinčeštu rajons",
+   "Jalovenu rajons",
+   "Jedinecas rajons",
+   "Kahulas rajons",
+   "Kantemiras rajons",
+   "Kelerasu rajons",
+   "Keušenu rajons",
+   "Krjulenu rajons",
+   "Leovas rajons",
+   "Nisperonu rajons",
+   "Oknicas rajons",
+   "Orhejas rajons",
+   "Rezinas rajons",
+   "Riškanu rajons",
+   "Sindžerejas rajons",
+   "Sorokas rajons",
+   "Strešenu rajons",
+   "Taraklijas rajons",
+   "Teleneštu rajons",
+   "Ungenu rajons",
+   "Čimišlijas rajons",
+   "Šoldeneštu rajons",
+   "Štefanvodes rajons"
+  ],
+  "mg": [
+   "Bender"
+  ],
+  "mk": [
+   "Бесарабјаска",
+   "Бричен",
+   "Гагаузија",
+   "Глодени",
+   "Дондушени",
+   "Дрокија",
+   "Единец",
+   "Нови Анени",
+   "Окница",
+   "Ришкани",
+   "Синџереј",
+   "Сорока (реон)",
+   "Фалешт",
+   "Штефан Вода"
+  ],
+  "mn": [
+   "Гагауз нутаг"
+  ],
+  "mr": [
+   "अननी नोई जिल्हा",
+   "इलावेनी जिल्हा",
+   "ऊनघेणी जिल्हा",
+   "एडिनट जिल्हा",
+   "ओकिन्टा जिल्हा",
+   "ओरिई जिल्हा",
+   "कांटिमिर जिल्हा",
+   "काहुल जिल्हा",
+   "कुसेनी जिल्हा",
+   "कॅलॅझी जिल्हा",
+   "गॅगाउझिया",
+   "ग्लोडेनी जिल्हा",
+   "ड्रॉचीया जिल्हा",
+   "तारकिया जिल्हा",
+   "तेलनेस्टी जिल्हा",
+   "दुबेसीरी जिल्हा",
+   "दोंडिसेनी जिल्हा",
+   "निस्पोरनी जिल्हा",
+   "फलेस्टी जिल्हा",
+   "फ्लॉरेस्टी जिल्हा",
+   "बसराबेसा जिल्हा",
+   "ब्रिसनी जिल्हा",
+   "रिसकानी जिल्हा",
+   "रेजिना जिल्हा",
+   "लिओवा जिल्हा",
+   "शिउलेने जिल्हा",
+   "सिनेगेरी जिल्हा",
+   "सिमिस्टलिया जिल्हा",
+   "सेट्फ़न वोडा जिल्हा",
+   "सोरकोआ जिल्हा",
+   "सोल्डनेस्टी जिल्हा",
+   "स्ट्रसेनी जिल्हा",
+   "हेंस्टेटी जिल्हा"
+  ],
+  "ms": [
+   "Anenii Noi District",
+   "Basarabeasca District",
+   "Bender",
+   "Briceni District",
+   "Cahul District",
+   "Calarasi District",
+   "Cantemir District",
+   "Causeni District",
+   "Criuleni District",
+   "Daerah Dubasari",
+   "Daerah Soldanesti",
+   "Donduseni District",
+   "Drochia District",
+   "Edinet District",
+   "Falesti District",
+   "Floresti District",
+   "Gagauzia",
+   "Glodeni District",
+   "Hincesti District",
+   "Ialoveni District",
+   "Leova District",
+   "Mukim Cimislia",
+   "Nisporeni District",
+   "Ocnita District",
+   "Orhei District",
+   "Rezina District",
+   "Riscani District",
+   "Singerei District",
+   "Soroca District",
+   "Stefan Voda District",
+   "Straseni District",
+   "Taraclia District",
+   "Telenesti District",
+   "Ungheni District"
+  ],
+  "mt": [
+   "Bender"
+  ],
+  "nb": [
+   "Administrativt territoriale enheter på venstre bredd av Dnestr",
+   "Anenii Noi",
+   "Basarabeasca",
+   "Bender",
+   "Briceni",
+   "Cahul",
+   "Cantemir",
+   "Cimișlia",
+   "Criuleni",
+   "Călărași",
+   "Căușeni",
+   "Dondușeni",
+   "Drochia",
+   "Dubășari",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Gagaus",
+   "Glodeni",
+   "Hîncești",
+   "Ialoveni",
+   "Leova",
+   "Nisporeni",
+   "Ocnița",
+   "Orhei",
+   "Rezina",
+   "Rîșcani",
+   "Soroca",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Telenești",
+   "Ungheni",
+   "Șoldănești",
+   "Ștefan Vodă"
+  ],
+  "nl": [
+   "Anenii Noi",
+   "Basarabeasca",
+   "Bender",
+   "Briceni",
+   "Bălți",
+   "Cahul",
+   "Cantemir",
+   "Chisinau",
+   "Cimișlia",
+   "Călărași",
+   "Căușeni",
+   "District Criuleni",
+   "Dondușeni",
+   "Drochia",
+   "Dubăsari",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Gagaoezië",
+   "Glodeni",
+   "Hîncești",
+   "Ialoveni",
+   "Leova",
+   "Nisporeni",
+   "Ocnița",
+   "Orhei",
+   "Rezina",
+   "Rîșcani",
+   "Soroca",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Telenești",
+   "Ungheni",
+   "Șoldănești",
+   "Ștefan Vodă"
+  ],
+  "pl": [
+   "Bender",
+   "Gagauzja",
+   "Rejon Anenii Noi",
+   "Rejon Basarabeasca",
+   "Rejon Briceni",
+   "Rejon Cantemir",
+   "Rejon Cimișlia",
+   "Rejon Criuleni",
+   "Rejon Călărași",
+   "Rejon Căușeni",
+   "Rejon Dondușeni",
+   "Rejon Drochia",
+   "Rejon Dubosary",
+   "Rejon Florești",
+   "Rejon Fălești",
+   "Rejon Glodeni",
+   "Rejon Hîncești",
+   "Rejon Ialoveni",
+   "Rejon Jedyńce",
+   "Rejon Kaguł",
+   "Rejon Leova",
+   "Rejon Nisporeni",
+   "Rejon Ocnița",
+   "Rejon Orgiejów",
+   "Rejon Rezina",
+   "Rejon Rîșcani",
+   "Rejon Soroca",
+   "Rejon Strășeni",
+   "Rejon Sîngerei",
+   "Rejon Taraclia",
+   "Rejon Telenești",
+   "Rejon Ungheni",
+   "Rejon Șoldănești",
+   "Rejon Ștefan Vodă"
+  ],
+  "pt": [
+   "Anenii Noi",
+   "Basarabeasca",
+   "Bender",
+   "Briceni",
+   "Briceni (condado)",
+   "Cahul (distrito)",
+   "Cantemir",
+   "Chișinău",
+   "Cimișlia",
+   "Criuleni",
+   "Călărași",
+   "Căușeni",
+   "Distrito de Soroca",
+   "Dondușeni",
+   "Drochia",
+   "Dubăsari",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Gagaúzia",
+   "Glodeni",
+   "Hîncești",
+   "Ialoveni",
+   "Leova",
+   "Nisporeni",
+   "Ocnița",
+   "Orhei",
+   "Rezina",
+   "Rîșcani",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Telenești",
+   "Ungheni",
+   "Unidade territorial autónoma da Transnístria",
+   "Șoldănești",
+   "Ștefan Vodă"
+  ],
+  "qu": [
+   "Bender"
+  ],
+  "ro": [
+   "Găgăuzia",
+   "Unitățile administrativ-teritoriale din stînga Nistrului",
+   "municipiul Bender",
+   "municipiul Bălți",
+   "municipiul Chișinău",
+   "raionul Anenii Noi",
+   "raionul Basarabeasca",
+   "raionul Briceni",
+   "raionul Cahul",
+   "raionul Cantemir",
+   "raionul Cimișlia",
+   "raionul Criuleni",
+   "raionul Călărași",
+   "raionul Căușeni",
+   "raionul Dondușeni",
+   "raionul Drochia",
+   "raionul Dubăsari",
+   "raionul Edineț",
+   "raionul Florești",
+   "raionul Fălești",
+   "raionul Glodeni",
+   "raionul Hîncești",
+   "raionul Ialoveni",
+   "raionul Leova",
+   "raionul Nisporeni",
+   "raionul Ocnița",
+   "raionul Orhei",
+   "raionul Rezina",
+   "raionul Rîșcani",
+   "raionul Soroca",
+   "raionul Strășeni",
+   "raionul Sîngerei",
+   "raionul Taraclia",
+   "raionul Telenești",
+   "raionul Ungheni",
+   "raionul Șoldănești",
+   "raionul Ștefan Vodă"
+  ],
+  "ru": [
+   "Административно-территориальные единицы левобережья Днестра",
+   "Бессарабский район",
+   "Бричанский район",
+   "Гагаузия",
+   "Глодянский район",
+   "Дондюшанский район",
+   "Дрокиевский район",
+   "Дубоссарский район",
+   "Единецкий район",
+   "Кагульский район",
+   "Каларашский район",
+   "Кантемирский район",
+   "Каушанский район",
+   "Криулянский район",
+   "Леовский район",
+   "Муниципий Бельцы",
+   "Муниципий Бендеры",
+   "Муниципий Кишинёв",
+   "Ниспоренский район",
+   "Новоаненский район",
+   "Окницкий район",
+   "Оргеевский район",
+   "Резинский район",
+   "Рышканский район",
+   "Сорокский район",
+   "Страшенский район",
+   "Сынжерейский район",
+   "Тараклийский район",
+   "Теленештский район",
+   "Унгенский район",
+   "Фалештский район",
+   "Флорештский район",
+   "Хынчештский район",
+   "Чимишлийский район",
+   "Шолданештский район",
+   "Штефан-Водский район",
+   "Яловенский район"
+  ],
+  "si": [
+   "අනෙන්ලි නොයි දිස්ත්‍රික්කය",
+   "උන්ගෙනි දිස්ත්‍රික්කය",
+   "එදිනෙට් දිස්ත්‍රික්කය",
+   "ඔක්නිටා දිස්ත්‍රික්කය",
+   "ඔර්හෙයි දිස්ත්‍රික්කය",
+   "කන්ටෙමීර් දිස්ත්‍රික්කය",
+   "කලාරසි දිස්ත්‍රික්කය",
+   "ක්රියුලෙනි දිස්ත්‍රික්කය",
+   "කාඋසේනි දිස්ත්‍රික්කය",
+   "කාහුල් දිස්ත්‍රික්කය",
+   "ග්ලොඩෙනි දිස්ත්‍රික්කය",
+   "ගාගෝසියා",
+   "ටරසිලා දිස්ත්‍රික්කය",
+   "ටෙලෙන්ස්ටි දිස්ත්‍රික්කය",
+   "ඩ්රෝචියා දිස්ත්‍රික්කය",
+   "ඩුබාසරි දිස්ත්‍රික්කය",
+   "ඩොන්ඩුසෙනි දිස්ත්‍රික්කය",
+   "නිස්පොරෙනි දිස්ත්‍රික්කය",
+   "බසරබිස්කා දිස්ත්‍රික්කය",
+   "බ්‍රිසෙනි දිස්ත්‍රික්කය",
+   "රිස්කානි දිස්ත්‍රික්කය",
+   "රෙසිනා දිස්ත්‍රික්කය",
+   "ලලොවෙනි දිස්ත්‍රික්කය",
+   "ලියෝවා දිස්ත්‍රික්කය",
+   "ස්ට්රාසෙනි දිස්ත්‍රික්කය",
+   "ස්ටෙෆාන් වොඩා දිස්ත්‍රික්කය",
+   "සින්ගේරෙයි දිස්ත්‍රික්කය",
+   "සිමිසිලා දිස්ත්‍රික්කය",
+   "සොරෝකා දිස්ත්‍රික්කය",
+   "සෝල්දානෙස්ටි දිස්ත්‍රික්කය",
+   "හින්සේස්ටි දිස්ත්‍රික්කය",
+   "ෆ්ලොරෙස්ටි දිස්ත්‍රික්කය",
+   "ෆාලෙස්ටි දිස්ත්‍රික්කය"
+  ],
+  "sk": [
+   "Anenii Noi",
+   "Basarabeasca",
+   "Bender",
+   "Briceni",
+   "Cahul",
+   "Cantemir",
+   "Cimișlia",
+   "Criuleni",
+   "Călărași (okres)",
+   "Căușeni",
+   "Dondușeni",
+   "Drochia",
+   "Dubăsari",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Gagauzsko",
+   "Glodeni",
+   "Hîncești",
+   "Ialoveni",
+   "Kišiňov",
+   "Leova",
+   "Nisporeni",
+   "Ocnița",
+   "Orhei",
+   "Rezina",
+   "Rîșcani",
+   "Soroca (okres)",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Telenești",
+   "Ungheni",
+   "Șoldănești",
+   "Ștefan Vodă"
+  ],
+  "sl": [
+   "Bender",
+   "Gagauzija",
+   "Občina Kišinjev",
+   "Rajon Cahul",
+   "Rajon Fălești",
+   "Rajon Leova",
+   "Unghenski rajon",
+   "Upravnoteritorialne enote levega brega Dnestra",
+   "rajon Soroca"
+  ],
+  "so": [
+   "Bender"
+  ],
+  "sq": [
+   "Gagauzia",
+   "Municipiul Chișinău",
+   "Raionul Anenii Noi",
+   "Raionul Basarabeasca",
+   "Raionul Briceni",
+   "Raionul Cahul",
+   "Raionul Cantemir",
+   "Raionul Cimișlia",
+   "Raionul Criuleni",
+   "Raionul Călărași",
+   "Raionul Căușeni",
+   "Raionul Dondușeni",
+   "Raionul Drochia",
+   "Raionul Dubăsari",
+   "Raionul Edineț",
+   "Raionul Falești",
+   "Raionul Florești",
+   "Raionul Glodeni",
+   "Raionul Hîncești",
+   "Raionul Ialoveni",
+   "Raionul Leova",
+   "Raionul Nisporeni",
+   "Raionul Ocnița",
+   "Raionul Orhei",
+   "Raionul Rezina",
+   "Raionul Rîșcani",
+   "Raionul Soroca",
+   "Raionul Strășeni",
+   "Raionul Sîngerei",
+   "Raionul Taraclia",
+   "Raionul Telenești",
+   "Raionul Ungheni",
+   "Raionul Șoldănești",
+   "Raionul Ștefan Vodă"
+  ],
+  "sr": [
+   "Гагаузија",
+   "Сорокски рејон"
+  ],
+  "sv": [
+   "Anenii Noi",
+   "Basarabeasca",
+   "Bender",
+   "Briceni",
+   "Cahul rajon",
+   "Cantemir",
+   "Cimișlia",
+   "Criuleni",
+   "Călărași",
+   "Dondușeni",
+   "Drochia rajon",
+   "Florești",
+   "Fălești",
+   "Gagauzien",
+   "Glodeni",
+   "Hîncești",
+   "Ialoveni",
+   "Leova",
+   "Nisporeni",
+   "Orhei rajon",
+   "Raionul Căușeni",
+   "Raionul Dubăsari",
+   "Raionul Edineț",
+   "Raionul Ocnița",
+   "Raionul Strășeni",
+   "Raionul Ștefan Vodă",
+   "Rezina",
+   "Rîșcani",
+   "Soroca rajon",
+   "Sîngerei",
+   "Taraclia rajon",
+   "Telenești",
+   "Ungheni rajon",
+   "Șoldănești"
+  ],
+  "sw": [
+   "Bender",
+   "Gagauzia"
+  ],
+  "ta": [
+   "அனேநீ நாய் மாவட்டம்",
+   "இஅலோவேனி மாவட்டம்",
+   "இன்செஸ்ட்டி மாவட்டம்",
+   "உங்க்கேணி மாவட்டம்",
+   "எடின்ட் மாவட்டம்",
+   "ஓக்நீதா மாவட்டம்",
+   "கலாரசி மாவட்டம்",
+   "காகவுசிங்",
+   "காசெனி மாவட்டம்",
+   "காண்டெமிர் மாவட்டம்",
+   "கிலோடெனி மாவட்டம்",
+   "சாஹுல் மாவட்டம்",
+   "சிகெரெய் மாவட்டம்",
+   "சிமிஸ்லீலா மாவட்டம்",
+   "சிரியலெனி மாவட்டம்",
+   "டூபசரி மாவட்டம்",
+   "டெலென்ஸ்தி மாவட்டம்",
+   "டோண்டுஸ்இனி மாவட்டம்",
+   "ட்ராசியா மாவட்டம்",
+   "ட்ரைகிளியா மாவட்டம்",
+   "நிஸ்ப்பூனி மாவட்டம்",
+   "பசரபேக்காஸ்கே மாவட்டம்",
+   "பால்ஸ்தீ மாவட்டம்",
+   "பிரிசினி மாவட்டம்",
+   "பிலாஸ்டி மாவட்டம்",
+   "போர்ஹெய் மாவட்டம்",
+   "ரிஸ்கேணி மாவட்டம்",
+   "ரெஜினா மாவட்டம்",
+   "லேசாவ மாவட்டம்",
+   "ஸோரோசா மாவட்டம்",
+   "ஸ்ஓல்டன்ஸ்தி மாவட்டம்",
+   "ஸ்டரசேனி மாவட்டம்",
+   "ஸ்டீபன் வோடா மாவட்டம்"
+  ],
+  "te": [
+   "అెనీ నోయి జిల్లా",
+   "ఉంగేని జిల్లా",
+   "ఎడినెట్ జిల్లా",
+   "ఒసినిత జిల్లా",
+   "ఓర్హె జిల్లా",
+   "కాంటెమిర్ జిల్లా",
+   "కాలారాసి జిల్లా",
+   "కాసెని జిల్లా",
+   "కాహుల్ జిల్లా",
+   "క్రియులెని జిల్లా",
+   "గగావూజియా",
+   "గ్లోడెని జిల్లా",
+   "టారాస్లియా జిల్లా",
+   "టెలినెస్టి జిల్లా",
+   "డుబాసారి జిల్లా",
+   "డోండూసేని జిల్లా",
+   "డ్రోచియా జిల్లా",
+   "నిస్పోరెని జిల్లా",
+   "ఫాలెస్టి జిల్లా",
+   "ఫ్లోరెస్టి జిల్లా",
+   "బసారాబీస్కా జిల్లా",
+   "బ్రిసేని జిల్లా",
+   "రిస్కాని జిల్లా",
+   "రెజీనా జిల్లా",
+   "లాలోవెని జిల్లా",
+   "లియోవా జిల్లా",
+   "సింగరీ జిల్లా",
+   "సిమిస్లియా జిల్లా",
+   "సొరోకా జిల్లా",
+   "సోల్డానెస్టి జిల్లా",
+   "స్టెఫాన్ వోడా జిల్లా",
+   "స్ట్రాసెని జిల్లా",
+   "హిన్సెస్టి జిల్లా"
+  ],
+  "tg": [
+   "Гагаузия",
+   "ноҳияи Бричан",
+   "ноҳияи Флорешти"
+  ],
+  "th": [
+   "กากาอูซียา",
+   "เขตกรีวูเลน",
+   "เขตกลอเดน",
+   "เขตกันเตมีร์",
+   "เขตกาฮุล",
+   "เขตชอลเดอเนชต์",
+   "เขตชีมิชลียา",
+   "เขตชเตฟันวอเดอ",
+   "เขตซอรอกา",
+   "เขตซึนเจเรย์",
+   "เขตดรอกียา",
+   "เขตดอนดูเชน",
+   "เขตดูเบอซาร์",
+   "เขตตารากลียา",
+   "เขตนิสปอเรน",
+   "เขตบรีเชน",
+   "เขตบาซาราเบอัสกา",
+   "เขตฟลอเรชต์",
+   "เขตยาลอเวน",
+   "เขตรึชกัน",
+   "เขตสเตรอเชน",
+   "เขตออกนิตซา",
+   "เขตออร์เฮย์",
+   "เขตอาเนนีย์นอย",
+   "เขตอุงกีเยน",
+   "เขตฮึนเชชต์",
+   "เขตเกอวูเชน",
+   "เขตเกอเลอรัช",
+   "เขตเตเลเนชต์",
+   "เขตเฟอเลชต์",
+   "เขตเรซีนา",
+   "เขตเลออวา",
+   "เขตเอดีเนตส์"
+  ],
+  "tk": [
+   "Gagauzystan"
+  ],
+  "tl": [
+   "Bender",
+   "Munisipalidad ng Chișinău"
+  ],
+  "tr": [
+   "Anenii Noi ili",
+   "Balçık (ilçe)",
+   "Bender Municipality",
+   "Besarabka ili",
+   "Briceni ili",
+   "Cimișlia ili",
+   "Criuleni ili",
+   "Călărași ili",
+   "Căușeni ili",
+   "Dondușeni ili",
+   "Drochia ili",
+   "Dubăsari ili",
+   "Florești ili",
+   "Fălești ili",
+   "Gagavuzya",
+   "Glodeni ili",
+   "Hîncești ili",
+   "Ialoveni ili",
+   "Kandemir",
+   "Kartal ili",
+   "Kişinev",
+   "Kızıl ili",
+   "Leova ili",
+   "Nisporeni ili",
+   "Ocnița ili",
+   "Orhei ili",
+   "Rezina ili",
+   "Rîșcani ili",
+   "Strășeni ili",
+   "Suryaka ili",
+   "Sîngerei ili",
+   "Taraclia ili",
+   "Telenești ili",
+   "Ungheni ili",
+   "Yeniköy ili",
+   "Șoldănești ili"
+  ],
+  "tt": [
+   "Gagauziä",
+   "Днестр сул яр буе административ-территориаль берәмлекләре",
+   "Криулен районы",
+   "Флорешт районы",
+   "Шолдынешт районы"
+  ],
+  "uk": [
+   "Єдинецький район",
+   "Аненій-Нойський район",
+   "Бессарабський район",
+   "Бричанський район",
+   "Гагаузія",
+   "Гинчештський район",
+   "Глоденський район",
+   "Дондушенський район",
+   "Дрокійський район",
+   "Дубесарський район",
+   "Кагульський район",
+   "Калараський район",
+   "Кантемірський район",
+   "Каушенський район",
+   "Кріуленський район",
+   "Леовський район",
+   "Ніспоренський район",
+   "Окницький район",
+   "Оргіївський район",
+   "Придністров'я",
+   "Резинський район",
+   "Ришканський район",
+   "Синжерейський район",
+   "Сороцький район",
+   "Страшенський район",
+   "Тараклійський район",
+   "Теленештський район",
+   "Унгенський район",
+   "Фалештський район",
+   "Флорештський район",
+   "Чимішлійський район",
+   "Шолданештський район",
+   "Штефан-Водський район",
+   "Яловенський район",
+   "муніципалітет Бельці",
+   "муніципалітет Бендери",
+   "муніципалітет Кишинів"
+  ],
+  "ur": [
+   "انینئی نوی ضلع",
+   "اورہئی ضلع",
+   "اونگینی ضلع",
+   "اوکنیتسا ضلع",
+   "ایدینیتس ضلع",
+   "باسارابیاسکا ضلع",
+   "بریچینی ضلع",
+   "تاراکلیا ضلع",
+   "تیلینیشتی ضلع",
+   "دروکیا ضلع",
+   "دوباساری ضلع",
+   "دوندوشینی ضلع",
+   "ریزینا ضلع",
+   "ریشکانی ضلع",
+   "ستراشینی ضلع",
+   "سوروکا ضلع",
+   "سینگیرئی ضلع",
+   "شتیفان وودا ضلع",
+   "شولدانیشتی ضلع",
+   "فالیشتی ضلع",
+   "فلوریشتی ضلع",
+   "لیووا ضلع",
+   "نیسپورینی ضلع",
+   "ٹرینسنیسٹریا خود مختار علاقائی اکائی مع خصوصی قانونی حیثیت",
+   "چیمیشلیا ضلع",
+   "کاؤشینی ضلع",
+   "کالاراشی ضلع",
+   "کانتیمیر ضلع",
+   "کاہول ضلع",
+   "کریولینی ضلع",
+   "گاگاؤزیا",
+   "گلودینی ضلع",
+   "ہینچیشتی ضلع",
+   "یالووہنی ضلع"
+  ],
+  "uz": [
+   "Gagauziya"
+  ],
+  "vi": [
+   "Bender",
+   "Gagauzia",
+   "Quận Anenii Noi",
+   "Quận Basarabeasca",
+   "Quận Briceni",
+   "Quận Cahul",
+   "Quận Calarasi",
+   "Quận Cantemir",
+   "Quận Causeni",
+   "Quận Cimislia",
+   "Quận Criuleni",
+   "Quận Donduseni",
+   "Quận Drochia",
+   "Quận Dubasari",
+   "Quận Edinet",
+   "Quận Falesti",
+   "Quận Floresti",
+   "Quận Glodeni",
+   "Quận Hincesti",
+   "Quận Ialoveni",
+   "Quận Leova",
+   "Quận Nisporeni",
+   "Quận Ocnita",
+   "Quận Orhei",
+   "Quận Rezina",
+   "Quận Riscani",
+   "Quận Singerei",
+   "Quận Soldanesti",
+   "Quận Soroca",
+   "Quận Stefan Voda",
+   "Quận Straseni",
+   "Quận Taraclia",
+   "Quận Telenesti",
+   "Quận Ungheni",
+   "Đơn vị hành chính-lãnh thổ của Tả ngạn Dniester"
+  ],
+  "yo": [
+   "Bender"
+  ],
+  "zh": [
+   "亚洛韦尼区",
+   "亞洛韋尼區",
+   "亨切什蒂区",
+   "亨切什蒂區",
+   "克乌谢尼区",
+   "克烏謝尼區",
+   "克留莱尼区",
+   "克留萊尼區",
+   "冈代米尔区",
+   "加告兹自治区",
+   "加告兹自治领土单位",
+   "加告茲自治區",
+   "卡拉拉什区",
+   "卡拉拉什區",
+   "卡胡尔区",
+   "卡胡爾區",
+   "埃迪內茨區",
+   "埃迪内茨区",
+   "基希讷乌市镇",
+   "塔拉克利亚区",
+   "塔拉克利亞區",
+   "奇米什利亚区",
+   "奇米什利亞區",
+   "奥克尼察区",
+   "奥尔海伊区",
+   "奧克尼察區",
+   "奧爾海伊區",
+   "尼斯波雷尼区",
+   "尼斯波雷尼區",
+   "岡代米爾區",
+   "巴萨拉贝亚斯卡区",
+   "巴薩拉貝亞斯卡區",
+   "布里切尼区",
+   "布里切尼區",
+   "弗洛雷什蒂区",
+   "弗洛雷什蒂區",
+   "弗莱什蒂区",
+   "弗萊什蒂區",
+   "德涅斯特河沿岸自治领土单位",
+   "德罗基亚区",
+   "德羅基亞區",
+   "斯特凡大公区",
+   "斯特凡大公區",
+   "斯特勒謝尼區",
+   "斯特勒谢尼区",
+   "新阿內尼區",
+   "新阿内尼区",
+   "杜伯萨里区",
+   "杜伯薩里區",
+   "栋杜谢尼区",
+   "格洛代尼区",
+   "格洛代尼區",
+   "棟杜謝尼區",
+   "森傑雷區",
+   "森杰雷区",
+   "泰莱内什蒂区",
+   "泰萊內什蒂區",
+   "温格内区",
+   "溫格內區",
+   "索罗卡区",
+   "索羅卡區",
+   "紹爾德內什蒂區",
+   "绍尔德内什蒂区",
+   "莱奥瓦区",
+   "萊奧瓦區",
+   "雷什卡內區",
+   "雷什卡内区",
+   "雷济纳区",
+   "雷濟納區"
+  ],
+  "zu": [
+   "Bender"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bălţi",
+   "Chișinău",
+   "Comrat",
+   "Tiraspol"
+  ],
+  "am": [
+   "በልጺ",
+   "ኪሺንው"
+  ],
+  "ar": [
+   "بالتسي",
+   "بيندر، مولدوفيا",
+   "تيراسبول",
+   "دوباساري",
+   "ريف كاهول",
+   "فاليستي",
+   "كومرات",
+   "كيشيناو",
+   "هينسشتي"
+  ],
+  "az": [
+   "Belsı",
+   "Bəndər",
+   "Daraqlı",
+   "Dnestrovsk",
+   "Dubossarı",
+   "Hinçesti",
+   "Kavuşan",
+   "Kişinyov",
+   "Komrat",
+   "Orhey",
+   "Slobodzeya",
+   "Tiraspol",
+   "Valkaneş",
+   "Çadır-Lunqa"
+  ],
+  "be": [
+   "Архей",
+   "Бендэр",
+   "Бэлць",
+   "Вулкэнешць",
+   "Днястроўск",
+   "Дрокія",
+   "Дубэсар",
+   "Едынец",
+   "Камрат",
+   "Кахул",
+   "Крыкава",
+   "Кэўшэнь",
+   "Кішынёў",
+   "Рыбніца",
+   "Сарока",
+   "Слабадзея",
+   "Сынджэрэй",
+   "Тараклія",
+   "Унгень",
+   "Фларэшць",
+   "Фэлешць",
+   "Хынчэшць",
+   "Ціраспаль",
+   "Чадыр-Лунга"
+  ],
+  "bg": [
+   "Белци",
+   "Бендери",
+   "Вулкънещ",
+   "Днестровск",
+   "Дрокия",
+   "Дубъсари",
+   "Дурлещ",
+   "Единец",
+   "Каушени",
+   "Кахул",
+   "Кишинев",
+   "Кодру",
+   "Комрат",
+   "Криково",
+   "Орхей",
+   "Ръбница",
+   "Слобозия (Молдова)",
+   "Сороки",
+   "Стършени",
+   "Сънджера",
+   "Сънжерей",
+   "Тараклия",
+   "Тираспол",
+   "Унген",
+   "Флорещ",
+   "Фълещ",
+   "Хънчещ",
+   "Чадър Лунга",
+   "Яловени"
+  ],
+  "bn": [
+   "কিশিনাউ",
+   "কোমাট",
+   "ক্রিকোভা",
+   "তিরাসপোল",
+   "বালতি",
+   "বেন্ডার"
+  ],
+  "bo": [
+   "ཅི་སི་ནའུ།"
+  ],
+  "bs": [
+   "Bălți",
+   "Chișinău",
+   "Tiraspol"
+  ],
+  "ca": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chisinau",
+   "Comrat",
+   "Căușeni",
+   "Dubăsari",
+   "Hîncești",
+   "Orhei",
+   "Rîbnița",
+   "Soroca",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "ckb": [
+   "تیراسپۆڵ",
+   "کیشیناو"
+  ],
+  "cs": [
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Comrat",
+   "Cricova",
+   "Căușeni",
+   "Dněstrovsk",
+   "Drochia",
+   "Dubossary",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Kišiněv",
+   "Orhei",
+   "Rybnica",
+   "Slobodzeja",
+   "Soroca",
+   "Strășeni",
+   "Sîngera",
+   "Taraclia",
+   "Tighina",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "cy": [
+   "Bălți",
+   "Chișinău",
+   "Tiraspol"
+  ],
+  "da": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Comrat",
+   "Căușeni",
+   "Dubăsari",
+   "Edineţ",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "de": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Codru",
+   "Comrat",
+   "Cricova",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durlești",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Kischinau",
+   "Orhei",
+   "Rybniza",
+   "Slobozia, Rajon Slobodseja",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngerei",
+   "Taraclia",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "el": [
+   "Όρχεϊ",
+   "Βουλκανέστι",
+   "Καχούλ",
+   "Κισινάου",
+   "Κομράτ",
+   "Μπέλτσι",
+   "Μπέντερ",
+   "Ντουμποσάρι",
+   "Ουνγκένι",
+   "Ρύμπνιτσα",
+   "Σλομπόζια",
+   "Σορόκα",
+   "Ταρακλία",
+   "Τιράσπολ",
+   "Τσαντίρ Λούνγκα",
+   "Χιντσέστι"
+  ],
+  "en": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Codru",
+   "Comrat",
+   "Cricova",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durlești",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngera",
+   "Sîngerei",
+   "Taraclia",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "eo": [
+   "Bendero",
+   "Bălți",
+   "Ceadîr-Lunga",
+   "Edineț",
+   "Făleşti",
+   "Hîncești",
+   "Kahul",
+   "Kiŝinevo",
+   "Komrat",
+   "Orhei",
+   "Slobozia ĉe Dnestro",
+   "Soroca",
+   "Strășeni",
+   "Tiraspolo",
+   "Ungheni"
+  ],
+  "es": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chisináu",
+   "Codru",
+   "Comrat",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durlești",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngerei",
+   "Taraclia",
+   "Tiráspol",
+   "Ungheni",
+   "Vulcăneşti"
+  ],
+  "et": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Comrat",
+   "Căușeni",
+   "Drochia",
+   "Dubăsari",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "eu": [
+   "Bender",
+   "Bălți",
+   "Chisinau",
+   "Dubăsari",
+   "Soroca",
+   "Stăuceni",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "fa": [
+   "اورهئی",
+   "اونگنی",
+   "بالتی",
+   "بندر، مولداوی",
+   "تیراسپل",
+   "ریبنیتا",
+   "سوروکا",
+   "هینچشتی",
+   "کاهول",
+   "کومرات",
+   "کیشیناو"
+  ],
+  "fi": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Chișinău",
+   "Ciadîr-Lunga",
+   "Comrat",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durlești",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Sîngerei",
+   "Taraclia",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "fo": [
+   "Bălţi",
+   "Chișinău"
+  ],
+  "fr": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Codru",
+   "Comrat",
+   "Cricova",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durlești",
+   "Edineț",
+   "Falești",
+   "Florești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia, Raion de Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngera",
+   "Sîngerei",
+   "Taraclia",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "ga": [
+   "Bălți",
+   "Císineá",
+   "Stăuceni",
+   "Tiraspol"
+  ],
+  "gl": [
+   "Bălți",
+   "Chișinău",
+   "Comrat",
+   "Căuşeni",
+   "Străşeni",
+   "Tiráspol",
+   "Vulcăneşti"
+  ],
+  "gn": [
+   "Chisináu",
+   "Tiraspol"
+  ],
+  "gu": [
+   "કીશિનેવ",
+   "કોમરેટ",
+   "તિરસ્પોલ",
+   "બાલ્ટી",
+   "બેન્ડર"
+  ],
+  "ha": [
+   "Chisinau",
+   "Ialoveni"
+  ],
+  "he": [
+   "אדינץ",
+   "אונגני",
+   "אורחיי",
+   "בלץ",
+   "דובסרי",
+   "חנצ'שט",
+   "טיגינה",
+   "טירספול",
+   "יאלובני",
+   "סורוקה",
+   "סינגריי",
+   "פלורשט",
+   "צ'דיר לונגה",
+   "קאחול",
+   "קומראט",
+   "קישינב",
+   "ריבניצה"
+  ],
+  "hi": [
+   "इयालोवेनी",
+   "उंगेनी",
+   "एदिनेत्स",
+   "ओरहेई",
+   "कम्राट",
+   "कहुल",
+   "कॉउशेनी",
+   "कोद्रु",
+   "क्रिकोवा",
+   "चिशिनाउ",
+   "चेआदिर-लुंगा",
+   "तारक्लिया",
+   "तिरसपोल",
+   "दनेस्त्रोव्स्क",
+   "दुबासारी",
+   "दुर्लेशती",
+   "द्रोचिया",
+   "फ़ालेश्ती",
+   "फ़्लोरेश्ती",
+   "बाल्टी",
+   "बेंडर",
+   "रिब्नित्सा",
+   "वुल्कानेश्ती",
+   "सिंगेरा",
+   "सिंगेरेई",
+   "सोरोका",
+   "स्टाउचेनी",
+   "स्ट्रासेनी",
+   "स्लोबोज़िया, स्लोबोज़िया ज़िला",
+   "हिंचेश्ती"
+  ],
+  "hr": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Kišinjev",
+   "Komrat",
+   "Rîbnița",
+   "Soroca",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "ht": [
+   "Bălţi",
+   "Chisinaou"
+  ],
+  "hu": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Chișinău",
+   "Comrat",
+   "Florești",
+   "Orhei",
+   "Rîbnița",
+   "Soroca",
+   "Tiraszpol",
+   "Ungheni"
+  ],
+  "hy": [
+   "Բելցի",
+   "Բենդերի",
+   "Դուբոսարի",
+   "Դրոկիա",
+   "Կագուլ",
+   "Կոդրու",
+   "Կոմրատ",
+   "Հնչեշտ",
+   "Ունգենի",
+   "Չադըր-Լունգա",
+   "Ռիբնիցա",
+   "Սորոկի",
+   "Ստրաշենի",
+   "Տարակլիա",
+   "Տիրասպոլ",
+   "Քիշնև",
+   "Օրհեյ",
+   "Ֆելեշտի",
+   "Ֆլորեշտի"
+  ],
+  "id": [
+   "Bender",
+   "Bălţi",
+   "Ceadîr-Lunga",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durleşti",
+   "Edineț",
+   "Floreşti",
+   "Hîncești",
+   "Kishinev",
+   "Komrat",
+   "Rîbniţa",
+   "Străşeni",
+   "Tiraspol"
+  ],
+  "is": [
+   "Bălți",
+   "Kisínev",
+   "Tíraspol"
+  ],
+  "it": [
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Codru",
+   "Comrat",
+   "Cricova",
+   "Căuşeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durleşti",
+   "Edineţ",
+   "Florești",
+   "Făleşti",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngera",
+   "Sîngerei",
+   "Taraclia",
+   "Tighina",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcaneşti"
+  ],
+  "ja": [
+   "ウンゲニ",
+   "エディネツ",
+   "オルヘイ",
+   "カウシェニ",
+   "カグル",
+   "キシナウ",
+   "コムラト",
+   "シンジェレイ",
+   "ストラセニ",
+   "スロボジア (沿ドニエストル)",
+   "ソロカ",
+   "タラクリア",
+   "チャドゥル＝ルンガ",
+   "ティラスポリ",
+   "ドゥベサリ",
+   "ドネストロフスク",
+   "ドロキア",
+   "バルツィ",
+   "ファレシュティ",
+   "フロレシュティ",
+   "フンチェシュティ",
+   "ブルカネシュティ",
+   "ベンデル",
+   "ヤロベニ",
+   "ルィブニツァ"
+  ],
+  "ka": [
+   "ბელცი",
+   "ბენდერი",
+   "დროკია",
+   "დუბესარი",
+   "დურლეშტი",
+   "ედინეცი",
+   "ვულკენეშტი",
+   "იალოვენი",
+   "კაგული",
+   "კეუშენი",
+   "კიშინიოვი",
+   "კომრატი",
+   "კრიკოვა",
+   "ორჰეი",
+   "რიბნიცა",
+   "სოროკი",
+   "სტრაშენი",
+   "ტირასპოლი",
+   "ფელეშტი",
+   "ფლორეშტი",
+   "ჩადირ-ლუნგა"
+  ],
+  "kk": [
+   "Бельцы",
+   "Бендеры",
+   "Вулканешты",
+   "Днестровск",
+   "Дрокия",
+   "Дубоссары",
+   "Дурлешты",
+   "Единец",
+   "Кагул",
+   "Кишинев",
+   "Кодру",
+   "Комрат",
+   "Криково",
+   "Кэушень",
+   "Орхей",
+   "Рыбница",
+   "Слободзея",
+   "Сороки",
+   "Страшены",
+   "Сынджера",
+   "Сынжерей",
+   "Тараклия",
+   "Тирасполь",
+   "Унгены",
+   "Фалешты",
+   "Флорешты",
+   "Хынчешты",
+   "Чадыр-Лунга",
+   "Яловены"
+  ],
+  "kn": [
+   "ಕೊಮ್ರಾತ್",
+   "ಚಿಸಿನಾವ್",
+   "ಟಿರಾಸ್ಪೋಲ್",
+   "ಬಾಲ್ಟಿ",
+   "ಬೆಂಡರ್"
+  ],
+  "ko": [
+   "두버사리",
+   "드로키아",
+   "르브니차",
+   "벌치",
+   "벤데르",
+   "불커네슈티",
+   "소로카",
+   "스트러셰니",
+   "슨제레이",
+   "에디네츠",
+   "오르헤이",
+   "운게니",
+   "이알로베니",
+   "체아드르룬가",
+   "카훌",
+   "커우셰니",
+   "콤라트",
+   "키시너우",
+   "타라클리아",
+   "티라스폴",
+   "펄레슈티",
+   "플로레슈티",
+   "흔체슈티"
+  ],
+  "ku": [
+   "Chișinău"
+  ],
+  "ky": [
+   "Кишинёв",
+   "Тирасполь"
+  ],
+  "lb": [
+   "Bălţi",
+   "Chișinău",
+   "Dnestrowsk",
+   "Tiraspol"
+  ],
+  "lt": [
+   "Belcis",
+   "Benderai",
+   "Dnestrovskas",
+   "Drokija",
+   "Dubesaris",
+   "Durleštis",
+   "Feleštis",
+   "Floreštis",
+   "Hinčeštis",
+   "Jalovenis",
+   "Jedinecas",
+   "Kahulis",
+   "Keušenis",
+   "Kišiniovas",
+   "Kodru",
+   "Komratas",
+   "Krikova",
+   "Orhėjus",
+   "Ribnica",
+   "Sindžera",
+   "Sindžerėjus",
+   "Slabodzėja",
+   "Soroka",
+   "Strešenis",
+   "Taraklija",
+   "Tiraspolis",
+   "Ungenis",
+   "Vulkeneštis",
+   "Čadir Lunga"
+  ],
+  "lv": [
+   "Belci",
+   "Bendera",
+   "Dubesari",
+   "Kahula",
+   "Kišiņeva",
+   "Komrata",
+   "Krikova",
+   "Orheja",
+   "Ribņica",
+   "Soroka",
+   "Tiraspole",
+   "Ungeni"
+  ],
+  "mg": [
+   "Bender",
+   "Chișinău",
+   "Tiraspol"
+  ],
+  "mi": [
+   "Chișinău"
+  ],
+  "mk": [
+   "Белц",
+   "Бендер",
+   "Вулканешт",
+   "Дрокија",
+   "Дубасари",
+   "Кахул",
+   "Кишињев",
+   "Комрат",
+   "Орхеј",
+   "Рибница",
+   "Сорока",
+   "Тираспол",
+   "Унгени",
+   "Чадир-Лунга"
+  ],
+  "ml": [
+   "Chișinău"
+  ],
+  "mn": [
+   "Балць",
+   "Бендер",
+   "Кишинёв",
+   "Тирасполь"
+  ],
+  "mr": [
+   "कॉमरॅट",
+   "चिशिनाउ",
+   "तिरस्पोल",
+   "बाल्टी",
+   "बेन्डर"
+  ],
+  "ms": [
+   "Bender",
+   "Bălţi",
+   "Chişinău",
+   "Comrat",
+   "Tiraspol"
+  ],
+  "mt": [
+   "Bălţi",
+   "Chișinău",
+   "Tiraspol"
+  ],
+  "nb": [
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Comrat",
+   "Căușeni",
+   "Dubăsari",
+   "Ialoveni",
+   "Orhei",
+   "Soroca",
+   "Stăuceni",
+   "Taraclia",
+   "Tighina",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "nl": [
+   "Bălți",
+   "Cahul",
+   "Chisinau",
+   "Ciadîr-Lunga",
+   "Codru, Moldova",
+   "Comrat",
+   "Cricova",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durleşti",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngera",
+   "Sîngerei",
+   "Taraclia",
+   "Tighina",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcăneşti"
+  ],
+  "pa": [
+   "ਕਿਸ਼ਨਾਓ"
+  ],
+  "pl": [
+   "Bendery",
+   "Bielce",
+   "Ceadîr-Lunga",
+   "Codru",
+   "Cricova",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubosary",
+   "Durlești",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Jedyńce",
+   "Kaguł",
+   "Kiszyniów",
+   "Komrat",
+   "Orgiejów",
+   "Rybnica",
+   "Soroki",
+   "Straszany",
+   "Sîngera",
+   "Sîngerei",
+   "Słobodzieja",
+   "Taraclia",
+   "Tyraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "ps": [
+   "تیراسپول",
+   "د مولداویا بندر",
+   "کومرات",
+   "کیشیناو"
+  ],
+  "pt": [
+   "Bălţi",
+   "Cahul",
+   "Chişinău",
+   "Chișinău",
+   "Comrat",
+   "Cricova",
+   "Căuşeni",
+   "Orhei",
+   "Rîbnița",
+   "Soroca",
+   "Straseni",
+   "Stăuceni",
+   "Sîngerei",
+   "Taraclia",
+   "Tighina",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "qu": [
+   "Chișinău"
+  ],
+  "ro": [
+   "Bălți",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Codru",
+   "Comrat",
+   "Cricova",
+   "Căușeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Durlești",
+   "Edineț",
+   "Florești",
+   "Fălești",
+   "Hîncești",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Strășeni",
+   "Stăuceni",
+   "Sîngera",
+   "Sîngerei",
+   "Taraclia",
+   "Tighina",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcănești"
+  ],
+  "ru": [
+   "Бельцы",
+   "Бендеры",
+   "Вулканешты",
+   "Днестровск",
+   "Дрокия",
+   "Дубоссары",
+   "Дурлешты",
+   "Единец",
+   "Кагул",
+   "Кишинёв",
+   "Кодру",
+   "Комрат",
+   "Криково",
+   "Кэушень",
+   "Орхей",
+   "Рыбница",
+   "Слободзея",
+   "Сороки",
+   "Ставчены",
+   "Страшены",
+   "Сынджера",
+   "Сынжерея",
+   "Тараклия",
+   "Тирасполь",
+   "Унгены",
+   "Фалешты",
+   "Флорешты",
+   "Хынчешты",
+   "Чадыр-Лунга",
+   "Яловены"
+  ],
+  "sd": [
+   "ڪيشيناو"
+  ],
+  "si": [
+   "කොම්රට්",
+   "චිසිනාවු",
+   "ටිරස්පොල්",
+   "බාල්ටි",
+   "බෙන්ඩෙර්"
+  ],
+  "sk": [
+   "Bendery",
+   "Bălţi",
+   "Căușeni",
+   "Hîncești",
+   "Kišiňov",
+   "Komrat",
+   "Soroca",
+   "Tiraspol"
+  ],
+  "sl": [
+   "Bender",
+   "Bălți",
+   "Cahul",
+   "Dubosari",
+   "Kišinjev",
+   "Komrat",
+   "Orhei",
+   "Soroca",
+   "Tiraspol",
+   "Ungheni"
+  ],
+  "sn": [
+   "Chișinău"
+  ],
+  "sq": [
+   "Kishinau"
+  ],
+  "sr": [
+   "Јаловени",
+   "Балци",
+   "Бендер",
+   "Вулканешт",
+   "Днестровск",
+   "Дрокија",
+   "Дубасар",
+   "Дурлешти",
+   "Единец",
+   "Каушени",
+   "Кахул",
+   "Кишињев",
+   "Кодру",
+   "Комрат",
+   "Крикова",
+   "Орхеј",
+   "Рибница",
+   "Синђера",
+   "Синђереј",
+   "Слобозија",
+   "Сорока",
+   "Страшени",
+   "Тараклија",
+   "Тираспољ",
+   "Унгени",
+   "Фалешти",
+   "Флорешти",
+   "Хинчешти",
+   "Чадир-Лунга"
+  ],
+  "sv": [
+   "Bender",
+   "Bălţi",
+   "Cahul",
+   "Ceadîr-Lunga",
+   "Chișinău",
+   "Comrat",
+   "Cricova",
+   "Căuşeni",
+   "Dnestrovsc",
+   "Drochia",
+   "Dubăsari",
+   "Edineț",
+   "Floreşti",
+   "Făleşti",
+   "Hînceşti",
+   "Ialoveni",
+   "Orhei",
+   "Rîbnița",
+   "Slobozia",
+   "Soroca",
+   "Straşeni",
+   "Stăuceni",
+   "Sîngera",
+   "Sîngerei",
+   "Taraclia",
+   "Tiraspol",
+   "Ungheni",
+   "Vulcăneşti"
+  ],
+  "sw": [
+   "Bălţi",
+   "Kishineu"
+  ],
+  "ta": [
+   "கமரெட்",
+   "சிஷினோ",
+   "டிரசுபோல்",
+   "பாலடீ",
+   "பெண்டெர்"
+  ],
+  "te": [
+   "కోమ్రట్",
+   "చిషినో",
+   "టిరస్పోల్",
+   "బాల్టి",
+   "బెండెర్"
+  ],
+  "tg": [
+   "Кишинёв"
+  ],
+  "th": [
+   "กอมรัต",
+   "กาฮุล",
+   "คีชีเนา",
+   "ซอรอกา",
+   "ซึนเจเรย์",
+   "ดรอกียา",
+   "ดูเบอซาร์",
+   "ตารากลียา",
+   "ตีรัสปอล",
+   "บัลตส์",
+   "ฟลอเรชต์",
+   "ยาลอเวน",
+   "สเตรอเชน",
+   "ออร์เฮย์",
+   "อุงกีเยน",
+   "ฮึนเชชต์",
+   "เกอวูเชน",
+   "เบนเดร์",
+   "เฟอเลชต์",
+   "เอดีเนตส์"
+  ],
+  "tk": [
+   "Kişinew"
+  ],
+  "tl": [
+   "Chişinău"
+  ],
+  "to": [
+   "Sīsiniau"
+  ],
+  "tr": [
+   "Balçık",
+   "Bender",
+   "Căușeni",
+   "Drochia",
+   "Dubăsari",
+   "Florești",
+   "Hîncești",
+   "Kartal",
+   "Kişinev",
+   "Komrat",
+   "Orhei",
+   "Rîbniţa",
+   "Slobozia, Moldova",
+   "Strășeni",
+   "Suryaka",
+   "Tiraspol",
+   "Ungheni",
+   "Valkaneş",
+   "Yeniköy (Moldova)",
+   "Çadır-Lunga"
+  ],
+  "tt": [
+   "Бельцы",
+   "Кишинёв",
+   "Рыбница",
+   "Тирасполь",
+   "Яловен"
+  ],
+  "ug": [
+   "كىشىنېۋ"
+  ],
+  "uk": [
+   "Єдинці",
+   "Бендери",
+   "Бєльці",
+   "Вулканешти",
+   "Дністровськ",
+   "Дрокія",
+   "Дубоссари",
+   "Дурлешти",
+   "Кагул",
+   "Каушани",
+   "Кишинів",
+   "Кодру",
+   "Комрат",
+   "Криково",
+   "Оргіїв",
+   "Рибниця",
+   "Синджера",
+   "Синжерея",
+   "Слободзея",
+   "Сороки",
+   "Стеучень",
+   "Страшени",
+   "Тараклія",
+   "Тирасполь",
+   "Унгени",
+   "Фалешти",
+   "Флорешти",
+   "Хинчешти",
+   "Чадир-Лунга",
+   "Яловени"
+  ],
+  "ur": [
+   "اسٹراشینی",
+   "اورہی",
+   "اونگینی",
+   "ایدینیتس",
+   "بالتسی",
+   "بیندر، مالدووا",
+   "تیراسپول",
+   "دروکیا",
+   "دوباساری",
+   "ربنیتسا",
+   "سلوبوزیا، مالدووا",
+   "سوروکا",
+   "سینگیرئی",
+   "فالیشتی",
+   "فلوریشتی، مالدووا",
+   "وولکانیشتی",
+   "چادیر-لونگا",
+   "کاؤشینی",
+   "کاہول",
+   "کریکووا",
+   "کومرات",
+   "کیشیناو",
+   "ہینچیشتی",
+   "یالووہنی"
+  ],
+  "uz": [
+   "Bender",
+   "Bălţi",
+   "Kishinyov",
+   "Tiraspol"
+  ],
+  "vi": [
+   "Bender",
+   "Bălţi",
+   "Cahul",
+   "Chișinău",
+   "Comrat",
+   "Dubăsari",
+   "Ialoveni",
+   "Rîbnița",
+   "Tiraspol"
+  ],
+  "yo": [
+   "Chișinău"
+  ],
+  "zh": [
+   "亚洛韦尼",
+   "亞洛韋尼",
+   "亨切什蒂",
+   "伯尔齐",
+   "伯爾齊",
+   "克烏謝尼",
+   "勒布尼察",
+   "卡胡尔",
+   "卡胡爾",
+   "埃迪內茨",
+   "埃迪内茨",
+   "基希涅夫",
+   "基希讷乌",
+   "塔拉克利亚",
+   "塔拉克利亞",
+   "奥尔海伊",
+   "奧爾海伊",
+   "宾杰里",
+   "弗洛雷什蒂",
+   "弗莱什蒂",
+   "弗萊什蒂",
+   "德涅斯特罗夫斯克",
+   "德涅斯特羅夫斯克",
+   "德罗基亚",
+   "德羅基亞",
+   "恰德尔伦加",
+   "恰德爾倫加",
+   "提拉斯浦",
+   "斯洛博齊亞",
+   "斯洛博齐亚",
+   "斯特勒謝尼",
+   "斯特勒谢尼",
+   "杜伯萨里",
+   "杜伯薩里",
+   "森傑雷",
+   "武尔克内什蒂",
+   "武爾克內什蒂",
+   "温格内",
+   "溫格內",
+   "科姆拉茨",
+   "索罗卡",
+   "索羅卡",
+   "蒂拉斯波尔",
+   "賓傑里"
+  ],
+  "zu": [
+   "i-Chișinău",
+   "i-Tiraspol"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان جمهورية ملداوة"
+  ],
+  "be": [
+   "Парламент Малдовы"
+  ],
+  "bg": [
+   "Парламент на Молдова"
+  ],
+  "bs": [
+   "Parlament Moldavije"
+  ],
+  "ca": [
+   "Parlament de Moldàvia"
+  ],
+  "ckb": [
+   "پەرلەمانی کۆماری مۆڵدۆڤا"
+  ],
+  "cs": [
+   "Parlament Moldavské republiky"
+  ],
+  "cy": [
+   "Senedd Gweriniaeth Moldofa"
+  ],
+  "da": [
+   "Moldovas parlament"
+  ],
+  "de": [
+   "Parlament der Republik Moldau"
+  ],
+  "el": [
+   "Κοινοβούλιο της Δημοκρατίας της Μολδαβίας"
+  ],
+  "en": [
+   "Parliament of the Republic of Moldova"
+  ],
+  "eo": [
+   "Parlamento de Moldavo"
+  ],
+  "es": [
+   "Parlamento de Moldavia"
+  ],
+  "eu": [
+   "Moldaviako Errepublikako Parlamentua"
+  ],
+  "fi": [
+   "Moldovan parlamentti"
+  ],
+  "fr": [
+   "Parlement de la Moldavie"
+  ],
+  "ga": [
+   "Parlaimint Phoblacht na Moldóive"
+  ],
+  "gl": [
+   "Parlamento de Moldova"
+  ],
+  "he": [
+   "הפרלמנט של רפובליקת מולדובה"
+  ],
+  "hr": [
+   "Parlament Moldavije"
+  ],
+  "hu": [
+   "Moldáv Parlament"
+  ],
+  "hy": [
+   "Մոլդովայի Հանրապետության խորհրդարան"
+  ],
+  "id": [
+   "Parlemen Republik Moldova"
+  ],
+  "it": [
+   "Parlamento della Moldavia"
+  ],
+  "ja": [
+   "モルドバ共和国議会"
+  ],
+  "ka": [
+   "მოლდოვის პარლამენტი"
+  ],
+  "ko": [
+   "몰도바 공화국 의회"
+  ],
+  "lt": [
+   "Moldovos Parlamentas"
+  ],
+  "nb": [
+   "Moldovas parlament"
+  ],
+  "nl": [
+   "Parliament of the Republic of Moldova"
+  ],
+  "pl": [
+   "Parlament Mołdawii"
+  ],
+  "pt": [
+   "Parlamento da Moldávia"
+  ],
+  "ro": [
+   "Parlamentul Republicii Moldova"
+  ],
+  "ru": [
+   "Парламент Молдавии"
+  ],
+  "sv": [
+   "Moldaviens parlament"
+  ],
+  "tl": [
+   "Parlamento ng Moldabya"
+  ],
+  "tr": [
+   "Moldova Cumhuriyeti Parlamentosu"
+  ],
+  "tt": [
+   "Молдова парламенты"
+  ],
+  "uk": [
+   "Парламент Молдови"
+  ],
+  "vi": [
+   "Quốc hội Moldova"
+  ],
+  "zh": [
+   "摩尔多瓦共和国议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Maia Sandu"
+  ],
+  "ar": [
+   "فاسيلي توفان",
+   "مايا ساندو"
+  ],
+  "ay": [
+   "Maia Sandu"
+  ],
+  "az": [
+   "Maya Sandu"
+  ],
+  "be": [
+   "Мая Санду"
+  ],
+  "bg": [
+   "Василе Тофан",
+   "Мая Санду"
+  ],
+  "bn": [
+   "মাইয়া সান্দু"
+  ],
+  "ca": [
+   "Maia Sandu"
+  ],
+  "ckb": [
+   "مایا ساندو"
+  ],
+  "cs": [
+   "Maia Sanduová"
+  ],
+  "cy": [
+   "Maia Sandu"
+  ],
+  "da": [
+   "Maia Sandu"
+  ],
+  "de": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "el": [
+   "Βασίλε Τοφάν",
+   "Μάγια Σάντου"
+  ],
+  "en": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "eo": [
+   "Maia Sandu"
+  ],
+  "es": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "et": [
+   "Maia Sandu"
+  ],
+  "eu": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "fa": [
+   "مایا ساندو"
+  ],
+  "fi": [
+   "Maia Sandu"
+  ],
+  "fj": [
+   "Maia Sandu"
+  ],
+  "fo": [
+   "Maia Sandu"
+  ],
+  "fr": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "ga": [
+   "Maia Sandu"
+  ],
+  "gl": [
+   "Maia Sandu"
+  ],
+  "gn": [
+   "Maia Sandu"
+  ],
+  "ha": [
+   "Maia Sandu"
+  ],
+  "he": [
+   "מאיה סנדו"
+  ],
+  "hi": [
+   "माया सांदु"
+  ],
+  "hr": [
+   "Maia Sandu"
+  ],
+  "ht": [
+   "Maia Sandu"
+  ],
+  "hu": [
+   "Maia Sandu"
+  ],
+  "hy": [
+   "Մայա Սանդու",
+   "Վասիլի Տոֆան"
+  ],
+  "id": [
+   "Maia Sandu"
+  ],
+  "ig": [
+   "Maia Sandu"
+  ],
+  "is": [
+   "Maia Sandu"
+  ],
+  "it": [
+   "Maia Sandu"
+  ],
+  "ja": [
+   "マイア・サンドゥ"
+  ],
+  "ka": [
+   "მაია სანდუ"
+  ],
+  "kk": [
+   "Василий Андреевич Тофан",
+   "Майя Григорьевна Санду"
+  ],
+  "kl": [
+   "Maia Sandu"
+  ],
+  "ko": [
+   "마이아 산두"
+  ],
+  "ky": [
+   "Санду Майя Григорьевна"
+  ],
+  "lb": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "lt": [
+   "Maia Sandu"
+  ],
+  "lv": [
+   "Maija Sandu"
+  ],
+  "mg": [
+   "Maia Sandu"
+  ],
+  "mi": [
+   "Maia Sandu"
+  ],
+  "mk": [
+   "Маја Санду"
+  ],
+  "mn": [
+   "Майя Санду"
+  ],
+  "ms": [
+   "Maia Sandu"
+  ],
+  "mt": [
+   "Maia Sandu"
+  ],
+  "nb": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "nl": [
+   "Maia Sandu"
+  ],
+  "pl": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "pt": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "qu": [
+   "Maia Sandu"
+  ],
+  "rn": [
+   "Maia Sandu"
+  ],
+  "ro": [
+   "Maia Sandu",
+   "Vasile Tofan"
+  ],
+  "ru": [
+   "Майя Григорьевна Санду",
+   "Тофан, Василий"
+  ],
+  "rw": [
+   "Maia Sandu"
+  ],
+  "sk": [
+   "Maia Sanduová"
+  ],
+  "sl": [
+   "Maia Sandu"
+  ],
+  "sm": [
+   "Maia Sandu"
+  ],
+  "sn": [
+   "Maia Sandu"
+  ],
+  "so": [
+   "Maia Sandu"
+  ],
+  "sq": [
+   "Maia Sandu"
+  ],
+  "sr": [
+   "Маја Санду"
+  ],
+  "st": [
+   "Maia Sandu"
+  ],
+  "sv": [
+   "Maia Sandu"
+  ],
+  "sw": [
+   "Maia Sandu"
+  ],
+  "ta": [
+   "மையா சந்து"
+  ],
+  "tg": [
+   "Майя Санду"
+  ],
+  "th": [
+   "มายา ซันดู"
+  ],
+  "tl": [
+   "Maia Sandu"
+  ],
+  "tn": [
+   "Maia Sandu"
+  ],
+  "to": [
+   "Maia Sandu"
+  ],
+  "tr": [
+   "Maia Sandu"
+  ],
+  "tt": [
+   "Майя Санду"
+  ],
+  "uk": [
+   "Василь Тофан",
+   "Мая Санду"
+  ],
+  "ur": [
+   "مایا ساندو"
+  ],
+  "uz": [
+   "Maia Sandu"
+  ],
+  "vi": [
+   "Maia Sandu"
+  ],
+  "xh": [
+   "Maia Sandu"
+  ],
+  "yo": [
+   "Maia Sandu"
+  ],
+  "zh": [
+   "玛雅·桑杜",
+   "瑪雅·桑杜"
+  ],
+  "zu": [
+   "Maia Sandu"
+  ]
+ }
+}

@@ -1,0 +1,3754 @@
+{
+ "code": "KP",
+ "fiche": "Q423",
+ "nom": {
+  "af": [
+   "Noord-Korea"
+  ],
+  "am": [
+   "ሰሜን ኮርያ"
+  ],
+  "ar": [
+   "كوريا الشمالية"
+  ],
+  "az": [
+   "Şimali Koreya"
+  ],
+  "be": [
+   "Паўночная Карэя"
+  ],
+  "bg": [
+   "Северна Корея"
+  ],
+  "bn": [
+   "উত্তর কোরিয়া"
+  ],
+  "bo": [
+   "བྱང་ཀོ་རི་ཡ།"
+  ],
+  "bs": [
+   "Sjeverna Koreja"
+  ],
+  "ca": [
+   "Corea del Nord"
+  ],
+  "ckb": [
+   "کۆریای باکوور"
+  ],
+  "cs": [
+   "Severní Korea"
+  ],
+  "cy": [
+   "Gogledd Corea"
+  ],
+  "da": [
+   "Nordkorea"
+  ],
+  "de": [
+   "Nordkorea"
+  ],
+  "dv": [
+   "އުތުރު ކޮރެއާ"
+  ],
+  "dz": [
+   "བྱང་ཀོ་རི་ཡ་"
+  ],
+  "el": [
+   "Βόρεια Κορέα"
+  ],
+  "en": [
+   "North Korea"
+  ],
+  "eo": [
+   "Nord-Koreio"
+  ],
+  "es": [
+   "Corea del Norte"
+  ],
+  "et": [
+   "Põhja-Korea"
+  ],
+  "eu": [
+   "Ipar Korea"
+  ],
+  "fa": [
+   "کره شمالی"
+  ],
+  "fi": [
+   "Korean demokraattinen kansantasavalta"
+  ],
+  "fj": [
+   "Vualiku Korea"
+  ],
+  "fo": [
+   "Norðurkorea"
+  ],
+  "fr": [
+   "Corée du Nord"
+  ],
+  "ga": [
+   "Cóiré Thuaidh"
+  ],
+  "gl": [
+   "Corea do Norte"
+  ],
+  "gn": [
+   "Yvatekorea"
+  ],
+  "gu": [
+   "ઉત્તર કોરિયા"
+  ],
+  "ha": [
+   "Koriya ta Arewa"
+  ],
+  "he": [
+   "קוריאה הצפונית"
+  ],
+  "hi": [
+   "उत्तर कोरिया"
+  ],
+  "hr": [
+   "Sjeverna Koreja"
+  ],
+  "ht": [
+   "Kore dinò"
+  ],
+  "hu": [
+   "Észak-Korea"
+  ],
+  "hy": [
+   "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն"
+  ],
+  "id": [
+   "Korea Utara"
+  ],
+  "ig": [
+   "North Korea"
+  ],
+  "is": [
+   "Norður-Kórea"
+  ],
+  "it": [
+   "Corea del Nord"
+  ],
+  "ja": [
+   "朝鮮民主主義人民共和国"
+  ],
+  "ka": [
+   "ჩრდილოეთი კორეა"
+  ],
+  "kk": [
+   "Корей Халық Демократиялық Республикасы"
+  ],
+  "kl": [
+   "Korea Avannarleq"
+  ],
+  "km": [
+   "កូរ៉េខាងជើង"
+  ],
+  "kn": [
+   "ಉತ್ತರ ಕೊರಿಯಾ"
+  ],
+  "ko": [
+   "조선민주주의인민공화국"
+  ],
+  "ku": [
+   "Korêya Bakur"
+  ],
+  "ky": [
+   "КЭДР"
+  ],
+  "lb": [
+   "Nordkorea"
+  ],
+  "lo": [
+   "ປະເທດເກົາຫຼີເໜືອ"
+  ],
+  "lt": [
+   "Šiaurės Korėja"
+  ],
+  "lv": [
+   "Ziemeļkoreja"
+  ],
+  "mg": [
+   "Korea Avaratra"
+  ],
+  "mi": [
+   "Kōrea-ki-te-raki"
+  ],
+  "mk": [
+   "Северна Кореја"
+  ],
+  "ml": [
+   "ഉത്തര കൊറിയ"
+  ],
+  "mn": [
+   "Умард Солонгос"
+  ],
+  "mr": [
+   "उत्तर कोरिया"
+  ],
+  "ms": [
+   "Korea Utara"
+  ],
+  "mt": [
+   "Korea ta' Fuq"
+  ],
+  "my": [
+   "ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ"
+  ],
+  "nb": [
+   "Nord-Korea"
+  ],
+  "ne": [
+   "उत्तर कोरिया"
+  ],
+  "nl": [
+   "Noord-Korea"
+  ],
+  "om": [
+   "Kooriyaa Kaabaa"
+  ],
+  "pa": [
+   "ਉੱਤਰੀ ਕੋਰੀਆ"
+  ],
+  "pl": [
+   "Korea Północna"
+  ],
+  "ps": [
+   "شمالي کوريا"
+  ],
+  "pt": [
+   "Coreia do Norte"
+  ],
+  "qu": [
+   "Chusun Runakapaq Runallaqta Republika"
+  ],
+  "ro": [
+   "Coreea de Nord"
+  ],
+  "ru": [
+   "КНДР"
+  ],
+  "rw": [
+   "Koreya y’Amajyaruguru"
+  ],
+  "sd": [
+   "اتر ڪوريا"
+  ],
+  "si": [
+   "උතුරු කොරියාව"
+  ],
+  "sk": [
+   "Kórejská ľudovodemokratická republika"
+  ],
+  "sl": [
+   "Severna Koreja"
+  ],
+  "sm": [
+   "Kolea i Matu"
+  ],
+  "sn": [
+   "North Korea"
+  ],
+  "so": [
+   "Waqooyiga Kuuriya"
+  ],
+  "sq": [
+   "Koreja e Veriut"
+  ],
+  "sr": [
+   "Северна Кореја"
+  ],
+  "sv": [
+   "Nordkorea"
+  ],
+  "sw": [
+   "Korea Kaskazini"
+  ],
+  "ta": [
+   "வடகொரியா"
+  ],
+  "te": [
+   "ఉత్తర కొరియా"
+  ],
+  "tg": [
+   "Куриёи Шимолӣ"
+  ],
+  "th": [
+   "ประเทศเกาหลีเหนือ"
+  ],
+  "tk": [
+   "Demirgazyk Koreýa"
+  ],
+  "tl": [
+   "Hilagang Korea"
+  ],
+  "to": [
+   "Kōlea Tokelau"
+  ],
+  "tr": [
+   "Kuzey Kore"
+  ],
+  "tt": [
+   "Корея Халык Демократик Республикасы"
+  ],
+  "ug": [
+   "شىمالىي چاۋشيەن"
+  ],
+  "uk": [
+   "Корейська Народно-Демократична Республіка"
+  ],
+  "ur": [
+   "شمالی کوریا"
+  ],
+  "uz": [
+   "Koreya Xalq Demokratik Respublikasi"
+  ],
+  "vi": [
+   "Cộng hòa Dân chủ Nhân dân Triều Tiên"
+  ],
+  "xh": [
+   "Coreia do Twoaie"
+  ],
+  "yo": [
+   "Kòréà Àríwá"
+  ],
+  "zh": [
+   "朝鮮民主主義人民共和國",
+   "朝鲜民主主义人民共和国"
+  ],
+  "zu": [
+   "i-North Korea"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية كوريا الديمقراطية الشعبية"
+  ],
+  "az": [
+   "KXDR",
+   "Koreya Xalq Demokratik Respublikası"
+  ],
+  "be": [
+   "КНДР",
+   "Карэйская Народна-Дэмакратычная Рэспубліка"
+  ],
+  "cs": [
+   "KLDR",
+   "Korejská lidově demokratická republika",
+   "Čóson Mindžudžui Inmin Konghwaguk"
+  ],
+  "de": [
+   "DVRK",
+   "Demokratische Volksrepublik Korea",
+   "KDVR",
+   "KVDR",
+   "Koreanische Demokratische Volksrepublik",
+   "Koreanische Volksdemokratische Republik",
+   "VDRK",
+   "Volksdemokratische Republik Korea"
+  ],
+  "el": [
+   "Λαοκρατική Δημοκρατία της Κορέας"
+  ],
+  "en": [
+   "DPR Korea",
+   "DPRK",
+   "Democratic People's Republic of Korea",
+   "KDPR",
+   "KPDR",
+   "Korean DPR",
+   "Korean Democratic People's Republic",
+   "Korean PDR",
+   "Korean People's Democratic Republic",
+   "N. Korea",
+   "NK",
+   "PDR Korea",
+   "PDRK",
+   "People's Democratic Republic of Korea",
+   "kp"
+  ],
+  "eo": [
+   "DPRK",
+   "Dem. Pop. Resp. Koreio",
+   "Demokratia Popola Respubliko Koreio",
+   "N. Koreio"
+  ],
+  "es": [
+   "Corea Popular",
+   "Norcorea",
+   "RPDC",
+   "República Popular Democrática de Corea"
+  ],
+  "et": [
+   "Korea RDV",
+   "Korea Rahvademokraatlik Vabariik"
+  ],
+  "fi": [
+   "KDKT",
+   "Korean DKT",
+   "Pohjois-Korea"
+  ],
+  "fr": [
+   "Corée Du Nord",
+   "RPDC",
+   "République populaire de Corée",
+   "République populaire démocratique de Corée",
+   "kp",
+   "la République populaire démocratique de Corée"
+  ],
+  "ga": [
+   "Daon-Phoblacht Dhaonlathach na Cóiré",
+   "an Chóiré Thuaidh"
+  ],
+  "he": [
+   "צפון קוריאה"
+  ],
+  "hr": [
+   "Demokratska Narodna Republika Koreja"
+  ],
+  "hu": [
+   "Csoszon Mindzsudzsui Inmin Konghvaguk",
+   "KNDK",
+   "Koreai Népi Demokratikus Köztársaság",
+   "조선민주주의인민공화국"
+  ],
+  "hy": [
+   "ԿԺԴՀ"
+  ],
+  "id": [
+   "Republik Demokratik Rakyat Korea",
+   "korut"
+  ],
+  "it": [
+   "Repubblica Democratica Popolare di Corea"
+  ],
+  "ja": [
+   "DPRK",
+   "北朝鮮"
+  ],
+  "ka": [
+   "კორეის სახალხო დემოკრატიული რესპუბლიკა",
+   "კსდრ"
+  ],
+  "km": [
+   "ប្រទេសកូរ៉េខាងជើង",
+   "សាធារណរដ្ឋប្រជាធិបតេយ្យប្រជាមានិតកូរ៉េ"
+  ],
+  "ko": [
+   "북조선",
+   "북한",
+   "조선"
+  ],
+  "ky": [
+   "Түндүк Корея"
+  ],
+  "lb": [
+   "Demokratesch Volleksrepublik Korea"
+  ],
+  "lt": [
+   "KLDR",
+   "Korėjos Liaudies Demokratinė Respublika"
+  ],
+  "mk": [
+   "Демократска Народна Република Кореја"
+  ],
+  "ms": [
+   "Republik Rakyat Demokratik Korea"
+  ],
+  "mt": [
+   "Repubblika Demokratika tal-Poplu tal-Korea"
+  ],
+  "nb": [
+   "Den demokratiske folkerepublikken Korea"
+  ],
+  "nl": [
+   "DVRK",
+   "Democratische Volksrepubliek Korea",
+   "Noord Korea"
+  ],
+  "pl": [
+   "KRLD",
+   "Koreańska Republika Ludowo-Demokratyczna"
+  ],
+  "pt": [
+   "RPDC",
+   "República Popular Democrática da Coreia",
+   "República Popular Democrática da Coreia do Norte"
+  ],
+  "ro": [
+   "RPDC",
+   "Republica Populară Democrată Coreeană"
+  ],
+  "ru": [
+   "Корейская Народно-Демократическая Республика",
+   "Корея",
+   "Северная Корея"
+  ],
+  "sd": [
+   "ڪوريا جي جمھوري ماڻھن جي جمھوريہ"
+  ],
+  "sk": [
+   "KĽDR"
+  ],
+  "tl": [
+   "Demokratikong Republikang Bayan ng Korea"
+  ],
+  "tr": [
+   "Kore Demokratik Halk Cumhuriyeti",
+   "🇰🇵"
+  ],
+  "tt": [
+   "КХДР",
+   "КХДҖ",
+   "Корея Халык Демократик Җөмһүрияте"
+  ],
+  "uk": [
+   "КНДР",
+   "Північна Корея"
+  ],
+  "vi": [
+   "Bắc Hàn",
+   "Bắc Triều Tiên",
+   "Cộng hoà Dân chủ Nhân dân Triều Tiên",
+   "Triều Tiên"
+  ],
+  "zh": [
+   "北朝鮮",
+   "北朝鲜",
+   "北韓",
+   "北韩",
+   "朝鮮",
+   "朝鲜",
+   "朝鲜民主主义人民共和国",
+   "🇰🇵"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "كوري شمالي",
+   "كورية شمالية",
+   "كوريون شماليون"
+  ],
+  "bn": [
+   "উত্তর কোরীয়"
+  ],
+  "cs": [
+   "Severokorejci",
+   "Severokorejec",
+   "Severokorejka",
+   "Severokorejky"
+  ],
+  "de": [
+   "Nordkoreaner",
+   "Nordkoreanerin",
+   "Nordkoreanerinnen"
+  ],
+  "en": [
+   "North Korean"
+  ],
+  "es": [
+   "norcoreana",
+   "norcoreano"
+  ],
+  "fr": [
+   "Nord-coréen",
+   "Nord-coréenne"
+  ],
+  "he": [
+   "צפון קוריאני",
+   "צפון קוריאנית"
+  ],
+  "hu": [
+   "észak-koreai"
+  ],
+  "it": [
+   "nordcoreana",
+   "nordcoreane",
+   "nordcoreani",
+   "nordcoreano"
+  ],
+  "ja": [
+   "朝鮮人"
+  ],
+  "ko": [
+   "조선사람"
+  ],
+  "nl": [
+   "Noord-Koreaan"
+  ],
+  "ro": [
+   "nord-coreean",
+   "nord-coreeancă",
+   "nord-coreeni"
+  ],
+  "ru": [
+   "северокореец",
+   "северокорейцы",
+   "северокореянка"
+  ],
+  "uk": [
+   "північнокорейці",
+   "північнокореянка",
+   "північнокореєць"
+  ],
+  "zh": [
+   "朝鮮人"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Pjongjang"
+  ],
+  "am": [
+   "ፕዮንግያንግ"
+  ],
+  "ar": [
+   "بيونغيانغ"
+  ],
+  "az": [
+   "Pxenyan"
+  ],
+  "be": [
+   "Пхеньян"
+  ],
+  "bg": [
+   "Пхенян"
+  ],
+  "bn": [
+   "পিয়ং ইয়াং"
+  ],
+  "bo": [
+   "ཕོང་ཡང་།"
+  ],
+  "bs": [
+   "Pjongjang"
+  ],
+  "ca": [
+   "Pyongyang"
+  ],
+  "ckb": [
+   "پیۆنگیانگ"
+  ],
+  "cs": [
+   "Pchjongjang"
+  ],
+  "cy": [
+   "P'yŏngyang"
+  ],
+  "da": [
+   "Pyongyang"
+  ],
+  "de": [
+   "Pjöngjang"
+  ],
+  "dv": [
+   "ޕިޔޮންޔަންގް"
+  ],
+  "el": [
+   "Πιονγιάνγκ"
+  ],
+  "en": [
+   "Pyongyang"
+  ],
+  "eo": [
+   "Pjongjango"
+  ],
+  "es": [
+   "Pionyang"
+  ],
+  "et": [
+   "P'yŏngyang"
+  ],
+  "eu": [
+   "Piongiang"
+  ],
+  "fa": [
+   "پیونگ‌یانگ"
+  ],
+  "fi": [
+   "Pjongjang"
+  ],
+  "fo": [
+   "Pyongyang"
+  ],
+  "fr": [
+   "Pyongyang"
+  ],
+  "ga": [
+   "Pyongyang"
+  ],
+  "gl": [
+   "Pyongyang"
+  ],
+  "gu": [
+   "ફિયોંગયાંગ"
+  ],
+  "ha": [
+   "Pyongyang"
+  ],
+  "he": [
+   "פיונגיאנג"
+  ],
+  "hi": [
+   "प्योंगयांग"
+  ],
+  "hr": [
+   "Pjongjang"
+  ],
+  "ht": [
+   "Pyongyang"
+  ],
+  "hu": [
+   "Phenjan"
+  ],
+  "hy": [
+   "Փհենյան"
+  ],
+  "id": [
+   "Pyongyang"
+  ],
+  "ig": [
+   "Pyongyang"
+  ],
+  "is": [
+   "Pjongjang"
+  ],
+  "it": [
+   "Pyongyang"
+  ],
+  "ja": [
+   "平壌市"
+  ],
+  "ka": [
+   "ფხენიანი"
+  ],
+  "kk": [
+   "Пхеньян"
+  ],
+  "kl": [
+   "Pyongyang"
+  ],
+  "km": [
+   "ព្យុងយ៉ាង"
+  ],
+  "kn": [
+   "ಪ್ಯೊನ್ಗ್ಯಾಂಗ್"
+  ],
+  "ko": [
+   "평양시"
+  ],
+  "ku": [
+   "Pyongyang"
+  ],
+  "ky": [
+   "Пхеньян"
+  ],
+  "lb": [
+   "Pjöngjang"
+  ],
+  "lo": [
+   "ພຽງຢາງ"
+  ],
+  "lt": [
+   "Pchenjanas"
+  ],
+  "lv": [
+   "Phenjana"
+  ],
+  "mg": [
+   "Pyongyang"
+  ],
+  "mi": [
+   "Pyongyang"
+  ],
+  "mk": [
+   "Пјонгјанг"
+  ],
+  "ml": [
+   "പ്യോംങ്യാംഗ്"
+  ],
+  "mn": [
+   "Пхеньян"
+  ],
+  "mr": [
+   "प्याँगयांग"
+  ],
+  "ms": [
+   "Pyongyang"
+  ],
+  "mt": [
+   "Pyongyang"
+  ],
+  "my": [
+   "ပြုံယမ်းမြို့"
+  ],
+  "nb": [
+   "Pyongyang"
+  ],
+  "ne": [
+   "प्योङ्गयाङ्ग"
+  ],
+  "nl": [
+   "Pyongyang"
+  ],
+  "om": [
+   "Pyongyang"
+  ],
+  "pa": [
+   "ਪਿਓਂਗਯਾਂਗ"
+  ],
+  "pl": [
+   "Pjongjang"
+  ],
+  "ps": [
+   "پیونگیانگ"
+  ],
+  "pt": [
+   "Pyongyang"
+  ],
+  "qu": [
+   "Pyongyang"
+  ],
+  "ro": [
+   "Phenian"
+  ],
+  "ru": [
+   "Пхеньян"
+  ],
+  "rw": [
+   "Pyongyang"
+  ],
+  "sd": [
+   "پيانگ يانگ"
+  ],
+  "si": [
+   "පියොන්යෑං"
+  ],
+  "sk": [
+   "Pchjongjang"
+  ],
+  "sl": [
+   "Pjongjang"
+  ],
+  "sm": [
+   "Pyongyang"
+  ],
+  "sn": [
+   "Pyongyang"
+  ],
+  "so": [
+   "Pyongyang"
+  ],
+  "sq": [
+   "Pjongian"
+  ],
+  "sr": [
+   "Пјонгјанг"
+  ],
+  "st": [
+   "Pyongyang"
+  ],
+  "sv": [
+   "Pyongyang"
+  ],
+  "sw": [
+   "Pyongyang"
+  ],
+  "ta": [
+   "பியொங்யாங்"
+  ],
+  "te": [
+   "ప్యోంగ్యాంగ్"
+  ],
+  "tg": [
+   "Пхенян"
+  ],
+  "th": [
+   "เปียงยาง"
+  ],
+  "ti": [
+   "ፒዮንግያንግ"
+  ],
+  "tk": [
+   "Phenýan"
+  ],
+  "tl": [
+   "Pyongyang"
+  ],
+  "tn": [
+   "Pyongyang"
+  ],
+  "to": [
+   "Piongīongi"
+  ],
+  "tr": [
+   "Pyongyang"
+  ],
+  "tt": [
+   "Пхеньян"
+  ],
+  "ug": [
+   "Pyongyang"
+  ],
+  "uk": [
+   "Пхеньян"
+  ],
+  "ur": [
+   "پیانگ یانگ"
+  ],
+  "uz": [
+   "Pxenyan"
+  ],
+  "vi": [
+   "Bình Nhưỡng"
+  ],
+  "xh": [
+   "Pyongyang"
+  ],
+  "yo": [
+   "Pyongyang"
+  ],
+  "zh": [
+   "平壤"
+  ],
+  "zu": [
+   "i-Pyongyang"
+  ]
+ },
+ "region": {
+  "af": [
+   "Pjongjang"
+  ],
+  "am": [
+   "ፕዮንግያንግ"
+  ],
+  "ar": [
+   "بيونغان الشمالية",
+   "بيونغيانغ",
+   "تشاغانغ",
+   "جنوب مقاطعة هوانغاي",
+   "راسون",
+   "محافظة هامغيونغ الجنوبية",
+   "مقاطعة بيونغان الجنوبية",
+   "مقاطعة ريانغانغ",
+   "مقاطعة كانغوون",
+   "منطقة شمال هامغيونغ",
+   "نامبو",
+   "هوانغهاي الشمالية"
+  ],
+  "az": [
+   "Hamqyon-Pukto",
+   "Nampxo",
+   "Pxenyan",
+   "Rason",
+   "Çaqando",
+   "Şimali Pxenyan"
+  ],
+  "be": [
+   "Канвандо",
+   "Нампхо",
+   "Пхеньян",
+   "Пхёнан-Намдо",
+   "Пхёнан-Пукто",
+   "Расон",
+   "Хамгён-Намдо",
+   "Хамгён-Пукто",
+   "Хванхэ-Намдо",
+   "Хванхэ-Пукто",
+   "Чагандо",
+   "Янгандо"
+  ],
+  "bg": [
+   "Кануън",
+   "Нампхо",
+   "Пхенян",
+   "Расън",
+   "Рянган",
+   "Северен Пхьонан",
+   "Северен Хамгьон",
+   "Северен Хванхе",
+   "Чаган",
+   "Южен Пхьонан",
+   "Южен Хамгьон",
+   "Южен Хванхе"
+  ],
+  "bn": [
+   "উত্তর হামগিয়ং প্রদেশ",
+   "কাংওন প্রদেশ",
+   "চ্যাগাং প্রদেশ",
+   "দক্ষিণ পঙ্গান প্রদেশ",
+   "দক্ষিন হয়াংহে প্রদেশ",
+   "দক্ষিন হ্যামইয়ং প্রদেশ",
+   "নর্থ পিয়ংগান প্রদেশ",
+   "নর্থ হোয়াংঘে প্রদেশ",
+   "পিয়ং ইয়াং",
+   "রাসোন",
+   "রিয়াংগাং"
+  ],
+  "bo": [
+   "ཕོང་ཡང་།"
+  ],
+  "bs": [
+   "Pjongjang"
+  ],
+  "ca": [
+   "Chagang",
+   "Hamgyong del Nord",
+   "Hamgyong del Sud",
+   "Hwanghae del Nord",
+   "Hwanghae del Sud",
+   "Kangwon",
+   "Namp'o",
+   "P'yongan del Sud",
+   "P'yŏngan del Nord",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang"
+  ],
+  "ckb": [
+   "پیۆنگیانگ"
+  ],
+  "cs": [
+   "Jižní Hamgjŏng",
+   "Jižní Hwanghä",
+   "Jižní Pchjŏngan",
+   "Kangwon",
+   "Nampcho",
+   "Pchjongjang",
+   "Rasŏn",
+   "Rjanggang",
+   "Severní Hamgjŏng",
+   "Severní Hwanghä",
+   "Severní Pchjŏngan",
+   "Čagang"
+  ],
+  "cy": [
+   "P'yŏngyang",
+   "Talaith Chagang",
+   "Talaith De Pyongan",
+   "Talaith Gogledd Hamgyong",
+   "Talaith Gogledd Hwanghae",
+   "Talaith Gogledd Pyongan",
+   "Talaith Kangwon",
+   "Talaith Ryanggang"
+  ],
+  "da": [
+   "Chagang",
+   "Kangwon",
+   "Nampho",
+   "Nord-Hamgyong",
+   "Nordhwanghae",
+   "Nordpyongan",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang",
+   "Syd-Hamgyong",
+   "Sydhwanghae",
+   "Sydpyongan"
+  ],
+  "de": [
+   "Chagang-do",
+   "Hamgyŏng-namdo",
+   "Hamgyŏng-pukto",
+   "Hwanghae-namdo",
+   "Hwanghae-pukto",
+   "Kangwŏn-do",
+   "Namp’o",
+   "Pjöngjang",
+   "P’yŏngan-namdo",
+   "P’yŏngan-pukto",
+   "Rasŏn",
+   "Ryanggang-do"
+  ],
+  "dv": [
+   "ޕިޔޮންޔަންގް"
+  ],
+  "el": [
+   "Γκάνγουον-ντο",
+   "Ναμπό",
+   "Πιονγιάνγκ",
+   "Πιόνγαναμ-ντο",
+   "Πιόνγανμπουκ-ντο",
+   "Ράσον",
+   "Ριάνγκανγκ-ντο",
+   "Τζάγκανγκ-ντο",
+   "Χάμγκιονγκμπουκ-ντο",
+   "Χάμγκιονγκναμ-ντο",
+   "Χουάγχεμπουκ-ντο",
+   "Χουάγχεναμ-ντο"
+  ],
+  "en": [
+   "Chagang Province",
+   "Kangwon Province",
+   "Nampo",
+   "North Hamgyong Province",
+   "North Hwanghae Province",
+   "North Pyongan Province",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang Province",
+   "South Hamgyong Province",
+   "South Hwanghae Province",
+   "South Pyongan Province"
+  ],
+  "eo": [
+   "Kangŭon",
+   "Nampo",
+   "Nord-Hamgjong",
+   "Nord-Hŭanghae",
+   "Nord-Pjongan",
+   "Pjongjango",
+   "Rason",
+   "Rjanggang",
+   "Sud-Hamgjong",
+   "Sud-Hŭanghae",
+   "Sud-Pjongan",
+   "Ĉagang"
+  ],
+  "es": [
+   "Chagang",
+   "Hamgyŏng del Norte",
+   "Hamgyŏng del Sur",
+   "Hwanghae del Norte",
+   "Hwanghae del Sur",
+   "Kangwon-do",
+   "Namp'o",
+   "P'yŏngan del Norte",
+   "P'yŏngan del Sur",
+   "Pionyang",
+   "Rasŏn",
+   "Ryanggang"
+  ],
+  "et": [
+   "Namp'o",
+   "P'yŏngyang"
+  ],
+  "eu": [
+   "Chagang",
+   "Hego Hamgyong",
+   "Hego Hwanghae",
+   "Hego Pyongan",
+   "Ipar Hamgyong",
+   "Ipar Hwanghae",
+   "Ipar Pyongan",
+   "Kangwon",
+   "Nampo",
+   "Piongiang",
+   "Rason",
+   "Ryanggang"
+  ],
+  "fa": [
+   "استان ریانگ‌گانگ",
+   "استان هامگیونگ جنوبی",
+   "استان هامگیونگ شمالی",
+   "استان هوانگهائه جنوبی",
+   "استان هوانگهائه شمالی",
+   "استان پیونگان جنوبی",
+   "استان پیونگان شمالی",
+   "استان کانگوون",
+   "راسون",
+   "نامپو",
+   "پیونگ‌یانگ",
+   "چاگانگ"
+  ],
+  "fi": [
+   "Chagang",
+   "Etelä-Hamgyŏng",
+   "Etelä-Hwanghae",
+   "Etelä-P'yŏngan",
+   "Kangwŏn",
+   "Namp'o",
+   "Pjongjang",
+   "Pohjois-Hamgyŏng",
+   "Pohjois-Hwanghae",
+   "Pohjois-P'yŏngan",
+   "Rasŏn",
+   "Ryanggang"
+  ],
+  "fo": [
+   "Pyongyang"
+  ],
+  "fr": [
+   "Chagang",
+   "Hamgyong du Nord",
+   "Hamgyong du Sud",
+   "Hwanghae du Nord",
+   "Hwanghae du Sud",
+   "Kangwŏn",
+   "Nampo",
+   "Pyongan du Nord",
+   "Pyongan du Sud",
+   "Pyongyang",
+   "Rasŏn",
+   "Ryanggang"
+  ],
+  "ga": [
+   "Nampho",
+   "Pyongyang",
+   "Rason"
+  ],
+  "gl": [
+   "Pyongyang"
+  ],
+  "gu": [
+   "ઉત્તર પ્યોંગન પ્રાંત",
+   "ઉત્તર હ્વાંગહે પ્રાંત",
+   "કાંગવૉન પ્રાંત",
+   "છગાંગ પ્રાંત",
+   "દક્ષિણ પ્યોંગન પ્રાંત",
+   "દક્ષિણ હવાંઘાઈ પ્રાંત",
+   "દક્ષિણ હેમગ્યોંગ પ્રાંત",
+   "ફિયોંગયાંગ",
+   "રાયંગગેંગ પ્રાંત",
+   "રાસન"
+  ],
+  "ha": [
+   "Pyongyang"
+  ],
+  "he": [
+   "דרום פויאנג",
+   "מחוז דרום הואנג-הה",
+   "מחוז צפון הואנג-הה",
+   "נאמפו",
+   "פיונגיאנג",
+   "צפון האמגיונג",
+   "צפון פויאנג",
+   "ראסון"
+  ],
+  "hi": [
+   "उत्तरी प्योंगन प्रांत",
+   "उत्तरी ह्वांगहे प्रांत",
+   "कांगवॉन प्रांत",
+   "चगांग प्रांत",
+   "दक्षिण प्योंगान प्रांत",
+   "दक्षिण हमग्योंग प्रांत",
+   "दक्षिण ह्वांगे प्रांत",
+   "नाम्पो",
+   "प्योंगयांग",
+   "रासों",
+   "रेयांगगैंग प्रांत"
+  ],
+  "hr": [
+   "Pjongjang"
+  ],
+  "ht": [
+   "Pyongyang"
+  ],
+  "hu": [
+   "Csagang tartomány",
+   "Dél-Hamgjong",
+   "Dél-Hvanghe",
+   "Dél-Phjongan",
+   "Kangvon",
+   "Nampho",
+   "Phenjan",
+   "Raszon",
+   "Rjanggang",
+   "Észak-Hamgjong",
+   "Észak-Hvanghe",
+   "Észak-Phjongan"
+  ],
+  "hy": [
+   "Կանգվանդո",
+   "Յանգանդո",
+   "Նամպո",
+   "Ռասոն",
+   "Փհենյան"
+  ],
+  "id": [
+   "Chagang",
+   "Hamgyong Selatan",
+   "Hamgyong Utara",
+   "Hwanghae Selatan",
+   "Hwanghae Utara",
+   "Kangwon",
+   "Nampo",
+   "P'yŏngan Utara",
+   "Pyongan Selatan",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang"
+  ],
+  "ig": [
+   "Pyongyang"
+  ],
+  "is": [
+   "Pjongjang"
+  ],
+  "it": [
+   "Chagang",
+   "Kangwon",
+   "Namp'o",
+   "Nord Hamgyong",
+   "Nord Hwanghae",
+   "Nord Pyongan",
+   "Pyongyang",
+   "Rasŏn",
+   "Ryanggang",
+   "Sud Hamgyong",
+   "Sud Hwanghae",
+   "Sud Pyongan"
+  ],
+  "ja": [
+   "両江道",
+   "南浦特別市",
+   "咸鏡北道",
+   "咸鏡南道",
+   "平壌市",
+   "平安北道",
+   "平安南道",
+   "慈江道",
+   "江原道",
+   "羅先特別市",
+   "黄海北道",
+   "黄海南道"
+  ],
+  "ka": [
+   "ფხენიანი"
+  ],
+  "kk": [
+   "Пхеньян"
+  ],
+  "kl": [
+   "Namp'o",
+   "Pyongyang"
+  ],
+  "km": [
+   "ខេត្តឆាកាំង",
+   "ខេត្តព្យុងអានខាងជើង",
+   "ខេត្តព្យុងអានខាងត្បូង",
+   "ព្យុងយ៉ាង",
+   "រ៉ាសុន"
+  ],
+  "kn": [
+   "ಉತ್ತರ ಪಯೋನ್ಗಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಉತ್ತರ ಹ್ವಾಂಗ್ಹೆಯ ಪ್ರಾಂತ್ಯ",
+   "ಕಾಂಗ್ವಾನ್ ಪ್ರಾಂತ್ಯ",
+   "ಚಾಗಾಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ದಕ್ಷಿಣ ಪಯೋಂಗ್ಗನ್ ಪ್ರಾಂತ್ಯ",
+   "ಪ್ಯೊನ್ಗ್ಯಾಂಗ್",
+   "ರಯಾಂಗ್ಗಾಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ರಾಸನ್",
+   "ಸೌತ್ ಹಂಗ್ಹೇ ಪ್ರಾಂತ್ಯ",
+   "ಸೌತ್ ಹ್ಯಾಮ್ಯಾಂಗ್ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "강원도",
+   "남포시",
+   "라선시",
+   "량강도",
+   "자강도",
+   "평안남도",
+   "평안북도",
+   "평양시",
+   "함경남도",
+   "함경북도",
+   "황해남도",
+   "황해북도"
+  ],
+  "ku": [
+   "Pyongyang"
+  ],
+  "ky": [
+   "Пхеньян"
+  ],
+  "lb": [
+   "Pjöngjang"
+  ],
+  "lo": [
+   "ພຽງຢາງ"
+  ],
+  "lt": [
+   "Jangango provincija",
+   "Kangvono provincija",
+   "Nampo",
+   "Pchenjanas",
+   "Pietų Hamgiongo provincija",
+   "Pietų Hvanghės provincija",
+   "Pietų Pchenjano provincija",
+   "Rasonas",
+   "Čagango provincija",
+   "Šiaurės Hamgiongo provincija",
+   "Šiaurės Hvanghės provincija",
+   "Šiaurės Pchenjano provincija"
+  ],
+  "lv": [
+   "Hamgjonnamdo province",
+   "Hvanhenamdo province",
+   "Hvanhepukto province",
+   "Kanvondo province",
+   "Phenjana",
+   "Phjonannamdo province",
+   "Phjonanpukto province",
+   "Rasona",
+   "Rjangando province",
+   "Čagando province"
+  ],
+  "mg": [
+   "Pyongyang"
+  ],
+  "mi": [
+   "Nampho",
+   "Pyongyang"
+  ],
+  "mk": [
+   "Пјонгјанг"
+  ],
+  "ml": [
+   "പ്യോംങ്യാംഗ്"
+  ],
+  "mn": [
+   "Канвонь муж",
+   "Нампу",
+   "Пхеньян",
+   "Расон",
+   "Умар Пён-Ань",
+   "Умар Хамгён",
+   "Умар Хуанхэ",
+   "Чаган-ду",
+   "Янган",
+   "Өмнө Пён-Ань",
+   "Өмнө Хамгён",
+   "Өмнө Хуанхэ"
+  ],
+  "mr": [
+   "उत्तर प्योंगान प्रांत",
+   "उत्तर ह्वंग्हे प्रांत",
+   "कांगवाँ प्रांत",
+   "चागॅंग प्रांत",
+   "दक्षिण प्योंगान प्रांत",
+   "दक्षिण व्हानघाई प्रांत",
+   "दक्षिण हॅमगोंग प्रांत",
+   "प्याँगयांग",
+   "रासन",
+   "रियांगगॅंग प्रांत"
+  ],
+  "ms": [
+   "Daerah Chagang",
+   "Daerah Selatan Hwanghae",
+   "Kangwŏn",
+   "Nampo",
+   "North Hwanghae Province",
+   "Pyongyang",
+   "Rason",
+   "South Hamgyong Province",
+   "South Pyongan Province",
+   "Wilayah Pyongan Utara",
+   "Wilayah Ryanggang"
+  ],
+  "mt": [
+   "Nampho",
+   "Provinċja ta' Kangwon",
+   "Pyongyang"
+  ],
+  "my": [
+   "ဂံဝန်းတိုင်း (မြောက်ကိုရီးယား)",
+   "ဂျာဂံတိုင်း",
+   "ပြုံယမ်းမြို့",
+   "ဖျောင်းအန်းတောင်တိုင်း",
+   "ဖျောင်းအန်းမြောက်တိုင်း",
+   "လျံဂံတိုင်း",
+   "ဟမ်းဂယောင်းတောင်တိုင်း",
+   "ဟမ်းဂယောင်းမြောက်တိုင်း",
+   "ဟွမ်းဟယ်တောင်တိုင်း",
+   "ဟွမ်းဟယ်မြောက်တိုင်း"
+  ],
+  "nb": [
+   "Chagang",
+   "Kangwon",
+   "Nampo",
+   "Nord-Hamgyong",
+   "Nord-Hwanghae",
+   "Nord-Pyongan",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang",
+   "Sør-Hamgyong",
+   "Sør-Hwanghae",
+   "Sør-Pyongan"
+  ],
+  "ne": [
+   "दक्षिण हाम्गयोग क्षेत्र",
+   "प्योङ्गयाङ्ग"
+  ],
+  "nl": [
+   "Chagang-do",
+   "Hamgyŏng-namdo",
+   "Hamgyŏng-pukto",
+   "Hwanghae-namdo",
+   "Hwanghae-pukto",
+   "Kangwŏn-do",
+   "Namp'o",
+   "P'yŏngan-namdo",
+   "P'yŏngan-pukto",
+   "Pyongyang",
+   "Rasŏn",
+   "Ryanggang-do"
+  ],
+  "om": [
+   "Pyongyang"
+  ],
+  "pa": [
+   "ਪਿਓਂਗਯਾਂਗ"
+  ],
+  "pl": [
+   "Chagang",
+   "Hamgyŏng Południowy",
+   "Hamgyŏng Północny",
+   "Hwanghae Południowe",
+   "Hwanghae Północne",
+   "Kangwŏn",
+   "Namp’o",
+   "P'yŏngan Południowy",
+   "P'yŏngan Północny",
+   "Pjongjang",
+   "Rasŏn",
+   "Ryanggang"
+  ],
+  "ps": [
+   "پیونگیانگ"
+  ],
+  "pt": [
+   "Chagang",
+   "Hamgyong Norte",
+   "Hamgyong Sul",
+   "Hwanghae Norte",
+   "Hwanghae Sul",
+   "Kangwon",
+   "Nampo",
+   "Pyongan Norte",
+   "Pyongan Sul",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang"
+  ],
+  "qu": [
+   "Pyongyang"
+  ],
+  "ro": [
+   "Nampo",
+   "Phenian",
+   "Provincia Chagang",
+   "Provincia Hamgyong de Nord",
+   "Provincia Hamgyong de Sud",
+   "Provincia Hwanghae de Nord",
+   "Provincia Hwanghae de Sud",
+   "Provincia Kangwon",
+   "Provincia Pyongan de Nord",
+   "Provincia Pyongan de Sud",
+   "Provincia Ryanggang",
+   "Rasŏn"
+  ],
+  "ru": [
+   "Канвондо",
+   "Нампхо",
+   "Насон",
+   "Пхеньян",
+   "Пхёнан-Намдо",
+   "Пхёнан-Пукто",
+   "Хамгён-Намдо",
+   "Хамгён-Пукто",
+   "Хванхэ-Намдо",
+   "Хванхэ-Пукто",
+   "Чагандо",
+   "Янгандо"
+  ],
+  "rw": [
+   "Pyongyang"
+  ],
+  "sd": [
+   "پيانگ يانگ"
+  ],
+  "si": [
+   "උතුරු ප්යෝන්ගන් පළාත",
+   "උතුරු හ්වන්හේ පළාත",
+   "කන්ග්වොන් පළාත",
+   "චගාන්ග් පළාත",
+   "දකුණු ප්යෝන්ගන් පළාත",
+   "දකුණු හ්වන්ග්හයි පළාත",
+   "දකුණු හැම්යොන්ග් පළාත",
+   "පියොන්යෑං",
+   "රයන්ගාන්ග් පළාත",
+   "රසෝන්"
+  ],
+  "sk": [
+   "Hamgjongbukto",
+   "Hamgjongnamdo",
+   "Pchjongjang"
+  ],
+  "sl": [
+   "Hamgyŏng-namdo",
+   "Hwanghae-pukto",
+   "Južni Hwanghae",
+   "Kangwon",
+   "Pjongjang",
+   "Provinca Južni Hamgyong",
+   "Severni Pjongjang"
+  ],
+  "sm": [
+   "Pyongyang"
+  ],
+  "sn": [
+   "Pyongyang"
+  ],
+  "so": [
+   "Pyongyang"
+  ],
+  "sq": [
+   "Pjongian"
+  ],
+  "sr": [
+   "Јужни Хамгјонг",
+   "Јужни Хвангхе",
+   "Кангвон",
+   "Пјонгјанг",
+   "Северни Хамгјонг",
+   "Северни Хвангхе",
+   "Чаганг"
+  ],
+  "st": [
+   "Pyongyang"
+  ],
+  "sv": [
+   "Chagang",
+   "Kangwon",
+   "Nampo",
+   "Norra Hamgyong",
+   "Norra Hwanghae",
+   "Norra P'yŏngan",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang",
+   "Södra Hamgyong",
+   "Södra Hwanghae",
+   "Södra P'yŏngan"
+  ],
+  "sw": [
+   "Nampho",
+   "Pyongyang"
+  ],
+  "ta": [
+   "காங்வ்ன் மாகாணம்",
+   "சகங் மாகாணம்",
+   "தெற்கு பியோன்கண் மாகாணம்",
+   "தெற்கு வாஙகவே மாகாணம்",
+   "தெற்கு ஹம்ஜியோங் மாகாணம்",
+   "பியொங்யாங்",
+   "ராசன்",
+   "ரியங்கங் மாகாணம்",
+   "வடக்கு பியொண்கண் மாகாணம்",
+   "வடக்கு வாஙஹயே மாகாணம்"
+  ],
+  "te": [
+   "ఉత్తర పయోన్యన్ ప్రావిన్స్",
+   "ఉత్తర హ్వాంగే ప్రావిన్స్",
+   "కంగ్వాన్ ప్రావిన్స్",
+   "చగాంగ్ ప్రావిన్స్",
+   "దక్షిణ ప్యోంగాన్ ప్రావిన్స్",
+   "దక్షిణ హవాంగే ప్రావిన్స్",
+   "దక్షిణ హామ్‌గ్యాంగ్ ప్రావిన్స్",
+   "ప్యోంగ్యాంగ్",
+   "రాసన్",
+   "రియాంగాంగ్ ప్రావిన్స్"
+  ],
+  "tg": [
+   "Нампхо",
+   "Пхенян"
+  ],
+  "th": [
+   "จังหวัดคังว็อน",
+   "จังหวัดชากัง",
+   "จังหวัดพย็องอันเหนือ",
+   "จังหวัดพย็องอันใต้",
+   "จังหวัดฮวังแฮใต้ เกาหลีเหนือ",
+   "จังหวัดฮัมกย็องเหนือ",
+   "จังหวัดฮัมพย็องใต้",
+   "นัมโพ",
+   "รยังกัง",
+   "ราซ็อน",
+   "ฮัมกย็องใต้",
+   "เปียงยาง"
+  ],
+  "ti": [
+   "ፒዮንግያንግ"
+  ],
+  "tk": [
+   "Phenýan"
+  ],
+  "tl": [
+   "Lalawigan ng Chagang",
+   "Lalawigan ng Hilagang Hamgyong",
+   "Lalawigan ng Hilagang Hwanghae",
+   "Lalawigan ng Hilagang Pyongan",
+   "Lalawigan ng Kangwon",
+   "Lalawigan ng Timog Hamgyong",
+   "Lalawigan ng Timog Hwanghae",
+   "Lalawigan ng Timog Pyongan",
+   "Nampo",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang"
+  ],
+  "tn": [
+   "Pyongyang"
+  ],
+  "to": [
+   "Piongīongi"
+  ],
+  "tr": [
+   "Chagang",
+   "Güney Hamgyong",
+   "Güney Hwanghae",
+   "Güney Pyongan",
+   "Kangvon",
+   "Kuzey Hamgyong",
+   "Kuzey Hwanghae",
+   "Kuzey Pyongan",
+   "Nampo",
+   "Pyongyang",
+   "Rason",
+   "Ryanggang"
+  ],
+  "tt": [
+   "Көньяк Пхёнан провинциясе",
+   "Көньяк Хванхэ провинциясе",
+   "Нампо",
+   "Пхеньян",
+   "Расон"
+  ],
+  "ug": [
+   "Pyongyang"
+  ],
+  "uk": [
+   "Нампхо",
+   "Провінція Канвон",
+   "Провінція Чаган",
+   "Провінція Янган",
+   "Пхеньян",
+   "Південна провінція Пхьонан",
+   "Південна провінція Хамгьон",
+   "Південна провінція Хванхе",
+   "Північна провінція Пхьонан",
+   "Північна провінція Хамгьон",
+   "Північна провінція Хванхе",
+   "Расон"
+  ],
+  "ur": [
+   "جنوبی پیونگان صوبہ",
+   "جنوبی ہامگیونگ صوبہ",
+   "جنوبی ہوانگہائے صوبہ",
+   "راسون",
+   "ریانگگانگ صوبہ",
+   "شمالی پیونگان صوبہ",
+   "شمالی ہامگیونگ صوبہ",
+   "شمالی ہوانگہائے صوبہ",
+   "نامپو",
+   "پیانگ یانگ",
+   "چانگانگ صوبہ",
+   "کانگوون صوبہ"
+  ],
+  "uz": [
+   "Chagang provinsiyasi",
+   "Nampxo",
+   "Pxenyan"
+  ],
+  "vi": [
+   "Bình Nhưỡng",
+   "Chagang",
+   "Hamgyong Bắc",
+   "Hamgyong Nam",
+   "Hwanghae Bắc",
+   "Hwanghae Nam",
+   "Kangwon",
+   "Nampho",
+   "Pyongan Bắc",
+   "Pyongan Nam",
+   "Rason",
+   "Ryanggang"
+  ],
+  "xh": [
+   "Pyongyang"
+  ],
+  "yo": [
+   "Pyongyang"
+  ],
+  "zh": [
+   "两江道",
+   "兩江道",
+   "南浦特別市",
+   "南浦特别市",
+   "咸鏡北道",
+   "咸鏡南道",
+   "咸镜北道",
+   "咸镜南道",
+   "平壤",
+   "平安北道",
+   "平安南道",
+   "慈江道",
+   "江原道",
+   "罗先市",
+   "羅先市",
+   "黃海北道",
+   "黃海南道",
+   "黄海北道",
+   "黄海南道"
+  ],
+  "zu": [
+   "i-Pyongyang"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Pjongjang"
+  ],
+  "am": [
+   "ፕዮንግያንግ"
+  ],
+  "ar": [
+   "أنجو",
+   "بيونغسونغ",
+   "بيونغيانغ",
+   "تانتشون",
+   "تشنغتشو",
+   "تشونغجين",
+   "توكجان",
+   "راسون",
+   "ساريوون",
+   "سون تشون",
+   "سينويجو",
+   "شينبو",
+   "كانغيي",
+   "كوسونغ",
+   "كيتشون",
+   "كيمتشايك",
+   "مانبو",
+   "مونتشون",
+   "نامبو",
+   "هامهنغ",
+   "هويتشون",
+   "هويريونغ",
+   "هياجو",
+   "هييسان",
+   "وونسان"
+  ],
+  "az": [
+   "Hveryon",
+   "Kanqe",
+   "Kimçxek",
+   "Nampxo",
+   "Pxenyan",
+   "Rason",
+   "Vonsan",
+   "Çxoncin"
+  ],
+  "be": [
+   "Вансан",
+   "Нампхо",
+   "Пхенсан",
+   "Пхеньян",
+   "Расон",
+   "Самджыён",
+   "Сіныйджу",
+   "Танчхон",
+   "Хамхын",
+   "Хэджу",
+   "Чхонджын"
+  ],
+  "bg": [
+   "Канге",
+   "Кимчхък",
+   "Манпхо",
+   "Нампхо",
+   "Пхенян",
+   "Расън",
+   "Сариуън",
+   "Синпхо",
+   "Синъйчжу",
+   "Сонрим",
+   "Уънсан",
+   "Хамхън",
+   "Хеджу",
+   "Хесан",
+   "Хъйчхън",
+   "Чхънджин"
+  ],
+  "bn": [
+   "আনজু",
+   "ওয়ানসান",
+   "কনজু",
+   "কায়কুন",
+   "কিমচায়েক",
+   "কুসং",
+   "ক্যানগা",
+   "ছংজিন",
+   "টোকচন",
+   "তাঞ্চন",
+   "পিয়ং ইয়াং",
+   "পিয়ংসং",
+   "মানাপো",
+   "মুনচান",
+   "রাসোন",
+   "সানকন",
+   "সিনপো",
+   "সিনুইজু",
+   "হায়জু",
+   "হায়সান",
+   "হুইচোন",
+   "হোরইয়ং",
+   "হ্যামহুং"
+  ],
+  "bo": [
+   "ཕོང་ཡང་།"
+  ],
+  "bs": [
+   "Pjongjang"
+  ],
+  "ca": [
+   "Chongjin",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kanggye",
+   "Kimch'aek",
+   "Namp'o",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "ckb": [
+   "پیۆنگیانگ"
+  ],
+  "cs": [
+   "Andžu",
+   "Hamhung",
+   "Hedžu",
+   "Hjesan",
+   "Huičchon",
+   "Hörjŏng",
+   "Kanggje",
+   "Kečchon",
+   "Kimčchäk",
+   "Kusong",
+   "Manpcho",
+   "Munčchŏn",
+   "Nampcho",
+   "Pchjongjang",
+   "Pchjongsong",
+   "Rasŏn",
+   "Samdžijon",
+   "Sariwŏn",
+   "Sinpcho",
+   "Sinuidžu",
+   "Songnim",
+   "Sunčchon",
+   "Tančchon",
+   "Tokčchon",
+   "Wonsan",
+   "Čchongdžin",
+   "Čongdžu"
+  ],
+  "cy": [
+   "P'yŏngyang"
+  ],
+  "da": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampho",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "de": [
+   "Anju",
+   "Chŏngju",
+   "Ch’ŏngjin",
+   "Haeju",
+   "Hamhŭng",
+   "Hoeryŏng",
+   "Hyesan",
+   "Hŭich’ŏn",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimch’aek",
+   "Kusŏng",
+   "Manp'o",
+   "Munchŏn",
+   "Namp’o",
+   "Pjöngjang",
+   "P’yŏngsŏng",
+   "Rasŏn",
+   "Samjiyŏn",
+   "Sariwŏn",
+   "Sinpo",
+   "Sinŭiju",
+   "Songnim",
+   "Sunch’ŏn",
+   "Tanch'ŏn",
+   "Tŏkch’ŏn",
+   "Wŏnsan"
+  ],
+  "dv": [
+   "ޕިޔޮންޔަންގް"
+  ],
+  "el": [
+   "Άντζου",
+   "Γκάνγκιε",
+   "Γκέτσον",
+   "Γκίμτσεκ",
+   "Γκούσονγκ",
+   "Μάνπο",
+   "Μούντσον",
+   "Ναμπό",
+   "Ντάντσον",
+   "Ντόκτσον",
+   "Ουόνσαν",
+   "Πιονγιάνγκ",
+   "Πιόνγκσονγκ",
+   "Ράσον",
+   "Σάμτζιγιον",
+   "Σάριουον",
+   "Σίνπο",
+   "Σινούιτζου",
+   "Σούντσον",
+   "Σόνγκριμ",
+   "Τζόνγκτζου",
+   "Τσόνγκτζιν",
+   "Χάμχουνγκ",
+   "Χέτζου",
+   "Χιέσαν",
+   "Χοέριονγκ",
+   "Χούιτσον"
+  ],
+  "en": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "eo": [
+   "Anju",
+   "Hamhungo",
+   "Heĝu",
+   "Horjong",
+   "Hyesan",
+   "Kaech'ŏn",
+   "Kangje",
+   "Kimĉekurbo",
+   "Manpo",
+   "Munĉon",
+   "Nampo",
+   "Pjongjango",
+   "Pjongsong",
+   "Rason",
+   "Samjiyŏn",
+   "Sarivon",
+   "Sinpo",
+   "Sinuiju",
+   "Songnim",
+   "Tanch'ŏn",
+   "Wonsan",
+   "Ĉongĝu",
+   "Ĉongĵin"
+  ],
+  "es": [
+   "Anju-si",
+   "Ch'ŏngjin",
+   "Haeju",
+   "Hamhung",
+   "Hoeryŏng",
+   "Hyesan",
+   "Hŭich'ŏn",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimch'aek",
+   "Kusong",
+   "Munchŏn",
+   "Namp'o",
+   "Pionyang",
+   "Pyongsong",
+   "Rasŏn",
+   "Samjiyon",
+   "Sariwŏn",
+   "Sinpo",
+   "Sinuiju",
+   "Sunchon",
+   "Tanch'ŏn",
+   "Tokchon",
+   "Wŏnsan"
+  ],
+  "et": [
+   "Ch'ŏngjin",
+   "Hoeryŏng",
+   "Hyesan",
+   "Kanggye",
+   "Namp'o",
+   "P'yŏngyang",
+   "Wŏnsan"
+  ],
+  "eu": [
+   "Chongjin",
+   "Hamhung",
+   "Nampo",
+   "Piongiang",
+   "Pyongsong",
+   "Rason",
+   "Wonsan"
+  ],
+  "fa": [
+   "آنجو، پیونگان جنوبی",
+   "تانچون",
+   "توکچون",
+   "راسون",
+   "ساریوون",
+   "سامجی‌یون",
+   "سونچون",
+   "سونگنیم",
+   "سینوئیجو",
+   "سینپو",
+   "مانپو",
+   "مونچون",
+   "نامپو",
+   "هائجو",
+   "هامهونگ",
+   "هوئریونگ",
+   "هوایچون",
+   "هیسان",
+   "ونسان",
+   "پیونگسونگ",
+   "پیونگ‌یانگ",
+   "چونگجین",
+   "چونگ‌جو",
+   "کائچون",
+   "کانگیه",
+   "کوسونگ",
+   "کیمچائک"
+  ],
+  "fi": [
+   "Anju",
+   "Ch'ŏngjin",
+   "Chongju",
+   "Haeju",
+   "Hamhŭng",
+   "Hoeryŏng",
+   "Hyesan",
+   "Hŭich'ŏn",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimch'aek",
+   "Kusong",
+   "Manp'o",
+   "Munchon",
+   "Namp'o",
+   "P'yŏngsŏng",
+   "Pjongjang",
+   "Rasŏn",
+   "Samjiyon",
+   "Sariwŏn",
+   "Sinpo",
+   "Sinŭiju",
+   "Songrim",
+   "Sunchon",
+   "Tanch'ŏn",
+   "Tokchon",
+   "Wŏnsan"
+  ],
+  "fo": [
+   "Pyongyang"
+  ],
+  "fr": [
+   "Anju",
+   "Ch'ŏngjin",
+   "Chongju",
+   "Haeju",
+   "Hamhŭng",
+   "Hoeryŏng",
+   "Hyesan",
+   "Hŭich'ŏn",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimch'aek",
+   "Kusong",
+   "Manpho",
+   "Munchŏn",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rasŏn",
+   "Samjiyon",
+   "Sariwŏn",
+   "Sinpo",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanch'ŏn",
+   "Tŏkch'ŏn",
+   "Wonsan"
+  ],
+  "ga": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhǔng",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampho",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "gl": [
+   "Hoeryong",
+   "Pyongyang"
+  ],
+  "gu": [
+   "અંજુ",
+   "કાંગયે",
+   "કિમચેક",
+   "કુસંગ",
+   "કેચોન",
+   "ચૉંગજુ",
+   "ટંચન",
+   "ટોકચોન",
+   "પ્યોંગ્સૉંગ",
+   "ફિયોંગયાંગ",
+   "મનપો",
+   "મન્ચન",
+   "રાસન",
+   "વોનસન",
+   "સંચન",
+   "સિન્પો",
+   "સીનુઇજુ",
+   "હમહંગ",
+   "હુઈચોન",
+   "હૈજુ",
+   "હોરીઓંગ",
+   "હ્યેસન"
+  ],
+  "ha": [
+   "Pyongyang"
+  ],
+  "he": [
+   "הג'ו",
+   "הואריונג",
+   "הייסאן",
+   "המהונג",
+   "וונסן",
+   "טאנצ'ון",
+   "נאמפו",
+   "סאמג'יון",
+   "סאנצ'ון",
+   "סינוויג'ו",
+   "סריוון",
+   "פיונגיאנג",
+   "פיונגסונג",
+   "צ'ונגג'ין",
+   "קאצ'ון",
+   "ראסון"
+  ],
+  "hi": [
+   "अंजू",
+   "कांगगये",
+   "किमचाएक",
+   "केएचओं",
+   "क्युसोंग",
+   "चोंग्जिन",
+   "चोंग्जू",
+   "टोकचोन",
+   "तानचोन",
+   "नाम्पो",
+   "प्योंगयांग",
+   "प्योंगसोनग",
+   "मंचों",
+   "मानपो",
+   "रासों",
+   "वोनसान",
+   "सिनुइजु",
+   "सिन्पो",
+   "सुन्चों",
+   "हमहुंग",
+   "हुईचोन",
+   "हैएसान",
+   "हैजु",
+   "होरयोंग"
+  ],
+  "hr": [
+   "Pjongjang"
+  ],
+  "ht": [
+   "Pyongyang"
+  ],
+  "hu": [
+   "Andzsu",
+   "Cshongdzsin",
+   "Csongdzsu",
+   "Hamhung",
+   "Hedzsu",
+   "Hicshon",
+   "Hjeszan",
+   "Hörjong",
+   "Kanggje",
+   "Kecshon",
+   "Kim Cshek-város",
+   "Kuszong",
+   "Manpho",
+   "Muncshon",
+   "Nampho",
+   "Phenjan",
+   "Phjongszong",
+   "Raszon",
+   "Sinidzsu",
+   "Sinpho",
+   "Szamdzsijon",
+   "Szarivon",
+   "Szongnim",
+   "Szuncshon",
+   "Tancshon",
+   "Tokcshon",
+   "Vonszan"
+  ],
+  "hy": [
+   "Խամխին",
+   "Կանգե",
+   "Հեսան",
+   "Հվերյոն",
+   "Նամպո",
+   "Չհոնջին",
+   "Ռասոն",
+   "Վոնսան",
+   "Փհենյան"
+  ],
+  "id": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinpo",
+   "Sinŭiju",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wŏnsan"
+  ],
+  "ig": [
+   "Pyongyang"
+  ],
+  "is": [
+   "Pjongjang"
+  ],
+  "it": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhŭng",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimch'aek",
+   "Kusong",
+   "Manpo",
+   "Muchon",
+   "Namp'o",
+   "Pyongsong",
+   "Pyongyang",
+   "Rasŏn",
+   "Sariwon",
+   "Sinpo",
+   "Sinŭiju",
+   "Songrim",
+   "Sunchon",
+   "Tanch'ŏn",
+   "Tokchon",
+   "Wŏnsan"
+  ],
+  "ja": [
+   "三池淵市",
+   "亀城市",
+   "价川市",
+   "会寧市",
+   "元山市",
+   "南浦特別市",
+   "咸興市",
+   "安州市",
+   "定州市",
+   "平城市",
+   "平壌市",
+   "徳川市",
+   "恵山市",
+   "文川市",
+   "新浦市",
+   "新義州市",
+   "松林市",
+   "江界市",
+   "沙里院市",
+   "海州市",
+   "清津市",
+   "満浦市",
+   "熙川市",
+   "端川市",
+   "羅先特別市",
+   "金策市",
+   "順川市"
+  ],
+  "ka": [
+   "სინიიჯუ",
+   "ფხენიანი"
+  ],
+  "kk": [
+   "Пхеньян"
+  ],
+  "kl": [
+   "Chongjin",
+   "Hamhŭng",
+   "Kaechon",
+   "Namp'o",
+   "Pyongyang",
+   "Sariwon",
+   "Sinuiju",
+   "Tanchon",
+   "Wonsan"
+  ],
+  "km": [
+   "ព្យុងយ៉ាង",
+   "រ៉ាសុន"
+  ],
+  "kn": [
+   "ಅಂಜು",
+   "ಕಾಂಗ್ಗಿ",
+   "ಕಿಮ್ಚೆಕ್",
+   "ಕುಸೊಂಗ್",
+   "ಕೆಚೋನ್",
+   "ಚೊಂಗ್ಜು",
+   "ಟೋಕ್ಚನ್",
+   "ಟ್ಯಾಂಚನ್",
+   "ಪಯೋಂಗ್ಸಾಂಗ್",
+   "ಪ್ಯೊನ್ಗ್ಯಾಂಗ್",
+   "ಮುಂಚೊನ್",
+   "ಮ್ಯಾನ್ಪೋ",
+   "ರಾಸನ್",
+   "ವೋನ್ಸಾನ್",
+   "ಸನ್ಚನ್",
+   "ಸಿನುಜು",
+   "ಸಿನೊ",
+   "ಹಮ್ಹಂಗ್",
+   "ಹುಚಿನ್",
+   "ಹೂರಿಂಗ್",
+   "ಹೇಜು",
+   "ಹೈಸನ್"
+  ],
+  "ko": [
+   "강계시",
+   "개천시",
+   "구성시",
+   "김책시",
+   "남포시",
+   "단천시",
+   "덕천시",
+   "라선시",
+   "만포시",
+   "문천시",
+   "사리원시",
+   "삼지연시",
+   "송림시",
+   "순천시",
+   "신의주시",
+   "신포시",
+   "안주시",
+   "원산시",
+   "정주시",
+   "청진시",
+   "평성시",
+   "평양시",
+   "함흥시",
+   "해주시",
+   "혜산시",
+   "회령시",
+   "희천시"
+  ],
+  "ku": [
+   "Pyongyang"
+  ],
+  "ky": [
+   "Пхеньян"
+  ],
+  "lb": [
+   "Pjöngjang"
+  ],
+  "lo": [
+   "ພຽງຢາງ"
+  ],
+  "lt": [
+   "Andžu",
+   "Hamhungas",
+   "Hedžu",
+   "Hesanas",
+   "Hoerjongas",
+   "Huičonas",
+   "Kaječonas",
+   "Kangė",
+   "Kimčchekas",
+   "Kusongas",
+   "Manpas",
+   "Munčonas",
+   "Nampo",
+   "Pchenjanas",
+   "Pchensanas",
+   "Rasonas",
+   "Samdžijonas",
+   "Sarivonas",
+   "Sineidžu",
+   "Sinpas",
+   "Songrimas",
+   "Sunčonas",
+   "Takonas",
+   "Tančonas",
+   "Vonsanas",
+   "Čondžinas",
+   "Čongdžu"
+  ],
+  "lv": [
+   "Andžu",
+   "Hamhina",
+   "Hedžu",
+   "Hesana",
+   "Huičona",
+   "Hverjona",
+   "Kangje",
+   "Kečhona",
+   "Kimčheka",
+   "Kusona",
+   "Manpho",
+   "Munčona",
+   "Phenjana",
+   "Phjonsona",
+   "Rasona",
+   "Sinijdžu",
+   "Sinpho",
+   "Sunčhona",
+   "Takona",
+   "Tančhona",
+   "Vonsana",
+   "Čondžu"
+  ],
+  "mg": [
+   "Pyongyang"
+  ],
+  "mi": [
+   "Chongjin",
+   "Hamhung",
+   "Kaechon",
+   "Nampho",
+   "Pyongyang",
+   "Sariwon",
+   "Sinuiju",
+   "Tanchon",
+   "Wonsan"
+  ],
+  "mk": [
+   "Пјонгјанг",
+   "Синујџу",
+   "Сонгним",
+   "Херјонг",
+   "Хесан",
+   "Хеџу",
+   "Хујчон",
+   "Чонгџин"
+  ],
+  "ml": [
+   "പ്യോംങ്യാംഗ്"
+  ],
+  "mn": [
+   "Воньсань",
+   "Нампу",
+   "Пхеньян",
+   "Расон",
+   "Таньчонь",
+   "Хамхөн",
+   "Чонжинь"
+  ],
+  "mr": [
+   "अंजू",
+   "कँग्गीइ",
+   "किमचेएक",
+   "कुसोंग",
+   "केचॉन",
+   "चोंगजू",
+   "टोकचोन",
+   "तंचन",
+   "प्याँगयांग",
+   "प्योंगोंग",
+   "मंचन",
+   "मनपो",
+   "रासन",
+   "वॉनसन",
+   "सिंपो",
+   "सीनुइजू",
+   "सॅनचों",
+   "हाएजू",
+   "हायसन",
+   "हुईचोन",
+   "हॅमहुंग",
+   "होरीओंग"
+  ],
+  "ms": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sinpo",
+   "Sinuiju",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "mt": [
+   "Nampho",
+   "Pyongyang",
+   "Wonsan"
+  ],
+  "my": [
+   "ပြုံယမ်းမြို့"
+  ],
+  "nb": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "ne": [
+   "प्योङ्गयाङ्ग"
+  ],
+  "nl": [
+   "Anju",
+   "Ch'ŏngjin",
+   "Chongju",
+   "Haeju",
+   "Hamhŭng",
+   "Hoeryŏng",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimch'aek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Namp'o",
+   "Pyongsong",
+   "Pyongyang",
+   "Rasŏn",
+   "Samjiyon",
+   "Sariwon",
+   "Sinp'o",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wŏnsan"
+  ],
+  "om": [
+   "Pyongyang"
+  ],
+  "pa": [
+   "ਪਿਓਂਗਯਾਂਗ"
+  ],
+  "pl": [
+   "Anju",
+   "Ch'ŏngjin",
+   "Chŏngju",
+   "Haeju",
+   "Hamhŭng",
+   "Hoeryŏng",
+   "Hyesan",
+   "Hŭich'ŏn",
+   "Kaech'ŏn",
+   "Kanggye",
+   "Kimch’aek",
+   "Kusŏng",
+   "Manp'o",
+   "Munch'ŏn",
+   "Namp’o",
+   "Pjongjang",
+   "P’yŏngsŏng",
+   "Rasŏn",
+   "Samjiyŏn",
+   "Sariwŏn",
+   "Sinp'o",
+   "Sinŭiju",
+   "Songnim",
+   "Sunch’ŏn",
+   "Tanch'ŏn",
+   "Tŏkch'ŏn",
+   "Wŏnsan"
+  ],
+  "ps": [
+   "منظور",
+   "پیونگیانگ"
+  ],
+  "pt": [
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinp'o",
+   "Sinŭiju",
+   "Sunchon",
+   "Tanch'on",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "qu": [
+   "Pyongyang"
+  ],
+  "ro": [
+   "Anju, Pyongan de Sud",
+   "Chongjin",
+   "Hamhung",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kusŏng",
+   "Nampo",
+   "P'yŏngsŏng",
+   "Phenian",
+   "Rasŏn",
+   "Samjiyŏn",
+   "Sinŭiju",
+   "Songrim",
+   "Wonsan"
+  ],
+  "ru": [
+   "Анджу",
+   "Вонсан",
+   "Канге",
+   "Кимчхэк",
+   "Кусон",
+   "Кэчхон",
+   "Манпхо",
+   "Мунчхон",
+   "Нампхо",
+   "Насон",
+   "Пхеньян",
+   "Пхёнсон",
+   "Самджиён",
+   "Саривон",
+   "Синпхо",
+   "Синыйджу",
+   "Сонним",
+   "Сунчхон",
+   "Танчхон",
+   "Токчхон",
+   "Хамхын",
+   "Хверён",
+   "Хесан",
+   "Хичхон",
+   "Хэджу",
+   "Чонджу",
+   "Чхонджин"
+  ],
+  "rw": [
+   "Pyongyang"
+  ],
+  "sd": [
+   "پيانگ يانگ"
+  ],
+  "si": [
+   "අන්ජු",
+   "කයිචෝන්",
+   "කැන්ග්යේ",
+   "කිම්චයික්",
+   "කුසොන්ග්",
+   "චොන්ග්ජු",
+   "ටැන්චන්",
+   "ටෝක්චෝන්",
+   "පියොන්යෑං",
+   "මන්චන්",
+   "මැන්පෝ",
+   "යෝන්ග්සොන්ග්",
+   "රසෝන්",
+   "වොන්සන්",
+   "සන්චන්",
+   "සින්පෝ",
+   "සිනුයිජු",
+   "හම්හන්ග්",
+   "හයිජු",
+   "හයිසන්",
+   "හුයිචෝන්",
+   "හොඑරියොන්ග්"
+  ],
+  "sk": [
+   "Hamhung",
+   "Pchjongjang",
+   "Wonsan"
+  ],
+  "sl": [
+   "Hamhung",
+   "Hjesan",
+   "Pjongjang",
+   "Sariwon",
+   "Sinuidžu",
+   "Wonsan"
+  ],
+  "sm": [
+   "Pyongyang"
+  ],
+  "sn": [
+   "Pyongyang"
+  ],
+  "so": [
+   "Pyongyang"
+  ],
+  "sq": [
+   "Pjongian"
+  ],
+  "sr": [
+   "Вонсан",
+   "Пјонгјанг",
+   "Хамхунг",
+   "Хесан"
+  ],
+  "st": [
+   "Pyongyang"
+  ],
+  "sv": [
+   "Anju",
+   "Chongjin",
+   "Chŏngju-gun",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusŏng-si",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanchon",
+   "Tŏkch'ŏn-si",
+   "Wonsan"
+  ],
+  "sw": [
+   "Chongjin",
+   "Hamhung",
+   "Kaechon",
+   "Nampho",
+   "Pyongyang",
+   "Sariwon",
+   "Sinuiju",
+   "Tanchon",
+   "Wonsan"
+  ],
+  "ta": [
+   "அஞ்சு",
+   "ஒன்சன்",
+   "காங்க்கியே",
+   "காசோன்",
+   "கிம்செக்",
+   "குசோங்",
+   "சினுய்ஜி",
+   "சின்போ",
+   "சுன்சொன்",
+   "சோங்ஜூ",
+   "டோக்சோன்",
+   "தன்சோன்",
+   "பியொங்யாங்",
+   "பியோங்சொங்",
+   "முன்சேன்",
+   "மென்பொ",
+   "ராசன்",
+   "ஹாம்ஹுங்",
+   "ஹியேசான்",
+   "ஹுய்சோன்",
+   "ஹேஜூ",
+   "ஹோரியங்"
+  ],
+  "te": [
+   "అంజూ",
+   "కాంగ్యే",
+   "కిమ్చిక్",
+   "కెయెచోన్",
+   "క్యూసొంగ్",
+   "చోంగ్జు",
+   "టోక్ చోన్",
+   "తాన్చోన్",
+   "ప్యోoగ్ సాంగ్",
+   "ప్యోంగ్యాంగ్",
+   "మాంచోన్",
+   "మాన్పో",
+   "రాసన్",
+   "వన్సాన్",
+   "సంచోన్",
+   "సినుఇజు",
+   "సిప్నో",
+   "హమ్హంగ్",
+   "హుయిచోన్",
+   "హైజు",
+   "హోర్యోంగ్",
+   "హ్యేసన్"
+  ],
+  "tg": [
+   "Нампхо",
+   "Пхенян",
+   "Сунчхон",
+   "Чхонҷин",
+   "Ҳамҳин"
+  ],
+  "th": [
+   "กังกาย",
+   "คิมแช็ค",
+   "คูซ็อง",
+   "ชินอึยจู",
+   "ช็องจิน",
+   "ช็องจู",
+   "ซงริม",
+   "ซัมจีย็อน",
+   "ซารีว็อน",
+   "ซินโป",
+   "ซุนช็อน",
+   "ทังคานนอค",
+   "ท็อกช็อน",
+   "นัมโพ",
+   "พย็องซ็อง",
+   "มันโป",
+   "มึนเชิน",
+   "ราซ็อน",
+   "ว็อนซัน",
+   "อันจู",
+   "ฮัมฮึง",
+   "ฮเวรย็อง",
+   "เขตอุยชาง",
+   "เปียงยาง",
+   "แคช็อน",
+   "แฮจู",
+   "ไฮซาน"
+  ],
+  "ti": [
+   "ፒዮንግያንግ"
+  ],
+  "tk": [
+   "Phenýan"
+  ],
+  "tl": [
+   "Anju, Hilagang Korea",
+   "Chongjin",
+   "Hamhung",
+   "Kimchaek",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Sariwon",
+   "Sinuiju",
+   "Songnim",
+   "Tanchon",
+   "Wonsan"
+  ],
+  "tn": [
+   "Pyongyang"
+  ],
+  "to": [
+   "Piongīongi"
+  ],
+  "tr": [
+   "Anju",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampo",
+   "Pyongsong",
+   "Pyongyang",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Songnim",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "tt": [
+   "Анҗу",
+   "Вонсан",
+   "Каңъе",
+   "Кечон",
+   "Кимчек",
+   "Кусоң",
+   "Манпо",
+   "Мунчон",
+   "Нампо",
+   "Пйоңсоң",
+   "Пхеньян",
+   "Расон",
+   "Саривон",
+   "Синпо",
+   "Синыйҗу",
+   "Соңрим",
+   "Сунчон",
+   "Танчон",
+   "Токчон",
+   "Чоңҗин",
+   "Чоңҗу",
+   "Һамһың",
+   "Һесан",
+   "Һеҗу",
+   "Һичон",
+   "Һөрйоң"
+  ],
+  "ug": [
+   "Pyongyang"
+  ],
+  "uk": [
+   "Анджу",
+   "Вонсан",
+   "Канге",
+   "Кечхон",
+   "Кусонг",
+   "Кімчхек",
+   "Манпхо",
+   "Мунчхон",
+   "Нампхо",
+   "Пхеньян",
+   "Пхьонсон",
+   "Расон",
+   "Самджійон",
+   "Синпхо",
+   "Соннім",
+   "Сунчхон",
+   "Сінийджу",
+   "Танчхон",
+   "Токчхон",
+   "Хамхин",
+   "Хверьон",
+   "Хеджу",
+   "Хесан",
+   "Хічхон",
+   "Чонгджу",
+   "Чхонджін"
+  ],
+  "ur": [
+   "انجو، جنوبی پیونگان",
+   "تانچون",
+   "توکچون",
+   "راسون",
+   "سؤنچون",
+   "ساریوون",
+   "سامجیئون",
+   "سنؤیجو",
+   "سنپو",
+   "سونگنم",
+   "مانپو",
+   "مونچون",
+   "نامپو",
+   "وونسان",
+   "پیانگ یانگ",
+   "پیونگسونگ",
+   "چونگجؤ",
+   "چونگجن",
+   "کؤسونگ",
+   "کائچون",
+   "کانگگیے",
+   "کمچائک",
+   "ہامہونگ",
+   "ہایجو",
+   "ہوئریونگ",
+   "ہویچون",
+   "ہیئسان"
+  ],
+  "uz": [
+   "Chxonjin",
+   "Huichon",
+   "Kanggye",
+   "Nampxo",
+   "Pxenyan",
+   "Siniyju",
+   "Vonsan",
+   "Xamxin"
+  ],
+  "vi": [
+   "Anju",
+   "Bình Nhưỡng",
+   "Chongjin",
+   "Chongju",
+   "Haeju",
+   "Hamhung",
+   "Hoeryong",
+   "Huichon",
+   "Hyesan",
+   "Kaechon",
+   "Kanggye",
+   "Kimchaek",
+   "Kusong",
+   "Manpo",
+   "Munchon",
+   "Nampho",
+   "Pyongsong",
+   "Rason",
+   "Samjiyon",
+   "Sariwon",
+   "Sinpo",
+   "Sinuiju",
+   "Songrim",
+   "Sunchon",
+   "Tanchon",
+   "Tokchon",
+   "Wonsan"
+  ],
+  "xh": [
+   "Pyongyang"
+  ],
+  "yo": [
+   "Pyongyang"
+  ],
+  "zh": [
+   "三池淵市",
+   "三池渊市",
+   "价川市",
+   "会宁市",
+   "元山市",
+   "南浦特別市",
+   "南浦特别市",
+   "咸兴市",
+   "咸興市",
+   "安州市",
+   "定州市",
+   "平城市",
+   "平壤",
+   "德川市",
+   "惠山市",
+   "文川市",
+   "新义州市",
+   "新浦市",
+   "新義州市",
+   "松林市",
+   "江界市",
+   "沙里院市",
+   "海州市",
+   "清津市",
+   "满浦市",
+   "滿浦市",
+   "熙川市",
+   "端川市",
+   "罗先市",
+   "羅先市",
+   "金策市",
+   "順川市",
+   "顺川市",
+   "龜城市",
+   "龟城市"
+  ],
+  "zu": [
+   "i-Pyongyang"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "الجمعية الشعبية العليا",
+   "بنك كوريا الشمالية المركزي",
+   "حكومة كوريا الشمالية"
+  ],
+  "be": [
+   "Вярхоўны Народны Сход"
+  ],
+  "bg": [
+   "Върховно народно събрание на КНДР"
+  ],
+  "ca": [
+   "Assemblea Suprema del Poble",
+   "Banc Central de la República Popular Democràtica de Corea",
+   "Govern de Corea del Nord"
+  ],
+  "cs": [
+   "Nejvyšší lidové shromáždění",
+   "Vláda Severní Koreje"
+  ],
+  "cy": [
+   "Cynulliad Goruchaf y Bobl",
+   "Llywodraeth Gogledd Corea"
+  ],
+  "da": [
+   "Den øverste folkeforsamling",
+   "Nordkoreas centralbank"
+  ],
+  "de": [
+   "Nordkoreanische Regierung",
+   "Oberste Volksversammlung",
+   "Zentralbank der Demokratischen Volksrepublik Korea"
+  ],
+  "el": [
+   "Ανώτατη Λαϊκή Συνέλευση"
+  ],
+  "en": [
+   "Central Bank of the Democratic People's Republic of Korea",
+   "Government of North Korea",
+   "Supreme People's Assembly"
+  ],
+  "eo": [
+   "Centra Banko de la Demokratia Popola Respubliko Koreio",
+   "Supera Popola Asembleo",
+   "registaro de Nord-Koreio"
+  ],
+  "es": [
+   "Asamblea Suprema del Pueblo",
+   "Banco Central de la República Popular Democrática de Corea"
+  ],
+  "fa": [
+   "مجمع عالی خلق"
+  ],
+  "fi": [
+   "Korkein kansanneuvosto"
+  ],
+  "fr": [
+   "Assemblée populaire suprême",
+   "Banque centrale de la République populaire démocratique de Corée",
+   "Gouvernement de la Corée du Nord"
+  ],
+  "ga": [
+   "Banc Ceannais Dhaon-Phoblacht Dhaonlathach na Cóiré",
+   "Rialtas na Cóiré Thuaidh"
+  ],
+  "gl": [
+   "Asemblea Popular Suprema"
+  ],
+  "he": [
+   "אספת העם העליונה",
+   "הבנק המרכזי של קוריאה הצפונית",
+   "ממשל קוריאה הצפונית"
+  ],
+  "hu": [
+   "Legfelsőbb Népi Gyűlés"
+  ],
+  "hy": [
+   "Կորեայի Ժողովրդական Հանրապետության կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Sentral Republik Rakyat Demokratik Korea",
+   "Majelis Rakyat Tertinggi",
+   "Pemerintahan Korea Utara"
+  ],
+  "it": [
+   "Assemblea popolare suprema",
+   "Banca centrale della Repubblica Democratica Popolare di Corea"
+  ],
+  "ja": [
+   "最高人民会議",
+   "朝鮮民主主義人民共和国中央銀行",
+   "朝鮮民主主義人民共和国政府"
+  ],
+  "ko": [
+   "조선민주주의인민공화국 정부",
+   "조선민주주의인민공화국 중앙은행",
+   "최고인민회의"
+  ],
+  "nb": [
+   "Den øverste folkeforsamlingen",
+   "Nord-Koreas sentralbank"
+  ],
+  "nl": [
+   "Opperste Volksvergadering"
+  ],
+  "pl": [
+   "Bank Centralny Korei Północnej",
+   "Najwyższe Zgromadzenie Ludowe KRLD"
+  ],
+  "pt": [
+   "Assembleia Popular Suprema da Coreia do Norte",
+   "Banco Central da República Popular Democrática da Coreia",
+   "Governo da Coreia do Norte"
+  ],
+  "ro": [
+   "Adunarea Populară Supremă a Coreei de Nord",
+   "Banca Centrală a Republicii Populare Democrate Coreene",
+   "Guvernul Coreei de Nord"
+  ],
+  "ru": [
+   "Верховное народное собрание КНДР",
+   "Правительство КНДР",
+   "Центральный банк Корейской Народно-Демократической Республики"
+  ],
+  "sk": [
+   "Centrálna banka Kórejskej ľudovodemokratickej republiky"
+  ],
+  "sl": [
+   "Vlada Severne Koreje",
+   "Vrhovna ljudska skupščina"
+  ],
+  "sr": [
+   "Централна банка Демократске Народне Републике Кореје"
+  ],
+  "sv": [
+   "Högsta folkförsamlingen"
+  ],
+  "th": [
+   "ธนาคารกลางสาธารณรัฐประชาธิปไตยประชาชนเกาหลี",
+   "รัฐบาลเกาหลีเหนือ",
+   "สมัชชาประชาชนสูงสุด"
+  ],
+  "tr": [
+   "Yüksek Halk Meclisi"
+  ],
+  "uk": [
+   "Верховна Народна Рада КНДР",
+   "Державний устрій Північної Кореї",
+   "Центральний банк Корейської Народно-Демократичної Республіки"
+  ],
+  "vi": [
+   "Chính phủ Cộng hòa Dân chủ Nhân dân Triều Tiên",
+   "Hội đồng Nhân dân Tối cao",
+   "Ngân hàng Trung ương Cộng hòa Dân chủ Nhân dân Triều Tiên"
+  ],
+  "zh": [
+   "最高人民会议",
+   "最高人民會議",
+   "朝鮮民主主義人民共和國中央銀行",
+   "朝鲜民主主义人民共和国政府"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Kim Jong-oen"
+  ],
+  "am": [
+   "ኪም ጆንግ ኡን"
+  ],
+  "ar": [
+   "باك تاي سونغ",
+   "كيم جونغ أون"
+  ],
+  "az": [
+   "Kim Çen İn"
+  ],
+  "be": [
+   "Кім Чэн Ын"
+  ],
+  "bg": [
+   "Ким Чен Ун"
+  ],
+  "bn": [
+   "কিম জং উন"
+  ],
+  "bs": [
+   "Kim Jong-un"
+  ],
+  "ca": [
+   "Kim Jong-un"
+  ],
+  "ckb": [
+   "کیم جۆنگ ئون"
+  ],
+  "cs": [
+   "Kim Čong-un",
+   "Pak Tche-song"
+  ],
+  "cy": [
+   "Kim Jong-un"
+  ],
+  "da": [
+   "Kim Jong-un"
+  ],
+  "de": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "el": [
+   "Κιμ Γιονγκ-ουν",
+   "Πακ Ταε-σόνγκ"
+  ],
+  "en": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "eo": [
+   "Kim Ĝong-un"
+  ],
+  "es": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "et": [
+   "Kim Chŏng-un"
+  ],
+  "eu": [
+   "Kim Jong-un"
+  ],
+  "fa": [
+   "پاک ته-سونگ",
+   "کیم جونگ-اون"
+  ],
+  "fi": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "fo": [
+   "Kim Jong-un"
+  ],
+  "fr": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "ga": [
+   "Kim Jong-un"
+  ],
+  "gl": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "ha": [
+   "Kim Jong-un"
+  ],
+  "he": [
+   "פאק תאיי-סונג",
+   "קים ג'ונג-און"
+  ],
+  "hi": [
+   "किम जोंग उन"
+  ],
+  "hr": [
+   "Kim Jong-un"
+  ],
+  "ht": [
+   "Kim Jong Oun"
+  ],
+  "hu": [
+   "Kim Dzsongun",
+   "Pak Theszong"
+  ],
+  "hy": [
+   "Կիմ Ջոնգ Ուն"
+  ],
+  "id": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "is": [
+   "Kim Jong-un"
+  ],
+  "it": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "ja": [
+   "朴泰成",
+   "金正恩"
+  ],
+  "ka": [
+   "კიმ ჩენ ინი"
+  ],
+  "kk": [
+   "Ким Чен Ын"
+  ],
+  "km": [
+   "គីម​ ចុងអ៊ឺន"
+  ],
+  "kn": [
+   "Kim jong un"
+  ],
+  "ko": [
+   "김정은",
+   "박태성"
+  ],
+  "ku": [
+   "Kim Jong-un"
+  ],
+  "ky": [
+   "Ким Чен Ын"
+  ],
+  "lb": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "lo": [
+   "ຄິມ ຈອງ-ອຶນ"
+  ],
+  "lt": [
+   "Kim Džongunas"
+  ],
+  "lv": [
+   "Kims Čonins"
+  ],
+  "mg": [
+   "Kim Yong-un"
+  ],
+  "mk": [
+   "Ким Џонг Ун"
+  ],
+  "ml": [
+   "കിം ജോങ് യുൻ"
+  ],
+  "mn": [
+   "Ким Чен Ир"
+  ],
+  "ms": [
+   "Kim Jong-un"
+  ],
+  "mt": [
+   "Kim Jong-un"
+  ],
+  "my": [
+   "ကင်ဂျုံအွန်"
+  ],
+  "nb": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "ne": [
+   "किम जोङ उन"
+  ],
+  "nl": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "pa": [
+   "ਕਿਮ ਜੋਂਗ ਉਨ"
+  ],
+  "pl": [
+   "Kim Dzong Un"
+  ],
+  "ps": [
+   "Kim jong un"
+  ],
+  "pt": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "ro": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "ru": [
+   "Ким Чен Ын",
+   "Пак Тхэ Сон"
+  ],
+  "si": [
+   "කිම් ජොං අං"
+  ],
+  "sk": [
+   "Kim Čong-un"
+  ],
+  "sl": [
+   "Kim Džong Un"
+  ],
+  "sq": [
+   "Kim Xhong-Un"
+  ],
+  "sr": [
+   "Ким Џонг Ун"
+  ],
+  "sv": [
+   "Kim Jong-un"
+  ],
+  "sw": [
+   "Kim Jong-un"
+  ],
+  "ta": [
+   "கிம் ஜொங்-உன்"
+  ],
+  "te": [
+   "కిమ్ జంగ్ ఉన్"
+  ],
+  "tg": [
+   "Ким Чен Ун"
+  ],
+  "th": [
+   "คิม จ็อง-อึน"
+  ],
+  "tk": [
+   "Kim Çžon Yn"
+  ],
+  "tl": [
+   "Kim Jong-un"
+  ],
+  "tr": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "tt": [
+   "Ким Чен Ын"
+  ],
+  "ug": [
+   "كىم جۇڭئېن"
+  ],
+  "uk": [
+   "Кім Чен Ин"
+  ],
+  "ur": [
+   "کم جونگ اون"
+  ],
+  "uz": [
+   "Kim Jong-un"
+  ],
+  "vi": [
+   "Kim Jong-un",
+   "Pak Thae-song"
+  ],
+  "yo": [
+   "Kim Jong-un"
+  ],
+  "zh": [
+   "朴泰成",
+   "金正恩"
+  ]
+ }
+}

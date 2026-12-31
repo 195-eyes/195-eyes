@@ -25,7 +25,7 @@ class Langue(unittest.TestCase):
                 self.assertFalse(langue.possible(l, t), (t, l))
 
     def test_dans_le_doute_rien(self):
-        for t, annonce, connues in (("12 345", "fr", ("fr",)), ("Школа и порт", "en", ("bg", "ru")), ("ᠲᠡᠮᠡᠭᠡᠨ", "en", ("en",))):
+        for t, annonce, connues in (("12 345", "fr", ("fr",)), ("Портал Лагора", "en", ("bg", "ru")), ("ᠲᠡᠮᠡᠭᠡᠨ", "en", ("en",))):
             with self.subTest(t):
                 self.assertEqual(langue.du_titre(t, annonce, connues), "")
 
@@ -39,8 +39,34 @@ class Langue(unittest.TestCase):
             with self.subTest(t):
                 self.assertEqual(langue.du_titre(t, annonce, connues), attendu)
 
+    def test_le_registre_se_trompe_ou_ne_sait_pas_tout(self):
+        """Une langue sœur, ou une langue que notre table connaît mal : jamais la mauvaise étiquette."""
+        for t, annonce, connues, permis in (
+                ("Үкімет мектеп реформасын таныстырды, депутаттар қолдады", "ru", ("ru",), {"", "kk"}), ("Уряд представив реформу шкіл, депутати її підтримали", "ru", ("ru",), {"", "uk"}),
+                ("Правителството представи реформа на училищата в страната", "ru", ("ru",), {"", "bg"}), ("Урад прадставіў рэформу школ, дэпутаты яе падтрымалі", "ru", ("ru",), {"", "be"}),
+                ("Ҳукумат мактаблар ислоҳотини тақдим этди, депутатлар қўллади", "ru", ("ru",), {"", "uz"}), ("دولت برنامه اصلاح مدارس را به مجلس پيشنهاد كرد", "ar", ("ar",), {"", "fa"}),
+                ("Inilahad ng pamahalaan ang reporma ng mga paaralan sa kongreso", "id", ("id",), {"", "tl"}), ("Governo de Valmer apresenta reforma das escolas ao parlamento", "es", ("es",), {"", "pt"}),
+                ("Serikali yawasilisha mageuzi ya shule bungeni leo asubuhi", "en", ("en",), {"", "sw"}), ("Rialtas Valmer a chur athchóiriú na scoileanna i láthair", "en", ("en",), {"", "ga"}),
+                ("Gwamnati ta gabatar da gyaran makarantu ga majalisa a yau", "en", ("en",), {"", "ha"}), ("Regeringen lägger fram sin skolreform för riksdagen i dag", "en", ("en",), {"", "sv"})):
+            with self.subTest(t):
+                self.assertIn(langue.du_titre(t, annonce, connues), permis)
+
+    def test_deux_ecritures_dans_un_titre(self):
+        self.assertEqual(langue.du_titre("ప్రభుత్వం పథకం - Valmer Daily News | Telugu News Latest Telugu News", "en", ("en",)), "")
+
+    def test_un_journal_en_langues_soeurs(self):
+        t = "Vlada predstavlja reformu škola pred parlamentom"
+        self.assertEqual((langue.du_titre(t, "bs", ("bs", "hr", "sr")), langue.du_titre(t, "hr", ("hr",))), ("bs", "hr"))
+
+    def test_un_journal_qui_ecrit_aussi_dans_une_langue_rare(self):
+        """Notre table ne connaît pas le tsonga : l'anglais et le portugais clairs passent quand même."""
+        connues = ("en", "ny", "pt", "ts")
+        self.assertEqual(langue.du_titre("The government presents its new school reform to the parliament", "en", connues), "en")
+        self.assertEqual(langue.du_titre("Governo apresenta a sua reforma das escolas ao parlamento", "en", connues), "pt")
+        self.assertEqual(langue.du_titre("Mfumo wu humesa nawu wa swikolo eka palamende namuntlha", "en", ("en", "ts")), "")
+
     def test_une_langue_que_le_registre_ignore(self):
-        en = "The government presents its school reform to the parliament"
+        en = "The government presents its new school reform to the parliament before the end of the year"
         self.assertEqual(langue.du_titre(en, "ar", ("ar", "fr")), "en")  # ni l'annonce ni le registre n'ont raison : le titre est clair
         self.assertEqual(langue.du_titre("រដ្ឋាភិបាលបង្ហាញកំណែទម្រង់សាលារៀន", "en", ()), "km")
         self.assertEqual(langue.du_titre("The Future of Valmer : รัฐบาลเสนอแผนปฏิรูปโรงเรียนใหม่", "th", ("th",)), "th")

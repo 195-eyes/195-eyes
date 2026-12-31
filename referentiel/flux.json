@@ -137,7 +137,7 @@
   {"domaine": "hamshahrionline.ir", "flux": "https://www.hamshahrionline.ir/rss", "lu_le": "2026-12-31"},
   {"domaine": "havanatimes.org", "flux": "https://havanatimes.org/feed/", "lu_le": "2026-12-31"},
   {"domaine": "heimildin.is", "flux": "https://heimildin.is/rss/", "lu_le": "2026-12-31"},
-  {"domaine": "hetq.am", "flux": "https://hetq.am/hy/rss", "conditions": "https://hetq.am/hy/terms", "lu_le": "2026-12-31", "a_tenir": "titre seul ; nommer « Hetq » (Հետք), avec lien"},
+  {"domaine": "hetq.am", "flux": "https://hetq.am/hy/rss", "conditions": "https://hetq.am/hy/terms", "lu_le": "2026-12-31", "a_tenir": "titre seul ; nommer « Hetq » (Հետք), avec lien", "titre_seul": true},
   {"domaine": "hoy.com.do", "flux": "https://hoy.com.do/rss/home.xml", "lu_le": "2026-12-31"},
   {"domaine": "icenews.is", "flux": "https://icenews.is/feed/", "lu_le": "2026-12-31"},
   {"domaine": "imvahonshya.co.rw", "flux": "https://www.imvahonshya.co.rw/feed", "lu_le": "2026-12-31"},

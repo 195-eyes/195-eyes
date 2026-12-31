@@ -91,7 +91,7 @@ Les flux RSS que les journaux nous laissent lire. Avant d'y entrer, un site pass
 
 - **Les conditions** : le programme garde leur texte entier et le pied de la page d'accueil ; quelqu'un les lit, et c'est lui qui décide. Une page de conditions vue mais illisible ferme la porte.
 - **Les liens douteux** : des « conditions » qui ne mènent nulle part, ou le mot seul au pied de la page. Le programme ne les ouvre pas ; le journal attend que quelqu'un regarde.
-- **Les renvois** : une adresse permise peut mener ailleurs. Chaque renvoi repasse par les trois premières portes et doit mener à la page demandée ; jamais à un article. Un `robots.txt` ou une réserve TDMRep qui renvoie vers une autre page vaut un refus.
+- **Les renvois** : une adresse permise peut mener ailleurs. Chaque renvoi repasse par les trois premières portes et doit mener à la page demandée ; jamais à un article. Un `robots.txt` qui renvoie vers une autre page vaut un refus. Une réserve TDMRep rangée ailleurs se lit là où elle est ; si le site renvoie vers son accueil, c'est qu'il n'en a pas.
 - **Chaque lecture** repasse par les trois premières portes.
 
 `conditions` dit quelle page a été lue, `a_tenir` ce qu'elle demande, `titre_seul` qu'on n'y prend que les titres, sans les résumés.

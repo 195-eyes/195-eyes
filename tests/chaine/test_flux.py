@@ -13,7 +13,7 @@ from collecte import flux  # noqa: E402
 from registre import Media  # noqa: E402
 
 MIDI = datetime.datetime(2026, 12, 30, 12, tzinfo=datetime.UTC)
-M = Media("journal.test", "IS", "Le Journal", True, ("is",))
+M = Media("journal.test", "IS", "Le Journal", True, ("fr",))
 ENTETE = '<?xml version="1.0" encoding="UTF-8"?>'
 
 
@@ -32,7 +32,7 @@ def lus(contenu, m=M, adresse="https://journal.test/feed/"):
 class Contenu(unittest.TestCase):
     def test_rss(self):
         a, = lus(rss(article("Titre &amp;amp; <![CDATA[<b>gras</b> & long]]>", reste="<description>Un &lt;b&gt;résumé&lt;/b&gt;</description>")))
-        self.assertEqual((a["titre"], a["resume"], a["t"], a["site"], a["l"], a["media"]), ("Titre & gras & long", "Un résumé", "2026-12-30T09:00Z", "journal.test", "is", "Le Journal"))
+        self.assertEqual((a["titre"], a["resume"], a["t"], a["site"], a["l"], a["media"]), ("Titre & gras & long", "Un résumé", "2026-12-30T09:00Z", "journal.test", "fr", "Le Journal"))
 
     def test_atom_et_rdf(self):
         atom = ENTETE + "<feed xmlns='http://www.w3.org/2005/Atom' xml:lang='fr-FR'><entry><title>Un titre assez long</title><link rel='self' href='https://journal.test/x'/><link href='/a?b=1'/><updated>2026-12-30T10:00:00+01:00</updated></entry></feed>"
@@ -42,15 +42,14 @@ class Contenu(unittest.TestCase):
         self.assertEqual(len(lus(rdf.encode())), 1)
 
     def test_dates(self):
-        for date, garde in (("", 0), ("hier", 0), ("Mon, 21 Dec 2026 09:00:00 +0000", 0), ("Wed, 30 Dec 2026 13:00:00 +0000", 1), ("Fri, 01 Jan 2027 13:00:00 +0000", 0), ("2026-12-30 09:00", 0), ("Wed, 30 Dec 99999 09:00:00 +0000", 0), ("Mon, 28 Dec 2026 12:00:00 +0000", 1), ("Mon, 28 Dec 2026 11:59:00 +0000", 0),
-                            ("Wed, 30 Dec 2026 13:30:00 +0000", 1), ("Wed, 30 Dec 2026 13:31:00 +0000", 0)):
+        for date, garde in (("", 0), ("hier", 0), ("Mon, 21 Dec 2026 09:00:00 +0000", 0), ("Wed, 30 Dec 2026 12:10:00 +0000", 1), ("2026-12-30 09:00", 0), ("Wed, 30 Dec 99999 09:00:00 +0000", 0), ("Mon, 28 Dec 2026 12:00:00 +0000", 1), ("Mon, 28 Dec 2026 11:59:00 +0000", 0)):
             with self.subTest(date):
                 r = lus(rss(article(date=date)))
                 self.assertEqual(len(r), garde)
                 self.assertTrue(all(a["t"] <= "2026-12-30T12:00Z" for a in r))  # jamais une heure à venir
 
     def test_fuseaux(self):
-        for date, heure in (("Wed, 30 Dec 2026 14:50:00 MSK", "11:50"), ("Wed, 30 Dec 2026 14:50:00 +03:00", "11:50"), ("Wed, 30 Dec 2026 14:50:00 GMT+0300", "11:50"), ("Wed, 30 Dec 2026 14:50:00 GMT+3", "11:50"), ("Wed, 30 Dec 2026 14:50:00 UTC+03:00", "11:50"), ("Wed, 30 Dec 2026 07:50:00 CST", None), ("Wed, 30 Dec 2026 11:50:00 CET", "10:50"),
+        for date, heure in (("Wed, 30 Dec 2026 14:50:00 MSK", "11:50"), ("Wed, 30 Dec 2026 14:50:00 +03:00", "11:50"), ("Wed, 30 Dec 2026 14:50:00 GMT+0300", "11:50"), ("Wed, 30 Dec 2026 14:50:00 GMT+3", "11:50"), ("Wed, 30 Dec 2026 14:50:00 UTC+03:00", "11:50"), ("Wed, 30 Dec 2026 07:50:00 -03", "10:50"), ("Wed, 30 Dec 2026 14:50:00 +03", "11:50"), ("Wed, 30 Dec 2026 14:50:00+3", "11:50"), ("2026-12-30T08:50:00-03", "11:50"), ("Wed, 30 Dec 2026 07:50:00 CST", None), ("Wed, 30 Dec 2026 11:50:00 CET", "10:50"),
                             ("Wed, 30 Dec 2026 3:05:09 AM +0000", "03:05"), ("Tue, 29 Dec 2026 9:00 PM GMT", "21:00"), ("2026-12-30T14:50:00+03:00", "11:50"), ("Wed, 30 Dec 2026 11:50:00 GMT", "11:50"),
                             ("Wed, 30 Dec 2026 11:50:00 IST", None), ("Wed, 30 Dec 2026 11:50:00", None), ("Wed, 30 Dec 2026 11:50:00 XYZ", None)):
             with self.subTest(date):
@@ -59,15 +58,16 @@ class Contenu(unittest.TestCase):
     def test_le_meme_sigle_n_est_pas_la_meme_heure_partout(self):
         """« CST » : Mexico ou Pékin. Hors d'Amérique, on ne devine pas."""
         x = rss(article(date="Wed, 30 Dec 2026 05:50:00 CST"))
-        self.assertEqual([a["t"][11:16] for a in lus(x, Media("journal.test", "MX", "", True, ("is",)))], ["11:50"])
-        self.assertEqual(lus(x, Media("journal.test", "CN", "", True, ("is",))), [])
+        self.assertEqual([a["t"][11:16] for a in lus(x, Media("journal.test", "MX", "", True, ("fr",)))], ["11:50"])
+        self.assertEqual(lus(x, Media("journal.test", "CN", "", True, ("fr",))), [])
 
     def test_une_horloge_en_avance_se_voit(self):
         """Des articles « du futur » : ceux qui restent portent la même erreur, donc rien n'est gardé."""
-        heures = [f"Wed, 30 Dec 2026 {h:02d}:00:00 +0000" for h in range(8, 18)]
-        with self.assertRaises(reseau.Refus):
-            lus(rss(*[article(lien=f"/{n}", date=d) for n, d in enumerate(heures)]))
-        self.assertEqual(len(lus(rss(*[article(lien=f"/{n}", date=d) for n, d in enumerate(heures[:7])]))), 6)
+        heures = [f"Wed, 30 Dec 2026 {h:02d}:{m:02d}:00 +0000" for h in range(8, 15) for m in (5, 35)]
+        for garde in (heures, [*heures[:8], "Wed, 30 Dec 2026 12:11:00 +0000"], [heures[-1]]):
+            with self.subTest(garde[-1]), self.assertRaises(reseau.Refus):
+                lus(rss(*[article(lien=f"/{n}", date=d) for n, d in enumerate(garde)]))
+        self.assertEqual(len(lus(rss(*[article(lien=f"/{n}", date=d) for n, d in enumerate(heures[:9])]))), 9)
 
     def test_l_adresse_reste_chez_le_journal(self):
         for lien, attendu in (("https://autre.test/a", []), ("javascript:alert(1)", []), ("http://journal.test/a", ["https://journal.test/a"]), ("http://vieux.journal.test/a", []), ("/a", ["https://journal.test/a"]), ("", []), ("https://journal.test/", [])):
@@ -76,8 +76,8 @@ class Contenu(unittest.TestCase):
 
     def test_langue_de_chaque_titre(self):
         fr, en = "Le gouvernement présente sa réforme des écoles", "The government presents its school reform"
-        for titre, annonce, connues, attendu in ((fr, "en-US", ("fr",), "fr"), (fr, "en-US", ("fr", "mg"), "fr"), ("الحكومة تعرض إصلاح المدارس", "en-US", ("ar", "fr"), "ar"), (en, "en", ("fa",), "en"), (fr, "en-US", (), "fr"),
-                                                 (fr, "fr-FR", (), "fr"), (en, "en-US", ("is",), "is"), (en, "en-US", ("fr",), "en"), (en, "ar", ("ar", "fr"), "en"), ("Ríkisstjórnin kynnir umbætur", "is-IS", (), "is"), ("Правительство представляет реформу", "en-US", ("ru",), "ru"),
+        for titre, annonce, connues, attendu in ((fr, "en-US", ("fr",), "fr"), (fr, "en-US", ("fr", "mg"), "fr"), ("الحكومة تعرض إصلاح المدارس", "en-US", ("ar", "fr"), "ar"), (en, "en", ("fa",), "en"), (fr, "en-US", (), "fr"), ("Le port rouvre", "en-US", (), ""),
+                                                 (fr, "fr-FR", (), "fr"), (en, "en-US", ("is",), "en"), (en, "en-US", ("fr",), "en"), (en, "ar", ("ar", "fr"), ""), ("The government presents its school reform to the national assembly this week", "ar", ("ar", "fr"), "en"), ("Ríkisstjórnin kynnir umbætur", "is-IS", (), "is"), ("Правительство представляет реформу", "en-US", ("ru",), "ru"),
                                                  ("Правительство представляет реформу", "en-US", ("kk", "ru"), "ru"), ("Правительство представляет реформу", "ru", ("kk", "ru"), "ru"), ("Правительство представляет реформу", "fr", ("fr",), "")):
             with self.subTest(f"{titre} {annonce} {connues}"):
                 self.assertEqual([a["l"] for a in lus(rss(article(titre), langue=annonce), Media("journal.test", "IS", "", True, connues))], [attendu] if attendu else [])
@@ -101,6 +101,11 @@ class Contenu(unittest.TestCase):
         self.assertEqual(lus(b"\n " + rss(article("Caf&eacute; & cr&egrave;me \x0b en ville")))[0]["titre"], "Café & crème en ville")
 
     def test_flux_piege_ou_absurde(self):
+        for declare in ("<!ATTLIST a b CDATA 'xxxx'>", "<!ELEMENT a ANY>", "<!ENTITY a 'aaaa'>", "<!NOTATION n SYSTEM 'x'>"):
+            with self.subTest(declare), self.assertRaises(reseau.Refus):
+                lus(f"<!DOCTYPE rss [{declare}]><rss><channel/></rss>".encode())
+        ancien = rss(article()).replace(b"<rss", b'<!DOCTYPE rss PUBLIC "-//Netscape Communications//DTD RSS 0.91//EN" "http://my.netscape.com/publish/formats/rss-0.91.dtd"><rss', 1)
+        self.assertEqual(len(lus(ancien)), 1)  # un vieux flux honnête nomme sa grammaire, sans rien déclarer
         bombe = b"<?xml version='1.0'?><!DOCTYPE x [<!ENTITY a 'aaaa'>]><rss>&a;</rss>"
         for contenu in (bombe, b"<html><body>404</body></html>", b"", b"{}", b"<rss>" + b"<a>" * 100000):
             with self.subTest(contenu[:30]), self.assertRaises(reseau.Refus):
@@ -136,7 +141,7 @@ class Contenu(unittest.TestCase):
     def test_un_flux_imprevu_n_arrete_pas_les_autres(self):
         m = mock.Mock(reconnu=True, domaine="exemple.test")
         with mock.patch.object(flux, "permis", return_value=""), mock.patch.object(flux, "_lire", side_effect=RuntimeError("imprévu")):
-            self.assertEqual(flux.lire_un({"domaine": "exemple.test", "flux": "https://exemple.test/rss"}, mock.Mock(trouver=lambda _: m), None), ("imprévu : RuntimeError", []))
+            self.assertEqual(flux.lire_un({"domaine": "exemple.test", "flux": "https://exemple.test/rss"}, mock.Mock(trouver=lambda _: m, langues=lambda m: m.langues), None), ("imprévu : RuntimeError", []))
 
     def test_un_lien_mal_ecrit_n_arrete_rien(self):
         self.assertEqual(flux._lier("https://journal.test/", "http://[2001:db8/x"), "")
@@ -219,16 +224,24 @@ class Permissions(unittest.TestCase):
         """Peut-être des conditions, peut-être un article : on ne l'ouvre pas, et on n'inscrit pas ce journal avant qu'une personne ait regardé."""
         autres = b"<a href='/a'>A</a>" * 8
         for lien in ("<a href='/usage'>Условия использования материалов<br> агентства «Пример»</a>", "<a href='/usage'>Our terms of use</a>", "<a href='/usage'>Bases y Condiciones</a>", "<a href='/usage'>Reuse &amp; Permission</a>", "<a href='/usage'>Syarat dan Peraturan</a>",
-                     "<a href='/usage'>Condiciones generales del acuerdo entre Valmer y Lagora</a>", "<a href='/'>Terms of use</a>", "<a href='#'>Terms &amp; Conditions</a>", "<a href='javascript:ouvrir()'>Mentions légales</a>", "Terms of use"):
+                     "<a href='/usage'>Condiciones generales del acuerdo entre Valmer y Lagora</a>", "<a href='/'>Terms of use</a>", "<a href='#'>Terms &amp; Conditions</a>", "<a href='javascript:ouvrir()'>Mentions légales</a>", "Terms of use",
+                     "<a href='/index.php'>Terms of use</a>", "<a href='/en/'>Terms of use</a>", "<a href='/?lang=fr'>Mentions légales</a>", "<a href='/usage'>Our terms\u00a0of <b>use</b></a>", "<a href='/usage'><img src='x.png' alt='Our terms of use'></a>",
+                     "<a href='/usage' aria-label='Our terms of use'><svg></svg></a>", "<a href='/impressum'>Impressum</a> <span>Terms of use</span>"):
             with self.subTest(lien):
                 page = self.ACCUEIL.replace(b'<a href="/terms">Terms of use</a>', autres + lien.encode())
-                r, demandes = self.visite(self.COMPLET | {"https://journal.test/": page, "https://journal.test/usage": self.TERMES})
+                r, demandes = self.visite(self.COMPLET | {"https://journal.test/": page, "https://journal.test/usage": self.TERMES, "https://journal.test/impressum": self.TERMES})
                 self.assertTrue(r["verdict"].startswith("conditions à regarder"), r["verdict"])
                 self.assertFalse([d for d in demandes if "usage" in d])
                 self.assertIsNone(r["flux"])
         # Une personne a regardé : le journal n'est plus arrêté là, et le lien n'est toujours pas ouvert.
-        r, demandes = self.visite(self.COMPLET | {"https://journal.test/": page}, vues=frozenset({"journal.test"}))
+        r, demandes = self.visite(self.COMPLET | {"https://journal.test/": page, "https://journal.test/impressum": self.TERMES}, vues=frozenset({"journal.test"}))
         self.assertEqual(r["verdict"], "à lire")
+
+    def test_une_page_pleine_de_liens_ne_fait_pas_attendre(self):
+        depart = time.monotonic()
+        r, _ = self.visite(self.COMPLET | {"https://journal.test/": self.ACCUEIL + b"<a href=b>" * 400_000})
+        self.assertIn("trop de liens", r["verdict"])
+        self.assertLess(time.monotonic() - depart, 5)
 
     def test_une_nouvelle_ne_passe_pas_pour_des_conditions(self):
         for lien in ("<a href='/x'>Living conditions worsen in the port of Valmer after the storm</a>", "<a href='/2026/12/30/x'>Conditions of use of the new port</a>", "<a href='https://policies.google.com/terms'>Terms of Service</a>", "© Copyright 2026"):
@@ -284,7 +297,7 @@ class Permissions(unittest.TestCase):
                     raise reseau.Refus("réponse 404", 404)
                 return rss(article(reste="<description>Un résumé de la nouvelle</description>")), tetes or {}
             with mock.patch.object(reseau, "lire", lire):
-                return *flux.lire_un({"domaine": M.domaine, "flux": "https://journal.test/flux.xml"} | plus, mock.Mock(trouver=lambda _: M), MIDI), "https://journal.test/flux.xml" in demandes
+                return *flux.lire_un({"domaine": M.domaine, "flux": "https://journal.test/flux.xml"} | plus, mock.Mock(trouver=lambda _: M, langues=lambda m: m.langues), MIDI), "https://journal.test/flux.xml" in demandes
         raison, articles, lu = essai()
         self.assertEqual((raison, len(articles), articles[0]["resume"], lu), ("", 1, "Un résumé de la nouvelle", True))
         self.assertEqual(essai(titre_seul=True)[1][0]["resume"], "")
@@ -310,7 +323,7 @@ class Permissions(unittest.TestCase):
             return self.COMPLET[url], {}
         with mock.patch.object(reseau, "lire", lire):
             flux.chercher(M, [], MIDI)
-            flux.lire_un({"domaine": M.domaine, "flux": "https://journal.test/flux.xml"}, mock.Mock(trouver=lambda d: M), MIDI)
+            flux.lire_un({"domaine": M.domaine, "flux": "https://journal.test/flux.xml"}, mock.Mock(trouver=lambda d: M, langues=lambda m: m.langues), MIDI)
         self.assertEqual(sans, [])
 
     def test_reserve_de_fouille(self):

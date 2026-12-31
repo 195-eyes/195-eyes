@@ -8,6 +8,7 @@ de robots, de flux ou de reprise dans les conditions est gardé dans <dossier>, 
 Un « peut-être » vaut « non » : des conditions vues mais pas lues, et le journal n'est pas inscrit.
 """
 import concurrent.futures
+import dataclasses
 import datetime
 import email.utils
 import gzip
@@ -29,13 +30,15 @@ from registre import Media, Registre  # noqa: E402
 from traduction import langue as langues  # noqa: E402
 
 FICHIER = pathlib.Path(__file__).resolve().parents[2] / "referentiel/flux.json"
+SANTE = FICHIER.with_name("flux-sante.json")  # posé par la machine, jamais dans le dépôt
 PAGE, FLUX = 4 * 1024 * 1024, 6 * 1024 * 1024
 AGE = datetime.timedelta(hours=48)
-AVANCE = datetime.timedelta(minutes=90)  # une horloge un peu en avance ; au-delà, l'heure est fausse
+AVANCE = datetime.timedelta(minutes=10)  # une horloge un peu en avance ; au-delà, l'heure est fausse
 ENSEMBLE = 24
 PROFOND, ELEMENTS, ARTICLES = 50, 200_000, 500  # au-delà, ce n'est pas le flux d'un journal
 PAGES = 8  # pages de conditions lues par site ; au-delà, on ne sait pas tout, donc on n'inscrit pas
 TEXTE = 80_000  # signes gardés d'une page de conditions
+LIENS = 6000  # au-delà, ce n'est pas la page d'accueil d'un journal
 TYPES = ("application/rss+xml", "application/atom+xml", "application/rdf+xml")
 # Les intitulés exacts des pages de conditions. Un lien qui dit autre chose n'est jamais ouvert : ce pourrait être un article.
 CONDITIONS = frozenset(titres._cle(x) for x in """
@@ -106,7 +109,7 @@ class _Page(html.parser.HTMLParser):
         self.liens: list[tuple[str, str]] = []
         self.reserve = False
         self.textes: list[str] = []
-        self._muet, self._lien = 0, None
+        self._muet, self._lien, self._dit = 0, None, ""
 
     def handle_starttag(self, tag, attrs):
         a = {k: v or "" for k, v in attrs}
@@ -117,8 +120,12 @@ class _Page(html.parser.HTMLParser):
         elif tag == "meta" and _reserve({a.get("name", "").lower().replace("robots", "x-robots-tag"): a.get("content", "")}):
             self.reserve = True
         elif tag == "a" and a.get("href"):
+            if len(self.liens) >= LIENS:
+                raise reseau.Refus("trop de liens")
             self.liens.append((a["href"].strip(), ""))
-            self._lien = len(self.liens) - 1
+            self._lien, self._dit = len(self.liens) - 1, a.get("aria-label") or a.get("title", "")
+        elif tag == "img" and self._lien is not None:
+            self._dit = self._dit or a.get("alt", "")
 
     def handle_startendtag(self, tag, attrs):
         if tag not in ("script", "style", "noscript", "template"):
@@ -127,7 +134,9 @@ class _Page(html.parser.HTMLParser):
     def handle_endtag(self, tag):
         if tag in ("script", "style", "noscript", "template"):
             self._muet = max(0, self._muet - 1)
-        elif tag == "a":
+        elif tag == "a" and self._lien is not None:
+            url, t = self.liens[self._lien]
+            self.liens[self._lien] = (url, " ".join((t if t.strip() else self._dit).split())[:200])  # un lien sans texte : ce qu'il dit à ceux qui ne voient pas
             self._lien = None
 
     def handle_data(self, data):
@@ -173,6 +182,7 @@ def _date(texte: str | None, pays: str = "") -> datetime.datetime | None:
     if m := re.search(r"\b(\d{1,2})(:\d\d(?::\d\d)?)\s*([ap])\.?m\b\.?", t, re.I):
         t = f"{t[:m.start()]}{int(m[1]) % 12 + 12 * (m[3] in 'pP'):02d}{m[2]}{t[m.end():]}"
     t = re.sub(r"\b(?:GMT|UTC|UT)\s*([+-])(\d{1,2})(?::?(\d\d))?$", lambda m: f"{m[1]}{m[2]:0>2}{m[3] or '00'}", t)
+    t = re.sub(r"(:\d\d) ?([+-])(\d{1,2})$", lambda m: f"{m[1]} {m[2]}{m[3]:0>2}00", t)  # PHP écrit « -03 » pour São Paulo
     t = re.sub(r"(?<=\d) ?([+-]\d\d):?(\d\d)$", r" \1\2", t) if "," in t else t
     t = re.sub(r"\b[A-Z]{3,4}$", lambda m: FUSEAUX.get(m[0]) or (m[0] if m[0] not in AMERIQUE else AMERIQUE[m[0]] if pays in AMERICAINS else "?"), t)
     for lire_date in (datetime.datetime.fromisoformat, email.utils.parsedate_to_datetime):
@@ -185,7 +195,7 @@ def _date(texte: str | None, pays: str = "") -> datetime.datetime | None:
 
 
 def _analyser(contenu: str) -> ET.Element:
-    """L'arbre d'un XML venu d'un inconnu. Aucune entité déclarée, quel que soit l'alphabet ou la place où elle se cache ; ni trop profond, ni trop long."""
+    """L'arbre d'un XML venu d'un inconnu. Aucune déclaration (entité, attribut par défaut…), quel que soit l'alphabet ou la place où elle se cache ; ni trop profond, ni trop long."""
     p, b = expat.ParserCreate(namespace_separator="}"), ET.TreeBuilder()
     niveau = total = 0
 
@@ -207,7 +217,12 @@ def _analyser(contenu: str) -> ET.Element:
         niveau -= 1
         b.end(nom(n))
 
-    p.EntityDeclHandler, p.StartElementHandler, p.EndElementHandler, p.CharacterDataHandler = piege, ouvre, ferme, b.data
+    def doctype(_nom, _systeme, _public, declare: int) -> None:
+        if declare:
+            piege()
+
+    p.StartDoctypeDeclHandler, p.EntityDeclHandler, p.AttlistDeclHandler = doctype, piege, piege
+    p.StartElementHandler, p.EndElementHandler, p.CharacterDataHandler = ouvre, ferme, b.data
     p.buffer_text = True
     try:
         p.Parse(contenu, True)
@@ -289,8 +304,8 @@ def articles_du_flux(contenu: bytes, m: Media, adresse_flux: str, maintenant: da
     annonce, bruts = comprendre_flux(contenu, tetes)
     hote = urllib.parse.urlsplit(adresse_flux).hostname
     r, dates = {}, [_date(x.get("t") or x.get("maj"), m.pays) for x in bruts]
-    if sum(d > maintenant + AVANCE for d in dates if d) >= max(3, len(bruts) / 5):
-        raise reseau.Refus("horloge en avance")  # quelques articles « du futur » : les autres portent la même erreur, sans qu'on la voie
+    if any(d > maintenant + AVANCE for d in dates if d):
+        raise reseau.Refus("horloge en avance")  # un seul article « du futur » suffit : les autres portent peut-être la même erreur, sans qu'on la voie
     for x, quand in zip(bruts, dates, strict=True):
         titre = titres.propre(x.get("titre"), 300)
         if not quand or not maintenant - AGE <= quand <= maintenant + AVANCE or len(titre) < 8 or "\ufffd" in x["titre"]:
@@ -385,7 +400,7 @@ def _douteux(page: _Page, base: str, domaine: str) -> str:
     for n, (u, t) in enumerate(page.liens):
         a = urllib.parse.urldefrag(_lier(base, u))[0]
         interne = not a.startswith("http") or bool(titres.adresse(a, domaine))
-        perdu = not a.startswith("http") or _chemin(a).rstrip("/") == "" or a.rstrip("/") == urllib.parse.urldefrag(base)[0].rstrip("/")
+        perdu = not a.startswith("http") or ACCUEIL.fullmatch(urllib.parse.urlsplit(a).path.rstrip("/")) and not _conditions(a, "") or a.rstrip("/") == urllib.parse.urldefrag(base)[0].rstrip("/")
         cle = titres._cle(t)
         if interne and cle not in PAGES_DE_FLUX and (perdu and (cle in CONDITIONS or len(t.split()) <= 6 and PEUT_ETRE.search(t)) or not perdu and n >= pied and not _conditions(a, t) and _peut_etre(a, t)):
             return f"{' '.join(t.split())} → {u[:120]}"
@@ -442,6 +457,7 @@ def chercher(m: Media, connus: list[str], maintenant: datetime.datetime, vues: f
         r["pied"] = " ".join(" ".join(page.textes).split())[-1500:]
         if m.domaine not in vues and (doute := _douteux(page, accueil, m.domaine)):
             return r | {"verdict": f"conditions à regarder : {doute}"}
+        lues = 0
         for n, (a, requise) in enumerate(_pages_de_conditions(page, accueil, m.domaine).items()):
             try:
                 if raison := permis(a, vus) or ("trop de pages" if n >= PAGES else ""):
@@ -457,9 +473,10 @@ def chercher(m: Media, connus: list[str], maintenant: datetime.datetime, vues: f
                 continue
             if p.reserve:
                 return r | {"verdict": "réserve dans les conditions"}
+            lues += requise and "impressum" not in a.casefold()  # une page « RSS » ou « Impressum » ne dit pas que le site n'a pas d'autres conditions
             r["conditions"][a] = texte[:TEXTE] + (" […] TEXTE COUPÉ" if len(texte) > TEXTE else "")
             r["phrases"] += _phrases(texte)
-        if m.domaine not in vues and not r["conditions"] and (doute := PEUT_ETRE.search(r["pied"])):
+        if m.domaine not in vues and not lues and (doute := PEUT_ETRE.search(r["pied"])):
             return r | {"verdict": f"conditions à regarder : « {doute[0]} » au pied de la page, sans page à lire"}
         essais = [_lier(accueil, u) for u in page.flux if not re.search(r"comment|/oembed|author|/tag/", u, re.I)][:3] + connus + [urllib.parse.urljoin(f"https://{urllib.parse.urlsplit(accueil).hostname}/", c) for c in ("/feed/", "/rss.xml")]
         for u in dict.fromkeys(e for e in essais if e and titres.adresse(e, m.domaine)):
@@ -494,12 +511,18 @@ def lire_un(x: dict, G: Registre, maintenant: datetime.datetime) -> tuple[str, l
         contenu, tetes = _lire(x["flux"], FLUX, vus, "flux", m.domaine)
         if _reserve(tetes):
             return "réserve", []
-        articles = articles_du_flux(contenu, m, x["flux"], maintenant, tetes)
+        articles = articles_du_flux(contenu, dataclasses.replace(m, langues=G.langues(m)), x["flux"], maintenant, tetes)
         return "", [a | {"resume": ""} for a in articles] if x.get("titre_seul") else articles
     except reseau.Refus as e:
         return str(e), []
     except Exception as e:  # noqa: BLE001 — un flux qu'on n'avait pas prévu ne doit pas arrêter les autres
         return f"imprévu : {type(e).__name__}", []
+
+
+def a_lire() -> list[dict]:
+    """Les flux du registre, à la nouvelle adresse que le médecin des flux leur a trouvée (collecte/medecin.py)."""
+    sante = json.loads(SANTE.read_text(encoding="utf-8")) if SANTE.exists() else {}
+    return [x | {k: v for k, v in sante.get(x["domaine"], {}).items() if k == "flux"} for x in json.loads(FICHIER.read_text(encoding="utf-8"))["flux"]]
 
 
 def principal() -> int:
@@ -515,12 +538,12 @@ def principal() -> int:
             vues = frozenset(json.loads((dossier / "vues.json").read_text(encoding="utf-8"))) if (dossier / "vues.json").exists() else frozenset()
             aller = [m for m in G.medias.values() if m.reconnu and (not pays or m.pays in pays) and m.domaine not in faits and G.trouver(m.domaine)]
             with sortie.open("a", encoding="utf-8", errors="replace", newline="\n") as f:
-                for r in concurrent.futures.as_completed([ex.submit(chercher, m, connus.get(m.domaine, []), maintenant, vues) for m in aller]):
+                for r in concurrent.futures.as_completed([ex.submit(chercher, dataclasses.replace(m, langues=G.langues(m)), connus.get(m.domaine, []), maintenant, vues) for m in aller]):
                     f.write(json.dumps(r.result(), ensure_ascii=False) + "\n")
                     f.flush()
             print(f"{len(aller)} médias visités")
             return 0
-        liste = json.loads(FICHIER.read_text(encoding="utf-8"))["flux"]
+        liste = a_lire()
         rendus = list(ex.map(lambda x: lire_un(x, G, maintenant), liste))
     cible = pathlib.Path(sys.argv[2])
     cible.parent.mkdir(parents=True, exist_ok=True)

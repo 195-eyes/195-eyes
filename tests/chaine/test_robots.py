@@ -137,6 +137,14 @@ class Lecture(unittest.TestCase):
                     self.assertFalse(f())
                 self.assertEqual(len(demandes), 3)
 
+    def test_une_reserve_rangee_ailleurs_se_lit(self):
+        for dit, garde in ((b'[{"location":"/","tdm-reservation":1}]', True), (b'[{"location":"/","tdm-reservation":0}]', False)):
+            def lire(url, *_, refuse, dit=dit, **__):
+                self.assertEqual(refuse("https://exemple.test/tdm/policy.json"), "")
+                return dit, {}
+            with self.subTest(dit), mock.patch.object(robots.reseau, "lire", lire):
+                self.assertEqual(robots.reserve_du_site("exemple.test", "/feed"), garde)
+
     def test_la_taille_demandee_est_celle_que_l_on_controle(self):
         with mock.patch.object(robots.reseau, "lire", return_value=(b"", {})) as lire:
             robots.regles("exemple.test")

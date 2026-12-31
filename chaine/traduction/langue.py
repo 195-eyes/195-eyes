@@ -23,6 +23,7 @@ def groupes(texte: str) -> list[str]:
     return [x[i:i + 3] for m in mots for x in [f" {m.casefold()} "] for i in range(len(x) - 2)]
 
 
+@functools.lru_cache(4096)
 def ecriture(texte: str) -> str:
     """L'écriture du titre : LATIN, ARABIC, CYRILLIC, CJK… Un titre thaï cite souvent des noms en lettres latines, presque jamais l'inverse."""
     n = collections.Counter(unicodedata.name(c, "?").split(" ")[0] for c in texte if c.isalpha())
@@ -72,14 +73,8 @@ _RUSSE, _SLAVE = "ыэё", "іїєґўјљњћђџѓќѕ"
 JAMAIS = {l: frozenset(x) for l, x in {
     "ru": _SLAVE + "әғқңөұүһҳҷӣӯ", "uk": "ыэёъўјљњћђџѓќѕәғқңөұүһҳҷӣӯ", "be": "ищъїєґјљњћђџѓќѕәғқңөұүһҳҷӣӯ", "bg": _RUSSE + _SLAVE + "әғқңөұүһҳҷӣӯ", "mk": _RUSSE + "йщъьюяіїєґўћђәғқңөұүһҳҷӣӯ", "sr": _RUSSE + "йщъьюяіїєґўѓќѕәғқңөұүһҳҷӣӯ",
     "kk": "їєґўјљњћђџѓќѕҳҷӣӯ", "ky": "іїєґўјљњћђџѓќѕәғқұһҳҷӣӯ", "tg": "іїєґўјљњћђџѓќѕәңөұүһыщ", "mn": "іїєґўјљњћђџѓќѕәғқңұһҳҷӣӯ", "uz": "іїєґјљњћђџѓќѕәңөұүһҷӣӯыщ",
+    "zh": "".join(map(chr, range(0x3041, 0x30FB))),  # un seul signe du syllabaire japonais, et ce n'est pas du chinois
     "ar": "کیٹڈڑںےہھټډړږښڼېۍګڕڵۆێەۇۈۋڭ", "fa": "ٹڈڑںےہھټډړږښڼېۍګڕڵۆێەۇۈۋڭةىإ", "ur": "ټډړږښڼېۍګڕڵۆێەۇۈۋڭةىإ", "ps": "ٹڈڑںےہھڕڵۆێەۇۈۋڭ", "ckb": "ٹڈڑںےہھټډړږښڼېۍګۇۈۋڭةىيكإ", "ug": "ٹڈڑںےټډړږښڼۍګڕڵێةىكإ"}.items()}
-# Entre deux langues possibles, un titre assez long qui ne montre aucune de ces lettres n'est pas dans cette langue.
-PROPRES = {l: frozenset(x) for l, x in {"uk": "іїєґ", "be": "ўіы", "ru": "ыэёиь", "kk": "әғқңөұүһі", "sr": "јљњћђџ", "mk": "јљњџѓќѕ", "bg": "ъщия",
-                                        "fa": "پچژگکی", "ur": "ٹڈڑںےہھ", "ps": "ټډړږښڼېۍګ", "ckb": "ڕڵۆێە", "ug": "ۇۆۈۋېەڭ"}.items()}
-LONG = 25  # lettres
-# Le hindi écrit « में » ou « का » à part ; le népali colle « मा » ou « को » au mot.
-MOTS = {"hi": re.compile(r"(?<!\S)(का|की|के|में|है|हैं|ने|से|और|को|पर|नहीं)(?!\S)"), "ne": re.compile(r"\S\S(मा|को|ले|बाट|लाई|हरू|का|सम्म|ँदै|िँदै)(?!\S)|(?<!\S)(छ|छन्|र|भयो|गर्ने|गरे|लागि|थियो)(?!\S)"),
-        "mr": re.compile(r"\S\S(च्या|चा|ची|चे|ला|मध्ये|साठी|वर|ने|ांना)(?!\S)|(?<!\S)(आहे|आणि|नाही|आहेत)(?!\S)")}
 _LATINES = re.compile(r"[a-zà-ÿ]+")
 
 
@@ -96,36 +91,60 @@ def possible(langue: str, texte: str) -> bool:
     return JAMAIS.get(langue, frozenset()).isdisjoint(t)
 
 
-def departager(langues: list[str], texte: str) -> list[str]:
-    """Entre des langues de même écriture, celles que les lettres propres ou les petits mots du titre permettent encore."""
-    t = _LATINES.sub("", unicodedata.normalize("NFC", texte).casefold())
-    if sum(map(str.isalpha, t)) >= LONG:
-        langues = [l for l in langues if l not in PROPRES or not PROPRES[l].isdisjoint(t)]
-    comptes = {l: len(MOTS[l].findall(t)) for l in langues if l in MOTS}
-    if len(comptes) > 1 and (haut := max(comptes.values())) and list(comptes.values()).count(haut) == 1:
-        return [l for l in langues if comptes.get(l) == haut]
-    return langues
+# Pour le titre d'un flux : plus de cent langues, comparées entre elles. Des nombres seulement : jamais un titre, jamais un mot entier.
+TOUTES = TABLE.with_name("langues-flux.json")
+_MOT = re.compile("[^\\W\\d_]+(?:[\u0300-\u036f\u0610-\u065f\u0670\u0900-\u0dff\u0e31-\u0e4e\u0eb1-\u0ebc\u0f71-\u0fbc\u102b-\u109f\u17b4-\u17d3]+[^\\W\\d_]*)*")
+_CLAVIER = str.maketrans("يك", "یک")  # un journal persan tape parfois avec un clavier arabe
+# Les écarts qu'il faut : entre deux langues du journal ; avec une langue qui n'est pas à lui ; pour une langue que seul le flux annonce ; que personne n'annonce.
+ENTRE_SIENNES, AILLEURS, ANNONCEE, SEULE = 4.0, 5.0, 10.0, 20.0
+SOEURS = {"bs", "hr", "sr"}  # presque la même langue : le titre seul ne dit pas laquelle
+
+
+@functools.cache
+def toutes() -> dict[str, dict]:
+    """{écriture: {langue: {"defaut", "groupes"}}}"""
+    return json.loads(TOUTES.read_text(encoding="utf-8"))
+
+
+def trios(texte: str) -> list[str]:
+    """Comme « groupes », pour toutes les écritures : les voyelles posées sur une lettre restent avec elle."""
+    if sum(map(str.isupper, texte)) > sum(map(str.islower, texte)):
+        texte = texte.lower()
+    mots = [m for m in _MOT.findall(unicodedata.normalize("NFC", texte).translate(_CLAVIER)) if not (m.isupper() and m != m.lower() and len(m) > 1)]
+    return [x[i:i + 3] for m in mots for x in [f" {m.casefold()} "] for i in range(len(x) - 2)]
+
+
+def table_de(e: str) -> str:
+    """Le japonais mêle trois écritures dans un même titre : une seule table."""
+    return "CJK" if e in ("HIRAGANA", "KATAKANA") else e
+
+
+def poids(texte: str) -> dict[str, float]:
+    """Pour chaque langue possible de cette écriture : la vraisemblance du titre. Un écart de quatre veut dire « trois mille fois plus probable »."""
+    g, e = trios(texte), ecriture(texte)
+    return {l: sum(d["groupes"].get(x, d["defaut"]) for x in g) / 20 for l, d in toutes().get(table_de(e), {}).items() if e == "LATIN" or possible(l, texte)} if g else {}
 
 
 def du_titre(titre: str, annonce: str, connues: tuple[str, ...]) -> str:
-    """La langue d'un titre, d'après ses lettres, ce que le flux annonce et ce que le registre sait du journal. Vide si on n'est pas sûr."""
-    siennes = [l for l in connues if possible(l, titre)]
-    if len(siennes) > 1:
-        siennes = departager(siennes, titre)
-    devinee, savoir = deviner(titre), {*table(), "ar"}
-    if annonce in siennes and annonce != "en" and (annonce not in savoir or est(titre, annonce)):
-        return annonce  # beaucoup de sites laissent « en-US » par défaut : « en » ne prouve rien
-    if devinee in siennes:
-        return devinee
-    proches, autres = [l for l in siennes if l in savoir and est(titre, l)], [l for l in siennes if l not in savoir]
-    if len(proches) + len(autres) == 1:
-        return (proches or autres)[0]
-    if siennes and (proches or autres):
-        return ""
-    # Une langue que le registre ne connaît pas à ce journal : celle qu'il annonce, si le titre le confirme ; ou la seule possible.
-    if annonce and possible(annonce, titre) and (annonce not in savoir or annonce == devinee):
-        return annonce
-    seules = ECRITURES.get(e := ecriture(titre), set())
-    if e != "LATIN":
+    """La langue d'un titre, d'après ses lettres, ce que le flux annonce et ce que le registre sait du journal. Vide si l'on n'est pas sûr.
+
+    Les langues attendues d'abord. Si le titre ressemble nettement plus à une autre, on se tait, sauf s'il est long et très clair."""
+    if ecriture(titre) == "LATIN" and part(titre, "LATIN") < 0.92:
+        return ""  # deux écritures mêlées : le nom du site en anglais derrière un titre en télougou
+    # Beaucoup de sites laissent « en-US » par défaut : « en » ne prouve rien si le registre dit autre chose.
+    siennes = {l for l in {*connues, *([annonce] if annonce and (annonce != "en" or not connues) else [])} if possible(l, titre)}
+    p = poids(titre)
+    seules = ECRITURES.get(ecriture(titre), set())
+    if len(siennes) == 1 and not siennes & p.keys() and (len(seules) == 1 or seules and not p):
+        return next(iter(siennes))  # une langue que notre table ignore : seule son écriture la prouve
+    if not p:
         return next(iter(seules)) if len(seules) == 1 else ""
-    return devinee if len(groupes(titre)) >= 30 and [l for l in savoir if est(titre, l)] == [devinee] else ""
+    tete = max(p, key=p.get)
+    if siennes & p.keys():
+        x, *suite = sorted(siennes & p.keys(), key=p.get, reverse=True)
+        if p[tete] - p[x] < AILLEURS:
+            proches = {x, *(y for y in suite if p[x] - p[y] < ENTRE_SIENNES)}
+            if siennes - p.keys() and any(p[x] - v < ENTRE_SIENNES for l, v in p.items() if l != x):
+                return ""  # le journal écrit aussi dans une langue que notre table ignore : il faut que celle-ci soit claire
+            return x if len(proches) == 1 else annonce if annonce in proches <= SOEURS else ""
+    return tete if all(p[tete] - v >= (ANNONCEE if tete == annonce else SEULE) for l, v in p.items() if l != tete) else ""

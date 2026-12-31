@@ -21,5 +21,7 @@ __pycache__/
 
 # Donnees de travail : aucun titre de presse n'entre dans le depot
 /donnees/
+/referentiel/refus.json
+/referentiel/flux-sante.json
 *.gal.json.gz
 *.log

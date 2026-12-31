@@ -28,6 +28,13 @@ class Petit(unittest.TestCase):
         self.assertEqual((self.r.trouver("journal.test").reconnu, self.r.trouver("journal.test").langues), (True, ("fr",)))
         self.assertEqual((self.r.trouver("autre.test").reconnu, self.r.trouver("autre.test").pays), (False, "MA"))
 
+    def test_sans_langue_connue_celle_de_la_presse_du_pays(self):
+        self.r.medias |= {f"m{n}.test": registre.Media(f"m{n}.test", "MA", langues=("ar", "fr") if n else ("es",)) for n in range(11)}
+        self.r._du_pays = self.r._langues_par_pays()
+        self.assertEqual(self.r.langues(self.r.trouver("autre.test")), ("ar", "fr"))  # un journal sur onze écrit en espagnol : ce n'est pas la langue du pays
+        self.assertEqual(self.r.langues(self.r.trouver("journal.test")), ("fr",))
+        self.assertEqual(self.r.langues(registre.Media("ailleurs.test", "XX")), ())
+
     def test_une_edition_appartient_au_site_qui_la_porte(self):
         self.assertEqual(self.r.trouver("sport.journal.test").nom, "Le Journal")
         self.assertIsNone(self.r.trouver("pasjournal.test"))

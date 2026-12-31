@@ -18,14 +18,16 @@
   {
    "mot": "台湾",
    "langues": [
-    "zh-Hans",
-    "ja"
+    "ja",
+    "zh",
+    "zh-Hans"
    ],
    "quoi": "nom usuel"
   },
   {
    "mot": "台灣",
    "langues": [
+    "zh",
     "zh-Hant"
    ],
    "quoi": "nom usuel"
@@ -33,6 +35,7 @@
   {
    "mot": "臺灣",
    "langues": [
+    "zh",
     "zh-Hant"
    ],
    "quoi": "nom usuel"

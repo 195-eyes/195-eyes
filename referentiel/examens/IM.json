@@ -1,0 +1,225 @@
+{
+ "code": "IM",
+ "titres": [
+  {
+   "t": "Isle of Man budget raises income tax threshold",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Tynwald rejects assisted dying amendments",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "House of Keys election sees record number of candidates",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Manx Care overspends by millions again",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Steam Packet cancels Douglas sailings as gales batter the Irish Sea",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Douglas promenade roadworks overrun again, minister tells Tynwald",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Ramsey harbour dredging delayed over contaminated silt",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Manx government seeks powers over offshore wind farms",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Tinvaal dy resooney slattys noa son y Ghaelg",
+   "l": "gv",
+   "r": "oui"
+  },
+  {
+   "t": "Reiltys Vannin fockley magh argid son scoillyn",
+   "l": "gv",
+   "r": "oui"
+  },
+  {
+   "t": "L'île de Man durcit ses règles pour les sociétés de jeux en ligne",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Fiscalité : à Douglas, le gouvernement mannois promet plus de transparence",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Isle of Man verschärft Geldwäscheregeln für Kasinobetreiber",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Parlament der Isle of Man beschließt Sterbehilfegesetz",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "La isla de Man aprueba la muerte asistida",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "L'Isola di Man vara nuove norme contro l'evasione fiscale",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Wyspa Man podnosi płacę minimalną",
+   "l": "pl",
+   "r": "oui"
+  },
+  {
+   "t": "马恩岛收紧网络博彩牌照审批",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Остров Мэн проверяет компании, связанные с подсанкционными яхтами",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Eiland Man wil belasting voor grote bedrijven verhogen",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Côte d'Ivoire : à Man, les planteurs de cacao réclament des routes",
+   "l": "fr",
+   "r": "non",
+   "p": "Man, ville de Côte d'Ivoire"
+  },
+  {
+   "t": "Man : une nouvelle université ouvre dans l'ouest ivoirien",
+   "l": "fr",
+   "r": "non",
+   "p": "la ville ivoirienne de Man"
+  },
+  {
+   "t": "Isle of Wight ferry fares to rise again",
+   "l": "en",
+   "r": "non",
+   "p": "l'île de Wight"
+  },
+  {
+   "t": "Isle of Dogs residents oppose new tower block",
+   "l": "en",
+   "r": "non",
+   "p": "quartier de Londres"
+  },
+  {
+   "t": "Manx kitten without a tail wins Ohio cat show",
+   "l": "en",
+   "r": "non",
+   "p": "la race de chat"
+  },
+  {
+   "t": "Manx-Katze: Warum ihr der Schwanz fehlt",
+   "l": "de",
+   "r": "non",
+   "p": "la race de chat"
+  },
+  {
+   "t": "Il gatto di Man, il micio senza coda che conquista gli allevatori lombardi",
+   "l": "it",
+   "r": "non",
+   "p": "la race de chat"
+  },
+  {
+   "t": "Douglas, Arizona, reopens border crossing lanes",
+   "l": "en",
+   "r": "non",
+   "p": "Douglas en Arizona"
+  },
+  {
+   "t": "Ramsey County board approves transit levy",
+   "l": "en",
+   "r": "non",
+   "p": "comté du Minnesota"
+  },
+  {
+   "t": "Mann auf der Insel Sylt vermisst",
+   "l": "de",
+   "r": "non",
+   "p": "un homme sur une île allemande"
+  },
+  {
+   "t": "El hombre de la isla: un vecino de Tenerife que vive solo en un islote",
+   "l": "es",
+   "r": "non",
+   "p": "homme et île, sans rapport"
+  },
+  {
+   "t": "Île-de-France : le trafic du RER interrompu toute la matinée",
+   "l": "fr",
+   "r": "non",
+   "p": "Île-de-France"
+  },
+  {
+   "t": "Guernsey approves new runway funding",
+   "l": "en",
+   "r": "non",
+   "p": "autre dépendance de la Couronne"
+  },
+  {
+   "t": "Jersey finance firms expand in Dubai",
+   "l": "en",
+   "r": "non",
+   "p": "autre dépendance de la Couronne"
+  },
+  {
+   "t": "Liverpool waterfront plan adds hotels and offices, Isle of Man ferry passengers unaffected",
+   "l": "en",
+   "r": "non",
+   "p": "projet de Liverpool, l'île en détail"
+  },
+  {
+   "t": "Isle of Man TT: lap record tumbles on the Mountain Course",
+   "l": "en",
+   "r": "a_part",
+   "p": "course de motos"
+  },
+  {
+   "t": "Tourist Trophy : un pilote français sur le podium à l'île de Man",
+   "l": "fr",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Manx kippers and queenies: a taste of the island",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Wandern auf der Isle of Man: mit der Dampfbahn nach Port Erin",
+   "l": "de",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Yn Chruinnaght festival celebrates Manx music and dance",
+   "l": "en",
+   "r": "a_part",
+   "p": "culture"
+  }
+ ]
+}

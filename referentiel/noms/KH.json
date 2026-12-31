@@ -1,0 +1,3358 @@
+{
+ "code": "KH",
+ "fiche": "Q424",
+ "nom": {
+  "af": [
+   "Kambodja"
+  ],
+  "am": [
+   "ካምቦዲያ"
+  ],
+  "ar": [
+   "كمبوديا"
+  ],
+  "az": [
+   "Kamboca"
+  ],
+  "be": [
+   "Камбоджа"
+  ],
+  "bg": [
+   "Камбоджа"
+  ],
+  "bn": [
+   "কম্বোডিয়া"
+  ],
+  "bo": [
+   "ཁམ་པོ་ཛ།"
+  ],
+  "bs": [
+   "Kambodža"
+  ],
+  "ca": [
+   "Cambodja"
+  ],
+  "ckb": [
+   "کەمبۆدیا"
+  ],
+  "cs": [
+   "Kambodža"
+  ],
+  "cy": [
+   "Cambodia"
+  ],
+  "da": [
+   "Cambodja"
+  ],
+  "de": [
+   "Kambodscha"
+  ],
+  "dv": [
+   "ކެންބޯޑިއާ"
+  ],
+  "dz": [
+   "ཀམ་བོ་ཌི་ཡ་"
+  ],
+  "el": [
+   "Καμπότζη"
+  ],
+  "en": [
+   "Cambodia"
+  ],
+  "eo": [
+   "Kamboĝo"
+  ],
+  "es": [
+   "Camboya"
+  ],
+  "et": [
+   "Kambodža"
+  ],
+  "eu": [
+   "Kanbodia"
+  ],
+  "fa": [
+   "کامبوج"
+  ],
+  "fi": [
+   "Kambodža"
+  ],
+  "fo": [
+   "Kambodja"
+  ],
+  "fr": [
+   "Cambodge"
+  ],
+  "ga": [
+   "an Chambóid"
+  ],
+  "gl": [
+   "Camboxa"
+  ],
+  "gn": [
+   "Kambója"
+  ],
+  "gu": [
+   "કમ્બોડિયા"
+  ],
+  "ha": [
+   "Kambodiya"
+  ],
+  "he": [
+   "קמבודיה"
+  ],
+  "hi": [
+   "कम्बोडिया"
+  ],
+  "hr": [
+   "Kambodža"
+  ],
+  "ht": [
+   "Kanbòdj"
+  ],
+  "hu": [
+   "Kambodzsa"
+  ],
+  "hy": [
+   "Կամբոջա"
+  ],
+  "id": [
+   "Kamboja"
+  ],
+  "is": [
+   "Kambódía"
+  ],
+  "it": [
+   "Cambogia"
+  ],
+  "ja": [
+   "カンボジア"
+  ],
+  "ka": [
+   "კამბოჯა"
+  ],
+  "kk": [
+   "Камбоджа"
+  ],
+  "km": [
+   "កម្ពុជា"
+  ],
+  "kn": [
+   "ಕಾಂಬೋಡಿಯ"
+  ],
+  "ko": [
+   "캄보디아"
+  ],
+  "ku": [
+   "Kamboca"
+  ],
+  "ky": [
+   "Камбоджа"
+  ],
+  "lb": [
+   "Kambodja"
+  ],
+  "lo": [
+   "ປະເທດກຳປູເຈຍ"
+  ],
+  "lt": [
+   "Kambodža"
+  ],
+  "lv": [
+   "Kambodža"
+  ],
+  "mg": [
+   "Kambodia"
+  ],
+  "mi": [
+   "Kamapōtia"
+  ],
+  "mk": [
+   "Камбоџа"
+  ],
+  "ml": [
+   "കംബോഡിയ"
+  ],
+  "mn": [
+   "Камбож"
+  ],
+  "mr": [
+   "कंबोडिया"
+  ],
+  "ms": [
+   "Kemboja"
+  ],
+  "mt": [
+   "Kambodja"
+  ],
+  "my": [
+   "ကမ္ဘောဒီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Kambodsja"
+  ],
+  "ne": [
+   "कम्बोडिया"
+  ],
+  "nl": [
+   "Cambodja"
+  ],
+  "om": [
+   "Kamboodiyaa"
+  ],
+  "pa": [
+   "ਕੰਬੋਡੀਆ"
+  ],
+  "pl": [
+   "Kambodża"
+  ],
+  "ps": [
+   "کمبوديا"
+  ],
+  "pt": [
+   "Camboja"
+  ],
+  "qu": [
+   "Kambuya"
+  ],
+  "ro": [
+   "Cambodgia"
+  ],
+  "ru": [
+   "Камбоджа"
+  ],
+  "rw": [
+   "Kambodiya"
+  ],
+  "sd": [
+   "ڪمبوڊيا"
+  ],
+  "si": [
+   "කාම්බෝජය"
+  ],
+  "sk": [
+   "Kambodža"
+  ],
+  "sl": [
+   "Kambodža"
+  ],
+  "sm": [
+   "Kemupotia"
+  ],
+  "sn": [
+   "Cambodia"
+  ],
+  "so": [
+   "Kambodiya"
+  ],
+  "sq": [
+   "Kamboxhia"
+  ],
+  "sr": [
+   "Камбоџа"
+  ],
+  "sv": [
+   "Kambodja"
+  ],
+  "sw": [
+   "Kamboja"
+  ],
+  "ta": [
+   "கம்போடியா"
+  ],
+  "te": [
+   "కంబోడియా"
+  ],
+  "tg": [
+   "Камбоҷа"
+  ],
+  "th": [
+   "ประเทศกัมพูชา"
+  ],
+  "tk": [
+   "Kamboçiýa"
+  ],
+  "tl": [
+   "Kamboya"
+  ],
+  "tn": [
+   "Cambodia"
+  ],
+  "to": [
+   "Kamipoutia"
+  ],
+  "tr": [
+   "Kamboçya"
+  ],
+  "tt": [
+   "Камбоджа"
+  ],
+  "ug": [
+   "كامبوجا"
+  ],
+  "uk": [
+   "Камбоджа"
+  ],
+  "ur": [
+   "کمبوڈیا"
+  ],
+  "uz": [
+   "Kambodja"
+  ],
+  "vi": [
+   "Campuchia"
+  ],
+  "yo": [
+   "Kàmbódíà"
+  ],
+  "zh": [
+   "柬埔寨"
+  ],
+  "zu": [
+   "i-Cambodia"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "كامبوديا"
+  ],
+  "ca": [
+   "Cambotja",
+   "Regne de Cambodja"
+  ],
+  "cs": [
+   "Kambodžské království",
+   "Kampučia"
+  ],
+  "da": [
+   "Camboya",
+   "Campuchia",
+   "Kambodzha",
+   "Kamboja",
+   "Kampuchea",
+   "Kongeriget Cambodja",
+   "kh"
+  ],
+  "de": [
+   "Königreich Kambodscha"
+  ],
+  "en": [
+   "Camboya",
+   "Campuchia",
+   "Kambodzha",
+   "Kamboja",
+   "Kampuchea",
+   "Kingdom of Cambodia",
+   "kh"
+  ],
+  "eo": [
+   "Reĝlando Kamboĝo"
+  ],
+  "es": [
+   "Reino de Camboya"
+  ],
+  "et": [
+   "Kambodža Kuningriik"
+  ],
+  "fi": [
+   "Kambodžan kuningaskunta"
+  ],
+  "fr": [
+   "Royaume du Cambodge",
+   "le Royaume du Cambodge"
+  ],
+  "ga": [
+   "An Chambóid"
+  ],
+  "gl": [
+   "Reino de Camboxa"
+  ],
+  "hi": [
+   "कम्बोज",
+   "कम्बोजदेश"
+  ],
+  "hu": [
+   "Kambodzsai Királyság"
+  ],
+  "id": [
+   "Kerajaan Kamboja"
+  ],
+  "ja": [
+   "カンボジア王国"
+  ],
+  "km": [
+   "ព្រះរាជាណាចក្រកម្ពុជា"
+  ],
+  "ko": [
+   "캄보디아 왕국"
+  ],
+  "lb": [
+   "Cambodge"
+  ],
+  "lv": [
+   "Kambodžas Karaliste",
+   "Kampučija"
+  ],
+  "ms": [
+   "Kerajaan Kemboja"
+  ],
+  "mt": [
+   "Renju tal-Kambodja"
+  ],
+  "nb": [
+   "Kongeriket Kambodsja"
+  ],
+  "nl": [
+   "Koninkrijk Cambodja"
+  ],
+  "pl": [
+   "Królestwo Kambodży"
+  ],
+  "pt": [
+   "Cambodja",
+   "Reino do Camboja"
+  ],
+  "ru": [
+   "Королевство Камбоджа"
+  ],
+  "sk": [
+   "Kambodžské kráľovstvo"
+  ],
+  "sl": [
+   "Kampučija",
+   "Kraljevina Kambodža",
+   "kh",
+   "🇰🇭"
+  ],
+  "sr": [
+   "Кампућија",
+   "Краљевина Камбоџа"
+  ],
+  "sv": [
+   "Kungariket Kambodja"
+  ],
+  "te": [
+   "కంపూచియా",
+   "కాంబోడియా",
+   "కాంభోజ"
+  ],
+  "th": [
+   "กัมปูเจีย",
+   "ประเทศเขมร",
+   "พระราชอาณาจักรกัมพูชา",
+   "ราชอาณาจักรกัมพูชา",
+   "เขมร",
+   "🇰🇭"
+  ],
+  "vi": [
+   "Cam Bốt",
+   "Cam-pu-chia",
+   "Cao Miên",
+   "Vương quốc Campuchia",
+   "kh"
+  ],
+  "zh": [
+   "柬埔寨王国",
+   "柬埔寨王國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "كمبودي",
+   "كمبودية",
+   "كمبوديون"
+  ],
+  "bn": [
+   "কম্বোডীয়"
+  ],
+  "da": [
+   "cambodianer",
+   "cambodjaner"
+  ],
+  "de": [
+   "Kambodschaner",
+   "Kambodschanerin"
+  ],
+  "en": [
+   "Cambodian"
+  ],
+  "eo": [
+   "Kamboĝano"
+  ],
+  "fr": [
+   "Cambodgien",
+   "Cambodgienne"
+  ],
+  "ga": [
+   "Cambódach"
+  ],
+  "he": [
+   "קמבודי",
+   "קמבודית"
+  ],
+  "hu": [
+   "kambodzsai"
+  ],
+  "it": [
+   "cambogiana",
+   "cambogiane",
+   "cambogiani",
+   "cambogiano"
+  ],
+  "pt": [
+   "cambojano"
+  ],
+  "ro": [
+   "cambodgian",
+   "cambodgiană",
+   "cambodgieni"
+  ],
+  "ru": [
+   "камбоджийцы"
+  ],
+  "sl": [
+   "Kambodžan",
+   "Kambodžanka"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Phnom Penh"
+  ],
+  "am": [
+   "ፕኖም ፔን"
+  ],
+  "ar": [
+   "بنوم بنه"
+  ],
+  "az": [
+   "Pnompen"
+  ],
+  "be": [
+   "Пнампень"
+  ],
+  "bg": [
+   "Пном Пен"
+  ],
+  "bn": [
+   "নমপেন"
+  ],
+  "bo": [
+   "ཕོམ་ཕེན།"
+  ],
+  "bs": [
+   "Phnom Penh"
+  ],
+  "ca": [
+   "Phnom Penh"
+  ],
+  "ckb": [
+   "پنۆم پێن"
+  ],
+  "cs": [
+   "Phnompenh"
+  ],
+  "cy": [
+   "Phnom Penh"
+  ],
+  "da": [
+   "Phnom Penh"
+  ],
+  "de": [
+   "Phnom Penh"
+  ],
+  "el": [
+   "Πνομ Πεν"
+  ],
+  "en": [
+   "Phnom Penh"
+  ],
+  "eo": [
+   "Pnompeno"
+  ],
+  "es": [
+   "Nom Pen"
+  ],
+  "et": [
+   "Phnom Penh"
+  ],
+  "eu": [
+   "Phnom Penh"
+  ],
+  "fa": [
+   "پنوم‌پن"
+  ],
+  "fi": [
+   "Phnom Penh"
+  ],
+  "fr": [
+   "Phnom Penh"
+  ],
+  "ga": [
+   "Phnom Penh"
+  ],
+  "gl": [
+   "Phnom Penh"
+  ],
+  "gn": [
+   "Nom Pen"
+  ],
+  "gu": [
+   "પનામ પેન્હ"
+  ],
+  "ha": [
+   "Phnom Penh"
+  ],
+  "he": [
+   "פנום פן"
+  ],
+  "hi": [
+   "फ्नोम पेन्ह"
+  ],
+  "hr": [
+   "Phnom Penh"
+  ],
+  "ht": [
+   "Phnom Penh"
+  ],
+  "hu": [
+   "Phnompen"
+  ],
+  "hy": [
+   "Պնոմպեն"
+  ],
+  "id": [
+   "Phnom Penh"
+  ],
+  "is": [
+   "Phnom Penh"
+  ],
+  "it": [
+   "Phnom Penh"
+  ],
+  "ja": [
+   "プノンペン"
+  ],
+  "ka": [
+   "პნომპენი"
+  ],
+  "kk": [
+   "Пномпень"
+  ],
+  "km": [
+   "ភ្នំពេញ"
+  ],
+  "kn": [
+   "ನೋಮ್ ಫೆನ್"
+  ],
+  "ko": [
+   "프놈펜"
+  ],
+  "ky": [
+   "Пномпень"
+  ],
+  "lb": [
+   "Phnom Penh"
+  ],
+  "lo": [
+   "ພະນົມເປນ"
+  ],
+  "lt": [
+   "Pnompenis"
+  ],
+  "lv": [
+   "Pnompeņa"
+  ],
+  "mg": [
+   "Phnom Penh"
+  ],
+  "mi": [
+   "Penoma Pena"
+  ],
+  "mk": [
+   "Пном Пен"
+  ],
+  "ml": [
+   "നോം പെൻ"
+  ],
+  "mn": [
+   "Пномпень"
+  ],
+  "mr": [
+   "पनॉम पेन"
+  ],
+  "ms": [
+   "Phnom Penh"
+  ],
+  "mt": [
+   "Phnom Penh"
+  ],
+  "my": [
+   "ဖနွမ်းပင်မြို့"
+  ],
+  "nb": [
+   "Phnom Penh"
+  ],
+  "ne": [
+   "पेनोम पेन्ह"
+  ],
+  "nl": [
+   "Phnom-Penh"
+  ],
+  "pa": [
+   "ਪਨਾਮ ਪੈਨ"
+  ],
+  "pl": [
+   "Phnom Penh"
+  ],
+  "ps": [
+   "پنوم پن"
+  ],
+  "pt": [
+   "Phnom Penh"
+  ],
+  "qu": [
+   "Phnom Penh"
+  ],
+  "ro": [
+   "Phnom Penh"
+  ],
+  "ru": [
+   "Пномпень"
+  ],
+  "sd": [
+   "پيهنوم پين"
+  ],
+  "si": [
+   "නොම් පෙන්"
+  ],
+  "sk": [
+   "Phnom Pénh"
+  ],
+  "sl": [
+   "Pnompen"
+  ],
+  "sn": [
+   "Phnom Penh"
+  ],
+  "so": [
+   "Phnom Penh"
+  ],
+  "sq": [
+   "Phnom Penh"
+  ],
+  "sr": [
+   "Пном Пен"
+  ],
+  "sv": [
+   "Phnom Penh"
+  ],
+  "sw": [
+   "Phnom Penh"
+  ],
+  "ta": [
+   "புனோம் பென்"
+  ],
+  "te": [
+   "ఫ్నోం పెన్"
+  ],
+  "tg": [
+   "Пномпен"
+  ],
+  "th": [
+   "พนมเปญ"
+  ],
+  "tk": [
+   "Fnom-Penh"
+  ],
+  "tl": [
+   "Phnom Penh"
+  ],
+  "to": [
+   "Pinomi Peni"
+  ],
+  "tr": [
+   "Phnom Penh"
+  ],
+  "tt": [
+   "Pnompen"
+  ],
+  "ug": [
+   "فنوم پېن"
+  ],
+  "uk": [
+   "Пномпень"
+  ],
+  "ur": [
+   "پنوم پن"
+  ],
+  "uz": [
+   "Pnompen"
+  ],
+  "vi": [
+   "Phnôm Pênh"
+  ],
+  "yo": [
+   "Phnom Penh"
+  ],
+  "zh": [
+   "金边",
+   "金邊"
+  ],
+  "zu": [
+   "i-Phnom Penh"
+  ]
+ },
+ "region": {
+  "af": [
+   "Phnom Penh"
+  ],
+  "am": [
+   "ፕኖም ፔን"
+  ],
+  "ar": [
+   "بنوم بنه",
+   "سيهانوكفيل",
+   "كامبونغ تشام",
+   "محافطة كامبونغ تشنانغ",
+   "محافظة أودار ميانتشي",
+   "محافظة باتامبانغ",
+   "محافظة بانتياي مينتشي",
+   "محافظة بري فنغ",
+   "محافظة برياه فيهير",
+   "محافظة بورسات",
+   "محافظة تاكو",
+   "محافظة راتاناكيري",
+   "محافظة ستونغ ترينغ",
+   "محافظة سيم رياب",
+   "محافظة كامبوت",
+   "محافظة كامبونغ ثوم",
+   "محافظة كامبونغ سبيو",
+   "محافظة كراتي",
+   "محافظة كندال",
+   "محافظة كوه كونغ",
+   "محافظة كيب",
+   "محافظة موندولكيري",
+   "مقاطعة بايلين",
+   "مقاطعة سفاي رينغ"
+  ],
+  "az": [
+   "Battambanq vilayəti",
+   "Kamponqthom",
+   "Kamponqtyam vilayəti",
+   "Pnompen"
+  ],
+  "be": [
+   "Адармеанцьей",
+   "Батамбанг",
+   "Кампангцям",
+   "Кампонгспы",
+   "Кампонгтхам",
+   "Кампот",
+   "Крацьэх",
+   "Пнампень",
+   "Прэахвіхеа",
+   "Прэйвэнг",
+   "Свайрыенг",
+   "Сіануквіль",
+   "Сіемрэап"
+  ],
+  "bg": [
+   "Бантеай Меантей",
+   "Батамбанг",
+   "Кампонг Спъ",
+   "Кампонг Тхом",
+   "Кампонг Тям",
+   "Кампонг Чнанг",
+   "Кампот",
+   "Кандал",
+   "Кох Конг",
+   "Кратех",
+   "Мондул Кири",
+   "Одар Меантей",
+   "Пном Пен",
+   "Поусат",
+   "Преах Вихеа",
+   "Прей Венг",
+   "Ратана Кири",
+   "Свай Риенг",
+   "Сием Реап",
+   "Стънг Тренг",
+   "Такео"
+  ],
+  "bn": [
+   "উত্তর মিয়েঞ্চিয়েই প্রদেশ",
+   "কান্দাল প্রদেশ",
+   "কামপং চাম প্রদেশ",
+   "কামপং ছনাং প্রদেশ",
+   "কামপং থোম প্রদেশ",
+   "কামপং স্পেউ প্রদেশ",
+   "কামপট প্রদেশ",
+   "কেপ প্রদেশ",
+   "কোহ কোং প্রদেশ",
+   "ক্রাচে প্রদেশ",
+   "তাকেও প্রদেশ",
+   "নমপেন",
+   "পাইলিন প্রদেশ",
+   "পোসাত প্রদেশ",
+   "প্রিয় বিহার প্রদেশ",
+   "প্রিয় সিহানুক প্রদেশ",
+   "প্রিয়েই বেং প্রদেশ",
+   "বাতদামবাং প্রদেশ",
+   "বানতিয়েই মিয়েঞ্চিয়েই প্রদেশ",
+   "মন্দলগিরি প্রদেশ",
+   "রতনগিরি প্রদেশ",
+   "শ্যাম রিয়েপ প্রদেশ",
+   "সোয়াই রিয়েং প্রদেশ",
+   "স্তং ত্র্যাং প্রদেশ"
+  ],
+  "bo": [
+   "ཕོམ་ཕེན།"
+  ],
+  "bs": [
+   "Phnom Penh"
+  ],
+  "ca": [
+   "Kampong Thom",
+   "Kândal",
+   "Phnom Penh",
+   "Província d'Oddar Meancheay",
+   "Província de Battambang",
+   "Província de Mondulkiri",
+   "Província de Ratanakiri",
+   "Província de Siem Reap",
+   "Província de Stung Treng",
+   "Sihanoukville",
+   "província de Kampong Cham",
+   "província de Koh Kong",
+   "província de Pursat"
+  ],
+  "ckb": [
+   "پنۆم پێن"
+  ],
+  "cs": [
+   "Kampong Thom",
+   "Phnompenh",
+   "Sihanoukville",
+   "Takéo"
+  ],
+  "cy": [
+   "Pailin Province",
+   "Phnom Penh",
+   "Rhanbarth Battambang",
+   "Rhanbarth Mondulkiri",
+   "Talaith Banteay Meanchey",
+   "Talaith Kampong Cham",
+   "Talaith Kampong Chhnang",
+   "Talaith Kampong Speu",
+   "Talaith Kampong Thom",
+   "Talaith Kampot",
+   "Talaith Kandal",
+   "Talaith Kep",
+   "Talaith Koh Kong",
+   "Talaith Kratié",
+   "Talaith Oddar Meanchey",
+   "Talaith Preah Vihear",
+   "Talaith Prey Veng",
+   "Talaith Pursat",
+   "Talaith Ratanakiri",
+   "Talaith Siem Reap",
+   "Talaith Sihanoukville",
+   "Talaith Stung Treng",
+   "Talaith Svay Rieng",
+   "Talaith Takéo"
+  ],
+  "da": [
+   "Banteay Meanchey Province",
+   "Battambang Province",
+   "Kampong Cham Province",
+   "Kampong Chhnang Province",
+   "Kampong Speu Province",
+   "Kampong Thom Province",
+   "Kampot Province",
+   "Kandal Province",
+   "Kep Province",
+   "Koh Kong Province",
+   "Kratié Province",
+   "Mondulkiri Province",
+   "Oddar Meanchey Province",
+   "Pailin Province",
+   "Phnom Penh",
+   "Preah Vihear",
+   "Prey Veng Province",
+   "Pursat Province",
+   "Ratanakiri Province",
+   "Siem Reap Province",
+   "Sihanoukville",
+   "Stung Treng Province",
+   "Svay Rieng Province",
+   "Takéo Province"
+  ],
+  "de": [
+   "Banteay Meanchey",
+   "Battambang",
+   "Kampong Chhnang",
+   "Kampong Speu",
+   "Kampong Thom",
+   "Kampot",
+   "Kandal",
+   "Kep",
+   "Koh Kong",
+   "Kratie",
+   "Mondulkiri",
+   "Oddar Meanchey",
+   "Pailin",
+   "Phnom Penh",
+   "Preah Vihear",
+   "Prey Veng",
+   "Provinz Kampong Cham",
+   "Pursat",
+   "Ratanakiri",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Svay Rieng",
+   "Takeo"
+  ],
+  "el": [
+   "Επαρχία Σβέι Ριένγκ",
+   "Κάμπονγκ Θομ",
+   "Κάμπονγκ Σπο",
+   "Κάμπονγκ Τσνάνγκ",
+   "Καμπόνγκ Τσαμ",
+   "Καμπότ",
+   "Καντάλ",
+   "Κεπ",
+   "Κοχ Κονγκ",
+   "Κρατιέ",
+   "Μοντουλκίρι",
+   "Μπαντό Μίντσεϊ",
+   "Μπαταμπάνγκ",
+   "Οντάρ Μίντσεϊ",
+   "Παϊλίν",
+   "Πνομ Πεν",
+   "Πουρσάτ",
+   "Πρέα Βιχεάρ",
+   "Πρέι Βενγκ",
+   "Ρατανακίρι",
+   "Σιέμ Ριπ",
+   "Σιχανουκβίλε",
+   "Στουνγκ Τρενγκ",
+   "Τακέο"
+  ],
+  "en": [
+   "Banteay Meanchey Province",
+   "Battambang Province",
+   "Kampong Cham Province",
+   "Kampong Chhnang Province",
+   "Kampong Speu Province",
+   "Kampong Thom Province",
+   "Kampot Province",
+   "Kandal Province",
+   "Kep Province",
+   "Koh Kong Province",
+   "Kratié Province",
+   "Mondulkiri Province",
+   "Oddar Meanchey Province",
+   "Pailin Province",
+   "Phnom Penh",
+   "Preah Vihear Province",
+   "Prey Veng Province",
+   "Pursat Province",
+   "Ratanakiri Province",
+   "Siem Reap Province",
+   "Sihanoukville Province",
+   "Stung Treng Province",
+   "Svay Rieng Province",
+   "Takéo Province"
+  ],
+  "eo": [
+   "Banteajo Meanĉejo",
+   "Batambango",
+   "Kampongcamo",
+   "Kampongcnango",
+   "Kampongspio",
+   "Kampongtumo",
+   "Kampoto",
+   "Kandalo",
+   "Kebo",
+   "Kokongo",
+   "Kratieo",
+   "Mondolkirio",
+   "Oddar Meanĉejo",
+   "Pailino",
+   "Pnompeno",
+   "Preasihanuko",
+   "Preavihieo",
+   "Privengo",
+   "Pusato",
+   "Ratanakirio",
+   "Siemriepo",
+   "Stingtraengo",
+   "Svajriengo",
+   "Takeo"
+  ],
+  "es": [
+   "Nom Pen",
+   "Provincia de Banteay Mean Chey",
+   "Provincia de Battambang",
+   "Provincia de Kampot",
+   "Provincia de Kandal",
+   "Provincia de Kep",
+   "Provincia de Koh Kong",
+   "Provincia de Kompung Cham",
+   "Provincia de Kompung Chinang",
+   "Provincia de Kompung Speu",
+   "Provincia de Kompung Thom",
+   "Provincia de Kratié",
+   "Provincia de Mondol Kirí",
+   "Provincia de Oddar Mean Chey",
+   "Provincia de Pailín",
+   "Provincia de Preah Wijía",
+   "Provincia de Prey Veng",
+   "Provincia de Pursat",
+   "Provincia de Ratanak Kirí",
+   "Provincia de Siem Riep",
+   "Provincia de Sihanoukville",
+   "Provincia de Stung Treng",
+   "Provincia de Svay Rieng",
+   "Provincia de Takéo"
+  ],
+  "et": [
+   "Bântéay Méan Cheăy provints",
+   "Bătdâmbângi provints",
+   "Kaôh Kŏngi provints",
+   "Krâchéhi provints",
+   "Kâmpóng Chami provints",
+   "Kâmpóng Chhnăngi provints",
+   "Kâmpóng Speu provints",
+   "Kâmpóng Thumi provints",
+   "Kâmpôti provints",
+   "Kândali provints",
+   "Kêbi provints",
+   "Môndôl Kĭri provints",
+   "Pailĭn",
+   "Phnom Penh",
+   "Poŭthĭsăti provints",
+   "Prey Vêngi provints",
+   "Preăh Seihânŭ",
+   "Preăh Vĭhéari provints",
+   "Rôtânăh Kĭri provints",
+   "Siĕm Réabi provints",
+   "Stœ̆ng Trêngi provints",
+   "Svay Riĕngi provints",
+   "Takêvi provints",
+   "Ŏtdâr Méan Cheăy provints"
+  ],
+  "eu": [
+   "Phnom Penh",
+   "Sihanoukville"
+  ],
+  "fa": [
+   "استان استونگ ترنگ",
+   "استان اودار میانی",
+   "استان باتامبانگ",
+   "استان بانتی می چی",
+   "استان تاکئو",
+   "استان سوای رینگ",
+   "استان سیم ریپ",
+   "استان شکار ونگ",
+   "استان موندولکیری",
+   "استان پره ویهار",
+   "استان پورسات",
+   "استان کامپوت",
+   "استان کامپونگ اسپیو",
+   "استان کامپونگ توم",
+   "استان کامپونگ چام",
+   "استان کامپونگ چوننگ",
+   "استان کراتیه",
+   "استان کندال",
+   "استان کوه کنگ",
+   "استان کپ",
+   "سیهانوکویل",
+   "پنوم‌پن",
+   "پیلین"
+  ],
+  "fi": [
+   "Bântéay Méancheăy",
+   "Băt Dâmbâng",
+   "Kaôh Kông",
+   "Krâchéh",
+   "Kâmpóng Cham",
+   "Kâmpóng Chhnăng",
+   "Kâmpóng Spœ",
+   "Kâmpóng Thum",
+   "Kâmpôt",
+   "Kândal",
+   "Kêb",
+   "Môndôl Kiri",
+   "Pailĭn",
+   "Phnom Penh",
+   "Poŭthĭsăt",
+   "Prey Vêng",
+   "Preăh Vihéar",
+   "Rôtanak Kiri",
+   "Sihanoukville",
+   "Siĕm Réab",
+   "Stŏeng Trêng",
+   "Svay Riĕng",
+   "Takêv",
+   "Ŏtâr Méancheăy"
+  ],
+  "fr": [
+   "Banteay Mean Chey",
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Spoe",
+   "Kampong Thom",
+   "Kampot",
+   "Kandal",
+   "Kaoh Kong",
+   "Kep",
+   "Kratie",
+   "Mondol Kiri",
+   "Otdar Mean Cheay",
+   "Pailin",
+   "Phnom Penh",
+   "Pouthisat",
+   "Preah Vihear",
+   "Prey Veng",
+   "Province de Siem Reap",
+   "Rotanah Kiri",
+   "Sihanoukville",
+   "Stoeng Treng",
+   "Svay Rieng",
+   "Takeo"
+  ],
+  "ga": [
+   "Cúige Koh Kong",
+   "Phnom Penh"
+  ],
+  "gl": [
+   "Kompung Chinang",
+   "Phnom Penh",
+   "provincia de Kampong Cham",
+   "provincia de Preah Vihear",
+   "provincia de Siem Reap"
+  ],
+  "gn": [
+   "Nom Pen"
+  ],
+  "gu": [
+   "ઓડર મીનચે પ્રાંત",
+   "કંદાલ પ્રાંત",
+   "કંમ્પોંગ થોમ પ્રાંત",
+   "કંમ્પોન છાંગ પ્રાંત",
+   "કામ્પોંગ ચેમ પ્રાંત",
+   "કેપ પ્રાંત",
+   "કેમ્પોંગ સ્પુ પ્રાંત",
+   "કેમ્પોટ પ્રાંત",
+   "કોહ કોંગ પ્રાંત",
+   "ક્રેટી પ્રાંત",
+   "ટેકેઓ પ્રાંત",
+   "પનામ પેન્હ",
+   "પાઈલિન પ્રાંત",
+   "પુરસત પ્રાંત",
+   "પ્રે વેંગ પ્રાંત",
+   "પ્રેહ વિહિઅર પ્રાંત",
+   "બટ્ટમ્બેંગ પ્રાંત",
+   "બાન્તેય મિન્ચેય પ્રાંત",
+   "મોંડુલ્કીરી પ્રાંત",
+   "રત્નાકીરી પ્રાંત",
+   "સિએમ રીપ પ્રાંત",
+   "સિહાનોકવિલ",
+   "સ્ટંગ ટ્રેંગ પ્રાંત",
+   "સ્વય રીએંગ પ્રાંત"
+  ],
+  "ha": [
+   "Phnom Penh"
+  ],
+  "he": [
+   "באטאמבאנג",
+   "באנטי מינצ'י",
+   "מונדולקירי",
+   "מחוז טאקאו",
+   "מחוז סטונג טרנג",
+   "מחוז פראה ויהאר",
+   "מחוז קראטיה",
+   "פנום פן",
+   "קומפונג ספאו",
+   "קומפונג צ'נאנג",
+   "קמפונג צ'אם",
+   "קנדאל",
+   "קפ",
+   "רטנאקירי"
+  ],
+  "hi": [
+   "ओडार मीनचे प्रांत",
+   "कंडल प्रांत",
+   "कम्पोंग चाम प्रांत",
+   "कम्पोंग थोम प्रांत",
+   "कम्पोट प्रांत",
+   "कराती प्रांत",
+   "काम्पोंग स्पू प्रांत",
+   "केप प्रांत",
+   "कैम्पोंग चनैंग प्रांत",
+   "कोह काँग प्रांत",
+   "ताकौ प्रांत",
+   "पर्सट प्रांत",
+   "पैलिन प्रांत",
+   "प्रीई वेंग प्रांत",
+   "प्रीह वीहियर प्रांत",
+   "फ्नोम पेन्ह",
+   "बैंतीए मीनचिए प्रांत",
+   "बैटमबैंग प्रांत",
+   "मौण्डुलकिरी प्रांत",
+   "रत्नाकिरी प्रांत",
+   "सिएम रीप प्रांत",
+   "सिहानोकविले",
+   "स्टंग ट्रेंग प्रांत",
+   "स्वाय रिएंग प्रांत"
+  ],
+  "hr": [
+   "Phnom Penh"
+  ],
+  "ht": [
+   "Phnom Penh"
+  ],
+  "hu": [
+   "Battambang tartomány",
+   "Kampongszom",
+   "Kampot tartomány",
+   "Phnompen",
+   "Prejveng tartomány",
+   "Puszat tartomány",
+   "Sziemreap tartomány",
+   "Szvajrieng tartomány",
+   "Takeo tartomány"
+  ],
+  "hy": [
+   "Կամպոնգ Թհոմ",
+   "Պնոմպեն",
+   "Օդդարմեանթեյ"
+  ],
+  "id": [
+   "Kampong Chhnang",
+   "Kep",
+   "Kratié",
+   "Pailin",
+   "Phnom Penh",
+   "Provinsi Banteay Meanchey",
+   "Provinsi Battambang",
+   "Provinsi Kampong Cham",
+   "Provinsi Kampong Speu",
+   "Provinsi Kampong Thom",
+   "Provinsi Kampot",
+   "Provinsi Kandal",
+   "Provinsi Koh Kong",
+   "Provinsi Mondulkiri",
+   "Provinsi Oddar Meanchey",
+   "Provinsi Preah Vihear",
+   "Provinsi Prey Veng",
+   "Provinsi Pursat",
+   "Provinsi Ratanakiri",
+   "Provinsi Siem Reap",
+   "Provinsi Stung Treng",
+   "Provinsi Svay Rieng",
+   "Provinsi Takéo",
+   "Sihanoukville"
+  ],
+  "is": [
+   "Phnom Penh"
+  ],
+  "it": [
+   "Kep",
+   "Pailin",
+   "Phnom Penh",
+   "provincia di Banteay Meanchey",
+   "provincia di Battambang",
+   "provincia di Kampong Cham",
+   "provincia di Kampong Chhnang",
+   "provincia di Kampong Speu",
+   "provincia di Kampong Thom",
+   "provincia di Kampot",
+   "provincia di Kandal",
+   "provincia di Koh Kong",
+   "provincia di Kratié",
+   "provincia di Mondulkiri",
+   "provincia di Oddar Meancheay",
+   "provincia di Preah Vihear",
+   "provincia di Prey Veng",
+   "provincia di Pursat",
+   "provincia di Ratanakiri",
+   "provincia di Siem Reap",
+   "provincia di Sihanoukville",
+   "provincia di Stung Treng",
+   "provincia di Svay Rieng",
+   "provincia di Takéo"
+  ],
+  "ja": [
+   "ウドーミアンチェイ州",
+   "カンダル州",
+   "カンポット州",
+   "クラチエ州",
+   "ケップ",
+   "ココン州",
+   "コンポンスプー州",
+   "コンポンチャム州",
+   "コンポンチュナン州",
+   "コンポントム州",
+   "シアヌークビル",
+   "シェムリアップ州",
+   "ストゥントレン州",
+   "スヴァイリエン州",
+   "タケオ州",
+   "バタンバン州",
+   "バンテイメンチェイ州",
+   "パイリン",
+   "プノンペン",
+   "プリアヴィヒア州",
+   "プレイベン州",
+   "ポーサット州",
+   "モンドルキリ州",
+   "ラタナキリ州"
+  ],
+  "ka": [
+   "პნომპენი"
+  ],
+  "kk": [
+   "Пномпень"
+  ],
+  "km": [
+   "ខេត្ត ប៉ៃលិន",
+   "ខេត្ត រតនគិរី",
+   "ខេត្តកណ្ដាល",
+   "ខេត្តកែប",
+   "ខេត្តកោះកុង",
+   "ខេត្តកំពង់ឆ្នាំង",
+   "ខេត្តកំពង់ធំ",
+   "ខេត្តកំពង់ស្ពឺ",
+   "ខេត្តកំពត",
+   "ខេត្តក្រចេះ",
+   "ខេត្តតាកែវ",
+   "ខេត្តបន្ទាយមានជ័យ",
+   "ខេត្តបាត់ដំបង",
+   "ខេត្តពោធិ៍សាត់",
+   "ខេត្តព្រៃវែង",
+   "ខេត្តព្រះវិហារ",
+   "ខេត្តព្រះសីហនុ",
+   "ខេត្តមណ្ឌលគិរី",
+   "ខេត្តសៀមរាប",
+   "ខេត្តស្ទឹងត្រែង",
+   "ខេត្តស្វាយរៀង",
+   "ខេត្តឧត្ដរមានជ័យ",
+   "ខេត្ត​កំពង់ចាម",
+   "ភ្នំពេញ"
+  ],
+  "kn": [
+   "ಎಸ್ವೈ ರೈಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ಒಡ್ಡಾರ್ ಮೀನ್ಚೆ ಪ್ರಾಂತ್ಯ",
+   "ಕಂಡಲ್ ಪ್ರಾಂತ್ಯ",
+   "ಕಂಪಾಂಗ್ ಥಾಮ್ ಪ್ರಾಂತ್ಯ",
+   "ಕಂಪಾಟ್ ಪ್ರಾಂತ್ಯ",
+   "ಕಂಪೊಂಗ್ ಚಾಮ್ ಪ್ರಾಂತ್ಯ",
+   "ಕಂಪೊಂಗ್ ಛ್ನಾಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ಕಾಂಪೊಂಗ್ ಸ್ಪೀ ಪ್ರಾಂತ್ಯ",
+   "ಕೆಪ್ ಪ್ರಾಂತ್ಯ",
+   "ಕೊಹ್ ಕಾಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ಕ್ರಾಟಿ ಪ್ರಾಂತ್ಯ",
+   "ಟಕಿಯೋ ಪ್ರಾಂತ್ಯ",
+   "ನೋಮ್ ಫೆನ್",
+   "ಪರ್ಸತ್ ಪ್ರಾಂತ್ಯ",
+   "ಪೈಲಿನ್ ಪ್ರಾಂತ್ಯ",
+   "ಪ್ರೀಹ್ ವಿಹಾರ್ ಪ್ರಾಂತ್ಯ",
+   "ಪ್ರೇ ವೆಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ಬಂಟೇಯ್ ಮೀನ್ಚೆ ಪ್ರಾಂತ್ಯ",
+   "ಬಟಾಂಬಂಗ್ ಪ್ರಾಂತ್ಯ",
+   "ಮೊಂಡುಲ್ಕಿರಿ ಪ್ರಾಂತ್ಯ",
+   "ರತಾನಕ್ರಿ ಪ್ರಾಂತ್ಯ",
+   "ಸಿಹಾನೌಕ್ವಿಲ್ಲೆ",
+   "ಸೀಯೆಮ್ ಪ್ರಾಂತ್ಯ",
+   "ಸ್ಟುಂಗ್ ಟ್ರೆಂಗ್ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "라타나키리주",
+   "몬둘키리주",
+   "바탐방주",
+   "반테아이메안체이주",
+   "스바이리엥주",
+   "스퉁트렝주",
+   "시아누크빌",
+   "시엠레아프주",
+   "오다르메안체이주",
+   "칸달주",
+   "캄포트주",
+   "캄퐁스페우주",
+   "캄퐁참주",
+   "캄퐁치낭주",
+   "캄퐁톰주",
+   "케프",
+   "코콩주",
+   "크라티에주",
+   "타케오주",
+   "파일린",
+   "푸르사트주",
+   "프놈펜",
+   "프레아비헤아르주",
+   "프레이벵주"
+  ],
+  "ky": [
+   "Пномпень"
+  ],
+  "lb": [
+   "Phnom Penh"
+  ],
+  "lo": [
+   "ນະຄອນເເກັບ",
+   "ນະຄອນໄພລິນ",
+   "ພະນົມເປນ",
+   "ແຂວງກຣະເຈ",
+   "ແຂວງກັນດາລ",
+   "ແຂວງກຳປົງຈາມ",
+   "ແຂວງກຳປົງຊນັງ",
+   "ແຂວງກຳປົງທົມ",
+   "ແຂວງກຳປົງເສປີ",
+   "ແຂວງກຳປົດ",
+   "ແຂວງບັດຕຳບອງ",
+   "ແຂວງບັນຕຽຍມຽນແຈັຍ",
+   "ແຂວງມົງດຸລຄີຣີ",
+   "ແຂວງຣັດຕະນະຄີຣີ",
+   "ແຂວງສວາຍຣຽງ",
+   "ແຂວງສະຕຶງເເຕຣງ",
+   "ແຂວງສຽມຣຽບ",
+   "ແຂວງເກາະກົງ",
+   "ແຂວງເປຣວຽງ",
+   "ແຂວງເປຣັຍວິເຮຍ",
+   "ແຂວງໂພທິສັດ",
+   "ແຂວງໂອດດາຣ໌ມຽນແຈັຍ",
+   "ແຂວງ​ຕາ​ແກ້ວ"
+  ],
+  "lt": [
+   "Bantėj Mančėjaus provincija",
+   "Batambango provincija",
+   "Kampong Spu provincija",
+   "Kampong Tomo provincija",
+   "Kampong Čiamo provincija",
+   "Kampong Čiango provincija",
+   "Kampoto provincija",
+   "Kandalo provincija",
+   "Kepo provincija",
+   "Kog Kongo provincija",
+   "Kratės provincija",
+   "Modulkirio provincija",
+   "Odaro Mičėjaus provincija",
+   "Pailino provincija",
+   "Pnompenis",
+   "Prei Vengo provincija",
+   "Prėja Vicharo provincija",
+   "Pursuato provincija",
+   "Ratanakirio provincija",
+   "Sianukvilis",
+   "Sijem Ripo provincija",
+   "Sting Trengo provincija",
+   "Svei Rengo provincija",
+   "Tako provincija"
+  ],
+  "lv": [
+   "Bantīejmīenķeajas province",
+   "Batdambanas province",
+   "Kampongspi province",
+   "Kampongčnangas province",
+   "Kamponthumas province",
+   "Kamponķhnanas province",
+   "Kampotas province",
+   "Kandālas province",
+   "Kohkongas province",
+   "Kraķēhas province",
+   "Kēbas province",
+   "Mondolkīrī province",
+   "Otarmīenķijas province",
+   "Pajlinas province",
+   "Pnompeņa",
+   "Pothisatas province",
+   "Prijvēnas province",
+   "Prīehvihīeras province",
+   "Ratanakiri province",
+   "Sianukvila",
+   "Stentrēnas province",
+   "Svājrīenas province",
+   "Sīemrīebas province",
+   "Tākēvas province"
+  ],
+  "mg": [
+   "Phnom Penh"
+  ],
+  "mi": [
+   "Penoma Pena"
+  ],
+  "mk": [
+   "Пном Пен"
+  ],
+  "ml": [
+   "നോം പെൻ"
+  ],
+  "mn": [
+   "Пномпень"
+  ],
+  "mr": [
+   "ओडेर मेचेंसी प्रांत",
+   "कांडल प्रांत",
+   "काम्पॉँग थॉम प्रांत",
+   "काम्पोंंग चाम प्रांत",
+   "काम्पोंग छँनग प्रांत",
+   "काम्पोट प्रांत",
+   "काम्पोल स्पू प्रांत",
+   "केप प्रांत",
+   "कोह काँग प्रांत",
+   "क्रेटी प्रांत",
+   "ताक्यो प्रांत",
+   "पनॉम पेन",
+   "पाइलिन प्रांत",
+   "पूरसट प्रांत",
+   "प्रीई वेंग प्रांत",
+   "प्रेह हिहर प्रांत",
+   "बाटंबॅंग प्रांत",
+   "बेंटेय मेकेसी प्रांत",
+   "मोंडुलकेरी प्रांत",
+   "रत्नाकिरी प्रांत",
+   "सिएम रीप प्रांत",
+   "सिहानोकविले",
+   "स्टून्ग ट्रॅन्ग प्रांत",
+   "स्वाने रेंग प्रांत"
+  ],
+  "ms": [
+   "Banteay Meanchey Province",
+   "Battambang Province",
+   "Kampong Cham Province",
+   "Kampong Chhnang Province",
+   "Kampong Speu Province",
+   "Kampong Thom Province",
+   "Kampot Province",
+   "Kep Province",
+   "Koh Kong Province",
+   "Kratie Province",
+   "Mondulkiri Province",
+   "Oddar Meanchey Province",
+   "Pailin",
+   "Phnom Penh",
+   "Prey Veng Province",
+   "Pursat Province",
+   "Ratanakiri Province",
+   "Siem Reap Province",
+   "Sihanoukville",
+   "Stung Treng Province",
+   "Takeo Province",
+   "Wilayah Kandal",
+   "Wilayah Preah Vihear",
+   "Wilayah Svay Rieng"
+  ],
+  "mt": [
+   "Phnom Penh"
+  ],
+  "my": [
+   "ဖနွမ်းပင်မြို့"
+  ],
+  "nb": [
+   "Banteay Meancheay",
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Spoe",
+   "Kampong Thom",
+   "Kampot",
+   "Kandal",
+   "Kep",
+   "Koh Kong",
+   "Kratie",
+   "Mondulkiri",
+   "Oddar Meancheay",
+   "Pailin",
+   "Phnom Penh",
+   "Preah Vihear",
+   "Prey Veng",
+   "Pursat",
+   "Ratanakiri",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Svay Rieng",
+   "Takeo"
+  ],
+  "ne": [
+   "कम्पोङ चाम",
+   "पेनोम पेन्ह",
+   "बत्तामबाङ",
+   "बान्तेई मन्छेई"
+  ],
+  "nl": [
+   "Banteay Mean Cheay",
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Spoe",
+   "Kampong Thum",
+   "Kampot",
+   "Kandal",
+   "Keb",
+   "Khett Kracheh",
+   "Koh Kong",
+   "Mondol Kiri",
+   "Oddar Meancheay",
+   "Pailin",
+   "Phnom-Penh",
+   "Pouthisat",
+   "Preah Vihear",
+   "Prey Veng",
+   "Ratanakiri",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stoeng Treng",
+   "Svay Rieng",
+   "Takev"
+  ],
+  "pa": [
+   "ਪਨਾਮ ਪੈਨ"
+  ],
+  "pl": [
+   "Keb",
+   "Pailin",
+   "Phnom Penh",
+   "Preah Seihanu",
+   "Prowincja Banteay Mean Cheay",
+   "Prowincja Battambang",
+   "Prowincja Kampong Cham",
+   "Prowincja Kampong Chhnang",
+   "Prowincja Kampong Spoe",
+   "Prowincja Kampong Thum",
+   "Prowincja Kampot",
+   "Prowincja Kandal",
+   "Prowincja Kaoh Kong",
+   "Prowincja Krachen",
+   "Prowincja Mondol Kiri",
+   "Prowincja Otdar Mean Cheay",
+   "Prowincja Pouthisat",
+   "Prowincja Preah Vihear",
+   "Prowincja Prey Veng",
+   "Prowincja Rotanah Kiri",
+   "Prowincja Siem Reap",
+   "Prowincja Stoeng Treng",
+   "Prowincja Svay Rieng",
+   "Prowincja Takev"
+  ],
+  "ps": [
+   "پنوم پن"
+  ],
+  "pt": [
+   "Banteay Meanchey",
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Speu",
+   "Kampong Thom",
+   "Kampot",
+   "Kandal",
+   "Keb",
+   "Koh Kong",
+   "Kratié",
+   "Mondul Kiri",
+   "Oddar Mean Cheay",
+   "Pailin",
+   "Phnom Penh",
+   "Preah Vihear",
+   "Prey Veng",
+   "Pursat",
+   "Ratanakiri",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Svay Rieng",
+   "Takéo"
+  ],
+  "qu": [
+   "Phnom Penh"
+  ],
+  "ro": [
+   "Kampong Thom",
+   "Pailin",
+   "Phnom Penh",
+   "Sihanoukville",
+   "Stung Treng",
+   "Svay Rieng"
+  ],
+  "ru": [
+   "Бантеймеантьей",
+   "Баттамбанг",
+   "Каеп",
+   "Кампонгспы",
+   "Кампонгтхом",
+   "Кампонгтям",
+   "Кампонгчнанг",
+   "Кампот",
+   "Кандаль",
+   "Кохконг",
+   "Кратьэх",
+   "Мондолькири",
+   "Оддармеантьей",
+   "Пайлин",
+   "Пномпень",
+   "Поусат",
+   "Прейвэнг",
+   "Прэахвихеа",
+   "Прэахсэйханук",
+   "Ратанакири",
+   "Свайриенг",
+   "Сиемреап",
+   "Стынгтраенг",
+   "Такео"
+  ],
+  "sd": [
+   "پيهنوم پين"
+  ],
+  "si": [
+   "ඔද්දාර් මීන්චේ පළාත",
+   "කන්දාල් පළාත",
+   "කම්පොන්ග් ච්නාන්ග් පළාත",
+   "ක්රටයි පලාත",
+   "කැම්පට් පළාත",
+   "කැම්පොන්ග් චැම් පළාත",
+   "කැම්පොන්ග් තොම් පළාත",
+   "කැම්පොන්ග් ස්පෙයු පළාත",
+   "කෙප් පළාත",
+   "කෝ කොන්ග් පළාත",
+   "ටකෙයෝ පළාත",
+   "නොම් පෙන්",
+   "පප්රෙආහ් විහීර් පළාත",
+   "පලින් පළාත",
+   "ප්‍රේ වෙන්ග් පළාත",
+   "පුර්සැට් පළාත",
+   "බට්ටම්බන්ග් පළාත",
+   "බැන්ටේ පළාත",
+   "මොන්ඩුල්කිරි පළාත",
+   "රටනකිරි පළාත",
+   "ස්ටන්ග් ට්‍රෙන්ග් පළාත",
+   "ස්වේ රින්ග් පළාත",
+   "සියෙම් රීප් පළාත",
+   "සිහනොකුවිලි"
+  ],
+  "sk": [
+   "Phnom Pénh"
+  ],
+  "sl": [
+   "Battambang",
+   "Koh Kong",
+   "Pnompen",
+   "Preah Vihear"
+  ],
+  "sn": [
+   "Phnom Penh"
+  ],
+  "so": [
+   "Banteay Meanchey Province",
+   "Battambang Province",
+   "Kampong Chhnang Province",
+   "Kampong Speu Province",
+   "Kampong Thom Province",
+   "Kampot Province",
+   "Kandal Province",
+   "Kep Province",
+   "Koh Kong Province",
+   "Kratié Province",
+   "Mondulkiri Province",
+   "Oddar Meanchey Province",
+   "Phnom Penh",
+   "Prey Veng Province",
+   "Pursat Province",
+   "Ratanakiri Province",
+   "Siem Reap Province",
+   "Svay Rieng Province",
+   "Takéo Province"
+  ],
+  "sq": [
+   "Phnom Penh"
+  ],
+  "sr": [
+   "Пном Пен",
+   "Сихануквил"
+  ],
+  "sv": [
+   "Banteay Meanchey",
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Spoe",
+   "Kampot",
+   "Kandal",
+   "Kep",
+   "Koh Kong",
+   "Kompong Thom",
+   "Kratie",
+   "Mondolkiri",
+   "Pailin",
+   "Phnom Penh",
+   "Preah Vihear",
+   "Prey Veng",
+   "Pursat",
+   "Ratanakiri",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Svay Rieng",
+   "Takeo",
+   "Ŏtâr Méanchey"
+  ],
+  "sw": [
+   "Phnom Penh"
+  ],
+  "ta": [
+   "ஓடர் மேயஞ்செய் மாகாணம்",
+   "கண்டால் மாகாணம்",
+   "கம்போங் சஹன்ங் மாகாணம்",
+   "கம்போங் சாம் மாகாணம்",
+   "கம்போங் தோம் மாகாணம்",
+   "கம்போங் ஸ்பூ மாகாணம்",
+   "கம்போட் மாகாணம்",
+   "கேப் மாகாணம்",
+   "கோஹ் காங் மாகாணம்",
+   "க்ராடில் மாகாணம்",
+   "சிஎம் ரீப் மாகாணம்",
+   "சிஹானோக்வில்லே",
+   "சுவாய் ரியங் மாகாணம்",
+   "தாக்கிய மாகாணம்",
+   "பாட்டம்பாங் மாகாணம்",
+   "பாண்டேயாய் மேயஞ்செய் மாகாணம்",
+   "பிராய வெங் மாகாணம்",
+   "பிரீஹ் விஹெயர் மாகாணம்",
+   "புனோம் பென்",
+   "புர்சட் மாகாணம்",
+   "பைலின் மாகாணம்",
+   "மொண்டுலகிரி மாகாணம்",
+   "ரட்ணகிரி மாகாணம்",
+   "ஸ்டுங் ட்ரெங் மாகாணம்"
+  ],
+  "te": [
+   "ఒద్దార్ మియాంచీ ప్రావిన్స్",
+   "కాండాల్ ప్రావిన్స్",
+   "కాంపోంగ్ చనాంగ్ ప్రావిన్స్",
+   "కాంపోంగ్ చామ్ ప్రావిన్స్",
+   "కాంపోంగ్ థామ్ ప్రావిన్స్",
+   "కాంపోంగ్ స్ప్యూ ప్రావిన్స్",
+   "కాంపోట్ ప్రావిన్స్",
+   "కెప్ ప్రావిన్స్",
+   "కోహ్ కాంగ్ ప్రావిన్స్",
+   "క్రేటీ ప్రావిన్స్",
+   "టాకియో ప్రావిన్స్",
+   "పుర్సాట్ ప్రావిన్స్",
+   "పైలిన్ ప్రావిన్స్",
+   "ప్రియ వీహేర్",
+   "ప్రే వెంగ్ ప్రావిన్స్",
+   "ఫ్నోం పెన్",
+   "బటంబాంగ్ ప్రావిన్స్",
+   "బాంటే మీంచే ప్రావిన్స్",
+   "మాండుల్కురి ప్రావిన్స్",
+   "రటానకిరి ప్రావిన్స్",
+   "సియెమ్ రీప్ ప్రావిన్స్",
+   "సిహానౌక్‌విల్లె",
+   "స్టంగ్ ట్రెంగ్ ప్రావిన్స్",
+   "స్వే రియెంగ్ ప్రావిన్స్"
+  ],
+  "tg": [
+   "Пномпен"
+  ],
+  "th": [
+   "จังหวัดกระแจะ",
+   "จังหวัดกันดาล",
+   "จังหวัดกำปงจาม",
+   "จังหวัดกำปงชนัง",
+   "จังหวัดกำปงธม",
+   "จังหวัดกำปงสปือ",
+   "จังหวัดกำปอด",
+   "จังหวัดตาแก้ว",
+   "จังหวัดบันทายมีชัย",
+   "จังหวัดพระตะบอง",
+   "จังหวัดพระวิหาร",
+   "จังหวัดพระสีหนุ",
+   "จังหวัดมณฑลคีรี",
+   "จังหวัดรัตนคีรี",
+   "จังหวัดสตึงแตรง",
+   "จังหวัดสวายเรียง",
+   "จังหวัดอุดรมีชัย",
+   "จังหวัดเกาะกง",
+   "จังหวัดเสียมราฐ",
+   "จังหวัดโพธิสัตว์",
+   "จังหวัดไพรแวง",
+   "จังหวัดไพลิน",
+   "พนมเปญ",
+   "แกบ"
+  ],
+  "tk": [
+   "Fnom-Penh"
+  ],
+  "tl": [
+   "Lalawigan ng Preah Vihear",
+   "Lalawigan ng Steung Treng",
+   "Phnom Penh"
+  ],
+  "to": [
+   "Pinomi Peni"
+  ],
+  "tr": [
+   "Banteay Meanchey",
+   "Battambang Province",
+   "Kampong Cham",
+   "Kampong Chhang Province",
+   "Kampong Speu Province",
+   "Kampong Thom",
+   "Kampot Province",
+   "Kandal Province",
+   "Kep, Kamboçya",
+   "Koh kong",
+   "Kratie District",
+   "Mondulkiri Province",
+   "Odday Mecanhey Province",
+   "Pailin Province",
+   "Phnom Penh",
+   "Preah Vihear Province",
+   "Prey Veng Profince",
+   "Pursat Province",
+   "Ratanakiri",
+   "Siem Reap Province",
+   "Sihanoukville",
+   "Stung Treng Province",
+   "Svay Rieng Province",
+   "Takéo Belediyesi"
+  ],
+  "tt": [
+   "Pnompen"
+  ],
+  "ug": [
+   "فنوم پېن"
+  ],
+  "uk": [
+   "Кампонгтхом",
+   "Кампонгтям",
+   "Кратьех",
+   "Пномпень",
+   "Преахвіхеа",
+   "Провінція Бантеаймеантьей",
+   "Провінція Батамбанг",
+   "Провінція Каеп",
+   "Провінція Кампонгспи",
+   "Провінція Кампонгчнанг",
+   "Провінція Кампот",
+   "Провінція Кандаль",
+   "Провінція Кахконг",
+   "Провінція Мондулкірі",
+   "Провінція Оддармеантьей",
+   "Провінція Пайлін",
+   "Провінція Поусат",
+   "Провінція Прей-Венг",
+   "Провінція Ратанакірі",
+   "Провінція Свайріенг",
+   "Провінція Сиємреап",
+   "Провінція Такео",
+   "Стінгтраенг",
+   "Сіануквіль"
+  ],
+  "ur": [
+   "اودار مینچیئی صوبہ",
+   "باتامبانگ صوبہ",
+   "بانتیئی مینچیئی صوبہ",
+   "تاکیو صوبہ",
+   "راتاناکیری صوبہ",
+   "ستونگ ترینگ صوبہ",
+   "سوای ریئنگ صوبہ",
+   "سیہانوکویل صوبہ",
+   "صوبہ سیئم ریئپ",
+   "موندولکیری صوبہ",
+   "پائلن صوبہ",
+   "پریاہ ویہیار صوبہ",
+   "پریی وینگ صوبہ",
+   "پنوم پن",
+   "پورسات صوبہ",
+   "کامپوت صوبہ",
+   "کامپونگ تھوم صوبہ",
+   "کامپونگ سپیو صوبہ",
+   "کامپونگ چام صوبہ",
+   "کامپونگ چھنانگ صوبہ",
+   "کاندال صوبہ",
+   "کراتیہ صوبہ",
+   "کوہ کونگ صوبہ",
+   "کِیپ صوبہ"
+  ],
+  "uz": [
+   "Oddar Meanchey viloyati",
+   "Pnompen"
+  ],
+  "vi": [
+   "Banteay Meanchey",
+   "Battambang",
+   "Kam pốt",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Speu",
+   "Kampong Thom",
+   "Kandal",
+   "Kep",
+   "Koh Kong",
+   "Kratié",
+   "Mondulkiri",
+   "Oddar Meancheay",
+   "Pailin",
+   "Phnôm Pênh",
+   "Preah Vihear",
+   "Prey Veng",
+   "Pursat",
+   "Ratanakiri",
+   "Sihanoukville",
+   "Stung Treng",
+   "Svay Rieng",
+   "Takéo",
+   "Xiêm Riệp"
+  ],
+  "yo": [
+   "Phnom Penh"
+  ],
+  "zh": [
+   "上丁省",
+   "奥多棉吉省",
+   "干丹省",
+   "戈公省",
+   "拜林省",
+   "施亞努省",
+   "暹粒省",
+   "柏威夏省",
+   "柴桢省",
+   "柴楨省",
+   "桔井省",
+   "波萝勉省",
+   "波蘿勉省",
+   "班迭棉吉省",
+   "白馬省",
+   "白马省",
+   "磅同省",
+   "磅士卑省",
+   "磅清扬省",
+   "磅清揚省",
+   "磅湛省",
+   "腊塔纳基里省",
+   "臘塔納基里省",
+   "茶胶省",
+   "茶膠省",
+   "菩萨省",
+   "菩薩省",
+   "蒙多基里省",
+   "西哈努克省",
+   "貢布省",
+   "贡布省",
+   "金边",
+   "金邊",
+   "馬德望",
+   "馬德望省",
+   "马德望省"
+  ],
+  "zu": [
+   "i-Phnom Penh"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Phnom Penh"
+  ],
+  "am": [
+   "ፕኖም ፔን"
+  ],
+  "ar": [
+   "باتامبانج",
+   "بنوم بنه",
+   "تاكيو",
+   "ستونغ ترينغ",
+   "سنمونوروم",
+   "سيام ريب",
+   "سيهانوكفيل",
+   "كامبوت",
+   "كامبونج تشام",
+   "كامبونج تشنانغ"
+  ],
+  "az": [
+   "Pnompen",
+   "Siemreap"
+  ],
+  "be": [
+   "Батамбанг",
+   "Кампонгтхом",
+   "Кампонгцям",
+   "Крацьэх",
+   "Пнампень",
+   "Сіануквіль",
+   "Сіемрэап"
+  ],
+  "bg": [
+   "Батамбанг",
+   "Пном Пен",
+   "Сием Реап"
+  ],
+  "bn": [
+   "কামপং থম",
+   "কাম্পং চেনাং",
+   "কেম্পং চাম",
+   "কেম্পট",
+   "কোহ কং",
+   "ক্রং কেপ",
+   "ক্রাচে",
+   "টাকেও",
+   "নমপেন",
+   "ব্যাটামবং",
+   "সিম রিপ",
+   "সিহানুকভিল",
+   "সেনমনোরম",
+   "স্টাং ট্রেং"
+  ],
+  "bo": [
+   "ཕོམ་ཕེན།"
+  ],
+  "bs": [
+   "Phnom Penh"
+  ],
+  "ca": [
+   "Battambang",
+   "Kampong Cham",
+   "Phnom Penh",
+   "Siem Reap",
+   "Sihanoukville"
+  ],
+  "ckb": [
+   "پنۆم پێن"
+  ],
+  "cs": [
+   "Battambang",
+   "Kampot",
+   "Koh Kong",
+   "Kratie",
+   "Phnompenh",
+   "Siem Reap",
+   "Sihanoukville"
+  ],
+  "cy": [
+   "Phnom Penh",
+   "Siem Reap"
+  ],
+  "da": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampot",
+   "Phnom Penh",
+   "Sen Monorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "de": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thom",
+   "Kampot",
+   "Koh Kong",
+   "Kratie",
+   "Krong Kep",
+   "Pailin",
+   "Phnom Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takeo"
+  ],
+  "el": [
+   "Κάμποτ",
+   "Καμπόνγκ Τσαμ",
+   "Καμπόνγκ Τσνανγκ",
+   "Κεπ",
+   "Μπατταμπάνγκ",
+   "Πνομ Πεν",
+   "Σένμονορομ",
+   "Σίχανουκβιλ",
+   "Σιέμ Ρέαπ",
+   "Στανγκ Τρενγκ",
+   "Τακέο"
+  ],
+  "en": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thom",
+   "Kampot",
+   "Koh Kong",
+   "Kratié",
+   "Krong Kep",
+   "Pailin Municipality",
+   "Phnom Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "eo": [
+   "Battambang",
+   "Kampong Cham",
+   "Kratie",
+   "Pailino",
+   "Pnompeno",
+   "Sianukurbo",
+   "Siem Reap"
+  ],
+  "es": [
+   "Ciudad de Battambang",
+   "Kampot",
+   "Kep",
+   "Koh Kong",
+   "Kompung Cham",
+   "Kompung Chinang",
+   "Kompung Thom",
+   "Kratié",
+   "Nom Pen",
+   "Pailín",
+   "Senmonorom",
+   "Siem Riep",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "et": [
+   "Bătdâmbâng",
+   "Krâchéh",
+   "Krŏng Kaôh Kŏng",
+   "Kâmpóng Cham",
+   "Kâmpóng Chhnăng",
+   "Kâmpóng Thum",
+   "Kâmpôt",
+   "Kêb",
+   "Pailĭn",
+   "Phnom Penh",
+   "Sihanoukville",
+   "Siĕm Réab"
+  ],
+  "eu": [
+   "Battambang",
+   "Phnom Penh",
+   "Siem Reap"
+  ],
+  "fa": [
+   "استونگ‌ترنگ",
+   "باتم‌بنگ",
+   "تکئو",
+   "سن‌مونوروم",
+   "سیه‌م رئاپ",
+   "پنوم‌پن",
+   "کامپوت",
+   "کامپونگ‌تم",
+   "کامپونگ‌سم",
+   "کامپونگ‌سهننگ",
+   "کراتی",
+   "کپ"
+  ],
+  "fi": [
+   "Băt Dâmbâng",
+   "Krâchéh",
+   "Kâmpóng Cham",
+   "Kâmpóng Chhnăng",
+   "Kâmpôt",
+   "Phnom Penh",
+   "Senmonorom",
+   "Sihanoukville",
+   "Siĕm Réab",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "fr": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thum",
+   "Kampot",
+   "Koh Kong",
+   "Kratie",
+   "Krong Kep",
+   "Pailin",
+   "Phnom Penh",
+   "Saen Monourom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takeo"
+  ],
+  "ga": [
+   "Battambang",
+   "Kampong Cham",
+   "Phnom Penh",
+   "Siem Reap"
+  ],
+  "gl": [
+   "Kampong Cham",
+   "Phnom Penh",
+   "Siem Reap"
+  ],
+  "gn": [
+   "Nom Pen"
+  ],
+  "gu": [
+   "કમ્પોંગ ચમ",
+   "કમ્પોટ",
+   "કામ્પોંગ છંઆંગ",
+   "ટાકેઓ",
+   "પનામ પેન્હ",
+   "બટ્ટમ્બેંગ",
+   "સિમ રીપ",
+   "સિહાનૌકવિલે",
+   "સેનમોનોરોમ",
+   "સ્ટંગ ટ્રન્ગ"
+  ],
+  "ha": [
+   "Battambang",
+   "Kampot",
+   "Kratié",
+   "Phnom Penh"
+  ],
+  "he": [
+   "באטאמבאנג",
+   "סטונג טרנג",
+   "סיאם ריפ",
+   "סיהאנוקוויל",
+   "סנמונורום",
+   "פנום פן",
+   "קמפוט",
+   "קמפונג צ'אם",
+   "קמפונג צ'נאנג",
+   "קמפונג תום",
+   "קראטיה"
+  ],
+  "hi": [
+   "कंपोंग थोम",
+   "कम्पोट",
+   "काम्पोंग चाम",
+   "काम्पोंग छांणग",
+   "कोह कोंग",
+   "क्राती",
+   "क्रोंग केप",
+   "ताकेओ",
+   "पैलिन नगरपालिका",
+   "फ्नोम पेन्ह",
+   "बट्टमबंग",
+   "सिहाणौकविल्ले",
+   "सीम रीप",
+   "सुंग ट्रेंग",
+   "सेनोनोरॉम"
+  ],
+  "hr": [
+   "Phnom Penh"
+  ],
+  "ht": [
+   "Phnom Penh"
+  ],
+  "hu": [
+   "Battambang",
+   "Kohkong",
+   "Kratyeh",
+   "Phnompen",
+   "Sihanoukville",
+   "Sziemreap",
+   "Takeo"
+  ],
+  "hy": [
+   "Բաթամբանգ",
+   "Պնոմպեն"
+  ],
+  "id": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampot",
+   "Phnom Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "is": [
+   "Phnom Penh"
+  ],
+  "it": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thom",
+   "Kampot",
+   "Koh Kong",
+   "Kratié",
+   "Phnom Penh",
+   "Sen Monorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takéo",
+   "municipalità di Pailin"
+  ],
+  "ja": [
+   "カンポット",
+   "クラチエ",
+   "ケップ",
+   "ココン",
+   "コンポンチャム",
+   "コンポンチュナン",
+   "コンポントム",
+   "シアヌークビル",
+   "シェムリアップ",
+   "ストゥントレン",
+   "センモノロム",
+   "タケオ",
+   "バタンバン",
+   "パイリン",
+   "プノンペン"
+  ],
+  "ka": [
+   "ბატამბანგი",
+   "პნომპენი"
+  ],
+  "kk": [
+   "Пномпень"
+  ],
+  "km": [
+   "ក្រចេះ",
+   "ក្រុងកែប",
+   "ក្រុងកំពង់ចាម",
+   "ក្រុងកំពង់ឆ្នាំង",
+   "ក្រុងកំពង់ធំ",
+   "ក្រុងកំពត",
+   "ក្រុងខេមរភូមិន្ទ",
+   "ក្រុងតាកែវ",
+   "ក្រុងប៉ៃលិន​",
+   "ក្រុងព្រះសីហនុ",
+   "ក្រុងសៀមរាប",
+   "បាត់ដំបង",
+   "ភ្នំពេញ",
+   "សែនមនោរម្យ"
+  ],
+  "kn": [
+   "ಕಂಪಾಟ್",
+   "ಕಂಪೊಂಗ್ ಚಾಮ್",
+   "ಕಂಪೊಂಗ್ ಛ್ನಾಂಗ್",
+   "ಟಕಿಯೋ",
+   "ನೋಮ್ ಫೆನ್",
+   "ಬಟಾಂಬ್ಂಗ್",
+   "ಸಿಹಾನೌಕ್ವಿಲ್ಲೆ",
+   "ಸೀಮ್ ರೀಪ್",
+   "ಸೆನ್ಮೊನೊಮ್",
+   "ಸ್ಟುಂಗ್ ಟ್ರೆಂಗ್"
+  ],
+  "ko": [
+   "바탐방",
+   "센모노롬",
+   "스퉁트렝",
+   "시아누크빌",
+   "시엠레아프",
+   "캄포트",
+   "캄퐁참",
+   "캄퐁치낭",
+   "캄퐁톰",
+   "코콩",
+   "크라티에",
+   "타케오",
+   "프놈펜"
+  ],
+  "ky": [
+   "Пномпень"
+  ],
+  "lb": [
+   "Phnom Penh"
+  ],
+  "lo": [
+   "ພະນົມເປນ",
+   "ສີຫານຸກວິວ",
+   "ເມືອງຊຽງແຕງ"
+  ],
+  "lt": [
+   "Batambangas",
+   "Kampongtjamas",
+   "Kampongtomas",
+   "Kampongčnangas",
+   "Kampotas",
+   "Kratjė",
+   "Pnompenis",
+   "Putalamas",
+   "Senmonoromas",
+   "Sichanoukvilis",
+   "Siemreabas",
+   "Stung Trengas"
+  ],
+  "lv": [
+   "Batambanga",
+   "Kampongčnanga",
+   "Kamponķāma",
+   "Kampota",
+   "Krongdaunkeo",
+   "Pnompeņa",
+   "Senmonoroma",
+   "Sianukvila",
+   "Stoengtrenga",
+   "Sīemrīeba"
+  ],
+  "mg": [
+   "Phnom Penh"
+  ],
+  "mi": [
+   "Penoma Pena"
+  ],
+  "mk": [
+   "Батамбанг",
+   "Пном Пен",
+   "Сием Реап"
+  ],
+  "ml": [
+   "നോം പെൻ",
+   "സിയം റീപ്പ്"
+  ],
+  "mn": [
+   "Батдамбан",
+   "Пномпень",
+   "Сиемреап"
+  ],
+  "mr": [
+   "काम्पोंग छँनग",
+   "कॅम्पोन्ग चम",
+   "केम्पोट",
+   "ताकियो",
+   "पनॉम पेन",
+   "बाटंबांग",
+   "सिहानोकविले",
+   "सीएम रीप",
+   "सेनोनोरॉम",
+   "स्टुन्ग टेन्ग"
+  ],
+  "ms": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampot",
+   "Phnom Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takeo"
+  ],
+  "mt": [
+   "Battambang",
+   "Phnom Penh",
+   "Siem Reap",
+   "Sihanoukville"
+  ],
+  "my": [
+   "ဆီယမ်ရိမြို့",
+   "ဖနွမ်းပင်မြို့"
+  ],
+  "nb": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampot",
+   "Kratie",
+   "Phnom Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takeo"
+  ],
+  "ne": [
+   "पेनोम पेन्ह"
+  ],
+  "nl": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thum",
+   "Kampot",
+   "Koh Kong",
+   "Kracheh",
+   "Krong Kep",
+   "Phnom-Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takev"
+  ],
+  "pa": [
+   "ਪਨਾਮ ਪੈਨ"
+  ],
+  "pl": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thum",
+   "Kampot",
+   "Kaoh Kong",
+   "Krachen",
+   "Kêb",
+   "Phnom Penh",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stoeng Treng",
+   "Sên Mônoŭrôm",
+   "Takeo"
+  ],
+  "ps": [
+   "پنوم پن"
+  ],
+  "pt": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thom",
+   "Kampot",
+   "Koh Kong",
+   "Kratié",
+   "Phnom Penh",
+   "Sen Monorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "qu": [
+   "Phnom Penh"
+  ],
+  "ro": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thom",
+   "Kampot",
+   "Koh Kong",
+   "Kratié",
+   "Phnom Penh",
+   "Siem Reap",
+   "Stung Treng",
+   "Takéo"
+  ],
+  "ru": [
+   "Баттамбанг",
+   "Каеп",
+   "Кампонгтхом",
+   "Кампонгтям",
+   "Кампонгчнанг",
+   "Кампот",
+   "Кахконг",
+   "Кратьэх",
+   "Пайлин",
+   "Пномпень",
+   "Прэахсэйханук",
+   "Сенмонором",
+   "Сиемреап",
+   "Стынгтраенг",
+   "Такео"
+  ],
+  "sd": [
+   "پيهنوم پين"
+  ],
+  "si": [
+   "කම්පොන්ග් ච්නාන්",
+   "කම්පොන්ග් චැම්",
+   "කැම්පෝට්",
+   "ටකියෝ",
+   "නොම් පෙන්",
+   "බට්ටම්බන්ග්",
+   "ස්ටන්ග් ට්‍රේන්ග්",
+   "සියම් රියප්",
+   "සිහානොවුක්විලී",
+   "සෙන්මොනොරොම්"
+  ],
+  "sk": [
+   "Phnom Pénh",
+   "Sihanoukville"
+  ],
+  "sl": [
+   "Battambang",
+   "Koh Kong",
+   "Pnompen",
+   "Siem Reap"
+  ],
+  "sn": [
+   "Phnom Penh"
+  ],
+  "so": [
+   "Battambang",
+   "Phnom Penh"
+  ],
+  "sq": [
+   "Phnom Penh"
+  ],
+  "sr": [
+   "Батамбанг",
+   "Пном Пен",
+   "Сием Реап"
+  ],
+  "sv": [
+   "Battambang",
+   "Doun Kaev",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thum",
+   "Kampot",
+   "Kep",
+   "Khan Pailĭn",
+   "Koh Kong",
+   "Kratie",
+   "Phnom Penh",
+   "Sen Monorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stung Treng"
+  ],
+  "sw": [
+   "Phnom Penh"
+  ],
+  "ta": [
+   "கம்பாட்",
+   "காம்போங் சாம்",
+   "காம்போங் சிணங்",
+   "சிகனுவோக்வில்லே",
+   "சியெம் ரீப்",
+   "சென்மோனோரோம்",
+   "தாக்கியோ",
+   "பட்டாம்பாங்",
+   "புனோம் பென்",
+   "ஸ்டுங் ட்ரெங்"
+  ],
+  "te": [
+   "కంపోంగ్ చం",
+   "కంపోంగ్ చ్చాంగ్",
+   "కంపోట్",
+   "తకెవో",
+   "ఫ్నోం పెన్",
+   "బట్టాంబంగ్",
+   "సిహనౌక్విల్ళే",
+   "సీమ్ రీప్",
+   "సుంగ్ ట్రేoగ్",
+   "సేనోమోనోరోం"
+  ],
+  "tg": [
+   "Пномпен"
+  ],
+  "th": [
+   "กระแจะ",
+   "กัมปง ชนัง",
+   "กำปงจาม",
+   "กำปงธม",
+   "กำปอด",
+   "ตาแก้ว",
+   "พนมเปญ",
+   "พระตะบอง",
+   "พระสีหนุ",
+   "สตึงเตรง",
+   "เขมรภูมินทร์",
+   "เทศบาลไพลิน",
+   "เสียมราฐ",
+   "แกบ",
+   "แสนมโนรมย์"
+  ],
+  "tk": [
+   "Fnom-Penh"
+  ],
+  "tl": [
+   "Phnom Penh"
+  ],
+  "to": [
+   "Pinomi Peni"
+  ],
+  "tr": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampot",
+   "Phnom Penh",
+   "Senmonorom",
+   "Siem Reap",
+   "Sihanoukville",
+   "Stunt Treng",
+   "Takeo"
+  ],
+  "tt": [
+   "Pnompen"
+  ],
+  "ug": [
+   "فنوم پېن"
+  ],
+  "uk": [
+   "Баттамбанг",
+   "Доун Каеу",
+   "Кампонгтям",
+   "Кампонгчнанг",
+   "Кампот",
+   "Кахконг",
+   "Кратьех",
+   "Пайлін",
+   "Пномпень",
+   "Сенмонором",
+   "Стингтраенг",
+   "Сіануквіль",
+   "Сіемреап"
+  ],
+  "ur": [
+   "باتتامبانج",
+   "تاکیو",
+   "ستونج ترینج",
+   "سیئم ریئپ",
+   "سینمونوروم",
+   "سیہانوکویل",
+   "پائلن بلدیہ",
+   "پنوم پن",
+   "کامپوت",
+   "کامپونج چحنانج",
+   "کامپونج چھم"
+  ],
+  "uz": [
+   "Kampongtyam",
+   "Kep",
+   "Pnompen",
+   "Senmonorom"
+  ],
+  "vi": [
+   "Battambang",
+   "Kampong Cham",
+   "Kampong Chhnang",
+   "Kampong Thom",
+   "Kampot",
+   "Koh Kong",
+   "Kratié",
+   "Krong Kep",
+   "Pailin (quận)",
+   "Phnôm Pênh",
+   "Sen Monorom",
+   "Sihanoukville",
+   "Stung Treng",
+   "Takeo",
+   "Xiêm Riệp"
+  ],
+  "yo": [
+   "Phnom Penh"
+  ],
+  "zh": [
+   "上丁",
+   "戈公市",
+   "拜林县",
+   "拜林縣",
+   "施亞努市",
+   "暹粒市",
+   "桔井市",
+   "森莫諾隆",
+   "森莫诺隆",
+   "白馬市",
+   "磅同",
+   "磅清扬",
+   "磅清揚",
+   "磅湛",
+   "茶胶",
+   "茶膠",
+   "西哈努克市",
+   "貢布",
+   "贡布",
+   "金边",
+   "金邊",
+   "馬德望",
+   "马德望"
+  ],
+  "zu": [
+   "i-Phnom Penh"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان كمبوديا"
+  ],
+  "bn": [
+   "কম্বোডিয়া জাতীয় ব্যাংক"
+  ],
+  "ca": [
+   "Banc Nacional de Cambodja",
+   "Parlament de Cambodja"
+  ],
+  "cs": [
+   "kambodžský parlament"
+  ],
+  "cy": [
+   "Llywodraeth Cambodia"
+  ],
+  "de": [
+   "Nationalbank von Kambodscha"
+  ],
+  "el": [
+   "Κοινοβούλιο της Καμπότζης"
+  ],
+  "en": [
+   "National Bank of Cambodia",
+   "Parliament of Cambodia"
+  ],
+  "eo": [
+   "Nacia Banko de Kamboĝo",
+   "Parlamento de Kamboĝo"
+  ],
+  "es": [
+   "Banco Nacional de Camboya",
+   "Parlamento de Camboya"
+  ],
+  "eu": [
+   "Kanbodiako Parlamentua"
+  ],
+  "fr": [
+   "Parlement cambodgien",
+   "banque nationale du Cambodge"
+  ],
+  "ga": [
+   "Banc Náisiúnta na Cambóide",
+   "Parlaimint na Cambóide"
+  ],
+  "gl": [
+   "Parlamento de Camboxa"
+  ],
+  "he": [
+   "הבנק הלאומי של קמבודיה",
+   "הפרלמנט של קמבודיה"
+  ],
+  "hy": [
+   "Կամբոջայի խորհրդարան",
+   "Կամբոջայի կենտրոնական բանկ"
+  ],
+  "it": [
+   "Banca nazionale della Cambogia",
+   "Parlamento della Cambogia"
+  ],
+  "ja": [
+   "カンボジア国立銀行",
+   "カンボジア議会"
+  ],
+  "km": [
+   "ធនាគារជាតិនៃកម្ពុជា",
+   "សភាតំណាងរាស្ត្រ ព្រះរាជាណាចក្រកម្ពុជា"
+  ],
+  "ko": [
+   "캄보디아 국립은행",
+   "캄보디아 의회"
+  ],
+  "ms": [
+   "Parlimen Kemboja"
+  ],
+  "my": [
+   "ကမ္ဘောဒီးယားနိုင်ငံ အမျိုးသားဘဏ်"
+  ],
+  "nb": [
+   "Kambodsjas nasjonalbank"
+  ],
+  "nl": [
+   "Parlement van Cambodja"
+  ],
+  "pl": [
+   "Parlament Kambodży"
+  ],
+  "ro": [
+   "Banca Națională a Cambodgiei",
+   "Parlamentul Cambodgiei"
+  ],
+  "ru": [
+   "Национальный банк Камбоджи",
+   "Парламент Камбоджи"
+  ],
+  "sk": [
+   "Národná banka Kambodže"
+  ],
+  "sl": [
+   "Narodna banka Kambodže",
+   "Parlament Kambodže"
+  ],
+  "sr": [
+   "Национална банка Камбоџе"
+  ],
+  "th": [
+   "ธนาคารแห่งชาติกัมพูชา",
+   "สภาผู้แทนราษฎรกัมพูชา"
+  ],
+  "tt": [
+   "Камбоджа милли банкы",
+   "Камбоджа парламенты"
+  ],
+  "uk": [
+   "Національний банк Камбоджі",
+   "Парламент Камбоджі"
+  ],
+  "ur": [
+   "کمبوڈیا پارلیمان"
+  ],
+  "vi": [
+   "Ngân hàng Quốc gia Campuchia",
+   "Quốc hội Campuchia"
+  ],
+  "zh": [
+   "柬埔寨国会",
+   "柬埔寨國家銀行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "ar": [
+   "نورودوم سيهاموني",
+   "هون مانيت"
+  ],
+  "az": [
+   "Norodom Siamoni"
+  ],
+  "be": [
+   "Нарадом Сіямоні"
+  ],
+  "bg": [
+   "Нородом Сиамони"
+  ],
+  "bn": [
+   "নরোদম শিয়ামনি"
+  ],
+  "ca": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "ckb": [
+   "ھان مانت"
+  ],
+  "cs": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "da": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "de": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "el": [
+   "Νοροντόμ Σιχαμόνι",
+   "Χουν Μανέτ"
+  ],
+  "en": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "eo": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "es": [
+   "Hun Manet",
+   "Norodom Sihamoní"
+  ],
+  "et": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "eu": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "fa": [
+   "نوردوم سیهامونی",
+   "هان مانت"
+  ],
+  "fi": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "fr": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "ga": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "gl": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "he": [
+   "הון מאנט",
+   "נורודום סיהאמוני"
+  ],
+  "hi": [
+   "नोरदम सिहामोनी",
+   "हुन मानेत"
+  ],
+  "hr": [
+   "Norodom Sihamoni"
+  ],
+  "hu": [
+   "Norodom Szihamoní"
+  ],
+  "hy": [
+   "Նորոդոմ Սիհամոնի"
+  ],
+  "id": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "is": [
+   "Norodom Sihamoni"
+  ],
+  "it": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "ja": [
+   "ノロドム・シハモニ",
+   "フン・マネット"
+  ],
+  "ka": [
+   "ნოროდომ სიამონი"
+  ],
+  "km": [
+   "នរោត្ដម សីហមុនី",
+   "ហ៊ុន ម៉ាណែត"
+  ],
+  "ko": [
+   "노로돔 시하모니",
+   "훈 마넷"
+  ],
+  "lb": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "lo": [
+   "ນະໂຣດົມ ສີຫະມຸນີ",
+   "ຮຸນ ມະເນັດ"
+  ],
+  "lv": [
+   "Norodoms Seihamonī"
+  ],
+  "mk": [
+   "Нордом Сихамони"
+  ],
+  "ml": [
+   "നൊരോദോം സിഹാമണി"
+  ],
+  "mn": [
+   "Нородом Сихамони",
+   "Хун Манет"
+  ],
+  "mr": [
+   "नोरोडोम सिहामोनी",
+   "हुन मानेट"
+  ],
+  "ms": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "mt": [
+   "Norodom Sihamoni"
+  ],
+  "my": [
+   "နရောတ္တမ သီဟမုနီ",
+   "ဟွန်မာနက်"
+  ],
+  "nb": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "nl": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "pl": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "pt": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "ro": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "ru": [
+   "Нородом Сиамони",
+   "Хун Манет"
+  ],
+  "sk": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "sl": [
+   "Norodom Sihamoni"
+  ],
+  "sq": [
+   "Norodom Sihamoni"
+  ],
+  "sr": [
+   "Нородом Сихамони",
+   "Хун Мане"
+  ],
+  "sv": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "sw": [
+   "Norodom Sihamoni"
+  ],
+  "ta": [
+   "நொரடோம் சிகாமொனி"
+  ],
+  "te": [
+   "హన్ మానెట్"
+  ],
+  "th": [
+   "พระบาทสมเด็จพระบรมนาถ นโรดม สีหมุนี",
+   "ฮุน มาเนต"
+  ],
+  "tl": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "tr": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "tt": [
+   "Хун Манет"
+  ],
+  "uk": [
+   "Сіамоні Нородом",
+   "Хун Манет"
+  ],
+  "ur": [
+   "نورودوم سیہامونی",
+   "ہون مانیت"
+  ],
+  "uz": [
+   "Sianuk Norodom"
+  ],
+  "vi": [
+   "Hun Manet",
+   "Norodom Sihamoni"
+  ],
+  "yo": [
+   "Norodom Sihamoni"
+  ],
+  "zh": [
+   "洪玛奈",
+   "洪瑪奈",
+   "諾羅敦·西哈莫尼",
+   "诺罗敦·西哈莫尼"
+  ]
+ }
+}

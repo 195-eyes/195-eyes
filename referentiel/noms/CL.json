@@ -1,0 +1,4157 @@
+{
+ "code": "CL",
+ "fiche": "Q298",
+ "nom": {
+  "af": [
+   "Chili"
+  ],
+  "am": [
+   "ቺሌ"
+  ],
+  "ar": [
+   "تشيلي"
+  ],
+  "ay": [
+   "Chili"
+  ],
+  "az": [
+   "Çili"
+  ],
+  "be": [
+   "Чылі"
+  ],
+  "bg": [
+   "Чили"
+  ],
+  "bn": [
+   "চিলি"
+  ],
+  "bo": [
+   "ཅི་ལི།"
+  ],
+  "bs": [
+   "Čile"
+  ],
+  "ca": [
+   "Xile"
+  ],
+  "ckb": [
+   "چیلی"
+  ],
+  "cs": [
+   "Chile"
+  ],
+  "cy": [
+   "Tsili"
+  ],
+  "da": [
+   "Chile"
+  ],
+  "de": [
+   "Chile"
+  ],
+  "dv": [
+   "ޗިލީ"
+  ],
+  "dz": [
+   "ཅི་ལེ"
+  ],
+  "el": [
+   "Χιλή"
+  ],
+  "en": [
+   "Chile"
+  ],
+  "eo": [
+   "Ĉilio"
+  ],
+  "es": [
+   "Chile"
+  ],
+  "et": [
+   "Tšiili"
+  ],
+  "eu": [
+   "Txile"
+  ],
+  "fa": [
+   "شیلی"
+  ],
+  "fi": [
+   "Chile"
+  ],
+  "fj": [
+   "Chile"
+  ],
+  "fo": [
+   "Kili"
+  ],
+  "fr": [
+   "Chili"
+  ],
+  "ga": [
+   "an tSile"
+  ],
+  "gl": [
+   "Chile"
+  ],
+  "gn": [
+   "Chile"
+  ],
+  "gu": [
+   "ચીલી"
+  ],
+  "ha": [
+   "Chile"
+  ],
+  "he": [
+   "צ'ילה"
+  ],
+  "hi": [
+   "चिली"
+  ],
+  "hr": [
+   "Čile"
+  ],
+  "ht": [
+   "Chili"
+  ],
+  "hu": [
+   "Chile"
+  ],
+  "hy": [
+   "Չիլի"
+  ],
+  "id": [
+   "Chili"
+  ],
+  "ig": [
+   "Chile"
+  ],
+  "is": [
+   "Síle"
+  ],
+  "it": [
+   "Cile"
+  ],
+  "ja": [
+   "チリ"
+  ],
+  "ka": [
+   "ჩილე"
+  ],
+  "kk": [
+   "Чили"
+  ],
+  "kl": [
+   "Chile"
+  ],
+  "km": [
+   "ឈីលី"
+  ],
+  "kn": [
+   "ಚಿಲಿ"
+  ],
+  "ko": [
+   "칠레"
+  ],
+  "ku": [
+   "Şîlî"
+  ],
+  "ky": [
+   "Чили"
+  ],
+  "lb": [
+   "Chile"
+  ],
+  "lo": [
+   "ປະເທດຊີເລ"
+  ],
+  "lt": [
+   "Čilė"
+  ],
+  "lv": [
+   "Čīle"
+  ],
+  "mg": [
+   "Silia"
+  ],
+  "mi": [
+   "Hiri"
+  ],
+  "mk": [
+   "Чиле"
+  ],
+  "ml": [
+   "ചിലി"
+  ],
+  "mn": [
+   "Чили"
+  ],
+  "mr": [
+   "चिली"
+  ],
+  "ms": [
+   "Chile"
+  ],
+  "mt": [
+   "Ċilì"
+  ],
+  "my": [
+   "ချီလီပြည်သူ့သမ္မတနိုင်ငံ"
+  ],
+  "nb": [
+   "Chile"
+  ],
+  "ne": [
+   "चिली"
+  ],
+  "nl": [
+   "Chili"
+  ],
+  "om": [
+   "Chiilii"
+  ],
+  "pa": [
+   "ਚਿਲੇ"
+  ],
+  "pl": [
+   "Chile"
+  ],
+  "ps": [
+   "چيلي"
+  ],
+  "pt": [
+   "Chile"
+  ],
+  "qu": [
+   "Chili"
+  ],
+  "rn": [
+   "Chile"
+  ],
+  "ro": [
+   "Chile"
+  ],
+  "ru": [
+   "Чили"
+  ],
+  "rw": [
+   "Shili"
+  ],
+  "sd": [
+   "چلي"
+  ],
+  "si": [
+   "චිලී"
+  ],
+  "sk": [
+   "Čile"
+  ],
+  "sl": [
+   "Čile"
+  ],
+  "sm": [
+   "Sile"
+  ],
+  "sn": [
+   "Chile"
+  ],
+  "so": [
+   "Jili"
+  ],
+  "sq": [
+   "Kili"
+  ],
+  "sr": [
+   "Чиле"
+  ],
+  "st": [
+   "Chile"
+  ],
+  "sv": [
+   "Chile"
+  ],
+  "sw": [
+   "Chile"
+  ],
+  "ta": [
+   "சிலி"
+  ],
+  "te": [
+   "చిలీ"
+  ],
+  "tg": [
+   "Чили"
+  ],
+  "th": [
+   "ประเทศชิลี"
+  ],
+  "ti": [
+   "ቺሌ"
+  ],
+  "tk": [
+   "Çili"
+  ],
+  "tl": [
+   "Chile"
+  ],
+  "tn": [
+   "Chile"
+  ],
+  "to": [
+   "Sile"
+  ],
+  "tr": [
+   "Şili"
+  ],
+  "tt": [
+   "Чили"
+  ],
+  "ug": [
+   "چىلى"
+  ],
+  "uk": [
+   "Чилі"
+  ],
+  "ur": [
+   "چلی"
+  ],
+  "uz": [
+   "Chili"
+  ],
+  "vi": [
+   "Chile"
+  ],
+  "xh": [
+   "IChile"
+  ],
+  "yo": [
+   "Tsílè"
+  ],
+  "zh": [
+   "智利"
+  ],
+  "zu": [
+   "Chili"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية تشيلي"
+  ],
+  "bg": [
+   "Република Чили"
+  ],
+  "ca": [
+   "Estat xilè",
+   "República de Xile"
+  ],
+  "cy": [
+   "Tsile"
+  ],
+  "da": [
+   "Republica de Chile",
+   "Republikken Chile"
+  ],
+  "de": [
+   "Republica de Chile",
+   "Republik Chile"
+  ],
+  "el": [
+   "Δημοκρατία της Χιλής"
+  ],
+  "en": [
+   "CHI",
+   "Republic of Chile"
+  ],
+  "eo": [
+   "Respubliko Ĉilio"
+  ],
+  "es": [
+   ".cl",
+   "CHI",
+   "República de Chile"
+  ],
+  "et": [
+   "Tšiili Vabariik"
+  ],
+  "fa": [
+   "چیلی"
+  ],
+  "fi": [
+   "Chilen tasavalta"
+  ],
+  "fr": [
+   "République du Chili"
+  ],
+  "ga": [
+   "An tSile"
+  ],
+  "hu": [
+   "Chilei Köztársaság"
+  ],
+  "it": [
+   "Repubblica del Cile"
+  ],
+  "ja": [
+   "チリ共和国"
+  ],
+  "mt": [
+   "Repubblika taċ-Ċilì",
+   "Ċile",
+   "Ċili"
+  ],
+  "nb": [
+   "Republikken Chile"
+  ],
+  "pl": [
+   "Republika Chile"
+  ],
+  "ru": [
+   "Республика Чили"
+  ],
+  "si": [
+   "චිලි ජනරජය"
+  ],
+  "sk": [
+   "Chile",
+   "Čilská republika"
+  ],
+  "sq": [
+   "Republika e Kilit"
+  ],
+  "sr": [
+   "Република Чиле"
+  ],
+  "sv": [
+   "Republiken Chile"
+  ],
+  "ti": [
+   "ሪፓብሊክ ቺሌ",
+   "ቺለ"
+  ],
+  "tr": [
+   "CHI",
+   "Republica de Chile",
+   "Şili Cumhuriyeti",
+   "🇨🇱"
+  ],
+  "uk": [
+   "Чілі"
+  ],
+  "vi": [
+   "Cộng hòa Chile"
+  ],
+  "zh": [
+   "智利共和国",
+   "智利共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "تشيلي",
+   "تشيلية",
+   "تشيليون"
+  ],
+  "bn": [
+   "চিলীয়"
+  ],
+  "da": [
+   "chilener"
+  ],
+  "de": [
+   "Chilene",
+   "Chilenin"
+  ],
+  "en": [
+   "Chilean"
+  ],
+  "eo": [
+   "ĉiliano"
+  ],
+  "es": [
+   "chilena",
+   "chileno"
+  ],
+  "fr": [
+   "Chilien",
+   "Chilienne"
+  ],
+  "ga": [
+   "Sileach"
+  ],
+  "he": [
+   "צ'יליאני"
+  ],
+  "hu": [
+   "chilei"
+  ],
+  "it": [
+   "cilena",
+   "cilene",
+   "cileni",
+   "cileno"
+  ],
+  "pt": [
+   "chileno"
+  ],
+  "ro": [
+   "chilian",
+   "chiliană",
+   "chilieni"
+  ],
+  "ru": [
+   "чилиец",
+   "чилийка",
+   "чилийцы"
+  ],
+  "uk": [
+   "чилійка",
+   "чилійці",
+   "чилієць"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Santiago de Chile"
+  ],
+  "am": [
+   "ሳንቲያጎ"
+  ],
+  "ar": [
+   "سانتياغو"
+  ],
+  "ay": [
+   "Santiago de Chile"
+  ],
+  "az": [
+   "Santyaqo"
+  ],
+  "be": [
+   "Сант’яга"
+  ],
+  "bg": [
+   "Сантяго де Чиле"
+  ],
+  "bn": [
+   "সান্তিয়াগো"
+  ],
+  "bo": [
+   "སཱན་ཏི་ཡ་གོ"
+  ],
+  "bs": [
+   "Santiago de Chile"
+  ],
+  "ca": [
+   "Santiago de Xile"
+  ],
+  "ckb": [
+   "سانتیاگۆ"
+  ],
+  "cs": [
+   "Santiago de Chile"
+  ],
+  "cy": [
+   "Santiago de Chile"
+  ],
+  "da": [
+   "Santiago de Chile"
+  ],
+  "de": [
+   "Santiago de Chile"
+  ],
+  "el": [
+   "Σαντιάγο"
+  ],
+  "en": [
+   "Santiago"
+  ],
+  "eo": [
+   "Santiago de Ĉilio"
+  ],
+  "es": [
+   "Santiago de Chile"
+  ],
+  "et": [
+   "Santiago"
+  ],
+  "eu": [
+   "Santiago"
+  ],
+  "fa": [
+   "سانتیاگو"
+  ],
+  "fi": [
+   "Santiago de Chile"
+  ],
+  "fj": [
+   "Santiago"
+  ],
+  "fo": [
+   "Santiago"
+  ],
+  "fr": [
+   "Santiago"
+  ],
+  "ga": [
+   "Santiago de Chile"
+  ],
+  "gl": [
+   "Santiago de Chile"
+  ],
+  "gn": [
+   "Santiago de Chile"
+  ],
+  "gu": [
+   "સેન્ટિયાગો"
+  ],
+  "ha": [
+   "Santiago de Chile"
+  ],
+  "he": [
+   "סנטיאגו דה צ'ילה"
+  ],
+  "hi": [
+   "सेण्टियागो"
+  ],
+  "hr": [
+   "Santiago de Chile"
+  ],
+  "ht": [
+   "Santyago"
+  ],
+  "hu": [
+   "Santiago de Chile"
+  ],
+  "hy": [
+   "Սանտյագո"
+  ],
+  "id": [
+   "Santiago de Chile"
+  ],
+  "is": [
+   "Santíagó"
+  ],
+  "it": [
+   "Santiago del Cile"
+  ],
+  "ja": [
+   "サンティアゴ"
+  ],
+  "ka": [
+   "სანტიაგო"
+  ],
+  "kk": [
+   "Сантьяго"
+  ],
+  "kl": [
+   "Santiago"
+  ],
+  "km": [
+   "សាន់ត្យាហ្គោ"
+  ],
+  "kn": [
+   "ಸ್ಯಾಂಟಿಯಾಗೊ"
+  ],
+  "ko": [
+   "산티아고"
+  ],
+  "ku": [
+   "Santiago de Chile"
+  ],
+  "ky": [
+   "Сантьяго"
+  ],
+  "lb": [
+   "Santiago de Chile"
+  ],
+  "lo": [
+   "ຊັນ​ຕິ​ອາ​ໂກ"
+  ],
+  "lt": [
+   "Santjagas"
+  ],
+  "lv": [
+   "Santjago"
+  ],
+  "mg": [
+   "Santiago"
+  ],
+  "mi": [
+   "Santiago"
+  ],
+  "mk": [
+   "Сантјаго"
+  ],
+  "ml": [
+   "സാന്റിയാഗൊ"
+  ],
+  "mn": [
+   "Сантъяго"
+  ],
+  "mr": [
+   "सान्तियागो"
+  ],
+  "ms": [
+   "Santiago"
+  ],
+  "mt": [
+   "Santiago"
+  ],
+  "my": [
+   "ဆန်တီယာဂိုမြို့"
+  ],
+  "nb": [
+   "Santiago de Chile"
+  ],
+  "ne": [
+   "सान्टियागो"
+  ],
+  "nl": [
+   "Santiago"
+  ],
+  "om": [
+   "Santiago"
+  ],
+  "pa": [
+   "ਸਾਂਤਿਆਗੋ"
+  ],
+  "pl": [
+   "Santiago"
+  ],
+  "ps": [
+   "سانتیاګو"
+  ],
+  "pt": [
+   "Santiago"
+  ],
+  "qu": [
+   "Santiago de Chile"
+  ],
+  "rn": [
+   "Santiago de Chile"
+  ],
+  "ro": [
+   "Santiago de Chile"
+  ],
+  "ru": [
+   "Сантьяго"
+  ],
+  "rw": [
+   "Santiago de Chile"
+  ],
+  "sd": [
+   "سانٽياگو"
+  ],
+  "si": [
+   "සන්තියාගෝ"
+  ],
+  "sk": [
+   "Santiago"
+  ],
+  "sl": [
+   "Santiago de Chile"
+  ],
+  "sn": [
+   "Santiago"
+  ],
+  "so": [
+   "Santiyaago"
+  ],
+  "sq": [
+   "Santiago"
+  ],
+  "sr": [
+   "Сантијаго де Чиле"
+  ],
+  "st": [
+   "Santiago de Chile"
+  ],
+  "sv": [
+   "Santiago de Chile"
+  ],
+  "sw": [
+   "Santiago de Chile"
+  ],
+  "ta": [
+   "சான் டியேகோ"
+  ],
+  "te": [
+   "సాంటియాగో"
+  ],
+  "tg": [
+   "Сантяго"
+  ],
+  "th": [
+   "ซันติอาโก"
+  ],
+  "tk": [
+   "Santiýago"
+  ],
+  "tl": [
+   "Santiago, Tsile"
+  ],
+  "tr": [
+   "Santiago"
+  ],
+  "tt": [
+   "Сантьяго"
+  ],
+  "ug": [
+   "Santiyago"
+  ],
+  "uk": [
+   "Сантьяго"
+  ],
+  "ur": [
+   "سینٹیاگو"
+  ],
+  "uz": [
+   "Santiyago"
+  ],
+  "vi": [
+   "Santiago"
+  ],
+  "xh": [
+   "Santiago"
+  ],
+  "yo": [
+   "Santiago"
+  ],
+  "zh": [
+   "圣地亚哥",
+   "聖地牙哥"
+  ],
+  "zu": [
+   "ISantiago"
+  ]
+ },
+ "region": {
+  "ar": [
+   "إقليم آيسن",
+   "إقليم أتاكاما",
+   "إقليم أروكانيا",
+   "إقليم أريكا وبارينكوتا",
+   "إقليم أنتوفاغاستا",
+   "إقليم أوهيغينز",
+   "إقليم بيو بيو",
+   "إقليم تاراباكا",
+   "إقليم سانتياغو متروبوليتان",
+   "إقليم فالبارايسو",
+   "إقليم كوكيمبو",
+   "إقليم لوس ريوس",
+   "إقليم لوس لاغوس",
+   "إقليم ماجلان",
+   "إقليم مولي"
+  ],
+  "az": [
+   "Bio Bio bölgəsi",
+   "Santyaqo Metropolitan bölgəsi"
+  ],
+  "be": [
+   "Айсен",
+   "Араўканія",
+   "Арыка-і-Парынакота",
+   "Вальпараіса",
+   "Какімба",
+   "Лос-Рыяс",
+   "Лібертадор-Хенераль-Бернарда-О’Хігінс",
+   "Магальянес і Чылійская Антарктыка",
+   "Мауле",
+   "Ньюбле",
+   "Рэгіён Атакама",
+   "Тарапака",
+   "вобласць Біа-Біа",
+   "рэгіён Антафагаста",
+   "сталічная вобласць Сант’яга"
+  ],
+  "bg": [
+   "Айсен",
+   "Антофагаста",
+   "Араукания",
+   "Арика и Паринакота",
+   "Атакама",
+   "Биобио",
+   "Валпараисо",
+   "Кокимбо",
+   "Лос Лагос",
+   "Лос Риос",
+   "Магалянес и Чилийска Антарктика",
+   "Мауле",
+   "О'Хигинс",
+   "Сантяго",
+   "Тарапака"
+  ],
+  "bn": [
+   "আটকামা অঞ্চল",
+   "আন্তুফাগাস্তা অঞ্চল",
+   "আয়সেন অঞ্চল",
+   "আরাকানিয়া অঞ্চল",
+   "কুকিম্বু অঞ্চল",
+   "তারাপাকা অঞ্চল",
+   "বালপারাইসো অঞ্চল",
+   "বিওবিও অঞ্চল",
+   "মউলে অঞ্চল",
+   "ম্যাগেলান ও চিলীয় অ্যান্টার্কটিক অঞ্চল",
+   "লস রিওস অঞ্চল",
+   "লস লাগোস অঞ্চল",
+   "লিবের্তাদোর হেনেরাল বের্নার্দো ও'হিগিন্স অঞ্চল",
+   "সান্তিয়াগো মেট্রোপলিটন অঞ্চল"
+  ],
+  "bs": [
+   "Regija Bío-Bío"
+  ],
+  "ca": [
+   "Los Lagos",
+   "Regió Metropolitana de Santiago",
+   "Regió d'Antofagasta",
+   "Regió d'Arica i Parinacota",
+   "Regió d'Atacama",
+   "Regió d'Aysén",
+   "Regió d'O'Higgins",
+   "Regió de Coquimbo",
+   "Regió de Los Ríos",
+   "Regió de Magallanes i de l'Antàrtica Xilena",
+   "Regió de Valparaíso",
+   "Regió de l'Araucania",
+   "Regió de Ñuble",
+   "Regió del Maule",
+   "regió de Tarapacá",
+   "regió del Biobío"
+  ],
+  "cs": [
+   "Antofagasta",
+   "Araukánie",
+   "Aysén",
+   "Bío-Bío",
+   "Coquimbo",
+   "Los Lagos",
+   "Los Ríos",
+   "Magallanes a Chilská Antarktida",
+   "Region Arica y Parinacota",
+   "Region Atacama",
+   "Region Maule",
+   "Region O'Higgins",
+   "Region Tarapacá",
+   "Santiago",
+   "Valparaíso",
+   "Ñuble"
+  ],
+  "cy": [
+   "Bío Bío Region",
+   "Región de Magallanes y de la Antártica Chilena",
+   "Rhanbarth Atacama"
+  ],
+  "da": [
+   "Aisén-regionen",
+   "Antofagasta-regionen",
+   "Araucanía-regionen",
+   "Arica og Parinacota-regionen",
+   "Atacama-regionen",
+   "Biobío-regionen",
+   "Coquimbo-regionen",
+   "Los Lagos-regionen",
+   "Los Ríos-regionen",
+   "Magallanes og Antártica Chilena-regionen",
+   "Maule-regionen",
+   "O'Higgins-regionen",
+   "Santiago Hovedstadsregionen",
+   "Tarapacá-regionen",
+   "Valparaíso-regionen",
+   "Ñuble"
+  ],
+  "de": [
+   "Metropolregion Santiago",
+   "Región de Antofagasta",
+   "Región de Arica y Parinacota",
+   "Región de Atacama",
+   "Región de Aysén",
+   "Región de Coquimbo",
+   "Región de La Araucanía",
+   "Región de Los Lagos",
+   "Región de Los Ríos",
+   "Región de Magallanes y de la Antártica Chilena",
+   "Región de Tarapacá",
+   "Región de Valparaíso",
+   "Región de Ñuble",
+   "Región del Biobío",
+   "Región del Libertador General Bernardo O’Higgins",
+   "Región del Maule"
+  ],
+  "el": [
+   "Αντοφαγκάστα",
+   "Αροκανία",
+   "Ατακάμα",
+   "Αϊσέν",
+   "Βαλπαραΐσο",
+   "Κοκίμπο",
+   "Λος Λάγκος",
+   "Λος Ρίος",
+   "Μόλε",
+   "Ο'Χίγκινς",
+   "Περιοχή Μαγαγιάνες και η Χιλιανή Ανταρκτική",
+   "Περιφέρεια Μπίο Μπίο",
+   "Σαντιάγκο Μετροπόλιταν",
+   "Ταραπακά"
+  ],
+  "en": [
+   "Antofagasta Region",
+   "Araucanía Region",
+   "Arica y Parinacota Region",
+   "Atacama Region",
+   "Aysén Region",
+   "Biobío Region",
+   "Coquimbo Region",
+   "Los Lagos Region",
+   "Los Ríos Region",
+   "Magellan and the Chilean Antarctic Region",
+   "Maule Region",
+   "O'Higgins Region",
+   "Santiago Metropolitan Region",
+   "Tarapacá Region",
+   "Valparaíso Region",
+   "Ñuble Region"
+  ],
+  "eo": [
+   "Aisén del General Carlos Ibáñez del Campo",
+   "Antofagasta",
+   "Araŭkanio",
+   "Arikio kaj Parinakotio",
+   "Biobío",
+   "Kokimbio",
+   "Libertador General Bernardo O'Higgins",
+   "Los Lagos",
+   "Los Ríos",
+   "Magelanoj kaj Ĉilia Antarktio",
+   "Maule",
+   "Regiono Atakamo",
+   "Región Metropolitana",
+   "Región de Ñuble",
+   "Tarapakio",
+   "Valparaiso"
+  ],
+  "es": [
+   "Región Metropolitana de Santiago",
+   "Región de Antofagasta",
+   "Región de Arica y Parinacota",
+   "Región de Atacama",
+   "Región de Aysén del General Carlos Ibáñez del Campo",
+   "Región de Coquimbo",
+   "Región de La Araucanía",
+   "Región de Los Lagos",
+   "Región de Los Ríos",
+   "Región de Magallanes y de la Antártica Chilena",
+   "Región de O'Higgins",
+   "Región de Tarapacá",
+   "Región de Valparaíso",
+   "Región de Ñuble",
+   "Región del Biobío",
+   "Región del Maule"
+  ],
+  "et": [
+   "Antofagasta piirkond",
+   "Arica y Parinacota",
+   "Bío-Bío piirkond",
+   "Santiago piirkond",
+   "Tarapacá piirkond"
+  ],
+  "eu": [
+   "Aisén eskualdea",
+   "Antofagasta eskualdea",
+   "Araucanía eskualdea",
+   "Arica eta Parinacota eskualdea",
+   "Atacama eskualdea",
+   "Biobío eskualdea",
+   "Coquimbo eskualdea",
+   "Los Lagos eskualdea",
+   "Los Ríos eskualdea",
+   "Magallanes y la Antártica Chilena eskualdea",
+   "Maule eskualdea",
+   "O'Higgins eskualdea",
+   "Santiagoko metropolitar eskualdea",
+   "Tarapacá eskualdea",
+   "Valparaíso eskualdea",
+   "Ñuble eskualdea"
+  ],
+  "fa": [
+   "بیوبیو",
+   "منطقه آتاکاما",
+   "منطقه آرائوکانیا",
+   "منطقه آریکا و پاریناکوتا",
+   "منطقه آنتوفاگاستا",
+   "منطقه آیسین",
+   "منطقه ا هیگینز",
+   "منطقه تاراپاکا",
+   "منطقه شهری سانتیاگو",
+   "منطقه لوس ریوس",
+   "منطقه لوس لاگوس",
+   "منطقه مائوله",
+   "منطقه ماژلان و قطب جنوب شیلی",
+   "منطقه نوبله",
+   "منطقه والپارایزو",
+   "منطقه کوکیمبو"
+  ],
+  "fi": [
+   "Aisén del General Carlos Ibáñez del Campo",
+   "Antofagastan alue",
+   "Araucanía",
+   "Arica-Parinacota",
+   "Atacaman alue",
+   "Biobíon alue",
+   "Coquimbo",
+   "Libertador General Bernardo O'Higginsin maakunta",
+   "Los Lagosin maakunta",
+   "Los Ríos",
+   "Magallanes y la Antártica Chilenan alue",
+   "Maule",
+   "Santiago Metropolitan maakunta",
+   "Tarapacá",
+   "Valparaíson alue"
+  ],
+  "fr": [
+   "Aisén",
+   "Araucanie",
+   "Arica et Parinacota",
+   "Atacama",
+   "Biobío",
+   "Coquimbo",
+   "Magallanes et l'Antarctique chilien",
+   "Maule",
+   "O'Higgins",
+   "Région des Fleuves",
+   "Santiago",
+   "Tarapacá",
+   "Valparaíso",
+   "région d'Antofagasta",
+   "région des Lacs",
+   "Ñuble"
+  ],
+  "ga": [
+   "Réigiún Los Lagos"
+  ],
+  "gl": [
+   "Rexión Metropolitana de Santiago",
+   "Rexión de Aisén",
+   "Rexión de Antofagasta",
+   "Rexión de Araucanía",
+   "Rexión de Arica e Parinacota",
+   "Rexión de Atacama",
+   "Rexión de Biobío",
+   "Rexión de Coquimbo",
+   "Rexión de Los Lagos",
+   "Rexión de Los Ríos",
+   "Rexión de Magallanes e da Antártica Chilena",
+   "Rexión de Maule",
+   "Rexión de O'Higgins",
+   "Rexión de Tarapacá",
+   "Rexión de Valparaíso",
+   "Rexión de Ñuble"
+  ],
+  "gu": [
+   "અટાકામા પ્રદેશ",
+   "અરાઉકેનિયા પ્રદેશ",
+   "આશેન પ્રદેશ",
+   "એન્ટોફગાસ્ટા પ્રદેશ",
+   "કોકુમ્બો પ્રદેશ",
+   "તારાપકા પ્રદેશ",
+   "મિન્સ્ક",
+   "મેગાલેન્સ ય લા એન્ટાર્ટિકા ચિલેના પ્રદેશ",
+   "મૌલ પ્રદેશ",
+   "રીજન મેટ્રોપોલિટન",
+   "લિબર્ટાડોર જનરલ , બર્નાર્ડો ઓ'હિગિન્સ પ્રદેશ",
+   "લોસ રિયોસ પ્રદેશ",
+   "લોસ લાગોસ પ્રાંત",
+   "વાલ્પરાઇઝો પ્રદેશ"
+  ],
+  "ha": [
+   "Biobío Region",
+   "Los waniyanki ne Birni Lagos"
+  ],
+  "he": [
+   "או'היגינס",
+   "אייסן",
+   "אנטופגסטה",
+   "אראוקניה",
+   "אריקה ופרינאקוטה",
+   "ביוביו",
+   "ולפראיסו",
+   "טרפקה",
+   "לוס לאגוס",
+   "לוס ריוס",
+   "מאולה",
+   "מגאיאנס ואנטארקטיקה צ'ילנה",
+   "מחוז אטקמה",
+   "מטרופולין סנטיאגו",
+   "ניובלה",
+   "קוקימבו"
+  ],
+  "hi": [
+   "अंतोफ़ागास्ता क्षेत्र",
+   "अरिका और पारिनाकोता क्षेत्र",
+   "आताकामा क्षेत्र",
+   "आयसेन क्षेत्र",
+   "आराउकानिया क्षेत्र",
+   "ओ'हिगिंस क्षेत्र",
+   "कोकिम्बो क्षेत्र",
+   "तारापाका क्षेत्र",
+   "न्युब्ले क्षेत्र",
+   "बालपाराइसो क्षेत्र",
+   "बियोबिओ क्षेत्र",
+   "माउले क्षेत्र",
+   "मागायानेस क्षेत्र",
+   "लोस रिओस क्षेत्र",
+   "लोस लागोस क्षेत्र",
+   "सेंटियागो महानगरीय क्षेत्र"
+  ],
+  "hr": [
+   "I. regija Tarapacá",
+   "II . regija Antofagasta",
+   "III. regija Atacama",
+   "IV. regija Coquimbo",
+   "IX. regija Araucanía",
+   "Metropolitanska regija Santiaga",
+   "V. regija Valparaíso",
+   "VI. regija Libertador General Bernardo O'Higgins",
+   "VII. regija Maule",
+   "VIII. regija Biobío",
+   "X. regija Los Lagos",
+   "XI. regija Aisén del General Carlos Ibáñez del Campo",
+   "XII. regija Magallanes y de la Antártica Chilena",
+   "XIV. regija Los Ríos",
+   "XV. regija Arica i Parinacota"
+  ],
+  "hu": [
+   "Araucanía régió",
+   "Aysén régió",
+   "Biobío régió",
+   "Los Lagos régió",
+   "Los Ríos régió",
+   "Maule régió",
+   "Valparaíso régió"
+  ],
+  "hy": [
+   "Այսեն",
+   "Անտոֆագաստա",
+   "Ատակամա",
+   "Արիկա և Պարինակոտա",
+   "Արուկանիա",
+   "Բիոբիո",
+   "Լոս Լագոս",
+   "Լոս Ռիոս",
+   "Կոկիմբո",
+   "Մագալանես և Չիլիական Անտարկտիկա",
+   "Մաուլե",
+   "Նյուբլե",
+   "Սանտյագոյի մայրաքաղաքային տարածաշրջան",
+   "Վալպարաիսո",
+   "Տարապակա",
+   "Օ'Հիգինս"
+  ],
+  "id": [
+   "Region Aisén",
+   "Region Arica y Parinacota",
+   "Region Los Ríos",
+   "Region Magallanes y la Antártica",
+   "Region Ñuble",
+   "Wilayah Antofagasta",
+   "Wilayah Araucanía",
+   "Wilayah Atacama",
+   "Wilayah Bío Bío",
+   "Wilayah Coquimbo",
+   "Wilayah Libertador General Bernardo O'Higgins",
+   "Wilayah Los Lagos",
+   "Wilayah Maule",
+   "Wilayah Metropolitan Santiago",
+   "Wilayah Tarapacá",
+   "Wilayah Valparaíso"
+  ],
+  "is": [
+   "Antofagasta-hérað",
+   "Araucanía-fylki",
+   "Arica y Parinacota",
+   "Atacama-hérað",
+   "Aysén-hérað",
+   "Biobío-fylki",
+   "Coquimbo-hérað",
+   "Los Lagos-fylki",
+   "Los Ríos-fylki",
+   "Magallanes-hérað",
+   "Maule-hérað",
+   "O'Higgins-hérað",
+   "Stórborgarhérað Santíagó",
+   "Tarapacá-hérað",
+   "Valparaíso-hérað",
+   "Ñuble-hérað"
+  ],
+  "it": [
+   "Regione di Ñuble",
+   "regione Metropolitana di Santiago",
+   "regione del Bío Bío",
+   "regione del Libertador General Bernardo O'Higgins",
+   "regione del Maule",
+   "regione dell'Araucanía",
+   "regione di Antofagasta",
+   "regione di Arica e Parinacota",
+   "regione di Atacama",
+   "regione di Aysén",
+   "regione di Coquimbo",
+   "regione di Los Lagos",
+   "regione di Los Ríos",
+   "regione di Magellano e dell'Antartide Cilena",
+   "regione di Tarapacá",
+   "regione di Valparaíso"
+  ],
+  "ja": [
+   "アイセン・デル・ヘネラル・カルロス・イバニェス・デル・カンポ州",
+   "アタカマ州",
+   "アリカ・イ・パリナコータ州",
+   "アントファガスタ州",
+   "コキンボ州",
+   "タラパカ州",
+   "ニュブレ州",
+   "バルパライソ州",
+   "ビオビオ州",
+   "マウレ州",
+   "マガジャネス・イ・デ・ラ・アンタルティカ・チレーナ州",
+   "ラ・アラウカニア州",
+   "リベルタドール・ベルナルド・オイギンス州",
+   "ロス・ラゴス州",
+   "ロス・リオス州",
+   "首都州"
+  ],
+  "ka": [
+   "აისენი",
+   "ანტოფაგასტა",
+   "არაუკანია",
+   "არიკა და პარინაკოტა",
+   "ატაკამა",
+   "ბიო-ბიო",
+   "ვალპარაისო",
+   "კოკიმბო",
+   "ლოს-ლაგოსი",
+   "ლოს-რიოსი",
+   "მაგალიანესი და ჩილეს ანტარქტიკა",
+   "მაულე",
+   "ო'ჰიგინსი",
+   "სანტიაგო",
+   "ტარაპაკა"
+  ],
+  "kn": [
+   "ಅಟ್ಕಾಮಾ ಪ್ರದೇಶ",
+   "ಅರಕುನಿಯಾ ಪ್ರದೇಶ",
+   "ಆಂಟೊಫಾಗಸ್ಟಾ ಪ್ರದೇಶ",
+   "ಐಸೆನ್ ಪ್ರದೇಶ",
+   "ಕೊಕ್ವಿಬೋ ಪ್ರದೇಶ",
+   "ತರಾಪಾಕಾ ಪ್ರದೇಶ",
+   "ಮಗಾಲೆನ್ಸ್ ವೈ ಲಾ ಅಂಟಾರ್ಟಿಕಾ ಚಿಲೆನಾ ಪ್ರದೇಶ",
+   "ಮಾಲೆ ಪ್ರದೇಶ",
+   "ರೆಜಿಯಾನ್ ಮಹಾನಗರ",
+   "ಲಾಸ್ ರಿಯೋಸ್ ಪ್ರದೇಶ",
+   "ಲಾಸ್ ಲಾಗೋಸ್ ಪ್ರದೇಶ",
+   "ಲಿಬರ್ಟಡರ್ ಜನರಲ್ ಬೆರ್ನಾರ್ಡೊ ಓ ಹಿಗ್ಗಿನ್ಸ್ ಪ್ರದೇಶ",
+   "ವಾಲ್ಪರೈಸೊ ಪ್ರದೇಶ",
+   "ಸ್ಯಾಂಟಿಯಾಗೊ ಮಹಾನಗರ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "로스라고스주",
+   "로스리오스주",
+   "리베르타도르헤네랄베르나르도오이긴스주",
+   "마가야네스 이 안타르티카칠레나 주",
+   "마울레주",
+   "발파라이소주",
+   "비오비오주",
+   "산티아고 수도주",
+   "아라우카니아주",
+   "아리카이파리나코타주",
+   "아이센델헤네랄카를로스이바녜스델캄포주",
+   "아타카마주",
+   "안토파가스타주",
+   "코킴보주",
+   "타라파카주"
+  ],
+  "lb": [
+   "Atacama"
+  ],
+  "lt": [
+   "Aiseno regionas",
+   "Antofagastos regionas",
+   "Araukanijos regionas",
+   "Arikos ir Parinakotos regionas",
+   "Atakamos regionas",
+   "Bio Bijaus regionas",
+   "Išvaduotojo Generolo Bernardo O'Higinso regionas",
+   "Kokimbo regionas",
+   "Los Lagoso regionas",
+   "Los Rioso regionas",
+   "Magelano ir Čilės Antarktidos regionas",
+   "Maulės regionas",
+   "Njublės regionas",
+   "Santjago metropolinis regionas",
+   "Tarapakos regionas",
+   "Valparaiso regionas"
+  ],
+  "lv": [
+   "Aisenas reģions",
+   "Antofagastas reģions",
+   "Araukānijas reģions",
+   "Arika un Parinakota",
+   "Atakamas reģions",
+   "Biobio reģions",
+   "Kokimbo reģions",
+   "Loslagosas reģions",
+   "Losroisas reģions",
+   "Magaljanesas un Čīles Antarktikas reģions",
+   "Maules reģions",
+   "Njuvles reģions",
+   "Ohiginsa reģions",
+   "Santjago Metropoles reģions",
+   "Tarapakas reģions",
+   "Valparaiso reģions"
+  ],
+  "mk": [
+   "Антофагаста",
+   "Биобио",
+   "Кокимбо",
+   "Магаљанес",
+   "Тарапака"
+  ],
+  "ml": [
+   "റെജിയോൺ ഡെ മഗല്യാൻസ് ഡെല യെ അന്റാർട്ടിക്ക ചിലെന"
+  ],
+  "mr": [
+   "अँटोफागस्ता प्रदेश",
+   "अटाकामा प्रदेश",
+   "अयान प्रदेश",
+   "अराक्रानिया प्रदेश",
+   "कोक्मिलो प्रदेश",
+   "तारापाका प्रदेश",
+   "मागालान्स या ला अंटार्क्टिका चिलेना प्रदेश",
+   "मौल प्रदेश",
+   "रीजन मेट्रोपॉलिटन",
+   "लिबर्टाडोडर जनरल बर्नार्डो ओ'हिग्गीन्स प्रदेश",
+   "लॉस रियोस प्रदेश",
+   "लॉस लागोस प्रदेश",
+   "वालपराइसो प्रदेश",
+   "सांतियागो महानगरीय प्रदेश"
+  ],
+  "ms": [
+   "Antofagasta Region",
+   "Araucania Region",
+   "Atacama Region",
+   "Aysen Region",
+   "Coquimbo Region",
+   "Daerah Magallanes y la Antartica Chilena",
+   "Libertador General Bernardo O'Higgins Region",
+   "Los Lagos Region",
+   "Los Rios Region",
+   "Maule Region",
+   "Region metropolitana",
+   "Santiago Metropolitan Region",
+   "Tarapaca Region",
+   "Valparaiso Region"
+  ],
+  "mt": [
+   "Reġjun ta' O'Higgins",
+   "Reġjun ta' Valparaíso"
+  ],
+  "nb": [
+   "Antofagasta",
+   "Araucanía",
+   "Arica y Parinacota",
+   "Atacama",
+   "Aysén",
+   "Biobío",
+   "Coquimbo",
+   "Los Lagos",
+   "Los Ríos",
+   "Magallanes y de la Antártica Chilena",
+   "Maule",
+   "O'Higgins",
+   "Santiago Metropolitana",
+   "Tarapacá",
+   "Valparaíso",
+   "Ñuble"
+  ],
+  "nl": [
+   "Antofagasta",
+   "Araucanía",
+   "Arica y Parinacota",
+   "Atacama",
+   "Aysén del General Carlos Ibáñez del Campo",
+   "Biobío",
+   "Coquimbo",
+   "Libertador General Bernardo O'Higgins",
+   "Los Lagos",
+   "Los Ríos",
+   "Magallanes y la Antártica Chilena",
+   "Maule",
+   "Región Metropolitana de Santiago",
+   "Tarapacá",
+   "Valparaíso",
+   "Ñuble"
+  ],
+  "pl": [
+   "Aisén",
+   "Antofagasta",
+   "Araukania",
+   "Arica y Parinacota",
+   "Atakama",
+   "Biobío",
+   "Coquimbo",
+   "Los Lagos",
+   "Los Ríos",
+   "Magallanes",
+   "Maule",
+   "O’Higgins",
+   "Region Metropolitalny",
+   "Tarapacá",
+   "Valparaíso",
+   "Ñuble"
+  ],
+  "pt": [
+   "Aisén",
+   "Araucanía",
+   "Arica e Parinacota",
+   "Atacama",
+   "Bío-Bío",
+   "Los Rios",
+   "Magalhães e Antártica Chilena",
+   "Maule",
+   "O'Higgins",
+   "Região Metropolitana de Santiago",
+   "Região da Araucanía",
+   "Região de Antofagasta",
+   "Região de Arica e Parinacota",
+   "Região de Atacama",
+   "Região de Bío-Bío",
+   "Região de Coquimbo",
+   "Região de Los Lagos",
+   "Região de Los Rios",
+   "Região de Maule",
+   "Região de O'Higgins",
+   "Região de Tarapacá",
+   "Região de Valparaíso",
+   "Ñuble"
+  ],
+  "qu": [
+   "Aisén suyu",
+   "Antofagasta suyu",
+   "Arawkaniya suyu",
+   "Arika Parinaqutapas suyu",
+   "Atakama suyu",
+   "Biyubiyu suyu",
+   "Kukimpu suyu",
+   "Magallanes Antartika suyu",
+   "Mawlli suyu",
+   "Mayukuna suyu",
+   "O'Higgins suyu",
+   "Quchakuna suyu",
+   "Santiago suyu",
+   "Tarapaka suyu",
+   "Valparaíso suyu",
+   "Ñuwli suyu"
+  ],
+  "ro": [
+   "regiunea Antofagasta",
+   "regiunea Arica și Parinacota",
+   "regiunea Atacama",
+   "regiunea Aysén",
+   "regiunea Biobío",
+   "regiunea Coquimbo",
+   "regiunea La Araucanía",
+   "regiunea Libertador General Bernardo O'Higgins",
+   "regiunea Los Lagos",
+   "regiunea Los Ríos",
+   "regiunea Magallanes și Antartica Chileană",
+   "regiunea Maule",
+   "regiunea Santiago Metropolitan",
+   "regiunea Tarapacá",
+   "regiunea Valparaíso",
+   "regiunea Ñuble"
+  ],
+  "ru": [
+   "Айсен",
+   "Антофагаста",
+   "Араукания",
+   "Арика-и-Паринакота",
+   "Атакама",
+   "Био-Био",
+   "Вальпараисо",
+   "Кокимбо",
+   "Лос-Лагос",
+   "Лос-Риос",
+   "Магальянес и Чилийская Антарктика",
+   "Мауле",
+   "Ньюбле",
+   "О’Хиггинс",
+   "Сантьяго",
+   "Тарапака"
+  ],
+  "si": [
+   "අන්ටෝෆගස්ටා කලාපය",
+   "අයිසෙන් කලාපය",
+   "අරෞ කානියා කලාපය",
+   "ඇටකාමා කලාපය",
+   "කොකිම්බෝ කලාපය",
+   "ටරපකා කලාපය",
+   "මගලනෙස් වයි ලා ඇන්ටාක්ටිකා චිලේනා කලාපය",
+   "මෙට්‍රොපොලිටනා කලාපය",
+   "මෞලේ කලාපය",
+   "ලිබර්ටෙදෝර් ජෙනරල් බර්නාඩෝ ඔ හිගින්ස් කලාපය",
+   "ලොස් රියෝස් පළාත",
+   "ලොස් ලාගොස් කලාපය",
+   "වල්පරයිසෝ කලාපය",
+   "සන්තියාගෝ මෙට්‍රොපොලිටන් දෙපාර්තමේන්තුව"
+  ],
+  "sk": [
+   "Antofagasta",
+   "Araucanía",
+   "Arica y Parinacota",
+   "Atacama",
+   "Aysén",
+   "Biobío",
+   "Coquimbo",
+   "Libertador General Bernardo O'Higgins",
+   "Los Lagos",
+   "Los Ríos",
+   "Magallanes y de la Antártica Chilena",
+   "Maule",
+   "Tarapacá",
+   "Valparaíso",
+   "metropolitný región Santiago"
+  ],
+  "sl": [
+   "Maule",
+   "O'Higgins",
+   "Región Metropolitana de Santiago",
+   "Región de Antofagasta",
+   "Región de Atacama",
+   "Región de Aysén",
+   "Región de Coquimbo",
+   "Región de La Araucanía",
+   "Región de Los Ríos",
+   "Región de Magallanes y de la Antártica Chilena",
+   "Región de Tarapacá",
+   "Región de Valparaíso",
+   "Región de Ñuble",
+   "Región del Biobío",
+   "regija Los Lagos"
+  ],
+  "sr": [
+   "Регион Антофагаста",
+   "Регион Биобио",
+   "Тарапака"
+  ],
+  "sv": [
+   "Atacama",
+   "Región Metropolitana de Santiago",
+   "Región de Aisén",
+   "Región de Antofagasta",
+   "Región de Arica y Parinacota",
+   "Región de Coquimbo",
+   "Región de Los Lagos",
+   "Región de Los Ríos",
+   "Región de Magallanes y de la Antártica Chilena",
+   "Región de O'Higgins",
+   "Región de Tarapacá",
+   "Región de Valparaíso",
+   "Región de la Araucanía",
+   "Región del BioBío",
+   "Región del Maule",
+   "Ñuble"
+  ],
+  "sw": [
+   "Mkoa wa Araucanía",
+   "Mkoa wa Arica na Parinacota",
+   "Mkoa wa Atacama",
+   "Mkoa wa Los Lagos",
+   "Mkoa wa Los Ríos",
+   "Mkoa wa Magallanes na Antaktiki ya Chile",
+   "Mkoa wa Maule",
+   "Mkoa wa O'Higgins",
+   "Mkoa wa Tarapacá"
+  ],
+  "ta": [
+   "அடக்கமா பகுதி",
+   "அன்டோபிஹஸ்தா பகுதி",
+   "அர்துகானியா பகுதி",
+   "ஐஸேண் பகுதி",
+   "கோகுய்ம்பொ பகுதி",
+   "சாண்டியாகோ மெட்ரோபொலிட்டன் ரீஜியன்",
+   "ட்ராபிக்கா பகுதி",
+   "பகுதி மெட்ரோபோலிதானா",
+   "மகாலனேஸி லா அண்டார்டிகா சீலேனா பகுதி",
+   "மௌலி பகுதி",
+   "லாஸ் ரீவ்ஸ் பகுதி",
+   "லாஸ் லாகோஸ் பகுதி",
+   "லிபெர்ட்டொர் ஜெனரல் பெர்னார்டோ ஓ 'ஹிக்கின்ஸ் பகுதி",
+   "வால்பரைஸோ பகுதி"
+  ],
+  "te": [
+   "అటాకామా ప్రాంతం",
+   "ఆంటోఫాగస్తా ప్రాంతం",
+   "ఆయెసెన్ ప్రాంతం",
+   "ఆరాకేనియా ప్రాంతం",
+   "కాక్వింబో ప్రాంతం",
+   "టారాపాకా ప్రాంతం",
+   "మగాలేనస్ యా లా అంటార్కిటికా ప్రాంతం",
+   "మాలె ప్రాంతం",
+   "రీజియన్ మెట్రోపాలిటానా",
+   "లాస్ రియోస్ ప్రాంతం",
+   "లాస్ లాగోస్ ప్రాంతం",
+   "లిబర్టేడర్ జనరల్ బెర్నార్డో ఓ'హిగిన్స్ ప్రాంతం",
+   "వాల్పరాయిసో ప్రాంతం",
+   "సాంటియాగో మెట్రోపాలిటన్ ప్రాంతం"
+  ],
+  "tg": [
+   "Минтақаи Кокимбо"
+  ],
+  "th": [
+   "ซันติอาโก",
+   "ทาราปาคา",
+   "อาตากามา",
+   "เมาเล",
+   "เมืองอันโตฟากัสตา",
+   "แคว้นญูเบล",
+   "แคว้นบัลปาราอิโซ",
+   "แคว้นบีโอบีโอ",
+   "แคว้นมากายาเนส",
+   "แคว้นลอส ริออส",
+   "แคว้นลาอาเรากานิอา",
+   "แคว้นอาริกาและปารินาโกตา",
+   "แคว้นโกกิมโบ",
+   "แคว้นโลสลาโกส",
+   "โอ ฮิกกินส์",
+   "ไอเซน"
+  ],
+  "tr": [
+   "Antofagasta bölgesi",
+   "Araucanía bölgesi",
+   "Arica ve Parinacota bölgesi",
+   "Atacama bölgesi",
+   "Aysen bölgesi",
+   "Bío-Bío bölgesi",
+   "Coquimbo bölgesi",
+   "Los Lagos bölgesi",
+   "Los Ríos bölgesi",
+   "Magallanes y la Antártica Chilena bölgesi",
+   "Maule bölgesi",
+   "O'Higgins bölgesi",
+   "Santiago Metropolitan bölgesi",
+   "Tarapacá bölgesi",
+   "Valparaíso bölgesi",
+   "Ñuble"
+  ],
+  "tt": [
+   "Био-Био (өлкә, Чили)",
+   "Магальянес һәм Чили Антарктикасы"
+  ],
+  "uk": [
+   "Айсен",
+   "Антофагаста",
+   "Арауканія",
+   "Арика-і-Паринакота",
+   "Атакама",
+   "Біобіо",
+   "Вальпараїсо",
+   "Кокімбо",
+   "Лос-Лагос",
+   "Лос-Ріос",
+   "Магальянес і Чилійська Антарктика",
+   "Мауле",
+   "Ньюбле",
+   "О'Хіггінс",
+   "Столичний регіон Сантьяго",
+   "Тарапака"
+  ],
+  "ur": [
+   "آریکا و پاریناکوتا علاقہ",
+   "اتاکاما ریجن",
+   "اراوکانیا ریجن",
+   "انتوفاجاستا ریجن",
+   "ایسین ریجن",
+   "تاراپاکا ریجن",
+   "ریجن میتروپولیتانا",
+   "سینٹیاگو میٹروپولیٹن علاقہ",
+   "لوس ریوس علاقہ",
+   "لوس لاگوس علاقہ",
+   "لیبیرتادور جینرل بیرناردو و ’ حیججینس ریجن",
+   "ماولے علاقہ",
+   "ماگایانس و لا انتارتیکا چلی علاقہ",
+   "نیوبلے علاقہ",
+   "والپارایسو علاقہ",
+   "کوکیمبو علاقہ"
+  ],
+  "uz": [
+   "Tarapacá viloyati"
+  ],
+  "vi": [
+   "Arica và Parinacota",
+   "Khu vực Antofagasta",
+   "Khu vực Araucanía",
+   "Khu vực Atacama",
+   "Khu vực Aysén",
+   "Khu vực Coquimbo",
+   "Khu vực Libertador General Bernardo O'Higgins",
+   "Khu vực Los Lagos",
+   "Khu vực Los Ríos",
+   "Khu vực Maule",
+   "Khu vực Tarapacá",
+   "Khu vực Valparaíso",
+   "Khu Đô thị Santiago",
+   "Magellan và Địa Cực Chile",
+   "Vùng Bío Bío",
+   "Ñuble"
+  ],
+  "zh": [
+   "伊瓦涅斯将军艾森大区",
+   "圣地亚哥首都大区",
+   "塔拉帕卡大区",
+   "奥伊金斯将军解放者大区",
+   "安托法加斯塔大区",
+   "安托法加斯塔大區",
+   "比奥比奥大区",
+   "河大区",
+   "湖大区",
+   "瓦尔帕莱索大区",
+   "瓦爾帕萊索大區",
+   "科金博大区",
+   "科金博大區",
+   "紐夫萊大區",
+   "纽夫莱大区",
+   "阿劳卡尼亚大区",
+   "阿塔卡马大区",
+   "阿里卡和帕里纳科塔大区",
+   "马乌莱大区",
+   "麦哲伦-智利南极大区"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Coronel",
+   "Hualpén",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana"
+  ],
+  "am": [
+   "ሳንቲያጎ",
+   "ቫልፓራይሶ",
+   "ኢኪከ",
+   "ኣንቶፋጋስታ",
+   "ኮንሴፕሲዮን",
+   "ፑንታ አሬናስ"
+  ],
+  "ar": [
+   "أريكا",
+   "أنتوفاغاستا",
+   "أوسورنو",
+   "إيكويكو",
+   "بونتا أريناس",
+   "بويرتو مونت",
+   "بوين",
+   "بوينتي آلتو",
+   "تالكا",
+   "تشيلان",
+   "تيموكو",
+   "رانكاغوا",
+   "سان بيدرو دي لا باز",
+   "سانتياغو",
+   "شيغوانتي",
+   "فالبارايسو",
+   "فالديفيا",
+   "فيلا آليمانا",
+   "فينيا ديل مار",
+   "كوبيابو",
+   "كورونل",
+   "كوريكو",
+   "كوكيمبو",
+   "كولينا",
+   "كونسبسيون",
+   "لا سيرينا",
+   "لوس أنخليس",
+   "هوالبين",
+   "هويتشورابا"
+  ],
+  "ay": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Coquimbo",
+   "Coronel",
+   "Hualpén",
+   "Iquique",
+   "Los Ángeles",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rankawa",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talka",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "az": [
+   "Antofagasta",
+   "Arika",
+   "Chillán",
+   "Coquimbo",
+   "Hualpen",
+   "Konsepsion",
+   "Kopiapo",
+   "Koronel",
+   "Los Anceles",
+   "Osorno",
+   "Puerto-Mont",
+   "Punta-Arenas",
+   "Rancagua",
+   "San-Pedro-de-la-Pas",
+   "Santyaqo",
+   "Talka",
+   "Temuko",
+   "Ueçuraba",
+   "Valdivia",
+   "Valparaiso",
+   "Vilya-Alemana",
+   "Vinya-del-Mar",
+   "Çiquayante"
+  ],
+  "be": [
+   "Ікіке",
+   "Антафагаста",
+   "Арыка",
+   "Буін",
+   "Вальдывія",
+   "Вальпараіса",
+   "Вінья-дэль-Мар",
+   "Какімба",
+   "Кансепсьён",
+   "Ла-Серэна",
+   "Лос-Анхелес",
+   "Пунта-Арэнас",
+   "Пуэнтэ-Альта",
+   "Пуэрта-Монт",
+   "Ранкагуа",
+   "Сант’яга",
+   "Талька",
+   "Тэмука",
+   "Уальпен"
+  ],
+  "bg": [
+   "Антофагаста",
+   "Арика",
+   "Валдивия",
+   "Валпараисо",
+   "Виня дел Мар",
+   "Икике",
+   "Кокимбо",
+   "Консепсион",
+   "Копиапо",
+   "Коронел",
+   "Курико",
+   "Ла Серена",
+   "Лос Анхелес",
+   "Осорно",
+   "Пуенте Алто",
+   "Пуерто Монт",
+   "Пунта Аренас",
+   "Ранкагуа",
+   "Сан Педро де ла Пас",
+   "Сантяго де Чиле",
+   "Талка",
+   "Темуко",
+   "Хуечураба",
+   "Чилан"
+  ],
+  "bn": [
+   "অসর্ণো",
+   "আন্তোফাগাস্তা",
+   "আরিকা",
+   "ইকুইক",
+   "কনসেপসিওন",
+   "কপিয়াপো",
+   "করোনেল",
+   "কুকুইম্বু",
+   "কুরিকো",
+   "কোলিনা",
+   "চিলান",
+   "টেমোকো",
+   "ট্যালকা",
+   "পুয়েন্টে অল্টো",
+   "পুয়ের্তো মন্ট",
+   "পোন্টা আরেনাস",
+   "ভালদিভিয়া",
+   "ভালপারাইসো",
+   "ভিনা ডেল মার",
+   "ভিলা এলেমানা",
+   "ভিলা লস এঞ্জেলেস",
+   "রাঙ্কাগুয়া",
+   "লা সেরেনা",
+   "সান্তিয়াগো"
+  ],
+  "bo": [
+   "བལྤ་རཨིསོ",
+   "སཱན་ཏི་ཡ་གོ",
+   "ཨན་ཏོ་ཕ་ག་སི་ཏ",
+   "ཨི་ཀི་ཀེ"
+  ],
+  "bs": [
+   "Antofagasta",
+   "Concepción",
+   "Iquique",
+   "Puerto Montt",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Temuco",
+   "Valparaíso"
+  ],
+  "ca": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Xile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar",
+   "Xiguayante"
+  ],
+  "ckb": [
+   "ئانتۆفاگاستا",
+   "ئیکیکێ",
+   "ئەریکا",
+   "سانتیاگۆ",
+   "ڤالپارایسۆ"
+  ],
+  "cs": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "cy": [
+   "Antofagasta",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Iquique",
+   "La Serena",
+   "Osorno",
+   "Punta Arenas",
+   "Rancagua",
+   "Santiago de Chile",
+   "Talca",
+   "Valdivia",
+   "Valparaíso",
+   "Viña del Mar"
+  ],
+  "da": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "de": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "dv": [
+   "ވަލޕަރައިސޮ"
+  ],
+  "dz": [
+   "བལྤ་རཨིསོ"
+  ],
+  "el": [
+   "Αντοφαγάστα",
+   "Αρίκα",
+   "Βίλλα Αλεμάνα",
+   "Βίνια δελ Μαρ",
+   "Βαλδίβια",
+   "Βαλπαραΐσο",
+   "Ικίκε",
+   "Κοκίμπο",
+   "Κολίνα",
+   "Κονσεπσιόν",
+   "Κοπιαπό",
+   "Κορονέλ",
+   "Κουρίκο",
+   "Λα Σερένα",
+   "Λος Άντζελες",
+   "Οσόρνο",
+   "Πουέντε Άλτο",
+   "Πουέρτο Μοντ",
+   "Πούντα Αρένας",
+   "Ρανκάουα",
+   "Σαντιάγο",
+   "Τάλκα",
+   "Τεμούκο",
+   "Τσιγιάν"
+  ],
+  "en": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "eo": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Copiapó",
+   "Coquimbo",
+   "Curicó",
+   "Iquique",
+   "Koncepciono",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Ĉilio",
+   "Talkao",
+   "Temuco",
+   "Valdivia",
+   "Valparaiso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "es": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "et": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coronel",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "eu": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "fa": [
+   "آریکا",
+   "آنتوفاگاستا",
+   "اوسورنو",
+   "ایکویک",
+   "بالدیبیا",
+   "بوئین",
+   "تالکا",
+   "تموکو",
+   "رانکاگوا",
+   "سانتیاگو",
+   "سن پدرو دلاپاز",
+   "شیلان",
+   "شیگوانتی",
+   "لاسرنا",
+   "لوس آنخلس",
+   "والپارایزو",
+   "ووآلپن",
+   "ویا آلمانا",
+   "وینیا دل مار",
+   "پرتو مونت",
+   "پنیافلور",
+   "پونتا آرناس",
+   "پونته آلتو",
+   "کنسپسیون",
+   "کورونل",
+   "کوریکو",
+   "کولینا",
+   "کوپیاپو",
+   "کوکیمبو"
+  ],
+  "fi": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "fj": [
+   "Concepción",
+   "Santiago",
+   "Temuco",
+   "Valparaíso"
+  ],
+  "fo": [
+   "Concepción",
+   "Santiago",
+   "Valparaíso"
+  ],
+  "fr": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Viña del Mar",
+   "villa Alemana"
+  ],
+  "ga": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Curicó",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "gl": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "gn": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Coronel",
+   "Hualpén",
+   "Los Ángeles",
+   "Puerto Montt",
+   "Punta Arenas",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valparaiso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "gu": [
+   "ઇકિકે",
+   "એન્ટોફગાસ્ટા",
+   "એરિકા",
+   "ઓસર્નો",
+   "કોકીમ્બો",
+   "કોન્સેપ્સિઓન",
+   "કોપિયાપો",
+   "કોરોનલ",
+   "કોલિના",
+   "ક્યુરીકો",
+   "ચિલાન",
+   "ટાલ્કા",
+   "ટેમુકો",
+   "પુએન્ટ અલ્ટો",
+   "પુન્ટા એરેનાસ",
+   "પ્યુર્ટો મોંટ",
+   "રેન્કાગુઆ",
+   "લા સેરેના",
+   "વલ્ડીવિયા",
+   "વાલ્પારાઇસો",
+   "વિલા અલેમાના",
+   "વિલા લોસ એન્જલસ",
+   "વીના ડેલ માર",
+   "સેન્ટિયાગો"
+  ],
+  "ha": [
+   "Concepción",
+   "Santiago de Chile",
+   "Valparaiso"
+  ],
+  "he": [
+   "אוסורנו",
+   "איקיקה",
+   "אנטופגסטה",
+   "אריקה",
+   "בואין",
+   "הואצ'ורבה",
+   "ואלדיביה",
+   "ואלפן",
+   "וילה אלמנה",
+   "ויניה דל מאר",
+   "ולפראיסו",
+   "טלקה",
+   "טמוקו",
+   "לה סרנה",
+   "לוס אנחלס",
+   "סן פדרו דה לה פאס",
+   "סנטיאגו דה צ'ילה",
+   "עמק קופיאפו",
+   "פואנטה אלטו",
+   "פוארטו מונט",
+   "פונטה ארנס",
+   "צ'ייאן",
+   "קונספסיון",
+   "קוקימבו",
+   "קוריקו",
+   "רנקגואה"
+  ],
+  "hi": [
+   "अंतोफ़ागास्ता",
+   "अरिका",
+   "इकिके",
+   "ओसोर्नो",
+   "क़्यूरीको",
+   "कोंसेपसियोन",
+   "कोकिम्बो",
+   "कोपियापो",
+   "कोरोनेल",
+   "कोलिना",
+   "चिगुआयांते",
+   "चियान",
+   "तालका",
+   "तेमुको",
+   "पुंता अरेनास",
+   "पेन्याफ्लोर",
+   "प्वेंते आल्तो",
+   "प्वेर्तो मोंत",
+   "बालदिबिया",
+   "बिन्या देल मार",
+   "बुइन",
+   "रांकाग्वा",
+   "ला सेरेना",
+   "लोस आंख़ेलेस",
+   "वालपाराईसो",
+   "वालपेन",
+   "वीया एलेमाना",
+   "वेचुराबा",
+   "सेण्टियागो",
+   "सैन पेड्रो दे ला पाज़"
+  ],
+  "hr": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Concepción",
+   "Iquique",
+   "La Serena",
+   "Puerto Montt",
+   "Punta Arenas",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Viña del Mar"
+  ],
+  "ht": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Hualpén",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santyago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "hu": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "hy": [
+   "Անտոֆագաստա",
+   "Արիկա",
+   "Բուին",
+   "Իկիկե",
+   "Լա Սերենա",
+   "Կոլինա",
+   "Կոկիմբո",
+   "Կոնսեպսյոն",
+   "Կոպյապո",
+   "Չիլյան",
+   "Պուերտո Մոնտ",
+   "Պունտա Արենաս",
+   "Ռանկագուա",
+   "Սանտյագո",
+   "Վալդիվիա",
+   "Վալպարաիսո",
+   "Վինյա դել Մար",
+   "Տալկա (քաղաք)",
+   "Տեմուկո",
+   "Օսորնո"
+  ],
+  "id": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Villa Los Ángeles",
+   "Viña del Mar"
+  ],
+  "ig": [
+   "Punta Arenas"
+  ],
+  "is": [
+   "Antofagasta",
+   "Arica",
+   "Concepción",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Santíagó",
+   "Temuco",
+   "Valdivia",
+   "Valparaiso"
+  ],
+  "it": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago del Cile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "ja": [
+   "アリカ",
+   "アントファガスタ",
+   "イキケ",
+   "オソルノ",
+   "クリコ",
+   "コキンボ",
+   "コピアポ",
+   "コリナ",
+   "コロネル",
+   "コンセプシオン",
+   "サンティアゴ",
+   "サン・ペドロ・デ・ラ・パス",
+   "タルカ",
+   "チグアヤンテ",
+   "チヤン",
+   "テムコ",
+   "バルディビア",
+   "バルパライソ",
+   "ビジャ・アレマーナ",
+   "ビニャ・デル・マール",
+   "ブイン (チリ)",
+   "プエルトモント",
+   "プエンテアルト",
+   "プンタ・アレーナス",
+   "ランカグア",
+   "ラ・セレナ",
+   "ロス・アンヘレス",
+   "ワルペン"
+  ],
+  "ka": [
+   "ანტოფაგასტა",
+   "არიკა",
+   "ვალდივია",
+   "ვალპარაისო",
+   "იკიკე",
+   "კონსეფსიონი",
+   "კოპიაპო",
+   "ლა-სერენა",
+   "ოსორნო",
+   "პუენტე-ალტო",
+   "პუერტო-მონტი",
+   "პუნტა-არენასი",
+   "რანკაგუა",
+   "სანტიაგო",
+   "ტალკა",
+   "ტემუკო"
+  ],
+  "kk": [
+   "Антофагаста",
+   "Вальпараисо",
+   "Консепсьон",
+   "Сантьяго"
+  ],
+  "kl": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Concepcion",
+   "Copiapó",
+   "Iquique",
+   "La Serena",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana"
+  ],
+  "km": [
+   "បលពារៃសោ",
+   "សាន់ត្យាហ្គោ"
+  ],
+  "kn": [
+   "ಅರಿಕಾ",
+   "ಆಂಟೊಫಾಗಸ್ಟಾ",
+   "ಇಕ್ವಿಕ್",
+   "ಒಸೋರ್ನೊ",
+   "ಕರ್ನಲ್",
+   "ಕಾನ್ಸೆಪ್ಸಿನ್",
+   "ಕೊಕ್ವಿಮ್ಬೊ",
+   "ಕೊಪಿಯಾಪೋ",
+   "ಕೋಲಿನ",
+   "ಕ್ಯೂರಿಕೋ ,",
+   "ಚಿಲ್ಲನ್",
+   "ಟಾಲ್ಕ",
+   "ಟೆಂಕು",
+   "ಪಂಟಾ ಅರೆನಾಸ್",
+   "ಪುಂಟೆ ಅಲ್ಟೊ",
+   "ಪೋರ್ಟೋ ಮಾಂಟ್",
+   "ರಾನ್ಕಾಗುವಾ",
+   "ಲಾ ಸೆರೆನ",
+   "ವಾಲ್ಡಿವಿಯಾ",
+   "ವಿಣಾ ಡೆಲ್ ಮಾರ್",
+   "ವಿಲ್ಲಾ ಅಲೆಮಾನಾ",
+   "ವಿಲ್ಲಾ ಲಾಸ್ ಏಂಜಲೀಸ್",
+   "ವ್ಯಾಲ್ಪರೀಸೊ",
+   "ಸ್ಯಾಂಟಿಯಾಗೊ"
+  ],
+  "ko": [
+   "라세레나",
+   "랑카과",
+   "로스앙헬레스",
+   "발디비아",
+   "발파라이소",
+   "비냐델마르",
+   "비야알레마나",
+   "산티아고",
+   "산페드로데라파스",
+   "아리카",
+   "안토파가스타",
+   "오소르노",
+   "우알펜",
+   "우에추라바",
+   "이키케",
+   "치과얀테",
+   "치얀",
+   "코로넬",
+   "코킴보",
+   "코피아포",
+   "콘셉시온",
+   "콜리나",
+   "쿠리코",
+   "탈카",
+   "테무코",
+   "페냐플로르",
+   "푸에르토몬트",
+   "푸엔테알토",
+   "푼타아레나스"
+  ],
+  "ku": [
+   "Concepción",
+   "Santiago de Chile",
+   "Valparaiso"
+  ],
+  "ky": [
+   "Вальпараисо",
+   "Консепсьон",
+   "Пунта Аренас",
+   "Сантьяго"
+  ],
+  "lb": [
+   "Antofagasta",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Santiago de Chile",
+   "Talca",
+   "Valparaíso"
+  ],
+  "lo": [
+   "ຊັນ​ຕິ​ອາ​ໂກ",
+   "ປາ​ລາ​ອີ​ໂຊ"
+  ],
+  "lt": [
+   "Antofagasta",
+   "Arika",
+   "Ikikė",
+   "Kokimbas",
+   "Kolina",
+   "Konsepsjonas",
+   "Kopijapo",
+   "Koronelas",
+   "Kuriko",
+   "La Serena",
+   "Los Anchelesas",
+   "Osornas",
+   "Puente Altas",
+   "Puerto Montas",
+   "Punta Arenasas",
+   "Rankagva",
+   "Santjagas",
+   "Talka",
+   "Temukas",
+   "Valdivija",
+   "Valparaisas",
+   "Vilja Alemana",
+   "Vinja del Maras",
+   "Čiljanas"
+  ],
+  "lv": [
+   "Antofagasta",
+   "Arika",
+   "Ikike",
+   "Kokimbo",
+   "Kolina",
+   "Konsepsjona",
+   "Kopjapo",
+   "Koronela",
+   "Kuriko",
+   "Laserena",
+   "Losandželosa",
+   "Osorno",
+   "Puente Alto",
+   "Puertomonta",
+   "Puntaarenasa",
+   "Rankagva",
+   "Sanpedro de la Pasa",
+   "Santjago",
+   "Talka",
+   "Temuko",
+   "Valdivija",
+   "Valparaiso",
+   "Vila Alemana",
+   "Vinja del Mara",
+   "Čiljana"
+  ],
+  "mg": [
+   "Concepción",
+   "Punta Arenas",
+   "Santiago",
+   "Valparaiso"
+  ],
+  "mi": [
+   "Concepción",
+   "La Serena",
+   "Santiago",
+   "Warapareiho"
+  ],
+  "mk": [
+   "Антофагаста",
+   "Валпараисо",
+   "Виња дел Мар",
+   "Икике",
+   "Консепсион",
+   "Пуерто Монт",
+   "Сан Педро де ла Паз",
+   "Сантјаго",
+   "Тeмуко"
+  ],
+  "ml": [
+   "ടെമ്യൂകോ",
+   "വല്പരഇസോ",
+   "സാന്റിയാഗൊ"
+  ],
+  "mn": [
+   "Антофагаста",
+   "Вальпараисо",
+   "Икике",
+   "Консепшон",
+   "Пунта Аренас",
+   "Сантъяго"
+  ],
+  "mr": [
+   "अंतोफागास्ता",
+   "इकिके",
+   "एरिका",
+   "ओसर्नो",
+   "कन्सेप्सियान",
+   "कोक्याम्बो",
+   "कोपिआपो",
+   "कोरोनेल",
+   "कोलिना",
+   "क्युरीको",
+   "चिलन",
+   "टाल्का",
+   "तेमूको",
+   "पंटा एरेनास",
+   "पुएंट ऑल्टो",
+   "प्यूर्टो मॉन्ट",
+   "बाल्परेझो",
+   "रेंकागुआ",
+   "ला सेरेना",
+   "वल्दिव्हिआ",
+   "विना डेल मार",
+   "व्हिला आलममन",
+   "व्हिला लॉस एंजल्स",
+   "सान्तियागो"
+  ],
+  "ms": [
+   "Antofagasta",
+   "Arica",
+   "Balparaiso",
+   "Chillan",
+   "Colina",
+   "Concepción",
+   "Copiapo",
+   "Coquimbo",
+   "Coronel",
+   "Curico",
+   "Iquique",
+   "La Serena",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Villa Alemana",
+   "Villa Los Angeles",
+   "Vina del Mar"
+  ],
+  "mt": [
+   "Antofagasta",
+   "Arica",
+   "Concepción",
+   "Iquique",
+   "La Serena",
+   "Punta Arenas",
+   "Santiago",
+   "Valparaíso",
+   "Villa Alemana"
+  ],
+  "my": [
+   "ဆန်တီယာဂိုမြို့",
+   "ဗလၲပရမိစော"
+  ],
+  "nb": [
+   "Antofagasta",
+   "Arica",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curico",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "ne": [
+   "वालपारैसो",
+   "सान्टियागो"
+  ],
+  "nl": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "om": [
+   "Concepción",
+   "Santiago"
+  ],
+  "pa": [
+   "Concepción",
+   "ਆਰੀਕਾ",
+   "ਬਾਲਪਰਾਈਸੋ",
+   "ਸਾਂਤਿਆਗੋ"
+  ],
+  "pl": [
+   "Antofagasta",
+   "Arica",
+   "Buín",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "ps": [
+   "آریکا",
+   "سانتیاګو",
+   "کوپیاپو"
+  ],
+  "pt": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "qu": [
+   "Antofagasta",
+   "Arika",
+   "Chiguayante",
+   "Chillán",
+   "Concepción",
+   "Coronel",
+   "Hualpén",
+   "Iquique",
+   "Kukimpu",
+   "La Serena",
+   "Los Ángeles",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Qhupiyapu",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talka",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "rn": [
+   "Santiago de Chile"
+  ],
+  "ro": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "ru": [
+   "Антофагаста",
+   "Арика",
+   "Буин",
+   "Вальдивия",
+   "Вальпараисо",
+   "Вилья-Алемана",
+   "Винья-дель-Мар",
+   "Икике",
+   "Кокимбо",
+   "Колина",
+   "Консепсьон",
+   "Копьяпо",
+   "Коронель",
+   "Курико",
+   "Ла-Серена",
+   "Лос-Анхелес",
+   "Осорно",
+   "Пеньяфлор",
+   "Пунта-Аренас",
+   "Пуэнте-Альто",
+   "Пуэрто-Монт",
+   "Ранкагуа",
+   "Сан-Педро-де-ла-Пас",
+   "Сантьяго",
+   "Талька",
+   "Темуко",
+   "Уальпен",
+   "Уэчураба",
+   "Чигуаянте",
+   "Чильян"
+  ],
+  "rw": [
+   "Concepción",
+   "Santiago de Chile",
+   "Valparaíso"
+  ],
+  "sd": [
+   "اريڪا",
+   "سانٽياگو",
+   "ڪونسيپشيون"
+  ],
+  "si": [
+   "අන්ටෝෆාගාස්ටා",
+   "අරිකා",
+   "ඉක්විකිව්",
+   "ඔසොර්නෝ",
+   "කියුරිකෝ",
+   "කොකිම්බෝ",
+   "කොන්සිපිසියොන්",
+   "කොපියාපෝ",
+   "කොරොනෙල්",
+   "කොලිනා",
+   "චිලාන්",
+   "ටැල්කා",
+   "ටෙමුකෝ",
+   "පුන්ටා ඇරීනාස්",
+   "පොන්ටේ ඇල්ටෝ",
+   "පෝර්ටෝ මොන්ට්",
+   "රැන්කාගුවා",
+   "ලා සෙරීනා",
+   "වල්දිවා",
+   "වල්පරයිසෝ",
+   "විනා ඩෙල් මාර්",
+   "විලා අල්මෙනා",
+   "විලා ලොස් ඇන්ජලීස්",
+   "සන්තියාගෝ"
+  ],
+  "sk": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Curicó",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puente Alto",
+   "Punta Arenas",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "sl": [
+   "Antofagasta",
+   "Arica",
+   "Chillán",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Osorno",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "Santiago de Chile",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Viña del Mar"
+  ],
+  "sm": [
+   "Concepción",
+   "Valparaiso"
+  ],
+  "sn": [
+   "Santiago",
+   "Valparaíso"
+  ],
+  "so": [
+   "Baalparaizo",
+   "Concepción",
+   "Santiyaago"
+  ],
+  "sq": [
+   "Arica",
+   "Concepción",
+   "Hualpén",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Valdivia",
+   "Valparaiso",
+   "Villa Alemana"
+  ],
+  "sr": [
+   "Антофагаста",
+   "Арика",
+   "Буин",
+   "Валдивија",
+   "Валпараисо",
+   "Виља Алемана",
+   "Виња дел Мар",
+   "Икике",
+   "Кокимбо",
+   "Колина",
+   "Консепсион",
+   "Копијапо",
+   "Коронел",
+   "Курико",
+   "Лос Анхелес",
+   "Осорно",
+   "Пењафлор",
+   "Пуенте Алто",
+   "Пуерто Монт",
+   "Пунта Аренас",
+   "Ранкагва",
+   "Сан Педро де ла Паз",
+   "Сантијаго де Чиле",
+   "Серена",
+   "Талка",
+   "Темуко",
+   "Уалпен",
+   "Уечураба",
+   "Чигуајанте",
+   "Чиљан"
+  ],
+  "st": [
+   "Concepción",
+   "Santiago de Chile",
+   "Valparaíso"
+  ],
+  "sv": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago de Chile",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "sw": [
+   "Antofagasta",
+   "Arica",
+   "Concepción",
+   "Copiapó",
+   "Iquique",
+   "La Serena",
+   "Mkoa wa Coquimbo",
+   "Rancagua",
+   "Santiago de Chile",
+   "Talca",
+   "Valparaiso"
+  ],
+  "ta": [
+   "அரிக்கா",
+   "ஆண்டோபாகஸ்டா",
+   "இகுவிகுவே",
+   "ஓஸோர்னோ",
+   "கன்செப்சியான்",
+   "குறிக்கோ",
+   "கோகும்போ",
+   "கோபியாபோ",
+   "கோரோனேல்",
+   "கோலினா",
+   "சான் டியேகோ",
+   "சில்லன்",
+   "டல்கா",
+   "டெமுகோ",
+   "புண்டா அரேனஸ்",
+   "புவேண்டே ஆல்டோ",
+   "போர்டோ மோண்ட்",
+   "ரன்காகுவா",
+   "லா சரீனா",
+   "வல்பெய்ரசோவ்",
+   "வாடிவிஆ",
+   "வினா டெல் மார்",
+   "வில்லா அலெமனா",
+   "வில்லா லாஸ் ஏஞ்சல்ஸ்"
+  ],
+  "te": [
+   "అంటోఫాగస్టా",
+   "ఆరిక",
+   "ఇక్విక్",
+   "ఒశోర్నో",
+   "కొన్సేప్సిఓం",
+   "కోక్వీంబో",
+   "కోపియాపో",
+   "కోరోనెల్",
+   "కోలిన",
+   "క్యూరికో",
+   "చిల్లాన్",
+   "టాల్కా",
+   "తెముకో",
+   "పుంటా ఎరీనాస్",
+   "ప్యూంటే ఆల్టో",
+   "ప్యూర్టో మాంట్",
+   "రంకేగ్వా",
+   "లా సెరీనా",
+   "వల్పరైజో",
+   "వాల్డివియ",
+   "వినా డెల్ మార్",
+   "విల్లా అలెమానా",
+   "విల్లా లాస్ ఏంజెల్స్",
+   "సాంటియాగో"
+  ],
+  "tg": [
+   "Антофагаста",
+   "Валпараисо",
+   "Виня-дел-Мар",
+   "Пуэнте-Алто",
+   "Сантяго",
+   "Темуко"
+  ],
+  "th": [
+   "กอนเซปซิออน",
+   "กูริโก",
+   "ชิยัน",
+   "ซันติอาโก",
+   "ตัลกา",
+   "บัลดิเบีย",
+   "บัลปาราอิโซ",
+   "บิญญาเดลมาร์",
+   "บิยาอาเลมานา",
+   "ปุนตาอาเรนัส",
+   "ปูเอนเตอัลโต",
+   "ปูเอร์โตมอนต์",
+   "รังกากัว",
+   "ลาเซเรนา",
+   "อันโตฟากัสตา",
+   "อาริก้า",
+   "อิกิเก",
+   "เตมูโก",
+   "โกกิมโบ",
+   "โกลินา",
+   "โกเปียโป",
+   "โกโรเนล",
+   "โลสอังเฮเลส",
+   "โอซอร์โน"
+  ],
+  "tk": [
+   "Konsepsion",
+   "La Serena",
+   "Santiýago",
+   "Valparaiso"
+  ],
+  "tl": [
+   "Antofagasta",
+   "Concepción, Tsile",
+   "La Serena",
+   "Santiago, Tsile",
+   "Valparaiso",
+   "Viña del Mar"
+  ],
+  "tn": [
+   "Concepción"
+  ],
+  "tr": [
+   "Antofagasta",
+   "Arica",
+   "Buin, Şili",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepcion",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curicó",
+   "Hualpén",
+   "Huechuraba",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Peñaflor, Şili",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Viña del Mar"
+  ],
+  "tt": [
+   "Антофагаста",
+   "Арика",
+   "Вальдивия",
+   "Вальпараисо",
+   "Вальпен",
+   "Вилья-Алемана",
+   "Винья-дел-Мар",
+   "Икике",
+   "Кокимбо",
+   "Консепсьон",
+   "Копьяпо",
+   "Коронел",
+   "Курико",
+   "Ла Серена",
+   "Лос-Анхелес",
+   "Осорно",
+   "Пвенте-Альто",
+   "Пверте-Монт",
+   "Пунта-Аренас",
+   "Ранкагва",
+   "Сан-Педро-де-ла-Пас",
+   "Сантьяго",
+   "Талька",
+   "Темуко",
+   "Чильян"
+  ],
+  "ug": [
+   "Concepción",
+   "Santiyago",
+   "Valparayiso",
+   "لا سرینا"
+  ],
+  "uk": [
+   "Ікіке",
+   "Антофаґаста",
+   "Арика",
+   "Буїн",
+   "Вальдивія",
+   "Вальпараїсо",
+   "Вілья-Алемана",
+   "Вінья-дель-Мар",
+   "Кокімбо",
+   "Коліна",
+   "Консепсьйон",
+   "Копіапо",
+   "Коронель",
+   "Курико",
+   "Ла-Серена",
+   "Лос-Анхелес",
+   "Осорно",
+   "Пеньяфлор",
+   "Пуенте-Альто",
+   "Пуерто-Монтт",
+   "Пунта-Аренас",
+   "Ранкагуа",
+   "Сан-Педро-де-ла-Пас",
+   "Сантьяго",
+   "Талька",
+   "Темуко",
+   "Уальпен",
+   "Уечураба",
+   "Чигуаянте",
+   "Чильян"
+  ],
+  "ur": [
+   "اریکا",
+   "انتوفاگاستا",
+   "اوسورنو، چلی",
+   "اکیکی",
+   "بآلپارایسو",
+   "بالدیبیا",
+   "بوئین، چلی",
+   "تالکا",
+   "تیموکو",
+   "رانکاجوا",
+   "سان پیڈرو دے لا پاس",
+   "سینٹیاگو",
+   "لا سیرینا",
+   "والپین",
+   "ویلا لاس اینجیلس",
+   "وینا ڈیل مر",
+   "ویچورابا",
+   "وییا الیمانا",
+   "پونتا آریناس",
+   "پویرتو مونت",
+   "پوینتی التو",
+   "پی نیافلور، چلی",
+   "چیلان",
+   "چیگوانیانتے",
+   "کورونیل، چلی",
+   "کوریکو",
+   "کوقویمبو",
+   "کولینا، چلی",
+   "کونسیپشیون",
+   "کوپیاپو"
+  ],
+  "uz": [
+   "Antofagasta",
+   "Iquique",
+   "Konsepsion",
+   "La Serena",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Santiyago",
+   "Valparaíso",
+   "Viña del Mar"
+  ],
+  "vi": [
+   "Antofagasta",
+   "Arica",
+   "Buin",
+   "Chiguayante",
+   "Chillán",
+   "Colina",
+   "Concepción",
+   "Copiapó",
+   "Coquimbo",
+   "Coronel",
+   "Curico",
+   "Hualpén",
+   "Iquique",
+   "La Serena",
+   "Los Ángeles",
+   "Osorno",
+   "Puente Alto",
+   "Puerto Montt",
+   "Punta Arenas",
+   "Rancagua",
+   "San Pedro de la Paz",
+   "Santiago",
+   "Talca",
+   "Temuco",
+   "Valdivia",
+   "Valparaíso",
+   "Villa Alemana",
+   "Vina del Mar"
+  ],
+  "xh": [
+   "Concepción",
+   "La Cerena",
+   "Santiago",
+   "Valparaíso"
+  ],
+  "yo": [
+   "Concepción",
+   "Copiapo",
+   "Santiago",
+   "Valparaíso"
+  ],
+  "zh": [
+   "上普恩特",
+   "伊基克",
+   "佩尼亚弗洛尔",
+   "佩尼亞弗洛爾",
+   "兰卡瓜",
+   "圣佩德罗-德拉巴斯",
+   "圣地亚哥",
+   "塔尔卡",
+   "塔爾卡",
+   "奇廉",
+   "奇瓜扬特",
+   "奇瓜揚特",
+   "奇陽",
+   "奥索尔诺",
+   "奧索爾諾",
+   "安托法加斯塔",
+   "布因",
+   "库里科",
+   "庫里科",
+   "康塞普西翁",
+   "拉塞雷納",
+   "拉塞雷纳",
+   "比尼亚德尔马",
+   "比尼亞德爾馬",
+   "洛桑赫莱斯",
+   "洛桑赫萊斯",
+   "特木科",
+   "瓦尔帕莱索",
+   "瓦尔彭",
+   "瓦尔迪维亚",
+   "瓦爾帕萊索",
+   "瓦爾彭",
+   "瓦爾迪維亞",
+   "科利納",
+   "科利纳",
+   "科皮亚波",
+   "科皮亞波",
+   "科罗内尔",
+   "科羅內爾",
+   "科金博",
+   "聖佩德羅-德拉巴斯",
+   "聖地牙哥",
+   "蒙特港",
+   "蓬塔阿雷納斯",
+   "蓬塔阿雷纳斯",
+   "阿莱马纳镇",
+   "阿萊馬納鎮",
+   "阿里卡",
+   "韋丘拉瓦",
+   "韦丘拉瓦"
+  ],
+  "zu": [
+   "Concepción, ITshile",
+   "Copiapo",
+   "ISantiago",
+   "IValparaiso"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "بنك تشيلي المركزي",
+   "مجلس وزراء تشيلي"
+  ],
+  "be": [
+   "Нацыянальны Кангрэс Чылі"
+  ],
+  "ca": [
+   "Banc Central de Chile",
+   "Congrés Nacional de Xile",
+   "Cort Suprema de Xile",
+   "gabinet de Xile"
+  ],
+  "cy": [
+   "Cabined Tsile",
+   "Cynghres Genedlaethol Tsile"
+  ],
+  "de": [
+   "Banco Central de Chile",
+   "Nationalkongress",
+   "Oberster Gerichtshof von Chile"
+  ],
+  "el": [
+   "Εθνικό Κογκρέσο της Χιλής",
+   "Κεντρική Τράπεζα της Χιλής"
+  ],
+  "en": [
+   "Cabinet of Chile",
+   "Central Bank of Chile",
+   "National Congress of Chile",
+   "Supreme Court of Chile"
+  ],
+  "eo": [
+   "Centra Banko de Ĉilio",
+   "Kabineto de Ĉilio",
+   "Kongreso Nacia de Ĉilio",
+   "Kortumo Supera de Ĉilio"
+  ],
+  "es": [
+   "Banco Central de Chile",
+   "Congreso Nacional de Chile",
+   "Corte Suprema de Chile",
+   "gabinete de Chile"
+  ],
+  "eu": [
+   "Txileko Auzitegi Gorena",
+   "Txileko Kongresu Nazionala"
+  ],
+  "fa": [
+   "بانک مرکزی شیلی"
+  ],
+  "fi": [
+   "Chilen kansalliskongressi"
+  ],
+  "fr": [
+   "Congrès national",
+   "Cour suprême du Chili",
+   "banque centrale du Chili"
+  ],
+  "ga": [
+   "Banc Ceannais na Sile",
+   "Cúirt Uachtarach na Sile"
+  ],
+  "gl": [
+   "Congreso Nacional de Chile",
+   "Corte Suprema de Chile",
+   "Gabinete de Chile"
+  ],
+  "he": [
+   "הבנק המרכזי של צ'ילה",
+   "הקונגרס הלאומי של צ'ילה"
+  ],
+  "hu": [
+   "Nemzeti Kongresszus (Chile)"
+  ],
+  "hy": [
+   "Չիլիի ազգային կոնգրես",
+   "Չիլիի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Banco Central de Chile",
+   "Kabinet Chili"
+  ],
+  "it": [
+   "Banca Centrale del Cile",
+   "Congresso Nazionale Cileno"
+  ],
+  "ja": [
+   "チリの内閣",
+   "チリ中央銀行",
+   "国民議会"
+  ],
+  "ka": [
+   "ჩილეს ცენტრალური ბანკი"
+  ],
+  "lb": [
+   "Banco Central de Chile"
+  ],
+  "nb": [
+   "Chiles sentralbank"
+  ],
+  "nl": [
+   "Central Bank of Chile",
+   "National Congress of Chile"
+  ],
+  "pl": [
+   "Kongres Narodowy (Chile)"
+  ],
+  "pt": [
+   "Banco Central do Chile",
+   "Congresso Nacional do Chile",
+   "Suprema Corte do Chile"
+  ],
+  "ro": [
+   "Banca Centrală a Chile",
+   "Corte Suprema de Chile"
+  ],
+  "ru": [
+   "Верховный суд Чили",
+   "Национальный конгресс Чили",
+   "Центральный банк Чили"
+  ],
+  "sk": [
+   "Centrálna banka Čile"
+  ],
+  "sl": [
+   "Centralna banka Čila",
+   "Narodni kongres Čila",
+   "kabinet Čila"
+  ],
+  "sr": [
+   "Централна банка Чилеа"
+  ],
+  "tr": [
+   "Şili Merkez Bankası",
+   "Şili Ulusal Kongresi"
+  ],
+  "tt": [
+   "Чили милли конгрессы",
+   "Чили министрлар кабинеты",
+   "Чили үзәк банкы"
+  ],
+  "uk": [
+   "Національний конгрес Чилі",
+   "Центральний банк Чилі"
+  ],
+  "uz": [
+   "Chili Markaziy banki"
+  ],
+  "vi": [
+   "Quốc hội Chile"
+  ],
+  "zh": [
+   "智利中央銀行",
+   "智利中央银行",
+   "智利國民大會",
+   "智利最高法院院長",
+   "智利最高法院院长"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "José Antonio Kast"
+  ],
+  "am": [
+   "ጆሴ አንቶኒዮ ካስት"
+  ],
+  "ar": [
+   "خوسيه أنطونيو كاست"
+  ],
+  "az": [
+   "Jose Antonio Kast"
+  ],
+  "be": [
+   "Хасэ Антоніа Каст"
+  ],
+  "bn": [
+   "হোসে আন্তোনিও কাস্ত"
+  ],
+  "ca": [
+   "José Antonio Kast"
+  ],
+  "cs": [
+   "José Antonio Kast"
+  ],
+  "de": [
+   "José Antonio Kast"
+  ],
+  "el": [
+   "Χοσέ Αντόνιο Καστ"
+  ],
+  "en": [
+   "José Antonio Kast"
+  ],
+  "eo": [
+   "José Antonio Kast"
+  ],
+  "es": [
+   "José Antonio Kast"
+  ],
+  "eu": [
+   "José Antonio Kast"
+  ],
+  "fa": [
+   "خوزه آنتونیو کاست"
+  ],
+  "fi": [
+   "José Antonio Kast"
+  ],
+  "fr": [
+   "José Antonio Kast"
+  ],
+  "ga": [
+   "José Antonio Kast"
+  ],
+  "gl": [
+   "José Antonio Kast"
+  ],
+  "he": [
+   "חוסה קאסט"
+  ],
+  "hi": [
+   "ख़ोसे अंतोनियो कास्त"
+  ],
+  "hy": [
+   "Խոսե Անտոնիո Կաստ"
+  ],
+  "id": [
+   "José Antonio Kast"
+  ],
+  "it": [
+   "José Antonio Kast"
+  ],
+  "ja": [
+   "ホセ・アントニオ・カスト"
+  ],
+  "ka": [
+   "ხოსე ანტონიო კასტი"
+  ],
+  "km": [
+   "ហូសេ អាន់តូនីញ៉ូ កាស្ត៍"
+  ],
+  "ko": [
+   "호세 안토니오 카스트"
+  ],
+  "lb": [
+   "José Antonio Kast"
+  ],
+  "lo": [
+   "ໂຮເຊ ອັນໂຕນິໂອ ຄາສ"
+  ],
+  "lv": [
+   "Hosē Antonio Kasts"
+  ],
+  "ms": [
+   "José Antonio Kast"
+  ],
+  "my": [
+   "ဟိုဆေး အန်တိုနီယို ကာ့စ်"
+  ],
+  "nb": [
+   "José Antonio Kast"
+  ],
+  "nl": [
+   "José Antonio Kast"
+  ],
+  "pt": [
+   "José Antonio Kast"
+  ],
+  "ro": [
+   "José Antonio Kast"
+  ],
+  "ru": [
+   "Хосе Антонио Каст"
+  ],
+  "sk": [
+   "José Antonio Kast"
+  ],
+  "sl": [
+   "José Antonio Kast"
+  ],
+  "sq": [
+   "Jose Antonio Kast"
+  ],
+  "sr": [
+   "Хосе Антонио Каст"
+  ],
+  "sv": [
+   "José Antonio Kast"
+  ],
+  "th": [
+   "โฆเซ อันโตนิโอ กัสต์"
+  ],
+  "tl": [
+   "José Antonio Kast"
+  ],
+  "uk": [
+   "Хосе Антоніо Каст"
+  ],
+  "vi": [
+   "José Antonio Kast"
+  ],
+  "zh": [
+   "何塞·安东尼奥·卡斯特"
+  ]
+ }
+}

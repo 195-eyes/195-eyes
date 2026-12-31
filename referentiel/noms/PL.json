@@ -1,0 +1,4685 @@
+{
+ "code": "PL",
+ "fiche": "Q36",
+ "nom": {
+  "af": [
+   "Pole"
+  ],
+  "am": [
+   "ፖላንድ"
+  ],
+  "ar": [
+   "بولندا"
+  ],
+  "ay": [
+   "Puluña"
+  ],
+  "az": [
+   "Polşa"
+  ],
+  "be": [
+   "Польшча"
+  ],
+  "bg": [
+   "Полша"
+  ],
+  "bn": [
+   "পোল্যান্ড"
+  ],
+  "bo": [
+   "ཕོ་ལན།"
+  ],
+  "bs": [
+   "Poljska"
+  ],
+  "ca": [
+   "Polònia"
+  ],
+  "ckb": [
+   "پۆڵەندا"
+  ],
+  "cs": [
+   "Polsko"
+  ],
+  "cy": [
+   "Gwlad Pwyl"
+  ],
+  "da": [
+   "Polen"
+  ],
+  "de": [
+   "Polen"
+  ],
+  "dv": [
+   "ޕޮލެންޑު"
+  ],
+  "dz": [
+   "པོ་ལེནཌི"
+  ],
+  "el": [
+   "Πολωνία"
+  ],
+  "en": [
+   "Poland"
+  ],
+  "eo": [
+   "Pollando"
+  ],
+  "es": [
+   "Polonia"
+  ],
+  "et": [
+   "Poola"
+  ],
+  "eu": [
+   "Polonia"
+  ],
+  "fa": [
+   "لهستان"
+  ],
+  "fi": [
+   "Puola"
+  ],
+  "fj": [
+   "Poland"
+  ],
+  "fo": [
+   "Pólland"
+  ],
+  "fr": [
+   "Pologne"
+  ],
+  "ga": [
+   "an Pholainn"
+  ],
+  "gl": [
+   "Polonia"
+  ],
+  "gn": [
+   "Poloña"
+  ],
+  "gu": [
+   "પોલેંડ"
+  ],
+  "ha": [
+   "Poland"
+  ],
+  "he": [
+   "פולין"
+  ],
+  "hi": [
+   "पोलैंड"
+  ],
+  "hr": [
+   "Poljska"
+  ],
+  "ht": [
+   "Polòy"
+  ],
+  "hu": [
+   "Lengyelország"
+  ],
+  "hy": [
+   "Լեհաստան"
+  ],
+  "id": [
+   "Polandia"
+  ],
+  "ig": [
+   "Poland"
+  ],
+  "is": [
+   "Pólland"
+  ],
+  "it": [
+   "Polonia"
+  ],
+  "ja": [
+   "ポーランド"
+  ],
+  "ka": [
+   "პოლონეთი"
+  ],
+  "kk": [
+   "Польша"
+  ],
+  "kl": [
+   "Poleni"
+  ],
+  "km": [
+   "ប្រទេសប៉ូឡូញ"
+  ],
+  "kn": [
+   "ಪೋಲೆಂಡ್"
+  ],
+  "ko": [
+   "폴란드"
+  ],
+  "ku": [
+   "Polonya"
+  ],
+  "ky": [
+   "Польша"
+  ],
+  "lb": [
+   "Polen"
+  ],
+  "lo": [
+   "ປະເທດໂປໂລຍ"
+  ],
+  "lt": [
+   "Lenkija"
+  ],
+  "lv": [
+   "Polija"
+  ],
+  "mg": [
+   "Polonia"
+  ],
+  "mi": [
+   "Pōrana"
+  ],
+  "mk": [
+   "Полска"
+  ],
+  "ml": [
+   "പോളണ്ട്"
+  ],
+  "mn": [
+   "Польш"
+  ],
+  "mr": [
+   "पोलंड"
+  ],
+  "ms": [
+   "Poland"
+  ],
+  "mt": [
+   "Polonja"
+  ],
+  "my": [
+   "ပိုလန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Polen"
+  ],
+  "ne": [
+   "पोल्यान्ड"
+  ],
+  "nl": [
+   "Polen"
+  ],
+  "om": [
+   "Poolaandi"
+  ],
+  "pa": [
+   "ਪੋਲੈਂਡ"
+  ],
+  "pl": [
+   "Polska"
+  ],
+  "ps": [
+   "پولنډ"
+  ],
+  "pt": [
+   "Polónia",
+   "Polônia"
+  ],
+  "qu": [
+   "Pulunya"
+  ],
+  "rn": [
+   "Polonia"
+  ],
+  "ro": [
+   "Polonia"
+  ],
+  "ru": [
+   "Польша"
+  ],
+  "rw": [
+   "Polonye"
+  ],
+  "sd": [
+   "پولينڊ"
+  ],
+  "si": [
+   "පෝලන්තය"
+  ],
+  "sk": [
+   "Poľsko"
+  ],
+  "sl": [
+   "Poljska"
+  ],
+  "sm": [
+   "Polani"
+  ],
+  "sn": [
+   "Poland"
+  ],
+  "so": [
+   "Boland"
+  ],
+  "sq": [
+   "Polonia"
+  ],
+  "sr": [
+   "Пољска"
+  ],
+  "st": [
+   "Poland"
+  ],
+  "sv": [
+   "Polen"
+  ],
+  "sw": [
+   "Poland"
+  ],
+  "ta": [
+   "போலந்து"
+  ],
+  "te": [
+   "పోలాండ్"
+  ],
+  "tg": [
+   "Лаҳистон"
+  ],
+  "th": [
+   "ประเทศโปแลนด์"
+  ],
+  "ti": [
+   "ፖላንድ"
+  ],
+  "tk": [
+   "Polşa"
+  ],
+  "tl": [
+   "Polonya"
+  ],
+  "to": [
+   "Polani"
+  ],
+  "tr": [
+   "Polonya"
+  ],
+  "tt": [
+   "Польша"
+  ],
+  "ug": [
+   "پولشا"
+  ],
+  "uk": [
+   "Польща"
+  ],
+  "ur": [
+   "پولینڈ"
+  ],
+  "uz": [
+   "Polsha"
+  ],
+  "vi": [
+   "Ba Lan"
+  ],
+  "xh": [
+   "IPoland"
+  ],
+  "yo": [
+   "Pólàndì"
+  ],
+  "zh": [
+   "波兰",
+   "波蘭"
+  ],
+  "zu": [
+   "IPolandi"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الجمهورية البولندية"
+  ],
+  "az": [
+   "Polşa Respublikası"
+  ],
+  "bg": [
+   "Република Полша"
+  ],
+  "bn": [
+   "পোলস্কা",
+   "পোল্যান্ড প্রজাতন্ত্র"
+  ],
+  "ca": [
+   "República de Polònia"
+  ],
+  "ckb": [
+   "پۆلەندا",
+   "پۆڵەند"
+  ],
+  "cs": [
+   "Polská republika"
+  ],
+  "da": [
+   "Den tredje polske republik",
+   "Republikken Polen"
+  ],
+  "de": [
+   "Republik Polen"
+  ],
+  "el": [
+   "Δημοκρατία της Πολωνίας"
+  ],
+  "en": [
+   "Republic of Poland"
+  ],
+  "eo": [
+   "Polio",
+   "Polujo"
+  ],
+  "es": [
+   "República de Polonia"
+  ],
+  "et": [
+   "Poola Vabariik",
+   "Poolamaa"
+  ],
+  "fa": [
+   "لهستانی",
+   "پولند"
+  ],
+  "fi": [
+   "Puolan tasavalta"
+  ],
+  "fr": [
+   "Pol.",
+   "République de Pologne",
+   "République polonaise",
+   "la République de Pologne"
+  ],
+  "ga": [
+   "Poblacht na Polainne",
+   "Polainn"
+  ],
+  "gl": [
+   "República de Polonia"
+  ],
+  "he": [
+   "פולניה"
+  ],
+  "hr": [
+   "Republika Poljska"
+  ],
+  "hy": [
+   "Լեհաստանի Հանրապետություն"
+  ],
+  "id": [
+   "Republik Polandia"
+  ],
+  "it": [
+   "Repubblica di Polonia"
+  ],
+  "ja": [
+   "ポーランド共和国",
+   "波蘭"
+  ],
+  "ko": [
+   "폴란드 공화국"
+  ],
+  "mt": [
+   "Repubblika tal-Polonja"
+  ],
+  "nb": [
+   "Republikken Polen"
+  ],
+  "nl": [
+   "Republiek Polen"
+  ],
+  "pl": [
+   "RP",
+   "Rzeczpospolita Polska"
+  ],
+  "pt": [
+   "Polônia",
+   "República da Polónia",
+   "República da Polônia"
+  ],
+  "ro": [
+   "Republica Polonia",
+   "Republica Polonă"
+  ],
+  "ru": [
+   "Республика Польша"
+  ],
+  "sk": [
+   "Poľská republika"
+  ],
+  "sm": [
+   "Polagi"
+  ],
+  "sv": [
+   "Republiken Polen"
+  ],
+  "th": [
+   "Poland",
+   "สาธารณรัฐโปแลนด์",
+   "โปแลนด์"
+  ],
+  "tl": [
+   "Poland"
+  ],
+  "tr": [
+   "Polonya Cumhuriyeti"
+  ],
+  "tt": [
+   "Польша Җөмһүрияте",
+   "Польша Җөмһүрияте́"
+  ],
+  "uk": [
+   "Республіка Польща"
+  ],
+  "vi": [
+   "Cộng hoà Ba Lan",
+   "Cộng hòa Ba Lan"
+  ],
+  "zh": [
+   "波兰",
+   "波兰共和国",
+   "波蘭共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "بولندي",
+   "بولندية",
+   "بولنديون"
+  ],
+  "bn": [
+   "পোলীয়"
+  ],
+  "ca": [
+   "polonesa",
+   "polonesos",
+   "polonès"
+  ],
+  "cy": [
+   "Pwyliaid"
+  ],
+  "de": [
+   "Pole",
+   "Polen",
+   "Polin",
+   "Polinnen",
+   "polnisch"
+  ],
+  "el": [
+   "Πολωνή",
+   "Πολωνός"
+  ],
+  "en": [
+   "Polish"
+  ],
+  "eo": [
+   "polo"
+  ],
+  "es": [
+   "polaca",
+   "polacas",
+   "polaco",
+   "polacos"
+  ],
+  "et": [
+   "poolakad"
+  ],
+  "fi": [
+   "puolalainen"
+  ],
+  "fr": [
+   "Polonais",
+   "Polonaise",
+   "Polonaises"
+  ],
+  "ga": [
+   "Polannach"
+  ],
+  "he": [
+   "פולני",
+   "פולנייה"
+  ],
+  "hu": [
+   "lengyel"
+  ],
+  "it": [
+   "polacca",
+   "polacche",
+   "polacchi",
+   "polacco"
+  ],
+  "nb": [
+   "polakk"
+  ],
+  "nl": [
+   "Pool",
+   "Poolse"
+  ],
+  "pl": [
+   "Polacy",
+   "Polak",
+   "Polka",
+   "Polki"
+  ],
+  "pt": [
+   "polaca",
+   "polaco",
+   "polonesa",
+   "polonesas",
+   "poloneses",
+   "polonês"
+  ],
+  "ro": [
+   "polonez",
+   "polonezi",
+   "poloneză"
+  ],
+  "ru": [
+   "поляк",
+   "поляки",
+   "полячка"
+  ],
+  "sk": [
+   "Poliak",
+   "Poľka"
+  ],
+  "sv": [
+   "polsk"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Warskou"
+  ],
+  "am": [
+   "ዋርሶው"
+  ],
+  "ar": [
+   "وارسو"
+  ],
+  "ay": [
+   "Varsovia"
+  ],
+  "az": [
+   "Varşava"
+  ],
+  "be": [
+   "Варшава"
+  ],
+  "bg": [
+   "Варшава"
+  ],
+  "bn": [
+   "ওয়ারশ"
+  ],
+  "bo": [
+   "ཝར་སོ།"
+  ],
+  "bs": [
+   "Varšava"
+  ],
+  "ca": [
+   "Varsòvia"
+  ],
+  "ckb": [
+   "وارشۆ"
+  ],
+  "cs": [
+   "Varšava"
+  ],
+  "cy": [
+   "Warsaw"
+  ],
+  "da": [
+   "Warszawa"
+  ],
+  "de": [
+   "Warschau"
+  ],
+  "el": [
+   "Βαρσοβία"
+  ],
+  "en": [
+   "Warsaw"
+  ],
+  "eo": [
+   "Varsovio"
+  ],
+  "es": [
+   "Varsovia"
+  ],
+  "et": [
+   "Varssavi"
+  ],
+  "eu": [
+   "Varsovia"
+  ],
+  "fa": [
+   "ورشو"
+  ],
+  "fi": [
+   "Varsova"
+  ],
+  "fj": [
+   "Warszawa"
+  ],
+  "fo": [
+   "Warszawa"
+  ],
+  "fr": [
+   "Varsovie"
+  ],
+  "ga": [
+   "Vársá"
+  ],
+  "gl": [
+   "Varsovia"
+  ],
+  "gn": [
+   "Varsóvia"
+  ],
+  "gu": [
+   "વૉરસો"
+  ],
+  "ha": [
+   "Warszawa"
+  ],
+  "he": [
+   "ורשה"
+  ],
+  "hi": [
+   "वारसॉ"
+  ],
+  "hr": [
+   "Varšava"
+  ],
+  "ht": [
+   "Vasovi"
+  ],
+  "hu": [
+   "Varsó"
+  ],
+  "hy": [
+   "Վարշավա"
+  ],
+  "id": [
+   "Warsawa"
+  ],
+  "is": [
+   "Varsjá"
+  ],
+  "it": [
+   "Varsavia"
+  ],
+  "ja": [
+   "ワルシャワ"
+  ],
+  "ka": [
+   "ვარშავა"
+  ],
+  "kk": [
+   "Варшава"
+  ],
+  "kl": [
+   "Warszawa"
+  ],
+  "kn": [
+   "ವಾರ್ಸಾ"
+  ],
+  "ko": [
+   "바르샤바"
+  ],
+  "ku": [
+   "Warşova"
+  ],
+  "ky": [
+   "Варшава"
+  ],
+  "lb": [
+   "Warschau"
+  ],
+  "lt": [
+   "Varšuva"
+  ],
+  "lv": [
+   "Varšava"
+  ],
+  "mg": [
+   "Varsôvia"
+  ],
+  "mi": [
+   "Pakangakite"
+  ],
+  "mk": [
+   "Варшава"
+  ],
+  "ml": [
+   "വാഴ്‌സ"
+  ],
+  "mn": [
+   "Варшав"
+  ],
+  "mr": [
+   "वर्झावा"
+  ],
+  "ms": [
+   "Warsaw"
+  ],
+  "mt": [
+   "Varsavja"
+  ],
+  "my": [
+   "ဝါဆောမြို့"
+  ],
+  "nb": [
+   "Warszawa"
+  ],
+  "ne": [
+   "वार्सा"
+  ],
+  "nl": [
+   "Warschau"
+  ],
+  "om": [
+   "Warszawa"
+  ],
+  "pa": [
+   "ਵਾਰਸਾ"
+  ],
+  "pl": [
+   "Warszawa"
+  ],
+  "ps": [
+   "وارسا"
+  ],
+  "pt": [
+   "Varsóvia"
+  ],
+  "qu": [
+   "Warszawa"
+  ],
+  "rn": [
+   "Warszawa"
+  ],
+  "ro": [
+   "Varșovia"
+  ],
+  "ru": [
+   "Варшава"
+  ],
+  "rw": [
+   "Warszawa"
+  ],
+  "sd": [
+   "وارسا"
+  ],
+  "si": [
+   "වර්සව්"
+  ],
+  "sk": [
+   "Varšava"
+  ],
+  "sl": [
+   "Varšava"
+  ],
+  "sn": [
+   "Warsaw"
+  ],
+  "sq": [
+   "Varshava"
+  ],
+  "sr": [
+   "Варшава"
+  ],
+  "st": [
+   "Warsaw"
+  ],
+  "sv": [
+   "Warszawa"
+  ],
+  "sw": [
+   "Warshawa"
+  ],
+  "ta": [
+   "வார்சா"
+  ],
+  "te": [
+   "వార్సా"
+  ],
+  "tg": [
+   "Варшава"
+  ],
+  "th": [
+   "วอร์ซอ"
+  ],
+  "ti": [
+   "ዋርሳው"
+  ],
+  "tk": [
+   "Warşawa"
+  ],
+  "tl": [
+   "Warsaw"
+  ],
+  "to": [
+   "Uoasoa"
+  ],
+  "tr": [
+   "Varşova"
+  ],
+  "tt": [
+   "Варшава"
+  ],
+  "ug": [
+   "Warshawa"
+  ],
+  "uk": [
+   "Варшава"
+  ],
+  "ur": [
+   "وارسا"
+  ],
+  "uz": [
+   "Varshava"
+  ],
+  "vi": [
+   "Warszawa"
+  ],
+  "xh": [
+   "Warszawa"
+  ],
+  "yo": [
+   "Warsaw"
+  ],
+  "zh": [
+   "华沙",
+   "華沙"
+  ],
+  "zu": [
+   "IWarshawa"
+  ]
+ },
+ "region": {
+  "af": [
+   "Woiwodskap Groot-Pole",
+   "Woiwodskap Klein-Pole",
+   "Woiwodskap Kujawië-Pommere",
+   "Woiwodskap Lebus",
+   "Woiwodskap Lublin",
+   "Woiwodskap Masowië",
+   "Woiwodskap Podlachië",
+   "Woiwodskap Pommere",
+   "Woiwodskap Subkarpate",
+   "Woiwodskap Wes-Pommere"
+  ],
+  "ar": [
+   "محافظة أوبولي",
+   "محافظة بودكارباتسكي",
+   "محافظة بودلاسكي",
+   "محافظة بولندا الصغرى",
+   "محافظة بولندا الكبرى",
+   "محافظة بوميرانيا",
+   "محافظة سيليزيا",
+   "محافظة سيليزيا السفلى",
+   "محافظة شفينتوكشيسكي",
+   "محافظة غرب بوميرانيا",
+   "محافظة فارميا-مازوريا",
+   "محافظة كويافيا-بوميرانيا",
+   "محافظة لوبلين",
+   "محافظة لوبوسكي",
+   "محافظة مازوفيا",
+   "محافظة وودج"
+  ],
+  "az": [
+   "Alt Karpat voyevodluğu",
+   "Aşağı Sileziya voyevodalığı",
+   "Böyük Polşa voyevodluğu",
+   "Kiçik Polşa voyevodluğu",
+   "Kuyaviya-Pomoraniya voyevodluğu",
+   "Lodz voyevodluğu",
+   "Lyublin voyevodluğu",
+   "Lyubuş voyevodluğu",
+   "Mazovets voyevodluğu",
+   "Opole voyevodluğu",
+   "Podlyaskoye voyevodluğu",
+   "Pomoraniya voyevodluğu",
+   "Qərbi Pomeraniya voyevodluğu",
+   "Sileziya voyevodluğu",
+   "Svetokrişko voyevodluğu",
+   "Varmiya-Mazuriya voyevodluğu"
+  ],
+  "be": [
+   "Апольскае ваяводства",
+   "Вармінска-Мазурскае ваяводства",
+   "Велікапольскае ваяводства",
+   "Заходнепаморскае ваяводства",
+   "Куяўска-Паморскае ваяводства",
+   "Лодзьскае ваяводства",
+   "Люблінскае ваяводства",
+   "Любушскае ваяводства",
+   "Мазавецкае ваяводства",
+   "Малапольскае ваяводства",
+   "Ніжнесілезскае ваяводства",
+   "Падкарпацкае ваяводства",
+   "Падляшскае ваяводства",
+   "Паморскае ваяводства",
+   "Свентакшыскае ваяводства",
+   "Сілезскае ваяводства"
+  ],
+  "bg": [
+   "Варминско-Мазурско войводство",
+   "Великополско войводство",
+   "Долносилезко войводство",
+   "Западнопоморско войводство",
+   "Куявско-Поморско войводство",
+   "Лодзко войводство",
+   "Люблинско войводство",
+   "Любушко войводство",
+   "Мазовско войводство",
+   "Малополско войводство",
+   "Ополско войводство",
+   "Подкарпатско войводство",
+   "Подляско войводство",
+   "Поморско войводство",
+   "Силезко войводство",
+   "Швентокшиско войводство"
+  ],
+  "bn": [
+   "ওপোল ভয়ভোডেশিপ",
+   "ওয়ারমিয়া-মাসুরিয়ান ভয়ভোডেশিপ",
+   "কুয়েভিয়ান-পোমারানিয়ান ভয়ভোডেশিপ",
+   "গ্রেটার পোল্যান্ড ভয়ভোডেশিপ",
+   "পশ্চিম পেমারানিয়ান ভয়ভোডেশিপ",
+   "পোডকারপ্যাকি ভয়ভোডেশিপ",
+   "পোদলাস্কি ভয়ভোডেশিপ",
+   "পোমেরানিয়ান ভয়ভোডেশিপ",
+   "মেসোভিয়ান ভয়ভোডেশিপ",
+   "লুবুজ ভয়ভোডেশিপ",
+   "লুব্লিন ভয়ভোডেশিপ",
+   "লেসার পোল্যান্ড ভয়ভোডেশিপ",
+   "লোজ ভয়ভোডেশিপ",
+   "লোয়ার সিলেসিয়ান ভৈভেডেশিপ",
+   "সিলেসিয়ান ভয়ভোডেশিপ",
+   "সুইটোকিজিস্কি ভয়ভোডেশিপ"
+  ],
+  "bs": [
+   "Donjošlesko vojvodstvo",
+   "Kujavsko-pomeransko vojvodstvo",
+   "Lodzko vojvodstvo",
+   "Lublinsko vojvodstvo",
+   "Lubusko vojvodstvo",
+   "Malopoljsko vojvodstvo",
+   "Mazovjecko vojvodstvo",
+   "Opolsko vojvodstvo",
+   "Podlasko vojvodstvo",
+   "Pomeransko vojvodstvo",
+   "Potkarpatsko vojvodstvo",
+   "Svetokriško vojvodstvo",
+   "Varminsko-mazursko vojvodstvo",
+   "Velikopoljsko vojvodstvo",
+   "Zapadnopomeransko vojvodstvo",
+   "Šlesko vojvodstvo"
+  ],
+  "ca": [
+   "Voivodat d'Opole",
+   "Voivodat de Cuiàvia i Pomerània",
+   "Voivodat de Lublin",
+   "Voivodat de Lubusz",
+   "Voivodat de Masòvia",
+   "Voivodat de Petita Polònia",
+   "Voivodat de Podlàquia",
+   "Voivodat de Pomerània",
+   "Voivodat de Santa Creu",
+   "Voivodat de Silèsia",
+   "Voivodat de Subcarpàcia",
+   "Voivodat de la Baixa Silèsia",
+   "Voivodat de la Gran Polònia",
+   "voivodat de Pomerània Occidental",
+   "voivodat de Vàrmia i Masúria",
+   "voivodat de Łódź"
+  ],
+  "cs": [
+   "Dolnoslezské vojvodství",
+   "Kujavsko-pomořské vojvodství",
+   "Lodžské vojvodství",
+   "Lublinské vojvodství",
+   "Lubušské vojvodství",
+   "Malopolské vojvodství",
+   "Mazovské vojvodství",
+   "Opolské vojvodství",
+   "Podkarpatské vojvodství",
+   "Podleské vojvodství",
+   "Pomořské vojvodství",
+   "Slezské vojvodství",
+   "Svatokřížské vojvodství",
+   "Varmijsko-mazurské vojvodství",
+   "Velkopolské vojvodství",
+   "Západopomořské vojvodství"
+  ],
+  "cy": [
+   "Silesian Voivodeship",
+   "Łódź Voivodeship"
+  ],
+  "da": [
+   "Województwo dolnośląskie",
+   "Województwo kujawsko-pomorskie",
+   "Województwo lubelskie",
+   "Województwo lubuskie",
+   "Województwo mazowieckie",
+   "Województwo małopolskie",
+   "Województwo opolskie",
+   "Województwo podkarpackie",
+   "Województwo podlaskie",
+   "Województwo pomorskie",
+   "Województwo warmińsko-mazurskie",
+   "Województwo wielkopolskie",
+   "Województwo zachodniopomorskie",
+   "Województwo łódzkie",
+   "Województwo śląskie",
+   "Województwo świętokrzyskie"
+  ],
+  "de": [
+   "Woiwodschaft Ermland-Masuren",
+   "Woiwodschaft Großpolen",
+   "Woiwodschaft Heiligkreuz",
+   "Woiwodschaft Karpatenvorland",
+   "Woiwodschaft Kleinpolen",
+   "Woiwodschaft Kujawien-Pommern",
+   "Woiwodschaft Lebus",
+   "Woiwodschaft Lublin",
+   "Woiwodschaft Masowien",
+   "Woiwodschaft Niederschlesien",
+   "Woiwodschaft Opole",
+   "Woiwodschaft Podlachien",
+   "Woiwodschaft Pommern",
+   "Woiwodschaft Schlesien",
+   "Woiwodschaft Westpommern",
+   "Woiwodschaft Łódź"
+  ],
+  "el": [
+   "Βοεβοδάτο Βαρμίας-Μαζουρίας",
+   "Βοεβοδάτο Δυτικής Πομερανίας",
+   "Βοεβοδάτο Κάτω Καρπαθίων",
+   "Βοεβοδάτο Κάτω Σιλεσίας",
+   "Βοεβοδάτο Κουγιαβίας-Πομερανίας",
+   "Βοεβοδάτο Λοτζ",
+   "Βοεβοδάτο Λούμπλιν",
+   "Βοεβοδάτο Λούμπους",
+   "Βοεβοδάτο Μασοβίας",
+   "Βοεβοδάτο Οπόλε",
+   "Βοεβοδάτο Πομερανίας",
+   "Βοεβοδάτο Ποντλάσκιε",
+   "Βοεβοδάτο Σιλεσίας",
+   "Βοεβοδάτο Τιμίου Σταυρού",
+   "Βοεβοδάτο της Μεγάλης Πολωνίας",
+   "Βοεβοδάτο της Μικράς Πολωνίας"
+  ],
+  "en": [
+   "Greater Poland Voivodeship",
+   "Kuyavian–Pomeranian Voivodeship",
+   "Lesser Poland Voivodeship",
+   "Lower Silesian Voivodeship",
+   "Lublin Voivodeship",
+   "Lubusz Voivodeship",
+   "Masovian Voivodeship",
+   "Opole Voivodeship",
+   "Podkarpackie Voivodeship",
+   "Podlaskie Voivodeship",
+   "Pomeranian Voivodeship",
+   "Silesian Voivodeship",
+   "Warmian–Masurian Voivodeship",
+   "West Pomeranian Voivodeship",
+   "Łódź Voivodeship",
+   "Świętokrzyskie Voivodeship"
+  ],
+  "eo": [
+   "Grandpollanda provinco",
+   "Kujavia-Pomeria Provinco",
+   "Lodza Provinco",
+   "Lublina Provinco",
+   "Lubuŝa provinco",
+   "Malgrandpollanda Provinco",
+   "Malsuprasilezia Provinco",
+   "Mazovia Provinco",
+   "Okcidenta Pomerio",
+   "Opola Provinco",
+   "Podlaĥia provinco",
+   "Pomeria provinco",
+   "Sanktakruca Provinco",
+   "Silezia Provinco",
+   "Varmia-Mazuria provinco",
+   "Ĉekarpata Provinco"
+  ],
+  "es": [
+   "Cuyavia y Pomerania",
+   "Voivodato de Baja Silesia",
+   "Voivodato de Gran Polonia",
+   "Voivodato de Lublin",
+   "Voivodato de Lubusz",
+   "Voivodato de Mazovia",
+   "Voivodato de Opole",
+   "Voivodato de Pequeña Polonia",
+   "Voivodato de Podlaquia",
+   "Voivodato de Pomerania",
+   "Voivodato de Pomerania Occidental",
+   "Voivodato de Santa Cruz",
+   "Voivodato de Silesia",
+   "Voivodato de Subcarpacia",
+   "Voivodato de Varmia y Masuria",
+   "Voivodato de Łódź"
+  ],
+  "et": [
+   "Alam-Sileesia vojevoodkond",
+   "Kujawy-Pomorze vojevoodkond",
+   "Lublini vojevoodkond",
+   "Lubuszi vojevoodkond",
+   "Lääne-Pomorze vojevoodkond",
+   "Masoovia vojevoodkond",
+   "Opole vojevoodkond",
+   "Podkarpacie vojevoodkond",
+   "Podlaasia vojevoodkond",
+   "Pomorze vojevoodkond",
+   "Sileesia vojevoodkond",
+   "Suur-Poola vojevoodkond",
+   "Väike-Poola vojevoodkond",
+   "Warmia-Masuuria vojevoodkond",
+   "Łódźi vojevoodkond",
+   "Święty Krzyżi vojevoodkond"
+  ],
+  "eu": [
+   "Behe Karpatoetako voivoderria",
+   "Gurutze Santuko voivoderria",
+   "Kujavia-Pomeraniako voivoderria",
+   "Lodzeko voivoderria",
+   "Lublingo voivoderria",
+   "Lubuszeko voivoderria",
+   "Mazoviako voivoderria",
+   "Mendebaldeko Pomeraniako voivoderria",
+   "Opoleko voivoderria",
+   "Podlasiako voivoderria",
+   "Polonia Handiko voivoderria",
+   "Polonia Txikiko voivoderria",
+   "Pomeraniako voivoderria",
+   "Silesia Behereko voivoderria",
+   "Silesiako voivoderria",
+   "Varmia-Mazuriako voivoderria"
+  ],
+  "fa": [
+   "استان اشوی‌داشکسیه",
+   "استان اوپوله",
+   "استان سیلزی سفلی",
+   "استان سیلسیان",
+   "استان لهستان بزرگ‌تر",
+   "استان لهستان کوچک‌تر",
+   "استان لوبلین",
+   "استان لوبوسکی",
+   "استان وارمی-ماسوری",
+   "استان ووتسکی",
+   "استان پودلاسکی",
+   "استان پودکارپاکیه",
+   "استان پومرانی",
+   "استان پومرانی غربی",
+   "استان کویاوی-پومرانیا",
+   "ماسوویان وویوودشیپ"
+  ],
+  "fi": [
+   "Ala-Karpatian voivodikunta",
+   "Ala-Sleesian voivodikunta",
+   "Ison-Puolan voivodikunta",
+   "Kujavia-Pommerin voivodikunta",
+   "Lublinin voivodikunta",
+   "Lubuszin voivodikunta",
+   "Länsi-Pommerin voivodikunta",
+   "Masovian voivodikunta",
+   "Opolen voivodikunta",
+   "Podlasian voivodikunta",
+   "Pommerin voivodikunta",
+   "Sleesian voivodikunta",
+   "Vähä-Puolan voivodikunta",
+   "Warmia-Masurian voivodikunta",
+   "Łódźin voivodikunta",
+   "Świętokrzyskien voivodikunta"
+  ],
+  "fr": [
+   "Basses-Carpates",
+   "Poméranie",
+   "Poméranie-Occidentale",
+   "voïvodie d'Opole",
+   "voïvodie de Basse-Silésie",
+   "voïvodie de Couïavie-Poméranie",
+   "voïvodie de Grande-Pologne",
+   "voïvodie de Lublin",
+   "voïvodie de Lubusz",
+   "voïvodie de Mazovie",
+   "voïvodie de Petite-Pologne",
+   "voïvodie de Podlachie",
+   "voïvodie de Sainte-Croix",
+   "voïvodie de Silésie",
+   "voïvodie de Varmie-Mazurie",
+   "voïvodie de Łódź"
+  ],
+  "gl": [
+   "Baixa Silesia",
+   "Cuiavia-Pomerania",
+   "Opole",
+   "Varmia e Masuria",
+   "Voivodato da Pequena Polonia",
+   "Voivodato de Gran Polonia",
+   "Voivodato de Lublin",
+   "Voivodato de Lubusz",
+   "Voivodato de Mazovia",
+   "Voivodato de Podlaquia",
+   "Voivodato de Pomerania Occidental",
+   "Voivodato de Silesia",
+   "Voivodato de Subcarpacia"
+  ],
+  "gu": [
+   "ઑપોલ વોઈવોડેશીપ",
+   "કુઆવિયન-, પોમેરેનિયન , વોઈવોદેશીપ",
+   "ગ્રેટર પોલેન્ડ વીઓવોડેશિપ",
+   "પોડકારપેકી વોઈવોડેશીપ",
+   "પોડ્લાસ્કી વોઇવોદેશીપ",
+   "પોમેરેનિયન વોઈવોડેશીપ",
+   "મેસોવિઆન વોઈવોદેશીપ",
+   "લુબુઝ વોઈવોડેશિપ",
+   "લુબ્લિન વિઓવોદેશીપ",
+   "લેસર પોલેન્ડ વોઈવાવોદેશીપ",
+   "લોઅર સિલેસિઅન વોઈવોડેશીપ",
+   "લોડ્ઝ વોઈવોદેશીપ",
+   "વાર્મિયન-મસૂરિયન વોઈવોડેશિપ",
+   "વેસ્ટ પોમેરેનિયન વીઓવોડેશીપ",
+   "સિલેસિઅન વોઈવોડેશિપ",
+   "સ્વેતોક્ર્ઝીસ્કી"
+  ],
+  "ha": [
+   "Masovian Voivodeship",
+   "Ƙasar Łódź"
+  ],
+  "he": [
+   "ורמיה-מזוריה",
+   "לובוש",
+   "לובלין",
+   "לודז'",
+   "מזוביה",
+   "פודלסיה",
+   "פודקרפאטי",
+   "פולין גדול",
+   "פולין קטן",
+   "פומורסקיה",
+   "פומרניה המערבית",
+   "פרובינציית אופולה",
+   "קויאוויה-פומרניה",
+   "שוויינטוקז'יסקיה",
+   "שלזיה",
+   "שלזיה תחתית"
+  ],
+  "hi": [
+   "ओपोले प्रांत",
+   "कुयावियाई-पोमेरानियाई प्रांत",
+   "निचला सिलेसियन वोइवोडीशिप",
+   "पश्चिम पोमेरानियाई प्रांत",
+   "पॉडकारपैकी वोइवोडीशिप",
+   "पोदलास्क्ये प्रांत",
+   "पोमेरानियाई प्रांत",
+   "बृहत्तर पोलैंड प्रांत",
+   "मासोवियाई प्रांत",
+   "लघुतर पोलैंड प्रांत",
+   "लुबुश प्रांत",
+   "लुब्लिन",
+   "वार्मियाई-मसूरियाई प्रांत",
+   "वुच प्रांत",
+   "श्व्येंतोक्शिस्क्ये प्रांत",
+   "सिलेसियन वोईवोडीशिप"
+  ],
+  "hr": [
+   "Donjošlesko vojvodstvo",
+   "Kujavsko-pomeransko vojvodstvo",
+   "Lublinsko vojvodstvo",
+   "Lubusko vojvodstvo",
+   "Malopoljsko vojvodstvo",
+   "Mazovjecko vojvodstvo",
+   "Opolsko vojvodstvo",
+   "Podlasko vojvodstvo",
+   "Pomeransko vojvodstvo",
+   "Potkarpatsko vojvodstvo",
+   "Svetokriško vojvodstvo",
+   "Varminsko-mazursko vojvodstvo",
+   "Velikopoljsko vojvodstvo",
+   "Vojvodstvo Lodz",
+   "Zapadnopomeransko vojvodstvo",
+   "Šlesko vojvodstvo"
+  ],
+  "hu": [
+   "Alsó-sziléziai vajdaság",
+   "Kis-lengyelországi vajdaság",
+   "Kujávia-Pomerániai vajdaság",
+   "Kárpátaljai vajdaság",
+   "Lublini vajdaság",
+   "Lubusi vajdaság",
+   "Mazóviai vajdaság",
+   "Nagy-Lengyelországi vajdaság",
+   "Nyugat-Pomerániai vajdaság",
+   "Opolei vajdaság",
+   "Podlasiei vajdaság",
+   "Pomerániai vajdaság",
+   "Szentkereszt vajdaság",
+   "Sziléziai vajdaság",
+   "Varmia-Mazúriai vajdaság",
+   "Łódźi vajdaság"
+  ],
+  "hy": [
+   "Արևմտյան Պոմորիեի վոեվոդություն",
+   "Լյուբլինի վոյեվոդություն",
+   "Լյուբուշ",
+   "Լոձի վոյեվոդություն",
+   "Մազովեցի վոյեվոդություն",
+   "Ներքինսիլեզյան վոյեվոդություն",
+   "Պոդլյասկի վոյեվոդություն",
+   "Սիլեզիայի վոյեվոդություն",
+   "Օպոլյան վոյևոդություն"
+  ],
+  "id": [
+   "Provinsi Kuyavia-Pomerania",
+   "Provinsi Lublin",
+   "Provinsi Lubusz",
+   "Provinsi Mazovia",
+   "Provinsi Opole",
+   "Provinsi Podlasie",
+   "Provinsi Polandia Besar",
+   "Provinsi Polandia Kecil",
+   "Provinsi Pomerania",
+   "Provinsi Pomerania Barat",
+   "Provinsi Silesia",
+   "Provinsi Silesia Hilir",
+   "Provinsi Subkarpatia",
+   "Provinsi Warmia-Mazuria",
+   "Provinsi Łódź",
+   "Provinsi Świętokrzyskie"
+  ],
+  "is": [
+   "Ermland-Masúría",
+   "Kujavíska-Pommern",
+   "Litla-Pólland",
+   "Lublin",
+   "Lubusz",
+   "Masóvía",
+   "Neðri-Karpatía",
+   "Neðri-Slesía",
+   "Opole",
+   "Podlasía",
+   "Pommern",
+   "Slesía",
+   "Stóra-Pólland",
+   "Vestur-Pommern",
+   "Łódź",
+   "Święty Krzyż"
+  ],
+  "it": [
+   "voivodato della Bassa Slesia",
+   "voivodato della Cuiavia-Pomerania",
+   "voivodato della Grande Polonia",
+   "voivodato della Masovia",
+   "voivodato della Piccola Polonia",
+   "voivodato della Podlachia",
+   "voivodato della Pomerania",
+   "voivodato della Pomerania Occidentale",
+   "voivodato della Precarpazia",
+   "voivodato della Santacroce",
+   "voivodato della Slesia",
+   "voivodato della Varmia-Masuria",
+   "voivodato di Lublino",
+   "voivodato di Lubusz",
+   "voivodato di Opole",
+   "voivodato di Łódź"
+  ],
+  "ja": [
+   "ウッチ県",
+   "オポレ県",
+   "クヤヴィ＝ポモージェ県",
+   "シフィェンティクシシュ県",
+   "シロンスク県",
+   "ドルヌィ・シロンスク県",
+   "ポトカルパチェ県",
+   "ポドラシェ県",
+   "ポモージェ県",
+   "マウォポルスカ県",
+   "マゾフシェ県",
+   "ルブシュ県",
+   "ルブリン県",
+   "ヴァルミア＝マズールィ県",
+   "ヴィエルコポルスカ県",
+   "西ポモージェ県"
+  ],
+  "ka": [
+   "დასავლეთ პომერანიის სავოევოდო",
+   "ვარმინო-მაზურის სავოევოდო",
+   "ველიკოპოლსკის სავოევოდო",
+   "კარპატების სავოევოდო",
+   "კუიავო-პომერანიის სავოევოდო",
+   "ლოძის სავოევოდო",
+   "ლუბლინის სავოევოდო",
+   "ლუბუშის სავოევოდო",
+   "მაზოვიეცის სავოევოდო",
+   "მალოპოლსკის სავოევოდო",
+   "ოპოლეს სავოევოდო",
+   "პოდლასის სავოევოდო",
+   "პომერანიის სავოევოდო",
+   "სვიეტოკშის სავოევოდო",
+   "სილეზიის სავოევოდო",
+   "ქვემო სილეზიის სავოევოდო"
+  ],
+  "kn": [
+   "ಒಪೋಲ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಕಡಿಮೆ ಪೋಲೆಂಡ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಕ್ಯುವಿಯನ್-ಪೊಮೆರೇನಿಯನ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಗ್ರೇಟರ್ ಪೋಲೆಂಡ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಪೊಡ್ಲಾಸ್ಕಿ ವಾಯಿವೋಡೆಶಿಪ್",
+   "ಪೋಡ್ಕಾರ್ಪಕ್ಕಿ ವಾಯಿವೋಡೆಶಿಪ್",
+   "ಪೋಮರೇನಿಯನ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಮಾವೋವಿಯನ್ ವಾಯಿವೋಡೆಶಿಪ್",
+   "ಲುಬಸ್ಜ್ ವಾಯಿವೋಡೆಶಿಪ್",
+   "ಲುಬ್ಲಿನ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಲೋಡ್ಜ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಲೋವರ್ ಸೈಲ್ಸಿಯನ್ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ವಾರ್ಮಿಯನ್-ಮಸ್ಯರಿಯನ್ ವಾಯಿವೋಡೆಶಿಪ್",
+   "ವೆಸ್ಟ್ ಪೊಮೆರನಿಯನ್ ವಾಯಿವೋಡೆಶಿಪ್",
+   "ಶ್ವೇಟೋಕ್ರೋಜ್ಕಿ ವಾಯಿವೊಡೆಶಿಪ್",
+   "ಸೈಲ್ಸಿಯನ್ ವಾಯಿವೊಡೆಶಿಪ್"
+  ],
+  "ko": [
+   "돌니실롱스크주",
+   "루부시주",
+   "루블린주",
+   "마워폴스카주",
+   "마조프셰주",
+   "바르미아마주리주",
+   "비엘코폴스카주",
+   "서포모제주",
+   "시비엥토크시스키에주",
+   "실롱스크주",
+   "오폴레주",
+   "우치주",
+   "쿠야비포모제주",
+   "포드카르파츠키에주",
+   "포들라스키에주",
+   "포모제주"
+  ],
+  "ky": [
+   "Мазовия воеводалыгы",
+   "Ополе воеводалыгы"
+  ],
+  "lb": [
+   "Woiwodschaft Schlesien",
+   "Woiwodschaft Westpommern"
+  ],
+  "lt": [
+   "Didžiosios Lenkijos vaivadija",
+   "Kujavijos Pamario vaivadija",
+   "Liublino vaivadija",
+   "Liubušo vaivadija",
+   "Lodzės vaivadija",
+   "Mazovijos vaivadija",
+   "Mažosios Lenkijos vaivadija",
+   "Opolės vaivadija",
+   "Pakarpatės vaivadija",
+   "Palenkės vaivadija",
+   "Pamario vaivadija",
+   "Silezijos vaivadija",
+   "Vakarų Pamario vaivadija",
+   "Varmijos Mozūrų vaivadija",
+   "Švento Kryžiaus vaivadija",
+   "Žemutinės Silezijos vaivadija"
+  ],
+  "lv": [
+   "Kujāvijas-Pomožes vojevodiste",
+   "Lejassilēzijas vojevodiste",
+   "Lielpolijas vojevodiste",
+   "Lodzas vojevodiste",
+   "Lubušas vojevodiste",
+   "Mazovijas vojevodiste",
+   "Mazpolijas vojevodiste",
+   "Opoles vojevodiste",
+   "Piekarpatu vojevodiste",
+   "Podlases vojevodiste",
+   "Pomožes vojevodiste",
+   "Rietumpomožes vojevodiste",
+   "Silēzijas vojevodiste",
+   "Sventokšiskas vojevodiste",
+   "Varmijas-Mazūrijas vojevodiste",
+   "Ļubļinas vojevodiste"
+  ],
+  "mi": [
+   "Pomeranian-ki-te-uru Voivodeship"
+  ],
+  "mk": [
+   "Варминско-мазурско Војводство",
+   "Големополско Војводство",
+   "Долношлеско Војводство",
+   "Западнопоморско Војводство",
+   "Кујавско-поморско Војводство",
+   "Лоѓско Војводство",
+   "Лублинско Војводство",
+   "Лубушко Војводство",
+   "Мазовско Војводство",
+   "Малополско Војводство",
+   "Ополско Војводство",
+   "Подласко Војводство",
+   "Поморско Војводство",
+   "Поткарпатско Војводство",
+   "Светокришко Војводство",
+   "Шлеско Војводство"
+  ],
+  "mn": [
+   "Бага Польш муж",
+   "Их Польш",
+   "Люблин муж",
+   "Ополе муж",
+   "Подкарпат муж",
+   "Подласки муж",
+   "Светокришки муж",
+   "Силези муж",
+   "Өрнөд Померан"
+  ],
+  "mr": [
+   "ओपोल्स्का प्रांत",
+   "कुयास्को-पोमोर्स्का प्रांत",
+   "झाखोज्ञोपोमोर्स्का प्रांत",
+   "डॉल्नोश्लोंस्का प्रांत",
+   "पोट्कर्पाट्स्का प्रांत",
+   "पोडाल्स्का प्रांत",
+   "पोमोर्स्का प्रांत",
+   "माझोव्येत्स्का प्रांत",
+   "मावोपोल्स्का प्रांत",
+   "लुबुस्का प्रांत",
+   "लुबेल्स्का प्रांत",
+   "वार्मिन्स्को-माझुर्स्का प्रांत",
+   "वूत्श्का प्रांत",
+   "व्यील्कोपाल्स्का प्रांत",
+   "श्लोंस्का प्रांत",
+   "श्वेंतोकशिस्का प्रांत"
+  ],
+  "ms": [
+   "Kevoivodaan Silesia Hilir",
+   "Kevoivodaan Łódź",
+   "Wilayah Barat Pomerania",
+   "Wilayah Kujawsko-Pomorskie",
+   "Wilayah Lublin",
+   "Wilayah Lubusz",
+   "Wilayah Malopolskie",
+   "Wilayah Mazowieckie",
+   "Wilayah Opole",
+   "Wilayah Podkarpacie",
+   "Wilayah Podlasie",
+   "Wilayah Pomerania",
+   "Wilayah Silesia",
+   "Wilayah Warminsko-Mazurskie",
+   "Wilayah Wielkopolskie",
+   "Wilayah Święty Krzyż"
+  ],
+  "mt": [
+   "Reġjun ta' Małopolskie",
+   "Vojvodat ta' Pomeranja"
+  ],
+  "nb": [
+   "Ermlandskmasuriske voivodskap",
+   "Helligkorsvoivodskapet",
+   "Kujaviskpommerske voivodskap",
+   "Lillepolske voivodskap",
+   "Lublin voivodskap",
+   "Lubusz voivodskap",
+   "Masoviske voivodskap",
+   "Nederschlesiske voivodskap",
+   "Opole voivodskap",
+   "Podlasie voivodskap",
+   "Pommerske voivodskap",
+   "Schlesiske voivodskap",
+   "Storpolske voivodskap",
+   "Subkarpatiske voivodskap",
+   "Vestpommerske voivodskap",
+   "Łódź voivodskap"
+  ],
+  "nl": [
+   "Ermland-Mazurië",
+   "Koejavië-Pommeren",
+   "Lublin",
+   "Opole",
+   "Woiwodschap Groot-Polen",
+   "Woiwodschap Klein-Polen",
+   "Woiwodschap Lubusz",
+   "Woiwodschap Mazovië",
+   "Woiwodschap Neder-Silezië",
+   "Woiwodschap Podlachië",
+   "Woiwodschap Pommeren",
+   "Woiwodschap Silezië",
+   "Woiwodschap Subkarpaten",
+   "Woiwodschap West-Pommeren",
+   "Woiwodschap Łódź",
+   "Święty Krzyż"
+  ],
+  "pl": [
+   "województwo dolnośląskie",
+   "województwo kujawsko-pomorskie",
+   "województwo lubelskie",
+   "województwo lubuskie",
+   "województwo mazowieckie",
+   "województwo małopolskie",
+   "województwo opolskie",
+   "województwo podkarpackie",
+   "województwo podlaskie",
+   "województwo pomorskie",
+   "województwo warmińsko-mazurskie",
+   "województwo wielkopolskie",
+   "województwo zachodniopomorskie",
+   "województwo łódzkie",
+   "województwo śląskie",
+   "województwo świętokrzyskie"
+  ],
+  "ps": [
+   "اشوی داشکسیه",
+   "سیلزي سفلي",
+   "سیلسیان",
+   "لوبلین ولایت",
+   "لوبوسکي",
+   "لوی پولنډ",
+   "لویدیځ پومراني",
+   "ماسوویان",
+   "وارمي - ماسوري",
+   "ووتسکي",
+   "پودکارپاتسکیه",
+   "پولادسکي",
+   "پومراني",
+   "کوچینی پولنډ ولایت",
+   "کویافسکو-پومورسکي"
+  ],
+  "pt": [
+   "Voivodia da Baixa Silésia",
+   "Voivodia da Cujávia-Pomerânia",
+   "Voivodia da Grande Polónia",
+   "Voivodia da Grande Polônia",
+   "Voivodia da Lubúsquia",
+   "Voivodia da Mazóvia",
+   "Voivodia da Pequena Polónia",
+   "Voivodia da Pequena Polônia",
+   "Voivodia da Podláquia",
+   "Voivodia da Pomerânia",
+   "Voivodia da Pomerânia Ocidental",
+   "Voivodia da Silésia",
+   "Voivodia da Subcarpácia",
+   "Voivodia da Vármia-Masúria",
+   "Voivodia de Lublin",
+   "Voivodia de Opole",
+   "Voivodia de Santa Cruz",
+   "Voivodia de Łódź"
+  ],
+  "qu": [
+   "Hatun Pulunya suyu",
+   "Kunti Pumiranya suyu",
+   "Kuyavya wan Pumiranya suyu",
+   "Lublin suyu",
+   "Lubusz suyu",
+   "Mazowya suyu",
+   "Opole suyu",
+   "Podlakya suyu",
+   "Pumiranya suyu",
+   "Santa Krus suyu",
+   "Silisya suyu",
+   "Uchuy Pulunya suyu",
+   "Urin Silisya suyu",
+   "Warmia-Masurya suyu",
+   "Łódź suyu"
+  ],
+  "ro": [
+   "Voievodatul Sfintei Cruci",
+   "voievodatul Cuiavia și Pomerania",
+   "voievodatul Lublin",
+   "voievodatul Lubusz",
+   "voievodatul Mazovia",
+   "voievodatul Opole",
+   "voievodatul Podlasia",
+   "voievodatul Polonia Mare",
+   "voievodatul Polonia Mică",
+   "voievodatul Pomerania",
+   "voievodatul Pomerania Occidentală",
+   "voievodatul Silezia",
+   "voievodatul Silezia Inferioară",
+   "voievodatul Subcarpatia",
+   "voievodatul Varmia și Mazuria",
+   "voievodatul Łódź"
+  ],
+  "ru": [
+   "Варминьско-Мазурское воеводство",
+   "Великопольское воеводство",
+   "Западно-Поморское воеводство",
+   "Куявско-Поморское воеводство",
+   "Лодзинское воеводство",
+   "Люблинское воеводство",
+   "Любушское воеводство",
+   "Мазовецкое воеводство",
+   "Малопольское воеводство",
+   "Нижнесилезское воеводство",
+   "Опольское воеводство",
+   "Подкарпатское воеводство",
+   "Подляское воеводство",
+   "Поморское воеводство",
+   "Свентокшиское воеводство",
+   "Силезское воеводство"
+  ],
+  "si": [
+   "ඔපොලේ ප්‍රාන්තය",
+   "කුයවියන්-පොමරෙනියන් ප්‍රාන්තය",
+   "පහල සිලෙසියන් වෞඉවොදෙශිප්",
+   "පොඩ්කර්පැකි පළාත",
+   "පොඩ්ලස්කි පළාත",
+   "පොමරෙනියන් පළාත",
+   "බටහිර පොමරෙනියන්",
+   "මහා පෝලන්ත පළාත",
+   "මැසොවියා පළාත",
+   "ලබ්ලින් පළාත",
+   "ලුබුස් ප්‍රාන්තය",
+   "ලෙසර් පෝලන්ත පළාත",
+   "ලෝඩ්ස් ප්‍රාන්තය",
+   "වාර්මියන්මසුරියන් ප්‍රාන්තය",
+   "ස්වයිටොක්ර්සයිකි ප්‍රාන්තය",
+   "සෙලෙසියන් ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Dolnosliezske vojvodstvo",
+   "Kujavsko-pomoranské vojvodstvo",
+   "Lodžské vojvodstvo",
+   "Lubelské vojvodstvo",
+   "Lubuské vojvodstvo",
+   "Malopoľské vojvodstvo",
+   "Mazovské vojvodstvo",
+   "Opolské vojvodstvo",
+   "Podkarpatské vojvodstvo",
+   "Podleské vojvodstvo",
+   "Pomoranské vojvodstvo",
+   "Sliezske vojvodstvo",
+   "Svätokrížske vojvodstvo",
+   "Varmsko-mazurské vojvodstvo",
+   "Veľkopoľské vojvodstvo",
+   "Západopomoranské vojvodstvo"
+  ],
+  "sl": [
+   "Kujavsko-pomorjansko vojvodstvo",
+   "Loško vojvodstvo",
+   "Lublinsko vojvodstvo",
+   "Lubuško vojvodstvo",
+   "Malopoljsko vojvodstvo",
+   "Mazovijsko vojvodstvo",
+   "Opolsko vojvodstvo",
+   "Podkarpatsko vojvodstvo",
+   "Podlaško vojvodstvo",
+   "Pomorjansko vojvodstvo",
+   "Spodnješlezijsko vojvodstvo",
+   "Svetokriško vojvodstvo",
+   "Varmsko-mazursko vojvodstvo",
+   "Velikopoljsko vojvodstvo",
+   "Zahodnopomorjansko vojvodstvo",
+   "Šlezijsko vojvodstvo"
+  ],
+  "sr": [
+   "Варминско-мазурско војводство",
+   "Војводство Великопољско",
+   "Војводство Доње Шлеско",
+   "Војводство Западно Поморје",
+   "Војводство Кујавско-Поморје",
+   "Војводство Лођ",
+   "Војводство Лублин",
+   "Војводство Лубуш",
+   "Војводство Мазовско",
+   "Војводство Малопољско",
+   "Војводство Опоље",
+   "Војводство Подласко",
+   "Војводство Поморје",
+   "Војводство Светокришко",
+   "Војводство Шлеско",
+   "Војводство поткарпатско"
+  ],
+  "sv": [
+   "Ermland-Masuriens vojvodskap",
+   "Kujavien-Pommerns vojvodskap",
+   "Lillpolens vojvodskap",
+   "Lublins vojvodskap",
+   "Lubusz vojvodskap",
+   "Masoviens vojvodskap",
+   "Nedre Karpaternas vojvodskap",
+   "Nedre Schlesiens vojvodskap",
+   "Opole vojvodskap",
+   "Podlasiens vojvodskap",
+   "Pommerns vojvodskap",
+   "Schlesiens vojvodskap",
+   "Storpolens vojvodskap",
+   "Västpommerns vojvodskap",
+   "Łódź vojvodskap",
+   "Święty Krzyż vojvodskap"
+  ],
+  "ta": [
+   "ஓபோலே ஓய்வோடேஷிப்",
+   "கிரேட்டர் பொலன்ட் ஓய்வொதேஷிப்",
+   "குய்யாவின்-போமெரனின் ஓய்வோடேஷிப்",
+   "சிலேசியான் ஓய்வொதேஷிப்",
+   "போட்லஸ்கியே ஓய்வோடேஷிப்",
+   "போத்கர்ப்பாக்கியே ஓய்வோடேஷிப்",
+   "போமெரனின் ஓய்வோடேஷிப்",
+   "மசோவின் ஓய்வோடேஷிப்",
+   "மேற்கு போமெரனின் ஓய்வோடேஷிப்",
+   "லுபிளின் ஓய்வோடேஷிப்",
+   "லூபஸ்ஸ் ஓய்வொடேஷிப்",
+   "லெஸ்ஸர் போலந்து ஓய்வோடேஷிப்",
+   "லொட்ஸ் ஓய்வோடேஷிப்",
+   "லோவெர் சிலேசியன் ஓய்வோடேஷிப்",
+   "வார்மிங் -மைசூரின் ஓய்வொடேஷிப்",
+   "ஸ்விட்ஓக்கறயசகியே ஓய்வோடேஷிப்"
+  ],
+  "te": [
+   "ఓపోల్ వోయివోడెషిప్",
+   "కుయావియన్-పొమరేనియన్ వోయివోడెషిప్",
+   "గ్రోటర్ పోలండ్ వాయివోడెషిప్",
+   "పశ్చిమ పొమెరేనియన్ వోయివోడెషిప్",
+   "పోడ్కార్పాకీ వోయివోడెషిప్",
+   "పోడ్లాస్కీ వోయివోడెషిప్",
+   "పోమరేనియన్ వోయివోడెషిప్",
+   "మాసోవియన్ వాయివోడెషిప్",
+   "లుబ్లిన్ వోయివోడెషిప్",
+   "లూబస్ వోయివోడెషిప్",
+   "లెస్సర్ పోలండ్ వోయివోడెషిప్",
+   "లోడ్జ్ వోయివోడెషిప్",
+   "లోయర్ సిలేసియన్ వాయివోడెషిప్",
+   "వార్మిమాయన్-మాసూరియన్ వోయివోడెషిప్",
+   "సిలేసియన్ వోయవోడెషిప్",
+   "స్వయిటోకోజిస్కీ వోయివోడెషిప్"
+  ],
+  "th": [
+   "จังหวัดกูยาวือ-ปอมอแช",
+   "จังหวัดชฟีแยนตือ-กชึช",
+   "จังหวัดชล็อนสก์",
+   "จังหวัดดอลนือชล็อนสก์",
+   "จังหวัดปอดลาแช",
+   "จังหวัดปอตการ์ปาแช",
+   "จังหวัดปอมอแช",
+   "จังหวัดปอมอแชซาคอดแญ",
+   "จังหวัดมาซอฟแช",
+   "จังหวัดมาวอปอลสกา",
+   "จังหวัดลูบลิน",
+   "จังหวัดลูบุช",
+   "จังหวัดวาร์เมีย-มาซูรือ",
+   "จังหวัดวีแยลกอปอลสกา",
+   "จังหวัดวุช",
+   "จังหวัดออปอแล"
+  ],
+  "tr": [
+   "Alt Karpatya Voyvodalığı",
+   "Aşağı Silezya Voyvodalığı",
+   "Batı Pomeranya Voyvodalığı",
+   "Büyük Polonya Voyvodalığı",
+   "Kuyavya-Pomeranya Voyvodalığı",
+   "Küçük Polonya Voyvodalığı",
+   "Lublin Voyvodalığı",
+   "Lubusz Voyvodalığı",
+   "Mazovya Voyvodalığı",
+   "Opole Voyvodalığı",
+   "Podlakya Voyvodalığı",
+   "Pomeranya Voyvodalığı",
+   "Silezya Voyvodalığı",
+   "Varmiya-Mazurya Voyvodalığı",
+   "Łódź Voyvodalığı",
+   "Świętokrzyskie Voyvodalığı"
+  ],
+  "tt": [
+   "Бөек Пүлшә воеводалыгы",
+   "Вармия-Мазурия воеводалыгы",
+   "Карпат яны воеводалыгы",
+   "Луҗ воеводалыгы",
+   "Лүблин воеводалыгы",
+   "Мазовия воеводалыгы",
+   "Подлясье воеводалыгы",
+   "Силезия воеводалыгы",
+   "Түбән Силезия воеводалыгы"
+  ],
+  "uk": [
+   "Вармінсько-Мазурське воєводство",
+   "Великопольське воєводство",
+   "Західнопоморське воєводство",
+   "Куявсько-Поморське воєводство",
+   "Лодзинське воєводство",
+   "Люблінське воєводство",
+   "Любуське воєводство",
+   "Мазовецьке воєводство",
+   "Малопольське воєводство",
+   "Нижньосілезьке воєводство",
+   "Опольське воєводство",
+   "Поморське воєводство",
+   "Підкарпатське воєводство",
+   "Підляське воєводство",
+   "Свентокшиське воєводство",
+   "Сілезьке воєводство"
+  ],
+  "ur": [
+   "اصغر پولینڈ صوبہ",
+   "اوپولے صوبہ",
+   "اکبر پولینڈ صوبہ",
+   "زیریں سیلیزیا صوبہ",
+   "سیلیزیا صوبہ",
+   "شوئینتوشوسکیہ صوبہ",
+   "صوبہ ماسووی",
+   "لوبلین صوبہ",
+   "لوبوش صوبہ",
+   "مغربی پومرانیا صوبہ",
+   "وارمیا-ماسوریا صوبہ",
+   "ووچ صوبہ",
+   "پودلاسکیہ صوبہ",
+   "پودکرپاسکیہ صوبہ",
+   "پومرانیا صوبہ",
+   "کویاوی-پومرانیا صوبہ"
+  ],
+  "uz": [
+   "Gʻarbiy Pomeran Voivodligi",
+   "Kichik Polsha",
+   "Lublin voyevodaligi",
+   "Mazoviya",
+   "Quyi Sileziya voyevodaligi",
+   "Warmian-Masurian voyevodaligi"
+  ],
+  "vi": [
+   "Dolnośląskie",
+   "Kujawsko-Pomorskie",
+   "Lubelskie",
+   "Lubuskie",
+   "Mazowieckie",
+   "Małopolskie",
+   "Opolskie",
+   "Podkarpackie",
+   "Podlaskie",
+   "Pomorskie",
+   "Warmińsko-Mazurskie",
+   "Wielkopolskie",
+   "Zachodniopomorskie",
+   "Łódzkie",
+   "Śląskie",
+   "Świętokrzyskie"
+  ],
+  "zh": [
+   "下希隆斯克省",
+   "卢布斯卡省",
+   "卢布林省",
+   "喀尔巴阡山麓省",
+   "喀爾巴阡山麓省",
+   "圣十字省",
+   "大波兰省",
+   "大波蘭省",
+   "奥波莱省",
+   "奧波萊省",
+   "小波兰省",
+   "小波蘭省",
+   "希隆斯克省",
+   "库亚维滨海省",
+   "庫亞維濱海省",
+   "波德拉謝省",
+   "波德拉谢省",
+   "滨海省",
+   "濱海省",
+   "瓦尔米亚-马祖里省",
+   "瓦爾米亞-馬祖里省",
+   "盧布斯卡省",
+   "罗兹省",
+   "聖十字省",
+   "西滨海省",
+   "西濱海省",
+   "馬佐夫舍省",
+   "马佐夫舍省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Białystok",
+   "Bydgoszcz",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gdansk",
+   "Gdynia",
+   "Katowice",
+   "Krakau",
+   "Lublin",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Warskou",
+   "Łódź"
+  ],
+  "am": [
+   "ሽጨቺን",
+   "ካቶቪጸ",
+   "ክራካው",
+   "ዉች",
+   "ዋርሶው",
+   "ግዳስንክ",
+   "ፖዝነኝ"
+  ],
+  "ar": [
+   "أولشتين",
+   "إلبلنغ",
+   "بوتسك",
+   "بوزنان",
+   "بياويستوك",
+   "بيدغوشتش",
+   "بيطوم",
+   "بييلسكو-بياوا",
+   "تشيستوخوفا",
+   "تورون",
+   "تيتشي",
+   "جيشوف",
+   "دابروفا غورنيزا",
+   "رادوم",
+   "رودا شلاسكا",
+   "ريبنيك",
+   "زابجه",
+   "سوسنوفييتس",
+   "شتشيتشين",
+   "غدانسك",
+   "غدينيا",
+   "غليفيتسه",
+   "غورجوف ويلكوبولسكي",
+   "كاتوفيتسه",
+   "كراكوف",
+   "كيلسي",
+   "لوبلين",
+   "وارسو",
+   "وودج"
+  ],
+  "ay": [
+   "Szczecin",
+   "Varsovia"
+  ],
+  "az": [
+   "Belostok",
+   "Belsko-Byala",
+   "Bıdqoş",
+   "Elblonq",
+   "Jeşuv",
+   "Katovitse",
+   "Keltse",
+   "Krakov",
+   "Lodz",
+   "Lyublin",
+   "Olştın",
+   "Plotsk",
+   "Poznan",
+   "Qdansk",
+   "Qdnya",
+   "Qliviçe",
+   "Qojuv-Velkopolski",
+   "Radom",
+   "Sosnoves",
+   "Torun",
+   "Varşava",
+   "Çenstoxova",
+   "Şetsin"
+  ],
+  "be": [
+   "Беласток",
+   "Бельска-Бяла",
+   "Быдгашч",
+   "Бытам",
+   "Варшава",
+   "Гданьск",
+   "Гдыня",
+   "Глівіцы",
+   "Гожаў Велькапольскі",
+   "Дамброва-Гурніча",
+   "Жэшаў",
+   "Забжэ",
+   "Катавіцы",
+   "Кельцы",
+   "Кракаў",
+   "Лодзь",
+   "Люблін",
+   "Ольштын",
+   "Плоцк",
+   "Познань",
+   "Радам",
+   "Руда Слёнска",
+   "Рыбнік",
+   "Сасновец",
+   "Торунь",
+   "Тыхы",
+   "Чэнстахова",
+   "Шчэцін",
+   "Эльблёнг"
+  ],
+  "bg": [
+   "Белско Бяла",
+   "Бидгошч",
+   "Битом",
+   "Бялисток",
+   "Варшава",
+   "Гданск",
+   "Гдиня",
+   "Гливице",
+   "Гожов Велкополски",
+   "Домброва Гурнича",
+   "Елбльонг",
+   "Жешов",
+   "Забже",
+   "Катовице",
+   "Келце",
+   "Краков",
+   "Лодз",
+   "Люблин",
+   "Олщин",
+   "Плоцк",
+   "Познан",
+   "Радом",
+   "Рибник",
+   "Руда Шльонска",
+   "Сосновец",
+   "Тихи",
+   "Торун",
+   "Ченстохова",
+   "Шчечин"
+  ],
+  "bn": [
+   "অস্টেন",
+   "উজ",
+   "এলব্ল্যাগ",
+   "ওয়ারশ",
+   "কাতোভিসে",
+   "কিলসে",
+   "ক্রাকুফ",
+   "গদান্সক",
+   "গরজও উইলকোপোলস্কি",
+   "গিদেনিয়া",
+   "গ্লিউইচ",
+   "চেজটোকা",
+   "জাব্জ",
+   "ডাব্রুয়া গরনিকাজা",
+   "তাইচায়",
+   "তোরান",
+   "পুওৎস্ক",
+   "পোজনান",
+   "বাইট্ম",
+   "বিদগশ্চ",
+   "বিয়ালিস্টক",
+   "বিয়েলস্ক-বিয়ালা",
+   "রিবনিক",
+   "রেডম",
+   "রেসঊ",
+   "রোদা স্লাস্কা",
+   "লাবলিন",
+   "সসনোয়েক",
+   "স্টাজিন"
+  ],
+  "bo": [
+   "ཕྰོ་ཟོ་ནན།",
+   "ཝར་སོ།"
+  ],
+  "bs": [
+   "Białystok",
+   "Gdańsk",
+   "Gradska regija Katowica",
+   "Katowice",
+   "Kraków",
+   "Lublin",
+   "Rzeszów",
+   "Szczecin",
+   "Varšava",
+   "Zabže",
+   "Łódź"
+  ],
+  "ca": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Cracòvia",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varsòvia",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ckb": [
+   "بیاویستۆک",
+   "تۆرون",
+   "شچێچین",
+   "لوبلین",
+   "وارشۆ",
+   "ووچ",
+   "پۆزنان",
+   "ژێشووف",
+   "کاتۆڤیتسە",
+   "کڕاکۆف",
+   "کێلسی",
+   "گدانسک",
+   "گدینیا"
+  ],
+  "cs": [
+   "Bydhošť",
+   "Bytom",
+   "Bílsko-Bělá",
+   "Bělostok",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdaňsk",
+   "Gdyně",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katovice",
+   "Katovická konurbace",
+   "Kielce",
+   "Krakov",
+   "Lodž",
+   "Lublin",
+   "Olštýn",
+   "Poznaň",
+   "Płock",
+   "Radom",
+   "Rybnik",
+   "Slezská Ruda",
+   "Sosnovec",
+   "Toruň",
+   "Tychy",
+   "Varšava",
+   "Zabrze",
+   "Čenstochová",
+   "Řešov",
+   "Štětín"
+  ],
+  "cy": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warsaw",
+   "Zabrze",
+   "Łódź"
+  ],
+  "da": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Stettin",
+   "Toruń",
+   "Tychy",
+   "Warszawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "de": [
+   "Białystok",
+   "Bielitz-Biala",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Danzig",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdynia",
+   "Gleiwitz",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakau",
+   "Lublin",
+   "Olsztyn",
+   "Posen",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Stettin",
+   "Toruń",
+   "Tychy",
+   "Warschau",
+   "Zabrze",
+   "Łódź"
+  ],
+  "dv": [
+   "ކެޓޮވިސް"
+  ],
+  "el": [
+   "Έλμπλονγκ",
+   "Όλστιν",
+   "Βαρσοβία",
+   "Γκλιβίτσε",
+   "Γκντίνια",
+   "Γκντανσκ",
+   "Γκόζουφ Βιελκοπόλσκι",
+   "Ζάμπζε",
+   "Ζέσουφ",
+   "Κίελτσε",
+   "Κατοβίτσε",
+   "Κρακοβία",
+   "Λοτζ",
+   "Λούμπλιν",
+   "Μπίντγκοστς",
+   "Μπίτομ",
+   "Μπιέλσκο-Μπιάουα",
+   "Μπιαουίστοκ",
+   "Ντομπρόβα Γκουρνίτσα",
+   "Πουότσκ",
+   "Πόζναν",
+   "Ράντομ",
+   "Ρίμπνικ",
+   "Ρούντα Σλόνσκα",
+   "Σοσνόβιετς",
+   "Στσέτσιν",
+   "Τίχι",
+   "Τσενστοχόβα",
+   "Τόρουν",
+   "αστική περιοχή του Κατοβίτσε"
+  ],
+  "en": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Katowice urban area",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Poznań",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warsaw",
+   "Zabrze",
+   "Łódź"
+  ],
+  "eo": [
+   "Bielsko-Biała",
+   "Bjalistoko",
+   "Bydgoszcz",
+   "Bytom",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdansko / Dancigo",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakovo",
+   "Lodzo",
+   "Lublino",
+   "Olsztyn",
+   "Poznano",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varsovio",
+   "Zabrze",
+   "Ĉenstoĥovo"
+  ],
+  "es": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Cracovia",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdansk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Lodz",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Resovia",
+   "Ruda Śląska",
+   "Rybnik",
+   "Sosnowiec",
+   "Szczecin",
+   "Torún",
+   "Tychy",
+   "Varsovia",
+   "Zabrze",
+   "Área urbana de Silesia Superior"
+  ],
+  "et": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varssavi",
+   "Zabrze",
+   "Łódź"
+  ],
+  "eu": [
+   "Bialystok",
+   "Bielsko-Biala",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakovia",
+   "Lublin",
+   "Olsztyn",
+   "Plock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varsovia",
+   "Zabrze",
+   "Łódź"
+  ],
+  "fa": [
+   "البلنگ",
+   "الشتین",
+   "بیاویستوک",
+   "بیتوم",
+   "بیدگوشچ",
+   "بیلسکو بیاوا",
+   "ترونی",
+   "تیشی",
+   "دومبرووه گورنیچا",
+   "رادوم",
+   "ربنیک",
+   "رودا شلوسکا",
+   "زابژه",
+   "ساسنوویتس",
+   "شچچین",
+   "لوبلین",
+   "ورشو",
+   "ووج",
+   "پوتسک",
+   "پوزنان",
+   "چستوهووا",
+   "ژشوف",
+   "کاتوویتس",
+   "کراکوف",
+   "کیلتس",
+   "گدانسک",
+   "گدنیا",
+   "گلیویتسه",
+   "گورژوف ویلکوپولسکی"
+  ],
+  "fi": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakova",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varsova",
+   "Zabrze",
+   "Łódź"
+  ],
+  "fj": [
+   "Kraków",
+   "Warszawa",
+   "Łódź"
+  ],
+  "fo": [
+   "Gdańsk",
+   "Katowice",
+   "Stettin",
+   "Warszawa",
+   "Łódź"
+  ],
+  "fr": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Cracovie",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Région urbaine de Katowice",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varsovie",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ga": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Vársá",
+   "Zabrze",
+   "Łódź"
+  ],
+  "gl": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Cracovia",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Lublin",
+   "Olsztyn",
+   "Poznan",
+   "Radom",
+   "Rzeszów",
+   "Szczecin",
+   "Toruń",
+   "Varsovia",
+   "Zabrze",
+   "Łódź"
+  ],
+  "gn": [
+   "Katowice",
+   "Varsóvia"
+  ],
+  "gu": [
+   "એલબ્લેગ",
+   "ઓલ્સઝટીન",
+   "કિએલ્સ",
+   "કેટોવાઇસ",
+   "ક્રેકોવ",
+   "ગડીન્યા",
+   "ગદાન્સ્ક",
+   "ગોર્ઝૉવ વૈલ્કોપોલ્સ્કી",
+   "ગ્લિવાઇસ",
+   "ઝેઝોવ",
+   "ઝેબ્રાઝે",
+   "ઝેસ્ટોચોવા",
+   "ટિચી",
+   "ટોરન",
+   "દબ્રોવા ગોર્નિક્ઝા",
+   "પોઝ્નાન",
+   "પ્લોક",
+   "બાયટોમ",
+   "બાયડિગોસ્ક",
+   "બાયાલિસ્ટોક",
+   "બીએલ્સ્કો-બિઆલા",
+   "રાયબનિક",
+   "રૂડા સ્લાસ્કા",
+   "રેડમ",
+   "લુબ્લિન",
+   "લોડ્જ",
+   "વૉરસો",
+   "શ્ટેચિન",
+   "સોસ્નોવિએક"
+  ],
+  "ha": [
+   "Lublin",
+   "Warszawa"
+  ],
+  "he": [
+   "אולשטין",
+   "אלבלונג",
+   "ביאליסטוק",
+   "בידגושץ'",
+   "ביטום",
+   "ביילסקו-ביאלה",
+   "גדיניה",
+   "גדנסק",
+   "גוז'וב ויילקופולסקי",
+   "גליביצה",
+   "דומברובה גורניצ'ה",
+   "ורשה",
+   "ז'שוב",
+   "זאבז'ה",
+   "טורון",
+   "טיכי",
+   "לובלין",
+   "לודז'",
+   "סוסנוביץ",
+   "פוזנן",
+   "פלוצק",
+   "צ'נסטוחובה",
+   "קטוביץ",
+   "קטוביצה",
+   "קיילצה",
+   "קרקוב",
+   "ראדום",
+   "רודה שלונסקה",
+   "ריבניק",
+   "שצ'צ'ין"
+  ],
+  "hi": [
+   "एल्बलाग",
+   "ओल्श्तिन",
+   "कातोवित्से",
+   "क्येल्त्से",
+   "क्राकुव",
+   "गोरज़ोव वीएलकोपोलस्की",
+   "ग्दिनिया",
+   "ग्लिवित्से",
+   "चेंस्तोख़ोवा",
+   "ज़ाबझ़े",
+   "झ़ेशुव",
+   "डबरोवा गोरनिकजा",
+   "डांस्क",
+   "तिची",
+   "तोरुन्य",
+   "पोज़नान्य",
+   "प्वोत्स्क",
+   "बितोम",
+   "बिदगोश्च",
+   "ब्याविस्तोक",
+   "ब्येल्स्को-ब्यावा",
+   "रादोम",
+   "रिबनिक",
+   "रूडा सलास्का",
+   "लुबलिन",
+   "वारसॉ",
+   "वुच",
+   "श्चेचिन",
+   "सोस्नोव्येत्स"
+  ],
+  "hr": [
+   "Białystok",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gdanjsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakov",
+   "Lublin",
+   "Olsztyn",
+   "Poznanj",
+   "Płock",
+   "Radom",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Varšava",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ht": [
+   "Gdańsk",
+   "Vasovi"
+  ],
+  "hu": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakkó",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varsó",
+   "Zabrze",
+   "Łódź"
+  ],
+  "hy": [
+   "Բելոստոկ",
+   "Բելսկո Բլայա",
+   "Բըդգոշչ",
+   "Բիտոմ",
+   "Գդանսկ",
+   "Գդինյա",
+   "Գլիվիցե",
+   "Գորժուվ-Վելկապոլսկացի",
+   "Դոմբրովա-Գուրնիչա",
+   "Զաբժե",
+   "Էլբլոնգ",
+   "Թորուն",
+   "Ժեշուվ",
+   "Լյուբլին",
+   "Լոձ",
+   "Կատովիցե",
+   "Կելցե",
+   "Կրակով",
+   "Շչեցին",
+   "Չեստոխովա",
+   "Պլոցկ",
+   "Պոզնան",
+   "Ռադոմ",
+   "Ռիբնիկ",
+   "Ռուդա Սլյոնսկայա",
+   "Սոսնովեց",
+   "Վարշավա",
+   "Տիխի",
+   "Օլշտին"
+  ],
+  "id": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warsawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "is": [
+   "Białystok",
+   "Bydgoszcz",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gdańsk",
+   "Katowice",
+   "Kielce",
+   "Kraká",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Rzeszów",
+   "Szczecin",
+   "Varsjá",
+   "Łódź"
+  ],
+  "it": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Cracovia",
+   "Częstochowa",
+   "Danzica",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Lublino",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Stettino",
+   "Toruń",
+   "Tychy",
+   "Varsavia",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ja": [
+   "ウッチ",
+   "エルブロンク",
+   "オルシュティン",
+   "カトヴィツェ",
+   "キェルツェ",
+   "クラクフ",
+   "グダニスク",
+   "グディニャ",
+   "グリヴィツェ",
+   "ゴジュフ・ヴィエルコポルスキ",
+   "ザブジェ",
+   "シュチェチン",
+   "ジェシュフ",
+   "ソスノヴィエツ",
+   "チェンストホヴァ",
+   "ティヒ",
+   "トルン",
+   "ドンブロヴァ・グルニチャ",
+   "ビェルスコ＝ビャワ",
+   "ビトム",
+   "ビャウィストク",
+   "ブィドゴシュチュ",
+   "プウォツク",
+   "ポズナン",
+   "ラドム",
+   "リブニク",
+   "ルダ・シロンスカ",
+   "ルブリン",
+   "ワルシャワ"
+  ],
+  "ka": [
+   "ბელოსტოკი",
+   "ბიდგოშჩი",
+   "ბიელსკო-ბიალა",
+   "გდანსკი",
+   "გდინია",
+   "ვარშავა",
+   "კატოვიცე",
+   "კელცე",
+   "კრაკოვი",
+   "ლოძი",
+   "ლუბლინი",
+   "ოლშტინი",
+   "პოზნანი",
+   "რადომი",
+   "ტორუნი",
+   "შჩეცინი",
+   "ჩენსტოხოვა"
+  ],
+  "kk": [
+   "Варшава",
+   "Гданьск",
+   "Гливице",
+   "Катовице",
+   "Краков",
+   "Лодзь",
+   "Познань",
+   "Щецин"
+  ],
+  "kl": [
+   "Białystok",
+   "Bydgoszcz",
+   "Gdańsk",
+   "Katowice",
+   "Kraków",
+   "Lublin",
+   "Rzeszów",
+   "Szczecin",
+   "Warszawa",
+   "Łódź"
+  ],
+  "kn": [
+   "ಎಲ್ಬ್ಲಾಗ್",
+   "ಓಲ್ಸ್ಜಾಟಿನ್",
+   "ಕತೋವೀಸ್ಸ",
+   "ಕೀಲ್ಸೆ",
+   "ಕ್ರಾಕೊವ್",
+   "ಗಡಿಣ್ಯ",
+   "ಗೊರ್ಜೊ ವೋಲ್ಕೊಪೊಲ್ಸ್ಕಿ",
+   "ಗ್ಲಿವಿಸ್",
+   "ಝಬ್ರೇಜ್ಹ್",
+   "ಝಸ್ಝೊವ್",
+   "ಝೆಸ್ಟೋಚೋವಾ",
+   "ಟೂರನ್",
+   "ಟೈಖಿ ,",
+   "ಡಬ್ರೋವಾ ಗೊರ್ನಿಜಾ",
+   "ಡ್ಯಾನ್ಸ್ಕ್/ಡ್ಯಾಂಜಿಗ್",
+   "ಪೋಜ್ನ್ಯಾನ",
+   "ಪ್ಲೋಕ್",
+   "ಬಿಯಾಲೈಸ್ಟಾಕ್",
+   "ಬೈಟಮ್",
+   "ಬೈಡ್ಗೋಸ್",
+   "ಬೈಲ್ಸ್ಕೊ-ಬಿಯಾಲಾ",
+   "ರಾಡೋಮ್",
+   "ರುಡ ಸ್ಲಾಸ್ಕ",
+   "ರೈಬ್ನಿಕ್",
+   "ಲೂಬ್ಲಿನ್",
+   "ಲೋಡ್ಝ್",
+   "ವಾರ್ಸಾ",
+   "ಸೊಸ್ನೋನಿಕ್",
+   "ಸ್ಟೆಟ್ಟಿನ್"
+  ],
+  "ko": [
+   "고주프비엘코폴스키",
+   "그단스크",
+   "그디니아",
+   "글리비체",
+   "동브로바구르니차",
+   "라돔",
+   "루다실롱스카",
+   "루블린",
+   "리브니크",
+   "바르샤바",
+   "비드고슈치",
+   "비아위스토크",
+   "비엘스코비아와",
+   "비톰",
+   "소스노비에츠",
+   "슈체친",
+   "엘블롱크",
+   "올슈틴",
+   "우치",
+   "자브제",
+   "제슈프",
+   "쳉스토호바",
+   "카토비체",
+   "크라쿠프",
+   "키엘체",
+   "토룬",
+   "티히",
+   "포즈난",
+   "프워츠크"
+  ],
+  "ku": [
+   "Katovîts",
+   "Kraków",
+   "Tychy",
+   "Warşova"
+  ],
+  "ky": [
+   "Быдгощ",
+   "Варшава",
+   "Гданьск",
+   "Гдыня",
+   "Жешув",
+   "Катовице",
+   "Краков",
+   "Люблин шаары",
+   "Познань",
+   "Торунь"
+  ],
+  "lb": [
+   "Bielsko-Biała",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gdańsk",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakau",
+   "Lublin",
+   "Poznań",
+   "Rybnik",
+   "Rzeszów",
+   "Szczecin",
+   "Toruń",
+   "Warschau",
+   "Łódź"
+  ],
+  "lt": [
+   "Balstogė",
+   "Belsko-Biala",
+   "Bydgoščius",
+   "Bytomas",
+   "Dombrova Gurniča",
+   "Elbingas",
+   "Gdanskas",
+   "Gdynė",
+   "Glivicės",
+   "Gožuvas",
+   "Katovicai",
+   "Kelcai",
+   "Krokuva",
+   "Liublinas",
+   "Lodzė",
+   "Olštynas",
+   "Plockas",
+   "Poznanė",
+   "Radomas",
+   "Rybnikas",
+   "Silezijos Ruda",
+   "Sosnovecas",
+   "Torunė",
+   "Tychos",
+   "Varšuva",
+   "Zabžas",
+   "Čenstakava",
+   "Ščecinas",
+   "Žešuvas"
+  ],
+  "lv": [
+   "Belsko-Bjala",
+   "Bidgošča",
+   "Bitoma",
+   "Bjalistoka",
+   "Dombrova Gurņiča",
+   "Elblonga",
+   "Gdaņska",
+   "Gdiņa",
+   "Glivice",
+   "Gožova Velkopolska",
+   "Katovice",
+   "Kelce",
+   "Krakova",
+   "Lodza",
+   "Olština",
+   "Plocka",
+   "Poznaņa",
+   "Radoma",
+   "Ribņika",
+   "Ruda Slonska",
+   "Sosnoveca",
+   "Tihi",
+   "Toruņa",
+   "Varšava",
+   "Zabže",
+   "Čenstohova",
+   "Ļubļina",
+   "Ščecina",
+   "Žešova"
+  ],
+  "mg": [
+   "Białystok",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gdańsk",
+   "Gdynia",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Stettin",
+   "Varsôvia"
+  ],
+  "mi": [
+   "Bydgoszcz",
+   "Gdańsk",
+   "Katowice",
+   "Pakangakite",
+   "Szczecin"
+  ],
+  "mk": [
+   "Бидгошч",
+   "Битом",
+   "Бјалисток",
+   "Бјелско-Бјала",
+   "Варшава",
+   "Гдањск",
+   "Гдиња",
+   "Гливице",
+   "Гожув Вјелкополски",
+   "Домброва Горњича",
+   "Елблонг",
+   "Жешув",
+   "Забже",
+   "Катовице",
+   "Келце",
+   "Краков",
+   "Лоѓ",
+   "Лублин",
+   "Олштин",
+   "Плоцк",
+   "Познањ",
+   "Радом",
+   "Рибњик",
+   "Сосновјец",
+   "Тихи",
+   "Торуњ",
+   "Ченстохова",
+   "Шчеќин"
+  ],
+  "ml": [
+   "ക്രാക്കോവ്",
+   "ഗ്ദാൻസ്ക്",
+   "വാഴ്‌സ"
+  ],
+  "mn": [
+   "Белосток",
+   "Быдгощ",
+   "Бьелско-Бяла",
+   "Варшав",
+   "Гданьск",
+   "Жешув",
+   "Катовице",
+   "Краков",
+   "Лодзь",
+   "Люблин",
+   "Познань",
+   "Торунь",
+   "Шчецин",
+   "Эльблонг"
+  ],
+  "mr": [
+   "एलब्लॅग",
+   "ऑल्स्झटीन",
+   "कातोवित्सा",
+   "केल्स",
+   "क्राकूफ",
+   "क्‍झेस्‍तोचोवा",
+   "गडिन्या",
+   "गदान्स्क",
+   "गॉर्झोव वैकोपोलस्की",
+   "ग्लिवाईस",
+   "झॅबरझ",
+   "झेशुफ",
+   "टिकी",
+   "टूरन",
+   "दाब्रोवा गोरीन्झा",
+   "पॉक",
+   "पोझ्नान",
+   "बायटोम",
+   "बिअल्‍स्‍को -बिअला",
+   "बिदुगोश्ट",
+   "ब्याविस्तोक",
+   "राडॉम",
+   "रिबनिक",
+   "रुडा स्लस्क",
+   "लुब्लिन",
+   "वर्झावा",
+   "वूत्श",
+   "श्टेचिन",
+   "सोस्नोव्हिएक"
+  ],
+  "ms": [
+   "Białystok",
+   "Bielsko-Biala",
+   "Bydgoszcz",
+   "Bytom",
+   "Czestochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Torun",
+   "Tychy",
+   "Warsaw",
+   "Zabrze",
+   "Łódź"
+  ],
+  "mt": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Częstochowa",
+   "Gdańsk",
+   "Gdynia",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Krakovja",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Szczecin",
+   "Toruń",
+   "Varsavja",
+   "Łódź"
+  ],
+  "my": [
+   "ကရားကော့မြို့",
+   "ဝါဆောမြို့"
+  ],
+  "nb": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warszawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ne": [
+   "क्याटोभिस",
+   "ग्लिविस",
+   "पोज्नान",
+   "बिल्यस्टोक",
+   "वार्सा"
+  ],
+  "nl": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Krakau",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warschau",
+   "Zabrze",
+   "Łódź"
+  ],
+  "om": [
+   "Warszawa"
+  ],
+  "pa": [
+   "ਕਰਾਕੋਵ",
+   "ਵਾਰਸਾ"
+  ],
+  "pl": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Konurbacja górnośląska",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Poznań",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warszawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ps": [
+   "شچېچېن",
+   "وارسا"
+  ],
+  "pt": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Cracóvia",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Estetino",
+   "Gdansk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Toruń",
+   "Tychy",
+   "Varsóvia",
+   "Zabrze",
+   "Łódź"
+  ],
+  "qu": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Radom",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Tychy",
+   "Warszawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "rn": [
+   "Kraków",
+   "Warszawa"
+  ],
+  "ro": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Cracovia",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varșovia",
+   "Zabrze",
+   "Łódź"
+  ],
+  "ru": [
+   "Белосток",
+   "Бельско-Бяла",
+   "Быдгощ",
+   "Бытом",
+   "Варшава",
+   "Гданьск",
+   "Гдыня",
+   "Гливице",
+   "Гожув-Велькопольский",
+   "Домброва-Гурнича",
+   "Жешув",
+   "Забже",
+   "Катовице",
+   "Кельце",
+   "Краков",
+   "Лодзь",
+   "Люблин",
+   "Ольштын",
+   "Плоцк",
+   "Познань",
+   "Радом",
+   "Руда-Слёнская",
+   "Рыбник",
+   "Сосновец",
+   "Торунь",
+   "Тыхы",
+   "Ченстохова",
+   "Щецин",
+   "Эльблонг"
+  ],
+  "rw": [
+   "Kraków",
+   "Warszawa"
+  ],
+  "sd": [
+   "وارسا",
+   "ڪاتوويتس"
+  ],
+  "si": [
+   "එල්බ්ලැග්",
+   "ඔල්ස්ටින්",
+   "කටෝවිස්",
+   "ක්‍රකෝ",
+   "කීල්සේ",
+   "ගඩන්ස්ක්",
+   "ග්ඩ්නියා",
+   "ග්ලිවිස්",
+   "ගොරොසොව් වෙල්කොපොල්ස්කි",
+   "ටිචි",
+   "ටොරුන්",
+   "ඩබ්රෝවා ගොර්නිසා",
+   "ප්ලොක්",
+   "පොස්නාරි",
+   "බයල්ස්කෝ බයලා",
+   "බයලිස්ටොක්",
+   "බයිජෝස්ක්",
+   "බයිටොම්",
+   "රය්බ්නික්",
+   "ර්සෙසෝව්",
+   "රුඩා සල්ස්කා",
+   "රේඩම්",
+   "ලුබ්ලින්",
+   "ලෝඩ්ස්",
+   "වර්සව්",
+   "සබර්ස්",
+   "සෙස්ටෝචෝවා",
+   "සෙසින්",
+   "සොස්නොවියක්"
+  ],
+  "sk": [
+   "Białystok",
+   "Bielsko-Biela",
+   "Bydgoszcz",
+   "Bytom",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdansk",
+   "Gdyňa",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katovice",
+   "Kielce",
+   "Krakov",
+   "Lodž",
+   "Lublin",
+   "Olsztyn",
+   "Poznaň",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Toruň",
+   "Tychy",
+   "Varšava",
+   "Zabrze",
+   "Čenstochová",
+   "Štetín"
+  ],
+  "sl": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdansk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katovice",
+   "Kielce",
+   "Krakov",
+   "Lodž",
+   "Lublin",
+   "Olsztyn",
+   "Plock",
+   "Poznanj",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Szczecin",
+   "Torunj",
+   "Varšava",
+   "Zabrze",
+   "Čenstohova"
+  ],
+  "sn": [
+   "Warsaw"
+  ],
+  "sq": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Częstochowa",
+   "Gdańsk",
+   "Gdynia",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Krakovi",
+   "Lodzh",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Rzeszów",
+   "Szczecin",
+   "Varshava"
+  ],
+  "sr": [
+   "Бидгошч",
+   "Битом",
+   "Бјалисток",
+   "Бјелско-Бјала",
+   "Варшава",
+   "Гдањск",
+   "Гдиња",
+   "Гожов Вјелкополски",
+   "Гљивице",
+   "Домброва Горњича",
+   "Елблаг",
+   "Жешов",
+   "Забже",
+   "Катовице",
+   "Краков",
+   "Кјелце",
+   "Лођ",
+   "Лублин",
+   "Олштин",
+   "Плоцк",
+   "Познањ",
+   "Радом",
+   "Рибњик",
+   "Руда Шлеска",
+   "Сосновјец",
+   "Тихи",
+   "Торуњ",
+   "Ченстохова",
+   "Шчећин"
+  ],
+  "st": [
+   "Bielsko-Biała",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gliwice",
+   "Katowice",
+   "Kraków",
+   "Ruda Śląska",
+   "Tychy",
+   "Warsaw",
+   "Zabrze",
+   "Łódź"
+  ],
+  "sv": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbing",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Stettin",
+   "Toruń",
+   "Tychy",
+   "Warszawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "sw": [
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Gdansk",
+   "Gdynia",
+   "Katowice",
+   "Krakov",
+   "Szczecin",
+   "Warshawa"
+  ],
+  "ta": [
+   "எல்பலாக்",
+   "ஓல்சஜ்ட்டின்",
+   "கதான்ஸ்க்",
+   "கார்ஸோ வியாள்சகோபோல்ஸ்கி",
+   "கிடைனியா",
+   "கிராக்கோவ்",
+   "கிரெஸ்டொகோவா",
+   "கெட்டோவிட்ஸ்",
+   "கையில்சே",
+   "க்ளெவிஸ்",
+   "செசஃப்",
+   "சொஸ்னோவிஎக்",
+   "ஜாப்ரெஸ்",
+   "டிச்சி",
+   "டொறுந்",
+   "தாப்ரோவா கோர்னிக்ஜா",
+   "பயிட்டோம்",
+   "பிஎல்ஸ்க்கோ-பியாலா",
+   "பிட்கோசிஸ்",
+   "பியாலிஸ்டோக்",
+   "போசுனான்",
+   "ப்ளக்",
+   "ராடம்",
+   "ரிபெனிக்",
+   "ரூடா ஸ்லாஸ்க்கா",
+   "லுட்ஸ்",
+   "லுபிளின்",
+   "வார்சா",
+   "ஸ்செசின்"
+  ],
+  "te": [
+   "ఎల్ బ్లాగ్",
+   "ఓల్సజ్తీన్",
+   "కాటొవీస్",
+   "కీల్స్",
+   "క్రాకోవ్",
+   "గడాన్స్క్",
+   "గేడిన్యా",
+   "గోర్జోవ్ వీల్కోపోల్స్కి",
+   "గ్లివీస్",
+   "జబ్రేజ్",
+   "జెస్టోచోవా",
+   "జేస్జ్ఔ",
+   "టోరున్",
+   "డబ్రోవ గొర్నిక్జ",
+   "తైచి",
+   "పోజ్నాన్",
+   "ప్లోక్",
+   "బియాలీస్టాక్",
+   "బీఎల్స్కో-బీఆలా",
+   "బైటోమ్",
+   "బ్యడ్గోస్",
+   "రాదోమ్",
+   "రిబ్నిక్",
+   "రుడాస్లాస్కా",
+   "లూబ్లిన్",
+   "లోడ్జ్",
+   "వార్సా",
+   "సొస్నోవియెక్",
+   "స్జేచిన్"
+  ],
+  "tg": [
+   "Бидгошч",
+   "Варшава",
+   "Гданск",
+   "Гдиня",
+   "Жешув",
+   "Котувитс",
+   "Краков",
+   "Торун",
+   "Штеттин"
+  ],
+  "th": [
+   "กดัญสก์",
+   "กดือญา",
+   "กรากุฟ",
+   "กลิวิซ",
+   "กอชุฟวีแยลกอปอลสกี",
+   "กาตอวิตแซ",
+   "คีเอลเซ",
+   "ชแชตชิน",
+   "ซอสนอวีแยตส์",
+   "ซาบเช",
+   "ดอมบรอวากูร์ญิตชา",
+   "ตอรุญ",
+   "ตือคือ",
+   "บีลสโค-เบียลา",
+   "บึดกอชตช์",
+   "ปวอตสก์",
+   "พอซนาน",
+   "ราดอม",
+   "รึบนิก",
+   "รูดาชลอนสกา",
+   "ลูบลิน",
+   "วอร์ซอ",
+   "วุช",
+   "ออลชติน",
+   "เชนสโตโควา",
+   "เบียวึสตอก",
+   "เอลบลองก์",
+   "แชชุฟ",
+   "ไบทอม"
+  ],
+  "ti": [
+   "ዋርሳው"
+  ],
+  "tk": [
+   "Warşawa"
+  ],
+  "tl": [
+   "Cracovia",
+   "Szczecin",
+   "Warsaw"
+  ],
+  "to": [
+   "Uoasoa"
+  ],
+  "tr": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Plock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Varşova",
+   "Zabrze",
+   "Łódź"
+  ],
+  "tt": [
+   "Белосток",
+   "Белско-Бәла",
+   "Быдгочч",
+   "Бытом",
+   "Варшава",
+   "Гданьск",
+   "Гдынә",
+   "Гливитсе",
+   "Гожув-Велкопольски",
+   "Домброва-Гурнича",
+   "Жешув",
+   "Забже",
+   "Катовитсе",
+   "Келсе",
+   "Краков",
+   "Луҗ",
+   "Лүблин",
+   "Ольштын",
+   "Плотск",
+   "Познань",
+   "Радом",
+   "Руда-Члөнска",
+   "Рыбник",
+   "Сосноветс",
+   "Торунь",
+   "Тыхы",
+   "Ченстохова",
+   "Щецин",
+   "Элблонг"
+  ],
+  "ug": [
+   "Danzig",
+   "Krakow",
+   "Poznan",
+   "Shchétsin",
+   "Warshawa",
+   "لودز"
+  ],
+  "uk": [
+   "Бельсько-Бяла",
+   "Бидгощ",
+   "Битом",
+   "Білосток",
+   "Варшава",
+   "Гданськ",
+   "Гдиня",
+   "Гливиці",
+   "Гожув-Великопольський",
+   "Домброва-Гурнича",
+   "Ельблонг",
+   "Забже",
+   "Катовиці",
+   "Кельці",
+   "Краків",
+   "Лодзь",
+   "Люблін",
+   "Ольштин",
+   "Плоцьк",
+   "Познань",
+   "Радом",
+   "Рибник",
+   "Руда-Шльонська",
+   "Ряшів",
+   "Сосновець",
+   "Тихи",
+   "Торунь",
+   "Ченстохова",
+   "Щецин"
+  ],
+  "ur": [
+   "اولشتن",
+   "ایلبلونگ",
+   "بائدگوسزسز",
+   "بیالیستوک",
+   "بیتوم",
+   "بیلسکو بیاوا",
+   "تایچی",
+   "تورینی",
+   "رادوم",
+   "رودا شلونسکا",
+   "ریبنک",
+   "زبرزے",
+   "سوسنویک",
+   "شٹیچین",
+   "لوبلین",
+   "وارسا",
+   "وودج",
+   "پلوک",
+   "پوزنان",
+   "چینسٹوخووا",
+   "ڈومبرووا گورنیچا",
+   "ژیشوف",
+   "کاتوویتس",
+   "کاتوویتس شہری علاقہ",
+   "کراکوف",
+   "کیئلتسہ",
+   "گدانسک",
+   "گدنیا",
+   "گلیویتسہ",
+   "گورژوو ویئلوپولسکی"
+  ],
+  "uz": [
+   "Belostok",
+   "Bidgoshch",
+   "Bitom",
+   "Chenstoxova",
+   "Gdańsk",
+   "Gdinya",
+   "Glivitse",
+   "Jeshuv",
+   "Katowice",
+   "Kelse",
+   "Krakov",
+   "Lyublin",
+   "Poznan",
+   "Radom",
+   "Shchetsin",
+   "Sosnovets",
+   "Varshava",
+   "Zabje",
+   "Łódź"
+  ],
+  "vi": [
+   "Białystok",
+   "Bielsko-Biała",
+   "Bydgoszcz",
+   "Bytom",
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "Elbląg",
+   "Gdańsk",
+   "Gdynia",
+   "Gliwice",
+   "Gorzów Wielkopolski",
+   "Katowice",
+   "Khu đô thị Katowice",
+   "Kielce",
+   "Kraków",
+   "Lublin",
+   "Olsztyn",
+   "Płock",
+   "Radom",
+   "Ruda Śląska",
+   "Rybnik",
+   "Rzeszów",
+   "Sosnowiec",
+   "Szczecin",
+   "Toruń",
+   "Tychy",
+   "Warszawa",
+   "Zabrze",
+   "Łódź"
+  ],
+  "xh": [
+   "Kraków",
+   "Warszawa"
+  ],
+  "yo": [
+   "Kraków",
+   "Warsaw"
+  ],
+  "zh": [
+   "什切青",
+   "克拉科夫",
+   "凯尔采",
+   "凱爾采",
+   "別爾斯科-比亞瓦",
+   "别尔斯科-比亚瓦",
+   "华沙",
+   "卡托維治集合城市區",
+   "卡托維茲",
+   "卡托维兹",
+   "卢布林",
+   "埃尔布隆格",
+   "埃爾布隆格",
+   "大波兰地区戈茹夫",
+   "大波蘭地區戈茹夫",
+   "奥尔什丁",
+   "奧爾什丁",
+   "扎布热",
+   "扎布熱",
+   "托伦",
+   "托倫市",
+   "拉多姆",
+   "普沃茨克",
+   "栋布罗瓦古尔尼恰",
+   "格丁尼亚",
+   "格但斯克",
+   "格利維采",
+   "格利维采",
+   "棟布羅瓦古爾尼恰",
+   "比亚韦斯托克",
+   "比亞韋斯托克",
+   "比得哥什",
+   "比托姆",
+   "波茲南",
+   "热舒夫",
+   "熱舒夫",
+   "琴斯托霍瓦",
+   "盧布林",
+   "索斯諾維茨",
+   "索斯诺维茨",
+   "罗兹",
+   "羅茲",
+   "華沙",
+   "蒂黑",
+   "雷布尼克",
+   "魯達希隆斯卡",
+   "鲁达希隆斯卡"
+  ],
+  "zu": [
+   "Częstochowa",
+   "Dąbrowa Górnicza",
+   "IWarshawa"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني البولندي",
+   "المحكمة العليا البولندية",
+   "برلمان بولندا",
+   "مجلس وزراء بولندا"
+  ],
+  "be": [
+   "Польскі народны банк",
+   "Савет міністраў Польшчы"
+  ],
+  "bg": [
+   "Върховен съд",
+   "Национална банка на Полша"
+  ],
+  "bs": [
+   "Nacionalna banka Poljske"
+  ],
+  "ca": [
+   "Banc Nacional de Polònia",
+   "Consell de ministres de Polònia",
+   "Parlament de Polònia",
+   "Tribunal Suprem de Polònia"
+  ],
+  "cs": [
+   "Narodowy Bank Polski",
+   "Nejvyšší soud Polska",
+   "Vláda Polské republiky",
+   "polský parlament"
+  ],
+  "cy": [
+   "Banc Cenedlaethol Gwlad Pwyl",
+   "Cabined Gwlad Pwyl",
+   "Senedd Gwlad Pwyl"
+  ],
+  "da": [
+   "Den polske nationalbank",
+   "Polens parlament",
+   "Polsk regering"
+  ],
+  "de": [
+   "Narodowy Bank Polski",
+   "Oberstes Gericht",
+   "Polnische Regierung",
+   "Polnisches Parlament"
+  ],
+  "el": [
+   "Ανώτατο Δικαστήριο της Πολωνίας",
+   "Εθνική Τράπεζα της Πολωνίας",
+   "Κοινοβούλιο της Πολωνίας",
+   "Συμβούλιο Υπουργών (Πολωνία)"
+  ],
+  "en": [
+   "Council of Ministers",
+   "Narodowy Bank Polski",
+   "Parliament of Poland",
+   "Supreme Court of Poland"
+  ],
+  "eo": [
+   "Nacia Banko de Pollando",
+   "Tribunalo Plejalta de Pollando",
+   "parlamento de Pollando"
+  ],
+  "es": [
+   "Consejo de Ministros de Polonia",
+   "Narodowy Bank Polski",
+   "Parlamento de Polonia",
+   "Tribunal supremo de Polonia"
+  ],
+  "et": [
+   "Poola riigipank"
+  ],
+  "eu": [
+   "Poloniako Auzitegi Gorena",
+   "Poloniako Parlamentua"
+  ],
+  "fi": [
+   "Puolan kansallispankki",
+   "Puolan parlamentti"
+  ],
+  "fr": [
+   "Banque nationale de Pologne",
+   "Cour suprême de Pologne",
+   "gouvernement polonais",
+   "parlement polonais"
+  ],
+  "ga": [
+   "Cúirt Uachtarach na Polainne",
+   "Narodowy Bank Polski",
+   "Parlaimint na Polainne"
+  ],
+  "gl": [
+   "Banco Nacional de Polonia"
+  ],
+  "he": [
+   "בית המשפט העליון",
+   "הבנק הלאומי של פולין",
+   "הפרלמנט של פולין",
+   "ממשלת פולין"
+  ],
+  "hi": [
+   "पोलैंड की संसद"
+  ],
+  "hr": [
+   "Narodna banka Poljske",
+   "Vlada Republike Poljske"
+  ],
+  "hu": [
+   "Lengyel Parlament",
+   "Lengyelország kormánya",
+   "Narodowy Bank Polski"
+  ],
+  "hy": [
+   "Լեհաստանի ազգային բանկ",
+   "Լեհաստանի խորհրդարան"
+  ],
+  "id": [
+   "Narodowy Bank Polski"
+  ],
+  "is": [
+   "Pólska þingið"
+  ],
+  "it": [
+   "Consiglio dei ministri della Repubblica di Polonia",
+   "Corte Suprema della Repubblica di Polonia",
+   "Narodowy Bank Polski",
+   "parlamento polacco"
+  ],
+  "ja": [
+   "ポーランド共和国議会",
+   "ポーランド国立銀行",
+   "閣僚理事会"
+  ],
+  "ko": [
+   "폴란드 의회"
+  ],
+  "lb": [
+   "Narodowy Bank Polski"
+  ],
+  "lt": [
+   "Lenkijos nacionalinis bankas"
+  ],
+  "lv": [
+   "Polijas Nacionālā banka"
+  ],
+  "mk": [
+   "Народна банка на Полска"
+  ],
+  "mt": [
+   "Bank Nazzjonali tal-Polonja"
+  ],
+  "nb": [
+   "Polens nasjonalbank",
+   "Polens nasjonalforsamling"
+  ],
+  "nl": [
+   "Kabinet van Polen",
+   "Nationale Bank van Polen",
+   "Pools parlement",
+   "Sąd Najwyższy"
+  ],
+  "pa": [
+   "ਪੋਲੈਂਡ ਦੀ ਸੰਸਦ"
+  ],
+  "pl": [
+   "Narodowy Bank Polski",
+   "Parlament Rzeczypospolitej Polskiej",
+   "Rada Ministrów w Polsce",
+   "Sąd Najwyższy"
+  ],
+  "pt": [
+   "Banco Nacional da Polónia",
+   "Banco Nacional da Polônia",
+   "Conselho de Ministros da Polônia",
+   "Parlamento da Polónia",
+   "Parlamento da Polônia",
+   "Suprema Corte",
+   "Supremo Tribunal da Polónia"
+  ],
+  "ro": [
+   "Banca Națională a Poloniei"
+  ],
+  "ru": [
+   "Верховный суд Польши",
+   "Национальный банк Польши",
+   "Парламент Польши",
+   "Правительство Польши"
+  ],
+  "sk": [
+   "Národná banka Poľska",
+   "poľská vláda"
+  ],
+  "sl": [
+   "Parlament Poljske",
+   "nacionalna banka Poljske",
+   "svet ministrov"
+  ],
+  "sr": [
+   "Народна банка Пољске"
+  ],
+  "sv": [
+   "Narodowy Bank Polski",
+   "Polens parlament"
+  ],
+  "th": [
+   "รัฐสภาโปแลนด์"
+  ],
+  "tr": [
+   "Polonya Parlamentosu",
+   "Polonya kabinesi"
+  ],
+  "uk": [
+   "Верховний суд Польщі",
+   "Національний банк Польщі",
+   "Уряд Польщі"
+  ],
+  "ur": [
+   "پولینڈ پارلیمان"
+  ],
+  "uz": [
+   "Polsha Milliy banki"
+  ],
+  "vi": [
+   "Quốc hội Ba Lan"
+  ],
+  "zh": [
+   "波兰议会",
+   "波兰部长会议",
+   "波蘭國家銀行",
+   "波蘭最高法院",
+   "波蘭部長會議"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Donald Tusk"
+  ],
+  "ar": [
+   "دونالد توسك",
+   "كارول ناوروتسكي"
+  ],
+  "az": [
+   "Donald Tusk",
+   "Karol Navrotski"
+  ],
+  "be": [
+   "Дональд Туск",
+   "Караль Наўроцкi"
+  ],
+  "bg": [
+   "Доналд Туск",
+   "Карол Навроцки"
+  ],
+  "bn": [
+   "কারোল নাভ্রোৎস্কি",
+   "ডোনাল্ড টাস্ক"
+  ],
+  "bs": [
+   "Donald Tusk"
+  ],
+  "ca": [
+   "Donald Tusk"
+  ],
+  "ckb": [
+   "دۆناڵد توسک"
+  ],
+  "cs": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "cy": [
+   "Donald Tusk"
+  ],
+  "da": [
+   "Donald Tusk"
+  ],
+  "de": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "el": [
+   "Κάρολ Ναβρότσκι",
+   "Ντόναλντ Τουσκ"
+  ],
+  "en": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "eo": [
+   "Donald Tusk"
+  ],
+  "es": [
+   "Donald Tusk"
+  ],
+  "et": [
+   "Donald Tusk"
+  ],
+  "eu": [
+   "Donald Tusk"
+  ],
+  "fa": [
+   "دونالد توسک",
+   "کارول ناوروتسکی"
+  ],
+  "fi": [
+   "Donald Tusk"
+  ],
+  "fo": [
+   "Donald Tusk"
+  ],
+  "fr": [
+   "Donald Tusk"
+  ],
+  "ga": [
+   "Donald Tusk"
+  ],
+  "gl": [
+   "Donald Tusk"
+  ],
+  "he": [
+   "דונלד טוסק",
+   "קרול נברוצקי"
+  ],
+  "hi": [
+   "कारोल नाव्रोत्स्की",
+   "डोनाल्ड तुस्क"
+  ],
+  "hr": [
+   "Donald Tusk"
+  ],
+  "ht": [
+   "Donald Tusk"
+  ],
+  "hu": [
+   "Donald Tusk"
+  ],
+  "hy": [
+   "Դոնալդ Տուսկ",
+   "Կարոլ Նավրոցկի"
+  ],
+  "id": [
+   "Donald Tusk"
+  ],
+  "is": [
+   "Donald Tusk"
+  ],
+  "it": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "ja": [
+   "カロル・ナヴロツキ",
+   "ドナルド・トゥスク"
+  ],
+  "ka": [
+   "დონალდ ტუსკი",
+   "კაროლ ნავროცკი"
+  ],
+  "kk": [
+   "Кароль Навроцкий"
+  ],
+  "ko": [
+   "도날트 투스크",
+   "카롤 나브로츠키"
+  ],
+  "ku": [
+   "Donald Tusk"
+  ],
+  "lb": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "lt": [
+   "Donald Tusk"
+  ],
+  "lv": [
+   "Donalds Tusks",
+   "Karols Navrockis"
+  ],
+  "mg": [
+   "Donald Tusk"
+  ],
+  "mk": [
+   "Доналд Туск"
+  ],
+  "mn": [
+   "Дональд Туск",
+   "Карол Навроцки"
+  ],
+  "mr": [
+   "डोनाल्ड टस्क"
+  ],
+  "ms": [
+   "Donald Tusk"
+  ],
+  "nb": [
+   "Donald Tusk"
+  ],
+  "ne": [
+   "डोनाल्ड टस्क"
+  ],
+  "nl": [
+   "Donald Tusk"
+  ],
+  "pa": [
+   "ਡੋਨਾਲਡ ਟਸਕ"
+  ],
+  "pl": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "pt": [
+   "Donald Tusk"
+  ],
+  "qu": [
+   "Donald Tusk"
+  ],
+  "ro": [
+   "Donald Tusk"
+  ],
+  "ru": [
+   "Дональд Туск",
+   "Кароль Тадеуш Навроцкий"
+  ],
+  "sk": [
+   "Donald Tusk",
+   "Karol Nawrocki"
+  ],
+  "sl": [
+   "Donald Tusk"
+  ],
+  "sq": [
+   "Donald Tusk"
+  ],
+  "sr": [
+   "Доналд Туск",
+   "Карол Навроцки"
+  ],
+  "sv": [
+   "Donald Tusk"
+  ],
+  "ta": [
+   "டொனால்டு டஸ்க்"
+  ],
+  "te": [
+   "డోనాల్డ్ టస్క్"
+  ],
+  "th": [
+   "การอล นาวรอตสกี",
+   "ดอนัลต์ ตุสก์"
+  ],
+  "tr": [
+   "Donald Tusk"
+  ],
+  "tt": [
+   "Дональд Туск",
+   "Кароль Навроцкий"
+  ],
+  "uk": [
+   "Дональд Туск",
+   "Кароль Навроцький"
+  ],
+  "uz": [
+   "Donald Tusk"
+  ],
+  "vi": [
+   "Donald Tusk"
+  ],
+  "yo": [
+   "Donald Tusk"
+  ],
+  "zh": [
+   "卡罗尔·纳瓦罗基",
+   "唐納·圖斯克"
+  ]
+ }
+}

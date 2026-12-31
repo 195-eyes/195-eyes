@@ -1,0 +1,4430 @@
+{
+ "code": "LT",
+ "fiche": "Q37",
+ "nom": {
+  "af": [
+   "Litaue"
+  ],
+  "am": [
+   "ሊትዌኒያ"
+  ],
+  "ar": [
+   "لتوانيا"
+  ],
+  "ay": [
+   "Lituaña"
+  ],
+  "az": [
+   "Litva"
+  ],
+  "be": [
+   "Літва"
+  ],
+  "bg": [
+   "Литва"
+  ],
+  "bn": [
+   "লিথুয়ানিয়া"
+  ],
+  "bo": [
+   "ལི་ཐུ་ཨེ་ནི་ཡ།"
+  ],
+  "bs": [
+   "Litvanija"
+  ],
+  "ca": [
+   "Lituània"
+  ],
+  "ckb": [
+   "لیتوانیا"
+  ],
+  "cs": [
+   "Litva"
+  ],
+  "cy": [
+   "Lithwania"
+  ],
+  "da": [
+   "Litauen"
+  ],
+  "de": [
+   "Litauen"
+  ],
+  "dv": [
+   "ލިތުއޭނިއާ"
+  ],
+  "dz": [
+   "ལི་ཐུ་ནི་ཡ།"
+  ],
+  "el": [
+   "Λιθουανία"
+  ],
+  "en": [
+   "Lithuania"
+  ],
+  "eo": [
+   "Litovio"
+  ],
+  "es": [
+   "Lituania"
+  ],
+  "et": [
+   "Leedu"
+  ],
+  "eu": [
+   "Lituania"
+  ],
+  "fa": [
+   "لیتوانی"
+  ],
+  "fi": [
+   "Liettua"
+  ],
+  "fj": [
+   "Lituani"
+  ],
+  "fo": [
+   "Litava"
+  ],
+  "fr": [
+   "Lituanie"
+  ],
+  "ga": [
+   "an Liotuáin"
+  ],
+  "gl": [
+   "Lituania"
+  ],
+  "gn": [
+   "Lituaña"
+  ],
+  "gu": [
+   "લિથુઆનિયા"
+  ],
+  "ha": [
+   "Lithuania"
+  ],
+  "he": [
+   "ליטא"
+  ],
+  "hi": [
+   "लिथुआनिया"
+  ],
+  "hr": [
+   "Litva"
+  ],
+  "ht": [
+   "Lityani"
+  ],
+  "hu": [
+   "Litvánia"
+  ],
+  "hy": [
+   "Լիտվա"
+  ],
+  "id": [
+   "Lituania"
+  ],
+  "ig": [
+   "Lithunia"
+  ],
+  "is": [
+   "Litáen"
+  ],
+  "it": [
+   "Lituania"
+  ],
+  "ja": [
+   "リトアニア"
+  ],
+  "ka": [
+   "ლიეტუვა"
+  ],
+  "kk": [
+   "Литва"
+  ],
+  "kl": [
+   "Litaueni"
+  ],
+  "km": [
+   "លីទុយអានី"
+  ],
+  "kn": [
+   "ಲಿಥುವೇನಿಯ"
+  ],
+  "ko": [
+   "리투아니아"
+  ],
+  "ku": [
+   "Lîtvanya"
+  ],
+  "ky": [
+   "Литва"
+  ],
+  "lb": [
+   "Litauen"
+  ],
+  "lo": [
+   "ປະເທດລີຕົວນີ"
+  ],
+  "lt": [
+   "Lietuva"
+  ],
+  "lv": [
+   "Lietuva"
+  ],
+  "mg": [
+   "Litoania"
+  ],
+  "mi": [
+   "Rituānia"
+  ],
+  "mk": [
+   "Литванија"
+  ],
+  "ml": [
+   "ലിത്വാനിയ"
+  ],
+  "mn": [
+   "Литва"
+  ],
+  "mr": [
+   "लिथुएनिया"
+  ],
+  "ms": [
+   "Lithuania"
+  ],
+  "mt": [
+   "Litwanja"
+  ],
+  "my": [
+   "လစ်သူယေးနီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Litauen"
+  ],
+  "ne": [
+   "लिथुआनिया"
+  ],
+  "nl": [
+   "Litouwen"
+  ],
+  "om": [
+   "Lituheeniyaa"
+  ],
+  "pa": [
+   "ਲਿਥੁਆਨੀਆ"
+  ],
+  "pl": [
+   "Litwa"
+  ],
+  "ps": [
+   "ليتوانيا"
+  ],
+  "pt": [
+   "Lituânia"
+  ],
+  "qu": [
+   "Lituwa"
+  ],
+  "rn": [
+   "Lituania"
+  ],
+  "ro": [
+   "Lituania"
+  ],
+  "ru": [
+   "Литва"
+  ],
+  "rw": [
+   "Lituwaniya"
+  ],
+  "sd": [
+   "لٿوينيا"
+  ],
+  "si": [
+   "ලිතුවේනියාව"
+  ],
+  "sk": [
+   "Litva"
+  ],
+  "sl": [
+   "Litva"
+  ],
+  "sm": [
+   "Lufiana"
+  ],
+  "sn": [
+   "Lithuania"
+  ],
+  "so": [
+   "Lithuaniya"
+  ],
+  "sq": [
+   "Lituania"
+  ],
+  "sr": [
+   "Литванија"
+  ],
+  "st": [
+   "Lituania"
+  ],
+  "sv": [
+   "Litauen"
+  ],
+  "sw": [
+   "Lituanya"
+  ],
+  "ta": [
+   "லித்துவேனியா"
+  ],
+  "te": [
+   "లిథువేనియా"
+  ],
+  "tg": [
+   "Литва"
+  ],
+  "th": [
+   "ประเทศลิทัวเนีย"
+  ],
+  "tk": [
+   "Litwa"
+  ],
+  "tl": [
+   "Lithuania"
+  ],
+  "to": [
+   "Lituania"
+  ],
+  "tr": [
+   "Litvanya"
+  ],
+  "tt": [
+   "Литва"
+  ],
+  "ug": [
+   "لىتۋا"
+  ],
+  "uk": [
+   "Литва"
+  ],
+  "ur": [
+   "لتھووینیا"
+  ],
+  "uz": [
+   "Litva"
+  ],
+  "vi": [
+   "Litva"
+  ],
+  "yo": [
+   "Lituéníà"
+  ],
+  "zh": [
+   "立陶宛"
+  ],
+  "zu": [
+   "ILithuwaniya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "🇱🇹"
+  ],
+  "ar": [
+   "ليتوانيا"
+  ],
+  "bg": [
+   "Република Литва"
+  ],
+  "bn": [
+   "লিটুভা",
+   "লিটুভোস রিপাবলিকা",
+   "লিথুয়ানিয়া প্রজাতন্ত্র",
+   "🇱🇹"
+  ],
+  "ca": [
+   "República de Lituània",
+   "República lituana"
+  ],
+  "ckb": [
+   "لیتڤانیا"
+  ],
+  "cs": [
+   "Litevská republika"
+  ],
+  "cy": [
+   "Gweriniaeth Lithwania",
+   "Llethaw"
+  ],
+  "de": [
+   "Republik Litauen"
+  ],
+  "en": [
+   "Republic of Lithuania"
+  ],
+  "eo": [
+   "Litovujo",
+   "Respubliko Litovio"
+  ],
+  "es": [
+   "República de Lituania"
+  ],
+  "et": [
+   "Leedu Vabariik"
+  ],
+  "fa": [
+   "جمهوری لیتوانی"
+  ],
+  "fi": [
+   "Liettuan tasavalta"
+  ],
+  "fr": [
+   "Lithuanie",
+   "République de Lituanie",
+   "la République de Lituanie"
+  ],
+  "ga": [
+   "An Liotuáin"
+  ],
+  "hr": [
+   "Litvanija",
+   "Republika Litva"
+  ],
+  "hy": [
+   "Լիտվայի Հանրապետություն"
+  ],
+  "id": [
+   "Republik Lituania"
+  ],
+  "is": [
+   "Lithaugaland",
+   "Litháen",
+   "Lýðveldið Litáen"
+  ],
+  "ja": [
+   "リトアニア共和国"
+  ],
+  "ka": [
+   "ლიტვა"
+  ],
+  "km": [
+   "សាធារណរដ្ឋលីទុយអានី"
+  ],
+  "lb": [
+   "Republik Litauen"
+  ],
+  "lt": [
+   "LR",
+   "Lietuvos Respublika"
+  ],
+  "mt": [
+   "Repubblika tal-Litwanja"
+  ],
+  "nb": [
+   "Republikken Litauen"
+  ],
+  "nl": [
+   "Republiek Litouwen"
+  ],
+  "pl": [
+   "Republika Litewska"
+  ],
+  "ps": [
+   "لېتوانيا"
+  ],
+  "pt": [
+   "República da Lituânia"
+  ],
+  "ru": [
+   "Литовская Республика"
+  ],
+  "sd": [
+   "جمھوريہ لٿوينيا"
+  ],
+  "sk": [
+   "Litovská republika"
+  ],
+  "sl": [
+   "Republika Litva",
+   "🇱🇹"
+  ],
+  "sm": [
+   "Malo o Lufiana"
+  ],
+  "ta": [
+   "இலித்துவேனியா",
+   "லித்துவானியா"
+  ],
+  "th": [
+   "Lithuania",
+   "ประเทศลิธัวเนีย",
+   "ลิทัวเนีย",
+   "ลิธัวเนีย",
+   "สาธารณรัฐลิทัวเนีย"
+  ],
+  "tl": [
+   "Lituania"
+  ],
+  "tr": [
+   "Litvanya Cumhuriyeti"
+  ],
+  "vi": [
+   "Cộng hoà Litva",
+   "Cộng hòa Lithuania",
+   "Cộng hòa Litva",
+   "Lithuania"
+  ],
+  "zh": [
+   "立陶宛共和国",
+   "立陶宛共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "ليتواني",
+   "ليتوانية",
+   "ليتوانيون"
+  ],
+  "bn": [
+   "লিথুয়ানীয়"
+  ],
+  "ca": [
+   "lituana",
+   "lituans",
+   "lituà"
+  ],
+  "de": [
+   "Litauer",
+   "Litauerin",
+   "Litauerinnen",
+   "litauisch"
+  ],
+  "en": [
+   "Lithuanian"
+  ],
+  "eo": [
+   "litovo"
+  ],
+  "et": [
+   "leedulased"
+  ],
+  "fr": [
+   "Lituanien",
+   "Lituanienne"
+  ],
+  "ga": [
+   "Liotuánach"
+  ],
+  "he": [
+   "ליטאי",
+   "ליטאית"
+  ],
+  "hu": [
+   "litván"
+  ],
+  "it": [
+   "lituana",
+   "lituane",
+   "lituani",
+   "lituano"
+  ],
+  "nl": [
+   "Litouwer"
+  ],
+  "pt": [
+   "lituano"
+  ],
+  "ro": [
+   "lituanian",
+   "lituaniană",
+   "lituanieni"
+  ],
+  "ru": [
+   "литовец",
+   "литовка",
+   "литовцы"
+  ],
+  "sl": [
+   "Litovec",
+   "Litovka",
+   "Litvanec",
+   "Litvanka"
+  ],
+  "ta": [
+   "லித்துவேனியர்"
+  ],
+  "uk": [
+   "литовець",
+   "литовка",
+   "литовці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Vilnius"
+  ],
+  "am": [
+   "ቪልኒውስ"
+  ],
+  "ar": [
+   "فيلنيوس"
+  ],
+  "ay": [
+   "Wilñus"
+  ],
+  "az": [
+   "Vilnüs"
+  ],
+  "be": [
+   "Вільня"
+  ],
+  "bg": [
+   "Вилнюс"
+  ],
+  "bn": [
+   "ভিলনিয়াস"
+  ],
+  "bo": [
+   "ལྦེ་ནི་སུ་ནི།"
+  ],
+  "bs": [
+   "Vilnius"
+  ],
+  "ca": [
+   "Vílnius"
+  ],
+  "ckb": [
+   "ڤیلنیوس"
+  ],
+  "cs": [
+   "Vilnius"
+  ],
+  "cy": [
+   "Vilnius"
+  ],
+  "da": [
+   "Vilnius"
+  ],
+  "de": [
+   "Vilnius"
+  ],
+  "el": [
+   "Βίλνιους"
+  ],
+  "en": [
+   "Vilnius"
+  ],
+  "eo": [
+   "Vilno"
+  ],
+  "es": [
+   "Vilna"
+  ],
+  "et": [
+   "Vilnius"
+  ],
+  "eu": [
+   "Vilnius"
+  ],
+  "fa": [
+   "ویلنیوس"
+  ],
+  "fi": [
+   "Vilna"
+  ],
+  "fj": [
+   "Vilnius"
+  ],
+  "fo": [
+   "Vilnius"
+  ],
+  "fr": [
+   "Vilnius"
+  ],
+  "ga": [
+   "Vilnias"
+  ],
+  "gl": [
+   "Vilnius"
+  ],
+  "gn": [
+   "Vilnius"
+  ],
+  "gu": [
+   "વિલ્નીયસ"
+  ],
+  "ha": [
+   "Vilnius"
+  ],
+  "he": [
+   "וילנה"
+  ],
+  "hi": [
+   "विल्नुस"
+  ],
+  "hr": [
+   "Vilnius"
+  ],
+  "ht": [
+   "Vilnis"
+  ],
+  "hu": [
+   "Vilnius"
+  ],
+  "hy": [
+   "Վիլնյուս"
+  ],
+  "id": [
+   "Vilnius"
+  ],
+  "is": [
+   "Vilníus"
+  ],
+  "it": [
+   "Vilnius"
+  ],
+  "ja": [
+   "ヴィルニュス"
+  ],
+  "ka": [
+   "ვილნიუსი"
+  ],
+  "kk": [
+   "Вильнюс"
+  ],
+  "kl": [
+   "Vilnius"
+  ],
+  "kn": [
+   "ವಿಲ್ನಿಯಸ್"
+  ],
+  "ko": [
+   "빌뉴스"
+  ],
+  "ku": [
+   "Vilnius"
+  ],
+  "ky": [
+   "Вильнюс"
+  ],
+  "lb": [
+   "Vilnius"
+  ],
+  "lt": [
+   "Vilnius"
+  ],
+  "lv": [
+   "Viļņa"
+  ],
+  "mg": [
+   "Vilnius"
+  ],
+  "mi": [
+   "Vilnius"
+  ],
+  "mk": [
+   "Вилнус"
+  ],
+  "ml": [
+   "വിൽനുസ്"
+  ],
+  "mn": [
+   "Вильнюс"
+  ],
+  "mr": [
+   "व्हिल्नियस"
+  ],
+  "ms": [
+   "Vilnius"
+  ],
+  "mt": [
+   "Vilnius"
+  ],
+  "nb": [
+   "Vilnius"
+  ],
+  "ne": [
+   "भिलनियस"
+  ],
+  "nl": [
+   "Vilnius"
+  ],
+  "pa": [
+   "ਵਿਲਨਸ"
+  ],
+  "pl": [
+   "Wilno"
+  ],
+  "ps": [
+   "ویلنیوس"
+  ],
+  "pt": [
+   "Vilnius"
+  ],
+  "qu": [
+   "Vilnius"
+  ],
+  "ro": [
+   "Vilnius"
+  ],
+  "ru": [
+   "Вильнюс"
+  ],
+  "rw": [
+   "Vilnius"
+  ],
+  "sd": [
+   "ولنيئس"
+  ],
+  "si": [
+   "විල්නියස්"
+  ],
+  "sk": [
+   "Vilnius"
+  ],
+  "sl": [
+   "Vilna"
+  ],
+  "sm": [
+   "Vilnius"
+  ],
+  "sn": [
+   "Vilnius"
+  ],
+  "sq": [
+   "Vilnius"
+  ],
+  "sr": [
+   "Вилњус"
+  ],
+  "st": [
+   "Vilnius"
+  ],
+  "sv": [
+   "Vilnius"
+  ],
+  "sw": [
+   "Vilnius"
+  ],
+  "ta": [
+   "வில்னியஸ்"
+  ],
+  "te": [
+   "విల్నియస్"
+  ],
+  "tg": [
+   "Вилнюс"
+  ],
+  "th": [
+   "วิลนีอัส"
+  ],
+  "tk": [
+   "Wilnius"
+  ],
+  "tl": [
+   "Vilnius"
+  ],
+  "to": [
+   "Viliniusi"
+  ],
+  "tr": [
+   "Vilnius"
+  ],
+  "tt": [
+   "Vilnius"
+  ],
+  "uk": [
+   "Вільнюс"
+  ],
+  "ur": [
+   "ولنیس"
+  ],
+  "uz": [
+   "Vilnyus"
+  ],
+  "vi": [
+   "Vilnius"
+  ],
+  "yo": [
+   "Filnius"
+  ],
+  "zh": [
+   "維爾紐斯",
+   "维尔纽斯"
+  ],
+  "zu": [
+   "IVilnyusi"
+  ]
+ },
+ "region": {
+  "ar": [
+   "مقاطعة بلدية سفينيتشونيس"
+  ],
+  "az": [
+   "Anikşçyay rayonu",
+   "Kaunas rayonu",
+   "Kaunas şəhər bələdiyyəsi",
+   "Pakruoyis rayonu",
+   "Telşyay rayonu"
+  ],
+  "be": [
+   "Ігналінскі раён",
+   "Акмянскі раён",
+   "Аліцкае гарадское самакіраванне",
+   "Аліцкі раён",
+   "Анікштаўскі раён",
+   "Аранскае раённае самакіраванне",
+   "Біржаўскі раён",
+   "Бірштанскае самакіраванне",
+   "Віленскае гарадское самакіраванне",
+   "Віленскі раён",
+   "Вількавішкаўскі раён",
+   "Вількамірскі раён",
+   "Вісагінаскае самакіраванне",
+   "Друскеніцкае самакіраванне",
+   "Езяроскі раён",
+   "Казларудскае самакіраванне",
+   "Кальварыйскае самакіраванне",
+   "Кашадарскі раён",
+   "Кеданскі раён",
+   "Кельмскі раён",
+   "Клайпедскае гарадское самакіраванне",
+   "Клайпедскі раён",
+   "Ковенскае гарадское самакіраванне",
+   "Ковенскі раён",
+   "Крэтынгскі раён",
+   "Купішкаўскі раён",
+   "Лаздзейскае раённае самакіраванне",
+   "Мажэйкаўскі раён",
+   "Маляцкі раён",
+   "Мар’ямпольскае самакіраванне",
+   "Пагегскае самакіраванне",
+   "Пакройскі раён",
+   "Панявежскае гарадское самакіраванне",
+   "Панявежскі раён",
+   "Пасвальскі раён",
+   "Плангаўскае гарадское самакіраванне",
+   "Плунгянскі раён",
+   "Прэнскі раён",
+   "Радзівілішкаўскі раён",
+   "Ракішкаўскі раён",
+   "Расейнскі раён",
+   "Рэтаўскае самакіраванне",
+   "Салечніцкі раён",
+   "Свянцянскі раён",
+   "Таўрогскі раён",
+   "Троцкі раён",
+   "Уцянскі раён",
+   "Цельшаўскі раён",
+   "Шавельскае гарадское самакіраванне",
+   "Шавельскі раён",
+   "Шацкі раён",
+   "Шкудскі раён",
+   "Шылельскі раён",
+   "Шылуцкі раён",
+   "Шырвінцкі раён",
+   "Эляктрэнайскае самакіраванне",
+   "Юрбаркскі раён",
+   "Янаўскі раён",
+   "Янішкаўскі раён"
+  ],
+  "ca": [
+   "Districte municipal d'Akmenė",
+   "Districte municipal d'Alytus",
+   "Districte municipal d'Anykščiai",
+   "Districte municipal d'Ignalina",
+   "Districte municipal d'Utena",
+   "Districte municipal de Jonava",
+   "Districte municipal de Joniškis",
+   "Districte municipal de Kaišiadorys",
+   "Districte municipal de Kaunas",
+   "Districte municipal de Kelmė",
+   "Districte municipal de Klaipėda",
+   "Districte municipal de Kretinga",
+   "Districte municipal de Kėdainiai",
+   "Districte municipal de Mažeikiai",
+   "Districte municipal de Molėtai",
+   "Districte municipal de Pakruojis",
+   "Districte municipal de Plungė",
+   "Districte municipal de Prienai",
+   "Districte municipal de Radviliškis",
+   "Districte municipal de Raseiniai",
+   "Districte municipal de Skuodas",
+   "Districte municipal de Tauragė",
+   "Districte municipal de Telšiai",
+   "Districte municipal de Varėna",
+   "Districte municipal de Vilkaviškis",
+   "Districte municipal de Vílnius",
+   "Districte municipal de Zarasai",
+   "Districte municipal de Šakiai",
+   "Districte municipal de Šiauliai",
+   "Districte municipal de Šilalė",
+   "Districte municipal de Šilutė",
+   "Municipi de Birštonas",
+   "Municipi de Kalvarija",
+   "Municipi de Kazlų Rūda",
+   "Municipi de Marijampolė",
+   "Municipi de Rietavas",
+   "Municipi de Visaginas",
+   "ciutat municipal de Vílnius",
+   "districte municipal d'Ukmergė",
+   "districte municipal de Biržai",
+   "districte municipal de Jurbarkas",
+   "districte municipal de Kupiškis",
+   "districte municipal de Lazdijai",
+   "districte municipal de Panevėžys",
+   "districte municipal de Pasvalys",
+   "districte municipal de Rokiškis",
+   "districte municipal de Trakai",
+   "districte municipal de Šalčininkai",
+   "districte municipal de Širvintos",
+   "districte municipal de Švenčionys",
+   "municipi d'Elektrėnai",
+   "municipi de Druskininkai",
+   "municipi de Pagėgiai"
+  ],
+  "cs": [
+   "Kaunas",
+   "Okres Klaipėda",
+   "Okres Kretinga",
+   "Okres Plungė",
+   "Okres Skuodas",
+   "okres Akmenė",
+   "okres Alytus",
+   "okres Anykščiai",
+   "okres Birštonas",
+   "okres Biržai",
+   "okres Druskininkai",
+   "okres Elektrėnai",
+   "okres Ignalina",
+   "okres Jonava",
+   "okres Joniškis",
+   "okres Jurbarkas",
+   "okres Kaišiadorys",
+   "okres Kalvarija",
+   "okres Kaunas",
+   "okres Kazlų Rūda",
+   "okres Kelmė",
+   "okres Kupiškis",
+   "okres Kėdainiai",
+   "okres Lazdijai",
+   "okres Mažeikiai",
+   "okres Molėtai",
+   "okres Pagėgiai",
+   "okres Pakruojis",
+   "okres Panevėžys",
+   "okres Pasvalys",
+   "okres Prienai",
+   "okres Radviliškis",
+   "okres Raseiniai",
+   "okres Rietavas",
+   "okres Rokiškis",
+   "okres Trakai",
+   "okres Ukmergė",
+   "okres Varėna",
+   "okres Vilkaviškis",
+   "okres Vilnius",
+   "okres Zarasai",
+   "okres Šakiai",
+   "okres Šalčininkai",
+   "okres Šiauliai",
+   "okres Šilalė",
+   "okres Šilutė",
+   "okres Širvintos",
+   "okres Švenčionys"
+  ],
+  "cy": [
+   "Alytus",
+   "Bwrdeisdref Šiauliai",
+   "Bwrdeistref Dinas Vilnius",
+   "Bwrdeistref Visaginas",
+   "Druskininkai",
+   "Kaunas"
+  ],
+  "da": [
+   "Anykščiai",
+   "Biržai Distriktkommune",
+   "Kauno rajono savivaldybė",
+   "Radviliškis distriktskommune",
+   "Telšiai",
+   "Trakai distriktskommune",
+   "Ukmergė distriktskommune",
+   "Šiauliai Distriktskommune",
+   "Šiauliai bykommune"
+  ],
+  "de": [
+   "Gemeinde Birštonas",
+   "Gemeinde Druskininkai",
+   "Gemeinde Elektrėnai",
+   "Gemeinde Visaginas",
+   "Kalvarija",
+   "Kazlų Rūda",
+   "Marijampolė",
+   "Pagėgiai",
+   "Rajongemeinde Akmenė",
+   "Rajongemeinde Alytus",
+   "Rajongemeinde Anykščiai",
+   "Rajongemeinde Biržai",
+   "Rajongemeinde Ignalina",
+   "Rajongemeinde Jonava",
+   "Rajongemeinde Joniškis",
+   "Rajongemeinde Jurbarkas",
+   "Rajongemeinde Kaišiadorys",
+   "Rajongemeinde Kaunas",
+   "Rajongemeinde Kelmė",
+   "Rajongemeinde Klaipėda",
+   "Rajongemeinde Kretinga",
+   "Rajongemeinde Kupiškis",
+   "Rajongemeinde Kėdainiai",
+   "Rajongemeinde Lazdijai",
+   "Rajongemeinde Mažeikiai",
+   "Rajongemeinde Molėtai",
+   "Rajongemeinde Pakruojis",
+   "Rajongemeinde Panevėžys",
+   "Rajongemeinde Pasvalys",
+   "Rajongemeinde Plungė",
+   "Rajongemeinde Prienai",
+   "Rajongemeinde Radviliškis",
+   "Rajongemeinde Raseiniai",
+   "Rajongemeinde Rokiškis",
+   "Rajongemeinde Skuodas",
+   "Rajongemeinde Tauragė",
+   "Rajongemeinde Telšiai",
+   "Rajongemeinde Trakai",
+   "Rajongemeinde Ukmergė",
+   "Rajongemeinde Utena",
+   "Rajongemeinde Varėna",
+   "Rajongemeinde Vilkaviškis",
+   "Rajongemeinde Vilnius",
+   "Rajongemeinde Zarasai",
+   "Rajongemeinde Šakiai",
+   "Rajongemeinde Šalčininkai",
+   "Rajongemeinde Šiauliai",
+   "Rajongemeinde Šilalė",
+   "Rajongemeinde Šilutė",
+   "Rajongemeinde Širvintos",
+   "Rajongemeinde Švenčionys",
+   "Rietavas",
+   "Stadtgemeinde Alytus",
+   "Stadtgemeinde Kaunas",
+   "Stadtgemeinde Klaipėda",
+   "Stadtgemeinde Palanga",
+   "Stadtgemeinde Panevėžys",
+   "Stadtgemeinde Vilnius",
+   "Stadtgemeinde Šiauliai"
+  ],
+  "el": [
+   "Βίλνιους",
+   "Δήμος Βισάγκινας",
+   "Δήμος Διαμερίσματος Ανικστσιάι",
+   "Δήμος Διαμερίσματος Βαρένα",
+   "Δήμος Διαμερίσματος Ζαρασάι",
+   "Δήμος Διαμερίσματος Ιγκναλίνα",
+   "Δήμος Διαμερίσματος Κουπίσκις",
+   "Δήμος Διαμερίσματος Λαζντίγιαι",
+   "Δήμος Διαμερίσματος Μολετάι",
+   "Δήμος Διαμερίσματος Μπίρζαϊ",
+   "Δήμος Διαμερίσματος Ουτενά",
+   "Δήμος Διαμερίσματος Πάσβαλις",
+   "Δήμος Διαμερίσματος Πανεβεζίς",
+   "Δήμος Διαμερίσματος Ροκίσκις",
+   "Δήμος Ελεκτρέναϊ",
+   "Δήμος Κάζλου Ρούντα",
+   "Δήμος Κάουνας",
+   "Δήμος Καλβαρίγια",
+   "Δήμος Μπιρστόνας",
+   "Δήμος Ντρούσκινινκαϊ",
+   "Δήμος Περιφέρειας Ουκμεργκέ",
+   "Δήμος Περιφέρειας Σαλτσινίνκαϊ",
+   "Δήμος Περιφέρειας Σβεντσιόνυς",
+   "Δήμος Περιφέρειας Σιρβίντος",
+   "Δήμος Περιφέρειας Τράκαϊ",
+   "Δήμος Πόλης Αλύτους",
+   "Δήμος Πόλης Βίλνιους",
+   "Δήμος Πόλης Πανεβεζίς",
+   "Δήμος Ριετάβας",
+   "Δήμος διαμερίσματος Αλύτους"
+  ],
+  "en": [
+   "Akmenė District Municipality",
+   "Alytus City Municipality",
+   "Alytus District Municipality",
+   "Anykščiai District Municipality",
+   "Birštonas Municipality",
+   "Biržai District Municipality",
+   "Druskininkai municipality",
+   "Elektrėnai Municipality",
+   "Ignalina District Municipality",
+   "Jonava District Municipality",
+   "Joniškis District Municipality",
+   "Jurbarkas District Municipality",
+   "Kaišiadorys District Municipality",
+   "Kalvarija Municipality",
+   "Kaunas City Municipality",
+   "Kaunas District Municipality",
+   "Kazlų Rūda Municipality",
+   "Kelmė District Municipality",
+   "Klaipeda City Municipality",
+   "Klaipėda District Municipality",
+   "Kretinga Municipality",
+   "Kupiškis District Municipality",
+   "Kėdainiai District Municipality",
+   "Lazdijai District Municipality",
+   "Marijampolė Municipality",
+   "Mažeikiai District Municipality",
+   "Molėtai District Municipality",
+   "Pagėgiai Municipality",
+   "Pakruojis District Municipality",
+   "Palanga City Municipality",
+   "Panevėžys City Municipality",
+   "Panevėžys District Municipality",
+   "Pasvalys District Municipality",
+   "Plungė District Municipality",
+   "Prienai District Municipality",
+   "Radviliškis District Municipality",
+   "Raseiniai District Municipality",
+   "Rietavas Municipality",
+   "Rokiškis District Municipality",
+   "Skuodas District Municipality",
+   "Tauragė District Municipality",
+   "Telšiai District Municipality",
+   "Trakai District Municipality",
+   "Ukmergė District Municipality",
+   "Utena District Municipality",
+   "Varėna District Municipality",
+   "Vilkaviškis District Municipality",
+   "Vilnius City Municipality",
+   "Vilnius District Municipality",
+   "Visaginas Municipality",
+   "Zarasai District Municipality",
+   "Šakiai District Municipality",
+   "Šalčininkai District Municipality",
+   "Šiauliai City Municipality",
+   "Šiauliai District Municipality",
+   "Šilalė District Municipality",
+   "Šilutė District Municipality",
+   "Širvintos District Municipality",
+   "Švenčionys District Municipality"
+  ],
+  "eo": [
+   "Akmenė",
+   "Alytus",
+   "Kaunas",
+   "Komunumo Biržai",
+   "Komunumo Elektrėnai",
+   "Komunumo Joniškis",
+   "Komunumo Jurbarkas",
+   "Komunumo Kalvarija",
+   "Komunumo Kazlų Rūda",
+   "Komunumo Kelmė",
+   "Komunumo Kupiškis",
+   "Komunumo Šakiai",
+   "Komunumo Šilalė",
+   "Komunumo Šilutė",
+   "Komunumo Širvintos",
+   "Panevėžys",
+   "Trakai",
+   "komunumo Anykščiai",
+   "komunumo Druskininkai",
+   "komunumo Ignalina",
+   "komunumo Jonava",
+   "komunumo Kaišiadorys",
+   "komunumo Klaipėda",
+   "komunumo Kretinga",
+   "komunumo Kėdainiai",
+   "komunumo Lazdijai",
+   "komunumo Marijampolė",
+   "komunumo Mažeikiai",
+   "komunumo Molėtai",
+   "komunumo Pagėgiai",
+   "komunumo Pakruojis",
+   "komunumo Palanga",
+   "komunumo Panevėžys",
+   "komunumo Pasvalys",
+   "komunumo Plungė",
+   "komunumo Prienai",
+   "komunumo Radviliškis",
+   "komunumo Raseiniai",
+   "komunumo Rietavas",
+   "komunumo Rokiškis",
+   "komunumo Skuodas",
+   "komunumo Tauragė",
+   "komunumo Varėna",
+   "komunumo Vilkaviškis",
+   "komunumo Visaginas",
+   "komunumo Zarasai",
+   "komunumo Šalčininkai",
+   "komunumo Švenčionys",
+   "subdistrikta komunumo Telšiai",
+   "subdistrikta komunumo Vilnius",
+   "Šiauliai"
+  ],
+  "es": [
+   "Alytus",
+   "Anykščiai",
+   "Ciudad Municipio de Kaunas",
+   "Distrito Municipio de Kaunas",
+   "Distrito Municipio de Mažeikiai",
+   "Distrito Municipio de Plungė",
+   "Distrito Municipio de Telšiai",
+   "Distrito de Akmenė",
+   "Distrito de Biržai",
+   "Distrito de Ignalina",
+   "Distrito de Joniškis",
+   "Distrito de Jurbarkas",
+   "Distrito de Kelmė",
+   "Distrito de Klaipėda",
+   "Distrito de Kretinga",
+   "Distrito de Kupiškis",
+   "Distrito de Lazdijai",
+   "Distrito de Molėtai",
+   "Distrito de Panevėžys",
+   "Distrito de Pasvalys",
+   "Distrito de Rokiškis",
+   "Distrito de Skuodas",
+   "Distrito de Tauragė",
+   "Distrito de Trakai",
+   "Distrito de Utena",
+   "Distrito de Zarasai",
+   "Distrito de Šalčininkai",
+   "Distrito de Šilalė",
+   "Distrito de Šilutė",
+   "Distrito municipal de Kėdainiai",
+   "Marijampolė",
+   "Muncipio del Districto de Vilkaviškis",
+   "Municipio de Pagėgiai",
+   "Municipio de Rietavas",
+   "distrito Municipio de Jonava",
+   "distrito Municipio de Kaišiadorys",
+   "distrito Municipio de Prienai",
+   "distrito Municipio de Raseiniai",
+   "Širvintos"
+  ],
+  "et": [
+   "Akmenė rajoon",
+   "Alytuse rajoon",
+   "Anykščiai rajoon",
+   "Birštonase omavalitsus",
+   "Biržai rajoon",
+   "Druskininkai omavalitsus",
+   "Elektrėnai omavalitsus",
+   "Ignalina rajoon",
+   "Jonava rajoon",
+   "Joniškise rajoon",
+   "Jurbarkase rajoon",
+   "Kaišiadorysi rajoon",
+   "Kalvarija omavalitsus",
+   "Kaunase rajoon",
+   "Kazlų Rūda omavalitsus",
+   "Kelmė rajoon",
+   "Klaipėda rajoon",
+   "Kretinga rajoon",
+   "Kupiškise rajoon",
+   "Kėdainiai rajoon",
+   "Lazdijai rajoon",
+   "Marijampolė omavalitsus",
+   "Mažeikiai rajoon",
+   "Molėtai rajoon",
+   "Pagėgiai omavalitsus",
+   "Pakruojise rajoon",
+   "Panevėžysi rajoon",
+   "Pasvalysi rajoon",
+   "Plungė rajoon",
+   "Prienai rajoon",
+   "Radviliškise rajoon",
+   "Raseiniai rajoon",
+   "Rietavase omavalitsus",
+   "Rokiškise rajoon",
+   "Skuodase rajoon",
+   "Tauragė rajoon",
+   "Telšiai rajoon",
+   "Trakai rajoon",
+   "Ukmergė rajoon",
+   "Utena rajoon",
+   "Varėna rajoon",
+   "Vilkaviškise rajoon",
+   "Vilniuse linna omavalitsus",
+   "Vilniuse rajoon",
+   "Visaginase omavalitsus",
+   "Zarasai rajoon",
+   "Šakiai rajoon",
+   "Šalčininkai rajoon",
+   "Šiauliai rajoon",
+   "Šilalė rajoon",
+   "Šilutė rajoon",
+   "Širvintose rajoon",
+   "Švenčionyse rajoon"
+  ],
+  "fa": [
+   "شهر بخش اکمنی",
+   "شهرداری بخش الیتاس",
+   "شهرداری ناحیه بیرژای",
+   "شهرداری ناحیه شیروینتوس",
+   "شهرداری ناحیه کلایپدا",
+   "منطقهٔ وارنا مونیکیپلیتی"
+  ],
+  "fi": [
+   "Akmenėn kunnallispiiri",
+   "Alytusin kunnallispiiri",
+   "Anykščiain kunnallispiiri",
+   "Birštonasin kunta",
+   "Biržain kunnallispiiri",
+   "Druskininkain kunta",
+   "Elektrėnain kunta",
+   "Ignalinan kunnallispiiri",
+   "Jonavan kunnallispiiri",
+   "Joniškisin kunnallispiiri",
+   "Jurbarkasin kunnallispiiri",
+   "Kaišiadorysin kunnallispiiri",
+   "Kalvarijan kunta",
+   "Kaunasin kunnallispiiri",
+   "Kazlų Rūdan kunta",
+   "Kelmėn kunnallispiiri",
+   "Klaipėdan kunnallispiiri",
+   "Kretingan kunnallispiiri",
+   "Kupiškisin kunnallispiiri",
+   "Kėdainiain kunnallispiiri",
+   "Lazdijain kunnallispiiri",
+   "Mažeikiain kunnallispiiri",
+   "Molėtain kunnallispiiri",
+   "Pagėgiain kunta",
+   "Pakruojisin kunnallispiiri",
+   "Panevėžysin kunnallispiiri",
+   "Pasvalysin kunnallispiiri",
+   "Plungėn kunnallispiiri",
+   "Prienain kunnallispiiri",
+   "Radviliškisin kunnallispiiri",
+   "Raseiniain kunnallispiiri",
+   "Rietavasin kunta",
+   "Rokiškisin kunnallispiiri",
+   "Skuodasin kunnallispiiri",
+   "Tauragėn kunnallispiiri",
+   "Telšiain kunnallispiiri",
+   "Trakain kunnallispiiri",
+   "Ukmergėn kunnallispiiri",
+   "Utenan kunnallispiiri",
+   "Varėnan kunnallispiiri",
+   "Vilkaviškisin kunnallispiiri",
+   "Vilnan kunnallispiiri",
+   "Zarasain kunnallispiiri",
+   "Šakiain kunnallispiiri",
+   "Šalčininkain kunnallispiiri",
+   "Šiauliain kunnallispiiri",
+   "Šilalėn kunnallispiiri",
+   "Šilutėn kunnallispiiri",
+   "Širvintosin kunnallispiiri",
+   "Švenčionysin kunnallispiiri"
+  ],
+  "fr": [
+   "Akmenė",
+   "Alytus",
+   "Birštonas",
+   "Jonava",
+   "Joniškis",
+   "Jurbarkas",
+   "Kalvarija",
+   "Kaunas",
+   "Kelmė",
+   "Kretinga",
+   "Kupiškis",
+   "Kėdainiai",
+   "Mažeikiai",
+   "Molėtai",
+   "Municipalite du district d'Anyksčiai",
+   "Municipalite du district de Širvintos",
+   "Municipalité d'Elektrėnai",
+   "Municipalité de Pagėgiai",
+   "Municipalité de la ville de Vilnius",
+   "Municipalité du district de Plungė",
+   "Palanga",
+   "Panevėžys",
+   "Prienai",
+   "Radviliškis",
+   "Raseiniai",
+   "Rietavas",
+   "Rokiškis",
+   "Skuodas",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Varėna",
+   "Vilnius",
+   "Visaginas",
+   "municipalité de Druskininkai",
+   "municipalité de Kazlų Rūda",
+   "municipalité de Marijampolė",
+   "municipalité du district d'Ignalina",
+   "municipalité du district d'Utena",
+   "municipalité du district de Biržai",
+   "municipalité du district de Kaišiadorys",
+   "municipalité du district de Klaipėda",
+   "municipalité du district de Lazdijai",
+   "municipalité du district de Pakruojis",
+   "municipalité du district de Pasvalys",
+   "municipalité du district de Trakai",
+   "municipalité du district de Vilkaviškis",
+   "municipalité du district de Zarasai",
+   "municipalité du district de Šiauliai",
+   "Šakiai",
+   "Šalčininkai",
+   "Šilalė",
+   "Šilutė",
+   "Švenčionys"
+  ],
+  "gl": [
+   "Concello urbano de Kaunas"
+  ],
+  "he": [
+   "אוטנה",
+   "אוקמרגה",
+   "איגנלינה",
+   "אליטא",
+   "אלקטריני",
+   "אניקשט",
+   "אקמני",
+   "בירז'",
+   "בירשטונאס",
+   "דרוסקינינקאי",
+   "וילנה",
+   "וילקובישק",
+   "ויסגינס",
+   "וריאנה",
+   "זרסאי",
+   "טאורגה",
+   "טלז",
+   "טרקאי",
+   "יאנובה",
+   "יורבורג",
+   "ינישוק",
+   "לזדיי",
+   "מולייטי",
+   "מז'ייקי",
+   "מריאמפול",
+   "פאגיגי",
+   "פאקרוייס",
+   "פוניבז'",
+   "פלונגה",
+   "פסווליס",
+   "פרינאי",
+   "קדאייני",
+   "קובנה",
+   "קופישקיס",
+   "קזלו רודה",
+   "קישיאדוריס",
+   "קלווריה",
+   "קלייפדה",
+   "קלם",
+   "קרטינגה",
+   "ראסייני",
+   "רדווילישקיס",
+   "רוקישקיס",
+   "ריטובה",
+   "שאקי",
+   "שווינציאן",
+   "שיאוליאי",
+   "שיילצ'נינקי",
+   "שילוטה",
+   "שיללה",
+   "שירווינטו",
+   "שקוד"
+  ],
+  "hu": [
+   "Biržai község",
+   "Jonava község",
+   "Vilniusi körzet"
+  ],
+  "hy": [
+   "Անիկշչայի շրջան",
+   "Զարասայ շրջան",
+   "Էլեկտրենայի ինքնավարություն",
+   "Կաունասի քաղաքային ինքնակառավարում",
+   "Կլայպեդայի քաղաքային ինքնավարություն",
+   "Կուպիշի շրջան",
+   "Պալանգսկոե քաղաքային ինքնավարություն",
+   "Վիլնյուսի քաղաքային ինքնակառավարում",
+   "Տրակայի շրջան"
+  ],
+  "it": [
+   "comune di Birštonas",
+   "comune di Druskininkai",
+   "comune di Elektrėnai",
+   "comune di Kalvarija",
+   "comune di Kazlų Rūda",
+   "comune di Marijampolė",
+   "comune di Pagėgiai",
+   "comune di Rietavas",
+   "comune di Visaginas",
+   "comune distrettuale di Akmenė",
+   "comune distrettuale di Alytus",
+   "comune distrettuale di Anykščiai",
+   "comune distrettuale di Biržai",
+   "comune distrettuale di Ignalina",
+   "comune distrettuale di Jonava",
+   "comune distrettuale di Joniškis",
+   "comune distrettuale di Jurbarkas",
+   "comune distrettuale di Kaišiadorys",
+   "comune distrettuale di Kaunas",
+   "comune distrettuale di Kelmė",
+   "comune distrettuale di Klaipėda",
+   "comune distrettuale di Kretinga",
+   "comune distrettuale di Kupiškis",
+   "comune distrettuale di Kėdainiai",
+   "comune distrettuale di Lazdijai",
+   "comune distrettuale di Mažeikiai",
+   "comune distrettuale di Molėtai",
+   "comune distrettuale di Pakruojis",
+   "comune distrettuale di Panevėžys",
+   "comune distrettuale di Pasvalys",
+   "comune distrettuale di Plungė",
+   "comune distrettuale di Prienai",
+   "comune distrettuale di Radviliškis",
+   "comune distrettuale di Raseiniai",
+   "comune distrettuale di Rokiškis",
+   "comune distrettuale di Skuodas",
+   "comune distrettuale di Tauragė",
+   "comune distrettuale di Telšiai",
+   "comune distrettuale di Trakai",
+   "comune distrettuale di Ukmergė",
+   "comune distrettuale di Utena",
+   "comune distrettuale di Varėna",
+   "comune distrettuale di Vilkaviškis",
+   "comune distrettuale di Vilnius",
+   "comune distrettuale di Zarasai",
+   "comune distrettuale di Šakiai",
+   "comune distrettuale di Šalčininkai",
+   "comune distrettuale di Šiauliai",
+   "comune distrettuale di Šilalė",
+   "comune distrettuale di Šilutė",
+   "comune distrettuale di Širvintos",
+   "comune distrettuale di Švenčionys",
+   "comune urbano di Alytus",
+   "comune urbano di Kaunas",
+   "comune urbano di Palanga",
+   "comune urbano di Panevėžys",
+   "comune urbano di Vilnius"
+  ],
+  "ja": [
+   "アリートゥス地区自治体",
+   "イグナリナ地区自治体",
+   "ウテナ地区自治体",
+   "クライペダ自治体",
+   "クレティンガ地区自治体",
+   "ザラサイ地区自治体",
+   "シャウレイ地区自治体",
+   "シャケイ地区自治体",
+   "トラカイ地区自治体",
+   "ビルシュトナス自治体",
+   "ヨナヴァ地区自治体",
+   "リエタヴァス市"
+  ],
+  "ka": [
+   "აკმიანის რაიონი",
+   "ალიტუსის რაიონი",
+   "ანიკშჩიაის რაიონი",
+   "ბირჟაის რაიონი",
+   "ვარენის რაიონი",
+   "ვილკავიშკისის რაიონი",
+   "ვილნიუსის რაიონი",
+   "ზარასაის რაიონი",
+   "იგნალინის რაიონი",
+   "იონავის რაიონი",
+   "იონიშკის რაიონი",
+   "იურბარკასის რაიონი",
+   "კაიშიადორისის რაიონი",
+   "კაუნასის რაიონი",
+   "კედაინიაის რაიონი",
+   "კელმის რაიონი",
+   "კლაიპედის რაიონი",
+   "კრეტინგის რაიონი",
+   "კუპიშკისის რაიონი",
+   "ლაზდიიაის რაიონი",
+   "მაჟეიკიაის რაიონი",
+   "მოლეტაის რაიონი",
+   "პაკრუოის რაიონი",
+   "პანევეჟისის რაიონი",
+   "პასვალისის რაიონი",
+   "პლუნგეს რაიონი",
+   "პრიენაის რაიონი",
+   "რადვილიშკის რაიონი",
+   "რასეინიაის რაიონი",
+   "როკიშკისის რაიონი",
+   "სკუოდასის რაიონი",
+   "ტაურაგეს რაიონი",
+   "ტელშიაის რაიონი",
+   "ტრაკაის რაიონი",
+   "უკმერგეს რაიონი",
+   "უტენის რაიონი",
+   "შაკიაის რაიონი",
+   "შალჩინინკაის რაიონი",
+   "შვენჩიონისის რაიონი",
+   "შიაულიაის რაიონი",
+   "შილალის რაიონი",
+   "შილუტის რაიონი",
+   "შირვინტოსის რაიონი"
+  ],
+  "ko": [
+   "드루스키닝카이시",
+   "라드빌리슈키스구",
+   "라세이냐이구",
+   "라즈디야이구",
+   "로키슈키스구",
+   "리에타바스시",
+   "마리얌폴레시",
+   "마제이캬이구",
+   "몰레타이구",
+   "바레나구",
+   "비르슈토나스시",
+   "비르자이구",
+   "비사기나스시",
+   "빌뉴스구",
+   "빌카비슈키스구",
+   "샤울랴이구",
+   "샤캬이구",
+   "샬치닝카이구",
+   "슈벤초니스구",
+   "스쿠오다스구",
+   "시르빈토스구",
+   "실랄레구",
+   "실루테구",
+   "아닉슈차이구",
+   "아크메네구",
+   "알리투스구",
+   "엘렉트레나이시",
+   "요나바구",
+   "요니슈키스구",
+   "우크메르게구",
+   "우테나구",
+   "유르바르카스구",
+   "이그날리나구",
+   "자라사이구",
+   "카우나스구",
+   "카이샤도리스구",
+   "카즐루루다시",
+   "칼바리야시",
+   "케다이냐이구",
+   "켈메구",
+   "쿠피슈키스구",
+   "크레팅가구",
+   "클라이페다구",
+   "타우라게구",
+   "텔샤이구",
+   "트라카이구",
+   "파게갸이시",
+   "파네베지스구",
+   "파스발리스구",
+   "파크루오이스구",
+   "팔랑가시",
+   "프리에나이구",
+   "플룽게구"
+  ],
+  "lt": [
+   "Akmenės rajono savivaldybė",
+   "Alytaus miesto savivaldybė",
+   "Alytaus rajono savivaldybė",
+   "Anykščių rajono savivaldybė",
+   "Birštono savivaldybė",
+   "Biržų rajono savivaldybė",
+   "Druskininkų savivaldybė",
+   "Elektrėnų savivaldybė",
+   "Ignalinos rajono savivaldybė",
+   "Jonavos rajono savivaldybė",
+   "Joniškio rajono savivaldybė",
+   "Jurbarko rajono savivaldybė",
+   "Kaišiadorių rajono savivaldybė",
+   "Kalvarijos savivaldybė",
+   "Kauno miesto savivaldybė",
+   "Kauno rajono savivaldybė",
+   "Kazlų Rūdos savivaldybė",
+   "Kelmės rajono savivaldybė",
+   "Klaipėdos miesto savivaldybė",
+   "Klaipėdos rajono savivaldybė",
+   "Kretingos rajono savivaldybė",
+   "Kupiškio rajono savivaldybė",
+   "Kėdainių rajono savivaldybė",
+   "Lazdijų rajono savivaldybė",
+   "Marijampolės savivaldybė",
+   "Mažeikių rajono savivaldybė",
+   "Molėtų rajono savivaldybė",
+   "Pagėgių savivaldybė",
+   "Pakruojo rajono savivaldybė",
+   "Palangos miesto savivaldybė",
+   "Panevėžio miesto savivaldybė",
+   "Panevėžio rajono savivaldybė",
+   "Pasvalio rajono savivaldybė",
+   "Plungės rajono savivaldybė",
+   "Prienų rajono savivaldybė",
+   "Radviliškio rajono savivaldybė",
+   "Raseinių rajono savivaldybė",
+   "Rietavo savivaldybė",
+   "Rokiškio rajono savivaldybė",
+   "Skuodo rajono savivaldybė",
+   "Tauragės rajono savivaldybė",
+   "Telšių rajono savivaldybė",
+   "Trakų rajono savivaldybė",
+   "Ukmergės rajono savivaldybė",
+   "Utenos rajono savivaldybė",
+   "Varėnos rajono savivaldybė",
+   "Vilkaviškio rajono savivaldybė",
+   "Vilniaus miesto savivaldybė",
+   "Vilniaus rajono savivaldybė",
+   "Visagino savivaldybė",
+   "Zarasų rajono savivaldybė",
+   "Šakių rajono savivaldybė",
+   "Šalčininkų rajono savivaldybė",
+   "Šiaulių miesto savivaldybė",
+   "Šiaulių rajono savivaldybė",
+   "Šilalės rajono savivaldybė",
+   "Šilutės rajono savivaldybė",
+   "Širvintų rajono savivaldybė",
+   "Švenčionių rajono savivaldybė"
+  ],
+  "lv": [
+   "Akmenes rajona pašvaldība",
+   "Alītas rajona pašvaldība",
+   "Anīkšču rajona pašvaldība",
+   "Birštonas pašvaldība",
+   "Biržu rajona pašvaldība",
+   "Drusķininku pašvaldība",
+   "Elektrēnu pašvaldība",
+   "Ignalinas rajona pašvaldība",
+   "Jonavas rajona pašvaldība",
+   "Jonišķu rajona pašvaldība",
+   "Jurbarkas rajona pašvaldība",
+   "Kaišadores rajona pašvaldība",
+   "Kalvarijas pašvaldība",
+   "Kauņas rajona pašvaldība",
+   "Kazlu Rūdas pašvaldība",
+   "Klaipēdas rajona pašvaldība",
+   "Kretingas rajona pašvaldība",
+   "Kupišķu rajona pašvaldība",
+   "Lazdiju rajona pašvaldība",
+   "Marijampoles pašvaldība",
+   "Mažeiķu rajona pašvaldība",
+   "Molētu rajona pašvaldība",
+   "Pakrojas rajona pašvaldība",
+   "Palangas pilsētas pašvaldība",
+   "Panevēžas rajona pašvaldība",
+   "Pasvales rajona pašvaldība",
+   "Paģēģu pašvaldība",
+   "Pluņģes rajona pašvaldība",
+   "Prienu rajona pašvaldība",
+   "Radvilišķu rajona pašvaldība",
+   "Raseiņu rajona pašvaldība",
+   "Rietavas pašvaldība",
+   "Rokišķu rajona pašvaldība",
+   "Skodas rajona pašvaldība",
+   "Tauraģes rajona pašvaldība",
+   "Telšu rajona pašvaldība",
+   "Traķu rajona pašvaldība",
+   "Ukmerģes rajona pašvaldība",
+   "Utenas rajona pašvaldība",
+   "Varēnas rajona pašvaldība",
+   "Vilkavišķu rajona pašvaldība",
+   "Visaginas pašvaldība",
+   "Viļņas pilsētas pašvaldība",
+   "Viļņas rajona pašvaldība",
+   "Zarasu rajona pašvaldība",
+   "Ķelmes rajona pašvaldība",
+   "Ķēdaiņu rajona pašvaldība",
+   "Šauļu rajona pašvaldība",
+   "Šaķu rajona pašvaldība",
+   "Šaļčininku rajona pašvaldība",
+   "Šilales rajona pašvaldība",
+   "Šilutes rajona pašvaldība",
+   "Širvintu rajona pašvaldība",
+   "Švenčoņu rajona pašvaldība"
+  ],
+  "mt": [
+   "Muniċipalità tal-Belt ta' Kaunas",
+   "Muniċipalità tal-Belt ta' Vilnius"
+  ],
+  "nb": [
+   "Alytus landkommune",
+   "Elektrėnai kommune",
+   "Klaipėda landkommune",
+   "Kretinga kommune",
+   "Lazdijai kommune",
+   "Radviliškis storkommune",
+   "Trakai landkommune",
+   "Varėna kommune",
+   "Vilnius landkommune",
+   "Visaginas kommune",
+   "Šalčininkai kommune",
+   "Širvintos kommune",
+   "Švenčionys kommune"
+  ],
+  "nl": [
+   "Akmenė",
+   "Alytus",
+   "Alytus City Municipality",
+   "Anykščiai",
+   "Birštonas",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Ignalina",
+   "Jonava",
+   "Joniškis",
+   "Jurbarkas",
+   "Kaišiadorys",
+   "Kalvarija",
+   "Kaunas",
+   "Kazlų Rūda",
+   "Kelmė",
+   "Klaipėda",
+   "Kretinga",
+   "Kupiškis",
+   "Kėdainiai",
+   "Lazdijai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Molėtai",
+   "Pagėgiai",
+   "Pakruojis",
+   "Panevėžys",
+   "Panevėžys City Municipality",
+   "Pasvalys",
+   "Plungė",
+   "Prienai",
+   "Radviliškis",
+   "Raseiniai",
+   "Rietavas",
+   "Rokiškis",
+   "Skuodas",
+   "Tauragė",
+   "Telšiai",
+   "Trakai",
+   "Ukmergė",
+   "Utena",
+   "Varėna",
+   "Vilkaviškis",
+   "Vilnius",
+   "Vilnius City Municipality",
+   "Visaginas Municipality",
+   "Zarasai",
+   "Šakiai",
+   "Šalčininkai",
+   "Šiauliai",
+   "Šilalė",
+   "Šilutė",
+   "Širvintos",
+   "Švenčionys"
+  ],
+  "pl": [
+   "Kowno",
+   "Olita",
+   "Połąga",
+   "Rejon birsztański",
+   "Rejon janowski",
+   "Rejon kalwaryjski",
+   "Rejon kiejdański",
+   "Rejon kowieński",
+   "Rejon kupiszecki",
+   "Rejon możejski",
+   "Rejon okmiański",
+   "Rejon olicki",
+   "Rejon orański",
+   "Rejon poniewieski",
+   "Rejon preński",
+   "Rejon radziwiliski",
+   "Rejon rosieński",
+   "Rejon szkudzki",
+   "Rejon szyłokarczemski",
+   "Rejon telszański",
+   "Rejon trocki",
+   "Rejon wileński",
+   "Rejon wisagiński",
+   "Rejon wiłkomierski",
+   "Samorząd druckienicki",
+   "Samorząd elektreński",
+   "Samorząd kozłoworudzki",
+   "Samorząd mariampolski",
+   "Samorząd miasta Wilna",
+   "Samorząd miejski Kłajpeda",
+   "Samorząd pojeski",
+   "Samorząd rejonu birżańskiego",
+   "Samorząd rejonu ignalińskiego",
+   "Samorząd rejonu janiskiego",
+   "Samorząd rejonu jezioroskiego",
+   "Samorząd rejonu jurborckiego",
+   "Samorząd rejonu kielmskiego",
+   "Samorząd rejonu kretyngańskiego",
+   "Samorząd rejonu kłajpedzkiego",
+   "Samorząd rejonu oniksztyńskiego",
+   "Samorząd rejonu pokrojskiego",
+   "Samorząd rejonu poswolskiego",
+   "Samorząd rejonu płungiańskiego",
+   "Samorząd rejonu rakiskiego",
+   "Samorząd rejonu szackiego",
+   "Samorząd rejonu szawelskiego",
+   "Samorząd rejonu szyrwinckiego",
+   "Samorząd rejonu szyłelskiego",
+   "Samorząd rejonu tauroskiego",
+   "Samorząd rejonu uciańskiego",
+   "Samorząd rejonu wyłkowyskiego",
+   "Samorząd rejonu łoździejskiego",
+   "Samorząd retowski",
+   "Szawle",
+   "rejon koszedarski",
+   "rejon solecznicki",
+   "rejon święciański",
+   "samorząd miejski Poniewież",
+   "samorząd rejonu malackiego"
+  ],
+  "ro": [
+   "Comuna Šalčininkai",
+   "Municipalitatea Districtului Lazdijai",
+   "Pasvalys",
+   "Rokiškis",
+   "Vilkaviškis",
+   "Šiauliai",
+   "Švenčionys"
+  ],
+  "ru": [
+   "Акмянское районное самоуправление",
+   "Алитусское городское самоуправление",
+   "Алитусское районное самоуправление",
+   "Аникщяйское районное самоуправление",
+   "Биржайский район",
+   "Бирштонское самоуправление",
+   "Варенское районное самоуправление",
+   "Вилкавишкское районное самоуправление",
+   "Вильнюсское городское самоуправление",
+   "Вильнюсское районное самоуправление",
+   "Висагинское самоуправление",
+   "Друскининкайское самоуправление",
+   "Зарасайское районное самоуправление",
+   "Игналинское районное самоуправление",
+   "Ионавское районное самоуправление",
+   "Ионишкское районное самоуправление",
+   "Казлу-Рудское самоуправление",
+   "Кайшядорское районное самоуправление",
+   "Калварийское самоуправление",
+   "Каунасское городское самоуправление",
+   "Каунасское районное самоуправление",
+   "Кедайнское районное самоуправление",
+   "Кельмеское районное самоуправление",
+   "Клайпедское городское самоуправление",
+   "Клайпедское районное самоуправление",
+   "Кретингское районное самоуправление",
+   "Купишкское районное самоуправление",
+   "Лаздийское районное самоуправление",
+   "Мажейкяйской районное самоуправление",
+   "Мариямпольское самоуправление",
+   "Молетское районное самоуправление",
+   "Пагегское самоуправление",
+   "Пакруойское районное самоуправление",
+   "Палангское городское самоуправление",
+   "Паневежское городское самоуправление",
+   "Паневежское районное самоуправление",
+   "Пасвальское районное самоуправление",
+   "Плунгеское районное самоуправление",
+   "Пренайское районное самоуправление",
+   "Радвилишкское районное самоуправление",
+   "Расейнское районное самоуправление",
+   "Ретавское самоуправление",
+   "Рокишкское районное самоуправление",
+   "Скуодасское районное самоуправление",
+   "Таурагское районное самоуправление",
+   "Тельшяйское районное самоуправление",
+   "Тракайское районное самоуправление",
+   "Укмергское районное самоуправление",
+   "Утенское районное самоуправление",
+   "Шакяйское районное самоуправление",
+   "Шальчининкское районное самоуправление",
+   "Швенчёнское районное самоуправление",
+   "Шилальское районное самоуправление",
+   "Шилутское районное самоуправление",
+   "Ширвинтское районное самоуправление",
+   "Шяуляйское городское самоуправление",
+   "Шяуляйское районное самоуправление",
+   "Электренское самоуправление",
+   "Юрбаркское районное самоуправление"
+  ],
+  "sk": [
+   "Okres Klaipėda",
+   "Okres Kretinga",
+   "Okres Plungė",
+   "Okres Skuodas",
+   "okres Joniškis",
+   "okres Kelmė",
+   "okres Pasvalys",
+   "okres Šilutė"
+  ],
+  "sl": [
+   "Joniškio rajono savivaldybė",
+   "Mestna občina Palanga",
+   "Mestna občina Panevėžys",
+   "Molėtų rajono savivaldybė",
+   "Rajonska občina Panevėžys",
+   "Rajonska občina Prienai",
+   "Rajonska občina Trakai",
+   "Rajonska občina Vilkaviškis",
+   "Rajonska občina Šakiai",
+   "Rajonska občina Šilutė",
+   "Raseinių rajono savivaldybė",
+   "Skuodo rajono savivaldybė",
+   "Vilenska rajonska občina",
+   "Vilniaus miesto savivaldybė",
+   "Šiaulių rajono savivaldybė",
+   "Švenčionių rajono savivaldybė"
+  ],
+  "sv": [
+   "Akmenės rajono savivaldybė",
+   "Alytaus rajono savivaldybė",
+   "Biržų rajono savivaldybė",
+   "Elektrėnų savivaldybė",
+   "Ignalina distrikt",
+   "Jonavos rajono savivaldybė",
+   "Jurbarko rajono savivaldybė",
+   "Kaišiadorys",
+   "Kalvarijos savivaldybė",
+   "Kauno rajono savivaldybė",
+   "Kazlų Rūdos savivaldybė",
+   "Klaipėda (länshuvudort)",
+   "Klaipėdos rajonas",
+   "Kėdainių rajono savivaldybė",
+   "Marijampolės savivaldybė",
+   "Mažeikiai landskommun",
+   "Molėtų rajono savivaldybė",
+   "Pagėgių savivaldybė",
+   "Pakruojo rajono savivaldybė",
+   "Panevėžio rajono savivaldybė",
+   "Panevėžys City",
+   "Plungė",
+   "Radviliškis",
+   "Raseiniai",
+   "Rietavo savivaldybė",
+   "Tauragė landskommun",
+   "Telšių rajono savivaldybė",
+   "Ukmergės rajono savivaldybė",
+   "Vilniaus rajono savivaldybė",
+   "Vilnius",
+   "Šiauliai",
+   "Šiaulių rajono savivaldybė",
+   "Šilutė landskommun"
+  ],
+  "tg": [
+   "ноҳияи Кайшядорс"
+  ],
+  "th": [
+   "เทศบาลดรุสกินิงเก็ย",
+   "เทศบาลนครอาลีตุส",
+   "เทศบาลนครเกานัส",
+   "เทศบาลบีร์ชตอนัส",
+   "เทศบาลเขตปากรัวยิส",
+   "เทศบาลเขตยอนาวา",
+   "เทศบาลเขตราแซย์เนย์",
+   "เทศบาลเขตลัซดิเยย์",
+   "เทศบาลเขตวาเรนา",
+   "เทศบาลเขตอาลีตุส",
+   "เทศบาลเขตเกอดายเนย์",
+   "เทศบาลเขตเกานัส",
+   "เทศบาลเขตเก็ยแชดอรีส",
+   "เทศบาลเขตเปรียเน็ย"
+  ],
+  "tr": [
+   "Birštonas"
+  ],
+  "tt": [
+   "Келме районы",
+   "Паневеҗис бәләдиясе",
+   "Телшәй районы",
+   "Шәүләй районы"
+  ],
+  "uk": [
+   "Ігналінський район",
+   "Акмянський район",
+   "Алітуський район",
+   "Анікщяйський район",
+   "Біржайський район",
+   "Бірштонаське самоврядування",
+   "Варенський район",
+   "Вілкавішкіський район",
+   "Вільнюське районне самоврядування",
+   "Вільнюський муніципалітет",
+   "Друскінінкайське самоврядування",
+   "Електренайське самоврядування",
+   "Зарасайський район",
+   "Йонавський район",
+   "Йонішкіський район",
+   "Казлу-Рудське самоврядування",
+   "Кайшядориський район",
+   "Калварійське самоврядування",
+   "Каунаський міський муніципалітет",
+   "Каунаський район",
+   "Кедайняйський район",
+   "Кельмеський район",
+   "Клайпедський район",
+   "Кретинзький район",
+   "Купишкіський район",
+   "Лаздийський район",
+   "Мажейкяйський район",
+   "Маріямпольське самоврядування",
+   "Молетський район",
+   "Пагегяйське самоврядування",
+   "Пакруоїський район",
+   "Паневежиський район",
+   "Пасваліський район",
+   "Плунгеський район",
+   "Пренайський район",
+   "Радвилішкіський район",
+   "Расейняйський район",
+   "Ретавське самоврядування",
+   "Рокишкіський район",
+   "Скуодаський район",
+   "Тауразький район",
+   "Тельшяйський район",
+   "Тракайський район",
+   "Укмергський район",
+   "Утенський район",
+   "Шакяйський район",
+   "Шальчинінкський район",
+   "Швенчьонський район",
+   "Шилальський район",
+   "Шилутський район",
+   "Ширвінтоський район",
+   "Шяуляйський район",
+   "Юрбаркський район",
+   "муніципалітет Висагінас"
+  ],
+  "ur": [
+   "الیتوس ضلع بلدیہ",
+   "الیکترینئی بلدیہ",
+   "انیکشئیی ضلع بلدیہ",
+   "اوتینا ضلع بلدیہ",
+   "اوکمیرگے ضلع بلدیہ",
+   "اکمینے ضلع بلدیہ",
+   "اگنالینا ضلع بلدیہ",
+   "بارشتوناس بلدیہ",
+   "برژائی ضلع بلدیہ",
+   "تراکئی ضلع بلدیہ",
+   "تلشئیی ضلع بلدیہ",
+   "توراگئیے ضلع بلدیہ",
+   "دروسکیکینکائی بلدیہ",
+   "رادویلشکس ضلع بلدیہ",
+   "راسئینیائی ضلع بلدیہ",
+   "روکشکس ضلع بلدیہ",
+   "ریئتاواس بلدیہ",
+   "زاراسئی ضلع بلدیہ",
+   "سکؤداس ضلع بلدیہ",
+   "شئولئی ضلع بلدیہ",
+   "شاکیای ضلع بلدیہ",
+   "شوینچونیس ضلع بلدیہ",
+   "شیروینتوس ضلع بلدیہ",
+   "شیلالے ضلع بلدیہ",
+   "شیلوتے ضلع بلدیہ",
+   "شیلچینیکئی ضلع بلدیہ",
+   "لازدییئی ضلع بلدیہ",
+   "مارییامپولے بلدیہ",
+   "ماژئیکئی ضلع بلدیہ",
+   "مولیتئی ضلع بلدیہ",
+   "وورئینا ضلع بلدیہ",
+   "ویساگیناس بلدیہ",
+   "ویلنیوس شہر بلدیہ",
+   "ویلنیوس ضلع بلدیہ",
+   "ویلکاوشکس ضلع بلدیہ",
+   "پاسویلیس ضلع بلدیہ",
+   "پانیویژیس ضلع بلدیہ",
+   "پاکرووئیس ضلع بلدیہ",
+   "پاگیگیئی بلدیہ",
+   "پریئنائی ضلع بلدیہ",
+   "پلونگے ضلع بلدیہ",
+   "کئیداینیائی ضلع بلدیہ",
+   "کازلو رودا بلدیہ",
+   "کالواریا بلدیہ",
+   "کاوناس ضلع بلدیہ",
+   "کایشیادوریس ضلع بلدیہ",
+   "کریتینگا ضلع بلدیہ",
+   "کلائپیدا ضلع بلدیہ",
+   "کوپشکس ضلع بلدیہ",
+   "کیلمے ضلع بلدیہ",
+   "یوربارکاس ضلع بلدیہ",
+   "یوناوا ضلع بلدیہ",
+   "یونیشکس ضلع بلدیہ"
+  ],
+  "vi": [
+   "đô thị quận Kėdainiai",
+   "đô thị quận Prienai"
+  ],
+  "zh": [
+   "乌泰纳区",
+   "什文喬尼斯區",
+   "伊格納利納區",
+   "克莱佩达区",
+   "克萊佩達區",
+   "克雷廷加區",
+   "凯代尼艾区",
+   "凱代尼艾區",
+   "凱希亞多里斯區",
+   "凱爾梅區",
+   "列塔瓦斯",
+   "卡兹卢鲁达",
+   "卡爾瓦里亞",
+   "卡茲盧魯達",
+   "埃莱克特雷奈",
+   "尤尔巴尔卡斯区",
+   "尤爾巴爾卡斯區",
+   "希奥利艾区",
+   "希奧利艾區",
+   "希尔温托斯区",
+   "希拉萊區",
+   "希盧泰區",
+   "帕克魯奧伊斯區",
+   "帕內韋日斯區",
+   "帕兰加市",
+   "帕内韦日斯区",
+   "帕斯瓦利斯区",
+   "帕斯瓦利斯區",
+   "帕盖吉艾",
+   "帕蓋吉艾",
+   "库皮什基斯区",
+   "庫皮什基斯區",
+   "德魯斯基寧凱",
+   "德鲁斯基宁凯",
+   "扎拉賽區",
+   "拉塞尼艾區",
+   "拉德維利什基斯區",
+   "拉茲迪亞伊區",
+   "斯庫奧達斯區",
+   "普倫蓋區",
+   "普列奈區",
+   "比尔什托纳斯",
+   "比尔扎伊区",
+   "比爾什托納斯",
+   "比爾扎伊區",
+   "沙基艾區",
+   "沙爾奇寧凱區",
+   "烏克梅爾蓋區",
+   "烏泰納區",
+   "特拉凯区",
+   "特爾希艾區",
+   "瓦雷納區",
+   "約尼什基斯區",
+   "約納瓦區",
+   "維爾卡維什基斯區",
+   "維爾紐斯區",
+   "維薩吉納斯",
+   "约尼什基斯区",
+   "维尔卡维什基斯区",
+   "维尔纽斯区",
+   "维尔纽斯城市市镇",
+   "罗基什基斯区",
+   "羅基什基斯區",
+   "考纳斯区",
+   "莫雷泰区",
+   "莫雷泰區",
+   "里塔瓦斯",
+   "阿克梅內區",
+   "阿克梅内区",
+   "阿利圖斯區",
+   "阿尼克什奇艾区",
+   "阿尼克什奇艾區",
+   "陶拉盖区",
+   "陶拉蓋区",
+   "馬熱伊基艾區",
+   "马热伊基艾区",
+   "马里扬波莱"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kėdainiai",
+   "Panevėžys",
+   "Plungė",
+   "Utena",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai"
+  ],
+  "am": [
+   "ቪልኒውስ",
+   "ካውናስ",
+   "ክላይፔዳ"
+  ],
+  "ar": [
+   "أليتس",
+   "أوتينا",
+   "أوكميرج",
+   "بانيفيزيس",
+   "برجي",
+   "تاوراغه",
+   "تلسياي",
+   "دروسكينينكي",
+   "روكيسكيس",
+   "شياولياي",
+   "فيساجيناس",
+   "فيلنيوس",
+   "كاوناس",
+   "كلايبيدا",
+   "كورشناي",
+   "كيدايني",
+   "ماريامبوله",
+   "مازيكياي",
+   "يونافا"
+  ],
+  "ay": [
+   "Jonava",
+   "Kawnas",
+   "Kidayñay",
+   "Klaypida",
+   "Majayk'ay",
+   "Pluñhi",
+   "Shawllay",
+   "Wilñus"
+  ],
+  "az": [
+   "Birjay",
+   "Druskininkаy",
+   "Elektrenay",
+   "Kaunas",
+   "Klaypeda",
+   "Majeykyay",
+   "Mariyampole",
+   "Panavejis",
+   "Rokişkis",
+   "Utena",
+   "Vilnüs",
+   "Yonava",
+   "Şyaulyay",
+   "Аlitus"
+  ],
+  "be": [
+   "Аліта",
+   "Біржы",
+   "Вількавішкі",
+   "Вількамір",
+   "Вільня",
+   "Вісагінас",
+   "Гаржды",
+   "Гарлява",
+   "Грыгішкес",
+   "Друскенікі",
+   "Кейданы",
+   "Клайпеда",
+   "Коўна",
+   "Крэтынга",
+   "Куршаны",
+   "Ландварова",
+   "Мажэйкі",
+   "Мар’ямполь",
+   "Панявеж",
+   "Плунгяны",
+   "Радзівілішкі",
+   "Ракішкі",
+   "Таўрогі",
+   "Уцяна",
+   "Цельшы",
+   "Шаўлі",
+   "Шылуце",
+   "Эляктрэнай",
+   "Юрбарк",
+   "Янава"
+  ],
+  "bg": [
+   "Алитус",
+   "Вилкавискис",
+   "Вилнюс",
+   "Гарлиава",
+   "Йонава",
+   "Каунас",
+   "Кедайняй",
+   "Клайпеда",
+   "Лентварис",
+   "Мариямполе",
+   "Паневежис",
+   "Плунге",
+   "Таураге",
+   "Телшяй",
+   "Утена",
+   "Шилуте",
+   "Шяуляй",
+   "Юрбаркас"
+  ],
+  "bn": [
+   "কুনাস",
+   "ক্লেলেইপেদা",
+   "পেনভিজিস",
+   "ভিলনিয়াস",
+   "সোলে"
+  ],
+  "bo": [
+   "ལྦེ་ནི་སུ་ནི།"
+  ],
+  "bs": [
+   "Kaunas",
+   "Utena",
+   "Vilnius"
+  ],
+  "ca": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Visaginas",
+   "Vílnius",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "ckb": [
+   "ڤیلنیوس",
+   "کاوناس"
+  ],
+  "cs": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "cy": [
+   "Cawnas",
+   "Druskininkai",
+   "Klaipėda",
+   "Marijampolė",
+   "Panevėžys",
+   "Plungė",
+   "Telšiai",
+   "Vilkaviškis",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "da": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Gargždai",
+   "Grigiškės",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "de": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "el": [
+   "Αλύτους",
+   "Βίλνιους",
+   "Βιλκαβίσκις",
+   "Βισάγκινας",
+   "Γιούρμπαρκας",
+   "Γιόναβα",
+   "Κάουνας",
+   "Κενταϊνιάι",
+   "Κλάιπεντα",
+   "Κουρσενάι",
+   "Λεντβάρις",
+   "Μαζεϊκιάι",
+   "Μαριγιαμπολέ",
+   "Μπιρζάι",
+   "Ντρουσκινίνκαϊ",
+   "Ουκμεργκέ",
+   "Ουτένα",
+   "Πανεβέζυς",
+   "Ραντβίλισκις",
+   "Ρόκισκις",
+   "Σιαουλιάι",
+   "Ταουραγκέ",
+   "Τελσιάι"
+  ],
+  "en": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "eo": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaŭno",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telŝiao",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilno",
+   "Visaginas",
+   "Ŝjaulaj",
+   "Šilutė"
+  ],
+  "es": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilna",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "et": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "eu": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Marijampolė",
+   "Panevėžys",
+   "Radviliškis",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "fa": [
+   "الکترنای",
+   "الیتاس",
+   "اوتنا",
+   "اوکمرگه",
+   "بیرزای",
+   "تاوراگه",
+   "تلشیای",
+   "دروسکینینکای",
+   "رادویلیشکیس",
+   "روکیشکیس",
+   "شاولیای",
+   "شیلوته",
+   "لنتواریس",
+   "ماریامپوله",
+   "ماژیکیای",
+   "وبساگیناس",
+   "ویلنیوس",
+   "ویلکاویشکیس",
+   "پانه‌وژیس",
+   "پلونگه",
+   "کاوناس",
+   "کداینیای",
+   "کرتینگا",
+   "کلایپدا",
+   "کورشنای",
+   "گارلیاوا",
+   "گارگژدای",
+   "گریگیشکس",
+   "یوربارکاس",
+   "یوناوا"
+  ],
+  "fi": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilna",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "fj": [
+   "Jonava",
+   "Kaunas",
+   "Vilnius"
+  ],
+  "fo": [
+   "Vilnius"
+  ],
+  "fr": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "ga": [
+   "Alytus",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Utena",
+   "Vilnias",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "gl": [
+   "Alytus",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipeda",
+   "Kretinga",
+   "Kėdainiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Telšiai",
+   "Ukmergė",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "gn": [
+   "Jonava",
+   "Kėdainiai",
+   "Vilnius"
+  ],
+  "gu": [
+   "કોનાસ",
+   "ક્લીપેદા",
+   "પૅનવિઝિસ",
+   "વિલ્નીયસ",
+   "સાયોલિયાઈ"
+  ],
+  "ha": [
+   "Gargždai",
+   "Radviliškis",
+   "Rokiškis",
+   "Ukmergė",
+   "Vilnius",
+   "Yunana"
+  ],
+  "he": [
+   "אוטנה",
+   "אוקמרגה",
+   "אליטא",
+   "אלקטריינאי",
+   "בירז'",
+   "גרגז'דאי",
+   "גריגישקיס",
+   "גרליאבה",
+   "דרוסקינינקאי",
+   "וילנה",
+   "וילקובישק",
+   "ויסגינס",
+   "טאורגה",
+   "טלז",
+   "יאנובה",
+   "יורבורג",
+   "לנטבאריס",
+   "מז'ייקיאי",
+   "מריאמפולה",
+   "פוניבז'",
+   "פלונגה",
+   "קדאייני",
+   "קובנה",
+   "קורשן",
+   "קלייפדה",
+   "קרטינגה",
+   "רדווילישקיס",
+   "רוקישקיס",
+   "שיאוליאי",
+   "שילוטה"
+  ],
+  "hi": [
+   "अलीतस",
+   "उक्मेर्गे",
+   "उटेना",
+   "एलेक्ट्रेनाई",
+   "काउनस",
+   "कुर्शेनाई",
+   "केदैंऐ",
+   "क्रेटिंगा",
+   "क्लैपेडा",
+   "गार्गझ्दाई",
+   "गार्लियावा",
+   "ग्रिगिशके",
+   "तेल्शियाई",
+   "तौरागे",
+   "द्रुस्कीनिंकाई",
+   "पनवेज़िस",
+   "प्लुंगे",
+   "बिर्ज़ाई",
+   "माज़ेइकिआई",
+   "यूरबार्कास",
+   "योनावा",
+   "रात्विलिश्किस",
+   "रोकिश्किस",
+   "लेंटवारिस",
+   "विल्कावीश्किस",
+   "विल्नुस",
+   "विसागिनास",
+   "शिलुते",
+   "शेउलेइ"
+  ],
+  "hr": [
+   "Alytus",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kėdainiai",
+   "Mažeikiai",
+   "Panevežis",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "ht": [
+   "Vilnis"
+  ],
+  "hu": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "hy": [
+   "Ալիտուս",
+   "Գարլյավա",
+   "Դրոսկինինկայ",
+   "Կաունաս",
+   "Կլայպեդա",
+   "Կրետինգա",
+   "Մաժեյկայ",
+   "Մարիամպոլե",
+   "Յոնավա",
+   "Յուրբարկաս",
+   "Շյաուլյայ",
+   "Ուկմերգե",
+   "Ուտենա",
+   "Պանևեժիս",
+   "Պլունգե",
+   "Ռադվիլիշկիս",
+   "Վիլկավաշիս",
+   "Վիլնյուս",
+   "Վիսագինաս",
+   "Տելշյայ"
+  ],
+  "id": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Kaunas",
+   "Klaipėda",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai"
+  ],
+  "is": [
+   "Kaunas",
+   "Klaipėda",
+   "Vilníus",
+   "Šiauliai"
+  ],
+  "it": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "ja": [
+   "アリートゥス",
+   "ウクメルゲ",
+   "ウテナ",
+   "エレクトレナイ",
+   "カウナス",
+   "ガルグジュダイ",
+   "ガルレヴァ",
+   "クライペダ",
+   "クルシェナイ",
+   "クレティンガ",
+   "グリギシュケス",
+   "ケダイネイ",
+   "シャウレイ",
+   "シルテ",
+   "タウラゲ",
+   "テルシェイ",
+   "ドルスキニンカイ",
+   "パネヴェジース",
+   "ビルジャイ",
+   "プルンゲ",
+   "マジェイケイ",
+   "マリヤーンポレ",
+   "ユルバルカス",
+   "ヨナヴァ",
+   "ラドヴィリシュキス",
+   "ロキシュキス",
+   "ヴィサギナス",
+   "ヴィルカヴィシュキス",
+   "ヴィルニュス"
+  ],
+  "ka": [
+   "ალიტუსი",
+   "ბირჟაი",
+   "გარგჟდაი",
+   "გარლიავა",
+   "გრიგიშკესი",
+   "ვილკავიშკისი",
+   "ვილნიუსი",
+   "ვისაგინასი",
+   "იონავა",
+   "კაუნასი",
+   "კედაინიაი",
+   "კლაიპედა",
+   "კრეტინგა",
+   "კურშენაი",
+   "ლენტვარისი",
+   "მაჟეიკიაი",
+   "მარიამპოლე",
+   "პანევეჟისი",
+   "პლუნგე",
+   "რადვილიშკისი",
+   "როკიშკისი",
+   "ტაურაგე",
+   "ტელშიაი",
+   "უკმერგე",
+   "უტენა",
+   "შიაულიაი",
+   "შილუტე"
+  ],
+  "kk": [
+   "Алитус",
+   "Биржай",
+   "Вилкавишкис",
+   "Вильнюс",
+   "Гаргждай",
+   "Гарлява",
+   "Григишкес",
+   "Друскининкай",
+   "Каунас",
+   "Клайпеда",
+   "Куршенай",
+   "Лентварис",
+   "Мажейкяй",
+   "Мариямполе",
+   "Паневежис",
+   "Плунге",
+   "Шяуляй"
+  ],
+  "kl": [
+   "Alytus",
+   "Druskininkai",
+   "Kaunas",
+   "Klaipėda",
+   "Panevėžys",
+   "Utena",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "kn": [
+   "ಕೌನಸ್",
+   "ಕ್ಲೈಪೆದ",
+   "ಪ್ಯಾನೆವ್ಹಿಜ್",
+   "ವಿಲ್ನಿಯಸ್",
+   "ಸಿಆಲಇಐ"
+  ],
+  "ko": [
+   "가르그주다이",
+   "드루스키닝카이",
+   "라드빌리슈키스",
+   "로키슈키스",
+   "마리얌폴레",
+   "마제이캬이",
+   "비르자이",
+   "비사기나스",
+   "빌뉴스",
+   "샤울랴이",
+   "실루테",
+   "알리투스",
+   "엘렉트레나이",
+   "요나바",
+   "우크메르게",
+   "우테나",
+   "카우나스",
+   "케다이냐이",
+   "쿠르셰나이",
+   "크레팅가",
+   "클라이페다",
+   "타우라게",
+   "텔샤이",
+   "파네베지스",
+   "플룽게"
+  ],
+  "ku": [
+   "Jonava",
+   "Kaunas",
+   "Vilnius"
+  ],
+  "ky": [
+   "Вильнюс",
+   "Каунас",
+   "Клайпеда"
+  ],
+  "lb": [
+   "Kaunas",
+   "Klaipėda",
+   "Rokiškis",
+   "Vilnius",
+   "Šilutė"
+  ],
+  "lt": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "lv": [
+   "Alīta",
+   "Birži (Lietuva)",
+   "Druskininki",
+   "Elektrēni",
+   "Gargždi",
+   "Garļava",
+   "Griģišķes",
+   "Jonava",
+   "Jurbarka",
+   "Kauņa",
+   "Klaipēda",
+   "Kretinga",
+   "Kuršēni",
+   "Lentvare",
+   "Marijampole",
+   "Mažeiķi",
+   "Panevēža",
+   "Pluņģe",
+   "Radvilišķi",
+   "Rokišķi",
+   "Tauraģe",
+   "Telši",
+   "Ukmerģe",
+   "Utena",
+   "Vilkavišķi",
+   "Visagina",
+   "Viļņa",
+   "Ķēdaiņi",
+   "Šauļi",
+   "Šilute"
+  ],
+  "mg": [
+   "Alytus",
+   "Kaunas",
+   "Klaipėda",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "mi": [
+   "Alytus",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kėdainiai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai"
+  ],
+  "mk": [
+   "Јонава",
+   "Алитус",
+   "Биржај",
+   "Вилнус",
+   "Каунас",
+   "Клајпеда",
+   "Маријамполе",
+   "Паневежис",
+   "Рокишкис",
+   "Таураге",
+   "Телшјај",
+   "Утена",
+   "Шјауљај"
+  ],
+  "ml": [
+   "വിൽനുസ്"
+  ],
+  "mn": [
+   "Вильнюс",
+   "Каунас",
+   "Клейпеда",
+   "Паневежис",
+   "Шяуляй"
+  ],
+  "mr": [
+   "कॉनास",
+   "क्लीपेदा",
+   "पॅनव्हीज",
+   "व्हिल्नियस",
+   "सायोलियायी"
+  ],
+  "ms": [
+   "Kaunas",
+   "Klaipėda",
+   "Panevezys",
+   "Siauliai",
+   "Vilnius"
+  ],
+  "mt": [
+   "Kaunas",
+   "Klaipėda",
+   "Vilnius"
+  ],
+  "nb": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė kommune",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "ne": [
+   "भिलनियस"
+  ],
+  "nl": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "pa": [
+   "ਵਿਲਨਸ"
+  ],
+  "pl": [
+   "Birże",
+   "Druskieniki",
+   "Elektreny",
+   "Godlewo",
+   "Gorżdy",
+   "Grzegorzewo",
+   "Janów",
+   "Jurbork",
+   "Kiejdany",
+   "Kowno",
+   "Kretynga",
+   "Kurszany",
+   "Kłajpeda",
+   "Landwarów",
+   "Mariampol",
+   "Możejki",
+   "Olita",
+   "Poniewież",
+   "Płungiany",
+   "Radziwiliszki",
+   "Rakiszki",
+   "Szawle",
+   "Szyłokarczma",
+   "Taurogi",
+   "Telsze",
+   "Uciana",
+   "Wilno",
+   "Wisaginia",
+   "Wiłkomierz",
+   "Wyłkowyszki"
+  ],
+  "ps": [
+   "الیتاس",
+   "اوتنا",
+   "اوکمرګه",
+   "تاوراګه",
+   "تلشای",
+   "دروسکینینکای",
+   "رادویلیشکیس",
+   "شیلوته",
+   "ماجیکیای",
+   "ماریامپوله",
+   "وبساګیناس",
+   "ویلنیوس",
+   "پلونگې",
+   "کاوناس",
+   "کداینیا",
+   "کرتینګا",
+   "کلایپدا",
+   "یوناوا"
+  ],
+  "pt": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Gargždai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kėdainiai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai"
+  ],
+  "qu": [
+   "Jonava",
+   "Kėdainiai",
+   "Vilnius"
+  ],
+  "ro": [
+   "Alytus",
+   "Druskininkai",
+   "Gargždai",
+   "Kaunas",
+   "Klaipėda",
+   "Marijampolė",
+   "Panevėžys",
+   "Tauragė",
+   "Telšiai",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Šiauliai"
+  ],
+  "ru": [
+   "Алитус",
+   "Биржай",
+   "Вилкавишкис",
+   "Вильнюс",
+   "Висагинас",
+   "Гаргждай",
+   "Гарлява",
+   "Григишкес",
+   "Друскининкай",
+   "Ионава",
+   "Каунас",
+   "Кедайняй",
+   "Клайпеда",
+   "Кретинга",
+   "Куршенай",
+   "Лентварис",
+   "Мажейкяй",
+   "Мариямполе",
+   "Паневежис",
+   "Плунге",
+   "Радвилишкис",
+   "Рокишкис",
+   "Таураге",
+   "Тельшяй",
+   "Укмерге",
+   "Утена",
+   "Шилуте",
+   "Шяуляй",
+   "Электренай",
+   "Юрбаркас"
+  ],
+  "rw": [
+   "Vilnius"
+  ],
+  "sd": [
+   "ولنيئس"
+  ],
+  "si": [
+   "ක්ලයිපීඩා",
+   "කොනාස්",
+   "පනේවෙසිස්",
+   "විල්නියස්",
+   "සියඋලයි"
+  ],
+  "sk": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kėdainiai",
+   "Marijampolė",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Tauragė",
+   "Telšiai",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai"
+  ],
+  "sl": [
+   "Alytus",
+   "Kaunas",
+   "Klajpeda",
+   "Kuršėnai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Radviliškis",
+   "Ukmergė",
+   "Vilkaviškis",
+   "Vilna",
+   "Šiauliai"
+  ],
+  "sm": [
+   "Vilnius"
+  ],
+  "sn": [
+   "Vilnius"
+  ],
+  "sq": [
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Radviliškis",
+   "Ukmergė",
+   "Vilkaviškis",
+   "Vilnius"
+  ],
+  "sr": [
+   "Јонава",
+   "Јурбаркас",
+   "Алитус",
+   "Биржај",
+   "Вилкавишкис",
+   "Вилњус",
+   "Висагинас",
+   "Гаргждај",
+   "Гарљава",
+   "Григишкес",
+   "Друшкининкај",
+   "Електренај",
+   "Каунас",
+   "Кедајњај",
+   "Клајпеда",
+   "Кретинга",
+   "Куршенај",
+   "Лентварис",
+   "Мажејкјај",
+   "Маријамполе",
+   "Паневежис",
+   "Плунге",
+   "Радвилишкис",
+   "Рокишкис",
+   "Таураге",
+   "Телшјај",
+   "Укмерге",
+   "Утена",
+   "Шилуте",
+   "Шјауљај"
+  ],
+  "st": [
+   "Vilnius"
+  ],
+  "sv": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Garliava",
+   "Grigiškės",
+   "Jonava",
+   "Jurbarkas",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Lentvaris",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "sw": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Elektrėnai",
+   "Gargždai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Radviliškis",
+   "Rokiškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilkaviškis",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "ta": [
+   "கானாஸ்",
+   "கிளைப்பிடா",
+   "சியோலியாய்",
+   "பெனிவஹிஸ்",
+   "வில்னியஸ்"
+  ],
+  "te": [
+   "కౌనస్",
+   "క్లాయిపెడా",
+   "పానవేజిస్",
+   "విల్నియస్",
+   "సియాలయియే"
+  ],
+  "tg": [
+   "Вилнюс",
+   "Клайпеда",
+   "Ковнос",
+   "Паневежис",
+   "Шяуляй"
+  ],
+  "th": [
+   "ดรุสกินิงเก็ย",
+   "ปาเนเวฌีส",
+   "ยอนาวา",
+   "วิลนีอัส",
+   "อาลีตุส",
+   "เกล็ยเปดา",
+   "เกอดายเนย์",
+   "เกานัส",
+   "เช็วเลย์"
+  ],
+  "tk": [
+   "Wilnius"
+  ],
+  "tl": [
+   "Lungsod ng Klaipėda",
+   "Vilnius"
+  ],
+  "to": [
+   "Viliniusi"
+  ],
+  "tr": [
+   "Alytus",
+   "Biržai",
+   "Druskininkai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kuršėnai",
+   "Kėdainiai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Rokiškis",
+   "Siauliai",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena ili",
+   "Vilnius",
+   "Visaginas",
+   "Šilutė"
+  ],
+  "tt": [
+   "Vilnius",
+   "Биржай",
+   "Вилкавишки",
+   "Висагинас",
+   "Гаргждай",
+   "Гарләва",
+   "Григишкес",
+   "Друскининкай",
+   "Йонава",
+   "Каунас",
+   "Кедайнәй",
+   "Клайпеда",
+   "Крәтинга",
+   "Курченай",
+   "Ләнтварис",
+   "Мариямполе",
+   "Маҗейкәй",
+   "Паневеҗис",
+   "Плунге",
+   "Радвилишкис",
+   "Рокишкис",
+   "Таураге",
+   "Телшәй",
+   "Укмерге",
+   "Утәна",
+   "Шилуте",
+   "Шәүләй",
+   "Электренай",
+   "Юрбаркас"
+  ],
+  "uk": [
+   "Алітус",
+   "Біржай",
+   "Вилкавишкіс",
+   "Висагінас",
+   "Вільнюс",
+   "Гаргждай",
+   "Гарлява",
+   "Григішкес",
+   "Друскінінкай",
+   "Електренай",
+   "Йонава",
+   "Каунас",
+   "Кедайняй",
+   "Клайпеда",
+   "Кретинга",
+   "Куршенай",
+   "Лентварис",
+   "Мажейкяй",
+   "Маріямполе",
+   "Паневежис",
+   "Плунге",
+   "Радвилішкіс",
+   "Рокишкіс",
+   "Таураге",
+   "Тельшяй",
+   "Укмерґе",
+   "Утена",
+   "Шилуте",
+   "Шяуляй",
+   "Юрбаркас"
+  ],
+  "ur": [
+   "الیتوس",
+   "الیکترینئی",
+   "اوتینا",
+   "اوکمیرگے",
+   "برژائی",
+   "تلشئیی",
+   "توراگئیے",
+   "دروسکیکینکائی",
+   "رادویلشکس",
+   "روکشکس",
+   "شئولئی",
+   "شیلوتے",
+   "مارییامپولے",
+   "ماژئیکئی",
+   "ولنیس",
+   "ویساگیناس",
+   "ویلکاوشکس",
+   "پانیویژیس",
+   "پلونگے",
+   "کئیداینیائی",
+   "کاوناس",
+   "کریتینگا",
+   "کلائپیدا",
+   "گارگژدئی",
+   "یوربارکاس",
+   "یوناوا"
+  ],
+  "uz": [
+   "Alitus",
+   "Kaunas",
+   "Klaypeda",
+   "Majeykyay",
+   "Mariyampole",
+   "Panevejis",
+   "Shyaulyay",
+   "Taurage",
+   "Vilnyus"
+  ],
+  "vi": [
+   "Alytus",
+   "Druskininkai",
+   "Jonava",
+   "Kaunas",
+   "Klaipėda",
+   "Kretinga",
+   "Kėdainiai",
+   "Marijampolė",
+   "Mažeikiai",
+   "Panevėžys",
+   "Plungė",
+   "Radviliškis",
+   "Tauragė",
+   "Telšiai",
+   "Ukmergė",
+   "Utena",
+   "Vilnius",
+   "Visaginas",
+   "Šiauliai",
+   "Šilutė"
+  ],
+  "yo": [
+   "Filnius"
+  ],
+  "zh": [
+   "乌克梅尔盖",
+   "乌泰纳",
+   "伦特瓦里斯",
+   "倫特瓦里斯",
+   "克莱佩达",
+   "克萊佩達",
+   "克雷廷加",
+   "凱代尼艾",
+   "加尔利阿瓦",
+   "加爾利阿瓦",
+   "加爾格日代",
+   "埃莱克特雷奈",
+   "尤尔巴尔卡斯",
+   "尤爾巴爾卡斯",
+   "希卢泰",
+   "希奥利艾",
+   "希奧利艾",
+   "希盧泰",
+   "帕內韋日斯",
+   "帕内韦日斯",
+   "库尔舍奈",
+   "庫爾舍奈",
+   "德魯斯基寧凱",
+   "拉德維利什基斯",
+   "拉德维利什基斯",
+   "普伦盖",
+   "普倫蓋",
+   "格里吉什凱斯",
+   "比爾扎伊",
+   "泰尔希艾",
+   "烏克梅爾蓋",
+   "烏泰納",
+   "特爾希艾",
+   "約納瓦",
+   "維爾卡維什基斯",
+   "維爾紐斯",
+   "維薩吉納斯",
+   "约纳瓦",
+   "维尔卡维什基斯",
+   "维尔纽斯",
+   "维萨吉纳斯",
+   "罗基什基斯",
+   "羅基什基斯",
+   "考納斯",
+   "考纳斯",
+   "阿利图斯",
+   "阿利圖斯",
+   "陶拉盖",
+   "陶拉蓋",
+   "馬熱伊基艾",
+   "馬里揚波萊",
+   "马热伊基艾",
+   "马里扬波莱"
+  ],
+  "zu": [
+   "IVilnyusi",
+   "Jonava"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Seimas"
+  ],
+  "ar": [
+   "البرلمان الليتواني",
+   "بنك ليتوانيا"
+  ],
+  "az": [
+   "Litva Bankı"
+  ],
+  "be": [
+   "Банк Літвы",
+   "Сейм Літвы",
+   "Урад Літвы"
+  ],
+  "bg": [
+   "Сейм на Литва"
+  ],
+  "bs": [
+   "Centralna banka Litvanije"
+  ],
+  "ca": [
+   "Banc de Lituània",
+   "Govern de Lituània",
+   "Seimas"
+  ],
+  "cs": [
+   "Litevská banka",
+   "Seimas"
+  ],
+  "cy": [
+   "Llywodraeth Lithwania"
+  ],
+  "da": [
+   "Litauens bank",
+   "Seimas"
+  ],
+  "de": [
+   "Lietuvos Bankas",
+   "Litauische Regierung",
+   "Seimas",
+   "Verfassungsgericht der Litauischen Republik"
+  ],
+  "el": [
+   "Σέιμας",
+   "Συνταγματικό Δικαστήριο της Λιθουανίας",
+   "Τράπεζα της Λιθουανίας",
+   "κυβέρνηση της Λιθουανίας"
+  ],
+  "en": [
+   "Bank of Lithuania",
+   "Constitutional Court of Lithuania",
+   "Government of Lithuania",
+   "Seimas"
+  ],
+  "eo": [
+   "Banko de Litovio",
+   "Registaro de Litovio",
+   "Seimas"
+  ],
+  "es": [
+   "Banco de Lituania",
+   "Gobierno de Lituania",
+   "Seimas"
+  ],
+  "et": [
+   "Leedu Pank",
+   "Seim"
+  ],
+  "eu": [
+   "Seimas"
+  ],
+  "fa": [
+   "بانک لیتوانی",
+   "سیماس(مجلس قانونگذاری لیتوانی)"
+  ],
+  "fi": [
+   "Liettuan keskuspankki",
+   "Seimas"
+  ],
+  "fr": [
+   "Banque de Lituanie",
+   "Cour constitutionnelle de Lituanie",
+   "Seimas",
+   "gouvernement de la Lituanie"
+  ],
+  "ga": [
+   "Banc na Liotuáine",
+   "Cúirt Bhunreachtúil na Liotuáine",
+   "Rialtas na Liotuáine"
+  ],
+  "gl": [
+   "Seimas"
+  ],
+  "he": [
+   "בנק ליטא",
+   "סיימאס"
+  ],
+  "hr": [
+   "Litavska banka",
+   "Seimas"
+  ],
+  "hu": [
+   "Litván Nemzeti Bank",
+   "Seimas"
+  ],
+  "hy": [
+   "Լիտվայի բանկ"
+  ],
+  "id": [
+   "Bank Lituania",
+   "Seimas"
+  ],
+  "it": [
+   "Banca di Lituania",
+   "Corte costituzionale (Lituania)",
+   "Seimas"
+  ],
+  "ja": [
+   "セイマス",
+   "リトアニア政府",
+   "リトアニア銀行"
+  ],
+  "ka": [
+   "ლიეტუვის სეიმი"
+  ],
+  "ko": [
+   "리투아니아 은행",
+   "세이마스"
+  ],
+  "lb": [
+   "Lietuvos Bankas"
+  ],
+  "lt": [
+   "Lietuvos Bankas",
+   "Lietuvos Respublikos Konstitucinis Teismas",
+   "Lietuvos Respublikos Seimas",
+   "Lietuvos Respublikos Vyriausybė"
+  ],
+  "lv": [
+   "Lietuvas Banka",
+   "Seims"
+  ],
+  "mk": [
+   "Собрание на Литванија"
+  ],
+  "mn": [
+   "Сейм (Литва)"
+  ],
+  "mt": [
+   "Il-Bank tal-Litwanja"
+  ],
+  "nb": [
+   "Litauens sentralbank",
+   "Seimas"
+  ],
+  "nl": [
+   "Bank van Litouwen",
+   "Regering van Litouwen",
+   "Seimas"
+  ],
+  "pl": [
+   "Bank Litwy",
+   "Rząd Litwy",
+   "Sejm Republiki Litewskiej",
+   "Sąd konstytucyjny"
+  ],
+  "pt": [
+   "Banco da Lituânia",
+   "Seimas"
+  ],
+  "ro": [
+   "Banca Lituaniei",
+   "Curtea Constituțională a Lituaniei",
+   "Seimas"
+  ],
+  "ru": [
+   "Банк Литвы",
+   "Конституционный Суд Литовской Республики",
+   "Сейм Литовской Республики",
+   "правительство Литвы"
+  ],
+  "sk": [
+   "Národná banka Litvy"
+  ],
+  "sl": [
+   "Banka Litve",
+   "Seimas",
+   "Vlada Litve"
+  ],
+  "sq": [
+   "Qeveria e Lituanisë"
+  ],
+  "sr": [
+   "Банка Литваније",
+   "Уставни суд Литваније"
+  ],
+  "sv": [
+   "Lettlands bank",
+   "Seimas"
+  ],
+  "tl": [
+   "Seimas"
+  ],
+  "tr": [
+   "Seimas"
+  ],
+  "tt": [
+   "Литва банкы",
+   "Литва республикасы сеймы",
+   "Литва хөкүмәте"
+  ],
+  "uk": [
+   "Банк Литви",
+   "Конституційний суд Литви",
+   "Сейм Литовської Республіки",
+   "Уряд Литви"
+  ],
+  "uz": [
+   "Litva Respublikasi Seymi",
+   "Litva banki"
+  ],
+  "vi": [
+   "Quốc hội Litva"
+  ],
+  "zh": [
+   "立陶宛共和国议会",
+   "立陶宛憲法法院",
+   "立陶宛政府",
+   "立陶宛银行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Gitanas Nausėda"
+  ],
+  "ar": [
+   "غيتاناس ناوسيدا",
+   "ميندوغاس سينكيفيتشوس"
+  ],
+  "az": [
+   "Qitanaus Nauseda"
+  ],
+  "be": [
+   "Гітанас Наўседа",
+   "Міндаўгас Сінкявічус"
+  ],
+  "bg": [
+   "Гитанас Науседа",
+   "Миндаугас Синкявичюс"
+  ],
+  "bn": [
+   "গিতানাস নউসেদা"
+  ],
+  "ca": [
+   "Gitanas Nausėda"
+  ],
+  "cs": [
+   "Gitanas Nausėda"
+  ],
+  "da": [
+   "Gitanas Nausėda"
+  ],
+  "de": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "el": [
+   "Γκιτάνας Ναουσέντα",
+   "Μιντάουγκας Σινκεβίτσιους"
+  ],
+  "en": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "eo": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "es": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "et": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "eu": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "fa": [
+   "هیتاناس ناوسدا"
+  ],
+  "fi": [
+   "Gitanas Nausėda"
+  ],
+  "fr": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "ga": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "ha": [
+   "Gitanas Nausėda"
+  ],
+  "he": [
+   "גיטנאס נאוסדה"
+  ],
+  "hi": [
+   "गितनस नउसेदा"
+  ],
+  "hu": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "hy": [
+   "Գիտանաս Նաուսեդա"
+  ],
+  "id": [
+   "Gitanas Nausėda"
+  ],
+  "is": [
+   "Gitanas Nausėda"
+  ],
+  "it": [
+   "Gitanas Nausėda"
+  ],
+  "ja": [
+   "ギタナス・ナウセダ"
+  ],
+  "ka": [
+   "გიტანას ნაუსედა",
+   "მინდაუგას სინკევიჩიუსი"
+  ],
+  "kl": [
+   "Gitanas Nauseda"
+  ],
+  "ko": [
+   "기타나스 나우세다"
+  ],
+  "lb": [
+   "Gitanas Nausėda"
+  ],
+  "lt": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "lv": [
+   "Gitans Nausēda",
+   "Mindaugs Sinkevičs"
+  ],
+  "mg": [
+   "Gitanas Nausėda"
+  ],
+  "mn": [
+   "Гинатас Науседа"
+  ],
+  "ms": [
+   "Gitanas Nausėda"
+  ],
+  "nb": [
+   "Gitanas Nausėda"
+  ],
+  "nl": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "pl": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "pt": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "ro": [
+   "Gitanas Nausėda"
+  ],
+  "ru": [
+   "Гитанас Науседа",
+   "Миндаугас Синкявичюс"
+  ],
+  "sk": [
+   "Gitanas Nausėda"
+  ],
+  "sl": [
+   "Gitanas Nausėda",
+   "Mindaugas Sinkevičius"
+  ],
+  "sq": [
+   "Gitanas Nauseda"
+  ],
+  "sr": [
+   "Гитанас Науседа"
+  ],
+  "sv": [
+   "Gitanas Nausėda"
+  ],
+  "tg": [
+   "Гитанас Науседа"
+  ],
+  "th": [
+   "กิตานัส เนาเซดา"
+  ],
+  "tl": [
+   "Gitanas Nausėda"
+  ],
+  "tr": [
+   "Gitanas Nausėda"
+  ],
+  "tt": [
+   "Гитанас Науседа"
+  ],
+  "uk": [
+   "Міндаугас Сінкявічюс",
+   "Ґітанас Науседа"
+  ],
+  "uz": [
+   "Gitanas Nauseda"
+  ],
+  "vi": [
+   "Gitanas Nausėda"
+  ],
+  "zh": [
+   "吉塔納斯·瑙塞達",
+   "吉塔纳斯·瑙塞达",
+   "明道加斯·辛克維丘斯"
+  ]
+ }
+}

@@ -1,0 +1,1985 @@
+{
+ "code": "LR",
+ "fiche": "Q1014",
+ "nom": {
+  "af": [
+   "Liberië"
+  ],
+  "am": [
+   "ላይቤሪያ"
+  ],
+  "ar": [
+   "ليبيريا"
+  ],
+  "az": [
+   "Liberiya"
+  ],
+  "be": [
+   "Ліберыя"
+  ],
+  "bg": [
+   "Либерия"
+  ],
+  "bn": [
+   "লাইবেরিয়া"
+  ],
+  "bo": [
+   "ལི་བེ་རི་ཡ།"
+  ],
+  "bs": [
+   "Liberija"
+  ],
+  "ca": [
+   "Libèria"
+  ],
+  "ckb": [
+   "لیبێریا"
+  ],
+  "cs": [
+   "Libérie"
+  ],
+  "cy": [
+   "Liberia"
+  ],
+  "da": [
+   "Liberia"
+  ],
+  "de": [
+   "Liberia"
+  ],
+  "dv": [
+   "ލައިބީރިއާ"
+  ],
+  "dz": [
+   "ལཱའི་བེ་རི་ཡ། Liberia"
+  ],
+  "el": [
+   "Λιβερία"
+  ],
+  "en": [
+   "Liberia"
+  ],
+  "eo": [
+   "Liberio"
+  ],
+  "es": [
+   "Liberia"
+  ],
+  "et": [
+   "Libeeria"
+  ],
+  "eu": [
+   "Liberia"
+  ],
+  "fa": [
+   "لیبریا"
+  ],
+  "fi": [
+   "Liberia"
+  ],
+  "fo": [
+   "Liberia"
+  ],
+  "fr": [
+   "Liberia"
+  ],
+  "ga": [
+   "an Libéir"
+  ],
+  "gl": [
+   "Liberia"
+  ],
+  "gn": [
+   "Livéria"
+  ],
+  "gu": [
+   "લાઇબેરિયા"
+  ],
+  "ha": [
+   "Laberiya"
+  ],
+  "he": [
+   "ליבריה"
+  ],
+  "hi": [
+   "लाइबेरिया"
+  ],
+  "hr": [
+   "Liberija"
+  ],
+  "ht": [
+   "Liberya"
+  ],
+  "hu": [
+   "Libéria"
+  ],
+  "hy": [
+   "Լիբերիա"
+  ],
+  "id": [
+   "Liberia"
+  ],
+  "ig": [
+   "Liberia"
+  ],
+  "is": [
+   "Líbería"
+  ],
+  "it": [
+   "Liberia"
+  ],
+  "ja": [
+   "リベリア"
+  ],
+  "ka": [
+   "ლიბერია"
+  ],
+  "kk": [
+   "Либерия"
+  ],
+  "kn": [
+   "ಲೈಬೀರಿಯ"
+  ],
+  "ko": [
+   "라이베리아"
+  ],
+  "ku": [
+   "Lîberya"
+  ],
+  "ky": [
+   "Либерия"
+  ],
+  "lb": [
+   "Liberia"
+  ],
+  "lo": [
+   "ປະເທດລີເບເຣຍ"
+  ],
+  "lt": [
+   "Liberija"
+  ],
+  "lv": [
+   "Libērija"
+  ],
+  "mg": [
+   "Liberia"
+  ],
+  "mi": [
+   "Raipiri"
+  ],
+  "mk": [
+   "Либерија"
+  ],
+  "ml": [
+   "ലൈബീരിയ"
+  ],
+  "mn": [
+   "Либери"
+  ],
+  "mr": [
+   "लायबेरिया"
+  ],
+  "ms": [
+   "Liberia"
+  ],
+  "mt": [
+   "Liberja"
+  ],
+  "my": [
+   "လိုက်ဘေးရီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Liberia"
+  ],
+  "ne": [
+   "लाईबेरिया"
+  ],
+  "nl": [
+   "Liberia"
+  ],
+  "om": [
+   "Laayibeeriyaa"
+  ],
+  "pa": [
+   "ਲਾਈਬੇਰੀਆ"
+  ],
+  "pl": [
+   "Liberia"
+  ],
+  "ps": [
+   "لايبېريا"
+  ],
+  "pt": [
+   "Libéria"
+  ],
+  "qu": [
+   "Libirya"
+  ],
+  "ro": [
+   "Liberia"
+  ],
+  "ru": [
+   "Либерия"
+  ],
+  "rw": [
+   "Liberiya"
+  ],
+  "sd": [
+   "لائبيریا"
+  ],
+  "si": [
+   "ලයිබීරියාව"
+  ],
+  "sk": [
+   "Libéria"
+  ],
+  "sl": [
+   "Liberija"
+  ],
+  "sm": [
+   "Liberia"
+  ],
+  "sn": [
+   "Liberia"
+  ],
+  "so": [
+   "Liberia"
+  ],
+  "sq": [
+   "Liberia"
+  ],
+  "sr": [
+   "Либерија"
+  ],
+  "st": [
+   "Liberia"
+  ],
+  "sv": [
+   "Liberia"
+  ],
+  "sw": [
+   "Liberia"
+  ],
+  "ta": [
+   "லைபீரியா"
+  ],
+  "te": [
+   "లైబీరియా"
+  ],
+  "tg": [
+   "Либерия"
+  ],
+  "th": [
+   "ประเทศไลบีเรีย"
+  ],
+  "tk": [
+   "Liberiýa"
+  ],
+  "tl": [
+   "Liberia"
+  ],
+  "tn": [
+   "Liberia"
+  ],
+  "tr": [
+   "Liberya"
+  ],
+  "tt": [
+   "Либерия"
+  ],
+  "ug": [
+   "لىبېرىيە"
+  ],
+  "uk": [
+   "Ліберія"
+  ],
+  "ur": [
+   "لائبیریا"
+  ],
+  "uz": [
+   "Liberiya"
+  ],
+  "vi": [
+   "Liberia"
+  ],
+  "yo": [
+   "Làìbéríà"
+  ],
+  "zh": [
+   "利比里亚",
+   "利比里亞",
+   "賴比瑞亞"
+  ],
+  "zu": [
+   "ILiberia"
+  ]
+ },
+ "variante": {
+  "bn": [
+   "এলআর"
+  ],
+  "ca": [
+   "República de Libèria"
+  ],
+  "ckb": [
+   "لیبیریا"
+  ],
+  "de": [
+   "lr"
+  ],
+  "el": [
+   "Δημοκρατία της Λιβερίας"
+  ],
+  "en": [
+   "Liber",
+   "Republic of Liberia",
+   "lr"
+  ],
+  "eo": [
+   "Respubliko Liberio"
+  ],
+  "es": [
+   "República de Liberia"
+  ],
+  "et": [
+   "Libeeria Vabariik"
+  ],
+  "fi": [
+   "Liberian tasavalta"
+  ],
+  "fr": [
+   "Libéria",
+   "la République du Libéria"
+  ],
+  "ga": [
+   "An Libéir"
+  ],
+  "hu": [
+   "Libériai Köztársaság"
+  ],
+  "ja": [
+   "リベリア共和国"
+  ],
+  "mt": [
+   "Repubblika tal-Liberja"
+  ],
+  "nb": [
+   "Republikken Liberia"
+  ],
+  "nl": [
+   "Republiek Liberia"
+  ],
+  "pt": [
+   "República da Libéria",
+   "lr",
+   "🇱🇷"
+  ],
+  "ru": [
+   "Республика Либерия"
+  ],
+  "sk": [
+   "Libérijská republika"
+  ],
+  "sr": [
+   "Република Либерија"
+  ],
+  "sv": [
+   "Republic of Liberia",
+   "Republiken Liberia"
+  ],
+  "uk": [
+   "Республіка Ліберія"
+  ],
+  "zh": [
+   "利比里亚",
+   "利比里亚度量衡系统",
+   "利比里亞",
+   "利比里亞度量衡系統",
+   "賴比瑞亞"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "ليبيري",
+   "ليبيرية",
+   "ليبيريون"
+  ],
+  "bn": [
+   "লাইবেরিয়"
+  ],
+  "en": [
+   "Liberian"
+  ],
+  "eo": [
+   "Liberiano"
+  ],
+  "fr": [
+   "Libérien",
+   "Libérienne"
+  ],
+  "ga": [
+   "Libéarach"
+  ],
+  "he": [
+   "ליברי",
+   "ליברית"
+  ],
+  "hu": [
+   "libériai"
+  ],
+  "it": [
+   "liberiana",
+   "liberiane",
+   "liberiani",
+   "liberiano"
+  ],
+  "pt": [
+   "liberiano"
+  ],
+  "ro": [
+   "liberian",
+   "liberiană",
+   "liberieni"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Monrovia"
+  ],
+  "am": [
+   "ሞንሮቪያ"
+  ],
+  "ar": [
+   "مونروفيا"
+  ],
+  "az": [
+   "Monroviya"
+  ],
+  "be": [
+   "Манровія"
+  ],
+  "bg": [
+   "Монровия"
+  ],
+  "bn": [
+   "মনরোভিয়া"
+  ],
+  "bo": [
+   "མོང་རོ་ཝི་ཡ།"
+  ],
+  "bs": [
+   "Monrovia"
+  ],
+  "ca": [
+   "Monròvia"
+  ],
+  "ckb": [
+   "مۆنرۆڤیا"
+  ],
+  "cs": [
+   "Monrovia"
+  ],
+  "cy": [
+   "Monrovia"
+  ],
+  "da": [
+   "Monrovia"
+  ],
+  "de": [
+   "Monrovia"
+  ],
+  "el": [
+   "Μονρόβια"
+  ],
+  "en": [
+   "Monrovia"
+  ],
+  "eo": [
+   "Monrovio"
+  ],
+  "es": [
+   "Monrovia"
+  ],
+  "et": [
+   "Monrovia"
+  ],
+  "eu": [
+   "Monrovia"
+  ],
+  "fa": [
+   "مونروویا"
+  ],
+  "fi": [
+   "Monrovia"
+  ],
+  "fr": [
+   "Monrovia"
+  ],
+  "ga": [
+   "Monrovia"
+  ],
+  "gl": [
+   "Monrovia"
+  ],
+  "gn": [
+   "Monrovia"
+  ],
+  "gu": [
+   "મોનરોવિઆ"
+  ],
+  "ha": [
+   "Monrovia"
+  ],
+  "he": [
+   "מונרוביה"
+  ],
+  "hi": [
+   "मोनरोविया"
+  ],
+  "hr": [
+   "Monrovia"
+  ],
+  "ht": [
+   "Monrovia"
+  ],
+  "hu": [
+   "Monrovia"
+  ],
+  "hy": [
+   "Մոնրովիա"
+  ],
+  "id": [
+   "Monrovia"
+  ],
+  "ig": [
+   "Monrovia"
+  ],
+  "is": [
+   "Monróvía"
+  ],
+  "it": [
+   "Monrovia"
+  ],
+  "ja": [
+   "モンロビア"
+  ],
+  "ka": [
+   "მონროვია"
+  ],
+  "kk": [
+   "Монровия"
+  ],
+  "kn": [
+   "ಮೊನ್ರೋವಿಯಾ"
+  ],
+  "ko": [
+   "몬로비아"
+  ],
+  "ku": [
+   "Monrovia"
+  ],
+  "ky": [
+   "Монровия"
+  ],
+  "lb": [
+   "Monrovia"
+  ],
+  "lt": [
+   "Monrovija"
+  ],
+  "lv": [
+   "Monrovija"
+  ],
+  "mk": [
+   "Монровија"
+  ],
+  "ml": [
+   "മൺറോവിയ"
+  ],
+  "mn": [
+   "Монрови"
+  ],
+  "mr": [
+   "मोन्रोव्हिया"
+  ],
+  "ms": [
+   "Monrovia"
+  ],
+  "nb": [
+   "Monrovia"
+  ],
+  "nl": [
+   "Monrovia"
+  ],
+  "pa": [
+   "ਮੋਨਰੋਵੀਆ"
+  ],
+  "pl": [
+   "Monrovia"
+  ],
+  "ps": [
+   "مونروویا"
+  ],
+  "pt": [
+   "Monróvia"
+  ],
+  "qu": [
+   "Munruwya"
+  ],
+  "ro": [
+   "Monrovia"
+  ],
+  "ru": [
+   "Монровия"
+  ],
+  "sd": [
+   "مونروويا"
+  ],
+  "si": [
+   "මොන්රෝවියා"
+  ],
+  "sk": [
+   "Monrovia"
+  ],
+  "sl": [
+   "Monrovija"
+  ],
+  "sn": [
+   "Monrovia"
+  ],
+  "so": [
+   "Monrofia"
+  ],
+  "sq": [
+   "Monrovia"
+  ],
+  "sr": [
+   "Монровија"
+  ],
+  "sv": [
+   "Monrovia"
+  ],
+  "sw": [
+   "Monrovia"
+  ],
+  "ta": [
+   "மொன்ரோவியா"
+  ],
+  "te": [
+   "మన్రోవియా"
+  ],
+  "tg": [
+   "Монровия"
+  ],
+  "th": [
+   "มอนโรเวีย"
+  ],
+  "tk": [
+   "Monrowiýa"
+  ],
+  "tl": [
+   "Monrovia"
+  ],
+  "tr": [
+   "Monrovia"
+  ],
+  "uk": [
+   "Монровія"
+  ],
+  "ur": [
+   "مونروویا"
+  ],
+  "uz": [
+   "Monroviya"
+  ],
+  "vi": [
+   "Monrovia"
+  ],
+  "yo": [
+   "Monrovia"
+  ],
+  "zh": [
+   "蒙罗维亚",
+   "蒙羅維亞"
+  ],
+  "zu": [
+   "i-Monrovia"
+  ]
+ },
+ "region": {
+  "ar": [
+   "مقاطعة بومي",
+   "مقاطعة بونغ",
+   "مقاطعة ريفر جي",
+   "مقاطعة ريفرسيس",
+   "مقاطعة سينو",
+   "مقاطعة غباربولو",
+   "مقاطعة غراند باسا",
+   "مقاطعة غراند غيده",
+   "مقاطعة غراند كرو",
+   "مقاطعة غراند كيب ماونت",
+   "مقاطعة لوفا",
+   "مقاطعة مارجيبي",
+   "مقاطعة ماريلاند",
+   "مقاطعة مونتسرادو",
+   "مقاطعة نيمبا"
+  ],
+  "be": [
+   "Акруга Мэрыленд",
+   "Акруга Рывер-Сес",
+   "Бомі",
+   "Бонг",
+   "Гбарпалу",
+   "Гранд-Баса",
+   "Гранд-Гедэ",
+   "Гранд-Кейп-Маўнт",
+   "Гранд-Кру",
+   "Лофа",
+   "Мантсерада",
+   "Маргібі",
+   "Німба",
+   "Рывер-Гі",
+   "Сіноэ"
+  ],
+  "bg": [
+   "Боми",
+   "Бонг",
+   "Гбарполу",
+   "Гранд Баса",
+   "Гранд Гедех",
+   "Гранд Кейп Маунт",
+   "Гранд Кру",
+   "Лофа",
+   "Маргиби",
+   "Мериленд",
+   "Монтсерадо",
+   "Нимба",
+   "Ривър Джий",
+   "Ривър Сес",
+   "Синое"
+  ],
+  "bn": [
+   "গ্যবারপলু কাউন্টি",
+   "গ্রান্ড গাদেহ কাউন্টি",
+   "গ্রান্ড বাসসা কাউন্টি",
+   "গ্র্যান্ড কেপ মাউন্ট কাউন্টি",
+   "গ্র্যান্ড ক্রু কাউন্টি",
+   "নিম্বা",
+   "বং কাউন্টি",
+   "বমি কাউন্টি",
+   "মন্টসেররাডো কাউন্টি",
+   "মারগিবি কাউন্টি",
+   "ম্যারিল্যান্ড কাউন্টি",
+   "রিভার গি কাউন্টি",
+   "রিভারকেস কাউন্টি",
+   "লোফা কাউন্টি",
+   "সিনো কাউন্টি"
+  ],
+  "ca": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Gee",
+   "Sinoe"
+  ],
+  "cy": [
+   "Sir Bomi",
+   "Sir Bong",
+   "Sir Gbarpolu",
+   "Sir Grand Kru",
+   "Sir Lofa",
+   "Sir Margibi",
+   "Sir Maryland",
+   "Sir Montserrado",
+   "Sir Sinoe"
+  ],
+  "da": [
+   "Bomi",
+   "Bong County",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Gedeh County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland",
+   "Montserrado County",
+   "Nimba",
+   "River Gee County",
+   "Rivercess County",
+   "Sinoe County"
+  ],
+  "de": [
+   "Bomi County",
+   "Bong County",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Gedeh County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba County",
+   "River Cess County",
+   "River Gee County",
+   "Sinoe County"
+  ],
+  "el": [
+   "Γκπαρπόλου",
+   "Γκραντ Γκεντέ",
+   "Γκραντ Κέιπ Μάουντ",
+   "Γκραντ Κρου",
+   "Γκραντ Μπάσσα",
+   "Λόφα",
+   "Μάργκιμπι",
+   "Μέριλαντ",
+   "Μοντσεράντο",
+   "Μπονγκ",
+   "Μπόμι",
+   "Νίμπα",
+   "Ρίβερ Γκι",
+   "Ρίβερκες",
+   "Σινόε"
+  ],
+  "en": [
+   "Bomi County",
+   "Bong County",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Gedeh County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba",
+   "River Cess County",
+   "River Gee County",
+   "Sinoe County"
+  ],
+  "eo": [
+   "Kantono Marilando",
+   "kantono Bomi",
+   "kantono Bong",
+   "kantono Gbarpolu",
+   "kantono Grand Bassa",
+   "kantono Grand Gedeh",
+   "kantono Grand Kru",
+   "kantono Granda Kaba Monto",
+   "kantono Lofa",
+   "kantono Margibi",
+   "kantono Montserrado",
+   "kantono Nimba",
+   "kantono River Cess",
+   "kantono River Gee",
+   "kantono Sinoe"
+  ],
+  "es": [
+   "Bomi",
+   "Bong",
+   "Condado de Maryland",
+   "Condado de Montserrado",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Nimba",
+   "River Gee",
+   "Sinoe",
+   "condado de Rivercess"
+  ],
+  "et": [
+   "Bomi maakond"
+  ],
+  "eu": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Cess",
+   "River Gee",
+   "Sinoe"
+  ],
+  "fa": [
+   "شهرستان بومی",
+   "شهرستان بونگ",
+   "شهرستان ریور جی",
+   "شهرستان ریورسس",
+   "شهرستان ساینو",
+   "شهرستان لوفا",
+   "شهرستان مارجیبای",
+   "شهرستان مانتسرادو",
+   "شهرستان مریلند",
+   "شهرستان نیمبا",
+   "شهرستان گبارپولو",
+   "شهرستان گرند باسا",
+   "شهرستان گرند کرو",
+   "شهرستان گرند کیپ مانت",
+   "شهرستان گرند گدهی"
+  ],
+  "fi": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassan kunta",
+   "Grand Cape Mount",
+   "Grand Gedehin kunta",
+   "Grand Krun kunta",
+   "Lofa",
+   "Margibin kunta",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Geen kunta",
+   "Rivercessin kunta",
+   "Sinoe"
+  ],
+  "fr": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Cess",
+   "River Gee",
+   "Sinoe"
+  ],
+  "gl": [
+   "Bong",
+   "Condado de Bomi",
+   "Gbarpolu"
+  ],
+  "gu": [
+   "ગબારપોલુ કાઉન્ટી",
+   "ગ્રાન્ડ કેપ માઉન્ટ કાઉન્ટી",
+   "ગ્રાન્ડ ક્રુ કાઉન્ટી",
+   "ગ્રાન્ડ ગેડેહ કાઉન્ટી",
+   "ગ્રાન્ડ બાસા કાઉન્ટી",
+   "નદી ગી કાઉન્ટી",
+   "નિમ્બા",
+   "બોંગ કાઉન્ટી",
+   "બોમી કાઉન્ટી",
+   "માર્ગિબી કાઉન્ટી",
+   "મેરીલેન્ડ કાઉન્ટી",
+   "મોન્ટરાડો કાઉન્ટી",
+   "રિવરસેસ કાઉન્ટી",
+   "લોફા કાઉન્ટી",
+   "સીનોએ કાઉન્ટી"
+  ],
+  "ha": [
+   "Kaear River Gee"
+  ],
+  "hi": [
+   "ग्रैंड केप माउंट काउंटी",
+   "ग्रैंड क्रू काउंटी",
+   "ग्रैंड गेदेह काउंटी",
+   "ग्रैंड बासा काउंटी",
+   "निम्बा",
+   "बारपोलू काउंटी",
+   "बोंग काउंटी",
+   "बोमी काउंटी",
+   "मारजीबी काउंटी",
+   "मेरीलैंड काउंटी",
+   "मोंटसेरैडो काउंटी",
+   "रिवर जी काउंटी",
+   "रिवरसेस काउंटी",
+   "लोफ़ा काउंटी",
+   "सीनो काउंटी"
+  ],
+  "hy": [
+   "Բոմի երկրամաս",
+   "Բոնգ երկրամաս",
+   "Գբարպոլու երկրամաս",
+   "Գրանդ Բասսա երկրամաս",
+   "Գրանդ Գեդեհ երկրամաս",
+   "Գրանդ Կրու երկրամաս",
+   "Գրանդ Քեյփ-Մաունթ երկրամաս",
+   "Լոֆա երկրամաս",
+   "Մարգիբի երկրամաս",
+   "Մերիլենդ երկրամաս",
+   "Մոնտսերադո երկրամաս",
+   "Նիմբա երկրամաս",
+   "Ռիվր Գի երկրամաս",
+   "Ռիվրցես երկրամաս",
+   "Սինոե երկրամաս"
+  ],
+  "id": [
+   "Bomi County",
+   "Bong County",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Gedeh County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba",
+   "River Gee County",
+   "Rivercess County",
+   "Sinoe County"
+  ],
+  "it": [
+   "contea di Bomi",
+   "contea di Bong",
+   "contea di Gbarpolu",
+   "contea di Grand Bassa",
+   "contea di Grand Cape Mount",
+   "contea di Grand Gedeh",
+   "contea di Grand Kru",
+   "contea di Lofa",
+   "contea di Margibi",
+   "contea di Maryland",
+   "contea di Montserrado",
+   "contea di Nimba",
+   "contea di River Cess",
+   "contea di River Gee",
+   "contea di Sinoe"
+  ],
+  "ja": [
+   "グランドクル郡",
+   "グランドケープマウント郡",
+   "グランドゲデ郡",
+   "グランドバッサ郡",
+   "シノエ郡",
+   "ニンバ郡",
+   "バルポル郡",
+   "ボミ郡",
+   "ボン郡",
+   "マージビ郡",
+   "メリーランド郡",
+   "モンセラード郡",
+   "リバージー郡",
+   "リバーセス郡",
+   "ロファ郡"
+  ],
+  "ka": [
+   "ბომის საგრაფო",
+   "ბონგის საგრაფო"
+  ],
+  "kn": [
+   "ಗರ್ಬೊಲು ಕೌಂಟಿ",
+   "ಗ್ರ್ಯಾಂಡ್ ಕೇಪ್ ಮೌಂಟ್ ಕೌಂಟಿ",
+   "ಗ್ರ್ಯಾಂಡ್ ಕ್ರು ಕೌಂಟಿ",
+   "ಗ್ರ್ಯಾಂಡ್ ಗೆಡೆಹ್ ಕೌಂಟಿ",
+   "ಗ್ರ್ಯಾಂಡ್ ಬಾಸ್ಸ ಕೌಂಟಿ",
+   "ನಿಂಬಾ",
+   "ಬೊಂಗ್ ಕೌಂಟಿ",
+   "ಬೊಮಿ ಕೌಂಟಿಯು",
+   "ಮಾರ್ಗಿ ಕೌಂಟಿ",
+   "ಮೇರಿಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ಮೋಂಟ್ಸೆರಾಡೋ ಕೌಂಟಿ",
+   "ರಿವರ್ ಗೀ ಕೌಂಟಿ",
+   "ರಿವರ್ಸಸ್ ಕೌಂಟಿ",
+   "ಲೋಫಾ ಕೌಂಟಿ",
+   "ಸಿನೊ ಕೌಂಟಿ"
+  ],
+  "ko": [
+   "그랜드게데주",
+   "그랜드바사주",
+   "그랜드케이프마운트주",
+   "그랜드크루주",
+   "님바주",
+   "로파주",
+   "리버세스주",
+   "리버지주",
+   "마르지비주",
+   "메릴랜드주",
+   "몽세라도주",
+   "바르폴루주",
+   "보미주",
+   "봉주",
+   "시노에주"
+  ],
+  "lt": [
+   "Bomi apskritis",
+   "Bongo apskritis",
+   "Gbarpolu apskritis",
+   "Grand Basos apskritis",
+   "Grand Gedeho apskritis",
+   "Grand Keip Maunto apskritis",
+   "Grand Kru apskritis",
+   "Lofos apskritis",
+   "Margibio apskritis",
+   "Merilando apskritis",
+   "Montserado apskritis",
+   "Nimbos apskritis",
+   "River Gi apskritis",
+   "River Seso apskritis",
+   "Sinoės apskritis"
+  ],
+  "lv": [
+   "Bomi grāfiste",
+   "Bongas grāfiste",
+   "Gbarpolu grāfiste",
+   "Grandbasas grāfiste",
+   "Grandgedes grāfiste",
+   "Grandkeipmauntas grāfiste",
+   "Grandkru grāfiste",
+   "Lofas grāfiste",
+   "Margibi grāfiste",
+   "Merilendas grāfiste",
+   "Montserado grāfiste",
+   "Nimba",
+   "Rivergī grāfiste",
+   "Riversesas grāfiste",
+   "Sinoe grāfiste"
+  ],
+  "mr": [
+   "गबाररपोलु काउंटी",
+   "ग्रँड केप माउंट काउंटी",
+   "ग्रँड क्रू काउंटी",
+   "ग्रँड गीदह काउंटी",
+   "ग्रँड बासा काउंटी",
+   "निंबा",
+   "बोंग काउंटी",
+   "बोमी काउंटी",
+   "मार्गबि काउंटी",
+   "मेरीलँड काउंटी",
+   "मॉन्स्टेराडो काउंटी",
+   "रिवरेट काउंटी",
+   "रिव्हर जी काउंटी",
+   "लोफा काउंटी",
+   "सुनी काउंटी"
+  ],
+  "ms": [
+   "Bomi County",
+   "Bong County",
+   "DaerahGrand Gedeh",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba",
+   "River Gee County",
+   "Rivercess County",
+   "Sinoe County"
+  ],
+  "nb": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Gee",
+   "Rivercess",
+   "Sinoe"
+  ],
+  "nl": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Cess",
+   "River Gee",
+   "Sinoe"
+  ],
+  "pl": [
+   "Grand Bassa",
+   "Grand Gedeh",
+   "Hrabstwo Bomi",
+   "Hrabstwo Bong",
+   "Hrabstwo Gbarpolu",
+   "Hrabstwo Grand Cape Mount",
+   "Hrabstwo Grand Kru",
+   "Hrabstwo Lofa",
+   "Hrabstwo Margibi",
+   "Hrabstwo Maryland",
+   "Hrabstwo Montserrado",
+   "Hrabstwo Nimba",
+   "Hrabstwo River Cess",
+   "Hrabstwo River Gee",
+   "Hrabstwo Sinoe"
+  ],
+  "pt": [
+   "Bomi",
+   "Bong",
+   "Gbarpolu",
+   "Grand Bassa",
+   "Grand Cape Mount",
+   "Grand Gedeh",
+   "Grand Kru",
+   "Lofa",
+   "Margibi",
+   "Maryland",
+   "Montserrado",
+   "Nimba",
+   "River Gee",
+   "Sinoe",
+   "condado de River Cess"
+  ],
+  "ru": [
+   "Боми",
+   "Бонг",
+   "Гбарполу",
+   "Гранд-Баса",
+   "Гранд-Геде",
+   "Гранд-Кейп-Маунт",
+   "Гранд-Кру",
+   "Лофа",
+   "Маргиби",
+   "Монтсеррадо",
+   "Мэриленд",
+   "Нимба",
+   "Ривер-Ги",
+   "Ривер-Сесс",
+   "Синоэ"
+  ],
+  "si": [
+   "ග්රාන්ඩ් ගෙඩේහ් ප්‍රාන්තය",
+   "ග්‍රෑන්ඩ් කෘ ප්‍රාන්තය",
+   "ග්‍රෑන්ඩ් කේප් මවුන්ට් ප්‍රාන්තය",
+   "ග්‍රෑන්ඩ් බස්සා ප්‍රාන්තය",
+   "ජිබාපොලු ප්‍රාන්තය",
+   "නිම්බා",
+   "බොන්ග් ප්‍රාන්තය",
+   "බෝමි ප්‍රාන්තය",
+   "මර්ගිබි ප්‍රාන්තය",
+   "මේරිලන්ඩ් ප්‍රාන්තය",
+   "මොන්ට්සෙරාඩෝ ප්‍රාන්තය",
+   "රිවර් ගී ප්‍රාන්තය",
+   "රිවර්සෙස් ප්‍රාන්තය",
+   "ලොෆා ප්‍රාන්තය",
+   "සිනොයි ප්‍රාන්තය"
+  ],
+  "sl": [
+   "Bomi County",
+   "Gbarpolu County",
+   "Grand Cape Mount County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba"
+  ],
+  "so": [
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Maryland County",
+   "Montserrado County"
+  ],
+  "sv": [
+   "Bomi County",
+   "Bong County",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Gedeh County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba County",
+   "River Cess County",
+   "River Gee County",
+   "Sinoe County"
+  ],
+  "ta": [
+   "கிராண்ட் காப்பே மவுண்ட் கவுண்டி",
+   "கிராண்ட் கெதேஹ் கவுண்டி",
+   "கிராண்ட் க்ரூ கவுண்டி",
+   "கிராண்ட் பஸ்ஸா கவுண்டி",
+   "க்பார்போலு கவுண்டி",
+   "சினோ கவுண்டி",
+   "நிம்பா",
+   "போங் கவுண்டி",
+   "போமி கவுண்டி",
+   "மரிலாண்ட் கவுண்டி",
+   "மார்ஜிபி கவுண்டி",
+   "மொன்டசேர்றடோ கவுண்டி",
+   "ரிவேர் கீ கவுண்டி",
+   "ரிவேர்ஸ்ஸ்ஸ் கவுண்டி",
+   "லோபா கவுண்டி"
+  ],
+  "te": [
+   "గబార్పోలు కౌంటీ",
+   "గ్రాంండ్ బాసా కౌంటీ",
+   "గ్రాండ్ కేప్ మౌంట్ కౌంటీ",
+   "గ్రాండ్ క్రూ కౌంటీ",
+   "గ్రాండ్ గెడే కౌంటీ",
+   "నింబా",
+   "బాంగ్ కౌంటీ",
+   "బోమి కౌంటీ",
+   "మాంట్సెరాడో కౌంటీ",
+   "మార్జిబి కౌంటీ",
+   "మేరీలాండ్ కౌంటీ",
+   "రివర్ జీ కౌంటీ",
+   "రివర్సెస్ కౌంటీ",
+   "లోఫా కౌంటీ",
+   "సినోయి కౌంటీ"
+  ],
+  "tg": [
+   "Вилояти Боми"
+  ],
+  "th": [
+   "เทศมณฑลนิมบา",
+   "เทศมณฑลบอง",
+   "เทศมณฑลบาร์โพลู",
+   "เทศมณฑลมอนต์เซอร์ราโด",
+   "เทศมณฑลมาร์กีบี",
+   "เทศมณฑลริเวอร์กี",
+   "เทศมณฑลริเวอร์เซสส์",
+   "เทศมณฑลแกรนด์ครู",
+   "เทศมณฑลแกรนด์เกเดห์",
+   "เทศมณฑลแกรนด์เคปเมานต์",
+   "เทศมณฑลแกรนด์แบสซา",
+   "เทศมณฑลแมริแลนด์",
+   "เทศมณฑลโบมี",
+   "เทศมณฑลโลฟา",
+   "เทศมณฑลไซโน"
+  ],
+  "tr": [
+   "Bomi County",
+   "Bong County",
+   "Gbarpolu County",
+   "Grand Bassa County",
+   "Grand Cape Mount County",
+   "Grand Gedeh County",
+   "Grand Kru County",
+   "Lofa County",
+   "Margibi County",
+   "Maryland County",
+   "Montserrado County",
+   "Nimba",
+   "River Gee County",
+   "Rivercess County",
+   "Sinoe County"
+  ],
+  "uk": [
+   "Бомі",
+   "Бонг",
+   "Гбарполу",
+   "Гранд-Баса",
+   "Гранд-Геде",
+   "Гранд-Кейп-Маунт",
+   "Гранд-Кру",
+   "Лофа",
+   "Маргібі",
+   "Меріленд",
+   "Монтсеррадо",
+   "Німба",
+   "Рівер-Гі",
+   "Рівер-Сесс",
+   "Сіное"
+  ],
+  "ur": [
+   "بومی کاؤنٹی",
+   "بونگ کاؤنٹی",
+   "دریائے جی کاؤنٹی",
+   "ریویرکیس کاؤنٹی",
+   "سینؤ کاؤنٹی",
+   "لوفا کاؤنٹی",
+   "مارگیبی کاؤنٹی",
+   "مونٹسیراڈا کاؤنٹی",
+   "میری لینڈ کاؤنٹی، لائبیریا",
+   "نمبا کاؤنٹی",
+   "گبارپولو کاؤنٹی",
+   "گرینڈ باسا کاؤنٹی",
+   "گرینڈ کرو کاؤنٹی",
+   "گرینڈ کیپ ماؤنٹ کاؤنٹی",
+   "گرینڈ گیدیہ کاؤنٹی"
+  ],
+  "uz": [
+   "Bomi okrugi",
+   "Bong okrugi",
+   "Lofa okrugi",
+   "Maryland okrugi",
+   "Nimba okrugi",
+   "River Gee okrugi"
+  ],
+  "vi": [
+   "Hạt Bomi",
+   "Hạt Bong",
+   "Hạt Gbarpolu",
+   "Hạt Grand Bassa",
+   "Hạt Grand Cape Mount",
+   "Hạt Grand Gedeh",
+   "Hạt Grand Kru",
+   "Hạt Lofa",
+   "Hạt Margibi",
+   "Hạt Maryland",
+   "Hạt River Gee",
+   "Hạt Rivercess",
+   "Hạt Sinoe",
+   "Montserrado",
+   "Nimba"
+  ],
+  "xh": [
+   "Lofa County"
+  ],
+  "zh": [
+   "博米县",
+   "吉河县",
+   "吉河縣",
+   "大克鲁县",
+   "大吉德县",
+   "大巴萨县",
+   "大巴薩縣",
+   "大角山县",
+   "大角山縣",
+   "宁巴县",
+   "寧巴縣",
+   "巴波卢县",
+   "洛法县",
+   "洛法縣",
+   "蒙特塞拉多县",
+   "蒙特塞拉多縣",
+   "邦县",
+   "邦縣",
+   "里弗塞斯县",
+   "里弗塞斯縣",
+   "錫諾縣",
+   "锡诺县",
+   "馬吉比縣",
+   "馬里蘭縣",
+   "马吉比县",
+   "马里兰县"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Monrovia"
+  ],
+  "am": [
+   "ሞንሮቪያ"
+  ],
+  "ar": [
+   "مونروفيا"
+  ],
+  "az": [
+   "Monroviya"
+  ],
+  "be": [
+   "Манровія"
+  ],
+  "bg": [
+   "Монровия"
+  ],
+  "bn": [
+   "মনরোভিয়া"
+  ],
+  "bo": [
+   "མོང་རོ་ཝི་ཡ།"
+  ],
+  "bs": [
+   "Monrovia"
+  ],
+  "ca": [
+   "Monròvia"
+  ],
+  "ckb": [
+   "مۆنرۆڤیا"
+  ],
+  "cs": [
+   "Monrovia"
+  ],
+  "cy": [
+   "Monrovia"
+  ],
+  "da": [
+   "Monrovia"
+  ],
+  "de": [
+   "Monrovia"
+  ],
+  "el": [
+   "Μονρόβια"
+  ],
+  "en": [
+   "Monrovia"
+  ],
+  "eo": [
+   "Monrovio"
+  ],
+  "es": [
+   "Monrovia"
+  ],
+  "et": [
+   "Monrovia"
+  ],
+  "eu": [
+   "Monrovia"
+  ],
+  "fa": [
+   "مونروویا"
+  ],
+  "fi": [
+   "Monrovia"
+  ],
+  "fr": [
+   "Monrovia"
+  ],
+  "ga": [
+   "Monrovia"
+  ],
+  "gl": [
+   "Monrovia"
+  ],
+  "gn": [
+   "Monrovia"
+  ],
+  "gu": [
+   "મોનરોવિઆ"
+  ],
+  "ha": [
+   "Monrovia"
+  ],
+  "he": [
+   "מונרוביה"
+  ],
+  "hi": [
+   "मोनरोविया"
+  ],
+  "hr": [
+   "Monrovia"
+  ],
+  "ht": [
+   "Monrovia"
+  ],
+  "hu": [
+   "Monrovia"
+  ],
+  "hy": [
+   "Մոնրովիա"
+  ],
+  "id": [
+   "Monrovia"
+  ],
+  "ig": [
+   "Monrovia"
+  ],
+  "is": [
+   "Monróvía"
+  ],
+  "it": [
+   "Monrovia"
+  ],
+  "ja": [
+   "モンロビア"
+  ],
+  "ka": [
+   "მონროვია"
+  ],
+  "kk": [
+   "Монровия"
+  ],
+  "kn": [
+   "ಮೊನ್ರೋವಿಯಾ"
+  ],
+  "ko": [
+   "몬로비아"
+  ],
+  "ku": [
+   "Monrovia"
+  ],
+  "ky": [
+   "Монровия"
+  ],
+  "lb": [
+   "Monrovia"
+  ],
+  "lt": [
+   "Monrovija"
+  ],
+  "lv": [
+   "Monrovija"
+  ],
+  "mk": [
+   "Монровија"
+  ],
+  "ml": [
+   "മൺറോവിയ"
+  ],
+  "mn": [
+   "Монрови"
+  ],
+  "mr": [
+   "मोन्रोव्हिया"
+  ],
+  "ms": [
+   "Monrovia"
+  ],
+  "nb": [
+   "Monrovia"
+  ],
+  "nl": [
+   "Monrovia"
+  ],
+  "pa": [
+   "ਮੋਨਰੋਵੀਆ"
+  ],
+  "pl": [
+   "Monrovia"
+  ],
+  "ps": [
+   "مونروویا"
+  ],
+  "pt": [
+   "Monróvia"
+  ],
+  "qu": [
+   "Munruwya"
+  ],
+  "ro": [
+   "Monrovia"
+  ],
+  "ru": [
+   "Монровия"
+  ],
+  "sd": [
+   "مونروويا"
+  ],
+  "si": [
+   "මොන්රෝවියා"
+  ],
+  "sk": [
+   "Monrovia"
+  ],
+  "sl": [
+   "Monrovija"
+  ],
+  "sn": [
+   "Monrovia"
+  ],
+  "so": [
+   "Monrofia"
+  ],
+  "sq": [
+   "Monrovia"
+  ],
+  "sr": [
+   "Монровија"
+  ],
+  "sv": [
+   "Monrovia"
+  ],
+  "sw": [
+   "Monrovia"
+  ],
+  "ta": [
+   "மொன்ரோவியா"
+  ],
+  "te": [
+   "మన్రోవియా"
+  ],
+  "tg": [
+   "Монровия"
+  ],
+  "th": [
+   "มอนโรเวีย"
+  ],
+  "tk": [
+   "Monrowiýa"
+  ],
+  "tl": [
+   "Monrovia"
+  ],
+  "tr": [
+   "Monrovia"
+  ],
+  "uk": [
+   "Монровія"
+  ],
+  "ur": [
+   "مونروویا"
+  ],
+  "uz": [
+   "Monroviya"
+  ],
+  "vi": [
+   "Monrovia"
+  ],
+  "yo": [
+   "Monrovia"
+  ],
+  "zh": [
+   "蒙罗维亚",
+   "蒙羅維亞"
+  ],
+  "zu": [
+   "i-Monrovia"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي الليبيري",
+   "السلطة التشريعية في ليبيريا"
+  ],
+  "ca": [
+   "Banc Central de Libèria",
+   "Parlament de Libèria",
+   "Tribunal Suprem de Libèria"
+  ],
+  "cy": [
+   "Deddfwrfa Liberia"
+  ],
+  "de": [
+   "Central Bank of Liberia",
+   "Parlament von Liberia",
+   "Supreme Court of Liberia"
+  ],
+  "en": [
+   "Central Bank of Liberia",
+   "Legislature of Liberia",
+   "Supreme Court of Liberia"
+  ],
+  "eo": [
+   "Centra Banko de Liberio",
+   "Parlamento de Liberio",
+   "Supera Kortumo de Liberio"
+  ],
+  "es": [
+   "Banco Central de Liberia",
+   "Parlamento de Liberia"
+  ],
+  "eu": [
+   "Liberiako Auzitegi Gorena",
+   "Liberiako Legegintzaldia"
+  ],
+  "fi": [
+   "Liberian keskuspankki"
+  ],
+  "fr": [
+   "Banque centrale du Libéria",
+   "Parlement du Liberia",
+   "cour suprême du Liberia"
+  ],
+  "ga": [
+   "Banc Ceannais na Libéire",
+   "Cúirt Uachtarach na Libéire",
+   "Reachtas na Libéire"
+  ],
+  "he": [
+   "בית המחוקקים של ליבריה",
+   "הבנק המרכזי של ליבריה"
+  ],
+  "hy": [
+   "Լիբերիայի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Badan Legislatif Liberia"
+  ],
+  "ig": [
+   "Central Bank nke Liberia"
+  ],
+  "it": [
+   "Banca centrale della Liberia",
+   "Legislatura della Liberia"
+  ],
+  "ja": [
+   "リベリア中央銀行",
+   "リベリア議会"
+  ],
+  "ko": [
+   "라이베리아 의회"
+  ],
+  "nl": [
+   "Parlement van Liberia"
+  ],
+  "pl": [
+   "Centralny Bank Liberii",
+   "Parlament Liberii"
+  ],
+  "ro": [
+   "Banca Centrală a Liberiei"
+  ],
+  "ru": [
+   "Парламент Либерии",
+   "Центральный банк Либерии"
+  ],
+  "sk": [
+   "Centrálna banka Libérie"
+  ],
+  "sr": [
+   "Централна банка Либерије"
+  ],
+  "sv": [
+   "Liberias parlament"
+  ],
+  "tt": [
+   "Либерия парламенты",
+   "Либерия югары мәхкәмәсе",
+   "Либерия үзәк банкы"
+  ],
+  "uk": [
+   "Центральний банк Ліберії"
+  ],
+  "zh": [
+   "利比里亚中央银行",
+   "利比里亚议会",
+   "利比里亞中央銀行",
+   "賴比瑞亞最高法院"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "جوزيف بواكاي"
+  ],
+  "be": [
+   "Джозеф Баакаі"
+  ],
+  "cs": [
+   "Joseph Boakai"
+  ],
+  "da": [
+   "Joseph Boakai"
+  ],
+  "de": [
+   "Joseph Boakai"
+  ],
+  "el": [
+   "Τζόζεφ Μποακάι"
+  ],
+  "en": [
+   "Joseph Boakai"
+  ],
+  "eo": [
+   "Joseph Boakai"
+  ],
+  "es": [
+   "Joseph Boakai"
+  ],
+  "et": [
+   "Joseph Boakai"
+  ],
+  "eu": [
+   "Joseph Boakai"
+  ],
+  "fi": [
+   "Joseph Boakai"
+  ],
+  "fr": [
+   "Joseph Boakai"
+  ],
+  "ga": [
+   "Joseph Boakai"
+  ],
+  "ha": [
+   "Joseph Boakai"
+  ],
+  "he": [
+   "ג'וזף בואקאי"
+  ],
+  "hu": [
+   "Joseph Boakai"
+  ],
+  "id": [
+   "Joseph Boakai"
+  ],
+  "it": [
+   "Joseph Boakai"
+  ],
+  "ja": [
+   "ジョセフ・ボアカイ"
+  ],
+  "ka": [
+   "იოზეფ ბოკაი"
+  ],
+  "ko": [
+   "조지프 보아카이"
+  ],
+  "lb": [
+   "Joseph Boakai"
+  ],
+  "nb": [
+   "Joseph Boakai"
+  ],
+  "nl": [
+   "Joseph Boakai"
+  ],
+  "pl": [
+   "Joseph Boakai"
+  ],
+  "pt": [
+   "Joseph Boakai"
+  ],
+  "ru": [
+   "Джозеф Бокай"
+  ],
+  "sk": [
+   "Joseph Boakai"
+  ],
+  "sl": [
+   "Joseph Boakai"
+  ],
+  "sv": [
+   "Joseph Boakai"
+  ],
+  "sw": [
+   "Joseph Boakai"
+  ],
+  "tg": [
+   "Ҷозеф Боакай"
+  ],
+  "th": [
+   "โจเซฟ โบอากาย"
+  ],
+  "tr": [
+   "Joseph Boakai"
+  ],
+  "uk": [
+   "Джозеф Боакай"
+  ],
+  "uz": [
+   "Joseph Boakai"
+  ],
+  "vi": [
+   "Joseph Boakai"
+  ],
+  "zh": [
+   "约瑟夫·博阿凯"
+  ]
+ }
+}

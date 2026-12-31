@@ -1,0 +1,242 @@
+{
+ "code": "US",
+ "titres": [
+  {
+   "t": "US jobless claims fall to lowest level in months",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Supreme Court weighs president's power to fire agency chiefs",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Federal Reserve signals pause after third rate cut",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "California wildfire destroys hundreds of homes",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Pentagon orders more troops to the southern border",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Washington menace l'Europe de nouveaux droits de douane",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "États-Unis : des milliers de vols annulés à cause de la paralysie budgétaire",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "La Casa Blanca anuncia redadas migratorias en Chicago",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Estados Unidos sanciona a una petrolera extranjera",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "US-Kongress streitet über Haushalt",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Wall Street schließt nach Tech-Ausverkauf tief im Minus",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "EUA retiram tarifas sobre café e carne",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Texas, alluvioni: decine di morti lungo il fiume",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "В Вашингтоне заявили о новых санкциях против нефтяных компаний",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "美国宣布扩大对华芯片出口管制",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "البيت الأبيض يعلن خطة جديدة لخفض أسعار الأدوية",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "米国の貿易赤字が大幅縮小",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "미 국방부, 주한미군 규모 유지 방침",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "واشنگتن تحریم‌های تازه‌ای علیه شبکه فروش نفت اعمال کرد",
+   "l": "fa",
+   "r": "oui"
+  },
+  {
+   "t": "ABD'de Boeing fabrikasında grev sona erdi",
+   "l": "tr",
+   "r": "oui"
+  },
+  {
+   "t": "Silicon Valley giants face antitrust ruling over app stores",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Les us et coutumes du repas de fête changent en Alsace",
+   "l": "fr",
+   "r": "non",
+   "p": "«us», les usages"
+  },
+  {
+   "t": "Join us: village hall seeks volunteers in Devon",
+   "l": "en",
+   "r": "non",
+   "p": "«us», pronom"
+  },
+  {
+   "t": "El América remonta y llega a la final del torneo mexicano",
+   "l": "es",
+   "r": "non",
+   "p": "club de football de Mexico"
+  },
+  {
+   "t": "El Gobierno de los Estados Unidos Mexicanos publica su plan hídrico",
+   "l": "es",
+   "r": "non",
+   "p": "nom officiel du Mexique"
+  },
+  {
+   "t": "Toulouse : le Capitole rouvre sa salle des Illustres",
+   "l": "fr",
+   "r": "non",
+   "p": "mairie de Toulouse"
+  },
+  {
+   "t": "Georgia's ruling party moves to ban opposition groups in Tbilisi",
+   "l": "en",
+   "r": "non",
+   "p": "la Géorgie, pays"
+  },
+  {
+   "t": "Washington marca no fim e salva o Ceará",
+   "l": "pt",
+   "r": "non",
+   "p": "prénom d'un joueur brésilien"
+  },
+  {
+   "t": "América Latina crecerá menos de lo previsto, según la Cepal",
+   "l": "es",
+   "r": "non",
+   "p": "«América», le continent"
+  },
+  {
+   "t": "South American leaders meet to discuss Amazon fund",
+   "l": "en",
+   "r": "non",
+   "p": "Amérique du Sud"
+  },
+  {
+   "t": "Amerikanische Faulbrut: Imker im Allgäu müssen Bienenvölker töten",
+   "l": "de",
+   "r": "non",
+   "p": "maladie des abeilles"
+  },
+  {
+   "t": "Un caffè americano costa ormai due euro a Milano",
+   "l": "it",
+   "r": "non",
+   "p": "boisson"
+  },
+  {
+   "t": "Paris : la station Maison-Blanche fermée tout l'été",
+   "l": "fr",
+   "r": "non",
+   "p": "station de métro"
+  },
+  {
+   "t": "York council approves new congestion charge",
+   "l": "en",
+   "r": "non",
+   "p": "York en Angleterre"
+  },
+  {
+   "t": "American Football: Schwäbisch Hall holt den deutschen Titel",
+   "l": "de",
+   "r": "non",
+   "p": "championnat allemand"
+  },
+  {
+   "t": "Uncle Sam's, the Leeds chip shop, closes after 30 years",
+   "l": "en",
+   "r": "non",
+   "p": "nom d'un commerce anglais"
+  },
+  {
+   "t": "Venezuela: Caracas celebra la feria del libro con México, Cuba y Estados Unidos entre los ausentes",
+   "l": "es",
+   "r": "non",
+   "p": "sujet vénézuélien, pays en passant"
+  },
+  {
+   "t": "Lakers rally late to beat Celtics",
+   "l": "en",
+   "r": "a_part",
+   "p": "basket"
+  },
+  {
+   "t": "Hollywood : une suite très attendue bat des records en salles",
+   "l": "fr",
+   "r": "a_part",
+   "p": "cinéma"
+  },
+  {
+   "t": "Ten scenic road trips across the American West",
+   "l": "en",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Receta de la clásica tarta de manzana estadounidense",
+   "l": "es",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Super Bowl: Halbzeitshow sorgt für Gesprächsstoff",
+   "l": "de",
+   "r": "a_part",
+   "p": "sport et spectacle"
+  },
+  {
+   "t": "Florida man finds alligator in his swimming pool",
+   "l": "en",
+   "r": "a_part",
+   "p": "fait divers"
+  }
+ ]
+}

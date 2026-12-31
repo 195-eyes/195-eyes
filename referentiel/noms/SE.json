@@ -1,0 +1,4871 @@
+{
+ "code": "SE",
+ "fiche": "Q34",
+ "nom": {
+  "af": [
+   "Swede"
+  ],
+  "am": [
+   "ስዊድን"
+  ],
+  "ar": [
+   "السويد"
+  ],
+  "ay": [
+   "Suecia"
+  ],
+  "az": [
+   "İsveç"
+  ],
+  "be": [
+   "Швецыя"
+  ],
+  "bg": [
+   "Швеция"
+  ],
+  "bn": [
+   "সুইডেন"
+  ],
+  "bo": [
+   "སི་ཝེ་དེན།"
+  ],
+  "bs": [
+   "Švedska"
+  ],
+  "ca": [
+   "Suècia"
+  ],
+  "ckb": [
+   "سوێد"
+  ],
+  "cs": [
+   "Švédsko"
+  ],
+  "cy": [
+   "Sweden"
+  ],
+  "da": [
+   "Sverige"
+  ],
+  "de": [
+   "Schweden"
+  ],
+  "dv": [
+   "ސުވިޑަން"
+  ],
+  "dz": [
+   "སུའི་ཌན་"
+  ],
+  "el": [
+   "Σουηδία"
+  ],
+  "en": [
+   "Sweden"
+  ],
+  "eo": [
+   "Svedio"
+  ],
+  "es": [
+   "Suecia"
+  ],
+  "et": [
+   "Rootsi"
+  ],
+  "eu": [
+   "Suedia"
+  ],
+  "fa": [
+   "سوئد"
+  ],
+  "fi": [
+   "Ruotsi"
+  ],
+  "fj": [
+   "Suwiteni"
+  ],
+  "fo": [
+   "Svøríki"
+  ],
+  "fr": [
+   "Suède"
+  ],
+  "ga": [
+   "an tSualainn"
+  ],
+  "gl": [
+   "Suecia"
+  ],
+  "gn": [
+   "Suésia"
+  ],
+  "gu": [
+   "સ્વિડન"
+  ],
+  "ha": [
+   "Sweden"
+  ],
+  "he": [
+   "שוודיה"
+  ],
+  "hi": [
+   "स्वीडन"
+  ],
+  "hr": [
+   "Švedska"
+  ],
+  "ht": [
+   "Syèd"
+  ],
+  "hu": [
+   "Svédország"
+  ],
+  "hy": [
+   "Շվեդիա"
+  ],
+  "id": [
+   "Swedia"
+  ],
+  "ig": [
+   "Sweden"
+  ],
+  "is": [
+   "Svíþjóð"
+  ],
+  "it": [
+   "Svezia"
+  ],
+  "ja": [
+   "スウェーデン"
+  ],
+  "ka": [
+   "შვედეთი"
+  ],
+  "kk": [
+   "Швеция"
+  ],
+  "kl": [
+   "Svenskit Nunaat"
+  ],
+  "km": [
+   "ស៊ុយអែត"
+  ],
+  "kn": [
+   "ಸ್ವೀಡನ್"
+  ],
+  "ko": [
+   "스웨덴"
+  ],
+  "ku": [
+   "Swêd"
+  ],
+  "ky": [
+   "Шведия"
+  ],
+  "lb": [
+   "Schweden"
+  ],
+  "lo": [
+   "ປະເທດຊູແອດ"
+  ],
+  "lt": [
+   "Švedija"
+  ],
+  "lv": [
+   "Zviedrija"
+  ],
+  "mg": [
+   "Soeda"
+  ],
+  "mi": [
+   "Huitene"
+  ],
+  "mk": [
+   "Шведска"
+  ],
+  "ml": [
+   "സ്വീഡൻ"
+  ],
+  "mn": [
+   "Швед"
+  ],
+  "mr": [
+   "स्वीडन"
+  ],
+  "ms": [
+   "Sweden"
+  ],
+  "mt": [
+   "Żvezja"
+  ],
+  "my": [
+   "ဆွီဒင်နိုင်ငံ"
+  ],
+  "nb": [
+   "Sverige"
+  ],
+  "ne": [
+   "स्विडेन"
+  ],
+  "nl": [
+   "Zweden"
+  ],
+  "om": [
+   "Iswiidin"
+  ],
+  "pa": [
+   "ਸਵੀਡਨ"
+  ],
+  "pl": [
+   "Szwecja"
+  ],
+  "ps": [
+   "سويډن"
+  ],
+  "pt": [
+   "Suécia"
+  ],
+  "qu": [
+   "Suwidsuyu"
+  ],
+  "ro": [
+   "Suedia"
+  ],
+  "ru": [
+   "Швеция"
+  ],
+  "rw": [
+   "Suwede"
+  ],
+  "sd": [
+   "سويڊن"
+  ],
+  "si": [
+   "ස්‍වීඩනය"
+  ],
+  "sk": [
+   "Švédsko"
+  ],
+  "sl": [
+   "Švedska"
+  ],
+  "sm": [
+   "Suetena"
+  ],
+  "sn": [
+   "Sweden"
+  ],
+  "so": [
+   "Iswiidhan"
+  ],
+  "sq": [
+   "Suedia"
+  ],
+  "sr": [
+   "Шведска"
+  ],
+  "st": [
+   "Sweden"
+  ],
+  "sv": [
+   "Sverige"
+  ],
+  "sw": [
+   "Uswidi"
+  ],
+  "ta": [
+   "சுவீடன்"
+  ],
+  "te": [
+   "స్వీడన్"
+  ],
+  "tg": [
+   "Суэд"
+  ],
+  "th": [
+   "ประเทศสวีเดน"
+  ],
+  "ti": [
+   "ሽወደን"
+  ],
+  "tk": [
+   "Şwesiýa"
+  ],
+  "tl": [
+   "Suwesya"
+  ],
+  "to": [
+   "Sueteni"
+  ],
+  "tr": [
+   "İsveç"
+  ],
+  "tt": [
+   "Швеция"
+  ],
+  "ug": [
+   "شۋېتسىيە"
+  ],
+  "uk": [
+   "Швеція"
+  ],
+  "ur": [
+   "سویڈن"
+  ],
+  "uz": [
+   "Shvetsiya"
+  ],
+  "vi": [
+   "Thụy Điển"
+  ],
+  "xh": [
+   "Swiden"
+  ],
+  "yo": [
+   "Swídìn"
+  ],
+  "zh": [
+   "瑞典"
+  ],
+  "zu": [
+   "ISwidi"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "مملكة السويد"
+  ],
+  "bg": [
+   "Кралство Швеция"
+  ],
+  "bn": [
+   "কোনঙ্গারিকেট স্বেরিজ",
+   "সুইডেন রাজ্য",
+   "স্বেরিজ",
+   "🇸🇪"
+  ],
+  "ca": [
+   "Regne de Suècia"
+  ],
+  "ckb": [
+   "سوید"
+  ],
+  "cs": [
+   "Švédské království"
+  ],
+  "da": [
+   "Kongeriget Sverige"
+  ],
+  "de": [
+   "Königreich Schweden"
+  ],
+  "el": [
+   "Βασίλειο της Σουηδίας"
+  ],
+  "en": [
+   "Kingdom of Sweden",
+   "Swedish Kingdom",
+   "se"
+  ],
+  "eo": [
+   "Reĝlando Svedio",
+   "Svedujo"
+  ],
+  "es": [
+   "Reino de Suecia"
+  ],
+  "fa": [
+   "سویدن"
+  ],
+  "fi": [
+   "Ruotsin kuningaskunta"
+  ],
+  "fr": [
+   "Royaume de Suède"
+  ],
+  "ga": [
+   "An tSualainn"
+  ],
+  "gl": [
+   "Reino de Suecia"
+  ],
+  "gn": [
+   "Suecia"
+  ],
+  "he": [
+   "שבדיה"
+  ],
+  "hr": [
+   "Kraljevina Švedska"
+  ],
+  "hu": [
+   "Svéd Királyság"
+  ],
+  "hy": [
+   "Շվեդիայի Թագավորություն"
+  ],
+  "it": [
+   "Konungariket Sverige",
+   "Sverige"
+  ],
+  "ja": [
+   "スウェーデン王国",
+   "瑞典"
+  ],
+  "ka": [
+   "შვედეთის სამეფო"
+  ],
+  "ky": [
+   "Швеция"
+  ],
+  "lt": [
+   "Švedijos Karalystė"
+  ],
+  "mt": [
+   "Renju tal-Iżvezja",
+   "l-Iżvezja"
+  ],
+  "nb": [
+   "Kongeriket Sverige",
+   "Svensk"
+  ],
+  "nl": [
+   "Koninkrijk Zweden"
+  ],
+  "pl": [
+   "Królestwo Szwecji"
+  ],
+  "pt": [
+   "Reino da Suécia"
+  ],
+  "ru": [
+   "Sverige",
+   "Королевство Швеция"
+  ],
+  "si": [
+   "ස්වීඩනය"
+  ],
+  "sk": [
+   "Švédske kráľovstvo"
+  ],
+  "sl": [
+   "Konungariket Sverige",
+   "Kraljevina Švedska",
+   "Sverige",
+   "se",
+   "🇸🇪"
+  ],
+  "sv": [
+   "Konungadömet Sverige",
+   "Konungariket Sverige",
+   "Kungadömet Sverige",
+   "Kungariket Sverige"
+  ],
+  "ta": [
+   "ஸ்வீடன்"
+  ],
+  "tg": [
+   "Шветсия"
+  ],
+  "th": [
+   "ซเวเดน",
+   "ราชอาณาจักรสวีเดน",
+   "สวีเดน",
+   "สเวียเรีย"
+  ],
+  "tl": [
+   "Kaharian ng Suwesya"
+  ],
+  "tr": [
+   "Konungariket Sverige",
+   "Sverige",
+   "İsveç Krallığı"
+  ],
+  "uk": [
+   "Королівство Швеція"
+  ],
+  "vi": [
+   "Thuỵ Điển",
+   "Vương quốc Thuỵ Điển",
+   "Vương quốc Thụy Điển"
+  ],
+  "zh": [
+   "瑞典王国",
+   "瑞典王國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "سُوَيْدِيَّات",
+   "سُوَيْدِيَّة",
+   "سُوَيْدِيُّونَ",
+   "سُوَيْدِيّ"
+  ],
+  "bn": [
+   "সুয়েডীয়"
+  ],
+  "ca": [
+   "suec"
+  ],
+  "da": [
+   "svensker"
+  ],
+  "de": [
+   "Schwede",
+   "Schweden",
+   "Schwedin",
+   "Schwedinnen"
+  ],
+  "en": [
+   "Swedish"
+  ],
+  "eo": [
+   "svedo"
+  ],
+  "et": [
+   "rootslased"
+  ],
+  "fr": [
+   "Suédois",
+   "Suédoise",
+   "suédois",
+   "suédoise",
+   "suédoises"
+  ],
+  "ga": [
+   "Sualannach"
+  ],
+  "he": [
+   "שוודי",
+   "שוודית"
+  ],
+  "hu": [
+   "svéd"
+  ],
+  "it": [
+   "svedese",
+   "svedesi"
+  ],
+  "nb": [
+   "svenske"
+  ],
+  "nl": [
+   "Zweed"
+  ],
+  "pt": [
+   "sueco"
+  ],
+  "ro": [
+   "suedez",
+   "suedezi",
+   "suedeză"
+  ],
+  "ru": [
+   "швед",
+   "шведка",
+   "шведы"
+  ],
+  "sl": [
+   "Šved",
+   "Švedinja"
+  ],
+  "sv": [
+   "svensk",
+   "svenska",
+   "svenskar",
+   "svenskor",
+   "svenskt"
+  ],
+  "uk": [
+   "швед",
+   "шведи",
+   "шведка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Stockholm"
+  ],
+  "am": [
+   "ስቶኮልም"
+  ],
+  "ar": [
+   "ستوكهولم"
+  ],
+  "ay": [
+   "Stockholm"
+  ],
+  "az": [
+   "Stokholm"
+  ],
+  "be": [
+   "Стакгольм"
+  ],
+  "bg": [
+   "Стокхолм"
+  ],
+  "bn": [
+   "স্টকহোম"
+  ],
+  "bo": [
+   "སི་ཏོག་ཧོ་ལིམ།"
+  ],
+  "bs": [
+   "Stockholm"
+  ],
+  "ca": [
+   "Estocolm"
+  ],
+  "ckb": [
+   "ستۆکھۆڵم"
+  ],
+  "cs": [
+   "Stockholm"
+  ],
+  "cy": [
+   "Stockholm"
+  ],
+  "da": [
+   "Stockholm"
+  ],
+  "de": [
+   "Stockholm"
+  ],
+  "el": [
+   "Στοκχόλμη"
+  ],
+  "en": [
+   "Stockholm"
+  ],
+  "eo": [
+   "Stokholmo"
+  ],
+  "es": [
+   "Estocolmo"
+  ],
+  "et": [
+   "Stockholm"
+  ],
+  "eu": [
+   "Stockholm"
+  ],
+  "fa": [
+   "استکهلم"
+  ],
+  "fi": [
+   "Tukholma"
+  ],
+  "fj": [
+   "Sitokomi"
+  ],
+  "fo": [
+   "Stokkhólmur"
+  ],
+  "fr": [
+   "Stockholm"
+  ],
+  "ga": [
+   "Stócólm"
+  ],
+  "gl": [
+   "Estocolmo"
+  ],
+  "gn": [
+   "Etohom"
+  ],
+  "gu": [
+   "સ્ટોકહોમ"
+  ],
+  "ha": [
+   "Stockholm"
+  ],
+  "he": [
+   "סטוקהולם"
+  ],
+  "hi": [
+   "स्टॉकहोम"
+  ],
+  "hr": [
+   "Stockholm"
+  ],
+  "ht": [
+   "Stokolm"
+  ],
+  "hu": [
+   "Stockholm"
+  ],
+  "hy": [
+   "Ստոկհոլմ"
+  ],
+  "id": [
+   "Stockholm"
+  ],
+  "ig": [
+   "Stockholm"
+  ],
+  "is": [
+   "Stokkhólmur"
+  ],
+  "it": [
+   "Stoccolma"
+  ],
+  "ja": [
+   "ストックホルム"
+  ],
+  "ka": [
+   "სტოკჰოლმი"
+  ],
+  "kk": [
+   "Стокгольм"
+  ],
+  "kl": [
+   "Stockholm"
+  ],
+  "kn": [
+   "ಸ್ಟಾಕ್‍ಹೋಮ್"
+  ],
+  "ko": [
+   "스톡홀름"
+  ],
+  "ku": [
+   "Stokholm"
+  ],
+  "ky": [
+   "Стокгольм"
+  ],
+  "lb": [
+   "Stockholm"
+  ],
+  "lt": [
+   "Stokholmas"
+  ],
+  "lv": [
+   "Stokholma"
+  ],
+  "mg": [
+   "Stockholm"
+  ],
+  "mi": [
+   "Toko-omo"
+  ],
+  "mk": [
+   "Стокхолм"
+  ],
+  "ml": [
+   "സ്റ്റോക്ക്‌ഹോം"
+  ],
+  "mn": [
+   "Стокгольм"
+  ],
+  "mr": [
+   "स्टॉकहोम"
+  ],
+  "ms": [
+   "Stockholm"
+  ],
+  "mt": [
+   "Stokkolma"
+  ],
+  "my": [
+   "စတော့ဟုမ်းမြို့"
+  ],
+  "nb": [
+   "Stockholm"
+  ],
+  "ne": [
+   "स्टकहोम"
+  ],
+  "nl": [
+   "Stockholm"
+  ],
+  "pa": [
+   "ਸਟਾਕਹੋਮ"
+  ],
+  "pl": [
+   "Sztokholm"
+  ],
+  "ps": [
+   "سټاکهولم"
+  ],
+  "pt": [
+   "Estocolmo"
+  ],
+  "qu": [
+   "Stockholm"
+  ],
+  "ro": [
+   "Stockholm"
+  ],
+  "ru": [
+   "Стокгольм"
+  ],
+  "sd": [
+   "اسٽاڪهوم"
+  ],
+  "si": [
+   "ස්ටොක්හෝම්"
+  ],
+  "sk": [
+   "Štokholm"
+  ],
+  "sl": [
+   "Stockholm"
+  ],
+  "sn": [
+   "Stockholm"
+  ],
+  "so": [
+   "Stockholm"
+  ],
+  "sq": [
+   "Stokholmi"
+  ],
+  "sr": [
+   "Стокхолм"
+  ],
+  "st": [
+   "Stockholm"
+  ],
+  "sv": [
+   "Stockholm"
+  ],
+  "sw": [
+   "Stockholm"
+  ],
+  "ta": [
+   "ஸ்டாக்ஹோம்"
+  ],
+  "te": [
+   "స్టాక్‌హోమ్"
+  ],
+  "tg": [
+   "Стокҳолм"
+  ],
+  "th": [
+   "สต็อกโฮล์ม"
+  ],
+  "ti": [
+   "ስቶክሆልም"
+  ],
+  "tk": [
+   "Stokgolm"
+  ],
+  "tl": [
+   "Stockholm"
+  ],
+  "to": [
+   "Sitokiholimi"
+  ],
+  "tr": [
+   "Stockholm"
+  ],
+  "tt": [
+   "Стокгольм"
+  ],
+  "ug": [
+   "Stokgolm"
+  ],
+  "uk": [
+   "Стокгольм"
+  ],
+  "ur": [
+   "اسٹاک ہوم"
+  ],
+  "uz": [
+   "Stokgolm"
+  ],
+  "vi": [
+   "Stockholm"
+  ],
+  "yo": [
+   "Stockholm"
+  ],
+  "zh": [
+   "斯德哥尔摩",
+   "斯德哥爾摩"
+  ],
+  "zu": [
+   "IStokholmu"
+  ]
+ },
+ "region": {
+  "ar": [
+   "محافظة اسكونه",
+   "محافظة اوبسالا",
+   "محافظة اوربرو",
+   "محافظة فسترا يوتالاند",
+   "محافظة فيستربوتن",
+   "محافظة كرونوبري",
+   "محافظة نوربوتن",
+   "محافظة هاللاند",
+   "محافظة ورملاند",
+   "محافظة يمتلاند",
+   "محافظة يونشوبينغ",
+   "مقاطعة أوسترغوتلاند",
+   "مقاطعة بليكينج",
+   "مقاطعة جوتلاندز",
+   "مقاطعة دالرناس",
+   "مقاطعة ستوكهولم",
+   "مقاطعة سودرمانلاند",
+   "مقاطعة فسترنورلاند",
+   "مقاطعة فستمانلاند",
+   "مقاطعة كلمار",
+   "مقاطعة يافلبورغ"
+  ],
+  "az": [
+   "Blekinqe leni",
+   "Erebru",
+   "Evleborq",
+   "Skane",
+   "Stokholm",
+   "Södermanland",
+   "Uppsala dairəsi",
+   "Varmland vilayəti",
+   "Verternorrland",
+   "Vestra-Qetaland"
+  ],
+  "be": [
+   "Халанд",
+   "лен Ёнчэпінг",
+   "лен Блекінгэ",
+   "лен Вермланд",
+   "лен Вестманланд",
+   "лен Вестра-Гёталанд",
+   "лен Вестэрботэн",
+   "лен Вестэрнорланд",
+   "лен Готланд",
+   "лен Даларна",
+   "лен Емтланд",
+   "лен Еўлебарг",
+   "лен Кальмар",
+   "лен Крунуберг",
+   "лен Нарботэн",
+   "лен Сконэ",
+   "лен Стакгольм",
+   "лен Сёдэрманланд",
+   "лен Упсала",
+   "лен Эрэбру",
+   "лен Эстэргётланд"
+  ],
+  "bg": [
+   "Блекинге",
+   "Вермланд",
+   "Вестерботен",
+   "Вестернорланд",
+   "Вестманланд",
+   "Вестра Йоталанд",
+   "Готланд",
+   "Даларна",
+   "Йевлебори",
+   "Йемтланд",
+   "Йоншьопинг",
+   "Йоребру",
+   "Йостерйотланд",
+   "Калмар",
+   "Крунубери",
+   "Норботен",
+   "Сконе",
+   "Стокхолм",
+   "Сьодерманланд",
+   "Упсала",
+   "Халанд"
+  ],
+  "bn": [
+   "আপসালা কাউন্টি",
+   "ওঁরেব্রো কাউন্টি",
+   "ওঁস্টারগটল্যান্ড কাউন্টি",
+   "কাল্মার কাউন্টি",
+   "ক্যারিনো ক্রোনোবার্গ কাউন্টি",
+   "গটল্যান্ড কাউন্টি",
+   "গ্যাভ্লেবার্গ কাউন্টি",
+   "জঙ্কোপিং কাউন্টি",
+   "জামটল্যান্ড কাউন্টি",
+   "দালার্না কাউন্টি",
+   "নরব্রোটন কাউন্টি",
+   "ব্লেকিঞ্জে কাউন্টি",
+   "ভঁসট্রা গোঁটাল্যান্ড কাউন্টি",
+   "ভার্মাল্যান্ড কাউন্টি",
+   "ভ্যাস্টম্যানল্যান্ড কাউন্টি",
+   "ভ্যাস্টারনরল্যান্ড কাউন্টি",
+   "ভ্যাস্টারবটেন বিভাগ",
+   "সোডারম্যানল্যান্ড কাউন্টি",
+   "স্কান কাউন্টি",
+   "স্টকহোম কাউন্টি",
+   "হল্যান্ড কাউন্টি"
+  ],
+  "bs": [
+   "Kotar Blekinge",
+   "Kotar Dalarna",
+   "Kotar Gotland",
+   "Kotar Gävleborg",
+   "Kotar Halland",
+   "Kotar Jämtland",
+   "Kotar Jönköping",
+   "Kotar Kalmar",
+   "Kotar Kronoberg",
+   "Kotar Norrbotten",
+   "Kotar Skåne",
+   "Kotar Stockholm",
+   "Kotar Södermanland",
+   "Kotar Uppsala",
+   "Kotar Värmland",
+   "Kotar Västerbotten",
+   "Kotar Västernorrland",
+   "Kotar Västmanland",
+   "Kotar Västra Götaland",
+   "Kotar Örebro",
+   "Kotar Östergötland"
+  ],
+  "ca": [
+   "Comtat d'Escània",
+   "Comtat de Blekinge",
+   "Comtat de Gotland",
+   "Comtat de Jämtland",
+   "Comtat de Kalmar",
+   "Comtat de Kronoberg",
+   "Comtat de Norrbotten",
+   "Comtat de Västerbotten",
+   "Comtat de Västernorrland",
+   "comtat d'Estocolm",
+   "comtat d'Uppsala",
+   "comtat d'Örebro",
+   "comtat d'Östergötland",
+   "comtat de Dalarna",
+   "comtat de Gävleborg",
+   "comtat de Halland",
+   "comtat de Jönköping",
+   "comtat de Södermanland",
+   "comtat de Värmland",
+   "comtat de Västmanland",
+   "comtat de Västra Götaland"
+  ],
+  "cs": [
+   "Blekinge län",
+   "Dalarna",
+   "Gotland",
+   "Gävleborg",
+   "Halland",
+   "Jämtland",
+   "Jönköping",
+   "Kalmar",
+   "Kronoberg",
+   "Norrbotten",
+   "Skåne",
+   "Stockholm",
+   "Södermanland",
+   "Uppsala",
+   "Värmlands län",
+   "Västerbotten",
+   "Västernorrlandský kraj",
+   "Västmanlan",
+   "Västra Götaland",
+   "Örebro",
+   "Östergötland"
+  ],
+  "cy": [
+   "Kronoberg",
+   "Sir Blekinge",
+   "Sir Dalarna",
+   "Sir Gotland",
+   "Sir Gävleborg",
+   "Sir Halland",
+   "Sir Jämtland",
+   "Sir Jönköping",
+   "Sir Kalmar",
+   "Sir Norrbotten",
+   "Sir Skåne",
+   "Sir Stockholm",
+   "Sir Södermanland",
+   "Sir Uppsala",
+   "Sir Värmland",
+   "Sir Västerbotten",
+   "Sir Västernorrland",
+   "Sir Västmanland",
+   "Sir Västra Götaland",
+   "Sir Örebro",
+   "Sir Östergötland"
+  ],
+  "da": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "de": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "el": [
+   "Βαστερμπότεν",
+   "Βαστερνορλάντ",
+   "Βαστμανλάντ",
+   "Γκάβλεμποργκ",
+   "Γκότλαντ",
+   "Κομητεία του Μπλέκινγκε",
+   "Κρονομπέργκ",
+   "Νορμπότεν",
+   "Ντάλαρνα",
+   "Ουπσάλα",
+   "Σοντερμανλάντ",
+   "κομητεία Βέρμλαντ",
+   "κομητεία Βέστρα Γκέταλαντ",
+   "κομητεία Εστεργέτλαντ",
+   "κομητεία Σκόνε",
+   "κομητεία της Γιέντσεπινγκ",
+   "κομητεία της Ηαλαντς",
+   "κομητεία της Ιεμτλανδς",
+   "κομητεία της Καλμαρς",
+   "κομητεία της Στοκχόλμης",
+   "κομητεία του Έρεμπρο"
+  ],
+  "en": [
+   "Blekinge County",
+   "Dalarna County",
+   "Gotland County",
+   "Gävleborg County",
+   "Halland County",
+   "Jämtland County",
+   "Jönköping County",
+   "Kalmar County",
+   "Kronoberg County",
+   "Norrbotten County",
+   "Skåne County",
+   "Stockholm County",
+   "Södermanland County",
+   "Uppsala County",
+   "Värmland County",
+   "Västerbotten County",
+   "Västernorrland County",
+   "Västmanland County",
+   "Västra Götaland County",
+   "Örebro County",
+   "Östergötland County"
+  ],
+  "eo": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "es": [
+   "Provincia de Blekinge",
+   "Provincia de Dalecarlia",
+   "Provincia de Escania",
+   "Provincia de Gotia Occidental",
+   "Provincia de Gotland",
+   "Provincia de Gävleborg",
+   "Provincia de Halland",
+   "Provincia de Jemtia",
+   "Provincia de Jönköping",
+   "Provincia de Kalmar",
+   "Provincia de Kronoberg",
+   "Provincia de Norrbotten",
+   "Provincia de Sudermania",
+   "Provincia de Upsala",
+   "Provincia de Vestrobotnia",
+   "Provincia de Vestronorlandia",
+   "Provincia de Värmland",
+   "Provincia de Västmanland",
+   "Provincia de Örebro",
+   "Provincia de Östergötland",
+   "provincia de Estocolmo"
+  ],
+  "et": [
+   "Blekinge lään",
+   "Dalarna lään",
+   "Gävleborgi lään",
+   "Hallandi lään",
+   "Jämtlandi lään",
+   "Jönköpingi lään",
+   "Kalmari lään",
+   "Kronobergi lään",
+   "Norrbotteni lään",
+   "Ojamaa lään",
+   "Skåne lään",
+   "Stockholmi lään",
+   "Södermanlandi lään",
+   "Uppsala lään",
+   "Värmlandi lään",
+   "Västerbotteni lään",
+   "Västernorrlandi lään",
+   "Västmanlandi lään",
+   "Västra Götalandi lään",
+   "Örebro lään",
+   "Östergötlandi lään"
+  ],
+  "eu": [
+   "Blekingeko konderria",
+   "Dalarna",
+   "Eskaniako konderria",
+   "Gotlandeko konderria",
+   "Gävleborgeko konderria",
+   "Hallandeko konderria",
+   "Jämtlandeko konderria",
+   "Jönköpingeko konderria",
+   "Kalmarko konderria",
+   "Kronobergeko konderria",
+   "Norrbottengo konderria",
+   "Stockholmgo konderria",
+   "Södermanlandeko konderria",
+   "Uppsalako konderria",
+   "Värmlandeko konderria",
+   "Västerbottengo konderria",
+   "Västernorrlandeko konderria",
+   "Västmanlandeko konderria",
+   "Västra Götalandeko konderria",
+   "Örebroko konderria",
+   "Östergötlandeko konderria"
+  ],
+  "fa": [
+   "استان استکهلم",
+   "استان اسکونه",
+   "استان اوربرو",
+   "استان اوسترگوتلاند",
+   "استان اوپسالا",
+   "استان بلکینگه",
+   "استان دالارنا",
+   "استان سودرمانلاند",
+   "استان نوربوتن",
+   "استان هاللاند",
+   "استان ورملاند",
+   "استان وسترا گوتلاند",
+   "استان وستربوتن",
+   "استان وسترنورلاند",
+   "استان وستمانلاند",
+   "استان کالمار",
+   "استان کرونوبرگ",
+   "استان گوتلاند",
+   "استان گولبوری",
+   "استان یمتلاند",
+   "استان یونشوپینگ"
+  ],
+  "fi": [
+   "Blekingen lääni",
+   "Gotlannin lääni",
+   "Gävleborgin lääni",
+   "Hallandin lääni",
+   "Itä-Götanmaan lääni",
+   "Jämtlandin lääni",
+   "Jönköpingin lääni",
+   "Kalmarin lääni",
+   "Kronobergin lääni",
+   "Länsi-Götanmaan lääni",
+   "Norrbottenin lääni",
+   "Skånen lääni",
+   "Södermanlandin lääni",
+   "Taalainmaan lääni",
+   "Tukholman lääni",
+   "Uppsalan lääni",
+   "Värmlannin lääni",
+   "Västerbottenin lääni",
+   "Västernorrlandin lääni",
+   "Västmanlandin lääni",
+   "Örebron lääni"
+  ],
+  "fo": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "fr": [
+   "Blekinge",
+   "Dalécarlie",
+   "Gotland",
+   "Gävleborg",
+   "Jämtland",
+   "Jönköping",
+   "Kalmar",
+   "Kronoberg",
+   "Norrbotten",
+   "Södermanland",
+   "Uppsala",
+   "Värmland",
+   "Västerbotten",
+   "Västernorrland",
+   "Västmanland",
+   "comté de Halland",
+   "comté de Scanie",
+   "comté de Stockholm",
+   "comté de Västra Götaland",
+   "Örebro",
+   "Östergötland"
+  ],
+  "ga": [
+   "Blekinge län",
+   "Contae Stócólm",
+   "Contae Södermanland",
+   "Dalarnas län",
+   "Gävleborgs län",
+   "Jämtland",
+   "Jönköpings län",
+   "Kalmar län",
+   "Norrbottens län",
+   "Skåne län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrland",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "contae Gotland",
+   "contae Halland",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "gl": [
+   "Condado de Dalarna",
+   "Condado de Kronoberg",
+   "Condado de Norrbotten",
+   "Condado de Västerbotten",
+   "Condado de Västernorrland",
+   "Condado de Västmanland",
+   "Condado de Örebro",
+   "condado de Blekinge",
+   "condado de Escania",
+   "condado de Estocolmo",
+   "condado de Gotland",
+   "condado de Gävleborg",
+   "condado de Halland",
+   "condado de Jämtland",
+   "condado de Jönköping",
+   "condado de Kalmar",
+   "condado de Södermanland",
+   "condado de Uppsala",
+   "condado de Värmland",
+   "condado de Västra Götaland",
+   "condado de Östergötland"
+  ],
+  "gu": [
+   "ઉપ્સલા કાઉન્ટી",
+   "ઓરેબ્રો કાઉન્ટી",
+   "ઓસ્ટરગોટલેંડ કાઉન્ટી",
+   "કાલમર કાઉન્ટી",
+   "ક્રોનોબર્ગ કાઉન્ટી",
+   "ગેવ્લોબોર્ગ કાઉન્ટી",
+   "ગોટલેન્ડ કાઉન્ટી",
+   "જેમ્ટલેન્ડ કાઉન્ટી",
+   "જોન્કોપિંગ કાઉન્ટી",
+   "દાલર્ના કાઉન્ટી",
+   "નોર્બોટન કાઉન્ટી",
+   "બ્લેકિંગ કાઉન્ટી",
+   "વર્મલેન્ડ કાઉન્ટી",
+   "વસ્ટમેનલેન્ડ કાઉન્ટી",
+   "વાસ્ટરબોટન કાઉન્ટી",
+   "વાસ્ટ્રા ગોટલેન્ડ કાઉન્ટી",
+   "વેસ્ટર્નઓરલેન્ડ કાઉન્ટી",
+   "સોડરમેનલેન્ડ કાઉન્ટી",
+   "સ્કેન કાઉન્ટી",
+   "સ્ટોકહોમ કાઉન્ટી",
+   "હોલેન્ડ"
+  ],
+  "he": [
+   "אסטרייטלנד",
+   "הלנד",
+   "וסטרבוטן",
+   "וסטרה ייטלנד",
+   "ורמלנד",
+   "יבלבורג",
+   "ימטלנד",
+   "מחוז אופסלה",
+   "מחוז ארברו",
+   "מחוז גוטלנד",
+   "מחוז דלרנה",
+   "מחוז וסטמנלנד",
+   "מחוז וסטרנורלנד",
+   "מחוז ינשפין",
+   "מחוז סדרמנלנד",
+   "מחוז סטוקהולם",
+   "מחוז סקונה",
+   "נורבוטן"
+  ],
+  "hi": [
+   "उप्साला लैन",
+   "ओरेब्रो लैन",
+   "ओस्तरयोतलान्द लैन",
+   "कल्मार लैन",
+   "क्रूनुबैर्य लैन",
+   "गॉतलान्द लैन",
+   "दालारना लैन",
+   "नॉरबॉत्तेन लैन",
+   "ब्लकिंगे लैन",
+   "येम्तलान्द लैन",
+   "यैव्लेबॉर्य लैन",
+   "योनशोपिंग लैन",
+   "वेस्तमानलान्द लैन",
+   "वेस्तरनॉरलान्द लैन",
+   "वेस्तरबॉत्तेन लैन",
+   "वेस्त्रा योतालान्द लैन",
+   "वैर्मलान्द लैन",
+   "सोदरमानलान्द लैन",
+   "स्कॉने लैन",
+   "स्टॉकहोम लैन",
+   "हल्लान्द लैन"
+  ],
+  "hr": [
+   "Stockholms län",
+   "Uppsala län",
+   "Värmlands län",
+   "Županija Blekinge",
+   "Županija Dalarna",
+   "Županija Gotland",
+   "Županija Gävleborg",
+   "Županija Halland",
+   "Županija Jämtland",
+   "Županija Jönköping",
+   "Županija Kalmar",
+   "Županija Kronoberg",
+   "Županija Norrbotten",
+   "Županija Skåne",
+   "Županija Södermanland",
+   "Županija Västerbotten",
+   "Županija Västernorrland",
+   "Županija Västmanland",
+   "Županija Västra Götaland",
+   "Županija Örebro",
+   "Županija Östergötland"
+  ],
+  "hu": [
+   "Blekinge megye",
+   "Dalarna megye",
+   "Gotland megye",
+   "Gävleborg megye",
+   "Halland megye",
+   "Jämtland megye",
+   "Jönköping megye",
+   "Kalmar megye",
+   "Kronoberg megye",
+   "Norrbotten megye",
+   "Skåne megye",
+   "Stockholm megye",
+   "Södermanland megye",
+   "Uppsala megye",
+   "Värmland megye",
+   "Västerbotten megye",
+   "Västernorrland megye",
+   "Västmanland megye",
+   "Västra Götaland megye",
+   "Örebro megye",
+   "Östergötland megye"
+  ],
+  "hy": [
+   "Բլեքինգե",
+   "Գոտլանդ",
+   "Դալարնա",
+   "Եմտլանդ լեն",
+   "Էստերգյոտլանդ",
+   "Էրեբրու",
+   "Կալմար",
+   "Կրունուբերգ",
+   "Հալանդ",
+   "Յոնչյոպինգ",
+   "Նորրբոտտեն",
+   "Ուփսալա",
+   "Սկոնե",
+   "Սյոդերմանլանդ",
+   "Ստոկհոլմի լեն",
+   "Վեսթերնորլանդ",
+   "Վեսթմանլանդ",
+   "Վեստերբոտեն",
+   "Վեստրա Գյոթալանդ",
+   "Վերմլանդ"
+  ],
+  "id": [
+   "County Skåne",
+   "County Stockholm",
+   "Daerah Blekinge",
+   "Daerah Dalarna",
+   "Daerah Gotland",
+   "Daerah Gävleborg",
+   "Daerah Halland",
+   "Daerah Jämtland",
+   "Daerah Jönköping",
+   "Daerah Kalmar",
+   "Daerah Kronoberg",
+   "Daerah Norrbotten",
+   "Daerah Södermanland",
+   "Daerah Uppsala",
+   "Daerah Värmland",
+   "Daerah Västerbotten",
+   "Daerah Västernorrland",
+   "Daerah Västmanland",
+   "Daerah Västra Götaland",
+   "Daerah Örebro",
+   "Daerah Östergötland"
+  ],
+  "is": [
+   "Austurgautlandslén",
+   "Blekingelén",
+   "Dalalén",
+   "Gotlandslén",
+   "Gävleborgarlén",
+   "Hallandslén",
+   "Jamtalandslén",
+   "Jönköpingslén",
+   "Kalmarlén",
+   "Kronobergslén",
+   "Norðurbotnslén",
+   "Skánslén",
+   "Stokkhólmslén",
+   "Suðurmannalandslén",
+   "Uppsalalén",
+   "Vermalandslén",
+   "Vestmannalandslén",
+   "Vestur-Gautlandalén",
+   "Vesturbotnslén",
+   "Vesturnorrlandslén",
+   "Örebrolén"
+  ],
+  "it": [
+   "contea della Scania",
+   "contea di Blekinge",
+   "contea di Dalarna",
+   "contea di Gotland",
+   "contea di Gävleborg",
+   "contea di Halland",
+   "contea di Jämtland",
+   "contea di Jönköping",
+   "contea di Kalmar",
+   "contea di Kronoberg",
+   "contea di Norrbotten",
+   "contea di Stoccolma",
+   "contea di Södermanland",
+   "contea di Uppsala",
+   "contea di Värmland",
+   "contea di Västerbotten",
+   "contea di Västernorrland",
+   "contea di Västmanland",
+   "contea di Västra Götaland",
+   "contea di Örebro",
+   "contea di Östergötland"
+  ],
+  "ja": [
+   "イェムトランド県",
+   "イェヴレボリ県",
+   "ウプサラ県",
+   "エステルイェータランド県",
+   "エレブルー県",
+   "カルマル県",
+   "クロノベリ県",
+   "ゴットランド県",
+   "スコーネ県",
+   "ストックホルム県",
+   "セーデルマンランド県",
+   "ダーラナ県",
+   "ノールボッテン県",
+   "ハッランド県",
+   "ブレーキンゲ県",
+   "ヨンショーピング県",
+   "ヴェステルノールランド県",
+   "ヴェステルボッテン県",
+   "ヴェストマンランド県",
+   "ヴェストラ・イェータランド県",
+   "ヴェルムランド県"
+  ],
+  "ka": [
+   "სკონე",
+   "სტოკჰოლმი"
+  ],
+  "kn": [
+   "ಉಪ್ಸಾಲಾ ಕೌಂಟಿ",
+   "ಒರೆಬ್ರೊ ಕೌಂಟಿ",
+   "ಓಸ್ಟೆರ್ಗೋಟ್ಲ್ಯಾನ್ಡ್ ಕೌಂಟಿ",
+   "ಕಲ್ಮರ್ ಕೌಂಟಿ",
+   "ಕ್ರೊನೊರ್ಗ್ಗ್ ಕೌಂಟಿ",
+   "ಗವೆಲ್ಬೋರ್ಗ್ ಕೌಂಟಿಯವರು",
+   "ಗಾಟ್ಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ಜಾಮ್ಟ್ಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ಜೋನ್ಕೊಪಿಂಗ್ ಕೌಂಟಿ",
+   "ದಲರ್ನಾ ಕೌಂಟಿ",
+   "ನಾರ್ಬರ್ಟೌನ್ ಕೌಂಟಿ",
+   "ಬ್ಲೇಕಿಂಗ್ ಕೌಂಟಿ",
+   "ವಾರ್ಮಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ವಾಸ್ಟರ್ನೋರ್ಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ವಾಸ್ಟೆರ್ಬಟನ್ ಕೌಂಟಿ",
+   "ವಾಸ್ಟ್ರಾ ಗೋಲ್ಟಾಂಡ್ ಕೌಂಟಿಯು",
+   "ವಾಸ್ಮ್ಯಾನ್ಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ಸೊಡರ್ಮ್ಯಾನ್ಲ್ಯಾಂಡ್ ಕೌಂಟಿ",
+   "ಸ್ಕೇನ್ ಕೌಂಟಿ",
+   "ಸ್ಟಾಕ್ಹೋಮ್ ಕೌಂಟಿ",
+   "ಹಾಲಂಡ್ ಕೌಂಟಿಯು"
+  ],
+  "ko": [
+   "고틀란드주",
+   "노르보텐주",
+   "달라르나주",
+   "베름란드주",
+   "베스테르노를란드주",
+   "베스테르보텐주",
+   "베스트라예탈란드주",
+   "베스트만란드주",
+   "블레킹에주",
+   "쇠데르만란드주",
+   "스코네주",
+   "스톡홀름주",
+   "예블레보리주",
+   "옌셰핑주",
+   "옘틀란드주",
+   "외레브로주",
+   "외스테르예틀란드주",
+   "웁살라주",
+   "칼마르주",
+   "크로노베리주",
+   "할란드주"
+  ],
+  "ku": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtland",
+   "Jönköping",
+   "Kalmar",
+   "Kronoberg",
+   "Norrbotten",
+   "Skåne",
+   "Stockholm",
+   "Södermanland",
+   "Uppsala",
+   "Värmland",
+   "Västerbotten",
+   "Västernorrland",
+   "Västmanlands län",
+   "Västra Götaland",
+   "Örebro",
+   "Östergötland"
+  ],
+  "ky": [
+   "Блекиңе лени",
+   "Вермланд лени",
+   "Вестерботтен лени",
+   "Вестерноррланд лени",
+   "Вестманланд лени",
+   "Вестра-Гөталанд лени",
+   "Готланд лени",
+   "Даларна лени",
+   "Евлеборг лени",
+   "Емтланд лени",
+   "Йөншөпиң лени",
+   "Калмар лени",
+   "Крунуберг лени",
+   "Норрботтен лени",
+   "Сконе лени",
+   "Стокгольм лени",
+   "Сөдерманланд лени",
+   "Халланд лени",
+   "Үппсала лени",
+   "Өребру лени",
+   "Өстергөтланд лени"
+  ],
+  "lb": [
+   "Halland",
+   "Norrbotten"
+  ],
+  "lt": [
+   "Blekingės lenas",
+   "Dalarna",
+   "Erebru lenas",
+   "Esterjotlando lenas",
+   "Gotlando apygarda",
+   "Halando lenas",
+   "Jemtlando lėnas",
+   "Jevleborgas",
+   "Jonšiopingo lenas",
+   "Kalmaro lenas",
+   "Krunubergo lenas",
+   "Norbotenas",
+   "Siodermanlandas lėnas",
+   "Skonės lėnas",
+   "Stokholmo lenas",
+   "Upsalos lenas",
+   "Vermlando lėnas",
+   "Vesterbotenas",
+   "Vesternorlandas",
+   "Vestmanlandas",
+   "Vestra Jotalando lėnas"
+  ],
+  "lv": [
+   "Blēkinges lēne",
+   "Dalarnas lēne",
+   "Erebrū lēne",
+   "Esterjētlandes lēne",
+   "Gotlandes lēne",
+   "Hallandes lēne",
+   "Jemtlandes lēne",
+   "Jenšēpingas lēne",
+   "Jēvleborjas lēne",
+   "Kalmāras lēne",
+   "Krūnuberjas lēne",
+   "Norbotenas lēne",
+   "Skones lēne",
+   "Stokholmas lēne",
+   "Sēdermanlandes lēne",
+   "Upsālas lēne",
+   "Vermlandes lēne",
+   "Vesterbotenas lēne",
+   "Vesterjētlandes lēne",
+   "Vesternorlandes lēne",
+   "Vestmanlandes lēne"
+  ],
+  "mk": [
+   "Јевлеборг",
+   "Јемтланд",
+   "Јеншепинг",
+   "Блекинге",
+   "Вермланд",
+   "Вестерботен",
+   "Вестернорланд",
+   "Вестманланд",
+   "Вестра Јеталанд",
+   "Готланд",
+   "Даларна",
+   "Еребру",
+   "Естерјетланд",
+   "Калмар",
+   "Крунуберг",
+   "Норботен",
+   "Седерманланд",
+   "Сконе",
+   "Стокхолм",
+   "Упсала",
+   "Халанд"
+  ],
+  "ml": [
+   "അപ്പ്സല കൗണ്ടി",
+   "ക്രോണോബെർഗ് കൗണ്ടി"
+  ],
+  "mr": [
+   "उप्साला काउंटी",
+   "ऑरेब्रो काउंटी",
+   "ऑस्टरगोटलँड काउंटी",
+   "कालमर काउंटी",
+   "क्रोनोब्रग काउंटी",
+   "गॉल्लेबॉर्ग काउंटी",
+   "गोटलँड काउंटी",
+   "जॅटलँड काउंटी",
+   "जोंकोपिंग काउंटी",
+   "डालर्न काउंटी",
+   "नॉर्बॉटेन काउंटी",
+   "ब्लेकींग काउंटी",
+   "वस्तमानलँड काउंटी",
+   "वेस्टरनॉरलँड काउंटी",
+   "व्हरमॅंड काउंटी",
+   "व्हॅस्टर गोटलंड काउंटी",
+   "व्हॉस्टरबॉटल काउंटी",
+   "सोंडेरमनलँड काउंटी",
+   "स्केन काउंटी",
+   "स्टॉकहोम काउंटी",
+   "हॉलंड काउंटी"
+  ],
+  "ms": [
+   "Daerah Blekinge",
+   "Daerah Dalarna",
+   "Daerah Gotland",
+   "Daerah Gävleborg",
+   "Daerah Halland",
+   "Daerah Jämtland",
+   "Daerah Jönköping",
+   "Daerah Kalmar",
+   "Daerah Kronoberg",
+   "Daerah Norrbotten",
+   "Daerah Skåne",
+   "Daerah Stockholm",
+   "Daerah Södermanland",
+   "Daerah Uppsala",
+   "Daerah Värmland",
+   "Daerah Västerbotten",
+   "Daerah Västernorrland",
+   "Daerah Västmanland",
+   "Daerah Västra Götaland",
+   "Daerah Örebro",
+   "Daerah Östergötland"
+  ],
+  "mt": [
+   "Dalarnas län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtland",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kontea ta' Blekinge",
+   "Kontea ta' Gotland",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stokkolma",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrland",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "nb": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "nl": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "pl": [
+   "Blekinge län",
+   "Dalarna",
+   "Gotland",
+   "Gävleborg",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronoberg",
+   "Norrbotten",
+   "Skania",
+   "Sztokholm",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbotten",
+   "Västernorrland",
+   "Västmanland",
+   "Västra Götalands län",
+   "Örebro",
+   "Östergötland"
+  ],
+  "pt": [
+   "Blekinge",
+   "Condado de Estocolmo",
+   "Dalarna",
+   "Escânia",
+   "Gotland",
+   "Gävleborg",
+   "Halland",
+   "Jämtland",
+   "Jönköping",
+   "Kalmar",
+   "Kronoberg",
+   "Norrbotten",
+   "Södermanland",
+   "Uppsala",
+   "Värmland",
+   "Västerbotten",
+   "Västernorrland",
+   "Västmanland",
+   "Västra Götaland",
+   "condado da Halland",
+   "condado da Jämtland",
+   "condado da Jönköping",
+   "condado da Kalmar",
+   "condado da Södermanland",
+   "condado da Uppsala",
+   "condado da Värmland",
+   "condado da Västra Götaland",
+   "condado da Östergötland",
+   "Örebro",
+   "Östergötland"
+  ],
+  "ro": [
+   "comitatul Blekinge",
+   "comitatul Dalarna",
+   "comitatul Gotland",
+   "comitatul Gävleborg",
+   "comitatul Halland",
+   "comitatul Jämtland",
+   "comitatul Jönköping",
+   "comitatul Kalmar",
+   "comitatul Kronoberg",
+   "comitatul Norrbotten",
+   "comitatul Scania",
+   "comitatul Stockholm",
+   "comitatul Södermanland",
+   "comitatul Uppsala",
+   "comitatul Värmland",
+   "comitatul Västerbotten",
+   "comitatul Västernorrland",
+   "comitatul Västmanland",
+   "comitatul Västra Götaland",
+   "comitatul Örebro",
+   "comitatul Östergötland"
+  ],
+  "ru": [
+   "Блекинге",
+   "Вермланд",
+   "Вестерботтен",
+   "Вестерноррланд",
+   "Вестманланд",
+   "Вестра-Гёталанд",
+   "Готланд",
+   "Даларна",
+   "Евлеборг",
+   "Емтланд",
+   "Йёнчёпинг",
+   "Кальмар",
+   "Крунуберг",
+   "Норрботтен",
+   "Сконе",
+   "Стокгольм",
+   "Сёдерманланд",
+   "Уппсала",
+   "Халланд",
+   "Эребру",
+   "Эстергётланд"
+  ],
+  "si": [
+   "උප්සලා ප්‍රාන්තය",
+   "ඔරෙබ්රෝ ප්‍රාන්තය",
+   "ඕස්ටේරෝගොට්ලන්ඩ් ප්‍රාන්තය",
+   "කල්මාර් ප්‍රාන්තය",
+   "ක්රෝනොබර්ග් පළාත",
+   "ගාව්ලෙබෝර්ග් ප්‍රාන්තය",
+   "ගොට්ලන්ඩ් ප්‍රාන්තය",
+   "ජාම්ට්ලන්ත පළාත",
+   "ජෝන්කොපින්ග් ප්‍රාන්තය",
+   "ඩලමා ප්‍රාන්තය",
+   "නොර්බෝටෙන් ප්‍රාන්තය",
+   "බ්ලෙකින්ජේ ප්‍රාන්තය",
+   "වස්ටර්නොර්ලන්ඩ් ප්‍රාන්තය",
+   "වස්ට්‍රා ගෝටලන්ඩ් ප්‍රාන්තය",
+   "වාර්ම්ලන්ත ප්‍රාන්තය",
+   "වාස්ටර්බොටන් ප්‍රාන්තය",
+   "වාස්ට්මන්ලන්ත ප්‍රාන්තය",
+   "ස්කානේ ප්‍රාන්තය",
+   "ස්ටොක්හෝම් ප්‍රාන්තය",
+   "සොදර්මන්ලන්ඩ් ප්‍රාන්තය",
+   "හැලන්ඩ් ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Blekinge",
+   "Dalarna",
+   "Gotland",
+   "Gävleborgs län",
+   "Halland",
+   "Jämtland",
+   "Jönköping län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmland",
+   "Västerbottens län",
+   "Västernorrland",
+   "Västmanlands län",
+   "Västra Götaland",
+   "Örebro",
+   "Östergötlands län",
+   "Štokholmský kraj"
+  ],
+  "sl": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Halland",
+   "Jämtlands län",
+   "Jönköping län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "sq": [
+   "Stokkolma",
+   "qarku i Blekinges",
+   "qarku i Dalarnës",
+   "qarku i Gavleborgut",
+   "qarku i Gotlandit",
+   "qarku i Halandit",
+   "qarku i Jamtlandit",
+   "qarku i Jonkopingut",
+   "qarku i Kalmarit",
+   "qarku i Kronobergut",
+   "qarku i Norbotenit",
+   "qarku i Orebrosë",
+   "qarku i Ostergotlandit",
+   "qarku i Skanesë",
+   "qarku i Sodermanlandit",
+   "qarku i Upsalës",
+   "qarku i Varmlandit",
+   "qarku i Vasterbotenit",
+   "qarku i Vasternorlandit",
+   "qarku i Vastmanlandit",
+   "qarku i Vastra Gotalandit"
+  ],
+  "sr": [
+   "Јевлеборг",
+   "Јемтланд",
+   "Јенћепинг",
+   "Блећинге",
+   "Вермланд",
+   "Вестерботен",
+   "Вестернурланд",
+   "Вестманланд",
+   "Вестра Јеталанд",
+   "Готланд",
+   "Даларна",
+   "Еребро",
+   "Естерјетланд",
+   "Калмар",
+   "Крунуберг",
+   "Нурботен",
+   "Седерманланд",
+   "Сконе",
+   "Стокхолм",
+   "Упсала",
+   "Халанд"
+  ],
+  "sv": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "sw": [
+   "Blekinge län",
+   "Dalarnas län",
+   "Gotlands län",
+   "Gävleborgs län",
+   "Hallands län",
+   "Jämtlands län",
+   "Jönköpings län",
+   "Kalmar län",
+   "Kronobergs län",
+   "Norrbottens län",
+   "Skåne län",
+   "Stockholms län",
+   "Södermanlands län",
+   "Uppsala län",
+   "Värmlands län",
+   "Västerbottens län",
+   "Västernorrlands län",
+   "Västmanlands län",
+   "Västra Götalands län",
+   "Örebro län",
+   "Östergötlands län"
+  ],
+  "ta": [
+   "ஆஸ்டெரிகோட்லாண்ட் கவுண்டி",
+   "உப்சாலா கவுண்டி",
+   "ஓரெப்ரோ கவுண்டி",
+   "கால்மர் கவுண்டி",
+   "காவ்லேபோர்க் கவுண்டி",
+   "கோட்லான்ட் கவுண்டி",
+   "க்ரோநோபேர்க் கவுண்டி",
+   "சோடெர்மன்லண்ட் கவுண்டி",
+   "ஜமிட்லண்ட் கவுண்டி",
+   "ஜோன்கோபிங் கவுண்டி",
+   "டாலர்னா கவுண்டி",
+   "நோற்றபோட்டேன் கவுண்டி",
+   "ப்ளேக்கிங்க கவுண்டி",
+   "வர்மலன்ட் கவுண்டி",
+   "வஸ்ட்ராங் கோட்டலான்ட் கவுண்டி",
+   "வாஸ்டெர்னோர்ர்லண்ட் கவுண்டி",
+   "வாஸ்டெர்போட்டேன் கவுண்டி",
+   "வாஸ்துமன்லேண்ட் கவுண்டி",
+   "ஸ்கேன் கவுண்டி",
+   "ஸ்டோக்ஹோல்ம் கவுண்டி",
+   "ஹாலந்து கவுண்டி"
+  ],
+  "te": [
+   "ఆస్టర్‌గాట్లాండ్ కౌంటీ",
+   "ఉప్సాలా కౌంటీ",
+   "ఒరెబో కౌంటీ",
+   "కల్మార్ కౌంటీ",
+   "క్రోనోబర్గ్ కౌంటీ",
+   "గాట్లాండ్ కౌంటీ",
+   "గావ్లేబోర్గ్ కౌంటీ",
+   "జాంకోపింగ్ కౌంటీ",
+   "జామ్ట్‌లాండ్ కౌంటీ",
+   "డాలామా కౌంటీ",
+   "నార్బోటెన్ కౌంటీ",
+   "బ్లెకింగ్ కౌంటీ",
+   "వార్మ్‌లాండ్ కౌంటీ",
+   "వాస్టర్బోటెన్ కౌంటీ",
+   "వాస్టెర్నోర్లాండ్ కౌంటీ",
+   "వాస్ట్మాన్లాండ్ కౌంటీ",
+   "వాస్ట్రా గోటాలాండ్ కౌంటీ",
+   "సోడర్మన్లాండ్ కౌంటీ",
+   "స్కేన్ కౌంటీ",
+   "స్టాక్‌హోమ్ కౌంటీ",
+   "హాలండ్ కౌంటీ"
+  ],
+  "tg": [
+   "Стокҳолм"
+  ],
+  "th": [
+   "เทศมณฑลก็อตลันด์",
+   "เทศมณฑลครูนูแบร์ย",
+   "เทศมณฑลคัลมาร์",
+   "เทศมณฑลดอลานา",
+   "เทศมณฑลนอร์บ็อตเติน",
+   "เทศมณฑลสกัวเนอ",
+   "เทศมณฑลสต็อกโฮล์ม",
+   "เทศมณฑลอุปซอลา",
+   "เทศมณฑลฮัลลันด์",
+   "เทศมณฑลเซอเดอร์มันลันด์",
+   "เทศมณฑลเบลียกิงเงอ",
+   "เทศมณฑลเยินเชอปิง",
+   "เทศมณฑลเย็มต์ลันด์",
+   "เทศมณฑลเว็สตราเยอตาลันด์",
+   "เทศมณฑลเว็สต์มันลันด์",
+   "เทศมณฑลเว็สเตอร์นอร์ลันด์",
+   "เทศมณฑลเว็สเตอร์บ็อตเติน",
+   "เทศมณฑลเออเรอบรู",
+   "เทศมณฑลเอิสเตอร์เยิตลันด์",
+   "เทศมณฑลแยฟเลอบอร์ย",
+   "เทศมณฑลแวร์มลันด์"
+  ],
+  "tl": [
+   "Lalawigan ng Estokolmo",
+   "Lalawigan ng Västra Götaland"
+  ],
+  "tr": [
+   "Blekinge ili",
+   "Dalarna ili",
+   "Gotland ili",
+   "Gävleborg ili",
+   "Halland ili",
+   "Jämtland ili",
+   "Jönköping ili",
+   "Kalmar ili",
+   "Kronoberg ili",
+   "Norrbotten ili",
+   "Skåne ili",
+   "Stokholm ili",
+   "Södermanland ili",
+   "Uppsala ili",
+   "Värmland ili",
+   "Västerbotten ili",
+   "Västernorrland ili",
+   "Västmanland ili",
+   "Västra Götaland ili",
+   "Örebro ili",
+   "Östergötland ili"
+  ],
+  "tt": [
+   "Стокгольм ләне",
+   "Өстергөтланд"
+  ],
+  "uk": [
+   "Євлеборґ",
+   "Ємтланд",
+   "Єнчепінг",
+   "Вестерботтен",
+   "Вестерноррланд",
+   "Вестманланд",
+   "Галланд",
+   "Готланд",
+   "Даларна",
+   "Еребру",
+   "Крунуберг",
+   "Норрботтен",
+   "лен Блекінге",
+   "лен Вермланд",
+   "лен Вестра-Йоталанд",
+   "лен Естерйотланд",
+   "лен Кальмар",
+   "лен Седерманланд",
+   "лен Сконе",
+   "лен Стокгольм",
+   "лен Уппсала"
+  ],
+  "ur": [
+   "اوریبرو کاؤنٹی",
+   "اوستریوتلاند کاؤنٹی",
+   "اپسالہ کاؤنٹی",
+   "بلیکینے کاؤنٹی",
+   "جامتلنڈ کاؤنٹی",
+   "دالارنا کاؤنٹی",
+   "سودرمنلاند کاؤنٹی",
+   "سٹاکہوم کاؤنٹی",
+   "سکونہ کاؤنٹی",
+   "نوربوتن کاؤنٹی",
+   "وارملاند کاؤنٹی",
+   "واسترا یوتالاند کاؤنٹی",
+   "وستربوتن کاؤنٹی",
+   "ویسترنورلاند کاؤنٹی",
+   "ویستمانلاند کاؤنٹی",
+   "کالمار کاؤنٹی",
+   "کرونوبری کاؤنٹی",
+   "گوتلاند کاؤنٹی",
+   "ہالاند کاؤنٹی",
+   "یاولیبوری کاؤنٹی",
+   "یونشوپنگ کاؤنٹی"
+  ],
+  "vi": [
+   "Dalarna",
+   "Gotland",
+   "Gävleborg",
+   "Kronoberg",
+   "Norrbotten",
+   "Västerbotten",
+   "Västernorrland",
+   "Västmanland",
+   "hạt Blekinge",
+   "hạt Halland",
+   "hạt Jämtland",
+   "hạt Jönköping",
+   "hạt Kalmar",
+   "hạt Skåne",
+   "hạt Stockholm",
+   "hạt Södermanland",
+   "hạt Uppsala",
+   "hạt Värmland",
+   "hạt Västra Götaland",
+   "hạt Östergötland",
+   "Örebro"
+  ],
+  "zh": [
+   "东约特兰省",
+   "乌普萨拉省",
+   "克魯努貝里省",
+   "克鲁努贝里省",
+   "北博滕省",
+   "南曼兰省",
+   "南曼蘭省",
+   "卡尔马省",
+   "卡爾馬省",
+   "厄勒布魯省",
+   "厄勒布鲁省",
+   "哈兰省",
+   "哈蘭省",
+   "哥得兰省",
+   "哥得蘭省",
+   "布莱金厄省",
+   "布萊金厄省",
+   "延雪平省",
+   "斯堪尼省",
+   "斯德哥尔摩省",
+   "斯德哥爾摩省",
+   "斯科讷省",
+   "東約特蘭省",
+   "烏普薩拉省",
+   "耶夫勒堡省",
+   "耶姆特兰省",
+   "耶姆特蘭省",
+   "西博滕省",
+   "西曼兰省",
+   "西曼蘭省",
+   "西約塔蘭省",
+   "西约塔兰省",
+   "西諾爾蘭省",
+   "西诺尔兰省",
+   "达拉纳省",
+   "達拉納省",
+   "韋姆蘭省",
+   "韦姆兰省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Gotenburg",
+   "Halmstad",
+   "Helsingborg",
+   "Linköping",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uppsala",
+   "Västerås",
+   "Örebro"
+  ],
+  "am": [
+   "ማሌሜ",
+   "ሜልንዳል",
+   "ስቶኮልም",
+   "ኡፕሳላ",
+   "ዬተቦርይ"
+  ],
+  "ar": [
+   "أبسالة",
+   "ألينغسوس",
+   "أوربرو",
+   "اوديفالا",
+   "بوروس",
+   "ستوكهولم",
+   "شوبنغ",
+   "غوتنبرغ",
+   "فاربيرغ",
+   "فالكنبرغ",
+   "فيرنامو",
+   "فيستيروس",
+   "كريستيانستاد",
+   "كونغسباكا",
+   "لاندسكرونا",
+   "لوليو",
+   "لوند",
+   "لينشوبينغ",
+   "ليونبي",
+   "مالمو",
+   "هارنوساند",
+   "هالمستاد",
+   "هسلهولم",
+   "هلسينغبورغ",
+   "هوسكفارنا",
+   "يفله"
+  ],
+  "ay": [
+   "Stockholm"
+  ],
+  "az": [
+   "Alinqsos",
+   "Buros",
+   "Erebru",
+   "Falkenberq",
+   "Göteborq",
+   "Halmstad",
+   "Harnösand",
+   "Helsinqborq",
+   "Huskvarna",
+   "Landskruna",
+   "Linköping",
+   "Luleo",
+   "Lund",
+   "Malmö",
+   "Stokholm",
+   "Uppsala",
+   "Vesteros"
+  ],
+  "be": [
+   "Алінгсос",
+   "Бурас",
+   "Варберг",
+   "Вернаму",
+   "Вестэрос",
+   "Гётэбарг",
+   "Еўле",
+   "Крысціянстад",
+   "Кунгсбака",
+   "Ландскруна",
+   "Лулеа",
+   "Лунд",
+   "Лінчэпінг",
+   "Мальмё",
+   "Стакгольм",
+   "Удэвала",
+   "Упсала",
+   "Фалькенберг (Швецыя)",
+   "Хальмстад",
+   "Хельсінгбарг",
+   "Хускварна",
+   "Хэслехальм",
+   "Чэпінг",
+   "Эрэбру"
+  ],
+  "bg": [
+   "Алингсос",
+   "Бурос",
+   "Варбери",
+   "Вернаму",
+   "Вестерос",
+   "Гьотеборг",
+   "Йевле",
+   "Йоребру",
+   "Криханстад",
+   "Кунгсбака",
+   "Ландскруна",
+   "Лерум",
+   "Линшьопинг",
+   "Лунд",
+   "Люлео",
+   "Малмьо",
+   "Мьолндал",
+   "Партиле",
+   "Стокхолм",
+   "Удевала",
+   "Упсала",
+   "Фалкенбери",
+   "Халмстад",
+   "Хелсингбори",
+   "Херньосанд",
+   "Хеслехолм",
+   "Хускварна",
+   "Хьоганес",
+   "Шьопинг",
+   "Юнгбю"
+  ],
+  "bn": [
+   "আফসালা",
+   "ইয়েভ্লে",
+   "উদ্দেভালা",
+   "ওরেব্রু",
+   "গোথেনবার্গ",
+   "বুরোস",
+   "ভেস্তেরেওস",
+   "মালমো",
+   "লিনকোপিং",
+   "লুলেও",
+   "স্টকহোম",
+   "হামস্টাড",
+   "হেলসিংবার্গ"
+  ],
+  "bo": [
+   "སི་ཏོག་ཧོ་ལིམ།"
+  ],
+  "bs": [
+   "Göteborg",
+   "Halmstad",
+   "Linköping",
+   "Malmö",
+   "Stockholm",
+   "Uppsala"
+  ],
+  "ca": [
+   "Alingsås",
+   "Borås",
+   "Estocolm",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ckb": [
+   "ئۆریبرۆ",
+   "ئۆپسالا",
+   "ستۆکھۆڵم",
+   "مالمۆ",
+   "یۆتۆبۆری"
+  ],
+  "cs": [
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Kristianstad",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Västerås",
+   "Örebro"
+  ],
+  "cy": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Kristianstad",
+   "Köping",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Västerås",
+   "Örebro"
+  ],
+  "da": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmø",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "de": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "el": [
+   "Βεστερός",
+   "Γέβλε",
+   "Γκέτεμποργκ",
+   "Ερεμπρού",
+   "Κριχάνσταντ",
+   "Λαντσκρόνα",
+   "Λινσέπινγκ",
+   "Λουλέο",
+   "Λουντ",
+   "Μάλμε",
+   "Μπορός",
+   "Ουντεβάλα",
+   "Ουψάλα",
+   "Πάρτιλλε",
+   "Στοκχόλμη",
+   "Φάλκενμπεργκ",
+   "Χάλμσταντ",
+   "Χέλσινγκμποργκ",
+   "Χέρνεσαντ"
+  ],
+  "en": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gothenburg",
+   "Gävle",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "eo": [
+   "Alingsås",
+   "Borås",
+   "Gotenburgo",
+   "Gävle",
+   "Halmstad",
+   "Helsingborg",
+   "Hernusando",
+   "Huskvarna",
+   "Kristianstad",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stokholmo",
+   "Upsalo",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "es": [
+   "Alingsås",
+   "Borås",
+   "Estocolmo",
+   "Falkenberg",
+   "Gotemburgo",
+   "Gävle",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Uddevalla",
+   "Upsala",
+   "Varberg",
+   "Västerås",
+   "Örebro"
+  ],
+  "et": [
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Hässleholm",
+   "Kristianstad",
+   "Kungsbacka",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Västerås",
+   "Örebro"
+  ],
+  "eu": [
+   "Borås",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uppsala",
+   "Varberg",
+   "Västerås",
+   "Örebro"
+  ],
+  "fa": [
+   "möndal",
+   "استکهلم",
+   "الینساوس",
+   "اودولا",
+   "اوربرو",
+   "اوپسالا",
+   "بوروس",
+   "شوپینگ",
+   "فلکنبی",
+   "لئونبه",
+   "لاندسکرونا",
+   "لولئا",
+   "لوند",
+   "لیروم",
+   "لینشوپینگ",
+   "مالمو",
+   "هالمستاد",
+   "هرنوسند",
+   "هسلهولم",
+   "هسکوارنا",
+   "هلسینگبورگ",
+   "هوگانس",
+   "واربره",
+   "ورنمو",
+   "وستروس",
+   "کریتمسته",
+   "کونگزبککا",
+   "یوتبری",
+   "یوله"
+  ],
+  "fi": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Lund",
+   "Luulaja",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Tukholma",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "fj": [
+   "Gothenburg",
+   "Sitokomi"
+  ],
+  "fo": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stokkhólmur",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "fr": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ga": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stócólm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "gl": [
+   "Borås",
+   "Estocolmo",
+   "Falkenberg",
+   "Gotemburgo",
+   "Gävle",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Hässleholm",
+   "Kristianstad",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Uppsala",
+   "Västerås",
+   "Örebro"
+  ],
+  "gn": [
+   "Etohom"
+  ],
+  "gu": [
+   "અપસાલા",
+   "ઓડેવેલા",
+   "ઓરેબ્રો",
+   "ગેવ્લે",
+   "ગોથેનબર્ગ",
+   "બોરસ",
+   "માલ્મો",
+   "લિન્કોપીંગ",
+   "લુલિયા",
+   "વાસ્ટેરાસ",
+   "સ્ટોકહોમ",
+   "હલ્મસ્ટડ",
+   "હેલ્સિંગબર્ગ"
+  ],
+  "ha": [
+   "Malmö",
+   "Stockholm"
+  ],
+  "he": [
+   "אודבלה",
+   "אופסלה",
+   "אלינגסאס",
+   "ארברו",
+   "בורוס",
+   "גטבורג",
+   "האלמסטד",
+   "הלסינגבורג",
+   "הרנוסאנד",
+   "וסטרוס",
+   "ורברג",
+   "ורנאמו",
+   "יבלה",
+   "יונגבי",
+   "לולאו",
+   "לונד",
+   "לינשפין",
+   "לנדסקרונה",
+   "מאלמה",
+   "סטוקהולם",
+   "פאלקנברג",
+   "פרטילה",
+   "קונגסבקה",
+   "קריסטיאנסאד",
+   "שפין"
+  ],
+  "hi": [
+   "अलिंगसोस",
+   "उददेवळा",
+   "उप्साला",
+   "ऑरेब्रो",
+   "कुंगसबाका",
+   "क्रिस्टियनस्टाड",
+   "गावले",
+   "गोथनबर्ग",
+   "पार्टिले",
+   "फाल्केनबर्ग",
+   "बूरॉस",
+   "माल्मो",
+   "मोल्नडाल",
+   "लिंकोपिंग",
+   "लुंड",
+   "लुलेओ",
+   "लेरम",
+   "ल्यूंगबी",
+   "वस्तेरास",
+   "वारबेर्ग",
+   "वेर्नामो",
+   "श्योपिंग",
+   "स्टॉकहोम",
+   "हुस्कवार्णा",
+   "हेर्नोसांड",
+   "हेलसिंगबर्ग",
+   "हेसलहोल्म",
+   "हैगनास",
+   "हैल्मस्टेड"
+  ],
+  "hr": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ht": [
+   "Stokolm"
+  ],
+  "hu": [
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Köping",
+   "Landskrona",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Västerås",
+   "Örebro"
+  ],
+  "hy": [
+   "Ալինգսոս",
+   "Բուրոս",
+   "Գյոթեբորգ",
+   "Եվլե",
+   "Էրեբրու",
+   "Լանդսկրունա",
+   "Լինչոպինգ",
+   "Լուելո",
+   "Լունդ",
+   "Կյոպինգ",
+   "Կրիստիանստադ",
+   "Հալմստադ",
+   "Հելսինգբորգ",
+   "Հեսլեհոլմ",
+   "Հերնյոսանդ",
+   "Հուսկվարնա",
+   "Մալմյո",
+   "Ուդևալա",
+   "Ուփսալա",
+   "Ստոկհոլմ",
+   "Վարբերգ",
+   "Վեստերոս"
+  ],
+  "id": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg, Swedia",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Kristianstad",
+   "Kungsbacka",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ig": [
+   "Stockholm"
+  ],
+  "is": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gautaborg",
+   "Gävle",
+   "Halmstad",
+   "Hauganes",
+   "Helsingjaborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lundur",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stokkhólmur",
+   "Uddevalla",
+   "Uppsalir",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "it": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stoccolma",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ja": [
+   "アリングスオース",
+   "イェヴレ",
+   "ウッデバラ市",
+   "ウプサラ",
+   "エレブルー",
+   "クリスチャンスタード",
+   "クングスバッカ",
+   "ストックホルム",
+   "ハルムスタッド",
+   "ヒュースクヴァーナ",
+   "ファルケンベリ",
+   "ヘガネス",
+   "ヘッスレホルム",
+   "ヘルシンボリ",
+   "ヘーノーサンド",
+   "ボロース",
+   "マルメ",
+   "メンダール",
+   "ユングビュー",
+   "ヨーテボリ",
+   "ランズクルーナ",
+   "リンシェーピング",
+   "ルレオ",
+   "ルンド",
+   "ヴァールベリ",
+   "ヴェステロース",
+   "ヴェルナモ"
+  ],
+  "ka": [
+   "ალინგსოსი",
+   "ბუროსი",
+   "გეტებორგი",
+   "ევლე",
+   "ერებრე",
+   "ვარბერგი",
+   "ვესტეროსი",
+   "კეპინგი",
+   "კრისტიანსტადი",
+   "ლანდსკრუნა",
+   "ლინჩეპინგი",
+   "ლულეო",
+   "ლუნდი",
+   "მალმე",
+   "სტოკჰოლმი",
+   "უდევალა",
+   "უფსალა",
+   "ჰალმსტადი",
+   "ჰელსინგბორგი"
+  ],
+  "kk": [
+   "Алингсос",
+   "Бурос",
+   "Варберг",
+   "Вестерос",
+   "Вәрнаму",
+   "Гётеборг",
+   "Евле",
+   "Кристианстад",
+   "Кунгсбакка",
+   "Линчёпинг",
+   "Лулео",
+   "Лунд",
+   "Мальмё",
+   "Стокгольм",
+   "Уппсала",
+   "Хальмстад",
+   "Хельсингборг",
+   "Эребру"
+  ],
+  "kl": [
+   "Alingsås",
+   "Borås",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Hässleholm",
+   "Kristianstad",
+   "Kungsbacka",
+   "Landskrona",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "kn": [
+   "ಉದ್ದೇವಲ್ಲ",
+   "ಉಪ್ಪಸಾಲ",
+   "ಒರೆಬ್ರೊ",
+   "ಗವ್ಲ್",
+   "ಗೊಥೆನ್ ಬರ್ಗ್",
+   "ಬೋರಾಸ್",
+   "ಮೇಲ್ಮೊ",
+   "ಲಿಂಕೋಪಿನ್ಗ್",
+   "ಲುಲಿಯಾ",
+   "ವಾಸ್ತೆರಾಸ್",
+   "ಸ್ಟಾಕ್‍ಹೋಮ್",
+   "ಹೆಲ್ಸಿನ್ಗ್ ಬೋರ್ಗ್",
+   "ಹ್ಯಾಲ್ಸ್ಟಾಡ್"
+  ],
+  "ko": [
+   "란스크로나",
+   "룬드",
+   "룰레오",
+   "린셰핑",
+   "말뫼",
+   "묄른달",
+   "바르베리",
+   "베르나모",
+   "베스테로스",
+   "보로스",
+   "셰핑",
+   "스톡홀름",
+   "알링소스",
+   "예블레",
+   "예테보리",
+   "외레브로",
+   "우데발라",
+   "웁살라",
+   "융뷔",
+   "쿵스바카",
+   "크리스티안스타드",
+   "팔켄베리",
+   "할름스타드",
+   "헤르뇌산드",
+   "헤슬레홀름",
+   "헬싱보리",
+   "회가네스",
+   "후스크바르나"
+  ],
+  "ku": [
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Härnösand",
+   "Kristianstad",
+   "Linköping",
+   "Luleå",
+   "Malmö",
+   "Stokholm",
+   "Uppsala",
+   "Västerås",
+   "Örebro"
+  ],
+  "ky": [
+   "Алиңсос",
+   "Бурос",
+   "Варберг",
+   "Вестерос",
+   "Вярнаму",
+   "Гётеборг",
+   "Евле",
+   "Кристианстад",
+   "Күңсбака",
+   "Ландскруна",
+   "Лерум",
+   "Линшөпиң",
+   "Лүлео",
+   "Лүнд",
+   "Малмө",
+   "Стокгольм",
+   "Фалкенберг",
+   "Халмстад",
+   "Хелсиңборг",
+   "Хернөсанд",
+   "Хесслехолм",
+   "Шөпиң",
+   "Үддевалла",
+   "Үппсала",
+   "Өребру"
+  ],
+  "lb": [
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Kristianstad",
+   "Landskrona",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala"
+  ],
+  "lt": [
+   "Alingsosas",
+   "Burosas",
+   "Erebru",
+   "Falkenbergas",
+   "Geteborgas",
+   "Halmstadas",
+   "Helsingborgas",
+   "Herniosandas",
+   "Hesleholmas",
+   "Hioganesas",
+   "Huskvarna",
+   "Jevlė",
+   "Jungbis",
+   "Kristianstadas",
+   "Kungsbaka",
+   "Landskrūna",
+   "Lerumas",
+   "Linšiopingas",
+   "Liuleo",
+   "Lundas",
+   "Malmė",
+   "Miolndalas",
+   "Stokholmas",
+   "Udevala",
+   "Upsala",
+   "Varbergas",
+   "Vernamu",
+   "Vesterosas",
+   "Šiopingas"
+  ],
+  "lv": [
+   "Burosa",
+   "Erebrū",
+   "Falkenberja",
+   "Gēteborga",
+   "Halmstade",
+   "Helsingborja",
+   "Huskvarna",
+   "Jēvle",
+   "Krišanstade",
+   "Landskruna",
+   "Linšēpinga",
+   "Lunda",
+   "Lūleo‎",
+   "Malme",
+   "Mēlndala",
+   "Stokholma",
+   "Udevalla",
+   "Upsāla",
+   "Vesterosa"
+  ],
+  "mg": [
+   "Göteborg",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uppsala"
+  ],
+  "mi": [
+   "Helsingborg",
+   "Kotenepara",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Toko-omo",
+   "Uppsala",
+   "Västerås",
+   "Örebro"
+  ],
+  "mk": [
+   "Јевле",
+   "Алингсос",
+   "Бурос",
+   "Вестерос",
+   "Гетеборг",
+   "Еребру",
+   "Линшепинг",
+   "Лулео",
+   "Лунд",
+   "Малме",
+   "Стокхолм",
+   "Упсала",
+   "Хелсингборг",
+   "Шепинг"
+  ],
+  "ml": [
+   "ഗോഥെൻബർഗ്",
+   "മാൽമോ",
+   "ല്യുങ്ബി",
+   "സ്റ്റോക്ക്‌ഹോം"
+  ],
+  "mn": [
+   "Вестерос",
+   "Гётеборг",
+   "Линьшөпин",
+   "Лөнд",
+   "Мальмё",
+   "Стокгольм",
+   "Хельсинборг",
+   "Эребру",
+   "Өпсала"
+  ],
+  "mr": [
+   "उप्साला",
+   "ऑडेवाला",
+   "ऑरब्रो",
+   "गॉव्हल",
+   "बोरस",
+   "माल्म",
+   "योहतेबोर्य",
+   "लिंकोपिंग",
+   "लुलिया",
+   "वास्टेरस",
+   "स्टॉकहोम",
+   "हॅल्मस्टाद",
+   "हेल्सिंगबर्ग"
+  ],
+  "ms": [
+   "Boras",
+   "Gothenburg",
+   "Gävle",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Linköping",
+   "Luleå",
+   "Malmo",
+   "Mölndal",
+   "Orebro",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Vasteras"
+  ],
+  "mt": [
+   "Stokkolma",
+   "Uppsala"
+  ],
+  "my": [
+   "ဂိုသန်ဘာ့ဂ်မြို့",
+   "စတော့ဟုမ်းမြို့"
+  ],
+  "nb": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ne": [
+   "उप्साला",
+   "स्टकहोम"
+  ],
+  "nl": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "pa": [
+   "ਸਟਾਕਹੋਮ"
+  ],
+  "pl": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Sztokholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ps": [
+   "سټاکهولم"
+  ],
+  "pt": [
+   "Alingsås",
+   "Borås",
+   "Estocolmo",
+   "Falkenberg",
+   "Gotemburgo",
+   "Gävle",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "qu": [
+   "Gotemburg",
+   "Stockholm"
+  ],
+  "ro": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg, Suedia",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ru": [
+   "Алингсос",
+   "Бурос",
+   "Варберг",
+   "Вернаму",
+   "Вестерос",
+   "Гётеборг",
+   "Евле",
+   "Кристианстад",
+   "Кунгсбакка",
+   "Ландскруна",
+   "Лерум",
+   "Линчёпинг",
+   "Лулео",
+   "Лунд",
+   "Мальмё",
+   "Мёльндаль",
+   "Партилле",
+   "Стокгольм",
+   "Уддевалла",
+   "Уппсала",
+   "Фалькенберг",
+   "Хальмстад",
+   "Хельсингборг",
+   "Хернёсанд",
+   "Хесслехольм",
+   "Хускварна",
+   "Хёганес",
+   "Чёпинг",
+   "Эребру",
+   "Юнгбю"
+  ],
+  "sd": [
+   "اسٽاڪهوم",
+   "اپسالا",
+   "لنشوپنگ",
+   "لوليو",
+   "مالمو",
+   "گوٽيبورگ"
+  ],
+  "si": [
+   "උඩේවාලා",
+   "උප්සලා",
+   "ඕරෙබ්‍රෝ",
+   "ගාව්ල්",
+   "ගොතෙන්බර්ග්",
+   "බෝරාස්",
+   "මැල්මෝ",
+   "ලලියා",
+   "ලින්කොපින්",
+   "වස්ටරාස්",
+   "ස්ටොක්හෝම්",
+   "හල්ම්ස්ටඩ්",
+   "හෙල්සින්බෝර්ග්"
+  ],
+  "sk": [
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Uddevalla",
+   "Uppsala",
+   "Västerås",
+   "Örebro",
+   "Štokholm"
+  ],
+  "sl": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "sn": [
+   "Gothenburg",
+   "Malmö",
+   "Stockholm"
+  ],
+  "so": [
+   "Göteborg",
+   "Malmö",
+   "Stockholm"
+  ],
+  "sq": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Hässleholm",
+   "Krisianstad",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stokholmi",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "sr": [
+   "Јевле",
+   "Јунгби",
+   "Ћепинг",
+   "Алингсос",
+   "Борос",
+   "Варберг",
+   "Вернамо",
+   "Вестерос",
+   "Гетеборг",
+   "Еребро",
+   "Кристијанстад",
+   "Кунгсбака",
+   "Ландскруна",
+   "Лерум",
+   "Линћепинг",
+   "Лулео",
+   "Лунд",
+   "Малме",
+   "Мелндал",
+   "Партиле",
+   "Стокхолм",
+   "Удевала",
+   "Упсала",
+   "Фалкенберг",
+   "Халмстад",
+   "Хеганес",
+   "Хелсингборг",
+   "Хернесанд",
+   "Хеслехолм"
+  ],
+  "st": [
+   "Halmstad",
+   "Stockholm"
+  ],
+  "sv": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Partille",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "sw": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Lerum",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "ta": [
+   "உதேவாலா",
+   "உப்சாலா",
+   "ஓர்ப்ரொ",
+   "காவ்லே",
+   "கோதென்பெர்க்",
+   "போராஸ்",
+   "மால்மோ",
+   "லின்கோபிங்",
+   "லுண்ட்",
+   "லூலியா",
+   "வாஸ்டெராஸ்",
+   "ஸ்டாக்ஹோம்",
+   "ஹாம்ஸ்டட்",
+   "ஹெல்சிங்போர்க்"
+  ],
+  "te": [
+   "ఉద్దేవల్ల",
+   "ఉప్ప్సాల",
+   "ఒరెబ్రో",
+   "గావలె",
+   "గోథెన్బర్గ్",
+   "బోరాస్",
+   "మాల్మో",
+   "లీంకోపింగ్",
+   "ల్యువిలో",
+   "వాస్టెరస్",
+   "స్టాక్‌హోమ్",
+   "హల్మస్తాద్",
+   "హెల్సింగ్ బోర్గ్"
+  ],
+  "tg": [
+   "Гӯтебург",
+   "Лунд",
+   "Малмё",
+   "Стокҳолм",
+   "Уппсала"
+  ],
+  "th": [
+   "กอเทนเบิร์ก",
+   "คริควันสตา",
+   "บูรวส",
+   "มัลเมอ",
+   "ลินเชอปิง",
+   "ลือลิยอ",
+   "ลุนด์",
+   "สต็อกโฮล์ม",
+   "อุปซอลา",
+   "อูเดอร์วัลลา",
+   "ฮัล์มสตา",
+   "เว็สเตอรวส",
+   "เออเรอบรู",
+   "เฮ็ลซิงบอร์ย",
+   "แยฟเลอ",
+   "แฮเนอซันด์"
+  ],
+  "ti": [
+   "ስቶክሆልም"
+  ],
+  "tk": [
+   "Stokgolm"
+  ],
+  "tl": [
+   "Malmö",
+   "Stockholm",
+   "Uddevalla"
+  ],
+  "to": [
+   "Sitokiholimi"
+  ],
+  "tr": [
+   "Alingsås",
+   "Borås",
+   "Falkenberg",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Huskvarna",
+   "Härnösand",
+   "Hässleholm",
+   "Höganäs",
+   "Kristianstad",
+   "Kungsbacka",
+   "Köping",
+   "Landskrona",
+   "Linköping",
+   "Ljungby",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Varberg",
+   "Värnamo",
+   "Västerås",
+   "Örebro"
+  ],
+  "tt": [
+   "Бурос",
+   "Вестерос",
+   "Гөтеборг",
+   "Евле",
+   "Көпинг",
+   "Линчөпиң",
+   "Лулео",
+   "Лунд",
+   "Малмө",
+   "Мөлндаль",
+   "Стокгольм",
+   "Уппсала",
+   "Һалмстад",
+   "Һелсиңборг",
+   "Өребру"
+  ],
+  "ug": [
+   "Stokgolm",
+   "گوتېنبۇرگ"
+  ],
+  "uk": [
+   "Євле",
+   "Алінгсос",
+   "Бурос",
+   "Варберг",
+   "Вернаму",
+   "Вестерос",
+   "Гальмстад",
+   "Геганес",
+   "Гельсінгборг",
+   "Гернесанд",
+   "Гесслегольм",
+   "Гетеборг",
+   "Гускварна",
+   "Еребру",
+   "Крістіанстад",
+   "Кунгсбака",
+   "Ландскруна",
+   "Лерум",
+   "Лулео",
+   "Лунд",
+   "Лінчепінг",
+   "Мальме",
+   "Мельндаль",
+   "Партілле",
+   "Стокгольм",
+   "Уддевалла",
+   "Уппсала",
+   "Фалькенберг",
+   "Чепінг",
+   "Юнгбю"
+  ],
+  "ur": [
+   "ادوالا",
+   "اسٹاک ہوم",
+   "النگسوس",
+   "اوریبرو",
+   "اپسالہ",
+   "بوراس",
+   "فالکینبیرگ",
+   "لانڈسکرونا",
+   "لنشوپنگ",
+   "لولیو",
+   "لونڈ",
+   "لیرم",
+   "لیونگبی",
+   "مالمو",
+   "مولنڈل",
+   "وار برگ",
+   "وارنامو",
+   "ویستیروس",
+   "کرسٹیان اسٹاڈ",
+   "کنگز باکا",
+   "کوپنگ، سویڈن",
+   "ہالمستا",
+   "ہرنوسینڈ",
+   "ہسک وارنا",
+   "ہوگاناس",
+   "ہیسلہولم",
+   "ہیلسنگبورگ",
+   "یاولہ",
+   "یوہتیبوری"
+  ],
+  "uz": [
+   "Alingsås",
+   "Gyoteborg",
+   "Halmstad",
+   "Linköping",
+   "Malmö",
+   "Stokgolm",
+   "Upsala"
+  ],
+  "vi": [
+   "Alingsås",
+   "Borås",
+   "Gävle",
+   "Göteborg",
+   "Halmstad",
+   "Helsingborg",
+   "Kristianstad",
+   "Landskrona",
+   "Linköping",
+   "Luleå",
+   "Lund",
+   "Malmö",
+   "Mölndal",
+   "Stockholm",
+   "Uddevalla",
+   "Uppsala",
+   "Västerås",
+   "Örebro"
+  ],
+  "yo": [
+   "Stockholm"
+  ],
+  "zh": [
+   "乌德瓦拉",
+   "乌普萨拉",
+   "克里斯蒂安斯塔德",
+   "兰斯克鲁纳",
+   "厄勒布魯市",
+   "厄勒布鲁",
+   "吕勒奥",
+   "呂勒奧",
+   "哈尔姆斯塔德",
+   "哈爾姆斯塔德",
+   "哥德堡",
+   "孔斯巴卡",
+   "布羅斯",
+   "帕蒂勒",
+   "斯德哥尔摩",
+   "斯德哥爾摩",
+   "林雪坪",
+   "林雪平",
+   "永比",
+   "法尔肯贝里",
+   "海斯勒霍尔姆",
+   "海斯勒霍爾姆",
+   "海訥桑德",
+   "海讷桑德",
+   "烏德瓦拉",
+   "烏普薩拉",
+   "瓦尔贝里",
+   "耶夫勒",
+   "耶烏勒",
+   "胡斯克瓦納",
+   "胡斯克瓦纳",
+   "莱鲁姆",
+   "萊魯姆",
+   "蘭斯克魯納",
+   "赫加奈斯",
+   "赫尔辛堡",
+   "赫爾辛堡",
+   "阿灵索斯",
+   "隆德",
+   "雪平",
+   "韋斯特羅斯",
+   "韋納穆",
+   "韦斯特罗斯",
+   "韦纳穆",
+   "馬爾摩",
+   "马尔默",
+   "默恩达尔",
+   "默恩達爾"
+  ],
+  "zu": [
+   "IStokholmu",
+   "Mölndal",
+   "Uppsala"
+  ]
+ },
+ "institution": {
+  "af": [
+   "regering van Swede"
+  ],
+  "ar": [
+   "البرلمان السويدي",
+   "بنك السويد المركزي",
+   "حكومة السويد"
+  ],
+  "az": [
+   "Riksdaq",
+   "Sveriges Riksbank"
+  ],
+  "be": [
+   "Банк Швецыі",
+   "Урад Швецыі",
+   "рыксдаг"
+  ],
+  "bg": [
+   "Риксдаген"
+  ],
+  "bn": [
+   "সুইডেনের সংসদ"
+  ],
+  "ca": [
+   "Banc de Suècia",
+   "Parlament de Suècia",
+   "Tribunal Suprem de Suècia",
+   "govern de Suècia"
+  ],
+  "cs": [
+   "Nejvyšší soud Švédska",
+   "Riksdag",
+   "Sveriges Riksbank",
+   "vláda Švédska"
+  ],
+  "cy": [
+   "Llywodraeth Sweden",
+   "Senedd Sweden"
+  ],
+  "da": [
+   "Högsta domstolen",
+   "Högsta förvaltningsdomstolen",
+   "Riksdagen",
+   "Sveriges Riksbank",
+   "Sveriges regering"
+  ],
+  "de": [
+   "Oberster Verwaltungsgerichtshof",
+   "Schwedische Regierung",
+   "Schwedische Zentralbank",
+   "Schwedisches Oberster Gerichtshof",
+   "Schwedisches Parlament"
+  ],
+  "el": [
+   "Κοινοβούλιο της Σουηδίας",
+   "Κυβέρνηση της Σουηδίας"
+  ],
+  "en": [
+   "Government of Sweden",
+   "Parliament of Sweden",
+   "Supreme Administrative Court of Sweden",
+   "Supreme Court of Sweden",
+   "Sveriges Riksbank"
+  ],
+  "eo": [
+   "Parlamento de Svedio",
+   "Plejalta Administradkortumo de Svedio",
+   "Plejalta Kortumo de Svedio",
+   "Registaro de Svedio",
+   "Sveriges Riksbank"
+  ],
+  "es": [
+   "Banco de Suecia",
+   "Gobierno de Suecia",
+   "Parlamento de Suecia",
+   "Tribunal Superior Administrativo",
+   "Tribunal Supremo de Suecia"
+  ],
+  "et": [
+   "Riksdag",
+   "Rootsi valitsus",
+   "Sveriges Riksbank"
+  ],
+  "eu": [
+   "Suediako Legebiltzarra"
+  ],
+  "fa": [
+   "بانک مرکزی سوئد",
+   "دولت سوئد",
+   "ریکسداگ"
+  ],
+  "fi": [
+   "Ruotsin hallitus",
+   "Ruotsin korkein oikeus",
+   "Ruotsin valtionpankki",
+   "Ruotsin valtiopäivät",
+   "korkein hallinto-oikeus"
+  ],
+  "fr": [
+   "Banque centrale de Suède",
+   "Cour administrative suprême de Suède",
+   "Cour suprême de Suède",
+   "Riksdag",
+   "gouvernement de la Suède"
+  ],
+  "ga": [
+   "Cúirt Uachtarach Riaracháin na Sualainne",
+   "Cúirt Uachtarach na Sualainne",
+   "Parlaimint na Sualainne",
+   "Rialtas na Sualainne",
+   "Sveriges Riksbank"
+  ],
+  "gl": [
+   "Goberno de Suecia",
+   "Riksdag",
+   "Tribunal Supremo de Suecia"
+  ],
+  "he": [
+   "בית המשפט המנהלי העליון של שוודיה",
+   "בית המשפט העליון של שוודיה",
+   "ממשלת שוודיה",
+   "ריקסדאג"
+  ],
+  "hi": [
+   "स्वीडिश बैंक"
+  ],
+  "hr": [
+   "Riksdag",
+   "Švedska narodna banka"
+  ],
+  "hu": [
+   "Riksdag",
+   "Svéd Országos Bank"
+  ],
+  "hy": [
+   "Շվեդիայի բանկ",
+   "Շվեդիայի կառավարություն",
+   "Ռիքսդագ"
+  ],
+  "id": [
+   "Riksdag",
+   "Sveriges Riksbank",
+   "pemerintah Swedia"
+  ],
+  "is": [
+   "Sænska þingið"
+  ],
+  "it": [
+   "Corte suprema di Svezia",
+   "Governo della Svezia",
+   "Parlamento svedese",
+   "Sveriges Riksbank"
+  ],
+  "ja": [
+   "スウェーデン国立銀行",
+   "スウェーデン政府",
+   "スウェーデン最高裁判所",
+   "リクスダーゲン"
+  ],
+  "ka": [
+   "რიქსდაგი",
+   "შვედეთის მთავრობა",
+   "შვედეთის უზენაესი ადმინისტრაციული სასამართლო",
+   "შვედეთის უზენაესი სასამართლო",
+   "შვედეთის ცენტრალური ბანკი"
+  ],
+  "kk": [
+   "Риксдаг"
+  ],
+  "ko": [
+   "스웨덴 국립은행",
+   "스웨덴 의회",
+   "스웨덴 정부"
+  ],
+  "ku": [
+   "Parlamena Swêdê"
+  ],
+  "lb": [
+   "Sveriges Riksbank"
+  ],
+  "lt": [
+   "Švedijos parlamentas",
+   "Švedijos valstybinis bankas"
+  ],
+  "lv": [
+   "Riksdags"
+  ],
+  "mk": [
+   "Влада на Шведска",
+   "Риксдаг",
+   "Централна банка на Шведска"
+  ],
+  "mn": [
+   "Риксдаг"
+  ],
+  "ms": [
+   "Riksdag",
+   "Sveriges Riksbank"
+  ],
+  "nb": [
+   "Högsta domstolen",
+   "Högsta förvaltningsdomstolen",
+   "Sveriges Riksbank",
+   "Sveriges regjering",
+   "Sveriges riksdag"
+  ],
+  "nl": [
+   "Hooggerechtshof van Zweden",
+   "Rijksdag",
+   "Zweedse Centrale Bank",
+   "regering van Zweden"
+  ],
+  "pl": [
+   "Bank Szwedzki",
+   "Riksdag",
+   "Rząd Szwecji"
+  ],
+  "pt": [
+   "Governo da Suécia",
+   "Parlamento da Suécia",
+   "Suprema Corte da Suécia",
+   "Sveriges Riksbank"
+  ],
+  "ro": [
+   "Banca Centrală a Suediei",
+   "Parlamentul Suediei",
+   "guvernul Suediei"
+  ],
+  "ru": [
+   "Верховный суд Швеции",
+   "Правительство Швеции",
+   "Центральный банк Швеции",
+   "риксдаг"
+  ],
+  "sk": [
+   "Riksdag",
+   "Švédska centrálna banka"
+  ],
+  "sl": [
+   "Sveriges Riksbank",
+   "Vrhovno sodišče Švedske",
+   "Vrhovno upravno sodišče Švedske",
+   "vlada Švedske",
+   "švedski Riksdag"
+  ],
+  "sq": [
+   "Qeveria e Suedisë"
+  ],
+  "sr": [
+   "Влада Шведске",
+   "Врховни суд Шведске",
+   "Врховни управни суд Шведске",
+   "Риксдаг",
+   "Шведска централна банка"
+  ],
+  "sv": [
+   "Högsta domstolen",
+   "Högsta förvaltningsdomstolen",
+   "Sveriges regering",
+   "Sveriges riksbank",
+   "Sveriges riksdag"
+  ],
+  "th": [
+   "รัฐสภาสวีเดน"
+  ],
+  "tr": [
+   "Riksdag",
+   "Sveriges Riksbank",
+   "İsveç Hükûmeti"
+  ],
+  "tt": [
+   "Риксдаг",
+   "Швеция хөкүмәте",
+   "Швеция югары административ мәхкәмәсе",
+   "Швеция югары мәхкәмәсе",
+   "Швеция үзәк банкы"
+  ],
+  "uk": [
+   "Банк Швеції",
+   "Верховний Суд Швеції",
+   "Уряд Швеції",
+   "риксдаг"
+  ],
+  "ur": [
+   "حکومت سویڈن",
+   "رکسداگ",
+   "سیورجس رکس بینک"
+  ],
+  "vi": [
+   "Riksdag"
+  ],
+  "zh": [
+   "瑞典中央銀行",
+   "瑞典中央银行",
+   "瑞典政府",
+   "瑞典最高法院",
+   "瑞典最高行政法院",
+   "瑞典議會",
+   "瑞典议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Carl XVI Gustaf van Swede"
+  ],
+  "ar": [
+   "أولف كريستيرسون",
+   "كارل السادس عشر غوستاف"
+  ],
+  "az": [
+   "XVI Karl Qustav"
+  ],
+  "be": [
+   "Карл XVI Густаў",
+   "Ульф Крыстэрсан"
+  ],
+  "bg": [
+   "Карл XVI Густаф",
+   "Улф Кристершон"
+  ],
+  "bn": [
+   "কার্ল ষোড়শ গুস্তাফ"
+  ],
+  "bs": [
+   "Carl XVI Gustaf"
+  ],
+  "ca": [
+   "Carles XVI Gustau de Suècia",
+   "Ulf Kristersson"
+  ],
+  "ckb": [
+   "ئولف کریستەرسۆن"
+  ],
+  "cs": [
+   "Karel XVI. Gustav Švédský",
+   "Ulf Kristersson"
+  ],
+  "cy": [
+   "Carl XVI Gustaf o Sweden"
+  ],
+  "da": [
+   "Carl 16. Gustav af Sverige"
+  ],
+  "de": [
+   "Carl XVI. Gustaf"
+  ],
+  "el": [
+   "Κάρολος ΙΣΤ΄ Γουσταύος της Σουηδίας",
+   "Ουλφ Κρίστερσον"
+  ],
+  "en": [
+   "Carl XVI Gustaf of Sweden",
+   "Ulf Kristersson"
+  ],
+  "eo": [
+   "Karolo la 16-a Gustavo",
+   "Ulf Kristersson"
+  ],
+  "es": [
+   "Carlos XVI Gustavo de Suecia",
+   "Ulf Kristersson"
+  ],
+  "et": [
+   "Carl XVI Gustaf",
+   "Ulf Kristersson"
+  ],
+  "eu": [
+   "Karlos XVI.a Gustavo Suediakoa",
+   "Ulf Kristersson"
+  ],
+  "fa": [
+   "اولف کریسترسون",
+   "کارل گوستاف شانزدهم"
+  ],
+  "fi": [
+   "Kaarle XVI Kustaa",
+   "Ulf Kristersson"
+  ],
+  "fo": [
+   "Carl XVI Gustaf",
+   "Ulf Kristersson"
+  ],
+  "fr": [
+   "Charles XVI Gustave de Suède",
+   "Ulf Kristersson"
+  ],
+  "ga": [
+   "Carl XVI Gustaf na Sualainne",
+   "Ulf Kristersson"
+  ],
+  "gl": [
+   "Carlos XVI Gustavo"
+  ],
+  "ha": [
+   "Ulf Kristersson"
+  ],
+  "he": [
+   "אולף קריסטרסון",
+   "קרל השישה עשר גוסטב, מלך שוודיה"
+  ],
+  "hi": [
+   "उल्फ क्रिस्टर्सन",
+   "कार्ल षोडशम गुस्टाफ़"
+  ],
+  "hr": [
+   "Carl XVI. Gustaf"
+  ],
+  "hu": [
+   "Ulf Kristersson",
+   "XVI. Károly Gusztáv svéd király"
+  ],
+  "hy": [
+   "Կառլ XVI Գուստաֆ",
+   "Ուլֆ Քրիստերսոն"
+  ],
+  "id": [
+   "Carl XVI Gustaf dari Swedia",
+   "Ulf Kristersson"
+  ],
+  "is": [
+   "Karl 16. Gústaf",
+   "Ulf Kristersson"
+  ],
+  "it": [
+   "Carlo XVI Gustavo di Svezia",
+   "Ulf Kristersson"
+  ],
+  "ja": [
+   "ウルフ・クリステルソン",
+   "カール16世グスタフ"
+  ],
+  "ka": [
+   "კარლ XVI",
+   "ულფ კრისტერსონი"
+  ],
+  "ko": [
+   "울프 크리스테르손",
+   "칼 16세 구스타프"
+  ],
+  "ku": [
+   "Karl XVI Gustavê Swêdê"
+  ],
+  "lb": [
+   "Carl Gustaf XVI. vu Schweden",
+   "Ulf Kristersson"
+  ],
+  "lt": [
+   "Karolis XVI Gustavas"
+  ],
+  "lv": [
+   "Kārlis XVI Gustavs",
+   "Ulfs Kristersons"
+  ],
+  "mg": [
+   "Carl XVI Gustaf"
+  ],
+  "mk": [
+   "Карл XVI Густав",
+   "Улф Кристерсон"
+  ],
+  "mr": [
+   "कार्ल सोळावा गुस्ताफ"
+  ],
+  "ms": [
+   "Carl XVI Gustaf",
+   "Ulf Kristersson"
+  ],
+  "nb": [
+   "Carl XVI Gustaf av Sverige",
+   "Ulf Kristersson"
+  ],
+  "nl": [
+   "Karel XVI Gustaaf van Zweden",
+   "Ulf Kristersson"
+  ],
+  "pl": [
+   "Karol XVI Gustaw",
+   "Ulf Kristersson"
+  ],
+  "pt": [
+   "Carlos XVI Gustavo da Suécia",
+   "Ulf Kristersson"
+  ],
+  "ro": [
+   "Carl XVI Gustaf al Suediei",
+   "Ulf Kristersson"
+  ],
+  "ru": [
+   "Карл XVI Густав",
+   "Ульф Кристерссон"
+  ],
+  "si": [
+   "උල්ෆ් ක්‍රිස්ටසොන්"
+  ],
+  "sk": [
+   "Karol XVI. Gustáv",
+   "Ulf Kristersson"
+  ],
+  "sl": [
+   "Karl XVI. Gustav Švedski",
+   "Ulf Kristersson"
+  ],
+  "sn": [
+   "Carl XVI Gustaf"
+  ],
+  "so": [
+   "Carl XVI Gustaf"
+  ],
+  "sq": [
+   "Carl XVI Gustaf of Sweden",
+   "Ulf Kristersson"
+  ],
+  "sr": [
+   "Карл XVI Густаф",
+   "Улф Кристерсон"
+  ],
+  "sv": [
+   "Carl XVI Gustaf"
+  ],
+  "sw": [
+   "Carl XVI Gustaf wa Uswidi"
+  ],
+  "th": [
+   "สมเด็จพระราชาธิบดีคาร์ลที่ 16 กุสตาฟแห่งสวีเดน",
+   "อุล์ฟ คริสเตอช็อน"
+  ],
+  "tr": [
+   "Ulf Kristersson",
+   "XVI. Carl Gustaf"
+  ],
+  "tt": [
+   "Карл XVI Густав",
+   "Ульф Кристерссон"
+  ],
+  "uk": [
+   "Карл XVI Густаф",
+   "Ульф Крістерссон"
+  ],
+  "ur": [
+   "اولف کرسترسون",
+   "کارل شانزدہم گوستاف"
+  ],
+  "uz": [
+   "Carl XVI Gustaf"
+  ],
+  "vi": [
+   "Carl XVI Gustaf của Thụy Điển",
+   "Ulf Kristersson"
+  ],
+  "yo": [
+   "Carl 16k Gustaf ilẹ̀ Swídìn"
+  ],
+  "zh": [
+   "乌尔夫·克里斯特松",
+   "卡尔十六世·古斯塔夫",
+   "烏爾夫·克里斯特松",
+   "烏爾夫·克里斯特鬆"
+  ]
+ }
+}

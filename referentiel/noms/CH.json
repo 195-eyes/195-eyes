@@ -1,0 +1,4176 @@
+{
+ "code": "CH",
+ "fiche": "Q39",
+ "nom": {
+  "af": [
+   "Switserland"
+  ],
+  "am": [
+   "ስዊዘርላንድ"
+  ],
+  "ar": [
+   "سويسرا"
+  ],
+  "ay": [
+   "Switsira"
+  ],
+  "az": [
+   "İsveçrə"
+  ],
+  "be": [
+   "Швейцарыя"
+  ],
+  "bg": [
+   "Швейцария"
+  ],
+  "bn": [
+   "সুইজারল্যান্ড"
+  ],
+  "bo": [
+   "སུད་སི།"
+  ],
+  "bs": [
+   "Švicarska"
+  ],
+  "ca": [
+   "Suïssa"
+  ],
+  "ckb": [
+   "سویسڕا"
+  ],
+  "cs": [
+   "Švýcarsko"
+  ],
+  "cy": [
+   "Y Swistir"
+  ],
+  "da": [
+   "Schweiz"
+  ],
+  "de": [
+   "Schweiz"
+  ],
+  "dv": [
+   "ސުވިޒަލޭންޑު"
+  ],
+  "dz": [
+   "སུའིཊ་ཛར་ལེན་"
+  ],
+  "el": [
+   "Ελβετία"
+  ],
+  "en": [
+   "Switzerland"
+  ],
+  "eo": [
+   "Svislando"
+  ],
+  "es": [
+   "Suiza"
+  ],
+  "et": [
+   "Šveits"
+  ],
+  "eu": [
+   "Suitza"
+  ],
+  "fa": [
+   "سوئیس"
+  ],
+  "fi": [
+   "Sveitsi"
+  ],
+  "fj": [
+   "Suwitisiladi"
+  ],
+  "fo": [
+   "Sveis"
+  ],
+  "fr": [
+   "Suisse"
+  ],
+  "ga": [
+   "an Eilvéis"
+  ],
+  "gl": [
+   "Suíza"
+  ],
+  "gn": [
+   "Suisa"
+  ],
+  "gu": [
+   "સ્વિત્ઝરલેન્ડ"
+  ],
+  "ha": [
+   "Switzerland"
+  ],
+  "he": [
+   "שווייץ"
+  ],
+  "hi": [
+   "स्विट्ज़रलैण्ड"
+  ],
+  "hr": [
+   "Švicarska"
+  ],
+  "ht": [
+   "Swis"
+  ],
+  "hu": [
+   "Svájc"
+  ],
+  "hy": [
+   "Շվեյցարիա"
+  ],
+  "id": [
+   "Swiss"
+  ],
+  "ig": [
+   "Switzerland"
+  ],
+  "is": [
+   "Sviss"
+  ],
+  "it": [
+   "Svizzera"
+  ],
+  "ja": [
+   "スイス"
+  ],
+  "ka": [
+   "შვეიცარია"
+  ],
+  "kk": [
+   "Швейцария"
+  ],
+  "kl": [
+   "Schweizi"
+  ],
+  "km": [
+   "ស្វីស"
+  ],
+  "kn": [
+   "ಸ್ವಿಟ್ಜರ್ಲ್ಯಾಂಡ್"
+  ],
+  "ko": [
+   "스위스"
+  ],
+  "ku": [
+   "Swîsre"
+  ],
+  "ky": [
+   "Швейцария"
+  ],
+  "lb": [
+   "Schwäiz"
+  ],
+  "lo": [
+   "ປະເທດສະວິດ"
+  ],
+  "lt": [
+   "Šveicarija"
+  ],
+  "lv": [
+   "Šveice"
+  ],
+  "mg": [
+   "Soisa"
+  ],
+  "mi": [
+   "Huiterangi"
+  ],
+  "mk": [
+   "Швајцарија"
+  ],
+  "ml": [
+   "സ്വിറ്റ്സർലാന്റ്"
+  ],
+  "mn": [
+   "Швейцари"
+  ],
+  "mr": [
+   "स्वित्झर्लंड"
+  ],
+  "ms": [
+   "Switzerland"
+  ],
+  "mt": [
+   "Żvizzera"
+  ],
+  "my": [
+   "ဆွစ်ဇာလန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Sveits"
+  ],
+  "ne": [
+   "स्विजरल्याण्ड"
+  ],
+  "nl": [
+   "Zwitserland"
+  ],
+  "om": [
+   "Siwiizerlaandi"
+  ],
+  "pa": [
+   "ਸਵਿਟਜ਼ਰਲੈਂਡ"
+  ],
+  "pl": [
+   "Szwajcaria"
+  ],
+  "ps": [
+   "سويټزرلينډ"
+  ],
+  "pt": [
+   "Suíça"
+  ],
+  "qu": [
+   "Suwisa"
+  ],
+  "rn": [
+   "Ubuswisi"
+  ],
+  "ro": [
+   "Elveția"
+  ],
+  "ru": [
+   "Швейцария"
+  ],
+  "rw": [
+   "Ubusuwisi"
+  ],
+  "sd": [
+   "سوئيٽزرلينڊ"
+  ],
+  "si": [
+   "ස්විට්සර්ලන්තය"
+  ],
+  "sk": [
+   "Švajčiarsko"
+  ],
+  "sl": [
+   "Švica"
+  ],
+  "sm": [
+   "Suitiselani"
+  ],
+  "sn": [
+   "Switzerland"
+  ],
+  "so": [
+   "Iswisarland"
+  ],
+  "sq": [
+   "Zvicër"
+  ],
+  "sr": [
+   "Швајцарска"
+  ],
+  "sv": [
+   "Schweiz"
+  ],
+  "sw": [
+   "Uswisi"
+  ],
+  "ta": [
+   "சுவிட்சர்லாந்து"
+  ],
+  "te": [
+   "స్విట్జర్లాండ్"
+  ],
+  "tg": [
+   "Суис"
+  ],
+  "th": [
+   "ประเทศสวิตเซอร์แลนด์"
+  ],
+  "ti": [
+   "ስዊዘርላንድ"
+  ],
+  "tk": [
+   "Şweýsariýa"
+  ],
+  "tl": [
+   "Suwisa"
+  ],
+  "tn": [
+   "Switzerland"
+  ],
+  "to": [
+   "Suisilani"
+  ],
+  "tr": [
+   "İsviçre"
+  ],
+  "tt": [
+   "Швейцария"
+  ],
+  "ug": [
+   "شۋېتسارىيە"
+  ],
+  "uk": [
+   "Швейцарія"
+  ],
+  "ur": [
+   "سویٹزرلینڈ"
+  ],
+  "uz": [
+   "Shveysariya"
+  ],
+  "vi": [
+   "Thụy Sĩ"
+  ],
+  "xh": [
+   "Switserii"
+  ],
+  "yo": [
+   "Swítsàlandì"
+  ],
+  "zh": [
+   "瑞士"
+  ],
+  "zu": [
+   "i-Switzerland"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الاتحاد السويسري",
+   "سويسرة",
+   "سويسره"
+  ],
+  "bg": [
+   "Конфедерация Швейцария"
+  ],
+  "bn": [
+   "কনফোডেরাশিও হেলভেটিকা",
+   "সুইস",
+   "সুইস কনফেডারেশন"
+  ],
+  "bs": [
+   "Švajcarska",
+   "Švajcarska konferedacija",
+   "Švicarska konferedacija"
+  ],
+  "ca": [
+   "Confederació Helvètica",
+   "Confederació Suïssa",
+   "Suissa"
+  ],
+  "ckb": [
+   "سویسرا",
+   "سویسرە"
+  ],
+  "cs": [
+   "Švýcarská konfederace"
+  ],
+  "da": [
+   "Svejts"
+  ],
+  "de": [
+   "Confoederatio Helvetica",
+   "Confœderatio Helvetica",
+   "Eidgenossenschaft"
+  ],
+  "el": [
+   "Ελβετική Συνομοσπονδία"
+  ],
+  "en": [
+   "Confoederatio Helvetica",
+   "Swiss",
+   "Swiss Confederation"
+  ],
+  "eo": [
+   "Konfederacio Svislando",
+   "Svisio",
+   "Svisujo"
+  ],
+  "es": [
+   "Confederación Helvética",
+   "Confederación Suiza"
+  ],
+  "et": [
+   "Helveetsia",
+   "Šveitsi Konföderatsioon"
+  ],
+  "eu": [
+   "Suitzako Konfederazioa"
+  ],
+  "fa": [
+   "سوییس"
+  ],
+  "fi": [
+   "Sveitsin valaliitto"
+  ],
+  "fr": [
+   "Confédération helvétique",
+   "Confédération suisse",
+   "Helvétie",
+   "la Confédération suisse"
+  ],
+  "ga": [
+   "Eilbhéis",
+   "Eilvéis",
+   "an Eilbhéis"
+  ],
+  "gl": [
+   "Confederación Helvética",
+   "Confederación Suíza",
+   "Confoederatio Helvetica"
+  ],
+  "he": [
+   "שוויץ"
+  ],
+  "hi": [
+   "स्विट्जरलैंड",
+   "स्विट्जरलैण्ड",
+   "स्विट्ज़रलैंड",
+   "स्विस परिसंघ"
+  ],
+  "hr": [
+   "Švicarska Konfederacija"
+  ],
+  "hy": [
+   "Շվեյցարական Համադաշնություն",
+   "Շվեյցարիայի Համադաշնություն"
+  ],
+  "it": [
+   "Confederazione Elvetica",
+   "Confederazione Svizzera",
+   "Confoederatio Helvetica",
+   "Elvezia"
+  ],
+  "ja": [
+   "スイス連邦",
+   "ホルディリディア"
+  ],
+  "lo": [
+   "ສະມາພັນ ສະວິດ",
+   "ສະວິດ",
+   "ສະວິດເຊີແລນ"
+  ],
+  "lt": [
+   "Šveicarijos Konfederacija"
+  ],
+  "mi": [
+   "Whitirana",
+   "Witirana"
+  ],
+  "mt": [
+   "Konfederazzjoni Żvizzera",
+   "l-Iżvizzera"
+  ],
+  "nb": [
+   "Confœderatio Helvetica",
+   "Det sveitsiske edsforbund",
+   "Konføderasjonen Sveits"
+  ],
+  "nl": [
+   "Zwitsers Eedgenootschap",
+   "Zwitserse Bondsstaat",
+   "Zwitserse Confederatie"
+  ],
+  "pa": [
+   "ਸਵਿਜ਼ਰਲੈਂਡ",
+   "ਸਵਿਟਰਜ਼ਰਲੈਂਡ"
+  ],
+  "pl": [
+   "Confederazione Svizzera",
+   "Confederaziun svizra",
+   "Confédération suisse",
+   "Konfederacja Szwajcarska",
+   "Schweiz",
+   "Svizzera"
+  ],
+  "ps": [
+   "سويس"
+  ],
+  "pt": [
+   "Confederação Helvética",
+   "Confederação Suíça"
+  ],
+  "ro": [
+   "Confederația Elvețiană"
+  ],
+  "ru": [
+   "Schweiz",
+   "Suisse",
+   "Svizzera",
+   "Швейцарская Конфедерация"
+  ],
+  "sd": [
+   "سئزرلئنڊ",
+   "سئٽزرلئنڊ",
+   "سوئز",
+   "سوئس",
+   "سوئس ڪنفيڊريشن",
+   "سوئيز",
+   "سوئيزرلينڊ"
+  ],
+  "sk": [
+   "Švajčiarska konfederácia"
+  ],
+  "sl": [
+   "Helvecija",
+   "Švicarska konfederacija"
+  ],
+  "sq": [
+   "Konfederata Zvicerane",
+   "Zvicra"
+  ],
+  "sr": [
+   "Schweiz",
+   "Suisse",
+   "Svizzera",
+   "Швајцарска Конфедерација",
+   "Швица",
+   "Швицарска"
+  ],
+  "ta": [
+   "சுவிட்ஸர்லாந்து",
+   "சுவிற்சர்லாந்து",
+   "சுவிஸர்லாந்து",
+   "சுவிஸ்",
+   "சுவிஸ் கூட்டமைப்பு",
+   "ஸ்விட்சர்லாந்து",
+   "ஸ்விட்சலாந்து"
+  ],
+  "te": [
+   "స్విస్"
+  ],
+  "tg": [
+   "Швейтсария"
+  ],
+  "th": [
+   "สมาพันธรัฐสวิส",
+   "สวิตเซอร์แลนด์",
+   "สวิส"
+  ],
+  "ti": [
+   "ስቪጸራ",
+   "ስዊዘርላንዳዊ ኮንፈደረሽን",
+   "ኮንፈደረሽን ስዊዘርላንድ"
+  ],
+  "tr": [
+   "İsviçre Konfederasyonu"
+  ],
+  "uk": [
+   "Confœderatio Helvetica",
+   "Schweiz",
+   "Suisse",
+   "Svizra",
+   "Svizzera",
+   "Гельветійська Конфедерація",
+   "Гельвеція",
+   "Конфедерація Гельвеція",
+   "Швайцарська Конфедерація",
+   "Швайцарія",
+   "Швейцарська Конфедерація"
+  ],
+  "vi": [
+   "Liên bang Thụy Sĩ",
+   "Liên bang Thụy Sỹ",
+   "Thuỵ Sĩ",
+   "Thụy Sỹ"
+  ],
+  "zh": [
+   "埃德蒙特·舒尔希斯",
+   "瑞士联邦",
+   "瑞士聯邦"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "سويسري",
+   "سويسرية",
+   "سويسريون"
+  ],
+  "bn": [
+   "সুইজারল্যান্ডীয়"
+  ],
+  "de": [
+   "Schweizer",
+   "Schweizerin",
+   "Schweizerinnen"
+  ],
+  "en": [
+   "Swiss"
+  ],
+  "eo": [
+   "sviso"
+  ],
+  "es": [
+   "suiza",
+   "suizo"
+  ],
+  "fr": [
+   "Suisse",
+   "Suissesse"
+  ],
+  "ga": [
+   "Eilvéiseach"
+  ],
+  "he": [
+   "שווייצרי",
+   "שווייצרית"
+  ],
+  "hu": [
+   "svájci"
+  ],
+  "it": [
+   "svizzera",
+   "svizzere",
+   "svizzeri",
+   "svizzero"
+  ],
+  "ja": [
+   "スイス人"
+  ],
+  "nl": [
+   "Zwitser"
+  ],
+  "pt": [
+   "helvético",
+   "suíço"
+  ],
+  "ro": [
+   "elvețian",
+   "elvețiancă",
+   "elvețieni"
+  ],
+  "ru": [
+   "швейцарец",
+   "швейцарка",
+   "швейцарцы"
+  ],
+  "sl": [
+   "Švicar",
+   "Švicarka"
+  ],
+  "sv": [
+   "schweizisk"
+  ],
+  "uk": [
+   "швейцарець",
+   "швейцарка",
+   "швейцарці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Bern"
+  ],
+  "am": [
+   "ቤርን"
+  ],
+  "ar": [
+   "برن"
+  ],
+  "az": [
+   "Bern"
+  ],
+  "be": [
+   "Берн"
+  ],
+  "bg": [
+   "Берн"
+  ],
+  "bn": [
+   "বের্ন"
+  ],
+  "bo": [
+   "པེར་ནེ།"
+  ],
+  "bs": [
+   "Bern"
+  ],
+  "ca": [
+   "Berna"
+  ],
+  "ckb": [
+   "بێرن"
+  ],
+  "cs": [
+   "Bern"
+  ],
+  "cy": [
+   "Bern"
+  ],
+  "da": [
+   "Bern"
+  ],
+  "de": [
+   "Bern"
+  ],
+  "el": [
+   "Βέρνη"
+  ],
+  "en": [
+   "Bern"
+  ],
+  "eo": [
+   "Berno"
+  ],
+  "es": [
+   "Berna"
+  ],
+  "et": [
+   "Bern"
+  ],
+  "eu": [
+   "Berna"
+  ],
+  "fa": [
+   "برن"
+  ],
+  "fi": [
+   "Bern"
+  ],
+  "fo": [
+   "Bern"
+  ],
+  "fr": [
+   "Berne"
+  ],
+  "ga": [
+   "Beirn"
+  ],
+  "gl": [
+   "Berna"
+  ],
+  "gu": [
+   "બર્ન"
+  ],
+  "he": [
+   "ברן"
+  ],
+  "hi": [
+   "बर्न"
+  ],
+  "hr": [
+   "Bern"
+  ],
+  "ht": [
+   "Bèn"
+  ],
+  "hu": [
+   "Bern"
+  ],
+  "hy": [
+   "Բեռն"
+  ],
+  "id": [
+   "Bern"
+  ],
+  "is": [
+   "Bern"
+  ],
+  "it": [
+   "Berna"
+  ],
+  "ja": [
+   "ベルン"
+  ],
+  "ka": [
+   "ბერნი"
+  ],
+  "kk": [
+   "Берн"
+  ],
+  "kn": [
+   "ಬರ್ನ್"
+  ],
+  "ko": [
+   "베른"
+  ],
+  "ku": [
+   "Bern"
+  ],
+  "ky": [
+   "Берн"
+  ],
+  "lb": [
+   "Bern"
+  ],
+  "lt": [
+   "Bernas"
+  ],
+  "lv": [
+   "Berne"
+  ],
+  "mg": [
+   "Berna"
+  ],
+  "mi": [
+   "Bern"
+  ],
+  "mk": [
+   "Берн"
+  ],
+  "ml": [
+   "ബേൺ"
+  ],
+  "mn": [
+   "Берн"
+  ],
+  "mr": [
+   "बर्न"
+  ],
+  "ms": [
+   "Bern"
+  ],
+  "mt": [
+   "Bern"
+  ],
+  "nb": [
+   "Bern"
+  ],
+  "ne": [
+   "बर्न"
+  ],
+  "nl": [
+   "Bern"
+  ],
+  "pa": [
+   "ਬਰਨ"
+  ],
+  "pl": [
+   "Berno"
+  ],
+  "ps": [
+   "برن"
+  ],
+  "pt": [
+   "Berna"
+  ],
+  "qu": [
+   "Bern"
+  ],
+  "rn": [
+   "Bern"
+  ],
+  "ro": [
+   "Berna"
+  ],
+  "ru": [
+   "Берн"
+  ],
+  "sd": [
+   "برن"
+  ],
+  "si": [
+   "බර්න්"
+  ],
+  "sk": [
+   "Bern"
+  ],
+  "sl": [
+   "Bern"
+  ],
+  "sn": [
+   "Bern"
+  ],
+  "sq": [
+   "Bern"
+  ],
+  "sr": [
+   "Берн"
+  ],
+  "sv": [
+   "Bern"
+  ],
+  "sw": [
+   "Bern"
+  ],
+  "ta": [
+   "பேர்ன்"
+  ],
+  "te": [
+   "బెర్న్"
+  ],
+  "tg": [
+   "Берн"
+  ],
+  "th": [
+   "แบร์น"
+  ],
+  "tk": [
+   "Bern"
+  ],
+  "tl": [
+   "Bern"
+  ],
+  "to": [
+   "Pēni"
+  ],
+  "tr": [
+   "Bern"
+  ],
+  "tt": [
+   "Берн"
+  ],
+  "ug": [
+   "بېرن"
+  ],
+  "uk": [
+   "Берн"
+  ],
+  "ur": [
+   "برن"
+  ],
+  "uz": [
+   "Bern"
+  ],
+  "vi": [
+   "Bern"
+  ],
+  "yo": [
+   "Berne"
+  ],
+  "zh": [
+   "伯尔尼",
+   "伯恩"
+  ],
+  "zu": [
+   "i-Bern"
+  ]
+ },
+ "region": {
+  "af": [
+   "Bern",
+   "Kanton Aargau",
+   "Kanton Appenzell Ausserrhoden",
+   "Kanton Appenzell Innerrhoden",
+   "Kanton Basel-Land",
+   "Kanton Basel-Stadt",
+   "Kanton Fribourg",
+   "Kanton Genève",
+   "Kanton Glarus",
+   "Kanton Graubünden",
+   "Kanton Jura",
+   "Kanton Luzern",
+   "Kanton Neuchâtel",
+   "Kanton Nidwalden",
+   "Kanton Obwalden",
+   "Kanton Schaffhausen",
+   "Kanton Schwyz",
+   "Kanton Solothurn",
+   "Kanton St. Gallen",
+   "Kanton Thurgau",
+   "Kanton Ticino",
+   "Kanton Uri",
+   "Kanton Valais",
+   "Kanton Vaud",
+   "Kanton Zug",
+   "Kanton Zürich"
+  ],
+  "ar": [
+   "أوبفالدن",
+   "أوري",
+   "تورغاو",
+   "تيسينو",
+   "جورا",
+   "شافهوزن",
+   "شفيتس",
+   "فاليه",
+   "كانتون أبينزيل أوسيرهودن",
+   "كانتون أبينزيل إينرهودن",
+   "كانتون أرجاو",
+   "كانتون برن",
+   "كانتون تسوغ",
+   "كانتون جنيف",
+   "كانتون ريف بازل",
+   "كانتون زيورخ",
+   "كانتون سانت غالن",
+   "كانتون سولوتورن",
+   "كانتون غراوبوندن",
+   "كانتون غلاروس",
+   "كانتون فريبورغ",
+   "كانتون فو",
+   "كانتون لوتسيرن",
+   "كانتون مدينة بازل",
+   "كانتون نوشاتيل",
+   "نيدفالدن"
+  ],
+  "az": [
+   "Arqau",
+   "Bazel-Ştat kantonu",
+   "Bern kantonu",
+   "Cenevrə kantonu",
+   "Lütsern kantonu",
+   "Obvalden",
+   "Qraubünden kantonu",
+   "Sankt-Qallen",
+   "Sürix kantonu",
+   "Ticino",
+   "Turgau",
+   "Vo kantonu",
+   "Çuq",
+   "Şvis"
+  ],
+  "be": [
+   "Апенцэль — Інерродэн",
+   "Берн",
+   "Жэнева",
+   "Кантон Апенцэль — Інерродэн",
+   "Кантон Базель-Ланд",
+   "Кантон Залатурн",
+   "Кантон Люцэрн",
+   "Кантон Нідвальдэн",
+   "Кантон Обвальдэн",
+   "Кантон Уры",
+   "Кантон Цуг",
+   "Кантон Швіц",
+   "Кантон Юра",
+   "кантон Ааргау",
+   "кантон Базель-Штат",
+   "кантон Вале",
+   "кантон Во",
+   "кантон Гларус",
+   "кантон Граўбюндэн",
+   "кантон Нёўшатэль",
+   "кантон Санкт-Гален",
+   "кантон Тургау",
+   "кантон Тычына",
+   "кантон Фрыбур",
+   "кантон Цюрых",
+   "кантон Шафгаўзен"
+  ],
+  "bg": [
+   "Ааргау",
+   "Апенцел Аусерроден",
+   "Апенцел Инерроден",
+   "Базел Ландшафт",
+   "Базел Щат",
+   "Берн",
+   "Вале",
+   "Во",
+   "Гларус",
+   "Граубюнден",
+   "Женева",
+   "Золотурн",
+   "Кантон Юра",
+   "Люцерн",
+   "Нидвалден",
+   "Нюшател",
+   "Обвалден",
+   "Санкт Гален",
+   "Тичино",
+   "Тургау",
+   "Ури",
+   "Фрибур",
+   "Цуг",
+   "Цюрих",
+   "Шафхаузен",
+   "Швиц"
+  ],
+  "bn": [
+   "অ্যাপেনজেল অসারহোডেন",
+   "অ্যাপ্যেনজেল ইনারহোদেন",
+   "আরগাও",
+   "উরি ক্যান্টন",
+   "ওবেল্ডেন",
+   "কেন্টনঅফ জগ",
+   "ক্যান্টন অফ জুরিখ",
+   "ক্যান্টন অফ নুচাচেল",
+   "ক্যান্টন অফ ফিরবার্গ",
+   "ক্যান্টন অব গ্লারুস",
+   "ক্যান্টন অব বার্ন",
+   "ক্যান্টন অব সোলোথাম",
+   "ক্যান্টন সেন্ট গ্যালেন",
+   "গ্রাউবান্ডেন",
+   "জুরা",
+   "তিসিনো",
+   "থোগাও",
+   "নিডওয়ডেন",
+   "বা্যাসেল-স্টাড",
+   "ব্যাসেল-ল্যান্ড",
+   "ভালে ক্যান্টন",
+   "ভৌড ক্যান্টন",
+   "লুসেন ক্যান্টন",
+   "শাভেজের ক্যান্টন",
+   "স্ক্যাফহোসেন ক্যান্টন"
+  ],
+  "bs": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-grad",
+   "Basel-provincija",
+   "Bern",
+   "Fribourg",
+   "Glarus",
+   "Graubünden",
+   "Kanton Jura",
+   "Lucern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich",
+   "Ženeva"
+  ],
+  "ca": [
+   "Appenzell Ausser-Rhoden",
+   "Appenzell Inner-Rhoden",
+   "Argòvia",
+   "Basilea-Camp",
+   "Basilea-Ciutat",
+   "Cantó de Berna",
+   "Cantó de Friburg",
+   "Cantó de Glarus",
+   "Cantó de Neuchâtel",
+   "Cantó de Schwyz",
+   "Cantó de Solothurn",
+   "Cantó de Zug",
+   "Cantó del Jura",
+   "Grisons",
+   "Nidwalden",
+   "Obwalden",
+   "Ticino",
+   "Turgòvia",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "cantó de Ginebra",
+   "cantó de Lucerna",
+   "cantó de Sankt Gallen",
+   "cantó de Schaffhausen",
+   "cantó de Zúric"
+  ],
+  "ckb": [
+   "کانتۆنی ڤاڵێ"
+  ],
+  "cs": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basilej-město",
+   "Basilej-venkov",
+   "Bern",
+   "Curych",
+   "Fribourg",
+   "Glarus",
+   "Graubünden",
+   "Jura",
+   "Lucern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Ženeva"
+  ],
+  "cy": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel Ddinesig",
+   "Basel Wledig",
+   "Bern",
+   "Canton Jura",
+   "Canton y Grisons",
+   "Fribourg",
+   "Genefa",
+   "Glarus",
+   "Lucerne",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich"
+  ],
+  "da": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Graubünden",
+   "Kanton Fribourg",
+   "Kanton Genève",
+   "Kanton Glarus",
+   "Kanton Jura",
+   "Kanton Luzern",
+   "Kanton Neuchâtel",
+   "Kanton Sankt Gallen",
+   "Kanton Schaffhausen",
+   "Kanton Schwyz",
+   "Kanton Solothurn",
+   "Kanton Uri",
+   "Kanton Zug",
+   "Kanton Zürich",
+   "Nidwalden",
+   "Obwalden",
+   "Thurgau",
+   "Ticino",
+   "Valais",
+   "Vaud"
+  ],
+  "de": [
+   "Kanton Aargau",
+   "Kanton Appenzell Ausserrhoden",
+   "Kanton Appenzell Innerrhoden",
+   "Kanton Basel-Landschaft",
+   "Kanton Basel-Stadt",
+   "Kanton Bern",
+   "Kanton Freiburg",
+   "Kanton Genf",
+   "Kanton Glarus",
+   "Kanton Graubünden",
+   "Kanton Jura",
+   "Kanton Luzern",
+   "Kanton Neuenburg",
+   "Kanton Nidwalden",
+   "Kanton Obwalden",
+   "Kanton Schaffhausen",
+   "Kanton Schwyz",
+   "Kanton Solothurn",
+   "Kanton St. Gallen",
+   "Kanton Tessin",
+   "Kanton Thurgau",
+   "Kanton Uri",
+   "Kanton Waadt",
+   "Kanton Wallis",
+   "Kanton Zug",
+   "Kanton Zürich"
+  ],
+  "el": [
+   "Άαργκαου",
+   "Όμπβαλντεν",
+   "Απενζέλ Οσερχόντεν",
+   "Γκραουμπύντεν",
+   "Ιούρα",
+   "Κάντον οφ Γκλάρους",
+   "Καντόνι Σανκτ Γκάλεν",
+   "Καντόνι Τούργκαου",
+   "Καντόνι της Βέρνης",
+   "Καντόνι της Ζυρίχης",
+   "Καντόνι της Λουκέρνης",
+   "Καντόνι της Μπάζελ-Λάντσαφτ",
+   "Καντόνι της Μπάζελ-Στατ",
+   "Καντόνι του Άπεντσελ Ίνερροντεν",
+   "Καντόνι του Βαλαί",
+   "Καντόνι του Νίντβαλντεν",
+   "Καντόνι του Νεσατέλ",
+   "Καντόνι του Σαφχάουζεν",
+   "Καντόνι του Σβυτς",
+   "Καντόνι του Σόλοτουρν",
+   "Καντόνι του Τσουγκ",
+   "καντόνι της Γενεύης",
+   "καντόνι του Βω",
+   "καντόνιο του Ούρι",
+   "καντόνιο του Τιτσίνο",
+   "καντόνιο του Φριμπούρ"
+  ],
+  "en": [
+   "Canton of Aargau",
+   "Canton of Appenzell Ausserrhoden",
+   "Canton of Appenzell Innerrhoden",
+   "Canton of Basel-Landschaft",
+   "Canton of Basel-Stadt",
+   "Canton of Berne",
+   "Canton of Fribourg",
+   "Canton of Geneva",
+   "Canton of Glarus",
+   "Canton of Jura",
+   "Canton of Lucerne",
+   "Canton of Neuchâtel",
+   "Canton of Nidwalden",
+   "Canton of Obwalden",
+   "Canton of Schaffhausen",
+   "Canton of Schwyz",
+   "Canton of Solothurn",
+   "Canton of St. Gallen",
+   "Canton of Thurgau",
+   "Canton of Ticino",
+   "Canton of Uri",
+   "Canton of Valais",
+   "Canton of Vaud",
+   "Canton of Zug",
+   "Canton of Zurich",
+   "Canton of the Grisons"
+  ],
+  "eo": [
+   "Apencelo Ekstera",
+   "Apencelo Interna",
+   "Argovio",
+   "Bazelo Kampara",
+   "Bazelo Urba",
+   "Berno",
+   "Friburgo",
+   "Glaruso",
+   "Grizono",
+   "Kantono Zuriko",
+   "Lucerno",
+   "Neŭŝatelo",
+   "Nidvaldo",
+   "Obvaldo",
+   "Sankt-Galo",
+   "Soloturno",
+   "Tiĉino",
+   "Turgovio",
+   "Urio",
+   "Valezo",
+   "Vaŭdo",
+   "Zugo",
+   "Ĝenevo",
+   "Ĵuraso",
+   "Ŝafhaŭzo",
+   "Ŝvico"
+  ],
+  "es": [
+   "Appenzell Rodas Exteriores",
+   "Appenzell Rodas Interiores",
+   "Argovia",
+   "Basilea-Campiña",
+   "Basilea-Ciudad",
+   "Berna",
+   "Cantón de Grisones",
+   "Cantón de Neuchâtel",
+   "Friburgo",
+   "Ginebra",
+   "Glaris",
+   "Jura",
+   "Lucerna",
+   "Nidwalden",
+   "Obwalden",
+   "San Galo",
+   "Schaffhausen",
+   "Schwyz",
+   "Soleura",
+   "Turgovia",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zúrich",
+   "cantón de Tesino"
+  ],
+  "et": [
+   "Aargau kanton",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Berni kanton",
+   "Fribourgi kanton",
+   "Genfi kanton",
+   "Glaruse kanton",
+   "Graubündeni kanton",
+   "Jura kanton",
+   "Luzerni kanton",
+   "Neuchâteli kanton",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Galleni kanton",
+   "Schaffhauseni kanton",
+   "Schwyzi kanton",
+   "Solothurni kanton",
+   "Thurgau kanton",
+   "Ticino kanton",
+   "Uri kanton",
+   "Valais' kanton",
+   "Vaud' kanton",
+   "Zugi kanton",
+   "Zürichi kanton"
+  ],
+  "eu": [
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Argovia",
+   "Basilea Herrialdea",
+   "Basilea Hiria",
+   "Berna kantonamendua",
+   "Friburgo kantonamendua",
+   "Geneva kantonamendua",
+   "Glaris kantonamendua",
+   "Grisonia",
+   "Jura kantonamendua",
+   "Luzerna kantonamendua",
+   "Neuchâtel kantonamendua",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Gallen kantonamendua",
+   "Schaffhausen kantonamendua",
+   "Schwyz kantonamendua",
+   "Solothurn kantonamendua",
+   "Ticino",
+   "Turgovia",
+   "Uri kantonamendua",
+   "Valais kantonamendua",
+   "Vaud kantonamendua",
+   "Zug kantonamendua",
+   "Zürich kantonamendua"
+  ],
+  "fa": [
+   "آرگاو",
+   "آپنتزل آوسرهودن",
+   "آپنتزل اینرهودن",
+   "ابوالدن",
+   "اوری",
+   "ایالت برن",
+   "ایالت ژنو",
+   "بازل اشتاد",
+   "بازل-لاندشافت",
+   "تورگاو",
+   "تیچینو",
+   "زوریخ",
+   "زوگ",
+   "سانکت گالن",
+   "سولوتهورن",
+   "شاف هاوزن",
+   "شویتز",
+   "فریبورگ",
+   "لوسرن",
+   "نوشاتل",
+   "نیدوالدن",
+   "وله",
+   "وو",
+   "ژورا",
+   "گراوبوندن",
+   "گلاروس"
+  ],
+  "fi": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Fribourg",
+   "Geneve",
+   "Glarus",
+   "Graubünden",
+   "Kantoni Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Gallen",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich"
+  ],
+  "fr": [
+   "canton d'Appenzell Rhodes-Extérieures",
+   "canton d'Appenzell Rhodes-Intérieures",
+   "canton d'Argovie",
+   "canton d'Obwald",
+   "canton d'Uri",
+   "canton de Berne",
+   "canton de Bâle-Campagne",
+   "canton de Bâle-Ville",
+   "canton de Fribourg",
+   "canton de Genève",
+   "canton de Glaris",
+   "canton de Lucerne",
+   "canton de Neuchâtel",
+   "canton de Nidwald",
+   "canton de Saint-Gall",
+   "canton de Schaffhouse",
+   "canton de Schwytz",
+   "canton de Soleure",
+   "canton de Thurgovie",
+   "canton de Vaud",
+   "canton de Zoug",
+   "canton de Zurich",
+   "canton des Grisons",
+   "canton du Jura",
+   "canton du Tessin",
+   "canton du Valais"
+  ],
+  "ga": [
+   "cantún Aargau",
+   "cantún Appenzell Ausserrhoden",
+   "cantún Appenzell Innerrhoden",
+   "cantún Basel-Landschaft",
+   "cantún Basel-Stadt",
+   "cantún Bern",
+   "cantún Fribourg",
+   "cantún Glarus",
+   "cantún Graubünden",
+   "cantún Jura",
+   "cantún Lucerne",
+   "cantún Neuchâtel",
+   "cantún Nidwalden",
+   "cantún Obwalden",
+   "cantún Schaffhausen",
+   "cantún Schwyz",
+   "cantún Solothurn",
+   "cantún St. Gallen",
+   "cantún Thurgau",
+   "cantún Ticino",
+   "cantún Uri",
+   "cantún Valais",
+   "cantún Vaud",
+   "cantún Zug",
+   "cantún Zürich",
+   "cantún na Ginéive"
+  ],
+  "gl": [
+   "Appenzell Exterior",
+   "Appenzell Interior",
+   "Argovia",
+   "Basilea-Campo",
+   "Basilea-Cidade",
+   "Berna",
+   "Cantón de Friburgo",
+   "Cantón de Glarus",
+   "Cantón de Lucerna",
+   "Cantón de Neuchâtel",
+   "Cantón de San Galo",
+   "Cantón de Schaffhausen",
+   "Cantón de Schwyz",
+   "Cantón de Soleura",
+   "Cantón de Uri",
+   "Cantón de Xenebra",
+   "Cantón de Xura",
+   "Cantón de Zug",
+   "Cantón de Zürich",
+   "Grisóns",
+   "Nidwalden",
+   "Obwalden",
+   "Tesino",
+   "Turgovia",
+   "Valais",
+   "Vaud"
+  ],
+  "gu": [
+   "ઉરી",
+   "એપેનઝેલ ઈનરહોડન",
+   "એપેનઝેલ ઔસરહોડેન",
+   "એરાગાઉ",
+   "ઓબ્વાલ્ડન",
+   "કેન્ટન ઓફ ગ્લેરુસ",
+   "કેન્ટન ઓફ ઝ્યુરિખ",
+   "કેન્ટન ઓફ ફ્રિબર્ગ",
+   "કેન્ટન ઓફ બર્ન",
+   "કેન્ટન ઓફ લ્યુસેર્ન",
+   "કેન્ટન ઓફ શ્વાઝ",
+   "કેન્ટન ઓફ સેન્ટ ગેલન",
+   "કેન્ટન ઓફ સ્કહાફહૌસન",
+   "કેન્ટોન ઓફ વૌડ",
+   "કેન્ટોન ઓફ સોલોથર્ન",
+   "ગ્રેઉબુન્ડન",
+   "જુરા",
+   "ઝુગ કેન્ટન",
+   "ટિસીનો",
+   "થરગાઉ",
+   "નિદ્વાલડેન",
+   "નૌચૈટેલ કેન્ટન",
+   "બેસલ-લેન્ડ",
+   "બેસલ-સ્ટેટ",
+   "વાલાઇસ કેન્ટન"
+  ],
+  "he": [
+   "אובוולדן",
+   "אפנצל אוסר-רודן",
+   "אפנצל אינר-רודן",
+   "ארגאו",
+   "בזל-לנדשאפט",
+   "בזל-שטאדט",
+   "גראובינדן",
+   "ואלה",
+   "וו",
+   "ז'ורה",
+   "טיצ'ינו",
+   "נידוולדן",
+   "קנטון אורי",
+   "קנטון ברן",
+   "קנטון גלרוס",
+   "קנטון ז'נבה",
+   "קנטון זולותורן",
+   "קנטון לוצרן",
+   "קנטון נשאטל",
+   "קנטון סנט גאלן",
+   "קנטון פריבור",
+   "קנטון צוג",
+   "קנטון ציריך",
+   "קנטון שוויץ",
+   "קנטון שפהאוזן",
+   "תורגאו"
+  ],
+  "hi": [
+   "आपनत्सेल आउसारोडन कैन्टन",
+   "आपनत्सेल इन्नररोडन कैन्टन",
+   "आरगाउ कैन्टन",
+   "ऊरी कैन्टन",
+   "ओबवाल्डन कैन्टन",
+   "ग्राउबुन्डन कैन्टन",
+   "ग्लारुस कैन्टन",
+   "जनीवा कैन्टन",
+   "ज़ूग कैन्टन",
+   "ज़्यूरिख़ कैन्टन",
+   "जूरा कैन्टन",
+   "ठूरगाउ कैन्टन",
+   "तिचीनो कैन्टन",
+   "नीडवाल्डन कैन्टन",
+   "नोशातेल कैन्टन",
+   "फ़्राइबूर्ग कैन्टन",
+   "बर्न कैन्टन",
+   "बासल-लान्डशाफ़्ट कैन्टन",
+   "बासल-श्तात कैन्टन",
+   "लूसर्न कैन्टन",
+   "वाले",
+   "वो कैन्टन",
+   "शाफ़हाउसन कैन्टन",
+   "श्वीट्ज़ कैन्टन",
+   "सांक्त गालन कैन्टन",
+   "सोलोथूर्न कैन्टन"
+  ],
+  "hr": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Bern",
+   "Fribourg",
+   "Glarus",
+   "Graubünden",
+   "Kanton Basel-Stadt",
+   "Kanton Jura",
+   "Kanton Ženeva",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich"
+  ],
+  "ht": [
+   "Kanton Grizon"
+  ],
+  "hu": [
+   "Aargau kanton",
+   "Appenzell Ausserrhoden kanton",
+   "Appenzell Innerrhoden kanton",
+   "Basel-Landschaft kanton",
+   "Basel-Stadt kanton",
+   "Bern kanton",
+   "Fribourg kanton",
+   "Genf kanton",
+   "Glarus kanton",
+   "Graubünden kanton",
+   "Jura kanton",
+   "Luzern kanton",
+   "Neuchâtel kanton",
+   "Nidwalden kanton",
+   "Obwalden kanton",
+   "Sankt Gallen kanton",
+   "Schaffhausen kanton",
+   "Schwyz kanton",
+   "Solothurn kanton",
+   "Thurgau kanton",
+   "Ticino kanton",
+   "Uri kanton",
+   "Vaud kanton",
+   "Wallis kanton",
+   "Zug kanton",
+   "Zürich kanton"
+  ],
+  "hy": [
+   "Ապենցել Աուսերռոդեն",
+   "Ապենցել Իներռոդեն",
+   "Արգաու",
+   "Բազել Շտադտ",
+   "Բազել-Լանդ",
+   "Բեռն",
+   "Գլարուս",
+   "Գրաուբյուդեն",
+   "Զոլոտուրն",
+   "Ժնև",
+   "Լյուցերն",
+   "Յուրա",
+   "Նիդվալդեն",
+   "Նևշատել",
+   "Շաֆհաուզեն կանտոն",
+   "Շվից",
+   "Ուրի",
+   "Սանկտ Գալլեն",
+   "Վալե",
+   "Վո",
+   "Տիչինո",
+   "Տուրգաու",
+   "Ցյուրիխ",
+   "Ցուգի կանտոն",
+   "Օբվալդեն",
+   "Ֆրիբուրգ"
+  ],
+  "id": [
+   "Bern",
+   "Kanton Aargau",
+   "Kanton Appenzell Ausserrhoden",
+   "Kanton Appenzell Innerrhoden",
+   "Kanton Basel-Kota",
+   "Kanton Basel-Negeri",
+   "Kanton Fribourg",
+   "Kanton Glarus",
+   "Kanton Graubünden",
+   "Kanton Jenewa",
+   "Kanton Jura",
+   "Kanton Luzern",
+   "Kanton Neuchâtel",
+   "Kanton Nidwalden",
+   "Kanton Obwalden",
+   "Kanton Schaffhausen",
+   "Kanton Schwyz",
+   "Kanton Solothurn",
+   "Kanton St. Gallen",
+   "Kanton Thurgau",
+   "Kanton Ticino",
+   "Kanton Uri",
+   "Kanton Valais",
+   "Kanton Vaud",
+   "Kanton Zug",
+   "Kanton Zürich"
+  ],
+  "is": [
+   "Aargau",
+   "Bern",
+   "Fribourg",
+   "Glarus",
+   "Graubünden",
+   "Kantón Júra",
+   "Neuchâtel",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zürich"
+  ],
+  "it": [
+   "Appenzello Esterno",
+   "Argovia",
+   "Basilea Campagna",
+   "Basilea Città",
+   "Canton Berna",
+   "Canton Ginevra",
+   "Canton Glarona",
+   "Canton Neuchâtel",
+   "Canton Ticino",
+   "Friburgo",
+   "Giura",
+   "San Gallo",
+   "canton Appenzello Interno",
+   "canton Grigioni",
+   "canton Lucerna",
+   "canton Nidvaldo",
+   "canton Obvaldo",
+   "canton Sciaffusa",
+   "canton Soletta",
+   "canton Svitto",
+   "canton Uri",
+   "canton Vallese",
+   "canton Vaud",
+   "canton Zugo",
+   "canton Zurigo",
+   "cantone Turgovia"
+  ],
+  "ja": [
+   "アッペンツェル・アウサーローデン準州",
+   "アッペンツェル・インナーローデン準州",
+   "アールガウ州",
+   "ウーリ州",
+   "オプヴァルデン準州",
+   "グラウビュンデン州",
+   "グラールス州",
+   "ザンクト・ガレン州",
+   "シャフハウゼン州",
+   "シュヴィーツ州",
+   "ジュネーヴ州",
+   "ジュラ州",
+   "ゾロトゥルン州",
+   "チューリヒ州",
+   "ツーク州",
+   "ティチーノ州",
+   "トゥールガウ州",
+   "ニトヴァルデン準州",
+   "ヌーシャテル州",
+   "バーゼル＝シュタット準州",
+   "バーゼル＝ラント準州",
+   "フリブール州",
+   "ベルン州",
+   "ルツェルン州",
+   "ヴァレー州",
+   "ヴォー州"
+  ],
+  "ka": [
+   "აარგაუს კანტონი",
+   "აპენცელ-აუსერჰოდენის კანტონი",
+   "აპენცელ-ინერჰოდენის კანტონი",
+   "ბაზელ-ლანდის კანტონი",
+   "ბაზელ-შტადტის კანტონი",
+   "ბერნის კანტონი",
+   "გლარუსის კანტონი",
+   "გრაუბიუნდენის კანტონი",
+   "ვალეს კანტონი",
+   "ვოს კანტონი",
+   "ზოლოთურნის კანტონი",
+   "თურგაუს კანტონი",
+   "იურის კანტონი",
+   "ლუცერნის კანტონი",
+   "ნევშატელის კანტონი",
+   "ნიდვალდენის კანტონი",
+   "ობვალდენის კანტონი",
+   "ჟენევის კანტონი",
+   "სანქტ-გალენის კანტონი",
+   "ტიჩინოს კანტონი",
+   "ურის კანტონი",
+   "ფრიბურის კანტონი",
+   "შაფჰაუზენის კანტონი",
+   "შვიცის კანტონი",
+   "ციურიხის კანტონი",
+   "ცუგის კანტონი"
+  ],
+  "kk": [
+   "Аппенцелль-Ауссерроден",
+   "Аппенцелль-Иннерроден",
+   "Аргау",
+   "Базель-Ланд",
+   "Базель-Штадт",
+   "Берн",
+   "Вале",
+   "Во",
+   "Гларус",
+   "Граубюнден",
+   "Женева",
+   "Золотурн",
+   "Кантон Юра",
+   "Люцерн",
+   "Нидвальден",
+   "Нёвшатель",
+   "Обвальден",
+   "Санкт-Галлен",
+   "Тичино",
+   "Тургау",
+   "Ури",
+   "Фрибур",
+   "Цуг",
+   "Цюрих",
+   "Шаффхаузен",
+   "Швиц"
+  ],
+  "kn": [
+   "ಅಪ್ಪೆನ್ಜೆಲ್ ಆಸೆರ್ಹೊಡೆನ್",
+   "ಅಪ್ಪೆನ್ಜೆಲ್ ಇನ್ನರ್ಹೊಡೆನ್",
+   "ಅರ್ಗೌ",
+   "ಓಬ್ವಾಲ್ಡೆನ್",
+   "ಕ್ಯಾಂಟನ್ ಆಫ್ ಸೋಲೋಥರ್ನ್",
+   "ಗ್ರೌಬುಂಡೆನ್",
+   "ಗ್ಲಾರಸ್ ಕ್ಯಾಂಟನ್",
+   "ಜುರಿಚ್ ಕ್ಯಾಂಟನ್",
+   "ಜೂರಾ",
+   "ಝಗ್ ಕ್ಯಾಂಟನ್",
+   "ಟಿಸಿನೊ",
+   "ತುರ್ಗೌ",
+   "ನಿಡ್ವಾಲ್ಡೆನ್",
+   "ನ್ಯೂಚಟೆಲ್ನ ಕ್ಯಾಂಟನ್",
+   "ಫ್ರಿಬೋರ್ಗ್ನ ಕ್ಯಾಂಟನ್",
+   "ಬರ್ನ್ ಕ್ಯಾಂಟನ್",
+   "ಬಸೆಲ್-ಲ್ಯಾಂಡ್",
+   "ಬಸೆಲ್-ಸ್ಟಾಡ್ಟ್",
+   "ಯುರಿ",
+   "ಲ್ಯೂಸರ್ನ್ ಕ್ಯಾಂಟನ್",
+   "ವಲಾಯಿಸ್ ಕ್ಯಾಂಟನ್",
+   "ವಾಡ್ ಕ್ಯಾಂಟನ್",
+   "ಶ್ವಿಜ್ ಕ್ಯಾಂಟನ್",
+   "ಸೇಂಟ್ ಗ್ಯಾಲೆನ್ನ ಕ್ಯಾಂಟನ್",
+   "ಸ್ಕಾಫ್ಹೌಸೆನ್ ಕ್ಯಾಂಟನ್"
+  ],
+  "ko": [
+   "그라우뷘덴주",
+   "글라루스주",
+   "뇌샤텔주",
+   "니트발덴주",
+   "루체른주",
+   "바젤란트주",
+   "바젤슈타트주",
+   "발레주",
+   "베른주",
+   "보주",
+   "샤프하우젠주",
+   "슈비츠주",
+   "아르가우주",
+   "아펜첼아우서로덴주",
+   "아펜첼이너로덴주",
+   "옵발덴주",
+   "우리주",
+   "장크트갈렌주",
+   "제네바주",
+   "졸로투른주",
+   "쥐라주",
+   "추크주",
+   "취리히주",
+   "투르가우주",
+   "티치노주",
+   "프리부르주"
+  ],
+  "ku": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Fribourg",
+   "Glarus",
+   "Grisons",
+   "Jenev",
+   "Jura",
+   "Lucerne",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich"
+  ],
+  "lb": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Land",
+   "Basel-Stad",
+   "Bern",
+   "Fribourg",
+   "Genf",
+   "Glarus",
+   "Graubünden",
+   "Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Tessin",
+   "Thurgau",
+   "Uri",
+   "Vaud",
+   "Wallis",
+   "Zug",
+   "Zürich"
+  ],
+  "lt": [
+   "Apencelis-Auserodenas",
+   "Apencelis-Inerodenas",
+   "Argau",
+   "Baselstadas",
+   "Bazelio sritis",
+   "Berno kantonas",
+   "Ciuricho kantonas",
+   "Cugo kantonas",
+   "Fribūro kantonas",
+   "Glaruso kantonas",
+   "Graubiundenas",
+   "Juros kantonas",
+   "Liucernos kantonas",
+   "Nešatelio kantonas",
+   "Nidvaldenas",
+   "Obvaldenas",
+   "Sankt Galeno kantonas",
+   "Tičinas",
+   "Turgau",
+   "Uris",
+   "Valė",
+   "Vo",
+   "Zoloturno kantonas",
+   "Šafhauzeno kantonas",
+   "Švico kantonas",
+   "Ženevos kantonas"
+  ],
+  "lv": [
+   "Apencelles-Auserrodenes kantons",
+   "Apencelles-Innerrodenes kantons",
+   "Bernes kantons",
+   "Bāzeles lauku kantons",
+   "Bāzeles pilsētas kantons",
+   "Cīrihes kantons",
+   "Cūgas kantons",
+   "Fribūras kantons",
+   "Glarusas kantons",
+   "Graubindenes kantons",
+   "Juras kantons",
+   "Lucernas kantons",
+   "Neišateles kantons",
+   "Nidvaldenes kantons",
+   "Obvaldenes kantons",
+   "Sanktgallenes kantons",
+   "Tičīno kantons",
+   "Turgavas kantons",
+   "Valē kantons",
+   "Vo kantons",
+   "Zoloturnas kantons",
+   "Ārgavas kantons",
+   "Šafhauzenes kantons",
+   "Švīces kantons",
+   "Ūrī kantons",
+   "Ženēvas kantons"
+  ],
+  "mg": [
+   "Grisons"
+  ],
+  "mk": [
+   "Апенцел Аусероден",
+   "Апенцел Инероден",
+   "Аргау",
+   "Базел-град",
+   "Базел-краина",
+   "Берн",
+   "Вале",
+   "Во",
+   "Гларус",
+   "Граубинден",
+   "Женева",
+   "Золотурн",
+   "Кантон Јура",
+   "Луцерн",
+   "Нешател",
+   "Нидвалден",
+   "Обвалден",
+   "Санкт Гален",
+   "Тичино",
+   "Тургау",
+   "Ури",
+   "Фрибур",
+   "Цирих",
+   "Цуг",
+   "Шафхаузен",
+   "Швиц"
+  ],
+  "ml": [
+   "ടിച്ചീനോ"
+  ],
+  "mr": [
+   "आपेंझेल आउसरर् होडन",
+   "आपेंझेल इनरर् होडन",
+   "आर्गाउ",
+   "उरी",
+   "ओबवाल्डन",
+   "ग्राउब्युंडन",
+   "ग्लारुस",
+   "जिनिव्हा",
+   "झ्युरिक",
+   "तिचिनो",
+   "त्सुग",
+   "थुर्गाउ",
+   "निडवाल्डन",
+   "नूशातेल",
+   "फ्रिबोर्ग",
+   "बर्न",
+   "बासल-लांडशाफ्ट",
+   "बासल-श्टाट",
+   "युरा",
+   "लुत्सर्न",
+   "व्हाले",
+   "व्हो",
+   "शाफहाउजन",
+   "श्वित्स",
+   "सांक्ट गालेन",
+   "सोलोथुर्न"
+  ],
+  "ms": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Bandar Basel",
+   "Basel-Landschaft",
+   "Bern",
+   "Canton of Glarus",
+   "Canton of Schaffhausen",
+   "Canton of Zug",
+   "Canton of Zurich",
+   "Fribourg",
+   "Graubünden",
+   "Kanton Geneva",
+   "Kanton Schwyz",
+   "Lucerne",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Solothurn",
+   "St. Gallen",
+   "St. Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Wilayah Jura"
+  ],
+  "mt": [
+   "Bern",
+   "Kanton ta' Ġinevra",
+   "Neuchâtel"
+  ],
+  "nb": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Fribourg",
+   "Genève",
+   "Glarus",
+   "Graubünden",
+   "Kanton Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Gallen",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich"
+  ],
+  "ne": [
+   "ओब्वाल्डेन"
+  ],
+  "nl": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Fribourg",
+   "Genève",
+   "Glarus",
+   "Graubünden",
+   "Kanton Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Gallen",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Vaud",
+   "Wallis",
+   "Zug",
+   "Zürich"
+  ],
+  "pl": [
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Argowia",
+   "Bazylea-Miasto",
+   "Bazylea-Okręg",
+   "Berno",
+   "Fryburg",
+   "Genewa",
+   "Glarus",
+   "Gryzonia",
+   "Jura",
+   "Lucerna",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schwyz",
+   "Solura",
+   "St. Gallen",
+   "Szafuza",
+   "Ticino",
+   "Turgowia",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zurych"
+  ],
+  "ps": [
+   "آرګاو",
+   "آفنڅل اوزر هودن",
+   "آفنڅل یننر هودن",
+   "اوب والدن",
+   "اوري",
+   "بازل",
+   "تورګاو",
+   "جورا",
+   "فريبورګ",
+   "نوین بورګ",
+   "نید والدن",
+   "وادت",
+   "والیز",
+   "ګراو بوندن"
+  ],
+  "pt": [
+   "Appenzell Exterior",
+   "Appenzell Interior",
+   "Argóvia",
+   "Basileia-Campo",
+   "Basileia-Cidade",
+   "Berna",
+   "Cantão do Jura",
+   "Friburgo",
+   "Genebra",
+   "Glarus",
+   "Grisões",
+   "Jura",
+   "Lucerna",
+   "Neuchâtel",
+   "Nidwald",
+   "Obwald",
+   "Schaffhausen",
+   "Schwyz",
+   "Soleura",
+   "São Galo",
+   "Ticino",
+   "Turgóvia",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zurique",
+   "cantão Zurique"
+  ],
+  "ro": [
+   "Berna",
+   "Geneva",
+   "cantonul Aargau",
+   "cantonul Appenzell Extern",
+   "cantonul Appenzell Intern",
+   "cantonul Basel-Oraș",
+   "cantonul Basel-Provincie",
+   "cantonul Fribourg",
+   "cantonul Glarus",
+   "cantonul Graubünden",
+   "cantonul Jura",
+   "cantonul Lucerna",
+   "cantonul Neuchâtel",
+   "cantonul Nidwald",
+   "cantonul Obwald",
+   "cantonul Schaffhausen",
+   "cantonul Schwyz",
+   "cantonul Solothurn",
+   "cantonul St. Gallen",
+   "cantonul Thurgau",
+   "cantonul Ticino",
+   "cantonul Uri",
+   "cantonul Valais",
+   "cantonul Vaud",
+   "cantonul Zug",
+   "cantonul Zürich"
+  ],
+  "ru": [
+   "Аппенцелль-Ауссерроден",
+   "Аппенцелль-Иннерроден",
+   "Аргау",
+   "Базель-Ланд",
+   "Базель-Штадт",
+   "Берн",
+   "Вале",
+   "Во",
+   "Гларус",
+   "Граубюнден",
+   "Женева",
+   "Золотурн",
+   "Люцерн",
+   "Невшатель",
+   "Нидвальден",
+   "Обвальден",
+   "Санкт-Галлен",
+   "Тичино",
+   "Тургау",
+   "Ури",
+   "Фрибур",
+   "Цуг",
+   "Цюрих",
+   "Шаффхаузен",
+   "Швиц",
+   "Юра"
+  ],
+  "si": [
+   "අප්පෙන්සෙල් ඉනේර්හෝඩ්ඩෙන්",
+   "ආර්ගෞ",
+   "ඇපන්සෙල් ඔස්සර්හෝඩෙන්",
+   "ඔබ්වල්ඩන්",
+   "කැන්ටන් ඔෆ් සග්",
+   "ග්රෞබුන්ඩෙන්",
+   "ග්ලරස් කලාපය",
+   "ජුරා",
+   "ටිසිනෝ",
+   "තුර්ගෞ",
+   "නිඩ්වල්දෙන්",
+   "නෙයුචාටෙල් පළාත",
+   "බසෙල්-ලෑන්ඩ්",
+   "බැසෙල්-ස්ටඩ්ට්",
+   "බෙම් ප්‍රාන්තය",
+   "යූරි",
+   "ලුසර්නේ ප්‍රාන්තය",
+   "වලයිස් පළාත",
+   "වවුඩ් පළාත",
+   "ශාන්ත ගල්ලෙන් ප්‍රාන්තය",
+   "ස්කෆ්හවුසෙන් පළාත",
+   "ස්ක්විස් දිස්ත්‍රික්කය",
+   "සූරිච් දිස්ත්‍රික්කය",
+   "සොලොතර්න් ප්‍රාන්තය",
+   "ෆ්ර්යිබර්ග් දිස්ත්‍රික්කය"
+  ],
+  "sk": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Bazilej-mesto",
+   "Bazilej-vidiek",
+   "Bern",
+   "Fribourg",
+   "Glarus",
+   "Graubünden",
+   "Kantón Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Gallen",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich",
+   "Ženeva"
+  ],
+  "sl": [
+   "Aargau",
+   "Kanton Appenzell Ausserrhoden",
+   "Kanton Appenzell Innerrhoden",
+   "Kanton Basel-Landschaft",
+   "Kanton Basel-Stadt",
+   "Kanton Bern",
+   "Kanton Fribourg",
+   "Kanton Glarus",
+   "Kanton Graubünden",
+   "Kanton Jura",
+   "Kanton Luzern",
+   "Kanton Neuchâtel",
+   "Kanton Nidwalden",
+   "Kanton Obwalden",
+   "Kanton Sankt Gallen",
+   "Kanton Schaffhausen",
+   "Kanton Schwyz",
+   "Kanton Solothurn",
+   "Kanton Thurgau",
+   "Kanton Ticino",
+   "Kanton Uri",
+   "Kanton Valais",
+   "Kanton Vaud",
+   "Kanton Zug",
+   "Kanton Zürich",
+   "Kanton Ženeva"
+  ],
+  "sq": [
+   "Kantoni Aargau",
+   "Kantoni Appenzell Ausserrhoden",
+   "Kantoni Appenzell Innerrhoden",
+   "Kantoni Basel-Landschaft",
+   "Kantoni Basel-Stadt",
+   "Kantoni Bern",
+   "Kantoni Cyrih",
+   "Kantoni Fribourg",
+   "Kantoni Gjenevë",
+   "Kantoni Glarus",
+   "Kantoni Graubünden",
+   "Kantoni Jura",
+   "Kantoni Luzern",
+   "Kantoni Neuchâtel",
+   "Kantoni Nidwalden",
+   "Kantoni Obwalden",
+   "Kantoni Schaffhausen",
+   "Kantoni Solothurn",
+   "Kantoni St. Gallen",
+   "Kantoni Ticino",
+   "Kantoni Uri",
+   "Kantoni Valais",
+   "Kantoni Vaud",
+   "Kantoni Zug",
+   "Schwyz",
+   "Thurgau"
+  ],
+  "sr": [
+   "Берн",
+   "Кантон Јура",
+   "Кантон Апенцел Аусероден",
+   "Кантон Апенцел Инероден",
+   "Кантон Аргау",
+   "Кантон Базел-град",
+   "Кантон Базел-провинција",
+   "Кантон Вале",
+   "Кантон Во",
+   "Кантон Гларус",
+   "Кантон Граубинден",
+   "Кантон Женева",
+   "Кантон Золотурн",
+   "Кантон Луцерн",
+   "Кантон Нешател",
+   "Кантон Нидвалден",
+   "Кантон Обвалден",
+   "Кантон Санкт Гален",
+   "Кантон Тичино",
+   "Кантон Тургау",
+   "Кантон Ури",
+   "Кантон Фрибур",
+   "Кантон Цирих",
+   "Кантон Цуг",
+   "Кантон Шафхаузен",
+   "Кантон Швиц"
+  ],
+  "sv": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Fribourg",
+   "Genève",
+   "Glarus",
+   "Graubünden",
+   "Kanton Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Sankt Gallen",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürich"
+  ],
+  "sw": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Graubünden",
+   "Jimbo la Basel",
+   "Jimbo la Bern",
+   "Jimbo la Fribourg",
+   "Jimbo la Geneva",
+   "Jimbo la Glarus",
+   "Jimbo la Jura",
+   "Jimbo la Lucerne",
+   "Jimbo la Neuchâtel",
+   "Jimbo la Schaffhausen",
+   "Jimbo la Schwyz",
+   "Jimbo la Solothurn",
+   "Jimbo la St. Gallen",
+   "Jimbo la Uri",
+   "Jimbo la Zug",
+   "Jimbo la Zürich",
+   "Mji wa Basel",
+   "Nidwalden",
+   "Obwalden",
+   "Thurgau",
+   "Ticino",
+   "Valais",
+   "Vaud"
+  ],
+  "ta": [
+   "அப்பென்ஸ்ல் இன்னேற்ரஹோடேன்",
+   "அப்பென்ஸ்ல் ஒஸ்செற்ரஹோடேன்",
+   "ஆர்காவு",
+   "உபவால்டேன்",
+   "உரி",
+   "கண்டோம் ஆப் கிளறுஸ்",
+   "கண்டோம் ஆப் ஸுக்",
+   "காண்டோன் ஆப் னேஉச்சிட்டல்",
+   "காண்டோன் ஆப் வாஉத்",
+   "காண்டோன் ஆப் ஸ்சஆஹூசேன்",
+   "காண்டோன் ஆப் ஸ்ச்வ்ய்ஸ்",
+   "கான்டோன் ஆப் சூரிச்",
+   "கான்டோன் ஆப் சொலத்தூர்ன்",
+   "கான்டோன் ஆப் பெர்ன்",
+   "குறூபுண்டேன்",
+   "கேண்டோன் ஆப் செயின்ட். கல்லென்",
+   "கேண்டோன் ஆப் பிரிபெர்க்",
+   "கேண்டோன் ஆப் லூசெர்ன்",
+   "ஜூரா",
+   "டிசினோ",
+   "துர்காவு",
+   "நிட்வல்டென்",
+   "பாஸல் -லேண்ட்",
+   "பாஸல் -ஸ்டாட்ட்",
+   "வலெய்ஸ்"
+  ],
+  "te": [
+   "అపెంజిల్ అసెర్హోడెన్",
+   "అపెంజెల్ ఇన్నర్హోడెన్",
+   "ఆరాగావ్",
+   "ఉరి",
+   "ఓబ్వాల్డెన్",
+   "కాంటన్ ఆప్ షాఫ్‌హాసెన్",
+   "కాంటన్ ఆఫ్ గ్లారస్",
+   "కాంటన్ ఆఫ్ జుగ్",
+   "కాంటన్ ఆఫ్ జ్యూరిక్",
+   "కాంటన్ ఆఫ్ న్యూచాటెల్",
+   "కాంటన్ ఆఫ్ ఫ్రైబోర్గ్",
+   "కాంటన్ ఆఫ్ బెర్న్",
+   "కాంటన్ ఆఫ్ లూసర్న్",
+   "కాంటన్ ఆఫ్ వాడ్",
+   "కాంటన్ ఆఫ్ వాలెయిస్",
+   "కాంటన్ ఆఫ్ ష్విజ్",
+   "కాంటన్ ఆఫ్ సెయింట్ గాలెన్",
+   "కాంటన్ ఆఫ్ సోలోథమ్",
+   "గ్రౌబుండెన్",
+   "జూరా",
+   "టిసినో",
+   "తుర్గావ్",
+   "నిడ్వాల్జెన్",
+   "బాసెల్-స్టాట్",
+   "బేసెల-లాండ్"
+  ],
+  "tg": [
+   "Тсюрих"
+  ],
+  "th": [
+   "รัฐกลารุส",
+   "รัฐชวีทซ์",
+   "รัฐชัฟเฮาเซิน",
+   "รัฐซังคท์กัลเลิน",
+   "รัฐซือริช",
+   "รัฐซูค",
+   "รัฐฌูว์รา",
+   "รัฐตีชีโน",
+   "รัฐทัวร์เกา",
+   "รัฐนิดวัลเดิน",
+   "รัฐบาเซิล-ชตัท",
+   "รัฐบาเซิล-ลันท์ชัฟท์",
+   "รัฐฟรีบูร์",
+   "รัฐลูเซิร์น",
+   "รัฐวาเล",
+   "รัฐอัพเพินท์เซ็ลอินเนอร์โรเดิน",
+   "รัฐอัพเพินท์เซ็ลเอาเซอร์โรเดิน",
+   "รัฐอาร์เกา",
+   "รัฐอูรี",
+   "รัฐอ็อพวัลเดิน",
+   "รัฐเกราบึนเดิน",
+   "รัฐเจนีวา",
+   "รัฐเนอชาแตล",
+   "รัฐแบร์น",
+   "รัฐโซโลทวร์น",
+   "รัฐโว"
+  ],
+  "tl": [
+   "Ticino"
+  ],
+  "tr": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Kent",
+   "Basel-Landschaft",
+   "Bern",
+   "Cenevre",
+   "Freiburg",
+   "Glarus",
+   "Graubünden",
+   "Jura",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug",
+   "Zürih"
+  ],
+  "tt": [
+   "Аргау кантоны",
+   "Берн кантоны",
+   "Во кантуны",
+   "Тичино кантоны",
+   "Цюрих кантоны"
+  ],
+  "uk": [
+   "Ааргау",
+   "Аппенцелль-Іннерроден",
+   "Аппенцелль-Ауссерроден",
+   "Базель-Ланд",
+   "Базель-Штадт",
+   "Берн",
+   "Вале",
+   "Во",
+   "Гларус",
+   "Граубюнден",
+   "Золотурн",
+   "Люцерн",
+   "Невшатель",
+   "Нідвальден",
+   "Обвальден",
+   "Санкт-Галлен",
+   "Тургау",
+   "Тічино",
+   "Урі",
+   "Фрібур",
+   "Цуг",
+   "Цюрих",
+   "Шаффгаузен",
+   "Швіц",
+   "Юра",
+   "кантон Женева"
+  ],
+  "ur": [
+   "آرگاؤ",
+   "اوبوالدن",
+   "اپینسیل انیررودن",
+   "اپینسیل اوسیررودن",
+   "بازل-شتادت",
+   "بازل-لاندشافت",
+   "تھورگاو",
+   "تیچینو",
+   "نیدوالدن",
+   "والے",
+   "وو",
+   "کینٹن اوری",
+   "کینٹن برن",
+   "کینٹن تسوگ",
+   "کینٹن جنیوا",
+   "کینٹن جورا",
+   "کینٹن زولوتورن",
+   "کینٹن زیورخ",
+   "کینٹن سانکت گالن",
+   "کینٹن شافہاوزن",
+   "کینٹن شویتس",
+   "کینٹن فریبور",
+   "کینٹن لوتسیرن",
+   "کینٹن نوشاتل",
+   "کینٹن گلاروس",
+   "گراوبوندن"
+  ],
+  "uz": [
+   "Glarus",
+   "Grisons"
+  ],
+  "vi": [
+   "Aargau",
+   "Appenzell Ausserrhoden",
+   "Appenzell Innerrhoden",
+   "Basel-Landschaft",
+   "Basel-Stadt",
+   "Bern",
+   "Fribourg",
+   "Genève",
+   "Glarus",
+   "Graubünden",
+   "Jura",
+   "Liên bang Zürich",
+   "Luzern",
+   "Neuchâtel",
+   "Nidwalden",
+   "Obwalden",
+   "Schaffhausen",
+   "Schwyz",
+   "Solothurn",
+   "St. Gallen",
+   "Thurgau",
+   "Ticino",
+   "Uri",
+   "Valais",
+   "Vaud",
+   "Zug"
+  ],
+  "zh": [
+   "上瓦尔登州",
+   "上瓦爾登州",
+   "下瓦尔登州",
+   "下瓦爾登州",
+   "乌里州",
+   "伯恩州",
+   "內阿彭策爾州",
+   "内阿彭策尔州",
+   "卢塞恩州",
+   "图尔高州",
+   "圖爾高州",
+   "圣加仑州",
+   "外阿彭策尔州",
+   "外阿彭策爾州",
+   "夫里堡",
+   "巴塞尔乡村州",
+   "巴塞尔城市州",
+   "巴塞爾城市州",
+   "巴塞爾鄉村州",
+   "弗里堡州",
+   "提契諾州",
+   "提契诺州",
+   "施維茨州",
+   "施维茨州",
+   "日內瓦州",
+   "日内瓦州",
+   "格劳宾登州",
+   "格勞賓登州",
+   "格拉魯斯州",
+   "楚格州",
+   "汝拉州",
+   "沃州",
+   "沙夫豪森州",
+   "烏里州",
+   "瓦莱州",
+   "瓦萊州",
+   "盧塞恩州",
+   "納沙泰爾州",
+   "索洛图恩州",
+   "索洛圖恩州",
+   "纳沙泰尔州",
+   "聖加侖州",
+   "苏黎世州",
+   "蘇黎世州",
+   "阿尔高州",
+   "阿爾高州"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten AG",
+   "Genève",
+   "Lausanne",
+   "Murten",
+   "Winterthur"
+  ],
+  "am": [
+   "ሎዛን",
+   "ባዝል",
+   "ቤርን",
+   "ዠኔቭ"
+  ],
+  "ar": [
+   "إيغل",
+   "بازل",
+   "برن",
+   "جنيف",
+   "جونا",
+   "زوغ",
+   "غلروس",
+   "فينترتور",
+   "كرانس مونتانا",
+   "لوزان",
+   "لوغانو",
+   "مورتين"
+  ],
+  "ay": [
+   "Winterthur"
+  ],
+  "az": [
+   "Bazel",
+   "Bern",
+   "Cenevrə",
+   "Eql",
+   "Lozanna",
+   "Vintertur",
+   "Zuq"
+  ],
+  "be": [
+   "Базель",
+   "Берн",
+   "Брэмгартэн",
+   "Вінтэртур",
+   "Жэнева",
+   "Лазана",
+   "Лугана",
+   "Цуг"
+  ],
+  "bg": [
+   "Базел",
+   "Берн",
+   "Винтертур",
+   "Егъл",
+   "Женева",
+   "Кранс-Монтана",
+   "Лозана",
+   "Лугано",
+   "Цуг"
+  ],
+  "bn": [
+   "উইন্টারহোর",
+   "জেনেভা",
+   "বাজেল",
+   "বের্ন",
+   "লোজান"
+  ],
+  "bo": [
+   "ཀྲེ་ནེ་ཝ།",
+   "པ་སེལ།",
+   "པེར་ནེ།",
+   "ལུ་ག་ནོ།"
+  ],
+  "bs": [
+   "Basel",
+   "Bern",
+   "Lausanne",
+   "Lugano",
+   "Ženeva"
+  ],
+  "ca": [
+   "Aigle",
+   "Basilea",
+   "Berna",
+   "Bremgarten",
+   "Crans-Montana",
+   "Ginebra",
+   "Glarus",
+   "Jona",
+   "Lausana",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "ckb": [
+   "بازل",
+   "بێرن",
+   "لۆزان",
+   "ژنێڤ"
+  ],
+  "cs": [
+   "Aigle",
+   "Basilej",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug",
+   "Ženeva"
+  ],
+  "cy": [
+   "Basel",
+   "Bern",
+   "Genefa",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "da": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Crans-Montana",
+   "Genève",
+   "Lausanne",
+   "Lugano",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "de": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Genf",
+   "Glarus",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "el": [
+   "Αιγκλ",
+   "Βέρνη",
+   "Βίντερτουρ",
+   "Βασιλεία",
+   "Γενεύη",
+   "Κρανς Μοντάνα",
+   "Λουγκάνο",
+   "Λωζάνη",
+   "Μούρτεν",
+   "Ούντερζεν",
+   "Τσουγκ"
+  ],
+  "en": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Geneva",
+   "Glarus",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "eo": [
+   "Aigle",
+   "Bazelo",
+   "Berno",
+   "Bremgarten AG",
+   "Crans-Montana",
+   "Laŭzano",
+   "Lugano",
+   "Morato",
+   "Unterseen",
+   "Vinterturo",
+   "Zugo",
+   "Ĝenevo"
+  ],
+  "es": [
+   "Aigle",
+   "Basilea",
+   "Berna",
+   "Bremgarten",
+   "Crans-Montana",
+   "Ginebra",
+   "Jona",
+   "Lausana",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "et": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Crans-Montana",
+   "Genf",
+   "Lausanne",
+   "Lugano",
+   "Winterthur",
+   "Zug"
+  ],
+  "eu": [
+   "Aigle",
+   "Basilea",
+   "Berna",
+   "Bremgarten",
+   "Crans-Montana",
+   "Geneva",
+   "Lausana",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "fa": [
+   "انترسئان",
+   "اگل، سوئیس",
+   "بازل",
+   "برامگرتان، سوئیس",
+   "برن",
+   "جونا",
+   "زوگ",
+   "لوزان",
+   "لوگنو",
+   "مورتان",
+   "ونترتور",
+   "ژنو"
+  ],
+  "fi": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Crans-Montana",
+   "Geneve",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Winterthur",
+   "Zug"
+  ],
+  "fj": [
+   "Jeneva",
+   "Losani"
+  ],
+  "fo": [
+   "Basel",
+   "Bern",
+   "Lausanne"
+  ],
+  "fr": [
+   "Aigle",
+   "Berne",
+   "Bremgarten",
+   "Bâle",
+   "Crans-Montana",
+   "Genève",
+   "Glaris",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Morat",
+   "Unterseen",
+   "Winterthour",
+   "Zoug"
+  ],
+  "ga": [
+   "Aigle",
+   "Basel",
+   "Beirn",
+   "Bremgarten",
+   "Crans-Montana",
+   "Glarus",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug",
+   "an Ghinéiv"
+  ],
+  "gl": [
+   "Basilea",
+   "Berna",
+   "Lausana",
+   "Lugano",
+   "Murten",
+   "Winterthur",
+   "Xenebra",
+   "Zug"
+  ],
+  "gn": [
+   "Ginebra"
+  ],
+  "gu": [
+   "જિનેવા",
+   "બર્ન",
+   "બેસેલ",
+   "લોઝાન",
+   "વિન્ટરથર"
+  ],
+  "ha": [
+   "Geneva"
+  ],
+  "he": [
+   "אגל",
+   "בזל",
+   "ברמגארטן",
+   "ברן",
+   "וינטרטור",
+   "ז'נבה",
+   "לוגאנו",
+   "לוזאן",
+   "מורטן",
+   "צוג",
+   "קראן-מונטנה"
+  ],
+  "hi": [
+   "उन्टर्ज़ेन",
+   "एग्ल",
+   "क्रांस-मोंटाना",
+   "ग्लारुस",
+   "जिनेवा",
+   "त्सूग",
+   "बर्न",
+   "बाज़ल",
+   "ब्रेमगार्टन",
+   "मुर्टन",
+   "योना",
+   "लुगानो",
+   "लोज़ान",
+   "विंटरटूर"
+  ],
+  "hr": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Lausanne",
+   "Lugano",
+   "Winterthur",
+   "Zug",
+   "Ženeva"
+  ],
+  "ht": [
+   "Bèn"
+  ],
+  "hu": [
+   "Aigle",
+   "Bern",
+   "Bremgarten",
+   "Bázel",
+   "Genf",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "hy": [
+   "Բազել",
+   "Բեռն",
+   "Բրեմգարթեն",
+   "Գլարուս",
+   "Էգլ",
+   "Ժնև",
+   "Լոզան",
+   "Լուգանո",
+   "Կրանս Մոնտանա",
+   "Մուրթեն",
+   "Ունտերզեն",
+   "Վինտերտուր",
+   "Ցուգ"
+  ],
+  "id": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Jenewa",
+   "Lausanne",
+   "Lugano",
+   "Winterthur",
+   "Zug"
+  ],
+  "is": [
+   "Basel",
+   "Bern",
+   "Genf",
+   "Lausanne",
+   "Lugano",
+   "Winterthur",
+   "Zug"
+  ],
+  "it": [
+   "Aigle",
+   "Basilea",
+   "Berna",
+   "Bremgarten",
+   "Crans-Montana",
+   "Ginevra",
+   "Glarona",
+   "Jona",
+   "Losanna",
+   "Lugano",
+   "Morat",
+   "Unterseen",
+   "Winterthur",
+   "Zugo"
+  ],
+  "ja": [
+   "ウンターゼーン",
+   "エーグル",
+   "クラン＝モンタナ",
+   "ジュネーヴ",
+   "ツーク",
+   "バーゼル",
+   "ブレムガルデン",
+   "ベルン",
+   "ムルテン",
+   "ヨーナ",
+   "ルガーノ",
+   "ローザンヌ",
+   "ヴィンタートゥール"
+  ],
+  "ka": [
+   "ბაზელი",
+   "ბერნი",
+   "ვინტერთური",
+   "ლოზანა",
+   "ლუგანო",
+   "ჟენევა"
+  ],
+  "kk": [
+   "Базель",
+   "Берн",
+   "Бремгартен",
+   "Винтертур",
+   "Женева",
+   "Йона",
+   "Лозанна",
+   "Лугано",
+   "Унтерзеен",
+   "Цуг"
+  ],
+  "kn": [
+   "ಜಿನಿವಾ",
+   "ಬರ್ನ್",
+   "ಬಾಸೆಲ್",
+   "ಲವ್ಸನ್ನೆ",
+   "ವಿಂಟರ್ಥುರ್"
+  ],
+  "ko": [
+   "로잔",
+   "루가노",
+   "무르텐",
+   "바젤",
+   "베른",
+   "브렘가르텐",
+   "빈터투어",
+   "에이글",
+   "운터젠",
+   "제네바",
+   "추크",
+   "크랑몬타나"
+  ],
+  "ku": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Jenev",
+   "Lozan",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "ky": [
+   "Берн",
+   "Женева",
+   "Лозанна шаары"
+  ],
+  "lb": [
+   "Basel",
+   "Bern",
+   "Crans-Montana",
+   "Genf",
+   "Lausanne",
+   "Lugano",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "lo": [
+   "ເຊີແນວ"
+  ],
+  "lt": [
+   "Bazelis",
+   "Bernas",
+   "Cugas",
+   "Eglis",
+   "Lozana",
+   "Luganas",
+   "Unterzėnas",
+   "Vintertūras",
+   "Ženeva"
+  ],
+  "lv": [
+   "Berne",
+   "Bāzele",
+   "Cūga",
+   "Eigle",
+   "Lozanna",
+   "Lugāno",
+   "Vintertūra",
+   "Ženēva"
+  ],
+  "mg": [
+   "Basel",
+   "Berna",
+   "Geneva",
+   "Lugano"
+  ],
+  "mi": [
+   "Bern",
+   "Himīwa"
+  ],
+  "mk": [
+   "Базел",
+   "Берн",
+   "Винтертур",
+   "Егл",
+   "Женева",
+   "Кран-Монтана",
+   "Лозана",
+   "Муртен",
+   "Цуг"
+  ],
+  "ml": [
+   "ജനീവ",
+   "ബേൺ",
+   "ലുഗാനോ"
+  ],
+  "mn": [
+   "Базель хот",
+   "Берн",
+   "Женев",
+   "Лозанн"
+  ],
+  "mr": [
+   "जिनिव्हा",
+   "बर्न",
+   "बासल",
+   "लुगानो",
+   "लोझान",
+   "विंटरथुर"
+  ],
+  "ms": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Geneva",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur"
+  ],
+  "mt": [
+   "Bażel",
+   "Bern",
+   "Lausanne",
+   "Ġinevra"
+  ],
+  "my": [
+   "ဂျနီဗာမြို့"
+  ],
+  "nb": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Genève",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "ne": [
+   "जेनेभा",
+   "बर्न",
+   "बेसेल",
+   "लाउसान्ने",
+   "लुगानो"
+  ],
+  "nl": [
+   "Aigle",
+   "Bazel",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Genève",
+   "Glarus",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "pa": [
+   "ਜਿਨੇਵਾ",
+   "ਬਰਨ"
+  ],
+  "pl": [
+   "Aigle",
+   "Bazylea",
+   "Berno",
+   "Bremgarten",
+   "Crans-Montana",
+   "Genewa",
+   "Lozanna",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "ps": [
+   "بازل شتادت",
+   "برن",
+   "ژینو"
+  ],
+  "pt": [
+   "Aigle",
+   "Basileia",
+   "Berna",
+   "Bremgarten",
+   "Crans-Montana",
+   "Genebra",
+   "Jona",
+   "Lausana",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "qu": [
+   "Basel",
+   "Bern",
+   "Genève",
+   "Lausanne",
+   "Winterthur"
+  ],
+  "rn": [
+   "Bern"
+  ],
+  "ro": [
+   "Aigle, Elveția",
+   "Basel",
+   "Berna",
+   "Geneva",
+   "Lausanne",
+   "Lugano",
+   "Winterthur",
+   "Zug"
+  ],
+  "ru": [
+   "Базель",
+   "Берн",
+   "Бремгартен",
+   "Винтертур",
+   "Гларус",
+   "Женева",
+   "Йона",
+   "Кран-Монтана",
+   "Лозанна",
+   "Лугано",
+   "Муртен",
+   "Унтерзен",
+   "Цуг",
+   "Эгль"
+  ],
+  "sd": [
+   "برن",
+   "جنيوا"
+  ],
+  "si": [
+   "ජිනීවා",
+   "බර්න්",
+   "බැසෙල්",
+   "ලොසාන්",
+   "වින්ටර්තර්"
+  ],
+  "sk": [
+   "Bazilej",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Lausanne",
+   "Lugano",
+   "Unterseen",
+   "Winterthur",
+   "Zug",
+   "Ženeva"
+  ],
+  "sl": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Crans-Montana",
+   "Glarus",
+   "Lozana",
+   "Lugano",
+   "Murten",
+   "Winterthur",
+   "Zug",
+   "Ženeva"
+  ],
+  "sn": [
+   "Bern"
+  ],
+  "so": [
+   "Jineefa"
+  ],
+  "sq": [
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Gjeneva",
+   "Lozana",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "sr": [
+   "Базел",
+   "Берн",
+   "Винтертур",
+   "Женева",
+   "Лозана",
+   "Лугано",
+   "Муртен/Морат",
+   "Цуг"
+  ],
+  "sv": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Crans-Montana",
+   "Genève",
+   "Glarus",
+   "Jona",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "sw": [
+   "Basel",
+   "Bern",
+   "Geneva",
+   "Lausanne",
+   "Lugano",
+   "Winterthur"
+  ],
+  "ta": [
+   "ஜெனீவா",
+   "பேசெல்",
+   "பேர்ன்",
+   "லோசான்",
+   "வின்டெர்த்தூர்"
+  ],
+  "te": [
+   "జెనీవా",
+   "బాసెల్",
+   "బెర్న్",
+   "లవ్ సాన్",
+   "వింటెర్థూర్"
+  ],
+  "tg": [
+   "Базел",
+   "Берн",
+   "Винтертур",
+   "Женева",
+   "Лозанна"
+  ],
+  "th": [
+   "ซูค",
+   "บาเซิล",
+   "ลูกาโน",
+   "วินเทอร์ทูร์",
+   "เจนีวา",
+   "แบร์น",
+   "โลซาน"
+  ],
+  "ti": [
+   "ጀኔቫ"
+  ],
+  "tk": [
+   "Bern",
+   "Ženewa"
+  ],
+  "tl": [
+   "Basel",
+   "Bern",
+   "Geneva"
+  ],
+  "to": [
+   "Lausane",
+   "Paseli",
+   "Pēni",
+   "Siniva"
+  ],
+  "tr": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Cenevre",
+   "Crans-Montana",
+   "Glarus",
+   "Jona",
+   "Lozan",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "tt": [
+   "Базел",
+   "Берн",
+   "Винтертур",
+   "Женева",
+   "Лозанна",
+   "Лугано"
+  ],
+  "ug": [
+   "Jenwe",
+   "بېرن"
+  ],
+  "uk": [
+   "Базель",
+   "Берн",
+   "Бремгартен",
+   "Вінтертур",
+   "Егль",
+   "Женева",
+   "Йона",
+   "Кран-Монтана",
+   "Лозанна",
+   "Лугано",
+   "Муртен",
+   "Унтерзеен",
+   "Цуг"
+  ],
+  "ur": [
+   "ایگل",
+   "بازیل",
+   "برن",
+   "بریم گارٹن، آرگاؤ",
+   "تسوگ",
+   "جنیوا",
+   "لوزان",
+   "لوگانو",
+   "وینتیرتحور",
+   "کرانز-مونٹانا"
+  ],
+  "uz": [
+   "Bazel",
+   "Bern",
+   "Bremgarten",
+   "Jeneva",
+   "Jona",
+   "Lozanna",
+   "Lugano",
+   "Winterthur"
+  ],
+  "vi": [
+   "Aigle",
+   "Basel",
+   "Bern",
+   "Bremgarten",
+   "Genève",
+   "Lausanne",
+   "Lugano",
+   "Murten",
+   "Unterseen",
+   "Winterthur",
+   "Zug"
+  ],
+  "xh": [
+   "EGeneva"
+  ],
+  "yo": [
+   "Berne",
+   "Geneva",
+   "Lausanne"
+  ],
+  "zh": [
+   "下森",
+   "伯尔尼",
+   "伯恩",
+   "克朗-蒙大拿",
+   "卢加诺",
+   "埃格勒",
+   "巴塞尔",
+   "巴塞爾",
+   "布雷姆加滕",
+   "日內瓦",
+   "日内瓦",
+   "楚格",
+   "洛桑",
+   "温特图尔",
+   "溫特圖爾",
+   "盧加諾",
+   "穆尔滕",
+   "穆爾滕"
+  ],
+  "zu": [
+   "i-Bern"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني السويسري",
+   "الجمعية الاتحادية",
+   "المجلس الاتحادي السويسري",
+   "محكمة سويسرا العليا الاتحادية"
+  ],
+  "az": [
+   "İsveçrə Federal Şurası",
+   "İsveçrə Milli Bankı"
+  ],
+  "be": [
+   "Федэральны Сход Швейцарыі",
+   "Федэральны савет Швейцарыі"
+  ],
+  "bn": [
+   "সুইস ন্যাশনাল ব্যাংক"
+  ],
+  "ca": [
+   "Assemblea Federal de Suïssa",
+   "Banc Nacional Suïs",
+   "Consell Federal de Suïssa",
+   "Tribunal Suprem Federal de Suïssa"
+  ],
+  "ckb": [
+   "ئەنجومەنی فیدراڵی"
+  ],
+  "cs": [
+   "Spolková rada Švýcarska",
+   "Švýcarská národní banka",
+   "švýcarské Federální shromáždění"
+  ],
+  "cy": [
+   "Cynulliad Ffederal y Swistir",
+   "Y Cyngor Ffederal"
+  ],
+  "da": [
+   "Bundesgericht",
+   "Forbundsforsamlingen",
+   "Forbundsrådet"
+  ],
+  "de": [
+   "Bundesgericht",
+   "Bundesversammlung",
+   "Schweizerische Nationalbank",
+   "Schweizerischer Bundesrat"
+  ],
+  "el": [
+   "Ομοσπονδιακό Συμβούλιο"
+  ],
+  "en": [
+   "Federal Assembly of Switzerland",
+   "Federal Supreme Court of Switzerland",
+   "Swiss Federal Council",
+   "Swiss National Bank"
+  ],
+  "eo": [
+   "Federacia Asembleo",
+   "Federacia Konsilio",
+   "Federacia Tribunalo de Svislando",
+   "Svisa nacia banko"
+  ],
+  "es": [
+   "Asamblea Federal",
+   "Banco Nacional Suizo",
+   "Consejo Federal de Suiza",
+   "Tribunal Supremo Federal de Suiza"
+  ],
+  "et": [
+   "Liidukogu (Šveits)",
+   "Šveitsi Liidunõukogu"
+  ],
+  "eu": [
+   "Suitzako Biltzar Federala"
+  ],
+  "fa": [
+   "بانک ملی سوئیس",
+   "شورای فدرال",
+   "مجلس فدرال سوئیس"
+  ],
+  "fi": [
+   "Sveitsin keskuspankki",
+   "Sveitsin liittokokous",
+   "Sveitsin liittoneuvosto"
+  ],
+  "fr": [
+   "Assemblée fédérale suisse",
+   "Banque nationale suisse",
+   "Conseil fédéral",
+   "Tribunal fédéral"
+  ],
+  "ga": [
+   "Ard-Chúirt Fheidearálach na hEilvéise",
+   "Comhairle Feidearálach na hEilvéise",
+   "Swiss National Bank"
+  ],
+  "gl": [
+   "Asemblea Federal de Suíza",
+   "Banco Nacional Suízo",
+   "Consello Federal suízo"
+  ],
+  "he": [
+   "בית המשפט העליון של שוויץ",
+   "האספה הפדרלית של שווייץ",
+   "הבנק הלאומי השווייצרי",
+   "המועצה הפדרלית של שווייץ"
+  ],
+  "hr": [
+   "Savezna skupština Švicarske",
+   "Savezno vijeće Švicarske"
+  ],
+  "hu": [
+   "Szövetségi Tanács"
+  ],
+  "hy": [
+   "Շվեյցարիայի ազգային բանկ",
+   "Շվեյցարիայի դաշնային գերագույն դատարան",
+   "Շվեյցարիայի դաշնային ժողով",
+   "Շվեյցարիայի դաշնային խորհուրդ"
+  ],
+  "id": [
+   "Bank Nasional Swiss",
+   "Dewan Federal Swiss",
+   "Mahkamah Agung Federal Swiss",
+   "Majelis Federal Swiss"
+  ],
+  "it": [
+   "Assemblea federale",
+   "Banca Nazionale Svizzera",
+   "Consiglio federale svizzero",
+   "Tribunale federale svizzero"
+  ],
+  "ja": [
+   "スイス国立銀行",
+   "連邦参事会",
+   "連邦裁判所 (スイス)",
+   "連邦議会"
+  ],
+  "ka": [
+   "შვეიცარიის ეროვნული ბანკი",
+   "შვეიცარიის ფედერალური საბჭო"
+  ],
+  "kk": [
+   "Федерация кеңесі",
+   "Швейцария Ұлттық банкі"
+  ],
+  "ko": [
+   "스위스 국립은행",
+   "스위스 연방의회",
+   "스위스 연방평의회"
+  ],
+  "lb": [
+   "Eedgenëssesche Bundesrot",
+   "Nationalbank vun der Schwäiz"
+  ],
+  "lt": [
+   "Šveicarijos Federalinė Taryba"
+  ],
+  "ms": [
+   "Bank Negara Swiss",
+   "Majlis Persekutuan Switzerland"
+  ],
+  "mt": [
+   "Assemblea Federali (l-Isvizzera)"
+  ],
+  "nb": [
+   "Den sveitsiske nasjonalbanken",
+   "Forbundsrådet",
+   "Sveits' parlament",
+   "Sveits’ høyesterett"
+  ],
+  "nl": [
+   "Bondsraad",
+   "Bondsvergadering",
+   "Federal Supreme Court of Switzerland",
+   "Zwitserse Nationale Bank"
+  ],
+  "pa": [
+   "ਸਵਿਟਜ਼ਰਲੈਂਡ ਦੀ ਸੰਘੀ ਅਸੈਂਬਲੀ"
+  ],
+  "pl": [
+   "Szwajcarska Rada Związkowa",
+   "Szwajcarski Bank Narodowy",
+   "Zgromadzenie Federalne"
+  ],
+  "pt": [
+   "Assembleia Federal",
+   "Banco Nacional Suíço",
+   "Conselho Federal",
+   "Supremo Tribunal Federal da Suíça"
+  ],
+  "ro": [
+   "Adunarea Federală a Elveției",
+   "Banca Națională a Elveției",
+   "Consiliul Federal Elvețian",
+   "Curtea Supremă Federală a Elveției"
+  ],
+  "ru": [
+   "Национальный банк Швейцарии",
+   "Федеральное собрание Швейцарии",
+   "Федеральный совет Швейцарии",
+   "Федеральный суд Швейцарии"
+  ],
+  "sk": [
+   "Švajčiarska národná banka"
+  ],
+  "sl": [
+   "Zvezna skupščina Švice",
+   "Švicarska nacionalna banka",
+   "Švicarski zvezni svet"
+  ],
+  "sq": [
+   "Banka Kombëtare e Zvicrës",
+   "Qeveria e Zvicrës"
+  ],
+  "sr": [
+   "Савезни скуп Швајцарске",
+   "Швајцарска национална банка",
+   "Швајцарско савезно веће"
+  ],
+  "sv": [
+   "Förbundsförsamlingen",
+   "förbundsrådet"
+  ],
+  "th": [
+   "ธนาคารแห่งชาติสวิส",
+   "รัฐสภาสวิตเซอร์แลนด์"
+  ],
+  "tr": [
+   "Federal hükûmet",
+   "İsviçre Federal Meclisi",
+   "İsviçre Federal Yüksek Mahkemesi",
+   "İsviçre Ulusal Bankası"
+  ],
+  "tt": [
+   "Швейцария милли банкы",
+   "Швейцария федераль советы",
+   "Швейцария федераль югары мәхкәмәсе",
+   "Швейцария федераль җыелышы"
+  ],
+  "uk": [
+   "Національний банк Швейцарії",
+   "Федеральна рада Швейцарії",
+   "Федеральний суд Швейцарії",
+   "Федеральні збори Швейцарії"
+  ],
+  "uz": [
+   "Shveysariya Milliy banki"
+  ],
+  "vi": [
+   "Hội đồng Liên bang (Thụy Sĩ)",
+   "Ngân hàng Trung ương Thụy Sĩ",
+   "Quốc hội Liên bang (Thụy Sĩ)"
+  ],
+  "zh": [
+   "瑞士国家银行",
+   "瑞士联邦议会",
+   "瑞士聯邦委員會",
+   "瑞士聯邦最高法院",
+   "瑞士聯邦議會"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "المجلس الاتحادي السويسري"
+  ],
+  "az": [
+   "İsveçrə Federal Şurası"
+  ],
+  "be": [
+   "Федэральны савет Швейцарыі"
+  ],
+  "ca": [
+   "Consell Federal de Suïssa"
+  ],
+  "ckb": [
+   "ئەنجومەنی فیدراڵی"
+  ],
+  "cs": [
+   "Spolková rada Švýcarska"
+  ],
+  "cy": [
+   "Y Cyngor Ffederal"
+  ],
+  "da": [
+   "Forbundsrådet"
+  ],
+  "de": [
+   "Schweizerischer Bundesrat"
+  ],
+  "el": [
+   "Ομοσπονδιακό Συμβούλιο"
+  ],
+  "en": [
+   "Swiss Federal Council"
+  ],
+  "eo": [
+   "Federacia Konsilio"
+  ],
+  "es": [
+   "Consejo Federal de Suiza"
+  ],
+  "et": [
+   "Šveitsi Liidunõukogu"
+  ],
+  "fa": [
+   "شورای فدرال"
+  ],
+  "fi": [
+   "Sveitsin liittoneuvosto"
+  ],
+  "fr": [
+   "Conseil fédéral"
+  ],
+  "ga": [
+   "Comhairle Feidearálach na hEilvéise"
+  ],
+  "gl": [
+   "Consello Federal suízo"
+  ],
+  "he": [
+   "המועצה הפדרלית של שווייץ"
+  ],
+  "hr": [
+   "Savezno vijeće Švicarske"
+  ],
+  "hu": [
+   "Szövetségi Tanács"
+  ],
+  "hy": [
+   "Շվեյցարիայի դաշնային խորհուրդ"
+  ],
+  "id": [
+   "Dewan Federal Swiss"
+  ],
+  "it": [
+   "Consiglio federale svizzero"
+  ],
+  "ja": [
+   "連邦参事会"
+  ],
+  "ka": [
+   "შვეიცარიის ფედერალური საბჭო"
+  ],
+  "kk": [
+   "Федерация кеңесі"
+  ],
+  "ko": [
+   "스위스 연방평의회"
+  ],
+  "lb": [
+   "Eedgenëssesche Bundesrot"
+  ],
+  "lt": [
+   "Šveicarijos Federalinė Taryba"
+  ],
+  "ms": [
+   "Majlis Persekutuan Switzerland"
+  ],
+  "nb": [
+   "Forbundsrådet"
+  ],
+  "nl": [
+   "Bondsraad"
+  ],
+  "pl": [
+   "Szwajcarska Rada Związkowa"
+  ],
+  "pt": [
+   "Conselho Federal"
+  ],
+  "ro": [
+   "Consiliul Federal Elvețian"
+  ],
+  "ru": [
+   "Федеральный совет Швейцарии"
+  ],
+  "sl": [
+   "Švicarski zvezni svet"
+  ],
+  "sq": [
+   "Qeveria e Zvicrës"
+  ],
+  "sr": [
+   "Швајцарско савезно веће"
+  ],
+  "sv": [
+   "förbundsrådet"
+  ],
+  "tr": [
+   "Federal hükûmet"
+  ],
+  "tt": [
+   "Швейцария федераль советы"
+  ],
+  "uk": [
+   "Федеральна рада Швейцарії"
+  ],
+  "vi": [
+   "Hội đồng Liên bang (Thụy Sĩ)"
+  ],
+  "zh": [
+   "瑞士聯邦委員會"
+  ]
+ }
+}

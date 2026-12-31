@@ -1,0 +1,3937 @@
+{
+ "code": "MY",
+ "fiche": "Q833",
+ "nom": {
+  "af": [
+   "Maleisië"
+  ],
+  "am": [
+   "ማሌዢያ"
+  ],
+  "ar": [
+   "ماليزيا"
+  ],
+  "ay": [
+   "Malasya"
+  ],
+  "az": [
+   "Malayziya"
+  ],
+  "be": [
+   "Малайзія"
+  ],
+  "bg": [
+   "Малайзия"
+  ],
+  "bn": [
+   "মালয়েশিয়া"
+  ],
+  "bo": [
+   "མ་ལ་ཤི་ཡ།"
+  ],
+  "bs": [
+   "Malezija"
+  ],
+  "ca": [
+   "Malàisia"
+  ],
+  "ckb": [
+   "مالیزیا"
+  ],
+  "cs": [
+   "Malajsie"
+  ],
+  "cy": [
+   "Maleisia"
+  ],
+  "da": [
+   "Malaysia"
+  ],
+  "de": [
+   "Malaysia"
+  ],
+  "dv": [
+   "މެލޭޝިޔާ"
+  ],
+  "dz": [
+   "མ་ལེ་ཤི་ཡ་"
+  ],
+  "el": [
+   "Μαλαισία"
+  ],
+  "en": [
+   "Malaysia"
+  ],
+  "eo": [
+   "Malajzio"
+  ],
+  "es": [
+   "Malasia"
+  ],
+  "et": [
+   "Malaisia"
+  ],
+  "eu": [
+   "Malaysia"
+  ],
+  "fa": [
+   "مالزی"
+  ],
+  "fi": [
+   "Malesia"
+  ],
+  "fj": [
+   "Malesia"
+  ],
+  "fo": [
+   "Maleisia"
+  ],
+  "fr": [
+   "Malaisie"
+  ],
+  "ga": [
+   "an Mhalaeisia"
+  ],
+  "gl": [
+   "Malaisia"
+  ],
+  "gn": [
+   "Malásia"
+  ],
+  "gu": [
+   "મલેશિયા"
+  ],
+  "ha": [
+   "Maleziya"
+  ],
+  "he": [
+   "מלזיה"
+  ],
+  "hi": [
+   "मलेशिया"
+  ],
+  "hr": [
+   "Malezija"
+  ],
+  "ht": [
+   "Malezi"
+  ],
+  "hu": [
+   "Malajzia"
+  ],
+  "hy": [
+   "Մալայզիա"
+  ],
+  "id": [
+   "Malaysia"
+  ],
+  "ig": [
+   "Malaysia"
+  ],
+  "is": [
+   "Malasía"
+  ],
+  "it": [
+   "Malaysia"
+  ],
+  "ja": [
+   "マレーシア"
+  ],
+  "ka": [
+   "მალაიზია"
+  ],
+  "kk": [
+   "Малайзия"
+  ],
+  "km": [
+   "ម៉ាឡេស៊ី"
+  ],
+  "kn": [
+   "ಮಲೇಶಿಯ"
+  ],
+  "ko": [
+   "말레이시아"
+  ],
+  "ku": [
+   "Malezya"
+  ],
+  "ky": [
+   "Малайзия"
+  ],
+  "lb": [
+   "Malaysia"
+  ],
+  "lo": [
+   "ປະເທດມາເລເຊຍ"
+  ],
+  "lt": [
+   "Malaizija"
+  ],
+  "lv": [
+   "Malaizija"
+  ],
+  "mg": [
+   "Malezia"
+  ],
+  "mi": [
+   "Marēhia"
+  ],
+  "mk": [
+   "Малезија"
+  ],
+  "ml": [
+   "മലേഷ്യ"
+  ],
+  "mn": [
+   "Малайз"
+  ],
+  "mr": [
+   "मलेशिया"
+  ],
+  "ms": [
+   "Malaysia"
+  ],
+  "mt": [
+   "Malasja"
+  ],
+  "my": [
+   "မလေးရှားနိုင်ငံ"
+  ],
+  "nb": [
+   "Malaysia"
+  ],
+  "ne": [
+   "मलेसिया"
+  ],
+  "nl": [
+   "Maleisië"
+  ],
+  "no": [
+   "Malaysia"
+  ],
+  "om": [
+   "Maleeshiyaa"
+  ],
+  "pa": [
+   "ਮਲੇਸ਼ੀਆ"
+  ],
+  "pl": [
+   "Malezja"
+  ],
+  "ps": [
+   "مالېزيا"
+  ],
+  "pt": [
+   "Malásia"
+  ],
+  "qu": [
+   "Malasya"
+  ],
+  "ro": [
+   "Malaezia"
+  ],
+  "ru": [
+   "Малайзия"
+  ],
+  "rw": [
+   "Malesiya"
+  ],
+  "sd": [
+   "ملائيشيا"
+  ],
+  "si": [
+   "මලයාසියාව"
+  ],
+  "sk": [
+   "Malajzia"
+  ],
+  "sl": [
+   "Malezija"
+  ],
+  "sm": [
+   "Malesia"
+  ],
+  "sn": [
+   "Malaysia"
+  ],
+  "so": [
+   "Malaysiya"
+  ],
+  "sq": [
+   "Malajzia"
+  ],
+  "sr": [
+   "Малезија"
+  ],
+  "sv": [
+   "Malaysia"
+  ],
+  "sw": [
+   "Malaysia"
+  ],
+  "ta": [
+   "மலேசியா"
+  ],
+  "te": [
+   "మలేషియా"
+  ],
+  "tg": [
+   "Малайзия"
+  ],
+  "th": [
+   "ประเทศมาเลเซีย"
+  ],
+  "tk": [
+   "Malaýziýa"
+  ],
+  "tl": [
+   "Malaysia"
+  ],
+  "to": [
+   "Malēsia"
+  ],
+  "tr": [
+   "Malezya"
+  ],
+  "tt": [
+   "Малайзия"
+  ],
+  "ug": [
+   "مالايسىيا"
+  ],
+  "uk": [
+   "Малайзія"
+  ],
+  "ur": [
+   "ملائیشیا"
+  ],
+  "uz": [
+   "Malayziya"
+  ],
+  "vi": [
+   "Malaysia"
+  ],
+  "yo": [
+   "Malaysia"
+  ],
+  "zh": [
+   "馬來西亞",
+   "马来西亚"
+  ],
+  "zu": [
+   "IMalaysia"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "🇲🇾"
+  ],
+  "az": [
+   "malayziya"
+  ],
+  "de": [
+   "Malaysien"
+  ],
+  "en": [
+   "Federation of Malaysia",
+   "Malaysia Federation"
+  ],
+  "eo": [
+   "Federacio Malajzio",
+   "Malajzia Federacio",
+   "🇲🇾"
+  ],
+  "fr": [
+   "Fédération de Malaisie",
+   "Fédération malaise"
+  ],
+  "ga": [
+   "An Mhalaeisia"
+  ],
+  "id": [
+   "Federasi Malaysia"
+  ],
+  "it": [
+   "Malaisia",
+   "Malesia"
+  ],
+  "km": [
+   "ប្រទេសម៉ាឡេស៊ី",
+   "សហព័ន្ធម៉ាឡេស៊ី"
+  ],
+  "kn": [
+   "ಮಲೇಸಿಯಾ"
+  ],
+  "mi": [
+   "Mareia",
+   "Mareihia"
+  ],
+  "ms": [
+   "Negara Seberang Tambak",
+   "Persekutuan Malaysia"
+  ],
+  "mt": [
+   "Malażja"
+  ],
+  "nl": [
+   "Maleisie"
+  ],
+  "ro": [
+   "Malaysia"
+  ],
+  "ru": [
+   "Федерация Малайзия"
+  ],
+  "sl": [
+   "Federacija Malezija",
+   "🇲🇾"
+  ],
+  "th": [
+   "มาเลเซีย",
+   "สหพันธรัฐมาเลเซีย"
+  ],
+  "tl": [
+   "Malasia"
+  ],
+  "tr": [
+   "Malezya Federasyonu"
+  ],
+  "vi": [
+   "Mã Lai"
+  ],
+  "zh": [
+   "大馬",
+   "大马",
+   "馬國",
+   "马国",
+   "马来西亚",
+   "马来西亚联邦"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "ماليزي",
+   "ماليزية",
+   "ماليزيون"
+  ],
+  "bn": [
+   "মালয়েশীয়"
+  ],
+  "ca": [
+   "malaisi",
+   "malàisia"
+  ],
+  "da": [
+   "malaysier"
+  ],
+  "en": [
+   "Malaysian"
+  ],
+  "eo": [
+   "Malajziano"
+  ],
+  "es": [
+   "malaya",
+   "malayo"
+  ],
+  "fr": [
+   "Malais",
+   "Malaise",
+   "Malaisien",
+   "Malaisienne",
+   "malaisien",
+   "malaisienne",
+   "malaisiennes",
+   "malaisiens"
+  ],
+  "ga": [
+   "Malaeisiach"
+  ],
+  "he": [
+   "מלזי",
+   "מלזית"
+  ],
+  "hu": [
+   "maláj"
+  ],
+  "it": [
+   "malaysiana",
+   "malaysiane",
+   "malaysiani",
+   "malaysiano"
+  ],
+  "ms": [
+   "orang Malaysia"
+  ],
+  "pl": [
+   "Malezyjczyk",
+   "Malezyjka"
+  ],
+  "pt": [
+   "malásio"
+  ],
+  "ro": [
+   "malaysian",
+   "malaysiană",
+   "malaysieni"
+  ],
+  "ru": [
+   "малайзиец",
+   "малайзийка",
+   "малайзийцы"
+  ],
+  "sl": [
+   "Malezijec",
+   "Malezijka"
+  ],
+  "ta": [
+   "மலேசியர்"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Kuala Lumpur"
+  ],
+  "am": [
+   "ኩዋላ ሉምፑር"
+  ],
+  "ar": [
+   "كوالالمبور"
+  ],
+  "az": [
+   "Kuala Lumpur"
+  ],
+  "be": [
+   "Куала-Лумпур"
+  ],
+  "bg": [
+   "Куала Лумпур"
+  ],
+  "bn": [
+   "কুয়ালালামপুর"
+  ],
+  "bo": [
+   "ཁལ་ལུང་ཕུ།"
+  ],
+  "bs": [
+   "Kuala Lumpur"
+  ],
+  "ca": [
+   "Kuala Lumpur"
+  ],
+  "ckb": [
+   "کوالالومپور"
+  ],
+  "cs": [
+   "Kuala Lumpur"
+  ],
+  "cy": [
+   "Kuala Lumpur"
+  ],
+  "da": [
+   "Kuala Lumpur"
+  ],
+  "de": [
+   "Kuala Lumpur"
+  ],
+  "el": [
+   "Κουάλα Λουμπούρ"
+  ],
+  "en": [
+   "Kuala Lumpur"
+  ],
+  "eo": [
+   "Kuala-Lumpuro"
+  ],
+  "es": [
+   "Kuala Lumpur"
+  ],
+  "et": [
+   "Kuala Lumpur"
+  ],
+  "eu": [
+   "Kuala Lumpur"
+  ],
+  "fa": [
+   "کوالالامپور"
+  ],
+  "fi": [
+   "Kuala Lumpur"
+  ],
+  "fr": [
+   "Kuala Lumpur"
+  ],
+  "ga": [
+   "Kuala Lumpur"
+  ],
+  "gl": [
+   "Kuala Lumpur"
+  ],
+  "gn": [
+   "Kuala Lumpur"
+  ],
+  "gu": [
+   "કુઆલા લંપુર"
+  ],
+  "ha": [
+   "Kuala Lumpur"
+  ],
+  "he": [
+   "קואלה לומפור"
+  ],
+  "hi": [
+   "कुआलालम्पुर"
+  ],
+  "hr": [
+   "Kuala Lumpur"
+  ],
+  "ht": [
+   "Kouala Loumpou"
+  ],
+  "hu": [
+   "Kuala Lumpur"
+  ],
+  "hy": [
+   "Կուալա Լումպուր"
+  ],
+  "id": [
+   "Kuala Lumpur"
+  ],
+  "is": [
+   "Kúala Lúmpúr"
+  ],
+  "it": [
+   "Kuala Lumpur"
+  ],
+  "ja": [
+   "クアラルンプール"
+  ],
+  "ka": [
+   "კუალა-ლუმპური"
+  ],
+  "kk": [
+   "Куала Лумпур"
+  ],
+  "km": [
+   "គូឡាឡាំពួ"
+  ],
+  "kn": [
+   "ಕೌಲಾಲಂಪುರ್"
+  ],
+  "ko": [
+   "쿠알라룸푸르"
+  ],
+  "ku": [
+   "Kuala Lumpur"
+  ],
+  "ky": [
+   "Куала-Лумпур"
+  ],
+  "lb": [
+   "Kuala Lumpur"
+  ],
+  "lo": [
+   "ກົວລະລຸມປູ"
+  ],
+  "lt": [
+   "Kvala Lumpūras"
+  ],
+  "lv": [
+   "Kualalumpura"
+  ],
+  "mg": [
+   "Kuala Lumpur"
+  ],
+  "mi": [
+   "Kuara Rūpa"
+  ],
+  "mk": [
+   "Куала Лумпур"
+  ],
+  "ml": [
+   "കോലാലമ്പൂർ"
+  ],
+  "mn": [
+   "Куала Лумпур"
+  ],
+  "mr": [
+   "क्वालालंपूर"
+  ],
+  "ms": [
+   "Kuala Lumpur"
+  ],
+  "mt": [
+   "Kuala Lumpur"
+  ],
+  "my": [
+   "ကွာလာလမ်ပူမြို့"
+  ],
+  "nb": [
+   "Kuala Lumpur"
+  ],
+  "ne": [
+   "क्वालालम्पुर"
+  ],
+  "nl": [
+   "Kuala Lumpur"
+  ],
+  "pa": [
+   "ਕੁਆਲਾ ਲਮਪੁਰ"
+  ],
+  "pl": [
+   "Kuala Lumpur"
+  ],
+  "ps": [
+   "کوالالامپور"
+  ],
+  "pt": [
+   "Kuala Lumpur"
+  ],
+  "qu": [
+   "Kuala Lumpur"
+  ],
+  "ro": [
+   "Kuala Lumpur"
+  ],
+  "ru": [
+   "Куала-Лумпур"
+  ],
+  "sd": [
+   "ڪوالالمپور"
+  ],
+  "si": [
+   "ක්වාලාලම්පූර්"
+  ],
+  "sk": [
+   "Kuala Lumpur"
+  ],
+  "sl": [
+   "Kuala Lumpur"
+  ],
+  "sn": [
+   "Kuala Lumpur"
+  ],
+  "so": [
+   "Kuwala Lumbuur"
+  ],
+  "sq": [
+   "Kuala Lumpur"
+  ],
+  "sr": [
+   "Куала Лумпур"
+  ],
+  "sv": [
+   "Kuala Lumpur"
+  ],
+  "sw": [
+   "Kuala Lumpur"
+  ],
+  "ta": [
+   "கோலாலம்பூர்"
+  ],
+  "te": [
+   "క్వాలాలంపూర్"
+  ],
+  "tg": [
+   "Куала-Лумпур"
+  ],
+  "th": [
+   "กัวลาลัมเปอร์"
+  ],
+  "tk": [
+   "Kuala Lumpur"
+  ],
+  "tl": [
+   "Kuala Lumpur"
+  ],
+  "to": [
+   "Kuala Lumapua"
+  ],
+  "tr": [
+   "Kuala Lumpur"
+  ],
+  "tt": [
+   "Kuala-Lumpur"
+  ],
+  "ug": [
+   "كۇئالالۇمپۇر"
+  ],
+  "uk": [
+   "Куала-Лумпур"
+  ],
+  "ur": [
+   "کوالا لمپور"
+  ],
+  "uz": [
+   "Kuala Lumpur"
+  ],
+  "vi": [
+   "Kuala Lumpur"
+  ],
+  "yo": [
+   "Kuala Lumpur"
+  ],
+  "zh": [
+   "吉隆坡"
+  ],
+  "zu": [
+   "i-Kuala Lumpur"
+  ]
+ },
+ "region": {
+  "af": [
+   "Kuala Lumpur",
+   "Malakka",
+   "Putrajaya",
+   "Selangor"
+  ],
+  "am": [
+   "ሴላንጎር",
+   "ኩዋላ ሉምፑር"
+  ],
+  "ar": [
+   "برليس",
+   "بوتراجاي",
+   "بينانق",
+   "ترغكانو",
+   "جوهر",
+   "سراوق",
+   "سلاغور",
+   "صباح",
+   "فهغ",
+   "فيرق",
+   "قدح",
+   "كلنتن",
+   "كوالالمبور",
+   "لابوان",
+   "ملقا",
+   "نكري سمبيلن"
+  ],
+  "az": [
+   "Cohor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Neqeri Sembilan",
+   "Pahanq",
+   "Perak",
+   "Perlis",
+   "Pinanq",
+   "Putracaya",
+   "Sabah",
+   "Saravak",
+   "Selanqor",
+   "Trenqanu"
+  ],
+  "be": [
+   "Джахор",
+   "Кедах",
+   "Келантан",
+   "Куала-Лумпур",
+   "Лабуан",
+   "Малака",
+   "Негеры-Сембілан",
+   "Паханг",
+   "Перак",
+   "Перліс",
+   "Путраджая",
+   "Пінанг",
+   "Сабах",
+   "Саравак",
+   "Селангор",
+   "Трэнгану"
+  ],
+  "bg": [
+   "Джохор",
+   "Кедах",
+   "Келантан",
+   "Куала Лумпур",
+   "Лабуан",
+   "Малака",
+   "Негери Сембилан",
+   "Паханг",
+   "Пенанг",
+   "Перак",
+   "Перлис",
+   "Путраджая",
+   "Сабах",
+   "Саравак",
+   "Селангор",
+   "Теренггану"
+  ],
+  "bn": [
+   "কুয়ালালামপুর",
+   "কেদাহ",
+   "কেলান্তান",
+   "জোহর",
+   "তেরেঙ্গানু",
+   "নেগেরি সেম্বিলান",
+   "পাহাং",
+   "পুত্রজায়া",
+   "পেনাং",
+   "পেরাক",
+   "পের্লিস",
+   "মালাক্কা",
+   "লাবুয়ান",
+   "সাবাহ",
+   "সারাওয়াক",
+   "সেলাঙ্গর"
+  ],
+  "bo": [
+   "ཁལ་ལུང་ཕུ།"
+  ],
+  "bs": [
+   "Kuala Lumpur",
+   "Labuan",
+   "Putrajaya",
+   "Sabah"
+  ],
+  "ca": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malaca",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ckb": [
+   "سەباح",
+   "پوتراجایا",
+   "کوالالومپور"
+  ],
+  "cs": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "cy": [
+   "Kuala Lumpur",
+   "Melaka",
+   "Putrajaya"
+  ],
+  "da": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Melaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "de": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "el": [
+   "Κελάνταν",
+   "Κεντάχ",
+   "Κουάλα Λουμπούρ",
+   "Λαμπουάν",
+   "Μαλάκκα",
+   "Νέγκερι Σεμπιλάν",
+   "Παχάνγκ",
+   "Πενάνγκ",
+   "Περάκ",
+   "Περλίς",
+   "Πουτρατζάγια",
+   "Σαμπάχ",
+   "Σαράουακ",
+   "Σελάνγκορ",
+   "Τερενγκάνου",
+   "Τζοχόρ"
+  ],
+  "en": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malacca",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "eo": [
+   "Kedaho",
+   "Kelantano",
+   "Kuala-Lumpuro",
+   "Labuano",
+   "Malako",
+   "Negeri-Sembilano",
+   "Pahango",
+   "Penango",
+   "Perako",
+   "Perliso",
+   "Putraĝajo",
+   "Sabaho",
+   "Saravako",
+   "Selangoro",
+   "Terengganuo",
+   "Ĝohoro"
+  ],
+  "es": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malaca",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "et": [
+   "Johori osariik",
+   "Kedah",
+   "Kelantani osariik",
+   "Kuala Lumpur",
+   "Labuan",
+   "Melaka osariik",
+   "Negeri Sembilani osariik",
+   "Pahangi osariik",
+   "Peraki osariik",
+   "Perlise osariik",
+   "Pulau Pinang",
+   "Putrajaya",
+   "Sabahi osariik",
+   "Sarawak",
+   "Selangori osariik",
+   "Terengganu osariik"
+  ],
+  "eu": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "fa": [
+   "ایالت ملاکا",
+   "ترنگانو",
+   "جوهور",
+   "ساراواک",
+   "سلانگور",
+   "صباح",
+   "لابوآن",
+   "نگاری سمبیلان",
+   "پاهانگ",
+   "پراک",
+   "پرلیس",
+   "پنانگ",
+   "پوتراجایا",
+   "کداح",
+   "کلانتان",
+   "کوالالامپور"
+  ],
+  "fi": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "fr": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malacca",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ga": [
+   "Kuala Lumpur",
+   "Putrajaya",
+   "Selangor",
+   "Terengganu"
+  ],
+  "gl": [
+   "Johor",
+   "Kedah",
+   "Kelatan",
+   "Kuala Lumpur",
+   "Malaca",
+   "Negeri Sembilan",
+   "Perak",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "gn": [
+   "Kuala Lumpur",
+   "Putrajaya"
+  ],
+  "gu": [
+   "કુઆલા લંપુર",
+   "કેડાહ",
+   "કેલંતન",
+   "જોહોર",
+   "તેરેંગાનુ",
+   "નેગેરી સેમ્બિલન",
+   "પર્લીસ",
+   "પહાંગ",
+   "પુટ્રાજયા",
+   "પેનાંગ",
+   "પેરક",
+   "મલાકા",
+   "લાબુઆન",
+   "સબાહ",
+   "સારાવક",
+   "સેલેન્જર"
+  ],
+  "ha": [
+   "Kedah",
+   "Kuala Lumpur"
+  ],
+  "he": [
+   "ג'והור",
+   "טרנגנו",
+   "לבואן",
+   "מלאקה",
+   "נגרי סמבילן",
+   "סבה",
+   "סלנגור",
+   "סראוואק",
+   "פהנג",
+   "פוטרג'איה",
+   "פננג",
+   "פרליס",
+   "פרק",
+   "קדה",
+   "קואלה לומפור",
+   "קלנטן"
+  ],
+  "hi": [
+   "कुआलालम्पुर",
+   "केडा",
+   "केलंतन",
+   "जोहोर",
+   "तेरेंगानू",
+   "नेगेरी सेमबिलान",
+   "पाहांग",
+   "पिनांग",
+   "पुत्रजय",
+   "पेरलिस",
+   "पेराक",
+   "मेलाका",
+   "लबूअन",
+   "साबाह राज्य",
+   "सारावाक",
+   "सेलांगोर"
+  ],
+  "hr": [
+   "Kuala Lumpur",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor"
+  ],
+  "ht": [
+   "Kouala Loumpou"
+  ],
+  "hu": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Melaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Perak",
+   "Perlis",
+   "Pinang",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "hy": [
+   "Կուալա Լումպուր",
+   "Մալակկա",
+   "Պերակ",
+   "Պինանգ",
+   "Պուտրաջայա",
+   "Ջոհոր",
+   "Սաբահ",
+   "Սարավակ",
+   "Սելանգոր"
+  ],
+  "id": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Melaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Perak",
+   "Perlis",
+   "Pulau Pinang",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ig": [
+   "Selangor"
+  ],
+  "is": [
+   "Kúala Lúmpúr",
+   "Putrajaya",
+   "Selangor"
+  ],
+  "it": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malacca",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ja": [
+   "クアラルンプール",
+   "クランタン州",
+   "ケダ州",
+   "サバ州",
+   "サラワク州",
+   "ジョホール州",
+   "セランゴール州",
+   "トレンガヌ州",
+   "ヌグリ・スンビラン州",
+   "パハン州",
+   "プトラジャヤ",
+   "プルリス州",
+   "ペナン州",
+   "ペラ州",
+   "ムラカ州",
+   "ラブアン"
+  ],
+  "ka": [
+   "კედაჰი",
+   "კელანტანი",
+   "კუალა-ლუმპური",
+   "ლაბუანი",
+   "მალაკა",
+   "ნეგერი-სემბილანი",
+   "პაჰანგი",
+   "პერაკი",
+   "პერლისი",
+   "პინანგი",
+   "პუტრაჯაია",
+   "საბაჰი",
+   "სარავაკი",
+   "სელანგორი",
+   "ტერენგანუ",
+   "ჯოჰორი"
+  ],
+  "kk": [
+   "Куала Лумпур",
+   "Сабах",
+   "Селангор"
+  ],
+  "km": [
+   "គូឡាឡាំពួ",
+   "ចូហរ",
+   "ពុត្រាចាយ៉ា",
+   "សាបះ",
+   "សារ៉ាវ៉ាក់",
+   "សេឡង់ង័រ"
+  ],
+  "kn": [
+   "ಕಟಾಹ",
+   "ಕೆಲಾಂತಾನ್",
+   "ಕೌಲಾಲಂಪುರ್",
+   "ಜೊಹೊರ್",
+   "ತರೆಂಗ್ಗನು",
+   "ನೆಗೆರಿ ಸೆಂಬಿಲಾನ್",
+   "ಪಹಾಂಗ್",
+   "ಪುತ್ರಜಯ",
+   "ಪೆನಾಂಗ್",
+   "ಪೆರಾಕ್",
+   "ಪೆರ್ಲಿಸ್",
+   "ಮಲಕ್ಕಾ",
+   "ಲಬುವಾನ್",
+   "ಸಬಾಹ್",
+   "ಸರವಾಕ್",
+   "ಸೆಲಾಂಗೋರ್"
+  ],
+  "ko": [
+   "느그리슴빌란주",
+   "라부안",
+   "믈라카주",
+   "사라왁주",
+   "사바주",
+   "슬랑오르주",
+   "조호르주",
+   "쿠알라룸푸르",
+   "크다주",
+   "클란탄주",
+   "트렝가누주",
+   "파항주",
+   "페락주",
+   "푸트라자야",
+   "프를리스주",
+   "피낭주"
+  ],
+  "ku": [
+   "Kuala Lumpur"
+  ],
+  "ky": [
+   "Куала-Лумпур",
+   "Малакка",
+   "Путражайя",
+   "Селангор"
+  ],
+  "lb": [
+   "Kuala Lumpur",
+   "Malakka",
+   "Putrajaya"
+  ],
+  "lo": [
+   "ກົວລະລຸມປູ",
+   "ຊາບາ"
+  ],
+  "lt": [
+   "Džohoras",
+   "Kedahas",
+   "Kelantanas",
+   "Kvala Lumpūras",
+   "Labuanas",
+   "Malaka",
+   "Negeri Sambilanas",
+   "Pahangas",
+   "Penangas",
+   "Perakas",
+   "Perlis",
+   "Putradžaja",
+   "Sabahas",
+   "Saravakas",
+   "Selangoras",
+   "Terenganu"
+  ],
+  "lv": [
+   "Džohora",
+   "Kedaha",
+   "Kelantana",
+   "Kualalumpura",
+   "Labuana",
+   "Melaka",
+   "Negerisembulana",
+   "Pahana",
+   "Penana",
+   "Peraka",
+   "Perlis",
+   "Putradžaja",
+   "Sabaha",
+   "Saravaka",
+   "Selanora",
+   "Terenganu"
+  ],
+  "mg": [
+   "Kuala Lumpur",
+   "Labuan",
+   "Malacca",
+   "Nosy Penang",
+   "Putrajaya"
+  ],
+  "mi": [
+   "Kuara Rūpa",
+   "Maraka"
+  ],
+  "mk": [
+   "Џохор",
+   "Кедах",
+   "Келантан",
+   "Куала Лумпур",
+   "Лабуан",
+   "Малака",
+   "Негери Сембилан",
+   "Паханг",
+   "Пенанг",
+   "Перак",
+   "Перлис",
+   "Путраџаја",
+   "Сабах",
+   "Саравак",
+   "Селангор",
+   "Теренгану"
+  ],
+  "ml": [
+   "കോലാലമ്പൂർ",
+   "നെഗേരി സെമ്പിലാൻ",
+   "പഹാങ്ങ്",
+   "പുത്രജയ",
+   "പെനാംഗ്",
+   "മലാക്കാ",
+   "സാബഹ്",
+   "സാരവാക്ക്",
+   "സെലാൻഗോർ"
+  ],
+  "mn": [
+   "Куала Лумпур",
+   "Селангор"
+  ],
+  "mr": [
+   "कदा",
+   "कलांतान",
+   "क्वालालंपूर",
+   "जोहोर",
+   "तरेंगानू",
+   "नगरी संबिलान",
+   "पराक",
+   "पर्लिस",
+   "पाहांग",
+   "पुत्रजय",
+   "पेनांग",
+   "मलाक्का",
+   "लाबुआन",
+   "सलांगोर",
+   "साबा",
+   "सारावाक"
+  ],
+  "ms": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Melaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Perak",
+   "Perlis",
+   "Pulau Pinang",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "mt": [
+   "Kuala Lumpur",
+   "Melaka"
+  ],
+  "my": [
+   "ကွာလာလမ်ပူမြို့",
+   "ဆာဘား",
+   "ဆာရာဝပ်နယ်"
+  ],
+  "nb": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ne": [
+   "क्वालालम्पुर",
+   "सेलान्गोर"
+  ],
+  "nl": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "pa": [
+   "ਕੁਆਲਾ ਲਮਪੁਰ",
+   "ਪੀਨਾਂਗ",
+   "ਪੁੱਤਰਜੈ",
+   "ਸੇਲੰਗੋਰ"
+  ],
+  "pl": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ps": [
+   "کوالالامپور"
+  ],
+  "pt": [
+   "Johor",
+   "Jor",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malaca",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Quedá",
+   "Sabá",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "qu": [
+   "Johor suyu",
+   "Kedah suyu",
+   "Kelantan suyu",
+   "Kuala Lumpur",
+   "Melaka suyu",
+   "Negeri Sembilan suyu",
+   "Pahang suyu",
+   "Penang suyu",
+   "Perak suyu",
+   "Perlis suyu",
+   "Sabah suyu",
+   "Sarawak suyu",
+   "Selangor suyu",
+   "Terengganu suyu"
+  ],
+  "ro": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malacca",
+   "Negeri Sembilan",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "ru": [
+   "Джохор",
+   "Кедах",
+   "Келантан",
+   "Куала-Лумпур",
+   "Лабуан",
+   "Малакка",
+   "Негери-Сембилан",
+   "Паханг",
+   "Перак",
+   "Перлис",
+   "Пинанг",
+   "Путраджая",
+   "Сабах",
+   "Саравак",
+   "Селангор",
+   "Тренгану"
+  ],
+  "sd": [
+   "ڪوالالمپور"
+  ],
+  "si": [
+   "ක්වාලාලම්පූර්",
+   "කෙඩා",
+   "කෙලන්ටන්",
+   "ජොහොර්",
+   "ටෙරෙන්ගානු",
+   "නෙගෙරි සෙම්බිලන්",
+   "පහන්ග්",
+   "පුත්‍රජයා",
+   "පෙනන්ග්",
+   "පෙරක්",
+   "පෙර්ලිස්",
+   "මලක්කා",
+   "ලබුවාන්",
+   "සබාහ්",
+   "සරවක්",
+   "සෙලන්ගොර්"
+  ],
+  "sk": [
+   "Kuala Lumpur",
+   "Putrajaya",
+   "Sarawak"
+  ],
+  "sl": [
+   "Džohor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Melaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Saravak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "sn": [
+   "Kuala Lumpur"
+  ],
+  "so": [
+   "Kuwala Lumbuur",
+   "Selangor"
+  ],
+  "sq": [
+   "Kuala Lumpur"
+  ],
+  "sr": [
+   "Џохор",
+   "Куала Лумпур",
+   "Малака",
+   "Паханг",
+   "Пенанг",
+   "Путраџаја",
+   "Сабах",
+   "Саравак",
+   "Селангор"
+  ],
+  "sv": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malacka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Perak",
+   "Perlis",
+   "Pinang",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "sw": [
+   "Johor",
+   "Kuala Lumpur",
+   "Labuan",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak"
+  ],
+  "ta": [
+   "கிளாந்தான்",
+   "கெடா",
+   "கோலாலம்பூர்",
+   "சபா",
+   "சரவாக்",
+   "சிலாங்கூர்",
+   "ஜொகூர்",
+   "திராங்கானு",
+   "நெகிரி செம்பிலான்",
+   "பகாங்",
+   "பினாங்கு",
+   "புத்ராஜெயா",
+   "பெர்லிஸ்",
+   "பேராக்",
+   "மலாக்கா",
+   "லாபுவான்"
+  ],
+  "te": [
+   "కెడాహ్",
+   "కెలాంటన్",
+   "క్వాలాలంపూర్",
+   "జోహోర్",
+   "టెరెంగాను",
+   "నెగెరి సెంబిలాన్",
+   "పహాంగ్",
+   "పుత్రాజయ",
+   "పెనాంగ్",
+   "పెరాక్",
+   "పెర్లిస్",
+   "మలాకా",
+   "లాబువాన్",
+   "సబా",
+   "సరావక్",
+   "సెలాంగోర్"
+  ],
+  "tg": [
+   "Куала-Лумпур",
+   "Селангор"
+  ],
+  "th": [
+   "กัวลาลัมเปอร์",
+   "ปูตราจายา",
+   "รัฐกลันตัน",
+   "รัฐซาบะฮ์",
+   "รัฐซาราวัก",
+   "รัฐตรังกานู",
+   "รัฐปะลิส",
+   "รัฐปะหัง",
+   "รัฐปีนัง",
+   "รัฐมะละกา",
+   "รัฐยะโฮร์",
+   "รัฐเกอดะฮ์",
+   "รัฐเซอลาโงร์",
+   "รัฐเนอเกอรีเซิมบีลัน",
+   "รัฐเประ",
+   "ลาบวน"
+  ],
+  "tk": [
+   "Kuala Lumpur"
+  ],
+  "tl": [
+   "Johor",
+   "Kuala Lumpur",
+   "Labuan",
+   "Penang",
+   "Perak",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak"
+  ],
+  "to": [
+   "Kuala Lumapua"
+  ],
+  "tr": [
+   "Johore",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Malakka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Penang",
+   "Perak",
+   "Perlis",
+   "Putrajaya",
+   "Sabah",
+   "Saravak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "tt": [
+   "Kuala-Lumpur",
+   "Келантан штаты",
+   "Малакка штаты",
+   "Паханг штаты",
+   "Пенанг штаты",
+   "Перак штаты",
+   "Сабах штаты",
+   "Саравак штаты",
+   "Селангор штаты",
+   "Тренгану штаты"
+  ],
+  "ug": [
+   "كۇئالالۇمپۇر"
+  ],
+  "uk": [
+   "Джохор",
+   "Кедах",
+   "Келантан",
+   "Куала-Лумпур",
+   "Лабуан",
+   "Малакка",
+   "Негері-Сембілан",
+   "Паханг",
+   "Перак",
+   "Перліс",
+   "Путраджая",
+   "Пінанг",
+   "Сабах",
+   "Саравак",
+   "Селангор",
+   "Тренгану"
+  ],
+  "ur": [
+   "تیرنگانو",
+   "جوھر",
+   "سراواک",
+   "سلنگور",
+   "صباح",
+   "قدح",
+   "لابوان",
+   "ملاکا",
+   "نگری سمبیلان",
+   "پاہانگ",
+   "پتراجایا",
+   "پرلس",
+   "پیراک",
+   "پینانگ",
+   "کوالا لمپور",
+   "کیلانتن"
+  ],
+  "uz": [
+   "Johor",
+   "Kuala Lumpur",
+   "Perlis",
+   "Putrajaya",
+   "Saravak",
+   "Selangor"
+  ],
+  "vi": [
+   "Johor",
+   "Kedah",
+   "Kelantan",
+   "Kuala Lumpur",
+   "Labuan",
+   "Melaka",
+   "Negeri Sembilan",
+   "Pahang",
+   "Perak",
+   "Perlis",
+   "Pulau Pinang",
+   "Putrajaya",
+   "Sabah",
+   "Sarawak",
+   "Selangor",
+   "Terengganu"
+  ],
+  "yo": [
+   "Kuala Lumpur"
+  ],
+  "zh": [
+   "吉兰丹",
+   "吉打",
+   "吉蘭丹",
+   "吉隆坡",
+   "布城",
+   "彭亨",
+   "彭亨州",
+   "柔佛州",
+   "森美兰",
+   "森美蘭",
+   "槟城",
+   "檳城",
+   "沙巴州",
+   "玻璃市",
+   "玻璃市州",
+   "登嘉楼",
+   "登嘉樓",
+   "砂拉越",
+   "納閩",
+   "纳闽",
+   "雪兰莪",
+   "雪蘭莪",
+   "霹雳",
+   "霹雳州",
+   "霹靂",
+   "马六甲",
+   "麻六甲"
+  ],
+  "zu": [
+   "Putrajaya",
+   "i-Kuala Lumpur"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya"
+  ],
+  "am": [
+   "ኩዋላ ሉምፑር"
+  ],
+  "ar": [
+   "ألور ستار",
+   "إيبوه",
+   "بينتولو",
+   "تاواو",
+   "جورج تاون",
+   "سانداكان",
+   "سايبرجايا",
+   "سرمبن",
+   "سوبانغ جايا",
+   "سيبرانغ بيراي",
+   "سيبو",
+   "شاه عالم",
+   "فتالينغ جاي",
+   "كانجار",
+   "كلاغ",
+   "كوالا ترينغانو",
+   "كوالالمبور",
+   "كوانتان",
+   "كوتا بهارو",
+   "كوتا كينابالو",
+   "كوتشينغ",
+   "لاحد داتو",
+   "مدينة ملقا",
+   "موار",
+   "ميري"
+  ],
+  "az": [
+   "Alor-Setar",
+   "Corctaun",
+   "Klanq",
+   "Kota Baru",
+   "Kuala Lumpur",
+   "Kuçinq",
+   "Malakka şəhəri",
+   "Saybercaya"
+  ],
+  "be": [
+   "Іпох",
+   "Алур-Сетар",
+   "Бінтулу",
+   "Джорджтаўн (Пінанг)",
+   "Кангар",
+   "Кланг",
+   "Кота-Бару",
+   "Кота-Кінабалу",
+   "Куала-Лумпур",
+   "Куала-Трэнгану",
+   "Куантан",
+   "Кучынг",
+   "Малакка",
+   "Міры",
+   "Петалінг-Джая",
+   "Сандакан",
+   "Себеранг-Перай",
+   "Серэмбан",
+   "Субанг-Джая",
+   "Сібу",
+   "Тавау",
+   "Шах-Алам"
+  ],
+  "bg": [
+   "Бинтулу",
+   "Ипох",
+   "Кангар",
+   "Кланг",
+   "Кота Бару",
+   "Кота Кинабалу",
+   "Куала Лумпур",
+   "Куала Теренггану",
+   "Куантан",
+   "Кулим",
+   "Кучинг",
+   "Малака",
+   "Мири",
+   "Муар",
+   "Петалинг Джая",
+   "Сандакан",
+   "Серембан",
+   "Сибу",
+   "Субанг Джая",
+   "Тавау",
+   "Шах Алам"
+  ],
+  "bn": [
+   "আলোর সেতার",
+   "ইপো",
+   "কাঙ্গার",
+   "কুচিং",
+   "কুয়ান্তান",
+   "কুয়ালা তেরেঙ্গানা",
+   "কুয়ালালামপুর",
+   "কুলিম",
+   "কোটা কিনাবালু",
+   "কোটা ভারু",
+   "ক্লাং",
+   "জর্জ টাউন",
+   "তাবাউ",
+   "পেটালিং জায়া",
+   "বাটু পাহাত",
+   "বিন্তোলু",
+   "মালাক্কা",
+   "মিরি",
+   "মুয়ার",
+   "লাহাদ দাতু",
+   "শাহ আলম",
+   "সগর",
+   "সান্ডাকান",
+   "সেরেম্বান"
+  ],
+  "bo": [
+   "ཁལ་ལུང་ཕུ།"
+  ],
+  "bs": [
+   "Kuala Lumpur",
+   "Kuching"
+  ],
+  "ca": [
+   "Alor Star",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kelang",
+   "Kota Baharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malaca",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu"
+  ],
+  "ckb": [
+   "ئیپۆ",
+   "ئەلۆر ستار",
+   "جۆرج تاون، پێنانگ",
+   "سوبانگ جایا",
+   "سێرێمبان",
+   "سەبێرانگ پێرای",
+   "شا عالم",
+   "شاری مەلاکا",
+   "میری",
+   "پێتالینگ جایا",
+   "کوالا تێرەنگانو",
+   "کوالالومپور",
+   "کوانتان",
+   "کوچینگ",
+   "کڵانگ",
+   "کۆتا کینابالو"
+  ],
+  "cs": [
+   "Alor Setar",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malakka",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya"
+  ],
+  "cy": [
+   "Bintulu",
+   "Dinas Melaka",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Seremban",
+   "Sibu"
+  ],
+  "da": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malacca",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Tawau"
+  ],
+  "de": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malakka",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "dz": [
+   "པེ་ཏ་ལིང་ཇ་ཡ། མ་ལེ་ཤི་ཡི། Petaling Jaya, Malaysia",
+   "ཤ་ཨ་ལམ། མ་ལེ་ཤི་ཡ། Sha alam, Malaysia",
+   "སུ་བང་ཇ་ཡ། མ་ལེ་ཤི་ཡ། Subang, Malaysia"
+  ],
+  "el": [
+   "Ίπο",
+   "Αλόρ Σετάρ",
+   "Κάνγκαρ",
+   "Κλανγκ",
+   "Κουάλα Λουμπούρ",
+   "Κουάλα Τερενγκάνου",
+   "Κουάνταν",
+   "Κουλίμ",
+   "Κούτσινγκ",
+   "Κότα Κιναμπάλου",
+   "Κότα Μπάρου",
+   "Μίρι",
+   "Μπίντουλου",
+   "Πεταλίνγκ Τζάγια",
+   "Πόλη της Μαλάκκας",
+   "Σέμπερανγκ Περάι",
+   "Σίμπου",
+   "Σα Αλάμ",
+   "Σαντακάν",
+   "Σερεμπάν",
+   "Ταβάου",
+   "Τζώρτζταουν"
+  ],
+  "en": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kota Kinabalu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malacca City",
+   "Marudi",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "eo": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bharu",
+   "Bintulu",
+   "Ipoh",
+   "Kangar",
+   "Kinabalu",
+   "Klang",
+   "Kuala Terengganu",
+   "Kuala-Lumpuro",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malako",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau",
+   "Ĝorĝtaŭno"
+  ],
+  "es": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "Ciberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malaca",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "et": [
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Melaka",
+   "Miri",
+   "Seremban",
+   "Shah Alam",
+   "Sibu"
+  ],
+  "eu": [
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu"
+  ],
+  "fa": [
+   "الور ستار",
+   "ایپوه",
+   "بندر پنگارام",
+   "بینتولو",
+   "تاوو",
+   "جرج تاون پنانگ",
+   "سانداکان",
+   "سایبرجایا",
+   "سبرانگ پرای",
+   "سرمبان",
+   "سوبانگ جایا",
+   "سیبو",
+   "شاه عالم",
+   "لاهاد داتو",
+   "ملاکا",
+   "موار",
+   "میری",
+   "پتالینگ جایا",
+   "کانگار",
+   "کلانگ سیتی",
+   "کوالا ترنگگانو",
+   "کوالالامپور",
+   "کوانتان",
+   "کوتا بهارو",
+   "کوتا کینابالو",
+   "کولیم",
+   "کوچینگ"
+  ],
+  "fi": [
+   "Alor Star",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malakka",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "fr": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Kelang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malacca",
+   "Marudi",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "ga": [
+   "Bintulu",
+   "Georgetown",
+   "Ipoh",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "gl": [
+   "Alor Setar",
+   "Bandar Maharani",
+   "Bintulu",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Seremban",
+   "Sibu"
+  ],
+  "gn": [
+   "Kuala Lumpur"
+  ],
+  "gu": [
+   "અલોર સેટર",
+   "ઇપોહ",
+   "કાંગાર",
+   "કુઆંતન",
+   "કુઆલા ટેરેનગાનુ",
+   "કુઆલા લંપુર",
+   "કુલીમ",
+   "કૂચીંગ",
+   "કોટા કિનાબાલુ",
+   "કોટા ભારૂ",
+   "જ્યોર્જ ટાઉન",
+   "તાવૌ",
+   "પેટલિંગ જયા",
+   "બિંતુલુ",
+   "મલાકા શહેર",
+   "મિરી",
+   "શાહ આલમ",
+   "સંદકાન",
+   "સિબુ",
+   "સેરેમ્બન"
+  ],
+  "ha": [
+   "Kuala Lumpur"
+  ],
+  "he": [
+   "איפוה",
+   "אלור סטאר",
+   "ג'ורג' טאון",
+   "מואר",
+   "מירי",
+   "מלאקה",
+   "סובנג ג'איה",
+   "סנדקן",
+   "סרמבן",
+   "קואלה טרנגנו",
+   "קואלה לומפור",
+   "קואנטן",
+   "קוטה בהארו",
+   "קוטה קינבאלו",
+   "קוצ'ינג",
+   "קלנג",
+   "שה אלם"
+  ],
+  "hi": [
+   "अलोर सेतार",
+   "इपोह",
+   "कंगार",
+   "कलंग",
+   "कुआंतान",
+   "कुआला तेरेंगानू",
+   "कुआलालम्पुर",
+   "कुचिंग",
+   "कुलिम",
+   "कोता किनाबालू",
+   "कोता भारू",
+   "जॉर्ज टाउन",
+   "तवौ",
+   "पेटलिंग जाया",
+   "बातु पहात",
+   "बिंटुलु",
+   "मलैका",
+   "मारुडी",
+   "मिरी",
+   "मुआर",
+   "लाहाद दातू",
+   "शाह आलम",
+   "संडाकां",
+   "सबांग जाया",
+   "साइबरजाया",
+   "सिबु",
+   "सेबेरांग पेराई",
+   "सेरेम्बन"
+  ],
+  "hr": [
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Melaka",
+   "Seremban",
+   "Sibu"
+  ],
+  "ht": [
+   "Kouala Loumpou"
+  ],
+  "hu": [
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Klang",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuching",
+   "Kulim",
+   "Melaka",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya"
+  ],
+  "hy": [
+   "Իփոհ",
+   "Կոտա Բարու",
+   "Կոտա-Կինաբալու",
+   "Կուալա Լումպուր",
+   "Կուանտան",
+   "Կուչինգ",
+   "Մալակկա",
+   "Միրի",
+   "Ջորջ Թաուն",
+   "Սանդական"
+  ],
+  "id": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kota Melaka",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Marudi, Sarawak",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "ig": [
+   "Bintulu"
+  ],
+  "is": [
+   "Bintulu",
+   "Ipoh",
+   "Kuching",
+   "Kulim",
+   "Kúala Lúmpúr",
+   "Seremban",
+   "Sibu"
+  ],
+  "it": [
+   "Alor Setar",
+   "Batu Pahat",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malacca",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "ja": [
+   "アロースター",
+   "イポー",
+   "カンガー",
+   "クアラトレンガヌ",
+   "クアラルンプール",
+   "クアンタン",
+   "クチン",
+   "クラン",
+   "クリム",
+   "コタキナバル",
+   "コタバル",
+   "サイバージャヤ",
+   "サンダカン",
+   "シブ",
+   "シャー・アラム",
+   "ジョージタウン",
+   "スバン・ジャヤ",
+   "スブランプライ",
+   "スレンバン",
+   "タワウ",
+   "バトゥ・パハ",
+   "ビントゥル",
+   "ペタリン・ジャヤ",
+   "マラッカ",
+   "マルディ郡",
+   "ミリ",
+   "ムアル",
+   "ラハダトゥ"
+  ],
+  "ka": [
+   "ალორ-სეტარი",
+   "ბინტულუ",
+   "იპოჰი",
+   "კოტა-ბარუ",
+   "კოტა-კინაბალუ",
+   "კუალა-ლუმპური",
+   "კუალა-ტერენგანუ",
+   "კუანტანი",
+   "კუჩინი",
+   "მალაკა",
+   "მირი",
+   "მუარი",
+   "სანდაკანი",
+   "სერემბანი",
+   "ტავაუ",
+   "შაჰ-ალამი",
+   "ჯორჯტაუნი"
+  ],
+  "kk": [
+   "Куала Лумпур",
+   "Мири"
+  ],
+  "km": [
+   "គូឡាឡាំពួ"
+  ],
+  "kn": [
+   "ಅಲೋರ್ ಸೆಟ್ರ್",
+   "ಇಪೋ",
+   "ಕಾಂಗಾರ್",
+   "ಕುಚಿಂಗ್",
+   "ಕುಲಿಮ್",
+   "ಕೋಟಾ ಕಿನಾಬಲು",
+   "ಕೋಟಾ ಭುರು",
+   "ಕೌಲಾ ತೆರೆಂಗ್ಗನು",
+   "ಕೌಲಾಲಂಪುರ್",
+   "ಕ್ವಾಂಟನ್",
+   "ಜಾರ್ಜ್ ಟೌನ್",
+   "ತವಾವು",
+   "ಪೆಟಲಿಂಗ್ ಜಯಾ",
+   "ಬಿಂಟುಲು",
+   "ಮಲಾಕ ನಗರ",
+   "ಮಿರಿ",
+   "ಶಾಹ್ ಆಲ್ಮ್",
+   "ಸಂಡಕನ್",
+   "ಸಿಬು",
+   "ಸೆರೆಂಬನ್"
+  ],
+  "ko": [
+   "무아르 타운",
+   "믈라카",
+   "미리",
+   "바투파핫",
+   "빈툴루",
+   "사이버자야",
+   "산다칸",
+   "샤알람",
+   "세베랑페라이",
+   "수방자야",
+   "스름반",
+   "시부",
+   "알로르스타르",
+   "이포",
+   "조지타운",
+   "캉아르",
+   "코타바루",
+   "코타키나발루",
+   "쿠안탄",
+   "쿠알라룸푸르",
+   "쿠알라트렝가누",
+   "쿠칭",
+   "클랑",
+   "타와우",
+   "프탈링자야"
+  ],
+  "ku": [
+   "Kuala Lumpur"
+  ],
+  "ky": [
+   "Келанг",
+   "Кота-Бару",
+   "Куала-Лумпур",
+   "Малакка"
+  ],
+  "lb": [
+   "Bintulu",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Seremban",
+   "Sibu"
+  ],
+  "lo": [
+   "ກົວລະລຸມປູ"
+  ],
+  "lt": [
+   "Alor Setaras",
+   "Batu Pahatas",
+   "Bintulas",
+   "Džordžtaunas",
+   "Ipohas",
+   "Kangaras",
+   "Klangas",
+   "Kota Baru",
+   "Kuantanas",
+   "Kulimas",
+   "Kučingas",
+   "Kvala Lumpūras",
+   "Kvala Terenganu",
+   "Malaka",
+   "Miri",
+   "Muaras (Malaizija)",
+   "Petaling Džaja",
+   "Sandakanas",
+   "Serembanas",
+   "Sibu",
+   "Subang Džaja",
+   "Tavau",
+   "Šach Alamas"
+  ],
+  "lv": [
+   "Alorserata",
+   "Bintulu",
+   "Džordžtauna",
+   "Ipoha",
+   "Kangara",
+   "Klana",
+   "Kota Baru",
+   "Kotakinabalu",
+   "Kuala Terenganu",
+   "Kualalumpura",
+   "Kuantana",
+   "Kulima",
+   "Kučinga",
+   "Melaka",
+   "Miri",
+   "Muara",
+   "Petalingdžaja",
+   "Sandakana",
+   "Sebaranperai",
+   "Serembana",
+   "Sibu",
+   "Subandžaja",
+   "Tavau",
+   "Šahalama"
+  ],
+  "mg": [
+   "Bintulu",
+   "George Town (Penang)",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Seremban",
+   "Sibu"
+  ],
+  "mi": [
+   "Ipoh",
+   "Klang",
+   "Kota Bharu",
+   "Kuara Rūpa",
+   "Kuching",
+   "Maraka",
+   "Petaling Jaya",
+   "Shah Alam",
+   "Subang Jaya"
+  ],
+  "mk": [
+   "Џорџ Таун",
+   "Алор Стар",
+   "Ипох",
+   "Кангар",
+   "Кота Бару",
+   "Кота Кинабалу",
+   "Куала Лумпур",
+   "Куала Теренгану",
+   "Куантан",
+   "Кучинг",
+   "Малака",
+   "Серембан",
+   "Шах Алам"
+  ],
+  "ml": [
+   "അലോർ സെറ്റാർ",
+   "ഇപ്പോഹ്",
+   "കുച്ചിങ്ങ്",
+   "കോട്ട കിനബാലു",
+   "കോലാലമ്പൂർ",
+   "ക്വാല തെരങ്കാനു",
+   "ജോർജ്ജ് ടൗൺ",
+   "പെറ്റലിങ് ജയ",
+   "മലാക്കാ സിറ്റി",
+   "മിറി",
+   "ശാന്തകൻ",
+   "ഷാ ആലം",
+   "സിരമ്പാൻ"
+  ],
+  "mn": [
+   "Куала Лумпур",
+   "Кучин"
+  ],
+  "mr": [
+   "अलोर सेटर",
+   "आयपोह",
+   "कागारर",
+   "कुआला टेरेनगानू",
+   "कुचिंग",
+   "कुलीम",
+   "कोटा किनाबालू",
+   "कोटा भारु",
+   "क्वांतान",
+   "क्वालालंपूर",
+   "जॉर्ज नगर",
+   "तावौ",
+   "पेटलिंग जया",
+   "बिंतुलु",
+   "मलक्का शहर",
+   "मिरी",
+   "शाह आलम",
+   "संदकलाटू",
+   "सरेंबान",
+   "सिबू"
+  ],
+  "ms": [
+   "Alor Setar",
+   "Bandaraya Melaka",
+   "Batu Pahat",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Marudi",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "mt": [
+   "Kuala Lumpur",
+   "Malacca"
+  ],
+  "my": [
+   "ကိုတာ ကင်နာဘာလူးမြို့",
+   "ကိုတာဘာရူးမြို့",
+   "ကူချင်းမြို့",
+   "ကွမ်တန်မြို့",
+   "ကွာလာ တဲရန်ဂနူးမြို့",
+   "ကွာလာလမ်ပူမြို့",
+   "ပီတလင်း ဂျာယားမြို့",
+   "ပီနန်မြို့",
+   "မလက်ကာမြို့",
+   "ရှားအလမ်မြို့",
+   "အီပိုးမြို့"
+  ],
+  "nb": [
+   "Alor Setar",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malakka",
+   "Miri",
+   "Muar",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "ne": [
+   "क्वालालम्पुर",
+   "जर्ज टाउन",
+   "मलाका सिटी"
+  ],
+  "nl": [
+   "Alor Setar",
+   "Bandar Maharani",
+   "Bandar Penggaram",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malakka",
+   "Marudi",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "pa": [
+   "ਕੁਆਲਾ ਲਮਪੁਰ"
+  ],
+  "pl": [
+   "Alor Setar",
+   "Bandar Maharani",
+   "Batu Pahat",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Kelang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malakka",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "ps": [
+   "کوالالامپور"
+  ],
+  "pt": [
+   "Alor Setar",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terenggan",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malaca",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "qu": [
+   "Kuala Lumpur"
+  ],
+  "ro": [
+   "Batu Pahat",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malacca",
+   "Muar",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Tawau"
+  ],
+  "ru": [
+   "Алор-Сетар",
+   "Бату-Пахат",
+   "Бинтулу",
+   "Джорджтаун",
+   "Ипох",
+   "Кангар",
+   "Кланг",
+   "Кота-Бару",
+   "Кота-Кинабалу",
+   "Куала-Лумпур",
+   "Куала-Тренгану",
+   "Куантан",
+   "Кулим",
+   "Кучинг",
+   "Малакка",
+   "Мири",
+   "Муар",
+   "Петалинг-Джая",
+   "Сандакан",
+   "Себеранг Перай",
+   "Серембан",
+   "Сибу",
+   "Субанг-Джая",
+   "Тавау",
+   "Чиберджая",
+   "Шах-Алам"
+  ],
+  "sd": [
+   "ڪوالالمپور"
+  ],
+  "si": [
+   "අයිපොහ්",
+   "අලෝර් සේටාර්",
+   "ක්වාලා තේරෙන්ගානු",
+   "ක්වාලාලම්පූර්",
+   "කාන්ගර්",
+   "කුචින්ග්",
+   "කුලීම්",
+   "කුවන්ටන්",
+   "කොටා කිනබලු",
+   "කොටා බාරු",
+   "ජෝර්ජ් ටවුන්",
+   "ටවෞ",
+   "පෙටලින්ග් ජයා",
+   "බින්ටුලු",
+   "මලක්කා",
+   "මිරි",
+   "ශා ඇලම්",
+   "සඳකැන්",
+   "සිබු",
+   "සේරෙම්බන්"
+  ],
+  "sk": [
+   "Alor Setar",
+   "Bintulu",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Melaka",
+   "Seremban",
+   "Shah Alam",
+   "Sibu"
+  ],
+  "sl": [
+   "Bintulu",
+   "Georgetown",
+   "Ipoh",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Melaka",
+   "Petaling Jaya",
+   "Seremban",
+   "Sibu"
+  ],
+  "sn": [
+   "Kuala Lumpur"
+  ],
+  "so": [
+   "Kuwala Lumbuur"
+  ],
+  "sq": [
+   "Kuala Lumpur",
+   "Kuçing"
+  ],
+  "sr": [
+   "Џорџтаун",
+   "Ипох",
+   "Кота Кинабалу",
+   "Куала Лумпур",
+   "Куантан",
+   "Кучинг",
+   "Мири",
+   "Сандакан",
+   "Себеранг Пераи",
+   "Тавау"
+  ],
+  "sv": [
+   "Alor Setar",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Malacka",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Tawau"
+  ],
+  "sw": [
+   "Bintulu",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Kulim",
+   "Mji wa Malacca",
+   "Seberang Perai",
+   "Seremban",
+   "Sibu",
+   "Subang Jaya"
+  ],
+  "ta": [
+   "அலோர் ஸ்டார்",
+   "ஈப்போ",
+   "கங்கார்",
+   "கிள்ளான்",
+   "குசிங்",
+   "குவாந்தான்",
+   "கூலிம்",
+   "கொத்தா கினபாலு",
+   "கோத்தா பாரு",
+   "கோலா திராங்கானு",
+   "கோலாலம்பூர்",
+   "சண்டாக்கான்",
+   "சிபு",
+   "சிரம்பான்",
+   "சுபாங் ஜெயா",
+   "செபராங் பிறை",
+   "சைபர்ஜெயா",
+   "ஜோர்ஜ் டவுன்",
+   "தாவாவ்",
+   "பத்து பகாட் நகரம்",
+   "பிந்துலு",
+   "பெடாலிங் ஜெயா",
+   "மருடி",
+   "மலாக்கா மாநகரம்",
+   "மிரி",
+   "மூவார்",
+   "லகாட் டத்து",
+   "ஷா ஆலாம்"
+  ],
+  "te": [
+   "అలోర్ సెటార్",
+   "ఇపోహ్",
+   "కంగార్",
+   "కూచింగ్",
+   "కూలీమ్",
+   "కోట కినబలు",
+   "కోట బేరు",
+   "కౌలా టెరెంగను",
+   "క్వాలాలంపూర్",
+   "క్వెంటెన్",
+   "జార్జ్ నగరం",
+   "తావౌ",
+   "పేటాలింగ్ జయ",
+   "బింటులు",
+   "మలాక్కా నగరం",
+   "మిరీ",
+   "శిబూ",
+   "షా ఆలమ్",
+   "సండకన్",
+   "సెరెమ్బాన్"
+  ],
+  "tg": [
+   "Ипоҳ",
+   "Кланг",
+   "Куала-Лумпур",
+   "Малакка",
+   "Себеранг-Перай",
+   "Субанг-Ҷая",
+   "Ҷорҷтаун (Пенанг)"
+  ],
+  "th": [
+   "กลัง",
+   "กวนตัน",
+   "กัวลาลัมเปอร์",
+   "กัวลาเตอเริงกานู",
+   "กางาร์",
+   "กูจิง",
+   "คูลิม",
+   "จอร์จทาวน์",
+   "ชะฮ์อาลัม",
+   "ซันดากัน",
+   "ซีบู",
+   "ตาเวา",
+   "บินตูลู",
+   "มะละกา",
+   "มัวร์",
+   "มีรี",
+   "อาโลร์เซอตาร์",
+   "อีโปะฮ์",
+   "เซอเบอรังเปอไร",
+   "เซอเริมบัน",
+   "เปอตาลิงจายา",
+   "โกตากีนาบาลู",
+   "โกตาบารู",
+   "ไซเบอร์จายา"
+  ],
+  "tk": [
+   "Kuala Lumpur",
+   "Kuçing"
+  ],
+  "tl": [
+   "Alor Star",
+   "George Town",
+   "Ipoh",
+   "Kuala Lumpur",
+   "Kuching",
+   "Lungsod ng Malacca",
+   "Miri",
+   "Petaling Jaya",
+   "Shah Alam"
+  ],
+  "to": [
+   "Kuala Lumapua"
+  ],
+  "tr": [
+   "Alor Setar",
+   "Bintulu",
+   "Cyberjaya",
+   "George Town",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malakka",
+   "Miri",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "tt": [
+   "Kuala-Lumpur",
+   "Джорджтаун",
+   "Малакка шәһәре",
+   "Сайберҗая"
+  ],
+  "ug": [
+   "كۇئالالۇمپۇر"
+  ],
+  "uk": [
+   "Іпох",
+   "Алор-Сетар",
+   "Бату-Пахат",
+   "Бінтулу",
+   "Джорджтаун",
+   "Кангар",
+   "Кланг",
+   "Кота-Бару",
+   "Кота-Кінабалу",
+   "Куала-Лумпур",
+   "Куала-Тренґану",
+   "Куантан",
+   "Кулім",
+   "Кучинг",
+   "Малакка",
+   "Муар",
+   "Мірі",
+   "Петалінг-Джая",
+   "Сандакан",
+   "Себеранґ Перай",
+   "Серембан",
+   "Субанґ-Джая",
+   "Сібу",
+   "Тавау",
+   "Шах-Алам"
+  ],
+  "ur": [
+   "الور سیتار",
+   "ایپو",
+   "باتو پاہت",
+   "بینتولو",
+   "تاواو",
+   "جارج ٹاؤن",
+   "سائبر جایا",
+   "سرمبان",
+   "سنداکان",
+   "سوبانگ جایا",
+   "سیبو",
+   "سیبیرانگ پیرائی",
+   "شاہ عالم",
+   "لاحد داتو",
+   "ملاکا شہر",
+   "موار",
+   "میری",
+   "پیتالنیگ جایا",
+   "کانگر",
+   "کلانگ",
+   "کوالا تیرنگانو",
+   "کوالا لمپور",
+   "کوانتان",
+   "کوتا بھرو",
+   "کوتا کینابالو",
+   "کولیم",
+   "کوچینگ"
+  ],
+  "uz": [
+   "Ipox",
+   "Jorjtaun (shahar)",
+   "Kelang",
+   "Kota-baru",
+   "Kota-kinabalu",
+   "Kuala Lumpur",
+   "Kuching"
+  ],
+  "vi": [
+   "Alor Setar",
+   "Bintulu",
+   "Ipoh",
+   "Kangar",
+   "Klang",
+   "Kota Bharu",
+   "Kuala Lumpur",
+   "Kuala Terengganu",
+   "Kuantan",
+   "Kuching",
+   "Kulim",
+   "Lahad Datu",
+   "Malacca",
+   "Marudi",
+   "Miri",
+   "Penang",
+   "Petaling Jaya",
+   "Sandakan",
+   "Seberang Perai",
+   "Seremban",
+   "Shah Alam",
+   "Sibu",
+   "Subang Jaya",
+   "Tawau"
+  ],
+  "yo": [
+   "Kuala Lumpur"
+  ],
+  "zh": [
+   "乔治市",
+   "亚庇",
+   "亚罗士打",
+   "亞庇",
+   "亞羅士打",
+   "八打灵再也",
+   "八打靈再也",
+   "关丹",
+   "加央",
+   "古晉",
+   "古晋",
+   "吉隆坡",
+   "哥打巴魯",
+   "哥打巴鲁",
+   "喬治市",
+   "威省",
+   "居林",
+   "山打根",
+   "峇株巴轄",
+   "峇株巴辖",
+   "巴生市",
+   "怡保",
+   "拿笃",
+   "拿篤",
+   "斗湖",
+   "梳邦再也",
+   "民都魯",
+   "民都鲁",
+   "瓜拉登嘉楼",
+   "瓜拉登嘉樓",
+   "美里",
+   "芙蓉",
+   "芙蓉市",
+   "莎阿南",
+   "詩巫",
+   "诗巫",
+   "賽城",
+   "關丹",
+   "馬魯帝",
+   "马六甲市",
+   "马鲁帝",
+   "麻六甲市",
+   "麻坡"
+  ],
+  "zu": [
+   "Bintulu",
+   "Ipoh",
+   "Kuching",
+   "Kulim",
+   "Seremban",
+   "Sibu",
+   "i-Kuala Lumpur"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي الماليزي",
+   "برلمان ماليزيا",
+   "مجلس الوزراء الماليزي"
+  ],
+  "be": [
+   "Парламент Малайзіі"
+  ],
+  "bn": [
+   "মালয়েশিয়ার কেন্দ্রীয় ব্যাংক"
+  ],
+  "ca": [
+   "Banc Central de Malàisia",
+   "Parlament de Malàisia",
+   "Tribunal Federal de Malàisia",
+   "gabinet de Malàisia"
+  ],
+  "cy": [
+   "Cabinet Maleisia",
+   "Senedd Maleisia"
+  ],
+  "de": [
+   "Bank Negara Malaysia",
+   "Parlament von Malaysia"
+  ],
+  "en": [
+   "Bank Negara Malaysia",
+   "Cabinet of Malaysia",
+   "Federal Court of Malaysia",
+   "Parliament of Malaysia"
+  ],
+  "eo": [
+   "Banko Nacia Malajzia",
+   "Federacia Kortumo de Malajzio",
+   "Parlamento de Malajzio"
+  ],
+  "es": [
+   "Bank Negara Malaysia",
+   "Parlamento de Malasia"
+  ],
+  "eu": [
+   "Malaysiako Auzitegi Federala",
+   "Malaysiako Parlamentua"
+  ],
+  "fa": [
+   "بانک مرکزی مالزی",
+   "دادگاه فدرال (مالزی)",
+   "پارلمان مالزی",
+   "کابینه مالزی"
+  ],
+  "fi": [
+   "Malesian keskuspankki",
+   "Malesian parlamentti"
+  ],
+  "fr": [
+   "Bank Negara Malaysia",
+   "Parlement de Malaisie",
+   "gouvernement de la Malaisie"
+  ],
+  "ga": [
+   "Banc Ceannais na Malaeisia",
+   "Comh-Aireacht na Malaeisia",
+   "Cúirt Chónaidhme na Malaeisia",
+   "Parlaimint na Malaeisia"
+  ],
+  "he": [
+   "בנק נגארה מלזיה",
+   "הפרלמנט של מלזיה"
+  ],
+  "hy": [
+   "Մալայզիայի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Bank Negara Malaysia",
+   "Kabinet Malaysia",
+   "Mahkamah Federal Malaysia",
+   "Parlemen Malaysia"
+  ],
+  "it": [
+   "Banca Negara Malaysia",
+   "parlamento della Malaysia"
+  ],
+  "ja": [
+   "マレーシアの内閣",
+   "マレーシアの国会",
+   "マレーシア国立銀行"
+  ],
+  "ko": [
+   "말레이시아 국립은행",
+   "말레이시아 내각",
+   "말레이시아 의회"
+  ],
+  "ms": [
+   "Bank Negara Malaysia",
+   "Kabinet Malaysia",
+   "Mahkamah Persekutuan Malaysia",
+   "Parlimen Malaysia"
+  ],
+  "my": [
+   "မလေးရှားနိုင်ငံ ဗဟိုဘဏ်"
+  ],
+  "nb": [
+   "Malaysias sentralbank"
+  ],
+  "nl": [
+   "Bank Negara Malaysia",
+   "Parlement van Maleisië"
+  ],
+  "pl": [
+   "Bank Negara Malaysia"
+  ],
+  "pt": [
+   "Parlamento da Malásia"
+  ],
+  "ro": [
+   "Banca Centrală a Malaeziei"
+  ],
+  "ru": [
+   "Банк Негара Малайзия",
+   "Кабинет министров Малайзии",
+   "Парламент Малайзии"
+  ],
+  "sk": [
+   "Malajzijská centrálna banka"
+  ],
+  "sl": [
+   "Bank Negara Malaysia",
+   "Parlament Malezije",
+   "Zvezno sodišče Malezije",
+   "kabinet Malezije"
+  ],
+  "ta": [
+   "மலேசிய அமைச்சரவை",
+   "மலேசிய உச்ச நீதிமன்றம்",
+   "மலேசிய நடுவண் வங்கி",
+   "மலேசிய நாடாளுமன்றம்"
+  ],
+  "te": [
+   "మలేషియా పార్లమెంట్"
+  ],
+  "th": [
+   "รัฐสภามาเลเซีย"
+  ],
+  "tr": [
+   "Malezya Parlamentosu"
+  ],
+  "tt": [
+   "Банк Негара Малайзия",
+   "Малайзия министрлар кабинеты",
+   "Малайзия парламенты",
+   "Малайзия федераль мәхкәмәсе"
+  ],
+  "uk": [
+   "Банк Негара Малайзія",
+   "Парламент Малайзії",
+   "Уряд Малайзії"
+  ],
+  "ur": [
+   "بینک نگارا ملائیشیا",
+   "ملائیشیا کی کابینہ",
+   "پارلیمان ملائیشیا"
+  ],
+  "uz": [
+   "Malayziya Markaziy banki"
+  ],
+  "vi": [
+   "Nội các Malaysia"
+  ],
+  "zh": [
+   "馬來西亞內閣",
+   "馬來西亞國會",
+   "马来西亚内阁",
+   "马来西亚国会",
+   "马来西亚国家银行",
+   "马来西亚联邦法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Anwar Ibrahim"
+  ],
+  "ar": [
+   "أنور إبراهيم",
+   "إبراهيم إسماعيل"
+  ],
+  "az": [
+   "İbrahim İskəndər",
+   "Ənvər İbrahim"
+  ],
+  "be": [
+   "Ібрагім Ісмаіл",
+   "Анвар Ібрагім"
+  ],
+  "bn": [
+   "আনোয়ার ইব্রাহীম"
+  ],
+  "ca": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail de Johor"
+  ],
+  "cs": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail Johorský"
+  ],
+  "cy": [
+   "Ibrahim Iskandar o Johor"
+  ],
+  "da": [
+   "Anwar Ibrahim"
+  ],
+  "de": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail von Johor"
+  ],
+  "el": [
+   "Ανουάρ Ιμπραΐμ",
+   "Ιμπραήμ Ισκαντάρ του Τζοχόρ"
+  ],
+  "en": [
+   "Anwar Ibrahim",
+   "Ibrahim Iskandar of Johor"
+  ],
+  "eo": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail"
+  ],
+  "es": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail of Johor"
+  ],
+  "et": [
+   "Anwar Ibrahim"
+  ],
+  "eu": [
+   "Anwar Ibrahim",
+   "Ibrahim Johorrekoa"
+  ],
+  "fa": [
+   "ابراهیم اسکندر",
+   "انور ابراهیم"
+  ],
+  "fi": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail"
+  ],
+  "fr": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail de Johor"
+  ],
+  "ga": [
+   "Anwar Ibrahim"
+  ],
+  "ha": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail na Johor"
+  ],
+  "he": [
+   "אבראהים איסקנדר, סולטן ג'והור",
+   "אנואר אבראהים"
+  ],
+  "hi": [
+   "अनवर इब्राहीम",
+   "इब्राहीम इस्कंदर"
+  ],
+  "hu": [
+   "Anwar Ibrahim"
+  ],
+  "hy": [
+   "Անվար Իբրահիմ"
+  ],
+  "id": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail dari Johor"
+  ],
+  "ig": [
+   "Anwar Ibrahim"
+  ],
+  "it": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail"
+  ],
+  "ja": [
+   "アンワル・イブラヒム",
+   "イブラヒム・イスカンダル"
+  ],
+  "km": [
+   "អាន់វ៉ា អ៊ីប្រាហ៊ីម",
+   "អ៊ីប្រាហ៊ីម អ៊ីសកាន់ដា"
+  ],
+  "ko": [
+   "안와르 이브라힘",
+   "이브라힘 이스칸다르"
+  ],
+  "lb": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail vu Johor"
+  ],
+  "lo": [
+   "ອັນວາ ໄອບຣາຮິມ"
+  ],
+  "lv": [
+   "Anvars Ibrahims",
+   "Ibrahims Iskandars"
+  ],
+  "mk": [
+   "Анвар Ибрахим",
+   "Ибрахим Искандар Џохорски"
+  ],
+  "ml": [
+   "അൻവർ ഇബ്രാഹിം"
+  ],
+  "ms": [
+   "Anwar Ibrahim",
+   "Sultan Ibrahim"
+  ],
+  "nb": [
+   "Anwar Ibrahim",
+   "Ibrahim Iskandar av Johor"
+  ],
+  "nl": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail"
+  ],
+  "pl": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail"
+  ],
+  "pt": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail de Johor"
+  ],
+  "ro": [
+   "Anwar Ibrahim",
+   "Ibrahim Iskandar"
+  ],
+  "ru": [
+   "Анвар Ибрагим",
+   "Ибрагим Исмаил"
+  ],
+  "si": [
+   "ජොහෝර්හී ඊබ්‍රාහීම් ඉස්කන්දා"
+  ],
+  "sl": [
+   "Ibrahim Ismail"
+  ],
+  "sq": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail of Johor"
+  ],
+  "sr": [
+   "Анвар Ибрахим"
+  ],
+  "sv": [
+   "Anwar Ibrahim"
+  ],
+  "ta": [
+   "அன்வர் இப்ராகிம்",
+   "ஜொகூர் சுல்தான் இப்ராகிம் இசுகந்தர்"
+  ],
+  "te": [
+   "అన్వర్ ఇబ్రహీం"
+  ],
+  "th": [
+   "สุลต่านอิบราฮิม อิซมาอิลแห่งยะโฮร์",
+   "อันวาร์ อิบราฮิม"
+  ],
+  "tl": [
+   "Anwar Ibrahim",
+   "Ibrahim Iskandar ng Johor"
+  ],
+  "tr": [
+   "Enver İbrahim",
+   "İbrahim İskender"
+  ],
+  "tt": [
+   "Ибраһим Искәндәр",
+   "Әнвәр Ибраһим"
+  ],
+  "uk": [
+   "Ібрагім Ісмаїл",
+   "Анвар Ібрагім"
+  ],
+  "ur": [
+   "ابراہیم اسکندر سلطان جوہر",
+   "انور ابراہیم"
+  ],
+  "uz": [
+   "Anvar Ibrohim"
+  ],
+  "vi": [
+   "Anwar Ibrahim",
+   "Ibrahim Ismail của Johor"
+  ],
+  "zh": [
+   "安华·依布拉欣",
+   "安瓦尔·易卜拉欣",
+   "安華·依布拉欣",
+   "苏丹依布拉欣·依斯迈",
+   "苏丹易卜拉欣·伊斯梅尔",
+   "蘇丹伊布拉欣·依斯邁"
+  ]
+ }
+}

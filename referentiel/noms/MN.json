@@ -1,0 +1,3637 @@
+{
+ "code": "MN",
+ "fiche": "Q711",
+ "nom": {
+  "af": [
+   "Mongolië"
+  ],
+  "am": [
+   "ሞንጎልያ"
+  ],
+  "ar": [
+   "منغوليا"
+  ],
+  "az": [
+   "Monqolustan"
+  ],
+  "be": [
+   "Манголія"
+  ],
+  "bg": [
+   "Монголия"
+  ],
+  "bn": [
+   "মঙ্গোলিয়া"
+  ],
+  "bo": [
+   "མོང་གོལ།"
+  ],
+  "bs": [
+   "Mongolija"
+  ],
+  "ca": [
+   "Mongòlia"
+  ],
+  "ckb": [
+   "مەنگۆلیا"
+  ],
+  "cs": [
+   "Mongolsko"
+  ],
+  "cy": [
+   "Mongolia"
+  ],
+  "da": [
+   "Mongoliet"
+  ],
+  "de": [
+   "Mongolei"
+  ],
+  "dv": [
+   "މޮންގޯލިއާ"
+  ],
+  "dz": [
+   "སོག་པོ་"
+  ],
+  "el": [
+   "Μογγολία"
+  ],
+  "en": [
+   "Mongolia"
+  ],
+  "eo": [
+   "Mongolio"
+  ],
+  "es": [
+   "Mongolia"
+  ],
+  "et": [
+   "Mongoolia"
+  ],
+  "eu": [
+   "Mongolia"
+  ],
+  "fa": [
+   "مغولستان"
+  ],
+  "fi": [
+   "Mongolia"
+  ],
+  "fj": [
+   "Mongolia"
+  ],
+  "fo": [
+   "Mongolia"
+  ],
+  "fr": [
+   "Mongolie"
+  ],
+  "ga": [
+   "an Mhongóil"
+  ],
+  "gl": [
+   "Mongolia"
+  ],
+  "gn": [
+   "Mongólia"
+  ],
+  "gu": [
+   "મંગોલિયા"
+  ],
+  "ha": [
+   "Mangolia"
+  ],
+  "he": [
+   "מונגוליה"
+  ],
+  "hi": [
+   "मंगोलिया"
+  ],
+  "hr": [
+   "Mongolija"
+  ],
+  "ht": [
+   "Mongoli"
+  ],
+  "hu": [
+   "Mongólia"
+  ],
+  "hy": [
+   "Մոնղոլիա"
+  ],
+  "id": [
+   "Mongolia"
+  ],
+  "is": [
+   "Mongólía"
+  ],
+  "it": [
+   "Mongolia"
+  ],
+  "ja": [
+   "モンゴル国"
+  ],
+  "ka": [
+   "მონღოლეთი"
+  ],
+  "kk": [
+   "Моңғолия"
+  ],
+  "kl": [
+   "Mongolia"
+  ],
+  "km": [
+   "ម៉ុងហ្គោលី"
+  ],
+  "kn": [
+   "ಮಂಗೋಲಿಯ"
+  ],
+  "ko": [
+   "몽골"
+  ],
+  "ku": [
+   "Mongolya"
+  ],
+  "ky": [
+   "Монголия"
+  ],
+  "lb": [
+   "Mongolei"
+  ],
+  "lo": [
+   "ປະເທດມົງໂກລີ"
+  ],
+  "lt": [
+   "Mongolija"
+  ],
+  "lv": [
+   "Mongolija"
+  ],
+  "mg": [
+   "Mongolia"
+  ],
+  "mi": [
+   "Mongōria"
+  ],
+  "mk": [
+   "Монголија"
+  ],
+  "ml": [
+   "മംഗോളിയ"
+  ],
+  "mn": [
+   "Монгол Улс"
+  ],
+  "mr": [
+   "मंगोलिया"
+  ],
+  "ms": [
+   "Mongolia"
+  ],
+  "mt": [
+   "Mongolja"
+  ],
+  "my": [
+   "မွန်ဂိုးလီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Mongolia"
+  ],
+  "ne": [
+   "मङ्गोलिया"
+  ],
+  "nl": [
+   "Mongolië"
+  ],
+  "om": [
+   "Mongooliyaa"
+  ],
+  "pa": [
+   "ਮੰਗੋਲੀਆ"
+  ],
+  "pl": [
+   "Mongolia"
+  ],
+  "ps": [
+   "منګوليا"
+  ],
+  "pt": [
+   "Mongólia"
+  ],
+  "qu": [
+   "Mungul suyu"
+  ],
+  "ro": [
+   "Mongolia"
+  ],
+  "ru": [
+   "Монголия"
+  ],
+  "rw": [
+   "Mongoliya"
+  ],
+  "sd": [
+   "منگوليا"
+  ],
+  "si": [
+   "මොංගෝලියාව"
+  ],
+  "sk": [
+   "Mongolsko"
+  ],
+  "sl": [
+   "Mongolija"
+  ],
+  "sm": [
+   "Monokolia"
+  ],
+  "sn": [
+   "Mongolia"
+  ],
+  "so": [
+   "Mongolia"
+  ],
+  "sq": [
+   "Mongolia"
+  ],
+  "sr": [
+   "Монголија"
+  ],
+  "sv": [
+   "Mongoliet"
+  ],
+  "sw": [
+   "Mongolia"
+  ],
+  "ta": [
+   "மங்கோலியா"
+  ],
+  "te": [
+   "మంగోలియా"
+  ],
+  "tg": [
+   "Муғулистон"
+  ],
+  "th": [
+   "ประเทศมองโกเลีย"
+  ],
+  "ti": [
+   "ሞንጎሊያ"
+  ],
+  "tk": [
+   "Mongoliýa"
+  ],
+  "tl": [
+   "Monggolya"
+  ],
+  "to": [
+   "Mongokōlia"
+  ],
+  "tr": [
+   "Moğolistan"
+  ],
+  "tt": [
+   "Монголия"
+  ],
+  "ug": [
+   "موڭغۇلىيە"
+  ],
+  "uk": [
+   "Монголія"
+  ],
+  "ur": [
+   "منگولیا"
+  ],
+  "uz": [
+   "Moʻgʻuliston"
+  ],
+  "vi": [
+   "Mông Cổ"
+  ],
+  "yo": [
+   "Mòngólíà"
+  ],
+  "zh": [
+   "蒙古国",
+   "蒙古國"
+  ],
+  "zu": [
+   "i-Mongolia"
+  ]
+ },
+ "variante": {
+  "en": [
+   "Mongol State",
+   "State of Mongolia"
+  ],
+  "eo": [
+   "Mongolujo",
+   "Ŝtato Mongolio",
+   "Ŝtato Mongolujo"
+  ],
+  "fr": [
+   "MGL",
+   "Mongalie",
+   "Mongolie-extérieure"
+  ],
+  "ga": [
+   "An Mhongóil"
+  ],
+  "ja": [
+   "モンゴル"
+  ],
+  "kk": [
+   "🇲🇳"
+  ],
+  "km": [
+   "ប្រទេសម៉ុងហ្គោលី",
+   "រដ្ឋម៉ុងហ្គោល",
+   "រដ្ឋម៉ុងហ្គោលី"
+  ],
+  "ko": [
+   "몽고"
+  ],
+  "mn": [
+   "Mongol Uls",
+   "Монгол"
+  ],
+  "nl": [
+   "Mongolie"
+  ],
+  "pt": [
+   "MGL",
+   "mn",
+   "🇲🇳"
+  ],
+  "sm": [
+   "Mogitolia"
+  ],
+  "sr": [
+   "Монгол Улс",
+   "Република Монголија"
+  ],
+  "zh": [
+   "外蒙古",
+   "蒙古",
+   "蒙古国",
+   "🇲🇳"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "منغولي",
+   "منغولية",
+   "منغوليون"
+  ],
+  "bn": [
+   "মঙ্গোলীয়"
+  ],
+  "ca": [
+   "mongol",
+   "mongola"
+  ],
+  "de": [
+   "Mongole",
+   "Mongolen",
+   "Mongolin",
+   "Mongolinnen"
+  ],
+  "en": [
+   "Mongol",
+   "Mongolian"
+  ],
+  "fr": [
+   "Mongol",
+   "Mongole"
+  ],
+  "ga": [
+   "Mongólach"
+  ],
+  "he": [
+   "מונגולי",
+   "מונגולית"
+  ],
+  "hu": [
+   "mongol"
+  ],
+  "it": [
+   "mongola",
+   "mongole",
+   "mongoli",
+   "mongolo"
+  ],
+  "pt": [
+   "mongol",
+   "mongólico"
+  ],
+  "ro": [
+   "mongol",
+   "mongoli",
+   "mongolă"
+  ],
+  "ru": [
+   "монгол",
+   "монголка",
+   "монголы"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Ulaanbaatar"
+  ],
+  "am": [
+   "ኡላዓን ባዓታር"
+  ],
+  "ar": [
+   "أولان باتور"
+  ],
+  "az": [
+   "Ulan-Bator"
+  ],
+  "be": [
+   "Улан-Батар"
+  ],
+  "bg": [
+   "Улан Батор"
+  ],
+  "bn": [
+   "উলানবাটর"
+  ],
+  "bo": [
+   "ཝུ་ལན་བ་ཐུར"
+  ],
+  "bs": [
+   "Ulan Bator"
+  ],
+  "ca": [
+   "Ulaanbaatar"
+  ],
+  "ckb": [
+   "ئولانباتۆر"
+  ],
+  "cs": [
+   "Ulánbátar"
+  ],
+  "cy": [
+   "Ulan Bator"
+  ],
+  "da": [
+   "Ulan Bator"
+  ],
+  "de": [
+   "Ulaanbaatar"
+  ],
+  "el": [
+   "Ουλάν Μπατόρ"
+  ],
+  "en": [
+   "Ulaanbaatar"
+  ],
+  "eo": [
+   "Ulanbatoro"
+  ],
+  "es": [
+   "Ulán Bator"
+  ],
+  "et": [
+   "Ulaanbaatar"
+  ],
+  "eu": [
+   "Ulan Bator"
+  ],
+  "fa": [
+   "اولان‌باتور"
+  ],
+  "fi": [
+   "Ulan Bator"
+  ],
+  "fr": [
+   "Oulan-Bator"
+  ],
+  "ga": [
+   "Ulánbátar"
+  ],
+  "gl": [
+   "Ulán Bátor"
+  ],
+  "gu": [
+   "ઉલાનબાતર"
+  ],
+  "ha": [
+   "Ulan Bato"
+  ],
+  "he": [
+   "אולן בטור"
+  ],
+  "hi": [
+   "उलानबातर"
+  ],
+  "hr": [
+   "Ulan Bator"
+  ],
+  "ht": [
+   "Oulan-Batò"
+  ],
+  "hu": [
+   "Ulánbátor"
+  ],
+  "hy": [
+   "Ուլան Բատոր"
+  ],
+  "id": [
+   "Ulaanbaatar"
+  ],
+  "is": [
+   "Úlan Bator"
+  ],
+  "it": [
+   "Ulan Bator"
+  ],
+  "ja": [
+   "ウランバートル"
+  ],
+  "ka": [
+   "ულან-ბატორი"
+  ],
+  "kk": [
+   "Ұланбатыр"
+  ],
+  "kl": [
+   "Ulan Bator"
+  ],
+  "km": [
+   "អ៊ូលេនបាធរ"
+  ],
+  "kn": [
+   "ಉಲಾನ್ ಬತೊರ್"
+  ],
+  "ko": [
+   "울란바타르"
+  ],
+  "ku": [
+   "Ûlan Bator"
+  ],
+  "ky": [
+   "Улан-Баатыр"
+  ],
+  "lb": [
+   "Ulan Bator"
+  ],
+  "lo": [
+   "ອູລານບາຕາ"
+  ],
+  "lt": [
+   "Ulan Batoras"
+  ],
+  "lv": [
+   "Ulanbatora"
+  ],
+  "mg": [
+   "Ulan Bator"
+  ],
+  "mi": [
+   "Ūrana Pāta"
+  ],
+  "mk": [
+   "Улан Батор"
+  ],
+  "ml": [
+   "ഉലാൻബാതാർ"
+  ],
+  "mn": [
+   "Улаанбаатар"
+  ],
+  "mr": [
+   "उलानबातर"
+  ],
+  "ms": [
+   "Ulan Bator"
+  ],
+  "mt": [
+   "Ulaanbaatar"
+  ],
+  "my": [
+   "ဦလန်ဘာတာမြို့"
+  ],
+  "nb": [
+   "Ulan Bator"
+  ],
+  "ne": [
+   "उलानबटोर"
+  ],
+  "nl": [
+   "Ulaanbaatar"
+  ],
+  "pa": [
+   "ਉਲਾਨ ਬਤੋਰ"
+  ],
+  "pl": [
+   "Ułan Bator"
+  ],
+  "ps": [
+   "اولان باتور"
+  ],
+  "pt": [
+   "Ulan Bator",
+   "Ulã Bator"
+  ],
+  "ro": [
+   "Ulaanbaatar"
+  ],
+  "ru": [
+   "Улан-Батор"
+  ],
+  "sd": [
+   "الان باتر"
+  ],
+  "si": [
+   "ඌෆා"
+  ],
+  "sk": [
+   "Ulanbátar"
+  ],
+  "sl": [
+   "Ulan Bator"
+  ],
+  "sn": [
+   "Ulaanbaatar"
+  ],
+  "so": [
+   "Ulan Bator"
+  ],
+  "sq": [
+   "Ulan Bator"
+  ],
+  "sr": [
+   "Улан Батор"
+  ],
+  "sv": [
+   "Ulan Bator"
+  ],
+  "sw": [
+   "Ulaanbaatar"
+  ],
+  "ta": [
+   "ஊலான் பாடோர்"
+  ],
+  "te": [
+   "ఊలాన్ బటోర్"
+  ],
+  "tg": [
+   "Улан-Батор"
+  ],
+  "th": [
+   "อูลานบาตาร์"
+  ],
+  "tk": [
+   "Ulan-Bator"
+  ],
+  "tl": [
+   "Ulan Bator"
+  ],
+  "to": [
+   "ʻUlani Patā"
+  ],
+  "tr": [
+   "Ulan Batur"
+  ],
+  "tt": [
+   "Улан-Батор"
+  ],
+  "ug": [
+   "Ulanbatur"
+  ],
+  "uk": [
+   "Улан-Батор"
+  ],
+  "ur": [
+   "اولان‌ باتور"
+  ],
+  "uz": [
+   "Ulan-Bator"
+  ],
+  "vi": [
+   "Ulaanbaatar"
+  ],
+  "yo": [
+   "Ulan Bator"
+  ],
+  "zh": [
+   "乌兰巴托",
+   "烏蘭巴托"
+  ],
+  "zu": [
+   "i-Ulaanbaatar"
+  ]
+ },
+ "region": {
+  "af": [
+   "Ulaanbaatar"
+  ],
+  "am": [
+   "ኡላዓን ባዓታር"
+  ],
+  "ar": [
+   "أولان باتور",
+   "محافظة أرخانغاي",
+   "محافظة أورخون",
+   "محافظة أوفس",
+   "محافظة أوفوخاناجي",
+   "محافظة أومنوغوفي",
+   "محافظة بايان-أولجي",
+   "محافظة بايانخونغور",
+   "محافظة بولغان",
+   "محافظة توف",
+   "محافظة جوفيسومبر",
+   "محافظة خنتي",
+   "محافظة خوفد",
+   "محافظة خوفسغول",
+   "محافظة درخان-وول",
+   "محافظة دورنود",
+   "محافظة دورنوغوفي",
+   "محافظة دوندغوفي",
+   "محافظة زافخان",
+   "محافظة سوخباتار",
+   "محافظة سيلنج",
+   "محافظة غوفي-ألتاي"
+  ],
+  "az": [
+   "Arxanqay",
+   "Bayan-Ölgiy",
+   "Bayanxonqor aymakı",
+   "Bulqan vilayəti",
+   "Darxan-Uul vilayəti",
+   "Dornod vilayəti",
+   "Dornoqovi vilayəti",
+   "Dundqovi vilayəti",
+   "Orxon vilayəti",
+   "Qovi-Altay vilayəti",
+   "Qovisümber vilayəti",
+   "Selenqe vilayəti",
+   "Süxbaatar vilayəti",
+   "Töv vilayəti",
+   "Ulan-Bator",
+   "Uvs",
+   "Xentiy vilayəti",
+   "Xovd aymakı",
+   "Xövsgöl vilayəti",
+   "Zavxan vilayəti",
+   "Ömnöqovi vilayəti",
+   "Övörxanqay vilayəti"
+  ],
+  "be": [
+   "Ара-Хангайскі аймак",
+   "Баян-Улэгэйскі аймак",
+   "Баян-Хангорскі аймак",
+   "Булган",
+   "Дарнод",
+   "Дархан-Уул",
+   "Заўхан",
+   "Убсунурскі аймак",
+   "Увэр-Хангайскі аймак",
+   "Улан-Батар",
+   "Хоўд",
+   "Цэнтральны аймак"
+  ],
+  "bg": [
+   "Архангай",
+   "Баян Йолгий",
+   "Баянхонгор",
+   "Булган",
+   "Гови Алтай",
+   "Гови Сумбер",
+   "Дархан Ул",
+   "Дорно Гови",
+   "Дорнод",
+   "Дунд Гови",
+   "Завхан",
+   "Йовьорхангай",
+   "Йомньо Гови",
+   "Орхон",
+   "Селенге",
+   "Сухе Батор",
+   "Тьов",
+   "Увс",
+   "Улан Батор",
+   "Хентий",
+   "Ховд",
+   "Хьовсгьол"
+  ],
+  "bn": [
+   "আর্খঙ্গাই প্রদেশ",
+   "উভস প্রদেশ",
+   "উলানবাটর",
+   "ওভোরখাঙ্গাই প্রদেশ",
+   "ওম্নোগোভি প্রদেশ",
+   "ওরকন প্রদেশ",
+   "খনিটি প্রদেশ",
+   "খবসগোল প্রদেশ",
+   "গোভি-আল্টাই প্রদেশ",
+   "গোভিসুম্বার প্রদেশ",
+   "জাবখান প্রদেশ",
+   "ডর্নড প্রদেশ",
+   "ডর্নোগোবি প্রদেশ",
+   "তভ প্রদেশ",
+   "দারখান-উল প্রদেশ",
+   "দুন্ডগোভি",
+   "বায়ান-ওলগি প্রদেশ",
+   "বায়ানকোংওর প্রদেশ",
+   "বুল্গান প্রদেশ",
+   "সুখবরত প্রদেশ",
+   "সেলেঙ্গে প্রদেশ"
+  ],
+  "bo": [
+   "ཝུ་ལན་བ་ཐུར"
+  ],
+  "bs": [
+   "Ulan Bator"
+  ],
+  "ca": [
+   "Arkhangai",
+   "Dornogovi",
+   "Província d'Orkhon",
+   "Província d'Ömnögovi",
+   "Província d'Övörkhangai",
+   "Província de Bayan-Ölgii",
+   "Província de Bulgan",
+   "Província de Darkhan-Uul",
+   "Província de Dornod",
+   "Província de Dundgovi",
+   "Província de Govi-Altai",
+   "Província de Govisümber",
+   "Província de Khentii",
+   "Província de Khovd",
+   "Província de Khövsgöl",
+   "Província de Selenge",
+   "Província de Sükhbaatar",
+   "Província de Töv",
+   "Província de Zavkhan",
+   "Ulaanbaatar",
+   "Uvs",
+   "província de Baiankhongor"
+  ],
+  "ckb": [
+   "ئولانباتۆر"
+  ],
+  "cs": [
+   "Bajanölgijský ajmag",
+   "Centrální ajmag",
+   "Chentij",
+   "Chovdský ajmag",
+   "Darchanúlský ajmag",
+   "Jihogobijský ajmag",
+   "Orchonský ajmag",
+   "Selengský ajmag",
+   "Severochangajský ajmag",
+   "Süchbátarský ajmag",
+   "Ulánbátar",
+   "Východní ajmag",
+   "Východogobijský ajmag"
+  ],
+  "cy": [
+   "Talaith Arkhangai",
+   "Talaith Bayan-Ölgii",
+   "Talaith Bayankhongor",
+   "Talaith Bulgan",
+   "Talaith Darkhan-Uul",
+   "Talaith Dornod",
+   "Talaith Dornogovi",
+   "Talaith Dundgovi",
+   "Talaith Govi-Altai",
+   "Talaith Govisümber",
+   "Talaith Khentii",
+   "Talaith Khovd",
+   "Talaith Khövsgöl",
+   "Talaith Orkhon",
+   "Talaith Selenge",
+   "Talaith Sükhbaatar",
+   "Talaith Töv",
+   "Talaith Uvs",
+   "Talaith Zavkhan",
+   "Talaith Ömnögovi",
+   "Talaith Övörkhangai",
+   "Ulan Bator"
+  ],
+  "da": [
+   "Arkhangaj",
+   "Bajan-Ölgij",
+   "Bajankhongor",
+   "Bulgan",
+   "Darkhan-Uul",
+   "Dornod",
+   "Dornogov",
+   "Dundgov",
+   "Gov-Altaj",
+   "Gov-Sümber",
+   "Khentij",
+   "Khovd",
+   "Khövsgöl",
+   "Orchon-Aimag",
+   "Selenge",
+   "Sükhbaatar",
+   "Töv",
+   "Ulan Bator",
+   "Uvs",
+   "Zavkhan",
+   "Ömnögov",
+   "Övörkhangaj"
+  ],
+  "de": [
+   "Archangai-Aimag",
+   "Bajan-Ölgii-Aimag",
+   "Bajanchongor-Aimag",
+   "Bulgan-Aimag",
+   "Chentii-Aimag",
+   "Chowd-Aimag",
+   "Chöwsgöl-Aimag",
+   "Darchan-Uul-Aimag",
+   "Dorno-Gobi-Aimag",
+   "Dornod-Aimag",
+   "Dsawchan-Aimag",
+   "Dund-Gobi-Aimag",
+   "Gobi-Altai-Aimag",
+   "Gobi-Sümber-Aimag",
+   "Orchon-Aimag",
+   "Selenge-Aimag",
+   "Süchbaatar-Aimag",
+   "Töw-Aimag",
+   "Ulaanbaatar",
+   "Uws-Aimag",
+   "Ömnö-Gobi-Aimag",
+   "Öwörchangai-Aimag"
+  ],
+  "el": [
+   "Αρκανγκάι",
+   "Γκοβισούμπερ",
+   "Γκόβι-Αλτάι",
+   "Ζαβκχάν",
+   "Κχοβσγκόλ",
+   "Μπαγιάν Ολγκίι",
+   "Μπαγιανκχονγκόρ",
+   "Μπούλγκαν",
+   "Νταρκχάν-Ουούλ",
+   "Ντορνογκόβι",
+   "Ντορνόντ",
+   "Ντουνγκόβι",
+   "Οβορκχανγκάι",
+   "Ομνογκόβι",
+   "Ορκόν",
+   "Ουβς",
+   "Ουλάν Μπατόρ",
+   "Σέλενγκε",
+   "Σουκχμπαατάρ",
+   "Τοβ",
+   "Χέντιι"
+  ],
+  "en": [
+   "Arkhangai Province",
+   "Bayan-Ölgii Province",
+   "Bayankhongor Province",
+   "Bulgan Province",
+   "Darkhan-Uul Province",
+   "Dornod Province",
+   "Dornogovi Province",
+   "Dundgovi Province",
+   "Govi-Altai Province",
+   "Govisümber Province",
+   "Khentii Province",
+   "Khovd Province",
+   "Khövsgöl Province",
+   "Orkhon Province",
+   "Province of Umnugobi",
+   "Selenge Province",
+   "Sükhbaatar Province",
+   "Töv Province",
+   "Ulaanbaatar",
+   "Uvs Province",
+   "Zavkhan Province",
+   "Övörkhangai Province"
+  ],
+  "eo": [
+   "Provinco Gobio-Altajo",
+   "Ulanbatoro"
+  ],
+  "es": [
+   "Arhangay",
+   "Bayan-Ölgiy",
+   "Bayanhongor",
+   "Bulgan",
+   "Darhan-Uul",
+   "Dornod",
+   "Dornogovi",
+   "Dundgovi",
+   "Govi-Altay",
+   "Govisümber",
+   "Hentiy",
+   "Hovd",
+   "Hövsgöl",
+   "Orhon",
+   "Selenge",
+   "Sühbaatar",
+   "Töv",
+   "Ulán Bator",
+   "Uvs",
+   "Zavhan",
+   "Ömnögovi",
+   "Övörhangay"
+  ],
+  "et": [
+   "Arhangaj aimakk",
+   "Bajan-Ölgij aimakk",
+   "Bajanhongori aimakk",
+   "Bulgani aimakk",
+   "Darhani aimakk",
+   "Dzavhani aimakk",
+   "Gobi Altai aimakk",
+   "Gov-Sümberi aimakk",
+   "Hentij aimakk",
+   "Hovdi aimakk",
+   "Hövsgöli aimakk",
+   "Ida-Gobi aimakk",
+   "Idaaimakk",
+   "Kesk-Gobi aimakk",
+   "Keskaimakk",
+   "Lõuna-Gobi aimakk",
+   "Orhoni aimakk",
+   "Selenge aimakk",
+   "Sühbaatari aimakk",
+   "Ulaanbaatar",
+   "Uvsi aimakk",
+   "Övörhangaj aimakk"
+  ],
+  "eu": [
+   "Dornod probintzia",
+   "Ulan Bator",
+   "Zavkhan probintzia"
+  ],
+  "fa": [
+   "استان آرخان",
+   "استان آرخانگای",
+   "استان اومنوگاوی",
+   "استان اوورخنگای",
+   "استان اووس",
+   "استان بایان خونگور",
+   "استان بایان-اولگی",
+   "استان بولگن",
+   "استان تو",
+   "استان خاود",
+   "استان خنتی",
+   "استان خووسگول",
+   "استان دارخن-یول",
+   "استان دارناد",
+   "استان دارناگاوی",
+   "استان دوندگاوی",
+   "استان زوخان",
+   "استان سلنگ",
+   "استان سوخباتر",
+   "استان گاوی-آلتای",
+   "استان گاوی‌سومبر",
+   "اولان‌باتور"
+  ],
+  "fi": [
+   "Arkhangai",
+   "Bajan-Ölgii",
+   "Bajanhongor",
+   "Bulgan",
+   "Darhan-Uul",
+   "Dornod",
+   "Dornogovi",
+   "Dundgovi",
+   "Govi-Altai",
+   "Govisumber",
+   "Hentii",
+   "Hovd",
+   "Hövsgöl",
+   "Orhon",
+   "Selenge",
+   "Sühbaatar",
+   "Tuv",
+   "Ulan Bator",
+   "Uvs",
+   "Zavhan",
+   "Ömnögovi",
+   "Övörhangai"
+  ],
+  "fr": [
+   "Arkhangai",
+   "Bayan-Ölgii",
+   "Bayankhongor",
+   "Bulgan",
+   "Darhan-Uul",
+   "Dornod",
+   "Dornogovi",
+   "Dundgovi",
+   "Govi-Altai",
+   "Govisümber",
+   "Khentii",
+   "Khovd",
+   "Khövsgöl",
+   "Orkhon",
+   "Oulan-Bator",
+   "Selenge",
+   "Sühbaatar",
+   "Töv",
+   "Uvs",
+   "Zavkhan",
+   "Ömnögovi",
+   "Övörkhangai"
+  ],
+  "ga": [
+   "Arkhangai",
+   "Bayan-Ölgii",
+   "Bulgan",
+   "Cúige Selenge",
+   "Darkhan-Uul",
+   "Dornod",
+   "Dundgovi",
+   "Govisümber",
+   "Khövsgöl",
+   "Orkhon",
+   "Ulánbátar",
+   "Övörkhangai"
+  ],
+  "gl": [
+   "Provincia de Govi-Altai",
+   "Provincia de Khentii",
+   "Provincia de Töv",
+   "Ulán Bátor",
+   "provincia de Zavkhan"
+  ],
+  "gu": [
+   "અર્ખંગાઈ પ્રાંત",
+   "ઉલાનબાતર",
+   "ઓમ્નોગોવિ પ્રાંત",
+   "ઓરખોન પ્રાંત",
+   "ઓવોખંગાઈ પ્રાંત",
+   "ખેંતી પ્રાંત",
+   "ખોવસ્ગોલ પ્રાંત",
+   "ગોવિ-અલ્તાઇ પ્રાંત",
+   "ગોવિસુમ્બર પ્રાંત",
+   "ઝવખાન પ્રાંત",
+   "ટોવ પ્રાંત",
+   "ડાર્ખન-ઉલ પ્રાંત",
+   "ડુન્ડગોવિ પ્રાંત",
+   "ડોર્નોગોવી પ્રાંત",
+   "ડોર્નોડ પ્રાંત",
+   "બાયંખોંગોર પ્રાંત",
+   "બાયન-ઓલ્ગી પ્રાંત",
+   "બુલ્ગન પ્રાંત",
+   "યુવ્સ પ્રાંત",
+   "સુખબાતર પ્રાંત",
+   "સેલેંગ પ્રાંત"
+  ],
+  "ha": [
+   "Ulan Bato"
+  ],
+  "he": [
+   "אובורחאנגאי",
+   "אובס",
+   "אולן בטור",
+   "אומנוגובי",
+   "אורחון",
+   "ארחאנגאי",
+   "באיין-אולגי",
+   "באיינחונגור",
+   "בולגאן",
+   "גובי-אלטאי",
+   "גוביסומבר",
+   "דונדגובי",
+   "דורנוגובי",
+   "דורנוד",
+   "דרחאן-אול",
+   "זבחאן",
+   "חובד",
+   "חובסגול",
+   "חנטי",
+   "טוב",
+   "סוחבאטאר",
+   "סלנגה"
+  ],
+  "hi": [
+   "अरख़ानगई प्रांत",
+   "उलानबातर",
+   "उव्स प्रांत",
+   "ओम्नोगोवी प्रांत",
+   "ओरख़ोन प्रान्त",
+   "ओवोरख़ानगई प्रांत",
+   "ख़ेन्ती प्रांत",
+   "ख़ोव्द प्रांत",
+   "ख़ोव्स्गोल प्रांत",
+   "गोवी-अल्ताई प्रांत",
+   "गोवीसुम्बेर प्रांत",
+   "ज़वख़ान प्रांत",
+   "तोव प्रांत",
+   "दरख़ान-ऊल प्रांत",
+   "दुन्दगोवी प्रांत",
+   "दोरनोगोवी प्रांत",
+   "दोरनोद प्रांत",
+   "बयान-ओलगी प्रांत",
+   "बयानख़ोंगोर प्रांत",
+   "बुल्गन प्रांत",
+   "सूखबातर",
+   "सेलेंगे प्रांत"
+  ],
+  "hr": [
+   "Ulan Bator"
+  ],
+  "ht": [
+   "Oulan-Batò"
+  ],
+  "hu": [
+   "Bajan-Ölgij tartomány",
+   "Bajanhongor tartomány",
+   "Bulgan tartomány",
+   "Darhan-Úl ajmag",
+   "Dzavhan tartomány",
+   "Dél-Góbi tartomány",
+   "Gobiszümber ajmag",
+   "Góbi-Altaj tartomány",
+   "Hentij tartomány",
+   "Hovd tartomány",
+   "Hövszgöl ajmag",
+   "Kelet-Góbi tartomány",
+   "Keleti tartomány",
+   "Központi tartomány",
+   "Közép-Góbi tartomány",
+   "Orhon tartomány",
+   "Szelenge ajmag",
+   "Szühebátor ajmag",
+   "Ulánbátor",
+   "Uvsz tartomány",
+   "Észak-Hangáj tartomány",
+   "Övörhangaj ajmag"
+  ],
+  "hy": [
+   "Բայան Ուլգի",
+   "Դորնոդ",
+   "Դունդգով",
+   "Զավհան",
+   "Խենթիի",
+   "Խովդի շրջան",
+   "Խուվսգել",
+   "Ուլան Բատոր",
+   "Ուվերխանգայ",
+   "Ուվս",
+   "Սելենգե",
+   "Տուվե"
+  ],
+  "id": [
+   "Provinsi Arkhangai",
+   "Provinsi Bayan-Ölgii",
+   "Provinsi Bayankhongor",
+   "Provinsi Bulgan",
+   "Provinsi Darkhan-Uul",
+   "Provinsi Dornod",
+   "Provinsi Dornogovi",
+   "Provinsi Dundgovi",
+   "Provinsi Govi-Altai",
+   "Provinsi Govisümber",
+   "Provinsi Khentii",
+   "Provinsi Khovd",
+   "Provinsi Khövsgöl",
+   "Provinsi Orkhon",
+   "Provinsi Selenge",
+   "Provinsi Sükhbaatar",
+   "Provinsi Töv",
+   "Provinsi Uvs",
+   "Provinsi Zavkhan",
+   "Provinsi Ömnögovi",
+   "Provinsi Övörkhangai",
+   "Ulaanbaatar"
+  ],
+  "is": [
+   "Úlan Bator"
+  ],
+  "it": [
+   "Ulan Bator",
+   "provincia del Bajan-Ôlgij",
+   "provincia del Dornod",
+   "provincia del Dornogov'",
+   "provincia del Dundgov'",
+   "provincia del Gov'-Altaj",
+   "provincia del Gov'-Sùmbėr",
+   "provincia del Hôvsgôl",
+   "provincia del Hėntij",
+   "provincia del Sėlėngė",
+   "provincia del Tôv",
+   "provincia del Zavhan",
+   "provincia del Ôvôrhangaj",
+   "provincia dell'Arhangaj",
+   "provincia dell'Orhon",
+   "provincia dell'Uvs",
+   "provincia dell'Ômnôgov'",
+   "provincia di Bajanhongor",
+   "provincia di Bulgan",
+   "provincia di Darhan-Uul",
+   "provincia di Hovd",
+   "provincia di Sùhbaatar"
+  ],
+  "ja": [
+   "アルハンガイ県",
+   "ウブルハンガイ県",
+   "ウムヌゴビ県",
+   "ウランバートル",
+   "オブス県",
+   "オルホン県",
+   "ゴビスンベル県",
+   "ゴビ・アルタイ県",
+   "ザブハン県",
+   "スフバートル県",
+   "セレンゲ県",
+   "ダルハン・オール県",
+   "トゥブ県",
+   "ドルノゴビ県",
+   "ドルノド県",
+   "ドンドゴビ県",
+   "バヤンホンゴル県",
+   "バヤン・ウルギー県",
+   "フブスグル県",
+   "ヘンティー県",
+   "ホブド県",
+   "ボルガン県"
+  ],
+  "ka": [
+   "არახანგაის აიმაკი",
+   "ბაიან-ულგიი",
+   "ბაიანხონგორის აიმაკი",
+   "ბულგანის აიმაკი",
+   "გობი-ალთაი",
+   "გობი-სუმბერი",
+   "დარხან-უული",
+   "დორნოგოვი",
+   "დორნოდი",
+   "დუნდგოვი",
+   "ზავხანი",
+   "ორხონის აიმაკი",
+   "სელენგე",
+   "სუხე-ბატორის აიმაკი",
+   "ტუვე",
+   "უვერხანგაი",
+   "უვსის აიმაკი",
+   "ულან-ბატორი",
+   "უმნეგოვი",
+   "ხენტიი",
+   "ხოვდის აიმაკი",
+   "ხუვსგელი"
+  ],
+  "kk": [
+   "Баян-Өлгий аймағы",
+   "Говь Алтай аймағы",
+   "Дорнод",
+   "Завхан аймағы",
+   "Орхон облысы",
+   "Увс аймағы",
+   "Ховда аймағы",
+   "Хөвсгөл аймағы",
+   "Ұланбатыр"
+  ],
+  "kl": [
+   "Ulan Bator"
+  ],
+  "km": [
+   "អ៊ូលេនបាធរ"
+  ],
+  "kn": [
+   "ಅರ್ಖಂಗೈ ಪ್ರಾಂತ್ಯ",
+   "ಆರ್ಖೋನ್ ಪ್ರಾಂತ್ಯ",
+   "ಉಲಾನ್ ಬತೊರ್",
+   "ಒಮ್ನೊಗೊವಿ ಪ್ರಾಂತ್ಯ",
+   "ಓವೊರ್ಖಂಗೈ ಪ್ರಾಂತ್ಯ",
+   "ಕೆಂಥಿ ಪ್ರಾಂತ್ಯ",
+   "ಖೊವಾಸ್ಗೋಲ್ ಪ್ರಾಂತ್ಯ",
+   "ಗೋವಿ-ಆಲ್ಟಾಯ್ ಪ್ರಾಂತ್ಯ",
+   "ಗೋವಿಶಂಬರ್ ಪ್ರಾಂತ್ಯ",
+   "ಜವಕನ್ ಪ್ರಾಂತ್ಯ",
+   "ಟೊವ್ ಪ್ರಾಂತ್ಯ",
+   "ಡರ್ಖನ್-ಉಲ್ ಪ್ರಾಂತ್ಯ",
+   "ಡುಂಡ್ಗೊವಿ ಪ್ರಾಂತ್ಯ",
+   "ಡೊರ್ನಾಡ್ ಪ್ರಾಂತ್ಯ",
+   "ಡೊರ್ನೊಗೊವಿ ಪ್ರಾಂತ್ಯ",
+   "ಬುಲ್ಗನ್ ಪ್ರಾಂತ್ಯ",
+   "ಬೇಯಾನ್-ಒಲ್ಗಿ ಪ್ರಾಂತ್ಯ",
+   "ಬೇಯಾನ್ಖೊಂಗೋರ್ ಪ್ರಾಂತ್ಯ",
+   "ಯುವಾಸ್ ಪ್ರಾಂತ್ಯ",
+   "ಸುಖಾಬಾಟರ್ ಪ್ರಾಂತ್ಯ",
+   "ಸೆಲೆಂಗ ಪ್ರಾಂತ್ಯ"
+  ],
+  "ko": [
+   "고비숨베르도",
+   "고비알타이도",
+   "다르항올도",
+   "더르너고비도",
+   "더르너드도",
+   "동드고비도",
+   "바잉울기도",
+   "바잉헝거르도",
+   "볼강도",
+   "셀렝게도",
+   "수흐바타르도",
+   "아르항가이도",
+   "오르홍도",
+   "오브스도",
+   "우므느고비도",
+   "우부르항가이도",
+   "울란바타르",
+   "자브항도",
+   "투브도",
+   "허브드도",
+   "헹티도",
+   "후브스굴도"
+  ],
+  "ku": [
+   "Ûlan Bator"
+  ],
+  "ky": [
+   "Бай-Өлкө",
+   "Дархан-Уул аймагы",
+   "Сэлэнгэ аймагы",
+   "Сүхбаатар аймагы",
+   "Төв аймагы",
+   "Увс аймагы",
+   "Улан-Баатыр",
+   "Ховд аймагы",
+   "Хэнтий аймагы",
+   "Хөвсгөл аймагы",
+   "Өвөрхангай аймагы"
+  ],
+  "lb": [
+   "Ulan Bator"
+  ],
+  "lo": [
+   "ອູລານບາຕາ"
+  ],
+  "lt": [
+   "Archangajaus aimakas",
+   "Bajan Ulegėjaus aimakas",
+   "Bajanchongoro aimakas",
+   "Bulgano aimakas",
+   "Chentėjaus aimakas",
+   "Chubsugulo aimakas",
+   "Darchan Ulo aimakas",
+   "Dornodo aimakas",
+   "Dzabchano aimakas",
+   "Gobio Altajaus aimakas",
+   "Gobisumbero aimakas",
+   "Kobdo aimakas",
+   "Orchono aimakas",
+   "Pietinio Changajaus aimakas",
+   "Pietų Gobio aimakas",
+   "Rytų Gobio aimakas",
+   "Selengės aimakas",
+   "Suche Batoro aimakas",
+   "Tiobo aimakas",
+   "Ubso aimakas",
+   "Ulan Batoras",
+   "Vidurinio Gobio aimakas"
+  ],
+  "lv": [
+   "Arhangaja aimaks",
+   "Austrumgobi aimaks",
+   "Bajanhongoras aimaks",
+   "Bajanulgī aimaks",
+   "Bulganas aimaks",
+   "Darhanūlas aimaks",
+   "Dienvidgobi aimaks",
+   "Dornodo province",
+   "Dzavhanas aimaks",
+   "Gobi Altaja aimaks",
+   "Govisumberas aimaks",
+   "Henteja aimaks",
+   "Hovdas aimaks",
+   "Huvsgula aimaks",
+   "Orhonas aimaks",
+   "Selengas aimaks",
+   "Suhebatoras aimaks",
+   "Tuves aimaks",
+   "Ulanbatora",
+   "Uvsas aimaks",
+   "Uvurhangaja aimaks",
+   "Vidusgobi aimaks"
+  ],
+  "mg": [
+   "Ulan Bator"
+  ],
+  "mi": [
+   "Ūrana Pāta"
+  ],
+  "mk": [
+   "Архангај",
+   "Бајан-Олги",
+   "Бајанхонгор",
+   "Булган",
+   "Гови-Алтај",
+   "Говисумбер",
+   "Дархан-Ул",
+   "Дорногови",
+   "Дорнод",
+   "Дундгови",
+   "Завхан",
+   "Оворхангај",
+   "Омногови",
+   "Орхон",
+   "Селенге",
+   "Сухбатар",
+   "Тов",
+   "Увс",
+   "Улан Батор",
+   "Хентиј",
+   "Ховд",
+   "Ховсгол"
+  ],
+  "ml": [
+   "ഉലാൻബാതാർ"
+  ],
+  "mn": [
+   "Архангай",
+   "Баян-Өлгий",
+   "Баянхонгор",
+   "Булган",
+   "Говь-Алтай",
+   "Говьсүмбэр",
+   "Дархан-Уул",
+   "Дорноговь",
+   "Дорнод",
+   "Дундговь",
+   "Завхан",
+   "Орхон",
+   "Сэлэнгэ",
+   "Сүхбаатар",
+   "Төв",
+   "Увс",
+   "Улаанбаатар",
+   "Ховд",
+   "Хэнтий",
+   "Хөвсгөл",
+   "Өвөрхангай",
+   "Өмнөговь"
+  ],
+  "mr": [
+   "अर्खांगई प्रांत",
+   "उलानबातर",
+   "ओमनोगोवी प्रांत",
+   "ओरखोन प्रांत",
+   "ओवोरखांगाई प्रांत",
+   "खेतीई प्रांत",
+   "खोव्स्ग्लल प्रांत",
+   "गोवि-अल्ताई प्रांत",
+   "गोविस्कुंबेर प्रांत",
+   "झवखान प्रांत",
+   "टॉव प्रांत",
+   "डॉर्नोगोवी प्रांत",
+   "डोर्नोड प्रांत",
+   "दारखान-उूल प्रांत",
+   "दुंडगोई प्रांत",
+   "बायान-ऑल्जी प्रांत",
+   "बायानखोंगोर प्रांत",
+   "बुल्गान प्रांत",
+   "यूव्हस प्रांत",
+   "शुबब्बर प्रांत",
+   "सेलेझिंग प्रांत"
+  ],
+  "ms": [
+   "Arkhangai Province",
+   "Bayan-Olgii Province",
+   "Bayankhongor Province",
+   "Bulgan Province",
+   "Darkhan-Uul Province",
+   "Dornod Province",
+   "Dundgovi Province",
+   "Govi-Altai Province",
+   "Govisumber Province",
+   "Khentii Province",
+   "Khovsgol Province",
+   "Omnogovi Province",
+   "Ovorkhangai Province",
+   "Selenge Province",
+   "Sukhbaatar Province",
+   "Tov Province",
+   "Ulan Bator",
+   "Uvs Province",
+   "Wilayah Dornogovi",
+   "Wilayah Orkhon",
+   "Zavkhan Province"
+  ],
+  "mt": [
+   "Ulaanbaatar"
+  ],
+  "my": [
+   "ဦလန်ဘာတာမြို့"
+  ],
+  "nb": [
+   "Arkhangaj",
+   "Bajan-Ölgij",
+   "Bajankhongor",
+   "Bulgan",
+   "Darkhan-Uul",
+   "Dornod",
+   "Dornogov",
+   "Dundgov",
+   "Gov-Altaj",
+   "Gov-Sümber",
+   "Khentij",
+   "Khovd",
+   "Khövsgöl",
+   "Orkhon",
+   "Selenge",
+   "Sükhbaatar",
+   "Töv",
+   "Ulan Bator",
+   "Uvs",
+   "Zavkhan",
+   "Ömnögov",
+   "Övörkhangaj"
+  ],
+  "ne": [
+   "उलानबटोर"
+  ],
+  "nl": [
+   "Ajmag Bulgan",
+   "Ajmag Hovd",
+   "Arhangaj",
+   "Bajan-Ölgi",
+   "Bajanhongor",
+   "Darhan-Uul",
+   "Dornod",
+   "Dornogovĭ",
+   "Dundgovĭ",
+   "Govĭ-Altaj",
+   "Govĭsümber",
+   "Henti",
+   "Hövsgöl",
+   "Orhon",
+   "Selenge",
+   "Sühbaatar",
+   "Töv",
+   "Ulaanbaatar",
+   "Uvs",
+   "Zavhan",
+   "Ömnögovĭ",
+   "Övörhangaj"
+  ],
+  "pa": [
+   "ਉਲਾਨ ਬਤੋਰ"
+  ],
+  "pl": [
+   "Ajmak bajanchongorski",
+   "Ajmak bajanolgijski",
+   "Ajmak bulgański",
+   "Ajmak centralny",
+   "Ajmak chentejski",
+   "Ajmak chubsugulski",
+   "Ajmak darchański",
+   "Ajmak dzawchański",
+   "Ajmak gobijsko-ałtajski",
+   "Ajmak gobijsko-sumberski",
+   "Ajmak kobdoski",
+   "Ajmak orchoński",
+   "Ajmak południowochangajski",
+   "Ajmak południowogobijski",
+   "Ajmak północnochangajski",
+   "Ajmak selengijski",
+   "Ajmak suchebatorski",
+   "Ajmak uwski",
+   "Ajmak wschodni",
+   "Ajmak wschodniogobijski",
+   "Ajmak środkowogobijski",
+   "Ułan Bator"
+  ],
+  "ps": [
+   "اولان باتور"
+  ],
+  "pt": [
+   "Arkhangay",
+   "Bayan-Ölgiy",
+   "Bayankhongor",
+   "Bulgan",
+   "Darhan-Uul",
+   "Dornod",
+   "Dornogovĭ",
+   "Dundgovĭ",
+   "Govi-Altay",
+   "Govĭsümber",
+   "Khentiy",
+   "Khovd",
+   "Khövsgöl",
+   "Orhon",
+   "Selenge",
+   "Sükhbaatar",
+   "Töv",
+   "Ulan Bator",
+   "Ulã Bator",
+   "Uvs",
+   "Zavkhan",
+   "Ömnögovĭ",
+   "Övörkhangay"
+  ],
+  "ro": [
+   "Archangai-Aimag",
+   "Bajan-Ölgii-Aimag",
+   "Bajanchongor-Aimag",
+   "Bulgan-Aimag",
+   "Chentii-Aimag",
+   "Chowd-Aimag",
+   "Chöwsgöl-Aimag",
+   "Darchan-Uul-Aimag",
+   "Dorno-Gobi-Aimag",
+   "Dornod-Aimag",
+   "Dund-Gobi-Aimag",
+   "Gobi-Altai-Aimag",
+   "Gobi-Sümber-Aimag",
+   "Orchon-Aimag",
+   "Selenge-Aimag",
+   "Süchbaatar-Aimag",
+   "Töw-Aimag",
+   "Ulaanbaatar",
+   "Uws-Aimag",
+   "Zawchan-Aimag",
+   "Ömnö-Gobi-Aimag",
+   "Öwörchangai-Aimag"
+  ],
+  "ru": [
+   "Архангай",
+   "Баян-Улгий",
+   "Баянхонгор",
+   "Булган",
+   "Говь-Алтай",
+   "Говь-Сумбэр",
+   "Дархан-Уул",
+   "Дорноговь",
+   "Дорнод",
+   "Дундговь",
+   "Завхан",
+   "Орхон",
+   "Сухэ-Батор",
+   "Сэлэнгэ",
+   "Туве",
+   "Уверхангай",
+   "Увс",
+   "Улан-Батор",
+   "Умнеговь",
+   "Ховд",
+   "Хувсгел",
+   "Хэнтий"
+  ],
+  "sd": [
+   "الان باتر"
+  ],
+  "si": [
+   "අර්ක්ගන්ගයි පළාත",
+   "උව්ස් පළාත",
+   "ඌෆා",
+   "ඔර්ක්හොන් පළාත",
+   "ඔවෝර්ඛන්ගායි පළාත",
+   "ඕම්නොගොවී පළාත",
+   "කොව්ස්ගෝල් පළාත",
+   "ඛේන්ටි පළාත",
+   "ගොවි-අල්ටයි පළාත",
+   "ගොවිසම්බර් පළාත",
+   "ටෝව් පළාත",
+   "ඩන්ඩ්ගොවි පළාත",
+   "ඩර්ක්හන්-ඌල් පළාත",
+   "ඩොර්නෝගොවි පළාත",
+   "දොර්නොඩ් පළාත",
+   "බයන්කොන්ඝෝර් පළාත",
+   "බයාන්-ඔල්ගි පළාත",
+   "බුල්ගාන් පළාත",
+   "සව්ඛාන් [පළාත",
+   "සුක්බාතර් පළාත",
+   "සෙලෙන්ගේ පළාත"
+  ],
+  "sk": [
+   "Ulanbátar"
+  ],
+  "sl": [
+   "Arhangaj Ajmag",
+   "Khövsgöl",
+   "Provinca Južni Gobi",
+   "Ulan Bator",
+   "Övörhangaj"
+  ],
+  "sn": [
+   "Ulaanbaatar"
+  ],
+  "so": [
+   "Ulan Bator"
+  ],
+  "sq": [
+   "Ulan Bator"
+  ],
+  "sr": [
+   "Архангај",
+   "Бајан-Улгиј",
+   "Бајанхонгор",
+   "Булган",
+   "Гови-Алтај",
+   "Дархан-Ул",
+   "Дорногови",
+   "Дорнод",
+   "Дундгови",
+   "Увс",
+   "Улан Батор"
+  ],
+  "sv": [
+   "Archangaj",
+   "Bajan-Ölgij",
+   "Bajanchongor",
+   "Bulgan",
+   "Chentij",
+   "Chovd",
+   "Chövsgöl",
+   "Darchan-Uul",
+   "Dornod",
+   "Dornogobi",
+   "Dundgobi",
+   "Dzavchan",
+   "Gobi-Altaj",
+   "Gobi-Sümber",
+   "Orchon",
+   "Selenga",
+   "Süchbaatar",
+   "Töv",
+   "Ulan Bator",
+   "Uvs",
+   "Ömnögobi",
+   "Övörchangaj"
+  ],
+  "sw": [
+   "Ulaanbaatar"
+  ],
+  "ta": [
+   "ஆர்க்கன்காய் மாகாணம்",
+   "உவ்ஸ் மாகாணம்",
+   "ஊலான் பாடோர்",
+   "ஒம்நகோவி மாகாணம்",
+   "ஒவொர்க்ஹங்கை மாகாணம்",
+   "ஓர்க்ஹன் மாகாணம்",
+   "கென்டீ மாகாணம்",
+   "கொவிசும்பேர் மாகாணம்",
+   "கோவி -அல்டை மாகாணம்",
+   "க்ஹோவஸ்கொல் மாகாணம்",
+   "சவ்கான் மாகாணம்",
+   "சுக்ஹபாதர் மாகாணம்",
+   "செலெங்கே மாகாணம்",
+   "டார்க்கின்-யூல் மாகாணம்",
+   "டுண்ட்கோவி மாகாணம்",
+   "டொரினோகோவி மாகாணம்",
+   "டோர்னோட் மாகாணம்",
+   "டோவ் மாகாணம்",
+   "பாயான் -ஒல்கிய் மாகாணம்",
+   "பாய்நக்ஹோங்கோர் மாகாணம்",
+   "புல்கண் மாகாணம்"
+  ],
+  "te": [
+   "అర్కాంగై ప్రావిన్స్",
+   "ఆర్ఖోన్ ప్రావిన్స్",
+   "ఊలాన్ బటోర్",
+   "ఓమ్నోగోవి ప్రావిన్స్",
+   "ఓవర్కాంగై ప్రావిన్స్",
+   "ఖేంటీ ప్రావిన్స్",
+   "ఖోవస్‌గోల్ ప్రావిన్స్",
+   "గోవి-అల్టాయి ప్రావిన్స్",
+   "గోవిసుంబర్ ప్రావిన్స్",
+   "జావఖాన్ ప్రావిన్స్",
+   "టోవ్ ప్రావిన్స్",
+   "డర్ఖన్-ఉల్-ప్రావిన్స్",
+   "డోర్నోగోవి ప్రావిన్స్",
+   "డోర్నోడ్ ప్రావిన్స్",
+   "దుండ్గోవి ప్రావిన్స్",
+   "బయాన్-ఓల్గీ ప్రావిన్స్",
+   "బయాన్కోంగర్ ప్రావిన్స్",
+   "బుల్గాన్ ప్రావిన్స్",
+   "యువిస్ ప్రావిన్స్",
+   "సుఖ్‌బాతర్ ప్రావిన్స్",
+   "సెలెంజి ప్రావిన్స్"
+  ],
+  "tg": [
+   "Вилояти Архангай",
+   "Вилояти Баян-Олгий",
+   "Вилояти Баянхонгор",
+   "Вилояти Булган",
+   "Вилояти Гов-Алтай",
+   "Вилояти Гов-Сумбер",
+   "Вилояти Дархан-Уул",
+   "Вилояти Дорногов",
+   "Вилояти Дорнод",
+   "Вилояти Дундгов",
+   "Вилояти Завхан",
+   "Вилояти Овoрхангай",
+   "Вилояти Омногов",
+   "Вилояти Орхон",
+   "Вилояти Селенге",
+   "Вилояти Сухбаатар",
+   "Вилояти Тoв",
+   "Вилояти Увс",
+   "Вилояти Хoвсгoл",
+   "Вилояти Хентий",
+   "Вилояти Ховд",
+   "Улан-Батор"
+  ],
+  "th": [
+   "จังหวัดซาวค์",
+   "จังหวัดซือบาตาร์",
+   "จังหวัดดอร์นอด",
+   "จังหวัดดอร์โนโกวี",
+   "จังหวัดดาร์ฮาน-อูล",
+   "จังหวัดดุนด์โกวิ",
+   "จังหวัดบัลแกน",
+   "จังหวัดบายัน-เอิลกี",
+   "จังหวัดบายันคนกอร์",
+   "จังหวัดออมโนโกวิ",
+   "จังหวัดออร์คอน",
+   "จังหวัดอาร์ฮังไก",
+   "จังหวัดอุฟส์",
+   "จังหวัดเซเลงเก",
+   "จังหวัดเฮ็นตี",
+   "จังหวัดโกฟโกล",
+   "จังหวัดโกวิ-อัลไต",
+   "จังหวัดโกวิซัมเบอร์",
+   "จังหวัดโตว",
+   "จังหวัดโอเวอคันใจ",
+   "อูลานบาตาร์"
+  ],
+  "tk": [
+   "Ulan-Bator"
+  ],
+  "tl": [
+   "Bayankhongor Province",
+   "Dornod Province",
+   "Dornogovi Province",
+   "Dundgovi Province",
+   "Govi-Altai Province",
+   "Govisümber Province",
+   "Khentii Province",
+   "Khovd Province",
+   "Khövsgöl Province",
+   "Lalawigan ng Arkhangai",
+   "Lalawigan ng Bayan-Ölgii",
+   "Lalawigan ng Bulgan",
+   "Lalawigan ng Darkhan-Uul",
+   "Orkhon Province",
+   "Selenge Province",
+   "Sükhbaatar Province",
+   "Töv Province",
+   "Ulan Bator",
+   "Uvs Province",
+   "Zavkhan Province",
+   "Ömnögovi Province",
+   "Övörkhangai Province"
+  ],
+  "to": [
+   "ʻUlani Patā"
+  ],
+  "tr": [
+   "Arhangay",
+   "Bayan Ölgii ili",
+   "Bayanhongor",
+   "Bulgan",
+   "Darhan-Ul",
+   "Dornod",
+   "Dornogobi",
+   "Dundgobi",
+   "Gobi-Altay",
+   "Gobisümber",
+   "Hentii ili",
+   "Hovd",
+   "Hövsgöl",
+   "Orhun",
+   "Selenge",
+   "Sühbatur",
+   "Tuv",
+   "Ulan Batur",
+   "Umnugobi",
+   "Uvs",
+   "Zavhan",
+   "Övörhangay"
+  ],
+  "tt": [
+   "Süxbaatar (aymaq)",
+   "Улан-Батор"
+  ],
+  "ug": [
+   "Ulanbatur"
+  ],
+  "uk": [
+   "Архангай",
+   "Баян-Улгий",
+   "Баянхонгор",
+   "Булган",
+   "Говь-Алтай",
+   "Говь-Сумбер",
+   "Дархан-Уул",
+   "Дорноговь",
+   "Дорнод",
+   "Дундговь",
+   "Завхан",
+   "Орхон",
+   "Селенге",
+   "Сухе-Батор",
+   "Туве",
+   "Уверхангай",
+   "Увс",
+   "Улан-Батор",
+   "Умнеговь",
+   "Хентій",
+   "Ховд",
+   "Хувсгел"
+  ],
+  "ur": [
+   "ارخانگائی صوبہ",
+   "ارخون صوبہ",
+   "اولان‌ باتور",
+   "اومنوگووی صوبہ",
+   "اوورخانگائی صوبہ",
+   "بلگان صوبہ",
+   "بیان-اولگی صوبہ",
+   "بیانخونگور صوبہ",
+   "توو صوبہ",
+   "خنتی صوبہ",
+   "خوود صوبہ",
+   "خووسگول صوبہ",
+   "درخان-اول صوبہ",
+   "دورنود صوبہ",
+   "دورنوگووی صوبہ",
+   "دوندگووی صوبہ",
+   "زاوخان صوبہ",
+   "سخباتار صوبہ",
+   "سیلینگی صوبہ",
+   "گووی-التائی صوبہ",
+   "گوویسمبر صوبہ",
+   "یوس صوبہ"
+  ],
+  "uz": [
+   "Ulan-Bator"
+  ],
+  "vi": [
+   "Arkhangai",
+   "Bayan-Ölgii",
+   "Bayankhongor",
+   "Bulgan",
+   "Darkhan-Uul",
+   "Dornod",
+   "Dornogovi",
+   "Dundgovi",
+   "Govi-Altai",
+   "Govisümber",
+   "Khentii",
+   "Khovd",
+   "Orkhon",
+   "Selenge",
+   "Sükhbaatar",
+   "Töv",
+   "Tỉnh Khovsgol",
+   "Ulaanbaatar",
+   "Uvs",
+   "Zavkhan",
+   "Ömnögovi",
+   "Övörkhangai"
+  ],
+  "yo": [
+   "Ulan Bator"
+  ],
+  "zh": [
+   "东戈壁省",
+   "东方省",
+   "中央省",
+   "中戈壁省",
+   "乌兰巴托",
+   "乌布苏省",
+   "前杭愛省",
+   "前杭爱省",
+   "南戈壁省",
+   "后杭爱省",
+   "巴彥洪戈爾省",
+   "巴彥烏列蓋省",
+   "巴彦乌列盖省",
+   "巴彦洪戈尔省",
+   "布尔干省",
+   "布爾干省",
+   "库苏古尔省",
+   "庫蘇古爾省",
+   "後杭愛省",
+   "戈壁苏木贝尔省",
+   "戈壁蘇木貝爾省",
+   "戈壁阿尔泰省",
+   "戈壁阿爾泰省",
+   "扎布汗省",
+   "東戈壁省",
+   "東方省",
+   "烏布蘇省",
+   "烏蘭巴托",
+   "科布多省",
+   "肯特省",
+   "色楞格省",
+   "苏赫巴托尔省",
+   "蘇赫巴托爾省",
+   "达尔汗乌勒省",
+   "鄂尔浑省",
+   "鄂爾渾省"
+  ],
+  "zu": [
+   "i-Ulaanbaatar"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Darkhan",
+   "Erdenet",
+   "Ulaanbaatar"
+  ],
+  "am": [
+   "ኡላዓን ባዓታር"
+  ],
+  "ar": [
+   "ألياستاي",
+   "أولان باتور",
+   "أولانغوم",
+   "أولجي",
+   "إردنيت",
+   "التاي",
+   "بارون-اورت",
+   "بيانهونجور",
+   "تستسرليغ",
+   "تشويبالسان",
+   "خوفد",
+   "دارخان",
+   "دالانزاغاد",
+   "زونمود",
+   "سينشند",
+   "شوير، منغوليا"
+  ],
+  "az": [
+   "Baruun-Urt",
+   "Bayanxonqor",
+   "Erdenet",
+   "Ulan-Bator",
+   "Xovd"
+  ],
+  "be": [
+   "Даланзадгад",
+   "Дархан",
+   "Зуунмад",
+   "Мурэн",
+   "Сухэ-Батар",
+   "Улан-Батар",
+   "Цэцэрлэг",
+   "Чайбалсан",
+   "Эрдэнэт"
+  ],
+  "bg": [
+   "Барун Урт",
+   "Дархан",
+   "Ерденет",
+   "Мьорьон",
+   "Сайншанд",
+   "Сухе Батор",
+   "Улаангом",
+   "Улан Батор",
+   "Улястай",
+   "Ховд",
+   "Чойбалсан",
+   "Чойр"
+  ],
+  "bn": [
+   "আল্টায়",
+   "ইউলিয়াস্তাই",
+   "উলাঙ্গম",
+   "উলানবাটর",
+   "এরদেনেত",
+   "ওলজি",
+   "কোয়াই, মঙ্গোলিয়া",
+   "খভদ্",
+   "চৌইবালসান",
+   "জ্যুনমোদ",
+   "টেটসেরলেগ",
+   "ডারখান",
+   "ডালানজাদ্গাদ",
+   "বারুন-উর্ত",
+   "বেয়াঙ্কুনগর",
+   "সাইন্হ্যান্ড"
+  ],
+  "bo": [
+   "ཝུ་ལན་བ་ཐུར"
+  ],
+  "bs": [
+   "Hovd",
+   "Ulan Bator"
+  ],
+  "ca": [
+   "Altai (ciutat)",
+   "Arvaikheer",
+   "Baiankhongor",
+   "Baruun-Urt",
+   "Choibalsan",
+   "Choir",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Sainshand",
+   "Sükhbaatar",
+   "Tsetserleg",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastai",
+   "Zuunmod",
+   "Ölgii"
+  ],
+  "ckb": [
+   "ئولانباتۆر"
+  ],
+  "cs": [
+   "Altaj",
+   "Arvajchér",
+   "Bajanchongor",
+   "Barún-Urt",
+   "Cecerleg",
+   "Chovd",
+   "Dalanzadgad",
+   "Darchan",
+   "Erdenet",
+   "Mörön",
+   "Sajnšand",
+   "Süchbátar",
+   "Uliastaj",
+   "Ulánbátar",
+   "Ulángom",
+   "Zúnmod",
+   "Ölgij",
+   "Čojbalsan",
+   "Čojr"
+  ],
+  "cy": [
+   "Ulan Bator"
+  ],
+  "da": [
+   "Altaj",
+   "Baruun-Urt",
+   "Bayankhongor",
+   "Choir",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Hovd",
+   "Sainshand",
+   "Tsetserleg",
+   "Tsjojbalsan",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai",
+   "Zuunmod",
+   "Ölgi"
+  ],
+  "de": [
+   "Altai",
+   "Arwaicheer",
+   "Bajanchongor",
+   "Baruun-Urt",
+   "Chowd",
+   "Dalandsadgad",
+   "Darchan",
+   "Dsuunmod",
+   "Dsüüncharaa",
+   "Erdenet",
+   "Mörön",
+   "Sainschand",
+   "Süchbaatar",
+   "Tschoibalsan",
+   "Tschoir",
+   "Tsetserleg",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastai",
+   "Ölgii"
+  ],
+  "el": [
+   "Αλτάι",
+   "Ερντενέτ",
+   "Ζούνμοντ",
+   "Κχοβντ",
+   "Μπαγιάν Κχονκγόρ",
+   "Μπαρούουν-Ούρτ",
+   "Νταλανζαντγκάντ",
+   "Νταρχάν",
+   "Ολγκίι",
+   "Ουλάν Μπατόρ",
+   "Ουλανγκόμ",
+   "Ουλιαστάι",
+   "Σάινσαντ",
+   "Τσετσερλέγκ",
+   "Τσοϊμπαλσάν",
+   "Τσόιρ, Μογγολία"
+  ],
+  "en": [
+   "Altai",
+   "Arvaikheer",
+   "Baruun-Urt",
+   "Bayankhongor",
+   "Choibalsan",
+   "Choir",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Sainshand",
+   "Sükhbaatar",
+   "Tsetserleg",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastai",
+   "Zuunmod",
+   "Züünkharaa",
+   "Ölgii"
+  ],
+  "eo": [
+   "Arvaikheer",
+   "Bayankhongor",
+   "Darĥan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Ulaangom",
+   "Ulanbatoro",
+   "Zuunmod",
+   "Ölgiy",
+   "Ĉoibalsan"
+  ],
+  "es": [
+   "Arvaikheer",
+   "Baruun-Urt",
+   "Bayanhongor",
+   "Choybalsan",
+   "Choyr",
+   "Ciudad de Altai",
+   "Dalanzadgad",
+   "Darjan",
+   "Erdenet",
+   "Hovd",
+   "Mörön",
+   "Sainshand",
+   "Sujbaatar",
+   "Tsetserleg",
+   "Ulaangom",
+   "Uliastay",
+   "Ulán Bator",
+   "Zuunmod",
+   "Züüncharaa",
+   "Ölgiy"
+  ],
+  "et": [
+   "Arvajheer",
+   "Bajanhongor",
+   "Baruun-Urt",
+   "Dalandzadgad",
+   "Darhan",
+   "Dzuunmod",
+   "Erdenet",
+   "Hovd",
+   "Mörön",
+   "Sajnšand",
+   "Sühbaatar",
+   "Tsetserleg",
+   "Tšojbalsan",
+   "Tšojr",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastaj",
+   "Ölgij"
+  ],
+  "eu": [
+   "Darkhan",
+   "Erdenet",
+   "Hovd",
+   "Moron",
+   "Olgi",
+   "Sainxand",
+   "Txoibalsan",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai"
+  ],
+  "fa": [
+   "آروایخیر",
+   "آلتای، مغولستان",
+   "اردنت",
+   "اولانگام",
+   "اولان‌باتور",
+   "اولگی",
+   "اولیاستی",
+   "بارون-یورت",
+   "بیانخانگار",
+   "خاود",
+   "دارخن",
+   "دلنزدگد",
+   "زونخرا",
+   "زونماد",
+   "سوخباتر",
+   "سینشند",
+   "میرن، مغولستان",
+   "چایر",
+   "چوی‌بالسان",
+   "چچرلگ"
+  ],
+  "fi": [
+   "Altai",
+   "Arvaiheer",
+   "Bajanhongor",
+   "Baruun-Urt",
+   "Choibalsan",
+   "Dalanzadgad",
+   "Darhan",
+   "Dsuunmod",
+   "Erdenet",
+   "Hovd",
+   "Mörön",
+   "Sainšand",
+   "Tsetserleg",
+   "Tšoir",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai",
+   "Ölgii"
+  ],
+  "fr": [
+   "Altay (Mongolie)",
+   "Arvayheer",
+   "Baruun-Urt",
+   "Bayankhongor khot",
+   "Choybalsan",
+   "Choyr",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Oulan-Bator",
+   "Sainshand",
+   "Sükhbaatar",
+   "Tsetserleg",
+   "Ulaangom",
+   "Uliastay",
+   "Zuunmod",
+   "Züünharaa",
+   "Ölgiy"
+  ],
+  "ga": [
+   "Altai",
+   "Arvaikheer",
+   "Choibalsan",
+   "Choir",
+   "Darkhan",
+   "Erdenet",
+   "Mörön",
+   "Tsetserleg",
+   "Ulánbátar",
+   "Ölgii"
+  ],
+  "gl": [
+   "Altai",
+   "Ulán Bátor"
+  ],
+  "gu": [
+   "અલ્તાઇ",
+   "ઉલાંગોમ",
+   "ઉલાનબાતર",
+   "ઉલિસ્તાઈ",
+   "એર્ડેનેટ",
+   "ઓલ્ગી",
+   "ખોવ્દ",
+   "ચોઇબાલ્સન",
+   "ચોઈર, મંગોલિયા",
+   "ઝુનમોડ",
+   "ડલાનઝેગાદ",
+   "દાર્ખન",
+   "બાયનકોંગોર",
+   "બારુન-ઉર્ટ",
+   "સેટસર્લેંગ",
+   "સૈનશેન્ડ"
+  ],
+  "ha": [
+   "Ulan Bato"
+  ],
+  "he": [
+   "אולאנגום",
+   "אולגי",
+   "אולן בטור",
+   "ארבאיחר",
+   "ארדנט",
+   "באיינחונגור",
+   "דרחאן",
+   "זונמוד",
+   "חובד",
+   "מורון",
+   "צ'ויבלסאן"
+  ],
+  "hi": [
+   "अरवाईखीर",
+   "अर्देनैट",
+   "अल्ताई",
+   "उलानगोम",
+   "उलानबातर",
+   "उलियास्ताइ",
+   "ओलगी",
+   "खोव्द",
+   "चोइबल्सान",
+   "चोइर",
+   "ज़ूंखारा, सेलेंगे",
+   "ज़ूनमोद",
+   "त्सेत्सेर्लेग",
+   "दरखान",
+   "दलनज़दगद",
+   "बयनखोंगोर",
+   "बरून-उर्त",
+   "मोरोन",
+   "साइन्शान्द",
+   "सूखबातर"
+  ],
+  "hr": [
+   "Ulan Bator"
+  ],
+  "ht": [
+   "Oulan-Batò"
+  ],
+  "hu": [
+   "Altaj",
+   "Arvajhér",
+   "Bajanhongor",
+   "Barún-Urt",
+   "Cecerleg",
+   "Csojbalszan",
+   "Csojr",
+   "Dalandzadgad",
+   "Darhan",
+   "Dzúnmod",
+   "Dzünhará",
+   "Erdenet",
+   "Hovd",
+   "Mörön",
+   "Szajnsand",
+   "Szühebátor",
+   "Uljásztaj",
+   "Ulánbátor",
+   "Ulángom",
+   "Ölgij"
+  ],
+  "hy": [
+   "Դարխան",
+   "Էրդենեթ",
+   "Մուրեն",
+   "Ուլան Բատոր",
+   "Չոյբալսան"
+  ],
+  "id": [
+   "Altai",
+   "Baruun-Urt",
+   "Bayankhongor",
+   "Choibalsan",
+   "Choir, Mongolia",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Sainshand",
+   "Tsetserleg",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastai",
+   "Zuunmod",
+   "Ölgii"
+  ],
+  "is": [
+   "Howd",
+   "Úlan Bator"
+  ],
+  "it": [
+   "Altaj",
+   "Arvajhėėr",
+   "Bajanhongor",
+   "Baruun-Urt",
+   "Cecerleg",
+   "Choibalsan",
+   "Dalanzadgad",
+   "Darhan",
+   "Erdenet",
+   "Hovd",
+   "Môrôn",
+   "Sajnšand",
+   "Sùchbaatar",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastaj",
+   "Zuunmod",
+   "Ôlgij",
+   "Čojr"
+  ],
+  "ja": [
+   "アルタイ (モンゴル)",
+   "アルバイヘール",
+   "ウランバートル",
+   "ウリヤスタイ",
+   "ウルギー",
+   "エルデネト",
+   "オラーンゴム",
+   "サインシャンド",
+   "スフバートル市",
+   "ズーンハラ",
+   "ゾーンモド",
+   "ダルハン市",
+   "ダルンザドガド",
+   "チョイバルサン市",
+   "チョイル",
+   "ツェツェルレグ市",
+   "バヤンホンゴル",
+   "バルーン・ウルト",
+   "ホブド",
+   "ムルン"
+  ],
+  "ka": [
+   "ალთაი",
+   "არვაიხეერი",
+   "ბაიანხონგორი",
+   "ბარუუნ-ურტი",
+   "დალანზადგადი",
+   "დარხანი",
+   "ერდენეტი",
+   "ზუუნმოდი",
+   "მურენი",
+   "საინშანდი",
+   "სუხე-ბატორი",
+   "ულან-ბატორი",
+   "ულანგომი",
+   "ულგიი",
+   "ულიასუტაი",
+   "ჩოიბალსანი",
+   "ჩოირი",
+   "ცეცერლეგი",
+   "ხოვდი"
+  ],
+  "kk": [
+   "Дархан (қала)",
+   "Сүхбаатар",
+   "Ховд",
+   "Эрдэнэт",
+   "Ұланбатыр",
+   "Өлгей"
+  ],
+  "kl": [
+   "Ulan Bator"
+  ],
+  "km": [
+   "អ៊ូលេនបាធរ"
+  ],
+  "kn": [
+   "ಆಲ್ಟಾಯ್",
+   "ಉಲಾಂಗೊಮ್",
+   "ಉಲಾನ್ ಬತೊರ್",
+   "ಉಲಿಯಸ್ತಾಯ್",
+   "ಎರ್ಡೆನೆಟ್",
+   "ಒಲ್ಗಿ",
+   "ಕೋಯಿರ್, ಮಂಗೋಲಿಯಾ",
+   "ಖೋವ್ಡ್",
+   "ಚೋಯಿಲ್ಸಾನ್",
+   "ಝುನ್ಮೊಡ್",
+   "ಟ್ಸೆಟ್ಸೆಲೆಗ್",
+   "ಡಾರ್ಕ್ಹಾನ್",
+   "ಡಾಲನ್ಜಾಡ್ಗಡ್",
+   "ಬಯಾನ್ಖಾಂಗೋರ್",
+   "ಬರುವುನ್-ಉರ್ಟ್",
+   "ಸೈನ್ಸ್ಹ್ಯಾಂಡ್"
+  ],
+  "ko": [
+   "다르항",
+   "달란자드가드",
+   "므릉",
+   "바론오르트",
+   "바잉헝거르",
+   "사인샨드",
+   "수흐바타르",
+   "아르바이헤르",
+   "알타이",
+   "에르데네트",
+   "올란곰",
+   "올리아스타이",
+   "울기",
+   "울란바타르",
+   "존모드",
+   "처이르",
+   "처이발상",
+   "체체를렉",
+   "허브드"
+  ],
+  "ku": [
+   "Ûlan Bator"
+  ],
+  "ky": [
+   "Улан-Баатыр",
+   "Чойр"
+  ],
+  "lb": [
+   "Ulan Bator"
+  ],
+  "lo": [
+   "ອູລານບາຕາ"
+  ],
+  "lt": [
+   "Altajus (Mongolija)",
+   "Arvajcheras",
+   "Bajanchongoras",
+   "Barun Urtas",
+   "Cecerlegas",
+   "Dalanzadgadas",
+   "Darchanas",
+   "Erdenetas",
+   "Kobdas",
+   "Murenas",
+   "Sainšandas",
+   "Suche Batoras",
+   "Ulan Batoras",
+   "Ulangomas",
+   "Ulegėjus",
+   "Ulijastajus",
+   "Zunchara",
+   "Zunmodas",
+   "Čoibalsanas",
+   "Čoiras"
+  ],
+  "lv": [
+   "Altaja",
+   "Arvaihēra",
+   "Bajanhongora",
+   "Barun-Urta",
+   "Cecerlega",
+   "Dalandzadgada",
+   "Darhana",
+   "Erdeneta",
+   "Hovda",
+   "Muruna",
+   "Sainšanda",
+   "Suhbātara",
+   "Ulanbatora",
+   "Ulgī",
+   "Ulāngoma",
+   "Uļastaja",
+   "Zunmoda",
+   "Čoibalsana",
+   "Čoira"
+  ],
+  "mg": [
+   "Ulan Bator"
+  ],
+  "mi": [
+   "Ūrana Pāta"
+  ],
+  "mk": [
+   "Алтај",
+   "Арвајхер",
+   "Барун-Урт",
+   "Бајанхонгор",
+   "Даланзадгад",
+   "Дархан",
+   "Ерденет",
+   "Зунмод",
+   "Зунхара",
+   "Морон",
+   "Олги",
+   "Саиншанд",
+   "Сухбатор",
+   "Улан Батор",
+   "Улангом",
+   "Улијастај",
+   "Ховд",
+   "Цецерлег",
+   "Чоир",
+   "Чојбалсан"
+  ],
+  "ml": [
+   "ഉലാൻബാതാർ"
+  ],
+  "mn": [
+   "Алтай хот",
+   "Арвайхээр",
+   "Баруун-Урт",
+   "Баянхонгор",
+   "Даланзадгад",
+   "Дархан хот",
+   "Зуунмод",
+   "Зүүнхараа",
+   "Мөрөн",
+   "Сайншанд",
+   "Сүхбаатар",
+   "Улаанбаатар",
+   "Улаангом",
+   "Улиастай",
+   "Ховд",
+   "Цэцэрлэг хот",
+   "Чойбалсан",
+   "Чойр",
+   "Эрдэнэт",
+   "Өлгий"
+  ],
+  "mr": [
+   "अल्गी",
+   "अल्ताई",
+   "उलानबातर",
+   "उलिअसतॆ",
+   "उल्लागोम",
+   "एरडेनेट",
+   "खोवद",
+   "चोइबाल्सन",
+   "चोईर, मंगोलिया",
+   "झुन्मॉड",
+   "त्सेल्सरलेग",
+   "दारखान",
+   "दालनझगड",
+   "बायानखोंगोर",
+   "बारुऊन-उर्ट",
+   "सन्सहॅन्ड"
+  ],
+  "ms": [
+   "Altai",
+   "Baruun-Urt",
+   "Bayankhongor",
+   "Choibalsan",
+   "Choir, Mongolia",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Olgii",
+   "Sainshand",
+   "Tsetserleg",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai",
+   "Zuunmod"
+  ],
+  "mt": [
+   "Ulaanbaatar"
+  ],
+  "my": [
+   "ဦလန်ဘာတာမြို့"
+  ],
+  "nb": [
+   "Altai",
+   "Arvaikheer",
+   "Baruun-Urt",
+   "Bayankhongor",
+   "Chior, Mongolia",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Olgii",
+   "Sainshand",
+   "Sükhbaatar",
+   "Tsetserleg",
+   "Tsjojbalsan",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai",
+   "Zuunmod"
+  ],
+  "ne": [
+   "उलानबटोर"
+  ],
+  "nl": [
+   "Altaj",
+   "Arvajheer",
+   "Bajanhongor",
+   "Baruun-Urt",
+   "Dalanzadgad",
+   "Darhan",
+   "Erdenet",
+   "Hovd",
+   "Mörön",
+   "Sajnsjand",
+   "Sühbaatar",
+   "Tsetserleg",
+   "Tsjojbalsan",
+   "Tsjojr",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastaj",
+   "Zuunmod",
+   "Züünkharaa",
+   "Ölgi"
+  ],
+  "pa": [
+   "ਉਲਾਨ ਬਤੋਰ"
+  ],
+  "pl": [
+   "Arwajcheer",
+   "Ałtaj",
+   "Bajanchongor",
+   "Baruun-Urt",
+   "Cecerleg",
+   "Czojbalsan",
+   "Czojr",
+   "Dalandzadgad",
+   "Darchan",
+   "Dzuunmod",
+   "Dzüüncharaa",
+   "Erdenet",
+   "Kobdo",
+   "Mörön",
+   "Olgij",
+   "Sajnszand",
+   "Suche Bator",
+   "Ulaangom",
+   "Uliastaj",
+   "Ułan Bator"
+  ],
+  "ps": [
+   "اولان باتور"
+  ],
+  "pt": [
+   "Altai",
+   "Altai (cidade)",
+   "Arvaikheer",
+   "Bajanchongor",
+   "Baruun-Urt",
+   "Choybalsan",
+   "Dalandsadgad",
+   "Darhan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Sainschand",
+   "Sühbaatar",
+   "Tsetserleg",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai",
+   "Ulã Bator",
+   "Ölgiy"
+  ],
+  "ro": [
+   "Choibalsan",
+   "Erdenet",
+   "Hovd",
+   "Ulaanbaatar"
+  ],
+  "ru": [
+   "Алтай (город, Говь-Алтай)",
+   "Арвайхээр",
+   "Баруун-Урт",
+   "Баянхонгор",
+   "Даланзадгад",
+   "Дархан",
+   "Зуунмод",
+   "Зуунэхараа",
+   "Мурэн",
+   "Сайншанд",
+   "Сухэ-Батор",
+   "Улаангом",
+   "Улан-Батор",
+   "Улгий",
+   "Улиастай",
+   "Ховд",
+   "Цэцэрлэг",
+   "Чойбалсан",
+   "Чойр",
+   "Эрдэнэт"
+  ],
+  "sd": [
+   "الان باتر"
+  ],
+  "si": [
+   ", ඩර්ක්හාන්",
+   ", බරූන්-උර්ට්",
+   "අල්ටයි",
+   "උලාංගොම්",
+   "උලියස්ටයි",
+   "ඌෆා",
+   "එර්ඩෙනෙට්",
+   "ඕල්ගි",
+   "කොයිර් , මොන්ගෝලියා",
+   "චෝයිබල්සන්",
+   "ට්සෙට්සාර්ලෙග්",
+   "දළන්සද්ගඩ්",
+   "භයන්කොන්ගොර්",
+   "සූන්මොද්",
+   "සෙයින්ශාන්ඩ්",
+   "හොව්ඩ්"
+  ],
+  "sk": [
+   "Mörön",
+   "Sajnšand",
+   "Ulanbátar"
+  ],
+  "sl": [
+   "Dalanzadgad",
+   "Hovd",
+   "Mörön",
+   "Ulan Bator",
+   "Čoibalsan"
+  ],
+  "sn": [
+   "Ulaanbaatar"
+  ],
+  "so": [
+   "Ulan Bator"
+  ],
+  "sq": [
+   "Erdenet",
+   "Kovd",
+   "Ulan Bator"
+  ],
+  "sr": [
+   "Бајанхонгор",
+   "Ерденет",
+   "Улан Батор",
+   "Улгиј",
+   "Цецерлег"
+  ],
+  "sv": [
+   "Altai",
+   "Arvajcheer",
+   "Bajanchongor",
+   "Baruun-Urt",
+   "Chovd",
+   "Dalandzadgad",
+   "Darchan",
+   "Dzuunmod",
+   "Dzüüncharaa",
+   "Erdenet",
+   "Mörön",
+   "Sajnsjand",
+   "Süchbaatar",
+   "Tjojbalsan",
+   "Tjojr",
+   "Tsetserleg",
+   "Ulaangom",
+   "Ulan Bator",
+   "Uliastai",
+   "Ölgij"
+  ],
+  "sw": [
+   "Ulaanbaatar"
+  ],
+  "ta": [
+   "அல்டை",
+   "உளங்கோம்",
+   "ஊலான் பாடோர்",
+   "ஏர்டேநெட்",
+   "ஓள்கிய்",
+   "கோஃப்ட",
+   "கோயிற், மங்கோலியா",
+   "சூன்மாடு",
+   "சைன்ஷாண்ட்",
+   "சோய்பல்சான்",
+   "டர்கான்",
+   "டஸ்ட்செர்லாக்",
+   "தாளான்சட்காட்",
+   "பரூன்-உர்ட்",
+   "பாயான்கொங்கோர்",
+   "யூலியஸ்ட்டை"
+  ],
+  "te": [
+   "ఆల్తాయ్",
+   "ఉలాంగోమ్",
+   "ఉలియాస్తాయి",
+   "ఊలాన్ బటోర్",
+   "ఓల్గి",
+   "ఖోవ్డి",
+   "చియోబాల్సన్",
+   "చొయిర్, మంగోలియా",
+   "జువుంమోద్",
+   "డార్ఖన్",
+   "త్సేత్సేర్లెగ్",
+   "దలంజద్ గడ్",
+   "బార్యున్ -ఉర్ట్",
+   "బే అంఖోన్ ఘోర్",
+   "యెర్ డే నెట్",
+   "సైన్ షాన్డ్"
+  ],
+  "tg": [
+   "Арвайхээр",
+   "Баянхонгор (шаҳр)",
+   "Даланзадгад",
+   "Дархан (шаҳр)",
+   "Мурен",
+   "Сайншанд",
+   "Тсетсерлег (шаҳр)",
+   "Улаангом",
+   "Улан-Батор",
+   "Улгий",
+   "Улиастай",
+   "Ховд (шаҳр)",
+   "Чойбалсан (шаҳр)",
+   "Эрденет"
+  ],
+  "th": [
+   "ควายเอ่อร์ , มองโกเลีย",
+   "คอฟด์",
+   "คอยบาซาน",
+   "ซุนม๊อด",
+   "ดาร์คาน",
+   "ดาลันซัดกัด",
+   "บายันฮอนกอร์",
+   "บาราน เอิร์ท",
+   "ออยจี",
+   "อัล ตัยฟ์",
+   "อูลานกอม",
+   "อูลานบาตาร์",
+   "อูเลียสเตย์",
+   "เซนชานด์",
+   "เทซเซอเลก",
+   "เออร์ดีเน็ท"
+  ],
+  "tk": [
+   "Howd",
+   "Ulan-Bator"
+  ],
+  "tl": [
+   "Lungsod ng Khovd",
+   "Tsetserleg",
+   "Ulan Bator"
+  ],
+  "to": [
+   "ʻUlani Patā"
+  ],
+  "tr": [
+   "Altai",
+   "Arvayker",
+   "Barun-Urt",
+   "Bayanhongor",
+   "Choir, Moğolistan",
+   "Dalanzadgad",
+   "Darhan",
+   "Erdenet",
+   "Hovd",
+   "Mörön",
+   "Saynşand",
+   "Sühbatur",
+   "Tsetserleg",
+   "Ulan Batur",
+   "Ulangom",
+   "Uliastay",
+   "Zunmod",
+   "Zünhara",
+   "Çoybalsan",
+   "Ölgi"
+  ],
+  "tt": [
+   "Улан-Батор"
+  ],
+  "ug": [
+   "Ulanbatur"
+  ],
+  "uk": [
+   "Алтай",
+   "Арвайхеер",
+   "Баруун-Урт",
+   "Баянхонгор",
+   "Даланзадгад",
+   "Дархан",
+   "Ерденет",
+   "Зуунехараа",
+   "Зуунмод",
+   "Кобдо",
+   "Мурен",
+   "Сайншанд",
+   "Сухе-Батор",
+   "Улаангом",
+   "Улан-Батор",
+   "Улгий",
+   "Уліастай",
+   "Цецерлег",
+   "Чойбалсан",
+   "Чойр"
+  ],
+  "ur": [
+   "آروائخیر",
+   "التائی",
+   "اولانگوم",
+   "اولان‌ باتور",
+   "اولگی",
+   "اولیاستائی",
+   "ایردینیت",
+   "باروون-اورت",
+   "بیانخونگور",
+   "تیتیرلیگ",
+   "خوود",
+   "دالانزادگاد",
+   "درخان",
+   "زوونمود",
+   "سخباتار",
+   "سینشند",
+   "مورون (شہر)",
+   "چوئبالسان",
+   "چوئیر، منگولیا"
+  ],
+  "uz": [
+   "Choybalsan",
+   "Darxan",
+   "Suxe-bator",
+   "Tsetserleg",
+   "Ulan-Bator",
+   "Xovd"
+  ],
+  "vi": [
+   "Altai",
+   "Arvaikheer",
+   "Baruun-Urt",
+   "Bayankhongor",
+   "Choibalsan",
+   "Choir, Mông Cổ",
+   "Dalanzadgad",
+   "Darkhan",
+   "Erdenet",
+   "Khovd",
+   "Mörön",
+   "Sainshand",
+   "Sükhbaatar",
+   "Tsetserleg",
+   "Ulaanbaatar",
+   "Ulaangom",
+   "Uliastai",
+   "Zuunmod",
+   "Züünkharaa",
+   "Ölgii"
+  ],
+  "yo": [
+   "Ulan Bator"
+  ],
+  "zh": [
+   "乌兰固木",
+   "乌兰巴托",
+   "乌列盖",
+   "乌里雅苏台城",
+   "乔巴山",
+   "喬伊爾",
+   "喬巴山",
+   "宗哈拉",
+   "宗莫德",
+   "巴彥洪戈爾",
+   "木伦",
+   "木倫",
+   "烏列蓋",
+   "烏蘭固木",
+   "烏蘭巴托",
+   "烏里雅蘇臺城",
+   "科布多",
+   "苏赫巴托尔",
+   "蘇赫巴托爾",
+   "西乌尔特",
+   "西烏爾特",
+   "賽音山達",
+   "赛音山达",
+   "車車爾勒格",
+   "车车尔勒格",
+   "达兰扎德嘎德",
+   "达尔汗",
+   "達爾汗",
+   "達蘭扎德嘎德",
+   "阿尔拜赫雷",
+   "阿爾拜赫雷",
+   "阿爾泰",
+   "額爾登特",
+   "额尔登特"
+  ],
+  "zu": [
+   "i-Ulaanbaatar"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "الخورال الأكبر للدولة",
+   "بنك منغوليا المركزي",
+   "حكومة منغوليا"
+  ],
+  "ca": [
+   "Banc de Mongòlia",
+   "Govern de Mongòlia",
+   "Gran Jural de l'Estat"
+  ],
+  "cs": [
+   "Velký státní chural",
+   "Vláda Mongolska"
+  ],
+  "cy": [
+   "Khural Mawr y Wlad",
+   "Llywodraeth Mongolia"
+  ],
+  "de": [
+   "Bank der Mongolei",
+   "Großer Staats-Chural",
+   "Regierung der Mongolei"
+  ],
+  "en": [
+   "Bank of Mongolia",
+   "Government of Mongolia",
+   "State Great Khural",
+   "Supreme Court of Mongolia"
+  ],
+  "eo": [
+   "Banko de Mongolio",
+   "Ŝtata Granda Asembleo"
+  ],
+  "es": [
+   "Banco de Mongolia",
+   "Gobierno de Mongolia",
+   "Gran Jural del Estado"
+  ],
+  "et": [
+   "Mongoolia parlament"
+  ],
+  "eu": [
+   "Mongoliako Auzitegi Gorena",
+   "Mongoliako parlamentua"
+  ],
+  "fa": [
+   "بانک مرکزی مغولستان",
+   "خورال کبیر مغولستان"
+  ],
+  "fi": [
+   "Mongolian keskuspankki",
+   "Mongolian korkein oikeus",
+   "Mongolian parlamentti"
+  ],
+  "fr": [
+   "Banque de Mongolie",
+   "Gouvernement de la Mongolie",
+   "Grand Houral d’État"
+  ],
+  "ga": [
+   "Banc na Mongóile",
+   "Cúirt Uachtarach na Mongóile",
+   "Rialtas na Mongóile"
+  ],
+  "he": [
+   "הבנק של מונגוליה",
+   "החוראל הגדול"
+  ],
+  "hy": [
+   "Մոնղոլիայի բանկ"
+  ],
+  "id": [
+   "Bank Mongolia",
+   "Khural Agung Negara"
+  ],
+  "it": [
+   "Banca centrale della Mongolia",
+   "Grande Hural di Stato"
+  ],
+  "ja": [
+   "モンゴル国政府",
+   "モンゴル銀行",
+   "国民大会議"
+  ],
+  "ka": [
+   "დიდი ხურალი",
+   "მონღოლეთის პოლიტიკური სისტემა"
+  ],
+  "ko": [
+   "국가대후랄",
+   "몽골 은행",
+   "몽골 정부"
+  ],
+  "mk": [
+   "Голем државен хурал"
+  ],
+  "mn": [
+   "Монгол Улсын Дээд Шүүх",
+   "Монгол Улсын Засгийн Газар",
+   "Монголбанк",
+   "Улсын Их Хурал"
+  ],
+  "nb": [
+   "Den store Khural",
+   "Mongolias bank"
+  ],
+  "nl": [
+   "Bank of Mongolia",
+   "State Great Khural"
+  ],
+  "pl": [
+   "Bank Mongolii",
+   "Sąd Najwyższy (Mongolia)",
+   "Wielki Churał Państwowy"
+  ],
+  "pt": [
+   "Governo da Mongólia",
+   "Grande Assembleia Estatal"
+  ],
+  "ro": [
+   "Banca Mongoliei",
+   "Marele Hural de Stat"
+  ],
+  "ru": [
+   "Банк Монголии",
+   "Великий государственный хурал",
+   "Государственное устройство Монголии"
+  ],
+  "sk": [
+   "Mongolská banka"
+  ],
+  "sr": [
+   "Банка Монголије",
+   "Врховни суд Монголије"
+  ],
+  "sv": [
+   "Mongoliets centralbank",
+   "Mongoliets parlament",
+   "Mongoliets regering"
+  ],
+  "tr": [
+   "Büyük Devlet Khural"
+  ],
+  "tt": [
+   "Бөек дәүләт хуралы",
+   "Монголия банкы",
+   "Монголия хөкүмәте"
+  ],
+  "uk": [
+   "Великий державний хурал"
+  ],
+  "ur": [
+   "منگولیا کی حکومت"
+  ],
+  "vi": [
+   "Đại Khural Quốc gia"
+  ],
+  "zh": [
+   "国家大呼拉尔",
+   "國家大呼拉爾",
+   "蒙古国政府",
+   "蒙古國政府",
+   "蒙古國最高法院",
+   "蒙古銀行"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "أوخنانغين خورلسوخ",
+   "نيام أوسورين أوتشرال"
+  ],
+  "be": [
+   "Ухнаагійн Хурэлсух"
+  ],
+  "bg": [
+   "Ухнагин Хурелсух"
+  ],
+  "ca": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "ckb": [
+   "ئوخاناگین خورێلسوخ"
+  ],
+  "cs": [
+   "Uchnágín Chürelsüch"
+  ],
+  "da": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "de": [
+   "Uchnaagiin Chürelsüch",
+   "Uchral Nyam-Osor"
+  ],
+  "el": [
+   "Νιαμ-Οσορίν Ουχράλ",
+   "Ουχναγκίν Χουρελσούχ"
+  ],
+  "en": [
+   "Khurelsukh Ukhnaa",
+   "Uchral Nyam-Osor"
+  ],
+  "eo": [
+   "Ukhnaa Khurelsukh"
+  ],
+  "es": [
+   "Uchral Nyam-Osor",
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "et": [
+   "Uhnaagijn Hürelsüh"
+  ],
+  "eu": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "fa": [
+   "اوخناگین خورلسوخ"
+  ],
+  "fi": [
+   "Njam-Osoryn Utšral",
+   "Uhnaagiin Hurelsuh"
+  ],
+  "fr": [
+   "Uchral Nyam-Osor",
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "ga": [
+   "Khurelsukh Ukhnaa"
+  ],
+  "he": [
+   "ניאם-אוסורין אוצ'רל",
+   "ציאנחין חורלשוך"
+  ],
+  "hi": [
+   "उख़नागीन ख़ुरेलसुख़"
+  ],
+  "id": [
+   "Nyam-Osoryn Uchral",
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "is": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "it": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "ja": [
+   "ウフナーギーン・フレルスフ"
+  ],
+  "ka": [
+   "უხნააგიინ ხურელსუხი"
+  ],
+  "kk": [
+   "Ухнаагийн Хүрэлсүх"
+  ],
+  "km": [
+   "ឧកណាគីន ឃូរ៉េលស៊ុក"
+  ],
+  "ko": [
+   "오흐나긴 후렐수흐"
+  ],
+  "lb": [
+   "Uchnaagiin Chürelsüch",
+   "Uchral Nyam-Osor"
+  ],
+  "lo": [
+   "ອຸກນາຄິນ ຄູເຣລຊຸກ"
+  ],
+  "lv": [
+   "Hurelsuhs Uhnāgīns"
+  ],
+  "mg": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "mn": [
+   "Ням-Осорын Учрал",
+   "Ухнаагийн Хүрэлсүх"
+  ],
+  "my": [
+   "ဥခ်နာဂီန် ခူရယ်ဆုခ်"
+  ],
+  "nb": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "nl": [
+   "Khurelsukh Ukhnaa"
+  ],
+  "pl": [
+   "Nyam-Osoryn Uchral",
+   "Uchnaagijn Chürelsüch"
+  ],
+  "pt": [
+   "Uchral Nyam-Osor",
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "ro": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "ru": [
+   "Ням-Осорын Учрал",
+   "Ухнаагийн Хурэлсух"
+  ],
+  "sq": [
+   "Khurelsukh Ukhnaa"
+  ],
+  "sv": [
+   "Khurelsukh Ukhnaa"
+  ],
+  "tg": [
+   "Ухнаагийн Хурелсух"
+  ],
+  "th": [
+   "นียัม-ออซอริง อุชรัล",
+   "อุคนากิน คือเรลซึค"
+  ],
+  "tr": [
+   "Nyam-Osoryn Uchral",
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "tt": [
+   "Ухнагийн Хурэлсух"
+  ],
+  "uk": [
+   "Ухнаагійн Хурелсух"
+  ],
+  "ur": [
+   "خورلس اوکھنا"
+  ],
+  "uz": [
+   "Uxnaagiyn Xurelsux"
+  ],
+  "vi": [
+   "Ukhnaagiin Khürelsükh"
+  ],
+  "zh": [
+   "乌赫那·呼日勒苏赫",
+   "尼亚木奥斯尔·乌其尔勒"
+  ]
+ }
+}

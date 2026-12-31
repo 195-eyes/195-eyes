@@ -1,0 +1,3877 @@
+{
+ "code": "RS",
+ "fiche": "Q403",
+ "nom": {
+  "af": [
+   "Serwië"
+  ],
+  "am": [
+   "ሰርቢያ"
+  ],
+  "ar": [
+   "صربيا"
+  ],
+  "ay": [
+   "Sirwiya"
+  ],
+  "az": [
+   "Serbiya"
+  ],
+  "be": [
+   "Сербія"
+  ],
+  "bg": [
+   "Сърбия"
+  ],
+  "bn": [
+   "সার্বিয়া"
+  ],
+  "bo": [
+   "སེར་བྷི་ཡ།"
+  ],
+  "bs": [
+   "Srbija"
+  ],
+  "ca": [
+   "Sèrbia"
+  ],
+  "ckb": [
+   "سڕبیا"
+  ],
+  "cs": [
+   "Srbsko"
+  ],
+  "cy": [
+   "Serbia"
+  ],
+  "da": [
+   "Serbien"
+  ],
+  "de": [
+   "Serbien"
+  ],
+  "dv": [
+   "ސާބިއާ"
+  ],
+  "dz": [
+   "སེར་བི་ཡ།"
+  ],
+  "el": [
+   "Σερβία"
+  ],
+  "en": [
+   "Serbia"
+  ],
+  "eo": [
+   "Serbio"
+  ],
+  "es": [
+   "Serbia"
+  ],
+  "et": [
+   "Serbia"
+  ],
+  "eu": [
+   "Serbia"
+  ],
+  "fa": [
+   "صربستان"
+  ],
+  "fi": [
+   "Serbia"
+  ],
+  "fo": [
+   "Serbia"
+  ],
+  "fr": [
+   "Serbie"
+  ],
+  "ga": [
+   "an tSeirbia"
+  ],
+  "gl": [
+   "Serbia"
+  ],
+  "gn": [
+   "Sévia"
+  ],
+  "gu": [
+   "સર્બિયા"
+  ],
+  "ha": [
+   "Serbiya"
+  ],
+  "he": [
+   "סרביה"
+  ],
+  "hi": [
+   "सर्बिया"
+  ],
+  "hr": [
+   "Srbija"
+  ],
+  "ht": [
+   "Sèbi"
+  ],
+  "hu": [
+   "Szerbia"
+  ],
+  "hy": [
+   "Սերբիա"
+  ],
+  "id": [
+   "Serbia"
+  ],
+  "ig": [
+   "Serbia"
+  ],
+  "is": [
+   "Serbía"
+  ],
+  "it": [
+   "Serbia"
+  ],
+  "ja": [
+   "セルビア"
+  ],
+  "ka": [
+   "სერბეთი"
+  ],
+  "kk": [
+   "Сербия"
+  ],
+  "kl": [
+   "Serbia"
+  ],
+  "km": [
+   "ប្រទេសស៊ែប៊ី"
+  ],
+  "kn": [
+   "ಸೆರ್ಬಿಯ"
+  ],
+  "ko": [
+   "세르비아"
+  ],
+  "ku": [
+   "Serbistan"
+  ],
+  "ky": [
+   "Сербия"
+  ],
+  "lb": [
+   "Serbien"
+  ],
+  "lo": [
+   "ປະເທດແຊກບີ"
+  ],
+  "lt": [
+   "Serbija"
+  ],
+  "lv": [
+   "Serbija"
+  ],
+  "mg": [
+   "Serbia"
+  ],
+  "mi": [
+   "Hēpia"
+  ],
+  "mk": [
+   "Србија"
+  ],
+  "ml": [
+   "സെർബിയ"
+  ],
+  "mn": [
+   "Серби"
+  ],
+  "mr": [
+   "सर्बिया"
+  ],
+  "ms": [
+   "Serbia"
+  ],
+  "mt": [
+   "Serbja"
+  ],
+  "my": [
+   "ဆားဘီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Serbia"
+  ],
+  "ne": [
+   "सर्बिया"
+  ],
+  "nl": [
+   "Servië"
+  ],
+  "om": [
+   "Sarbiyaa"
+  ],
+  "pa": [
+   "ਸਰਬੀਆ"
+  ],
+  "pl": [
+   "Serbia"
+  ],
+  "ps": [
+   "سربيا"
+  ],
+  "pt": [
+   "Sérvia"
+  ],
+  "qu": [
+   "Sirbya"
+  ],
+  "ro": [
+   "Serbia"
+  ],
+  "ru": [
+   "Сербия"
+  ],
+  "rw": [
+   "Seribiya"
+  ],
+  "sd": [
+   "سربيا"
+  ],
+  "si": [
+   "සෙරීබියාව"
+  ],
+  "sk": [
+   "Srbsko"
+  ],
+  "sl": [
+   "Srbija"
+  ],
+  "sm": [
+   "Sepia"
+  ],
+  "sn": [
+   "Serbia"
+  ],
+  "so": [
+   "Serbia"
+  ],
+  "sq": [
+   "Serbia"
+  ],
+  "sr": [
+   "Србија"
+  ],
+  "st": [
+   "Serbia"
+  ],
+  "sv": [
+   "Serbien"
+  ],
+  "sw": [
+   "Serbia"
+  ],
+  "ta": [
+   "செர்பியா"
+  ],
+  "te": [
+   "సెర్బియా"
+  ],
+  "tg": [
+   "Сербия"
+  ],
+  "th": [
+   "ประเทศเซอร์เบีย"
+  ],
+  "tk": [
+   "Serbiýa"
+  ],
+  "tl": [
+   "Serbia"
+  ],
+  "to": [
+   "Sēpia"
+  ],
+  "tr": [
+   "Sırbistan"
+  ],
+  "tt": [
+   "Сербия"
+  ],
+  "ug": [
+   "سېربىيە"
+  ],
+  "uk": [
+   "Сербія"
+  ],
+  "ur": [
+   "سرویا"
+  ],
+  "uz": [
+   "Serbiya"
+  ],
+  "vi": [
+   "Serbia"
+  ],
+  "yo": [
+   "Sérbíà"
+  ],
+  "zh": [
+   "塞尔维亚",
+   "塞爾維亞"
+  ],
+  "zu": [
+   "ISerbiya"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية صربيا"
+  ],
+  "bg": [
+   "Република Сърбия"
+  ],
+  "ca": [
+   "Estat serbi",
+   "República Sèrbia",
+   "República de Sèrbia"
+  ],
+  "ckb": [
+   "سربیا",
+   "کۆماری سڕبیا"
+  ],
+  "cs": [
+   "Srbská republika"
+  ],
+  "de": [
+   "Republik Serbien"
+  ],
+  "en": [
+   "RS",
+   "Republic of Serbia"
+  ],
+  "eo": [
+   "Respubliko Serbio"
+  ],
+  "es": [
+   "República de Serbia",
+   "Servia"
+  ],
+  "fa": [
+   "جمهوری صربستان"
+  ],
+  "fi": [
+   "Serbian tasavalta"
+  ],
+  "fr": [
+   "République de Serbie"
+  ],
+  "ga": [
+   "Seirb",
+   "Seirbia",
+   "an tSeirb"
+  ],
+  "hu": [
+   "Szerbia Köztársaság"
+  ],
+  "ja": [
+   "セルビア共和国",
+   "塞爾維",
+   "塞爾維亜"
+  ],
+  "ko": [
+   "세르비아 공화국"
+  ],
+  "lt": [
+   "Serbijos Respublika"
+  ],
+  "lv": [
+   "Serbijas Republika"
+  ],
+  "mt": [
+   "Repubblika tas-Serbja"
+  ],
+  "nl": [
+   "Republiek Servië",
+   "Servie"
+  ],
+  "pt": [
+   "República da Sérvia"
+  ],
+  "ro": [
+   "Republica Serbia"
+  ],
+  "ru": [
+   "Республика Сербия"
+  ],
+  "sk": [
+   "Srbská republika"
+  ],
+  "sq": [
+   "Republika e Serbisë"
+  ],
+  "sr": [
+   "РС",
+   "Република Србија",
+   "СРБ"
+  ],
+  "sv": [
+   "Republiken Serbien",
+   "Srbija"
+  ],
+  "th": [
+   "Republic of Serbia",
+   "Srbija",
+   "สาธารณรัฐเซอร์เบีย",
+   "เซอร์เบีย"
+  ],
+  "ur": [
+   "سربیا",
+   "سربیہ",
+   "سرویہ"
+  ],
+  "zh": [
+   "塞国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "صرب",
+   "صربي",
+   "صربية"
+  ],
+  "bn": [
+   "সার্বীয়"
+  ],
+  "de": [
+   "Serbe",
+   "Serben",
+   "Serbin",
+   "Serbinnen"
+  ],
+  "el": [
+   "Σέρβοι",
+   "Σέρβος",
+   "Σερβίδα"
+  ],
+  "en": [
+   "Serbian"
+  ],
+  "fr": [
+   "Serbe"
+  ],
+  "ga": [
+   "Seirbiach"
+  ],
+  "he": [
+   "סרבי",
+   "סרבית"
+  ],
+  "hu": [
+   "szerb"
+  ],
+  "it": [
+   "serba",
+   "serbe",
+   "serbi",
+   "serbo"
+  ],
+  "nl": [
+   "Serf",
+   "Serviër"
+  ],
+  "pt": [
+   "sérvio"
+  ],
+  "ro": [
+   "sârb",
+   "sârbi",
+   "sârboaică"
+  ],
+  "ru": [
+   "серб",
+   "сербка",
+   "сербы"
+  ],
+  "sr": [
+   "српска",
+   "српски"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Belgrado"
+  ],
+  "am": [
+   "በልግራድ"
+  ],
+  "ar": [
+   "بلغراد"
+  ],
+  "az": [
+   "Belqrad"
+  ],
+  "be": [
+   "Бялград"
+  ],
+  "bg": [
+   "Белград"
+  ],
+  "bn": [
+   "বেলগ্রেড"
+  ],
+  "bo": [
+   "བེལ་གེ་རེ་ཌི།"
+  ],
+  "bs": [
+   "Beograd"
+  ],
+  "ca": [
+   "Belgrad"
+  ],
+  "ckb": [
+   "بێلگراد"
+  ],
+  "cs": [
+   "Bělehrad"
+  ],
+  "cy": [
+   "Beograd"
+  ],
+  "da": [
+   "Beograd"
+  ],
+  "de": [
+   "Belgrad"
+  ],
+  "el": [
+   "Βελιγράδι"
+  ],
+  "en": [
+   "Belgrade"
+  ],
+  "eo": [
+   "Beogrado"
+  ],
+  "es": [
+   "Belgrado"
+  ],
+  "et": [
+   "Belgrad"
+  ],
+  "eu": [
+   "Belgrad"
+  ],
+  "fa": [
+   "بلگراد"
+  ],
+  "fi": [
+   "Belgrad"
+  ],
+  "fo": [
+   "Beograd"
+  ],
+  "fr": [
+   "Belgrade"
+  ],
+  "ga": [
+   "Béalgrád"
+  ],
+  "gl": [
+   "Belgrado"
+  ],
+  "gn": [
+   "Belyrat"
+  ],
+  "gu": [
+   "બેલગ્રેડ"
+  ],
+  "ha": [
+   "Belgrade"
+  ],
+  "he": [
+   "בלגרד"
+  ],
+  "hi": [
+   "बेलग्रेड"
+  ],
+  "hr": [
+   "Beograd"
+  ],
+  "ht": [
+   "Bèlgrad"
+  ],
+  "hu": [
+   "Belgrád"
+  ],
+  "hy": [
+   "Բելգրադ"
+  ],
+  "id": [
+   "Beograd"
+  ],
+  "is": [
+   "Belgrad"
+  ],
+  "it": [
+   "Belgrado"
+  ],
+  "ja": [
+   "ベオグラード"
+  ],
+  "ka": [
+   "ბელგრადი"
+  ],
+  "kk": [
+   "Белград"
+  ],
+  "kn": [
+   "ಬೆಲ್ಗ್ರೇಡ್"
+  ],
+  "ko": [
+   "베오그라드"
+  ],
+  "ku": [
+   "Belgrad"
+  ],
+  "ky": [
+   "Белград"
+  ],
+  "lb": [
+   "Belgrad"
+  ],
+  "lo": [
+   "ແບນເກຣດ"
+  ],
+  "lt": [
+   "Belgradas"
+  ],
+  "lv": [
+   "Belgrada"
+  ],
+  "mg": [
+   "Belgrade"
+  ],
+  "mi": [
+   "Belgrade"
+  ],
+  "mk": [
+   "Белград"
+  ],
+  "ml": [
+   "ബെൽഗ്രേഡ്"
+  ],
+  "mn": [
+   "Белград"
+  ],
+  "mr": [
+   "बेलग्रेड"
+  ],
+  "ms": [
+   "Belgrade"
+  ],
+  "mt": [
+   "Belgrad"
+  ],
+  "nb": [
+   "Beograd"
+  ],
+  "nl": [
+   "Belgrado"
+  ],
+  "pa": [
+   "ਬੈਲਗ੍ਰਾਦ"
+  ],
+  "pl": [
+   "Belgrad"
+  ],
+  "ps": [
+   "بلګراډ"
+  ],
+  "pt": [
+   "Belgrado"
+  ],
+  "qu": [
+   "Beograd"
+  ],
+  "ro": [
+   "Belgrad"
+  ],
+  "ru": [
+   "Белград"
+  ],
+  "sd": [
+   "بلغراد"
+  ],
+  "si": [
+   "බෙල්ග්‍රේඩ්"
+  ],
+  "sk": [
+   "Belehrad"
+  ],
+  "sl": [
+   "Beograd"
+  ],
+  "sm": [
+   "Belgrade"
+  ],
+  "sn": [
+   "Belgrade"
+  ],
+  "so": [
+   "Belgaraad"
+  ],
+  "sq": [
+   "Beogradi"
+  ],
+  "sr": [
+   "Београд"
+  ],
+  "st": [
+   "Beograd"
+  ],
+  "sv": [
+   "Belgrad"
+  ],
+  "sw": [
+   "Belgrad"
+  ],
+  "ta": [
+   "பெல்கிறேட்"
+  ],
+  "te": [
+   "బెల్గ్రేడ్"
+  ],
+  "tg": [
+   "Белград"
+  ],
+  "th": [
+   "เบลเกรด"
+  ],
+  "tk": [
+   "Belgrad"
+  ],
+  "tl": [
+   "Belgrade"
+  ],
+  "to": [
+   "Pelekuleiti"
+  ],
+  "tr": [
+   "Belgrad"
+  ],
+  "tt": [
+   "Белград"
+  ],
+  "ug": [
+   "بېلگراد"
+  ],
+  "uk": [
+   "Белград"
+  ],
+  "ur": [
+   "بلغراد"
+  ],
+  "uz": [
+   "Belgrad"
+  ],
+  "vi": [
+   "Beograd"
+  ],
+  "yo": [
+   "Belgrade"
+  ],
+  "zh": [
+   "貝爾格勒",
+   "贝尔格莱德"
+  ],
+  "zu": [
+   "i-Belgrade"
+  ]
+ },
+ "region": {
+  "ar": [
+   "دائرة قوصوة",
+   "شمال مقاطعة بانات",
+   "محافظة يابلانيكا",
+   "مديرية توبليكا",
+   "مديرية جنوب باتشكا",
+   "مديرية جنوب بانات",
+   "مديرية شمال باكشتا",
+   "مديرية كولوبارا",
+   "مقاطعة باتشبنيا",
+   "مقاطعة برانيتشيفو",
+   "مقاطعة بودونافلي",
+   "مقاطعة بور",
+   "مقاطعة بومورافليه",
+   "مقاطعة بيروت",
+   "مقاطعة راسينا",
+   "مقاطعة راشكا",
+   "مقاطعة زاييتشار",
+   "مقاطعة زلاتيبور",
+   "مقاطعة سريم",
+   "مقاطعة سنترال بانات",
+   "مقاطعة شوماديا",
+   "مقاطعة غرب باكشتا",
+   "مقاطعة ماتشفا",
+   "مقاطعة مورافيكا",
+   "مقاطعة نيشافا"
+  ],
+  "az": [
+   "Belqrad dairəsi",
+   "Bor dairəsi",
+   "Kolubara dairəsi",
+   "Kosovo dairəsi",
+   "Maçva dairəsi",
+   "Moraviça dairəsi",
+   "Pomorav dairəsi",
+   "Rasina dairəsi",
+   "Raşka dairəsi",
+   "Srem dairəsi",
+   "Zlatiborski dairəsi",
+   "Şumadiya dairəsi"
+  ],
+  "be": [
+   "Борская акруга",
+   "Бранічаўская акруга",
+   "Заечарская акруга",
+   "Заходне-Бацкая акруга",
+   "Злацібарская акруга",
+   "Калубарская акруга",
+   "Косаўска-Помараўская акруга",
+   "Косаўская акруга",
+   "Маравіцкая акруга",
+   "Мачванская акруга",
+   "Нішаўская акруга",
+   "Падунайская акруга",
+   "Паўднёва-Банацкая акруга",
+   "Паўднёва-Бацкая акруга",
+   "Паўночна-Банацкая акруга",
+   "Паўночна-Бацкая акруга",
+   "Печская акруга",
+   "Помараўская акруга",
+   "Прызранская акруга",
+   "Пчыньская акруга",
+   "Пірацкая акруга",
+   "Расінская акруга",
+   "Рашская акруга",
+   "Срэмская акруга",
+   "Сярэдне-Банацкая акруга",
+   "Топліцкая акруга",
+   "Шумадыйская акруга",
+   "Ябланіцкая акруга",
+   "акруга Бялград"
+  ],
+  "bg": [
+   "Борски окръг",
+   "Браничевски окръг",
+   "Град Белград",
+   "Зайчарски окръг",
+   "Западнобачки окръг",
+   "Златиборски окръг",
+   "Колубарски окръг",
+   "Мачвански окръг",
+   "Моравишки окръг",
+   "Нишавски окръг",
+   "Пиротски окръг",
+   "Подунавски окръг",
+   "Поморавски окръг",
+   "Пчински окръг",
+   "Расински окръг",
+   "Рашки окръг",
+   "Севернобанатски окръг",
+   "Севернобачки окръг",
+   "Среднобанатски окръг",
+   "Сремски окръг",
+   "Топлишки окръг",
+   "Шумадийски окръг",
+   "Южнобанатски окръг",
+   "Южнобачки окръг",
+   "Ябланишки окръг"
+  ],
+  "bn": [
+   "ওয়েস্ট বাক্কা জেলা",
+   "কুলোবারা জেলা",
+   "জাজেকার জেলা",
+   "জাতিবোর জেলা",
+   "জাব্লানিকা জেলা",
+   "টপ্লিকা জেলা",
+   "নর্থ বাক্কা জেলা",
+   "নর্থ বানাট জেলা",
+   "নিসাবা জেলা",
+   "পিচিঞ্জা জেলা",
+   "পিরট জেলা",
+   "পোডুনাভজে জেলা",
+   "পোমোরাভজে জেলা",
+   "বোর জেলা",
+   "ব্রানিকেভো জেলা",
+   "মোরাভিকাজেলা",
+   "ম্যাকভা জেলা",
+   "রাসিনা জেলা",
+   "রাস্কা জেলা",
+   "সাউথ বাক্কা জেলা",
+   "সাউথ বানাত জেলা",
+   "সেন্ট্রাল বানাট জেলা",
+   "সোমাডিজা জেলা",
+   "স্রেম জেলা"
+  ],
+  "bs": [
+   "Borski upravni okrug",
+   "Braničevski upravni okrug",
+   "Grad Beograd",
+   "Jablanički upravni okrug",
+   "Južnobanatski upravni okrug",
+   "Južnobački upravni okrug",
+   "Kolubarski upravni okrug",
+   "Mačvanski upravni okrug",
+   "Moravički upravni okrug",
+   "Nišavski upravni okrug",
+   "Pirotski upravni okrug",
+   "Podunavski upravni okrug",
+   "Pomoravski upravni okrug",
+   "Pčinjski upravni okrug",
+   "Rasinski okrug",
+   "Raški upravni okrug",
+   "Sjevernobanatski upravni okrug",
+   "Sjevernobački upravni okrug",
+   "Srednjobanatski upravni okrug",
+   "Sremski upravni okrug",
+   "Toplički upravni okrug",
+   "Zaječarski upravni okrug",
+   "Zapadnobački upravni okrug",
+   "Zlatiborski upravni okrug",
+   "Šumadijski upravni okrug"
+  ],
+  "ca": [
+   "Ciutat de Belgrad",
+   "Districte de Banat Central",
+   "Districte de Banat del Nord",
+   "Districte de Banat del Sud",
+   "Districte de Bačka de l'Oest",
+   "Districte de Bačka del Nord",
+   "Districte de Bačka del Sud",
+   "Districte de Bor",
+   "Districte de Braničevo",
+   "Districte de Jablanica",
+   "Districte de Kolubara",
+   "Districte de Kosovo",
+   "Districte de Kosovo-Pomoravlje",
+   "Districte de Kosovska Mitrovica",
+   "Districte de Mačva",
+   "Districte de Moravica",
+   "Districte de Nišava",
+   "Districte de Podunavlje",
+   "Districte de Pomoravlje",
+   "Districte de Prizren (Sèrbia)",
+   "Districte de Rasina",
+   "Districte de Raška",
+   "Districte de Toplica",
+   "Districte de Zaječar",
+   "Districte de Zlatibor",
+   "Districte de Šumadija",
+   "districte de Peć",
+   "districte de Pirot",
+   "districte de Pčinja",
+   "districte de Sírmia"
+  ],
+  "cs": [
+   "Borský okruh",
+   "Braničevský okruh",
+   "Jablanický okruh",
+   "Jihobanátský okruh",
+   "Jihobačský okruh",
+   "Kolubarský okruh",
+   "Kosovskomitrovický okruh",
+   "Kosovskopomoravský okruh",
+   "Kosovský okruh",
+   "Mačvanský okruh",
+   "Moravický okruh",
+   "Město Bělehrad",
+   "Nišavský okruh",
+   "Pećský okruh",
+   "Pirotský okruh",
+   "Podunajský okruh",
+   "Pomoravský okruh",
+   "Prizrenský okruh",
+   "Pčinjský okruh",
+   "Rasinský okruh",
+   "Rašský okruh",
+   "Severobanátský okruh",
+   "Severobačský okruh",
+   "Sremský okruh",
+   "Středobanátský okruh",
+   "Toplický okruh",
+   "Zaječarský okruh",
+   "Zlatiborský okruh",
+   "Západobačský okruh",
+   "Šumadijský okruh"
+  ],
+  "cy": [
+   "Ardal Beograd"
+  ],
+  "da": [
+   "Bor District",
+   "Braničevo District",
+   "Central Banat District",
+   "Jablanica District",
+   "Kolubara District",
+   "Mačva District",
+   "Moravica District",
+   "Nišava District",
+   "North Banat District",
+   "North Bačka District",
+   "Pirot District",
+   "Podunavlje District",
+   "Pomoravlje District",
+   "Pčinja District",
+   "Rasina District",
+   "Raška District",
+   "South Banat District",
+   "South Bačka District",
+   "Srem District",
+   "Toplica District",
+   "West Bačka District",
+   "Zaječar District",
+   "Zlatibor District",
+   "Šumadija District"
+  ],
+  "de": [
+   "Nišavski okrug",
+   "Okrug Bor",
+   "Okrug Braničevo",
+   "Okrug Jablanica",
+   "Okrug Južna Bačka",
+   "Okrug Južni Banat",
+   "Okrug Kolubara",
+   "Okrug Kosovo",
+   "Okrug Kosovo-Pomoravlje",
+   "Okrug Kosovska Mitrovica",
+   "Okrug Mačva",
+   "Okrug Moravica",
+   "Okrug Peć",
+   "Okrug Pirot",
+   "Okrug Podunavlje",
+   "Okrug Pomoravlje",
+   "Okrug Prizren",
+   "Okrug Pčinja",
+   "Okrug Rasina",
+   "Okrug Raška",
+   "Okrug Severna Bačka",
+   "Okrug Severni Banat",
+   "Okrug Srednji Banat",
+   "Okrug Srem",
+   "Okrug Toplica",
+   "Okrug Zaječar",
+   "Okrug Zapadna Bačka",
+   "Okrug Zlatibor",
+   "Okrug Šumadija",
+   "Stadt Belgrad"
+  ],
+  "el": [
+   "Βόρειο Μπάκα",
+   "Βόρειο Μπανάτ",
+   "Γουέστ Μπάκα",
+   "Διαμέρισμα της Μοράβιτσα",
+   "Διαμερίσμα της Κόλουμπαρα",
+   "Ζλάτιμπορ",
+   "Κεντρικό Μπάνατ",
+   "Μπορ",
+   "Μπρανίτσεβο",
+   "Νίσαβα",
+   "Νότια Μπάτσκα",
+   "Νότιο Βανάτο",
+   "Οκρούγκ Κοσσυφοπεδίου",
+   "Οκρούγκ Πίροτ",
+   "Οκρούγκ Πρίζρεν",
+   "Περιφέρεια Γιαμπλάνιτσα",
+   "Περιφέρεια Μάτσβα",
+   "Περιφέρεια Πτσίνια",
+   "Περιφέρεια Ράσινα",
+   "Περιφέρεια Ράσκα",
+   "Περιφέρεια Σρεμ",
+   "Περιφέρεια Τόπλιτσα",
+   "Πομόραβλιε",
+   "Ποντούναβλιε",
+   "Πόλη του Βελιγραδίου",
+   "Σουμάντιγια",
+   "διαμέρισμα του Ζάγιετσαρ"
+  ],
+  "en": [
+   "Bor District",
+   "Braničevo District",
+   "Central Banat District",
+   "City of Belgrade",
+   "Jablanica District",
+   "Kolubara District",
+   "Kosovo District",
+   "Kosovo-Pomoravlje District",
+   "Kosovska Mitrovica District",
+   "Mačva District",
+   "Moravica District",
+   "Nišava District",
+   "North Banat District",
+   "North Bačka District",
+   "Peć District",
+   "Pirot District",
+   "Podunavlje District",
+   "Pomoravlje District",
+   "Prizren District (Serbia)",
+   "Pčinja District",
+   "Rasina District",
+   "Raška District",
+   "South Banat District",
+   "South Bačka District",
+   "Srem District",
+   "Toplica District",
+   "West Bačka District",
+   "Zaječar District",
+   "Zlatibor District",
+   "Šumadija District"
+  ],
+  "eo": [
+   "Distrikto Kosovo",
+   "distrikto Moravica"
+  ],
+  "es": [
+   "Distrito de Banato Central",
+   "Distrito de Banato del Norte",
+   "Distrito de Banato del Sur",
+   "Distrito de Bačka del Norte",
+   "Distrito de Bačka del Oeste",
+   "Distrito de Bačka del Sur",
+   "Distrito de Bor",
+   "Distrito de Braničevo",
+   "Distrito de Jablanica",
+   "Distrito de Kolubara",
+   "Distrito de Mačva",
+   "Distrito de Moravica",
+   "Distrito de Nišava",
+   "Distrito de Pirot",
+   "Distrito de Podunavlje",
+   "Distrito de Pomoravlje",
+   "Distrito de Pčinja",
+   "Distrito de Rasina",
+   "Distrito de Raška",
+   "Distrito de Toplica",
+   "Distrito de Zaječar",
+   "Distrito de Zlatibor",
+   "Distrito de Šumadija",
+   "distrito de Kosovo",
+   "distrito de Sirmia"
+  ],
+  "et": [
+   "Kesk-Banat",
+   "Lääne-Bačka",
+   "Lõuna-Banat",
+   "Lõuna-Bačka",
+   "Põhja-Banat",
+   "Põhja-Bačka",
+   "Sremi ringkond"
+  ],
+  "eu": [
+   "Bor barrutia",
+   "Braničevo barrutia"
+  ],
+  "fa": [
+   "ناحیه بانات جنوبی",
+   "ناحیه بانات شمالی",
+   "ناحیه بانات مرکزی",
+   "ناحیه باچکای جنوبی",
+   "ناحیه باچکای شمالی",
+   "ناحیه باچکای غربی",
+   "ناحیه برانیچوو",
+   "ناحیه بور",
+   "ناحیه توپلیکا",
+   "ناحیه راسینا",
+   "ناحیه راشکا",
+   "ناحیه زایچار",
+   "ناحیه زلاتیبور",
+   "ناحیه سرم",
+   "ناحیه شومادئیا",
+   "ناحیه ماچوا",
+   "ناحیه موراویتسا",
+   "ناحیه نیشاوا",
+   "ناحیه پج",
+   "ناحیه پرازیرن صربستان",
+   "ناحیه پودوناولیه",
+   "ناحیه پوموراولیه",
+   "ناحیه پچینیا",
+   "ناحیه پیروت",
+   "ناحیه کوزوو",
+   "ناحیه کوزوو-پوموراولیه",
+   "ناحیه کوسووسکا میترویتسا صربستان",
+   "ناحیه کولوبارا",
+   "ناحیه یوبلانیکا"
+  ],
+  "fi": [
+   "Borin piirikunta",
+   "Braničevo",
+   "Etelä-Bačka",
+   "Jablanican piirikunta",
+   "Keski-Banat",
+   "Kolubara",
+   "Länsi-Bačka",
+   "Mačva",
+   "Moravica",
+   "Nišin piirikunta",
+   "North Banatin kaupunginosa",
+   "Pirot",
+   "Podunavljen kaupunginosa",
+   "Pohjois-Bačka",
+   "Pomoravlje",
+   "Pčinja",
+   "Rasina",
+   "Raškan kaupunginosa",
+   "South Banatin kaupunginosa",
+   "Sremin kaupunginosa",
+   "Toplican kaupunginosa",
+   "Zaječarin piirikunta",
+   "Zlatibor",
+   "Šumadijan kaupunginosa"
+  ],
+  "fr": [
+   "Banat central",
+   "Banat méridional",
+   "Banat septentrional",
+   "Bačka méridionale",
+   "Bačka occidentale",
+   "Bačka septentrionale",
+   "Belgrade",
+   "Bor",
+   "Braničevo",
+   "Jablanica",
+   "Kolubara",
+   "Kosovo",
+   "Kosovo-Pomoravlje",
+   "Kosovska Mitrovica",
+   "Mačva",
+   "Moravica",
+   "Nišava",
+   "Peć",
+   "Pirot",
+   "Podunavlje",
+   "Pomoravlje",
+   "Prizren",
+   "Pčinja",
+   "Rasina",
+   "Raška",
+   "Syrmie",
+   "Toplica",
+   "Zaječar",
+   "Zlatibor",
+   "Šumadija"
+  ],
+  "gl": [
+   "Banato Central",
+   "Banato Norte",
+   "Banato Sur",
+   "Distrito de Pirot",
+   "cidade de Belgrado",
+   "distrito de Bačka do Sur"
+  ],
+  "gu": [
+   "ઉત્તર બાક્કા જિલ્લો",
+   "કોલુબરા જિલ્લો",
+   "ગુઆમ",
+   "જબલાનિકા જિલ્લો",
+   "ઝલાટિબોર જિલ્લો",
+   "ઝાજેકર જિલ્લો",
+   "ટોપલીકા જિલ્લો",
+   "દક્ષિણ બનાત જિલ્લો",
+   "દક્ષિણ બાક્કા જિલ્લો",
+   "નિસાવા જિલ્લો",
+   "પડુનવલ્જે જિલ્લો",
+   "પશ્ચિમ બાક્કા જિલ્લો",
+   "પિરૉટ જિલ્લો",
+   "પીસીંજા જિલ્લો",
+   "પોમરવલ્જે જિલ્લો",
+   "બોર જિલ્લો",
+   "બ્રેનિસોવો જિલ્લો",
+   "માક્વા જિલ્લો",
+   "મોરાવિકા જિલ્લો",
+   "રસિના જિલ્લો",
+   "રસ્કા જિલ્લો",
+   "સરેમ જિલ્લો",
+   "સુમદીજા જિલ્લો",
+   "સેન્ટ્રલ બનાટ જિલ્લો"
+  ],
+  "he": [
+   "מחוז באנאט הדרומי",
+   "מחוז באנאט המרכזי",
+   "מחוז באצ'קה הדרומי",
+   "מחוז באצ'קה הצפוני",
+   "מחוז בור",
+   "מחוז בלגרד",
+   "מחוז בראניצ'בו",
+   "מחוז זאייצ'אר",
+   "מחוז זלאטיבור",
+   "מחוז טופליצה",
+   "מחוז יאבלניצה",
+   "מחוז מאצ'בה",
+   "מחוז מוראביצה",
+   "מחוז נישאבה",
+   "מחוז סרם",
+   "מחוז פודונאביה",
+   "מחוז פומוראביה",
+   "מחוז פירוט",
+   "מחוז פצ'יניה",
+   "מחוז קולובארה",
+   "מחוז קוסובו",
+   "מחוז קוסובו-פומוראבייה",
+   "מחוז ראסינה",
+   "מחוז ראשקה",
+   "מחוז שומאדיה"
+  ],
+  "hi": [
+   "उत्तर बाक्का जिला",
+   "उत्तरी बनाट जिला",
+   "केंद्रीय बनाट जिला",
+   "कोलुबरा जिला",
+   "जब्लानिका जिला",
+   "ज़जेका जिला",
+   "ज़लातिबोर जिला",
+   "टॉपलिका जिला",
+   "दक्षिण बाकाका जिला",
+   "दक्षिणी बनाट ज़िला",
+   "निसावा जिला",
+   "पश्चिम बाका जिला",
+   "पिरोट जिला",
+   "पोडूनाव्लिये जिला",
+   "पोमोराव्लिये जिला",
+   "प्सेंजे जिला",
+   "बोर जिला",
+   "ब्रनिसवो जिला",
+   "मकवा जिला",
+   "मोराविका जिला",
+   "रसीना जिला",
+   "रस्का जिला",
+   "सरेम जिला",
+   "सुमादिया जिला"
+  ],
+  "hr": [
+   "Borski upravni okrug",
+   "Braničevski upravni okrug",
+   "Grad Beograd",
+   "Jablanički upravni okrug",
+   "Južnobanatski upravni okrug",
+   "Južnobački upravni okrug",
+   "Kolubarski upravni okrug",
+   "Mačvanski upravni okrug",
+   "Moravički upravni okrug",
+   "Nišavski upravni okrug",
+   "Pirotski upravni okrug",
+   "Podunavski upravni okrug",
+   "Pomoravski upravni okrug",
+   "Pčinjski upravni okrug",
+   "Rasinski upravni okrug",
+   "Raški upravni okrug",
+   "Sjevernobanatski upravni okrug",
+   "Sjevernobački upravni okrug",
+   "Srednjobanatski upravni okrug",
+   "Srijemski upravni okrug",
+   "Toplički upravni okrug",
+   "Zaječarski upravni okrug",
+   "Zapadnobački upravni okrug",
+   "Zlatiborski upravni okrug",
+   "Šumadijski upravni okrug"
+  ],
+  "hu": [
+   "Bor körzet",
+   "Dél-bácskai körzet",
+   "Dél-bánsági körzet",
+   "Közép-bánsági körzet",
+   "Nyugat-bácskai körzet",
+   "Rasina körzet",
+   "Raskai körzet",
+   "Szerémségi körzet",
+   "Zaječar körzet",
+   "Zlatibor körzet",
+   "Észak-bácskai körzet",
+   "Észak-bánsági körzet"
+  ],
+  "hy": [
+   "Բելգրադ",
+   "Բռանիչևսկյան շրջան",
+   "Զաեչարի օկրուգ",
+   "Կոսվո Պոմերովոյի օկրուգ",
+   "Հարավային Բաչկայի շրջան",
+   "Մաչվանսկի օկրուգ, շրջան Սերբիայում",
+   "Մորավիցայի շրջան",
+   "Ռաշկայի շրջան",
+   "Սրեմի շրջան"
+  ],
+  "id": [
+   "Distrik Banat Selatan",
+   "Distrik Banat Utara",
+   "Distrik Bačka Barat",
+   "Distrik Bačka Selatan",
+   "Distrik Bačka Utara",
+   "Distrik Bor",
+   "Distrik Braničevo",
+   "Distrik Central Banat",
+   "Distrik Jablanica",
+   "Distrik Kolubara",
+   "Distrik Kosovo",
+   "Distrik Kosovo-Pomoravlje",
+   "Distrik Kosovska Mitrovica",
+   "Distrik Mačva",
+   "Distrik Moravica",
+   "Distrik Nišava",
+   "Distrik Pirot",
+   "Distrik Podunavlje",
+   "Distrik Pomoravlje",
+   "Distrik Prizren",
+   "Distrik Pčinja",
+   "Distrik Rasina",
+   "Distrik Raška",
+   "Distrik Srem",
+   "Distrik Toplica",
+   "Distrik Zaječar",
+   "Distrik Zlatibor",
+   "Distrik Šumadija"
+  ],
+  "it": [
+   "Distretto del Banato Centrale",
+   "Distretto del Banato Meridionale",
+   "Distretto del Banato Settentrionale",
+   "Distretto della Bačka Meridionale",
+   "Distretto della Bačka Occidentale",
+   "Distretto della Bačka Settentrionale",
+   "Distretto di Bor",
+   "Distretto di Braničevo",
+   "Distretto di Jablanica",
+   "Distretto di Kolubara",
+   "Distretto di Mačva",
+   "Distretto di Moravica",
+   "Distretto di Nišava",
+   "Distretto di Pirot",
+   "Distretto di Podunavlje",
+   "Distretto di Pomoravlje",
+   "Distretto di Pčinja",
+   "Distretto di Rasina",
+   "Distretto di Toplica",
+   "Distretto di Zaječar",
+   "Distretto di Zlatibor",
+   "Distretto di Šumadija",
+   "distretto della Sirmia",
+   "distretto di Raška"
+  ],
+  "ja": [
+   "コソボ郡",
+   "コルバラ郡",
+   "ザイェチャル郡",
+   "シュマディヤ郡",
+   "スレム郡",
+   "ズラティボル郡",
+   "トプリツァ郡",
+   "ニシャヴァ郡",
+   "ピロト郡",
+   "ブラニチェヴォ郡",
+   "プチニャ郡",
+   "ボル郡",
+   "ポドゥナヴリェ郡",
+   "ポモラヴリェ郡",
+   "マチュヴァ郡",
+   "モラヴィツァ郡",
+   "ヤブラニツァ郡",
+   "ラシナ郡",
+   "ラシュカ郡",
+   "中央バナト郡",
+   "北バチュカ郡",
+   "北バナト郡",
+   "南バチュカ郡",
+   "南バナト郡",
+   "西バチュカ郡"
+  ],
+  "ka": [
+   "ბელგრადის რაიონი",
+   "ბორის რაიონი",
+   "ბრანიჩევის რაიონი",
+   "დასავლეთ-ბაჩის რაიონი",
+   "ზაეჩარის რაიონი",
+   "ზლატიბორის რაიონი",
+   "იაბლანიჩის რაიონი",
+   "კოლუბარის რაიონი",
+   "კოსოვო-პომორავის რაიონი",
+   "კოსოვოს რაიონი",
+   "მაჩვანის რაიონი",
+   "მორავიჩის რაიონი",
+   "ნიშავის რაიონი",
+   "პეჩის რაიონი",
+   "პიროტის რაიონი",
+   "პოდუნაის რაიონი",
+   "პომორავის რაიონი",
+   "პრიზრენის რაიონი",
+   "პჩინის რაიონი",
+   "რასინის რაიონი",
+   "რაშის რაიონი",
+   "სამხრეთ-ბანატის რაიონი",
+   "სამხრეთ-ბაჩის რაიონი",
+   "სრემის რაიონი",
+   "ტოპლიჩის რაიონი",
+   "შუა-ბანატის რაიონი",
+   "შუმადიის რაიონი",
+   "ჩრდილო-ბანატის რაიონი",
+   "ჩრდილო-ბაჩის რაიონი"
+  ],
+  "kn": [
+   "ಉತ್ತರ ಬನತ್ ಜಿಲ್ಲೆ",
+   "ಎಸ್ರೆಮ್ ಜಿಲ್ಲೆ",
+   "ಕೇಂದ್ರ ಬನತ್ ಜಿಲ್ಲೆ",
+   "ಕೊಲುಬರಾ ಜಿಲ್ಲೆ",
+   "ಜಬ್ಲಾನಿಕ್ ಜಿಲ್ಲೆ",
+   "ಝಜೆಕರ್ ಜಿಲ್ಲೆ",
+   "ಝ್ಲಾಟಿಬರ್ ಜಿಲ್ಲೆ",
+   "ಟಾಪ್ಲಿಕಾ ಜಿಲ್ಲೆ",
+   "ದಕ್ಷಿಣ ಬನತ್ ಜಿಲ್ಲೆ",
+   "ನಾರ್ತ್ ಬಾಕ್ಕಾ ಜಿಲ್ಲೆ",
+   "ನಿಸವ ಜಿಲ್ಲೆ",
+   "ಪಿಚಿನ್ಜಾ ಜಿಲ್ಲೆ",
+   "ಪೈರೋಟ್ ಜಿಲ್ಲೆ",
+   "ಪೊಡುನವ್ಲ್ಜೆ ಜಿಲ್ಲೆ",
+   "ಪೊಮೊರಾವ್ಲೆ ಜಿ",
+   "ಬೊರ್ ಜಿಲ್ಲೆ",
+   "ಬ್ರಾನಿಶೆವೊ ಜಿಲ್ಲೆ",
+   "ಮೊರಾವಿಕಾ ಜಿಲ್ಲೆ",
+   "ಮ್ಯಾಕ್ವಾ ಜಿಲ್ಲೆ",
+   "ರಸ್ಕ್ ಜಿಲ್ಲೆ",
+   "ರೇಸಿನಾ ಜಿಲ್ಲೆ",
+   "ವೆಸ್ಟ್ ಬಾಕ್ಕಾ ಜಿಲ್ಲೆ",
+   "ಸುಮದಾಜಾ ಜಿಲ್ಲೆ",
+   "ಸೌತ್ ಬಾಕ್ಕಾ ಜಿಲ್ಲೆ"
+  ],
+  "ko": [
+   "남바나트구",
+   "남바치카구",
+   "니샤바구",
+   "라슈카구",
+   "라시나구",
+   "마치바구",
+   "모라비차구",
+   "보르구",
+   "북바나트구",
+   "북바치카구",
+   "브라니체보구",
+   "서바치카구",
+   "슈마디야구",
+   "스렘구",
+   "야블라니차구",
+   "자예차르구",
+   "중앙바나트구",
+   "즐라티보르구",
+   "코소보구",
+   "코소보포모라블레구",
+   "코소브스카미트로비차구",
+   "콜루바라구",
+   "토플리차구",
+   "페치구",
+   "포두나블레구",
+   "포모라블레구",
+   "프리즈렌구",
+   "프치나구",
+   "피로트구"
+  ],
+  "lt": [
+   "Boro apskritis",
+   "Braničevo apskritis",
+   "Centrinio Banato apskritis",
+   "Jablanikos apskritis",
+   "Kolubaros apskritis",
+   "Mačvos apskritis",
+   "Moravicos apskritis",
+   "Nišavos apskritis",
+   "Pietų Banato apskritis",
+   "Pietų Bačkos apskritis",
+   "Piroto apskritis",
+   "Podunavlės apskritis",
+   "Pomoravlės apskritis",
+   "Pčinjos apskritis",
+   "Rasinos apskritis",
+   "Raškos apskritis",
+   "Sremo apskritis",
+   "Toplicos apskritis",
+   "Vakarų Bačkos apskritis",
+   "Zaječaro apskritis",
+   "Zlatiboro apskritis",
+   "Šiaurinis Bačkos regionas",
+   "Šiaurės Banato apskritis",
+   "Šumadijos apskritis"
+  ],
+  "lv": [
+   "Boras apgabals",
+   "Braničevas apgabals",
+   "Dienvidbanatas apgabals",
+   "Dienvidbačkas apgabals",
+   "Jablanicas apgabals",
+   "Kolubaras apgabals",
+   "Mačvas apgabals",
+   "Moravicas apgabals",
+   "Nišavas apgabals",
+   "Pirotas apgabals",
+   "Podunavļes apgabals",
+   "Pomoravļes apgabals",
+   "Pčiņas apgabals",
+   "Rasinas apgabals",
+   "Raškas apgabals",
+   "Rietumbačkas apgabals",
+   "Sremas apgabals",
+   "Toplicas apgabals",
+   "Vidusbanatas apgabals",
+   "Zaječaras apgabals",
+   "Ziemeļbanatas apgabals",
+   "Ziemeļbačkas apgabals",
+   "Zlatiboras apgabals",
+   "Šumadijas apgabals"
+  ],
+  "mk": [
+   "Јабланички Управен Округ",
+   "Јужнобанатски округ",
+   "Јужнобачки Округ",
+   "Браничевски Округ",
+   "Заечарски Округ",
+   "Западнобачки Округ",
+   "Златиборски Управен Округ",
+   "Колубарски Управен Округ",
+   "Косовски Управен Округ",
+   "Мачвански Управен Округ",
+   "Моравички Управен Округ",
+   "Нишавски Управен Округ",
+   "Пиротски Управен Округ",
+   "Подунавски Управен Округ",
+   "Поморавски Округ",
+   "Призренски Управен Округ",
+   "Пчињски Управен Округ",
+   "Расински Управен Округ",
+   "Рашки Управен Округ",
+   "Севернобанатски Управен Округ",
+   "Севернобачки Округ",
+   "Среднобанатски Округ",
+   "Сремски Округ",
+   "Топлички Управен Округ",
+   "УО Бор",
+   "Шумадиски Управен Округ"
+  ],
+  "mn": [
+   "Белград аймаг",
+   "Бор аймаг",
+   "Браничев аймаг",
+   "Заечар аймаг",
+   "Златибор аймаг",
+   "Колубар аймаг",
+   "Косов аймаг",
+   "Косов-Митровиц аймаг",
+   "Косов-Поморав аймаг",
+   "Мачва аймаг",
+   "Моравич аймаг",
+   "Нишав аймаг",
+   "Печ аймаг",
+   "Пирот аймаг",
+   "Подунай аймаг",
+   "Поморав аймаг",
+   "Призрен аймаг",
+   "Пчинь тойрог",
+   "Расин аймаг",
+   "Рашка аймаг",
+   "Срем аймаг",
+   "Топлич аймаг",
+   "Төв Банат аймаг",
+   "Умар Банат аймаг",
+   "Умар Бачка аймаг",
+   "Шумад аймаг",
+   "Ябланич аймаг",
+   "Өмнө Банат аймаг",
+   "Өмнө Бачка аймаг",
+   "Өрнө Бачка аймаг"
+  ],
+  "mr": [
+   "उत्तर बनत जिल्हा",
+   "कोल्लुबा जिल्हा",
+   "जलनालका जिल्हा",
+   "झजेकर जिल्हा",
+   "झ्लाटिबोर जिल्हा",
+   "टोपलीका जिल्हा",
+   "दक्षिण बनत जिल्हा",
+   "दक्षिण बाकाका जिल्हा",
+   "निसाव जिल्हा",
+   "नॉर्थ बाक्का जिल्हा",
+   "पश्चिम बाकाका जिल्हा",
+   "पिरोट जिल्हा",
+   "पिसीना जिल्हा",
+   "पोदुनावल जिल्हा",
+   "पोमोरेल्ले जिल्हा",
+   "बोर जिल्हा",
+   "ब्रँनिएव्हो जिल्हा",
+   "मेवा जिल्हा",
+   "मोराविका जिल्हा",
+   "रसिना जिल्हा",
+   "रस्का जिल्हा",
+   "सरेम जिल्हा",
+   "सुमादिजे जिल्हा",
+   "सेंट्रल बनत जिल्हा"
+  ],
+  "ms": [
+   "Bor District",
+   "Branicevo District",
+   "Daerah Banat Tengah",
+   "Jablanica District",
+   "Kolubara District",
+   "Macva District",
+   "Moravica District",
+   "Nisava District",
+   "North Backa District",
+   "North Banat District",
+   "Pcinja District",
+   "Pirot District",
+   "Podunavlje District",
+   "Pomoravlje District",
+   "Rasina District",
+   "Raska District",
+   "South Backa District",
+   "South Banat District",
+   "Srem District",
+   "Sumadija District",
+   "Toplica District",
+   "West Backa District",
+   "Zajecar District",
+   "Zlatibor District"
+  ],
+  "nb": [
+   "Bor distrikt",
+   "Branicevo distrikt",
+   "Jablanica distrikt",
+   "Kolubare distrikt",
+   "Macva distrikt",
+   "Moravica distrikt",
+   "Nisava Distrikt",
+   "Nord Backa distrikt",
+   "Nord Banat distrikt",
+   "Pcinja distrikt",
+   "Pirot distrikt",
+   "Podunavlje distrikt",
+   "Pomoravlje distrikt",
+   "Rasina distrikt",
+   "Raska distrikt",
+   "Sentral Banat distrikt",
+   "Srem Distrikt",
+   "Sumadija distrikt",
+   "Sør Backa",
+   "Sør Banat distrikt",
+   "Toplica distrikt",
+   "Vest Backa Distrikt",
+   "Zajecar distrikt",
+   "Zlatibor distrikt"
+  ],
+  "nl": [
+   "Bor",
+   "Braničevo",
+   "Centraal-Banaat",
+   "Grad Beograd",
+   "Jablanica",
+   "Kolubara",
+   "Kosovski upravni okrug",
+   "Kosovskomitrovački upravni okrug",
+   "Kosovskopomoravski upravni okrug",
+   "Mačva",
+   "Moravica",
+   "Nišava",
+   "Noord-Banaat",
+   "Noord-Bačka",
+   "Pećki upravni okrug",
+   "Pirot",
+   "Podunavlje",
+   "Pomoravlje",
+   "Prizren",
+   "Pčinja",
+   "Rasina",
+   "Raška",
+   "Srem",
+   "Toplica",
+   "West-Bačka",
+   "Zaječar",
+   "Zlatibor",
+   "Zuid-Banaat",
+   "Zuid-Bačka",
+   "Šumadija"
+  ],
+  "pl": [
+   "Miasto Belgrad",
+   "Okręg Kosovo-Pomoravlje",
+   "Okręg Kosowo",
+   "Okręg Peć",
+   "Okręg Prizren",
+   "Okręg borski",
+   "Okręg braniczewski",
+   "Okręg jablanicki",
+   "Okręg kolubarski",
+   "Okręg maczwański",
+   "Okręg morawicki",
+   "Okręg niszawski",
+   "Okręg pczyński",
+   "Okręg pirocki",
+   "Okręg podunajski",
+   "Okręg pomorawski",
+   "Okręg południowobacki",
+   "Okręg południowobanacki",
+   "Okręg północnobacki",
+   "Okręg północnobanacki",
+   "Okręg rasiński",
+   "Okręg raski",
+   "Okręg sremski",
+   "Okręg szumadijski",
+   "Okręg toplicki",
+   "Okręg zachodniobacki",
+   "Okręg zajeczarski",
+   "Okręg zlatiborski",
+   "Okręg środkowobanacki"
+  ],
+  "pt": [
+   "Bor",
+   "Bor (distrito da Sérvia)",
+   "Braničevo",
+   "Braničevo (distrito)",
+   "Distrito Central de Banat",
+   "Distrito Norte de Backa",
+   "Distrito Norte de Banat",
+   "Distrito Sul de Backa",
+   "Distrito Sul de Banat",
+   "Distrito de Backa Oeste",
+   "Distrito de Jablanica",
+   "Distrito de Kolubara",
+   "Distrito de Kosovo",
+   "Distrito de Mačva",
+   "Distrito de Moravica",
+   "Distrito de Nisava",
+   "Distrito de Pcinja",
+   "Distrito de Pirot",
+   "Distrito de Podunavlje",
+   "Distrito de Rasina",
+   "Distrito de Srem",
+   "Distrito de Sumadija",
+   "Distrito de Toplica",
+   "Distrito de Zajecar",
+   "Distrito de Zlatibor",
+   "Kosovo-Pomoravlje",
+   "Pomoravlje",
+   "Ráscia"
+  ],
+  "ro": [
+   "Banatul Central",
+   "Banatul de Nord",
+   "Banatul de Sud",
+   "Braničevo",
+   "Jablanica",
+   "Zaječar",
+   "districtul Bačka de Nord",
+   "districtul Bačka de Sud",
+   "districtul Bačka de Vest",
+   "districtul Bor",
+   "districtul Kolubara",
+   "districtul Mačva",
+   "districtul Moravica",
+   "districtul Nišava",
+   "districtul Pirot",
+   "districtul Podunavlje",
+   "districtul Pomoravlje",
+   "districtul Pčinja",
+   "districtul Rasina",
+   "districtul Raška",
+   "districtul Srem",
+   "districtul Toplica",
+   "districtul Zlatibor",
+   "districtul Šumadija"
+  ],
+  "ru": [
+   "Белград",
+   "Борский округ",
+   "Браничевский округ",
+   "Заечарский округ",
+   "Западно-Бачский округ",
+   "Златиборский округ",
+   "Колубарский округ",
+   "Косовский округ",
+   "Косовско-Митровицкий округ",
+   "Косовско-Поморавский округ",
+   "Мачванский округ",
+   "Моравичский округ",
+   "Нишавский округ",
+   "Печский округ",
+   "Пиротский округ",
+   "Подунайский округ",
+   "Поморавский округ",
+   "Призренский округ",
+   "Пчиньский округ",
+   "Расинский округ",
+   "Рашский округ",
+   "Северно-Банатский округ",
+   "Северно-Бачский округ",
+   "Средне-Банатский округ",
+   "Сремский округ",
+   "Топличский округ",
+   "Шумадийский округ",
+   "Южно-Банатский округ",
+   "Южно-Бачский округ",
+   "Ябланичский округ"
+  ],
+  "si": [
+   "උතුරු බනට් දිස්ත්‍රික්කය",
+   "උතුරු බාකා දිස්ත්‍රික්කය",
+   "කොලුබරා දිස්ත්‍රික්කය",
+   "ජබ්ලනිකා දිස්ත්‍රික්කය",
+   "ටොප්ලිකා දිස්ත්‍රික්කය",
+   "දකුණු බකා දිස්ත්‍රික්කය",
+   "දකුණු බැනට් දිස්ත්‍රික්කය",
+   "නිසාවා දිස්ත්‍රික්කය",
+   "පයිරෝට් දිස්ත්‍රික්කය",
+   "පිසින්ජා දිස්ත්‍රික්කය",
+   "පොදුනව්ල්ජේ දිස්ත්‍රික්කය",
+   "පොමොරව්ල්ජේ දිස්ත්‍රික්කය",
+   "බටහිර බක්කා දිස්ත්‍රික්කය",
+   "බ්‍රනිසෙවෝ දිස්ත්‍රික්කය",
+   "බෝර් දිස්ත්‍රික්කය",
+   "මක්වා දිස්ත්‍රික්කය",
+   "මද්‍යම බැනට් දිස්ත්‍රික්කය",
+   "මොරවිකා දිස්ත්‍රික්කය",
+   "රස්කා දිස්ත්‍රික්කය",
+   "රසිනා දිස්ත්‍රික්කය",
+   "සජෙකාර් දිස්ත්‍රික්කය",
+   "ස්ට්‍රෙම් දිස්ත්‍රික්කය",
+   "ස්ලටිබෝර් දිස්ත්‍රික්කය",
+   "සුමඩිජා දිස්ත්‍රික්කය"
+  ],
+  "sk": [
+   "Belehrad",
+   "Juhobáčsky obvod",
+   "Severobanátsky okres",
+   "Zlatiborský obvod"
+  ],
+  "sl": [
+   "Jablanički okrug",
+   "Južnobački upravni okrug",
+   "Kolubarski upravni okrug",
+   "Mesto Beograd",
+   "Okrožje Kosovo",
+   "Okrožje Toplica",
+   "Okrožje Zlatibor",
+   "Okrug Rasina",
+   "Pirotski okrug"
+  ],
+  "sq": [
+   "Anamorava",
+   "Distrikti i Mitrovicës së Kosovës",
+   "Distrikti i Pejës",
+   "Distrikti i Prizrenit",
+   "Qarku i Nishit",
+   "Qarku i Pçinjës",
+   "Rrethi Jablanica",
+   "Rrethi Toplica",
+   "Rrethi i Kosovës"
+  ],
+  "sr": [
+   "Borski okrug",
+   "Braničevski okrug",
+   "Jablanički okrug",
+   "Južnobanatski okrug",
+   "Južnobački okrug",
+   "Kolubarski okrug",
+   "Mačvanski okrug",
+   "Moravički okrug",
+   "Nišavski okrug",
+   "Pirotski okrug",
+   "Podunavski okrug",
+   "Pomoravski okrug",
+   "Pčinjski okrug",
+   "Rasinski okrug",
+   "Raški okrug",
+   "Severnobanatski okrug",
+   "Severnobački okrug",
+   "Srednjebanatski okrug",
+   "Sremski okrug",
+   "Toplički okrug",
+   "Zaječarski okrug",
+   "Zapadnobački okrug",
+   "Zlatiborski okrug",
+   "Šumadijski okrug",
+   "Град Београд",
+   "Косовски управни округ",
+   "Косовскомитровачки управни округ",
+   "Косовскопоморавски управни округ",
+   "Пећки управни округ",
+   "Призренски управни округ"
+  ],
+  "sv": [
+   "Belgradsdistrikt",
+   "Bor distriktet",
+   "Branicevo",
+   "Jablanica",
+   "Kolubare",
+   "Mačva",
+   "Mellersta Banatet",
+   "Moravica",
+   "Nisava",
+   "Norra Banatet",
+   "Norra Bačka",
+   "Pcinja",
+   "Pirot",
+   "Podunavlje",
+   "Pomoravlje",
+   "Rasina",
+   "Raska",
+   "Srem",
+   "Sumadija",
+   "Södra Banatet",
+   "Södra Bačka",
+   "Toplica distriktet",
+   "Västra Bačka",
+   "Zajecar",
+   "Zlatibor"
+  ],
+  "sw": [
+   "Wilaya ya Srem"
+  ],
+  "ta": [
+   "கொலுபரா மாவட்டம்",
+   "சாஜகார் மாவட்டம்",
+   "சுமடிஜா மாவட்டம்",
+   "சென்றல் பானட் மாவட்டம்",
+   "ஜாப்லனிக்கா மாவட்டம்",
+   "டொப்ளிகா மாவட்டம்",
+   "தெற்கு பாக்க மாவட்டம்",
+   "தெற்கு பானட் மாவட்டம்",
+   "நிஷாவா மாவட்டம்",
+   "பிசிஞ்சா மாவட்டம்",
+   "பிராட் மாவட்டம்",
+   "பொதுநவ்லஜே மாவட்டம்",
+   "போமோரவ்லஜே மாவட்டம்",
+   "போர் மாவட்டம்",
+   "ப்ரனிசெவ்வ் மாவட்டம்",
+   "மகிவா மாவட்டம்",
+   "மேற்கு பாக்கா மாவட்டம்",
+   "மொறவிக்கா மாவட்டம்",
+   "ரசினா மாவட்டம்",
+   "ராஸ்கா மாவட்டம்",
+   "வடக்கு பாக்கா மாவட்டம்",
+   "வடக்கு பானட் மாவட்டம்",
+   "ஸ்ரெம் மாவட்டம்",
+   "ஸ்ளட்டிபோர் மாவட்டம்"
+  ],
+  "te": [
+   "ఉత్తర బనాట్ జిల్లా",
+   "ఉత్తర బాకా జిల్లా",
+   "కొలూబరా జిల్లా",
+   "జబ్లానికా జిల్లా",
+   "జాజెకర్ జిల్లా",
+   "జ్లాటిబోర్ జిల్లా",
+   "టోప్లికా జిల్లా",
+   "దక్షిణ బక్కా జిల్లా",
+   "దక్షిణ బనాట్ జిల్లా",
+   "నిసావా జిల్లా",
+   "పశ్చిమ బాకా జిల్లా",
+   "పిసింజా జిల్లా",
+   "పైరోట్ జిల్లా",
+   "పోడున్వాల్యే జిల్లా",
+   "పోమోరావల్జె జిల్లా",
+   "బోర్ జిల్లా",
+   "బ్రానిసేవో జిల్లా",
+   "మాక్వా జిల్లా",
+   "మోరావికా జిల్లా",
+   "రసినా జిల్లా",
+   "రస్కా జిల్లా",
+   "సుమాడిజా జిల్లా",
+   "సెంట్రల్ బనాట్ జిల్లా",
+   "స్రెమ్ జిల్లా"
+  ],
+  "th": [
+   "จาบลานิคา",
+   "ซาเจคาร์",
+   "รัฐโลเวอร์ออสเตรีย",
+   "อำเภอมอราวิตซา",
+   "เขตซูมาดิจา",
+   "เขตซเร็ม",
+   "เขตซเลติบอร์",
+   "เขตนอร์ท แบคค่า",
+   "เขตนอร์ทบานัท",
+   "เขตนิชาวา",
+   "เขตบรานิเชโว",
+   "เขตบอร์",
+   "เขตพซินจา",
+   "เขตราสกา",
+   "เขตราสินา",
+   "เขตเซ็นทรัลบาต",
+   "เขตเวส เบคค่า",
+   "เขตแม็กเวย์",
+   "เขตโคลูบารา",
+   "เขตโทปิคา",
+   "เขตโปโมราฟลีเย",
+   "เขตไพรอท",
+   "เซาร์ท แบคค่า ดิสทริค",
+   "เทศบาลเมืองคูเคส"
+  ],
+  "tl": [
+   "Distrito ng Belgrado"
+  ],
+  "tr": [
+   "Batı Bačka İlçesi",
+   "Bor İlçesi",
+   "Braniçevo İlçesi",
+   "Güney Banat İlçesi",
+   "Güney Bačka İlçesi",
+   "Jablanica İlçesi",
+   "Kolubara İlçesi",
+   "Kosova İlçesi",
+   "Kuzey Banat İlçesi",
+   "Kuzey Bačka İlçesi",
+   "Maçva İlçesi",
+   "Moravica District",
+   "Nišava İlçesi",
+   "Orta Banat İlçesi",
+   "Pirot İlçesi",
+   "Podunavlye İlçesi",
+   "Pomoravlje District",
+   "Pčinja İlçesi",
+   "Rasina District",
+   "Raska District",
+   "Srem İlçesi",
+   "Toplica Dstrict",
+   "Zayeçar İlçesi",
+   "Zlatibor District",
+   "Šumadija İlçesi"
+  ],
+  "tt": [
+   "Заечар бүлгесе",
+   "Моравица бүлгесе",
+   "Нишау бүлгесе",
+   "Шумадия бүлгесе"
+  ],
+  "uk": [
+   "Белград",
+   "Бранічевський округ",
+   "Західно-Бацький округ",
+   "Заєчарський округ",
+   "Златиборський округ",
+   "Моравичський район",
+   "Нишавський район",
+   "Пецький округ",
+   "Подунайський округ",
+   "Поморавський округ",
+   "Прізренський округ",
+   "Південно-Банатський округ",
+   "Південно-Бацький округ",
+   "Північно-Банатський округ",
+   "Північно-Бацький округ",
+   "Район Бор",
+   "Район Колубара",
+   "Район Мачва",
+   "Район Пчінья",
+   "Район Пірот",
+   "Район Расина",
+   "Район Топліка",
+   "Район Ябланіка",
+   "Рашка",
+   "Середньо-Банатський округ",
+   "Сремський округ",
+   "Шумадійський округ"
+  ],
+  "ur": [
+   "برانیچیوو ضلع",
+   "بور ضلع",
+   "توپلیتسا ضلع",
+   "جبلانیکاضلع",
+   "جنوبی بانات ضلع",
+   "جنوبی باچکا ضلع",
+   "راسینا ضلع",
+   "راشکا ضلع",
+   "زایئچار ضلع",
+   "زلاتیبور ضلع",
+   "سریم ضلع",
+   "شمالی بانات ضلع",
+   "شمالی باچکا ضلع",
+   "شومادیا ضلع",
+   "ماچوا ضلع",
+   "مغربی باچکا ضلع",
+   "موراویتسا ضلع",
+   "نیشاوا ضلع",
+   "وسطی بانات ضلع",
+   "پریزرین ضلع",
+   "پودوناولیے ضلع",
+   "پوموراولیے ضلع",
+   "پچینیا ضلع",
+   "پیروت ضلع",
+   "پیچ ضلع",
+   "کوسووسکا میتروویتسا ضلع",
+   "کوسووہ ضلع",
+   "کوسووہ پوموراولیے ضلع",
+   "کولوبارا ضلع"
+  ],
+  "vi": [
+   "Quận Bor",
+   "Quận Branicevo",
+   "Quận Bắc Backa",
+   "Quận Bắc Banat",
+   "Quận Jablanica",
+   "Quận Kolubara",
+   "Quận Macva",
+   "Quận Moravica",
+   "Quận Nam Backa",
+   "Quận Nam Banat",
+   "Quận Nisava",
+   "Quận Pcinja",
+   "Quận Pirot",
+   "Quận Podunavlje",
+   "Quận Pomoravlje",
+   "Quận Rasina",
+   "Quận Raska",
+   "Quận Sumadija",
+   "Quận Toplica",
+   "Quận Trung Banat",
+   "Quận Tây Backa",
+   "Quận Zajecar",
+   "Quận Zlatibor",
+   "Syrmia"
+  ],
+  "zh": [
+   "中巴纳特区",
+   "亚布拉尼察区",
+   "亞布拉尼察區",
+   "佩奇区",
+   "兹拉蒂博尔区",
+   "北巴奇卡区",
+   "北巴奇卡區",
+   "北巴納特區",
+   "北巴纳特区",
+   "南巴奇卡区",
+   "南巴奇卡區",
+   "南巴納特區",
+   "南巴纳特区",
+   "博尔区",
+   "尼沙瓦区",
+   "尼沙瓦區",
+   "布拉尼切沃区",
+   "布拉尼切沃區",
+   "扎耶查尔区",
+   "托普利察区",
+   "托普利察區",
+   "拉什卡区",
+   "拉什卡區",
+   "拉西納區",
+   "拉西纳区",
+   "摩拉维察区",
+   "斯雷姆区",
+   "斯雷姆區",
+   "普奇尼亚区",
+   "普奇尼亞區",
+   "普里兹伦区",
+   "波杜纳夫列区",
+   "波莫拉夫列区",
+   "波莫拉夫列區",
+   "皮罗特区",
+   "科卢巴拉区",
+   "科盧巴拉區",
+   "科索沃区",
+   "科索沃波莫拉夫列区",
+   "科索沃米特罗维察区",
+   "舒马迪亚区",
+   "茲拉蒂博爾區",
+   "西巴奇卡区",
+   "西巴奇卡區",
+   "贝尔格莱德区",
+   "馬奇瓦區",
+   "马奇瓦区"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Belgrado",
+   "Novi Sad"
+  ],
+  "am": [
+   "በልግራድ"
+  ],
+  "ar": [
+   "إليز هان",
+   "باتشكا توبولا",
+   "باتشكي بيتروفاتس",
+   "باناتسكي كارلوفاتس",
+   "بايينا باشتا",
+   "بريبولييه",
+   "بلغراد",
+   "بيخا",
+   "بيلا تسركفا",
+   "سوبتيتسا",
+   "شتربتسه",
+   "شتيمليه",
+   "فوشا كوسوفا",
+   "كراغوييفاتس",
+   "ليبليان",
+   "ميتروفيتسا",
+   "نوفي بازار",
+   "نوفي ساد",
+   "نيش"
+  ],
+  "az": [
+   "Bayina-Başta",
+   "Belqrad",
+   "Kraquyevats",
+   "Lapovo",
+   "Mitroviça",
+   "Niş",
+   "Novi Sad",
+   "Peç",
+   "Subotiça"
+  ],
+  "be": [
+   "Бачка Топала",
+   "Бачкі-Петравац",
+   "Бела-Црква",
+   "Бялград",
+   "Каніжа",
+   "Косава Поле",
+   "Косаўска-Мітравіца",
+   "Крагуевац",
+   "Кікінда",
+   "Нові-Пазар",
+   "Нові-Сад",
+   "Ніш",
+   "Печ",
+   "Субаціца"
+  ],
+  "bg": [
+   "Баина Баща",
+   "Банатски Карловац",
+   "Бела църква",
+   "Белград",
+   "Елезки хан (община)",
+   "Инджия",
+   "Кикинда",
+   "Косово поле",
+   "Косовска Митровица",
+   "Крагуевац",
+   "Лапово",
+   "Липлян",
+   "Ниш",
+   "Нови Сад",
+   "Нови пазар",
+   "Печ",
+   "Приеполе",
+   "Сиеница",
+   "Суботица",
+   "Щръбце"
+  ],
+  "bn": [
+   "ক্রাগুজেভাক",
+   "নবি সাদ",
+   "নিশ",
+   "নোভি পাজার",
+   "পেজে",
+   "বেলগ্রেড",
+   "লিপ্লিয়ান",
+   "সোবোুটিকা",
+   "স্টিমলে",
+   "স্টেপসে"
+  ],
+  "bo": [
+   "བེལ་གེ་རེ་ཌི།"
+  ],
+  "bs": [
+   "Bajina Bašta",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Beograd",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lipljan",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Štrpce"
+  ],
+  "ca": [
+   "Bela Crkva",
+   "Belgrad",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Mitrovica",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Pejë",
+   "Subotica"
+  ],
+  "ckb": [
+   "ئیندیا",
+   "بێلگراد",
+   "میترۆڤیتسا",
+   "نۆڤی پازار، سربیا",
+   "کراگویڤاک",
+   "کیکیندا"
+  ],
+  "cs": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Bělehrad",
+   "Elez Han",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Pec",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "cy": [
+   "Bajina Bašta",
+   "Beograd",
+   "Kikinda",
+   "Kragujevac",
+   "Mitrovica",
+   "Novi Sad"
+  ],
+  "da": [
+   "Bajina Bašta",
+   "Beograd",
+   "Inđija",
+   "Kikinda",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lipljan",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Prijepolje",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "de": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrad",
+   "Fushë Kosova",
+   "Han i Elezit",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kragujevac",
+   "Lapovo",
+   "Lipjan",
+   "Mitrovica",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Prijepolje",
+   "Shtime",
+   "Sjenica",
+   "Subotica",
+   "Štrpce"
+  ],
+  "el": [
+   "Βελιγράδι",
+   "Κάνιτσα",
+   "Κίκιντα",
+   "Κραγκούγιεβατς",
+   "Κόσοβο Πόλιε",
+   "Κόσοβσκα Μιτροβίτσα/Μιτροβίτσα",
+   "Λάποβο",
+   "Λίπλτζαν",
+   "Μπάτσκα Τόπολα",
+   "Μπάτσκι Πέτροβατς",
+   "Μπέλα Τσρκβα",
+   "Μπαγίνα Μπάστα",
+   "Νις",
+   "Νόβι Παζάρ",
+   "Νόβι Σαντ",
+   "Πέγια",
+   "Πριεπόλιε",
+   "Σουμπότιτσα",
+   "Στίμλιε/Στίμε",
+   "Στρπτσε"
+  ],
+  "en": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrade",
+   "Debeljača",
+   "Elez Han",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Lapovo",
+   "Lipjan",
+   "Mitrovica",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Prijepolje",
+   "Shtime",
+   "Sjenica",
+   "Subotica",
+   "Štrpce"
+  ],
+  "eo": [
+   "Banatski Karlovac",
+   "Baĉka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Beogrado",
+   "Debeljaĉa",
+   "Inĝija",
+   "Kanjiĵa",
+   "Kikinda",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Niŝ",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Prijepolje",
+   "Shtimje",
+   "Subotica"
+  ],
+  "es": [
+   "Bajina Bašta",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrado",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Mitrovica",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "et": [
+   "Bačka Topola",
+   "Belgrad",
+   "Fushë Kosovë",
+   "Kragujevac",
+   "Mitrovicë",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Pejë",
+   "Subotica"
+  ],
+  "eu": [
+   "Belgrad",
+   "Kikinda",
+   "Kragujevac",
+   "Mitrovica",
+   "Niš",
+   "Novi Sad",
+   "Subotica",
+   "Štrpce"
+  ],
+  "fa": [
+   "اشترپس",
+   "اشتیمل",
+   "اینجییا",
+   "باناتسکی کارلوواتس",
+   "باچکی پتروواتس",
+   "باکا توپولا",
+   "بایینا باشتا",
+   "بلا تسرکوا",
+   "بلگراد",
+   "دبیاچا",
+   "سوبتیتسا",
+   "سینیتسا",
+   "فوشیو کوسوفا",
+   "لاپووو",
+   "لیپلیان",
+   "نووا پازووا",
+   "نووی ساد",
+   "نووی پازار",
+   "نیش",
+   "پریژپولجه",
+   "پچ",
+   "کانگیژا",
+   "کراگویواتس",
+   "کوسوفسکا متروویسا",
+   "کیکیندا"
+  ],
+  "fi": [
+   "Bajina Bašta",
+   "Belgrad",
+   "Hani i Elezit",
+   "Inđija",
+   "Kosovo Polje",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lipjani",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "fo": [
+   "Beograd"
+  ],
+  "fr": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrade",
+   "Debeljača",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Lapovo",
+   "Lipjan",
+   "Mitrovica",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Đeneral Janković",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "ga": [
+   "Béalgrád",
+   "Kragujevac",
+   "Mitrovica",
+   "Novi Pazar",
+   "Novi Sad",
+   "Nís",
+   "Peć",
+   "Prijepolje",
+   "Subotica"
+  ],
+  "gl": [
+   "Belgrado",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Mitrovica",
+   "Novi Sad",
+   "Prijepolje - Пријепоље",
+   "Subotica"
+  ],
+  "gn": [
+   "Belyrat"
+  ],
+  "gu": [
+   "ક્રાગુજેવાક",
+   "નિસ",
+   "નોવી પઝાર",
+   "નોવી સેડ",
+   "પેજે",
+   "બેલગ્રેડ",
+   "લિપ્જન",
+   "સબૉટિકા",
+   "સ્ટીમલ્જે",
+   "સ્ટેર્પકે"
+  ],
+  "ha": [
+   "Belgrade"
+  ],
+  "he": [
+   "אינג'יה",
+   "באינה באשטה",
+   "באצ'קה טופולה",
+   "באצ'קי פטרובאץ",
+   "בלגרד",
+   "בלה צרקווה",
+   "דבליאצ'ה",
+   "מיטרוביצה",
+   "נובי סאד",
+   "נובי פאזאר",
+   "ניש",
+   "סובוטיצה",
+   "סייניצה",
+   "פץ'",
+   "פרייפוליה",
+   "קאניז'ה",
+   "קיקינדה",
+   "קרגוייבץ"
+  ],
+  "hi": [
+   "इंदिजा",
+   "एलेज़ हान",
+   "करेगुजेवाक",
+   "कांजिझा",
+   "किकिंडा",
+   "कोसोवो पोलजे",
+   "देबेल्जाचा",
+   "निस",
+   "नोवा पाज़ोवा",
+   "नोवी पज़ार",
+   "नोवी साद",
+   "पेया",
+   "प्रिजेपोल्जे",
+   "बनात्स्की कार्लोवैक",
+   "बाचका तोपोला",
+   "बाचकी पेत्रोवाक",
+   "बायीना बाश्ता",
+   "बेलग्रेड",
+   "बेला त्रकवा",
+   "मित्रोविका",
+   "लापोवो",
+   "लिप्लियान",
+   "श्येनित्सा",
+   "सुबोटिका",
+   "स्टिमलिए",
+   "स्ट्रप्स"
+  ],
+  "hr": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Beograd",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "ht": [
+   "Bèlgrad"
+  ],
+  "hu": [
+   "Bajina Bašta",
+   "Belgrád",
+   "Fehértemplom",
+   "Fushë-Kosova",
+   "India",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Magyarkanizsa",
+   "Nagykikinda",
+   "Nagykárolyfalva",
+   "Niš",
+   "Novi Pazar",
+   "Peja",
+   "Petrőc",
+   "Sjenica",
+   "Szabadka",
+   "Topolya",
+   "Torontálvásárhely",
+   "Újpazova",
+   "Újvidék"
+  ],
+  "hy": [
+   "Բաչկի Պետրովաց",
+   "Բաջինա Բաստա",
+   "Բելգրադ",
+   "Ինջիա",
+   "Կարգուևաց",
+   "Կիկինդա",
+   "Կոսովսկա Միտրովիցա",
+   "Նիշ",
+   "Նովի Պազար",
+   "Նովի Սադ",
+   "Պեչ",
+   "Պռիեպոլյե",
+   "Սուբոտիցա"
+  ],
+  "id": [
+   "Bačka Topola",
+   "Beograd",
+   "Elez Han",
+   "Fushë Kosova",
+   "Inđija",
+   "Kikinda",
+   "Kragujevac",
+   "Lipljan",
+   "Mitrovica",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Pejë",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "is": [
+   "Belgrad"
+  ],
+  "it": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrado",
+   "Debeljača",
+   "Hani i Elezit",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "ja": [
+   "インジヤ",
+   "カニジャ",
+   "キキンダ",
+   "クラグイェヴァツ",
+   "シェニツァ",
+   "シュティメ",
+   "シュテルプツァ",
+   "スボティツァ",
+   "ニシュ",
+   "ノヴィ・サド",
+   "ノヴィ・パザル",
+   "ハニ・イ・エレジト",
+   "バイナ・バシュタ",
+   "バチキ・ペトロヴァツ",
+   "バチュカ・トポラ",
+   "フシェ・コソヴァ",
+   "プリイェポリェ",
+   "ベオグラード",
+   "ベラ・ツルクヴァ",
+   "ペヤ",
+   "ミトロヴィツァ",
+   "ラポヴォ",
+   "リピャニ"
+  ],
+  "ka": [
+   "ბელგრადი",
+   "კრაგუევაცი",
+   "მიტროვიცა",
+   "ნიში",
+   "ნოვი-სადი",
+   "სუბოტიცა"
+  ],
+  "kk": [
+   "Белград",
+   "Ниш",
+   "Нови Сад",
+   "Пея"
+  ],
+  "kn": [
+   "ಕ್ರುಗುಜೆವಾಕ್",
+   "ನವ ಪಝಾರ್",
+   "ನಿಸ್",
+   "ನೋವಿ ಸ್ಯಾಡ್",
+   "ಪೆಜೆ",
+   "ಬೆಲ್ಗ್ರೇಡ್",
+   "ಲಿಪ್ಲ್ಜಾನ್",
+   "ಸಬೊಟಿಕ",
+   "ಸ್ಟಿಮ್ಲಿ",
+   "ಸ್ಪ್ರಿಸ್"
+  ],
+  "ko": [
+   "노비사드",
+   "노비파자르",
+   "니시",
+   "리플란",
+   "미트로비차",
+   "바치카토폴라",
+   "바치키페트로바츠",
+   "베오그라드",
+   "수보티차",
+   "슈트릅체",
+   "슈티믈레",
+   "인지야",
+   "카니자",
+   "크라구예바츠",
+   "키킨다",
+   "페야"
+  ],
+  "ku": [
+   "Belgrad",
+   "Novî Sad"
+  ],
+  "ky": [
+   "Белград"
+  ],
+  "lb": [
+   "Belgrad",
+   "Kragujevac",
+   "Mitrovica",
+   "Niš",
+   "Novi Sad",
+   "Peja"
+  ],
+  "lo": [
+   "ແບນເກຣດ"
+  ],
+  "lt": [
+   "Bačka Topola",
+   "Belgradas",
+   "Dženeral Jankovičius",
+   "Indžija",
+   "Kikinda",
+   "Kosovo Mitrovica",
+   "Kosovo Polė",
+   "Kragujevacas",
+   "Liplianas",
+   "Nišas",
+   "Novi Pazaras",
+   "Novi Sadas",
+   "Pečas",
+   "Subotica",
+   "Štimlė",
+   "Štrpcė"
+  ],
+  "lv": [
+   "Belgrada",
+   "Kragujevaca",
+   "Lipljana",
+   "Mitrovica",
+   "Niša",
+   "Novi Pazara",
+   "Novisada",
+   "Peja",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "mg": [
+   "Belgrade",
+   "Novi Sad"
+  ],
+  "mi": [
+   "Belgrade"
+  ],
+  "mk": [
+   "Баина Башта",
+   "Бачка Топола",
+   "Бачки Петровац",
+   "Бела Црква (Србија)",
+   "Белград",
+   "Генерал Јанковиќ",
+   "Инѓија",
+   "Кањижа",
+   "Кикинда",
+   "Косово Поле",
+   "Косовска Митровица",
+   "Крагуевац",
+   "Липљан",
+   "Ниш",
+   "Нови Пазар",
+   "Нови Сад",
+   "Пеќ",
+   "Приеполе",
+   "Суботица",
+   "Штимле",
+   "Штрпце"
+  ],
+  "ml": [
+   "ബെൽഗ്രേഡ്"
+  ],
+  "mn": [
+   "Белград",
+   "Крагуевац",
+   "Ниш",
+   "Нови-Пазар",
+   "Нови-Сад хот",
+   "Суботица"
+  ],
+  "mr": [
+   "क्रागुयेवाश",
+   "नीस",
+   "नोवी पाझर",
+   "नोव्ही साद",
+   "पेजे",
+   "बेलग्रेड",
+   "लीप्जन",
+   "सुबोटिका",
+   "स्ट्रॅपचे",
+   "स्तीमजे"
+  ],
+  "ms": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrade",
+   "Debeljača",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peje",
+   "Prijepolje",
+   "Sjenica",
+   "Stimlje",
+   "Strpce",
+   "Subotica"
+  ],
+  "mt": [
+   "Belgrad",
+   "Inđija",
+   "Lipjan",
+   "Niš",
+   "Novi Sad",
+   "Subotica"
+  ],
+  "nb": [
+   "Beograd",
+   "Kikinda",
+   "Kragujevac",
+   "Lipljan",
+   "Mitrovica",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Stimlje",
+   "Strpce",
+   "Subotica"
+  ],
+  "nl": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrado",
+   "Debeljača",
+   "Hani i Elezit",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Lapovo",
+   "Lipjan",
+   "Mitrovicë",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Shtime",
+   "Sjenica",
+   "Subotica",
+   "Štrpce"
+  ],
+  "pa": [
+   "ਬੈਲਗ੍ਰਾਦ"
+  ],
+  "pl": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Belgrad",
+   "Debeljača",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosowo Pole",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Mitrowica",
+   "Nisz",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Nowy Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Đeneral Janković",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "ps": [
+   "بلګراډ",
+   "نووي ساد",
+   "نیش ښار",
+   "کراګویواتس"
+  ],
+  "pt": [
+   "Bajina Bašta",
+   "Belgrado",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "qu": [
+   "Beograd"
+  ],
+  "ro": [
+   "Banatski Karlovac",
+   "Belgrad",
+   "Biserica Albă",
+   "Chichinda Mare",
+   "Debeljača, Banatul de Sud",
+   "Inđija",
+   "Kanjiža",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Lipljan",
+   "Mitrovica",
+   "Niș",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Subotica",
+   "Štimlje",
+   "Štrpce"
+  ],
+  "ru": [
+   "Байина-Башта",
+   "Банатски-Карловац",
+   "Бачка-Топола",
+   "Бачки-Петровац",
+   "Бела-Црква",
+   "Белград",
+   "Дебеляча",
+   "Дженерал-Янкович",
+   "Инджия",
+   "Канижа",
+   "Кикинда",
+   "Косово-Поле",
+   "Косовска-Митровица",
+   "Крагуевац",
+   "Лапово",
+   "Липлян",
+   "Ниш",
+   "Нови-Пазар",
+   "Нови-Сад",
+   "Печ",
+   "Приеполе",
+   "Суботица",
+   "Сьеница",
+   "Штимле",
+   "Штрпце"
+  ],
+  "sd": [
+   "بلغراد"
+  ],
+  "si": [
+   "ක්‍රගුජෙවක්",
+   "නිශ",
+   "නොවී පසාර්",
+   "නොවී සැඩ්",
+   "පෙජේ",
+   "බෙල්ග්‍රේඩ්",
+   "ලිප්ල්ජාන්",
+   "ස්ට්‍ර්ප්ස්",
+   "ස්ටිම්ල්ජේ",
+   "සුබෝටිකා"
+  ],
+  "sk": [
+   "Belehrad",
+   "Kikinda",
+   "Kosovská Mitrovica",
+   "Kragujevac",
+   "Niš",
+   "Novi Pazar",
+   "Nový Sad",
+   "Petrovec",
+   "Sjenica",
+   "Subotica"
+  ],
+  "sl": [
+   "Bajina Bašta",
+   "Banatski Karlovac",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Beograd",
+   "Debeljača",
+   "Elez Han",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovska Mitrovica",
+   "Kragujevac",
+   "Lapovo",
+   "Lipljan",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peć",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica"
+  ],
+  "sm": [
+   "Belgrade"
+  ],
+  "sn": [
+   "Belgrade"
+  ],
+  "so": [
+   "Belgaraad"
+  ],
+  "sq": [
+   "Beogradi",
+   "Fushë Kosova",
+   "Han i Elezit",
+   "Kragujevac",
+   "Lipjani",
+   "Mitrovica",
+   "Nishi",
+   "Novi Sad",
+   "Pazari i Ri",
+   "Peja",
+   "Prijepole",
+   "Shtimja",
+   "Shtërpca",
+   "Sjenica",
+   "Subotica"
+  ],
+  "sr": [
+   "Bajina Bašta",
+   "Bačka Topola",
+   "Bački Petrovac",
+   "Bela Crkva",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kragujevac",
+   "Lapovo",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Prijepolje",
+   "Sjenica",
+   "Subotica",
+   "Ђенерал Јанковић",
+   "Банатски Карловац",
+   "Београд",
+   "Дебељача",
+   "Косово Поље",
+   "Косовска Митровица",
+   "Липљан",
+   "Нова Пазова",
+   "Пећ",
+   "Штимље",
+   "Штрпце"
+  ],
+  "st": [
+   "Beograd",
+   "Kragujevac",
+   "Niš",
+   "Novi Sad"
+  ],
+  "sv": [
+   "Bajina Bašta",
+   "Bačka Topola",
+   "Belgrad",
+   "Hani i Elezit",
+   "Inđija",
+   "Kanjiža",
+   "Kikinda",
+   "Kosovo Polje",
+   "Kragujevac",
+   "Lipjan",
+   "Mitrovica",
+   "Niš",
+   "Nova Pazova",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peja",
+   "Prijepolje",
+   "Sjenica",
+   "Stimlje",
+   "Strpce",
+   "Subotica"
+  ],
+  "sw": [
+   "Belgrad",
+   "Kragujevac",
+   "Niš",
+   "Novi Sad"
+  ],
+  "ta": [
+   "க்ரகோஜெவக்",
+   "சுபாட்டிக்கா",
+   "நைஸ்",
+   "நோவி சாட்",
+   "நோவி பாசார்",
+   "பீஜே",
+   "பெல்கிறேட்",
+   "லிப்லஜன்",
+   "ஸ்டர்ப்ஸ்",
+   "ஸ்டிமுலேஜே"
+  ],
+  "te": [
+   "కరేగుజేవక్",
+   "నిస్",
+   "నోవి పాజర్",
+   "నోవి సాడ్",
+   "పేజే",
+   "బెల్గ్రేడ్",
+   "లిప్లిజాన్",
+   "సుబొటిక",
+   "స్టిమిల్జె",
+   "స్టీయార్పీసీ"
+  ],
+  "tg": [
+   "Белград",
+   "Ниш",
+   "Нови Сад"
+  ],
+  "th": [
+   "กรากูเยวัตส์",
+   "ชติเม",
+   "ซูบอติตซา",
+   "นอวีซาด",
+   "นีช",
+   "มิทรอวิตซา",
+   "ลิปิออน",
+   "สตรึบ",
+   "เบลเกรด",
+   "เปเจ",
+   "โนวี ปาซาร์"
+  ],
+  "tk": [
+   "Belgrad"
+  ],
+  "tl": [
+   "Belgrade"
+  ],
+  "to": [
+   "Pelekuleiti"
+  ],
+  "tr": [
+   "Aktabya",
+   "Bajina Bašta",
+   "Baçka Topola",
+   "Bački Petrovac",
+   "Belgrad",
+   "Eflakan",
+   "Inđija",
+   "Kanije, Sırbistan",
+   "Kikinda",
+   "Kosova Ovası",
+   "Kragujevac",
+   "Lapovo",
+   "Liplan",
+   "Mitroviçe",
+   "Niş",
+   "Novi Sad",
+   "Prijepolje",
+   "Seniçe",
+   "Subotica",
+   "Yenipazar",
+   "İpek",
+   "Ştimle",
+   "Ştırpçe"
+  ],
+  "tt": [
+   "Баина-Башта",
+   "Банатски Карловац",
+   "Бачка-Топола",
+   "Бачки-Петроватс",
+   "Бела-Срква",
+   "Белград",
+   "Дебеляча",
+   "Инҗия",
+   "Канижа",
+   "Кикинда",
+   "Крагуеватс",
+   "Лапово",
+   "Митровица",
+   "Ниш",
+   "Нова Пазова",
+   "Нови-Пазар",
+   "Нови-Сад",
+   "Печ",
+   "Приеполе",
+   "Суботитса",
+   "Сьенитса"
+  ],
+  "ug": [
+   "بېلگراد"
+  ],
+  "uk": [
+   "Інджія",
+   "Бачка-Топола",
+   "Бачкі-Петровац",
+   "Баїна-Башта",
+   "Белград",
+   "Каніжа",
+   "Кикинда",
+   "Косово Поле",
+   "Косовська Митровиця",
+   "Крагуєваць",
+   "Ліплян",
+   "Ниш",
+   "Новий Сад",
+   "Нові Пазар",
+   "Печ",
+   "Прієполє",
+   "Суботиця",
+   "Сєниця",
+   "Штрпце",
+   "Штімле"
+  ],
+  "ur": [
+   "اینجیا",
+   "باجینا باشتا",
+   "باچکا ٹوپولا",
+   "باچکی پیٹروواتس",
+   "بلغراد",
+   "بیلا چرکوا",
+   "سوبوتیتسا",
+   "شترپچے",
+   "شتی می",
+   "لاپووو",
+   "لپیان",
+   "میتروویتسا، کوسووہ",
+   "نووی ساد",
+   "نووی پازار",
+   "نیش",
+   "پریجیپولجے",
+   "پیچ، سربیا",
+   "کراگویوتس",
+   "کوسوو پولیے",
+   "کیکیندا",
+   "ہانی علیزیت"
+  ],
+  "uz": [
+   "Belgrad",
+   "Nish"
+  ],
+  "vi": [
+   "Beograd",
+   "Inđija",
+   "Kikinda",
+   "Kragujevac",
+   "Lipljan",
+   "Niš",
+   "Novi Pazar",
+   "Novi Sad",
+   "Peje",
+   "Stimlje",
+   "Strpce",
+   "Subotica"
+  ],
+  "yo": [
+   "Belgrade"
+  ],
+  "zh": [
+   "什特尔普采",
+   "什特爾普采",
+   "什蒂姆列",
+   "佩奇",
+   "克拉古耶瓦茨",
+   "利普连",
+   "利普連",
+   "卡尼扎",
+   "因吉亚",
+   "因吉亞",
+   "埃萊茲漢",
+   "基金达",
+   "基金達",
+   "尼什",
+   "巴伊納巴什塔",
+   "巴伊纳巴什塔",
+   "巴奇卡托波拉",
+   "巴奇基彼得罗瓦茨",
+   "巴奇基彼得羅瓦茨",
+   "巴斯塔",
+   "巴納特區卡爾洛瓦茨",
+   "巴纳特区卡尔洛瓦茨",
+   "拉波沃",
+   "新帕佐瓦",
+   "新帕扎尔",
+   "新帕扎爾",
+   "普里耶波列",
+   "科索沃波列",
+   "米特罗维察",
+   "米特羅維察",
+   "苏博蒂察",
+   "蘇博蒂察",
+   "諾維薩德",
+   "謝尼察",
+   "诺维萨德",
+   "谢尼察",
+   "貝拉茨爾克瓦",
+   "貝爾格勒",
+   "贝尔格莱德"
+  ],
+  "zu": [
+   "i-Belgrade"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "جميعة صربيا الوطنية",
+   "حكومة صربيا"
+  ],
+  "az": [
+   "Milli Assambleya (Serbiya)",
+   "Serbiya hökuməti"
+  ],
+  "be": [
+   "Народная Скупшчына Сербіі",
+   "Урад Сербіі"
+  ],
+  "bg": [
+   "Скупщина"
+  ],
+  "bs": [
+   "Narodna skupština Republike Srbije",
+   "Vlada Republike Srbije"
+  ],
+  "ca": [
+   "Assemblea Nacional de Sèrbia",
+   "Govern de Sèrbia"
+  ],
+  "cs": [
+   "Národní shromáždění Srbské republiky",
+   "srbská vláda"
+  ],
+  "cy": [
+   "Cynulliad Cenedlaethol Serbia",
+   "Llywodraeth Serbia"
+  ],
+  "da": [
+   "Serbiens parlament",
+   "Serbiens regering"
+  ],
+  "de": [
+   "Nationalversammlung",
+   "Serbische Regierung"
+  ],
+  "el": [
+   "Εθνοσυνέλευση της Σερβίας",
+   "Κυβέρνηση Ίβιτσα Ντάτσιτς 2012"
+  ],
+  "en": [
+   "Government of Serbia",
+   "National Assembly of Serbia"
+  ],
+  "eo": [
+   "Nacia Asembleo de Respubliko Serbio",
+   "Registaro de Serbio"
+  ],
+  "es": [
+   "Asamblea Nacional de Serbia",
+   "Gobierno de Serbia"
+  ],
+  "eu": [
+   "Serbiako Biltzar Nazionala"
+  ],
+  "fa": [
+   "دولت صربستان"
+  ],
+  "fi": [
+   "Serbian kansalliskokous"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Gouvernement de la Serbie"
+  ],
+  "ga": [
+   "Comhthionól Náisiúnta na Seirbia",
+   "Rialtas na Seirbia"
+  ],
+  "he": [
+   "הפרלמנט הסרבי",
+   "ממשלת סרביה"
+  ],
+  "hr": [
+   "Srbijanski parlament",
+   "Vlada Republike Srbije"
+  ],
+  "hu": [
+   "Szerb Nemzetgyűlés",
+   "Szerbia kormánya"
+  ],
+  "hy": [
+   "Սերբիայի խորհրդարան"
+  ],
+  "id": [
+   "Majelis Nasional",
+   "Pemerintah Serbia"
+  ],
+  "it": [
+   "Assemblea Nazionale di Serbia",
+   "Governo della Serbia"
+  ],
+  "ja": [
+   "セルビア政府",
+   "国民議会"
+  ],
+  "ka": [
+   "სერბეთის ეროვნული ასამბლეა"
+  ],
+  "kk": [
+   "Сербия Халықтық скупщинасы"
+  ],
+  "ko": [
+   "국민의회"
+  ],
+  "lv": [
+   "Serbijas Republikas Tautas sapulce"
+  ],
+  "mk": [
+   "Влада на Република Србија",
+   "Народно собрание на Србија"
+  ],
+  "ms": [
+   "Pemerintah Serbia"
+  ],
+  "nb": [
+   "Serbias parlament"
+  ],
+  "nl": [
+   "Narodna skupština Republike Srbije"
+  ],
+  "pl": [
+   "Zgromadzenie Narodowe Republiki Serbii"
+  ],
+  "pt": [
+   "Assembleia Nacional da Sérvia"
+  ],
+  "ro": [
+   "Adunarea Națională a Serbiei",
+   "Guvernul Serbiei"
+  ],
+  "ru": [
+   "Народная скупщина Сербии",
+   "Правительство Сербии"
+  ],
+  "sl": [
+   "Narodna skupščina Srbije",
+   "vlada Srbije"
+  ],
+  "sq": [
+   "Asambleja Kombëtare (Serbi)",
+   "Qeveria e Serbisë"
+  ],
+  "sr": [
+   "Влада Републике Србије",
+   "Народна скупштина Републике Србије"
+  ],
+  "sv": [
+   "Serbiens nationalförsamling"
+  ],
+  "tr": [
+   "Sırbistan Hükûmeti",
+   "Sırbistan Ulusal Meclisi"
+  ],
+  "tt": [
+   "Сербия халык җыелышы",
+   "Сербия хөкүмәте"
+  ],
+  "uk": [
+   "Народні збори Сербії",
+   "Уряд Сербії"
+  ],
+  "vi": [
+   "Quốc hội Serbia"
+  ],
+  "zh": [
+   "塞尔维亚国会",
+   "塞爾維亞國會",
+   "塞爾維亞政府"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "جورو ماتسوت"
+  ],
+  "be": [
+   "Аляксандр Чупыч"
+  ],
+  "bg": [
+   "Александър Чупич",
+   "Джуро Мацут"
+  ],
+  "bn": [
+   "জুরো ম্যাকুট"
+  ],
+  "bs": [
+   "Aleksandar Čupić"
+  ],
+  "ca": [
+   "Aleksandar Čupić"
+  ],
+  "cs": [
+   "Aleksandar Čupić"
+  ],
+  "el": [
+   "Αλεξάνταρ Τσούπιτς",
+   "Τζούρο Ματσούτ"
+  ],
+  "en": [
+   "Đuro Macut"
+  ],
+  "es": [
+   "Djuro Macut"
+  ],
+  "eu": [
+   "Aleksandar Čupić"
+  ],
+  "fa": [
+   "االکساندر چوپیچ",
+   "ژورو ماتزوت"
+  ],
+  "fr": [
+   "Duro Macut"
+  ],
+  "hi": [
+   "जूरो मैकुट"
+  ],
+  "hy": [
+   "Ջուրո Մակուտ"
+  ],
+  "ja": [
+   "アレクサンダル・チュピッチ",
+   "ジュロ・マクト"
+  ],
+  "ka": [
+   "ალექსანდარ ჩუპიჩი"
+  ],
+  "kk": [
+   "Александр Чупич"
+  ],
+  "ko": [
+   "듀로 마쿠트"
+  ],
+  "ky": [
+   "Джуро Мацут"
+  ],
+  "lb": [
+   "Đuro Macut"
+  ],
+  "lv": [
+   "Džuro Macuts"
+  ],
+  "mk": [
+   "Ѓуро Мацут"
+  ],
+  "ne": [
+   "जुरो माकुट"
+  ],
+  "nl": [
+   "Djuro Macut"
+  ],
+  "ro": [
+   "Đuro Macut"
+  ],
+  "ru": [
+   "Александр Чупич",
+   "Джуро Мацут"
+  ],
+  "sr": [
+   "Ђуро Мацут",
+   "Александар Чупић"
+  ],
+  "sv": [
+   "Aleksandar Čupić"
+  ],
+  "th": [
+   "จูโร มาซุต",
+   "อาเล็กซานดาร์ ชูพิช"
+  ],
+  "uk": [
+   "Джуро Мацут",
+   "Олександр Чупіч"
+  ],
+  "zh": [
+   "久罗·马楚特",
+   "亞歷山大·丘皮奇"
+  ]
+ }
+}

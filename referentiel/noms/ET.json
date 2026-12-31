@@ -1,0 +1,3690 @@
+{
+ "code": "ET",
+ "fiche": "Q115",
+ "nom": {
+  "af": [
+   "Ethiopië"
+  ],
+  "am": [
+   "ኢትዮጵያ"
+  ],
+  "ar": [
+   "إثيوبيا"
+  ],
+  "ay": [
+   "Itiwpiya"
+  ],
+  "az": [
+   "Efiopiya"
+  ],
+  "be": [
+   "Эфіопія"
+  ],
+  "bg": [
+   "Етиопия"
+  ],
+  "bn": [
+   "ইথিওপিয়া"
+  ],
+  "bo": [
+   "ཨི་ཐི་ཨོ་པི་ཡ།"
+  ],
+  "bs": [
+   "Etiopija"
+  ],
+  "ca": [
+   "Etiòpia"
+  ],
+  "ckb": [
+   "ئیتیۆپیا"
+  ],
+  "cs": [
+   "Etiopie"
+  ],
+  "cy": [
+   "Ethiopia"
+  ],
+  "da": [
+   "Etiopien"
+  ],
+  "de": [
+   "Äthiopien"
+  ],
+  "dv": [
+   "ޙަބުޝްކަރަ"
+  ],
+  "dz": [
+   "ཨི་ཐི་ཡོ་པི་ཡ།"
+  ],
+  "el": [
+   "Αιθιοπία"
+  ],
+  "en": [
+   "Ethiopia"
+  ],
+  "eo": [
+   "Etiopio"
+  ],
+  "es": [
+   "Etiopía"
+  ],
+  "et": [
+   "Etioopia"
+  ],
+  "eu": [
+   "Etiopia"
+  ],
+  "fa": [
+   "اتیوپی"
+  ],
+  "fi": [
+   "Etiopia"
+  ],
+  "fo": [
+   "Etiopia"
+  ],
+  "fr": [
+   "Éthiopie"
+  ],
+  "ga": [
+   "an Aetóip"
+  ],
+  "gl": [
+   "Etiopía"
+  ],
+  "gn": [
+   "Etiopia"
+  ],
+  "gu": [
+   "ઇથિયોપિયા"
+  ],
+  "ha": [
+   "Habasha"
+  ],
+  "he": [
+   "אתיופיה"
+  ],
+  "hi": [
+   "इथियोपिया"
+  ],
+  "hr": [
+   "Etiopija"
+  ],
+  "ht": [
+   "Etyopi"
+  ],
+  "hu": [
+   "Etiópia"
+  ],
+  "hy": [
+   "Եթովպիա"
+  ],
+  "id": [
+   "Etiopia"
+  ],
+  "ig": [
+   "Ethiopia"
+  ],
+  "is": [
+   "Eþíópía"
+  ],
+  "it": [
+   "Etiopia"
+  ],
+  "ja": [
+   "エチオピア"
+  ],
+  "ka": [
+   "ეთიოპია"
+  ],
+  "kk": [
+   "Ефиопия"
+  ],
+  "km": [
+   "អេត្យូពី"
+  ],
+  "kn": [
+   "ಇತಿಯೋಪಿಯ"
+  ],
+  "ko": [
+   "에티오피아"
+  ],
+  "ku": [
+   "Etiyopya"
+  ],
+  "ky": [
+   "Эфиопия"
+  ],
+  "lb": [
+   "Ethiopien"
+  ],
+  "lo": [
+   "ປະເທດເອທິໂອປີ"
+  ],
+  "lt": [
+   "Etiopija"
+  ],
+  "lv": [
+   "Etiopija"
+  ],
+  "mg": [
+   "Etiopia"
+  ],
+  "mi": [
+   "Etiopia"
+  ],
+  "mk": [
+   "Етиопија"
+  ],
+  "ml": [
+   "എത്യോപ്യ"
+  ],
+  "mn": [
+   "Этиоп"
+  ],
+  "mr": [
+   "इथियोपिया"
+  ],
+  "ms": [
+   "Habsyah"
+  ],
+  "mt": [
+   "Etjopja"
+  ],
+  "my": [
+   "အီသီယိုးပီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Etiopia"
+  ],
+  "ne": [
+   "इथियोपिया"
+  ],
+  "nl": [
+   "Ethiopië"
+  ],
+  "om": [
+   "Itoophiyaa"
+  ],
+  "pa": [
+   "ਇਥੋਪੀਆ"
+  ],
+  "pl": [
+   "Etiopia"
+  ],
+  "ps": [
+   "اېتوپيا"
+  ],
+  "pt": [
+   "Etiópia"
+  ],
+  "qu": [
+   "Ithiyupya"
+  ],
+  "ro": [
+   "Etiopia"
+  ],
+  "ru": [
+   "Эфиопия"
+  ],
+  "rw": [
+   "Etiyopiya"
+  ],
+  "sd": [
+   "ايٿوپيا"
+  ],
+  "si": [
+   "ඉතියෝපියාව"
+  ],
+  "sk": [
+   "Etiópia"
+  ],
+  "sl": [
+   "Etiopija"
+  ],
+  "sm": [
+   "Aitiope"
+  ],
+  "sn": [
+   "Ethiopia"
+  ],
+  "so": [
+   "Itoobiya"
+  ],
+  "sq": [
+   "Etiopia"
+  ],
+  "sr": [
+   "Етиопија"
+  ],
+  "st": [
+   "Ethiopia"
+  ],
+  "sv": [
+   "Etiopien"
+  ],
+  "sw": [
+   "Ethiopia"
+  ],
+  "ta": [
+   "எதியோப்பியா"
+  ],
+  "te": [
+   "ఇథియోపియా"
+  ],
+  "tg": [
+   "Эфиопия"
+  ],
+  "th": [
+   "ประเทศเอธิโอเปีย"
+  ],
+  "ti": [
+   "ኢትዮጵያ"
+  ],
+  "tk": [
+   "Efiopiýa"
+  ],
+  "tl": [
+   "Ethiopia"
+  ],
+  "tn": [
+   "Ethiopia"
+  ],
+  "to": [
+   "ʻĪtiōpia"
+  ],
+  "tr": [
+   "Etiyopya"
+  ],
+  "tt": [
+   "Эфиопия"
+  ],
+  "ug": [
+   "ئېفىئوپىيە"
+  ],
+  "uk": [
+   "Ефіопія"
+  ],
+  "ur": [
+   "ایتھوپیا"
+  ],
+  "uz": [
+   "Efiopiya"
+  ],
+  "vi": [
+   "Ethiopia"
+  ],
+  "xh": [
+   "ITopiya"
+  ],
+  "yo": [
+   "Ethiópíà"
+  ],
+  "zh": [
+   "埃塞俄比亚",
+   "衣索比亞"
+  ],
+  "zu": [
+   "I-Ithiopia"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الجمهورية الفدرالية الديمقراطية لإثيوبيا",
+   "جمهورية إثيوبيا الفيدرالية الديمقراطية"
+  ],
+  "ca": [
+   "Abissínia",
+   "Etiopia",
+   "Imperi abissini",
+   "República Democràtica Federal d'Etiòpia"
+  ],
+  "cs": [
+   "Etiopská federativní demokratická republika",
+   "Habeš"
+  ],
+  "de": [
+   "Demokratische Bundesrepublik Äthiopien"
+  ],
+  "el": [
+   "Ομοσπονδιακή Δημοκρατία της Αιθιοπίας"
+  ],
+  "en": [
+   "Federal Democratic Republic of Ethiopia",
+   "et"
+  ],
+  "eo": [
+   "Federacia Demokratia Respubliko Etiopio",
+   "et"
+  ],
+  "es": [
+   "Asamblea Parlamentaria Federal",
+   "República Democrática Federal de Etiopía"
+  ],
+  "et": [
+   "Etioopia Demokraatlik Liitvabariik"
+  ],
+  "fa": [
+   "اتیوپیا"
+  ],
+  "fi": [
+   "Etiopian demokraattinen liittotasavalta"
+  ],
+  "fr": [
+   "Ethiopie",
+   "République fédérale démocratique d'Éthiopie",
+   "la République démocratique fédérale d’Éthiopie"
+  ],
+  "ga": [
+   "An Aetóip"
+  ],
+  "gl": [
+   "República Democrática Federal de Etiopía"
+  ],
+  "ha": [
+   "Isofiya"
+  ],
+  "he": [
+   "חבש"
+  ],
+  "hu": [
+   "Etióp Szövetségi Demokratikus Köztársaság"
+  ],
+  "hy": [
+   "Հաբեշստան"
+  ],
+  "id": [
+   "Republik Demokratik Federal Etiopia"
+  ],
+  "it": [
+   "Repubblica Federale Democratica d'Etiopia"
+  ],
+  "ja": [
+   "エチオピア連邦民主共和国",
+   "エティオピア",
+   "哀提伯"
+  ],
+  "mk": [
+   "Абисинија",
+   "Сојузна Демократска Република Етиопија"
+  ],
+  "ms": [
+   "Ethiopia"
+  ],
+  "mt": [
+   "Repubblika Demokratika Federali tal-Etjopja"
+  ],
+  "nb": [
+   "Den føderale demokratiske republikken Etiopia"
+  ],
+  "nl": [
+   "Ethiopie",
+   "Federale Democratische Republiek Ethiopië"
+  ],
+  "pt": [
+   "República Democrática Federal da Etiópia"
+  ],
+  "ru": [
+   "Абессиния",
+   "Абиссиния",
+   "Федеративная Демократическая Республика Эфиопия"
+  ],
+  "sk": [
+   "Abesínia",
+   "Etiópska federatívna demokratická republika"
+  ],
+  "sl": [
+   "Federativna demokratična republika Etiopija"
+  ],
+  "sr": [
+   "Абисинија"
+  ],
+  "sv": [
+   "Demokratiska förbundsrepubliken Etiopien",
+   "Federala demokratiska republiken Etiopien"
+  ],
+  "ti": [
+   "ፈደራላዊት ደሞክራስያዊት ሪፓብሊክ ኢትዮጵያ"
+  ],
+  "tt": [
+   "Хәбәшстан"
+  ],
+  "uk": [
+   "Федеративна Демократична Республіка Ефіопія"
+  ],
+  "vi": [
+   "Cộng hoà Dân chủ Liên bang Ethiopia",
+   "Cộng hòa Dân chủ Liên bang Ethiopia",
+   "Ê-ti-ô-pi-a",
+   "Êtiôpia"
+  ],
+  "zh": [
+   "埃塞俄比亚联邦民主共和国",
+   "埃塞俄比亞",
+   "埃塞俄比亞聯邦民主共和國",
+   "衣索比亞"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إثيوبي",
+   "إثيوبية",
+   "إثيوبيون"
+  ],
+  "bn": [
+   "ইথিওপিয়"
+  ],
+  "ca": [
+   "etíop",
+   "etíops"
+  ],
+  "da": [
+   "etiopier"
+  ],
+  "de": [
+   "Äthiopianer",
+   "Äthiopianerin"
+  ],
+  "en": [
+   "Ethiopian"
+  ],
+  "eo": [
+   "etiopo"
+  ],
+  "fr": [
+   "Éthiopien",
+   "Éthiopienne",
+   "Éthiopique"
+  ],
+  "ga": [
+   "Aetópach"
+  ],
+  "he": [
+   "אתיופי",
+   "אתיופית"
+  ],
+  "hu": [
+   "etióp"
+  ],
+  "it": [
+   "etiope",
+   "etiopi"
+  ],
+  "pt": [
+   "etíope"
+  ],
+  "ro": [
+   "etiopian",
+   "etiopiană",
+   "etiopieni"
+  ],
+  "ru": [
+   "эфиоп",
+   "эфиопка",
+   "эфиопки",
+   "эфиопы"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Addis Abeba"
+  ],
+  "am": [
+   "አዲስ አበባ"
+  ],
+  "ar": [
+   "أديس أبابا"
+  ],
+  "az": [
+   "Əddis-Əbəbə"
+  ],
+  "be": [
+   "Адыс-Абеба"
+  ],
+  "bg": [
+   "Адис Абеба"
+  ],
+  "bn": [
+   "আদ্দিস আবাবা"
+  ],
+  "bo": [
+   "ཨ་ཌི་སི་ཨ་བ་བ།"
+  ],
+  "bs": [
+   "Adis Abeba"
+  ],
+  "ca": [
+   "Addis Abeba"
+  ],
+  "ckb": [
+   "ئەدیس ئەبابا"
+  ],
+  "cs": [
+   "Addis Abeba"
+  ],
+  "cy": [
+   "Addis Ababa"
+  ],
+  "da": [
+   "Addis Ababa"
+  ],
+  "de": [
+   "Addis Abeba"
+  ],
+  "el": [
+   "Αντίς Αμπέμπα"
+  ],
+  "en": [
+   "Addis Ababa"
+  ],
+  "eo": [
+   "Adis-Abebo"
+  ],
+  "es": [
+   "Adís Abeba"
+  ],
+  "et": [
+   "Addis Abeba"
+  ],
+  "eu": [
+   "Addis Abeba"
+  ],
+  "fa": [
+   "آدیس آبابا"
+  ],
+  "fi": [
+   "Addis Abeba"
+  ],
+  "fo": [
+   "Addis Ababa"
+  ],
+  "fr": [
+   "Addis-Abeba"
+  ],
+  "ga": [
+   "Adas Ababa"
+  ],
+  "gl": [
+   "Adís Abeba"
+  ],
+  "gu": [
+   "અદીસ અબાબા"
+  ],
+  "ha": [
+   "Addis Ababa"
+  ],
+  "he": [
+   "אדיס אבבה"
+  ],
+  "hi": [
+   "अदीस अबाबा"
+  ],
+  "hr": [
+   "Adis Abeba"
+  ],
+  "ht": [
+   "Adis-Abeba"
+  ],
+  "hu": [
+   "Addisz-Abeba"
+  ],
+  "hy": [
+   "Ադիս Աբեբա"
+  ],
+  "id": [
+   "Addis Ababa"
+  ],
+  "ig": [
+   "Addis Ababa"
+  ],
+  "is": [
+   "Addis Ababa"
+  ],
+  "it": [
+   "Addis Abeba"
+  ],
+  "ja": [
+   "アディスアベバ"
+  ],
+  "ka": [
+   "ადის-აბება"
+  ],
+  "kk": [
+   "Аддис-Абеба"
+  ],
+  "kn": [
+   "ಅಡಿಸ್ ಅಬಾಬ"
+  ],
+  "ko": [
+   "아디스아바바"
+  ],
+  "ku": [
+   "Adîs Abeba"
+  ],
+  "ky": [
+   "Аддис-Абеба"
+  ],
+  "lb": [
+   "Addis Abeba"
+  ],
+  "lt": [
+   "Adis Abeba"
+  ],
+  "lv": [
+   "Adisabeba"
+  ],
+  "mg": [
+   "Addis Abeba"
+  ],
+  "mk": [
+   "Адис Абеба"
+  ],
+  "ml": [
+   "അഡിസ് അബെബ"
+  ],
+  "mn": [
+   "Аддис-Абеба"
+  ],
+  "mr": [
+   "अदिस अबाबा"
+  ],
+  "ms": [
+   "Addis Ababa"
+  ],
+  "mt": [
+   "Addis Ababa"
+  ],
+  "my": [
+   "အာဒစ် အာဘာဘာမြို့"
+  ],
+  "nb": [
+   "Addis Abeba"
+  ],
+  "nl": [
+   "Addis Abeba"
+  ],
+  "om": [
+   "Finfinne"
+  ],
+  "pa": [
+   "ਆਦਿਸ ਆਬਬਾ"
+  ],
+  "pl": [
+   "Addis Abeba"
+  ],
+  "ps": [
+   "آدیس آبابا"
+  ],
+  "pt": [
+   "Adis Abeba"
+  ],
+  "qu": [
+   "Adis Ababa"
+  ],
+  "ro": [
+   "Addis Abeba"
+  ],
+  "ru": [
+   "Аддис-Абеба"
+  ],
+  "rw": [
+   "Addis Ababa"
+  ],
+  "sd": [
+   "اديس ابابا"
+  ],
+  "si": [
+   "අඩිස් අබාබා"
+  ],
+  "sk": [
+   "Addis Abeba"
+  ],
+  "sl": [
+   "Adis Abeba"
+  ],
+  "sn": [
+   "Addis Ababa"
+  ],
+  "so": [
+   "Addis Abeba"
+  ],
+  "sq": [
+   "Addis Abeba"
+  ],
+  "sr": [
+   "Адис Абеба"
+  ],
+  "st": [
+   "Addis Ababa"
+  ],
+  "sv": [
+   "Addis Abeba"
+  ],
+  "sw": [
+   "Addis Ababa"
+  ],
+  "ta": [
+   "அடிஸ் அபாபா"
+  ],
+  "te": [
+   "అద్దిస్ అబాబా"
+  ],
+  "tg": [
+   "Аддис-Абеба"
+  ],
+  "th": [
+   "อาดดิสอาบาบา"
+  ],
+  "ti": [
+   "ኣዲስ ኣበባ"
+  ],
+  "tk": [
+   "Addis Ababa"
+  ],
+  "tl": [
+   "Addis Ababa"
+  ],
+  "to": [
+   "ʻAtisi ʻApapa"
+  ],
+  "tr": [
+   "Addis Ababa"
+  ],
+  "tt": [
+   "Аддис-Абеба"
+  ],
+  "uk": [
+   "Аддис-Абеба"
+  ],
+  "ur": [
+   "ادیس ابابا"
+  ],
+  "uz": [
+   "Addis-Abeba"
+  ],
+  "vi": [
+   "Addis Ababa"
+  ],
+  "yo": [
+   "Addis Ababa"
+  ],
+  "zh": [
+   "亚的斯亚贝巴",
+   "阿迪斯阿貝巴"
+  ],
+  "zu": [
+   "i-Addis Ababa"
+  ]
+ },
+ "region": {
+  "af": [
+   "Addis Abeba",
+   "Tigray-streek"
+  ],
+  "am": [
+   "ሐረሪ ሕዝብ ክልል",
+   "ማዕከላዊ ኢትዮጵያ ክልላዊ መንግስት",
+   "ሲዳማ ክልል",
+   "ሶማሌ ክልል",
+   "ቤንሻንጉል-ጉምዝ ክልል",
+   "ትግራይ ክልል",
+   "አማራ",
+   "አዲስ አበባ",
+   "አፋር",
+   "ኦሮሚያ ክልል",
+   "ደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል",
+   "ደቡብ ኢትዮጵያ ክልላዊ መንግስት",
+   "ድሬዳዋ",
+   "ጋምቤላ ሕዝቦች ክልል"
+  ],
+  "ar": [
+   "أديس أبابا",
+   "أوروميا",
+   "المنطقة الصومالية",
+   "بني شنقول-قماز",
+   "تغراي",
+   "جمبيلة",
+   "ديرة داوا",
+   "منطقة شعب جنوب غرب إثيوبيا",
+   "ولاية أمهرة",
+   "ولاية جنوب إثيوبيا",
+   "ولاية سيداما",
+   "ولاية عفر",
+   "ولاية هراري",
+   "ولاية وسط إثيوبيا"
+  ],
+  "az": [
+   "Dıre-Daua",
+   "Əddis-Əbəbə"
+  ],
+  "be": [
+   "Адыс-Абеба",
+   "Аромія",
+   "Дырэ-Дауа",
+   "Тыграй"
+  ],
+  "bg": [
+   "Адис Абеба",
+   "Амхара",
+   "Афар",
+   "Бенишангул-Гумуз",
+   "Гамбела",
+   "Дире Дава",
+   "Оромия",
+   "Сомали",
+   "Тиграй",
+   "Харари"
+  ],
+  "bn": [
+   "আদ্দিস আবাবা",
+   "আফার অঞ্চল",
+   "আমহারা অঞ্চল",
+   "ওরোমিয়া অঞ্চল",
+   "গাম্বেলা প্রদেশ",
+   "ডাইরে ডাওয়",
+   "তিগ্রে অঞ্চল",
+   "বেনসিংগল-গামুজ অঞ্চল",
+   "সোমালি অঞ্চল",
+   "হারারি অঞ্চল"
+  ],
+  "bo": [
+   "ཨ་ཌི་སི་ཨ་བ་བ།"
+  ],
+  "bs": [
+   "Adis Abeba"
+  ],
+  "ca": [
+   "Addis Abeba",
+   "Benishangul-Gumaz",
+   "Dire Dawa",
+   "Gambela",
+   "Harari",
+   "Oròmia",
+   "Regió Amhara",
+   "Regió Somali",
+   "Regió Àfar",
+   "Sidama",
+   "Tigre"
+  ],
+  "ckb": [
+   "ئەدیس ئەبابا",
+   "ناوچەی ئۆرۆمیا"
+  ],
+  "cs": [
+   "Addis Abeba",
+   "Afarsko",
+   "Amharsko",
+   "Beningšangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harari",
+   "Jižní Etiopie",
+   "Oromie",
+   "Sidama",
+   "Somálsko",
+   "Stát lidu jihozápadní Etiopie",
+   "Střední Etiopie",
+   "Tigraj"
+  ],
+  "cy": [
+   "Addis Ababa"
+  ],
+  "da": [
+   "Addis Ababa",
+   "Afar-regionen",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Centraletiopien",
+   "Dire Dawa",
+   "Gambela Region",
+   "Harari Region",
+   "Oromia Region",
+   "Sidama",
+   "Somali Region",
+   "Sydetiopien",
+   "Sydvestetiopiens Folkeregion",
+   "Tigray Region"
+  ],
+  "de": [
+   "Addis Abeba",
+   "Afar-Region",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harar",
+   "Oromia",
+   "Region der südwestäthiopischen Völker",
+   "Sidama",
+   "Somali",
+   "Südäthiopien",
+   "Tigray",
+   "Zentraläthiopien"
+  ],
+  "el": [
+   "Αμχάρα",
+   "Αντίς Αμπέμπα",
+   "Αφάρ",
+   "Γκαμπέλα",
+   "Μπενισανγούλ Γκουμούζ",
+   "Ντίρε Ντάουα",
+   "Ορόμια",
+   "Σομαλία",
+   "Τιγκράι",
+   "Χαράρι"
+  ],
+  "en": [
+   "Addis Ababa",
+   "Afar Region",
+   "Amhara Region",
+   "Benishangul-Gumuz Region",
+   "Central Ethiopia Regional State",
+   "Dire Dawa",
+   "Gambela Region",
+   "Harari Region",
+   "Oromia Region",
+   "Sidama Region",
+   "Somali Region",
+   "South Ethiopia Regional State",
+   "Southwest Ethiopia Regional State",
+   "Tigray Region"
+  ],
+  "eo": [
+   "Adis-Abebo",
+   "Beniŝangul-Gumazo",
+   "Dire-Daŭo",
+   "Gambelo",
+   "Harario",
+   "Oromio",
+   "Regiono Afaro",
+   "Regiono Amhario",
+   "Regiono Tigrajo",
+   "Sidama",
+   "Somala regiono"
+  ],
+  "es": [
+   "Adís Abeba",
+   "Benishangul-Gumaz",
+   "Dire Dawa",
+   "Gambela",
+   "Región Harar",
+   "Región de Amhara",
+   "Región de Etiopía Central",
+   "Región de Etiopía Meridional",
+   "Región de Oromía",
+   "Región de Sidama",
+   "Región de los Pueblos del Suroeste",
+   "Tigray",
+   "región Afar",
+   "región Somalí"
+  ],
+  "et": [
+   "Addis Abeba",
+   "Afari osariik",
+   "Amhara osariik",
+   "Dire Dawa",
+   "Somaalia osariik",
+   "Tigray osariik"
+  ],
+  "eu": [
+   "Addis Abeba",
+   "Amhara eskualdea",
+   "Dire Dawa",
+   "Harari",
+   "Oromia",
+   "Tigray"
+  ],
+  "fa": [
+   "آدیس آبابا",
+   "استان تیگرای",
+   "استان سومالی",
+   "استان منطقه‌ای اتیوپی مرکزی",
+   "استان منطقه‌ای جنوب اتیوپی",
+   "دیرداوه",
+   "عفار",
+   "منطقه اورومیا",
+   "منطقه بنیشانگول-گوموز",
+   "منطقه حراری",
+   "منطقه گامبلا",
+   "ناحیه امهارا",
+   "ناحیه سیداما"
+  ],
+  "fi": [
+   "Addis Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harari",
+   "Oromia",
+   "Somali",
+   "Tigré"
+  ],
+  "fo": [
+   "Addis Ababa"
+  ],
+  "fr": [
+   "Addis-Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harar",
+   "Oromia",
+   "Sidama",
+   "Somali",
+   "Tigré",
+   "Éthiopie du Centre",
+   "Éthiopie du Sud",
+   "Éthiopie du Sud-Ouest"
+  ],
+  "ga": [
+   "Adas Ababa",
+   "Dire Dawa"
+  ],
+  "gl": [
+   "Adís Abeba",
+   "Dire Dawa",
+   "Rexión de Afar",
+   "Rexión de Amhara",
+   "Rexión de Benishangul-Gumuz",
+   "Rexión de Gambela",
+   "Rexión de Harari",
+   "Rexión de Oromia",
+   "Rexión de Somali",
+   "Rexión de Tigray",
+   "Sidama"
+  ],
+  "gu": [
+   "અદીસ અબાબા",
+   "અફાર પ્રદેશ",
+   "અમહારા પ્રદેશ",
+   "ઓરોમિયા પ્રદેશ",
+   "ગેમ્બેલા પ્રદેશ",
+   "ટાયગ્રે પ્રદેશ",
+   "ડિરે ડાવા",
+   "બેનિશાન્ગુલ-ગુમુઝ પ્રદેશ",
+   "સોમાલી પ્રદેશ",
+   "હરારી પ્રદેશ"
+  ],
+  "ha": [
+   "Addis Ababa",
+   "Dire Dawa",
+   "Yankin Afar"
+  ],
+  "he": [
+   "אדיס אבבה",
+   "אורומיה",
+   "אמהרה",
+   "בנישנגול-גומאז",
+   "גמבלה",
+   "דירה דאווה",
+   "המדינה האזורית דרום אתיופיה",
+   "הררי",
+   "סומלי",
+   "סידאמה",
+   "עמי דרום מערב אתיופיה",
+   "עפר",
+   "תיגראי"
+  ],
+  "hi": [
+   "अदीस अबाबा",
+   "अफ़ार प्रदेश",
+   "अम्हारा प्रदेश",
+   "ओरोमिआ प्रदेश",
+   "गाम्बेला प्रदेश",
+   "डिरे डावा",
+   "तिग्राय प्रदेश",
+   "बेनिशंगुल-गुमुज़ प्रदेश",
+   "सोमाली प्रदेश",
+   "हरारी प्रदेश"
+  ],
+  "hr": [
+   "Adis Abeba",
+   "Afar",
+   "Amhara",
+   "Benišangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Oromia",
+   "Somali",
+   "Tigraj"
+  ],
+  "ht": [
+   "Adis-Abeba"
+  ],
+  "hu": [
+   "Addisz-Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harar",
+   "Oromia",
+   "Szidama",
+   "Szomália",
+   "Tigré"
+  ],
+  "hy": [
+   "Ադիս Աբեբա",
+   "Ամհարա",
+   "Աֆար",
+   "Գամբելայի մարզ",
+   "Դիրե Դաուա",
+   "Հարարի",
+   "Սոմալի",
+   "Տիգրայ",
+   "Օրոմիա"
+  ],
+  "id": [
+   "Addis Ababa",
+   "Dire Dawa",
+   "Region Afar",
+   "Region Amhara",
+   "Region Benishangul-Gumaz",
+   "Region Gambela",
+   "Region Harari",
+   "Region Oromia",
+   "Region Somali",
+   "Region Tigray"
+  ],
+  "ig": [
+   "Addis Ababa"
+  ],
+  "is": [
+   "Addis Ababa"
+  ],
+  "it": [
+   "Addis Abeba",
+   "Dire Daua",
+   "Etiopia meridionale",
+   "Oromia",
+   "Regione dei Popoli Etiopi del Sud-Ovest",
+   "Regione dell'Etiopia centrale",
+   "Regione di Sidama",
+   "regione Benisciangul-Gumus",
+   "regione degli Afar",
+   "regione degli Amara",
+   "regione dei Somali",
+   "regione dei Tigrè",
+   "regione di Gambella",
+   "regione di Harar"
+  ],
+  "ja": [
+   "アディスアベバ",
+   "アファール州",
+   "アムハラ州",
+   "オロミア州",
+   "ガンベラ州",
+   "シダマ県",
+   "ソマリ州",
+   "ティグレ州",
+   "ディレ・ダワ",
+   "ハラリ州",
+   "ベニシャングル・グムズ州",
+   "中部エチオピア州",
+   "南エチオピア州",
+   "南西エチオピア諸民族州"
+  ],
+  "ka": [
+   "ადის-აბება",
+   "ამჰარის რეგიონი",
+   "აფარის რეგიონი",
+   "ბენიშანგულ-გუმუზის რეგიონი",
+   "გამბელის რეგიონი",
+   "დირე-დაუა",
+   "ორომიის რეგიონი",
+   "სომალის რეგიონი",
+   "ტიგრაის რეგიონი",
+   "ჰარარის რეგიონი"
+  ],
+  "kk": [
+   "Аддис-Абеба"
+  ],
+  "kn": [
+   "ಅಂಹಾರಾ ಪ್ರದೇಶ",
+   "ಅಡಿಸ್ ಅಬಾಬ",
+   "ಅಫಾರ್ ಪ್ರದೇಶ",
+   "ಒರೊಮಿಯ ಪ್ರದೇಶ",
+   "ಗ್ಯಾಂಬೆಲ ಪ್ರದೇಶ",
+   "ಟಿಗ್ರೆ ಪ್ರದೇಶ",
+   "ಡೈರ್ ದವಾ",
+   "ಬೆನಿಶಂಗುಲ್-ಗುಮುಜ್ ಪ್ರದೇಶ",
+   "ಸೊಮಾಲಿ ಪ್ರದೇಶ",
+   "ಹರಾರಿ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "감벨라주",
+   "남부에티오피아지역주",
+   "남서에티오피아인민주",
+   "디레다와",
+   "베니샹굴구무즈주",
+   "소말리주",
+   "시다마주",
+   "아디스아바바",
+   "아파르주",
+   "암하라주",
+   "오로미아주",
+   "중앙에티오피아지역주",
+   "티그라이주",
+   "하라리주"
+  ],
+  "ku": [
+   "Adîs Abeba"
+  ],
+  "ky": [
+   "Аддис-Абеба",
+   "Сомали",
+   "Тыграй"
+  ],
+  "lb": [
+   "Addis Abeba"
+  ],
+  "lt": [
+   "Adis Abeba",
+   "Afarų regionas",
+   "Amherų regionas",
+   "Benišangul-Gumuzo regionas",
+   "Diredava",
+   "Gambelos regionas",
+   "Hararių regionas",
+   "Oromijos regionas",
+   "Pietvakarių Etiopijos tautų regionas",
+   "Pietų Etiopijos regioninė valstija",
+   "Sidamų regionas",
+   "Somalių regionas",
+   "Tigrajų regionas",
+   "Vidurio Etiopijos regioninė valstija"
+  ],
+  "lv": [
+   "Adisabeba",
+   "Afāra",
+   "Amhara",
+   "Benišangula Gumiza",
+   "Centrālā Etiopija",
+   "Dienvidetiopija",
+   "Dienvidrietumu Etiopija",
+   "Dire Dava",
+   "Gambelas kiliks",
+   "Hareri",
+   "Oromija",
+   "Sidama",
+   "Somāli",
+   "Tigraja"
+  ],
+  "mg": [
+   "Addis Abeba"
+  ],
+  "mk": [
+   "Адис Абеба",
+   "Афар"
+  ],
+  "ml": [
+   "അഡിസ് അബെബ"
+  ],
+  "mn": [
+   "Аддис-Абеба",
+   "Дыре-Дауа"
+  ],
+  "mr": [
+   "अदिस अबाबा",
+   "अफार प्रदेश",
+   "अमहारा विभाग",
+   "ओरोमिया प्रदेश",
+   "जुगाला प्रदेश",
+   "टायग्रे प्रदेश",
+   "डिरे दावा",
+   "बेनिशंगुल-गमझ प्रदेश",
+   "सोमाली प्रदेश",
+   "हरारी प्रदेश"
+  ],
+  "ms": [
+   "Addis Ababa",
+   "Afar Region",
+   "Amhara Region",
+   "Benishangul-Gumuz Region",
+   "Dire Dawa",
+   "Gambela Region",
+   "Harari Region",
+   "Oromia Region",
+   "Somali Region",
+   "Tigray Region"
+  ],
+  "mt": [
+   "Addis Ababa",
+   "Reġjun ta' Harar",
+   "Reġjun ta' Tigray"
+  ],
+  "my": [
+   "အာဒစ် အာဘာဘာမြို့"
+  ],
+  "nb": [
+   "Addis Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harar",
+   "Oromia",
+   "Regionen for sørvestlige etiopere",
+   "Sentral-Etiopia",
+   "Sidama",
+   "Somali",
+   "Sør-Etiopia",
+   "Tigray"
+  ],
+  "ne": [
+   "टिग्रे क्षेत्र"
+  ],
+  "nl": [
+   "Addis Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harari",
+   "Oromiya",
+   "Somali",
+   "Tigray"
+  ],
+  "om": [
+   "Dirre Dhawaa",
+   "Finfinne",
+   "Naannoo Affaar",
+   "Naannoo Amaaraa",
+   "Naannoo Benishaangul-Gumuz",
+   "Naannoo Gaambeellaa",
+   "Naannoo Hararii",
+   "Naannoo Sidaamaa",
+   "Naannoo Sumaalee",
+   "Naannoo Tigraay",
+   "Oromiyaa"
+  ],
+  "pa": [
+   "ਆਦਿਸ ਆਬਬਾ"
+  ],
+  "pl": [
+   "Addis Abeba",
+   "Afar",
+   "Amhara",
+   "Bienszangul-Gumuz",
+   "Dire Daua",
+   "Oromia",
+   "Region Ludu Hareri",
+   "Region Ludów Gambeli",
+   "Region Ludów Południowo-Zachodniej Etiopii",
+   "Somali",
+   "Strefa Sidama",
+   "Tigraj"
+  ],
+  "ps": [
+   "آدیس آبابا"
+  ],
+  "pt": [
+   "Adis Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumaz",
+   "Dire Dawa",
+   "Gambela",
+   "Harari",
+   "Oromia",
+   "Região Somali",
+   "Região Tigré",
+   "Sidama"
+  ],
+  "qu": [
+   "Adis Ababa"
+  ],
+  "ro": [
+   "Addis Abeba",
+   "Amhara",
+   "Dire Dawa",
+   "Statul Afar",
+   "Statul Benishangul-Gumuz",
+   "Statul Gambela",
+   "Statul Harari",
+   "Statul Oromia",
+   "Statul Popoarelor din Sud-Vestul Etiopiei",
+   "Statul Sidama",
+   "Statul Somali",
+   "Statul Tigray"
+  ],
+  "ru": [
+   "Аддис-Абеба",
+   "Амхара",
+   "Афар",
+   "Бенишангул-Гумуз",
+   "Гамбела",
+   "Дыре-Дауа",
+   "Оромия",
+   "Регион Центральной Эфиопии",
+   "Региональный штат Южная Эфиопия",
+   "Сидама",
+   "Сомали",
+   "Тыграй",
+   "Харари",
+   "Юго-западный регион"
+  ],
+  "rw": [
+   "Addis Ababa"
+  ],
+  "sd": [
+   "اديس ابابا"
+  ],
+  "si": [
+   "අඩිස් අබාබා",
+   "අම්හරා කලාපය",
+   "අෆාර් කලාපය",
+   "ඔටෝනොමා ඩෙල් අට්ලාන්ටිකෝ නොර්ටේ කලාපය",
+   "ඔරෝමියා කලාපය",
+   "ගැම්බෙලා කලාපය",
+   "ටිග්රේ කලාපය",
+   "ඩයර් ඩවා",
+   "බෙනිෂන්ගුල් -ගුමුස් කලාපය",
+   "හරාරි කලාපය"
+  ],
+  "sk": [
+   "Addis Abeba"
+  ],
+  "sl": [
+   "Adis Abeba",
+   "Afar",
+   "Amhara",
+   "Oromia",
+   "Somali",
+   "Tigraj"
+  ],
+  "sn": [
+   "Addis Ababa",
+   "Dire Dawa"
+  ],
+  "so": [
+   "Addis Abeba",
+   "Diridhabe",
+   "Soomaali Galbeed"
+  ],
+  "sq": [
+   "Addis Abeba"
+  ],
+  "sr": [
+   "Адис Абеба",
+   "Амхара",
+   "Афар",
+   "Бенишангул-Гумуз",
+   "Дире Дава",
+   "Оромија",
+   "Регион Гамбела",
+   "Регион Сомали",
+   "Регион Тиграј",
+   "Регион Харари"
+  ],
+  "st": [
+   "Addis Ababa"
+  ],
+  "sv": [
+   "Addis Abeba",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela Hizboch",
+   "Harari",
+   "Oromia",
+   "Sidama",
+   "Somali",
+   "Tigray"
+  ],
+  "sw": [
+   "Addis Ababa",
+   "Dire Dawa",
+   "Jimbo la Afar",
+   "Jimbo la Amhara",
+   "Jimbo la Benishangul-Gumuz",
+   "Jimbo la Gambela",
+   "Jimbo la Harar",
+   "Jimbo la Oromia",
+   "Jimbo la Sidama",
+   "Jimbo la Somali",
+   "Jimbo la Tigray"
+  ],
+  "ta": [
+   "அடிஸ் அபாபா",
+   "அபர் பகுதி",
+   "அம்மாரப் பகுதி",
+   "ஒரோமியா பகுதி",
+   "கம்பேலா பகுதி",
+   "சிதாமா பிரதேசம்",
+   "சோமாலி பகுதி",
+   "டிக்ராய் பகுதி",
+   "டிரே டாவா",
+   "பெனிஷங்குள் -குமுஸ் பகுதி",
+   "ஹாரி பகுதி"
+  ],
+  "te": [
+   "అద్దిస్ అబాబా",
+   "అఫర్ ప్రాంతం",
+   "అమ్హారా ప్రాంతం",
+   "ఓరోమియా ప్రాంతం",
+   "గాంబెలా ప్రాంతం",
+   "టిగ్రే ప్రాంతం",
+   "డైర్ డావా",
+   "బెనిస్హాంగుల్-గుముజ్ ప్రాంతం",
+   "సోమాలి ప్రాంతం",
+   "హరారి ప్రాంతం"
+  ],
+  "tg": [
+   "Аддис-Абеба",
+   "Дире-Дауа",
+   "вилояти Оромия"
+  ],
+  "th": [
+   "ดีร์เรดาวา",
+   "ภาคกัมเบลา",
+   "ภาคซีดามา",
+   "ภาคทือกรัย",
+   "ภาคออรอมิยา",
+   "ภาคอาฟาร์",
+   "ภาคอามารา",
+   "ภาคเบ็นชันกุล–กูมุซ",
+   "ภาคเอธิโอเปียกลาง",
+   "ภาคเอธิโอเปียตะวันตกเฉียงใต้",
+   "ภาคเอธิโอเปียใต้",
+   "ภาคแฮแรร์",
+   "ภาคโซมาลี",
+   "อาดดิสอาบาบา"
+  ],
+  "ti": [
+   "ትግራይ",
+   "ኣዲስ ኣበባ",
+   "ክልል ዓፋር"
+  ],
+  "tk": [
+   "Addis Ababa"
+  ],
+  "tl": [
+   "Addis Ababa"
+  ],
+  "to": [
+   "ʻAtisi ʻApapa"
+  ],
+  "tr": [
+   "Addis Ababa",
+   "Afar Bölgesi",
+   "Amhara Bölgesi",
+   "Benishangul-Gumuz Bölgesi",
+   "Dire Dawa",
+   "Gambela Bölgesi",
+   "Harari Bölgesi",
+   "Oromia Bölgesi",
+   "Somali Bölgesi",
+   "Tigray Bölgesi"
+  ],
+  "tt": [
+   "Аддис-Абеба",
+   "Амхара төбәге"
+  ],
+  "uk": [
+   "Аддис-Абеба",
+   "Амхара",
+   "Афар",
+   "Бенішангул-Гумуз",
+   "Гамбела",
+   "Дире-Дауа",
+   "Оромія",
+   "Південна Ефіопія",
+   "Сидама",
+   "Сомалі",
+   "Тиграй",
+   "Харарі",
+   "Центральна Ефіопія"
+  ],
+  "ur": [
+   "ادیس ابابا",
+   "افار علاقہ",
+   "امہارا علاقہ",
+   "اورومیا علاقہ",
+   "بینشانگول-گوموز علاقہ",
+   "تیگراے علاقہ",
+   "دیرہ داوا",
+   "صومالی علاقہ",
+   "گامبیلا علاقہ",
+   "ہراری علاقہ"
+  ],
+  "uz": [
+   "Addis-Abeba",
+   "Diredava"
+  ],
+  "vi": [
+   "Addis Ababa",
+   "Afar",
+   "Amhara",
+   "Benishangul-Gumuz",
+   "Dire Dawa",
+   "Gambela",
+   "Harari",
+   "Oromia",
+   "Sidama",
+   "Tigray",
+   "Vùng Somali",
+   "Vùng các dân tộc Tây Nam Ethiopia"
+  ],
+  "yo": [
+   "Addis Ababa"
+  ],
+  "zh": [
+   "中埃塞俄比亚州",
+   "亚的斯亚贝巴",
+   "南埃塞俄比亚州",
+   "哈勒尔州",
+   "哈勒爾州",
+   "奥罗米亚州",
+   "奧羅米亞州",
+   "德雷达瓦",
+   "德雷達瓦",
+   "提格雷州",
+   "本尚古勒-古馬茲州",
+   "本尚古勒-古马兹州",
+   "甘貝拉州",
+   "甘贝拉州",
+   "索馬里州",
+   "索马里州",
+   "西南埃塞俄比亚人民州",
+   "錫達馬地區",
+   "锡达马地区",
+   "阿姆哈拉州",
+   "阿法尔州",
+   "阿法爾州",
+   "阿迪斯阿貝巴"
+  ],
+  "zu": [
+   "Afar Region",
+   "Amhara Region",
+   "Benishangul-Gumaz",
+   "Dire Dawa",
+   "Gambela Region",
+   "Harari Region",
+   "Oromia Region",
+   "Sidama Region",
+   "Somali Region",
+   "Tigray Region",
+   "i-Addis Ababa"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Addis Abeba",
+   "Aksum",
+   "Bahir Dar",
+   "Gondar",
+   "Harar"
+  ],
+  "am": [
+   "ሆሣዕና",
+   "ሐረር",
+   "መቀሌ",
+   "ባሌ ሮቤ",
+   "ባሕር-ዳር",
+   "ቦዲቲ",
+   "ነቀምት",
+   "አምቦ",
+   "አረካ",
+   "አርባ ምንጭ",
+   "አሰላ",
+   "አክሱም",
+   "አዋሳ",
+   "አዲስ አበባ",
+   "አዲግራት",
+   "አዳማ",
+   "እንዳስላሴ",
+   "ወላይታ ሶዶ",
+   "ውቕሮ",
+   "ደሴ",
+   "ደብረ ዘይት",
+   "ዲላ",
+   "ድሬዳዋ",
+   "ጅማ",
+   "ጅጅጋ",
+   "ጋምቤላ",
+   "ጎንደር ከተማ"
+  ],
+  "ar": [
+   "آديغرات",
+   "آربا مينش",
+   "آمبو",
+   "أداما",
+   "أديس أبابا",
+   "أسيلا",
+   "أكسوم",
+   "أواسا",
+   "بحر دار",
+   "بيشوفتو",
+   "جودي(المنطقة الصومالية)",
+   "جيجيجا",
+   "جيما",
+   "ديرة داوا",
+   "ديسي",
+   "ديلا، إثيوبيا",
+   "روب، بال",
+   "سودو",
+   "شاير",
+   "غامبيلا، إثيوبيا",
+   "غوندر",
+   "ميكيلي",
+   "نقمتي",
+   "هرر",
+   "وقرو"
+  ],
+  "az": [
+   "Aksum",
+   "Dıre-Daua",
+   "Harar",
+   "Əddis-Əbəbə"
+  ],
+  "be": [
+   "Адама",
+   "Адыс-Абеба",
+   "Аксум",
+   "Асэла",
+   "Бахр-Дар",
+   "Гондэр",
+   "Джыджыга",
+   "Дырэ-Дауа",
+   "Дэсэ",
+   "Мэкэле",
+   "Сода",
+   "Харэр",
+   "Ында-Сыласе"
+  ],
+  "bg": [
+   "Адис Абеба",
+   "Аксум",
+   "Асела",
+   "Ауаса",
+   "Бишофту",
+   "Гондар",
+   "Дире Дава",
+   "Себета",
+   "Харар"
+  ],
+  "bn": [
+   "আওয়াসা",
+   "আকসুম",
+   "আদামা",
+   "আদিগ্রেট",
+   "আদ্দিস আবাবা",
+   "আম্বু",
+   "আর্বা মি্নস",
+   "আসেলা",
+   "গন্ডার",
+   "গাম্বেলা, ইথিওপিয়া",
+   "গোডে",
+   "জিজিগা",
+   "জিম্মা",
+   "ডাইরে ডাওয়",
+   "দিলা, ইথোপিয়া",
+   "দেশি",
+   "নেকেমতে",
+   "বাহিরদার",
+   "মেক'এলে",
+   "রু্ব, বেল",
+   "সোডু",
+   "হারা"
+  ],
+  "bo": [
+   "ཨ་ཌི་སི་ཨ་བ་བ།"
+  ],
+  "bs": [
+   "Adis Abeba"
+  ],
+  "ca": [
+   "Addis Abeba",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Axum",
+   "Bahir Dar",
+   "Bishoftu",
+   "Dese",
+   "Dire Dawa",
+   "Gambela",
+   "Gonder",
+   "Harar",
+   "Hawassa",
+   "Jijiga",
+   "Jimma",
+   "Mekele",
+   "Sebeta",
+   "Wolayta Sodo"
+  ],
+  "ckb": [
+   "ئەدیس ئەبابا"
+  ],
+  "cs": [
+   "Adama",
+   "Addis Abeba",
+   "Aksúm",
+   "Bishoftu",
+   "Dese",
+   "Dila",
+   "Dire Dawa",
+   "Džidžiga",
+   "Gondar",
+   "Harar",
+   "Mekele",
+   "Sebeta"
+  ],
+  "cy": [
+   "Addis Ababa",
+   "Axum",
+   "Harar",
+   "Wolaita Sodo"
+  ],
+  "da": [
+   "Addis Ababa",
+   "Adigrat",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Axum",
+   "Bahir Dar",
+   "Dese",
+   "Dila",
+   "Dire Dawa",
+   "Gambela",
+   "Gode",
+   "Gonder",
+   "Harar",
+   "Hosaena",
+   "Jimma",
+   "Mek'ele",
+   "Nazret",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo",
+   "jijiga"
+  ],
+  "de": [
+   "Adama",
+   "Addis Abeba",
+   "Adigrat",
+   "Aksum",
+   "Arba Minch",
+   "Assela",
+   "Awasa",
+   "Bahir Dar",
+   "Bishoftu",
+   "Dese",
+   "Dilla",
+   "Dire Dawa",
+   "Dodola",
+   "Gambela",
+   "Gode",
+   "Gonder",
+   "Harar",
+   "Hosaena",
+   "Jijiga",
+   "Jimma",
+   "Mekele",
+   "Nekemte",
+   "Sebeta",
+   "Shire",
+   "Soddo",
+   "Wukro"
+  ],
+  "el": [
+   "Άμπο",
+   "Άντιγκρατ",
+   "Άρμπα Μινχ",
+   "Αδάμα",
+   "Αντίς Αμπέμπα",
+   "Αουάσα",
+   "Ασέλα",
+   "Αυξούμη",
+   "Γκάμπελα",
+   "Γκόνταιρ",
+   "Γκόντε",
+   "Μεκέλε",
+   "Μπάλε Ρόμπε",
+   "Μπαχρ-Νταρ",
+   "Νεκέμτε",
+   "Ντέσιε",
+   "Ντίλα, Αιθιοπία",
+   "Ντίρε Ντάουα",
+   "Σόντο",
+   "Τζίμα",
+   "Τζιτζίγκα",
+   "Χαράρ"
+  ],
+  "en": [
+   "Adama",
+   "Addis Ababa",
+   "Adigrat",
+   "Ambo",
+   "Arba Minch",
+   "Areka",
+   "Assela",
+   "Axum",
+   "Bahir Dar",
+   "Bishoftu",
+   "Boditi",
+   "Dessie",
+   "Dila",
+   "Dire Dawa",
+   "Dodola",
+   "Gambela",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Hawaasa",
+   "Hosaena",
+   "Jijiga",
+   "Jimma",
+   "Mekele",
+   "Nekemte",
+   "Robe",
+   "Sebeta",
+   "Shire",
+   "Wolaita Sodo",
+   "Wukro"
+  ],
+  "eo": [
+   "Adamo",
+   "Adis-Abebo",
+   "Aksumo",
+   "Asela",
+   "Aŭasa",
+   "Bahir Dar",
+   "Debre Zejit",
+   "Dese",
+   "Dire-Daŭo",
+   "Gambelo",
+   "Gondero",
+   "Harar",
+   "Mekele",
+   "Wolayta Sodo",
+   "Ĝima",
+   "Ĝiĝiga"
+  ],
+  "es": [
+   "Adama",
+   "Adigrat",
+   "Adís Abeba",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Bahir Dar",
+   "Bishoftu",
+   "Boditi",
+   "Dese",
+   "Dila",
+   "Dire Dawa",
+   "Gambela",
+   "Gode",
+   "Gondar",
+   "Harrar Jugol",
+   "Jijiga",
+   "Jima",
+   "Mekele",
+   "Nekemte",
+   "Robe",
+   "Sodo",
+   "Wukro"
+  ],
+  "et": [
+   "Addis Abeba",
+   "Aksum",
+   "Dire Dawa",
+   "Harer",
+   "Mek’ele",
+   "Shire Inda Selassie"
+  ],
+  "eu": [
+   "Adama",
+   "Addis Abeba",
+   "Awasa",
+   "Axum",
+   "Bahir Dar",
+   "Dese",
+   "Dire Dawa",
+   "Gonder",
+   "Harar",
+   "Jijiga",
+   "Jima",
+   "Mek’ele",
+   "Wukro"
+  ],
+  "fa": [
+   "آداما، اتیوپی",
+   "آدیس آبابا",
+   "آربا مینچ",
+   "آسلا",
+   "ادیگرات",
+   "امبو، اتیوپی",
+   "اوواسا",
+   "اکسوم",
+   "بهیر دار",
+   "بیشوفتو",
+   "جیجیگا",
+   "جیما",
+   "دیرداوه",
+   "دیسی، اتیوپی",
+   "دیلا",
+   "سودو، اتیوپی",
+   "مکله",
+   "نکمته",
+   "هرر",
+   "هوساینا",
+   "گامبلا",
+   "گوندار"
+  ],
+  "fi": [
+   "Adama",
+   "Addis Abeba",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Bahir Dar",
+   "Debre Zeit",
+   "Dessie",
+   "Dila, Etiopia",
+   "Dire Dawa",
+   "Gambela, Etiopia",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Inda Silase",
+   "Jijiga",
+   "Jimma",
+   "Mekele",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "fo": [
+   "Addis Ababa"
+  ],
+  "fr": [
+   "Adama",
+   "Addis-Abeba",
+   "Adigrat",
+   "Aksoum",
+   "Ambo",
+   "Arba Minch",
+   "Assella",
+   "Baher Dar",
+   "Bishoftu",
+   "Dessie",
+   "Dila",
+   "Dire Dawa",
+   "Djidjiga",
+   "Dodola",
+   "Gambela",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Hawassa",
+   "Hosaena",
+   "Jimma",
+   "Mekele",
+   "Nekemte",
+   "Robe",
+   "Sebeta",
+   "Shire",
+   "Sodo",
+   "Wukro"
+  ],
+  "ga": [
+   "Adas Ababa",
+   "Asella",
+   "Bahir Dar",
+   "Boditi",
+   "Dessie",
+   "Dire Dawa",
+   "Gondar",
+   "Harar Jugol",
+   "Hawaasa",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele",
+   "Shire",
+   "Sodo",
+   "Wukro"
+  ],
+  "gl": [
+   "Adís Abeba",
+   "Axum",
+   "Dire Dawa",
+   "Gondar, Etiopía",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Makalle"
+  ],
+  "gu": [
+   "અદામા",
+   "અદીસ અબાબા",
+   "અમ્બો",
+   "અર્બા મિન્ચ",
+   "અવાસા",
+   "આદિગ્રાટ",
+   "એક્સમ",
+   "એસેલા",
+   "ગેમબેલા, ઇથોપિયા",
+   "ગોંડર",
+   "ગોડે",
+   "જિમ્મા",
+   "જીજિગા",
+   "ડિરે ડાવા",
+   "ડેસી",
+   "દિલા, ઇથોપિયા",
+   "નેકેમ્ટે",
+   "બહિર દાર",
+   "મેકેલે",
+   "રોબ, બેલ",
+   "સોડો",
+   "હરાર"
+  ],
+  "ha": [
+   "Addis Ababa",
+   "Axum",
+   "Baher Dar",
+   "Dire Dawa",
+   "Gambela",
+   "Gondar",
+   "Harar"
+  ],
+  "he": [
+   "אדאמה",
+   "אדגיראט",
+   "אדיס אבבה",
+   "אווסה",
+   "אסלה",
+   "אקסום",
+   "ארבה מנץ'",
+   "בהר דר",
+   "ג'יג'יגה",
+   "ג'ימה",
+   "גונדר",
+   "דברה זית",
+   "דילה",
+   "דירה דאווה",
+   "דסה",
+   "הרר",
+   "מקלה",
+   "סודו",
+   "שירה"
+  ],
+  "hi": [
+   "अक्सुम",
+   "अदामा",
+   "अदिग्रत",
+   "अदीस अबाबा",
+   "अम्बो",
+   "अरेका",
+   "अर्बा मांश",
+   "असेल्ला",
+   "गम्बेला",
+   "गोंदर",
+   "गोड़े",
+   "जिजिग",
+   "जिमा",
+   "डिरे डावा",
+   "डिल्ला",
+   "देस्सी",
+   "दोदोला",
+   "नेकम्टी",
+   "बहिर दर",
+   "बिशोफ्टू",
+   "बोदिती",
+   "मेक एले",
+   "रौब",
+   "वुक्रो",
+   "शायर",
+   "सेबेटा",
+   "सोडो",
+   "हरार",
+   "हेवासा",
+   "होसाएना"
+  ],
+  "hr": [
+   "Adama",
+   "Adigrat",
+   "Adis Abeba",
+   "Aksum",
+   "Ambo",
+   "Arba Minč",
+   "Asela",
+   "Avasa",
+   "Bahir Dar",
+   "Debre Zejit",
+   "Dese",
+   "Dila, Etiopija",
+   "Dire Dawa",
+   "Gambela",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele",
+   "Nekemte",
+   "Robe, Etiopija",
+   "Sodo",
+   "Vukro"
+  ],
+  "ht": [
+   "Adis-Abeba"
+  ],
+  "hu": [
+   "Adama",
+   "Addisz-Abeba",
+   "Adigrat",
+   "Akszúm",
+   "Arba Minch",
+   "Assela",
+   "Awassa",
+   "Bahir Dar",
+   "Debre Zeyit",
+   "Dessie",
+   "Dila",
+   "Dire Dawa",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mek’ele",
+   "Nekemte",
+   "Sebeta"
+  ],
+  "hy": [
+   "Ադամա",
+   "Ադիս Աբեբա",
+   "Աուասա",
+   "Ասելլա",
+   "Աքսում",
+   "Գոնդեր",
+   "Դիրե Դաուա",
+   "Հարեր",
+   "Մեկելե",
+   "Ջիմմա",
+   "Ջիջիգա"
+  ],
+  "id": [
+   "Adama",
+   "Addis Ababa",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Bahir Dar",
+   "Bishoftu",
+   "Dessie",
+   "Dila, Ethiopia",
+   "Dire Dawa",
+   "Gambela, Ethiopia",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "ig": [
+   "Addis Ababa",
+   "Assela"
+  ],
+  "is": [
+   "Addis Ababa"
+  ],
+  "it": [
+   "Adama",
+   "Addis Abeba",
+   "Adigrat",
+   "Ambo",
+   "Arba Minch",
+   "Aselle",
+   "Auasa",
+   "Axum",
+   "Bahar Dar",
+   "Bale Robe",
+   "Biscioftù",
+   "Dessiè",
+   "Dila",
+   "Dire Daua",
+   "Dodola",
+   "Gambela",
+   "Giggiga",
+   "Gimma",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Hosanna",
+   "Lechemti",
+   "Macallè",
+   "Scirè",
+   "Sebeta",
+   "Soddo",
+   "Ugorò"
+  ],
+  "ja": [
+   "アクスム",
+   "アセラ",
+   "アダマ",
+   "アディグラト",
+   "アディスアベバ",
+   "アルバミンチ",
+   "アワッサ",
+   "アンボ (エチオピア)",
+   "ガンベラ",
+   "ゴンダール",
+   "ゴーデ",
+   "シレ (エチオピア)",
+   "ジジガ",
+   "ジンマ",
+   "セベタ",
+   "ソッド",
+   "ディラ (エチオピア)",
+   "ディレ・ダワ",
+   "デセ",
+   "デブレ・ゼイト",
+   "ドローラ",
+   "ネケムテ",
+   "ハラール",
+   "バハルダール",
+   "メックエル",
+   "ロベ (エチオピア)"
+  ],
+  "ka": [
+   "ადამა",
+   "ადის-აბება",
+   "აქსუმი",
+   "ბაჰრ-დარი",
+   "გამბელა",
+   "დესიე",
+   "დირე-დაუა",
+   "მეკელე",
+   "ჰარარი"
+  ],
+  "kk": [
+   "Аддис-Абеба",
+   "Гондер"
+  ],
+  "kn": [
+   "ಅಂಬೋ",
+   "ಅಡಿಸ್ ಅಬಾಬ",
+   "ಅಡ್ರಿಗ್ರಾಟ್",
+   "ಅದಾಮಾ",
+   "ಅರ್ಬಾ ಮಂಚ್",
+   "ಅವಾಸಾ",
+   "ಅಸೆಲ್ಲಾ",
+   "ಆಕ್ಸಮ್",
+   "ಗುಂಬೆಲಾ, ಇಥಿಯೋಪಿಯಾ",
+   "ಗೊಂನ್ದಾರ್",
+   "ಗೊಡೆ",
+   "ಜಿಜಿಗ",
+   "ಜಿಮ್ಮಾ",
+   "ಡೆಸ್ಸಿ",
+   "ಡೈರ್ ದವಾ",
+   "ದಿಲಾ, ಇಥಿಯೋಪಿಯಾ",
+   "ನೆಕೆಮೆ",
+   "ಬಾಹಿರ್ ದಾರ್",
+   "ಮೆಕೆಲೆ",
+   "ರಾಬ್, ಬೇಲ್",
+   "ಸೊಡೊ",
+   "ಹರಾರ್"
+  ],
+  "ko": [
+   "감벨라",
+   "고데",
+   "곤다르",
+   "네켐테",
+   "데시",
+   "디레다와",
+   "딜라",
+   "로브",
+   "메켈레",
+   "바히르다르",
+   "소도",
+   "아다마",
+   "아디그랏",
+   "아디스아바바",
+   "아브라 민흐",
+   "아와사",
+   "악숨",
+   "알레사",
+   "암보",
+   "지지가",
+   "짐마",
+   "하라르"
+  ],
+  "ku": [
+   "Adîs Abeba",
+   "Aksum"
+  ],
+  "ky": [
+   "Аддис-Абеба"
+  ],
+  "lb": [
+   "Addis Abeba"
+  ],
+  "lt": [
+   "Adigratas",
+   "Adis Abeba",
+   "Aksumas",
+   "Ambas",
+   "Arba Minchas",
+   "Asela",
+   "Avasa",
+   "Bahir Daras",
+   "Debre Zeitas",
+   "Desė",
+   "Dila, Etiopija",
+   "Diredava",
+   "Džidžiga",
+   "Džima",
+   "Gambela",
+   "Godė",
+   "Gonderas",
+   "Hararas",
+   "Mekelė",
+   "Nazretas",
+   "Nekemtė",
+   "Robė, Balė",
+   "Sodas"
+  ],
+  "lv": [
+   "Adama",
+   "Adigrata",
+   "Adisabeba",
+   "Aksuma",
+   "Ambo",
+   "Arbaminča",
+   "Asela",
+   "Avasa",
+   "Bahirdara",
+   "Dese",
+   "Dila",
+   "Dire Dava",
+   "Džidžiga",
+   "Džima",
+   "Gambela",
+   "Gode",
+   "Gondera",
+   "Harera",
+   "Hosaina",
+   "Mekele",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "mg": [
+   "Addis Abeba"
+  ],
+  "mk": [
+   "Адис Абеба"
+  ],
+  "ml": [
+   "അക്സൂം",
+   "അഡിസ് അബെബ"
+  ],
+  "mn": [
+   "Аддис-Абеба",
+   "Ауаса",
+   "Гондэр",
+   "Дыре-Дауа",
+   "Мэкэле",
+   "Назрет"
+  ],
+  "mr": [
+   "अक्सम",
+   "अदामा",
+   "अदिगरात",
+   "अदिस अबाबा",
+   "अम्बो",
+   "अर्बा मिनिच",
+   "अवसा",
+   "एस्ला",
+   "गॅम्बेल, इथिओपिया",
+   "गोंदर",
+   "गोडे",
+   "जिजिगा",
+   "जिममा",
+   "डिरे दावा",
+   "डेसी",
+   "दिला, इथियोपिया",
+   "नेकेमटे",
+   "बहिर दार",
+   "बागे, बेल",
+   "मेके इल",
+   "सोडो",
+   "हरार, इथियोपिया"
+  ],
+  "ms": [
+   "Adama",
+   "Addis Ababa",
+   "Adigrat",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Axum",
+   "Bahir Dar",
+   "Dessie",
+   "Dila, Ethiopia",
+   "Dire Dawa",
+   "Gambela, Ethiopia",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "mt": [
+   "Addis Ababa",
+   "Aksum",
+   "Harar"
+  ],
+  "my": [
+   "အက်ဆမ်မြို့",
+   "အာဒစ် အာဘာဘာမြို့"
+  ],
+  "nb": [
+   "Addis Abeba",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Assella",
+   "Awasa",
+   "Bahir Dar",
+   "Bishoftu",
+   "Dessie",
+   "Dila, Etiopia",
+   "Dire Dawa",
+   "Gambela, Ethiop",
+   "Gode",
+   "Gonder",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mekele",
+   "Nazret",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "ne": [
+   "अक्सुम"
+  ],
+  "nl": [
+   "Adama",
+   "Addis Abeba",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Areka",
+   "Asela",
+   "Awasa",
+   "Bahir Dar",
+   "Boditi",
+   "Debre Zeit",
+   "Dessie",
+   "Dilla",
+   "Dire Dawa",
+   "Dodola, Ethiopia",
+   "Gambela",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Hosaena",
+   "Inda Selassie",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele",
+   "Nekemte",
+   "Robe, Bale",
+   "Sebeta",
+   "Sodo",
+   "Wukro"
+  ],
+  "om": [
+   "Adaamaa",
+   "Ambo",
+   "Bishooftuu",
+   "Dirre Dhawaa",
+   "Dodola",
+   "Finfinne",
+   "Hawaasa",
+   "Jimma",
+   "Naqamte"
+  ],
+  "pa": [
+   "ਆਦਿਸ ਆਬਬਾ",
+   "ਹਾਰਰ"
+  ],
+  "pl": [
+   "Adama",
+   "Addis Abeba",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Myncz",
+   "Areka",
+   "Assela",
+   "Auasa",
+   "Bahyr Dar",
+   "Boditi",
+   "Debre Zeit",
+   "Desje",
+   "Dila",
+   "Dire Daua",
+   "Dodola",
+   "Dżidżiga",
+   "Dżimma",
+   "Gambela",
+   "Gode",
+   "Gonder",
+   "Harer",
+   "Hosaena",
+   "Mekelie",
+   "Nekemtie",
+   "Robe",
+   "Sebeta",
+   "Shire",
+   "Soddo",
+   "Wukro"
+  ],
+  "ps": [
+   "آدیس آبابا"
+  ],
+  "pt": [
+   "Adis Abeba",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awassa",
+   "Bahir Dar",
+   "Dilla",
+   "Dire Dawa",
+   "Djidjiga",
+   "Gambela",
+   "Gondar",
+   "Harar",
+   "Hosaena",
+   "Jima",
+   "Mek'ele",
+   "Nazret",
+   "Nekemte",
+   "Robe",
+   "Sodo"
+  ],
+  "qu": [
+   "Adis Ababa"
+  ],
+  "ro": [
+   "Adama",
+   "Addis Abeba",
+   "Adigrat",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Axum",
+   "Bahir Dar",
+   "Debre Zeyit",
+   "Dessie",
+   "Dila, Etiopia",
+   "Dire Dawa",
+   "Gambela, Etiopia",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele",
+   "Nekemte",
+   "Shire, Etiopia",
+   "Wolayta Sodo"
+  ],
+  "ru": [
+   "Адди-Грат",
+   "Аддис-Абеба",
+   "Аксум",
+   "Амбо",
+   "Арба-Мынч",
+   "Арека",
+   "Асэлла",
+   "Ауаса",
+   "Бахр-Дар",
+   "Гамбела",
+   "Годе",
+   "Гондэр",
+   "Джиджига",
+   "Джимма",
+   "Дилла",
+   "Дыре-Дауа",
+   "Дэбрэ-Зэйт",
+   "Дэссе",
+   "Мэкэле",
+   "Назрет",
+   "Нэкэмте",
+   "Робе",
+   "Соддо",
+   "Уыкро",
+   "Харэр",
+   "Хосаына",
+   "Ында-Сылласе"
+  ],
+  "rw": [
+   "Addis Ababa",
+   "Axum"
+  ],
+  "sd": [
+   "اديس ابابا"
+  ],
+  "si": [
+   "අක්සුම්",
+   "අඩාමා",
+   "අඩිස් අබාබා",
+   "අදිග්‍රට්",
+   "අරබා මින්ච්",
+   "අසේලා",
+   "ආවසා",
+   "ඇම්බෝ",
+   "ගම්බෙලා ඉතියෝපියාව",
+   "ගොඩේ",
+   "ගොන්ඩර්",
+   "ජිජිගා",
+   "ජිම්මා",
+   "ඩයර් ඩවා",
+   "ඩිලා ඉතියෝපියාව",
+   "දෙස්සී",
+   "නෙකෙම්ටේ",
+   "බහිර් ඩර්",
+   "මෙකෙලේ",
+   "රෝබේ, බාලි",
+   "සොදෝ",
+   "හරාර්"
+  ],
+  "sk": [
+   "Addis Abeba",
+   "Aksum",
+   "Džimma",
+   "Harar"
+  ],
+  "sl": [
+   "Adama",
+   "Adigrat",
+   "Adis Abeba",
+   "Aksum",
+   "Arba Minč",
+   "Asella",
+   "Bahir Dar",
+   "Dzidžiga",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Mek'ele",
+   "Shire, Etiopija"
+  ],
+  "sn": [
+   "Adama",
+   "Addis Ababa",
+   "Awasa",
+   "Bahir Dar",
+   "Dessie",
+   "Dire Dawa",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Mek'ele"
+  ],
+  "so": [
+   "Addis Abeba",
+   "Diridhabe",
+   "Godeey",
+   "Harar",
+   "Jigjiga",
+   "Mekelle",
+   "Shire - Itoobiya"
+  ],
+  "sq": [
+   "Addis Abeba",
+   "Dila"
+  ],
+  "sr": [
+   "Vukro",
+   "Адис Абеба",
+   "Аксум",
+   "Бахир Дар",
+   "Гондар",
+   "Дире Дава",
+   "Мекеле",
+   "Содо",
+   "Харар"
+  ],
+  "st": [
+   "Addis Ababa"
+  ],
+  "sv": [
+   "Addis Abeba",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Awasa",
+   "Bahir Dar",
+   "Bodītī",
+   "Debre Zeyt",
+   "Dese",
+   "Dire Dawa",
+   "Dodola",
+   "Dīla",
+   "Gambela",
+   "Gode",
+   "Gonder",
+   "Harar",
+   "Inda Silasē",
+   "Jijiga",
+   "Jima",
+   "Mekele",
+   "Nazret",
+   "Nekemte",
+   "Robe, Bale",
+   "Sebeta",
+   "Sodo",
+   "Āreka",
+   "Āsela"
+  ],
+  "sw": [
+   "Adama",
+   "Addis Ababa",
+   "Adigrat",
+   "Ambo",
+   "Arba Minch",
+   "Assela",
+   "Awasa",
+   "Axum",
+   "Bahir Dar",
+   "Bishoftu",
+   "Dese",
+   "Dilla",
+   "Dire Dawa",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Hossa'ina",
+   "Jijiga",
+   "Jimma",
+   "Mekelle",
+   "Nek'emte",
+   "Shire",
+   "Wolayta Sodo"
+  ],
+  "ta": [
+   "அக்ஸும்",
+   "அசெல்ல",
+   "அடிக்ராட்",
+   "அடிஸ் அபாபா",
+   "அம்போ",
+   "அர்பா மின்ச்",
+   "அவாஸ",
+   "எடமா",
+   "காம்பிலா, எத்தியோப்பியா",
+   "கொண்டார்",
+   "கோடே",
+   "சொடோ",
+   "ஜிஜிகா",
+   "ஜீம்மா",
+   "டிரே டாவா",
+   "டிலா, எத்தியோப்பியா",
+   "டெஸ்ஸி",
+   "நெகேம்டே",
+   "பஹிர் டர்",
+   "மெக்குவேலே",
+   "ரோபே, பாலே",
+   "ஹரார்"
+  ],
+  "te": [
+   "అఖ్సుమ్",
+   "అడామా",
+   "అదిగ్రాత్",
+   "అద్దిస్ అబాబా",
+   "అమ్బో",
+   "అర్బ మించ్",
+   "అసెల్లా",
+   "ఆవాసా",
+   "గాంబేళా, ఇథోఫియా",
+   "గొండర్",
+   "గోడే",
+   "జిజీగా",
+   "జిమ్మా",
+   "డిల, ఇథియోఫియా",
+   "డెస్సి",
+   "డైర్ డావా",
+   "నెకెంటే",
+   "బాహిర్ దార్",
+   "మెకెలే",
+   "రోబ్, బాలే",
+   "సోడో",
+   "హరార్"
+  ],
+  "tg": [
+   "Адама",
+   "Аддис-Абеба",
+   "Баҳир-Дар",
+   "Гондар",
+   "Дире-Дауа",
+   "Дэссе",
+   "Мекеле",
+   "Хавасса",
+   "Ҷимма"
+  ],
+  "th": [
+   "กอนดาร์",
+   "กัมเบลา",
+   "กิมเมลวาลด์",
+   "จิกจิกา",
+   "ดีร์เรดาวา",
+   "บาฮือร์ดาร์",
+   "อดามา",
+   "อักซุม",
+   "อัดิกราท",
+   "อัมบอน",
+   "อาดดิสอาบาบา",
+   "อาร์บา มินช์",
+   "อาวาซา",
+   "ฮาเซเลา",
+   "เดซี่",
+   "เนเก็มที",
+   "เมเคเล",
+   "แฮแรร์",
+   "โกเดอ",
+   "โซโด",
+   "โร๊บ, เบล",
+   "โฮซะนา"
+  ],
+  "ti": [
+   "መቐለ",
+   "ኣዲስ ኣበባ",
+   "ዎላይታ ሶዶ"
+  ],
+  "tk": [
+   "Addis Ababa"
+  ],
+  "tl": [
+   "Addis Ababa"
+  ],
+  "to": [
+   "ʻAtisi ʻApapa"
+  ],
+  "tr": [
+   "Adama",
+   "Addis Ababa",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasawa",
+   "Bahir Dar",
+   "Cimma",
+   "Dessie",
+   "Dile, Etiyopya",
+   "Dire Dawa",
+   "Gambela, Etiyopya",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Mek'ele",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "tt": [
+   "Аддис-Абеба",
+   "Гондар"
+  ],
+  "uk": [
+   "Аваса",
+   "Адама",
+   "Аддис-Абеба",
+   "Адіграт",
+   "Аксум",
+   "Амбо",
+   "Арба-Минч",
+   "Асела",
+   "Багр-Дар",
+   "Волайта-Содо",
+   "Гамбела",
+   "Гарер",
+   "Годе",
+   "Дебре-Зейт",
+   "Дессе",
+   "Джиджига",
+   "Джимма",
+   "Дире-Дауа",
+   "Ділла",
+   "Мекеле",
+   "Некемте",
+   "Робе",
+   "Шіре",
+   "Ґондер"
+  ],
+  "ur": [
+   "اداما",
+   "ادیجرات",
+   "ادیس ابابا",
+   "اسیلا",
+   "امبو",
+   "اواسا",
+   "اَرْبَع مینچ",
+   "اکسوم",
+   "بحر دار",
+   "بشوفتو",
+   "جوندار",
+   "جیجیگا",
+   "جیمما",
+   "دلا ، ایتھوپیا",
+   "دیرہ داوا",
+   "دیسیی",
+   "روب ، بیل",
+   "سودو",
+   "شیرے، ایتھوپیا",
+   "میکیلے",
+   "نیکیمتی",
+   "گامبیلا، ایتھوپیا",
+   "گودے",
+   "ہرار"
+  ],
+  "uz": [
+   "Addis-Abeba",
+   "Diredava",
+   "Mekelle"
+  ],
+  "vi": [
+   "Adama",
+   "Addis Ababa",
+   "Adigrat",
+   "Aksum",
+   "Ambo",
+   "Arba Minch",
+   "Asella",
+   "Awasa",
+   "Bahir Dar",
+   "Bishoftu",
+   "Dessie",
+   "Dila",
+   "Dire Dawa",
+   "Gambela, Ethiopia",
+   "Gode",
+   "Gondar",
+   "Harar",
+   "Jijiga",
+   "Jimma",
+   "Makale",
+   "Nekemte",
+   "Robe, Bale",
+   "Sodo"
+  ],
+  "yo": [
+   "Addis Ababa"
+  ],
+  "zh": [
+   "亚的斯亚贝巴",
+   "内格默特",
+   "博迪提",
+   "吉吉加",
+   "吉馬",
+   "吉马",
+   "哈勒尔",
+   "哈勒爾",
+   "多多拉",
+   "安波",
+   "巴赫达尔",
+   "巴赫達爾",
+   "希雷",
+   "德布雷塞特",
+   "德西",
+   "德雷达瓦",
+   "德雷達瓦",
+   "戈德",
+   "瑟伯塔",
+   "甘貝拉",
+   "甘贝拉",
+   "索多",
+   "罗宾",
+   "蕾珂美",
+   "貢德爾",
+   "贡德尔",
+   "迪拉，埃塞俄比亚",
+   "阿克苏姆",
+   "阿克蘇姆",
+   "阿塞拉",
+   "阿尔巴门奇",
+   "阿爾巴門奇",
+   "阿瓦萨",
+   "阿瓦薩",
+   "阿达马",
+   "阿迪斯阿貝巴",
+   "阿迪格拉特",
+   "阿達馬",
+   "霍萨埃纳",
+   "默格莱",
+   "默格萊"
+  ],
+  "zu": [
+   "Adama, Itiyopiya",
+   "Adigrat",
+   "Ambo, Itiyopiya",
+   "Arba Minch",
+   "Areka",
+   "Asella",
+   "Awasa",
+   "Axum, Itiyopiya",
+   "Bahir Dar",
+   "Bale Robe",
+   "Bishoftu",
+   "Boditi",
+   "Dessie",
+   "Dila, Itiyopiya",
+   "Dire Dawa",
+   "Dodola, Itiyopiya",
+   "Gambela, Itiyopiya",
+   "Gode, Itiyopiya",
+   "Gondar",
+   "Harar",
+   "Hosaena",
+   "Jijiga",
+   "Jimma, Itiyopiya",
+   "Mekelle",
+   "Nekemte",
+   "Sebeta",
+   "Shire Inda Selassie",
+   "Sodo, Itiyopiya",
+   "Wukro",
+   "i-Addis Ababa"
+  ]
+ },
+ "institution": {
+  "am": [
+   "የኢትዮጵያ ብሔራዊ ባንክ",
+   "የፌደራል ፓርላማ"
+  ],
+  "ar": [
+   "البنك الوطني الإثيوبي",
+   "الجمعية البرلمانية الاتحادية",
+   "حكومة إثيوبيا"
+  ],
+  "be": [
+   "Парламент Эфіопіі",
+   "Федэральны Урад Эфіопіі"
+  ],
+  "ca": [
+   "Assemblea Parlamentària Federal",
+   "Banc Nacional d'Etiòpia",
+   "Govern d'Etiòpia"
+  ],
+  "cy": [
+   "Cynulliad Seneddol Ffederal",
+   "Llywodraeth Ethiopia"
+  ],
+  "de": [
+   "Kabinett Ahmed",
+   "Nationalbank Äthiopiens",
+   "Äthiopisches Parlament"
+  ],
+  "el": [
+   "Ομοσπονδιακή Κοινοβουλευτική Συνέλευση"
+  ],
+  "en": [
+   "Federal Parliamentary Assembly",
+   "Government of Ethiopia",
+   "National Bank of Ethiopia"
+  ],
+  "eo": [
+   "Nacia Banko de Etiopio"
+  ],
+  "es": [
+   "Asamblea Parlamentaria Federal",
+   "Banco Nacional de Etiopía",
+   "Gobierno de Etiopía"
+  ],
+  "eu": [
+   "Etiopiako Parlamentu Federalaren Batzarra"
+  ],
+  "fi": [
+   "Etiopian liittotasavallan parlamentti"
+  ],
+  "fr": [
+   "Parlement de l'Éthiopie",
+   "banque nationale d'Éthiopie",
+   "gouvernement de l'Éthiopie"
+  ],
+  "ga": [
+   "Banc Náisiúnta na hAetóipe",
+   "Rialtas na hAetóipe"
+  ],
+  "he": [
+   "האספה הפרלמנטרית הפדרלית",
+   "הבנק הלאומי של אתיופיה"
+  ],
+  "hi": [
+   "नेशनल बैंक ऑफ इथियोपिया"
+  ],
+  "hy": [
+   "Եթովպիայի ազգային բանկ"
+  ],
+  "id": [
+   "Bank Nasional Etiopia"
+  ],
+  "it": [
+   "Assemblea Parlamentare Federale d'Etiopia",
+   "Banca nazionale d'Etiopia"
+  ],
+  "ja": [
+   "エチオピア政府",
+   "連邦議会"
+  ],
+  "ka": [
+   "ეთიოპიის პარლამენტი"
+  ],
+  "ko": [
+   "에티오피아 국립은행"
+  ],
+  "nb": [
+   "Etiopias nasjonalbank",
+   "Etiopias parlament"
+  ],
+  "nl": [
+   "Federale Parlementaire Vergadering",
+   "National Bank of Ethiopia"
+  ],
+  "om": [
+   "Baankii Biyyooleessa Itoophiyaa"
+  ],
+  "pl": [
+   "Parlament Etiopii"
+  ],
+  "pt": [
+   "Assembleia Parlamentar Federal"
+  ],
+  "ro": [
+   "Adunarea parlamentară federală din Etiopia",
+   "Banca Națională a Etiopiei",
+   "Guvernul Etiopiei"
+  ],
+  "ru": [
+   "Национальный банк Эфиопии",
+   "Парламент Эфиопии",
+   "правительство Эфиопии"
+  ],
+  "sk": [
+   "Národná banka Etiópie"
+  ],
+  "sl": [
+   "Narodna banka Etiopije",
+   "vlada Etiopije"
+  ],
+  "sr": [
+   "Национална банка Етиопије"
+  ],
+  "sv": [
+   "Etiopiens nationalbank",
+   "Etiopiens regering"
+  ],
+  "ti": [
+   "ፈደራላዊ ፓርላማዊ ባይቶ"
+  ],
+  "tt": [
+   "Хәбәшстан милли банкы",
+   "Хәбәшстан парламенты",
+   "Хәбәшстән хөкүмәте"
+  ],
+  "uk": [
+   "Національний банк Ефіопії",
+   "Федеральна парламентська асамблея Ефіопії"
+  ],
+  "zh": [
+   "埃塞俄比亚政府",
+   "联邦议会",
+   "衣索比亚国家银行",
+   "衣索比亞國家銀行",
+   "衣索比亞政府"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Abiy Ahmed"
+  ],
+  "am": [
+   "አብይ አህመድ አሊ"
+  ],
+  "ar": [
+   "آبي أحمد علي",
+   "تايي أتسقي سيلاسي"
+  ],
+  "ay": [
+   "Abiy Ahmed"
+  ],
+  "az": [
+   "Abiy Əhməd Əli"
+  ],
+  "be": [
+   "Абій Ахмед Алі",
+   "Тае Ацке-Селасіе"
+  ],
+  "bg": [
+   "Абий Ахмед"
+  ],
+  "bn": [
+   "আবি আহমেদ"
+  ],
+  "bs": [
+   "Abiy Ahmed"
+  ],
+  "ca": [
+   "Abiy Ahmed"
+  ],
+  "cs": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "cy": [
+   "Abiy Ahmed"
+  ],
+  "da": [
+   "Abiy Ahmed"
+  ],
+  "de": [
+   "Abiy Ahmed",
+   "Taye Atskeselassie"
+  ],
+  "el": [
+   "Άμπιι Αχμέτ",
+   "Τάγιε Άτσκε Σελασιέ"
+  ],
+  "en": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "eo": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "es": [
+   "Abiy Ahmed Ali",
+   "Taye Atskeselassie"
+  ],
+  "et": [
+   "Abiy Ahmed"
+  ],
+  "eu": [
+   "Abiy Ahmed"
+  ],
+  "fa": [
+   "آبی احمد"
+  ],
+  "fi": [
+   "Abiy Ahmed Ali",
+   "Taye Atske Selassie"
+  ],
+  "fj": [
+   "Abiy Ahmed"
+  ],
+  "fo": [
+   "Abiy Ahmed"
+  ],
+  "fr": [
+   "Abiy Ahmed",
+   "Taye Atskeselassie"
+  ],
+  "ga": [
+   "Abiy Ahmed"
+  ],
+  "gl": [
+   "Abiy Ahmed"
+  ],
+  "gn": [
+   "Abiy Ahmed"
+  ],
+  "ha": [
+   "Abiy Ahmed"
+  ],
+  "he": [
+   "אבי אחמד",
+   "טאיה אטסקה סלאסי"
+  ],
+  "hi": [
+   "अबी अहमद"
+  ],
+  "hr": [
+   "Abiy Ahmed"
+  ],
+  "ht": [
+   "Abiy Ahmed"
+  ],
+  "hu": [
+   "Abij Ahmed"
+  ],
+  "hy": [
+   "Աբիյ Ահմեդ Ալի"
+  ],
+  "id": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "ig": [
+   "Abiy Ahmed"
+  ],
+  "is": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "it": [
+   "Abiy Ahmed Ali",
+   "Taye Atske Selassie"
+  ],
+  "ja": [
+   "アビー・アハメド",
+   "タイエ・アツケセラシエ"
+  ],
+  "ka": [
+   "აბი აჰმედი",
+   "ტაიე აცკე სელასიე"
+  ],
+  "kl": [
+   "Abiy Ahmed"
+  ],
+  "km": [
+   "តាយេ អាតស្កេ សេឡាស៊ី",
+   "អាប៊ី អាហ្មេដ"
+  ],
+  "ko": [
+   "아비 아머드",
+   "타예 아츠케 셀라시에"
+  ],
+  "lb": [
+   "Abiy Ahmed",
+   "Taye Atskeselassie"
+  ],
+  "lo": [
+   "ທາເຢ ອັດສະເກ ເຊລາສຊີ",
+   "ອາບີ ອາເມດ"
+  ],
+  "lt": [
+   "Abiy Ahmed"
+  ],
+  "lv": [
+   "Abijs Ahmeds"
+  ],
+  "mg": [
+   "Abiy Ahmed"
+  ],
+  "mi": [
+   "Abiy Ahmed"
+  ],
+  "mk": [
+   "Абиј Ахмед"
+  ],
+  "ml": [
+   "അബി അഹമ്മദ് അലി"
+  ],
+  "ms": [
+   "Abiy Ahmed"
+  ],
+  "mt": [
+   "Abiy Ahmed"
+  ],
+  "my": [
+   "တာယေ အတ်စကေ ဆီလာစီ",
+   "အာဘေးအာမက်"
+  ],
+  "nb": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "nl": [
+   "Abiy Ahmed Ali"
+  ],
+  "om": [
+   "Abiyyi Ahimad"
+  ],
+  "pa": [
+   "ਆਬੀ ਅਹਿਮਦ"
+  ],
+  "pl": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "ps": [
+   "ابی احمد علی"
+  ],
+  "pt": [
+   "Abiy Ahmed",
+   "Abiy Ahmed Ali",
+   "Taye Atskeselassie"
+  ],
+  "qu": [
+   "Abiy Ahmed"
+  ],
+  "rn": [
+   "Abiy Ahmed"
+  ],
+  "ro": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "ru": [
+   "Абий Ахмед Али",
+   "Тайе Ацке-Селассие"
+  ],
+  "rw": [
+   "Abiy Ahmed"
+  ],
+  "sk": [
+   "Abiy Ahmed"
+  ],
+  "sl": [
+   "Abij Ahmed Ali",
+   "Taje Atske Selassie"
+  ],
+  "sm": [
+   "Abiy Ahmed"
+  ],
+  "sn": [
+   "Abiy Ahmed"
+  ],
+  "so": [
+   "Abiy Ahmed"
+  ],
+  "sq": [
+   "Abiy Ahmed"
+  ],
+  "sr": [
+   "Абиј Ахмед"
+  ],
+  "st": [
+   "Abiy Ahmed"
+  ],
+  "sv": [
+   "Abiy Ahmed"
+  ],
+  "sw": [
+   "Abiy Ahmed",
+   "Taye Atske Selassie"
+  ],
+  "ta": [
+   "அபிய் அகமது"
+  ],
+  "tg": [
+   "Обӣ Аҳмад Алӣ"
+  ],
+  "th": [
+   "อาบีย์ อาห์เม็ด",
+   "เตย์ อัตสเก้ เซลาสซี่"
+  ],
+  "tn": [
+   "Abiy Ahmed"
+  ],
+  "to": [
+   "Abiy Ahmed"
+  ],
+  "tr": [
+   "Abiy Ahmed Ali",
+   "Taye Atske Selassie"
+  ],
+  "tt": [
+   "Абий Әхмәт Али"
+  ],
+  "uk": [
+   "Абій Ахмед Алі",
+   "Тайє Атске Селассіє"
+  ],
+  "ur": [
+   "ابی احمد علی"
+  ],
+  "vi": [
+   "Abiy Ahmed"
+  ],
+  "xh": [
+   "Abiy Ahmed"
+  ],
+  "yo": [
+   "Abiy Ahmed"
+  ],
+  "zh": [
+   "塔耶·阿茨克·塞拉西",
+   "阿比·艾哈迈德·阿里",
+   "阿比·艾哈邁德·阿里"
+  ],
+  "zu": [
+   "Abiy Ahmed"
+  ]
+ }
+}

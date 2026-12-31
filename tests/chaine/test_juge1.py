@@ -1,0 +1,287 @@
+"""Les exemples du propriétaire, mot pour mot, et un essai par règle du premier juge. Tous les titres sont inventés."""
+import pathlib
+import sys
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine" / "tri"))
+import juge1  # noqa: E402
+
+JUGE = juge1.Juge()
+
+
+def oui(titre, langue, resume=""):
+    return {a.pays for a in JUGE.juger(titre, resume, langue) if a.oui}
+
+
+def sans_doute(titre, langue, resume=""):
+    """Les pays que le premier juge retient sans qu'aucun piège connu ne ressemble au titre."""
+    return {a.pays for a in JUGE.juger(titre, resume, langue) if a.sur}
+
+
+# « à part » n'est pas le travail du premier juge : il dit seulement que le pays est bien le bon.
+OUI = [
+    ("Paris renonce à sa réforme des hôpitaux", "fr", {"FR"}),
+    ("Un tribunal français condamne un géant américain du Web", "fr", {"FR"}),
+    ("L'Inde commande cent avions à un constructeur français", "fr", {"FR", "IN"}),
+    ("Berlin, Paris et Varsovie signent un accord de défense", "fr", {"DE", "FR", "PL"}),
+    ("Un cyclone menace La Réunion", "fr", {"FR"}),
+    ("Niamey et Abuja rouvrent leur frontière", "fr", {"NE", "NG"}),
+    ("Un séisme secoue Mindanao", "fr", {"PH"}),
+    ("Wellington vote sa loi sur l'eau", "fr", {"NZ"}),
+    ("Séoul convoque l'ambassadeur du Japon", "fr", {"KR", "JP"}),
+    ("Le Brésil bat le Maroc en amical", "fr", {"BR", "MA"}),
+]
+NON = [
+    ("L'Union européenne vote une loi sur les plages", "fr", "FR"),
+    ("Georgia lawmakers approve new district map", "en", "GE"),
+    ("Jordan scores forty as hosts win", "en", "JO"),
+    ("Peru recheado para a ceia de Natal", "pt", "PE"),
+    ("Mali princ u dečjem pozorištu", "sr", "ML"),
+    ("Monaco di Baviera, apre la fiera", "it", "MC"),
+    ("Victoria unveils flood plan", "en", "SC"),
+    ("Une porcelaine de Chine vendue à Londres", "fr", "CN"),
+    ("Le Congo suspend ses exportations de cobalt", "fr", "CD"),
+    ("Le Congo suspend ses exportations de cobalt", "fr", "CG"),
+]
+
+
+class Exemples(unittest.TestCase):
+    def test_vrais_oui(self):
+        for t, l, attendus in OUI:
+            with self.subTest(t):
+                self.assertLessEqual(attendus, oui(t, l))
+
+    def test_vrais_non(self):
+        for t, l, pays in NON:
+            with self.subTest(t):
+                self.assertNotIn(pays, sans_doute(t, l))
+
+    def test_le_resume_dit_lequel(self):
+        titre = "Le Congo suspend ses exportations de cobalt"
+        self.assertEqual(oui(titre, "fr", "Kinshasa veut faire monter les prix, dit le gouvernement de la RDC."), {"CD"})
+        self.assertEqual(oui(titre, "fr", "La décision a été prise à Brazzaville."), {"CG"})
+
+
+class Noms(unittest.TestCase):
+    def test_noms_voisins(self):
+        self.assertEqual(oui("Nigerii grozi susza", "pl"), {"NG"})
+        self.assertEqual(oui("Guinea-Bissau votes on Sunday", "en"), {"GW"})
+        self.assertEqual(oui("Papua New Guinea opens new port", "en"), {"PG"})
+        self.assertEqual(oui("Dominican Republic raises minimum wage", "en"), {"DO"})
+
+    def test_mot_partage_dans_toutes_les_ecritures(self):
+        for t, l in (("الكونغو يوقف تصدير الكوبالت", "ar"), ("コンゴ、輸出停止", "ja"), ("刚果暂停钴出口", "zh"), ("Конго приостановило экспорт", "ru")):
+            with self.subTest(t):
+                self.assertFalse(oui(t, l) & {"CD", "CG"})
+
+    def test_ecritures_sans_espace(self):
+        self.assertIn("FR", oui("法国政府公布新预算", "zh"))
+        self.assertIn("KR", oui("韓国の国会、予算案を可決", "ja"))
+
+    def test_katakana_mot_entier(self):
+        self.assertNotIn("ML", oui("マリンスポーツが人気", "ja"))
+        self.assertIn("ML", oui("マリで新政権発足", "ja"))
+
+    def test_deux_signes_ne_suffisent_pas(self):
+        self.assertNotIn("UY", oui("中央銀行が利上げを決定", "ja"))
+
+    def test_deux_signes_pesent_moitie(self):
+        poids = {a.pays: a.poids for a in JUGE.juger("珀斯举行会议", "", "zh")}
+        self.assertLess(poids["AU"], juge1.SEUIL)
+        self.assertIn("AU", oui("澳大利亚珀斯举行会议", "zh"))
+
+    def test_petits_mots_colles(self):
+        self.assertIn("FR", oui("وفرنسا توقع اتفاقا جديدا", "ar"))
+        self.assertIn("FR", oui("프랑스가 새 예산안을 발표했다", "ko"))
+
+    def test_ecritures_indiennes(self):
+        self.assertEqual(oui("चुनाव में देरी", "hi"), set())
+        self.assertIn("CN", oui("चीन ने नया बजट पेश किया", "hi"))
+        self.assertIn("FR", oui("ফ্রান্সের নতুন বাজেট", "bn"))
+
+    def test_terminaisons_du_sud_de_l_asie(self):
+        """« En Iran », « du Japon », « la Chine a » : chaque langue colle ses terminaisons au nom."""
+        for t, l, p in (("ஈரானில் புதிய பாலம் திறப்பு", "ta", "IR"), ("ජපානයේ නව පාලමක්", "si", "JP"), ("पाकिस्तानच्या संसदेत नवा कायदा", "mr", "PK"), ("अमेरिकेत नवा कायदा", "mr", "US"),
+                        ("પાકિસ્તાનમાં નવો કાયદો", "gu", "PK"), ("પાકિસ્તાને નવો કાયદો કર્યો", "gu", "PK"), ("चीनले नयाँ पुल खोल्यो", "ne", "CN"), ("ഇറാനിൽ പുതിയ പാലം", "ml", "IR"), ("ಚೀನಾದಲ್ಲಿ ಹೊಸ ಸೇತುವೆ", "kn", "CN")):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+
+    def test_noms_courts_dans_toutes_les_langues(self):
+        """Wikidata donne « République populaire de Chine » ou « pays Ukraine » : la presse écrit le nom court."""
+        for t, l, p in (("China's birth rate falls again", "en", "CN"), ("中国公布新预算", "zh", "CN"), ("韩国公布新预算", "zh", "KR"), ("中国、新予算を発表", "ja", "CN"), ("ยูเครนเปิดสะพานใหม่", "th", "UA"),
+                        ("ယူကရိန်း တံတားသစ်ဖွင့်", "my", "UA"), ("Kanalinsel Jersey meldet Sturmschäden", "de", "JE"), ("ЮАР открыла новый мост", "ru", "ZA"), ("BVI premier opens new bridge", "en", "VG")):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+                self.assertEqual({p}, {a.pays for a in JUGE.juger(t, "", l) if a.oui})
+
+    def test_tous_les_mots_d_un_nom_se_declinent(self):
+        for t, l, p in (("Парламент Южного Судана принял бюджет", "ru", "SS"), ("Экономика Экваториальной Гвинеи растёт", "ru", "GQ"), ("Prezydent Korei Południowej jedzie do Tokio", "pl", "KR"),
+                        ("Rząd Irlandii Północnej ogłosił budżet", "pl", "GB"), ("Vláda Nového Zélandu schválila zákon", "cs", "NZ"), ("Uuden-Seelannin hallitus erosi", "fi", "NZ")):
+            with self.subTest(t):
+                self.assertIn(p, sans_doute(t, l))
+        # « Gouvernement d'Irlande » s'arrêterait au milieu d'un nom plus long.
+        self.assertNotIn("IE", oui("Rząd Irlandii Północnej ogłosił budżet", "pl"))
+
+    def test_toute_la_terminaison_peut_tomber(self):
+        self.assertIn("SD", oui("Lietuva ir Sudano vyriausybė tarėsi", "lt"))
+        self.assertIn("LB", sans_doute("Η κυβέρνηση του Λιβάνου παραιτήθηκε", "el"))
+
+    def test_un_sigle_au_genitif(self):
+        self.assertIn("US", sans_doute("USAs president besøker Oslo", "no"))
+        self.assertNotIn("VI", oui("V.I. statue moved to the park", "en"))
+
+    def test_un_mot_plus_long_avale_le_nom(self):
+        """« 发展中国家 » (pays en développement) contient « 中国 » (Chine)."""
+        for t, l, p in (("发展中国家呼吁减债", "zh", "CN"), ("中国地方で大雨", "ja", "CN"), ("内蒙古新增铁路", "zh", "MN")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        self.assertIn("MN", sans_doute("蒙古国通过新预算", "zh"))
+
+    def test_une_forme_jamais_vue_ne_suffit_pas_seule(self):
+        """« Sudano » est juste, mais nous ne l'avons jamais vu à côté d'un autre indice : il en faut un second."""
+        self.assertNotIn("SD", sans_doute("Lietuva ir Sudano vyriausybė tarėsi", "lt"))
+        self.assertIn("CN", sans_doute("Kiinan hallitus hyväksyi budjetin", "fi"))
+
+    def test_un_nom_court_sans_espaces_n_est_jamais_sur(self):
+        """En thaï, rien ne sépare les mots : un nom de quatre signes se trouve aussi au milieu d'un autre."""
+        self.assertIn("LA", oui("ลาวเปิดสะพานใหม่", "th"))
+        self.assertNotIn("LA", sans_doute("ลาวเปิดสะพานใหม่", "th"))
+        for t, p in (("หนังสนุกเข้าฉายวันนี้", "GL"), ("ติดตั้งแผงโซลาร์บนหลังคา", "KR")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, "th"))
+
+    def test_norvegien(self):
+        self.assertIn("FR", oui("Frankrike vedtar nytt budsjett", "no"))
+
+    def test_chypre(self):
+        self.assertIn("CY", oui("Cypriot parliament passes budget", "en"))
+
+    def test_sigles_en_capitales_seulement(self):
+        self.assertIn("US", oui("US Senate passes budget", "en"))
+        self.assertNotIn("US", oui("Join us for the holidays", "en"))
+        self.assertNotIn("IT", oui("Ý kiến chuyên gia về giá vàng", "vi"))
+        self.assertNotIn("US", oui("AS Roma menang atas tamu", "id"))
+
+
+class Prudence(unittest.TestCase):
+    def test_mots_ordinaires(self):
+        for t, l, p in (("Man jailed for ten years", "en", "CI"), ("Sale of old school approved by council", "en", "MA"), ("Van crashes into shop window", "en", "TR"), ("South wind expected this weekend", "en", "CM"),
+                        ("القطاع المالي يسجل نموا", "ar", "ML")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+
+    def test_mots_trompeurs(self):
+        """Des mots de tous les jours que d'autres langues lisent comme un pays, un habitant ou une capitale."""
+        for t, l, p in (("Slik kan du finne billig strøm", "no", "FI"), ("Det finns hopp för skolan", "sv", "FI"), ("Beteg lett a tanár", "hu", "LV"), ("Levelet írt a tanár", "hu", "IE"), ("Hladina řek stoupá", "cs", "GR"),
+                        ("Man aangehouden na inbraak", "nl", "IM"), ("Male suspect arrested after chase", "en", "MV"), ("Lima orang terluka di pasar", "id", "PE"), ("Viện nghiên cứu mở cửa", "vi", "AT"), ("Mỹ phẩm giả bị thu giữ", "vi", "US"),
+                        ("Pháp luật mới về giao thông", "vi", "FR"), ("Ama ganha prémio de poesia", "pt", "JO"), ("Festa de São João enche a praça", "pt", "AG"), ("Vitória do time da casa", "pt", "SC"), ("مهرجان عربي للشعر", "ar", "QA"), ("चेक बाउंस मामले में फैसला", "hi", "CZ"),
+                        ("Ο καιρός αλλάζει το βράδυ", "el", "EG"), ("بازار مالی کشور آرام شد", "fa", "ML"), ("Republika Srpska usvojila budžet", "sr", "RS")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        self.assertIn("BA", oui("Republika Srpska usvojila budžet", "sr"))
+
+    def test_un_nom_plausible_mais_trompeur_reste_fragile(self):
+        for t, l, p in (("Sofía gana el concurso", "es", "BG"), ("Vienne rénove son théâtre", "fr", "AT"), ("Granada estrena tranvía", "es", "GD"), ("Iren eröffnet neue Schule", "de", "IE"),
+                        ("Mumbai opens new bridge", "en", "IN"), ("เปรูเปิดสะพานใหม่", "th", "PE")):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+                self.assertNotIn(p, sans_doute(t, l))
+
+    def test_le_mot_ecrit_compte_autant_que_le_nom(self):
+        """« Peste » (roumain : plus de) ressemble à une forme de « Pesta », ancien nom de Budapest."""
+        for t, l, p in (("Peste 40 de școli se închid", "ro", "HU"), ("George câștigă premiul", "ro", "GE"), ("Hatte er recht?", "de", "AE"), ("Λουκέτο στην οδό Σοφίας", "el", "BG")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        for t, l, p in (("Economia Georgiei crește din nou", "ro", "GE"), ("Turgi hinnad tõusevad", "et", "TR"), ("เช็กราคาน้ำมันวันนี้", "th", "CZ"), ("Uma nova ponte abre em Salvador", "pt", "SV")):
+            with self.subTest(t):
+                self.assertNotIn(p, sans_doute(t, l))
+
+    def test_une_banque_de_six_pays_n_est_pas_d_un_seul(self):
+        self.assertNotIn("CF", oui("Bank of Central African States raises rates", "en"))
+
+    def test_un_piege_ne_mord_pas_un_bout_de_mot(self):
+        """« na » est un piège de la Namibie, mais « Namíbia » n'est pas « na »."""
+        self.assertIn("NA", oui("Namíbia abre novo porto na costa", "pt"))
+        self.assertIn("UA", oui("Ukraine and UK agree new London pact", "en"))
+
+    def test_un_mot_vague_n_efface_pas_un_pays(self):
+        self.assertIn("IR", oui("Irán responde a la Unión Europea", "es"))
+        self.assertIn("TD", oui("Chad president said the border will reopen", "en"))
+
+    def test_une_institution_dit_son_pays(self):
+        """« Corte dei Conti » existe dans plusieurs pays ; « Banca di Corea » n'en a qu'un."""
+        self.assertNotIn("FR", oui("La Corte dei Conti boccia il ponte", "it"))
+        self.assertNotIn("KR", oui("Milli Məclis yeni qanunu qəbul etdi", "az"))
+        self.assertIn("KR", oui("La Banca di Corea alza i tassi", "it"))
+        self.assertNotIn("CH", oui("Die Bundesversammlung wählt den Präsidenten", "de"))
+        self.assertNotIn("FR", oui("감사원, 예산 감사 착수", "ko"))
+        self.assertNotIn("FI", oui("国家評議会、新議長を選出", "ja"))
+        self.assertIn("DE", oui("Der Bundestag stimmt über das Gesetz ab", "de"))
+        self.assertIn("IL", oui("クネセト、予算案を可決", "ja"))
+        # Le Liechtenstein se sert de la banque suisse : le nom, partagé, ne doit pas cacher le mot « suisse ».
+        self.assertIn("CH", oui("La Banque nationale suisse relève ses taux", "fr"))
+
+    def test_les_etats_d_une_region_ne_sont_pas_les_etats_unis(self):
+        for t, l in (("Les États de la région se réunissent", "fr"), ("Los Estados de la región se reúnen", "es"), ("Die Staaten der Region beraten", "de"), ("Штаты сотрудников сократили", "ru")):
+            with self.subTest(t):
+                self.assertNotIn("US", oui(t, l))
+        self.assertIn("US", oui("Les États-Unis ouvrent un pont", "fr"))
+        self.assertNotIn("CF", oui("Bank of Central African States raises key rate", "en"))
+
+    def test_le_mot_pays_devant_le_nom(self):
+        """La source écrit « pays Bulgarie » en thaï, la presse seulement « Bulgarie »."""
+        self.assertIn("BG", oui("บัลกาเรียเปิดสะพานใหม่", "th"))
+
+    def test_le_norvegien_a_deux_codes(self):
+        self.assertIn("SE", oui("Ny bro i Sverige", "nb"))
+
+    def test_une_ville_seule_n_est_jamais_sure(self):
+        for t, p in (("Hamilton council approves budget", "BM"), ("Mary Smith wins local poetry prize", "TM"), ("Trinidad port strike ends", "BO")):
+            with self.subTest(t):
+                self.assertNotIn(p, sans_doute(t, "en"))
+
+    def test_majuscule_exigee(self):
+        self.assertNotIn("ML", oui("Un mali de dix points pour le club", "fr"))
+        self.assertIn("ML", oui("MALI : LA JUNTE ANNONCE DES ELECTIONS", "fr"))
+
+    def test_titre_en_capitales(self):
+        self.assertIn("PK", oui("KARACHI PORT REOPENS AFTER STORM", "en"))
+        self.assertNotIn("US", oui("AJAX VS FEYENOORD OPNIEUW UITGESTELD", "nl"))
+        self.assertIn("US", oui("VS stemt over nieuwe begroting", "nl"))
+
+    def test_jerusalem_ne_tranche_pas(self):
+        for t, l in (("Jérusalem sous la neige pour la fête", "fr"), ("Heavy snow falls on Jerusalem", "en"), ("ثلوج كثيفة على القدس", "ar")):
+            with self.subTest(t):
+                self.assertFalse(oui(t, l) & {"IL", "PS"})
+
+    def test_piege_avec_trait_d_union(self):
+        self.assertNotIn("HT", oui("La basilique Saint-Marc de Venise ferme", "fr"))
+
+    def test_un_mot_qui_garde_l_emporte(self):
+        """« ecarte_si » et « garde_si » dans le même titre : le mot qui garde gagne, et le doute tombe."""
+        j = object.__new__(juge1.Juge)
+        j.vagues = set()
+        j.pieges = {"GE": [{"mot": "georgia", "langues": {"en"}, "sens": "l'État américain", "ecarte": ["atlanta"], "garde": ["batumi"], "toujours": False}]}
+        indice = [juge1.Indice("GE", "nom", "georgia", 0, 7, False)]
+        self.assertEqual(j._pieges_vus("GE", juge1.Texte("Georgia team flies from Batumi to Atlanta", ""), "en", indice), ([], set()))
+        self.assertEqual(j._pieges_vus("GE", juge1.Texte("Georgia team flies to Atlanta", ""), "en", indice), ([], {"georgia"}))
+        self.assertEqual(j._pieges_vus("GE", juge1.Texte("Georgia team flies home", ""), "en", indice), ([("georgia", "l'État américain")], set()))
+
+    def test_ecarte_et_garde(self):
+        self.assertNotIn("GE", oui("Georgia governor visits Atlanta school", "en"))
+        self.assertIn("GE", sans_doute("Georgia parliament meets in Tbilisi", "en"))
+
+    def test_le_resume_seul_ne_suffit_pas(self):
+        self.assertNotIn("PE", oui("Un accord commercial signé hier", "fr", "Le texte lie aussi le Pérou."))
+
+    def test_un_nom_de_pays_n_est_pas_partage_avec_une_region(self):
+        """Hong Kong est aussi une région de la Chine dans les listes : le nom garde tout son poids."""
+        self.assertEqual({a.pays: a.poids for a in JUGE.juger("Hong Kong opens new port", "", "en")}, {"HK": 1.0})
+
+    def test_le_nom_du_pays_passe_avant_la_region_voisine(self):
+        self.assertNotIn("BE", oui("Le Luxembourg vote son budget", "fr"))
+        self.assertIn("LU", oui("Le Luxembourg vote son budget", "fr"))
+
+
+if __name__ == "__main__":
+    unittest.main()

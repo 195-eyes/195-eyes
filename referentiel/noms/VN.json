@@ -1,0 +1,4737 @@
+{
+ "code": "VN",
+ "fiche": "Q881",
+ "nom": {
+  "af": [
+   "Viëtnam"
+  ],
+  "am": [
+   "ቬት ናም"
+  ],
+  "ar": [
+   "فيتنام"
+  ],
+  "ay": [
+   "Vietnam"
+  ],
+  "az": [
+   "Vyetnam"
+  ],
+  "be": [
+   "В’етнам"
+  ],
+  "bg": [
+   "Виетнам"
+  ],
+  "bn": [
+   "ভিয়েতনাম"
+  ],
+  "bo": [
+   "ཝི་ཏི་ནམ།"
+  ],
+  "bs": [
+   "Vijetnam"
+  ],
+  "ca": [
+   "Vietnam"
+  ],
+  "ckb": [
+   "ڤیێتنام"
+  ],
+  "cs": [
+   "Vietnam"
+  ],
+  "cy": [
+   "Fietnam"
+  ],
+  "da": [
+   "Vietnam"
+  ],
+  "de": [
+   "Vietnam"
+  ],
+  "dv": [
+   "ވިއެޓުނާމު"
+  ],
+  "dz": [
+   "ཝི་ཡཏ་ནམ་"
+  ],
+  "el": [
+   "Βιετνάμ"
+  ],
+  "en": [
+   "Vietnam"
+  ],
+  "eo": [
+   "Vjetnamio"
+  ],
+  "es": [
+   "Vietnam"
+  ],
+  "et": [
+   "Vietnam"
+  ],
+  "eu": [
+   "Vietnam"
+  ],
+  "fa": [
+   "ویتنام"
+  ],
+  "fi": [
+   "Vietnam"
+  ],
+  "fj": [
+   "Vietnam"
+  ],
+  "fo": [
+   "Vjetnam"
+  ],
+  "fr": [
+   "Vietnam"
+  ],
+  "ga": [
+   "Vítneam"
+  ],
+  "gl": [
+   "Vietnam"
+  ],
+  "gn": [
+   "Vienã"
+  ],
+  "gu": [
+   "વિએટનામ"
+  ],
+  "ha": [
+   "Vietnam"
+  ],
+  "he": [
+   "וייטנאם"
+  ],
+  "hi": [
+   "वियतनाम"
+  ],
+  "hr": [
+   "Vijetnam"
+  ],
+  "ht": [
+   "Vyetnam"
+  ],
+  "hu": [
+   "Vietnám"
+  ],
+  "hy": [
+   "Վիետնամ"
+  ],
+  "id": [
+   "Vietnam"
+  ],
+  "is": [
+   "Víetnam"
+  ],
+  "it": [
+   "Vietnam"
+  ],
+  "ja": [
+   "ベトナム"
+  ],
+  "ka": [
+   "ვიეტნამი"
+  ],
+  "kk": [
+   "Вьетнам"
+  ],
+  "kl": [
+   "Vietnam"
+  ],
+  "km": [
+   "វៀតណាម"
+  ],
+  "kn": [
+   "ವಿಯೆಟ್ನಾಮ್"
+  ],
+  "ko": [
+   "베트남"
+  ],
+  "ku": [
+   "Viyetnam"
+  ],
+  "ky": [
+   "Вьетнам"
+  ],
+  "lb": [
+   "Vietnam"
+  ],
+  "lo": [
+   "ປະເທດຫວຽດນາມ"
+  ],
+  "lt": [
+   "Vietnamas"
+  ],
+  "lv": [
+   "Vjetnama"
+  ],
+  "mg": [
+   "Vietnam"
+  ],
+  "mi": [
+   "Whitināmu"
+  ],
+  "mk": [
+   "Виетнам"
+  ],
+  "ml": [
+   "വിയറ്റ്നാം"
+  ],
+  "mn": [
+   "Вьетнам"
+  ],
+  "mr": [
+   "व्हियेतनाम"
+  ],
+  "ms": [
+   "Vietnam"
+  ],
+  "mt": [
+   "Vjetnam"
+  ],
+  "my": [
+   "ဗီယက်နမ်နိုင်ငံ"
+  ],
+  "nb": [
+   "Vietnam"
+  ],
+  "ne": [
+   "भियतनाम"
+  ],
+  "nl": [
+   "Vietnam"
+  ],
+  "om": [
+   "Veetinaam"
+  ],
+  "pa": [
+   "ਵੀਅਤਨਾਮ"
+  ],
+  "pl": [
+   "Wietnam"
+  ],
+  "ps": [
+   "ويتنام"
+  ],
+  "pt": [
+   "Vietname",
+   "Vietnã"
+  ],
+  "qu": [
+   "Witnam"
+  ],
+  "rn": [
+   "Vietnam"
+  ],
+  "ro": [
+   "Vietnam"
+  ],
+  "ru": [
+   "Вьетнам"
+  ],
+  "rw": [
+   "Viyetinamu"
+  ],
+  "sd": [
+   "ويٽنام"
+  ],
+  "si": [
+   "වියට්නාමය"
+  ],
+  "sk": [
+   "Vietnam"
+  ],
+  "sl": [
+   "Vietnam"
+  ],
+  "sm": [
+   "Viatename"
+  ],
+  "sn": [
+   "Vietnam"
+  ],
+  "so": [
+   "Fiyetnam"
+  ],
+  "sq": [
+   "Vietnami"
+  ],
+  "sr": [
+   "Вијетнам"
+  ],
+  "st": [
+   "Vietnam"
+  ],
+  "sv": [
+   "Vietnam"
+  ],
+  "sw": [
+   "Vietnam"
+  ],
+  "ta": [
+   "வியட்நாம்"
+  ],
+  "te": [
+   "వియత్నాం"
+  ],
+  "tg": [
+   "Ветнам"
+  ],
+  "th": [
+   "ประเทศเวียดนาม"
+  ],
+  "ti": [
+   "ቬትናም"
+  ],
+  "tk": [
+   "Wýetnam"
+  ],
+  "tl": [
+   "Vietnam"
+  ],
+  "tn": [
+   "Vietnam"
+  ],
+  "to": [
+   "Vietināmi"
+  ],
+  "tr": [
+   "Vietnam"
+  ],
+  "tt": [
+   "Вьетнам"
+  ],
+  "ug": [
+   "ۋيېتنام"
+  ],
+  "uk": [
+   "В'єтнам"
+  ],
+  "ur": [
+   "ویتنام"
+  ],
+  "uz": [
+   "Vyetnam"
+  ],
+  "vi": [
+   "Việt Nam"
+  ],
+  "xh": [
+   "Vietnam"
+  ],
+  "yo": [
+   "Fiẹtnám"
+  ],
+  "zh": [
+   "越南"
+  ],
+  "zu": [
+   "IViyetnami"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية فيتنام الاشتراكية"
+  ],
+  "az": [
+   "VSR",
+   "Vyetnam Sosialist Respublikası"
+  ],
+  "bg": [
+   "Социалистическа република Виетнам"
+  ],
+  "bo": [
+   "ཝི་ཏི་ནམ་སྤྱི་ཚོགས་རིང་ལུགས་སྤྱི་མཐུན་རྒྱལ་ཁབ།"
+  ],
+  "ca": [
+   "República Socialista del Vietnam"
+  ],
+  "ckb": [
+   "ڤێتنام"
+  ],
+  "cs": [
+   "VSR",
+   "Vietnamská socialistická republika"
+  ],
+  "de": [
+   "Sozialistische Republik Vietnam"
+  ],
+  "el": [
+   "Σοσιαλιστική Δημοκρατία του Βιετνάμ"
+  ],
+  "en": [
+   "SRV",
+   "Socialist Republic of Viet Nam",
+   "VIE",
+   "VNM"
+  ],
+  "eo": [
+   "Vjetnamujo"
+  ],
+  "es": [
+   "República Socialista de Vietnam"
+  ],
+  "et": [
+   "Vietnami Sotsialistlik Vabariik"
+  ],
+  "fi": [
+   "Vietnamin sosialistinen tasavalta"
+  ],
+  "fr": [
+   "Viet-Nam",
+   "Viêt Nam",
+   "Viêt-Nam",
+   "Viêtnam",
+   "la République socialiste du Vietnam"
+  ],
+  "ga": [
+   "Poblacht Sóisialach Vítneam"
+  ],
+  "gl": [
+   "República Socialista de Vietnam"
+  ],
+  "hu": [
+   "Vietnam",
+   "Vietnámi Szocialista Köztársaság"
+  ],
+  "id": [
+   "Republik Sosialis Vietnam"
+  ],
+  "ja": [
+   "ベトナム社会主義共和国",
+   "ヴェトナム",
+   "越南",
+   "越南社会主義共和国"
+  ],
+  "km": [
+   "ប្រទេសវៀតណាម",
+   "យួន",
+   "សាធារណរដ្ឋសង្គមនិយមវៀតណាម"
+  ],
+  "ko": [
+   "베트남 사회주의 공화국",
+   "월남",
+   "월남 사회주의 공화국",
+   "윁남",
+   "윁남사회주의공화국"
+  ],
+  "ky": [
+   "Bьeтнам"
+  ],
+  "lb": [
+   "Sozialistesch Republik Vietnam"
+  ],
+  "mi": [
+   "Whitināma",
+   "Witināma"
+  ],
+  "ms": [
+   "Republik Sosialis Vietnam"
+  ],
+  "mt": [
+   "Repubblika Soċjalista tal-Vjetnam"
+  ],
+  "nb": [
+   "Den sosialistiske republikk Vietnam"
+  ],
+  "nl": [
+   "Socialistische Republiek Vietnam",
+   "VNM"
+  ],
+  "pl": [
+   "Socjalistyczna Republika Wietnamu"
+  ],
+  "pt": [
+   "Republica Socialista do Vietname",
+   "República Socialista do Vietname",
+   "República Socialista do Vietnã",
+   "VIE",
+   "VNM",
+   "Vietnã",
+   "🇻🇳"
+  ],
+  "ro": [
+   "Republica Socialistă Vietnam",
+   "VIE",
+   "Viet-Nam",
+   "Viêt-Nam",
+   "Viêtnam"
+  ],
+  "ru": [
+   "Социалистическая Республика Вьетнам"
+  ],
+  "sk": [
+   "Vietnamská socialistická republika"
+  ],
+  "sl": [
+   "Socialistična republika Vietnam",
+   "VIE",
+   "🇻🇳"
+  ],
+  "sq": [
+   "Republika Socialiste e Vietnamit"
+  ],
+  "sv": [
+   "Socialistiska republiken Vietnam"
+  ],
+  "sw": [
+   "SRV",
+   "VNM"
+  ],
+  "th": [
+   "VIE",
+   "ญวน",
+   "สาธารณรัฐสังคมนิยมเวียดนาม",
+   "เวียด",
+   "เวียดนาม",
+   "เหวียดนาม",
+   "เหวียตนาม"
+  ],
+  "tk": [
+   "Wýetnam Sosialistik Respublikasy"
+  ],
+  "tl": [
+   "Viyëtnam"
+  ],
+  "tr": [
+   "Vietnam Sosyalist Cumhuriyeti"
+  ],
+  "uk": [
+   "Соціалістична Республіка В'єтнам"
+  ],
+  "uz": [
+   "Vyetnam Sotsialistik Respublikasi"
+  ],
+  "vi": [
+   "CHXHCN Việt Nam",
+   "CHXHCNVN"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "فيتنامي",
+   "فيتنامية",
+   "فيتناميون"
+  ],
+  "bn": [
+   "ভিয়েতনামি"
+  ],
+  "ca": [
+   "vietnamita",
+   "vietnamites"
+  ],
+  "de": [
+   "Vietnamese",
+   "Vietnamesin"
+  ],
+  "en": [
+   "Vietnamese"
+  ],
+  "eo": [
+   "vjetnamo"
+  ],
+  "fa": [
+   "ویتنامی"
+  ],
+  "fr": [
+   "Vietnamien",
+   "Vietnamienne"
+  ],
+  "ga": [
+   "Vítneamach"
+  ],
+  "he": [
+   "וייטנאמי",
+   "וייטנאמית"
+  ],
+  "hu": [
+   "vietnámi"
+  ],
+  "it": [
+   "vietnamita",
+   "vietnamiti"
+  ],
+  "pt": [
+   "vietnamense",
+   "vietnamiano",
+   "vietnamita",
+   "vietnamês"
+  ],
+  "ro": [
+   "vietnamez",
+   "vietnamezi",
+   "vietnameză"
+  ],
+  "ru": [
+   "вьетнамец",
+   "вьетнамка",
+   "вьетнамцы"
+  ],
+  "sl": [
+   "Vietnamec",
+   "Vietnamka"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Hanoi"
+  ],
+  "am": [
+   "ሀኖይ"
+  ],
+  "ar": [
+   "هانوي"
+  ],
+  "az": [
+   "Hanoy"
+  ],
+  "be": [
+   "Ханой"
+  ],
+  "bg": [
+   "Ханой"
+  ],
+  "bn": [
+   "হ্যানয়"
+  ],
+  "bo": [
+   "ཧེ་ནོ།"
+  ],
+  "bs": [
+   "Hanoi"
+  ],
+  "ca": [
+   "Hanoi"
+  ],
+  "ckb": [
+   "ھانۆی"
+  ],
+  "cs": [
+   "Hanoj"
+  ],
+  "cy": [
+   "Hanoi"
+  ],
+  "da": [
+   "Hanoi"
+  ],
+  "de": [
+   "Hanoi"
+  ],
+  "el": [
+   "Ανόι"
+  ],
+  "en": [
+   "Hanoi"
+  ],
+  "eo": [
+   "Hanojo"
+  ],
+  "es": [
+   "Hanói"
+  ],
+  "et": [
+   "Hanoi"
+  ],
+  "eu": [
+   "Hanoi"
+  ],
+  "fa": [
+   "هانوی"
+  ],
+  "fi": [
+   "Hanoi"
+  ],
+  "fj": [
+   "Hanoi"
+  ],
+  "fr": [
+   "Hanoï"
+  ],
+  "ga": [
+   "Hanáí"
+  ],
+  "gl": [
+   "Hanoi"
+  ],
+  "gu": [
+   "હનોઈ"
+  ],
+  "ha": [
+   "Hanoi"
+  ],
+  "he": [
+   "האנוי"
+  ],
+  "hi": [
+   "हनोई"
+  ],
+  "hr": [
+   "Hanoi"
+  ],
+  "ht": [
+   "Anòy"
+  ],
+  "hu": [
+   "Hanoi"
+  ],
+  "hy": [
+   "Հանոյ"
+  ],
+  "id": [
+   "Hanoi"
+  ],
+  "is": [
+   "Hanoí"
+  ],
+  "it": [
+   "Hanoi"
+  ],
+  "ja": [
+   "ハノイ"
+  ],
+  "ka": [
+   "ჰანოი"
+  ],
+  "kk": [
+   "Ханой"
+  ],
+  "kl": [
+   "Hanoi"
+  ],
+  "km": [
+   "ហាណូយ"
+  ],
+  "kn": [
+   "ಹಾನೊಯ್"
+  ],
+  "ko": [
+   "하노이"
+  ],
+  "ku": [
+   "Hanoi"
+  ],
+  "ky": [
+   "Ханой"
+  ],
+  "lb": [
+   "Hanoi"
+  ],
+  "lo": [
+   "ຮ່າໂນ້ຍ"
+  ],
+  "lt": [
+   "Hanojus"
+  ],
+  "lv": [
+   "Hanoja"
+  ],
+  "mg": [
+   "Hanoi"
+  ],
+  "mi": [
+   "Hanoi"
+  ],
+  "mk": [
+   "Ханој"
+  ],
+  "ml": [
+   "ഹാനോയ്"
+  ],
+  "mn": [
+   "Ханой"
+  ],
+  "mr": [
+   "हनोई"
+  ],
+  "ms": [
+   "Hanoi"
+  ],
+  "mt": [
+   "Hanoi"
+  ],
+  "my": [
+   "ဟနွိုင်းမြို့"
+  ],
+  "nb": [
+   "Hanoi"
+  ],
+  "ne": [
+   "हनोइ"
+  ],
+  "nl": [
+   "Hanoi"
+  ],
+  "pa": [
+   "ਹਨੋਈ"
+  ],
+  "pl": [
+   "Hanoi"
+  ],
+  "ps": [
+   "هانوی"
+  ],
+  "pt": [
+   "Hanói"
+  ],
+  "qu": [
+   "Ha Nui"
+  ],
+  "ro": [
+   "Hanoi"
+  ],
+  "ru": [
+   "Ханой"
+  ],
+  "sd": [
+   "هنوئي"
+  ],
+  "si": [
+   "හැනෝයි"
+  ],
+  "sk": [
+   "Hanoj"
+  ],
+  "sl": [
+   "Hanoj"
+  ],
+  "sn": [
+   "Hanoi"
+  ],
+  "sq": [
+   "Hanoi"
+  ],
+  "sr": [
+   "Ханој"
+  ],
+  "sv": [
+   "Hanoi"
+  ],
+  "sw": [
+   "Hanoi"
+  ],
+  "ta": [
+   "ஹனோய்"
+  ],
+  "te": [
+   "హనోయ్"
+  ],
+  "tg": [
+   "Ханой"
+  ],
+  "th": [
+   "ฮานอย"
+  ],
+  "tk": [
+   "Hanoýi"
+  ],
+  "tl": [
+   "Hanoi"
+  ],
+  "to": [
+   "Hanoi"
+  ],
+  "tr": [
+   "Hanoi"
+  ],
+  "tt": [
+   "Hanoy"
+  ],
+  "ug": [
+   "خانوي"
+  ],
+  "uk": [
+   "Ханой"
+  ],
+  "ur": [
+   "ہنوئی"
+  ],
+  "uz": [
+   "Xanoy"
+  ],
+  "vi": [
+   "Hà Nội"
+  ],
+  "yo": [
+   "Hanoi"
+  ],
+  "zh": [
+   "河內",
+   "河内"
+  ],
+  "zu": [
+   "i-Hanoi"
+  ]
+ },
+ "region": {
+  "af": [
+   "Can Tho",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh-stad",
+   "Huế",
+   "Ninh Bình"
+  ],
+  "am": [
+   "ሀኖይ",
+   "ሆ ቺ ሚን ከተማ",
+   "ዳ ናንግ"
+  ],
+  "ar": [
+   "دا نانغ",
+   "كن تاه",
+   "محافظة أن زانغ",
+   "محافظة باك ننه",
+   "محافظة تان هوا",
+   "محافظة تاي ننه",
+   "محافظة تهاي غوين",
+   "محافظة توين كوانغ",
+   "محافظة داك لاك",
+   "محافظة دون تاب",
+   "محافظة دونغ ناي",
+   "محافظة دين بين",
+   "محافظة زا لاي",
+   "محافظة سون لا",
+   "محافظة فو تاه",
+   "محافظة فين لونغ",
+   "محافظة كا ماو",
+   "محافظة كان هوا",
+   "محافظة كاو بانغ",
+   "محافظة كوانغ تشي",
+   "محافظة كوانغ ناي",
+   "محافظة كوانغ ننه",
+   "محافظة لا تشاو",
+   "محافظة لام دونغ",
+   "محافظة لانغ سون",
+   "محافظة لاو كاي",
+   "محافظة ننه بنه",
+   "محافظة ني أن",
+   "محافظة ها تنه",
+   "محافظة هونغ اين",
+   "مدينة هو تشي منه",
+   "هانوي",
+   "هايفونغ",
+   "هويه"
+  ],
+  "ay": [
+   "Ho Chi Min marka"
+  ],
+  "az": [
+   "Dananq",
+   "Hanoy",
+   "Hayfon",
+   "Hoşimin",
+   "Hyue",
+   "Kantxo",
+   "Ninbin",
+   "Quanqçi",
+   "Vinlonq"
+  ],
+  "be": [
+   "Віньлонг",
+   "Дананг",
+   "Донгнай",
+   "Камау",
+   "Кантхо",
+   "Куангнгай",
+   "Куангчы",
+   "Нгеан",
+   "Хайфон",
+   "Ханой",
+   "Хашымін",
+   "Хюэ"
+  ],
+  "bg": [
+   "Ан Жианг",
+   "Бак Нин",
+   "Вин Лонг",
+   "Дак Лак",
+   "Дананг",
+   "Диен Биен",
+   "Донг Най",
+   "Донг Тхап",
+   "Жиа Лай",
+   "Ка Мау",
+   "Кан Тхо",
+   "Као Банг",
+   "Куанг Нгай",
+   "Куанг Нин",
+   "Куанг Чи",
+   "Кхан Хоа",
+   "Лай Тяу",
+   "Лам Донг",
+   "Ланг Сон",
+   "Лао Кай",
+   "Нге Ан",
+   "Нин Бин",
+   "Сон Ла",
+   "Тай Нгуен",
+   "Тай Нин",
+   "Туйен Куанг",
+   "Тхан Хоа",
+   "Фу Тхо",
+   "Ха Тин",
+   "Хайфонг",
+   "Ханой",
+   "Хошимин",
+   "Хунг Йен",
+   "Хюе"
+  ],
+  "bn": [
+   "আন জাং",
+   "কাও ব্যাং",
+   "কান থো",
+   "কুয়াং গাই",
+   "কুয়াং ত্রি",
+   "কুয়াং নিন",
+   "ক্যা মাউ",
+   "খান হোয়া",
+   "জিয়া লিয়া",
+   "ডাক লাক",
+   "ডানাং",
+   "তায় নিহ্ন",
+   "তুয়েন কুয়াং",
+   "তৈইয়ূআন",
+   "থাহ্ন হোয়া",
+   "দিয়েন বিয়েন",
+   "দোং থাপ প্রদেশ",
+   "নিহ্ন বিহ্ন",
+   "নেহেয়ান",
+   "ফু থ",
+   "ব্যাক নিহ্ন",
+   "ভিন লং",
+   "লাই চাউ প্রদেশ",
+   "লাও কায়",
+   "লাম ডং",
+   "ল্যাং সন",
+   "সন লা",
+   "হা তিহ্ন",
+   "হাইফোং",
+   "হু",
+   "হো চি মিন সিটি",
+   "হ্যানয়"
+  ],
+  "bo": [
+   "ཧེ་ནོ།",
+   "ཧོ་ཀྲི་མིན་གྲོང་ཁྱེར།"
+  ],
+  "bs": [
+   "Hanoi",
+   "Ho Ši Min Grad"
+  ],
+  "ca": [
+   "An Giang",
+   "Bac Ninh",
+   "Cao Bang",
+   "Ciutat Ho Chi Minh",
+   "Cần Thơ",
+   "Dac Lak",
+   "Gia Lai",
+   "Hai Phong",
+   "Hanoi",
+   "Huế",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lam Dong",
+   "Lang Son",
+   "Nghệ An",
+   "Ninh Binh",
+   "Phú Thọ",
+   "Provincia de Hà Tĩnh",
+   "Província de Cà Mau",
+   "Província de Hưng Yên",
+   "Quang Ninh",
+   "Quảng Ngãi",
+   "Quảng Trị",
+   "Son La",
+   "Tay-Ninh",
+   "Thanh Hoa",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "ckb": [
+   "دا نانگ",
+   "ھانۆی"
+  ],
+  "cs": [
+   "An Giang",
+   "Bac Ninh",
+   "Can Tho",
+   "Cao Bang",
+   "Cà Mau",
+   "Dak Lak",
+   "Danang",
+   "Dien Bien",
+   "Dong Nai",
+   "Dong Thap",
+   "Gia Lai",
+   "Ha Tinh",
+   "Haiphong",
+   "Hanoj",
+   "Ho Či Minovo Město",
+   "Hue",
+   "Hung Yen",
+   "Khanh Hoa",
+   "Lai Chau",
+   "Lam Dong",
+   "Lang Son",
+   "Lao Cai",
+   "Nghệ An",
+   "Ninh Binh",
+   "Phu Tho",
+   "Quang Ninh",
+   "Quang Tri",
+   "Quảng Ngãi",
+   "Son La",
+   "Tay Ninh",
+   "Thai Nguyen",
+   "Thanh Hoa",
+   "Tuyên Quang",
+   "Vinh Long"
+  ],
+  "cy": [
+   "Cà Mau",
+   "Dinas Ho Chi Minh",
+   "Hai Phong",
+   "Hanoi",
+   "Huế",
+   "Lai Châu"
+  ],
+  "da": [
+   "An Giang",
+   "Bắc Ninh",
+   "Can Tho",
+   "Cao Bằng",
+   "Cà Mau",
+   "Gia Lai",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh-byen",
+   "Huế",
+   "Hà Tĩnh",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đắk Lắk",
+   "Đồng Tháp"
+  ],
+  "de": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Hanoi",
+   "Ho-Chi-Minh-Stadt",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Hải Phòng",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "dz": [
+   "ཀེན་དོ། ཝེཊ་ནམ། Can Tho, Vietnam"
+  ],
+  "el": [
+   "Αν Γκιάνγκ",
+   "Ανόι",
+   "Βινχ Λονγκ",
+   "Γκία Λέι",
+   "Θανχ Χόα",
+   "Κάο Μπάνγκ",
+   "Κα Μάου",
+   "Καν Θο",
+   "Κανχ Χόα",
+   "Κουάνγκ Νγκάι",
+   "Κουάνγκ Νινχ",
+   "Κουάνγκ Τρι",
+   "Λάι Τσάου",
+   "Λάο Κάι",
+   "Λαμ Ντόνγκ",
+   "Λανγκ Σον",
+   "Μπακ Νινχ",
+   "Νγκχε Αν",
+   "Νινχ Μπινχ",
+   "Ντα Νανγκ",
+   "Ντακ Λακ",
+   "Ντιέν Μπιέν",
+   "Ντονγκ Θαπ",
+   "Σον Λα",
+   "Τάι Νγκουγιέν",
+   "Τάι Νινχ",
+   "Τουγιέν Κουάνγκ",
+   "Φου Θο",
+   "Χάι Φονγκ",
+   "Χα Τινχ",
+   "Χο Τσι Μινχ",
+   "Χουέ"
+  ],
+  "en": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cà Mau",
+   "Cần Thơ",
+   "Da Nang",
+   "Gia Lai",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh City",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "eo": [
+   "Bắc Ninh",
+   "Can Tho",
+   "Cao Bằng",
+   "Danango",
+   "Hajfongo",
+   "Hanojo",
+   "Ho-Ĉi-Min-urbo",
+   "Huế",
+   "Hưng Yên",
+   "Provinco Đồng Nai"
+  ],
+  "es": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Ciudad Ho Chi Minh",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Hanói",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Hải Phòng",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lao Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Binh",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "et": [
+   "An Giang",
+   "Cà Mau provints",
+   "Cần Thơ",
+   "Gia Lai provints",
+   "Hanoi",
+   "Huế",
+   "Hải Phòng",
+   "Hồ Chí Minh",
+   "Quảng Ngãi provints",
+   "Quảng Ninhi provints",
+   "Đà Nẵng",
+   "Đồng Nai"
+  ],
+  "eu": [
+   "Can Tho",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh Hiria",
+   "Hue"
+  ],
+  "fa": [
+   "استان ان گینگ",
+   "استان باک نین",
+   "استان تان هوا",
+   "استان تای نگوین",
+   "استان تای نینها",
+   "استان توین کوانگ",
+   "استان خانح هوآ",
+   "استان داک لاک",
+   "استان دونگ تاپ",
+   "استان دین‌بین",
+   "استان سون لا",
+   "استان فو تو",
+   "استان لائو کای",
+   "استان لام دونگ",
+   "استان لانگ سون",
+   "استان لای چو",
+   "استان نه آن",
+   "استان نین بین",
+   "استان ها تین",
+   "استان هونگ ین",
+   "استان وین لونگ",
+   "استان کائو بانگ",
+   "استان کوانگ تری",
+   "استان کوانگ نگای",
+   "استان کوانگ نین",
+   "استان گیا لای",
+   "ایالت کا مائو",
+   "دانانگ",
+   "شهر دونگ نای",
+   "هانوی",
+   "هایفونگ",
+   "هوئه",
+   "هوشی‌مین",
+   "کان تو"
+  ],
+  "fi": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Hanoi",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Hải Phòng",
+   "Hồ Chí Minhin kaupunki",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "fj": [
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Huế"
+  ],
+  "fo": [
+   "Ho Chi Minh City",
+   "Huế",
+   "Đắk Lắk"
+  ],
+  "fr": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Hanoï",
+   "Haïphong",
+   "Huế",
+   "Hà Tĩnh",
+   "Hô Chi Minh-Ville",
+   "Hưng Yên",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "ga": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cathair Ho Chi Minh",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Haiphong",
+   "Hanáí",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "gl": [
+   "An Giang",
+   "Can Tho",
+   "Cidade Ho Chi Minh",
+   "Hanoi",
+   "Huế",
+   "Quảng Ngãi",
+   "Thanh Hoa",
+   "Đà Nẵng"
+  ],
+  "gn": [
+   "Táva Ho Chi Minh"
+  ],
+  "gu": [
+   "અન જિઆંગ",
+   "એન્ઘે એન",
+   "કા માઉ",
+   "કાઓ બાંન્ગ",
+   "કાન થો",
+   "કુઆંગ નગાઈ",
+   "ક્યાંગ ટ્રી",
+   "ક્વાંગ નિંહ",
+   "ખાંહ હોઆ",
+   "જીઆ લાઈ",
+   "ડાક લાક",
+   "ડીએન બીએન",
+   "ડોંગ થાપ પ્રાંત",
+   "તાય નિન્હ",
+   "તુએન ક્વાંગ",
+   "થાઈ એનગ્યુએન",
+   "થાન હોયા",
+   "દાનાંગ",
+   "નિન્હ બિંહ",
+   "ફુ થા",
+   "બેક નિંહ",
+   "લાંગ સોન",
+   "લાઇ ચુ",
+   "લાઓ કાઈ",
+   "લેમ ડોંગ",
+   "વિંહ લોંગ",
+   "સોન લા",
+   "હનોઈ",
+   "હા તિન્હ",
+   "હુએ",
+   "હૈફંગ",
+   "હો ચી મિન સિટી"
+  ],
+  "ha": [
+   "Birnin Ho Chi Minh",
+   "Can Tho",
+   "Haiphong",
+   "Hanoi"
+  ],
+  "he": [
+   "אנג יאנג",
+   "באק נינג",
+   "דאונגם טהאפ",
+   "דאקלאק",
+   "דג'ונג נאי",
+   "דננג",
+   "הא טינג",
+   "האנוי",
+   "הו צ'י מין סיטי",
+   "הואה",
+   "הונגם יין",
+   "היפונג",
+   "חאן הואה",
+   "טאי נין",
+   "טהאי נגויאן",
+   "טהאינג הואה",
+   "יה לאי",
+   "לאו קאי",
+   "לאי צ'או",
+   "לאנג סן",
+   "לם דאונגם",
+   "נגה אן",
+   "סן לה",
+   "פו טהו",
+   "קאו באנג",
+   "קאן טהו",
+   "קה מאו",
+   "קואנג נגאי",
+   "קואנג נינג",
+   "קואנג צ'י"
+  ],
+  "hi": [
+   "आन ज़ांग",
+   "का माउ",
+   "काओ बंग",
+   "कान थौ",
+   "क्वांग गाई",
+   "क्वांग ची",
+   "क्वांग निन",
+   "ख़ाइन होआ",
+   "गे आन",
+   "ज़ा लाई प्रांत",
+   "तय निन",
+   "त्वियन क्वांग",
+   "थाई गुयेन",
+   "थान होआ",
+   "दा नांग",
+   "दाक लाक",
+   "दियन बियन",
+   "दोंग थाप",
+   "दोंग नाई",
+   "निन बिन",
+   "फ़ू थो",
+   "बक निन",
+   "लम दोंग",
+   "लांग सोन",
+   "लाई चउ प्रांत",
+   "लाओ काई",
+   "विन लोंग",
+   "सोन ला",
+   "हनोई",
+   "हा तिन",
+   "हाई फ़ोंग",
+   "हुंग यन",
+   "हो ची मिन नगर",
+   "ह्वे"
+  ],
+  "hr": [
+   "Hanoi",
+   "Ho Ši Min",
+   "Huế",
+   "Đà Nẵng"
+  ],
+  "ht": [
+   "Anòy",
+   "Hô-Chi-Minh-Vil"
+  ],
+  "hu": [
+   "Cần Thơ",
+   "Hanoi",
+   "Ho Si Minh-város",
+   "Huế",
+   "Hải Phòng",
+   "Đà Nẵng"
+  ],
+  "hy": [
+   "Դանանգ",
+   "Թայինգուեն",
+   "Թհան Հոա",
+   "Կուանգնգայ",
+   "Հայֆոն",
+   "Հանոյ",
+   "Հոշիմին",
+   "Նգեան",
+   "Քանթհո"
+  ],
+  "id": [
+   "Cần Thơ",
+   "Hanoi",
+   "Hue",
+   "Hải Phòng",
+   "Kota Dong Nai",
+   "Kota Hồ Chí Minh",
+   "Provinsi An Giang",
+   "Provinsi Bac Ninh",
+   "Provinsi Ca Mau",
+   "Provinsi Cao Bang",
+   "Provinsi Dak Lak",
+   "Provinsi Dien Bien",
+   "Provinsi Gia Lai",
+   "Provinsi Ha Tinh",
+   "Provinsi Hung Yen",
+   "Provinsi Khanh Hoa",
+   "Provinsi Lai Chau",
+   "Provinsi Lam Dong",
+   "Provinsi Lang Son",
+   "Provinsi Lao Cai",
+   "Provinsi Nghệ An",
+   "Provinsi Ninh Bình",
+   "Provinsi Phu Tho",
+   "Provinsi Quang Ngai",
+   "Provinsi Quang Tri",
+   "Provinsi Son La",
+   "Provinsi Tay Ninh",
+   "Provinsi Thai Nguyen",
+   "Provinsi Thanh Hoa",
+   "Provinsi Tuyen Quang",
+   "Provinsi Vinh Long",
+   "Quảng Ninh",
+   "Đà Nẵng",
+   "Đồng Tháp"
+  ],
+  "ig": [
+   "Ho Chi Minh City"
+  ],
+  "is": [
+   "Hanoí",
+   "Huế",
+   "Hồ Chí Minh-borg",
+   "Ninh Bình"
+  ],
+  "it": [
+   "Città di Đồng Nai",
+   "Cần Thơ",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Huế",
+   "provincia di An Giang",
+   "provincia di Bắc Ninh",
+   "provincia di Cao Bằng",
+   "provincia di Cà Mau",
+   "provincia di Gia Lai",
+   "provincia di Hà Tĩnh",
+   "provincia di Hưng Yên",
+   "provincia di Khánh Hòa",
+   "provincia di Lai Châu",
+   "provincia di Lào Cai",
+   "provincia di Lâm Đồng",
+   "provincia di Lạng Sơn",
+   "provincia di Nghệ An",
+   "provincia di Ninh Bình",
+   "provincia di Phú Thọ",
+   "provincia di Quảng Ngãi",
+   "provincia di Quảng Ninh",
+   "provincia di Quảng Trị",
+   "provincia di Sơn La",
+   "provincia di Thanh Hóa",
+   "provincia di Thái Nguyên",
+   "provincia di Tuyên Quang",
+   "provincia di Tây Ninh",
+   "provincia di Vĩnh Long",
+   "provincia di Điện Biên",
+   "provincia di Đắk Lắk",
+   "provincia di Đồng Tháp",
+   "Đà Nẵng"
+  ],
+  "ja": [
+   "アンザン省",
+   "カインホア省",
+   "カオバン省",
+   "カマウ省",
+   "カントー",
+   "クアンガイ省",
+   "クアンチ省",
+   "クアンニン省",
+   "ゲアン省",
+   "ザライ省",
+   "ソンラ省",
+   "タイグエン省",
+   "タイニン省",
+   "タインホア省",
+   "ダクラク省",
+   "ダナン",
+   "ディエンビエン省",
+   "トゥエンクアン省",
+   "ドンタップ省",
+   "ドンナイ市",
+   "ニンビン省",
+   "ハイフォン",
+   "ハティン省",
+   "ハノイ",
+   "バクニン",
+   "フエ市",
+   "フンイエン省",
+   "フート省",
+   "ホーチミン市",
+   "ライチャウ省",
+   "ラオカイ省",
+   "ラムドン省",
+   "ランソン省",
+   "ヴィンロン省"
+  ],
+  "ka": [
+   "ხოშიმინი",
+   "ჰანოი",
+   "ჰუე"
+  ],
+  "kk": [
+   "Ханой",
+   "Хошимин"
+  ],
+  "kl": [
+   "Can Tho",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh Illoqarfik"
+  ],
+  "km": [
+   "កៅធរៈ",
+   "ក្រុងព្រៃនគរ",
+   "ខេត្តកាវបាង",
+   "ខេត្តក្វាងង៉ាយ",
+   "ខេត្តក្វាងជិ",
+   "ខេត្តក្វាងនិញ",
+   "ខេត្តងេះអាន",
+   "ខេត្តដាក់ឡាក់",
+   "ខេត្តឌៀនបៀន",
+   "ខេត្តថាញហ្វា",
+   "ខេត្តថាយង្វៀន",
+   "ខេត្តទឹកខ្មៅ",
+   "ខេត្តទ្វៀនក្វាង",
+   "ខេត្តនិញប៊ិញ",
+   "ខេត្តបាកនិញ",
+   "ខេត្តផ្សារដែក",
+   "ខេត្តមាត់ជ្រូក",
+   "ខេត្តរោងដំរី",
+   "ខេត្តលង់ហោរ",
+   "ខេត្តសឹនឡា",
+   "ខេត្តហាទិញ",
+   "ខេត្តហ៊ឹងអៀន",
+   "ខេត្តហ៊្វូថោះ",
+   "ខេត្តឡាយចឺវ",
+   "ខេត្តឡាវកាយ",
+   "ខេត្តឡាំងសឹន",
+   "ខេត្តឡឹមដុង",
+   "ចារ៉ាយ",
+   "ដាណាំង",
+   "ទីក្រុងដុងណៃ",
+   "ទីក្រុងព្រែកឫស្សី",
+   "ហាណូយ",
+   "ហៃហ្វុង",
+   "ហ្វេ"
+  ],
+  "kn": [
+   "ಕಾ ಮೌ",
+   "ಕಾವೊ ಬ್ಯಾಂಗ್",
+   "ಕ್ವಾಂಗ್ ಟ್ರುಟೊ",
+   "ಕ್ವಾಂಗ್ ನಿನ್ಹ್",
+   "ಕ್ವಾಂಗ್ ನ್ಗಾಯಿ",
+   "ಖಾನ್ಹ್ ಹೋ",
+   "ಜಿಯಾ ಲೈ",
+   "ಜಿಯಾಂಗ್",
+   "ಟೈ ನಿನ್ಹ್",
+   "ಡಕ್ ಲಿಕ್",
+   "ಡಾಂಗ್ ಥ್ಯಾಪ್ ಪ್ರಾಂತ್ಯ",
+   "ಡಿಯೆನ್ ಬಿಯೆನ್",
+   "ತುಯೆನ್ ಕ್ವಾಂಗ್",
+   "ಥಾನ್ ಹೊಯಾ",
+   "ಥಿ ನ್ಗುಯೆನ್",
+   "ದಾನಂಗ್",
+   "ನಿನ್ಹ್ ಬಿನ್ಹ್",
+   "ನ್ಘೇ ಆನ್",
+   "ಫು ಥೋ",
+   "ಬಿಕ್ ನಿನ್ಹ್",
+   "ಲಮ್ ಡಾಂಗ್",
+   "ಲಾಂಗ್ ಸೋನ್",
+   "ಲಾಯ್ ಕೈ",
+   "ಲೈ ಚಿಯು",
+   "ವಿನ್ ಲಾಂಗ್",
+   "ಸಿನ್ ತೊ",
+   "ಸೋನ್ ಲಾ",
+   "ಹಾ ಟನ್ಹ್",
+   "ಹಾನೊಯ್",
+   "ಹಾಫಿಂಗ್",
+   "ಹೂ",
+   "ಹೊ ಚಿ ಮಿನ್ ನಗರ"
+  ],
+  "ko": [
+   "까마우성",
+   "까오방성",
+   "껀터",
+   "꽝닌성",
+   "꽝응아이성",
+   "꽝찌성",
+   "닌빈성",
+   "다낭",
+   "닥락성",
+   "동나이시",
+   "동탑성",
+   "디엔비엔성",
+   "떠이닌성",
+   "뚜옌꽝성",
+   "라오까이성",
+   "라이쩌우성",
+   "랑선성",
+   "럼동성",
+   "박닌",
+   "빈롱성",
+   "선라성",
+   "안장성",
+   "응에안성",
+   "잘라이성",
+   "카인호아성",
+   "타이응우옌성",
+   "타인호아성",
+   "푸토성",
+   "하노이",
+   "하띤성",
+   "하이퐁",
+   "호찌민시",
+   "후에",
+   "흥옌성"
+  ],
+  "ku": [
+   "Bajarê Ho Chi Minh",
+   "Hanoi"
+  ],
+  "ky": [
+   "Дананг",
+   "Кантхо",
+   "Хайфон",
+   "Ханой",
+   "Хошимин"
+  ],
+  "lb": [
+   "Hanoi",
+   "Ho Chi Minh City",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Khánh Hòa",
+   "Provënz Quảng Ngãi",
+   "Đồng Nai"
+  ],
+  "lo": [
+   "ດານັງ",
+   "ນະຄອນດົງນາຍ",
+   "ຫາຍຟ່ອງ",
+   "ຮ່າໂນ້ຍ",
+   "ເມືອງໂຮ່ຈິມິນ",
+   "ເຫວ",
+   "ແຂວງ ດັກລັກ",
+   "ແຂວງ ດ້ຽນບຽນ",
+   "ແຂວງ ຮ່າ​ຕິ້ງ",
+   "ແຂວງ ເງ້ອານ",
+   "ແຂວງ ເຊີນລາ",
+   "ແຂວງ ເລີມດິ້ງ",
+   "ແຂວງກວາງຈິ",
+   "ແຂວງກວາງນິງ",
+   "ແຂວງກວາງ​ຫງາຍ",
+   "ແຂວງກາວບັ່ງ",
+   "ແຂວງກ່າເມົາ",
+   "ແຂວງດ່າງທາບ",
+   "ແຂວງຕວຽນກວາງ",
+   "ແຂວງທາຍງວຽນ",
+   "ແຂວງນິງບິ່ງ",
+   "ແຂວງບັກນິງ",
+   "ແຂວງລາຍເຈົາ",
+   "ແຂວງວີ້ງລອງ",
+   "ແຂວງອານຢາງ",
+   "ແຂວງຮືງອຽນ",
+   "ແຂວງແທງຮວາ",
+   "ແຂວງໄຕນິງ",
+   "ແຂວງ​ຟູ​ເຖາະ",
+   "ແຂວງ​ຢາ​ລາຍ",
+   "ແຂວງ​ລາວ​ກາຍ",
+   "ແຂວງ​ແຄ໋ງຮ່ວາ",
+   "ແຄນໂທ"
+  ],
+  "lt": [
+   "Anziango provincija",
+   "Baklėjus",
+   "Baknino provincija",
+   "Daklakas",
+   "Danangas",
+   "Djenbjenas",
+   "Dongtchapo provincija",
+   "Futo",
+   "Haifongas",
+   "Hanojus",
+   "Hošiminas",
+   "Hujė",
+   "Kamau",
+   "Kanchoa",
+   "Kantas",
+   "Kao Bangas",
+   "Kuang Nino provincija",
+   "Kvang Ngajus",
+   "Kvangčio provincija",
+   "Lai Čau provincija",
+   "Lamdongo provincija",
+   "Langšonas",
+   "Lao Kai provincija",
+   "Natino provincija",
+   "Ngeanas",
+   "Nin Binas",
+   "Sonla",
+   "Tai Ngujenas",
+   "Tan Choa provincija",
+   "Teinino provincija",
+   "Tujen Kvango provincija",
+   "Vin Longas"
+  ],
+  "lv": [
+   "Anzana",
+   "Bakniņas province",
+   "Daklaka",
+   "Dananga",
+   "Djenbjenas province",
+   "Donthapas province",
+   "Futuo",
+   "Haifona",
+   "Hanoja",
+   "Hatiņas province",
+   "Haņhoa",
+   "Hošimina",
+   "Hue",
+   "Kamau",
+   "Kaobana",
+   "Kontho",
+   "Kuangniņa",
+   "Kuanngaja",
+   "Kuanči province",
+   "Lajķou province",
+   "Lanšona",
+   "Laokajas province",
+   "Lomdonas province",
+   "Ngeana",
+   "Niņbiņa",
+   "Sonla",
+   "Thajngujenas province",
+   "Thaņhoa province",
+   "Tojniņa",
+   "Tujenkuana",
+   "Viņlona",
+   "Zalaja"
+  ],
+  "mg": [
+   "Hanoi",
+   "Hô-Chi-Minh-Ville"
+  ],
+  "mi": [
+   "Can Tho",
+   "Hanoi",
+   "Hokimina Tāone"
+  ],
+  "mk": [
+   "Да Нанг",
+   "Нге Ан",
+   "Ханој",
+   "Хо Ши Мин",
+   "Хуе"
+  ],
+  "ml": [
+   "ഗിയ ലായ് പ്രൊവിൻസ്",
+   "ഹാനോയ്",
+   "ഹൈ ഫോങ്",
+   "ഹോ ചി മിൻ നഗരം"
+  ],
+  "mn": [
+   "Бак Нэн",
+   "Гау Бан",
+   "Гуан Нэн",
+   "Данан",
+   "Кантхо",
+   "Ланшонь",
+   "Лау Гаая",
+   "Нэн Бэн",
+   "Тайнюэнь",
+   "Туэньгуан",
+   "Фү Тоо",
+   "Хайфон",
+   "Ханой",
+   "Хо Ши Мин хот",
+   "Хыниэнь",
+   "Хюэ"
+  ],
+  "mr": [
+   "अन जिआंग",
+   "काओ बिंग",
+   "कुआंग नगाई",
+   "कॉ थो",
+   "क्यूअंग ट्री",
+   "क्विंग निन्ह",
+   "खानह हो",
+   "जिया लाइ",
+   "डाक लाक",
+   "डीएन बिएन",
+   "डोंग थाप प्रांत",
+   "ताय निन्ह",
+   "तुयेन कुआंग",
+   "थान हो",
+   "थाय थिएन-हुएंग",
+   "थै नगुयेन",
+   "दानांग",
+   "नघे अन",
+   "निन्ह बिन्ह",
+   "फू थॅ",
+   "बॅक निन्ह",
+   "लाँग सोन",
+   "लाइ चाउ",
+   "लाओ काई",
+   "लॅम डाँग",
+   "विन्ह लोंग",
+   "सीए मऊ",
+   "सोन ला",
+   "हनोई",
+   "हा तिन्ह",
+   "हाय फाँग",
+   "हो चि मिन्ह सिटी"
+  ],
+  "ms": [
+   "Bandar Raya Ho Chi Minh",
+   "Can Tho",
+   "Cao Bang",
+   "Dak Lak",
+   "Dien Bien",
+   "Dong Thap Province",
+   "Gia Lai",
+   "Ha Tinh",
+   "Haiphong",
+   "Hanoi",
+   "Hue",
+   "Khanh Hoa",
+   "Lai Chau",
+   "Lam Dong",
+   "Lang Son",
+   "Lao Cai",
+   "Nghe An",
+   "Ninh Binh",
+   "Phe Thọ",
+   "Quang Ngai",
+   "Quang Ninh",
+   "Quang Trị",
+   "Son La",
+   "Tay Ninh",
+   "Thai Nguyen",
+   "Thanh Hoa",
+   "Tuyen Quang",
+   "Vinh Long",
+   "Wilayah An Giang",
+   "Wilayah Bac Ninh",
+   "Wilayah Ca Mau"
+  ],
+  "mt": [
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh"
+  ],
+  "my": [
+   "ကန်သို",
+   "တူယန်ကွမ်းပြည်နယ်",
+   "ဒါနန်မြို့",
+   "လိုင်ချောင်ပြည်နယ်",
+   "လောင်ကိုင်ပြည်နယ်",
+   "ဟနွိုင်းမြို့",
+   "ဟိုချီမင်းစီးတီး"
+  ],
+  "nb": [
+   "An Giang",
+   "Bac Ninh",
+   "Ca Mau",
+   "Can Tho",
+   "Cao Bang",
+   "Dak Lak",
+   "Dien Bien",
+   "Dong Thap provins",
+   "Gia Lai",
+   "Ha Tinh",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh-byen",
+   "Hue",
+   "Khanh Hoa",
+   "La Chau",
+   "Lam Dong",
+   "Lang Son",
+   "Lao Cai",
+   "Nghe An",
+   "Ninh Bình",
+   "Phu Tho",
+   "Quang Ngai",
+   "Quang Ninh",
+   "Quang Tri",
+   "Son La",
+   "Tay Ninh",
+   "Thai Nguyen",
+   "Thanh Hoa",
+   "Tuyenn Quang",
+   "Ving Long"
+  ],
+  "ne": [
+   "हनोइ"
+  ],
+  "nl": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Hanoi",
+   "Ho Chi Minhstad",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Hải Phòng",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "pa": [
+   "ਹਨੋਈ",
+   "ਹੋ ਚੀ ਮਿਨ ਸ਼ਹਿਰ‎"
+  ],
+  "pl": [
+   "Bắc Ninh",
+   "Cần Thơ",
+   "Hajfong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Huế",
+   "Miasto Đồng Nai",
+   "Prowincja An Giang",
+   "Prowincja Cao Bằng",
+   "Prowincja Cà Mau",
+   "Prowincja Gia Lai",
+   "Prowincja Hà Tĩnh",
+   "Prowincja Hưng Yên",
+   "Prowincja Khánh Hòa",
+   "Prowincja Lai Châu",
+   "Prowincja Lào Cai",
+   "Prowincja Lâm Đồng",
+   "Prowincja Lạng Sơn",
+   "Prowincja Nghệ An",
+   "Prowincja Ninh Bình",
+   "Prowincja Phú Thọ",
+   "Prowincja Quảng Ngãi",
+   "Prowincja Quảng Trị",
+   "Prowincja Sơn La",
+   "Prowincja Thanh Hóa",
+   "Prowincja Thái Nguyên",
+   "Prowincja Tuyên Quang",
+   "Prowincja Tây Ninh",
+   "Prowincja Vĩnh Long",
+   "Prowincja Điện Biên",
+   "Prowincja Đăk Lăk",
+   "Prowincja Đồng Tháp",
+   "Quảng Ninh",
+   "Đà Nẵng"
+  ],
+  "ps": [
+   "هانوی"
+  ],
+  "pt": [
+   "An Giang",
+   "Bac Ninh",
+   "Can Tho",
+   "Cao Bang",
+   "Cidade de Ho Chi Minh",
+   "Cà Mau",
+   "Dien Bien",
+   "Dong Thap",
+   "Gia Lai",
+   "Ha Tinh",
+   "Haiphong",
+   "Hanói",
+   "Hue",
+   "Hung Yen",
+   "Khanh Hoa",
+   "Lai Chau",
+   "Lam Dong",
+   "Lang Son",
+   "Lao Cai",
+   "Nghe An",
+   "Ninh Binh",
+   "Phu Tho",
+   "Quang Ngai",
+   "Quang Ninh",
+   "Quang Tri",
+   "Son La",
+   "Tay Ninh",
+   "Thanh Hoa",
+   "Thái Nguyên",
+   "Tuyen Quang",
+   "Vinh Long",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai"
+  ],
+  "qu": [
+   "Ha Nui",
+   "Ho Chi Minh llaqta"
+  ],
+  "ro": [
+   "An Giang",
+   "Haiphong",
+   "Hanoi",
+   "Ho Și Min",
+   "Huế",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long"
+  ],
+  "ru": [
+   "Анзянг",
+   "Бакнинь",
+   "Виньлонг",
+   "Даклак",
+   "Дананг",
+   "Донгнай",
+   "Донгтхап",
+   "Дьенбьен",
+   "Зялай",
+   "Камау",
+   "Кантхо",
+   "Каобанг",
+   "Куангнгай",
+   "Куангнинь",
+   "Куангчи",
+   "Кханьхоа",
+   "Лайтяу",
+   "Ламдонг",
+   "Лангшон",
+   "Лаокай",
+   "Нгеан",
+   "Ниньбинь",
+   "Туенкуанг",
+   "Тхайнгуен",
+   "Тханьхоа",
+   "Тэйнинь",
+   "Футхо",
+   "Хайфон",
+   "Ханой",
+   "Хатинь",
+   "Хошимин",
+   "Хынгйен",
+   "Хюэ",
+   "Шонла"
+  ],
+  "rw": [
+   "Ho Chi Minh"
+  ],
+  "sd": [
+   "هنوئي",
+   "هو چي منھ شهر"
+  ],
+  "si": [
+   "අන් ගියාන්ග්",
+   "එන්ඝේ අන්",
+   "කඕ බෑන්ග්",
+   "ක්වන්ග් එන්ගායි",
+   "ක්වාන්ග් ට්‍රි",
+   "කා මෞ",
+   "කාන් තො",
+   "කුආන්ග් නින්හ්",
+   "ඛාන් හොආ",
+   "ජියා ලායි",
+   "ට්ඨුවා තියන් හියු",
+   "ටුයෙන් කුවාන්ග්",
+   "ටේ නින්හ්",
+   "ඩනන්",
+   "ඩාක් ලාක්",
+   "ඩියෙන් බියෙන්",
+   "ඩොන්ග් තාප් පළාත",
+   "තනහ් හොආ",
+   "තායි එන්ගුයෙන්",
+   "නින්හ් බින්හ්",
+   "බැක් නින්හ්",
+   "ලාඕ කායි",
+   "ලාම් ඩෝන්ග්",
+   "ලායි චාඋ",
+   "ලැන්ග් සෝන්",
+   "වින්හ් ලෝන්ග්",
+   "සෝන් ලා",
+   "හයි ෆොන්ග්",
+   "හා ටින්හ්",
+   "හැනෝයි",
+   "හෝ චි මින් නගරය",
+   "ෆු -තෝ"
+  ],
+  "sk": [
+   "Hanoj",
+   "Hočiminovo Mesto",
+   "Huế",
+   "Đà Nẵng"
+  ],
+  "sl": [
+   "Bắc Ninh",
+   "Gia Lai",
+   "Hanoj",
+   "Hošiminh",
+   "Huế",
+   "Hà Tĩnh",
+   "Hải Phòng",
+   "Lai Châu",
+   "Lào Cai",
+   "Nghe An",
+   "Provinca Ninh Bình",
+   "Sơn La",
+   "Thanh Hóa",
+   "Tuyên Quang",
+   "provinca Quảng Trị",
+   "Đà Nẵng"
+  ],
+  "sm": [
+   "Dak Lak Itumalo",
+   "Ho Chi Minh City"
+  ],
+  "sn": [
+   "Guta reHo Chi Minh",
+   "Hanoi"
+  ],
+  "so": [
+   "Dong Nai",
+   "Ho Chi Minh City"
+  ],
+  "sq": [
+   "Hanoi",
+   "Ho-Chi-Minh-Qytet"
+  ],
+  "sr": [
+   "An Giang",
+   "Cao Bang",
+   "Dong Thap",
+   "Hue",
+   "Hung Yen",
+   "Lai Chau",
+   "Lao Cai",
+   "Nghe An",
+   "Phu Tho",
+   "Quang Tri",
+   "Tay Ninh",
+   "Thanh Hoa",
+   "Ђа Лај",
+   "Бак Нин",
+   "Вињ Лонг",
+   "Да Нанг",
+   "Дак Лак",
+   "Дијен Бијен",
+   "Донг Нај",
+   "Ка Мау",
+   "Кан Хоа",
+   "Кантхо",
+   "Кванг Нгај",
+   "Кванг Нин",
+   "Лам Донг",
+   "Ланг Сон",
+   "Нин Бин",
+   "Сон Ла",
+   "Тај Нгујен",
+   "Тујен Кванг",
+   "Ха Тин",
+   "Ханој",
+   "Хајфонг",
+   "Хо Ши Мин"
+  ],
+  "st": [
+   "Ho Chi Minh City"
+  ],
+  "sv": [
+   "An Giang",
+   "Bac Ninh",
+   "Ca Mau",
+   "Can Tho",
+   "Cao Bang",
+   "Dak Lak",
+   "Dien Bien",
+   "Dong Nai",
+   "Dong Thap",
+   "Gia Lai",
+   "Ha Tinh",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh-staden",
+   "Hung Yen",
+   "Hué",
+   "Khanh Hoa",
+   "Lai Chau",
+   "Lam Dong",
+   "Lang Son",
+   "Lao Cai",
+   "Nghe An",
+   "Ninh Binh",
+   "Phu Tho",
+   "Quang Ngai",
+   "Quang Ninh",
+   "Quang Tri",
+   "Son La",
+   "Tay Ninh",
+   "Thai Nguyen",
+   "Thanh Hoa",
+   "Tuyen Quang",
+   "Vinh Long"
+  ],
+  "sw": [
+   "Can Tho",
+   "Hai Phong",
+   "Hanoi",
+   "Huế",
+   "Jiji la Dong Nai",
+   "Mji wa Ho Chi Minh",
+   "Mkoa wa An Giang",
+   "Mkoa wa Bắc Ninh",
+   "Mkoa wa Cao Bằng",
+   "Mkoa wa Cà Mau",
+   "Mkoa wa Gia Lai",
+   "Mkoa wa Hà Tĩnh",
+   "Mkoa wa Hưng Yên",
+   "Mkoa wa Khánh Hòa",
+   "Mkoa wa Lai Châu",
+   "Mkoa wa Lào Cai",
+   "Mkoa wa Lâm Đồng",
+   "Mkoa wa Lạng Sơn",
+   "Mkoa wa Nghệ An",
+   "Mkoa wa Ninh Bình",
+   "Mkoa wa Phú Thọ",
+   "Mkoa wa Quảng Ngãi",
+   "Mkoa wa Quảng Ninh",
+   "Mkoa wa Quảng Trị",
+   "Mkoa wa Sơn La",
+   "Mkoa wa Thanh Hóa",
+   "Mkoa wa Thái Nguyên",
+   "Mkoa wa Tuyên Quang",
+   "Mkoa wa Tây Ninh",
+   "Mkoa wa Vĩnh Long",
+   "Mkoa wa Điện Biên",
+   "Mkoa wa Đắk Lắk",
+   "Mkoa wa Đồng Tháp"
+  ],
+  "ta": [
+   "அன் ஜியாங்",
+   "இலாய் சாவ் மாகாணம்",
+   "கா மாவ்",
+   "கான்ஹ் ஹோஆ",
+   "கியா லாய்",
+   "கியூ",
+   "குங் Ngai",
+   "குங்க ட்ரி",
+   "குணங் நின்ஹ்",
+   "கேன் தொ",
+   "கேயோ பாங்",
+   "சன் லா",
+   "டக் லாக்",
+   "டின் பியன்",
+   "டேய் நின்ஹ்",
+   "டோங் தப் மாகாணம்",
+   "தன்ஹ ஹோஆ",
+   "தா நாங்",
+   "தாயின் குஅங்",
+   "தாய் ங்குயின்",
+   "நஃஹீ அன்",
+   "நின்ஹ் பின்ஹ்",
+   "பாக் நின்ஹ்",
+   "ப்ஹு தொ",
+   "லாங் சன்",
+   "லாம் டோங்",
+   "லாவோ காய்",
+   "வின்ஹ் லாங்",
+   "ஹனோய்",
+   "ஹா டின்ஹ்",
+   "ஹாய் பாங்",
+   "ஹோ சி மின் நகரம்"
+  ],
+  "te": [
+   "ఆన్ గియాంగ్",
+   "కాన్ తో",
+   "కావో బాంగ్",
+   "క్వాంంగ్ నిన్హ్",
+   "క్వాంగ్ ఎన్గాయ్",
+   "క్వాంగ్ ట్రి",
+   "ఖాన్ హోవా",
+   "గియా లాయ్",
+   "టుయెన్ క్వాంగ్",
+   "టే నిన్హ్",
+   "డాంగ్ థాప్",
+   "డాకా్ లాక్",
+   "డానాంగ్",
+   "డీన్ బీన్",
+   "తాన్హ్ హోవా",
+   "తురా తియెన్-హ్యూ",
+   "థాయి గుయెన్",
+   "నిన్హ్ బిన్హ్",
+   "నేగ్ ఆన్",
+   "ఫూ తో",
+   "బాక్ నిన్హ్",
+   "లాంగ్ సాన్",
+   "లామ్ డాంగ్",
+   "లాయి చావూ",
+   "లావో కాయి",
+   "విన్ లాంగ్",
+   "సిఏ మావ్",
+   "సోన్ లా",
+   "హనోయ్",
+   "హా టిన్హ్",
+   "హైఫోంగ్",
+   "హోచిమిన్ సిటీ"
+  ],
+  "tg": [
+   "Вилояти Ан Гианг",
+   "Вилояти Вин Лонг",
+   "Вилояти Гиа Лай",
+   "Вилояти Дак Лак",
+   "Вилояти Диен Биен",
+   "Вилояти Донг Фап",
+   "Вилояти Ка Мау",
+   "Вилояти Кан Хоа",
+   "Вилояти Кау Банг",
+   "Вилояти Куанг Нин",
+   "Вилояти Куанг Трий",
+   "Вилояти Лай Чау",
+   "Вилояти Лам Донг",
+   "Вилояти Нге Ан",
+   "Вилояти Нин Бин",
+   "Вилояти Тай Нгуен",
+   "Вилояти Тан Ноа",
+   "Вилояти Фу То",
+   "Вилояти Ха Тин",
+   "Ханой",
+   "Ху",
+   "Ҳошимин"
+  ],
+  "th": [
+   "กว๋างนิญ",
+   "จังหวัดกว๋างจิ",
+   "จังหวัดกว๋างหงาย",
+   "จังหวัดกาวบั่ง",
+   "จังหวัดก่าเมา",
+   "จังหวัดคั้ญฮหว่า",
+   "จังหวัดซาลาย",
+   "จังหวัดดั๊กลัก",
+   "จังหวัดด่งท้าป",
+   "จังหวัดทัญฮว้า",
+   "จังหวัดท้ายเงวียน",
+   "จังหวัดนิญบิ่ญ",
+   "จังหวัดฟู้เถาะ",
+   "จังหวัดลายเจิว",
+   "จังหวัดหลั่งเซิน",
+   "จังหวัดหล่าวกาย",
+   "จังหวัดหวิญล็อง",
+   "จังหวัดห่าติ๋ญ",
+   "จังหวัดอานซาง",
+   "จังหวัดฮึงเอียน",
+   "จังหวัดเซินลา",
+   "จังหวัดเดี่ยนเบียน",
+   "จังหวัดเตวียนกวาง",
+   "จังหวัดเต็ยนิญ",
+   "จังหวัดเลิมด่ง",
+   "จังหวัดเหงะอาน",
+   "ดานัง",
+   "ด่งนาย",
+   "นครโฮจิมินห์",
+   "บั๊กนิญ",
+   "ฮานอย",
+   "เกิ่นเทอ",
+   "เว้",
+   "ไฮฟอง"
+  ],
+  "tk": [
+   "Da Naň",
+   "Hanoýi",
+   "Ho Şi Miň Şäheri"
+  ],
+  "tl": [
+   "Can Tho",
+   "Haiphong",
+   "Hanoi",
+   "Lungsod Hồ Chí Minh",
+   "Probinsya ng Cà Mau"
+  ],
+  "tn": [
+   "Ho Chi Minh City"
+  ],
+  "to": [
+   "Hanoi",
+   "Kolo Ho Si Mini"
+  ],
+  "tr": [
+   "An Giang",
+   "Bắc Ninh",
+   "Ca Mau",
+   "Cao Bằng ili",
+   "Cần Thơ",
+   "Dak Lak",
+   "Dien Bien",
+   "Gia Lai",
+   "Hanoi",
+   "Ho Chi Minh Kenti",
+   "Huế",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Hải Phòng",
+   "Khanh Hoa",
+   "Lai Chau",
+   "Lang Son",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Nghe An",
+   "Ninh Bình",
+   "Phu Tho",
+   "Quang Ngai",
+   "Quang Ninh",
+   "Quảng Trị",
+   "Son la",
+   "Thanh Hóa",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Ving Long",
+   "Đà Nẵng",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "tt": [
+   "Hanoy",
+   "Данаң",
+   "Канто (Вьетнам)",
+   "Хошимин",
+   "Һайфоң",
+   "Һве"
+  ],
+  "ug": [
+   "خانوي",
+   "خو چى مىن شەھىرى"
+  ],
+  "uk": [
+   "Анзянг",
+   "Бакнінь",
+   "Віньлонг",
+   "Даклак",
+   "Дананг",
+   "Донгнай",
+   "Донгтхап",
+   "Дьєнб'єн",
+   "Зялай",
+   "Камау",
+   "Кантхо",
+   "Каобанг",
+   "Куангнгай",
+   "Куангнінь",
+   "Куангчі",
+   "Кханьхоа",
+   "Лайтяу",
+   "Ламдонг",
+   "Лангшон",
+   "Лаокай",
+   "Нгеан",
+   "Ніньбінь",
+   "Тейнінь",
+   "Туєнкуанг",
+   "Тхайнгуєн",
+   "Тханьхоа",
+   "Футхо",
+   "Хайфон",
+   "Ханой",
+   "Хатінь",
+   "Хинг'єн",
+   "Хошимін",
+   "Хюе",
+   "Шонла"
+  ],
+  "ur": [
+   "آن گیانگ صوبہ",
+   "باک ننہ صوبہ",
+   "تاے ننہ صوبہ",
+   "توین قوانگ صوبہ",
+   "تھائی نگوین صوبہ",
+   "تھان ہوا صوبہ",
+   "خانھ ہوا صوبہ",
+   "دا نانگ",
+   "داک لاک صوبہ",
+   "دونگ تھاپ صوبہ",
+   "دونگ نائی صوبہ",
+   "دیئن بیئن صوبہ",
+   "سون لا صوبہ",
+   "صوبہ ہاتنہ",
+   "فو تھو صوبہ",
+   "قوانگ تری صوبہ",
+   "قوانگ ننہ صوبہ",
+   "قوانگ نگائی صوبہ",
+   "لائی چاو صوبہ",
+   "لام ڈونگ صوبہ",
+   "لانگ سون صوبہ",
+   "لاو کائے صوبہ",
+   "ننہ بنہ صوبہ",
+   "نگہ آن صوبہ",
+   "وینہ لونگ صوبہ",
+   "کآ ماو صوبہ",
+   "کآن تھؤ",
+   "کاؤ بانگ صوبہ",
+   "گیا لائی صوبہ",
+   "ہائیفونگ",
+   "ہنوئی",
+   "ہو چی من",
+   "ہوائے",
+   "ہونگ ین صوبہ"
+  ],
+  "uz": [
+   "An Giang provinsiyasi",
+   "Danang",
+   "Kantxo",
+   "Xanoy",
+   "Xayfon",
+   "Xoshimin",
+   "Xyue"
+  ],
+  "vi": [
+   "An Giang",
+   "Bắc Ninh",
+   "Cao Bằng",
+   "Cà Mau",
+   "Cần Thơ",
+   "Gia Lai",
+   "Huế",
+   "Hà Nội",
+   "Hà Tĩnh",
+   "Hưng Yên",
+   "Hải Phòng",
+   "Khánh Hòa",
+   "Lai Châu",
+   "Lào Cai",
+   "Lâm Đồng",
+   "Lạng Sơn",
+   "Nghệ An",
+   "Ninh Bình",
+   "Phú Thọ",
+   "Quảng Ngãi",
+   "Quảng Ninh",
+   "Quảng Trị",
+   "Sơn La",
+   "Thanh Hóa",
+   "Thành phố Hồ Chí Minh",
+   "Thái Nguyên",
+   "Tuyên Quang",
+   "Tây Ninh",
+   "Vĩnh Long",
+   "Điện Biên",
+   "Đà Nẵng",
+   "Đắk Lắk",
+   "Đồng Nai",
+   "Đồng Tháp"
+  ],
+  "yo": [
+   "Hanoi"
+  ],
+  "zh": [
+   "乂安省",
+   "北宁市",
+   "同塔省",
+   "同奈市",
+   "嘉莱省",
+   "嘉萊省",
+   "多乐省",
+   "太原省",
+   "奠边省",
+   "奠邊省",
+   "宁平省",
+   "安江省",
+   "宣光省",
+   "富壽省",
+   "富寿省",
+   "寧平省",
+   "山罗省",
+   "山羅省",
+   "岘港市",
+   "峴港市",
+   "广义省",
+   "广宁市",
+   "广治省",
+   "庆和省",
+   "廣寧市",
+   "廣治省",
+   "廣義省",
+   "慶和省",
+   "林同省",
+   "永隆省",
+   "河內",
+   "河内",
+   "河静省",
+   "河靜省",
+   "海防市",
+   "清化省",
+   "老街省",
+   "胡志明市",
+   "興安省",
+   "芹苴市",
+   "莱州省",
+   "萊州省",
+   "西宁省",
+   "西寧省",
+   "諒山省",
+   "谅山省",
+   "金瓯省",
+   "金甌省",
+   "順化市",
+   "顺化市",
+   "高平省"
+  ],
+  "zu": [
+   "IDanang",
+   "IHochiminh",
+   "i-Hanoi"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bien Hoa",
+   "Can Tho",
+   "Dong Hoi",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh-stad",
+   "Huế",
+   "Nha Trang",
+   "Vung Tau"
+  ],
+  "am": [
+   "ሀኖይ",
+   "ሆ ቺ ሚን ከተማ",
+   "ቩንግ ታው",
+   "ኛ ትራንግ",
+   "ዳ ናንግ",
+   "ዶንግ ሆይ"
+  ],
+  "ar": [
+   "بون ما توت",
+   "بين هوا",
+   "تشاو دوك",
+   "توي هوا",
+   "دا نانغ",
+   "دونج هوي",
+   "سا ديك",
+   "فان ثيت",
+   "فنغ تاو",
+   "كا ماو",
+   "كام فا",
+   "كن تاه",
+   "مدينة هو تشي منه",
+   "نام دنه",
+   "نها ترانج",
+   "هانوي",
+   "هايفونغ",
+   "هوا بنه",
+   "هوي أن",
+   "هويه"
+  ],
+  "ay": [
+   "Bien Hoa",
+   "Ca Mau",
+   "Dong Hoi",
+   "Ho Chi Min marka",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau"
+  ],
+  "az": [
+   "Buôn Ma Thuột",
+   "Byenxoa",
+   "Dananq",
+   "Dong Hoi",
+   "Fan Thiet",
+   "Hanoy",
+   "Hayfon",
+   "Hoşimin",
+   "Hyue",
+   "Kamau",
+   "Kantxo",
+   "Nyaçanq",
+   "Tyaudok",
+   "Vunqtau"
+  ],
+  "be": [
+   "Б’енхаа",
+   "Вунгтау",
+   "Дананг",
+   "Дангхоі",
+   "Камау",
+   "Кантхо",
+   "Нячанг",
+   "Тутхык",
+   "Хайфон",
+   "Ханой",
+   "Хашымін",
+   "Хюэ"
+  ],
+  "bg": [
+   "Биен Хоа",
+   "Буон Ма Тхуот",
+   "Вунгтау",
+   "Дананг",
+   "Донгхой",
+   "Камау",
+   "Кан Тхо",
+   "Нам Дин",
+   "Ня Чанг",
+   "Фантхет",
+   "Хайфонг",
+   "Ханой",
+   "Хошимин",
+   "Хюе"
+  ],
+  "bn": [
+   "কা মাউ",
+   "কান থো",
+   "ক্যাম ফা",
+   "চাও ডক",
+   "ডং হো'ই",
+   "ডানাং",
+   "তুয় হোয়া",
+   "নাম দিহ্ন",
+   "পান তিয়েত",
+   "বান মি থুট",
+   "বিয়েন হোয়া",
+   "সা দেক",
+   "হই অ্যান",
+   "হাইফোং",
+   "হু",
+   "হো চি মিন সিটি",
+   "হোয়া বিন",
+   "হ্না ত্রাং",
+   "হ্যানয়"
+  ],
+  "bo": [
+   "ཧེ་ནོ།",
+   "ཧོ་ཀྲི་མིན་གྲོང་ཁྱེར།"
+  ],
+  "bs": [
+   "Dong Hoi",
+   "Hanoi",
+   "Ho Ši Min Grad",
+   "Vung Tau"
+  ],
+  "ca": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Ca Mau",
+   "Ciutat Ho Chi Minh",
+   "Cần Thơ",
+   "Dong Hoi",
+   "Hai Phong",
+   "Hanoi",
+   "Huế",
+   "Hội An",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Déc",
+   "Vũng Tàu"
+  ],
+  "ckb": [
+   "دا نانگ",
+   "دۆنگ ھۆی",
+   "نھا ترانگ",
+   "ھانۆی"
+  ],
+  "cs": [
+   "Biên Hòa",
+   "Buon Ma Thuot",
+   "Can Tho",
+   "Cà Mau",
+   "Danang",
+   "Dong Hoi",
+   "Haiphong",
+   "Hanoj",
+   "Ho Či Minovo Město",
+   "Hoa Binh",
+   "Hoi An",
+   "Hue",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Vũng Tàu"
+  ],
+  "cy": [
+   "Dinas Ho Chi Minh",
+   "Hai Phong",
+   "Hanoi",
+   "Huế",
+   "Nha Trang",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "da": [
+   "Ban Me Thuot",
+   "Bien Hoa",
+   "Ca Mau",
+   "Can Tho",
+   "Cẩm Phả",
+   "Dong Hoi",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh-byen",
+   "Hoi An",
+   "Huế",
+   "Hòa Bình",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hoa",
+   "Vung Tau"
+  ],
+  "de": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Châu Đốc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hanoi",
+   "Ho-Chi-Minh-Stadt",
+   "Huế",
+   "Hòa Bình",
+   "Hải Phòng",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "dz": [
+   "ཀེན་དོ། ཝེཊ་ནམ། Can Tho, Vietnam"
+  ],
+  "el": [
+   "Ανόι",
+   "Βουνγκ Τάου",
+   "Κα Μο",
+   "Καμ Φα",
+   "Καν Θο",
+   "Μπαν Με Θουότ",
+   "Μπιέν Χόα",
+   "Να Τρανγκ",
+   "Ναμ Ντινχ",
+   "Ντα Νανγκ",
+   "Ντονγκ Χόι",
+   "Σα Ντεκ",
+   "Τούι Χόα",
+   "Φαν Θιέτ",
+   "Χάι Φονγκ",
+   "Χο Τσι Μινχ",
+   "Χουέ",
+   "Χόα Μπινχ",
+   "Χόι Αν"
+  ],
+  "en": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Châu Đốc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Da Nang",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh City",
+   "Huế",
+   "Hòa Bình",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Thủ Đức",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đồng Hới"
+  ],
+  "eo": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Can Tho",
+   "Cà Mau",
+   "Danango",
+   "Dong Hoi",
+   "Hajfongo",
+   "Hanojo",
+   "Ho-Ĉi-Min-urbo",
+   "Huế",
+   "Hội An",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiết",
+   "Tuy Hòa",
+   "Vũng Tàu"
+  ],
+  "es": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Chau Doc",
+   "Ciudad Ho Chi Minh",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hanói",
+   "Huế",
+   "Hải Phòng",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiet",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "et": [
+   "Biên Hòa",
+   "Cà Mau",
+   "Cần Thơ",
+   "Hanoi",
+   "Huế",
+   "Hải Phòng",
+   "Hồ Chí Minh",
+   "Hội An",
+   "Nha Trang",
+   "Phan Thiết",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "eu": [
+   "Bien Hoa",
+   "Ca Mau",
+   "Can Tho",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh Hiria",
+   "Hue",
+   "Hội An",
+   "Nha Trang",
+   "Phan Thiết",
+   "Vũng Tàu",
+   "Đồng Hới"
+  ],
+  "fa": [
+   "بون ما توت",
+   "بین هوا",
+   "توی هوئا",
+   "دانانگ",
+   "دونگ هوی",
+   "فان تیئت",
+   "نام دین",
+   "نها ترنگ",
+   "هانوی",
+   "هایفونگ",
+   "هوئه",
+   "هوا بین",
+   "هوشی‌مین",
+   "هویی آن",
+   "وونگ تائو",
+   "کا مائو",
+   "کان تو"
+  ],
+  "fi": [
+   "Ban Me Thuot",
+   "Biên Hòa",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hanoi",
+   "Huế",
+   "Hòa Bình",
+   "Hải Phòng",
+   "Hồ Chí Minhin kaupunki",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "fj": [
+   "Dong Hoi",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Huế",
+   "Vung Tau"
+  ],
+  "fo": [
+   "Bien Hoa",
+   "Buon Ma Thuot",
+   "Ca Mau",
+   "Ho Chi Minh City",
+   "Huế",
+   "Nha Trang",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "fr": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Cap Saint Jacques",
+   "Châu Dôc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hanoï",
+   "Haïphong",
+   "Huế",
+   "Hòa Bình",
+   "Hô Chi Minh-Ville",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Thủ Đức",
+   "Tuy Hòa",
+   "Ville de Sa Đéc",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "ga": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Cathair Ho Chi Minh",
+   "Cathair Sa Đéc",
+   "Châu Đốc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Haiphong",
+   "Hanáí",
+   "Huế",
+   "Hòa Bình",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Tuy Hòa",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "gl": [
+   "Biên Hòa",
+   "Can Tho",
+   "Cidade Ho Chi Minh",
+   "Cà Mau",
+   "Hanoi",
+   "Huế",
+   "Hội An",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "gn": [
+   "Nha Trang",
+   "Táva Ho Chi Minh",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "gu": [
+   "કા માઉ",
+   "કાન થો",
+   "કામ ફા",
+   "ટુય હોઆ",
+   "ડોંગ હોઈ",
+   "દાનાંગ",
+   "નામ દિંહ",
+   "ન્હા ટ્રાન્ગ",
+   "ફાન થિએટ",
+   "બાન મે થૂઓટ",
+   "બિએન હોઆ",
+   "સા ડેક",
+   "હનોઈ",
+   "હાઈ એન",
+   "હુએ",
+   "હૈફંગ",
+   "હો ચી મિન સિટી",
+   "હોઆ બિંહ"
+  ],
+  "ha": [
+   "Bien Hoa",
+   "Birnin Ho Chi Minh",
+   "Can Tho",
+   "Haiphong",
+   "Hanoi",
+   "Nha Trang"
+  ],
+  "he": [
+   "בואון מה טואוט",
+   "ביין הואה",
+   "דונג הוי",
+   "דננג",
+   "האנוי",
+   "הו צ'י מין סיטי",
+   "הואה",
+   "הוי אן",
+   "היפונג",
+   "וונג טאו",
+   "נאצ'אנג",
+   "פאן ת'יט",
+   "קאן טהו"
+  ],
+  "hi": [
+   "कान थौ",
+   "कैम फा",
+   "डान्गोई",
+   "तुय होआ",
+   "थू दुक",
+   "दा नांग",
+   "नाम दिन",
+   "न्या चांग",
+   "फां थिएट",
+   "बीएन होआ",
+   "बुओं माँ थुउट",
+   "सा डेक",
+   "सा मऊ",
+   "हनोई",
+   "हाई फ़ोंग",
+   "हो ची मिन नगर",
+   "होआ बिन्ह",
+   "होई अं",
+   "ह्वे"
+  ],
+  "hr": [
+   "Hanoi",
+   "Ho Ši Min",
+   "Huế",
+   "Hội An",
+   "Nha Trang",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "ht": [
+   "Anòy",
+   "Bien Hoa",
+   "Buon Ma Thuot",
+   "Ca Mau",
+   "Dong Hoi",
+   "Hô-Chi-Minh-Vil",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau"
+  ],
+  "hu": [
+   "Biên Hòa",
+   "Cà Mau",
+   "Cần Thơ",
+   "Hanoi",
+   "Ho Si Minh-város",
+   "Huế",
+   "Hải Phòng",
+   "Nha Trang",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "hy": [
+   "Դանանգ",
+   "Դոնգհոյ",
+   "Կամաու",
+   "Հայֆոն",
+   "Հանոյ",
+   "Հոշիմին",
+   "Նյաչանգ",
+   "Վունգտաու",
+   "Տուիհոա",
+   "Քանթհո",
+   "Ֆան Թիետ"
+  ],
+  "id": [
+   "Ban Me Thuot",
+   "Biên Hòa",
+   "Châu Đốc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hanoi",
+   "Hue",
+   "Hòa Bình",
+   "Hải Phòng",
+   "Hội An",
+   "Kota Hồ Chí Minh",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "ig": [
+   "Ca Mau",
+   "Ho Chi Minh City",
+   "Nha Trang",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "is": [
+   "Hanoí",
+   "Huế",
+   "Hồ Chí Minh-borg",
+   "Nha Trang",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "it": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Ca Mau",
+   "Chau Doc",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Huế",
+   "Hòa Bình",
+   "Hội An",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hoa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "ja": [
+   "カマウ市",
+   "カムファ",
+   "カントー",
+   "サーデック",
+   "ダナン",
+   "チャウドック",
+   "トゥイホア",
+   "ドンホイ",
+   "ナムディン市",
+   "ニャチャン",
+   "ハイフォン",
+   "ハノイ",
+   "バンメトート",
+   "ビエンホア",
+   "ファンティエット",
+   "フエ市",
+   "ブンタウ",
+   "ホアビン",
+   "ホイアン",
+   "ホーチミン市"
+  ],
+  "ka": [
+   "დონგჰოი",
+   "ხოშიმინი",
+   "ჰანოი",
+   "ჰოი-ანი",
+   "ჰუე"
+  ],
+  "kk": [
+   "Донгхой",
+   "Намдинь",
+   "Ханой",
+   "Хошимин"
+  ],
+  "kl": [
+   "Bien Hoa",
+   "Buon Ma Thuot",
+   "Ca Mau",
+   "Can Tho",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh Illoqarfik",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "km": [
+   "ក្រុងព្រៃនគរ",
+   "ក្រុងអូរកាប់",
+   "ចង្វា​ត្រពាំង",
+   "ញ៉ាត្រាង",
+   "ដាណាំង",
+   "ដុងហឺយ",
+   "ទីក្រុងព្រែកឫស្សី",
+   "ទីរួមខេត្តទឹកខៅ្ម",
+   "ហាណូយ",
+   "ហៃហ្វុង",
+   "ហ័យអាន",
+   "ហ្វេ"
+  ],
+  "kn": [
+   "ಎನ್ಹಾ ಟ್ರಾಂಗ್",
+   "ಕಾ ಮೌ",
+   "ಡಂಗ್ ಹಾಯ್",
+   "ತುಯ್ ಹೊ",
+   "ದಾನಂಗ್",
+   "ನಾಮ್ ದಿನ್ಹ್",
+   "ಫಾನ್ ಥಿಯಾಟ್",
+   "ಬಾನ್ ಮಿ ಥೂಟ್",
+   "ಬೈನ್ ಹೊ",
+   "ಸಾ ಡುಕ್",
+   "ಸಿನ್ ತೊ",
+   "ಸಿಮ್ ಫಾ",
+   "ಹಾನೊಯ್",
+   "ಹಾಫಿಂಗ್",
+   "ಹೂ",
+   "ಹೊ ಚಿ ಮಿನ್ ನಗರ",
+   "ಹೋಯಿ ಆನ್",
+   "ಹೌ ಬಿನ್"
+  ],
+  "ko": [
+   "까마우",
+   "껀터",
+   "남딘",
+   "냐짱",
+   "다낭",
+   "동허이",
+   "뚜이호아",
+   "부온마투옷",
+   "붕따우",
+   "비엔호아",
+   "사댁",
+   "쩌우독",
+   "캄 파",
+   "투덕시",
+   "판티엣",
+   "하노이",
+   "하이퐁",
+   "호아빈",
+   "호이안",
+   "호찌민시",
+   "후에"
+  ],
+  "ku": [
+   "Bajarê Ho Chi Minh",
+   "Ca Mau",
+   "Hanoi",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "ky": [
+   "Дананг",
+   "Донгхой",
+   "Кантхо",
+   "Хайфон",
+   "Ханой",
+   "Хошимин"
+  ],
+  "lb": [
+   "Biên Hòa",
+   "Cà Mau",
+   "Dong Hoi",
+   "Hanoi",
+   "Ho Chi Minh City",
+   "Huế",
+   "Nha Trang",
+   "Phan Thiết",
+   "Vung Tau"
+  ],
+  "lo": [
+   "ຍາຈາງ",
+   "ດານັງ",
+   "ດົງເຮີຍ",
+   "ຫາຍຟ່ອງ",
+   "ຮ່າໂນ້ຍ",
+   "ເມືອງໂຮ່ຈິມິນ",
+   "ເຫວ",
+   "ແຄນໂທ",
+   "ໂຮຍອານ"
+  ],
+  "lt": [
+   "Bienhoa",
+   "Danangas",
+   "Donghojus",
+   "Fanthjetas",
+   "Haifongas",
+   "Hanojus",
+   "Hoa Binas",
+   "Hojanas",
+   "Hošiminas",
+   "Hujė",
+   "Kamau",
+   "Kamfa",
+   "Kantas",
+   "Metuotas",
+   "Namdinis",
+   "Niačangas",
+   "Sa Dei",
+   "Tui Hoa",
+   "Vungtau"
+  ],
+  "lv": [
+   "Banmetuota",
+   "Bjenhoa",
+   "Dananga",
+   "Donhoja",
+   "Fanthjeta",
+   "Haifona",
+   "Hanoja",
+   "Hoabiņa",
+   "Hojana",
+   "Hošimina",
+   "Hue",
+   "Kamau",
+   "Kamfa",
+   "Kontho",
+   "Namdiņa",
+   "Tujhoa",
+   "Vuntau",
+   "Ņačana",
+   "Šadeka"
+  ],
+  "mg": [
+   "Ca Mau",
+   "Hanoi",
+   "Hô-Chi-Minh-Ville",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "mi": [
+   "Bien Hoa",
+   "Ca Mau",
+   "Can Tho",
+   "Dong Hoi",
+   "Hanoi",
+   "Hokimina Tāone",
+   "Nha Trang",
+   "Vung Tau"
+  ],
+  "mk": [
+   "Да Нанг",
+   "Донгхоj",
+   "Ханој",
+   "Хо Ши Мин",
+   "Хуе"
+  ],
+  "ml": [
+   "ഹാനോയ്",
+   "ഹൈ ഫോങ്",
+   "ഹോ ചി മിൻ നഗരം",
+   "ഹോയി ആൻ"
+  ],
+  "mn": [
+   "Вунгтау",
+   "Данан",
+   "Донгхой",
+   "Кантхо",
+   "Нячанг",
+   "Хайфон",
+   "Ханой",
+   "Хо Ши Мин хот",
+   "Хой Ань",
+   "Хюэ"
+  ],
+  "mr": [
+   "का माउ",
+   "कॅम फा",
+   "कॉ थो",
+   "ट्यू हो",
+   "डाँग होई",
+   "थाय थिएन-हुएंग",
+   "दानांग",
+   "नाम दिन्ह",
+   "न्हा ट्रांग",
+   "फॅन थिअटे",
+   "बिएन होवा",
+   "बॅन मे थूओट",
+   "स डेक",
+   "हई एन",
+   "हनोई",
+   "हाय फाँग",
+   "हो चि मिन्ह सिटी",
+   "हो बिन"
+  ],
+  "ms": [
+   "Ban Me Thuot",
+   "Bandar Raya Ho Chi Minh",
+   "Bien Hoa",
+   "Ca Mau",
+   "Cam Pha",
+   "Can Tho",
+   "Châu Đốc",
+   "Dong Hoi",
+   "Haiphong",
+   "Hanoi",
+   "Hoa Binh",
+   "Hoi An",
+   "Hue",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiet",
+   "Sa Dec",
+   "Tuy Hoa",
+   "Vung Tau"
+  ],
+  "mt": [
+   "Bien Hòa",
+   "Dong Hoi",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Hội An",
+   "Vũng Tàu"
+  ],
+  "my": [
+   "ကန်သို",
+   "ဒါနန်မြို့",
+   "ဒေါင်ဟွိုင်း",
+   "ဟနွိုင်းမြို့",
+   "ဟိုချီမင်းစီးတီး"
+  ],
+  "nb": [
+   "Ban Ma Thuot",
+   "Bien Hoa",
+   "Ca Mau",
+   "Cam Pha",
+   "Can Tho",
+   "Châu Đốc",
+   "Dong Hoi",
+   "Haiphong",
+   "Hanoi",
+   "Ho Chi Minh-byen",
+   "Hoa Binh",
+   "Hoi An",
+   "Hue",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiet",
+   "Sa Dec",
+   "Tuy Hoa",
+   "Vung Tau"
+  ],
+  "ne": [
+   "हनोइ",
+   "होइ एन प्राचीन सहर"
+  ],
+  "nl": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Châu Đốc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hanoi",
+   "Ho Chi Minhstad",
+   "Huế",
+   "Hòa Bình",
+   "Hải Phòng",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "om": [
+   "Dong Hoi"
+  ],
+  "pa": [
+   "ਡੋਂਗ ਹੋਈ",
+   "ਹਨੋਈ",
+   "ਹੋ ਚੀ ਮਿਨ ਸ਼ਹਿਰ‎"
+  ],
+  "pl": [
+   "Biên Hoà",
+   "Buôn Ma Thuột",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Hajfong",
+   "Hanoi",
+   "Ho Chi Minh",
+   "Hoà Bình",
+   "Huế",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "ps": [
+   "هانوی"
+  ],
+  "pt": [
+   "Bien Hoa",
+   "Buon Ma Thuot",
+   "Can Tho",
+   "Châu Đốc",
+   "Cidade Antiga de Hoi An",
+   "Cidade de Ho Chi Minh",
+   "Cà Mau",
+   "Cẩm Phả",
+   "Dong Hoi",
+   "Haiphong",
+   "Hanói",
+   "Hue",
+   "Hòa Bình",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiet",
+   "Sa Dec",
+   "Tuy Hoa",
+   "Vũng Tàu",
+   "Đà Nẵng"
+  ],
+  "qu": [
+   "Dong Hoi",
+   "Ha Nui",
+   "Ho Chi Minh llaqta",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau"
+  ],
+  "rn": [
+   "Dong Hoi"
+  ],
+  "ro": [
+   "Cà Mau",
+   "Haiphong",
+   "Hanoi",
+   "Ho Și Min",
+   "Huế",
+   "Hội An",
+   "Nha Trang",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "ru": [
+   "Буонметхуот",
+   "Бьенхоа",
+   "Вунгтау",
+   "Дананг",
+   "Донгхой",
+   "Камау",
+   "Камфа",
+   "Кантхо",
+   "Намдинь",
+   "Нячанг",
+   "Туихоа",
+   "Тхудык",
+   "Тяудок",
+   "Фантхьет",
+   "Хайфон",
+   "Ханой",
+   "Хоабинь",
+   "Хойан",
+   "Хошимин",
+   "Хюэ",
+   "Шадек"
+  ],
+  "rw": [
+   "Ca Mau",
+   "Dong Hoi",
+   "Ho Chi Minh",
+   "Nha Trang",
+   "Vung Tau"
+  ],
+  "sd": [
+   "هنوئي",
+   "هو چي منھ شهر"
+  ],
+  "si": [
+   "එන්හා ට්‍රැන්",
+   "කම් ෆා",
+   "කා මෞ",
+   "කාන් තො",
+   "ට්ඨුවා තියන් හියු",
+   "ටුයි හෝආ",
+   "ඩනන්",
+   "ඩොන් හෝයි",
+   "නම් ඩින්",
+   "බන් මේ ටුඔට්",
+   "බියෙන් හොවා",
+   "සා ඩෙක්",
+   "හයි ෆොන්ග්",
+   "හැනෝයි",
+   "හොවා බින්",
+   "හෝ චි මින් නගරය",
+   "හෝයි ඇන්",
+   "ෆන් තිඑට්"
+  ],
+  "sk": [
+   "Cà Mau",
+   "Hanoj",
+   "Hočiminovo Mesto",
+   "Huế",
+   "Nha Trang",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "sl": [
+   "Cà Mau",
+   "Hanoj",
+   "Hošiminh",
+   "Huế",
+   "Hòa Bình",
+   "Hải Phòng",
+   "Hội An",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "sm": [
+   "Ca Mau",
+   "Ho Chi Minh City",
+   "Nha Trang",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "sn": [
+   "Dong Hoi",
+   "Guta reHo Chi Minh",
+   "Hanoi"
+  ],
+  "so": [
+   "Dong Hoi",
+   "Ho Chi Minh City"
+  ],
+  "sq": [
+   "Bien Hoa",
+   "Ca Mau",
+   "Dong Hoi",
+   "Hanoi",
+   "Ho-Chi-Minh-Qytet",
+   "Nha Trang",
+   "Vung Tau"
+  ],
+  "sr": [
+   "Hue",
+   "Phan Thiết",
+   "Ња Чанг",
+   "Бијен Хоа",
+   "Буон Ме Туот",
+   "Вунгтау",
+   "Да Нанг",
+   "Донг Хој",
+   "Ка Мау",
+   "Кантхо",
+   "Нам Дињ",
+   "Туи Хоа",
+   "Ханој",
+   "Хајфонг",
+   "Хо Ши Мин",
+   "Хоа Бињ",
+   "Хој Ан"
+  ],
+  "st": [
+   "Ca Mau",
+   "Ho Chi Minh City",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau",
+   "Đồng Hới"
+  ],
+  "sv": [
+   "Biên Hòa",
+   "Buon Ma Thuot",
+   "Ca Mau",
+   "Cam Pha",
+   "Can Tho",
+   "Chau Doc",
+   "Dong Hoi",
+   "Hai Phong",
+   "Hanoi",
+   "Ho Chi Minh-staden",
+   "Hoa Binh",
+   "Hoi An",
+   "Hué",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiet",
+   "Sa Dec",
+   "Tuy Hoa",
+   "Vung Tau"
+  ],
+  "sw": [
+   "Can Tho",
+   "Dong Hoi",
+   "Hai Phong",
+   "Hanoi",
+   "Huế",
+   "Mji wa Ho Chi Minh",
+   "Nha Trang",
+   "Vung Tau"
+  ],
+  "ta": [
+   "கா மு",
+   "காம் பஹா",
+   "கியூ",
+   "கேன் தொ",
+   "சா டெக்",
+   "டாய் ஹூ",
+   "தா நாங்",
+   "தாங் ஹாய்",
+   "நஹா ட்ரங்",
+   "நாம் டின்ஹ்",
+   "பண் மீ துவ்ட்",
+   "பாண் திட்",
+   "பியன் ஹோ",
+   "ஹனோய்",
+   "ஹாய் ஏன்",
+   "ஹாய் பாங்",
+   "ஹோ சி மின் நகரம்",
+   "ஹோ பிங்"
+  ],
+  "te": [
+   "కా మౌ",
+   "కాన్ తో",
+   "కామ్ ఫా",
+   "టుయ్ హోవా",
+   "డాంగ్ హోయి",
+   "డానాంగ్",
+   "తురా తియెన్-హ్యూ",
+   "నా త్రాన్గ్",
+   "నామ్ దేవ్",
+   "ఫాన్ థియేట్",
+   "బాన్ మీ తువుట్",
+   "బియాన్ హోవా",
+   "సే డెక్",
+   "హనోయ్",
+   "హైఫోంగ్",
+   "హోచిమిన్ సిటీ",
+   "హోయ్ అన్",
+   "హోవా బిన్హ్"
+  ],
+  "tg": [
+   "Вилояти Нам Дин",
+   "Вилояти Хоа Бин",
+   "Донг Хой",
+   "Ка Мау",
+   "Ханой",
+   "Ху",
+   "Ҳошимин"
+  ],
+  "th": [
+   "ก่าเมา",
+   "ซาแด๊ก",
+   "ญาจาง",
+   "ดานัง",
+   "ด่งเฮ้ย",
+   "ตวีฮหว่า",
+   "ถูดึ๊ก",
+   "นครโฮจิมินห์",
+   "นามดิ่ญ",
+   "บวนมาถ็วต",
+   "ฟานเที้ยต",
+   "หวุงเต่า",
+   "ฮหว่าบิ่ญ",
+   "ฮอยอัน",
+   "ฮานอย",
+   "เกิ่นเทอ",
+   "เกิ๋มฝา",
+   "เจิวด๊ก",
+   "เบียนฮหว่า",
+   "เว้",
+   "ไฮฟอง"
+  ],
+  "tk": [
+   "Ca Mau",
+   "Da Naň",
+   "Dong Hoi",
+   "Hanoýi",
+   "Ho Şi Miň Şäheri",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau"
+  ],
+  "tl": [
+   "Bien Hoa",
+   "Buon Ma Thuot",
+   "Can Tho",
+   "Cà Mau",
+   "Dong Hoi",
+   "Haiphong",
+   "Hanoi",
+   "Lungsod Hồ Chí Minh",
+   "Nha Trang",
+   "Phan Thiet",
+   "Vung Tau"
+  ],
+  "tn": [
+   "Ca Mau",
+   "Dong Hoi",
+   "Ho Chi Minh City",
+   "Nha Trang"
+  ],
+  "to": [
+   "Hanoi",
+   "Kolo Ho Si Mini"
+  ],
+  "tr": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Ca Mau",
+   "Cam Pha",
+   "Châu Đốc",
+   "Cần Thơ",
+   "Hanoi",
+   "Ho Chi Minh Kenti",
+   "Hoa Binh",
+   "Hoi An",
+   "Huế",
+   "Hải Phòng",
+   "Nam Dinh",
+   "Nha Trang",
+   "Phan Thiet",
+   "Sa Dec",
+   "Tuy Hòa",
+   "Vung Tau",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "tt": [
+   "Hanoy",
+   "Буонматуот",
+   "Бьенһоа",
+   "Вуңтау",
+   "Данаң",
+   "Донгхой",
+   "Канто (Вьетнам)",
+   "Намдин",
+   "Нячаң",
+   "Хошимин",
+   "Һайфоң",
+   "Һве"
+  ],
+  "ug": [
+   "خانوي",
+   "خو چى مىن شەھىرى"
+  ],
+  "uk": [
+   "Б'єнхоа",
+   "Буонметхуот",
+   "Вунґтау",
+   "Дананг",
+   "Донгхой",
+   "Камау",
+   "Камфа",
+   "Кантхо",
+   "Намдін",
+   "Нячанг",
+   "Туйхоа",
+   "Тяудок",
+   "Фантхьєт",
+   "Хайфон",
+   "Ханой",
+   "Хоабінь",
+   "Хойан",
+   "Хошимін",
+   "Хюе",
+   "Шадек"
+  ],
+  "ur": [
+   "بوون ما تھووت",
+   "بیئن ہوا شہر",
+   "توئے ہوا",
+   "حوا بنح",
+   "دا نانگ",
+   "سا ڈک",
+   "فان تھیئت",
+   "نم دنح",
+   "نہاترنگ",
+   "وؤنگ تاو",
+   "چاو دؤک",
+   "ڈونگ ہوئی",
+   "کآ ماو",
+   "کآم فآ",
+   "کآن تھؤ",
+   "ہؤئی آن",
+   "ہائیفونگ",
+   "ہنوئی",
+   "ہو چی من",
+   "ہوائے"
+  ],
+  "uz": [
+   "Châu Đốc",
+   "Danang",
+   "Kantxo",
+   "Namdin",
+   "Nha Trang",
+   "Vung Tau",
+   "Xanoy",
+   "Xayfon",
+   "Xoshimin",
+   "Xyue",
+   "Đồng Hới"
+  ],
+  "vi": [
+   "Biên Hòa",
+   "Buôn Ma Thuột",
+   "Châu Đốc",
+   "Cà Mau",
+   "Cần Thơ",
+   "Cẩm Phả",
+   "Huế",
+   "Hà Nội",
+   "Hòa Bình",
+   "Hải Phòng",
+   "Hội An",
+   "Nam Định",
+   "Nha Trang",
+   "Phan Thiết",
+   "Sa Đéc",
+   "Thành phố Hồ Chí Minh",
+   "Thủ Đức",
+   "Tuy Hòa",
+   "Vũng Tàu",
+   "Đà Nẵng",
+   "Đồng Hới"
+  ],
+  "yo": [
+   "Hanoi"
+  ],
+  "zh": [
+   "会安市",
+   "南定市",
+   "和平市",
+   "头顿市",
+   "守德市",
+   "岘港市",
+   "峴港市",
+   "會安市",
+   "朱笃市",
+   "朱篤市",
+   "沙沥市",
+   "沙瀝市",
+   "沙的市",
+   "河內",
+   "河内",
+   "洞海市",
+   "海防市",
+   "潘切市",
+   "綏和市",
+   "胡志明市",
+   "芹苴市",
+   "芽庄",
+   "芽莊",
+   "边和市",
+   "邊和市",
+   "邦美蜀市",
+   "金瓯市",
+   "錦普市",
+   "锦普市",
+   "順化市",
+   "頭頓市",
+   "顺化市"
+  ],
+  "zu": [
+   "IDanang",
+   "IDonghoi",
+   "IHochiminh",
+   "INhatrang",
+   "IVungtau",
+   "i-Hanoi"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "الجمعية الوطنية لفيتنام",
+   "بنك دولة فيتنام",
+   "حكومة فيتنام"
+  ],
+  "az": [
+   "Vyetnam Dövlət Bankı",
+   "Vyetnam Milli Məclisi"
+  ],
+  "be": [
+   "Нацыянальны сход В'етнама"
+  ],
+  "bn": [
+   "ভিয়েতনামের জাতীয় পরিষদ",
+   "স্টেট ব্যাংক অব ভিয়েতনাম"
+  ],
+  "ca": [
+   "Assemblea Nacional del Vietnam",
+   "Banc de l'Estat del Vietnam",
+   "Govern del Vietnam"
+  ],
+  "cs": [
+   "Státní banka Vietnamu"
+  ],
+  "cy": [
+   "Cynulliad Cenedlaethol Fietnam",
+   "Llywodraeth Fietnam"
+  ],
+  "de": [
+   "Nationalversammlung",
+   "Vietnamesische Zentralbank"
+  ],
+  "el": [
+   "Εθνοσυνέλευση του Βιετνάμ"
+  ],
+  "en": [
+   "Government of Vietnam",
+   "National Assembly of Vietnam",
+   "State Bank of Vietnam",
+   "Supreme People's Court of Vietnam"
+  ],
+  "eo": [
+   "Kortumo Popola Supra",
+   "Nacia Asembleo de Vjetnamio",
+   "Registaro de Vjetnamio",
+   "Ŝtata Banko de Vjetnamio"
+  ],
+  "es": [
+   "Asamblea Nacional de Vietnam",
+   "Banco Estatal de Vietnam",
+   "Gobierno de Vietnam"
+  ],
+  "eu": [
+   "Vietnamgo Biltzar Nazionala",
+   "Vietnamgo Herri Auzitegi Gorena"
+  ],
+  "fa": [
+   "بانک دولتی ویتنام"
+  ],
+  "fi": [
+   "Vietnamin kansalliskokous"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "Cour populaire suprême du Viêt Nam",
+   "Gouvernement du Viêt Nam",
+   "banque d'État du Viêt Nam"
+  ],
+  "ga": [
+   "Banc Stáit Vítneam",
+   "Comhthionól Náisiúnta Vítneam",
+   "Rialtas Vítneam"
+  ],
+  "gl": [
+   "Goberno de Vietnam"
+  ],
+  "he": [
+   "בנק המדינה של וייטנאם",
+   "האספה הלאומית של וייטנאם",
+   "ממשלת וייאטנם"
+  ],
+  "hy": [
+   "Վիետնամի պետական բանկ"
+  ],
+  "id": [
+   "Bank Negara Vietnam",
+   "Majelis Nasional",
+   "Pemerintah Vietnam"
+  ],
+  "it": [
+   "Assemblea nazionale del Vietnam",
+   "Banca Statale del Vietnam",
+   "Governo del Vietnam"
+  ],
+  "ja": [
+   "ベトナム国立銀行",
+   "ベトナム政府",
+   "国会",
+   "最高人民法院 (ベトナム)"
+  ],
+  "km": [
+   "រដ្ឋសភាជាតិវៀតណាម"
+  ],
+  "ko": [
+   "베트남 국가은행",
+   "베트남 국회",
+   "베트남 정부"
+  ],
+  "mn": [
+   "Вьетнамын Үндэсний Ассамблей"
+  ],
+  "ms": [
+   "Bank Negara Vietnam"
+  ],
+  "my": [
+   "ဗီယက်နမ်နိုင်ငံ ဗဟိုဘဏ်"
+  ],
+  "nb": [
+   "Vietnams nasjonalforsamling"
+  ],
+  "pl": [
+   "Zgromadzenie Narodowe (Wietnam)"
+  ],
+  "pt": [
+   "Assembleia Nacional do Vietnã",
+   "Governo do Vietnã"
+  ],
+  "ro": [
+   "Adunarea Națională Vietnameză",
+   "Banca de Stat din Vietnam",
+   "Guvernul Vietnamului"
+  ],
+  "ru": [
+   "Государственный банк Вьетнама",
+   "Парламент Вьетнама",
+   "правительство Вьетнама"
+  ],
+  "sk": [
+   "Štátna banka Vietnamu"
+  ],
+  "sl": [
+   "Državna banka Vietnama",
+   "vlada Vietnama"
+  ],
+  "sr": [
+   "Државна банка Вијетнама"
+  ],
+  "sv": [
+   "Vietnams centralbank",
+   "Vietnams nationalförsamling"
+  ],
+  "th": [
+   "ธนาคารกลางเวียดนาม",
+   "รัฐบาลเวียดนาม",
+   "รัฐสภาเวียดนาม"
+  ],
+  "tl": [
+   "Pambansang Asembleya ng Vietnam"
+  ],
+  "tr": [
+   "Ulusal Meclis",
+   "Vietnam Devlet Bankası"
+  ],
+  "tt": [
+   "Вьетнам дәүләт банкы",
+   "Вьетнам парламенты",
+   "Вьетнам хөкүмәте"
+  ],
+  "uk": [
+   "Державний банк В'єтнаму",
+   "Парламент В'єтнаму",
+   "Уряд В'єтнаму"
+  ],
+  "uz": [
+   "Vyetnam Davlat banki"
+  ],
+  "vi": [
+   "Chính phủ Việt Nam",
+   "Ngân hàng Nhà nước Việt Nam",
+   "Quốc hội Việt Nam",
+   "Tòa án Nhân dân Tối cao"
+  ],
+  "zh": [
+   "越南国会",
+   "越南国家银行",
+   "越南國家銀行",
+   "越南政府",
+   "越南最高人民法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "ar": [
+   "تو لام",
+   "فام مينه تشين"
+  ],
+  "az": [
+   "To Lam"
+  ],
+  "be": [
+   "То Лам",
+   "Фам Мінь Чынь"
+  ],
+  "bn": [
+   "Phạm Minh Chính"
+  ],
+  "ca": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "cs": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "da": [
+   "Pham Minh Chinh"
+  ],
+  "de": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "el": [
+   "Το Λαμ",
+   "Φαμ Μιν Τσιν"
+  ],
+  "en": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "eo": [
+   "Tô Lâm"
+  ],
+  "es": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "et": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "eu": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "fa": [
+   "تو لام",
+   "فام مینه چین"
+  ],
+  "fi": [
+   "Pham Minh Chinh",
+   "Tô Lâm"
+  ],
+  "fr": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "ga": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "gl": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "he": [
+   "טו לאם",
+   "פאם מין צ'ין"
+  ],
+  "hi": [
+   "तो लम",
+   "फ़ाम मिन चिन"
+  ],
+  "id": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "is": [
+   "Tô Lâm"
+  ],
+  "it": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "ja": [
+   "トー・ラム",
+   "ファム・ミン・チン"
+  ],
+  "km": [
+   "តូ លិម",
+   "ផាំ មិញជិញ"
+  ],
+  "ko": [
+   "또럼",
+   "팜민찐"
+  ],
+  "lb": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "lo": [
+   "ຟ້າມ ມິງຈິງ",
+   "ໂຕ ເລີມ"
+  ],
+  "lv": [
+   "To Lams"
+  ],
+  "mn": [
+   "То Лам"
+  ],
+  "ms": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "nb": [
+   "Phạm Minh Chính"
+  ],
+  "nl": [
+   "Pham Minh Chinh",
+   "Tô Lâm"
+  ],
+  "pl": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "pt": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "ro": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "ru": [
+   "То Лам",
+   "Фам Минь Чинь"
+  ],
+  "sl": [
+   "Tô Lâm"
+  ],
+  "sq": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "sr": [
+   "То Лам"
+  ],
+  "sv": [
+   "Pham Minh Chinh"
+  ],
+  "tg": [
+   "Фам Мин Тин"
+  ],
+  "th": [
+   "ฝั่ม มิญ จิ๊ญ",
+   "โต เลิม"
+  ],
+  "tl": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "tr": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "tt": [
+   "Фам Минь Чинь"
+  ],
+  "uk": [
+   "До Лама",
+   "Фам Мінь Тінь"
+  ],
+  "ur": [
+   "فام من چن"
+  ],
+  "uz": [
+   "Tô Lâm"
+  ],
+  "vi": [
+   "Phạm Minh Chính",
+   "Tô Lâm"
+  ],
+  "zh": [
+   "苏林",
+   "范明正",
+   "蘇林"
+  ]
+ }
+}

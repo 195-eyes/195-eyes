@@ -1,0 +1,3326 @@
+{
+ "code": "HR",
+ "fiche": "Q224",
+ "nom": {
+  "af": [
+   "Kroasië"
+  ],
+  "am": [
+   "ክሮኤሽያ"
+  ],
+  "ar": [
+   "كرواتيا"
+  ],
+  "ay": [
+   "Kruwatiya"
+  ],
+  "az": [
+   "Xorvatiya"
+  ],
+  "be": [
+   "Харватыя"
+  ],
+  "bg": [
+   "Хърватия"
+  ],
+  "bn": [
+   "ক্রোয়েশিয়া"
+  ],
+  "bo": [
+   "ཁུརོ་ཤི་ཡ།"
+  ],
+  "bs": [
+   "Hrvatska"
+  ],
+  "ca": [
+   "Croàcia"
+  ],
+  "ckb": [
+   "کرواتیا"
+  ],
+  "cs": [
+   "Chorvatsko"
+  ],
+  "cy": [
+   "Croatia"
+  ],
+  "da": [
+   "Kroatien"
+  ],
+  "de": [
+   "Kroatien"
+  ],
+  "dv": [
+   "ކުރޮއޭޝިއާ"
+  ],
+  "dz": [
+   "ཀུརོ་ཤི་ཡ"
+  ],
+  "el": [
+   "Κροατία"
+  ],
+  "en": [
+   "Croatia"
+  ],
+  "eo": [
+   "Kroatio"
+  ],
+  "es": [
+   "Croacia"
+  ],
+  "et": [
+   "Horvaatia"
+  ],
+  "eu": [
+   "Kroazia"
+  ],
+  "fa": [
+   "کرواسی"
+  ],
+  "fi": [
+   "Kroatia"
+  ],
+  "fj": [
+   "Croatia"
+  ],
+  "fo": [
+   "Kroatia"
+  ],
+  "fr": [
+   "Croatie"
+  ],
+  "ga": [
+   "an Chróit"
+  ],
+  "gl": [
+   "Croacia"
+  ],
+  "gn": [
+   "Kyoasia"
+  ],
+  "gu": [
+   "ક્રોએશિયા"
+  ],
+  "ha": [
+   "Kroatiya"
+  ],
+  "he": [
+   "קרואטיה"
+  ],
+  "hi": [
+   "क्रोएशिया"
+  ],
+  "hr": [
+   "Hrvatska"
+  ],
+  "ht": [
+   "Kroasi"
+  ],
+  "hu": [
+   "Horvátország"
+  ],
+  "hy": [
+   "Խորվաթիա"
+  ],
+  "id": [
+   "Kroasia"
+  ],
+  "ig": [
+   "Kroatia"
+  ],
+  "is": [
+   "Króatía"
+  ],
+  "it": [
+   "Croazia"
+  ],
+  "ja": [
+   "クロアチア"
+  ],
+  "ka": [
+   "ხორვატია"
+  ],
+  "kk": [
+   "Хорватия"
+  ],
+  "kl": [
+   "Kroatia"
+  ],
+  "km": [
+   "ក្រូអាស៊ី"
+  ],
+  "kn": [
+   "ಕ್ರೊಯೆಶಿಯ"
+  ],
+  "ko": [
+   "크로아티아"
+  ],
+  "ku": [
+   "Xirwatistan"
+  ],
+  "ky": [
+   "Хорватия"
+  ],
+  "lb": [
+   "Kroatien"
+  ],
+  "lo": [
+   "ປະເທດກຣົວຊີ"
+  ],
+  "lt": [
+   "Kroatija"
+  ],
+  "lv": [
+   "Horvātija"
+  ],
+  "mg": [
+   "Krôasia"
+  ],
+  "mi": [
+   "Koroātia"
+  ],
+  "mk": [
+   "Хрватска"
+  ],
+  "ml": [
+   "ക്രൊയേഷ്യ"
+  ],
+  "mn": [
+   "Хорват"
+  ],
+  "mr": [
+   "क्रोएशिया"
+  ],
+  "ms": [
+   "Croatia"
+  ],
+  "mt": [
+   "Kroazja"
+  ],
+  "my": [
+   "ခရိုအေးရှားနိုင်ငံ"
+  ],
+  "nb": [
+   "Kroatia"
+  ],
+  "ne": [
+   "क्रोएसिया"
+  ],
+  "nl": [
+   "Kroatië"
+  ],
+  "om": [
+   "Kirooshiyaa"
+  ],
+  "pa": [
+   "ਕ੍ਰੋਏਸ਼ੀਆ"
+  ],
+  "pl": [
+   "Chorwacja"
+  ],
+  "ps": [
+   "کرواسيا"
+  ],
+  "pt": [
+   "Croácia"
+  ],
+  "qu": [
+   "Hurwatsuyu"
+  ],
+  "rn": [
+   "Croacia"
+  ],
+  "ro": [
+   "Croația"
+  ],
+  "ru": [
+   "Хорватия"
+  ],
+  "rw": [
+   "Korowatiya"
+  ],
+  "sd": [
+   "ڪروشيا"
+  ],
+  "si": [
+   "ක්‍රොඒෂියා"
+  ],
+  "sk": [
+   "Chorvátsko"
+  ],
+  "sl": [
+   "Hrvaška"
+  ],
+  "sm": [
+   "Koroasia"
+  ],
+  "sn": [
+   "Croatia"
+  ],
+  "so": [
+   "Kroatia"
+  ],
+  "sq": [
+   "Kroacia"
+  ],
+  "sr": [
+   "Хрватска"
+  ],
+  "st": [
+   "Kroatia"
+  ],
+  "sv": [
+   "Kroatien"
+  ],
+  "sw": [
+   "Kroatia"
+  ],
+  "ta": [
+   "குரோவாசியா"
+  ],
+  "te": [
+   "క్రొయేషియా"
+  ],
+  "tg": [
+   "Хорватия"
+  ],
+  "th": [
+   "ประเทศโครเอเชีย"
+  ],
+  "tk": [
+   "Horwatiýa"
+  ],
+  "tl": [
+   "Croatia"
+  ],
+  "to": [
+   "Kuloisia"
+  ],
+  "tr": [
+   "Hırvatistan"
+  ],
+  "tt": [
+   "Хорватия"
+  ],
+  "ug": [
+   "كرودىيە"
+  ],
+  "uk": [
+   "Хорватія"
+  ],
+  "ur": [
+   "کروئیشا"
+  ],
+  "uz": [
+   "Xorvatiya"
+  ],
+  "vi": [
+   "Croatia"
+  ],
+  "yo": [
+   "Kroatíà"
+  ],
+  "zh": [
+   "克罗地亚",
+   "克羅地亞"
+  ],
+  "zu": [
+   "IKrowati"
+  ]
+ },
+ "variante": {
+  "bg": [
+   "Република Хърватия",
+   "Хърватска"
+  ],
+  "bs": [
+   "Republika Hrvatska"
+  ],
+  "ca": [
+   "República de Croàcia"
+  ],
+  "ckb": [
+   "کرۆواتیا"
+  ],
+  "da": [
+   "KRO",
+   "Republikken Kroatien"
+  ],
+  "de": [
+   "Republik Kroatien"
+  ],
+  "en": [
+   "RH",
+   "Republic of Croatia"
+  ],
+  "eo": [
+   "Kroatujo",
+   "Respubliko Kroatio"
+  ],
+  "es": [
+   "República de Croacia"
+  ],
+  "fa": [
+   "کرواتی"
+  ],
+  "fi": [
+   "Kroatian tasavalta"
+  ],
+  "fr": [
+   "la République de Croatie"
+  ],
+  "ga": [
+   "An Chróit"
+  ],
+  "hr": [
+   "RH",
+   "Republika Hrvatska"
+  ],
+  "hu": [
+   "Horvát Köztársaság"
+  ],
+  "it": [
+   "Repubblica di Croazia"
+  ],
+  "ja": [
+   "クロアチア共和国"
+  ],
+  "ka": [
+   "ხორვატიის რესპუბლიკა"
+  ],
+  "ko": [
+   "크로아티아 공화국"
+  ],
+  "lt": [
+   "Chorvatija",
+   "Kroatijos Respublika"
+  ],
+  "mt": [
+   "Repubblika tal-Kroazja"
+  ],
+  "nb": [
+   "Republikken Kroatia"
+  ],
+  "nl": [
+   "Kroatie",
+   "Republiek Kroatië"
+  ],
+  "pl": [
+   "Hrvatska",
+   "Republika Chorwacji"
+  ],
+  "pt": [
+   "República da Croácia"
+  ],
+  "ro": [
+   "Republica Croația"
+  ],
+  "ru": [
+   "Республика Хорватия"
+  ],
+  "sk": [
+   "Chorvátska republika"
+  ],
+  "sl": [
+   "Republika Hrvaška"
+  ],
+  "sr": [
+   "Hrvatska",
+   "Republika Hrvatska",
+   "Република Хрватска"
+  ],
+  "sv": [
+   "Republiken Kroatien"
+  ],
+  "tl": [
+   "Kroasya"
+  ],
+  "vi": [
+   "Cộng hòa Croatia"
+  ],
+  "zh": [
+   "克罗地亚",
+   "克羅埃西亞"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "كروات",
+   "كرواتي",
+   "كرواتية"
+  ],
+  "bn": [
+   "ক্রোয়েশীয়"
+  ],
+  "cs": [
+   "Chorvat",
+   "Chorvati",
+   "Chorvatka",
+   "Chorvatky"
+  ],
+  "da": [
+   "kroat",
+   "kroater"
+  ],
+  "de": [
+   "Kroate",
+   "Kroaten",
+   "Kroatin",
+   "Kroatinnen",
+   "kroatisch"
+  ],
+  "en": [
+   "Croatian"
+  ],
+  "eo": [
+   "kroato",
+   "kroatoj"
+  ],
+  "fr": [
+   "Croate"
+  ],
+  "ga": [
+   "Crótach"
+  ],
+  "he": [
+   "קרואטי",
+   "קרואטית"
+  ],
+  "hr": [
+   "Hrvat",
+   "Hrvatica"
+  ],
+  "hu": [
+   "horvát"
+  ],
+  "it": [
+   "croata",
+   "croate",
+   "croati",
+   "croato"
+  ],
+  "nl": [
+   "Kroaat"
+  ],
+  "pt": [
+   "croata",
+   "croácio"
+  ],
+  "ro": [
+   "croat",
+   "croată",
+   "croați"
+  ],
+  "ru": [
+   "хорваты"
+  ],
+  "sr": [
+   "хрватска",
+   "хрватски"
+  ],
+  "sv": [
+   "kroatisk"
+  ],
+  "uk": [
+   "хорват",
+   "хорвати",
+   "хорватка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Zagreb"
+  ],
+  "am": [
+   "ዛግሬብ"
+  ],
+  "ar": [
+   "زغرب"
+  ],
+  "az": [
+   "Zaqreb"
+  ],
+  "be": [
+   "Заграб"
+  ],
+  "bg": [
+   "Загреб"
+  ],
+  "bn": [
+   "জাগরেব"
+  ],
+  "bo": [
+   "ཛག་རེབ།"
+  ],
+  "bs": [
+   "Zagreb"
+  ],
+  "ca": [
+   "Zagreb"
+  ],
+  "ckb": [
+   "زاگرێب"
+  ],
+  "cs": [
+   "Záhřeb"
+  ],
+  "cy": [
+   "Zagreb"
+  ],
+  "da": [
+   "Zagreb"
+  ],
+  "de": [
+   "Zagreb"
+  ],
+  "el": [
+   "Ζάγκρεμπ"
+  ],
+  "en": [
+   "Zagreb"
+  ],
+  "eo": [
+   "Zagrebo"
+  ],
+  "es": [
+   "Zagreb"
+  ],
+  "et": [
+   "Zagreb"
+  ],
+  "eu": [
+   "Zagreb"
+  ],
+  "fa": [
+   "زاگرب"
+  ],
+  "fi": [
+   "Zagreb"
+  ],
+  "fj": [
+   "Zagreb"
+  ],
+  "fo": [
+   "Zagreb"
+  ],
+  "fr": [
+   "Zagreb"
+  ],
+  "ga": [
+   "Ságrab"
+  ],
+  "gl": [
+   "Zagreb"
+  ],
+  "gu": [
+   "જ઼ાગ્રેબ"
+  ],
+  "ha": [
+   "Zagreb"
+  ],
+  "he": [
+   "זאגרב"
+  ],
+  "hi": [
+   "ज़ाग्रेब"
+  ],
+  "hr": [
+   "Zagreb"
+  ],
+  "ht": [
+   "Zagreb"
+  ],
+  "hu": [
+   "Zágráb"
+  ],
+  "hy": [
+   "Զագրեբ"
+  ],
+  "id": [
+   "Zagreb"
+  ],
+  "is": [
+   "Zagreb"
+  ],
+  "it": [
+   "Zagabria"
+  ],
+  "ja": [
+   "ザグレブ"
+  ],
+  "ka": [
+   "ზაგრები"
+  ],
+  "kk": [
+   "Загреб"
+  ],
+  "kn": [
+   "ಝಗ್ರೇಬ್"
+  ],
+  "ko": [
+   "자그레브"
+  ],
+  "ku": [
+   "Zagreb"
+  ],
+  "ky": [
+   "Загреб"
+  ],
+  "lb": [
+   "Zagreb"
+  ],
+  "lo": [
+   "ຊາເກຣບ"
+  ],
+  "lt": [
+   "Zagrebas"
+  ],
+  "lv": [
+   "Zagreba"
+  ],
+  "mg": [
+   "Zagreb"
+  ],
+  "mi": [
+   "Zagreb"
+  ],
+  "mk": [
+   "Загреб"
+  ],
+  "ml": [
+   "സാഗ്രെബ്"
+  ],
+  "mn": [
+   "Загреб"
+  ],
+  "mr": [
+   "झाग्रेब"
+  ],
+  "ms": [
+   "Zagreb"
+  ],
+  "mt": [
+   "Żagreb"
+  ],
+  "nb": [
+   "Zagreb"
+  ],
+  "ne": [
+   "जग्रिब"
+  ],
+  "nl": [
+   "Zagreb"
+  ],
+  "pa": [
+   "ਜ਼ਾਗਰਬ"
+  ],
+  "pl": [
+   "Zagrzeb"
+  ],
+  "ps": [
+   "زګريب"
+  ],
+  "pt": [
+   "Zagreb"
+  ],
+  "qu": [
+   "Zagreb"
+  ],
+  "ro": [
+   "Zagreb"
+  ],
+  "ru": [
+   "Загреб"
+  ],
+  "rw": [
+   "Zagreb"
+  ],
+  "sd": [
+   "زغرب"
+  ],
+  "si": [
+   "සාග්‍රබ්"
+  ],
+  "sk": [
+   "Záhreb"
+  ],
+  "sl": [
+   "Zagreb"
+  ],
+  "sn": [
+   "Zagreb"
+  ],
+  "sq": [
+   "Zagrebi"
+  ],
+  "sr": [
+   "Загреб"
+  ],
+  "st": [
+   "Zagreb"
+  ],
+  "sv": [
+   "Zagreb"
+  ],
+  "sw": [
+   "Zagreb"
+  ],
+  "ta": [
+   "சாகிரேப்"
+  ],
+  "te": [
+   "జగ్రేబ్"
+  ],
+  "tg": [
+   "Загреб"
+  ],
+  "th": [
+   "ซาเกร็บ"
+  ],
+  "tk": [
+   "Zagreb"
+  ],
+  "tl": [
+   "Lungsod ng Zagreb"
+  ],
+  "to": [
+   "Sākalepi"
+  ],
+  "tr": [
+   "Zagreb"
+  ],
+  "tt": [
+   "Загреб"
+  ],
+  "ug": [
+   "Zagréb"
+  ],
+  "uk": [
+   "Загреб"
+  ],
+  "ur": [
+   "زگریب"
+  ],
+  "uz": [
+   "Zagreb"
+  ],
+  "vi": [
+   "Zagreb"
+  ],
+  "yo": [
+   "Zagreb"
+  ],
+  "zh": [
+   "札格雷布",
+   "萨格勒布"
+  ],
+  "zu": [
+   "i-Zagreb"
+  ]
+ },
+ "region": {
+  "af": [
+   "Zagreb"
+  ],
+  "am": [
+   "ዛግሬብ"
+  ],
+  "ar": [
+   "زغرب",
+   "مقاطعة أسبالطو-دلماسية",
+   "مقاطعة أوسييك-بارانيا",
+   "مقاطعة إستريا",
+   "مقاطعة برود-بوسافينا",
+   "مقاطعة بريموريه-غورسكي كوتار",
+   "مقاطعة بوزيغا-سلافونيا",
+   "مقاطعة بيلوفار-بيلوغورا",
+   "مقاطعة دوبروفنيك-نيريتفا",
+   "مقاطعة زادار",
+   "مقاطعة زغرب",
+   "مقاطعة سيساك-موسلافينا",
+   "مقاطعة شيبينيك-كنين",
+   "مقاطعة فرازدين",
+   "مقاطعة فوكوفار-سيرميا",
+   "مقاطعة فيروفيتيكا-بودرافينا",
+   "مقاطعة كارلوفاتش",
+   "مقاطعة كرابينا زاغوريه",
+   "مقاطعة كوبريفنيكا-كريزفتسي",
+   "مقاطعة ليكا سني",
+   "مقاطعة ماجيموريه"
+  ],
+  "az": [
+   "Brod-Posavina jupaniyası",
+   "Byelovar-Biloqora jupaniyası",
+   "Dubrovnik-Neretva jupaniyası",
+   "Karlovaç jupaniyası",
+   "Koprivniça-Krijevçi jupaniyası",
+   "Krapina-Zaqorye jupaniyası",
+   "Lika-Sen jupaniyası",
+   "Medjumur jupaniyası",
+   "Osiyek-Baranya jupaniyası",
+   "Pojeqa-Slavoniya jupaniyası",
+   "Primorye-Qorski jupaniyası",
+   "Sisak-Moslavina jupaniyası",
+   "Split-Dalmatiya jupaniyası",
+   "Varajdin jupaniyası",
+   "Virovitiça-Podravina jupaniyası",
+   "Vukovar-Sriyem jupaniyası",
+   "Zadar jupaniyası",
+   "Zaqreb",
+   "Zaqreb jupaniyası",
+   "İstriya jupaniyası",
+   "Şibenik-Knin jupaniyası"
+  ],
+  "be": [
+   "Істрыйская жупанія",
+   "Бродска-Посаўская жупанія",
+   "Б’елаварска-Білагорская жупанія",
+   "Вараждзінская жупанія",
+   "Вукаварска-Срэмская жупанія",
+   "Віравіціцка-Падраўская жупанія",
+   "Дуброўніцка-Нерэтванская жупанія",
+   "Заграб",
+   "Заграбская жупанія",
+   "Задарская жупанія",
+   "Карлавацкая жупанія",
+   "Ліцка-Сеньская жупанія",
+   "Осіецка-Бараньская жупанія",
+   "Пожажска-Славонская жупанія",
+   "Прыморска-Горанская жупанія",
+   "Спліцка-Далмацінская жупанія",
+   "Сісацка-Маславінская жупанія",
+   "Шыбенска-Кнінская жупанія"
+  ],
+  "bg": [
+   "Беловарско-билогорска жупания",
+   "Бродско-посавска жупания",
+   "Вараждинска жупания",
+   "Вировитишко-подравска жупания",
+   "Вуковарско-сремска жупания",
+   "Дубровнишко-неретванска жупания",
+   "Загреб",
+   "Загребска жупания",
+   "Задарска жупания",
+   "Истрийска жупания",
+   "Карловацка жупания",
+   "Копривнишко-крижевска жупания",
+   "Крапинско-загорска жупания",
+   "Лишко-сенска жупания",
+   "Меджимурска жупания",
+   "Осиешко-баранска жупания",
+   "Пожежко-славонска жупания",
+   "Приморско-горанска жупания",
+   "Сисашко-мославска жупания",
+   "Сплитско-далматинска жупания",
+   "Шибенишко-книнска жупания"
+  ],
+  "bn": [
+   "ইস্ত্রিয়া কাউন্টি",
+   "ওসিজেক-বারাঞ্জা কাউন্টি",
+   "কপ্রিভনিকা-ক্রিজেভচি কাউন্টি",
+   "কার্লোভাক কাউন্টি",
+   "ক্রাপিনা-জাগোর্জে কাউন্টি",
+   "জাগরেব",
+   "জাগরেব কাউন্টি",
+   "জারদার কাউন্টি",
+   "দুব্রভনিক-নেরেতভা কাউন্টি",
+   "পোজেগা-স্লাভনিয়া কাউন্টি",
+   "প্রিমোজে-গোরস্কি কোটার কাউন্টি",
+   "বিলোভার-বিলোগোরা কাউন্টি",
+   "ব্রড-পোসাভিনা কাউন্টি",
+   "ভারাজদিন কাউন্টি",
+   "ভিরোভিটিকা-পোদ্রাভিনা কাউন্টি",
+   "ভুকোভার-সিরমিয়া",
+   "মেডিমুরজে কাউন্টি",
+   "লিকা-সেঞ্জ কাউন্টি",
+   "সিবেনিক-নিন কাউন্টি",
+   "সিসাক-মস্লাভিনা কাউন্টি",
+   "স্প্লিত-দাল্মেশিয়া কাউন্টি"
+  ],
+  "bo": [
+   "ཛག་རེབ།"
+  ],
+  "bs": [
+   "Bjelovarsko-bilogorska županija",
+   "Brodsko-posavska županija",
+   "Dubrovačko-neretvanska županija",
+   "Istarska županija",
+   "Karlovačka županija",
+   "Koprivničko-križevačka županija",
+   "Krapinsko-zagorska županija",
+   "Ličko-senjska županija",
+   "Međimurska županija",
+   "Osječko-baranjska županija",
+   "Požeško-slavonska županija",
+   "Primorsko-goranska županija",
+   "Sisačko-moslavačka županija",
+   "Splitsko-dalmatinska županija",
+   "Varaždinska županija",
+   "Virovitičko-podravska županija",
+   "Vukovarsko-srijemska županija",
+   "Zadarska županija",
+   "Zagreb",
+   "Zagrebačka županija",
+   "Šibensko-kninska županija"
+  ],
+  "ca": [
+   "Comtat d'Osijek-Baranja",
+   "Comtat d'Ístria",
+   "Comtat de Brod-Posavina",
+   "Comtat de Dubrovnik-Neretva",
+   "Comtat de Karlovac",
+   "Comtat de Koprivnica-Križevci",
+   "Comtat de Krapina-Zagorje",
+   "Comtat de Lika-Senj",
+   "Comtat de Međimurje",
+   "Comtat de Požega-Eslavònia",
+   "Comtat de Primorje – Gorski Kotar",
+   "Comtat de Split-Dalmàcia",
+   "Comtat de Varaždin",
+   "Comtat de Vukovar-Srijem",
+   "Comtat de Zadar",
+   "Comtat de Šibenik-Knin",
+   "Zagreb",
+   "comtat de Bjelovar-Bilogora",
+   "comtat de Sisak-Moslavina",
+   "comtat de Virovitica-Podravina",
+   "comtat de Zagreb"
+  ],
+  "ckb": [
+   "زاگرێب"
+  ],
+  "cs": [
+   "Bjelovarsko-bilogorská župa",
+   "Brodsko-posávská župa",
+   "Dubrovnicko-neretvanská župa",
+   "Istrijská župa",
+   "Karlovacká župa",
+   "Koprivnicko-križevecká župa",
+   "Krapinsko-zagorská župa",
+   "Licko-senjská župa",
+   "Mezimuřská župa",
+   "Osijecko-baranjská župa",
+   "Požežsko-slavonská župa",
+   "Přímořsko-gorskokotarská župa",
+   "Sisacko-moslavinská župa",
+   "Splitsko-dalmatská župa",
+   "Varaždinská župa",
+   "Viroviticko-podrávská župa",
+   "Vukovarsko-sremská župa",
+   "Zadarská župa",
+   "Záhřeb",
+   "Záhřebská župa",
+   "Šibenicko-kninská župa"
+  ],
+  "cy": [
+   "Koprivnica-Križevci County",
+   "Sir Bjelovar-Bilogora",
+   "Sir Brod-Posavina",
+   "Sir Dubrovnik-Neretva",
+   "Sir Istria",
+   "Sir Karlovac",
+   "Sir Krapina-Zagorje",
+   "Sir Lika-Senj",
+   "Sir Međimurje",
+   "Sir Osijek-Baranja",
+   "Sir Požega-Slavonia",
+   "Sir Primorje-Gorski Kotar",
+   "Sir Sisak-Moslavina",
+   "Sir Split-Dalmatia",
+   "Sir Varaždin",
+   "Sir Virovitica-Podravina",
+   "Sir Vukovar-Syrmia",
+   "Sir Zadar",
+   "Sir Zagreb",
+   "Sir Šibenik-Knin",
+   "Zagreb"
+  ],
+  "da": [
+   "Bjelovar-Bilogora County",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva distrikt",
+   "Istria County",
+   "Karlovac County",
+   "Koprivnica-Križevci County",
+   "Krapina-Zagorje County",
+   "Lika-Senj distrikt",
+   "Međimurje County",
+   "Osijek-Baranja County",
+   "Požega-Slavonia County",
+   "Primorje-Gorski Kotar County",
+   "Sisak-Moslavina County",
+   "Split-Dalmatia County",
+   "Varaždin County",
+   "Virovitica-Podravina County",
+   "Vukovar-Syrmia County",
+   "Zadar distrikt",
+   "Zagreb",
+   "Zagreb County",
+   "Šibenik-Knin County"
+  ],
+  "de": [
+   "Gespanschaft Bjelovar-Bilogora",
+   "Gespanschaft Brod-Posavina",
+   "Gespanschaft Dubrovnik-Neretva",
+   "Gespanschaft Istrien",
+   "Gespanschaft Karlovac",
+   "Gespanschaft Koprivnica-Križevci",
+   "Gespanschaft Krapina-Zagorje",
+   "Gespanschaft Lika-Senj",
+   "Gespanschaft Međimurje",
+   "Gespanschaft Osijek-Baranja",
+   "Gespanschaft Požega-Slawonien",
+   "Gespanschaft Primorje-Gorski kotar",
+   "Gespanschaft Sisak-Moslavina",
+   "Gespanschaft Split-Dalmatien",
+   "Gespanschaft Varaždin",
+   "Gespanschaft Virovitica-Podravina",
+   "Gespanschaft Vukovar-Srijem",
+   "Gespanschaft Zadar",
+   "Gespanschaft Zagreb",
+   "Gespanschaft Šibenik-Knin",
+   "Zagreb"
+  ],
+  "el": [
+   "Ζάγκρεμπ",
+   "Ζουπανία της Ίστριας",
+   "Ζουπανία της Βιροβίτιτσα-Ποντράβινα",
+   "Ζουπανία της Κοπρίβνιτσα-Κρίζεβτσι",
+   "Ζουπανία της Κράπινα-Ζάγκοριε",
+   "Ζουπανία της Λίκα-Σένι",
+   "Ζουπανία της Πόζεγκα-Σλαβονίας",
+   "Ζουπανία του Όσιγιεκ-Μπάρανια",
+   "Ζουπανία του Βάραζντιν",
+   "Ζουπανία του Βούκοβαρ-Συρμίας",
+   "Ζουπανία του Ζάγκρεμπ",
+   "Ζουπανία του Ζάνταρ",
+   "Ζουπανία του Κάρλοβατς",
+   "Ζουπανία του Μετζίμουριε",
+   "Ζουπανία του Μπιέλοβαρ-Μπιλόγκορα",
+   "Ζουπανία του Μπροντ-Ποσάβινα",
+   "Ζουπανία του Ντούμπροβνικ-Νέρετβα",
+   "Ζουπανία του Πρίμοριε-Γκόρσκι Κόταρ",
+   "Ζουπανία του Σίμπενικ-Κνιν",
+   "Ζουπανία του Σίσακ-Μοσλάβινα",
+   "Ζουπανία του Σπλιτ-Δαλματίας"
+  ],
+  "en": [
+   "Bjelovar-Bilogora County",
+   "Brod-Posavina County",
+   "Dubrovnik-Neretva County",
+   "Istria County",
+   "Karlovac County",
+   "Koprivnica-Križevci County",
+   "Krapina-Zagorje County",
+   "Lika-Senj County",
+   "Međimurje County",
+   "Osijek-Baranja County",
+   "Požega-Slavonia County",
+   "Primorje-Gorski Kotar County",
+   "Sisak-Moslavina County",
+   "Split-Dalmatia County",
+   "Varaždin County",
+   "Virovitica-Podravina County",
+   "Vukovar-Srijem County",
+   "Zadar County",
+   "Zagreb",
+   "Zagreb County",
+   "Šibenik-Knin County"
+  ],
+  "eo": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva",
+   "Istrio",
+   "Karlovac",
+   "Koprivnica-Križevci",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranja",
+   "Požega-Slavonio",
+   "Primorje-Gorski kotar",
+   "Sisak-Moslavina",
+   "Split-Dalmatio",
+   "Varaždin",
+   "Virovitica-Podravina",
+   "Vukovar-Srijem",
+   "Zadar",
+   "Zagreba provinco",
+   "Zagrebo",
+   "Šibenik-Knin"
+  ],
+  "es": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva",
+   "Istria",
+   "Karlovac",
+   "Koprivnica-Križevci",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranja",
+   "Požega-Eslavonia",
+   "Sisak-Moslavina",
+   "Split-Dalmacia",
+   "Varaždin",
+   "Virovitica-Podravina",
+   "Vukovar-Srijem",
+   "Zadar",
+   "Zagreb",
+   "condado de Primorje-Gorski Kotar",
+   "Šibenik-Knin"
+  ],
+  "et": [
+   "Bjelovari-Bilo gora maakond",
+   "Brodi-Posavina maakond",
+   "Dubrovniki-Neretva maakond",
+   "Istra maakond",
+   "Karlovaci maakond",
+   "Koprivnica-Križevci maakond",
+   "Krapina-Zagorje maakond",
+   "Lika-Senji maakond",
+   "Međimurje maakond",
+   "Osijeki-Baranja maakond",
+   "Požega-Slavoonia maakond",
+   "Primorje-Gora maakond",
+   "Sisaki-Moslavina maakond",
+   "Spliti-Dalmaatsia maakond",
+   "Varaždini maakond",
+   "Virovitica-Podravina maakond",
+   "Vukovari-Srijemi maakond",
+   "Zadari maakond",
+   "Zagreb",
+   "Zagrebi maakond",
+   "Šibeniki-Knini maakond"
+  ],
+  "eu": [
+   "Bjelovar-Bilogora eskualdea",
+   "Brod-Posavina eskualdea",
+   "Dubrovnik-Neretva eskualdea",
+   "Istria eskualdea",
+   "Karlovac eskualdea",
+   "Koprivnica-Križevci eskualdea",
+   "Krapina-Zagorje eskualdea",
+   "Lika-Senj eskualdea",
+   "Međimurje eskualdea",
+   "Osijek-Baranja eskualdea",
+   "Požega-Eslavonia eskualdea",
+   "Primorje-Gorski Kotar eskualdea",
+   "Sisak-Moslavina eskualdea",
+   "Split-Dalmazia eskualdea",
+   "Varaždin eskualdea",
+   "Virovitica-Podravina eskualdea",
+   "Vukovar-Syrmia eskualdea",
+   "Zadar eskualdea",
+   "Zagreb",
+   "Zagreb eskualdea",
+   "Šibenik-Knin eskualdea"
+  ],
+  "fa": [
+   "استان پریموری-گورسکی",
+   "ایالت اوسییک-بارانجا",
+   "ایالت زادار",
+   "ایالت زاگرب",
+   "ایالت واراژدین",
+   "ایالت کارلوواک",
+   "ایستریا",
+   "برد پساوینا",
+   "بیلوار-بیلگرا",
+   "دوبروونیک نرتوا",
+   "زاگرب",
+   "شهرستان اسپلیت-دالماسی",
+   "شهرستان سیساک-موسلاوینا",
+   "شهرستان شیبنیک-کنین",
+   "شهرستان لیکا-سنی",
+   "شهرستان مجیموریه",
+   "شهرستان ووکوار اسریجم",
+   "شهرستان ویروویتیتسا-پودراوینا",
+   "شهرستان پوژگا-اسلاونیا",
+   "کراپینا-زاگریه",
+   "کپریونیتسا-کریژوتسی"
+  ],
+  "fi": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva",
+   "Istrian piirikunta",
+   "Karlovac",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranja",
+   "Požega-Slavonia",
+   "Primorje-Gorski Kotar",
+   "Sisak-Moslavina",
+   "Split-Dalmatia",
+   "Varaždinin piirikunta",
+   "Virovitica-Podravina",
+   "Vukovar-Syrmia",
+   "Zadarin piirikunta",
+   "Zagreb",
+   "Šibenik-Knin",
+   "‎Koprivnica-Križevci"
+  ],
+  "fj": [
+   "Zagreb"
+  ],
+  "fo": [
+   "Zagreb"
+  ],
+  "fr": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Comitat d'Istrie",
+   "Dubrovnik-Neretva",
+   "Karlovac",
+   "Koprivnica-Križevci",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranja",
+   "Požega-Slavonie",
+   "Primorje-Gorski Kotar",
+   "Sisak-Moslavina",
+   "Split-Dalmatie",
+   "Varaždin",
+   "Virovitica-Podravina",
+   "Vukovar-Syrmie",
+   "Zadar",
+   "Zagreb",
+   "Šibenik-Knin"
+  ],
+  "ga": [
+   "Contae Bjelovar-Bilogora",
+   "Contae Brod-Posavina",
+   "Contae Dubrovnik-Neretva",
+   "Contae Karlovac",
+   "Contae Koprivnica-Križevci",
+   "Contae Krapina-Zagorje",
+   "Contae Lika-Senj",
+   "Contae Međimurje",
+   "Contae Osijek-Baranja",
+   "Contae Požega-Slavonia",
+   "Contae Primorje-Gorski Kotar",
+   "Contae Sisak-Moslavina",
+   "Contae Split-Dalmatia",
+   "Contae Ságrab",
+   "Contae Varaždin",
+   "Contae Virovitica-Podravina",
+   "Contae Vukovar-Syrmia",
+   "Contae Zadar",
+   "Contae Šibenik-Knin",
+   "Ságrab",
+   "an Istria Chrótach"
+  ],
+  "gl": [
+   "Condado de Istria",
+   "Zagreb"
+  ],
+  "gu": [
+   "આઇસ્ટ્રિયા કાઉન્ટી",
+   "ઓસ્જેક-બારંજા કાઉન્ટી",
+   "કાર્લોવાક કાઉન્ટી",
+   "કોપ્રીવ્નિકા-ક્રિઝેવ્કી કાઉન્ટી",
+   "ક્રેપીના-ઝાગોર્જે કાઉન્ટી",
+   "જ઼ાગ્રેબ",
+   "ઝાગ્રેબ કાઉન્ટી",
+   "ઝેડર કાઉન્ટી",
+   "ડુબ્રૉવૉનિક-નેરેટ્વા કાઉન્ટી",
+   "પોઝેગા-સ્લેવોનિયા કાઉન્ટી",
+   "પ્રિમોર્જે-ગોર્સ્કી કોટાર કાઉન્ટી",
+   "બ્જેલોવર-બિલોગોરા કાઉન્ટી",
+   "બ્રોડ-પોસવિના કાઉન્ટી",
+   "મેડીમુરજે કાઉન્ટી",
+   "લિકા-સેંજ કાઉન્ટી",
+   "વકોવર-સિરમિઆ કાઉન્ટી",
+   "વરાઝડિન કાઉન્ટી",
+   "વિરોવિટિકા-પોડ્રાવીના કાઉન્ટી",
+   "સિબેનીક-નિન કાઉન્ટી",
+   "સિસેક-મોસ્લાવિના કાઉન્ટી",
+   "સ્પ્લિટ-ડલ્માટિયા કાઉન્ટી"
+  ],
+  "ha": [
+   "Zagreb"
+  ],
+  "he": [
+   "ברוד-פוזבינה",
+   "זאגרב",
+   "מחוז דוברובניק-נרטבה",
+   "מחוז זאדר",
+   "מחוז ליקה-סני",
+   "מחוז סיסאק-מוסלאבינה",
+   "מחוז קופריבניצה-קריז'בצי",
+   "מחוז קרלובץ",
+   "מחוז שיבניק-קנין",
+   "פרימוריה-גורה"
+  ],
+  "hi": [
+   "इस्ट्रिया काउंटी",
+   "ओसिएक-बरान्खा काउंटी",
+   "कार्लोवैक काउंटी",
+   "कोप्रिव्निका-क्रिझेव्की काउंटी",
+   "क्रापिना-ज़गोरिए काउंटी",
+   "ज़दार काउंटी",
+   "ज़ाग्रेब",
+   "ज़ाग्रेब काउंटी",
+   "डूब्रोव्निक-नेरेट्वा काउंटी",
+   "पोजेगा-स्लावोनिया काउंटी",
+   "प्रिमोर्ये-गर्स्की कोटार काउंटी",
+   "बिएलोवर-बिलोगोरा काउंटी",
+   "ब्रोड-पोसाविना काउंटी",
+   "मेडीमुर्जे काउंटी",
+   "लिका-सेंज काउंटी",
+   "वराज़दिन काउंटी",
+   "विरोविटिका-पॉडराविना काउंटी",
+   "वोकोवर-सीरमिया काउंटी",
+   "सिबिनिक-निन काउंटी",
+   "सिसाक-मोस्लाविना काउंटी",
+   "स्प्लिट-डालमेशिया काउंटी"
+  ],
+  "hr": [
+   "Bjelovarsko-bilogorska županija",
+   "Brodsko-posavska županija",
+   "Dubrovačko-neretvanska županija",
+   "Istarska županija",
+   "Karlovačka županija",
+   "Koprivničko-križevačka županija",
+   "Krapinsko-zagorska županija",
+   "Ličko-senjska županija",
+   "Međimurska županija",
+   "Osječko-baranjska županija",
+   "Požeško-slavonska županija",
+   "Primorsko-goranska županija",
+   "Sisačko-moslavačka županija",
+   "Splitsko-dalmatinska županija",
+   "Varaždinska županija",
+   "Virovitičko-podravska županija",
+   "Vukovarsko-srijemska županija",
+   "Zadarska županija",
+   "Zagreb",
+   "Zagrebačka županija",
+   "Šibensko-kninska županija"
+  ],
+  "ht": [
+   "Zagreb"
+  ],
+  "hu": [
+   "Belovár-Bilogora megye",
+   "Bród-Szávamente megye",
+   "Dubrovnik-Neretva megye",
+   "Eszék-Baranya megye",
+   "Isztria megye",
+   "Kapronca-Kőrös megye",
+   "Krapina-Zagorje megye",
+   "Károlyváros megye",
+   "Lika-Zengg megye",
+   "Muraköz megye",
+   "Pozsega-Szlavónia megye",
+   "Split-Dalmácia megye",
+   "Sziszek-Monoszló megye",
+   "Tengermellék-Hegyvidék megye",
+   "Varasd megye",
+   "Verőce-Drávamente megye",
+   "Vukovár-Szerém megye",
+   "Zágráb",
+   "Zágráb megye",
+   "Zára megye",
+   "Šibenik-Knin megye"
+  ],
+  "hy": [
+   "Դուբրովնիկ Ներետվա",
+   "Զագրեբ",
+   "Զադար",
+   "Իստրիա",
+   "Լիչկո Սենսկա",
+   "Կարլովաչկա",
+   "Մեջիմուրսկա",
+   "Շիբենիկ Կնին",
+   "Պրիմորսկո Գորանսկա",
+   "Սպլիտսկո Դալմատինսկա"
+  ],
+  "id": [
+   "Kabupaten Bjelovar-Bilogora",
+   "Kabupaten Brod-Posavina",
+   "Kabupaten Dubrovnik-Neretva",
+   "Kabupaten Istria",
+   "Kabupaten Koprivnica-Križevci",
+   "Kabupaten Krapina-Zagorje",
+   "Kabupaten Lika-Senj",
+   "Kabupaten Međimurje",
+   "Kabupaten Osijek-Baranja",
+   "Kabupaten Požega-Slavonia",
+   "Kabupaten Primorje-Gorski Kotar",
+   "Kabupaten Sisak-Moslavina",
+   "Kabupaten Split-Dalmatia",
+   "Kabupaten Varaždin",
+   "Kabupaten Virovitica-Podravina",
+   "Kabupaten Vukovar-Syrmia",
+   "Kabupaten Zadar",
+   "Kabupaten Zagreb",
+   "Kabupaten Šibenik-Knin",
+   "Wilayah Karlovac",
+   "Zagreb"
+  ],
+  "is": [
+   "Zagreb"
+  ],
+  "it": [
+   "Zagabria",
+   "regione del Međimurje",
+   "regione della Lika e di Segna",
+   "regione di Bjelovar e della Bilogora",
+   "regione di Brod e della Posavina",
+   "regione di Karlovac",
+   "regione di Koprivnica e Križevci",
+   "regione di Krapina e dello Zagorje",
+   "regione di Osijek e della Baranja",
+   "regione di Požega e della Slavonia",
+   "regione di Sebenico e Tenin",
+   "regione di Sisak e della Moslavina",
+   "regione di Varaždin",
+   "regione di Virovitica e della Podravina",
+   "regione di Vukovar e della Sirmia",
+   "regione di Zagabria",
+   "regione istriana",
+   "regione litoraneo-montana",
+   "regione raguseo-narentana",
+   "regione spalatino-dalmata",
+   "regione zaratina"
+  ],
+  "ja": [
+   "イストラ郡",
+   "オシエク＝バラニャ郡",
+   "カルロヴァツ郡",
+   "クラピナ＝ザゴリエ郡",
+   "コプリヴニツァ＝クリジェヴツィ郡",
+   "ザグレブ",
+   "ザグレブ郡",
+   "ザダル郡",
+   "シサク＝モスラヴィナ郡",
+   "シベニク＝クニン郡",
+   "スプリト＝ダルマチア郡",
+   "ドゥブロヴニク＝ネレトヴァ郡",
+   "ビェロヴァル＝ビロゴラ郡",
+   "ブロド＝ポサヴィナ郡",
+   "プリモリェ＝ゴルスキ・コタル郡",
+   "ポジェガ＝スラヴォニア郡",
+   "メジムリェ郡",
+   "リカ＝セニ郡",
+   "ヴァラジュディン郡",
+   "ヴィロヴィティツァ＝ポドラヴィナ郡",
+   "ヴコヴァル＝スリイェム郡"
+  ],
+  "ka": [
+   "ბელოვარ-ბილოგორა",
+   "ბროდ-პოსავინა",
+   "დუბროვნიკ-ნერეტვა",
+   "ზაგრები",
+   "ზაგრების ოლქი",
+   "ზადარის ოლქი",
+   "ისტრია",
+   "კარლოვაცი"
+  ],
+  "kk": [
+   "Беловар-Билогора жупаниясы",
+   "Брод-Посавина жупаниясы",
+   "Вировитица-Подравина жупаниясы",
+   "Вуковар-Срем жупаниясы",
+   "Дубровник-Неретва жупаниясы",
+   "Загреб",
+   "Загреб жупаниясы",
+   "Задар жупаниясы",
+   "Истрия жупаниясы",
+   "Карловац жупаниясы",
+   "Копривница-Крижевци жупаниясы",
+   "Крапина-Загорье жупаниясы",
+   "Лика-Сень жупаниясы",
+   "Меджимурье жупаниясы",
+   "Пожега-Славония жупаниясы",
+   "Приморье-Горски Котар жупаниясы",
+   "Сисак-Мославина жупаниясы",
+   "Сплит-Далмация жупаниясы",
+   "Шибеник-Книн жупаниясы"
+  ],
+  "kn": [
+   "ಇಸ್ಟ್ರಿಯಾ ಕೌಂಟಿ",
+   "ಒಸಿಜೆಕ್-ಬರಾನ್ಜಾ ಕೌಂಟಿ",
+   "ಕಾರ್ಲೋವಾಕ್ ಕೌಂಟಿ",
+   "ಕೊಪ್ರಿನಿಕಾ-ಕ್ರಿಜ್ಜೆವಿ ಕೌಂಟಿ",
+   "ಕ್ರಾಪಿನಾ-ಝಗೋರ್ಜೆ ಕೌಂಟಿ",
+   "ಝಗ್ರೇಬ್",
+   "ಝದರ್ ಕೌಂಟಿ",
+   "ಝಾಗ್ರೆಬ್ ಕೌಂಟಿ",
+   "ಡುಬ್ರೊವ್ನಿಕ್-ನೆರೆಟ್ವಾ ಕೌಂಟಿ",
+   "ಪೋಜೆಗಾ-ಸ್ಲಾವೊನಿಯಾ ಕೌಂಟಿ",
+   "ಪ್ರಿಮೊರ್ಜೆ-ಗೋರ್ಸ್ಕಿ ಕೊಟಾರ್ ಕೌಂಟಿ",
+   "ಬೆಲೋವೊವರ್-ಬಿಲೋಗೊರಾ ಕೌಂಟಿ",
+   "ಬ್ರಾಡ್-ಪೊಸವಿನಾ ಕೌಂಟಿ",
+   "ಮೆಡಿಮೂರ್ಜೆ ಕೌಂಟಿ",
+   "ಲಿಕಾ-ಸೆನ್ಜ್ ಕೌಂಟಿ",
+   "ವಾರಾಜ್ಡಿನ್ ಕೌಂಟಿ",
+   "ವಿವೊರೊಟಿಕಾ-ಪೊಡ್ರವಿನಿ ಕೌಂಟಿ",
+   "ವುಕೋವರ್ -ಸಿರ್ಮಿಯಾ ಕೌಂಟಿ",
+   "ಸಿಬೆನಿಕ್-ನಿನ್ ಕೌಂಟಿ",
+   "ಸಿಸಾಕ್-ಮೊಸ್ಲಾವಿನಿ ಕೌಂಟಿ",
+   "ಸ್ಪ್ಲಿಟ್-ಡಾಲ್ಮಾಟಿಯಾ ಕೌಂಟಿ"
+  ],
+  "ko": [
+   "두브로브니크네레트바주",
+   "리카센주",
+   "메지무레주",
+   "바라주딘주",
+   "벨로바르빌로고라주",
+   "부코바르스리옘주",
+   "브로드포사비나주",
+   "비로비티차포드라비나주",
+   "스플리트달마티아주",
+   "시베니크크닌주",
+   "시사크모슬라비나주",
+   "오시예크바라냐주",
+   "이스트라주",
+   "자그레브",
+   "자그레브주",
+   "자다르주",
+   "카를로바츠주",
+   "코프리브니차크리제브치주",
+   "크라피나자고레주",
+   "포제가슬라보니아주",
+   "프리모레고르스키코타르주"
+  ],
+  "ku": [
+   "Zagreb"
+  ],
+  "ky": [
+   "Загреб"
+  ],
+  "lb": [
+   "Zagreb"
+  ],
+  "lo": [
+   "ຊາເກຣບ"
+  ],
+  "lt": [
+   "Bjelovaro–Bilogoros apskritis",
+   "Brodo–Posavinos apskritis",
+   "Dubrovnikų–Neretvos apskritis",
+   "Istrijos apskritis",
+   "Karlovaco apskritis",
+   "Koprivnicų–Križevcų apskritis",
+   "Krapinos–Zagorjės apskritis",
+   "Likos–Senio apskritis",
+   "Medžimurjės apskritis",
+   "Osijeko–Baranijos apskritis",
+   "Požegos–Slavonijos apskritis",
+   "Primorjės–Kalnų Kotaro apskritis",
+   "Sisako–Moslavinos apskritis",
+   "Splito–Dalmatijos apskritis",
+   "Varaždino apskritis",
+   "Viroviticos–Podravinos apskritis",
+   "Vukovaro–Srijemo apskritis",
+   "Zadaro apskritis",
+   "Zagrebas",
+   "Zagrebo apskritis",
+   "Šibeniko–Knino apskritis"
+  ],
+  "lv": [
+   "Bjelovaras-Bilogoras župānija",
+   "Brodas-Posavinas župānija",
+   "Dubrovnikas-Neretvas župānija",
+   "Istrijas župānija",
+   "Karlovacas župānija",
+   "Koprivnica Križevci župānija",
+   "Krapinas-Zagorjes župānija",
+   "Likas-Seņas župānija",
+   "Medžimurjes župānija",
+   "Osijekas-Baranjas župānija",
+   "Požegas-Slavonskas župānija",
+   "Primorskas-Goranskas župānija",
+   "Sisakas-Moslavinas župānija",
+   "Splitas-Dalmācijas župānija",
+   "Varaždinas župānija",
+   "Viroviticas–Podravinas župānija",
+   "Vukovaras-Srijemas župānija",
+   "Zadaras župānija",
+   "Zagreba",
+   "Zagrebas župānija",
+   "Šibenikas-Kninas županija"
+  ],
+  "mg": [
+   "Zagreb"
+  ],
+  "mi": [
+   "Zagreb"
+  ],
+  "mk": [
+   "Бродско-посавска жупанија",
+   "Бјеловарско-билогорска жупанија",
+   "Вараждинска жупанија",
+   "Вировитичко-подравска жупанија",
+   "Вуковарско-сремска жупанија",
+   "Дубровничко-неретванска жупанија",
+   "Загреб",
+   "Загрепска жупанија",
+   "Задарска жупанија",
+   "Истарска жупанија",
+   "Карловачка жупанија",
+   "Копривничко-крижевачка жупанија",
+   "Крапинско-загорска жупанија",
+   "Личко-сењска жупанија",
+   "Меѓимурска жупанија",
+   "Осиечко-барањска жупанија",
+   "Пожешко-славонска жупанија",
+   "Приморско-горска жупанија",
+   "Сисачко-мославачка жупанија",
+   "Сплитско-далматинска жупанија",
+   "Шибенско-книнска жупанија"
+  ],
+  "ml": [
+   "സാഗ്രെബ്"
+  ],
+  "mn": [
+   "Загреб"
+  ],
+  "mr": [
+   "इस्रीया काउंटी",
+   "ओस्जेक-बारानजा काउंटी",
+   "कार्लोव्हॅक काउंटी",
+   "कोप्रिविन्का-क्रीझेव्हि काउंटी",
+   "क्रिपाना-ज़गोर्जे काउंटी",
+   "झगाबेब काउंटी",
+   "झदर काउंटी",
+   "झाग्रेब",
+   "डबरोवनिक-नेरेवा काउंटी",
+   "पोझेगा-स्लाव्होनिया काउंटी",
+   "प्रमोरेस-गर्स्की कोटार काउंटी",
+   "बेंजोवर- बिलोगोरा काउंटी",
+   "ब्रॉड-पोसाव्हिना काउंटी",
+   "मेगेमूर्जे काउंटी",
+   "लिका-सेनज काउंटी",
+   "वक्वेर-सिरिमीया काउंटी",
+   "वाराझेडीन काउंटी",
+   "विरोविटिका-पोड्राविना काउंटी",
+   "सिबिनिक-निन काउंटी",
+   "सिसॅक-मोसलविणा काउंटी",
+   "स्प्लिट-डल्मॅटिया काउंटी"
+  ],
+  "ms": [
+   "Bjelovar-Bilogora County",
+   "Daerah Brod-Posavina",
+   "Daerah Krapina-Zagorje",
+   "Dubrovnik-Neretva County",
+   "Istria County",
+   "Karlovac County",
+   "Koprivnica-Krizevci County",
+   "Lika-Senj County",
+   "Medimurje County",
+   "Osijek-Baranja County",
+   "Pozega-Slavonia County",
+   "Primorje-Gorski Kotar County",
+   "Sibenik-Knin County",
+   "Sisak-Moslavina County",
+   "Split-Dalmatia County",
+   "Varazdin County",
+   "Virovitica-Podravina County",
+   "Vukovar-Syrmia County",
+   "Zadar County",
+   "Zagreb",
+   "Zagreb County"
+  ],
+  "mt": [
+   "Kontea ta' Split-Dalmazja",
+   "Kontea ta' Šibenik-Knin",
+   "Żagreb"
+  ],
+  "nb": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva",
+   "Istria",
+   "Karlovac",
+   "Koprivnica-Križevci",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranja",
+   "Požega-Slavonia",
+   "Primorje-Gorski Kotar",
+   "Sisak-Moslavina",
+   "Split-Dalmatia",
+   "Varaždin",
+   "Virovitica-Podravina",
+   "Vukovar-Syrmia",
+   "Zadar",
+   "Zagreb",
+   "Šibenik-Knin"
+  ],
+  "ne": [
+   "जग्रिब"
+  ],
+  "nl": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva",
+   "Istrië",
+   "Karlovac",
+   "Koprivnica-Križevci",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranja",
+   "Požega-Slavonië",
+   "Primorje-Gorski Kotar",
+   "Sisak-Moslavina",
+   "Split-Dalmatië",
+   "Varaždin",
+   "Virovitica-Podravina",
+   "Vukovar-Srijem",
+   "Zadar",
+   "Zagreb",
+   "Šibenik-Knin"
+  ],
+  "pa": [
+   "ਜ਼ਾਗਰਬ"
+  ],
+  "pl": [
+   "Zagrzeb",
+   "Żupania bielowarsko-bilogorska",
+   "Żupania brodzko-posawska",
+   "Żupania dubrownicko-neretwiańska",
+   "Żupania istryjska",
+   "Żupania karlowacka",
+   "Żupania kopriwnicko-kriżewczyńska",
+   "Żupania krapińsko-zagorska",
+   "Żupania licko-seńska",
+   "Żupania medzimurska",
+   "Żupania osijecko-barańska",
+   "Żupania pożedzko-slawońska",
+   "Żupania primorsko-gorska",
+   "Żupania sisacko-moslawińska",
+   "Żupania splicko-dalmatyńska",
+   "Żupania szybenicko-knińska",
+   "Żupania varażdińska",
+   "Żupania virowiticko-podrawska",
+   "Żupania vukowarsko-srijemska",
+   "Żupania zadarska",
+   "Żupania zagrzebska"
+  ],
+  "ps": [
+   "زګريب"
+  ],
+  "pt": [
+   "Condado Litoral-Serrano",
+   "Condado de Bjelovar-Bilogora",
+   "Condado de Brod-Posavina",
+   "Condado de Karlovac",
+   "Condado de Koprivnica-Križevci",
+   "Condado de Krapina-Zagorje",
+   "Condado de Lika-Senj",
+   "Condado de Međimurje",
+   "Condado de Osijek-Barânia",
+   "Condado de Požega-Eslavônia",
+   "Condado de Sisak-Moslavina",
+   "Condado de Split-Dalmácia",
+   "Condado de Varaždin",
+   "Condado de Virovitica-Podravina",
+   "Condado de Vukovar-Sírmia",
+   "Condado de Zadar",
+   "Condado de Zagreb",
+   "Condado de Ístria",
+   "Condado de Šibenik-Knin",
+   "Dubrovnik-Neretva",
+   "Zagreb"
+  ],
+  "qu": [
+   "Zagreb"
+  ],
+  "ro": [
+   "Istria",
+   "Lika-Senj",
+   "Primorje-Gorski Kotar",
+   "Vukovar-Srijem",
+   "Zagreb",
+   "cantonul Bjelovar-Bilogora",
+   "cantonul Brod-Posavina",
+   "cantonul Dubrovnik-Neretva",
+   "cantonul Karlovac",
+   "cantonul Koprivnica-Križevci",
+   "cantonul Krapina-Zagorje",
+   "cantonul Međimurje",
+   "cantonul Osijek-Baranja",
+   "cantonul Požega-Slavonia",
+   "cantonul Sisak-Moslavina",
+   "cantonul Split-Dalmația",
+   "cantonul Varaždin",
+   "cantonul Virovitica-Podravina",
+   "cantonul Zadar",
+   "cantonul Zagreb",
+   "cantonul Šibenik-Knin"
+  ],
+  "ru": [
+   "Беловарско-Билогорская жупания",
+   "Бродско-Посавская жупания",
+   "Вараждинская жупания",
+   "Вировитицко-Подравская жупания",
+   "Вуковарско-Сремская жупания",
+   "Дубровницко-Неретванская жупания",
+   "Загреб",
+   "Загребская жупания",
+   "Задарская жупания",
+   "Истрийская жупания",
+   "Карловачка",
+   "Копривницко-Крижевацкая жупания",
+   "Крапинско-Загорская жупания",
+   "Лицко-Сеньская жупания",
+   "Меджумурская жупания",
+   "Осиецко-Бараньская жупания",
+   "Пожежско-Славонская жупания",
+   "Приморско-Горанская жупания",
+   "Сисацко-Мославинская жупания",
+   "Сплитско-Далматинская жупания",
+   "Шибенско-Книнская жупания"
+  ],
+  "rw": [
+   "Zagreb"
+  ],
+  "sd": [
+   "زغرب"
+  ],
+  "si": [
+   ", බ්‍රොඩ් - පොසවිනා ප්‍රාන්තය",
+   "ඉස්ට්‍රියා ප්‍රාන්තය",
+   "ඔසිජෙක්-බරන්ජා ප්‍රාන්තය",
+   "කර්ලොවැක් ප්‍රාන්තය",
+   "ක්රපිනා-සගොර්ජේ ප්‍රාන්තය",
+   "කොප්රිවින්කා-ක්‍රිසේව්සි ප්‍රාන්තය",
+   "ඩබ්රෝව්නික් නෙරෙට්වා ප්‍රාන්තය",
+   "ප්‍රිමොර්ජේ-ගොර්ස්කි කොටාර් ප්‍රාන්තය",
+   "පොසේගා ස්ලැවෝනියා ප්‍රාන්තය",
+   "බ්ජෙලොවාර්-බිලොගොරා ප්‍රාන්තය",
+   "මෙඩිමුර්ජේ ප්‍රාන්තය",
+   "ලිකා-සේන්ජ් ප්‍රාන්තය",
+   "වරස්ඩින් ප්‍රාන්තය",
+   "විරෝවිටිකා -පොද්‍රවිනා ප්‍රාන්තය",
+   "වුකොවර්-සිර්මියා ප්‍රාන්තය",
+   "සග්‍රෙබ් ප්‍රාන්තය",
+   "සඩාර් ප්‍රාන්තය",
+   "ස්ප්ලිට් ඩල්මටියා ප්‍රාන්තය",
+   "සාග්‍රබ්",
+   "සිබෙනික්-ක්නින් ප්‍රාන්තය",
+   "සිසක්-මොස්ලවිනා ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Bjelovarsko-bilogorská župa",
+   "Brodsko-posávska župa",
+   "Dubrovnícko-neretvianska župa",
+   "Istrijská župa",
+   "Karlovecká župa",
+   "Koprivnicko-križevatská župa",
+   "Krapinsko-zagorská župa",
+   "Licko-senjská župa",
+   "Medzimurská župa",
+   "Osijecko-baranjská župa",
+   "Požecko-slavónska župa",
+   "Prímorsko-gorskokotarská župa",
+   "Sisacko-moslavinská župa",
+   "Splitsko-dalmatínska župa",
+   "Varaždínska župa",
+   "Viroviticko-podrávska župa",
+   "Vukovarsko-sriemska župa",
+   "Zadarská župa",
+   "Záhreb",
+   "Záhrebská župa",
+   "Šibenicko-kninská župa"
+  ],
+  "sl": [
+   "Bjelovarsko-bilogorska županija",
+   "Brodsko-posavska županija",
+   "Dubrovniško-neretvanska županija",
+   "Istrska županija",
+   "Karlovška županija",
+   "Koprivničko-križevaška županija",
+   "Krapinsko-zagorska županija",
+   "Liško-senjska županija",
+   "Medžimurska županija",
+   "Osiješko-baranjska županija",
+   "Požeško-slavonska županija",
+   "Primorsko-goranska županija",
+   "Siško-moslavška županija",
+   "Splitsko-dalmatinska županija",
+   "Varaždinska županija",
+   "Virovitiško-podravska županija",
+   "Vukovarsko-srijemska županija",
+   "Zadarska županija",
+   "Zagreb",
+   "Zagrebška županija",
+   "Šibensko-kninska županija"
+  ],
+  "sn": [
+   "Zagreb"
+  ],
+  "sq": [
+   "Zagrebi",
+   "Zhupania Pozhega-Sllavonia",
+   "Zhupania bregdetaro-malore",
+   "Zhupania e Bjellovarit dhe Billogorit",
+   "Zhupania e Brodit dhe Posavinës",
+   "Zhupania e Dubrovnikut dhe Neretvës",
+   "Zhupania e Istrës",
+   "Zhupania e Karllovcit",
+   "Zhupania e Kninit dhe Shibenikut",
+   "Zhupania e Koprivnicës dhe Krizhevcit",
+   "Zhupania e Likës dhe Senjit",
+   "Zhupania e Megjimurës",
+   "Zhupania e Osijekut dhe Baranjës",
+   "Zhupania e Sisakut dhe Mosllovaçës",
+   "Zhupania e Splitit dhe e Dalmacisë",
+   "Zhupania e Varazhdinit",
+   "Zhupania e Viroviticës dhe Podravkës",
+   "Zhupania e Vukovarit dhe Sremit",
+   "Zhupania e Zagorës dhe Krapinës",
+   "Zhupania e Zagrebit",
+   "Zhupania e Zarës"
+  ],
+  "sr": [
+   "Бродско-посавска жупанија",
+   "Бјеловарско-билогорска жупанија",
+   "Вараждинска жупанија",
+   "Вировитичко-подравска жупанија",
+   "Вуковарско-сријемска жупанија",
+   "Дубровачко-неретванска жупанија",
+   "Загреб",
+   "Загребачка жупанија",
+   "Задарска жупанија",
+   "Истарска жупанија",
+   "Карловачка жупанија",
+   "Копривничко-крижевачка жупанија",
+   "Крапинско-загорска жупанија",
+   "Личко-сењска жупанија",
+   "Међимурска жупанија",
+   "Осјечко-барањска жупанија",
+   "Пожешко-славонска жупанија",
+   "Приморско-горанска жупанија",
+   "Сисачко-мославачка жупанија",
+   "Сплитско-далматинска жупанија",
+   "Шибенско-книнска жупанија"
+  ],
+  "st": [
+   "Zagreb"
+  ],
+  "sv": [
+   "Bjelovar-Bilogoras län",
+   "Brod-Posavinas län",
+   "Dubrovnik-Neretvas län",
+   "Istriens län",
+   "Karlovacs län",
+   "Koprivnica-Križevcis län",
+   "Krapina-Zagorjes län",
+   "Lika-Senjs län",
+   "Međimurjes län",
+   "Osijek-Baranjas län",
+   "Požega-Slavoniens län",
+   "Primorje-Gorski kotars län",
+   "Sisak-Moslavinas län",
+   "Split-Dalmatiens län",
+   "Varaždins län",
+   "Virovitica-Podravinas län",
+   "Vukovar-Srijems län",
+   "Zadars län",
+   "Zagreb",
+   "Zagrebs län",
+   "Šibenik-Knins län"
+  ],
+  "sw": [
+   "Zagreb"
+  ],
+  "ta": [
+   "இஸ்திரியா கவுண்டி",
+   "ஓசிஜேக் -பரஞ்சா கவுண்டி",
+   "கார்லோவக் கவுண்டி",
+   "கோப்ரிவனிக்கா -க்ரிஸிவசி கவுண்டி",
+   "க்ராபினா - சகோரஜே கவுண்டி",
+   "சக்ரேப் கவுண்டி",
+   "சடார் கவுண்டி",
+   "சாகிரேப்",
+   "சிசக்-மொஸில்லாவினா கவுண்டி",
+   "சிபேனிக் -கானின் கவுண்டி",
+   "துப்ரோவ்னிக் -நேரிட்டவா கவுண்டி",
+   "பிஜெலோவர் -பிலோகோரா கவுண்டி",
+   "பிரிமொர்ஜே -கோர்ஸ்கி கோட்டர் கவுண்டி",
+   "போஸிகா -ஸ்லாவோனியா கவுண்டி",
+   "ப்ரோட் -போசாவினா கவுண்டி",
+   "மெடிமிர்ஜே கவுண்டி",
+   "லிகா -செஞ் கவுண்டி",
+   "வரஸ்ட்டின் கவுண்டி",
+   "விப்ரோவிடிகா -போட்றாவினா கவுண்டி",
+   "வுக்கோவைர் -சிறுமியா கவுண்டி",
+   "ஸ்ப்ளிட் -டால்மதிஆ கவுண்டி"
+  ],
+  "te": [
+   "ఇస్ట్రియా కౌంటీ",
+   "ఓసిజెక్-బరాంజా కౌంటీ",
+   "కార్లోవాక్ కౌంటీ",
+   "కోప్రివినికా-క్రిజేవ్చీ కౌంటీ",
+   "క్రాపినా-జాగోర్యే కౌంటీ",
+   "జగ్రేబ్",
+   "జాగ్రెబ్ కౌంటీ",
+   "జాదర్ కౌంటీ",
+   "డుబ్రావోనిక్-నెరెట్వా కౌంటీ",
+   "పోజెగా-స్లావోనియా కౌంటీ",
+   "ప్రైమోర్జె-గోర్స్కీ కోటార్ కౌంటీ",
+   "బెజెలోవర్-బిలోగ్రా కౌంటీ",
+   "బ్రాడ్-పోసావినా కౌంటీ",
+   "మెడిముర్జె కౌంటీ",
+   "లికా-సెంజ్ కౌంటీ",
+   "వారాజ్డిన్ కౌంటీ",
+   "విరోవిటికా-పోడ్రావినా కౌంటీ",
+   "వుకోవర్-సిమియా కౌంటీ",
+   "సిబెనిక్-క్నిన్ కౌంటీ",
+   "సిసాక్-మోస్లావినా కౌంటీ",
+   "స్ప్లిట్-డాల్మాటియా కౌంటీ"
+  ],
+  "tg": [
+   "Загреб",
+   "Истриё",
+   "жупанияи Сплит-Далматия"
+  ],
+  "th": [
+   "ซาเกร็บ",
+   "เทศมณฑลกราปินา-ซากอริเย",
+   "เทศมณฑลกอปรีฟนิตซา-กรีเฌฟต์ซี",
+   "เทศมณฑลการ์ลอวัตส์",
+   "เทศมณฑลชิเบนีก-กนีน",
+   "เทศมณฑลซาดาร์",
+   "เทศมณฑลซาเกร็บ",
+   "เทศมณฑลซีซัก-ม็อสลาวินา",
+   "เทศมณฑลดูบรอฟนีก-เนเรตวา",
+   "เทศมณฑลบรอด-ปอซาวินา",
+   "เทศมณฑลบิเยลอวาร์-บิลอกอรา",
+   "เทศมณฑลปรีมอริเย-กอร์สกีกอตาร์",
+   "เทศมณฑลปอเฌกา-สลาโวเนีย",
+   "เทศมณฑลลีกา-เซญ",
+   "เทศมณฑลวารัฌดีน",
+   "เทศมณฑลวิรอวิติตซา-ปอดราวินา",
+   "เทศมณฑลวูกอวาร์-เซอร์เมีย",
+   "เทศมณฑลสปลิต-แดลเมเชีย",
+   "เทศมณฑลออซิเยก-บาราญา",
+   "เทศมณฑลอิสเตรีย",
+   "เทศมณฑลเมจิมูริเย"
+  ],
+  "tk": [
+   "Zagreb"
+  ],
+  "tl": [
+   "Lungsod ng Zagreb"
+  ],
+  "to": [
+   "Sākalepi"
+  ],
+  "tr": [
+   "Bjelovar-Bilogora",
+   "Brod-Posavina",
+   "Dubrovnik-Neretva",
+   "Karlovac Bölgesi",
+   "Koprivnica-Križevci",
+   "Krapina-Zagorje",
+   "Lika-Senj",
+   "Međimurje",
+   "Osijek-Baranya",
+   "Požega-Slavonija",
+   "Primorje-Gorski Kotar",
+   "Sisak-Moslavina",
+   "Split-Dalmaçya",
+   "Varaždin Bölgesi",
+   "Virovitica-Podravina",
+   "Vukovar-Syrmia",
+   "Zadar Bölgesi",
+   "Zagreb",
+   "Zagreb Bölgesi",
+   "İstriya",
+   "Šibenik-Knin"
+  ],
+  "tt": [
+   "Загреб",
+   "Истарска жупаниясе"
+  ],
+  "ug": [
+   "Zagréb"
+  ],
+  "uk": [
+   "Істрійська жупанія",
+   "Беловарсько-Білогорська жупанія",
+   "Бродсько-Посавська жупанія",
+   "Вараждинська жупанія",
+   "Вировитицько-Подравська жупанія",
+   "Вуковарсько-Сремська жупанія",
+   "Дубровницько-Неретванська жупанія",
+   "Загреб",
+   "Загребська жупанія",
+   "Задарська жупанія",
+   "Карловацька жупанія",
+   "Копривницько-Крижевецька жупанія",
+   "Крапинсько-Загорська жупанія",
+   "Лицько-Сенська жупанія",
+   "Меджимурська жупанія",
+   "Осієцько-Баранська жупанія",
+   "Пожезько-Славонська жупанія",
+   "Приморсько-Ґоранська жупанія",
+   "Сисацько-Мославинська жупанія",
+   "Сплітсько-Далматинська жупанія",
+   "Шибеницько-Книнська жупанія"
+  ],
+  "ur": [
+   "استریا کاؤنٹی",
+   "اوسیئک-بارانیا کاؤنٹی",
+   "برود-پوساوینا کاؤنٹی",
+   "بیئلووار-بیلوگورا کاؤنٹی",
+   "دوبروونیک-نیریتوا کاؤنٹی",
+   "زدار کاؤنٹی",
+   "زگریب",
+   "زگریب کاؤنٹی",
+   "سپلیت-دالماتیا کاؤنٹی",
+   "سیساک-موسلاوینا کاؤنٹی",
+   "شیبینک-کنین کاؤنٹی",
+   "لیکا-سینی کاؤنٹی",
+   "میجیموریے کاؤنٹی",
+   "واراژدن کاؤنٹی",
+   "ووکووار-سریئیم کاؤنٹی",
+   "ویروسیتیتسا-پودراوینا کاؤنٹی",
+   "پریموریے-گورسکی کوتار کاؤنٹی",
+   "پوژیگا-سلاونیا کاؤنٹی",
+   "کارلوواتس کاؤنٹی",
+   "کراپینا-زاکوریے کاؤنٹی",
+   "کوپریونیتسا-کریژیوتسی کاؤنٹی"
+  ],
+  "uz": [
+   "Zagreb"
+  ],
+  "vi": [
+   "Bjelovar-Bilogora Hạt",
+   "Brod – Posavina",
+   "Hạt Dubrovnik-Neretva",
+   "Hạt Istria",
+   "Hạt Karlovac",
+   "Hạt Koprivnica-Krizevci",
+   "Hạt Krapina-Zagorje",
+   "Hạt Lika-Senj",
+   "Hạt Osijek-Baranja",
+   "Hạt Pozega-Slavonia",
+   "Hạt Primorje-Gorski Kotar",
+   "Hạt Sibenik-Knin",
+   "Hạt Sisak-Moslavina",
+   "Hạt Split-Dalmatia",
+   "Hạt Varazdin",
+   "Hạt Virovitica-Podravina",
+   "Hạt Zadar",
+   "Međimurje",
+   "Vukovar-Syrmia Hạt",
+   "Zagreb"
+  ],
+  "yo": [
+   "Zagreb"
+  ],
+  "zh": [
+   "伊斯特拉县",
+   "伊斯特拉縣",
+   "克拉皮納-扎戈列縣",
+   "克拉皮纳-扎戈列县",
+   "別洛瓦爾-比洛戈拉縣",
+   "利卡-塞尼县",
+   "利卡-塞尼縣",
+   "别洛瓦尔-比洛戈拉县",
+   "卡尔洛瓦茨县",
+   "卡爾洛瓦茨縣",
+   "奥西耶克-巴拉尼亚县",
+   "奧西耶克-巴拉尼亞縣",
+   "布罗德-波萨维纳县",
+   "布羅德-波薩維納縣",
+   "希貝尼克-克寧縣",
+   "希贝尼克-克宁县",
+   "扎达尔县",
+   "扎達爾縣",
+   "斯普利特-达尔马提亚县",
+   "斯普利特-達爾馬提亞縣",
+   "札格雷布",
+   "杜布罗夫尼克-内雷特瓦县",
+   "杜布羅夫尼克-內雷特瓦縣",
+   "梅吉穆列县",
+   "梅吉穆列縣",
+   "武科瓦尔-斯里耶姆县",
+   "武科瓦爾-斯里耶姆縣",
+   "波热加-斯拉沃尼亚县",
+   "波熱加-斯拉沃尼亞縣",
+   "滨海-山区县",
+   "瓦拉日丁县",
+   "瓦拉日丁縣",
+   "科普里夫尼察-克里热夫齐县",
+   "科普里夫尼察-克里熱夫齊縣",
+   "維羅維蒂察-波德拉維納縣",
+   "维罗维蒂察-波德拉维纳县",
+   "萨格勒布",
+   "萨格勒布县",
+   "薩格勒布縣",
+   "錫薩克-莫斯拉維納縣",
+   "锡萨克-莫斯拉维纳县"
+  ],
+  "zu": [
+   "i-Zagreb"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Rijeka",
+   "Zagreb"
+  ],
+  "am": [
+   "ዛዳር",
+   "ዛግሬብ"
+  ],
+  "ar": [
+   "أسبالطو",
+   "أوسييك",
+   "رييكا",
+   "زادار",
+   "زغرب",
+   "فوكوفار"
+  ],
+  "az": [
+   "Osiek",
+   "Riyeka",
+   "Split",
+   "Vуkоvаr",
+   "Zadar",
+   "Zaqreb"
+  ],
+  "be": [
+   "Вукавар",
+   "Заграб",
+   "Задар",
+   "Осіек",
+   "Рыека",
+   "Спліт"
+  ],
+  "bg": [
+   "Вуковар",
+   "Загреб",
+   "Задар",
+   "Осиек",
+   "Риека",
+   "Сплит"
+  ],
+  "bn": [
+   "ওসিজেক",
+   "জাগরেব",
+   "জাদার",
+   "রিজেকা",
+   "স্প্লিত"
+  ],
+  "bo": [
+   "ཛག་རེབ།"
+  ],
+  "bs": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ca": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ckb": [
+   "ئۆسیێک",
+   "زادار",
+   "زاگرێب",
+   "ڕیێکا",
+   "ڤوکۆڤار"
+  ],
+  "cs": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Záhřeb"
+  ],
+  "cy": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Zadar",
+   "Zagreb"
+  ],
+  "da": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "de": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "el": [
+   "Όσιγιεκ",
+   "Βούκοβαρ",
+   "Ζάγκρεμπ",
+   "Ζάνταρ",
+   "Ριέκα",
+   "Σπλιτ"
+  ],
+  "en": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "eo": [
+   "Osijek",
+   "Rijeko",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagrebo"
+  ],
+  "es": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "et": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "eu": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "fa": [
+   "اسپلیت",
+   "اوسییک",
+   "رییکا",
+   "زادار",
+   "زاگرب",
+   "ووکوار"
+  ],
+  "fi": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "fj": [
+   "Zagreb"
+  ],
+  "fo": [
+   "Zagreb"
+  ],
+  "fr": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ga": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Ságrab",
+   "Vukovar",
+   "Zadar"
+  ],
+  "gl": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "gu": [
+   "ઓસાયજેક",
+   "જ઼ાગ્રેબ",
+   "ઝદર",
+   "રિયેકા",
+   "સ્પ્લિટ"
+  ],
+  "ha": [
+   "Rijeka",
+   "Split",
+   "Zadar, Croatia",
+   "Zagreb"
+  ],
+  "he": [
+   "אוסייק",
+   "ווקובאר",
+   "זאגרב",
+   "זאדאר",
+   "ספליט",
+   "רייקה"
+  ],
+  "hi": [
+   "ओसियेक",
+   "ज़ाग्रेब",
+   "ज़ादार",
+   "रियेका",
+   "वुकोवार",
+   "स्प्लित"
+  ],
+  "hr": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ht": [
+   "Zagreb"
+  ],
+  "hu": [
+   "Eszék",
+   "Fiume",
+   "Split",
+   "Vukovár",
+   "Zágráb",
+   "Zára"
+  ],
+  "hy": [
+   "Զագրեբ",
+   "Զադար",
+   "Ռիեկա",
+   "Սպլիտ",
+   "Վուկովար",
+   "Օսիեկ"
+  ],
+  "id": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "is": [
+   "Rijeka",
+   "Split",
+   "Zadar",
+   "Zagreb"
+  ],
+  "it": [
+   "Fiume",
+   "Osijek",
+   "Spalato",
+   "Vukovar",
+   "Zagabria",
+   "Zara"
+  ],
+  "ja": [
+   "オシエク",
+   "ザグレブ",
+   "ザダル",
+   "スプリト",
+   "リエカ",
+   "ヴコヴァル"
+  ],
+  "ka": [
+   "ვუკოვარი",
+   "ზაგრები",
+   "ზადარი",
+   "ოსიეკი",
+   "რიეკა",
+   "სპლიტი"
+  ],
+  "kk": [
+   "Загреб",
+   "Задар",
+   "Сплит"
+  ],
+  "kn": [
+   "ಒಸಿಜೆಕ್",
+   "ಝಗ್ರೇಬ್",
+   "ಝದರ್",
+   "ರಿಜೆಕ",
+   "ಸ್ಪ್ಲಿಟ್"
+  ],
+  "ko": [
+   "리예카",
+   "부코바르",
+   "스플리트",
+   "오시예크",
+   "자그레브",
+   "자다르"
+  ],
+  "ku": [
+   "Zagreb"
+  ],
+  "ky": [
+   "Загреб"
+  ],
+  "lb": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Zadar",
+   "Zagreb"
+  ],
+  "lo": [
+   "ຊາເກຣບ"
+  ],
+  "lt": [
+   "Osijekas",
+   "Rijeka",
+   "Splitas",
+   "Vukovaras",
+   "Zadaras",
+   "Zagrebas"
+  ],
+  "lv": [
+   "Osijeka",
+   "Rijeka",
+   "Splita",
+   "Vukovara",
+   "Zadara",
+   "Zagreba"
+  ],
+  "mg": [
+   "Zagreb"
+  ],
+  "mi": [
+   "Zagreb"
+  ],
+  "mk": [
+   "Вуковар",
+   "Загреб",
+   "Задар",
+   "Осиек",
+   "Риека",
+   "Сплит"
+  ],
+  "ml": [
+   "സാഗ്രെബ്"
+  ],
+  "mn": [
+   "Загреб"
+  ],
+  "mr": [
+   "ओस्जेक",
+   "झदर",
+   "झाग्रेब",
+   "रियेका",
+   "स्प्लिट"
+  ],
+  "ms": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "mt": [
+   "Osijek",
+   "Rijeka",
+   "Split, Kroazja",
+   "Żagreb"
+  ],
+  "nb": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ne": [
+   "जग्रिब"
+  ],
+  "nl": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "pa": [
+   "ਜ਼ਾਗਰਬ"
+  ],
+  "pl": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagrzeb"
+  ],
+  "ps": [
+   "زګريب",
+   "واکو وار"
+  ],
+  "pt": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "qu": [
+   "Zagreb"
+  ],
+  "ro": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ru": [
+   "Вуковар",
+   "Загреб",
+   "Задар",
+   "Осиек",
+   "Риека",
+   "Сплит"
+  ],
+  "rw": [
+   "Zagreb"
+  ],
+  "sd": [
+   "زغرب"
+  ],
+  "si": [
+   "ඔසිජෙක්",
+   "රිජේකා",
+   "වුකෝවර්, ක්‍රොඒෂියාව",
+   "ස්ප්ලිට්",
+   "සාග්‍රබ්",
+   "සාඩර්"
+  ],
+  "sk": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Záhreb"
+  ],
+  "sl": [
+   "Osijek",
+   "Reka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "sn": [
+   "Zagreb"
+  ],
+  "sq": [
+   "Osijeku",
+   "Rieka",
+   "Split",
+   "Vukovari",
+   "Zagrebi",
+   "Zara"
+  ],
+  "sr": [
+   "Вуковар",
+   "Загреб",
+   "Задар",
+   "Осијек",
+   "Ријека",
+   "Сплит"
+  ],
+  "st": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "sv": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "sw": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Vukovar",
+   "Zadar",
+   "Zagreb"
+  ],
+  "ta": [
+   "ஒசிஜேக்",
+   "சடார்",
+   "சாகிரேப்",
+   "ரிஜெகா",
+   "ஸ்ப்ளிட்"
+  ],
+  "te": [
+   "ఓసీజెక్",
+   "జగ్రేబ్",
+   "జాదర్",
+   "రిజెక",
+   "స్ప్లిట్"
+  ],
+  "tg": [
+   "Загреб",
+   "Задар",
+   "Осиек",
+   "Риека",
+   "Сплит"
+  ],
+  "th": [
+   "ซาดาร์",
+   "ซาเกร็บ",
+   "ริเยกา",
+   "วูกอวาร์",
+   "สปลิต",
+   "ออซิเยก"
+  ],
+  "tk": [
+   "Zagreb"
+  ],
+  "tl": [
+   "Lungsod ng Zagreb"
+  ],
+  "to": [
+   "Sākalepi"
+  ],
+  "tr": [
+   "Feyomi",
+   "Valkovar",
+   "Zadra",
+   "Zagreb",
+   "Ösek",
+   "İspelet"
+  ],
+  "tt": [
+   "Вуковар",
+   "Загреб",
+   "Задар",
+   "Осиек",
+   "Риека",
+   "Сплит"
+  ],
+  "ug": [
+   "Zagréb"
+  ],
+  "uk": [
+   "Вуковар",
+   "Загреб",
+   "Задар",
+   "Осієк",
+   "Рієка",
+   "Спліт"
+  ],
+  "ur": [
+   "اوسیئک",
+   "ریئکا",
+   "زدار",
+   "زگریب",
+   "سپلٹ، کروشیا",
+   "ووکووار"
+  ],
+  "uz": [
+   "Riyeka",
+   "Split",
+   "Zadar",
+   "Zagreb"
+  ],
+  "vi": [
+   "Osijek",
+   "Rijeka",
+   "Split",
+   "Zadar",
+   "Zagreb"
+  ],
+  "yo": [
+   "Zagreb"
+  ],
+  "zh": [
+   "史普利特",
+   "奥西耶克",
+   "奧西耶克",
+   "扎达尔",
+   "扎達爾",
+   "斯普利特",
+   "札格雷布",
+   "札達爾",
+   "武科瓦尔",
+   "武科瓦爾",
+   "萨格勒布",
+   "里耶卡"
+  ],
+  "zu": [
+   "i-Zagreb"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني الكرواتي",
+   "برلمان كرواتيا",
+   "حكومة كرواتيا"
+  ],
+  "az": [
+   "Xorvatiya parlamenti"
+  ],
+  "be": [
+   "Парламент Харватыі",
+   "Харвацкі народны банк"
+  ],
+  "bg": [
+   "Хърватски събор"
+  ],
+  "bs": [
+   "Hrvatska narodna banka",
+   "Hrvatski sabor",
+   "Vlada Republike Hrvatske"
+  ],
+  "ca": [
+   "Banc Nacional de Croàcia",
+   "Govern de Croàcia",
+   "Sabor croat"
+  ],
+  "cs": [
+   "Chorvatská národní banka",
+   "chorvatský parlament",
+   "vláda Chorvatska"
+  ],
+  "cy": [
+   "Llywodraeth Croatia",
+   "Senedd Croatia"
+  ],
+  "da": [
+   "Kroatiens parlament"
+  ],
+  "de": [
+   "Kroatische Nationalbank",
+   "Kroatische Regierung",
+   "Sabor"
+  ],
+  "el": [
+   "Εθνική Τράπεζα της Κροατίας",
+   "Κοινοβούλιο της Κροατίας"
+  ],
+  "en": [
+   "Croatian National Bank",
+   "Government of Croatia",
+   "Parliament of Croatia"
+  ],
+  "eo": [
+   "Kroata Nacia Banko",
+   "Parlamento de Kroatio",
+   "Registaro de Kroatio"
+  ],
+  "es": [
+   "Banco Nacional de Croacia",
+   "Parlamento de Croacia"
+  ],
+  "eu": [
+   "Kroaziako Parlamentua"
+  ],
+  "fa": [
+   "بانک ملی کرواسی",
+   "دولت کرواسی",
+   "پارلمان کرواسی"
+  ],
+  "fi": [
+   "Kroatian kansallispankki",
+   "Kroatian parlamentti"
+  ],
+  "fr": [
+   "Gouvernement de la République de Croatie",
+   "Sabor",
+   "banque nationale de Croatie"
+  ],
+  "ga": [
+   "Banc Náisiúnta na Cróite",
+   "Parlaimint na Cróite",
+   "Rialtas na Cróite"
+  ],
+  "gl": [
+   "Banco Nacional de Croacia",
+   "Goberno de Croacia",
+   "Parlamento de Croacia"
+  ],
+  "he": [
+   "הבנק הלאומי של קרואטיה",
+   "הפרלמנט הקרואטי",
+   "ממשלת קרואטיה"
+  ],
+  "hr": [
+   "Hrvatska narodna banka",
+   "Hrvatski sabor",
+   "Vlada Republike Hrvatske"
+  ],
+  "hu": [
+   "Hrvatska narodna banka",
+   "Szábor"
+  ],
+  "hy": [
+   "Խորվաթիայի ազգային բանկ"
+  ],
+  "id": [
+   "Bank Nasional Kroasia",
+   "Parlemen Kroasia"
+  ],
+  "it": [
+   "Banca nazionale croata",
+   "Governo della Croazia",
+   "Parlamento croato"
+  ],
+  "ja": [
+   "クロアチアの内閣",
+   "クロアチア国立銀行",
+   "サボル"
+  ],
+  "ka": [
+   "ხორვატიის პარლამენტი"
+  ],
+  "kk": [
+   "Сабор"
+  ],
+  "ko": [
+   "크로아티아 국립은행",
+   "크로아티아 의회"
+  ],
+  "lb": [
+   "Kroatesch Narionalbank"
+  ],
+  "mk": [
+   "Собрание на Хрватска",
+   "Хрватска народна банка"
+  ],
+  "nb": [
+   "Kroatias nasjonalbank",
+   "Kroatias parlament"
+  ],
+  "nl": [
+   "Kroatische Nationale Bank",
+   "Parlement van Kroatië",
+   "regering van Kroatië"
+  ],
+  "pl": [
+   "Narodowy Bank Chorwacji",
+   "Zgromadzenie Chorwackie"
+  ],
+  "pt": [
+   "Parlamento da Croácia"
+  ],
+  "ro": [
+   "Banca Națională a Croației",
+   "Guvernul Croației",
+   "Parlamentul Croației"
+  ],
+  "ru": [
+   "Правительство Республики Хорватия",
+   "Хорватский народный банк",
+   "Хорватский сабор"
+  ],
+  "sk": [
+   "Chorvátska národná banka",
+   "chorvatský parlament"
+  ],
+  "sl": [
+   "Hrvaška narodna banka",
+   "Sabor",
+   "Vlada Republike Hrvaške"
+  ],
+  "sq": [
+   "Qeveria e Kroacisë"
+  ],
+  "sr": [
+   "Влада Републике Хрватске",
+   "Хрватска народна банка",
+   "Хрватски сабор"
+  ],
+  "sv": [
+   "Kroatiska nationalbanken",
+   "Kroatiska regeringen",
+   "Sabor"
+  ],
+  "tr": [
+   "Hırvat Parlamentosu"
+  ],
+  "tt": [
+   "Хорват саборы",
+   "Хорватия милли банкы",
+   "Хорватия хөкүмәте"
+  ],
+  "uk": [
+   "Сабор",
+   "Уряд Республіки Хорватії",
+   "Хорватський народний банк"
+  ],
+  "ur": [
+   "حکومت کروشیا"
+  ],
+  "vi": [
+   "Chính phủ Croatia",
+   "Quốc hội Croatia"
+  ],
+  "zh": [
+   "克罗地亚国家银行",
+   "克羅埃西亞國會",
+   "克羅埃西亞政府"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "ar": [
+   "أندريه بلينكوفيتش",
+   "زوران ميلانوفيتش"
+  ],
+  "az": [
+   "Andrey Plenkoviç",
+   "Zoran Milanoviç"
+  ],
+  "be": [
+   "Андрай Пленкавіч",
+   "Зоран Міланавіч"
+  ],
+  "bg": [
+   "Андрей Пленкович",
+   "Зоран Миланович"
+  ],
+  "bs": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "ca": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "cs": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "da": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "de": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "el": [
+   "Αντρέι Πλένκοβιτς",
+   "Ζόραν Μιλάνοβιτς"
+  ],
+  "en": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "eo": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "es": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "et": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "eu": [
+   "Zoran Milanović"
+  ],
+  "fa": [
+   "آندری پلنکوویچ",
+   "زوران میلانوویچ"
+  ],
+  "fi": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "fr": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "ga": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "gl": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "he": [
+   "אנדריי פלנקוביץ'",
+   "זוראן מילנוביץ'"
+  ],
+  "hi": [
+   "ज़ोरान मिलानोविच"
+  ],
+  "hr": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "hu": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "hy": [
+   "Անդրեյ Պլենկովիչ",
+   "Զորան Միլանովիչ"
+  ],
+  "id": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "is": [
+   "Zoran Milanović"
+  ],
+  "it": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "ja": [
+   "アンドレイ・プレンコビッチ",
+   "ゾラン・ミラノヴィッチ"
+  ],
+  "ka": [
+   "ანდრეი პლენკოვიჩი",
+   "ზორან მილანოვიჩი"
+  ],
+  "ko": [
+   "안드레이 플렌코비치",
+   "조란 밀라노비치"
+  ],
+  "lb": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "lt": [
+   "Zoranas Milanovičius"
+  ],
+  "lv": [
+   "Andrejs Plenkovičs",
+   "Zorans Milanovičs"
+  ],
+  "mk": [
+   "Андреј Пленковиќ",
+   "Зоран Милановиќ"
+  ],
+  "ms": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "nb": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "nl": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "pl": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "pt": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "ro": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "ru": [
+   "Андрей Пленкович",
+   "Зоран Миланович"
+  ],
+  "sk": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "sl": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "sq": [
+   "Andrej Plenkovic"
+  ],
+  "sr": [
+   "Andrej Plenković",
+   "Зоран Милановић"
+  ],
+  "sv": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "tg": [
+   "Зоран Миланович"
+  ],
+  "th": [
+   "อันเดรย์ เปลงกอวิช"
+  ],
+  "tl": [
+   "Andrej Plenković"
+  ],
+  "tr": [
+   "Andrej Plenković",
+   "Zoran Milanović"
+  ],
+  "tt": [
+   "Андрей Пленкович",
+   "Зоран Миланович"
+  ],
+  "uk": [
+   "Андрей Пленкович",
+   "Зоран Міланович"
+  ],
+  "vi": [
+   "Zoran Milanović"
+  ],
+  "zh": [
+   "佐兰·米拉诺维奇",
+   "佐蘭·米蘭諾維奇",
+   "安德烈·普蘭科維奇"
+  ]
+ }
+}

@@ -161,6 +161,13 @@
     "zh"
    ],
    "quoi": "Pays-Bas"
+  },
+  {
+   "mot": "海牙",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
   }
  ],
  "metonymes": [
@@ -272,25 +279,6 @@
     "الحكومة الهولندية",
     "الهولندي",
     "أمستردام"
-   ]
-  },
-  {
-   "mot": "海牙",
-   "langues": [
-    "zh"
-   ],
-   "sens": "les tribunaux internationaux et les conventions de La Haye",
-   "ecarte_si": [
-    "国际法院",
-    "国际刑事法院",
-    "逮捕令",
-    "公约"
-   ],
-   "garde_si": [
-    "荷兰",
-    "首相",
-    "荷兰政府",
-    "阿姆斯特丹"
    ]
   },
   {

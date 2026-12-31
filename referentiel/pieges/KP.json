@@ -143,6 +143,27 @@
     "es"
    ],
    "quoi": "sigle officiel"
+  },
+  {
+   "mot": "朝鲜",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "北韩",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "北韓",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
   }
  ],
  "metonymes": [
@@ -212,27 +233,6 @@
     "Corée du Nord",
     "missile",
     "Séoul-Pyongyang"
-   ]
-  },
-  {
-   "mot": "朝鲜",
-   "langues": [
-    "zh"
-   ],
-   "sens": "la dynastie Joseon, et les Coréens de Chine",
-   "ecarte_si": [
-    "朝鲜族",
-    "朝鲜王朝",
-    "李氏朝鲜",
-    "延边",
-    "朝鲜半岛",
-    "朝鲜日报"
-   ],
-   "garde_si": [
-    "平壤",
-    "朝中社",
-    "导弹",
-    "朝方"
    ]
   },
   {

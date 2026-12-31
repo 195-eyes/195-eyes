@@ -1,0 +1,1738 @@
+{
+ "code": "LC",
+ "fiche": "Q760",
+ "nom": {
+  "af": [
+   "St. Lucia"
+  ],
+  "am": [
+   "ሰይንት ሉሻ"
+  ],
+  "ar": [
+   "سانت لوسيا"
+  ],
+  "ay": [
+   "Santa Lusiya"
+  ],
+  "az": [
+   "Sent-Lüsiya"
+  ],
+  "be": [
+   "Сент-Люсія"
+  ],
+  "bg": [
+   "Сейнт Лусия"
+  ],
+  "bn": [
+   "সেন্ট লুসিয়া"
+  ],
+  "bo": [
+   "སེན་ཊ་ལུ་ཤི་ཡ།"
+  ],
+  "bs": [
+   "Sveta Lucija"
+  ],
+  "ca": [
+   "Saint Lucia"
+  ],
+  "ckb": [
+   "سەینت لووسیا"
+  ],
+  "cs": [
+   "Svatá Lucie"
+  ],
+  "cy": [
+   "Sant Lwsia"
+  ],
+  "da": [
+   "Saint Lucia"
+  ],
+  "de": [
+   "St. Lucia"
+  ],
+  "dv": [
+   "ސަންތި ލޫސިއާ"
+  ],
+  "dz": [
+   "སེནཊ་ལུ་སི་ཡ་རྒྱལ་ཁབ།"
+  ],
+  "el": [
+   "Αγία Λουκία"
+  ],
+  "en": [
+   "Saint Lucia"
+  ],
+  "eo": [
+   "Sankta Lucio"
+  ],
+  "es": [
+   "Santa Lucía"
+  ],
+  "et": [
+   "Saint Lucia"
+  ],
+  "eu": [
+   "Santa Luzia"
+  ],
+  "fa": [
+   "سنت لوسیا"
+  ],
+  "fi": [
+   "Saint Lucia"
+  ],
+  "fo": [
+   "St. Lusia"
+  ],
+  "fr": [
+   "Sainte-Lucie"
+  ],
+  "ga": [
+   "Saint Lucia"
+  ],
+  "gl": [
+   "Santa Lucía, Caribe"
+  ],
+  "gn": [
+   "Santa Lucía"
+  ],
+  "gu": [
+   "સેન્ટ લૂસિયા"
+  ],
+  "ha": [
+   "Saint Lucia"
+  ],
+  "he": [
+   "סנט לוסיה"
+  ],
+  "hi": [
+   "सेंट लूसिया"
+  ],
+  "hr": [
+   "Sveta Lucija"
+  ],
+  "ht": [
+   "Sent Lisi"
+  ],
+  "hu": [
+   "Saint Lucia"
+  ],
+  "hy": [
+   "Սենթ Լյուսիա"
+  ],
+  "id": [
+   "Saint Lucia"
+  ],
+  "is": [
+   "Sankti Lúsía"
+  ],
+  "it": [
+   "Saint Lucia"
+  ],
+  "ja": [
+   "セントルシア"
+  ],
+  "ka": [
+   "სენტ-ლუსია"
+  ],
+  "kk": [
+   "Сент-Люсия"
+  ],
+  "kn": [
+   "ಸೇಂಟ್ ಲೂಷಿಯ"
+  ],
+  "ko": [
+   "세인트루시아"
+  ],
+  "ku": [
+   "Saint Lucia"
+  ],
+  "ky": [
+   "Сент-Люсия"
+  ],
+  "lb": [
+   "Saint Lucia"
+  ],
+  "lt": [
+   "Sent Lusija"
+  ],
+  "lv": [
+   "Sentlūsija"
+  ],
+  "mg": [
+   "Masina Lucie"
+  ],
+  "mi": [
+   "Hāto Ruiha"
+  ],
+  "mk": [
+   "Света Луција"
+  ],
+  "ml": [
+   "സെയ്ന്റ് ലൂസിയ"
+  ],
+  "mn": [
+   "Сент-Люси"
+  ],
+  "mr": [
+   "सेंट लुसिया"
+  ],
+  "ms": [
+   "Saint Lucia"
+  ],
+  "mt": [
+   "Santa Luċija"
+  ],
+  "my": [
+   "စိန့်လူစီယာနိုင်ငံ"
+  ],
+  "nb": [
+   "Saint Lucia"
+  ],
+  "ne": [
+   "सेन्ट लुसिया"
+  ],
+  "nl": [
+   "Saint Lucia"
+  ],
+  "om": [
+   "Seenti Luushiyaa"
+  ],
+  "pa": [
+   "ਸੇਂਟ ਲੂਸੀਆ"
+  ],
+  "pl": [
+   "Saint Lucia"
+  ],
+  "ps": [
+   "سينټ لوسيا"
+  ],
+  "pt": [
+   "Santa Lúcia"
+  ],
+  "qu": [
+   "Santa Lusiya wat'a"
+  ],
+  "ro": [
+   "Sfânta Lucia"
+  ],
+  "ru": [
+   "Сент-Люсия"
+  ],
+  "rw": [
+   "Mutagatifu Lusiya"
+  ],
+  "sd": [
+   "سينٽ لوسيا"
+  ],
+  "si": [
+   "ශාන්ත ලුසියා"
+  ],
+  "sk": [
+   "Svätá Lucia"
+  ],
+  "sl": [
+   "Sveta Lucija"
+  ],
+  "sm": [
+   "Saint Lucia"
+  ],
+  "sn": [
+   "Saint Lucia"
+  ],
+  "so": [
+   "Saint Lukia"
+  ],
+  "sq": [
+   "Shën Luçia"
+  ],
+  "sr": [
+   "Света Луција"
+  ],
+  "sv": [
+   "Saint Lucia"
+  ],
+  "sw": [
+   "Saint Lucia"
+  ],
+  "ta": [
+   "செயிண்ட் லூசியா"
+  ],
+  "te": [
+   "సెయింట్ లూసియా"
+  ],
+  "tg": [
+   "Сент-Люсия"
+  ],
+  "th": [
+   "ประเทศเซนต์ลูเชีย"
+  ],
+  "tk": [
+   "Sent-Lýusiýa"
+  ],
+  "tl": [
+   "Santa Lucia"
+  ],
+  "to": [
+   "Sā Lūsia"
+  ],
+  "tr": [
+   "Saint Lucia"
+  ],
+  "tt": [
+   "Сент-Люсия"
+  ],
+  "ug": [
+   "سېنت ليۇسىيە"
+  ],
+  "uk": [
+   "Сент-Люсія"
+  ],
+  "ur": [
+   "سینٹ لوسیا"
+  ],
+  "uz": [
+   "Saint Lucia"
+  ],
+  "vi": [
+   "Saint Lucia"
+  ],
+  "yo": [
+   "Lùsíà Mímọ́"
+  ],
+  "zh": [
+   "圣卢西亚",
+   "聖露西亞"
+  ],
+  "zu": [
+   "i-Saint Lucia"
+  ]
+ },
+ "variante": {
+  "ca": [
+   "Santa Llúcia"
+  ],
+  "en": [
+   "Hewanorra",
+   "Iyonola",
+   "St Lucia",
+   "St. Lucia",
+   "lc",
+   "lca"
+  ],
+  "eo": [
+   "Sent-Lucio"
+  ],
+  "fr": [
+   "Sainte Lucie"
+  ],
+  "ga": [
+   "San Lucia"
+  ],
+  "it": [
+   "Santa Lucia",
+   "St. Lucia"
+  ],
+  "lb": [
+   "St Lucia",
+   "St. Lucia"
+  ],
+  "nb": [
+   "St. Lucia"
+  ],
+  "pt": [
+   "🇱🇨"
+  ],
+  "ro": [
+   "St. Lucia"
+  ],
+  "th": [
+   "เซนต์ลูเซีย",
+   "🇱🇨"
+  ],
+  "zh": [
+   "聖露西亞"
+  ]
+ },
+ "habitant": {
+  "en": [
+   "Saint Lucian"
+  ],
+  "eo": [
+   "Sankt-Luciano"
+  ],
+  "fr": [
+   "Lucien",
+   "Lucienne"
+  ],
+  "he": [
+   "סנט-לוסיאני",
+   "סנט-לוסיאנית"
+  ],
+  "hu": [
+   "Saint Lucia-i"
+  ],
+  "it": [
+   "santaluciana",
+   "santaluciane",
+   "santaluciani",
+   "santaluciano"
+  ],
+  "nl": [
+   "Saint Luciaan"
+  ],
+  "pt": [
+   "santa-luciense"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Castries"
+  ],
+  "am": [
+   "ካስትሪስ"
+  ],
+  "ar": [
+   "كاستريس"
+  ],
+  "az": [
+   "Kastris"
+  ],
+  "be": [
+   "Кастры"
+  ],
+  "bg": [
+   "Кастрийс"
+  ],
+  "bn": [
+   "কাস্তেরিস"
+  ],
+  "bo": [
+   "ཁ་སི་ཐྲིས།"
+  ],
+  "bs": [
+   "Castries"
+  ],
+  "ca": [
+   "Castries"
+  ],
+  "ckb": [
+   "کاستریز"
+  ],
+  "cs": [
+   "Castries"
+  ],
+  "cy": [
+   "Castries"
+  ],
+  "da": [
+   "Castries"
+  ],
+  "de": [
+   "Castries"
+  ],
+  "el": [
+   "Κάστρις"
+  ],
+  "en": [
+   "Castries"
+  ],
+  "eo": [
+   "Castries"
+  ],
+  "es": [
+   "Castries"
+  ],
+  "et": [
+   "Castries"
+  ],
+  "eu": [
+   "Castries"
+  ],
+  "fa": [
+   "کاستریس"
+  ],
+  "fi": [
+   "Castries"
+  ],
+  "fr": [
+   "Castries"
+  ],
+  "ga": [
+   "Castries"
+  ],
+  "gl": [
+   "Castries"
+  ],
+  "gn": [
+   "Castries"
+  ],
+  "gu": [
+   "કાસ્ટ્રીઝ"
+  ],
+  "he": [
+   "קסטריז"
+  ],
+  "hi": [
+   "कैस्ट्रीज"
+  ],
+  "hr": [
+   "Castries"
+  ],
+  "ht": [
+   "Kastri"
+  ],
+  "hu": [
+   "Castries"
+  ],
+  "hy": [
+   "Կաստրի"
+  ],
+  "id": [
+   "Castries"
+  ],
+  "is": [
+   "Castries"
+  ],
+  "it": [
+   "Castries"
+  ],
+  "ja": [
+   "カストリーズ"
+  ],
+  "ka": [
+   "კასტრი"
+  ],
+  "kk": [
+   "Кастри"
+  ],
+  "kn": [
+   "ಕ್ಯಾಸ್ಟ್ರೀಸ್"
+  ],
+  "ko": [
+   "캐스트리스"
+  ],
+  "ky": [
+   "Кастри"
+  ],
+  "lb": [
+   "Castries"
+  ],
+  "lt": [
+   "Kastris"
+  ],
+  "lv": [
+   "Kastri"
+  ],
+  "mg": [
+   "Castries"
+  ],
+  "mk": [
+   "Кастри"
+  ],
+  "mr": [
+   "कॅस्ट्रीझ"
+  ],
+  "ms": [
+   "Castries"
+  ],
+  "mt": [
+   "Castries"
+  ],
+  "nb": [
+   "Castries"
+  ],
+  "nl": [
+   "Castries"
+  ],
+  "pa": [
+   "ਕਾਸਤਰੀਸ"
+  ],
+  "pl": [
+   "Castries"
+  ],
+  "ps": [
+   "کاستریس"
+  ],
+  "pt": [
+   "Castries"
+  ],
+  "ro": [
+   "Castries"
+  ],
+  "ru": [
+   "Кастри"
+  ],
+  "si": [
+   "කස්ට්‍රයිස්"
+  ],
+  "sk": [
+   "Castries"
+  ],
+  "sl": [
+   "Castries"
+  ],
+  "sn": [
+   "Castries"
+  ],
+  "sq": [
+   "Castries"
+  ],
+  "sr": [
+   "Кастри"
+  ],
+  "sv": [
+   "Castries"
+  ],
+  "sw": [
+   "Castries"
+  ],
+  "ta": [
+   "காஸ்ட்ரீஸ்"
+  ],
+  "te": [
+   "క్యాస్ట్రీస్"
+  ],
+  "tg": [
+   "Кастрис"
+  ],
+  "th": [
+   "แคสตรีส์"
+  ],
+  "tl": [
+   "Castries"
+  ],
+  "to": [
+   "Kasitiliesi"
+  ],
+  "tr": [
+   "Castries"
+  ],
+  "uk": [
+   "Кастрі"
+  ],
+  "ur": [
+   "کاستریس"
+  ],
+  "uz": [
+   "Kastri"
+  ],
+  "vi": [
+   "Castries"
+  ],
+  "yo": [
+   "Castries"
+  ],
+  "zh": [
+   "卡斯特里"
+  ],
+  "zu": [
+   "i-Castries"
+  ]
+ },
+ "region": {
+  "ar": [
+   "حي أنس لا راي",
+   "حي براسلين",
+   "حي دينيري",
+   "حي غروس إسليت",
+   "حي لابوري",
+   "حي ميكود",
+   "فيو فورت"
+  ],
+  "be": [
+   "Грос-Айлет"
+  ],
+  "bn": [
+   "আন্স লা রায়ে কোয়ার্টার",
+   "গ্রোস ইজলেট কোয়ার্টার",
+   "ডেনিরি কোয়ার্টার",
+   "প্রজলিন কোয়ার্টার",
+   "ভিয়ক্স ফোর্ট কোয়ার্টার",
+   "মাইকড কোয়ার্টার",
+   "লেবুরি কোয়ার্টার"
+  ],
+  "ca": [
+   "Gros Islet"
+  ],
+  "da": [
+   "Anse la Raye Quarter",
+   "Dennery Quarter",
+   "Gros Islet Quarter",
+   "Laborie Quarter",
+   "Micoud Quarter",
+   "Praslin Quarter",
+   "Vieux Fort Quarter"
+  ],
+  "de": [
+   "Anse-la-Raye",
+   "Castries",
+   "Choiseul",
+   "Dauphin",
+   "Dennery",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Praslin",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "el": [
+   "Άνς λα Ράιγ",
+   "Βίε Φορ",
+   "Λαμπόρι",
+   "Μικούντ",
+   "Νησίδα Γκρος",
+   "Ντενερί",
+   "Ντοφέν",
+   "Πραλέν"
+  ],
+  "en": [
+   "Anse la Raye Quarter",
+   "Castries Quarter",
+   "Choiseul Quarter",
+   "Dauphin Quarter",
+   "Dennery Quarter",
+   "Gros Islet Quarter",
+   "Laborie Quarter",
+   "Micoud Quarter",
+   "Praslin Quarter",
+   "Soufrière Quarter",
+   "Vieux Fort Quarter"
+  ],
+  "eo": [
+   "Anse La Raye",
+   "Castries",
+   "Choiseul",
+   "Dauphin",
+   "Dennery",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Praslin",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "es": [
+   "Dauphin",
+   "Distrito de Anse La Raye",
+   "Distrito de Castries",
+   "Distrito de Choiseul",
+   "Distrito de Dennery",
+   "Distrito de Gros Islet",
+   "Distrito de Laborie",
+   "Distrito de Micoud",
+   "Distrito de Soufrière",
+   "Distrito de Vieux Fort",
+   "Praslin"
+  ],
+  "eu": [
+   "Anse la Raye auzoa"
+  ],
+  "fa": [
+   "بخش آنسه لا ریه",
+   "بخش داوفین",
+   "بخش دنری",
+   "بخش سوفریر",
+   "بخش لابوری",
+   "بخش میکود",
+   "بخش ویو فورت",
+   "بخش پراسلین",
+   "بخش چویسول",
+   "بخش کاستریس",
+   "بخش گروس آیلت"
+  ],
+  "fi": [
+   "Anse-la-Raye",
+   "Dennery",
+   "Gros-Islet",
+   "Laborie Quarter",
+   "Micoud Quarter",
+   "Praslin Quarter",
+   "Vieux-Fort"
+  ],
+  "fr": [
+   "Praslin",
+   "district d'Anse-la-Raye",
+   "district de Castries",
+   "district de Choiseul",
+   "district de Dennery",
+   "district de Gros-Islet",
+   "district de Laborie",
+   "district de Micoud",
+   "district de Soufrière",
+   "district de Vieux-Fort"
+  ],
+  "ga": [
+   "Vieux Fort"
+  ],
+  "gl": [
+   "Laborie, Santa Lucía"
+  ],
+  "gu": [
+   "એન્સે લા રેય ક્વાર્ટર",
+   "ગ્રોસ ઇઝલેટ ક્વાર્ટર",
+   "ડેનેરી ક્વાર્ટર",
+   "પ્રાસ્લિન ક્વાર્ટર",
+   "માઇકડ ક્વાર્ટર",
+   "લેબોરીએ ક્વાર્ટર",
+   "વિએક્સ ફોર્ટ ક્વાર્ટર"
+  ],
+  "he": [
+   "דנרי",
+   "סופרייר"
+  ],
+  "hi": [
+   "एंस ला राए क्वार्टर",
+   "ग्रोस आइलेट क्वार्टर",
+   "डेनेरी क्वार्टर",
+   "प्रलीन क्वार्टर",
+   "मिसूद क्वार्टर",
+   "लेबोरी क्वार्टर",
+   "विउ फोर्ट क्वार्टर"
+  ],
+  "id": [
+   "Anse la Raye Quarter",
+   "Dennery Quarter",
+   "Gros Islet Quarter",
+   "Kuarter Castries",
+   "Kuarter Choiseul",
+   "Kuarter Soufrière",
+   "Laborie Quarter",
+   "Micoud Quarter",
+   "Praslin Quarter",
+   "Vieux Fort Quarter"
+  ],
+  "it": [
+   "quartiere di Anse-la-Raye",
+   "quartiere di Castries",
+   "quartiere di Choiseul",
+   "quartiere di Dauphin",
+   "quartiere di Dennery",
+   "quartiere di Gros Islet",
+   "quartiere di Laborie",
+   "quartiere di Micoud",
+   "quartiere di Praslin",
+   "quartiere di Soufrière",
+   "quartiere di Vieux Fort"
+  ],
+  "ja": [
+   "アンス・ラ・レイ地区",
+   "カストリーズ地区",
+   "グロス・イスレット地区",
+   "ショゼール地区",
+   "スフレ",
+   "デナリー地区",
+   "ドーファン",
+   "ビュー・フォート",
+   "プラスレン地区",
+   "ミクッド地区",
+   "ラボリー地区"
+  ],
+  "kn": [
+   "ಆನ್ಸೆ ಲಾ ರೇಯ್ ಕ್ವಾರ್ಟರ್",
+   "ಗ್ರೋಸ್ ಐಲೆಟ್ ಕ್ವಾರ್ಟ ್",
+   "ಡೆನ್ನೆರಿ ಕ್ವಾರ್ಟರ್",
+   "ಪ್ರಸ್ಲಿನ್ ಕ್ವಾರ್ಟರ್",
+   "ಮೈಕೆಡ್ ಕ್ವಾರ್ಟರ್",
+   "ಲೇಬರ್ ಕ್ವಾರ್ಟರ್",
+   "ವಿಯೆಕ್ಸ್ ಫೋರ್ಟ್ ಕ್ವಾರ್ಟರ್"
+  ],
+  "ko": [
+   "그로스아일렛구",
+   "데네리구",
+   "도팽구",
+   "라보리구",
+   "미쿠구",
+   "비외포르구",
+   "수프리에르구",
+   "슈아죌구",
+   "앙스라레구",
+   "캐스트리스구",
+   "프라슬랭구"
+  ],
+  "lb": [
+   "Castries",
+   "Gros Islet"
+  ],
+  "lt": [
+   "Ans Lavua",
+   "Daufinas",
+   "Deneris",
+   "Gros Ailetas",
+   "Kastrio kvartalas",
+   "Labori",
+   "Mikudas",
+   "Praslenas",
+   "Sufrieras",
+   "Vju Fortas",
+   "Šuazelis"
+  ],
+  "lv": [
+   "Anslavua",
+   "Denerī",
+   "Grozilē",
+   "Laborī",
+   "Mikū",
+   "Praslēna",
+   "Vjēfora"
+  ],
+  "mk": [
+   "Анс ла Реј",
+   "Кастри",
+   "Суфриер"
+  ],
+  "mr": [
+   "अं. ला राय क्वार्टर",
+   "ग्रॉस आइलेट क्वार्टर",
+   "डेनेरी क्वार्टर",
+   "प्रिस्लिन क्वार्टर",
+   "माइकर्ड क्वॉर्टर",
+   "लॅन्बी क्वार्टर",
+   "व्हिओक्स फोर्ट क्वॉर्टर"
+  ],
+  "ms": [
+   "Anse la Raye Quarter",
+   "Dennery Quarter",
+   "Gros Islet Quarter",
+   "Laborie Quarter",
+   "Micoud Quarter",
+   "Praslin Quarter",
+   "Vieux Fort Quarter"
+  ],
+  "nb": [
+   "Anse la Raye Quarter",
+   "Dennery",
+   "Gros-islet",
+   "Laborie",
+   "Micoud Quarter",
+   "Praslin",
+   "Vieux Fort Quarter"
+  ],
+  "nl": [
+   "Anse-la-Raye",
+   "Castries",
+   "Choiseul",
+   "Dauphin Quarter",
+   "Dennery",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Praslin Quarter",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "pl": [
+   "Anse la Raye",
+   "Castries",
+   "Choiseul",
+   "Dennery",
+   "Dystrykt Praslin",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "pt": [
+   "Anse-La-Raye",
+   "Dennery",
+   "Gros Islet Quarter",
+   "Laborie",
+   "Micoud",
+   "Praslin",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "ru": [
+   "Анс-ла-Рей",
+   "Вьё-Фор",
+   "Грос-Айлет",
+   "Деннери",
+   "Дофен",
+   "Кастри",
+   "Лабори",
+   "Мику",
+   "Преслин",
+   "Суфриер",
+   "Шуазёль"
+  ],
+  "si": [
+   "අන්සේ ලා රයේ කාර්ටර්",
+   "කැස්ට්‍රිස් දිස්ත්‍රික්කය, ශාන්ත ලුසියා",
+   "ග්‍රොස් අයිස්ලෙට් කාර්ටර්",
+   "චොයිසුල් දිස්ත්‍රික්කය, ශාන්ත ලුසියා",
+   "ඩෙනේරි කාර්ටර්",
+   "ප්‍රස්ලින් ක්වාටර්",
+   "මිකවුඩ් කාර්ටර්",
+   "ලබොරි කාර්ටර්",
+   "වියෙක්ස් ෆොර්ට් කාර්ටර්",
+   "සෞෆ්‍රියර් දිස්ත්‍රික්කය, ශාන්ත ලුසියා"
+  ],
+  "sv": [
+   "Anse La Raye",
+   "Castries",
+   "Choiseul",
+   "Dauphin",
+   "Dennery",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Praslin",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "ta": [
+   "அன்ஸே லா ரே குஆர்டெர்",
+   "கிராஸ் ஐஸ்லேட் குஆர்டெர்",
+   "டென்னேரி குஆர்டெர்",
+   "பிரேசிலின் குஆர்டெர்",
+   "மிகோட் குஆர்டெர்",
+   "லபோறியே குஆர்டெர்",
+   "வியூஸ் போர்ட் குஆர்டெர்"
+  ],
+  "te": [
+   "ఆన్స్ లా రే",
+   "గ్రోస్ ఇస్లెట్ క్వార్టర్",
+   "డెనరీ క్వార్టర్",
+   "ప్రాస్లిన్ క్వార్టర్",
+   "మైకుడ్ క్వార్టర్",
+   "లాబోరీ క్వార్టర్",
+   "వ్యూ ఫోర్ట్ క్వార్టర్"
+  ],
+  "th": [
+   "พราสิน ควอเตอร์",
+   "มิคู ควอเตอร์",
+   "ลาบอรี ควอเตอร์",
+   "วิยู ฟอร์ท ควอเตอร์",
+   "เขตเดนเนอรี",
+   "แอนซี่ ลา เรย์ ควอเตอร์",
+   "โกร ไอส์เลต ควอเตอร์"
+  ],
+  "tr": [
+   "Anse la Raye",
+   "Castries",
+   "Choiseul",
+   "Dauphin",
+   "Dennery",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Praslin",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "uk": [
+   "Анс-Лавуа",
+   "В'є-Форт",
+   "Грос-Айлет",
+   "Денері",
+   "Кастрі",
+   "Лаборі",
+   "Міку",
+   "Преслін"
+  ],
+  "ur": [
+   "انسے لا رائے کوارٹر",
+   "دیننیری کوارٹر",
+   "سوفریئر ضلع",
+   "لابوری کوارٹیر",
+   "میکود کوارٹر",
+   "ویو فورٹ کوارٹر",
+   "پراسلین کوارٹر",
+   "چویسول کوارٹر",
+   "کاستریس کوارٹر",
+   "گروس آئلیٹ کوارٹر"
+  ],
+  "vi": [
+   "Anse la Raye",
+   "Castries",
+   "Choiseul",
+   "Dauphin",
+   "Dennery",
+   "Gros Islet",
+   "Laborie",
+   "Micoud",
+   "Praslin",
+   "Soufrière",
+   "Vieux Fort"
+  ],
+  "zh": [
+   "伯堡区",
+   "伯堡區",
+   "卡斯特里區",
+   "多芬區",
+   "拉博列区",
+   "拉博列區",
+   "昂斯拉雷区",
+   "昂斯拉雷區",
+   "普拉兰区",
+   "普拉蘭區",
+   "格罗斯伊斯勒区",
+   "格罗艾勒特区",
+   "登內里區",
+   "登内里区",
+   "米库区",
+   "米庫區",
+   "舒瓦瑟爾區",
+   "苏弗里耶尔区",
+   "蘇弗里耶爾區"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Castries"
+  ],
+  "am": [
+   "ካስትሪስ"
+  ],
+  "ar": [
+   "كاستريس"
+  ],
+  "az": [
+   "Kastris"
+  ],
+  "be": [
+   "Кастры"
+  ],
+  "bg": [
+   "Кастрийс"
+  ],
+  "bn": [
+   "কাস্তেরিস"
+  ],
+  "bo": [
+   "ཁ་སི་ཐྲིས།"
+  ],
+  "bs": [
+   "Castries"
+  ],
+  "ca": [
+   "Castries"
+  ],
+  "ckb": [
+   "کاستریز"
+  ],
+  "cs": [
+   "Castries"
+  ],
+  "cy": [
+   "Castries"
+  ],
+  "da": [
+   "Castries"
+  ],
+  "de": [
+   "Castries"
+  ],
+  "el": [
+   "Κάστρις"
+  ],
+  "en": [
+   "Castries"
+  ],
+  "eo": [
+   "Castries"
+  ],
+  "es": [
+   "Castries"
+  ],
+  "et": [
+   "Castries"
+  ],
+  "eu": [
+   "Castries"
+  ],
+  "fa": [
+   "کاستریس"
+  ],
+  "fi": [
+   "Castries"
+  ],
+  "fr": [
+   "Castries"
+  ],
+  "ga": [
+   "Castries"
+  ],
+  "gl": [
+   "Castries"
+  ],
+  "gn": [
+   "Castries"
+  ],
+  "gu": [
+   "કાસ્ટ્રીઝ"
+  ],
+  "he": [
+   "קסטריז"
+  ],
+  "hi": [
+   "कैस्ट्रीज"
+  ],
+  "hr": [
+   "Castries"
+  ],
+  "ht": [
+   "Kastri"
+  ],
+  "hu": [
+   "Castries"
+  ],
+  "hy": [
+   "Կաստրի"
+  ],
+  "id": [
+   "Castries"
+  ],
+  "is": [
+   "Castries"
+  ],
+  "it": [
+   "Castries"
+  ],
+  "ja": [
+   "カストリーズ"
+  ],
+  "ka": [
+   "კასტრი"
+  ],
+  "kk": [
+   "Кастри"
+  ],
+  "kn": [
+   "ಕ್ಯಾಸ್ಟ್ರೀಸ್"
+  ],
+  "ko": [
+   "캐스트리스"
+  ],
+  "ky": [
+   "Кастри"
+  ],
+  "lb": [
+   "Castries"
+  ],
+  "lt": [
+   "Kastris"
+  ],
+  "lv": [
+   "Kastri"
+  ],
+  "mg": [
+   "Castries"
+  ],
+  "mk": [
+   "Кастри"
+  ],
+  "mr": [
+   "कॅस्ट्रीझ"
+  ],
+  "ms": [
+   "Castries"
+  ],
+  "mt": [
+   "Castries"
+  ],
+  "nb": [
+   "Castries"
+  ],
+  "nl": [
+   "Castries"
+  ],
+  "pa": [
+   "ਕਾਸਤਰੀਸ"
+  ],
+  "pl": [
+   "Castries"
+  ],
+  "ps": [
+   "کاستریس"
+  ],
+  "pt": [
+   "Castries"
+  ],
+  "ro": [
+   "Castries"
+  ],
+  "ru": [
+   "Кастри"
+  ],
+  "si": [
+   "කස්ට්‍රයිස්"
+  ],
+  "sk": [
+   "Castries"
+  ],
+  "sl": [
+   "Castries"
+  ],
+  "sn": [
+   "Castries"
+  ],
+  "sq": [
+   "Castries"
+  ],
+  "sr": [
+   "Кастри"
+  ],
+  "sv": [
+   "Castries"
+  ],
+  "sw": [
+   "Castries"
+  ],
+  "ta": [
+   "காஸ்ட்ரீஸ்"
+  ],
+  "te": [
+   "క్యాస్ట్రీస్"
+  ],
+  "tg": [
+   "Кастрис"
+  ],
+  "th": [
+   "แคสตรีส์"
+  ],
+  "tl": [
+   "Castries"
+  ],
+  "to": [
+   "Kasitiliesi"
+  ],
+  "tr": [
+   "Castries"
+  ],
+  "uk": [
+   "Кастрі"
+  ],
+  "ur": [
+   "کاستریس"
+  ],
+  "uz": [
+   "Kastri"
+  ],
+  "vi": [
+   "Castries"
+  ],
+  "yo": [
+   "Castries"
+  ],
+  "zh": [
+   "卡斯特里"
+  ],
+  "zu": [
+   "i-Castries"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك المركزي لشرق الكاريبي",
+   "برلمان سانت لوسيا"
+  ],
+  "ca": [
+   "Eastern Caribbean Central Bank",
+   "Parlament de Saint Lucia"
+  ],
+  "cy": [
+   "Banc Canolog Dwyrain y Caribî",
+   "Senedd Sant Lwsia"
+  ],
+  "de": [
+   "Eastern Caribbean Central Bank"
+  ],
+  "en": [
+   "Eastern Caribbean Central Bank",
+   "Parliament of Saint Lucia"
+  ],
+  "eo": [
+   "Orient-Kariba Centra Banko"
+  ],
+  "es": [
+   "Banco Central del Caribe Oriental",
+   "Parlamento de Santa Lucía"
+  ],
+  "fi": [
+   "Saint Lucian parlamentti"
+  ],
+  "fr": [
+   "Banque Centrale des Caraïbes Orientales",
+   "Parlement de Sainte-Lucie"
+  ],
+  "ga": [
+   "Parlaimint Saint Lucia"
+  ],
+  "gl": [
+   "Banco Central do Caribe Oriental"
+  ],
+  "he": [
+   "הבנק המרכזי של מזרח הקריביים",
+   "הפרלמנט של סנט לוסיה"
+  ],
+  "hy": [
+   "Արևելյան Կարիբյան կենտրոնական բանկ"
+  ],
+  "it": [
+   "Banca centrale dei Caraibi orientali",
+   "Parlamento di Saint Lucia"
+  ],
+  "ja": [
+   "セントルシア議会",
+   "東カリブ中央銀行"
+  ],
+  "ko": [
+   "동카리브 중앙은행"
+  ],
+  "nb": [
+   "Den østkaribiske sentralbanken"
+  ],
+  "nl": [
+   "Centrale Bank van het Oost-Caribisch gebied",
+   "Parliament of Saint Lucia"
+  ],
+  "pl": [
+   "Wschodniokaraibski Bank Centralny"
+  ],
+  "pt": [
+   "Banco Central do Caribe Oriental"
+  ],
+  "ro": [
+   "Banca Centrală a Caraibelor de Est"
+  ],
+  "ru": [
+   "Восточно-Карибский Центральный банк",
+   "Парламент Сент-Люсии"
+  ],
+  "sk": [
+   "Východokaribská centrálna banka"
+  ],
+  "sl": [
+   "Vzhodnokaribska centralna banka"
+  ],
+  "sv": [
+   "Saint Lucias parlament",
+   "Östkaribiska centralbanken"
+  ],
+  "uk": [
+   "Парламент Сент-Люсії"
+  ],
+  "uz": [
+   "Sharqiy Karib Markaziy banki"
+  ],
+  "zh": [
+   "东加勒比中央银行",
+   "圣卢西亚议会",
+   "東加勒比中央銀行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Charles III van die Verenigde Koninkryk"
+  ],
+  "am": [
+   "ቻርለስ ሦስተኛ"
+  ],
+  "ar": [
+   "تشارلز الثالث",
+   "فيليب جيه بيير"
+  ],
+  "az": [
+   "III Çarlz"
+  ],
+  "be": [
+   "Карл III",
+   "Філіп Джозеф П’ер"
+  ],
+  "bg": [
+   "Чарлз III"
+  ],
+  "bn": [
+   "তৃতীয় চার্লস"
+  ],
+  "bs": [
+   "Charles III"
+  ],
+  "ca": [
+   "Carles III del Regne Unit",
+   "Philip J. Pierre"
+  ],
+  "ckb": [
+   "چارڵسی سێیەم"
+  ],
+  "cs": [
+   "Karel III. Britský"
+  ],
+  "cy": [
+   "Charles III, brenin Lloegr"
+  ],
+  "da": [
+   "Charles 3. af Storbritannien",
+   "Philip Pierre"
+  ],
+  "de": [
+   "Charles III.",
+   "Philip Pierre"
+  ],
+  "dv": [
+   "ޗާލްސް ތިންވަނަ"
+  ],
+  "el": [
+   "Κάρολος Γ΄ του Ηνωμένου Βασιλείου",
+   "Φίλιπ Τζ. Πιερ"
+  ],
+  "en": [
+   "Charles III",
+   "Philip J. Pierre"
+  ],
+  "eo": [
+   "Karlo la 3-a",
+   "Philip Pierre"
+  ],
+  "es": [
+   "Carlos III del Reino Unido",
+   "Philip J. Pierre"
+  ],
+  "et": [
+   "Charles III"
+  ],
+  "eu": [
+   "Charles III.a Erresuma Batukoa"
+  ],
+  "fa": [
+   "فیلیپ پیر",
+   "چارلز سوم"
+  ],
+  "fi": [
+   "Charles III",
+   "Philip J. Pierre"
+  ],
+  "fo": [
+   "Charles III kongur"
+  ],
+  "fr": [
+   "Charles III",
+   "Philip Pierre"
+  ],
+  "ga": [
+   "Séarlas III"
+  ],
+  "gl": [
+   "Carlos III do Reino Unido"
+  ],
+  "gu": [
+   "પ્રિન્સ ચાર્લ્સ"
+  ],
+  "ha": [
+   "Charles III"
+  ],
+  "he": [
+   "פיליפ פייר",
+   "צ'ארלס השלישי, מלך הממלכה המאוחדת"
+  ],
+  "hi": [
+   "चार्ल्स तृतीय",
+   "फिलिप पियरे"
+  ],
+  "hr": [
+   "Karlo III."
+  ],
+  "ht": [
+   "Charles III (wa Wayòm Ini)"
+  ],
+  "hu": [
+   "III. Károly brit király",
+   "Philip Pierre"
+  ],
+  "hy": [
+   "Չարլզ III",
+   "Ֆիլիպ Պիեռ"
+  ],
+  "id": [
+   "Charles III dari Inggris Raya",
+   "Philip Pierre"
+  ],
+  "is": [
+   "Karl 3. Bretakonungur"
+  ],
+  "it": [
+   "Carlo III del Regno Unito",
+   "Philip Pierre"
+  ],
+  "ja": [
+   "チャールズ3世",
+   "フィリップ・ピエール"
+  ],
+  "ka": [
+   "ფილიპ პიერი",
+   "ჩარლზ მაუნტბატენ-უინძორი"
+  ],
+  "kk": [
+   "III Чарльз"
+  ],
+  "km": [
+   "ឆាលស៍ទី ៣"
+  ],
+  "ko": [
+   "찰스 3세",
+   "필립 J. 피에르"
+  ],
+  "ku": [
+   "Charles III"
+  ],
+  "ky": [
+   "Чарльз III"
+  ],
+  "lb": [
+   "Charles III.",
+   "Philip Pierre"
+  ],
+  "lo": [
+   "ສົມເດັດພະເຈົ້າຊາລລ໌ທີ 3 ແຫ່ງສະຫະລາຊະອານາຈັກ"
+  ],
+  "lt": [
+   "Karolis III"
+  ],
+  "lv": [
+   "Filips Pjērs",
+   "Čārlzs III Vindzors"
+  ],
+  "mg": [
+   "Charles III."
+  ],
+  "mi": [
+   "Tāre te Tuatoru"
+  ],
+  "mk": [
+   "Чарлс III"
+  ],
+  "ml": [
+   "ചാൾസ് മൂന്നാമൻ"
+  ],
+  "mn": [
+   "Уэльсийн хунтайж Чарльз"
+  ],
+  "mr": [
+   "वेल्सचा युवराज चार्ल्स"
+  ],
+  "ms": [
+   "Charles III",
+   "Philip J. Pierre"
+  ],
+  "mt": [
+   "Karlu III"
+  ],
+  "my": [
+   "တတိယမြောက် ချားလ်စ်"
+  ],
+  "nb": [
+   "Charles III av Storbritannia",
+   "Philip Pierre"
+  ],
+  "ne": [
+   "संयुक्त अधिराज्यका तृतीय चार्ल्स"
+  ],
+  "nl": [
+   "Charles III van het Verenigd Koninkrijk",
+   "Philip Pierre"
+  ],
+  "pa": [
+   "ਚਾਰਲਸ ਤੀਜਾ"
+  ],
+  "pl": [
+   "Karol III",
+   "Philip Pierre"
+  ],
+  "ps": [
+   "چارلس درېیم"
+  ],
+  "pt": [
+   "Carlos III do Reino Unido",
+   "Charles III do Reino Unido",
+   "Philip Pierre"
+  ],
+  "ro": [
+   "Charles al III-lea",
+   "Philip Pierre"
+  ],
+  "ru": [
+   "Карл III",
+   "Филип Пьер"
+  ],
+  "sd": [
+   "چارلس ٽيون"
+  ],
+  "si": [
+   "චාල්ස් කුමාරයා"
+  ],
+  "sk": [
+   "Karol III."
+  ],
+  "sl": [
+   "Karel III.",
+   "Philip Pierre"
+  ],
+  "sm": [
+   "Sale III"
+  ],
+  "sq": [
+   "Karli III",
+   "Philip Pierre"
+  ],
+  "sr": [
+   "Чарлс III"
+  ],
+  "sv": [
+   "Charles III av Storbritannien",
+   "Philip Pierre"
+  ],
+  "sw": [
+   "Charles III wa Uingereza"
+  ],
+  "ta": [
+   "மூன்றாம் சார்லசு"
+  ],
+  "te": [
+   "చార్లెస్ III"
+  ],
+  "tg": [
+   "Чарлзи III"
+  ],
+  "th": [
+   "สมเด็จพระเจ้าชาลส์ที่ 3 แห่งสหราชอาณาจักร"
+  ],
+  "tl": [
+   "Charles III"
+  ],
+  "tn": [
+   "Charles III"
+  ],
+  "tr": [
+   "III. Charles",
+   "Philip Pierre"
+  ],
+  "tt": [
+   "III Карл",
+   "Филип Пьер"
+  ],
+  "uk": [
+   "Філіп П'єр",
+   "Чарльз III"
+  ],
+  "ur": [
+   "فلپ جے پیئر",
+   "چارلس سوم"
+  ],
+  "uz": [
+   "Charles III"
+  ],
+  "vi": [
+   "Charles III"
+  ],
+  "yo": [
+   "Charlesì Kẹta"
+  ],
+  "zh": [
+   "查尔斯三世",
+   "查爾斯三世",
+   "菲利浦·皮耶"
+  ]
+ }
+}

@@ -1,0 +1,5014 @@
+{
+ "code": "AU",
+ "fiche": "Q408",
+ "nom": {
+  "af": [
+   "Australië"
+  ],
+  "am": [
+   "አውስትራልያ"
+  ],
+  "ar": [
+   "أستراليا"
+  ],
+  "ay": [
+   "Australla"
+  ],
+  "az": [
+   "Avstraliya"
+  ],
+  "be": [
+   "Аўстралія"
+  ],
+  "bg": [
+   "Австралия"
+  ],
+  "bn": [
+   "অস্ট্রেলিয়া"
+  ],
+  "bo": [
+   "ཨོ་སེ་ཐེ་ལི་ཡ།"
+  ],
+  "bs": [
+   "Australija"
+  ],
+  "ca": [
+   "Austràlia"
+  ],
+  "ckb": [
+   "ئوسترالیا"
+  ],
+  "cs": [
+   "Austrálie"
+  ],
+  "cy": [
+   "Awstralia"
+  ],
+  "da": [
+   "Australien"
+  ],
+  "de": [
+   "Australien"
+  ],
+  "dv": [
+   "އޮސްޓަރުލިޔާ"
+  ],
+  "dz": [
+   "ཨས་ཊེཡེ་ལི་ཡ"
+  ],
+  "el": [
+   "Αυστραλία"
+  ],
+  "en": [
+   "Australia"
+  ],
+  "eo": [
+   "Aŭstralio"
+  ],
+  "es": [
+   "Australia"
+  ],
+  "et": [
+   "Austraalia"
+  ],
+  "eu": [
+   "Australia"
+  ],
+  "fa": [
+   "استرالیا"
+  ],
+  "fi": [
+   "Australia"
+  ],
+  "fj": [
+   "Ositerelia"
+  ],
+  "fo": [
+   "Avstralia"
+  ],
+  "fr": [
+   "Australie"
+  ],
+  "ga": [
+   "an Astráil"
+  ],
+  "gl": [
+   "Australia"
+  ],
+  "gn": [
+   "Autaralia"
+  ],
+  "gu": [
+   "ઑસ્ટ્રેલિયા"
+  ],
+  "ha": [
+   "Asturaliya"
+  ],
+  "he": [
+   "אוסטרליה"
+  ],
+  "hi": [
+   "ऑस्ट्रेलिया"
+  ],
+  "hr": [
+   "Australija"
+  ],
+  "ht": [
+   "Ostrali"
+  ],
+  "hu": [
+   "Ausztrália"
+  ],
+  "hy": [
+   "Ավստրալիա"
+  ],
+  "id": [
+   "Australia"
+  ],
+  "ig": [
+   "Ostraliya"
+  ],
+  "is": [
+   "Ástralía"
+  ],
+  "it": [
+   "Australia"
+  ],
+  "ja": [
+   "オーストラリア"
+  ],
+  "ka": [
+   "ავსტრალია"
+  ],
+  "kk": [
+   "Аустралия"
+  ],
+  "kl": [
+   "Australia"
+  ],
+  "km": [
+   "អូស្ត្រាលី"
+  ],
+  "kn": [
+   "ಆಸ್ಟ್ರೇಲಿಯ"
+  ],
+  "ko": [
+   "오스트레일리아"
+  ],
+  "ku": [
+   "Awistralya"
+  ],
+  "ky": [
+   "Австралия"
+  ],
+  "lb": [
+   "Australien"
+  ],
+  "lo": [
+   "ປະເທດອົດສະຕຣາລີ"
+  ],
+  "lt": [
+   "Australija"
+  ],
+  "lv": [
+   "Austrālija"
+  ],
+  "mg": [
+   "Aostralia"
+  ],
+  "mi": [
+   "Ahitereiria"
+  ],
+  "mk": [
+   "Австралија"
+  ],
+  "ml": [
+   "ഓസ്ട്രേലിയ"
+  ],
+  "mn": [
+   "Австрали"
+  ],
+  "mr": [
+   "ऑस्ट्रेलिया"
+  ],
+  "ms": [
+   "Australia"
+  ],
+  "mt": [
+   "Awstralja"
+  ],
+  "my": [
+   "ဩစတြေးလျနိုင်ငံ"
+  ],
+  "nb": [
+   "Australia"
+  ],
+  "ne": [
+   "अस्ट्रेलिया"
+  ],
+  "nl": [
+   "Australië"
+  ],
+  "om": [
+   "Awustireliyaa"
+  ],
+  "pa": [
+   "ਆਸਟ੍ਰੇਲੀਆ"
+  ],
+  "pl": [
+   "Australia"
+  ],
+  "ps": [
+   "آسټراليا"
+  ],
+  "pt": [
+   "Austrália"
+  ],
+  "qu": [
+   "Awstraliya"
+  ],
+  "rn": [
+   "Australiya"
+  ],
+  "ro": [
+   "Australia"
+  ],
+  "ru": [
+   "Австралия"
+  ],
+  "rw": [
+   "Ositaraliya"
+  ],
+  "sd": [
+   "آسٽريليا"
+  ],
+  "si": [
+   "ඕස්ට්‍රේලියාව"
+  ],
+  "sk": [
+   "Austrália"
+  ],
+  "sl": [
+   "Avstralija"
+  ],
+  "sm": [
+   "Ausetalia"
+  ],
+  "sn": [
+   "Ostireriya"
+  ],
+  "so": [
+   "Australia"
+  ],
+  "sq": [
+   "Australia"
+  ],
+  "sr": [
+   "Аустралија"
+  ],
+  "st": [
+   "Australia"
+  ],
+  "sv": [
+   "Australien"
+  ],
+  "sw": [
+   "Australia"
+  ],
+  "ta": [
+   "அவுத்திரேலியா"
+  ],
+  "te": [
+   "ఆస్ట్రేలియా"
+  ],
+  "tg": [
+   "Австралия"
+  ],
+  "th": [
+   "ประเทศออสเตรเลีย"
+  ],
+  "ti": [
+   "ኣውስትራሊያ"
+  ],
+  "tk": [
+   "Awstraliýa"
+  ],
+  "tl": [
+   "Australya"
+  ],
+  "tn": [
+   "Australia"
+  ],
+  "to": [
+   "ʻAositelēlia"
+  ],
+  "tr": [
+   "Avustralya"
+  ],
+  "tt": [
+   "Австралия"
+  ],
+  "ug": [
+   "ئاۋستىرالىيە"
+  ],
+  "uk": [
+   "Австралія"
+  ],
+  "ur": [
+   "آسٹریلیا"
+  ],
+  "uz": [
+   "Avstraliya"
+  ],
+  "vi": [
+   "Úc"
+  ],
+  "xh": [
+   "Ostreliya"
+  ],
+  "yo": [
+   "Austrálíà"
+  ],
+  "zh": [
+   "澳大利亚",
+   "澳大利亞"
+  ],
+  "zu": [
+   "I-Ostreliya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Australiese Gemenebe"
+  ],
+  "ar": [
+   "أوستراليا",
+   "كومنولث أستراليا",
+   "كومنولث أوستراليا"
+  ],
+  "bn": [
+   "কমনওয়েলথ অব অস্ট্রেলিয়া"
+  ],
+  "ca": [
+   "Mancomunitat d'Austràlia"
+  ],
+  "ckb": [
+   "ئوستڕالیا",
+   "ئوستڕاڵیا",
+   "ئۆسترالیا"
+  ],
+  "cs": [
+   "Australské společenství",
+   "Australský svaz"
+  ],
+  "de": [
+   "Commonwealth von Australien"
+  ],
+  "en": [
+   "'Straya",
+   "Aussieland",
+   "Commonwealth of Australia",
+   "Down Under",
+   "New Holland",
+   "New Hollandia",
+   "Nova Hollandia",
+   "Oz",
+   "Stralia",
+   "Straya",
+   "Stria",
+   "The Commonwealth of Australia"
+  ],
+  "es": [
+   "Mancomunidad de Australia"
+  ],
+  "et": [
+   "Austraalia Ühendus"
+  ],
+  "fi": [
+   "Australian kansainyhteisö",
+   "Australian liittovaltio",
+   "Australian yhteisö"
+  ],
+  "fr": [
+   "Commonwealth d'Australie",
+   "Nouvelle-Hollande",
+   "l'Australie"
+  ],
+  "ga": [
+   "Astráil"
+  ],
+  "hu": [
+   "Ausztrál Államszövetség"
+  ],
+  "id": [
+   "Australi",
+   "Persemakmuran Australia"
+  ],
+  "it": [
+   "Commonwealth dell'Australia"
+  ],
+  "ja": [
+   "オーストラリア連邦",
+   "豪州"
+  ],
+  "kk": [
+   "Австралия",
+   "Австралия одағы",
+   "Аустралия одағы"
+  ],
+  "ko": [
+   "호주"
+  ],
+  "mi": [
+   "Te Pāpaka-a-Māui"
+  ],
+  "ms": [
+   "Komanwel Australia"
+  ],
+  "mt": [
+   "Commonwealth tal-Awstralja"
+  ],
+  "nl": [
+   "Gemenebest Australië",
+   "Gemenebest van Australië"
+  ],
+  "pt": [
+   "Comunidade da Austrália"
+  ],
+  "ro": [
+   "Uniunea Australiei",
+   "Țara de la Antipozi",
+   "Țara de la antipozi"
+  ],
+  "ru": [
+   "Австралийский Союз",
+   "Австралийский союз"
+  ],
+  "sk": [
+   "Austrálsky zväz"
+  ],
+  "sl": [
+   "Nova Holandija",
+   "Skupnost Avstralija"
+  ],
+  "sn": [
+   "Awustireriya",
+   "Upfumiunjee we Awustireriya",
+   "Upfumiunjee we Ostireriya"
+  ],
+  "sr": [
+   "Федерација Аустралије"
+  ],
+  "sv": [
+   "Australia",
+   "Australiska statsförbundet",
+   "Samväldet Australien"
+  ],
+  "ta": [
+   "அவுஸ்திரேலியா",
+   "ஆத்திரேலியா",
+   "ஆஸ்திரேலியா"
+  ],
+  "th": [
+   "ออสเตรเลีย",
+   "เครือรัฐออสเตรเลีย"
+  ],
+  "tl": [
+   "Awstralya",
+   "Komonwelt ng Australia",
+   "Komonwelt ng Australya"
+  ],
+  "uk": [
+   "Австралійський Союз",
+   "Австралійський союз"
+  ],
+  "vi": [
+   "Australia",
+   "nước Úc",
+   "Ô-xtrây-li-a",
+   "Ôxtrâylia",
+   "Úc Châu",
+   "Úc Đại Lợi"
+  ],
+  "zh": [
+   "澳大利亚联邦",
+   "澳大利亞",
+   "澳大利亞聯邦",
+   "澳州联邦",
+   "澳州聯邦",
+   "澳洲"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "أسترالي",
+   "أسترالية",
+   "أستراليون"
+  ],
+  "bg": [
+   "австралийска",
+   "австралийски"
+  ],
+  "bn": [
+   "অস্ট্রেলীয়"
+  ],
+  "cs": [
+   "Australan",
+   "Australanka"
+  ],
+  "cy": [
+   "Awstraliad"
+  ],
+  "da": [
+   "australier"
+  ],
+  "de": [
+   "Australier",
+   "Australierin"
+  ],
+  "el": [
+   "Αυστραλή",
+   "Αυστραλός"
+  ],
+  "en": [
+   "Aussie",
+   "Aussies",
+   "Australian",
+   "Australians"
+  ],
+  "eo": [
+   "aŭstraliano"
+  ],
+  "es": [
+   "australiana",
+   "australiano"
+  ],
+  "fr": [
+   "Australien",
+   "Australienne"
+  ],
+  "ga": [
+   "Astrálach"
+  ],
+  "he": [
+   "אוסטרלי",
+   "אוסטרלית"
+  ],
+  "hu": [
+   "ausztrál"
+  ],
+  "it": [
+   "australiana",
+   "australiane",
+   "australiani",
+   "australiano"
+  ],
+  "nl": [
+   "Australiër"
+  ],
+  "pt": [
+   "australiano",
+   "austrálio"
+  ],
+  "ro": [
+   "australian",
+   "australiancă",
+   "australieni"
+  ],
+  "ru": [
+   "австралиец",
+   "австралийка",
+   "австралийцы"
+  ],
+  "sl": [
+   "Avstralec",
+   "Avstralka"
+  ],
+  "sv": [
+   "australisk"
+  ],
+  "uk": [
+   "австралійка",
+   "австралійці",
+   "австралієць"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Canberra"
+  ],
+  "am": [
+   "ካንበራ"
+  ],
+  "ar": [
+   "كانبرا"
+  ],
+  "az": [
+   "Kanberra"
+  ],
+  "be": [
+   "Канбера"
+  ],
+  "bg": [
+   "Канбера"
+  ],
+  "bn": [
+   "ক্যানবেরা"
+  ],
+  "bo": [
+   "ཁན་པེ་ར།"
+  ],
+  "bs": [
+   "Canberra"
+  ],
+  "ca": [
+   "Canberra"
+  ],
+  "ckb": [
+   "کانبێرا"
+  ],
+  "cs": [
+   "Canberra"
+  ],
+  "cy": [
+   "Canberra"
+  ],
+  "da": [
+   "Canberra"
+  ],
+  "de": [
+   "Canberra"
+  ],
+  "el": [
+   "Καμπέρα"
+  ],
+  "en": [
+   "Canberra"
+  ],
+  "eo": [
+   "Kanbero"
+  ],
+  "es": [
+   "Canberra"
+  ],
+  "et": [
+   "Canberra"
+  ],
+  "eu": [
+   "Canberra"
+  ],
+  "fa": [
+   "کانبرا"
+  ],
+  "fi": [
+   "Canberra"
+  ],
+  "fj": [
+   "Kanapera"
+  ],
+  "fo": [
+   "Canberra"
+  ],
+  "fr": [
+   "Canberra"
+  ],
+  "ga": [
+   "Canberra"
+  ],
+  "gl": [
+   "Camberra"
+  ],
+  "gn": [
+   "Kambérra"
+  ],
+  "gu": [
+   "કૅનબેરા"
+  ],
+  "ha": [
+   "Kanberra"
+  ],
+  "he": [
+   "קנברה"
+  ],
+  "hi": [
+   "कैनबरा"
+  ],
+  "hr": [
+   "Canberra"
+  ],
+  "ht": [
+   "Kanbera"
+  ],
+  "hu": [
+   "Canberra"
+  ],
+  "hy": [
+   "Կանբերրա"
+  ],
+  "id": [
+   "Canberra"
+  ],
+  "is": [
+   "Canberra"
+  ],
+  "it": [
+   "Canberra"
+  ],
+  "ja": [
+   "キャンベラ"
+  ],
+  "ka": [
+   "კანბერა"
+  ],
+  "kk": [
+   "Канберра"
+  ],
+  "kl": [
+   "Canberra"
+  ],
+  "kn": [
+   "ಕ್ಯಾನ್ಬೆರ್ರಾ"
+  ],
+  "ko": [
+   "캔버라"
+  ],
+  "ku": [
+   "Kanberra"
+  ],
+  "ky": [
+   "Канберра"
+  ],
+  "lb": [
+   "Canberra"
+  ],
+  "lt": [
+   "Kanbera"
+  ],
+  "lv": [
+   "Kanbera"
+  ],
+  "mg": [
+   "Canberra"
+  ],
+  "mi": [
+   "Kānapera"
+  ],
+  "mk": [
+   "Канбера"
+  ],
+  "ml": [
+   "കാൻബറ"
+  ],
+  "mn": [
+   "Канберра"
+  ],
+  "mr": [
+   "कॅनबेरा"
+  ],
+  "ms": [
+   "Canberra"
+  ],
+  "mt": [
+   "Canberra"
+  ],
+  "my": [
+   "ကင်ဘာရာမြို့"
+  ],
+  "nb": [
+   "Canberra"
+  ],
+  "ne": [
+   "क्यानेबरा"
+  ],
+  "nl": [
+   "Canberra"
+  ],
+  "pa": [
+   "ਕੈਨਬਰਾ"
+  ],
+  "pl": [
+   "Canberra"
+  ],
+  "ps": [
+   "کانبیرا"
+  ],
+  "pt": [
+   "Camberra"
+  ],
+  "qu": [
+   "Canberra"
+  ],
+  "ro": [
+   "Canberra"
+  ],
+  "ru": [
+   "Канберра"
+  ],
+  "sd": [
+   "ڪينبرا"
+  ],
+  "si": [
+   "කැන්බරා"
+  ],
+  "sk": [
+   "Canberra"
+  ],
+  "sl": [
+   "Canberra"
+  ],
+  "sm": [
+   "Canberra"
+  ],
+  "sn": [
+   "Canberra"
+  ],
+  "so": [
+   "Kanbera"
+  ],
+  "sq": [
+   "Canberra"
+  ],
+  "sr": [
+   "Канбера"
+  ],
+  "sv": [
+   "Canberra"
+  ],
+  "sw": [
+   "Canberra"
+  ],
+  "ta": [
+   "கான்பரா"
+  ],
+  "te": [
+   "కాన్బెరా"
+  ],
+  "tg": [
+   "Канберра"
+  ],
+  "th": [
+   "แคนเบอร์รา"
+  ],
+  "tk": [
+   "Kanberra"
+  ],
+  "tl": [
+   "Canberra"
+  ],
+  "to": [
+   "Kanipela"
+  ],
+  "tr": [
+   "Canberra"
+  ],
+  "tt": [
+   "Канберра"
+  ],
+  "ug": [
+   "Kanbérra"
+  ],
+  "uk": [
+   "Канберра"
+  ],
+  "ur": [
+   "کینبرا"
+  ],
+  "uz": [
+   "Kanberra"
+  ],
+  "vi": [
+   "Canberra"
+  ],
+  "yo": [
+   "Canberra"
+  ],
+  "zh": [
+   "坎培拉",
+   "堪培拉"
+  ],
+  "zu": [
+   "i-Canberra"
+  ]
+ },
+ "region": {
+  "af": [
+   "Ashmore- en Cartiereilande",
+   "Australies-Antarktiese Gebied",
+   "Australiese Hoofstadgebied",
+   "Heard- en McDonaldeilande",
+   "Jervisbaaigebied",
+   "Kerseiland",
+   "Kokoseilande",
+   "Koraalsee-eilande",
+   "Nieu-Suid-Wallis",
+   "Noordelike Gebied",
+   "Norfolk",
+   "Queensland",
+   "Suid-Australië",
+   "Tasmanië",
+   "Victoria",
+   "Wes-Australië"
+  ],
+  "am": [
+   "ቪክቶሪያ",
+   "ታዝሜኒያ",
+   "ኑ ሳውስ ዌልስ",
+   "ኖርፈክ ደሴት",
+   "ክርስትማስ ደሴት",
+   "ኮኮስ (ኪሊንግ) ደሴቶች",
+   "ኲንዝላንድ",
+   "ደቡብ አውስትራሊያ"
+  ],
+  "ar": [
+   "أستراليا الغربية",
+   "إقليم خليج جرفيس",
+   "الإقليم الأسترالي في القارة القطبية الجنوبية",
+   "الإقليم الشمالي",
+   "تسمانية",
+   "جزر أشمور وكارتيير",
+   "جزر بحر المرجان",
+   "جزر كوكوس",
+   "جزيرة عيد الميلاد",
+   "جزيرة نورفولك",
+   "جزيرة هيرد وجزر ماكدونالد",
+   "جنوب أستراليا",
+   "فكتوريا",
+   "كوينزلاند",
+   "مقاطعة العاصمة الأسترالية",
+   "نيوساوث ويلز"
+  ],
+  "az": [
+   "Avstraliya Paytaxt Ərazisi",
+   "Avstraliyanın Antarktika ərazisi",
+   "Aşmor və Kartye adaları",
+   "Cənubi Avstraliya",
+   "Herd adası və Makdonald adaları",
+   "Kokos adaları",
+   "Kvinslend",
+   "Milad adası",
+   "Mərcan dənizi adalarının ərazisi",
+   "Norfolk adası",
+   "Qərbi Avstraliya",
+   "Tasmaniya",
+   "Viktoriya",
+   "Yeni Cənubi Uels",
+   "Şimal ərazisi"
+  ],
+  "be": [
+   "Астравы Ашмор і Карцье",
+   "Аўстралійская антарктычная тэрыторыя",
+   "Аўстралійская сталічная тэрыторыя",
+   "Востраў Каляд",
+   "Востраў Норфалк",
+   "Востраў Херд і Астравы Макдоналд",
+   "Какосавыя астравы",
+   "Квінсленд",
+   "Новы Паўднёвы Уэльс",
+   "Паўднёвая Аўстралія",
+   "Паўночная тэрыторыя",
+   "Тасманія",
+   "Тэрыторыя Джэрвіс-Бэй",
+   "Тэрыторыя астравоў Каралавага мора",
+   "штат Вікторыя",
+   "штат Заходняя Аўстралія"
+  ],
+  "bg": [
+   "Австралийска антарктическа територия",
+   "Австралийска столична територия",
+   "Ашмор и Картие",
+   "Виктория",
+   "Западна Австралия",
+   "Кокосови острови",
+   "Коралови острови",
+   "Куинсланд",
+   "Нов Южен Уелс",
+   "Норфолк",
+   "Рождество",
+   "Северна територия",
+   "Тасмания",
+   "Територия Джървис Бей",
+   "Хърд и Макдоналд",
+   "Южна Австралия"
+  ],
+  "bn": [
+   "অস্ট্রেলীয় রাজধানী অঞ্চল",
+   "আসমর এবং কার্টিয়ে দ্বীপপুঞ্জ",
+   "উত্তর অঞ্চল",
+   "কুইন্সল্যান্ড",
+   "কোকোস (কিলিং) দ্বীপপুঞ্জ",
+   "কোরাল সাগর দ্বীপপুঞ্জ",
+   "ক্রিসমাস দ্বীপমালা",
+   "জার্ভিস বে অঞ্চল",
+   "তাসমানিয়া",
+   "দক্ষিণ অস্ট্রেলিয়া",
+   "নরফোক দ্বীপ",
+   "নিউ সাউথ ওয়েল্স",
+   "পশ্চিম অস্ট্রেলিয়া",
+   "ভিক্টোরিয়া",
+   "হার্ড দ্বীপ এবং ম্যাকডোনাল্ড দ্বীপপুঞ্জ"
+  ],
+  "bo": [
+   "ཐ་སི་མ་ནི་ཡཱ།"
+  ],
+  "bs": [
+   "Australijska antarktička teritorija",
+   "Božićno ostrvo",
+   "Jervis Bay teritorija",
+   "Južna Australija",
+   "Kokosova ostrva",
+   "Novi Južni Wales",
+   "Ostrva Ashmore i Cartier",
+   "Ostrva Koralnog mora",
+   "Ostrvo Heard i arhipelag McDonald",
+   "Ostrvo Norfolk",
+   "Queensland",
+   "Sjeverna teritorija",
+   "Tasmanija",
+   "Teritorija australijskog glavnog grada",
+   "Victoria",
+   "Zapadna Australija"
+  ],
+  "ca": [
+   "Austràlia Meridional",
+   "Austràlia Occidental",
+   "Illa Christmas",
+   "Illes Ashmore i Cartier",
+   "Illes Cocos",
+   "Illes Heard i McDonald",
+   "Illes del Mar del Corall",
+   "Nova Gal·les del Sud",
+   "Queensland",
+   "Tasmània",
+   "Territori Antàrtic Australià",
+   "Territori de Jervis Bay",
+   "Territori de la Capital Australiana",
+   "Territori del Nord",
+   "Victòria",
+   "illa Norfolk"
+  ],
+  "ckb": [
+   "ئوسترالیای باشوور",
+   "ئوسترالیای ڕۆژاوا",
+   "تاسمانیا",
+   "خاکەکانی باکووری ئوسترالیا",
+   "دوورگەکانی ئەشمۆر و کارتیەر",
+   "دوورگەکانی دەریای کۆڕاڵ",
+   "دوورگەکانی کۆکۆس",
+   "دوورگەی نۆرفۆلک",
+   "دوورگەی کریسمس",
+   "دوورگەی ھێرد و دوورگەکانی مەک دۆناڵد",
+   "ناوچەی جەمسەری باشووری ئوسترالیا",
+   "ناوچەی پایتەختی ئوسترالیا",
+   "ناوچەی کەنداوی جێرڤیس",
+   "نیو ساوت وێلز",
+   "ڤیکتۆریا",
+   "کوینزلەند"
+  ],
+  "cs": [
+   "Ashmorův a Cartierův ostrov",
+   "Australské antarktické území",
+   "Heardův ostrov a McDonaldovy ostrovy",
+   "Jižní Austrálie",
+   "Kokosové ostrovy",
+   "Norfolk",
+   "Nový Jižní Wales",
+   "Ostrovy Korálového moře",
+   "Queensland",
+   "Severní teritorium",
+   "Tasmánie",
+   "Teritorium Jervisova zátoka",
+   "Teritorium hlavního města Austrálie",
+   "Victoria",
+   "Vánoční ostrov",
+   "Západní Austrálie"
+  ],
+  "cy": [
+   "De Awstralia",
+   "De Cymru Newydd",
+   "Gorllewin Awstralia",
+   "Queensland",
+   "Tasmania",
+   "Tiriogaeth Prifddinas Awstralia",
+   "Tiriogaeth y Gogledd",
+   "Victoria",
+   "Ynys Heard ac Ynysoedd McDonald",
+   "Ynys Norfolk",
+   "Ynys y Nadolig",
+   "Ynysoedd Cocos"
+  ],
+  "da": [
+   "Ashmore and Cartier Islands",
+   "Australian Capital Territory",
+   "Christmas Island",
+   "Cocosøerne",
+   "Coral Sea Islands",
+   "Heard Island og McDonald Islands",
+   "Jervis Bay Territory",
+   "New South Wales",
+   "Norfolk Island",
+   "Northern Territory",
+   "Queensland",
+   "South Australia",
+   "Tasmanien",
+   "Victoria",
+   "Western Australia"
+  ],
+  "de": [
+   "Ashmore- und Cartierinseln",
+   "Australian Capital Territory",
+   "Australisches Antarktis-Territorium",
+   "Heard und McDonaldinseln",
+   "Jervis Bay Territory",
+   "Kokosinseln",
+   "Korallenmeerinseln",
+   "New South Wales",
+   "Nordterritorium",
+   "Norfolkinsel",
+   "Queensland",
+   "Süd-Australien",
+   "Tasmanien",
+   "Victoria",
+   "Weihnachtsinsel",
+   "Western Australia"
+  ],
+  "el": [
+   "Άσμορ και Καρτιέ Νησιά",
+   "Αυστραλιανή Ανταρκτική Περιοχή",
+   "Βικτώρια",
+   "Βόρεια Επικράτεια",
+   "Δυτική Αυστραλία",
+   "Επικράτεια Όρμου Τζέρβις",
+   "Επικράτεια Αυστραλιανής Πρωτεύουσας",
+   "Κουίνσλαντ",
+   "Νέα Νότια Ουαλία",
+   "Νήσοι Χερντ και Μακντόναλντ",
+   "Νήσος των Χριστουγέννων",
+   "Νησιά Θάλασσας των Κοραλίων",
+   "Νησιά Κόκος",
+   "Νόρφολκ",
+   "Νότια Αυστραλία",
+   "Τασμανία"
+  ],
+  "en": [
+   "Ashmore and Cartier Islands",
+   "Australian Antarctic Territory",
+   "Australian Capital Territory",
+   "Christmas Island",
+   "Cocos (Keeling) Islands",
+   "Coral Sea Islands",
+   "Heard Island and McDonald Islands",
+   "Jervis Bay Territory",
+   "New South Wales",
+   "Norfolk Island",
+   "Northern Territory",
+   "Queensland",
+   "South Australia",
+   "Tasmania",
+   "Victoria",
+   "Western Australia"
+  ],
+  "eo": [
+   "Antarkta Teritorio pretendata de Aŭstralio",
+   "Aŝmora kaj Kartia Insuloj",
+   "Aŭstralia Ĉefurba Teritorio",
+   "Insulo Herdo kaj insuloj Makdonaldaj",
+   "Kokosinsuloj",
+   "Koralmaraj Insuloj",
+   "Kristnaskinsulo",
+   "Kvinslando",
+   "Norda Teritorio",
+   "Norfolkinsulo",
+   "Novsudkimrio",
+   "Okcidenta Aŭstralio",
+   "Suda Aŭstralio",
+   "Tasmanio",
+   "Teritorio de Golfeto Jervis",
+   "Viktorio"
+  ],
+  "es": [
+   "Australia Meridional",
+   "Australia Occidental",
+   "Isla Norfolk",
+   "Isla de Navidad",
+   "Islas Ashmore y Cartier",
+   "Islas Heard y McDonald",
+   "Nueva Gales del Sur",
+   "Queensland",
+   "Tasmania",
+   "Territorio Antártico Australiano",
+   "Territorio de Jervis Bay",
+   "Territorio de la Capital Australiana",
+   "Territorio del Norte",
+   "Victoria",
+   "islas Cocos",
+   "islas del mar del Coral"
+  ],
+  "et": [
+   "Ashmore ja Cartier",
+   "Austraalia pealinna ala",
+   "Heard ja McDonald",
+   "Jervise lahe ala",
+   "Jõulusaar",
+   "Kookossaared",
+   "Korallimere saared",
+   "Lääne-Austraalia",
+   "Lõuna-Austraalia",
+   "Norfolki saar",
+   "Põhjaterritoorium",
+   "Queensland",
+   "Tasmaania",
+   "Uus-Lõuna-Wales",
+   "Victoria"
+  ],
+  "eu": [
+   "Ashmore eta Cartier uharteak",
+   "Australiako Hiriburuaren Lurraldea",
+   "Australiar Lurralde Antartikoa",
+   "Christmas uhartea",
+   "Cocos (Keeling) uharteak",
+   "Heard eta McDonald uharteak",
+   "Hego Australia",
+   "Hegoaldeko Gales Berria",
+   "Ipar Lurraldea",
+   "Jervis Badiako Lurraldea",
+   "Koral itsasoko uharteak",
+   "Mendebaldeko Australia",
+   "Norfolk uhartea",
+   "Queensland",
+   "Tasmania",
+   "Victoria"
+  ],
+  "fa": [
+   "استرالیای جنوبی",
+   "استرالیای غربی",
+   "تاسمانی",
+   "جزایر کورال",
+   "جزایر کوکوس",
+   "جزیره نورفک",
+   "جزیره هرد و جزایر مک‌دونالد",
+   "جزیره کریسمس",
+   "جزیره‌های آشمور و کارتیر",
+   "قلمرو جنوبگان استرالیا",
+   "قلمرو شمالی",
+   "قلمرو پایتختی استرالیا",
+   "قلمروی خلیج جرویس",
+   "نیو ساوت ولز",
+   "ویکتوریا",
+   "کوئینزلند"
+  ],
+  "fi": [
+   "Ashmore- ja Cartiersaaret",
+   "Australian Antarktiksen alue",
+   "Australian pääkaupunkiterritorio",
+   "Etelä-Australia",
+   "Heard ja McDonaldinsaaret",
+   "Jervis Bay Territory",
+   "Joulusaari",
+   "Kookossaaret",
+   "Korallimeren saarten territorio",
+   "Länsi-Australia",
+   "Norfolkinsaari",
+   "Pohjoisterritorio",
+   "Queensland",
+   "Tasmania",
+   "Uusi Etelä-Wales",
+   "Victoria"
+  ],
+  "fj": [
+   "Ceva Ositerelia",
+   "Kuinisiladi",
+   "Niu Ceva Welesi",
+   "Ra Ositerelia",
+   "Tasimenia",
+   "Vikatoria"
+  ],
+  "fo": [
+   "Norðaru Øki",
+   "Ný Suður Wales",
+   "Queensland",
+   "Suðuravstralia",
+   "Tasmania",
+   "Vesturavstralia",
+   "Victoria"
+  ],
+  "fr": [
+   "Australie-Méridionale",
+   "Australie-Occidentale",
+   "Nouvelle-Galles du Sud",
+   "Queensland",
+   "Tasmanie",
+   "Territoire antarctique australien",
+   "Territoire de la baie de Jervis",
+   "Territoire de la capitale australienne",
+   "Territoire du Nord",
+   "Victoria",
+   "Îles Ashmore-et-Cartier",
+   "île Christmas",
+   "île Norfolk",
+   "îles Cocos",
+   "îles Heard-et-MacDonald",
+   "îles de la mer de Corail"
+  ],
+  "ga": [
+   "Críoch Phríomhchathair na hAstráile",
+   "Críoch an Tuaiscirt",
+   "Iarthar na hAstráile",
+   "New South Wales",
+   "Oileán Heard agus Oileáin McDonald",
+   "Oileán Norfolk",
+   "Oileán na Nollag",
+   "Tír na Banríona",
+   "Victoria",
+   "an Astráil Theas",
+   "an Tasmáin"
+  ],
+  "gl": [
+   "Australia Meridional",
+   "Australia Occidental",
+   "Illa Heard e Illas McDonald",
+   "Illa Norfolk",
+   "Illa de Nadal",
+   "Illas Ashmore e Cartier",
+   "Illas Cocos",
+   "Illas do Mar do Coral",
+   "Nova Gales do Sur",
+   "Queensland",
+   "Tasmania",
+   "Territorio Antártico Australiano",
+   "Territorio da Baía Jervis",
+   "Territorio da Capital Australiana",
+   "Territorio do Norte",
+   "Victoria"
+  ],
+  "gu": [
+   "એશમોર એન્ડ કાર્ટેર આઇલેન્ડ્સ",
+   "ઓસ્ટ્રેલિયન કેપિટલ ટેરિટરી",
+   "કોકોસ (કીલીંગ) દ્વીપ",
+   "કોરલ સી આઇલેન્ડ્સ",
+   "ક્રિસમસ દ્વીપ",
+   "ક્વીન્સલેન્ડ",
+   "તાસ્માનિયા",
+   "નધર્ન રીજન",
+   "નોરફોક આઇલેન્ડ",
+   "ન્યૂ સાઉથ વેલ્સ",
+   "વિક્ટોરિયા",
+   "વેસ્ટર્ન ઑસ્ટ્રેલિયા",
+   "સાઉથ ઓસ્ટ્રેલિયા",
+   "હર્ડ આઇલેન્ડ એન્ડ મેકડોનાલ્ડ આઇલેન્ડ્સ"
+  ],
+  "ha": [
+   "Tsibirin Norfolk"
+  ],
+  "he": [
+   "אוסטרליה הדרומית",
+   "אוסטרליה המערבית",
+   "איי אשמור וקרטייה",
+   "איי קוקוס",
+   "האי הרד ואיי מקדונלד",
+   "הטריטוריה האנטארקטית האוסטרלית",
+   "הטריטוריה הצפונית",
+   "ויקטוריה",
+   "חג המולד",
+   "טסמניה",
+   "טריטוריית איי ים האלמוגים",
+   "טריטוריית הבירה האוסטרלית",
+   "טריטוריית מפרץ ג'רביס",
+   "נורפוק",
+   "ניו סאות' ויילס",
+   "קווינסלנד"
+  ],
+  "hi": [
+   "एशमोर और कार्टियर द्वीप समूह",
+   "ऑस्ट्रेलियाई अंटार्कटिक क्षेत्र",
+   "ऑस्ट्रेलियाई राजधानी क्षेत्र",
+   "कोकोस (कीलिंग) द्वीपसमूह",
+   "कोरल सागर द्वीप समूह",
+   "क्रिसमस द्वीप",
+   "क्वीन्सलैण्ड",
+   "जर्विस बे टेरिटरी",
+   "टासमानिया",
+   "दक्षिण ऑस्ट्रेलिया",
+   "नॉर्थर्न टेरिटरी",
+   "नॉर्फ़ोक द्वीप",
+   "न्यू साउथ वेल्स",
+   "विक्टोरिया",
+   "वेस्टर्न ऑस्ट्रेलिया",
+   "हर्ड द्वीप और मैकडोनाल्ड द्वीप"
+  ],
+  "hr": [
+   "Australski antarktički teritorij",
+   "Božićni otok",
+   "Jervis Bay teritorij",
+   "Južna Australija",
+   "Kokosovi otoci",
+   "Novi Južni Wales",
+   "Otoci Ashmore i Cartier",
+   "Otoci Koraljnog mora",
+   "Otok Heard i otočje McDonald",
+   "Otok Norfolk",
+   "Queensland",
+   "Sjeverni teritorij",
+   "Tasmanija",
+   "Teritorij australskog glavnog grada",
+   "Victoria",
+   "Zapadna Australija"
+  ],
+  "ht": [
+   "Kwinzlann",
+   "Sid Ostrali",
+   "Tasmani",
+   "Viktorya"
+  ],
+  "hu": [
+   "Ashmore- és Cartier-szigetek",
+   "Ausztrál antarktiszi terület",
+   "Ausztráliai fővárosi terület",
+   "Dél-Ausztrália",
+   "Heard-sziget és McDonald-szigetek",
+   "Jervis Bay Territory",
+   "Karácsony-sziget",
+   "Korall-tengeri-szigetek",
+   "Kókusz (Keeling)-szigetek",
+   "Norfolk-sziget",
+   "Nyugat-Ausztrália",
+   "Queensland",
+   "Tasmania",
+   "Victoria",
+   "Északi terület",
+   "Új-Dél-Wales"
+  ],
+  "hy": [
+   "Աշմոր և Կարտյե կղզիներ",
+   "Ավստրալիական Անտարկտիկայի տարածք",
+   "Ավստրալիական մայրաքաղաքային տարածք",
+   "Արևմտյան Ավստրալիա",
+   "Թասմանիա",
+   "Ծննդյան կղզի",
+   "Կոկոսյան կղզիներ",
+   "Հարավային Ավստրալիա",
+   "Հյուսիսային տարածք",
+   "Մարջանների ծովի կղզիների տարածք",
+   "Նոր Հարավային Ուելս",
+   "Նորֆոլք",
+   "Ջերվիս Բեյ տարածք",
+   "Վիկտորիա",
+   "Քվինսլենդ"
+  ],
+  "id": [
+   "Australia Barat",
+   "Australia Selatan",
+   "Kepulauan Ashmore dan Cartier",
+   "Kepulauan Cocos",
+   "Kepulauan Laut Karang",
+   "New South Wales",
+   "Pulau Heard dan Kepulauan McDonald",
+   "Pulau Natal",
+   "Pulau Norfolk",
+   "Queensland",
+   "Tasmania",
+   "Victoria",
+   "Wilayah Antarktika Australia",
+   "Wilayah Ibu Kota Australia",
+   "Wilayah Teluk Jervis",
+   "Wilayah Utara"
+  ],
+  "ig": [
+   "Tasmenia"
+  ],
+  "is": [
+   "Heard og McDonaldseyjar",
+   "Höfuðborgarsvæði Ástralíu",
+   "Jólaeyja",
+   "Kókoseyjar",
+   "Norfolkeyja",
+   "Norður-svæðið",
+   "Nýja Suður-Wales",
+   "Queensland",
+   "Suður-Ástralía",
+   "Tasmanía",
+   "Vestur-Ástralía",
+   "Victoria"
+  ],
+  "it": [
+   "Australia Meridionale",
+   "Australia Occidentale",
+   "Isola Norfolk",
+   "Isola di Natale",
+   "Isole Ashmore e Cartier",
+   "Isole Cocos",
+   "Isole Heard e McDonald",
+   "Isole del Mar dei Coralli",
+   "Nuovo Galles del Sud",
+   "Queensland",
+   "Tasmania",
+   "Territorio Antartico Australiano",
+   "Territorio del Nord",
+   "Territorio della Baia di Jervis",
+   "Territorio della Capitale Australiana",
+   "Victoria"
+  ],
+  "ja": [
+   "アシュモア・カルティエ諸島",
+   "オーストラリア南極領土",
+   "オーストラリア首都特別地域",
+   "クイーンズランド州",
+   "クリスマス島",
+   "ココス諸島",
+   "コーラル・シー諸島",
+   "ジャービス湾特別地域",
+   "タスマニア州",
+   "ニューサウスウェールズ州",
+   "ノーザンテリトリー",
+   "ノーフォーク島",
+   "ハード島とマクドナルド諸島",
+   "ビクトリア州",
+   "南オーストラリア州",
+   "西オーストラリア州"
+  ],
+  "ka": [
+   "ავსტრალიის ანტარქტიდული ტერიტორია",
+   "ახალი სამხრეთი უელსი",
+   "დასავლეთი ავსტრალია",
+   "ეშმორის და კარტიეს კუნძულები",
+   "ვიქტორია",
+   "მარჯნის ზღვის კუნძულები",
+   "ნორფოლკი",
+   "სამხრეთი ავსტრალია",
+   "ტასმანია",
+   "ფედერალური ტერიტორია",
+   "ქვინზლენდი",
+   "ქოქოსის კუნძულები",
+   "შობის კუნძული",
+   "ჩრდილოეთი ტერიტორია",
+   "ჯერვის-ბეი",
+   "ჰერდი და მაკდონალდის კუნძულები"
+  ],
+  "kk": [
+   "Антарктикадағы Аустралияның аймағы",
+   "Ашмор және Картье аралдары",
+   "Жаңа Оңтүстік Уэльс",
+   "Квинсленд",
+   "Кокос аралдары",
+   "Кристмас аралы",
+   "Маржанды теңіздің аралдары аймағы",
+   "Норфолк",
+   "Оңтүстік Аустралия",
+   "Тасман аралы",
+   "Херд аралы және Макдональд аралдары"
+  ],
+  "kn": [
+   "ಆಶ್ಮೋರ್ ಮತ್ತು ಕಾರ್ಟಿಯರ್ ದ್ವೀಪಗಳು",
+   "ಆಸ್ಟ್ರೇಲಿಯನ್ ಕ್ಯಾಪಿಟಲ್ ಟೆರಿಟರಿ",
+   "ಉತ್ತರ ಪ್ರದೇಶ",
+   "ಕೊಕೊಸ್ (ಕೀಲಿಂಗ್) ದ್ವೀಪಗಳು",
+   "ಕೋರಲ್ ಸೀ ದ್ವೀಪಗಳು",
+   "ಕ್ರಿಸ್ಮಸ್ ದ್ವೀಪ",
+   "ಕ್ವೀನ್ಸ್‌ಲ್ಯಾಂಡ್‌",
+   "ಟ್ಯಾಸ್ಮೆನಿಯಾ",
+   "ದಕ್ಷಿಣ ಆಸ್ಟ್ರೇಲಿಯಾ",
+   "ನಾರ್ಫೋಕ್ ದ್ವೀಪ",
+   "ನ್ಯೂ ಸೌತ್ ವೇಲ್ಸ್",
+   "ಪಶ್ಚಿಮ ಆಸ್ಟ್ರೇಲಿಯಾ",
+   "ವಿಕ್ಟೋರಿಯಾ",
+   "ಹರ್ಡ್ ದ್ವೀಪ ಮತ್ತು ಮೆಕ್ಡೊನಾಲ್ಡ್ ದ್ವೀಪಗಳು"
+  ],
+  "ko": [
+   "노던 준주",
+   "노퍽섬",
+   "뉴사우스웨일스주",
+   "빅토리아주",
+   "사우스오스트레일리아주",
+   "산호해 제도",
+   "애시모어 카르티에 제도",
+   "오스트레일리아 수도 준주",
+   "오스트레일리아령 남극 지역",
+   "웨스턴오스트레일리아주",
+   "저비스베이 준주",
+   "코코스 제도",
+   "퀸즐랜드주",
+   "크리스마스섬",
+   "태즈메이니아주",
+   "허드 맥도널드 제도"
+  ],
+  "ku": [
+   "Awistralyaya Rojava",
+   "Vîktorya",
+   "Wêlsa Başûr a Nû"
+  ],
+  "ky": [
+   "Австралиянын борбордук аймагы",
+   "Антарктикадагы Австралиянын аймагы",
+   "Ашмор жана Картье аралдары",
+   "Батыш Австралия",
+   "Виктория",
+   "Жаңы Түштүк Уэльс",
+   "Жервис-Бей аймагы",
+   "Квинсленд",
+   "Кокос аралдары",
+   "Коралл деңизи аралдары",
+   "Норфолк аралы",
+   "Рождество аралы",
+   "Тасмания",
+   "Түндүк аймак",
+   "Түштүк Австралия",
+   "Херд аралы жана Макдональд аралдары"
+  ],
+  "lb": [
+   "Australeschen Haaptstadterritoire",
+   "Chrëschtdagsinsel",
+   "Heard- a McDonald-Inselen",
+   "Kokosinselen",
+   "New South Wales",
+   "Norfolkinsel",
+   "Nërdlechen Territoire",
+   "Queensland",
+   "Südaustralien",
+   "Tasmanien",
+   "Victoria",
+   "Westaustralien"
+  ],
+  "lt": [
+   "Australijos Antarktinė teritorija",
+   "Australijos sostinės teritorija",
+   "Džarvio įlankos teritorija",
+   "Ešmoro ir Kartjė salos",
+   "Herdas ir Makdonaldas",
+   "Kalėdų sala",
+   "Kokosų (Kilingo) Salos",
+   "Koralų jūros salos",
+   "Kvinslandas",
+   "Naujasis Pietų Velsas",
+   "Norfolkas",
+   "Pietų Australija",
+   "Tasmanija",
+   "Vakarų Australija",
+   "Viktorija",
+   "Šiaurinė Teritorija"
+  ],
+  "lv": [
+   "Austrālijas Antarktiskā Teritorija",
+   "Austrālijas galvaspilsētas teritorija",
+   "Ašmora un Kartjē Salas",
+   "Dienvidaustrālija",
+   "Džervisa līča teritorija",
+   "Hērda Sala un Makdonalda Salas",
+   "Jaundienvidvelsa",
+   "Kokosu (Kīlinga) Salas",
+   "Koraļļu Jūras Salas",
+   "Kvīnslenda",
+   "Norfolkas Sala",
+   "Rietumaustrālija",
+   "Tasmanija",
+   "Viktorija",
+   "Ziemeļu teritorija",
+   "Ziemsvētku Sala"
+  ],
+  "mg": [
+   "Aostralia Andrefana",
+   "Aostralia Atsimo",
+   "Northern Territory",
+   "Queensland",
+   "Tasmania",
+   "Valesa Atsimo Vaovao",
+   "Victoria, Australia"
+  ],
+  "mi": [
+   "Ahitereiria ki te Hauāuru",
+   "Ahitereiria ki te Tonga",
+   "Kuīnirani",
+   "Motu Kirihimete",
+   "Motu Nawhaka",
+   "Ngā Moutere Kokohi",
+   "Niu Haute Wēra",
+   "Rohe Matua o Ahitereiria",
+   "Rohe ki te Raki",
+   "Tāhimania",
+   "Wikitōria"
+  ],
+  "mk": [
+   "Јужна Австралија",
+   "Џервис Беј",
+   "Австралиска Престолнинска Територија",
+   "Австралиска антарктичка територија",
+   "Ашмор и Картие",
+   "Божиќен Остров",
+   "Викторија",
+   "Западна Австралија",
+   "Квинсленд",
+   "Кокосови Острови",
+   "Коралноморски Острови",
+   "Нов Јужен Велс",
+   "Норфолк",
+   "Северна Територија",
+   "Тасманија",
+   "Херд и Макдоналд"
+  ],
+  "ml": [
+   "ആഷ്മോർ കാർട്ടിയർ ദ്വീപുകൾ",
+   "ഓസ്ട്രേലിയൻ അന്റാർട്ടിക് ടെറിട്ടറി",
+   "കോകോസ് (കീലിംഗ്) ദ്വീപുകൾ",
+   "കോറൽ സീ ഐലന്റ് ടെറിട്ടറി",
+   "ക്രിസ്തുമസ് ദ്വീപ്",
+   "ക്വീൻസ്‌ലാൻഡ്",
+   "ടാസ്മേനിയ",
+   "നോർത്തേൺ ടെറിട്ടറി",
+   "നോർഫോക് ദ്വീപ്",
+   "ന്യൂ സൗത്ത് വെയ്ൽസ്",
+   "വിക്ടോറിയ",
+   "വെസ്റ്റേൺ ഓസ്ട്രേലിയ",
+   "സൗത്ത് ഓസ്‌ട്രേലിയ",
+   "ഹേഡ് ഐലന്റ് ആൻഡ് മക്ഡൊണാൾഡ് ഐലന്റ്സ്"
+  ],
+  "mn": [
+   "Австралийн Антарктидын Нутаг Дэвсгэр",
+   "Австралийн Нийслэлийн Нутаг Дэвсгэр",
+   "Баруун Австрали",
+   "Викториа",
+   "Жервис Булангийн Нутаг Дэвсгэр",
+   "Зул Сарын Арал",
+   "Квийнслэнд",
+   "Кокос (Кийлинг) Арлууд",
+   "Норфолк Арал",
+   "Тасмани",
+   "Хойд Нутаг Дэвсгэр",
+   "Хэрд Арал ба Макдоналд Арлууд",
+   "Шинэ Өмнөд Вэльс",
+   "Шүрэн Тэнгисийн Арлууд",
+   "Эшмор ба Картьер Арлууд",
+   "Өмнөд Австрали"
+  ],
+  "mr": [
+   "अॅशमोर आणि कार्टियर द्वीपे",
+   "ऑस्ट्रेलियन अँटार्क्टिक प्रदेश",
+   "ऑस्ट्रेलियन कॅपिटल टेरिटोरी",
+   "कोकोस द्वीपसमूह",
+   "कोरल सागरी द्वीपसमूह",
+   "क्रिसमस द्वीप",
+   "क्वीन्सलंड",
+   "जार्व्हिस बे प्रदेश",
+   "टास्मानिया",
+   "नॉरफोक द्वीप",
+   "नॉर्दर्न टेरिटोरी",
+   "न्यू साउथ वेल्स",
+   "वेस्टर्न ऑस्ट्रेलिया",
+   "व्हिक्टोरिया",
+   "साउथ ऑस्ट्रेलिया",
+   "हर्ड द्वीप व मॅकडॉनल्ड द्वीपसमूह"
+  ],
+  "ms": [
+   "Australia Barat",
+   "Australia Selatan",
+   "Kepulauan Ashmore dan Cartier",
+   "Kepulauan Cocos",
+   "Kepulauan Laut Karang",
+   "New South Wales",
+   "Pulau Heard dan Kepulauan McDonald",
+   "Pulau Krismas",
+   "Pulau Norfolk",
+   "Queensland",
+   "Tasmania",
+   "Victoria",
+   "Wilayah Antartik Australia",
+   "Wilayah Ibu Negara Australia",
+   "Wilayah Teluk Jervis",
+   "Wilayah Utara"
+  ],
+  "mt": [
+   "Gżejjer Cocos",
+   "Gżira Christmas",
+   "Gżira Heard u l-Gżejjer McDonald",
+   "Gżira Norfolk",
+   "Queensland",
+   "Tażmanja",
+   "Territorju Ta' Kapital Awstraljan"
+  ],
+  "my": [
+   "ကိုကို့စ် ကျွန်းများ",
+   "ကွင်းစလန်ပြည်နယ်",
+   "ခရစ္စမတ်ကျွန်း",
+   "တက်စ‌မေးနီးယားကျွန်း",
+   "တောင်ဩစ‌တြေးလီးယားပြည်နယ်",
+   "နယူးဆောက်ဝေးပြည်နယ်",
+   "နော်ဖောကျွန်း",
+   "မြောက်ဩစတြေးလျပြည်နယ်",
+   "ဝိတိုရိယ ပြည်နယ်",
+   "ဟာ့ဒ်ကျွန်းနှင့် မက်ဒေါ်နယ်ကျွန်းစုများ",
+   "အနောက်ဩစတြေးလျပြည်နယ်"
+  ],
+  "nb": [
+   "Ashmore og Cartierøyene",
+   "Australian Antarctic Territory",
+   "Australian Capital Territory",
+   "Christmasøya",
+   "Heard- og McDonaldøyene",
+   "Jervis Bay Territory",
+   "Kokosøyene",
+   "Korallhavøyene",
+   "New South Wales",
+   "Nordterritoriet",
+   "Norfolkøya",
+   "Queensland",
+   "Sør-Australia",
+   "Tasmania",
+   "Vest-Australia",
+   "Victoria"
+  ],
+  "ne": [
+   "अस्ट्रेलियन राजधानी क्षेत्र",
+   "कोकोस टापु",
+   "क्रिसमस टापु",
+   "क्विन्सल्याण्ड",
+   "ट्याज्मानिया",
+   "दक्षिण अस्ट्रेलिया",
+   "नरफक टापू",
+   "न्यू साउथ वेल्स",
+   "पश्चिमी अस्ट्रेलिया",
+   "भिक्टोरिया",
+   "हर्ड टापू र म्याकडोनल्ड टापूहरू"
+  ],
+  "nl": [
+   "Ashmore- en Cartiereilanden",
+   "Australian Capital Territory",
+   "Australisch Antarctisch Territorium",
+   "Cocoseilanden",
+   "Heard en McDonaldeilanden",
+   "Jervisbaaiterritorium",
+   "Kersteiland",
+   "Koraalzee-eilanden",
+   "New South Wales",
+   "Noordelijk Territorium",
+   "Norfolk",
+   "Queensland",
+   "Tasmanië",
+   "Victoria",
+   "West-Australië",
+   "Zuid-Australië"
+  ],
+  "pa": [
+   "ਆਸਟਰੇਲੀਆਈ ਅੰਟਾਰਕਟਿਕ ਰਾਜਖੇਤਰ",
+   "ਆਸਟਰੇਲੀਆਈ ਰਾਜਧਾਨੀ ਰਾਜਖੇਤਰ",
+   "ਉੱਤਰੀ ਰਾਜਖੇਤਰ",
+   "ਕਵੀਨਜ਼ਲੈਂਡ",
+   "ਕੋਕੋਸ (ਕੀਲਿੰਗ) ਟਾਪੂ",
+   "ਕੋਰਲ ਸਾਗਰ ਟਾਪੂ",
+   "ਕ੍ਰਿਸਮਸ ਟਾਪੂ",
+   "ਜਾਰਵਿਸ ਖਾੜੀ ਰਾਜਖੇਤਰ",
+   "ਤਸਮਾਨੀਆ",
+   "ਨਾਰਫ਼ੋਕ ਟਾਪੂ",
+   "ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼",
+   "ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ",
+   "ਵਿਕਟੋਰੀਆ",
+   "ਸਾਊਥ ਆਸਟਰੇਲੀਆ",
+   "ਹਰਡ ਟਾਪੂ ਅਤੇ ਮੈਕਡਾਨਲਡ ਟਾਪੂ"
+  ],
+  "pl": [
+   "Australia Południowa",
+   "Australia Zachodnia",
+   "Australijskie Terytorium Antarktyczne",
+   "Australijskie Terytorium Stołeczne",
+   "Jervis Bay Territory",
+   "Norfolk",
+   "Nowa Południowa Walia",
+   "Queensland",
+   "Tasmania",
+   "Terytorium Północne",
+   "Wiktoria",
+   "Wyspa Bożego Narodzenia",
+   "Wyspy Ashmore i Cartiera",
+   "Wyspy Heard i McDonalda",
+   "Wyspy Kokosowe",
+   "Wyspy Morza Koralowego"
+  ],
+  "ps": [
+   "تاسماني",
+   "د اسټرالیا شمالي سیمه",
+   "د اسټرالیا مرکزي سیمه",
+   "سویلي اسټرالیا آیالات",
+   "لویدیځه اسټرالیا",
+   "نیو ساوټ ولز",
+   "ویکتوریا آیالات",
+   "کرېسمېس ټاپو",
+   "کوینزلنډ"
+  ],
+  "pt": [
+   "Austrália Meridional",
+   "Austrália Ocidental",
+   "Ilha Christmas",
+   "Ilha Heard e Ilhas McDonald",
+   "Ilha Norfolk",
+   "Ilhas Ashmore e Cartier",
+   "Ilhas Cocos",
+   "Ilhas do Mar de Coral",
+   "Nova Gales do Sul",
+   "Queensland",
+   "Tasmânia",
+   "Território Antártico Australiano",
+   "Território da Baía Jervis",
+   "Território da Capital Australiana",
+   "Território do Norte",
+   "Vitória"
+  ],
+  "ro": [
+   "Australia de Sud",
+   "Australia de Vest",
+   "Insula Crăciunului",
+   "Insula Heard și Insulele McDonald",
+   "Insula Norfolk",
+   "Insulele Ashmore și Cartier",
+   "Insulele Cocos",
+   "Insulele Mării de Coral",
+   "Noul Wales de Sud",
+   "Queensland",
+   "Tasmania",
+   "Teritoriul Capitalei Australiene",
+   "Teritoriul Golfului Jervis",
+   "Teritoriul de Nord",
+   "Victoria",
+   "Zona Antarctică Australiană"
+  ],
+  "ru": [
+   "Австралийская антарктическая территория",
+   "Австралийская столичная территория",
+   "Виктория",
+   "Западная Австралия",
+   "Квинсленд",
+   "Кокосовые острова",
+   "Новый Южный Уэльс",
+   "Остров Норфолк",
+   "Остров Рождества",
+   "Остров Херд и острова Макдональд",
+   "Острова Ашмор и Картье",
+   "Острова Кораллового моря",
+   "Северная территория",
+   "Тасмания",
+   "Территория Джервис-Бей",
+   "Южная Австралия"
+  ],
+  "rw": [
+   "Ibirwa bya Koko",
+   "Ibirwa bya Norufoluki",
+   "Icyirwa Hadi n’Ibirwa MakeDonalidi",
+   "Ikirwa cya Noheli"
+  ],
+  "sd": [
+   "آسٽريليا راڄڌاني علائقو",
+   "اولهائون آسٽريليا",
+   "تسمانيا",
+   "نادرن خطو",
+   "نيو سائوٿ ويلز",
+   "وڪٽوريا",
+   "ڏکڻ آسٽريليا",
+   "ڪوئينزلينڊ"
+  ],
+  "si": [
+   "අශ්මෝර් සහ කාර්ටියර් දූපත්",
+   "උතුරු භූමිය",
+   "ඕස්ට්‍රේලියානු ප්‍රධාන කලාපය",
+   "ක්වින්ස්ලන්තය",
+   "ක්‍රිස්මස් දූපත්",
+   "කොකොස් කිලින්ග් ) දූපත",
+   "කොරල් මුහුද දූපත",
+   "ජර්විස් බේ බලප්‍රදේශය",
+   "ටස්මෙනියා",
+   "දකුණු ඔස්ට්‍රේලියාව",
+   "නිව් සවුත් වේල්ස්",
+   "නොර්ෆ්ලොක් දුපත්",
+   "වික්ටෝරියා",
+   "හර්ඩ් දූපත සහ මැක්ඩොනල්ඩ් දූපත්"
+  ],
+  "sk": [
+   "Ashmorov a Cartierov ostrov",
+   "Austrálske antarktické teritórium",
+   "Heardov ostrov a McDonaldove ostrovy",
+   "Južná Austrália",
+   "Kokosové ostrovy",
+   "Norfolk",
+   "Nový Južný Wales",
+   "Ostrovy Koralového mora",
+   "Queensland",
+   "Severné teritórium",
+   "Tasmánia",
+   "Teritórium Jervis Bay",
+   "Teritórium austrálskeho hlavného mesta",
+   "Vianočný ostrov",
+   "Viktória",
+   "Západná Austrália"
+  ],
+  "sl": [
+   "Ashmore and Cartier Islands",
+   "Avstralsko antarktično ozemlje",
+   "Avstralsko glavno ozemlje",
+   "Božični otok",
+   "Heardov otok in McDonaldovi otoki",
+   "Južna Avstralija",
+   "Kokosovi otoki",
+   "Novi Južni Wales",
+   "Otok Norfolk",
+   "Ozemlje Jervisovega zaliva",
+   "Ozemlje otokov Koralnega morja",
+   "Queensland",
+   "Severno ozemlje",
+   "Tasmanija",
+   "Viktorija",
+   "Zahodna Avstralija"
+  ],
+  "sm": [
+   "Ausetalia i Saute",
+   "Ausetalia i Sisifo",
+   "Kuiniselani",
+   "Niu Saute Uelese",
+   "Nopoki",
+   "Tasimania",
+   "Teritori Tupe Faavae a Ausetalia",
+   "Teritori i Matu",
+   "Vitoria"
+  ],
+  "so": [
+   "Christmas Island",
+   "Cocos (Keeling) Islands",
+   "Galbeed Australia",
+   "Koonfur Australia",
+   "New South Wales",
+   "Queensland",
+   "Tasmaniya"
+  ],
+  "sq": [
+   "Australia Perëndimore",
+   "Australina Jugore",
+   "Christmas Island",
+   "Ishujt Ashmore dhe Cartier",
+   "Northern Territory",
+   "Queensland",
+   "Tasmania",
+   "Territori i Gjirit të Jervisit",
+   "Territori i Kryeqytetit Australian",
+   "Uellsi i Ri Jugor",
+   "Viktoria"
+  ],
+  "sr": [
+   "Јужна Аустралија",
+   "Аустралијска антарктичка територија",
+   "Аустралијска престоничка територија",
+   "Божићно Острво",
+   "Викторија",
+   "Западна Аустралија",
+   "Квинсленд",
+   "Кокосова острва",
+   "Нови Јужни Велс",
+   "Острва Ашмор и Картије",
+   "Острва Коралног мора",
+   "Острва Херд и Макдоналд",
+   "Острво Норфок",
+   "Северна територија",
+   "Тасманија",
+   "Територија Џервис Беј"
+  ],
+  "sv": [
+   "Ashmore- och Cartieröarna",
+   "Australian Capital Territory",
+   "Australiska Antarktis",
+   "Heard- och McDonaldöarna",
+   "Jervis Bay Territory",
+   "Julön",
+   "Kokosöarna",
+   "Korallhavsöarna",
+   "New South Wales",
+   "Norfolkön",
+   "Northern Territory",
+   "Queensland",
+   "South Australia",
+   "Tasmanien",
+   "Victoria",
+   "Western Australia"
+  ],
+  "sw": [
+   "Australia Kusini",
+   "Australia ya Magharibi",
+   "Kisiwa cha Krismasi",
+   "Kisiwa cha Norfolk",
+   "New South Wales",
+   "Northern Territory",
+   "Queensland",
+   "Tasmania",
+   "Victoria",
+   "Visiwa vya Cocos",
+   "Visiwa vya Heard na McDonald"
+  ],
+  "ta": [
+   "ஆத்திரேலியத் தலைநகர ஆட்புலம்",
+   "ஆஷ்மோர் கார்ட்டியர் தீவுகள்",
+   "ஆஸ்திரேலிய அண்டார்க்டிக் மண்டலம்",
+   "ஏர்ட் தீவும் மக்டொனால்ட் தீவும்",
+   "கிறிஸ்துமசு தீவு",
+   "குயின்ஸ்லாந்து",
+   "கொக்கோசு (கீலிங்) தீவுகள்",
+   "ஜேர்விஸ் குடா பிரதேசம்",
+   "தாசுமேனியா",
+   "தெற்கு ஆஸ்திரேலியா",
+   "நியூ சவுத் வேல்ஸ்",
+   "நோர்போக் தீவு",
+   "பவளக் கடல் தீவுகள்",
+   "மேற்கு ஆஸ்திரேலியா",
+   "வட ஆட்புலம்",
+   "விக்டோரியா"
+  ],
+  "te": [
+   "ఆష్మోర్ మరియు కార్టియె దీవులు",
+   "ఆస్ట్రేలియన్ క్యాపిటల్ టెరిటరీ",
+   "ఉత్తర టెరిటరీ",
+   "కాకోస్ (కీలింగ్) దీవులు",
+   "క్రిస్టమస్ దీవి",
+   "క్వీన్స్‌లాండ్",
+   "టాస్మానియా",
+   "దక్షిణ ఆస్ట్రేలియా",
+   "నార్ఫోల్క్ దీవులు",
+   "న్యూ సౌత్ వేల్స్",
+   "పగడపు దీవులు",
+   "పశ్చిమ ఆస్ట్రేలియా",
+   "విక్టోరియా",
+   "హెర్డ్ దీవులు మరియు మెక్ డోనాల్డ్ దీవులు"
+  ],
+  "tg": [
+   "Виктория",
+   "Тасмания",
+   "Уэлси Ҷанубии Нав",
+   "Ҷазираҳои Килинг"
+  ],
+  "th": [
+   "นอร์เทิร์นเทร์ริทอรี",
+   "รัฐควีนส์แลนด์",
+   "รัฐนิวเซาท์เวลส์",
+   "รัฐวิกทอเรีย",
+   "รัฐเซาท์ออสเตรเลีย",
+   "รัฐเวสเทิร์นออสเตรเลีย",
+   "รัฐแทสเมเนีย",
+   "หมู่เกาะคอรัลซี",
+   "หมู่เกาะแอชมอร์และคาร์เทียร์",
+   "หมู่เกาะโคโคส",
+   "ออสเตรเลียนแคพิทอลเทร์ริทอรี",
+   "ออสเตรเลียนแอนตาร์กติกเทร์ริทอรี",
+   "เกาะคริสต์มาส",
+   "เกาะนอร์ฟอล์ก",
+   "เกาะเฮิร์ดและหมู่เกาะแมกดอนัลด์"
+  ],
+  "tl": [
+   "Kapuluang Cocos",
+   "New South Wales",
+   "Northern Territory",
+   "Pulo ng Norfolk",
+   "Pulo ng Pasko",
+   "Queensland",
+   "South Australia",
+   "Tasmania",
+   "Victoria",
+   "Western Australia"
+  ],
+  "to": [
+   "Kuinisilani",
+   "Motu ko Noafōkí",
+   "Niu Sauele",
+   "Tasimania",
+   "Vahefonua Fakatokelau",
+   "Vahefonua Kolomuʻa ʻo ʻAositelēlia",
+   "Vikatolia",
+   "ʻAositelēlia Hihifo",
+   "ʻAositelēlia Tonga"
+  ],
+  "tr": [
+   "Ashmore ve Cartier Adaları",
+   "Avustralya Antarktika Toprakları",
+   "Avustralya Başkent Bölgesi",
+   "Batı Avustralya",
+   "Christmas Adası (I)",
+   "Cocos Adaları",
+   "Güney Avustralya",
+   "Heard Adası ve McDonald Adaları",
+   "Jervis Bay Toprağı",
+   "Kuzey Toprakları",
+   "Mercan Denizi Adaları",
+   "Norfolk Adası",
+   "Queensland",
+   "Tasmanya",
+   "Victoria",
+   "Yeni Güney Galler"
+  ],
+  "tt": [
+   "Виктория (штат)",
+   "Квинсленд",
+   "Көнбатыш Австралия",
+   "Көньяк Австралия",
+   "Норфолк Утравы",
+   "Тасмания",
+   "Төньяк территория",
+   "Яңа Көньяк Велс",
+   "Һөрд утравы һәм Макдональд утраулары"
+  ],
+  "ug": [
+   "ئاشمورە ۋە كارتىئەر ئاراللىرى",
+   "روژدېستۋو ئاراللىرى",
+   "كۋېنسلاند",
+   "كەئەلىڭ كوكوس تاقىم ئاراللىرى",
+   "نورفوك ئارىلى"
+  ],
+  "uk": [
+   "Австралійська антарктична територія",
+   "Австралійська столична територія",
+   "Вікторія",
+   "Західна Австралія",
+   "Квінсленд",
+   "Кокосові острови",
+   "Новий Південний Уельс",
+   "Острови Ашмор і Картьє",
+   "Острови Герд і Макдональд",
+   "Острови Коралового моря",
+   "Острів Норфолк",
+   "Острів Різдва",
+   "Південна Австралія",
+   "Північна територія",
+   "Тасманія",
+   "Територія Джервіс-Бей"
+  ],
+  "ur": [
+   "آسٹریلوی انٹارکٹک علاقہ",
+   "آسٹریلوی دارالحکومت علاقہ",
+   "تسمانیا",
+   "جزائر ایشمور و کارٹیر",
+   "جزائر کوکوس",
+   "جزیرہ نارفولک",
+   "جزیرہ کرسمس",
+   "جزیرہ ہرڈ و جزائر مکڈونلڈ",
+   "جنوبی آسٹریلیا",
+   "خلیج جروس علاقہ",
+   "شمالی علاقہ",
+   "مغربی آسٹریلیا",
+   "نیو ساؤتھ ویلز",
+   "وکٹوریہ",
+   "کوئنزلینڈ",
+   "کورل سمندری جزائر"
+  ],
+  "uz": [
+   "Ashmor va Kartye orollari",
+   "Avstraliya poytaxt hududi",
+   "Avstraliyaning Antarktidadagi hududi",
+   "Gʻarbiy avstraliya",
+   "Janubiy avstraliya",
+   "Kakos orollari",
+   "Korallo dengizi orollari hududi",
+   "Kvinslend",
+   "Norfolk oroli",
+   "Rojdestvo oroli",
+   "Tasmaniya",
+   "Viktoriya",
+   "Yangi janubiy uels"
+  ],
+  "vi": [
+   "Lãnh thổ Bắc Úc",
+   "Lãnh thổ Nam Cực thuộc Úc",
+   "Lãnh thổ Thủ đô Úc",
+   "Lãnh thổ Vịnh Jervis",
+   "Nam Úc",
+   "New South Wales",
+   "Queensland",
+   "Quần đảo Ashmore và Cartier",
+   "Quần đảo Biển San hô",
+   "Quần đảo Cocos",
+   "Tasmania",
+   "Tây Úc",
+   "Victoria",
+   "Đảo Giáng Sinh",
+   "Đảo Heard và quần đảo McDonald",
+   "Đảo Norfolk"
+  ],
+  "xh": [
+   "ENew South Wales"
+  ],
+  "yo": [
+   "Erékùṣù Heard àti Àwọn Erékùṣù McDonald",
+   "Erékùṣù Kérésìmesì",
+   "Erékùṣù Norfolk",
+   "Queensland",
+   "Àwọn Erékùṣù Ashmore àti Cartier",
+   "Àwọn Erékùṣù Kókósì",
+   "Àwọn Erékùṣù Òkun Coral"
+  ],
+  "zh": [
+   "亞什摩及卡地爾群島",
+   "傑維斯灣地區",
+   "北領地",
+   "北领地",
+   "南澳大利亚州",
+   "南澳州",
+   "圣诞岛",
+   "塔斯馬尼亞州",
+   "塔斯马尼亚州",
+   "新南威尔士州",
+   "新南威爾士州",
+   "新南威爾斯州",
+   "昆士兰州",
+   "昆士蘭州",
+   "澳大利亚南极洲领地",
+   "澳大利亚首都特区",
+   "澳大利亞首都特區",
+   "澳洲南極洲領地",
+   "珊瑚海群岛",
+   "珊瑚海群島",
+   "科科斯（基林）群岛",
+   "科科斯（基林）群島",
+   "維多利亞州",
+   "維多利亞省",
+   "维多利亚州",
+   "聖誕島",
+   "西澳大利亚州",
+   "西澳州",
+   "諾福克島",
+   "诺福克岛",
+   "赫德岛和麦克唐纳群岛",
+   "赫德島和麥克唐納群島",
+   "阿什莫尔和卡捷群岛"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Cairns",
+   "Canberra",
+   "Darwin",
+   "Gold Coast",
+   "Hobart",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Sydney",
+   "Townsville",
+   "Wollongong"
+  ],
+  "am": [
+   "ሆባርት",
+   "መልበርን",
+   "ሲድኒ",
+   "ብርዝበን",
+   "ኒውካስል፣ ኒው ሳውዝ ዌልስ",
+   "አደለይድ",
+   "ካንበራ",
+   "ዳርዊን",
+   "ፐርስ፣ አውስትራሊያ"
+  ],
+  "ar": [
+   "أديلايد",
+   "إبسوتش",
+   "بالارات",
+   "برث",
+   "بريزبان",
+   "بنبري",
+   "بنديجو",
+   "بورت ماكواري",
+   "بوندابيرج",
+   "تاونسفيل",
+   "توومبا",
+   "خليج هيرفي",
+   "داروين، الإقليم الشمالي",
+   "روكهامبتون",
+   "سيدني",
+   "غولد كوست",
+   "غيلونغ",
+   "كالوندرا",
+   "كانبرا",
+   "كيرنز",
+   "لاونسستون",
+   "ماكاي",
+   "محافظة ميتلاند",
+   "ملبورن",
+   "نيوكاسل",
+   "هوبرت",
+   "واغا واغا",
+   "ولونغونغ"
+  ],
+  "ay": [
+   "Sidni"
+  ],
+  "az": [
+   "Adelaida",
+   "Ballarat",
+   "Brisben",
+   "Celonq",
+   "Darvin",
+   "Hobart",
+   "Kanberra",
+   "Lonseston",
+   "Melburn",
+   "Nyukasl",
+   "Pert",
+   "Qold Kost",
+   "Sidney",
+   "Taunsvil",
+   "Uoaqqa-Uoaqqa",
+   "Vullonqonq"
+  ],
+  "be": [
+   "Іпсуіч",
+   "Адэлаіда",
+   "Баларат",
+   "Банберы",
+   "Бандаберг",
+   "Бендыга",
+   "Брысбен",
+   "Вуланганг",
+   "Голд-Кост",
+   "Дарвін",
+   "Джыланг",
+   "Канбера",
+   "Кэрнс",
+   "Лонсестан",
+   "Макай",
+   "Мельбурн",
+   "Ньюкасл",
+   "Перт",
+   "Порт-Макуоры",
+   "Ракгемптан",
+   "Сідней",
+   "Таўнсвіл",
+   "Тувумба",
+   "Уога-Уога",
+   "Хобарт"
+  ],
+  "bg": [
+   "Аделаида",
+   "Баларат",
+   "Бендиго",
+   "Бризбън",
+   "Бъндабърг",
+   "Гоулд Коуст",
+   "Даруин",
+   "Канбера",
+   "Кернс",
+   "Макай",
+   "Мелбърн",
+   "Нюкасъл",
+   "Пърт",
+   "Сидни",
+   "Таунсвил",
+   "Тууомба",
+   "Уага Уага",
+   "Уулонгонг",
+   "Хоубарт"
+  ],
+  "bn": [
+   "অ্যাডিলেড",
+   "ইপসউইক",
+   "উলনগং",
+   "ওয়াগা ওয়াগা",
+   "কালুুয়ান্ড্রা",
+   "কেয়ার্নস",
+   "ক্যানবেরা",
+   "গোল্ড কোস্ট",
+   "জিলং",
+   "টাউন্সভিলি",
+   "ডারউইন",
+   "তুউম্বা",
+   "নিউক্যাসল",
+   "পার্থ",
+   "বান্দাবার্গ",
+   "বেন্ডিগো",
+   "ব্যালারেট",
+   "ব্রিসবেন",
+   "মেলবোর্ন",
+   "ম্যাককে",
+   "রোকাম্পটন",
+   "লানচেন্টন",
+   "সিডনি",
+   "হারবে বে",
+   "হোবার্ট"
+  ],
+  "bo": [
+   "ཁན་པེ་ར།",
+   "མེར་བུན",
+   "སིད་ནེ།",
+   "ཧོ་སྦར་ཐེ།"
+  ],
+  "bs": [
+   "Adelaide",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Hobart",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "ca": [
+   "Adelaida",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Cairns",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Launceston",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "ckb": [
+   "ئەدێلاید",
+   "بانبوری، ڕۆژاوای ئوسترالیا",
+   "باندابێرگ",
+   "بریزبێن",
+   "بێندیگۆ",
+   "بەلێرات",
+   "تاونزڤیل",
+   "تووومبا",
+   "جیڵانگ",
+   "داروین",
+   "سیدنی",
+   "لانسێستن، تاسمانیا",
+   "مێلبۆرن",
+   "مێیتلەند، نیو ساوت وێلز",
+   "مەکای، کوینزلەند",
+   "نیوکاسڵ",
+   "واگا واگا",
+   "وۆڵۆنگانگ",
+   "پێرس",
+   "ڕاکھەمپتن",
+   "کانبێرا",
+   "کلاوندرا",
+   "کێنز",
+   "گۆڵد کۆست",
+   "ھۆبارت",
+   "ھێرڤێی بێی"
+  ],
+  "cs": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hobart",
+   "Launceston",
+   "Mackay",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "cy": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury, Gorllewin Awstralia",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin, Tiriogaeth y Gogledd",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth, Gorllewin Awstralia",
+   "Porth Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "da": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "de": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich (Queensland)",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "dz": [
+   "པཱརཐ། Perth",
+   "བིརིསི་བེན། Brisbane",
+   "མེལ་བོརོན",
+   "སིཌི་ནི",
+   "ཨེ་ཌི་ལེཊ། Adelaide"
+  ],
+  "el": [
+   "Ίπσουιτς",
+   "Αδελαΐδα",
+   "Γκολντ Κόουστ",
+   "Γουάγκα Γουάγκα",
+   "Γούλονγκονγκ",
+   "Καιρνς",
+   "Καλούντρα",
+   "Καμπέρα",
+   "Λόνσεστον",
+   "Μακάι",
+   "Μελβούρνη",
+   "Μπέντιγκο",
+   "Μπαλαράτ",
+   "Μπούνταμπεργκ",
+   "Μπρίσμπεϊν",
+   "Νιούκασλ",
+   "Ντάργουιν",
+   "Περθ",
+   "Ρόκχαμπτον",
+   "Σίδνεϊ",
+   "Τάουνσβιλ",
+   "Τζηλόνγκ",
+   "Τουγούμπα",
+   "Χέρβεϊ Μπέι",
+   "Χόμπαρτ"
+  ],
+  "en": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "eo": [
+   "Adelajdo",
+   "Ballarat",
+   "Bendigo",
+   "Brisbano",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Darvino",
+   "Geelong",
+   "Gold Coast",
+   "Hobarto",
+   "Kanbero",
+   "Launceston",
+   "Melburno",
+   "Novkastelo",
+   "Perto",
+   "Rockhampton",
+   "Sidnejo",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "es": [
+   "Adelaida",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sídney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "et": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Canberra",
+   "Darwin",
+   "Gold Coast",
+   "Hobart",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Rockhampton",
+   "Sydney",
+   "Townsville",
+   "Wagga Wagga"
+  ],
+  "eu": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Bunbury (Mendebaldeko Australia)",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich (Queesland)",
+   "Launceston (Tasmania)",
+   "Mackay (Queensland)",
+   "Maitland (Hegoaldeko Gales Berria)",
+   "Melbourne",
+   "Melton (Victoria)",
+   "Newcastle (Australia)",
+   "Pakenham (Victoria)",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "fa": [
+   "آدلاید",
+   "ایپسویچ، استرالیا",
+   "بانبری",
+   "بریزبن",
+   "بلرت",
+   "بندیگو",
+   "بوندابرگ",
+   "تاونزویل",
+   "توومبا",
+   "جیلان",
+   "داروین",
+   "راکهمپتون",
+   "سیدنی",
+   "لانسستون",
+   "مایتلند",
+   "ملبورن",
+   "ملتون",
+   "مکای",
+   "نیوکاسل",
+   "هاروی بی",
+   "هوبارت",
+   "واگا واگا",
+   "ولونگونگ",
+   "پاکنهم، ویکتوریا",
+   "پرث",
+   "پورت مکوایر",
+   "کالوندرا",
+   "کانبرا",
+   "کنز",
+   "گلد کوست"
+  ],
+  "fi": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "fj": [
+   "Adelaidi",
+   "Kanapera",
+   "Malevani",
+   "Niukaseli",
+   "Pefa",
+   "Perisipani",
+   "Serene",
+   "Tai Koula"
+  ],
+  "fo": [
+   "Adelaide",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Hobart",
+   "Melbourne",
+   "Newcastle, Ný Suður Wales",
+   "Perth",
+   "Sydney"
+  ],
+  "fr": [
+   "Adélaïde",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "ga": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Canberra",
+   "Darwin, Críoch an Tuaiscirt",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle, New South Wales",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "gl": [
+   "Adelaida",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury, Australia Occidental",
+   "Cairns",
+   "Camberra",
+   "Darwin",
+   "Gold Coast",
+   "Hobart",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "gn": [
+   "Kambérra",
+   "Melbourne",
+   "Perth",
+   "Sínei"
+  ],
+  "gu": [
+   "ઇપ્સવિચ",
+   "એડિલેઇડ",
+   "કૅનબેરા",
+   "કેઇર્ન્સ",
+   "કેલૌન્ડ્રા",
+   "ગોલ્ડ કોસ્ટ",
+   "જિલોંગ",
+   "ટાઉન્સવિલ",
+   "ટુવુમ્બા",
+   "ડાર્વિન",
+   "ન્યૂકેસલ",
+   "પર્થ",
+   "બંડબર્ગ",
+   "બેન્ડિગો",
+   "બેલારાત",
+   "બ્રિસ્બેન",
+   "મેકે",
+   "મેલબોર્ન",
+   "રોકહેમ્પટન",
+   "લૉન્સેસ્ટન",
+   "વાગ્ગા વાગ્ગા",
+   "વોલોંગોંગ",
+   "સીડની",
+   "હર્વે બે",
+   "હોબાર્ટ"
+  ],
+  "ha": [
+   "Adelaide",
+   "Brisbane",
+   "Gold Coast",
+   "Kanberra",
+   "Launceston",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "he": [
+   "אדלייד",
+   "איפסוויץ'",
+   "בונדברג",
+   "בלארט",
+   "בנברי",
+   "בנדיגו",
+   "בריזבן",
+   "ג'ילונג",
+   "גולד קוסט",
+   "דרווין",
+   "הובארט",
+   "וואגה וואגה",
+   "וולונגונג",
+   "טאוומבה",
+   "טאונסוויל",
+   "לונססטון",
+   "מאקאי",
+   "מלבורן",
+   "ניוקאסל",
+   "סידני",
+   "פורט מקווארי",
+   "פייקנהם",
+   "פרת'",
+   "קאלונדרה",
+   "קיירנס",
+   "קנברה",
+   "רוקהאמפטון"
+  ],
+  "hi": [
+   "Ballarat",
+   "इप्सविच",
+   "एडिलेड",
+   "केर्न्स",
+   "कैनबरा",
+   "कैलंड्रा",
+   "गीलोंग",
+   "गोल्ड कोस्ट",
+   "टाउन्सविले",
+   "टूवूम्बा",
+   "डार्विन",
+   "न्यूकैसल",
+   "पर्थ",
+   "पेकेनहम",
+   "पोर्ट मैक्वेरी",
+   "बनबरी",
+   "बुंडाबेर्ग",
+   "बेंडिगो",
+   "ब्रिस्बेन",
+   "मेटलैंड",
+   "मेलबॉर्न",
+   "मेल्टन",
+   "मैके",
+   "रॉकहैम्पटन",
+   "लॉन्सेस्टन",
+   "वाग्गा वागा",
+   "वोलोंगोंग",
+   "सिडनी",
+   "हेर्वे बे",
+   "होबार्ट"
+  ],
+  "hr": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hobart",
+   "Melbourne",
+   "Newcastle, Novi Južni Wales",
+   "Perth",
+   "Sydney",
+   "Wollongong"
+  ],
+  "ht": [
+   "Adelayid",
+   "Kanbera",
+   "Mèlboun",
+   "Pèt",
+   "Sidnè"
+  ],
+  "hu": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Cairns",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "hy": [
+   "Ադելաիդա",
+   "Բալլարատ",
+   "Բանբերի",
+   "Բենդիգո",
+   "Բրիսբեն",
+   "Գոլդ Քոստ",
+   "Դարվին",
+   "Թաունսվիլ",
+   "Իփսուիչ",
+   "Լոնսեստոն",
+   "Կանբերրա",
+   "Հարվի Բեյ",
+   "Հոբարթ",
+   "Մակքայ",
+   "Մելբուռն",
+   "Նյուքասլ",
+   "Ուոգա Ուոգա",
+   "Պերթ",
+   "Ջելոնգ",
+   "Ռոքհեմփթոն",
+   "Սիդնեյ",
+   "Վուլոնգոնգ",
+   "Տուվումբա",
+   "Քերնս"
+  ],
+  "id": [
+   "Adelaide, Australia Selatan",
+   "Ballarat, Victoria",
+   "Bendigo",
+   "Brisbane",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Melbourne",
+   "Newcastle, New South Wales",
+   "Pakenham, Victoria",
+   "Perth",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga, New South Wales",
+   "Wollongong"
+  ],
+  "is": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Gullströnd, Queensland",
+   "Hobart",
+   "Melbourne",
+   "Newcastle, Nýja Suður-Wales",
+   "Perth",
+   "Sydney"
+  ],
+  "it": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "ja": [
+   "アデレード",
+   "イプスウィッチ",
+   "ウォガウォガ",
+   "ウロンゴン",
+   "カラウンドラ",
+   "キャンベラ",
+   "ケアンズ",
+   "ゴールドコースト",
+   "シドニー",
+   "ジーロング",
+   "タウンズビル",
+   "ダーウィン",
+   "トゥーンバ",
+   "ニューカッスル",
+   "ハービー・ベイ",
+   "バララット",
+   "バンダバーグ",
+   "バンバリー",
+   "パース",
+   "ブリスベン",
+   "ベンディゴ",
+   "ホバート",
+   "ポートマッコリー",
+   "マッカイ",
+   "メイトランド (ニューサウスウェールズ州)",
+   "メルトン",
+   "メルボルン",
+   "ロックハンプトン",
+   "ローンセストン"
+  ],
+  "ka": [
+   "ადელაიდა",
+   "ბალარატი",
+   "ბანბერი",
+   "ბანდაბერგი",
+   "ბენდიგო",
+   "ბრიზბენი",
+   "გოლდ-კოსტი",
+   "დარვინი",
+   "ვულონგონგი",
+   "იფსუიჩი",
+   "კალაუნდრა",
+   "კანბერა",
+   "კერნსი",
+   "ლონსესტონი",
+   "მაკაი",
+   "მეიტლენდი",
+   "მელბურნი",
+   "მელტონი",
+   "ნიუკასლი",
+   "პერთი",
+   "პორტ-მაკუარი",
+   "როკჰემპტონი",
+   "სიდნეი",
+   "ტაუნზვილი",
+   "ტუვუმბა",
+   "უაგა-უაგა",
+   "ჯილონგი",
+   "ჰერვი-ბეი",
+   "ჰობარტი"
+  ],
+  "kk": [
+   "Аделаида",
+   "Брисбен",
+   "Вуллонгонг",
+   "Голд-Кост",
+   "Дарвин (қала)",
+   "Джелонг",
+   "Канберра",
+   "Мельбурн",
+   "Ньюкасл",
+   "Перт",
+   "Сидней",
+   "Хобарт"
+  ],
+  "kl": [
+   "Canberra",
+   "Melbourne",
+   "Sydney"
+  ],
+  "km": [
+   "ស៊ីដនីយ៏"
+  ],
+  "kn": [
+   "ಅಡಿಲೇಡ್",
+   "ಇಪ್ಸ್ ವಿಚ್",
+   "ಕೈರ್ನ್ಸ್",
+   "ಕ್ಯಾನ್ಬೆರ್ರಾ",
+   "ಕ್ಯಾಲಂಡ್ರಾ",
+   "ಗೋಲ್ಡ ಕೋಸ್ಟ",
+   "ಜೀಲಾಂಗ್",
+   "ಟೂವುಂಬ",
+   "ಟೌನ್ಸ್ವಿಲ್ಲೆ",
+   "ಡಾರ್ವಿನ್",
+   "ನ್ಯೂ ಕಾಸಲ್",
+   "ಪರ್ತ್, ಪಶ್ಚಿಮದ ಆಸ್ಟ್ರೇಲಿಯಾ",
+   "ಬಲ್ಲಾರಟ್",
+   "ಬುಂಡಬರ್ಗ್",
+   "ಬೆಂಡಿಗೊ",
+   "ಬ್ರಿಸ್ಬೇನ್",
+   "ಮೆಲ್ಬರ್ನ್",
+   "ಮ್ಯಾಕೆ",
+   "ರಾಕ್ಹ್ಯಾಂಪ್ಟನ್",
+   "ಲಾವ್ನ್ಸೆಸ್ಟನ್",
+   "ವಗ್ಗ ವಗ್ಗ",
+   "ವಲೊಂಗೊಂಗ್",
+   "ಸಿಡ್ನಿ",
+   "ಹೆರ್ವೆ ಬೇ",
+   "ಹೊಬಾರ್ಟ್"
+  ],
+  "ko": [
+   "골드코스트",
+   "뉴캐슬",
+   "다윈",
+   "록햄프턴",
+   "론서스턴",
+   "매카이",
+   "메이틀런드",
+   "멜버른",
+   "밸러랫",
+   "번버리",
+   "벤디고",
+   "분다버그",
+   "브리즈번",
+   "시드니",
+   "애들레이드",
+   "와가와가",
+   "울런공",
+   "입스위치",
+   "질롱",
+   "칼룬드라",
+   "캔버라",
+   "케언스",
+   "타운즈빌",
+   "터움바",
+   "퍼스",
+   "허비 베이",
+   "호바트"
+  ],
+  "ku": [
+   "Kanberra",
+   "Perth, Awistralya",
+   "Sîdney"
+  ],
+  "ky": [
+   "Аделаида",
+   "Брисбен",
+   "Канберра",
+   "Мельбурн",
+   "Перт",
+   "Сидней"
+  ],
+  "lb": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Hobart",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "lo": [
+   "ເພີດ",
+   "ເມລເບີນ"
+  ],
+  "lt": [
+   "Adelaidė",
+   "Balaratas",
+   "Banberis (Australija)",
+   "Bendigo",
+   "Brisbenas",
+   "Bundabergas",
+   "Darvinas",
+   "Džilongas",
+   "Gold Kostas",
+   "Hervei Bėjus",
+   "Hobartas",
+   "Ipsvičas",
+   "Kalundra",
+   "Kanbera",
+   "Kernsas",
+   "Lonsestonas",
+   "Makėjus",
+   "Melburnas",
+   "Niukaslas",
+   "Pertas",
+   "Rokhemptonas",
+   "Sidnėjus",
+   "Taunsvilis",
+   "Tuvumba",
+   "Vaga Vaga",
+   "Vulongongas"
+  ],
+  "lv": [
+   "Adelaide",
+   "Balarata",
+   "Bandaberga",
+   "Bendigo",
+   "Brisbena",
+   "Dārvina",
+   "Džīlonga",
+   "Goldkosta",
+   "Hobārta",
+   "Hērvībeja",
+   "Ipsviča",
+   "Kanbera",
+   "Kērnsa",
+   "Lonsestona",
+   "Makeja",
+   "Melburna",
+   "Pērta",
+   "Rokhemptona",
+   "Salundra",
+   "Sidneja",
+   "Taunsvila",
+   "Tūvumba",
+   "Vagavaga",
+   "Vollonona",
+   "Ņūkāsla"
+  ],
+  "mg": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Geelong",
+   "Hervey Bay",
+   "Hobart",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "mi": [
+   "Hironga",
+   "Hopataone",
+   "Kānapera",
+   "Niukāhera",
+   "Peraha",
+   "Piripane",
+   "Poihākena",
+   "Poimakoarī",
+   "Poipiripi",
+   "Rahetone",
+   "Te Tai Koura",
+   "Tāonewhīra",
+   "Tāwini",
+   "Wūronikongi",
+   "Ātaraita"
+  ],
+  "mk": [
+   "Њукасл",
+   "Џелонг",
+   "Аделаида",
+   "Бендиго",
+   "Бризбејн",
+   "Бундаберг",
+   "Волонгонг",
+   "Дарвин",
+   "Ипсвич",
+   "Канбера",
+   "Кернс",
+   "Лонсестон",
+   "Мелбурн",
+   "Мејтленд",
+   "Перт",
+   "Сиднеј",
+   "Хобарт"
+  ],
+  "ml": [
+   "അഡിലെയ്‌ഡ്",
+   "കാൻബറ",
+   "ഗീലോങ്",
+   "ഡാർവിൻ",
+   "പെർത്ത്",
+   "ബ്രിസ്ബെൻ",
+   "മെൽബൺ",
+   "സിഡ്നി",
+   "ഹൊബാർട്"
+  ],
+  "mn": [
+   "Австралын Ньюкасл",
+   "Аделаид хот",
+   "Балларат",
+   "Бендиго",
+   "Брисбэн",
+   "Вуллонгон",
+   "Голд-Кост",
+   "Дарвин",
+   "Желон",
+   "Канберра",
+   "Мельбурн",
+   "Перт",
+   "Сидней",
+   "Уогга-Уогга",
+   "Хобарт"
+  ],
+  "mr": [
+   "इपस्विच",
+   "कॅनबेरा",
+   "कॅलंड्रा",
+   "केर्न्स",
+   "गोल्ड कोस्ट, ऑस्ट्रेलिया",
+   "जीलॉंग",
+   "टाउन्सव्हिल",
+   "टूवुम्बा",
+   "डार्विन, ऑस्ट्रेलिया",
+   "न्यूकॅसल",
+   "पर्थ",
+   "बंडॅबर्ग",
+   "बेंडिगो",
+   "बेल्लारत",
+   "ब्रिस्बेन",
+   "मॅके",
+   "मेलबर्न",
+   "रॉकहॅम्पटन",
+   "लॉंन्सेस्‍टोन",
+   "वाग्गा वागा",
+   "वूलाँगाँग",
+   "सिडनी",
+   "हर्वे बे",
+   "होबार्ट",
+   "ॲडलेड"
+  ],
+  "ms": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury, Australia Barat",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin, Wilayah Utara",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Melbourne",
+   "Melton, Victoria",
+   "Newcastle",
+   "Pakenham, Victoria",
+   "Perth",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "mt": [
+   "Adelaide",
+   "Brisbane",
+   "Cairns",
+   "Canberra",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "my": [
+   "ကင်ဘာရာမြို့",
+   "ကိန်းမြို့",
+   "ဂိုးလ်ကို့စ်မြို့",
+   "ဆစ်ဒနီမြို့",
+   "ဒါဝင်မြို့",
+   "နယူးကာဆယ်၊ နယူးဆောက်ဝေး",
+   "ပါ့သ်မြို့",
+   "ဘရစ်စဘိန်းမြို့",
+   "မဲလ်ဘုန်းမြို့",
+   "အက်ဒလိတ်မြို့"
+  ],
+  "nb": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "ne": [
+   "क्यानेबरा",
+   "डार्विन",
+   "पर्थ",
+   "ब्रिसबेन",
+   "मेलबर्न",
+   "सिड्नी",
+   "होबार्ट"
+  ],
+  "nl": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "om": [
+   "Siidnii"
+  ],
+  "pa": [
+   "ਐਡਲੇਡ",
+   "ਕੈਨਬਰਾ",
+   "ਟੂਵੂੰਬਾ",
+   "ਡਾਰਵਿਨ",
+   "ਪਰਥ",
+   "ਬ੍ਰਿਜ਼ਬਨ",
+   "ਮੈਲਬਰਨ",
+   "ਵੋਲੋਂਗੋਂਗ",
+   "ਸਿਡਨੀ",
+   "ਹੋਬਾਰਟ"
+  ],
+  "pl": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton (Australia)",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "ps": [
+   "ایډلایډ",
+   "بریزبن",
+   "داروین",
+   "سیدنی",
+   "هوبارټ",
+   "ولونګونګ",
+   "پرت",
+   "کانبیرا"
+  ],
+  "pt": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Camberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Pakenham",
+   "Perth",
+   "Port Macquarie",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "qu": [
+   "Adelaide",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Hobart",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "ro": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle, New South Wales",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wollongong"
+  ],
+  "ru": [
+   "Аделаида",
+   "Балларат",
+   "Банбери",
+   "Бандаберг",
+   "Бендиго",
+   "Брисбен",
+   "Вуллонгонг",
+   "Голд-Кост",
+   "Дарвин",
+   "Джелонг",
+   "Ипсуич",
+   "Калаундра",
+   "Канберра",
+   "Кэрнс",
+   "Лонсестон",
+   "Маккай",
+   "Мейтленд",
+   "Мельбурн",
+   "Ньюкасл",
+   "Перт",
+   "Порт-Маккуори",
+   "Рокгемптон",
+   "Сидней",
+   "Таунсвилл",
+   "Тувумба",
+   "Уогга-Уогга",
+   "Херви-Бей",
+   "Хобарт"
+  ],
+  "sd": [
+   "ايڊيليڊ",
+   "برسبين",
+   "سڊني",
+   "ميلبورن",
+   "پرٿ",
+   "ڊارون",
+   "ڪينبرا",
+   "ھوبارٽ"
+  ],
+  "si": [
+   "ඇඩිලේඩ්",
+   "ඉප්ස්විච්",
+   "කලෞන්ද්‍රා",
+   "කැන්බරා",
+   "කෙයාන්ස්",
+   "ගීලෝන්ග්",
+   "ගෝල්ඩ් කෝස්ට්",
+   "ටවුන්ස්විල්",
+   "ටූවූම්බා",
+   "ඩාවින්",
+   "නිව්කාස්ල්",
+   "පර්ත්",
+   "බන්ඩබර්ග්",
+   "බ්‍රිස්බේන්",
+   "බැලරට්",
+   "බෙන්ඩිගෝ",
+   "මැකේ",
+   "මෙල්බර්න්",
+   "මේට්ලන්ඩ්, ඕස්ට්‍රේලියාව",
+   "රොක්හැම්ප්ටන්",
+   "ලෞසෙස්ටන්",
+   "වගා වගා",
+   "වොලන්ග්වෝ",
+   "සිඩ්නි",
+   "හර්වී බේ",
+   "හෝබාර්ට්"
+  ],
+  "sk": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hobart",
+   "Launceston",
+   "Mackay",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Sydney",
+   "Toowoomba",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "sl": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Cairns",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich, Avstralija",
+   "Launceston",
+   "Maitland, New South Wales",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "sm": [
+   "Atelaite",
+   "Brisbane",
+   "Canberra",
+   "Hopata",
+   "Melepone",
+   "Nikasolo",
+   "Perth",
+   "Sini"
+  ],
+  "sn": [
+   "Canberra"
+  ],
+  "so": [
+   "Adelaide",
+   "Brisbane",
+   "Hobart",
+   "Kanbera",
+   "Perth",
+   "Sydney"
+  ],
+  "sq": [
+   "Adelaide",
+   "Bendigo",
+   "Brisbejn",
+   "Canberra",
+   "Darvin",
+   "Hobart",
+   "Melburni",
+   "Perth",
+   "Sydney"
+  ],
+  "sr": [
+   "Њукасл, Нови Јужни Велс",
+   "Џелонг",
+   "Аделејд",
+   "Баларат",
+   "Банбери",
+   "Бендиго",
+   "Бризбејн",
+   "Бундаберг",
+   "Вога Вога",
+   "Вулонгонг",
+   "Гоулд Коуст",
+   "Дарвин",
+   "Калаундра",
+   "Канбера",
+   "Кернс",
+   "Лонсестон",
+   "Макај",
+   "Мелбурн",
+   "Мелтон",
+   "Мејтланд",
+   "Перт",
+   "Порт Маквори",
+   "Рокхемптон",
+   "Сиднеј",
+   "Таунсвил",
+   "Тувумба",
+   "Харви Беј",
+   "Хобарт"
+  ],
+  "sv": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Melton",
+   "Newcastle",
+   "Perth",
+   "Port Macquarie",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "sw": [
+   "Adelaide",
+   "Ballarat",
+   "Brisbane",
+   "Canberra",
+   "Melbourne",
+   "Newcastle, Welisi Kusini Mpya",
+   "Perth",
+   "Sydney"
+  ],
+  "ta": [
+   "அடிலெயிட்",
+   "இப்ஸ்விச்",
+   "ஒலங்காங்",
+   "கான்பரா",
+   "காலோஉன்ர",
+   "கீலாங்",
+   "கேய்ர்ன்ஸ்",
+   "கோல்ட் கோஸ்ட்",
+   "சிட்னி",
+   "டார்வின்",
+   "டௌன்ஸ்வில்லீ",
+   "துவும்பா",
+   "நியூகாசில்",
+   "பல்லரட்",
+   "பிரிஸ்பேன்",
+   "புண்டாபேர்ஜ்",
+   "பெண்டிகோ",
+   "பேர்த்",
+   "மெல்பேர்ண்",
+   "மேக்கே",
+   "றோக்கம்ப்பிதோன்",
+   "லான்செசுடன், டாசுமேனியா",
+   "வாங்க வாங்க",
+   "ஹெர்வி பே",
+   "ஹோபார்ட்"
+  ],
+  "te": [
+   "అడిలైడ్",
+   "ఇప్స్విచ్",
+   "ఊలాన్గాంగ్",
+   "కాన్బెరా",
+   "కాలాండ్ర",
+   "క్రెయిన్స్",
+   "గోల్డ్ కోస్ట్",
+   "జీలాంగ్",
+   "టౌన్స్ విల్లే",
+   "డార్విన్",
+   "తూవూంబా",
+   "న్యూకాజిల్",
+   "పెర్త్",
+   "బండాబర్గ్",
+   "బల్లరాట్",
+   "బెండిగో",
+   "బ్రిస్బేన్",
+   "మాకే",
+   "మెల్బోర్న్",
+   "రోక్ఖాంప్టొన్",
+   "లౌన్సెస్టన్",
+   "వాగ్గా వాగ్గా",
+   "సిడ్నీ",
+   "హెర్వే బే",
+   "హోబార్ట్"
+  ],
+  "tg": [
+   "Аделаида",
+   "Брисбен",
+   "Вуллонгонг",
+   "Канберра",
+   "Мелбурн",
+   "Перт (Австралия)",
+   "Сидней"
+  ],
+  "th": [
+   "กีลอง",
+   "ซิดนีย์",
+   "ดาร์วิน",
+   "ทาวส์วิลล์",
+   "ทูวูมบา",
+   "นิวคาสเซิล",
+   "บริสเบน",
+   "บันดาเบิร์ก",
+   "บาลเลแรท",
+   "ร็อกแฮมป์ตัน",
+   "ลอนเชสตัน",
+   "วอกกาวอกกา",
+   "วุลลองกอง",
+   "หาดคาเลาดรา",
+   "อิปสวิช",
+   "เบนดิโก",
+   "เพิร์ท",
+   "เมลเบิร์น",
+   "เฮอร์วีย์เบย์",
+   "แคนส์",
+   "แคนเบอร์รา",
+   "แมคเคย์",
+   "แอดิเลด",
+   "โกลด์โคสต์",
+   "โฮบาร์ต"
+  ],
+  "tk": [
+   "Adelaýda",
+   "Brisben",
+   "Darwin",
+   "Hobart",
+   "Kanberra",
+   "Melburn",
+   "Pert",
+   "Sidneý"
+  ],
+  "tl": [
+   "Adelaide",
+   "Brisbane",
+   "Canberra",
+   "Darwin",
+   "Hobart",
+   "Melbourne",
+   "Perth",
+   "Sydney"
+  ],
+  "to": [
+   "Hopaati",
+   "Kanipela",
+   "Matafanga Koula",
+   "Melipoane",
+   "Niukāsā",
+   "Pilisipeini",
+   "Pēfi",
+   "Senē",
+   "Tāuini",
+   "ʻAtelaite"
+  ],
+  "tr": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland, Yeni Güney Galler",
+   "Melbourne",
+   "Newcastle, Yeni Güney Galler",
+   "Perth, Batı Avustralya",
+   "Rockhampton",
+   "Sidney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "tt": [
+   "Бендиго",
+   "Брисбен",
+   "Бәлерәт",
+   "Вуллогоң",
+   "Голд-Коуст",
+   "Дарвин (шәһәр)",
+   "Канберра",
+   "Кернс",
+   "Мельбурн",
+   "Ньюкасл",
+   "Пөрт",
+   "Сидней",
+   "Таунсвил",
+   "Тувумба",
+   "Җилоң",
+   "Һобарт",
+   "Әделайд"
+  ],
+  "ug": [
+   "Kanbérra",
+   "Mélburn",
+   "Sidnéy",
+   "ئادېلايدې",
+   "برىسبان"
+  ],
+  "uk": [
+   "Іпсвіч",
+   "Аделаїда",
+   "Балларат",
+   "Банбері",
+   "Бендіґо",
+   "Брисбен",
+   "Бундаберг",
+   "Вагга-Вагга",
+   "Вуллонгонг",
+   "Герві-Бей",
+   "Гобарт",
+   "Голд-Кост",
+   "Дарвін",
+   "Джилонг",
+   "Калаундра",
+   "Канберра",
+   "Кернс",
+   "Лонсестон",
+   "Маккай",
+   "Мейтленд",
+   "Мельбурн",
+   "Ньюкасл",
+   "Перт",
+   "Рокгемптон",
+   "Сідней",
+   "Таунсвіль",
+   "Тувумба"
+  ],
+  "ur": [
+   "اپسوچ",
+   "ایڈیلیڈ",
+   "بالاراٹ",
+   "برسبین",
+   "بنبری، مغربی آسٹریلیا",
+   "بنڈابرگ",
+   "بینڈگو",
+   "جیلانگ",
+   "راکہیمپٹن",
+   "سڈنی",
+   "لانسسٹن",
+   "ملبورن",
+   "مکائے",
+   "میئٹلینڈ، نیو ساؤتھ ویلز",
+   "میلٹن، وکٹوریہ",
+   "نیو کیسل، نیو ساؤتھ ویلز",
+   "واگا واگا",
+   "وولونگونگ",
+   "ٹاؤنسول",
+   "ٹووومبا",
+   "پاکنہم, وکٹوریہ",
+   "پرتھ، مغربی آسٹریلیا",
+   "پورٹ مکوائری",
+   "ڈارون, شمالی علاقہ",
+   "کلاؤنڈرا",
+   "کیرنز",
+   "کینبرا",
+   "گولڈ کوسٹ",
+   "ہاروی بے",
+   "ہوبارٹ"
+  ],
+  "uz": [
+   "Adelaida",
+   "Ballarat",
+   "Bendigo",
+   "Brisben",
+   "Cairns",
+   "Darvin",
+   "Djelong",
+   "Gold Coast",
+   "Kanberra",
+   "Melburn",
+   "Nyukasl",
+   "Pert",
+   "Sidney",
+   "Xobart"
+  ],
+  "vi": [
+   "Adelaide",
+   "Ballarat",
+   "Bendigo",
+   "Brisbane",
+   "Bunbury",
+   "Bundaberg",
+   "Cairns",
+   "Caloundra",
+   "Canberra",
+   "Darwin",
+   "Geelong",
+   "Gold Coast",
+   "Hervey Bay",
+   "Hobart",
+   "Ipswich",
+   "Launceston",
+   "Mackay",
+   "Maitland",
+   "Melbourne",
+   "Newcastle",
+   "Perth",
+   "Rockhampton",
+   "Sydney",
+   "Toowoomba",
+   "Townsville",
+   "Wagga Wagga",
+   "Wollongong"
+  ],
+  "xh": [
+   "Sidni"
+  ],
+  "yo": [
+   "Canberra",
+   "Melbourne",
+   "Sydney"
+  ],
+  "zh": [
+   "伊普斯威奇",
+   "伍伦贡",
+   "伯斯",
+   "凯恩斯",
+   "凱恩斯",
+   "卡拉德拉",
+   "卧龙岗",
+   "吉朗",
+   "图文巴",
+   "圖翁巴",
+   "坎培拉",
+   "堪培拉",
+   "墨尔本",
+   "墨爾本",
+   "巴拉瑞特",
+   "巴拉腊特",
+   "布里斯班",
+   "悉尼",
+   "朗塞斯頓",
+   "朗塞斯顿",
+   "本迪戈",
+   "梅爾頓",
+   "梅特兰",
+   "梅特蘭",
+   "汤斯维尔",
+   "沃加沃加",
+   "洛坎普頓",
+   "洛坎普顿",
+   "湯斯維爾",
+   "珀斯",
+   "班伯利",
+   "班德堡",
+   "紐卡索",
+   "纽卡斯尔",
+   "臥龍崗",
+   "荷巴特",
+   "赫維灣",
+   "赫维湾",
+   "达尔文",
+   "达尔文市",
+   "達爾文",
+   "阿得雷德",
+   "阿德莱德",
+   "霍巴特",
+   "麥凱",
+   "麥覺理港",
+   "麦凯",
+   "麦觉理港",
+   "黃金海岸",
+   "黄金海岸"
+  ],
+  "zu": [
+   "Ballarat",
+   "i-Canberra"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "المحكمة العليا لأستراليا",
+   "برلمان أستراليا",
+   "بنك الاحتياطي الأسترالي",
+   "حكومة أستراليا"
+  ],
+  "be": [
+   "Высокі суд Аўстраліі",
+   "Парламент Аўстраліі",
+   "Урад Аўстраліі"
+  ],
+  "bn": [
+   "অস্ট্রেলিয়া সরকার",
+   "রিজার্ভ ব্যাংক অব অস্ট্রেলিয়া"
+  ],
+  "ca": [
+   "Govern d'Austràlia",
+   "Parlament de la Mancomunitat d'Austràlia",
+   "Reserve Bank of Australia",
+   "Tribunal Suprem d'Austràlia"
+  ],
+  "ckb": [
+   "دادگای باڵای ئوسترالیا",
+   "پەرلەمانی ئوسترالیا"
+  ],
+  "cs": [
+   "Australský nejvyšší soud",
+   "Australský parlament",
+   "vláda Austrálie"
+  ],
+  "cy": [
+   "Llywodraeth Awstralia",
+   "Senedd Awstralia"
+  ],
+  "da": [
+   "Australiens højesteret",
+   "Australiens parlament",
+   "Australiens regering"
+  ],
+  "de": [
+   "Australisches Parlament",
+   "High Court of Australia",
+   "Regierung von Australien",
+   "Reserve Bank of Australia"
+  ],
+  "el": [
+   "Κοινοβούλιο της Αυστραλίας",
+   "Κυβέρνηση της Αυστραλίας"
+  ],
+  "en": [
+   "Australian Government",
+   "High Court of Australia",
+   "Parliament of Australia",
+   "Reserve Bank of Australia"
+  ],
+  "eo": [
+   "Alta Kortumo de Aŭstralio",
+   "Parlamento de Aŭstralio",
+   "Registaro de Aŭstralio",
+   "Rezerva Banko de Aŭstralio"
+  ],
+  "es": [
+   "Banco de la Reserva de Australia",
+   "Corte Suprema de Australia",
+   "Gobierno de Australia",
+   "Parlamento de Australia"
+  ],
+  "et": [
+   "Austraalia parlament"
+  ],
+  "eu": [
+   "Australiako Auzitegi Nagusia",
+   "Australiako Gobernua",
+   "Australiako Parlamentua"
+  ],
+  "fa": [
+   "بانک ذخایر استرالیا",
+   "دادگاه عالی استرالیا",
+   "دولت استرالیا",
+   "پارلمان استرالیا"
+  ],
+  "fi": [
+   "Australian parlamentti"
+  ],
+  "fr": [
+   "Banque de réserve d'Australie",
+   "Haute Cour d'Australie",
+   "Parlement d'Australie",
+   "gouvernement de l′Australie"
+  ],
+  "ga": [
+   "Ard-Chúirt na hAstráile",
+   "Banc Cúlchiste na hAstráile",
+   "Parlaimint na hAstráile"
+  ],
+  "gl": [
+   "Banco da Reserva de Australia",
+   "Goberno de Australia",
+   "Parlamento de Australia",
+   "Tribunal Supremo de Australia"
+  ],
+  "he": [
+   "בית המשפט העליון של אוסטרליה",
+   "הבנק המרכזי של אוסטרליה",
+   "הפרלמנט האוסטרלי",
+   "ממשלת אוסטרליה"
+  ],
+  "hi": [
+   "ऑस्ट्रेलिया का उच्च न्यायालय",
+   "ऑस्ट्रेलिया की संसद",
+   "ऑस्ट्रेलियाई सरकार",
+   "रिज़र्व बैंक ऑफ़ ऑस्ट्रेलिया"
+  ],
+  "hr": [
+   "Australski parlament"
+  ],
+  "hy": [
+   "Ավստրալիայի կառավարություն",
+   "Ավստրալիայի պահուստային բանկ",
+   "Ավտրալիայի խորհրդարան"
+  ],
+  "id": [
+   "Parlemen Australia",
+   "Pemerintah Australia",
+   "Reserve Bank of Australia"
+  ],
+  "it": [
+   "Corte Suprema dell'Australia",
+   "Parlamento australiano",
+   "Reserve Bank of Australia",
+   "governo dell′Australia"
+  ],
+  "ja": [
+   "オーストラリア政府",
+   "オーストラリア準備銀行",
+   "オーストラリア連邦議会",
+   "オーストラリア高等裁判所"
+  ],
+  "ka": [
+   "ავსტრალიის პარლამენტი"
+  ],
+  "kk": [
+   "Австралияның Жоғарғы соты"
+  ],
+  "ko": [
+   "오스트레일리아 고등법원",
+   "오스트레일리아 의회",
+   "오스트레일리아 정부",
+   "오스트레일리아 준비은행"
+  ],
+  "mk": [
+   "Централна банка на Австралија"
+  ],
+  "mn": [
+   "Австралийн Дээд шүүх",
+   "Австралийн Засгийн газар",
+   "Австралийн нөөцийн банк"
+  ],
+  "ms": [
+   "Bank Rizab Australia",
+   "Mahkamah Tinggi Australia",
+   "Parlimen Australia"
+  ],
+  "my": [
+   "ဩစတြေးလျနိုင်ငံတော် ပါလီမန်"
+  ],
+  "nb": [
+   "Australias parlament",
+   "Australias regjering",
+   "Reserve Bank of Australia"
+  ],
+  "nl": [
+   "High Court of Australia",
+   "Parlement van Australië",
+   "Reserve Bank of Australia"
+  ],
+  "pa": [
+   "ਔਸਟ੍ਰੇਲੀਆ ਦਾ ਪਾਰਲੀਮੈਂਟ"
+  ],
+  "pl": [
+   "Parlament Australii",
+   "Reserve Bank of Australia",
+   "Sąd Najwyższy Australii"
+  ],
+  "ps": [
+   "د اسټرالیا پارلمان"
+  ],
+  "pt": [
+   "Governo da Austrália",
+   "Parlamento da Austrália",
+   "Supremo Tribunal da Austrália"
+  ],
+  "ro": [
+   "Banca Rezervei Australiei",
+   "Guvernul Australiei",
+   "Parliament of Australia",
+   "Înalta Curte a Australiei"
+  ],
+  "ru": [
+   "Высокий суд Австралии",
+   "Парламент Австралии",
+   "Правительство Австралии",
+   "Резервный банк Австралии"
+  ],
+  "sk": [
+   "Austrálska rezervná banka"
+  ],
+  "sl": [
+   "Parlament Avstralije",
+   "Rezervna banka Avstralije",
+   "Vrhovno sodišče Avstralije",
+   "vlada Avstralije"
+  ],
+  "sr": [
+   "Банка резерви Аустралије",
+   "Високи суд Аустралије",
+   "Парламент Аустралије"
+  ],
+  "sv": [
+   "Australiens högsta domstol",
+   "Australiens parlament",
+   "Australiens regering"
+  ],
+  "ta": [
+   "ஆஸ்திரேலிய உச்சநீதிமன்றம்",
+   "ஆஸ்திரேலிய நாடாளுமன்றம்"
+  ],
+  "th": [
+   "รัฐสภาออสเตรเลีย"
+  ],
+  "tl": [
+   "Parlamento ng Australya"
+  ],
+  "tr": [
+   "Avustralya Merkez Bankası",
+   "Avustralya Parlamentosu",
+   "Avustralya Yüksek Mahkemesi",
+   "Avustralya hükûmeti"
+  ],
+  "uk": [
+   "Високий суд Австралії",
+   "Парламент Австралії",
+   "Резервний банк Австралії"
+  ],
+  "ur": [
+   "ریزرو بینک آف آسٹریلیا",
+   "پارلیمان آسٹریلیا"
+  ],
+  "uz": [
+   "Avstraliya Parlementi",
+   "Avstraliya Zaxira banki"
+  ],
+  "vi": [
+   "Ngân hàng Dự trữ Úc",
+   "Quốc hội Úc"
+  ],
+  "zh": [
+   "澳大利亚储备银行",
+   "澳大利亚国会",
+   "澳大利亚政府",
+   "澳大利亞國會",
+   "澳洲儲備銀行",
+   "澳洲政府",
+   "澳洲高等法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Anthony Albanese",
+   "Charles III van die Verenigde Koninkryk"
+  ],
+  "am": [
+   "ቻርለስ ሦስተኛ"
+  ],
+  "ar": [
+   "أنتوني ألبانيز",
+   "تشارلز الثالث"
+  ],
+  "az": [
+   "Entoni Albaniz",
+   "III Çarlz"
+  ],
+  "be": [
+   "Карл III",
+   "Энтані Албаніз"
+  ],
+  "bg": [
+   "Антъни Албанезе",
+   "Чарлз III"
+  ],
+  "bn": [
+   "অ্যান্টনি আলবেনিজ",
+   "তৃতীয় চার্লস"
+  ],
+  "bs": [
+   "Charles III"
+  ],
+  "ca": [
+   "Anthony Albanese",
+   "Carles III del Regne Unit"
+  ],
+  "ckb": [
+   "ئەنتۆنی ئەلبانیز",
+   "چارڵسی سێیەم"
+  ],
+  "cs": [
+   "Anthony Albanese",
+   "Karel III. Britský"
+  ],
+  "cy": [
+   "Anthony Albanese",
+   "Charles III, brenin Lloegr"
+  ],
+  "da": [
+   "Anthony Albanese",
+   "Charles 3. af Storbritannien"
+  ],
+  "de": [
+   "Anthony Albanese",
+   "Charles III."
+  ],
+  "dv": [
+   "ޗާލްސް ތިންވަނަ"
+  ],
+  "el": [
+   "Άντονι Αλμπανίζι",
+   "Κάρολος Γ΄ του Ηνωμένου Βασιλείου"
+  ],
+  "en": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "eo": [
+   "Anthony Albanese",
+   "Karlo la 3-a"
+  ],
+  "es": [
+   "Anthony Albanese",
+   "Carlos III del Reino Unido"
+  ],
+  "et": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "eu": [
+   "Anthony Albanese",
+   "Charles III.a Erresuma Batukoa"
+  ],
+  "fa": [
+   "آنتونی آلبانیزی",
+   "چارلز سوم"
+  ],
+  "fi": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "fo": [
+   "Charles III kongur"
+  ],
+  "fr": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "ga": [
+   "Anthony Albanese",
+   "Séarlas III"
+  ],
+  "gl": [
+   "Carlos III do Reino Unido"
+  ],
+  "gu": [
+   "પ્રિન્સ ચાર્લ્સ"
+  ],
+  "ha": [
+   "Charles III"
+  ],
+  "he": [
+   "אנתוני אלבניזי",
+   "צ'ארלס השלישי, מלך הממלכה המאוחדת"
+  ],
+  "hi": [
+   "एंथनी अल्बनीज़",
+   "चार्ल्स तृतीय"
+  ],
+  "hr": [
+   "Anthony Albanese",
+   "Karlo III."
+  ],
+  "ht": [
+   "Charles III (wa Wayòm Ini)"
+  ],
+  "hu": [
+   "Anthony Albanese",
+   "III. Károly brit király"
+  ],
+  "hy": [
+   "Էնթոնի Ալբանիզ",
+   "Չարլզ III"
+  ],
+  "id": [
+   "Anthony Albanese",
+   "Charles III dari Inggris Raya"
+  ],
+  "ig": [
+   "Anthony Albanese"
+  ],
+  "is": [
+   "Anthony Albanese",
+   "Karl 3. Bretakonungur"
+  ],
+  "it": [
+   "Anthony Albanese",
+   "Carlo III del Regno Unito"
+  ],
+  "ja": [
+   "アンソニー・アルバニージー",
+   "チャールズ3世"
+  ],
+  "ka": [
+   "ჩარლზ მაუნტბატენ-უინძორი"
+  ],
+  "kk": [
+   "III Чарльз"
+  ],
+  "km": [
+   "ឆាលស៍ទី ៣"
+  ],
+  "ko": [
+   "앤서니 앨버니지",
+   "찰스 3세"
+  ],
+  "ku": [
+   "Charles III"
+  ],
+  "ky": [
+   "Чарльз III"
+  ],
+  "lb": [
+   "Anthony Albanese",
+   "Charles III."
+  ],
+  "lo": [
+   "ສົມເດັດພະເຈົ້າຊາລລ໌ທີ 3 ແຫ່ງສະຫະລາຊະອານາຈັກ",
+   "ແອນໂທນີ ອາລບາເນເຊ (Anthony Albanese)"
+  ],
+  "lt": [
+   "Anthony Albanese",
+   "Karolis III"
+  ],
+  "lv": [
+   "Entonijs Albanīzs",
+   "Čārlzs III Vindzors"
+  ],
+  "mg": [
+   "Charles III."
+  ],
+  "mi": [
+   "Anthony Albanese",
+   "Tāre te Tuatoru"
+  ],
+  "mk": [
+   "Ентони Албаниз",
+   "Чарлс III"
+  ],
+  "ml": [
+   "ചാൾസ് മൂന്നാമൻ"
+  ],
+  "mn": [
+   "Уэльсийн хунтайж Чарльз",
+   "Энтони Албанез"
+  ],
+  "mr": [
+   "वेल्सचा युवराज चार्ल्स"
+  ],
+  "ms": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "mt": [
+   "Karlu III"
+  ],
+  "my": [
+   "တတိယမြောက် ချားလ်စ်",
+   "အန်တိုနီ အယ်လ်ဘာနီစီ"
+  ],
+  "nb": [
+   "Anthony Albanese",
+   "Charles III av Storbritannia"
+  ],
+  "ne": [
+   "एन्थोनी अल्बानिज",
+   "संयुक्त अधिराज्यका तृतीय चार्ल्स"
+  ],
+  "nl": [
+   "Anthony Albanese",
+   "Charles III van het Verenigd Koninkrijk"
+  ],
+  "pa": [
+   "ਐਂਥਨੀ ਐਲਬਾਨੀਸ",
+   "ਚਾਰਲਸ ਤੀਜਾ"
+  ],
+  "pl": [
+   "Anthony Albanese",
+   "Karol III"
+  ],
+  "ps": [
+   "چارلس درېیم"
+  ],
+  "pt": [
+   "Anthony Albanese",
+   "Carlos III do Reino Unido",
+   "Charles III do Reino Unido"
+  ],
+  "ro": [
+   "Anthony Albanese",
+   "Charles al III-lea"
+  ],
+  "ru": [
+   "Карл III",
+   "Энтони Албаниз"
+  ],
+  "sd": [
+   "چارلس ٽيون"
+  ],
+  "si": [
+   "ඇන්තනි ඇල්බනීසි",
+   "චාල්ස් කුමාරයා"
+  ],
+  "sk": [
+   "Anthony Albanese",
+   "Karol III."
+  ],
+  "sl": [
+   "Anthony Albanese",
+   "Karel III."
+  ],
+  "sm": [
+   "Sale III"
+  ],
+  "sq": [
+   "Anthony Albanese",
+   "Karli III"
+  ],
+  "sr": [
+   "Ентони Албаниз",
+   "Чарлс III"
+  ],
+  "sv": [
+   "Anthony Albanese",
+   "Charles III av Storbritannien"
+  ],
+  "sw": [
+   "Charles III wa Uingereza"
+  ],
+  "ta": [
+   "அந்தோனி அல்பனீசி",
+   "மூன்றாம் சார்லசு"
+  ],
+  "te": [
+   "చార్లెస్ III"
+  ],
+  "tg": [
+   "Чарлзи III"
+  ],
+  "th": [
+   "สมเด็จพระเจ้าชาลส์ที่ 3 แห่งสหราชอาณาจักร",
+   "แอนโทนี แอลบานีส"
+  ],
+  "tl": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "tn": [
+   "Charles III"
+  ],
+  "tr": [
+   "Anthony Albanese",
+   "III. Charles"
+  ],
+  "tt": [
+   "III Карл",
+   "Энтони Албаниз"
+  ],
+  "uk": [
+   "Ентоні Албаніз",
+   "Чарльз III"
+  ],
+  "ur": [
+   "انتھونی البانیز",
+   "چارلس سوم"
+  ],
+  "uz": [
+   "Charles III"
+  ],
+  "vi": [
+   "Anthony Albanese",
+   "Charles III"
+  ],
+  "yo": [
+   "Anthony Albanese",
+   "Charlesì Kẹta"
+  ],
+  "zh": [
+   "安东尼·阿尔巴尼斯",
+   "安東尼·艾班尼斯",
+   "安東尼·阿爾巴尼斯",
+   "查尔斯三世",
+   "查爾斯三世"
+  ]
+ }
+}

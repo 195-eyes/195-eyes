@@ -42,7 +42,7 @@ def fautes(code: str) -> list[str]:
     for partie, (cles, listes) in attendus.items():
         for i, x in enumerate(d[partie]):
             ou = f"{partie}[{i}]"
-            if not isinstance(x, dict) or set(x) != cles:
+            if not isinstance(x, dict) or set(x) - {"toujours"} != cles:
                 r.append(f"{ou} : clés {sorted(cles)} attendues")
                 continue
             if not x["mot"].strip():
@@ -52,12 +52,13 @@ def fautes(code: str) -> list[str]:
             for l in listes:
                 if not liste_de_mots(x[l]):
                     r.append(f"{ou} : {l} invalide")
-            if partie == "pieges" and not x["ecarte_si"]:
+            # « toujours » : ce mot-là ne désigne jamais le pays (« المالي » : l'adjectif « financier »).
+            if partie == "pieges" and not x["ecarte_si"] and x.get("toujours") is not True:
                 r.append(f"{ou} : ecarte_si vide")
     surs = {x["mot"].casefold() for x in d["surs"] if isinstance(x, dict) and "mot" in x}
     for x in d["pieges"]:
         if isinstance(x, dict) and x.get("mot", "").casefold() in surs:
-            r.append(f"« {x['mot']} » est à la fois sûr et piégé")
+            r.append(f"{x['mot']!r} est à la fois sûr et piégé")
     if not all(v in CODES for v in d["voisins"]):
         r.append("voisins : code inconnu")
     if not liste_de_mots(d["a_part"]):

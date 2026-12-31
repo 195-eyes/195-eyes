@@ -1,0 +1,3967 @@
+{
+ "code": "AL",
+ "fiche": "Q222",
+ "nom": {
+  "af": [
+   "Albanië"
+  ],
+  "am": [
+   "አልባኒያ"
+  ],
+  "ar": [
+   "ألبانيا"
+  ],
+  "ay": [
+   "Alwaña"
+  ],
+  "az": [
+   "Albaniya"
+  ],
+  "be": [
+   "Албанія"
+  ],
+  "bg": [
+   "Албания"
+  ],
+  "bn": [
+   "আলবেনিয়া"
+  ],
+  "bo": [
+   "ཨལ་པ་ཉི་ཡ།"
+  ],
+  "bs": [
+   "Albanija"
+  ],
+  "ca": [
+   "Albània"
+  ],
+  "ckb": [
+   "ئەلبانیا"
+  ],
+  "cs": [
+   "Albánie"
+  ],
+  "cy": [
+   "Albania"
+  ],
+  "da": [
+   "Albanien"
+  ],
+  "de": [
+   "Albanien"
+  ],
+  "dv": [
+   "އަލްބޭނިއާ"
+  ],
+  "dz": [
+   "ཨལ་བཱ་ནི་ཡ།"
+  ],
+  "el": [
+   "Αλβανία"
+  ],
+  "en": [
+   "Albania"
+  ],
+  "eo": [
+   "Albanio"
+  ],
+  "es": [
+   "Albania"
+  ],
+  "et": [
+   "Albaania"
+  ],
+  "eu": [
+   "Albania"
+  ],
+  "fa": [
+   "آلبانی"
+  ],
+  "fi": [
+   "Albania"
+  ],
+  "fj": [
+   "Alabania"
+  ],
+  "fo": [
+   "Albania"
+  ],
+  "fr": [
+   "Albanie"
+  ],
+  "ga": [
+   "an Albáin"
+  ],
+  "gl": [
+   "Albania"
+  ],
+  "gn": [
+   "Avaña"
+  ],
+  "gu": [
+   "આલ્બેનિયા"
+  ],
+  "ha": [
+   "Albaniya"
+  ],
+  "he": [
+   "אלבניה"
+  ],
+  "hi": [
+   "अल्बानिया"
+  ],
+  "hr": [
+   "Albanija"
+  ],
+  "ht": [
+   "Albani"
+  ],
+  "hu": [
+   "Albánia"
+  ],
+  "hy": [
+   "Ալբանիա"
+  ],
+  "id": [
+   "Albania"
+  ],
+  "ig": [
+   "Albania"
+  ],
+  "is": [
+   "Albanía"
+  ],
+  "it": [
+   "Albania"
+  ],
+  "ja": [
+   "アルバニア"
+  ],
+  "ka": [
+   "ალბანეთი"
+  ],
+  "kk": [
+   "Албания"
+  ],
+  "kl": [
+   "Albania"
+  ],
+  "km": [
+   "អាល់បានី"
+  ],
+  "kn": [
+   "ಅಲ್ಬೇನಿಯ"
+  ],
+  "ko": [
+   "알바니아"
+  ],
+  "ku": [
+   "Albanya"
+  ],
+  "ky": [
+   "Албания"
+  ],
+  "lb": [
+   "Albanien"
+  ],
+  "lo": [
+   "ປະເທດອານບານີ"
+  ],
+  "lt": [
+   "Albanija"
+  ],
+  "lv": [
+   "Albānija"
+  ],
+  "mg": [
+   "Albania"
+  ],
+  "mi": [
+   "Arapeinia"
+  ],
+  "mk": [
+   "Албанија"
+  ],
+  "ml": [
+   "അൽബേനിയ"
+  ],
+  "mn": [
+   "Албани"
+  ],
+  "mr": [
+   "आल्बेनिया"
+  ],
+  "ms": [
+   "Albania"
+  ],
+  "mt": [
+   "Albanija"
+  ],
+  "my": [
+   "အယ်လ်ဘေးနီးယားနိုင်ငံ"
+  ],
+  "nb": [
+   "Albania"
+  ],
+  "ne": [
+   "अल्बानिया"
+  ],
+  "nl": [
+   "Albanië"
+  ],
+  "om": [
+   "Albeeniyaa"
+  ],
+  "pa": [
+   "ਅਲਬਾਨੀਆ"
+  ],
+  "pl": [
+   "Albania"
+  ],
+  "ps": [
+   "البانیا"
+  ],
+  "pt": [
+   "Albânia"
+  ],
+  "qu": [
+   "Albanya"
+  ],
+  "rn": [
+   "Albaniya"
+  ],
+  "ro": [
+   "Albania"
+  ],
+  "ru": [
+   "Албания"
+  ],
+  "rw": [
+   "Alubaniya"
+  ],
+  "sd": [
+   "البانيا"
+  ],
+  "si": [
+   "ඇල්බේනියාව"
+  ],
+  "sk": [
+   "Albánsko"
+  ],
+  "sl": [
+   "Albanija"
+  ],
+  "sm": [
+   "Alapenia"
+  ],
+  "sn": [
+   "Albania"
+  ],
+  "so": [
+   "Albania"
+  ],
+  "sq": [
+   "Shqipëria"
+  ],
+  "sr": [
+   "Албанија"
+  ],
+  "st": [
+   "Albania"
+  ],
+  "sv": [
+   "Albanien"
+  ],
+  "sw": [
+   "Albania"
+  ],
+  "ta": [
+   "அல்பேனியா"
+  ],
+  "te": [
+   "అల్బేనియా"
+  ],
+  "tg": [
+   "Албания"
+  ],
+  "th": [
+   "ประเทศแอลเบเนีย"
+  ],
+  "ti": [
+   "ኣልባኒያ"
+  ],
+  "tk": [
+   "Albaniýa"
+  ],
+  "tl": [
+   "Albanya"
+  ],
+  "tn": [
+   "Albania"
+  ],
+  "to": [
+   "ʻAlipania"
+  ],
+  "tr": [
+   "Arnavutluk"
+  ],
+  "tt": [
+   "Албания"
+  ],
+  "ug": [
+   "ئالبانىيە"
+  ],
+  "uk": [
+   "Албанія"
+  ],
+  "ur": [
+   "البانیا"
+  ],
+  "uz": [
+   "Albaniya"
+  ],
+  "vi": [
+   "Albania"
+  ],
+  "xh": [
+   "Albania"
+  ],
+  "yo": [
+   "Albáníà"
+  ],
+  "zh": [
+   "阿尔巴尼亚",
+   "阿爾巴尼亞"
+  ],
+  "zu": [
+   "I-Albaniya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Republiek van Albanië"
+  ],
+  "az": [
+   "Albaniya Respublikası",
+   "Arnaudluq"
+  ],
+  "be": [
+   "Рэспу́бліка Алба́нія"
+  ],
+  "bg": [
+   "Република Албания"
+  ],
+  "bn": [
+   "আলবানিয়া"
+  ],
+  "ca": [
+   "República d'Albània"
+  ],
+  "cs": [
+   "Albánská republika"
+  ],
+  "da": [
+   "Republikken Albanien"
+  ],
+  "de": [
+   "Republik Albanien"
+  ],
+  "en": [
+   "People's Republic of Albania",
+   "People's Socialist Republic of Albania",
+   "Republic of Albania",
+   "Republika Popullore Socialiste e Shqiperise",
+   "Republika Popullore e Shqiperise",
+   "Shqipërisë"
+  ],
+  "es": [
+   "República de Albania"
+  ],
+  "et": [
+   "Albaania Vabariik"
+  ],
+  "fa": [
+   "البانیا"
+  ],
+  "fi": [
+   "Albanian tasavalta"
+  ],
+  "fo": [
+   "Lýðveldið Albaniu"
+  ],
+  "fr": [
+   "la république d’Albanie",
+   "république d'Albanie"
+  ],
+  "ga": [
+   "An Albáin"
+  ],
+  "hu": [
+   "Albán Köztársaság"
+  ],
+  "it": [
+   "Repubblica d'Albania"
+  ],
+  "ja": [
+   "アルバニア共和国"
+  ],
+  "ka": [
+   "ალბანეთის რესპუბლიკა"
+  ],
+  "kk": [
+   "Албания Республикасы"
+  ],
+  "kn": [
+   "ಅಲ್ಬೇನಿಯಾ ಗಣರಾಜ್ಯ"
+  ],
+  "ko": [
+   "알바니아 공화국"
+  ],
+  "ku": [
+   "Komara Albanyayê"
+  ],
+  "ky": [
+   "Албания Республикасы"
+  ],
+  "lo": [
+   "ສາທາລະນະລັດອານບານີ"
+  ],
+  "lt": [
+   "Albanijos Respublika"
+  ],
+  "lv": [
+   "Albānijas Republika"
+  ],
+  "mk": [
+   "Република Албанија"
+  ],
+  "mn": [
+   "Бүгд Найрамдах Албани Улс"
+  ],
+  "mt": [
+   "Repubblika tal-Albanija"
+  ],
+  "my": [
+   "အယ်လ်ဘေးနီးယား သမ္မတနိုင်ငံ"
+  ],
+  "ne": [
+   "गणतन्त्र अल्बानिया"
+  ],
+  "nl": [
+   "Albanie",
+   "Republiek Albanië"
+  ],
+  "pt": [
+   "República da Albânia"
+  ],
+  "ro": [
+   "Republica Albania"
+  ],
+  "ru": [
+   "Республика Албания",
+   "Шкиприя"
+  ],
+  "sk": [
+   "Albánska republika"
+  ],
+  "sl": [
+   "Republika Albanija",
+   "Shqipëria"
+  ],
+  "sr": [
+   "Република Албанија"
+  ],
+  "sv": [
+   "Republiken Albanien",
+   "Shqipërisë"
+  ],
+  "te": [
+   "అల్బేనియా పీపుల్స్ సోషలిస్ట్ రిపబ్లిక్",
+   "రిపబ్లికా ఇ ష్కిపెరిస్",
+   "రిపబ్లిక్ ఆఫ్ అల్బేనియా",
+   "ష్కిపెరిస్"
+  ],
+  "th": [
+   "สาธารณรัฐแอลเบเนีย",
+   "อัลเบเนีย",
+   "แอลเบเนีย"
+  ],
+  "tk": [
+   "Albaniýa Respublikasy"
+  ],
+  "tr": [
+   "Arnavutluk Cumhuriyeti"
+  ],
+  "uk": [
+   "Альбанїя",
+   "Республіка Албанія"
+  ],
+  "vi": [
+   "ALBR",
+   "Cộng hòa Albania"
+  ],
+  "zh": [
+   "阿尔巴尼亚",
+   "阿尔巴尼亚共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "ألبان",
+   "ألباني",
+   "ألبانية"
+  ],
+  "bn": [
+   "আলবেনীয়"
+  ],
+  "ca": [
+   "albanesa",
+   "albanès"
+  ],
+  "da": [
+   "albaner"
+  ],
+  "de": [
+   "Albaner",
+   "Albanerin",
+   "Albanerinnen",
+   "albanisch"
+  ],
+  "en": [
+   "Albanian",
+   "Albanians"
+  ],
+  "fr": [
+   "Albanais",
+   "Albanaise"
+  ],
+  "ga": [
+   "Albánach"
+  ],
+  "he": [
+   "אלבני",
+   "אלבנית"
+  ],
+  "hu": [
+   "albán"
+  ],
+  "it": [
+   "albanese",
+   "albanesi"
+  ],
+  "nl": [
+   "Albanees"
+  ],
+  "pt": [
+   "albano",
+   "albanês"
+  ],
+  "ro": [
+   "albanez",
+   "albanezi",
+   "albaneză"
+  ],
+  "ru": [
+   "албанец",
+   "албанка",
+   "албанцы"
+  ],
+  "sl": [
+   "Albanec",
+   "Albanka"
+  ],
+  "uk": [
+   "албанець",
+   "албанка",
+   "албанці"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Tirana"
+  ],
+  "am": [
+   "ቲራና"
+  ],
+  "ar": [
+   "تيرانا"
+  ],
+  "ay": [
+   "Tirana"
+  ],
+  "az": [
+   "Tirana"
+  ],
+  "be": [
+   "Тырана"
+  ],
+  "bg": [
+   "Тирана"
+  ],
+  "bn": [
+   "তিরানা"
+  ],
+  "bo": [
+   "ཐིས་རན།"
+  ],
+  "bs": [
+   "Tirana"
+  ],
+  "ca": [
+   "Tirana"
+  ],
+  "ckb": [
+   "تیرانا"
+  ],
+  "cs": [
+   "Tirana"
+  ],
+  "cy": [
+   "Tirana"
+  ],
+  "da": [
+   "Tirana"
+  ],
+  "de": [
+   "Tirana"
+  ],
+  "dv": [
+   "ޓިރާނާ"
+  ],
+  "el": [
+   "Τίρανα"
+  ],
+  "en": [
+   "Tirana"
+  ],
+  "eo": [
+   "Tirano"
+  ],
+  "es": [
+   "Tirana"
+  ],
+  "et": [
+   "Tirana"
+  ],
+  "eu": [
+   "Tirana"
+  ],
+  "fa": [
+   "تیرانا"
+  ],
+  "fi": [
+   "Tirana"
+  ],
+  "fj": [
+   "Tirana"
+  ],
+  "fo": [
+   "Tirana"
+  ],
+  "fr": [
+   "Tirana"
+  ],
+  "ga": [
+   "Tiorána"
+  ],
+  "gl": [
+   "Tirana"
+  ],
+  "gn": [
+   "Tirána"
+  ],
+  "gu": [
+   "તિરાના"
+  ],
+  "ha": [
+   "Tirana"
+  ],
+  "he": [
+   "טירנה"
+  ],
+  "hi": [
+   "तिराना"
+  ],
+  "hr": [
+   "Tirana"
+  ],
+  "ht": [
+   "Tirana"
+  ],
+  "hu": [
+   "Tirana"
+  ],
+  "hy": [
+   "Տիրանա"
+  ],
+  "id": [
+   "Tirana"
+  ],
+  "ig": [
+   "Tiranë"
+  ],
+  "is": [
+   "Tírana"
+  ],
+  "it": [
+   "Tirana"
+  ],
+  "ja": [
+   "ティラナ"
+  ],
+  "ka": [
+   "ტირანა"
+  ],
+  "kk": [
+   "Тирана"
+  ],
+  "kl": [
+   "Tirana"
+  ],
+  "km": [
+   "ទីរ៉ាណា"
+  ],
+  "kn": [
+   "ಟಿರಾನಾ"
+  ],
+  "ko": [
+   "티라나"
+  ],
+  "ku": [
+   "Tîrana"
+  ],
+  "ky": [
+   "Тирана"
+  ],
+  "lb": [
+   "Tirana"
+  ],
+  "lo": [
+   "ທິຣານາ"
+  ],
+  "lt": [
+   "Tirana"
+  ],
+  "lv": [
+   "Tirāna"
+  ],
+  "mg": [
+   "Tirana"
+  ],
+  "mi": [
+   "Tirana"
+  ],
+  "mk": [
+   "Тирана"
+  ],
+  "ml": [
+   "ടിറാന"
+  ],
+  "mn": [
+   "Тиран хот"
+  ],
+  "mr": [
+   "तिराना"
+  ],
+  "ms": [
+   "Tirana"
+  ],
+  "mt": [
+   "Tirana"
+  ],
+  "my": [
+   "တီရာနာမြို့"
+  ],
+  "nb": [
+   "Tirana"
+  ],
+  "ne": [
+   "टिराना"
+  ],
+  "nl": [
+   "Tirana"
+  ],
+  "pa": [
+   "ਤਿਰਾਨਾ"
+  ],
+  "pl": [
+   "Tirana"
+  ],
+  "ps": [
+   "تیرانا"
+  ],
+  "pt": [
+   "Tirana"
+  ],
+  "qu": [
+   "Tirana"
+  ],
+  "ro": [
+   "Tirana"
+  ],
+  "ru": [
+   "Тирана"
+  ],
+  "rw": [
+   "Tirana"
+  ],
+  "sd": [
+   "ترانا"
+  ],
+  "si": [
+   "ටරානා"
+  ],
+  "sk": [
+   "Tirana"
+  ],
+  "sl": [
+   "Tirana"
+  ],
+  "sm": [
+   "Tirana"
+  ],
+  "sn": [
+   "Tirana"
+  ],
+  "sq": [
+   "Tirana"
+  ],
+  "sr": [
+   "Тирана"
+  ],
+  "sv": [
+   "Tirana"
+  ],
+  "sw": [
+   "Tirana"
+  ],
+  "ta": [
+   "டிரானா"
+  ],
+  "te": [
+   "తిరానా"
+  ],
+  "tg": [
+   "Тирана"
+  ],
+  "th": [
+   "ติรานา"
+  ],
+  "ti": [
+   "ቲራና"
+  ],
+  "tk": [
+   "Tirana"
+  ],
+  "tl": [
+   "Tirana"
+  ],
+  "tn": [
+   "Tirana"
+  ],
+  "to": [
+   "Tilāna"
+  ],
+  "tr": [
+   "Tiran"
+  ],
+  "tt": [
+   "Тирана"
+  ],
+  "ug": [
+   "Tirana"
+  ],
+  "uk": [
+   "Тирана"
+  ],
+  "ur": [
+   "تیرانا"
+  ],
+  "uz": [
+   "Tirana"
+  ],
+  "vi": [
+   "Tirana"
+  ],
+  "xh": [
+   "Tirana"
+  ],
+  "yo": [
+   "Tirana"
+  ],
+  "zh": [
+   "地拉那"
+  ],
+  "zu": [
+   "ITirana"
+  ]
+ },
+ "region": {
+  "ar": [
+   "مقاطعة إشقودرة",
+   "مقاطعة إيلبصان",
+   "مقاطعة بيرات",
+   "مقاطعة تيرانا",
+   "مقاطعة دوريس",
+   "مقاطعة ديبر",
+   "مقاطعة غيروكاستر",
+   "مقاطعة فلوره",
+   "مقاطعة فيير",
+   "مقاطعة كورتشي",
+   "مقاطعة كوكس",
+   "مقاطعة لجه"
+  ],
+  "az": [
+   "Berat vilayəti",
+   "Dibra vilayəti",
+   "Durres vilayəti",
+   "Elbasan vilayəti",
+   "Fieri",
+   "Korça vilayəti",
+   "Kukes vilayəti",
+   "Leja vilayəti",
+   "Qirokastra vilayəti",
+   "Tirana vilayəti"
+  ],
+  "be": [
+   "Вобласць Берат",
+   "Гіракастра",
+   "Дурэс",
+   "Кукес",
+   "Лежа",
+   "вобласць Влёра",
+   "вобласць Корча",
+   "вобласць Тырана",
+   "вобласць Фіеры",
+   "вобласць Шкодэр",
+   "вобласць Эльбасан"
+  ],
+  "bg": [
+   "Аргирокастро",
+   "Берат",
+   "Вльора",
+   "Дебър",
+   "Дуръс",
+   "Елбасан",
+   "Корча",
+   "Кукъс",
+   "Лежа",
+   "Тирана",
+   "Фиер",
+   "Шкодра"
+  ],
+  "bn": [
+   "কোরচে কাউন্টি",
+   "গিজারকাসার কাউন্টি",
+   "দুরস কাউন্টি",
+   "বেরাট কাউন্টি",
+   "ভ্ল ভ্লোর কাউন্টি"
+  ],
+  "bs": [
+   "Okrug Berat",
+   "Okrug Dibr",
+   "Okrug Drač",
+   "Okrug Elbasan",
+   "Okrug Fier",
+   "Okrug Gjirokastër",
+   "Okrug Korča",
+   "Okrug Kukës",
+   "Okrug Lješ",
+   "Okrug Skadar",
+   "Okrug Tirana",
+   "Okrug Vlora"
+  ],
+  "ca": [
+   "Durrës",
+   "comtat d'Elbasan",
+   "comtat de Berat",
+   "comtat de Dibër",
+   "comtat de Fier",
+   "comtat de Gjirokastër",
+   "comtat de Korçë",
+   "comtat de Kukës",
+   "comtat de Lezhë",
+   "comtat de Shkodër",
+   "comtat de Tirana",
+   "comtat de Vlorë"
+  ],
+  "ckb": [
+   "پارێزگای بێرات",
+   "پارێزگای دیبێر",
+   "پارێزگای کۆرچە"
+  ],
+  "cs": [
+   "Berat",
+   "Dibrë",
+   "Drač",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Tirana",
+   "Vlora"
+  ],
+  "cy": [
+   "Swydd Berat",
+   "Swydd Dibër",
+   "Swydd Durrës",
+   "Swydd Elbasan",
+   "Swydd Fier",
+   "Swydd Gjirokastër",
+   "Swydd Korçë",
+   "Swydd Kukës",
+   "Swydd Lezhë",
+   "Swydd Shkodër",
+   "Swydd Tirana",
+   "Swydd Vlorë"
+  ],
+  "da": [
+   "Berat Præfektur",
+   "Dibër Præfektur",
+   "Durrës Præfektur",
+   "Elbasan Præfektur",
+   "Fier Præfektur",
+   "Gjirokastër Præfektur",
+   "Korçë Præfektur",
+   "Kukës Præfektur",
+   "Lezhë Præfektur",
+   "Shkodër Præfektur",
+   "Tirana præfektur",
+   "Vlorë Præfektur"
+  ],
+  "de": [
+   "Qark Berat",
+   "Qark Dibra",
+   "Qark Durrës",
+   "Qark Elbasan",
+   "Qark Fier",
+   "Qark Gjirokastra",
+   "Qark Korça",
+   "Qark Kukës",
+   "Qark Lezha",
+   "Qark Shkodra",
+   "Qark Tirana",
+   "Qark Vlora"
+  ],
+  "el": [
+   "Νομός Αυλώνα",
+   "Νομός Δυρραχίου",
+   "Νομός Κούκεσι",
+   "Νομός Μπεράτ",
+   "Νομός Ντίμπρα",
+   "Νομός Σκόδρας",
+   "Νομός Τιράνων",
+   "Νομός της Λέζα",
+   "Νομός του Ελμπασάν",
+   "Νομός του Φιέρ",
+   "Περιφέρεια Αργυροκάστρου",
+   "Περιφέρεια Κορυτσάς"
+  ],
+  "en": [
+   "Berat County",
+   "Dibra County",
+   "Durrës County",
+   "Elbasan County",
+   "Fier County",
+   "Gjirokastër County",
+   "Korçë County",
+   "Kukës County",
+   "Lezhë County",
+   "Shkodër County",
+   "Tirana County",
+   "Vlorë County"
+  ],
+  "eo": [
+   "Provinco Fier",
+   "Provinco Gjirokastër",
+   "Provinco Korçë",
+   "Provinco Kukës",
+   "Provinco Lezhë",
+   "Provinco Shkodër",
+   "Provinco Tirano",
+   "Provinco Vlorë",
+   "provinco Berat",
+   "provinco Dibër",
+   "provinco Durrës",
+   "provinco Elbasan"
+  ],
+  "es": [
+   "Condado de Fier",
+   "Condado de Gjirokastër",
+   "Condado de Korçë",
+   "Condado de Kukës",
+   "Condado de Lezhë",
+   "Condado de Shkodër",
+   "Condado de Tirana",
+   "Condado de Vlorë",
+   "condado de Berat",
+   "condado de Dibër",
+   "condado de Durrës",
+   "condado de Elbasan"
+  ],
+  "et": [
+   "Berati maakond",
+   "Dibëri maakond",
+   "Durrësi maakond",
+   "Elbasani maakond",
+   "Fieri maakond",
+   "Gjirokastëri maakond",
+   "Korçë maakond",
+   "Kukësi maakond",
+   "Lezhë maakond",
+   "Shkodëri maakond",
+   "Tirana maakond",
+   "Vlorë maakond"
+  ],
+  "eu": [
+   "Berat konderria",
+   "Dibër konderria",
+   "Durrës konderria",
+   "Elbasan konderria",
+   "Fier konderria",
+   "Gjirokastër konderria",
+   "Korçë konderria",
+   "Kukës konderria",
+   "Lezhë konderria",
+   "Shkodër konderria",
+   "Tirana konderria",
+   "Vlorë konderria"
+  ],
+  "fa": [
+   "شهرستان البسان",
+   "شهرستان برات",
+   "شهرستان تیرانا",
+   "شهرستان دورس",
+   "شهرستان دیبر",
+   "شهرستان شکودر",
+   "شهرستان فیر",
+   "شهرستان لژه",
+   "شهرستان ولوره",
+   "شهرستان کورچه",
+   "شهرستان کوکس",
+   "شهرستان گیروکاستر"
+  ],
+  "fi": [
+   "Beratin maakunta",
+   "Dibërin maakunta",
+   "Durrësin maakunta",
+   "Elbasanin maakunta",
+   "Fierin maakunta",
+   "Gjirokastërin maakunta",
+   "Korçën maakunta",
+   "Kukësin maakunta",
+   "Lezhën maakunta",
+   "Shkodërin maakunta",
+   "Tiranan maakunta",
+   "Vlorën maakunta"
+  ],
+  "fr": [
+   "Berat",
+   "Dibër",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Vlorë",
+   "préfecture de Tirana"
+  ],
+  "ga": [
+   "Contae Berat",
+   "Contae Dibër",
+   "Contae Durrës",
+   "Contae Elbasan",
+   "Contae Fier",
+   "Contae Gjirokastër",
+   "Contae Korçë",
+   "Contae Kukës",
+   "Contae Lezhë",
+   "Contae Shkodër",
+   "Contae Tiranë",
+   "Contae Vlorë"
+  ],
+  "gl": [
+   "Condado de Fier",
+   "Condado de Gjirokastër",
+   "Condado de Korçë",
+   "Condado de Kukës",
+   "Condado de Lezhë",
+   "Condado de Shkodër",
+   "Condado de Tirana",
+   "Condado de Vlorë",
+   "condado de Berat",
+   "condado de Dibër",
+   "condado de Durrës",
+   "condado de Elbasan"
+  ],
+  "gu": [
+   "કોરસે કાઉન્ટી",
+   "ગ્જીરોકાસ્ટર કાઉન્ટી",
+   "દુરેસ કાઉન્ટી",
+   "બેરાટ કાઉન્ટી",
+   "વલોરે કાઉન્ટી"
+  ],
+  "he": [
+   "ג'ירוקסטרה",
+   "ולורה",
+   "מחוז טיראנה",
+   "מחוז קוקס"
+  ],
+  "hi": [
+   "एलबसन प्रांत",
+   "कुकेस प्रांत",
+   "कोर्से प्रांत",
+   "घिरोकसतेर प्रांत",
+   "डिबॅर प्रांत",
+   "डुर्रेस प्रांत",
+   "तिराना प्रांत",
+   "फिएर प्रांत",
+   "बेरत प्रांत",
+   "लेज़ह प्रांत",
+   "व्लोरे प्रांत",
+   "श्कोडेर प्रांत"
+  ],
+  "hr": [
+   "Beratski okrug",
+   "Dibrski okrug",
+   "Drački okrug",
+   "Elbasanski okrug",
+   "Fierski okrug",
+   "Gjirokastërski okrug",
+   "Korčanski okrug",
+   "Kukëski okrug",
+   "Lješki okrug",
+   "Skadarski okrug",
+   "Tiranski okrug",
+   "Valonski okrug"
+  ],
+  "hu": [
+   "Berat megye",
+   "Dibra megye",
+   "Durrës megye",
+   "Elbasan megye",
+   "Fier megye",
+   "Gjirokastra megye",
+   "Korça megye",
+   "Kukës megye",
+   "Lezha megye",
+   "Shkodra megye",
+   "Tirana megye",
+   "Vlora megye"
+  ],
+  "hy": [
+   "Բերատի գավառ",
+   "Գիրոկաստրայի գավառ",
+   "Դիբարի գավառ",
+   "Դուրրես",
+   "Էլբասանի գավառ",
+   "Լեժա",
+   "Կորչայի գավառ",
+   "Կուկասի գավառ",
+   "Շկոդեր",
+   "Վլյորա",
+   "Տիրանայի գավառ",
+   "Ֆիերիի գավառ"
+  ],
+  "id": [
+   "Berat County",
+   "County Dibër",
+   "County Elbasan",
+   "County Fier",
+   "County Kukës",
+   "County Lezhë",
+   "County Shkodër",
+   "County Tiranë",
+   "Durrës County",
+   "Gjirokastër County",
+   "Korçë County",
+   "Vlorë County"
+  ],
+  "is": [
+   "Berat-sýsla",
+   "Dibër-sýsla",
+   "Durrës-sýsla",
+   "Elbasan-sýsla",
+   "Fier-sýsla",
+   "Gjirokastër-sýsla",
+   "Korçë-sýsla",
+   "Kukës-sýsla",
+   "Lezhë-sýsla",
+   "Shkodër-sýsla",
+   "Tiranë-sýsla",
+   "Vlorë-sýsla"
+  ],
+  "it": [
+   "prefettura di Alessio",
+   "prefettura di Argirocastro",
+   "prefettura di Berat",
+   "prefettura di Coriza",
+   "prefettura di Dibër",
+   "prefettura di Durazzo",
+   "prefettura di Elbasan",
+   "prefettura di Fier",
+   "prefettura di Kukës",
+   "prefettura di Scutari",
+   "prefettura di Tirana",
+   "prefettura di Valona"
+  ],
+  "ja": [
+   "エルバサン州",
+   "クケス州",
+   "コルチャ州",
+   "シュコドラ州",
+   "ジロカストラ州",
+   "ティラナ州",
+   "ディブラ州",
+   "ドゥラス州",
+   "フィエル州",
+   "ベラト州",
+   "レジャ州",
+   "ヴロラ州"
+  ],
+  "ka": [
+   "ბერატის ოლქი",
+   "გიროკასტრის ოლქი",
+   "დიბრის ოლქი",
+   "დურესის ოლქი",
+   "ელბასანის ოლქი",
+   "ვლორის ოლქი",
+   "კორჩის ოლქი",
+   "კუკესის ოლქი",
+   "ლეჟის ოლქი",
+   "ტირანის ოლქი",
+   "ფიერის ოლქი",
+   "შკოდერის ოლქი"
+  ],
+  "kn": [
+   "ಕೊರ್ಸಿಯ ಕೌಂಟಿ",
+   "ಜಿಜಿರೋಸ್ಟೇರ್ ಕೌಂಟಿ",
+   "ಡರ್ರೆಸ್ ಕೌಂಟಿ",
+   "ಬೆರಾಟ್ ಕೌಂಟಿ",
+   "ವ್ಲೋರೆ ಕೌಂಟಿ"
+  ],
+  "ko": [
+   "두러스주",
+   "디버르주",
+   "레저주",
+   "베라트주",
+   "블로러주",
+   "슈코더르주",
+   "엘바산주",
+   "지로카스터르주",
+   "코르처주",
+   "쿠커스주",
+   "티라나주",
+   "피에르주"
+  ],
+  "lt": [
+   "Beračio apskritis",
+   "Diberio apskritis",
+   "Duresio apskritis",
+   "Elbasanio apskritis",
+   "Fierio apskritis",
+   "Girokasterio apskritis",
+   "Korčės apskritis",
+   "Kukesio apskritis",
+   "Ležės apskritis",
+   "Tiranos apskritis",
+   "Vliorės apskritis",
+   "Škoderio apskritis"
+  ],
+  "lv": [
+   "Berati ķarka",
+   "Dibras ķarka",
+   "Duresi ķarka",
+   "Eļbasani ķarka",
+   "Fieri ķarka",
+   "Korčas apgabals",
+   "Kukesi ķarka",
+   "Tirānas ķarka",
+   "Vļoras ķarka",
+   "Ģirokastras apgabals",
+   "Ļežas ķarka",
+   "Škodras ķarka"
+  ],
+  "mk": [
+   "Ѓирокастро",
+   "Белград",
+   "Валона",
+   "Горица",
+   "Дебар",
+   "Драч",
+   "Елбасан",
+   "Кукуш",
+   "Леска",
+   "Скадар",
+   "Тирана",
+   "Фиер"
+  ],
+  "mn": [
+   "Берат хошуу",
+   "Влёра хошуу",
+   "Гирокастра хошуу",
+   "Дибра хошуу",
+   "Дуррес хошуу",
+   "Корча хошуу",
+   "Кукес хошуу",
+   "Лежа хошуу",
+   "Тиран хошуу",
+   "Фиер хошуу",
+   "Шкодер хошуу",
+   "Эльбасан хошуу"
+  ],
+  "mr": [
+   "कोरॉए काउंटी",
+   "जिजिरोकास्ट्र काउंटी",
+   "दुरसे काउंटी",
+   "बेराट काउंटी",
+   "वोरोरिया"
+  ],
+  "ms": [
+   "Berat County",
+   "Durres County",
+   "Gjirokaster County",
+   "Korce County",
+   "Vlore County"
+  ],
+  "mt": [
+   "Kontea ta' Berat",
+   "Kontea ta' Gjirokastër",
+   "Kontea ta’ Elbasan"
+  ],
+  "nb": [
+   "Berat",
+   "Dibër",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Tiranë",
+   "Vlorë"
+  ],
+  "ne": [
+   "कोर्से काउन्टी"
+  ],
+  "nl": [
+   "Berat",
+   "Dibër",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "pa": [
+   "ਡਿਬਰ ਕਾਉਂਟੀ",
+   "ਡੂਰੇਸ ਕਾਉਂਟੀ",
+   "ਬੇਰਾਤ ਕਾਉਂਟੀ"
+  ],
+  "pl": [
+   "Obwód Fier",
+   "Obwód Gjirokastra",
+   "Obwód Korcza",
+   "Obwód Kukës",
+   "Obwód Lezha",
+   "Obwód Szkodra",
+   "Obwód Tirana",
+   "Obwód Wlora",
+   "obwód Berat",
+   "obwód Dibra",
+   "obwód Durrës",
+   "obwód Elbasan"
+  ],
+  "pt": [
+   "Berat",
+   "Dibër",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "ro": [
+   "Berat",
+   "Regiunea Dibër",
+   "Regiunea Durrës",
+   "Regiunea Elbasan",
+   "Regiunea Fier",
+   "Regiunea Gjirokastër",
+   "Regiunea Kukës",
+   "Regiunea Lezhë",
+   "Regiunea Shkodër",
+   "Regiunea Tirana",
+   "Regiunea Vlorë",
+   "regiunea Korçë"
+  ],
+  "ru": [
+   "Берат",
+   "Влёра",
+   "Гирокастра",
+   "Дибра",
+   "Дуррес",
+   "Корча",
+   "Кукес",
+   "Лежа",
+   "Тирана",
+   "Фиери",
+   "Шкодер",
+   "Эльбасан"
+  ],
+  "si": [
+   "එල්බසන් ප්‍රාන්තය, ඇල්බේනියාව",
+   "කුකීස් ප්‍රාන්තය, ඇල්බේනියාව",
+   "කොර්සේ ප්‍රාන්තය",
+   "ජියරෝකාස්ටර් ප්‍රාන්තය",
+   "ටිරානා ප්‍රාන්තය, ඇල්බේනියාව",
+   "ඩරස් ප්‍රාන්තය",
+   "ඩිබර් ප්‍රාන්තය, ඇල්බේනියාව",
+   "බෙරට් ප්‍රාන්තය",
+   "ලෙෂේ ප්‍රාන්තය, ඇල්බේනියාව",
+   "විලොරේ ප්‍රාන්තය",
+   "ෂ්කෝඩර් ප්‍රාන්තය, ඇල්බේනියාව",
+   "ෆියර් ප්‍රාන්තය, ඇල්බේනියාව"
+  ],
+  "sk": [
+   "Berat",
+   "Dibër",
+   "Drač",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "sl": [
+   "Qark Durrës",
+   "Qark Vlora",
+   "Qarku i Gjirokastrës",
+   "Qarku i Korçës",
+   "Qarku i Shkodrës",
+   "Qarku i Tiranës"
+  ],
+  "sq": [
+   "Qarku i Beratit",
+   "Qarku i Dibrës",
+   "Qarku i Durrësit",
+   "Qarku i Elbasanit",
+   "Qarku i Fierit",
+   "Qarku i Gjirokastrës",
+   "Qarku i Korçës",
+   "Qarku i Kukësit",
+   "Qarku i Lezhës",
+   "Qarku i Shkodrës",
+   "Qarku i Tiranës",
+   "Qarku i Vlorës"
+  ],
+  "sr": [
+   "Округ Ђирокастра",
+   "Округ Љеш",
+   "Округ Берат",
+   "Округ Валона",
+   "Округ Дибер",
+   "Округ Драч",
+   "Округ Елбасан",
+   "Округ Корча",
+   "Округ Кукес",
+   "Округ Скадар",
+   "Округ Тирана",
+   "Округ Фјер"
+  ],
+  "sv": [
+   "Berat prefektur",
+   "Dibër prefektur",
+   "Durrës prefektur",
+   "Elbasan prefektur",
+   "Fier prefektur",
+   "Gjirokastër prefektur",
+   "Korçë prefektur",
+   "Kukës prefektur",
+   "Lezhë prefektur",
+   "Shkodër prefektur",
+   "Tiranë prefektur",
+   "Vlorë prefektur"
+  ],
+  "ta": [
+   "கிஜிரோகஸ்ட்டர் கவுண்டி",
+   "கூர்க்ஏ கவுண்டி",
+   "டூர்ஸ் கவுண்டி",
+   "பிரெட் கவுண்டி",
+   "வல்லோர் கவுண்டி"
+  ],
+  "te": [
+   "కోర్సె కౌంటీ",
+   "గిజిరోకాస్టర్ కౌంటీ",
+   "డురెస్ కౌంటీ",
+   "బెరాట్ కౌంటీ",
+   "లోర్ కౌంటీ"
+  ],
+  "tg": [
+   "шаҳристони Берот"
+  ],
+  "th": [
+   "คอซี่",
+   "มณฑลติรานา",
+   "เทศมณฑลวโลเร",
+   "เบราท",
+   "เมืองกีโรคาสเตอร์",
+   "โลวเรนซ์ นา โพฮอร์จู"
+  ],
+  "tl": [
+   "Kondado ng Berat",
+   "Kondado ng Dibër",
+   "Kondado ng Durrës",
+   "Kondado ng Elbasan",
+   "Kondado ng Fier",
+   "Kondado ng Gjirokastër",
+   "Kondado ng Korçë",
+   "Kondado ng Kukës",
+   "Kondado ng Lezhë",
+   "Kondado ng Shkodër",
+   "Kondado ng Tirana",
+   "Kondado ng Vlorë"
+  ],
+  "tr": [
+   "Avlonya ili",
+   "Berat ili",
+   "Debre ili",
+   "Dıraç ili",
+   "Elbasan ili",
+   "Ergiri ili",
+   "Fier ili",
+   "Görice ili",
+   "Kukës ili",
+   "Leç ili",
+   "Tiran ili",
+   "İşkodra ili"
+  ],
+  "uk": [
+   "Берат",
+   "Вльора",
+   "Дуррес",
+   "Дібер",
+   "Ельбасан",
+   "Корча",
+   "Кукес",
+   "Лежа",
+   "Тирана",
+   "Фієр",
+   "Шкодер",
+   "Ґ'їрокастер"
+  ],
+  "ur": [
+   "صوبہ ارجیر",
+   "صوبہ الباسان",
+   "صوبہ بیرات",
+   "صوبہ تیرانا",
+   "صوبہ دراج",
+   "صوبہ دیبر",
+   "صوبہ شکودر",
+   "صوبہ فیر",
+   "صوبہ لژہ",
+   "صوبہ ولورہ",
+   "صوبہ کورچہ",
+   "صوبہ کوکس"
+  ],
+  "vi": [
+   "Berat",
+   "Dibër",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "zh": [
+   "发罗拉州",
+   "吉諾卡斯特州",
+   "吉诺卡斯特州",
+   "地拉那州",
+   "培拉特州",
+   "库克斯州",
+   "庫克斯州",
+   "愛爾巴桑州",
+   "斯库台州",
+   "斯庫臺州",
+   "杜勒斯州",
+   "爱尔巴桑州",
+   "發羅拉州",
+   "科尔察州",
+   "科爾察州",
+   "第巴爾州",
+   "莱什州",
+   "萊什州",
+   "費里州",
+   "费里州",
+   "迪勃拉州",
+   "都拉斯州"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Berat",
+   "Durrës",
+   "Elbasani",
+   "Fier",
+   "Gjirokastër",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Lezhë",
+   "Lushnjë",
+   "Peshkopi",
+   "Pogradec",
+   "Sarandë",
+   "Tirana",
+   "Vlorë"
+  ],
+  "am": [
+   "ቭሎሬ",
+   "ቲራና",
+   "ዱርሬስ"
+  ],
+  "ar": [
+   "إشقودرة",
+   "إيلبصان",
+   "بوغراديك",
+   "بيرات",
+   "بيشكوبي",
+   "تيرانا",
+   "جيروكاستر",
+   "دراس",
+   "سارنده",
+   "فلوره",
+   "فيير",
+   "قواية",
+   "كرويه",
+   "كمزا",
+   "كورتشي",
+   "كوكس",
+   "لوشنيه",
+   "ليزهي"
+  ],
+  "ay": [
+   "Tirana"
+  ],
+  "az": [
+   "Burrel",
+   "Bərat",
+   "Durres",
+   "Elbasan",
+   "Fieri",
+   "Girokastra",
+   "Kamza",
+   "Kavaya",
+   "Korça",
+   "Kruya",
+   "Kukes",
+   "Leğa",
+   "Lyaçi",
+   "Lüşnya",
+   "Mamurras",
+   "Patosi",
+   "Poqradez",
+   "Preşen",
+   "Pəşkopiya",
+   "Saranda",
+   "Tirana",
+   "Vau-i-Deyes",
+   "Vlyora",
+   "Şencini",
+   "Şiyaku",
+   "Şkoder"
+  ],
+  "be": [
+   "Берат",
+   "Влёра",
+   "Гіракастра",
+   "Дурэс",
+   "Кавая",
+   "Корча",
+   "Круя",
+   "Кукес",
+   "Кучова",
+   "Лежа",
+   "Люшня",
+   "Паградэц",
+   "Пешкопія",
+   "Саранда",
+   "Тырана",
+   "Фіеры",
+   "Шкодэр",
+   "Шэнджын",
+   "Эльбасан"
+  ],
+  "bg": [
+   "Аргирокастро",
+   "Берат",
+   "Бурел",
+   "Вау-Деяс",
+   "Вльора",
+   "Вора",
+   "Грамш",
+   "Драч",
+   "Елбасан",
+   "Кавая",
+   "Камаз",
+   "Корча",
+   "Круя",
+   "Кукъс",
+   "Кучова",
+   "Лач",
+   "Лежа",
+   "Люшня",
+   "Мамурас",
+   "Патос",
+   "Пешкопия",
+   "Поградец",
+   "Решен",
+   "Саранда",
+   "Тирана",
+   "Фиер",
+   "Шияк",
+   "Шкодра",
+   "Шънджин"
+  ],
+  "bn": [
+   "এলবাসান",
+   "করচে",
+   "কুকেস",
+   "ক্যাভাজে",
+   "গিরুকাস্টার",
+   "তিরানা",
+   "দৌরেস",
+   "ফিয়ের",
+   "বেরাত",
+   "ব্লুর",
+   "লিঝি",
+   "লুশ্নজে",
+   "শাকুদের",
+   "হিমারা"
+  ],
+  "bo": [
+   "ཌུར་རེས།",
+   "ཐིས་རན།"
+  ],
+  "bs": [
+   "Drač",
+   "Gjirokastër",
+   "Skadar",
+   "Tirana",
+   "Vlora"
+  ],
+  "ca": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vlorë"
+  ],
+  "ckb": [
+   "بێرات",
+   "تیرانا",
+   "دورس",
+   "پێشکۆپی",
+   "ڤلۆورە",
+   "کوچۆڤی",
+   "کۆرچە"
+  ],
+  "cs": [
+   "Berat",
+   "Burrel",
+   "Drač",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kamëz",
+   "Kavaja",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shëngjin",
+   "Skadar",
+   "Tirana",
+   "Vlora"
+  ],
+  "cy": [
+   "Durrës",
+   "Elbasan",
+   "Gjirokastra",
+   "Korçë",
+   "Krujë",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "da": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "de": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gemeinde Himara",
+   "Gjirokastra",
+   "Gramsh",
+   "Kamza",
+   "Kavaja",
+   "Korça",
+   "Kruja",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Lezha",
+   "Lushnja",
+   "Mamurras",
+   "Patos",
+   "Peshkopia",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shkodra",
+   "Shëngjin",
+   "Tirana",
+   "Vau-Deja",
+   "Vlora",
+   "Vora"
+  ],
+  "dv": [
+   "ވްލޯރޭ",
+   "ދުރްރެސް",
+   "ޓިރާނާ"
+  ],
+  "el": [
+   "Άγιοι Σαράντα",
+   "Αργυρόκαστρο",
+   "Αυλώνας",
+   "Βάου ι Ντέγιες",
+   "Βόρα",
+   "Γκράμσι",
+   "Δήμος Χειμάρας",
+   "Δυρράχιο",
+   "Ελμπασάν",
+   "Επισκοπή",
+   "Κάμζα",
+   "Καβάγια",
+   "Κορυτσά",
+   "Κουτσόβα",
+   "Κούκεσι",
+   "Κρούγια",
+   "Λέζα",
+   "Λατς",
+   "Λούσνια",
+   "Μαμούρρας",
+   "Μπεράτ",
+   "Μπουρέλ",
+   "Πάτος",
+   "Πόγραδετς",
+   "Ρεσέν",
+   "Σενγκίν",
+   "Σιγιάκ",
+   "Σκόδρα",
+   "Τίρανα",
+   "Φιέρι"
+  ],
+  "en": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Himarë municipality",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "eo": [
+   "Berat",
+   "Duraso",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Kavajë",
+   "Korçë",
+   "Kruje",
+   "Kukës",
+   "Lezhë",
+   "Lushnje",
+   "Peshkopi",
+   "Pogradec",
+   "Sarandë",
+   "Shkodër",
+   "Tirano",
+   "Vlora"
+  ],
+  "es": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Escútari",
+   "Fier",
+   "Gjirokastra",
+   "Gramsh",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "et": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Kukësi",
+   "Laç",
+   "Lushnjë",
+   "Rrëshen",
+   "Sarandë",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vlorë"
+  ],
+  "eu": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Kukës",
+   "Lezhë",
+   "Lushnjë",
+   "Peshkopi",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "fa": [
+   "اشکودر",
+   "البسان",
+   "برات",
+   "بورل",
+   "تیرانا",
+   "جیروکاستر",
+   "دراج",
+   "ریشن",
+   "سارانده",
+   "فیر",
+   "لاچی",
+   "لوشنجه",
+   "لژه",
+   "ماموراس",
+   "وائو دجس",
+   "ولوره",
+   "وورا",
+   "پاتوس",
+   "پوگرادتس",
+   "پیشکوپی",
+   "کاوایه",
+   "کرویه",
+   "کورچه",
+   "کوچووه",
+   "کوکس",
+   "گرامش"
+  ],
+  "fi": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Kruja",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnja",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "fj": [
+   "Tirana"
+  ],
+  "fo": [
+   "Durrës",
+   "Tirana"
+  ],
+  "fr": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kamza",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlora",
+   "Vorë"
+  ],
+  "ga": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Lezhë",
+   "Mamurras",
+   "Peshkopi",
+   "Shijak",
+   "Shkodër",
+   "Tiorána",
+   "Vlorë",
+   "Vorë"
+  ],
+  "gl": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Lezhë",
+   "Rrëshen",
+   "Sarandë",
+   "Shkodër",
+   "Tirana",
+   "Vlorë",
+   "Vorë"
+  ],
+  "gn": [
+   "Tirána"
+  ],
+  "gu": [
+   "એલ્બાસન",
+   "કવાજે",
+   "કુકેસ",
+   "કોર્સ",
+   "જીરોકાસ્ટર",
+   "તિરાના",
+   "દુર્રેસ",
+   "ફિયર",
+   "બેરટ",
+   "લુશંજે",
+   "લેઝે",
+   "વલોરે",
+   "શ્કોડર"
+  ],
+  "ha": [
+   "Durrës",
+   "Elbasan",
+   "Korçë",
+   "Tirana",
+   "Vlorë"
+  ],
+  "he": [
+   "אלבסן",
+   "בורל",
+   "בראט",
+   "ג'ירוקסטרה",
+   "דורס",
+   "וורה",
+   "ולורה",
+   "חמארה",
+   "טירנה",
+   "לאצ'י",
+   "לושניה",
+   "לז'ה",
+   "סרנדה",
+   "פאטוס",
+   "פוגרדץ",
+   "פייר",
+   "פשקופיה",
+   "קאמזה",
+   "קבאייה",
+   "קוקס",
+   "קורצ'ה",
+   "קרויה",
+   "רשן",
+   "שיאק",
+   "שקודרה"
+  ],
+  "hi": [
+   "एलबसान",
+   "कामज़",
+   "कुकेज़",
+   "कुचोवे",
+   "कोर्से",
+   "क्रुया",
+   "खवाजा",
+   "ग्रामश",
+   "जीरोकेस्टर",
+   "तिराना",
+   "दुरस",
+   "पातोस",
+   "पेश्कोपी",
+   "पोग्रादेक",
+   "फीयर",
+   "बुरेल",
+   "बेरत",
+   "मामुर्रास",
+   "रेशेन",
+   "लाच",
+   "लुशने",
+   "लेझ़ा",
+   "वाउ आई डेजेस",
+   "वोरे",
+   "व्लोरा",
+   "शिजाक",
+   "शेंगजिन",
+   "सारांदे",
+   "स्कोड्रा",
+   "हिमारे नगरपालिका"
+  ],
+  "hr": [
+   "Berat",
+   "Drač",
+   "Elbasan",
+   "Fieri",
+   "Gjirokastra",
+   "Korçë",
+   "Kruja",
+   "Laç",
+   "Lješ",
+   "Mamurras",
+   "Skadar",
+   "Tirana",
+   "Vau-Dejës",
+   "Vlora"
+  ],
+  "ht": [
+   "Durrës",
+   "Tirana",
+   "Vlorë"
+  ],
+  "hu": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastra",
+   "Gramsh",
+   "Himara község",
+   "Kamza",
+   "Kavaja",
+   "Korça",
+   "Kruja",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Lezha",
+   "Lushnja",
+   "Mamurras",
+   "Patos",
+   "Peshkopia",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shkodra",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlora",
+   "Vora"
+  ],
+  "hy": [
+   "Բերատ",
+   "Գիրոկաստրա",
+   "Գրամշի",
+   "Դուրրաս",
+   "Էլբասան",
+   "Լեժա",
+   "Լյուշնյա",
+   "Կամզա",
+   "Կավայա",
+   "Կորչա",
+   "Կուկաս",
+   "Կրույե",
+   "Շկոդեր",
+   "Պեշկոպիա",
+   "Պոգրադեց",
+   "Ռեշեն",
+   "Սարանդա",
+   "Վլորա",
+   "Տիրանա",
+   "Ֆիերի"
+  ],
+  "id": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Himarë",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Lezhë",
+   "Lushnjë",
+   "Sarandë",
+   "Shkoder",
+   "Tirana",
+   "Vlorë"
+  ],
+  "ig": [
+   "Tiranë"
+  ],
+  "is": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Shkodër",
+   "Tírana",
+   "Vlorë"
+  ],
+  "it": [
+   "Alessio",
+   "Argirocastro",
+   "Berat",
+   "Burrel",
+   "Coriza",
+   "Croia",
+   "Durazzo",
+   "Elbasan",
+   "Fier",
+   "Gramsh",
+   "Kamëz",
+   "Kavajë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "San Giovanni di Medua",
+   "Saranda",
+   "Scutari",
+   "Shijak",
+   "Tirana",
+   "Valona",
+   "Vau-Dejës",
+   "Vorë"
+  ],
+  "ja": [
+   "エルバサン",
+   "カムザ",
+   "カヴァヤ",
+   "クケス",
+   "クチョヴァ",
+   "クルヤ",
+   "コルチャ",
+   "サランダ",
+   "シャンジン",
+   "シヤク",
+   "シュコドラ",
+   "ジロカストラ",
+   "ティラナ",
+   "ドゥラス",
+   "パトス",
+   "ヒマラ",
+   "フィエル",
+   "ブレル",
+   "ベラト",
+   "ペシュコピ",
+   "ポグラデツ",
+   "マムラス",
+   "ラチ",
+   "ルシュニャ",
+   "レシェン",
+   "レジャ",
+   "ヴァウ・イ・デヤス",
+   "ヴォラ",
+   "ヴロラ"
+  ],
+  "ka": [
+   "ბერატი",
+   "გიროკასტრა",
+   "დურესი",
+   "ელბასანი",
+   "ვლორა",
+   "კავაია",
+   "კორჩა",
+   "კრუია",
+   "კუკესი",
+   "ლეჟა",
+   "პეშკოპია",
+   "ტირანა",
+   "ფიერი",
+   "შკოდერი"
+  ],
+  "kk": [
+   "Тирана"
+  ],
+  "kl": [
+   "Tirana"
+  ],
+  "km": [
+   "ទីរ៉ាណា"
+  ],
+  "kn": [
+   "ಎಲ್ಬಾಸನ್",
+   "ಕವಜೆ",
+   "ಕುಕೆಸ್",
+   "ಕೊರ್ಕೆ",
+   "ಜಿಜಿರೋಸ್ಟೇರ್",
+   "ಟಿರಾನಾ",
+   "ದುರ್ರೆಸ್",
+   "ಫೈಎರ್",
+   "ಬೆರಾಟ್",
+   "ಲುಶ್ನ್ಜೆ",
+   "ಲೆಝೆ",
+   "ವ್ಲೋರಾ",
+   "ಷೋಡರ್"
+  ],
+  "ko": [
+   "두러스",
+   "라치",
+   "러셴",
+   "레저",
+   "루슈녀",
+   "마무라스",
+   "베라트",
+   "부렐",
+   "블로러",
+   "사란더",
+   "션진",
+   "슈코더르",
+   "엘바산",
+   "지로카스터르",
+   "카바여",
+   "코르처",
+   "쿠초버",
+   "쿠커스",
+   "크루여",
+   "티라나",
+   "파토스",
+   "페슈코피",
+   "포그라데츠",
+   "피에르"
+  ],
+  "ku": [
+   "Durrës",
+   "Tîrana",
+   "Vlorë"
+  ],
+  "ky": [
+   "Дуррес",
+   "Тирана"
+  ],
+  "lb": [
+   "Durrës",
+   "Gjirokastër",
+   "Korça",
+   "Shkodra",
+   "Tirana"
+  ],
+  "lo": [
+   "ທິຣານາ"
+  ],
+  "lt": [
+   "Beratis",
+   "Burelis",
+   "Duresis",
+   "Elbasanis",
+   "Fieris",
+   "Girokasteris",
+   "Gramšis",
+   "Kamzė",
+   "Kavajė",
+   "Korčė",
+   "Krujė",
+   "Kukesis",
+   "Kučovė",
+   "Ležė",
+   "Liačis",
+   "Liušnė",
+   "Mamurasas",
+   "Patosis",
+   "Peškopija",
+   "Pogradecis",
+   "Rešenis",
+   "Sarandė",
+   "Tirana",
+   "Vliorė",
+   "Šijaku",
+   "Škoderis"
+  ],
+  "lv": [
+   "Berati",
+   "Durresa",
+   "Eļbasana",
+   "Fieri",
+   "Kamza",
+   "Kavaje",
+   "Korča",
+   "Kukesi",
+   "Lušņija",
+   "Peškopi",
+   "Saranda",
+   "Tirāna",
+   "Vļora",
+   "Ģirokastra",
+   "Ļeža",
+   "Škodra"
+  ],
+  "mg": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Korçë",
+   "Shëngjini",
+   "Tirana",
+   "Vlorë"
+  ],
+  "mi": [
+   "Durrës",
+   "Elbasan",
+   "Tirana",
+   "Worore"
+  ],
+  "mk": [
+   "Ѓирокастро",
+   "Белград",
+   "Бурел",
+   "Валона",
+   "Вора",
+   "Горица",
+   "Грамеш",
+   "Дањски Брод",
+   "Драч",
+   "Елбасан",
+   "Каваја",
+   "Камза",
+   "Кроја",
+   "Кукуш",
+   "Кучово",
+   "Лач",
+   "Леска",
+   "Лушње",
+   "Мамурас",
+   "Патос",
+   "Пешкопеја",
+   "Поградец",
+   "Решен",
+   "Саранда",
+   "Свети Јован",
+   "Скадар",
+   "Тирана",
+   "Фиер",
+   "Шијак"
+  ],
+  "ml": [
+   "ടിറാന",
+   "ദുരെസ്"
+  ],
+  "mn": [
+   "Берат",
+   "Влёра",
+   "Дуррес",
+   "Корча",
+   "Люшня",
+   "Тиран хот",
+   "Фиер",
+   "Шкодер",
+   "Эльбасан"
+  ],
+  "mr": [
+   "एल्बेसन",
+   "कवाज",
+   "कुकेस",
+   "कोरके",
+   "जजिरोकास्टर",
+   "तिराना",
+   "दुर्रेस",
+   "फेअर",
+   "बेराट",
+   "लूशंजे",
+   "लेझे",
+   "वेलोर",
+   "श्कोदार"
+  ],
+  "ms": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Kavaje",
+   "Korce",
+   "Kukes",
+   "Lezhe",
+   "Lushnje",
+   "Shijak",
+   "Shkodër",
+   "Tirana",
+   "Vau-Dejës",
+   "Vlore"
+  ],
+  "mt": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Shijak",
+   "Shëngjin",
+   "Tirana",
+   "Vlorë",
+   "Vorë"
+  ],
+  "my": [
+   "ကူးကက်စ်မြို့",
+   "ကော်ရှ်မြို့",
+   "ဂျီရိုကက်စတာမြို့",
+   "တီရာနာမြို့",
+   "ဒူးရက်(စ်)မြို့",
+   "ပက်ရှ်ကိုပီမြို့",
+   "ဖီယာမြို့",
+   "ဗလိုရာ",
+   "ဘီရက်မြို့",
+   "လက်ဇ်မြို့",
+   "အယ်လ်ဘာဆန်မြို့"
+  ],
+  "nb": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kamëz",
+   "Kavaje",
+   "Korçë",
+   "Kruja",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhe",
+   "Lushnjë",
+   "Mamurras",
+   "Patos (Albania)",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shkodër",
+   "Tirana",
+   "Vlora"
+  ],
+  "ne": [
+   "अ फाइर",
+   "टिराना"
+  ],
+  "nl": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Himarë",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "pa": [
+   "ਤਿਰਾਨਾ"
+  ],
+  "pl": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastёr",
+   "Gramsh",
+   "Kamza",
+   "Kavaja",
+   "Korcza",
+   "Kruja",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezha",
+   "Lushnja",
+   "Mamurras",
+   "Patos",
+   "Peshkopia",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shëngjin",
+   "Szkodra",
+   "Tirana",
+   "Vau i Dejës",
+   "Vora",
+   "Wlora"
+  ],
+  "ps": [
+   "تیرانا"
+  ],
+  "pt": [
+   "Berat",
+   "Burrel",
+   "Cruja",
+   "Durrës",
+   "Elbasan",
+   "Elbasani",
+   "Escodra",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "qu": [
+   "Tirana"
+  ],
+  "ro": [
+   "Berat",
+   "Burrel",
+   "Corcea",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastra",
+   "Gramsh",
+   "Kamza",
+   "Kavaja",
+   "Kruja",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Lezha",
+   "Lushnja",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradeţ",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vlora",
+   "Vora"
+  ],
+  "ru": [
+   "Берат",
+   "Буррели",
+   "Вау-и-Дейес",
+   "Влёра",
+   "Вора",
+   "Гирокастра",
+   "Грамши",
+   "Дуррес",
+   "Кавая",
+   "Камза",
+   "Корча",
+   "Круя",
+   "Кукес",
+   "Кучова",
+   "Лежа",
+   "Люшня",
+   "Лячи",
+   "Мамураси",
+   "Патоси",
+   "Пешкопия",
+   "Поградец",
+   "Решени",
+   "Саранда",
+   "Тирана",
+   "Фиери",
+   "Химара",
+   "Шенгини",
+   "Шияку",
+   "Шкодер",
+   "Эльбасан"
+  ],
+  "rw": [
+   "Tirana"
+  ],
+  "sd": [
+   "ترانا"
+  ],
+  "si": [
+   "එල්බසන්",
+   "කවජේ",
+   "කුකීස්",
+   "කොරසේ",
+   "ග්ජිරෝකස්ටර්",
+   "ටරානා",
+   "ඩරිස්",
+   "පෙෂ්කෝපි, ඇල්බේනියාව",
+   "බෙරට්",
+   "ලුශ්න්ජේ",
+   "ලෙසේ",
+   "ව්ලොරේ",
+   "ශ්කොදීර්",
+   "ෆියර්"
+  ],
+  "sk": [
+   "Berat",
+   "Burrel",
+   "Drač",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Tirana",
+   "Vlorë"
+  ],
+  "sl": [
+   "Berat",
+   "Drač",
+   "Elbasan",
+   "Fier",
+   "Gjirokastra",
+   "Kavajë",
+   "Korča",
+   "Kruja",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Lezha",
+   "Lushnja",
+   "Peshkopi",
+   "Pogradec",
+   "Saranda",
+   "Skader",
+   "Tirana",
+   "Vlora",
+   "Vora"
+  ],
+  "sm": [
+   "Tirana"
+  ],
+  "sn": [
+   "Tirana"
+  ],
+  "sq": [
+   "Bashkia Himarë",
+   "Berati",
+   "Burreli",
+   "Durrësi",
+   "Elbasani",
+   "Fier",
+   "Gjirokastra",
+   "Gramshi",
+   "Kamëz",
+   "Kavaja",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopia",
+   "Pogradeci",
+   "Rrëshen",
+   "Saranda",
+   "Shijaku",
+   "Shkodra",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlora",
+   "Vora"
+  ],
+  "sr": [
+   "Ђирокастра",
+   "Љеш",
+   "Берат",
+   "Бурел",
+   "Валона",
+   "Грамш",
+   "Дањски Брод",
+   "Драч",
+   "Елбасан",
+   "Каваја",
+   "Камза",
+   "Корча",
+   "Кроја",
+   "Кукес",
+   "Кучова",
+   "Лач",
+   "Лушње",
+   "Мамурас",
+   "Патос",
+   "Пешкопија",
+   "Поградец",
+   "Саранда",
+   "Свети Јован",
+   "Скадар",
+   "Тирана",
+   "Фјер",
+   "Химаре",
+   "Шијак"
+  ],
+  "st": [
+   "Durrës",
+   "Vlorë"
+  ],
+  "sv": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastra",
+   "Gramsh",
+   "Himarë kommun",
+   "Kamëz",
+   "Kavaja",
+   "Korça",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopia",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shkodra",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "sw": [
+   "Berat",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Kavajë",
+   "Krujë",
+   "Lushnjë",
+   "Pogradec",
+   "Sarandë",
+   "Tirana",
+   "Vlorë"
+  ],
+  "ta": [
+   "எல்பாசன்",
+   "கஜீரோகஸ்டேர்",
+   "கவாஜ்",
+   "குக்கஸ்",
+   "கோர்ஸ்",
+   "டிரானா",
+   "டூர்ஸ்",
+   "பியர்",
+   "பிரெட்",
+   "லூஷிஞ்சே",
+   "லெஸி",
+   "வ்லோர்",
+   "ஷ்கோடெர்"
+  ],
+  "te": [
+   "ఎల్బాసన్",
+   "కవాజే",
+   "కూకేస్",
+   "కోర్స్",
+   "గ్జిరోకాస్టర్",
+   "డుర్రేస్",
+   "తిరానా",
+   "ఫియెర్ ప్రావిన్స్",
+   "బేరట్",
+   "లు ష్నే",
+   "లేజహే",
+   "వ్లోరా",
+   "ష్కోడర్"
+  ],
+  "tg": [
+   "Тирана"
+  ],
+  "th": [
+   "กอร์เซ",
+   "กาเมิซ",
+   "กีโรคาสเตอร์",
+   "คาวาเจย์",
+   "คูเคส",
+   "ชกอเดอร์",
+   "ชียัก",
+   "ซารันเดอ",
+   "ดูร์เริส",
+   "ติรานา",
+   "ปอกราเดตส์",
+   "ลัจ",
+   "ลุชเนีย",
+   "วลอเรอ",
+   "เบรัต",
+   "เปชโกปี",
+   "เฟียร์",
+   "เลซ์",
+   "เอลบาซาน"
+  ],
+  "ti": [
+   "ቲራና"
+  ],
+  "tk": [
+   "Durrës",
+   "Tirana"
+  ],
+  "tl": [
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Kukës",
+   "Tirana",
+   "Vlorë"
+  ],
+  "tn": [
+   "Durrës",
+   "Tirana",
+   "Vlorë"
+  ],
+  "to": [
+   "Tilāna"
+  ],
+  "tr": [
+   "Akçahisar",
+   "Avlonya",
+   "Berat",
+   "Burrel",
+   "Debre",
+   "Draç",
+   "Ergirikasrı",
+   "Fier",
+   "Gramsh",
+   "Görice",
+   "Kamza",
+   "Kavalye",
+   "Kukës",
+   "Kuçova",
+   "Laç",
+   "Leş",
+   "Lushnja",
+   "Mamurras",
+   "Patos",
+   "Pogradec",
+   "Rrëshen",
+   "Saranda",
+   "Shijak",
+   "Shëngjin",
+   "Tiran",
+   "Vau i Dejës",
+   "Vora",
+   "İlbasan",
+   "İşkodra"
+  ],
+  "tt": [
+   "Берат",
+   "Буррел",
+   "Вау-и-Деес",
+   "Влөра",
+   "Вора",
+   "Грамш",
+   "Гүрчә",
+   "Дырач",
+   "Кавая",
+   "Камза",
+   "Круе",
+   "Кукыс",
+   "Кучова",
+   "Лач",
+   "Лежа",
+   "Лүшня",
+   "Мамуррас",
+   "Пато",
+   "Пешкопи",
+   "Поградетс",
+   "Рышен",
+   "Саранда",
+   "Тирана",
+   "Фиер",
+   "Шенҗин",
+   "Шияк",
+   "Ышкодра",
+   "Элбасан",
+   "Җирокастыр"
+  ],
+  "ug": [
+   "Tirana"
+  ],
+  "uk": [
+   "Берат",
+   "Буррель",
+   "Вау-Деяс",
+   "Вльора",
+   "Вора",
+   "Грамші",
+   "Гірокастра",
+   "Дуррес",
+   "Ельбасан",
+   "Кавая",
+   "Камза",
+   "Корча",
+   "Круя",
+   "Кукес",
+   "Кучова",
+   "Лачі",
+   "Лежа",
+   "Люшня",
+   "Мамурраш",
+   "Патос",
+   "Пешкопія",
+   "Поградец",
+   "Решен",
+   "Саранда",
+   "Тирана",
+   "Фієрі",
+   "Шенджин",
+   "Шияк",
+   "Шкодер"
+  ],
+  "ur": [
+   "ارجیر",
+   "الباسان",
+   "بورلی",
+   "بیرات",
+   "تیرانا",
+   "دراج",
+   "ریشنی",
+   "ساراندہ",
+   "شکودر",
+   "شیجاکو",
+   "فیر",
+   "لاسی",
+   "لوشنیہ",
+   "لژہ",
+   "مامورسی",
+   "واو ای دیئس",
+   "ولورہ",
+   "وورہ",
+   "پاٹوس، البانیہ",
+   "پشکوپیا",
+   "پوگرادتس",
+   "کامزا",
+   "کاوایہ",
+   "کرویہ",
+   "کورچہ",
+   "کوچووہ",
+   "کوکس",
+   "گرامش",
+   "ہیمارے"
+  ],
+  "uz": [
+   "Berat",
+   "Durres",
+   "Himara",
+   "Korçë",
+   "Shkoder",
+   "Tirana",
+   "Vlora"
+  ],
+  "vi": [
+   "Berat",
+   "Burrel",
+   "Durrës",
+   "Elbasan",
+   "Fier",
+   "Gjirokastër",
+   "Gramsh",
+   "Kamëz",
+   "Kavajë",
+   "Korçë",
+   "Krujë",
+   "Kukës",
+   "Kuçovë",
+   "Laç",
+   "Lezhë",
+   "Lushnjë",
+   "Mamurras",
+   "Patos",
+   "Peshkopi",
+   "Pogradec",
+   "Rrëshen",
+   "Sarandë",
+   "Shijak",
+   "Shkodër",
+   "Shëngjin",
+   "Tirana",
+   "Vau i Dejës",
+   "Vlorë",
+   "Vorë"
+  ],
+  "xh": [
+   "Tirana"
+  ],
+  "yo": [
+   "Tirana"
+  ],
+  "zh": [
+   "佩什科比",
+   "克魯亞",
+   "克鲁亚",
+   "勒申",
+   "卡姆扎",
+   "卡瓦亚",
+   "卢什涅",
+   "发罗拉",
+   "吉諾卡斯特",
+   "吉诺卡斯特",
+   "地拉那",
+   "培拉特",
+   "布雷尔",
+   "布雷爾",
+   "希亚克",
+   "希亞克",
+   "帕托斯",
+   "库乔韦",
+   "库克斯",
+   "庫克斯",
+   "愛爾巴桑",
+   "拉奇",
+   "斯库台",
+   "斯庫台",
+   "格拉姆什",
+   "沃德耶",
+   "沃拉",
+   "波格拉德茨",
+   "爱尔巴桑",
+   "申津",
+   "發羅拉",
+   "盧什涅",
+   "科尔察",
+   "科爾察",
+   "莱什",
+   "萊什",
+   "萨兰达",
+   "薩蘭達",
+   "費里",
+   "费里",
+   "都拉斯",
+   "馬穆拉斯",
+   "马穆拉斯"
+  ],
+  "zu": [
+   "ITirana"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Parlement van Albanië"
+  ],
+  "ar": [
+   "برلمان ألبانيا",
+   "بنك ألبانيا"
+  ],
+  "az": [
+   "Albaniya Konstitusiya Məhkəməsi",
+   "Albaniya parlamenti"
+  ],
+  "be": [
+   "Банк Албаніі",
+   "Сход Албаніі"
+  ],
+  "bg": [
+   "Банка на Албания"
+  ],
+  "ca": [
+   "Banc d'Albània",
+   "Parlament d'Albània",
+   "Tribunal Constitucional d'Albània",
+   "Tribunal Suprem d'Albània"
+  ],
+  "cs": [
+   "Albánský parlament"
+  ],
+  "cy": [
+   "Senedd Albania"
+  ],
+  "da": [
+   "Albaniens parlament"
+  ],
+  "de": [
+   "Banka e Shqipërisë",
+   "Obersten Gerichtshof der Republik Albanien",
+   "Verfassungsgericht der Republik Albanien",
+   "Versammlung Albaniens"
+  ],
+  "el": [
+   "Κοινοβούλιο της Αλβανίας",
+   "Τράπεζα της Αλβανίας"
+  ],
+  "en": [
+   "Bank of Albania",
+   "Constitutional Court of Albania",
+   "Parliament of Albania",
+   "Supreme Court of Albania"
+  ],
+  "eo": [
+   "Banko de Albanio",
+   "Kortumo Alta de Respubliko Albanio",
+   "Parlamento de Albanio"
+  ],
+  "es": [
+   "Banco de Albania",
+   "Parlamento de Albania",
+   "Tribunal Supremo de Albania"
+  ],
+  "et": [
+   "Albaania Parlament"
+  ],
+  "eu": [
+   "Albaniako Auzitegi Gorena",
+   "Albaniako Auzitegi Konstituzionala",
+   "Albaniako Parlamentua"
+  ],
+  "fa": [
+   "بانک آلبانی"
+  ],
+  "fi": [
+   "Albanian pankki",
+   "Albanian parlamentti"
+  ],
+  "fr": [
+   "Assemblée d'Albanie",
+   "Banque d'Albanie",
+   "Cour constitutionnelle d'Albanie"
+  ],
+  "ga": [
+   "Banc na hAlbáine",
+   "Cúirt Uachtarach na hAlbáine",
+   "Parlaimint na hAlbáine"
+  ],
+  "gl": [
+   "Asemblea de Albania",
+   "Tribunal Supremo de Albania"
+  ],
+  "he": [
+   "בנק אלבניה",
+   "האספה הלאומית"
+  ],
+  "hr": [
+   "Albanski parlament"
+  ],
+  "hu": [
+   "Banka e Shqipërisë",
+   "albán nemzetgyűlés"
+  ],
+  "hy": [
+   "Ալբանիայի բանկ",
+   "Ալբանիայի խորհրդարան"
+  ],
+  "id": [
+   "Bank Albania",
+   "Parlemen Albania"
+  ],
+  "it": [
+   "Assemblea della Repubblica di Albania",
+   "Banca nazionale dell'Albania",
+   "Corte costituzionale della Repubblica d'Albania",
+   "Corte suprema della Repubblica d'Albania"
+  ],
+  "ja": [
+   "アルバニア議会"
+  ],
+  "ka": [
+   "ალბანეთის ბანკი"
+  ],
+  "kk": [
+   "Албания парламенті"
+  ],
+  "ko": [
+   "알바니아 은행",
+   "알바니아 의회"
+  ],
+  "lb": [
+   "Bank vun Albanien"
+  ],
+  "lv": [
+   "Albānijas parlaments"
+  ],
+  "mk": [
+   "Банка на Албанија",
+   "Парламент на Албанија"
+  ],
+  "nb": [
+   "Albanias bank",
+   "Albanias parlament"
+  ],
+  "nl": [
+   "Bank van Albanië",
+   "Grondwettelijk Hof van Albanië",
+   "Volksvergadering van Albanië"
+  ],
+  "pl": [
+   "Bank Albanii",
+   "Sąd Konstytucyjny",
+   "Sąd Najwyższy (Albania)",
+   "Zgromadzenie Albanii"
+  ],
+  "pt": [
+   "Banco da Albânia",
+   "Parlamento da Albânia",
+   "Suprema Corte da Albânia"
+  ],
+  "ro": [
+   "Banca Albaniei",
+   "Parlamentul Albaniei"
+  ],
+  "ru": [
+   "Банк Албании",
+   "Конституционный суд Албании",
+   "Народное собрание Албании"
+  ],
+  "sk": [
+   "Albánska banka"
+  ],
+  "sl": [
+   "Banka Albanije",
+   "Parlament Albanije",
+   "Ustavno sodišče Albanije",
+   "Vrhovno sodišče Albanije"
+  ],
+  "sq": [
+   "Banka e Shqipërisë",
+   "Gjykata Kushtetuese - Shqipëria",
+   "Gjykata e Lartë e Shqipërisë",
+   "Kuvendi i Shqipërisë"
+  ],
+  "sr": [
+   "Банка Албаније",
+   "Парламент Албаније",
+   "Уставни суд Албаније"
+  ],
+  "sv": [
+   "Albaniens bank",
+   "Albaniens parlament"
+  ],
+  "tl": [
+   "Parlamento ng Albanya"
+  ],
+  "tr": [
+   "Arnavutluk Anayasa Mahkemesi",
+   "Arnavutluk Bankası",
+   "Arnavutluk Meclisi"
+  ],
+  "tt": [
+   "Албания банкы",
+   "Албания конституция мәхкәмәсе",
+   "Албания парламенты",
+   "Албания югары мәхкәмәсе"
+  ],
+  "uk": [
+   "Банк Албанії",
+   "Конституційний суд Албанії",
+   "Народні збори Албанії"
+  ],
+  "vi": [
+   "Quốc hội Albania"
+  ],
+  "zh": [
+   "阿尔巴尼亚议会",
+   "阿尔巴尼亚银行",
+   "阿爾巴尼亞憲法法院",
+   "阿爾巴尼亞銀行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Edi Rama"
+  ],
+  "ar": [
+   "إيدي راما",
+   "باجرام بيجاج"
+  ],
+  "az": [
+   "Bayram Beqay",
+   "Edi Rama"
+  ],
+  "be": [
+   "Байрам Бегай",
+   "Эдзі Рама"
+  ],
+  "bg": [
+   "Еди Рама"
+  ],
+  "bn": [
+   "ইদি রামা",
+   "বাজরাম বেগাজ"
+  ],
+  "bs": [
+   "Edi Rama"
+  ],
+  "ca": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "ckb": [
+   "بەجرام بێگاج"
+  ],
+  "cs": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "da": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "de": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "el": [
+   "Έντι Ράμα",
+   "Μπαϊράμ Μπεγκάι"
+  ],
+  "en": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "eo": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "es": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "et": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "eu": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "fa": [
+   "ادی راما",
+   "بایرام بگای"
+  ],
+  "fi": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "fr": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "ga": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "gl": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "he": [
+   "אדי רמה",
+   "בג'רם בגג'"
+  ],
+  "hi": [
+   "एदि रामा",
+   "बायराम बेगाय"
+  ],
+  "hr": [
+   "Edi Rama"
+  ],
+  "hu": [
+   "Edi Rama"
+  ],
+  "hy": [
+   "Էդի Ռամա"
+  ],
+  "id": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "it": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "ja": [
+   "エディ・ラマ",
+   "バイラム・ベガイ"
+  ],
+  "ka": [
+   "ბაირამ ბეგაი",
+   "ედი რამა"
+  ],
+  "kk": [
+   "Байрам Бегай"
+  ],
+  "ko": [
+   "바이람 베가이",
+   "에디 라마"
+  ],
+  "lb": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "lv": [
+   "Bajrams Begajs",
+   "Edi Rama"
+  ],
+  "mg": [
+   "Edi Rama"
+  ],
+  "mk": [
+   "Еди Рама"
+  ],
+  "ml": [
+   "ബജ്‌റാം ബെഗാജ്"
+  ],
+  "mn": [
+   "Edi Rama"
+  ],
+  "mr": [
+   "एदी रामा"
+  ],
+  "ms": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "nb": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "nl": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "pa": [
+   "ਏਦਿ ਰਾਮਾ"
+  ],
+  "pl": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "pt": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "ro": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "ru": [
+   "Байрам Бегай",
+   "Эди Рама"
+  ],
+  "sk": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "sl": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "sq": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "sr": [
+   "Edi Rama",
+   "Бајрам Бегај"
+  ],
+  "sv": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "ta": [
+   "எடி ரமா"
+  ],
+  "tg": [
+   "Байрам Бегоӣ",
+   "Эди Рама"
+  ],
+  "th": [
+   "บัยรัม เบกัย",
+   "เอดี รามา"
+  ],
+  "tl": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "tr": [
+   "Bajram Begaj",
+   "Edi Rama"
+  ],
+  "tt": [
+   "Байрам Бегай",
+   "Эди Рама"
+  ],
+  "uk": [
+   "Байрам Беґай",
+   "Еді Рама"
+  ],
+  "ur": [
+   "ادی راما",
+   "بیرام بیگج"
+  ],
+  "vi": [
+   "Edi Rama"
+  ],
+  "yo": [
+   "Edi Rama"
+  ],
+  "zh": [
+   "埃迪·拉马",
+   "巴伊拉姆·贝加伊"
+  ]
+ }
+}

@@ -1,0 +1,1403 @@
+{
+ "code": "FO",
+ "fiche": "Q4628",
+ "nom": {
+  "af": [
+   "Faroëreilande"
+  ],
+  "am": [
+   "ፋሮ ደሴቶች"
+  ],
+  "ar": [
+   "جزر فارو"
+  ],
+  "az": [
+   "Farer adaları"
+  ],
+  "be": [
+   "Фарэрскія астравы"
+  ],
+  "bg": [
+   "Фарьорски острови"
+  ],
+  "bn": [
+   "ফ্যারো দ্বীপপুঞ্জ"
+  ],
+  "bs": [
+   "Farska ostrva"
+  ],
+  "ca": [
+   "illes Fèroe"
+  ],
+  "ckb": [
+   "دوورگەکانی فارۆ"
+  ],
+  "cs": [
+   "Faerské ostrovy"
+  ],
+  "cy": [
+   "Ynysoedd Ffaro"
+  ],
+  "da": [
+   "Færøerne"
+  ],
+  "de": [
+   "Färöer"
+  ],
+  "dv": [
+   "ފަރޮއޭ ޖަޒީރާ"
+  ],
+  "dz": [
+   "ཕཱ་རོ་གླིང་ཕྲན།"
+  ],
+  "el": [
+   "Νήσοι Φερόες"
+  ],
+  "en": [
+   "Faroe Islands"
+  ],
+  "eo": [
+   "Ferooj"
+  ],
+  "es": [
+   "Islas Feroe"
+  ],
+  "et": [
+   "Fääri saared"
+  ],
+  "eu": [
+   "Faroeak"
+  ],
+  "fa": [
+   "جزایر فارو"
+  ],
+  "fi": [
+   "Färsaaret"
+  ],
+  "fo": [
+   "Føroyar"
+  ],
+  "fr": [
+   "îles Féroé"
+  ],
+  "ga": [
+   "Oileáin Fharó"
+  ],
+  "gl": [
+   "Illas Feroe"
+  ],
+  "gn": [
+   "Ypa'ũnguéra Feroe"
+  ],
+  "gu": [
+   "ફરો દ્વિપ"
+  ],
+  "he": [
+   "איי פארו"
+  ],
+  "hi": [
+   "फ़रो द्वीपसमूह"
+  ],
+  "hr": [
+   "Farski otoci"
+  ],
+  "ht": [
+   "Zile Fewowe"
+  ],
+  "hu": [
+   "Feröer"
+  ],
+  "hy": [
+   "Ֆարերյան կղզիներ"
+  ],
+  "id": [
+   "Kepulauan Faroe"
+  ],
+  "is": [
+   "Færeyjar"
+  ],
+  "it": [
+   "Fær Øer"
+  ],
+  "ja": [
+   "フェロー諸島"
+  ],
+  "ka": [
+   "ფარერის კუნძულები"
+  ],
+  "kk": [
+   "Фарер аралдары"
+  ],
+  "kl": [
+   "Savalimmiut"
+  ],
+  "kn": [
+   "ಫ್ಯಾರೋ ದ್ವೀಪಗಳು"
+  ],
+  "ko": [
+   "페로 제도"
+  ],
+  "ku": [
+   "Giravên Feroe"
+  ],
+  "ky": [
+   "Фарер аралдары"
+  ],
+  "lb": [
+   "Färöer"
+  ],
+  "lt": [
+   "Farerai"
+  ],
+  "lv": [
+   "Fēru Salas"
+  ],
+  "mi": [
+   "Moutere Faroe"
+  ],
+  "mk": [
+   "Фарски Острови"
+  ],
+  "ml": [
+   "ഫറോ ദ്വീപുകൾ"
+  ],
+  "mn": [
+   "Фарерын арлууд"
+  ],
+  "mr": [
+   "फेरो द्वीपसमूह"
+  ],
+  "ms": [
+   "Kepulauan Faroe"
+  ],
+  "mt": [
+   "Gżejjer Faeroe"
+  ],
+  "nb": [
+   "Færøyene"
+  ],
+  "ne": [
+   "फरोइ टापु"
+  ],
+  "nl": [
+   "Faeröer"
+  ],
+  "pa": [
+   "ਫ਼ਰੋ ਦੀਪ ਸਮੂਹ"
+  ],
+  "pl": [
+   "Wyspy Owcze"
+  ],
+  "ps": [
+   "فارو ټاپوګان"
+  ],
+  "pt": [
+   "Ilhas Feroe"
+  ],
+  "qu": [
+   "Pharuy"
+  ],
+  "ro": [
+   "Insulele Feroe"
+  ],
+  "ru": [
+   "Фарерские острова"
+  ],
+  "rw": [
+   "Ibirwa bya Farowe"
+  ],
+  "sd": [
+   "فارو ٻيٽ"
+  ],
+  "si": [
+   "ෆාරෝ දිවයින්"
+  ],
+  "sk": [
+   "Faerské ostrovy"
+  ],
+  "sl": [
+   "Ferski otoki"
+  ],
+  "so": [
+   "Jasiiradaha Feroe"
+  ],
+  "sq": [
+   "Ishujt Faroe"
+  ],
+  "sr": [
+   "Фарска Острва"
+  ],
+  "sv": [
+   "Färöarna"
+  ],
+  "sw": [
+   "Visiwa vya Faroe"
+  ],
+  "ta": [
+   "பரோயே தீவுகள்"
+  ],
+  "te": [
+   "ఫారో దీవులు"
+  ],
+  "tg": [
+   "Ҷазираҳои Фаро"
+  ],
+  "th": [
+   "หมู่เกาะแฟโร"
+  ],
+  "tl": [
+   "Kapuluang Peroe"
+  ],
+  "tr": [
+   "Faroe Adaları"
+  ],
+  "tt": [
+   "Фарер утраулары"
+  ],
+  "uk": [
+   "Фарерські острови"
+  ],
+  "ur": [
+   "جزائرفارو"
+  ],
+  "uz": [
+   "Farer orollari"
+  ],
+  "vi": [
+   "Quần đảo Faroe"
+  ],
+  "xh": [
+   "Iziqithi zaseFaroe"
+  ],
+  "yo": [
+   "Àwọn Erékùṣù Fàróè"
+  ],
+  "zh": [
+   "法罗群岛",
+   "法羅群島"
+  ],
+  "zu": [
+   "i-Faroe Islands"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Faeröereilande",
+   "Färoër",
+   "Färoër-eilande"
+  ],
+  "ar": [
+   "جزر الفارو"
+  ],
+  "be": [
+   "Фарэры"
+  ],
+  "bg": [
+   "Фарьорските острови"
+  ],
+  "bs": [
+   "Farski otoci",
+   "Ostrva Faro"
+  ],
+  "ca": [
+   "Faeroes",
+   "Fer-Oer",
+   "Fèroe",
+   "Illes Faroe",
+   "Illes Fer-Oer",
+   "Illes Feroe"
+  ],
+  "cy": [
+   "Faeroes",
+   "Ynysoedd Faroe",
+   "Ynysoedd Ffaroe",
+   "Ynysoedd Ffarö",
+   "Ynysoedd Ffaröe",
+   "Ynysoedd y Ffaroe"
+  ],
+  "da": [
+   "Færø"
+  ],
+  "de": [
+   "Faeröerne",
+   "Faroer",
+   "Färöer-Inseln",
+   "Färöerinseln",
+   "Färöische Inseln",
+   "Föroyar",
+   "Schafsinseln",
+   "Suðuroyar sýsla",
+   "die Färöer"
+  ],
+  "el": [
+   "Νήσοι Φερόε",
+   "Νησιά Φαρόε",
+   "Νησιά Φερόε",
+   "Νησιά Φερόες",
+   "Φαιρόες",
+   "Φαρόε",
+   "Φερόε",
+   "Φερόε Νήσοι",
+   "Φερόες",
+   "Φερόες Νήσοι"
+  ],
+  "en": [
+   "Atlantic/Faroe",
+   "Faer Oer",
+   "Faeroe Is",
+   "Faeroe Islands",
+   "Faeroe Isles",
+   "Faeroer",
+   "Faeroerne",
+   "Faeroes",
+   "Faeroyene",
+   "Far Oer",
+   "Fareo islands",
+   "Faroe Island",
+   "Faroe Isles",
+   "Faroer",
+   "Faroes",
+   "Faroese Islands",
+   "Farre",
+   "Farre I.",
+   "Farre Is.",
+   "Farre Isl.",
+   "Farre Islands",
+   "Faröe Islands",
+   "Fær Øer",
+   "Færeyjar",
+   "Færoes",
+   "Færøer",
+   "Færøyene",
+   "Sheep Islands",
+   "fo",
+   "the Faeroe Islands",
+   "the Faroe Islands",
+   "🇫🇴"
+  ],
+  "eo": [
+   "Feroa Insularo",
+   "Feroaj insuloj",
+   "Feroio"
+  ],
+  "es": [
+   "Faeroerne",
+   "Feroé",
+   "Isla feroe",
+   "Islas Faroe",
+   "Islas Feroes",
+   "Islas Feroé"
+  ],
+  "et": [
+   "Fäärid"
+  ],
+  "eu": [
+   "Faroe uharteak"
+  ],
+  "fa": [
+   "جزاير فارو",
+   "جزاير فاروئه",
+   "جزایر فاروئه",
+   "فارو",
+   "فاروئه",
+   "فاروئی"
+  ],
+  "fi": [
+   "Fär-saaret",
+   "Fäärsaaret"
+  ],
+  "fo": [
+   "Føroya",
+   "Føroyum"
+  ],
+  "fr": [
+   "Féroé",
+   "Iles Feroe",
+   "Iles Féroé"
+  ],
+  "ga": [
+   "Na Scigirí"
+  ],
+  "gl": [
+   "Illas Faroe",
+   "Illas Faroé"
+  ],
+  "he": [
+   "איי פרו",
+   "תקשורת באיי פארו"
+  ],
+  "hi": [
+   "फरो आइलैंड्स",
+   "फरो द्वीपसमूह",
+   "फ़रो द्वीप",
+   "फ़रो द्वीपों",
+   "फैरो द्वीपसमूह"
+  ],
+  "hr": [
+   "Farsko otočje",
+   "Ferojski otoci",
+   "Ferski otoci",
+   "Ovčji Otoci"
+  ],
+  "hu": [
+   "Feröer szigetek",
+   "Feröer-szigetek"
+  ],
+  "it": [
+   "Faer Oer",
+   "Faer Øer",
+   "Faeroer",
+   "Far Oer",
+   "Far Øer",
+   "Faroer",
+   "Isole Faer Oer",
+   "Isole Faeroer",
+   "Isole Faeröer",
+   "Isole Far Oer",
+   "Isole Far Öer",
+   "Isole Faroe",
+   "Isole Faroer",
+   "Isole Foroyar",
+   "Isole Fær Øer",
+   "isole Föroyar",
+   "isole Føroyar"
+  ],
+  "ja": [
+   "ファロー諸島",
+   "フェロー諸島の歴史",
+   "フェール諸島",
+   "フェーロー諸島",
+   "フォーリヤル"
+  ],
+  "ka": [
+   "ფარერები"
+  ],
+  "kk": [
+   "Фөрөярдар",
+   "Фөрөярлер"
+  ],
+  "ko": [
+   "파로 군도",
+   "파로 제도",
+   "페로스 제도",
+   "페로제도"
+  ],
+  "ku": [
+   "Giravên Faroe"
+  ],
+  "lt": [
+   "Farerų Salos"
+  ],
+  "lv": [
+   "Farēru Salas",
+   "Fēras",
+   "Fēru salas"
+  ],
+  "mi": [
+   "Motu Faroe"
+  ],
+  "mr": [
+   "फॅरो द्वीपसमूह",
+   "फेरो द्विपे",
+   "फेरो द्वीपसमुह",
+   "फेरो द्वीपे"
+  ],
+  "mt": [
+   "Gżejjer Faroe",
+   "Il-Gżejjer Faeroe"
+  ],
+  "nb": [
+   "Færøyane",
+   "Færøying"
+  ],
+  "nl": [
+   "Faeroer",
+   "Faeroer Eilanden",
+   "Faeroer-eilanden",
+   "Faeroereilanden",
+   "Faeroerne",
+   "Faeroër",
+   "Faeroër-eilanden",
+   "Faeröer eilanden",
+   "Faeröer-eilanden",
+   "Faeröereilanden",
+   "Faerøer",
+   "Faerøer Eilanden",
+   "Faerøer-eilanden",
+   "Faerøereilanden",
+   "Faerøerne",
+   "Far Oer",
+   "Fareur",
+   "Faroer",
+   "Faroer Eilanden",
+   "Faröer",
+   "Færöer",
+   "Færøer"
+  ],
+  "pt": [
+   "Faeroe",
+   "Faeroes",
+   "Faroes",
+   "Faroé",
+   "Feroé",
+   "Féroe",
+   "Féroes",
+   "Ilhas Faeroe",
+   "Ilhas Faeroé",
+   "Ilhas Faroe",
+   "Ilhas Faroes",
+   "Ilhas Faroé",
+   "Ilhas Faroés",
+   "Ilhas Feroé",
+   "Ilhas Feroés",
+   "Ilhas Féroe",
+   "Ilhas Féroes",
+   "fo",
+   "🇫🇴"
+  ],
+  "qu": [
+   "Pharuy Wat'akuna",
+   "Pharuykuna"
+  ],
+  "ro": [
+   "Insulele Faroe"
+  ],
+  "ru": [
+   "Фарерские о-ва",
+   "Фареры",
+   "Фарёрские острова",
+   "Фарёры"
+  ],
+  "sl": [
+   "Farski otoki",
+   "Ferersko otočje",
+   "Fersko otočje"
+  ],
+  "sq": [
+   "Faroe Islands, Danimarke"
+  ],
+  "sr": [
+   "Овчија острва",
+   "Ферјарска Острва"
+  ],
+  "ta": [
+   "ஃபாரோ தீவுகள்",
+   "பாரோ தீவுகள்"
+  ],
+  "tg": [
+   "Ҷазираҳои Фарер"
+  ],
+  "th": [
+   "หมู่เกาะฟาโร"
+  ],
+  "tl": [
+   "Faeroe",
+   "Faeroe Islands",
+   "Faroe Island",
+   "Faroese",
+   "Færeyjar",
+   "Færøyane",
+   "Færøyene",
+   "Island of Faroe",
+   "Islands of Faroe",
+   "Islas Feroe",
+   "Kapuluan ng Faroe",
+   "Kapuluan ng Paroe",
+   "Kapuluan ng Parowe",
+   "Kapuluan ng Peroe",
+   "Kapuluang Faroe",
+   "Kapuluang Paroe",
+   "Kapuluang Parowe",
+   "Las Islas Feroe",
+   "Mga Pulo ng Faroe",
+   "Mga Pulo ng Paroe",
+   "Mga Pulo ng Parowe",
+   "Mga Pulo ng Peroe",
+   "Na Scigirí",
+   "Paroe",
+   "Paroena",
+   "Paroeno",
+   "Paroes",
+   "Paroesa",
+   "Paroesang Kapuluan",
+   "Paroesang mga Pulo",
+   "Paroese",
+   "Paroeso",
+   "Parowe",
+   "Parowena",
+   "Paroweno",
+   "Parowes",
+   "Parowesa",
+   "Parowese",
+   "Paroweso",
+   "Peroe",
+   "Peroes",
+   "Peroesa",
+   "Peroese",
+   "Peroeso",
+   "Perowe",
+   "Perowes",
+   "Perowesa",
+   "Peroweso",
+   "Poroyar",
+   "Pulo ng Faroe",
+   "Pulo ng Paroe",
+   "Pulo ng Parowe",
+   "Pulo ng Peroe"
+  ],
+  "uk": [
+   "Фарери"
+  ],
+  "ur": [
+   "The Faroe Islands"
+  ],
+  "yo": [
+   "The Faroe Islands",
+   "Àwọn Erékùsù Fàróè"
+  ],
+  "zh": [
+   "法羅群島"
+  ]
+ },
+ "habitant": {
+  "cy": [
+   "Ynysoedd Ffaro"
+  ],
+  "en": [
+   "Faroe Islander",
+   "Faroese"
+  ],
+  "fo": [
+   "føroyingur"
+  ],
+  "fr": [
+   "féroïen"
+  ],
+  "ga": [
+   "Faróch"
+  ],
+  "hu": [
+   "feröeri"
+  ],
+  "is": [
+   "Færeyingur"
+  ],
+  "it": [
+   "faroese",
+   "faroesi"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Tórshavn"
+  ],
+  "ar": [
+   "توشهافن"
+  ],
+  "az": [
+   "Torshavn"
+  ],
+  "be": [
+   "Торсхаўн"
+  ],
+  "bg": [
+   "Торсхавн"
+  ],
+  "bs": [
+   "Tórshavn"
+  ],
+  "ca": [
+   "Tórshavn"
+  ],
+  "ckb": [
+   "تۆرشاون"
+  ],
+  "cs": [
+   "Tórshavn"
+  ],
+  "cy": [
+   "Tórshavn"
+  ],
+  "da": [
+   "Thorshavn"
+  ],
+  "de": [
+   "Tórshavn"
+  ],
+  "el": [
+   "Τόρσχαβν"
+  ],
+  "en": [
+   "Tórshavn"
+  ],
+  "eo": [
+   "Tórshavn"
+  ],
+  "es": [
+   "Tórshavn"
+  ],
+  "et": [
+   "Tórshavn"
+  ],
+  "eu": [
+   "Tórshavn"
+  ],
+  "fa": [
+   "توشهاون"
+  ],
+  "fi": [
+   "Tórshavn"
+  ],
+  "fo": [
+   "Tórshavn"
+  ],
+  "fr": [
+   "Tórshavn"
+  ],
+  "ga": [
+   "Tórshavn"
+  ],
+  "gl": [
+   "Tórshavn"
+  ],
+  "he": [
+   "טורסהאבן"
+  ],
+  "hi": [
+   "तोउशहाउन"
+  ],
+  "hr": [
+   "Tórshavn"
+  ],
+  "hu": [
+   "Tórshavn"
+  ],
+  "hy": [
+   "Տորսհավն"
+  ],
+  "id": [
+   "Tórshavn"
+  ],
+  "is": [
+   "Þórshöfn"
+  ],
+  "it": [
+   "Tórshavn"
+  ],
+  "ja": [
+   "トースハウン"
+  ],
+  "ka": [
+   "ტორსჰავნი"
+  ],
+  "kk": [
+   "Торшгавн"
+  ],
+  "kl": [
+   "Tórshavn"
+  ],
+  "ko": [
+   "토르스하운"
+  ],
+  "lt": [
+   "Torshaunas"
+  ],
+  "lv": [
+   "Touršhavna"
+  ],
+  "mg": [
+   "Tórshavn"
+  ],
+  "mi": [
+   "Tórshavn"
+  ],
+  "mk": [
+   "Торсхавн"
+  ],
+  "mn": [
+   "Торсхавн"
+  ],
+  "mt": [
+   "Tórshavn"
+  ],
+  "nb": [
+   "Tórshavn"
+  ],
+  "nl": [
+   "Tórshavn"
+  ],
+  "pa": [
+   "ਥੋਸ਼ਾਊਨ"
+  ],
+  "pl": [
+   "Thorshavn"
+  ],
+  "pt": [
+   "Tórshavn"
+  ],
+  "ro": [
+   "Tórshavn"
+  ],
+  "ru": [
+   "Торсхавн"
+  ],
+  "sk": [
+   "Tórshavn"
+  ],
+  "sl": [
+   "Tórshavn"
+  ],
+  "sq": [
+   "Tórshavn"
+  ],
+  "sr": [
+   "Торсхавн"
+  ],
+  "sv": [
+   "Tórshavn"
+  ],
+  "ta": [
+   "டோர்சான்"
+  ],
+  "th": [
+   "ทอร์เชาน์"
+  ],
+  "tr": [
+   "Tórshavn"
+  ],
+  "tt": [
+   "Торсһавн"
+  ],
+  "uk": [
+   "Торсгавн"
+  ],
+  "ur": [
+   "تورشھاون"
+  ],
+  "vi": [
+   "Tórshavn"
+  ],
+  "xh": [
+   "Torshavn"
+  ],
+  "yo": [
+   "Tórshavn"
+  ],
+  "zh": [
+   "托尔斯港",
+   "托爾斯港"
+  ],
+  "zu": [
+   "i-Tórshavn"
+  ]
+ },
+ "region": {},
+ "ville": {
+  "af": [
+   "Tórshavn"
+  ],
+  "ar": [
+   "توشهافن"
+  ],
+  "az": [
+   "Torshavn"
+  ],
+  "be": [
+   "Торсхаўн"
+  ],
+  "bg": [
+   "Торсхавн"
+  ],
+  "bs": [
+   "Tórshavn"
+  ],
+  "ca": [
+   "Tórshavn"
+  ],
+  "ckb": [
+   "تۆرشاون"
+  ],
+  "cs": [
+   "Tórshavn"
+  ],
+  "cy": [
+   "Tórshavn"
+  ],
+  "da": [
+   "Thorshavn"
+  ],
+  "de": [
+   "Tórshavn"
+  ],
+  "el": [
+   "Τόρσχαβν"
+  ],
+  "en": [
+   "Tórshavn"
+  ],
+  "eo": [
+   "Tórshavn"
+  ],
+  "es": [
+   "Tórshavn"
+  ],
+  "et": [
+   "Tórshavn"
+  ],
+  "eu": [
+   "Tórshavn"
+  ],
+  "fa": [
+   "توشهاون"
+  ],
+  "fi": [
+   "Tórshavn"
+  ],
+  "fo": [
+   "Tórshavn"
+  ],
+  "fr": [
+   "Tórshavn"
+  ],
+  "ga": [
+   "Tórshavn"
+  ],
+  "gl": [
+   "Tórshavn"
+  ],
+  "he": [
+   "טורסהאבן"
+  ],
+  "hi": [
+   "तोउशहाउन"
+  ],
+  "hr": [
+   "Tórshavn"
+  ],
+  "hu": [
+   "Tórshavn"
+  ],
+  "hy": [
+   "Տորսհավն"
+  ],
+  "id": [
+   "Tórshavn"
+  ],
+  "is": [
+   "Þórshöfn"
+  ],
+  "it": [
+   "Tórshavn"
+  ],
+  "ja": [
+   "トースハウン"
+  ],
+  "ka": [
+   "ტორსჰავნი"
+  ],
+  "kk": [
+   "Торшгавн"
+  ],
+  "kl": [
+   "Tórshavn"
+  ],
+  "ko": [
+   "토르스하운"
+  ],
+  "lt": [
+   "Torshaunas"
+  ],
+  "lv": [
+   "Touršhavna"
+  ],
+  "mg": [
+   "Tórshavn"
+  ],
+  "mi": [
+   "Tórshavn"
+  ],
+  "mk": [
+   "Торсхавн"
+  ],
+  "mn": [
+   "Торсхавн"
+  ],
+  "mt": [
+   "Tórshavn"
+  ],
+  "nb": [
+   "Tórshavn"
+  ],
+  "nl": [
+   "Tórshavn"
+  ],
+  "pa": [
+   "ਥੋਸ਼ਾਊਨ"
+  ],
+  "pl": [
+   "Thorshavn"
+  ],
+  "pt": [
+   "Tórshavn"
+  ],
+  "ro": [
+   "Tórshavn"
+  ],
+  "ru": [
+   "Торсхавн"
+  ],
+  "sk": [
+   "Tórshavn"
+  ],
+  "sl": [
+   "Tórshavn"
+  ],
+  "sq": [
+   "Tórshavn"
+  ],
+  "sr": [
+   "Торсхавн"
+  ],
+  "sv": [
+   "Tórshavn"
+  ],
+  "ta": [
+   "டோர்சான்"
+  ],
+  "th": [
+   "ทอร์เชาน์"
+  ],
+  "tr": [
+   "Tórshavn"
+  ],
+  "tt": [
+   "Торсһавн"
+  ],
+  "uk": [
+   "Торсгавн"
+  ],
+  "ur": [
+   "تورشھاون"
+  ],
+  "vi": [
+   "Tórshavn"
+  ],
+  "xh": [
+   "Torshavn"
+  ],
+  "yo": [
+   "Tórshavn"
+  ],
+  "zh": [
+   "托尔斯港",
+   "托爾斯港"
+  ],
+  "zu": [
+   "i-Tórshavn"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان جزر فارو"
+  ],
+  "be": [
+   "Лёгтынг"
+  ],
+  "ca": [
+   "Løgting"
+  ],
+  "cs": [
+   "Løgting"
+  ],
+  "cy": [
+   "Løgting"
+  ],
+  "da": [
+   "Lagtinget"
+  ],
+  "de": [
+   "Løgting"
+  ],
+  "el": [
+   "Løgting"
+  ],
+  "en": [
+   "Løgting"
+  ],
+  "eo": [
+   "Parlamento de Feroio"
+  ],
+  "es": [
+   "Løgting"
+  ],
+  "eu": [
+   "Løgting"
+  ],
+  "fi": [
+   "Färsaarten parlamentti"
+  ],
+  "fo": [
+   "Løgting"
+  ],
+  "fr": [
+   "Løgting"
+  ],
+  "gl": [
+   "Løgting"
+  ],
+  "he": [
+   "לאקטינק"
+  ],
+  "hr": [
+   "Løgting"
+  ],
+  "hu": [
+   "Løgting"
+  ],
+  "id": [
+   "Løgting"
+  ],
+  "is": [
+   "Færeyska lögþingið"
+  ],
+  "it": [
+   "Løgting"
+  ],
+  "ja": [
+   "レクティング"
+  ],
+  "ko": [
+   "뢱팅"
+  ],
+  "nb": [
+   "Lagtinget"
+  ],
+  "nl": [
+   "Løgting"
+  ],
+  "pl": [
+   "Løgting"
+  ],
+  "pt": [
+   "Løgtingið"
+  ],
+  "ru": [
+   "Лёгтинг"
+  ],
+  "sl": [
+   "Løgting"
+  ],
+  "sv": [
+   "Färöarnas lagting"
+  ],
+  "th": [
+   "รัฐสภาหมู่เกาะแฟโร"
+  ],
+  "zh": [
+   "法罗群岛议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Frederik X van Denemarke"
+  ],
+  "ar": [
+   "فريدريك العاشر"
+  ],
+  "az": [
+   "X Frederik"
+  ],
+  "be": [
+   "Фрэдэрык X"
+  ],
+  "bg": [
+   "Фредерик X"
+  ],
+  "bn": [
+   "দশম ফ্রেডেরিক"
+  ],
+  "bs": [
+   "Frederik, krunski princ od Danske"
+  ],
+  "ca": [
+   "Frederic X de Dinamarca"
+  ],
+  "cs": [
+   "Frederik X. Dánský"
+  ],
+  "cy": [
+   "Frederik X, brenin Denmarc"
+  ],
+  "da": [
+   "Beinir Johannesen",
+   "Frederik 10."
+  ],
+  "de": [
+   "Beinir Johannesen",
+   "Frederik X. von Dänemark"
+  ],
+  "el": [
+   "Μπέινιρ Γιοχάνεσεν",
+   "Φρειδερίκος της Δανίας"
+  ],
+  "en": [
+   "Beinir Johannesen",
+   "Frederik X of Denmark"
+  ],
+  "eo": [
+   "Frederiko la 10-a"
+  ],
+  "es": [
+   "Beinir Johannesen",
+   "Federico X de Dinamarca"
+  ],
+  "et": [
+   "Frederik X"
+  ],
+  "eu": [
+   "Frederik X.a Danimarkakoa"
+  ],
+  "fa": [
+   "فردریک دهم"
+  ],
+  "fi": [
+   "Frederik X"
+  ],
+  "fo": [
+   "Beinir Johannesen",
+   "Fríðrikur X"
+  ],
+  "fr": [
+   "Beinir Johannesen",
+   "Frédéric X de Danemark"
+  ],
+  "ga": [
+   "Frederik X na Danmhairge"
+  ],
+  "gl": [
+   "Frederico X de Dinamarca"
+  ],
+  "he": [
+   "בייניר יוהנסן",
+   "פרדריק העשירי, מלך דנמרק"
+  ],
+  "hi": [
+   "फ़्रेडेरिक दशम"
+  ],
+  "hu": [
+   "X. Frigyes dán király"
+  ],
+  "hy": [
+   "Դանիայի կրոնպրինց Ֆրեդերիկ"
+  ],
+  "id": [
+   "Frederik X dari Denmark"
+  ],
+  "is": [
+   "Beinir Johannesen",
+   "Friðrik X"
+  ],
+  "it": [
+   "Beinir Johannesen",
+   "Federico X di Danimarca"
+  ],
+  "ja": [
+   "フレデリック10世"
+  ],
+  "ka": [
+   "ფრედერიკი"
+  ],
+  "ko": [
+   "프레데리크 10세"
+  ],
+  "lb": [
+   "Frederik X. vun Dänemark"
+  ],
+  "lt": [
+   "Frederikas X"
+  ],
+  "lv": [
+   "Frederiks X"
+  ],
+  "mg": [
+   "Frederik X"
+  ],
+  "mk": [
+   "Фредерик X"
+  ],
+  "mr": [
+   "डेन्मार्कचा दहावा फ्रेडरिक"
+  ],
+  "ms": [
+   "Frederik X"
+  ],
+  "mt": [
+   "Frederik X"
+  ],
+  "nb": [
+   "Beinir Johannesen",
+   "Frederik X"
+  ],
+  "nl": [
+   "Beinir Johannesen",
+   "Frederik X van Denemarken"
+  ],
+  "pl": [
+   "Beinir Johannesen",
+   "Fryderyk X"
+  ],
+  "pt": [
+   "Frederico X da Dinamarca"
+  ],
+  "ro": [
+   "Frederic al X-lea al Danemarcei"
+  ],
+  "ru": [
+   "Фредерик X"
+  ],
+  "si": [
+   "ෆ්‍රෙඩ්රික් කුමරු, ඩෙන්මාර්කයේ ඔටුන්න හිමි කුමරු"
+  ],
+  "sk": [
+   "Frederik X."
+  ],
+  "sl": [
+   "Friderik X."
+  ],
+  "sq": [
+   "Frederik X"
+  ],
+  "sr": [
+   "Фредерик од Данске"
+  ],
+  "sv": [
+   "Beinir Johannesen",
+   "Frederik X av Danmark"
+  ],
+  "ta": [
+   "பத்தாம் பிரெடெரிக்"
+  ],
+  "th": [
+   "สมเด็จพระราชาธิบดีเฟรเดอริกที่ 10 แห่งเดนมาร์ก"
+  ],
+  "tr": [
+   "X. Frederik"
+  ],
+  "tt": [
+   "Фредерик X"
+  ],
+  "uk": [
+   "Фредерік X"
+  ],
+  "ur": [
+   "فریڈرک، ولی عہد ڈنمارک"
+  ],
+  "vi": [
+   "Frederik X của Đan Mạch"
+  ],
+  "zh": [
+   "佛雷德里克十世",
+   "弗雷德里克十世"
+  ]
+ }
+}

@@ -1,0 +1,3905 @@
+{
+ "code": "IL",
+ "fiche": "Q801",
+ "nom": {
+  "af": [
+   "Israel"
+  ],
+  "am": [
+   "እስራኤል"
+  ],
+  "ar": [
+   "إسرائيل"
+  ],
+  "ay": [
+   "Israel"
+  ],
+  "az": [
+   "İsrail"
+  ],
+  "be": [
+   "Ізраіль"
+  ],
+  "bg": [
+   "Израел"
+  ],
+  "bn": [
+   "ইসরায়েল"
+  ],
+  "bo": [
+   "ཨི་སི་ར་ཨེལ།"
+  ],
+  "bs": [
+   "Izrael"
+  ],
+  "ca": [
+   "Israel"
+  ],
+  "ckb": [
+   "ئیسرائیل"
+  ],
+  "cs": [
+   "Izrael"
+  ],
+  "cy": [
+   "Israel"
+  ],
+  "da": [
+   "Israel"
+  ],
+  "de": [
+   "Israel"
+  ],
+  "dv": [
+   "އިސްރާއީލު"
+  ],
+  "dz": [
+   "ཨིཛ་རཱེལ་"
+  ],
+  "el": [
+   "Ισραήλ"
+  ],
+  "en": [
+   "Israel"
+  ],
+  "eo": [
+   "Israelo"
+  ],
+  "es": [
+   "Israel"
+  ],
+  "et": [
+   "Iisrael"
+  ],
+  "eu": [
+   "Israel"
+  ],
+  "fa": [
+   "اسرائیل"
+  ],
+  "fi": [
+   "Israel"
+  ],
+  "fj": [
+   "Isireli"
+  ],
+  "fo": [
+   "Ísrael"
+  ],
+  "fr": [
+   "Israël"
+  ],
+  "ga": [
+   "Iosrael"
+  ],
+  "gl": [
+   "Israel"
+  ],
+  "gn": [
+   "Israel"
+  ],
+  "gu": [
+   "ઈઝરાયલ"
+  ],
+  "ha": [
+   "Isra'ila"
+  ],
+  "he": [
+   "ישראל"
+  ],
+  "hi": [
+   "इज़राइल"
+  ],
+  "hr": [
+   "Izrael"
+  ],
+  "ht": [
+   "Izrayèl"
+  ],
+  "hu": [
+   "Izrael"
+  ],
+  "hy": [
+   "Իսրայել"
+  ],
+  "id": [
+   "Israel"
+  ],
+  "ig": [
+   "Israel"
+  ],
+  "is": [
+   "Ísrael"
+  ],
+  "it": [
+   "Israele"
+  ],
+  "ja": [
+   "イスラエル"
+  ],
+  "ka": [
+   "ისრაელი"
+  ],
+  "kk": [
+   "Израиль"
+  ],
+  "kl": [
+   "Israel"
+  ],
+  "km": [
+   "អ៊ីស្រាអែល"
+  ],
+  "kn": [
+   "ಇಸ್ರೇಲ್"
+  ],
+  "ko": [
+   "이스라엘"
+  ],
+  "ku": [
+   "Îsraîl"
+  ],
+  "ky": [
+   "Израиль"
+  ],
+  "lb": [
+   "Israel"
+  ],
+  "lo": [
+   "ປະເທດອິດສະຣາແອນ"
+  ],
+  "lt": [
+   "Izraelis"
+  ],
+  "lv": [
+   "Izraēla"
+  ],
+  "mg": [
+   "Israely"
+  ],
+  "mi": [
+   "Iharaira"
+  ],
+  "mk": [
+   "Израел"
+  ],
+  "ml": [
+   "ഇസ്രയേൽ"
+  ],
+  "mn": [
+   "Израил"
+  ],
+  "mr": [
+   "इस्रायल"
+  ],
+  "ms": [
+   "Israel"
+  ],
+  "mt": [
+   "Iżrael"
+  ],
+  "my": [
+   "အစ္စရေးနိုင်ငံ"
+  ],
+  "nb": [
+   "Israel"
+  ],
+  "ne": [
+   "इजरायल"
+  ],
+  "nl": [
+   "Israël"
+  ],
+  "om": [
+   "Isiraa'el"
+  ],
+  "pa": [
+   "ਇਜ਼ਰਾਈਲ"
+  ],
+  "pl": [
+   "Izrael"
+  ],
+  "ps": [
+   "اسراييل"
+  ],
+  "pt": [
+   "Israel"
+  ],
+  "qu": [
+   "Israyil"
+  ],
+  "ro": [
+   "Israel"
+  ],
+  "ru": [
+   "Израиль"
+  ],
+  "rw": [
+   "Isirayeli"
+  ],
+  "sd": [
+   "اسرائيل جي رياست"
+  ],
+  "si": [
+   "ඊශ්‍රායලය"
+  ],
+  "sk": [
+   "Izrael"
+  ],
+  "sl": [
+   "Izrael"
+  ],
+  "sm": [
+   "Isaraelu"
+  ],
+  "sn": [
+   "Israel"
+  ],
+  "so": [
+   "Israaiil"
+  ],
+  "sq": [
+   "Izraeli"
+  ],
+  "sr": [
+   "Израел"
+  ],
+  "sv": [
+   "Israel"
+  ],
+  "sw": [
+   "Israel"
+  ],
+  "ta": [
+   "இசுரேல்"
+  ],
+  "te": [
+   "ఇజ్రాయిల్"
+  ],
+  "tg": [
+   "Исроил"
+  ],
+  "th": [
+   "ประเทศอิสราเอล"
+  ],
+  "tk": [
+   "Ysraýyl"
+  ],
+  "tl": [
+   "Israel"
+  ],
+  "to": [
+   "ʻIsileli"
+  ],
+  "tr": [
+   "İsrail"
+  ],
+  "tt": [
+   "Исраил"
+  ],
+  "ug": [
+   "ئىسرائىلىيە"
+  ],
+  "uk": [
+   "Ізраїль"
+  ],
+  "ur": [
+   "اسرائیل"
+  ],
+  "uz": [
+   "Isroil"
+  ],
+  "vi": [
+   "Israel"
+  ],
+  "yo": [
+   "Ísráẹ́lì"
+  ],
+  "zh": [
+   "以色列"
+  ],
+  "zu": [
+   "Isreyili"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Staat Israel"
+  ],
+  "ar": [
+   "الدولة العبرية",
+   "الكيان الصهيوني",
+   "دولة إسرائيل"
+  ],
+  "ca": [
+   "Estat d'Israel"
+  ],
+  "ckb": [
+   "ئیسڕائیل"
+  ],
+  "cs": [
+   "Israel",
+   "Jisra'el",
+   "Stát Izrael",
+   "stát Izrael"
+  ],
+  "cy": [
+   "Gwladwriaeth Israel"
+  ],
+  "de": [
+   "Staat Israel"
+  ],
+  "en": [
+   "State of Israel",
+   "Yisrael",
+   "il"
+  ],
+  "eo": [
+   "Ŝtato Israelo"
+  ],
+  "es": [
+   "Estado de Israel"
+  ],
+  "et": [
+   "Iisraeli Riik"
+  ],
+  "fa": [
+   "رژیم صهیونیستی"
+  ],
+  "fi": [
+   "Israelin valtio"
+  ],
+  "fr": [
+   "Isr.",
+   "Israel",
+   "l’État d’Israël",
+   "État d'Israël",
+   "État hébreu"
+  ],
+  "gl": [
+   "Estado de Israel"
+  ],
+  "gu": [
+   "ઇઝરાઇલ"
+  ],
+  "he": [
+   "מדינת ישראל"
+  ],
+  "hi": [
+   "इजराइल",
+   "इज़्राइल",
+   "इसराइल",
+   "इस्राइल"
+  ],
+  "hu": [
+   "Izrael Állam"
+  ],
+  "id": [
+   "Negara Israel"
+  ],
+  "it": [
+   "Stato d'Israele"
+  ],
+  "ja": [
+   "イスラエル国"
+  ],
+  "km": [
+   "រដ្ឋអ៊ីស្រាអែល"
+  ],
+  "lo": [
+   "ລັດຢິວ",
+   "ລັດອິດສະຣາແອນ",
+   "ລັດໄຊອອນນິດ"
+  ],
+  "ms": [
+   "negara di Asia Barat yang diduduki Yahudi"
+  ],
+  "mt": [
+   "Stat ta’ Iżrael"
+  ],
+  "nb": [
+   "Staten Israel"
+  ],
+  "nl": [
+   "Israel",
+   "Staat Israël"
+  ],
+  "pl": [
+   "Państwo Izrael"
+  ],
+  "ps": [
+   "اسرائيل"
+  ],
+  "pt": [
+   "Estado Judeu",
+   "Estado de Israel",
+   "Terra Sagrada",
+   "Terra Santa",
+   "il",
+   "🇮🇱"
+  ],
+  "ro": [
+   "Statul Israel",
+   "Țara Sfântă"
+  ],
+  "ru": [
+   "Государство Израиль"
+  ],
+  "sk": [
+   "Izraelský štát"
+  ],
+  "sl": [
+   "Država Izrael",
+   "judovska država"
+  ],
+  "sr": [
+   "Јеврејска Држава",
+   "Држава Израел"
+  ],
+  "sv": [
+   "Staten Israel"
+  ],
+  "th": [
+   "รัฐยิว",
+   "รัฐอิสราเอล",
+   "รัฐไซออนนิสต์"
+  ],
+  "tr": [
+   "Siyonist devlet",
+   "İbrani devleti",
+   "İsrail Devleti"
+  ],
+  "tt": [
+   "Израил"
+  ],
+  "uk": [
+   "Держава Ізраїль"
+  ],
+  "ur": [
+   "ریاست اسرائیل",
+   "ریاستِ اسرائیل"
+  ],
+  "zh": [
+   "以国",
+   "以國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إسرائيليات",
+   "إسرائيليون",
+   "إسرائيليّ",
+   "إسرائيليّة"
+  ],
+  "bn": [
+   "ইসরায়েলি"
+  ],
+  "ca": [
+   "israeliana",
+   "israelians",
+   "israelià"
+  ],
+  "de": [
+   "Israeli",
+   "Israelin",
+   "Israelinnen",
+   "Israelis"
+  ],
+  "en": [
+   "Israeli",
+   "Israelis"
+  ],
+  "eo": [
+   "israelano"
+  ],
+  "es": [
+   "israelí"
+  ],
+  "fr": [
+   "Israélien",
+   "Israélienne"
+  ],
+  "ga": [
+   "Iosraelach"
+  ],
+  "he": [
+   "ישראלי",
+   "ישראלית"
+  ],
+  "hu": [
+   "izraeli"
+  ],
+  "it": [
+   "israeliana",
+   "israeliane",
+   "israeliani",
+   "israeliano"
+  ],
+  "ja": [
+   "イスラエル"
+  ],
+  "ka": [
+   "ისრაელები",
+   "ისრაელი"
+  ],
+  "nl": [
+   "Israëli",
+   "Israëliër"
+  ],
+  "pt": [
+   "israelense",
+   "israeliano",
+   "israelita"
+  ],
+  "ro": [
+   "israelian",
+   "israeliană",
+   "israelieni"
+  ],
+  "ru": [
+   "израильтяне",
+   "израильтянин",
+   "израильтянка"
+  ],
+  "sl": [
+   "Izraelec",
+   "Izraelka"
+  ],
+  "uk": [
+   "ізраїльтяни",
+   "ізраїльтянин",
+   "ізраїльтянка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Jerusalem"
+  ],
+  "am": [
+   "እየሩሳሌም"
+  ],
+  "ar": [
+   "القدس"
+  ],
+  "az": [
+   "Qüds"
+  ],
+  "be": [
+   "Іерусалім"
+  ],
+  "bg": [
+   "Йерусалим"
+  ],
+  "bn": [
+   "জেরুসালেম"
+  ],
+  "bo": [
+   "ཇེ་རུ་ས་ལེམ།"
+  ],
+  "bs": [
+   "Jerusalem"
+  ],
+  "ca": [
+   "Jerusalem"
+  ],
+  "ckb": [
+   "ئورشەلیم"
+  ],
+  "cs": [
+   "Jeruzalém"
+  ],
+  "cy": [
+   "Jerwsalem"
+  ],
+  "da": [
+   "Jerusalem"
+  ],
+  "de": [
+   "Jerusalem"
+  ],
+  "dv": [
+   "ޤުދުސް"
+  ],
+  "el": [
+   "Ιερουσαλήμ"
+  ],
+  "en": [
+   "Jerusalem"
+  ],
+  "eo": [
+   "Jerusalemo"
+  ],
+  "es": [
+   "Jerusalén"
+  ],
+  "et": [
+   "Jeruusalemm"
+  ],
+  "eu": [
+   "Jerusalem"
+  ],
+  "fa": [
+   "اورشلیم"
+  ],
+  "fi": [
+   "Jerusalem"
+  ],
+  "fj": [
+   "Jerusalemi"
+  ],
+  "fo": [
+   "Jerúsalem"
+  ],
+  "fr": [
+   "Jérusalem"
+  ],
+  "ga": [
+   "Iarúsailéim"
+  ],
+  "gl": [
+   "Xerusalén"
+  ],
+  "gn": [
+   "Herusalẽ"
+  ],
+  "gu": [
+   "જેરુસલેમ"
+  ],
+  "ha": [
+   "Kudus"
+  ],
+  "he": [
+   "ירושלים"
+  ],
+  "hi": [
+   "यरुशलम"
+  ],
+  "hr": [
+   "Jeruzalem"
+  ],
+  "ht": [
+   "Jerizalèm"
+  ],
+  "hu": [
+   "Jeruzsálem"
+  ],
+  "hy": [
+   "Երուսաղեմ"
+  ],
+  "id": [
+   "Yerusalem"
+  ],
+  "ig": [
+   "Jerusalem"
+  ],
+  "is": [
+   "Jerúsalem"
+  ],
+  "it": [
+   "Gerusalemme"
+  ],
+  "ja": [
+   "エルサレム"
+  ],
+  "ka": [
+   "იერუსალიმი"
+  ],
+  "kk": [
+   "Әл-Құдыс"
+  ],
+  "kl": [
+   "Jerusalem"
+  ],
+  "km": [
+   "ເຢ​ຣູ​ຊາ​ເລັມ"
+  ],
+  "kn": [
+   "ಜೆರುಸಲೆಂ"
+  ],
+  "ko": [
+   "예루살렘"
+  ],
+  "ku": [
+   "Quds"
+  ],
+  "ky": [
+   "Иерусалим"
+  ],
+  "lb": [
+   "Jerusalem"
+  ],
+  "lo": [
+   "ເຢ​ຣູ​ຊາ​ເລັມ"
+  ],
+  "lt": [
+   "Jeruzalė"
+  ],
+  "lv": [
+   "Jeruzaleme"
+  ],
+  "mg": [
+   "Jerusalem"
+  ],
+  "mi": [
+   "Hiruhārama"
+  ],
+  "mk": [
+   "Ерусалим"
+  ],
+  "ml": [
+   "ജെറുസലേം"
+  ],
+  "mn": [
+   "Иерусалим"
+  ],
+  "mr": [
+   "जेरुसलेम"
+  ],
+  "ms": [
+   "Baitulmaqdis"
+  ],
+  "mt": [
+   "Ġerusalemm"
+  ],
+  "my": [
+   "ဂျေရုဆလင်မြို့"
+  ],
+  "nb": [
+   "Jerusalem"
+  ],
+  "ne": [
+   "जेरुसेलम"
+  ],
+  "nl": [
+   "Jeruzalem"
+  ],
+  "pa": [
+   "ਜੇਰੂਸਲਮ"
+  ],
+  "pl": [
+   "Jerozolima"
+  ],
+  "ps": [
+   "بيت المقدس"
+  ],
+  "pt": [
+   "Jerusalém"
+  ],
+  "qu": [
+   "Yerushalayim"
+  ],
+  "rn": [
+   "Jerusalem"
+  ],
+  "ro": [
+   "Ierusalim"
+  ],
+  "ru": [
+   "Иерусалим"
+  ],
+  "rw": [
+   "Yerusalemu"
+  ],
+  "sd": [
+   "بيت المقدس"
+  ],
+  "si": [
+   "ජෙරුසලම"
+  ],
+  "sk": [
+   "Jeruzalem"
+  ],
+  "sl": [
+   "Jeruzalem"
+  ],
+  "sm": [
+   "Ierusalema"
+  ],
+  "sn": [
+   "Jerusalem"
+  ],
+  "so": [
+   "Qudus"
+  ],
+  "sq": [
+   "Jerusalemi"
+  ],
+  "sr": [
+   "Јерусалим"
+  ],
+  "sv": [
+   "Jerusalem"
+  ],
+  "sw": [
+   "Yerusalemu"
+  ],
+  "ta": [
+   "எருசலேம்"
+  ],
+  "te": [
+   "జెరూసలేం"
+  ],
+  "tg": [
+   "Уршалим"
+  ],
+  "th": [
+   "เยรูซาเลม"
+  ],
+  "tk": [
+   "Iýerusalim"
+  ],
+  "tl": [
+   "Herusalem"
+  ],
+  "to": [
+   "Sēlusalema"
+  ],
+  "tr": [
+   "Kudüs"
+  ],
+  "tt": [
+   "Котдус"
+  ],
+  "ug": [
+   "يېرۇسالېم"
+  ],
+  "uk": [
+   "Єрусалим"
+  ],
+  "ur": [
+   "یروشلم"
+  ],
+  "uz": [
+   "Quddus"
+  ],
+  "vi": [
+   "Jerusalem"
+  ],
+  "xh": [
+   "IJerusalem"
+  ],
+  "yo": [
+   "Jerúsálẹ́mù"
+  ],
+  "zh": [
+   "耶路撒冷"
+  ],
+  "zu": [
+   "IYerusalem"
+  ]
+ },
+ "region": {
+  "af": [
+   "Haifa distrik",
+   "Jerusalem distrik",
+   "Judea en Samaria gebied",
+   "Noordelike distrik",
+   "Sentrale distrik",
+   "Suidelike distrik",
+   "Tel Aviv distrik"
+  ],
+  "ar": [
+   "المنطقة الجنوبية",
+   "المنطقة الوسطى",
+   "شمال إسرائيل",
+   "منطقة القدس",
+   "منطقة تل أبيب",
+   "منطقة حيفا",
+   "يهودا والسامرة"
+  ],
+  "az": [
+   "Cənub dairəsi",
+   "Hayfa dairəsi",
+   "Mərkəz dairəsi",
+   "Qüds dairəsi",
+   "Təl-Əviv dairəsi",
+   "İsrail şimal dairəsi",
+   "İudeya və Samariya dairəsi"
+  ],
+  "be": [
+   "Іерусалімская акруга",
+   "Паўднёвая акруга Ізраіля",
+   "Паўночная акруга",
+   "Тэль-Авіўская акруга",
+   "Хайфская акруга",
+   "Цэнтральная акруга"
+  ],
+  "bg": [
+   "Йерусалимски окръг",
+   "Северен окръг",
+   "Телавивски окръг",
+   "Хайфски окръг",
+   "Централен окръг",
+   "Южен окръг"
+  ],
+  "bn": [
+   "উত্তর জেলা",
+   "জেরুজালেম জেলা",
+   "তেল আবিব জেলা",
+   "সেন্ট্রাল জেলা",
+   "হাইফা জেলা"
+  ],
+  "ca": [
+   "Districte de Haifa",
+   "Districte del Nord",
+   "districte Central",
+   "districte de Jerusalem",
+   "districte de Tel-Aviv",
+   "districte del Sud",
+   "Àrea de Judea i Samaria"
+  ],
+  "ckb": [
+   "ناوچەی ئورشەلیم",
+   "ناوچەی باشووری",
+   "ناوچەی باکووری",
+   "ناوچەی تێل ئەڤیڤ",
+   "ناوچەی حەیفا",
+   "ناوچەی ناوەندی"
+  ],
+  "cs": [
+   "Centrální distrikt",
+   "Haifský distrikt",
+   "Jeruzalémský distrikt",
+   "Jižní distrikt",
+   "Judea a Samaří",
+   "Severní distrikt",
+   "Telavivský distrikt"
+  ],
+  "cy": [
+   "Ardal Canolog",
+   "Bwrdeistref Jerwsalem",
+   "y rhabarth deheuol"
+  ],
+  "da": [
+   "Centraldistriktet",
+   "Haifa-distriktet",
+   "Jerusalem-distriktet",
+   "Judea og Smaria distriktet",
+   "Norddistriktet",
+   "Syddistriktet",
+   "Tel Aviv-distriktet"
+  ],
+  "de": [
+   "Bezirk Haifa",
+   "Bezirk Jerusalem",
+   "Bezirk Tel Aviv",
+   "Judäa und Samaria",
+   "Nordbezirk",
+   "Südbezirk",
+   "Zentralbezirk"
+  ],
+  "el": [
+   "Βόρεια Περιοχή, Ισραήλ",
+   "Διαμέρισμα των Ιεροσολύμων",
+   "Κεντρικό Διαμέρισμα, Ισραήλ",
+   "Νότιο Διαμέρισμα",
+   "Χαΐφα",
+   "διαμέρισμα Ιουδαίας και Σαμάρειας",
+   "διαμέρισμα του Τελ Αβίβ"
+  ],
+  "en": [
+   "Central District",
+   "Haifa District",
+   "Jerusalem District",
+   "Judea and Samaria Area",
+   "Northern District",
+   "Southern District",
+   "Tel Aviv District"
+  ],
+  "eo": [
+   "Centra distrikto de Israelo",
+   "Distrikto Jerusalemo",
+   "Distrikto Tel-Avivo",
+   "Distrikto Ĥajfo",
+   "Norda distrikto de Israelo",
+   "Suda distrikto de Israelo",
+   "areo Judio kaj Samario"
+  ],
+  "es": [
+   "Distrito Central",
+   "Distrito Meridional",
+   "Distrito Norte",
+   "Distrito de Haifa",
+   "Distrito de Jerusalén",
+   "Distrito de Tel Aviv",
+   "Área de Judea y Samaria"
+  ],
+  "et": [
+   "Haifa ringkond",
+   "Jeruusalemma ringkond",
+   "Keskringkond",
+   "Lõunaringkond",
+   "Põhjaringkond",
+   "Tel Avivi ringkond"
+  ],
+  "eu": [
+   "Erdialdeko barrutia",
+   "Haifa barrutia",
+   "Hegoaldeko barrutia",
+   "Iparraldeko barrutia",
+   "Jerusalem barrutia",
+   "Judea eta Samaria Eremua",
+   "Tel Aviv barrutia"
+  ],
+  "fa": [
+   "استان اورشلیم",
+   "استان تل‌آویو",
+   "استان جنوب",
+   "استان حیفا",
+   "استان شمال",
+   "استان مرکز",
+   "یهودا و شومرون"
+  ],
+  "fi": [
+   "Eteläinen hallintoalue",
+   "Haifan hallintoalue",
+   "Jerusalemin hallintoalue",
+   "Juudean ja Samarian hallintoalue",
+   "Keski-Israelin hallintoalue",
+   "Pohjoinen hallintoalue"
+  ],
+  "fr": [
+   "Judée-Samarie",
+   "district centre",
+   "district de Haïfa",
+   "district de Jérusalem",
+   "district de Tel Aviv",
+   "district nord",
+   "district sud"
+  ],
+  "gl": [
+   "Distrito Central",
+   "Distrito Meridional",
+   "Distrito Norte",
+   "Distrito de Xerusalén",
+   "Xudea e Samaria"
+  ],
+  "gu": [
+   "ઉત્તરીય જિલ્લો",
+   "સેન્ટ્રલ જિલ્લો",
+   "હૈફા જિલ્લો"
+  ],
+  "he": [
+   "מחוז הדרום",
+   "מחוז המרכז",
+   "מחוז הצפון",
+   "מחוז חיפה",
+   "מחוז יהודה ושומרון",
+   "מחוז ירושלים",
+   "מחוז תל אביב"
+  ],
+  "hi": [
+   "उत्तरी जिला",
+   "मध्य जिला (इज़राइल)",
+   "हैफा जिला"
+  ],
+  "hr": [
+   "Okrug Haifa"
+  ],
+  "hu": [
+   "Déli körzet",
+   "Haifai körzet",
+   "Jeruzsálemi körzet",
+   "Júdea és Szamária",
+   "Központi körzet",
+   "Tel-avivi körzet",
+   "Északi körzet"
+  ],
+  "hy": [
+   "Երուսաղեմի մարզ",
+   "Թել Ավիվի մարզ",
+   "Կենտրոնական մարզ",
+   "Հայֆայի մարզ",
+   "Հարավային մարզ",
+   "Հյուսիսային մարզ",
+   "Հուդեա և Սամարիա մարզ"
+  ],
+  "id": [
+   "Distrik Haifa",
+   "Distrik Selatan",
+   "Distrik Tel Aviv",
+   "Distrik Tengah",
+   "Distrik Utara",
+   "Distrik Yerusalem",
+   "Wilayah Yudea dan Samaria"
+  ],
+  "is": [
+   "Haífaumdæmi",
+   "Jerúsalemumdæmi",
+   "Júdea og Samaría",
+   "Miðumdæmi",
+   "Norðurumdæmi",
+   "Suðurumdæmi",
+   "Tel Avív-umdæmi"
+  ],
+  "it": [
+   "Giudea e Samaria",
+   "distretto Centrale",
+   "distretto Meridionale",
+   "distretto Settentrionale",
+   "distretto di Gerusalemme",
+   "distretto di Haifa",
+   "distretto di Tel Aviv"
+  ],
+  "ja": [
+   "エルサレム地区",
+   "テルアビブ地区",
+   "ハイファ地区",
+   "ユダヤ・サマリア地区",
+   "中央地区",
+   "北部地区",
+   "南部地区"
+  ],
+  "ka": [
+   "თელ-ავივის რაიონი",
+   "სამხრეთი რაიონი",
+   "ჩრდილოეთი რაიონი",
+   "ცენტრალური რაიონი",
+   "ხაიფის რაიონი"
+  ],
+  "kk": [
+   "Иерусалим округі",
+   "Израильдің орталық округі",
+   "Израильдің оңтүстік округі",
+   "Израильдің солтүстік округі",
+   "Тель-Авив округі",
+   "Хайфа округі",
+   "Яһудия және Самария"
+  ],
+  "kn": [
+   "ಉತ್ತರ ಜಿಲ್ಲೆ",
+   "ಕೇಂದ್ರ ಜಿಲ್ಲೆ",
+   "ಹೈಫಾ ಜಿಲ್ಲೆ"
+  ],
+  "ko": [
+   "남부구",
+   "북부구",
+   "예루살렘구",
+   "유대사마리아구",
+   "중부구",
+   "텔아비브구",
+   "하이파구"
+  ],
+  "ku": [
+   "Tel Avîv"
+  ],
+  "ky": [
+   "Борбордук дубаны",
+   "Түндүк дубаны",
+   "Түштүк дубаны"
+  ],
+  "lt": [
+   "Centrinė apskritis",
+   "Haifos apskritis",
+   "Jeruzalės apskritis",
+   "Pietų apskritis",
+   "Tel Avivo apskritis",
+   "Šiaurės apskritis"
+  ],
+  "lv": [
+   "Centra apgabals",
+   "Dienvidu apgabals",
+   "Haifas apgabals",
+   "Jeruzalemes apgabals",
+   "Telavivas apgabals",
+   "Ziemeļu apgabals"
+  ],
+  "mk": [
+   "Јудеја и Самарија",
+   "Јужен округ",
+   "Ерусалим",
+   "Северен Округ",
+   "Тел Авив",
+   "Хаифа",
+   "Централен Округ"
+  ],
+  "mn": [
+   "Иерусалим дүүрэг",
+   "Израилын төв дүүрэг",
+   "Израилын умард дүүрэг",
+   "Израилын өмнөд дүүрэг",
+   "Тел-Авив дүүрэг",
+   "Хайфа дүүрэг"
+  ],
+  "mr": [
+   "उत्तर जिल्हा",
+   "मध्यवर्ती जिल्हा",
+   "हैफा जिल्हा"
+  ],
+  "ms": [
+   "Daerah Haifa",
+   "Daerah Jerusalem",
+   "Daerah Selatan",
+   "Daerah Tel Aviv",
+   "Daerah Tengah",
+   "Daerah Utara"
+  ],
+  "mt": [
+   "Distrett ta' Ġerusalemm",
+   "Distrett tan-Nofsinhar",
+   "Distrett tat-Tramuntana"
+  ],
+  "nb": [
+   "Haifa-distriktet",
+   "Jerusalem-distriktet",
+   "Norddistriktet",
+   "Sentraldistriktet",
+   "Sørdistriktet",
+   "Tel Aviv-distriktet"
+  ],
+  "nl": [
+   "Centraal district",
+   "Haifa",
+   "Jeruzalem",
+   "Judea en Samaria",
+   "Noord",
+   "Tel Aviv",
+   "Zuidelijk district"
+  ],
+  "pl": [
+   "Dystrykt Centralny",
+   "Dystrykt Hajfy",
+   "Dystrykt Jerozolimy",
+   "Dystrykt Judei i Samarii",
+   "Dystrykt Południowy",
+   "Dystrykt Północny",
+   "Dystrykt Tel Awiwu"
+  ],
+  "ps": [
+   "تل ابيب ولسوالۍ",
+   "حيفا ولسوالۍ",
+   "د اسراييلو سوېلي ولسوالۍ",
+   "د اسراييلو شمالي ولسوالۍ",
+   "د اسراييلو مرکزي ولسوالۍ",
+   "يروشلم ولسوالۍ",
+   "يهودا او سامريه ولسوالۍ"
+  ],
+  "pt": [
+   "Distrito Central",
+   "Distrito Norte",
+   "Distrito Sul",
+   "Distrito de Haifa",
+   "Jerusalém",
+   "Judeia e Samaria",
+   "Tel Aviv"
+  ],
+  "qu": [
+   "Chawpi distritu",
+   "Chinchay distritu",
+   "Haifa distritu",
+   "Tel Awiw distritu",
+   "Urin distritu",
+   "Yerushalayim distritu"
+  ],
+  "ro": [
+   "Districtul Central",
+   "Districtul de Nord",
+   "Districtul de Sud",
+   "Iudeea și Samaria",
+   "districtul Haifa",
+   "districtul Ierusalim",
+   "districtul Tel Aviv"
+  ],
+  "ru": [
+   "Иерусалимский округ",
+   "Округ Иудея и Самария",
+   "Северный округ",
+   "Тель-Авивский округ",
+   "Хайфский округ",
+   "Центральный округ",
+   "Южный округ"
+  ],
+  "si": [
+   "උතුරු දිස්ත්‍රික්කය",
+   "මද්‍යම දිස්ත්‍රික්කය",
+   "හයිෆා දිස්ත්‍රික්කය"
+  ],
+  "sk": [
+   "okres Haifa",
+   "okres Jeruzalem"
+  ],
+  "sl": [
+   "Centralni distrikt",
+   "Distrikt Haifa",
+   "Distrikt Jeruzalem",
+   "Distrikt Tel Aviv",
+   "Judeja in Samarija",
+   "Južni distrikt",
+   "Severno okrožje"
+  ],
+  "sr": [
+   "Јерусалим",
+   "Јужни округ",
+   "Округ Јудеје и Самарије",
+   "Северни округ",
+   "Тел Авив",
+   "Хаифа",
+   "Централни округ"
+  ],
+  "sv": [
+   "Centrala distriktet",
+   "Haifa",
+   "Jerusalem-distriktet",
+   "Judéen och Samarien",
+   "Norra distriktet",
+   "Södra distriktet",
+   "Tel Aviv"
+  ],
+  "ta": [
+   "எருசலேம் மாவட்டம்",
+   "கைஃபா மாவட்டம்",
+   "டெல் அவீவ் மாவட்டம்",
+   "தெற்கு மாவட்டம்",
+   "மத்திய மாவட்டம்",
+   "வடக்கு மாவட்டம்"
+  ],
+  "te": [
+   "ఉత్తర జిల్లా",
+   "సెంట్రల్ జిల్లా",
+   "హైఫా జిల్లా"
+  ],
+  "tg": [
+   "Яҳуда ва Самария",
+   "ноҳияи Иерусалим",
+   "Ҳавзаи Ҷанубӣ"
+  ],
+  "th": [
+   "เขตเซนทรัล",
+   "เขตใต้",
+   "เขตไฮฟา"
+  ],
+  "tl": [
+   "Hilagang Distrito"
+  ],
+  "tr": [
+   "Güney Bölgesi",
+   "Hayfa Bölgesi",
+   "Kudüs Bölgesi",
+   "Kuzey Bölgesi",
+   "Merkez Bölge",
+   "Tel Aviv Bölgesi",
+   "Yahudiye ve Samarya Bölgesi"
+  ],
+  "tt": [
+   "Исраилнең төньяк бүлгесе"
+  ],
+  "uk": [
+   "Єрусалимський округ",
+   "Південний округ",
+   "Північний округ",
+   "Тель-Авівський округ",
+   "Хайфський округ",
+   "Центральний округ",
+   "Юдея і Самарія"
+  ],
+  "ur": [
+   "تل ابیب ضلع",
+   "جنوبی ضلع",
+   "حیفا ضلع",
+   "شمالی ضلع",
+   "ضلع وسطی",
+   "یروشلم ضلع",
+   "یہودا و سامرہ"
+  ],
+  "vi": [
+   "Khu vực Judea và Samaria",
+   "Quận Bắc",
+   "Quận Haifa",
+   "Quận Jerusalem",
+   "Quận Nam",
+   "Quận Tel Aviv",
+   "Quận Trung"
+  ],
+  "zh": [
+   "中央区",
+   "中央區",
+   "北部区",
+   "北部區",
+   "南部区",
+   "南部區",
+   "海法区",
+   "海法區",
+   "特拉維夫區",
+   "特拉维夫区",
+   "犹地亚-撒马利亚区",
+   "猶太-撒馬利亞區",
+   "耶路撒冷区",
+   "耶路撒冷區"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Be'er Sheva",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nasaret",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "am": [
+   "ቤርሳቤ",
+   "ቴል አቪቭ",
+   "ናዝሬት፣ እስራኤል",
+   "እየሩሳሌም"
+  ],
+  "ar": [
+   "أشدود",
+   "الخضيرة",
+   "الرملة",
+   "العفولة",
+   "القدس",
+   "اللد",
+   "الناصرة",
+   "بئر السبع",
+   "بات يام",
+   "بتاح تكفا",
+   "بني براك",
+   "بيت شيمش",
+   "تل أبيب",
+   "جفعاتايم",
+   "حولون",
+   "حيفا",
+   "رحوفوت",
+   "رعنانا",
+   "رمات غان",
+   "رهط",
+   "روش هاعين",
+   "ريشون لتسيون",
+   "عسقلان",
+   "كريات آتا",
+   "كفار سابا",
+   "موديعين-مكابيم-ريعوت",
+   "نتانيا",
+   "نهاريا",
+   "هرتسليا",
+   "هود هشارون"
+  ],
+  "az": [
+   "Aşdod",
+   "Aşkelon",
+   "Bat-Yam",
+   "Beer-Şeva",
+   "Bnei-Brak",
+   "Hadera",
+   "Hayfa",
+   "Herzliya",
+   "Hod-ha-Şaron",
+   "Holon",
+   "Kfar-Sava",
+   "Lod",
+   "Nahariya",
+   "Nazaret",
+   "Netanya",
+   "Petah-Tikva",
+   "Qüds",
+   "Rahat",
+   "Ramat-Qan",
+   "Ramla",
+   "Rexovot",
+   "Rişon-le-Sion",
+   "Roş-ha-Ain",
+   "Tel-Əviv"
+  ],
+  "be": [
+   "Іерусалім",
+   "Афула",
+   "Ашдод",
+   "Ашкелон",
+   "Бат-Ям",
+   "Бейт-Шэмеш",
+   "Беэр-Шэва",
+   "Бней-Брак",
+   "Герцлія",
+   "Гіватаім",
+   "Кфар-Сава",
+   "Кір'ят-Ата",
+   "Лод",
+   "Модзіін",
+   "Нагарыя",
+   "Назарэт",
+   "Нетанія",
+   "Петах-Тыква",
+   "Раанана",
+   "Рамат-Ган",
+   "Рамла",
+   "Рош-га-Аін",
+   "Рышон-ле-Цыён",
+   "Рэхавот",
+   "Тэль-Авіў",
+   "Хадэра",
+   "Хайфа",
+   "Халон",
+   "Ход-ха-Шарон"
+  ],
+  "bg": [
+   "Афула",
+   "Ашдод",
+   "Ашкелон",
+   "Бат Ям",
+   "Беер Шева",
+   "Бейт Шемеш",
+   "Бней Берак",
+   "Гиватаим",
+   "Йерусалим",
+   "Кирят Ата",
+   "Лод",
+   "Модин",
+   "Назарет",
+   "Нахария",
+   "Нетания",
+   "Петах Тиква",
+   "Раанана",
+   "Рамат Ган",
+   "Рамла",
+   "Рахат",
+   "Реховот",
+   "Ришон ле Цион",
+   "Рош Хааин",
+   "Тел Авив",
+   "Хадера",
+   "Хайфа",
+   "Херцлия",
+   "Ход Хашарон",
+   "Холон"
+  ],
+  "bn": [
+   "আফোলা",
+   "আশকেলন",
+   "আশদোদ",
+   "কার সাবা",
+   "জেরুসালেম",
+   "তেল আবিব",
+   "নাসরৎ",
+   "নেতানিয়া",
+   "পেটা ঠিকভা",
+   "বে-এরশেভা",
+   "বেইত শেমেশ",
+   "রিশন লেজিওন",
+   "লুদ শহর",
+   "হাইফা",
+   "হাদেরা"
+  ],
+  "bo": [
+   "ཇེ་རུ་ས་ལེམ།"
+  ],
+  "bs": [
+   "Ašdod",
+   "Haifa",
+   "Jerusalem",
+   "Nazaret",
+   "Ramla",
+   "Tel Aviv"
+  ],
+  "ca": [
+   "Afula",
+   "Ascaló",
+   "Asdod",
+   "Bat Yam",
+   "Beerxeba",
+   "Bené-Berac",
+   "Betxèmeix",
+   "Guiv'atayim",
+   "Hadera",
+   "Haifa",
+   "Hertseliyya",
+   "Hod ha-Xaron",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Lod",
+   "Modiin-Maccabim-Reut",
+   "Nahariyya",
+   "Natzaret",
+   "Netanya",
+   "Pétah Tiqvà",
+   "Qiryat Atta",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehobot",
+   "Rixon le-Tsiyyon",
+   "Roix Ha-Àyin",
+   "Tel-Aviv"
+  ],
+  "ckb": [
+   "ئورشەلیم",
+   "ئەشدۆد",
+   "ئەشکەلۆن",
+   "بات یام",
+   "بنێی براک",
+   "بێئرشێبا",
+   "بەیت شەمەش",
+   "تێل ئەڤیڤ",
+   "حەیفا",
+   "خۆلۆن",
+   "خەدێرا",
+   "عەفوولە",
+   "لۆد",
+   "مۆدیعین مەکابیم ڕیعووت",
+   "ناسرە",
+   "نێتانیا",
+   "نەھاریا",
+   "پێتاخ تیکڤا",
+   "ڕامەت گان",
+   "ڕۆش ھاعەین",
+   "ڕیشۆن لێتسیۆن",
+   "ڕێخۆڤۆت",
+   "ڕەعەنانا",
+   "ڕەملە",
+   "ڕەھەت",
+   "کفار سابا",
+   "کیریات ئاتا",
+   "گیڤعاتایم",
+   "ھۆد ھاشارۆن",
+   "ھێرتزلیا"
+  ],
+  "cs": [
+   "Afula",
+   "Ašdod",
+   "Aškelon",
+   "Bat Jam",
+   "Beer Ševa",
+   "Bejt Šemeš",
+   "Bnej Brak",
+   "Chadera",
+   "Cholon",
+   "Giv'atajim",
+   "Haifa",
+   "Herzlija",
+   "Hod ha-Šaron",
+   "Jeruzalém",
+   "Kfar Saba",
+   "Kirjat Ata",
+   "Lod",
+   "Modi'in-Makabim-Re'ut",
+   "Naharija",
+   "Nazaret",
+   "Netanja",
+   "Petach Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rechovot",
+   "Rišon le-Cijon",
+   "Roš ha-Ajin",
+   "Tel Aviv"
+  ],
+  "cy": [
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beersheba",
+   "Haifa",
+   "Jerwsalem",
+   "Kfar Saba",
+   "Nasareth",
+   "Petah Tikva",
+   "Rehovot",
+   "Tel Aviv"
+  ],
+  "da": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Beersheba",
+   "Beit Shemesh",
+   "Bnei Berak",
+   "Giv'Atayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Kirjat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazaret",
+   "Netanya",
+   "Petah Tiqwa",
+   "Ra'anana",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "de": [
+   "Afula",
+   "Aschdod",
+   "Aschkelon",
+   "Bat Jam",
+   "Bet Schemesch",
+   "Be’er Scheva",
+   "Bnei Berak",
+   "Cholon",
+   "Giv’atajim",
+   "Hadera",
+   "Haifa",
+   "Herzlia",
+   "Hod haScharon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Kirjat Ata",
+   "Lod",
+   "Modi’in",
+   "Naharija",
+   "Nazareth",
+   "Netanja",
+   "Petach Tikwa",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Raʿanana",
+   "Rechovot",
+   "Rischon LeZion",
+   "Rosch haAjin",
+   "Tel Aviv-Jaffa"
+  ],
+  "dv": [
+   "ޤުދުސް"
+  ],
+  "el": [
+   "Ασκελόν",
+   "Ασντόντ",
+   "Αφούλα",
+   "Ιερουσαλήμ",
+   "Κφαρ Σαβά",
+   "Λοντ",
+   "Μοντιίν-Μακκαμπίμ-Ρεούτ",
+   "Μπέιτ Σεμές",
+   "Μπατ Γιαμ",
+   "Μπερ Σεβά",
+   "Μπνέι Μπρακ",
+   "Ναζαρέτ",
+   "Ναχαρίγια",
+   "Νετάνια",
+   "Πετάχ Τίκβα",
+   "Ράμλα",
+   "Ραμάτ Γκαν",
+   "Ρανανά",
+   "Ραχάτ",
+   "Ρεχοβότ",
+   "Ρισόν Λε Ζιόν",
+   "Τελ Αβίβ",
+   "Χάιφα",
+   "Χαντέρα",
+   "Χερτσλιγιά",
+   "Χολόν",
+   "Χοντ Χασαρόν"
+  ],
+  "en": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beersheba",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Kiryat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazareth",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "eo": [
+   "Afula",
+   "Aŝdod",
+   "Aŝkelon",
+   "Bat Jam",
+   "Beit Shemesh",
+   "Berŝevo",
+   "Bnej-Brak",
+   "Givatajim",
+   "Herclija",
+   "Hod HaŜaron",
+   "Holon",
+   "Jerusalemo",
+   "Kfar Saba",
+   "Kirjat Ata",
+   "Lod",
+   "Modiino",
+   "Naharija",
+   "Nazareto",
+   "Netanja",
+   "Petaĥ Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramlo",
+   "Reĥovot",
+   "Riŝon-Le-Ciono",
+   "Rosh HaAyin",
+   "Tel-Avivo",
+   "Ĥadera",
+   "Ĥajfo"
+  ],
+  "es": [
+   "Afula",
+   "Ascalón",
+   "Asdod",
+   "Bat Yam",
+   "Beerseba",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Guivatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Jerusalén",
+   "Jolón",
+   "Kfar Saba",
+   "Kiryat Atta",
+   "Lod",
+   "Modi'ín",
+   "Nahariya",
+   "Nazaret",
+   "Netanya",
+   "Petaj Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rejovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "et": [
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Be'er-Sheva",
+   "Haifa",
+   "Herzliyya",
+   "Hod HaSharon",
+   "H̠olon",
+   "Jeruusalemm",
+   "Kfar Sava",
+   "Naatsaret",
+   "Nahariyya",
+   "Petaẖ-Tikva",
+   "Ramat-Gan",
+   "Ramla",
+   "Tel Aviv"
+  ],
+  "eu": [
+   "Afula",
+   "Axdod",
+   "Axkelon",
+   "Bat Yam",
+   "Beer-Xeva",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Haifa",
+   "Holon",
+   "Jerusalem",
+   "Nazaret",
+   "Netanya",
+   "Petah Tikva",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "fa": [
+   "اشدود",
+   "اشکلون",
+   "اورشلیم",
+   "بئرشبع",
+   "بت یام",
+   "بنی برق",
+   "بیت شمش",
+   "تل‌آویو",
+   "حیفا",
+   "خدرا",
+   "خولون",
+   "رخووت",
+   "رعانانا",
+   "رمت گن",
+   "رمله (شهر)",
+   "رهط",
+   "روش هاعین",
+   "ریشون لتسیون",
+   "عفوله",
+   "لاد",
+   "مودیعین-مکابیم-ریعوت",
+   "ناصره",
+   "نتانیا",
+   "نهاریا",
+   "هرتزلیا",
+   "هود هشارون",
+   "پتخ تیکوا",
+   "کریات آتا",
+   "کفار سابا",
+   "گیواتائیم"
+  ],
+  "fi": [
+   "Afula",
+   "Ashdod",
+   "Askalon",
+   "Bat Yam",
+   "Beerseba",
+   "Bet Shemesh",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliyya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Kirjat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nasaret",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'annana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "fj": [
+   "Jerusalemi"
+  ],
+  "fo": [
+   "Jerúsalem",
+   "Tel Aviv-Jaffa"
+  ],
+  "fr": [
+   "Afoula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beer-Sheva",
+   "Bet Shemesh",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haïfa",
+   "Herzliya",
+   "Hod Hasharon",
+   "Holon",
+   "Jérusalem",
+   "Kfar Saba",
+   "Kiryat-Ata",
+   "Lod",
+   "Modiin-Maccabim-Reout",
+   "Nahariya",
+   "Nazareth",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "ga": [
+   "Aisdeod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beersheba",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Givatayim",
+   "Haifa",
+   "Holon",
+   "Iarúsailéim",
+   "Kfar Saba",
+   "Kiryat Ata",
+   "Lod",
+   "Nazarat",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "gl": [
+   "Ascalón",
+   "Ashdod",
+   "Bersebá",
+   "Givatayim",
+   "Haifa",
+   "Lod",
+   "Nazaret",
+   "Netania",
+   "Ra'anana",
+   "Ramat Gan",
+   "Ramla",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv",
+   "Xerusalén"
+  ],
+  "gn": [
+   "Herusalẽ",
+   "Nasare",
+   "Tel Aviv"
+  ],
+  "gu": [
+   "અશ્દોદ",
+   "આફુલા",
+   "એસ્કેલોન",
+   "કેફાર સબા",
+   "જેરુસલેમ",
+   "તેલ અવિવ",
+   "નાઝારેથ",
+   "નેતાન્યા",
+   "પેતાહ ટિક્વા",
+   "બીરશેબા",
+   "રિશોન લેઝિઓન",
+   "હૅડેરા",
+   "હૈફા"
+  ],
+  "ha": [
+   "Birnin Hadera",
+   "Kudus",
+   "Rishon LeZion",
+   "Tel Abib"
+  ],
+  "he": [
+   "אשדוד",
+   "אשקלון",
+   "באר שבע",
+   "בית שמש",
+   "בני ברק",
+   "בת ים",
+   "גבעתיים",
+   "הוד השרון",
+   "הרצליה",
+   "חדרה",
+   "חולון",
+   "חיפה",
+   "ירושלים",
+   "כפר סבא",
+   "לוד",
+   "מודיעין‏־מכבים־רעות",
+   "נהריה",
+   "נצרת",
+   "נתניה",
+   "עפולה",
+   "פתח תקווה",
+   "קריית אתא",
+   "ראש העין",
+   "ראשון לציון",
+   "רהט",
+   "רחובות",
+   "רמלה",
+   "רמת גן",
+   "רעננה",
+   "תל אביב-יפו"
+  ],
+  "hi": [
+   "अशदोद",
+   "अश्कलोन",
+   "आफ़ला",
+   "क़िर्यात अता",
+   "क्फ़र सावा",
+   "गिवातायिम",
+   "तेल अविव",
+   "नासरत",
+   "नाहरिया",
+   "नेतान्या",
+   "पेटह टिकवा",
+   "बेथ शेमेश",
+   "बेर्शेबा",
+   "बैट याम",
+   "ब्ने ब्राक",
+   "मोदी'इन-मकाबिम-रेउत",
+   "यरुशलम",
+   "रमत गान",
+   "रमला",
+   "रहत",
+   "रानाना",
+   "रिशोन लेत्सियोन",
+   "रेहोवोत",
+   "रोश हाअयिन",
+   "लोड",
+   "हडेरा",
+   "हर्ज़लिया",
+   "हैफा",
+   "होद हाशरोन",
+   "होलोन"
+  ],
+  "hr": [
+   "Ašdod",
+   "Aškelon",
+   "Beršeba",
+   "Haifa",
+   "Jeruzalem",
+   "Nazaret",
+   "Rahat",
+   "Tel Aviv"
+  ],
+  "ht": [
+   "Hadera",
+   "Jerizalèm",
+   "Tel Aviv"
+  ],
+  "hu": [
+   "Afula",
+   "Asdód",
+   "Askelón",
+   "Bat Jam",
+   "Bein Berak",
+   "Beér-Seva",
+   "Bét Semes",
+   "Givatayim",
+   "Hadéra",
+   "Haifa",
+   "Herzlija",
+   "Hod HaSharon",
+   "Holon",
+   "Jeruzsálem",
+   "Kfar Szaba",
+   "Lod",
+   "Naharija",
+   "Netánja",
+   "Názáret",
+   "Petah Tikva",
+   "Ra'anana",
+   "Ramat Gan",
+   "Ramla",
+   "Risón Lecijón",
+   "Rosh HaAyin",
+   "Tel-Aviv"
+  ],
+  "hy": [
+   "Աշդոդ",
+   "Աշկելոն",
+   "Աֆուլա",
+   "Բաթ Յամ",
+   "Բեեր Շևա",
+   "Բեյթ Շեմեշ",
+   "Բնեյ Բրակ",
+   "Գիվատայիմ",
+   "Երուսաղեմ",
+   "Թել Ավիվ",
+   "Լոդ",
+   "Կիրյատ Ատա",
+   "Կֆար Սավա",
+   "Հադերա",
+   "Հայֆա",
+   "Հերցլիահ",
+   "Հոլոն",
+   "Մոդիին Մակկաբիմ Ռեուտ",
+   "Նագարիա",
+   "Նազարեթ",
+   "Նեթանյա",
+   "Պետահ Տիկվա",
+   "Ռաանանա",
+   "Ռամատ Գան",
+   "Ռամլա",
+   "Ռեխովոտ",
+   "Ռիշոն Լե Ցիոն",
+   "Ռոշ ՀաԱյին"
+  ],
+  "id": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beersheba",
+   "Bet-Semes",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliyya",
+   "Hod HaSharon",
+   "Holon",
+   "Kefar Sava",
+   "Kiryat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazaret",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv",
+   "Yerusalem"
+  ],
+  "ig": [
+   "Afula",
+   "Jerusalem"
+  ],
+  "is": [
+   "Haífa",
+   "Jerúsalem",
+   "Nasaret",
+   "Tel Avív"
+  ],
+  "it": [
+   "Afula",
+   "Ashdod",
+   "Ashqelon",
+   "Bat Yam",
+   "Be'er Sheva",
+   "Bet Shemesh",
+   "Bnei Brak",
+   "Gerusalemme",
+   "Giv'atayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Kfar Saba",
+   "Kiryat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Natanya",
+   "Nazareth",
+   "Petah Tiqwa",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "ja": [
+   "アシュケロン",
+   "アシュドッド",
+   "アフラ",
+   "エルサレム",
+   "キリャト・アッタ",
+   "ギヴァタイム",
+   "クファ・サバ",
+   "テルアビブ",
+   "ナザレ",
+   "ナハリヤ",
+   "ネタニヤ",
+   "ハイファ",
+   "ハデラ",
+   "バト・ヤム",
+   "ブネイ・ブラク",
+   "ヘルツリーヤ",
+   "ベエルシェバ",
+   "ベト・シェメシュ",
+   "ペタフ・ティクヴァ",
+   "ホド・ハシャロン",
+   "ホロン",
+   "モディイン・マカビム・ルート",
+   "ラハト",
+   "ラマト・ガン",
+   "ラムラ",
+   "ラーナナ",
+   "リション・レツィヨン",
+   "レホヴォト",
+   "ロッシュ・ハアイン",
+   "ロード"
+  ],
+  "ka": [
+   "აფულა",
+   "აშდოდი",
+   "აშკელონი",
+   "ბათ-იამი",
+   "ბეერ-შევა",
+   "ბეით-შემეში",
+   "ბნეი-ბრაკი",
+   "გივათაიმი",
+   "თელ-ავივი",
+   "იერუსალიმი",
+   "ლოდი",
+   "ნაზარეთი",
+   "ნაჰარია",
+   "ნეთანია",
+   "რამათ-განი",
+   "რამლა",
+   "რაჰატი",
+   "რეხოვოთი",
+   "რიშონ ლეციონი",
+   "ფეთახ თიკვა",
+   "ხაიფა",
+   "ხოლონი",
+   "ჰერცლია"
+  ],
+  "kk": [
+   "Тель-Авив",
+   "Хайфа",
+   "Әл-Құдыс"
+  ],
+  "kl": [
+   "Afula",
+   "Ashdod",
+   "Beersheba",
+   "Bnei Brak",
+   "Haifa",
+   "Holon",
+   "Jerusalem",
+   "Nazareth",
+   "Netanya",
+   "Petah Tikva",
+   "Ramla",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "km": [
+   "ເຢ​ຣູ​ຊາ​ເລັມ"
+  ],
+  "kn": [
+   "ಅಫುರಾ",
+   "ಅಶ್ಕೆಲಾನ್",
+   "ಅಶ್ಡೊದ್",
+   "ಕೆಫರ್ ಸಬಾ",
+   "ಜೆರುಸಲೆಂ",
+   "ಟೆಲ್ ಅವಿವ್",
+   "ನಜರೆತ್",
+   "ನೇತನ್ಯ",
+   "ಪೆಟಾ ಟಿಕ್ವಾ",
+   "ಬೀರ್ಷೆಬಾ",
+   "ರಿಷೊನ್ ಲೀಝಿಯಾನ್",
+   "ಹಡೆರಾ",
+   "ಹೈಫ"
+  ],
+  "ko": [
+   "기바타임",
+   "나사렛",
+   "나하리야",
+   "네타냐",
+   "라마트간",
+   "라믈라",
+   "라아나나",
+   "레호보트",
+   "로드",
+   "리숀레지온",
+   "모디인마카빔레우트",
+   "바트얌",
+   "베르셰바",
+   "베이트셰메시",
+   "브네이브라크",
+   "아슈도드",
+   "아슈켈론",
+   "아풀라",
+   "예루살렘",
+   "크파르사바",
+   "텔아비브",
+   "페타티크바",
+   "하데라",
+   "하이파",
+   "헤르츨리야",
+   "홀론"
+  ],
+  "ku": [
+   "Bnei Brak",
+   "Nisret",
+   "Quds",
+   "Tel Avîv"
+  ],
+  "ky": [
+   "Иерусалим",
+   "Тель-Авив",
+   "Хайфа"
+  ],
+  "lb": [
+   "Beersheba",
+   "Haifa",
+   "Hod HaSharon",
+   "Jerusalem",
+   "Kirjat Ata",
+   "Nazareth",
+   "Petah Tikva",
+   "Tel Aviv"
+  ],
+  "lo": [
+   "ເທວອາວີຟ",
+   "ເຢ​ຣູ​ຊາ​ເລັມ"
+  ],
+  "lt": [
+   "Afula",
+   "Ašdodas",
+   "Aškelonas",
+   "Bat Jamas",
+   "Beer Ševa",
+   "Bene Berakas",
+   "Hadera",
+   "Haifa",
+   "Herclija",
+   "Hod Hašaronas",
+   "Holonas",
+   "Jeruzalė",
+   "Kfar Saba",
+   "Lodas",
+   "Nazaretas",
+   "Netanija",
+   "Petah Tikva",
+   "Ramat Ganas",
+   "Ramla",
+   "Ranana",
+   "Rehovotas",
+   "Rišon Lezionas",
+   "Tel Avivas"
+  ],
+  "lv": [
+   "Afula",
+   "Ašdoda",
+   "Ašketona",
+   "Batjama",
+   "Beerševa",
+   "Beitšemeša",
+   "Bnei Braka",
+   "Hadera",
+   "Haifa",
+   "Holona",
+   "Jeruzaleme",
+   "Kfar Saba",
+   "Kirjatata",
+   "Netanija",
+   "Nācarete",
+   "Petah Tikva",
+   "Ramatgana",
+   "Ramla",
+   "Rišonlecijona",
+   "Telaviva"
+  ],
+  "mg": [
+   "Ashdod",
+   "Beersheba",
+   "Haifa",
+   "Jerusalem",
+   "Nazareta",
+   "Ramat Gan",
+   "Rehovot",
+   "Tel-Aviv-Jaffa"
+  ],
+  "mi": [
+   "Haiwha",
+   "Hiruhārama",
+   "Nahareta",
+   "Terawiwi"
+  ],
+  "mk": [
+   "Ашдод",
+   "Ашкелон",
+   "Бершева",
+   "Ерусалим",
+   "Кфар Сава",
+   "Лод",
+   "Назарет",
+   "Нетанја",
+   "Рамат Ган",
+   "Ранана",
+   "Ришон Лецион",
+   "Тел Авив",
+   "Хаифа",
+   "Холон"
+  ],
+  "ml": [
+   "അഷ്ദോദ്",
+   "ജെറുസലേം",
+   "ടെൽ അവീവ്",
+   "നസ്രെത്ത്",
+   "പെറ്റ ടിക്വ",
+   "ബീർഷെബ",
+   "ലുദ്ദ്",
+   "ഹൈഫ"
+  ],
+  "mn": [
+   "Ашдод",
+   "Бат-Ям",
+   "Беэр-Шева",
+   "Бней-Брак",
+   "Гиватаим",
+   "Иерусалим",
+   "Назар",
+   "Нетания",
+   "Петах-Тиква",
+   "Рамат-Ган",
+   "Рамла",
+   "Ришон-ле-Цион",
+   "Тел-Авив",
+   "Хадера",
+   "Хайфа",
+   "Холон"
+  ],
+  "mr": [
+   "अशकलॉन",
+   "अशदोद",
+   "आफुला",
+   "केफार सबा",
+   "जेरुसलेम",
+   "तेल अवीव",
+   "नाझारेथ",
+   "नेटानिया",
+   "पेताह तिक्वाह",
+   "बेरशेबा",
+   "रमात गान",
+   "रिशोन लेत्सियोन",
+   "हॅडरा",
+   "हैफा"
+  ],
+  "ms": [
+   "Afula",
+   "Ashdod",
+   "Ashqelon",
+   "Baitulmaqdis",
+   "Beersheba",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliyya",
+   "Holon",
+   "Kefar Sava",
+   "Ludd",
+   "Nazerath",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Ramat-Gan",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "mt": [
+   "Ashdod",
+   "Bat Yam",
+   "Beersheba",
+   "Bnei Brak",
+   "Modi'in-Maccabim-Re'ut",
+   "Nazaret",
+   "Netanya",
+   "Ramat Gan",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv",
+   "Ġerusalemm",
+   "Ħajfa"
+  ],
+  "my": [
+   "ဂျေရုဆလင်မြို့",
+   "နာဇရက်မြို့"
+  ],
+  "nb": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beer Sheva",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Giv'atayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nasaret",
+   "Netanya",
+   "Petah Tiqwa",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "ne": [
+   "जेरुसेलम",
+   "तेल अभिभ",
+   "हाइफा"
+  ],
+  "nl": [
+   "Afula",
+   "Ashdod",
+   "Asjkelon",
+   "Bat Yam",
+   "Bet Shemesh",
+   "Beër Sjeva",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod Hasjaron",
+   "Holon",
+   "Jeruzalem",
+   "Kefar Sava",
+   "Kirjat Ata",
+   "Lod",
+   "Modi'ien-Makkabiem-Re'oet",
+   "Nahariya",
+   "Nazareth",
+   "Netanja",
+   "Petach Tikwa",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Raänana",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh Ha'ayin",
+   "Tel Aviv"
+  ],
+  "pa": [
+   "ਜੇਰੂਸਲਮ",
+   "ਤਲ ਅਵੀਵ",
+   "ਪਤਖ਼ ਤੀਕਵਾ",
+   "ਹੈਫਾ"
+  ],
+  "pl": [
+   "Afula",
+   "Aszdod",
+   "Aszkelon",
+   "Bat Jam",
+   "Beer Szewa",
+   "Beit Szemesz",
+   "Bene Berak",
+   "Giwatajim",
+   "Hadera",
+   "Hajfa",
+   "Herclijja",
+   "Hod HaSzaron",
+   "Holon",
+   "Jerozolima",
+   "Kfar Saba",
+   "Kirjat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Naharijja",
+   "Nazaret",
+   "Netanja",
+   "Petach Tikwa",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rechowot",
+   "Riszon le-Cijjon",
+   "Rosz HaAjin",
+   "Tel Awiw-Jafa"
+  ],
+  "ps": [
+   "بيت المقدس",
+   "تل آویو",
+   "حيفا",
+   "رمت ګن"
+  ],
+  "pt": [
+   "Afula",
+   "Ascalão",
+   "Ashdod",
+   "Bat Yam",
+   "Bene Beraq",
+   "Bersebá",
+   "Bet Shemesh",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalém",
+   "Kfar Saba",
+   "Lida",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazaré",
+   "Netanya",
+   "Petah Tikva",
+   "Qiryat Atta",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "qu": [
+   "Natsarit",
+   "Tel Aviv",
+   "Yerushalayim"
+  ],
+  "rn": [
+   "Jerusalem"
+  ],
+  "ro": [
+   "Afula",
+   "Așdod",
+   "Așkelon",
+   "Bat Yam",
+   "Beer Șeva",
+   "Beit Șemeș",
+   "Bnei Brak",
+   "Giv'atayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod Hasharon",
+   "Holon",
+   "Ierusalim",
+   "Kfar Sava",
+   "Kiriat Ata",
+   "Lod",
+   "Modiin-Maccabim-Reut",
+   "Nahariia",
+   "Nazaret",
+   "Netania",
+   "Petah Tikva",
+   "Rahat, Israel",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon Letzion",
+   "Tel Aviv"
+  ],
+  "ru": [
+   "Афула",
+   "Ашдод",
+   "Ашкелон",
+   "Бат-Ям",
+   "Бейт-Шемеш",
+   "Беэр-Шева",
+   "Бней-Брак",
+   "Герцлия",
+   "Гиватаим",
+   "Иерусалим",
+   "Кирьят-Ата",
+   "Кфар-Сава",
+   "Лод",
+   "Модиин-Маккабим-Реут",
+   "Нагария",
+   "Назарет",
+   "Нетания",
+   "Петах-Тиква",
+   "Раанана",
+   "Рамат-Ган",
+   "Рамла",
+   "Рахат",
+   "Реховот",
+   "Ришон-ле-Цион",
+   "Рош-ха-Аин",
+   "Тель-Авив",
+   "Хадера",
+   "Хайфа",
+   "Ход-ха-Шарон",
+   "Холон"
+  ],
+  "rw": [
+   "Tel Aviv",
+   "Yerusalemu"
+  ],
+  "sd": [
+   "بيت المقدس"
+  ],
+  "si": [
+   "අශ්කෙලෝන්",
+   "අෆුලා",
+   "ඈශ්ඩොඩ්",
+   "ක්ෆාර් සබා",
+   "ජෙරුසලම",
+   "ටෙල් අවිව්",
+   "නාසරෙත්",
+   "නෙටන්යා",
+   "පෙටා ටික්වා",
+   "බියර්ශේබා",
+   "රිශෝන් ලේසියොන්",
+   "හඩෙරා",
+   "හයිෆා"
+  ],
+  "sk": [
+   "Askalon",
+   "Beer Ševa",
+   "Haifa",
+   "Jeruzalem",
+   "Lod",
+   "Nazaret",
+   "Petach Tikva",
+   "Tel Aviv - Jafo"
+  ],
+  "sl": [
+   "Afula",
+   "Ašdod",
+   "Aškelon",
+   "Beeršeba",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzlija",
+   "Holon",
+   "Jeruzalem",
+   "Kirjat Ata",
+   "Lod",
+   "Naharija",
+   "Nazaret",
+   "Netanja",
+   "Petah Tikva",
+   "Raanana",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Tel Aviv"
+  ],
+  "sm": [
+   "Ierusalema"
+  ],
+  "sn": [
+   "Jerusalem"
+  ],
+  "so": [
+   "Casqalaan",
+   "Qudus",
+   "Ramla",
+   "Rishon LeZion"
+  ],
+  "sq": [
+   "Haifa",
+   "Jerusalemi",
+   "Nazareti",
+   "Netania",
+   "Tel Aviv"
+  ],
+  "sr": [
+   "Јерусалим",
+   "Афула",
+   "Ашдод",
+   "Ашкелон",
+   "Бат Јам",
+   "Бет Шемеш",
+   "Биршеба",
+   "Бнеј Брак",
+   "Гиватаим",
+   "Кирјат Ата",
+   "Кфар Сава",
+   "Лод",
+   "Модин",
+   "Назарет",
+   "Нахарија",
+   "Нетанја",
+   "Петах Тиква",
+   "Рамат Ган",
+   "Рамла",
+   "Ранана",
+   "Рахат",
+   "Реховот",
+   "Ришон Лецион",
+   "Рош Хајин",
+   "Тел Авив",
+   "Хадера",
+   "Хаифа",
+   "Херцлија",
+   "Ход Хашарон",
+   "Холон"
+  ],
+  "st": [
+   "Haifa"
+  ],
+  "sv": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Be'er Sheva",
+   "Bet Shemesh",
+   "Bnei Brak",
+   "Giv'atayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Lod",
+   "Modi'in",
+   "Nahariya",
+   "Nasaret",
+   "Netanya",
+   "Petah Tikva",
+   "Qiryat Ata",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramle",
+   "Rehovot",
+   "Rishon le-Tziyyon",
+   "Rosh Ha‘Ayin",
+   "Tel Aviv"
+  ],
+  "sw": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beersheba",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Givatayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Kfar Saba",
+   "Kiryat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazareti",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv",
+   "Yerusalemu"
+  ],
+  "ta": [
+   "அபியூலா",
+   "அஸ்தோது",
+   "ஆஷிகேலோன்",
+   "எருசலேம்",
+   "கேபார் சபா",
+   "கைஃபா",
+   "டெல் அவீவ்",
+   "நத்தானியா",
+   "நாசரேத்து",
+   "பீர்சேபா",
+   "பெடஹ் டிக்வா",
+   "ராம்லா",
+   "ரிசோன் லெசியொன்",
+   "ஹாடேரா"
+  ],
+  "te": [
+   "అఫులా",
+   "అష్కేలోన్",
+   "అష్డోదు",
+   "కేఫర్ సాబా",
+   "జెరూసలేం",
+   "టెల్ అవీవ్",
+   "నతన్య",
+   "నాజరేత్",
+   "పెతః తిక్వ",
+   "బెయేర్షెబా",
+   "రిషోన్ లేజియాన్",
+   "హడెర",
+   "హైఫా"
+  ],
+  "tg": [
+   "Лод",
+   "Рамат Ган",
+   "Рамла",
+   "Талл-Абиб",
+   "Уршалим",
+   "Ҳайфо"
+  ],
+  "th": [
+   "คฟาร์ ซาบา",
+   "นาซาเรธ",
+   "นาตาเนีย",
+   "รัมลา",
+   "ราอานานา",
+   "รีช็อนเล็ตซีย็อน",
+   "อฟูล่า",
+   "อัชด็อด",
+   "อัชเคลอน",
+   "ฮะเดรา",
+   "เทลอาวีฟ",
+   "เบเอร์เชวาอ์",
+   "เปตะห์ติกวา",
+   "เยรูซาเลม",
+   "เฮอร์เซอลียา",
+   "โฮโลน",
+   "ไฮฟา"
+  ],
+  "tk": [
+   "Iýerusalim",
+   "Tel Awiw"
+  ],
+  "tl": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beit Shemesh",
+   "Berseba",
+   "Bnei Brak",
+   "Giv'ataim",
+   "Hadera",
+   "Haifa",
+   "Herusalem",
+   "Herzliya",
+   "Hod haSharon",
+   "Holon",
+   "Kfar Saba",
+   "Kiryat Atta",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazaret",
+   "Netanya",
+   "Petah Tikva",
+   "Raanana",
+   "Rahat",
+   "Ramat Gan",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel-Abib"
+  ],
+  "to": [
+   "Sēlusalema"
+  ],
+  "tr": [
+   "Afula",
+   "Askalan",
+   "Aşdod",
+   "Bat Yam",
+   "Beerşeba",
+   "Beyt Şemeş",
+   "Bney Brak",
+   "Givatayim",
+   "Hayfa",
+   "Herzliya",
+   "Hod HaŞaron",
+   "Holon",
+   "Hüdeyre",
+   "Kfar Saba",
+   "Kiryat Ata",
+   "Kudüs",
+   "Lud",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nasıra",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Rehovot",
+   "Remle",
+   "Rişon LeZion",
+   "Roş HaAyin",
+   "Tel Aviv"
+  ],
+  "tt": [
+   "Котдус",
+   "Рамла",
+   "Тел-Әвив",
+   "Һертслия"
+  ],
+  "ug": [
+   "تېلاۋىف",
+   "نازارې",
+   "يېرۇسالېم"
+  ],
+  "uk": [
+   "Єрусалим",
+   "Афула",
+   "Ашдод",
+   "Ашкелон",
+   "Бат-Ям",
+   "Беер-Шева",
+   "Бейт-Шемеш",
+   "Бней-Брак",
+   "Герцлія",
+   "Год-га-Шарон",
+   "Гіватаїм",
+   "Кфар-Сава",
+   "Кір'ят-Ата",
+   "Лод",
+   "Модіїн",
+   "Нагарія",
+   "Назарет",
+   "Нетанья",
+   "Петах-Тіква",
+   "Раанана",
+   "Рамат-Ган",
+   "Рамла",
+   "Рахат",
+   "Реховот",
+   "Рош-га-Аїн",
+   "Рішон-ле-Ціон",
+   "Тель-Авів",
+   "Хадера",
+   "Хайфа",
+   "Холон"
+  ],
+  "ur": [
+   "اشدود",
+   "بئر سبع",
+   "بات یام",
+   "بنئی برق",
+   "بیت شمس",
+   "تل ابیب",
+   "جفعاتایم",
+   "حولون",
+   "حیفا",
+   "خضیرہ",
+   "راس العین، اسرائیل",
+   "رحوووت",
+   "رعنانہ",
+   "رمت غان",
+   "رملہ، اسرائیل",
+   "رہط",
+   "ریشون لضیون",
+   "عسقلان",
+   "عفولہ",
+   "فتح تکو",
+   "لد",
+   "مودیعین-مکابیم-ریعوت",
+   "ناصرہ",
+   "نتانیا",
+   "نہاریا",
+   "کریات آتا",
+   "کفر ساوا",
+   "ہرصلیہ",
+   "ہود ہشارون",
+   "یروشلم"
+  ],
+  "uz": [
+   "Bir as-saba",
+   "Hayfa",
+   "Quddus",
+   "Tel-aviv"
+  ],
+  "vi": [
+   "Afula",
+   "Ashdod",
+   "Ashkelon",
+   "Bat Yam",
+   "Beersheba",
+   "Beit Shemesh",
+   "Bnei Brak",
+   "Giv'atayim",
+   "Hadera",
+   "Haifa",
+   "Herzliya",
+   "Hod HaSharon",
+   "Holon",
+   "Jerusalem",
+   "Kfar Saba",
+   "Kiryat Ata",
+   "Lod",
+   "Modi'in-Maccabim-Re'ut",
+   "Nahariya",
+   "Nazareth",
+   "Netanya",
+   "Petah Tikva",
+   "Ra'anana",
+   "Rahat",
+   "Ramat Gan",
+   "Ramla",
+   "Rehovot",
+   "Rishon LeZion",
+   "Rosh HaAyin",
+   "Tel Aviv"
+  ],
+  "xh": [
+   "IJerusalem"
+  ],
+  "yo": [
+   "Aṣdodu",
+   "Jerúsálẹ́mù"
+  ],
+  "zh": [
+   "亞實基倫",
+   "佩塔提克瓦",
+   "內坦亞",
+   "内坦亚",
+   "卢德",
+   "吉夫阿塔伊姆",
+   "哈代拉",
+   "巴特亚姆",
+   "巴特亞姆",
+   "拉哈特",
+   "拉姆拉",
+   "拉馬特甘",
+   "拉马特甘",
+   "拿撒勒",
+   "海尔兹利亚",
+   "海法",
+   "海爾茲利亞",
+   "特拉維夫",
+   "特拉维夫",
+   "盧德",
+   "納哈里亞",
+   "纳哈里亚",
+   "罗什艾因",
+   "羅什艾因",
+   "耶路撒冷",
+   "莫迪因-馬卡比姆-雷烏特",
+   "萨瓦村",
+   "薩瓦村",
+   "貝內貝拉克",
+   "貝爾謝巴",
+   "貝特謝梅什",
+   "賴阿南納",
+   "贝内贝拉克",
+   "贝尔谢巴",
+   "贝特谢梅什",
+   "赖阿南纳",
+   "里雄莱锡安",
+   "里雄萊錫安",
+   "阿什凯隆",
+   "阿什杜德",
+   "阿塔市",
+   "阿富拉",
+   "雷霍沃特",
+   "霍德沙龍",
+   "霍德沙龙",
+   "霍隆"
+  ],
+  "zu": [
+   "IYerusalem"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Knesset",
+   "Lys van kabinette van Israel"
+  ],
+  "ar": [
+   "المحكمة العليا في إسرائيل",
+   "بنك إسرائيل",
+   "كنيست",
+   "مجلس وزراء إسرائيل"
+  ],
+  "az": [
+   "Knesset"
+  ],
+  "be": [
+   "Кабінет міністраў Ізраіля",
+   "Кнесет"
+  ],
+  "bg": [
+   "Банка на Израел",
+   "Кнесет"
+  ],
+  "bn": [
+   "ইসরায়েলের মন্ত্রিপরিষদ",
+   "নেসেট",
+   "ব্যাংক ইসরায়েল"
+  ],
+  "bs": [
+   "Kneset"
+  ],
+  "ca": [
+   "Banc d'Israel",
+   "Kenésset",
+   "Tribunal Suprem d'Israel",
+   "govern d'Israel"
+  ],
+  "ckb": [
+   "بانکی ئیسرائیل",
+   "کنێسێت"
+  ],
+  "cs": [
+   "Banka Izraele",
+   "Kneset",
+   "Nejvyšší soud Státu Izrael",
+   "vláda Státu Izrael"
+  ],
+  "cy": [
+   "Cabined Israel",
+   "Y Knesset"
+  ],
+  "da": [
+   "Bank of Israel",
+   "Israels regering",
+   "Knesset"
+  ],
+  "de": [
+   "Israelische Zentralbank",
+   "Knesset",
+   "Oberstes Gericht Israels",
+   "israelisches Kabinett"
+  ],
+  "el": [
+   "Ανώτατο Δικαστήριο του Ισραήλ",
+   "Κνέσετ",
+   "Κυβέρνηση του Ισραήλ",
+   "Τράπεζα του Ισραήλ"
+  ],
+  "en": [
+   "Bank of Israel",
+   "Cabinet of Israel",
+   "Israeli Supreme Court",
+   "Knesset"
+  ],
+  "eo": [
+   "Banko de Israelo",
+   "Domo de Justeco Plejalta de Israelo",
+   "Kneset",
+   "Registaro de Israelo"
+  ],
+  "es": [
+   "Banco de Israel",
+   "Corte Suprema de Israel",
+   "Gabinete de Israel",
+   "Knéset"
+  ],
+  "et": [
+   "Iisraeli Ülemkohus",
+   "Knesset"
+  ],
+  "eu": [
+   "Israelgo Auzitegi Gorena",
+   "Knesset"
+  ],
+  "fa": [
+   "بانک اسرائیل",
+   "دادگاه عالی اسرائیل",
+   "کابینه اسرائیل",
+   "کنست"
+  ],
+  "fi": [
+   "Israelin hallitus",
+   "Israelin korkein oikeus",
+   "Knesset"
+  ],
+  "fr": [
+   "Cour suprême d'Israël",
+   "Knesset",
+   "banque d'Israël",
+   "gouvernement d'Israël"
+  ],
+  "ga": [
+   "Banc Iosrael",
+   "Cúirt Uachtarach Iosrael",
+   "Knesset"
+  ],
+  "gl": [
+   "Goberno de Israel",
+   "Knesset",
+   "Tribunal Supremo de Israel"
+  ],
+  "he": [
+   "בית המשפט העליון של ישראל",
+   "בנק ישראל",
+   "הכנסת",
+   "ממשלת ישראל"
+  ],
+  "hi": [
+   "इस्राएल के बैंक",
+   "इस्राएल के सुप्रीम कोर्ट",
+   "कनेसेट"
+  ],
+  "hr": [
+   "Kneset"
+  ],
+  "ht": [
+   "Knesset"
+  ],
+  "hu": [
+   "Izrael kormánya",
+   "Kneszet"
+  ],
+  "hy": [
+   "Իսրայելի բանկ",
+   "Իսրայելի գերագույն դատարան",
+   "Իսրայելի նախարարների կաբինետ",
+   "Քնեսեթ"
+  ],
+  "id": [
+   "Knesset",
+   "Mahkamah Agung Israel"
+  ],
+  "is": [
+   "Knesset"
+  ],
+  "it": [
+   "Bank of Israel",
+   "Corte Suprema di Israele",
+   "Governo di Israele",
+   "Knesset"
+  ],
+  "ja": [
+   "イスラエルの内閣",
+   "イスラエル最高裁判所",
+   "イスラエル銀行",
+   "クネセト"
+  ],
+  "ka": [
+   "ქნესეთი"
+  ],
+  "kk": [
+   "Кнессет"
+  ],
+  "ko": [
+   "이스라엘 내각",
+   "이스라엘 은행",
+   "이스라엘 최고 법원",
+   "크네셋"
+  ],
+  "ku": [
+   "Knesset"
+  ],
+  "lt": [
+   "Knesetas"
+  ],
+  "lv": [
+   "Izraēlas banka",
+   "Knesets"
+  ],
+  "mg": [
+   "Knesset"
+  ],
+  "mk": [
+   "Банка на Израел",
+   "Кнесет",
+   "влада на Израел"
+  ],
+  "ml": [
+   "കനെസറ്റ്"
+  ],
+  "mn": [
+   "Кнессет"
+  ],
+  "mr": [
+   "क्नेसेट"
+  ],
+  "ms": [
+   "Kabinet Israel",
+   "Knesset"
+  ],
+  "nb": [
+   "Bank of Israel",
+   "Israels høyesterett",
+   "Israels regjering",
+   "Knesset"
+  ],
+  "nl": [
+   "Bank van Israël",
+   "Hooggerechtshof van Israël",
+   "Knesset",
+   "regering van Israël"
+  ],
+  "pa": [
+   "ਕਨੈਸਤ"
+  ],
+  "pl": [
+   "Bank Izraela",
+   "Kneset",
+   "Rząd Izraela",
+   "Sąd Najwyższy w Izraelu"
+  ],
+  "pt": [
+   "Banco de Israel",
+   "Governo de Israel",
+   "Knesset",
+   "Suprema Corte de Israel"
+  ],
+  "ro": [
+   "Banca Israelului",
+   "Curtea Supremă a Israelului",
+   "Knesset",
+   "guvernul Israelului"
+  ],
+  "ru": [
+   "Банк Израиля",
+   "Верховный суд Израиля",
+   "Кабинет министров Израиля",
+   "Кнессет"
+  ],
+  "sk": [
+   "Izraelská centrálna banka",
+   "Kneset"
+  ],
+  "sl": [
+   "Banka Izraela",
+   "Kneset",
+   "Vrhovno sodišče Izraela",
+   "kabinet Izraela"
+  ],
+  "sq": [
+   "Kuvendi i Izraelit",
+   "Qeveria e Izraelit"
+  ],
+  "sr": [
+   "Банка Израела",
+   "Врховни суд Израела",
+   "Кнесет"
+  ],
+  "sv": [
+   "Knesset"
+  ],
+  "ta": [
+   "கெனெசெட்"
+  ],
+  "th": [
+   "รัฐสภาอิสราเอล"
+  ],
+  "tl": [
+   "Bangko ng Israel"
+  ],
+  "tr": [
+   "Knesset",
+   "İsrail Bankası",
+   "İsrail Yüksek Mahkemesi"
+  ],
+  "uk": [
+   "Банк Ізраїлю",
+   "Верховний суд Ізраїлю",
+   "Кнесет",
+   "Уряд Ізраїлю"
+  ],
+  "ur": [
+   "کابینہ اسرائیل",
+   "کنیست"
+  ],
+  "uz": [
+   "Isroil banki"
+  ],
+  "vi": [
+   "Knesset",
+   "Ngân hàng Israel"
+  ],
+  "zh": [
+   "以色列内阁",
+   "以色列国会",
+   "以色列國會",
+   "以色列最高法院",
+   "以色列銀行",
+   "以色列银行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Isaac Herzog"
+  ],
+  "am": [
+   "ይስሐቅ ሄርዞዝ"
+  ],
+  "ar": [
+   "إسحاق هرتسوغ",
+   "غادي أيزنكوت"
+  ],
+  "az": [
+   "Qadi Ayzenkot",
+   "İsaak Hersoq"
+  ],
+  "be": [
+   "Іцхак Герцаг",
+   "Гадзі Айзенкот"
+  ],
+  "bg": [
+   "Ицхак Херцог"
+  ],
+  "bn": [
+   "আইজ্যাক হারজোগ",
+   "গাদি আইজেনকোট"
+  ],
+  "ca": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "ckb": [
+   "ئایزک ھێرزۆگ",
+   "گادی ئایزنکۆت"
+  ],
+  "cs": [
+   "Gadi Eizenkot",
+   "Jicchak Herzog"
+  ],
+  "da": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "de": [
+   "Gadi Eisenkot",
+   "Jitzchak Herzog"
+  ],
+  "el": [
+   "Γκάντι Άιζενκοτ",
+   "Ισαάκ Χέρτζογκ"
+  ],
+  "en": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "eo": [
+   "Gadi Eisenkot",
+   "Jicĥak Hercog"
+  ],
+  "es": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "et": [
+   "Gadi Eisenkot",
+   "Yitzhak Herzog"
+  ],
+  "eu": [
+   "Isaac Herzog"
+  ],
+  "fa": [
+   "اسحاق هرتزوگ",
+   "گادی آیزنکوت"
+  ],
+  "fi": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "fr": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "ga": [
+   "Gadi Eisenkott",
+   "Isaac Herzog"
+  ],
+  "gl": [
+   "Isaac Herzog"
+  ],
+  "ha": [
+   "Gadi Eisenkot"
+  ],
+  "he": [
+   "גדי איזנקוט",
+   "יצחק הרצוג"
+  ],
+  "hi": [
+   "इसहाक़ हेर्त्सोग",
+   "गादी आइज़ेनकोत"
+  ],
+  "hu": [
+   "Gadi Ejzenkot",
+   "Isaac Herzog"
+  ],
+  "hy": [
+   "Գադի Այզենկոտ",
+   "Իցխակ Հերցոգ"
+  ],
+  "id": [
+   "Gadi Eizenkot",
+   "Isaac Herzog"
+  ],
+  "is": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "it": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "ja": [
+   "アイザック・ヘルツォーク",
+   "ガディ・エイゼンコット"
+  ],
+  "ka": [
+   "გადი აიზენკოტი",
+   "იცხაკ ჰერცოგი"
+  ],
+  "kk": [
+   "Гади Айзенкот",
+   "Ицхак Герцог"
+  ],
+  "kl": [
+   "Gadi Eisenkot"
+  ],
+  "km": [
+   "ហ្គាឌី អៃសិនកូត",
+   "អ៊ីសាក ហឺហ្សក"
+  ],
+  "ko": [
+   "가디 아이젠코트",
+   "이츠하크 헤어초크"
+  ],
+  "ku": [
+   "Îzak Herzog"
+  ],
+  "lb": [
+   "Gadi Eizenkot",
+   "Jitzchak Herzog"
+  ],
+  "lo": [
+   "ກາດີ ໄອເຊັນຄອດ",
+   "ໄອຊັກ ເຮີຊອກ"
+  ],
+  "lt": [
+   "Isaac Herzog"
+  ],
+  "lv": [
+   "Gadi Eizenkots",
+   "Ichaks Hercogs"
+  ],
+  "mg": [
+   "Isaac Herzog"
+  ],
+  "mk": [
+   "Ицхак Херцок"
+  ],
+  "mn": [
+   "Ицхак Херцог"
+  ],
+  "mr": [
+   "आयझॅक हेर्झोग"
+  ],
+  "ms": [
+   "Isaac Herzog"
+  ],
+  "mt": [
+   "Isaac Herzog"
+  ],
+  "my": [
+   "ဂါဒီ အိုင်ဇန်ကော့",
+   "အိုင်ဆက် ဟာဇော့ဂ်"
+  ],
+  "nb": [
+   "Yitzhak Herzog"
+  ],
+  "ne": [
+   "गादी आइजेनकोट"
+  ],
+  "nl": [
+   "Gadi Eizenkot",
+   "Isaac Herzog"
+  ],
+  "pl": [
+   "Gadi Eisenkot",
+   "Yitzhak Herzog"
+  ],
+  "pt": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "ro": [
+   "Gadi Eizenkot",
+   "Isaac Herzog"
+  ],
+  "ru": [
+   "Гади Айзенкот",
+   "Ицхак Герцог"
+  ],
+  "si": [
+   "ගාදී අයිසෙන්කෝත්"
+  ],
+  "sk": [
+   "Gadi Eizenkot",
+   "Jicchak Herzog"
+  ],
+  "sl": [
+   "Gadi Ajzenkot",
+   "Jicak Hercog"
+  ],
+  "sq": [
+   "Isaac Herzog"
+  ],
+  "sr": [
+   "Гади Ајзенкот",
+   "Исак Херцог"
+  ],
+  "sv": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "sw": [
+   "Isaac Herzog"
+  ],
+  "ta": [
+   "காடி ஐசன்கோட்"
+  ],
+  "tg": [
+   "Годи Айзенкот",
+   "Итсҳак Ҳерсог"
+  ],
+  "th": [
+   "กาดี อัยเซ็นก็อต",
+   "อิซัค เฮอร์ซ็อค"
+  ],
+  "tr": [
+   "Gadi Eyzenkot",
+   "İzak Hertzog"
+  ],
+  "tt": [
+   "Ицхак Герцог"
+  ],
+  "uk": [
+   "Іцхак Герцоґ",
+   "Ґаді Айзенкот"
+  ],
+  "ur": [
+   "اسحاق ہرتزوگ",
+   "گادی آئزن کوٹ"
+  ],
+  "vi": [
+   "Gadi Eisenkot",
+   "Isaac Herzog"
+  ],
+  "zh": [
+   "加迪·艾森科特",
+   "艾萨克·赫尔佐格"
+  ]
+ }
+}

@@ -1,0 +1,2323 @@
+{
+ "code": "LB",
+ "fiche": "Q822",
+ "nom": {
+  "af": [
+   "Libanon"
+  ],
+  "am": [
+   "ሊባኖስ"
+  ],
+  "ar": [
+   "لبنان"
+  ],
+  "az": [
+   "Livan"
+  ],
+  "be": [
+   "Ліван"
+  ],
+  "bg": [
+   "Ливан"
+  ],
+  "bn": [
+   "লেবানন"
+  ],
+  "bo": [
+   "ལེ་པ་ནོན།"
+  ],
+  "bs": [
+   "Liban"
+  ],
+  "ca": [
+   "Líban"
+  ],
+  "ckb": [
+   "لوبنان"
+  ],
+  "cs": [
+   "Libanon"
+  ],
+  "cy": [
+   "Libanus"
+  ],
+  "da": [
+   "Libanon"
+  ],
+  "de": [
+   "Libanon"
+  ],
+  "dv": [
+   "ލުބުނާން"
+  ],
+  "dz": [
+   "ལེ་བཱ་ནཱོན་"
+  ],
+  "el": [
+   "Λίβανος"
+  ],
+  "en": [
+   "Lebanon"
+  ],
+  "eo": [
+   "Libano"
+  ],
+  "es": [
+   "Líbano"
+  ],
+  "et": [
+   "Liibanon"
+  ],
+  "eu": [
+   "Libano"
+  ],
+  "fa": [
+   "لبنان"
+  ],
+  "fi": [
+   "Libanon"
+  ],
+  "fo": [
+   "Libanon"
+  ],
+  "fr": [
+   "Liban"
+  ],
+  "ga": [
+   "an Liobáin"
+  ],
+  "gl": [
+   "Líbano"
+  ],
+  "gn": [
+   "Lívano"
+  ],
+  "gu": [
+   "લેબેનાન"
+  ],
+  "ha": [
+   "Lebanon"
+  ],
+  "he": [
+   "לבנון"
+  ],
+  "hi": [
+   "लेबनॉन"
+  ],
+  "hr": [
+   "Libanon"
+  ],
+  "ht": [
+   "Liban"
+  ],
+  "hu": [
+   "Libanon"
+  ],
+  "hy": [
+   "Լիբանան"
+  ],
+  "id": [
+   "Lebanon"
+  ],
+  "ig": [
+   "Lebanon"
+  ],
+  "is": [
+   "Líbanon"
+  ],
+  "it": [
+   "Libano"
+  ],
+  "ja": [
+   "レバノン"
+  ],
+  "ka": [
+   "ლიბანი"
+  ],
+  "kk": [
+   "Ливан"
+  ],
+  "kl": [
+   "Lebanon"
+  ],
+  "km": [
+   "លីបង់"
+  ],
+  "kn": [
+   "ಲೆಬನಾನ್"
+  ],
+  "ko": [
+   "레바논"
+  ],
+  "ku": [
+   "Libnan"
+  ],
+  "ky": [
+   "Ливан"
+  ],
+  "lb": [
+   "Libanon"
+  ],
+  "lo": [
+   "ປະເທດເລບານອນ"
+  ],
+  "lt": [
+   "Libanas"
+  ],
+  "lv": [
+   "Libāna"
+  ],
+  "mg": [
+   "Libana"
+  ],
+  "mi": [
+   "Repanona"
+  ],
+  "mk": [
+   "Либан"
+  ],
+  "ml": [
+   "ലെബനാൻ"
+  ],
+  "mn": [
+   "Ливан"
+  ],
+  "mr": [
+   "लेबेनॉन"
+  ],
+  "ms": [
+   "Lubnan"
+  ],
+  "mt": [
+   "Libanu"
+  ],
+  "my": [
+   "လက်ဘနွန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Libanon"
+  ],
+  "ne": [
+   "लेवनान"
+  ],
+  "nl": [
+   "Libanon"
+  ],
+  "om": [
+   "Libaanon"
+  ],
+  "pa": [
+   "ਲਿਬਨਾਨ"
+  ],
+  "pl": [
+   "Liban"
+  ],
+  "ps": [
+   "لېبنان"
+  ],
+  "pt": [
+   "Líbano"
+  ],
+  "qu": [
+   "Libanu"
+  ],
+  "ro": [
+   "Liban"
+  ],
+  "ru": [
+   "Ливан"
+  ],
+  "rw": [
+   "Libani"
+  ],
+  "sd": [
+   "لبنان"
+  ],
+  "si": [
+   "ලෙබනන් සමුහාණ්ඩුව"
+  ],
+  "sk": [
+   "Libanon"
+  ],
+  "sl": [
+   "Libanon"
+  ],
+  "sm": [
+   "Lepanona"
+  ],
+  "sn": [
+   "Lebanon"
+  ],
+  "so": [
+   "Lubnaan"
+  ],
+  "sq": [
+   "Libani"
+  ],
+  "sr": [
+   "Либан"
+  ],
+  "sv": [
+   "Libanon"
+  ],
+  "sw": [
+   "Lebanoni"
+  ],
+  "ta": [
+   "லெபனான்"
+  ],
+  "te": [
+   "లెబనాన్"
+  ],
+  "tg": [
+   "Лубнон"
+  ],
+  "th": [
+   "ประเทศเลบานอน"
+  ],
+  "tk": [
+   "Liwan"
+  ],
+  "tl": [
+   "Lebanon"
+  ],
+  "to": [
+   "Lepanoni"
+  ],
+  "tr": [
+   "Lübnan"
+  ],
+  "tt": [
+   "Ливан"
+  ],
+  "ug": [
+   "لىۋان"
+  ],
+  "uk": [
+   "Ліван"
+  ],
+  "ur": [
+   "لبنان"
+  ],
+  "uz": [
+   "Livan"
+  ],
+  "vi": [
+   "Liban"
+  ],
+  "yo": [
+   "Lẹ́bánọ́nì"
+  ],
+  "zh": [
+   "黎巴嫩"
+  ],
+  "zu": [
+   "i-Lebanon"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "الجمهورية اللبنانية",
+   "الجمهوريّة اللبنانيّة"
+  ],
+  "ca": [
+   "República libanesa"
+  ],
+  "ckb": [
+   "کۆماری لوبنان"
+  ],
+  "cs": [
+   "Libanonská republika"
+  ],
+  "de": [
+   "Libanesische Republik"
+  ],
+  "en": [
+   "Lebanese Republic",
+   "Lubnan",
+   "Republic of Lebanon",
+   "State of Lebanon",
+   "lb"
+  ],
+  "eo": [
+   "Libana Respubliko",
+   "Respubliko Libano"
+  ],
+  "es": [
+   "República Libanesa"
+  ],
+  "et": [
+   "Liibanoni Vabariik"
+  ],
+  "fi": [
+   "Libanonin tasavalta"
+  ],
+  "fr": [
+   "République libanaise"
+  ],
+  "ga": [
+   "An Liobáin"
+  ],
+  "gl": [
+   "República Libanesa"
+  ],
+  "hi": [
+   "लेबनान"
+  ],
+  "hu": [
+   "Libanoni Köztársaság"
+  ],
+  "id": [
+   "Republik Lebanon"
+  ],
+  "it": [
+   "Reppublica del Libano",
+   "Repubblica Libanese",
+   "Repubblica del Libano"
+  ],
+  "ja": [
+   "レバノン共和国"
+  ],
+  "kn": [
+   "ಲೆಬನನ್"
+  ],
+  "ms": [
+   "Republik Lubnan",
+   "lb",
+   "🇱🇧"
+  ],
+  "mt": [
+   "Repubblika Libaniża"
+  ],
+  "nb": [
+   "Republikken Libanon"
+  ],
+  "ne": [
+   "लेबनान"
+  ],
+  "nl": [
+   "Libaneese Republiek",
+   "Republiek Libanon"
+  ],
+  "pt": [
+   "República do Líbano"
+  ],
+  "ro": [
+   "Republica Libaneză",
+   "Statul Liban"
+  ],
+  "ru": [
+   "Ближневосточная Швейцария",
+   "Ливанская Республика"
+  ],
+  "sk": [
+   "Libanonská republika"
+  ],
+  "sl": [
+   "Libanonska republika"
+  ],
+  "sv": [
+   "Republiken Libanon"
+  ],
+  "tr": [
+   "Lübnan Cumhuriyeti",
+   "lb"
+  ],
+  "tt": [
+   "Лөбнан"
+  ],
+  "uk": [
+   "Ліва́нська Респу́бліка"
+  ],
+  "vi": [
+   "Lebanon"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "لبناني",
+   "لبنانية",
+   "لبنانيون"
+  ],
+  "bn": [
+   "লেবানীয়"
+  ],
+  "de": [
+   "Libanese",
+   "Libanesin"
+  ],
+  "en": [
+   "Lebanese"
+  ],
+  "fr": [
+   "Libanais",
+   "Libanaise"
+  ],
+  "ga": [
+   "Liobánach"
+  ],
+  "he": [
+   "לבנוני",
+   "לבנונית"
+  ],
+  "hu": [
+   "libanoni"
+  ],
+  "it": [
+   "libanese",
+   "libanesi"
+  ],
+  "ms": [
+   "orang Lubnan"
+  ],
+  "nb": [
+   "libaneser"
+  ],
+  "pt": [
+   "libanês"
+  ],
+  "ro": [
+   "libanez",
+   "libanezi",
+   "libaneză"
+  ],
+  "ru": [
+   "ливанец",
+   "ливанка"
+  ],
+  "sv": [
+   "libanesisk"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Beiroet"
+  ],
+  "am": [
+   "ቤይሩት"
+  ],
+  "ar": [
+   "بيروت"
+  ],
+  "az": [
+   "Beyrut"
+  ],
+  "be": [
+   "Бейрут"
+  ],
+  "bg": [
+   "Бейрут"
+  ],
+  "bn": [
+   "বৈরুত"
+  ],
+  "bo": [
+   "པེ་རུ་ཐེ།"
+  ],
+  "bs": [
+   "Bejrut"
+  ],
+  "ca": [
+   "Beirut"
+  ],
+  "ckb": [
+   "بەیرووت"
+  ],
+  "cs": [
+   "Bejrút"
+  ],
+  "cy": [
+   "Beirut"
+  ],
+  "da": [
+   "Beirut"
+  ],
+  "de": [
+   "Beirut"
+  ],
+  "el": [
+   "Βηρυτός"
+  ],
+  "en": [
+   "Beirut"
+  ],
+  "eo": [
+   "Bejruto"
+  ],
+  "es": [
+   "Beirut"
+  ],
+  "et": [
+   "Beirut"
+  ],
+  "eu": [
+   "Beirut"
+  ],
+  "fa": [
+   "بیروت"
+  ],
+  "fi": [
+   "Beirut"
+  ],
+  "fo": [
+   "Beirut"
+  ],
+  "fr": [
+   "Beyrouth"
+  ],
+  "ga": [
+   "Béiriút"
+  ],
+  "gl": [
+   "Beirut"
+  ],
+  "gn": [
+   "Beirut"
+  ],
+  "gu": [
+   "બેરૂત"
+  ],
+  "ha": [
+   "Berut"
+  ],
+  "he": [
+   "ביירות"
+  ],
+  "hi": [
+   "बेरूत"
+  ],
+  "hr": [
+   "Beirut"
+  ],
+  "ht": [
+   "Bewout"
+  ],
+  "hu": [
+   "Bejrút"
+  ],
+  "hy": [
+   "Բեյրութ"
+  ],
+  "id": [
+   "Beirut"
+  ],
+  "is": [
+   "Beirút"
+  ],
+  "it": [
+   "Beirut"
+  ],
+  "ja": [
+   "ベイルート"
+  ],
+  "ka": [
+   "ბეირუთი"
+  ],
+  "kk": [
+   "Бейрут"
+  ],
+  "kl": [
+   "Beirut"
+  ],
+  "kn": [
+   "ಬೈರುತ್"
+  ],
+  "ko": [
+   "베이루트"
+  ],
+  "ku": [
+   "Bêrût"
+  ],
+  "ky": [
+   "Бейрут"
+  ],
+  "lb": [
+   "Beirut"
+  ],
+  "lt": [
+   "Beirutas"
+  ],
+  "lv": [
+   "Beirūta"
+  ],
+  "mg": [
+   "Beirut"
+  ],
+  "mk": [
+   "Бејрут"
+  ],
+  "ml": [
+   "ബെയ്റൂത്ത്"
+  ],
+  "mn": [
+   "Бейрут"
+  ],
+  "mr": [
+   "बैरूत"
+  ],
+  "ms": [
+   "Beirut"
+  ],
+  "mt": [
+   "Bejrut"
+  ],
+  "my": [
+   "ဘေရွတ်မြို့"
+  ],
+  "nb": [
+   "Beirut"
+  ],
+  "ne": [
+   "बेरुत"
+  ],
+  "nl": [
+   "Beiroet"
+  ],
+  "pa": [
+   "ਬੇਰੂਤ"
+  ],
+  "pl": [
+   "Bejrut"
+  ],
+  "ps": [
+   "بېروت"
+  ],
+  "pt": [
+   "Beirute"
+  ],
+  "qu": [
+   "Beyrut"
+  ],
+  "ro": [
+   "Beirut"
+  ],
+  "ru": [
+   "Бейрут"
+  ],
+  "sd": [
+   "بيروت"
+  ],
+  "si": [
+   "බේරුට්"
+  ],
+  "sk": [
+   "Bejrút"
+  ],
+  "sl": [
+   "Bejrut"
+  ],
+  "sm": [
+   "Peiruta"
+  ],
+  "sn": [
+   "Beirut"
+  ],
+  "so": [
+   "Beyruut"
+  ],
+  "sq": [
+   "Bejrut"
+  ],
+  "sr": [
+   "Бејрут"
+  ],
+  "sv": [
+   "Beirut"
+  ],
+  "sw": [
+   "Beirut"
+  ],
+  "ta": [
+   "பைறூத்து"
+  ],
+  "te": [
+   "బేరూత్"
+  ],
+  "tg": [
+   "Байрут"
+  ],
+  "th": [
+   "เบรุต"
+  ],
+  "tk": [
+   "Beýrut"
+  ],
+  "tl": [
+   "Beirut"
+  ],
+  "to": [
+   "Peiluti"
+  ],
+  "tr": [
+   "Beyrut"
+  ],
+  "tt": [
+   "Бәйрут"
+  ],
+  "ug": [
+   "بەيرۇت"
+  ],
+  "uk": [
+   "Бейрут"
+  ],
+  "ur": [
+   "بیروت"
+  ],
+  "uz": [
+   "Bayrut"
+  ],
+  "vi": [
+   "Beirut"
+  ],
+  "yo": [
+   "Beirut"
+  ],
+  "zh": [
+   "貝魯特",
+   "贝鲁特"
+  ],
+  "zu": [
+   "i-Beirut"
+  ]
+ },
+ "region": {
+  "ar": [
+   "محافظة البقاع",
+   "محافظة الجنوب",
+   "محافظة الشمال",
+   "محافظة النبطية",
+   "محافظة بيروت",
+   "محافظة جبل لبنان"
+  ],
+  "az": [
+   "Beyrut mühafəzəsi",
+   "Biqa mühafəzəsi",
+   "Cəbəl Lübnan mühafəzəsi",
+   "Nəbətiyyə mühafəzəsi",
+   "Şimal mühafəzəsi",
+   "Əl-Cənub mühafəzəsi"
+  ],
+  "be": [
+   "Горны Ліван",
+   "Паўночны Ліван",
+   "Правінцыя Бейрут",
+   "Правінцыя Бекаа",
+   "Правінцыя Паўднёвы Ліван"
+  ],
+  "bg": [
+   "Бейрут",
+   "Бекаа",
+   "Горен Ливан",
+   "Набатия",
+   "Северен Ливан",
+   "Южен Ливан"
+  ],
+  "bn": [
+   "উত্তর গভর্নোরেট",
+   "নাবাতিয়েহ গভর্নোরেট",
+   "বৈরুত গভর্নোরেট",
+   "মাউন্ট লেবানন গভর্নোরেট"
+  ],
+  "ca": [
+   "Governació de la Bekaa",
+   "Governació del Líban-Nord",
+   "governació de Beirut",
+   "governació de Nabatieh",
+   "governació del Líban-Sud",
+   "governació del Mont Líban"
+  ],
+  "ckb": [
+   "پارێزگای باشوور",
+   "پارێزگای باکوور",
+   "پارێزگای بیقاع",
+   "پارێزگای بەیرووت",
+   "پارێزگای نەبتیە",
+   "پارێزگای کێوی لوبنان"
+  ],
+  "cs": [
+   "Bejrútský guvernorát",
+   "Bikáa",
+   "Horský Libanon",
+   "Jižní Libanon",
+   "Nabatíja",
+   "Severní Libanon"
+  ],
+  "da": [
+   "Beirut Governorate",
+   "Mount Lebanon Governorate",
+   "Nabatieh Governorate",
+   "North Governorate"
+  ],
+  "de": [
+   "Beirut",
+   "Bekaa",
+   "Gouvernement Libanonberg",
+   "Gouvernement Nord-Libanon",
+   "Gouvernement Süd-Libanon",
+   "Nabatäa"
+  ],
+  "el": [
+   "Κυβερνείο της Βηρυτού",
+   "Κυβερνείο της Μπεκάα",
+   "Κυβερνείο του Όρους Λιβάνου",
+   "Κυβερνείο του Νότιου Λιβάνου",
+   "Ναμπατιέχ",
+   "Νορθ Γκοβερνοράτε"
+  ],
+  "en": [
+   "Beirut Governorate",
+   "Beqaa Governorate",
+   "Mount Lebanon Governorate",
+   "Nabatieh Governorate",
+   "North Governorate",
+   "South Governorate"
+  ],
+  "eo": [
+   "Gubernio Bejruto",
+   "Gubernio Lebanono",
+   "Norda Gubernio",
+   "Suda Gubernio",
+   "gubernio Nabatieh"
+  ],
+  "es": [
+   "Gobernación de Becá",
+   "Gobernación de Beirut",
+   "Gobernación de Nabatiye",
+   "Gobernación del Monte Líbano",
+   "Líbano-Norte",
+   "Líbano-Sur"
+  ],
+  "et": [
+   "An-Nabaţīyah' kubernerkond",
+   "Bekaa kubernerkond",
+   "Lõuna-Liibanoni kubernerkond",
+   "Mägi-Liibanon",
+   "Põhja-Liibanon"
+  ],
+  "eu": [
+   "Beiruteko eskualdea",
+   "Bekaa eskualdea",
+   "Hegoaldeko eskualdea",
+   "Iparraldeko eskualdea",
+   "Libano Mendiko eskualdea",
+   "Nabatiehko eskualdea"
+  ],
+  "fa": [
+   "استان بقاع",
+   "استان بیروت",
+   "استان جبل لبنان",
+   "استان جنوبی لبنان",
+   "استان شمالی لبنان",
+   "استان نبطیه"
+  ],
+  "fi": [
+   "Beiruin kuvernoraatti",
+   "Bekaan laakson hallintoalue",
+   "Etelä-Libanonin hallintoalue",
+   "Mount Lebanonin kuvernoraatti",
+   "Nabatîyén alue",
+   "North kuvernoraatti"
+  ],
+  "fr": [
+   "Bekaa",
+   "Gouvernorat du Liban-Sud",
+   "Liban-Nord",
+   "Nabatieh",
+   "gouvernorat de Beyrouth",
+   "gouvernorat du Mont-Liban"
+  ],
+  "gl": [
+   "Gobernación de Al-Biqa",
+   "Líbano Setentrional"
+  ],
+  "gu": [
+   "નબેટીયેહ ગવર્નોરેટ",
+   "નોર્થ ગવર્નોરેટ",
+   "બેરુત ગવર્નોરેટ",
+   "માઉન્ટ લેબનોન ગવર્નોરેટ"
+  ],
+  "he": [
+   "אל-בקאע",
+   "מחוז ביירות",
+   "מחוז דרום לבנון",
+   "מחוז הר הלבנון",
+   "מחוז נבטייה",
+   "צפון לבנון"
+  ],
+  "hi": [
+   "उत्तर प्रान्त",
+   "जबल लिबनान​ प्रान्त",
+   "दक्षिण प्रान्त",
+   "नबतीये प्रान्त",
+   "बेक़आ प्रान्त",
+   "बेयरूत प्रान्त"
+  ],
+  "hu": [
+   "Bekaa kormányzóság",
+   "Dél kormányzóság",
+   "Libanon-hegy kormányzóság",
+   "Nabatijja kormányzóság",
+   "Észak kormányzóság"
+  ],
+  "hy": [
+   "Բեկաայի մարզ",
+   "Բեյրութի մարզ",
+   "Լեռնային Լիբանան",
+   "Հարավային Լիբանան",
+   "Նաբատիայի մարզ",
+   "Շապթին"
+  ],
+  "id": [
+   "Kegubernuran Beirut",
+   "Kegubernuran Bekaa",
+   "Kegubernuran Gunung Lebanon",
+   "Kegubernuran Nabatiye",
+   "Kegubernuran Selatan",
+   "Kegubernuran Utara"
+  ],
+  "it": [
+   "governatorato del Monte Libano",
+   "governatorato del Nord Libano",
+   "governatorato del Sud Libano",
+   "governatorato della Beqa'",
+   "governatorato di Beirut",
+   "governatorato di Nabatiye"
+  ],
+  "ja": [
+   "ナバティーエ県",
+   "ベイルート県",
+   "ベッカー県",
+   "北レバノン県",
+   "南レバノン県",
+   "山岳レバノン県"
+  ],
+  "ka": [
+   "ბეირუთის მუჰაფაზა",
+   "ბექაას მუჰაფაზა",
+   "მთიანი ლიბანის მუჰაფაზა",
+   "ნაბათიეს მუჰაფაზა",
+   "სამხრეთის მუჰაფაზა",
+   "ჩრდილოეთის მუჰაფაზა"
+  ],
+  "kn": [
+   "ಉತ್ತರ ರಾಜ್ಯಪಾಲಿಕೆ",
+   "ನಬತಿಹ ಗವರ್ನೇಟ್",
+   "ಬೈರುತ್ ಗವರ್ನೇಟ್",
+   "ಮೌಂಟ್ ಲೆಬನಾನ್ ಗವರ್ನೇಟ್"
+  ],
+  "ko": [
+   "나바티예주",
+   "남부주",
+   "레바논산주",
+   "베이루트주",
+   "베카주",
+   "북부주"
+  ],
+  "lt": [
+   "Beiruto muchafaza",
+   "Bekos muchafaza",
+   "Kalnų Libano muchafaza",
+   "Nabatijos muchafaza",
+   "Pietų Libano muchafaza",
+   "Šiaurės Libano muchafaza"
+  ],
+  "lv": [
+   "Beirūtas muhāfaza",
+   "Bekaas muhāfaza",
+   "Dienvidu muhāfaza",
+   "Kalnu Libānas muhāfaza",
+   "Nabatijas muhāfaza",
+   "Ziemeļlibānas muhāfaza"
+  ],
+  "mr": [
+   "उत्तर गव्हर्नोरेट",
+   "नबाटीयेचे गव्हर्नोरेट",
+   "बेरूत राज्यपाल",
+   "माउंट लेबनॉन गव्हर्नोरेट"
+  ],
+  "ms": [
+   "Kegabenoran Beirut",
+   "Kegabenoran Beqaa",
+   "Kegabenoran Gunung Lubnan",
+   "Kegabenoran Nabatieh",
+   "Kegabenoran Selatan",
+   "Kegabenoran Utara"
+  ],
+  "mt": [
+   "Governorat ta' Beqaa",
+   "Governorat tan-Nofsinhar"
+  ],
+  "nb": [
+   "Beirut-guvernementet",
+   "Guvernementet Bekaa",
+   "Guvernementet Nabatiye",
+   "Libanonfjellene",
+   "Nord-Libanon"
+  ],
+  "nl": [
+   "Beiroet",
+   "Beka",
+   "Gouvernement Zuid",
+   "Libanongebergte",
+   "Nabatiye",
+   "Noord"
+  ],
+  "pl": [
+   "Bekaa",
+   "Dystrykt Południowy",
+   "Dystrykt Północny",
+   "Gubernatorstwo An-Nabatija",
+   "Gubernatorstwo Bejrut",
+   "Gubernatorstwo Dżabal Lubnan"
+  ],
+  "pt": [
+   "Beirute",
+   "Beqaa",
+   "Líbano Meridional",
+   "Líbano Setentrional",
+   "Monte Líbano",
+   "Nabatiye"
+  ],
+  "ro": [
+   "Guvernoratul Beirut",
+   "Guvernoratul Beqaa",
+   "Guvernoratul Liban de Nord",
+   "Guvernoratul Libanul de Sud",
+   "Guvernoratul Munții Liban",
+   "Guvernoratul Nabatiye"
+  ],
+  "ru": [
+   "Бейрут",
+   "Бекаа",
+   "Горный Ливан",
+   "Набатия",
+   "Северный Ливан",
+   "Южный Ливан"
+  ],
+  "si": [
+   "උතුරු පළාත",
+   "නබටියෙහ් පළාත",
+   "බේරූට් පළාත",
+   "මවුන්ට් ලෙබනන් පළාත"
+  ],
+  "sk": [
+   "Bejrút"
+  ],
+  "sl": [
+   "Beka",
+   "Gora Libanon",
+   "Guvernat Bejrut",
+   "Južni guvernat",
+   "Provinca Nabatieh",
+   "Severni Libanon"
+  ],
+  "sr": [
+   "Бејрут (област)"
+  ],
+  "sv": [
+   "Bekaa",
+   "Guvernementet Beirut",
+   "Libanonbergen",
+   "Nabatiye",
+   "Norra Libanon",
+   "Södra Libanon"
+  ],
+  "ta": [
+   "தெற்கு ஆளுநரகம்",
+   "நபாதி ஆளுநரகம்",
+   "பெக்கா ஆளுநரகம்",
+   "பெய்ரூத் கவர்னரேட்",
+   "லெபனான் மலை ஆளுநரகம்",
+   "வடக்கு ஆளுநரகம்"
+  ],
+  "te": [
+   "ఉత్తర గవర్నరేట్",
+   "నాబాటీ గవర్నరేట్",
+   "బీరట్ గవర్నరేట్",
+   "మౌంట్ లెబనాన్ గవర్నరేట్"
+  ],
+  "tg": [
+   "Вилояти Байрут",
+   "Вилояти Биқоъ",
+   "Вилояти Кӯҳи Лубнон",
+   "Вилояти Набатия",
+   "Вилояти Шимол",
+   "Вилояти Ҷануб"
+  ],
+  "th": [
+   "เขตผู้ว่าเลบานอนเหนือ",
+   "เบรุต",
+   "เมาท์ เลบานอน โกเวอโนเรท"
+  ],
+  "tr": [
+   "Beyrut ili",
+   "Bikâ ili",
+   "Cebel-i Lübnan İli",
+   "Cenub ili",
+   "Nebatiye ili",
+   "Şimal İli"
+  ],
+  "tt": [
+   "Бекаа мухафазасы",
+   "Көньяк Ливан",
+   "Таулы Ливан",
+   "Төньяк Ливан"
+  ],
+  "uk": [
+   "Бейрут (провінція)",
+   "Бекаа",
+   "Гірський Ліван",
+   "Набатія",
+   "Південний Ліван",
+   "Північний Ліван"
+  ],
+  "ur": [
+   "محافظہ بقاع",
+   "محافظہ بیروت",
+   "محافظہ جبل لبنان",
+   "محافظہ جنوبی",
+   "محافظہ شمالی",
+   "محافظہ نبطیہ"
+  ],
+  "uz": [
+   "Janubiy Livan muhofazasi",
+   "Shimoliy Livan muhofazasi",
+   "Togʻli Livan muhofazasi"
+  ],
+  "vi": [
+   "Beirut",
+   "Beqaa",
+   "Nabatieh",
+   "Núi Liban",
+   "Tỉnh Bắc",
+   "Tỉnh Nam"
+  ],
+  "zh": [
+   "北部省",
+   "南部省",
+   "奈拜提耶省",
+   "貝卡省",
+   "貝魯特省",
+   "贝卡省",
+   "贝鲁特省",
+   "黎巴嫩山省"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Beiroet",
+   "Sidon",
+   "Tirus"
+  ],
+  "am": [
+   "ቤይሩት",
+   "ጢሮስ"
+  ],
+  "ar": [
+   "أميون",
+   "القاع",
+   "النبطية",
+   "بعلبك",
+   "بيروت",
+   "جونيه",
+   "زحلة",
+   "صور",
+   "صيدا",
+   "طرابلس",
+   "مرجعيون"
+  ],
+  "az": [
+   "Beyrut",
+   "Bəəlbək",
+   "Cuniyə",
+   "Nəbətiyyə",
+   "Sayda",
+   "Sur",
+   "Tripoli",
+   "Zəhlə"
+  ],
+  "be": [
+   "Баальбек",
+   "Бейрут",
+   "Захле",
+   "Сайда",
+   "Трыпалі",
+   "Тыр",
+   "Эн-Набатыя"
+  ],
+  "bg": [
+   "Баалбек",
+   "Бейрут",
+   "Захла",
+   "Набатиех",
+   "Сидон",
+   "Тир",
+   "Триполи"
+  ],
+  "bn": [
+   "আমিইউন",
+   "জউনিএহ",
+   "তায়রে",
+   "ত্রিপলি",
+   "নাবাতিয়ে",
+   "বালাবেক",
+   "বৈরুত",
+   "যাহ্লে",
+   "সিডন"
+  ],
+  "bo": [
+   "པེ་རུ་ཐེ།"
+  ],
+  "bs": [
+   "Bejrut",
+   "Tir"
+  ],
+  "ca": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Marjayoun",
+   "Nabatieh",
+   "Qaa",
+   "Sidó",
+   "Tir",
+   "Trípoli",
+   "Zahlé"
+  ],
+  "ckb": [
+   "بەعلبەک",
+   "بەیرووت",
+   "تەرابلوس",
+   "سوور"
+  ],
+  "cs": [
+   "Baalbek",
+   "Bejrút",
+   "Džunija",
+   "Sidón",
+   "Tripolis",
+   "Týros",
+   "Zahlé"
+  ],
+  "cy": [
+   "Beirut",
+   "Sidon",
+   "Tripoli",
+   "Tyrus"
+  ],
+  "da": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Marjayoun",
+   "Nabatieh",
+   "Saida",
+   "Tripoli",
+   "Tyr",
+   "Zahlé"
+  ],
+  "de": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Kah",
+   "Mardsch Uyun",
+   "Nabatäa",
+   "Sidon",
+   "Tripoli",
+   "Tyros",
+   "Zahlé"
+  ],
+  "el": [
+   "Αμιούν",
+   "Βηρυτός",
+   "Ζάχλε",
+   "Κάα",
+   "Μαρτζαγιούν",
+   "Μπάαλμπεκ",
+   "Ναμπατίγια",
+   "Σιδώνα",
+   "Τζουνίγια",
+   "Τρίπολη",
+   "Τύρος"
+  ],
+  "en": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Marjayoun",
+   "Nabatieh",
+   "Qaa",
+   "Sidon",
+   "Tripoli",
+   "Tyre",
+   "Zahlé"
+  ],
+  "eo": [
+   "Baalbek",
+   "Bejruto",
+   "Cidono",
+   "Jounieh",
+   "Nabatieh",
+   "Tiro",
+   "Tripolo"
+  ],
+  "es": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Joünié",
+   "Maryayún",
+   "Nabatiye",
+   "Sidón",
+   "Tiro",
+   "Trípoli",
+   "Zahlé"
+  ],
+  "et": [
+   "An-Nabaţīyah at-Taḩtā",
+   "Ba‘labakk",
+   "Beirut",
+   "Marji‘yūn",
+   "Siidon",
+   "Tripoli",
+   "Tüüros",
+   "Zaḩlah"
+  ],
+  "eu": [
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Nabatieh",
+   "Sidon",
+   "Tiro",
+   "Tripoli",
+   "Zahleh"
+  ],
+  "fa": [
+   "أمیون",
+   "بعلبک",
+   "بیروت",
+   "جونیه",
+   "زحله",
+   "صور",
+   "صیدا",
+   "طرابلس",
+   "قاع",
+   "مرجعیون",
+   "نبطیه"
+  ],
+  "fi": [
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Marjayoun",
+   "Nabatîyé",
+   "Sidon",
+   "Tripoli",
+   "Tyros",
+   "Zahlé"
+  ],
+  "fo": [
+   "Beirut"
+  ],
+  "fr": [
+   "Amioun",
+   "Baalbek",
+   "Beyrouth",
+   "Jounieh",
+   "Marjayoun",
+   "Nabatieh",
+   "Qaa",
+   "Sidon",
+   "Tripoli",
+   "Tyr",
+   "Zahlé"
+  ],
+  "ga": [
+   "An Tuír",
+   "Béiriút",
+   "Jounieh",
+   "Nabatieh",
+   "Qaa",
+   "Siodón",
+   "Tripilí"
+  ],
+  "gl": [
+   "Al-Qa",
+   "Baalbek",
+   "Beirut",
+   "Sahla",
+   "Sidón",
+   "Tiro",
+   "Trípoli"
+  ],
+  "gn": [
+   "Beirut"
+  ],
+  "gu": [
+   "ઝાહલે",
+   "ટાયર",
+   "ત્રિપોલી",
+   "બેરૂત"
+  ],
+  "ha": [
+   "Berut",
+   "Tyre"
+  ],
+  "he": [
+   "א-נבטיה",
+   "אל-קאע",
+   "אמיון",
+   "ביירות",
+   "בעלבכ",
+   "ג'וניה",
+   "זחלה",
+   "טריפולי",
+   "מרג' עיון",
+   "צידון",
+   "‏צוֹר‎"
+  ],
+  "hi": [
+   "अमियून",
+   "क़ा",
+   "ज़हले",
+   "जूनिये",
+   "त्रिपोली",
+   "नबतिये",
+   "बालबेक",
+   "बेरूत",
+   "मरजायून",
+   "सिदोन",
+   "सूर"
+  ],
+  "hr": [
+   "Baalbek",
+   "Beirut",
+   "Sidon",
+   "Tir",
+   "Tripoli"
+  ],
+  "ht": [
+   "Bewout"
+  ],
+  "hu": [
+   "Baalbek",
+   "Bejrút",
+   "Szidón",
+   "Tripoli",
+   "Türosz"
+  ],
+  "hy": [
+   "Ամիոն",
+   "Բաալբեկ",
+   "Բեյրութ",
+   "Զահլե",
+   "Ջունիա",
+   "Սայդա",
+   "Տյուրոս",
+   "Տրիպոլի",
+   "ալ-Նաբատիա"
+  ],
+  "id": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Nabatieh",
+   "Sidon",
+   "Tirus",
+   "Tripoli",
+   "Zahlé"
+  ],
+  "is": [
+   "Beirút",
+   "Sídon",
+   "Týros"
+  ],
+  "it": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Kah",
+   "Marjayoun",
+   "Nabatiye",
+   "Sidone",
+   "Tiro",
+   "Tripoli",
+   "Zahle"
+  ],
+  "ja": [
+   "アミュン",
+   "サイダ",
+   "ザーレ",
+   "ジュニーエ",
+   "ティルス",
+   "トリポリ",
+   "ナバティーエ",
+   "バールベック",
+   "ベイルート"
+  ],
+  "ka": [
+   "ბაალბექი",
+   "ბეირუთი",
+   "ზაჰლა",
+   "სიდონი",
+   "ტვიროსი",
+   "ტრიპოლი",
+   "ჯუნია"
+  ],
+  "kk": [
+   "Бағлабек",
+   "Бейрут"
+  ],
+  "kl": [
+   "Beirut",
+   "Sidon",
+   "Tripoli",
+   "Tyre",
+   "Zahlé"
+  ],
+  "km": [
+   "ក្រុងស៊ីដូន"
+  ],
+  "kn": [
+   "ಜಹ್ಲೆ",
+   "ಟೈರ್",
+   "ತ್ರಿಪೊಲಿ",
+   "ಬಾಲ್ಬೆಕ್",
+   "ಬೈರುತ್"
+  ],
+  "ko": [
+   "나바티예",
+   "바알베크",
+   "베이루트",
+   "시돈",
+   "자흘레",
+   "주니에",
+   "트리폴리",
+   "티레"
+  ],
+  "ku": [
+   "Bêrût",
+   "Sîdon",
+   "Trablûs",
+   "Tîr"
+  ],
+  "ky": [
+   "Баальбек",
+   "Бейрут"
+  ],
+  "lb": [
+   "Beirut",
+   "Sidon"
+  ],
+  "lt": [
+   "Amionas",
+   "Baalbekas",
+   "Beirutas",
+   "Džunija",
+   "Marjajunas",
+   "Nabatija",
+   "Sidonas",
+   "Tripolis",
+   "Tyras",
+   "Zahlė"
+  ],
+  "lv": [
+   "Baalbeka",
+   "Beirūta",
+   "Nabatija",
+   "Saida",
+   "Sūra",
+   "Tripole",
+   "Zehla",
+   "Žūnija"
+  ],
+  "mg": [
+   "Beirut",
+   "Sidôna",
+   "Tirosy",
+   "Tripoli (Libana)"
+  ],
+  "mk": [
+   "Џунија",
+   "Балбек",
+   "Бејрут",
+   "Сидон",
+   "Тир"
+  ],
+  "ml": [
+   "ടൈർ",
+   "ട്രിപ്പൊളി",
+   "ബാൽബെക്ക്",
+   "ബെയ്റൂത്ത്"
+  ],
+  "mn": [
+   "Бейрут"
+  ],
+  "mr": [
+   "झेलइ",
+   "टायर",
+   "त्रिपोली",
+   "बैरूत"
+  ],
+  "ms": [
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Nabatieh",
+   "Sidon",
+   "Tripoli",
+   "Tyre",
+   "Zahlé"
+  ],
+  "mt": [
+   "Baalbek",
+   "Bejrut",
+   "Jounieh",
+   "Tripoli",
+   "Tyre"
+  ],
+  "my": [
+   "တိုင်ယာမြို့ ၊ လက်ဘနွန်",
+   "ဘားလ်ဘက်ခ်မြို့",
+   "ဘေရွတ်မြို့"
+  ],
+  "nb": [
+   "Amioun",
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Marjayoun",
+   "Nabatiye",
+   "Sayda",
+   "Tripoli",
+   "Tyr",
+   "Zahle"
+  ],
+  "ne": [
+   "टायर",
+   "बालबेक",
+   "बेरुत"
+  ],
+  "nl": [
+   "Amioun",
+   "Baalbek",
+   "Beiroet",
+   "Jounieh",
+   "Marjeyoun",
+   "Nabatiye",
+   "Qaa",
+   "Sidon",
+   "Tripoli",
+   "Tyrus",
+   "Zahleh"
+  ],
+  "pa": [
+   "ਬੇਰੂਤ"
+  ],
+  "pl": [
+   "Amjun",
+   "An-Nabatija",
+   "Baalbek",
+   "Bejrut",
+   "Dżunija",
+   "Mardż Ujun",
+   "Sydon",
+   "Trypolis",
+   "Tyr",
+   "Zahla"
+  ],
+  "ps": [
+   "بالبېک",
+   "بېروت"
+  ],
+  "pt": [
+   "Amioun",
+   "Baalbek",
+   "Beirute",
+   "Jounieh",
+   "Marjayoun",
+   "Nabatia",
+   "Nabatiye",
+   "Sídon",
+   "Tiro",
+   "Trípoli",
+   "Zahlé"
+  ],
+  "qu": [
+   "Beyrut"
+  ],
+  "ro": [
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Sidon",
+   "Tir",
+   "Tripoli",
+   "Zahlé"
+  ],
+  "ru": [
+   "Амион",
+   "Баальбек",
+   "Бейрут",
+   "Джуния",
+   "Захла",
+   "Мардж-Уюн",
+   "Сайда",
+   "Сур",
+   "Триполи",
+   "Эль-Каа",
+   "Эн-Набатия"
+  ],
+  "sd": [
+   "بيروت"
+  ],
+  "si": [
+   "ටයිරේ",
+   "ට්‍රිපොලි",
+   "බේරුට්",
+   "සහිලේ"
+  ],
+  "sk": [
+   "Baalbek",
+   "Bejrút",
+   "Súr",
+   "Tripolis"
+  ],
+  "sl": [
+   "Amjun",
+   "Baalbek",
+   "Bejrut",
+   "Jounieh",
+   "Mardš Ujun",
+   "Sidon",
+   "Tir",
+   "Tripoli",
+   "Zahlé"
+  ],
+  "sm": [
+   "Peiruta"
+  ],
+  "sn": [
+   "Beirut"
+  ],
+  "so": [
+   "Beyruut",
+   "Sayda"
+  ],
+  "sq": [
+   "Bejrut",
+   "Tripoli"
+  ],
+  "sr": [
+   "Џуније",
+   "Амјун",
+   "Баалбек",
+   "Бејрут",
+   "Захле",
+   "Марџ Ујун",
+   "Набатија",
+   "Сидон",
+   "Тир",
+   "Триполи"
+  ],
+  "sv": [
+   "Amioûn",
+   "Baalbek",
+   "Beirut",
+   "Juniya",
+   "Marjayoûn",
+   "Nabatiye",
+   "Sayda",
+   "Tripoli",
+   "Tyros",
+   "Zahle"
+  ],
+  "sw": [
+   "Baalbek",
+   "Beirut",
+   "Sidoni",
+   "Tiro"
+  ],
+  "ta": [
+   "சஹலே",
+   "சிதோன்",
+   "தயர்",
+   "திரிப்பொலி",
+   "நபாத்தியா",
+   "பால்பெக்",
+   "பைறூத்து"
+  ],
+  "te": [
+   "జాహ్లే",
+   "టైర్",
+   "ట్రిపోలి",
+   "బేరూత్"
+  ],
+  "tg": [
+   "Байрут",
+   "Баълабак",
+   "Заҳла",
+   "Набатия",
+   "Сайдо",
+   "Сур",
+   "Таробулус-аш-Шом",
+   "Ҷуния"
+  ],
+  "th": [
+   "ซาเล่",
+   "ตริโปลี",
+   "บะอ์ละบักก์",
+   "เบรุต",
+   "ไซดอน",
+   "ไทร์"
+  ],
+  "tk": [
+   "Beýrut"
+  ],
+  "tl": [
+   "Beirut",
+   "Tiro",
+   "Tripoli, Libano",
+   "Zahlé"
+  ],
+  "to": [
+   "Peiluti"
+  ],
+  "tr": [
+   "Balebek",
+   "Beyrut",
+   "Cuniye",
+   "Nebatiye",
+   "Sayda",
+   "Sur",
+   "Trablusşam",
+   "Zahle"
+  ],
+  "tt": [
+   "Баальбек борынгы каласы",
+   "Бәйрут",
+   "Сайда каласы",
+   "Сур шәһәре",
+   "Триполи шәһәре"
+  ],
+  "ug": [
+   "بەئلەبەك",
+   "بەيرۇت",
+   "تەرابۇلۇس (لۇبنان)",
+   "سۇر",
+   "سەيدا"
+  ],
+  "uk": [
+   "Баальбек",
+   "Бейрут",
+   "Джунія",
+   "Захла",
+   "Марджаюн",
+   "Набатія",
+   "Сідон",
+   "Триполі",
+   "Тір"
+  ],
+  "ur": [
+   "القاع",
+   "النبطیہ، لبنان",
+   "امیون",
+   "بعلبک",
+   "بیروت",
+   "جونیہ",
+   "زحلہ",
+   "صور",
+   "صیدا",
+   "طرابلس الشام",
+   "مرجعیون، لبنان"
+  ],
+  "uz": [
+   "Bayrut",
+   "Baʼlabak",
+   "Juniya",
+   "Saydo",
+   "Sur",
+   "Tarobulus ash-Shom",
+   "Zahla"
+  ],
+  "vi": [
+   "Baalbek",
+   "Beirut",
+   "Jounieh",
+   "Nabatieh",
+   "Tripoli",
+   "Týros",
+   "Zahlé"
+  ],
+  "yo": [
+   "Beirut"
+  ],
+  "zh": [
+   "奈拜提耶",
+   "巴勒貝克",
+   "巴勒贝克",
+   "扎赫勒",
+   "朱尼耶",
+   "的黎波里",
+   "艾姆云",
+   "艾姆雲",
+   "苏尔",
+   "貝魯特",
+   "賽達",
+   "贝鲁特",
+   "赛达",
+   "迈尔季欧云",
+   "邁爾季歐雲"
+  ],
+  "zu": [
+   "i-Beirut"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "مجلس النواب اللبناني",
+   "مصرف لبنان"
+  ],
+  "az": [
+   "Livan Nümayəndələr Palatası"
+  ],
+  "bg": [
+   "Централна банка на Ливан"
+  ],
+  "ca": [
+   "Banque du Liban",
+   "Parlament del Líban"
+  ],
+  "cs": [
+   "Národní shromáždění Libanonu"
+  ],
+  "cy": [
+   "Senedd Libanus"
+  ],
+  "de": [
+   "Banque du Liban",
+   "Nationalversammlung"
+  ],
+  "el": [
+   "Βουλή των Αντιπροσώπων"
+  ],
+  "en": [
+   "Banque du Liban",
+   "Parliament of Lebanon"
+  ],
+  "eo": [
+   "Banko de Libano",
+   "Ĉambro de Deputitoj de Libano"
+  ],
+  "es": [
+   "Asamblea Nacional de Líbano",
+   "Banco del Líbano"
+  ],
+  "et": [
+   "Liibanoni parlament"
+  ],
+  "eu": [
+   "Libanoko Parlamentua"
+  ],
+  "fa": [
+   "بانک لبنان",
+   "مجلس نمایندگان لبنان"
+  ],
+  "fi": [
+   "Libanonin parlamentti"
+  ],
+  "fr": [
+   "Assemblée nationale du Liban",
+   "Banque du Liban"
+  ],
+  "ga": [
+   "Banque du Liban",
+   "Parlaimint na Liobáine"
+  ],
+  "he": [
+   "בנק לבנון",
+   "הפרלמנט הלבנוני"
+  ],
+  "hy": [
+   "Banque du Liban"
+  ],
+  "id": [
+   "Parlemen Lebanon"
+  ],
+  "ig": [
+   "Banque du Liban"
+  ],
+  "it": [
+   "Assemblea nazionale",
+   "Banca del Libano"
+  ],
+  "ja": [
+   "国民議会"
+  ],
+  "ko": [
+   "레바논 의회"
+  ],
+  "ms": [
+   "Banque du Liban"
+  ],
+  "nb": [
+   "Libanons bank",
+   "Libanons parlament"
+  ],
+  "nl": [
+   "Nationale Vergadering"
+  ],
+  "pl": [
+   "Zgromadzenie Narodowe"
+  ],
+  "pt": [
+   "Parlamento do Líbano"
+  ],
+  "ro": [
+   "Banca Libanului"
+  ],
+  "ru": [
+   "Банк Ливана",
+   "Национальная ассамблея Ливана"
+  ],
+  "sk": [
+   "Libanonská banka"
+  ],
+  "sr": [
+   "Банка Либана"
+  ],
+  "sv": [
+   "Libanons parlament"
+  ],
+  "tr": [
+   "Lübnan Parlamentosu"
+  ],
+  "tt": [
+   "Ливан банкы",
+   "Ливан милли ассамблеясе"
+  ],
+  "uk": [
+   "Банк Лівану"
+  ],
+  "vi": [
+   "Nghị viện Liban"
+  ],
+  "zh": [
+   "黎巴嫩国会",
+   "黎巴嫩國會",
+   "黎巴嫩銀行",
+   "黎巴嫩银行"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Joseph Aoun"
+  ],
+  "ar": [
+   "جوزاف عون",
+   "نواف سلام"
+  ],
+  "az": [
+   "Cozef Aun"
+  ],
+  "bn": [
+   "জোসেফ আউন",
+   "নাওয়াফ সালাম"
+  ],
+  "ca": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "ckb": [
+   "جۆزێف عەون"
+  ],
+  "cs": [
+   "Joseph Aoun",
+   "Naváf Salám"
+  ],
+  "de": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "el": [
+   "Ζοζέφ Αούν",
+   "Ναουάφ Σαλάμ"
+  ],
+  "en": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "eo": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "es": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "et": [
+   "Jūzīf ʻAwn"
+  ],
+  "eu": [
+   "Joseph Aoun"
+  ],
+  "fa": [
+   "جوزف عون",
+   "نواف سلام"
+  ],
+  "fi": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "fr": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "ga": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "gl": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "ha": [
+   "Joseph Aoun"
+  ],
+  "he": [
+   "ג'וזף עאון",
+   "נוואף סלאם"
+  ],
+  "hi": [
+   "जोसेफ औन",
+   "नवाफ सलाम"
+  ],
+  "hu": [
+   "Dzsúzíf Aún"
+  ],
+  "hy": [
+   "Ժոզեֆ Աուն"
+  ],
+  "id": [
+   "Joseph Aoun (Jenderal)",
+   "Nawaf Salam"
+  ],
+  "it": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "ja": [
+   "ジョゼフ・アウン",
+   "ナワーフ・サラーム"
+  ],
+  "ka": [
+   "ჯოზეფ აუნი"
+  ],
+  "ko": [
+   "조지프 아운"
+  ],
+  "lb": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "lt": [
+   "Joseph Aoun"
+  ],
+  "lv": [
+   "Žozefs Auns"
+  ],
+  "mk": [
+   "Жозеф Аун"
+  ],
+  "ms": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "nb": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "nl": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "pa": [
+   "ਜੋਸਫ ਆਉਨ"
+  ],
+  "pl": [
+   "Joseph Khalil Aoun",
+   "Nawaf Salam"
+  ],
+  "ps": [
+   "جوزیف عون"
+  ],
+  "pt": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "ro": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "ru": [
+   "Жозеф Аун",
+   "Наваф Салам"
+  ],
+  "sk": [
+   "Joseph Aoun"
+  ],
+  "sl": [
+   "Joseph Aoun"
+  ],
+  "sq": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "sr": [
+   "Џозеф Аун",
+   "Наваф Салам"
+  ],
+  "sv": [
+   "Joseph Aoun",
+   "Nawaf Salam"
+  ],
+  "tg": [
+   "Ҷозеф Аун"
+  ],
+  "th": [
+   "นาวาฟ สลาม",
+   "โฌแซ็ฟ อาอูน"
+  ],
+  "tr": [
+   "Nevvaf Selam",
+   "Yusuf Avn"
+  ],
+  "tt": [
+   "Жозеф Гаун"
+  ],
+  "uk": [
+   "Жозеф Аун",
+   "Наваф Салам"
+  ],
+  "ur": [
+   "جوزاف عون",
+   "نواف سلام"
+  ],
+  "vi": [
+   "Joseph Aoun"
+  ],
+  "zh": [
+   "約瑟夫·奧恩",
+   "納瓦夫·薩拉姆",
+   "约瑟夫·奥恩",
+   "纳瓦夫·萨拉姆"
+  ]
+ }
+}

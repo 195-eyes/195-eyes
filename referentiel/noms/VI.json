@@ -1,0 +1,912 @@
+{
+ "code": "VI",
+ "fiche": "Q11703",
+ "nom": {
+  "af": [
+   "Maagde-eilande van die Verenigde State"
+  ],
+  "am": [
+   "የአሜሪካ ቪርጂን ደሴቶች"
+  ],
+  "ar": [
+   "جزر العذراء الولايات المتحدة"
+  ],
+  "az": [
+   "Amerika Virgin adaları"
+  ],
+  "be": [
+   "Амерыканскія Віргінскія астравы"
+  ],
+  "bg": [
+   "Американски Вирджински острови"
+  ],
+  "bn": [
+   "মার্কিন ভার্জিন দ্বীপপুঞ্জ"
+  ],
+  "bs": [
+   "Američka Djevičanska ostrva"
+  ],
+  "ca": [
+   "Illes Verges dels Estats Units"
+  ],
+  "ckb": [
+   "دوورگەکانی ڤیرجینیای ئەمریکا"
+  ],
+  "cs": [
+   "Americké Panenské ostrovy"
+  ],
+  "cy": [
+   "Ynysoedd Americanaidd y Wyryf"
+  ],
+  "da": [
+   "Amerikanske Jomfruøer"
+  ],
+  "de": [
+   "Amerikanische Jungferninseln"
+  ],
+  "dv": [
+   "އެމެރިކާގެ ވާޖިން ޖަޒީރާ"
+  ],
+  "el": [
+   "Παρθένες Νήσοι των Ηνωμένων Πολιτειών"
+  ],
+  "en": [
+   "United States Virgin Islands"
+  ],
+  "eo": [
+   "Usonaj Virgulininsuloj"
+  ],
+  "es": [
+   "Islas Vírgenes de los Estados Unidos"
+  ],
+  "et": [
+   "USA Neitsisaared"
+  ],
+  "eu": [
+   "Birjina Uharte estatubatuarrak"
+  ],
+  "fa": [
+   "جزایر ویرجین ایالات متحده"
+  ],
+  "fi": [
+   "Yhdysvaltain Neitsytsaaret"
+  ],
+  "fo": [
+   "Amerikonsku Jómfrúoyggjar"
+  ],
+  "fr": [
+   "îles Vierges des États-Unis"
+  ],
+  "ga": [
+   "Oileáin Mheiriceánacha na Maighdean"
+  ],
+  "gl": [
+   "Illas Virxes dos Estados Unidos"
+  ],
+  "he": [
+   "איי הבתולה של ארצות הברית"
+  ],
+  "hi": [
+   "संयुक्त राज्य वर्जिन द्वीपसमूह"
+  ],
+  "hr": [
+   "Američki Djevičanski otoci"
+  ],
+  "ht": [
+   "Il Vièj Etazini"
+  ],
+  "hu": [
+   "Amerikai Virgin-szigetek"
+  ],
+  "hy": [
+   "Ամերիկյան Վիրջինյան կղզիներ"
+  ],
+  "id": [
+   "Kepulauan Virgin Amerika Serikat"
+  ],
+  "is": [
+   "Bandarísku Jómfrúaeyjar"
+  ],
+  "it": [
+   "Isole Vergini degli Stati Uniti"
+  ],
+  "ja": [
+   "アメリカ領ヴァージン諸島"
+  ],
+  "ka": [
+   "აშშ-ის ვირჯინის კუნძულები"
+  ],
+  "kk": [
+   "Американ Вирджин Аралдары"
+  ],
+  "ko": [
+   "미국령 버진아일랜드"
+  ],
+  "ku": [
+   "Giravên Vîrjîn ên Dewletên Yekbûyî yên Amerîkayê"
+  ],
+  "ky": [
+   "Америкалык Виргин аралдары"
+  ],
+  "lb": [
+   "Amerikanesch Joffereninselen"
+  ],
+  "lt": [
+   "Mergelių Salos"
+  ],
+  "lv": [
+   "ASV Virdžīnas"
+  ],
+  "mk": [
+   "Американски Девствени Острови"
+  ],
+  "ml": [
+   "യുനൈറ്റഡ് സ്റ്റേറ്റ്സ് വിർജിൻ ദ്വീപുകൾ"
+  ],
+  "mr": [
+   "यु.एस. व्हर्जिन द्वीपसमूह"
+  ],
+  "ms": [
+   "Kepulauan Virgin Amerika Syarikat"
+  ],
+  "mt": [
+   "Gżejjer Verġni tal-Istati Uniti"
+  ],
+  "nb": [
+   "De amerikanske Jomfruøyer"
+  ],
+  "nl": [
+   "Amerikaanse Maagdeneilanden"
+  ],
+  "pa": [
+   "ਸੰਯੁਕਤ ਰਾਜ ਵਰਜਿਨ ਟਾਪੂ"
+  ],
+  "pl": [
+   "Wyspy Dziewicze Stanów Zjednoczonych"
+  ],
+  "ps": [
+   "امريکا متحده ايالاتو ويرجين ټاپوګان"
+  ],
+  "pt": [
+   "Ilhas Virgens Americanas"
+  ],
+  "ro": [
+   "Insulele Virgine Americane"
+  ],
+  "ru": [
+   "Американские Виргинские Острова"
+  ],
+  "rw": [
+   "Ibirwa bya Virigini bya Leta Zunze Ubumwe"
+  ],
+  "si": [
+   "එක්සත් ජනපද වර්ජින් දූපත්"
+  ],
+  "sk": [
+   "Americké Panenské ostrovy"
+  ],
+  "sl": [
+   "Ameriški Deviški otoki"
+  ],
+  "sq": [
+   "Ishujt e Virgjër të Shteteve të Bashkuara"
+  ],
+  "sr": [
+   "Америчка Девичанска острва"
+  ],
+  "sv": [
+   "Amerikanska Jungfruöarna"
+  ],
+  "sw": [
+   "Visiwa vya Virgin vya Marekani"
+  ],
+  "ta": [
+   "அமெரிக்க கன்னித் தீவுகள்"
+  ],
+  "te": [
+   "యునైటెడ్ స్టేట్స్ వర్జిన్ ఐలండ్స్"
+  ],
+  "tg": [
+   "Ҷазираҳои Вирҷиния"
+  ],
+  "th": [
+   "หมู่เกาะเวอร์จินของสหรัฐอเมริกา"
+  ],
+  "tl": [
+   "US Virgin Islands"
+  ],
+  "to": [
+   "ʻOtumotu Vilikini fakaʻamelika"
+  ],
+  "tr": [
+   "ABD Virjin Adaları"
+  ],
+  "tt": [
+   "Америка Виргин утраулары"
+  ],
+  "ug": [
+   "ئامېرىكىغا قاراشلىق ۋىرگىن تاقىم ئاراللىرى"
+  ],
+  "uk": [
+   "Американські Віргінські Острови"
+  ],
+  "ur": [
+   "امریکی جزائر ورجن"
+  ],
+  "uz": [
+   "Amerikaning Virgin orollari"
+  ],
+  "vi": [
+   "Quần đảo Virgin thuộc Mỹ"
+  ],
+  "yo": [
+   "Àwọn Erékùṣù Wúndíá ti Amẹ́ríkà"
+  ],
+  "zh": [
+   "美属维尔京群岛",
+   "美屬維京群島",
+   "美屬維爾京群島"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Amerikaanse Maagde-eilande"
+  ],
+  "ar": [
+   "الجزر العذراء الأمريكيه",
+   "جزر العذراء الأمريكية"
+  ],
+  "ca": [
+   "Illes Verges Americanes"
+  ],
+  "de": [
+   "Jungferninseln der Vereinigten Staaten",
+   "US-Jungferninseln"
+  ],
+  "el": [
+   "Αμερικανικές Παρθένοι Νήσοι"
+  ],
+  "en": [
+   "American Virgin Islands",
+   "US Virgin Islands",
+   "Virgin Islands of the United States",
+   "the United States Virgin Islands"
+  ],
+  "eo": [
+   "Usonaj Virgaj Insuloj",
+   "Usonaj Virgulinsuloj"
+  ],
+  "es": [
+   "Islas Vírgenes Estadounidenses"
+  ],
+  "eu": [
+   "Birjina Uharte amerikarrak"
+  ],
+  "fr": [
+   "îles Vierges américaines",
+   "îles Vierges des É-U"
+  ],
+  "gl": [
+   "Illas Virxes Americanas",
+   "Illas Virxes Estadounidenses"
+  ],
+  "ht": [
+   "Il Vièj amerikèn",
+   "Il Vyèj Etazini",
+   "Il Vyèj amerikèn"
+  ],
+  "it": [
+   "Isole Vergini Americane",
+   "Isole Vergini Statunitensi"
+  ],
+  "ja": [
+   "アメリカ合衆国領ヴァージン諸島",
+   "合衆国領ヴァージン諸島"
+  ],
+  "kk": [
+   "Америкалық Вирджин аралдары"
+  ],
+  "lb": [
+   "US Virgin Islands"
+  ],
+  "ml": [
+   "യു.എസ്. വിർജിൻ ദ്വീപുകൾ",
+   "യു.എസ്.വി.ഐ",
+   "യുണൈറ്റഡ് സ്റ്റേറ്റ്സ് വിർജിൻ ദ്വീപുകൾ",
+   "വിർജിൻ ഐലന്റ്സ് ഓഫ് ദി യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്"
+  ],
+  "mt": [
+   "Gżejjer Verġni Amerikani"
+  ],
+  "nb": [
+   "De amerikanske jomfruøyene"
+  ],
+  "nl": [
+   "Maagdeneilanden van de Verenigde Staten"
+  ],
+  "pl": [
+   "US Virgin Islands",
+   "Virgin Islands of the United States"
+  ],
+  "pt": [
+   "Categoria:Ilhas Virgens Americanas"
+  ],
+  "ru": [
+   "Виргинские Острова (США)"
+  ],
+  "sk": [
+   "Panenské ostrovy Spojených štátov"
+  ],
+  "sl": [
+   "Deviški otoki Združenih držav"
+  ],
+  "vi": [
+   "Quần đảo Virgin thuộc Mĩ"
+  ],
+  "zh": [
+   "美屬處女群島"
+  ]
+ },
+ "habitant": {
+  "eo": [
+   "Uson-Virgulininsulano"
+  ],
+  "it": [
+   "americo-verginiana",
+   "americo-verginiane",
+   "americo-verginiani",
+   "americo-verginiano"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Charlotte Amalie"
+  ],
+  "ar": [
+   "شارلوت أمالي"
+  ],
+  "az": [
+   "Şarlotta Amaliya"
+  ],
+  "be": [
+   "Шарлота-Амалія"
+  ],
+  "bg": [
+   "Шарлот Амали"
+  ],
+  "bn": [
+   "শার্লট অ্যামেলিয়া"
+  ],
+  "bs": [
+   "Charlotte Amalie"
+  ],
+  "ca": [
+   "Charlotte Amalie"
+  ],
+  "cs": [
+   "Charlotte Amalie"
+  ],
+  "da": [
+   "Charlotte Amalie"
+  ],
+  "de": [
+   "Charlotte Amalie"
+  ],
+  "el": [
+   "Σαρλότ Αμαλί"
+  ],
+  "en": [
+   "Charlotte Amalie"
+  ],
+  "eo": [
+   "Ĉarlotamalio"
+  ],
+  "es": [
+   "Charlotte Amalie"
+  ],
+  "et": [
+   "Charlotte Amalie"
+  ],
+  "eu": [
+   "Charlotte Amalie"
+  ],
+  "fa": [
+   "شارلوت آمالی"
+  ],
+  "fi": [
+   "Charlotte Amalie"
+  ],
+  "fo": [
+   "Charlotte Amalie"
+  ],
+  "fr": [
+   "Charlotte-Amélie"
+  ],
+  "ga": [
+   "Charlotte Amalie"
+  ],
+  "gl": [
+   "Charlotte Amalie"
+  ],
+  "gu": [
+   "શેર્લોટ અમલિયા"
+  ],
+  "he": [
+   "שארלוט אמאלי"
+  ],
+  "hi": [
+   "शार्लोट अमाली"
+  ],
+  "hr": [
+   "Charlotte Amalie"
+  ],
+  "hu": [
+   "Charlotte Amalie"
+  ],
+  "hy": [
+   "Շարլոտե Ամալիե"
+  ],
+  "id": [
+   "Charlotte Amalie"
+  ],
+  "is": [
+   "Charlotte Amalie"
+  ],
+  "it": [
+   "Charlotte Amalie"
+  ],
+  "ja": [
+   "シャーロット・アマリー"
+  ],
+  "ka": [
+   "შარლოტა-ამალია"
+  ],
+  "kk": [
+   "Шарлотта-Амалия"
+  ],
+  "kn": [
+   "ಷಾರ್ಲೆಟ್ ಅಮೆಲಿಯಾ"
+  ],
+  "ko": [
+   "샬럿아말리에"
+  ],
+  "lb": [
+   "Charlotte Amalie"
+  ],
+  "lt": [
+   "Šarlotė Amalija"
+  ],
+  "lv": [
+   "Šarlote Amālija"
+  ],
+  "mk": [
+   "Шарлота Амалија"
+  ],
+  "mn": [
+   "Шарлотт Амали"
+  ],
+  "mr": [
+   "शार्लट आमेली"
+  ],
+  "ms": [
+   "Charlotte Amalie"
+  ],
+  "nb": [
+   "Charlotte Amalie"
+  ],
+  "nl": [
+   "Charlotte Amalie"
+  ],
+  "pl": [
+   "Charlotte Amalie"
+  ],
+  "pt": [
+   "Charlotte Amalie"
+  ],
+  "ro": [
+   "Charlotte Amalie"
+  ],
+  "ru": [
+   "Шарлотта-Амалия"
+  ],
+  "si": [
+   "චාලට් අමාලියා"
+  ],
+  "sk": [
+   "Charlotte Amalie"
+  ],
+  "sl": [
+   "Charlotte Amalie"
+  ],
+  "sq": [
+   "Sharlot Amalie"
+  ],
+  "sr": [
+   "Шарлота Амалија"
+  ],
+  "sv": [
+   "Charlotte Amalie"
+  ],
+  "sw": [
+   "Charlotte Amalie"
+  ],
+  "ta": [
+   "சார்லொட் அமாலீ"
+  ],
+  "te": [
+   "షాార్లోట్ అమేలీ"
+  ],
+  "th": [
+   "ชาร์ลอตต์อะมาลี"
+  ],
+  "tk": [
+   "Şarlotta Ameli"
+  ],
+  "tl": [
+   "Lungsod ng Charlotte Amalie"
+  ],
+  "to": [
+   "Sālote ʻAmalie"
+  ],
+  "tr": [
+   "Charlotte Amalie"
+  ],
+  "uk": [
+   "Шарлотта-Амалія"
+  ],
+  "ur": [
+   "شارلٹ ایملی"
+  ],
+  "uz": [
+   "Sharlot Amali"
+  ],
+  "vi": [
+   "Charlotte Amalie"
+  ],
+  "yo": [
+   "Charlotte Amalie, Àwọn Erékùṣù Wúndíá ti Amẹ́ríkà"
+  ],
+  "zh": [
+   "夏洛特-阿馬利亞",
+   "夏洛特阿马利亚"
+  ]
+ },
+ "region": {},
+ "ville": {
+  "af": [
+   "Charlotte Amalie"
+  ],
+  "ar": [
+   "شارلوت أمالي"
+  ],
+  "az": [
+   "Şarlotta Amaliya"
+  ],
+  "be": [
+   "Шарлота-Амалія"
+  ],
+  "bg": [
+   "Шарлот Амали"
+  ],
+  "bn": [
+   "শার্লট অ্যামেলিয়া"
+  ],
+  "bs": [
+   "Charlotte Amalie"
+  ],
+  "ca": [
+   "Charlotte Amalie"
+  ],
+  "cs": [
+   "Charlotte Amalie"
+  ],
+  "da": [
+   "Charlotte Amalie"
+  ],
+  "de": [
+   "Charlotte Amalie"
+  ],
+  "el": [
+   "Σαρλότ Αμαλί"
+  ],
+  "en": [
+   "Charlotte Amalie"
+  ],
+  "eo": [
+   "Ĉarlotamalio"
+  ],
+  "es": [
+   "Charlotte Amalie"
+  ],
+  "et": [
+   "Charlotte Amalie"
+  ],
+  "eu": [
+   "Charlotte Amalie"
+  ],
+  "fa": [
+   "شارلوت آمالی"
+  ],
+  "fi": [
+   "Charlotte Amalie"
+  ],
+  "fo": [
+   "Charlotte Amalie"
+  ],
+  "fr": [
+   "Charlotte-Amélie"
+  ],
+  "ga": [
+   "Charlotte Amalie"
+  ],
+  "gl": [
+   "Charlotte Amalie"
+  ],
+  "gu": [
+   "શેર્લોટ અમલિયા"
+  ],
+  "he": [
+   "שארלוט אמאלי"
+  ],
+  "hi": [
+   "शार्लोट अमाली"
+  ],
+  "hr": [
+   "Charlotte Amalie"
+  ],
+  "hu": [
+   "Charlotte Amalie"
+  ],
+  "hy": [
+   "Շարլոտե Ամալիե"
+  ],
+  "id": [
+   "Charlotte Amalie"
+  ],
+  "is": [
+   "Charlotte Amalie"
+  ],
+  "it": [
+   "Charlotte Amalie"
+  ],
+  "ja": [
+   "シャーロット・アマリー"
+  ],
+  "ka": [
+   "შარლოტა-ამალია"
+  ],
+  "kk": [
+   "Шарлотта-Амалия"
+  ],
+  "kn": [
+   "ಷಾರ್ಲೆಟ್ ಅಮೆಲಿಯಾ"
+  ],
+  "ko": [
+   "샬럿아말리에"
+  ],
+  "lb": [
+   "Charlotte Amalie"
+  ],
+  "lt": [
+   "Šarlotė Amalija"
+  ],
+  "lv": [
+   "Šarlote Amālija"
+  ],
+  "mk": [
+   "Шарлота Амалија"
+  ],
+  "mn": [
+   "Шарлотт Амали"
+  ],
+  "mr": [
+   "शार्लट आमेली"
+  ],
+  "ms": [
+   "Charlotte Amalie"
+  ],
+  "nb": [
+   "Charlotte Amalie"
+  ],
+  "nl": [
+   "Charlotte Amalie"
+  ],
+  "pl": [
+   "Charlotte Amalie"
+  ],
+  "pt": [
+   "Charlotte Amalie"
+  ],
+  "ro": [
+   "Charlotte Amalie"
+  ],
+  "ru": [
+   "Шарлотта-Амалия"
+  ],
+  "si": [
+   "චාලට් අමාලියා"
+  ],
+  "sk": [
+   "Charlotte Amalie"
+  ],
+  "sl": [
+   "Charlotte Amalie"
+  ],
+  "sq": [
+   "Sharlot Amalie"
+  ],
+  "sr": [
+   "Шарлота Амалија"
+  ],
+  "sv": [
+   "Charlotte Amalie"
+  ],
+  "sw": [
+   "Charlotte Amalie"
+  ],
+  "ta": [
+   "சார்லொட் அமாலீ"
+  ],
+  "te": [
+   "షాార్లోట్ అమేలీ"
+  ],
+  "th": [
+   "ชาร์ลอตต์อะมาลี"
+  ],
+  "tk": [
+   "Şarlotta Ameli"
+  ],
+  "tl": [
+   "Lungsod ng Charlotte Amalie"
+  ],
+  "to": [
+   "Sālote ʻAmalie"
+  ],
+  "tr": [
+   "Charlotte Amalie"
+  ],
+  "uk": [
+   "Шарлотта-Амалія"
+  ],
+  "ur": [
+   "شارلٹ ایملی"
+  ],
+  "uz": [
+   "Sharlot Amali"
+  ],
+  "vi": [
+   "Charlotte Amalie"
+  ],
+  "yo": [
+   "Charlotte Amalie, Àwọn Erékùṣù Wúndíá ti Amẹ́ríkà"
+  ],
+  "zh": [
+   "夏洛特-阿馬利亞",
+   "夏洛特阿马利亚"
+  ]
+ },
+ "institution": {
+  "ca": [
+   "Govern de les Illes Verges dels Estats Units",
+   "Parlament de les Illes Verges Nord-americanes",
+   "Tribunal Suprem de les Illes Verges Nord-americanes"
+  ],
+  "cy": [
+   "Deddfwriaeth Ynysoedd y Wyryf",
+   "Llywodraeth Ynysoedd Americanaidd y Wyryf"
+  ],
+  "en": [
+   "Government of the United States Virgin Islands",
+   "Legislature of the Virgin Islands",
+   "United States Virgin Islands Supreme Court"
+  ],
+  "eo": [
+   "Parlamento de Usonaj Virgulininsuloj",
+   "registaro de la Usonaj Virgulininsuloj"
+  ],
+  "fr": [
+   "Législature des Îles Vierges"
+  ],
+  "ga": [
+   "Rialtas Oileáin Mheiriceánacha na Maighdean"
+  ],
+  "he": [
+   "בית המחוקקים של איי הבתולה של ארצות הברית",
+   "בית המשפט העליון של איי הבתולה של ארצות הברית"
+  ],
+  "it": [
+   "Legislatura delle Isole Vergini Americane"
+  ],
+  "ja": [
+   "アメリカ領ヴァージン諸島議会"
+  ],
+  "ro": [
+   "Curtea Supremă a Insulelor Virgine Americane"
+  ],
+  "sl": [
+   "Vlada Ameriških Deviških otokov",
+   "Vrhovno sodišče Ameriških Deviških otokov",
+   "Zakonodajno telo Ameriških Deviških otokov"
+  ],
+  "th": [
+   "สภานิติบัญญัติหมู่เกาะเวอร์จิน"
+  ],
+  "tt": [
+   "Америка Виргин утраулары канунбирү җыелышы",
+   "Америка Виргин утраулары хөкүмәте",
+   "Америка Виргин утраулары югары мәхкәмәсе"
+  ],
+  "zh": [
+   "维尔京群岛议会",
+   "美属维尔京群岛政府"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "ألبرت بريان"
+  ],
+  "cs": [
+   "Albert Bryan"
+  ],
+  "da": [
+   "Albert Bryan"
+  ],
+  "de": [
+   "Albert Bryan"
+  ],
+  "el": [
+   "Άλμπερτ Μπράιαν"
+  ],
+  "en": [
+   "Albert Bryan Jr."
+  ],
+  "eo": [
+   "Albert Bryan Jr."
+  ],
+  "es": [
+   "Albert Bryan Jr."
+  ],
+  "fi": [
+   "Albert Bryan"
+  ],
+  "fr": [
+   "Albert Bryan"
+  ],
+  "ga": [
+   "Albert Bryan Jr."
+  ],
+  "he": [
+   "אלברט בריאן"
+  ],
+  "hu": [
+   "Albert Bryan"
+  ],
+  "it": [
+   "Albert Bryan Jr."
+  ],
+  "ja": [
+   "アルバート・ブライアン"
+  ],
+  "nb": [
+   "Albert Bryan"
+  ],
+  "nl": [
+   "Albert Bryan Jr."
+  ],
+  "pl": [
+   "Albert Bryan"
+  ],
+  "pt": [
+   "Albert Bryan"
+  ],
+  "sl": [
+   "Albert Bryan Jr."
+  ],
+  "sv": [
+   "Albert Bryan"
+  ],
+  "zh": [
+   "小艾伯特·布赖恩"
+  ]
+ }
+}

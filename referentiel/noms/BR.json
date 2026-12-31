@@ -1,0 +1,5930 @@
+{
+ "code": "BR",
+ "fiche": "Q155",
+ "nom": {
+  "af": [
+   "Brasilië"
+  ],
+  "am": [
+   "ብራዚል"
+  ],
+  "ar": [
+   "البرازيل"
+  ],
+  "ay": [
+   "Wrasil"
+  ],
+  "az": [
+   "Braziliya"
+  ],
+  "be": [
+   "Бразілія"
+  ],
+  "bg": [
+   "Бразилия"
+  ],
+  "bn": [
+   "ব্রাজিল"
+  ],
+  "bo": [
+   "པུ་རུ་ཟིལ།"
+  ],
+  "bs": [
+   "Brazil"
+  ],
+  "ca": [
+   "Brasil"
+  ],
+  "ckb": [
+   "بەڕازیل"
+  ],
+  "cs": [
+   "Brazílie"
+  ],
+  "cy": [
+   "Brasil"
+  ],
+  "da": [
+   "Brasilien"
+  ],
+  "de": [
+   "Brasilien"
+  ],
+  "dv": [
+   "ބުރެޒިލް"
+  ],
+  "dz": [
+   "བཱརཱ་ཛིལ་"
+  ],
+  "el": [
+   "Βραζιλία"
+  ],
+  "en": [
+   "Brazil"
+  ],
+  "eo": [
+   "Brazilo"
+  ],
+  "es": [
+   "Brasil"
+  ],
+  "et": [
+   "Brasiilia"
+  ],
+  "eu": [
+   "Brasil"
+  ],
+  "fa": [
+   "برزیل"
+  ],
+  "fi": [
+   "Brasilia"
+  ],
+  "fj": [
+   "Barasila"
+  ],
+  "fo": [
+   "Brasil"
+  ],
+  "fr": [
+   "Brésil"
+  ],
+  "ga": [
+   "an Bhrasaíl"
+  ],
+  "gl": [
+   "Brasil"
+  ],
+  "gn": [
+   "Pindoráma"
+  ],
+  "gu": [
+   "બ્રાઝિલ"
+  ],
+  "ha": [
+   "Brazil"
+  ],
+  "he": [
+   "ברזיל"
+  ],
+  "hi": [
+   "ब्राज़ील"
+  ],
+  "hr": [
+   "Brazil"
+  ],
+  "ht": [
+   "Brezil"
+  ],
+  "hu": [
+   "Brazília"
+  ],
+  "hy": [
+   "Բրազիլիա"
+  ],
+  "id": [
+   "Brasil"
+  ],
+  "ig": [
+   "Brazil"
+  ],
+  "is": [
+   "Brasilía"
+  ],
+  "it": [
+   "Brasile"
+  ],
+  "ja": [
+   "ブラジル"
+  ],
+  "ka": [
+   "ბრაზილია"
+  ],
+  "kk": [
+   "Бразилия"
+  ],
+  "kl": [
+   "Brazil"
+  ],
+  "km": [
+   "ប្រេស៊ីល"
+  ],
+  "kn": [
+   "ಬ್ರೆಜಿಲ್"
+  ],
+  "ko": [
+   "브라질"
+  ],
+  "ku": [
+   "Brezîl"
+  ],
+  "ky": [
+   "Бразилия"
+  ],
+  "lb": [
+   "Brasilien"
+  ],
+  "lo": [
+   "ປະເທດບຣາຊິນ"
+  ],
+  "lt": [
+   "Brazilija"
+  ],
+  "lv": [
+   "Brazīlija"
+  ],
+  "mg": [
+   "Brazila"
+  ],
+  "mi": [
+   "Parīhi"
+  ],
+  "mk": [
+   "Бразил"
+  ],
+  "ml": [
+   "ബ്രസീൽ"
+  ],
+  "mn": [
+   "Бразил"
+  ],
+  "mr": [
+   "ब्राझील"
+  ],
+  "ms": [
+   "Brazil"
+  ],
+  "mt": [
+   "Brażil"
+  ],
+  "my": [
+   "ဘရာဇီးနိုင်ငံ"
+  ],
+  "nb": [
+   "Brasil"
+  ],
+  "ne": [
+   "ब्राजिल"
+  ],
+  "nl": [
+   "Brazilië"
+  ],
+  "om": [
+   "Biraazil"
+  ],
+  "pa": [
+   "ਬ੍ਰਾਜ਼ੀਲ"
+  ],
+  "pl": [
+   "Brazylia"
+  ],
+  "ps": [
+   "برازیل"
+  ],
+  "pt": [
+   "Brasil"
+  ],
+  "qu": [
+   "Brasil"
+  ],
+  "rn": [
+   "Brazil"
+  ],
+  "ro": [
+   "Brazilia"
+  ],
+  "ru": [
+   "Бразилия"
+  ],
+  "rw": [
+   "Burezile"
+  ],
+  "sd": [
+   "برازيل"
+  ],
+  "si": [
+   "බ්‍රසීලය"
+  ],
+  "sk": [
+   "Brazília"
+  ],
+  "sl": [
+   "Brazilija"
+  ],
+  "sm": [
+   "Pasila"
+  ],
+  "sn": [
+   "Brazil"
+  ],
+  "so": [
+   "Barasiil"
+  ],
+  "sq": [
+   "Brazili"
+  ],
+  "sr": [
+   "Бразил"
+  ],
+  "st": [
+   "Brazil"
+  ],
+  "sv": [
+   "Brasilien"
+  ],
+  "sw": [
+   "Brazil"
+  ],
+  "ta": [
+   "பிரேசில்"
+  ],
+  "te": [
+   "బ్రెజిల్"
+  ],
+  "tg": [
+   "Бразилия"
+  ],
+  "th": [
+   "ประเทศบราซิล"
+  ],
+  "ti": [
+   "ብራዚል"
+  ],
+  "tk": [
+   "Braziliýa"
+  ],
+  "tl": [
+   "Brazil"
+  ],
+  "tn": [
+   "Brazil"
+  ],
+  "to": [
+   "Palāsili"
+  ],
+  "tr": [
+   "Brezilya"
+  ],
+  "tt": [
+   "Бразилия"
+  ],
+  "ug": [
+   "برازىلىيە"
+  ],
+  "uk": [
+   "Бразилія"
+  ],
+  "ur": [
+   "برازیل"
+  ],
+  "uz": [
+   "Braziliya"
+  ],
+  "vi": [
+   "Brasil"
+  ],
+  "xh": [
+   "Brasil"
+  ],
+  "yo": [
+   "Brasil"
+  ],
+  "zh": [
+   "巴西"
+  ],
+  "zu": [
+   "IBrazili"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Federale Republiek Brasilië",
+   "Federatiewe Republiek Brasilië"
+  ],
+  "ar": [
+   "البرازيلي",
+   "البرازیل",
+   "الجمهورية البرازيلية",
+   "برازيل",
+   "برازيلي",
+   "برازيلية",
+   "برازیل",
+   "جمهورية البرازيل الإتحادية",
+   "جمهورية البرازيل الاتحادية",
+   "شرق أمريكا الجنوبية"
+  ],
+  "bg": [
+   "Федерална република Бразилия"
+  ],
+  "bn": [
+   "বিআর",
+   "বিআরএ"
+  ],
+  "ca": [
+   "Estat brasiler",
+   "República Federativa de Brasil",
+   "República del Brasil"
+  ],
+  "cs": [
+   "Brazilská federativní republika"
+  ],
+  "de": [
+   "Föderative Republik Brasilien"
+  ],
+  "el": [
+   "Ομοσπονδιακή Δημοκρατία της Βραζιλίας"
+  ],
+  "en": [
+   "Brasil",
+   "Federative Republic of Brazil"
+  ],
+  "eo": [
+   "Br",
+   "Federacia Respubliko Brazilo"
+  ],
+  "es": [
+   "República Federativa de Brasil",
+   "República Federativa del Brasil",
+   "🇧🇷"
+  ],
+  "fa": [
+   "برازیل"
+  ],
+  "fi": [
+   "Brasilian liittotasavalta"
+  ],
+  "fr": [
+   "Amérique lusophone",
+   "Auriverde",
+   "Brazil",
+   "Bresil",
+   "Bré.",
+   "Brés.",
+   "Brésilien",
+   "Brésilienne",
+   "Brézil",
+   "République des États-Unis du Brésil",
+   "République fédérative du Brésil",
+   "la République fédérative du Brésil"
+  ],
+  "ga": [
+   "An Bhrasaíl"
+  ],
+  "gl": [
+   "República Federativa do Brasil"
+  ],
+  "gn": [
+   "Pindorama",
+   "Tetã Joaty Pindoráma",
+   "Vrasil"
+  ],
+  "hu": [
+   "Brazil Szövetségi Köztársaság"
+  ],
+  "id": [
+   "Republik Federatif Brasil",
+   "Republik Federatif Brazil"
+  ],
+  "it": [
+   "Repubblica Federativa del Brasile"
+  ],
+  "ja": [
+   "ブラジル連邦共和国",
+   "伯剌西爾",
+   "伯国"
+  ],
+  "kk": [
+   "Бразилия Федеративті Республикасы",
+   "🇧🇷"
+  ],
+  "lb": [
+   "Federativ Republik Brasilien"
+  ],
+  "mk": [
+   "Сојузна Република Бразил"
+  ],
+  "mt": [
+   "Brazil",
+   "Repubblika Federattiva tal-Brażil"
+  ],
+  "nb": [
+   "Forbundsrepublikken Brasil"
+  ],
+  "nl": [
+   "Brazilie",
+   "Federale Republiek Brazilië",
+   "Federatieve Republiek Brazilië"
+  ],
+  "pt": [
+   "Pindorama",
+   "República Federativa do Brasil"
+  ],
+  "ru": [
+   "Estados Unidos del Brazil",
+   "Федеративная Республика Бразилия"
+  ],
+  "sd": [
+   "وفاقي جمھوريہ برازيل"
+  ],
+  "sk": [
+   "Brazílska federatívna republika"
+  ],
+  "sl": [
+   "Federativna republika Brazilija"
+  ],
+  "th": [
+   "บราซิล",
+   "สหพันธ์สาธารณรัฐบราซิล"
+  ],
+  "ti": [
+   "ፈደራላዊት ሪፓብሊክ ብራዚል"
+  ],
+  "tk": [
+   "Braziliýa Federatiw Respublikasy"
+  ],
+  "tl": [
+   "Pederatibang Republika ng Brasil",
+   "Pederatibong Republika ng Brasil",
+   "Republikang Pederatiba ng Brasil",
+   "Republikang Pederatibo ng Brasil"
+  ],
+  "tr": [
+   "Brezilya Federatif Cumhuriyeti"
+  ],
+  "uk": [
+   "Бразілія",
+   "Федеративна Республіка Бразилія"
+  ],
+  "vi": [
+   "Ba Tây",
+   "Brazil"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "برازيلي",
+   "برازيلية",
+   "برازيليون"
+  ],
+  "bn": [
+   "ব্রাজিলীয়"
+  ],
+  "da": [
+   "brasilianer"
+  ],
+  "de": [
+   "Brasilianer",
+   "Brasilianerin"
+  ],
+  "en": [
+   "Brazilian",
+   "Brazilians"
+  ],
+  "eo": [
+   "brazilano"
+  ],
+  "es": [
+   "brasileña",
+   "brasileño"
+  ],
+  "fr": [
+   "Brésilien",
+   "Brésilienne"
+  ],
+  "ga": [
+   "Brasaíleach"
+  ],
+  "he": [
+   "ברזילאי",
+   "ברזילאים",
+   "ברזילאית"
+  ],
+  "hu": [
+   "brazil"
+  ],
+  "it": [
+   "brasiliana",
+   "brasiliane",
+   "brasiliani",
+   "brasiliano"
+  ],
+  "lb": [
+   "Brasilianer",
+   "Brasilianerin"
+  ],
+  "pt": [
+   "brasileira",
+   "brasileiro"
+  ],
+  "ro": [
+   "brazilian",
+   "braziliancă",
+   "brazilieni"
+  ],
+  "ru": [
+   "бразилец",
+   "бразильцы",
+   "бразильянка"
+  ],
+  "sl": [
+   "Brazilec",
+   "Brazilka"
+  ],
+  "uk": [
+   "бразилець",
+   "бразильці",
+   "бразилійка"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Brasília"
+  ],
+  "am": [
+   "ብራዚሊያ"
+  ],
+  "ar": [
+   "برازيليا"
+  ],
+  "ay": [
+   "Brasilia"
+  ],
+  "az": [
+   "Braziliya"
+  ],
+  "be": [
+   "Бразілія"
+  ],
+  "bg": [
+   "Бразилия"
+  ],
+  "bn": [
+   "ব্রাসিলিয়া"
+  ],
+  "bo": [
+   "པུ་རུ་ཟི་ལི་ཡ།"
+  ],
+  "bs": [
+   "Brazilija"
+  ],
+  "ca": [
+   "Brasília"
+  ],
+  "ckb": [
+   "بەڕازیلیا"
+  ],
+  "cs": [
+   "Brasília"
+  ],
+  "cy": [
+   "Brasília"
+  ],
+  "da": [
+   "Brasília"
+  ],
+  "de": [
+   "Brasília"
+  ],
+  "dv": [
+   "ބްރަސީލިއާ"
+  ],
+  "el": [
+   "Μπραζίλια"
+  ],
+  "en": [
+   "Brasília"
+  ],
+  "eo": [
+   "Braziljo"
+  ],
+  "es": [
+   "Brasilia"
+  ],
+  "et": [
+   "Brasília"
+  ],
+  "eu": [
+   "Brasilia"
+  ],
+  "fa": [
+   "برازیلیا"
+  ],
+  "fi": [
+   "Brasília"
+  ],
+  "fj": [
+   "Brasília"
+  ],
+  "fo": [
+   "Brasilia"
+  ],
+  "fr": [
+   "Brasilia"
+  ],
+  "ga": [
+   "Brasília"
+  ],
+  "gl": [
+   "Brasilia"
+  ],
+  "gn": [
+   "Brasilia"
+  ],
+  "gu": [
+   "બ્રાજ઼િલિયા"
+  ],
+  "ha": [
+   "Brasilia"
+  ],
+  "he": [
+   "ברזיליה"
+  ],
+  "hi": [
+   "ब्रासीलिया"
+  ],
+  "hr": [
+   "Brasília"
+  ],
+  "ht": [
+   "Brazilia"
+  ],
+  "hu": [
+   "Brazíliaváros"
+  ],
+  "hy": [
+   "Բրազիլիա"
+  ],
+  "id": [
+   "Brasilia"
+  ],
+  "ig": [
+   "Brasilia"
+  ],
+  "is": [
+   "Brasilía"
+  ],
+  "it": [
+   "Brasilia"
+  ],
+  "ja": [
+   "ブラジリア"
+  ],
+  "ka": [
+   "ბრაზილია"
+  ],
+  "kk": [
+   "Бразилиа"
+  ],
+  "kl": [
+   "Brasilia"
+  ],
+  "km": [
+   "ប្រាស៊ីលីយ៉ា"
+  ],
+  "kn": [
+   "ಬ್ರೆಸಿಲಿಯಾ"
+  ],
+  "ko": [
+   "브라질리아"
+  ],
+  "ku": [
+   "Brasília"
+  ],
+  "ky": [
+   "Бразилия шаары"
+  ],
+  "lb": [
+   "Brasília"
+  ],
+  "lo": [
+   "ບຣາຊີເລຍ"
+  ],
+  "lt": [
+   "Brazilija"
+  ],
+  "lv": [
+   "Brazilja"
+  ],
+  "mg": [
+   "Brasília"
+  ],
+  "mi": [
+   "Brasília"
+  ],
+  "mk": [
+   "Бразилија"
+  ],
+  "ml": [
+   "ബ്രസീലിയ"
+  ],
+  "mn": [
+   "Бразилиа"
+  ],
+  "mr": [
+   "ब्राझिलिया"
+  ],
+  "ms": [
+   "Brasília"
+  ],
+  "mt": [
+   "Brasilia"
+  ],
+  "my": [
+   "ဘရာစေးလေးယားမြို့"
+  ],
+  "nb": [
+   "Brasília"
+  ],
+  "ne": [
+   "ब्रसिलिया"
+  ],
+  "nl": [
+   "Brasilia"
+  ],
+  "pa": [
+   "ਬ੍ਰਾਜ਼ੀਲੀਆ"
+  ],
+  "pl": [
+   "Brasília"
+  ],
+  "ps": [
+   "برازیلیا"
+  ],
+  "pt": [
+   "Brasília"
+  ],
+  "qu": [
+   "Brasilia"
+  ],
+  "rn": [
+   "Brasília"
+  ],
+  "ro": [
+   "Brasília"
+  ],
+  "ru": [
+   "Бразилиа"
+  ],
+  "sd": [
+   "برازيليا"
+  ],
+  "si": [
+   "බ්‍රසිලියා"
+  ],
+  "sk": [
+   "Brazília"
+  ],
+  "sl": [
+   "Brasilia"
+  ],
+  "sn": [
+   "Brasília"
+  ],
+  "so": [
+   "Barasillia"
+  ],
+  "sq": [
+   "Brazilia"
+  ],
+  "sr": [
+   "Бразилија"
+  ],
+  "sv": [
+   "Brasília"
+  ],
+  "sw": [
+   "Brasilia"
+  ],
+  "ta": [
+   "பிரசிலியா"
+  ],
+  "te": [
+   "బ్రసీలియా"
+  ],
+  "tg": [
+   "Ҳавзаи федералии Бразилиа"
+  ],
+  "th": [
+   "บราซิเลีย"
+  ],
+  "tk": [
+   "Braziliýa"
+  ],
+  "tl": [
+   "Brasilia"
+  ],
+  "to": [
+   "Palāsilia"
+  ],
+  "tr": [
+   "Brasília"
+  ],
+  "tt": [
+   "Бразилиа"
+  ],
+  "uk": [
+   "Бразилія"
+  ],
+  "ur": [
+   "برازیلیا"
+  ],
+  "uz": [
+   "Brazilia"
+  ],
+  "vi": [
+   "Brasilia"
+  ],
+  "xh": [
+   "Brasilia"
+  ],
+  "yo": [
+   "Bràsílíà"
+  ],
+  "zh": [
+   "巴西利亚",
+   "巴西利亞"
+  ],
+  "zu": [
+   "i-Brasília"
+  ]
+ },
+ "region": {
+  "af": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Federale Distrik",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "am": [
+   "ሳው ፓውሉ"
+  ],
+  "ar": [
+   "أكري",
+   "ألاغواس",
+   "أمابا",
+   "إسبيريتو سانتو",
+   "الأمازون",
+   "القطاع الفدرالي",
+   "بارا",
+   "بارانا",
+   "بارايبا",
+   "باهيا",
+   "بياوي",
+   "بيرنامبوكو",
+   "توكانتينس",
+   "رورايما",
+   "روندونيا",
+   "ريو دي جانيرو",
+   "ريو غراندي دو سول",
+   "ريو غراندي دو نورتي",
+   "سانتا كاتارينا",
+   "ساو باولو",
+   "سيارا",
+   "سيرجيبي",
+   "غوياس",
+   "ماتو غروسو",
+   "ماتو غروسو دو سول",
+   "مارانهاو",
+   "ميناس جرايس"
+  ],
+  "ay": [
+   "Acre Istadu",
+   "Alagoas Istadu",
+   "Amapa Istadu",
+   "Amazonas Istado",
+   "Bahia Istadu",
+   "Ceara Istadu",
+   "Espírito Santo Istadu",
+   "Goias Istadu",
+   "Maranhão Istadu",
+   "Mato Grosso Istadu",
+   "Mato Grosso do Sul Istadu",
+   "Minas Gerais Istadu",
+   "Paraiba Istadu",
+   "Parana Istadu‎;",
+   "Pará Istadu",
+   "Pernambuco Istadu‎",
+   "Piauí Istadu",
+   "Rio Grande do Norte Istadu",
+   "Rio Grande do Sul Istadu",
+   "Rio de Janeiro Istadu",
+   "Rondonia Istadu",
+   "Roraima Istadu",
+   "Santa Catarina Istadu",
+   "Sergipe Istadu",
+   "Tocantins Istadu"
+  ],
+  "az": [
+   "Akri",
+   "Alaqoas",
+   "Amapa",
+   "Amazonas",
+   "Baiya",
+   "Espiritu-Santu",
+   "Federal dairə",
+   "Maranyan",
+   "Matu-Qrosu",
+   "Matu-Qrosu-du-Sul",
+   "Minas-Jerays",
+   "Para",
+   "Paraiba",
+   "Parana ştatı",
+   "Pernambuku",
+   "Piaui",
+   "Qoyas",
+   "Rio-de-Janeyro",
+   "Riu-Qrandi-du-Norti",
+   "Riu-Qrandi-du-Sul",
+   "Rondoniya",
+   "Rorayma",
+   "San-Paulu",
+   "Santa-Katarina",
+   "Seara",
+   "Serjipi",
+   "Tokantins"
+  ],
+  "be": [
+   "Рыу-Гранды-ду-Норты",
+   "Федэральная акруга",
+   "штат Акры",
+   "штат Алагоас",
+   "штат Амазонас",
+   "штат Амапа",
+   "штат Баія",
+   "штат Гаяс",
+   "штат Мараньян",
+   "штат Мату-Гросу",
+   "штат Мату-Гросу-ду-Сул",
+   "штат Мінас-Жэрайс",
+   "штат Пара",
+   "штат Парана",
+   "штат Параіба",
+   "штат Пернамбуку",
+   "штат Піяўі",
+   "штат Рандонія",
+   "штат Рарайма",
+   "штат Рыа-дэ-Жанэйра",
+   "штат Рыу-Гранды-ду-Сул",
+   "штат Сан-Паўлу",
+   "штат Санта-Катарына",
+   "штат Сеара",
+   "штат Сержыпі",
+   "штат Такантынс",
+   "штат Эспірыту-Санту"
+  ],
+  "bg": [
+   "Акри",
+   "Алагоас",
+   "Амазонас",
+   "Амапа",
+   "Баия",
+   "Гояс",
+   "Еспирито Санто",
+   "Мараняо",
+   "Мато Гросо",
+   "Мато Гросо до Сул",
+   "Минас Жерайс",
+   "Пара",
+   "Параиба",
+   "Парана",
+   "Пернамбуко",
+   "Пиауи",
+   "Рио Гранди до Норти",
+   "Рио Гранди до Сул",
+   "Рио де Жанейро",
+   "Рондония",
+   "Рорайма",
+   "Санта Катарина",
+   "Сао Пауло",
+   "Сеара",
+   "Сержипи",
+   "Токантинс",
+   "Федерален окръг"
+  ],
+  "bn": [
+   "আমাজোনাস",
+   "আমাপা",
+   "আলাগোয়াস",
+   "ইস্পিরিতু সাঁতু",
+   "একর",
+   "গৌয়াস",
+   "টোক্যান্টিন",
+   "পারানা",
+   "পারায়বা",
+   "পিয়াউই",
+   "পেরনাবুকু",
+   "প্যাারা",
+   "ফেডারেল জেলা",
+   "বাহিয়া",
+   "মহানহো",
+   "মাতো গ্রসো",
+   "মাতো গ্রোস দো সৌল",
+   "মিনাস জেরাইস",
+   "রন্ডোনিয়া",
+   "রিও গ্রান্ডে ডু নর্টে",
+   "রিও গ্রান্ডে দু সোল",
+   "রোরাইমা প্রদেশ",
+   "সাঁও পাওলো",
+   "সারজিপে",
+   "সিয়ারা",
+   "স্যান্টা ক্যাটারিনা"
+  ],
+  "bs": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ca": [
+   "Acre",
+   "Alagoas",
+   "Ceará",
+   "Districte Federal",
+   "Estat d'Amapá",
+   "Estat d'Espírito Santo",
+   "Estat de Bahia",
+   "Estat de Goiás",
+   "Estat de Paranà",
+   "Estat de Rio de Janeiro",
+   "Estat de Tocantins",
+   "Estat de l'Amazones",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "ckb": [
+   "باھیا",
+   "ساوپاولۆ",
+   "سیرگیبی",
+   "ویلایەتی ئاکرێ",
+   "ویلایەتی ئەمازۆن",
+   "ویلایەتی سانتا کاتارینا",
+   "ویلایەتی گۆیاس",
+   "پارا",
+   "پیاوی",
+   "ڕۆندۆنیا"
+  ],
+  "cs": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Federální distrikt",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "cy": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "da": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "de": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "dz": [
+   "གོ་ཡཟི་",
+   "ཏོ་ཀན་ཏིནསི་",
+   "མི་ནས་ཞེ་རའིས་",
+   "རོན་དོ་ནིཡ་"
+  ],
+  "el": [
+   "Άκρε",
+   "Αλαγκόας",
+   "Αμαζόνας",
+   "Αμαπά",
+   "Γκοϊάς",
+   "Εσπίριτο Σάντο",
+   "Μάτο Γκρόσο",
+   "Μάτο Γκρόσο ντο Σουλ",
+   "Μίνας Ζεράις",
+   "Μαρανιάο",
+   "Μπαΐα",
+   "Ομοσπονδιακό Διαμέρισμα",
+   "Παρά",
+   "Παραΐμπα",
+   "Παρανά",
+   "Περναμπούκο",
+   "Πιοΐ",
+   "Ρίο Γκράντε ντο Νόρτε",
+   "Ρίο Γκράντε ντο Σουλ",
+   "Ρίο Ντε Τζανέιρο",
+   "Ροντόνια",
+   "Ροράιμα",
+   "Σάντα Καταρίνα",
+   "Σάο Πάολο",
+   "Σεαρά",
+   "Σερζίπε",
+   "Τοκαντίνς"
+  ],
+  "en": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Federal District",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "eo": [
+   "Akro",
+   "Alagoaso",
+   "Amapao",
+   "Amazonio",
+   "Bahio",
+   "Cearao",
+   "Espirito-Santo",
+   "Federacia distrikto",
+   "Gojaso",
+   "Maranjo",
+   "Mato-Groso",
+   "Minas-Ĝerajso",
+   "Norda Rio-Grando",
+   "Paraibo",
+   "Paranao",
+   "Parao",
+   "Pernambuko",
+   "Piaŭio",
+   "Rio-de-Ĵanejrio",
+   "Rondonio",
+   "Rorajmo",
+   "San-Paŭlio",
+   "Sankta Katarino",
+   "Serĝipo",
+   "Suda Mato-Groso",
+   "Suda Rio-Grando",
+   "Tokantinso"
+  ],
+  "es": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahía",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso del Sur",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rondônia",
+   "Roraima",
+   "Río Grande del Norte",
+   "Río Grande del Sur",
+   "Río de Janeiro",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "et": [
+   "Acre osariik",
+   "Alagoase osariik",
+   "Amapá osariik",
+   "Amazonase osariik",
+   "Bahia osariik",
+   "Ceará osariik",
+   "Espírito Santo osariik",
+   "Goiási osariik",
+   "Liiduringkond",
+   "Maranhão osariik",
+   "Mato Grosso do Suli osariik",
+   "Mato Grosso osariik",
+   "Minas Geraisi osariik",
+   "Paraná osariik",
+   "Paraíba osariik",
+   "Pará osariik",
+   "Pernambuco osariik",
+   "Piauí osariik",
+   "Rio Grande do Norte osariik",
+   "Rio Grande do Suli osariik",
+   "Rio de Janeiro osariik",
+   "Rondônia osariik",
+   "Roraima osariik",
+   "Santa Catarina osariik",
+   "Sergipe osariik",
+   "São Paulo osariik",
+   "Tocantinsi osariik"
+  ],
+  "eu": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahiako estatua",
+   "Barruti Federala",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiroko estatua",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Pauloko estatua",
+   "Tocantins"
+  ],
+  "fa": [
+   "آلاگواس",
+   "آمازوناس",
+   "آماپا",
+   "اسپیریتو سانتو",
+   "اکری",
+   "ایالت سائوپائولو",
+   "باهیا",
+   "توکانتینس",
+   "رورایما",
+   "روندونیا",
+   "ریو دو ژانیرو",
+   "ریو گرانده دو سول",
+   "ریوگرانده دو نورتی",
+   "سئارا",
+   "سانتا کاتارینا",
+   "سرژیپه",
+   "ماتو گروسو",
+   "ماتوگروسو جنوبی",
+   "مارانیائو",
+   "میناس گرایس",
+   "ناحیه فدرال",
+   "پارا",
+   "پارائیبا",
+   "پارانا",
+   "پرنامبوکو",
+   "پیاوی",
+   "گوییاس"
+  ],
+  "fi": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "fj": [
+   "BR-RS",
+   "Bahia"
+  ],
+  "fo": [
+   "BR-RS"
+  ],
+  "fr": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "District fédéral",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambouc",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ga": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "gl": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Baía",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Estado do Amazonas",
+   "Estado do Paraná",
+   "Estado do Río de Xaneiro",
+   "Goiás",
+   "Maranhão",
+   "Mato Groso",
+   "Mato Groso do Sur",
+   "Minas Xerais",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rondonia",
+   "Roraima",
+   "Río Grande do Norte",
+   "Río Grande do Sur",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "gn": [
+   "Akre",
+   "Alagoas",
+   "Amapa",
+   "Amazonas",
+   "Bahia",
+   "Ceara",
+   "Distrito Federal Vrasil",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Para",
+   "Parana",
+   "Parayva",
+   "Pernambuco",
+   "Piaui",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tukãtĩ"
+  ],
+  "gu": [
+   "અમાપા",
+   "આલાગોઆસ",
+   "એકર",
+   "એમેઝોનાઝ",
+   "એસપીરિટો સાન્ટો",
+   "ગોયાસ",
+   "ટોકેન્ટિન્સ",
+   "પરનામ્બુકો",
+   "પરાના",
+   "પારા",
+   "પિઆઉઈ",
+   "પેરિબા",
+   "ફેડરલ જિલ્લો",
+   "બહિઆ",
+   "માટો ગ્રોસો દો સુલ",
+   "મારાનહાઓ",
+   "મિનાસ ગેરઈસ",
+   "મેટો ગ્રોસો",
+   "રિયો ગ્રાન્ડે ડો નોર્ટ",
+   "રિયો ગ્રાન્દે દો સુલ",
+   "રોન્ડોનિયા",
+   "રોરેમા",
+   "સર્ગીપે",
+   "સાંતા કેટરિના",
+   "સાઓ પાઉલો",
+   "સિયારા"
+  ],
+  "ha": [
+   "Amapá",
+   "Paraíba",
+   "Pará",
+   "Yanayin ƙasa na Mato Grosso do Sul"
+  ],
+  "he": [
+   "אלגואס",
+   "אמאפה",
+   "אמזונאס",
+   "אספיריטו סאנטו",
+   "אקרי",
+   "באהיה",
+   "גויאס",
+   "המחוז הפדרלי של ברזיל",
+   "טוקנטינס",
+   "מאטו גרוסו",
+   "מאטו גרוסו דו סול",
+   "מינאס ז'ראיס",
+   "מרניאו",
+   "סאו פאולו",
+   "סיארה",
+   "סנטה קטרינה",
+   "סרז'יפה",
+   "פאראיבה",
+   "פארה",
+   "פיאאוי",
+   "פרנה",
+   "פרנמבוקו",
+   "רונדוניה",
+   "רוריימה",
+   "ריו גראנדה דו נורטה",
+   "ריו גראנדה דו סול",
+   "ריו דה ז'ניירו"
+  ],
+  "hi": [
+   "अक्रे",
+   "अमापा",
+   "अलागोआस",
+   "आमेज़ोनास",
+   "एस्पिरितो सान्तो",
+   "गोइयास",
+   "टोकाचिस",
+   "परेबा",
+   "पारा",
+   "पाराना",
+   "पियाउई",
+   "पेरनाम्बुको",
+   "फेडरल डिस्ट्रिक्ट",
+   "बाहिया",
+   "मातो ग्रोसो",
+   "मातो ग्रोसो दो सुल",
+   "मारान्यांओ",
+   "मिनास जेरायज़",
+   "रियो ग्रांडे दो नोर्टे",
+   "रियो ग्रांडे दो सुल",
+   "रियो डि जेनेरो",
+   "रोन्डोनिया",
+   "रोरैमा",
+   "सर्जिपे",
+   "सांता कातारीना",
+   "साओ पाउलो",
+   "सियारा"
+  ],
+  "hr": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Brazilski federalni distrikt",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ht": [
+   "BR-RS"
+  ],
+  "hu": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "Szövetségi kerület",
+   "São Paulo",
+   "Tocatins"
+  ],
+  "hy": [
+   "Ալագոաս",
+   "Ակրի",
+   "Ամազոնաս",
+   "Ամապա",
+   "Գոյաս",
+   "Դաշնային շրջան",
+   "Էսպիրիտո Սանտո",
+   "Իտամարաժու",
+   "Մատու Գրոսու",
+   "Մատու Գրոսու դու Սուլ",
+   "Մարանյան",
+   "Մինաս Ժերաիս",
+   "Պարա",
+   "Պարաիբա",
+   "Պարանա",
+   "Պերնամբուկու",
+   "Պիաուի",
+   "Ռիո դե Ժանեյրո",
+   "Ռիու Գրանդի դու Նորտի",
+   "Ռիու Գրանդի դու Սուլ",
+   "Ռոնդոնիա",
+   "Ռորայմա",
+   "Սան Պաուլու",
+   "Սանտա Կատարինա",
+   "Սեարա",
+   "Սերժիպի",
+   "Տոկանտինս"
+  ],
+  "id": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrik Federal Brasil",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ig": [
+   "BR-RS"
+  ],
+  "is": [
+   "Acre",
+   "Alagoas",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "it": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distretto Federale",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "San Paolo",
+   "Santa Catarina",
+   "Sergipe",
+   "Tocantins"
+  ],
+  "ja": [
+   "アクレ州",
+   "アマゾナス州",
+   "アマパー州",
+   "アラゴアス州",
+   "エスピリトサント州",
+   "ゴイアス州",
+   "サンタカタリーナ州",
+   "サンパウロ州",
+   "セアラー州",
+   "セルジペ州",
+   "トカンティンス州",
+   "バイーア州",
+   "パライバ州",
+   "パラナ州",
+   "パラー州",
+   "ピアウイ州",
+   "ブラジリア連邦直轄区",
+   "ペルナンブーコ州",
+   "マットグロッソ・ド・スル州",
+   "マットグロッソ州",
+   "マラニョン州",
+   "ミナス・ジェライス州",
+   "リオグランデ・ド・スル州",
+   "リオグランデ・ド・ノルテ州",
+   "リオデジャネイロ州",
+   "ロライマ州",
+   "ロンドニア州"
+  ],
+  "ka": [
+   "აკრი",
+   "ალაგოასი",
+   "ამაზონასი",
+   "ამაპა",
+   "ბაია",
+   "გოიასი",
+   "ესპირიტუ-სანტუ",
+   "მარანიანი",
+   "მატუ-გროსუ",
+   "მატუ-გროსუ-დუ-სული",
+   "მინას-ჟერაისი",
+   "პარა",
+   "პარაიბა",
+   "პარანა",
+   "პერნამბუკუ",
+   "პიაუი",
+   "რიო-დე-ჟანეიროს შტატი",
+   "რიუ-გრანდი-დუ-ნორტი",
+   "რიუ-გრანდი-დუ-სული",
+   "რონდონია",
+   "რორაიმა",
+   "სან-პაულუ",
+   "სანტა-კატარინა",
+   "სეარა",
+   "სერჟიპი",
+   "ტოკანტინსი",
+   "ფედერალური ოლქი"
+  ],
+  "kk": [
+   "Алагоас",
+   "Амапа",
+   "Баия",
+   "Мараньян",
+   "Мату-Гроссу",
+   "Минас-Жерайс",
+   "Параиба",
+   "Пернамбуку",
+   "Пиауи",
+   "Риу-Гранди-ду-Норти",
+   "Риу-Гранди-ду-Сул",
+   "Санта Катарина",
+   "Сеара",
+   "Сержипи",
+   "Токантинс"
+  ],
+  "kl": [
+   "BR-RS"
+  ],
+  "kn": [
+   "ಅಮಪಾ",
+   "ಅಮೆಜೋನಾಸ್",
+   "ಅಲಾಗೊಸ್",
+   "ಎಕರೆ",
+   "ಎಸ್ಪಿರಿಟೋ ಸ್ಯಾಂಟೋ",
+   "ಗೋಯಾಸ್",
+   "ಟೊಕಂಟಿನ್ಸ್",
+   "ಪರನಾ",
+   "ಪಿಯಾಯಿ",
+   "ಪೆರ್ನಂಬುಕೊ",
+   "ಪ್ಯಾರಾ",
+   "ಪ್ಯಾರಿಬಾ",
+   "ಫೆಡರಲ್ ಡಿಸ್ಟ್ರಿಕ್ಟ್",
+   "ಬಹಿಯ",
+   "ಮಾರನ್ಹಾವೊ",
+   "ಮಿನಾಸ್ ಗೆರೈಸ್",
+   "ಮ್ಯಾಟೊ ಗ್ರೊಸೊ",
+   "ಮ್ಯಾಟೊ ಗ್ರೊಸೊ ಡೊ ಸುಲ್",
+   "ರಿಯೊ ಗ್ರಾಂಡೆ ಡು ನಾರ್ಟೆ",
+   "ರಿಯೊ ಗ್ರಾಂಡೆ ಡು ಸುಲ್",
+   "ರೊಂಡೊನಿಯಾ",
+   "ರೋರೈಮಾ",
+   "ಸಾಂಟಾ ಕ್ಯಾಟರಿನಾ",
+   "ಸಾವೊ ಪಾಲೊ",
+   "ಸೀರಾ",
+   "ಸೆರ್ಗಿಪೆ"
+  ],
+  "ko": [
+   "고이아스주",
+   "리우데자네이루주",
+   "마라냥주",
+   "마투그로수두술주",
+   "마투그로수주",
+   "미나스제라이스주",
+   "바이아주",
+   "산타카타리나주",
+   "상파울루주",
+   "세르지피주",
+   "세아라주",
+   "아마조나스주",
+   "아마파주",
+   "아크리주",
+   "알라고아스주",
+   "연방구",
+   "이스피리투산투주",
+   "토칸칭스주",
+   "파라나주",
+   "파라이바주",
+   "파라주",
+   "페르남부쿠주",
+   "피아우이주",
+   "호라이마주",
+   "혼도니아주",
+   "히우그란지두노르치주",
+   "히우그란지두술주"
+  ],
+  "ku": [
+   "Mato Grosso do Sul",
+   "Rio de Janeiro",
+   "Sao Paolo"
+  ],
+  "ky": [
+   "Акри",
+   "Амазонас",
+   "Амапа",
+   "Сан-Паулу"
+  ],
+  "lb": [
+   "Acre",
+   "BR-RS",
+   "Mato Grosso",
+   "Paraná",
+   "Pernambuco",
+   "Rio de Janeiro"
+  ],
+  "lo": [
+   "ລັດຊາວເປົາໂລ",
+   "ລັດຣີໂອເດຈາເນໂຣ"
+  ],
+  "lt": [
+   "Akrė",
+   "Alagoasas",
+   "Amapa",
+   "Amazonė",
+   "Bahija",
+   "Espirito Santas",
+   "Federalinė sritis",
+   "Gojasas",
+   "Maranjanas",
+   "Mato Grosas",
+   "Minas Žeraisas",
+   "Para",
+   "Paraiba",
+   "Parana",
+   "Pernambukas",
+   "Piaujis",
+   "Pietų Mato Grosas",
+   "Pietų Rio Grandė",
+   "Rio de Žaneiras",
+   "Rondonija",
+   "Roraima",
+   "San Paulas",
+   "Santa Katarina",
+   "Seara",
+   "Seržipė",
+   "Tokantinsas",
+   "Šiaurės Rio Grandė"
+  ],
+  "lv": [
+   "Akri",
+   "Alagoasa",
+   "Amapa",
+   "Amazonasa",
+   "Baija",
+   "Espīritu Santu",
+   "Federālais distrikts",
+   "Gojasa",
+   "Maraņauna",
+   "Matugrosu",
+   "Matugrosu du Sula",
+   "Minasžeraisa",
+   "Para",
+   "Paraiba",
+   "Parana",
+   "Pernambuku",
+   "Pjaui",
+   "Riodežaneiro",
+   "Riugrandi du Norti",
+   "Riugrandi du Sula",
+   "Rondonija",
+   "Roraima",
+   "Sanpaulu",
+   "Santakatarina",
+   "Seara",
+   "Seržipi",
+   "Tokantinsa"
+  ],
+  "mg": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espirito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "Tocantins"
+  ],
+  "mi": [
+   "BR-RS",
+   "Hao Pāora",
+   "Rio Tihiēro"
+  ],
+  "mk": [
+   "Акре",
+   "Алагоас",
+   "Амазон",
+   "Амапа",
+   "Баија",
+   "Гојас",
+   "Еспирито Санто",
+   "Марањау",
+   "Мато Гросо",
+   "Мато Гросо ду Сул",
+   "Минас Жераис",
+   "Пара",
+   "Параиба",
+   "Парана",
+   "Пернамбуко",
+   "Пјауи",
+   "Рио Гранде ду Норте",
+   "Рио Гранде ду Сул",
+   "Рио де Жанеиро",
+   "Рондонија",
+   "Рораима",
+   "Санта Катарина",
+   "Саун Пауло",
+   "Сеара",
+   "Сержипе",
+   "Токантинс",
+   "Федерален округ"
+  ],
+  "ml": [
+   "അക്രേ",
+   "അമാപാ",
+   "പരാന",
+   "പാര",
+   "ബാഹിയ",
+   "റൊറൈമ പർവ്വതം"
+  ],
+  "mn": [
+   "Сан-Паулу муж"
+  ],
+  "mr": [
+   "अमापा",
+   "अमेझोनास",
+   "आक्रे",
+   "आलागोआस",
+   "एस्पिरितो सांतो",
+   "गोयाएस",
+   "तोकांतिन्स",
+   "परैबा",
+   "पर्नांबुको",
+   "पारा",
+   "पाराना",
+   "पिआवी",
+   "बाईया",
+   "मरान्याव",
+   "मातो ग्रोसो",
+   "मातो ग्रोसो दो सुल",
+   "मिनास जेराईस",
+   "रियो ग्रांदे दो नॉर्ते",
+   "रियो ग्रांदे दो सुल",
+   "रियो दि जानेरो",
+   "रोन्द्योनिया",
+   "रोराईमा",
+   "शासकीय जिल्हा",
+   "सर्जिपे",
+   "सांता कातारिना",
+   "साओ पाउलो",
+   "सियारा"
+  ],
+  "ms": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraiba",
+   "Paraná",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins",
+   "Wilayah Persekutuan Brazil"
+  ],
+  "mt": [
+   "BR-RS",
+   "Distrett Federali",
+   "Goiás",
+   "Maranhão",
+   "Minas Gerais",
+   "Pernambuco",
+   "Rio de Janeiro",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "my": [
+   "ဆီအာရာပြည်နယ်",
+   "ဆောပိုလိုမြို့",
+   "ပါနမ်ဘူကိုပြည်နယ်",
+   "ပါရာနာပြည်နယ်",
+   "ပါရာပြည်နယ်",
+   "ပါရိုင်ဘာပြည်နယ်",
+   "ဘာဟီယာပြည်နယ်",
+   "ရီယိုဂရန်းဒေးဒိုဆူလ်ပြည်နယ်",
+   "ရီယိုဒီဂျနေးရိုးပြည်နယ်",
+   "အမေဇုံနက်စ်ပြည်နယ်"
+  ],
+  "nb": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ne": [
+   "अलागोआस",
+   "साँओ पाउलो"
+  ],
+  "nl": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Federaal District",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "om": [
+   "BR-RS"
+  ],
+  "pa": [
+   "ਪਾਰਾ",
+   "ਬਾਹੀਆ"
+  ],
+  "pl": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Dystrykt Federalny",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Parana",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ps": [
+   "باهيا"
+  ],
+  "pt": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "qu": [
+   "Alagoas suyu",
+   "Amapá suyu",
+   "Amarumayu suyu",
+   "Aqri suyu",
+   "Bahia suyu",
+   "Ceará suyu",
+   "Ch'uya Ispiritu suyu",
+   "Chinchay Hatunmayu suyu",
+   "Goiás suyu",
+   "Maranhão suyu",
+   "Mato Grosso suyu",
+   "Minas Gerais suyu",
+   "Paraná suyu",
+   "Paraíba suyu",
+   "Pará suyu",
+   "Pernambuco suyu",
+   "Piauí suyu",
+   "Rio de Janeiro suyu",
+   "Rondônia suyu",
+   "Roraima suyu",
+   "Santa Catarina suyu",
+   "Sergipe suyu",
+   "São Paulo suyu",
+   "Tantasqap suyun",
+   "Tocantins suyu",
+   "Urin Hatunmayu suyu",
+   "Urin Mato Grosso suyu"
+  ],
+  "rn": [
+   "BR-RS"
+  ],
+  "ro": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Districtul Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ru": [
+   "Акри",
+   "Алагоас",
+   "Амазонас",
+   "Амапа",
+   "Баия",
+   "Гояс",
+   "Мараньян",
+   "Мату-Гросу",
+   "Мату-Гросу-ду-Сул",
+   "Минас-Жерайс",
+   "Пара",
+   "Параиба",
+   "Парана",
+   "Пернамбуку",
+   "Пиауи",
+   "Рио-де-Жанейро",
+   "Риу-Гранди-ду-Норти",
+   "Риу-Гранди-ду-Сул",
+   "Рондония",
+   "Рорайма",
+   "Сан-Паулу",
+   "Санта-Катарина",
+   "Сеара",
+   "Сержипи",
+   "Токантинс",
+   "Федеральный округ",
+   "Эспириту-Санту"
+  ],
+  "rw": [
+   "BR-RS",
+   "Mato Grosso do Sul"
+  ],
+  "si": [
+   "අක්රේ",
+   "අමපා",
+   "අලගොආස්",
+   "ඇමසෝනාස්",
+   "එස්පිරිටෝ සැන්ටෝ",
+   "කෙයාරා",
+   "ගොයාස්",
+   "ටෝකන්ටින්ස්",
+   "පරනා",
+   "පරයිබා",
+   "පර්නම්බුකෝ",
+   "පරා",
+   "පියෞයි",
+   "බහියා",
+   "මටෝ ග්රෝසෝ",
+   "මටෝ ග්රෝසෝ ඩො සල්",
+   "මරන්හාඕ",
+   "මිනාස් ගෙරායිස්",
+   "රැන්ඩෝනියා",
+   "රියෝ ග්‍රන්ඩේ ඩු සල්",
+   "රියෝ ග්‍රන්ඩේ ඩො මොර්ටෙ",
+   "රියෝ ඩි ජැනයිරෝ ප්‍රාන්තය, බ්‍රසීලය",
+   "රෝරයිමා",
+   "සර්ගිපේ",
+   "සාඕ පවුලෝ",
+   "සැන්ටා කැතරිනා",
+   "ෆෙඩරල් දිස්ත්‍රික්කය"
+  ],
+  "sk": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo"
+  ],
+  "sl": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonija",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraiba",
+   "Paraná",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins",
+   "Zvezno okrožje"
+  ],
+  "sm": [
+   "BR-RS",
+   "Minas Gerais",
+   "São Paulo"
+  ],
+  "sn": [
+   "BR-RS"
+  ],
+  "so": [
+   "BR-RS",
+   "São Paulo"
+  ],
+  "sq": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "BR-RS",
+   "Bahia",
+   "Distrikti Federal i Brazilit",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Pará",
+   "Pernambuco",
+   "Rio Grande do Norte",
+   "Roraima",
+   "Sao Paulo"
+  ],
+  "sr": [
+   "Акре",
+   "Алагоас",
+   "Амазонас",
+   "Амапа",
+   "Баија",
+   "Гојас",
+   "Еспирито Санто",
+   "Марањао",
+   "Мато Гросо",
+   "Мато Гросо до Сул",
+   "Минас Жераис",
+   "Пара",
+   "Параиба",
+   "Парана",
+   "Пернамбуко",
+   "Пјауи",
+   "Рио Гранде до Норте",
+   "Рио Гранде до Сул",
+   "Рио де Жанеиро",
+   "Рондонија",
+   "Рораима",
+   "Савезни дистрикт",
+   "Санта Катарина",
+   "Сао Пауло",
+   "Сеара",
+   "Сержипе",
+   "Токантинс"
+  ],
+  "st": [
+   "BR-RS"
+  ],
+  "sv": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Brasiliens federala distrikt",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "sw": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Distrito Federal",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "ta": [
+   "அமேசோனாசு",
+   "அலகொலாஸ்",
+   "ஆக்ரி",
+   "ஆமப்பா",
+   "இரியோ கிராண்டு டொ சுல்",
+   "இரியோ கிராண்டு டோ நார்த்",
+   "இரியோ டி செனீரோ",
+   "ஏசுபிரிட்டோ சந்தோ",
+   "கூட்டரசு மாநிலம்",
+   "கோய்அஸ்",
+   "சாண்டா கதறினா",
+   "சாவோ பாலோ",
+   "சியாரா",
+   "சேர்க்கபே",
+   "டோகாண்டின்ஸ்",
+   "பரானா",
+   "பறைபா",
+   "பாகையா",
+   "பாரா",
+   "பிஒய்",
+   "பெர்னம்புகோ",
+   "மடோ குரோசோ",
+   "மாடோ கிரோஸோ டூ சூல்",
+   "மாரஞ்ஞோ",
+   "மினாஸ் ஜெரைசு",
+   "ரொண்டோனியா",
+   "றோரைமா"
+  ],
+  "te": [
+   "అమాపా",
+   "అమెజోనాస్",
+   "ఆలాగోవాస్",
+   "ఎస్పిరిటో సాంటో",
+   "ఏకర్",
+   "గోయాస్",
+   "టొకాంటిన్స్",
+   "పరా",
+   "పరానా",
+   "పారాయిబా",
+   "పియావా",
+   "పెర్నాంబుకో",
+   "ఫెడరల్ జిల్లా",
+   "బాహియా",
+   "మరాన్హో",
+   "మాటో గ్రాసో డో సూల్",
+   "మాటో గ్రోసో",
+   "మినాస్ జెరాయిస్",
+   "రాండోనియా",
+   "రియో గ్రాండ్ డు నార్టే",
+   "రియో గ్రాండ్ డు సల్",
+   "రోరేమా",
+   "సాంటా కాటరీనా",
+   "సావో పాలో",
+   "సియారా",
+   "సెర్జయిప్"
+  ],
+  "tg": [
+   "Акри",
+   "Алагоас",
+   "Амазонас",
+   "Амапа",
+   "Баия",
+   "Гояс",
+   "Маранян",
+   "Мату Гросу",
+   "Мату Гросу ду Сул",
+   "Минас Жерайс",
+   "Пара",
+   "Параиба",
+   "Парана",
+   "Пернамбуку",
+   "Пиауи",
+   "Рио де Жанейро",
+   "Риу Гранди ду Норти",
+   "Риу Гранди ду Сул",
+   "Рондония",
+   "Рорайма",
+   "Сан Паулу",
+   "Санта Катарина",
+   "Сеара",
+   "Сержипи",
+   "Токантинс",
+   "Эспириту Санту",
+   "Ҳавзаи федералии"
+  ],
+  "th": [
+   "จิสตรีตูเฟเดรัล",
+   "รัฐซังตากาตารีนา",
+   "รัฐบาเยีย",
+   "รัฐปารา",
+   "รัฐปารานา",
+   "รัฐปาราอีบา",
+   "รัฐปีเอาอี",
+   "รัฐมาตูโกรซู",
+   "รัฐมาตูโกรซูดูซูว",
+   "รัฐมารันเญา",
+   "รัฐมีนัชเจไรช์",
+   "รัฐรีโอเดจาเนโร",
+   "รัฐอาครี",
+   "รัฐอามาโซนัช",
+   "รัฐอาลาโกวัช",
+   "รัฐฮงโดเนีย",
+   "รัฐฮิวกรังจีดูซูว",
+   "รัฐฮิวกรังจีดูนอร์ชี",
+   "รัฐเซอารา",
+   "รัฐเซาเปาลู",
+   "รัฐเปร์นังบูกู",
+   "รัฐเอชปีรีตูซังตู",
+   "รัฐแซร์จีปี",
+   "รัฐโกยาช",
+   "รัฐโตกังจิงช์",
+   "รัฐโฮไรมา",
+   "อามาปา"
+  ],
+  "tl": [
+   "BR-RS",
+   "Bahia"
+  ],
+  "tn": [
+   "BR-RS"
+  ],
+  "to": [
+   "BR-RS",
+   "Lio ti Sanelo"
+  ],
+  "tr": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Federal Bölge",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "tt": [
+   "Акри",
+   "Алагоас",
+   "Амазонас",
+   "Амапа",
+   "Баия",
+   "Гояс",
+   "Мараньян",
+   "Мату-Гросу",
+   "Мату-Гросу-ду-Сул",
+   "Минас-Жерайс",
+   "Пара (штат)",
+   "Параиба",
+   "Парана (штат)",
+   "Пернамбуку",
+   "Пиауи",
+   "Риу-Гранди-ду-Норти",
+   "Риу-Гранди-ду-Сул",
+   "Риу-де-Жанейру (штат)",
+   "Рондония",
+   "Рорайма",
+   "Сан-Паулу (штат)",
+   "Санта-Катарина",
+   "Сеара",
+   "Сержипи",
+   "Токантинс",
+   "Федераль округ",
+   "Эспириту-Санту"
+  ],
+  "uk": [
+   "Акрі",
+   "Алагоас",
+   "Амазонас",
+   "Амапа",
+   "Баїя",
+   "Гояс",
+   "Еспіриту-Санту",
+   "Мараньян",
+   "Мату-Гросу",
+   "Мату-Гросу-ду-Сул",
+   "Мінас-Жераїс",
+   "Пара",
+   "Парана",
+   "Параїба",
+   "Пернамбуку",
+   "Піауї",
+   "Рондонія",
+   "Рорайма",
+   "Ріо-де-Жанейро",
+   "Ріу-Гранді-ду-Норті",
+   "Ріу-Гранді-ду-Сул",
+   "Сан-Паулу",
+   "Санта-Катарина",
+   "Сеара",
+   "Сержипі",
+   "Токантінс",
+   "Федеральний округ"
+  ],
+  "ur": [
+   "اسپیریتو سانتو",
+   "الاگواس",
+   "اماپا",
+   "اکری",
+   "ایمازوناس",
+   "باہیا",
+   "توکانتینس",
+   "جنوبی ریو گرانڈی",
+   "جنوبی ماتو گروسو",
+   "رورائیما",
+   "روندونیا",
+   "ریو دے جینیرو",
+   "سئیرا",
+   "ساؤ پاؤلو",
+   "سانتا کاتارینا",
+   "سرژیپی",
+   "شمالی ریو گرانڈی",
+   "ماتو گروسو",
+   "مارانہاؤ",
+   "میناس گیرائس",
+   "وفاقی ضلع",
+   "پارا",
+   "پارائیبا",
+   "پارانا",
+   "پرنامبوکو",
+   "پیاوی",
+   "گوئیاس"
+  ],
+  "uz": [
+   "Akri",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Baiya",
+   "Espiritu-Santu",
+   "Federal okrug",
+   "Goyas",
+   "Maranyan",
+   "Matu-Grosu",
+   "Matu-Grosu-du-Sul",
+   "Minas-jerais",
+   "Para",
+   "Paraiba",
+   "Parana",
+   "Pernambuku",
+   "Piaui",
+   "Rio-de-Janeyro",
+   "Riu Grandi du Norti",
+   "Riu Grandi du Sul",
+   "Rondoniya",
+   "Rorayma",
+   "San Paulu",
+   "Santa-Katarina",
+   "Seara",
+   "Serjipi",
+   "Tokantins"
+  ],
+  "vi": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Quận Liên bang",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rio de Janeiro",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sergipe",
+   "São Paulo",
+   "Tocantins"
+  ],
+  "xh": [
+   "BR-RS",
+   "ISithili soMdibaniso"
+  ],
+  "yo": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Espírito Santo",
+   "Federal District",
+   "Goiás",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Paraná",
+   "Paraíba",
+   "Pará",
+   "Pernambuco",
+   "Piauí",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rondônia",
+   "Roraima",
+   "Santa Catarina",
+   "Sao Paulo",
+   "Sergipe",
+   "Tocantins",
+   "Ìpínlẹ̀ Rio de Janeiro"
+  ],
+  "zh": [
+   "亚马孙州",
+   "亞馬遜州",
+   "伯南布哥州",
+   "伯南布科州",
+   "北里奥格兰德州",
+   "北里約格朗德州",
+   "南大河州",
+   "南里奥格兰德州",
+   "南馬托格羅索州",
+   "南马托格罗索州",
+   "圣保罗州",
+   "圣卡塔琳娜州",
+   "塞尔希培州",
+   "塞爾希培州",
+   "塞阿拉州",
+   "巴伊亚州",
+   "巴伊亞州",
+   "巴拉那州",
+   "帕拉伊巴州",
+   "帕拉州",
+   "戈亚斯州",
+   "戈亞斯州",
+   "托坎廷斯",
+   "朗多尼亚州",
+   "朗多尼亞州",
+   "皮奥伊州",
+   "皮奧伊州",
+   "米納斯吉拉斯州",
+   "米纳斯吉拉斯州",
+   "罗赖马州",
+   "羅賴馬州",
+   "联邦区",
+   "聖保羅州",
+   "聖埃斯皮里圖州",
+   "聖塔卡塔林那",
+   "聯邦區",
+   "里約熱內盧州",
+   "里约热内卢州",
+   "阿克里州",
+   "阿拉戈斯州",
+   "阿馬帕州",
+   "阿马帕州",
+   "馬托格羅索州",
+   "馬拉尼昂州",
+   "马托格罗索州",
+   "马拉尼昂州"
+  ],
+  "zu": [
+   "BR-RS"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador da Bahia",
+   "São Gonçalo",
+   "São Luís",
+   "São Paulo"
+  ],
+  "am": [
+   "ሪዮ ዴ ጃኔይሮ",
+   "ሳው ፓውሉ",
+   "ሳውቫዶር ዳ ባዒየ",
+   "በሎሪዞንቺ",
+   "ብራዚሊያ",
+   "ኦዛስኩ",
+   "ኩሪቲባ"
+  ],
+  "ar": [
+   "أوبيرلانديا",
+   "أوساسكو",
+   "برازيليا",
+   "بليم",
+   "بورتو أليغري",
+   "بيلو هوريزونتي",
+   "تيريسينا",
+   "جواو بيسوا",
+   "دوق دي كاكسياس",
+   "ريبيراو بريتو",
+   "ريسيفي",
+   "ريو دي جانيرو",
+   "سالفادور",
+   "سان غونتشالو",
+   "سانت أندري",
+   "ساو باولو",
+   "ساو برناردو دو كامبو",
+   "ساو جوزيه دوس كامبوس",
+   "ساو لويز",
+   "سوروكابا",
+   "غوارولوس",
+   "غويانيا",
+   "فورتاليزا",
+   "كامبو غراندي",
+   "كامبيناس",
+   "كوريتيبا",
+   "ماسايو",
+   "ماناوس",
+   "ناتال",
+   "نوفا إيغواسو"
+  ],
+  "ay": [
+   "Belo Horizonte",
+   "Brasilia",
+   "Fortaleza",
+   "Kuritiwa",
+   "Osascuw",
+   "Rio de Janeiro",
+   "Salvador",
+   "San Pauluw",
+   "São Luís",
+   "Teresina"
+  ],
+  "az": [
+   "Belen",
+   "Belu-Orizonti",
+   "Braziliya",
+   "Duki-de-Kaşias",
+   "Fortaleza",
+   "Kampinas",
+   "Kampu-Qrandi",
+   "Kuritiba",
+   "Manaus",
+   "Maseyo",
+   "Osasko",
+   "Portu-Aleqri",
+   "Qoyaniya",
+   "Resifi",
+   "Rio-de-Janeyro",
+   "Salvador",
+   "San-Joze-dus-Kampus",
+   "San-Luis",
+   "San-Paulu"
+  ],
+  "be": [
+   "Азаску",
+   "Белен",
+   "Белу-Арызонты",
+   "Бразілія",
+   "Гаянія",
+   "Гуарульюс",
+   "Дукі-ды-Кашыяс",
+   "Жуан-Песоа",
+   "Кампу-Гранды",
+   "Кампінас",
+   "Курытыба",
+   "Манаус",
+   "Масеё",
+   "Натал",
+   "Нова-Ігуасу",
+   "Порту-Алегры",
+   "Рыа-дэ-Жанэйра",
+   "Рыбейран-Прэту",
+   "Рэсіфі",
+   "Салвадор",
+   "Сан-Бернарду-ду-Кампу",
+   "Сан-Гансалу",
+   "Сан-Жазэ-дус-Кампус",
+   "Сан-Луіс",
+   "Сан-Паўлу",
+   "Санту-Андрэ",
+   "Саракаба",
+   "Тэрэзіна",
+   "Уберландыя",
+   "Фарталеза"
+  ],
+  "bg": [
+   "Белен",
+   "Бело Оризонти",
+   "Бразилия",
+   "Гояния",
+   "Гуарульос",
+   "Дуки ди Кашиас",
+   "Жоао Песоа",
+   "Кампинас",
+   "Кампо Гранди",
+   "Куритиба",
+   "Манаус",
+   "Масейо",
+   "Натал",
+   "Нова Игуасу",
+   "Озаско",
+   "Порто Алегри",
+   "Ресифи",
+   "Рибейрао Прето",
+   "Рио де Жанейро",
+   "Салвадор",
+   "Санто Андре",
+   "Сао Бернардо до Кампо",
+   "Сао Гонсало",
+   "Сао Жозе дос Кампос",
+   "Сао Луис",
+   "Сао Пауло",
+   "Сорокаба",
+   "Терезина",
+   "Уберландия",
+   "Форталеза"
+  ],
+  "bn": [
+   "উবারাল্যান্ডিয়া",
+   "ওসাসকো",
+   "কুরিতিবা",
+   "ক্যাম্পিনাস",
+   "ক্যাম্পো গ্রান্ডি",
+   "গোইয়ানিয়া",
+   "গোয়ারুলহোস",
+   "জোয়াও পেসোয়া",
+   "তেরেসিনা",
+   "নাটাল",
+   "নোভাা ইগুয়াচু",
+   "পোর্তো আলেগ্রি",
+   "ফর্তালিজা",
+   "বেলু ওরিজোঁতি",
+   "বেলেঁ",
+   "ব্রাসিলিয়া",
+   "মানাউশ",
+   "মাসিও",
+   "রিউ দি জানেইরু",
+   "রিভেরু প্রেতো",
+   "রেসিফি",
+   "সরোকাবা",
+   "সাও গনকালো",
+   "সাও জুসে ডস কেম্পোস",
+   "সাও পাওলো",
+   "সাও বার্নাডো দ্যু ক্যাম্পো",
+   "সাও লুইস",
+   "সালভাদোর, বাইয়া",
+   "স্যাান্তো আন্দ্রে"
+  ],
+  "bo": [
+   "པུ་རུ་ཟི་ལི་ཡ།",
+   "རིའོ་ཌེ་ཇ་ནེའུ་རའོ།",
+   "སན་པའུ་ལོ་"
+  ],
+  "bs": [
+   "Belo Horizonte",
+   "Brazilija",
+   "Curitiba",
+   "Fortaleza",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "ca": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçú",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ckb": [
+   "بێلۆ ھۆریزۆنتێ",
+   "بێلێم",
+   "بەڕازیلیا",
+   "سالڤادۆر، باهیا",
+   "ساوپاولۆ",
+   "ماناوس",
+   "ڕیۆ دێ ژانێرۆ",
+   "ڕێسیفی",
+   "کوریتیبا",
+   "گۆیانیا"
+  ],
+  "cs": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "cy": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Paulo",
+   "Teresina"
+  ],
+  "da": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguacu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlandia"
+  ],
+  "de": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "dv": [
+   "Curitiba",
+   "ބްރަސީލިއާ",
+   "ސައޮ ޕައުލޯ"
+  ],
+  "dz": [
+   "རིའོ་དེ་ཞ་ནེའི་རོ་"
+  ],
+  "el": [
+   "Γκουαρούλχος",
+   "Γκοϊάνια",
+   "Ζοάο Πεσόα",
+   "Κάμπο Γκράντε",
+   "Καμπίνας",
+   "Κουριτίμπα",
+   "Μανάους",
+   "Μασεϊό",
+   "Μπέλο Οριζόντε",
+   "Μπελέμ",
+   "Μπραζίλια",
+   "Νατάλ",
+   "Νόβα Ιγκουάτσου",
+   "Οσάσκο",
+   "Ουμπερλάντια",
+   "Πόρτο Αλέγκρε",
+   "Ρίο Ντε Τζανέιρο",
+   "Ρεσίφε",
+   "Ριμπεϊράο Πρέτο",
+   "Σάντο Αντρέ",
+   "Σάο Γκονσάλο",
+   "Σάο Λουίς",
+   "Σάο Μπερνάρντο ντο Κάμπο",
+   "Σάο Πάολο",
+   "Σάο Χοσέ Ντος Κάμπος",
+   "Σαλβαδόρ",
+   "Σοροκάμπα",
+   "Τερεζίνα",
+   "Φορταλέζα"
+  ],
+  "en": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "eo": [
+   "Belo Horizonte",
+   "Belém",
+   "Braziljo",
+   "Campinas",
+   "Campo Grande",
+   "Duque de Caxias",
+   "Fortalezo",
+   "Goiânia",
+   "Guarulhos",
+   "Kuritibo",
+   "Maceió",
+   "Manaŭo",
+   "Natalo",
+   "Nova Iguaçu",
+   "Porto-Alegro",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio-de-Ĵanejro",
+   "Salvador de Bahio",
+   "San-Paŭlo",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São Luís",
+   "São josé dos Campos",
+   "Teresina",
+   "Uberlândia",
+   "Ĵoan-Pesoo"
+  ],
+  "es": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaos",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Río de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "et": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Gonçalo",
+   "São Paulo",
+   "Teresina"
+  ],
+  "eu": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador da Bahia",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "fa": [
+   "اوزاسکو",
+   "برازیلیا",
+   "بلم",
+   "بلو هوریزونته",
+   "ترسینا",
+   "دوکی دی کاشیس",
+   "ریبرآ پرتو",
+   "ریسیف",
+   "ریو د ژانیرو",
+   "سائو برناردو دو کامپو",
+   "سائو خوزه دوس کامپس",
+   "سائو لوئیس، مارانهاو",
+   "سائو گونسالو/سان گونسالو",
+   "سائوپائولو",
+   "سالوادور",
+   "سانتو آندره",
+   "سوروکابا",
+   "فورتالزا",
+   "ماسیو",
+   "مانائوس",
+   "ناتال",
+   "نووا ایگواسو",
+   "پورتو الگره",
+   "ژوآو پسوآ",
+   "کامپوگرانده",
+   "کمپیناس",
+   "کورولوس",
+   "کوریتیبا",
+   "گویانیا",
+   "یوبرلاندیا"
+  ],
+  "fi": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "fj": [
+   "Brasília",
+   "Curitiba",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "fo": [
+   "Brasilia",
+   "Curitiba",
+   "Manaus",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "fr": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ga": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "gl": [
+   "Belo Horizonte",
+   "Belém do Pará",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande, Mato Grosso do Sur",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Río de Xaneiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís do Maranhão",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "gn": [
+   "Belo Horizonte",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "Kuri'ytýva",
+   "Maceió",
+   "Manaos",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Velẽ"
+  ],
+  "gu": [
+   "ઉબેરલૅન્ડિયા",
+   "ઓસાસ્કો",
+   "કેમ્પિનાસ",
+   "કેમ્પો ગ્રાન્દે",
+   "ક્યુરીટીબા",
+   "ગુઆરુલહોસ",
+   "ગોયાનિયા",
+   "જોઆઓ પેસોઆ",
+   "ટેરેસિના",
+   "નાતાલ",
+   "નોવા ઈગ્વાકુ",
+   "પોર્ટો અલગ્રે",
+   "ફોર્તાલેઝા",
+   "બેલેમે",
+   "બેલો હોરીઝોન્ટે",
+   "બ્રાજ઼િલિયા",
+   "મનૌસ",
+   "મેસીયો",
+   "રિબેઇરો પ્રેટો",
+   "રિયો ડિ જેનેરો",
+   "રેસીફી",
+   "સાઉ પાઉલો",
+   "સાઓ ગોંકલો",
+   "સાઓ જોસ ડોસ કેમ્પોસ",
+   "સાઓ બર્નાર્ડો દો કેમ્પો",
+   "સાઓ લુઈસ",
+   "સાન્તો આન્ડ્રે",
+   "સાલ્વાડોર",
+   "સોરોકાબા"
+  ],
+  "ha": [
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Curitiba",
+   "Fortaleza",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Gonçalo",
+   "São Paulo"
+  ],
+  "he": [
+   "אוברלאנדיה",
+   "אוססקו",
+   "בלו הוריזונטה",
+   "בלם",
+   "ברזיליה",
+   "גווארוליוס",
+   "גויאניה",
+   "דוק דה קחיאס",
+   "ז'ואאו פסואה",
+   "מנאוס",
+   "מסייאו",
+   "נאטאל",
+   "נובה איגואסו",
+   "סאו ברנרדו דו קאמפו",
+   "סאו גונסלו",
+   "סאו ז'וזה דוס קאמפוס",
+   "סאו לואיס",
+   "סאו פאולו",
+   "סורוקאבה",
+   "סלבדור",
+   "סנטו אנדרה",
+   "פורטו אלגרה",
+   "פורטלזה",
+   "קוריטיבה",
+   "קמפו גראנדה",
+   "קמפינאס",
+   "ריבייראו פרטו",
+   "ריו דה ז'ניירו",
+   "רסיפה",
+   "תרזינה"
+  ],
+  "hi": [
+   "उबेरलेंडिया",
+   "उसास्को",
+   "काम्पिनास",
+   "कुरितिबा",
+   "कैंपो ग्रैंडे",
+   "गुआरूल्होस",
+   "गोइयानीया",
+   "जोआओ पेसोआ",
+   "टेरेसीना",
+   "ड्यूक दे काक्सियस",
+   "नेटाल",
+   "नोवा इगुआसु",
+   "पोर्टो अलैग्री",
+   "फोर्टलेज़ा",
+   "बेलेम",
+   "बेलो होरिज़ोंटे",
+   "ब्रासीलिया",
+   "मनौस",
+   "मासिओ",
+   "रियो डि जेनेरो",
+   "रिसीफ़ी",
+   "रीबेयराओ प्रेतो",
+   "साओ जोसे डॉस काम्पोस",
+   "साओ पाउलो",
+   "साओ बरनार्डो दो काम्पो",
+   "साओ लुइस",
+   "सान्तो आंद्रे",
+   "साल्वाडोर",
+   "सो गोंसालो",
+   "सोरोकाबा"
+  ],
+  "hr": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Sorocaba",
+   "São Luís",
+   "São Paulo"
+  ],
+  "ht": [
+   "Brazilia",
+   "Curitiba",
+   "Natal",
+   "Rio de Janeiro",
+   "São Paolo"
+  ],
+  "hu": [
+   "Belo Horizonte",
+   "Belém",
+   "Brazíliaváros",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador da Bahia",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "hy": [
+   "Բելեմ",
+   "Բելու Օրիզոնտի",
+   "Բրազիլիա",
+   "Գոյանիա",
+   "Գուարուլյուս",
+   "Դուկի դի Կաշիաս",
+   "Թերեզինա",
+   "Ժուան Պեսոա",
+   "Կամպինաս",
+   "Կամպու Գրանդի",
+   "Կուրիտիբա",
+   "Մանաուս",
+   "Մասեյո",
+   "Նատալ",
+   "Նովա Իգուասու",
+   "Ուբերլանդիա",
+   "Պորտու Ալեգրի",
+   "Ռեսիֆի",
+   "Ռիբեյրան Պրետո",
+   "Ռիո դե Ժանեյրո",
+   "Սալվադոր",
+   "Սան Բերնարդու դու Կամպո",
+   "Սան Գոնսալու",
+   "Սան Ժոզե դուս Կամպուս",
+   "Սան Լուիս",
+   "Սան Պաուլո",
+   "Սանտու Անդրե",
+   "Սորոկաբա",
+   "Օզասկու",
+   "Ֆորտալեզա"
+  ],
+  "id": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ig": [
+   "Brasilia",
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "is": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilía",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "it": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "San Paolo",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ja": [
+   "ウベルランジア",
+   "オザスコ",
+   "カンピーナス",
+   "カンポ・グランデ",
+   "クリチバ",
+   "グアルーリョス",
+   "ゴイアニア",
+   "サルヴァドール",
+   "サンゴンサロ",
+   "サントアンドレ",
+   "サンパウロ",
+   "サンベルナルド・ド・カンポ",
+   "サン・ジョゼ・ドス・カンポス",
+   "サン・ルイス",
+   "ジョアン・ペッソーア",
+   "ソロカーバ",
+   "テレジーナ",
+   "ドゥケ・デ・カシアス",
+   "ナタール",
+   "ノヴァ・イグアス",
+   "フォルタレザ",
+   "ブラジリア",
+   "ベレン",
+   "ベロオリゾンテ",
+   "ポルト・アレグレ",
+   "マセイオ",
+   "マナウス",
+   "リオデジャネイロ",
+   "リベイラン・プレト",
+   "レシフェ"
+  ],
+  "ka": [
+   "ბელენი",
+   "ბელუ-ორიზონტი",
+   "ბრაზილია",
+   "გოიანია",
+   "გუარულიუსი",
+   "დუკი-დი-კაშიასი",
+   "კამპინასი",
+   "კამპუ-გრანდი",
+   "კურიტიბა",
+   "მანაუსი",
+   "მასეიო",
+   "ნატალი",
+   "ნოვა-იგუასუ",
+   "ოზასკუ",
+   "პორტუ-ალეგრი",
+   "ჟუან-პესოა",
+   "რესიფი",
+   "რიო-დე-ჟანეირო",
+   "სალვადორი",
+   "სან-ბერნარდუ-დუ-კამპუ",
+   "სან-გონსალუ",
+   "სან-ლუისი",
+   "სან-პაულუ",
+   "ტერეზინა",
+   "უბერლანდია",
+   "ფორტალეზა"
+  ],
+  "kk": [
+   "Белен",
+   "Белу-Оризонти",
+   "Бразилиа",
+   "Гояния",
+   "Гуарульюс",
+   "Дуки-ди-Кашиас",
+   "Жуан-Песоа",
+   "Кампу-Гранди",
+   "Куритиба",
+   "Манаус",
+   "Масейо",
+   "Натал",
+   "Нова-Игуасу",
+   "Озаску",
+   "Порту-Алегри",
+   "Ресифи",
+   "Рибейран-Прету",
+   "Рио-де-Жанейро",
+   "Салвадор",
+   "Сан-Бернарду-ду-Кампу",
+   "Сан-Гонсалу",
+   "Сан-Жозе-дус-Кампус",
+   "Сан-Луис",
+   "Сан-Паулу",
+   "Санту-Андре",
+   "Сорокаба",
+   "Терезина",
+   "Уберландия",
+   "Форталеза"
+  ],
+  "kl": [
+   "Brasilia",
+   "Kuritiba",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "km": [
+   "ប្រាស៊ីលីយ៉ា",
+   "រីអូ ដេ ចាណេរ៉ូ",
+   "សាវប៉ូលឡូ"
+  ],
+  "kn": [
+   "ಉಬರ್ಲ್ಯಾಂಡಿಯಾ",
+   "ಓಜ಼್ಅಸ್ಕು",
+   "ಕುರಿಟಿಬ",
+   "ಕ್ಯಾಂಪೊ ಗ್ರಾಂಡೆ",
+   "ಕ್ಯಾಮ್ಪಿನಾಸ್",
+   "ಗುರುಲ್ಹೋಸ್",
+   "ಗೊಯಾನಿಯಾ",
+   "ಜೊವೊ ಪೆಸ್ಸಾವಾ",
+   "ತೆರೇಸಿನಾ",
+   "ನಟಾಲ್",
+   "ನೋವಾ ಇಗುವಾಕ್ಯು",
+   "ಪೋರ್ಟೊ ಅಲೆಗ್ರೆ",
+   "ಫೋರ್ಟಾಲೆಜಾ",
+   "ಬೆಲೆಮ್",
+   "ಬೆಲೋ ಹಾರಿಜಾಂಟೆ",
+   "ಬ್ರೆಸಿಲಿಯಾ",
+   "ಮನಾಸ್",
+   "ಮಾಸಿಯೊ",
+   "ರಿಬೀರಾವೊ ಪ್ರೀಟೋ",
+   "ರಿಯೋ ಡಿ ಜನೈರೊ",
+   "ರೆಸಿಫೆ",
+   "ಸಾಓ ಬೆರ್ನಾರ್ಡೊ ಡೊ ಕ್ಯಾಮ್ಪೋ",
+   "ಸಾವೊ ಗೊನ್ಕಾಲೊ",
+   "ಸಾವೊ ಜೋಸ್ ಡಾಸ್ ಕಾಂಪೊಸ್",
+   "ಸಾವೊ ಪಾಲೊ",
+   "ಸಾವೊ ಲೂಯಿಸ್",
+   "ಸೊರೊಕಾಬ",
+   "ಸ್ಯಾಂಟೊ ಆಂಡ್ರೆ",
+   "ಸ್ಯಾಲ್ವಡೋರ್"
+  ],
+  "ko": [
+   "고이아니아",
+   "구아룰류스",
+   "나타우",
+   "노바이구아수",
+   "두키지카시아스",
+   "리우데자네이루",
+   "마나우스",
+   "마세이오",
+   "벨렝",
+   "벨루오리존치",
+   "브라질리아",
+   "사우바도르",
+   "산투안드레",
+   "상곤살루",
+   "상루이스",
+   "상베르나르두두캄푸",
+   "상조제두스캄푸스",
+   "상파울루",
+   "소로카바",
+   "오자스쿠",
+   "우베를란지아",
+   "주앙페소아",
+   "캄푸그란지",
+   "캄피나스",
+   "쿠리치바",
+   "테레지나",
+   "포르탈레자",
+   "포르투알레그리",
+   "헤시피",
+   "히베이랑프레투"
+  ],
+  "ku": [
+   "Belo Horizonte",
+   "Brasília",
+   "Curitiba",
+   "Porto Alegre",
+   "Rio de Janeiro",
+   "São Paulo"
+  ],
+  "ky": [
+   "Белен",
+   "Белу-Оризонти",
+   "Бразилия шаары",
+   "Кампинас",
+   "Кампу-гранди",
+   "Куритиба",
+   "Манаус",
+   "Озаску",
+   "Порту-Алегри",
+   "Ресифи",
+   "Рио-де-Жанейро",
+   "Салвадор",
+   "Форталеза"
+  ],
+  "lb": [
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Maceió",
+   "Manaus",
+   "Nova Iguaçu",
+   "Recife",
+   "Rio de Janeiro",
+   "São Paulo"
+  ],
+  "lo": [
+   "ຊາວເປົາໂລ",
+   "ບຣາຊີເລຍ",
+   "ຣີໂອເດຈາເນໂຣ"
+  ],
+  "lt": [
+   "Belenas",
+   "Belo Horizontė",
+   "Brazilija",
+   "Duke de Kašijasas",
+   "Fortaleza",
+   "Gojanija",
+   "Guaruljosas",
+   "Kampinasas",
+   "Kampo Grandė",
+   "Kuritiba",
+   "Manausas",
+   "Masejas",
+   "Natalis",
+   "Nova Iguasu",
+   "Osaskas",
+   "Porto Alegrė",
+   "Resifė",
+   "Ribeiran Pretas",
+   "Rio de Žaneiras",
+   "Salvadoras",
+   "San Bernardo do Kampas",
+   "San Gonsalas",
+   "San Luisas",
+   "San Paulas",
+   "San Žozė dos Kamposas",
+   "Santo Andrė",
+   "Sorokaba",
+   "Terezina",
+   "Uberlandija",
+   "Žoan Pesoa"
+  ],
+  "lv": [
+   "Belena",
+   "Beluorizonti",
+   "Brazilja",
+   "Duki di Kašīasa",
+   "Fortaleza",
+   "Gojanija",
+   "Gvarūļusa",
+   "Kampinasa",
+   "Kampugrandi",
+   "Kuritiba",
+   "Manausa",
+   "Masejo",
+   "Natala",
+   "Nova Iguasu",
+   "Ozasku",
+   "Portualegri",
+   "Resifi",
+   "Ribeiraunpretu",
+   "Riodežaneiro",
+   "Salvadora",
+   "Sanbernardu du Kampu",
+   "Sangonsalu",
+   "Sanluisa",
+   "Sanpaulu",
+   "Santo Andrē",
+   "Sanžozė dus Kampusa",
+   "Sorokaba",
+   "Terezina",
+   "Uberlandija",
+   "Žuāunpesoa"
+  ],
+  "mg": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador da Bahia",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "mi": [
+   "Brasília",
+   "Curitiba",
+   "Hao Pāora",
+   "Rio Tihiēro",
+   "Salvador"
+  ],
+  "mk": [
+   "Бело Хоризонте",
+   "Бразилија",
+   "Гојанија",
+   "Куритиба",
+   "Манаус",
+   "Масејо",
+   "Натал",
+   "Осаско",
+   "Порто Алегре",
+   "Ресифе",
+   "Рио де Жанеиро",
+   "Салвадор",
+   "Сао Луис",
+   "Саун Пауло",
+   "Форталеза"
+  ],
+  "ml": [
+   "ഓശസ്കു",
+   "കുരിത്തിബ",
+   "ഫോർട്ടാലേസ",
+   "ബെലോ ഹൊറിസോണ്ടെ",
+   "ബ്രസീലിയ",
+   "റിയോ ഡി ജനീറോ",
+   "റെസിഫ്",
+   "സാവോ പോളോ"
+  ],
+  "mn": [
+   "Белен",
+   "Белу-Оризонти",
+   "Бразилиа",
+   "Гояния",
+   "Гуарульюс",
+   "Куритиба",
+   "Манаус",
+   "Озаску",
+   "Порту-Алегри",
+   "Ресифи",
+   "Рио-де-Жанейро",
+   "Салвадор",
+   "Сан-Паоло",
+   "Форталеза"
+  ],
+  "mr": [
+   "उबेरलॅन्डिया",
+   "उसास्को",
+   "कांपिनास",
+   "कांपो ग्रांदे",
+   "कुरितिबा",
+   "गुआरूलहॉस",
+   "गोयानिया",
+   "तेरेसिना",
+   "नाताल",
+   "नोव्हा इग्वासु",
+   "पोर्तू अलेग्री",
+   "फोर्तालेझा",
+   "बेलेम",
+   "बेलो होरिझोन्ते",
+   "ब्राझिलिया",
+   "मानौस",
+   "मासेयो",
+   "रिबिइरोन प्रेटो",
+   "रियो दि जानेरो",
+   "रेसिफे",
+   "साओ गोंसालो",
+   "साओ जोस डॉस कॅम्पोस",
+   "साओ पाउलो",
+   "साओ बर्नार्डो दो कॅम्पो",
+   "साओ लुईस",
+   "सान्तो आंद्रे",
+   "साल्व्हादोर दा बाईया",
+   "सोरोकाबा",
+   "होआव पेसोआ"
+  ],
+  "ms": [
+   "Belem",
+   "Belo Horizonte",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceio",
+   "Manaus",
+   "Natal",
+   "Nova Iguacu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirao Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sao Bernardo do Campo",
+   "Sao Goncalo",
+   "Sao Jose dos Campos",
+   "Sao Luis",
+   "Sorocaba",
+   "São Paulo",
+   "Teresina",
+   "Uberlandia"
+  ],
+  "mt": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador da Bahia",
+   "São Bernardo do Campo",
+   "São Luís",
+   "São Paulo"
+  ],
+  "my": [
+   "ကျူရတီးဘာမြို့",
+   "ဆန်တိုအန်ဒရေ၊ ဆွာပိုလို",
+   "ဆာလ်ဗဒေါမြို့ ၊ ဘာဟီယာ",
+   "ဆောပိုလိုမြို့",
+   "ဇွာအိုပီဆိုအမြို့",
+   "ပေါ်တိုအလီဂရီမြို့",
+   "ဖော်တာလီဇာမြို့",
+   "ဘရာစေးလေးယားမြို့",
+   "ဘီလီမမြို့",
+   "မာနာအူစ်မြို့",
+   "ရီစီဖီမြို့",
+   "ရီယို ဒီ ဂျီးနေးရိုးမြို့"
+  ],
+  "nb": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ne": [
+   "ब्रसिलिया",
+   "मासेयो",
+   "रियो दी जेनेरियो",
+   "साओ पाउलो",
+   "साल्भाडोर दे बाहिया"
+  ],
+  "nl": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador da Bahia",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "om": [
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "pa": [
+   "Curitiba",
+   "ਪੋਰਤੋ ਅਲੇਗਰੇ",
+   "ਬੈਲੋ ਓਰੀਜ਼ੋਂਤੀ",
+   "ਬ੍ਰਾਜ਼ੀਲੀਆ",
+   "ਰਿਓ ਡੀ ਜਨੇਰੋ",
+   "ਸਾਓ ਪਾਓਲੋ"
+  ],
+  "pl": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Kurytyba",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ps": [
+   "برازیلیا",
+   "رايو ډي جينېرو",
+   "ساو پاولو",
+   "كوريتيبا"
+  ],
+  "pt": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "qu": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulos",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São Paulo",
+   "Teresina"
+  ],
+  "rn": [
+   "Brasília",
+   "Kuritiyba",
+   "Rio de Janeiro"
+  ],
+  "ro": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "ru": [
+   "Белен",
+   "Белу-Оризонти",
+   "Бразилиа",
+   "Гояния",
+   "Гуарульюс",
+   "Дуки-ди-Кашиас",
+   "Жуан-Песоа",
+   "Кампинас",
+   "Кампу-Гранди",
+   "Куритиба",
+   "Манаус",
+   "Масейо",
+   "Натал",
+   "Нова-Игуасу",
+   "Озаску",
+   "Порту-Алегри",
+   "Ресифи",
+   "Рибейран-Прету",
+   "Рио-де-Жанейро",
+   "Салвадор",
+   "Сан-Бернарду-ду-Кампу",
+   "Сан-Гонсалу",
+   "Сан-Жозе-дус-Кампус",
+   "Сан-Луис",
+   "Сан-Паулу",
+   "Санту-Андре",
+   "Сорокаба",
+   "Терезина",
+   "Уберландия",
+   "Форталеза"
+  ],
+  "rw": [
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "sd": [
+   "برازيليا",
+   "بيلو هوريزونٽي",
+   "ريو ڊي جينيرو",
+   "سائو پالو"
+  ],
+  "si": [
+   "උබර්ලාංදියා",
+   "ඔසස්කෝ",
+   "කැම්පිනාස්",
+   "කියුරිටිබා",
+   "කොම්පෝ ග්‍රන්ඩේ",
+   "ගුවාරුල්හොස්",
+   "ගොයානියා",
+   "ජොආඕ පෙස්සෝආ",
+   "ටෙරෙසිනා",
+   "නටල්",
+   "නොවා ඉගුවාකු",
+   "පෝර්ටෝ අලිග්රි",
+   "බ්‍රසිලියා",
+   "බෙලෙම්",
+   "බෙලෝ හොරිසොන්ටේ",
+   "මසියෝ",
+   "මැනෝස්",
+   "රිබෙයිරෝ ප්‍රෙටෝ",
+   "රියෝ ද ජැනෙයිරෝ",
+   "රෙසිෆි",
+   "සාඕ ජොසේ ඩොස් කම්පොස්",
+   "සාවෝ - පෝලෝ",
+   "සාවෝ ගෝසාලෝ",
+   "සාවෝ බර්නාඩෝ ඩො කැම්පෝ",
+   "සාවෝ ලුවිස්",
+   "සැන්ටෝ ඇන්ඩ්‍රි",
+   "සැල්වදෝරය",
+   "සොරෝකාබා",
+   "ෆොර්ටලීසා"
+  ],
+  "sk": [
+   "Belo Horizonte",
+   "Belém",
+   "Brazília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Sorocaba",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "sl": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Guarulhos",
+   "Hortaleza",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo"
+  ],
+  "sm": [
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "sn": [
+   "Brasília",
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "so": [
+   "Barasillia",
+   "Curitiba",
+   "Osasko",
+   "Rio de Janeiro",
+   "São Paulo"
+  ],
+  "sq": [
+   "Belo Horizonte",
+   "Brazilia",
+   "Curitiba",
+   "Resife",
+   "Rio de Zhaneiro",
+   "São Bernardo do Campo",
+   "São Paulo"
+  ],
+  "sr": [
+   "Белем",
+   "Бело Оризонте",
+   "Бразилија",
+   "Гваруљос",
+   "Гојанија",
+   "Дуке де Кашијас",
+   "Жоао Песоа",
+   "Кампинас",
+   "Кампо Гранде",
+   "Куритиба",
+   "Манаус",
+   "Масејо",
+   "Натал",
+   "Нова Игуасу",
+   "Озаско",
+   "Порто Алегре",
+   "Ресифе",
+   "Рибеирао Прето",
+   "Рио де Жанеиро",
+   "Салвадор",
+   "Санто Андре",
+   "Сао Бернардо до Кампо",
+   "Сао Гонсало",
+   "Сао Жосе дос Кампос",
+   "Сао Луис",
+   "Сао Пауло",
+   "Сорокаба",
+   "Терезина",
+   "Уберландија",
+   "Форталеза"
+  ],
+  "st": [
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "sv": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "sw": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campo Grande",
+   "Curitiba",
+   "Fortaleza",
+   "Goiânia",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Porto Alegre",
+   "Recife",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Luís",
+   "São Paulo",
+   "Teresina"
+  ],
+  "ta": [
+   "உபேர்லேன்டிரா",
+   "ஒசாசக்கா",
+   "கம்போ கிராண்டே",
+   "காம்பினாஸ்",
+   "குரிடிபே",
+   "குவாருள்ஹோஸ்",
+   "கோய்அணியா",
+   "சந்தோ ஆண்ட்ரே",
+   "சவ்வாதோர்",
+   "சாவோ ஜோஸ் டோஸ் காம்போஸ்",
+   "சாவோ பாவுலோ",
+   "சாவோ லூயிசு",
+   "சாவ் கொஞ்சலோ",
+   "சோ பெர்னாடோ டோ கேம்போ",
+   "ஜுமுஆ பெஸோஆ",
+   "டெரெசினா",
+   "நதால்",
+   "நோவா இகாகு",
+   "பிரசிலியா",
+   "பிளம்",
+   "பெலோ அரிசாஞ்ச்",
+   "போர்ட்டோ அலெக்ரி",
+   "போர்த்தலேசா",
+   "மசெய்யோ",
+   "மனௌசு",
+   "ரிபேய்ராவோ ப்ரீடோ",
+   "ரியோ டி ஜனேரோ",
+   "ரெசிஃபி",
+   "ஸோரோகபா"
+  ],
+  "te": [
+   "ఉబెర్లాడియా",
+   "ఓఝస్కు",
+   "కురితీబా",
+   "కెంపో గ్రాండ్",
+   "క్యాంపైనస్",
+   "గోయానీయా",
+   "గ్వారూల్హోస్",
+   "జోవో పెస్సోవా",
+   "తెరేసిన",
+   "నాటాల్",
+   "నోవా ఇగువాకు",
+   "పోర్టో అలెగ్రి",
+   "ఫార్టలీస",
+   "బెలెం",
+   "బెలో హోరిజోటే",
+   "బ్రసీలియా",
+   "మాసియో",
+   "మ్యానాయస్",
+   "రిబీరా ప్రేటో",
+   "రియో డి జనీరో",
+   "రెసీఫీ",
+   "శాంటో ఆండ్రే",
+   "సాల్వడార్",
+   "సావో గోంకాలో",
+   "సావో జోస్ డాస్ కాంపస్",
+   "సావో పాలో",
+   "సావో బెర్నార్డో డో కాంపో",
+   "సావో లూయిస్",
+   "సొరొకబ"
+  ],
+  "tg": [
+   "Белен",
+   "Белу-Оризонти",
+   "Гояния",
+   "Гуарулюс",
+   "Дуки-ди-Кашиас",
+   "Жуан-Песоа",
+   "Кампинас",
+   "Кампу-Гранде",
+   "Куритиба",
+   "Манаус",
+   "Масейо",
+   "Натал",
+   "Нова-Игуасу",
+   "Озаску",
+   "Порту-Алегре",
+   "Ресифи",
+   "Рио-де-Жанейро",
+   "Салвадор",
+   "Сан-Гонсалу",
+   "Сан-Луис",
+   "Сан-Паулу",
+   "Терезина",
+   "Форталеза",
+   "Ҳавзаи федералии Бразилиа"
+  ],
+  "th": [
+   "กวารุลยุส",
+   "กังปีนัส",
+   "กังปูกรังจี",
+   "กูรีตีบา",
+   "จูเวาเปโซวา",
+   "ซัลวาดอร์",
+   "ซานแอนเดรีย",
+   "ซาโอโจเซ่ ดอสแคมพอส",
+   "ดูกีจีกาเชียส",
+   "นาเตา",
+   "บราซิเลีย",
+   "มาเซยอ",
+   "มาเนาช์",
+   "รีโอเดจาเนโร",
+   "รีไบราเปรตู",
+   "อูเบร์ลังเดีย",
+   "เซากอนซาโล",
+   "เซาลุยช์",
+   "เซาเบร์นาร์ดูดูกังปู",
+   "เซาเปาลู",
+   "เตเรซีนา",
+   "เบลูโอรีซองชี",
+   "เบเล็ง",
+   "เรซีฟี",
+   "โกยาเนีย",
+   "โซโรกาบา",
+   "โนวา อีกาซู",
+   "โปร์ตูอาแลกรี",
+   "โฟร์ตาเลซา",
+   "โอซัสกู"
+  ],
+  "ti": [
+   "ሪሆ ቴ ተኔሂሮ"
+  ],
+  "tk": [
+   "Braziliýa",
+   "Kuritiba",
+   "Osasko",
+   "Resife",
+   "Rio-de-Žaneýro",
+   "San-Paulu"
+  ],
+  "tl": [
+   "Brasilia",
+   "Campo Grande",
+   "Curitiba",
+   "Lungsod ng Recife",
+   "Manaus",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "tn": [
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "to": [
+   "Kulitipa",
+   "Palāsilia",
+   "Rio de Janeiro"
+  ],
+  "tr": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasília",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Igaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "tt": [
+   "Белен",
+   "Белу-Оризонти",
+   "Бразилиа",
+   "Гварульюс",
+   "Гояния",
+   "Дуки-ди-Кашиас",
+   "Жван-Песоа",
+   "Кампинас",
+   "Кампу-Гранди",
+   "Куритиба",
+   "Манаус",
+   "Масейо",
+   "Натал",
+   "Нова-Игвасу",
+   "Озаску",
+   "Порту-Алегри",
+   "Ресифи",
+   "Рибейран-Прету",
+   "Рио-де-Жанейро",
+   "Салвадор",
+   "Сан-Бернарду-ду-Кампу",
+   "Сан-Гонсалу",
+   "Сан-Жозе-дус-Кампус",
+   "Сан-Луис",
+   "Сан-Паулу",
+   "Санту-Андре",
+   "Сорокаба",
+   "Терезина",
+   "Уберландия",
+   "Форталеза"
+  ],
+  "ug": [
+   "Kuritiba",
+   "Osasko",
+   "Rio dé Janéyro",
+   "San Pawlo"
+  ],
+  "uk": [
+   "Белен",
+   "Белу-Оризонті",
+   "Бразилія",
+   "Гоянія",
+   "Гуарульюс",
+   "Дукі-ді-Кашиас",
+   "Жуан-Пессоа",
+   "Кампу-Гранді",
+   "Кампінас",
+   "Куритиба",
+   "Манаус",
+   "Масейо",
+   "Натал",
+   "Нова-Ігуасу",
+   "Озаску",
+   "Порту-Алегрі",
+   "Ресіфі",
+   "Рібейран-Прету",
+   "Ріо-де-Жанейро",
+   "Салвадор",
+   "Сан-Бернарду-ду-Кампу",
+   "Сан-Гонсалу",
+   "Сан-Жозе-дус-Кампус",
+   "Сан-Луїс",
+   "Сан-Паулу",
+   "Санту-Андре",
+   "Сорокаба",
+   "Терезіна",
+   "Уберландія",
+   "Форталеза"
+  ],
+  "ur": [
+   "ابیرلاندیا",
+   "اوزاسکو",
+   "برازیلیا",
+   "بیلو ہوریزونٹے",
+   "بیلیم",
+   "تیریسینا",
+   "جوارولحوس",
+   "جواو پیسوا",
+   "دوکی دی کاشیئس",
+   "ریبییراو پریتو",
+   "ریسیف",
+   "ریو دے جینیرو",
+   "ساؤ برنارڈو ڈو کیمپو",
+   "ساؤ لوئیس، مارانہاو",
+   "ساؤ پالو",
+   "سانتو اینڈرے",
+   "ساو خوسے دوس کامپوس",
+   "ساو گونسالو، ریو دے ژینیرو",
+   "سلواڈور، باحیہ",
+   "سوروکابا",
+   "فورٹالیزا",
+   "كوريتيبا",
+   "میسیو",
+   "میناس",
+   "ناتال، شمالی ریو گرانڈی",
+   "نووا یجواکو",
+   "پورتو الیگرے",
+   "کامپو گرانڈی",
+   "کامپیناس",
+   "گویانیا"
+  ],
+  "uz": [
+   "Belu-Orizonti",
+   "Brazilia",
+   "Curitiba",
+   "Dukidi-kashias",
+   "Fortaleza",
+   "Goyaniya",
+   "Kampinas",
+   "Kampu-Grandi",
+   "Manaus",
+   "Maseyo",
+   "Natal",
+   "Para",
+   "Portualegri",
+   "Resifi",
+   "Rio-de-Janeyro",
+   "Salvador",
+   "San Paulu",
+   "San-luis",
+   "Santu-andre",
+   "Teresina"
+  ],
+  "vi": [
+   "Belo Horizonte",
+   "Belém",
+   "Brasilia",
+   "Campinas",
+   "Campo Grande",
+   "Curitiba",
+   "Duque de Caxias",
+   "Fortaleza",
+   "Goiânia",
+   "Guarulhos",
+   "João Pessoa",
+   "Maceió",
+   "Manaus",
+   "Natal",
+   "Nova Iguaçu",
+   "Porto Alegre",
+   "Recife",
+   "Ribeirão Preto",
+   "Rio de Janeiro",
+   "Salvador",
+   "Santo André",
+   "Sorocaba",
+   "São Bernardo do Campo",
+   "São Gonçalo",
+   "São José dos Campos",
+   "São Luís",
+   "São Paulo",
+   "Teresina",
+   "Uberlândia"
+  ],
+  "xh": [
+   "Brasilia",
+   "Curitiba",
+   "Rio de Janeiro"
+  ],
+  "yo": [
+   "Bràsílíà",
+   "Kùrìtíbà",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Paulo"
+  ],
+  "zh": [
+   "乌贝兰迪亚",
+   "勒西菲",
+   "卡希亚斯公爵城",
+   "卡希亞斯公爵城",
+   "圣保罗",
+   "圣安德烈",
+   "圣若泽多斯坎波斯",
+   "圣贝尔纳多-杜坎普",
+   "圣贡萨洛",
+   "圣路易斯",
+   "坎皮納斯",
+   "坎皮纳斯",
+   "大坎普",
+   "奥萨斯库",
+   "巴西利亚",
+   "巴西利亞",
+   "库里蒂巴",
+   "庫里蒂巴",
+   "戈亚尼亚",
+   "戈亞尼亞",
+   "新伊瓜苏",
+   "新伊瓜蘇",
+   "歐札斯寇",
+   "烏貝蘭迪亞",
+   "特雷西納",
+   "特雷西纳",
+   "瑪瑙斯",
+   "瓜魯柳斯",
+   "瓜鲁柳斯",
+   "福塔莱萨",
+   "福塔萊薩",
+   "納塔爾",
+   "索罗卡巴",
+   "索羅卡巴",
+   "累西腓",
+   "纳塔尔",
+   "美景市",
+   "聖保羅",
+   "聖安德烈",
+   "聖若澤多斯坎波斯",
+   "聖貝爾納多-杜坎普",
+   "聖貢薩洛",
+   "聖路易斯",
+   "若昂佩索阿",
+   "萨尔瓦多",
+   "薩爾瓦多",
+   "貝倫",
+   "贝伦",
+   "贝洛奥里藏特",
+   "里約熱內盧",
+   "里约热内卢",
+   "里貝朗普雷圖",
+   "里贝朗普雷图",
+   "阿雷格里港",
+   "馬塞約",
+   "马塞约",
+   "马瑙斯"
+  ],
+  "zu": [
+   "Curitiba",
+   "Porto Alegre",
+   "Rio de Janeiro",
+   "i-Brasília"
+  ]
+ },
+ "institution": {
+  "af": [
+   "Brasiliaanse Nasionale Kongres"
+  ],
+  "ar": [
+   "المجلس الوطني البرازيلي",
+   "بنك البرازيل المركزي",
+   "حكومة البرازيل الاتحادية"
+  ],
+  "az": [
+   "Ali Federal Məhkəmə",
+   "Braziliya Mərkəzi Bankı"
+  ],
+  "bg": [
+   "Върховен федерален съд",
+   "Национален конгрес на Бразилия",
+   "Централна банка на Бразилия"
+  ],
+  "bn": [
+   "ব্রাজিলের কেন্দ্রীয় ব্যাংক"
+  ],
+  "ca": [
+   "Banc Central del Brasil",
+   "Congrés Nacional del Brasil",
+   "Govern Federal del Brasil",
+   "Tribunal Federal Suprem del Brasil"
+  ],
+  "cs": [
+   "Národní kongres Brazílie"
+  ],
+  "cy": [
+   "Cynghrair Genedlaethol Brasil",
+   "Llywodraeth Ffedral Brasil",
+   "Yr Uwch-lys Ffederal"
+  ],
+  "da": [
+   "Brasiliens Nationalkongres",
+   "Brasiliens føderale regering"
+  ],
+  "de": [
+   "Brasilianische Bundesregierung",
+   "Nationalkongress",
+   "Supremo Tribunal Federal",
+   "Zentralbank von Brasilien"
+  ],
+  "el": [
+   "Εθνικό Κογκρέσο της Βραζιλίας",
+   "Κεντρική Τράπεζα της Βραζιλίας",
+   "Ομοσπονδιακή κυβέρνηση της Βραζιλίας"
+  ],
+  "en": [
+   "Central Bank of Brazil",
+   "Federal Government of Brazil",
+   "National Congress of Brazil",
+   "Supreme Federal Court"
+  ],
+  "eo": [
+   "Centra Banko de Brazilo",
+   "Nacia Kongreso de Brazilo",
+   "Plejsupera Federacia Tribunalo",
+   "registaro de Brazilo"
+  ],
+  "es": [
+   "Banco Central de Brasil",
+   "Congreso Nacional de Brasil",
+   "Gobierno Federal de Brasil",
+   "Supremo Tribunal Federal de Brasil"
+  ],
+  "et": [
+   "Kõrgeim Liidukohus"
+  ],
+  "eu": [
+   "Brasilgo Auzitegi Federal Gorena",
+   "Brasilgo Kongresu Nazionala"
+  ],
+  "fa": [
+   "بانک مرکزی برزیل",
+   "دادگاه فدرال عالی",
+   "دولت فدرال برزیل",
+   "کنگره ملی برزیل"
+  ],
+  "fi": [
+   "Brasilian kansalliskongressi",
+   "Brasilian korkein oikeus"
+  ],
+  "fr": [
+   "Congrès national du Brésil",
+   "banque centrale du Brésil",
+   "gouvernement fédéral du Brésil",
+   "tribunal suprême fédéral"
+  ],
+  "ga": [
+   "Banc Ceannais na Brasaíle",
+   "Cúirt Uachtarach na Cónaidhme"
+  ],
+  "gl": [
+   "Banco Central do Brasil",
+   "Congreso Nacional do Brasil",
+   "Goberno Federal do Brasil",
+   "Tribunal Federal Supremo do Brasil"
+  ],
+  "he": [
+   "בית המשפט העליון הפדרלי",
+   "הבנק המרכזי של ברזיל",
+   "הממשלה הפדרלית של ברזיל",
+   "הקונגרס הלאומי של ברזיל"
+  ],
+  "hi": [
+   "ब्राज़ील संघीय सरकार"
+  ],
+  "hr": [
+   "Nacionalni kongres Brazila"
+  ],
+  "hu": [
+   "Nemzeti Kongresszus (Brazília)"
+  ],
+  "hy": [
+   "Բրազիլիայի Ազգային կոնգրես",
+   "Բրազիլիայի դաշնային կառավարություն",
+   "Բրազիլիայի կենտրոնական բանկ"
+  ],
+  "id": [
+   "Banco Central do Brasil",
+   "Kongres Nasional Brasil"
+  ],
+  "it": [
+   "Banca Centrale del Brasile",
+   "Congresso Nazionale del Brasile",
+   "Governo federale del Brasile",
+   "Tribunale Supremo Federale"
+  ],
+  "ja": [
+   "ブラジル中央銀行",
+   "ブラジル連邦政府",
+   "国民会議",
+   "連邦最高裁判所"
+  ],
+  "ka": [
+   "ბრაზილიის ეროვნული კონგრესი"
+  ],
+  "ko": [
+   "브라질 국민회의",
+   "브라질 중앙은행",
+   "연방최고법원"
+  ],
+  "mk": [
+   "Централна банка на Бразил"
+  ],
+  "ml": [
+   "ദി നാഷണൽ കോൺഗ്രസ് ഓഫ് ബ്രസീൽ"
+  ],
+  "mn": [
+   "Бразилын Үндэсний Конгресс"
+  ],
+  "ms": [
+   "Kerajaan Persekutuan Brazil",
+   "Kongres Kebangsaan Brazil",
+   "Mahkamah Persekutuan Agung"
+  ],
+  "nb": [
+   "Brasils føderale regjering",
+   "Brasils sentralbank"
+  ],
+  "nl": [
+   "Banco Central do Brasil",
+   "Hooggerechtshof van Brazilië",
+   "Nationaal Congres"
+  ],
+  "pl": [
+   "Bank Centralny Brazylii",
+   "Kongres Narodowy",
+   "Rząd Federalny Brazylii"
+  ],
+  "pt": [
+   "Banco Central do Brasil",
+   "Congresso Nacional do Brasil",
+   "Governo Federal do Brasil",
+   "Supremo Tribunal Federal"
+  ],
+  "ro": [
+   "Banca Centrală a Braziliei",
+   "Congresul Național al Braziliei",
+   "Curtea Supremă a Braziliei"
+  ],
+  "ru": [
+   "Национальный конгресс Бразилии",
+   "Федеральное правительство Бразилии",
+   "Федеральный верховный суд Бразилии",
+   "Центральный банк Бразилии"
+  ],
+  "sk": [
+   "Brazílska centrálna banka"
+  ],
+  "sl": [
+   "Centralna banka Brazilije",
+   "Narodni kongres Brazilije",
+   "Zvezno vhovno sodišče",
+   "zvezna vlada Brazilije"
+  ],
+  "sr": [
+   "Nacionalni kongres Brazila",
+   "Централна банка Бразила"
+  ],
+  "sv": [
+   "Brasiliens centralbank",
+   "Brasiliens federala regering",
+   "Brasiliens nationalkongress",
+   "Supremo Tribunal Federal"
+  ],
+  "ta": [
+   "பிரேசில் உச்ச நீதிமன்றம்",
+   "பிரேசில் தேசியப் பேராயம்"
+  ],
+  "te": [
+   "బ్రెజిల్ నేషనల్ కాంగ్రెస్"
+  ],
+  "ti": [
+   "ሃገራዊ ጉባኤ ብራዚል"
+  ],
+  "tl": [
+   "Pambansang Kongreso ng Brasil"
+  ],
+  "tr": [
+   "Brezilya Federal Yüksek Mahkemesi",
+   "Brezilya Merkez Bankası",
+   "Brezilya Ulusal Kongresi"
+  ],
+  "tt": [
+   "Бразилия милли конгрессы",
+   "Бразилия федераль хөкүмәте",
+   "Бразилия югары федераль мәхкәмәсе",
+   "Бразилия үзәк банкы"
+  ],
+  "uk": [
+   "Національний Конгрес Бразилії",
+   "Федеральний верховний суд Бразилії",
+   "Федеральний уряд Бразилії",
+   "Центральний банк Бразилії"
+  ],
+  "uz": [
+   "Braziliya Markaziy banki"
+  ],
+  "vi": [
+   "Quốc hội Brasil",
+   "Tòa án Liên bang Tối cao"
+  ],
+  "zh": [
+   "巴西中央銀行",
+   "巴西國會",
+   "巴西联邦政府",
+   "巴西聯邦政府",
+   "联邦最高法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ar": [
+   "لويس إيناسيو لولا دا سيلفا"
+  ],
+  "ay": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "az": [
+   "Luis İnasiu Lula da Silva"
+  ],
+  "be": [
+   "Луіс Інасіу Лула да Сілва"
+  ],
+  "bg": [
+   "Луис Инасиу Лула да Силва"
+  ],
+  "bn": [
+   "লুইজ ইনাসিউ লুলা দা সিলভা"
+  ],
+  "bs": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ca": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ckb": [
+   "لویس ئیناسیۆ لولا دا سیلڤا"
+  ],
+  "cs": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "cy": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "da": [
+   "Luiz Inácio da Silva"
+  ],
+  "de": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "el": [
+   "Λουίς Ινάσιο Λούλα ντα Σίλβα"
+  ],
+  "en": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "eo": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "es": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "et": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "eu": [
+   "Lula da Silva"
+  ],
+  "fa": [
+   "لوئیس ایناسیو لولا دا سیلوا"
+  ],
+  "fi": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "fr": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ga": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "gl": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "gn": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ha": [
+   "Luiz Inacio Lula da Silva"
+  ],
+  "he": [
+   "לואיז אינסיו דה סילבה"
+  ],
+  "hi": [
+   "लुइज़ इंसियो लुला दा सिल्वा"
+  ],
+  "hr": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ht": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "hu": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "hy": [
+   "Լուիս Ինասիու Լուլա դա Սիլվա"
+  ],
+  "id": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ig": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "is": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "it": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ja": [
+   "ルイス・イナシオ・ルーラ・ダ・シルヴァ"
+  ],
+  "ka": [
+   "ლუის ინასიუ ლულა და სილვა"
+  ],
+  "kk": [
+   "Лула да Силва, Луис Инасиу"
+  ],
+  "km": [
+   "ល្វីស អ៊ីណាស៊ីអូ លូឡា ដា ស៊ីលវ៉ា"
+  ],
+  "ko": [
+   "루이스 이나시우 룰라 다 시우바"
+  ],
+  "ku": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "lb": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "lo": [
+   "ລຸຍສ໌ ອິນາຊີໂອ ລູລາ ດາ ຊິລວາ"
+  ],
+  "lt": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "lv": [
+   "Luizs Inasiu Lula da Silva"
+  ],
+  "mg": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "mi": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ml": [
+   "ലൂയിസ് ഇനാസിയോ ലുല ഡാ സിൽവ"
+  ],
+  "mn": [
+   "Луис Инасио Лула да Силва"
+  ],
+  "mr": [
+   "लुईझ इनाचियो लुला दा सिल्व्हा"
+  ],
+  "ms": [
+   "Luiz Inacio Lula da Silva"
+  ],
+  "mt": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "my": [
+   "လူးဝစ် အီနာစီယို လူလာ ဒါ ဆီလ်ဗာ"
+  ],
+  "nb": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ne": [
+   "लुइज इन्सियो लुला दा सिल्भा"
+  ],
+  "nl": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "om": [
+   "Luwiiz Inasiyoo Luulaa da Siilvaa"
+  ],
+  "pl": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "pt": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "qu": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ro": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ru": [
+   "Луис Инасиу Лула да Силва"
+  ],
+  "rw": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "si": [
+   "ලුවිස් ඉනාසියෝ ලූලා ද සිල්වා"
+  ],
+  "sk": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "sl": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "so": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "sq": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "sr": [
+   "Луис Инасију Лула да Силва"
+  ],
+  "sv": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "sw": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "ta": [
+   "லுலா ட சில்வா"
+  ],
+  "tg": [
+   "Луис Иносийу Луло до Силва"
+  ],
+  "th": [
+   "ลูอิส อีนาซียู ลูลา ดา ซิลวา"
+  ],
+  "tl": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "to": [
+   "Luisi ʻInasio Lula ta Siliva"
+  ],
+  "tr": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "tt": [
+   "Луис Инасиу Лула да Силва"
+  ],
+  "uk": [
+   "Луїc Інасіу Лула да Сілва"
+  ],
+  "ur": [
+   "لوئیز اناسیو لولا دا سلوا"
+  ],
+  "uz": [
+   "Silva Luis Inasio Lula"
+  ],
+  "vi": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "yo": [
+   "Luiz Inácio Lula da Silva"
+  ],
+  "zh": [
+   "路易斯·伊納西奧·魯拉·達席爾瓦",
+   "路易斯·伊纳西奥·卢拉·达席尔瓦"
+  ],
+  "zu": [
+   "Lula da Silva"
+  ]
+ }
+}

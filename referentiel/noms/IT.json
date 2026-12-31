@@ -1,0 +1,5551 @@
+{
+ "code": "IT",
+ "fiche": "Q38",
+ "nom": {
+  "af": [
+   "Italië"
+  ],
+  "am": [
+   "ጣልያን"
+  ],
+  "ar": [
+   "إيطاليا"
+  ],
+  "ay": [
+   "Italiya"
+  ],
+  "az": [
+   "İtaliya"
+  ],
+  "be": [
+   "Італія"
+  ],
+  "bg": [
+   "Италия"
+  ],
+  "bn": [
+   "ইতালি"
+  ],
+  "bo": [
+   "ཨི་ཏ་ལི།"
+  ],
+  "bs": [
+   "Italija"
+  ],
+  "ca": [
+   "Itàlia"
+  ],
+  "ckb": [
+   "ئیتاڵیا"
+  ],
+  "cs": [
+   "Itálie"
+  ],
+  "cy": [
+   "Yr Eidal"
+  ],
+  "da": [
+   "Italien"
+  ],
+  "de": [
+   "Italien"
+  ],
+  "dv": [
+   "އިޓަލީވިލާތް"
+  ],
+  "dz": [
+   "ཨྀཊ་ལི་"
+  ],
+  "el": [
+   "Ιταλία"
+  ],
+  "en": [
+   "Italy"
+  ],
+  "eo": [
+   "Italio"
+  ],
+  "es": [
+   "Italia"
+  ],
+  "et": [
+   "Itaalia"
+  ],
+  "eu": [
+   "Italia"
+  ],
+  "fa": [
+   "ایتالیا"
+  ],
+  "fi": [
+   "Italia"
+  ],
+  "fj": [
+   "Itali"
+  ],
+  "fo": [
+   "Italia"
+  ],
+  "fr": [
+   "Italie"
+  ],
+  "ga": [
+   "an Iodáil"
+  ],
+  "gl": [
+   "Italia"
+  ],
+  "gn": [
+   "Itália"
+  ],
+  "gu": [
+   "ઈટલી"
+  ],
+  "ha": [
+   "Italiya"
+  ],
+  "he": [
+   "איטליה"
+  ],
+  "hi": [
+   "इटली"
+  ],
+  "hr": [
+   "Italija"
+  ],
+  "ht": [
+   "Itali"
+  ],
+  "hu": [
+   "Olaszország"
+  ],
+  "hy": [
+   "Իտալիա"
+  ],
+  "id": [
+   "Italia"
+  ],
+  "ig": [
+   "Italy"
+  ],
+  "is": [
+   "Ítalía"
+  ],
+  "it": [
+   "Italia"
+  ],
+  "ja": [
+   "イタリア"
+  ],
+  "ka": [
+   "იტალია"
+  ],
+  "kk": [
+   "Италия"
+  ],
+  "kl": [
+   "Italia"
+  ],
+  "km": [
+   "ប្រទេសអ៊ីតាលី"
+  ],
+  "kn": [
+   "ಇಟಲಿ"
+  ],
+  "ko": [
+   "이탈리아"
+  ],
+  "ku": [
+   "Îtalya"
+  ],
+  "ky": [
+   "Италия"
+  ],
+  "lb": [
+   "Italien"
+  ],
+  "lo": [
+   "ອິຕາລີ"
+  ],
+  "lt": [
+   "Italija"
+  ],
+  "lv": [
+   "Itālija"
+  ],
+  "mg": [
+   "Italia"
+  ],
+  "mi": [
+   "Itāria"
+  ],
+  "mk": [
+   "Италија"
+  ],
+  "ml": [
+   "ഇറ്റലി"
+  ],
+  "mn": [
+   "Итали"
+  ],
+  "mr": [
+   "इटली"
+  ],
+  "ms": [
+   "Itali"
+  ],
+  "mt": [
+   "Italja"
+  ],
+  "my": [
+   "အီတလီနိုင်ငံ"
+  ],
+  "nb": [
+   "Italia"
+  ],
+  "ne": [
+   "इटाली"
+  ],
+  "nl": [
+   "Italië"
+  ],
+  "om": [
+   "Xaaliyaanii"
+  ],
+  "pa": [
+   "ਇਟਲੀ"
+  ],
+  "pl": [
+   "Włochy"
+  ],
+  "ps": [
+   "اېټاليا"
+  ],
+  "pt": [
+   "Itália"
+  ],
+  "qu": [
+   "Italya"
+  ],
+  "rn": [
+   "Italya"
+  ],
+  "ro": [
+   "Italia"
+  ],
+  "ru": [
+   "Италия"
+  ],
+  "rw": [
+   "Ubutaliyani"
+  ],
+  "sd": [
+   "اٽلي"
+  ],
+  "si": [
+   "ඉතාලිය"
+  ],
+  "sk": [
+   "Taliansko"
+  ],
+  "sl": [
+   "Italija"
+  ],
+  "sm": [
+   "Italia"
+  ],
+  "sn": [
+   "Italy"
+  ],
+  "so": [
+   "Talyaaniga"
+  ],
+  "sq": [
+   "Italia"
+  ],
+  "sr": [
+   "Италија"
+  ],
+  "st": [
+   "Ithali"
+  ],
+  "sv": [
+   "Italien"
+  ],
+  "sw": [
+   "Italia"
+  ],
+  "ta": [
+   "இத்தாலி"
+  ],
+  "te": [
+   "ఇటలీ"
+  ],
+  "tg": [
+   "Итолиё"
+  ],
+  "th": [
+   "ประเทศอิตาลี"
+  ],
+  "ti": [
+   "ኢጣልያ"
+  ],
+  "tk": [
+   "Italiýa"
+  ],
+  "tl": [
+   "Italya"
+  ],
+  "tn": [
+   "Italia"
+  ],
+  "to": [
+   "ʻĪtali"
+  ],
+  "tr": [
+   "İtalya"
+  ],
+  "tt": [
+   "Италия"
+  ],
+  "ug": [
+   "ئىتالىيە"
+  ],
+  "uk": [
+   "Італія"
+  ],
+  "ur": [
+   "اطالیہ"
+  ],
+  "uz": [
+   "Italiya"
+  ],
+  "xh": [
+   "IItaly"
+  ],
+  "yo": [
+   "Itálíà"
+  ],
+  "zh": [
+   "意大利",
+   "義大利"
+  ],
+  "zu": [
+   "iTaliya"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Italiaanse Republiek"
+  ],
+  "be": [
+   "Італьянская Рэспубліка",
+   "Рэспубліка Італія"
+  ],
+  "bg": [
+   "Италианска република"
+  ],
+  "bn": [
+   "ইতালিয়া",
+   "ইতালীয় প্রজাতন্ত্র",
+   "রিপাবলিকা ইতালিয়ানা"
+  ],
+  "ca": [
+   "Estat italià",
+   "República Italiana",
+   "República d'Itàlia"
+  ],
+  "cs": [
+   "Italská republika"
+  ],
+  "de": [
+   "Italienische Republik"
+  ],
+  "el": [
+   "Ιταλική Δημοκρατία"
+  ],
+  "en": [
+   "Italian Republic",
+   "Republic of Italy"
+  ],
+  "eo": [
+   "Itala Respubliko",
+   "Italujo",
+   "Respubliko Italio",
+   "Respubliko Italujo"
+  ],
+  "es": [
+   "República Italiana"
+  ],
+  "et": [
+   "Itaalia Vabariik"
+  ],
+  "fi": [
+   "Italian tasavalta"
+  ],
+  "fr": [
+   "It.",
+   "Ita.",
+   "Ital.",
+   "République italienne",
+   "la République italienne"
+  ],
+  "ga": [
+   "Iodáil"
+  ],
+  "gl": [
+   "República Italiana"
+  ],
+  "gu": [
+   "ઇટાલી"
+  ],
+  "hr": [
+   "Republika Italija"
+  ],
+  "hy": [
+   "Իտալական Հանրապետություն"
+  ],
+  "id": [
+   "Republik Italia"
+  ],
+  "it": [
+   "RI",
+   "Repubblica Italiana"
+  ],
+  "ja": [
+   "イタリア共和国"
+  ],
+  "ko": [
+   "이태리"
+  ],
+  "lb": [
+   "Italieenesch Republik"
+  ],
+  "lt": [
+   "Italijos Respublika"
+  ],
+  "mt": [
+   "Repubblika Taljana"
+  ],
+  "nb": [
+   "Den italienske republikk"
+  ],
+  "nl": [
+   "Italiaanse Republiek",
+   "Italie",
+   "Republiek Italië"
+  ],
+  "pt": [
+   "Repubblica Italiana",
+   "República Italiana",
+   "República da Itália"
+  ],
+  "qu": [
+   "Italya Ripuwlika"
+  ],
+  "ro": [
+   "Republica Italiană"
+  ],
+  "ru": [
+   "Итальянская Республика"
+  ],
+  "sk": [
+   "Talianska republika"
+  ],
+  "sl": [
+   "Italijanska republika",
+   "Lepa dežela",
+   "italijanski škorenj"
+  ],
+  "sv": [
+   "Republiken Italien"
+  ],
+  "ta": [
+   "இத்தாலியா"
+  ],
+  "tg": [
+   "Италия",
+   "Ҷумҳурии Италия",
+   "Ҷумҳурии Итолиё"
+  ],
+  "th": [
+   "Italy",
+   "สาธารณรัฐอิตาลี",
+   "อิตาลี",
+   "อิตาลี่",
+   "อิตาเลีย"
+  ],
+  "ti": [
+   "ሪፓብሊክ ኢጣልያ",
+   "ኢጣልያዊት ሪፓብሊክ"
+  ],
+  "tr": [
+   "İtalya Cumhuriyeti",
+   "İtalyan Cumhuriyeti"
+  ],
+  "uk": [
+   "Італійська Республіка"
+  ],
+  "vi": [
+   "Cộng hoà Italia",
+   "Cộng hoà Ý",
+   "Cộng hòa Italia",
+   "Cộng hòa Ý",
+   "I-ta-li-a",
+   "Italia",
+   "Italy",
+   "Ý Đại Lợi"
+  ],
+  "zh": [
+   "意大利",
+   "意大利共和国",
+   "意大利共和國",
+   "義大利",
+   "義大利共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إيطالي",
+   "إيطالية",
+   "إِيطَالِيُّونَ"
+  ],
+  "bn": [
+   "ইতালীয়"
+  ],
+  "de": [
+   "Italiener",
+   "Italienerin",
+   "Italienerinnen"
+  ],
+  "en": [
+   "Italian"
+  ],
+  "eo": [
+   "italo"
+  ],
+  "fi": [
+   "italialainen"
+  ],
+  "fr": [
+   "Italien",
+   "Italienne"
+  ],
+  "ga": [
+   "Iodálach"
+  ],
+  "he": [
+   "איטלקי",
+   "איטלקייה"
+  ],
+  "hu": [
+   "olasz"
+  ],
+  "it": [
+   "italiana",
+   "italiane",
+   "italiani",
+   "italiano"
+  ],
+  "lb": [
+   "Italiener",
+   "Italienerin"
+  ],
+  "nl": [
+   "Italiaan"
+  ],
+  "pl": [
+   "Włoch",
+   "Włoszka"
+  ],
+  "pt": [
+   "italiano"
+  ],
+  "ro": [
+   "italian",
+   "italiancă",
+   "italieni"
+  ],
+  "ru": [
+   "итальянец",
+   "итальянка",
+   "итальянцы"
+  ],
+  "sl": [
+   "Italijan",
+   "Italijanka"
+  ],
+  "sv": [
+   "italiensk"
+  ],
+  "uk": [
+   "італійка",
+   "італійці",
+   "італієць"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Rome"
+  ],
+  "am": [
+   "ሮማ"
+  ],
+  "ar": [
+   "روما"
+  ],
+  "ay": [
+   "Roma"
+  ],
+  "az": [
+   "Roma"
+  ],
+  "be": [
+   "Рым"
+  ],
+  "bg": [
+   "Рим"
+  ],
+  "bn": [
+   "রোম"
+  ],
+  "bo": [
+   "རོ་མ།"
+  ],
+  "bs": [
+   "Rim"
+  ],
+  "ca": [
+   "Roma"
+  ],
+  "ckb": [
+   "ڕۆما"
+  ],
+  "cs": [
+   "Řím"
+  ],
+  "cy": [
+   "Rhufain"
+  ],
+  "da": [
+   "Rom"
+  ],
+  "de": [
+   "Rom"
+  ],
+  "el": [
+   "Ρώμη"
+  ],
+  "en": [
+   "Rome"
+  ],
+  "eo": [
+   "Romo"
+  ],
+  "es": [
+   "Roma"
+  ],
+  "et": [
+   "Rooma"
+  ],
+  "eu": [
+   "Erroma"
+  ],
+  "fa": [
+   "رم"
+  ],
+  "fi": [
+   "Rooma"
+  ],
+  "fj": [
+   "Rome"
+  ],
+  "fo": [
+   "Róm"
+  ],
+  "fr": [
+   "Rome"
+  ],
+  "ga": [
+   "an Róimh"
+  ],
+  "gl": [
+   "Roma"
+  ],
+  "gn": [
+   "Rróma"
+  ],
+  "gu": [
+   "રોમ"
+  ],
+  "ha": [
+   "Roma"
+  ],
+  "he": [
+   "רומא"
+  ],
+  "hi": [
+   "रोम"
+  ],
+  "hr": [
+   "Rim"
+  ],
+  "ht": [
+   "Ròm"
+  ],
+  "hu": [
+   "Róma"
+  ],
+  "hy": [
+   "Հռոմ"
+  ],
+  "id": [
+   "Roma"
+  ],
+  "is": [
+   "Róm"
+  ],
+  "it": [
+   "Roma"
+  ],
+  "ja": [
+   "ローマ"
+  ],
+  "ka": [
+   "რომი"
+  ],
+  "kk": [
+   "Рим"
+  ],
+  "kl": [
+   "Roma"
+  ],
+  "km": [
+   "ទីក្រុងរ៉ូម"
+  ],
+  "kn": [
+   "ರೋಮ್"
+  ],
+  "ko": [
+   "로마"
+  ],
+  "ku": [
+   "Roma"
+  ],
+  "ky": [
+   "Урум"
+  ],
+  "lb": [
+   "Roum"
+  ],
+  "lo": [
+   "ໂຣມ"
+  ],
+  "lt": [
+   "Roma"
+  ],
+  "lv": [
+   "Roma"
+  ],
+  "mg": [
+   "Roma"
+  ],
+  "mi": [
+   "Rōma"
+  ],
+  "mk": [
+   "Рим"
+  ],
+  "ml": [
+   "റോം"
+  ],
+  "mn": [
+   "Ром"
+  ],
+  "mr": [
+   "रोम"
+  ],
+  "ms": [
+   "Rom"
+  ],
+  "mt": [
+   "Ruma"
+  ],
+  "my": [
+   "ရောမမြို့"
+  ],
+  "nb": [
+   "Roma"
+  ],
+  "ne": [
+   "रोम"
+  ],
+  "nl": [
+   "Rome"
+  ],
+  "pa": [
+   "ਰੋਮ"
+  ],
+  "pl": [
+   "Rzym"
+  ],
+  "ps": [
+   "روم"
+  ],
+  "pt": [
+   "Roma"
+  ],
+  "qu": [
+   "Roma"
+  ],
+  "rn": [
+   "Roma"
+  ],
+  "ro": [
+   "Roma"
+  ],
+  "ru": [
+   "Рим"
+  ],
+  "rw": [
+   "Roma"
+  ],
+  "sd": [
+   "روم"
+  ],
+  "si": [
+   "රෝමය"
+  ],
+  "sk": [
+   "Rím"
+  ],
+  "sl": [
+   "Rim"
+  ],
+  "sm": [
+   "Roma"
+  ],
+  "sn": [
+   "Rome"
+  ],
+  "so": [
+   "Roma"
+  ],
+  "sq": [
+   "Romë"
+  ],
+  "sr": [
+   "Рим"
+  ],
+  "st": [
+   "Roma"
+  ],
+  "sv": [
+   "Rom"
+  ],
+  "sw": [
+   "Roma"
+  ],
+  "ta": [
+   "உரோமை நகரம்"
+  ],
+  "te": [
+   "రోమ్"
+  ],
+  "tg": [
+   "Рум"
+  ],
+  "th": [
+   "โรม"
+  ],
+  "ti": [
+   "ሮማ"
+  ],
+  "tk": [
+   "Rim"
+  ],
+  "tl": [
+   "Roma"
+  ],
+  "to": [
+   "Loma"
+  ],
+  "tr": [
+   "Roma"
+  ],
+  "tt": [
+   "Рим"
+  ],
+  "ug": [
+   "رىم"
+  ],
+  "uk": [
+   "Рим"
+  ],
+  "ur": [
+   "روم"
+  ],
+  "uz": [
+   "Rim"
+  ],
+  "vi": [
+   "Roma"
+  ],
+  "xh": [
+   "ERoma"
+  ],
+  "yo": [
+   "Rómù"
+  ],
+  "zh": [
+   "罗马",
+   "羅馬"
+  ],
+  "zu": [
+   "i-Rome"
+  ]
+ },
+ "region": {
+  "af": [
+   "Abruzze",
+   "Apulië",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Kalabrië",
+   "Kampanië",
+   "Latium",
+   "Ligurië",
+   "Lombardye",
+   "Piëmont",
+   "Sardinië",
+   "Sisilië",
+   "Toskane",
+   "Trentino-Suid-Tirool",
+   "Umbrië",
+   "Veneto"
+  ],
+  "am": [
+   "ሊጉርያ",
+   "ላጺዮ",
+   "ሎምባርዲያ",
+   "ማርኬ",
+   "ሞሊዜ",
+   "ሲኪልያ",
+   "ሳርዲኒያ",
+   "ባሲሊካታ",
+   "ቨኔቶ",
+   "ቫሌ ዳኦስታ",
+   "ትሬንቲኖ-ደቡብ ቲሮል",
+   "ቶስካና",
+   "አብሩጾ",
+   "አፑሊያ",
+   "ኡምብሪያ",
+   "ኤሚልያ-ሮማኛ",
+   "ካላብሪያ",
+   "ካምፓንያ",
+   "ፍሪዩሊ ቬነጽያ ጁልያ",
+   "ፕዬሞንቴ"
+  ],
+  "ar": [
+   "أبرتسة",
+   "أُمبِرية",
+   "إميليا-رومانيا",
+   "بولية",
+   "بيمنتة",
+   "بَزِلِكاتة",
+   "ترينتينو ألتو أديجي",
+   "تُسكانة",
+   "سردينيا",
+   "صقلية",
+   "فريولي فينيتسيا جوليا",
+   "فِنيتة",
+   "قلورية",
+   "كمبانية",
+   "لاطيوم",
+   "لومبارديا",
+   "لِغُرية",
+   "ماركة",
+   "مُليزة",
+   "وادي أغشت"
+  ],
+  "az": [
+   "Abruttso",
+   "Apuliya",
+   "Bazilikata",
+   "Emiliya-Romanya",
+   "Friuli-Venesiya-Culiya",
+   "Kalabriya",
+   "Kampaniya",
+   "Latsio",
+   "Liquriya",
+   "Lombardiya",
+   "Marke",
+   "Molize",
+   "Pyemont",
+   "Sardiniya",
+   "Siciliya",
+   "Toskana",
+   "Trentino-Alto Adice",
+   "Umbriya",
+   "Valle-d'Aosta",
+   "Veneto"
+  ],
+  "be": [
+   "Абруца",
+   "Апулія",
+   "Базіліката",
+   "Вале-д’Аоста",
+   "Венета",
+   "Калабрыя",
+   "Кампанія",
+   "Ламбардыя",
+   "Лацыа",
+   "Лігурыя",
+   "Малізэ",
+   "Марке",
+   "П’емонт",
+   "Сардзінія",
+   "Сіцылія",
+   "Таскана",
+   "Трэнціна-Альта-Адыджэ",
+   "Умбрыя",
+   "Фрыулі-Венецыя-Джулія",
+   "Эмілія-Раманья"
+  ],
+  "bg": [
+   "Абруцо",
+   "Базиликата",
+   "Вале д'Аоста",
+   "Венето",
+   "Емилия-Романя",
+   "Калабрия",
+   "Кампания",
+   "Лацио",
+   "Лигурия",
+   "Ломбардия",
+   "Марке",
+   "Молизе",
+   "Пиемонт",
+   "Пулия",
+   "Сардиния",
+   "Сицилия",
+   "Тоскана",
+   "Трентино-Южен Тирол",
+   "Умбрия",
+   "Фриули - Венеция Джулия"
+  ],
+  "bn": [
+   "আপুলিয়া",
+   "আবরুৎসো",
+   "কাম্পানিয়া",
+   "ক্যালাব্রিয়া",
+   "ট্রেন্টিনো-দক্ষিণ টাইরল",
+   "তোসকানা",
+   "বাসিলিকাতা",
+   "ভাল্লে দি অস্টা",
+   "ভেনেতো",
+   "মোলিজে",
+   "লাৎসিও",
+   "লোম্বারদিয়া",
+   "সার্দিনিয়া",
+   "সিসিলি"
+  ],
+  "bo": [
+   "ཝེ་ནེ་ཏོ།",
+   "སི་ཅི་ལི་ཡ།"
+  ],
+  "bs": [
+   "Abruzzo",
+   "Apulija",
+   "Basilicata",
+   "Emilia-Romagna",
+   "Furlanija-Julijska Krajina",
+   "Kalabrija",
+   "Kampanija",
+   "Lazio",
+   "Ligurija",
+   "Lombardija",
+   "Marche",
+   "Molise",
+   "Pijemont",
+   "Sardinija",
+   "Sicilija",
+   "Toskana",
+   "Trentino-Južni Tirol",
+   "Umbrija",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "ca": [
+   "Abruços",
+   "Basilicata",
+   "Calàbria",
+   "Campània",
+   "Emília-Romanya",
+   "Friül - Venècia Júlia",
+   "Laci",
+   "Ligúria",
+   "Llombardia",
+   "Marques",
+   "Molise",
+   "Piemont",
+   "Pulla",
+   "Sardenya",
+   "Sicília",
+   "Toscana",
+   "Trentino - Tirol del Sud",
+   "Vall d'Aosta",
+   "Vèneto",
+   "Úmbria"
+  ],
+  "ckb": [
+   "ئاپولیا",
+   "ئومبریا",
+   "ئیمیلیا-رۆمانیا",
+   "تاسکەنی",
+   "سیسیلیا",
+   "سەردینیا",
+   "لاتسیۆ",
+   "لۆمباردیا",
+   "مارکێ",
+   "پیدمۆنت",
+   "ڤێنیتۆ",
+   "کالابریا"
+  ],
+  "cs": [
+   "Abruzzo",
+   "Apulie",
+   "Basilicata",
+   "Benátsko",
+   "Emilia-Romagna",
+   "Furlansko-Julské Benátsko",
+   "Kalábrie",
+   "Kampánie",
+   "Lazio",
+   "Ligurie",
+   "Lombardie",
+   "Marche",
+   "Molise",
+   "Piemont",
+   "Sardinie",
+   "Sicílie",
+   "Toskánsko",
+   "Tridentsko-Horní Adiže",
+   "Umbrie",
+   "Údolí Aosty"
+  ],
+  "cy": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardinia",
+   "Sisili",
+   "Toscana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "da": [
+   "Abruzzo",
+   "Apulien",
+   "Basilicata",
+   "Calabrien",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardiet",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardinien",
+   "Sicilien",
+   "Toscana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "de": [
+   "Abruzzen",
+   "Aostatal",
+   "Apulien",
+   "Basilikata",
+   "Emilia-Romagna",
+   "Friaul-Julisch Venetien",
+   "Kalabrien",
+   "Kampanien",
+   "Latium",
+   "Ligurien",
+   "Lombardei",
+   "Marken",
+   "Molise",
+   "Piemont",
+   "Sardinien",
+   "Sizilien",
+   "Toskana",
+   "Trentino-Südtirol",
+   "Umbrien",
+   "Venetien"
+  ],
+  "el": [
+   "Αμπρούτσο",
+   "Απουλία",
+   "Βένετο",
+   "Εμίλια-Ρομάνια",
+   "Καλαβρία",
+   "Καμπανία Ιταλίας",
+   "Κοιλάδα της Αόστης",
+   "Λάτιο",
+   "Λιγουρία",
+   "Λομβαρδία",
+   "Μάρκε",
+   "Μολίζε",
+   "Μπαζιλικάτα",
+   "Ούμπρια",
+   "Πεδεμόντιο",
+   "Σαρδηνία",
+   "Σικελία",
+   "Τοσκάνη",
+   "Τρεντίνο-Άλτο Άντιτζε",
+   "Φριούλι-Βενέτσια Τζούλια"
+  ],
+  "en": [
+   "Abruzzo",
+   "Aosta Valley",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardy",
+   "Marche",
+   "Molise",
+   "Piedmont",
+   "Sardinia",
+   "Sicily",
+   "Trentino-South Tyrol",
+   "Tuscany",
+   "Umbria",
+   "Veneto"
+  ],
+  "eo": [
+   "Abruco",
+   "Aosta Valo",
+   "Apulio",
+   "Basilikato",
+   "Emilio-Romanjo",
+   "Friulo-Venecio Julia",
+   "Kalabrio",
+   "Kampanio",
+   "Latio",
+   "Ligurio",
+   "Lombardio",
+   "Markio",
+   "Molizo",
+   "Piemonto",
+   "Sardio",
+   "Sicilio",
+   "Toskanio",
+   "Trentino-Alto Adige",
+   "Umbrio",
+   "Veneto"
+  ],
+  "es": [
+   "Abruzos",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Cerdeña",
+   "Emilia-Romaña",
+   "Friul-Venecia Julia",
+   "Lacio",
+   "Liguria",
+   "Lombardía",
+   "Marcas",
+   "Molise",
+   "Piamonte",
+   "Sicilia",
+   "Toscana",
+   "Trentino-Alto Adigio/Südtirol",
+   "Umbría",
+   "Valle de Aosta",
+   "Véneto"
+  ],
+  "et": [
+   "Abruzzo",
+   "Apuulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguuria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardiinia",
+   "Sitsiilia maakond",
+   "Toscana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "eu": [
+   "Abruzzo",
+   "Aostako Harana",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia-Julia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Markak",
+   "Molise",
+   "Piemonte",
+   "Sardinia",
+   "Sizilia",
+   "Toscana",
+   "Trentino-Adige Garaia",
+   "Umbria",
+   "Veneto"
+  ],
+  "fa": [
+   "ابروتزو",
+   "امیلیا-رومانیا",
+   "اومبریا",
+   "باسیلیکاتا",
+   "ترنتینو التو آدیجه",
+   "توسکانی",
+   "ساردنی",
+   "سیسیل",
+   "فریولی ونتزیا جولیا",
+   "لاتزیو",
+   "لمباردی",
+   "لیگوریا",
+   "مارکه",
+   "مولیز",
+   "واله دائوستا",
+   "ونتو",
+   "پولیا",
+   "پیمونت",
+   "کالابریا",
+   "کامپانیا"
+  ],
+  "fi": [
+   "Abruzzo",
+   "Aostanlaakso",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Latium",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardinia",
+   "Sisilia",
+   "Toscana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Veneto"
+  ],
+  "fj": [
+   "Buca Aosta",
+   "Lobadi"
+  ],
+  "fo": [
+   "Apulia",
+   "Calabria",
+   "Lombardia",
+   "Piemonte",
+   "Sardinia",
+   "Sisilia"
+  ],
+  "fr": [
+   "Abruzzes",
+   "Basilicate",
+   "Calabre",
+   "Campanie",
+   "Frioul-Vénétie Julienne",
+   "Latium",
+   "Ligurie",
+   "Lombardie",
+   "Marches",
+   "Molise",
+   "Ombrie",
+   "Piémont",
+   "Pouilles",
+   "Sardaigne",
+   "Sicile",
+   "Toscane",
+   "Trentin-Haut-Adige",
+   "Vallée d'Aoste",
+   "Vénétie",
+   "Émilie-Romagne"
+  ],
+  "ga": [
+   "Abruzzo",
+   "An Tuscáin",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Marche",
+   "Molise",
+   "Puglia",
+   "Píodmant",
+   "Trentino-An Tioróil Theas",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto",
+   "an Lombaird",
+   "an tSairdín",
+   "an tSicil"
+  ],
+  "gl": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia Romaña",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardía",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardeña",
+   "Sicilia",
+   "Toscana",
+   "Trentino-Tirol do Sur",
+   "Umbría",
+   "Val de Aosta",
+   "Véneto"
+  ],
+  "gn": [
+   "Emília-Rromáña",
+   "Piamónte",
+   "Umbiría"
+  ],
+  "gu": [
+   "વેલ દે ઑઓસ્ટા"
+  ],
+  "ha": [
+   "Apulia",
+   "Calabria",
+   "Lazio",
+   "Sardiniya",
+   "Sisiliya"
+  ],
+  "he": [
+   "אברוצו",
+   "אומבריה",
+   "אמיליה-רומאניה",
+   "בזיליקטה",
+   "ואל ד'אוסטה",
+   "ונטו",
+   "טוסקנה",
+   "טרנטינו-אלטו אדיג'ה",
+   "לאציו",
+   "לומברדיה",
+   "ליגוריה",
+   "מארקה",
+   "מוליזה",
+   "סיציליה",
+   "סרדיניה",
+   "פוליה",
+   "פיימונטה",
+   "פריולי-ונציה ג'וליה",
+   "קלבריה",
+   "קמפניה"
+  ],
+  "hi": [
+   "अपूलिया",
+   "आओस्ता घाटी",
+   "आब्रुत्सो",
+   "एमीलिया-रोमान्या",
+   "कांपानिया",
+   "कालाब्रिया",
+   "तोस्काना",
+   "त्रेंतीनो-आल्तो आदिजे",
+   "पियेमोन्ते",
+   "फ्रिऊली-वेनेत्सिया जूलिया",
+   "बाज़िलिकाता",
+   "मार्के",
+   "मोलीज़े",
+   "लात्सियो",
+   "लिगूरिया",
+   "लोम्बार्दिया",
+   "वेनेतो",
+   "सारडीनिया",
+   "सिसिली"
+  ],
+  "hr": [
+   "Abruzzo",
+   "Apulija",
+   "Basilicata",
+   "Emilia-Romagna",
+   "Furlanija-Julijska krajina",
+   "Kalabrija",
+   "Kampanija",
+   "Lacij",
+   "Ligurija",
+   "Lombardija",
+   "Marke",
+   "Molise",
+   "Pijemont",
+   "Sardinija",
+   "Sicilija",
+   "Toskana",
+   "Trentino-Južni Tirol",
+   "Umbrija",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "ht": [
+   "Abruzzo",
+   "Sadèy"
+  ],
+  "hu": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemont",
+   "Puglia",
+   "Szardínia",
+   "Szicília",
+   "Toszkána",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Valle d’Aosta",
+   "Veneto"
+  ],
+  "hy": [
+   "Աբրուցցո",
+   "Ապուլիա",
+   "Բազիլիկատա",
+   "Էմիլիա Ռոմանիա",
+   "Լացիո",
+   "Լիգուրիա",
+   "Լոմբարդիա",
+   "Կալաբրիա",
+   "Կամպանիա",
+   "Մարկե",
+   "Մոլիզե",
+   "Ումբրիա",
+   "Պիեմոնտ",
+   "Սարդինիա",
+   "Սիցիլիա",
+   "Վալլե Դ'Աոստա",
+   "Վենետո",
+   "Տոսկանա",
+   "Տրենտինո Ալտո Ադիջե",
+   "Ֆրիուլի Վենեցիա Ջուլյա"
+  ],
+  "id": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardinia",
+   "Sisilia",
+   "Toscana",
+   "Trentino-Tirol Selatan",
+   "Umbra",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "is": [
+   "Abrútsi",
+   "Apúlía",
+   "Basilíkata",
+   "Emilía-Rómanja",
+   "Fjallaland",
+   "Fríúlí",
+   "Kalabría",
+   "Kampanía",
+   "Langbarðaland",
+   "Latíum",
+   "Lígúría",
+   "Marke",
+   "Mólíse",
+   "Sardinía",
+   "Sikiley",
+   "Toskana",
+   "Trentínó-Suður-Týról",
+   "Venetó",
+   "Ágústudalur",
+   "Úmbría"
+  ],
+  "it": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardegna",
+   "Sicilia",
+   "Toscana",
+   "Trentino-Alto Adige/Südtirol",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "ja": [
+   "アブルッツォ州",
+   "ウンブリア州",
+   "エミリア＝ロマーニャ州",
+   "カラブリア州",
+   "カンパニア州",
+   "サルデーニャ",
+   "シチリア州",
+   "トスカーナ州",
+   "トレンティーノ＝アルト・アディジェ州",
+   "バジリカータ州",
+   "ピエモンテ州",
+   "フリウリ＝ヴェネツィア・ジュリア州",
+   "プッリャ州",
+   "マルケ州",
+   "モリーゼ州",
+   "ラツィオ州",
+   "リグーリア州",
+   "ロンバルディア州",
+   "ヴァッレ・ダオスタ州",
+   "ヴェネト州"
+  ],
+  "ka": [
+   "აბრუცი",
+   "აპულია",
+   "ბაზილიკატა",
+   "ემილია-რომანია",
+   "ვალე-დ’აოსტა",
+   "ვენეტო",
+   "კალაბრია",
+   "კამპანია",
+   "ლაციო",
+   "ლიგურია",
+   "ლომბარდია",
+   "მარკე",
+   "მოლიზე",
+   "პიემონტი",
+   "სარდინია",
+   "სიცილია",
+   "ტოსკანა",
+   "ტრენტინო-ალტო-ადიჯე",
+   "უმბრია",
+   "ფრიული-ვენეცია-ჯულია"
+  ],
+  "kk": [
+   "Абруццо",
+   "Апулия",
+   "Базиликата",
+   "Валле-д’Аоста",
+   "Венето",
+   "Калабрия",
+   "Кампания",
+   "Лацио",
+   "Лигурия",
+   "Ломбардия",
+   "Марке",
+   "Молизе",
+   "Пьемонт",
+   "Сардиния",
+   "Сицилия",
+   "Тоскана",
+   "Трентино — Альто-Адидже",
+   "Умбрия",
+   "Фриули-Венеция-Джулия",
+   "Эмилия-Романья"
+  ],
+  "km": [
+   "ខេត្តជើងភ្នំ"
+  ],
+  "kn": [
+   "ವ್ಯಾಲ್ ಡಿ ಅಯೋಸ್ತಾ"
+  ],
+  "ko": [
+   "라치오주",
+   "롬바르디아주",
+   "리구리아주",
+   "마르케주",
+   "몰리세주",
+   "바실리카타주",
+   "발레다오스타주",
+   "베네토주",
+   "사르데냐",
+   "시칠리아",
+   "아브루초주",
+   "에밀리아로마냐주",
+   "움브리아주",
+   "칼라브리아주",
+   "캄파니아주",
+   "토스카나주",
+   "트렌티노알토아디제주",
+   "풀리아주",
+   "프리울리베네치아줄리아주",
+   "피에몬테주"
+  ],
+  "ku": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Geliyê Aostayê",
+   "Lazio",
+   "Lombardiya",
+   "Lîgûrya",
+   "Marke",
+   "Molîze",
+   "Piemont",
+   "Puglia",
+   "Sardînya",
+   "Sîcîlya",
+   "Toscana",
+   "Trentino-Alto Adige/Südtirol",
+   "Umbriya",
+   "Veneto"
+  ],
+  "ky": [
+   "Аоста өрөөнү",
+   "Апулия",
+   "Калабрия",
+   "Лацио",
+   "Лигурия",
+   "Ломбардия",
+   "Марке",
+   "Молизе",
+   "Пьемонт",
+   "Сардиния",
+   "Сицилия",
+   "Тоскана",
+   "Трентино — Альто Адидже",
+   "Умбрия"
+  ],
+  "lb": [
+   "Aostadall",
+   "Apulien",
+   "Emilia-Romagna",
+   "Kalabrien",
+   "Kampanien",
+   "Lazio",
+   "Ligurien",
+   "Lombardei",
+   "Marche",
+   "Piemont",
+   "Sardinien",
+   "Sizilien",
+   "Toskana",
+   "Trentino-Südtiroul",
+   "Umbrien",
+   "Venetien"
+  ],
+  "lo": [
+   "ຊາດີເນຍ",
+   "ຊິຊິລີ",
+   "ເວເນໂຕ້",
+   "ເອມິເລຍ ໂຣມາຍາ",
+   "ແຄວ້ນ ຟຣີຍູລີ ເວເນເຊຍ ຈູເລຍ"
+  ],
+  "lt": [
+   "Abrucai",
+   "Aostos Slėnis",
+   "Apulija",
+   "Bazilikata",
+   "Emilija-Romanija",
+   "Friulis-Venecija Džulija",
+   "Kalabrija",
+   "Kampanija",
+   "Lacijus",
+   "Ligūrija",
+   "Lombardija",
+   "Markė",
+   "Molizė",
+   "Pjemontas",
+   "Sardinija",
+   "Sicilija",
+   "Toskana",
+   "Trentinas-Alto Adidžė",
+   "Umbrija",
+   "Venetas"
+  ],
+  "lv": [
+   "Abruco",
+   "Apūlija",
+   "Bazilikata",
+   "Emīlija-Romanja",
+   "Friuli-Venēcija Džūlija",
+   "Kalabrija",
+   "Kampānija",
+   "Lacio",
+   "Ligūrija",
+   "Lombardija",
+   "Marke",
+   "Molize",
+   "Pjemonta",
+   "Sardīnija",
+   "Sicīlija",
+   "Toskāna",
+   "Trentīno-Alto Adidže",
+   "Umbrija",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "mg": [
+   "Abruzzo",
+   "Basilikata",
+   "Kalabria",
+   "Kampania",
+   "Liguria",
+   "Lombardia",
+   "Piemonte",
+   "Sardinia",
+   "Sicilia",
+   "Toskana",
+   "Umbria",
+   "Veneto"
+  ],
+  "mi": [
+   "Calabria",
+   "Hihiri",
+   "Hārinia"
+  ],
+  "mk": [
+   "Абруцо",
+   "Аостинска Долина",
+   "Апулија",
+   "Базиликата",
+   "Венето",
+   "Емилија-Ромања",
+   "Калабрија",
+   "Кампанија",
+   "Лацио",
+   "Лигурија",
+   "Ломбардија",
+   "Марке",
+   "Молизе",
+   "Пиемонт",
+   "Сардинија",
+   "Сицилија",
+   "Тоскана",
+   "Трентино-Јужен Тирол",
+   "Умбрија",
+   "Фурланија-Јулиска Краина"
+  ],
+  "ml": [
+   "അയോസ്റ്റ വാലി",
+   "ടസ്കനി",
+   "ട്രെന്റിനോ ആൾട്ടോ അഡിജേ",
+   "ഫ്രിയൂളി-വെനേസിയ ജിയൂളിയ",
+   "സാർഡീനിയ",
+   "സിസിലി"
+  ],
+  "mn": [
+   "Лацио муж",
+   "Ломбард муж",
+   "Сардини",
+   "Сицили"
+  ],
+  "mr": [
+   "अंब्रिया",
+   "आब्रुत्सो",
+   "एमिलिया-रोमान्या",
+   "कांपानिया",
+   "कालाब्रिया",
+   "तोस्काना",
+   "त्रेन्तिनो-आल्तो अदिजे",
+   "पुलीया",
+   "प्यिमाँत",
+   "फ्रुली-व्हेनेझिया जुलिया",
+   "बाझिलिकाता",
+   "मार्के",
+   "मोलीझ",
+   "लात्सियो",
+   "लिगुरिया",
+   "लोंबार्दिया",
+   "व्हाले दाओस्ता",
+   "व्हेनेतो",
+   "सार्दिनिया",
+   "सिचिल्या"
+  ],
+  "ms": [
+   "Abruzzo",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Latium",
+   "Lembah Aosta",
+   "Liguria",
+   "Lombardy",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardinia",
+   "Sicily",
+   "Trentino-Alto Adige",
+   "Tuscany",
+   "Umbria",
+   "Veneto"
+  ],
+  "mt": [
+   "Abruzzo",
+   "Aosta Valley",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardenja",
+   "Sqallija",
+   "Toskana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Veneto"
+  ],
+  "my": [
+   "စစ္စလီကျွန်း",
+   "ဆာဒင်းနီးယားကျွန်း",
+   "လာဇီယို"
+  ],
+  "nb": [
+   "Abruzzo",
+   "Aostadalen",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardinia",
+   "Sicilia",
+   "Toscana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Veneto"
+  ],
+  "ne": [
+   "पियडमोन्ट",
+   "बासिलिकाटा"
+  ],
+  "nl": [
+   "Abruzzen",
+   "Apulië",
+   "Basilicata",
+   "Calabrië",
+   "Campanië",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Ligurië",
+   "Lombardije",
+   "Marken",
+   "Molise",
+   "Piemonte",
+   "Sardinië",
+   "Sicilië",
+   "Toscane",
+   "Trentino-Zuid-Tirol",
+   "Umbrië",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "pa": [
+   "ਆਓਸਤਾ ਘਾਟੀ",
+   "ਆਬਰੂਤਸੋ",
+   "ਊਂਬਰੀਆ",
+   "ਏਮੀਲੀਆ-ਰੋਮਾਞਾ",
+   "ਕਾਂਪਾਨੀਆ",
+   "ਕਾਲਾਬਰੀਆ",
+   "ਤੋਸਕਾਨਾ",
+   "ਪੀਏਮੋਂਤੇ",
+   "ਪੂਲੀਆ",
+   "ਬਾਜ਼ਿਲੀਕਾਤਾ",
+   "ਮਾਰਕੇ",
+   "ਲਾਤਸੀਓ",
+   "ਲਿਗੂਰੀਆ",
+   "ਲੋਂਬਾਰਦੀਆ",
+   "ਵੈਨੇਤੋ",
+   "ਸਾਰਦੇਞਾ",
+   "ਸਿਚੀਲੀਆ"
+  ],
+  "pl": [
+   "Abruzja",
+   "Apulia",
+   "Basilicata",
+   "Dolina Aosty",
+   "Emilia-Romania",
+   "Friuli-Wenecja Julijska",
+   "Kalabria",
+   "Kampania",
+   "Lacjum",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemont",
+   "Sardynia",
+   "Sycylia",
+   "Toskania",
+   "Trydent-Górna Adyga",
+   "Umbria",
+   "Wenecja Euganejska"
+  ],
+  "ps": [
+   "امیلیا-رومانیا",
+   "باسیلیکاتا",
+   "ترنتینو التو ادیجه",
+   "توسکاني",
+   "ساردينيا",
+   "سيسيلي",
+   "فریولي ونتزیا جولیا",
+   "پولیا"
+  ],
+  "pt": [
+   "Abruzos",
+   "Apúlia",
+   "Basilicata",
+   "Calábria",
+   "Campânia",
+   "Emília-Romanha",
+   "Friul-Veneza Júlia",
+   "Ligúria",
+   "Lombardia",
+   "Lácio",
+   "Marcas",
+   "Molise",
+   "Piemonte",
+   "Sardenha",
+   "Sicília",
+   "Toscana",
+   "Trentino-Alto Ádige",
+   "Vale de Aosta",
+   "Véneto",
+   "Vêneto",
+   "Úmbria"
+  ],
+  "qu": [
+   "Abruzzo",
+   "Emilia-Romagna",
+   "Liguria",
+   "Lombardia",
+   "Piemonte",
+   "Sardegna",
+   "Sicilia",
+   "Toscana",
+   "Trentino Urin Tirul",
+   "Umbria",
+   "Veneto"
+  ],
+  "ro": [
+   "Abruzzo",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Veneția Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemont",
+   "Sardinia",
+   "Sicilia",
+   "Toscana",
+   "Trentino-Tirolul de Sud",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "ru": [
+   "Абруцци",
+   "Апулия",
+   "Базиликата",
+   "Валле-д’Аоста",
+   "Венеция",
+   "Калабрия",
+   "Кампания",
+   "Лацио",
+   "Лигурия",
+   "Ломбардия",
+   "Марке",
+   "Молизе",
+   "Пьемонт",
+   "Сардиния",
+   "Сицилия",
+   "Тоскана",
+   "Трентино-Альто-Адидже",
+   "Умбрия",
+   "Фриули-Венеция-Джулия",
+   "Эмилия-Романья"
+  ],
+  "sd": [
+   "ابروزو",
+   "استا وادي",
+   "ايميليا-رومانا",
+   "سسلي",
+   "لومبارڊي"
+  ],
+  "si": [
+   "වැලේ ඩි අඔස්ටා"
+  ],
+  "sk": [
+   "Abruzzy",
+   "Apúlia",
+   "Basilicata",
+   "Benátsko",
+   "Emilia-Romagna",
+   "Furlansko-Júlske Benátky",
+   "Kalábria",
+   "Kampánia",
+   "Lazio",
+   "Ligúria",
+   "Lombardsko",
+   "Marky",
+   "Molise",
+   "Piemont",
+   "Sardínia",
+   "Sicília",
+   "Toskánsko",
+   "Tridentsko-Horná Adiža",
+   "Umbria",
+   "Valle d’Aosta"
+  ],
+  "sl": [
+   "Abruci",
+   "Apulija",
+   "Bazilikata",
+   "Benečija",
+   "Dolina Aoste",
+   "Emilija - Romanja",
+   "Furlanija - Julijska krajina",
+   "Južna Tirolska",
+   "Kalabrija",
+   "Kampanija",
+   "Lacij",
+   "Ligurija",
+   "Lombardija",
+   "Marke",
+   "Molise",
+   "Piemont",
+   "Sardinija",
+   "Sicilija",
+   "Toskana",
+   "Umbrija"
+  ],
+  "sn": [
+   "Liguriya",
+   "Razio"
+  ],
+  "so": [
+   "Calabria",
+   "Lombardia",
+   "Sardiiniya",
+   "Sasiiliya"
+  ],
+  "sq": [
+   "Abruco",
+   "Bazilikata",
+   "Emilia-Romanja",
+   "Friuli-Venecia Xhulia",
+   "Kalabria",
+   "Kampania",
+   "Lacio",
+   "Liguria",
+   "Lombardia",
+   "Lugina e Aostës",
+   "Marke",
+   "Molize",
+   "Piemonti",
+   "Pulia",
+   "Sardenja",
+   "Sicilia",
+   "Trentino-Tiroli Jugor",
+   "Umbria",
+   "Veneto",
+   "toskana"
+  ],
+  "sr": [
+   "Абруцо",
+   "Апулија",
+   "Базиликата",
+   "Венето",
+   "Долина Аосте",
+   "Емилија-Ромања",
+   "Калабрија",
+   "Кампанија",
+   "Лацио",
+   "Лигурија",
+   "Ломбардија",
+   "Марке",
+   "Молизе",
+   "Пијемонт",
+   "Сардинија",
+   "Сицилија",
+   "Тоскана",
+   "Трентино-Јужни Тирол",
+   "Умбрија",
+   "Фурланија-Јулијска крајина"
+  ],
+  "sv": [
+   "Abruzzo",
+   "Aostadalen",
+   "Apulien",
+   "Basilicata",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Kalabrien",
+   "Kampanien",
+   "Lazio",
+   "Ligurien",
+   "Lombardiet",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardinien",
+   "Sicilien",
+   "Toscana",
+   "Trentino-Sydtyrolen",
+   "Umbrien",
+   "Veneto"
+  ],
+  "sw": [
+   "Abruzzo",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Puglia",
+   "Sardinia",
+   "Sisilia",
+   "Toscana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Valle d'Aosta",
+   "Veneto"
+  ],
+  "ta": [
+   "அப்பூலியா",
+   "அயோஸ்டா பள்ளத்தாக்கு",
+   "இலிகுரியா",
+   "எமிலியா-ரோமாஞா",
+   "கலபிரியா",
+   "சார்தீனியா",
+   "சிசிலி",
+   "டசுக்கனி",
+   "பசிளிகாதா",
+   "பியத்மாந்து",
+   "லோம்பார்டி"
+  ],
+  "te": [
+   "వల్లే డి అవొస్తా",
+   "సార్డీనియా",
+   "సిసిలీ"
+  ],
+  "tg": [
+   "Абрутси",
+   "Апулия",
+   "Базиликата",
+   "Калабрия",
+   "Латсио",
+   "Лигуриё",
+   "Лумбордӣ",
+   "Сардиния",
+   "Тусконӣ",
+   "Эмилиё-Румонё"
+  ],
+  "th": [
+   "แคว้นคัมปาเนีย",
+   "แคว้นคาลาเบรีย",
+   "แคว้นซาร์ดิเนีย",
+   "แคว้นซิซิลี",
+   "แคว้นตอสคานา",
+   "แคว้นบาซีลีคาตา",
+   "แคว้นปกครองตนเองฟรียูลี-เวเน็ตเซียจูเลีย",
+   "แคว้นปกครองตนเองวัลเลดาออสตา",
+   "แคว้นปกครองตนเองเตรนตีโน-อัลโตอาดีเจ",
+   "แคว้นปีเยมอนเต",
+   "แคว้นปุลยา",
+   "แคว้นมาร์เค",
+   "แคว้นลอมบาร์เดีย",
+   "แคว้นลัตซีโย",
+   "แคว้นลีกูเรีย",
+   "แคว้นอาบรุซโซ",
+   "แคว้นอุมเบรีย",
+   "แคว้นเวเนโต",
+   "แคว้นเอมีเลีย-โรมัญญา",
+   "แคว้นโมลีเซ"
+  ],
+  "tl": [
+   "Abruzzo",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lambak Aosta",
+   "Lazio",
+   "Liguria",
+   "Lombardy",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardinia",
+   "Sicilia",
+   "Trentino-Alto Adige/Südtirol",
+   "Tuskanya",
+   "Umbria",
+   "Veneto"
+  ],
+  "tr": [
+   "Abruzzo",
+   "Aosta Vadisi",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli-Venezia Giulia",
+   "Lazio",
+   "Ligurya",
+   "Lombardiya",
+   "Marche",
+   "Molise",
+   "Piyemonte",
+   "Puglia",
+   "Sardinya",
+   "Sicilya",
+   "Toskana",
+   "Trentino-Alto Adige",
+   "Umbria",
+   "Veneto"
+  ],
+  "tt": [
+   "Абруццо",
+   "Базиликата",
+   "Валле д'Аоста",
+   "Венето",
+   "Калабрия",
+   "Кампания",
+   "Лацио (төбәк)",
+   "Лигурия",
+   "Ломбардия",
+   "Марке (төбәк)",
+   "Молизе",
+   "Пулия",
+   "Пьемонт",
+   "Сарденья",
+   "Сицилия",
+   "Тоскана",
+   "Трентино-Альто-Адиҗе",
+   "Умбрия",
+   "Фриули — Венеция-Җулия",
+   "Эмилия-Романья"
+  ],
+  "ug": [
+   "ساردىنىيە ئارىلى",
+   "سىتسىلىيە",
+   "لومبارد"
+  ],
+  "uk": [
+   "Абруццо",
+   "Апулія",
+   "Базиліката",
+   "Валле-д'Аоста",
+   "Венето",
+   "Емілія-Романья",
+   "Калабрія",
+   "Кампанія",
+   "Лаціо",
+   "Ломбардія",
+   "Лігурія",
+   "Марке",
+   "Молізе",
+   "П'ємонт",
+   "Сардинія",
+   "Сицилія",
+   "Тоскана",
+   "Трентіно-Альто-Адідже",
+   "Умбрія",
+   "Фріулі-Венеція-Джулія"
+  ],
+  "ur": [
+   "آبروزو",
+   "امبریا",
+   "ایمیلیا رومانیا",
+   "بازیلیکاتا",
+   "ترینتینو جنوبی ٹائرول",
+   "تسکانہ",
+   "ساردینیا",
+   "صقلیہ",
+   "فریولی وینیزیا جولیا",
+   "لازیو",
+   "لومباردیہ",
+   "لیگوریا",
+   "مارکے",
+   "مولیزے",
+   "وادی آوستہ",
+   "وینیتو",
+   "پلیہ",
+   "پیعیمونتے",
+   "کلابریا",
+   "کمپانیہ"
+  ],
+  "uz": [
+   "Apuliya",
+   "Kalabriya",
+   "Lombardia",
+   "Piemont",
+   "Sardiniya",
+   "Sitsiliya"
+  ],
+  "vi": [
+   "Abruzzo",
+   "Apulia",
+   "Basilicata",
+   "Calabria",
+   "Campania",
+   "Emilia-Romagna",
+   "Friuli–Venezia Giulia",
+   "Lazio",
+   "Liguria",
+   "Lombardia",
+   "Marche",
+   "Molise",
+   "Piemonte",
+   "Sardegna",
+   "Sicilia",
+   "Thung lũng Aosta",
+   "Toscana",
+   "Trentino-Alto Adige/Südtirol",
+   "Umbria",
+   "Veneto"
+  ],
+  "yo": [
+   "Sicily"
+  ],
+  "zh": [
+   "伦巴第",
+   "倫巴底",
+   "利古里亞",
+   "卡拉布里亚大区",
+   "卡拉布里亞大區",
+   "坎帕尼亚",
+   "坎帕尼亞大區",
+   "威尼托",
+   "威尼托大區",
+   "巴斯利卡塔",
+   "巴西利卡塔",
+   "弗留利-威尼斯朱利亚",
+   "托斯卡納大區",
+   "托斯卡纳大区",
+   "拉齊奧大區",
+   "拉齐奥大区",
+   "撒丁",
+   "普利亚",
+   "普利亞",
+   "特伦蒂诺-上阿迪杰",
+   "瓦莱达奥斯塔",
+   "皮埃蒙特",
+   "翁布里亚",
+   "艾米利亚-罗马涅",
+   "艾米利亞-羅馬涅大區",
+   "莫利塞",
+   "薩丁尼亞島",
+   "西西里岛",
+   "西西里島",
+   "阿布鲁佐",
+   "馬凱",
+   "马尔凯"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Bari",
+   "Bologna",
+   "Cagliari",
+   "Ferrara",
+   "Florence",
+   "Foggia",
+   "Genua",
+   "Messina, Italië",
+   "Milaan",
+   "Modena",
+   "Napels",
+   "Padua",
+   "Palermo",
+   "Ravenna",
+   "Reggio Emilia",
+   "Rimini",
+   "Rome",
+   "Tarente",
+   "Triëst",
+   "Turyn",
+   "Venesië",
+   "Verona"
+  ],
+  "am": [
+   "ሚላኖ",
+   "ራቬና",
+   "ሮማ",
+   "ባሪ፣ ጣልያን",
+   "ቦሎኛ",
+   "ቬሮና",
+   "ቬኒስ",
+   "ቶሪኖ",
+   "ናፖሊ",
+   "ጄኖቫ",
+   "ፍሎረንስ",
+   "ፓሌርሞ"
+  ],
+  "ar": [
+   "البندقية",
+   "باذوة",
+   "بارما",
+   "باري",
+   "باليرمو",
+   "براتو",
+   "بريشا",
+   "بولونيا",
+   "بِروجَة",
+   "ترييستي",
+   "تورينو",
+   "جنوة",
+   "ربنة",
+   "روما",
+   "رية قلورية",
+   "ريدجو إميليا",
+   "ريميني",
+   "طارنت",
+   "فرارة",
+   "فلورنسا",
+   "فيرونا",
+   "فُدجَة",
+   "قطانية",
+   "كلياري",
+   "لاتينا",
+   "لِفُرنة",
+   "مسينة",
+   "ميلانو",
+   "مُودِنة",
+   "نابولي"
+  ],
+  "ay": [
+   "Bari",
+   "Bologna",
+   "Catania",
+   "Firenze",
+   "Genova",
+   "Milano",
+   "Napoli",
+   "Palermo",
+   "Ravenna",
+   "Roma",
+   "Torino",
+   "Venezia"
+  ],
+  "az": [
+   "Bari",
+   "Boloniya",
+   "Breşiya",
+   "Ferrara",
+   "Florensiya",
+   "Focca",
+   "Genuya",
+   "Kalyari",
+   "Kataniya",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Neapol",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Peruca",
+   "Prato",
+   "Ravenna",
+   "Recco Kalabriya",
+   "Recco nel Emiliya",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Triest",
+   "Turin",
+   "Venesiya",
+   "Verona"
+  ],
+  "be": [
+   "Балоння",
+   "Бары",
+   "Брэшыя",
+   "Венецыя",
+   "Верона",
+   "Генуя",
+   "Кальяры",
+   "Катанія",
+   "Лаціна",
+   "Ліворна",
+   "Месіна",
+   "Модэна",
+   "Мілан",
+   "Неапаль",
+   "Падуя",
+   "Палерма",
+   "Парма",
+   "Перуджа",
+   "Прата",
+   "Равена",
+   "Рым",
+   "Рыміні",
+   "Рэджа-Эмілія",
+   "Рэджа-дзі-Калабрыя",
+   "Таранта",
+   "Трыест",
+   "Турын",
+   "Ферара",
+   "Фларэнцыя",
+   "Фоджа"
+  ],
+  "bg": [
+   "Бари",
+   "Болоня",
+   "Бреша",
+   "Венеция",
+   "Верона",
+   "Генуа",
+   "Каляри",
+   "Катания",
+   "Латина",
+   "Ливорно",
+   "Месина",
+   "Милано",
+   "Модена",
+   "Неапол",
+   "Падуа",
+   "Палермо",
+   "Парма",
+   "Перуджа",
+   "Прато",
+   "Равена",
+   "Реджо Емилия",
+   "Реджо ди Калабрия",
+   "Рим",
+   "Римини",
+   "Таранто",
+   "Торино",
+   "Триест",
+   "Ферара",
+   "Флоренция",
+   "Фоджа"
+  ],
+  "bn": [
+   "কাগলিয়ারি",
+   "কাতানিয়া",
+   "জেনোভা",
+   "তারান্তো",
+   "তুরিন",
+   "ত্রিয়েস্তে",
+   "নাপোলি",
+   "পাদোয়া",
+   "পালের্মো",
+   "পেরুজিয়া",
+   "প্রাতো",
+   "ফজ্জা",
+   "ফার্মা",
+   "ফেরারা",
+   "ফ্লোরেন্স",
+   "বারি",
+   "বোলোনিয়া",
+   "ব্রেশা",
+   "ভেনিস",
+   "ভেরোনা",
+   "মদিনা",
+   "মিলান",
+   "মেসসিনা",
+   "রাভেন্না",
+   "রিমিনি",
+   "রেজিও ইমিলিয়া",
+   "রেজিও ক্যালাব্রিয়া",
+   "রোম",
+   "লাতিনা",
+   "লিভোনো"
+  ],
+  "bo": [
+   "ཊུ་རིན།",
+   "མི་ལཱན།",
+   "ཝེ་ནེ་ཟི་ཡ།",
+   "ཝེ་རོ་ན།",
+   "རོ་མ།",
+   "ཧྥུ་ལོ་རོན་ཟིའུ་ཡ།"
+  ],
+  "bs": [
+   "Bari",
+   "Bologna",
+   "Cagliari",
+   "Catania",
+   "Firenca",
+   "Foggia",
+   "Genova",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napulj",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Ravenna",
+   "Rim",
+   "Rimini",
+   "Tarento",
+   "Torino",
+   "Trst",
+   "Venecija",
+   "Verona"
+  ],
+  "ca": [
+   "Bari",
+   "Bolonya",
+   "Brescia",
+   "Catània",
+   "Càller",
+   "Ferrara",
+   "Florència",
+   "Foggia",
+   "Gènova",
+   "Latina",
+   "Liorna",
+   "Messina",
+   "Milà",
+   "Mòdena",
+   "Nàpols",
+   "Palerm",
+   "Parma",
+   "Perusa",
+   "Prato",
+   "Pàdua",
+   "Ravenna",
+   "Reggio de Calàbria",
+   "Reggio de l’Emília",
+   "Roma",
+   "Rímini",
+   "Torí",
+   "Trieste",
+   "Tàrent",
+   "Venècia",
+   "Verona"
+  ],
+  "ckb": [
+   "باری",
+   "بۆلۆنیا",
+   "تریێستێ",
+   "تورین",
+   "جەنەوا",
+   "فلۆرێنس",
+   "مۆدینا",
+   "میلان",
+   "مێسینا",
+   "ناپۆلی",
+   "پادۆڤا",
+   "پارێزگای ڤێرۆنا",
+   "پالێرمۆ",
+   "ڕۆما",
+   "ڤێنیز",
+   "کاتانیا"
+  ],
+  "cs": [
+   "Bari",
+   "Benátky",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Ferrara",
+   "Florencie",
+   "Foggia",
+   "Janov",
+   "Katánie",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milán",
+   "Modena",
+   "Neapol",
+   "Padova",
+   "Palermo",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Emilia",
+   "Reggio di Calabria",
+   "Rimini",
+   "Taranto",
+   "Terst",
+   "Turín",
+   "Verona",
+   "Řím"
+  ],
+  "cy": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Fenis",
+   "Ferrara",
+   "Fflorens",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rhufain",
+   "Rimini",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Verona"
+  ],
+  "da": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Emilia",
+   "Reggio di Calabria",
+   "Rimini",
+   "Rom",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venedig",
+   "Verona"
+  ],
+  "de": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florenz",
+   "Foggia",
+   "Genua",
+   "Latina",
+   "Livorno",
+   "Mailand",
+   "Messina",
+   "Modena",
+   "Neapel",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Rom",
+   "Tarent",
+   "Triest",
+   "Turin",
+   "Venedig",
+   "Verona"
+  ],
+  "el": [
+   "Βενετία",
+   "Βερόνα",
+   "Γένοβα",
+   "Κάλιαρι",
+   "Κατάνια",
+   "Λατίνα",
+   "Λιβόρνο",
+   "Μεσσίνα",
+   "Μιλάνο",
+   "Μπάρι",
+   "Μπολόνια",
+   "Μπρέσια",
+   "Μόντενα",
+   "Νάπολη",
+   "Πάντοβα",
+   "Πάρμα",
+   "Παλέρμο",
+   "Περούτζα",
+   "Πράτο",
+   "Ρέτζο νελλ'Εμίλια",
+   "Ρήγιο",
+   "Ρίμινι",
+   "Ραβέννα",
+   "Ρώμη",
+   "Τάραντας",
+   "Τεργέστη",
+   "Τορίνο",
+   "Φερράρα",
+   "Φλωρεντία",
+   "Φότζα"
+  ],
+  "en": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florence",
+   "Foggia",
+   "Genoa",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Naples",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Rome",
+   "Taranto",
+   "Trieste",
+   "Turin",
+   "Venice",
+   "Verona"
+  ],
+  "eo": [
+   "Bari",
+   "Bolonjo",
+   "Breŝo",
+   "Ferrara",
+   "Florenco",
+   "Foggia",
+   "Kaljaro",
+   "Katanio",
+   "Latino",
+   "Livorno",
+   "Mesino",
+   "Milano",
+   "Modeno",
+   "Napolo",
+   "Padovo",
+   "Palermo",
+   "Parmo",
+   "Peruĝo",
+   "Prato",
+   "Raveno",
+   "Reggio di Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Romo",
+   "Taranto",
+   "Torino",
+   "Triesto",
+   "Venecio",
+   "Verono",
+   "Ĝenovo"
+  ],
+  "es": [
+   "Bari",
+   "Bolonia",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florencia",
+   "Foggia",
+   "Génova",
+   "Latina",
+   "Livorno",
+   "Mesina",
+   "Milán",
+   "Módena",
+   "Nápoles",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravena",
+   "Reggio Emilia",
+   "Regio de Calabria",
+   "Roma",
+   "Rímini",
+   "Tarento",
+   "Trieste",
+   "Turín",
+   "Venecia",
+   "Verona"
+  ],
+  "et": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Rooma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Veneetsia",
+   "Verona"
+  ],
+  "eu": [
+   "Bari",
+   "Bolonia",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Erroma",
+   "Ferrara",
+   "Florentzia",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Napoli",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio di Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Tarento",
+   "Trieste",
+   "Turin",
+   "Venezia",
+   "Verona"
+  ],
+  "fa": [
+   "باری",
+   "برشا",
+   "بولونیا",
+   "تارانتو",
+   "تریسته",
+   "تورین",
+   "جنوا",
+   "راونا",
+   "رجو نل امیلیا",
+   "رجیو کالابریا",
+   "رم",
+   "ریمینی",
+   "فرارا",
+   "فلورانس",
+   "فوجیا",
+   "لاتینا",
+   "لیورنو",
+   "مسینا",
+   "مودنا",
+   "میلان",
+   "ناپل",
+   "ورونا",
+   "ونیز",
+   "پادووا",
+   "پارما",
+   "پالرمو",
+   "پراتو",
+   "پروجا",
+   "کاتانیا",
+   "کالیاری"
+  ],
+  "fi": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio di Calabria",
+   "Reggio nell’Emilia",
+   "Rimini",
+   "Rooma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venetsia",
+   "Verona"
+  ],
+  "fj": [
+   "Folorenisi",
+   "Genoa",
+   "Milan",
+   "Palermo",
+   "Rome",
+   "Trieste",
+   "Turin",
+   "Verona"
+  ],
+  "fo": [
+   "Firense",
+   "Milano",
+   "Napoli",
+   "Róm",
+   "Torino",
+   "Venesia"
+  ],
+  "fr": [
+   "Bari",
+   "Bologne",
+   "Brescia",
+   "Cagliari",
+   "Catane",
+   "Ferrare",
+   "Florence",
+   "Foggia",
+   "Gênes",
+   "Latina",
+   "Livourne",
+   "Messine",
+   "Milan",
+   "Modène",
+   "Naples",
+   "Padoue",
+   "Palerme",
+   "Parme",
+   "Prato",
+   "Pérouse",
+   "Ravenne",
+   "Reggio d'Émilie",
+   "Reggio de Calabre",
+   "Rimini",
+   "Rome",
+   "Tarente",
+   "Trieste",
+   "Turin",
+   "Venise",
+   "Vérone"
+  ],
+  "ga": [
+   "An Veinéis",
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Flórans",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Verona",
+   "an Róimh"
+  ],
+  "gl": [
+   "Bari",
+   "Boloña",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florencia",
+   "Foggia",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milán",
+   "Módena",
+   "Nápoles",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Reggio Emilia",
+   "Reggio de Calabria",
+   "Rimini",
+   "Roma",
+   "Rávena",
+   "Taranto",
+   "Trieste",
+   "Turín",
+   "Venecia",
+   "Verona",
+   "Xénova"
+  ],
+  "gn": [
+   "Florénsia",
+   "Mbolóña",
+   "Milã",
+   "Rróma",
+   "Toríno",
+   "Venésia"
+  ],
+  "gu": [
+   "કૅગ્લિયારી",
+   "કેટેનિયા",
+   "જેનોઆ",
+   "ટારાન્ટો",
+   "ટ્યૂરિન",
+   "ટ્રાએસ્ટે",
+   "નેપલ્સ",
+   "પડુઆ",
+   "પલેર્મો",
+   "પાર્મા",
+   "પેરુગિયા",
+   "પ્રાટો",
+   "ફેરારા",
+   "ફોગિયા",
+   "ફ્લોરેન્સ",
+   "બારી",
+   "બોલોગ્ના",
+   "બ્ર્રેસિયા",
+   "મિલાન",
+   "મેસિના",
+   "મોડેના",
+   "રાવેના",
+   "રિમિની",
+   "રેજિયો એમિલિયા",
+   "રેજિયો કેલાબ્રિયા",
+   "રોમ",
+   "લિવોર્નો",
+   "લેટિના",
+   "વેનિસ",
+   "વેરોના"
+  ],
+  "ha": [
+   "Bari",
+   "Cagliari",
+   "Genoa",
+   "Milano",
+   "Napoli",
+   "Palermo",
+   "Perugia",
+   "Reggio Calabria",
+   "Roma",
+   "Torino",
+   "Venezia"
+  ],
+  "he": [
+   "בארי",
+   "בולוניה",
+   "ברשה",
+   "ג'נובה",
+   "ונציה",
+   "ורונה",
+   "טאראנטו",
+   "טורינו",
+   "טריאסטה",
+   "לאטינה",
+   "ליבורנו",
+   "מודנה",
+   "מילאנו",
+   "מסינה",
+   "נאפולי",
+   "פארמה",
+   "פדובה",
+   "פוג'יה",
+   "פירנצה",
+   "פלרמו",
+   "פראטו",
+   "פרארה",
+   "פרוג'ה",
+   "קטניה",
+   "קליארי",
+   "רג'ו אמיליה",
+   "רג'ו די קלבריה",
+   "רוונה",
+   "רומא",
+   "רימיני"
+  ],
+  "hi": [
+   "काल्यारी",
+   "केटानिया",
+   "जेनोआ",
+   "टारान्टो",
+   "तोरीनो",
+   "त्रिएस्ते",
+   "नापोली",
+   "पादोवा",
+   "पार्मा",
+   "पालेर्मो",
+   "पेरूजा",
+   "प्राटो",
+   "फ़ोज्जा",
+   "फ़्लोरेन्स",
+   "फेरारा",
+   "बारी",
+   "बोलोन्या",
+   "ब्रेशिया",
+   "मिलानो",
+   "मेसिना",
+   "मोदेना",
+   "रावेन्ना",
+   "रिमिनी",
+   "रेज्जो एमीलिया",
+   "रेज्जो कालाब्रिया",
+   "रोम",
+   "लिवोर्नो",
+   "लैटिना",
+   "वेनिस",
+   "वेरोना"
+  ],
+  "hr": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenca",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napulj",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rim",
+   "Rimini",
+   "Taranto",
+   "Torino",
+   "Trst",
+   "Venecija",
+   "Verona"
+  ],
+  "ht": [
+   "Bari",
+   "Florence",
+   "Milan",
+   "Reggio Calabria",
+   "Ròm"
+  ],
+  "hu": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milánó",
+   "Modena",
+   "Nápoly",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Róma",
+   "Taranto",
+   "Torino",
+   "Trieszt",
+   "Velence",
+   "Verona"
+  ],
+  "hy": [
+   "Բարի",
+   "Բոլոնիա",
+   "Բրեշիա",
+   "Թուրին",
+   "Լատինա",
+   "Լիվոռնո",
+   "Կալյարի",
+   "Կատանիա",
+   "Հռոմ",
+   "Մեդոլլա",
+   "Մեսինա",
+   "Միլան",
+   "Նեապոլ",
+   "Պադովա",
+   "Պալերմո",
+   "Պարմա",
+   "Պերուջա",
+   "Պրատո",
+   "Ջենովա",
+   "Ռավեննա",
+   "Ռեջիո Էմիլիա",
+   "Ռեջիո դի Կալաբրիա",
+   "Ռիմինի",
+   "Վենետիկ",
+   "Վերոնա",
+   "Տարանտո",
+   "Տրիեստ",
+   "Ֆեռարա",
+   "Ֆլորենցիա",
+   "Ֆոջա"
+  ],
+  "id": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Emilia",
+   "Reggio di Calabria",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Trieste",
+   "Turin",
+   "Venesia",
+   "Verona"
+  ],
+  "is": [
+   "Bologna",
+   "Brescia",
+   "Bár",
+   "Cagliari",
+   "Catania",
+   "Feneyjar",
+   "Ferrara",
+   "Flórens",
+   "Foggia",
+   "Genúa",
+   "Livorno",
+   "Messina",
+   "Mílanó",
+   "Módena",
+   "Napólí",
+   "Padúa",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prató",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Róm",
+   "Taranto",
+   "Tríeste",
+   "Tórínó",
+   "Veróna"
+  ],
+  "it": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "ja": [
+   "カターニア",
+   "カリャリ",
+   "ジェノヴァ",
+   "ターラント",
+   "トリエステ",
+   "トリノ",
+   "ナポリ",
+   "バーリ",
+   "パドヴァ",
+   "パルマ",
+   "パレルモ",
+   "フィレンツェ",
+   "フェラーラ",
+   "フォッジャ",
+   "ブレーシャ",
+   "プラート",
+   "ペルージャ",
+   "ボローニャ",
+   "ミラノ",
+   "メッシーナ",
+   "モデナ",
+   "ラティーナ",
+   "ラヴェンナ",
+   "リミニ",
+   "リヴォルノ",
+   "レッジョ・エミリア",
+   "レッジョ・ディ・カラブリア",
+   "ローマ",
+   "ヴェネツィア",
+   "ヴェローナ"
+  ],
+  "ka": [
+   "ბარი",
+   "ბოლონია",
+   "ბრეშა",
+   "გენუა",
+   "ვენეცია",
+   "ვერონა",
+   "კალიარი",
+   "კატანია",
+   "ლატინა",
+   "ლივორნო",
+   "მესინა",
+   "მილანი",
+   "მოდენა",
+   "ნეაპოლი",
+   "პადუა",
+   "პალერმო",
+   "პარმა",
+   "პერუჯა",
+   "პრატო",
+   "რავენა",
+   "რეჯო-დი-კალაბრია",
+   "რეჯო-ემილია",
+   "რიმინი",
+   "რომი",
+   "ტარანტო",
+   "ტრიესტი",
+   "ტურინი",
+   "ფერარა",
+   "ფლორენცია",
+   "ფოჯა"
+  ],
+  "kk": [
+   "Бари",
+   "Болонья",
+   "Венеция",
+   "Верона",
+   "Генуя",
+   "Кальяри",
+   "Катания",
+   "Ливорно",
+   "Мессина",
+   "Милан",
+   "Модена",
+   "Неаполь",
+   "Падуя",
+   "Палермо",
+   "Парма",
+   "Перуджа",
+   "Прато",
+   "Равенна",
+   "Реджо-Эмилия",
+   "Реджо-ди-Калабрия",
+   "Рим",
+   "Римини",
+   "Таранто",
+   "Турин",
+   "Феррара",
+   "Флоренция",
+   "Фоджа"
+  ],
+  "kl": [
+   "Milano",
+   "Roma"
+  ],
+  "km": [
+   "ទីក្រុងរ៉ូម"
+  ],
+  "kn": [
+   "ಕಟೇನಿಯ",
+   "ಕಾಗ್ಲಿಯಾರಿ",
+   "ಜಿನೋವಾ",
+   "ಟರಾಂಟೋ",
+   "ಟುರಿನ್",
+   "ಟ್ರೀಸ್ಟೆ",
+   "ನೇಪಲ್ಸ್",
+   "ಪಡುವಾ",
+   "ಪಲೆರ್ಮೋ",
+   "ಪಾರ್ಮ",
+   "ಪೆರುಜಿಯ",
+   "ಪ್ರಾಟೋ",
+   "ಫೆರಾರಾ",
+   "ಫೋಗ್ಗಿಯ",
+   "ಫ್ಲೋರೆನ್ಸ್",
+   "ಬಾರಿ",
+   "ಬೊಲೋನಾ",
+   "ಬ್ರೇಸಿಯಾ",
+   "ಮಿಲನ್‌",
+   "ಮೆಸ್ಸಿನಾ",
+   "ಮೊಡೆನ",
+   "ರವೆನ್ನ",
+   "ರಿಮಿನಿ",
+   "ರೆಜ್ಜಿಯೋ ಎಮಿಲಿಯ",
+   "ರೇಗಿಯೋ ಕ್ಯಾಲಾಬ್ರಿಯಾ",
+   "ರೋಮ್",
+   "ಲಿವರ್ನೊ",
+   "ಲ್ಯಾಟಿನ",
+   "ವೆನಿಸ್‌",
+   "ವೆರೋನಾ"
+  ],
+  "ko": [
+   "나폴리",
+   "라벤나",
+   "라티나",
+   "레조넬에밀리아",
+   "레조디칼라브리아",
+   "로마",
+   "리미니",
+   "리보르노",
+   "메시나",
+   "모데나",
+   "밀라노",
+   "바리",
+   "베네치아",
+   "베로나",
+   "볼로냐",
+   "브레시아",
+   "제노바",
+   "카타니아",
+   "칼리아리",
+   "타란토",
+   "토리노",
+   "트리에스테",
+   "파도바",
+   "파르마",
+   "팔레르모",
+   "페라라",
+   "페루자",
+   "포자",
+   "프라토",
+   "피렌체"
+  ],
+  "ku": [
+   "Bari",
+   "Bolonya",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Modena",
+   "Mîlano",
+   "Napolî",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torîno",
+   "Trieste",
+   "Venedîk",
+   "Verona"
+  ],
+  "ky": [
+   "Бари",
+   "Болонья шаары",
+   "Брешиа",
+   "Венеция",
+   "Верона",
+   "Генуя",
+   "Кальяри",
+   "Катания",
+   "Мессина",
+   "Милан",
+   "Модена",
+   "Неаполь",
+   "Палермо",
+   "Парма",
+   "Перуджа",
+   "Равенна",
+   "Режо-ди-Калабрия",
+   "Таранто",
+   "Турин",
+   "Урум",
+   "Феррара",
+   "Флоренция",
+   "Фоджа"
+  ],
+  "lb": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florenz",
+   "Foggia",
+   "Genua",
+   "Livorno",
+   "Mailand",
+   "Messina",
+   "Modena",
+   "Neapel",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio nell’Emilia",
+   "Rimini",
+   "Roum",
+   "Taranto",
+   "Triest",
+   "Turin",
+   "Venedeg",
+   "Verona"
+  ],
+  "lo": [
+   "ຕຣີເອສເຕ",
+   "ມິລານ",
+   "ເວນີສ",
+   "ໂຣມ"
+  ],
+  "lt": [
+   "Baris",
+   "Bolonija",
+   "Breša",
+   "Emilijos Redžas",
+   "Ferara",
+   "Florencija",
+   "Fodža",
+   "Genuja",
+   "Kalabrijos Redžas",
+   "Kaljaris",
+   "Katanija",
+   "Latina",
+   "Livornas",
+   "Mesina",
+   "Milanas",
+   "Modena",
+   "Neapolis",
+   "Paduja",
+   "Palermas",
+   "Parma",
+   "Perudža",
+   "Pratas",
+   "Ravena",
+   "Riminis",
+   "Roma",
+   "Tarantas",
+   "Triestas",
+   "Turinas",
+   "Venecija",
+   "Verona"
+  ],
+  "lv": [
+   "Bari",
+   "Boloņa",
+   "Breša",
+   "Dženova",
+   "Ferrāra",
+   "Florence",
+   "Fodža",
+   "Kaljāri",
+   "Katānija",
+   "Latīna",
+   "Livorno",
+   "Mesīna",
+   "Milāna",
+   "Modēna",
+   "Neapole",
+   "Paduja",
+   "Palermo",
+   "Parma",
+   "Perudža",
+   "Prato",
+   "Ravenna",
+   "Redžo di Kalabrija",
+   "Redžo nell'Emīlija",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Trieste",
+   "Turīna",
+   "Venēcija",
+   "Verona"
+  ],
+  "mg": [
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Florencia",
+   "Genova",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Napoli",
+   "Padoa",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "mi": [
+   "Henoa",
+   "Mirano",
+   "Nāpori",
+   "Poronga",
+   "Rōma",
+   "Torino",
+   "Verona",
+   "Whōrene",
+   "Wēneti"
+  ],
+  "mk": [
+   "Џенова",
+   "Бари",
+   "Болоња",
+   "Бреша",
+   "Венеција",
+   "Верона",
+   "Катанија",
+   "Каљари",
+   "Латина",
+   "Ливорно",
+   "Месина",
+   "Милано",
+   "Модена",
+   "Неапол",
+   "Падова",
+   "Палермо",
+   "Парма",
+   "Перуџа",
+   "Прато",
+   "Равена",
+   "Реџо Емилија",
+   "Реџо Калабрија",
+   "Рим",
+   "Римини",
+   "Таранто",
+   "Торино",
+   "Трст",
+   "Ферара",
+   "Фиренца",
+   "Фоџа"
+  ],
+  "ml": [
+   "ജെനോവ",
+   "ടാറന്റോ",
+   "ടൂറിൻ",
+   "ട്രിയെസ്റ്റെ",
+   "നാപ്പൊളി",
+   "പലേർമോ",
+   "ഫ്ലോറൻസ്",
+   "മിലാൻ",
+   "റവെന്ന",
+   "റോം",
+   "വെനീസ്"
+  ],
+  "mn": [
+   "Бари",
+   "Болонья",
+   "Венец",
+   "Верона",
+   "Генуя",
+   "Кальяри",
+   "Катаниа",
+   "Мессина",
+   "Милан",
+   "Модена",
+   "Неаполь",
+   "Падуа",
+   "Палермо",
+   "Ром",
+   "Турин",
+   "Флоренц"
+  ],
+  "mr": [
+   "काग्लियारी",
+   "कातानिया",
+   "जेनोवा",
+   "तारांतो",
+   "तोरिनो",
+   "त्रिएस्ते",
+   "नापोली",
+   "पादोव्हा",
+   "पार्मा",
+   "पालेर्मो",
+   "पेरुजिया",
+   "प्राटो",
+   "फिरेंझे",
+   "फेरारा",
+   "फोगिया",
+   "बारी",
+   "बोलोन्या",
+   "ब्रेसशिया",
+   "मिलान",
+   "मेसिना",
+   "मोडेना",
+   "रवेना",
+   "रिमिनी",
+   "रेजियो एमिलिया",
+   "रेद्जो कालाब्रिया",
+   "रोम",
+   "लिवोर्नो",
+   "लॅटीना",
+   "व्हेनिस",
+   "व्हेरोना"
+  ],
+  "ms": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florence",
+   "Foggia",
+   "Genoa",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Napoli",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Rom",
+   "Taranto",
+   "Trieste",
+   "Turin",
+   "Venezia",
+   "Verona"
+  ],
+  "mt": [
+   "Bari",
+   "Bolonja",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Napli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Emilia",
+   "Reġġju Kalabrija",
+   "Rimini",
+   "Ruma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezja",
+   "Verona"
+  ],
+  "my": [
+   "ဂျီနိုအာမြို့",
+   "တျူးရင်းမြို့",
+   "ပါဒူအာ",
+   "ဖလော်ရင့်မြို့",
+   "ဗင်းနစ်မြို့",
+   "ဘိုလိုညာ",
+   "မီလန်မြို့",
+   "ရောမမြို့"
+  ],
+  "nb": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Emilia",
+   "Reggio di Calabria",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "ne": [
+   "टुरिन",
+   "ट्रिएस्ते",
+   "नेपल्स",
+   "पादोबा",
+   "फ्लोरेन्स",
+   "भेनिस",
+   "मिलान",
+   "मोडेना",
+   "रोम"
+  ],
+  "nl": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florence",
+   "Foggia",
+   "Genua",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milaan",
+   "Modena",
+   "Napels",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Rome",
+   "Tarente",
+   "Triëst",
+   "Turijn",
+   "Venetië",
+   "Verona"
+  ],
+  "pa": [
+   "ਜੇਨੋਆ",
+   "ਪਾਲੇਰਮੋ",
+   "ਫਲੋਰੈਂਸ",
+   "ਮਿਲਾਨ",
+   "ਰੋਮ",
+   "ਵੈਨਿਸ"
+  ],
+  "pl": [
+   "Bari",
+   "Bolonia",
+   "Brescia",
+   "Cagliari",
+   "Ferrara",
+   "Florencja",
+   "Foggia",
+   "Genua",
+   "Katania",
+   "Latina",
+   "Livorno",
+   "Mediolan",
+   "Mesyna",
+   "Modena",
+   "Neapol",
+   "Padwa",
+   "Palermo",
+   "Perugia",
+   "Prato",
+   "Rawenna",
+   "Reggio di Calabria",
+   "Reggio nell’Emilia",
+   "Rimini",
+   "Rzym",
+   "Tarent",
+   "Triest",
+   "Turyn",
+   "Wenecja",
+   "Werona"
+  ],
+  "ps": [
+   "روم",
+   "فلورانس",
+   "میلان",
+   "ناپل",
+   "وېنيس",
+   "پالرمو"
+  ],
+  "pt": [
+   "Bari",
+   "Bolonha",
+   "Bréscia",
+   "Cagliari",
+   "Catânia",
+   "Ferrara",
+   "Florença",
+   "Foggia",
+   "Génova",
+   "Gênova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milão",
+   "Módena",
+   "Nápoles",
+   "Palermo",
+   "Parma",
+   "Perúgia",
+   "Prato",
+   "Pádua",
+   "Ravena",
+   "Reggio Emilia",
+   "Reggio di Calabria",
+   "Rimini",
+   "Roma",
+   "Tarento",
+   "Trieste",
+   "Turim",
+   "Veneza",
+   "Verona"
+  ],
+  "qu": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Genova",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "rn": [
+   "Roma"
+  ],
+  "ro": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florența",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Veneția",
+   "Verona"
+  ],
+  "ru": [
+   "Бари",
+   "Болонья",
+   "Брешиа",
+   "Венеция",
+   "Верона",
+   "Генуя",
+   "Кальяри",
+   "Катания",
+   "Латина",
+   "Ливорно",
+   "Мессина",
+   "Милан",
+   "Модена",
+   "Неаполь",
+   "Падуя",
+   "Палермо",
+   "Парма",
+   "Перуджа",
+   "Прато",
+   "Равенна",
+   "Реджо-ди-Калабрия",
+   "Реджо-нель-Эмилия",
+   "Рим",
+   "Римини",
+   "Таранто",
+   "Триест",
+   "Турин",
+   "Феррара",
+   "Флоренция",
+   "Фоджа"
+  ],
+  "rw": [
+   "Roma"
+  ],
+  "sd": [
+   "بولونيا",
+   "روم",
+   "ميلانو",
+   "پاليرمو"
+  ],
+  "si": [
+   "කැග්ලියරි",
+   "කැටානියා",
+   "ජිනෝවා",
+   "ටරන්ටෝ",
+   "ට්‍රිස්ටේ",
+   "ටියුරින්",
+   "නේපල්ස්",
+   "පර්මා",
+   "පලේර්මෝ",
+   "ප්‍රැටෝ",
+   "පැදුවා",
+   "පේරුජියා",
+   "බ්‍රෙෂියා",
+   "බාරි",
+   "බොලොග්නා",
+   "මිලානය",
+   "මෙසීනා",
+   "මොඩිනා",
+   "රාවනා",
+   "රිමිනි",
+   "රෙජියෝ එමිලියා",
+   "රෙජියෝ කැලැබ්‍රියා",
+   "රෝමය",
+   "ලැටිනා",
+   "ලිවොර්නෝ",
+   "වැනීසිය",
+   "වෙරෝනාව",
+   "ෆ්ලොරන්ස්",
+   "ෆෙරරා",
+   "ෆොගියා"
+  ],
+  "sk": [
+   "Bari",
+   "Benátky",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florencia",
+   "Foggia",
+   "Janov",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Miláno",
+   "Modena",
+   "Neapol",
+   "Padova",
+   "Palermo",
+   "Perudža",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Rím",
+   "Tarent",
+   "Terst",
+   "Turín",
+   "Verona"
+  ],
+  "sl": [
+   "Bari",
+   "Benetke",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firence",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Neapelj",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravena",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rim",
+   "Rimini",
+   "Taranto",
+   "Torino",
+   "Trst",
+   "Verona"
+  ],
+  "sm": [
+   "Roma"
+  ],
+  "sn": [
+   "Jenova",
+   "Milan",
+   "Rome"
+  ],
+  "so": [
+   "Milan",
+   "Reggio Calabria",
+   "Roma",
+   "Torino",
+   "Venice"
+  ],
+  "sq": [
+   "Bari",
+   "Bolonja",
+   "Breshia",
+   "Firenca",
+   "Foggia",
+   "Gjenova",
+   "Kaljari",
+   "Katania",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Peruxhia",
+   "Reggio Calabria",
+   "Romë",
+   "Tarenti",
+   "Torino",
+   "Trieste",
+   "Venecia",
+   "Verona"
+  ],
+  "sr": [
+   "Ђенова",
+   "Бари",
+   "Болоња",
+   "Бреша",
+   "Венеција",
+   "Верона",
+   "Катанија",
+   "Каљари",
+   "Латина",
+   "Ливорно",
+   "Месина",
+   "Милано",
+   "Модена",
+   "Напуљ",
+   "Падова",
+   "Палермо",
+   "Парма",
+   "Перуђа",
+   "Прато",
+   "Равена",
+   "Ређо Емилија",
+   "Ређо ди Калабрија",
+   "Рим",
+   "Римини",
+   "Таранто",
+   "Торино",
+   "Трст",
+   "Ферара",
+   "Фиренца",
+   "Фођа"
+  ],
+  "st": [
+   "Roma"
+  ],
+  "sv": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Florens",
+   "Foggia",
+   "Genua",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Neapel",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio di Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Rom",
+   "Taranto",
+   "Trieste",
+   "Turin",
+   "Venedig",
+   "Verona"
+  ],
+  "sw": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "ta": [
+   "உரோமை நகரம்",
+   "கலியாரி",
+   "சாத்தானிய",
+   "செனோவா",
+   "டிரைஸ்ட்",
+   "தாரந்தோ",
+   "துரின்",
+   "நாபொலி",
+   "படுவா",
+   "பலெர்மோ",
+   "பாரி",
+   "பார்மா",
+   "பிராடோ",
+   "பிரேசியா",
+   "புளோரன்சு",
+   "பெருகியா",
+   "பேராரா",
+   "பொலோஞா",
+   "போஜியா",
+   "மிலன்",
+   "மெஸீனா",
+   "மொடெனா",
+   "ராவென்னா",
+   "ரிமினி",
+   "ரெக்கியோ எமிலியா",
+   "ரெக்கியோ கலாப்ரியா",
+   "லாட்டினா",
+   "லிவோர்னோ",
+   "வெனிசு",
+   "வேறோனா"
+  ],
+  "te": [
+   "కేటేనియ",
+   "క్యాగ్లియారీ",
+   "జెనోవా",
+   "టరంటో",
+   "ట్యూరిన్",
+   "ట్రియెస్ట్",
+   "నేపుల్స్",
+   "పాడువా",
+   "పార్మా",
+   "పాలెర్మో",
+   "పెరూగియ",
+   "ప్రాటో",
+   "ఫెరారా",
+   "ఫొగ్గియ",
+   "ఫ్లోరెన్స్",
+   "బారి",
+   "బోలోన్య",
+   "బ్రెసిషియా",
+   "మిలన్",
+   "మెసీనా",
+   "మొడెనా",
+   "రవేనా",
+   "రిమిని",
+   "రెజియో ఎమీలియా",
+   "రెజియో కాలాబ్రియా",
+   "రోమ్",
+   "లటినా",
+   "లివోర్నో",
+   "వెనిస్",
+   "వెరోనా"
+  ],
+  "tg": [
+   "Бари",
+   "Болоня",
+   "Венетсия",
+   "Генуя",
+   "Ливорно",
+   "Мессина",
+   "Милан",
+   "Мудено",
+   "Неапол",
+   "Палермо",
+   "Прато",
+   "Риминӣ",
+   "Рум",
+   "Триест",
+   "Турин",
+   "Флоренсия"
+  ],
+  "th": [
+   "คัลยารี",
+   "คาตาเนีย",
+   "ตรีเยสเต",
+   "ตารันโต",
+   "ตูริน",
+   "บารี",
+   "ปราโต",
+   "ปาร์มา",
+   "ปาแลร์โม",
+   "ปาโดวา",
+   "ฟลอเรนซ์",
+   "ฟอจจา",
+   "มิลาน",
+   "ราเวนนา",
+   "รีมีนี",
+   "ลาตีนา",
+   "ลีวอร์โน",
+   "เจนัว",
+   "เนเปิลส์",
+   "เบรชชา",
+   "เปรูจา",
+   "เมสซีนา",
+   "เรจโจคาลาเบรีย",
+   "เรจโจเอมีเลีย",
+   "เวนิส",
+   "เวโรนา",
+   "แฟร์รารา",
+   "โบโลญญา",
+   "โมเดนา",
+   "โรม"
+  ],
+  "ti": [
+   "ሮማ"
+  ],
+  "tk": [
+   "Bari",
+   "Bologna",
+   "Florensiýa",
+   "Genoa",
+   "Messina",
+   "Milan",
+   "Neapol",
+   "Palermo",
+   "Rim",
+   "Turin",
+   "Wenesiýa",
+   "Werona"
+  ],
+  "tl": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Roma",
+   "Tarento",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "to": [
+   "Loma"
+  ],
+  "tr": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Cenova",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Katanya",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio nell'Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venedik",
+   "Verona"
+  ],
+  "tt": [
+   "Бари",
+   "Болонья",
+   "Брешия",
+   "Венеция",
+   "Верона",
+   "Кальяри",
+   "Катания",
+   "Латина",
+   "Ливорно",
+   "Мессина",
+   "Милан",
+   "Модена",
+   "Наполи",
+   "Падова",
+   "Палермо",
+   "Парма",
+   "Перуҗа",
+   "Прато",
+   "Равенна",
+   "Реҗҗо-ди-Калабрия",
+   "Реҗҗо-нел-Эмилия",
+   "Рим",
+   "Римини",
+   "Таранто",
+   "Торино",
+   "Триест",
+   "Феррара",
+   "Флоренция",
+   "Фоҗҗа",
+   "Җенова"
+  ],
+  "ug": [
+   "Florénsa",
+   "Milan",
+   "Naplés",
+   "Turin",
+   "Wénitsiye",
+   "تارانتو",
+   "رىم"
+  ],
+  "uk": [
+   "Барі",
+   "Болонья",
+   "Брешія",
+   "Венеція",
+   "Верона",
+   "Генуя",
+   "Кальярі",
+   "Катанія",
+   "Латина",
+   "Ліворно",
+   "Мессіна",
+   "Модена",
+   "Мілан",
+   "Неаполь",
+   "Падуя",
+   "Палермо",
+   "Парма",
+   "Перуджа",
+   "Прато",
+   "Равенна",
+   "Реджо-Калабрія",
+   "Реджо-нель-Емілія",
+   "Рим",
+   "Ріміні",
+   "Таранто",
+   "Трієст",
+   "Турин",
+   "Феррара",
+   "Флоренція",
+   "Фоджа"
+  ],
+  "ur": [
+   "باری",
+   "بریشا",
+   "بلونیا",
+   "تارانتو",
+   "تریستے",
+   "جینوا",
+   "راوینا",
+   "رجیو امیلیا",
+   "روم",
+   "ریججیو کالابریا",
+   "ریمینی",
+   "فلورنس",
+   "فوججیا",
+   "فیرارا",
+   "لاتینا",
+   "لیورنو",
+   "مودینا",
+   "میسینا",
+   "میلان",
+   "ناپولی",
+   "ویرونا",
+   "وینس",
+   "ٹیورن",
+   "پادووا",
+   "پارما",
+   "پالیرمو",
+   "پراتو",
+   "پیروجا",
+   "کاتانیا",
+   "کالیاری"
+  ],
+  "uz": [
+   "Bari",
+   "Bolonya",
+   "Bresha",
+   "Cagliari",
+   "Ferrara",
+   "Florensiya",
+   "Foggia",
+   "Genuya",
+   "Kataniya",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milan",
+   "Neapol",
+   "Paduya",
+   "Palermo",
+   "Rejodi-kalabriya",
+   "Rim",
+   "Taranto",
+   "Triyest",
+   "Turin",
+   "Venesiya",
+   "Verona"
+  ],
+  "vi": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "Ferrara",
+   "Firenze",
+   "Foggia",
+   "Genova",
+   "Latina",
+   "Livorno",
+   "Messina",
+   "Milano",
+   "Modena",
+   "Napoli",
+   "Padova",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato",
+   "Ravenna",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Rimini",
+   "Roma",
+   "Taranto",
+   "Torino",
+   "Trieste",
+   "Venezia",
+   "Verona"
+  ],
+  "xh": [
+   "Bari",
+   "Bologna",
+   "Brescia",
+   "Cagliari",
+   "Catania",
+   "ERoma",
+   "Florence",
+   "Foggia",
+   "Genoa",
+   "ITurin",
+   "IVenice",
+   "Latina",
+   "Messina",
+   "Milan",
+   "Modena",
+   "Naples",
+   "Padua",
+   "Palermo",
+   "Parma",
+   "Perugia",
+   "Prato (umasipala waseItali, Toscana, Provincia di Prato, lat 43.88, ubude 11.09)",
+   "Reggio Calabria",
+   "Reggio Emilia",
+   "Taranto",
+   "Trieste",
+   "Verona"
+  ],
+  "yo": [
+   "Bari",
+   "Naples",
+   "Rómù"
+  ],
+  "zh": [
+   "佛罗伦萨",
+   "佛羅倫斯",
+   "佩魯賈",
+   "佩鲁贾",
+   "利佛諾",
+   "博洛尼亚",
+   "博洛尼亞",
+   "卡利亞里",
+   "卡塔尼亚",
+   "卡塔尼亞",
+   "塔兰托",
+   "塔蘭托",
+   "墨西拿",
+   "威尼斯",
+   "巴勒摩",
+   "巴勒莫",
+   "巴里",
+   "布雷西亚",
+   "布雷西亞",
+   "帕多瓦",
+   "帕尔马",
+   "帕馬",
+   "拉溫納",
+   "拉蒂納",
+   "拉蒂纳",
+   "拉韦纳",
+   "拿坡里",
+   "摩德納",
+   "摩德纳",
+   "普拉托",
+   "杜林",
+   "波隆那",
+   "热那亚",
+   "熱那亞",
+   "的里雅斯特",
+   "福賈",
+   "福贾",
+   "米兰",
+   "米蘭",
+   "維羅納",
+   "维罗纳",
+   "罗马",
+   "羅馬",
+   "美西納",
+   "費拉拉",
+   "费拉拉",
+   "那不勒斯",
+   "都灵",
+   "里窝那",
+   "里米尼",
+   "雷焦卡拉布里亞",
+   "雷焦艾米利亚",
+   "雷焦艾米利亞"
+  ],
+  "zu": [
+   "UFirenze",
+   "i-Rome"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "برلمان إيطاليا",
+   "بنك إيطاليا",
+   "حكومة إيطاليا",
+   "محكمة النقض العليا الإيطالية"
+  ],
+  "az": [
+   "İtaliya Mərkəzi Bankı",
+   "İtaliya parlamenti"
+  ],
+  "be": [
+   "Парламент Італіі"
+  ],
+  "bg": [
+   "Върховен касационен съд",
+   "Парламент на Италия"
+  ],
+  "bs": [
+   "Banka Italije",
+   "Kasacijski sud",
+   "Vlada Italije"
+  ],
+  "ca": [
+   "Banc d'Itàlia",
+   "Cort Suprema de Cassació",
+   "Govern d'Itàlia",
+   "Parlament de la República Italiana"
+  ],
+  "ckb": [
+   "پەرلەمانی ئیتاڵیا"
+  ],
+  "cs": [
+   "Parlament Itálie",
+   "Vláda Itálie"
+  ],
+  "cy": [
+   "Llywodraeth yr Eidal",
+   "Senedd yr Eidal"
+  ],
+  "da": [
+   "Banca d'Italia",
+   "Italiens parlament",
+   "statsforvaltningen i Italien"
+  ],
+  "de": [
+   "Banca d’Italia",
+   "Corte Suprema di Cassazione",
+   "Italienisches Parlament",
+   "Regierung Italiens"
+  ],
+  "el": [
+   "Κοινοβούλιο της Ιταλίας",
+   "Κυβέρνηση της Ιταλίας",
+   "Τράπεζα της Ιταλίας"
+  ],
+  "en": [
+   "Bank of Italy",
+   "Government of Italy",
+   "Italian Parliament",
+   "Supreme Court of Cassation"
+  ],
+  "eo": [
+   "Banko de Italio",
+   "Itala Parlamento",
+   "registaro de Italio"
+  ],
+  "es": [
+   "Banco de Italia",
+   "Corte Suprema de Casación",
+   "Gobierno de Italia",
+   "Parlamento de la República Italiana"
+  ],
+  "et": [
+   "Itaalia parlament",
+   "Itaalia valitsus"
+  ],
+  "eu": [
+   "Italiako Gobernua",
+   "Italiako Kasazio Auzitegi Gorena",
+   "Italiar Errepublikako Parlamentua"
+  ],
+  "fa": [
+   "بانک ایتالیا",
+   "دولت ایتالیا",
+   "دیوان عالی تمییز ایتالیا",
+   "پارلمان ایتالیا"
+  ],
+  "fi": [
+   "Banca d’Italia",
+   "Italian parlamentti"
+  ],
+  "fr": [
+   "Banque d'Italie",
+   "Cour suprême de cassation",
+   "Parlement de la République italienne",
+   "gouvernement de l'Italie"
+  ],
+  "ga": [
+   "Banc na hIodáile",
+   "Cúirt Uachtarach um Achomharc",
+   "Parlaimint na hIodáile",
+   "Rialtas na hIodáile"
+  ],
+  "gl": [
+   "Goberno de Italia",
+   "Parlamento da República Italiana"
+  ],
+  "he": [
+   "בית המשפט העליון לקסציה",
+   "בנק איטליה",
+   "הפרלמנט האיטלקי",
+   "ממשלת איטליה"
+  ],
+  "hu": [
+   "Banca d’Italia",
+   "Olasz parlament",
+   "Olaszország kormánya"
+  ],
+  "hy": [
+   "Իտալիայի բանկ",
+   "Իտալիայի խորհրդարան"
+  ],
+  "id": [
+   "Banca d'Italia",
+   "Parlemen Italia"
+  ],
+  "is": [
+   "Ítalska þingið"
+  ],
+  "it": [
+   "Banca d'Italia",
+   "Corte suprema di cassazione",
+   "Governo della Repubblica italiana",
+   "Parlamento della Repubblica Italiana"
+  ],
+  "ja": [
+   "イタリア共和国政府",
+   "イタリア議会",
+   "イタリア銀行",
+   "最高破棄院 (イタリア)"
+  ],
+  "ko": [
+   "이탈리아 은행",
+   "이탈리아 의회",
+   "이탈리아 정부",
+   "파기원"
+  ],
+  "lb": [
+   "Banca d'Italia"
+  ],
+  "lt": [
+   "Italijos bankas"
+  ],
+  "mk": [
+   "Банка на Италија"
+  ],
+  "ms": [
+   "Bank Itali",
+   "Pemerintah Itali"
+  ],
+  "mt": [
+   "Parlament tar-Repubblika Taljana"
+  ],
+  "nb": [
+   "Italias bank",
+   "Italias høyesterett",
+   "Italias parlament",
+   "Italias regjering"
+  ],
+  "nl": [
+   "Bank van Italië",
+   "Hof van Cassatie van Italië",
+   "parlement van Italië",
+   "regering van Italië"
+  ],
+  "pl": [
+   "Banca d'Italia",
+   "Parlament Włoch"
+  ],
+  "pt": [
+   "Banco da Itália",
+   "Corte de Cassação",
+   "Governo de Itália",
+   "Parlamento de Itália"
+  ],
+  "ro": [
+   "Banca Italiei",
+   "Curtea Supremă de Casație",
+   "Guvernul Italiei",
+   "Parlamentul Republicii Italiene"
+  ],
+  "ru": [
+   "Банк Италии",
+   "Кассационный суд Италии",
+   "Парламент Италии",
+   "Правительство Итальянской Республики"
+  ],
+  "sk": [
+   "Talianska banka"
+  ],
+  "sl": [
+   "Banka Italije",
+   "Parlament Italije",
+   "Vrhovno kasacijsko sodišče",
+   "vlada Italije"
+  ],
+  "sq": [
+   "Kuvendi i Italisë",
+   "Qeveria e Italisë"
+  ],
+  "sr": [
+   "Банка Италије",
+   "Парламент Републике Италије",
+   "касациони суд"
+  ],
+  "sv": [
+   "Italiens bank",
+   "Italiens regering",
+   "Italienska parlamentet"
+  ],
+  "th": [
+   "รัฐบาลอิตาลี",
+   "รัฐสภาอิตาลี"
+  ],
+  "tl": [
+   "Kataas-taasang Hukuman ng Kasasyon (Italya)"
+  ],
+  "tr": [
+   "Corte suprema di cassazione",
+   "İtalya Bankası",
+   "İtalya Parlamentosu",
+   "İtalya hükûmeti"
+  ],
+  "uk": [
+   "Банк Італії",
+   "Парламент Італії",
+   "Уряд Італійської Республіки"
+  ],
+  "uz": [
+   "Italiya banki"
+  ],
+  "vi": [
+   "Chính phủ Ý",
+   "Nghị viện Italy"
+  ],
+  "zh": [
+   "意大利议会",
+   "意大利银行",
+   "義大利共和國政府",
+   "義大利最高法院",
+   "義大利銀行"
+  ]
+ },
+ "dirigeant": {
+  "am": [
+   "ሴርጆ ማታሬላ",
+   "ጆርጃ ሜሎኒ"
+  ],
+  "ar": [
+   "جورجا ملوني",
+   "سيرجيو ماتاريلا"
+  ],
+  "az": [
+   "Corca Meloni",
+   "Serco Mattarella"
+  ],
+  "be": [
+   "Джорджа Мелоні",
+   "Серджа Матарэла"
+  ],
+  "bg": [
+   "Джорджа Мелони",
+   "Серджо Матарела"
+  ],
+  "bn": [
+   "জর্জিয়া মেলোনি",
+   "সের্জো মাত্তারেল্লা"
+  ],
+  "ckb": [
+   "جیۆریجا میلۆنی",
+   "سێرجییۆ ماتارێلا"
+  ],
+  "cs": [
+   "Giorgia Meloniová",
+   "Sergio Mattarella"
+  ],
+  "de": [
+   "Sergio Mattarella"
+  ],
+  "el": [
+   "Σέρτζιο Ματαρέλα",
+   "Τζόρτζια Μελόνι"
+  ],
+  "en": [
+   "Sergio Mattarella"
+  ],
+  "fa": [
+   "جورجا ملونی",
+   "سرجیو ماتارلا"
+  ],
+  "fr": [
+   "Sergio Mattarella"
+  ],
+  "gu": [
+   "સર્જિયો માત્તારેલા"
+  ],
+  "he": [
+   "ג'ורג'ה מלוני",
+   "סרג'ו מטרלה"
+  ],
+  "hi": [
+   "जियोर्जिया मेलोनी",
+   "सेर्जो मात्तारेल्ला"
+  ],
+  "hy": [
+   "Ջորջա Մելոնի",
+   "Սերջիո Մատարելլա"
+  ],
+  "it": [
+   "Sergio Mattarella"
+  ],
+  "ja": [
+   "ジョルジャ・メローニ",
+   "セルジョ・マッタレッラ"
+  ],
+  "ka": [
+   "სერჯო მატარელა",
+   "ჯორჯა მელონი"
+  ],
+  "kk": [
+   "Жоржа Мелони",
+   "Серджио Маттарелла"
+  ],
+  "ko": [
+   "세르조 마타렐라",
+   "조르자 멜로니"
+  ],
+  "ky": [
+   "Джорджа Мелони"
+  ],
+  "lb": [
+   "Sergio Mattarella"
+  ],
+  "lo": [
+   "ຈໍເຈຍ ເມໂລນີ"
+  ],
+  "lv": [
+   "Džordžija Meloni",
+   "Serdžo Matarella"
+  ],
+  "mk": [
+   "Џорџа Мелони",
+   "Серџо Матарела"
+  ],
+  "ml": [
+   "ജോർജിയ മെലോണി"
+  ],
+  "mn": [
+   "Жиоржиа Мелони"
+  ],
+  "mr": [
+   "सेर्जियो मात्तारेल्ला"
+  ],
+  "nb": [
+   "Sergio Mattarella"
+  ],
+  "ne": [
+   "जर्जिया मेलोनी"
+  ],
+  "pa": [
+   "ਜਾਰਜੀਆ ਮੇਲੋਨੀ"
+  ],
+  "ps": [
+   "سرګیو متاریللا"
+  ],
+  "ru": [
+   "Джорджа Мелони",
+   "Серджо Маттарелла"
+  ],
+  "si": [
+   "සර්ජෝ මටරෙල්ලා"
+  ],
+  "sk": [
+   "Giorgia Meloniová",
+   "Sergio Mattarella"
+  ],
+  "sr": [
+   "Ђорђа Мелони",
+   "Серђо Матарела"
+  ],
+  "ta": [
+   "செர்ஜியோ மாட்டரேல்லா",
+   "ஜார்ஜியா மெலோனி"
+  ],
+  "te": [
+   "జార్జియా మెలోని"
+  ],
+  "tg": [
+   "Серҷиу Матарелла",
+   "Ҷорҷия Мелонӣ"
+  ],
+  "th": [
+   "จอร์จา เมโลนี",
+   "แซร์โจ มัตตาเรลลา"
+  ],
+  "tt": [
+   "Джорджа Мелони",
+   "Серҗо Маттарелла"
+  ],
+  "uk": [
+   "Джорджа Мелоні",
+   "Серджіо Матарелла"
+  ],
+  "ur": [
+   "جارجا میلونی",
+   "سرجیو ماتاریلا"
+  ],
+  "zh": [
+   "喬治亞·梅洛尼",
+   "塞尔焦·马塔雷拉",
+   "塞爾焦·馬達雷拉",
+   "焦尔吉娅·梅洛尼"
+  ]
+ }
+}

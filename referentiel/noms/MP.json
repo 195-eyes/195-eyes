@@ -1,0 +1,506 @@
+{
+ "code": "MP",
+ "fiche": "Q16644",
+ "nom": {
+  "af": [
+   "Noordelike Mariana-eilande"
+  ],
+  "am": [
+   "ስሜን ማሪያና ደሴቶች"
+  ],
+  "ar": [
+   "جزر ماريانا الشمالية"
+  ],
+  "az": [
+   "Şimali Marian adaları"
+  ],
+  "be": [
+   "Паўночныя Марыянскія астравы"
+  ],
+  "bg": [
+   "Северни Мариански острови"
+  ],
+  "bn": [
+   "উত্তর মারিয়ানা দ্বীপপুঞ্জ"
+  ],
+  "bs": [
+   "Sjeverna Marijanska Ostrva"
+  ],
+  "ca": [
+   "illes Mariannes Septentrionals"
+  ],
+  "ckb": [
+   "دوورگەکانی ماریانای باکوور"
+  ],
+  "cs": [
+   "Severní Mariany"
+  ],
+  "cy": [
+   "Ynysoedd Gogledd Mariana"
+  ],
+  "da": [
+   "Nordmarianerne"
+  ],
+  "de": [
+   "Nördliche Marianen"
+  ],
+  "dv": [
+   "އުތުރު މެރިއާނާ ޖަޒީރާ"
+  ],
+  "el": [
+   "Βόρειες Μαριάνες Νήσοι"
+  ],
+  "en": [
+   "Northern Mariana Islands"
+  ],
+  "eo": [
+   "Nord-Marianoj"
+  ],
+  "es": [
+   "Islas Marianas del Norte"
+  ],
+  "et": [
+   "Põhja-Mariaanid"
+  ],
+  "eu": [
+   "Ipar Marianak"
+  ],
+  "fa": [
+   "جزایر ماریانای شمالی"
+  ],
+  "fi": [
+   "Pohjois-Mariaanit"
+  ],
+  "fo": [
+   "Norðurmarianoyggjar"
+  ],
+  "fr": [
+   "îles Mariannes du Nord"
+  ],
+  "ga": [
+   "na hOileáin Mháirianacha Thuaidh"
+  ],
+  "gl": [
+   "Illas Marianas do Norte"
+  ],
+  "he": [
+   "איי מריאנה הצפוניים"
+  ],
+  "hi": [
+   "उत्तरी मारियाना द्वीप"
+  ],
+  "hr": [
+   "Sjevernomarijanski otoci"
+  ],
+  "hu": [
+   "Északi-Mariana-szigetek"
+  ],
+  "hy": [
+   "Հյուսիսային Մարիանյան կղզիներ"
+  ],
+  "id": [
+   "Kepulauan Mariana Utara"
+  ],
+  "is": [
+   "Norður-Maríanaeyjar"
+  ],
+  "it": [
+   "Isole Marianne Settentrionali"
+  ],
+  "ja": [
+   "北マリアナ諸島"
+  ],
+  "ka": [
+   "ჩრდილოეთ მარიანას კუნძულები"
+  ],
+  "kk": [
+   "Солтүстік Мариана аралдары"
+  ],
+  "ko": [
+   "북마리아나 제도"
+  ],
+  "ky": [
+   "Түндүк мариана аралдары"
+  ],
+  "lb": [
+   "Nërdlech Marianen"
+  ],
+  "lt": [
+   "Marianos Šiaurinės Salos"
+  ],
+  "lv": [
+   "Ziemeļu Marianas Salas"
+  ],
+  "mi": [
+   "Ngā Motu Mariana-ki-te-Raki"
+  ],
+  "mk": [
+   "Северни Маријански Острови"
+  ],
+  "ml": [
+   "നോർതേൺ മറിയാന ദ്വീപുകൾ"
+  ],
+  "mr": [
+   "उत्तर मेरियाना द्वीपसमूह"
+  ],
+  "ms": [
+   "Kepulauan Mariana Utara"
+  ],
+  "mt": [
+   "Gżejjer Mariana tat-Tramuntana"
+  ],
+  "nb": [
+   "Nord-Marianene"
+  ],
+  "ne": [
+   "उत्तरी मारियाना द्वीप"
+  ],
+  "nl": [
+   "Noordelijke Marianen"
+  ],
+  "pa": [
+   "ਉੱਤਰੀ ਮਰੀਆਨਾ ਟਾਪੂ"
+  ],
+  "pl": [
+   "Mariany Północne"
+  ],
+  "ps": [
+   "شمالي ماریانا ټاپوګان"
+  ],
+  "pt": [
+   "Marianas Setentrionais"
+  ],
+  "qu": [
+   "Chinchay Maryana Wat'akuna"
+  ],
+  "ro": [
+   "Comunitatea Insulelor Mariane de Nord"
+  ],
+  "ru": [
+   "Северные Марианские Острова"
+  ],
+  "rw": [
+   "Ibirwa bya Mariyana y’Amajyaruguru"
+  ],
+  "si": [
+   "උතුරු මරියානා දූපත්"
+  ],
+  "sk": [
+   "Severné Mariány"
+  ],
+  "sl": [
+   "Severni Marijanski otoki"
+  ],
+  "sm": [
+   "Motu Mariana i Matu"
+  ],
+  "sn": [
+   "Northern Mariana Islands"
+  ],
+  "sq": [
+   "Ishujt Marianës së Veriut"
+  ],
+  "sr": [
+   "Северна Маријанска Острва"
+  ],
+  "sv": [
+   "Nordmarianerna"
+  ],
+  "sw": [
+   "Visiwa vya Mariana ya Kaskazini"
+  ],
+  "ta": [
+   "வடக்கு மரியானா தீவுகள்"
+  ],
+  "te": [
+   "ఉత్తర మరియానా దీవులు"
+  ],
+  "tg": [
+   "Ҷазираҳои Шимолии Мариана"
+  ],
+  "th": [
+   "หมู่เกาะนอร์เทิร์นมาเรียนา"
+  ],
+  "tl": [
+   "Hilagang Kapuluang Mariana"
+  ],
+  "to": [
+   "ʻOtu motu Maliana"
+  ],
+  "tr": [
+   "Kuzey Mariana Adaları"
+  ],
+  "tt": [
+   "Төньяк Мариан утраулары"
+  ],
+  "ug": [
+   "شىمالىي مارىئانا فېدېراتسىيىسى"
+  ],
+  "uk": [
+   "Північні Маріанські Острови"
+  ],
+  "ur": [
+   "جزائر شمالی ماریانا"
+  ],
+  "uz": [
+   "Shimoliy Mariana orollari"
+  ],
+  "vi": [
+   "Quần đảo Bắc Mariana"
+  ],
+  "yo": [
+   "Àwọn Erékùṣù Apáàríwá Mariana"
+  ],
+  "zh": [
+   "北馬里亞納群島",
+   "北马里亚纳群岛"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "ماريانا الشمالية"
+  ],
+  "bn": [
+   "উত্তর মারিয়ানা দ্বীপপুঞ্জের কমনওয়েলথ",
+   "উত্তরাঞ্চলীয় মারিয়ানা দ্বীপপুঞ্জ",
+   "সিএনএমআই"
+  ],
+  "ca": [
+   "Mariannes del Nord"
+  ],
+  "en": [
+   "Commonwealth of the Northern Maria Islands",
+   "Commonwealth of the Northern Mariana Islands",
+   "ISO 3166-1:MP",
+   "Northern Marianas",
+   "mp",
+   "nmi",
+   "the Northern Mariana Islands"
+  ],
+  "es": [
+   "Islas Marianas Septentrionales",
+   "Mancomunidad de las Islas Marías del Norte"
+  ],
+  "eu": [
+   "Ipar Mariana uharteak",
+   "Iparraldeko Mariana Uharteak"
+  ],
+  "fi": [
+   "Pohjois-Mariaanien yhteisö"
+  ],
+  "fr": [
+   "Mariannes du Nord"
+  ],
+  "lb": [
+   "Commonwealth of the Northern Maria Islands",
+   "Commonwealth vun den Nërdlechen Marianen"
+  ],
+  "mt": [
+   "Commonwealth tal-Gżejjer Mariana tat-Tramuntana",
+   "Gżejjer Marjani ta’ Fuq"
+  ],
+  "nl": [
+   "Gemenebest der Noordelijke Marianen"
+  ],
+  "pt": [
+   "Comunidade das Ilhas Marianas Setentrionais",
+   "Comunidade das Ilhas Marianas do Norte",
+   "Ilhas Marianas do Norte",
+   "🇲🇵"
+  ],
+  "ru": [
+   "Содружество Северных Марианских островов"
+  ],
+  "sk": [
+   "Spoločenstvo ostrovov Severné Mariány"
+  ],
+  "sl": [
+   "Severni Mariani",
+   "Severni Marianski otoki"
+  ],
+  "sv": [
+   "Northern Mariana Islands"
+  ]
+ },
+ "habitant": {
+  "en": [
+   "Chamorro",
+   "Chamorros",
+   "Northern Mariana Islander",
+   "Northern Mariana Islanders",
+   "Northern Marianan",
+   "Northern Marianans"
+  ],
+  "eo": [
+   "Nord-Marianano"
+  ]
+ },
+ "capitale": {
+  "de": [
+   "Saipan"
+  ],
+  "en": [
+   "Saipan"
+  ],
+  "fr": [
+   "Saïpan"
+  ],
+  "ga": [
+   "Saipan"
+  ],
+  "hi": [
+   "सायपन"
+  ],
+  "nl": [
+   "Saipan"
+  ],
+  "pl": [
+   "Saipan"
+  ]
+ },
+ "region": {
+  "ca": [
+   "Municipi de Saipan",
+   "Rota",
+   "Tinian",
+   "illes del Nord"
+  ],
+  "de": [
+   "Gemeinde Saipan",
+   "Gemeinde der Nördlichen Inseln"
+  ],
+  "en": [
+   "Northern Islands Municipality",
+   "Rota Municipality",
+   "Saipan Municipality",
+   "Tinian Municipality"
+  ],
+  "es": [
+   "Municipio de las Islas del Norte"
+  ],
+  "fi": [
+   "Pohjoissaaret"
+  ],
+  "fr": [
+   "Tinian",
+   "municipalité de Northern Islands",
+   "municipalité de Rota",
+   "municipalité de Saipan"
+  ],
+  "ha": [
+   "Karamar Hukumar Tsibirin Arewa",
+   "Tinian Municipality"
+  ],
+  "it": [
+   "Municipalità Isole Settentrionali",
+   "municipalità di Tinian"
+  ],
+  "ja": [
+   "サイパン市",
+   "テニアン市",
+   "北部諸島市 (北マリアナ諸島)"
+  ],
+  "nl": [
+   "Northern Islands Municipality"
+  ],
+  "pl": [
+   "Northern Islands",
+   "Saipan"
+  ],
+  "ru": [
+   "Северные острова",
+   "Тиниан"
+  ],
+  "sv": [
+   "Northern Islands Municipality",
+   "Rota Municipality",
+   "Tinian Municipality"
+  ],
+  "tt": [
+   "Төньяк утраулар муниципалитеты"
+  ],
+  "zh": [
+   "北方群岛市",
+   "天寧島市鎮",
+   "彩帆市镇"
+  ]
+ },
+ "ville": {},
+ "institution": {
+  "ca": [
+   "Cort Suprema de les Illes Mariannes Septentrionals",
+   "Parlament de les illes Mariannes Septentrionals",
+   "govern de les Illes Mariannes Septentrionals"
+  ],
+  "en": [
+   "Government of the Northern Mariana Islands",
+   "Northern Mariana Islands Commonwealth Legislature",
+   "Northern Mariana Islands Supreme Court"
+  ],
+  "eo": [
+   "Parlamento de Nord-Marianoj"
+  ],
+  "fr": [
+   "Législature du Commonwealth des îles Mariannes du Nord"
+  ],
+  "he": [
+   "בית המחוקקים של איי מריאנה הצפוניים",
+   "בית המשפט העליון של איי מריאנה הצפוניים"
+  ],
+  "it": [
+   "Assemblea legislativa delle Isole Marianne Settentrionali"
+  ],
+  "ja": [
+   "自治連邦議会 (北マリアナ諸島)"
+  ],
+  "sv": [
+   "NMIC Legislative"
+  ],
+  "tt": [
+   "Төньяк Мариан утраулары берләшмәсе парламенты",
+   "Төньяк Мариан утраулары хөкүмәте",
+   "Төньяк Мариан утраулары югары мәхкәмәсе"
+  ],
+  "zh": [
+   "北马里亚纳群岛议会"
+  ]
+ },
+ "dirigeant": {
+  "de": [
+   "David Apatang"
+  ],
+  "en": [
+   "David M. Apatang"
+  ],
+  "eo": [
+   "David M. Apatang"
+  ],
+  "fi": [
+   "David Apatang"
+  ],
+  "it": [
+   "David Apatang"
+  ],
+  "ja": [
+   "デビッド・M・アパタン"
+  ],
+  "nl": [
+   "David M. Apatang"
+  ],
+  "pt": [
+   "David M. Apatang"
+  ],
+  "ru": [
+   "Дэвид Апатанг"
+  ],
+  "tr": [
+   "David M. Apatang"
+  ],
+  "uk": [
+   "Девід Апатанг"
+  ],
+  "zh": [
+   "大衛·M·阿帕唐"
+  ]
+ }
+}

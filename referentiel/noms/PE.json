@@ -1,0 +1,4180 @@
+{
+ "code": "PE",
+ "fiche": "Q419",
+ "nom": {
+  "af": [
+   "Peru"
+  ],
+  "am": [
+   "ፔሩ"
+  ],
+  "ar": [
+   "بيرو"
+  ],
+  "ay": [
+   "Piruw"
+  ],
+  "az": [
+   "Peru"
+  ],
+  "be": [
+   "Перу"
+  ],
+  "bg": [
+   "Перу"
+  ],
+  "bn": [
+   "পেরু"
+  ],
+  "bo": [
+   "པེ་རུ།"
+  ],
+  "bs": [
+   "Peru"
+  ],
+  "ca": [
+   "Perú"
+  ],
+  "ckb": [
+   "پێروو"
+  ],
+  "cs": [
+   "Peru"
+  ],
+  "cy": [
+   "Periw"
+  ],
+  "da": [
+   "Peru"
+  ],
+  "de": [
+   "Peru"
+  ],
+  "dv": [
+   "ޕެރޫ"
+  ],
+  "dz": [
+   "པེ་རུ།"
+  ],
+  "el": [
+   "Περού"
+  ],
+  "en": [
+   "Peru"
+  ],
+  "eo": [
+   "Peruo"
+  ],
+  "es": [
+   "Perú"
+  ],
+  "et": [
+   "Peruu"
+  ],
+  "eu": [
+   "Peru"
+  ],
+  "fa": [
+   "پرو"
+  ],
+  "fi": [
+   "Peru"
+  ],
+  "fj": [
+   "Peru"
+  ],
+  "fo": [
+   "Peru"
+  ],
+  "fr": [
+   "Pérou"
+  ],
+  "ga": [
+   "Peiriú"
+  ],
+  "gl": [
+   "Perú"
+  ],
+  "gn": [
+   "Perũ"
+  ],
+  "gu": [
+   "પેરુ"
+  ],
+  "ha": [
+   "Peru"
+  ],
+  "he": [
+   "פרו"
+  ],
+  "hi": [
+   "पेरू"
+  ],
+  "hr": [
+   "Peru"
+  ],
+  "ht": [
+   "Pewou"
+  ],
+  "hu": [
+   "Peru"
+  ],
+  "hy": [
+   "Պերու"
+  ],
+  "id": [
+   "Peru"
+  ],
+  "ig": [
+   "Peru"
+  ],
+  "is": [
+   "Perú"
+  ],
+  "it": [
+   "Perù"
+  ],
+  "ja": [
+   "ペルー"
+  ],
+  "ka": [
+   "პერუ"
+  ],
+  "kk": [
+   "Перу"
+  ],
+  "kl": [
+   "Peru"
+  ],
+  "km": [
+   "ប៉េរូ"
+  ],
+  "kn": [
+   "ಪೆರು"
+  ],
+  "ko": [
+   "페루"
+  ],
+  "ku": [
+   "Perû"
+  ],
+  "ky": [
+   "Перу"
+  ],
+  "lb": [
+   "Peru"
+  ],
+  "lo": [
+   "ປະເທດເປຣູ"
+  ],
+  "lt": [
+   "Peru"
+  ],
+  "lv": [
+   "Peru"
+  ],
+  "mg": [
+   "Però"
+  ],
+  "mi": [
+   "Perū"
+  ],
+  "mk": [
+   "Перу"
+  ],
+  "ml": [
+   "പെറു"
+  ],
+  "mn": [
+   "Перу"
+  ],
+  "mr": [
+   "पेरू"
+  ],
+  "ms": [
+   "Peru"
+  ],
+  "mt": [
+   "Perù"
+  ],
+  "my": [
+   "ပီရူးနိုင်ငံ"
+  ],
+  "nb": [
+   "Peru"
+  ],
+  "ne": [
+   "पेरू"
+  ],
+  "nl": [
+   "Peru"
+  ],
+  "om": [
+   "Peeruu"
+  ],
+  "pa": [
+   "ਪੇਰੂ"
+  ],
+  "pl": [
+   "Peru"
+  ],
+  "ps": [
+   "پيرو"
+  ],
+  "pt": [
+   "Peru"
+  ],
+  "qu": [
+   "Piruw"
+  ],
+  "ro": [
+   "Peru"
+  ],
+  "ru": [
+   "Перу"
+  ],
+  "rw": [
+   "Peru"
+  ],
+  "sd": [
+   "پيرو"
+  ],
+  "si": [
+   "පේරූ"
+  ],
+  "sk": [
+   "Peru"
+  ],
+  "sl": [
+   "Peru"
+  ],
+  "sm": [
+   "Peru"
+  ],
+  "sn": [
+   "Peru"
+  ],
+  "so": [
+   "Peru"
+  ],
+  "sq": [
+   "Peruja"
+  ],
+  "sr": [
+   "Перу"
+  ],
+  "sv": [
+   "Peru"
+  ],
+  "sw": [
+   "Peru"
+  ],
+  "ta": [
+   "பெரு"
+  ],
+  "te": [
+   "పెరూ"
+  ],
+  "tg": [
+   "Перу"
+  ],
+  "th": [
+   "ประเทศเปรู"
+  ],
+  "tk": [
+   "Peru"
+  ],
+  "tl": [
+   "Peru"
+  ],
+  "to": [
+   "Pelū"
+  ],
+  "tr": [
+   "Peru"
+  ],
+  "tt": [
+   "Перу"
+  ],
+  "ug": [
+   "پېرۇ"
+  ],
+  "uk": [
+   "Перу"
+  ],
+  "ur": [
+   "پیرو"
+  ],
+  "uz": [
+   "Peru"
+  ],
+  "vi": [
+   "Perú"
+  ],
+  "xh": [
+   "Peru"
+  ],
+  "yo": [
+   "Perú"
+  ],
+  "zh": [
+   "秘魯",
+   "秘鲁"
+  ],
+  "zu": [
+   "i-Peru"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية بيرو"
+  ],
+  "ca": [
+   "República del Perú",
+   "pe"
+  ],
+  "cy": [
+   "Gwleriniaeth Periw"
+  ],
+  "en": [
+   "Republic of Peru",
+   "Republica del Peru",
+   "pe",
+   "per"
+  ],
+  "eo": [
+   "Respubliko Peruo"
+  ],
+  "es": [
+   "República del Perú"
+  ],
+  "et": [
+   "Peruu Vabariik"
+  ],
+  "fa": [
+   "پیرو"
+  ],
+  "fi": [
+   "Perun tasavalta"
+  ],
+  "fr": [
+   "Perou",
+   "République du Pérou",
+   "pe"
+  ],
+  "hu": [
+   "Perui Köztársaság"
+  ],
+  "it": [
+   "Repubblica del Perù"
+  ],
+  "ja": [
+   "ペルー共和国",
+   "秘露國"
+  ],
+  "ka": [
+   "პერუს რესპუბლიკა"
+  ],
+  "mt": [
+   "Repubblika tal-Perù"
+  ],
+  "nb": [
+   "Republikken Peru"
+  ],
+  "nl": [
+   "Peruaan",
+   "Peruanen",
+   "Peruviaan",
+   "Peruvianen",
+   "Republiek Peru"
+  ],
+  "qu": [
+   "Piruw Ripuwlika"
+  ],
+  "ru": [
+   "Республика Перу"
+  ],
+  "sk": [
+   "Peruánska republika"
+  ],
+  "sl": [
+   "Republika Peru",
+   "pe",
+   "per",
+   "🇵🇪"
+  ],
+  "sv": [
+   "Republiken Peru"
+  ],
+  "th": [
+   "Peru",
+   "สาธารณรัฐเปรู"
+  ],
+  "tr": [
+   "Peru Cumhuriyeti"
+  ],
+  "vi": [
+   "Cộng hoà Peru",
+   "Cộng hoà Perú",
+   "Cộng hoà Pê-ru",
+   "Cộng hoà Pêru",
+   "Cộng hòa Peru",
+   "Cộng hòa Perú",
+   "Cộng hòa Pê-ru",
+   "Cộng hòa Pêru",
+   "Peru",
+   "Pê-ru",
+   "Pêru"
+  ],
+  "zh": [
+   "祕魯",
+   "祕魯共和國",
+   "秘魯",
+   "秘鲁共和国"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "بيروفي",
+   "بيروفية",
+   "بيروفيون"
+  ],
+  "bn": [
+   "পেরুভীয়"
+  ],
+  "ca": [
+   "peruana",
+   "peruanes",
+   "peruans",
+   "peruà"
+  ],
+  "de": [
+   "Peruaner",
+   "Peruanerin"
+  ],
+  "en": [
+   "Peruvian"
+  ],
+  "es": [
+   "peruana",
+   "peruano"
+  ],
+  "fr": [
+   "Péruvien",
+   "Péruvienne"
+  ],
+  "ga": [
+   "Peiriúch"
+  ],
+  "he": [
+   "פרואני",
+   "פרואנית"
+  ],
+  "hu": [
+   "perui"
+  ],
+  "it": [
+   "peruviana",
+   "peruviane",
+   "peruviani",
+   "peruviano"
+  ],
+  "nl": [
+   "Peruaan",
+   "Peruaanse",
+   "Peruviaan",
+   "Peruviaanse"
+  ],
+  "pt": [
+   "peruano",
+   "peruviano"
+  ],
+  "ro": [
+   "peruan",
+   "peruani",
+   "peruană"
+  ],
+  "ru": [
+   "перуанцы"
+  ],
+  "sl": [
+   "Perujec",
+   "Perujka"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Lima"
+  ],
+  "am": [
+   "ሊማ"
+  ],
+  "ar": [
+   "ليما"
+  ],
+  "ay": [
+   "Lima"
+  ],
+  "az": [
+   "Lima"
+  ],
+  "be": [
+   "Ліма"
+  ],
+  "bg": [
+   "Лима"
+  ],
+  "bn": [
+   "লিমা"
+  ],
+  "bo": [
+   "ལི་མ།"
+  ],
+  "bs": [
+   "Lima"
+  ],
+  "ca": [
+   "Lima"
+  ],
+  "ckb": [
+   "لیما"
+  ],
+  "cs": [
+   "Lima"
+  ],
+  "cy": [
+   "Lima"
+  ],
+  "da": [
+   "Lima"
+  ],
+  "de": [
+   "Lima"
+  ],
+  "el": [
+   "Λίμα"
+  ],
+  "en": [
+   "Lima"
+  ],
+  "eo": [
+   "Limo"
+  ],
+  "es": [
+   "Lima"
+  ],
+  "et": [
+   "Lima"
+  ],
+  "eu": [
+   "Lima"
+  ],
+  "fa": [
+   "لیما"
+  ],
+  "fi": [
+   "Lima"
+  ],
+  "fj": [
+   "Lima"
+  ],
+  "fo": [
+   "Lima"
+  ],
+  "fr": [
+   "Lima"
+  ],
+  "ga": [
+   "Líoma"
+  ],
+  "gl": [
+   "Lima"
+  ],
+  "gn": [
+   "Lima"
+  ],
+  "gu": [
+   "લીમા"
+  ],
+  "ha": [
+   "Lima"
+  ],
+  "he": [
+   "לימה"
+  ],
+  "hi": [
+   "लीमा"
+  ],
+  "hr": [
+   "Lima"
+  ],
+  "ht": [
+   "Lima"
+  ],
+  "hu": [
+   "Lima"
+  ],
+  "hy": [
+   "Լիմա"
+  ],
+  "id": [
+   "Lima"
+  ],
+  "is": [
+   "Líma"
+  ],
+  "it": [
+   "Lima"
+  ],
+  "ja": [
+   "リマ"
+  ],
+  "ka": [
+   "ლიმა"
+  ],
+  "kk": [
+   "Лима"
+  ],
+  "kl": [
+   "Lima"
+  ],
+  "kn": [
+   "ಲಿಮಾ"
+  ],
+  "ko": [
+   "리마"
+  ],
+  "ku": [
+   "Lîma"
+  ],
+  "ky": [
+   "Лима"
+  ],
+  "lb": [
+   "Lima"
+  ],
+  "lt": [
+   "Lima"
+  ],
+  "lv": [
+   "Lima"
+  ],
+  "mg": [
+   "Lima"
+  ],
+  "mi": [
+   "Rima"
+  ],
+  "mk": [
+   "Лима"
+  ],
+  "ml": [
+   "ലിമ"
+  ],
+  "mn": [
+   "Лима"
+  ],
+  "mr": [
+   "लिमा"
+  ],
+  "ms": [
+   "Lima"
+  ],
+  "mt": [
+   "Lima"
+  ],
+  "my": [
+   "လီမာမြို့"
+  ],
+  "nb": [
+   "Lima"
+  ],
+  "nl": [
+   "Lima"
+  ],
+  "pa": [
+   "ਲੀਮਾ"
+  ],
+  "pl": [
+   "Lima"
+  ],
+  "pt": [
+   "Lima"
+  ],
+  "qu": [
+   "Limaq"
+  ],
+  "ro": [
+   "Lima"
+  ],
+  "ru": [
+   "Лима"
+  ],
+  "rw": [
+   "Lima"
+  ],
+  "sd": [
+   "ليما"
+  ],
+  "si": [
+   "ලිමා"
+  ],
+  "sk": [
+   "Lima"
+  ],
+  "sl": [
+   "Lima"
+  ],
+  "sn": [
+   "Lima"
+  ],
+  "sq": [
+   "Lima"
+  ],
+  "sr": [
+   "Лима"
+  ],
+  "st": [
+   "Lima"
+  ],
+  "sv": [
+   "Lima"
+  ],
+  "sw": [
+   "Lima"
+  ],
+  "ta": [
+   "லிமா"
+  ],
+  "te": [
+   "లీమా"
+  ],
+  "tg": [
+   "Лима"
+  ],
+  "th": [
+   "ลิมา"
+  ],
+  "tk": [
+   "Lima"
+  ],
+  "tl": [
+   "Lungsod ng Lima"
+  ],
+  "to": [
+   "Lima"
+  ],
+  "tr": [
+   "Lima"
+  ],
+  "tt": [
+   "Лима"
+  ],
+  "ug": [
+   "لىما"
+  ],
+  "uk": [
+   "Ліма"
+  ],
+  "ur": [
+   "لیما"
+  ],
+  "uz": [
+   "Lima"
+  ],
+  "vi": [
+   "Lima"
+  ],
+  "yo": [
+   "Lima"
+  ],
+  "zh": [
+   "利馬",
+   "利马"
+  ],
+  "zu": [
+   "i-Lima"
+  ]
+ },
+ "region": {
+  "ar": [
+   "إقليم أبوريماك",
+   "إقليم أريكيبا",
+   "إقليم أمازوناس",
+   "إقليم أنكاش",
+   "إقليم أوكايالي",
+   "إقليم أياكوتشو",
+   "إقليم إيكا",
+   "إقليم باسكو",
+   "إقليم بونو",
+   "إقليم بيورا",
+   "إقليم تاكنا",
+   "إقليم تومبيس",
+   "إقليم جونين",
+   "إقليم سان مارتين",
+   "إقليم كاخاماركا",
+   "إقليم كوسكو",
+   "إقليم لا ليبرتاد",
+   "إقليم لمباييكه",
+   "إقليم لوريتو",
+   "إقليم مادر دي ديوس",
+   "إقليم موكيغوا",
+   "إقليم هانوكو",
+   "إقليم هوانكافليكا",
+   "مقاطعة كالاو",
+   "منطقة ليما"
+  ],
+  "ay": [
+   "Amarujawira jach'a suyu",
+   "Ankashu jach'a suyu",
+   "Apurimaq jach'a suyu",
+   "Ariqipa jach'a suyu",
+   "Ayaquchu jach'a suyu",
+   "Hunin jach'a suyu",
+   "Ika jach'a suyu",
+   "Kallao jach'a suyu",
+   "La Libertad jach'a suyu",
+   "Lampalliqi jach'a suyu",
+   "Lima jach'a suyu",
+   "Luritu jach'a suyu",
+   "Mayutata jach'a suyu",
+   "Moqwegwa jach'a suyu",
+   "Pasqu jach'a suyu",
+   "Piwra jach'a suyu",
+   "Punu jach'a suyu",
+   "Qajamarka jach'a suyu",
+   "Qusqu jach'a suyu",
+   "San Martín jach'a suyu",
+   "Taqna jach'a suyu",
+   "Tumpis jach'a suyu",
+   "Ukayali jach'a suyu",
+   "Wankawillka jach'a suyu",
+   "Wanuku jach'a suyu"
+  ],
+  "az": [
+   "Lima regionu",
+   "Loreto departamenti"
+  ],
+  "be": [
+   "Ліма",
+   "Рэгіён Іка",
+   "Рэгіён Амасонас",
+   "Рэгіён Анкаш",
+   "Рэгіён Апурымак",
+   "Рэгіён Арэкіпа",
+   "Рэгіён Аякуча",
+   "Рэгіён Гуанкавеліка",
+   "Рэгіён Гуанука",
+   "Рэгіён Кахамарка",
+   "Рэгіён Куска",
+   "Рэгіён Ламбаеке",
+   "Рэгіён Ларэта",
+   "Рэгіён Мадрэ-дэ-Д'ёс",
+   "Рэгіён Макегуа",
+   "Рэгіён П'юра",
+   "Рэгіён Паска",
+   "Рэгіён Пуна",
+   "Рэгіён Сан-Марцін",
+   "Рэгіён Такна",
+   "Рэгіён Тумбес",
+   "Рэгіён Укаялі",
+   "Рэгіён Хунін",
+   "рэгіён Ла-Лібертад"
+  ],
+  "bg": [
+   "Амасонас",
+   "Анкаш",
+   "Апуримак",
+   "Арекипа",
+   "Аякучо",
+   "Ика",
+   "Каляо",
+   "Кахамарка",
+   "Куско",
+   "Ла Либертад",
+   "Ламбайеке",
+   "Лима",
+   "Лорето",
+   "Мадре де Диос",
+   "Мокегуа",
+   "Паско",
+   "Пиура",
+   "Пуно",
+   "Сан Мартин",
+   "Такна",
+   "Тумбес",
+   "Укаяли",
+   "Хуанкавелика",
+   "Хуануко",
+   "Хунин"
+  ],
+  "bn": [
+   "আনকাশ অঞ্চল",
+   "আপুরিমাক অঞ্চল",
+   "আমাজুনাস অঞ্চল",
+   "আয়াকুকো অঞ্চল",
+   "আরেকুপা অঞ্চল",
+   "ইকা অঞ্চল",
+   "ওকায়ালি অঞ্চল",
+   "কাজামার্কা অঞ্চল",
+   "কুসকু অঞ্চল",
+   "জুনিন অঞ্চল",
+   "তাকনা অঞ্চল",
+   "তুম্বেস বিভাগ",
+   "পাস্কু অঞ্চল",
+   "পিউরা অঞ্চল",
+   "মাদ্রে দে দিওস অঞ্চল",
+   "মুকেগোয়া অঞ্চল",
+   "লরেতো অঞ্চল",
+   "লা লিবার্টেড অঞ্চল",
+   "লাম্বায়েক অঞ্চল",
+   "লিমা অঞ্চল",
+   "সান মার্টিন অঞ্চল",
+   "হুয়াঙ্কাভেলিকা অঞ্চল",
+   "হোয়াঙ্কু অঞ্চল"
+  ],
+  "bs": [
+   "Ancash",
+   "Apurímac",
+   "Ucayali"
+  ],
+  "ca": [
+   "Departament d'Ucayali",
+   "Departament de Cusco",
+   "Departament de Huánuco",
+   "Departament de Loreto",
+   "Departament de Madre de Dios",
+   "Departament de San Martín",
+   "Junín",
+   "La Libertad",
+   "Piura",
+   "Provincia Constitucional del Callao",
+   "Puno",
+   "Regió d'Ancash",
+   "Regió d'Apurímac",
+   "Regió d'Arequipa",
+   "Regió d'Ayacucho",
+   "Regió d'Ica",
+   "Regió de Cajamarca",
+   "Regió de Huancavelica",
+   "Regió de Lambayeque",
+   "Regió de Lima",
+   "Regió de Moquegua",
+   "Regió de Pasco",
+   "Regió de Tacna",
+   "Regió de l'Amazones",
+   "Tumbes"
+  ],
+  "cs": [
+   "Amazonas",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cuzco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Loreto",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali",
+   "Áncash"
+  ],
+  "cy": [
+   "Talaith Callao Constitutional"
+  ],
+  "da": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Loreto",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali"
+  ],
+  "de": [
+   "Amazonas",
+   "Ancash",
+   "Apurimac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Loreto",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "Region Lima",
+   "Region San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali"
+  ],
+  "el": [
+   "Ίκα",
+   "Αγιακούτσο",
+   "Ανκάς",
+   "Απουρίμακ",
+   "Επαρχία Αρεκουίπα",
+   "Κατζαμάρκα",
+   "Κούσκο",
+   "Λίμα",
+   "Λα Λιμπερτάντ",
+   "Λαμπαγιέκ",
+   "Λορέτο",
+   "Μάντρε ντε Ρίος",
+   "Μοκέγκουα",
+   "Ουκαγιάλι",
+   "Πάσκο",
+   "Περιφέρεια Αμασόνας",
+   "Πιούρα",
+   "Σαν Μάρτιν",
+   "Τάκνα",
+   "Τάμπες",
+   "Τζουνίν",
+   "Χουανκαβελίκα",
+   "Χουανούκο"
+  ],
+  "en": [
+   "Amazonas Department",
+   "Apurímac Department",
+   "Arequipa Department",
+   "Ayacucho Department",
+   "Cajamarca Department",
+   "Constitutional Province of Callao",
+   "Cusco Department",
+   "Huancavelica Department",
+   "Huanuco Department",
+   "Ica Department",
+   "Junín Department",
+   "La Libertad Department",
+   "Lambayeque Department",
+   "Lima Department",
+   "Loreto Department",
+   "Madre de Dios Department",
+   "Moquegua Department",
+   "Pasco Department",
+   "Piura Department",
+   "Puno Department",
+   "San Martin Department",
+   "Tacna Department",
+   "Tumbes Department",
+   "Ucayali Department",
+   "Áncash Department"
+  ],
+  "eo": [
+   "Lima Regiono",
+   "departamento San Martín",
+   "departemento Amazonio",
+   "departemento Ankaŝo",
+   "departemento Apurímac",
+   "departemento Arequipa",
+   "departemento Ayacucho",
+   "departemento Huancavelica",
+   "departemento Huánuco",
+   "departemento Ika",
+   "departemento Junín",
+   "departemento Kaĥamarkio",
+   "departemento Kusko",
+   "departemento La Libertad",
+   "departemento Lambayeque",
+   "departemento Loreto",
+   "departemento Madre de Dios",
+   "departemento Moquegua",
+   "departemento Pasco",
+   "departemento Piura",
+   "departemento Puno",
+   "departemento Tacna",
+   "departemento Tumbes",
+   "departemento Ucayali"
+  ],
+  "es": [
+   "Departamento de Amazonas",
+   "Departamento de Huancavelica",
+   "Departamento de Lambayeque",
+   "Departamento de Lima",
+   "Departamento de Moquegua",
+   "Departamento de Pasco",
+   "Departamento de Piura",
+   "Departamento de San Martín",
+   "Departamento de Tacna",
+   "Departamento de Tumbes",
+   "Departamento de Áncash",
+   "Provincia Constitucional del Callao",
+   "departamento de Apurímac",
+   "departamento de Arequipa",
+   "departamento de Ayacucho",
+   "departamento de Cajamarca",
+   "departamento de Cusco",
+   "departamento de Huánuco",
+   "departamento de Ica",
+   "departamento de Junín",
+   "departamento de La Libertad",
+   "departamento de Loreto",
+   "departamento de Madre de Dios",
+   "departamento de Puno",
+   "departamento de Ucayali"
+  ],
+  "et": [
+   "Amazonase piirkond",
+   "Arequipa piirkond",
+   "Loreto piirkond",
+   "Tacna piirkond",
+   "Ucayali piirkond"
+  ],
+  "eu": [
+   "Arequipa departamendua",
+   "Ayacucho",
+   "Cuscoko eskualdea",
+   "Lima",
+   "Loreto departamendua",
+   "Ucayali"
+  ],
+  "fa": [
+   "منطقه آیاکوچو",
+   "منطقه ارکیپا",
+   "منطقه اوانوکو",
+   "منطقه اوانکاولیکا",
+   "منطقه اپوریماک",
+   "منطقه ایکا",
+   "منطقه تاکنا",
+   "منطقه تومبس",
+   "منطقه خونین",
+   "منطقه سن مارتین",
+   "منطقه لا لیبرتاد",
+   "منطقه لامبایکه",
+   "منطقه لورتو",
+   "منطقه لیما",
+   "منطقه مادره ده دیوس",
+   "منطقه موکگوا",
+   "منطقه پاسکو",
+   "منطقه پونو",
+   "منطقه کاخامارکا",
+   "منطقه کوزکو",
+   "منطقهٔ اوکایالی",
+   "ناحیه امازوناس",
+   "ناحیه انکاش",
+   "پیورا",
+   "کالائو"
+  ],
+  "fi": [
+   "Amazonasin alue",
+   "Ancash",
+   "Apurímacin alue",
+   "Arequipan alue",
+   "Ayacuchon alue",
+   "Cajamarcan alue",
+   "Cuscon alue",
+   "Huancavelican alue",
+   "Huánucon alue",
+   "Ican alue",
+   "Junínin alue",
+   "La Libertad",
+   "Lambayequen alue",
+   "Liman alue",
+   "Loreton alue",
+   "Madre de Diosin alue",
+   "Moqueguan alue",
+   "Pascon alue",
+   "Piuran alue",
+   "Punon alue",
+   "San Martínin alue",
+   "Tacnan alue",
+   "Tumbesin alue",
+   "Ucayalin alue"
+  ],
+  "fr": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali",
+   "département de Cuzco",
+   "département de Loreto"
+  ],
+  "ga": [
+   "Apurímac",
+   "Arequipa",
+   "Líoma"
+  ],
+  "gl": [
+   "Amazonas",
+   "Ancash",
+   "Departamento de Apurímac",
+   "Departamento de Arequipa",
+   "Departamento de Ayacucho",
+   "Departamento de Cuzco",
+   "Departamento de Huánuco",
+   "Departamento de Ica",
+   "Departamento de Junín",
+   "Departamento de Loreto",
+   "Departamento de Madre de Dios",
+   "Departamento de Pasco",
+   "Departamento de Puno",
+   "Departamento de Tacna",
+   "Departamento de Ucayali",
+   "Lambayeque"
+  ],
+  "gn": [
+   "Amasóna"
+  ],
+  "gu": [
+   "અપુરિમક પ્રાંત",
+   "અરેક્વીપા પ્રદેશ",
+   "આઈકા પ્રદેશ",
+   "આયાકુચો પ્રદેશ",
+   "ઉકાયલી પ્રદેશ",
+   "એન્કેશ પ્રદેશ",
+   "એમેઝોનસ પ્રદેશ",
+   "કાજમાર્કા પ્રદેશ",
+   "કુસ્કો પ્રદેશ",
+   "જુનિન પ્રદેશ",
+   "ટમ્બ્સ વિભાગ",
+   "ટાક્ના પ્રાંત",
+   "પાસ્કો પ્રદેશ",
+   "પિયુરા પ્રદેશ",
+   "માદ્રે દે ડીઓસ પ્રદેશ",
+   "મોકેગુઆ પ્રદેશ",
+   "લા લિબર્ટાડ પ્રદેશ",
+   "લાંબાયેક પ્રદેશ",
+   "લિમા પ્રદેશ",
+   "લોરેટો પ્રદેશ",
+   "સેન માર્ટિન પ્રદેશ",
+   "હુઆનુકો પ્રદેશ",
+   "હુઆન્કાવેલિકા પ્રદેશ"
+  ],
+  "he": [
+   "ארקיפה",
+   "וואנוקו",
+   "מדרה דה דיוס",
+   "מחוז אייקוצ'ו",
+   "מחוז אנקש",
+   "מחוז מוקגואה",
+   "מחוז קוסקו",
+   "מחלקת לימה",
+   "סן מרטין",
+   "פונו",
+   "קחמארקה"
+  ],
+  "hi": [
+   "अपुरिमाक विभाग",
+   "आंकाश विभाग",
+   "आमासोनास विभाग",
+   "आयाकुचो विभाग",
+   "आरेकिपा विभाग",
+   "इका विभाग",
+   "उकायाली विभाग",
+   "काख़ामार्चा विभाग",
+   "कुस्को विभाग",
+   "ख़ुनिन विभाग",
+   "ताकना विभाग",
+   "तुम्बेस विभाग",
+   "पास्को विभाग",
+   "पियुरा विभाग",
+   "पुनो विभाग",
+   "माद्रे दे दियोस विभाग",
+   "मोकेग्वा विभाग",
+   "ला लिबेर्ताद विभाग",
+   "लाम्बायेके विभाग",
+   "लीमा विभाग",
+   "लोरेता विभाग",
+   "वांकाबेलिका विभाग",
+   "वानुको विभाग",
+   "सान मार्तिन विभाग"
+  ],
+  "hu": [
+   "Amazonas megye",
+   "Ancash megye",
+   "Apurímac megye",
+   "Arequipa megye",
+   "Ayacucho megye",
+   "Cajamarca megye",
+   "Callao tartomány",
+   "Cusco megye",
+   "Huancavelica megye",
+   "Huánuco megye",
+   "Ica megye",
+   "Junín megye",
+   "La Libertad megye",
+   "Lambayeque megye",
+   "Lima megye",
+   "Loreto megye",
+   "Madre de Dios megye",
+   "Moquegua megye",
+   "Pasco megye",
+   "Piura megye",
+   "Puno megye",
+   "San Martín megye",
+   "Tacna megye",
+   "Tumbes megye",
+   "Ucayali megye"
+  ],
+  "hy": [
+   "Ամազոնաս",
+   "Անկաշ",
+   "Արեկիպա",
+   "Լա Լիբերտադ",
+   "Լիմա",
+   "Լորետո",
+   "Կալյաո",
+   "Կախամարկա",
+   "Մոքեգուա",
+   "Ուանկավելիկա",
+   "Պունո",
+   "Սան Մարտին տարածաշրջան"
+  ],
+  "id": [
+   "Region Amazonas",
+   "Region Ancash",
+   "Region Apurímac",
+   "Region Arequipa",
+   "Region Ayacucho",
+   "Region Cajamarca",
+   "Region Cusco",
+   "Region Huancavelica",
+   "Region Huánuco",
+   "Region Ica",
+   "Region Junín",
+   "Region La Libertad",
+   "Region Lambayeque",
+   "Region Lima",
+   "Region Loreto",
+   "Region Madre de Dios",
+   "Region Moquegua",
+   "Region Pasco",
+   "Region Piura",
+   "Region Puno",
+   "Region San Martín",
+   "Region Tacna",
+   "Region Tumbes",
+   "Region Ucayali"
+  ],
+  "it": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali",
+   "dipartimento di Loreto",
+   "provincia di Callao",
+   "regione di Madre de Dios"
+  ],
+  "ja": [
+   "アプリマク県",
+   "アマソナス県",
+   "アヤクーチョ県",
+   "アレキパ県",
+   "アンカシュ県",
+   "イカ県",
+   "ウカヤリ県",
+   "カハマルカ県",
+   "カヤオ特別区",
+   "クスコ県",
+   "サン・マルティン県",
+   "タクナ県",
+   "トゥンベス県",
+   "パスコ県",
+   "ピウラ県",
+   "フニン県",
+   "プーノ県",
+   "マードレ・デ・ディオス県",
+   "モケグア県",
+   "ランバイエケ県",
+   "ラ・リベルタ県",
+   "リマ県",
+   "ロレート県",
+   "ワヌコ県",
+   "ワンカベリカ県"
+  ],
+  "ka": [
+   "აიაკუჩო",
+   "ამასონასი",
+   "ანკაში",
+   "აპურიმაკი",
+   "არეკიპა",
+   "იკა",
+   "კახამარკა",
+   "კუსკო",
+   "ლა-ლიბერტადი",
+   "ლამბაიეკე",
+   "ლიმა",
+   "ლორეტო",
+   "მადრე-დე-დიოსი",
+   "მოკეგუა",
+   "პასკო",
+   "პიურა",
+   "პუნო",
+   "სან-მარტინი",
+   "ტაკნა",
+   "ტუმბესი",
+   "უანკაველიკა",
+   "უანუკო",
+   "უკაიალი",
+   "ხუნინი"
+  ],
+  "kn": [
+   "ಅಂಕಾಶ್ ಪ್ರದೇಶ",
+   "ಅಪುರಿಮಾಕ್ ಪ್ರದೇಶ",
+   "ಅಮೆಜೋನಾಸ್ ಪ್ರದೇಶ",
+   "ಅಯಕುಚೊ ಪ್ರದೇಶ",
+   "ಅರೆಕ್ವಿಪಾ ಪ್ರದೇಶ",
+   "ಇಕಾ ಪ್ರದೇಶ",
+   "ಉಕಯಾಲಿ ಪ್ರದೇಶ",
+   "ಕುಸ್ಕೊ ಪ್ರದೇಶ",
+   "ಕ್ಯಾಜಮಾರ್ಕಾ ಪ್ರದೇಶ",
+   "ಜುನಿನ್ ಪ್ರದೇಶ",
+   "ಟಕ್ನಾ ಪ್ರದೇಶ",
+   "ತುಂಬೇಸ್ ಇಲಾಖೆ",
+   "ಪಾಸ್ಕೊ ಪ್ರದೇಶ",
+   "ಪಿಯುರಾ ಪ್ರದೇಶ",
+   "ಮೊಕುಗುವಾ ಪ್ರದೇಶ",
+   "ಮ್ಯಾಡ್ರೆ ಡಿ ಡಿಯೊಸ್ ಪ್ರದೇಶ",
+   "ಲಾ ಲಿಬರ್ಟಾಡ್ ಪ್ರದೇಶ",
+   "ಲಿಮಾ ಪ್ರದೇಶ",
+   "ಲೊರೆಟೋ ಪ್ರದೇಶ",
+   "ಲ್ಯಾಂಬಯೆಕ್ ಪ್ರದೇಶ",
+   "ಸ್ಯಾನ್ ಮಾರ್ಟಿನ್ ಪ್ರದೇಶ",
+   "ಹುನಾನ್ಕೊ ಪ್ರದೇಶ",
+   "ಹುವಾನ್ವೆವೆಲಿಕಾ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "라리베르타드주",
+   "람바예케주",
+   "로레토주",
+   "리마주",
+   "마드레데디오스주",
+   "모케과주",
+   "산마르틴주",
+   "아레키파주",
+   "아마소나스주",
+   "아야쿠초주",
+   "아푸리막주",
+   "앙카시주",
+   "우아누코주",
+   "우앙카벨리카주",
+   "우카얄리주",
+   "이카주",
+   "카하마르카주",
+   "쿠스코주",
+   "타크나주",
+   "툼베스주",
+   "파스코주",
+   "푸노주",
+   "피우라주",
+   "후닌주"
+  ],
+  "lt": [
+   "Ajakučo departamentas",
+   "Amazonės departamentas",
+   "Ankašo departamentas",
+   "Apurimako departamentas",
+   "Arekipos departamentas",
+   "Chunino departamentas",
+   "Huankavelikos departamentas",
+   "Huanuko departamentas",
+   "Ikos departamentas",
+   "Kachamarkos departamentas",
+   "Kusko departamentas",
+   "La Libertado departamentas",
+   "Lambajekės departamentas",
+   "Limos departamentas",
+   "Loreto departamentas",
+   "Madre de Dioso departamentas",
+   "Mokegvos departamentas",
+   "Pasko departamentas",
+   "Piuros departamentas",
+   "Puno departamentas",
+   "San Martino departamentas",
+   "Taknos departamentas",
+   "Tumbeso departamentas",
+   "Ukajalio departamentas"
+  ],
+  "lv": [
+   "Ajakučo departaments",
+   "Amazonasas departaments",
+   "Ankašas departaments",
+   "Apurimakas departaments",
+   "Arekipa reģions",
+   "Huninas departaments",
+   "Ikas departaments",
+   "Kahamarkas departaments",
+   "Kusko departaments",
+   "Lalibertadas departaments",
+   "Lambajekes departaments",
+   "Limas departaments",
+   "Loreto departaments",
+   "Madre De Dios reģions",
+   "Mokegvas departaments",
+   "Pasko departaments",
+   "Pjuras departaments",
+   "Sanmartinas departaments",
+   "Taknas departaments",
+   "Tumbesas departaments",
+   "Ukajali departaments",
+   "Vankavelikas departaments",
+   "Vanuko departaments"
+  ],
+  "mk": [
+   "Амазон",
+   "Анкаш",
+   "Апуримак",
+   "Арекипа",
+   "Ајакучо",
+   "Ика",
+   "Кахамарка",
+   "Куско",
+   "Ла Либертад",
+   "Ламбајеке",
+   "Лима",
+   "Лорето",
+   "Мадре де Диос",
+   "Мокегва",
+   "Паско",
+   "Пиура",
+   "Пуно",
+   "Сан Мартин",
+   "Такна",
+   "Тумбес",
+   "Уанкавелика",
+   "Уануко",
+   "Укајали",
+   "Хунин"
+  ],
+  "ml": [
+   "അരെക്വിപ്പ"
+  ],
+  "mr": [
+   "अनकॅश प्रदेश",
+   "अपुरिमक प्रदेश",
+   "अमॅझॉनस प्रदेश",
+   "अरेक्विपा प्रदेश",
+   "आयसीए प्रदेश",
+   "आयॅकुचो प्रदेश",
+   "उकायली प्रदेश",
+   "कजमार्का प्रदेश",
+   "कुस्को प्रदेश",
+   "जुनिन प्रदेश",
+   "टाक्ना प्रदेश",
+   "टुबेस विभाग",
+   "पास्को प्रदेश",
+   "पिउरा प्रदेश",
+   "मादे डे डीस प्रदेश",
+   "मोकेगुआ प्रदेश",
+   "ला लिबर्टद प्रदेश",
+   "लांबीयुक प्रदेश",
+   "लिमा प्रदेश",
+   "लोरेरे प्रदेश",
+   "सॅन मार्टिन प्रदेश",
+   "हुआनुको प्रदेश",
+   "ह्वान्सवेलिका प्रदेश"
+  ],
+  "ms": [
+   "Negeri Pasco",
+   "Ucayali Region",
+   "Wilayah Amazonas",
+   "Wilayah Ancash",
+   "Wilayah Apurímac",
+   "Wilayah Arequipa",
+   "Wilayah Ayacucho",
+   "Wilayah Cajamarca",
+   "Wilayah Cusco",
+   "Wilayah Huancavelica",
+   "Wilayah Huánuco",
+   "Wilayah Ica",
+   "Wilayah Junín",
+   "Wilayah La Libertad",
+   "Wilayah Lambayeque",
+   "Wilayah Lima",
+   "Wilayah Loreto",
+   "Wilayah Madre de Dios",
+   "Wilayah Moquegua",
+   "Wilayah Piura",
+   "Wilayah Puno",
+   "Wilayah San Martín",
+   "Wilayah Tacna",
+   "Wilayah Tumbes"
+  ],
+  "mt": [
+   "Arequipa",
+   "Dipartiment ta' Cusco",
+   "Dipartiment ta' Lima"
+  ],
+  "nb": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Loreto",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali"
+  ],
+  "nl": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Cuzco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Loreto",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali"
+  ],
+  "pl": [
+   "Region Amazonas",
+   "Region Ancash",
+   "Region Apurímac",
+   "Region Arequipa",
+   "Region Ayacucho",
+   "Region Cajamarca",
+   "Region Cuzco",
+   "Region Huancavelica",
+   "Region Huánuco",
+   "Region Ica",
+   "Region Junín",
+   "Region La Libertad",
+   "Region Lambayeque",
+   "Region Lima",
+   "Region Loreto",
+   "Region Madre de Dios",
+   "Region Moquegua",
+   "Region Pasco",
+   "Region Piura",
+   "Region Puno",
+   "Region San Martín",
+   "Region Tacna",
+   "Region Tumbes",
+   "Region Ukajali"
+  ],
+  "pt": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Departamento de Cusco",
+   "Departamento de Moquegua",
+   "Departamento de Tacna",
+   "Departamento de Ucayali",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "Lambayeque",
+   "Liberdade",
+   "Lima",
+   "Loreto",
+   "Madre de Deus",
+   "Pasco",
+   "Piúra",
+   "Província Constitucional de Callao",
+   "Puno",
+   "San Martín",
+   "San Martín (região)",
+   "Tumbes"
+  ],
+  "qu": [
+   "Amarumayu suyu",
+   "Anqash suyu",
+   "Apurimaq suyu",
+   "Ariqipa suyu",
+   "Ayakuchu suyu",
+   "Ika suyu",
+   "Kashamarka suyu",
+   "Lampalliqi suyu",
+   "Lima suyu",
+   "Luritu suyu",
+   "Mayutata suyu",
+   "Muqiwa suyu",
+   "Pasqu suyu",
+   "Piwra suyu",
+   "Punu suyu",
+   "Qallaw suyu",
+   "Qispi Kay suyu",
+   "Qusqu suyu",
+   "San Martin suyu",
+   "Sunin suyu",
+   "Taqna suyu",
+   "Tumpis suyu",
+   "Ukayali suyu",
+   "Wankawillka suyu",
+   "Wanuku suyu"
+  ],
+  "ro": [
+   "Amazonas",
+   "Ancash",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Junín",
+   "Loreto",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Puno",
+   "Tacna",
+   "departamentul Lima"
+  ],
+  "ru": [
+   "Амасонас",
+   "Анкаш",
+   "Апуримак",
+   "Арекипа",
+   "Аякучо",
+   "Ика",
+   "Кальяо",
+   "Кахамарка",
+   "Куско",
+   "Ла-Либертад",
+   "Ламбаеке",
+   "Лима",
+   "Лорето",
+   "Мадре-де-Дьос",
+   "Мокегуа",
+   "Паско",
+   "Пуно",
+   "Пьюра",
+   "Сан-Мартин",
+   "Такна",
+   "Тумбес",
+   "Уанкавелика",
+   "Уануко",
+   "Укаяли",
+   "Хунин"
+  ],
+  "si": [
+   "අපුරිමක් කලාපය",
+   "අයකුචෝ කලාපය",
+   "අරෙකුයිපා කලාපය",
+   "ආන්කාශ් පළාත",
+   "ඇමසෝනාස් ප්‍රාන්තය",
+   "ඉකා කලාපය",
+   "උකායලි කලාපය",
+   "කාජමර්කා කලාපය",
+   "කුස්කෝ කලාපය",
+   "ජුනින් කලාපය",
+   "ටක්නා කලාපය",
+   "ටම්බස් දෙපාර්තමේන්තුව",
+   "පැස්කෝ ප්‍රාන්තය",
+   "පියුරා කලාපය",
+   "පූනෝ දෙපාර්තමේන්තුව, පේරු",
+   "මද්රේ ඩි ඩියෝස් කලාපය",
+   "මොක්වෙගුවා කලාපය",
+   "ලා ලිබරෙටෙඩ් කලාපය",
+   "ලැම්බේ එක්වේ කලාපය",
+   "ලිමා පළාත",
+   "ලොරෙටෝ කලාපය",
+   "සැන් මාර්ටින් කලාපය",
+   "හුඅන්කාවෙලිකා කලාපය",
+   "හුවනුකෝ කලාපය"
+  ],
+  "sl": [
+   "Ancash",
+   "Ayacucho",
+   "Departamento de Apurímac",
+   "Departamento de Arequipa",
+   "Departamento de Cusco",
+   "Departamento de Huánuco",
+   "Departamento de Loreto",
+   "Departamento de Madre de Dios",
+   "Departamento de Moquegua",
+   "Departamento de Pasco",
+   "Departamento de Puno",
+   "Departamento de San Martín",
+   "Departamento de Tacna",
+   "Departamento de Tumbes",
+   "Huancavelica",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Piura",
+   "Ucayali",
+   "departma Amazonas",
+   "departma Cajamarca",
+   "provincia constitucional del Callao"
+  ],
+  "sr": [
+   "Регион Амазонас"
+  ],
+  "sv": [
+   "Amazonas",
+   "Apurímac",
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Cusco",
+   "Huancavelica",
+   "Huánuco",
+   "Ica",
+   "Junín",
+   "La Libertad",
+   "Lambayeque",
+   "Lima",
+   "Loreto",
+   "Madre de Dios",
+   "Moquegua",
+   "Pasco",
+   "Piura",
+   "Provincia Constitucional del Callao",
+   "Puno",
+   "San Martín",
+   "Tacna",
+   "Tumbes",
+   "Ucayali",
+   "Áncash"
+  ],
+  "ta": [
+   "அஙகேஷ் பகுதி",
+   "அப்புரிமைக் பகுதி",
+   "அமேசானாஸ் பகுதி",
+   "அயசுக்கோ பகுதி",
+   "அரோகுய்ப்பா பகுதி",
+   "ஈஸா பகுதி",
+   "உகாயலி பகுதி",
+   "கஜமார்க்க பகுதி",
+   "கஸ்கோ பகுதி",
+   "சான் மார்ட்டின் பகுதி",
+   "ஜூனின் பகுதி",
+   "டாகின பகுதி",
+   "டும்பஸ் துறை",
+   "பாஸ்கோ பகுதி",
+   "பியூரா பகுதி",
+   "மன்றே டே டியோஸ் பகுதி",
+   "மொயூகுஞ் பகுதி",
+   "லம்பாஏகியு ரீஜியன்",
+   "லா லிபேர்ட்டட் பகுதி",
+   "லீமா பகுதி",
+   "லொரேட்டோ பகுதி",
+   "ஹஅஞ்சவேலிக்கா பகுதி",
+   "ஹஅணுகா பகுதி"
+  ],
+  "te": [
+   "అంకాశ్ ప్రాంతం",
+   "అపూరిమాక్ ప్రాంతం",
+   "అమెజోనాస్ ప్రాంతం",
+   "అయాకుచో ప్రాంతం",
+   "అరెక్విపా ప్రాంతం",
+   "ఇకా ప్రాంతం",
+   "ఉకయాలి ప్రాంతం",
+   "కాజమార్కా ప్రాంతం",
+   "కుస్కో ప్రాంతం",
+   "జూనిన్ ప్రాంతం",
+   "టంబెస్ డిపార్ట్మెంట్",
+   "టాక్నా ప్రాంతం",
+   "పాస్కో ప్రాంతం",
+   "పియూరా ప్రాంతం",
+   "మాక్వెగా ప్రాంతం",
+   "మాడ్రే ద డియాస్ ప్రాంతం",
+   "లా లిబర్టాడ్ ప్రాంతం",
+   "లాంబేఖ్ ప్రాంతం",
+   "లిమా ప్రాంతం",
+   "లోరెటో ప్రాంతం",
+   "సాన్ మార్టిన్ ప్రాంతం",
+   "హువానుకో ప్రాంతం",
+   "హువాన్కావెలికా ప్రాంతం"
+  ],
+  "th": [
+   "จังหวัดปัสโก",
+   "แคว้นกาฆามาร์กา",
+   "แคว้นกุสโก",
+   "แคว้นฆูนิน",
+   "แคว้นซานมาร์ติน",
+   "แคว้นตักนา",
+   "แคว้นตุมเบส",
+   "แคว้นปิวรา",
+   "แคว้นปูโน",
+   "แคว้นมาเดรเดดิโอส",
+   "แคว้นลัมบาเยเก",
+   "แคว้นลาลิเบร์ตัด",
+   "แคว้นลิมา",
+   "แคว้นวังกาเบลิกา",
+   "แคว้นวานูโก",
+   "แคว้นอังกัช",
+   "แคว้นอาปูริมัก",
+   "แคว้นอามาโซนัส",
+   "แคว้นอายากูโช",
+   "แคว้นอาเรกิปา",
+   "แคว้นอิกา",
+   "แคว้นอูกายาลิ",
+   "แคว้นโมเกกัว",
+   "แคว้นโลเรโต"
+  ],
+  "tr": [
+   "Amazonas Bölgesi",
+   "Ancash Bölgesi",
+   "Apurímac Bölgesi",
+   "Arequipa bölgesi",
+   "Ayacuchı Bölgesi",
+   "Cajamarca",
+   "Cusco Bölgesi",
+   "Huancavelica Bölgesi",
+   "Huanuco Region",
+   "Ica Bölgesi",
+   "Junin Region",
+   "La Libertad Bölgesi",
+   "Lambayaque Bölgesi",
+   "Lima Bölgesi",
+   "Loreto Bölgesi",
+   "Madre de Dior Bölgesi",
+   "Moquegua Bölgesi",
+   "Pasco Bölgesi",
+   "Piura Bölgesi",
+   "Puno Bölgesi",
+   "San Martín Bölgesi",
+   "Tacna Bölge",
+   "Tumbe Departmanı",
+   "Ucayali Bölgesi"
+  ],
+  "uk": [
+   "Іка",
+   "Амазонас",
+   "Анкаш",
+   "Апурімак",
+   "Арекіпа",
+   "Аякучо",
+   "Кальяо",
+   "Кахамарка",
+   "Куско",
+   "Ла-Лібертад",
+   "Ламбаєке",
+   "Лорето",
+   "Ліма",
+   "Мадре-де-Дьйос",
+   "Мокеґуа",
+   "Паско",
+   "Пуно",
+   "Регіон П'юра",
+   "Сан-Мартін",
+   "Такна",
+   "Тумбес",
+   "Уанкавеліка",
+   "Уануко",
+   "Укаялі",
+   "Хунін"
+  ],
+  "ur": [
+   "اریکیپا علاقہ",
+   "امازوناس علاقہ",
+   "انکاش علاقہ",
+   "اپوریماک علاقہ",
+   "اکا علاقہ",
+   "اکیالی علاقہ",
+   "ایاکوچو علاقہ",
+   "تاکنا علاقہ",
+   "تومبیس علاقہ",
+   "خونین علاقہ",
+   "سان مارتین علاقہ",
+   "لا لیورتاد علاقہ",
+   "لامبایےکے علاقہ",
+   "لوریتو علاقہ",
+   "لیما علاقہ",
+   "مادرے دے دیوس علاقہ",
+   "موکیگوا علاقہ",
+   "وانوکو علاقہ",
+   "وانکابیلیکا علاقہ",
+   "پاسکو علاقہ",
+   "پونو علاقہ",
+   "پیورا علاقہ",
+   "کاخامارکا علاقہ",
+   "کوزکو علاقہ"
+  ],
+  "vi": [
+   "Apurímac",
+   "Cajamarca",
+   "Khu vực Amazonas",
+   "Khu vực Arequipa",
+   "Khu vực Cusco",
+   "Khu vực Huancavelica",
+   "Khu vực Huánuco",
+   "Khu vực Ica",
+   "Khu vực Junín",
+   "Khu vực La Libertad",
+   "Khu vực Lambayeque",
+   "Khu vực Lima",
+   "Khu vực Loreto",
+   "Khu vực Madre de Dios",
+   "Khu vực Moquegua",
+   "Khu vực Pasco",
+   "Khu vực Piura",
+   "Khu vực hành chính Tumbes",
+   "Khu vựcTacna",
+   "Puno",
+   "San Martín",
+   "Ucayali",
+   "Vùng Ancash",
+   "Vùng Ayacucho"
+  ],
+  "zh": [
+   "万卡韦利卡大区",
+   "乌卡亚利大区",
+   "亚马孙大区",
+   "亞馬遜大區",
+   "伊卡大区",
+   "伊卡大區",
+   "兰巴耶克大区",
+   "利馬大區",
+   "利马大区",
+   "卡亞俄憲法省",
+   "卡哈馬卡大區",
+   "卡哈马卡大区",
+   "圣马丁大区",
+   "塔克納大區",
+   "塔克纳大区",
+   "安卡什大区",
+   "安卡什大區",
+   "帕斯科大区",
+   "帕斯科大區",
+   "库斯科大区",
+   "庫斯科大區",
+   "拉利伯塔德大区",
+   "拉利伯塔德大區",
+   "普諾大區",
+   "普诺大区",
+   "洛雷托大区",
+   "洛雷託大區",
+   "烏卡亞利大區",
+   "瓦努科大区",
+   "瓦努科大區",
+   "皮乌拉地区",
+   "皮烏拉地區",
+   "聖馬丁大區",
+   "胡宁大区",
+   "胡寧大區",
+   "莫克瓜大区",
+   "莫克瓜大區",
+   "萬卡韋利卡大區",
+   "蘭巴耶克大區",
+   "通貝斯大區",
+   "通贝斯大区",
+   "阿亚库乔大区",
+   "阿亞庫喬大區",
+   "阿普里馬克大區",
+   "阿普里马克大区",
+   "阿雷基帕大区",
+   "阿雷基帕大區",
+   "馬德雷德迪奧斯大區",
+   "马德雷德迪奥斯大区"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Arequipa",
+   "Cusco",
+   "Iquitos",
+   "Lima",
+   "Trujillo"
+  ],
+  "am": [
+   "ሊማ"
+  ],
+  "ar": [
+   "أريكيبا",
+   "أياكوتشو",
+   "إكيتوس",
+   "إيكا",
+   "بوكالبا",
+   "بونو",
+   "بيسكو",
+   "بيورا",
+   "تارابوتو",
+   "تاكنا",
+   "تالارا",
+   "تروخيلو",
+   "تشيكلايو",
+   "تومبيس",
+   "خولياكا",
+   "سولانا",
+   "شيمبوتي",
+   "كاخاماركا",
+   "كاياو",
+   "كوسكو",
+   "ليما",
+   "هانوكو",
+   "هواتشو",
+   "هواراس",
+   "هوارال",
+   "وانكاشو"
+  ],
+  "ay": [
+   "Arequipa",
+   "Ayaquchu",
+   "Castilla",
+   "Chiklayu",
+   "Chimputi",
+   "Hullaqa",
+   "Ika",
+   "Iquitos",
+   "Kallao",
+   "Lima",
+   "Piwra",
+   "Pukallpa",
+   "Punu",
+   "Qajamarka",
+   "Qusqu",
+   "Sullana",
+   "Talara",
+   "Taqna",
+   "Tarapoto markanxa",
+   "Trujillo",
+   "Tumpis",
+   "Wankayu",
+   "Wanuku",
+   "Waral",
+   "Waras"
+  ],
+  "az": [
+   "Arekipa",
+   "Ayakuço",
+   "Huankayo",
+   "Kalyo",
+   "Kusko",
+   "Lima",
+   "Piura",
+   "Takna",
+   "Talara",
+   "Tumbes",
+   "Uaço",
+   "İkitos"
+  ],
+  "be": [
+   "Іка",
+   "Ікітас",
+   "Арэкіпа",
+   "Аякуча",
+   "Вітартэ",
+   "Гуанкаё",
+   "Кальяа",
+   "Кахамарка",
+   "Куска",
+   "Ліма",
+   "Пукальпа",
+   "Пуна",
+   "Піска",
+   "П’юра",
+   "Сульяна",
+   "Такна",
+   "Тарапота",
+   "Трухілья",
+   "Тумбес",
+   "Уанука",
+   "Уарас",
+   "Чыклая",
+   "Чымботэ"
+  ],
+  "bg": [
+   "Арекипа",
+   "Аякучо",
+   "Ика",
+   "Каляо",
+   "Кахамарка",
+   "Куско",
+   "Лима",
+   "Пиура",
+   "Пуно",
+   "Тарапото",
+   "Трухильо",
+   "Тумбес",
+   "Уанкайо",
+   "Чиклайо",
+   "Чимботе"
+  ],
+  "bn": [
+   "অ্যারেকুইপা",
+   "আয়াকাছু",
+   "ইকা",
+   "ইকিতোস",
+   "কাজামার্কা",
+   "কালাও",
+   "কোস্কো",
+   "চিক্লায়ো",
+   "চিম্বুতে",
+   "জুলিয়াকা",
+   "টাকনা",
+   "ট্রাপাতো",
+   "ত্রুজিলু",
+   "পিউরা",
+   "পিসকো",
+   "পুকাল্লাপা",
+   "পোনু",
+   "লিমা",
+   "সোলানা",
+   "হুয়ানকায়ু",
+   "হুয়ানঙ্কু",
+   "হুয়ারাজ"
+  ],
+  "bo": [
+   "ལི་མ།"
+  ],
+  "bs": [
+   "Lima"
+  ],
+  "ca": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Castilla",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "ckb": [
+   "لیما"
+  ],
+  "cs": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "cy": [
+   "Arequipa",
+   "Cuzco",
+   "Iquitos",
+   "Lima"
+  ],
+  "da": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huancayo",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo"
+  ],
+  "de": [
+   "Arequipa",
+   "Ayacucho",
+   "Buenos Aires",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquique",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "el": [
+   "Ίκα",
+   "Αγιακούτσο",
+   "Αρεκίπα",
+   "Ικίτος",
+   "Κάτζαμαρκα",
+   "Καλλάο",
+   "Κούζκο",
+   "Λίμα",
+   "Ουάνουκο",
+   "Πίσκο",
+   "Πιούρα",
+   "Πουκάλπα",
+   "Πούνο",
+   "Σουλλάνα",
+   "Τάκνα",
+   "Ταραπότο",
+   "Τζουλιάκα",
+   "Τρουχίγιο",
+   "Τσικλάγιο",
+   "Τσιμπότε",
+   "Χουανκάγιο",
+   "Χουαράζ"
+  ],
+  "en": [
+   "Arequipa",
+   "Ayacucho",
+   "Buenos Aires",
+   "Cajamarca",
+   "Callao",
+   "Castilla",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquique",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes",
+   "Vitarte"
+  ],
+  "eo": [
+   "Ajakuĉo",
+   "Arekipo",
+   "Chiclayo",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Kallao",
+   "Kaĥamarko",
+   "Kusko",
+   "Limo",
+   "Pisco",
+   "Pjuro",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Takno",
+   "Tarapoto",
+   "Trujillo",
+   "Tumpiurbo",
+   "Ĉimboto",
+   "Ŭanuko"
+  ],
+  "es": [
+   "Arequipa",
+   "Ayacucho",
+   "Buenos Aires",
+   "Cajamarca",
+   "Callao",
+   "Castilla",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquique",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes",
+   "Vitarte"
+  ],
+  "et": [
+   "Arequipa",
+   "Callao",
+   "Chiclayo",
+   "Cuzco",
+   "Iquitos",
+   "Lima",
+   "Puno",
+   "Tacna",
+   "Trujillo"
+  ],
+  "eu": [
+   "Arequipa",
+   "Ayacucho (hiria)",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huancayo",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Piura",
+   "Pucallpa",
+   "Sullana",
+   "Tacna",
+   "Trujillo"
+  ],
+  "fa": [
+   "آرکیپا",
+   "آیاکوچو",
+   "اواراز",
+   "اوارال",
+   "اوانوکو",
+   "اوانکایو",
+   "اواچو",
+   "ایکا",
+   "ایکیتوس",
+   "تاراپوتو",
+   "تالارا",
+   "تاکنا",
+   "تروخیو",
+   "تومبس",
+   "خولیاکا",
+   "سویانا",
+   "لیما",
+   "پونو",
+   "پوکایپا",
+   "پیسکو",
+   "پیورا",
+   "چیمبوته",
+   "چیکلایو",
+   "کاخامارکا",
+   "کایائو",
+   "کوسکو"
+  ],
+  "fi": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "fj": [
+   "Arequipa",
+   "Cusco",
+   "Huancayo",
+   "Lima",
+   "Trujillo"
+  ],
+  "fo": [
+   "Lima"
+  ],
+  "fr": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "ga": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Líoma",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo"
+  ],
+  "gl": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huaraz",
+   "Iquitos",
+   "Lima",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Tarapoto",
+   "Trujillo"
+  ],
+  "gn": [
+   "Arequipa",
+   "Cajamarca",
+   "Callao",
+   "Cusco",
+   "Iquitos",
+   "Lima",
+   "Piura",
+   "Trujillo"
+  ],
+  "gu": [
+   "અયાકુચો",
+   "અરેક્વિપા",
+   "ઇકા",
+   "ઈક્યૂટોસ",
+   "કલાઓ",
+   "કાજમાર્કા",
+   "કુસ્કો",
+   "ચિક્લાયો",
+   "ચિમ્બોટ",
+   "જુલિયાકા",
+   "ટરાપોટો",
+   "ટાક્ના",
+   "ટ્રુજિલો",
+   "પિસ્કો",
+   "પીયુરા",
+   "પુકલ્લપા",
+   "પુનો",
+   "લીમા",
+   "સુલના",
+   "હુઆંકાય",
+   "હુરાઝ",
+   "હ્યુઆનુકો"
+  ],
+  "ha": [
+   "Lima",
+   "Trujillo"
+  ],
+  "he": [
+   "אייקוצ'ו",
+   "איקה",
+   "איקיטוס",
+   "ארקיפה",
+   "ואנקיו",
+   "ואראס",
+   "וואנוקו",
+   "טאקנה",
+   "טומבס",
+   "טרוחיו",
+   "לימה",
+   "פיורה",
+   "צ'ימבוטה",
+   "צ'יקלאיו",
+   "קוסקו",
+   "קחאמרקה",
+   "קייאו"
+  ],
+  "hi": [
+   "आयकुचो",
+   "आरेकिपा",
+   "इका",
+   "इकितोस",
+   "इकीके",
+   "काख़ामार्का",
+   "कायाओ",
+   "कास्तिया",
+   "कुस्को",
+   "ख़ुलियाका",
+   "चिक्लायो",
+   "चिम्बोते",
+   "ताकना",
+   "तालारा",
+   "तुम्बेस",
+   "तेरापोटो",
+   "त्रुख़ियो",
+   "पियुरा",
+   "पिस्को",
+   "पुकाल्पा",
+   "पुनो",
+   "ब्यूनस आयर्स",
+   "लीमा",
+   "वांकायो",
+   "वाचो",
+   "वानुको",
+   "वाराल",
+   "वारास",
+   "विटार्ते",
+   "सुयाना"
+  ],
+  "hr": [
+   "Arequipa",
+   "Chiclayo",
+   "Cusco",
+   "Lima",
+   "Puno"
+  ],
+  "ht": [
+   "Lima"
+  ],
+  "hu": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huancayo",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Lima",
+   "Piura",
+   "Pucallpa",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "hy": [
+   "Արեկիպա",
+   "Իկիտոս",
+   "Լիմա",
+   "Կալյաո",
+   "Կախամարկա",
+   "Կուսկո",
+   "Հուանուկո",
+   "Ուանկայո",
+   "Չիկլայո",
+   "Չիմբոտե",
+   "Պունո",
+   "Սուլյանա",
+   "Տակնա",
+   "Տարապոտո",
+   "Տումբես",
+   "Տրուխիլիո"
+  ],
+  "id": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "is": [
+   "Cuzco",
+   "Líma"
+  ],
+  "it": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "ja": [
+   "アヤクーチョ",
+   "アレキパ",
+   "イカ",
+   "イキトス",
+   "カハマルカ",
+   "カヤオ",
+   "クスコ",
+   "スランナ",
+   "タクナ",
+   "タラポト",
+   "タララ",
+   "チクラーヨ",
+   "チンボテ",
+   "トゥンベス",
+   "トルヒーリョ",
+   "ピウラ",
+   "ピスコ",
+   "フリアカ",
+   "プカルバ",
+   "プーノ",
+   "リマ",
+   "ワチョ",
+   "ワヌコ",
+   "ワラス",
+   "ワラル",
+   "ワンカヨ"
+  ],
+  "ka": [
+   "აიაკუჩო",
+   "არეკიპა",
+   "იკა",
+   "იკიტოსი",
+   "კალიაო",
+   "კახამარკა",
+   "კუსკო",
+   "ლიმა",
+   "პისკო",
+   "პიურა",
+   "პუკალიპა",
+   "პუნო",
+   "სულიანა",
+   "ტაკნა",
+   "ტალარა",
+   "ტარაპოტო",
+   "ტრუხილიო",
+   "ტუმბესი",
+   "უანკაიო",
+   "უანუკო",
+   "უარალი",
+   "უარასი",
+   "უაჩო",
+   "ჩიკლაიო",
+   "ჩიმბოტე",
+   "ხულიაკა"
+  ],
+  "kk": [
+   "Икитос",
+   "Лима"
+  ],
+  "kl": [
+   "Cusco",
+   "Lima",
+   "Trujillo"
+  ],
+  "kn": [
+   "ಅಯಾಕುಚೊ",
+   "ಅರೆಕ್ವಿಪಾ",
+   "ಇಕಾ",
+   "ಇಕ್ವಾಟಾಸ್",
+   "ಕುಸ್ಕೊ",
+   "ಕ್ಯಾಜಮಾರ್ಕ",
+   "ಕ್ಯಾಲವೊ",
+   "ಚಿಂಬೊಟೆ",
+   "ಚಿಕ್ಲೆಯೊ",
+   "ಜೂಲಿಯಾಕಾ",
+   "ಟಾಕ್ನ",
+   "ಟ್ರುಜಿಲೊ",
+   "ತರಾಪೊಟೊ",
+   "ಪಿಯುರಾ",
+   "ಪಿಸ್ಕೊ",
+   "ಪುಕಾಲ್ಪಾ",
+   "ಪುನೊ",
+   "ಲಿಮಾ",
+   "ಸುಲ್ಲಾನಾ",
+   "ಹುನಾನ್ಕೊ",
+   "ಹುನ್ಕಾಯೊ",
+   "ಹುರಾಜ್"
+  ],
+  "ko": [
+   "리마",
+   "수야나",
+   "아레키파",
+   "아야쿠초",
+   "우아누코",
+   "우아라스",
+   "우아초",
+   "우앙카요",
+   "이카",
+   "이키토스",
+   "치클라요",
+   "침보테",
+   "카야오",
+   "카하마르카",
+   "쿠스코",
+   "타라포토",
+   "타크나",
+   "탈라라",
+   "툼베스",
+   "트루히요",
+   "푸노",
+   "푸칼파",
+   "피스코",
+   "피우라",
+   "후아랄",
+   "훌리아카"
+  ],
+  "ku": [
+   "Lîma"
+  ],
+  "ky": [
+   "Кальяо",
+   "Лима"
+  ],
+  "lb": [
+   "Arequipa",
+   "Lima",
+   "Pucallpa",
+   "Trujillo"
+  ],
+  "lt": [
+   "Ajakučas",
+   "Arekipa",
+   "Chuliaka",
+   "Huankajas",
+   "Huanukas",
+   "Ika",
+   "Ikitosas",
+   "Kachamarka",
+   "Kaljao",
+   "Kuskas",
+   "Lima",
+   "Piskas",
+   "Piura",
+   "Pukaljpa",
+   "Punas",
+   "Sulana",
+   "Takna",
+   "Talara",
+   "Tarapotas",
+   "Truchiljas",
+   "Tumbesas",
+   "Uarasas",
+   "Čiklajas",
+   "Čimbotė"
+  ],
+  "lv": [
+   "Ajakučo",
+   "Arekipa",
+   "Huliaka",
+   "Ika",
+   "Ikitosa",
+   "Kahamarka",
+   "Kaljao",
+   "Kusko",
+   "Lima",
+   "Pisko",
+   "Pjura",
+   "Pukalpa",
+   "Puno",
+   "Sulana",
+   "Takna",
+   "Tarapoto",
+   "Truhiljo",
+   "Uarasa",
+   "Vankajo",
+   "Vanuko",
+   "Čiklajo",
+   "Čimbote"
+  ],
+  "mg": [
+   "Callao",
+   "Huaral",
+   "Lima",
+   "Piura",
+   "Trujillo"
+  ],
+  "mi": [
+   "Arequipa",
+   "Chiclayo",
+   "Karao",
+   "Rima",
+   "Trujillo"
+  ],
+  "mk": [
+   "Арекипа",
+   "Ика",
+   "Икитос",
+   "Кахамарка",
+   "Каљао",
+   "Куско",
+   "Лима",
+   "Пиура",
+   "Пукалпа",
+   "Пуно",
+   "Суљана",
+   "Такна",
+   "Талара",
+   "Трухиљо",
+   "Уанкајо",
+   "Уануко",
+   "Уарас",
+   "Хулијака",
+   "Чиклајо",
+   "Чимботе"
+  ],
+  "ml": [
+   "ലിമ"
+  ],
+  "mn": [
+   "Арекипа",
+   "Кальяо",
+   "Лима",
+   "Трухильо",
+   "Чиклайо"
+  ],
+  "mr": [
+   "अयाकुचो",
+   "अरेकिपा",
+   "आयसा",
+   "इक्यूटोस",
+   "कजामार्का",
+   "कुस्को",
+   "कॅलाओ",
+   "चंबोटे",
+   "चिक्लायो",
+   "जुलिअका",
+   "टासना",
+   "ट्रुजिल्लो",
+   "तारापोतो",
+   "पिउरा",
+   "पिस्को",
+   "पुणो",
+   "पुसाल्लपा",
+   "लिमा",
+   "सुल्लना",
+   "हुआंकेयो",
+   "हुआनुको",
+   "हुआराज"
+  ],
+  "ms": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huancayo",
+   "Huanuco",
+   "Huaraz",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo"
+  ],
+  "mt": [
+   "Arequipa",
+   "Ayacucho",
+   "Callao",
+   "Cusco",
+   "Lima",
+   "Pisco",
+   "Trujillo"
+  ],
+  "my": [
+   "ကူဇကိုမြို့",
+   "လီမာမြို့"
+  ],
+  "nb": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huancayo",
+   "Huanuco",
+   "Huaral",
+   "Huaraz",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "nl": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "pa": [
+   "ਲੀਮਾ"
+  ],
+  "pl": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "ps": [
+   "کوسکو"
+  ],
+  "pt": [
+   "Aiacucho",
+   "Arequipa",
+   "Cajamarca",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "El Callao",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piúra",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "qu": [
+   "Ariqipa",
+   "Castilla",
+   "Chiklayu",
+   "Chimputi",
+   "Hullaqa",
+   "Ika",
+   "Ikitus",
+   "Kallaw",
+   "Kashamarka",
+   "Limaq",
+   "Pisqu llaqta",
+   "Piwra",
+   "Pukallpa",
+   "Punu",
+   "Qusqu",
+   "Sullana",
+   "Talara",
+   "Taqna",
+   "Taraputu",
+   "Truhillu",
+   "Tumpis",
+   "Wachu llaqta",
+   "Wamanqa",
+   "Wankayuq",
+   "Wanuku",
+   "Waral",
+   "Waras"
+  ],
+  "ro": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "ru": [
+   "Арекипа",
+   "Аякучо",
+   "Ика",
+   "Икитос",
+   "Кальяо",
+   "Кахамарка",
+   "Куско",
+   "Лима",
+   "Писко",
+   "Пукальпа",
+   "Пуно",
+   "Пьюра",
+   "Сульяна",
+   "Такна",
+   "Талара",
+   "Тарапото",
+   "Трухильо",
+   "Тумбес",
+   "Уанкайо",
+   "Уануко",
+   "Уараль",
+   "Уарас",
+   "Уачо",
+   "Хульяка",
+   "Чиклайо",
+   "Чимботе"
+  ],
+  "rw": [
+   "Lima"
+  ],
+  "sd": [
+   "ليما"
+  ],
+  "si": [
+   "අයකුචෝ",
+   "අරික්විපා",
+   "ඉක්විටෝස්",
+   "ඉකා",
+   "කජමර්සා",
+   "කල්ලාඕ",
+   "කුස්කෝ",
+   "චික්ලයෝ",
+   "චිම්බොටේ",
+   "ජුලියාකා",
+   "ටරපොටෝ",
+   "ට්රුජිල්ලෝ",
+   "ටැක්නා",
+   "පියුරා",
+   "පිස්කෝ",
+   "පුකල්පා",
+   "පූනෝ",
+   "ලිමා",
+   "සුල්ලානා",
+   "හුආන් කයෝ",
+   "හුආනුකෝ",
+   "හුරාස්",
+   "හුවාචෝ, පේරු",
+   "හුවාරල්, පේරු"
+  ],
+  "sk": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "sl": [
+   "Arequipa",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Tacna",
+   "Talara",
+   "Trujillo",
+   "Tumbes",
+   "Vitarte"
+  ],
+  "sn": [
+   "Lima"
+  ],
+  "sq": [
+   "Cusco",
+   "Lima",
+   "Puno"
+  ],
+  "sr": [
+   "Арекипа",
+   "Каљао",
+   "Куско",
+   "Лима",
+   "Пијура",
+   "Такна",
+   "Трухиљо",
+   "Чиклајо"
+  ],
+  "st": [
+   "Lima"
+  ],
+  "sv": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cusco",
+   "Huacho",
+   "Huancayo",
+   "Huaral",
+   "Huaraz",
+   "Huánuco",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Talara",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "sw": [
+   "Lima",
+   "Mahali pa Urithi wa Dunia wa Cusco"
+  ],
+  "ta": [
+   "அரேக்கிப்பா",
+   "ஆயாகுசோ",
+   "இக்கா",
+   "ஐகியூடோஸ்",
+   "கள்ளோ",
+   "குசுக்கோ",
+   "கேஜாமார்கா",
+   "சிக்லயோ",
+   "சிம்போட்டே",
+   "சுள்ளானா",
+   "ஜூலியாக்கா",
+   "டாக்னா",
+   "தாராபோட்டோ",
+   "துருகியோ",
+   "பியூரா",
+   "பிஸ்கோ",
+   "புக்கால்பா",
+   "புனோ",
+   "லிமா",
+   "ஹுவாங்உகோ",
+   "ஹுவான்காயோ",
+   "ஹுவாராஸ்"
+  ],
+  "te": [
+   "అయాకుచో",
+   "అరెక్వీప",
+   "ఇకా",
+   "ఇక్విటోస్",
+   "కజమార్క",
+   "కాలావో",
+   "కుస్కో",
+   "చింబోట్",
+   "చిక్లయో",
+   "జులియాకా",
+   "టాక్న",
+   "ట్రుజిల్లో",
+   "తరపోటో",
+   "పియూర",
+   "పిస్కో",
+   "పుకాల్ప",
+   "పునో",
+   "లీమా",
+   "సుల్లానా",
+   "హుయరాజ్",
+   "హుయాంకాయో",
+   "హ్యూఅనుకో"
+  ],
+  "tg": [
+   "Арекипа",
+   "Аякучо",
+   "Икитос",
+   "Куско",
+   "Лима",
+   "Пиура",
+   "Трухило",
+   "Уанкайо",
+   "Чиклайо"
+  ],
+  "th": [
+   "กาฆามาร์กา",
+   "กายาโอ",
+   "กุสโก",
+   "จูเลียก้า",
+   "ชิกลาโย",
+   "ชิมโบเต",
+   "ซัลลานา",
+   "ตรูฆิโย",
+   "ตักนา",
+   "ตาราโปโต",
+   "ตุมเบส",
+   "ปิวรา",
+   "ปิสโก",
+   "ปูกัลปา",
+   "ปูโน",
+   "ลิมา",
+   "วังกาโย",
+   "วานูโก",
+   "วารัซ",
+   "วาโช",
+   "อายากูโช",
+   "อาเรกิปา",
+   "อิกา",
+   "อิกิโตส"
+  ],
+  "tk": [
+   "Lima"
+  ],
+  "tl": [
+   "Cusco",
+   "Lungsod ng Lima"
+  ],
+  "to": [
+   "Lima"
+  ],
+  "tr": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chichlayo",
+   "Chimbote",
+   "Cusco",
+   "Huancayo",
+   "Huanuco",
+   "Huaral",
+   "Huaraz",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo",
+   "Tumbes"
+  ],
+  "tt": [
+   "Арекипа",
+   "Аякучо",
+   "Ванкайо",
+   "Вануко",
+   "Варас",
+   "Вачо",
+   "Ика",
+   "Икитос",
+   "Кахамарка",
+   "Куско",
+   "Лима",
+   "Пукальпа",
+   "Пуно",
+   "Пьюра",
+   "Сульяна",
+   "Такна",
+   "Талара",
+   "Тарапото",
+   "Трухильо",
+   "Тумбес",
+   "Хуарал",
+   "Хульяка",
+   "Чиклайо",
+   "Чимботе"
+  ],
+  "ug": [
+   "لىما"
+  ],
+  "uk": [
+   "Іка",
+   "Ікітос",
+   "Арекіпа",
+   "Аякучо",
+   "Кальяо",
+   "Кахамарка",
+   "Куско",
+   "Ліма",
+   "П'юра",
+   "Пукальпа",
+   "Пуно",
+   "Піско",
+   "Сульяна",
+   "Такна",
+   "Талара",
+   "Тарапото",
+   "Трухільйо",
+   "Тумбес",
+   "Уанкайо",
+   "Уануко",
+   "Уараль",
+   "Уарас",
+   "Уачо",
+   "Хульяка",
+   "Чиклайо",
+   "Чімботе"
+  ],
+  "ur": [
+   "اریکیپا",
+   "اکا",
+   "اکیتوس",
+   "ایاکوچو",
+   "تاراپوتو",
+   "تالارا",
+   "تاکنا",
+   "تروخیو",
+   "تومبیس",
+   "جولیاکا",
+   "سولانا",
+   "لیما",
+   "واراس",
+   "وانوکو",
+   "وانکایو",
+   "واچو",
+   "پونو",
+   "پوکاایپا",
+   "پیسکو",
+   "پیورا",
+   "چمبوٹے",
+   "چیکلایو",
+   "کاخامارکا",
+   "کایاو",
+   "کوزکو",
+   "ہوارال"
+  ],
+  "uz": [
+   "Arekipa",
+   "Ikitos",
+   "Kalyao",
+   "Kusko",
+   "Lima",
+   "Truxilo"
+  ],
+  "vi": [
+   "Arequipa",
+   "Ayacucho",
+   "Cajamarca",
+   "Callao",
+   "Chiclayo",
+   "Chimbote",
+   "Cuzco",
+   "Huancayo",
+   "Huanuco",
+   "Huaraz",
+   "Ica",
+   "Iquitos",
+   "Juliaca",
+   "Lima",
+   "Pisco",
+   "Piura",
+   "Pucallpa",
+   "Puno",
+   "Sullana",
+   "Tacna",
+   "Tarapoto",
+   "Trujillo"
+  ],
+  "yo": [
+   "Lima"
+  ],
+  "zh": [
+   "万卡约",
+   "伊卡",
+   "伊基托斯",
+   "利馬",
+   "利马",
+   "卡亚俄",
+   "卡亞俄",
+   "卡哈馬卡",
+   "卡哈马卡",
+   "塔克納",
+   "塔克纳",
+   "塔拉拉",
+   "塔拉波托",
+   "奇克拉約",
+   "奇克拉约",
+   "库斯科",
+   "庫斯科",
+   "普兰尔帕",
+   "普蘭爾帕",
+   "普諾",
+   "普诺",
+   "特魯希略",
+   "特鲁希略",
+   "瓦乔",
+   "瓦努科",
+   "瓦喬",
+   "瓦拉尔",
+   "瓦拉斯",
+   "瓦拉爾",
+   "皮乌拉",
+   "皮斯科",
+   "皮烏拉",
+   "胡利亚卡",
+   "胡利亞卡",
+   "苏亚纳",
+   "萬卡約",
+   "蘇亞納",
+   "通貝斯",
+   "通贝斯",
+   "钦博特",
+   "阿亚库乔",
+   "阿亞庫喬",
+   "阿雷基帕"
+  ],
+  "zu": [
+   "i-Lima"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "بنك بيرو الاحتياطي المركزي",
+   "مجلس شيوخ بيرو"
+  ],
+  "ay": [
+   "Congreso de la República del Perú markana"
+  ],
+  "be": [
+   "Кангрэс Рэспублікі Перу"
+  ],
+  "ca": [
+   "Banc Central de Reserva del Perú",
+   "Congrés de la República del Perú",
+   "Govern del Perú"
+  ],
+  "cs": [
+   "Centrální rezervní banka Peru"
+  ],
+  "cy": [
+   "Cyngres Gweriniaeth Periw",
+   "Llywodraeth Periw"
+  ],
+  "de": [
+   "Banco Central de Reserva del Peru",
+   "Kongress der Republik Peru"
+  ],
+  "el": [
+   "Κεντρική Αποθεματική Τράπεζα του Περού"
+  ],
+  "en": [
+   "Central Reserve Bank of Peru",
+   "Congress of the Republic of Peru",
+   "Constitutional Court of Peru",
+   "Government of Peru"
+  ],
+  "eo": [
+   "Centra Rezerva Banko de Peruo",
+   "Kongreso de la Respubliko Peruo",
+   "Tribunalo Konstitucia de Peruo"
+  ],
+  "es": [
+   "Administración pública en el Perú",
+   "Banco Central de Reserva del Perú",
+   "Congreso de la República del Perú",
+   "Tribunal Constitucional del Perú"
+  ],
+  "et": [
+   "Peruu Vabariigi Kongress"
+  ],
+  "eu": [
+   "Peruko Errepublikako Kongresua",
+   "Peruko Konstituzio Auzitegia"
+  ],
+  "fa": [
+   "دولت پرو"
+  ],
+  "fi": [
+   "Perun kongressi",
+   "Perun perustuslakituomioistuin"
+  ],
+  "fr": [
+   "Congrès de la république du Pérou",
+   "Tribunal constitutionnel du Pérou",
+   "administration publique du Pérou",
+   "banque centrale de réserve du Pérou"
+  ],
+  "ga": [
+   "Banc Ceannais Cúlchiste Pheiriú",
+   "Comhdháil Phoblacht Pheiriú",
+   "Cúirt Bhunreachtúil Pheiriú",
+   "Rialtas Pheiriú"
+  ],
+  "gl": [
+   "Banco Central de Reserva do Perú",
+   "Congreso da República do Perú",
+   "Goberno do Perú"
+  ],
+  "he": [
+   "בנק המילואים המרכזי של פרו",
+   "הקונגרס של פרו"
+  ],
+  "hy": [
+   "Պերուի կենտրոնական պահուստային բանկ"
+  ],
+  "id": [
+   "Kongres Republik Peru"
+  ],
+  "it": [
+   "Banca Centrale di Riserva del Perù",
+   "Congresso della Repubblica (Perù)",
+   "Corte costituzionale del Perù",
+   "Governo del Perù"
+  ],
+  "ja": [
+   "ペルー中央準備銀行",
+   "ペルー共和国議会",
+   "ペルー政府"
+  ],
+  "ka": [
+   "პერუს კონგრესი",
+   "პერუს მთავრობა"
+  ],
+  "ko": [
+   "페루 공화국 의회"
+  ],
+  "mk": [
+   "Конгрес на Република Перу"
+  ],
+  "nb": [
+   "Banco Central de Reserva del Perú"
+  ],
+  "nl": [
+   "Congres van de Republiek Peru"
+  ],
+  "pl": [
+   "Kongres Republiki Peru",
+   "Rząd Peru"
+  ],
+  "pt": [
+   "Banco Central de Reserva do Peru",
+   "Congresso da República do Peru"
+  ],
+  "qu": [
+   "Piruwpa Kunrisun"
+  ],
+  "ro": [
+   "Banca Centrală de Rezervă a Peru"
+  ],
+  "ru": [
+   "Конгресс Республики Перу",
+   "Центральный резервный банк Перу",
+   "правительство Перу"
+  ],
+  "si": [
+   "පෙරූ ජනරජයෙහි කොංග්‍රස් මණ්ඩලය"
+  ],
+  "sk": [
+   "Centrálna rezervná banka Peru"
+  ],
+  "sl": [
+   "Centralna rezervna banka Peruja",
+   "Kongres Republike Peru",
+   "Ustavno sodišče Peruja",
+   "Vlada Peruja"
+  ],
+  "sr": [
+   "Централна банка резерви Перуа"
+  ],
+  "sv": [
+   "Perus centralbank",
+   "Perus kongress"
+  ],
+  "tg": [
+   "Конгресси Ҷумҳурии Перу"
+  ],
+  "tr": [
+   "Peru Cumhuriyeti Kongresi"
+  ],
+  "tt": [
+   "Перу конституция мәхкәмәсе",
+   "Перу республикасы конгрессы",
+   "Перу хөкүмәте",
+   "Перу үзәк резерв банкы"
+  ],
+  "uk": [
+   "Конгрес Республіки Перу"
+  ],
+  "ur": [
+   "جمہوریہ پیرو کی کانگریس"
+  ],
+  "uz": [
+   "Peru Markaziy zaxira banki"
+  ],
+  "vi": [
+   "Quốc hội Cộng hòa Peru"
+  ],
+  "zh": [
+   "共和国国会",
+   "共和國國會",
+   "祕魯中央儲備銀行",
+   "祕魯政府",
+   "秘魯宪法法院",
+   "秘魯政府",
+   "秘鲁中央储备银行",
+   "秘鲁宪法法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Keiko Fujimori"
+  ],
+  "ar": [
+   "كيكو فوجيموري"
+  ],
+  "ay": [
+   "Keiko Fujimori"
+  ],
+  "be": [
+   "Кейка Фухіморы"
+  ],
+  "bg": [
+   "Кейко Фухимори"
+  ],
+  "bn": [
+   "কেইকো ফুজিমোরি"
+  ],
+  "ca": [
+   "Keiko Fujimori"
+  ],
+  "ckb": [
+   "کەیکۆ فووجیمۆری"
+  ],
+  "cs": [
+   "Keiko Fujimoriová"
+  ],
+  "da": [
+   "Keiko Fujimori"
+  ],
+  "de": [
+   "Keiko Fujimori"
+  ],
+  "el": [
+   "Κέικο Φουχιμόρι"
+  ],
+  "en": [
+   "Keiko Fujimori"
+  ],
+  "eo": [
+   "Keiko Fujimori"
+  ],
+  "es": [
+   "Keiko Fujimori"
+  ],
+  "et": [
+   "Keiko Fujimori"
+  ],
+  "eu": [
+   "Keiko Fujimori"
+  ],
+  "fa": [
+   "کیکو فوجیموری"
+  ],
+  "fi": [
+   "Keiko Fujimori"
+  ],
+  "fr": [
+   "Keiko Fujimori"
+  ],
+  "ga": [
+   "Keiko Fujimori"
+  ],
+  "gl": [
+   "Keiko Fujimori"
+  ],
+  "ha": [
+   "Keiko Fujimori"
+  ],
+  "he": [
+   "קייקו פוחימורי"
+  ],
+  "hu": [
+   "Keiko Fujimori"
+  ],
+  "hy": [
+   "Կեյկո Ֆուխիմորի"
+  ],
+  "id": [
+   "Keiko Fujimori"
+  ],
+  "it": [
+   "Keiko Fujimori"
+  ],
+  "ja": [
+   "ケイコ・フジモリ"
+  ],
+  "ka": [
+   "კეიკო ფუხიმორი"
+  ],
+  "ko": [
+   "게이코 후지모리"
+  ],
+  "lb": [
+   "Keiko Fujimori"
+  ],
+  "mi": [
+   "Keiko Fujimori"
+  ],
+  "mk": [
+   "Кеико Фуџимори"
+  ],
+  "mn": [
+   "Кэйко Фүжимори"
+  ],
+  "ms": [
+   "Keiko Fujimori"
+  ],
+  "nb": [
+   "Keiko Fujimori"
+  ],
+  "nl": [
+   "Keiko Fujimori"
+  ],
+  "pl": [
+   "Keiko Fujimori"
+  ],
+  "pt": [
+   "Keiko Fujimori"
+  ],
+  "qu": [
+   "Kiku Huhimuri"
+  ],
+  "ro": [
+   "Keiko Fujimori"
+  ],
+  "ru": [
+   "Кейко Фухимори"
+  ],
+  "sk": [
+   "Keiko Fujimoriová"
+  ],
+  "sl": [
+   "Keiko Fujimori"
+  ],
+  "sq": [
+   "Keiko Fujimori"
+  ],
+  "sr": [
+   "Кеико Фуџимори"
+  ],
+  "sv": [
+   "Keiko Fujimori"
+  ],
+  "th": [
+   "เกย์โก ฟูฆิโมริ"
+  ],
+  "tr": [
+   "Keiko Fujimori"
+  ],
+  "uk": [
+   "Кейко Фухіморі"
+  ],
+  "vi": [
+   "Keiko Fujimori"
+  ],
+  "yo": [
+   "Keiko Fujimori"
+  ],
+  "zh": [
+   "藤森惠子"
+  ]
+ }
+}

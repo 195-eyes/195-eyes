@@ -1,0 +1,2032 @@
+{
+ "code": "GN",
+ "fiche": "Q1006",
+ "nom": {
+  "af": [
+   "Guinee"
+  ],
+  "am": [
+   "ጊኔ"
+  ],
+  "ar": [
+   "غينيا"
+  ],
+  "az": [
+   "Qvineya"
+  ],
+  "be": [
+   "Гвінея"
+  ],
+  "bg": [
+   "Гвинея"
+  ],
+  "bn": [
+   "গিনি"
+  ],
+  "bo": [
+   "གི་ནེ།"
+  ],
+  "bs": [
+   "Gvineja"
+  ],
+  "ca": [
+   "Guinea"
+  ],
+  "ckb": [
+   "گینێ"
+  ],
+  "cs": [
+   "Guinea"
+  ],
+  "cy": [
+   "Gini"
+  ],
+  "da": [
+   "Guinea"
+  ],
+  "de": [
+   "Guinea"
+  ],
+  "dv": [
+   "ގީނިއާ"
+  ],
+  "dz": [
+   "གྷི་ནི།"
+  ],
+  "el": [
+   "Γουινέα"
+  ],
+  "en": [
+   "Guinea"
+  ],
+  "eo": [
+   "Gvineo"
+  ],
+  "es": [
+   "Guinea"
+  ],
+  "et": [
+   "Guinea"
+  ],
+  "eu": [
+   "Ginea"
+  ],
+  "fa": [
+   "گینه"
+  ],
+  "fi": [
+   "Guinea"
+  ],
+  "fo": [
+   "Guinea"
+  ],
+  "fr": [
+   "Guinée"
+  ],
+  "ga": [
+   "an Ghuine"
+  ],
+  "gl": [
+   "Guinea"
+  ],
+  "gn": [
+   "Gynéa"
+  ],
+  "gu": [
+   "ગિની"
+  ],
+  "ha": [
+   "Gine"
+  ],
+  "he": [
+   "גינאה"
+  ],
+  "hi": [
+   "गिनी"
+  ],
+  "hr": [
+   "Gvineja"
+  ],
+  "ht": [
+   "Gine"
+  ],
+  "hu": [
+   "Guinea"
+  ],
+  "hy": [
+   "Գվինեա"
+  ],
+  "id": [
+   "Guinea"
+  ],
+  "ig": [
+   "Guinea"
+  ],
+  "is": [
+   "Gínea"
+  ],
+  "it": [
+   "Guinea"
+  ],
+  "ja": [
+   "ギニア"
+  ],
+  "ka": [
+   "გვინეა"
+  ],
+  "kk": [
+   "Гвинея"
+  ],
+  "kn": [
+   "ಗಿನಿ"
+  ],
+  "ko": [
+   "기니"
+  ],
+  "ku": [
+   "Gîne"
+  ],
+  "ky": [
+   "Гвинея"
+  ],
+  "lb": [
+   "Guinea"
+  ],
+  "lt": [
+   "Gvinėja"
+  ],
+  "lv": [
+   "Gvineja"
+  ],
+  "mg": [
+   "Ginea"
+  ],
+  "mi": [
+   "Kini"
+  ],
+  "mk": [
+   "Гвинеја"
+  ],
+  "ml": [
+   "ഗിനി"
+  ],
+  "mn": [
+   "Гвиней"
+  ],
+  "mr": [
+   "गिनी"
+  ],
+  "ms": [
+   "Guinea"
+  ],
+  "mt": [
+   "Guinea"
+  ],
+  "my": [
+   "ဂီနီနိုင်ငံ"
+  ],
+  "nb": [
+   "Guinea"
+  ],
+  "ne": [
+   "गिनी"
+  ],
+  "nl": [
+   "Guinee"
+  ],
+  "om": [
+   "Giinii"
+  ],
+  "pa": [
+   "ਗਿਨੀ"
+  ],
+  "pl": [
+   "Gwinea"
+  ],
+  "ps": [
+   "ګينه"
+  ],
+  "pt": [
+   "Guiné"
+  ],
+  "qu": [
+   "Khiniya"
+  ],
+  "ro": [
+   "Guineea"
+  ],
+  "ru": [
+   "Гвинея"
+  ],
+  "rw": [
+   "Gineya"
+  ],
+  "sd": [
+   "گني"
+  ],
+  "si": [
+   "ගිනියාව"
+  ],
+  "sk": [
+   "Guinea"
+  ],
+  "sl": [
+   "Gvineja"
+  ],
+  "sm": [
+   "Kini"
+  ],
+  "sn": [
+   "Guinea"
+  ],
+  "so": [
+   "Guinea"
+  ],
+  "sq": [
+   "Guinea"
+  ],
+  "sr": [
+   "Гвинеја"
+  ],
+  "st": [
+   "Guinea"
+  ],
+  "sv": [
+   "Guinea"
+  ],
+  "sw": [
+   "Guinea"
+  ],
+  "ta": [
+   "கினி"
+  ],
+  "te": [
+   "గినీ"
+  ],
+  "tg": [
+   "Гвинея"
+  ],
+  "th": [
+   "ประเทศกินี"
+  ],
+  "tk": [
+   "Gwineýa"
+  ],
+  "tl": [
+   "Guinea"
+  ],
+  "tn": [
+   "Guinea"
+  ],
+  "tr": [
+   "Gine"
+  ],
+  "tt": [
+   "Гвинея"
+  ],
+  "ug": [
+   "ۋىنېيە"
+  ],
+  "uk": [
+   "Гвінея"
+  ],
+  "ur": [
+   "جمہوریہ گنی"
+  ],
+  "uz": [
+   "Gvineya"
+  ],
+  "vi": [
+   "Guinée"
+  ],
+  "yo": [
+   "Guinea"
+  ],
+  "zh": [
+   "几内亚",
+   "幾內亞"
+  ],
+  "zu": [
+   "IGini"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "جمهورية غينيا"
+  ],
+  "ca": [
+   "Guinea Conakry",
+   "Guinea-Conakry",
+   "República de Guinea"
+  ],
+  "ckb": [
+   "گینیا"
+  ],
+  "el": [
+   "Δημοκρατία της Γουινέας"
+  ],
+  "en": [
+   "GUI",
+   "Guinea-Conakry",
+   "Republic of Guinea",
+   "gn"
+  ],
+  "eo": [
+   "Gvineo-Konakrio",
+   "Respubliko Gvineo"
+  ],
+  "es": [
+   "Guinea Francesa",
+   "Guinea-Conakri",
+   "República de Guinea"
+  ],
+  "et": [
+   "Guinea Vabariik"
+  ],
+  "fi": [
+   "Guinean tasavalta"
+  ],
+  "fr": [
+   "Guinée-Conakry",
+   "République de Guinée"
+  ],
+  "ga": [
+   "Guine",
+   "Poblacht na Guine"
+  ],
+  "hu": [
+   "Guineai Köztársaság"
+  ],
+  "it": [
+   "Guinea Conakry",
+   "Repubblica di Guinea"
+  ],
+  "ja": [
+   "ギニア・コナクリ",
+   "ギニア共和国",
+   "ギニー",
+   "ギネ",
+   "幾内亜",
+   "銀名"
+  ],
+  "lv": [
+   "Gvineja-Konakri",
+   "Gvinejas Republika",
+   "🇬🇳"
+  ],
+  "ml": [
+   "ഫ്രഞ്ച് ഗിനി",
+   "റിപ്പബ്ലിക്ക് ഓഫ് ഗിനി"
+  ],
+  "mt": [
+   "Ginea",
+   "Gwinea",
+   "Repubblika tal-Guinea"
+  ],
+  "nb": [
+   "Republikken Guinea"
+  ],
+  "nl": [
+   "Republiek Guinee"
+  ],
+  "pt": [
+   "GUI",
+   "Guiné-Conacri",
+   "Republique de Guinee",
+   "República da Guiné",
+   "République de Guinée",
+   "gn",
+   "🇬🇳"
+  ],
+  "ru": [
+   "Гвинейская Республика",
+   "Гвинея-Конакри",
+   "Республика Гвинея"
+  ],
+  "sd": [
+   "جمھوريہ گني",
+   "گني جي ريپبلڪ",
+   "گني-ڪوناڪري"
+  ],
+  "si": [
+   "ගිනියා ජනරජය"
+  ],
+  "sk": [
+   "Guinejská republika"
+  ],
+  "sv": [
+   "Republiken Guinea"
+  ],
+  "tk": [
+   "Gwineýa respublikasy"
+  ],
+  "uk": [
+   "Республіка Гвінея"
+  ],
+  "vi": [
+   "Cộng hoà Guinée",
+   "Cộng hòa Guinée",
+   "Guinea"
+  ],
+  "yo": [
+   "GUI",
+   "Guinea-Conakry",
+   "Republic of Guinea",
+   "gn"
+  ],
+  "zh": [
+   "几内亚共和国",
+   "幾內亞",
+   "幾內亞共和國",
+   "畿內亞"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "غيني",
+   "غينية",
+   "غينيون"
+  ],
+  "bn": [
+   "গিনিয়"
+  ],
+  "da": [
+   "guineaner"
+  ],
+  "en": [
+   "Guinean"
+  ],
+  "eo": [
+   "Gvineano"
+  ],
+  "fr": [
+   "Guinéen",
+   "Guinéenne",
+   "guinéen",
+   "guinéenne"
+  ],
+  "ga": [
+   "Guineach"
+  ],
+  "he": [
+   "גינאי",
+   "גינאית"
+  ],
+  "hu": [
+   "guineai"
+  ],
+  "it": [
+   "guineana",
+   "guineane",
+   "guineani",
+   "guineano"
+  ],
+  "pt": [
+   "guineano",
+   "guineense"
+  ],
+  "ro": [
+   "guineean",
+   "guineeană",
+   "guineeni"
+  ],
+  "ru": [
+   "гвинейцы"
+  ],
+  "zh": [
+   "几内亚人",
+   "幾內亞人"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Conakry"
+  ],
+  "am": [
+   "ኮናክሪ"
+  ],
+  "ar": [
+   "كوناكري"
+  ],
+  "az": [
+   "Konakri"
+  ],
+  "be": [
+   "Конакры"
+  ],
+  "bg": [
+   "Конакри"
+  ],
+  "bn": [
+   "কোনাক্রি"
+  ],
+  "bo": [
+   "ཀོ་ནཀ་རི།"
+  ],
+  "bs": [
+   "Conakry"
+  ],
+  "ca": [
+   "Conakry"
+  ],
+  "ckb": [
+   "کۆناکری"
+  ],
+  "cs": [
+   "Konakry"
+  ],
+  "cy": [
+   "Conakry"
+  ],
+  "da": [
+   "Conakry"
+  ],
+  "de": [
+   "Conakry"
+  ],
+  "el": [
+   "Κονακρί"
+  ],
+  "en": [
+   "Conakry"
+  ],
+  "eo": [
+   "Konakrio"
+  ],
+  "es": [
+   "Conakri"
+  ],
+  "et": [
+   "Conakry"
+  ],
+  "eu": [
+   "Konakry"
+  ],
+  "fa": [
+   "کوناکری"
+  ],
+  "fi": [
+   "Conakry"
+  ],
+  "fr": [
+   "Conakry"
+  ],
+  "ga": [
+   "Conacraí"
+  ],
+  "gl": [
+   "Conakry"
+  ],
+  "gn": [
+   "Konakri"
+  ],
+  "gu": [
+   "કોનાક્રી"
+  ],
+  "ha": [
+   "Conakry"
+  ],
+  "he": [
+   "קונאקרי"
+  ],
+  "hi": [
+   "कोनाक्री"
+  ],
+  "hr": [
+   "Conakry"
+  ],
+  "ht": [
+   "Konakri"
+  ],
+  "hu": [
+   "Conakry"
+  ],
+  "hy": [
+   "Կոնակրի"
+  ],
+  "id": [
+   "Conakry"
+  ],
+  "is": [
+   "Kónakrí"
+  ],
+  "it": [
+   "Conakry"
+  ],
+  "ja": [
+   "コナクリ"
+  ],
+  "ka": [
+   "კონაკრი"
+  ],
+  "kk": [
+   "Конакри"
+  ],
+  "kn": [
+   "ಕೊನಾಕ್ರಿ"
+  ],
+  "ko": [
+   "코나크리"
+  ],
+  "ku": [
+   "Konakrî"
+  ],
+  "ky": [
+   "Конакри"
+  ],
+  "lb": [
+   "Conakry"
+  ],
+  "lt": [
+   "Konakris"
+  ],
+  "lv": [
+   "Konakri"
+  ],
+  "mg": [
+   "Conakry"
+  ],
+  "mk": [
+   "Конакри"
+  ],
+  "ml": [
+   "കൊണാക്രി"
+  ],
+  "mn": [
+   "Конакри"
+  ],
+  "mr": [
+   "कोनाक्री"
+  ],
+  "ms": [
+   "Conakry"
+  ],
+  "nb": [
+   "Conakry"
+  ],
+  "nl": [
+   "Conakry"
+  ],
+  "pa": [
+   "ਕੋਨਾਕਰੀ"
+  ],
+  "pl": [
+   "Konakry"
+  ],
+  "ps": [
+   "کوناکری"
+  ],
+  "pt": [
+   "Conacri"
+  ],
+  "ro": [
+   "Conakry"
+  ],
+  "ru": [
+   "Конакри"
+  ],
+  "rw": [
+   "Conakry"
+  ],
+  "sd": [
+   "ڪوناڪري"
+  ],
+  "si": [
+   "කොනක්‍රි"
+  ],
+  "sk": [
+   "Konakry"
+  ],
+  "sl": [
+   "Conakry"
+  ],
+  "sn": [
+   "Conakry"
+  ],
+  "so": [
+   "Konakri"
+  ],
+  "sq": [
+   "Konakri"
+  ],
+  "sr": [
+   "Конакри"
+  ],
+  "sv": [
+   "Conakry"
+  ],
+  "sw": [
+   "Conakry"
+  ],
+  "ta": [
+   "கொனாக்ரி"
+  ],
+  "te": [
+   "కోనాక్రీ"
+  ],
+  "tg": [
+   "Конакрӣ"
+  ],
+  "th": [
+   "โคนาครี"
+  ],
+  "tk": [
+   "Konakri"
+  ],
+  "tl": [
+   "Conakry"
+  ],
+  "tr": [
+   "Konakri"
+  ],
+  "uk": [
+   "Конакрі"
+  ],
+  "ur": [
+   "کوناکری"
+  ],
+  "uz": [
+   "Konakri"
+  ],
+  "vi": [
+   "Conakry"
+  ],
+  "yo": [
+   "Conakry"
+  ],
+  "zh": [
+   "柯那克里",
+   "科納克里",
+   "科纳克里"
+  ],
+  "zu": [
+   "i-Conakry"
+  ]
+ },
+ "region": {
+  "af": [
+   "Conakry"
+  ],
+  "am": [
+   "ኮናክሪ"
+  ],
+  "ar": [
+   "إقليم بوكيه",
+   "إقليم كنكان",
+   "إقليم كينديا",
+   "إقليم لابي",
+   "إقليم مامو",
+   "إقليم نزيريكوري",
+   "إقليم_فرانه",
+   "كوناكري"
+  ],
+  "az": [
+   "Kankan bölgəsi",
+   "Konakri"
+  ],
+  "be": [
+   "Конакры",
+   "Рэгіён Баке",
+   "Рэгіён Канкан",
+   "Рэгіён Кіндыя",
+   "Рэгіён Лабэ",
+   "Рэгіён Маму",
+   "Рэгіён Нзерэкарэ",
+   "Рэгіён Фарана"
+  ],
+  "bg": [
+   "Боке",
+   "Канкан",
+   "Киндия",
+   "Конакри",
+   "Лабе",
+   "Маму",
+   "Нзерекоре",
+   "Фарана"
+  ],
+  "bn": [
+   "এনজেরেকুরে অঞ্চল",
+   "কানকান অঞ্চল",
+   "কিন্ডিয়া অঞ্চল",
+   "কোনাক্রি",
+   "বুকে অঞ্চল",
+   "মামু অঞ্চল"
+  ],
+  "bo": [
+   "ཀོ་ནཀ་རི།"
+  ],
+  "bs": [
+   "Conakry"
+  ],
+  "ca": [
+   "Conakry",
+   "Faranah",
+   "Labé",
+   "Mamou",
+   "Nzérékoré",
+   "Regió de Boké",
+   "Regió de Kankan",
+   "Regió de Kindia"
+  ],
+  "ckb": [
+   "کۆناکری"
+  ],
+  "cs": [
+   "Konakry"
+  ],
+  "cy": [
+   "Conakry"
+  ],
+  "da": [
+   "Boké Region",
+   "Conakry",
+   "Kankan Region",
+   "Kindia Region",
+   "Mamou Region",
+   "Nzerekore Region",
+   "Region Faranah",
+   "Region Labé"
+  ],
+  "de": [
+   "Conakry",
+   "Region Boké",
+   "Region Faranah",
+   "Region Kankan",
+   "Region Kindia",
+   "Region Labé",
+   "Region Mamou",
+   "Region Nzérékoré"
+  ],
+  "el": [
+   "Κανκάν",
+   "Κιντιά",
+   "Κονακρί",
+   "Λαμπέ",
+   "Μαμού",
+   "Μποκέ",
+   "Νζερεκορέ",
+   "Φαρανά"
+  ],
+  "en": [
+   "Boké Region",
+   "Conakry",
+   "Faranah Region",
+   "Kankan Region",
+   "Kindia Region",
+   "Labé Region",
+   "Mamou Region",
+   "Nzérékoré Region"
+  ],
+  "eo": [
+   "Boké",
+   "Konakrio"
+  ],
+  "es": [
+   "Boké",
+   "Conakri",
+   "Faranah",
+   "Kankan",
+   "Kindia",
+   "Labé",
+   "Mamou",
+   "Nzérékoré"
+  ],
+  "et": [
+   "Conakry"
+  ],
+  "eu": [
+   "Bokéko eskualdea",
+   "Faranahko eskualdea",
+   "Kankango eskualdea",
+   "Kindiako eskualdea",
+   "Konakry",
+   "Labéko eskualdea",
+   "Mamouko eskualdea",
+   "Nzérékoréko eskualdea"
+  ],
+  "fa": [
+   "ناحیه بوکه",
+   "ناحیه فرانه",
+   "ناحیه مامو",
+   "ناحیه کانکان",
+   "ناحیه کیندیا",
+   "کوناکری"
+  ],
+  "fi": [
+   "Bokén alue",
+   "Conakry",
+   "Faranahin alue",
+   "Kankanin alue",
+   "Kindian alue",
+   "Labén alue",
+   "Mamoun alue",
+   "Nzérékoré"
+  ],
+  "fr": [
+   "Boké",
+   "Conakry",
+   "Faranah",
+   "Kankan",
+   "Labé",
+   "Nzérékoré",
+   "Région de Kindia",
+   "région de Mamou"
+  ],
+  "ga": [
+   "Conacraí"
+  ],
+  "gl": [
+   "Conakry",
+   "Rexión de Boké",
+   "Rexión de Faranah",
+   "Rexión de Kankan",
+   "Rexión de Kindia",
+   "Rexión de Labé",
+   "Rexión de Mamou",
+   "Rexión de Nzérékoré"
+  ],
+  "gn": [
+   "Konakri"
+  ],
+  "gu": [
+   "કાંકન પ્રદેશ",
+   "કિંડિયા પ્રદેશ",
+   "કોનાક્રી",
+   "નઝેરેકોરે પ્રદેશ",
+   "બોક પ્રદેશ",
+   "મામો પ્રદેશ"
+  ],
+  "ha": [
+   "Conakry"
+  ],
+  "he": [
+   "לאבה",
+   "קאנקאן",
+   "קונאקרי",
+   "קינדייה"
+  ],
+  "hi": [
+   "कांकन प्रदेश",
+   "केंडिया क्षेत्र",
+   "कोनाक्री",
+   "ज़ेरीकोर प्रदेश",
+   "बोके क्षेत्र",
+   "मैमू प्रांत"
+  ],
+  "hr": [
+   "Conakry"
+  ],
+  "ht": [
+   "Konakri"
+  ],
+  "hu": [
+   "Conakry"
+  ],
+  "hy": [
+   "Բոկե",
+   "Լաբե",
+   "Կանկան",
+   "Կինդիա",
+   "Կոնակրի",
+   "Մամու",
+   "Նզերեկորե",
+   "Ֆարանա"
+  ],
+  "id": [
+   "Conakry",
+   "Region Faranah",
+   "Region Labé",
+   "Wilayah Boké",
+   "Wilayah Kankan",
+   "Wilayah Kindia",
+   "Wilayah Mamou",
+   "Wilayah Nzérékoré"
+  ],
+  "is": [
+   "Kónakrí"
+  ],
+  "it": [
+   "Conakry",
+   "regione di Boké",
+   "regione di Faranah",
+   "regione di Kankan",
+   "regione di Kindia",
+   "regione di Labé",
+   "regione di Mamou",
+   "regione di Nzérékoré"
+  ],
+  "ja": [
+   "カンカン州",
+   "キンディア州",
+   "コナクリ",
+   "ファラナ州",
+   "ボケ州",
+   "マムー州",
+   "ラベ州",
+   "ンゼレコレ州"
+  ],
+  "ka": [
+   "კონაკრი"
+  ],
+  "kk": [
+   "Конакри"
+  ],
+  "kn": [
+   "ಎನ್ಜೆರ್ಕೆರೆ ಪ್ರದೇಶ",
+   "ಕಂಕಾನ್ ಪ್ರದೇಶ",
+   "ಕಿಂಡಿಯಾ ಪ್ರದೇಶ",
+   "ಕೊನಾಕ್ರಿ",
+   "ಬೊಕೆ ಪ್ರದೇಶ",
+   "ಮಾಮೌ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "라베주",
+   "마무주",
+   "보케주",
+   "은제레코레주",
+   "캉칸주",
+   "코나크리",
+   "킨디아주",
+   "파라나주"
+  ],
+  "ku": [
+   "Konakrî"
+  ],
+  "ky": [
+   "Конакри"
+  ],
+  "lb": [
+   "Conakry"
+  ],
+  "lt": [
+   "Bokės regionas",
+   "Faranos regionas",
+   "Kankano regionas",
+   "Kindijos regionas",
+   "Konakris",
+   "Labės regionas",
+   "Mamu regionas",
+   "Nzerekorės regionas"
+  ],
+  "lv": [
+   "Bokes reģions",
+   "Kankanas reģions",
+   "Kindijas reģions",
+   "Konakri",
+   "Mamū reģions",
+   "Nzerekores reģions"
+  ],
+  "mg": [
+   "Conakry"
+  ],
+  "mk": [
+   "Конакри"
+  ],
+  "ml": [
+   "കൊണാക്രി"
+  ],
+  "mn": [
+   "Конакри"
+  ],
+  "mr": [
+   "काकण प्रदेश",
+   "केंडिया प्रदेश",
+   "कोनाक्री",
+   "नझेरेकोरे प्रदेश",
+   "बोके प्रदेश",
+   "मामु प्रदेश"
+  ],
+  "ms": [
+   "Boke Region",
+   "Conakry",
+   "Daerah Mamou",
+   "Kankan Region",
+   "Kindia Region",
+   "Nzerekore Region"
+  ],
+  "nb": [
+   "Boké",
+   "Conakry",
+   "Faranah",
+   "Kankan",
+   "Kindia",
+   "Labé",
+   "Mamou",
+   "Nzérékoré"
+  ],
+  "nl": [
+   "Boké",
+   "Conakry",
+   "Faranah",
+   "Kankan",
+   "Kindia",
+   "Labé",
+   "Mamou",
+   "Nzérékoré"
+  ],
+  "pa": [
+   "ਕੋਨਾਕਰੀ"
+  ],
+  "pl": [
+   "Boké",
+   "Faranah",
+   "Kankan",
+   "Kindia",
+   "Konakry",
+   "Labé",
+   "Mamou",
+   "Nzérékoré"
+  ],
+  "ps": [
+   "کوناکری"
+  ],
+  "pt": [
+   "Boké",
+   "Conacri",
+   "Faranah",
+   "Kankan",
+   "Kindia",
+   "Labé",
+   "Mamou",
+   "Nzérékoré"
+  ],
+  "ro": [
+   "Conakry",
+   "Regiunea Boké",
+   "Regiunea Faranah",
+   "Regiunea Kankan",
+   "Regiunea Kindia",
+   "Regiunea Labé",
+   "Regiunea Mamou",
+   "Regiunea Nzérékoré"
+  ],
+  "ru": [
+   "Боке",
+   "Канкан",
+   "Киндиа",
+   "Конакри",
+   "Лабе",
+   "Маму",
+   "Нзерекоре",
+   "Фарана"
+  ],
+  "rw": [
+   "Conakry",
+   "Intara ya Boké"
+  ],
+  "sd": [
+   "ڪوناڪري"
+  ],
+  "si": [
+   "එන්සේරෙකොරේ කලාපය",
+   "කන්කන් කලාපය",
+   "කින්ඩියා කලාපය",
+   "කොනක්‍රි",
+   "බොකේ කලාපය",
+   "මමෞ කලාපය"
+  ],
+  "sk": [
+   "Konakry"
+  ],
+  "sl": [
+   "Boké",
+   "Conakry",
+   "Faranah",
+   "Nzérékoré"
+  ],
+  "sn": [
+   "Conakry"
+  ],
+  "so": [
+   "Konakri"
+  ],
+  "sq": [
+   "Konakri"
+  ],
+  "sr": [
+   "Конакри"
+  ],
+  "sv": [
+   "Boke Region",
+   "Conakry",
+   "Faranah Region",
+   "Kankan Region",
+   "Kindia Region",
+   "Labé Region",
+   "Mamou Region",
+   "Nzerekore Region"
+  ],
+  "sw": [
+   "Conakry"
+  ],
+  "ta": [
+   "கங்கன் பகுதி",
+   "கிண்டினா பகுதி",
+   "கொனாக்ரி",
+   "நஸிரிகோரே பகுதி",
+   "போக்கே பகுதி",
+   "மமோஉ பகுதி"
+  ],
+  "te": [
+   "ఎన్జియర్కోర్ ప్రాంతం",
+   "కంకన్ ప్రాంతం",
+   "కిండియా ప్రాంతం",
+   "కోనాక్రీ",
+   "బోకె ప్రాంతం",
+   "మామో ప్రాంతం"
+  ],
+  "tg": [
+   "Конакрӣ"
+  ],
+  "th": [
+   "กานกาน",
+   "คินเดีย",
+   "เขตมามัว",
+   "แคว้นบอเก",
+   "แถบเอ็นเซเรโคเร",
+   "โคนาครี"
+  ],
+  "tk": [
+   "Konakri"
+  ],
+  "tl": [
+   "Conakry"
+  ],
+  "tr": [
+   "Boké Bölgesi",
+   "Kankan Bölgesi",
+   "Kindia Bölgesi",
+   "Konakri",
+   "Mamou Bölgesi",
+   "Nzérékoré Bölgesi"
+  ],
+  "uk": [
+   "Боке",
+   "Канкан",
+   "Конакрі",
+   "Кіндія",
+   "Лабе",
+   "Маму",
+   "Нзерекоре",
+   "Фарана"
+  ],
+  "ur": [
+   "بوک ریجن",
+   "فاراناہ علاقہ",
+   "لابی ریجن",
+   "مامؤ علاقہ",
+   "نزیریکورے علاقہ",
+   "کانکان علاقہ",
+   "کوناکری",
+   "کیندیا علاقہ"
+  ],
+  "uz": [
+   "Konakri"
+  ],
+  "vi": [
+   "Conakry",
+   "Khu vực Boké",
+   "Khu vực Kankan",
+   "Khu vực Kindia",
+   "Khu vực Mamou",
+   "Khu vực Nzérékoré"
+  ],
+  "yo": [
+   "Conakry"
+  ],
+  "zh": [
+   "博凯大区",
+   "博凱大區",
+   "康康大区",
+   "康康大區",
+   "恩泽雷科雷大区",
+   "恩澤雷科雷大區",
+   "拉貝大區",
+   "拉贝大区",
+   "柯那克里",
+   "法拉納大區",
+   "法拉纳大区",
+   "科納克里",
+   "科纳克里",
+   "金迪亚大区",
+   "金迪亞大區",
+   "馬木大區",
+   "马木大区"
+  ],
+  "zu": [
+   "i-Conakry"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Conakry"
+  ],
+  "am": [
+   "ኮናክሪ"
+  ],
+  "ar": [
+   "ابي",
+   "دابولا",
+   "سيغيري",
+   "غكيدو",
+   "كسمار",
+   "كوناكري"
+  ],
+  "az": [
+   "Konakri"
+  ],
+  "be": [
+   "Конакры",
+   "Лабэ",
+   "Сігіры"
+  ],
+  "bg": [
+   "Гекеду",
+   "Дабола",
+   "Камсар",
+   "Конакри",
+   "Лабе",
+   "Сигири"
+  ],
+  "bn": [
+   "কোনাক্রি",
+   "গোয়েককেদুগোয়া",
+   "লাবে"
+  ],
+  "bo": [
+   "ཀོ་ནཀ་རི།"
+  ],
+  "bs": [
+   "Conakry"
+  ],
+  "ca": [
+   "Conakry",
+   "Kamsar",
+   "Labé",
+   "Siguiri"
+  ],
+  "ckb": [
+   "کۆناکری"
+  ],
+  "cs": [
+   "Konakry",
+   "Labé"
+  ],
+  "cy": [
+   "Conakry"
+  ],
+  "da": [
+   "Conakry",
+   "Guéckédougou",
+   "Kamsar",
+   "Labé",
+   "Siguiri"
+  ],
+  "de": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri"
+  ],
+  "el": [
+   "Γκουεκεντούγκου",
+   "Κονακρί",
+   "Λαμπέ"
+  ],
+  "en": [
+   "Conakry",
+   "Dabola",
+   "Guéckédougou",
+   "Kamsar",
+   "Labé",
+   "Siguiri",
+   "Sikhourou"
+  ],
+  "eo": [
+   "Guéckédougou",
+   "Konakrio",
+   "Labé",
+   "Siguiri"
+  ],
+  "es": [
+   "Conakri",
+   "Dabola",
+   "Gueckedou",
+   "Kamsar",
+   "Labé",
+   "Siguiri",
+   "Sikhourou"
+  ],
+  "et": [
+   "Conakry"
+  ],
+  "eu": [
+   "Guéckédou",
+   "Konakry",
+   "Labé",
+   "Sigiri"
+  ],
+  "fa": [
+   "کوناکری"
+  ],
+  "fi": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri"
+  ],
+  "fr": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri",
+   "Sikhourou"
+  ],
+  "ga": [
+   "Conacraí",
+   "Guéckédougou",
+   "Labé"
+  ],
+  "gl": [
+   "Conakry"
+  ],
+  "gn": [
+   "Konakri"
+  ],
+  "gu": [
+   "કોનાક્રી",
+   "ગુએકેડૌગૌ",
+   "લેબે"
+  ],
+  "ha": [
+   "Conakry"
+  ],
+  "he": [
+   "לאבה",
+   "סיגורי",
+   "קונאקרי"
+  ],
+  "hi": [
+   "कामसार",
+   "कोनाक्री",
+   "ग्वैकेडू",
+   "दाबोला",
+   "लाबे",
+   "सिखूरू",
+   "सिगिरी"
+  ],
+  "hr": [
+   "Conakry"
+  ],
+  "ht": [
+   "Konakri"
+  ],
+  "hu": [
+   "Conakry",
+   "Guéckédougou",
+   "Kamsar",
+   "Labé"
+  ],
+  "hy": [
+   "Գեկեդու",
+   "Կամսար",
+   "Կոնակրի"
+  ],
+  "id": [
+   "Conakry",
+   "Guéckédougou",
+   "Labé"
+  ],
+  "is": [
+   "Kónakrí"
+  ],
+  "it": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri",
+   "Sikhourou"
+  ],
+  "ja": [
+   "ゲケドゥ",
+   "コナクリ",
+   "シギリ",
+   "ダボラ",
+   "ポート・カムサール",
+   "ラベ"
+  ],
+  "ka": [
+   "კონაკრი"
+  ],
+  "kk": [
+   "Конакри"
+  ],
+  "kn": [
+   "ಕೊನಾಕ್ರಿ",
+   "ಗುಕೆಡೌಗೌ",
+   "ಲಾಬೇ"
+  ],
+  "ko": [
+   "기케두",
+   "다볼라",
+   "라베",
+   "시기리",
+   "코나크리"
+  ],
+  "ku": [
+   "Konakrî"
+  ],
+  "ky": [
+   "Конакри"
+  ],
+  "lb": [
+   "Conakry"
+  ],
+  "lt": [
+   "Gekedugu",
+   "Konakris",
+   "Labė",
+   "Sigiris"
+  ],
+  "lv": [
+   "Gekedugu",
+   "Konakri",
+   "Labe"
+  ],
+  "mg": [
+   "Conakry"
+  ],
+  "mk": [
+   "Конакри"
+  ],
+  "ml": [
+   "കൊണാക്രി"
+  ],
+  "mn": [
+   "Конакри"
+  ],
+  "mr": [
+   "कोनाक्री",
+   "गुएकदौगू",
+   "लेब"
+  ],
+  "ms": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri",
+   "Sikhourou"
+  ],
+  "nb": [
+   "Conakry",
+   "Guéckédougou",
+   "Labe",
+   "Siguiri"
+  ],
+  "nl": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri",
+   "Sikhourou"
+  ],
+  "pa": [
+   "ਕੋਨਾਕਰੀ"
+  ],
+  "pl": [
+   "Dabola",
+   "Guéckédougou",
+   "Konakry",
+   "Labé",
+   "Port Kamsar",
+   "Siguiri"
+  ],
+  "ps": [
+   "کوناکری"
+  ],
+  "pt": [
+   "Conacri",
+   "Dabola",
+   "Gueckedou",
+   "Kamsar",
+   "Labé",
+   "Siguiri"
+  ],
+  "ro": [
+   "Conakry",
+   "Guéckédou",
+   "Labé"
+  ],
+  "ru": [
+   "Гекеду",
+   "Дабола",
+   "Комсар",
+   "Конакри",
+   "Лабе",
+   "Сигири"
+  ],
+  "rw": [
+   "Conakry",
+   "Kamsar",
+   "Labé"
+  ],
+  "sd": [
+   "ڪوناڪري"
+  ],
+  "si": [
+   "කොනක්‍රි",
+   "ගුඑස්කෙඩු",
+   "ලබේ"
+  ],
+  "sk": [
+   "Konakry",
+   "Labé"
+  ],
+  "sl": [
+   "Conakry"
+  ],
+  "sn": [
+   "Conakry"
+  ],
+  "so": [
+   "Konakri"
+  ],
+  "sq": [
+   "Konakri"
+  ],
+  "sr": [
+   "Конакри"
+  ],
+  "sv": [
+   "Conakry",
+   "Dabola",
+   "Guéckédou",
+   "Kamsar",
+   "Labé",
+   "Siguiri"
+  ],
+  "sw": [
+   "Conakry",
+   "Labé",
+   "Siguiri"
+  ],
+  "ta": [
+   "குஏக்கேடொவுகோவு",
+   "கொனாக்ரி",
+   "லேப்"
+  ],
+  "te": [
+   "కోనాక్రీ",
+   "గ్వైకెడూ",
+   "లాబే"
+  ],
+  "tg": [
+   "Конакрӣ"
+  ],
+  "th": [
+   "กัวค์เคดูวกูว",
+   "ลาเบช",
+   "โคนาครี"
+  ],
+  "tk": [
+   "Konakri"
+  ],
+  "tl": [
+   "Conakry",
+   "Siguiri"
+  ],
+  "tr": [
+   "Gueckedougou",
+   "Kamsar",
+   "Konakri",
+   "Labe"
+  ],
+  "uk": [
+   "Гекеду",
+   "Камсар",
+   "Конакрі",
+   "Лабе"
+  ],
+  "ur": [
+   "سگویری",
+   "لابے",
+   "پورٹ کامسار",
+   "ڈابولا",
+   "کوناکری",
+   "گویکیدؤ"
+  ],
+  "uz": [
+   "Konakri"
+  ],
+  "vi": [
+   "Conakry",
+   "Gueckedougou",
+   "Labé"
+  ],
+  "yo": [
+   "Conakry"
+  ],
+  "zh": [
+   "卡姆薩爾",
+   "拉貝",
+   "拉贝",
+   "柯那克里",
+   "盖凯杜",
+   "科納克里",
+   "科纳克里",
+   "蓋凱杜",
+   "达博拉",
+   "達博拉",
+   "錫吉里",
+   "锡吉里"
+  ],
+  "zu": [
+   "i-Conakry"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "بنك جمهورية غينيا المركزي",
+   "جمعية غينيا الوطنية"
+  ],
+  "ca": [
+   "Assemblea Nacional de Guinea",
+   "Banc Central de la República de Guinea"
+  ],
+  "cy": [
+   "Cynulliad Cenedlaethol"
+  ],
+  "de": [
+   "Nationalversammlung",
+   "Zentralbank von Guinea"
+  ],
+  "el": [
+   "Εθνοσυνέλευση (Γουινέα)"
+  ],
+  "en": [
+   "Central Bank of the Republic of Guinea",
+   "National Assembly"
+  ],
+  "eo": [
+   "Centra Banko de Respubliko Gvineo",
+   "Nacia Asembleo de Gvineo"
+  ],
+  "es": [
+   "Asamblea Nacional de Guinea",
+   "Banco Central de la República de Guinea"
+  ],
+  "et": [
+   "Guinea Vabariigi keskpank"
+  ],
+  "eu": [
+   "Gineako Batzar Nazionala"
+  ],
+  "fa": [
+   "بانک مرکزی جمهوری گینه"
+  ],
+  "fi": [
+   "Guinean kansalliskokous",
+   "Guinean tasavallan keskuspankki"
+  ],
+  "fr": [
+   "Assemblée nationale",
+   "banque centrale de la République de Guinée"
+  ],
+  "ga": [
+   "Banc Ceannais Phoblacht na Guine"
+  ],
+  "gl": [
+   "Asemblea Nacional de Guinea"
+  ],
+  "ha": [
+   "Babban Bankin Jamhuriyyar Gini"
+  ],
+  "he": [
+   "האספה הלאומית",
+   "הבנק המרכזי של גינאה"
+  ],
+  "hy": [
+   "Գվինեայի Հանրապետության կենտրոնական բանկ"
+  ],
+  "id": [
+   "Majelis Nasional Guinea"
+  ],
+  "it": [
+   "Assemblea nazionale (Guinea)",
+   "Banca Centrale della Repubblica di Guinea"
+  ],
+  "ja": [
+   "ギニア共和国中央銀行",
+   "国民議会"
+  ],
+  "ko": [
+   "국민의회 (기니)"
+  ],
+  "lt": [
+   "Gvinėjos Nacionalinė Asamblėja"
+  ],
+  "nb": [
+   "Republikken Guineas sentralbank"
+  ],
+  "nl": [
+   "Nationale Vergadering (Guinee)"
+  ],
+  "pl": [
+   "Zgromadzenie Narodowe"
+  ],
+  "pt": [
+   "Assembleia Nacional da Guiné"
+  ],
+  "ro": [
+   "Banca Centrală a Republicii Guineea"
+  ],
+  "ru": [
+   "Национальное собрание Гвинеи",
+   "Центральный банк Гвинейской Республики"
+  ],
+  "sk": [
+   "Centrálna banka Guinejskej republiky"
+  ],
+  "sl": [
+   "Centralna banka Republike Gvineje"
+  ],
+  "sr": [
+   "Централна банка Републике Гвинеје"
+  ],
+  "tt": [
+   "Гвинея милли җыелышы",
+   "Гвинея республикасы үзәк банкы"
+  ],
+  "uk": [
+   "Національна асамблея Гвінеї",
+   "Центральний банк Гвінейської Республіки"
+  ],
+  "zh": [
+   "几内亚共和国中央银行",
+   "国民议会",
+   "幾內亞共和國中央銀行"
+  ]
+ },
+ "dirigeant": {
+  "ar": [
+   "باه أوري",
+   "مامادي دومبوي"
+  ],
+  "az": [
+   "Mamadi Dumbuya"
+  ],
+  "ca": [
+   "Mamadi Doumbouya"
+  ],
+  "cs": [
+   "Mamadi Doumbouya"
+  ],
+  "de": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "el": [
+   "Μαμαντί Ντουμπουγιά",
+   "Μπα Ουρί"
+  ],
+  "en": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "eo": [
+   "Mamadi Doumbouya"
+  ],
+  "es": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "eu": [
+   "Bah Oury"
+  ],
+  "fa": [
+   "مامادی دومبویا"
+  ],
+  "fi": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "fr": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "ga": [
+   "Amadou Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "gl": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "ha": [
+   "Mamadi Doumbouya"
+  ],
+  "he": [
+   "בה אורי",
+   "ממאדי דומבויה"
+  ],
+  "id": [
+   "Mamadi Doumbouya"
+  ],
+  "it": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "ja": [
+   "バ・ウリ",
+   "ママディ・ドゥンブヤ"
+  ],
+  "ka": [
+   "მამადი დუმბუია"
+  ],
+  "km": [
+   "ម៉ាម៉ាឌី ដុមប៊ូយ៉ា"
+  ],
+  "ko": [
+   "마마디 둠부야"
+  ],
+  "lb": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "lo": [
+   "ມາແມດີ ດູມບູຢາ"
+  ],
+  "my": [
+   "မာမာဒီ ဒွန်ဘူယာ"
+  ],
+  "nb": [
+   "Bah Oury",
+   "Mamady Doumbouya"
+  ],
+  "nl": [
+   "Amadou Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "pl": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "pt": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "ro": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "ru": [
+   "Амаду Ури Ба",
+   "Мамади Думбуя"
+  ],
+  "sk": [
+   "Mamadi Doumbouya"
+  ],
+  "sl": [
+   "Amadou Bah Oury"
+  ],
+  "sr": [
+   "Мамади Думбуја"
+  ],
+  "sv": [
+   "Mamadi Doumbouya"
+  ],
+  "sw": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "tr": [
+   "Bah Oury",
+   "Mamadi Doumbouya"
+  ],
+  "tt": [
+   "Амаду Ури Ба"
+  ],
+  "uk": [
+   "Амаду Урі Ба",
+   "Мамаді Думбуя"
+  ],
+  "vi": [
+   "Mamadi Doumbouya"
+  ],
+  "zh": [
+   "马马迪·敦布亚"
+  ]
+ }
+}

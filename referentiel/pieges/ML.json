@@ -163,6 +163,174 @@
     "ru"
    ],
    "quoi": "Kidal"
+  },
+  {
+   "mot": "في مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "رئيس مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "دولة مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "جيش مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "حكومة مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "شمال مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "وسط مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "جنوب مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "جمهورية مالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "مالي وبوركينا فاسو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "مالي والنيجر",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "Mali'de",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "Mali'nin",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "Mali'den",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "Mali'ye",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "Mali'deki",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "Mali Cumhuriyeti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "Batı Afrika ülkesi Mali",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays, avec son apostrophe"
+  },
+  {
+   "mot": "کشور مالی",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "ارتش مالی",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "دولت مالی",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "شمال مالی",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "جمهوری مالی",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
+  },
+  {
+   "mot": "رئیس‌جمهور مالی",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "le pays, sans confusion avec « financier »"
   }
  ],
  "metonymes": [
@@ -188,6 +356,26 @@
   }
  ],
  "pieges": [
+  {
+   "mot": "المالي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'adjectif « financier »",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "المالية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "les finances, le ministère des finances",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
   {
    "mot": "mali",
    "langues": [

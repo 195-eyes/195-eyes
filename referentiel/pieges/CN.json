@@ -182,6 +182,77 @@
     "ru"
    ],
    "quoi": "nom du pays"
+  },
+  {
+   "mot": "中国",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "中國",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "Tibet",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "it",
+    "es",
+    "pt",
+    "nl"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Huawei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise"
+  },
+  {
+   "mot": "国务院",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "广东",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "深圳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "新疆",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "西藏",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "région"
   }
  ],
  "metonymes": [

@@ -1,0 +1,1530 @@
+{
+ "code": "BM",
+ "fiche": "Q23635",
+ "nom": {
+  "af": [
+   "Bermuda"
+  ],
+  "am": [
+   "ቤርሙዳ"
+  ],
+  "ar": [
+   "برمودا"
+  ],
+  "az": [
+   "Bermud adaları"
+  ],
+  "be": [
+   "Бермудскія астравы"
+  ],
+  "bg": [
+   "Бермудски острови"
+  ],
+  "bn": [
+   "বারমুডা"
+  ],
+  "bo": [
+   "བྷེར་མོ་ཌ་"
+  ],
+  "bs": [
+   "Bermudi"
+  ],
+  "ca": [
+   "Bermudes"
+  ],
+  "ckb": [
+   "بەرموودا"
+  ],
+  "cs": [
+   "Bermudy"
+  ],
+  "cy": [
+   "Bermuda"
+  ],
+  "da": [
+   "Bermuda"
+  ],
+  "de": [
+   "Bermuda"
+  ],
+  "dv": [
+   "ބާމިއުޑާ"
+  ],
+  "dz": [
+   "བར་མུ་ཌ།"
+  ],
+  "el": [
+   "Βερμούδες"
+  ],
+  "en": [
+   "Bermuda"
+  ],
+  "eo": [
+   "Bermudo"
+  ],
+  "es": [
+   "Bermudas"
+  ],
+  "et": [
+   "Bermuda"
+  ],
+  "eu": [
+   "Bermuda"
+  ],
+  "fa": [
+   "برمودا"
+  ],
+  "fi": [
+   "Bermuda"
+  ],
+  "fo": [
+   "Bermuda"
+  ],
+  "fr": [
+   "Bermudes"
+  ],
+  "ga": [
+   "Beirmiúda"
+  ],
+  "gl": [
+   "Bermudas"
+  ],
+  "gu": [
+   "બર્મુડા"
+  ],
+  "ha": [
+   "Bermuda"
+  ],
+  "he": [
+   "ברמודה"
+  ],
+  "hi": [
+   "बरमूडा"
+  ],
+  "hr": [
+   "Bermudi"
+  ],
+  "ht": [
+   "Bermid"
+  ],
+  "hu": [
+   "Bermuda"
+  ],
+  "hy": [
+   "Բերմուդյան կղզիներ"
+  ],
+  "id": [
+   "Bermuda"
+  ],
+  "is": [
+   "Bermúda"
+  ],
+  "it": [
+   "Bermuda"
+  ],
+  "ja": [
+   "バミューダ"
+  ],
+  "ka": [
+   "ბერმუდის კუნძულები"
+  ],
+  "kk": [
+   "Бермудалар"
+  ],
+  "kn": [
+   "ಬರ್ಮುಡಾ"
+  ],
+  "ko": [
+   "버뮤다"
+  ],
+  "ku": [
+   "Bermûda"
+  ],
+  "ky": [
+   "Бермуд аралдары"
+  ],
+  "lb": [
+   "Bermuda"
+  ],
+  "lo": [
+   "ແບກມູດ"
+  ],
+  "lt": [
+   "Bermuda"
+  ],
+  "lv": [
+   "Bermuda"
+  ],
+  "mg": [
+   "Bermioda"
+  ],
+  "mk": [
+   "Бермуда"
+  ],
+  "ml": [
+   "ബെർമുഡ"
+  ],
+  "mr": [
+   "बर्म्युडा"
+  ],
+  "ms": [
+   "Bermuda"
+  ],
+  "mt": [
+   "Bermuda"
+  ],
+  "my": [
+   "ဘာမြူဒါ"
+  ],
+  "nb": [
+   "Bermuda"
+  ],
+  "ne": [
+   "बर्मुडा"
+  ],
+  "nl": [
+   "Bermuda"
+  ],
+  "pa": [
+   "ਬਰਮੂਡਾ"
+  ],
+  "pl": [
+   "Bermudy"
+  ],
+  "ps": [
+   "برمودا"
+  ],
+  "pt": [
+   "Bermudas"
+  ],
+  "ro": [
+   "Bermuda"
+  ],
+  "ru": [
+   "Бермудские Острова"
+  ],
+  "rw": [
+   "Berimuda"
+  ],
+  "sd": [
+   "برمودا"
+  ],
+  "si": [
+   "බර්මියුඩාව"
+  ],
+  "sk": [
+   "Bermudy"
+  ],
+  "sl": [
+   "Bermudi"
+  ],
+  "so": [
+   "Bermuda"
+  ],
+  "sq": [
+   "Bermuda"
+  ],
+  "sr": [
+   "Бермуди"
+  ],
+  "sv": [
+   "Bermuda"
+  ],
+  "sw": [
+   "Bermuda"
+  ],
+  "ta": [
+   "பெர்முடா"
+  ],
+  "te": [
+   "బెర్ముడా"
+  ],
+  "tg": [
+   "Бермуда"
+  ],
+  "th": [
+   "เบอร์มิวดา"
+  ],
+  "tl": [
+   "Bermuda"
+  ],
+  "to": [
+   "Pēmuta"
+  ],
+  "tr": [
+   "Bermuda"
+  ],
+  "tt": [
+   "Бермуда утраулары"
+  ],
+  "ug": [
+   "بېرمۇدا"
+  ],
+  "uk": [
+   "Бермудські острови"
+  ],
+  "ur": [
+   "برمودا"
+  ],
+  "uz": [
+   "Bermuda orollari"
+  ],
+  "vi": [
+   "Bermuda"
+  ],
+  "yo": [
+   "Bẹ̀rmúdà"
+  ],
+  "zh": [
+   "百慕大",
+   "百慕達"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Bermuda-eilande"
+  ],
+  "be": [
+   "Бермуды"
+  ],
+  "bg": [
+   "Бермуда",
+   "Бермудските острови"
+  ],
+  "bs": [
+   "Bermudska ostrva"
+  ],
+  "ca": [
+   "Illes Bermudes"
+  ],
+  "cs": [
+   "Bermudské ostrovy",
+   "Gibraltar západu"
+  ],
+  "cy": [
+   "Bermiwda",
+   "Bermwda",
+   "Ynys Bermuda",
+   "Ynysoedd Bermwda"
+  ],
+  "de": [
+   "Bermudainseln"
+  ],
+  "el": [
+   "BER",
+   "Μπερμούντα"
+  ],
+  "en": [
+   "Atlantic/Bermuda",
+   "Barmuda",
+   "Barmuda I.",
+   "Barmuda Isl.",
+   "Barmuda Islands",
+   "Barmudas",
+   "Bermoothes",
+   "Bermuda Islands",
+   "Bermudian Islands",
+   "Colony of Bermuda",
+   "Devil's Isles",
+   "Isle of Devils",
+   "Somers Islands",
+   "Somers Isles",
+   "Summer's Isles",
+   "Summers' Isles",
+   "Territory of Bermuda",
+   "The Somers Isles",
+   "Virgineola",
+   "bm"
+  ],
+  "eo": [
+   "Bermudoj"
+  ],
+  "es": [
+   "Isla Saint David's",
+   "Islas Bermudas",
+   "Islas Saint Davids"
+  ],
+  "et": [
+   "BER",
+   "Bermuda saared",
+   "Bermuuda"
+  ],
+  "eu": [
+   "Bermudak"
+  ],
+  "fa": [
+   "جزایر برمودا",
+   "مجموعه جزایر برمودا"
+  ],
+  "fr": [
+   "Les Bermudes"
+  ],
+  "ga": [
+   "Na Beirmiúdaí"
+  ],
+  "gl": [
+   "Illas Bermudas"
+  ],
+  "he": [
+   "איי ברמודה"
+  ],
+  "hi": [
+   "बरमूदा",
+   "बर्मूडा"
+  ],
+  "hr": [
+   "Bermudski otoci"
+  ],
+  "hu": [
+   "Bermuda-szigetek"
+  ],
+  "hy": [
+   "Բերմուդա",
+   "Բերմուդներ"
+  ],
+  "is": [
+   "Bermúdaeyjar"
+  ],
+  "it": [
+   "Bermude",
+   "Bermudiano",
+   "Isole Bermude"
+  ],
+  "ja": [
+   "バミューダ島",
+   "バミューダ諸島",
+   "バーミューダ",
+   "バーミューダ島"
+  ],
+  "kk": [
+   "Бермуд аралдары",
+   "Бермуда аралдары"
+  ],
+  "ko": [
+   "대서양의 버뮤다",
+   "마의 제도",
+   "바뮤다",
+   "바뮤다 재도",
+   "버뮤다 식민지",
+   "버뮤다 영토",
+   "버뮤다 제도",
+   "버뮤츠",
+   "비르기네올라",
+   "소머스 제도"
+  ],
+  "lt": [
+   "Bermudai",
+   "Bermudų salos"
+  ],
+  "lv": [
+   "BER",
+   "Bermudu Salas"
+  ],
+  "mk": [
+   "Beirmiúda",
+   "Berimuda",
+   "Bermud adaları",
+   "Bermudd-a",
+   "Bermudi",
+   "Bermudo",
+   "Bermudy",
+   "Bermúda",
+   "Bèrmudes",
+   "IBhemuda",
+   "Insulele Bermude",
+   "Les Bermudes",
+   "Ny Bermioodee",
+   "Бермудалар",
+   "Бермуди",
+   "Бермудски острови",
+   "Бермудские острова",
+   "Бермудскія астравы",
+   "Бермудські острови",
+   "Бэрмудзкія астравы",
+   "Сомерски Острови"
+  ],
+  "ml": [
+   "ബെർമ്യുഡ"
+  ],
+  "mr": [
+   "बर्मुडा"
+  ],
+  "mt": [
+   "Gżejjer Bermuda"
+  ],
+  "nl": [
+   "Bermuda-eilanden"
+  ],
+  "pl": [
+   "Wyspy Diabła",
+   "Wyspy Somersa",
+   "wyspy Bermudy"
+  ],
+  "pt": [
+   "Ilha das Bermudas",
+   "Ilhas Bermuda",
+   "Ilhas Bermudas"
+  ],
+  "ro": [
+   "Bermude",
+   "Bermudele",
+   "Insulele Bermude",
+   "Insulele Somers"
+  ],
+  "ru": [
+   "Бермудские острова",
+   "Бермуды"
+  ],
+  "sl": [
+   "Bermudski otoki",
+   "Bermudsko otočje"
+  ],
+  "sq": [
+   "Bermudë"
+  ],
+  "sr": [
+   "Bermudska ostrva",
+   "Бермуда",
+   "Бермудска острва"
+  ],
+  "sv": [
+   "Bermuda Islands",
+   "Bermudaöarna"
+  ],
+  "ta": [
+   "பெர்மியுடா",
+   "பெர்மியூடா"
+  ],
+  "tl": [
+   "Bermudana",
+   "Bermudanes",
+   "Bermudanesa",
+   "Bermudano",
+   "Bermudes",
+   "Bermudesa",
+   "Bermudian",
+   "Bermudo",
+   "Bermudyan",
+   "Bermudyana",
+   "Bermudyano"
+  ],
+  "tr": [
+   "Bermuda Adaları"
+  ],
+  "ug": [
+   "Bérmuda"
+  ],
+  "uk": [
+   "Бермуди"
+  ],
+  "vi": [
+   "Quần đảo Bermuda"
+  ],
+  "zh": [
+   "百幕達",
+   "百慕大群岛",
+   "百慕達",
+   "百慕達群島"
+  ]
+ },
+ "habitant": {
+  "en": [
+   "Bermudan",
+   "Bermudian"
+  ],
+  "eo": [
+   "bermudano"
+  ],
+  "fr": [
+   "Bermudien"
+  ],
+  "ga": [
+   "Beirmiúdach"
+  ],
+  "he": [
+   "ברמודי",
+   "ברמודית"
+  ],
+  "it": [
+   "bermudiana",
+   "bermudiane",
+   "bermudiani",
+   "bermudiano"
+  ],
+  "pt": [
+   "bermudês"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Hamilton"
+  ],
+  "ar": [
+   "هاميلتون، جزر برمودا"
+  ],
+  "az": [
+   "Hamilton"
+  ],
+  "be": [
+   "Гамільтан"
+  ],
+  "bg": [
+   "Хамилтън"
+  ],
+  "bn": [
+   "হ্যামিল্টন, বার্মুডা"
+  ],
+  "bs": [
+   "Hamilton"
+  ],
+  "ca": [
+   "Hamilton"
+  ],
+  "cs": [
+   "Hamilton"
+  ],
+  "cy": [
+   "Hamilton, Bermuda"
+  ],
+  "da": [
+   "Hamilton"
+  ],
+  "de": [
+   "Hamilton"
+  ],
+  "el": [
+   "Χάμιλτον"
+  ],
+  "en": [
+   "Hamilton"
+  ],
+  "eo": [
+   "Hamiltono"
+  ],
+  "es": [
+   "Hamilton"
+  ],
+  "et": [
+   "Hamilton"
+  ],
+  "eu": [
+   "Hamilton"
+  ],
+  "fa": [
+   "همیلتون"
+  ],
+  "fi": [
+   "Hamilton"
+  ],
+  "fr": [
+   "Hamilton"
+  ],
+  "ga": [
+   "Hamilton"
+  ],
+  "gl": [
+   "Hamilton"
+  ],
+  "gu": [
+   "હેમિલ્ટન"
+  ],
+  "he": [
+   "המילטון"
+  ],
+  "hi": [
+   "हैमिल्टन"
+  ],
+  "hr": [
+   "Hamilton"
+  ],
+  "hu": [
+   "Hamilton"
+  ],
+  "hy": [
+   "Համիլթոն"
+  ],
+  "id": [
+   "Hamilton"
+  ],
+  "is": [
+   "Hamilton"
+  ],
+  "it": [
+   "Hamilton"
+  ],
+  "ja": [
+   "ハミルトン"
+  ],
+  "ka": [
+   "ჰამილტონი"
+  ],
+  "kk": [
+   "Гамильтон"
+  ],
+  "kn": [
+   "ಹ್ಯಾಮಿಲ್ಟನ್"
+  ],
+  "ko": [
+   "해밀턴"
+  ],
+  "ky": [
+   "Гамильтон"
+  ],
+  "lt": [
+   "Hamiltonas"
+  ],
+  "lv": [
+   "Hamiltona"
+  ],
+  "mg": [
+   "Hamilton"
+  ],
+  "mk": [
+   "Хамилтон"
+  ],
+  "mr": [
+   "हॅमिल्टन"
+  ],
+  "ms": [
+   "Hamilton"
+  ],
+  "nb": [
+   "Hamilton"
+  ],
+  "ne": [
+   "ह्यामिल्टन"
+  ],
+  "nl": [
+   "Hamilton"
+  ],
+  "pl": [
+   "Hamilton"
+  ],
+  "pt": [
+   "Hamilton"
+  ],
+  "ro": [
+   "Hamilton"
+  ],
+  "ru": [
+   "Гамильтон"
+  ],
+  "si": [
+   "හැමිල්ටන්"
+  ],
+  "sk": [
+   "Hamilton"
+  ],
+  "sl": [
+   "Hamilton"
+  ],
+  "sr": [
+   "Хамилтон"
+  ],
+  "sv": [
+   "Hamilton"
+  ],
+  "ta": [
+   "ஆமில்டன்"
+  ],
+  "te": [
+   "హామిల్టన్"
+  ],
+  "tg": [
+   "Ҳомилтун"
+  ],
+  "th": [
+   "แฮมิลตัน"
+  ],
+  "tr": [
+   "Hamilton"
+  ],
+  "uk": [
+   "Гамільтон"
+  ],
+  "ur": [
+   "ہیملٹن"
+  ],
+  "vi": [
+   "Hamilton"
+  ],
+  "yo": [
+   "Hamilton"
+  ],
+  "zh": [
+   "哈密尔顿",
+   "漢密爾頓"
+  ]
+ },
+ "region": {
+  "af": [
+   "Hamilton"
+  ],
+  "ar": [
+   "أبرشية باجيت",
+   "أبرشية بيمبروك",
+   "أبرشية سانت جورج",
+   "أبرشية سانديز",
+   "أبرشية ساوثامبتون، برمودا",
+   "أبرشية سميث",
+   "أبرشية هاملتون",
+   "أبرشية وارويك",
+   "ديفونشاير باريش",
+   "سانت جورج",
+   "هاميلتون، جزر برمودا"
+  ],
+  "az": [
+   "Hamilton"
+  ],
+  "be": [
+   "Гамільтан",
+   "Пейджэт",
+   "Сент-Джордж (Бермуды)"
+  ],
+  "bg": [
+   "Пембрук Париш",
+   "Уорик",
+   "Хамилтън"
+  ],
+  "bn": [
+   "ওয়ারউইক প্যারিশ",
+   "ডেভনশায়ার পারিস",
+   "পেমব্রোক প্যারিশ",
+   "প্যাজেট প্যারিশ",
+   "সাউথহ্যাম্পটন প্যারিশ, বারমুডা",
+   "সেন্ট জর্জ",
+   "সেন্ট জর্জ'স প্যারিশ",
+   "স্মিথ'স প্যারিশ",
+   "স্যান্ডি প্যারিশ",
+   "হ্যামিল্টন পারিশ",
+   "হ্যামিল্টন, বার্মুডা"
+  ],
+  "bs": [
+   "Hamilton"
+  ],
+  "ca": [
+   "Devonshire",
+   "Hamilton",
+   "Parròquia de Hamilton",
+   "Parròquia de Paget",
+   "Saint George's"
+  ],
+  "cs": [
+   "Hamilton",
+   "St. George's (Bermudy)"
+  ],
+  "cy": [
+   "Hamilton, Bermuda"
+  ],
+  "da": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget Parish",
+   "Pembroke Parish",
+   "Saint George",
+   "Sandys Parish",
+   "Smith's Parish",
+   "Southampton Parish, Bermuda",
+   "St. George's Parish",
+   "Warwick Parish"
+  ],
+  "de": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget Parish",
+   "Pembroke Parish",
+   "Saint George’s",
+   "Saint George’s Parish",
+   "Sandys Parish",
+   "Smith’s Parish",
+   "Southampton Parish",
+   "Warwick Parish"
+  ],
+  "el": [
+   "Γουόργουικ",
+   "Ντεβονσάιρ Παρίς",
+   "Πάγκετ Πάρις",
+   "Πέμπροουκ Πάρις",
+   "Σάντις Πάρις",
+   "Σαίντ Τζόρτζ",
+   "Σαουθχάμπτον Πάρις, Βερμούδα",
+   "Σεντ Τζόρτζ Πάρις",
+   "Σμιθς Πάρις",
+   "Χάμιλτον",
+   "Χάμιλτον Πάρις"
+  ],
+  "en": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget",
+   "Pembroke Parish",
+   "Sandys Parish",
+   "Smith's Parish",
+   "Southampton Parish",
+   "St. George's",
+   "St. George's Parish",
+   "Warwick Parish"
+  ],
+  "eo": [
+   "Hamiltono",
+   "Sankta Georgo"
+  ],
+  "es": [
+   "Hamilton",
+   "Parroquia de Devonshire",
+   "Parroquia de Hamilton",
+   "Parroquia de Paget",
+   "Parroquia de Pembroke",
+   "Parroquia de Saint George",
+   "Parroquia de Sandys",
+   "Parroquia de Smith",
+   "Parroquia de Southampton",
+   "Parroquia de Warwick",
+   "Saint George"
+  ],
+  "et": [
+   "Hamilton",
+   "Saint George's"
+  ],
+  "eu": [
+   "Devonshire",
+   "Hamilton",
+   "Hamilton Parish",
+   "Saint George's"
+  ],
+  "fa": [
+   "سنت جورج، برمودا",
+   "همیلتون"
+  ],
+  "fi": [
+   "Devonshiren pitäjä",
+   "Hamilton",
+   "Hamiltonin pitäjä",
+   "Pagetin pitäjä",
+   "Pembrokein pitäjä",
+   "Sandysin pitäjä",
+   "Smith'n pitäjä",
+   "Southampton, Bermuda",
+   "St. George's",
+   "St. George'sin pitäjä",
+   "Warwickin kunta"
+  ],
+  "fr": [
+   "Devonshire",
+   "Hamilton",
+   "Paget",
+   "Pembroke",
+   "Saint George's",
+   "Sandys",
+   "Smith's",
+   "Southampton",
+   "Warwick"
+  ],
+  "ga": [
+   "Hamilton"
+  ],
+  "gl": [
+   "Devonshire",
+   "Hamilton",
+   "Paget",
+   "Pembroke",
+   "Saint George",
+   "Sandys",
+   "Smith",
+   "Southampton",
+   "Warwick"
+  ],
+  "gu": [
+   "ડેવોશશાયર પૅરિશ",
+   "પેગેટ પૅરિશ",
+   "પેમ્બ્રોક પૅરિશ",
+   "વોરવિક પૅરિશ",
+   "સાઉથેમ્પ્ટન પૅરિશ, બર્મુડા",
+   "સેન્ટ જ્યોર્જ",
+   "સેન્ટ. જ્યોર્જ પૅરિશ",
+   "સેન્ડિસ પૅરિશ",
+   "સ્મિથ્સ પૅરિશ",
+   "હેમિલ્ટન",
+   "હેમિલ્ટન પૅરિશ"
+  ],
+  "he": [
+   "המילטון",
+   "וורוויק",
+   "סנט ג'ורג'ס"
+  ],
+  "hi": [
+   "डेवनशर पैरिश",
+   "पगेट पैरिश",
+   "पेमब्रोक पैरिश",
+   "वारविक पैरिश",
+   "साउथैम्पटन पैरिश, बरमूडा",
+   "सेंट जॉर्ज पैरिश",
+   "सेंट जोर्ज'स",
+   "सैंडीज़ पैरिश",
+   "स्मिथ्स पैरिश",
+   "हैमिल्टन",
+   "हैमिल्टन पैरिश"
+  ],
+  "hr": [
+   "Hamilton",
+   "St. George"
+  ],
+  "hu": [
+   "Hamilton"
+  ],
+  "hy": [
+   "Համիլթոն",
+   "Սուրբ Ջորջ"
+  ],
+  "id": [
+   "Hamilton",
+   "Paroki Devonshire",
+   "Paroki Hamilton",
+   "Paroki Paget",
+   "Paroki Pembroke",
+   "Paroki Sandys",
+   "Paroki Smith's, Bermuda",
+   "Paroki Southampton, Bermuda",
+   "Paroki St. George's",
+   "Paroki Warwick",
+   "Saint George"
+  ],
+  "is": [
+   "Hamilton"
+  ],
+  "it": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget Parish",
+   "Pembroke Parish",
+   "Saint George",
+   "Sandys Parish",
+   "Smith's Parish",
+   "Southampton Parish, Bermuda",
+   "St. George's Parish",
+   "Warwick Parish"
+  ],
+  "ja": [
+   "ウォーウィック教区",
+   "サウサンプトン教区",
+   "サンディ教区",
+   "スミス教区",
+   "セント・ジョージ",
+   "セント・ジョージ教区",
+   "デヴォンシャー教区",
+   "ハミルトン",
+   "ハミルトン教区",
+   "パゲット教区",
+   "ペムブローク教区"
+  ],
+  "ka": [
+   "სენტ-ჯორჯესი",
+   "ჰამილტონი"
+  ],
+  "kk": [
+   "Гамильтон"
+  ],
+  "kn": [
+   "ಡೆವೊನ್ಶೈರ್ ಪ್ಯಾರಿಷ್",
+   "ಪಾಗೆಟ್ ಪ್ಯಾರಿಷ್",
+   "ಪೆಂಬ್ರೋಕ್ ಪ್ಯಾರಿಷ್",
+   "ವಾರ್ವಿಕ್ ಪ್ಯಾರಿಷ್",
+   "ಸೇಂಟ್ ಜಾರ್ಜ್ಸ್",
+   "ಸೇಂಟ್ ಜಾರ್ಜ್ಸ್ ಪ್ಯಾರಿಷ್",
+   "ಸೌತಾಂಪ್ಟನ್ ಪ್ಯಾರಿಷ್, ಬರ್ಮುಡಾ",
+   "ಸ್ಮಿತ್ ಪ್ಯಾರಿಷ್",
+   "ಸ್ಯಾಂಡಿಸ್ ಪ್ಯಾರಿಷ್",
+   "ಹ್ಯಾಮಿಲ್ಟನ್",
+   "ಹ್ಯಾಮಿಲ್ಟನ್ ಪ್ಯಾರಿಷ್"
+  ],
+  "ko": [
+   "데본샤이어 교구",
+   "사우샘프턴 교구, 버뮤다",
+   "샌디스 교구",
+   "세인트 조지스 교구",
+   "세인트조지스",
+   "스미스의 교구",
+   "워릭 교구",
+   "파제트 교구",
+   "펨브로크 교구",
+   "해밀턴",
+   "해밀턴 교구"
+  ],
+  "ky": [
+   "Гамильтон"
+  ],
+  "lt": [
+   "Devonširo parapija",
+   "Hamiltonas",
+   "Hamiltono parapija",
+   "Peidžeto parapija",
+   "Pembrukės parapija",
+   "Sendiso parapija",
+   "Sent Džordžas",
+   "Smito parapija",
+   "Southemptono parapija",
+   "Vorviko parapija",
+   "Šventojo Džordžo parapija"
+  ],
+  "lv": [
+   "Devonšīras pagasts",
+   "Hamiltona",
+   "Hamiltona pagasts",
+   "Peidžetas pagasts",
+   "Pembrokes pagasts",
+   "Sauthemptonas pagasts, Bermuda",
+   "Sendisa pagasts",
+   "Sentdžordža",
+   "Sentdžordža pagasts",
+   "Smita pagasts",
+   "Vorika pagasts"
+  ],
+  "mg": [
+   "Hamilton"
+  ],
+  "mk": [
+   "Хамилтон"
+  ],
+  "mr": [
+   "डेव्हंसशायर पॅरीश",
+   "पॅगेट पॅरीश",
+   "पेमब्रोक पॅरीश",
+   "वॉर्विक पॅरीश",
+   "सँडिस पॅरीश",
+   "साउथेम्प्टन पॅरीश, बर्म्युडा",
+   "सेंट जॉर्ज",
+   "सेंट जॉर्ज पॅरीश",
+   "स्मिथज पॅरीश",
+   "हॅमिल्टन",
+   "हॅमिल्टन पॅरीश"
+  ],
+  "ms": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget Parish",
+   "Pembroke Parish",
+   "Sandys Parish",
+   "Smith's Parish",
+   "Southampton Parish, Bermuda",
+   "St. George's",
+   "St. George's Parish",
+   "Warwick Parish"
+  ],
+  "nb": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget Parish",
+   "Pembroke Parish",
+   "Sandys Parish",
+   "Smith's Parish",
+   "Southampton Parish",
+   "St. George's Parish",
+   "St. Georges",
+   "Warwick Parish"
+  ],
+  "ne": [
+   "ह्यामिल्टन"
+  ],
+  "nl": [
+   "Devonshire",
+   "Hamilton",
+   "Paget",
+   "Pembroke",
+   "Saint George",
+   "Sandys",
+   "Smith",
+   "Southampton",
+   "Warwick"
+  ],
+  "pl": [
+   "Hamilton",
+   "Parafia Devonshire",
+   "Parafia Hamilton",
+   "Parafia Paget",
+   "Parafia Pembroke",
+   "Parafia Sandys",
+   "Parafia Smith's",
+   "Parafia St. George's",
+   "Parafia Warwick",
+   "Southampton",
+   "St. George's"
+  ],
+  "pt": [
+   "Devonshire",
+   "Hamilton",
+   "Paget",
+   "Pembroke",
+   "Saint George",
+   "Sandys",
+   "Smith",
+   "Southampton",
+   "Warwick"
+  ],
+  "ro": [
+   "Hamilton"
+  ],
+  "ru": [
+   "Гамильтон",
+   "Девоншир (приход Бермудских островов)",
+   "Пейджет",
+   "Пембрук",
+   "Саутгемптон",
+   "Сент-Джордж",
+   "Смит",
+   "Сэндис",
+   "Уорик"
+  ],
+  "si": [
+   "ඩෙවොන්ශයර් කෝරලය",
+   "පැජට් ප්‍රාන්තය",
+   "පෙම්බ්‍රෝකේ ප්‍රාන්තය",
+   "වොර්වික් ප්‍රාන්තය",
+   "ශාන්ත ජෝජ්",
+   "ශාන්ත ජෝජ් ප්‍රාන්තය",
+   "සදම්ප්ටන් ප්‍රාන්තය ,බර්මියුඩාව",
+   "ස්මිත්ස් ප්‍රාන්තය",
+   "සැන්ඩිස් ප්‍රාන්තය",
+   "හැමිල්ටන්",
+   "හැමිල්ටන් ප්‍රාන්තය"
+  ],
+  "sk": [
+   "Hamilton"
+  ],
+  "sl": [
+   "Hamilton"
+  ],
+  "sr": [
+   "Хамилтон"
+  ],
+  "sv": [
+   "Devonshire, Bermuda",
+   "Hamilton",
+   "Hamilton, Bermuda",
+   "Paget",
+   "Pembroke, Bermuda",
+   "Saint George",
+   "Sandys, Bermuda",
+   "Smith's, Bermuda",
+   "Southampton, Bermuda",
+   "St. George's",
+   "Warwick, Bermuda"
+  ],
+  "ta": [
+   "ஆமில்டன்",
+   "சாண்டிஸ் பரிஷ்",
+   "சௌதாம்ப்டன் பரிஷ் , பெர்முடா",
+   "டேவோன்ஷிர் பாரிஸ்",
+   "பாகெட் பரிஷ்",
+   "பிஎம்ப்ரோக்கே பரிஷ்",
+   "வரவிக் பரிஷ்",
+   "ஸ்ட . ஜார்ஜ் 'ஸ் பாரிஸ்",
+   "ஸ்ட். ஜார்ஜ் 'ஸ்",
+   "ஸ்மித் 'ஸ் பரிஷ்",
+   "ஹாமில்டன் பரிஷ்"
+  ],
+  "te": [
+   "డెవాన్‌షైర్ పారిష్",
+   "పాగెట్ పారిష్",
+   "పెంబ్రోక్ పారిష్",
+   "వార్విక్ పారిష్",
+   "సాండీస్ పారిష్",
+   "సెయింట్ జార్జెస్ పారిష్",
+   "సెయింట్ జార్జెస్'",
+   "సౌతాంప్టన్ పారిష్, బెర్ముడా",
+   "స్మిత్స్ పారిష్",
+   "హామిల్టన్",
+   "హామిల్టన్ పారిష్"
+  ],
+  "tg": [
+   "Ҳомилтун"
+  ],
+  "th": [
+   "พาเกท เพริช",
+   "วาวิก พาริช",
+   "สมิท พาลิซ",
+   "ฮามิลตัน",
+   "เซนต์ จอร์จ",
+   "เซนต์ จีโอเลก",
+   "เซาท์แทมป์ตัน แพริช, เบอร์มิวด้า",
+   "เดโวเชร์แพริช",
+   "เพมโบรก",
+   "แซนดี้ แพริช",
+   "แฮมิลตัน"
+  ],
+  "tr": [
+   "Devonshire Parish",
+   "Hamilton",
+   "Hamilton Parish",
+   "Paget Parish",
+   "Pembroke Parish",
+   "Sandys Parish",
+   "Smith's Parish",
+   "Southampton Parish",
+   "St. George's",
+   "St. George's Parish",
+   "Warwick Parish"
+  ],
+  "uk": [
+   "Гамільтон",
+   "Парафія Гамільтона",
+   "Парафія Девоншир",
+   "Парафія Пейджет",
+   "Парафія Пембрук",
+   "Парафія Саутгемптон",
+   "Парафія Сендіс",
+   "Парафія Сент-Джордж",
+   "Парафія Сміта",
+   "Парафія Уорвика"
+  ],
+  "ur": [
+   "دیوونشیری پارش",
+   "ساندیس پارش",
+   "سمتھ ’ س پارش",
+   "سووتھامپتون پارش ، برمودہ",
+   "سٹ . گیوریج ’ س پارش",
+   "سینٹ جارج، برمودا",
+   "وارویک پارش",
+   "پاجیت پارش",
+   "پیمبروکی پارش",
+   "ہمیلتون پارش",
+   "ہیملٹن"
+  ],
+  "vi": [
+   "Hamilton",
+   "St. George's",
+   "Xã Devonshire",
+   "Xã Hamilton",
+   "Xã Paget",
+   "Xã Pembroke",
+   "Xã Sandys",
+   "Xã Smith's",
+   "Xã Southampton",
+   "Xã St. George's",
+   "Xã Warwick"
+  ],
+  "yo": [
+   "Hamilton"
+  ],
+  "zh": [
+   "南安普敦堂区",
+   "南安普敦堂區",
+   "哈密尔顿",
+   "哈密尔顿堂区",
+   "圣乔治堂区 (百慕达)",
+   "圣乔治斯",
+   "帕吉特堂区",
+   "彭布罗克堂区",
+   "彭布羅克堂區",
+   "德文郡堂区",
+   "德文郡堂區",
+   "桑兹堂区",
+   "桑茲堂區",
+   "沃里克堂区",
+   "漢密爾頓",
+   "聖喬治堂區 (百慕達)"
+  ]
+ },
+ "ville": {},
+ "institution": {
+  "ar": [
+   "برلمان برمودا",
+   "سلطة نقد برمودا"
+  ],
+  "ca": [
+   "Autoritat Monetària de Bermudes",
+   "Gabinet de Bermudes",
+   "Parlament de les Bermudes",
+   "Tribunal Suprem de Bermudes"
+  ],
+  "cy": [
+   "Cabinet Bermuda",
+   "Llywodraeth Bermuda"
+  ],
+  "de": [
+   "Bermuda Monetary Authority",
+   "Parliament of Bermuda"
+  ],
+  "en": [
+   "Bermuda Monetary Authority",
+   "Cabinet of Bermuda",
+   "Parliament of Bermuda",
+   "Supreme Court of Bermuda"
+  ],
+  "eo": [
+   "Bermuda Mona Aŭtoritato"
+  ],
+  "es": [
+   "Autoridad Monetaria de Bermudas",
+   "Gabinete de Bermudas",
+   "Parlamento de Bermudas",
+   "Tribunal Supremo de Bermudas"
+  ],
+  "eu": [
+   "Bermudako Parlamentua"
+  ],
+  "fr": [
+   "Autorité monétaire des Bermudes",
+   "Parlement des Bermudes"
+  ],
+  "ga": [
+   "Cúirt Uachtarach Bheirmiúda",
+   "Parlaimint Bheirmiúda",
+   "Údarás Airgeadaíochta Bheirmiúda"
+  ],
+  "gl": [
+   "Gabinete das Bermudas",
+   "Parlamento das Bermudas",
+   "Tribunal Supremo das Bermudas"
+  ],
+  "he": [
+   "בית המשפט העליון של ברמודה",
+   "הפרלמנט של ברמודה",
+   "רשות הממון של ברמודה"
+  ],
+  "it": [
+   "Bermuda Monetary Authority",
+   "Parlamento di Bermuda"
+  ],
+  "ja": [
+   "バミューダ諸島議会"
+  ],
+  "nb": [
+   "Bermudas sentralbank"
+  ],
+  "pt": [
+   "Parlamento das Bermudas"
+  ],
+  "ro": [
+   "Autoritatea Monetară din Bermuda"
+  ],
+  "ru": [
+   "Управление денежного обращения Бермудских островов"
+  ],
+  "sk": [
+   "Bermudský menový úrad"
+  ],
+  "sl": [
+   "Parlament Bermudov"
+  ],
+  "tt": [
+   "Бирмут утраулары парламинте"
+  ],
+  "uk": [
+   "Управління грошового обігу Бермудських островів"
+  ],
+  "zh": [
+   "百慕大金融管理局",
+   "百慕達議會"
+  ]
+ },
+ "dirigeant": {
+  "be": [
+   "Джон Рэнкін",
+   "Эдвард Дэвід Бёрт"
+  ],
+  "ca": [
+   "Edward David Burt",
+   "John Rankin"
+  ],
+  "da": [
+   "John Rankin"
+  ],
+  "de": [
+   "John Rankin"
+  ],
+  "el": [
+   "Έντουαρντ Ντέιβιντ Μπαρτ"
+  ],
+  "en": [
+   "E. David Burt",
+   "John Rankin"
+  ],
+  "es": [
+   "E. David Burt",
+   "John Rankin"
+  ],
+  "eu": [
+   "John Rankin"
+  ],
+  "fi": [
+   "John Rankin"
+  ],
+  "fr": [
+   "David Burt",
+   "John Rankin"
+  ],
+  "ga": [
+   "E. David Burt",
+   "John Rankin"
+  ],
+  "gl": [
+   "Edward David Burt",
+   "John Rankin"
+  ],
+  "he": [
+   "ג'ון רנקין"
+  ],
+  "hu": [
+   "John Rankin"
+  ],
+  "it": [
+   "Edward David Burt",
+   "John Rankin"
+  ],
+  "ja": [
+   "ジョン・ランキン",
+   "デーヴィッド・バート"
+  ],
+  "ko": [
+   "존 랜킨"
+  ],
+  "nb": [
+   "John Rankin"
+  ],
+  "nl": [
+   "E. David Burt",
+   "John Rankin"
+  ],
+  "pl": [
+   "John Rankin"
+  ],
+  "pt": [
+   "Edward David Burt",
+   "John Rankin"
+  ],
+  "ru": [
+   "Эдвард Дэвид Бёрт"
+  ],
+  "sl": [
+   "E. David Burt",
+   "John Rankin"
+  ],
+  "sq": [
+   "John Rankin"
+  ],
+  "sv": [
+   "John Rankin"
+  ],
+  "tr": [
+   "Edward David Burt",
+   "John Rankin"
+  ],
+  "tt": [
+   "Эдвард Дэвид Бёрт"
+  ],
+  "ur": [
+   "جان رینکِن (سفارت کار)"
+  ],
+  "zh": [
+   "愛德華·戴伯·伯特",
+   "約翰·藍欽",
+   "约翰·蓝钦"
+  ]
+ }
+}

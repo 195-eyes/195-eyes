@@ -1,0 +1,4987 @@
+{
+ "code": "ES",
+ "fiche": "Q29",
+ "nom": {
+  "af": [
+   "Spanje"
+  ],
+  "am": [
+   "እስፓንያ"
+  ],
+  "ar": [
+   "إسبانيا"
+  ],
+  "ay": [
+   "Ispaña"
+  ],
+  "az": [
+   "İspaniya"
+  ],
+  "be": [
+   "Іспанія"
+  ],
+  "bg": [
+   "Испания"
+  ],
+  "bn": [
+   "স্পেন"
+  ],
+  "bo": [
+   "སི་པེན།"
+  ],
+  "bs": [
+   "Španija"
+  ],
+  "ca": [
+   "Espanya"
+  ],
+  "ckb": [
+   "ئیسپانیا"
+  ],
+  "cs": [
+   "Španělsko"
+  ],
+  "cy": [
+   "Sbaen"
+  ],
+  "da": [
+   "Spanien"
+  ],
+  "de": [
+   "Spanien"
+  ],
+  "dv": [
+   "އިސްޕެއިން"
+  ],
+  "dz": [
+   "སིཔཱེན་"
+  ],
+  "el": [
+   "Ισπανία"
+  ],
+  "en": [
+   "Spain"
+  ],
+  "eo": [
+   "Hispanio"
+  ],
+  "es": [
+   "España"
+  ],
+  "et": [
+   "Hispaania"
+  ],
+  "eu": [
+   "Espainia"
+  ],
+  "fa": [
+   "اسپانیا"
+  ],
+  "fi": [
+   "Espanja"
+  ],
+  "fj": [
+   "Sipeni"
+  ],
+  "fo": [
+   "Spania"
+  ],
+  "fr": [
+   "Espagne"
+  ],
+  "ga": [
+   "an Spáinn"
+  ],
+  "gl": [
+   "España"
+  ],
+  "gn": [
+   "Epáña"
+  ],
+  "gu": [
+   "સ્પેન"
+  ],
+  "ha": [
+   "Ispaniya"
+  ],
+  "he": [
+   "ספרד"
+  ],
+  "hi": [
+   "स्पेन"
+  ],
+  "hr": [
+   "Španjolska"
+  ],
+  "ht": [
+   "Espay"
+  ],
+  "hu": [
+   "Spanyolország"
+  ],
+  "hy": [
+   "Իսպանիա"
+  ],
+  "id": [
+   "Spanyol"
+  ],
+  "ig": [
+   "Spain"
+  ],
+  "is": [
+   "Spánn"
+  ],
+  "it": [
+   "Spagna"
+  ],
+  "ja": [
+   "スペイン"
+  ],
+  "ka": [
+   "ესპანეთი"
+  ],
+  "kk": [
+   "Испания"
+  ],
+  "kl": [
+   "Spania"
+  ],
+  "km": [
+   "អេស្ប៉ាញ"
+  ],
+  "kn": [
+   "ಸ್ಪೇನ್"
+  ],
+  "ko": [
+   "스페인"
+  ],
+  "ku": [
+   "Spanya"
+  ],
+  "ky": [
+   "Испания"
+  ],
+  "lb": [
+   "Spuenien"
+  ],
+  "lo": [
+   "ແອັດສະປາຍ"
+  ],
+  "lt": [
+   "Ispanija"
+  ],
+  "lv": [
+   "Spānija"
+  ],
+  "mg": [
+   "Espaina"
+  ],
+  "mi": [
+   "Pāniora"
+  ],
+  "mk": [
+   "Шпанија"
+  ],
+  "ml": [
+   "സ്പെയിൻ"
+  ],
+  "mn": [
+   "Испани"
+  ],
+  "mr": [
+   "स्पेन"
+  ],
+  "ms": [
+   "Sepanyol"
+  ],
+  "mt": [
+   "Spanja"
+  ],
+  "my": [
+   "စပိန်နိုင်ငံ"
+  ],
+  "nb": [
+   "Spania"
+  ],
+  "ne": [
+   "स्पेन"
+  ],
+  "nl": [
+   "Spanje"
+  ],
+  "om": [
+   "Ispeen"
+  ],
+  "pa": [
+   "ਸਪੇਨ"
+  ],
+  "pl": [
+   "Hiszpania"
+  ],
+  "ps": [
+   "اسپانیا"
+  ],
+  "pt": [
+   "Espanha"
+  ],
+  "qu": [
+   "Ispaña"
+  ],
+  "rn": [
+   "Esipanye"
+  ],
+  "ro": [
+   "Spania"
+  ],
+  "ru": [
+   "Испания"
+  ],
+  "rw": [
+   "Esipanye"
+  ],
+  "sd": [
+   "اسپين"
+  ],
+  "si": [
+   "ස්පාඤ්ඤය"
+  ],
+  "sk": [
+   "Španielsko"
+  ],
+  "sl": [
+   "Španija"
+  ],
+  "sm": [
+   "Sepania"
+  ],
+  "sn": [
+   "Spain"
+  ],
+  "so": [
+   "Isbania"
+  ],
+  "sq": [
+   "Spanja"
+  ],
+  "sr": [
+   "Шпанија"
+  ],
+  "st": [
+   "Spain"
+  ],
+  "sv": [
+   "Spanien"
+  ],
+  "sw": [
+   "Hispania"
+  ],
+  "ta": [
+   "எசுப்பானியா"
+  ],
+  "te": [
+   "స్పెయిన్"
+  ],
+  "tg": [
+   "Испониё"
+  ],
+  "th": [
+   "ประเทศสเปน"
+  ],
+  "ti": [
+   "ስጳኛ"
+  ],
+  "tk": [
+   "Ispaniýa"
+  ],
+  "tl": [
+   "Espanya"
+  ],
+  "to": [
+   "Sepeni"
+  ],
+  "tr": [
+   "İspanya"
+  ],
+  "tt": [
+   "Испания"
+  ],
+  "ug": [
+   "Ispaniye"
+  ],
+  "uk": [
+   "Іспанія"
+  ],
+  "ur": [
+   "ہسپانیہ"
+  ],
+  "uz": [
+   "Ispaniya"
+  ],
+  "vi": [
+   "Tây Ban Nha"
+  ],
+  "xh": [
+   "ISpain"
+  ],
+  "yo": [
+   "Spéìn"
+  ],
+  "zh": [
+   "西班牙"
+  ],
+  "zu": [
+   "ISpeyini"
+  ]
+ },
+ "variante": {
+  "ar": [
+   "اسبانيا",
+   "مملكة إسبانيا"
+  ],
+  "bg": [
+   "Кралство Испания"
+  ],
+  "bn": [
+   "ইএস",
+   "ইএসপি",
+   "স্পেন রাজ্য"
+  ],
+  "bs": [
+   "Španjolska"
+  ],
+  "ca": [
+   "Estat espanyol",
+   "Regne d'Espanya"
+  ],
+  "cs": [
+   "Španělské království"
+  ],
+  "de": [
+   "Königreich Spanien"
+  ],
+  "el": [
+   "Βασίλειο της Ισπανίας"
+  ],
+  "en": [
+   "Kingdom of Spain"
+  ],
+  "eo": [
+   "Hispana Ŝtato",
+   "Hispanujo",
+   "Reĝlando Hispanio"
+  ],
+  "es": [
+   "Reino de España"
+  ],
+  "eu": [
+   "Espainiako Erresuma",
+   "Espainiako Estatua"
+  ],
+  "fa": [
+   "پادشاهی اسپانیا"
+  ],
+  "fi": [
+   "Espanjan kuningaskunta"
+  ],
+  "fr": [
+   "Esp.",
+   "Royaume d'Espagne"
+  ],
+  "ga": [
+   "Ríocht na Spáinne"
+  ],
+  "gl": [
+   "Reino de España"
+  ],
+  "hy": [
+   "Իսպանիայի Թագավորություն"
+  ],
+  "it": [
+   "Regno di Spagna"
+  ],
+  "ja": [
+   "イスパニア",
+   "エスパーニャ",
+   "スペイン国",
+   "スペイン王国",
+   "西班牙",
+   "西班牙王国"
+  ],
+  "ko": [
+   "스페인 왕국",
+   "에스파냐",
+   "에스파냐 왕국"
+  ],
+  "lb": [
+   "Kinnekräich Spuenien"
+  ],
+  "lo": [
+   "Spain",
+   "ສະເປນ"
+  ],
+  "lt": [
+   "Ispanijos Karalystė"
+  ],
+  "ml": [
+   "കിങ്ഡം ഒഫ് സ്പെയിൻ"
+  ],
+  "mt": [
+   "Renju ta’ Spanja"
+  ],
+  "nb": [
+   "España",
+   "Reino de España",
+   "Spanien"
+  ],
+  "nl": [
+   "Koninkrijk Spanje"
+  ],
+  "pt": [
+   "Reino da Espanha",
+   "Reino de Espanha"
+  ],
+  "ro": [
+   "Regatul Spaniei"
+  ],
+  "ru": [
+   "Королевство Испания",
+   "Эспанья"
+  ],
+  "sk": [
+   "Španielske kráľovstvo"
+  ],
+  "sl": [
+   "Kraljevina Španija"
+  ],
+  "sr": [
+   "🇪🇸"
+  ],
+  "sv": [
+   "España"
+  ],
+  "ta": [
+   "சுபெயின்",
+   "ஸ்பெயின்"
+  ],
+  "te": [
+   "స్పెయిన్ రాజ్యం"
+  ],
+  "th": [
+   "Spain",
+   "ซะเพน",
+   "ราชอาณาจักรสเปน",
+   "สเปน",
+   "อิศบันหยอด",
+   "เสปน",
+   "เอสปันญา"
+  ],
+  "ti": [
+   "ንግስነት ስጳኛ"
+  ],
+  "tr": [
+   "İspanya Krallığı"
+  ],
+  "uk": [
+   "Еспанія",
+   "Королівство Іспанія"
+  ],
+  "ur": [
+   "اسپین",
+   "سپین"
+  ],
+  "vi": [
+   "Hi-xi-pha-nha",
+   "Y-pha-nho"
+  ],
+  "zh": [
+   "日斯巴尼亚",
+   "日斯巴尼亞",
+   "西班牙王国",
+   "西班牙王國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "إسبان",
+   "إسباني",
+   "إسبانية"
+  ],
+  "bg": [
+   "испански"
+  ],
+  "bn": [
+   "স্পেনীয়"
+  ],
+  "ca": [
+   "espanyol",
+   "espanyola"
+  ],
+  "de": [
+   "Spanier",
+   "Spanierin",
+   "Spanierinnen",
+   "spanisch"
+  ],
+  "en": [
+   "Spaniard",
+   "Spanish"
+  ],
+  "eo": [
+   "hispano"
+  ],
+  "es": [
+   "español",
+   "española",
+   "españolas",
+   "españoles"
+  ],
+  "eu": [
+   "espainiar"
+  ],
+  "fr": [
+   "Espagnol",
+   "Espagnole"
+  ],
+  "ga": [
+   "Spáinneach"
+  ],
+  "gl": [
+   "españois",
+   "español",
+   "española",
+   "españolas"
+  ],
+  "he": [
+   "ספרדי",
+   "ספרדייה"
+  ],
+  "hu": [
+   "spanyol"
+  ],
+  "it": [
+   "spagnola",
+   "spagnole",
+   "spagnoli",
+   "spagnolo"
+  ],
+  "nl": [
+   "Spanjaard"
+  ],
+  "pt": [
+   "espanhol",
+   "espanhola",
+   "hispaniense",
+   "hispano",
+   "hispânico"
+  ],
+  "ro": [
+   "spaniol",
+   "spanioli",
+   "spaniolă"
+  ],
+  "ru": [
+   "испанец",
+   "испанка",
+   "испанцы"
+  ],
+  "sl": [
+   "Španec",
+   "Španka"
+  ],
+  "sv": [
+   "spansk"
+  ],
+  "uk": [
+   "іспанець",
+   "іспанка",
+   "іспанці"
+  ],
+  "ur": [
+   "ہسپانوی"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Madrid"
+  ],
+  "am": [
+   "ማድሪድ"
+  ],
+  "ar": [
+   "مدريد"
+  ],
+  "ay": [
+   "Madrid"
+  ],
+  "az": [
+   "Madrid"
+  ],
+  "be": [
+   "Мадрыд"
+  ],
+  "bg": [
+   "Мадрид"
+  ],
+  "bn": [
+   "মাদ্রিদ"
+  ],
+  "bo": [
+   "མ་ད་རིད།"
+  ],
+  "bs": [
+   "Madrid"
+  ],
+  "ca": [
+   "Madrid"
+  ],
+  "ckb": [
+   "مەدرید"
+  ],
+  "cs": [
+   "Madrid"
+  ],
+  "cy": [
+   "Madrid"
+  ],
+  "da": [
+   "Madrid"
+  ],
+  "de": [
+   "Madrid"
+  ],
+  "el": [
+   "Μαδρίτη"
+  ],
+  "en": [
+   "Madrid"
+  ],
+  "eo": [
+   "Madrido"
+  ],
+  "es": [
+   "Madrid"
+  ],
+  "et": [
+   "Madrid"
+  ],
+  "eu": [
+   "Madril"
+  ],
+  "fa": [
+   "مادرید"
+  ],
+  "fi": [
+   "Madrid"
+  ],
+  "fj": [
+   "Madrid"
+  ],
+  "fo": [
+   "Madrid"
+  ],
+  "fr": [
+   "Madrid"
+  ],
+  "ga": [
+   "Maidrid"
+  ],
+  "gl": [
+   "Madrid"
+  ],
+  "gn": [
+   "Madrid"
+  ],
+  "gu": [
+   "મેડ્રિડ"
+  ],
+  "ha": [
+   "Madrid"
+  ],
+  "he": [
+   "מדריד"
+  ],
+  "hi": [
+   "मद्रिद"
+  ],
+  "hr": [
+   "Madrid"
+  ],
+  "ht": [
+   "Madrid"
+  ],
+  "hu": [
+   "Madrid"
+  ],
+  "hy": [
+   "Մադրիդ"
+  ],
+  "id": [
+   "Madrid"
+  ],
+  "is": [
+   "Madríd"
+  ],
+  "it": [
+   "Madrid"
+  ],
+  "ja": [
+   "マドリード"
+  ],
+  "ka": [
+   "მადრიდი"
+  ],
+  "kk": [
+   "Мадрид"
+  ],
+  "kl": [
+   "Madrid"
+  ],
+  "kn": [
+   "ಮಡ್ರಿಡ್"
+  ],
+  "ko": [
+   "마드리드"
+  ],
+  "ku": [
+   "Madrîd"
+  ],
+  "ky": [
+   "Мадрид"
+  ],
+  "lb": [
+   "Madrid"
+  ],
+  "lo": [
+   "ມາດິດ"
+  ],
+  "lt": [
+   "Madridas"
+  ],
+  "lv": [
+   "Madride"
+  ],
+  "mg": [
+   "Madrid"
+  ],
+  "mi": [
+   "Madrid"
+  ],
+  "mk": [
+   "Мадрид"
+  ],
+  "ml": [
+   "മാഡ്രിഡ്"
+  ],
+  "mn": [
+   "Мадрид"
+  ],
+  "mr": [
+   "माद्रिद"
+  ],
+  "ms": [
+   "Madrid"
+  ],
+  "mt": [
+   "Madrid"
+  ],
+  "my": [
+   "မဒရစ်မြို့"
+  ],
+  "nb": [
+   "Madrid"
+  ],
+  "ne": [
+   "म्याड्रिड"
+  ],
+  "nl": [
+   "Madrid"
+  ],
+  "pa": [
+   "ਮਾਦਰਿਦ"
+  ],
+  "pl": [
+   "Madryt"
+  ],
+  "ps": [
+   "مادريد"
+  ],
+  "pt": [
+   "Madri",
+   "Madrid"
+  ],
+  "qu": [
+   "Madrid"
+  ],
+  "rn": [
+   "Madrid"
+  ],
+  "ro": [
+   "Madrid"
+  ],
+  "ru": [
+   "Мадрид"
+  ],
+  "rw": [
+   "Madrid"
+  ],
+  "sd": [
+   "ميڊرڊ"
+  ],
+  "si": [
+   "මැඩ්‍රිඩ්"
+  ],
+  "sk": [
+   "Madrid"
+  ],
+  "sl": [
+   "Madrid"
+  ],
+  "sm": [
+   "Matariti"
+  ],
+  "sn": [
+   "Madrid"
+  ],
+  "sq": [
+   "Madridi"
+  ],
+  "sr": [
+   "Мадрид"
+  ],
+  "st": [
+   "Madrid"
+  ],
+  "sv": [
+   "Madrid"
+  ],
+  "sw": [
+   "Madrid"
+  ],
+  "ta": [
+   "மத்ரித்"
+  ],
+  "te": [
+   "మద్రిడ్"
+  ],
+  "tg": [
+   "Мадрид"
+  ],
+  "th": [
+   "มาดริด"
+  ],
+  "ti": [
+   "ማድሪድ"
+  ],
+  "tk": [
+   "Madrid"
+  ],
+  "tl": [
+   "Madrid"
+  ],
+  "tn": [
+   "Madrid"
+  ],
+  "to": [
+   "Mataliti"
+  ],
+  "tr": [
+   "Madrid"
+  ],
+  "tt": [
+   "Мадрид"
+  ],
+  "ug": [
+   "Madrid"
+  ],
+  "uk": [
+   "Мадрид"
+  ],
+  "ur": [
+   "میدرد"
+  ],
+  "uz": [
+   "Madrid"
+  ],
+  "vi": [
+   "Madrid"
+  ],
+  "xh": [
+   "Madrid"
+  ],
+  "yo": [
+   "Madrid"
+  ],
+  "zh": [
+   "馬德里",
+   "马德里"
+  ],
+  "zu": [
+   "i-Madrid"
+  ]
+ },
+ "region": {
+  "af": [
+   "Andalusië",
+   "Asturië",
+   "Ceuta",
+   "Extremadura",
+   "Galicië",
+   "Kanariese Eilande",
+   "Kastilië en León",
+   "Katalonië",
+   "Melilla",
+   "Navarra",
+   "Outonome Gemeenskap van die Baskeland"
+  ],
+  "am": [
+   "ሜሊያ",
+   "ሴውታ",
+   "ባስክ ሀገር",
+   "ናቫራ",
+   "አራጎን",
+   "አስቱርያስ",
+   "አንዳሉሲያ",
+   "ካስቲያና ሌዮን",
+   "ካታሎኒያ",
+   "ካናሪያስ ደሴቶች",
+   "ካንታብርያ",
+   "የቫለንሲያ ኅብረተሠብ",
+   "ጋሊስያ"
+  ],
+  "ar": [
+   "أَرَغـُون",
+   "إقليم الأندلس",
+   "إكستريمادورا",
+   "بلاثاس دي سوبيرانیا",
+   "بلاد البشكنش",
+   "جزر الكناري",
+   "سبتة",
+   "قشتالة-لا مانتشا",
+   "قطلونية",
+   "قـشتالة وليون",
+   "قنطبرية",
+   "مليلية",
+   "منطقة أشتورية",
+   "منطقة بلنسية",
+   "منطقة جليقية",
+   "منطقة رِيُوخة",
+   "منطقة مدريد",
+   "منطقة مرسية",
+   "منطقة نبرة"
+  ],
+  "ay": [
+   "Galicia"
+  ],
+  "az": [
+   "Araqon muxtar birliyi",
+   "Asturiya",
+   "Basklar ölkəsi",
+   "Estremadura",
+   "Kanar adaları",
+   "Kantabriya",
+   "Kastiliya və Leon",
+   "Kastiliya-La-Mança",
+   "Kataloniya",
+   "Madrid muxtar birliyi",
+   "Melilya",
+   "Mursiya",
+   "Navarra muxtar birliyi",
+   "Qalisiya",
+   "Rioxa",
+   "Seuta",
+   "Valensiya icması",
+   "Əndəlüs"
+  ],
+  "be": [
+   "Андалусія",
+   "Арагон",
+   "Астурыя",
+   "Балеарскія астравы",
+   "Галісія",
+   "Канарскія астравы",
+   "Кантабрыя",
+   "Кастылія і Леон",
+   "Кастылія — Ла-Манча",
+   "Каталонія",
+   "Краіна Баскаў",
+   "Мелілья",
+   "Навара",
+   "Рыёха",
+   "Сеута",
+   "Эстрэмадура",
+   "аўтаномная супольнасць Валенсія",
+   "аўтаномная супольнасць Мадрыд",
+   "аўтаномная супольнасць Мурсія",
+   "суверэнныя тэрыторыі Іспаніі"
+  ],
+  "bg": [
+   "Андалусия",
+   "Арагон",
+   "Астурия",
+   "Баска автономна област",
+   "Валенсия",
+   "Галисия",
+   "Естремадура",
+   "Канарски острови",
+   "Кантабрия",
+   "Кастилия и Леон",
+   "Кастилия – Ла Манча",
+   "Каталония",
+   "Ла Риоха",
+   "Мадрид",
+   "Мелиля",
+   "Мурсия",
+   "Навара",
+   "Сеута"
+  ],
+  "bn": [
+   "আন্দালুসিয়া",
+   "আরাগোন",
+   "আস্তুরিয়াস",
+   "এক্সত্রেমাদুরা",
+   "কাতালুনিয়া",
+   "কানারি দ্বীপপুঞ্জ",
+   "কান্তাব্রিয়া",
+   "কাস্তিইয়া-লা মাঞ্চা",
+   "গালিথিয়া",
+   "নাবারা",
+   "প্লাসাস দে সোবেরানিয়া",
+   "মাদ্রিদ অঞ্চল",
+   "মুর্সিয়া অঞ্চল",
+   "মেলিলা",
+   "লা রিওজা",
+   "সেউতা"
+  ],
+  "bo": [
+   "ཁེ་ཋ་ལོ་ནྱི་"
+  ],
+  "bs": [
+   "Andaluzija",
+   "Aragon",
+   "Asturija",
+   "Baskija",
+   "Castilla-La Mancha",
+   "Ceuta",
+   "Extremadura",
+   "Galicija",
+   "Kanarska ostrva",
+   "Kantabrija",
+   "Kastilja i Leon",
+   "Katalonija",
+   "La Rioja",
+   "Melilla",
+   "Navara",
+   "Plaza de soberanía",
+   "Regija Murcia",
+   "Valensijska Zajednica",
+   "Zajednica Madrida"
+  ],
+  "ca": [
+   "Andalusia",
+   "Aragó",
+   "Astúries",
+   "Cantàbria",
+   "Castella - la Manxa",
+   "Castella i Lleó",
+   "Catalunya",
+   "Ceuta",
+   "Comunitat de Madrid",
+   "Extremadura",
+   "Galícia",
+   "Illes Balears",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "País Basc",
+   "País Valencià",
+   "Possessions espanyoles al Nord d'Àfrica",
+   "Regió de Múrcia",
+   "illes Canàries"
+  ],
+  "ckb": [
+   "ئاستۆریاس",
+   "ئەندەلوس",
+   "دوورگەکانی کەناری",
+   "سێوتا",
+   "مێلیلا",
+   "نەبارا",
+   "کەتەلۆنیا",
+   "گالیسیا",
+   "ھەرێمی باسک"
+  ],
+  "cs": [
+   "Andalusie",
+   "Aragonie",
+   "Asturie",
+   "Autonomní společenství Baskicko",
+   "Ceuta",
+   "Extremadura",
+   "Galicie",
+   "Kantábrie",
+   "Kanárské ostrovy",
+   "Kastilie a León",
+   "Kastilie – La Mancha",
+   "Katalánsko",
+   "La Rioja",
+   "Madridské společenství",
+   "Melilla",
+   "Murcie",
+   "Navarra",
+   "Valencijské společenství",
+   "Španělské severoafrické državy"
+  ],
+  "cy": [
+   "Andalucía",
+   "Aragón",
+   "Asturias",
+   "Cantabria",
+   "Castilla y León",
+   "Castilla-La Mancha",
+   "Catalwnia",
+   "Ceuta",
+   "Cymuned Ymreolaethol Gwlad y Basg",
+   "Errioxa",
+   "Extremadura",
+   "Galisia",
+   "Madrid",
+   "Melilla",
+   "Murcia",
+   "Nafarroa",
+   "Valencia",
+   "Yr Ynysoedd Dedwydd"
+  ],
+  "da": [
+   "Andalusien",
+   "Aragonien",
+   "Asturien",
+   "Baskerlandet",
+   "Castilien og Leon",
+   "Castilien-La Mancha",
+   "Catalonien",
+   "Ceuta",
+   "De Kanariske Øer",
+   "Extremadura",
+   "Galicien",
+   "Kantabrien",
+   "La Rioja",
+   "Madrid",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Plazas de soberanía",
+   "Valencia"
+  ],
+  "de": [
+   "Andalusien",
+   "Aragonien",
+   "Asturien",
+   "Autonome Gemeinschaft Madrid",
+   "Balearische Inseln",
+   "Baskenland",
+   "Ceuta",
+   "Extremadura",
+   "Galicien",
+   "Kanarische Inseln",
+   "Kantabrien",
+   "Kastilien und León",
+   "Kastilien-La Mancha",
+   "Katalonien",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Plaza de soberanía",
+   "Region Murcia",
+   "Valencianische Gemeinschaft"
+  ],
+  "el": [
+   "Ανδαλουσία",
+   "Αραγωνία",
+   "Αστούριες",
+   "Βαλένθιανική κοινότητα",
+   "Γαλικία",
+   "Εξτρεμαδούρα",
+   "Θέουτα",
+   "Κανάριες Νήσοι",
+   "Κανταβρία",
+   "Καστίλλη και Λεόν",
+   "Καστίλλη-Λα Μάντσα",
+   "Καταλονία",
+   "Κοινότητα της Μαδρίτης",
+   "Λα Ριόχα",
+   "Μελίγια",
+   "Ναβάρρα",
+   "Περιοχή της Μούρθια",
+   "Χώρα των Βάσκων"
+  ],
+  "en": [
+   "Andalusia",
+   "Aragon",
+   "Asturias",
+   "Balearic Islands",
+   "Basque Country",
+   "Canary Islands",
+   "Cantabria",
+   "Castile and León",
+   "Castilla–La Mancha",
+   "Catalonia",
+   "Ceuta",
+   "Community of Madrid",
+   "Extremadura",
+   "Galicia",
+   "La Rioja",
+   "Melilla",
+   "Navarre",
+   "Region of Murcia",
+   "Valencian Community",
+   "plazas de soberanía"
+  ],
+  "eo": [
+   "Andaluzio",
+   "Aragono",
+   "Asturio",
+   "Balearoj",
+   "Ceŭto",
+   "Ekstremaduro",
+   "Eŭska Aŭtonoma Komunumo",
+   "Galegio",
+   "Hispana Nord-Afriko",
+   "Kanariaj insuloj",
+   "Kantabrio",
+   "Kastilio kaj Leono",
+   "Kastilio-Manĉo",
+   "Katalunio",
+   "Madrida Regiono",
+   "Melilo",
+   "Murcia Regiono",
+   "Navaro",
+   "Rioĥo",
+   "Valencilando"
+  ],
+  "es": [
+   "Andalucía",
+   "Aragón",
+   "Asturias",
+   "Canarias",
+   "Cantabria",
+   "Castilla y León",
+   "Castilla-La Mancha",
+   "Cataluña",
+   "Ceuta",
+   "Comunidad Valenciana",
+   "Comunidad de Madrid",
+   "Extremadura",
+   "Galicia",
+   "Islas Baleares",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "País Vasco",
+   "Región de Murcia",
+   "plaza de soberanía"
+  ],
+  "et": [
+   "Andaluusia",
+   "Aragón",
+   "Astuuria",
+   "Baski autonoomne piirkond",
+   "Castilla-León",
+   "Castilla–La Mancha",
+   "Ceuta",
+   "Extremadura",
+   "Galicia",
+   "Kanaari saared",
+   "Kantaabria",
+   "Kataloonia",
+   "La Rioja",
+   "Madridi autonoomne piirkond",
+   "Melilla",
+   "Murcia autonoomne piirkond",
+   "Navarra",
+   "Valencia autonoomne piirkond"
+  ],
+  "eu": [
+   "Afrika iparraldeko espainiar subiranotasuneko lurrak",
+   "Andaluzia",
+   "Aragoi",
+   "Asturiasko Printzerria",
+   "Balearrak",
+   "Ceuta",
+   "Errioxa",
+   "Euskal Autonomia Erkidegoa",
+   "Extremadura",
+   "Galizia",
+   "Gaztela eta Leon",
+   "Gaztela-Mantxa",
+   "Kanariak",
+   "Kantabria",
+   "Katalunia",
+   "Madrilgo Erkidegoa",
+   "Melilla",
+   "Murtziako Eskualdea",
+   "Nafarroa Garaia",
+   "Valentziako Erkidegoa"
+  ],
+  "fa": [
+   "آراگون",
+   "آستوریاس",
+   "اندلس",
+   "اکسترمادورا",
+   "بخش خودمختار والنسیا",
+   "جزایر قناری",
+   "سبته",
+   "سرزمین باسک",
+   "لاریخا",
+   "مادرید",
+   "ملیلیه",
+   "مورسیا",
+   "نابارا",
+   "پلاساس د سبرانیا",
+   "کاتالونیا",
+   "کاستیا و لئون",
+   "کاستیا-لامانچا",
+   "کانتابریا",
+   "گالیسیا"
+  ],
+  "fi": [
+   "Andalusia",
+   "Aragonia",
+   "Asturia",
+   "Baskimaa",
+   "Ceuta",
+   "Espanjan alueet Pohjois-Afrikassa",
+   "Extremadura",
+   "Galicia",
+   "Kanariansaaret",
+   "Kantabria",
+   "Kastilia ja León",
+   "Kastilia-La Mancha",
+   "Katalonia",
+   "La Rioja",
+   "Madrid",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Valencia"
+  ],
+  "fj": [
+   "Melilla"
+  ],
+  "fo": [
+   "Andalusia",
+   "Kanarisku oyggjarnar",
+   "Valencia"
+  ],
+  "fr": [
+   "Andalousie",
+   "Aragon",
+   "Asturies",
+   "Cantabrie",
+   "Castille-La Manche",
+   "Castille-et-León",
+   "Catalogne",
+   "Ceuta",
+   "Communauté valencienne",
+   "Estrémadure",
+   "Galice",
+   "La Rioja",
+   "Melilla",
+   "Navarre",
+   "Pays basque",
+   "Plazas de soberanía",
+   "communauté de Madrid",
+   "région de Murcie",
+   "Îles Baléares",
+   "îles Canaries"
+  ],
+  "ga": [
+   "An Andalúis",
+   "Asturies",
+   "Cantabria",
+   "Castilla y León",
+   "Castilla-La Mancha",
+   "Ceuta",
+   "Comhphobal Mhaidrid",
+   "Comhphobal Valencia",
+   "Extremadura",
+   "La Rioja",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Tír na mBascach Theas",
+   "an Aragóin",
+   "an Chatalóin",
+   "an Ghailís",
+   "na hOileáin Bhailéaracha",
+   "na hOileáin Chanáracha"
+  ],
+  "gl": [
+   "A Rioxa",
+   "Andalucía",
+   "Aragón",
+   "Asturias",
+   "Cantabria",
+   "Castela e León",
+   "Castela-A Mancha",
+   "Cataluña",
+   "Ceuta",
+   "Comunidade Valenciana",
+   "Comunidade de Madrid",
+   "Estremadura",
+   "Galicia",
+   "Illas Baleares",
+   "Illas Canarias",
+   "Melilla",
+   "Navarra",
+   "País Vasco",
+   "Praza de soberanía",
+   "Rexión de Murcia"
+  ],
+  "gn": [
+   "Andalusía",
+   "Aragón",
+   "Asturias",
+   "Castilla y León",
+   "Extremadura",
+   "Galicia",
+   "Katalúña",
+   "Múrisia",
+   "Tetãvore hekosãsóva Valensiagua"
+  ],
+  "gu": [
+   "અસ્ટુરિયાસ",
+   "કાન્તાબ્રિયા",
+   "કેનેરી આઈલેન્ડ",
+   "નાવારે",
+   "મુર્સિયા પ્રદેશ",
+   "મેલિલા",
+   "લા રિયોજા",
+   "વૅલેન્શિયા નો પ્રદેશ",
+   "સ્યુટા"
+  ],
+  "ha": [
+   "Andalusia",
+   "Canary Islands",
+   "Ceuta",
+   "Galicia",
+   "Katalunya"
+  ],
+  "he": [
+   "אנדלוסיה",
+   "אסטוריאס",
+   "אקסטרמדורה",
+   "אראגון",
+   "גליסיה",
+   "האיים הבלאריים",
+   "האיים הקנריים",
+   "ולנסיה",
+   "חבל הבסקים",
+   "לה ריוחה",
+   "מדריד",
+   "מורסיה",
+   "מלייה",
+   "נווארה",
+   "סאוטה",
+   "קטלוניה",
+   "קנטבריה",
+   "קסטיליה ולאון",
+   "קסטיליה-לה מנצ'ה",
+   "שטחי ריבונות ספרדית בצפון אפריקה"
+  ],
+  "hi": [
+   "अंडालूसिया",
+   "आरागोन",
+   "आस्तुरियास",
+   "एक्स्त्रेमादुरा",
+   "कंटैब्रिया",
+   "कातालोन्या",
+   "कास्तिया और लेओन",
+   "कास्तिया-ला मांचा",
+   "कैनरी द्वीपसमूह",
+   "गलिशिया",
+   "नाबारा",
+   "बास्क प्रदेश",
+   "मर्सिया",
+   "मेलिया",
+   "ला रियोख़ा",
+   "वैलेंसियाई समुदाय",
+   "सेउता",
+   "स्पेन-नियंत्रित उत्तर अफ़्रीकी क्षेत्र"
+  ],
+  "hr": [
+   "Andaluzija",
+   "Aragonija",
+   "Asturija",
+   "Baskija",
+   "Ceuta",
+   "Ekstremadura",
+   "Galicija",
+   "Kanari",
+   "Kantabrija",
+   "Kastilja i León",
+   "Kastilja-La Mancha",
+   "Katalonija",
+   "La Rioja",
+   "Melilla",
+   "Navara",
+   "Plazas de soberanía",
+   "Regija Murcia",
+   "Valencijska Zajednica",
+   "Zajednica Madrida"
+  ],
+  "ht": [
+   "Andalouzi",
+   "Aragon",
+   "Asturies",
+   "Canaries",
+   "Cantabrie",
+   "Castille-La Manche",
+   "Ceuta",
+   "Estremadure",
+   "Galisiya",
+   "Kastil ak Leon",
+   "Katalòy",
+   "La Rioja",
+   "Melilla",
+   "Murcie",
+   "Navarre",
+   "Peyi basque",
+   "Valence"
+  ],
+  "hu": [
+   "Andalúzia",
+   "Aragónia",
+   "Asztúria",
+   "Baszkföld",
+   "Ceuta",
+   "Extremadura",
+   "Galicia",
+   "Kantábria",
+   "Kanári-szigetek",
+   "Kasztília és León",
+   "Kasztília-La Mancha",
+   "Katalónia",
+   "La Rioja",
+   "Madrid tartomány",
+   "Melilla",
+   "Murcia tartomány",
+   "Navarra",
+   "Plaza de soberanía",
+   "Valencia"
+  ],
+  "hy": [
+   "Անդալուզիա",
+   "Աստուրիա",
+   "Արագոն",
+   "Բասկերի երկիր",
+   "Գալիսիա",
+   "Էստրեմադուրա",
+   "Կանարյան կղզիներ",
+   "Կանտաբրիա",
+   "Կաստիլիա և Լեոն",
+   "Կաստիլիա-Լա Մանչա",
+   "Կատալոնիա",
+   "Մադրիդ",
+   "Մելիլյա",
+   "Մուրսիա",
+   "Նավառա",
+   "Ռիոխա",
+   "Սեուտա",
+   "Վալենսիա"
+  ],
+  "id": [
+   "Andalusia",
+   "Aragon",
+   "Asturia",
+   "Castilla-La Mancha",
+   "Ceuta",
+   "Comunidad de Madrid",
+   "Extremadura",
+   "Galisia",
+   "Kantabria",
+   "Kastilia dan Leon",
+   "Katalonia",
+   "Kepulauan Balearic",
+   "Kepulauan Kanaria",
+   "Komunitas Otonom Basque",
+   "Komunitas Valensia",
+   "La Rioja",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "plazas de soberanía"
+  ],
+  "ig": [
+   "Basque Autonomous Community",
+   "Galisa",
+   "Navarre",
+   "Ugwuoba"
+  ],
+  "is": [
+   "Andalúsía",
+   "Aragon",
+   "Astúría",
+   "Baskaland",
+   "Ceuta",
+   "Extremadúra",
+   "Galisía",
+   "Kanaríeyjar",
+   "Kantabría",
+   "Kastilía-La Mancha",
+   "Kastilía-León",
+   "Katalónía",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Sjálfstjórnarhéraðið Madríd",
+   "Sjálfstjórnarhéraðið Múrsía",
+   "Valensía"
+  ],
+  "it": [
+   "Andalusia",
+   "Aragona",
+   "Asturie",
+   "Cantabria",
+   "Castiglia e León",
+   "Castiglia-La Mancia",
+   "Catalogna",
+   "Ceuta",
+   "Comunità Valenciana",
+   "Estremadura",
+   "Galizia",
+   "Isole Canarie",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Paesi Baschi",
+   "Plazas de soberanía",
+   "comunità di Madrid",
+   "isole Baleari",
+   "regione di Murcia"
+  ],
+  "ja": [
+   "アストゥリアス州",
+   "アラゴン州",
+   "アンダルシア州",
+   "エストレマドゥーラ州",
+   "カスティーリャ・ラ・マンチャ州",
+   "カスティーリャ・レオン州",
+   "カタルーニャ州",
+   "カナリア諸島",
+   "カンタブリア州",
+   "ガリシア州",
+   "セウタ",
+   "ナバラ州",
+   "バスク州",
+   "バレアレス諸島",
+   "バレンシア州",
+   "プラサス・デ・ソベラニア",
+   "マドリード州",
+   "ムルシア州",
+   "メリリャ",
+   "ラ・リオハ州"
+  ],
+  "ka": [
+   "ანდალუსია",
+   "არაგონი",
+   "ასტურია",
+   "ბასკეთი",
+   "გალისია",
+   "ესპანეთის სუვერენული ტერიტორიები",
+   "ესტრემადურა",
+   "ვალენსიის ავტონომიური გაერთიანება",
+   "კანარის კუნძულები",
+   "კანტაბრია",
+   "კასტილია და ლეონი",
+   "კასტილია-ლა მანჩა",
+   "კატალონია",
+   "ლა-რიოხა",
+   "მადრიდის ავტონომიური გაერთიანება",
+   "მელილია",
+   "მურსიის ავტონომიური გაერთიანება",
+   "ნავარა",
+   "სეუტა"
+  ],
+  "kk": [
+   "Андалусия",
+   "Арагон",
+   "Астурия",
+   "Басктар елі",
+   "Валенсия",
+   "Галисия",
+   "Канар аралдары",
+   "Кантабрия",
+   "Кастилия және Леон",
+   "Кастилия — Ла-Манча",
+   "Каталония",
+   "Мадрид",
+   "Мелилья",
+   "Мурсия",
+   "Наварра",
+   "Риоха",
+   "Сеута",
+   "Эстремадура"
+  ],
+  "kn": [
+   "ಆಸ್ಟೂರಿಯಸ್",
+   "ಕೆನರಿ ದ್ವೀಪಗಳು",
+   "ಕ್ಯಾಂಥಬ್ರಿಯಾ",
+   "ಕ್ಯಾಟಲೋನಿಯ",
+   "ನವಾರ್ರೆ",
+   "ಮರ್ಸಿಯ ಪ್ರದೇಶ",
+   "ಮೆಲಿಲ್ಲಾ",
+   "ಲಾ ರೈಜಾ",
+   "ಸಿಯುಟಾ"
+  ],
+  "ko": [
+   "갈리시아 지방",
+   "나바라 지방",
+   "라리오하 지방",
+   "마드리드 지방",
+   "멜리야",
+   "무르시아 지방",
+   "바스크 지방",
+   "발렌시아주",
+   "세우타",
+   "아라곤주",
+   "아스투리아스 지방",
+   "안달루시아주",
+   "에스트레마두라 지방",
+   "카나리아 제도",
+   "카스티야라만차 지방",
+   "카스티야이레온 지방",
+   "카탈루냐",
+   "칸타브리아 지방",
+   "플라사스 데 소베라니아"
+  ],
+  "ku": [
+   "Ceuta",
+   "Endulus",
+   "Galîsya",
+   "Giravên Balear",
+   "Giravên Qenariyê",
+   "Herêma Otonom a Baskî",
+   "Ketelonya",
+   "Melilla",
+   "Welatê Valensyayê"
+  ],
+  "ky": [
+   "Андалусия",
+   "Арагон",
+   "Астуриа",
+   "Басктар Өлкөсү",
+   "Галисия",
+   "Канария аралдары",
+   "Каталония",
+   "Мелилья",
+   "Сеута",
+   "Эстремаура"
+  ],
+  "lb": [
+   "Andalusien",
+   "Aragonien",
+   "Asturien",
+   "Autonom Gemeinschaft Baskeland",
+   "Autonom Gemeinschaft La Rioja",
+   "Autonom Gemeinschaft Madrid",
+   "Autonom Gemeinschaft Murcia",
+   "Autonom Gemeinschaft Valencia",
+   "Ceuta",
+   "Extremadura",
+   "Galicien",
+   "Kanaresch Inselen",
+   "Kantabrien",
+   "Kastilien-La Mancha",
+   "Kastilien-León",
+   "Katalounien",
+   "Melilla",
+   "Navarra"
+  ],
+  "lo": [
+   "ແຄວ້ນກາຕາໂລຍ",
+   "ແຄວ້ນວາລັງ",
+   "ແຄວ້ນແອສະຕະເຣມາດູ"
+  ],
+  "lt": [
+   "Andalūzija",
+   "Aragonas",
+   "Astūrija",
+   "Baskija",
+   "Estremadūra",
+   "Galisija",
+   "Kanarų salos",
+   "Kantabrija",
+   "Kastilija ir La Manča",
+   "Kastilija ir Leonas",
+   "Katalonija",
+   "La Riocha",
+   "Madridas",
+   "Melilja",
+   "Mursija",
+   "Navara",
+   "Seuta",
+   "Valensija"
+  ],
+  "lv": [
+   "Andalūzija",
+   "Aragona",
+   "Astūrija",
+   "Basku Zeme",
+   "Estremadura",
+   "Galisija",
+   "Kantabrija",
+   "Kanāriju Salas",
+   "Kastīlija un Leona",
+   "Kastīlija-Lamanča",
+   "Katalonija",
+   "Larjoha",
+   "Madrides apgabals",
+   "Melilja",
+   "Mursijas reģions",
+   "Navarra",
+   "Seuta",
+   "Valensijas apgabals"
+  ],
+  "mg": [
+   "Catalonia",
+   "Ceuta",
+   "Melilla",
+   "Nosy Kanaria"
+  ],
+  "mi": [
+   "Andalusia",
+   "Aragon",
+   "Asturias",
+   "Cantabria",
+   "Castile me León",
+   "Castile-La Mancha",
+   "Catalonia",
+   "Extremadura",
+   "Galicia",
+   "Islas Canarias",
+   "Madrid",
+   "Navarre"
+  ],
+  "mk": [
+   "Андалусија",
+   "Арагон",
+   "Астурија",
+   "Баскија",
+   "Валенсија",
+   "Галисија",
+   "Екстремадура",
+   "Канарски Острови",
+   "Кантабрија",
+   "Кастиља и Леон",
+   "Кастиља-Ла Манча",
+   "Каталонија",
+   "Ла Риоха",
+   "Мадрид",
+   "Мелиља",
+   "Мурсија",
+   "Навара",
+   "Сеута",
+   "Суверени територии на Шпанија"
+  ],
+  "ml": [
+   "ആൻഡലൂഷ്യ",
+   "കനേറി ദ്വീപുകൾ",
+   "കാറ്റലോണിയ",
+   "മെലില്ല"
+  ],
+  "mn": [
+   "Андалус орон",
+   "Арагон орон",
+   "Астур муж",
+   "Баск орон",
+   "Валенсийн Нийгэмлэг",
+   "Галиси",
+   "Канарын Арлууд",
+   "Кантабри",
+   "Кастили ба Леон",
+   "Кастили-Ла Манча",
+   "Каталон орон",
+   "Ла Риоха",
+   "Мадридын Өөртөө Засах Нийгэмлэг",
+   "Мелилья",
+   "Мурси",
+   "Наварра",
+   "Сеута",
+   "Эстремадура"
+  ],
+  "mr": [
+   "आंदालुसिया",
+   "आरागोन",
+   "आस्तुरियास",
+   "एस्त्रेमादुरा",
+   "कांताब्रिया",
+   "कातालोनिया",
+   "कास्तिया इ लेओन",
+   "कास्तिया-ला मांचा",
+   "कॅनरी द्वीपसमूह",
+   "गालिसिया",
+   "नाबारा",
+   "पाईज बास्को",
+   "माद्रिद",
+   "मुर्सिया",
+   "मेलिया",
+   "ला रियोहा",
+   "वालेन्सिया",
+   "सेउता"
+  ],
+  "ms": [
+   "Andalusia",
+   "Aragon",
+   "Asturias",
+   "Cantabria",
+   "Castile-La Mancha",
+   "Castile-León",
+   "Catalonia",
+   "Ceuta",
+   "Extremadura",
+   "Galicia",
+   "Kepulauan Canary",
+   "Komuniti Valencia",
+   "La Rioja",
+   "Madrid",
+   "Melilla",
+   "Navarre",
+   "Negara Basque",
+   "Wilayah Murcia"
+  ],
+  "mt": [
+   "Andalusija",
+   "Ceuta",
+   "Extremadura",
+   "Gżejjer Kanarji",
+   "Kastilja u León",
+   "Kastilja-La Mancha",
+   "Katalonja",
+   "Komunità ta' Madrid",
+   "Melilla",
+   "Pajjiż Bask"
+  ],
+  "my": [
+   "ကက်တလိုနီးယားနိုင်ငံ",
+   "ကနေရီကျွန်းစု"
+  ],
+  "nb": [
+   "Andalucía",
+   "Aragon",
+   "Asturias",
+   "Balearene",
+   "Baskerland",
+   "Cantabria",
+   "Castilla y León",
+   "Castilla-La Mancha",
+   "Catalonia",
+   "Ceuta",
+   "Extremadura",
+   "Galicia",
+   "Kanariøyene",
+   "La Rioja",
+   "Madrid",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Plazas de soberanía",
+   "Valencia"
+  ],
+  "ne": [
+   "क्यानरी द्विप",
+   "सेउटा"
+  ],
+  "nl": [
+   "Andalusië",
+   "Aragón",
+   "Asturië",
+   "Baskenland",
+   "Canarische Eilanden",
+   "Cantabrië",
+   "Castilië en León",
+   "Castilië-La Mancha",
+   "Catalonië",
+   "Ceuta",
+   "Extremadura",
+   "Galicië",
+   "La Rioja",
+   "Madrid",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Plazas de soberanía",
+   "Valenciaanse Gemeenschap"
+  ],
+  "pa": [
+   "ਕਾਤਾਲੋਨੀਆ"
+  ],
+  "pl": [
+   "Andaluzja",
+   "Aragonia",
+   "Asturia",
+   "Ceuta",
+   "Estremadura",
+   "Galicja",
+   "Hiszpańskie posiadłości w Afryce Północnej",
+   "Kantabria",
+   "Kastylia i León",
+   "Kastylia-La Mancha",
+   "Katalonia",
+   "Kraj Basków",
+   "La Rioja",
+   "Madryt",
+   "Melilla",
+   "Murcja",
+   "Nawarra",
+   "Walencja",
+   "Wyspy Kanaryjskie"
+  ],
+  "ps": [
+   "باسک سيمه",
+   "سیوتا",
+   "ملیلیه",
+   "کاتالونيا"
+  ],
+  "pt": [
+   "Andaluzia",
+   "Aragão",
+   "Astúrias",
+   "Cantábria",
+   "Canárias",
+   "Castela e Leão",
+   "Castela-Mancha",
+   "Catalunha",
+   "Ceuta",
+   "Comunidade Autónoma do País Basco",
+   "Comunidade Valenciana",
+   "Comunidade de Madrid",
+   "Estremadura",
+   "Galiza",
+   "La Rioja",
+   "Melilha",
+   "Melilla",
+   "Navarra",
+   "Região de Múrcia",
+   "plazas de soberanía"
+  ],
+  "qu": [
+   "Andalusiya",
+   "Aragun",
+   "Galisya",
+   "Ikstrimadura",
+   "Kanarya wat'akuna",
+   "Kantawriya",
+   "Kastilla Liyunpas",
+   "Kastilla Manchapas",
+   "Katalunya",
+   "La Rioja",
+   "Madrid suyu",
+   "Melilla",
+   "Murcia suyu",
+   "Nawarra",
+   "Siwta",
+   "Valencia suyu",
+   "Yuskadi"
+  ],
+  "ro": [
+   "Andaluzia",
+   "Aragon",
+   "Asturia",
+   "Cantabria",
+   "Castilia și León",
+   "Castilia-La Mancha",
+   "Catalonia",
+   "Ceuta",
+   "Comunitatea Autonomă a Țării Basce",
+   "Comunitatea Valenciană",
+   "Extremadura",
+   "Galicia",
+   "Insulele Baleare",
+   "Insulele Canare",
+   "La Rioja",
+   "Madrid",
+   "Melilla",
+   "Navarra",
+   "plazas de soberanía",
+   "regiunea Murcia"
+  ],
+  "ru": [
+   "Андалусия",
+   "Арагон",
+   "Астурия",
+   "Балеарские Острова",
+   "Валенсия",
+   "Галисия",
+   "Канарские острова",
+   "Кантабрия",
+   "Кастилия и Леон",
+   "Кастилия-Ла-Манча",
+   "Каталония",
+   "Мадрид",
+   "Мелилья",
+   "Мурсия",
+   "Наварра",
+   "Риоха",
+   "Сеута",
+   "Страна Басков",
+   "Суверенные территории Испании",
+   "Эстремадура"
+  ],
+  "sd": [
+   "اندلس",
+   "قستاليا-لا مانشا",
+   "ڪيٽالونيا"
+  ],
+  "si": [
+   "අස්ටුරියස්",
+   "කැටලෝනියා",
+   "කැනරි දූපත්",
+   "කැන්ටබ්රියා",
+   "නවරේ",
+   "ප්ලාසාස් ඩි සොබෙරානියා",
+   "මුරිකා කලාපය",
+   "මෙලිල්ලා",
+   "ලා රයෝජා",
+   "සියුටා"
+  ],
+  "sk": [
+   "Andalúzia",
+   "Aragónsko",
+   "Astúria",
+   "Baleáry",
+   "Baskicko",
+   "Ceuta",
+   "Extremadura",
+   "Galícia",
+   "Kantábria",
+   "Kanárske ostrovy",
+   "Kastília a León",
+   "Katalánsko",
+   "La Rioja",
+   "Madridské spoločenstvo",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Valencijské spoločenstvo"
+  ],
+  "sl": [
+   "Andaluzija",
+   "Aragonija",
+   "Asturija",
+   "Avtonomna skupnost Madrid",
+   "Baleari",
+   "Baskija",
+   "Ceuta",
+   "Estremadura",
+   "Galicija",
+   "Kanarski otoki",
+   "Kantabrija",
+   "Kastilija - Manča",
+   "Kastilija in Leon",
+   "Katalonija",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Regija Murcia",
+   "Valencijska dežela",
+   "plazas de soberanía"
+  ],
+  "sm": [
+   "Katalonia"
+  ],
+  "sn": [
+   "Katalonya"
+  ],
+  "so": [
+   "Katalooniya"
+  ],
+  "sq": [
+   "Andalusia",
+   "Aragon",
+   "Asturias",
+   "Baskia",
+   "Cantabria",
+   "Castile dhe León",
+   "Castilla-La Mancha",
+   "Ceuta",
+   "Extremadura",
+   "Galicia",
+   "Ishujt Balearik",
+   "Ishujt Kanare",
+   "Katalonia",
+   "Komuniteti i Madridit",
+   "Komuniteti i Valencias",
+   "La Rioja",
+   "Melilla",
+   "Navarre",
+   "Rajoni Murcia"
+  ],
+  "sr": [
+   "Андалузија",
+   "Арагон",
+   "Баскија",
+   "Валенсијанска Покрајина",
+   "Галиција",
+   "Екстремадура",
+   "Канарска острва",
+   "Кантабрија",
+   "Кастиља и Леон",
+   "Кастиља-Ла Манча",
+   "Каталонија",
+   "Кнежевина Астурија",
+   "Мелиља",
+   "Навара",
+   "Покрајина Мадрид",
+   "Регион Мурсија",
+   "Риоха",
+   "Сеута",
+   "Шпанске суверене територије"
+  ],
+  "st": [
+   "Canarias"
+  ],
+  "sv": [
+   "Andalusien",
+   "Aragonien",
+   "Asturien",
+   "Balearerna",
+   "Ceuta",
+   "Extremadura",
+   "Galicien",
+   "Kanarieöarna",
+   "Kantabrien",
+   "Kastilien och León",
+   "Kastilien-La Mancha",
+   "Katalonien",
+   "La Rioja",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Plazas de soberanía",
+   "Regionen Baskien",
+   "Valencia",
+   "regionen Madrid"
+  ],
+  "sw": [
+   "Andalusia",
+   "Aragon",
+   "Asturias",
+   "Cantabria",
+   "Castilia na León",
+   "Castilla–La Mancha",
+   "Catalonia",
+   "Ceuta",
+   "Extremadura",
+   "Galicia",
+   "Jimbo la Madrid",
+   "Jimbo la Murcia",
+   "Jimbo la Valencia",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Visiwa vya Kanari"
+  ],
+  "ta": [
+   "அந்தாலூசியா",
+   "அரகொன்",
+   "ஆதூரியா",
+   "கலீசியா",
+   "காத்தலோனியா",
+   "காந்தாபிரியா",
+   "கேனரி தீவுகள்",
+   "சியூடா",
+   "நவரரே",
+   "பாசுக்கு நாடு",
+   "முற்சியா பகுதி",
+   "மெலில்லா",
+   "லா ரியோஜ",
+   "வளன்சியான் மாநிலம்"
+  ],
+  "te": [
+   "అస్టూరియాస్",
+   "కాంటాబ్రియా",
+   "కానరీ ద్వీపములు",
+   "గలిసియా",
+   "నవార్",
+   "ముర్సియా ప్రాంతం",
+   "మెలిల్లా",
+   "లా రియోజా",
+   "సియూటా"
+  ],
+  "tg": [
+   "Андалусия",
+   "Каталония",
+   "Мадрид",
+   "Мелила",
+   "Орогун"
+  ],
+  "th": [
+   "ปลาซัสเดโซเบรานิอา",
+   "เซวตา",
+   "เมลียา",
+   "แคว้นกันตาเบรีย",
+   "แคว้นกัสติยา-ลามันชา",
+   "แคว้นกัสติยาและเลออน",
+   "แคว้นกาตาลุญญา",
+   "แคว้นกานาเรียส",
+   "แคว้นกาลิเซีย",
+   "แคว้นนาวาร์",
+   "แคว้นบาเลนเซีย",
+   "แคว้นประเทศบาสก์",
+   "แคว้นภูมิภาคมูร์เซีย",
+   "แคว้นมาดริด",
+   "แคว้นลาริโอฆา",
+   "แคว้นอันดาลูซิอา",
+   "แคว้นอัสตูเรียส",
+   "แคว้นอารากอน",
+   "แคว้นเอซเตรมาดูรา"
+  ],
+  "tk": [
+   "Kanar adalary",
+   "Kataloniýa"
+  ],
+  "tl": [
+   "Andalucía",
+   "Aragón",
+   "Asturias",
+   "Bayang Basko",
+   "Canarias",
+   "Cantabria",
+   "Castilla y León",
+   "Castilla-La Mancha",
+   "Catalunya",
+   "Ceuta",
+   "Comunidad Valenciana",
+   "Extremadura",
+   "Galicia",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Pamayanan ng Madrid",
+   "Plaza de soberanía",
+   "Rehiyon ng Murcia"
+  ],
+  "to": [
+   "Fonua Pesikī",
+   "Kalisīa",
+   "Kanitāpilia",
+   "Kasitile mo Leone",
+   "Kasitile–La Manisia",
+   "Katalōnia",
+   "La Liōha",
+   "Mūsia",
+   "Navalā",
+   "ʻAlakoni",
+   "ʻAnitelūsia",
+   "ʻAsitūliasi",
+   "ʻEkisitulimātūla",
+   "ʻOtu Motu Kanēli",
+   "ʻOtu Motu Palialiki"
+  ],
+  "tr": [
+   "Aragon",
+   "Asturies",
+   "Bask Bölgesi",
+   "Ekstremadura",
+   "Endülüs",
+   "Galiçya",
+   "Kanarya Adaları",
+   "Kantabria",
+   "Kastilya ve Leon",
+   "Kastilya-La Mancha",
+   "Katalonya",
+   "La Rioja",
+   "Madrid Topluluğu",
+   "Melilla",
+   "Murcia",
+   "Navarra",
+   "Plazas de soberanía",
+   "Sebte",
+   "Valensiya Topluluğu"
+  ],
+  "tt": [
+   "Арагон",
+   "Астурия",
+   "Балеар утраулары",
+   "Басклар Иле",
+   "Валенсия (автономияле төбәк)",
+   "Галисия",
+   "Испания суверен территорияләре",
+   "Канар утраулары",
+   "Кантабрия",
+   "Кастилия һәм Леон",
+   "Кастилья-Ла-Манча",
+   "Каталония",
+   "Ла-Риоха",
+   "Мадрид (автономияле төбәк)",
+   "Мелилья",
+   "Мурсия (автономияле төбәк)",
+   "Наварра",
+   "Сеута",
+   "Эстремадура",
+   "Әндәлүс"
+  ],
+  "ug": [
+   "Andalusiye",
+   "كاتالونىيە"
+  ],
+  "uk": [
+   "Андалусія",
+   "Арагон",
+   "Астурія",
+   "Балеарські острови",
+   "Валенсія",
+   "Галісія",
+   "Естремадура",
+   "Канарські острови",
+   "Кантабрія",
+   "Кастилія і Леон",
+   "Кастилія-Ла-Манча",
+   "Каталонія",
+   "Країна Басків",
+   "Ла-Ріоха",
+   "Мелілья",
+   "Мурсія",
+   "Наварра",
+   "Сеута",
+   "Суверенні території Іспанії",
+   "комунідад Мадрид"
+  ],
+  "ur": [
+   "اراغون",
+   "استوریاس",
+   "اندلوسیا",
+   "اکستریمادورا",
+   "باسک ملک",
+   "جزائر کناری",
+   "خطۂ مرسیہ",
+   "خود مختار مقامات",
+   "سبته",
+   "قشتالہ اور لیون",
+   "لا ریوخا",
+   "ملیلہ",
+   "میدرد کمیونٹی",
+   "ناوار",
+   "ویلنسیائی کمیونٹی",
+   "کاتالونیا",
+   "کاستیا-لا مانچا",
+   "کانتابریا",
+   "گالیسیا"
+  ],
+  "uz": [
+   "Andalusiya",
+   "Aragon",
+   "Asturiya",
+   "Basklar mamlakati",
+   "Cantabria",
+   "Castilla y León",
+   "Castilla-La Mancha",
+   "Extremadura",
+   "Galisiya",
+   "Kanar orollari",
+   "Kataloniya",
+   "La Rioja",
+   "Madrid",
+   "Murcia",
+   "Navarra",
+   "Seuta",
+   "Valencialar mamlakati"
+  ],
+  "vi": [
+   "Andalusia",
+   "Aragon",
+   "Asturies",
+   "Cantabria",
+   "Castile-La Mancha",
+   "Castilla và León",
+   "Catalunya",
+   "Ceuta",
+   "Cộng đồng Madrid",
+   "Cộng đồng Valencia",
+   "Extremadura",
+   "Galicia",
+   "La Rioja",
+   "Melilla",
+   "Navarra",
+   "Plazas de soberanía",
+   "Quần đảo Canaria",
+   "Vùng Murcia",
+   "Xứ Basque"
+  ],
+  "xh": [
+   "Iziqithi zeCanary"
+  ],
+  "yo": [
+   "Ceuta",
+   "Melilla",
+   "Plazas de soberanía",
+   "Àwọn Erékùṣù Kánárì"
+  ],
+  "zh": [
+   "亞拉岡",
+   "休达",
+   "休達",
+   "加利西亚自治区",
+   "加利西亞自治區",
+   "加泰罗尼亚自治区",
+   "加泰羅尼亞自治區",
+   "加納利群島",
+   "加那利群岛",
+   "卡斯提亞-拉曼查自治區",
+   "卡斯蒂利亚-拉曼查自治区",
+   "卡斯蒂利亚-莱昂自治区",
+   "卡斯蒂利亞-萊昂自治區",
+   "坎塔布里亚自治区",
+   "坎塔布里亞自治區",
+   "埃斯特雷馬杜拉自治區",
+   "埃斯特雷马杜拉自治区",
+   "安达卢西亚",
+   "安達盧西亞",
+   "巴伦西亚自治区",
+   "巴斯克地区自治区",
+   "巴斯克地區自治區",
+   "拉里奥哈自治区",
+   "拉里奧哈自治區",
+   "梅利利亚",
+   "瓦倫西亞自治區",
+   "穆尔西亚自治区",
+   "穆爾西亞自治區",
+   "纳瓦拉自治区",
+   "西属主权地",
+   "西屬主權地",
+   "阿拉贡",
+   "阿斯图里亚斯自治区",
+   "阿斯圖里亞斯自治區",
+   "馬德里自治區",
+   "马德里自治区",
+   "麥里亞"
+  ],
+  "zu": [
+   "Ceuta",
+   "IMelilla",
+   "Iziqhingi iKhaneli",
+   "Plazas de soberanía"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sevilla",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "am": [
+   "ማላጋ",
+   "ማድሪድ",
+   "ሰቪያ",
+   "ቢልባው",
+   "ባርሴሎና",
+   "ባያዶሊድ",
+   "ቫለንሲያ",
+   "ካርታሔና",
+   "ኮርዶባ",
+   "ዛራጎዛ",
+   "ግራናዳ"
+  ],
+  "ar": [
+   "إشبيلية",
+   "بادالونا",
+   "برشلونة",
+   "بلباو",
+   "بلد الوليد",
+   "بلنسية",
+   "تاراسا",
+   "ساباديل",
+   "سرقسطة",
+   "غرناطة",
+   "فيتوريا-غاستيز",
+   "قرجيطة",
+   "قرطاجنة",
+   "قرطبة",
+   "قُرطبة",
+   "لاس بالماس دي غران كناريا",
+   "لقنت",
+   "لوسبيتاليت دي يوبريغات",
+   "مالقة",
+   "مجريط",
+   "مدريد",
+   "مرسية",
+   "ميورقة"
+  ],
+  "ay": [
+   "Barcelona",
+   "Bilbao",
+   "Córdoba",
+   "Granada",
+   "Madrid",
+   "Málaga",
+   "Sevilla",
+   "Valencia",
+   "Vitoria",
+   "Zaragoza"
+  ],
+  "az": [
+   "Alikante",
+   "Barselona",
+   "Bilbao",
+   "Kordova",
+   "La Korunya",
+   "Las-Palmas-de-Qran-Kanariya",
+   "Madrid",
+   "Malaqa",
+   "Mursiya",
+   "Palma-de-Malyorka",
+   "Qranada",
+   "Saraqosa",
+   "Sevilya",
+   "Terrassa",
+   "Valensiya",
+   "Valyadolid",
+   "Vitoriya-Qasteys"
+  ],
+  "be": [
+   "Алікантэ",
+   "Аспіталет-дэ-Льябрэгат",
+   "Бадалона",
+   "Барселона",
+   "Більбаа",
+   "Валенсія",
+   "Вальядалід",
+   "Віторыя",
+   "Гранада",
+   "Картахена",
+   "Кордава",
+   "Ла-Карунья",
+   "Лас-Пальмас",
+   "Мадрыд",
+   "Мадрыд-сіці",
+   "Малага",
+   "Мурсія",
+   "Пальма-дэ-Мальёрка",
+   "Сабадэль",
+   "Сарагоса",
+   "Севілья",
+   "Сэвільля",
+   "Тэраса"
+  ],
+  "bg": [
+   "Аликанте",
+   "Бадалона",
+   "Барселона",
+   "Билбао",
+   "Валенсия",
+   "Валядолид",
+   "Витория-Гастейс",
+   "Гранада",
+   "Картахена",
+   "Кордоба",
+   "Ла Коруня",
+   "Лас Палмас де Гран Канария",
+   "Мадрид",
+   "Малага",
+   "Мурсия",
+   "Оспиталет де Льобрегат",
+   "Палма де Майорка",
+   "Сабадел",
+   "Сарагоса",
+   "Севиля",
+   "Тараса"
+  ],
+  "bn": [
+   "আ কোরুনিয়া",
+   "কর্দোবা",
+   "কার্টাগেনা",
+   "গ্রানাদা",
+   "জারাগোজা",
+   "তেরেসা",
+   "পালমা",
+   "বার্সেলোনা",
+   "বিলবাও",
+   "ব্যাডালুনা",
+   "ভালেনসিয়া",
+   "ভাল্লাদোলিদ",
+   "ভিটোরিয়া-গ্যাস্টেজ",
+   "মাদ্রিদ",
+   "মালাগা",
+   "মুর্সিয়া",
+   "লাস পালমাস দে গ্রান কানারিয়া",
+   "সাবাদেল",
+   "সেভিল"
+  ],
+  "bo": [
+   "བྷར་སེ་ལོ་ནཱ།",
+   "མ་ད་རིད།"
+  ],
+  "bs": [
+   "Alicante",
+   "Barcelona",
+   "Bilbao",
+   "Córdoba",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sevilla",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "ca": [
+   "Alacant",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Ciutat de Valladolid",
+   "Ciutat de València",
+   "Còrdova",
+   "Granada",
+   "Las Palmas de Gran Canaria",
+   "Las Palmas de Gran Canària",
+   "Madrid",
+   "Màlaga",
+   "Múrcia",
+   "Palma",
+   "Sabadell",
+   "Saragossa",
+   "Sevilla",
+   "Terrassa",
+   "Valladolid",
+   "València",
+   "Vila de Madrid",
+   "Vitòria",
+   "Xixón",
+   "ciutat de Còrdova",
+   "ciutat de Málaga",
+   "ciutat de Sevilla",
+   "l'Hospitalet de Llobregat",
+   "la Corunya"
+  ],
+  "ckb": [
+   "بارسێلۆنا",
+   "بیلباو",
+   "سێڤیلیا",
+   "سەرەگۆسا",
+   "لا کۆرونیا",
+   "مەدرید",
+   "مەلەگا",
+   "پالما، مایۆرکا",
+   "ڤالێنسیا",
+   "ڤایادۆلید",
+   "کۆردۆبا",
+   "گرانادا"
+  ],
+  "cs": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Malaga",
+   "Murcia",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrasa",
+   "Valencie",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "cy": [
+   "A Coruña",
+   "Alacante",
+   "Badalona",
+   "Barcelona",
+   "Bilbo",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza",
+   "l'Hospitalet de Llobregat"
+  ],
+  "da": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "de": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "Las Palmas de Gran Canaria",
+   "L’Hospitalet de Llobregat",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Málaga Stadt",
+   "Palma",
+   "Sabadell",
+   "Saragossa",
+   "Sevilla",
+   "Stadt Madrid",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Xixón",
+   "Zaragoza"
+  ],
+  "el": [
+   "Α Κορούνια",
+   "Αλικάντε",
+   "Βαγιαδολίδ",
+   "Βαλένθια",
+   "Βαρκελώνη",
+   "Βιτόρια-Γκαστέις",
+   "Γρανάδα",
+   "Καρθαγένη",
+   "Κόρδοβα",
+   "Λ'Οσπιταλέτ ντε Λιομπρεγάτ",
+   "Λας Πάλμας ντε Γκραν Κανάρια",
+   "Μάλαγα",
+   "Μαδρίτη",
+   "Μούρθια",
+   "Μπαδαλόνα",
+   "Μπιλμπάο",
+   "Πάλμα ντε Μαγιόρκα",
+   "Σαβαδέλ",
+   "Σαραγόσα",
+   "Σεβίλλη",
+   "Τεράσα"
+  ],
+  "en": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "City of Valencia",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Madrid city",
+   "Murcia",
+   "Málaga",
+   "Málaga City",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Seville",
+   "Seville city",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Valladolid city",
+   "Vitoria-Gasteiz",
+   "Xixón City",
+   "Zaragoza"
+  ],
+  "eo": [
+   "Alakanto",
+   "Badalona",
+   "Barcelono",
+   "Bilbao",
+   "Granado",
+   "Kartaĥeno",
+   "Kordovo",
+   "Korunjo",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrido",
+   "Malago",
+   "Murcio",
+   "Palma de Majorko",
+   "Sabadell",
+   "Sevilo",
+   "Terrassa",
+   "Urbo de Zaragozo",
+   "Valadolido",
+   "Valencio",
+   "Vitorio",
+   "Zaragozo"
+  ],
+  "es": [
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Ciudad de Madrid",
+   "Ciudad de Sevilla",
+   "Ciudad de Valladolid",
+   "Córdoba",
+   "Gijón",
+   "Granada",
+   "Hospitalet de Llobregat",
+   "La Coruña",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Tarrasa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "Zaragoza",
+   "ciudad de Málaga"
+  ],
+  "et": [
+   "A Coruña",
+   "Alicante",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "eu": [
+   "Alacant",
+   "Badalona",
+   "Bartzelona",
+   "Bilbo",
+   "Cartagena",
+   "Coruña",
+   "Gasteiz",
+   "Gijón",
+   "Granada",
+   "Kordoba",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas Kanaria Handikoa",
+   "Madril",
+   "Madrilgo hiria",
+   "Murtzia",
+   "Málaga",
+   "Palma Mallorcakoa",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valentzia",
+   "Valladolid",
+   "Zaragoza"
+  ],
+  "fa": [
+   "آلیکانته",
+   "بادالنا",
+   "بارسلون",
+   "بیتوریا",
+   "بیلبائو",
+   "تراسسا",
+   "سابادی",
+   "ساراگوسا",
+   "سبیا",
+   "لا هسپیتالت د یبرگات",
+   "لاس پالماس",
+   "لاکرونیا",
+   "مادرید",
+   "مالاگا",
+   "مورسیا",
+   "والادولید",
+   "والنسیا",
+   "پالما د مایورکا",
+   "کارتاگنا",
+   "کوردوبا",
+   "گرانادا"
+  ],
+  "fi": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "Las Palmas de Gran Canaria",
+   "L’Hospitalet de Llobregat",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "fj": [
+   "Barcelona",
+   "Madrid"
+  ],
+  "fo": [
+   "Barcelona",
+   "Madrid"
+  ],
+  "fr": [
+   "Alicante",
+   "Badalone",
+   "Barcelone",
+   "Bilbao",
+   "Carthagène",
+   "Cordoue",
+   "Grenade",
+   "L'Hospitalet de Llobregat",
+   "La Corogne",
+   "Las Palmas de Gran Canaria",
+   "Las Palmas de Grande Canarie",
+   "Madrid",
+   "Malaga",
+   "Murcie",
+   "Palma",
+   "Sabadell",
+   "Saragosse",
+   "Sevilla",
+   "Séville",
+   "Terrassa",
+   "Valence",
+   "Valladolid",
+   "Ville de Madrid",
+   "Ville de Málaga",
+   "Ville de Saragosse",
+   "Vitoria-Gasteiz",
+   "ville de Valence"
+  ],
+  "ga": [
+   "A Coruña",
+   "Alacant",
+   "An Vaileinse",
+   "Badalona",
+   "Barcelona",
+   "Bilbo",
+   "Cartagena",
+   "Cathair Málaga",
+   "Cathair Sevilla",
+   "Cathair Valladolid",
+   "Cathair Xixón",
+   "Cathair Zaragoza",
+   "Córdoba",
+   "Gasteiz",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Maidrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valladolid",
+   "València",
+   "Zaragoza"
+  ],
+  "gl": [
+   "A Coruña",
+   "Alacant",
+   "As Palmas de Gran Canaria",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartaxena",
+   "Cidade de Valladolid",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Terrasa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "Xixón",
+   "Zaragoza",
+   "cidade de Madrid"
+  ],
+  "gn": [
+   "A Coruña",
+   "Barcelona",
+   "L'Hospitalet de Llobregat",
+   "Madrid",
+   "Palma",
+   "Saragósa",
+   "Vitoria-Gasteiz"
+  ],
+  "gu": [
+   "એ કોરુના",
+   "કાર્ટેજેના",
+   "કોર્ડોબા",
+   "ગ્રેનાડા",
+   "ઝારાગોઝા",
+   "ટેરેસા",
+   "પાલ્મા",
+   "બાડાલોના",
+   "બાર્સિલોના",
+   "બિલ્બાઓ",
+   "માલાગા",
+   "મુર્સિયા",
+   "મેડ્રિડ",
+   "લાસ પાલ્માસ દે ગ્રેન કેનરિયા",
+   "વાલાડોલિદ",
+   "વિટોરીયા-ગેસ્ટીઝ",
+   "વેલેન્સિયા",
+   "સબાડેલ",
+   "સેવિલે"
+  ],
+  "ha": [
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena, Spain",
+   "Granada",
+   "Madrid",
+   "Malaga",
+   "Palma de Mayorka",
+   "Sevilla",
+   "Valencia",
+   "Zaragoza"
+  ],
+  "he": [
+   "אליקנטה",
+   "בדאלונה",
+   "בילבאו",
+   "ברצלונה",
+   "גרנדה",
+   "ואיאדוליד",
+   "ויטוריה",
+   "ולנסיה",
+   "טראסה",
+   "ל'אוספיטלט דה ליוברגט",
+   "לאס פאלמס דה גראן קנריה",
+   "לה קורוניה",
+   "מאלגה",
+   "מדריד",
+   "מורסיה",
+   "סבאדל",
+   "סביליה",
+   "סרגוסה",
+   "פלמה דה מיורקה",
+   "קורדובה",
+   "קרטחנה"
+  ],
+  "hi": [
+   "अलिकांते",
+   "ए करुन्य",
+   "कार्ताख़ेना",
+   "कोर्दोबा",
+   "खीशोन शहर",
+   "ग्रानादा",
+   "तरासा",
+   "पाल्मा",
+   "बदलोना",
+   "बायादोलिद",
+   "बार्सिलोना",
+   "बिलबाओ",
+   "मद्रिद",
+   "मर्सिया",
+   "मालागा",
+   "मैड्रिड शहर",
+   "लॉस पामास दे ग्रान कैनरिया",
+   "वायादोलिद नगर",
+   "वालेंसिया / वालेंसिया",
+   "विटोरिया-गास्टिज",
+   "सरागोसा",
+   "साबाडेल",
+   "सारागोसा",
+   "सेबिया",
+   "सेविले शहर"
+  ],
+  "hr": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sevilla",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gazteiz",
+   "Zaragoza"
+  ],
+  "ht": [
+   "Baselòn",
+   "Bilbao",
+   "Cordoue",
+   "Grenade",
+   "Madrid"
+  ],
+  "hu": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "Las Palmas de Gran Canaria",
+   "L’Hospitalet de Llobregat",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "hy": [
+   "Ալիկանտե",
+   "Բադալոնա",
+   "Բարսելոնա",
+   "Բիլբաո",
+   "Գրանադա",
+   "Լա Կորունյա",
+   "Լաս Պալմաս դե Գրան Կանարիա",
+   "Կորդովա",
+   "Մադրիդ",
+   "Մալագա",
+   "Մուրսիա",
+   "Նոր Կարթագեն",
+   "Պալմա դե Մալյորկա",
+   "Սաբադել",
+   "Սարագոսա",
+   "Սևիլյա",
+   "Վալենսիա",
+   "Վալյադոլիդ",
+   "Վիտորիա",
+   "Տեռասա",
+   "Օսպիտալետ դե Լյոբրեգատ"
+  ],
+  "id": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Granada",
+   "Kordoba",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "Zaragoza"
+  ],
+  "is": [
+   "A Coruña",
+   "Alicante",
+   "Barselóna",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madríd",
+   "Malaga",
+   "Murcia",
+   "Palma de Mallorca",
+   "Saragossa",
+   "Sevilla",
+   "Terrassa",
+   "Valladolid",
+   "València",
+   "Vitoria-Gasteiz"
+  ],
+  "it": [
+   "Alicante",
+   "Badalona",
+   "Barcellona",
+   "Bilbao",
+   "Cartagena",
+   "Cordova",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "La Coruña",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Malaga",
+   "Murcia",
+   "Palma di Maiorca",
+   "Sabadell",
+   "Saragozza",
+   "Sevilla",
+   "Siviglia",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "città di Valencia"
+  ],
+  "ja": [
+   "アリカンテ",
+   "ア・コルーニャ",
+   "カルタヘナ",
+   "グラナダ",
+   "コルドバ",
+   "サバデイ",
+   "サラゴサ",
+   "セビリア",
+   "タラサ",
+   "バダロナ",
+   "バリャドリッド",
+   "バルセロナ",
+   "バレンシア",
+   "パルマ・デ・マヨルカ",
+   "ビトリア＝ガステイス",
+   "ビルバオ",
+   "マドリード",
+   "マラガ",
+   "ムルシア",
+   "ラス・パルマス・デ・グラン・カナリア",
+   "ルスピタレート・ダ・リュブラガート"
+  ],
+  "ka": [
+   "ალიკანტე",
+   "ბადალონა",
+   "ბარსელონა",
+   "ბილბაო",
+   "გრანადა",
+   "ვალენსია",
+   "ვალიადოლიდი",
+   "ვიტორია",
+   "კარტახენა",
+   "კორდობა",
+   "ლა-კორუნია",
+   "ლას-პალმასი",
+   "მადრიდი",
+   "მალაგა",
+   "მურსია",
+   "ოსპიტალეტი",
+   "პალმა",
+   "საბადელი",
+   "სარაგოსა",
+   "სევილია",
+   "ტერასა"
+  ],
+  "kk": [
+   "Аликанте",
+   "Бадалона",
+   "Барселона",
+   "Бильбао",
+   "Валенсия",
+   "Вальядолид",
+   "Витория",
+   "Гранада",
+   "Картахена",
+   "Кордоба",
+   "Ла-Корунья",
+   "Мадрид",
+   "Малага",
+   "Мурсия",
+   "Оспиталет",
+   "Пальма-де-Майорка",
+   "Сабадель",
+   "Сарагоса",
+   "Севилья",
+   "Терраса"
+  ],
+  "kl": [
+   "Madrid"
+  ],
+  "kn": [
+   "ಎ ಕೊರುನಾ",
+   "ಕಾರ್ಟೆಜಿನಾ",
+   "ಕಾರ್ಡೊಬ",
+   "ಗ್ರಾನಡಾ",
+   "ಜರಾಗೊಝಾ",
+   "ಟೆರ್ರಾಸ್ಸಾ",
+   "ಪಾಲ್ಮಾ",
+   "ಬಡಲೋನಿಯ",
+   "ಬಾರ್ಸಿಲೋನಾ",
+   "ಬಿತೋರಿಯಾ-ಗಾಸ್ತೇಯ್ಸ್",
+   "ಬಿಲ್ಬಾವ್",
+   "ಮಡ್ರಿಡ್",
+   "ಮಾಲಗ",
+   "ಮುರ್ಸಿಯಾ",
+   "ಲಾಸ್ ಪಾಮಸ್ ಡೇ ಗ್ರಾನ್ ಕ್ಯಾನರಿಯ",
+   "ವಲೆನ್ಶಿಯಾ",
+   "ವಲ್ಲದೋಲೈಡ್",
+   "ಸಬಡೆಲ್",
+   "ಸೆವಿಲ್ಲೆ"
+  ],
+  "ko": [
+   "그라나다",
+   "라스팔마스 데 그란 카나리아",
+   "라코루냐",
+   "루스피탈레트데류브레가트",
+   "마드리드",
+   "말라가",
+   "무르시아",
+   "바달로나",
+   "바르셀로나",
+   "바야돌리드",
+   "발렌시아",
+   "비토리아",
+   "빌바오",
+   "사라고사",
+   "사라고사시",
+   "사바델",
+   "세비야",
+   "알리칸테",
+   "카르타헤나",
+   "코르도바",
+   "테라사",
+   "팔마데마요르카"
+  ],
+  "ku": [
+   "Barselona",
+   "Granada",
+   "Kordoba",
+   "Madrîd",
+   "Palma",
+   "Sevilla",
+   "Valensya",
+   "Zaragoza"
+  ],
+  "ky": [
+   "Барселона",
+   "Бильбро шаары",
+   "Валенсия",
+   "Вальядолид",
+   "Гранада",
+   "Кордова",
+   "Ла-Корeнья шаары",
+   "Лас-Пальмас шаары",
+   "Мадрид",
+   "Малага",
+   "Мурсия",
+   "Севилья"
+  ],
+  "lb": [
+   "A Coruña",
+   "Alicante",
+   "Barcelona",
+   "Bilbao",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Saragossa",
+   "Sevilla",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz"
+  ],
+  "lo": [
+   "ບາກເຊໂລນ",
+   "ມາດິດ"
+  ],
+  "lt": [
+   "Alikantė",
+   "Badalona",
+   "Barselona",
+   "Bilbao",
+   "Gran Kanarijos las Palmas",
+   "Granada",
+   "Kartachena",
+   "Kordoba",
+   "La Korunja",
+   "Ljobregato l'Hospitaletas",
+   "Madridas",
+   "Malaga",
+   "Maljorkos Palma",
+   "Mursija",
+   "Sabadelis",
+   "Saragosa",
+   "Sevilija",
+   "Terasa",
+   "Valensija",
+   "Valjadolidas",
+   "Vitorija-Gasteisas"
+  ],
+  "lv": [
+   "Akoruņa",
+   "Alikante",
+   "Badalona",
+   "Barselona",
+   "Bilbao",
+   "Granada",
+   "Kartahena",
+   "Kordova",
+   "Laspalmasa de Grankanārija",
+   "Lospitaleta de Ļobregata",
+   "Madride",
+   "Malaga",
+   "Mursija",
+   "Palma",
+   "Sabadeļa",
+   "Saragosa",
+   "Sevilja",
+   "Terasa",
+   "Valensija",
+   "Valjadolida",
+   "Vitorija"
+  ],
+  "mg": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barselona",
+   "Bilbao",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma",
+   "Sabadell",
+   "Sevila",
+   "Terrassa",
+   "Valantsa",
+   "Valladolid",
+   "Zaragoza"
+  ],
+  "mi": [
+   "A Coruña",
+   "Madrid",
+   "Malaga",
+   "Murcia",
+   "Seville"
+  ],
+  "mk": [
+   "А Коруња",
+   "Аликанте",
+   "Барселона",
+   "Билбао",
+   "Валенсија",
+   "Ваљадолид",
+   "Виторија-Гастејс",
+   "Гранада",
+   "Картагина",
+   "Кордоба",
+   "Лас Палмас",
+   "Луспиталет да Љубрагат",
+   "Мадрид",
+   "Малага",
+   "Мурсија",
+   "Палма",
+   "Сабадељ",
+   "Сарагоса",
+   "Севиља"
+  ],
+  "ml": [
+   "ബാഴ്സലോണ",
+   "മാഡ്രിഡ്",
+   "വലെൻസിയ",
+   "സെവിയ്യ"
+  ],
+  "mn": [
+   "Барселон",
+   "Бильбао",
+   "Валенсиа",
+   "Вальядолид",
+   "Виториа-Гастейс",
+   "Гранада",
+   "Картахена",
+   "Лас Пальмас",
+   "Мадрид",
+   "Малага",
+   "Сарагоса",
+   "Севилья"
+  ],
+  "mr": [
+   "आलिकांते",
+   "ए कोरुना",
+   "कार्ताजिना",
+   "कोर्दोबा",
+   "ग्रानादा",
+   "टेरेसा",
+   "पाल्मा दे मायोर्का",
+   "बाडालोना",
+   "बार्सिलोना",
+   "बिल्बाओ",
+   "मलागा",
+   "माद्रिद",
+   "मुर्सिया",
+   "लास पाल्मास दि ग्रॅन कॅनरिया",
+   "वायादोलिद",
+   "वालेन्सिया",
+   "व्हितोरिया",
+   "सबाडेल",
+   "सारागोसा",
+   "सेबिया"
+  ],
+  "ms": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena, Sepanyol",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Seville",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "mt": [
+   "Alicante",
+   "Barċellona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sivilja",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Zaragoza"
+  ],
+  "my": [
+   "ဘာစီလိုနာမြို့",
+   "မဒရစ်မြို့",
+   "အာကိုရူးညားမြို့"
+  ],
+  "nb": [
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "La Coruña",
+   "Las Palmas",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "València",
+   "Vitoria",
+   "Zaragoza"
+  ],
+  "ne": [
+   "ग्रानाडा",
+   "जारागोजा",
+   "बार्सिलोना",
+   "म्याड्रिड"
+  ],
+  "nl": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Stad van Zaragoza",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "pa": [
+   "ਇਸ਼ਬੀਲੀਆ",
+   "ਗਰਾਨਾਦਾ",
+   "ਤਾਰਾਗੋਤਾ",
+   "ਬਾਰਸੀਲੋਨਾ‎",
+   "ਮਾਦਰਿਦ",
+   "ਮਾਲਾਗਾ",
+   "ਵਾਲੈਂਸੀਆ"
+  ],
+  "pl": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Grenada",
+   "Kartagena",
+   "Kordoba",
+   "Las Palmas de Gran Canaria",
+   "L’Hospitalet de Llobregat",
+   "Madryt",
+   "Malaga",
+   "Murcja",
+   "Palma",
+   "Sabadell",
+   "Saragossa",
+   "Sevilla",
+   "Sewilla",
+   "Terrassa",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Walencja"
+  ],
+  "ps": [
+   "بارسلونا",
+   "سېويلا",
+   "مادريد",
+   "والنشیا",
+   "کوردوبا",
+   "ګراناډا"
+  ],
+  "pt": [
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbau",
+   "Cartagena",
+   "Corunha",
+   "Córdova",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madri",
+   "Madrid",
+   "Málaga",
+   "Múrcia",
+   "Palma de Maiorca",
+   "Sabadell",
+   "Saragoça",
+   "Sevilha",
+   "Sevilla",
+   "Terrassa",
+   "Valladolid",
+   "Valência",
+   "Vitoria-Gasteiz"
+  ],
+  "qu": [
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Sevilla",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "Zaragoza"
+  ],
+  "rn": [
+   "Madrid"
+  ],
+  "ro": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "ru": [
+   "Аликанте",
+   "Бадалона",
+   "Барселона",
+   "Бильбао",
+   "Валенсия",
+   "Вальядолид",
+   "Витория-Гастейс",
+   "Гранада",
+   "Картахена",
+   "Кордова",
+   "Ла-Корунья",
+   "Лас-Пальмас",
+   "Мадрид",
+   "Мадрид-сити",
+   "Малага",
+   "Мурсия",
+   "Оспиталет",
+   "Пальма",
+   "Сабадель",
+   "Сарагоса",
+   "Севилья",
+   "Тарраса"
+  ],
+  "rw": [
+   "Madrid"
+  ],
+  "sd": [
+   "اشبيليه",
+   "بارسلونا",
+   "ساراگوسا",
+   "غرناطه شهر",
+   "قرطبه",
+   "ميڊرڊ"
+  ],
+  "si": [
+   "අ කොරුනා",
+   "අලිකන්තේ",
+   "කාර්ටගේනා",
+   "කොර්ඩෝවා",
+   "ග්‍රනාඩා",
+   "ටෙරස්සා",
+   "පැල්මා",
+   "බාසිලෝනාව",
+   "බැඩලෝනා",
+   "බිල්බාවෝ",
+   "මාලග",
+   "මැඩ්‍රිඩ්",
+   "මුරුසිය",
+   "ලාස් පැල්මාස් ඩි ග්‍රෑන් කැනරියා",
+   "වලාඩොලිඩ්",
+   "වැලෙන්සියා",
+   "විටෝරිය-ගැස්ටිස්",
+   "සබඩෙල්",
+   "සරගොසා",
+   "සෙවිලි"
+  ],
+  "sk": [
+   "A Coruña",
+   "Alicante",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Malaga",
+   "Murcia (mesto)",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "sl": [
+   "A Coruña",
+   "Alicante",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "Xixón",
+   "Zaragoza"
+  ],
+  "sm": [
+   "Matariti"
+  ],
+  "sn": [
+   "Madrid"
+  ],
+  "so": [
+   "Barcelona"
+  ],
+  "sq": [
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Córdoba",
+   "Granada",
+   "Kartagjena",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas",
+   "Madridi",
+   "Malaga",
+   "Murcia",
+   "Palma",
+   "Sabadell",
+   "Sevilja",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "sr": [
+   "Аликанте",
+   "Бадалона",
+   "Барселона",
+   "Билбао",
+   "Валенсија",
+   "Ваљадолид",
+   "Виторија",
+   "Гранада",
+   "Картахена",
+   "Кордоба",
+   "Коруња",
+   "Лас Палмас де Гран Канарија",
+   "Лоспиталет де Љобрегат",
+   "Мадрид",
+   "Малага",
+   "Мурсија",
+   "Палма",
+   "Сабадељ",
+   "Сарагоса",
+   "Севиља",
+   "Тараса"
+  ],
+  "st": [
+   "Madrid"
+  ],
+  "sv": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Madrid stad",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "sw": [
+   "Alicante",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena, Hispania",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Malaga",
+   "Murcia",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Zaragoza"
+  ],
+  "ta": [
+   "ஆ கருணா",
+   "கார்டஜெனா",
+   "கிரனாதா",
+   "கோர்தோபா",
+   "சபாடெல்",
+   "செவீயா",
+   "ஜராகோசா",
+   "டெர்ரஸ்ஸா",
+   "படோலானா",
+   "பார்செலோனா",
+   "பால்மா தே மல்லோர்க்கா",
+   "பில்போ",
+   "மத்ரித்",
+   "மாலாகா",
+   "முற்சியா",
+   "லாசு பல்மாசு",
+   "வாலேன்சியா",
+   "வாளாடோலிட்",
+   "விக்டோரியா-கெஸ்டேய்ஸ்"
+  ],
+  "te": [
+   "ఎ కోరునా",
+   "కార్టజేనా",
+   "కోర్డోబా",
+   "గ్రెనాడా",
+   "జరగోజా",
+   "తెర్రస్స",
+   "పల్మ",
+   "బాడలోనా",
+   "బార్సిలోనా",
+   "బిల్బావో",
+   "మద్రిడ్",
+   "మాలాగా",
+   "ముర్సియా",
+   "లాస్ పాల్మాస్ డి గ్రాన్",
+   "వల్లడోలిడ్",
+   "వాలెన్సియా",
+   "విటోరియా-గ్యాస్టిజ్",
+   "సబడెల్",
+   "సేవిల్లి"
+  ],
+  "tg": [
+   "Аликанте",
+   "Барселона",
+   "Билбао",
+   "Валенсия (шаҳр)",
+   "Валядолид",
+   "Картахена",
+   "Лас Палмас де Гран Канария",
+   "Мадрид",
+   "Молого",
+   "Мурсия",
+   "Палма де Малйорка",
+   "Сарагоса",
+   "Севиля",
+   "Ғарнота",
+   "Қуртуба"
+  ],
+  "th": [
+   "กรานาดา",
+   "กอร์โดบา",
+   "การ์ตาเฆนา",
+   "ซาบาเด็ลย์",
+   "ซาราโกซา",
+   "ตาร์ราซา",
+   "บาดาโลนา",
+   "บายาโดลิด",
+   "บาร์เซโลนา",
+   "บาเลนเซีย",
+   "บิลบาโอ",
+   "บิโตเรีย",
+   "ปัลมา",
+   "มาดริด",
+   "มาลากา",
+   "มูร์เซีย",
+   "ลัสปัลมัสเดกรันกานาเรีย",
+   "ลุสปิตาแล็ดดัลยูบรากัต",
+   "อาลิกันเต",
+   "อาโกรุญญา",
+   "เซบิยา"
+  ],
+  "ti": [
+   "ማድሪድ"
+  ],
+  "tk": [
+   "Barselona",
+   "Madrid",
+   "Malaga",
+   "Saragosa"
+  ],
+  "tl": [
+   "Bilbao",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet del Llobregat",
+   "Lungsod ng Barcelona",
+   "Lungsod ng Valladolid",
+   "Madrid",
+   "Málaga",
+   "Sevilla",
+   "València",
+   "Zaragoza"
+  ],
+  "tn": [
+   "Barcelona",
+   "Madrid",
+   "Sevilla",
+   "Valencia"
+  ],
+  "to": [
+   "Lesi Palimāsi",
+   "Mataliti",
+   "Mūsia",
+   "Palimā",
+   "Pāselona",
+   "Salakosā",
+   "Sevile",
+   "Vaiatolitī",
+   "Valenisia",
+   "Vitolia-Kasitēsi"
+  ],
+  "tr": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barselona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valensiya",
+   "Valladolid",
+   "Vitoria-Gasteiz",
+   "Zaragoza"
+  ],
+  "tt": [
+   "Аликанте",
+   "Бадалона",
+   "Барселона",
+   "Билбао",
+   "Валенсия",
+   "Вальядолид",
+   "Витория-Гастейс",
+   "Гранада",
+   "Картахена",
+   "Куртубә",
+   "Ла-Корунья",
+   "Лас-Пальмас",
+   "Мадрид",
+   "Малага",
+   "Мурсия",
+   "Оспиталет",
+   "Пальма-де-Мальорка",
+   "Сабадел",
+   "Сарагоса",
+   "Севилья",
+   "Терраса"
+  ],
+  "ug": [
+   "Barsélona",
+   "Bilbaw",
+   "Kordowa",
+   "Madrid",
+   "Malaga",
+   "Saragossa",
+   "Séwéliye",
+   "Walénsiye",
+   "گرانادا"
+  ],
+  "uk": [
+   "Аліканте",
+   "Бадалона",
+   "Барселона",
+   "Більбао",
+   "Валенсія",
+   "Вальядолід",
+   "Віторія",
+   "Гранада",
+   "Картахена",
+   "Кордова",
+   "Ла-Корунья",
+   "Лас-Пальмас-де-Гран-Канарія",
+   "Мадрид",
+   "Малага",
+   "Мурсія",
+   "Оспіталет-де-Льобрегат",
+   "Пальма",
+   "Сабадель",
+   "Сарагоса",
+   "Севілья",
+   "Тарраса"
+  ],
+  "ur": [
+   "آ کرونیا",
+   "اشبیلیہ",
+   "الیکانتے",
+   "بادالونا",
+   "برشلونہ",
+   "بلباو",
+   "بلدولید",
+   "بلنسیہ",
+   "بیتوریا-گاستیئس",
+   "تیراسا",
+   "سبدل",
+   "سرقسطہ",
+   "غرناطہ",
+   "قرطبہ",
+   "لاس پالماس",
+   "لوسپیتالد د یوبروات",
+   "مالقہ",
+   "مرسیہ",
+   "میدرد",
+   "پالما، مایورکا",
+   "کارتاجینا"
+  ],
+  "uz": [
+   "Alikante",
+   "Badalona",
+   "Barselona",
+   "Bilbao",
+   "Cartagena",
+   "Granada",
+   "Hospitalet de Llobregat",
+   "Kordova",
+   "La-Korunya",
+   "Las Palmas",
+   "Madrid",
+   "Malaga",
+   "Palma",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valensiya",
+   "Valyadolid",
+   "Zaragoza"
+  ],
+  "vi": [
+   "A Coruña",
+   "Alicante",
+   "Badalona",
+   "Barcelona",
+   "Bilbao",
+   "Cartagena",
+   "Córdoba",
+   "Granada",
+   "L'Hospitalet de Llobregat",
+   "Las Palmas de Gran Canaria",
+   "Madrid",
+   "Murcia",
+   "Málaga",
+   "Palma de Mallorca",
+   "Sabadell",
+   "Sevilla",
+   "Terrassa",
+   "Valencia",
+   "Valladolid",
+   "Vitoria",
+   "Zaragoza"
+  ],
+  "xh": [
+   "Madrid",
+   "Murcia"
+  ],
+  "yo": [
+   "Madrid",
+   "Seville"
+  ],
+  "zh": [
+   "卡塔赫納",
+   "卡塔赫纳",
+   "哥多華",
+   "塔拉萨",
+   "塞維亞",
+   "塞维利亚",
+   "奥斯皮塔莱特-德略夫雷加特",
+   "巴伦西亚",
+   "巴利亚多利德",
+   "巴利亞多利德",
+   "巴塞罗那",
+   "巴塞隆納",
+   "巴达洛纳",
+   "巴達洛納",
+   "帕尔马",
+   "帕爾馬",
+   "拉斯帕尔马斯",
+   "拉斯帕爾馬斯",
+   "拉科魯尼亞",
+   "拉科鲁尼亚",
+   "格拉納達",
+   "格拉纳达",
+   "毕尔巴鄂",
+   "特拉薩",
+   "瓦倫西亞",
+   "畢爾巴鄂",
+   "略夫雷加特河畔奧斯皮塔萊",
+   "科尔多瓦",
+   "科尔多瓦城",
+   "科爾多瓦",
+   "穆尔西亚",
+   "穆爾西亞",
+   "維多利亞-加斯泰斯",
+   "维多利亚-加斯泰斯",
+   "萨拉戈萨",
+   "萨瓦德尔",
+   "薩巴度爾",
+   "薩拉戈薩",
+   "阿利坎特",
+   "馬德里",
+   "馬拉加",
+   "马德里",
+   "马拉加"
+  ],
+  "zu": [
+   "i-Madrid"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "المحكمة الدستورية الإسبانية",
+   "المحكمة العليا الإسبانية",
+   "برلمان إسبانيا",
+   "حكومة إسبانيا"
+  ],
+  "az": [
+   "İspaniya hökuməti"
+  ],
+  "be": [
+   "Вярхоўны суд Іспаніі",
+   "Генеральныя картэсы Іспаніі",
+   "Канстытуцыйны суд Іспаніі"
+  ],
+  "bn": [
+   "কর্তেস জেনেরালেস",
+   "স্পেনের সরকার ব্যবস্থা",
+   "স্পেনের সাংবিধানিক কোর্ট",
+   "স্পেনের সুপ্রিম কোর্ট"
+  ],
+  "ca": [
+   "Corts Generals",
+   "Govern d'Espanya",
+   "Tribunal Constitucional d'Espanya",
+   "Tribunal Suprem d'Espanya"
+  ],
+  "cs": [
+   "Generální kortesy",
+   "Nejvyšší soud Španělska",
+   "Ústavní tribunál království Španělsko",
+   "španělská vláda"
+  ],
+  "cy": [
+   "Llywodraeth Sbaen"
+  ],
+  "da": [
+   "Cortes",
+   "Spaniens regering"
+  ],
+  "de": [
+   "Cortes Generales",
+   "Oberster Gerichtshof von Spanien",
+   "Spanisches Verfassungsgericht",
+   "spanische Regierung"
+  ],
+  "el": [
+   "Κοινοβούλιο της Ισπανίας",
+   "Κυβέρνηση της Ισπανίας",
+   "Συνταγματικό Δικαστήριο της Ισπανίας"
+  ],
+  "en": [
+   "Constitutional Court of Spain",
+   "Cortes Generales",
+   "Government of Spain",
+   "Supreme Court of Spain"
+  ],
+  "eo": [
+   "Hispana Registaro",
+   "Kortesoj",
+   "Supera Tribunalo de Hispanio",
+   "Tribunalo Konstitucia de Hispanio"
+  ],
+  "es": [
+   "Cortes Generales",
+   "Gobierno de España",
+   "Tribunal Constitucional",
+   "Tribunal Supremo"
+  ],
+  "et": [
+   "Cortes Generales"
+  ],
+  "eu": [
+   "Espainiako Auzitegi Gorena",
+   "Espainiako Gobernua",
+   "Espainiako Gorteak",
+   "Espainiako Konstituzio Auzitegia"
+  ],
+  "fa": [
+   "دولت اسپانیا",
+   "کرتس خنرالس"
+  ],
+  "fi": [
+   "Espanjan hallitus",
+   "Espanjan parlamentti"
+  ],
+  "fr": [
+   "Cortès générales",
+   "gouvernement de l'Espagne",
+   "tribunal constitutionnel",
+   "tribunal suprême"
+  ],
+  "ga": [
+   "Cúirt Bhunreachtúil na Spáinne",
+   "Cúirt Uachtarach na Spáinne",
+   "Rialtas na Spáinne"
+  ],
+  "gl": [
+   "Cortes Xerais",
+   "Goberno de España",
+   "Tribunal Constitucional de España",
+   "Tribunal Supremo de España"
+  ],
+  "he": [
+   "בית המשפט החוקתי של ספרד",
+   "בית המשפט העליון של ספרד",
+   "ממשלת ספרד",
+   "קורטס חנרלס"
+  ],
+  "hi": [
+   "स्पेनी संसद्"
+  ],
+  "hr": [
+   "Cortes Generales"
+  ],
+  "hu": [
+   "Spanyolország kormánya"
+  ],
+  "hy": [
+   "Իսպանիայի գերագույն դատարան",
+   "Իսպանիայի կառավարություն",
+   "Իսպանիայի սահմանադրական դատարան"
+  ],
+  "id": [
+   "Parlemen Spanyol",
+   "Pemerintah Spanyol"
+  ],
+  "it": [
+   "Cortes Generales",
+   "Governo della Spagna",
+   "Tribunal Supremo",
+   "corte costituzionale spagnola"
+  ],
+  "ja": [
+   "スペイン憲法裁判所",
+   "スペイン政府",
+   "国会",
+   "最高裁判所 (スペイン)"
+  ],
+  "ko": [
+   "스페인 대법원",
+   "스페인 의회",
+   "스페인 정부",
+   "스페인 헌법재판소"
+  ],
+  "lt": [
+   "Generaliniai kortesai"
+  ],
+  "lv": [
+   "Kortesi"
+  ],
+  "mk": [
+   "Кортеси"
+  ],
+  "ms": [
+   "Cortes Generales"
+  ],
+  "nb": [
+   "Spanias parlament",
+   "Spanias regjering"
+  ],
+  "nl": [
+   "Constitutioneel Hof van Spanje",
+   "Cortes Generales",
+   "Hooggerechtshof van Spanje",
+   "Spaanse regering"
+  ],
+  "pl": [
+   "Kortezy Generalne",
+   "Rząd Hiszpanii",
+   "Trybunał Konstytucyjny (Hiszpania)"
+  ],
+  "pt": [
+   "Cortes Generales",
+   "Cortes Gerais",
+   "Governo da Espanha",
+   "Supremo Tribunal da Espanha",
+   "Tribunal Constitucional de Espanha"
+  ],
+  "ro": [
+   "Curtea Supremă a Spaniei",
+   "Parlamentul Spaniei"
+  ],
+  "ru": [
+   "Верховный суд Испании",
+   "Генеральные кортесы Испании",
+   "Конституционный суд Испании",
+   "Правительство Испании"
+  ],
+  "sk": [
+   "Generálne kortesy"
+  ],
+  "sl": [
+   "Cortes Generales",
+   "Ustavno sodišče Španije",
+   "Vlada Španije",
+   "Vrhovno sodišče Španije"
+  ],
+  "sq": [
+   "Qeveria e Spanjës"
+  ],
+  "sr": [
+   "Врховни суд Шпаније",
+   "Кортес хенералес",
+   "Уставни суд Шпаније"
+  ],
+  "sv": [
+   "Cortes Generales",
+   "Spaniens högsta domstol",
+   "Spaniens regering"
+  ],
+  "th": [
+   "รัฐบาลสเปน",
+   "รัฐสภาสเปน"
+  ],
+  "tl": [
+   "Cortes Generales"
+  ],
+  "tr": [
+   "Cortes Generales",
+   "İspanya hükûmeti"
+  ],
+  "tt": [
+   "Испания генераль кортеслары",
+   "Испания конституция мәхкәмәсе",
+   "Испания хөкүмәте",
+   "Испания югары мәхкәмәсе"
+  ],
+  "uk": [
+   "Генеральні кортеси Іспанії",
+   "Уряд Іспанії"
+  ],
+  "vi": [
+   "Chính phủ Tây Ban Nha",
+   "Quốc hội Tây Ban Nha",
+   "Tòa án Hiến pháp Tây Ban Nha"
+  ],
+  "zh": [
+   "西班牙国会",
+   "西班牙國會",
+   "西班牙宪法法院",
+   "西班牙政府",
+   "西班牙最高法院"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Felipe VI",
+   "Pedro Sánchez"
+  ],
+  "ar": [
+   "بيدرو سانشيز",
+   "فيليب السادس"
+  ],
+  "az": [
+   "Pedro Sançes",
+   "VI Flipp"
+  ],
+  "be": [
+   "Педра Санчэс",
+   "Філіп VI"
+  ],
+  "bg": [
+   "Педро Санчес",
+   "Фелипе Испански"
+  ],
+  "bn": [
+   "পেদ্রো সাঞ্চেজ",
+   "স্পেনের ষষ্ঠ ফেলিপে"
+  ],
+  "bs": [
+   "Felipe, princ od Asturije",
+   "Pedro Sánchez"
+  ],
+  "ca": [
+   "Felip VI d'Espanya",
+   "Pedro Sanchez"
+  ],
+  "ckb": [
+   "فلیپی شەشەمی ئیسپانیا",
+   "پێدرۆ سانچێز"
+  ],
+  "cs": [
+   "Filip VI. Španělský",
+   "Pedro Sánchez"
+  ],
+  "cy": [
+   "Felipe VI"
+  ],
+  "da": [
+   "Felipe 6. af Spanien",
+   "Pedro Sánchez"
+  ],
+  "de": [
+   "Felipe VI.",
+   "Pedro Sánchez"
+  ],
+  "el": [
+   "Πέδρο Σάντσεθ",
+   "Φίλιππος ΣΤ΄ της Ισπανίας"
+  ],
+  "en": [
+   "Felipe VI of Spain",
+   "Pedro Sánchez"
+  ],
+  "eo": [
+   "Filipo la 6-a de Hispanio",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "es": [
+   "Felipe VI de España",
+   "Pedro Sánchez"
+  ],
+  "et": [
+   "Felipe VI",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "eu": [
+   "Felipe VI.a Espainiakoa",
+   "Pedro Sánchez"
+  ],
+  "fa": [
+   "فیلیپه، شاهزاده آستوریاس",
+   "پدرو سانچز"
+  ],
+  "fi": [
+   "Felipe VI",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "fr": [
+   "Philippe VI d'Espagne"
+  ],
+  "ga": [
+   "Felipe VI na Spáinne",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "gl": [
+   "Filipe de Borbón e Grecia",
+   "Pedro Sánchez"
+  ],
+  "ha": [
+   "Felipe na shida",
+   "Pedro Sánchez"
+  ],
+  "he": [
+   "פדרו סנצ'ס",
+   "פליפה השישי, מלך ספרד"
+  ],
+  "hi": [
+   "पेद्रो सांचेस",
+   "फ़ेलिपे षष्ठ"
+  ],
+  "hr": [
+   "Felipe VI.",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "hu": [
+   "Pedro Sánchez Pérez-Castejón",
+   "VI. Fülöp spanyol király"
+  ],
+  "hy": [
+   "Աստուրայի արքայազն Ֆելիպե VI",
+   "Պեդրո Սանչես"
+  ],
+  "id": [
+   "Felipe, Pangeran Asturias",
+   "Pedro Sánchez"
+  ],
+  "ig": [
+   "Pedro Sánchez"
+  ],
+  "is": [
+   "Filippus Spánarkrónprins",
+   "Pedro Sánchez"
+  ],
+  "it": [
+   "Filippo VI di Spagna",
+   "Pedro Sánchez"
+  ],
+  "ja": [
+   "フェリペ6世",
+   "ペドロ・サンチェス"
+  ],
+  "ka": [
+   "პედრო სანჩესი",
+   "ფილიპე VI"
+  ],
+  "kk": [
+   "VI Филипп"
+  ],
+  "ko": [
+   "페드로 산체스",
+   "펠리페 6세"
+  ],
+  "ku": [
+   "Felîp VI"
+  ],
+  "lb": [
+   "Felipe VI. vu Spuenien",
+   "Pedro Sánchez"
+  ],
+  "lo": [
+   "ສົມເດັດພະລາຊາທິບະດີເຟລີເປທີ 6 ແຫ່ງແອສະປາຍ"
+  ],
+  "lt": [
+   "Pilypas VI"
+  ],
+  "lv": [
+   "Felipe VI",
+   "Pedro Sančess"
+  ],
+  "mk": [
+   "Педро Санчес",
+   "Филип VI"
+  ],
+  "ml": [
+   "പെഡ്രോ സാഞ്ചസ്"
+  ],
+  "mn": [
+   "VI Фелипе"
+  ],
+  "mr": [
+   "पेद्रो सांचेझ",
+   "फेलिपे सहावा, स्पेन"
+  ],
+  "ms": [
+   "Felipe VI dari Sepanyol",
+   "Pedro Sánchez"
+  ],
+  "mt": [
+   "Felipe VI",
+   "Pedro Sánchez"
+  ],
+  "my": [
+   "ဖေလီပီ ၆"
+  ],
+  "nb": [
+   "Felipe VI av Spania",
+   "Pedro Sánchez"
+  ],
+  "ne": [
+   "पेद्रो सान्चेज"
+  ],
+  "nl": [
+   "Felipe van Spanje",
+   "Pedro Sánchez"
+  ],
+  "pl": [
+   "Filip VI",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "pt": [
+   "Filipe VI da Espanha",
+   "Pedro Sánchez"
+  ],
+  "qu": [
+   "Felipe VI"
+  ],
+  "ro": [
+   "Felipe al VI-lea",
+   "Pedro Sánchez"
+  ],
+  "ru": [
+   "Педро Санчес",
+   "Филипп VI"
+  ],
+  "sd": [
+   "فيليپي ششم"
+  ],
+  "si": [
+   "ස්පාඤ්ඤයේ හයවැනි පිලිපේ රජු"
+  ],
+  "sk": [
+   "Filip VI.",
+   "Pedro Sánchez"
+  ],
+  "sl": [
+   "Filip VI. Španski",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "sq": [
+   "Felipe VI of Spain",
+   "Pedro Sánchez Pérez-Castejón"
+  ],
+  "sr": [
+   "Педро Санчез",
+   "Филип VI од Шпаније"
+  ],
+  "sv": [
+   "Felipe VI av Spanien",
+   "Pedro Sánchez"
+  ],
+  "sw": [
+   "Pedro Sánchez"
+  ],
+  "ta": [
+   "எசுப்பானியாவின் பெலிப்"
+  ],
+  "tg": [
+   "Педро Санчес"
+  ],
+  "th": [
+   "สมเด็จพระราชาธิบดีเฟลิเปที่ 6 แห่งสเปน",
+   "เปโดร ซันเชซ"
+  ],
+  "tl": [
+   "Felipe VI ng Espanya"
+  ],
+  "tr": [
+   "Pedro Sánchez",
+   "VI. Felipe"
+  ],
+  "tt": [
+   "Педро Санчес",
+   "Филипп VI"
+  ],
+  "uk": [
+   "Педро Санчес",
+   "Феліпе VI"
+  ],
+  "ur": [
+   "فیلیپے ششم",
+   "پیدرو سانچیز"
+  ],
+  "uz": [
+   "Felipe VI",
+   "Pedro Sánchez"
+  ],
+  "vi": [
+   "Felipe",
+   "Pedro Sánchez"
+  ],
+  "yo": [
+   "Pedro Sánchez"
+  ],
+  "zh": [
+   "佩德羅·桑切斯",
+   "菲利普六世",
+   "費利佩六世",
+   "费利佩六世"
+  ]
+ }
+}

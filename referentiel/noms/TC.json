@@ -1,0 +1,820 @@
+{
+ "code": "TC",
+ "fiche": "Q18221",
+ "nom": {
+  "af": [
+   "Turks- en Caicos-eilande"
+  ],
+  "am": [
+   "ተርክስና ከይከስ ደሴቶች"
+  ],
+  "ar": [
+   "جزر توركس وكيكوس"
+  ],
+  "az": [
+   "Törks və Kaykos"
+  ],
+  "be": [
+   "Цёркс і Кайкас"
+  ],
+  "bg": [
+   "Търкс и Кайкос"
+  ],
+  "bn": [
+   "টার্কস ও কেইকোস দ্বীপপুঞ্জ"
+  ],
+  "bs": [
+   "Ostrva Turks i Caicos"
+  ],
+  "ca": [
+   "illes Turks i Caicos"
+  ],
+  "ckb": [
+   "دوورگەکانی تورکس و کایکۆس"
+  ],
+  "cs": [
+   "Turks a Caicos"
+  ],
+  "cy": [
+   "Ynysoedd Turks a Caicos"
+  ],
+  "da": [
+   "Turks- og Caicosøerne"
+  ],
+  "de": [
+   "Turks- und Caicosinseln"
+  ],
+  "dv": [
+   "ޓާކަސް އަދި ކައިކޯ ޖަޒީރާ"
+  ],
+  "el": [
+   "Τερκς και Κέικος"
+  ],
+  "en": [
+   "Turks and Caicos Islands"
+  ],
+  "eo": [
+   "Turkoj kaj Kajkoj"
+  ],
+  "es": [
+   "Islas Turcas y Caicos"
+  ],
+  "et": [
+   "Turks ja Caicos"
+  ],
+  "eu": [
+   "Turks eta Caicos uharteak"
+  ],
+  "fa": [
+   "جزایر تورکس و کایکوس"
+  ],
+  "fi": [
+   "Turks- ja Caicossaaret"
+  ],
+  "fo": [
+   "Turks- og Caicosoyggjar"
+  ],
+  "fr": [
+   "Îles Turques et Caïques"
+  ],
+  "ga": [
+   "Oileáin na dTurcach agus Caicos"
+  ],
+  "gl": [
+   "Turks e Caicos"
+  ],
+  "gu": [
+   "ટર્ક્સ એન્ડ કેઇકોસ આઇલેન્ડ્સ"
+  ],
+  "he": [
+   "איי טרקס וקייקוס"
+  ],
+  "hi": [
+   "तुर्क और केकोस द्वीपसमूह"
+  ],
+  "hr": [
+   "Otoci Turks i Caicos"
+  ],
+  "hu": [
+   "Turks- és Caicos-szigetek"
+  ],
+  "hy": [
+   "Թերքս և Քայքոս կղզիներ"
+  ],
+  "id": [
+   "Kepulauan Turks dan Caicos"
+  ],
+  "is": [
+   "Turks- og Caicoseyjar"
+  ],
+  "it": [
+   "Turks e Caicos"
+  ],
+  "ja": [
+   "タークス・カイコス諸島"
+  ],
+  "ka": [
+   "ტერქსისა და კაიკოსის კუნძულები"
+  ],
+  "kk": [
+   "Төркс пен Кайкос"
+  ],
+  "kn": [
+   "ಟರ್ಕ್ಸ್ ಮತ್ತು ಕೈಕೋಸ್ ದ್ವೀಪಗಳು"
+  ],
+  "ko": [
+   "터크스 케이커스 제도"
+  ],
+  "ku": [
+   "Giravên Turks û Kaykosê"
+  ],
+  "ky": [
+   "Теркс жана Кайкос аралдары"
+  ],
+  "lb": [
+   "Turks- a Caicosinselen"
+  ],
+  "lt": [
+   "Terksas ir Kaikosas"
+  ],
+  "lv": [
+   "Tērksas un Kaikosas"
+  ],
+  "mk": [
+   "Туркс и Кајкос"
+  ],
+  "ml": [
+   "ടർക്സ്-കൈകോസ് ദ്വീപുകൾ"
+  ],
+  "mr": [
+   "टर्क्स आणि कैकास द्वीपसमूह"
+  ],
+  "ms": [
+   "Kepulauan Turks dan Caicos"
+  ],
+  "mt": [
+   "Gżejjer Turks u Caicos"
+  ],
+  "nb": [
+   "Turks- og Caicosøyene"
+  ],
+  "nl": [
+   "Turks- en Caicoseilanden"
+  ],
+  "pa": [
+   "ਤੁਰਕ ਅਤੇ ਕੇਕੋਸ ਟਾਪੂ"
+  ],
+  "pl": [
+   "Turks i Caicos"
+  ],
+  "ps": [
+   "کايکوس او تورکي ټاپوګان"
+  ],
+  "pt": [
+   "Ilhas Turcas e Caicos",
+   "Turks e Caicos"
+  ],
+  "ro": [
+   "Insulele Turks și Caicos"
+  ],
+  "ru": [
+   "Тёркс и Кайкос"
+  ],
+  "rw": [
+   "Ibirwa bya Takisi na Kayikosi"
+  ],
+  "si": [
+   "ටර්කස් සහ කයිකොස්"
+  ],
+  "sk": [
+   "Turks a Caicos"
+  ],
+  "sl": [
+   "Otoki Turks in Caicos"
+  ],
+  "sq": [
+   "Turks dhe Kaikos"
+  ],
+  "sr": [
+   "Теркс и Кејкос"
+  ],
+  "sv": [
+   "Turks- och Caicosöarna"
+  ],
+  "sw": [
+   "Visiwa vya Turks na Caicos"
+  ],
+  "ta": [
+   "துர்கசு கைகோசு தீவுகள்"
+  ],
+  "te": [
+   "టర్క్స్ మరియు కాయికోస్ దీవులు"
+  ],
+  "th": [
+   "หมู่เกาะเติกส์และเคคอส"
+  ],
+  "tl": [
+   "Katurkuhan at Kapuluang Caicos"
+  ],
+  "to": [
+   "ʻOtumotu Tuki mo Kaikosi"
+  ],
+  "tr": [
+   "Turks ve Caicos Adaları"
+  ],
+  "tt": [
+   "Төркс һәм Кайкос"
+  ],
+  "ug": [
+   "تۇركس ۋە كايكوس تاقىم ئاراللىرى"
+  ],
+  "uk": [
+   "Острови Теркс і Кайкос"
+  ],
+  "ur": [
+   "جزائر کیکس و ترکیہ"
+  ],
+  "uz": [
+   "Terks va Kaykos orollari"
+  ],
+  "vi": [
+   "Quần đảo Turks và Caicos"
+  ],
+  "yo": [
+   "Àwọn Erékùṣù Turks àti Caicos"
+  ],
+  "zh": [
+   "土克凱可群島",
+   "特克斯和凯科斯群岛"
+  ]
+ },
+ "variante": {
+  "el": [
+   "Τερκ και Κέικος"
+  ],
+  "en": [
+   "TCI",
+   "Turks & Caicos",
+   "Turks and Caicos",
+   "tc"
+  ],
+  "fr": [
+   "Îles Turks-et-Caïcos"
+  ],
+  "ja": [
+   "TCI"
+  ],
+  "lb": [
+   "Turks & Caicos",
+   "Turks a Caicos"
+  ],
+  "mt": [
+   "Gżejjer Turks u Kajkos"
+  ],
+  "pt": [
+   "Ilhas Turks e Caicos",
+   "TCI",
+   "Turcas & Caicos",
+   "Turcas e Caicos",
+   "Turks & Caicos",
+   "Turks e Caicos",
+   "tc",
+   "🇹🇨"
+  ],
+  "ru": [
+   "Острова Теркс и Кайкос",
+   "Острова Тёркс и Кайкос",
+   "Теркс и Кайкос"
+  ],
+  "sk": [
+   "Ostrovy Turks a Caicos"
+  ],
+  "sl": [
+   "TCI",
+   "Turks in Caicos",
+   "tc",
+   "🇹🇨"
+  ],
+  "sr": [
+   "tc",
+   "Острва Теркс и Кејкос",
+   "ТК",
+   "Туркс и Кајкос",
+   "🇹🇨"
+  ],
+  "vi": [
+   "Kepulauan Turks dan Caicos"
+  ],
+  "zh": [
+   "土克凱可群島"
+  ]
+ },
+ "habitant": {
+  "en": [
+   "Turks and Caicos Islander"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Cockburn Town"
+  ],
+  "ar": [
+   "كوكبرن تاون"
+  ],
+  "az": [
+   "Kobərn Taun"
+  ],
+  "be": [
+   "Коберн-Таўн"
+  ],
+  "bg": [
+   "Кокбърн Таун"
+  ],
+  "bn": [
+   "ককবার্ন টাউন"
+  ],
+  "bs": [
+   "Cockburn Town"
+  ],
+  "ca": [
+   "Cockburn Town"
+  ],
+  "cs": [
+   "Cockburn Town"
+  ],
+  "cy": [
+   "Cockburn Town"
+  ],
+  "da": [
+   "Cockburn Town"
+  ],
+  "de": [
+   "Cockburn Town"
+  ],
+  "el": [
+   "Κόκμπερν Τάουν"
+  ],
+  "en": [
+   "Cockburn Town"
+  ],
+  "eo": [
+   "Kokburno"
+  ],
+  "es": [
+   "Cockburn Town"
+  ],
+  "et": [
+   "Cockburn Town"
+  ],
+  "fa": [
+   "کوک برن تاون، باهاما"
+  ],
+  "fi": [
+   "Cockburn Town"
+  ],
+  "fr": [
+   "Cockburn Town"
+  ],
+  "ga": [
+   "Cockburn Town"
+  ],
+  "gl": [
+   "Cockburn Town"
+  ],
+  "ha": [
+   "Garin Cockburn"
+  ],
+  "he": [
+   "קוקבורן טאון"
+  ],
+  "hi": [
+   "कॉकबर्न टाउन"
+  ],
+  "hr": [
+   "Cockburn Town"
+  ],
+  "hu": [
+   "Cockburn Town"
+  ],
+  "hy": [
+   "Քոքբըրն Թաուն"
+  ],
+  "id": [
+   "Cockburn Town"
+  ],
+  "is": [
+   "Cockburn Town"
+  ],
+  "it": [
+   "Cockburn Town"
+  ],
+  "ja": [
+   "コックバーンタウン"
+  ],
+  "ka": [
+   "კოკბერნ-ტაუნი"
+  ],
+  "kk": [
+   "Коберн-Таун"
+  ],
+  "ko": [
+   "코크번타운"
+  ],
+  "lt": [
+   "Kobern Taunas"
+  ],
+  "lv": [
+   "Kokbērntauna"
+  ],
+  "mk": [
+   "Коберн Таун"
+  ],
+  "mr": [
+   "कॉकबर्न टाउन"
+  ],
+  "ms": [
+   "Cockburn Town"
+  ],
+  "nb": [
+   "Cockburn Town"
+  ],
+  "nl": [
+   "Cockburn Town"
+  ],
+  "pl": [
+   "Cockburn Town"
+  ],
+  "pt": [
+   "Cockburn Town"
+  ],
+  "ro": [
+   "Cockburn Town"
+  ],
+  "ru": [
+   "Коберн-Таун"
+  ],
+  "sk": [
+   "Cockburn Town"
+  ],
+  "sl": [
+   "Cockburn Town"
+  ],
+  "sr": [
+   "Коберн Таун"
+  ],
+  "sv": [
+   "Cockburn Town"
+  ],
+  "ta": [
+   "காக்பேர்ண் நகரம்"
+  ],
+  "th": [
+   "โคเบิร์นทาวน์"
+  ],
+  "to": [
+   "Kolo Kokapuni"
+  ],
+  "tr": [
+   "Cockburn Town"
+  ],
+  "uk": [
+   "Коберн-Таун"
+  ],
+  "ur": [
+   "کاک برن ٹاؤن"
+  ],
+  "vi": [
+   "Cockburn Town"
+  ],
+  "yo": [
+   "Cockburn Town"
+  ],
+  "zh": [
+   "科伯恩城"
+  ]
+ },
+ "region": {},
+ "ville": {},
+ "institution": {
+  "ar": [
+   "مجلس نواب جزر توركس وكايكوس"
+  ],
+  "ca": [
+   "Assemblea de les illes Turks i Caicos"
+  ],
+  "de": [
+   "Turks and Caicos Islands House of Assembly"
+  ],
+  "el": [
+   "Κοινοβούλιο των Νήσων Τερκς και Κάικος"
+  ],
+  "en": [
+   "Parliament of the Turks and Caicos Islands"
+  ],
+  "es": [
+   "Parlamento de las Islas Turcas y Caicos"
+  ],
+  "fr": [
+   "Parlement des Îles Turques-et-Caïques"
+  ],
+  "it": [
+   "Camera dell'Assemblea"
+  ],
+  "ja": [
+   "タークス・カイコス諸島議会"
+  ],
+  "ru": [
+   "Палата собрания (Теркс и Кайкос)"
+  ],
+  "zh": [
+   "特克斯和凱科斯群島議會"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Charles III van die Verenigde Koninkryk"
+  ],
+  "am": [
+   "ቻርለስ ሦስተኛ"
+  ],
+  "ar": [
+   "تشارلز الثالث"
+  ],
+  "az": [
+   "III Çarlz"
+  ],
+  "be": [
+   "Карл III"
+  ],
+  "bg": [
+   "Чарлз III"
+  ],
+  "bn": [
+   "তৃতীয় চার্লস"
+  ],
+  "bs": [
+   "Charles III"
+  ],
+  "ca": [
+   "Carles III del Regne Unit"
+  ],
+  "ckb": [
+   "چارڵسی سێیەم"
+  ],
+  "cs": [
+   "Karel III. Britský"
+  ],
+  "cy": [
+   "Charles III, brenin Lloegr"
+  ],
+  "da": [
+   "Charles 3. af Storbritannien"
+  ],
+  "de": [
+   "Charles III.",
+   "Washington Misick"
+  ],
+  "dv": [
+   "ޗާލްސް ތިންވަނަ"
+  ],
+  "el": [
+   "Κάρολος Γ΄ του Ηνωμένου Βασιλείου",
+   "Ουάσινγκτον Μίσικ"
+  ],
+  "en": [
+   "Charles III",
+   "Washington Misick"
+  ],
+  "eo": [
+   "Karlo la 3-a"
+  ],
+  "es": [
+   "Carlos III del Reino Unido",
+   "Washington Misick"
+  ],
+  "et": [
+   "Charles III"
+  ],
+  "eu": [
+   "Charles III.a Erresuma Batukoa"
+  ],
+  "fa": [
+   "چارلز سوم"
+  ],
+  "fi": [
+   "Charles III"
+  ],
+  "fo": [
+   "Charles III kongur"
+  ],
+  "fr": [
+   "Charles III",
+   "Washington Misick"
+  ],
+  "ga": [
+   "Séarlas III",
+   "Washington Misick"
+  ],
+  "gl": [
+   "Carlos III do Reino Unido"
+  ],
+  "gu": [
+   "પ્રિન્સ ચાર્લ્સ"
+  ],
+  "ha": [
+   "Charles III"
+  ],
+  "he": [
+   "צ'ארלס השלישי, מלך הממלכה המאוחדת"
+  ],
+  "hi": [
+   "चार्ल्स तृतीय"
+  ],
+  "hr": [
+   "Karlo III."
+  ],
+  "ht": [
+   "Charles III (wa Wayòm Ini)"
+  ],
+  "hu": [
+   "III. Károly brit király",
+   "Washington Misick"
+  ],
+  "hy": [
+   "Չարլզ III"
+  ],
+  "id": [
+   "Charles III dari Inggris Raya"
+  ],
+  "is": [
+   "Karl 3. Bretakonungur"
+  ],
+  "it": [
+   "Carlo III del Regno Unito",
+   "Charles Washington Misick"
+  ],
+  "ja": [
+   "チャールズ3世",
+   "ワシントン・ミシック"
+  ],
+  "ka": [
+   "ჩარლზ მაუნტბატენ-უინძორი"
+  ],
+  "kk": [
+   "III Чарльз"
+  ],
+  "km": [
+   "ឆាលស៍ទី ៣"
+  ],
+  "ko": [
+   "찰스 3세"
+  ],
+  "ku": [
+   "Charles III"
+  ],
+  "ky": [
+   "Чарльз III"
+  ],
+  "lb": [
+   "Charles III."
+  ],
+  "lo": [
+   "ສົມເດັດພະເຈົ້າຊາລລ໌ທີ 3 ແຫ່ງສະຫະລາຊະອານາຈັກ"
+  ],
+  "lt": [
+   "Karolis III"
+  ],
+  "lv": [
+   "Čārlzs III Vindzors"
+  ],
+  "mg": [
+   "Charles III."
+  ],
+  "mi": [
+   "Tāre te Tuatoru"
+  ],
+  "mk": [
+   "Чарлс III"
+  ],
+  "ml": [
+   "ചാൾസ് മൂന്നാമൻ"
+  ],
+  "mn": [
+   "Уэльсийн хунтайж Чарльз"
+  ],
+  "mr": [
+   "वेल्सचा युवराज चार्ल्स"
+  ],
+  "ms": [
+   "Charles III"
+  ],
+  "mt": [
+   "Karlu III"
+  ],
+  "my": [
+   "တတိယမြောက် ချားလ်စ်"
+  ],
+  "nb": [
+   "Charles III av Storbritannia"
+  ],
+  "ne": [
+   "संयुक्त अधिराज्यका तृतीय चार्ल्स"
+  ],
+  "nl": [
+   "Charles III van het Verenigd Koninkrijk"
+  ],
+  "pa": [
+   "ਚਾਰਲਸ ਤੀਜਾ"
+  ],
+  "pl": [
+   "Karol III"
+  ],
+  "ps": [
+   "چارلس درېیم"
+  ],
+  "pt": [
+   "Carlos III do Reino Unido",
+   "Charles III do Reino Unido"
+  ],
+  "ro": [
+   "Charles al III-lea"
+  ],
+  "ru": [
+   "Карл III"
+  ],
+  "sd": [
+   "چارلس ٽيون"
+  ],
+  "si": [
+   "චාල්ස් කුමාරයා"
+  ],
+  "sk": [
+   "Karol III."
+  ],
+  "sl": [
+   "Karel III.",
+   "Washington Misick"
+  ],
+  "sm": [
+   "Sale III"
+  ],
+  "sq": [
+   "Karli III"
+  ],
+  "sr": [
+   "Чарлс III"
+  ],
+  "sv": [
+   "Charles III av Storbritannien"
+  ],
+  "sw": [
+   "Charles III wa Uingereza"
+  ],
+  "ta": [
+   "மூன்றாம் சார்லசு"
+  ],
+  "te": [
+   "చార్లెస్ III"
+  ],
+  "tg": [
+   "Чарлзи III"
+  ],
+  "th": [
+   "สมเด็จพระเจ้าชาลส์ที่ 3 แห่งสหราชอาณาจักร"
+  ],
+  "tl": [
+   "Charles III"
+  ],
+  "tn": [
+   "Charles III"
+  ],
+  "tr": [
+   "III. Charles",
+   "Washington Misick"
+  ],
+  "tt": [
+   "III Карл"
+  ],
+  "uk": [
+   "Чарльз III"
+  ],
+  "ur": [
+   "واشنگٹن میسک",
+   "چارلس سوم"
+  ],
+  "uz": [
+   "Charles III"
+  ],
+  "vi": [
+   "Charles III"
+  ],
+  "yo": [
+   "Charlesì Kẹta"
+  ],
+  "zh": [
+   "查尔斯三世",
+   "查爾斯三世",
+   "華盛頓·米西克"
+  ]
+ }
+}

@@ -1,0 +1,4100 @@
+{
+ "code": "CZ",
+ "fiche": "Q213",
+ "nom": {
+  "af": [
+   "Tsjeggië"
+  ],
+  "am": [
+   "ቼክ ሪፐብሊክ"
+  ],
+  "ar": [
+   "جمهورية التشيك"
+  ],
+  "ay": [
+   "Chexya Ripublika"
+  ],
+  "az": [
+   "Çexiya"
+  ],
+  "be": [
+   "Чэхія"
+  ],
+  "bg": [
+   "Чехия"
+  ],
+  "bn": [
+   "চেক প্রজাতন্ত্র"
+  ],
+  "bo": [
+   "ཅེ་ཁེ།"
+  ],
+  "bs": [
+   "Češka"
+  ],
+  "ca": [
+   "Txèquia"
+  ],
+  "ckb": [
+   "کۆماری چیک"
+  ],
+  "cs": [
+   "Česko"
+  ],
+  "cy": [
+   "Tsiecia"
+  ],
+  "da": [
+   "Tjekkiet"
+  ],
+  "de": [
+   "Tschechien"
+  ],
+  "dv": [
+   "ޗެކް ޖުމްހޫރިއްޔާ"
+  ],
+  "dz": [
+   "ཅེཀ་རི་པབ་ལིཀ་"
+  ],
+  "el": [
+   "Τσεχία"
+  ],
+  "en": [
+   "Czech Republic"
+  ],
+  "eo": [
+   "Ĉeĥio"
+  ],
+  "es": [
+   "República Checa"
+  ],
+  "et": [
+   "Tšehhi"
+  ],
+  "eu": [
+   "Txekia"
+  ],
+  "fa": [
+   "جمهوری چک"
+  ],
+  "fi": [
+   "Tšekki"
+  ],
+  "fo": [
+   "Kekkia"
+  ],
+  "fr": [
+   "Tchéquie"
+  ],
+  "ga": [
+   "an tSeicia"
+  ],
+  "gl": [
+   "República Checa"
+  ],
+  "gn": [
+   "Cheko"
+  ],
+  "gu": [
+   "ચેક રિપબ્લિક"
+  ],
+  "ha": [
+   "Kazech"
+  ],
+  "he": [
+   "צ'כיה"
+  ],
+  "hi": [
+   "चेक गणराज्य"
+  ],
+  "hr": [
+   "Češka"
+  ],
+  "ht": [
+   "Repiblik Tchèk"
+  ],
+  "hu": [
+   "Csehország"
+  ],
+  "hy": [
+   "Չեխիա"
+  ],
+  "id": [
+   "Ceko"
+  ],
+  "ig": [
+   "Czeck Republic"
+  ],
+  "is": [
+   "Tékkland"
+  ],
+  "it": [
+   "Repubblica Ceca"
+  ],
+  "ja": [
+   "チェコ共和国"
+  ],
+  "ka": [
+   "ჩეხეთი"
+  ],
+  "kk": [
+   "Чехия"
+  ],
+  "kl": [
+   "Tjekkia"
+  ],
+  "km": [
+   "ឆេក"
+  ],
+  "kn": [
+   "ಜೆಕ್ ಗಣರಾಜ್ಯ"
+  ],
+  "ko": [
+   "체코"
+  ],
+  "ku": [
+   "Çekya"
+  ],
+  "ky": [
+   "Чехия"
+  ],
+  "lb": [
+   "Tschechesch Republik"
+  ],
+  "lo": [
+   "ປະເທດເຊັກກີ"
+  ],
+  "lt": [
+   "Čekija"
+  ],
+  "lv": [
+   "Čehija"
+  ],
+  "mg": [
+   "Tsekia"
+  ],
+  "mi": [
+   "Whenua Tīeke"
+  ],
+  "mk": [
+   "Чешка"
+  ],
+  "ml": [
+   "ചെക്ക്‌ റിപ്പബ്ലിക്ക്‌"
+  ],
+  "mn": [
+   "Чех"
+  ],
+  "mr": [
+   "चेक प्रजासत्ताक"
+  ],
+  "ms": [
+   "Republik Czech"
+  ],
+  "mt": [
+   "Repubblika Ċeka"
+  ],
+  "my": [
+   "ချက်သမ္မတနိုင်ငံ"
+  ],
+  "nb": [
+   "Tsjekkia"
+  ],
+  "ne": [
+   "चेक गणतन्त्र"
+  ],
+  "nl": [
+   "Tsjechië"
+  ],
+  "om": [
+   "Rippabiliika Cheek"
+  ],
+  "pa": [
+   "ਚੈੱਕ ਗਣਰਾਜ"
+  ],
+  "pl": [
+   "Czechy"
+  ],
+  "ps": [
+   "چېک جمهوريت"
+  ],
+  "pt": [
+   "Chéquia",
+   "Tchéquia"
+  ],
+  "qu": [
+   "Chiksuyu"
+  ],
+  "ro": [
+   "Cehia"
+  ],
+  "ru": [
+   "Чехия"
+  ],
+  "rw": [
+   "Cekiya"
+  ],
+  "sd": [
+   "جمهوريہ چيڪ"
+  ],
+  "si": [
+   "චෙක් ජනරජය"
+  ],
+  "sk": [
+   "Česko"
+  ],
+  "sl": [
+   "Češka"
+  ],
+  "sm": [
+   "Ripapelika o Sieki"
+  ],
+  "sn": [
+   "Czech Republic"
+  ],
+  "so": [
+   "Jamhuuriyadda Tashik"
+  ],
+  "sq": [
+   "Republika Çeke"
+  ],
+  "sr": [
+   "Чешка"
+  ],
+  "st": [
+   "Czechia"
+  ],
+  "sv": [
+   "Tjeckien"
+  ],
+  "sw": [
+   "Ucheki"
+  ],
+  "ta": [
+   "செக் குடியரசு"
+  ],
+  "te": [
+   "చెక్ రిపబ్లిక్"
+  ],
+  "tg": [
+   "Чехия"
+  ],
+  "th": [
+   "ประเทศเช็กเกีย"
+  ],
+  "tk": [
+   "Çehiýa"
+  ],
+  "tl": [
+   "Republikang Tseko"
+  ],
+  "to": [
+   "Lepupelika Seki"
+  ],
+  "tr": [
+   "Çekya"
+  ],
+  "tt": [
+   "Чехия"
+  ],
+  "ug": [
+   "چېخ جۇمھۇرىيەتى"
+  ],
+  "uk": [
+   "Чехія"
+  ],
+  "ur": [
+   "چیک جمہوریہ"
+  ],
+  "uz": [
+   "Chexiya"
+  ],
+  "vi": [
+   "Séc"
+  ],
+  "yo": [
+   "Tsẹ́kì Olómìnira"
+  ],
+  "zh": [
+   "捷克"
+  ],
+  "zu": [
+   "ITsheki"
+  ]
+ },
+ "variante": {
+  "af": [
+   "Tsjeggiese Republiek"
+  ],
+  "ar": [
+   "التشيكي",
+   "الجمهورية التشيكية",
+   "الجمهوريةالتشيكية",
+   "تشيكي",
+   "تشيكيا",
+   "جمهورية تشيكيا",
+   "جمهورية تشيكية"
+  ],
+  "be": [
+   "Чэшская Рэспубліка"
+  ],
+  "bg": [
+   "Република Чехия",
+   "Чешка република"
+  ],
+  "ca": [
+   "República Txeca"
+  ],
+  "cs": [
+   "ČR",
+   "Česká republika"
+  ],
+  "cy": [
+   "Gweriniaeth Tsiec",
+   "y Weriniaeth Tsiec"
+  ],
+  "de": [
+   "Czechia",
+   "Tschechische Republik"
+  ],
+  "el": [
+   "Τσεχική Δημοκρατία"
+  ],
+  "en": [
+   "Czechia",
+   "the Czech Republic"
+  ],
+  "eo": [
+   "Ĉeĥa Respubliko",
+   "Ĉeĥujo"
+  ],
+  "es": [
+   "Bohemia",
+   "Chequia"
+  ],
+  "et": [
+   "Tšehhi Vabariik"
+  ],
+  "fi": [
+   "Tsekki",
+   "Tshekin tasavalta",
+   "Tshekinmaa",
+   "Tshekki",
+   "Tšekin tasavalta",
+   "Tšekinmaa"
+  ],
+  "fr": [
+   "Rep. Tcheque",
+   "Rép. tchèque",
+   "République tchèque",
+   "la République tchèque",
+   "tchèque (rép.)"
+  ],
+  "ga": [
+   "Poblacht na Seice",
+   "Seic",
+   "an tSeic"
+  ],
+  "he": [
+   "הרפובליקה הצ'כית"
+  ],
+  "ht": [
+   "Tcheki"
+  ],
+  "hu": [
+   "Cseh Köztársaság"
+  ],
+  "id": [
+   "CK",
+   "Republik Ceko"
+  ],
+  "it": [
+   "Cechia"
+  ],
+  "ja": [
+   "チェコ"
+  ],
+  "ko": [
+   "체코 공화국"
+  ],
+  "ku": [
+   "Komara Çekyayê"
+  ],
+  "lb": [
+   "Tschechien"
+  ],
+  "lo": [
+   "ສາທາລະນະລັດເຊັກ",
+   "ເຊັກກີ"
+  ],
+  "lt": [
+   "Čekijos Respublika"
+  ],
+  "mt": [
+   "Ċekja"
+  ],
+  "my": [
+   "Czech Republic"
+  ],
+  "nb": [
+   "Den tsjekkiske republikk"
+  ],
+  "nl": [
+   "Tsjechie",
+   "Tsjechische Republiek"
+  ],
+  "pl": [
+   "Czechia",
+   "Republika Czeska",
+   "ČR",
+   "Česko",
+   "Česká republika"
+  ],
+  "pt": [
+   "República Checa",
+   "República Tcheca",
+   "Tchéquia"
+  ],
+  "ru": [
+   "Чешская Республика"
+  ],
+  "sk": [
+   "Česká republika"
+  ],
+  "sl": [
+   "Česká republika",
+   "Češka republika"
+  ],
+  "sm": [
+   "Siekia"
+  ],
+  "sr": [
+   "cz",
+   "cze",
+   "ЧР",
+   "Чекија",
+   "Ческо",
+   "Чехија",
+   "Чешка Република",
+   "🇨🇿"
+  ],
+  "sv": [
+   "Republiken Tjeckien",
+   "Tjeckiska republiken"
+  ],
+  "th": [
+   "สาธารณรัฐเช็ก",
+   "เช็กเกีย"
+  ],
+  "tr": [
+   "Çek Cumhuriyeti"
+  ],
+  "uk": [
+   "Республіка Чехія",
+   "Чеська Республіка"
+  ],
+  "vi": [
+   "Cộng hoà Séc",
+   "Cộng hòa Séc",
+   "Tiệp"
+  ],
+  "zh": [
+   "捷克共和國"
+  ]
+ },
+ "habitant": {
+  "ar": [
+   "تشيكي",
+   "تشيكية",
+   "تشيكيون"
+  ],
+  "bn": [
+   "চেক"
+  ],
+  "cs": [
+   "Češi"
+  ],
+  "da": [
+   "tjekke",
+   "tjekker"
+  ],
+  "de": [
+   "Tscheche",
+   "Tschechen",
+   "Tschechin",
+   "Tschechinnen"
+  ],
+  "en": [
+   "Czech"
+  ],
+  "eo": [
+   "ĉeĥo"
+  ],
+  "fr": [
+   "Tchèque"
+  ],
+  "ga": [
+   "Seiceach"
+  ],
+  "he": [
+   "צ'כי",
+   "צ'כית"
+  ],
+  "hu": [
+   "cseh"
+  ],
+  "it": [
+   "ceca",
+   "ceche",
+   "cechi",
+   "ceco"
+  ],
+  "nl": [
+   "Tsjech"
+  ],
+  "ro": [
+   "ceh",
+   "cehi",
+   "cehoaică"
+  ],
+  "ru": [
+   "чех",
+   "чехи",
+   "чешка"
+  ],
+  "sr": [
+   "Чех",
+   "Чехиња",
+   "чеси"
+  ],
+  "sv": [
+   "tjeck"
+  ],
+  "tr": [
+   "Çek"
+  ]
+ },
+ "capitale": {
+  "af": [
+   "Praag"
+  ],
+  "am": [
+   "ፕራግ"
+  ],
+  "ar": [
+   "براغ"
+  ],
+  "az": [
+   "Praqa"
+  ],
+  "be": [
+   "Прага"
+  ],
+  "bg": [
+   "Прага"
+  ],
+  "bn": [
+   "প্রাগ"
+  ],
+  "bo": [
+   "པུ་ལ་ཁེ།"
+  ],
+  "bs": [
+   "Prag"
+  ],
+  "ca": [
+   "Praga"
+  ],
+  "ckb": [
+   "پراگ"
+  ],
+  "cs": [
+   "Praha"
+  ],
+  "cy": [
+   "Prag"
+  ],
+  "da": [
+   "Prag"
+  ],
+  "de": [
+   "Prag"
+  ],
+  "el": [
+   "Πράγα"
+  ],
+  "en": [
+   "Prague"
+  ],
+  "eo": [
+   "Prago"
+  ],
+  "es": [
+   "Praga"
+  ],
+  "et": [
+   "Praha"
+  ],
+  "eu": [
+   "Praga"
+  ],
+  "fa": [
+   "پراگ"
+  ],
+  "fi": [
+   "Praha"
+  ],
+  "fo": [
+   "Prag"
+  ],
+  "fr": [
+   "Prague"
+  ],
+  "ga": [
+   "Prág"
+  ],
+  "gl": [
+   "Praga"
+  ],
+  "gn": [
+   "Praga"
+  ],
+  "gu": [
+   "પ્રાગ"
+  ],
+  "ha": [
+   "Prag"
+  ],
+  "he": [
+   "פראג"
+  ],
+  "hi": [
+   "प्राग"
+  ],
+  "hr": [
+   "Prag"
+  ],
+  "ht": [
+   "Prag"
+  ],
+  "hu": [
+   "Prága"
+  ],
+  "hy": [
+   "Պրահա"
+  ],
+  "id": [
+   "Praha"
+  ],
+  "is": [
+   "Prag"
+  ],
+  "it": [
+   "Praga"
+  ],
+  "ja": [
+   "プラハ"
+  ],
+  "ka": [
+   "პრაღა"
+  ],
+  "kk": [
+   "Прага"
+  ],
+  "kl": [
+   "Praha"
+  ],
+  "km": [
+   "ទីក្រុងប្រាក"
+  ],
+  "kn": [
+   "ಪ್ರಾಗ್"
+  ],
+  "ko": [
+   "프라하"
+  ],
+  "ku": [
+   "Prag"
+  ],
+  "ky": [
+   "Прага"
+  ],
+  "lb": [
+   "Prag"
+  ],
+  "lo": [
+   "ປຣາກ"
+  ],
+  "lt": [
+   "Praha"
+  ],
+  "lv": [
+   "Prāga"
+  ],
+  "mg": [
+   "Prague"
+  ],
+  "mi": [
+   "Parāka"
+  ],
+  "mk": [
+   "Прага"
+  ],
+  "ml": [
+   "പ്രാഗ്"
+  ],
+  "mn": [
+   "Прага"
+  ],
+  "mr": [
+   "प्राग"
+  ],
+  "ms": [
+   "Praha"
+  ],
+  "mt": [
+   "Praga"
+  ],
+  "my": [
+   "ပရက်ဂ်မြို့"
+  ],
+  "nb": [
+   "Praha"
+  ],
+  "ne": [
+   "प्राग"
+  ],
+  "nl": [
+   "Praag"
+  ],
+  "pa": [
+   "ਪ੍ਰਾਗ"
+  ],
+  "pl": [
+   "Praga"
+  ],
+  "ps": [
+   "پراګ"
+  ],
+  "pt": [
+   "Praga"
+  ],
+  "qu": [
+   "Praha"
+  ],
+  "ro": [
+   "Praga"
+  ],
+  "ru": [
+   "Прага"
+  ],
+  "rw": [
+   "Praha"
+  ],
+  "sd": [
+   "پراگ"
+  ],
+  "si": [
+   "ප්‍රාග්"
+  ],
+  "sk": [
+   "Praha"
+  ],
+  "sl": [
+   "Praga"
+  ],
+  "sn": [
+   "Prague"
+  ],
+  "sq": [
+   "Praga"
+  ],
+  "sr": [
+   "Праг"
+  ],
+  "sv": [
+   "Prag"
+  ],
+  "sw": [
+   "Praha"
+  ],
+  "ta": [
+   "பிராகா"
+  ],
+  "te": [
+   "ప్రాహా"
+  ],
+  "tg": [
+   "Прага"
+  ],
+  "th": [
+   "ปราก"
+  ],
+  "tk": [
+   "Praga"
+  ],
+  "tl": [
+   "Praga"
+  ],
+  "to": [
+   "Palakei"
+  ],
+  "tr": [
+   "Prag"
+  ],
+  "tt": [
+   "Прага"
+  ],
+  "ug": [
+   "پراگا"
+  ],
+  "uk": [
+   "Прага"
+  ],
+  "ur": [
+   "پراگ"
+  ],
+  "uz": [
+   "Praga"
+  ],
+  "vi": [
+   "Praha"
+  ],
+  "yo": [
+   "Prague"
+  ],
+  "zh": [
+   "布拉格"
+  ],
+  "zu": [
+   "IPraha"
+  ]
+ },
+ "region": {
+  "af": [
+   "Praag"
+  ],
+  "am": [
+   "ፕራግ"
+  ],
+  "ar": [
+   "إقليم أوستي ناد لابم",
+   "إقليم أولوموتس",
+   "إقليم باردوبيتسه",
+   "إقليم بلزن",
+   "إقليم بوهيميا الوسطى",
+   "إقليم جنوب بوهيميا",
+   "إقليم جنوب مورافيا",
+   "إقليم زلين",
+   "إقليم فيسوتشنا",
+   "إقليم كارلوفي فاري",
+   "إقليم ليبيريتس",
+   "إقليم مورافيا-سيليزيا",
+   "إقليم هرادتس كرالوفه",
+   "براغ"
+  ],
+  "az": [
+   "Cənubi Moraviya diyarı",
+   "Cənubi Çex diyarı",
+   "Karlovı Varı diyarı",
+   "Kraloveqradetskiy diyarı",
+   "Liberets diyarı",
+   "Moraviya-Sileziya diyarı",
+   "Olomoutskiy diyarı",
+   "Orta Çex diyarı",
+   "Pardubitskiy diyarı",
+   "Plzen diyarı",
+   "Praqa",
+   "Ustetskiy diyarı",
+   "Vısoçina diyarı",
+   "Zlin diyarı"
+  ],
+  "be": [
+   "Злінскі край",
+   "Карлаварскі край",
+   "Кралавеградзецкі край",
+   "Ліберацкі край",
+   "Мараўскасілезскі край",
+   "Оламаўцкі край",
+   "Пардубіцкі край",
+   "Паўднёвамараўскі край",
+   "Паўднёвачэшскі край",
+   "Пльзенскі край",
+   "Прага",
+   "Сярэднячэшскі край",
+   "Усцецкі край",
+   "край Высачына"
+  ],
+  "bg": [
+   "Височински край",
+   "Злински край",
+   "Карловарски край",
+   "Краловохрадецки край",
+   "Либерецки край",
+   "Моравско-силезки край",
+   "Оломоуцки край",
+   "Пардубицки край",
+   "Пилзенски край",
+   "Прага",
+   "Среднобохемски край",
+   "Устецки край",
+   "Южнобохемски край",
+   "Южноморавски край"
+  ],
+  "bn": [
+   "উস্টি নাড লাবেম অঞ্চল",
+   "ওলোমুক অঞ্চল",
+   "কার্লোভি ভেরি অঞ্চল",
+   "জিন অঞ্চল",
+   "পাজেন অঞ্চল",
+   "পারডোবিচে অঞ্চল",
+   "প্রাগ",
+   "ভাইসোচিনা অঞ্চল",
+   "মুরাভিয়ান অঞ্চল",
+   "লাইবেরেক অঞ্চল",
+   "সাউথ বুহেমিয়া অঞ্চল",
+   "সাউথ মুরাভিয়ান অঞ্চল",
+   "সেন্ট্রাল বুহেমিয়ান অঞ্চল",
+   "হারডেক ক্রালোভ অঞ্চল"
+  ],
+  "bo": [
+   "པུ་ལ་ཁེ།"
+  ],
+  "bs": [
+   "Južnomoravski kraj",
+   "Južnočeški kraj",
+   "Karlovarski kraj",
+   "Kralovehradecki kraj",
+   "Liberecki kraj",
+   "Moravskošleski kraj",
+   "Olomoucki kraj",
+   "Pardubički kraj",
+   "Plzenjski kraj",
+   "Prag",
+   "Srednjočeški kraj",
+   "Ustečki kraj",
+   "Visočinski kraj",
+   "Zlinski kraj"
+  ],
+  "ca": [
+   "Bohèmia Central",
+   "Hradec Králové",
+   "Moràvia i Silèsia",
+   "Praga",
+   "Regió d'Olomouc",
+   "Regió d'Ústí nad Labem",
+   "Regió de Bohèmia Meridional",
+   "Regió de Karlovy Vary",
+   "Regió de Liberec",
+   "Regió de Pardubice",
+   "Regió de Plzeň",
+   "Regió de Vysočina",
+   "Regió de Zlín",
+   "Regió de la Moràvia Meridional"
+  ],
+  "ckb": [
+   "پراگ"
+  ],
+  "cs": [
+   "Jihomoravský kraj",
+   "Jihočeský kraj",
+   "Karlovarský kraj",
+   "Kraj Vysočina",
+   "Královéhradecký kraj",
+   "Liberecký kraj",
+   "Moravskoslezský kraj",
+   "Olomoucký kraj",
+   "Pardubický kraj",
+   "Plzeňský kraj",
+   "Praha",
+   "Středočeský kraj",
+   "Zlínský kraj",
+   "Ústecký kraj"
+  ],
+  "cy": [
+   "Prag"
+  ],
+  "da": [
+   "Centralbøhmen",
+   "Hradec Králové",
+   "Karlovy Vary",
+   "Liberec",
+   "Mæhren-Schlesien",
+   "Olomouc",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Sydbøhmen",
+   "Sydmæhren",
+   "Vysočina",
+   "Zlín",
+   "Ústí nad Labem"
+  ],
+  "de": [
+   "Jihomoravský kraj",
+   "Jihočeský kraj",
+   "Karlovarský kraj",
+   "Kraj Vysočina",
+   "Královéhradecký kraj",
+   "Liberecký kraj",
+   "Moravskoslezský kraj",
+   "Olomoucký kraj",
+   "Pardubický kraj",
+   "Prag",
+   "Region Pilsen",
+   "Středočeský kraj",
+   "Zlínský kraj",
+   "Ústecký kraj"
+  ],
+  "el": [
+   "Κράι Βίσοτσινα",
+   "Κράι Χράντετς Κράλοβε",
+   "Περιφέρεια Όλομουτς",
+   "Περιφέρεια Ζλιν",
+   "Περιφέρεια Κάρλοβι Βάρι",
+   "Περιφέρεια Κεντρικής Βοημίας",
+   "Περιφέρεια Λίμπερετς",
+   "Περιφέρεια Μοραβίας-Σιλεσίας",
+   "Περιφέρεια Νότιας Βοημίας",
+   "Περιφέρεια Νότιας Μοραβίας",
+   "Περιφέρεια Ούστι ναντ Λάμπεμ",
+   "Περιφέρεια Πίλσεν",
+   "Περιφέρεια Παρντούμπιτσε",
+   "Πράγα"
+  ],
+  "en": [
+   "Central Bohemian Region",
+   "Hradec Králové Region",
+   "Karlovy Vary Region",
+   "Liberec Region",
+   "Moravian-Silesian Region",
+   "Olomouc Region",
+   "Pardubice Region",
+   "Plzeň Region",
+   "Prague",
+   "South Bohemian Region",
+   "South Moravian Region",
+   "Vysočina Region",
+   "Zlín Region",
+   "Ústí nad Labem Region"
+  ],
+  "eo": [
+   "Mezbohemia regiono",
+   "Moraviasilezia regiono",
+   "Prago",
+   "Regiono Hradec Králové",
+   "Regiono Karlovy Vary",
+   "Regiono Liberec",
+   "Regiono Olomouc",
+   "Regiono Pardubice",
+   "Regiono Plzeň",
+   "Regiono Vysočina",
+   "Regiono Zlín",
+   "Regiono Ústí nad Labem",
+   "Sudbohemia regiono",
+   "Sudmoravia regiono"
+  ],
+  "es": [
+   "Bohemia Central",
+   "Praga",
+   "Región de Bohemia Meridional",
+   "Región de Hradec Králové",
+   "Región de Karlovy Vary",
+   "Región de Liberec",
+   "Región de Moravia Meridional",
+   "Región de Moravia-Silesia",
+   "Región de Olomouc",
+   "Región de Pardubice",
+   "Región de Pilsen",
+   "Región de Vysočina",
+   "Región de Zlín",
+   "Región de Ústí nad Labem"
+  ],
+  "et": [
+   "Hradec Králové maakond",
+   "Karlovy Vary maakond",
+   "Kesk-Tšehhi maakond",
+   "Libereci maakond",
+   "Lõuna-Morava maakond",
+   "Lõuna-Tšehhi maakond",
+   "Morava-Sileesia maakond",
+   "Olomouci maakond",
+   "Pardubice maakond",
+   "Plzeňi maakond",
+   "Praha",
+   "Vysočina",
+   "Zlíni maakond",
+   "Ústí maakond"
+  ],
+  "eu": [
+   "Erdialdeko Bohemiako eskualdea",
+   "Hego Moravia",
+   "Hegoaldeko Bohemiako eskualdea",
+   "Hradec Králové eskualdea",
+   "Karlovy Vary eskualdea",
+   "Liberec eskualdea",
+   "Moravia-Silesia eskualdea",
+   "Olomouc eskualdea",
+   "Pardubice eskualdea",
+   "Pilsen eskualdea",
+   "Praga",
+   "Vysocina",
+   "Zlín eskualdea",
+   "Ústí nad Labem eskualdea"
+  ],
+  "fa": [
+   "استان ویسوچینا",
+   "منطقه اوستی ناد لابم",
+   "منطقه اولوموتس",
+   "منطقه بوهمی جنوبی",
+   "منطقه بوهمی مرکزی",
+   "منطقه زلین",
+   "منطقه لیبرتس",
+   "منطقه موراوی-سیلزی",
+   "منطقه موراویای جنوبی",
+   "منطقه هرادتس کرالووه",
+   "منطقه پاردوبیتسه",
+   "منطقه پلزن",
+   "منطقه کارلووی واری",
+   "پراگ"
+  ],
+  "fi": [
+   "Etelä-Böömin lääni",
+   "Etelä-Määrin lääni",
+   "Hradec Královén lääni",
+   "Karlovy Varyn lääni",
+   "Keski-Böömin lääni",
+   "Liberecin lääni",
+   "Määrin-Sleesian lääni",
+   "Olomoucin lääni",
+   "Pardubicen lääni",
+   "Plzeňin lääni",
+   "Praha",
+   "Vysočinan lääni",
+   "Zlínin lääni",
+   "Ústín lääni"
+  ],
+  "fo": [
+   "Prag"
+  ],
+  "fr": [
+   "Bohême-Centrale",
+   "Bohême-du-Sud",
+   "Karlovy Vary",
+   "Moravie-Silésie",
+   "Moravie-du-Sud",
+   "Olomouc",
+   "Pardubice",
+   "Prague",
+   "Vysočina",
+   "Zlín",
+   "région d'Ústí nad Labem",
+   "région de Hradec Králové",
+   "région de Liberec",
+   "région de Pilsen"
+  ],
+  "ga": [
+   "Prág"
+  ],
+  "gl": [
+   "Bohemia Central",
+   "Praga",
+   "Rexión de Bohemia Meridional",
+   "Rexión de Karlovy Vary",
+   "Rexión de Moravia Meridional",
+   "Rexión de Moravia-Silesia",
+   "Rexión de Ústí nad Labem",
+   "rexión de Hradec Králové",
+   "rexión de Liberec",
+   "rexión de Olomouc",
+   "rexión de Pardubice",
+   "rexión de Pilsen",
+   "rexión de Vysočina",
+   "rexión de Zlín"
+  ],
+  "gn": [
+   "Praga"
+  ],
+  "gu": [
+   "ઉસ્તી નાદ લાબેમ પ્રદેશ",
+   "ઓલોમૌક પ્રદેશ",
+   "કાર્લોવી વેરી પ્રદેશ",
+   "ઝ્લીન પ્રદેશ",
+   "દક્ષિણ બોહેમિયા પ્રદેશ",
+   "દક્ષિણ મોરાવિયન પ્રદેશ",
+   "પરડુબિસ પ્રદેશ",
+   "પીલ્ઝેન પ્રદેશ",
+   "પ્રાગ",
+   "મોરાવિયન-સિલેસિઅન પ્રદેશ",
+   "લિબ્રેક પ્રદેશ",
+   "વિસોસિના પ્રદેશ",
+   "સેન્ટ્રલ બોહેમિયન પ્રદેશ",
+   "હ્રાડેક ક્રેલોવે પ્રદેશ"
+  ],
+  "ha": [
+   "Prag"
+  ],
+  "he": [
+   "אולומואוץ",
+   "אוסטי נד לבם",
+   "דרום בוהמיה",
+   "הראדץ קראלובה",
+   "זלין",
+   "ליברץ",
+   "מוראביה הדרומית",
+   "מוראביה-שלזיה",
+   "מחוז ויסוצ'ינה",
+   "מחוז מרכז בוהמיה",
+   "מחוז פרדוביצה",
+   "פלזן",
+   "פראג",
+   "קרלובי וארי"
+  ],
+  "hi": [
+   "ऊस्ती नाद लाबेम क्षेत्र",
+   "ओलोमोउत्स क्षेत्र",
+   "कार्लोवी वारी क्षेत्र",
+   "ज़्लीन क्षेत्र",
+   "दक्षिण बोहेमियाई क्षेत्र",
+   "दक्षिण मोरावियाई क्षेत्र",
+   "पार्दुबित्से क्षेत्र",
+   "प्राग",
+   "प्ल्ज़ेन्य क्षेत्र",
+   "मध्य बोहेमियाई क्षेत्र",
+   "मोरावियाई-साइलेशियाई क्षेत्र",
+   "लिबेरेत्स क्षेत्र",
+   "विसोचिना क्षेत्र",
+   "ह्रादेत्स क्रालोवे क्षेत्र"
+  ],
+  "hr": [
+   "Južna Moravska",
+   "Južna Češka",
+   "Karlovarski kraj",
+   "Královéhradečki kraj",
+   "Liberečki kraj",
+   "Moravsko-šleski kraj",
+   "Olomoučki kraj",
+   "Pardubički kraj",
+   "Plzeňski kraj",
+   "Prag",
+   "Središnja Češka",
+   "Vysočina",
+   "Zlínski kraj",
+   "Ústečki kraj"
+  ],
+  "ht": [
+   "Prag"
+  ],
+  "hu": [
+   "Dél-csehországi kerület",
+   "Dél-morvaországi kerület",
+   "Hradec Králové-i kerület",
+   "Karlovy Vary-i kerület",
+   "Közép-csehországi kerület",
+   "Libereci kerület",
+   "Morva-sziléziai kerület",
+   "Olomouci kerület",
+   "Pardubicei kerület",
+   "Plzeňi kerület",
+   "Prága",
+   "Vysočina kerület",
+   "Zlíni kerület",
+   "Ústí nad Labem-i kerület"
+  ],
+  "hy": [
+   "Զլինի երկրամաս",
+   "Լիբերեցի երկրամաս",
+   "Կառլովի Վարիի երկրամաս",
+   "Կենտրոնաչեխական շրջան",
+   "Կրալովեգրադեցկի երկրամաս",
+   "Հարավային Մորավիայի շրջան",
+   "Հարավչեխական երկրամաս",
+   "Ուստեցկի տարածաշրջան",
+   "Պարդուբիցեի երկրամաս",
+   "Պլզենի երկրամաս",
+   "Պրահա",
+   "Վիսոչինի ծայրամաս"
+  ],
+  "id": [
+   "Daerah Bohemia Selatan",
+   "Daerah Bohemia Tengah",
+   "Daerah Hradec Králové",
+   "Daerah Karlovy Vary",
+   "Daerah Liberec",
+   "Daerah Moravia Selatan",
+   "Daerah Moravia-Silesia",
+   "Daerah Olomouc",
+   "Daerah Pardubice",
+   "Daerah Plzeň",
+   "Daerah Vysočina",
+   "Daerah Zlín",
+   "Daerah Ústí nad Labem",
+   "Praha"
+  ],
+  "is": [
+   "Prag"
+  ],
+  "it": [
+   "Boemia Centrale",
+   "Boemia Meridionale",
+   "Moravia Meridionale",
+   "Praga",
+   "regione di Hradec Králové",
+   "regione di Karlovy Vary",
+   "regione di Liberec",
+   "regione di Moravia-Slesia",
+   "regione di Olomouc",
+   "regione di Pardubice",
+   "regione di Plzeň",
+   "regione di Vysočina",
+   "regione di Zlín",
+   "regione di Ústí nad Labem"
+  ],
+  "ja": [
+   "ウースチー州",
+   "オロモウツ州",
+   "カルロヴィ・ヴァリ州",
+   "ズリーン州",
+   "パルドゥビツェ州",
+   "フラデツ・クラーロヴェー州",
+   "プラハ",
+   "プルゼニ州",
+   "モラヴィア・スレスコ州",
+   "リベレツ州",
+   "ヴィソチナ州",
+   "中央ボヘミア州",
+   "南ボヘミア州",
+   "南モラヴィア州"
+  ],
+  "ka": [
+   "ვისოჩინის მხარე",
+   "ზლინის მხარე",
+   "კარლოვი-ვარის მხარე",
+   "ლიბერეცის მხარე",
+   "მორავია-სილეზიის მხარე",
+   "ოლომოუცის მხარე",
+   "პარდუბიცეს მხარე",
+   "პლზენის მხარე",
+   "პრაღა",
+   "სამხრეთ ბოჰემიის მხარე",
+   "სამხრეთ მორავიის მხარე",
+   "უსტეცის მხარე",
+   "ცენტრალური ბოჰემიის მხარე",
+   "ჰრადეც-კრალოვეს მხარე"
+  ],
+  "kk": [
+   "Прага"
+  ],
+  "kl": [
+   "Praha"
+  ],
+  "km": [
+   "ទីក្រុងប្រាក"
+  ],
+  "kn": [
+   "ಓಲೋಮೌಕ್ ಪ್ರದೇಶ",
+   "ಕಾರ್ಲೋವಿ ವೇರಿ ಪ್ರದೇಶ",
+   "ಝ್ಲಿನ್ ಪ್ರದೇಶ",
+   "ದಕ್ಷಿಣ ಬೊಹೆಮಿಯಾ ಪ್ರದೇಶ",
+   "ದಕ್ಷಿಣ ಮೊರವಿಯನ್ ಪ್ರದೇಶ",
+   "ಪಾರ್ಡೂಬಿಸ್ ಪ್ರದೇಶ",
+   "ಪ್ರಾಗ್",
+   "ಪ್ಲೆಝ್ ಪ್ರದೇಶ",
+   "ಮೊರಾವಿಯನ್-ಸಿಲೇಶಿಯನ್ ಪ್ರದೇಶ",
+   "ಯುಸ್ಟಿ ನಾಡ್ ಲ್ಯಾಬೆಮ್ ಪ್ರದೇಶ",
+   "ಲಿಬರೆಕ್ ಪ್ರದೇಶ",
+   "ವೈಸೋಸಿನಾ ಪ್ರದೇಶ",
+   "ಸೆಂಟ್ರಲ್ ಬೋಹೀಮಿಯನ್ ಪ್ರದೇಶ",
+   "ಹಾರ್ಡೆಕ್ ಕ್ರಾಲೋವ್ ಪ್ರದೇಶ"
+  ],
+  "ko": [
+   "남모라바주",
+   "남보헤미아주",
+   "리베레츠주",
+   "모라바슬레스코주",
+   "비소치나주",
+   "올로모우츠주",
+   "우스티주",
+   "중앙보헤미아주",
+   "즐린주",
+   "카를로비바리주",
+   "파르두비체주",
+   "프라하",
+   "플젠주",
+   "흐라데츠크랄로베주"
+  ],
+  "ku": [
+   "Prag",
+   "Zlín"
+  ],
+  "ky": [
+   "Высочина крайы",
+   "Злин крайы",
+   "Карловар крайы",
+   "Краловеградец крайы",
+   "Либерец крайы",
+   "Моравия-Силезия крайы",
+   "Оломоуц крайы",
+   "Ортоңку Чехия крайы",
+   "Пардубице крайы",
+   "Прага",
+   "Түштүк Моравия крайы",
+   "Устец крайы"
+  ],
+  "lb": [
+   "Olomoucký kraj",
+   "Prag"
+  ],
+  "lo": [
+   "ປຣາກ"
+  ],
+  "lt": [
+   "Hradec Kralovės kraštas",
+   "Karlovi Varų kraštas",
+   "Libereco kraštas",
+   "Moravijos-Silezijos kraštas",
+   "Olomouco kraštas",
+   "Pardubicių kraštas",
+   "Pietų Moravijos kraštas",
+   "Pietų Čekijos kraštas",
+   "Pilzeno kraštas",
+   "Praha",
+   "Vidurio Čekijos kraštas",
+   "Vysočinos kraštas",
+   "Zlyno kraštas",
+   "Ūsčio kraštas"
+  ],
+  "lv": [
+   "Centrālčehijas apgabals",
+   "Dienvidmorāvijas apgabals",
+   "Dienvidčehijas apgabals",
+   "Hradeckrāloves apgabals",
+   "Karlovi Varu reģions",
+   "Liberecas apriņķis",
+   "Morāvijas-Silēzijas apgabals",
+   "Olomoucas apgabals",
+   "Pardubices apgabals",
+   "Plzeņas apgabals",
+   "Prāga",
+   "Visočinas apgabals",
+   "Zlīnas apgabals",
+   "Ūstu apgabals"
+  ],
+  "mg": [
+   "Prague"
+  ],
+  "mi": [
+   "Parāka"
+  ],
+  "mk": [
+   "Јужноморавски Крај",
+   "Јужночешки Крај",
+   "Височински Крај",
+   "Злински Крај",
+   "Карловарски Крај",
+   "Краловохрадечки Крај",
+   "Либеречки Крај",
+   "Моравскошлески Крај",
+   "Оломоучки Крај",
+   "Пардубички Крај",
+   "Прага",
+   "П’лзењски Крај",
+   "Средночешки Крај",
+   "Устечки Крај"
+  ],
+  "ml": [
+   "പ്രാഗ്"
+  ],
+  "mn": [
+   "Прага"
+  ],
+  "mr": [
+   "उस्ति नाद लाबेम प्रदेश",
+   "ऑलोकिक प्रदेश",
+   "कार्लोव्ही वेरे प्रदेश",
+   "झ्लिन प्रदेश",
+   "दक्षिण बोहेमिया प्रदेश",
+   "दक्षिण मोरावियन प्रांत",
+   "परदुबीस प्रदेश",
+   "प्राग",
+   "प्लॅज़ेन प्रदेश",
+   "मोरावियन-सिलेसियन प्रदेश",
+   "लिबरेक प्रदेश",
+   "व्हिस्चेना प्रदेश",
+   "सेंट्रल बोहेमियन प्रदेश",
+   "ह्राडेक क्रॉलेव्ह प्रदेश"
+  ],
+  "ms": [
+   "Daerah Bohemia Selatan",
+   "Daerah Bohemia Tengah",
+   "Daerah Hradec Kralove",
+   "Daerah Karlovy Vary",
+   "Daerah Liberec",
+   "Daerah Moravia-Silesia",
+   "Daerah Olomouc",
+   "Daerah Pardubice",
+   "Daerah Plzeň",
+   "Daerah Vysočina",
+   "Daerah Zlín",
+   "Daerah Ústí nad Labem",
+   "Praha",
+   "Wilayah Moravia Selatan"
+  ],
+  "mt": [
+   "Praga",
+   "Reġjun ta' Pardubice",
+   "Reġjun ta' Vysočina",
+   "Reġjun ta' Ústí nad Labem",
+   "Reġjun tal-Boemja Ċentrali",
+   "Reġjun tan-Nofsinhar tal-Boemja"
+  ],
+  "my": [
+   "ပရက်ဂ်မြို့"
+  ],
+  "nb": [
+   "Hradec Králové",
+   "Karlovy Vary region",
+   "Liberec",
+   "Mähren-Schlesien",
+   "Olomouc region",
+   "Pardubice",
+   "Plzeň region",
+   "Praha",
+   "Sentral-Böhmen",
+   "Syd-Böhmen",
+   "Sør-Mähren",
+   "Vysočina region",
+   "Zlín",
+   "Ústí nad Labem region"
+  ],
+  "ne": [
+   "प्राग"
+  ],
+  "nl": [
+   "Hradec Králové",
+   "Karlsbad",
+   "Liberec",
+   "Midden-Bohemen",
+   "Moravië-Silezië",
+   "Olomouc",
+   "Pardubice",
+   "Pilsen",
+   "Praag",
+   "Vysočina",
+   "Zlín",
+   "Zuid-Bohemen",
+   "Zuid-Moravië",
+   "Ústí nad Labem"
+  ],
+  "pa": [
+   "ਪ੍ਰਾਗ"
+  ],
+  "pl": [
+   "Kraj Vysočina",
+   "Kraj hradecki",
+   "Kraj karlowarski",
+   "Kraj liberecki",
+   "Kraj morawsko-śląski",
+   "Kraj ołomuniecki",
+   "Kraj pardubicki",
+   "Kraj pilzneński",
+   "Kraj południowoczeski",
+   "Kraj południowomorawski",
+   "Kraj ustecki",
+   "Kraj zliński",
+   "Kraj środkowoczeski",
+   "Praga"
+  ],
+  "ps": [
+   "پراګ"
+  ],
+  "pt": [
+   "Boémia Central",
+   "Boêmia Central",
+   "Boêmia do Sul",
+   "Hradec Králové",
+   "Karlovy Vary",
+   "Liberec",
+   "Morávia do Sul",
+   "Morávia-Silésia",
+   "Olomouc",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Vysočina",
+   "Zlín",
+   "Ústí nad Labem"
+  ],
+  "qu": [
+   "Chawpi Bohemya suyu",
+   "Hradec Králové suyu",
+   "Karlovy Vary suyu",
+   "Liberec suyu",
+   "Murawya-Silisyan suyu",
+   "Olomouc suyu",
+   "Pardubice suyu",
+   "Plzeň suyu",
+   "Praha",
+   "Urin Bohemya suyu",
+   "Urin Murawya suyu",
+   "Zlín suyu",
+   "Ústí nad Labem suyu"
+  ],
+  "ro": [
+   "Boemia Centrală",
+   "Boemia de Sud",
+   "Hradec Králové",
+   "Karlovy Vary",
+   "Liberec",
+   "Moravia de Sud",
+   "Moravia-Silezia",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Vysočina",
+   "Zlín",
+   "regiunea Olomouc",
+   "Ústí nad Labem"
+  ],
+  "ru": [
+   "Высочина",
+   "Злинский край",
+   "Карловарский край",
+   "Краловеградецкий край",
+   "Либерецкий край",
+   "Моравско-Силезский край",
+   "Оломоуцкий край",
+   "Пардубицкий край",
+   "Пльзеньский край",
+   "Прага",
+   "Среднечешский край",
+   "Устецкий край",
+   "Южноморавский край",
+   "Южночешский край"
+  ],
+  "rw": [
+   "Praha"
+  ],
+  "sd": [
+   "پراگ"
+  ],
+  "si": [
+   "උස්ටි නඩ් ලබෙම් කලාපය",
+   "ඔලොමොඋක් කලාපය",
+   "කර්ලොවී වෙරි කලාපය",
+   "දකුණු බොහිමියා කලාපය",
+   "දකුණු මොරවියන් කලාපය",
+   "පඩුබයිස් කලාපය",
+   "ප්ල්සෙන් කලාපය",
+   "ප්‍රාග්",
+   "මධ්‍යම බොහිමියන් කලාපය",
+   "මොරවියන්-සිලෙසියන් කලාපය",
+   "ලිබෙරෙක් කලාපය",
+   "වයිසොකිනා කලාපය",
+   "ස්ලින් කලාපය",
+   "හ්රඩෙක් ක්රාලොවේ කලාපය"
+  ],
+  "sk": [
+   "Juhomoravský kraj",
+   "Juhočeský kraj",
+   "Karlovarský kraj",
+   "Kraj Vysočina",
+   "Královohradecký kraj",
+   "Liberecký kraj",
+   "Moravsko-sliezsky kraj",
+   "Olomoucký kraj",
+   "Pardubický kraj",
+   "Plzenský kraj",
+   "Praha",
+   "Stredočeský kraj",
+   "Zlínsky kraj",
+   "Úsťanský kraj"
+  ],
+  "sl": [
+   "Jihomoravský kraj",
+   "Jihočeský kraj",
+   "Karlovarský kraj",
+   "Kraj Vysočina",
+   "Královéhradecký kraj",
+   "Liberecký kraj",
+   "Moravskoslezský kraj",
+   "Olomoucký kraj",
+   "Pardubický kraj",
+   "Plzenski okraj",
+   "Praga",
+   "Středočeský kraj",
+   "Zlínský kraj",
+   "Ústecký kraj"
+  ],
+  "sn": [
+   "Prague"
+  ],
+  "sq": [
+   "Praga"
+  ],
+  "sr": [
+   "Јужноморавски крај",
+   "Јужночешки крај",
+   "Злински крај",
+   "Карловарски крај",
+   "Краловехрадечки крај",
+   "Крај Височина",
+   "Либеречки крај",
+   "Моравско-Шлески крај",
+   "Оломоуцки крај",
+   "Пардубички крај",
+   "Плзењски крај",
+   "Праг",
+   "Средњочешки крај",
+   "Устечки крај"
+  ],
+  "sv": [
+   "Hradec Králové",
+   "Karlovy Vary",
+   "Liberec",
+   "Mellersta Böhmen",
+   "Mähren-Schlesien",
+   "Olomouc",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Södra Böhmen",
+   "Södra Mähren",
+   "Vysočina",
+   "Zlín",
+   "Ústí nad Labem"
+  ],
+  "sw": [
+   "Praha"
+  ],
+  "ta": [
+   "ஒலோமெக் பகுதி",
+   "கார்லோவ்ய் வாரி பகுதி",
+   "சென்ட்ரல் பொஹீமியான் பகுதி",
+   "ஜில்ன் பகுதி",
+   "தெற்கு பொஹீமியா பகுதி",
+   "தெற்கு மொராவின் பகுதி",
+   "படுபீஸ் பகுதி",
+   "பிராகா",
+   "பில்ஜென் பகுதி",
+   "மொராவின் -சிலேசியான் பகுதி",
+   "லிபெர்க் பகுதி",
+   "வயசோஸினா பகுதி",
+   "ஸ்டி நாட் லாபென் பகுதி",
+   "ஹராடெக் க்ரலோவே பகுதி"
+  ],
+  "te": [
+   "ఉస్టి నాడ్ లాబెమ్ ప్రాంతం",
+   "ఓలోమాక్ ప్రాంతం",
+   "కార్లోవీ వేరీ ప్రాంతం",
+   "జ్లిన్ ప్రాంతం",
+   "దక్షిణ బొహెమియా ప్రాంతం",
+   "దక్షిణ మొరావియన్ ప్రాంతం",
+   "పార్డుబైస్ ప్రాంతం",
+   "ప్రాహా",
+   "ప్లిజెన్ ప్రాంతం",
+   "మధ్య బొహీమియా ప్రాంతము",
+   "మోరావియన్-సిలేసియన్ ప్రాంతం",
+   "రాడెక్ క్రాలోవ్ ప్రాంతం",
+   "లిబరెక్ ప్రాంతం",
+   "వైసోసినా ప్రాంతం"
+  ],
+  "tg": [
+   "Минтақаи Боҳемиаи Ҷанубӣ",
+   "Прага"
+  ],
+  "th": [
+   "ปราก",
+   "แคว้นการ์โลวีวารี",
+   "แคว้นซลีน",
+   "แคว้นปาร์ดูบิตแซ",
+   "แคว้นมอเรเวีย-ไซลีเชีย",
+   "แคว้นลิแบแร็ตส์",
+   "แคว้นวิโซชินา",
+   "แคว้นอูสจีนัดลาแบ็ม",
+   "แคว้นฮราแด็ตส์กราโลแว",
+   "แคว้นเซนทรัลโบฮีเมีย",
+   "แคว้นเซาท์มอเรเวีย",
+   "แคว้นเซาท์โบฮีเมีย",
+   "แคว้นเปิลแซ็ญ",
+   "แคว้นโอโลโมตส์"
+  ],
+  "tk": [
+   "Praga"
+  ],
+  "tl": [
+   "Praga"
+  ],
+  "to": [
+   "Palakei"
+  ],
+  "tr": [
+   "Güney Bohemya ili",
+   "Güney Moravya ili",
+   "Hradec Králové ili",
+   "Karlovy Vary ili",
+   "Liberec Bölgesi",
+   "Moravya-Silezya Bölgesi",
+   "Olomuc Bölgesi",
+   "Orta Bohemia",
+   "Pardubice Bölgesi",
+   "Plzen Region",
+   "Prag",
+   "Vysocina Bölgesi",
+   "Zlin Bölgesi",
+   "Ústí nad Labem"
+  ],
+  "tt": [
+   "Высочина төбәге",
+   "Көньяк Моравия төбәге",
+   "Көньяк Чехия төбәге",
+   "Пльзен төбәге",
+   "Прага",
+   "Урта Чехия төбәге"
+  ],
+  "ug": [
+   "پراگا"
+  ],
+  "uk": [
+   "Злінський край",
+   "Карловарський край",
+   "Край Височина",
+   "Краловоградецький край",
+   "Ліберецький край",
+   "Моравсько-Сілезький край",
+   "Оломоуцький край",
+   "Пардубицький край",
+   "Пльзенський край",
+   "Прага",
+   "Південноморавський край",
+   "Південночеський край",
+   "Середньочеський край",
+   "Устецький край"
+  ],
+  "ur": [
+   "اوستی ناد لاہم علاقہ",
+   "اولوموک علاقہ",
+   "جنوبی بوہیمیائی علاقہ",
+   "جنوبی موراویائی علاقہ",
+   "زلین علاقہ",
+   "لیبرتس علاقہ",
+   "مرکزی بوہیمیائی علاقہ",
+   "موراویائی سیلیسیائی علاقہ",
+   "ویسوچیانا علاقہ",
+   "پاردوبیتسے علاقہ",
+   "پراگ",
+   "پلزین علاقہ",
+   "کارلووی واری علاقہ",
+   "ہاردک کارلوف علاقہ"
+  ],
+  "uz": [
+   "Praga"
+  ],
+  "vi": [
+   "Hradec Králové",
+   "Karlovy Vary",
+   "Liberec",
+   "Moravia–Silesia",
+   "Nam Bohemia",
+   "Nam Moravia",
+   "Olomouc",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Trung Bohemia",
+   "Vysočina",
+   "Zlín",
+   "Ústí nad Labem"
+  ],
+  "yo": [
+   "Prague"
+  ],
+  "zh": [
+   "中捷克州",
+   "乌斯季州",
+   "兹林州",
+   "利貝雷茨州",
+   "利贝雷茨州",
+   "南捷克州",
+   "南摩拉維亞州",
+   "南摩拉维亚州",
+   "卡罗维发利州",
+   "卡羅維發利州",
+   "奥洛穆茨州",
+   "奥洛莫乌茨州",
+   "奧洛穆茨州",
+   "布拉格",
+   "帕尔杜比采州",
+   "帕爾杜比采州",
+   "摩拉維亞-西里西亞州",
+   "摩拉维亚-西里西亚州",
+   "比尔森州",
+   "烏斯季州",
+   "皮爾森州",
+   "維索奇納州",
+   "维索奇纳州",
+   "茲林州",
+   "赫拉德茨-克拉洛韋州",
+   "赫拉德茨-克拉洛韦州"
+  ],
+  "zu": [
+   "IPraha"
+  ]
+ },
+ "ville": {
+  "af": [
+   "Brno",
+   "Hořice",
+   "Karlovy Vary",
+   "Liberec",
+   "Olomouc",
+   "Ostrava",
+   "Pilsen",
+   "Praag"
+  ],
+  "am": [
+   "ብርኖ",
+   "ፕራግ"
+  ],
+  "ar": [
+   "أوسترافا",
+   "أوستي ناد لابم",
+   "أولوموتس",
+   "باردوبيتسه",
+   "براغ",
+   "برنو",
+   "بروستيوف",
+   "برونتال",
+   "بريتسلاف",
+   "بلزن",
+   "بينيشوف",
+   "تبليتسه",
+   "ترجينتس",
+   "خوموتوف",
+   "دوماجليتسه",
+   "ديتشين",
+   "روكيتساني",
+   "كارلوفي فاري",
+   "كلادنو",
+   "لوني",
+   "ليبيريتس",
+   "ملادا بوليسلاف"
+  ],
+  "az": [
+   "Brno",
+   "Deçin",
+   "Karlovı Varı",
+   "Kladno",
+   "Kralovo Pole",
+   "Libereç",
+   "Mlada-Boleslav",
+   "Olomouç",
+   "Ostrava",
+   "Pardubiçe",
+   "Plzen",
+   "Praqa",
+   "Usti nad Labem"
+  ],
+  "be": [
+   "Бенешаў",
+   "Бржэцлаў",
+   "Брно",
+   "Брунтал",
+   "Голешаў",
+   "Дзечын",
+   "Добржыш",
+   "Домажліцы",
+   "Карлавы Вары",
+   "Кладна",
+   "Лоўні",
+   "Ліберац",
+   "Млада Болеслаў",
+   "Нове-Места-на-Мораве",
+   "Оламаўц",
+   "Острава",
+   "Пардубіцы",
+   "Пльзень",
+   "Прага",
+   "Просцеёў",
+   "Рокіцаны",
+   "Тршынец",
+   "Унгашць",
+   "Усці-над-Лабем",
+   "Хомутаў",
+   "Цепліцы"
+  ],
+  "bg": [
+   "Бенешов",
+   "Бржевнов",
+   "Брунтал",
+   "Бърно",
+   "Дечин",
+   "Карлови Вари",
+   "Кладно",
+   "Кралово поле",
+   "Либерец",
+   "Млада Болеслав",
+   "Оломоуц",
+   "Острава",
+   "Пардубице",
+   "Пилзен",
+   "Прага",
+   "Теплице",
+   "Усти над Лабе",
+   "Хомутов",
+   "Хоржице"
+  ],
+  "bn": [
+   "এন্তো কান্টি",
+   "ওলোমোস",
+   "ওস্ট্রাভা",
+   "কারলোভি ভেরি",
+   "পজেন",
+   "পারেডুবিচে",
+   "প্রাগ",
+   "বনো",
+   "লিব্রেস"
+  ],
+  "bo": [
+   "པུ་ལ་ཁེ།"
+  ],
+  "bs": [
+   "Brno",
+   "Homutov",
+   "Ostrava",
+   "Plzeň",
+   "Prag"
+  ],
+  "ca": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "ckb": [
+   "برنۆ",
+   "پراگ"
+  ],
+  "cs": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Děčín",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Trnovany",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "cy": [
+   "Brno",
+   "Chomutov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Mladá Boleslav",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Prostějov",
+   "Rokycany",
+   "Teplice"
+  ],
+  "da": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec"
+  ],
+  "de": [
+   "Benešov",
+   "Bruntál",
+   "Brünn",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Děčín",
+   "Holešov",
+   "Hořice v Podkrkonoší",
+   "Karlsbad",
+   "Kladno",
+   "Královo Pole",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olmütz",
+   "Ostrava",
+   "Pardubice",
+   "Pilsen",
+   "Prag",
+   "Prostějov",
+   "Reichenberg",
+   "Rokycany",
+   "Teplice",
+   "Trnovany",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "el": [
+   "Όλομουτς",
+   "Κάρλοβι Βάρι",
+   "Κλάντνο",
+   "Λίμπερετς",
+   "Μλάντα Μπόλεσλαβ",
+   "Μπενεσόφ",
+   "Μπρνο",
+   "Μπρουντάλ",
+   "Ντέτσιν",
+   "Οστράβα",
+   "Ούστι ναντ Λαμπέμ",
+   "Πίλζεν",
+   "Παρντουμπίτσε",
+   "Πράγα",
+   "Προστέγιοφ",
+   "Ρόκυτσανυ",
+   "Τέπλιτσε",
+   "Τσίνετς",
+   "Χόμουτοφ",
+   "Χόριτσε"
+  ],
+  "en": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Děčín",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prague",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Trnovany",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "eo": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Pilzeno",
+   "Prago",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "es": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Pilsen",
+   "Praga",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "et": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Město Holešov",
+   "Město Rokycany",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Statutární město Prostějov",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "eu": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Pilsen",
+   "Praga",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "fa": [
+   "آتشفشان برونتال",
+   "استراوا",
+   "اوستی ناد لابم",
+   "اولوموتس",
+   "اونهوشس",
+   "برنو",
+   "برژتسلاو",
+   "بنشوو",
+   "ترژینتس",
+   "تپلیتسه",
+   "خموتو",
+   "دوبریش",
+   "دوماژلیتسه",
+   "دییچین",
+   "روکیتسانی",
+   "لوونی",
+   "لیبرتس",
+   "ملادا بلسلاو",
+   "نووه میستو نا موراوی",
+   "هوریتسه",
+   "هولشوو",
+   "پاردوبیتسه",
+   "پراگ",
+   "پرستیه‌یو",
+   "پلزن",
+   "کارلووی واری",
+   "کلادنو"
+  ],
+  "fi": [
+   "Benešov",
+   "Brno",
+   "Břeclav",
+   "Chomutov",
+   "Domažlice",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Prostějov",
+   "Teplice",
+   "Třinec"
+  ],
+  "fo": [
+   "Brno",
+   "Ostrava",
+   "Prag"
+  ],
+  "fr": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Carlsbad",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Pilsen",
+   "Prague",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Trnovany",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "ga": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prostějov",
+   "Prág",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "gl": [
+   "Brno",
+   "Hořice",
+   "Karlovy Vary",
+   "Liberec",
+   "Olomouc",
+   "Ostrava",
+   "Plzeň",
+   "Praga"
+  ],
+  "gn": [
+   "Praga"
+  ],
+  "gu": [
+   "ઉસ્ટી નદ લાબેમ",
+   "ઑલોમોક",
+   "ઑસ્ટ્રાવા",
+   "કાર્લોવી વેરી",
+   "પરડુબિસ",
+   "પ્રાગ",
+   "પ્લિસેન",
+   "બ્રનો",
+   "લિબેરેક"
+  ],
+  "ha": [
+   "Prag"
+  ],
+  "he": [
+   "אולומואוץ",
+   "אוסטי נד לבם",
+   "אוסטרבה",
+   "בנשוב",
+   "ברונטל",
+   "ברנו",
+   "דומז'ליצה",
+   "דייצ'ין",
+   "הוז'יצה",
+   "הולשוב",
+   "חומוטוב",
+   "טפליצה",
+   "טרינץ",
+   "לונדנבורג",
+   "לוני",
+   "ליברץ",
+   "מלאדה בולסלאב",
+   "פלזן",
+   "פראג",
+   "פרדוביצה",
+   "פרוסטיוב",
+   "קלאדנו",
+   "קרלובי וארי",
+   "רוקיצאני"
+  ],
+  "hi": [
+   "उन्होश्ट",
+   "ऊस्ती नाद लाबेम",
+   "ओलोमोउत्स",
+   "ओस्त्रावा",
+   "कार्लोवी वारी",
+   "क्रालोवो पोले",
+   "क्लादनो",
+   "ख़ोमुतोव",
+   "डोब्रिश",
+   "डोमाझ़्लिस",
+   "तर्नोवानी",
+   "तेपलित्से",
+   "त्रिनेत्स",
+   "देचीन",
+   "नोवे म्येस्तो ना मोराव्ये",
+   "पार्दुबित्से",
+   "प्राग",
+   "प्रोस्त्येयोव",
+   "प्ल्ज़ेन्य",
+   "बेनेशोव",
+   "ब्रुंताल",
+   "ब्रेक्लाव",
+   "ब्रेवनोव",
+   "ब्र्नो",
+   "म्लादा बोलेस्लाव",
+   "रोकिट्सानी",
+   "लिबेरेत्स",
+   "लौनी",
+   "होर्झिस",
+   "होलेशोव"
+  ],
+  "hr": [
+   "Brno",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Mladá Boleslav",
+   "Město Holešov",
+   "Město Rokycany",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Statutární město Prostějov",
+   "Teplice",
+   "Trnovany",
+   "Ústí na Labi"
+  ],
+  "ht": [
+   "Prag"
+  ],
+  "hu": [
+   "Benešov",
+   "Brno",
+   "Brno-Královo Pole",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prostějov",
+   "Prága",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "hy": [
+   "Բենեշով",
+   "Բռնո",
+   "Բրունտալ",
+   "Դոբրժիշ",
+   "Դոմաժլիցե",
+   "Լիբերեց",
+   "Խոմուտով",
+   "Կարլովի Վարի",
+   "Կլադնո",
+   "Հորժիցե",
+   "Մլադա Բոլեսլավ",
+   "Ուստի նադ Լաբեմ",
+   "Պարդուբիցե",
+   "Պլզեն",
+   "Պրահա",
+   "Պրոստեյով",
+   "Տեպլիցե",
+   "Օլոմոուց",
+   "Օստրավա"
+  ],
+  "id": [
+   "Benešov",
+   "Brno",
+   "Břeclav",
+   "Chomutov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Mladá Boleslav",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Prostějov",
+   "Teplice"
+  ],
+  "is": [
+   "Brno",
+   "Liberec",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prag"
+  ],
+  "it": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "ja": [
+   "ウースチー・ナド・ラベム",
+   "オストラヴァ",
+   "オロモウツ",
+   "カルロヴィ・ヴァリ",
+   "クラドノ",
+   "ジェチーン",
+   "チネツ",
+   "テプリツェ",
+   "ドブジーシュ",
+   "ドマジュリツェ",
+   "ノヴェー・ムニェスト・ナ・モラヴィエ",
+   "パルドゥビツェ",
+   "ブジェツラフ",
+   "ブルノ",
+   "ブルンタール",
+   "プラハ",
+   "プルゼニ",
+   "プロスチェヨフ",
+   "ベネショフ",
+   "ホジツェ",
+   "ホムトフ",
+   "ホレショフ",
+   "ムラダー・ボレスラフ",
+   "リベレツ",
+   "ロキツァニ",
+   "ローニ"
+  ],
+  "ka": [
+   "ბრნო",
+   "ბრჟეცლავი",
+   "ბრუნტალი",
+   "დეჩინი",
+   "დობრიჟიში",
+   "დომაჟლიცე",
+   "კარლოვი-ვარი",
+   "კლადნო",
+   "ლიბერეცი",
+   "მლადა-ბოლესლავი",
+   "ნოვე-მნესტო-ნა-მორავე",
+   "ოლომოუცი",
+   "ოსტრავა",
+   "პარდუბიცე",
+   "პლზენი",
+   "პრაღა",
+   "პროსტეიოვი",
+   "ტეპლიცე",
+   "ტრჟინეცი",
+   "უსტი-ნად-ლაბემი",
+   "ხომუტოვი",
+   "ჰოლეშოვი"
+  ],
+  "kk": [
+   "Бенешов",
+   "Брно",
+   "Дечин",
+   "Домажлице",
+   "Карлови-Вари",
+   "Кладно",
+   "Либерец",
+   "Лоуни",
+   "Млада Болеслав",
+   "Оломоуц",
+   "Острава",
+   "Пардубице",
+   "Пльзень",
+   "Прага",
+   "Простеёв",
+   "Рокицани",
+   "Теплице",
+   "Тршинец",
+   "Усти-над-Лабем",
+   "Хомутов"
+  ],
+  "kl": [
+   "Brno",
+   "Praha"
+  ],
+  "km": [
+   "ទីក្រុងប្រាក"
+  ],
+  "kn": [
+   "ಒಲೊಮೊಕ್",
+   "ಒಸ್ತ್ರವ",
+   "ಕಾರ್ಲೋವಿ ವೇರಿ",
+   "ಪಾರ್ಡೂಬಿಸ್",
+   "ಪಿಲ್ಸೆನ್",
+   "ಪ್ರಾಗ್",
+   "ಬ್ರ್ನೋ",
+   "ಯುಸ್ಟಿ ನಾಡ್ ಲ್ಯಾಬೆಮ್",
+   "ಲಿಬರೆಕ್"
+  ],
+  "ko": [
+   "데친",
+   "도마줄리체",
+   "리베레츠",
+   "믈라다볼레슬라프",
+   "베네쇼프",
+   "브룬탈",
+   "브르노",
+   "브르제츨라프",
+   "오스트라바",
+   "올로모우츠",
+   "우스티나트라벰",
+   "카를로비바리",
+   "클라드노",
+   "테플리체",
+   "파르두비체",
+   "프라하",
+   "프로스테요프",
+   "플젠",
+   "호무토프"
+  ],
+  "ku": [
+   "Plzeň",
+   "Prag"
+  ],
+  "ky": [
+   "Брно",
+   "Острава",
+   "Пльзень",
+   "Прага"
+  ],
+  "lb": [
+   "Brno",
+   "Hořice",
+   "Karlovy Vary",
+   "Královo Pole",
+   "Olmütz",
+   "Ostrava",
+   "Plzeň",
+   "Prag",
+   "Teplice",
+   "Třinec"
+  ],
+  "lo": [
+   "ປຣາກ"
+  ],
+  "lt": [
+   "Benešovas",
+   "Brno",
+   "Bruntalas",
+   "Bržeclavas",
+   "Chomutovas",
+   "Dečynas",
+   "Domažlicės",
+   "Horžicės",
+   "Karlovi Varai",
+   "Kladnas",
+   "Liberecas",
+   "Lounai",
+   "Mlada Boleslavas",
+   "Moravijos Nove Mestas",
+   "Olomoucas",
+   "Ostrava",
+   "Pardubicės",
+   "Pilzenas",
+   "Praha",
+   "Prostejovas",
+   "Rokicanai",
+   "Teplicė",
+   "Tršinecas",
+   "Ūstis prie Labės"
+  ],
+  "lv": [
+   "Benešova",
+   "Brno",
+   "Bruntāla",
+   "Bržeclava",
+   "Dečīna",
+   "Holešova",
+   "Hořice",
+   "Karlovi Vari",
+   "Kladno",
+   "Libereca",
+   "Mlada Boleslava",
+   "Nove Mesto Morāvijā",
+   "Olomouca",
+   "Ostrava",
+   "Pardubice",
+   "Plzeņa",
+   "Prostejova",
+   "Prāga",
+   "Teplice",
+   "Tršineca",
+   "Unhoštja",
+   "Ūsti pie Labas"
+  ],
+  "mg": [
+   "Hořice",
+   "Prague"
+  ],
+  "mi": [
+   "Parāka"
+  ],
+  "mk": [
+   "Бжецлав",
+   "Брно",
+   "Дјечин",
+   "Карлови Вари",
+   "Кладно",
+   "Либерец",
+   "Оломоуц",
+   "Острава",
+   "Пардубице",
+   "Прага",
+   "Простјејов",
+   "П’лзењ",
+   "Рокицани",
+   "Теплице",
+   "Усти на Лаба"
+  ],
+  "ml": [
+   "ക്ലാഡ്‍നോ",
+   "പ്രാഗ്"
+  ],
+  "mn": [
+   "Брно",
+   "Дечин",
+   "Кладно",
+   "Млада-Болеслав",
+   "Оломоуц",
+   "Острава",
+   "Прага",
+   "Хомутов"
+  ],
+  "mr": [
+   "उस्ति नाद लाबेम",
+   "ऑलोमोक",
+   "ओस्त्राव्हा",
+   "कार्लोव्ही वेरी",
+   "परदुबीस",
+   "पेलजाईन",
+   "प्राग",
+   "ब्रनो",
+   "लिबरेक"
+  ],
+  "ms": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "mt": [
+   "Brno",
+   "Olomouc",
+   "Plzeň",
+   "Praga"
+  ],
+  "my": [
+   "ပရက်ဂ်မြို့",
+   "မာဒါဘော့ဆွာ့ဖ်မြို့"
+  ],
+  "nb": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Prostějov",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "ne": [
+   "ओस्ट्राभा",
+   "प्राग"
+  ],
+  "nl": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlsbad",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Pilsen",
+   "Praag",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Trnovany",
+   "Třinec",
+   "Unhošť"
+  ],
+  "pa": [
+   "ਪ੍ਰਾਗ"
+  ],
+  "pl": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Brzecław",
+   "Břevnov",
+   "Chomutov",
+   "Cieplice",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlowe Wary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Ostrawa",
+   "Ołomuniec",
+   "Pardubice",
+   "Pilzno",
+   "Praga",
+   "Prościejów",
+   "Rokycany",
+   "Trnovany",
+   "Trzyniec",
+   "Unhošť",
+   "Uście nad Łabą"
+  ],
+  "ps": [
+   "اوستراوا",
+   "اولوموڅ",
+   "برنو",
+   "ديچين",
+   "پراګ",
+   "پلزېن",
+   "کارلوی واری"
+  ],
+  "pt": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "qu": [
+   "Olomouc",
+   "Plzeň",
+   "Praha",
+   "Ustrawa"
+  ],
+  "ro": [
+   "Benešov",
+   "Brno",
+   "Břeclav",
+   "Chomutov",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Teplice",
+   "Třinec"
+  ],
+  "ru": [
+   "Бенешов",
+   "Бржевнов",
+   "Бржецлав",
+   "Брно",
+   "Брунталь",
+   "Горжице",
+   "Дечин",
+   "Добржиш",
+   "Домажлице",
+   "Карловы Вары",
+   "Кладно",
+   "Кралово Поле",
+   "Либерец",
+   "Лоуни",
+   "Млада-Болеслав",
+   "Нове-Место-на-Мораве",
+   "Оломоуц",
+   "Острава",
+   "Пардубице",
+   "Пльзень",
+   "Прага",
+   "Простеёв",
+   "Рокицани",
+   "Теплице",
+   "Тршинец",
+   "Унгошть",
+   "Усти-над-Лабем",
+   "Хомутов",
+   "‎Голешов"
+  ],
+  "rw": [
+   "Praha"
+  ],
+  "sd": [
+   "پراگ"
+  ],
+  "si": [
+   "උස්ටි නඩ් ලබෙම්",
+   "ඔලෝමෞක්'",
+   "ඔස්ට්රාවා",
+   "කැල්වරි වෙරි",
+   "පර්ඩුබිසේ",
+   "ප්ල්සෙන්",
+   "ප්‍රාග්",
+   "බ්ර්නෝ",
+   "ලිබෙරෙක්"
+  ],
+  "sk": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Děčín",
+   "Holešov",
+   "Hořice",
+   "Karlove Vary",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Trnovany",
+   "Třinec",
+   "Unhošť",
+   "Ústí nad Labem"
+  ],
+  "sl": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břevnov",
+   "Chomutov",
+   "Domažlice",
+   "Karlovi Vari",
+   "Kladno",
+   "Královo Pole",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Město Holešov",
+   "Město Hořice",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praga",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec"
+  ],
+  "sn": [
+   "Prague"
+  ],
+  "sq": [
+   "Brno",
+   "Ostrava",
+   "Plzeň",
+   "Praga"
+  ],
+  "sr": [
+   "Бенешов",
+   "Брецлав",
+   "Брно",
+   "Брунтал",
+   "Добриш",
+   "Домажлице",
+   "Дјечин",
+   "Карлове Вари",
+   "Кладно",
+   "Либерец",
+   "Лоуни",
+   "Млада Болеслав",
+   "Ново Место на Моравје",
+   "Оломоуц",
+   "Острава",
+   "Пардубице",
+   "Плзењ",
+   "Праг",
+   "Простјејов",
+   "Рокицани",
+   "Теплице",
+   "Тринец",
+   "Унхошт",
+   "Усти над Лабом",
+   "Холешов",
+   "Хомутов",
+   "Хоржице"
+  ],
+  "st": [
+   "Brno"
+  ],
+  "sv": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "sw": [
+   "Brno",
+   "Chomutov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Praha",
+   "Teplice"
+  ],
+  "ta": [
+   "ஒஸ்ட்ராவா",
+   "ஓலோமோவுக்",
+   "கார்லோவி வாரி",
+   "பர்துபீஸ்",
+   "பலஜன்",
+   "பிராகா",
+   "ப்ரணோ",
+   "லிபெரெக்",
+   "வுஸ்தி நாட் லாபெம்"
+  ],
+  "te": [
+   "ఉస్తి నద్ లాబెం",
+   "ఒస్త్రవ",
+   "ఓలామక్",
+   "కార్లోవీ వేరి",
+   "పర్దుబిస్",
+   "ప్రాహా",
+   "ప్లెజెన్",
+   "బ్రోనో",
+   "లిబెరెక్"
+  ],
+  "tg": [
+   "Бенешов",
+   "Брно",
+   "Дечин",
+   "Карлови Вари",
+   "Кладно",
+   "Либеретс",
+   "Млада-Болеслав",
+   "Оломоутс",
+   "Острава",
+   "Пардубитсе",
+   "Плзен",
+   "Прага",
+   "Теплитсе",
+   "Усти-над-Лабем",
+   "Хомутов"
+  ],
+  "th": [
+   "กลัดโน",
+   "การ์โลวีวารี",
+   "ปราก",
+   "ปาร์ดูบิตแซ",
+   "ลิแบแร็ตส์",
+   "อูสจีนัดลาแบ็ม",
+   "เบอร์โน",
+   "เปิลแซ็ญ",
+   "โปรสแจโยฟ",
+   "โอสตราวา",
+   "โอโลโมตส์"
+  ],
+  "tk": [
+   "Brno",
+   "Praga"
+  ],
+  "tl": [
+   "Brno",
+   "Praga"
+  ],
+  "to": [
+   "Palakei"
+  ],
+  "tr": [
+   "Benesov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Břevnov",
+   "Chomutov",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Plzeň",
+   "Prag",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec"
+  ],
+  "tt": [
+   "Бенешов",
+   "Бржетслав",
+   "Брно",
+   "Брунтал",
+   "Дечин",
+   "Добржиш",
+   "Домажлитсе",
+   "Карловы-Вары",
+   "Кладно",
+   "Либеретс",
+   "Лоуни",
+   "Млада-Болеслав",
+   "Нове-Место-на-Мораве",
+   "Оломоутс",
+   "Острава",
+   "Пардубице",
+   "Плзен",
+   "Прага",
+   "Простейов",
+   "Рокитсани",
+   "Теплитсе",
+   "Тршинетс",
+   "Унһость",
+   "Усти-над-Лабем",
+   "Хомутов",
+   "Һолешов",
+   "Һоржитсе"
+  ],
+  "ug": [
+   "پراگا"
+  ],
+  "uk": [
+   "Бенешов",
+   "Бржевнов",
+   "Бржецлав",
+   "Брно",
+   "Брунталь",
+   "Голешов",
+   "Дечин",
+   "Добржиш",
+   "Домажлиці",
+   "Карлові Вари",
+   "Кладно",
+   "Лоуни",
+   "Ліберець",
+   "Млада-Болеслав",
+   "Нове Место-на-Мораві",
+   "Оломоуць",
+   "Острава",
+   "Пардубиці",
+   "Пльзень",
+   "Прага",
+   "Простейов",
+   "Рокицани",
+   "Теплиці",
+   "Тржинець",
+   "Трновани",
+   "Усті-над-Лабем",
+   "Хомутов"
+  ],
+  "ur": [
+   "اوستراوا",
+   "اوستی ناد لاہم",
+   "اولوموتس",
+   "اونہوشٹ",
+   "برنو",
+   "برونتال",
+   "برٹسلاف",
+   "بینیشوف",
+   "تپلیتسے",
+   "خومتو",
+   "دوماژلیتسے",
+   "دیچین",
+   "روکیٹسانی",
+   "لونی، چیک جمہوریہ",
+   "لیبرتس",
+   "ملادا بولسلاو",
+   "نووے میستو نا موراویے",
+   "پاردوبیتسے",
+   "پراگ",
+   "پروستیو",
+   "پلزین",
+   "چینیتس",
+   "ڈوبژیش",
+   "کارلووی واری",
+   "کلاندو",
+   "ہورژیتسے",
+   "ہولیشوف، چیک جمہوریہ"
+  ],
+  "uz": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Domažlice",
+   "Karlovy Vary",
+   "Liberets",
+   "Olomouts",
+   "Ostrava",
+   "Plzeň",
+   "Praga",
+   "Teplice"
+  ],
+  "vi": [
+   "Benešov",
+   "Brno",
+   "Bruntál",
+   "Břeclav",
+   "Chomutov",
+   "Dobříš",
+   "Domažlice",
+   "Holešov",
+   "Hořice",
+   "Karlovy Vary",
+   "Kladno",
+   "Liberec",
+   "Louny",
+   "Mladá Boleslav",
+   "Nové Město na Moravě",
+   "Olomouc",
+   "Ostrava",
+   "Pardubice",
+   "Pilsen",
+   "Praha",
+   "Prostějov",
+   "Rokycany",
+   "Teplice",
+   "Třinec",
+   "Unhošť"
+  ],
+  "yo": [
+   "Prague"
+  ],
+  "zh": [
+   "佈列夫諾夫",
+   "俄斯特拉发",
+   "傑欽",
+   "克拉德諾",
+   "克拉德诺",
+   "利貝雷茨",
+   "利贝雷茨",
+   "卡罗维发利",
+   "卡羅維瓦利",
+   "多布日什",
+   "多馬日利采",
+   "多马日利采",
+   "奥洛穆茨",
+   "奧斯特拉瓦",
+   "奧洛穆茨",
+   "姆拉达-博莱斯拉夫",
+   "姆拉達-博萊斯拉夫",
+   "布伦塔尔",
+   "布倫塔爾",
+   "布列夫诺夫",
+   "布尔诺",
+   "布拉格",
+   "布热茨拉夫",
+   "布熱茨拉夫",
+   "布爾諾",
+   "帕尔杜比采",
+   "帕爾杜比采",
+   "拉貝河畔烏斯季",
+   "拉贝河畔乌斯季",
+   "摩拉瓦河畔新城",
+   "普罗斯捷约夫",
+   "普羅斯捷約夫",
+   "杰钦",
+   "比尔森",
+   "洛乌尼",
+   "洛伐克",
+   "洛烏尼",
+   "特日內茨",
+   "特日内茨",
+   "特普利采",
+   "皮爾森",
+   "罗基察尼",
+   "羅基察尼",
+   "翁霍什季",
+   "貝內紹夫",
+   "贝内绍夫",
+   "霍日采",
+   "霍穆托夫",
+   "霍莱绍夫",
+   "霍萊紹夫"
+  ],
+  "zu": [
+   "Hořice",
+   "IPraha"
+  ]
+ },
+ "institution": {
+  "ar": [
+   "البنك الوطني التشيكي",
+   "المحكمة العليا لجمهورية التشيك",
+   "برلمان التشيك"
+  ],
+  "az": [
+   "Çexiya Milli Bankı",
+   "Çexiya parlamenti"
+  ],
+  "be": [
+   "Вярхоўны суд Чэшскай Рэспублікі",
+   "Канстытуцыйны суд Чэшскай Рэспублікі",
+   "Нацыянальны банк Чэхіі",
+   "Парламент Чэхіі",
+   "Урад Чэхіі"
+  ],
+  "bg": [
+   "Парламент на Чехия"
+  ],
+  "bs": [
+   "Nacionalna banka Češke",
+   "Vlada Češke republike"
+  ],
+  "ca": [
+   "Banc Nacional Txec",
+   "Govern de la República Txeca",
+   "Parlament de la República Txeca",
+   "Tribunal Constitucional de la República Txeca",
+   "Tribunal Suprem de la República Txeca"
+  ],
+  "cs": [
+   "Nejvyšší soud České republiky",
+   "Nejvyšší správní soud České republiky",
+   "Parlament České republiky",
+   "vláda České republiky",
+   "Ústavní soud České republiky",
+   "Česká národní banka"
+  ],
+  "cy": [
+   "Llywodraeth",
+   "Senedd"
+  ],
+  "da": [
+   "Tjekkiets parlament"
+  ],
+  "de": [
+   "Regierungen der Tschechischen Republik",
+   "Tschechische Nationalbank",
+   "Tschechisches Parlament",
+   "Verfassungsgericht der Tschechischen Republik",
+   "oberster Gerichtshof der Tschechischen Republik",
+   "oberstes Verwaltungsgericht"
+  ],
+  "el": [
+   "Κοινοβούλιο της Τσεχικής Δημοκρατίας",
+   "Κυβέρνηση της Τσεχικής Δημοκρατίας"
+  ],
+  "en": [
+   "Constitutional Court of the Czech Republic",
+   "Czech National Bank",
+   "Government of the Czech Republic",
+   "Parliament of the Czech Republic",
+   "Supreme Administrative Court of the Czech Republic",
+   "Supreme Court of the Czech Republic"
+  ],
+  "eo": [
+   "Konstitucia Kortumo de Ĉeĥa Respubliko",
+   "Parlamento de Ĉeĥio",
+   "Plej Alta Tribunalo de Respubliko Ĉeĥio",
+   "Registaro de Ĉeĥio",
+   "Ĉeĥa Nacia Banko"
+  ],
+  "es": [
+   "Banco Nacional Checo",
+   "Gabinete de la República Checa",
+   "Parlamento de la República Checa"
+  ],
+  "et": [
+   "Tšehhi Vabariigi Ülemhalduskohus",
+   "Tšehhi parlament"
+  ],
+  "eu": [
+   "Txekiako Banku Nazional",
+   "Txekiako Errepublikako Gobernua",
+   "Txekiako Errepublikako Parlamentua"
+  ],
+  "fa": [
+   "بانک ملی چک",
+   "پارلمان جمهوری چک"
+  ],
+  "fi": [
+   "Tšekin kansallispankki",
+   "Tšekin parlamentti"
+  ],
+  "fr": [
+   "Cour administrative suprême de la République tchèque",
+   "Cour constitutionnelle de la République tchèque",
+   "Cour suprême de la République tchèque",
+   "Parlement de la République tchèque",
+   "banque nationale tchèque",
+   "gouvernement de la République tchèque"
+  ],
+  "ga": [
+   "Ard-Chúirt Phoblacht na Seice",
+   "Banc Náisiúnta Phoblacht na Seice",
+   "Cúirt Bhunreachtúil Phoblacht na Seice",
+   "Cúirt Uachtarach Riaracháin Phoblacht na Seice",
+   "Parlaimint Phoblacht na Seice",
+   "Rialtas Phoblacht na Seice"
+  ],
+  "gl": [
+   "Goberno da República Checa",
+   "Parlamento da República Checa",
+   "Tribunal Supremo da República Checa"
+  ],
+  "he": [
+   "בית המשפט המנהלי העליון של הרפובליקה הצ'כית",
+   "בית המשפט העליון של הרפובליקה הצ'כית",
+   "הבנק הלאומי הצ'כי",
+   "הפרלמנט הצ'כי",
+   "ממשלת צ'כיה"
+  ],
+  "hi": [
+   "चेक गणराज्य की संसद",
+   "चेक राष्ट्रीय बैंक"
+  ],
+  "hr": [
+   "Parlament Češke"
+  ],
+  "hu": [
+   "Csehország kormánya",
+   "Csehország parlamentje",
+   "Česká národní banka"
+  ],
+  "hy": [
+   "Չեխիայի ազգային բանկ"
+  ],
+  "id": [
+   "Bank Nasional Ceko",
+   "Parlemen Republik Ceko"
+  ],
+  "it": [
+   "Banca Nazionale della Repubblica Ceca",
+   "Governo della Repubblica Ceca",
+   "Parlamento della Repubblica Ceca"
+  ],
+  "ja": [
+   "チェコの議会",
+   "チェコ共和国政府",
+   "チェコ国立銀行",
+   "チェコ憲法裁判所"
+  ],
+  "ka": [
+   "ჩეხეთის მთავრობა"
+  ],
+  "ko": [
+   "체코 국립은행",
+   "체코 의회",
+   "체코 정부"
+  ],
+  "lb": [
+   "Nationalbank vun Tschechien"
+  ],
+  "lt": [
+   "Čekijos Respublikos Konstitucinis Teismas",
+   "Čekijos Respublikos parlamentas"
+  ],
+  "nb": [
+   "Forfatningsdomstolen i Tsjekkia",
+   "Tsjekkias høyesterett",
+   "Tsjekkias nasjonalbank",
+   "Tsjekkias parlament",
+   "Tsjekkias regjering"
+  ],
+  "nl": [
+   "Grondwettelijk Hof van de Tsjechische Republiek",
+   "Nationale Bank Tsjechië",
+   "Parlement van de Tsjechische Republiek"
+  ],
+  "pa": [
+   "ਚੈੱਕ ਗਣਰਾਜ ਦੀ ਸੰਸਦ"
+  ],
+  "pl": [
+   "Czeski Bank Narodowy",
+   "Najwyższy Sąd Administracyjny",
+   "Parlament Czech",
+   "Rządy Czech",
+   "Sąd Konstytucyjny",
+   "Sąd Najwyższy"
+  ],
+  "pt": [
+   "Banco Nacional Checo",
+   "Parlamento da Chéquia",
+   "Parlamento da Tchéquia"
+  ],
+  "ro": [
+   "Banca Națională a Cehiei",
+   "Guvernul Republicii Cehe"
+  ],
+  "ru": [
+   "Конституционный суд Чешской Республики",
+   "Национальный банк Чехии",
+   "Парламент Чехии",
+   "Правительство Чешской Республики"
+  ],
+  "sk": [
+   "Parlament Českej republiky",
+   "Vláda Českej republiky",
+   "Ústavný súd Českej republiky",
+   "Česká národná banka"
+  ],
+  "sl": [
+   "Parlament Češke",
+   "Vlada Češke republike",
+   "Češka narodna banka"
+  ],
+  "sq": [
+   "Qeveria e Çekisë"
+  ],
+  "sr": [
+   "Чешка народна банка"
+  ],
+  "sv": [
+   "Tjeckiens parlament",
+   "Tjeckiens regering",
+   "Česká národní banka"
+  ],
+  "tt": [
+   "Чех республикасы конституцион мәхкәмәсе",
+   "Чех республикасы парламенты",
+   "Чех республикасы хөкүмәте",
+   "Чех республикасы югары административ мәхкәмәсе",
+   "Чех республикасы югары мәхкәмәсе",
+   "Чехия милли банкы"
+  ],
+  "uk": [
+   "Верховний суд Чеської Республіки",
+   "Вищий адміністративний суд Чеської Республіки",
+   "Конституційний суд Чеської Республіки",
+   "Національний банк Чехії",
+   "Парламент Чехії",
+   "Уряд Чехії"
+  ],
+  "uz": [
+   "Chexiya Milliy banki"
+  ],
+  "vi": [
+   "Quốc hội Séc"
+  ],
+  "zh": [
+   "捷克共和国政府",
+   "捷克共和國政府",
+   "捷克國家銀行",
+   "捷克宪法法院",
+   "捷克憲法法院",
+   "捷克政府",
+   "捷克最高法院",
+   "捷克议会"
+  ]
+ },
+ "dirigeant": {
+  "af": [
+   "Andrej Babiš"
+  ],
+  "ar": [
+   "أندريه بابيش",
+   "بيتر بيفل"
+  ],
+  "az": [
+   "Andrey Babiş"
+  ],
+  "be": [
+   "Андрай Бабіш",
+   "Петр Павел"
+  ],
+  "bg": [
+   "Андрей Бабиш",
+   "Петър Павел"
+  ],
+  "bs": [
+   "Petr Pavel"
+  ],
+  "ca": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "ckb": [
+   "پتر پاڤێل"
+  ],
+  "cs": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "da": [
+   "Petr Pavel"
+  ],
+  "de": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "el": [
+   "Άντρεϊ Μπάμπις",
+   "Πετρ Πάβελ"
+  ],
+  "en": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "eo": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "es": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "et": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "eu": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "fa": [
+   "آندری بابیش",
+   "پتر پاول"
+  ],
+  "fi": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "fo": [
+   "Andrej Babiš"
+  ],
+  "fr": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "ga": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "gl": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "he": [
+   "אנדריי באביש",
+   "פטר פאבל"
+  ],
+  "hi": [
+   "पेत्र पावेल"
+  ],
+  "hr": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "hu": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "hy": [
+   "Անդրեյ Բաբիշ",
+   "Պետր Պավել"
+  ],
+  "id": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "is": [
+   "Petr Pavel"
+  ],
+  "it": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "ja": [
+   "アンドレイ・バビシュ",
+   "ペトル・パヴェル"
+  ],
+  "ka": [
+   "ანდრეი ბაბიში",
+   "პეტრ პაველი"
+  ],
+  "kk": [
+   "Петр Павел"
+  ],
+  "kl": [
+   "Andrej Babiš"
+  ],
+  "ko": [
+   "안드레이 바비시",
+   "페트르 파벨"
+  ],
+  "lb": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "lt": [
+   "Andrej Babiš"
+  ],
+  "lv": [
+   "Andrejs Babišs",
+   "Petrs Pavels"
+  ],
+  "mk": [
+   "Андреј Бабиш",
+   "Петр Павел"
+  ],
+  "mn": [
+   "Петр Павел"
+  ],
+  "mr": [
+   "आंद्रेज बाबिश"
+  ],
+  "ms": [
+   "Petr Pavel"
+  ],
+  "nb": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "nl": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "pl": [
+   "Petr Pavel"
+  ],
+  "pt": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "ro": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "ru": [
+   "Андрей Бабиш",
+   "Петр Павел"
+  ],
+  "sk": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "sl": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "sq": [
+   "Andrej Babis",
+   "Petr Pavel"
+  ],
+  "sr": [
+   "Андреј Бабиш",
+   "Петр Павел"
+  ],
+  "sv": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "sw": [
+   "Andrej Babiš"
+  ],
+  "th": [
+   "อันแดรย์ บาบิช",
+   "แปเตอร์ ปาแว็ล"
+  ],
+  "tl": [
+   "Petr Pavel"
+  ],
+  "tr": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "tt": [
+   "Петр Павел"
+  ],
+  "uk": [
+   "Андрей Бабіш",
+   "Петр Павел"
+  ],
+  "ur": [
+   "پیٹر پاول"
+  ],
+  "uz": [
+   "Petr Pavel"
+  ],
+  "vi": [
+   "Andrej Babiš",
+   "Petr Pavel"
+  ],
+  "yo": [
+   "Andrej Babiš"
+  ],
+  "zh": [
+   "安德烈·巴比什",
+   "彼得·帕維爾"
+  ]
+ }
+}

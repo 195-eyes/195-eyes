@@ -134,7 +134,10 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float, d
     try:
         c.request("GET" if donnees is None else "POST", chemin, donnees, {"user-agent": AGENT, "accept": "*/*", "connection": "close", **{k.lower(): v for k, v in entetes.items()}})
         r = c.getresponse()
-        tetes = {k.lower(): v for k, v in r.getheaders()}
+        tetes: dict[str, str] = {}
+        for k, v in r.getheaders():  # un en-tête répété garde toutes ses valeurs : un refus peut être dans la première
+            k = k.lower()
+            tetes[k] = f"{tetes[k]}, {v}" if k in tetes and k not in ("location", "content-type") else tetes.get(k, v)
         if r.status != 200:
             return r.status, tetes, b""  # le corps d'un renvoi ou d'une erreur n'est jamais lu
         contenu = bytearray()
@@ -170,7 +173,7 @@ def ouvrir(contenu: bytes, tetes: dict, maximum: int) -> bytes:
             continue
         if len(clair) > maximum:
             raise Refus("trop lourd")
-        if z.eof:
+        if z.eof and not z.unused_data:  # ce qui suit la fin annoncée n'est pas lu : peut-être un refus
             return clair
     raise Refus("compression illisible")
 

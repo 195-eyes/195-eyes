@@ -131,7 +131,7 @@ class _Page(html.parser.HTMLParser):
 
 def _reserve(tetes: dict) -> bool:
     """La réserve de fouille du W3C, ou « noai » : ce site ne veut pas être lu par une machine comme la nôtre."""
-    return tetes.get("tdm-reservation", "0").strip() != "0" or bool(re.search(r"\bnoai\b", tetes.get("x-robots-tag", ""), re.I))
+    return any(x.strip() != "0" for x in tetes.get("tdm-reservation", "0").split(",")) or bool(re.search(r"\bnoai\b", tetes.get("x-robots-tag", ""), re.I))
 
 
 def _decoder(contenu: bytes, encodage: str) -> str:
@@ -209,6 +209,17 @@ class _Casse(Exception):
     """Un XML mal écrit, mais pas forcément piégé."""
 
 
+def _morceaux(texte: str) -> list[str]:
+    """Le texte coupé autour de ses morceaux protégés : ils sont aux places impaires. Une seule lecture, même si le fichier est piégé."""
+    r, place = [], 0
+    while (debut := texte.find("<![CDATA[", place)) >= 0:
+        if (fin := texte.find("]]>", debut)) < 0:
+            raise reseau.Refus("flux illisible")
+        r += [texte[place:debut], texte[debut:fin + 3]]
+        place = fin + 3
+    return [*r, texte[place:]]
+
+
 def _arbre(contenu: bytes, tetes: dict) -> ET.Element:
     """Le flux en arbre. Beaucoup de journaux écrivent un XML un peu faux : une seule réparation, puis on renonce."""
     dit = re.search(rb"^\s*<\?xml[^>]{0,200}encoding=[\"']([\w-]+)", contenu[:300])
@@ -222,7 +233,7 @@ def _arbre(contenu: bytes, tetes: dict) -> ET.Element:
         return _analyser(texte)
     except _Casse:
         # « &nbsp; », « & » tout seul : corrigés, sauf dans les morceaux déjà protégés, où ils sont justes.
-        morceaux = re.split(r"(<!\[CDATA\[.*?\]\]>)", texte, flags=re.S)
+        morceaux = _morceaux(texte)
         morceaux[::2] = [re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)(\w+;)?", lambda m: html.escape(html.unescape(m[0])) if m[1] else "&amp;", x) for x in morceaux[::2]]
     try:
         return _analyser("".join(morceaux))

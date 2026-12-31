@@ -114,12 +114,18 @@ class Lire(unittest.TestCase):
         self.assertIn("GET /a%20b?c=%C3%A9 HTTP/1.1", s.demandes[0])
         self.assertIn("195EyesBot", s.demandes[0])
 
+    def test_un_en_tete_repete_garde_toutes_ses_valeurs(self):
+        double = reponse().replace(b"\r\n\r\n", b"\r\nX-Robots-Tag: noai\r\nX-Robots-Tag: all\r\nLocation: /a\r\nLocation: /b\r\n\r\n", 1)
+        with Serveur(double):
+            _, tetes = reseau.lire("https://exemple.test/a", essais=1)
+        self.assertEqual((tetes["x-robots-tag"], tetes["location"]), ("noai, all", "/a"))
+
     def test_une_page_serree_malgre_nous(self):
         nu = zlib.compressobj(wbits=-15)
         for forme, serre in (("", b"bonjour"), ("identity", b"bonjour"), ("gzip", gzip.compress(b"bonjour")), ("Deflate", zlib.compress(b"bonjour")), ("deflate", nu.compress(b"bonjour") + nu.flush())):
             with self.subTest(forme):
                 self.assertEqual(reseau.ouvrir(serre, {"content-encoding": forme}, 100), b"bonjour")
-        for forme, serre, raison in (("br", b"bonjour", "inconnue"), ("gzip", b"bonjour", "illisible"), ("gzip", gzip.compress(b"bonjour")[:-9], "illisible"), ("gzip", gzip.compress(b"0" * 10**6), "trop lourd")):
+        for forme, serre, raison in (("br", b"bonjour", "inconnue"), ("gzip", b"bonjour", "illisible"), ("gzip", gzip.compress(b"bonjour")[:-9], "illisible"), ("gzip", gzip.compress(b"bon") + gzip.compress(b"jour"), "illisible"), ("gzip", gzip.compress(b"0" * 10**6), "trop lourd")):
             with self.subTest(raison), self.assertRaises(reseau.Refus) as r:
                 reseau.ouvrir(serre, {"content-encoding": forme}, 100)
             self.assertIn(raison, str(r.exception))

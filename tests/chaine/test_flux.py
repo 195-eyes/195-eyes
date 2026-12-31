@@ -3,6 +3,7 @@ import datetime
 import json
 import pathlib
 import sys
+import time
 import unittest
 from unittest import mock
 
@@ -91,6 +92,13 @@ class Contenu(unittest.TestCase):
         for contenu in (bombe, b"<html><body>404</body></html>", b"", b"{}", b"<rss>" + b"<a>" * 100000):
             with self.subTest(contenu[:30]), self.assertRaises(reseau.Refus):
                 lus(contenu)
+
+    def test_un_flux_piege_ne_fait_pas_attendre(self):
+        depart = time.monotonic()
+        for contenu in (b"<rss>&nbsp;" + b"<![CDATA[" * 600000, b"<rss>" + b"& <![CDATA[a]]>" * 150000):
+            with self.assertRaises(reseau.Refus):
+                lus(contenu)
+        self.assertLess(time.monotonic() - depart, 8)
 
     def test_piege_cache(self):
         entite = "<!DOCTYPE x [<!ENTITY a 'aaaa'>]><rss><channel><title>&a;</title></channel></rss>"
@@ -258,7 +266,7 @@ class Permissions(unittest.TestCase):
                 raison, articles, lu = essai(**cas)
                 self.assertTrue(raison)
                 self.assertEqual((articles, lu), ([], False))  # refusé avant toute demande
-        for tetes in ({"tdm-reservation": "1"}, {"x-robots-tag": "noindex, noai"}):
+        for tetes in ({"tdm-reservation": "1"}, {"x-robots-tag": "noindex, noai"}, {"x-robots-tag": "noai, all"}, {"tdm-reservation": "1, 0"}):
             self.assertEqual(essai(tetes=tetes)[:2], ("réserve", []))
 
     def test_chaque_lecture_chez_un_journal_surveille_les_renvois(self):

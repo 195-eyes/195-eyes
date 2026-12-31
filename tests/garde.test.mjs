@@ -8,7 +8,7 @@ import { after, before, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const GARDE = fileURLToPath(new URL('../scripts/garde.mjs', import.meta.url));
-const LISTE = JSON.stringify(['camille exemple', 'projet-secret']);
+const LISTE = JSON.stringify(['camille exemple', 'projet-secret', 'zoé exemple']);
 const ROBOT = { nom: '195-eyes-robot[bot]', mail: '1+195-eyes-robot[bot]@users.noreply.github.com' };
 let racine;
 
@@ -45,6 +45,11 @@ const refus = {
   'un jeton GitHub': [{ 'a.txt': `ghs_${'a'.repeat(36)}` }, 'jeton GitHub'],
   'un secret écrit en dur': [{ 'a.js': `const token = "${'b'.repeat(40)}"` }, 'secret écrit en dur'],
   'un fichier .env': [{ '.env.local': 'X=1' }, 'fichier qui ne doit pas être publié'],
+  'un fichier .env en capitales': [{ '.ENV.Local': 'X=1' }, 'fichier qui ne doit pas être publié'],
+  'un mot accentué en ANSI': [{ 'a.txt': Buffer.from('vu par zo\xe9 exemple', 'latin1') }, 'mot interdit'],
+  'un mot interdit en UTF-16': [{ 'a.txt': Buffer.from('\ufeffvu par camille exemple', 'utf16le') }, 'mot interdit'],
+  'un mot interdit en UTF-16 inversé': [{ 'a.txt': Buffer.from('\ufeffvu par camille exemple', 'utf16le').swap16() }, 'mot interdit'],
+  'un mot interdit en UTF-16 décalé d’un octet': [{ 'a.bin': Buffer.concat([Buffer.from([7]), Buffer.from(' projet-secret ', 'utf16le')]) }, 'mot interdit'],
   'des consignes de travail': [{ 'CLAUDE.md': 'notes' }, 'fichier qui ne doit pas être publié'],
   'un chemin complet de Windows': [{ 'a.md': ['C:', 'Users', 'quelquun', 'x'].join('\\') }, 'chemin complet de Windows'],
   "l'adresse sans tiret": [{ 'a.md': `https://195${'eyes'}.com/fr/` }, 'adresse sans tiret'],
@@ -64,6 +69,27 @@ test('ne répète jamais le mot trouvé', () => {
   const r = lancer(['dossier', dossier({ 'a.txt': 'camille exemple' })]);
   assert.equal(r.code, 1);
   assert.doesNotMatch(r.sortie, /camille|exemple/i);
+});
+
+test('refuse un mot interdit dans un nom de fichier, sans l’écrire', () => {
+  const r = lancer(['dossier', dossier({ 'notes/projet-secret.txt': 'rien' })]);
+  assert.equal(r.code, 1);
+  assert.match(r.sortie, /mot interdit dans le nom/);
+  assert.doesNotMatch(r.sortie, /projet-secret/);
+});
+
+test('refuse un lien vers ailleurs', (t) => {
+  const d = dossier({ 'a.txt': 'rien' });
+  try { fs.symlinkSync(dossier({ 'b.txt': 'rien' }), path.join(d, 'lien'), 'junction'); } catch { return t.skip('liens impossibles ici'); }
+  const r = lancer(['dossier', d]);
+  assert.equal(r.code, 1);
+  assert.match(r.sortie, /ordinaire/);
+});
+
+test('une liste illisible échoue sans être citée', () => {
+  const r = lancer(['dossier', dossier({ 'a.txt': 'rien' })], { liste: 'camille exemple' });
+  assert.notEqual(r.code, 0);
+  assert.doesNotMatch(r.sortie, /camille/);
 });
 
 test('un mot interdit au milieu d’un autre mot ne bloque pas', () => {
@@ -90,23 +116,45 @@ const depot = ({ nom = ROBOT.nom, mail = ROBOT.mail, date = '2026-01-01T00:00:00
   g('config', 'user.name', nom);
   g('config', 'user.email', mail);
   g('add', 'a.txt');
-  g('commit', '-q', '-m', message);
-  return d;
+  g('commit', '-q', '--cleanup=verbatim', '-m', message);
+  return { d, g };
 };
 
 test('un commit du robot en UTC passe', () => {
-  assert.equal(lancer(['commits', 'HEAD'], { cwd: depot() }).code, 0);
+  assert.equal(lancer(['commits', 'HEAD'], { cwd: depot().d }).code, 0);
 });
 test('refuse un commit signé par quelqu’un d’autre', () => {
-  const r = lancer(['commits', 'HEAD'], { cwd: depot({ nom: 'Quelqu’un', mail: 'x@exemple.org' }) });
+  const r = lancer(['commits', 'HEAD'], { cwd: depot({ nom: 'Quelqu’un', mail: 'x@exemple.org' }).d });
   assert.equal(r.code, 1);
   assert.match(r.sortie, /n'est pas le robot/);
 });
 test('refuse une date qui n’est pas en UTC', () => {
-  const r = lancer(['commits', 'HEAD'], { cwd: depot({ date: '2026-01-01T00:00:00+0200' }) });
+  const r = lancer(['commits', 'HEAD'], { cwd: depot({ date: '2026-01-01T00:00:00+0200' }).d });
   assert.equal(r.code, 1);
   assert.match(r.sortie, /UTC/);
 });
 test('refuse un mot interdit dans un message de commit', () => {
-  assert.equal(lancer(['commits', 'HEAD'], { cwd: depot({ message: 'Pour projet-secret' }) }).code, 1);
+  assert.equal(lancer(['commits', 'HEAD'], { cwd: depot({ message: 'Pour projet-secret' }).d }).code, 1);
+});
+test('refuse un mot interdit caché derrière un séparateur', () => {
+  assert.equal(lancer(['commits', 'HEAD'], { cwd: depot({ message: 'Un essai\x1f\x1eprojet-secret' }).d }).code, 1);
+});
+test('refuse un mot interdit apporté par une fusion', () => {
+  const { d, g } = depot();
+  const base = g('branch', '--show-current').toString().trim();
+  g('switch', '-q', '-c', 'autre');
+  fs.writeFileSync(path.join(d, 'b.txt'), 'b');
+  g('add', 'b.txt');
+  g('commit', '-q', '-m', 'autre');
+  g('switch', '-q', base);
+  fs.writeFileSync(path.join(d, 'c.txt'), 'c');
+  g('add', 'c.txt');
+  g('commit', '-q', '-m', 'base');
+  g('merge', '-q', '--no-commit', '--no-ff', 'autre');
+  fs.writeFileSync(path.join(d, 'a.txt'), 'vu par camille exemple');
+  g('add', 'a.txt');
+  g('commit', '-q', '-m', 'fusion');
+  const r = lancer(['commits', '-1', 'HEAD'], { cwd: d });
+  assert.equal(r.code, 1);
+  assert.match(r.sortie, /a\.txt : mot interdit/);
 });

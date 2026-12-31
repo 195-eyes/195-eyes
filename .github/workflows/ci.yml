@@ -1,0 +1,84 @@
+name: Contrôles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  # Sur main, chaque envoi garde son propre contrôle : aucun n'est annulé ni remplacé.
+  group: controles-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  essais:
+    name: Essais
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26.15.1
+      - run: npm test
+
+  garde:
+    name: Secrets, mots interdits, identité
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      # Une PR venue d'une copie du dépôt ne reçoit aucun secret : elle échoue ici, et c'est voulu.
+      - name: Contrôler les commits
+        env:
+          MOTS_INTERDITS: ${{ secrets.MOTS_INTERDITS }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          TETE: ${{ github.event.pull_request.head.sha || github.sha }}
+        # Le garde-fou qui juge est celui de la version déjà approuvée, jamais celui de la PR.
+        run: |
+          git show "$BASE:scripts/garde.mjs" > "$RUNNER_TEMP/garde.mjs"
+          node "$RUNNER_TEMP/garde.mjs" commits "$BASE..$TETE"
+
+  workflows:
+    name: Sécurité des workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Installer zizmor, figé par empreinte
+        run: |
+          python3 -m venv "$RUNNER_TEMP/zizmor"
+          "$RUNNER_TEMP/zizmor/bin/pip" install --quiet --no-deps --only-binary :all: --require-hashes -r .github/zizmor.txt
+      - run: '"$RUNNER_TEMP/zizmor/bin/zizmor" --offline --persona pedantic .github'
+
+  codeql:
+    name: CodeQL
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      security-events: write # déposer le résultat dans l'onglet Sécurité
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: javascript-typescript
+          queries: security-extended
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7

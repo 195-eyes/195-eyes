@@ -12,7 +12,7 @@ import re
 LISTE = pathlib.Path(__file__).resolve().parents[2] / "referentiel/mots-chinois.txt.gz"
 SUITE = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
 LONG = 8
-PENDANT = re.compile("(?:会谈|會談|谈判|談判|会议|會議|记者会|記者會|发布会|發布會|听证会|聽證會|采访|採訪|演习|演習|选举|選舉|冲突|衝突|战争|戰爭|决赛|決賽|比赛|比賽|交易|竞争|競爭|改革|演说|演說)$")
+PENDANT = re.compile("(?:资产|資產|企业|企業|会谈|會談|谈判|談判|会议|會議|记者会|記者會|发布会|發布會|听证会|聽證會|采访|採訪|演习|演習|选举|選舉|冲突|衝突|战争|戰爭|决赛|決賽|比赛|比賽|交易|竞争|競爭|改革|演说|演說)$")
 VILLE, CHEF = "市省县縣州区區", "长長委府政"
 
 

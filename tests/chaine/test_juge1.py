@@ -562,6 +562,7 @@ class Homonymes(unittest.TestCase):
                 ("zh", "伊朗日前宣布新政策", "IR"), ("zh", "沙特内政部发布公告", "SA"), ("zh", "越南国家主席访华", "VN"), ("zh", "中国李姓总理访问德国", "CN"), ("zh", "日本海关查获毒品", "JP"),
                 ("zh", "北京人口连续下降", "CN"), ("zh", "以軍空襲南黎巴嫩", "LB"), ("zh", "印度香米出口创新高", "IN"), ("ja", "日本海軍の歴史", "JP"), ("ja", "タイ科学相が辞任", "TH"),
                 ("en", "South Lebanon residents return to ruined homes", "LB"), ("en", "Indian head coach resigns after defeat", "IN"), ("en", "Indian village cut off by floods", "IN"),
+                ("vi", "Động đất mạnh ở Trung Quốc", "CN"), ("vi", "Kinh tế của Trung Quốc chậm lại", "CN"), ("vi", "Đại hội Nhật Bản khai mạc", "JP"), ("zh", "中国南海舰队举行演习", "CN"),
                 ("it", "Panama City, proteste contro il governo", "PA"), ("fr", "Covid-19 en Suède : le rapport est publié", "SE")):
             with self.subTest(titre):
                 self.assertIn(pays, self.vus(langue, titre))

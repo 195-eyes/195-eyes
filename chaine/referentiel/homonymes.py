@@ -65,7 +65,7 @@ def _savoir() -> tuple:
     return personnes, eaux, vivant, {x for x in lieux if sites.get(x, 0) >= CONNUES}, pays_de("pays-de", codes), pays_de("nationalite", codes), juge
 
 
-def trop_vague(regle: str, f: str, colle: bool, indices: list) -> bool:
+def trop_vague(regle: str, langue: str, f: str, colle: bool, indices: list) -> bool:
     """Ce nom avalerait aussi de vrais titres sur le pays qu'il contient."""
     i = max(indices, key=lambda i: i.fin - i.debut)
     avant, apres = f[:i.debut], f[i.fin:]
@@ -75,7 +75,9 @@ def trop_vague(regle: str, f: str, colle: bool, indices: list) -> bool:
         # Sans espaces, un seul signe de plus est souvent le début du mot suivant : « 伊朗日 » avalait « 伊朗日前宣布 » (l'Iran a annoncé).
         reste = (avant + apres).replace(" ", "")
         court = 2 if re.search("[\u3040-\u30ff\u3400-\u9fff]", f) else 5
-        return len(reste) < court or 0 < len(apres) < court or set(reste) <= ORIENTS
+        return len(reste) < court or 0 < len(apres) < court or set(reste) <= ORIENTS | {"海"}  # « 中国南海 » : la Chine et sa mer du Sud
+    if langue == "vi" and len((avant + " " + apres).split()) < 2:
+        return True  # sans ses accents, le crabe (« cua ») se confond avec « de » (« của »)
     if regle == "personne" and DE.search(avant):
         return True  # une reine « of the Netherlands » fait l'actualité des Pays-Bas
     return regle == "lieu" and set((avant + " " + apres).split()) <= VAGUES
@@ -108,7 +110,7 @@ def une_langue(langue: str) -> tuple[str, set[str], list]:
             # La baie de Tokyo est au Japon ; le golfe d'Oman touche quatre pays.
             if not vus or regle == "eaux" and (vus & GARDES or siens and siens <= vus):
                 continue
-            if trop_vague(regle, f, colle, indices) or regle == "vivant" and vus & ou.get(x, set()):
+            if trop_vague(regle, langue, f, colle, indices) or regle == "vivant" and vus & ou.get(x, set()):
                 continue
             siens = set(siens or ()) | {t for s in siens or () for t in DEPEND.get(s, "").split()}
             if regle in ("personne", "lieu") and (vus & siens or any(frozenset((a, b)) in DISPUTES for a in vus for b in siens)):

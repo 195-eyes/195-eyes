@@ -160,6 +160,15 @@ class Prendre(unittest.TestCase):
             modeles.couper(self.d / "un", self.d / "copie")
             modeles.couper(self.d / "un", self.d / "rien", ["autre"])  # seulement ceux que l'on nomme
             self.assertEqual(list((self.d / "rien").iterdir()), [])
+            for k in range(len(self.copie) + 1):  # un par un, puis plus rien
+                with mock.patch.object(sys, "argv", ["modeles.py", "couper", str(self.d / "un"), str(self.d / f"m{k}"), f"m:{k}"]):
+                    modeles.principal()
+                self.assertEqual({f"/copie/{x.name}": x.read_bytes() for x in (self.d / f"m{k}").iterdir()}, {n: b for n, b in self.copie.items() if n.endswith(f".{k:02}")})
+            (self.d / "faux").mkdir()
+            (self.d / "faux/m.gguf").write_bytes(BON[::-1])
+            with self.assertRaisesRegex(SystemExit, "le bon fichier"):
+                modeles.couper(self.d / "faux", self.d / "rien")
+            self.assertEqual(list((self.d / "rien").iterdir()), [])
         morceaux = {f"/copie/{x.name}": x.read_bytes() for x in (self.d / "copie").iterdir()}
         self.assertEqual(morceaux, self.copie)
         self.f, self.d = sans_origine, self.d / "deux"

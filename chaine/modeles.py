@@ -112,12 +112,17 @@ def prendre(f: dict, dossier: pathlib.Path, liste: dict = LISTE) -> str:
 
 
 def couper(dossier: pathlib.Path, sortie: pathlib.Path, noms: list[str] = ()) -> None:
+    """Les morceaux de chaque modèle, ou un seul : « grand:2 » ne donne que le troisième, et rien s'il n'existe pas."""
     sortie.mkdir(parents=True, exist_ok=True)
-    for nom in noms or LISTE["modeles"]:
+    for nom, _, seul in (n.partition(":") for n in noms or LISTE["modeles"]):
         for f in LISTE["modeles"][nom]["fichiers"]:
-            source = next(p for p in dossier.rglob("*") if p.is_file() and p.stat().st_size == f["octets"] and empreinte(p) == f["sha256"])
+            source = next((p for p in dossier.rglob("*") if p.is_file() and p.stat().st_size == f["octets"] and empreinte(p) == f["sha256"]), None)
+            if not source:
+                raise SystemExit(f"{f['nom']} : le bon fichier n'est pas là")
+            combien = (f["octets"] + LISTE["morceau"] - 1) // LISTE["morceau"]
             with source.open("rb") as x:
-                for k in range((f["octets"] + LISTE["morceau"] - 1) // LISTE["morceau"]):
+                for k in range(combien) if not seul else {int(seul)} & set(range(combien)):
+                    x.seek(k * LISTE["morceau"])
                     with (sortie / f"{f['nom']}.{k:02}").open("wb") as y:
                         reste = LISTE["morceau"]
                         while reste and (b := x.read(min(1 << 24, reste))):

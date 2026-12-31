@@ -452,6 +452,566 @@
     "政府",
     "比利时"
    ]
+  },
+  {
+   "mot": "Брюссель",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "ЕС",
+    "Евросоюз",
+    "Еврокомиссия",
+    "НАТО",
+    "Совет ЕС",
+    "ЄС",
+    "Єврокомісія",
+    "Євросоюз",
+    "санкции",
+    "санкції"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Брюксел",
+   "langues": [
+    "bg",
+    "mk"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "ЕС",
+    "Европейската комисия",
+    "НАТО",
+    "ЕУ",
+    "санкции"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Βρυξέλλες",
+   "langues": [
+    "el"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "ΕΕ",
+    "Κομισιόν",
+    "ΝΑΤΟ",
+    "Ευρωπαϊκή Επιτροπή",
+    "κυρώσεις"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Bruksela",
+   "langues": [
+    "pl"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "UE",
+    "Unia",
+    "Unii Europejskiej",
+    "Komisja Europejska",
+    "KE",
+    "NATO",
+    "sankcje"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Brusel",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "Evropská komise",
+    "Európska komisia",
+    "NATO",
+    "sankce",
+    "sankcie"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Brüksel",
+   "langues": [
+    "tr",
+    "az"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "AB",
+    "Avrupa Komisyonu",
+    "NATO",
+    "yaptırım"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Brüsszel",
+   "langues": [
+    "hu"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "Európai Bizottság",
+    "NATO",
+    "uniós",
+    "szankciók"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Bryssel",
+   "langues": [
+    "sv",
+    "fi"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "kommissionen",
+    "komissio",
+    "Nato",
+    "sanktioner",
+    "pakotteet"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Bruxelles",
+   "langues": [
+    "da",
+    "no",
+    "ro",
+    "hr",
+    "bs",
+    "sl",
+    "sq"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "UE",
+    "EU-Kommissionen",
+    "Comisia Europeană",
+    "Evropska komisija",
+    "Europska komisija",
+    "NATO",
+    "Nato",
+    "sankcije"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Brisel",
+   "langues": [
+    "sr",
+    "bs"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "Evropska komisija",
+    "NATO",
+    "sankcije"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Брисел",
+   "langues": [
+    "sr",
+    "mk"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "ЕУ",
+    "Европска комисија",
+    "НАТО",
+    "санкције"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Bruxelas",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "UE",
+    "União Europeia",
+    "Comissão Europeia",
+    "NATO",
+    "OTAN",
+    "sanções"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Bruselas",
+   "langues": [
+    "es",
+    "ca",
+    "gl"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "UE",
+    "Unión Europea",
+    "Comisión Europea",
+    "OTAN",
+    "sanciones",
+    "aranceles"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "ブリュッセル",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "欧州委",
+    "欧州連合",
+    "NATO",
+    "制裁"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "브뤼셀",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EU",
+    "유럽연합",
+    "집행위",
+    "나토",
+    "제재"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "بروكسل",
+   "langues": [
+    "fa",
+    "ur"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "اتحادیه اروپا",
+    "ناتو",
+    "یورپی یونین",
+    "تحریم"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Briuselis",
+   "langues": [
+    "lt"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "ES",
+    "Europos Komisija",
+    "NATO",
+    "sankcijos"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Brisele",
+   "langues": [
+    "lv"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "ES",
+    "Eiropas Komisija",
+    "NATO",
+    "sankcijas"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
+  },
+  {
+   "mot": "Brüssel",
+   "langues": [
+    "et",
+    "de"
+   ],
+   "sens": "la ville sert de nom à l'Union européenne ou à l'OTAN",
+   "ecarte_si": [
+    "EL",
+    "EU",
+    "Euroopa Komisjon",
+    "EU-Kommission",
+    "NATO",
+    "Nato",
+    "Sanktionen"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgique",
+    "Бельгия",
+    "Βέλγιο",
+    "Belgia",
+    "Belgie",
+    "Belçika",
+    "Belgien",
+    "Bélgica",
+    "ベルギー",
+    "벨기에",
+    "Belgija"
+   ]
   }
  ],
  "voisins": [

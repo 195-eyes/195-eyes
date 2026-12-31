@@ -1,4 +1,5 @@
 """Les exemples du propriétaire, mot pour mot, et un essai par règle du premier juge. Tous les titres sont inventés."""
+import json
 import pathlib
 import sys
 import unittest
@@ -6,6 +7,7 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine" / "tri"))
 import juge1  # noqa: E402
 
+RACINE = pathlib.Path(__file__).resolve().parents[2]
 JUGE = juge1.Juge()
 
 
@@ -55,6 +57,21 @@ class Exemples(unittest.TestCase):
         for t, l, pays in NON:
             with self.subTest(t):
                 self.assertNotIn(pays, sans_doute(t, l))
+
+    def test_un_nom_compose_se_decline_mot_par_mot(self):
+        """Le même début ne suffit pas : « коридор » n'est pas « Корея », « korps » non plus."""
+        vrais = [("Правительство Южной Кореи меняет закон", "ru", "KR"), ("Уряд Південної Кореї змінює закон", "uk", "KR"), ("Rząd Korei Północnej milczy", "pl", "KP"), ("Vláda Saúdské Arábie mlčí", "cs", "SA"),
+                 ("Izbori u Bosni i Hercegovini", "hr", "BA"), ("Η κυβέρνηση της Νότιας Κορέας αλλάζει τον νόμο", "el", "KR"), ("Etelä-Koreassa äänestetään sunnuntaina", "fi", "KR"), ("Pietų Korėjos vyriausybė keičia įstatymą", "lt", "KR"),
+                 ("Qeveria e Malit të Zi ndryshon ligjin", "sq", "ME"), ("Guvernul Coreei de Sud schimbă legea", "ro", "KR"), ("Die Regierung der Vereinigten Arabischen Emirate schweigt", "de", "AE"), ("Влада Црне Горе мења закон", "sr", "ME")]
+        for t, l, pays in vrais:
+            with self.subTest(t):
+                self.assertIn(pays, oui(t, l))
+        faux = [("Rząd Mali zmienia prawo", "pl", "MT"), ("Rząd Malezji zmienia prawo", "pl", "MT"), ("Rząd Malawi zmienia prawo", "pl", "MT"), ("Уряд Мальдівів змінює закон", "uk", "MT"), ("Norsk kor vant konkurransen", "no", "KP"),
+                ("Norske korps spiller i helgen", "no", "KP"), ("Nooit korting op brood", "nl", "KP"), ("Южный коридор откроют весной", "ru", "KR"), ("Южный корпус школы закрыт", "ru", "KR"), ("Северный коридор откроют весной", "ru", "KP"),
+                ("Οι θέσεις εργασίας κατά χώρα", "el", "NL"), ("Červená hora láká turisty", "cs", "ME"), ("Der Cabrio-Vertrieb wächst", "de", "CV"), ("Hafen: Port Villach wächst", "de", "VU")]
+        for t, l, pays in faux:
+            with self.subTest(t):
+                self.assertNotIn(pays, oui(t, l))
 
     def test_le_resume_dit_lequel(self):
         titre = "Le Congo suspend ses exportations de cobalt"
@@ -121,6 +138,60 @@ class Noms(unittest.TestCase):
                 self.assertIn(p, sans_doute(t, l))
         # « Gouvernement d'Irlande » s'arrêterait au milieu d'un nom plus long.
         self.assertNotIn("IE", oui("Rząd Irlandii Północnej ogłosił budżet", "pl"))
+
+    def test_chaque_cas_mene_au_bon_pays_jamais_au_voisin(self):
+        """« Severním Irskem » est l'Irlande du Nord : décliné, le nom composé ne doit pas retomber sur l'Irlande."""
+        for t, l, p, voisin in (
+            ("Spor se Severním Irskem pokračuje", "cs", "GB", "IE"), ("У Северној Ирској расту цене", "sr", "GB", "IE"), ("Rząd Irlandii Północnej milczy", "pl", "GB", "IE"),
+            ("Qeveria e Irlandës së Veriut hesht", "sq", "GB", "IE"), ("У Француској Полинезији расту цене", "sr", "PF", "FR"), ("Na Američkim Djevičanskim Otocima rastu cijene", "hr", "VI", "US"),
+            ("V Jižním Súdánu rostou ceny", "cs", "SS", "SD"), ("Guvernul Sudanului de Sud tace", "ro", "SS", "SD"), ("У Екваторијалној Гвинеји расту цене", "sr", "GQ", "GN"),
+            ("У Црној Гори расту цене", "sr", "ME", "GE"), ("Lõuna-Sudaanis tõusevad hinnad", "et", "SS", "CZ"), ("V Spojených štátoch rastú ceny", "sk", "US", "SK"),
+            ("V Združenih državah Amerike rastejo cene", "sl", "US", "SI"), ("У Јужној Кореји расту цене", "sr", "KR", "KP"), ("У Северној Македонији расту цене", "sr", "MK", "GR"),
+            ("Guvernul Regatului Unit tace", "ro", "GB", "RO"), ("W Timorze Wschodnim rosną ceny", "pl", "TL", "ID"), ("Etelä-Afrikassa hinnat nousevat", "fi", "ZA", "FI"),
+            ("Yhdistyneessä kuningaskunnassa hinnat nousevat", "fi", "GB", "FI"), ("Dominikaani Vabariigis tõusevad hinnad", "et", "DO", "DM"),
+            ("Հարավային Կորեայի կառավարությունը լռում է", "hy", "KR", "KP"), ("ამერიკის შეერთებულ შტატებში ფასები იზრდება", "ka", "US", "GE"),
+        ):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+                self.assertNotIn(voisin, oui(t, l))
+        self.assertNotIn("IE", oui("Guvernul Irlandei de Nord tace", "ro"))
+
+    def test_un_nom_seul_se_decline_aussi(self):
+        for t, l, p in (
+            ("Бюджет Росії зростає", "uk", "RU"), ("Ціни в Польщі зростають", "uk", "PL"), ("Уряд Китаю мовчить", "uk", "CN"), ("Уряд Єгипту мовчить", "uk", "EG"),
+            ("Власти Израиля молчат", "ru", "IL"), ("Экономика Кубы падает", "ru", "CU"), ("Президент Беларуси молчит", "ru", "BY"), ("Рим готовит новый налог", "ru", "IT"),
+            ("Vlada Kube šuti", "hr", "CU"), ("Ceny w Polsce rosną", "pl", "PL"), ("Suomessa hinnat nousevat", "fi", "FI"), ("Turkin hallitus vaikenee", "fi", "TR"),
+            ("Islannissa hinnat nousevat", "fi", "IS"), ("Vilniuje kyla kainos", "lt", "LT"), ("Өзбекстанда баға өсті", "kk", "UZ"), ("Türkiyədə qiymətlər artır", "az", "TR"),
+            ("Verð hækkar á Ítalíu", "is", "IT"), ("Qeveria e Zvicrës hesht", "sq", "CH"),
+        ):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+        self.assertNotIn("CU", oui("Кубок страны разыграют в мае", "ru"))
+
+    def test_les_noms_que_la_presse_emploie(self):
+        for t, l, p in (("Britain backs new rail plan", "en", {"GB"}), ("La Bosnie vote son budget", "fr", {"BA"}), ("Gli Usa alzano i dazi", "it", {"US"}), ("Der Kreml schweigt", "de", {"RU"}),
+                        ("AS naikkan tarif baja", "id", {"US"}), ("미 상원, 예산안 통과", "ko", {"US"}), ("美 대통령, 러 방문", "ko", {"US", "RU"}), ("米大統領が訪中へ", "ja", {"US", "CN"}), ("以军空袭加沙", "zh", {"IL", "PS"})):
+            with self.subTest(t):
+                self.assertLessEqual(p, oui(t, l))
+
+    def test_un_continent_n_est_pas_un_pays(self):
+        for t, l in (("América Latina crece un dos por ciento", "es"), ("Страны Латинской Америки растут", "ru"), ("Kraje Ameryki Łacińskiej rosną", "pl"), ("Çmimet në Amerikën Latine rriten", "sq"), ("AS Roma menang atas tamu", "id")):
+            with self.subTest(t):
+                self.assertNotIn("US", oui(t, l))
+
+    def test_un_signe_ne_se_prend_pas_dans_un_autre_mot(self):
+        for t, l, p in (("25日米国市場は反発", "ja", "JP"), ("米ロサンゼルスで山火事", "ja", "RU"), ("完美方案公布", "zh", "US"), ("以军事手段解决问题", "zh", "IL")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+
+    def test_un_saint_ou_un_etat_n_est_pas_un_pays(self):
+        for t, l, p in (("Φωτιά στην Αγία Μαρίνα το πρωί", "el", "SM"), ("Εκκλησία του Αγίου Λουκά ανοίγει ξανά", "el", "LC"), ("Stan zjednoczony wokół sprawy", "pl", "US"), ("Spojený stát hledá prezidenta", "cs", "US"),
+                        ("Свети Николай събра хиляди вярващи", "bg", "MK"), ("Blagdan Svetog Nikole slave pomorci", "hr", "MK"), ("Mode in Mailand wird teurer", "de", "IL"), ("Pháp luật về đất đai thay đổi", "vi", "FR")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        for t, l, p in (("Sveta Lucija donosi darove djeci", "hr", "LC"), ("Svatý Martin přijede na bílém koni", "cs", "SX"), ("Černé hory uhlí zmizí", "cs", "ME")):
+            with self.subTest(t):
+                self.assertNotIn(p, sans_doute(t, l))
 
     def test_toute_la_terminaison_peut_tomber(self):
         self.assertIn("SD", oui("Lietuva ir Sudano vyriausybė tarėsi", "lt"))
@@ -281,6 +352,199 @@ class Prudence(unittest.TestCase):
     def test_le_nom_du_pays_passe_avant_la_region_voisine(self):
         self.assertNotIn("BE", oui("Le Luxembourg vote son budget", "fr"))
         self.assertIn("LU", oui("Le Luxembourg vote son budget", "fr"))
+
+
+# Titres inventés par un relecteur neuf : la langue, le titre, les pays à trouver, et ceux dont le juge ne doit jamais être sûr (« * » : aucun).
+RELECTURE = [
+    ("zh", "中印尼领导人会晤", "ID", "IN"),
+    ("zh", "其中美国商品占一半", "US", "CN"),
+    ("zh", "家中印度香米", "IN", "CN"),
+    ("zh", "台中美食节开幕", "", "*"),
+    ("zh", "高中美术老师获奖", "", "*"),
+    ("zh", "人民币对美元汇率上调", "", "US"),
+    ("zh", "对美食的热爱不变", "", "*"),
+    ("zh", "这道菜绝对美味", "", "*"),
+    ("zh", "周末走访美食街", "", "*"),
+    ("zh", "义乌方面回应商户投诉", "", "*"),
+    ("zh", "国泰方面回应航班取消", "", "*"),
+    ("zh", "新打印方式节省纸张", "", "*"),
+    ("zh", "以军工企业为主的展览开幕", "", "*"),
+    ("zh", "学生可以军训", "", "*"),
+    ("zh", "周日方可入场", "", "*"),
+    ("zh", "王美军当选市长", "", "*"),
+    ("zh", "李英军出任局长", "", "*"),
+    ("zh", "专访韩小树", "", "*"),
+    ("zh", "中美外长通电话", "CN US", ""),
+    ("zh", "俄乌继续谈判", "RU UA", ""),
+    ("zh", "中俄签署能源协议", "CN RU", ""),
+    ("zh", "巴以冲突持续", "IL PS", ""),
+    ("zh", "黎以边境再起冲突", "IL LB", ""),
+    ("zh", "驻美伊拉克大使辞职", "IQ", ""),
+    ("zh", "在美以色列人集会", "IL", ""),
+    ("zh", "美军空袭港口", "US", ""),
+    ("zh", "中方回应关税", "CN", ""),
+    ("zh", "外交部：中方坚决反对", "CN", ""),
+    ("zh", "俄军称击落无人机", "RU", ""),
+    ("ja", "金価格、前日比1.2%高", "", "*"),
+    ("ja", "日比谷公園で花の市", "", "*"),
+    ("ja", "日比野さんが受賞", "", "*"),
+    ("ja", "久米株式会社が新製品", "", "*"),
+    ("ja", "単独軍事行動を示唆", "", "*"),
+    ("ja", "石英軍手を発売", "", "*"),
+    ("ja", "米ウクライナ首脳が会談", "US UA", ""),
+    ("ja", "米イスラエル首脳が会談", "US IL", ""),
+    ("ja", "日米首脳が会談", "JP US", ""),
+    ("ja", "米中貿易協議が再開", "US CN", ""),
+    ("ja", "日中外相が会談", "JP CN", ""),
+    ("ja", "28日、米軍が空爆", "US", ""),
+    ("ru", "Газа хватит на всю зиму", "", "*"),
+    ("ru", "ЗАПАСЫ ГАЗА ВЫРОСЛИ", "", "*"),
+    ("ru", "В Газе открыли больницу", "PS", ""),
+    ("uk", "Газу вистачить на всю зиму", "", "*"),
+    ("bg", "Газа поскъпва", "", "*"),
+    ("pl", "Gazy cieplarniane rosną", "", "*"),
+    ("pl", "Gazu wystarczy do wiosny", "", "*"),
+    ("lv", "Gāze kļūst dārgāka", "", "*"),
+    ("lt", "Gazos kaina kyla", "", "*"),
+    ("be", "Газу хопіць на зіму", "", "*"),
+    ("hr", "Gaza i zavoji u ljekarnama", "", "*"),
+    ("hr", "Napad na Gazu", "PS", ""),
+    ("it", "Usa l'auto aziendale per andare in vacanza, licenziato", "", "*"),
+    ("it", "Usa, il presidente firma la legge", "US", ""),
+    ("it", "Negli Usa la legge passa", "US", ""),
+    ("hu", "Választás Dél-Amerikában", "", "*"),
+    ("nl", "Droogte in Zuid-Amerika", "", "*"),
+    ("no", "Tørke i Sør-Amerika", "", "*"),
+    ("da", "Tørke i Sydamerika", "", "*"),
+    ("sq", "Zgjedhje në Amerikën Qendrore", "", "*"),
+    ("sq", "Vendet e Amerikës Qendrore", "", "*"),
+    ("bn", "দক্ষিণ আমেরিকায় খরা", "", "*"),
+    ("te", "దక్షిణ అమెరికాలో కరువు", "", "*"),
+    ("ml", "തെക്കേ അമേരിക്കയിൽ വരൾച്ച", "", "*"),
+    ("kn", "ದಕ್ಷಿಣ ಅಮೆರಿಕದಲ್ಲಿ ಬರ", "", "*"),
+    ("mr", "दक्षिण अमेरिकेत दुष्काळ", "", "*"),
+    ("gu", "દક્ષિણ અમેરિકામાં દુકાળ", "", "*"),
+    ("pa", "ਦੱਖਣੀ ਅਮਰੀਕਾ ਵਿੱਚ ਸੋਕਾ", "", "*"),
+    ("ta", "தென் அமெரிக்காவில் வறட்சி", "", "*"),
+    ("ur", "جنوبی امریکہ میں خشک سالی", "", "*"),
+    ("ne", "दक्षिण अमेरिकामा खडेरी", "", "*"),
+    ("th", "ภัยแล้งในอเมริกาใต้", "", "*"),
+    ("tl", "Tagtuyot sa Timog Amerika", "", "*"),
+    ("my", "တောင်အမေရိကတွင် မိုးခေါင်", "", "*"),
+    ("km", "គ្រោះរាំងស្ងួតនៅអាមេរិកខាងត្បូង", "", "*"),
+    ("lo", "ໄພແຫ້ງແລ້ງໃນອາເມລິກາໃຕ້", "", "*"),
+    ("tr", "Güney Amerika'da kuraklık", "", "*"),
+    ("az", "Cənubi Amerikada quraqlıq", "", "*"),
+    ("uz", "Janubiy Amerikada qurgʻoqchilik", "", "*"),
+    ("kk", "Оңтүстік Америкада құрғақшылық", "", "*"),
+    ("ky", "Түштүк Америкада кургакчылык", "", "*"),
+    ("hy", "Երաշտ Հարավային Ամերիկայում", "", "*"),
+    ("ka", "გვალვა სამხრეთ ამერიკაში", "", "*"),
+    ("fi", "Kuivuus Latinalaisessa Amerikassa", "", "*"),
+    ("si", "දකුණු ඇමරිකාවේ නියඟය", "", "*"),
+    ("am", "ድርቅ በደቡብ አሜሪካ", "", "*"),
+    ("ko", "전통의 美 전시회", "", "*"),
+    ("ko", "공원 북측 주차장 확장", "", "*"),
+    ("ko", "佛 탄신일 행사", "", "*"),
+    ("ko", "獨 무대 선보인다", "", "*"),
+    ("ko", "한미 정상회담 개최", "KR US", ""),
+    ("cs", "Vláda Severního Irska rezignovala", "GB", "IE"),
+    ("cs", "Vláda Jižního Súdánu rezignovala", "SS", "SD"),
+    ("cs", "Pomoc Jižnímu Súdánu dorazila", "SS", "SD"),
+    ("cs", "Činy místo slov", "", "*"),
+    ("cs", "Činu lituje", "", "*"),
+    ("sk", "Činy, nie slová", "", "*"),
+    ("ru", "Кубы и шары украсили парк", "", "*"),
+    ("uk", "Куби та кулі прикрасили парк", "", "*"),
+    ("ru", "Вены на ногах: что делать", "", "*"),
+    ("pl", "Kubę czeka operacja", "", "*"),
+    ("cs", "Kuby se vrátil", "", "*"),
+    ("hr", "Kino otvara vrata", "", "CN"),
+    ("pl", "Pali się las", "", "TD"),
+    ("pl", "Sądy zawieszają pracę", "", "YE"),
+    ("pl", "Logo miasta zmienione", "", "NE"),
+    ("hr", "Pale cijene goriva", "", "TD"),
+    ("ru", "Воры вынесли сейф", "", "AL"),
+    ("ru", "Лиру поддержал центробанк", "", "UG"),
+    ("uk", "Теми тижня", "", "GH"),
+    ("sl", "Teme tedna", "", "GH"),
+    ("lt", "Lukas pelnė taškus", "", "MT"),
+    ("ru", "Президент Кубы подал в отставку", "CU", ""),
+    ("cs", "Vláda Číny odpověděla", "CN", ""),
+    ("fi", "Puolessa vuodessa kaikki muuttui", "", "PL"),
+    ("fi", "Puolesta ja vastaan", "", "PL"),
+    ("fi", "Mallin mukaan sataa", "", "MT"),
+    ("uk", "Місця для паркування", "", "GT"),
+    ("uk", "Високі ціни", "", "BA"),
+    ("sq", "Përmes një aplikacioni", "", "RU"),
+    ("bs", "Riječi zahvale", "", "HR"),
+    ("sl", "Češče na sprehod", "", "CZ"),
+    ("tr", "Romanı yayımlandı", "", "IT"),
+    ("ky", "Окуучулар катарга турушту", "", "QA"),
+    ("vi", "Sân bay Tân Sơn Nhất đông khách", "", "JP"),
+    ("vi", "Nhất trí thông qua nghị quyết", "", "JP"),
+    ("vi", "Đội hạng Nhất thắng", "", "JP"),
+    ("ru", "Решение Брюсселя о пошлинах", "", "BE"),
+    ("el", "Σύνοδος Βρυξελλών για την ενέργεια", "", "BE"),
+    ("en", "New Britain earthquake kills three", "", "GB"),
+    ("de", "Konzert im Emirates-Stadion", "", "AE"),
+    ("fi", "Myrsky Yhdysvaltain Neitsytsaarilla", "VI", "US"),
+    ("en", "Storm hits the U.S. Virgin Islands", "VI", "US"),
+    ("bn", "গিনি-বিসাউয়ে নির্বাচন", "GW", "GN"),
+    ("lv", "Vētra Amerikas Samoa", "", "WS"),
+    ("ko", "미국령 사모아에 태풍", "", "WS"),
+    ("ja", "アメリカ領サモアで地震", "", "WS"),
+    ("hu", "Roma családok segítése", "", "IT"),
+    ("kk", "Балық судан шықты", "", "SD"),
+    ("tt", "Ул хатны кабул итте", "", "AF"),
+    ("hi", "पाक कला प्रतियोगिता", "", "PK"),
+    ("fa", "امارات متحده قانون تازه‌ای تصویب کرد", "AE", ""),
+]
+
+
+class Relecture(unittest.TestCase):
+    """Des mots de tous les jours qui ressemblent à un pays : « la veille » en japonais, le gaz en russe, « dont » en chinois."""
+
+    def test_chaque_titre(self):
+        for langue, titre, attendus, interdits in RELECTURE:
+            with self.subTest(titre):
+                avis = JUGE.juger(titre, "", langue)
+                self.assertLessEqual(set(attendus.split()), {a.pays for a in avis if a.oui})
+                surs = {a.pays for a in avis if a.sur}
+                self.assertEqual(surs if interdits == "*" else surs & set(interdits.split()), set())
+
+    def test_titres_inventes(self):
+        """Deux mille titres inventés par des relecteurs neufs, en soixante langues : langue, titre, pays attendus.
+        Tout pays attendu est au moins un « oui » ; aucun autre n'est sûr."""
+        for ligne in (pathlib.Path(__file__).parent / "titres-inventes.tsv").read_text(encoding="utf-8").splitlines():
+            langue, titre, attendus = ligne.split("\t")
+            avis, attendus = JUGE.juger(titre, "", langue), set(attendus.split())
+            with self.subTest(f"{langue} {titre}"):
+                self.assertLessEqual(attendus, {a.pays for a in avis if a.oui})
+                self.assertLessEqual({a.pays for a in avis if a.sur}, attendus)
+
+
+class Decoupage(unittest.TestCase):
+    """Le chinois n'écrit pas d'espaces : un nom à cheval sur deux mots n'y est pas."""
+
+    def test_a_cheval(self):
+        for texte, nom, attendu in (("其中国有企业", "中国", True), ("中国有企业", "中国", False), ("桃園市長出席", "桃園市", False), ("美国务卿抵达", "美国", False), ("中美元首会晤", "中美", False), ("全国人大常委会", "全国人大", False)):
+            i = texte.index(nom)
+            self.assertEqual(JUGE.decoupe.a_cheval(texte, i, i + len(nom)), attendu, texte)
+
+
+class MotsCourants(unittest.TestCase):
+    """En tête de titre, « Кубы и шары » (des cubes) ne dit pas Cuba ; « Берлинские », lui, dit bien Berlin."""
+
+    def test_liste(self):
+        mots = json.loads((RACINE / "referentiel/mots-minuscules.json").read_text(encoding="utf-8"))
+        for langue, mot in (("ru", "россии"), ("uk", "росії"), ("cs", "číny"), ("pl", "rosji"), ("hu", "berlini"), ("hr", "engleski"), ("uk", "москві")):
+            self.assertNotIn(mot, mots.get(langue, "").split(), "un nom de pays n'est pas un mot courant")
+        for langue, mot in (("ru", "вены"), ("cs", "činu"), ("ro", "limba")):
+            self.assertIn(mot, mots[langue].split())
+
+    def test_vietnamien_deux_facons_d_ecrire(self):
+        self.assertEqual(*({a.pays for a in JUGE.juger(t, "", "vi")} for t in ("Tỉnh Khánh Hoà họp", "Tỉnh Khánh Hòa họp")))
 
 
 if __name__ == "__main__":

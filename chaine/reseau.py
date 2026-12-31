@@ -11,6 +11,7 @@ import socket
 import threading
 import time
 import urllib.parse
+from collections.abc import Callable
 
 AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
 MAXIMUM = 60 * 1024 * 1024
@@ -18,7 +19,7 @@ RENVOIS = 5
 ADRESSES = 3
 PERMIS = "/%:=&?~#+!$,;'@()*[]"
 # IPv6 qui cachent une adresse IPv4 : leur vraie destination ne se lit pas.
-_DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32")]
+_DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32", "fec0::/10", "::ffff:0:0:0/96")]
 
 _verrou = threading.Lock()
 _prochain: dict[str, float] = {}
@@ -114,7 +115,7 @@ def _couper(c: _Connexion) -> None:
             socket.socket.shutdown(c.prise, socket.SHUT_RDWR)
 
 
-def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -> tuple[int, dict, bytes]:
+def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float, donnees: bytes | None = None) -> tuple[int, dict, bytes]:
     p = urllib.parse.urlsplit(url)
     chemin = urllib.parse.quote((p.path or "/") + (f"?{p.query}" if p.query else ""), safe=PERMIS)
     c = _Connexion(verifier(url), 443, timeout=max(1.0, min(delai, fin - time.monotonic())))
@@ -123,7 +124,7 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -
     minuterie.daemon = True
     minuterie.start()
     try:
-        c.request("GET", chemin, headers={"user-agent": AGENT, "accept": "*/*", "connection": "close", **entetes})
+        c.request("GET" if donnees is None else "POST", chemin, donnees, {"user-agent": AGENT, "accept": "*/*", "connection": "close", **{k.lower(): v for k, v in entetes.items()}})
         r = c.getresponse()
         tetes = {k.lower(): v for k, v in r.getheaders()}
         if r.status != 200:
@@ -145,8 +146,12 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -
         c.close()
 
 
-def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None) -> tuple[bytes, dict]:
-    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente."""
+def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None, donnees: bytes | None = None,
+         refuse: Callable[[str], str] | None = None) -> tuple[bytes, dict]:
+    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer.
+
+    « refuse » reçoit chaque adresse où le site nous renvoie, avant toute demande, et dit pourquoi nous n'irons pas (rien : on y va).
+    Une adresse permise peut renvoyer vers une adresse interdite."""
     raison, code = "", 0
     for essai in range(1, essais + 1):
         suite, fin = url, time.monotonic() + delai * 3  # tout compris : connexion, renvois, attente, lecture
@@ -155,13 +160,17 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
                 attendre(verifier(suite))
                 if time.monotonic() >= fin:
                     raise TimeoutError
-                code, tetes, contenu = _demander(suite, entetes or {}, maximum, delai, fin)
+                code, tetes, contenu = _demander(suite, entetes or {}, maximum, delai, fin, donnees)
                 if code == 200:
                     return contenu, tetes
-                if code in (301, 302, 303, 307, 308) and tetes.get("location"):
+                if donnees is None and code in (301, 302, 303, 307, 308) and tetes.get("location"):
                     # Les en-têtes arrivent lus en latin-1 : on retrouve les octets, puis on les code.
                     ou = urllib.parse.quote(tetes["location"].strip().encode("latin-1", "replace"), safe=PERMIS)
                     suite = urllib.parse.urldefrag(urllib.parse.urljoin(suite, ou))[0]
+                    if suite.startswith("http://"):
+                        suite = "https" + suite[4:]  # jamais en clair : on essaie la même adresse, chiffrée
+                    if refuse and (motif := refuse(suite)):
+                        raise Refus(f"renvoi fermé : {motif}")
                     continue
                 break
             else:

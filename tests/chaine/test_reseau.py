@@ -1,6 +1,7 @@
 """Lire Internet sans se laisser piéger : un petit serveur local joue les sites hostiles."""
 import itertools
 import pathlib
+import re
 import socket
 import sys
 import threading
@@ -45,10 +46,15 @@ class Serveur:
                         time.sleep(0.01 if b != b"." else 0)
                 except OSError:
                     continue
-                while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
-                    recu += m
-                self.demandes.append(recu.decode("latin-1"))
                 try:
+                    while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
+                        recu += m
+                    # Le corps d'une question peut arriver après ses en-têtes : fermer sans le lire couperait la réponse.
+                    tete, _, corps = recu.partition(b"\r\n\r\n")
+                    long = re.search(rb"content-length: (\d+)", tete, re.I)
+                    while long and len(corps) < int(long[1]) and (m := c.recv(4096)):
+                        corps += m
+                    self.demandes.append(recu.decode("latin-1"))
                     for morceau in [r] if isinstance(r, bytes) else r:
                         c.sendall(morceau)
                 except OSError:
@@ -120,10 +126,31 @@ class Lire(unittest.TestCase):
         self.assertEqual(self.attentes, ["exemple.test", "autre.test"])
 
     def test_renvoi_vers_une_adresse_interdite(self):
-        for lieu in ("http://exemple.test/", "file:///c:/x", "https://exemple.test:22/", "//u:p@exemple.test/"):
+        for lieu in ("http://exemple.test:80/", "http://u:p@exemple.test/", "file:///c:/x", "https://exemple.test:22/", "//u:p@exemple.test/"):
             with self.subTest(lieu):
                 s, _ = self.refuse(reponse(etat="302 Found", Location=lieu), reponse(b"secret"))
                 self.assertEqual(len(s.demandes), 1)
+
+    def test_un_renvoi_ferme_n_est_jamais_demande(self):
+        """« /rss » est permis, mais le site renvoie vers « /feed/ », qui ne l'est pas."""
+        with Serveur(reponse(etat="301 Moved", Location="/feed/"), reponse(b"ici")) as s, self.assertRaises(reseau.Refus) as e:
+            reseau.lire("https://exemple.test/rss", essais=2, refuse=lambda u: "robots.txt" if "/feed" in u else "")
+        self.assertEqual((len(s.demandes), str(e.exception)), (1, "renvoi fermé : robots.txt"))
+        with Serveur(reponse(etat="301 Moved", Location="/b"), reponse(b"ici")):
+            self.assertEqual(reseau.lire("https://exemple.test/rss", essais=1, refuse=lambda u: "")[0], b"ici")
+
+    def test_renvoi_en_clair_relu_en_chiffre(self):
+        with Serveur(reponse(etat="302 Found", Location="http://autre.test/b"), reponse(b"ici")), mock.patch("reseau.verifier", side_effect=reseau.verifier) as v:
+            self.assertEqual(reseau.lire("https://exemple.test/a", essais=1)[0], b"ici")
+        self.assertEqual({x.args[0] for x in v.call_args_list}, {"https://exemple.test/a", "https://autre.test/b"})
+
+    def test_question_envoyee(self):
+        with Serveur(reponse(b"ici")) as s:
+            self.assertEqual(reseau.lire("https://exemple.test/q", essais=1, donnees=b"a=1", entetes={"Accept": "text/csv"})[0], b"ici")
+        self.assertTrue(s.demandes[0].startswith("POST /q HTTP/1.1"))
+        self.assertEqual(s.demandes[0].lower().count("accept:"), 1)
+        s, e = self.refuse(reponse(etat="302 Found", Location="/b"), reponse(b"secret"), donnees=b"a=1")
+        self.assertEqual((len(s.demandes), e.code), (1, 302))  # une question ne part jamais ailleurs que là où elle était adressée
 
     def test_renvoi_vers_une_adresse_interne(self):
         noms = {"exemple.test": PUBLIQUE, "interne.test": [(0, 0, 0, "", ("10.0.0.1", 443))]}
@@ -173,12 +200,12 @@ class Lire(unittest.TestCase):
         """Le site fait durer la poignée de main : la minuterie la coupe aussi, même si elle a sonné avant."""
         for retard in (0.0, 0.4):
             with self.subTest(retard), Serveur(reponse(), bonjour=itertools.repeat(b"?")) as s:
-                vrai = reseau.http.client.HTTPConnection.connect
-                with mock.patch("http.client.HTTPConnection.connect", lambda c, r=retard: (time.sleep(r), vrai(c))), self.assertRaises(OSError):
+                vrai, appels = reseau._brancher, []
+                with mock.patch("reseau._brancher", lambda *a, r=retard: (time.sleep(r), appels.append(a), vrai(*a))[2]), self.assertRaises(OSError):
                     depart = time.monotonic()
                     reseau._demander("https://exemple.test/a", {}, 1000, 5, depart + 0.2)
                 self.assertLess(time.monotonic() - depart, 1.5)
-                self.assertEqual(s.demandes, [])
+                self.assertEqual((s.demandes, len(appels)), ([], 1))
 
     def test_l_heure_est_relue_apres_l_attente(self):
         with Serveur(reponse()) as s, mock.patch("reseau.attendre", lambda _s: time.sleep(0.2)), mock.patch("reseau._demander") as demander, self.assertRaises(reseau.Refus):
@@ -247,7 +274,7 @@ class Adresses(unittest.TestCase):
         prise.assert_not_called()
 
     def test_adresses(self):
-        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "2001:0:5ef5:79fd::1", "fe80::1%1", "224.0.0.1", "100.64.0.1"):
+        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "2001:0:5ef5:79fd::1", "fe80::1%1", "fec0::1", "::ffff:0:7f00:1", "224.0.0.1", "100.64.0.1"):
             with self.subTest(ip):
                 self.assertFalse(reseau._publique(ip))
         # Certaines versions de Python jugent publique une adresse IPv4 écrite en IPv6 : on lit celle de dedans.

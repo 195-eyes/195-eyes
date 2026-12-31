@@ -363,7 +363,7 @@ def liste_locale() -> dict[str, dict]:
 def domaine_flux(url: str) -> tuple[str, int] | None:
     """Le nom de domaine du média à partir de l'adresse de son flux ; rien si le flux vit chez un tiers."""
     d = domaine(url)
-    if not d or "feedburner.com" in parents(d[0]):
+    if not d or {"feedburner.com"} & set(parents(d[0])):
         return None
     h = re.sub(r"^(feeds?\d*|rss|newsrss|feedx)\.(?=[^.]+\.)", "", d[0]).replace("bbci.co.uk", "bbc.co.uk")
     return h, d[1]
@@ -493,6 +493,7 @@ MIROIRS = {
     "RIA Novosti": "rian.ru",
     "Izvestija": "izvestia.ru",
     "REN TV": "ren-tv.com",
+    "NTV/NTV Mir": "ntva.tv",
     "SouthFront": "southfront.org",
 }
 # Le régulateur donne des adresses sans dire de quel média : on ne rapproche que les noms qui se lisent dans l'adresse.
@@ -658,14 +659,6 @@ def exclus() -> dict:
         raise ValueError(f"{len(paperwall)} domaines PAPERWALL au lieu de 123")
     for d in paperwall:
         ajouter(d.replace("[.]", "."), "réseau de faux sites d'information", "PAPERWALL", "citizenlab-paperwall")
-    # Wikidata range sous une même fiche toutes les adresses d'un média : si l'une est interdite, les autres le sont aussi.
-    interdit = "interdit de diffusion dans l'Union européenne"
-    for q, x in sorted(wikidata().items()):
-        ds = {d[0] for s in x["sites"] if (d := domaine(s)) and d[1] == 0}
-        if touches := sorted(d for d in ds if any(p in sortie and sortie[p]["motif"] == interdit for p in parents(d))):
-            for d in sorted(ds):
-                if not any(p in sortie for p in parents(d)):
-                    ajouter(d, interdit, sortie[next(p for p in parents(touches[0]) if p in sortie)]["entite"], "ue-833", f"Autre adresse de la même fiche Wikidata ({q}) que {touches[0]} : rapprochement fait par 195 Eyes.")
     return {
         "lu_le": max(s["lu_le"] for s in sources.values()),
         "sources": sources,
@@ -756,7 +749,8 @@ ADRESSE_ETAT = re.compile(r"(^|\.)(gov|gouv|gob|go|mil|govt)\.[a-z]{2}(\.[a-z]{2
 # Propriétaire laissé vide : Wikidata y met une personne ou une affaire qui porte son nom.
 SANS_GROUPE = {"pupia.tv", "sbr.com.sg"}
 # Pays tranchés à la main, quand les sources se contredisent ou se trompent ensemble : celui où la rédaction est établie.
-PAYS_TRANCHES = {d: tuple(x) for d, x in json.loads((RACINE / "referentiel/medias-pays.json").read_text(encoding="utf-8")).items()} | {
+RELUS = json.loads((RACINE / "referentiel/medias-pays.json").read_text(encoding="utf-8"))  # relus un par un ; sans pays : la rédaction n'a pas de siège prouvé
+PAYS_TRANCHES = {
     "aljazeera.com.tr": ("QA", "chaîne du Qatar"), "almomento.net": ("DO", "journal de Saint-Domingue"), "diariolibre.com": ("DO", "journal de Saint-Domingue"),
     "teletica.com": ("CR", "télévision de San José"), "elfinancierocr.com": ("CR", "journal de San José"), "botasot.info": ("XK", "journal du Kosovo"),
     "runrun.es": ("VE", "site de Caracas"), "srna.rs": ("BA", "agence de la République serbe de Bosnie"), "timesca.com": ("KG", "rédaction de Bichkek"),
@@ -772,6 +766,8 @@ PAYS_TRANCHES = {d: tuple(x) for d, x in json.loads((RACINE / "referentiel/media
     "digitaljournal.com": ("CA", "rédaction de Toronto"), "theartnewspaper.com": ("GB", "rédaction de Londres"), "womenshealthmag.com": ("US", "édition américaine"),
     "thelocal.com": ("SE", "groupe de Stockholm"), "mirrorspectator.com": ("US", "journal arménien du Massachusetts"),
 }
+SANS_SIEGE = {d: raison for d, (pays, raison) in RELUS.items() if not pays}
+PAYS_TRANCHES = {d: x for d, x in PAYS_TRANCHES.items() if d not in RELUS} | {d: (pays, raison) for d, (pays, raison) in RELUS.items() if pays}
 
 
 def langues_des_pays() -> dict[str, set]:
@@ -842,6 +838,10 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             adresses.setdefault(a.removeprefix("www."), e)
     titres = titres_wikidata()
     ecartes = {x["domaine"] for x in interdits["sites"]}
+    # Une fiche Wikidata qui porte aussi une adresse interdite : c'est souvent le même média, parfois un vandalisme.
+    # On ne publie pas l'accusation : le site n'est pas reconnu, et il attend d'être relu, puis écrit dans MIROIRS.
+    bannis = {x["domaine"] for x in interdits["sites"] if x["motif"].startswith("interdit de diffusion")}
+    voisins = {d[0]: q for q, x in w.items() if any((e := domaine(s)) and bannis & set(parents(e[0])) for s in x["sites"]) for s in x["sites"] if (d := domaine(s)) and d[1] == 0}
     aujourdhui = datetime.date.today().isoformat()
 
     # Un élément de Wikidata par nom de domaine : l'adresse la plus courte, puis le plus connu.
@@ -1050,8 +1050,11 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             manque.append("magazine sans preuve d'information générale")
         if not pays_sur:
             manque.append("pays disputé")
-        elif not pays_prouve:
-            manque.append("pays non prouvé")
+        elif not pays_prouve or d in SANS_SIEGE:
+            manque.append(f"pays non prouvé, {SANS_SIEGE[d]}" if d in SANS_SIEGE else "pays non prouvé")
+        if d in voisins:
+            manque.append("même fiche Wikidata qu'un site interdit")
+            journal["à relire : même fiche qu'un site interdit"].append((d, voisins[d]))
         reconnu = not manque
         if not reconnu and not (q and "wikidata" in listes) and lu and (d in t21 or d in t15):
             for k in (cle_nom(lu["nom"]), cle_nom(d.split(".")[0])):

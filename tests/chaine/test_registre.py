@@ -67,6 +67,15 @@ class Vrai(unittest.TestCase):
             with self.subTest(d):
                 self.assertIsNone(self.r.trouver(d))
 
+    def test_les_pays_relus_a_la_main_l_emportent(self):
+        """Une rédaction en exil est rangée où elle travaille ; sans siège prouvé, le média n'est pas affiché."""
+        for d, (pays, raison) in json.loads((RACINE / "referentiel/medias-pays.json").read_text(encoding="utf-8")).items():
+            m = self.r.medias.get(d)
+            with self.subTest(d):
+                self.assertTrue(raison and (pays is None or pays in PAYS))
+                if m:
+                    self.assertTrue(m.pays == pays if pays else not m.reconnu)
+
     def test_un_pays_ne_repose_jamais_sur_gdelt_seul(self):
         faibles = {"GDELT", "GDELT, deux relevés", "pays couvert selon giti", "langue des articles"}
         for m in self.r.medias.values():

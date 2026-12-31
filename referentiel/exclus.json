@@ -1091,7 +1091,7 @@
   {"domaine": "nrtv.online", "motif": "réseau de faux sites d'information", "entite": "CopyCop (Storm-1516)", "sources": ["viginum-storm"]},
   {"domaine": "nsktv.ru", "motif": "interdit de diffusion dans l'Union européenne", "entite": null, "sources": ["ue-833", "acm"], "precision": "Cité par le régulateur ; l'entité de l'annexe XV n'est pas précisée."},
   {"domaine": "ntv.ru", "motif": "interdit de diffusion dans l'Union européenne", "entite": "NTV/NTV Mir", "sources": ["ue-833", "acm"]},
-  {"domaine": "ntva.tv", "motif": "interdit de diffusion dans l'Union européenne", "entite": "NTV/NTV Mir", "sources": ["ue-833"], "precision": "Autre adresse de la même fiche Wikidata (Q48940404) que ntvamerica.ntv.ru : rapprochement fait par 195 Eyes."},
+  {"domaine": "ntva.tv", "motif": "interdit de diffusion dans l'Union européenne", "entite": "NTV/NTV Mir", "sources": ["ue-833"], "precision": "Autre adresse du même média, absente de la liste du régulateur : rapprochement fait par 195 Eyes."},
   {"domaine": "nudis-verbis.de", "motif": "réseau de faux sites d'information", "entite": "CopyCop (Storm-1516)", "sources": ["viginum-storm"]},
   {"domaine": "nunsport.com", "motif": "réseau de faux sites d'information", "entite": "RRN (Doppelgänger)", "sources": ["viginum-rrn"]},
   {"domaine": "nwf.icu", "motif": "réseau de faux sites d'information", "entite": "RRN (Doppelgänger)", "sources": ["viginum-rrn"]},

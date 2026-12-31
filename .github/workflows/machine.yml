@@ -1,0 +1,72 @@
+name: Machine
+
+# Fabrique l'image où tourne la chaîne, pour les deux sortes de machines, et la range à côté du dépôt.
+# Elle ne change que si machine/Dockerfile ou machine/requirements.txt change. La chaîne s'en sert par son empreinte.
+on:
+  push:
+    branches: [main]
+    paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: machine
+  cancel-in-progress: false
+
+env:
+  IMAGE: ghcr.io/195-eyes/machine
+
+jobs:
+  fabriquer:
+    name: Fabriquer (${{ matrix.sorte }})
+    if: github.ref == 'refs/heads/main'
+    strategy:
+      matrix:
+        include:
+          - { sorte: amd64, sur: ubuntu-24.04 }
+          - { sorte: arm64, sur: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.sur }}
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write # ranger l'image
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fabriquer et ranger
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+          SORTE: ${{ matrix.sorte }}
+        run: |
+          printf %s "$JETON" | docker login ghcr.io -u robot --password-stdin
+          docker build --label org.opencontainers.image.source=https://github.com/195-eyes/195-eyes --build-arg "TARGETARCH=$SORTE" -t "$IMAGE:$GITHUB_SHA-$SORTE" machine
+          docker push "$IMAGE:$GITHUB_SHA-$SORTE"
+
+  reunir:
+    name: Réunir
+    needs: fabriquer
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      packages: write # ranger l'image
+      id-token: write # signer la preuve d'origine
+      attestations: write # ranger la preuve d'origine
+    steps:
+      - name: Une seule image pour les deux machines
+        id: image
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf %s "$JETON" | docker login ghcr.io -u robot --password-stdin
+          docker buildx imagetools create -t "$IMAGE:$GITHUB_SHA" "$IMAGE:$GITHUB_SHA-amd64" "$IMAGE:$GITHUB_SHA-arm64"
+          E=$(docker buildx imagetools inspect "$IMAGE:$GITHUB_SHA" --format '{{.Manifest.Digest}}')
+          echo "empreinte=$E" >> "$GITHUB_OUTPUT"
+          echo "Image prête : \`$IMAGE@$E\`" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-name: ${{ env.IMAGE }}
+          subject-digest: ${{ steps.image.outputs.empreinte }}
+          push-to-registry: true
+          create-storage-record: false

@@ -1,0 +1,65 @@
+{
+ "quoi": "Les modèles dont la chaîne se sert, figés par empreinte. « source » : l'adresse d'origine, à une version précise. Si elle ne répond plus, la chaîne prend notre copie : la version « copie » du dépôt, en morceaux de moins de deux gigaoctets (« nom.00 », « nom.01 »…).",
+ "copie": "https://github.com/195-eyes/195-eyes/releases/download/modeles-1/",
+ "morceau": 1900000000,
+ "modeles": {
+  "grand": {
+   "role": "troisième juge, traduction",
+   "licence": "Apache-2.0",
+   "de": "google/gemma-4-12B-it-qat-q4_0-gguf",
+   "fichiers": [
+    {
+     "nom": "gemma-4-12b.gguf",
+     "octets": 6975879296,
+     "sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+     "source": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/29d097773436b69ff9feafd636ab4cf873786537/gemma-4-12b-it-qat-q4_0.gguf"
+    }
+   ]
+  },
+  "petit": {
+   "role": "témoin de la traduction et du troisième juge",
+   "licence": "Apache-2.0",
+   "de": "google/gemma-4-E4B-it-qat-q4_0-gguf",
+   "fichiers": [
+    {
+     "nom": "gemma-4-e4b.gguf",
+     "octets": 5154941280,
+     "sha256": "676c35070db6dbe52f93e9c864ee0fba4eddea94b9c875d9cb10daff453fbaee",
+     "source": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf/resolve/4b4a2c1d584be7264f87aac328a1bc739ce81b6c/gemma-4-E4B_q4_0-it.gguf"
+    }
+   ]
+  },
+  "juge2": {
+   "role": "second juge, entraîné par nous",
+   "licence": "Apache-2.0",
+   "de": "BAAI/bge-reranker-v2-m3, version 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+   "fichiers": [
+    {
+     "nom": "config.json",
+     "octets": 212,
+     "sha256": "b3210d6087d7868eaf73da209f15d4a0aea35cb617d3b168580f5eff8f351001"
+    },
+    {
+     "nom": "model.bin",
+     "octets": 594740422,
+     "sha256": "6222d9b68caeff07081618fc9859545f9a6fe59ef3f8b20d5d766fc6d977c89c"
+    },
+    {
+     "nom": "tete.npz",
+     "octets": 4211702,
+     "sha256": "3faed4f03b7cbcfc08c134208ac7002e646a980516bc91a0d8d7aadaf5a1d349"
+    },
+    {
+     "nom": "tokenizer.json",
+     "octets": 17098338,
+     "sha256": "826dde65dfa2758657bbb0543df764e99dd9bb616f972dac0240af0a226b0746"
+    },
+    {
+     "nom": "vocabulary.json",
+     "octets": 6989715,
+     "sha256": "e9885072227e8744b6ff237135a9aa7485b3ffd69e21908876781b35b5c9e037"
+    }
+   ]
+  }
+ }
+}

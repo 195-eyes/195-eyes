@@ -1,7 +1,7 @@
 """Aller chercher un modèle, morceau par morceau, et prouver que c'est le bon.
 
     python chaine/modeles.py <dossier> grand petit juge2     # chaque modèle dans <dossier>/<nom>/
-    python chaine/modeles.py couper <dossier> <sortie>       # prépare notre copie : des morceaux de moins de deux gigaoctets
+    python chaine/modeles.py couper <dossier> <sortie> [noms]  # prépare notre copie : des morceaux de moins de deux gigaoctets
 
 D'abord l'adresse d'origine, à une version figée ; si elle ne répond pas, traîne ou rend autre chose, notre copie. Un fichier dont l'empreinte
 n'est pas la bonne est effacé : la chaîne s'arrête plutôt que de se servir d'un modèle inconnu.
@@ -111,13 +111,18 @@ def prendre(f: dict, dossier: pathlib.Path, liste: dict = LISTE) -> str:
     raise SystemExit(f"{f['nom']} : introuvable")
 
 
-def couper(dossier: pathlib.Path, sortie: pathlib.Path) -> None:
+def couper(dossier: pathlib.Path, sortie: pathlib.Path, noms: list[str] = ()) -> None:
+    """Les morceaux de chaque modèle, ou un seul : « grand:2 » ne donne que le troisième, et rien s'il n'existe pas."""
     sortie.mkdir(parents=True, exist_ok=True)
-    for m in LISTE["modeles"].values():
-        for f in m["fichiers"]:
-            source = next(p for p in dossier.rglob("*") if p.is_file() and p.stat().st_size == f["octets"] and empreinte(p) == f["sha256"])
+    for nom, _, seul in (n.partition(":") for n in noms or LISTE["modeles"]):
+        for f in LISTE["modeles"][nom]["fichiers"]:
+            source = next((p for p in dossier.rglob("*") if p.is_file() and p.stat().st_size == f["octets"] and empreinte(p) == f["sha256"]), None)
+            if not source:
+                raise SystemExit(f"{f['nom']} : le bon fichier n'est pas là")
+            combien = (f["octets"] + LISTE["morceau"] - 1) // LISTE["morceau"]
             with source.open("rb") as x:
-                for k in range((f["octets"] + LISTE["morceau"] - 1) // LISTE["morceau"]):
+                for k in range(combien) if not seul else {int(seul)} & set(range(combien)):
+                    x.seek(k * LISTE["morceau"])
                     with (sortie / f"{f['nom']}.{k:02}").open("wb") as y:
                         reste = LISTE["morceau"]
                         while reste and (b := x.read(min(1 << 24, reste))):
@@ -128,7 +133,7 @@ def couper(dossier: pathlib.Path, sortie: pathlib.Path) -> None:
 
 def principal() -> int:
     if sys.argv[1] == "couper":
-        couper(*map(pathlib.Path, sys.argv[2:4]))
+        couper(*map(pathlib.Path, sys.argv[2:4]), sys.argv[4:])
         return 0
     for nom in sys.argv[2:]:
         d = time.time()

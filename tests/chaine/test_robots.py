@@ -164,7 +164,8 @@ class Fautes(unittest.TestCase):
         self.assertTrue(robots.comprendre("User-agent: *\nContent-Usage: train-ai=n, search=y").usage)
 
     def test_sans_deux_points(self):
-        for agent in ("User-agent 195EyesBot", "User agent *", "Useragent *", "User-agent: * GPTBot", "User-agent: *bot", "User-agent: all"):
+        for agent in ("User-agent 195EyesBot", "User agent *", "Useragent *", "User-agent: * GPTBot", "User-agent: *bot", "User-agent: all",
+                      "User-agent *, GPTBot", "User-agent * GPTBot", "User agent GPTBot, *", "User-agent GPTBot 195EyesBot"):
             with self.subTest(agent):
                 self.assertFalse(robots.comprendre(f"{agent}\nDisallow: /").permet("/rss"))
         self.assertFalse(robots.comprendre("User-agent: *\nDisallow rss").permet("/rss"))
@@ -192,6 +193,15 @@ class Fautes(unittest.TestCase):
             robots.comprendre(f"User-agent: *\n{ligne}\nDisallow:").permet("/rss")
         self.assertLess(time.monotonic() - debut, 3)
         self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /" + "a" * 5000).permet("/rss"))
+
+    def test_toutes_les_facons_de_tout_refuser(self):
+        """Seize mille façons d'écrire « personne n'entre » : aucune ne donne une permission."""
+        noms = ("*", "'*'", "*, GPTBot", "GPTBot, *", "* GPTBot", "195EyesBot", "195eyesbot/1.0", "GPTBot,195EyesBot", "all")
+        refus = ("Disallow", "DISALLOW", "Disalow", "Dissallow", "Disallowed", "Dis-allow", "Dis allow", "Disalllow", "Diallow")
+        chemins = ("/", "/*", "*", "'/'", "/ # tout", "/, /a", "/ /a", "https://x.test/", "//", "//x.test/")
+        ouvertes = [t for a in ("User-agent", "Useragent", "User agent", "User-agents") for s in (": ", " : ", " ", "=", "::") for n in noms for d in refus for v in chemins
+                    if C(t := f"{a}{s}{n}\n{d}{s}{v}").permet("/rss")]
+        self.assertEqual(ouvertes, [])
 
 
 if __name__ == "__main__":

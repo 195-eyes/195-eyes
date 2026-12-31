@@ -4,6 +4,7 @@ Un « peut-être » vaut « non » : un fichier illisible ou un site muet ferme 
 """
 import dataclasses
 import difflib
+import functools
 import json
 import re
 import urllib.parse
@@ -75,6 +76,10 @@ def _est_nous(agent: str) -> bool:
     return "195eyes" in re.sub(r"[^a-z0-9]", "", agent.lower())
 
 
+def _noms(val: str) -> list[str]:
+    return re.split("[ ,;|]", val)
+
+
 def _pour_tous(noms: list[str]) -> bool:
     """« * », « *, GPTBot », « *bot », « all » : tout le monde, donc nous."""
     return any(n in ("all", "any") or "*" in n and _colle(n, "195eyesbot") for n in (re.sub(r"[^a-z0-9*]", "", n.lower()) for n in noms))
@@ -83,10 +88,12 @@ def _pour_tous(noms: list[str]) -> bool:
 NOUS = "\n"  # aucun site ne peut écrire ce nom-là
 LONGUE = 4096  # une règle plus longue n'est pas une règle : on ne la lit pas, et le fichier ferme tout
 # Des retours à la ligne perdus : « User-agent: * Disallow: / » tient deux lignes en une.
-_COUPE = re.compile(r"\\[nr]|<br ?/?>|(?<=[ */])(?=(?:user-?agent|disallow|allow|sitemap|crawl-delay|content-signal|content-usage) ?:)", re.I)
+_COUPE = re.compile(r"\\[nr]|<br ?/?>|(?<=[ */])(?=(?:user-?agent|disallow|(?<!dis )allow|sitemap|crawl-delay|content-signal|content-usage) ?:)", re.I)
+_SITE = re.compile(r"https?://[^/]*|//[^/]+\.[^/]+", re.I)
 _TETE = re.compile(r"[A-Za-z _-]*")
 
 
+@functools.lru_cache(4096)
 def _cle(mot: str) -> str:
     """« Dissallow », « Disalllow », « Disallowed », « User-agents » : une faute dans un refus reste un refus. Une faute dans une permission n'en est pas une."""
     m = re.sub(r"[^a-z]", "", mot.lower())
@@ -104,14 +111,14 @@ def _cle(mot: str) -> str:
 def _ligne(ligne: str) -> tuple[str, str]:
     """Le mot et sa valeur, dans une ligne aux espaces déjà réduits. « Disallow / », « Disallow = / », « User-agent 195EyesBot » se lisent : ce sont des refus, eux aussi."""
     tete = _TETE.match(ligne)[0]
-    if ligne[len(tete):len(tete) + 1] in (":", "=", ";") and (cle := _cle(tete)):
+    if ligne[len(tete):len(tete) + 1] in (":", "=", ";") and not (" " in tete.strip() and _cle(tete.split(" ")[0])) and (cle := _cle(tete)):
         return cle, ligne[len(tete):].lstrip(":=; ").strip(" ;,\"'“”«»")
     mots = ligne.split(" ")
-    for n in (1, 2):
+    for n in (1, 2) if mots[1:] and mots[1].isalpha() else (1,):
         val = " ".join(mots[n:]).strip(" ;,\"'“”«»")
         cle = _cle("".join(mots[:n])) if val else ""
         # Sans deux-points, une phrase (« Agents below are blocked ») n'ouvre pas un groupe.
-        if cle == "disallow" or cle == "agent" and (_est_nous(val) or " " not in val):
+        if cle == "disallow" or cle == "agent" and (" " not in val or _est_nous(val) or _pour_tous(_noms(val))):
             return cle, val
     return "", ""
 
@@ -124,10 +131,10 @@ def _chemins(cle: str, val: str) -> list[str]:
         return [val.rstrip("*") or "/"] if val[0] in "/*" else []
     r = []
     for v in (val, val.split(" ")[0], *re.split(r" ?[,;] ?(?=[/*])| (?=[/*]|https?:)", val)):
-        if u := re.match(r"https?://[^/]*", v, re.I):
+        if u := _SITE.match(v):
             v = v[u.end():]
-        if v[:1] not in ("/", "*"):
-            v = "/" + v
+        if v[:1] != "*":
+            v = "/" + v.lstrip("/")
         r.append(v if v.strip("*") else "/*")  # plus long que « Allow: / » : le refus l'emporte
     return list(dict.fromkeys(r))
 
@@ -151,7 +158,7 @@ def comprendre(texte: str) -> Regles:
             if not en_tete:
                 ouverts = {}
             en_tete = vu = True
-            agent = NOUS if _est_nous(val) else "*" if _pour_tous(re.split("[ ,;|]", val)) else val
+            agent = NOUS if _est_nous(val) else "*" if _pour_tous(_noms(val)) else val
             if agent in groupes and agent not in ouverts:
                 ouverts[agent] = []
                 groupes[agent].append(ouverts[agent])

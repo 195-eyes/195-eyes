@@ -56,6 +56,21 @@ class Exemples(unittest.TestCase):
             with self.subTest(t):
                 self.assertNotIn(pays, sans_doute(t, l))
 
+    def test_un_nom_compose_se_decline_mot_par_mot(self):
+        """Le même début ne suffit pas : « коридор » n'est pas « Корея », « korps » non plus."""
+        vrais = [("Правительство Южной Кореи меняет закон", "ru", "KR"), ("Уряд Південної Кореї змінює закон", "uk", "KR"), ("Rząd Korei Północnej milczy", "pl", "KP"), ("Vláda Saúdské Arábie mlčí", "cs", "SA"),
+                 ("Izbori u Bosni i Hercegovini", "hr", "BA"), ("Η κυβέρνηση της Νότιας Κορέας αλλάζει τον νόμο", "el", "KR"), ("Etelä-Koreassa äänestetään sunnuntaina", "fi", "KR"), ("Pietų Korėjos vyriausybė keičia įstatymą", "lt", "KR"),
+                 ("Qeveria e Malit të Zi ndryshon ligjin", "sq", "ME"), ("Guvernul Coreei de Sud schimbă legea", "ro", "KR"), ("Die Regierung der Vereinigten Arabischen Emirate schweigt", "de", "AE"), ("Влада Црне Горе мења закон", "sr", "ME")]
+        for t, l, pays in vrais:
+            with self.subTest(t):
+                self.assertIn(pays, oui(t, l))
+        faux = [("Rząd Mali zmienia prawo", "pl", "MT"), ("Rząd Malezji zmienia prawo", "pl", "MT"), ("Rząd Malawi zmienia prawo", "pl", "MT"), ("Уряд Мальдівів змінює закон", "uk", "MT"), ("Norsk kor vant konkurransen", "no", "KP"),
+                ("Norske korps spiller i helgen", "no", "KP"), ("Nooit korting op brood", "nl", "KP"), ("Южный коридор откроют весной", "ru", "KR"), ("Южный корпус школы закрыт", "ru", "KR"), ("Северный коридор откроют весной", "ru", "KP"),
+                ("Οι θέσεις εργασίας κατά χώρα", "el", "NL"), ("Červená hora láká turisty", "cs", "ME"), ("Der Cabrio-Vertrieb wächst", "de", "CV"), ("Hafen: Port Villach wächst", "de", "VU")]
+        for t, l, pays in faux:
+            with self.subTest(t):
+                self.assertNotIn(pays, oui(t, l))
+
     def test_le_resume_dit_lequel(self):
         titre = "Le Congo suspend ses exportations de cobalt"
         self.assertEqual(oui(titre, "fr", "Kinshasa veut faire monter les prix, dit le gouvernement de la RDC."), {"CD"})

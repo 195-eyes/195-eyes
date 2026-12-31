@@ -1,6 +1,7 @@
 """Le registre des médias : compter tout, n'afficher que les reconnus, ne jamais lire un site exclu."""
 import json
 import pathlib
+import re
 import sys
 import tempfile
 import unittest
@@ -56,6 +57,25 @@ class Vrai(unittest.TestCase):
             if m.reconnu:
                 self.assertGreaterEqual(len(m.listes), 2, m.domaine)
                 self.assertTrue(m.nom, m.domaine)
+
+    def test_aucun_media_interdit_sous_un_autre_nom(self):
+        """RT, Sputnik et les autres ont plusieurs adresses : leur nom et leur groupe comptent autant que leur domaine."""
+        interdits = re.compile(r"^(rt|rt (news|english|arabic|france|deutsch|de)|sputnik.*|radio sputnik|ria novosti|tsargrad.*|southfront|strategic culture.*|news.?front|izvestia|izvestija|rossiya 1|rossiya 24|ren tv|zvezda)$", re.I)
+        vus = [(m.domaine, m.nom) for m in self.r.medias.values() if interdits.match(m.nom.strip()) or re.search(r"rossiya segodnya", m.groupe or "", re.I)]
+        self.assertEqual(vus, [])
+        for d in ("rt-english.com", "radiosputnik.ru", "RT.com", "rt.com."):
+            with self.subTest(d):
+                self.assertIsNone(self.r.trouver(d))
+
+    def test_un_pays_ne_repose_jamais_sur_gdelt_seul(self):
+        faibles = {"GDELT", "GDELT, deux relevés", "pays couvert selon giti", "langue des articles"}
+        for m in self.r.medias.values():
+            if m.reconnu:
+                pays = m.pourquoi.split("pays : ")[1].split(" ; ")[0].replace("GDELT, deux relevés", "GDELT").split(", ")
+                self.assertFalse(set(pays) <= faibles, m.domaine)
+
+    def test_aucun_service_de_l_etat_parmi_les_inscrits(self):
+        self.assertEqual([m.domaine for m in self.r.medias.values() if not m.reconnu and re.search(r"(^|\.)(gov|gouv|gob|govt)\.[a-z]{2}$", m.domaine)], [])
 
     def test_aucun_exclu_n_est_reconnu(self):
         self.assertEqual({d for d, m in self.r.medias.items() if m.reconnu and self.r.trouver(d) is None}, set())

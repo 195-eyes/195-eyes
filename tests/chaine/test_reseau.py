@@ -1,6 +1,7 @@
 """Lire Internet sans se laisser piéger : un petit serveur local joue les sites hostiles."""
 import itertools
 import pathlib
+import re
 import socket
 import sys
 import threading
@@ -48,6 +49,11 @@ class Serveur:
                 try:
                     while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
                         recu += m
+                    # Le corps d'une question peut arriver après ses en-têtes : fermer sans le lire couperait la réponse.
+                    tete, _, corps = recu.partition(b"\r\n\r\n")
+                    long = re.search(rb"content-length: (\d+)", tete, re.I)
+                    while long and len(corps) < int(long[1]) and (m := c.recv(4096)):
+                        corps += m
                     self.demandes.append(recu.decode("latin-1"))
                     for morceau in [r] if isinstance(r, bytes) else r:
                         c.sendall(morceau)
@@ -186,12 +192,12 @@ class Lire(unittest.TestCase):
         """Le site fait durer la poignée de main : la minuterie la coupe aussi, même si elle a sonné avant."""
         for retard in (0.0, 0.4):
             with self.subTest(retard), Serveur(reponse(), bonjour=itertools.repeat(b"?")) as s:
-                vrai = reseau.http.client.HTTPConnection.connect
-                with mock.patch("http.client.HTTPConnection.connect", lambda c, r=retard: (time.sleep(r), vrai(c))), self.assertRaises(OSError):
+                vrai, appels = reseau._brancher, []
+                with mock.patch("reseau._brancher", lambda *a, r=retard: (time.sleep(r), appels.append(a), vrai(*a))[2]), self.assertRaises(OSError):
                     depart = time.monotonic()
                     reseau._demander("https://exemple.test/a", {}, 1000, 5, depart + 0.2)
                 self.assertLess(time.monotonic() - depart, 1.5)
-                self.assertEqual(s.demandes, [])
+                self.assertEqual((s.demandes, len(appels)), ([], 1))
 
     def test_l_heure_est_relue_apres_l_attente(self):
         with Serveur(reponse()) as s, mock.patch("reseau.attendre", lambda _s: time.sleep(0.2)), mock.patch("reseau._demander") as demander, self.assertRaises(reseau.Refus):
@@ -260,7 +266,7 @@ class Adresses(unittest.TestCase):
         prise.assert_not_called()
 
     def test_adresses(self):
-        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "2001:0:5ef5:79fd::1", "fe80::1%1", "224.0.0.1", "100.64.0.1"):
+        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "2001:0:5ef5:79fd::1", "fe80::1%1", "fec0::1", "::ffff:0:7f00:1", "224.0.0.1", "100.64.0.1"):
             with self.subTest(ip):
                 self.assertFalse(reseau._publique(ip))
         # Certaines versions de Python jugent publique une adresse IPv4 écrite en IPv6 : on lit celle de dedans.

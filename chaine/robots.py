@@ -6,15 +6,19 @@ import dataclasses
 import json
 import re
 import urllib.parse
+import zlib
 
 import reseau
 
 TAILLE = 512 * 1024
 _LIBRES = re.compile(r"[A-Za-z0-9._~-]")
+_SIMPLE = re.compile(r"[A-Za-z0-9._~/*$?=&+,;:@!-]*")
 
 
 def _forme(chemin: str) -> str:
     """« /caf%c3%a9 » et « /café » sont la même adresse ; « %2F » et « / » non."""
+    if _SIMPLE.fullmatch(chemin):
+        return chemin
     code = urllib.parse.quote(chemin, safe="".join(chr(c) for c in range(33, 127)))
     return re.sub("%([0-9A-Fa-f]{2})", lambda m: c if _LIBRES.fullmatch(c := chr(int(m[1], 16))) else m[0].upper(), code)
 
@@ -67,33 +71,62 @@ def _est_nous(agent: str) -> bool:
     return re.sub(r"[^a-z0-9]", "", agent.lower()).startswith("195eyes")
 
 
+NOUS = "\n"  # aucun site ne peut écrire ce nom-là
+_CLES = {"user-agent": "agent", "useragent": "agent", "user agent": "agent", "allow": "allow", "disallow": "disallow", "dissallow": "disallow", "disalow": "disallow", "dissalow": "disallow",
+         "content-signal": "signal"}
+
+
+def _ligne(ligne: str) -> tuple[str, str]:
+    """Le mot et sa valeur. Les fautes courantes (« Disallow / », « Useragent: * ») se lisent : ce sont des refus, eux aussi."""
+    ligne = ligne.lstrip("\ufeff").split("#", 1)[0]
+    cle, deux_points, val = ligne.partition(":")
+    if not deux_points:
+        cle, _, val = ligne.strip().partition(" ")
+    return _CLES.get(" ".join(cle.lower().split()), ""), val.strip()
+
+
 def comprendre(texte: str) -> Regles:
-    groupes: dict[str, list[tuple[str, str]]] = {}
-    agents: list[str] = []
+    """Seuls comptent les groupes écrits pour nous et pour tous. Un groupe par en-tête : on les réunit à la fin."""
+    groupes: dict[str, list[list[tuple[str, str]]]] = {NOUS: [], "*": []}
+    ouverts: dict[str, list[tuple[str, str]]] = {}
     en_tete = False
-    for ligne in texte.removeprefix("\ufeff").splitlines():
-        cle, deux_points, val = ligne.split("#", 1)[0].partition(":")
-        cle, val = cle.strip().lower(), val.strip()
-        if not deux_points:
-            continue
-        if cle == "user-agent":
+    for ligne in texte.splitlines():
+        cle, val = _ligne(ligne)
+        if cle == "agent":
             if not en_tete:
-                agents = []
-            agent = "nous" if _est_nous(val) else val.lower()
-            agents.append(agent)
-            groupes.setdefault(agent, [])
+                ouverts = {}
             en_tete = True
-        elif cle in ("allow", "disallow", "content-signal"):
-            en_tete = en_tete and cle == "content-signal"
-            for a in agents:
-                groupes[a].append((cle, val))
-    nomme = "nous" in groupes
-    notres = groupes.get("nous") if nomme else groupes.get("*", [])
+            agent = NOUS if _est_nous(val) else val
+            if agent in groupes and agent not in ouverts:
+                ouverts[agent] = []
+                groupes[agent].append(ouverts[agent])
+        elif cle:
+            en_tete = en_tete and cle == "signal"
+            for g in ouverts.values():
+                g.append((cle, val))
+    notres = groupes[NOUS] or groupes["*"]
+    # Certains hébergeurs collent « Allow: / » devant le fichier du site. Si le site, lui, ferme tout, c'est lui qu'on écoute.
+    ferme = any(("disallow", "/") in g and ("allow", "/") not in g for g in notres)
+    lignes = [x for g in notres for x in g if not (ferme and x == ("allow", "/"))]
     return Regles(
-        tuple((cle == "allow", _forme(val)) for cle, val in notres if val and cle != "content-signal"),
-        nomme,
-        tuple((c.strip().lower(), v.strip().lower()) for cle, val in notres if cle == "content-signal" for c, _, v in (x.partition("=") for x in val.split(","))),
+        tuple(dict.fromkeys((cle == "allow", _forme(val)) for cle, val in lignes if val and cle != "signal")),
+        bool(groupes[NOUS]),
+        tuple((c.strip().lower(), v.strip().lower()) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in val.split(","))),
     )
+
+
+def _texte(contenu: bytes) -> str | None:
+    """Le fichier en lettres. Rien s'il ne se lit pas : un refus écrit dans une forme inconnue reste un refus."""
+    if contenu[:2] == b"\x1f\x8b":
+        z = zlib.decompressobj(31)
+        try:
+            contenu = z.decompress(contenu, TAILLE)
+        except zlib.error:
+            return None
+        if z.unconsumed_tail or not z.eof:
+            return None
+    texte = contenu.decode("utf-16" if contenu[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8", "replace")
+    return None if "\0" in texte or texte.count("\ufffd") * 10 > len(texte) else texte
 
 
 def regles(hote: str) -> Regles:
@@ -102,7 +135,8 @@ def regles(hote: str) -> Regles:
     except reseau.Refus as e:
         # Un fichier absent n'interdit rien ; un refus, une panne ou un fichier énorme ferme tout.
         return Regles(lu=e.code in (404, 410))
-    return comprendre(contenu.decode("utf-8", "replace"))
+    texte = _texte(contenu)
+    return Regles(lu=False) if texte is None else comprendre(texte)
 
 
 def reserve(texte: str, chemin: str) -> bool:
@@ -110,16 +144,18 @@ def reserve(texte: str, chemin: str) -> bool:
     try:
         d = json.loads(texte)
     except (ValueError, RecursionError):
-        return not texte.lstrip().startswith("<")  # une page « introuvable » n'est pas une réserve ; un fichier cassé, peut-être
+        return not texte.lstrip("\ufeff \t\r\n").startswith("<")  # une page « introuvable » n'est pas une réserve ; un fichier cassé, peut-être
     if not isinstance(d, list) or not all(isinstance(x, dict) for x in d):
         return True
-    chemin = _forme(chemin)
-    return any(str(x.get("tdm-reservation")) != "0" and _colle(_forme(str(x.get("location", "/"))), chemin) for x in d)
+    try:
+        return any(str(x.get("tdm-reservation")) != "0" and _colle(_forme(str(x.get("location", "/"))), _forme(chemin)) for x in d)
+    except ValueError:
+        return True  # une adresse impossible à écrire : le doute protège le site
 
 
 def reserve_du_site(hote: str, chemin: str) -> bool:
     try:
-        contenu, _ = reseau.lire(f"https://{hote}/.well-known/tdmrep.json", TAILLE, delai=20, essais=2)
+        contenu, _ = reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2)
     except reseau.Refus as e:
         return e.code not in (400, 403, 404, 410)  # beaucoup de sites répondent 403 pour un fichier qu'ils n'ont pas
     return reserve(contenu.decode("utf-8", "replace"), chemin)

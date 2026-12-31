@@ -84,7 +84,7 @@ def principal() -> int:
     hasard = random.Random(o.graine)  # noqa: S311
     torch.manual_seed(o.graine)
     xs = lire(o.donnees)
-    mesure, xs = [x for x in xs if temoin(x) and not x.get("jamais_temoin")], [x for x in xs if not temoin(x)]
+    mesure, xs = [x for x in xs if temoin(x) and not x.get("jamais_temoin")], [x for x in xs if not temoin(x) or x.get("jamais_temoin")]
     decoupe = AutoTokenizer.from_pretrained(o.base)
     modele, etat = AutoModelForSequenceClassification.from_pretrained(o.base, num_labels=3, dtype=torch.float32, output_loading_info=True, ignore_mismatched_sizes=True)
     if perdus := [k for k in etat["missing_keys"] if not k.startswith(("classifier", "head"))]:

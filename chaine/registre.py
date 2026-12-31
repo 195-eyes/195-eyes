@@ -44,7 +44,7 @@ class Registre:
     @functools.lru_cache(maxsize=100_000)  # noqa: B019
     def trouver(self, site: str) -> Media | None:
         """Le média de ce site, ou de celui qui le porte (« fr.exemple.com »). Rien s'il est exclu ou inconnu."""
-        morceaux = site.split(".")
+        morceaux = site.lower().rstrip(".").split(".")
         parents = [".".join(morceaux[i:]) for i in range(len(morceaux) - 1)]
         if any(p in self.exclus for p in parents):
             return None

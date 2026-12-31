@@ -18,7 +18,7 @@ RENVOIS = 5
 ADRESSES = 3
 PERMIS = "/%:=&?~#+!$,;'@()*[]"
 # IPv6 qui cachent une adresse IPv4 : leur vraie destination ne se lit pas.
-_DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32")]
+_DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32", "fec0::/10", "::ffff:0:0:0/96")]
 
 _verrou = threading.Lock()
 _prochain: dict[str, float] = {}

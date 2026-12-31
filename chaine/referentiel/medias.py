@@ -363,7 +363,7 @@ def liste_locale() -> dict[str, dict]:
 def domaine_flux(url: str) -> tuple[str, int] | None:
     """Le nom de domaine du média à partir de l'adresse de son flux ; rien si le flux vit chez un tiers."""
     d = domaine(url)
-    if not d or d[0].endswith("feedburner.com"):
+    if not d or "feedburner.com" in parents(d[0]):
         return None
     h = re.sub(r"^(feeds?\d*|rss|newsrss|feedx)\.(?=[^.]+\.)", "", d[0]).replace("bbci.co.uk", "bbc.co.uk")
     return h, d[1]
@@ -488,8 +488,8 @@ CELLAR = "https://publications.europa.eu/resource/celex/"
 
 # Autres noms de domaine des mêmes médias, absents de la liste du régulateur : anciens sites et éditions locales.
 MIROIRS = {
-    "Sputnik": "sputnik.md sputnik-abkhazia.ru sputnik-georgia.ru sputnik-ossetia.ru sputnikarmenia.ru sputnik-news.ee sputniknews.lv",
-    "RT": "rtdeutsch.com",
+    "Sputnik": "radiosputnik.ru sputnik.md sputnik-abkhazia.ru sputnik-georgia.ru sputnik-ossetia.ru sputnikarmenia.ru sputnik-news.ee sputniknews.lv",
+    "RT": "rtdeutsch.com rt-english.com",
     "RIA Novosti": "rian.ru",
     "Izvestija": "izvestia.ru",
     "REN TV": "ren-tv.com",
@@ -573,7 +573,10 @@ def exclus() -> dict:
     t = texte_pdf("https://www.acm.nl/system/files/documents/" + ACM, "rapports/acm.pdf")
     source("acm", "Autoriteit Consument en Markt (Pays-Bas), liste pratique des sites des médias sanctionnés, version du 7 décembre 2026",
            "https://www.acm.nl/system/files/documents/" + ACM, "rapports/acm.pdf")
-    for d in re.findall(r"^\s*(?:\d+\s+)?((?:[a-z0-9-]+\.)+[a-z]+)\s+\d+-\d+-2026\s", t, re.M):
+    interdites = re.findall(r"^\s*(?:\d+\s+)?((?:[a-z0-9-]+\.)+[a-z]+)\s+\d+-\d+-20\d\d\s", t, re.M)
+    if len(interdites) < 200:
+        raise ValueError(f"{len(interdites)} adresses dans la liste du régulateur : elle a changé de forme")
+    for d in interdites:
         entite = next((n for n, rx in ANNEXE_XV if re.search(rx, d)), None)
         ajouter(d, "interdit de diffusion dans l'Union européenne", entite, "acm",
                 None if entite else "Cité par le régulateur ; l'entité de l'annexe XV n'est pas précisée.")
@@ -655,6 +658,14 @@ def exclus() -> dict:
         raise ValueError(f"{len(paperwall)} domaines PAPERWALL au lieu de 123")
     for d in paperwall:
         ajouter(d.replace("[.]", "."), "réseau de faux sites d'information", "PAPERWALL", "citizenlab-paperwall")
+    # Wikidata range sous une même fiche toutes les adresses d'un média : si l'une est interdite, les autres le sont aussi.
+    interdit = "interdit de diffusion dans l'Union européenne"
+    for q, x in sorted(wikidata().items()):
+        ds = {d[0] for s in x["sites"] if (d := domaine(s)) and d[1] == 0}
+        if touches := sorted(d for d in ds if any(p in sortie and sortie[p]["motif"] == interdit for p in parents(d))):
+            for d in sorted(ds):
+                if not any(p in sortie for p in parents(d)):
+                    ajouter(d, interdit, sortie[next(p for p in parents(touches[0]) if p in sortie)]["entite"], "ue-833", f"Autre adresse de la même fiche Wikidata ({q}) que {touches[0]} : rapprochement fait par 195 Eyes.")
     return {
         "lu_le": max(s["lu_le"] for s in sources.values()),
         "sources": sources,
@@ -745,7 +756,7 @@ ADRESSE_ETAT = re.compile(r"(^|\.)(gov|gouv|gob|go|mil|govt)\.[a-z]{2}(\.[a-z]{2
 # Propriétaire laissé vide : Wikidata y met une personne ou une affaire qui porte son nom.
 SANS_GROUPE = {"pupia.tv", "sbr.com.sg"}
 # Pays tranchés à la main, quand les sources se contredisent ou se trompent ensemble : celui où la rédaction est établie.
-PAYS_TRANCHES = {
+PAYS_TRANCHES = {d: tuple(x) for d, x in json.loads((RACINE / "referentiel/medias-pays.json").read_text(encoding="utf-8")).items()} | {
     "aljazeera.com.tr": ("QA", "chaîne du Qatar"), "almomento.net": ("DO", "journal de Saint-Domingue"), "diariolibre.com": ("DO", "journal de Saint-Domingue"),
     "teletica.com": ("CR", "télévision de San José"), "elfinancierocr.com": ("CR", "journal de San José"), "botasot.info": ("XK", "journal du Kosovo"),
     "runrun.es": ("VE", "site de Caracas"), "srna.rs": ("BA", "agence de la République serbe de Bosnie"), "timesca.com": ("KG", "rédaction de Bichkek"),
@@ -910,6 +921,11 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
                 cs = {code_pays(c) for c in x[cle]} - {None}
                 for c in sorted(cs):
                     voter(c, poids / len(cs), "Wikidata")
+            # Deux fiches pour une même adresse : l'autre a aussi voix au chapitre.
+            for _, _, _, autre, _ in [c for c in candidats[d] if c[0] == 0 and c[3] != q][:3]:
+                cs = {code_pays(c) for c in w[autre]["p17"]} - {None}
+                for c in sorted(cs):
+                    voter(c, 6 / len(cs), "Wikidata, autre fiche")
             for c in sorted(territoires.get(q, ())):
                 if ext == c or not ({code_pays(v) for v in x["p17"]} - {None, METROPOLES.get(c), c}):
                     voter(c, 9, "Wikidata")
@@ -920,7 +936,7 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
         for n in ("fundus", "awesome-rss-feeds", "hrafnagud", "giti"):
             if d in flux[n]:
                 # giti donne parfois le pays couvert et non celui de l'éditeur.
-                voter(flux[n][d]["pays"], 4 if flux[n][d].get("sur", True) else 3, NOM_LISTE[n])
+                voter(flux[n][d]["pays"], 4 if flux[n][d].get("sur", True) else 3, NOM_LISTE[n] if flux[n][d].get("sur", True) else "pays couvert selon giti")
         if tele and len(tele["pays"]) <= 2:
             voter(code_pays(tele["pays"].most_common(1)[0][0]), 3, "iptv-org")
         fort = max(voix.values(), default=0) >= 3 or d in PETITS or d in PAYS_TRANCHES
@@ -960,6 +976,10 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
         else:
             pays_sur = True
 
+        # GDELT et giti disent parfois le pays dont un média parle, et non celui où il est établi : seuls, ils ne prouvent rien.
+        pays_prouve = d in PAYS_TRANCHES or bool(set(qui) - {"GDELT", "GDELT, deux relevés", "pays couvert selon giti", "extension du domaine", "langue des articles"}) or (
+            "extension du domaine" in qui and not libre and len(qui) >= 2)
+
         # Quel type, quel nom, quel groupe ?
         typ = x.get("type") if q else PETITS[d][3] if d in PETITS else None
         if not typ:
@@ -983,6 +1003,9 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
 
         if d in SANS_GROUPE:
             groupe = None
+        # « Une personne / Sa société » : seule la société est écrite.
+        if groupe and "/" in groupe:
+            groupe = next((g for g in map(str.strip, groupe.split("/")) if SOCIETE.search(g)), None)
         # Contrôlé par un État, selon State Media Monitor : le média, son groupe, ou un titre du même nom.
         e = etatique[1] if etatique else None
         for n in (groupe, nom):
@@ -1027,6 +1050,8 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             manque.append("magazine sans preuve d'information générale")
         if not pays_sur:
             manque.append("pays disputé")
+        elif not pays_prouve:
+            manque.append("pays non prouvé")
         reconnu = not manque
         if not reconnu and not (q and "wikidata" in listes) and lu and (d in t21 or d in t15):
             for k in (cle_nom(lu["nom"]), cle_nom(d.split(".")[0])):
@@ -1042,6 +1067,13 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             continue
         if not reconnu and x.get("magazine") and not lu:
             journal["magazines laissés de côté"].append(d)
+            continue
+        # Une extension nationale et la bonne langue ne font pas un journal : le plombier du coin les a aussi.
+        if not reconnu and not set(listes) - {"gdelt"}:
+            journal["dans aucune liste de presse"].append(d)
+            continue
+        if not reconnu and ("site d'une institution" in manque or ADRESSE_ETAT.search(d)):
+            journal["sites d'institutions"].append(d)
             continue
         # Ni reconnu, ni lu : il ne sert à rien, sauf dans un pays où l'on cherche encore des titres.
         if not reconnu and not lu:

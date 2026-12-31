@@ -1,4 +1,5 @@
 """Ce qu'un journal permet : ses règles sont lues comme il les a écrites, et le doute le protège."""
+import gzip
 import pathlib
 import sys
 import time
@@ -59,7 +60,40 @@ class Regles(unittest.TestCase):
         self.assertFalse(C("User-agent: *\nContent-Signal: search=yes\nUser-agent: autre\nDisallow: /").permet("/a"))
 
 
+    def test_un_fichier_hostile_ne_coute_rien(self):
+        debut = time.perf_counter()
+        for ligne in ("User-agent:*\n", "User-agent:x\n", "User-agent:*\nallow:a\n"):
+            C(ligne * 18000 + "allow:a\n" * 30000)
+        self.assertLess(time.perf_counter() - debut, 3)
+
+    def test_fautes_courantes(self):
+        for texte in ("User-agent: *\nDisallow /", "User agent: *\nDisallow: /", "Useragent: *\nDisallow: /", "USER-AGENT : *\nDisalow: /"):
+            with self.subTest(texte):
+                self.assertFalse(C(texte).permet("/rss"))
+
+    def test_une_marque_au_milieu_ne_cache_pas_un_refus(self):
+        debut = "User-agent: *\nContent-Signal: search=yes,ai-train=no\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n\n\ufeffUser-agent: "
+        self.assertTrue(C(debut + "195EyesBot\nDisallow: /").nous_refuse)
+        self.assertFalse(C(debut + "*\nDisallow: /rss").permet("/rss"))
+
+    def test_l_hebergeur_ne_parle_pas_a_la_place_du_site(self):
+        self.assertFalse(C("User-agent: *\nAllow: /\n\nUser-agent: *\nDisallow: /").permet("/rss"))
+        self.assertTrue(C("User-agent: *\nAllow: /\nDisallow: /").permet("/rss"))  # dans un même groupe, la norme : à égalité, la permission
+
+    def test_un_autre_robot_nomme_nous(self):
+        self.assertFalse(C("User-agent: nous\nDisallow: /").nomme)
+
+
 class Lecture(unittest.TestCase):
+    def test_un_fichier_illisible_ferme_tout(self):
+        refus = "User-agent: *\nDisallow: /"
+        for contenu, permis, lu in ((refus.encode("utf-16"), False, True), (gzip.compress(refus.encode()), False, True), (gzip.compress(b"a" * robots.TAILLE * 3), False, False),
+                                    (b"\x1f\x8bcasse", False, False), (refus.encode("utf-16-le"), False, False), (b"\xff\xd8\xe0" * 50, False, False),
+                                    ("# caf\u00e9\nUser-agent: *\nDisallow: /a".encode("latin-1"), True, True), (b"", True, True)):
+            with self.subTest(contenu[:20]), mock.patch.object(robots.reseau, "lire", return_value=(contenu, {})):
+                r = robots.regles("exemple.test")
+                self.assertEqual((r.permet("/rss"), r.lu), (permis, lu))
+
     def reponse(self, code):
         with mock.patch.object(robots.reseau, "lire", side_effect=reseau.Refus("x", code)):
             return robots.regles("exemple.test")
@@ -72,7 +106,7 @@ class Lecture(unittest.TestCase):
 class Reserve(unittest.TestCase):
     def test_tdmrep(self):
         for texte, reserve in (('[{"location":"/","tdm-reservation":1}]', True), ('[{"location":"/","tdm-reservation":0}]', False), ('[{"location":"/images/*","tdm-reservation":1}]', False),
-                               ('[{"location":"*","tdm-reservation":"1"}]', True), ("[]", False), ('{"tdm-reservation":0}', True), ("<!doctype html>", False), ("[{", True), ("[1]", True), ("[" * 200000, True)):
+                               ('[{"location":"*","tdm-reservation":"1"}]', True), ("[]", False), ('{"tdm-reservation":0}', True), ("<!doctype html>", False), ("[{", True), ("[1]", True), ("[" * 200000, True), ('[{"location":"\\ud800","tdm-reservation":1}]', True), ("\ufeff<!doctype html>", False)):
             with self.subTest(texte[:50]):
                 self.assertEqual(robots.reserve(texte, "/rss"), reserve)
 

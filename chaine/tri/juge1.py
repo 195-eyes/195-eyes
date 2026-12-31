@@ -117,6 +117,47 @@ def plier(t: str) -> str:
 # De la plus courte à la plus longue : le premier radical trouvé est le plus long.
 FINALES_PAR_LANGUE = {l: tuple(sorted({plier(x) for x in FINALES[f]}, key=len)) for f, ls in FAMILLES.items() for l in ls.split()}
 
+# Dans un nom de plusieurs mots, l'adjectif se décline aussi : « Южная Корея » donne « Южной Кореи ».
+# D'abord ce qui tombe, puis ce qui le remplace.
+ACCORDS = {
+    "slave": ("ь ый ий ой ая яя ое ее ые ие ы и і я ыя ія ý í á é ie",
+              "ый ий ой ей ая яя ое ее ые ие ого его ому ему ым им ую юю ых их ыми ими и і ї ої ій ій ої єю ої ов ев ів їв ам ям ах ях ями ай аў ога ог ью то та те ят ът "
+              "ej ego emu ych ich ymi imi ih ima oj og oga omu ům em ov iju ijo iji ije ju jo ji je"),
+    "balte": ("a os ės is ys oji asis ā as ās e", "ų ių ose oje oms ėse ėms omis iomis osios ojoje ąją ajai ojo ajame ajā ajai ajam ajās ajos ajiem o u īm īs iem u am"),
+    "finnoise": ("i a", "issa issä ista istä iin ille illä illa ilta iksi in ia iden ien issä ides id"),
+    "germanique": ("e a", "s se i ar a u um"),
+    "grecque": ("ες οι ος ο η α", "ων ες ους ου ο οι"),
+    "roumaine": ("le ea a ă e", "lor ii ei i"),
+    "albanaise": ("et a ja i", "eve ve ës isë inë"),
+}
+# Un seul exemple par langue suffit à le voir : « republika » donne « republice », « Irlanti » donne « Irlannin ».
+MUTATIONS = {"slave": {"k": "c", "g": "z", "h": "z", "ch": "s", "к": "ц", "г": "з", "х": "с"}, "finnoise": {"nt": "nn", "lt": "ll", "rt": "rr"}}
+# Le petit mot du milieu s'accorde aussi : « Mali i Zi » donne « Malit të Zi ».
+ARTICLES = {"sq": {"e", "i", "te", "se"}}
+
+
+def _tombe_et_vient(langue: str) -> tuple[tuple[str, ...], tuple[str, ...]]:
+    famille = next(f for f, ls in FAMILLES.items() if langue in ls.split())
+    tombe, vient = ACCORDS.get(famille, ("", ""))
+    return (tuple({"", *VOYELLES, *(plier(x) for x in (*VOYELLES_DE.get(langue, ()), *tombe.split()))}),
+            tuple({"", *FINALES_PAR_LANGUE[langue], *(plier(x) for x in vient.split())}))
+
+
+@functools.lru_cache(maxsize=200_000)
+def _decline(langue: str, ecrit: str, mot: str) -> bool:
+    """« Кореи » est-il « Корея », avec une autre terminaison ? Le même début ne suffit pas : « коридор » non."""
+    if len(mot) < 4:
+        return {ecrit, mot} <= ARTICLES.get(langue, set())
+    tombe, vient = TERMINAISONS[langue]
+    racines = {mot[: len(mot) - len(x)] for x in tombe if mot.endswith(x) and len(mot) - len(x) >= 3}
+    famille = next(f for f, ls in FAMILLES.items() if langue in ls.split())
+    for a, b in MUTATIONS.get(famille, {}).items():
+        racines |= {x[: len(x) - len(a)] + b for x in racines if x.endswith(a) and len(x) > 3}
+    return any(ecrit.endswith(x) and ecrit[: len(ecrit) - len(x)] in racines for x in vient)
+
+
+TERMINAISONS = {l: _tombe_et_vient(l) for l in FINALES_PAR_LANGUE}
+
 
 @dataclasses.dataclass(slots=True)
 class Indice:
@@ -257,12 +298,12 @@ class Juge:
 
     def _composes(self, langue: str) -> dict[str, list[tuple[tuple[str, ...], str]]]:
         """« Южный Судан » devient « Южного Судана » : tous les mots d'un nom se déclinent, pas seulement le dernier.
-        Rangés par leurs trois premières lettres, le début de chaque mot, puis le nom entier."""
+        Rangés par leurs trois premières lettres, les mots du nom, puis le nom entier."""
         r: dict[str, list] = collections.defaultdict(list)
         for f in self.mots[langue]:
             m = f.split(" ")
             if 2 <= len(m) <= self.long_max and len(m[0]) >= 3:
-                r[f[:3]].append((tuple(w if len(w) < 4 else w[: max(3, len(w) - 2)] for w in m), f))
+                r[f[:3]].append((tuple(m), f))
         return r
 
     def _ajouter(self, pays: str, sorte: str, langue: str, forme: str) -> None:
@@ -389,8 +430,8 @@ class Juge:
 
     def _compose(self, langue: str, plies: list[str]) -> tuple[str, set] | None:
         """Un nom de plusieurs mots, chacun avec sa terminaison à lui."""
-        for debuts, f in self.composes.get(langue, {}).get(plies[0][:3], ()) if len(plies) > 1 else ():
-            if len(debuts) == len(plies) and all(v == d if len(w) < 4 else v.startswith(d) and len(v) <= len(w) + 3 for v, d, w in zip(plies, debuts, f.split(" "), strict=True)):
+        for mots, f in self.composes.get(langue, {}).get(plies[0][:3], ()) if len(plies) > 1 else ():
+            if len(mots) == len(plies) and all(v == w or _decline(langue, v, w) for v, w in zip(plies, mots, strict=True)):
                 return f, self.mots[langue][f]
         return None
 

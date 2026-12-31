@@ -104,9 +104,11 @@ def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[di
     # Un fichier dont la moitié des lignes ne se lit plus a changé de forme : on ne publie pas n'importe quoi.
     if bilan["lignes"] and bilan["ecartees"] > bilan["lignes"] * 0.5:
         raise SystemExit("GDELT a changé de forme : rien n'est gardé")
-    # Une panne totale ne doit pas passer pour une journée sans nouvelles.
-    if not bilan["fichiers"]:
+    # Une panne ne doit pas passer pour une journée sans nouvelles. Entre un dixième et la moitié, on garde et on le dit.
+    part = bilan["fichiers"] / max(1, bilan["fichiers"] + bilan["absents"] + bilan["refuses"])
+    if part < 0.1:
         raise SystemExit(f"GDELT ne répond pas : {bilan['absents']} fichiers absents, {bilan['refuses']} refusés")
+    bilan["partiel"] = part < 0.5
     return articles, bilan
 
 
@@ -121,7 +123,7 @@ def principal() -> int:
         for a in articles:
             f.write(json.dumps(a, ensure_ascii=False, separators=(",", ":")) + "\n")
     essai.replace(cible)
-    print(f"GDELT : {bilan['fichiers']} fichiers lus, {bilan['absents']} absents, {bilan['refuses']} refusés, {len(articles)} articles, {bilan['ecartees']} lignes écartées")
+    print(f"GDELT : {bilan['fichiers']} fichiers lus, {bilan['absents']} absents, {bilan['refuses']} refusés, {len(articles)} articles, {bilan['ecartees']} lignes écartées{' ; PARTIEL' if bilan['partiel'] else ''}")
     return 0
 
 

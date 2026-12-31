@@ -106,6 +106,14 @@ class Lire(unittest.TestCase):
         self.assertIn("GET /a%20b?c=%C3%A9 HTTP/1.1", s.demandes[0])
         self.assertIn("195EyesBot", s.demandes[0])
 
+    def test_l_adresse_demandee_est_la_bonne(self):
+        """Une double barre, un accent écrit tel quel et une espace dans un renvoi ne changent pas l'adresse."""
+        cas = (("//flux/a.xml", None, "GET //flux/a.xml HTTP"), ("/a", "/caf\u00e9", "GET /caf%C3%A9 HTTP"), ("/a", "/un titre?x=1 2", "GET /un%20titre?x=1%202 HTTP"))
+        for depart, renvoi, attendu in cas:
+            with self.subTest(attendu), Serveur(*([reponse(etat="302 Found", Location=renvoi)] if renvoi else []), reponse(b"ici")) as s:
+                self.assertEqual(reseau.lire(f"https://exemple.test{depart}", essais=1)[0], b"ici")
+                self.assertIn(attendu, s.demandes[-1])
+
     def test_renvoi_suivi_et_compte_dans_l_attente(self):
         with Serveur(reponse(etat="301 Moved", Location="https://autre.test/b"), reponse(b"ici")):
             self.assertEqual(reseau.lire("https://exemple.test/a", essais=1)[0], b"ici")
@@ -173,14 +181,15 @@ class Lire(unittest.TestCase):
                 self.assertEqual(s.demandes, [])
 
     def test_l_heure_est_relue_apres_l_attente(self):
-        with Serveur(reponse()) as s, mock.patch("reseau.attendre", lambda _s: time.sleep(0.2)), self.assertRaises(reseau.Refus):
+        with Serveur(reponse()) as s, mock.patch("reseau.attendre", lambda _s: time.sleep(0.2)), mock.patch("reseau._demander") as demander, self.assertRaises(reseau.Refus):
             reseau.lire("https://exemple.test/a", essais=1, delai=0.05)
-        self.assertEqual(s.demandes, [])
+        self.assertEqual((s.demandes, demander.call_count), ([], 0))
 
     def test_l_heure_passee_ne_passe_pas_pour_une_fin(self):
         """Sans longueur annoncée, une coupure ressemble à une fin normale : seule l'heure les distingue."""
-        with Serveur(b"HTTP/1.1 200 OK\r\n\r\nmoitie"), mock.patch("reseau._couper"), self.assertRaises(TimeoutError):
-            reseau._demander("https://exemple.test/a", {}, 1000, 5, time.monotonic() - 1)
+        for corps in (b"moitie", b""):
+            with self.subTest(corps), Serveur(b"HTTP/1.1 200 OK\r\n\r\n" + corps), mock.patch("reseau._couper"), self.assertRaises(TimeoutError):
+                reseau._demander("https://exemple.test/a", {}, 1000, 5, time.monotonic() - 1)
 
     def test_le_code_absent_se_distingue(self):
         self.assertEqual(self.refuse(reponse(etat="404 Not Found"))[1].code, 404)
@@ -204,18 +213,19 @@ class Adresses(unittest.TestCase):
         self.assertEqual([d for d in s.demandes if d], [])
 
     def test_adresses(self):
-        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "fe80::1%1", "224.0.0.1", "100.64.0.1"):
+        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "2001:0:5ef5:79fd::1", "fe80::1%1", "224.0.0.1", "100.64.0.1"):
             with self.subTest(ip):
                 self.assertFalse(reseau._publique(ip))
         # Certaines versions de Python jugent publique une adresse IPv4 écrite en IPv6 : on lit celle de dedans.
         with mock.patch("ipaddress.IPv6Address.is_global", True):
             self.assertFalse(reseau._publique("::ffff:127.0.0.1"))
+            self.assertFalse(reseau._publique("2001:0:5ef5:79fd::1"))
         for ip in ("93.184.215.14", "2606:4700::1111", "::ffff:93.184.215.14"):
             with self.subTest(ip):
                 self.assertTrue(reseau._publique(ip))
 
     def test_adresse_illisible(self):
-        for u in ("https://exemple.test:abc/", "https://[::1", "https://exemple.test/\r\nX: y"):
+        for u in ("https://exemple.test:abc/", "https://[::1", "https://exemple.test/\r\nX: y", "https://93.184.215.14/", "https://[::ffff:a00:1:22]/"):
             with self.subTest(u), mock.patch("socket.getaddrinfo", return_value=PUBLIQUE), self.assertRaises(reseau.Refus):
                 reseau.verifier(u)
 

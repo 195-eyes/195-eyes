@@ -161,6 +161,49 @@
     "ru"
    ],
    "quoi": "nom du pays"
+  },
+  {
+   "mot": "韩国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "韓國",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "韓国",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "南韩",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "南韓",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "釜山",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "nom courant dans la presse"
   }
  ],
  "metonymes": [
@@ -382,6 +425,16 @@
     "military",
     "Samsung"
    ]
+  },
+  {
+   "mot": "โซลาร์",
+   "langues": [
+    "th"
+   ],
+   "sens": "« solaire »",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
   }
  ],
  "voisins": [

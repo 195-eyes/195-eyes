@@ -361,6 +361,26 @@
     "миротворцы",
     "Туадера"
    ]
+  },
+  {
+   "mot": "central african states",
+   "langues": [
+    "en"
+   ],
+   "sens": "les États d'Afrique centrale, ou leur banque commune",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "central african bank",
+   "langues": [
+    "en"
+   ],
+   "sens": "la banque commune de six États",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
   }
  ],
  "voisins": [

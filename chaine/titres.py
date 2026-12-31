@@ -111,7 +111,8 @@ def sans_enseigne(titre: str, media: str, site: str, connus: set[str], lieux: fr
         for bout, reste in ((titre[coupes[-1].end():], titre[: coupes[-1].start()].rstrip()), (titre[: coupes[0].start()], titre[coupes[0].end():].lstrip())):
             c = _cle(bout)
             exact = c in noms or c in connus
-            proche = len(bout) <= 45 and not _nomme(c, lieux) and any(len(c) >= 5 and len(n) >= 5 and (c in n or n in c) for n in noms)
+            # « … | Exemple Maroc » chez « Exemple Maroc Info » est une enseigne ; « … | Maroc » est une rubrique.
+            proche = len(bout) <= 45 and len(c) >= 5 and any(len(n) >= 5 and (c in n or n in c) and (not _nomme(c, lieux) or (c in n and c not in lieux and len(c) * 2 >= len(n))) for n in noms)
             if c and ((exact and len(reste) >= 8) or (proche and len(reste) * 2 >= entier)):
                 titre = reste
                 break

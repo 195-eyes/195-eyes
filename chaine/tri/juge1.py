@@ -49,16 +49,24 @@ FINALES = {
     "turque": "ı i u ü a e da de ta te dan den tan ten ın in un ün nın nin nun nün ya ye yı yi yu yü lı li lu lü daki deki taki teki la le yla yle dır dir".split(),
     "coreenne": "은 는 이 가 을 를 의 에 에서 와 과 로 으로 도 만 부터 까지 측 산 인 군 계 발 행 서 간 과의 와의 에도 에게 정부 당국 대통령 총리 법원 국회".split(), "germanique": "s es n en er e isk iska iskt ske".split(), "grecque": "ς ν σ υ α ας ου ο η ης".split(),
     "albanaise": "a i ja në s së t të n ën in is it".split(), "roumaine": "ul ului ei i a e le lor".split(),
-    "bengale": "র ের এর কে তে ে য় য়ের দের".split(), "dravidienne": "யில் வில் இல் ில் யின் வின் ின் க்கு வுக்கு யுக்கு யை வை లో కు కి తో ను పై ലെ യിൽ ിൽ യുടെ ന്റെ യെ ക്ക് ದಲ್ಲಿ ಕ್ಕೆ ಯ ದ ನಲ್ಲಿ".split(),
-    "indienne": "માં ના ની નો ને થી ात ाचा ाची ाचे ाला ाने ातील मध्ये चा ची चे ला ने".split(),
+    "bengale": "র ের এর কে তে ে য় য়ের দের ও ই ৰ ত লৈ ক ৰে".split(),
+    "tamoule": "யில் வில் இல் ில் யின் வின் ின் க்கு வுக்கு யுக்கு ுக்கு யை வை ை ால் ுடன் வுடன் யுடன் ிலிருந்து விலிருந்து யிலிருந்து ும் வும் யும் ிலும் ிடம் விடம் து ு".split(),
+    "telougou": "లో కు కి తో ను పై ని లోని నుంచి నుండి లోనూ పైన లు ే".split(),
+    "malayalam": "ലെ യിൽ ിൽ യുടെ ന്റെ യെ ക്ക് ിലെ ിന് ിന്റെ ിനെ ും യും യിലെ യ്ക്ക് വിൽ വിന്റെ വിനെ വിലെ ിലും ിലേക്ക് യിലേക്ക് ുമായി യുമായി െ".split(),
+    "kannada": "ದಲ್ಲಿ ಕ್ಕೆ ಯ ದ ನಲ್ಲಿ ನ ಗೆ ಿಗೆ ಿನ ಿನಲ್ಲಿ ಯಲ್ಲಿ ಯಿಂದ ದಿಂದ ನಿಂದ ವನ್ನು ವು ವ ಅನ್ನು ೆ".split(),
+    "gujaratie": "માં ના ની નો ને થી ે નું નાં માંથી".split(),
+    "marathe": "ात ाचा ाची ाचे ाच्या ाला ाने ातील मध्ये चा ची चे च्या ला ने त तील वर कडून सह शी हून ेच्या ेचा ेची ेचे ेने ेला ेत ेतील ेकडून ेवर ेशी ेसह ेमध्ये ी े".split(),
+    "nepalaise": "ले को का की मा लाई बाट सँग सहित द्वारा विरुद्ध बीच माथि सम्म ली".split(),
+    "cinghalaise": "ේ ට ෙන් ෙහි යේ යට යෙන් ව වේ වට වෙන් ය ද ෙ ෙත් ටත්".split(),
     "geor": "ს ში ზე დან თან ის ით მა ად".split(), "arm": "ի ում ից ը ն ին ով".split(), "basque": "k n a ko tik ra ren an".split(),
 }
 FAMILLES = {
     "slave": "pl cs sk sl hr sr bs mk bg uk ru be", "balte": "lt lv", "finnoise": "fi et", "hongroise": "hu", "turque": "tr az tk uz kk ky tt ug",
-    "germanique": "de nl da sv no is lb fy af", "grecque": "el", "coreenne": "ko", "albanaise": "sq", "roumaine": "ro", "bengale": "bn as", "dravidienne": "ta te ml kn", "indienne": "gu mr", "geor": "ka", "arm": "hy", "basque": "eu",
+    "germanique": "de nl da sv no is lb fy af", "grecque": "el", "coreenne": "ko", "albanaise": "sq", "roumaine": "ro", "bengale": "bn as", "tamoule": "ta", "telougou": "te", "malayalam": "ml", "kannada": "kn", "gujaratie": "gu", "marathe": "mr", "nepalaise": "ne", "cinghalaise": "si", "geor": "ka", "arm": "hy", "basque": "eu",
 }
 # Les voyelles qui tombent quand une terminaison s'ajoute : « Nigeria » donne « Nigerii ».
-VOYELLES = ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ия", "ια", "α", "ja", "ia")
+# Dans les écritures indiennes, c'est le signe final : « ஈரான் » donne « ஈரானில் », « अमेरिका » donne « अमेरिकेत ».
+VOYELLES = ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ия", "ια", "α", "ja", "ia", "்", "്", "్", "್", "්", "ा", "ය", "ව")
 # Petits mots collés devant le nom.
 DEVANT = {"ar": ("وبال", "ولل", "وال", "بال", "كال", "فال", "لل", "ال", "و", "ب", "ل", "ك", "ف"), "he": ("וה", "וב", "ול", "ומ", "שב", "שה", "ה", "ו", "ב", "ל", "מ", "ש", "כ"),
           "fa": (), "ur": ()}
@@ -66,19 +74,23 @@ DEVANT = {"ar": ("وبال", "ولل", "وال", "بال", "كال", "فال", "
 MAJUSCULES = set("en es pt de it fr tr nl vi sq da ro pl et id hr bg sv fi cs hu sk sl lt lv no el ru uk sr be mk bs ca gl eu cy ga mt is lb sw ha yo ig so af ms tl az uz hy eo fo kl sm to fj mi qu gn".split())
 
 
-ARABE = str.maketrans({"ٱ": "ا", "ى": "ي", "ة": "ه", "ی": "ي", "ک": "ك"})
+LETTRES = str.maketrans({"ٱ": "ا", "ى": "ي", "ة": "ه", "ی": "ي", "ک": "ك", "ൻ": "ന", "ർ": "ര", "ൽ": "ല", "ൾ": "ള", "ൺ": "ണ"})
 HANGUL = re.compile("[\uac00-\ud7a3]")
 IDEOGRAMMES = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
 KATAKANA = re.compile("[\u30a1-\u30fa\u30fc]+")
-INDE = {"bn", "as", "ta", "te", "ml", "kn", "gu", "mr"}
+INDE = {"bn", "as", "ta", "te", "ml", "kn", "gu", "mr", "ne", "si"}
+# Sans espace ni majuscule, un nom court se trouve aussi au milieu d'un autre mot : il ne suffit jamais à être sûr.
+SANS_MOTS = {"th", "lo", "km", "my"}
+# « Pays Ukraine », « Ukraine pays » : la presse n'écrit que « Ukraine ».
+PAYS_ECRIT = ("ประเทศ", "ປະເທດ", "ប្រទេស", "နိုင်ငံ")
 # Les sigles qui désignent un pays dans la presse. Ils ne comptent qu'écrits en capitales.
 SIGLES = {
     "US": {"en": "US U.S USA", "fr": "USA", "de": "USA US", "es": "EEUU EE.UU EUA USA", "pt": "EUA USA", "it": "USA", "nl": "VS USA", "ru": "США", "uk": "США", "bg": "САЩ", "tr": "ABD",
            "el": "ΗΠΑ", "pl": "USA", "cs": "USA", "sk": "USA", "sl": "ZDA", "hr": "SAD", "sr": "SAD САД", "bs": "SAD", "mk": "САД", "ro": "SUA", "hu": "USA", "sv": "USA", "no": "USA", "da": "USA",
            "fi": "USA", "et": "USA", "lv": "ASV", "lt": "JAV", "sq": "SHBA", "vi": "Mỹ", "az": "ABŞ", "be": "ЗША", "ca": "EUA", "is": "USA", "kk": "АҚШ", "ky": "АКШ", "mn": "АНУ"},
     "GB": {"en": "UK U.K", "it": "UK", "nl": "VK"}, "AE": {"en": "UAE U.A.E", "fr": "EAU", "de": "VAE", "es": "EAU", "pt": "EAU", "it": "EAU", "ru": "ОАЭ", "uk": "ОАЕ", "tr": "BAE", "nl": "VAE", "pl": "ZEA", "ro": "EAU", "id": "UEA", "vi": "UAE"},
-    "CD": {"en": "DRC DR.Congo", "fr": "RDC", "es": "RDC", "pt": "RDC", "it": "RDC"}, "CN": {"ru": "КНР", "uk": "КНР", "en": "PRC"}, "KP": {"ru": "КНДР", "uk": "КНДР", "en": "DPRK", "fr": "RPDC"},
-    "RU": {"ru": "РФ", "uk": "РФ"}, "NZ": {"en": "NZ"}, "BA": {"bs": "BiH", "hr": "BiH", "sr": "BiH БиХ", "sl": "BiH", "de": "BiH"}, "CZ": {"cs": "ČR"}, "ZA": {"de": "RSA"}, "CF": {"fr": "RCA"},
+    "CD": {"en": "DRC DR.Congo", "fr": "RDC", "es": "RDC", "pt": "RDC", "it": "RDC", "nl": "DRC", "ru": "ДРК", "uk": "ДРК"}, "CN": {"ru": "КНР", "uk": "КНР", "en": "PRC"}, "KP": {"ru": "КНДР", "uk": "КНДР", "en": "DPRK", "fr": "RPDC"},
+    "RU": {"ru": "РФ", "uk": "РФ"}, "NZ": {"en": "NZ"}, "BA": {"bs": "BiH", "hr": "BiH", "sr": "BiH БиХ", "sl": "BiH", "de": "BiH"}, "CZ": {"cs": "ČR"}, "ZA": {"de": "RSA", "ru": "ЮАР", "bg": "ЮАР", "uk": "ПАР", "pl": "RPA", "cs": "JAR", "sk": "JAR", "sl": "JAR", "hr": "JAR", "lt": "PAR", "lv": "DĀR", "et": "LAV"}, "CF": {"fr": "RCA", "ru": "ЦАР"}, "VG": {"en": "BVI"}, "VI": {"en": "USVI U.S.V.I V.I"}, "PG": {"en": "PNG"}, "VC": {"en": "SVG"}, "FM": {"en": "FSM"}, "MP": {"en": "CNMI"},
     "DE": {"de": "BRD"}, "VN": {"vi": "VN"}, "IT": {"vi": "nước.Ý"}, "RO": {}, "SA": {"en": "KSA"},
 }
 
@@ -90,11 +102,11 @@ def formule(t: str) -> str:
 
 
 def plier(t: str) -> str:
-    """Minuscules, sans accent latin ou grec, apostrophes et lettres arabes ramenées à une seule forme."""
+    """Minuscules, sans accent latin ou grec, apostrophes, lettres arabes et finales malayalam ramenées à une seule forme."""
     t = t.replace("’", "'").replace("ʼ", "'").replace("ı", "i").replace("İ", "i")
     t = unicodedata.normalize("NFD", t.casefold())
     t = "".join(c for c in t if not ("\u0300" <= c <= "\u036f" or "\u064b" <= c <= "\u0655" or c == "\u0640" or "\u0591" <= c <= "\u05c7"))
-    return unicodedata.normalize("NFC", t.translate(ARABE))
+    return unicodedata.normalize("NFC", t.translate(LETTRES))
 
 
 # De la plus courte à la plus longue : le premier radical trouvé est le plus long.
@@ -117,7 +129,7 @@ class Avis:
     poids: float
     indices: list[Indice]
     doutes: list[str]
-    # Un seul mot, et il a d'autres porteurs : une ville, une région, une personne, ou une capitale homonyme.
+    # Un seul mot, et il a d'autres porteurs : une ville, une région, une personne, ou un mot de la liste relue.
     fragile: bool = False
 
     @property
@@ -146,18 +158,9 @@ class Texte:
         return mot in self.brut if COLLEES.search(mot) else f" {mot} " in self.tout
 
 
-def _banales(institutions: dict[str, dict[str, list[str]]]) -> set[tuple[str, str]]:
-    """Les noms d'institution qui ne disent pas le pays : « Assemblée nationale » est contenu dans celui de vingt autres."""
-    porteurs: dict[tuple[str, str], set[str]] = collections.defaultdict(set)
-    for c, langues in institutions.items():
-        for l, formes in langues.items():
-            for x in formes:
-                f = formule(x)
-                mots = f if COLLEES.search(f) else f.split(" ")
-                for i in range(len(mots)):
-                    for j in range(i + 1, min(len(mots), i + 12) + 1):
-                        porteurs[(LANGUES.get(l, l), mots[i:j] if mots is f else " ".join(mots[i:j]))].add(c)
-    return {k for k, qui in porteurs.items() if len(qui) > 1}
+def _dans(petit: str, grand: str) -> bool:
+    """« accord de paris » contient « paris », mais « namibia » ne contient pas « na »."""
+    return petit in grand if COLLEES.search(grand) else f" {petit} " in f" {grand} "
 
 
 class Juge:
@@ -172,12 +175,22 @@ class Juge:
         # « Man » est une ville de Côte d'Ivoire et « South » une région du Cameroun : dans la presse, presque jamais.
         f = racine / "mots-ordinaires.json"
         self.ordinaires = {(l, m) for l, ms in json.loads(f.read_text(encoding="utf-8")).items() for m in ms} if f.exists() else set()
+        # Relue à la main : des mots courants, des prénoms, des homonymes (voir coherence.py). « mot@XX » ne vise que ce pays.
+        f = racine / "mots-trompeurs.json"
+        relus = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        self.jamais, self.fragiles, self.vagues = ({(l, formule(m) + a + p) for l, ms in relus.get(k, {}).items() for x in ms for m, a, p in [x.partition("@")]} for k in ("jamais", "fragiles", "vagues"))
+        self.institutions = {c: {formule(x) for x in formes} for c, formes in relus.get("institutions_d_un_mot", {}).items()}
         f = racine / "adjectifs.json"
         adjectifs = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
         noms = {c: json.loads(f.read_text(encoding="utf-8")) for c in self.pays if (f := racine / "noms" / f"{c}.json").exists()}
-        self.banales = _banales({c: d.get("institution", {}) for c, d in noms.items()})
+        # Wikidata donne le nom officiel, CLDR le nom court que la presse écrit.
+        f = racine / "noms-cldr.json"
+        for c, langues in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).items():
+            for l, formes in langues.items():
+                noms.setdefault(c, {}).setdefault("nom", {}).setdefault(l, []).extend(formes)
         for c in self.pays:
             if d := noms.get(c):
+                d["institution"] = {l: [x for x in formes if self._dit_le_pays(x, l, d, adjectifs.get(c, {})) or formule(x) in self.institutions.get(c, ())] for l, formes in d.get("institution", {}).items()}
                 for sorte in ("nom", "variante", "habitant", "capitale", "region", "ville", "institution", "dirigeant"):
                     for l, formes in d.get(sorte, {}).items():
                         for f in formes:
@@ -204,9 +217,8 @@ class Juge:
                     table, k = (self.colles[l], formule(f)) if COLLEES.search(f) else (self.mots[l], formule(f))
                     if k in table or l == "*":
                         table[k] = {(c, "nom") for c in ensemble}
-        # « Hamilton » : capitale des Bermudes, mais aussi une ville du Canada et de Nouvelle-Zélande.
-        self.homonymes = {(l, f) for table in (self.mots, self.colles) for l, t in table.items() for f, qui in t.items() if len({p for p, _ in qui}) > 1}
         self.long_max = 6
+        self.long_colle = {l: min(60, max(map(len, t), default=2)) for l, t in self.colles.items()}
         for table in (*self.mots.values(), *self.colles.values(), *self.sigles.values()):
             for f, qui in table.items():
                 mieux = min(RANG[s] for _, s in qui)
@@ -226,11 +238,12 @@ class Juge:
     def _ajouter(self, pays: str, sorte: str, langue: str, forme: str) -> None:
         langue = LANGUES.get(langue, langue)
         f = formule(forme)
-        if sorte == "institution" and (langue, f) in self.banales:
+        if self._relu(self.jamais, langue, f, pays):
             return
         if COLLEES.search(f):
-            if len(f) >= 2:
-                self.colles[langue][f].add((pays, sorte))
+            for g in {f, *(f.removeprefix(p).removesuffix(p) for p in PAYS_ECRIT)}:
+                if len(g) >= 2:
+                    self.colles[langue][g].add((pays, sorte))
             return
         if len(f) < (2 if HANGUL.search(f) else 3) or f.isdigit():
             return
@@ -244,6 +257,21 @@ class Juge:
         self.mots[langue][f].add((pays, sorte))
         if forme[:1].islower() or (sorte in ("habitant", "adjectif") and langue not in ("en", "nl")):
             self.minuscules.add((langue, f))
+
+    @staticmethod
+    def _dit_le_pays(institution: str, langue: str, d: dict, adjectifs: dict) -> bool:
+        """« Cour suprême de Corée » dit son pays, « Milli Məclis » non : d'autres pays ont la leur. Un mot seul
+        (« Bundestag ») ne passe que s'il est dans la liste relue : « Bundesversammlung » est suisse et allemande."""
+        f = formule(institution)
+        connus = {formule(x) for t in (*(d.get(k, {}) for k in ("nom", "variante", "habitant", "capitale")), adjectifs) for x in t.get(langue, ())}
+        if COLLEES.search(f):
+            return any(len(x) >= 2 and x.removeprefix("ประเทศ") in f for x in connus)
+        # Les cas changent la fin du nom : « Ukrainy » vient de « Ukraina ».
+        return any(f" {x[: max(4, len(x) - 3)]}" in f" {f}" for x in connus if len(x) >= 4)
+
+    @staticmethod
+    def _relu(liste: set[tuple[str, str]], langue: str, forme: str, pays: str) -> bool:
+        return any((l, f) in liste for l in (langue, "*") for f in (forme, f"{forme}@{pays}"))
 
     @staticmethod
     def _piege(x: dict) -> dict:
@@ -282,8 +310,9 @@ class Juge:
         plie = plier(texte)
         if COLLEES.search(plie):
             i, tables = 0, (self.colles.get(langue, {}), self.colles.get("*", {}))
+            long_max = max(self.long_colle.get(langue, 2), self.long_colle.get("*", 2))
             while i < len(plie):
-                for n in range(min(14, len(plie) - i), 1, -1):
+                for n in range(min(long_max, len(plie) - i), 1, -1):
                     bout = plie[i:i + n]
                     pays = tables[0].get(bout) or tables[1].get(bout)
                     # En katakana, un nom ne commence ni ne finit au milieu d'un mot : « マリ » n'est pas dans « マリン ».
@@ -319,6 +348,7 @@ class Juge:
         return r
 
     def juger(self, titre: str, resume: str, langue: str) -> list[Avis]:
+        langue = LANGUES.get(langue, langue)
         ind = self.indices(titre, langue) + self.indices(resume, langue, True)
         if not ind:
             return []
@@ -350,9 +380,13 @@ class Juge:
                 # Un doute tombe si un autre indice, sans rapport avec le mot piégé, désigne le même pays.
                 autres = [f for f in formes if f not in {d for d, _ in doutes}]
                 reste = [] if any(formes[f] >= 0.3 for f in autres) else sorted({s for _, s in doutes})
-                fragile = len(formes) < 2 and all(x.sorte in FRAGILES or (x.sorte in ("capitale", "metonyme") and (langue, x.forme) in self.homonymes) for x in xs)
+                fragile = len(formes) < 2 and all(self._fragile(x, langue) for x in xs)
                 avis.append(Avis(pays, round(total, 3), xs, reste, fragile))
         return sorted(avis, key=lambda a: -a.poids)
+
+    def _fragile(self, x: Indice, langue: str) -> bool:
+        return (x.sorte in FRAGILES or self._relu(self.fragiles, langue, x.forme, x.pays)
+                or (langue in SANS_MOTS and len(x.forme) <= 4))
 
     def _confirmes(self, pays: str, texte: "Texte", langue: str) -> set[str]:
         """Les mots à plusieurs sens du titre (« Congo ») que le reste du texte rattache à ce pays (« Kinshasa »)."""
@@ -366,7 +400,7 @@ class Juge:
                 continue
             if not texte.contient(g["mot"]):
                 continue
-            touches = {x.forme for x in xs if x.forme in g["mot"] or g["mot"] in x.forme}
+            touches = {x.forme for x in xs if _dans(x.forme, g["mot"]) or _dans(g["mot"], x.forme)}
             if not touches:
                 continue
             if g["toujours"]:
@@ -375,7 +409,8 @@ class Juge:
             if any(texte.contient(m) for m in g["garde"]):
                 continue
             # Un piège de plusieurs mots (« Paris Agreement ») se reconnaît tout seul ; un mot nu demande un signe.
-            if any(texte.contient(m) for m in g["ecarte"]) or (" " in g["mot"] and all(g["mot"] != t for t in touches)):
+            signes = [m for m in g["ecarte"] if texte.contient(m) and (langue, m) not in self.vagues]
+            if signes or (" " in g["mot"] and all(g["mot"] != t for t in touches)):
                 ecartes |= touches
             else:
                 doutes += [(t, g["sens"]) for t in touches]

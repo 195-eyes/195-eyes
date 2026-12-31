@@ -36,3 +36,16 @@ Un fichier par pays et par territoire. Il aide à répondre à une seule questio
 - `a_part` : ce qui, pour ce pays, relève du sport, de la culture, du voyage ou du fait divers.
 
 Les codes de langue sont ceux d'ISO 639-1. `"*"` veut dire « toutes les langues ». Aucun nom de personne : les dirigeants viennent de Wikidata, à part.
+
+## Les mots relus à la main : `mots-trompeurs.json`
+
+`python chaine/referentiel/coherence.py <sortie.tsv> <articles.jsonl.gz>` compte, pour chaque mot qui désigne un pays, combien de fois la presse l'emploie, et combien de fois à côté d'un autre indice du même pays. Un vrai nom de pays est souvent accompagné. Un mot courant (« finne », trouver, en norvégien), jamais. Une personne ou une IA relit la liste, puis range :
+
+- `jamais` : ce mot ne désigne pas ce pays dans cette langue. `mot@XX` ne vise que le pays `XX` ; `"*"`, toutes les langues.
+- `fragiles` : il peut le désigner, mais pas à lui seul. Le second juge doit être plus certain.
+- `vagues` : des mots trop courants pour écarter ou garder un pays quand ils figurent dans un dossier de pièges.
+- `institutions_d_un_mot` : les seules institutions d'un seul mot, ou sans le nom de leur pays, que le tri accepte (« Bundestag »). « Bundesversammlung » n'y est pas : la Suisse et l'Allemagne ont la leur.
+
+## Les noms courts : `noms-cldr.json`
+
+Fabriqué par `python chaine/referentiel/cldr.py`, jamais modifié à la main. Wikidata donne souvent le nom officiel (« République populaire de Chine ») ; la presse écrit le nom court, celui d'Unicode CLDR.

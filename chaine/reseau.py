@@ -15,6 +15,7 @@ import urllib.parse
 AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
 MAXIMUM = 60 * 1024 * 1024
 RENVOIS = 5
+PERMIS = "/%:=&?~#+!$,;'@()*[]"
 # IPv6 qui cachent une adresse IPv4 : leur vraie destination ne se lit pas.
 _DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32")]
 
@@ -45,6 +46,9 @@ def verifier(url: str) -> str:
         raise Refus("adresse illisible") from e
     if p.scheme != "https" or not hote or p.username or p.password or port not in (None, 443) or re.search(r"[\x00-\x20\x7f]", url):
         raise Refus("adresse non permise")
+    with contextlib.suppress(ValueError):
+        ipaddress.ip_address(hote)
+        raise Refus("adresse non permise")  # un journal a un nom ; une adresse en chiffres n'est jamais la sienne
     try:
         adresses = {i[4][0] for i in socket.getaddrinfo(hote, 443, type=socket.SOCK_STREAM)}
     except (OSError, UnicodeError) as e:
@@ -89,8 +93,8 @@ def _couper(c: _Connexion) -> None:
 
 def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -> tuple[int, dict, bytes]:
     p = urllib.parse.urlsplit(url)
-    chemin = urllib.parse.quote(urllib.parse.urlunsplit(("", "", p.path or "/", p.query, "")), safe="/%:=&?~#+!$,;'@()*[]")
-    c = _Connexion(verifier(url), timeout=max(1.0, min(delai, fin - time.monotonic())))
+    chemin = urllib.parse.quote((p.path or "/") + (f"?{p.query}" if p.query else ""), safe=PERMIS)
+    c = _Connexion(verifier(url), 443, timeout=max(1.0, min(delai, fin - time.monotonic())))
     minuterie = threading.Timer(max(0.0, fin - time.monotonic()), _couper, [c])
     minuterie.daemon = True
     minuterie.start()
@@ -131,7 +135,9 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
                 if code == 200:
                     return contenu, tetes
                 if code in (301, 302, 303, 307, 308) and tetes.get("location"):
-                    suite = urllib.parse.urldefrag(urllib.parse.urljoin(suite, tetes["location"]))[0]
+                    # Les en-têtes arrivent lus en latin-1 : on retrouve les octets, puis on les code.
+                    ou = urllib.parse.quote(tetes["location"].strip().encode("latin-1", "replace"), safe=PERMIS)
+                    suite = urllib.parse.urldefrag(urllib.parse.urljoin(suite, ou))[0]
                     continue
                 break
             else:

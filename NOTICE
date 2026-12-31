@@ -9,3 +9,7 @@ name and your own logo for anything you build with this code.
 
 The site's own texts and its counts are published under CC BY 4.0. Press
 headlines belong to their publishers and are not covered by any license here.
+
+Country names in referentiel/pays.json and referentiel/noms-cldr.json come from
+the Unicode CLDR (Unicode License v3, full text in LICENSES/Unicode-3.0.txt).
+Names in referentiel/noms/ come from Wikidata (CC0 1.0).

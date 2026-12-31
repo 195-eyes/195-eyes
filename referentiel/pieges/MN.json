@@ -202,27 +202,6 @@
    ]
   },
   {
-   "mot": "内蒙古",
-   "langues": [
-    "zh"
-   ],
-   "sens": "la Mongolie-Intérieure chinoise",
-   "ecarte_si": [
-    "呼和浩特",
-    "包头",
-    "鄂尔多斯",
-    "自治区",
-    "伊利",
-    "蒙牛"
-   ],
-   "garde_si": [
-    "乌兰巴托",
-    "蒙古国",
-    "中蒙",
-    "蒙古总统"
-   ]
-  },
-  {
    "mot": "mongol",
    "langues": [
     "fr",
@@ -347,6 +326,26 @@
     "Khural",
     "Ulaanbaatar"
    ]
+  },
+  {
+   "mot": "内蒙古",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la région chinoise de Mongolie-Intérieure",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "內蒙古",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la région chinoise de Mongolie-Intérieure",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
   }
  ],
  "voisins": [

@@ -82,6 +82,12 @@ class Titres(unittest.TestCase):
             with self.subTest(avant):
                 self.assertEqual(titres.sans_enseigne(avant, "The Jamaica Example", "jamaicaexample.test", set()), "Un pont ferme")
 
+    def test_une_enseigne_qui_nomme_un_pays(self):
+        """« Exemple Maroc » est une partie du nom du média : elle part. « Maroc » tout seul est une rubrique : il reste."""
+        lieux = frozenset({"maroc"})
+        self.assertEqual(titres.sans_enseigne("Un grand pont ferme | Exemple Maroc", "Exemple Maroc Info", "x.test", set(), lieux), "Un grand pont ferme")
+        self.assertEqual(titres.sans_enseigne("Un pont ferme | Maroc", "Exemple Maroc Info", "x.test", set(), lieux), "Un pont ferme | Maroc")
+
     def test_un_tiret_utile_reste(self):
         t = "Accord Niger - Algérie sur le gaz"
         self.assertEqual(titres.sans_enseigne(t, "Le Journal Exemple", "exemple.test", set()), t)
@@ -124,7 +130,24 @@ class Gal(unittest.TestCase):
         d = gal.datetime.datetime(2026, 12, 30, 21, 45, tzinfo=gal.datetime.UTC)
         with mock.patch("reseau.lire", lire):
             articles, bilan = gal.collecter(d, d + gal.datetime.timedelta(minutes=5))
-        self.assertEqual((len(articles), bilan["fichiers"], bilan["absents"]), (2, 1, 1))
+        self.assertEqual((len(articles), bilan["fichiers"], bilan["absents"], bilan["partiel"]), (2, 1, 1, False))
+
+    def test_une_panne_partielle_se_dit(self):
+        """Un fichier sur quatre : on garde et on le dit. Un sur vingt : ce n'est plus une journée de presse."""
+        d = gal.datetime.datetime(2026, 12, 30, 0, 0, tzinfo=gal.datetime.UTC)
+
+        def un_sur(n):
+            vus = iter(range(10_000))
+
+            def lire(*_a, **_k):
+                if next(vus) % n:
+                    raise reseau.Refus("réponse 503", 503)
+                return gzip.compress(ligne()), {}
+            return lire
+        with mock.patch("reseau.lire", un_sur(4)):
+            self.assertTrue(gal.collecter(d, d + gal.datetime.timedelta(hours=5))[1]["partiel"])
+        with mock.patch("reseau.lire", un_sur(20)), self.assertRaises(SystemExit):
+            gal.collecter(d, d + gal.datetime.timedelta(hours=5))
 
     def test_doublons_et_seuil(self):
         """Le premier article lu reste ; à plus de la moitié de lignes écartées, la forme a changé."""

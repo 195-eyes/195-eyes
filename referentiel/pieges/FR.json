@@ -724,6 +724,46 @@
         "collectivité",
         "Antilles françaises"
       ]
+    },
+    {
+      "mot": "pháp luật",
+      "langues": [
+        "vi"
+      ],
+      "sens": "la loi",
+      "ecarte_si": [],
+      "garde_si": [],
+      "toujours": true
+    },
+    {
+      "mot": "pháp lý",
+      "langues": [
+        "vi"
+      ],
+      "sens": "« juridique »",
+      "ecarte_si": [],
+      "garde_si": [],
+      "toujours": true
+    },
+    {
+      "mot": "giải pháp",
+      "langues": [
+        "vi"
+      ],
+      "sens": "une solution",
+      "ecarte_si": [],
+      "garde_si": [],
+      "toujours": true
+    },
+    {
+      "mot": "biện pháp",
+      "langues": [
+        "vi"
+      ],
+      "sens": "une mesure",
+      "ecarte_si": [],
+      "garde_si": [],
+      "toujours": true
     }
   ],
   "voisins": [

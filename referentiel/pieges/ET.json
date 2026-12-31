@@ -1,0 +1,473 @@
+{
+ "code": "ET",
+ "surs": [
+  {
+   "mot": "Addis-Abeba",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Addis Ababa",
+   "langues": [
+    "en",
+    "de",
+    "id",
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أديس أبابا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "አዲስ አበባ",
+   "langues": [
+    "am"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Аддис-Абеба",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "亚的斯亚贝巴",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mekele",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "capitale du Tigré"
+  },
+  {
+   "mot": "Bahir Dar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Hawassa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Dire Dawa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lalibela",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville sainte aux églises creusées"
+  },
+  {
+   "mot": "Oromia",
+   "langues": [
+    "en",
+    "es",
+    "id"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Amhara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "TPLF",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "parti et mouvement armé du Tigré"
+  },
+  {
+   "mot": "Ethio Telecom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État"
+  },
+  {
+   "mot": "Ethiopian Airlines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne d'État"
+  },
+  {
+   "mot": "Grand Ethiopian Renaissance Dam",
+   "langues": [
+    "en"
+   ],
+   "quoi": "barrage sur le Nil Bleu"
+  },
+  {
+   "mot": "سد النهضة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "barrage de la Renaissance"
+  },
+  {
+   "mot": "复兴大坝",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "barrage de la Renaissance"
+  },
+  {
+   "mot": "ኢትዮጵያ",
+   "langues": [
+    "am",
+    "ti"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Эфиопия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "埃塞俄比亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Addis-Abeba",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement éthiopien",
+   "piege": "c'est aussi le siège de l'Union africaine : une réunion de l'UA ne concerne pas forcément l'Éthiopie"
+  },
+  {
+   "mot": "Addis Ababa",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement éthiopien",
+   "piege": "siège de l'Union africaine et de la commission économique de l'ONU pour l'Afrique"
+  },
+  {
+   "mot": "أديس أبابا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement éthiopien",
+   "piege": "siège de l'Union africaine"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Tigre",
+   "langues": [
+    "es",
+    "pt",
+    "fr",
+    "it"
+   ],
+   "sens": "le tigre (animal), la ville et le club de Tigre en Argentine",
+   "ecarte_si": [
+    "Boca",
+    "partido",
+    "gol",
+    "Buenos Aires",
+    "delta",
+    "zoo",
+    "felino",
+    "Libertadores"
+   ],
+   "garde_si": [
+    "Etiopía",
+    "Etiópia",
+    "Éthiopie",
+    "Mekele",
+    "Eritrea"
+   ]
+  },
+  {
+   "mot": "Omo",
+   "langues": [
+    "fr",
+    "en",
+    "pt",
+    "de",
+    "tr",
+    "id",
+    "ar"
+   ],
+   "sens": "marque de lessive ; l'Omo est aussi un fleuve éthiopien",
+   "ecarte_si": [
+    "lessive",
+    "detergent",
+    "Unilever",
+    "sabão",
+    "deterjen",
+    "washing"
+   ],
+   "garde_si": [
+    "Éthiopie",
+    "Ethiopia",
+    "vallée",
+    "tribus",
+    "Turkana"
+   ]
+  },
+  {
+   "mot": "Fano",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "sens": "ville italienne des Marches ; les Fano sont une milice amhara",
+   "ecarte_si": [
+    "Pesaro",
+    "Marche",
+    "comune",
+    "carnevale",
+    "Ancona",
+    "sindaco"
+   ],
+   "garde_si": [
+    "Amhara",
+    "Ethiopia",
+    "Etiopia",
+    "militia"
+   ]
+  },
+  {
+   "mot": "Harar",
+   "langues": [
+    "fr",
+    "en",
+    "id",
+    "ar"
+   ],
+   "sens": "café Harar, et prénom ou nom ailleurs",
+   "ecarte_si": [
+    "café",
+    "coffee",
+    "roast",
+    "arabica",
+    "torréfaction",
+    "tasting notes"
+   ],
+   "garde_si": [
+    "Éthiopie",
+    "Ethiopia",
+    "Oromia",
+    "Jugol"
+   ]
+  },
+  {
+   "mot": "Abyssinian",
+   "langues": [
+    "en",
+    "de",
+    "ja"
+   ],
+   "sens": "race de chat (abyssin), et cobaye abyssinien",
+   "ecarte_si": [
+    "cat",
+    "breed",
+    "kitten",
+    "guinea pig",
+    "feline",
+    "Katze"
+   ],
+   "garde_si": [
+    "Ethiopia",
+    "Emperor",
+    "Italian invasion",
+    "Addis Ababa"
+   ]
+  },
+  {
+   "mot": "abyssin",
+   "langues": [
+    "fr"
+   ],
+   "sens": "chat abyssin ou cochon d'Inde abyssinien",
+   "ecarte_si": [
+    "chat",
+    "race",
+    "chaton",
+    "félin",
+    "élevage",
+    "cobaye"
+   ],
+   "garde_si": [
+    "Éthiopie",
+    "Ethiopia",
+    "Addis Ababa",
+    "Oromia"
+   ]
+  },
+  {
+   "mot": "Blue Nile",
+   "langues": [
+    "en"
+   ],
+   "sens": "joaillier en ligne américain, groupe de musique écossais",
+   "ecarte_si": [
+    "diamond",
+    "ring",
+    "jewelry",
+    "jeweler",
+    "album",
+    "band"
+   ],
+   "garde_si": [
+    "Ethiopia",
+    "dam",
+    "Sudan",
+    "Egypt",
+    "river"
+   ]
+  },
+  {
+   "mot": "Ethiopian",
+   "langues": [
+    "en"
+   ],
+   "sens": "café d'origine éthiopienne et cuisine dans des articles de consommation",
+   "ecarte_si": [
+    "restaurant",
+    "injera",
+    "coffee",
+    "roast",
+    "brew",
+    "recipe",
+    "menu"
+   ],
+   "garde_si": [
+    "Addis",
+    "Tigray",
+    "Amhara",
+    "Ethiopia"
+   ]
+  },
+  {
+   "mot": "birra",
+   "langues": [
+    "it",
+    "sq",
+    "sr"
+   ],
+   "sens": "« bière » ; le birr est la monnaie éthiopienne",
+   "ecarte_si": [
+    "artigianale",
+    "pub",
+    "luppolo",
+    "bevanda",
+    "festival"
+   ],
+   "garde_si": [
+    "Etiopia",
+    "Addis",
+    "svalutazione",
+    "cambio"
+   ]
+  },
+  {
+   "mot": "OLA",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "application de taxi indienne, Ola, et « vague » en espagnol ; l'OLA est l'Armée de libération oromo",
+   "ecarte_si": [
+    "cab",
+    "scooter",
+    "electric",
+    "de calor",
+    "holà",
+    "app"
+   ],
+   "garde_si": [
+    "Oromo",
+    "Oromia",
+    "Ethiopia",
+    "insurgents"
+   ]
+  },
+  {
+   "mot": "Adwa",
+   "langues": [
+    "en",
+    "ar"
+   ],
+   "sens": "bataille d'Adoua, mais « أضواء » (lumières) en arabe se translittère adwa",
+   "ecarte_si": [
+    "adwaa",
+    "lights",
+    "magazine",
+    "neighbourhood"
+   ],
+   "garde_si": [
+    "Ethiopia",
+    "victory",
+    "1896",
+    "Italy"
+   ]
+  }
+ ],
+ "voisins": [
+  "ER",
+  "DJ",
+  "SO",
+  "KE",
+  "SS",
+  "SD"
+ ],
+ "a_part": [
+  "coureurs de fond et marathons",
+  "café d'origine éthiopienne",
+  "cuisine éthiopienne (injera)",
+  "Lalibela et voyages touristiques",
+  "calendrier et nouvel an éthiopiens"
+ ]
+}

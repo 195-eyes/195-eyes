@@ -1,0 +1,473 @@
+{
+ "code": "CL",
+ "surs": [
+  {
+   "mot": "Antofagasta",
+   "langues": [
+    "es",
+    "fr",
+    "pt"
+   ],
+   "quoi": "ville et région du cuivre"
+  },
+  {
+   "mot": "Iquique",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Temuco",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "La Araucanía",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région mapuche"
+  },
+  {
+   "mot": "Biobío",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région et fleuve"
+  },
+  {
+   "mot": "Rancagua",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Coquimbo",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Viña del Mar",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Chiloé",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Codelco",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie d'État du cuivre"
+  },
+  {
+   "mot": "Carabineros de Chile",
+   "langues": [
+    "es"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Cochilco",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "commission du cuivre"
+  },
+  {
+   "mot": "peso chileno",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "圣地亚哥政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement chilien"
+  },
+  {
+   "mot": "智利国家铜业公司",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "compagnie d'État du cuivre"
+  },
+  {
+   "mot": "سانتياغو دي تشيلي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Сантьяго-де-Чили",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "サンティアゴ・デ・チレ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Santiago du Chili",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Santiago de Chile",
+   "langues": [
+    "es",
+    "en",
+    "de",
+    "pt"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Santiago",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement chilien",
+   "piege": "Santiago existe en Espagne (Compostelle), au Cap-Vert, en République dominicaine, à Cuba ; c'est aussi un prénom"
+  },
+  {
+   "mot": "La Moneda",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "la présidence chilienne",
+   "piege": "moneda veut dire monnaie en espagnol"
+  },
+  {
+   "mot": "Valparaíso",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "le Congrès chilien",
+   "piege": "Valparaiso est aussi une ville de l'Indiana"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "chile",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "piment",
+   "ecarte_si": [
+    "salsa",
+    "receta",
+    "chiles en nogada",
+    "pepper",
+    "serrano",
+    "habanero",
+    "picante",
+    "con carne"
+   ],
+   "garde_si": [
+    "Santiago de Chile",
+    "chileno",
+    "La Moneda",
+    "Codelco"
+   ]
+  },
+  {
+   "mot": "chili",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "nl"
+   ],
+   "sens": "piment ou plat épicé",
+   "ecarte_si": [
+    "recipe",
+    "recette",
+    "sauce",
+    "pepper",
+    "con carne",
+    "cook-off",
+    "Scoville",
+    "restaurant"
+   ],
+   "garde_si": [
+    "Santiago",
+    "chilien",
+    "cuivre",
+    "Boric"
+   ]
+  },
+  {
+   "mot": "Chili's",
+   "langues": [
+    "en"
+   ],
+   "sens": "chaîne de restaurants",
+   "ecarte_si": [
+    "restaurant",
+    "menu",
+    "Brinker",
+    "burger",
+    "waitress"
+   ],
+   "garde_si": [
+    "Chile",
+    "Santiago",
+    "Chilean",
+    "copper"
+   ]
+  },
+  {
+   "mot": "chilly",
+   "langues": [
+    "en"
+   ],
+   "sens": "froid, homophone anglais",
+   "ecarte_si": [
+    "weather",
+    "morning",
+    "reception",
+    "temperatures"
+   ],
+   "garde_si": [
+    "Santiago",
+    "Chilean",
+    "Andes",
+    "Atacama"
+   ]
+  },
+  {
+   "mot": "Santiago",
+   "langues": [
+    "es",
+    "en",
+    "pt",
+    "fr"
+   ],
+   "sens": "Saint-Jacques-de-Compostelle, Santiago de Cuba ou des Caraïbes, prénom",
+   "ecarte_si": [
+    "Compostela",
+    "Galicia",
+    "camino",
+    "Cuba",
+    "Cabo Verde",
+    "Caballeros",
+    "Bernabéu",
+    "del Estero"
+   ],
+   "garde_si": [
+    "Chile",
+    "chileno",
+    "Región Metropolitana",
+    "La Moneda"
+   ]
+  },
+  {
+   "mot": "Concepción",
+   "langues": [
+    "es"
+   ],
+   "sens": "prénom, ville du Paraguay, du Venezuela et d'ailleurs",
+   "ecarte_si": [
+    "Paraguay",
+    "Inmaculada",
+    "Tucumán",
+    "La Concepción",
+    "Entre Ríos"
+   ],
+   "garde_si": [
+    "Biobío",
+    "Chile",
+    "Talcahuano",
+    "chileno"
+   ]
+  },
+  {
+   "mot": "Valparaiso",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville universitaire de l'Indiana",
+   "ecarte_si": [
+    "Indiana",
+    "Porter County",
+    "university",
+    "Beacons",
+    "Nebraska"
+   ],
+   "garde_si": [
+    "Chile",
+    "Chilean",
+    "port",
+    "Congress"
+   ]
+  },
+  {
+   "mot": "Antofagasta plc",
+   "langues": [
+    "en"
+   ],
+   "sens": "groupe minier coté à Londres",
+   "ecarte_si": [
+    "shares",
+    "FTSE",
+    "London",
+    "dividend",
+    "broker",
+    "rating"
+   ],
+   "garde_si": [
+    "Chile",
+    "Los Pelambres",
+    "Centinela",
+    "Chilean"
+   ]
+  },
+  {
+   "mot": "Frente Amplio",
+   "langues": [
+    "es"
+   ],
+   "sens": "coalition de l'Uruguay, du Pérou, du Costa Rica et d'ailleurs",
+   "ecarte_si": [
+    "Uruguay",
+    "Montevideo",
+    "Perú",
+    "Costa Rica",
+    "República Dominicana"
+   ],
+   "garde_si": [
+    "Chile",
+    "La Moneda",
+    "diputados chilenos",
+    "Santiago de Chile"
+   ]
+  },
+  {
+   "mot": "Magallanes",
+   "langues": [
+    "es"
+   ],
+   "sens": "le navigateur Magellan, un nom de famille ou un club",
+   "ecarte_si": [
+    "navegante",
+    "expedición",
+    "Elcano",
+    "Filipinas",
+    "Navegantes del Magallanes",
+    "béisbol"
+   ],
+   "garde_si": [
+    "región",
+    "Punta Arenas",
+    "Chile",
+    "Antártica chilena"
+   ]
+  },
+  {
+   "mot": "チリ",
+   "langues": [
+    "ja"
+   ],
+   "sens": "piment, poussière ou le Chili",
+   "ecarte_si": [
+    "チリソース",
+    "料理",
+    "辛い",
+    "ちり紙"
+   ],
+   "garde_si": [
+    "サンティアゴ",
+    "銅",
+    "大統領",
+    "津波"
+   ]
+  },
+  {
+   "mot": "Чили",
+   "langues": [
+    "ru"
+   ],
+   "sens": "piment dans les recettes",
+   "ecarte_si": [
+    "перец",
+    "соус",
+    "рецепт",
+    "острый"
+   ],
+   "garde_si": [
+    "Сантьяго",
+    "чилийский",
+    "медь",
+    "президент Чили"
+   ]
+  }
+ ],
+ "voisins": [
+  "AR",
+  "PE",
+  "BO"
+ ],
+ "a_part": [
+  "le vin chilien",
+  "le désert d'Atacama et les observatoires",
+  "la Patagonie pour le voyage",
+  "l'île de Pâques",
+  "l'équipe de football"
+ ]
+}

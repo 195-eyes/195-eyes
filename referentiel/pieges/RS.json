@@ -1,0 +1,377 @@
+{
+ "code": "RS",
+ "surs": [
+  {
+   "mot": "Belgrade",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Beograd",
+   "langues": [
+    "sr",
+    "hr",
+    "sl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Београд",
+   "langues": [
+    "sr",
+    "mk"
+   ],
+   "quoi": "capitale en cyrillique"
+  },
+  {
+   "mot": "Белград",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Belgrado",
+   "langues": [
+    "es",
+    "it",
+    "pt",
+    "nl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Belgrad",
+   "langues": [
+    "de",
+    "tr",
+    "pl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بلغراد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "贝尔格莱德",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Novi Sad",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Нови Сад",
+   "langues": [
+    "sr",
+    "ru"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Kragujevac",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville industrielle"
+  },
+  {
+   "mot": "Subotica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Vojvodina",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province autonome"
+  },
+  {
+   "mot": "Voïvodine",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "province autonome"
+  },
+  {
+   "mot": "Šumadija",
+   "langues": [
+    "sr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Skupština Srbije",
+   "langues": [
+    "sr"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Srbijagas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État de gaz"
+  },
+  {
+   "mot": "Elektroprivreda Srbije",
+   "langues": [
+    "sr",
+    "en"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Telekom Srbija",
+   "langues": [
+    "*"
+   ],
+   "quoi": "opérateur public"
+  },
+  {
+   "mot": "Србија",
+   "langues": [
+    "sr",
+    "mk"
+   ],
+   "quoi": "nom du pays en cyrillique"
+  },
+  {
+   "mot": "塞尔维亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sırbistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Belgrade",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le gouvernement serbe",
+   "piege": "Villes et quartiers du même nom aux États-Unis, au Canada et à Londres."
+  },
+  {
+   "mot": "Andrićev venac",
+   "langues": [
+    "sr"
+   ],
+   "sens": "la présidence serbe",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Belgrade, Montana",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "Belgrade dans le Montana ou le Maine, et autres lieux du même nom",
+   "ecarte_si": [
+    "Montana",
+    "Bozeman",
+    "Maine",
+    "Minnesota",
+    "Namur",
+    "Belgrade Road",
+    "Belgrade Theatre"
+   ],
+   "garde_si": [
+    "Serbia",
+    "Serbie",
+    "Kosovo",
+    "dinar"
+   ]
+  },
+  {
+   "mot": "Sorbs",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "les Sorabes, minorité slave d'Allemagne (Serben / Sorben)",
+   "ecarte_si": [
+    "Lusace",
+    "Lausitz",
+    "Bautzen",
+    "Cottbus",
+    "Sorbian",
+    "sorabe"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "serbe",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "sens": "les Serbes de Bosnie, du Kosovo ou de Croatie, qui parlent d'un autre pays",
+   "ecarte_si": [
+    "Banja Luka",
+    "Republika Srpska",
+    "Mitrovica",
+    "Bosnie",
+    "Sarajevo",
+    "Knin"
+   ],
+   "garde_si": [
+    "Belgrade",
+    "Serbia",
+    "Serbie",
+    "dinar"
+   ]
+  },
+  {
+   "mot": "Siberia",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "la Sibérie, qui ressemble à Serbia à la faute de frappe près",
+   "ecarte_si": [
+    "Russia",
+    "Novosibirsk",
+    "Yakutia",
+    "permafrost",
+    "taiga",
+    "Krasnoyarsk"
+   ],
+   "garde_si": [
+    "Belgrade",
+    "Balkans",
+    "Kosovo",
+    "dinar"
+   ]
+  },
+  {
+   "mot": "صربيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "à ne pas confondre avec Sibérie (سيبيريا)",
+   "ecarte_si": [
+    "سيبيريا",
+    "روسيا",
+    "ثلوج",
+    "الصقيع"
+   ],
+   "garde_si": [
+    "بلغراد",
+    "البلقان",
+    "كوسوفو",
+    "dinar"
+   ]
+  },
+  {
+   "mot": "Servia",
+   "langues": [
+    "en",
+    "pt",
+    "es",
+    "el"
+   ],
+   "sens": "ancienne graphie, ville grecque de Servia, ou forme du verbe servir en portugais",
+   "ecarte_si": [
+    "Kozani",
+    "Grèce",
+    "servia para",
+    "comida",
+    "que servia"
+   ],
+   "garde_si": [
+    "Belgrade",
+    "Belgrado",
+    "Balkans",
+    "Kosovo"
+   ]
+  },
+  {
+   "mot": "Crvena zvezda",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club Étoile rouge de Belgrade, qui relève du sport",
+   "ecarte_si": [
+    "Partizan",
+    "match",
+    "Euroleague",
+    "Champions League",
+    "basket",
+    "gol"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Vojvoda",
+   "langues": [
+    "*"
+   ],
+   "sens": "titre ou nom de famille slave",
+   "ecarte_si": [
+    "trainer",
+    "coach",
+    "match",
+    "chetnik"
+   ],
+   "garde_si": [
+    "Novi Sad",
+    "pokrajina",
+    "Srbija",
+    "Beograd"
+   ]
+  }
+ ],
+ "voisins": [
+  "XK",
+  "BA",
+  "ME",
+  "HR",
+  "MK",
+  "HU",
+  "RO",
+  "BG"
+ ],
+ "a_part": [
+  "le tennis",
+  "le basket et le football",
+  "le volley et le water-polo",
+  "le festival Exit de Novi Sad",
+  "les supporters",
+  "les faits divers impliquant des Serbes à l'étranger"
+ ]
+}

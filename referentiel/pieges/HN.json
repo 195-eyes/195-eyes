@@ -1,0 +1,374 @@
+{
+ "code": "HN",
+ "surs": [
+  {
+   "mot": "Tegucigalpa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "San Pedro Sula",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Comayagüela",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville jumelle de la capitale"
+  },
+  {
+   "mot": "Choluteca",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Comayagua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Puerto Cortés",
+   "langues": [
+    "es"
+   ],
+   "quoi": "principal port"
+  },
+  {
+   "mot": "Olancho",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Intibucá",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Lempira",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Partido Libre",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti Liberté et refondation"
+  },
+  {
+   "mot": "Hondutel",
+   "langues": [
+    "*"
+   ],
+   "quoi": "téléphonie publique"
+  },
+  {
+   "mot": "ENEE",
+   "langues": [
+    "es"
+   ],
+   "quoi": "compagnie publique d'électricité"
+  },
+  {
+   "mot": "Bajo Aguán",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "région de conflits agraires"
+  },
+  {
+   "mot": "La Mosquitia",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "région de l'est (débordant au Nicaragua)"
+  },
+  {
+   "mot": "Palmerola",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "base aérienne et aéroport"
+  },
+  {
+   "mot": "洪都拉斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ホンジュラス",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Гондурас",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "تيغوسيغالبا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Тегусигальпа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tegucigalpa",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement hondurien",
+   "piege": ""
+  },
+  {
+   "mot": "Casa Presidencial de Honduras",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence hondurienne",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Honduras",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "quartiers et rues d'autres pays portant ce nom",
+   "ecarte_si": [
+    "calle Honduras",
+    "Palermo",
+    "avenida Honduras",
+    "barrio"
+   ],
+   "garde_si": [
+    "Tegucigalpa",
+    "Congreso Nacional",
+    "Libre",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "British Honduras",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancien nom du Belize",
+   "ecarte_si": [
+    "Belize",
+    "colonial",
+    "history",
+    "archive"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Cortés",
+   "langues": [
+    "es"
+   ],
+   "sens": "nom de famille courant, conquistador ou adjectif « poli »",
+   "ecarte_si": [
+    "conquista",
+    "Cortes de",
+    "parlamento",
+    "cortés y"
+   ],
+   "garde_si": [
+    "Puerto Cortés",
+    "San Pedro Sula",
+    "Tegucigalpa",
+    "Comayagüela"
+   ]
+  },
+  {
+   "mot": "Colón",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville du Panama, monnaie, théâtre de Buenos Aires ou navigateur",
+   "ecarte_si": [
+    "Teatro Colón",
+    "Panamá",
+    "Zona Libre",
+    "colones"
+   ],
+   "garde_si": [
+    "Trujillo",
+    "Aguán",
+    "Tegucigalpa",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "La Paz",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "capitale de la Bolivie et ville de Basse-Californie",
+   "ecarte_si": [
+    "Bolivia",
+    "El Alto",
+    "Baja California",
+    "Sucre"
+   ],
+   "garde_si": [
+    "Comayagua",
+    "departamento de La Paz",
+    "Tegucigalpa",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "Copán",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "sites mayas, mais aussi immeuble de São Paulo",
+   "ecarte_si": [
+    "São Paulo",
+    "Edifício Copan",
+    "edifício",
+    "Sé"
+   ],
+   "garde_si": [
+    "Santa Rosa de Copán",
+    "ruinas",
+    "Tegucigalpa",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "Roatán",
+   "langues": [
+    "*"
+   ],
+   "sens": "île surtout citée pour les vacances",
+   "ecarte_si": [
+    "cruise",
+    "resort",
+    "diving",
+    "crucero",
+    "vacation"
+   ],
+   "garde_si": [
+    "gobierno",
+    "Tegucigalpa",
+    "Próspera",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "Atlántida",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "le mythe de l'Atlantide ou une station balnéaire d'Uruguay",
+   "ecarte_si": [
+    "mito",
+    "sumergida",
+    "Uruguay",
+    "Canelones"
+   ],
+   "garde_si": [
+    "La Ceiba",
+    "Tela",
+    "Tegucigalpa",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "Trujillo",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville du Pérou, ville d'Espagne et nom de famille",
+   "ecarte_si": [
+    "Perú",
+    "La Libertad",
+    "Cáceres",
+    "Extremadura",
+    "Venezuela"
+   ],
+   "garde_si": [
+    "Colón",
+    "Honduras",
+    "Tegucigalpa",
+    "San Pedro Sula"
+   ]
+  },
+  {
+   "mot": "洪都",
+   "langues": [
+    "zh"
+   ],
+   "sens": "abréviation de la ville de Nanchang",
+   "ecarte_si": [
+    "南昌",
+    "洪都航空",
+    "航空工业",
+    "江西"
+   ],
+   "garde_si": [
+    "特古西加尔巴",
+    "Tegucigalpa",
+    "San Pedro Sula",
+    "Comayagüela"
+   ]
+  }
+ ],
+ "voisins": [
+  "GT",
+  "SV",
+  "NI",
+  "BZ"
+ ],
+ "a_part": [
+  "les caravanes de migrants citées depuis d'autres pays",
+  "le football de la Liga Nacional",
+  "la plongée à Roatán",
+  "les ruines de Copán"
+ ]
+}

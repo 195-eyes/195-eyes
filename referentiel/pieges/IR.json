@@ -1,0 +1,465 @@
+{
+ "code": "IR",
+ "surs": [
+  {
+   "mot": "Téhéran",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tehran",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Teherán",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Teerã",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Тегеран",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "طهران",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "تهران",
+   "langues": [
+    "fa",
+    "ur"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "德黑兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tahran",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ispahan, Iran",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville précisée"
+  },
+  {
+   "mot": "Isfahan",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Mashhad",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Tabriz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Chiraz, Iran",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville précisée"
+  },
+  {
+   "mot": "Kharg",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "île pétrolière"
+  },
+  {
+   "mot": "Bandar Abbas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Natanz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site nucléaire"
+  },
+  {
+   "mot": "Fordow",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site nucléaire"
+  },
+  {
+   "mot": "Pasdaran",
+   "langues": [
+    "fr",
+    "es",
+    "de",
+    "it"
+   ],
+   "quoi": "Gardiens de la révolution"
+  },
+  {
+   "mot": "IRGC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "Gardiens de la révolution"
+  },
+  {
+   "mot": "toman",
+   "langues": [
+    "en",
+    "fr",
+    "fa-Latn"
+   ],
+   "quoi": "unité monétaire courante"
+  },
+  {
+   "mot": "ایران",
+   "langues": [
+    "fa",
+    "ur"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Иран",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "伊朗",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Téhéran",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement iranien",
+   "piege": ""
+  },
+  {
+   "mot": "Tehran",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement iranien",
+   "piege": ""
+  },
+  {
+   "mot": "Qom",
+   "langues": [
+    "en",
+    "fr",
+    "fa"
+   ],
+   "sens": "le clergé chiite iranien",
+   "piege": "Nom court, parfois sigle."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Iran",
+   "langues": [
+    "es",
+    "pt",
+    "tr",
+    "id"
+   ],
+   "sens": "formes verbales ou mots courts : « irán » est le futur du verbe aller en espagnol",
+   "ecarte_si": [
+    "a la",
+    "mañana",
+    "juntos",
+    "al cine",
+    "de vacaciones"
+   ],
+   "garde_si": [
+    "Teherán",
+    "nuclear",
+    "ayatolá",
+    "régimen"
+   ]
+  },
+  {
+   "mot": "Irán",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "prénom ou nom de famille (Iran, Irán, Irã)",
+   "ecarte_si": [
+    "actor",
+    "cantante",
+    "jugador",
+    "vereador",
+    "deputado"
+   ],
+   "garde_si": [
+    "Teherán",
+    "Tehran",
+    "nuclear",
+    "sanctions"
+   ]
+  },
+  {
+   "mot": "Iraq",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "l'Irak, très proche dans toutes les langues",
+   "ecarte_si": [
+    "Baghdad",
+    "Erbil",
+    "Basra",
+    "Kurdistan Region",
+    "Iraqi"
+   ],
+   "garde_si": [
+    "Tehran",
+    "IRGC",
+    "nuclear",
+    "Iran"
+   ]
+  },
+  {
+   "mot": "Persian",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le chat persan, le tapis persan, le golfe Persique pris comme lieu",
+   "ecarte_si": [
+    "cat",
+    "chat",
+    "rug",
+    "carpet",
+    "tapis",
+    "Persian Gulf",
+    "kitten"
+   ],
+   "garde_si": [
+    "Tehran",
+    "Iran",
+    "regime",
+    "طهران"
+   ]
+  },
+  {
+   "mot": "IRAN",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "sigle sans rapport : révision « inspect and repair as necessary » en aéronautique",
+   "ecarte_si": [
+    "maintenance",
+    "overhaul",
+    "aircraft",
+    "inspect and repair"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Perse",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "la Perse antique, ou le prénom et la nuance de bleu",
+   "ecarte_si": [
+    "antique",
+    "Achéménides",
+    "roman",
+    "bleu",
+    "musée"
+   ],
+   "garde_si": [
+    "Téhéran",
+    "Iran",
+    "nucléaire",
+    "Iranien"
+   ]
+  },
+  {
+   "mot": "Shiraz",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "le cépage syrah appelé shiraz",
+   "ecarte_si": [
+    "wine",
+    "vineyard",
+    "Barossa",
+    "vintage",
+    "bottle",
+    "winery"
+   ],
+   "garde_si": [
+    "Iran",
+    "Fars",
+    "protest",
+    "Tehran"
+   ]
+  },
+  {
+   "mot": "rose Ispahan",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "variété de rose, parfum, pâtisserie à la rose et au litchi",
+   "ecarte_si": [
+    "rose",
+    "Ispahan",
+    "pâtisserie",
+    "macaron",
+    "parfum",
+    "litchi"
+   ],
+   "garde_si": [
+    "nuclear",
+    "Iran",
+    "strike",
+    "Tehran"
+   ]
+  },
+  {
+   "mot": "Tabriz rug",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "tapis de Tabriz et noms de commerces",
+   "ecarte_si": [
+    "rug",
+    "carpet",
+    "auction",
+    "tapis",
+    "restaurant"
+   ],
+   "garde_si": [
+    "Iran",
+    "governor",
+    "protest",
+    "Tehran"
+   ]
+  },
+  {
+   "mot": "Iran",
+   "langues": [
+    "fr",
+    "en",
+    "id"
+   ],
+   "sens": "à ne pas confondre avec Irun en Espagne ou Iringa en Tanzanie",
+   "ecarte_si": [
+    "Irun",
+    "Gipuzkoa",
+    "Iringa",
+    "Bidasoa",
+    "Real Unión"
+   ],
+   "garde_si": [
+    "Teherán",
+    "Tehran",
+    "nucléaire",
+    "Iran nucléaire"
+   ]
+  },
+  {
+   "mot": "عيران",
+   "langues": [
+    "ar",
+    "fa",
+    "tr"
+   ],
+   "sens": "boisson au yaourt et village au nom proche d'Iran",
+   "ecarte_si": [
+    "لبن",
+    "شراب",
+    "ayran",
+    "recette"
+   ],
+   "garde_si": [
+    "طهران",
+    "الحرس الثوري",
+    "النووي",
+    "Tehran"
+   ]
+  }
+ ],
+ "voisins": [
+  "IQ",
+  "AF",
+  "AZ",
+  "TR",
+  "PK",
+  "AM"
+ ],
+ "a_part": [
+  "le football et la lutte",
+  "le cinéma iranien",
+  "la poésie et la calligraphie",
+  "le safran, le caviar et les tapis",
+  "la diaspora dans les faits divers"
+ ]
+}

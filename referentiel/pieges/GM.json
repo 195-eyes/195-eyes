@@ -1,0 +1,321 @@
+{
+ "code": "GM",
+ "surs": [
+  {
+   "mot": "Banjul",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Serekunda",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Brikama",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bakau",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Farafenni",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Janjanbureh",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de l'intérieur"
+  },
+  {
+   "mot": "Basse Santa Su",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Kanilai",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "village et résidence dans le sud"
+  },
+  {
+   "mot": "Gunjur",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de pêche"
+  },
+  {
+   "mot": "NAWEC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise publique d'eau et d'électricité"
+  },
+  {
+   "mot": "Mansa Konko",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chef-lieu régional"
+  },
+  {
+   "mot": "Brusubi",
+   "langues": [
+    "en"
+   ],
+   "quoi": "quartier du grand Banjul"
+  },
+  {
+   "mot": "بانجول",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Banjul"
+  },
+  {
+   "mot": "班珠尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Banjul"
+  },
+  {
+   "mot": "Банжул",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Banjul"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Banjul",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement gambien",
+   "piege": "Nom aussi d'accords signés dans la ville (Charte de Banjul)."
+  },
+  {
+   "mot": "State House",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence gambienne",
+   "piege": "Beaucoup de pays anglophones ont une State House."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "gambiarra",
+   "langues": [
+    "pt"
+   ],
+   "sens": "bricolage de fortune en portugais du Brésil",
+   "ecarte_si": [
+    "gato",
+    "luz",
+    "energia",
+    "improviso",
+    "conserto",
+    "fiação"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Gambier",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "les îles Gambier en Polynésie ou des lieux de ce nom",
+   "ecarte_si": [
+    "Polynésie",
+    "Tahiti",
+    "Mangareva",
+    "Ohio",
+    "Mount Gambier",
+    "Australia"
+   ],
+   "garde_si": [
+    "Banjul",
+    "West Africa",
+    "Senegambia",
+    "Serekunda"
+   ]
+  },
+  {
+   "mot": "Gambian pouched rat",
+   "langues": [
+    "en"
+   ],
+   "sens": "un animal (cricétome), souvent dressé au déminage",
+   "ecarte_si": [
+    "rat",
+    "rodent",
+    "landmine",
+    "Florida",
+    "Tanzania",
+    "APOPO"
+   ],
+   "garde_si": [
+    "Banjul",
+    "government",
+    "The Gambia",
+    "president"
+   ]
+  },
+  {
+   "mot": "Zambia",
+   "langues": [
+    "*"
+   ],
+   "sens": "la Zambie, confondue par faute de frappe ou de lecture",
+   "ecarte_si": [
+    "Lusaka",
+    "copper",
+    "cuivre",
+    "Zambezi",
+    "Kwacha",
+    "赞比亚",
+    "Замбия",
+    "زامبيا"
+   ],
+   "garde_si": [
+    "Banjul",
+    "Senegal",
+    "Serekunda",
+    "冈比亚"
+   ]
+  },
+  {
+   "mot": "Gambela",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "région d'Éthiopie",
+   "ecarte_si": [
+    "Ethiopia",
+    "Éthiopie",
+    "South Sudan",
+    "Nuer",
+    "Anuak",
+    "Addis"
+   ],
+   "garde_si": [
+    "Banjul",
+    "Senegambia",
+    "Serekunda",
+    "Barrow"
+   ]
+  },
+  {
+   "mot": "Senegambia",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la région commune au Sénégal et à la Gambie, ou un quartier touristique",
+   "ecarte_si": [
+    "confederation",
+    "stone circles",
+    "region",
+    "histoire",
+    "megaliths"
+   ],
+   "garde_si": [
+    "Banjul",
+    "Kololi",
+    "government",
+    "strip"
+   ]
+  },
+  {
+   "mot": "gambit",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "un coup ou une manœuvre (gambit)",
+   "ecarte_si": [
+    "chess",
+    "échecs",
+    "opening",
+    "Queen's",
+    "manœuvre",
+    "Netflix"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Gambia River",
+   "langues": [
+    "en"
+   ],
+   "sens": "le fleuve, qui traverse aussi le Sénégal et la Guinée",
+   "ecarte_si": [
+    "Guinea",
+    "Kedougou",
+    "Niokolo",
+    "dam",
+    "OMVG",
+    "source"
+   ],
+   "garde_si": [
+    "Banjul",
+    "ferry",
+    "Banjul Barra",
+    "bridge government"
+   ]
+  }
+ ],
+ "voisins": [
+  "SN",
+  "ZM"
+ ],
+ "a_part": [
+  "le tourisme balnéaire d'hiver",
+  "la lutte traditionnelle",
+  "les traversées de migrants vues comme fait divers",
+  "l'histoire de Kunta Kinteh",
+  "l'observation des oiseaux"
+ ]
+}

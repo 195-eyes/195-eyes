@@ -1,0 +1,368 @@
+{
+ "code": "BF",
+ "surs": [
+  {
+   "mot": "Ouagadougou",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ouaga",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "surnom de la capitale"
+  },
+  {
+   "mot": "Bobo-Dioulasso",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Koudougou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ouahigouya",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Banfora",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Dédougou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tenkodogo",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Djibo",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du Sahel"
+  },
+  {
+   "mot": "Barsalogho",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "commune du centre-nord"
+  },
+  {
+   "mot": "Solenzo",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Sonabel",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "société publique d'électricité"
+  },
+  {
+   "mot": "Sonabhy",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "société publique d'hydrocarbures"
+  },
+  {
+   "mot": "burkinabè",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "Burkinabe",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "واغادوغو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Ouagadougou"
+  },
+  {
+   "mot": "布基纳法索",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "瓦加杜古",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Ouagadougou"
+  },
+  {
+   "mot": "Уагадугу",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Ouagadougou"
+  },
+  {
+   "mot": "Буркина-Фасо",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ouagadougou",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement burkinabè",
+   "piege": ""
+  },
+  {
+   "mot": "Kosyam",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le palais présidentiel",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Kaya",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille turc et prénom, ville burkinabè",
+   "ecarte_si": [
+    "Türkiye",
+    "milletvekili",
+    "toast",
+    "Istanbul",
+    "footballer",
+    "Scodelario",
+    "jam"
+   ],
+   "garde_si": [
+    "Burkina",
+    "Ouagadougou",
+    "Sahel",
+    "jihadistes",
+    "Centre-Nord"
+   ]
+  },
+  {
+   "mot": "Dori",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom, poisson de film ou poisson de cuisine",
+   "ecarte_si": [
+    "Nemo",
+    "Finding",
+    "Pixar",
+    "recipe",
+    "film",
+    "John Dory"
+   ],
+   "garde_si": [
+    "Burkina",
+    "Sahel",
+    "Ouagadougou",
+    "attaque"
+   ]
+  },
+  {
+   "mot": "Volta",
+   "langues": [
+    "it",
+    "pt",
+    "es",
+    "de",
+    "en"
+   ],
+   "sens": "tour, retour, fois, course cycliste ou ancien nom Haute-Volta",
+   "ecarte_si": [
+    "Catalunya",
+    "Portugal",
+    "ciclismo",
+    "Alta Volta redonda",
+    "de volta",
+    "una volta",
+    "Volta Redonda"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Volta",
+   "langues": [
+    "en"
+   ],
+   "sens": "le fleuve et la région de la Volta au Ghana",
+   "ecarte_si": [
+    "Volta Region",
+    "Akosombo",
+    "Ghana",
+    "Ho",
+    "Volta River Authority"
+   ],
+   "garde_si": [
+    "Burkina",
+    "Ouagadougou",
+    "Upper Volta",
+    "Bagré"
+   ]
+  },
+  {
+   "mot": "burkini",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "maillot de bain couvrant, proche par la forme",
+   "ecarte_si": [
+    "piscine",
+    "plage",
+    "swimsuit",
+    "Schwimmbad",
+    "baignade",
+    "bikini"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Faso",
+   "langues": [
+    "*"
+   ],
+   "sens": "mot dioula « patrie », nom de personne ou d'entreprise ailleurs",
+   "ecarte_si": [
+    "Mali",
+    "hymne du Mali",
+    "Bamako",
+    "surname",
+    "Fasso",
+    "restaurant"
+   ],
+   "garde_si": [
+    "Burkina",
+    "Ouagadougou",
+    "Traoré",
+    "burkinabè"
+   ]
+  },
+  {
+   "mot": "FESPACO",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "festival de cinéma, sujet culturel plus que politique",
+   "ecarte_si": [
+    "palmarès",
+    "Étalon",
+    "film",
+    "cinéaste",
+    "sélection",
+    "jury"
+   ],
+   "garde_si": [
+    "gouvernement",
+    "sécurité",
+    "Ouagadougou",
+    "ministre"
+   ]
+  },
+  {
+   "mot": "Gaoua",
+   "langues": [
+    "fr"
+   ],
+   "sens": "mot proche de noms d'ailleurs (Gaoual en Guinée)",
+   "ecarte_si": [
+    "Gaoual",
+    "Guinée",
+    "Boké",
+    "Conakry",
+    "préfecture"
+   ],
+   "garde_si": [
+    "Burkina",
+    "Poni",
+    "Sud-Ouest",
+    "Ouagadougou"
+   ]
+  }
+ ],
+ "voisins": [
+  "ML",
+  "NE",
+  "CI",
+  "GH",
+  "TG",
+  "BJ"
+ ],
+ "a_part": [
+  "le FESPACO",
+  "le SIAO, salon de l'artisanat",
+  "le Tour du Faso",
+  "les Étalons",
+  "les ruines de Loropéni"
+ ]
+}

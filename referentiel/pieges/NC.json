@@ -1,0 +1,419 @@
+{
+ "code": "NC",
+ "surs": [
+  {
+   "mot": "Nouvelle-Calédonie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "New Caledonia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "新喀里多尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "ニューカレドニア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Новая Каледония",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Yeni Kaledonya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Nouméa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "努美阿",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Нумеа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "نوميا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Kanaky",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom indépendantiste du pays"
+  },
+  {
+   "mot": "FLNKS",
+   "langues": [
+    "*"
+   ],
+   "quoi": "front indépendantiste"
+  },
+  {
+   "mot": "Lifou",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Ouvéa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Dumbéa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Bourail",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Hienghène",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Poindimié",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "La Tontouta",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "aéroport international"
+  },
+  {
+   "mot": "Aircalin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne du territoire"
+  },
+  {
+   "mot": "Calédonie ensemble",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Union calédonienne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "parti politique"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nouméa",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement local ou l'État sur place",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Caledonia",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'Écosse en poésie, et des villes et comtés d'Amérique",
+   "ecarte_si": [
+    "Scotland",
+    "Scottish",
+    "Wisconsin",
+    "Michigan",
+    "Ontario",
+    "Sleeper",
+    "MacBrayne",
+    "Canal",
+    "Road"
+   ],
+   "garde_si": [
+    "New Caledonia",
+    "Nouméa",
+    "Kanak",
+    "Pacific",
+    "nickel"
+   ]
+  },
+  {
+   "mot": "Calédonie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'Écosse en style littéraire",
+   "ecarte_si": [
+    "Écosse",
+    "écossais",
+    "Highlands",
+    "canal",
+    "forêt"
+   ],
+   "garde_si": [
+    "Nouvelle",
+    "Nouméa",
+    "Kanak",
+    "nickel"
+   ]
+  },
+  {
+   "mot": "kanak-kanak",
+   "langues": [
+    "ms",
+    "id"
+   ],
+   "sens": "« enfants » en malais",
+   "ecarte_si": [
+    "sekolah",
+    "ibu bapa",
+    "polis",
+    "dera",
+    "taska",
+    "Malaysia",
+    "mangsa"
+   ],
+   "garde_si": [
+    "Nouméa",
+    "Kaledonia",
+    "Pasifik",
+    "Prancis"
+   ]
+  },
+  {
+   "mot": "Kanak",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom ou mot d'autres langues (prénom indien, joue en turc)",
+   "ecarte_si": [
+    "Bollywood",
+    "actress",
+    "Kanak Durga",
+    "India",
+    "yanak",
+    "temple"
+   ],
+   "garde_si": [
+    "Nouméa",
+    "Calédonie",
+    "Caledonia",
+    "FLNKS"
+   ]
+  },
+  {
+   "mot": "Koné",
+   "langues": [
+    "fr"
+   ],
+   "sens": "nom de famille très courant en Afrique de l'Ouest",
+   "ecarte_si": [
+    "Côte d'Ivoire",
+    "Abidjan",
+    "Mali",
+    "Burkina",
+    "Bamako",
+    "ministre ivoirien",
+    "footballeur"
+   ],
+   "garde_si": [
+    "Calédonie",
+    "province Nord",
+    "Nouméa",
+    "nickel"
+   ]
+  },
+  {
+   "mot": "Mont-Dore",
+   "langues": [
+    "fr"
+   ],
+   "sens": "station thermale d'Auvergne",
+   "ecarte_si": [
+    "Auvergne",
+    "Puy-de-Dôme",
+    "Sancy",
+    "thermes",
+    "ski",
+    "Clermont"
+   ],
+   "garde_si": [
+    "Calédonie",
+    "Nouméa",
+    "Saint-Louis",
+    "émeutes"
+   ]
+  },
+  {
+   "mot": "Maré",
+   "langues": [
+    "fr",
+    "pt",
+    "ro"
+   ],
+   "sens": "île, mais marée, quartier de Rio et nom courant",
+   "ecarte_si": [
+    "Rio de Janeiro",
+    "favela",
+    "Complexo",
+    "marée",
+    "ancien ministre",
+    "Marais"
+   ],
+   "garde_si": [
+    "Loyauté",
+    "Calédonie",
+    "Nouméa",
+    "Lifou"
+   ]
+  },
+  {
+   "mot": "NC",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Caroline du Nord et d'autres sigles",
+   "ecarte_si": [
+    "North Carolina",
+    "Raleigh",
+    "Charlotte",
+    "governor",
+    "non communiqué",
+    "NC State"
+   ],
+   "garde_si": [
+    "Nouméa",
+    "Calédonie",
+    "Kanak",
+    "FLNKS"
+   ]
+  },
+  {
+   "mot": "Grande Terre",
+   "langues": [
+    "fr"
+   ],
+   "sens": "île principale, mais aussi en Guadeloupe et à Mayotte",
+   "ecarte_si": [
+    "Guadeloupe",
+    "Pointe-à-Pitre",
+    "Mayotte",
+    "Mamoudzou",
+    "Kerguelen"
+   ],
+   "garde_si": [
+    "Nouméa",
+    "Calédonie",
+    "Kanak",
+    "province Sud"
+   ]
+  },
+  {
+   "mot": "Loyalty Islands",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "les îles Loyauté, et la loyauté comme mot courant",
+   "ecarte_si": [
+    "loyalty program",
+    "fidélité",
+    "card",
+    "rewards",
+    "oath"
+   ],
+   "garde_si": [
+    "Lifou",
+    "Ouvéa",
+    "Nouméa",
+    "Caledonia"
+   ]
+  },
+  {
+   "mot": "Thio",
+   "langues": [
+    "fr"
+   ],
+   "sens": "commune minière, mais nom de famille au Sénégal et à Singapour",
+   "ecarte_si": [
+    "Sénégal",
+    "Dakar",
+    "chanteur",
+    "Singapore",
+    "Ballago"
+   ],
+   "garde_si": [
+    "Calédonie",
+    "nickel",
+    "SLN",
+    "Nouméa"
+   ]
+  }
+ ],
+ "voisins": [
+  "VU",
+  "FR",
+  "PF"
+ ],
+ "a_part": [
+  "le corbeau de Nouvelle-Calédonie dans les études sur l'intelligence animale",
+  "le lagon, les requins et les voyages",
+  "le football, le cricket traditionnel et le va'a",
+  "les séismes au large et alertes au tsunami brèves"
+ ]
+}

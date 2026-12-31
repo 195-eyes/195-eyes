@@ -1,0 +1,578 @@
+{
+ "code": "IN",
+ "surs": [
+  {
+   "mot": "New Delhi",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "id"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "नई दिल्ली",
+   "langues": [
+    "hi"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "नयी दिल्ली",
+   "langues": [
+    "hi"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "新德里",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ニューデリー",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "نيودلهي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Нью-Дели",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mumbai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "मुंबई",
+   "langues": [
+    "hi",
+    "mr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Bengaluru",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Chennai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Kolkata",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Lok Sabha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chambre basse du Parlement"
+  },
+  {
+   "mot": "Rajya Sabha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chambre haute du Parlement"
+  },
+  {
+   "mot": "Bharatiya Janata Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "भारतीय जनता पार्टी",
+   "langues": [
+    "hi"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Uttar Pradesh",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Maharashtra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Tamil Nadu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Reserve Bank of India",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "ISRO",
+   "langues": [
+    "en",
+    "hi",
+    "fr"
+   ],
+   "quoi": "agence spatiale"
+  },
+  {
+   "mot": "Rupee indienne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "印度人民党",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Arunachal Pradesh",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "État fédéré"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "New Delhi",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement indien",
+   "piege": "Simple lieu quand un sommet étranger se tient dans la ville"
+  },
+  {
+   "mot": "नई दिल्ली",
+   "langues": [
+    "hi"
+   ],
+   "sens": "le gouvernement indien",
+   "piege": "Peut n'être que le lieu d'un fait divers"
+  },
+  {
+   "mot": "新德里",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le gouvernement indien",
+   "piege": ""
+  },
+  {
+   "mot": "Delhi",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement indien",
+   "piege": "Désigne souvent le territoire de Delhi et ses problèmes locaux, ou la ville de Delhi en Californie, en Louisiane, au Canada"
+  },
+  {
+   "mot": "South Block",
+   "langues": [
+    "en"
+   ],
+   "sens": "le ministère des Affaires étrangères ou de la Défense",
+   "piege": "Sert aussi à nommer des bâtiments ailleurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "印",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "caractère de sceau et d'impression, abréviation de l'Inde dans la presse chinoise",
+   "ecarte_si": [
+    "印刷",
+    "打印",
+    "印章",
+    "印象",
+    "脚印",
+    "复印",
+    "烙印",
+    "印尼",
+    "印证",
+    "印花税"
+   ],
+   "garde_si": [
+    "印度",
+    "中印",
+    "印巴",
+    "美印",
+    "新德里",
+    "边境",
+    "印方"
+   ]
+  },
+  {
+   "mot": "Indian",
+   "langues": [
+    "en"
+   ],
+   "sens": "Amérindiens et équipes sportives nommées Indians",
+   "ecarte_si": [
+    "Cleveland",
+    "Guardians",
+    "tribe",
+    "Native American",
+    "reservation",
+    "First Nations",
+    "Bureau of Indian Affairs",
+    "baseball",
+    "Wells"
+   ],
+   "garde_si": [
+    "New Delhi",
+    "rupee",
+    "Mumbai",
+    "Lok Sabha"
+   ]
+  },
+  {
+   "mot": "Indien",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "sens": "Amérindien, ou l'océan Indien",
+   "ecarte_si": [
+    "océan Indien",
+    "Indischer Ozean",
+    "Amazonie",
+    "Cheyenne",
+    "western",
+    "réserve",
+    "Häuptling",
+    "Karl May",
+    "cowboy",
+    "Sioux"
+   ],
+   "garde_si": [
+    "New Delhi",
+    "roupie",
+    "Mumbai",
+    "Bombay"
+   ]
+  },
+  {
+   "mot": "indio",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "autochtone d'Amérique, métal indium, ville d'Indio en Californie",
+   "ecarte_si": [
+    "indígena",
+    "Amazonía",
+    "Amazônia",
+    "aldeia",
+    "Coachella",
+    "tribu",
+    "Funai",
+    "metal"
+   ],
+   "garde_si": [
+    "Nueva Delhi",
+    "Nova Délhi",
+    "rupia",
+    "Bombay"
+   ]
+  },
+  {
+   "mot": "India",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "prénom féminin et nom de scène",
+   "ecarte_si": [
+    "actress",
+    "singer",
+    "fashion week",
+    "model",
+    "daughter",
+    "actriz",
+    "cantante",
+    "album"
+   ],
+   "garde_si": [
+    "New Delhi",
+    "rupee",
+    "Mumbai",
+    "government",
+    "minister"
+   ]
+  },
+  {
+   "mot": "Indian Ocean",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'océan Indien, qui borde bien d'autres pays",
+   "ecarte_si": [
+    "Mauritius",
+    "Seychelles",
+    "Réunion",
+    "tsunami",
+    "Somalia",
+    "Maldives",
+    "Diego Garcia",
+    "cyclone"
+   ],
+   "garde_si": [
+    "Indian Navy",
+    "New Delhi",
+    "Andaman",
+    "Chennai"
+   ]
+  },
+  {
+   "mot": "West Indies",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "les Antilles et leur équipe de cricket",
+   "ecarte_si": [
+    "Caribbean",
+    "Jamaica",
+    "Barbados",
+    "Antilles",
+    "Windies",
+    "Trinidad"
+   ],
+   "garde_si": [
+    "India tour",
+    "BCCI",
+    "Mumbai",
+    "New Delhi"
+   ]
+  },
+  {
+   "mot": "India ink",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "encre de Chine",
+   "ecarte_si": [
+    "tattoo",
+    "drawing",
+    "ink",
+    "encre",
+    "illustration",
+    "tinta"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "India pale ale",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "style de bière",
+   "ecarte_si": [
+    "IPA",
+    "brewery",
+    "beer",
+    "bière",
+    "cerveza",
+    "craft",
+    "Bier"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "poulet d'Inde",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "sens": "dinde, cochon d'Inde, marronnier d'Inde, figue d'Inde",
+   "ecarte_si": [
+    "cochon d'Inde",
+    "conejillo de Indias",
+    "porquinho-da-índia",
+    "figue d'Inde",
+    "marronnier",
+    "œillet d'Inde",
+    "recette",
+    "vétérinaire"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Hindistan",
+   "langues": [
+    "tr"
+   ],
+   "sens": "en turc le pays, mais hindi veut dire dinde et « hindistan cevizi » la noix de coco",
+   "ecarte_si": [
+    "cevizi",
+    "tarif",
+    "yağı",
+    "sütü",
+    "tatlı",
+    "kurabiye"
+   ],
+   "garde_si": [
+    "Yeni Delhi",
+    "Pakistan",
+    "hükümeti",
+    "Delhi"
+   ]
+  },
+  {
+   "mot": "هند",
+   "langues": [
+    "ar"
+   ],
+   "sens": "prénom féminin Hind, et « الهند الصينية » (Indochine)",
+   "ecarte_si": [
+    "الفنانة",
+    "الممثلة",
+    "الطفلة",
+    "الصينية",
+    "الأميرة",
+    "الممثلة السورية"
+   ],
+   "garde_si": [
+    "نيودلهي",
+    "الروبية",
+    "مومباي",
+    "الحكومة الهندية"
+   ]
+  },
+  {
+   "mot": "Indiana",
+   "langues": [
+    "*"
+   ],
+   "sens": "État américain",
+   "ecarte_si": [
+    "Indianapolis",
+    "Purdue",
+    "Hoosiers",
+    "Pacers",
+    "governor",
+    "Notre Dame"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Indies",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "les Indes au sens historique ou l'Amérique coloniale",
+   "ecarte_si": [
+    "Archivo de Indias",
+    "conquista",
+    "colonial",
+    "galeón",
+    "Dutch East",
+    "Compagnie des Indes"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Indus",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "le fleuve Indus, surtout au Pakistan, ou un logiciel et une constellation",
+   "ecarte_si": [
+    "Sindh",
+    "Pakistan",
+    "constellation",
+    "civilisation",
+    "barrage"
+   ],
+   "garde_si": [
+    "Indus Waters Treaty",
+    "New Delhi",
+    "Ladakh",
+    "Sindhu"
+   ]
+  }
+ ],
+ "voisins": [
+  "PK",
+  "BD",
+  "LK",
+  "NP",
+  "CN"
+ ],
+ "a_part": [
+  "le cricket (IPL, matchs de l'équipe nationale)",
+  "Bollywood",
+  "la cuisine indienne et le curry",
+  "le yoga",
+  "le tourisme au Taj Mahal"
+ ]
+}

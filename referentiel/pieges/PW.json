@@ -1,0 +1,344 @@
+{
+ "code": "PW",
+ "surs": [
+  {
+   "mot": "Ngerulmud",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "恩吉鲁穆德",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Нгерулмуд",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Koror",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "科罗尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Koror"
+  },
+  {
+   "mot": "Корор",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Koror"
+  },
+  {
+   "mot": "帕劳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "パラオ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "بالاو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Babeldaob",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Peleliu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Angaur",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Melekeok",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État de la capitale"
+  },
+  {
+   "mot": "Airai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État de l'aéroport"
+  },
+  {
+   "mot": "Kayangel",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Olbiil Era Kelulau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Sonsorol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "îles du sud"
+  },
+  {
+   "mot": "Hatohobei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "îles du sud"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ngerulmud",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement des Palaos",
+   "piege": ""
+  },
+  {
+   "mot": "Koror",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'ancienne capitale, parfois encore employée pour le gouvernement",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Palau",
+   "langues": [
+    "ca",
+    "es"
+   ],
+   "sens": "« palais » en catalan (Palau de la Generalitat, Palau Sant Jordi)",
+   "ecarte_si": [
+    "Barcelona",
+    "Generalitat",
+    "Música",
+    "Sant Jordi",
+    "Blaugrana",
+    "Reial",
+    "concert",
+    "Girona",
+    "València"
+   ],
+   "garde_si": [
+    "Koror",
+    "Ngerulmud",
+    "Pacífico",
+    "Oceanía",
+    "Micronesia"
+   ]
+  },
+  {
+   "mot": "Palau",
+   "langues": [
+    "it",
+    "de",
+    "en",
+    "fr"
+   ],
+   "sens": "la commune de Palau en Sardaigne",
+   "ecarte_si": [
+    "Sardegna",
+    "Sardinia",
+    "Sardaigne",
+    "Maddalena",
+    "Gallura",
+    "traghetto",
+    "Olbia",
+    "Sassari"
+   ],
+   "garde_si": [
+    "Koror",
+    "Pacific",
+    "Pacifico",
+    "Micronesia"
+   ]
+  },
+  {
+   "mot": "Palau-del-Vidre",
+   "langues": [
+    "fr",
+    "ca"
+   ],
+   "sens": "communes de France et de Catalogne nommées Palau",
+   "ecarte_si": [
+    "Pyrénées-Orientales",
+    "Perpignan",
+    "Cerdagne",
+    "Plegamans",
+    "Vallès",
+    "Anglesola"
+   ],
+   "garde_si": [
+    "Koror",
+    "Pacifique",
+    "Ngerulmud",
+    "Océanie"
+   ]
+  },
+  {
+   "mot": "Palau",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille courant en Catalogne et en Amérique latine",
+   "ecarte_si": [
+    "actor",
+    "singer",
+    "model",
+    "evangelist",
+    "tenista",
+    "Pep"
+   ],
+   "garde_si": [
+    "Republic",
+    "Koror",
+    "Pacific",
+    "president of Palau"
+   ]
+  },
+  {
+   "mot": "Pulau",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "« île » en malais, à une lettre de Palau",
+   "ecarte_si": [
+    "Pinang",
+    "Jawa",
+    "Sumatra",
+    "Bali",
+    "Kalimantan",
+    "Batam",
+    "warga",
+    "Tioman"
+   ],
+   "garde_si": [
+    "Palau",
+    "Koror",
+    "Pasifik",
+    "Mikronesia"
+   ]
+  },
+  {
+   "mot": "palao",
+   "langues": [
+    "es",
+    "tl"
+   ],
+   "sens": "bâton, mot ou nom proche de Palaos",
+   "ecarte_si": [
+    "Palao",
+    "surname",
+    "apellido",
+    "flamenco",
+    "palo"
+   ],
+   "garde_si": [
+    "Palaos",
+    "Koror",
+    "Pacífico",
+    "Micronesia"
+   ]
+  },
+  {
+   "mot": "Палау",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "sens": "aussi un palais catalan transcrit",
+   "ecarte_si": [
+    "Барселона",
+    "Каталонии",
+    "Музыки",
+    "Сант-Жорди",
+    "Женералитат"
+   ],
+   "garde_si": [
+    "Корор",
+    "Тихий океан",
+    "Микронезия",
+    "остров"
+   ]
+  },
+  {
+   "mot": "Pala",
+   "langues": [
+    "*"
+   ],
+   "sens": "mot proche : la Pala de San Martino, Pala en Californie, pelle en espagnol",
+   "ecarte_si": [
+    "Pala Casino",
+    "tribe",
+    "altarpiece",
+    "pádel",
+    "Kerala",
+    "Trentino"
+   ],
+   "garde_si": [
+    "Palau",
+    "Koror",
+    "Pacific",
+    "Micronesia"
+   ]
+  }
+ ],
+ "voisins": [
+  "FM",
+  "PH",
+  "MH"
+ ],
+ "a_part": [
+  "la plongée, les méduses et les voyages",
+  "la mémoire de la bataille de Peleliu et le manga qui en est tiré",
+  "les sanctuaires de requins présentés comme voyage",
+  "le baseball et les Jeux de Micronésie"
+ ]
+}

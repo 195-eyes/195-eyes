@@ -1,0 +1,459 @@
+{
+ "code": "PT",
+ "surs": [
+  {
+   "mot": "Lisboa",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Lisbonne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Lissabon",
+   "langues": [
+    "de",
+    "nl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "里斯本",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Lisbonne"
+  },
+  {
+   "mot": "لشبونة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Lisbonne"
+  },
+  {
+   "mot": "Лиссабон",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Lisbonne"
+  },
+  {
+   "mot": "Algarve",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Alentejo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Trás-os-Montes",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Setúbal",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Coimbra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Guimarães Castelo",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "château et ville"
+  },
+  {
+   "mot": "Assembleia da República Portuguesa",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Partido Social Democrata português",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Partido Chega",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Bloco de Esquerda",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "TAP Air Portugal",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "Caixa Geral de Depósitos",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "banque publique"
+  },
+  {
+   "mot": "Guarda Nacional Republicana",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "force de police"
+  },
+  {
+   "mot": "Funchal",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale de Madère"
+  },
+  {
+   "mot": "CP Comboios de Portugal",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "chemins de fer publics"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Lisboa",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "le gouvernement portugais",
+   "piege": "le traité de Lisbonne, ou les clubs de football de la ville"
+  },
+  {
+   "mot": "Lisbon",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement portugais",
+   "piege": "villes américaines nommées Lisbon, traité de Lisbonne"
+  },
+  {
+   "mot": "Belém",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la présidence de la République",
+   "piege": "Belém est aussi une grande ville du Brésil et le nom portugais de Bethléem"
+  },
+  {
+   "mot": "São Bento",
+   "langues": [
+    "pt"
+   ],
+   "sens": "le Premier ministre et le parlement",
+   "piege": "villes brésiliennes et saint Benoît"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Belém",
+   "langues": [
+    "pt"
+   ],
+   "sens": "grande ville du Brésil et nom de Bethléem",
+   "ecarte_si": [
+    "Pará",
+    "COP30",
+    "Amazônia",
+    "prefeito de Belém",
+    "Natal",
+    "Jesus",
+    "Cisjordânia"
+   ],
+   "garde_si": [
+    "Presidente da República",
+    "Palácio de Belém",
+    "Marcelo",
+    "Portugal"
+   ]
+  },
+  {
+   "mot": "Porto",
+   "langues": [
+    "pt",
+    "it",
+    "es"
+   ],
+   "sens": "mot ordinaire pour port",
+   "ecarte_si": [
+    "Porto Alegre",
+    "Porto Velho",
+    "porto de Santos",
+    "porto marittimo",
+    "navios",
+    "Porto Rico",
+    "Porto Príncipe"
+   ],
+   "garde_si": [
+    "Portugal",
+    "Câmara do Porto",
+    "Douro",
+    "Invicta"
+   ]
+  },
+  {
+   "mot": "port",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "le vin de Porto, le port et les ports informatiques",
+   "ecarte_si": [
+    "harbour",
+    "shipping",
+    "USB",
+    "wine tasting",
+    "port de Marseille",
+    "cargo"
+   ],
+   "garde_si": [
+    "Portugal",
+    "Porto",
+    "Douro",
+    "Lisbonne"
+   ]
+  },
+  {
+   "mot": "Lisbon Treaty",
+   "langues": [
+    "en"
+   ],
+   "sens": "le traité de l'Union européenne, et son article 50",
+   "ecarte_si": [
+    "EU",
+    "Article 50",
+    "European Union",
+    "Brexit",
+    "Council"
+   ],
+   "garde_si": [
+    "Portugal",
+    "Portuguese government",
+    "Portuguese",
+    "Lisbon government"
+   ]
+  },
+  {
+   "mot": "Portuguese man o' war",
+   "langues": [
+    "en"
+   ],
+   "sens": "la physalie, un animal marin",
+   "ecarte_si": [
+    "jellyfish",
+    "beach",
+    "sting",
+    "swimmers",
+    "washed up"
+   ],
+   "garde_si": [
+    "Lisbon",
+    "Portuguese government",
+    "Portugal",
+    "Portuguese"
+   ]
+  },
+  {
+   "mot": "Portugal",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "nom de famille et rue d'autres pays",
+   "ecarte_si": [
+    "Sr",
+    "Dr",
+    "diputado",
+    "Marcelo Portugal",
+    "calle Portugal",
+    "avenida Portugal"
+   ],
+   "garde_si": [
+    "Lisboa",
+    "Lisbonne",
+    "Lisbon",
+    "portugués"
+   ]
+  },
+  {
+   "mot": "Madeira",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "sens": "nom de famille, ville de Californie, gâteau, et le mot portugais pour bois",
+   "ecarte_si": [
+    "exportação de madeira",
+    "madeira ilegal",
+    "desmatamento",
+    "cake",
+    "California",
+    "Rio Madeira",
+    "Rondônia"
+   ],
+   "garde_si": [
+    "Funchal",
+    "Região Autónoma",
+    "Portugal",
+    "Portuguese"
+   ]
+  },
+  {
+   "mot": "Braga",
+   "langues": [
+    "pt",
+    "es",
+    "it"
+   ],
+   "sens": "nom de famille courant et culotte en espagnol",
+   "ecarte_si": [
+    "bragas",
+    "ropa interior",
+    "senador",
+    "ministro Braga Netto",
+    "general Braga"
+   ],
+   "garde_si": [
+    "Minho",
+    "Câmara de Braga",
+    "Portugal",
+    "Portogallo"
+   ]
+  },
+  {
+   "mot": "Açores",
+   "langues": [
+    "fr",
+    "pt"
+   ],
+   "sens": "les oiseaux autours, et l'anticyclone dans la météo",
+   "ecarte_si": [
+    "anticyclone",
+    "météo",
+    "rapace",
+    "fauconnerie",
+    "autour des palombes"
+   ],
+   "garde_si": [
+    "Ponta Delgada",
+    "Portugal",
+    "Governo Regional",
+    "Lisbonne"
+   ]
+  },
+  {
+   "mot": "portakal",
+   "langues": [
+    "tr"
+   ],
+   "sens": "l'orange en turc",
+   "ecarte_si": [
+    "meyve",
+    "suyu",
+    "fiyat",
+    "hasat",
+    "limon"
+   ],
+   "garde_si": [
+    "Portekiz",
+    "Lizbon",
+    "Portekiz hükümeti",
+    "Portugal"
+   ]
+  },
+  {
+   "mot": "برتقال",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'orange en arabe",
+   "ecarte_si": [
+    "عصير",
+    "محصول",
+    "تصدير الحمضيات",
+    "مزارعي"
+   ],
+   "garde_si": [
+    "البرتغال",
+    "لشبونة",
+    "الحكومة البرتغالية",
+    "البرتغالي"
+   ]
+  },
+  {
+   "mot": "葡萄",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le raisin, qui commence comme le nom du Portugal",
+   "ecarte_si": [
+    "葡萄酒",
+    "葡萄园",
+    "采摘",
+    "水果"
+   ],
+   "garde_si": [
+    "葡萄牙",
+    "里斯本",
+    "Portugal",
+    "Lisboa"
+   ]
+  }
+ ],
+ "voisins": [
+  "ES",
+  "BR"
+ ],
+ "a_part": [
+  "le football avec ses clubs et ses joueurs",
+  "le fado",
+  "le vin de Porto et la cuisine",
+  "le tourisme en Algarve et à Madère",
+  "les grandes vagues de Nazaré"
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "code": "UA",
+ "surs": [
+  {
+   "mot": "Київ",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Kyiv",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Харків",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Kharkiv",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Дніпро",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Zaporijjia",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville et centrale nucléaire"
+  },
+  {
+   "mot": "Zaporizhzhia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville et centrale nucléaire"
+  },
+  {
+   "mot": "Запоріжжя",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "ville et centrale"
+  },
+  {
+   "mot": "Lviv",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Mykolaïv",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "port du sud"
+  },
+  {
+   "mot": "Kherson",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Marioupol",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "port occupé"
+  },
+  {
+   "mot": "Mariupol",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "it"
+   ],
+   "quoi": "port occupé"
+  },
+  {
+   "mot": "Verkhovna Rada",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Верховна Рада",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "hryvnia",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "la monnaie"
+  },
+  {
+   "mot": "гривня",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "la monnaie"
+  },
+  {
+   "mot": "Naftogaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie publique du gaz"
+  },
+  {
+   "mot": "Energoatom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "exploitant nucléaire public"
+  },
+  {
+   "mot": "Ukrenergo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "réseau électrique public"
+  },
+  {
+   "mot": "Україна",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "乌克兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "أوكرانيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Ουκρανία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Ukrayna",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kyiv",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement ukrainien",
+   "piege": "la métropole orthodoxe et le club Dynamo portent aussi le nom"
+  },
+  {
+   "mot": "Bankova",
+   "langues": [
+    "uk",
+    "en"
+   ],
+   "sens": "la présidence",
+   "piege": "aussi un mot courant pour « bancaire » (банковая) en russe"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "chicken Kyiv",
+   "langues": [
+    "en",
+    "ru",
+    "de"
+   ],
+   "sens": "le poulet à la Kiev",
+   "ecarte_si": [
+    "recipe",
+    "butter",
+    "garlic",
+    "chicken",
+    "breadcrumbs",
+    "dinner"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Ukraina",
+   "langues": [
+    "pl",
+    "ru"
+   ],
+   "sens": "« окраина » (la banlieue, le bord) proche en russe, et des villages et hôtels nommés Ukraina",
+   "ecarte_si": [
+    "окраина",
+    "на окраине",
+    "гостиница",
+    "hotel Ukraina",
+    "pensjonat",
+    "район города"
+   ],
+   "garde_si": [
+    "Україна",
+    "Київ",
+    "Ukraina walczy",
+    "rząd Ukrainy"
+   ]
+  },
+  {
+   "mot": "Ukraine",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "« The Ukraine » ou des rues et villages « Little Ukraine » hors du pays",
+   "ecarte_si": [
+    "Ukrainian Village",
+    "Chicago",
+    "neighborhood",
+    "parish",
+    "heritage festival",
+    "Little Ukraine"
+   ],
+   "garde_si": [
+    "Kyiv",
+    "Ukrainian government",
+    "Verkhovna Rada",
+    "front",
+    "Russian strikes"
+   ]
+  },
+  {
+   "mot": "Kiev",
+   "langues": [
+    "fr",
+    "ru",
+    "*"
+   ],
+   "sens": "gâteau de Kiev, et des rues et gares Kievskaïa à Moscou",
+   "ecarte_si": [
+    "торт",
+    "Киевский вокзал",
+    "станция метро",
+    "gâteau",
+    "recette",
+    "Киевское шоссе"
+   ],
+   "garde_si": [
+    "Україна",
+    "Ukraine",
+    "Киевская власть",
+    "обстрел"
+   ]
+  },
+  {
+   "mot": "UK",
+   "langues": [
+    "en"
+   ],
+   "sens": "le Royaume-Uni, confondu avec l'abréviation « Ukr »",
+   "ecarte_si": [
+    "British",
+    "London",
+    "Britain",
+    "Westminster",
+    "NHS",
+    "sterling"
+   ],
+   "garde_si": [
+    "Kyiv",
+    "Ukrainian",
+    "Ukr",
+    "Україна"
+   ]
+  },
+  {
+   "mot": "Ukrain",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "un médicament controversé",
+   "ecarte_si": [
+    "drug",
+    "cancer",
+    "thérapie",
+    "celandine",
+    "clinic",
+    "trial"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "乌克兰大白猪",
+   "langues": [
+    "zh"
+   ],
+   "sens": "une race de porc",
+   "ecarte_si": [
+    "猪",
+    "养殖",
+    "品种",
+    "生猪",
+    "种猪",
+    "饲料"
+   ],
+   "garde_si": [
+    "基辅",
+    "乌克兰政府",
+    "俄乌",
+    "冲突"
+   ]
+  },
+  {
+   "mot": "Kyivstar",
+   "langues": [
+    "*"
+   ],
+   "sens": "opérateur dont la maison mère est cotée et basée ailleurs",
+   "ecarte_si": [
+    "Veon",
+    "Nasdaq",
+    "shares",
+    "listing",
+    "dividend",
+    "Amsterdam"
+   ],
+   "garde_si": [
+    "Ukraine",
+    "Kyiv",
+    "cyberattaque",
+    "network outage"
+   ]
+  },
+  {
+   "mot": "Uganda",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'Ouganda, confondu avec l'Ukraine dans les listes et les abréviations (UG, UA)",
+   "ecarte_si": [
+    "Kampala",
+    "UPDF",
+    "Ugandan",
+    "East Africa",
+    "Entebbe",
+    "أوغندا"
+   ],
+   "garde_si": [
+    "Kyiv",
+    "Ukraine",
+    "Україна",
+    "Ukrainian"
+   ]
+  }
+ ],
+ "voisins": [
+  "RU",
+  "BY",
+  "PL",
+  "MD"
+ ],
+ "a_part": [
+  "le football, la boxe et les athlètes en tournoi",
+  "l'Eurovision",
+  "la cuisine et le bortsch",
+  "la mode et la musique",
+  "les réfugiés cités dans un fait divers d'un autre pays",
+  "les chiens et chats secourus"
+ ]
+}

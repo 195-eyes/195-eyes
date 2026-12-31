@@ -1,0 +1,420 @@
+{
+ "code": "YE",
+ "surs": [
+  {
+   "mot": "صنعاء",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "تعز",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "الحديدة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "مأرب",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "المكلا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "صعدة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "province du nord"
+  },
+  {
+   "mot": "حضرموت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Hodeida",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Taëz",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Hadramout",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Marib",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Socotra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Houthis",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mouvement armé"
+  },
+  {
+   "mot": "الحوثيين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "mouvement armé"
+  },
+  {
+   "mot": "Huthi",
+   "langues": [
+    "de",
+    "es",
+    "id"
+   ],
+   "quoi": "mouvement armé"
+  },
+  {
+   "mot": "Мукалла",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "胡塞武装",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "mouvement armé"
+  },
+  {
+   "mot": "也门",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Йемен",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "תימן רפובליקת",
+   "langues": [
+    "he"
+   ],
+   "quoi": "république du Yémen"
+  },
+  {
+   "mot": "Ansar Allah",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "nom du mouvement houthi"
+  },
+  {
+   "mot": "مجلس القيادة الرئاسي اليمني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "direction du gouvernement reconnu"
+  },
+  {
+   "mot": "الريال اليمني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Sanaa",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "le pouvoir houthi",
+   "piege": "prénom féminin, et le gouvernement reconnu siège à Aden"
+  },
+  {
+   "mot": "صنعاء",
+   "langues": [
+    "ar"
+   ],
+   "sens": "les autorités houthies",
+   "piege": ""
+  },
+  {
+   "mot": "Aden",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "le gouvernement reconnu",
+   "piege": "prénom, golfe d'Aden et villes du même nom"
+  },
+  {
+   "mot": "قصر معاشيق",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement reconnu à Aden",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Aden",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "prénom masculin courant",
+   "ecarte_si": [
+    "Aidan",
+    "baby",
+    "footballer",
+    "quarterback",
+    "actor",
+    "boy",
+    "striker",
+    "rookie"
+   ],
+   "garde_si": [
+    "Yemen",
+    "Yémen",
+    "Houthi",
+    "port city"
+   ]
+  },
+  {
+   "mot": "Golfe d'Aden",
+   "langues": [
+    "*"
+   ],
+   "sens": "mer citée pour la piraterie et la navigation au large de la Somalie",
+   "ecarte_si": [
+    "Gulf of Aden",
+    "piracy",
+    "piraterie",
+    "Somalia",
+    "Somalie",
+    "warship",
+    "frigate",
+    "merchant vessel"
+   ],
+   "garde_si": [
+    "Yemen",
+    "Houthi",
+    "missile",
+    "Yemeni"
+   ]
+  },
+  {
+   "mot": "Sanaa",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "prénom féminin",
+   "ecarte_si": [
+    "actrice",
+    "chanteuse",
+    "députée",
+    "mannequin",
+    "footballer",
+    "étudiante",
+    "journaliste",
+    "miss"
+   ],
+   "garde_si": [
+    "Yémen",
+    "Yemen",
+    "Houthis",
+    "frappes"
+   ]
+  },
+  {
+   "mot": "Mocha",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "café, couleur et cyclone",
+   "ecarte_si": [
+    "coffee",
+    "café",
+    "latte",
+    "chocolate",
+    "Kaffee",
+    "cyclone",
+    "Bangladesh",
+    "recipe"
+   ],
+   "garde_si": [
+    "Yemen",
+    "Yemeni",
+    "Red Sea",
+    "port"
+   ]
+  },
+  {
+   "mot": "yemen",
+   "langues": [
+    "tr",
+    "id",
+    "es"
+   ],
+   "sens": "mots voisins comme le serment turc ou le jaune d'œuf",
+   "ecarte_si": [
+    "yemin",
+    "yema",
+    "huevo",
+    "yemek",
+    "resep",
+    "tarifi"
+   ],
+   "garde_si": [
+    "Husi",
+    "Houthi",
+    "Sana",
+    "Aden"
+   ]
+  },
+  {
+   "mot": "Saada",
+   "langues": [
+    "fr",
+    "ar"
+   ],
+   "sens": "prénom, mot pour bonheur et villes du Maghreb",
+   "ecarte_si": [
+    "السعادة",
+    "سعادة السفير",
+    "Maroc",
+    "Oujda",
+    "chanson",
+    "mariage",
+    "Saada TV"
+   ],
+   "garde_si": [
+    "Houthi",
+    "صعدة",
+    "Yemen",
+    "frappes"
+   ]
+  },
+  {
+   "mot": "Yémen",
+   "langues": [
+    "fr",
+    "ar"
+   ],
+   "sens": "plats, café et quartiers d'émigrés",
+   "ecarte_si": [
+    "مطعم",
+    "restaurant",
+    "mandi",
+    "مندي",
+    "recette",
+    "café yéménite",
+    "Hamtramck",
+    "Yemeni bodega"
+   ],
+   "garde_si": [
+    "Sanaa",
+    "Houthis",
+    "Aden",
+    "guerre"
+   ]
+  },
+  {
+   "mot": "Teiman",
+   "langues": [
+    "he",
+    "en"
+   ],
+   "sens": "origine yéménite en Israël, patronyme et base militaire du Néguev",
+   "ecarte_si": [
+    "Sde Teiman",
+    "שדה תימן",
+    "יהודי תימן",
+    "מסורת",
+    "מאכל",
+    "פייטן"
+   ],
+   "garde_si": [
+    "החות׳ים",
+    "צנעא",
+    "טיל",
+    "עדן"
+   ]
+  }
+ ],
+ "voisins": [
+  "SA",
+  "OM"
+ ],
+ "a_part": [
+  "la guerre vue seulement par ses effets sur le commerce en mer Rouge, à rattacher avec prudence",
+  "le café et le miel",
+  "l'île de Socotra dans le tourisme et la nature"
+ ]
+}

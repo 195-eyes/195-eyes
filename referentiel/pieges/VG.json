@@ -1,0 +1,340 @@
+{
+ "code": "VG",
+ "surs": [
+  {
+   "mot": "British Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Îles Vierges britanniques",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Islas Vírgenes Británicas",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Ilhas Virgens Britânicas",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Britische Jungferninseln",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "英属维尔京群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "イギリス領ヴァージン諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Британские Виргинские острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "جزر العذراء البريطانية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Britanya Virjin Adaları",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Kepulauan Virgin Britania Raya",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Tortola",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Virgin Gorda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Anegada Island",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Jost Van Dyke",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Road Town",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "BVI Financial Services Commission",
+   "langues": [
+    "en"
+   ],
+   "quoi": "régulateur financier"
+  },
+  {
+   "mot": "Royal Virgin Islands Police Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Virgin Islands Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "BVIslander",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant du territoire"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Road Town",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement du territoire",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "BVI",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle d'associations allemandes de fonds ou de malvoyants et d'autres organismes",
+   "ecarte_si": [
+    "German funds",
+    "Fondsverband",
+    "blind",
+    "visually impaired",
+    "Investmentfonds"
+   ],
+   "garde_si": [
+    "Tortola",
+    "offshore",
+    "British Virgin Islands",
+    "Road Town"
+   ]
+  },
+  {
+   "mot": "BVI-registered",
+   "langues": [
+    "en"
+   ],
+   "sens": "société d'un autre pays simplement enregistrée sur place",
+   "ecarte_si": [
+    "company",
+    "shell",
+    "shares",
+    "holdings",
+    "owner"
+   ],
+   "garde_si": [
+    "premier",
+    "governor",
+    "Road Town",
+    "British Virgin Islands"
+   ]
+  },
+  {
+   "mot": "英属维尔京",
+   "langues": [
+    "zh"
+   ],
+   "sens": "société chinoise ou étrangère enregistrée sur place",
+   "ecarte_si": [
+    "公司",
+    "注册",
+    "离岸",
+    "股权",
+    "控股"
+   ],
+   "garde_si": [
+    "政府",
+    "总督",
+    "British Virgin Islands",
+    "Tortola"
+   ]
+  },
+  {
+   "mot": "Virgin",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "groupe et marques Virgin",
+   "ecarte_si": [
+    "Virgin Atlantic",
+    "Virgin Media",
+    "Virgin Galactic",
+    "Virgin Australia"
+   ],
+   "garde_si": [
+    "Islands",
+    "Tortola",
+    "British Virgin Islands",
+    "Road Town"
+   ]
+  },
+  {
+   "mot": "Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "sens": "les Îles Vierges des États-Unis, ou les deux ensemble",
+   "ecarte_si": [
+    "U.S.",
+    "USVI",
+    "St. Thomas",
+    "St. Croix"
+   ],
+   "garde_si": [
+    "British",
+    "Tortola",
+    "British Virgin Islands",
+    "Road Town"
+   ]
+  },
+  {
+   "mot": "Jungferninseln",
+   "langues": [
+    "de"
+   ],
+   "sens": "les Îles Vierges américaines, ou l'archipel en entier",
+   "ecarte_si": [
+    "Amerikanische",
+    "St. Thomas",
+    "St. Croix",
+    "US-Außengebiet"
+   ],
+   "garde_si": [
+    "Britische",
+    "Tortola",
+    "British Virgin Islands",
+    "Road Town"
+   ]
+  },
+  {
+   "mot": "Anegada",
+   "langues": [
+    "es"
+   ],
+   "sens": "adjectif « inondée »",
+   "ecarte_si": [
+    "zona anegada",
+    "calle anegada",
+    "inundación",
+    "lluvias"
+   ],
+   "garde_si": [
+    "Tortola",
+    "British Virgin Islands",
+    "Road Town",
+    "Virgin Gorda"
+   ]
+  },
+  {
+   "mot": "tórtola",
+   "langues": [
+    "es"
+   ],
+   "sens": "l'oiseau",
+   "ecarte_si": [
+    "ave",
+    "nido",
+    "caza",
+    "plumaje"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Norman Island",
+   "langues": [
+    "en"
+   ],
+   "sens": "îles et lieux du même nom, notamment en Australie",
+   "ecarte_si": [
+    "Australia",
+    "Queensland",
+    "Cairns",
+    "Great Barrier Reef"
+   ],
+   "garde_si": [
+    "Tortola",
+    "British Virgin Islands",
+    "Road Town",
+    "Virgin Gorda"
+   ]
+  }
+ ],
+ "voisins": [
+  "VI",
+  "PR"
+ ],
+ "a_part": [
+  "la plaisance et la location de voiliers",
+  "les sociétés écrans d'autres pays",
+  "les séjours de célébrités",
+  "les ouragans comme météo"
+ ]
+}

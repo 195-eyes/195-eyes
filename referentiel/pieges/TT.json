@@ -1,0 +1,455 @@
+{
+ "code": "TT",
+ "surs": [
+  {
+   "mot": "Port of Spain",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Port d'Espagne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Puerto España",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Chaguanas",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Tunapuna",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Laventille",
+   "langues": [
+    "en"
+   ],
+   "quoi": "quartier de la capitale"
+  },
+  {
+   "mot": "Sangre Grande",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Point Lisas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "zone industrielle du gaz"
+  },
+  {
+   "mot": "Piarco",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Petrotrin",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "ancienne compagnie pétrolière d'État"
+  },
+  {
+   "mot": "TTPS",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Trinbagonian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant du pays"
+  },
+  {
+   "mot": "Trinidadian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "特立尼达和多巴哥",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "西班牙港",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ترينيداد وتوباغو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Порт-оф-Спейн",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ポートオブスペイン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Port of Spain",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "le gouvernement de Trinité-et-Tobago",
+   "piege": ""
+  },
+  {
+   "mot": "Red House",
+   "langues": [
+    "en"
+   ],
+   "sens": "le parlement de Trinité-et-Tobago",
+   "piege": "« Red House » désigne aussi des maisons, des marques et des lieux ailleurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Trinidad",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "ville de Cuba",
+   "ecarte_si": [
+    "Sancti Spíritus",
+    "Cuba",
+    "Valle de los Ingenios",
+    "casa particular",
+    "Santiago de Cuba"
+   ],
+   "garde_si": [
+    "Tobago",
+    "Port of Spain",
+    "Trinidadian",
+    "Venezuela gas"
+   ]
+  },
+  {
+   "mot": "Trinidad",
+   "langues": [
+    "es"
+   ],
+   "sens": "capitale du Beni, en Bolivie",
+   "ecarte_si": [
+    "Beni",
+    "Bolivia",
+    "Mamoré",
+    "Santa Cruz",
+    "gobernación"
+   ],
+   "garde_si": [
+    "Tobago",
+    "Puerto España",
+    "Dragon",
+    "Caribe"
+   ]
+  },
+  {
+   "mot": "Trinidad",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "ville du Colorado, d'Uruguay ou des Philippines",
+   "ecarte_si": [
+    "Colorado",
+    "Las Animas",
+    "Flores Uruguay",
+    "Bohol",
+    "Trinidad State"
+   ],
+   "garde_si": [
+    "Tobago",
+    "Port of Spain",
+    "Trinidadian",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "Trinidad",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "prénom, nom de famille ou la Sainte Trinité",
+   "ecarte_si": [
+    "Santísima",
+    "hermandad",
+    "parroquia",
+    "señora",
+    "cofradía",
+    "doña"
+   ],
+   "garde_si": [
+    "Tobago",
+    "Puerto España",
+    "trinitense",
+    "Caribe"
+   ]
+  },
+  {
+   "mot": "Trinité",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Trinité religieuse et communes de France ou de Martinique",
+   "ecarte_si": [
+    "église",
+    "fête",
+    "sainte",
+    "La Trinité Martinique",
+    "La Trinité-sur-Mer",
+    "dogme"
+   ],
+   "garde_si": [
+    "Tobago",
+    "Port d'Espagne",
+    "trinidadien",
+    "Caraïbes"
+   ]
+  },
+  {
+   "mot": "Trinidad Scorpion",
+   "langues": [
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "variété de piment",
+   "ecarte_si": [
+    "pepper",
+    "Scoville",
+    "sauce",
+    "chili",
+    "seeds",
+    "Carolina Reaper"
+   ],
+   "garde_si": [
+    "Tobago",
+    "Port of Spain",
+    "government",
+    "police"
+   ]
+  },
+  {
+   "mot": "UNC",
+   "langues": [
+    "en"
+   ],
+   "sens": "université de Caroline du Nord",
+   "ecarte_si": [
+    "Chapel Hill",
+    "Tar Heels",
+    "basketball",
+    "North Carolina",
+    "coach"
+   ],
+   "garde_si": [
+    "Trinidad",
+    "Port of Spain",
+    "parliament",
+    "opposition"
+   ]
+  },
+  {
+   "mot": "PNM",
+   "langues": [
+    "en"
+   ],
+   "sens": "compagnie d'électricité du Nouveau-Mexique",
+   "ecarte_si": [
+    "New Mexico",
+    "Albuquerque",
+    "utility",
+    "rates",
+    "Avangrid"
+   ],
+   "garde_si": [
+    "Trinidad",
+    "Port of Spain",
+    "Balisier",
+    "opposition"
+   ]
+  },
+  {
+   "mot": "San Fernando",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "villes de Californie, d'Espagne, des Philippines, d'Argentine et du Venezuela",
+   "ecarte_si": [
+    "Valley",
+    "California",
+    "Cádiz",
+    "Pampanga",
+    "La Union",
+    "Apure",
+    "Chile"
+   ],
+   "garde_si": [
+    "Trinidad",
+    "Tobago",
+    "Southern Trinidad",
+    "TTPS"
+   ]
+  },
+  {
+   "mot": "Scarborough",
+   "langues": [
+    "en",
+    "zh"
+   ],
+   "sens": "ville d'Angleterre, banlieue de Toronto, récif de mer de Chine",
+   "ecarte_si": [
+    "Shoal",
+    "Toronto",
+    "Yorkshire",
+    "Philippines",
+    "China",
+    "Maine"
+   ],
+   "garde_si": [
+    "Tobago",
+    "THA",
+    "Chief Secretary",
+    "Trinidad"
+   ]
+  },
+  {
+   "mot": "Tobago Cays",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "îlots de Saint-Vincent-et-les-Grenadines",
+   "ecarte_si": [
+    "Grenadines",
+    "Mayreau",
+    "Union Island",
+    "snorkelling",
+    "voilier"
+   ],
+   "garde_si": [
+    "Port of Spain",
+    "THA",
+    "Scarborough",
+    "Trinidad"
+   ]
+  },
+  {
+   "mot": "Arima",
+   "langues": [
+    "en",
+    "ja",
+    "es"
+   ],
+   "sens": "station thermale du Japon et nom de famille",
+   "ecarte_si": [
+    "onsen",
+    "Kobe",
+    "Japan",
+    "有馬",
+    "horse race"
+   ],
+   "garde_si": [
+    "Trinidad",
+    "borough",
+    "TTPS",
+    "Tobago"
+   ]
+  },
+  {
+   "mot": "Chaguaramas",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "localité du Venezuela",
+   "ecarte_si": [
+    "Guárico",
+    "Venezuela",
+    "llanos",
+    "alcaldía"
+   ],
+   "garde_si": [
+    "Trinidad",
+    "Port of Spain",
+    "marina",
+    "US military radar"
+   ]
+  }
+ ],
+ "voisins": [
+  "VE",
+  "GY",
+  "GD",
+  "BB",
+  "VC"
+ ],
+ "a_part": [
+  "le carnaval",
+  "le calypso",
+  "la soca et le steelpan",
+  "le cricket",
+  "les athlètes du sprint",
+  "les doubles et le roti"
+ ]
+}

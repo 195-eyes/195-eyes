@@ -1,0 +1,324 @@
+{
+ "code": "VA",
+ "surs": [
+  {
+   "mot": "Saint-Siège",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "l'autorité du pape"
+  },
+  {
+   "mot": "Santa Sede",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "quoi": "Saint-Siège"
+  },
+  {
+   "mot": "Holy See",
+   "langues": [
+    "en"
+   ],
+   "quoi": "Saint-Siège"
+  },
+  {
+   "mot": "Heilige Stuhl",
+   "langues": [
+    "de"
+   ],
+   "quoi": "Saint-Siège"
+  },
+  {
+   "mot": "الكرسي الرسولي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Saint-Siège"
+  },
+  {
+   "mot": "教廷",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Saint-Siège"
+  },
+  {
+   "mot": "Святой Престол",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Saint-Siège"
+  },
+  {
+   "mot": "Città del Vaticano",
+   "langues": [
+    "it"
+   ],
+   "quoi": "l'État"
+  },
+  {
+   "mot": "Vatican City",
+   "langues": [
+    "en"
+   ],
+   "quoi": "l'État"
+  },
+  {
+   "mot": "梵蒂冈",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Vatican"
+  },
+  {
+   "mot": "الفاتيكان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Vatican"
+  },
+  {
+   "mot": "Ватикан",
+   "langues": [
+    "ru",
+    "uk",
+    "bg"
+   ],
+   "quoi": "Vatican"
+  },
+  {
+   "mot": "Vatikanstadt",
+   "langues": [
+    "de"
+   ],
+   "quoi": "l'État"
+  },
+  {
+   "mot": "Curie romaine",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "administration du Saint-Siège"
+  },
+  {
+   "mot": "Osservatore Romano",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal officiel"
+  },
+  {
+   "mot": "Vatican News",
+   "langues": [
+    "*"
+   ],
+   "quoi": "média officiel"
+  },
+  {
+   "mot": "Guardia Svizzera Pontificia",
+   "langues": [
+    "it"
+   ],
+   "quoi": "garde suisse"
+  },
+  {
+   "mot": "Secrétairerie d'État du Vatican",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "diplomatie du Saint-Siège"
+  },
+  {
+   "mot": "Sistine Chapel",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chapelle du palais"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Vatican",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le Saint-Siège",
+   "piege": "les musées du Vatican relèvent du tourisme"
+  },
+  {
+   "mot": "Vaticano",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "sens": "le Saint-Siège",
+   "piege": ""
+  },
+  {
+   "mot": "Saint-Pierre",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la place et la basilique, symboles du pape",
+   "piege": "Saint-Pierre à la Réunion, Saint-Pierre-et-Miquelon"
+  },
+  {
+   "mot": "Santa Marta",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "sens": "la résidence du pape",
+   "piege": "ville de Colombie et nom courant"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Vatican II",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le concile des années 1960, débat religieux",
+   "ecarte_si": [
+    "concile",
+    "council",
+    "liturgie",
+    "theology",
+    "paroisse",
+    "diocese"
+   ],
+   "garde_si": [
+    "Saint-Siège",
+    "Holy See",
+    "pape",
+    "Pope"
+   ]
+  },
+  {
+   "mot": "Santa Marta",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "ville de Colombie et favela de Rio",
+   "ecarte_si": [
+    "Magdalena",
+    "Colombia",
+    "Caribe",
+    "favela",
+    "Botafogo",
+    "puerto"
+   ],
+   "garde_si": [
+    "Vaticano",
+    "Papa",
+    "Francisco",
+    "Santa Sede"
+   ]
+  },
+  {
+   "mot": "Papa",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "fr",
+    "en"
+   ],
+   "sens": "pape, mais aussi pomme de terre et père",
+   "ecarte_si": [
+    "cosecha",
+    "patatas",
+    "precio de la papa",
+    "papa frita",
+    "Papua",
+    "papa poule"
+   ],
+   "garde_si": [
+    "Vaticano",
+    "Santa Sede",
+    "pontífice",
+    "Santa Sé"
+   ]
+  },
+  {
+   "mot": "Pope",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille courant",
+   "ecarte_si": [
+    "Nick",
+    "Ollie",
+    "cricket",
+    "County",
+    "Mr",
+    "batsman",
+    "Pope Francis High School"
+   ],
+   "garde_si": [
+    "Vatican",
+    "Holy See",
+    "pontiff",
+    "Saint-Siège"
+   ]
+  },
+  {
+   "mot": "教皇岛",
+   "langues": [
+    "zh"
+   ],
+   "sens": "l'île du Pape à Avignon et les noms de lieux ou de vins « du pape »",
+   "ecarte_si": [
+    "葡萄酒",
+    "酒庄",
+    "产区",
+    "旅游"
+   ],
+   "garde_si": [
+    "梵蒂冈",
+    "教廷",
+    "教宗",
+    "良十四世"
+   ]
+  },
+  {
+   "mot": "Vatikan",
+   "langues": [
+    "de",
+    "tr",
+    "id"
+   ],
+   "sens": "le « Vatican » d'un domaine : image pour un centre d'autorité",
+   "ecarte_si": [
+    "des Fußballs",
+    "des Weins",
+    "Bayreuth",
+    "der Mormonen"
+   ],
+   "garde_si": [
+    "Papst",
+    "Paus",
+    "Papa",
+    "Heiliger Stuhl"
+   ]
+  }
+ ],
+ "voisins": [
+  "IT"
+ ],
+ "a_part": [
+  "la foi et les fêtes religieuses",
+  "la vie de l'Église catholique dans chaque pays",
+  "les musées et le tourisme",
+  "les archives et l'art",
+  "la garde suisse"
+ ]
+}

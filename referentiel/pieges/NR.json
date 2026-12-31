@@ -1,0 +1,347 @@
+{
+ "code": "NR",
+ "surs": [
+  {
+   "mot": "Nauru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "瑙鲁",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ナウル",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Науру",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ناورو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Naoero",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du pays en nauruan"
+  },
+  {
+   "mot": "Aiwo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district du port"
+  },
+  {
+   "mot": "Anibare",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district et baie"
+  },
+  {
+   "mot": "Denigomodu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Meneng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Buada Lagoon",
+   "langues": [
+    "en"
+   ],
+   "quoi": "lagune intérieure"
+  },
+  {
+   "mot": "Anetan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Nibok",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Uaboe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Nauru Airlines",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "RONPhos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique du phosphate"
+  },
+  {
+   "mot": "Nauruan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant ou chose du pays"
+  },
+  {
+   "mot": "Republic of Nauru",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Yaren",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement nauruan",
+   "piege": "aussi un prénom turc et une cigogne célèbre en Turquie"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Yaren",
+   "langues": [
+    "tr"
+   ],
+   "sens": "prénom turc et cigogne suivie chaque année par la presse turque",
+   "ecarte_si": [
+    "leylek",
+    "Bursa",
+    "Karacabey",
+    "Eskikaraağaç",
+    "balıkçı",
+    "dizi"
+   ],
+   "garde_si": [
+    "Nauru",
+    "Pasifik",
+    "ada",
+    "parlamento"
+   ]
+  },
+  {
+   "mot": "Науруз",
+   "langues": [
+    "ru",
+    "kk",
+    "uz"
+   ],
+   "sens": "la fête du printemps (Nowruz, Наурыз)",
+   "ecarte_si": [
+    "праздник",
+    "весна",
+    "Казахстан",
+    "Наурыз",
+    "Татарстан",
+    "плов"
+   ],
+   "garde_si": [
+    "Науру",
+    "Тихий океан",
+    "остров",
+    "Австралия"
+   ]
+  },
+  {
+   "mot": "Nowruz",
+   "langues": [
+    "*"
+   ],
+   "sens": "le nouvel an persan (Novruz, Nauryz, Nawroz)",
+   "ecarte_si": [
+    "Persian",
+    "Iran",
+    "spring",
+    "equinox",
+    "Kazakhstan",
+    "Kurdish",
+    "Nauryz",
+    "Nevruz"
+   ],
+   "garde_si": [
+    "Nauru",
+    "Pacific",
+    "Yaren",
+    "asylum"
+   ]
+  },
+  {
+   "mot": "نوروز",
+   "langues": [
+    "ar",
+    "fa",
+    "ur"
+   ],
+   "sens": "le nouvel an persan, proche de ناورو",
+   "ecarte_si": [
+    "عيد",
+    "الربيع",
+    "إيران",
+    "الأكراد",
+    "كردستان"
+   ],
+   "garde_si": [
+    "ناورو",
+    "المحيط الهادئ",
+    "أستراليا",
+    "لاجئين"
+   ]
+  },
+  {
+   "mot": "Nauru House",
+   "langues": [
+    "en"
+   ],
+   "sens": "un immeuble de Melbourne",
+   "ecarte_si": [
+    "Melbourne",
+    "Collins Street",
+    "building",
+    "tower",
+    "skyscraper"
+   ],
+   "garde_si": [
+    "Nauruan government",
+    "Yaren",
+    "president",
+    "refugees"
+   ]
+  },
+  {
+   "mot": "治る",
+   "langues": [
+    "ja"
+   ],
+   "sens": "verbe japonais lu « naoru », proche de ナウル",
+   "ecarte_si": [
+    "病気",
+    "風邪",
+    "症状",
+    "治療",
+    "完治"
+   ],
+   "garde_si": [
+    "ナウル",
+    "太平洋",
+    "共和国",
+    "政府"
+   ]
+  },
+  {
+   "mot": "naura",
+   "langues": [
+    "fi",
+    "hi",
+    "id"
+   ],
+   "sens": "mots et prénoms proches (rire en finnois, prénom Naura)",
+   "ecarte_si": [
+    "actress",
+    "singer",
+    "artis",
+    "Finnish",
+    "lagu",
+    "nauraa"
+   ],
+   "garde_si": [
+    "Nauru",
+    "Yaren",
+    "Pacific",
+    "phosphate"
+   ]
+  },
+  {
+   "mot": "Pleasant Island",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancien nom du pays, mais nom de lieux ailleurs",
+   "ecarte_si": [
+    "Alaska",
+    "Maine",
+    "New York",
+    "lake",
+    "resort",
+    "cottage"
+   ],
+   "garde_si": [
+    "Nauru",
+    "phosphate",
+    "Pacific",
+    "history"
+   ]
+  },
+  {
+   "mot": "Nauru Agreement",
+   "langues": [
+    "en"
+   ],
+   "sens": "accord sur le thon entre huit pays du Pacifique",
+   "ecarte_si": [
+    "PNA",
+    "tuna",
+    "Marshall Islands",
+    "Kiribati",
+    "Vessel Day Scheme"
+   ],
+   "garde_si": [
+    "Nauru government",
+    "president",
+    "parliament",
+    "Yaren"
+   ]
+  }
+ ],
+ "voisins": [
+  "KI",
+  "MH",
+  "SB"
+ ],
+ "a_part": [
+  "le compte officiel et les traits d'humour sur la taille du pays",
+  "l'histoire de la richesse du phosphate racontée en curiosité",
+  "les maladies (obésité, diabète) en palmarès mondiaux",
+  "l'haltérophilie et les Jeux du Pacifique"
+ ]
+}

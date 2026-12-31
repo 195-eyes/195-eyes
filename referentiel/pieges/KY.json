@@ -1,0 +1,368 @@
+{
+ "code": "KY",
+ "surs": [
+  {
+   "mot": "Cayman Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Îles Caïmans",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Islas Caimán",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Ilhas Cayman",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Kaimaninseln",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "开曼群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "ケイマン諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Каймановы острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "جزر كايمان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Cayman Adaları",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Kepulauan Cayman",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "George Town, Cayman",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Grand Cayman",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Cayman Brac",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Little Cayman",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Cayman Islands Monetary Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "régulateur financier"
+  },
+  {
+   "mot": "Royal Cayman Islands Police Service",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Cayman Compass",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
+  },
+  {
+   "mot": "Caymanian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant du territoire"
+  },
+  {
+   "mot": "Cayman Airways",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "George Town",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement du territoire",
+   "piege": "aussi la capitale de Penang en Malaisie et des villes des Bahamas, du Guyana et d'Australie"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Cayman",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "voiture Porsche 718 Cayman",
+   "ecarte_si": [
+    "Porsche",
+    "718",
+    "GT4",
+    "coupé",
+    "Boxster"
+   ],
+   "garde_si": [
+    "Grand Cayman",
+    "Cayman Islands",
+    "Caymanian",
+    "Cayman Compass"
+   ]
+  },
+  {
+   "mot": "Caimán",
+   "langues": [
+    "es"
+   ],
+   "sens": "l'animal, des surnoms et des clubs",
+   "ecarte_si": [
+    "cocodrilo",
+    "reptil",
+    "río",
+    "capturan",
+    "Junior"
+   ],
+   "garde_si": [
+    "Islas Caimán",
+    "Cayman Islands",
+    "Grand Cayman",
+    "Caymanian"
+   ]
+  },
+  {
+   "mot": "caïman",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'animal, ou un répétiteur à l'École normale supérieure",
+   "ecarte_si": [
+    "reptile",
+    "crocodile",
+    "Guyane",
+    "ENS",
+    "marais"
+   ],
+   "garde_si": [
+    "îles Caïmans",
+    "Cayman Islands",
+    "Grand Cayman",
+    "Caymanian"
+   ]
+  },
+  {
+   "mot": "Kaiman",
+   "langues": [
+    "de"
+   ],
+   "sens": "l'animal",
+   "ecarte_si": [
+    "Reptil",
+    "Krokodil",
+    "Zoo",
+    "Baggersee"
+   ],
+   "garde_si": [
+    "Kaimaninseln",
+    "Cayman Islands",
+    "Grand Cayman",
+    "Caymanian"
+   ]
+  },
+  {
+   "mot": "George Town",
+   "langues": [
+    "en",
+    "ms"
+   ],
+   "sens": "capitale de l'État de Penang, en Malaisie",
+   "ecarte_si": [
+    "Penang",
+    "Pulau Pinang",
+    "Malaysia",
+    "heritage"
+   ],
+   "garde_si": [
+    "Cayman",
+    "Cayman Islands",
+    "Grand Cayman",
+    "Caymanian"
+   ]
+  },
+  {
+   "mot": "Georgetown",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier de Washington, université et capitale du Guyana",
+   "ecarte_si": [
+    "University",
+    "Hoyas",
+    "Guyana",
+    "Washington",
+    "D.C.",
+    "Texas"
+   ],
+   "garde_si": [
+    "Cayman",
+    "Cayman Islands",
+    "Grand Cayman",
+    "Caymanian"
+   ]
+  },
+  {
+   "mot": "Cayman-registered",
+   "langues": [
+    "en"
+   ],
+   "sens": "fonds ou société d'un autre pays simplement enregistrés sur place",
+   "ecarte_si": [
+    "fund",
+    "SPV",
+    "shares",
+    "IPO",
+    "holdings",
+    "listed"
+   ],
+   "garde_si": [
+    "Cayman Islands Monetary Authority",
+    "premier",
+    "Cayman Islands",
+    "Grand Cayman"
+   ]
+  },
+  {
+   "mot": "开曼",
+   "langues": [
+    "zh"
+   ],
+   "sens": "société chinoise enregistrée sur place, sans actualité du territoire",
+   "ecarte_si": [
+    "公司",
+    "上市",
+    "股份",
+    "控股",
+    "注册"
+   ],
+   "garde_si": [
+    "开曼政府",
+    "Cayman Islands",
+    "Grand Cayman",
+    "Caymanian"
+   ]
+  },
+  {
+   "mot": "Cayman",
+   "langues": [
+    "en"
+   ],
+   "sens": "parfum, vélo, chaussure ou autre produit de ce nom",
+   "ecarte_si": [
+    "shoe",
+    "bike",
+    "golf",
+    "fragrance"
+   ],
+   "garde_si": [
+    "Grand Cayman",
+    "Cayman Islands",
+    "Caymanian",
+    "Cayman Compass"
+   ]
+  },
+  {
+   "mot": "Seven Mile Beach",
+   "langues": [
+    "en"
+   ],
+   "sens": "plages du même nom en Jamaïque, en Tasmanie et dans le New Jersey",
+   "ecarte_si": [
+    "Negril",
+    "Tasmania",
+    "New Jersey",
+    "Hobart"
+   ],
+   "garde_si": [
+    "Grand Cayman",
+    "Cayman Islands",
+    "Caymanian",
+    "Cayman Compass"
+   ]
+  }
+ ],
+ "voisins": [
+  "BM",
+  "VG"
+ ],
+ "a_part": [
+  "la plongée et les vacances",
+  "les montages financiers d'entreprises étrangères",
+  "les croisières",
+  "les compétitions de natation"
+ ]
+}

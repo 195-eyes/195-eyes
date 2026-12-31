@@ -1,0 +1,317 @@
+{
+ "code": "TL",
+ "surs": [
+  {
+   "mot": "Timor-Leste",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Timor Leste",
+   "langues": [
+    "id",
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Timor oriental",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "East Timor",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Osttimor",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Timor Oriental",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "东帝汶",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "東ティモール",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "동티모르",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "تيمور الشرقية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Восточный Тимор",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Timor Timur",
+   "langues": [
+    "id"
+   ],
+   "quoi": "ancien nom indonésien"
+  },
+  {
+   "mot": "Dili, Timor",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Baucau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Oecusse",
+   "langues": [
+    "*"
+   ],
+   "quoi": "enclave"
+  },
+  {
+   "mot": "Lospalos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Fretilin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "CNRT",
+   "langues": [
+    "pt",
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Tasi Mane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "projet pétrolier"
+  },
+  {
+   "mot": "Greater Sunrise",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gisement de gaz partagé avec l'Australie"
+  },
+  {
+   "mot": "Tetum",
+   "langues": [
+    "*"
+   ],
+   "quoi": "langue"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Díli",
+   "langues": [
+    "pt"
+   ],
+   "sens": "le gouvernement timorais",
+   "piege": ""
+  },
+  {
+   "mot": "Dili",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "le gouvernement timorais",
+   "piege": "Mot courant ou prénom dans d'autres langues"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Dili",
+   "langues": [
+    "tr",
+    "en",
+    "id"
+   ],
+   "sens": "« langue » en turc, prénom indien, plat, quartier de Delhi (Dilli)",
+   "ecarte_si": [
+    "dili",
+    "Türk dili",
+    "Dilli",
+    "Dili Haat",
+    "işaret dili",
+    "anadili"
+   ],
+   "garde_si": [
+    "Timor",
+    "Díli",
+    "ASEAN",
+    "Timor-Leste"
+   ]
+  },
+  {
+   "mot": "Timor",
+   "langues": [
+    "id",
+    "pt",
+    "en"
+   ],
+   "sens": "l'île entière et sa partie indonésienne (Kupang), Mer de Timor",
+   "ecarte_si": [
+    "Kupang",
+    "Nusa Tenggara Timur",
+    "NTT",
+    "Timor Tengah",
+    "Atambua",
+    "Timor Sea",
+    "oil spill",
+    "Darwin"
+   ],
+   "garde_si": [
+    "Timor-Leste",
+    "Díli",
+    "Fretilin",
+    "ASEAN"
+   ]
+  },
+  {
+   "mot": "timur",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "« est » en indonésien, et prénom Timur",
+   "ecarte_si": [
+    "Jawa Timur",
+    "Jakarta Timur",
+    "Kalimantan Timur",
+    "Timur Tengah",
+    "Тимур"
+   ],
+   "garde_si": [
+    "Timor Leste",
+    "Dili",
+    "Timor Timur",
+    "Baucau",
+    "Timor oriental"
+   ]
+  },
+  {
+   "mot": "Тимор",
+   "langues": [
+    "ru"
+   ],
+   "sens": "proche du prénom Тимур",
+   "ecarte_si": [
+    "Тимур",
+    "Казань",
+    "спортсмен",
+    "актёр"
+   ],
+   "garde_si": [
+    "Восточный",
+    "Дили",
+    "АСЕАН",
+    "Австралия"
+   ]
+  },
+  {
+   "mot": "Timor",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "voiture indonésienne ancienne, et « timorato » (timide)",
+   "ecarte_si": [
+    "Timor S515",
+    "voiture",
+    "mobil",
+    "timorato",
+    "timide"
+   ],
+   "garde_si": [
+    "Timor oriental",
+    "Dili",
+    "Portugal",
+    "Australie"
+   ]
+  },
+  {
+   "mot": "timorense",
+   "langues": [
+    "pt"
+   ],
+   "sens": "adjectif, parfois pour l'île entière",
+   "ecarte_si": [
+    "ocidental",
+    "Kupang",
+    "indonésio",
+    "crocodilo lenda"
+   ],
+   "garde_si": [
+    "Timor-Leste",
+    "Díli",
+    "governo",
+    "parlamento"
+   ]
+  }
+ ],
+ "voisins": [
+  "ID",
+  "AU",
+  "PT"
+ ],
+ "a_part": [
+  "le café de Timor",
+  "la plongée et le tourisme",
+  "la coopération de langue portugaise culturelle"
+ ]
+}

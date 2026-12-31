@@ -1,0 +1,354 @@
+{
+ "code": "AL",
+ "surs": [
+  {
+   "mot": "Tirana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tiranë",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Тирана",
+   "langues": [
+    "ru",
+    "bg",
+    "sr",
+    "mk"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "تيرانا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "地拉那",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tiran",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Durrës",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Vlorë",
+   "langues": [
+    "sq",
+    "en",
+    "fr"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Shkodër",
+   "langues": [
+    "sq",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Gjirokastër",
+   "langues": [
+    "sq",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Korçë",
+   "langues": [
+    "sq",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sazan",
+   "langues": [
+    "sq",
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Shqipëri",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Shqipëria",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Kuvendi i Shqipërisë",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Албания",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "阿尔巴尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Arnavutluk",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "OSHEE",
+   "langues": [
+    "sq",
+    "en"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Albpetrol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État pétrolière"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tirana",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement albanais",
+   "piege": "Tirana sert aussi de lieu à des sommets internationaux."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Albany",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "villes d'Albany aux États-Unis et en Australie",
+   "ecarte_si": [
+    "New York",
+    "governor",
+    "lawmakers",
+    "Georgia",
+    "Western Australia",
+    "Oregon",
+    "police"
+   ],
+   "garde_si": [
+    "Tirana",
+    "Albanian",
+    "Balkans",
+    "Albanian government"
+   ]
+  },
+  {
+   "mot": "Albanian",
+   "langues": [
+    "en",
+    "sq",
+    "de"
+   ],
+   "sens": "les Albanais du Kosovo ou de Macédoine du Nord, qui parlent d'un autre pays",
+   "ecarte_si": [
+    "Pristina",
+    "Kosovo",
+    "Skopje",
+    "Tetovo",
+    "Presevo",
+    "Mitrovica"
+   ],
+   "garde_si": [
+    "Tirana",
+    "Albania",
+    "Albanian government",
+    "Durrës"
+   ]
+  },
+  {
+   "mot": "Caucasian Albania",
+   "langues": [
+    "en",
+    "ru",
+    "fr",
+    "az"
+   ],
+   "sens": "l'Albanie du Caucase, ancien royaume en Azerbaïdjan",
+   "ecarte_si": [
+    "Azerbaijan",
+    "Udi",
+    "Caucasian",
+    "antique",
+    "Qafqaz",
+    "Albaniyası"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Alba",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "fr"
+   ],
+   "sens": "nom gaélique de l'Écosse, ville italienne d'Alba, prénom",
+   "ecarte_si": [
+    "Scotland",
+    "Alba Party",
+    "Piedmont",
+    "truffle",
+    "truffe",
+    "Iulia",
+    "actriz"
+   ],
+   "garde_si": [
+    "Tirana",
+    "Albania",
+    "Tiranë",
+    "Balkans"
+   ]
+  },
+  {
+   "mot": "albanais",
+   "langues": [
+    "fr"
+   ],
+   "sens": "pays albanais d'Annecy et de Rumilly, en Savoie",
+   "ecarte_si": [
+    "Rumilly",
+    "Haute-Savoie",
+    "Annecy",
+    "communauté de communes",
+    "Savoie"
+   ],
+   "garde_si": [
+    "Tirana",
+    "Albanie",
+    "Balkans",
+    "Albanian government"
+   ]
+  },
+  {
+   "mot": "Arnavut",
+   "langues": [
+    "tr"
+   ],
+   "sens": "nom de famille, plat de foie à l'albanaise, quartier d'Istanbul",
+   "ecarte_si": [
+    "ciğeri",
+    "Arnavutköy",
+    "İstanbul",
+    "kaldırımı",
+    "tarif"
+   ],
+   "garde_si": [
+    "Tiran",
+    "Arnavutluk",
+    "Balkan",
+    "Tirana"
+   ]
+  },
+  {
+   "mot": "ألبانيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "à ne pas confondre avec Almanya (ألمانيا), l'Allemagne",
+   "ecarte_si": [
+    "ألمانيا",
+    "برلين",
+    "ميونخ",
+    "المستشار",
+    "البوندستاغ"
+   ],
+   "garde_si": [
+    "تيرانا",
+    "البلقان",
+    "كوسوفو",
+    "Tirana"
+   ]
+  },
+  {
+   "mot": "Albania",
+   "langues": [
+    "es",
+    "it",
+    "en"
+   ],
+   "sens": "prénom, localités et rues appelées Albania",
+   "ecarte_si": [
+    "calle",
+    "barrio",
+    "Santander",
+    "La Guajira",
+    "Caquetá",
+    "municipio"
+   ],
+   "garde_si": [
+    "Tirana",
+    "Balcanes",
+    "Albanese",
+    "Albanian government"
+   ]
+  }
+ ],
+ "voisins": [
+  "XK",
+  "MK",
+  "ME",
+  "GR",
+  "IT"
+ ],
+ "a_part": [
+  "le football albanais",
+  "le tourisme sur la Riviera",
+  "la mafia et les trafics vus comme faits divers à l'étranger",
+  "les traversées de migrants albanais vers l'Angleterre lorsqu'il s'agit de faits divers"
+ ]
+}

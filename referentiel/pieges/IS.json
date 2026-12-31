@@ -1,0 +1,385 @@
+{
+ "code": "IS",
+ "surs": [
+  {
+   "mot": "Reykjavík",
+   "langues": [
+    "is",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Reykjavik",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "id"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Alþingi",
+   "langues": [
+    "is"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Althing",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Keflavík",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport et base"
+  },
+  {
+   "mot": "Akureyri",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Grindavík",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port menacé par le volcan"
+  },
+  {
+   "mot": "Reykjanes",
+   "langues": [
+    "*"
+   ],
+   "quoi": "péninsule volcanique"
+  },
+  {
+   "mot": "Eyjafjallajökull",
+   "langues": [
+    "*"
+   ],
+   "quoi": "volcan"
+  },
+  {
+   "mot": "Vatnajökull",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand glacier"
+  },
+  {
+   "mot": "Seðlabanki Íslands",
+   "langues": [
+    "is"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Landsvirkjun",
+   "langues": [
+    "*"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "Sjálfstæðisflokkurinn",
+   "langues": [
+    "is"
+   ],
+   "quoi": "parti de l'Indépendance"
+  },
+  {
+   "mot": "Samfylkingin",
+   "langues": [
+    "is"
+   ],
+   "quoi": "parti social-démocrate"
+  },
+  {
+   "mot": "Landhelgisgæslan",
+   "langues": [
+    "is"
+   ],
+   "quoi": "garde-côtes"
+  },
+  {
+   "mot": "Vestmannaeyjar",
+   "langues": [
+    "is",
+    "en"
+   ],
+   "quoi": "îles Vestmann"
+  },
+  {
+   "mot": "Исландия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "冰岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "アイスランド",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "آيسلندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Ισλανδία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "İzlanda",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Reykjavik",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement islandais",
+   "piege": "le sommet de Reykjavik de 1986 entre Américains et Soviétiques"
+  },
+  {
+   "mot": "Stjórnarráðið",
+   "langues": [
+    "is"
+   ],
+   "sens": "les bureaux du gouvernement",
+   "piege": "aussi le bâtiment lui-même dans les nouvelles locales"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Island",
+   "langues": [
+    "de",
+    "da",
+    "no",
+    "sv"
+   ],
+   "sens": "le pays en allemand et en scandinave, mais « île » en anglais",
+   "ecarte_si": [
+    "Long Island",
+    "Rhode Island",
+    "resort",
+    "island nation",
+    "tropical",
+    "Coney",
+    "Staten",
+    "ferry"
+   ],
+   "garde_si": [
+    "Reykjavik",
+    "Vulkan",
+    "isländisch",
+    "Althing",
+    "Geysir"
+   ]
+  },
+  {
+   "mot": "Iceland",
+   "langues": [
+    "en"
+   ],
+   "sens": "la chaîne britannique de supermarchés surgelés",
+   "ecarte_si": [
+    "supermarket",
+    "store",
+    "shoppers",
+    "frozen food",
+    "Foods",
+    "aisle",
+    "Tesco",
+    "price",
+    "deals"
+   ],
+   "garde_si": [
+    "Reykjavik",
+    "volcano",
+    "Icelandic",
+    "Althing",
+    "glacier"
+   ]
+  },
+  {
+   "mot": "Ireland",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "l'Irlande, confondue avec l'Islande (Irlande, Irlandia, İrlanda, Ирландия)",
+   "ecarte_si": [
+    "Dublin",
+    "Irish",
+    "Irlande",
+    "Irlanda",
+    "Ирландия",
+    "爱尔兰",
+    "أيرلندا"
+   ],
+   "garde_si": [
+    "Reykjavik",
+    "Iceland",
+    "Islande",
+    "冰岛",
+    "آيسلندا"
+   ]
+  },
+  {
+   "mot": "Islandia",
+   "langues": [
+    "es",
+    "pl"
+   ],
+   "sens": "un village de l'État de New York et des noms d'immeubles",
+   "ecarte_si": [
+    "New York",
+    "Suffolk County",
+    "village board",
+    "Long Island",
+    "Computer Associates"
+   ],
+   "garde_si": [
+    "Reikiavik",
+    "volcán",
+    "islandés",
+    "Reykjavik"
+   ]
+  },
+  {
+   "mot": "冰岛茶",
+   "langues": [
+    "zh"
+   ],
+   "sens": "un village du Yunnan célèbre pour son thé pu-erh",
+   "ecarte_si": [
+    "普洱",
+    "茶",
+    "古树",
+    "云南",
+    "临沧",
+    "勐库",
+    "茶叶"
+   ],
+   "garde_si": [
+    "雷克雅未克",
+    "火山",
+    "总理",
+    "大使"
+   ]
+  },
+  {
+   "mot": "islandais",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le cheval islandais",
+   "ecarte_si": [
+    "cheval",
+    "poney",
+    "allure",
+    "tölt",
+    "élevage",
+    "équitation",
+    "race"
+   ],
+   "garde_si": [
+    "Reykjavik",
+    "gouvernement",
+    "volcan",
+    "Althing"
+   ]
+  },
+  {
+   "mot": "islas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "« îles », proche de l'Islande dans les titres coupés",
+   "ecarte_si": [
+    "Canarias",
+    "Malvinas",
+    "Baleares",
+    "Galápagos",
+    "turismo",
+    "Feroe"
+   ],
+   "garde_si": [
+    "Reikiavik",
+    "Islandia",
+    "islandés",
+    "volcán"
+   ]
+  },
+  {
+   "mot": "icelandic poppy",
+   "langues": [
+    "en"
+   ],
+   "sens": "une fleur et des races dites islandaises",
+   "ecarte_si": [
+    "flower",
+    "garden",
+    "seeds",
+    "sheepdog",
+    "puppy",
+    "plant",
+    "yogurt"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "IE",
+  "FO",
+  "NO",
+  "GL"
+ ],
+ "a_part": [
+  "les éruptions vues comme un spectacle et les aurores boréales",
+  "les voyages, les lagons chauds et les tournages de séries",
+  "le football et le handball",
+  "la musique",
+  "les chevaux et les moutons",
+  "le yaourt skyr"
+ ]
+}

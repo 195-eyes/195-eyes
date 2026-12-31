@@ -1,0 +1,449 @@
+{
+ "code": "DO",
+ "surs": [
+  {
+   "mot": "República Dominicana",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Dominican Republic",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "République dominicaine",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Dominikanische Republik",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "多米尼加共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Доминиканская Республика",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جمهورية الدومينيكان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ドミニカ共和国",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Dominik Cumhuriyeti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Republik Dominika",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Santo Domingo de Guzmán",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Santiago de los Caballeros",
+   "langues": [
+    "es"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Punta Cana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "zone touristique"
+  },
+  {
+   "mot": "La Altagracia",
+   "langues": [
+    "es"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "San Francisco de Macorís",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "San Pedro de Macorís",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "La Romana, República Dominicana",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Puerto Plata",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Barahona",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville et province (aussi un nom de famille)"
+  },
+  {
+   "mot": "Dajabón",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville frontière"
+  },
+  {
+   "mot": "PRM",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "PLD",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Banreservas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque publique"
+  },
+  {
+   "mot": "Edesur",
+   "langues": [
+    "es"
+   ],
+   "quoi": "distributeur d'électricité"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Santo Domingo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "it"
+   ],
+   "sens": "le gouvernement dominicain",
+   "piege": "aussi des villes d'Équateur, du Chili et d'Espagne, et un saint"
+  },
+  {
+   "mot": "Palacio Nacional",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence dominicaine",
+   "piege": "le même nom existe au Mexique, au Guatemala et ailleurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Dominica",
+   "langues": [
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "la Dominique, un autre État des Caraïbes",
+   "ecarte_si": [
+    "Roseau",
+    "Commonwealth of Dominica",
+    "OECS",
+    "citizenship by investment"
+   ],
+   "garde_si": [
+    "Santo Domingo",
+    "Haiti",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  },
+  {
+   "mot": "Dominique",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Dominique, ou un prénom très courant",
+   "ecarte_si": [
+    "Roseau",
+    "île de la Dominique",
+    "M.",
+    "Mme"
+   ],
+   "garde_si": [
+    "République dominicaine",
+    "Saint-Domingue",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  },
+  {
+   "mot": "Dominican",
+   "langues": [
+    "en"
+   ],
+   "sens": "religieux de l'ordre des Dominicains, université, ou habitant de la Dominique",
+   "ecarte_si": [
+    "friar",
+    "priest",
+    "sisters",
+    "order",
+    "University",
+    "Roseau"
+   ],
+   "garde_si": [
+    "Santo Domingo",
+    "Haiti",
+    "Punta Cana",
+    "República Dominicana"
+   ]
+  },
+  {
+   "mot": "dominicain",
+   "langues": [
+    "fr"
+   ],
+   "sens": "religieux dominicain",
+   "ecarte_si": [
+    "frère",
+    "couvent",
+    "ordre",
+    "prêtre"
+   ],
+   "garde_si": [
+    "Saint-Domingue",
+    "Haïti",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  },
+  {
+   "mot": "dominicana",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "adjectif des religieuses ou de l'ordre, ou de la Dominique",
+   "ecarte_si": [
+    "orden",
+    "monja",
+    "convento",
+    "fraile"
+   ],
+   "garde_si": [
+    "República Dominicana",
+    "RD",
+    "Punta Cana",
+    "Santiago de los Caballeros"
+   ]
+  },
+  {
+   "mot": "Santo Domingo",
+   "langues": [
+    "es"
+   ],
+   "sens": "Santo Domingo de los Tsáchilas en Équateur, de la Calzada en Espagne ou fête du saint",
+   "ecarte_si": [
+    "Tsáchilas",
+    "Ecuador",
+    "de la Calzada",
+    "La Rioja",
+    "fiesta",
+    "parroquia"
+   ],
+   "garde_si": [
+    "República Dominicana",
+    "Haití",
+    "Punta Cana",
+    "Santiago de los Caballeros"
+   ]
+  },
+  {
+   "mot": "Saint-Domingue",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'ancienne colonie qui est devenue Haïti",
+   "ecarte_si": [
+    "1791",
+    "1804",
+    "colonie",
+    "esclavage",
+    "révolution"
+   ],
+   "garde_si": [
+    "Punta Cana",
+    "República Dominicana",
+    "Santiago de los Caballeros",
+    "PRM"
+   ]
+  },
+  {
+   "mot": "La Vega",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville dominicaine, mais aussi quartiers et communes de Colombie, du Chili et d'Espagne",
+   "ecarte_si": [
+    "Cundinamarca",
+    "Caracas",
+    "Asturias",
+    "mercado La Vega"
+   ],
+   "garde_si": [
+    "provincia de La Vega",
+    "Cibao",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  },
+  {
+   "mot": "Santiago",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "capitale du Chili",
+   "ecarte_si": [
+    "Chile",
+    "La Moneda",
+    "metro de Santiago",
+    "Compostela"
+   ],
+   "garde_si": [
+    "Santiago de los Caballeros",
+    "Cibao",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  },
+  {
+   "mot": "San Cristóbal",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville du Venezuela et du Mexique, île des Galápagos",
+   "ecarte_si": [
+    "Táchira",
+    "de las Casas",
+    "Chiapas",
+    "Galápagos"
+   ],
+   "garde_si": [
+    "República Dominicana",
+    "provincia de San Cristóbal",
+    "Punta Cana",
+    "Santiago de los Caballeros"
+   ]
+  },
+  {
+   "mot": "RD",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "sigle de Research and Development ou d'autres institutions",
+   "ecarte_si": [
+    "R&D",
+    "recherche",
+    "road",
+    "registered dietitian"
+   ],
+   "garde_si": [
+    "Santo Domingo",
+    "peso dominicano",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  },
+  {
+   "mot": "多米尼加",
+   "langues": [
+    "zh"
+   ],
+   "sens": "peut désigner la Dominique, dont le nom chinois est « 多米尼克 »",
+   "ecarte_si": [
+    "多米尼克",
+    "罗索",
+    "多米尼克总理",
+    "罗索市"
+   ],
+   "garde_si": [
+    "圣多明各",
+    "海地",
+    "República Dominicana",
+    "Punta Cana"
+   ]
+  }
+ ],
+ "voisins": [
+  "DM",
+  "HT",
+  "PR"
+ ],
+ "a_part": [
+  "le base-ball et la Ligue majeure",
+  "les vacances à Punta Cana",
+  "le merengue et la bachata",
+  "les faits divers de touristes",
+  "les cigares"
+ ]
+}

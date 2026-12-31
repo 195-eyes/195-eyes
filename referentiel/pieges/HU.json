@@ -1,0 +1,433 @@
+{
+ "code": "HU",
+ "surs": [
+  {
+   "mot": "Magyarország",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "le pays en hongrois"
+  },
+  {
+   "mot": "Budapest",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Debrecen",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Szeged",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Miskolc",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Győr",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Pécs",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Székesfehérvár",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Országgyűlés",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Magyar Nemzeti Bank",
+   "langues": [
+    "hu",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "forint",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la monnaie"
+  },
+  {
+   "mot": "Fidesz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Tisza Párt",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Mi Hazánk",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "KDNP",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "parti chrétien-démocrate"
+  },
+  {
+   "mot": "MVM Energetika",
+   "langues": [
+    "hu",
+    "en"
+   ],
+   "quoi": "énergéticien public"
+  },
+  {
+   "mot": "Paksi atomerőmű",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Венгрия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Угорщина",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "匈牙利",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "المجر",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays, avec l'article"
+  },
+  {
+   "mot": "Ουγγαρία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Macaristan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Węgry",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Maďarsko",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Budapest",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement hongrois",
+   "piege": "le mémorandum de Budapest sur l'Ukraine et la convention de Budapest sur la cybercriminalité"
+  },
+  {
+   "mot": "Karmelita",
+   "langues": [
+    "hu"
+   ],
+   "sens": "les services du Premier ministre",
+   "piege": "aussi l'ordre religieux des Carmes"
+  },
+  {
+   "mot": "Sándor-palota",
+   "langues": [
+    "hu"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Hungary",
+   "langues": [
+    "en"
+   ],
+   "sens": "confusion avec « hungry », la faim",
+   "ecarte_si": [
+    "hungry",
+    "hunger",
+    "appetite",
+    "starving",
+    "food bank",
+    "meal"
+   ],
+   "garde_si": [
+    "Budapest",
+    "Hungarian",
+    "parliament",
+    "forint",
+    "EU"
+   ]
+  },
+  {
+   "mot": "Hongrois",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "la mémorandum de Budapest et la convention de Budapest, qui ne parlent pas du pays",
+   "ecarte_si": [
+    "memorandum",
+    "mémorandum",
+    "cybercrime",
+    "cybercriminalité",
+    "security guarantees",
+    "Будапештский меморандум"
+   ],
+   "garde_si": [
+    "gouvernement hongrois",
+    "Fidesz",
+    "forint",
+    "Országgyűlés"
+   ]
+  },
+  {
+   "mot": "المجرى",
+   "langues": [
+    "ar"
+   ],
+   "sens": "« le cours d'eau » ou « le détroit », proche de « المجر »",
+   "ecarte_si": [
+    "مجرى النهر",
+    "الملاحي",
+    "المياه",
+    "البولي",
+    "الهوائي",
+    "السيول"
+   ],
+   "garde_si": [
+    "بودابست",
+    "الهنغاري",
+    "المجري",
+    "الحكومة المجرية"
+   ]
+  },
+  {
+   "mot": "Magyar",
+   "langues": [
+    "hu",
+    "en"
+   ],
+   "sens": "« hongrois », mais aussi un nom de famille courant",
+   "ecarte_si": [
+    "coach",
+    "police",
+    "County",
+    "player",
+    "obituary",
+    "professor"
+   ],
+   "garde_si": [
+    "Budapest",
+    "Hungary",
+    "Tisza",
+    "Fidesz",
+    "Országgyűlés"
+   ]
+  },
+  {
+   "mot": "goulash",
+   "langues": [
+    "*"
+   ],
+   "sens": "le plat",
+   "ecarte_si": [
+    "recipe",
+    "recette",
+    "beef",
+    "paprika",
+    "stew",
+    "soup"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Buda",
+   "langues": [
+    "es",
+    "pt",
+    "en",
+    "id"
+   ],
+   "sens": "« Bouddha » mal saisi, et des villes du Texas et d'ailleurs",
+   "ecarte_si": [
+    "Texas",
+    "Hays County",
+    "budismo",
+    "templo",
+    "estatua",
+    "Austin"
+   ],
+   "garde_si": [
+    "Budapest",
+    "Hungría",
+    "Hungary",
+    "Danubio"
+   ]
+  },
+  {
+   "mot": "Hungarian Horntail",
+   "langues": [
+    "en"
+   ],
+   "sens": "un dragon de fiction et des races hongroises",
+   "ecarte_si": [
+    "dragon",
+    "Potter",
+    "film",
+    "series",
+    "puppy",
+    "vizsla"
+   ],
+   "garde_si": [
+    "Budapest",
+    "government",
+    "parliament",
+    "forint"
+   ]
+  },
+  {
+   "mot": "point de Hongrie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "un motif de parquet",
+   "ecarte_si": [
+    "parquet",
+    "sol",
+    "pose",
+    "bois",
+    "décoration",
+    "chevron"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "macar",
+   "langues": [
+    "tr"
+   ],
+   "sens": "« hongrois » aussi nom d'un sel et d'un type de salami",
+   "ecarte_si": [
+    "salam",
+    "tarifi",
+    "salatalık",
+    "turşu",
+    "fiyat",
+    "market"
+   ],
+   "garde_si": [
+    "Budapeşte",
+    "Macaristan",
+    "hükümeti",
+    "parlamento"
+   ]
+  },
+  {
+   "mot": "Hungaria",
+   "langues": [
+    "id",
+    "nl",
+    "it"
+   ],
+   "sens": "noms d'écoles, d'hôtels et de clubs",
+   "ecarte_si": [
+    "hotel",
+    "restaurant",
+    "café",
+    "club",
+    "SMA",
+    "palazzo"
+   ],
+   "garde_si": [
+    "Budapest",
+    "Hongaria",
+    "pemerintah",
+    "regering"
+   ]
+  }
+ ],
+ "voisins": [
+  "AT",
+  "SK",
+  "RO"
+ ],
+ "a_part": [
+  "le water-polo, la natation et le football",
+  "la course automobile près de la capitale",
+  "les bains et les voyages",
+  "la cuisine, le paprika et le vin de Tokaj",
+  "les festivals de musique"
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "code": "CN",
+ "surs": [
+  {
+   "mot": "Beijing",
+   "langues": [
+    "en",
+    "id",
+    "pt",
+    "es",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Pékin",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "北京",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "베이징",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بكين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Пекин",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Shanghai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "上海",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Shenzhen",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Guangzhou",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Chongqing",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Xinjiang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Zhongnanhai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège du pouvoir"
+  },
+  {
+   "mot": "中南海",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "siège du pouvoir"
+  },
+  {
+   "mot": "中国共产党",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "全国人大",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "国务院总理",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "chef du gouvernement"
+  },
+  {
+   "mot": "解放军",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "人民币",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "yuan renminbi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "People's Liberation Army",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Sinopec",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État"
+  },
+  {
+   "mot": "Guangdong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Sichuan Province",
+   "langues": [
+    "en"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Китай",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Beijing",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement chinois",
+   "piege": "Aussi le simple lieu d'un événement"
+  },
+  {
+   "mot": "Pékin",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement chinois",
+   "piege": "« pékin » désigne aussi un civil, et le canard laqué"
+  },
+  {
+   "mot": "北京",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "le gouvernement chinois",
+   "piege": "La presse chinoise le cite pour des faits locaux de la ville"
+  },
+  {
+   "mot": "Zhongnanhai",
+   "langues": [
+    "*"
+   ],
+   "sens": "la direction du parti",
+   "piege": "Aussi une marque de cigarettes"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "china",
+   "langues": [
+    "en"
+   ],
+   "sens": "porcelaine et vaisselle, argile à porcelaine",
+   "ecarte_si": [
+    "fine china",
+    "porcelain",
+    "tableware",
+    "teacup",
+    "bone china",
+    "china cabinet",
+    "dinnerware",
+    "china clay",
+    "antique"
+   ],
+   "garde_si": [
+    "Beijing",
+    "government",
+    "tariffs",
+    "Chinese"
+   ]
+  },
+  {
+   "mot": "China",
+   "langues": [
+    "es",
+    "pt",
+    "qu"
+   ],
+   "sens": "femme ou fille en Amérique latine, surnom courant, « la China » d'un quartier",
+   "ecarte_si": [
+    "actriz",
+    "cantante",
+    "novia",
+    "barrio chino",
+    "peluquería",
+    "naranja",
+    "moza"
+   ],
+   "garde_si": [
+    "Pekín",
+    "Pequim",
+    "arancel",
+    "gobierno chino"
+   ]
+  },
+  {
+   "mot": "chine",
+   "langues": [
+    "fr"
+   ],
+   "sens": "brocante (« chiner »), papier et encre de Chine, échine",
+   "ecarte_si": [
+    "encre de Chine",
+    "brocante",
+    "chineur",
+    "vide-grenier",
+    "porcelaine",
+    "ombres chinoises"
+   ],
+   "garde_si": [
+    "Pékin",
+    "gouvernement",
+    "Taïwan",
+    "droits de douane"
+   ]
+  },
+  {
+   "mot": "中",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "le milieu, « en cours », collège, taille moyenne, Proche-Orient (中东)",
+   "ecarte_si": [
+    "中东",
+    "中学",
+    "中心",
+    "中间",
+    "中小企业",
+    "営業中",
+    "中止",
+    "中日ドラゴンズ",
+    "集中",
+    "中央"
+   ],
+   "garde_si": [
+    "中美",
+    "中俄",
+    "中印",
+    "中方",
+    "中国",
+    "北京"
+   ]
+  },
+  {
+   "mot": "中国地方",
+   "langues": [
+    "ja"
+   ],
+   "sens": "région de l'ouest du Japon",
+   "ecarte_si": [
+    "広島",
+    "岡山",
+    "山口県",
+    "島根",
+    "鳥取",
+    "中国電力",
+    "中国新聞",
+    "地震"
+   ],
+   "garde_si": [
+    "北京",
+    "習近平",
+    "中国政府",
+    "外務省"
+   ]
+  },
+  {
+   "mot": "Chinese",
+   "langues": [
+    "en"
+   ],
+   "sens": "cuisine, quartier, jeux et objets d'ailleurs",
+   "ecarte_si": [
+    "takeaway",
+    "restaurant",
+    "Chinatown",
+    "Chinese whispers",
+    "checkers",
+    "New Year parade",
+    "cabbage",
+    "Chinese American"
+   ],
+   "garde_si": [
+    "Beijing",
+    "embassy",
+    "government",
+    "PLA"
+   ]
+  },
+  {
+   "mot": "chino",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "pantalon, ville de Californie, surnom courant",
+   "ecarte_si": [
+    "pantalón",
+    "trousers",
+    "Chino Hills",
+    "apodo",
+    "alias",
+    "restaurante"
+   ],
+   "garde_si": [
+    "Pekín",
+    "gobierno chino",
+    "arancel",
+    "embajada"
+   ]
+  },
+  {
+   "mot": "China Sea",
+   "langues": [
+    "en"
+   ],
+   "sens": "mers de Chine, disputées avec plusieurs pays",
+   "ecarte_si": [
+    "Philippines",
+    "Vietnam",
+    "Japan",
+    "Taiwan",
+    "Malaysia",
+    "ASEAN",
+    "coast guard"
+   ],
+   "garde_si": [
+    "Beijing",
+    "Chinese",
+    "PLA Navy",
+    "Liaoning"
+   ]
+  },
+  {
+   "mot": "República da China",
+   "langues": [
+    "pt",
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "Taïwan, sous son nom officiel",
+   "ecarte_si": [
+    "Taipei",
+    "Taiwan",
+    "Taipé",
+    "ROC",
+    "Kuomintang"
+   ],
+   "garde_si": [
+    "Pekín",
+    "Beijing",
+    "People's Republic",
+    "Pequim"
+   ]
+  },
+  {
+   "mot": "Indochine",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "la péninsule et le groupe de rock",
+   "ecarte_si": [
+    "concert",
+    "album",
+    "tournée",
+    "groupe",
+    "Indochina War",
+    "Vietnam"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "الصين",
+   "langues": [
+    "ar"
+   ],
+   "sens": "porcelaine (« صيني »), bandeja et la Chine poétique d'un proverbe",
+   "ecarte_si": [
+    "أطباق",
+    "صينية",
+    "الخزف",
+    "وصفة",
+    "فرن"
+   ],
+   "garde_si": [
+    "بكين",
+    "الحكومة الصينية",
+    "اليوان",
+    "بيكين"
+   ]
+  },
+  {
+   "mot": "Çin",
+   "langues": [
+    "tr"
+   ],
+   "sens": "clochette et mot « çini » (faïence), prénom",
+   "ecarte_si": [
+    "çini",
+    "İznik",
+    "seramik",
+    "Maçin",
+    "masal"
+   ],
+   "garde_si": [
+    "Pekin",
+    "hükümeti",
+    "Tayvan",
+    "Çinli"
+   ]
+  },
+  {
+   "mot": "Kitay",
+   "langues": [
+    "ru",
+    "en"
+   ],
+   "sens": "quartier « Kitaï-gorod » de Moscou et noms de famille",
+   "ecarte_si": [
+    "Китай-город",
+    "метро",
+    "Москва",
+    "станция",
+    "улица",
+    "ресторан"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "TW",
+  "HK",
+  "MO",
+  "JP",
+  "KR",
+  "KP"
+ ],
+ "a_part": [
+  "la médecine et la cuisine chinoises",
+  "les pandas prêtés vus comme sujet animalier",
+  "les jeux Olympiques",
+  "le Nouvel An fêté à l'étranger"
+ ]
+}

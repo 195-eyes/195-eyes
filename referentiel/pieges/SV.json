@@ -1,0 +1,342 @@
+{
+ "code": "SV",
+ "surs": [
+  {
+   "mot": "San Salvador de El Salvador",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Santa Tecla",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Soyapango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de la banlieue"
+  },
+  {
+   "mot": "Ilopango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et lac"
+  },
+  {
+   "mot": "Ahuachapán",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Chalatenango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Sonsonate",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Usulután",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Cuscatlán",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Morazán, El Salvador",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "FMLN",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "ARENA El Salvador",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Nuevas Ideas",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "CECOT",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande prison"
+  },
+  {
+   "mot": "Comalapa",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "aéroport international (aussi ville au Mexique)"
+  },
+  {
+   "mot": "萨尔瓦多共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel du pays"
+  },
+  {
+   "mot": "エルサルバドル",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сальвадор",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays (aussi ville du Brésil)"
+  },
+  {
+   "mot": "السلفادور",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "San Salvador",
+   "langues": [
+    "es",
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement salvadorien",
+   "piege": "aussi une île des Bahamas, un quartier et de nombreux lieux"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Salvador",
+   "langues": [
+    "pt"
+   ],
+   "sens": "grande ville du Brésil, capitale de Bahia",
+   "ecarte_si": [
+    "Bahia",
+    "Carnaval",
+    "Pelourinho",
+    "prefeitura",
+    "baiano",
+    "Salvador de"
+   ],
+   "garde_si": [
+    "El Salvador",
+    "bitcoin",
+    "Cecot",
+    "San Salvador"
+   ]
+  },
+  {
+   "mot": "Salvador",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "sens": "prénom, nom de famille ou « sauveur »",
+   "ecarte_si": [
+    "el salvador de",
+    "héroe",
+    "Salvador de",
+    "Bahia"
+   ],
+   "garde_si": [
+    "El Salvador",
+    "San Salvador",
+    "Cecot",
+    "FMLN"
+   ]
+  },
+  {
+   "mot": "El Salvador",
+   "langues": [
+    "es"
+   ],
+   "sens": "« le sauveur » au sens religieux, ou paroisses et hôpitaux de ce nom",
+   "ecarte_si": [
+    "parroquia",
+    "hospital El Salvador de",
+    "Cristo",
+    "iglesia del Salvador",
+    "colegio"
+   ],
+   "garde_si": [
+    "bitcoin",
+    "Cecot",
+    "pandillas",
+    "San Salvador"
+   ]
+  },
+  {
+   "mot": "San Salvador",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "île des Bahamas",
+   "ecarte_si": [
+    "Bahamas",
+    "Cockburn Town",
+    "Columbus Day",
+    "Family Islands"
+   ],
+   "garde_si": [
+    "El Salvador",
+    "Nuevas Ideas",
+    "Cecot",
+    "FMLN"
+   ]
+  },
+  {
+   "mot": "San Salvador de Jujuy",
+   "langues": [
+    "es"
+   ],
+   "sens": "capitale d'une province argentine",
+   "ecarte_si": [
+    "Jujuy",
+    "argentino",
+    "Argentina",
+    "Salta"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "La Libertad",
+   "langues": [
+    "es"
+   ],
+   "sens": "région du Pérou et lieux d'Équateur et d'Espagne",
+   "ecarte_si": [
+    "Trujillo",
+    "Perú",
+    "Santa Elena",
+    "Ecuador"
+   ],
+   "garde_si": [
+    "surf",
+    "Puerto de La Libertad",
+    "El Salvador",
+    "San Salvador"
+   ]
+  },
+  {
+   "mot": "Santa Ana",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "ville de Californie, vents de Santa Ana et de nombreux lieux",
+   "ecarte_si": [
+    "California",
+    "Orange County",
+    "winds",
+    "Santa Ana winds",
+    "Costa Rica"
+   ],
+   "garde_si": [
+    "volcán Ilamatepec",
+    "occidente salvadoreño",
+    "El Salvador",
+    "San Salvador"
+   ]
+  },
+  {
+   "mot": "San Miguel",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "brasserie, île des Açores et de très nombreux lieux",
+   "ecarte_si": [
+    "cerveza",
+    "beer",
+    "Philippines",
+    "Buenos Aires",
+    "Açores"
+   ],
+   "garde_si": [
+    "oriente salvadoreño",
+    "Morazán",
+    "El Salvador",
+    "San Salvador"
+   ]
+  },
+  {
+   "mot": "La Unión",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville d'Espagne et département du Pérou ou de Colombie",
+   "ecarte_si": [
+    "Murcia",
+    "Cartagena",
+    "Cante de las Minas",
+    "Piura"
+   ],
+   "garde_si": [
+    "Golfo de Fonseca",
+    "Conchagua",
+    "El Salvador",
+    "San Salvador"
+   ]
+  }
+ ],
+ "voisins": [
+  "HN",
+  "GT",
+  "BR",
+  "BS"
+ ],
+ "a_part": [
+  "le surf à El Tunco",
+  "les volcans et le tourisme",
+  "le football de La Selecta",
+  "les pupusas"
+ ]
+}

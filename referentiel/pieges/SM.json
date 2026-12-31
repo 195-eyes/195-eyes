@@ -1,0 +1,288 @@
+{
+ "code": "SM",
+ "surs": [
+  {
+   "mot": "Città di San Marino",
+   "langues": [
+    "it"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Repubblica di San Marino",
+   "langues": [
+    "it"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "République de Saint-Marin",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Republic of San Marino",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "República de San Marino",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "جمهورية سان مارينو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "république"
+  },
+  {
+   "mot": "圣马力诺共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "république"
+  },
+  {
+   "mot": "Республика Сан-Марино",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "république"
+  },
+  {
+   "mot": "Saint-Marin",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "圣马力诺",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сан-Марино",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Capitani Reggenti",
+   "langues": [
+    "it"
+   ],
+   "quoi": "chefs de l'État"
+  },
+  {
+   "mot": "Captains Regent",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chefs de l'État"
+  },
+  {
+   "mot": "Consiglio Grande e Generale",
+   "langues": [
+    "it"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "sammarinese",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "habitant"
+  },
+  {
+   "mot": "Borgo Maggiore",
+   "langues": [
+    "it"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Serravalle di San Marino",
+   "langues": [
+    "it"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Monte Titano",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "montagne du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "San Marino",
+   "langues": [
+    "it",
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "le gouvernement saint-marinais",
+   "piege": "ville de Californie, et le Grand Prix couru en Italie"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "San Marino",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "ville de Californie près de Los Angeles",
+   "ecarte_si": [
+    "California",
+    "Pasadena",
+    "Los Angeles",
+    "Huntington Library",
+    "school district",
+    "Calif"
+   ],
+   "garde_si": [
+    "Titano",
+    "Captains Regent",
+    "republic",
+    "Rimini"
+   ]
+  },
+  {
+   "mot": "GP di San Marino",
+   "langues": [
+    "it",
+    "en",
+    "es"
+   ],
+   "sens": "course de moto ou d'automobile courue en Italie",
+   "ecarte_si": [
+    "MotoGP",
+    "Misano",
+    "Imola",
+    "pole position",
+    "pilota",
+    "qualifying"
+   ],
+   "garde_si": [
+    "Segreteria di Stato",
+    "governo",
+    "Reggenti",
+    "Titano"
+   ]
+  },
+  {
+   "mot": "San Marino",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "saints, quartiers et clubs d'Amérique latine nommés San Marino",
+   "ecarte_si": [
+    "barrio",
+    "colonia",
+    "club",
+    "Guayaquil",
+    "Lima"
+   ],
+   "garde_si": [
+    "Italia",
+    "Rímini",
+    "república",
+    "Capitanes Regentes"
+   ]
+  },
+  {
+   "mot": "San Marino Calcio",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "sens": "l'équipe et les clubs de football, dont certains jouent en Italie",
+   "ecarte_si": [
+    "Serie D",
+    "qualificazioni",
+    "match",
+    "gol",
+    "Victor San Marino"
+   ],
+   "garde_si": [
+    "governo",
+    "Reggenti",
+    "Consiglio Grande",
+    "Titano"
+   ]
+  },
+  {
+   "mot": "Marino",
+   "langues": [
+    "it",
+    "en",
+    "es"
+   ],
+   "sens": "commune près de Rome, nom de famille et prénom",
+   "ecarte_si": [
+    "Castelli Romani",
+    "Dan Marino",
+    "Dolphins",
+    "quarterback",
+    "sindaco di Marino",
+    "Ignazio"
+   ],
+   "garde_si": [
+    "San Marino",
+    "Titano",
+    "Reggenti",
+    "Capitanes Regentes"
+   ]
+  },
+  {
+   "mot": "San Martín",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "région du Pérou, villes d'Argentine et île de Sint Maarten, mal lus pour San Marino",
+   "ecarte_si": [
+    "Perú",
+    "Argentina",
+    "Tarapoto",
+    "General San Martín",
+    "Caribbean",
+    "Libertador"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "IT"
+ ],
+ "a_part": [
+  "le Grand Prix de moto de Misano",
+  "l'équipe nationale de football",
+  "les timbres et monnaies",
+  "le tourisme à la journée",
+  "le concours de l'Eurovision"
+ ]
+}

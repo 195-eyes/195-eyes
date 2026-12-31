@@ -1,0 +1,396 @@
+{
+ "code": "JM",
+ "surs": [
+  {
+   "mot": "Kingston, Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Montego Bay",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville touristique"
+  },
+  {
+   "mot": "Spanish Town",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Portmore",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de la banlieue"
+  },
+  {
+   "mot": "Mandeville, Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Ocho Rios",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville touristique"
+  },
+  {
+   "mot": "Negril",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "St Catherine, Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "St Elizabeth, Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "Westmoreland, Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "Jamaica Labour Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "People's National Party of Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Bank of Jamaica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Jamaica Constabulary Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Jamaica Defence Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Jamaica Gleaner",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
+  },
+  {
+   "mot": "牙买加",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ジャマイカ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ямайка",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جامايكا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kingston",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement jamaïcain",
+   "piege": "aussi des villes d'Angleterre, du Canada et des États-Unis et la marque de mémoire informatique"
+  },
+  {
+   "mot": "Jamaica House",
+   "langues": [
+    "en"
+   ],
+   "sens": "les services du Premier ministre",
+   "piege": ""
+  },
+  {
+   "mot": "Gordon House",
+   "langues": [
+    "en"
+   ],
+   "sens": "le parlement jamaïcain",
+   "piege": "aussi des bâtiments et des foyers ailleurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Jamaica",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "quartier de New York dans le Queens",
+   "ecarte_si": [
+    "Queens",
+    "NYPD",
+    "Jamaica station",
+    "LIRR",
+    "AirTrain",
+    "Jamaica Avenue",
+    "Iztacalco"
+   ],
+   "garde_si": [
+    "Kingston",
+    "Montego Bay",
+    "Jamaican government",
+    "Jamaica Labour Party"
+   ]
+  },
+  {
+   "mot": "Jamaica Plain",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier de Boston",
+   "ecarte_si": [
+    "Boston",
+    "JP",
+    "Mass.",
+    "Jamaica Pond"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "jamaica",
+   "langues": [
+    "es"
+   ],
+   "sens": "fleur d'hibiscus et la boisson qu'on en tire au Mexique",
+   "ecarte_si": [
+    "agua de jamaica",
+    "flor de jamaica",
+    "infusión",
+    "receta"
+   ],
+   "garde_si": [
+    "Kingston",
+    "Montego Bay",
+    "Jamaican government",
+    "Ocho Rios"
+   ]
+  },
+  {
+   "mot": "Jamaica",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "marché et quartier de Mexico, ou plage et favela ailleurs",
+   "ecarte_si": [
+    "Mercado de Jamaica",
+    "CDMX",
+    "Venustiano Carranza",
+    "Iztacalco"
+   ],
+   "garde_si": [
+    "Kingston",
+    "Montego Bay",
+    "Jamaican government",
+    "Jamaica Labour Party"
+   ]
+  },
+  {
+   "mot": "Jamaika",
+   "langues": [
+    "de"
+   ],
+   "sens": "coalition politique noire, jaune et verte en Allemagne et en Autriche",
+   "ecarte_si": [
+    "Koalition",
+    "Jamaika-Koalition",
+    "Grüne",
+    "FDP",
+    "CDU",
+    "Landtag"
+   ],
+   "garde_si": [
+    "Kingston",
+    "Karibik",
+    "Hurrikan",
+    "Jamaica"
+   ]
+  },
+  {
+   "mot": "Jamaican",
+   "langues": [
+    "en"
+   ],
+   "sens": "recette, sprinteur ou artiste en concert ailleurs",
+   "ecarte_si": [
+    "jerk",
+    "patty",
+    "rum",
+    "recipe",
+    "dancehall night"
+   ],
+   "garde_si": [
+    "Kingston",
+    "Jamaica",
+    "Montego Bay",
+    "Jamaican government"
+   ]
+  },
+  {
+   "mot": "Kingston",
+   "langues": [
+    "en"
+   ],
+   "sens": "Kingston upon Thames, Kingston en Ontario et à New York",
+   "ecarte_si": [
+    "upon Thames",
+    "Surrey",
+    "Ont.",
+    "Ontario",
+    "Ulster County",
+    "Hull"
+   ],
+   "garde_si": [
+    "Jamaica",
+    "Caribbean",
+    "Montego Bay",
+    "Jamaican government"
+   ]
+  },
+  {
+   "mot": "Kingston",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de mémoire informatique et nom de famille",
+   "ecarte_si": [
+    "SSD",
+    "RAM",
+    "USB",
+    "memory",
+    "Technology"
+   ],
+   "garde_si": [
+    "Jamaica",
+    "Montego Bay",
+    "Jamaican government",
+    "Portmore"
+   ]
+  },
+  {
+   "mot": "Port Royal",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "Port Royal en Caroline du Sud, à Philadelphie ou l'abbaye française",
+   "ecarte_si": [
+    "South Carolina",
+    "abbaye",
+    "RER",
+    "Paris",
+    "Roxborough"
+   ],
+   "garde_si": [
+    "Kingston Harbour",
+    "Jamaica",
+    "Kingston",
+    "Montego Bay"
+   ]
+  },
+  {
+   "mot": "Blue Mountains",
+   "langues": [
+    "en"
+   ],
+   "sens": "massif d'Australie, de l'Oregon ou de l'Ontario",
+   "ecarte_si": [
+    "Sydney",
+    "NSW",
+    "Katoomba",
+    "Oregon",
+    "Collingwood"
+   ],
+   "garde_si": [
+    "Jamaica",
+    "coffee",
+    "Kingston",
+    "Montego Bay"
+   ]
+  },
+  {
+   "mot": "Jamaican Me Crazy",
+   "langues": [
+    "en"
+   ],
+   "sens": "jeu de mots utilisé par des bars et des parfums",
+   "ecarte_si": [
+    "bar",
+    "flavor",
+    "coffee",
+    "candle"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "US"
+ ],
+ "a_part": [
+  "l'athlétisme et le sprint",
+  "le reggae et le dancehall",
+  "le cricket",
+  "les vacances en tout compris",
+  "la cuisine jerk"
+ ]
+}

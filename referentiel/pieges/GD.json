@@ -1,0 +1,405 @@
+{
+ "code": "GD",
+ "surs": [
+  {
+   "mot": "Carriacou",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "île du pays"
+  },
+  {
+   "mot": "Gouyave",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Grenadian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Spicemas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "carnaval"
+  },
+  {
+   "mot": "Point Salines",
+   "langues": [
+    "en"
+   ],
+   "quoi": "site de l'aéroport"
+  },
+  {
+   "mot": "Grand Etang",
+   "langues": [
+    "en"
+   ],
+   "quoi": "lac et forêt"
+  },
+  {
+   "mot": "Kick 'em Jenny",
+   "langues": [
+    "en"
+   ],
+   "quoi": "volcan sous-marin proche"
+  },
+  {
+   "mot": "Grenlec",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie d'électricité"
+  },
+  {
+   "mot": "Royal Grenada Police Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Tyrrel Bay",
+   "langues": [
+    "en"
+   ],
+   "quoi": "baie de Carriacou"
+  },
+  {
+   "mot": "St. George's, Grenada",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "格林纳达",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "غرينادا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Гренада и Карриаку",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "グレナダ政府",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "그레나다",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "St. George's",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement de la Grenade",
+   "piege": "St. George's nomme des écoles, des églises et la capitale des Bermudes"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Grenade",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "sens": "Grenade en Espagne",
+   "ecarte_si": [
+    "Andalousie",
+    "Alhambra",
+    "Espagne",
+    "Spanien",
+    "Sierra Nevada",
+    "Liga",
+    "Séville"
+   ],
+   "garde_si": [
+    "St. George's",
+    "Carriacou",
+    "Caraïbes",
+    "grenadien"
+   ]
+  },
+  {
+   "mot": "grenade",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "l'arme explosive",
+   "ecarte_si": [
+    "explosion",
+    "police",
+    "lancée",
+    "attack",
+    "army",
+    "dégoupillée",
+    "lacrymogène",
+    "blessés"
+   ],
+   "garde_si": [
+    "St. George's",
+    "Carriacou",
+    "Grenadian",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "grenade",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le fruit",
+   "ecarte_si": [
+    "jus",
+    "recette",
+    "pépins",
+    "antioxydant",
+    "salade",
+    "grenadier"
+   ],
+   "garde_si": [
+    "St. George's",
+    "Carriacou",
+    "Caraïbes",
+    "grenadien"
+   ]
+  },
+  {
+   "mot": "Granada",
+   "langues": [
+    "es",
+    "pt",
+    "en",
+    "de"
+   ],
+   "sens": "Grenade en Espagne et Granada au Nicaragua",
+   "ecarte_si": [
+    "Andalucía",
+    "Alhambra",
+    "España",
+    "Nicaragua",
+    "Granada CF",
+    "Xolotlán",
+    "Junta"
+   ],
+   "garde_si": [
+    "Carriacou",
+    "Caribe",
+    "granadino",
+    "Saint George"
+   ]
+  },
+  {
+   "mot": "granada",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "grenade, arme ou fruit",
+   "ecarte_si": [
+    "explosión",
+    "granada de mano",
+    "militar",
+    "fruta",
+    "zumo",
+    "granada de fragmentação"
+   ],
+   "garde_si": [
+    "Carriacou",
+    "Caribe",
+    "granadino",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Grenada",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville du Mississippi",
+   "ecarte_si": [
+    "Mississippi",
+    "Grenada County",
+    "sheriff",
+    "Grenada Lake",
+    "Jackson"
+   ],
+   "garde_si": [
+    "Carriacou",
+    "Grenadian",
+    "Caribbean",
+    "St. George's"
+   ]
+  },
+  {
+   "mot": "Granada",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "chaîne de télévision britannique, voiture Ford, quartier de Los Angeles",
+   "ecarte_si": [
+    "ITV",
+    "Television",
+    "Ford",
+    "Hills",
+    "Studios",
+    "theatre"
+   ],
+   "garde_si": [
+    "Carriacou",
+    "Grenadian",
+    "Caribbean",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "غرناطة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "Grenade en Espagne",
+   "ecarte_si": [
+    "الأندلس",
+    "قصر الحمراء",
+    "إسبانيا",
+    "سقوط غرناطة",
+    "مسلسل"
+   ],
+   "garde_si": [
+    "الكاريبي",
+    "سانت جورجز",
+    "كارياكو",
+    "الغرينادي"
+   ]
+  },
+  {
+   "mot": "Grenadines",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "îles de Saint-Vincent, et non de la Grenade pour la plupart",
+   "ecarte_si": [
+    "St. Vincent",
+    "Bequia",
+    "Mustique",
+    "Kingstown",
+    "sirop"
+   ],
+   "garde_si": [
+    "Carriacou",
+    "Petite Martinique",
+    "Grenada",
+    "Grenadian"
+   ]
+  },
+  {
+   "mot": "NDC",
+   "langues": [
+    "en"
+   ],
+   "sens": "parti du Ghana et « contributions » climatiques",
+   "ecarte_si": [
+    "Ghana",
+    "Mahama",
+    "Accra",
+    "climate",
+    "emissions",
+    "Paris Agreement"
+   ],
+   "garde_si": [
+    "Grenada",
+    "St. George's",
+    "Carriacou",
+    "Mitchell"
+   ]
+  },
+  {
+   "mot": "Isle of Spice",
+   "langues": [
+    "en"
+   ],
+   "sens": "surnom parfois donné à Zanzibar ou à d'autres îles",
+   "ecarte_si": [
+    "Zanzibar",
+    "Tanzania",
+    "Maluku",
+    "Stone Town"
+   ],
+   "garde_si": [
+    "Grenada",
+    "Carriacou",
+    "nutmeg Grenada",
+    "St. George's"
+   ]
+  },
+  {
+   "mot": "Petite Martinique",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "petite île grenadienne au nom proche de la Martinique",
+   "ecarte_si": [
+    "Fort-de-France",
+    "préfet",
+    "Antilles françaises",
+    "collectivité"
+   ],
+   "garde_si": [
+    "Grenada",
+    "Carriacou",
+    "Grenadian",
+    "ferry"
+   ]
+  }
+ ],
+ "voisins": [
+  "VC",
+  "TT",
+  "BB",
+  "ES"
+ ],
+ "a_part": [
+  "les épices et la muscade",
+  "les plages et le voyage",
+  "les sprinteurs et lanceurs de javelot",
+  "le cricket",
+  "le carnaval Spicemas"
+ ]
+}

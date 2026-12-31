@@ -1,0 +1,506 @@
+{
+ "code": "GR",
+ "surs": [
+  {
+   "mot": "Ελλάδα",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le pays en grec"
+  },
+  {
+   "mot": "Αθήνα",
+   "langues": [
+    "el"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Θεσσαλονίκη",
+   "langues": [
+    "el"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Thessaloniki",
+   "langues": [
+    "en",
+    "de",
+    "it"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Thessalonique",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Salonique",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "deuxième ville, forme ancienne encore employée"
+  },
+  {
+   "mot": "Piraeus",
+   "langues": [
+    "en"
+   ],
+   "quoi": "le port d'Athènes"
+  },
+  {
+   "mot": "Le Pirée",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le port d'Athènes"
+  },
+  {
+   "mot": "Heraklion",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Crète"
+  },
+  {
+   "mot": "Patras",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "it"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Santorini",
+   "langues": [
+    "en",
+    "de",
+    "it",
+    "es"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Lesbos",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "île de la mer Égée"
+  },
+  {
+   "mot": "Mykonos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Βουλή των Ελλήνων",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Νέα Δημοκρατία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "parti Nouvelle Démocratie"
+  },
+  {
+   "mot": "ΣΥΡΙΖΑ",
+   "langues": [
+    "el"
+   ],
+   "quoi": "parti de gauche"
+  },
+  {
+   "mot": "Syriza",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti de gauche"
+  },
+  {
+   "mot": "ΠΑΣΟΚ",
+   "langues": [
+    "el"
+   ],
+   "quoi": "parti socialiste"
+  },
+  {
+   "mot": "Τράπεζα της Ελλάδος",
+   "langues": [
+    "el"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "ΔΕΗ",
+   "langues": [
+    "el"
+   ],
+   "quoi": "électricien à participation publique"
+  },
+  {
+   "mot": "Греция",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "希腊",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "اليونان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Yunanistan",
+   "langues": [
+    "tr",
+    "id"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Athènes",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement grec",
+   "piege": "villes nommées Athens aux États-Unis, et l'Athènes antique"
+  },
+  {
+   "mot": "Athens",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement grec",
+   "piege": "Athens en Géorgie, dans l'Ohio, en Alabama et ailleurs"
+  },
+  {
+   "mot": "Mégaro Maximou",
+   "langues": [
+    "fr"
+   ],
+   "sens": "les services du Premier ministre",
+   "piege": ""
+  },
+  {
+   "mot": "Μέγαρο Μαξίμου",
+   "langues": [
+    "el"
+   ],
+   "sens": "les services du Premier ministre",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Athens",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes nommées Athens aux États-Unis",
+   "ecarte_si": [
+    "Georgia",
+    "Ohio",
+    "Alabama",
+    "Tennessee",
+    "Athens-Clarke",
+    "UGA",
+    "Bobcats",
+    "county"
+   ],
+   "garde_si": [
+    "Greece",
+    "Greek",
+    "Acropolis",
+    "Piraeus",
+    "Hellenic"
+   ]
+  },
+  {
+   "mot": "Greek yogurt",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "le yaourt à la grecque, fabriqué partout",
+   "ecarte_si": [
+    "yogurt",
+    "yaourt",
+    "yogur",
+    "Joghurt",
+    "recipe",
+    "dairy",
+    "protein",
+    "brand"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Greek life",
+   "langues": [
+    "en"
+   ],
+   "sens": "les confréries étudiantes américaines",
+   "ecarte_si": [
+    "fraternity",
+    "sorority",
+    "campus",
+    "hazing",
+    "university",
+    "pledge"
+   ],
+   "garde_si": [
+    "Athens government",
+    "Hellenic",
+    "Greece",
+    "Greek prime minister"
+   ]
+  },
+  {
+   "mot": "grec",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le sandwich « grec », la langue ancienne et le bonnet grec",
+   "ecarte_si": [
+    "kebab",
+    "sandwich",
+    "latin",
+    "version",
+    "calendes",
+    "frites"
+   ],
+   "garde_si": [
+    "Athènes",
+    "gouvernement",
+    "Grèce",
+    "Égée"
+   ]
+  },
+  {
+   "mot": "grecque",
+   "langues": [
+    "fr"
+   ],
+   "sens": "« à la grecque » en cuisine et la frise grecque",
+   "ecarte_si": [
+    "champignons à la grecque",
+    "recette",
+    "frise",
+    "motif",
+    "mythologie",
+    "yaourt"
+   ],
+   "garde_si": [
+    "Athènes",
+    "gouvernement",
+    "Parlement",
+    "Égée"
+   ]
+  },
+  {
+   "mot": "greca",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "sens": "une frise, une cafetière vénézuélienne et la mythologie",
+   "ecarte_si": [
+    "cafetera",
+    "colar café",
+    "motivo",
+    "mitología",
+    "tragedia",
+    "ricetta"
+   ],
+   "garde_si": [
+    "Atene",
+    "Atenas",
+    "governo greco",
+    "Egeo"
+   ]
+  },
+  {
+   "mot": "Greece",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville de Greece, dans l'État de New York",
+   "ecarte_si": [
+    "Rochester",
+    "Monroe County",
+    "town supervisor",
+    "Greece Central",
+    "Ridge Road",
+    "high school"
+   ],
+   "garde_si": [
+    "Athens",
+    "Greek",
+    "Aegean",
+    "Hellenic",
+    "Hellenic Parliament"
+   ]
+  },
+  {
+   "mot": "Greek gift",
+   "langues": [
+    "en"
+   ],
+   "sens": "image d'un cadeau piégé, et un terme d'échecs",
+   "ecarte_si": [
+    "chess",
+    "sacrifice",
+    "bishop",
+    "proverb",
+    "idiom",
+    "metaphor"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Greek tragedy",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "image d'un drame, hors de la Grèce d'aujourd'hui",
+   "ecarte_si": [
+    "theatre",
+    "drama",
+    "play",
+    "playwright",
+    "like a",
+    "digne d'une"
+   ],
+   "garde_si": [
+    "Greece",
+    "Athens",
+    "Greek government",
+    "Aegean"
+   ]
+  },
+  {
+   "mot": "Thessalonians",
+   "langues": [
+    "en"
+   ],
+   "sens": "les épîtres de la Bible",
+   "ecarte_si": [
+    "Bible",
+    "verse",
+    "Paul",
+    "chapter",
+    "sermon",
+    "devotional"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Lesbian",
+   "langues": [
+    "en"
+   ],
+   "sens": "« lesbienne », dont le mot vient de l'île de Lesbos",
+   "ecarte_si": [
+    "LGBT",
+    "couple",
+    "pride",
+    "queer",
+    "rights",
+    "bar"
+   ],
+   "garde_si": [
+    "Lesbos",
+    "Mytilene",
+    "island",
+    "Greek"
+   ]
+  },
+  {
+   "mot": "Corinthians",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "sens": "un club de football de São Paulo et les épîtres de la Bible",
+   "ecarte_si": [
+    "Timão",
+    "Brasileirão",
+    "Neo Química",
+    "Bible",
+    "verse",
+    "futebol"
+   ],
+   "garde_si": [
+    "Greece",
+    "Corinth canal",
+    "Peloponnese",
+    "Greek"
+   ]
+  },
+  {
+   "mot": "Olympia",
+   "langues": [
+    "*"
+   ],
+   "sens": "la capitale de l'État de Washington, une salle de spectacle à Paris et des prénoms",
+   "ecarte_si": [
+    "Washington State",
+    "legislature",
+    "concert",
+    "billetterie",
+    "Paris",
+    "boxing"
+   ],
+   "garde_si": [
+    "Ancient Olympia",
+    "flame lighting",
+    "Peloponnese",
+    "Greece"
+   ]
+  }
+ ],
+ "voisins": [
+  "CY",
+  "TR",
+  "MK",
+  "AL"
+ ],
+ "a_part": [
+  "le football, le basket et les supporters",
+  "les vacances sur les îles et les croisières",
+  "la mythologie, l'archéologie et la philosophie antiques",
+  "la cuisine, l'huile d'olive et la feta",
+  "les Jeux olympiques et la flamme",
+  "l'Eurovision"
+ ]
+}

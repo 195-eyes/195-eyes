@@ -1,0 +1,333 @@
+{
+ "code": "KI",
+ "surs": [
+  {
+   "mot": "Kiribati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "基里巴斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "キリバス",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Кирибати",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "كيريباتي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "South Tarawa",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "南塔拉瓦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Южная Тарава",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Betio",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et port"
+  },
+  {
+   "mot": "Bairiki",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège d'administrations"
+  },
+  {
+   "mot": "Kiritimati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand atoll"
+  },
+  {
+   "mot": "Banaba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île à phosphate"
+  },
+  {
+   "mot": "Abemama",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Butaritari",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Abaiang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Maneaba ni Maungatabu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Tobwaan Kiribati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Air Kiribati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Phoenix Islands Protected Area",
+   "langues": [
+    "en"
+   ],
+   "quoi": "grande réserve marine"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tarawa",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement des Kiribati",
+   "piege": "aussi une bataille de 1943 et des navires de guerre américains"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Christmas Island",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'île Christmas de l'océan Indien, qui est australienne",
+   "ecarte_si": [
+    "Australia",
+    "detention",
+    "asylum",
+    "crab",
+    "Indian Ocean",
+    "Perth",
+    "Canberra"
+   ],
+   "garde_si": [
+    "Kiribati",
+    "Kiritimati",
+    "Line Islands",
+    "Tarawa"
+   ]
+  },
+  {
+   "mot": "Christmas",
+   "langues": [
+    "*"
+   ],
+   "sens": "la fête de Noël",
+   "ecarte_si": [
+    "holiday",
+    "Noël",
+    "shopping",
+    "tree",
+    "market",
+    "gifts",
+    "December"
+   ],
+   "garde_si": [
+    "Kiritimati",
+    "Kiribati",
+    "atoll",
+    "New Year first"
+   ]
+  },
+  {
+   "mot": "Tarawa",
+   "langues": [
+    "*"
+   ],
+   "sens": "la bataille de 1943, des porte-hélicoptères américains et des tapis",
+   "ecarte_si": [
+    "1943",
+    "Marines",
+    "USS",
+    "LHA",
+    "veteran",
+    "remains",
+    "battle",
+    "amphibious"
+   ],
+   "garde_si": [
+    "Kiribati",
+    "South Tarawa",
+    "government",
+    "president"
+   ]
+  },
+  {
+   "mot": "Phoenix",
+   "langues": [
+    "*"
+   ],
+   "sens": "la ville d'Arizona et l'oiseau",
+   "ecarte_si": [
+    "Arizona",
+    "Suns",
+    "police",
+    "Maricopa",
+    "Joaquin",
+    "mythe",
+    "reborn"
+   ],
+   "garde_si": [
+    "Kiribati",
+    "marine protected",
+    "Kanton",
+    "atoll"
+   ]
+  },
+  {
+   "mot": "Gilbert",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom, ville d'Arizona et nom de famille",
+   "ecarte_si": [
+    "Arizona",
+    "actor",
+    "Elizabeth",
+    "syndrome",
+    "Sullivan",
+    "mayor"
+   ],
+   "garde_si": [
+    "Gilbert Islands",
+    "Kiribati",
+    "Tarawa",
+    "colony"
+   ]
+  },
+  {
+   "mot": "kiribath",
+   "langues": [
+    "en",
+    "si"
+   ],
+   "sens": "le riz au lait du Sri Lanka",
+   "ecarte_si": [
+    "Sri Lanka",
+    "milk rice",
+    "recipe",
+    "Avurudu",
+    "Sinhala",
+    "Colombo"
+   ],
+   "garde_si": [
+    "Tarawa",
+    "Pacific",
+    "atoll",
+    "president"
+   ]
+  },
+  {
+   "mot": "Line Islands",
+   "langues": [
+    "en"
+   ],
+   "sens": "des archipels partagés avec des îles américaines",
+   "ecarte_si": [
+    "Palmyra",
+    "Jarvis",
+    "Kingman",
+    "US refuge",
+    "Fish and Wildlife"
+   ],
+   "garde_si": [
+    "Kiribati",
+    "Kiritimati",
+    "Tabuaeran",
+    "Teraina"
+   ]
+  },
+  {
+   "mot": "Ocean Island",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancien nom de Banaba, mais expression générale",
+   "ecarte_si": [
+    "Rhode Island",
+    "Indian Ocean",
+    "resort",
+    "cruise",
+    "hurricane"
+   ],
+   "garde_si": [
+    "Banaba",
+    "Kiribati",
+    "phosphate",
+    "Rabi"
+   ]
+  }
+ ],
+ "voisins": [
+  "TV",
+  "NR",
+  "MH"
+ ],
+ "a_part": [
+  "le passage à la nouvelle année à Kiritimati",
+  "la mémoire de la bataille de Tarawa et les restes de soldats",
+  "la montée des eaux citée en simple exemple",
+  "les épaves et recherches d'avions disparus"
+ ]
+}

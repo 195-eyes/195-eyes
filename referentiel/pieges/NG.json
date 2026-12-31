@@ -1,0 +1,414 @@
+{
+ "code": "NG",
+ "surs": [
+  {
+   "mot": "Abuja",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ibadan",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Port Harcourt",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "Maiduguri",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "capitale du Borno"
+  },
+  {
+   "mot": "Kaduna",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville et État"
+  },
+  {
+   "mot": "Enugu",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville et État"
+  },
+  {
+   "mot": "Sokoto",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville et État"
+  },
+  {
+   "mot": "Zamfara",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Borno",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "État du nord-est"
+  },
+  {
+   "mot": "Katsina",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville et État"
+  },
+  {
+   "mot": "Abeokuta",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Onitsha",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Owerri",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "NNPC",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "compagnie pétrolière nationale"
+  },
+  {
+   "mot": "EFCC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "agence anticorruption"
+  },
+  {
+   "mot": "Nollywood",
+   "langues": [
+    "*"
+   ],
+   "quoi": "industrie du cinéma"
+  },
+  {
+   "mot": "Aso Rock",
+   "langues": [
+    "en"
+   ],
+   "quoi": "siège de la présidence"
+  },
+  {
+   "mot": "أبوجا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Abuja"
+  },
+  {
+   "mot": "阿布贾",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Abuja"
+  },
+  {
+   "mot": "尼日利亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "Абуджа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Abuja"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Abuja",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement nigérian",
+   "piege": ""
+  },
+  {
+   "mot": "Aso Rock",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence nigériane",
+   "piege": "C'est aussi le rocher lui-même."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Niger",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "la république du Niger, pays voisin",
+   "ecarte_si": [
+    "Niamey",
+    "Tiani",
+    "Agadez",
+    "junte",
+    "junta",
+    "uranium",
+    "AES",
+    "Sahel"
+   ],
+   "garde_si": [
+    "Niger Delta",
+    "Niger State",
+    "Nigeria",
+    "Abuja"
+   ]
+  },
+  {
+   "mot": "nigérien",
+   "langues": [
+    "fr"
+   ],
+   "sens": "du Niger, et non du Nigeria",
+   "ecarte_si": [
+    "Niamey",
+    "Tiani",
+    "junte",
+    "uranium",
+    "AES",
+    "Agadez"
+   ],
+   "garde_si": [
+    "Nigeria",
+    "Abuja",
+    "Lagos",
+    "Tinubu"
+   ]
+  },
+  {
+   "mot": "Lagos",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "lacs, nom de famille, ou ville de Lagos au Portugal",
+   "ecarte_si": [
+    "Algarve",
+    "Portimão",
+    "Andes",
+    "lagos y ríos",
+    "Ricardo Lagos",
+    "Chile",
+    "Grandes Lagos"
+   ],
+   "garde_si": [
+    "Nigeria",
+    "Abuja",
+    "Sanwo",
+    "naira"
+   ]
+  },
+  {
+   "mot": "Kano",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom japonais, école de peinture, rappeur ou judo",
+   "ecarte_si": [
+    "judo",
+    "Jigoro",
+    "Japan",
+    "rapper",
+    "Top Boy",
+    "painting",
+    "嘉納"
+   ],
+   "garde_si": [
+    "Nigeria",
+    "emir",
+    "state",
+    "Abuja",
+    "Kwankwaso"
+   ]
+  },
+  {
+   "mot": "Jos",
+   "langues": [
+    "nl",
+    "fr",
+    "es",
+    "en"
+   ],
+   "sens": "prénom et surnom, ville du Plateau",
+   "ecarte_si": [
+    "Verstappen",
+    "Buttler",
+    "Luhukay",
+    "bishop Jos",
+    "Jos.",
+    "rugby"
+   ],
+   "garde_si": [
+    "Nigeria",
+    "Plateau",
+    "violence",
+    "Abuja"
+   ]
+  },
+  {
+   "mot": "Naira",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom féminin, aussi la monnaie",
+   "ecarte_si": [
+    "actress",
+    "singer",
+    "Peru",
+    "boxer",
+    "baby name",
+    "telenovela"
+   ],
+   "garde_si": [
+    "exchange rate",
+    "Nigeria",
+    "CBN",
+    "inflation",
+    "dollar"
+   ]
+  },
+  {
+   "mot": "Delta",
+   "langues": [
+    "*"
+   ],
+   "sens": "compagnie aérienne, variant, lettre ou delta d'un autre fleuve",
+   "ecarte_si": [
+    "airline",
+    "variant",
+    "Air Lines",
+    "Mekong",
+    "Nile",
+    "Okavango"
+   ],
+   "garde_si": [
+    "Nigeria",
+    "Delta State",
+    "Asaba",
+    "Warri"
+   ]
+  },
+  {
+   "mot": "Rivers",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille ou mot « fleuves », aussi un État",
+   "ecarte_si": [
+    "Joan Rivers",
+    "Doc Rivers",
+    "Austin",
+    "Philip Rivers",
+    "flood",
+    "pollution of rivers"
+   ],
+   "garde_si": [
+    "Rivers State",
+    "Wike",
+    "Fubara",
+    "Port Harcourt"
+   ]
+  },
+  {
+   "mot": "Benin",
+   "langues": [
+    "en"
+   ],
+   "sens": "Benin City est au Nigeria, le Bénin est un autre pays",
+   "ecarte_si": [
+    "Cotonou",
+    "Porto-Novo",
+    "Talon",
+    "République du Bénin",
+    "Beninese"
+   ],
+   "garde_si": [
+    "Benin City",
+    "Edo",
+    "Oba",
+    "Nigeria"
+   ]
+  }
+ ],
+ "voisins": [
+  "NE",
+  "BJ",
+  "TD",
+  "CM"
+ ],
+ "a_part": [
+  "Nollywood",
+  "l'Afrobeats et ses tournées",
+  "les Super Eagles et Super Falcons",
+  "le jollof",
+  "les escroqueries en ligne traitées comme faits divers"
+ ]
+}

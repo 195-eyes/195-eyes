@@ -1,0 +1,405 @@
+{
+ "code": "MT",
+ "surs": [
+  {
+   "mot": "Valletta",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "La Valette",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "La Valeta",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "فاليتا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "La Valette"
+  },
+  {
+   "mot": "瓦莱塔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "La Valette"
+  },
+  {
+   "mot": "Валлетта",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "La Valette"
+  },
+  {
+   "mot": "Marsaxlokk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port de pêche"
+  },
+  {
+   "mot": "Għawdex",
+   "langues": [
+    "mt"
+   ],
+   "quoi": "île de Gozo"
+  },
+  {
+   "mot": "Birżebbuġa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sliema",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Birkirkara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Msida",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Partit Laburista",
+   "langues": [
+    "mt"
+   ],
+   "quoi": "parti travailliste"
+  },
+  {
+   "mot": "Partit Nazzjonalista",
+   "langues": [
+    "mt",
+    "en"
+   ],
+   "quoi": "parti nationaliste"
+  },
+  {
+   "mot": "Air Malta",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ancienne compagnie nationale"
+  },
+  {
+   "mot": "KM Malta Airlines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie nationale"
+  },
+  {
+   "mot": "Enemalta",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Armed Forces of Malta",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Maltese government",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "الحكومة المالطية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "马耳他政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Valletta",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement maltais",
+   "piege": "nom de famille"
+  },
+  {
+   "mot": "La Valette",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement maltais",
+   "piege": "La Valette-du-Var et noms de lieux en France"
+  },
+  {
+   "mot": "Castille",
+   "langues": [
+    "en",
+    "mt"
+   ],
+   "sens": "les services du Premier ministre (Auberge de Castille)",
+   "piege": "la Castille en Espagne"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Malta",
+   "langues": [
+    "pt",
+    "es",
+    "de",
+    "en"
+   ],
+   "sens": "le malt ou une boisson au malt, et un gravier",
+   "ecarte_si": [
+    "cerveja",
+    "cevada",
+    "bebida de malta",
+    "cascalho",
+    "asfalto",
+    "whisky"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Gozo",
+    "maltês",
+    "Mediterrâneo"
+   ]
+  },
+  {
+   "mot": "Malta",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville du Montana et comté des États-Unis",
+   "ecarte_si": [
+    "Montana",
+    "Idaho",
+    "Ohio",
+    "Phillips County",
+    "Malta Bend",
+    "New York"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Maltese",
+    "Mediterranean",
+    "Maltese government"
+   ]
+  },
+  {
+   "mot": "Santa Cruz de Malta",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "l'ordre de Malte, sans lien avec l'État",
+   "ecarte_si": [
+    "Orden de Malta",
+    "Order of Malta",
+    "Ordre de Malte",
+    "ambulance",
+    "chevaliers",
+    "Malteser"
+   ],
+   "garde_si": [
+    "Valletta",
+    "gobierno maltés",
+    "Maltese government",
+    "governo maltês"
+   ]
+  },
+  {
+   "mot": "Malteser",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "organisation de secours de l'ordre de Malte, et bonbons Maltesers",
+   "ecarte_si": [
+    "Hilfsdienst",
+    "Rettungsdienst",
+    "chocolate",
+    "Mars",
+    "Ehrenamt"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Malta",
+    "maltesische Regierung",
+    "Maltese government"
+   ]
+  },
+  {
+   "mot": "Maltese",
+   "langues": [
+    "en"
+   ],
+   "sens": "le chien bichon maltais, la croix maltaise, et un nom de famille",
+   "ecarte_si": [
+    "dog",
+    "puppy",
+    "breed",
+    "terrier",
+    "Maltese cross",
+    "Falcon"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Malta government",
+    "Gozo",
+    "Abela"
+   ]
+  },
+  {
+   "mot": "fièvre de Malte",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "sens": "la brucellose",
+   "ecarte_si": [
+    "brucellose",
+    "brucellosis",
+    "fiebre",
+    "bétail",
+    "lait cru",
+    "élevage"
+   ],
+   "garde_si": [
+    "La Valette",
+    "gouvernement maltais",
+    "Valletta",
+    "La Valletta"
+   ]
+  },
+  {
+   "mot": "马耳他济州",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le chien bichon et l'ordre de Malte",
+   "ecarte_si": [
+    "马尔济斯",
+    "犬",
+    "骑士团",
+    "宠物"
+   ],
+   "garde_si": [
+    "瓦莱塔",
+    "马耳他政府",
+    "马耳他总理",
+    "地中海"
+   ]
+  },
+  {
+   "mot": "malta",
+   "langues": [
+    "tr",
+    "pl"
+   ],
+   "sens": "la nèfle du Japon en turc (malta eriği)",
+   "ecarte_si": [
+    "eriği",
+    "meyve",
+    "hasat",
+    "Antalya"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Akdeniz adası",
+    "rząd Malty",
+    "Gozo"
+   ]
+  },
+  {
+   "mot": "Gozo",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "le mot « joie » ou « jouissance », et un cri de club",
+   "ecarte_si": [
+    "alegría",
+    "placer",
+    "disfrute",
+    "alegria",
+    "prazer",
+    "gozar"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Malta",
+    "Maltese",
+    "La Valletta"
+   ]
+  },
+  {
+   "mot": "Corto Maltese",
+   "langues": [
+    "*"
+   ],
+   "sens": "héros de bande dessinée",
+   "ecarte_si": [
+    "bande dessinée",
+    "fumetto",
+    "cómic",
+    "Pratt"
+   ],
+   "garde_si": [
+    "Valletta",
+    "Maltese government",
+    "Gozo",
+    "Abela"
+   ]
+  }
+ ],
+ "voisins": [
+  "IT"
+ ],
+ "a_part": [
+  "le tourisme et les vacances",
+  "les séjours linguistiques",
+  "les sociétés de jeux en ligne enregistrées à Malte",
+  "les films tournés sur place",
+  "l'Eurovision"
+ ]
+}

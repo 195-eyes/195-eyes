@@ -1,0 +1,397 @@
+{
+ "code": "PA",
+ "surs": [
+  {
+   "mot": "Ciudad de Panamá",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Canal de Panamá",
+   "langues": [
+    "es"
+   ],
+   "quoi": "canal et son autorité"
+  },
+  {
+   "mot": "Panama Canal",
+   "langues": [
+    "en"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "Panamakanal",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "canal de Panama",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "قناة بنما",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "巴拿马运河",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "Панамский канал",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "パナマ運河",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "Panama Kanalı",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "Terusan Panama",
+   "langues": [
+    "id"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "Chiriquí",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Veraguas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Bocas del Toro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Darién Gap",
+   "langues": [
+    "en"
+   ],
+   "quoi": "jungle à la frontière colombienne (partagée)"
+  },
+  {
+   "mot": "Tocumen",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport international"
+  },
+  {
+   "mot": "Caja de Seguro Social de Panamá",
+   "langues": [
+    "es"
+   ],
+   "quoi": "sécurité sociale"
+  },
+  {
+   "mot": "Guna Yala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "territoire autochtone"
+  },
+  {
+   "mot": "Azuero",
+   "langues": [
+    "es"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Herrerano",
+   "langues": [
+    "es"
+   ],
+   "quoi": "habitant de la province de Herrera"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ciudad de Panamá",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouvernement panaméen",
+   "piege": "souvent le lieu d'un sommet ou d'une escale"
+  },
+  {
+   "mot": "Palacio de las Garzas",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "la présidence panaméenne",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Panama",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "it"
+   ],
+   "sens": "le chapeau de paille",
+   "ecarte_si": [
+    "hat",
+    "chapeau",
+    "Hut",
+    "cappello",
+    "straw",
+    "été"
+   ],
+   "garde_si": [
+    "canal",
+    "Darién",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "Panama City",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville de Floride",
+   "ecarte_si": [
+    "Florida",
+    "Fla.",
+    "Panama City Beach",
+    "Bay County",
+    "spring break",
+    "Panhandle"
+   ],
+   "garde_si": [
+    "Panamanian",
+    "canal",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "Panama Papers",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "scandale financier mondial qui vise surtout d'autres pays",
+   "ecarte_si": [
+    "Panama Papers",
+    "offshore",
+    "évasion fiscale",
+    "Steuer"
+   ],
+   "garde_si": [
+    "gobierno panameño",
+    "Procuraduría",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "Panamera",
+   "langues": [
+    "*"
+   ],
+   "sens": "modèle de voiture Porsche",
+   "ecarte_si": [
+    "Porsche",
+    "sedan",
+    "turbo",
+    "Turismo"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Colón",
+   "langues": [
+    "es"
+   ],
+   "sens": "Christophe Colomb, théâtre de Buenos Aires ou monnaie",
+   "ecarte_si": [
+    "Teatro Colón",
+    "Buenos Aires",
+    "colones",
+    "Entre Ríos"
+   ],
+   "garde_si": [
+    "Zona Libre",
+    "puerto",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "Darién",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "ville du Connecticut et de Géorgie, ville en Colombie",
+   "ecarte_si": [
+    "Connecticut",
+    "Conn.",
+    "Georgia",
+    "Darien Lake",
+    "Valle del Cauca"
+   ],
+   "garde_si": [
+    "selva",
+    "migrantes",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "David",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "prénom très courant qui est aussi la troisième ville",
+   "ecarte_si": [
+    "señor David",
+    "King David",
+    "David contra Goliat",
+    "David Cup"
+   ],
+   "garde_si": [
+    "Chiriquí",
+    "Interamericana",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "Los Santos",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "ville du jeu vidéo GTA",
+   "ecarte_si": [
+    "GTA",
+    "Grand Theft Auto",
+    "videojuego",
+    "FiveM"
+   ],
+   "garde_si": [
+    "Azuero",
+    "Las Tablas",
+    "Panamá",
+    "Tocumen"
+   ]
+  },
+  {
+   "mot": "panamá",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "sorte de pain, de tissu ou de gâteau, et la paille toquilla",
+   "ecarte_si": [
+    "tela",
+    "pan",
+    "sombrero",
+    "Montecristi",
+    "Ecuador"
+   ],
+   "garde_si": [
+    "canal",
+    "Asamblea Nacional",
+    "Tocumen",
+    "Chiriquí"
+   ]
+  },
+  {
+   "mot": "Panamá",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "avenues, places et quartiers de ce nom ailleurs",
+   "ecarte_si": [
+    "calle Panamá",
+    "avenida Panamá",
+    "Caracas",
+    "barrio Panamá"
+   ],
+   "garde_si": [
+    "canal",
+    "Tocumen",
+    "Chiriquí",
+    "Darién"
+   ]
+  },
+  {
+   "mot": "巴拿马",
+   "langues": [
+    "zh"
+   ],
+   "sens": "chapeau ou scandale financier",
+   "ecarte_si": [
+    "巴拿马草帽",
+    "巴拿马文件",
+    "草帽",
+    "避税"
+   ],
+   "garde_si": [
+    "巴拿马运河",
+    "巴拿马城",
+    "Panamá",
+    "Tocumen"
+   ]
+  }
+ ],
+ "voisins": [
+  "CR",
+  "CO"
+ ],
+ "a_part": [
+  "la boxe et le base-ball",
+  "les croisières et les escales à Tocumen",
+  "le carnaval",
+  "les registres de navires sous pavillon panaméen cités dans des faits divers en mer"
+ ]
+}

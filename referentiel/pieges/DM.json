@@ -1,0 +1,405 @@
+{
+ "code": "DM",
+ "surs": [
+  {
+   "mot": "Commonwealth of Dominica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Kalinago Territory",
+   "langues": [
+    "en"
+   ],
+   "quoi": "territoire du peuple kalinago"
+  },
+  {
+   "mot": "Waitukubuli",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom kalinago de l'île"
+  },
+  {
+   "mot": "Morne Trois Pitons",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "parc national"
+  },
+  {
+   "mot": "Morne Diablotins",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "plus haut sommet"
+  },
+  {
+   "mot": "Calibishie",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "Salybia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village kalinago"
+  },
+  {
+   "mot": "Colihaut",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "DOMLEC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie d'électricité"
+  },
+  {
+   "mot": "DOWASCO",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie des eaux"
+  },
+  {
+   "mot": "Mas Domnik",
+   "langues": [
+    "en"
+   ],
+   "quoi": "carnaval"
+  },
+  {
+   "mot": "World Creole Music Festival",
+   "langues": [
+    "en"
+   ],
+   "quoi": "festival national"
+  },
+  {
+   "mot": "多米尼克国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "دومينيكا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Содружество Доминики",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "ドミニカ国",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays, distinct de la République dominicaine"
+  },
+  {
+   "mot": "도미니카 연방",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Roseau",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de la Dominique",
+   "piege": "roseau est une plante en français ; des villes du Minnesota portent ce nom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Dominican Republic",
+   "langues": [
+    "en"
+   ],
+   "sens": "la République dominicaine, autre pays",
+   "ecarte_si": [
+    "Santo Domingo",
+    "Punta Cana",
+    "Haiti",
+    "Abinader",
+    "Puerto Plata",
+    "Santiago"
+   ],
+   "garde_si": [
+    "Roseau",
+    "Skerrit",
+    "Commonwealth of Dominica",
+    "Kalinago"
+   ]
+  },
+  {
+   "mot": "Dominicana",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "la République dominicaine",
+   "ecarte_si": [
+    "República Dominicana",
+    "Santo Domingo",
+    "Punta Cana",
+    "Haití",
+    "Abinader",
+    "peloteros"
+   ],
+   "garde_si": [
+    "Roseau",
+    "Mancomunidad de Dominica",
+    "Skerrit",
+    "Kalinago"
+   ]
+  },
+  {
+   "mot": "Dominican",
+   "langues": [
+    "en"
+   ],
+   "sens": "habitant de la République dominicaine, ou religieux dominicain",
+   "ecarte_si": [
+    "Santo Domingo",
+    "Washington Heights",
+    "MLB",
+    "shortstop",
+    "friar",
+    "order",
+    "nuns"
+   ],
+   "garde_si": [
+    "Roseau",
+    "Skerrit",
+    "Kalinago",
+    "Commonwealth of Dominica"
+   ]
+  },
+  {
+   "mot": "Dominique",
+   "langues": [
+    "fr"
+   ],
+   "sens": "prénom très courant",
+   "ecarte_si": [
+    "interview",
+    "maire",
+    "député",
+    "avocat",
+    "M.",
+    "Mme"
+   ],
+   "garde_si": [
+    "Roseau",
+    "Caraïbes",
+    "dominiquais",
+    "Skerrit"
+   ]
+  },
+  {
+   "mot": "dominicain",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la République dominicaine ou l'ordre religieux",
+   "ecarte_si": [
+    "Saint-Domingue",
+    "Punta Cana",
+    "Haïti",
+    "couvent",
+    "frère",
+    "ordre"
+   ],
+   "garde_si": [
+    "Roseau",
+    "dominiquais",
+    "Skerrit",
+    "Kalinago"
+   ]
+  },
+  {
+   "mot": "Dominica",
+   "langues": [
+    "it",
+    "la",
+    "es"
+   ],
+   "sens": "dimanche en latin, fête et prénom",
+   "ecarte_si": [
+    "in albis",
+    "domenica",
+    "missa",
+    "santa",
+    "señora"
+   ],
+   "garde_si": [
+    "Roseau",
+    "Caribbean",
+    "Skerrit",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "دومينيكان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la République dominicaine",
+   "ecarte_si": [
+    "جمهورية الدومينيكان",
+    "سانتو دومينغو",
+    "هايتي",
+    "بونتا كانا"
+   ],
+   "garde_si": [
+    "روسو",
+    "كومنولث دومينيكا",
+    "سكيريت",
+    "الكاليناغو"
+   ]
+  },
+  {
+   "mot": "多米尼加",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la République dominicaine",
+   "ecarte_si": [
+    "多米尼加共和国",
+    "圣多明各",
+    "海地",
+    "蓬塔卡纳"
+   ],
+   "garde_si": [
+    "罗索",
+    "多米尼克",
+    "斯凯里特",
+    "加勒比共同体"
+   ]
+  },
+  {
+   "mot": "Доминикана",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la République dominicaine",
+   "ecarte_si": [
+    "Пунта-Кана",
+    "Санто-Доминго",
+    "туристы",
+    "Гаити",
+    "курорт"
+   ],
+   "garde_si": [
+    "Розо",
+    "Содружество Доминики",
+    "Скеррит",
+    "паспорт за инвестиции"
+   ]
+  },
+  {
+   "mot": "roseau",
+   "langues": [
+    "fr"
+   ],
+   "sens": "plante des marais",
+   "ecarte_si": [
+    "étang",
+    "marais",
+    "pensant",
+    "plante",
+    "toiture",
+    "La Fontaine"
+   ],
+   "garde_si": [
+    "Dominique",
+    "Skerrit",
+    "capitale",
+    "Caraïbes"
+   ]
+  },
+  {
+   "mot": "Portsmouth",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville d'Angleterre et du New Hampshire",
+   "ecarte_si": [
+    "Hampshire",
+    "England",
+    "Royal Navy",
+    "New Hampshire",
+    "Virginia",
+    "Pompey"
+   ],
+   "garde_si": [
+    "Dominica",
+    "Roseau",
+    "Cabrits",
+    "Skerrit"
+   ]
+  },
+  {
+   "mot": "Marigot",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "chef-lieu de Saint-Martin, village homonyme et bras de rivière",
+   "ecarte_si": [
+    "Saint-Martin",
+    "collectivité",
+    "Sint Maarten",
+    "marais",
+    "Bay Saint Lucia"
+   ],
+   "garde_si": [
+    "Dominica",
+    "Roseau",
+    "Melville Hall",
+    "Skerrit"
+   ]
+  }
+ ],
+ "voisins": [
+  "DO",
+  "LC",
+  "KN"
+ ],
+ "a_part": [
+  "les sources chaudes",
+  "les baleines et la randonnée",
+  "le festival de musique créole",
+  "la doyenne ou les records",
+  "la vente de passeports vue comme fait divers"
+ ]
+}

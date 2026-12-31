@@ -1,0 +1,365 @@
+{
+ "code": "BG",
+ "surs": [
+  {
+   "mot": "София",
+   "langues": [
+    "bg"
+   ],
+   "quoi": "capitale, en cyrillique bulgare"
+  },
+  {
+   "mot": "Sofia, Bulgaria",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale précisée par le pays"
+  },
+  {
+   "mot": "Пловдив",
+   "langues": [
+    "bg",
+    "ru"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Plovdiv",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Варна",
+   "langues": [
+    "bg"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Бургас",
+   "langues": [
+    "bg",
+    "ru"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Burgas",
+   "langues": [
+    "en",
+    "de",
+    "bg-Latn"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Veliko Tarnovo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Stara Zagora",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Blagoevgrad",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Народно събрание",
+   "langues": [
+    "bg"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "GERB",
+   "langues": [
+    "bg",
+    "en",
+    "de"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "ГЕРБ",
+   "langues": [
+    "bg"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Възраждане",
+   "langues": [
+    "bg"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Bulgargaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État de gaz"
+  },
+  {
+   "mot": "Bulgartransgaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "gestionnaire public du réseau de gaz"
+  },
+  {
+   "mot": "Kozloduy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Козлодуй",
+   "langues": [
+    "bg",
+    "ru"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "болгарский",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "adjectif bulgare"
+  },
+  {
+   "mot": "بلغاريا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "保加利亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Bulgaristan",
+   "langues": [
+    "tr",
+    "az"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Sofia",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "it",
+    "pt"
+   ],
+   "sens": "le gouvernement bulgare",
+   "piege": "Très courant comme prénom féminin ; ville aussi nommée pour des réunions."
+  },
+  {
+   "mot": "Sofía",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouvernement bulgare",
+   "piege": "Prénom et titre d'une reine d'Espagne."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Sofia",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom féminin très courant",
+   "ecarte_si": [
+    "actrice",
+    "princess",
+    "reine",
+    "singer",
+    "chanteuse",
+    "film",
+    "baby"
+   ],
+   "garde_si": [
+    "Bulgaria",
+    "Bulgarie",
+    "Plovdiv",
+    "lev",
+    "GERB"
+   ]
+  },
+  {
+   "mot": "Bulgarian split squat",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "exercice de musculation",
+   "ecarte_si": [
+    "workout",
+    "glutes",
+    "legs",
+    "dumbbell",
+    "reps",
+    "gym"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Bulgari",
+   "langues": [
+    "*"
+   ],
+   "sens": "la marque de luxe Bulgari",
+   "ecarte_si": [
+    "watch",
+    "montre",
+    "jewelry",
+    "bijoux",
+    "parfum",
+    "LVMH",
+    "hotel"
+   ],
+   "garde_si": [
+    "Bulgaria",
+    "Sofia",
+    "Plovdiv",
+    "Bulgarian government"
+   ]
+  },
+  {
+   "mot": "Volga Bulgaria",
+   "langues": [
+    "en",
+    "ru",
+    "de",
+    "fr"
+   ],
+   "sens": "ancien État de la Volga, aujourd'hui en Russie",
+   "ecarte_si": [
+    "Bolghar",
+    "Tatarstan",
+    "Kazan",
+    "médiéval",
+    "archaeology"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "bulgur",
+   "langues": [
+    "en",
+    "tr",
+    "de"
+   ],
+   "sens": "blé concassé, sans rapport avec le pays",
+   "ecarte_si": [
+    "recette",
+    "recipe",
+    "salade",
+    "pilaf",
+    "köfte"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "yaourt bulgare",
+   "langues": [
+    "fr",
+    "en",
+    "ja",
+    "zh",
+    "de"
+   ],
+   "sens": "un produit alimentaire ou une marque de yaourt",
+   "ecarte_si": [
+    "recette",
+    "Meiji",
+    "probiotique",
+    "lactobacillus",
+    "rayon"
+   ],
+   "garde_si": [
+    "Sofia",
+    "exportation bulgare",
+    "gouvernement",
+    "Bulgarie"
+   ]
+  },
+  {
+   "mot": "Levski",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club de football Levski Sofia, ou le croiseur et les lieux du même nom",
+   "ecarte_si": [
+    "match",
+    "derby",
+    "CSKA",
+    "goal",
+    "transfer",
+    "stade"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "лев",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "sens": "le lion ou un prénom russe, et non la monnaie bulgare",
+   "ecarte_si": [
+    "зоопарк",
+    "гороскоп",
+    "хищник",
+    "цирк"
+   ],
+   "garde_si": [
+    "евро",
+    "България",
+    "Болгария",
+    "курс",
+    "БНБ"
+   ]
+  }
+ ],
+ "voisins": [
+  "RO",
+  "GR",
+  "MK",
+  "RS",
+  "TR"
+ ],
+ "a_part": [
+  "le volley et le football bulgares",
+  "la lutte et l'haltérophilie",
+  "les stations balnéaires de la mer Noire et le ski à Bansko",
+  "le chant traditionnel",
+  "les faits divers impliquant des Bulgares à l'étranger"
+ ]
+}

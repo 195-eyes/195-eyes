@@ -1,0 +1,319 @@
+{
+ "code": "FO",
+ "surs": [
+  {
+   "mot": "Føroyar",
+   "langues": [
+    "fo",
+    "is"
+   ],
+   "quoi": "l'archipel en féroïen"
+  },
+  {
+   "mot": "Færøerne",
+   "langues": [
+    "da"
+   ],
+   "quoi": "l'archipel en danois"
+  },
+  {
+   "mot": "Færøyene",
+   "langues": [
+    "no"
+   ],
+   "quoi": "l'archipel en norvégien"
+  },
+  {
+   "mot": "Färöarna",
+   "langues": [
+    "sv"
+   ],
+   "quoi": "l'archipel en suédois"
+  },
+  {
+   "mot": "Färöer",
+   "langues": [
+    "de"
+   ],
+   "quoi": "l'archipel en allemand"
+  },
+  {
+   "mot": "Faroe Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "l'archipel en anglais"
+  },
+  {
+   "mot": "Îles Féroé",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "l'archipel en français"
+  },
+  {
+   "mot": "Islas Feroe",
+   "langues": [
+    "es"
+   ],
+   "quoi": "l'archipel en espagnol"
+  },
+  {
+   "mot": "Ilhas Faroé",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "l'archipel en portugais"
+  },
+  {
+   "mot": "Tórshavn",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Klaksvík",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Løgting",
+   "langues": [
+    "fo",
+    "da",
+    "en"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Løgmaður",
+   "langues": [
+    "fo"
+   ],
+   "quoi": "le chef du gouvernement"
+  },
+  {
+   "mot": "Streymoy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Eysturoy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Suðuroy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île du sud"
+  },
+  {
+   "mot": "Vágar flogvøllur",
+   "langues": [
+    "fo"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Bakkafrost",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand producteur de saumon"
+  },
+  {
+   "mot": "Фарерские острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "le nom de l'archipel"
+  },
+  {
+   "mot": "法罗群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom de l'archipel"
+  },
+  {
+   "mot": "جزر فارو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom de l'archipel"
+  },
+  {
+   "mot": "Νήσοι Φερόες",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom de l'archipel"
+  },
+  {
+   "mot": "Wyspy Owcze",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "le nom de l'archipel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tórshavn",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement féroïen",
+   "piege": ""
+  },
+  {
+   "mot": "Tinganes",
+   "langues": [
+    "fo",
+    "da"
+   ],
+   "sens": "le siège du gouvernement",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Faro",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "en",
+    "it"
+   ],
+   "sens": "la ville de l'Algarve, au Portugal",
+   "ecarte_si": [
+    "Algarve",
+    "Portugal",
+    "aéroport de Faro",
+    "praia",
+    "Loulé",
+    "Olhão",
+    "câmara"
+   ],
+   "garde_si": [
+    "Féroé",
+    "Faroe",
+    "Tórshavn",
+    "Føroyar"
+   ]
+  },
+  {
+   "mot": "faro",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "un phare",
+   "ecarte_si": [
+    "puerto",
+    "costa",
+    "marinero",
+    "luz",
+    "farol",
+    "lighthouse",
+    "navegación"
+   ],
+   "garde_si": [
+    "Feroe",
+    "Faroe",
+    "Tórshavn",
+    "Føroyar"
+   ]
+  },
+  {
+   "mot": "Faroe",
+   "langues": [
+    "en"
+   ],
+   "sens": "la zone météo marine et des rues de ce nom",
+   "ecarte_si": [
+    "shipping forecast",
+    "Road",
+    "Close",
+    "Avenue",
+    "gale",
+    "sea area"
+   ],
+   "garde_si": [
+    "Islands",
+    "Tórshavn",
+    "Faroese",
+    "salmon",
+    "whaling"
+   ]
+  },
+  {
+   "mot": "Fårö",
+   "langues": [
+    "sv"
+   ],
+   "sens": "petite île suédoise près de Gotland",
+   "ecarte_si": [
+    "Gotland",
+    "Visby",
+    "raukar",
+    "Sverige",
+    "färja till Fårö",
+    "Fårösund"
+   ],
+   "garde_si": [
+    "Färöarna",
+    "Tórshavn",
+    "färöisk",
+    "Løgting"
+   ]
+  },
+  {
+   "mot": "Fiji",
+   "langues": [
+    "en",
+    "ru",
+    "zh"
+   ],
+   "sens": "les Fidji, confondues avec les Féroé dans les listes de matches et de pays",
+   "ecarte_si": [
+    "Suva",
+    "Pacific",
+    "rugby",
+    "Fijian",
+    "斐济",
+    "Фиджи"
+   ],
+   "garde_si": [
+    "Tórshavn",
+    "Faroe",
+    "法罗",
+    "Féroé"
+   ]
+  }
+ ],
+ "voisins": [
+  "DK",
+  "IS",
+  "FJ"
+ ],
+ "a_part": [
+  "la chasse aux dauphins-pilotes vue comme fait de société",
+  "le football des petites nations",
+  "les voyages, les falaises et les oiseaux",
+  "les pulls en laine",
+  "le saumon en cuisine",
+  "le tunnel sous-marin comme curiosité"
+ ]
+}

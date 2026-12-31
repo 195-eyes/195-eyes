@@ -1,0 +1,430 @@
+{
+ "code": "JP",
+ "surs": [
+  {
+   "mot": "Tokio",
+   "langues": [
+    "es",
+    "de",
+    "pl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "東京",
+   "langues": [
+    "ja",
+    "zh-Hant"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "东京",
+   "langues": [
+    "zh-Hans"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "도쿄",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "طوكيو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Токио",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "โตเกียว",
+   "langues": [
+    "th"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Osaka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "大阪",
+   "langues": [
+    "ja",
+    "zh"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Hokkaido",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Okinawa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "préfecture"
+  },
+  {
+   "mot": "Kyoto",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ancienne capitale (et le protocole du climat)"
+  },
+  {
+   "mot": "自民党",
+   "langues": [
+    "ja",
+    "zh"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "自衛隊",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "forces armées"
+  },
+  {
+   "mot": "自卫队",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "forces armées"
+  },
+  {
+   "mot": "日銀",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Bank of Japan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Fukushima",
+   "langues": [
+    "*"
+   ],
+   "quoi": "préfecture et centrale"
+  },
+  {
+   "mot": "日経平均",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "Nikkei 225",
+   "langues": [
+    "*"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "Япония",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "اليابان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tokyo",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement japonais",
+   "piege": "Aussi le lieu d'un salon ou d'un marathon, et des titres d'œuvres"
+  },
+  {
+   "mot": "永田町",
+   "langues": [
+    "ja"
+   ],
+   "sens": "le monde politique",
+   "piege": ""
+  },
+  {
+   "mot": "霞が関",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la haute administration",
+   "piege": "Aussi une ville de la préfecture de Saitama"
+  },
+  {
+   "mot": "Kantei",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "la résidence et les services du Premier ministre",
+   "piege": "En russe et ailleurs, mot proche d'autres sens"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "日",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "le jour et le soleil, abréviation du Japon dans la presse chinoise",
+   "ecarte_si": [
+    "今日",
+    "日前",
+    "节日",
+    "生日",
+    "日常",
+    "日报",
+    "日元区",
+    "曜日",
+    "当日"
+   ],
+   "garde_si": [
+    "日方",
+    "中日",
+    "日美",
+    "日韩",
+    "东京",
+    "日本"
+   ]
+  },
+  {
+   "mot": "japan",
+   "langues": [
+    "en"
+   ],
+   "sens": "laque noire, et « to japan » : laquer",
+   "ecarte_si": [
+    "japanned",
+    "lacquer",
+    "varnish",
+    "antique",
+    "furniture"
+   ],
+   "garde_si": [
+    "Tokyo",
+    "yen",
+    "government",
+    "Japanese"
+   ]
+  },
+  {
+   "mot": "japonês",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "surnom au Brésil et en Amérique latine, plats et quartiers",
+   "ecarte_si": [
+    "apelido",
+    "restaurante",
+    "culinária",
+    "Liberdade",
+    "sushi",
+    "barbeiro"
+   ],
+   "garde_si": [
+    "Japão",
+    "Tóquio",
+    "iene",
+    "governo japonês"
+   ]
+  },
+  {
+   "mot": "Japanese knotweed",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "plantes, insectes et animaux nommés d'après le pays",
+   "ecarte_si": [
+    "knotweed",
+    "beetle",
+    "renouée",
+    "hornet",
+    "maple",
+    "cherry",
+    "encephalitis",
+    "quail"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Nippon",
+   "langues": [
+    "*"
+   ],
+   "sens": "marques et entreprises présentes partout",
+   "ecarte_si": [
+    "Nippon Paint",
+    "shares",
+    "Nippon Life",
+    "Sumitomo",
+    "Nipponia",
+    "stock",
+    "India Mutual Fund"
+   ],
+   "garde_si": [
+    "Tokyo",
+    "government",
+    "yen",
+    "Diet"
+   ]
+  },
+  {
+   "mot": "yen",
+   "langues": [
+    "en",
+    "id",
+    "vi"
+   ],
+   "sens": "« envie » en anglais, mot courant en vietnamien, yuan noté ¥",
+   "ecarte_si": [
+    "have a yen",
+    "Yen Bai",
+    "Yên",
+    "yen for"
+   ],
+   "garde_si": [
+    "Tokyo",
+    "dollar",
+    "Bank of Japan",
+    "currency"
+   ]
+  },
+  {
+   "mot": "Tokyo",
+   "langues": [
+    "*"
+   ],
+   "sens": "groupes, films et surnoms",
+   "ecarte_si": [
+    "Tokio Hotel",
+    "Tokyo Drift",
+    "Tokyo Revengers",
+    "Money Heist",
+    "La casa de papel",
+    "restaurant",
+    "anime"
+   ],
+   "garde_si": [
+    "Japan",
+    "government",
+    "police",
+    "stocks"
+   ]
+  },
+  {
+   "mot": "Japón",
+   "langues": [
+    "es"
+   ],
+   "sens": "localités et rues portant ce nom, surnom",
+   "ecarte_si": [
+    "calle Japón",
+    "parque Japón",
+    "barrio",
+    "Córdoba",
+    "jardín japonés"
+   ],
+   "garde_si": [
+    "Tokio",
+    "yen",
+    "gobierno japonés",
+    "primer ministro"
+   ]
+  },
+  {
+   "mot": "Japon",
+   "langues": [
+    "fr",
+    "tr"
+   ],
+   "sens": "nèfle, papier, et « japon » comme objet de collection",
+   "ecarte_si": [
+    "néflier",
+    "papier japon",
+    "jardin japonais",
+    "édition sur japon",
+    "Japon yapıştırıcısı"
+   ],
+   "garde_si": [
+    "Tokyo",
+    "yen",
+    "gouvernement",
+    "Premier ministre"
+   ]
+  },
+  {
+   "mot": "Diet",
+   "langues": [
+    "en"
+   ],
+   "sens": "le Parlement japonais, mais aussi le régime alimentaire",
+   "ecarte_si": [
+    "weight loss",
+    "keto",
+    "nutrition",
+    "food",
+    "health",
+    "calories"
+   ],
+   "garde_si": [
+    "Tokyo",
+    "lawmakers",
+    "bill",
+    "prime minister"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "KR",
+  "KP",
+  "TW"
+ ],
+ "a_part": [
+  "les mangas, l'animation et les jeux vidéo",
+  "le sumo et le baseball",
+  "la cuisine",
+  "les cerisiers et le tourisme"
+ ]
+}

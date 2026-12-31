@@ -1,0 +1,310 @@
+{
+ "code": "LV",
+ "surs": [
+  {
+   "mot": "Latvija",
+   "langues": [
+    "lv",
+    "lt"
+   ],
+   "quoi": "le pays en letton"
+  },
+  {
+   "mot": "Rīga",
+   "langues": [
+    "lv",
+    "lt"
+   ],
+   "quoi": "la capitale, forme locale"
+  },
+  {
+   "mot": "Daugavpils",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Liepāja",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Jelgava",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Jūrmala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "Ventspils",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Rēzekne",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Latgale"
+  },
+  {
+   "mot": "Latgale",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région de l'est"
+  },
+  {
+   "mot": "Kurzeme",
+   "langues": [
+    "lv"
+   ],
+   "quoi": "région de l'ouest"
+  },
+  {
+   "mot": "Saeima",
+   "langues": [
+    "*"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Latvijas Banka",
+   "langues": [
+    "lv",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Zemessardze",
+   "langues": [
+    "lv",
+    "en"
+   ],
+   "quoi": "garde nationale"
+  },
+  {
+   "mot": "Latvenergo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "airBaltic",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Jaunā Vienotība",
+   "langues": [
+    "lv",
+    "en"
+   ],
+   "quoi": "parti Nouvelle Unité"
+  },
+  {
+   "mot": "Латвия",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "拉脱维亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "لاتفيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Λετονία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Letonya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Läti",
+   "langues": [
+    "et"
+   ],
+   "quoi": "le nom du pays en estonien"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Riga",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "le gouvernement letton",
+   "piege": "aussi un sommet ou une course tenus sur place"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Lituanie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "tr",
+    "ru"
+   ],
+   "sens": "la Lituanie, confondue avec la Lettonie",
+   "ecarte_si": [
+    "Vilnius",
+    "Lithuania",
+    "Lituania",
+    "Klaipėda",
+    "Kaunas",
+    "Литва",
+    "立陶宛",
+    "ليتوانيا"
+   ],
+   "garde_si": [
+    "Riga",
+    "Latvia",
+    "Латвия",
+    "拉脱维亚",
+    "لاتفيا",
+    "Saeima"
+   ]
+  },
+  {
+   "mot": "Riga",
+   "langues": [
+    "it"
+   ],
+   "sens": "« ligne » ou « rangée » en italien",
+   "ecarte_si": [
+    "prima riga",
+    "in riga",
+    "righe",
+    "riga per riga",
+    "stecca",
+    "scuola"
+   ],
+   "garde_si": [
+    "Lettonia",
+    "lettone",
+    "Baltico",
+    "Saeima"
+   ]
+  },
+  {
+   "mot": "Riga",
+   "langues": [
+    "*"
+   ],
+   "sens": "villes et villages nommés Riga aux États-Unis et ailleurs, et une céréale ou un nom de famille",
+   "ecarte_si": [
+    "Michigan",
+    "New York",
+    "township",
+    "Monroe County",
+    "town board",
+    "Rochester"
+   ],
+   "garde_si": [
+    "Latvia",
+    "Latvian",
+    "Lettonie",
+    "Baltic",
+    "Saeima"
+   ]
+  },
+  {
+   "mot": "Latvian",
+   "langues": [
+    "en"
+   ],
+   "sens": "des blagues et des races ou recettes dites lettones",
+   "ecarte_si": [
+    "joke",
+    "meme",
+    "recipe",
+    "rye bread",
+    "horse breed",
+    "folk dance"
+   ],
+   "garde_si": [
+    "Riga",
+    "government",
+    "Saeima",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "لاتين",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "sens": "« latin » et « Amérique latine », proches de la forme",
+   "ecarte_si": [
+    "أمريكا اللاتينية",
+    "اللغة اللاتينية",
+    "الحروف",
+    "موسيقى",
+    "برازيل",
+    "المكسيك"
+   ],
+   "garde_si": [
+    "لاتفيا",
+    "ريغا",
+    "البلطيق",
+    "اللاتفي"
+   ]
+  }
+ ],
+ "voisins": [
+  "LT",
+  "EE"
+ ],
+ "a_part": [
+  "le hockey sur glace et le basket",
+  "l'opéra et le chant choral",
+  "les voyages à la capitale et l'Art nouveau",
+  "les sprats et la cuisine",
+  "les tournois de tennis"
+ ]
+}

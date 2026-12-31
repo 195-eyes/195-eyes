@@ -1,0 +1,432 @@
+{
+ "code": "GY",
+ "surs": [
+  {
+   "mot": "Essequibo",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "quoi": "région disputée avec le Venezuela"
+  },
+  {
+   "mot": "Stabroek Block",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt"
+   ],
+   "quoi": "bloc pétrolier en mer"
+  },
+  {
+   "mot": "Rupununi",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région du sud"
+  },
+  {
+   "mot": "Berbice",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région et fleuve"
+  },
+  {
+   "mot": "Corentyne",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région côtière"
+  },
+  {
+   "mot": "Mazaruni",
+   "langues": [
+    "en"
+   ],
+   "quoi": "fleuve et région"
+  },
+  {
+   "mot": "Kaieteur",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "pt"
+   ],
+   "quoi": "chutes et parc"
+  },
+  {
+   "mot": "Bartica",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lethem",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "quoi": "ville frontière avec le Brésil"
+  },
+  {
+   "mot": "GuySuCo",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise sucrière d'État"
+  },
+  {
+   "mot": "GECOM",
+   "langues": [
+    "en"
+   ],
+   "quoi": "commission électorale"
+  },
+  {
+   "mot": "PPP/C",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Guyanese",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "圭亚那合作共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "埃塞奎博",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "région disputée"
+  },
+  {
+   "mot": "إيسيكويبو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "région disputée"
+  },
+  {
+   "mot": "Эссекибо",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "région disputée"
+  },
+  {
+   "mot": "エセキボ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "région disputée"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Georgetown",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement du Guyana",
+   "piege": "Georgetown est un quartier et une université de Washington, une ville de Malaisie, des îles Caïmans, du Texas et de Saint-Vincent"
+  },
+  {
+   "mot": "State House Georgetown",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence du Guyana",
+   "piege": "« State House » seul existe dans beaucoup de pays"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Guyane",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Guyane française, département français",
+   "ecarte_si": [
+    "Cayenne",
+    "Kourou",
+    "Maroni",
+    "préfet",
+    "Ariane",
+    "outre-mer",
+    "Saint-Laurent"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Essequibo",
+    "guyanien",
+    "Exxon"
+   ]
+  },
+  {
+   "mot": "French Guiana",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Guyane française",
+   "ecarte_si": [
+    "Cayenne",
+    "Kourou",
+    "Ariane",
+    "France",
+    "spaceport"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Essequibo",
+    "Guyanese",
+    "ExxonMobil"
+   ]
+  },
+  {
+   "mot": "Guiana Francesa",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la Guyane française",
+   "ecarte_si": [
+    "Caiena",
+    "Kourou",
+    "França",
+    "Ariane",
+    "Oiapoque"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Essequibo",
+    "guianense",
+    "Boa Vista"
+   ]
+  },
+  {
+   "mot": "Guayana",
+   "langues": [
+    "es"
+   ],
+   "sens": "région du Venezuela, ou Guyane française",
+   "ecarte_si": [
+    "Ciudad Guayana",
+    "Bolívar",
+    "Guayana Esequiba",
+    "CVG",
+    "Puerto Ordaz",
+    "francesa"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Guyana",
+    "guyanés",
+    "ExxonMobil"
+   ]
+  },
+  {
+   "mot": "Georgetown",
+   "langues": [
+    "en"
+   ],
+   "sens": "université et quartier de Washington, George Town en Malaisie et aux Caïmans",
+   "ecarte_si": [
+    "University",
+    "Hoyas",
+    "law professor",
+    "Penang",
+    "Cayman",
+    "Texas",
+    "Delaware",
+    "Ontario"
+   ],
+   "garde_si": [
+    "Guyana",
+    "Guyanese",
+    "Essequibo",
+    "President Ali"
+   ]
+  },
+  {
+   "mot": "Demerara",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "sucre roux, produit ailleurs",
+   "ecarte_si": [
+    "sugar",
+    "recipe",
+    "rum cake",
+    "sucre",
+    "Rezept",
+    "cocktail"
+   ],
+   "garde_si": [
+    "Guyana",
+    "East Bank",
+    "Georgetown",
+    "Harbour Bridge"
+   ]
+  },
+  {
+   "mot": "New Amsterdam",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancien nom de New York, et série télévisée",
+   "ecarte_si": [
+    "series",
+    "NBC",
+    "Manhattan",
+    "Dutch colony",
+    "theatre"
+   ],
+   "garde_si": [
+    "Berbice",
+    "Guyana",
+    "hospital Berbice",
+    "Guyanese"
+   ]
+  },
+  {
+   "mot": "Linden",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "tilleul, nom de famille, ville du New Jersey et rue Unter den Linden",
+   "ecarte_si": [
+    "New Jersey",
+    "tree",
+    "Unter den",
+    "Lab",
+    "Utah",
+    "Baum"
+   ],
+   "garde_si": [
+    "Guyana",
+    "Upper Demerara",
+    "mayor of Linden",
+    "bauxite"
+   ]
+  },
+  {
+   "mot": "غينيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la Guinée, au nom très proche en arabe",
+   "ecarte_si": [
+    "كوناكري",
+    "غينيا بيساو",
+    "غينيا الاستوائية",
+    "بابوا",
+    "أفريقيا"
+   ],
+   "garde_si": [
+    "جورجتاون",
+    "إيسيكويبو",
+    "فنزويلا",
+    "إكسون"
+   ]
+  },
+  {
+   "mot": "غانا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le Ghana, proche à l'écrit",
+   "ecarte_si": [
+    "أكرا",
+    "أفريقيا",
+    "كوماسي",
+    "الذهب الغاني"
+   ],
+   "garde_si": [
+    "جورجتاون",
+    "إيسيكويبو",
+    "فنزويلا",
+    "الكاريبي"
+   ]
+  },
+  {
+   "mot": "Guinea",
+   "langues": [
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "la Guinée et la Nouvelle-Guinée, confondues avec le Guyana",
+   "ecarte_si": [
+    "Conakry",
+    "Bissau",
+    "Papua",
+    "Equatorial",
+    "pig",
+    "guinea fowl"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Essequibo",
+    "Guyanese",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "圭亚那",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la Guyane française dite 法属圭亚那",
+   "ecarte_si": [
+    "法属",
+    "卡宴",
+    "库鲁",
+    "阿丽亚娜",
+    "发射场"
+   ],
+   "garde_si": [
+    "乔治敦",
+    "埃塞奎博",
+    "委内瑞拉",
+    "埃克森"
+   ]
+  }
+ ],
+ "voisins": [
+  "VE",
+  "SR",
+  "BR"
+ ],
+ "a_part": [
+  "le cricket",
+  "le rhum El Dorado",
+  "les chutes de Kaieteur pour le voyage",
+  "la cuisine de la diaspora à New York et Toronto"
+ ]
+}

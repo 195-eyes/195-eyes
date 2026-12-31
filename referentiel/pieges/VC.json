@@ -1,0 +1,399 @@
+{
+ "code": "VC",
+ "surs": [
+  {
+   "mot": "Bequia",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "quoi": "île des Grenadines"
+  },
+  {
+   "mot": "Mustique",
+   "langues": [
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "île privée des Grenadines"
+  },
+  {
+   "mot": "Canouan",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "île des Grenadines"
+  },
+  {
+   "mot": "Mayreau",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "île des Grenadines"
+  },
+  {
+   "mot": "Chateaubelair",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Barrouallie",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Owia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village du nord"
+  },
+  {
+   "mot": "VINLEC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie d'électricité"
+  },
+  {
+   "mot": "Vincy Mas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "carnaval"
+  },
+  {
+   "mot": "圣文森特和格林纳丁斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سانت فنسنت وجزر غرينادين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сент-Винсент и Гренадины",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "セントビンセント・グレナディーン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "세인트빈센트 그레나딘",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "San Vicente y las Granadinas",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kingstown",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de Saint-Vincent",
+   "piege": "Kingstown est l'ancien nom de Dún Laoghaire en Irlande et une ville de Rhode Island ; à ne pas confondre avec Kingston, en Jamaïque"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Saint Vincent",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le saint, des hôpitaux, des écoles et des œuvres à son nom",
+   "ecarte_si": [
+    "hôpital",
+    "hospital",
+    "de Paul",
+    "église",
+    "Ferrer",
+    "Saint-Vincent-de-Tyrosse",
+    "vignerons"
+   ],
+   "garde_si": [
+    "Grenadines",
+    "Kingstown",
+    "Caraïbes",
+    "Vincentian"
+   ]
+  },
+  {
+   "mot": "São Vicente",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "île du Cap-Vert, ville du Brésil, cap du Portugal",
+   "ecarte_si": [
+    "Mindelo",
+    "Cabo Verde",
+    "Baixada Santista",
+    "Cabo de São Vicente",
+    "Madeira"
+   ],
+   "garde_si": [
+    "Granadinas",
+    "Kingstown",
+    "Caraíbas",
+    "vicentino"
+   ]
+  },
+  {
+   "mot": "San Vicente",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes du Salvador, d'Argentine, des Philippines et d'Espagne",
+   "ecarte_si": [
+    "El Salvador",
+    "de Cañete",
+    "del Raspeig",
+    "de la Barquera",
+    "Palawan",
+    "Caguán"
+   ],
+   "garde_si": [
+    "Granadinas",
+    "Kingstown",
+    "Caribe",
+    "sanvicentino"
+   ]
+  },
+  {
+   "mot": "Gulf St Vincent",
+   "langues": [
+    "en"
+   ],
+   "sens": "golfe d'Australie-Méridionale",
+   "ecarte_si": [
+    "Adelaide",
+    "South Australia",
+    "Yorke Peninsula",
+    "algae"
+   ],
+   "garde_si": [
+    "Grenadines",
+    "Kingstown",
+    "Vincentian",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "Vincentian",
+   "langues": [
+    "en"
+   ],
+   "sens": "ordre religieux fondé par Vincent de Paul",
+   "ecarte_si": [
+    "priest",
+    "congregation",
+    "Catholic order",
+    "seminary",
+    "charity"
+   ],
+   "garde_si": [
+    "Kingstown",
+    "Grenadines",
+    "Caribbean",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Kingston",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "capitale de la Jamaïque et villes d'Ontario, de Londres et de New York",
+   "ecarte_si": [
+    "Jamaica",
+    "Ontario",
+    "upon Thames",
+    "New York",
+    "Holness"
+   ],
+   "garde_si": [
+    "Kingstown",
+    "Grenadines",
+    "Vincentian",
+    "Bequia"
+   ]
+  },
+  {
+   "mot": "SVG",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "format d'image vectorielle, et sigle allemand d'associations",
+   "ecarte_si": [
+    "file",
+    "image",
+    "icon",
+    "vector",
+    "CSS",
+    "design"
+   ],
+   "garde_si": [
+    "Kingstown",
+    "Vincentian",
+    "Caribbean",
+    "Grenadines"
+   ]
+  },
+  {
+   "mot": "NDP",
+   "langues": [
+    "en"
+   ],
+   "sens": "parti du Canada et d'ailleurs",
+   "ecarte_si": [
+    "Canada",
+    "New Democrats",
+    "Ottawa",
+    "British Columbia",
+    "Singapore"
+   ],
+   "garde_si": [
+    "Kingstown",
+    "Vincentian",
+    "Grenadines",
+    "Friday"
+   ]
+  },
+  {
+   "mot": "La Soufrière",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "volcan de Guadeloupe ou ville de Sainte-Lucie",
+   "ecarte_si": [
+    "Guadeloupe",
+    "Basse-Terre",
+    "Sainte-Lucie",
+    "Pitons",
+    "préfecture"
+   ],
+   "garde_si": [
+    "Saint-Vincent",
+    "Kingstown",
+    "Vincentian",
+    "évacuation"
+   ]
+  },
+  {
+   "mot": "Port Elizabeth",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville d'Afrique du Sud, bourg de Bequia",
+   "ecarte_si": [
+    "South Africa",
+    "Eastern Cape",
+    "Gqeberha",
+    "Proteas",
+    "New Jersey"
+   ],
+   "garde_si": [
+    "Bequia",
+    "Grenadines",
+    "Kingstown",
+    "Vincentian"
+   ]
+  },
+  {
+   "mot": "Palm Island",
+   "langues": [
+    "en"
+   ],
+   "sens": "île aborigène d'Australie et archipel artificiel de Dubaï",
+   "ecarte_si": [
+    "Queensland",
+    "Townsville",
+    "Aboriginal",
+    "Dubai",
+    "Jumeirah"
+   ],
+   "garde_si": [
+    "Grenadines",
+    "Union Island",
+    "Kingstown",
+    "Vincentian"
+   ]
+  },
+  {
+   "mot": "grenadine",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "sirop et tissu",
+   "ecarte_si": [
+    "sirop",
+    "syrup",
+    "cocktail",
+    "tie",
+    "soie"
+   ],
+   "garde_si": [
+    "Kingstown",
+    "Saint-Vincent",
+    "Vincentian",
+    "Bequia"
+   ]
+  }
+ ],
+ "voisins": [
+  "LC",
+  "GD",
+  "BB",
+  "TT"
+ ],
+ "a_part": [
+  "les yachts et les vacances à Moustique et Bequia",
+  "les têtes couronnées en séjour",
+  "le tournage de films de pirates",
+  "le cricket",
+  "le carnaval"
+ ]
+}

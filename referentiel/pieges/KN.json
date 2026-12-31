@@ -1,0 +1,356 @@
+{
+ "code": "KN",
+ "surs": [
+  {
+   "mot": "Kittitian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant de Saint-Christophe"
+  },
+  {
+   "mot": "Nevisian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant de Niévès"
+  },
+  {
+   "mot": "Brimstone Hill",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "forteresse classée"
+  },
+  {
+   "mot": "Mount Liamuiga",
+   "langues": [
+    "en"
+   ],
+   "quoi": "volcan"
+  },
+  {
+   "mot": "Nevis Island Administration",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement de Niévès"
+  },
+  {
+   "mot": "Nevis Island Assembly",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement de Niévès"
+  },
+  {
+   "mot": "Concerned Citizens Movement",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti de Niévès"
+  },
+  {
+   "mot": "Nevis Reformation Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti de Niévès"
+  },
+  {
+   "mot": "St Kitts-Nevis Labour Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Sugar Mas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "carnaval"
+  },
+  {
+   "mot": "Culturama",
+   "langues": [
+    "en"
+   ],
+   "quoi": "festival de Niévès"
+  },
+  {
+   "mot": "圣基茨和尼维斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سانت كيتس ونيفيس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сент-Китс и Невис",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "セントクリストファー・ネービス",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "세인트키츠 네비스",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "São Cristóvão e Névis",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Basseterre",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de Saint-Christophe-et-Niévès",
+   "piege": "à ne pas confondre avec Basse-Terre, en Guadeloupe"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Basse-Terre",
+   "langues": [
+    "fr"
+   ],
+   "sens": "préfecture et île de Guadeloupe",
+   "ecarte_si": [
+    "Guadeloupe",
+    "Pointe-à-Pitre",
+    "préfet",
+    "Soufrière",
+    "Grande-Terre",
+    "département"
+   ],
+   "garde_si": [
+    "Saint-Kitts",
+    "Niévès",
+    "kittitien",
+    "OECS"
+   ]
+  },
+  {
+   "mot": "Nevis",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "montagne d'Écosse Ben Nevis",
+   "ecarte_si": [
+    "Ben Nevis",
+    "Scotland",
+    "Highlands",
+    "climbers",
+    "Fort William"
+   ],
+   "garde_si": [
+    "Kitts",
+    "Charlestown",
+    "Nevisian",
+    "Basseterre"
+   ]
+  },
+  {
+   "mot": "Charlestown",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier de Boston et nombreuses villes",
+   "ecarte_si": [
+    "Boston",
+    "Massachusetts",
+    "Indiana",
+    "New Hampshire",
+    "Cornwall",
+    "Rhode Island"
+   ],
+   "garde_si": [
+    "Nevis",
+    "Nevisian",
+    "Premier",
+    "Kitts"
+   ]
+  },
+  {
+   "mot": "Kitts",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille, ou chatons et kits",
+   "ecarte_si": [
+    "fox kits",
+    "professor",
+    "coach",
+    "family"
+   ],
+   "garde_si": [
+    "St. Kitts",
+    "Nevis",
+    "Basseterre",
+    "Kittitian"
+   ]
+  },
+  {
+   "mot": "San Cristóbal",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes du Venezuela, du Mexique, de République dominicaine et îles Galápagos",
+   "ecarte_si": [
+    "Táchira",
+    "de las Casas",
+    "Chiapas",
+    "La Habana",
+    "Galápagos",
+    "La Laguna"
+   ],
+   "garde_si": [
+    "Nieves",
+    "Basseterre",
+    "Caribe",
+    "sancristobaleño"
+   ]
+  },
+  {
+   "mot": "Saint-Christophe",
+   "langues": [
+    "fr"
+   ],
+   "sens": "saint des voyageurs et communes de France",
+   "ecarte_si": [
+    "médaille",
+    "église",
+    "Isère",
+    "commune",
+    "bénédiction",
+    "voitures"
+   ],
+   "garde_si": [
+    "Niévès",
+    "Basseterre",
+    "Caraïbes",
+    "kittitien"
+   ]
+  },
+  {
+   "mot": "São Cristóvão",
+   "langues": [
+    "pt"
+   ],
+   "sens": "quartier de Rio, ville du Sergipe et club",
+   "ecarte_si": [
+    "Rio de Janeiro",
+    "Sergipe",
+    "bairro",
+    "feira",
+    "igreja"
+   ],
+   "garde_si": [
+    "Névis",
+    "Basseterre",
+    "Caraíbas",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Nieves",
+   "langues": [
+    "es"
+   ],
+   "sens": "neiges et prénom ou nom de famille",
+   "ecarte_si": [
+    "Virgen de las Nieves",
+    "señora",
+    "abogada",
+    "Puerto Rico",
+    "Sierra"
+   ],
+   "garde_si": [
+    "San Cristóbal y",
+    "Basseterre",
+    "Charlestown",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Névis",
+   "langues": [
+    "fr",
+    "pt"
+   ],
+   "sens": "station du Ben Nevis ou village d'ailleurs",
+   "ecarte_si": [
+    "Ben Nevis",
+    "Écosse",
+    "gorge",
+    "Nouvelle-Zélande"
+   ],
+   "garde_si": [
+    "Saint-Christophe",
+    "Basseterre",
+    "Charlestown",
+    "Kitts"
+   ]
+  },
+  {
+   "mot": "PAM",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle du Programme alimentaire mondial et d'autres",
+   "ecarte_si": [
+    "World Food Programme",
+    "famine",
+    "hunger",
+    "Gaza",
+    "Sudan"
+   ],
+   "garde_si": [
+    "Kitts",
+    "Basseterre",
+    "People's Action Movement",
+    "Nevis"
+   ]
+  }
+ ],
+ "voisins": [
+  "AG",
+  "DM"
+ ],
+ "a_part": [
+  "les plages et les croisières",
+  "le festival de musique de Saint-Kitts",
+  "la vente de passeports",
+  "le cricket",
+  "les singes verts"
+ ]
+}

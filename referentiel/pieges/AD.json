@@ -1,0 +1,322 @@
+{
+ "code": "AD",
+ "surs": [
+  {
+   "mot": "Andorra la Vella",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Andorre-la-Vieille",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أندورا لا فيلا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "安道尔城",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Андорра-ла-Велья",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Principauté d'Andorre",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principality of Andorra",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principat d'Andorra",
+   "langues": [
+    "ca"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principado de Andorra",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "安道尔公国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "إمارة أندورا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "Escaldes-Engordany",
+   "langues": [
+    "*"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "Sant Julià de Lòria",
+   "langues": [
+    "*"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "La Massana",
+   "langues": [
+    "ca",
+    "fr",
+    "es"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "Pas de la Casa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station et poste frontière"
+  },
+  {
+   "mot": "Grandvalira",
+   "langues": [
+    "*"
+   ],
+   "quoi": "domaine de ski"
+  },
+  {
+   "mot": "Consell General d'Andorra",
+   "langues": [
+    "ca",
+    "es"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Govern d'Andorra",
+   "langues": [
+    "ca"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "andorrano",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "habitant"
+  },
+  {
+   "mot": "Andorran",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Andorra la Vella",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement andorran",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Andorra",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville d'Aragon, dans la province de Teruel",
+   "ecarte_si": [
+    "Teruel",
+    "Aragón",
+    "central térmica",
+    "Alcañiz",
+    "DGA",
+    "comarca"
+   ],
+   "garde_si": [
+    "Principado",
+    "copríncipe",
+    "Andorra la Vella",
+    "Govern"
+   ]
+  },
+  {
+   "mot": "FC Andorra",
+   "langues": [
+    "es",
+    "ca",
+    "en"
+   ],
+   "sens": "club de football qui joue en Espagne",
+   "ecarte_si": [
+    "LaLiga",
+    "Segunda",
+    "Primera Federación",
+    "partido",
+    "gol",
+    "fichaje"
+   ],
+   "garde_si": [
+    "Govern",
+    "gobierno de Andorra",
+    "copríncipe",
+    "Principado"
+   ]
+  },
+  {
+   "mot": "BC Andorra",
+   "langues": [
+    "es",
+    "ca",
+    "en"
+   ],
+   "sens": "club de basket qui joue en Espagne (MoraBanc)",
+   "ecarte_si": [
+    "ACB",
+    "Liga Endesa",
+    "baloncesto",
+    "MoraBanc",
+    "basket"
+   ],
+   "garde_si": [
+    "Govern",
+    "Consell General",
+    "Principado",
+    "Principat"
+   ]
+  },
+  {
+   "mot": "Andorra",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "prénom, et une pièce de théâtre",
+   "ecarte_si": [
+    "actress",
+    "play",
+    "Max Frisch",
+    "Theater",
+    "Stück",
+    "obra de teatro"
+   ],
+   "garde_si": [
+    "principality",
+    "Pyrenees",
+    "copríncipe",
+    "Principado"
+   ]
+  },
+  {
+   "mot": "安道尔FC",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le club de football",
+   "ecarte_si": [
+    "西乙",
+    "球员",
+    "转会",
+    "比赛"
+   ],
+   "garde_si": [
+    "公国",
+    "政府",
+    "安道尔公国",
+    "安道尔政府"
+   ]
+  },
+  {
+   "mot": "Andora",
+   "langues": [
+    "it",
+    "pl"
+   ],
+   "sens": "commune de Ligurie, en Italie",
+   "ecarte_si": [
+    "Savona",
+    "Liguria",
+    "sindaco",
+    "Imperia",
+    "spiaggia"
+   ],
+   "garde_si": [
+    "Principato",
+    "Pirenei",
+    "Księstwo",
+    "Pireneje"
+   ]
+  },
+  {
+   "mot": "Andorre",
+   "langues": [
+    "fr"
+   ],
+   "sens": "col, commerces et surtout destination d'achats ou de météo",
+   "ecarte_si": [
+    "météo",
+    "neige",
+    "col",
+    "route coupée",
+    "tabac",
+    "bouchons"
+   ],
+   "garde_si": [
+    "gouvernement andorran",
+    "copríncipe",
+    "coprince",
+    "Consell"
+   ]
+  }
+ ],
+ "voisins": [
+  "ES",
+  "FR"
+ ],
+ "a_part": [
+  "le ski et la neige",
+  "les achats détaxés",
+  "les cyclistes et pilotes qui y résident",
+  "les vidéastes installés pour l'impôt",
+  "le trafic aux frontières"
+ ]
+}

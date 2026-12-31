@@ -1,0 +1,449 @@
+{
+ "code": "PL",
+ "surs": [
+  {
+   "mot": "Polska",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "le pays en polonais"
+  },
+  {
+   "mot": "Warszawa",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Kraków",
+   "langues": [
+    "pl",
+    "de",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cracovie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gdańsk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Wrocław",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Poznań",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Łódź",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Katowice",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Silésie"
+  },
+  {
+   "mot": "Szczecin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Rzeszów",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville proche de l'Ukraine"
+  },
+  {
+   "mot": "Sejm",
+   "langues": [
+    "pl",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "la chambre basse"
+  },
+  {
+   "mot": "Narodowy Bank Polski",
+   "langues": [
+    "pl",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "złoty",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "la monnaie"
+  },
+  {
+   "mot": "zloty",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "la monnaie"
+  },
+  {
+   "mot": "Prawo i Sprawiedliwość",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "parti Droit et Justice"
+  },
+  {
+   "mot": "Platforma Obywatelska",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "parti Plateforme civique"
+  },
+  {
+   "mot": "Orlen",
+   "langues": [
+    "*"
+   ],
+   "quoi": "groupe pétrolier à capitaux publics"
+  },
+  {
+   "mot": "KGHM",
+   "langues": [
+    "*"
+   ],
+   "quoi": "groupe minier à capitaux publics"
+  },
+  {
+   "mot": "Польша",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Польща",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "波兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "بولندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Πολωνία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Polonya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Varsovie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement polonais",
+   "piege": "pacte de Varsovie, ghetto et insurrection"
+  },
+  {
+   "mot": "Warsaw",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement polonais",
+   "piege": "villes nommées Warsaw dans l'Indiana, le Missouri et ailleurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Polish",
+   "langues": [
+    "en"
+   ],
+   "sens": "« polir », « vernis » : le verbe et le produit",
+   "ecarte_si": [
+    "nail",
+    "shoe",
+    "furniture",
+    "polish your",
+    "skills",
+    "car wax",
+    "manicure",
+    "gel"
+   ],
+   "garde_si": [
+    "Warsaw",
+    "Sejm",
+    "government",
+    "Poland",
+    "zloty"
+   ]
+  },
+  {
+   "mot": "Warsaw",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes nommées Warsaw aux États-Unis",
+   "ecarte_si": [
+    "Indiana",
+    "Kosciusko County",
+    "Missouri",
+    "New York village",
+    "Virginia",
+    "Kentucky",
+    "high school",
+    "Ohio"
+   ],
+   "garde_si": [
+    "Poland",
+    "Polish",
+    "Sejm",
+    "NATO",
+    "Vistula"
+   ]
+  },
+  {
+   "mot": "Poland",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes nommées Poland dans l'Ohio, le Maine et l'État de New York",
+   "ecarte_si": [
+    "Ohio",
+    "Maine",
+    "Herkimer",
+    "township",
+    "Youngstown",
+    "Poland Spring",
+    "Seminary High"
+   ],
+   "garde_si": [
+    "Warsaw",
+    "Polish",
+    "Sejm",
+    "NATO",
+    "zloty"
+   ]
+  },
+  {
+   "mot": "pacte de Varsovie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "ru",
+    "*"
+   ],
+   "sens": "l'ancienne alliance militaire du bloc de l'Est",
+   "ecarte_si": [
+    "Warsaw Pact",
+    "URSS",
+    "Soviet",
+    "guerre froide",
+    "Cold War",
+    "Варшавский договор"
+   ],
+   "garde_si": [
+    "Pologne",
+    "Poland",
+    "gouvernement polonais",
+    "Sejm"
+   ]
+  },
+  {
+   "mot": "Polonia",
+   "langues": [
+    "es",
+    "it",
+    "pl"
+   ],
+   "sens": "la diaspora polonaise, un club de football et une région d'Italie ou de Medan",
+   "ecarte_si": [
+    "Polonia Warszawa",
+    "club",
+    "bandara",
+    "Medan",
+    "diáspora",
+    "emigrantes",
+    "Bytom"
+   ],
+   "garde_si": [
+    "Varsovia",
+    "gobierno polaco",
+    "Sejm",
+    "OTAN"
+   ]
+  },
+  {
+   "mot": "polonaise",
+   "langues": [
+    "fr"
+   ],
+   "sens": "une danse, un morceau de piano et une brioche",
+   "ecarte_si": [
+    "mazurka",
+    "piano",
+    "concert",
+    "danse",
+    "pâtisserie",
+    "brioche",
+    "récital"
+   ],
+   "garde_si": [
+    "Varsovie",
+    "gouvernement",
+    "Sejm",
+    "armée"
+   ]
+  },
+  {
+   "mot": "polonium",
+   "langues": [
+    "*"
+   ],
+   "sens": "un élément radioactif",
+   "ecarte_si": [
+    "empoisonnement",
+    "poisoning",
+    "radioactive",
+    "isotope",
+    "toxicology",
+    "enquête"
+   ],
+   "garde_si": [
+    "Warsaw",
+    "Varsovie",
+    "Sejm",
+    "Polish government"
+   ]
+  },
+  {
+   "mot": "polo",
+   "langues": [
+    "*"
+   ],
+   "sens": "le sport, la chemise et la voiture",
+   "ecarte_si": [
+    "shirt",
+    "match de polo",
+    "Volkswagen",
+    "water-polo",
+    "chukka",
+    "chemisette",
+    "cheval"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Pole",
+   "langues": [
+    "en"
+   ],
+   "sens": "« pôle », « poteau » et « pole position »",
+   "ecarte_si": [
+    "pole position",
+    "North Pole",
+    "utility pole",
+    "pole vault",
+    "qualifying",
+    "pole dance"
+   ],
+   "garde_si": [
+    "Polish",
+    "Warsaw",
+    "Poland",
+    "Sejm"
+   ]
+  },
+  {
+   "mot": "Holland",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "les Pays-Bas, confondus avec la Pologne (Holland et Poland) à une lettre près",
+   "ecarte_si": [
+    "Amsterdam",
+    "Dutch",
+    "Rotterdam",
+    "The Hague",
+    "tulip",
+    "Netherlands"
+   ],
+   "garde_si": [
+    "Poland",
+    "Warsaw",
+    "Polish",
+    "Sejm"
+   ]
+  }
+ ],
+ "voisins": [
+  "LT",
+  "CZ",
+  "SK",
+  "UA",
+  "BY",
+  "NL"
+ ],
+ "a_part": [
+  "le volley, le football, le saut à ski et le tennis",
+  "les jeux vidéo et le cinéma",
+  "les voyages à Cracovie et aux mines de sel",
+  "la cuisine, les pierogi et la vodka",
+  "les visites de mémoire des camps"
+ ]
+}

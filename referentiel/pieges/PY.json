@@ -1,0 +1,402 @@
+{
+ "code": "PY",
+ "surs": [
+  {
+   "mot": "Ciudad del Este",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville frontière"
+  },
+  {
+   "mot": "Alto Paraná",
+   "langues": [
+    "es"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Amambay",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "département frontalier"
+  },
+  {
+   "mot": "Canindeyú",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Itapúa",
+   "langues": [
+    "es"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Caaguazú",
+   "langues": [
+    "es"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Ñeembucú",
+   "langues": [
+    "es"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Pedro Juan Caballero",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "ville frontière"
+  },
+  {
+   "mot": "Petropar",
+   "langues": [
+    "es"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Honor Colorado",
+   "langues": [
+    "es"
+   ],
+   "quoi": "courant du parti au pouvoir"
+  },
+  {
+   "mot": "Mburuvicha Róga",
+   "langues": [
+    "es"
+   ],
+   "quoi": "résidence présidentielle"
+  },
+  {
+   "mot": "Senad",
+   "langues": [
+    "es"
+   ],
+   "quoi": "service antidrogue"
+  },
+  {
+   "mot": "亚松森",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أسونسيون",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Асунсьон",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "アスンシオン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "아순시온",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Asunción",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement paraguayen",
+   "piege": "asunción veut dire prise de fonctions en espagnol et Assomption"
+  },
+  {
+   "mot": "Palacio de López",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence paraguayenne",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Asunción",
+   "langues": [
+    "es"
+   ],
+   "sens": "prise de fonctions, fête de l'Assomption, prénom",
+   "ecarte_si": [
+    "asunción presidencial",
+    "asunción del cargo",
+    "Virgen",
+    "festivo",
+    "ceremonia de asunción"
+   ],
+   "garde_si": [
+    "Paraguay",
+    "paraguayo",
+    "Palacio de López",
+    "Chaco"
+   ]
+  },
+  {
+   "mot": "Chaco",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "province d'Argentine, région partagée avec la Bolivie, canyon des États-Unis",
+   "ecarte_si": [
+    "Resistencia",
+    "gobernador chaqueño",
+    "Tarija",
+    "Chaco Canyon",
+    "New Mexico",
+    "sandal"
+   ],
+   "garde_si": [
+    "Paraguay",
+    "Filadelfia",
+    "Bioceánica",
+    "menonitas"
+   ]
+  },
+  {
+   "mot": "guaraní",
+   "langues": [
+    "es",
+    "pt",
+    "fr",
+    "en"
+   ],
+   "sens": "peuple et langue présents au Brésil, en Argentine et en Bolivie ; club de Campinas",
+   "ecarte_si": [
+    "Guarani-Kaiowá",
+    "Mato Grosso",
+    "Campinas",
+    "aquífero",
+    "Misiones",
+    "indígenas no Brasil"
+   ],
+   "garde_si": [
+    "guaraníes por dólar",
+    "BCP",
+    "Paraguay",
+    "tipo de cambio"
+   ]
+  },
+  {
+   "mot": "Itaipú",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "barrage partagé avec le Brésil, et plage de Niterói",
+   "ecarte_si": [
+    "Niterói",
+    "praia",
+    "Foz do Iguaçu",
+    "Brasil",
+    "usina"
+   ],
+   "garde_si": [
+    "Paraguay",
+    "ANDE",
+    "Anexo C",
+    "Asunción"
+   ]
+  },
+  {
+   "mot": "Concepción",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville du Chili et prénom",
+   "ecarte_si": [
+    "Biobío",
+    "Chile",
+    "Talcahuano",
+    "Inmaculada",
+    "Tucumán"
+   ],
+   "garde_si": [
+    "Paraguay",
+    "Amambay",
+    "Asunción",
+    "EPP"
+   ]
+  },
+  {
+   "mot": "Encarnación",
+   "langues": [
+    "es"
+   ],
+   "sens": "prénom et fête religieuse",
+   "ecarte_si": [
+    "Encarnación de Jesús",
+    "misterio",
+    "parroquia",
+    "señora"
+   ],
+   "garde_si": [
+    "Itapúa",
+    "Paraguay",
+    "Posadas",
+    "carnaval encarnaceno"
+   ]
+  },
+  {
+   "mot": "Villarrica",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "volcan et lac du Chili",
+   "ecarte_si": [
+    "volcán",
+    "Chile",
+    "Pucón",
+    "Araucanía",
+    "erupción"
+   ],
+   "garde_si": [
+    "Guairá",
+    "Paraguay",
+    "Asunción",
+    "gobernación"
+   ]
+  },
+  {
+   "mot": "Paraguaná",
+   "langues": [
+    "es"
+   ],
+   "sens": "péninsule du Venezuela",
+   "ecarte_si": [
+    "Falcón",
+    "refinería",
+    "Venezuela",
+    "Punto Fijo"
+   ],
+   "garde_si": [
+    "Asunción",
+    "paraguayo",
+    "Chaco",
+    "Mercosur"
+   ]
+  },
+  {
+   "mot": "Uruguay",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "pays voisin au nom proche, souvent confondu",
+   "ecarte_si": [
+    "Montevideo",
+    "uruguayo",
+    "Punta del Este",
+    "Frente Amplio"
+   ],
+   "garde_si": [
+    "Asunción",
+    "paraguayo",
+    "Itaipú",
+    "Chaco"
+   ]
+  },
+  {
+   "mot": "باراغواي وأوروغواي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "confusion entre Paraguay et Uruguay",
+   "ecarte_si": [
+    "مونتيفيديو",
+    "أوروغواي",
+    "الأوروغواياني",
+    "بونتا ديل إستي"
+   ],
+   "garde_si": [
+    "أسونسيون",
+    "سد إيتايبو",
+    "المخدرات",
+    "البرازيل"
+   ]
+  },
+  {
+   "mot": "CONMEBOL",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "confédération de football dont le siège est à Luque",
+   "ecarte_si": [
+    "Libertadores",
+    "Sudamericana",
+    "Copa América",
+    "árbitro",
+    "sorteo",
+    "sanciones"
+   ],
+   "garde_si": [
+    "gobierno paraguayo",
+    "Luque",
+    "Paraguay",
+    "Asunción"
+   ]
+  }
+ ],
+ "voisins": [
+  "BR",
+  "AR",
+  "BO",
+  "UY"
+ ],
+ "a_part": [
+  "la harpe et la guarania",
+  "le tereré",
+  "la sopa paraguaya",
+  "le football et la Conmebol",
+  "le commerce de vacances à Ciudad del Este"
+ ]
+}

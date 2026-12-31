@@ -1,0 +1,508 @@
+{
+ "code": "SA",
+ "surs": [
+  {
+   "mot": "الرياض السعودية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "جدة السعودية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville portuaire"
+  },
+  {
+   "mot": "الدمام",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "تبوك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "نجران",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "جازان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "القطيف",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "أرامكو السعودية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Aramco",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Jeddah",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "id"
+   ],
+   "quoi": "grande ville portuaire"
+  },
+  {
+   "mot": "Djeddah",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville portuaire"
+  },
+  {
+   "mot": "Dammam",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Dhahran",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville du pétrole"
+  },
+  {
+   "mot": "NEOM",
+   "langues": [
+    "*"
+   ],
+   "quoi": "projet de ville nouvelle"
+  },
+  {
+   "mot": "AlUla",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région archéologique"
+  },
+  {
+   "mot": "مجلس الشورى السعودي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "assemblée consultative"
+  },
+  {
+   "mot": "riyal saoudien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الريال السعودي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "沙特阿拉伯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Саудовская Аравия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ערב הסעודית",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Suudi Arabistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Arab Saudi",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Riyad",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement saoudien",
+   "piege": "prénom masculin courant"
+  },
+  {
+   "mot": "Riyadh",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement saoudien",
+   "piege": ""
+  },
+  {
+   "mot": "الرياض",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement saoudien",
+   "piege": "journal, clubs, et mot qui veut dire jardins"
+  },
+  {
+   "mot": "قصر اليمامة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le pouvoir royal saoudien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "La Mecque",
+   "langues": [
+    "*"
+   ],
+   "sens": "expression pour le lieu rêvé d'une activité",
+   "ecarte_si": [
+    "Mecque du",
+    "Mekka der",
+    "meca de",
+    "Mecca for",
+    "surf",
+    "cinéma",
+    "shopping",
+    "Mekka für"
+   ],
+   "garde_si": [
+    "Arabie",
+    "Saudi",
+    "hajj",
+    "pèlerinage",
+    "pilgrims",
+    "Grande Mosquée"
+   ]
+  },
+  {
+   "mot": "Medina",
+   "langues": [
+    "*"
+   ],
+   "sens": "vieille ville au Maghreb, villes d'Ohio, d'Espagne et de Colombie, patronyme",
+   "ecarte_si": [
+    "Ohio",
+    "Medina County",
+    "Sidonia",
+    "del Campo",
+    "médina de Fès",
+    "souk",
+    "Tunis",
+    "futbolista",
+    "Washington"
+   ],
+   "garde_si": [
+    "Saudi",
+    "hajj",
+    "Prophet's Mosque",
+    "pilgrims",
+    "المدينة المنورة"
+   ]
+  },
+  {
+   "mot": "Riyad",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "prénom et patronyme courant au Maghreb",
+   "ecarte_si": [
+    "footballer",
+    "attaquant",
+    "Manchester",
+    "buteur",
+    "sélection algérienne",
+    "chanteur",
+    "avocat",
+    "député"
+   ],
+   "garde_si": [
+    "Arabie",
+    "Saudi",
+    "prince héritier",
+    "OPEP",
+    "royaume"
+   ]
+  },
+  {
+   "mot": "الرياض",
+   "langues": [
+    "ar"
+   ],
+   "sens": "journal, quartiers et clubs, et pluriel de jardins",
+   "ecarte_si": [
+    "حي الرياض",
+    "نادي الرياض",
+    "رياض الأطفال",
+    "شارع الرياض",
+    "رياض الصالحين",
+    "مدرسة"
+   ],
+   "garde_si": [
+    "السعودية",
+    "المملكة",
+    "ولي العهد",
+    "خادم الحرمين"
+   ]
+  },
+  {
+   "mot": "جدة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "veut aussi dire grand-mère",
+   "ecarte_si": [
+    "جدة الطفل",
+    "حفيدها",
+    "العجوز",
+    "جدتي",
+    "حفيد",
+    "وصفة جدة"
+   ],
+   "garde_si": [
+    "السعودية",
+    "محافظة جدة",
+    "ميناء",
+    "قمة"
+   ]
+  },
+  {
+   "mot": "saoudite ou arabian",
+   "langues": [
+    "*"
+   ],
+   "sens": "chevaux arabes et café arabica",
+   "ecarte_si": [
+    "cheval",
+    "horse",
+    "stud",
+    "show",
+    "arabica",
+    "Araber",
+    "pur-sang"
+   ],
+   "garde_si": [
+    "Saudi",
+    "Arabie saoudite",
+    "Riyadh",
+    "royaume"
+   ]
+  },
+  {
+   "mot": "Arabian Nights",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "contes, spectacles et hôtels",
+   "ecarte_si": [
+    "contes",
+    "Nights",
+    "Aladdin",
+    "spectacle",
+    "musical",
+    "parc",
+    "hotel",
+    "theme"
+   ],
+   "garde_si": [
+    "Saudi",
+    "Riyadh",
+    "kingdom",
+    "Aramco"
+   ]
+  },
+  {
+   "mot": "golfe Arabique",
+   "langues": [
+    "fr",
+    "en",
+    "ar"
+   ],
+   "sens": "nom du Golfe, partagé entre plusieurs États",
+   "ecarte_si": [
+    "Gulf Cup",
+    "Coupe du Golfe",
+    "shipping",
+    "Iran",
+    "Qatar",
+    "Emirates"
+   ],
+   "garde_si": [
+    "Saudi",
+    "Arabie saoudite",
+    "Dammam",
+    "Aramco"
+   ]
+  },
+  {
+   "mot": "saudade",
+   "langues": [
+    "pt"
+   ],
+   "sens": "sentiment de manque, mot proche de « saudita »",
+   "ecarte_si": [
+    "saudade",
+    "música",
+    "fado",
+    "poema",
+    "lembrança",
+    "amor"
+   ],
+   "garde_si": [
+    "Arábia Saudita",
+    "Riad",
+    "petróleo",
+    "príncipe"
+   ]
+  },
+  {
+   "mot": "Riad",
+   "langues": [
+    "es",
+    "pt",
+    "de",
+    "fr"
+   ],
+   "sens": "maison marocaine à patio, et prénom",
+   "ecarte_si": [
+    "Marrakech",
+    "Fès",
+    "hôtel",
+    "patio",
+    "chambres",
+    "médina",
+    "séjour",
+    "Hotel"
+   ],
+   "garde_si": [
+    "Arabia Saudí",
+    "Arábia Saudita",
+    "OPEP",
+    "príncipe heredero"
+   ]
+  },
+  {
+   "mot": "Tabuk",
+   "langues": [
+    "de",
+    "en",
+    "id"
+   ],
+   "sens": "ville des Philippines et mot indonésien pour sac ou bataille",
+   "ecarte_si": [
+    "Kalinga",
+    "Philippines",
+    "barangay",
+    "tabuk tumbuk",
+    "Cordillera",
+    "mayor"
+   ],
+   "garde_si": [
+    "Saudi",
+    "NEOM",
+    "Arabie",
+    "Tabouk"
+   ]
+  },
+  {
+   "mot": "沙特尔",
+   "langues": [
+    "zh"
+   ],
+   "sens": "ville de Chartres en France, proche du nom chinois du pays",
+   "ecarte_si": [
+    "大教堂",
+    "法国",
+    "彩色玻璃",
+    "哥特",
+    "旅游",
+    "厄尔-卢瓦尔"
+   ],
+   "garde_si": [
+    "沙特阿拉伯",
+    "利雅得",
+    "石油",
+    "王储"
+   ]
+  }
+ ],
+ "voisins": [
+  "AE",
+  "QA",
+  "KW",
+  "OM",
+  "YE",
+  "JO",
+  "IQ",
+  "BH"
+ ],
+ "a_part": [
+  "le pèlerinage vu par le pays des pèlerins",
+  "le football et les transferts de joueurs",
+  "les grandes courses et combats organisés dans le royaume",
+  "les offres d'emploi"
+ ]
+}

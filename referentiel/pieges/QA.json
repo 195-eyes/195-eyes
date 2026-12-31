@@ -1,0 +1,391 @@
+{
+ "code": "QA",
+ "surs": [
+  {
+   "mot": "Doha",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "الدوحة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Lusail",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville nouvelle"
+  },
+  {
+   "mot": "لوسيل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville nouvelle"
+  },
+  {
+   "mot": "Al Wakrah",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "الوكرة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Al-Udeid",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "العديد الجوية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "Ras Laffan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site gazier"
+  },
+  {
+   "mot": "QatarEnergy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie gazière d'État"
+  },
+  {
+   "mot": "Qatar Investment Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "fonds souverain"
+  },
+  {
+   "mot": "مجلس الشورى القطري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "assemblée consultative"
+  },
+  {
+   "mot": "riyal qatari",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الريال القطري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "قنا القطرية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "agence de presse officielle"
+  },
+  {
+   "mot": "卡塔尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Катар",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "קטאר",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Katar Emiri",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "émir du pays"
+  },
+  {
+   "mot": "Emirat Katar",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "カタール",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Doha",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement qatarien",
+   "piege": "la ville accueille aussi des négociations entre d'autres pays"
+  },
+  {
+   "mot": "الدوحة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement qatarien",
+   "piege": "veut aussi dire grand arbre, et la ville sert de lieu de pourparlers"
+  },
+  {
+   "mot": "الديوان الأميري القطري",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le palais de l'émir",
+   "piege": "le Koweït a aussi un diwan de l'émir"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Al Jazeera",
+   "langues": [
+    "*"
+   ],
+   "sens": "chaîne d'information dont le nom est cité comme source pour le monde entier",
+   "ecarte_si": [
+    "told Al Jazeera",
+    "reported",
+    "correspondent",
+    "journalist",
+    "selon Al Jazeera",
+    "interview",
+    "bureau",
+    "reporter"
+   ],
+   "garde_si": [
+    "Qatar",
+    "Doha",
+    "Emir",
+    "Qatari government"
+   ]
+  },
+  {
+   "mot": "الجزيرة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la chaîne, mais aussi l'île, la péninsule arabique et une région d'Irak, de Syrie et du Soudan",
+   "ecarte_si": [
+    "الجزيرة العربية",
+    "ولاية الجزيرة",
+    "السودان",
+    "شبه الجزيرة",
+    "مراسل",
+    "جزيرة سقطرى",
+    "ود مدني",
+    "نادي الجزيرة"
+   ],
+   "garde_si": [
+    "قطر",
+    "الدوحة",
+    "أمير",
+    "القطرية"
+   ]
+  },
+  {
+   "mot": "قطر",
+   "langues": [
+    "ar"
+   ],
+   "sens": "mot qui veut dire diamètre, pays en général ou goutte",
+   "ecarte_si": [
+    "قطر الدائرة",
+    "نصف قطر",
+    "قطر العدسة",
+    "العربي السوري القطر",
+    "قطر الندى",
+    "سنتيمتر",
+    "متر"
+   ],
+   "garde_si": [
+    "الدوحة",
+    "أمير",
+    "القطري",
+    "الغاز"
+   ]
+  },
+  {
+   "mot": "Katar",
+   "langues": [
+    "de",
+    "pl",
+    "cs",
+    "tr",
+    "id"
+   ],
+   "sens": "catarrhe, mot voisin en plusieurs langues, et ville nommée Katar",
+   "ecarte_si": [
+    "Schnupfen",
+    "Erkältung",
+    "Magenkatarrh",
+    "katar żołądka",
+    "katar sienny",
+    "alergia",
+    "nos",
+    "leczenie"
+   ],
+   "garde_si": [
+    "Doha",
+    "Emir",
+    "Gas",
+    "WM"
+   ]
+  },
+  {
+   "mot": "Qatar Airways",
+   "langues": [
+    "*"
+   ],
+   "sens": "compagnie citée pour des vols entre pays tiers et comme sponsor",
+   "ecarte_si": [
+    "flights",
+    "route",
+    "vols",
+    "launches",
+    "sponsor",
+    "airport",
+    "Privilege Club",
+    "destination"
+   ],
+   "garde_si": [
+    "Doha",
+    "government",
+    "Emir",
+    "state-owned dispute"
+   ]
+  },
+  {
+   "mot": "Doha Round",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "cycle de négociations commerciales mondiales",
+   "ecarte_si": [
+    "WTO",
+    "OMC",
+    "trade",
+    "round",
+    "tariffs",
+    "TRIPS",
+    "Declaration on public health",
+    "Doha Development Agenda"
+   ],
+   "garde_si": [
+    "Emir",
+    "Qatar",
+    "Qatari",
+    "Qatari government"
+   ]
+  },
+  {
+   "mot": "pourparlers de Doha",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "négociations entre d'autres pays tenues à Doha",
+   "ecarte_si": [
+    "Taliban",
+    "Hamas",
+    "Sudan",
+    "M23",
+    "Congo",
+    "Chad",
+    "ceasefire talks",
+    "accord de Doha"
+   ],
+   "garde_si": [
+    "Qatar",
+    "mediator",
+    "médiation qatarie",
+    "Qatari prime minister"
+   ]
+  },
+  {
+   "mot": "قطر الوطني",
+   "langues": [
+    "ar"
+   ],
+   "sens": "banques portant le nom et présentes à l'étranger, comme en Égypte",
+   "ecarte_si": [
+    "الأهلي",
+    "QNB مصر",
+    "أرباح البنك",
+    "البورصة المصرية",
+    "الشركة",
+    "فرع"
+   ],
+   "garde_si": [
+    "أمير",
+    "الحكومة القطرية",
+    "الدوحة",
+    "مصرف قطر المركزي"
+   ]
+  }
+ ],
+ "voisins": [
+  "SA",
+  "BH",
+  "AE"
+ ],
+ "a_part": [
+  "la Coupe du monde 2022 et le sport accueilli à Doha",
+  "les clubs étrangers détenus par des fonds du pays, en sport",
+  "les salons et foires, vus par les participants étrangers"
+ ]
+}

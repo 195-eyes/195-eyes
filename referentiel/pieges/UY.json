@@ -1,0 +1,394 @@
+{
+ "code": "UY",
+ "surs": [
+  {
+   "mot": "Montevideo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Punta del Este",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "Paysandú",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tacuarembó",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville et département"
+  },
+  {
+   "mot": "PIT-CNT",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "centrale syndicale"
+  },
+  {
+   "mot": "Ancap",
+   "langues": [
+    "es"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Antel",
+   "langues": [
+    "es"
+   ],
+   "quoi": "compagnie de télécommunications d'État"
+  },
+  {
+   "mot": "Conaprole",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "grande coopérative laitière"
+  },
+  {
+   "mot": "peso uruguayo",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Torre Ejecutiva de Montevideo",
+   "langues": [
+    "es"
+   ],
+   "quoi": "siège de la présidence"
+  },
+  {
+   "mot": "蒙得维的亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "مونتيفيديو",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Монтевидео",
+   "langues": [
+    "ru",
+    "uk",
+    "bg",
+    "sr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "モンテビデオ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "몬테비데오",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "乌拉圭东岸共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Montevideo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement uruguayen",
+   "piege": "la « convention de Montevideo » de 1933 définit un État et concerne tout pays"
+  },
+  {
+   "mot": "Torre Ejecutiva",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence uruguayenne",
+   "piege": "d'autres bâtiments portent ce nom"
+  },
+  {
+   "mot": "Palacio Legislativo",
+   "langues": [
+    "es"
+   ],
+   "sens": "le parlement uruguayen",
+   "piege": "le Mexique et d'autres pays emploient aussi ce nom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Montevideo Convention",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "la convention de 1933 sur les critères d'un État, ou une ville du Minnesota",
+   "ecarte_si": [
+    "Convention",
+    "statehood",
+    "Palestine",
+    "Somaliland",
+    "Taiwan",
+    "Minnesota",
+    "convención de 1933"
+   ],
+   "garde_si": [
+    "Uruguay",
+    "Uruguayan",
+    "Frente Amplio",
+    "puerto"
+   ]
+  },
+  {
+   "mot": "canelones",
+   "langues": [
+    "es"
+   ],
+   "sens": "cannelloni, plat de pâtes",
+   "ecarte_si": [
+    "receta",
+    "horno",
+    "bechamel",
+    "relleno",
+    "Navidad",
+    "carne"
+   ],
+   "garde_si": [
+    "departamento",
+    "intendencia",
+    "Uruguay",
+    "Ciudad de la Costa"
+   ]
+  },
+  {
+   "mot": "Fray Bentos",
+   "langues": [
+    "en"
+   ],
+   "sens": "marque britannique de tourtes en boîte",
+   "ecarte_si": [
+    "pie",
+    "tin",
+    "Baxters",
+    "recipe",
+    "supermarket"
+   ],
+   "garde_si": [
+    "Uruguay",
+    "Río Negro",
+    "UPM",
+    "puente"
+   ]
+  },
+  {
+   "mot": "Colonia",
+   "langues": [
+    "es",
+    "it",
+    "de",
+    "pt"
+   ],
+   "sens": "colonie, eau de Cologne, ou Cologne en espagnol et italien",
+   "ecarte_si": [
+    "Alemania",
+    "Köln",
+    "perfume",
+    "penal",
+    "vacaciones",
+    "colonia de hormigas"
+   ],
+   "garde_si": [
+    "del Sacramento",
+    "Uruguay",
+    "Buquebus",
+    "intendencia"
+   ]
+  },
+  {
+   "mot": "Salto",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "saut, ou Salto au Brésil et en Argentine",
+   "ecarte_si": [
+    "salto de altura",
+    "atletismo",
+    "São Paulo",
+    "Salto Ángel",
+    "cascada"
+   ],
+   "garde_si": [
+    "Uruguay",
+    "Salto Grande",
+    "intendencia",
+    "Paysandú"
+   ]
+  },
+  {
+   "mot": "Frente Amplio",
+   "langues": [
+    "es"
+   ],
+   "sens": "coalition du Chili, du Pérou, du Costa Rica et d'ailleurs",
+   "ecarte_si": [
+    "Chile",
+    "La Moneda",
+    "Boric",
+    "Perú",
+    "Costa Rica",
+    "República Dominicana"
+   ],
+   "garde_si": [
+    "Montevideo",
+    "Uruguay",
+    "PIT-CNT",
+    "intendencia"
+   ]
+  },
+  {
+   "mot": "Partido Colorado",
+   "langues": [
+    "es"
+   ],
+   "sens": "parti au pouvoir au Paraguay",
+   "ecarte_si": [
+    "Paraguay",
+    "Asunción",
+    "ANR",
+    "Honor Colorado",
+    "seccionales"
+   ],
+   "garde_si": [
+    "Montevideo",
+    "Uruguay",
+    "Partido Nacional",
+    "batllismo"
+   ]
+  },
+  {
+   "mot": "República Oriental",
+   "langues": [
+    "es"
+   ],
+   "sens": "expression rare, à ne pas confondre avec le Timor oriental ou l'Orient",
+   "ecarte_si": [
+    "Timor",
+    "Congo",
+    "Turquestán",
+    "Armenia"
+   ],
+   "garde_si": [
+    "del Uruguay",
+    "Montevideo",
+    "Mercosur",
+    "Artigas"
+   ]
+  },
+  {
+   "mot": "río Uruguay",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "le fleuve Uruguay, frontière entre Brésil et Argentine",
+   "ecarte_si": [
+    "Rio Grande do Sul",
+    "Santa Catarina",
+    "Concordia",
+    "Entre Ríos",
+    "enchente",
+    "Corrientes"
+   ],
+   "garde_si": [
+    "Montevideo",
+    "Salto Grande",
+    "uruguayo",
+    "Paysandú"
+   ]
+  },
+  {
+   "mot": "Uruguaiana",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "ville du Brésil, et rue de Rio de Janeiro",
+   "ecarte_si": [
+    "Rio Grande do Sul",
+    "metrô",
+    "camelódromo",
+    "Centro do Rio"
+   ],
+   "garde_si": [
+    "Montevidéu",
+    "governo uruguaio",
+    "Mercosul",
+    "Rivera"
+   ]
+  }
+ ],
+ "voisins": [
+  "AR",
+  "BR",
+  "PY"
+ ],
+ "a_part": [
+  "le football et la Celeste",
+  "le maté",
+  "la viande",
+  "les plages de Punta del Este",
+  "le candombe et le carnaval",
+  "la légalisation du cannabis vue comme curiosité"
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "code": "GN",
+ "surs": [
+  {
+   "mot": "Conakry",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nzérékoré",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de la forêt"
+  },
+  {
+   "mot": "Kankan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville de Haute-Guinée"
+  },
+  {
+   "mot": "Kindia",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Boké",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville et région minière"
+  },
+  {
+   "mot": "Kamsar",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "port minéralier"
+  },
+  {
+   "mot": "Siguiri",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville aurifère"
+  },
+  {
+   "mot": "Simandou",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "gisement de fer"
+  },
+  {
+   "mot": "Fouta-Djalon",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "massif et région"
+  },
+  {
+   "mot": "Guéckédou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du sud-est"
+  },
+  {
+   "mot": "Kissidougou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kaloum",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "quartier central de la capitale"
+  },
+  {
+   "mot": "CNRD",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "junte issue du coup d'État de 2021"
+  },
+  {
+   "mot": "Guinée-Conakry",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le pays, sans ambiguïté"
+  },
+  {
+   "mot": "غينيا كوناكري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "西芒杜",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Simandou"
+  },
+  {
+   "mot": "Конакри",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Conakry"
+  },
+  {
+   "mot": "Симанду",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Simandou"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Conakry",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement guinéen",
+   "piege": "Sert aussi de précision géographique pour le pays."
+  },
+  {
+   "mot": "كوناكري",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement guinéen",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "guinea pig",
+   "langues": [
+    "en"
+   ],
+   "sens": "cochon d'Inde ou cobaye",
+   "ecarte_si": [
+    "pet",
+    "vet",
+    "rodent",
+    "trial",
+    "test subject",
+    "hamster",
+    "used as"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "guinea fowl",
+   "langues": [
+    "en"
+   ],
+   "sens": "pintade",
+   "ecarte_si": [
+    "poultry",
+    "farm",
+    "bird",
+    "recipe",
+    "egg",
+    "flock"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "guinea",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancienne monnaie britannique, utilisée dans les courses et les ventes",
+   "ecarte_si": [
+    "Guineas",
+    "Newmarket",
+    "horse",
+    "race",
+    "2000 Guineas",
+    "1000 Guineas",
+    "auction",
+    "sold"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Guinea worm",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "le ver de Guinée, maladie présente surtout ailleurs",
+   "ecarte_si": [
+    "worm",
+    "dracunculiasis",
+    "Chad",
+    "South Sudan",
+    "Carter Center",
+    "eradication"
+   ],
+   "garde_si": [
+    "Conakry",
+    "Guinean health",
+    "ministry",
+    "Siguiri"
+   ]
+  },
+  {
+   "mot": "New Guinea",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Nouvelle-Guinée et la Papouasie",
+   "ecarte_si": [
+    "Papua",
+    "Port Moresby",
+    "Indonesia",
+    "Pacific",
+    "Jayapura"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "几内亚湾",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le golfe de Guinée, toute une région maritime",
+   "ecarte_si": [
+    "海盗",
+    "尼日利亚",
+    "喀麦隆",
+    "海域",
+    "护航"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Golfe de Guinée",
+   "langues": [
+    "fr"
+   ],
+   "sens": "région maritime partagée par de nombreux pays",
+   "ecarte_si": [
+    "piraterie",
+    "Nigeria",
+    "Cameroun",
+    "Bénin",
+    "Togo",
+    "maritime"
+   ],
+   "garde_si": [
+    "Conakry",
+    "Kamsar",
+    "Guinée-Conakry",
+    "CNRD"
+   ]
+  },
+  {
+   "mot": "Guinea",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "it"
+   ],
+   "sens": "la Guinée-Bissau ou la Guinée équatoriale",
+   "ecarte_si": [
+    "Bissau",
+    "Malabo",
+    "Equatorial",
+    "Ecuatorial",
+    "Obiang",
+    "cashew",
+    "Äquatorial"
+   ],
+   "garde_si": [
+    "Conakry",
+    "Simandou",
+    "bauxite",
+    "Doumbouya"
+   ]
+  },
+  {
+   "mot": "Guiné",
+   "langues": [
+    "pt"
+   ],
+   "sens": "souvent la Guinée-Bissau dans la presse lusophone",
+   "ecarte_si": [
+    "Bissau",
+    "CPLP",
+    "PAIGC",
+    "caju",
+    "Bijagós"
+   ],
+   "garde_si": [
+    "Conacri",
+    "Conakry",
+    "Simandou",
+    "bauxita"
+   ]
+  },
+  {
+   "mot": "几内亚比绍",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la Guinée-Bissau",
+   "ecarte_si": [
+    "比绍",
+    "葡语",
+    "腰果",
+    "政变"
+   ],
+   "garde_si": [
+    "科纳克里",
+    "西芒杜",
+    "铝土",
+    "几内亚总统"
+   ]
+  },
+  {
+   "mot": "Guyane",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Guyane, territoire français",
+   "ecarte_si": [
+    "Cayenne",
+    "Kourou",
+    "Ariane",
+    "Amazonie",
+    "orpaillage"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Gine",
+   "langues": [
+    "tr"
+   ],
+   "sens": "nom turc de la Guinée, aussi une ville turque (Gine, Aydın)",
+   "ecarte_si": [
+    "Aydın",
+    "belediye",
+    "ilçe",
+    "Muğla",
+    "köfte"
+   ],
+   "garde_si": [
+    "Konakri",
+    "Afrika",
+    "darbe",
+    "boksit"
+   ]
+  }
+ ],
+ "voisins": [
+  "GW",
+  "GQ",
+  "PG",
+  "SL",
+  "LR"
+ ],
+ "a_part": [
+  "le Syli national",
+  "les ballets et le djembé",
+  "la cuisine (sauce feuille)",
+  "le tourisme au Fouta",
+  "les joueurs d'origine guinéenne à l'étranger"
+ ]
+}

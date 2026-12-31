@@ -1,0 +1,384 @@
+{
+ "code": "MH",
+ "surs": [
+  {
+   "mot": "Marshall Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "马绍尔群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "マーシャル諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Маршалловы Острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جزر مارشال",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Kepulauan Marshall",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Majuro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "马朱罗",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Маджуро",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ماجورو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kwajalein",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll et base d'essais"
+  },
+  {
+   "mot": "Ebeye",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île très peuplée"
+  },
+  {
+   "mot": "Enewetak",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll des essais nucléaires"
+  },
+  {
+   "mot": "Rongelap",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll irradié"
+  },
+  {
+   "mot": "Jaluit",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Utirik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll irradié"
+  },
+  {
+   "mot": "Nitijela",
+   "langues": [
+    "*"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Air Marshall Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Runit Dome",
+   "langues": [
+    "en"
+   ],
+   "quoi": "dôme de déchets nucléaires"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Majuro",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement marshallais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Marshall Plan",
+   "langues": [
+    "en"
+   ],
+   "sens": "le plan américain d'aide à l'Europe d'après-guerre, repris comme image",
+   "ecarte_si": [
+    "Europe",
+    "Ukraine",
+    "reconstruction",
+    "aid",
+    "Africa",
+    "postwar",
+    "billion"
+   ],
+   "garde_si": [
+    "Marshall Islands",
+    "Majuro",
+    "Kwajalein",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "plan Marshall",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "même image, en langues latines",
+   "ecarte_si": [
+    "Europe",
+    "Ukraine",
+    "reconstruction",
+    "relance",
+    "Afrique",
+    "banlieues",
+    "après-guerre"
+   ],
+   "garde_si": [
+    "îles Marshall",
+    "Majuro",
+    "Kwajalein",
+    "Pacifique"
+   ]
+  },
+  {
+   "mot": "马歇尔",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le plan Marshall et le patronyme",
+   "ecarte_si": [
+    "计划",
+    "将军",
+    "经济学",
+    "乌克兰",
+    "欧洲"
+   ],
+   "garde_si": [
+    "群岛",
+    "马朱罗",
+    "太平洋",
+    "核试验"
+   ]
+  },
+  {
+   "mot": "Marshall",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille et prénom courants, villes aux États-Unis, université",
+   "ecarte_si": [
+    "judge",
+    "University",
+    "Thundering Herd",
+    "Texas",
+    "Minnesota",
+    "senator",
+    "county",
+    "Eminem"
+   ],
+   "garde_si": [
+    "Islands",
+    "Majuro",
+    "Pacific",
+    "atoll"
+   ]
+  },
+  {
+   "mot": "Marshall amplifier",
+   "langues": [
+    "en"
+   ],
+   "sens": "marque d'amplificateurs et de casques audio",
+   "ecarte_si": [
+    "headphones",
+    "speaker",
+    "amp",
+    "guitar",
+    "Bluetooth",
+    "enceinte",
+    "casque",
+    "Zound"
+   ],
+   "garde_si": [
+    "Majuro",
+    "Islands",
+    "government",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "marshal",
+   "langues": [
+    "en"
+   ],
+   "sens": "grade, officier de justice, commissaire de course (souvent écrit marshall)",
+   "ecarte_si": [
+    "field",
+    "air",
+    "US Marshals",
+    "police",
+    "fire",
+    "court",
+    "race",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Marshall Islands",
+    "Majuro",
+    "atoll",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "bikini",
+   "langues": [
+    "*"
+   ],
+   "sens": "le maillot de bain",
+   "ecarte_si": [
+    "swimsuit",
+    "maillot",
+    "beach",
+    "fashion",
+    "model",
+    "body",
+    "plage",
+    "Instagram"
+   ],
+   "garde_si": [
+    "atoll",
+    "nuclear",
+    "1946",
+    "Marshall"
+   ]
+  },
+  {
+   "mot": "Bikini Bottom",
+   "langues": [
+    "*"
+   ],
+   "sens": "la ville du dessin animé Bob l'éponge",
+   "ecarte_si": [
+    "SpongeBob",
+    "Bob l'éponge",
+    "Nickelodeon",
+    "cartoon",
+    "Squidward"
+   ],
+   "garde_si": [
+    "Marshall",
+    "atoll",
+    "nuclear",
+    "Majuro"
+   ]
+  },
+  {
+   "mot": "Arno",
+   "langues": [
+    "it",
+    "de",
+    "en"
+   ],
+   "sens": "fleuve d'Italie et prénom, aussi un atoll",
+   "ecarte_si": [
+    "Firenze",
+    "Florence",
+    "Toscana",
+    "Pisa",
+    "piena",
+    "Herr"
+   ],
+   "garde_si": [
+    "Majuro",
+    "Marshall",
+    "atoll",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Marshalls",
+   "langues": [
+    "en"
+   ],
+   "sens": "chaîne de magasins américaine",
+   "ecarte_si": [
+    "store",
+    "TJ Maxx",
+    "retail",
+    "shopper",
+    "HomeGoods",
+    "TJX"
+   ],
+   "garde_si": [
+    "Majuro",
+    "Islands",
+    "atoll",
+    "Kwajalein"
+   ]
+  }
+ ],
+ "voisins": [
+  "FM",
+  "KI",
+  "NR"
+ ],
+ "a_part": [
+  "les navires battant pavillon marshallais dont le titre ne parle que de l'incident en mer",
+  "les essais de missiles à Kwajalein vus comme affaire militaire américaine",
+  "la plongée à Bikini et les requins",
+  "les immatriculations de sociétés citées en passant"
+ ]
+}

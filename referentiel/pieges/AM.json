@@ -1,0 +1,357 @@
+{
+ "code": "AM",
+ "surs": [
+  {
+   "mot": "Erevan",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "ro"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Yerevan",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Երևան",
+   "langues": [
+    "hy"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ереван",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Eriwan",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Erivan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "يريفان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "埃里温",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Gyumri",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Vanadzor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Syunik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région du sud"
+  },
+  {
+   "mot": "Tavush",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région du nord-est"
+  },
+  {
+   "mot": "Etchmiadzin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège de l'Église apostolique"
+  },
+  {
+   "mot": "Հայաստան",
+   "langues": [
+    "hy"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Hayastan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom arménien du pays"
+  },
+  {
+   "mot": "Армения",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ermenistan",
+   "langues": [
+    "tr",
+    "az"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "亚美尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "dram arménien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Armenian dram",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Erevan",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "sens": "le gouvernement arménien",
+   "piege": ""
+  },
+  {
+   "mot": "Yerevan",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "sens": "le gouvernement arménien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Armenia",
+   "langues": [
+    "es",
+    "*"
+   ],
+   "sens": "la ville d'Armenia en Colombie",
+   "ecarte_si": [
+    "Quindío",
+    "alcaldía",
+    "Colombia",
+    "Pereira",
+    "eje cafetero",
+    "Antioquia"
+   ],
+   "garde_si": [
+    "Ereván",
+    "Azerbaiyán",
+    "Cáucaso",
+    "Karabaj"
+   ]
+  },
+  {
+   "mot": "Armenia",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "la municipalité d'Armenia au Salvador ou en Antioquia",
+   "ecarte_si": [
+    "Sonsonate",
+    "El Salvador",
+    "municipio",
+    "Medellín",
+    "Antioquia"
+   ],
+   "garde_si": [
+    "Ereván",
+    "Cáucaso",
+    "Azerbaijan",
+    "Yerevan"
+   ]
+  },
+  {
+   "mot": "Armenian",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "la diaspora arménienne en Californie, au Liban, en France",
+   "ecarte_si": [
+    "Glendale",
+    "Los Angeles",
+    "Jerusalem",
+    "quarter",
+    "Lebanon",
+    "community",
+    "Marseille"
+   ],
+   "garde_si": [
+    "Yerevan",
+    "Armenia government",
+    "Nagorno",
+    "Erevan"
+   ]
+  },
+  {
+   "mot": "Armenian genocide",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "*"
+   ],
+   "sens": "la reconnaissance du génocide de 1915 par un autre pays",
+   "ecarte_si": [
+    "1915",
+    "recognition",
+    "reconnaissance",
+    "Ottoman",
+    "resolution",
+    "commemoration"
+   ],
+   "garde_si": [
+    "Yerevan",
+    "Armenian government",
+    "Armenian parliament",
+    "Caucasus"
+   ]
+  },
+  {
+   "mot": "Arménie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "rue, place ou papier d'Arménie",
+   "ecarte_si": [
+    "papier d'Arménie",
+    "rue",
+    "station",
+    "Marseille",
+    "parfum"
+   ],
+   "garde_si": [
+    "Erevan",
+    "Caucase",
+    "Azerbaïdjan",
+    "Yerevan"
+   ]
+  },
+  {
+   "mot": "Armani",
+   "langues": [
+    "*"
+   ],
+   "sens": "la marque de mode italienne, proche à l'oreille",
+   "ecarte_si": [
+    "fashion",
+    "Milan",
+    "collection",
+    "Emporio",
+    "parfum",
+    "Olimpia"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Armenio",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "prénom, nom de famille ou club Deportivo Armenio en Argentine",
+   "ecarte_si": [
+    "Deportivo",
+    "Primera B",
+    "partido",
+    "gol",
+    "Buenos Aires"
+   ],
+   "garde_si": [
+    "Ereván",
+    "Cáucaso",
+    "Azerbaiyán",
+    "Yerevan"
+   ]
+  },
+  {
+   "mot": "أرميني",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le quartier arménien de Jérusalem et les Arméniens du Liban ou de Syrie",
+   "ecarte_si": [
+    "القدس",
+    "الحي",
+    "لبنان",
+    "حلب",
+    "الطائفة"
+   ],
+   "garde_si": [
+    "يريفان",
+    "أذربيجان",
+    "القوقاز",
+    "Yerevan"
+   ]
+  }
+ ],
+ "voisins": [
+  "AZ",
+  "GE",
+  "TR",
+  "IR"
+ ],
+ "a_part": [
+  "la diaspora et les célébrités d'origine arménienne",
+  "les échecs",
+  "l'haltérophilie et la lutte",
+  "la cuisine et le cognac",
+  "les monastères et le tourisme"
+ ]
+}

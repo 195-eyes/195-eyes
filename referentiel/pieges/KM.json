@@ -1,0 +1,362 @@
+{
+ "code": "KM",
+ "surs": [
+  {
+   "mot": "Mutsamudu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu d'Anjouan"
+  },
+  {
+   "mot": "Fomboni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu de Mohéli"
+  },
+  {
+   "mot": "Anjouan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Ndzuani",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île d'Anjouan"
+  },
+  {
+   "mot": "Mohéli",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Mwali",
+   "langues": [
+    "fr",
+    "en",
+    "sw"
+   ],
+   "quoi": "île de Mohéli"
+  },
+  {
+   "mot": "Ngazidja",
+   "langues": [
+    "*"
+   ],
+   "quoi": "Grande Comore"
+  },
+  {
+   "mot": "Karthala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "volcan"
+  },
+  {
+   "mot": "Mitsamiouli",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Domoni",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville d'Anjouan"
+  },
+  {
+   "mot": "Foumbouni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Itsandra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "localité"
+  },
+  {
+   "mot": "Beit-Salam",
+   "langues": [
+    "fr",
+    "ar"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "franc comorien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "comorien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Коморы",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "科摩罗",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Komoren",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Moroni",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement comorien",
+   "piege": "« Moroni » est aussi un nom de famille italien et l'ange des mormons"
+  },
+  {
+   "mot": "موروني",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement comorien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Moroni",
+   "langues": [
+    "it",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "nom de famille italien, ange de la religion mormone, ville de l'Utah",
+   "ecarte_si": [
+    "angel",
+    "Mormon",
+    "temple",
+    "LDS",
+    "Utah",
+    "Italia",
+    "consigliere",
+    "ciclismo"
+   ],
+   "garde_si": [
+    "Comores",
+    "Comoros",
+    "Ngazidja",
+    "Anjouan"
+   ]
+  },
+  {
+   "mot": "القمر",
+   "langues": [
+    "ar"
+   ],
+   "sens": "« la lune » ; les Comores se disent « îles de la lune »",
+   "ecarte_si": [
+    "خسوف",
+    "وكالة الفضاء",
+    "هبوط",
+    "رواد",
+    "سطح القمر",
+    "بدر",
+    "القمر الصناعي"
+   ],
+   "garde_si": [
+    "جزر القمر",
+    "موروني",
+    "القمرية",
+    "أنجوان"
+   ]
+  },
+  {
+   "mot": "Comoro",
+   "langues": [
+    "en",
+    "pt",
+    "id"
+   ],
+   "sens": "quartier et aéroport de Dili au Timor oriental",
+   "ecarte_si": [
+    "Dili",
+    "Timor",
+    "Díli",
+    "aeroportu"
+   ],
+   "garde_si": [
+    "Comoros",
+    "Moroni",
+    "Anjouan",
+    "Comores"
+   ]
+  },
+  {
+   "mot": "Komodo",
+   "langues": [
+    "*"
+   ],
+   "sens": "île et dragon d'Indonésie, proche de « Komoren »",
+   "ecarte_si": [
+    "dragon",
+    "Indonesia",
+    "Flores",
+    "Waran",
+    "varan"
+   ],
+   "garde_si": [
+    "Moroni",
+    "Comoros",
+    "Komoren",
+    "Comores"
+   ]
+  },
+  {
+   "mot": "Comorin",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "cap au sud de l'Inde",
+   "ecarte_si": [
+    "Kanyakumari",
+    "India",
+    "Tamil Nadu",
+    "cape",
+    "sea"
+   ],
+   "garde_si": [
+    "Comoros",
+    "Moroni",
+    "Comores",
+    "Anjouan"
+   ]
+  },
+  {
+   "mot": "Como",
+   "langues": [
+    "it",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "ville et lac d'Italie, et mot « comme » ou « comment »",
+   "ecarte_si": [
+    "Lago di Como",
+    "Lombardia",
+    "Serie A",
+    "calcio",
+    "lake",
+    "como hacer"
+   ],
+   "garde_si": [
+    "Comores",
+    "Comoros",
+    "Moroni",
+    "Anjouan"
+   ]
+  },
+  {
+   "mot": "Anjou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "région de France, proche d'Anjouan",
+   "ecarte_si": [
+    "Angers",
+    "vin",
+    "Val de Loire",
+    "Montréal"
+   ],
+   "garde_si": [
+    "Comores",
+    "Anjouan",
+    "Mutsamudu",
+    "Comoros"
+   ]
+  },
+  {
+   "mot": "Mayotte",
+   "langues": [
+    "*"
+   ],
+   "sens": "île française voisine, souvent nommée avec les Comoriens sans que les Comores soient en cause",
+   "ecarte_si": [
+    "préfet",
+    "Mamoudzou",
+    "bidonvilles",
+    "Chido",
+    "droit du sol"
+   ],
+   "garde_si": [
+    "Moroni",
+    "Anjouan",
+    "gouvernement comorien",
+    "reconduites"
+   ]
+  },
+  {
+   "mot": "Komor",
+   "langues": [
+    "cs",
+    "hu",
+    "pl",
+    "de"
+   ],
+   "sens": "nom de famille et « chambre, cellier » dans des langues d'Europe centrale",
+   "ecarte_si": [
+    "komora",
+    "Praha",
+    "Budapest",
+    "herr"
+   ],
+   "garde_si": [
+    "Moroni",
+    "Comoros",
+    "Comores",
+    "Anjouan"
+   ]
+  }
+ ],
+ "voisins": [
+  "MG",
+  "MU",
+  "SC"
+ ],
+ "a_part": [
+  "traversées vers Mayotte dans des faits divers français",
+  "communauté comorienne de Marseille",
+  "parfum d'ylang-ylang",
+  "cœlacanthe et plongée"
+ ]
+}

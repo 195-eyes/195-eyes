@@ -1,0 +1,396 @@
+{
+ "code": "BO",
+ "surs": [
+  {
+   "mot": "Cochabamba",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville et région"
+  },
+  {
+   "mot": "Santa Cruz de la Sierra",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Oruro",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Tarija",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "quoi": "ville et région du gaz"
+  },
+  {
+   "mot": "Chapare",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région de la coca"
+  },
+  {
+   "mot": "YPFB",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Salar de Uyuni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "désert de sel et lithium"
+  },
+  {
+   "mot": "Yacimientos de Litio Bolivianos",
+   "langues": [
+    "es"
+   ],
+   "quoi": "entreprise d'État du lithium"
+  },
+  {
+   "mot": "Comcipo",
+   "langues": [
+    "es"
+   ],
+   "quoi": "comité civique de Potosí"
+  },
+  {
+   "mot": "Riberalta",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville amazonienne"
+  },
+  {
+   "mot": "Yacuiba",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville frontière"
+  },
+  {
+   "mot": "Mutún",
+   "langues": [
+    "es"
+   ],
+   "quoi": "gisement de fer"
+  },
+  {
+   "mot": "拉巴斯政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement bolivien"
+  },
+  {
+   "mot": "乌尤尼",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "désert de sel"
+  },
+  {
+   "mot": "لاباز البوليفية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Кочабамба",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "ウユニ塩湖",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "désert de sel"
+  },
+  {
+   "mot": "우유니",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "désert de sel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "La Paz",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement bolivien",
+   "piege": "La Paz existe au Mexique et ailleurs ; « la paz » veut dire la paix"
+  },
+  {
+   "mot": "Sucre",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "la capitale constitutionnelle et la justice",
+   "piege": "sucre veut dire sucre en français et désigne un département de Colombie et du Venezuela"
+  },
+  {
+   "mot": "Plaza Murillo",
+   "langues": [
+    "es"
+   ],
+   "sens": "le pouvoir bolivien",
+   "piege": "Murillo est aussi un nom de famille et un peintre"
+  },
+  {
+   "mot": "Casa Grande del Pueblo",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence bolivienne",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "La Paz",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "la paix, ou La Paz au Mexique, au Salvador et au Honduras",
+   "ecarte_si": [
+    "acuerdo de paz",
+    "proceso",
+    "Baja California Sur",
+    "Los Cabos",
+    "Nobel",
+    "paz mundial"
+   ],
+   "garde_si": [
+    "Bolivia",
+    "El Alto",
+    "Arce",
+    "YPFB"
+   ]
+  },
+  {
+   "mot": "Sucre",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "le sucre ; département de Colombie ; État du Venezuela ; ancienne monnaie d'Équateur",
+   "ecarte_si": [
+    "prix",
+    "betterave",
+    "canne",
+    "diabète",
+    "Sincelejo",
+    "Cumaná",
+    "taxe"
+   ],
+   "garde_si": [
+    "Chuquisaca",
+    "Bolivie",
+    "Tribunal Constitucional",
+    "La Paz"
+   ]
+  },
+  {
+   "mot": "Santa Cruz",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "Santa Cruz de Tenerife, de Californie et bien d'autres",
+   "ecarte_si": [
+    "Tenerife",
+    "California",
+    "Canarias",
+    "Galápagos",
+    "Patagonia",
+    "Río Gallegos",
+    "Aruba"
+   ],
+   "garde_si": [
+    "de la Sierra",
+    "Bolivia",
+    "cívico",
+    "cruceño"
+   ]
+  },
+  {
+   "mot": "Potosí",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "San Luis Potosí au Mexique ; « vale un Potosí » veut dire une fortune",
+   "ecarte_si": [
+    "San Luis",
+    "México",
+    "vale un potosí",
+    "Nicaragua"
+   ],
+   "garde_si": [
+    "Bolivia",
+    "Cerro Rico",
+    "Uyuni",
+    "Comcipo"
+   ]
+  },
+  {
+   "mot": "Beni",
+   "langues": [
+    "es",
+    "fr",
+    "tr",
+    "ar"
+   ],
+   "sens": "préfixe arabe de nombreux lieux, prénom, ville de RD Congo",
+   "ecarte_si": [
+    "Butembo",
+    "Nord-Kivu",
+    "ADF",
+    "Beni Mellal",
+    "Beni Suef"
+   ],
+   "garde_si": [
+    "Trinidad",
+    "Bolivia",
+    "Riberalta",
+    "gobernación"
+   ]
+  },
+  {
+   "mot": "Trinidad",
+   "langues": [
+    "es"
+   ],
+   "sens": "capitale du Beni, mais aussi Trinité-et-Tobago et Trinidad de Cuba",
+   "ecarte_si": [
+    "Tobago",
+    "Cuba",
+    "Sancti Spíritus",
+    "Port of Spain"
+   ],
+   "garde_si": [
+    "Beni",
+    "Bolivia",
+    "Santa Cruz",
+    "gobernación"
+   ]
+  },
+  {
+   "mot": "boliviano",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "dans un fait divers d'un autre pays, simple nationalité d'une personne",
+   "ecarte_si": [
+    "detenido en Argentina",
+    "São Paulo",
+    "taller textil",
+    "Chile",
+    "migrante"
+   ],
+   "garde_si": [
+    "Bolivia",
+    "La Paz",
+    "tipo de cambio",
+    "gobierno boliviano"
+   ]
+  },
+  {
+   "mot": "Bolivar",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "la monnaie du Venezuela et Simón Bolívar, proches de Bolivia",
+   "ecarte_si": [
+    "bolívares",
+    "Caracas",
+    "plaza",
+    "Colombia",
+    "Ciudad Bolívar"
+   ],
+   "garde_si": [
+    "Bolivia",
+    "La Paz",
+    "Santa Cruz",
+    "boliviano"
+   ]
+  },
+  {
+   "mot": "بوليفار",
+   "langues": [
+    "ar"
+   ],
+   "sens": "bolivar, monnaie du Venezuela, ou rue Bolivar",
+   "ecarte_si": [
+    "فنزويلا",
+    "كاراكاس",
+    "العملة الفنزويلية",
+    "شارع"
+   ],
+   "garde_si": [
+    "لاباز",
+    "بوليفيا",
+    "الليثيوم",
+    "سانتا كروز"
+   ]
+  }
+ ],
+ "voisins": [
+  "PE",
+  "CL",
+  "AR",
+  "PY",
+  "BR"
+ ],
+ "a_part": [
+  "le carnaval d'Oruro",
+  "le désert de sel pour le voyage",
+  "les cholitas",
+  "le football en altitude",
+  "la feuille de coca dans la cuisine et les rites"
+ ]
+}

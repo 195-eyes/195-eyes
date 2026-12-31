@@ -1,0 +1,548 @@
+{
+ "code": "IT",
+ "surs": [
+  {
+   "mot": "Palazzo Chigi",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Montecitorio",
+   "langues": [
+    "it"
+   ],
+   "quoi": "chambre des députés"
+  },
+  {
+   "mot": "Farnesina",
+   "langues": [
+    "it"
+   ],
+   "quoi": "ministère des Affaires étrangères"
+  },
+  {
+   "mot": "Fratelli d'Italia",
+   "langues": [
+    "it",
+    "fr",
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Movimento 5 Stelle",
+   "langues": [
+    "it"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Partito Democratico italiano",
+   "langues": [
+    "it"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Carabinieri",
+   "langues": [
+    "it",
+    "en",
+    "de"
+   ],
+   "quoi": "force de police"
+  },
+  {
+   "mot": "Guardia di Finanza",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "police financière"
+  },
+  {
+   "mot": "Trenitalia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Lombardia",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Emilia-Romagna",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Piemonte",
+   "langues": [
+    "it"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Friuli-Venezia Giulia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Sardegna",
+   "langues": [
+    "it"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Campania",
+   "langues": [
+    "it"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Torino",
+   "langues": [
+    "it",
+    "pt",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Puglia",
+   "langues": [
+    "it"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "ميلانو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Milan"
+  },
+  {
+   "mot": "米兰市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "ville de Milan"
+  },
+  {
+   "mot": "Неаполь",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Naples"
+  },
+  {
+   "mot": "西西里岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Sicile"
+  },
+  {
+   "mot": "صقلية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Sicile"
+  },
+  {
+   "mot": "قصر كيغي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "palais Chigi"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Roma",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement italien",
+   "piege": "le club AS Roma, le peuple rom, le film Roma, un quartier de Mexico"
+  },
+  {
+   "mot": "Rome",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le gouvernement italien",
+   "piege": "le Vatican, la Rome antique, des villes des États-Unis"
+  },
+  {
+   "mot": "Palazzo Chigi",
+   "langues": [
+    "it",
+    "en",
+    "fr"
+   ],
+   "sens": "le président du Conseil",
+   "piege": ""
+  },
+  {
+   "mot": "Quirinale",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "sens": "la présidence de la République",
+   "piege": "un quartier et une colline de Rome"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Rome, Georgia",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes des États-Unis nommées Rome",
+   "ecarte_si": [
+    "Floyd County",
+    "Georgia",
+    "New York",
+    "Oneida",
+    "sheriff",
+    "Utica"
+   ],
+   "garde_si": [
+    "Italy",
+    "Italian",
+    "Meloni government",
+    "Chigi"
+   ]
+  },
+  {
+   "mot": "Rome Statute",
+   "langues": [
+    "en"
+   ],
+   "sens": "le traité de la Cour pénale internationale",
+   "ecarte_si": [
+    "ICC",
+    "war crimes",
+    "The Hague",
+    "warrant",
+    "member states"
+   ],
+   "garde_si": [
+    "Italy",
+    "Italian government",
+    "Meloni",
+    "Chigi"
+   ]
+  },
+  {
+   "mot": "Roma",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "le peuple rom",
+   "ecarte_si": [
+    "minority",
+    "community",
+    "gitanos",
+    "Romani",
+    "discrimination",
+    "Sinti"
+   ],
+   "garde_si": [
+    "Italia",
+    "Italian",
+    "Chigi",
+    "Italy"
+   ]
+  },
+  {
+   "mot": "AS Roma",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club de football",
+   "ecarte_si": [
+    "Serie A",
+    "gol",
+    "calciomercato",
+    "match",
+    "Europa League",
+    "fichaje"
+   ],
+   "garde_si": [
+    "governo",
+    "Chigi",
+    "Parlamento",
+    "Italy"
+   ]
+  },
+  {
+   "mot": "Italian Greyhound",
+   "langues": [
+    "en"
+   ],
+   "sens": "objets « italiens » hors d'Italie : chien, sauce, glace ou bœuf",
+   "ecarte_si": [
+    "dog",
+    "recipe",
+    "dressing",
+    "beef sandwich",
+    "Italian ice",
+    "restaurant",
+    "sausage"
+   ],
+   "garde_si": [
+    "Italy",
+    "Rome government",
+    "Meloni",
+    "Italian government"
+   ]
+  },
+  {
+   "mot": "Little Italy",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "quartiers italiens d'autres villes",
+   "ecarte_si": [
+    "New York",
+    "San Diego",
+    "Cleveland",
+    "Toronto",
+    "restaurant",
+    "festival"
+   ],
+   "garde_si": [
+    "Italy's government",
+    "Rome",
+    "Chigi",
+    "Italy"
+   ]
+  },
+  {
+   "mot": "Milano",
+   "langues": [
+    "en",
+    "es",
+    "it"
+   ],
+   "sens": "biscuit, nom de famille et commerces",
+   "ecarte_si": [
+    "cookie",
+    "Pepperidge",
+    "actress",
+    "Alyssa",
+    "restaurant",
+    "Texas"
+   ],
+   "garde_si": [
+    "Italia",
+    "sindaco",
+    "Lombardia",
+    "Italy"
+   ]
+  },
+  {
+   "mot": "Bologna",
+   "langues": [
+    "en"
+   ],
+   "sens": "la saucisse de Bologne et des recettes",
+   "ecarte_si": [
+    "sausage",
+    "sandwich",
+    "sauce",
+    "recipe",
+    "deli"
+   ],
+   "garde_si": [
+    "Italy",
+    "Emilia-Romagna",
+    "mayor",
+    "Italian government"
+   ]
+  },
+  {
+   "mot": "Milan",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "prénom courant d'Europe centrale, et le milan qui est un rapace",
+   "ecarte_si": [
+    "Kundera",
+    "Mr",
+    "rapace",
+    "oiseau",
+    "Milan Kucan",
+    "coach"
+   ],
+   "garde_si": [
+    "Italy",
+    "Italian",
+    "Lombardy",
+    "mayor of Milan"
+   ]
+  },
+  {
+   "mot": "Florence",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "prénom, ouragan et villes des États-Unis",
+   "ecarte_si": [
+    "hurricane",
+    "South Carolina",
+    "Alabama",
+    "Kentucky",
+    "actress",
+    "Pugh"
+   ],
+   "garde_si": [
+    "Italy",
+    "Tuscany",
+    "Uffizi",
+    "Firenze"
+   ]
+  },
+  {
+   "mot": "Venice",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier de Los Angeles et ville de Floride",
+   "ecarte_si": [
+    "Venice Beach",
+    "Los Angeles",
+    "California",
+    "Florida",
+    "boardwalk"
+   ],
+   "garde_si": [
+    "Italy",
+    "Veneto",
+    "lagoon",
+    "Venezia"
+   ]
+  },
+  {
+   "mot": "Venecia",
+   "langues": [
+    "es"
+   ],
+   "sens": "Venise, mais aussi des quartiers et villes d'Amérique latine",
+   "ecarte_si": [
+    "Antioquia",
+    "barrio",
+    "colonia",
+    "Bogotá",
+    "San Carlos"
+   ],
+   "garde_si": [
+    "Italia",
+    "Véneto",
+    "góndola",
+    "Gobierno italiano"
+   ]
+  },
+  {
+   "mot": "意大利面",
+   "langues": [
+    "zh"
+   ],
+   "sens": "les pâtes",
+   "ecarte_si": [
+    "食谱",
+    "餐厅",
+    "美食",
+    "番茄"
+   ],
+   "garde_si": [
+    "意大利政府",
+    "罗马",
+    "总理",
+    "梅洛尼"
+   ]
+  },
+  {
+   "mot": "İtalyan",
+   "langues": [
+    "tr"
+   ],
+   "sens": "la « cuisine » ou la coupe à l'italienne",
+   "ecarte_si": [
+    "mutfağı",
+    "restoran",
+    "mobilya",
+    "kesim"
+   ],
+   "garde_si": [
+    "Roma",
+    "hükümeti",
+    "Meloni",
+    "İtalya"
+   ]
+  },
+  {
+   "mot": "Sicilian Defence",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'ouverture aux échecs",
+   "ecarte_si": [
+    "chess",
+    "opening",
+    "grandmaster",
+    "tournament"
+   ],
+   "garde_si": [
+    "Sicily",
+    "Palermo",
+    "Italy",
+    "Italian government"
+   ]
+  }
+ ],
+ "voisins": [
+  "SM",
+  "VA",
+  "CH",
+  "FR"
+ ],
+ "a_part": [
+  "la Serie A et les clubs",
+  "la cuisine italienne",
+  "la mode et le design",
+  "la Mostra de Venise",
+  "le Giro",
+  "le tourisme dans les villes d'art"
+ ]
+}

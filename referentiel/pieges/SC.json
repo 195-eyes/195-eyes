@@ -1,0 +1,374 @@
+{
+ "code": "SC",
+ "surs": [
+  {
+   "mot": "Praslin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième île"
+  },
+  {
+   "mot": "Anse Royale",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Beau Vallon",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "plage et district de Mahé"
+  },
+  {
+   "mot": "Vallée de Mai",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "réserve naturelle"
+  },
+  {
+   "mot": "Port Glaud",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Anse Boileau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Anse aux Pins",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Bel Ombre Seychelles",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "district de Mahé"
+  },
+  {
+   "mot": "Seybrew",
+   "langues": [
+    "*"
+   ],
+   "quoi": "brasserie"
+  },
+  {
+   "mot": "Air Seychelles",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "roupie seychelloise",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Seychelles rupee",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Seychellois",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "habitants"
+  },
+  {
+   "mot": "seychellois",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Linyon Demokratik Seselwa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "United Seychelles",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Seychelles Nation",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal officiel"
+  },
+  {
+   "mot": "سيشل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сейшелы",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "塞舌尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Seychellen",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "State House Victoria Seychelles",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence",
+   "piege": "« State House » existe dans beaucoup de pays"
+  },
+  {
+   "mot": "Victoria",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le gouvernement seychellois, seulement si les Seychelles sont nommées à côté",
+   "piege": "nom très ambigu"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Victoria",
+   "langues": [
+    "*"
+   ],
+   "sens": "État australien, ville du Canada, lac d'Afrique, prénom, reine et de nombreux lieux",
+   "ecarte_si": [
+    "Melbourne",
+    "Australia",
+    "British Columbia",
+    "Premier",
+    "lake",
+    "reine",
+    "Queen"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Mahé",
+    "seychellois",
+    "Praslin"
+   ]
+  },
+  {
+   "mot": "Mahé",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "territoire indien de Mahé (Pondichéry), nom de famille et prénom",
+   "ecarte_si": [
+    "Puducherry",
+    "Pondichéry",
+    "Kerala",
+    "Kannur",
+    "Thalassery",
+    "skipper"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Victoria",
+    "Praslin",
+    "seychellois"
+   ]
+  },
+  {
+   "mot": "La Digue",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "île seychelloise, mais « la digue » est un ouvrage contre l'eau",
+   "ecarte_si": [
+    "rompue",
+    "crue",
+    "inondation",
+    "travaux",
+    "port",
+    "rupture"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Praslin",
+    "Mahé",
+    "seychellois"
+   ]
+  },
+  {
+   "mot": "Silhouette",
+   "langues": [
+    "*"
+   ],
+   "sens": "forme, mode et logiciel ; aussi une île des Seychelles",
+   "ecarte_si": [
+    "silhouette of",
+    "mode",
+    "lunettes",
+    "figure",
+    "Cameo"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Mahé",
+    "Praslin",
+    "seychellois"
+   ]
+  },
+  {
+   "mot": "LDS",
+   "langues": [
+    "en"
+   ],
+   "sens": "Église des saints des derniers jours et sigles divers",
+   "ecarte_si": [
+    "Church",
+    "Mormon",
+    "Utah",
+    "temple",
+    "missionaries"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Victoria",
+    "Mahé",
+    "Praslin"
+   ]
+  },
+  {
+   "mot": "Aldabra",
+   "langues": [
+    "*"
+   ],
+   "sens": "atoll seychellois ; la tortue géante d'Aldabra vit dans des zoos du monde entier",
+   "ecarte_si": [
+    "zoo",
+    "tortoise",
+    "tortue",
+    "Riesenschildkröte",
+    "born at"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "atoll",
+    "conservation",
+    "Mahé"
+   ]
+  },
+  {
+   "mot": "Seychelle",
+   "langues": [
+    "en"
+   ],
+   "sens": "marque américaine de filtres à eau, et prénom féminin",
+   "ecarte_si": [
+    "water filter",
+    "bottle",
+    "pH2O",
+    "actress"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Victoria",
+    "Mahé",
+    "Praslin"
+   ]
+  },
+  {
+   "mot": "Takamaka",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "arbre, rhum et lieu de La Réunion portant ce nom",
+   "ecarte_si": [
+    "Réunion",
+    "Saint-Benoît",
+    "rhum",
+    "centrale",
+    "arbre"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Mahé",
+    "Praslin",
+    "seychellois"
+   ]
+  },
+  {
+   "mot": "Curieuse",
+   "langues": [
+    "fr"
+   ],
+   "sens": "adjectif « curieuse » ; aussi une île des Seychelles",
+   "ecarte_si": [
+    "histoire",
+    "affaire",
+    "situation",
+    "très curieuse"
+   ],
+   "garde_si": [
+    "Seychelles",
+    "Praslin",
+    "tortues",
+    "Mahé"
+   ]
+  }
+ ],
+ "voisins": [
+  "MU",
+  "MG",
+  "KM"
+ ],
+ "a_part": [
+  "voyages de noces et hôtels de luxe",
+  "visites de célébrités",
+  "tortues géantes et coco de mer",
+  "sociétés offshore quand elles ne sont qu'une adresse"
+ ]
+}

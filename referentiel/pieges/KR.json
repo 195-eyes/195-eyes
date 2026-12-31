@@ -1,0 +1,397 @@
+{
+ "code": "KR",
+ "surs": [
+  {
+   "mot": "Séoul",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Seúl",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "서울",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "首尔",
+   "langues": [
+    "zh-Hans"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "首爾",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ソウル市",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "سيول",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Сеул",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Busan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "부산",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "Incheon",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et aéroport"
+  },
+  {
+   "mot": "Gyeonggi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Yeouido",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier du Parlement"
+  },
+  {
+   "mot": "더불어민주당",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "국민의힘",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "KOSPI",
+   "langues": [
+    "*"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "코스피",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "Samsung Electronics",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande entreprise"
+  },
+  {
+   "mot": "대한민국",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "大韓民国",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "韓国政府",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Südkorea",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Южная Корея",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Seoul",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement sud-coréen",
+   "piege": "Aussi la municipalité de Séoul et les concerts"
+  },
+  {
+   "mot": "용산",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la présidence lorsqu'elle siégeait à Yongsan",
+   "piege": "Quartier, gare et marché d'électronique"
+  },
+  {
+   "mot": "청와대",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la Maison bleue, présidence",
+   "piege": "Aussi un lieu de visite"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "韩",
+   "langues": [
+    "zh"
+   ],
+   "sens": "abréviation du Sud, mais aussi nom de famille très répandu",
+   "ecarte_si": [
+    "韩某",
+    "韩先生",
+    "韩女士",
+    "韩姓",
+    "韩式家常"
+   ],
+   "garde_si": [
+    "韩方",
+    "韩美",
+    "中韩",
+    "首尔",
+    "韩元",
+    "韩国"
+   ]
+  },
+  {
+   "mot": "韓",
+   "langues": [
+    "ja",
+    "zh-Hant"
+   ],
+   "sens": "abréviation du Sud, nom de famille, ancien État de Chine",
+   "ecarte_si": [
+    "韓流",
+    "韓姓",
+    "韓式",
+    "韓家"
+   ],
+   "garde_si": [
+    "日韓",
+    "米韓",
+    "韓米",
+    "ソウル",
+    "韓国"
+   ]
+  },
+  {
+   "mot": "Seoul",
+   "langues": [
+    "en"
+   ],
+   "sens": "confondu avec « soul » dans les jeux de mots et les marques",
+   "ecarte_si": [
+    "soul",
+    "Seoul food",
+    "restaurant",
+    "K-town",
+    "menu",
+    "bakery"
+   ],
+   "garde_si": [
+    "South Korea",
+    "government",
+    "court",
+    "president"
+   ]
+  },
+  {
+   "mot": "ソウル",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la musique soul et « soul food »",
+   "ecarte_si": [
+    "ソウルフード",
+    "ソウルミュージック",
+    "ソウルフル",
+    "ライブ",
+    "歌手",
+    "レコード"
+   ],
+   "garde_si": [
+    "韓国",
+    "大統領",
+    "聯合ニュース",
+    "韓国政府"
+   ]
+  },
+  {
+   "mot": "Corea",
+   "langues": [
+    "es",
+    "it",
+    "gl",
+    "fr"
+   ],
+   "sens": "nom de famille et la chorée, maladie",
+   "ecarte_si": [
+    "jazz",
+    "Huntington",
+    "pianista",
+    "doctor Corea",
+    "baile de San Vito"
+   ],
+   "garde_si": [
+    "Seúl",
+    "Seul",
+    "Corea del Sur",
+    "Samsung"
+   ]
+  },
+  {
+   "mot": "won",
+   "langues": [
+    "en"
+   ],
+   "sens": "passé de « win »",
+   "ecarte_si": [
+    "won the",
+    "has won",
+    "election",
+    "match",
+    "award",
+    "title",
+    "lottery",
+    "prize"
+   ],
+   "garde_si": [
+    "Korean won",
+    "Seoul",
+    "KOSPI",
+    "currency"
+   ]
+  },
+  {
+   "mot": "Koreatown",
+   "langues": [
+    "*"
+   ],
+   "sens": "quartiers coréens d'autres villes",
+   "ecarte_si": [
+    "Los Angeles",
+    "New York",
+    "Manhattan",
+    "restaurant",
+    "shooting",
+    "LA"
+   ],
+   "garde_si": [
+    "Seoul",
+    "government",
+    "embassy",
+    "visa"
+   ]
+  },
+  {
+   "mot": "Jeju",
+   "langues": [
+    "en"
+   ],
+   "sens": "compagnie aérienne et produits nommés d'après l'île",
+   "ecarte_si": [
+    "skincare",
+    "cosmetics",
+    "green tea",
+    "K-beauty",
+    "serum"
+   ],
+   "garde_si": [
+    "South Korea",
+    "Seoul",
+    "Air crash",
+    "Muan"
+   ]
+  },
+  {
+   "mot": "Korean",
+   "langues": [
+    "*"
+   ],
+   "sens": "plats, soins et fritures préparés ailleurs",
+   "ecarte_si": [
+    "Korean BBQ",
+    "Korean fried chicken",
+    "skincare",
+    "kimchi recipe",
+    "corn dog",
+    "glass skin"
+   ],
+   "garde_si": [
+    "Seoul",
+    "government",
+    "military",
+    "Samsung"
+   ]
+  }
+ ],
+ "voisins": [
+  "KP",
+  "JP",
+  "CN"
+ ],
+ "a_part": [
+  "la K-pop et les séries",
+  "les jeux vidéo et le football",
+  "la cuisine et les cosmétiques coréens"
+ ]
+}

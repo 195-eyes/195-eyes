@@ -1,0 +1,372 @@
+{
+ "code": "TC",
+ "surs": [
+  {
+   "mot": "Turks and Caicos",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Turks & Caicos",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Turques-et-Caïques",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Turcas y Caicos",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Turcas e Caicos",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Turks- und Caicosinseln",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "特克斯和凯科斯群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "タークス・カイコス諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Теркс и Кайкос",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "توركس وكايكوس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Providenciales",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île la plus peuplée"
+  },
+  {
+   "mot": "Grand Turk Island",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île de la capitale"
+  },
+  {
+   "mot": "Cockburn Town, Grand Turk",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "North Caicos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "South Caicos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Middle Caicos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Salt Cay",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île (d'autres cayes portent ce nom)"
+  },
+  {
+   "mot": "TCIG",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement du territoire"
+  },
+  {
+   "mot": "Royal Turks and Caicos Islands Police Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "TCI Premier",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chef du gouvernement"
+  },
+  {
+   "mot": "InterCaribbean Airways",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne locale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Cockburn Town",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement du territoire",
+   "piege": "aussi le chef-lieu de l'île de San Salvador aux Bahamas"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Turks",
+   "langues": [
+    "en",
+    "nl",
+    "de"
+   ],
+   "sens": "les Turcs, peuple de Turquie",
+   "ecarte_si": [
+    "Turkey",
+    "Türkiye",
+    "Ankara",
+    "Istanbul",
+    "Sultan"
+   ],
+   "garde_si": [
+    "Caicos",
+    "TCI",
+    "Turks and Caicos",
+    "Providenciales"
+   ]
+  },
+  {
+   "mot": "Turc",
+   "langues": [
+    "fr"
+   ],
+   "sens": "les Turcs, ou l'expression « tête de Turc »",
+   "ecarte_si": [
+    "Turquie",
+    "Ankara",
+    "Istanbul",
+    "tête de Turc"
+   ],
+   "garde_si": [
+    "Caïques",
+    "Turks and Caicos",
+    "Providenciales",
+    "Grand Turk"
+   ]
+  },
+  {
+   "mot": "caïque",
+   "langues": [
+    "fr"
+   ],
+   "sens": "bateau traditionnel ou perroquet",
+   "ecarte_si": [
+    "bateau",
+    "perroquet",
+    "Bosphore",
+    "voile"
+   ],
+   "garde_si": [
+    "Turques-et-Caïques",
+    "Turks and Caicos",
+    "Providenciales",
+    "Grand Turk"
+   ]
+  },
+  {
+   "mot": "Turks Head",
+   "langues": [
+    "en"
+   ],
+   "sens": "pub, nœud marin ou cactus",
+   "ecarte_si": [
+    "pub",
+    "inn",
+    "knot",
+    "cactus",
+    "brewery"
+   ],
+   "garde_si": [
+    "Grand Turk",
+    "Turks and Caicos",
+    "Providenciales",
+    "TCIG"
+   ]
+  },
+  {
+   "mot": "Grand Turk",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le « Grand Turc », sultan ottoman, ou un navire réplique",
+   "ecarte_si": [
+    "Ottoman",
+    "sultan",
+    "tall ship",
+    "replica"
+   ],
+   "garde_si": [
+    "Caicos",
+    "cruise port",
+    "Turks and Caicos",
+    "Providenciales"
+   ]
+  },
+  {
+   "mot": "TCI",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "sigle d'entreprises, de fonds et d'autres organismes",
+   "ecarte_si": [
+    "fund",
+    "hedge fund",
+    "Transport Corporation of India",
+    "Tele-Communications"
+   ],
+   "garde_si": [
+    "Caicos",
+    "Providenciales",
+    "Turks and Caicos",
+    "Grand Turk"
+   ]
+  },
+  {
+   "mot": "Providence",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "ville de Rhode Island, ou la providence",
+   "ecarte_si": [
+    "Rhode Island",
+    "R.I.",
+    "Brown University",
+    "divine"
+   ],
+   "garde_si": [
+    "Providenciales",
+    "Turks and Caicos",
+    "Grand Turk",
+    "TCIG"
+   ]
+  },
+  {
+   "mot": "Cockburn Town",
+   "langues": [
+    "en"
+   ],
+   "sens": "chef-lieu de San Salvador aux Bahamas",
+   "ecarte_si": [
+    "San Salvador",
+    "Bahamas",
+    "Columbus Day",
+    "Family Islands"
+   ],
+   "garde_si": [
+    "Grand Turk",
+    "Turks and Caicos",
+    "Providenciales",
+    "TCIG"
+   ]
+  },
+  {
+   "mot": "Cockburn",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et ville d'Australie-Occidentale",
+   "ecarte_si": [
+    "Perth",
+    "Western Australia",
+    "Fremantle",
+    "councillor"
+   ],
+   "garde_si": [
+    "Grand Turk",
+    "Turks and Caicos",
+    "Providenciales",
+    "TCIG"
+   ]
+  },
+  {
+   "mot": "Turks",
+   "langues": [
+    "en"
+   ],
+   "sens": "gâteau, surnom sportif ou bande de jeunes (« Young Turks »)",
+   "ecarte_si": [
+    "Young Turks",
+    "Turkish delight",
+    "cricket club",
+    "Sultan"
+   ],
+   "garde_si": [
+    "Caicos",
+    "Turks and Caicos",
+    "Providenciales",
+    "Grand Turk"
+   ]
+  }
+ ],
+ "voisins": [
+  "BS",
+  "TR",
+  "KY"
+ ],
+ "a_part": [
+  "les vacances de célébrités et les plages",
+  "les excursions de baleines",
+  "les croisières",
+  "les accidents de touristes"
+ ]
+}

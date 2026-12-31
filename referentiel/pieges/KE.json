@@ -1,0 +1,453 @@
+{
+ "code": "KE",
+ "surs": [
+  {
+   "mot": "Mombasa",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "it",
+    "pt",
+    "id"
+   ],
+   "quoi": "port et deuxième ville"
+  },
+  {
+   "mot": "Mombaça",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "port de Mombasa"
+  },
+  {
+   "mot": "مومباسا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "port de Mombasa"
+  },
+  {
+   "mot": "蒙巴萨",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "port de Mombasa"
+  },
+  {
+   "mot": "Kisumu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nakuru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Eldoret",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nyeri",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Machakos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Kakamega",
+   "langues": [
+    "*"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Garissa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Kibera",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier populaire de Nairobi"
+  },
+  {
+   "mot": "Dadaab",
+   "langues": [
+    "*"
+   ],
+   "quoi": "camp de réfugiés"
+  },
+  {
+   "mot": "Safaricom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "opérateur téléphonique national"
+  },
+  {
+   "mot": "Harambee Stars",
+   "langues": [
+    "*"
+   ],
+   "quoi": "équipe nationale de football"
+  },
+  {
+   "mot": "Kenya Kwanza",
+   "langues": [
+    "en",
+    "sw"
+   ],
+   "quoi": "coalition politique"
+  },
+  {
+   "mot": "Azimio la Umoja",
+   "langues": [
+    "*"
+   ],
+   "quoi": "coalition politique"
+  },
+  {
+   "mot": "Найроби",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "نيروبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "内罗毕",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "肯尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Кения",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nairobi",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "le gouvernement kényan",
+   "piege": "c'est aussi le siège de l'ONU Environnement et le lieu de nombreux sommets"
+  },
+  {
+   "mot": "نيروبي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement kényan",
+   "piege": "lieu de négociations sur le Soudan ou la Somalie"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Kenya",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "prénom féminin",
+   "ecarte_si": [
+    "actress",
+    "singer",
+    "née",
+    "wife",
+    "reality show",
+    "her album",
+    "mannequin",
+    "chanteuse"
+   ],
+   "garde_si": [
+    "Nairobi",
+    "Mombasa",
+    "shilling",
+    "Kisumu"
+   ]
+  },
+  {
+   "mot": "Kenia",
+   "langues": [
+    "de"
+   ],
+   "sens": "« coalition Kenya » en politique allemande (noir, rouge, vert)",
+   "ecarte_si": [
+    "Koalition",
+    "CDU",
+    "SPD",
+    "Grüne",
+    "Landtag",
+    "Sachsen",
+    "Brandenburg",
+    "Ministerpräsident"
+   ],
+   "garde_si": [
+    "Nairobi",
+    "Mombasa",
+    "Kenya",
+    "Kisumu"
+   ]
+  },
+  {
+   "mot": "Kenia",
+   "langues": [
+    "es",
+    "nl"
+   ],
+   "sens": "prénom féminin",
+   "ecarte_si": [
+    "actriz",
+    "cantante",
+    "modelo",
+    "influencer",
+    "novela"
+   ],
+   "garde_si": [
+    "Nairobi",
+    "Gobierno",
+    "Mombasa",
+    "Kenya"
+   ]
+  },
+  {
+   "mot": "Nairobi",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "it"
+   ],
+   "sens": "personnage d'une série espagnole de braquage, au nom de ville",
+   "ecarte_si": [
+    "La casa de papel",
+    "Money Heist",
+    "Netflix",
+    "série",
+    "temporada",
+    "saison"
+   ],
+   "garde_si": [
+    "Kenya",
+    "Kenia",
+    "Mombasa",
+    "Kisumu"
+   ]
+  },
+  {
+   "mot": "mouche de Nairobi",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "insecte (Nairobi fly) signalé dans d'autres pays",
+   "ecarte_si": [
+    "fly",
+    "dermatite",
+    "outbreak",
+    "India",
+    "Sikkim",
+    "insect"
+   ],
+   "garde_si": [
+    "Kenya",
+    "Kenyan",
+    "Nairobi",
+    "Mombasa"
+   ]
+  },
+  {
+   "mot": "Masai",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "peuple partagé avec la Tanzanie, girafe masaï, marques de chaussures et de vêtements",
+   "ecarte_si": [
+    "giraffe",
+    "girafe",
+    "zoo",
+    "shoes",
+    "Barefoot",
+    "Tanzania",
+    "Ngorongoro"
+   ],
+   "garde_si": [
+    "Kenya",
+    "Narok",
+    "Mara",
+    "Nairobi"
+   ]
+  },
+  {
+   "mot": "KDF",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "organisation de loisirs nazie (Kraft durch Freude) ; KDF est aussi l'armée kényane",
+   "ecarte_si": [
+    "Wagen",
+    "Prora",
+    "Nazi",
+    "Kraft durch Freude",
+    "cryptography",
+    "key derivation"
+   ],
+   "garde_si": [
+    "Kenya",
+    "soldiers",
+    "Somalia",
+    "Lamu"
+   ]
+  },
+  {
+   "mot": "ODM",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "sigle de la fabrication pour des marques (original design manufacturer)",
+   "ecarte_si": [
+    "OEM",
+    "manufacturing",
+    "supplier",
+    "smartphone",
+    "factory"
+   ],
+   "garde_si": [
+    "Kenya",
+    "party",
+    "Nairobi",
+    "Orange Democratic"
+   ]
+  },
+  {
+   "mot": "UDA",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "groupe paramilitaire d'Irlande du Nord et autres sigles",
+   "ecarte_si": [
+    "Ulster",
+    "Belfast",
+    "loyalist",
+    "paramilitary",
+    "UDA-Schema"
+   ],
+   "garde_si": [
+    "Kenya",
+    "Nairobi",
+    "party",
+    "Mombasa"
+   ]
+  },
+  {
+   "mot": "Kenya AA",
+   "langues": [
+    "*"
+   ],
+   "sens": "grade de café, dans des articles de consommation",
+   "ecarte_si": [
+    "coffee",
+    "café",
+    "roast",
+    "torréfaction",
+    "brew",
+    "arabica"
+   ],
+   "garde_si": [
+    "harvest",
+    "farmers",
+    "Nairobi Coffee Exchange",
+    "Kenya"
+   ]
+  },
+  {
+   "mot": "Lamu",
+   "langues": [
+    "en",
+    "fi",
+    "id"
+   ],
+   "sens": "archipel kényan, mais aussi « amuse-gueule » ou mot courant ailleurs",
+   "ecarte_si": [
+    "olutta",
+    "kahvi",
+    "tamu",
+    "rumah"
+   ],
+   "garde_si": [
+    "Kenya",
+    "Somalia",
+    "LAPSSET",
+    "Nairobi"
+   ]
+  }
+ ],
+ "voisins": [
+  "ET",
+  "SO",
+  "SS",
+  "UG",
+  "TZ"
+ ],
+ "a_part": [
+  "marathons et athlétisme kényans",
+  "safaris et réserves animalières",
+  "café et thé d'origine kényane",
+  "rugby à sept",
+  "faits divers impliquant des touristes étrangers"
+ ]
+}

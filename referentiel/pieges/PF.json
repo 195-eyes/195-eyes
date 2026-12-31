@@ -1,0 +1,395 @@
+{
+ "code": "PF",
+ "surs": [
+  {
+   "mot": "Polynésie française",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "French Polynesia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "法属波利尼西亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "仏領ポリネシア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Французская Полинезия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "بولينيزيا الفرنسية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Papeete",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "帕皮提",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Папеэте",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Moorea",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Raiatea",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Huahine",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Rangiroa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Tuamotu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Nuku Hiva",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île des Marquises"
+  },
+  {
+   "mot": "Hiva Oa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île des Marquises"
+  },
+  {
+   "mot": "Punaauia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Moruroa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll des essais nucléaires"
+  },
+  {
+   "mot": "Mururoa",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "atoll des essais nucléaires"
+  },
+  {
+   "mot": "Fangataufa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll des essais nucléaires"
+  },
+  {
+   "mot": "Tavini Huiraatira",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti indépendantiste"
+  },
+  {
+   "mot": "Tapura Huiraatira",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Air Tahiti Nui",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne du territoire"
+  },
+  {
+   "mot": "Teahupo'o",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site de surf"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Papeete",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement de Polynésie ou l'État sur place",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Tahiti",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom employé pour des produits, commerces et voyages sans rapport avec la vie du territoire",
+   "ecarte_si": [
+    "citron",
+    "lime",
+    "vanille",
+    "monoï",
+    "douche",
+    "parfum",
+    "Tahiti 80",
+    "solarium"
+   ],
+   "garde_si": [
+    "Papeete",
+    "Polynésie",
+    "Moorea",
+    "assemblée"
+   ]
+  },
+  {
+   "mot": "taiti",
+   "langues": [
+    "pt"
+   ],
+   "sens": "« limão taiti », le citron vert au Brésil",
+   "ecarte_si": [
+    "limão",
+    "preço",
+    "safra",
+    "Ceagesp",
+    "exportação",
+    "receita"
+   ],
+   "garde_si": [
+    "Papeete",
+    "Polinésia",
+    "Pacífico",
+    "Moorea"
+   ]
+  },
+  {
+   "mot": "Bora Bora",
+   "langues": [
+    "*"
+   ],
+   "sens": "destination de rêve, et nom de bars, clubs de plage et commerces",
+   "ecarte_si": [
+    "Ibiza",
+    "beach club",
+    "bar",
+    "discoteca",
+    "resort",
+    "honeymoon",
+    "lune de miel"
+   ],
+   "garde_si": [
+    "Polynésie",
+    "Papeete",
+    "French Polynesia",
+    "commune"
+   ]
+  },
+  {
+   "mot": "Polynesia",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Polynésie au sens large (Samoa, Tonga, Hawaï)",
+   "ecarte_si": [
+    "Samoa",
+    "Tonga",
+    "Hawaii",
+    "triangle",
+    "Cultural Center",
+    "Polynesian"
+   ],
+   "garde_si": [
+    "French Polynesia",
+    "Tahiti",
+    "Papeete",
+    "Moorea"
+   ]
+  },
+  {
+   "mot": "marquise",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "titre de noblesse, auvent, gâteau ou bijou",
+   "ecarte_si": [
+    "marquis",
+    "chocolat",
+    "diamant",
+    "château",
+    "auvent",
+    "bague"
+   ],
+   "garde_si": [
+    "Nuku Hiva",
+    "Hiva Oa",
+    "archipel",
+    "Polynésie"
+   ]
+  },
+  {
+   "mot": "Gambier",
+   "langues": [
+    "*"
+   ],
+   "sens": "mont et ville d'Australie, amiral et plante à tanin",
+   "ecarte_si": [
+    "Mount Gambier",
+    "South Australia",
+    "gambir",
+    "Bahamas",
+    "Gambia",
+    "Ohio"
+   ],
+   "garde_si": [
+    "Polynésie",
+    "Mangareva",
+    "Papeete",
+    "archipel"
+   ]
+  },
+  {
+   "mot": "Australes",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "« terres australes », les Kerguelen, ou « austral »",
+   "ecarte_si": [
+    "Terres australes",
+    "Kerguelen",
+    "TAAF",
+    "Crozet",
+    "antarctiques",
+    "auroras"
+   ],
+   "garde_si": [
+    "Polynésie",
+    "Tubuai",
+    "Rurutu",
+    "Papeete"
+   ]
+  },
+  {
+   "mot": "Société",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'archipel de la Société, noyé dans le mot courant",
+   "ecarte_si": [
+    "société civile",
+    "entreprise",
+    "anonyme",
+    "Générale",
+    "de consommation",
+    "débat"
+   ],
+   "garde_si": [
+    "Tahiti",
+    "Moorea",
+    "Papeete",
+    "îles de la Société"
+   ]
+  },
+  {
+   "mot": "PF",
+   "langues": [
+    "fr",
+    "en",
+    "pt"
+   ],
+   "sens": "police fédérale brésilienne, parti et autres sigles",
+   "ecarte_si": [
+    "Polícia Federal",
+    "Brasil",
+    "Perú Libre",
+    "STF",
+    "PSG",
+    "Patriot Front"
+   ],
+   "garde_si": [
+    "Papeete",
+    "Polynésie",
+    "Tahiti",
+    "Moorea"
+   ]
+  }
+ ],
+ "voisins": [
+  "CK",
+  "NC",
+  "FR"
+ ],
+ "a_part": [
+  "les vacances, les croisières et les lunes de miel",
+  "le surf à Teahupo'o (dont l'épreuve olympique)",
+  "le peintre et le chanteur morts aux Marquises, sujets d'art",
+  "la perle, le va'a, la danse et les concours de beauté"
+ ]
+}

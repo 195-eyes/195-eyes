@@ -1,0 +1,488 @@
+{
+ "code": "AR",
+ "surs": [
+  {
+   "mot": "Bariloche",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "ville de Patagonie"
+  },
+  {
+   "mot": "Mar del Plata",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Neuquén",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "province pétrolière"
+  },
+  {
+   "mot": "Tucumán",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Chubut",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Jujuy",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Ushuaia",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Vaca Muerta",
+   "langues": [
+    "*"
+   ],
+   "quoi": "gisement de pétrole et de gaz"
+  },
+  {
+   "mot": "YPF",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Casa Rosada",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "siège de la présidence"
+  },
+  {
+   "mot": "La Libertad Avanza",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "peronismo",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "mouvement politique"
+  },
+  {
+   "mot": "Indec",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "institut de statistique"
+  },
+  {
+   "mot": "Conicet",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "organisme de recherche"
+  },
+  {
+   "mot": "peso argentino",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "布宜诺斯艾利斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بوينس آيرس",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Буэнос-Айрес",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ブエノスアイレス",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "부에노스아이레스",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Buenos Aires",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement argentin",
+   "piege": "désigne aussi la province de Buenos Aires ; « Buenos Aires » nomme des quartiers et des cafés ailleurs"
+  },
+  {
+   "mot": "Casa Rosada",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "la présidence argentine",
+   "piege": ""
+  },
+  {
+   "mot": "Balcarce 50",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence argentine, par son adresse",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "argentine",
+   "langues": [
+    "en"
+   ],
+   "sens": "qui est en argent, argentin au sens ancien, ou un poisson",
+   "ecarte_si": [
+    "fish",
+    "silver",
+    "herring smelt",
+    "chemistry",
+    "tone"
+   ],
+   "garde_si": [
+    "Buenos Aires",
+    "Argentinian",
+    "peso",
+    "Milei government"
+   ]
+  },
+  {
+   "mot": "Argentina",
+   "langues": [
+    "it",
+    "pt",
+    "es"
+   ],
+   "sens": "place de Rome, et prénom féminin",
+   "ecarte_si": [
+    "Largo di Torre Argentina",
+    "Roma",
+    "gatti",
+    "teatro Argentina",
+    "dona Argentina"
+   ],
+   "garde_si": [
+    "Buenos Aires",
+    "Casa Rosada",
+    "peso",
+    "argentino"
+   ]
+  },
+  {
+   "mot": "Argentin",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "sens": "nom de commune ou d'entreprise ; « argentin » qualifie un son clair",
+   "ecarte_si": [
+    "rire argentin",
+    "son argentin",
+    "timbre",
+    "Argenteuil",
+    "argenterie"
+   ],
+   "garde_si": [
+    "Buenos Aires",
+    "pesos",
+    "péroniste",
+    "Casa Rosada"
+   ]
+  },
+  {
+   "mot": "Córdoba",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "Cordoue en Espagne, département de Colombie, monnaie du Nicaragua",
+   "ecarte_si": [
+    "Mezquita",
+    "Andalucía",
+    "Montería",
+    "Nicaragua",
+    "córdobas",
+    "Veracruz"
+   ],
+   "garde_si": [
+    "Argentina",
+    "Talleres",
+    "Villa Carlos Paz",
+    "gobernador cordobés"
+   ]
+  },
+  {
+   "mot": "Santa Fe",
+   "langues": [
+    "es",
+    "en",
+    "de"
+   ],
+   "sens": "ville du Nouveau-Mexique, quartier de Bogotá, voiture Hyundai",
+   "ecarte_si": [
+    "New Mexico",
+    "Hyundai",
+    "Bogotá",
+    "Independiente Santa Fe",
+    "Albuquerque",
+    "SUV"
+   ],
+   "garde_si": [
+    "Argentina",
+    "Rosario",
+    "Paraná",
+    "gobernador santafesino"
+   ]
+  },
+  {
+   "mot": "Rosario",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "en"
+   ],
+   "sens": "chapelet, prénom, ville des Philippines ou d'Uruguay",
+   "ecarte_si": [
+    "rezo",
+    "Virgen",
+    "Cavite",
+    "Batangas",
+    "Mexico",
+    "Puerto del Rosario"
+   ],
+   "garde_si": [
+    "Santa Fe",
+    "Newell's",
+    "narcos rosarinos",
+    "Argentina"
+   ]
+  },
+  {
+   "mot": "Mendoza",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "nom de famille très courant, département du Pérou",
+   "ecarte_si": [
+    "abogado",
+    "concejal",
+    "Amazonas Perú",
+    "Rodríguez de Mendoza",
+    "detective"
+   ],
+   "garde_si": [
+    "provincia",
+    "vino",
+    "Malbec",
+    "Argentina",
+    "gobernador mendocino"
+   ]
+  },
+  {
+   "mot": "Patagonia",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "pt",
+    "it"
+   ],
+   "sens": "marque de vêtements, et région partagée avec le Chili",
+   "ecarte_si": [
+    "jacket",
+    "brand",
+    "vest",
+    "outdoor clothing",
+    "Chile",
+    "Aysén",
+    "Magallanes"
+   ],
+   "garde_si": [
+    "Argentina",
+    "Neuquén",
+    "Chubut",
+    "Río Negro"
+   ]
+  },
+  {
+   "mot": "CGT",
+   "langues": [
+    "es",
+    "fr"
+   ],
+   "sens": "syndicat français ou espagnol",
+   "ecarte_si": [
+    "SNCF",
+    "grève",
+    "Retailleau",
+    "Binet",
+    "España",
+    "raffinerie"
+   ],
+   "garde_si": [
+    "paro general",
+    "Argentina",
+    "Casa Rosada",
+    "Triunvirato"
+   ]
+  },
+  {
+   "mot": "La Plata",
+   "langues": [
+    "es"
+   ],
+   "sens": "Río de la Plata partagé avec l'Uruguay ; « plata » veut dire argent",
+   "ecarte_si": [
+    "Río de la Plata",
+    "Uruguay",
+    "plata",
+    "medalla",
+    "Potosí"
+   ],
+   "garde_si": [
+    "Gobernación bonaerense",
+    "Estudiantes",
+    "Gimnasia",
+    "Argentina"
+   ]
+  },
+  {
+   "mot": "Argentinisch",
+   "langues": [
+    "de"
+   ],
+   "sens": "poisson ou fourmi « d'Argentine »",
+   "ecarte_si": [
+    "Ameise",
+    "Ohrwurm",
+    "Rotgarnele",
+    "Rezept",
+    "Invasion"
+   ],
+   "garde_si": [
+    "Buenos Aires",
+    "Peso",
+    "Regierung",
+    "Milei"
+   ]
+  },
+  {
+   "mot": "阿根廷红虾",
+   "langues": [
+    "zh"
+   ],
+   "sens": "crevette rouge d'Argentine, produit de consommation",
+   "ecarte_si": [
+    "超市",
+    "价格",
+    "料理",
+    "进口商品"
+   ],
+   "garde_si": [
+    "布宜诺斯艾利斯",
+    "阿根廷政府",
+    "渔业",
+    "出口禁令"
+   ]
+  }
+ ],
+ "voisins": [
+  "CL",
+  "UY",
+  "PY",
+  "BO",
+  "BR"
+ ],
+ "a_part": [
+  "le tango",
+  "le football et les supporters",
+  "l'asado et le malbec",
+  "la Patagonie et les glaciers pour le voyage",
+  "le polo"
+ ]
+}

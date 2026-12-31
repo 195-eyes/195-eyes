@@ -1,0 +1,432 @@
+{
+ "code": "MU",
+ "surs": [
+  {
+   "mot": "île Maurice",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Curepipe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Quatre Bornes",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Beau Bassin-Rose Hill",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Vacoas-Phoenix",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mahébourg",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Flacq",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Grand Baie",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "Flic en Flac",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "Ébène Cybercity",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "quartier d'affaires"
+  },
+  {
+   "mot": "Agaléga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "îles rattachées"
+  },
+  {
+   "mot": "roupie mauricienne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Mauritian rupee",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Air Mauritius",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "Mouvement militant mauricien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "موريشيوس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Маврикий",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays et prénom Maurice (vérifier le contexte)"
+  },
+  {
+   "mot": "毛里求斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "模里西斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays à Taïwan"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Port-Louis",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement mauricien",
+   "piege": "plusieurs villes portent ce nom, dont une en Bretagne"
+  },
+  {
+   "mot": "Port Louis",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement mauricien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Maurice",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "prénom et nom de famille très courants",
+   "ecarte_si": [
+    "M.",
+    "saint",
+    "joueur",
+    "acteur",
+    "mort de",
+    "maire"
+   ],
+   "garde_si": [
+    "île Maurice",
+    "Port-Louis",
+    "mauricien",
+    "océan Indien"
+   ]
+  },
+  {
+   "mot": "Saint-Maurice",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "communes de France et de Suisse, rivière et région du Québec, saint",
+   "ecarte_si": [
+    "Val-de-Marne",
+    "Valais",
+    "Québec",
+    "rivière",
+    "abbaye",
+    "mairie"
+   ],
+   "garde_si": [
+    "île Maurice",
+    "Port-Louis",
+    "Mauritius",
+    "Port Louis"
+   ]
+  },
+  {
+   "mot": "Mauricio",
+   "langues": [
+    "es"
+   ],
+   "sens": "prénom masculin très courant",
+   "ecarte_si": [
+    "presidente Mauricio",
+    "técnico",
+    "actor",
+    "alcalde",
+    "entrenador"
+   ],
+   "garde_si": [
+    "Isla Mauricio",
+    "Port Louis",
+    "Chagos",
+    "Mauritius"
+   ]
+  },
+  {
+   "mot": "Maurício",
+   "langues": [
+    "pt"
+   ],
+   "sens": "prénom masculin très courant",
+   "ecarte_si": [
+    "prefeito",
+    "cantor",
+    "jogador",
+    "técnico",
+    "ator",
+    "deputado"
+   ],
+   "garde_si": [
+    "ilhas Maurício",
+    "Port Louis",
+    "Chagos",
+    "Mauritius"
+   ]
+  },
+  {
+   "mot": "Mauricien",
+   "langues": [
+    "fr"
+   ],
+   "sens": "habitant de la Mauricie, région du Québec",
+   "ecarte_si": [
+    "Mauricie",
+    "Trois-Rivières",
+    "Shawinigan",
+    "Québec",
+    "Cataractes"
+   ],
+   "garde_si": [
+    "île Maurice",
+    "Port-Louis",
+    "roupie",
+    "Mauritius"
+   ]
+  },
+  {
+   "mot": "Port-Louis",
+   "langues": [
+    "fr"
+   ],
+   "sens": "ville du Morbihan en Bretagne et commune de Guadeloupe",
+   "ecarte_si": [
+    "Morbihan",
+    "Lorient",
+    "Guadeloupe",
+    "citadelle",
+    "Bretagne",
+    "Grande-Terre"
+   ],
+   "garde_si": [
+    "Maurice",
+    "mauricien",
+    "Curepipe",
+    "Mauritius"
+   ]
+  },
+  {
+   "mot": "Mauritanie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "it"
+   ],
+   "sens": "pays d'Afrique de l'Ouest et Maurétanie antique, confusion fréquente",
+   "ecarte_si": [
+    "Nouakchott",
+    "Mauritania",
+    "Sahel",
+    "Maurétanie",
+    "Tingitane"
+   ],
+   "garde_si": [
+    "Port Louis",
+    "Mauritius",
+    "mauricien",
+    "Curepipe"
+   ]
+  },
+  {
+   "mot": "Blue Mauritius",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "timbre rare, affaire de collectionneurs",
+   "ecarte_si": [
+    "stamp",
+    "timbre",
+    "Briefmarke",
+    "auction",
+    "Sotheby",
+    "philately"
+   ],
+   "garde_si": [
+    "Port Louis",
+    "Mauritius",
+    "mauricien",
+    "Curepipe"
+   ]
+  },
+  {
+   "mot": "Mauritius",
+   "langues": [
+    "de",
+    "en",
+    "nl"
+   ],
+   "sens": "église, place et prénom (saint Maurice), et palmier Mauritia",
+   "ecarte_si": [
+    "Kirche",
+    "St. Mauritius",
+    "Gemeinde",
+    "Mauritiuskirche",
+    "Münster",
+    "palm"
+   ],
+   "garde_si": [
+    "Port Louis",
+    "Indischen Ozean",
+    "Chagos",
+    "mauricien"
+   ]
+  },
+  {
+   "mot": "MSM",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "médias dominants et terme de santé publique ; MSM est aussi un parti mauricien",
+   "ecarte_si": [
+    "mainstream media",
+    "HIV",
+    "men who have sex",
+    "MSM outlets"
+   ],
+   "garde_si": [
+    "Mauritius",
+    "Port Louis",
+    "mauricien",
+    "Curepipe"
+   ]
+  },
+  {
+   "mot": "Rodrigues",
+   "langues": [
+    "pt",
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "nom de famille portugais très courant ; Rodrigues est aussi une île mauricienne",
+   "ecarte_si": [
+    "jogador",
+    "deputado",
+    "Lisboa",
+    "ministre Rodrigues"
+   ],
+   "garde_si": [
+    "Maurice",
+    "Mauritius",
+    "Port Mathurin",
+    "autonomie"
+   ]
+  },
+  {
+   "mot": "Chagos",
+   "langues": [
+    "*"
+   ],
+   "sens": "archipel disputé : la nouvelle concerne souvent surtout le Royaume-Uni et les États-Unis",
+   "ecarte_si": [
+    "Diego Garcia",
+    "Commons",
+    "Foreign Office",
+    "Washington"
+   ],
+   "garde_si": [
+    "Mauritius",
+    "Port Louis",
+    "mauricien",
+    "Curepipe"
+   ]
+  }
+ ],
+ "voisins": [
+  "MG",
+  "SC",
+  "KM"
+ ],
+ "a_part": [
+  "voyages de noces et hôtels",
+  "séjours de célébrités",
+  "courses hippiques",
+  "dodo disparu comme sujet de science"
+ ]
+}

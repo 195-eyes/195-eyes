@@ -1,0 +1,283 @@
+{
+ "code": "MV",
+ "surs": [
+  {
+   "mot": "Malé City",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "މާލެ",
+   "langues": [
+    "dv"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Malediven",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "马尔代夫",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "モルディブ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "몰디브",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "المالديف",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Мальдивы",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Maldiv",
+   "langues": [
+    "tr",
+    "id"
+   ],
+   "quoi": "radical du nom en turc et indonésien"
+  },
+  {
+   "mot": "Hulhumalé",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île nouvelle près de la capitale"
+  },
+  {
+   "mot": "Addu City",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Velana International Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "People's Majlis",
+   "langues": [
+    "en"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Dhivehi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "langue"
+  },
+  {
+   "mot": "rufiyaa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Muliaage",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "ދިވެހިރާއްޖެ",
+   "langues": [
+    "dv"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Malé",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement maldivien",
+   "piege": "Le mot sans accent veut dire « mâle » ou « mal » selon la langue"
+  },
+  {
+   "mot": "马累",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le gouvernement maldivien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Male",
+   "langues": [
+    "en"
+   ],
+   "sens": "le sexe masculin",
+   "ecarte_si": [
+    "female",
+    "suspect",
+    "gender",
+    "victim",
+    "fertility",
+    "contraceptive",
+    "adult male"
+   ],
+   "garde_si": [
+    "Maldives",
+    "atoll",
+    "Indian Ocean",
+    "Addu",
+    "Malé"
+   ]
+  },
+  {
+   "mot": "Malé",
+   "langues": [
+    "fr",
+    "it",
+    "es"
+   ],
+   "sens": "mot proche de « mâle », commune du Trentin",
+   "ecarte_si": [
+    "Trentino",
+    "Val di Sole",
+    "hormone",
+    "animal",
+    "femelle"
+   ],
+   "garde_si": [
+    "Maldives",
+    "atoll",
+    "Majlis",
+    "rufiyaa"
+   ]
+  },
+  {
+   "mot": "male",
+   "langues": [
+    "it",
+    "pl",
+    "de"
+   ],
+   "sens": "mot courant : « mal » en italien, « petits » en polonais et en allemand (Male)",
+   "ecarte_si": [
+    "sta male",
+    "mal di",
+    "małe",
+    "firmy",
+    "salute",
+    "dolore"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Maldives",
+   "langues": [
+    "*"
+   ],
+   "sens": "destination citée pour comparer une plage d'un autre pays",
+   "ecarte_si": [
+    "Maldives of",
+    "petites Maldives",
+    "Maldivas brasileñas",
+    "like the Maldives",
+    "sans aller aux",
+    "Caribe"
+   ],
+   "garde_si": [
+    "government",
+    "Majlis",
+    "Indian Ocean",
+    "President of the Maldives"
+   ]
+  },
+  {
+   "mot": "Maldivas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "surnom de lagunes et de plages ailleurs, et chansons",
+   "ecarte_si": [
+    "brasileiras",
+    "mineiras",
+    "gallegas",
+    "caribeñas",
+    "paraíso perto",
+    "lagoa"
+   ],
+   "garde_si": [
+    "gobierno",
+    "governo",
+    "atolón",
+    "océano Índico"
+   ]
+  },
+  {
+   "mot": "atoll",
+   "langues": [
+    "*"
+   ],
+   "sens": "atoll d'un autre océan",
+   "ecarte_si": [
+    "Bikini",
+    "Pacific",
+    "Tuvalu",
+    "Polynésie",
+    "Kiribati",
+    "nuclear test"
+   ],
+   "garde_si": [
+    "Maldives",
+    "Malé",
+    "Addu",
+    "Majlis"
+   ]
+  }
+ ],
+ "voisins": [
+  "LK",
+  "IN"
+ ],
+ "a_part": [
+  "le tourisme de luxe et les lunes de miel des célébrités",
+  "la plongée"
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "code": "IM",
+ "surs": [
+  {
+   "mot": "Isle of Man",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Île de Man",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Isla de Man",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ilha de Man",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Insel Man",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جزيرة مان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "马恩岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Остров Мэн",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Tynwald",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "House of Keys",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chambre élue"
+  },
+  {
+   "mot": "Manx government",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Manx Radio",
+   "langues": [
+    "*"
+   ],
+   "quoi": "radio publique"
+  },
+  {
+   "mot": "Isle of Man Steam Packet",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie maritime publique"
+  },
+  {
+   "mot": "Ronaldsway Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Onchan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Manx National Heritage",
+   "langues": [
+    "en"
+   ],
+   "quoi": "organisme public du patrimoine"
+  },
+  {
+   "mot": "Isle of Man Constabulary",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Ellan Vannin",
+   "langues": [
+    "gv",
+    "en"
+   ],
+   "quoi": "nom en mannois"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Douglas",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement mannois",
+   "piege": "prénom et nom de famille très courant, villes d'autres pays"
+  },
+  {
+   "mot": "Tynwald",
+   "langues": [
+    "en"
+   ],
+   "sens": "les autorités de l'île",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Douglas",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom, nom de famille et villes d'autres pays",
+   "ecarte_si": [
+    "Mr",
+    "Michael",
+    "Arizona",
+    "Georgia",
+    "Wyoming",
+    "Cork",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Isle of Man",
+    "Manx",
+    "Tynwald",
+    "Manx government"
+   ]
+  },
+  {
+   "mot": "Isle of Man TT",
+   "langues": [
+    "*"
+   ],
+   "sens": "la course de motos, un sujet sportif",
+   "ecarte_si": [
+    "TT",
+    "rider",
+    "lap record",
+    "motorcycle",
+    "race",
+    "Superbike"
+   ],
+   "garde_si": [
+    "Tynwald",
+    "government",
+    "Chief Minister",
+    "Isle of Man"
+   ]
+  },
+  {
+   "mot": "Manx cat",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "le chat sans queue de l'île, élevé partout",
+   "ecarte_si": [
+    "cat",
+    "kitten",
+    "breed",
+    "pet",
+    "adoption",
+    "chat"
+   ],
+   "garde_si": [
+    "Tynwald",
+    "government",
+    "Isle of Man",
+    "Insel Man"
+   ]
+  },
+  {
+   "mot": "Manx",
+   "langues": [
+    "en"
+   ],
+   "sens": "surnom de cycliste et oiseau, le puffin des Anglais",
+   "ecarte_si": [
+    "Manx Missile",
+    "Cavendish",
+    "Tour de France",
+    "shearwater",
+    "seabird"
+   ],
+   "garde_si": [
+    "Tynwald",
+    "government",
+    "Isle of Man",
+    "Chief Minister"
+   ]
+  },
+  {
+   "mot": "Man",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "la ville de Man en Côte d'Ivoire, et le mot anglais pour homme",
+   "ecarte_si": [
+    "Côte d'Ivoire",
+    "ivoirien",
+    "Tonkpi",
+    "police say",
+    "arrested",
+    "court"
+   ],
+   "garde_si": [
+    "Tynwald",
+    "Manx",
+    "Isle of Man",
+    "Douglas"
+   ]
+  },
+  {
+   "mot": "曼岛",
+   "langues": [
+    "zh"
+   ],
+   "sens": "abréviation employée pour la course de motos et les chats",
+   "ecarte_si": [
+    "摩托车",
+    "TT赛",
+    "猫",
+    "骑手"
+   ],
+   "garde_si": [
+    "政府",
+    "首席部长",
+    "马恩岛",
+    "道格拉斯"
+   ]
+  }
+ ],
+ "voisins": [
+  "GB",
+  "IE"
+ ],
+ "a_part": [
+  "la course de motos du Tourist Trophy",
+  "le chat sans queue",
+  "les sociétés, avions et yachts immatriculés sur l'île",
+  "les jeux en ligne",
+  "le tourisme"
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "code": "BZ",
+ "surs": [
+  {
+   "mot": "Belmopan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Belize City",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Ciudad de Belice",
+   "langues": [
+    "es"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Belmopán",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Orange Walk Town",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "district et ville"
+  },
+  {
+   "mot": "Corozal Town",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Dangriga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Punta Gorda District",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district du sud"
+  },
+  {
+   "mot": "Stann Creek",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Cayo District",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district de l'ouest"
+  },
+  {
+   "mot": "Ambergris Caye",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île touristique"
+  },
+  {
+   "mot": "Caye Caulker",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île touristique"
+  },
+  {
+   "mot": "San Ignacio Cayo",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Belize Defence Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Belize Barrier Reef",
+   "langues": [
+    "en"
+   ],
+   "quoi": "récif de corail"
+  },
+  {
+   "mot": "Sarstoon",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "rivière frontière avec le Guatemala"
+  },
+  {
+   "mot": "伯利兹",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ベリーズ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Белиз",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "بلموبان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Belmopan",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement bélizien",
+   "piege": ""
+  },
+  {
+   "mot": "Belize City",
+   "langues": [
+    "en"
+   ],
+   "sens": "le Belize dans des dépêches",
+   "piege": "lieu d'un événement plutôt que le gouvernement"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Belize",
+   "langues": [
+    "en"
+   ],
+   "sens": "prénom ou surnom, et personnage de fiction",
+   "ecarte_si": [
+    "singer",
+    "rapper",
+    "actress",
+    "Angels in America"
+   ],
+   "garde_si": [
+    "Belmopan",
+    "Guatemala",
+    "Caribbean",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Belize",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "nom de produits, de plats ou de décors exotiques",
+   "ecarte_si": [
+    "chocolat",
+    "cigare",
+    "rhum",
+    "hôtel",
+    "collection"
+   ],
+   "garde_si": [
+    "Belmopan",
+    "Guatemala",
+    "Belize City",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Cayo",
+   "langues": [
+    "es"
+   ],
+   "sens": "îlot en général, notamment à Cuba et au Venezuela",
+   "ecarte_si": [
+    "Cayo Coco",
+    "Cayo Largo",
+    "Cayo Hueso",
+    "Cuba",
+    "Los Roques"
+   ],
+   "garde_si": [
+    "Belice",
+    "San Ignacio",
+    "Belmopan",
+    "Belize City"
+   ]
+  },
+  {
+   "mot": "Corozal",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes de Porto Rico, de Colombie et du Panama, et un palmier",
+   "ecarte_si": [
+    "Sucre",
+    "Puerto Rico",
+    "Sincelejo",
+    "municipio"
+   ],
+   "garde_si": [
+    "Belize",
+    "Orange Walk",
+    "Belmopan",
+    "Belize City"
+   ]
+  },
+  {
+   "mot": "Orange Walk",
+   "langues": [
+    "en"
+   ],
+   "sens": "défilé des orangistes en Irlande du Nord et en Écosse",
+   "ecarte_si": [
+    "Belfast",
+    "Glasgow",
+    "parade",
+    "loyalist",
+    "Orange Order",
+    "march"
+   ],
+   "garde_si": [
+    "Belize",
+    "Corozal",
+    "Belmopan",
+    "Belize City"
+   ]
+  },
+  {
+   "mot": "Belice",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "sens": "la vallée du Belice en Sicile, frappée par un séisme",
+   "ecarte_si": [
+    "Sicilia",
+    "terremoto del 1968",
+    "Trapani",
+    "Gibellina",
+    "valle del"
+   ],
+   "garde_si": [
+    "Belmopán",
+    "Guatemala",
+    "Corte Internacional",
+    "Belmopan"
+   ]
+  },
+  {
+   "mot": "British Honduras",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancien nom du pays, à ne pas attribuer au Honduras",
+   "ecarte_si": [
+    "history",
+    "colonial",
+    "archive",
+    "1960s"
+   ],
+   "garde_si": [
+    "Belize",
+    "Belmopan",
+    "Belize City",
+    "CARICOM"
+   ]
+  }
+ ],
+ "voisins": [
+  "GT",
+  "MX",
+  "HN"
+ ],
+ "a_part": [
+  "la plongée et le Grand Trou bleu",
+  "les vacances sur les cayes",
+  "les ruines mayas",
+  "les ventes immobilières pour étrangers"
+ ]
+}

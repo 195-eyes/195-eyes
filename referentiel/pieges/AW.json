@@ -1,0 +1,390 @@
+{
+ "code": "AW",
+ "surs": [
+  {
+   "mot": "Aruban",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Arubaans",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "arubano",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Arikok",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parc national"
+  },
+  {
+   "mot": "Savaneta",
+   "langues": [
+    "en",
+    "nl",
+    "pap"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Paradera",
+   "langues": [
+    "en",
+    "nl",
+    "pap"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Pos Chikito",
+   "langues": [
+    "nl",
+    "pap"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Tanki Leendert",
+   "langues": [
+    "nl",
+    "pap"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Balashi",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "quoi": "brasserie et site des eaux"
+  },
+  {
+   "mot": "Aruban florin",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Arubaanse florin",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Gobierno di Aruba",
+   "langues": [
+    "pap"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Parlamento di Aruba",
+   "langues": [
+    "pap"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Centrale Bank van Aruba",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "阿鲁巴政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "حكومة أروبا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Правительство Арубы",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "アルバ政府",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "아루바",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Oranjestad",
+   "langues": [
+    "en",
+    "nl",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement d'Aruba",
+   "piege": "Oranjestad est aussi le chef-lieu de Saint-Eustache"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Aruba",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "entreprise de réseaux de HPE",
+   "ecarte_si": [
+    "Networks",
+    "HPE",
+    "Wi-Fi",
+    "switch",
+    "access point",
+    "Juniper",
+    "firmware",
+    "CVE"
+   ],
+   "garde_si": [
+    "Oranjestad",
+    "Aruban",
+    "Caribbean",
+    "Curaçao"
+   ]
+  },
+  {
+   "mot": "Aruba",
+   "langues": [
+    "it"
+   ],
+   "sens": "hébergeur italien, courrier certifié et signature numérique",
+   "ecarte_si": [
+    "PEC",
+    "SPID",
+    "hosting",
+    "dominio",
+    "firma digitale",
+    "data center",
+    "Ponte San Pietro"
+   ],
+   "garde_si": [
+    "Oranjestad",
+    "Caraibi",
+    "arubano",
+    "Venezuela"
+   ]
+  },
+  {
+   "mot": "أوروبا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'Europe, très proche d'Aruba à l'écrit",
+   "ecarte_si": [
+    "الاتحاد الأوروبي",
+    "بروكسل",
+    "القارة",
+    "دوري أبطال"
+   ],
+   "garde_si": [
+    "أورانيستاد",
+    "الكاريبي",
+    "كوراساو",
+    "هولندا الكاريبية"
+   ]
+  },
+  {
+   "mot": "阿魯巴",
+   "langues": [
+    "zh"
+   ],
+   "sens": "à Taïwan, une brimade entre élèves porte ce nom",
+   "ecarte_si": [
+    "惡整",
+    "學生",
+    "霸凌",
+    "校園",
+    "柱子"
+   ],
+   "garde_si": [
+    "橘城",
+    "加勒比",
+    "荷蘭",
+    "旅遊局"
+   ]
+  },
+  {
+   "mot": "Oranjestad",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "sens": "chef-lieu de Saint-Eustache",
+   "ecarte_si": [
+    "Statia",
+    "Sint Eustatius",
+    "St. Eustatius",
+    "Bonaire"
+   ],
+   "garde_si": [
+    "Aruba",
+    "Aruban",
+    "Arubaans",
+    "Wever-Croes"
+   ]
+  },
+  {
+   "mot": "San Nicolas",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "nombreux lieux d'Argentine, des Philippines, de Californie",
+   "ecarte_si": [
+    "de los Arroyos",
+    "Ilocos",
+    "Pangasinan",
+    "Island California",
+    "de los Garza"
+   ],
+   "garde_si": [
+    "Aruba",
+    "refinería",
+    "Aruban",
+    "Savaneta"
+   ]
+  },
+  {
+   "mot": "MEP",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "sens": "député européen",
+   "ecarte_si": [
+    "European Parliament",
+    "Brussels",
+    "Strasbourg",
+    "EU",
+    "rapporteur"
+   ],
+   "garde_si": [
+    "Aruba",
+    "Oranjestad",
+    "AVP",
+    "Aruban"
+   ]
+  },
+  {
+   "mot": "AVP",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "sens": "poste de vice-président adjoint, film et volley",
+   "ecarte_si": [
+    "assistant vice president",
+    "Alien vs Predator",
+    "volleyball",
+    "promoted"
+   ],
+   "garde_si": [
+    "Aruba",
+    "Oranjestad",
+    "MEP",
+    "Aruban"
+   ]
+  },
+  {
+   "mot": "Palm Beach",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "ville de Floride et plages d'Australie",
+   "ecarte_si": [
+    "Florida",
+    "Mar-a-Lago",
+    "County",
+    "sheriff",
+    "Sydney"
+   ],
+   "garde_si": [
+    "Aruba",
+    "Oranjestad",
+    "Noord",
+    "high-rise hotels"
+   ]
+  },
+  {
+   "mot": "Arashi",
+   "langues": [
+    "ja",
+    "en"
+   ],
+   "sens": "groupe de musique japonais, plage homonyme à Aruba",
+   "ecarte_si": [
+    "嵐",
+    "concert",
+    "members",
+    "J-pop"
+   ],
+   "garde_si": [
+    "Aruba",
+    "California Lighthouse",
+    "beach",
+    "Noord"
+   ]
+  }
+ ],
+ "voisins": [
+  "CW",
+  "VE",
+  "NL",
+  "SX"
+ ],
+ "a_part": [
+  "les plages et le tourisme américain",
+  "les croisières",
+  "le carnaval",
+  "les baseballeurs",
+  "les disparitions de touristes en fait divers"
+ ]
+}

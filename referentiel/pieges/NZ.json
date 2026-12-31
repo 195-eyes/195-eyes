@@ -1,0 +1,453 @@
+{
+ "code": "NZ",
+ "surs": [
+  {
+   "mot": "New Zealand",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Aotearoa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom maori du pays"
+  },
+  {
+   "mot": "新西兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ニュージーランド",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Новая Зеландия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Yeni Zelanda",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Selandia Baru",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Waikato",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Rotorua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tauranga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Taranaki",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Otago",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Invercargill",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Waitangi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "lieu du traité fondateur"
+  },
+  {
+   "mot": "Aoraki",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus haut sommet"
+  },
+  {
+   "mot": "Te Pāti Māori",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti maori"
+  },
+  {
+   "mot": "Fonterra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande coopérative laitière"
+  },
+  {
+   "mot": "Air New Zealand",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Reserve Bank of New Zealand",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Kiwibank",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque publique"
+  },
+  {
+   "mot": "惠灵顿",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "奥克兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Auckland, la plus grande ville"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Wellington",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement néo-zélandais",
+   "piege": "aussi une ville de Floride, un duc, des bottes, un bœuf en croûte et une écurie de course"
+  },
+  {
+   "mot": "Beehive",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'aile du gouvernement au Parlement",
+   "piege": "veut dire ruche en anglais"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Wellington",
+   "langues": [
+    "*"
+   ],
+   "sens": "duc, ville de Floride ou du Somerset, bottes et plat",
+   "ecarte_si": [
+    "Duke",
+    "duc",
+    "beef",
+    "bœuf",
+    "boots",
+    "Florida",
+    "Somerset",
+    "College",
+    "Arch"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "Beehive",
+    "Kiwi",
+    "Māori",
+    "Aotearoa"
+   ]
+  },
+  {
+   "mot": "Zeeland",
+   "langues": [
+    "nl",
+    "en",
+    "de"
+   ],
+   "sens": "la Zélande, province des Pays-Bas",
+   "ecarte_si": [
+    "Middelburg",
+    "Vlissingen",
+    "Netherlands",
+    "Dutch",
+    "Zeeuws",
+    "Michigan"
+   ],
+   "garde_si": [
+    "New",
+    "Nieuw",
+    "Wellington",
+    "Auckland"
+   ]
+  },
+  {
+   "mot": "Zélande",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la province néerlandaise",
+   "ecarte_si": [
+    "Pays-Bas",
+    "néerlandaise",
+    "Middelbourg",
+    "Flessingue",
+    "Escaut"
+   ],
+   "garde_si": [
+    "Nouvelle",
+    "Wellington",
+    "Auckland",
+    "maori"
+   ]
+  },
+  {
+   "mot": "Sjælland",
+   "langues": [
+    "da",
+    "de",
+    "en"
+   ],
+   "sens": "Seeland, l'île danoise (Sealand, Zealand)",
+   "ecarte_si": [
+    "Danmark",
+    "Copenhagen",
+    "København",
+    "Danish",
+    "Roskilde"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "Wellington",
+    "Auckland",
+    "Kiwi"
+   ]
+  },
+  {
+   "mot": "Zealand",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'île danoise de Seeland ou l'entreprise de recherche médicale",
+   "ecarte_si": [
+    "Denmark",
+    "Danish",
+    "Copenhagen",
+    "Pharma",
+    "Næstved"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "Wellington",
+    "Auckland",
+    "Kiwi"
+   ]
+  },
+  {
+   "mot": "kiwi",
+   "langues": [
+    "*"
+   ],
+   "sens": "le fruit, et l'oiseau",
+   "ecarte_si": [
+    "fruit",
+    "vitamin",
+    "recipe",
+    "recette",
+    "harvest",
+    "smoothie",
+    "Actinidia"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "All Blacks",
+    "dollar",
+    "Wellington",
+    "Auckland"
+   ]
+  },
+  {
+   "mot": "Kiwi.com",
+   "langues": [
+    "*"
+   ],
+   "sens": "des marques et sigles nommés Kiwi (voyages, fermes en ligne)",
+   "ecarte_si": [
+    "flights",
+    "booking",
+    "Czech",
+    "app",
+    "startup",
+    "vols"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "Auckland",
+    "Wellington",
+    "Kiwi government"
+   ]
+  },
+  {
+   "mot": "Auckland",
+   "langues": [
+    "*"
+   ],
+   "sens": "Bishop Auckland en Angleterre, ou un quartier de Johannesburg",
+   "ecarte_si": [
+    "Bishop Auckland",
+    "Durham",
+    "Auckland Park",
+    "Johannesburg",
+    "Auckland Castle",
+    "Lord"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "harbour",
+    "mayor",
+    "Māori",
+    "Waitematā"
+   ]
+  },
+  {
+   "mot": "Christchurch",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du Dorset ou paroisse de la Barbade",
+   "ecarte_si": [
+    "Dorset",
+    "Bournemouth",
+    "Priory",
+    "Barbados",
+    "Oxford",
+    "college"
+   ],
+   "garde_si": [
+    "New Zealand",
+    "Canterbury",
+    "mosque",
+    "quake",
+    "séisme"
+   ]
+  },
+  {
+   "mot": "Hamilton",
+   "langues": [
+    "*"
+   ],
+   "sens": "Hamilton au Canada, aux Bermudes, en Écosse, comédie musicale et nom courant",
+   "ecarte_si": [
+    "Ontario",
+    "Bermuda",
+    "musical",
+    "Broadway",
+    "Formula",
+    "Mercedes",
+    "Ferrari",
+    "Lanarkshire"
+   ],
+   "garde_si": [
+    "Waikato",
+    "New Zealand",
+    "Kiwi",
+    "Māori"
+   ]
+  },
+  {
+   "mot": "Queenstown",
+   "langues": [
+    "*"
+   ],
+   "sens": "villes d'Afrique du Sud, d'Irlande, de Tasmanie et quartier de Singapour",
+   "ecarte_si": [
+    "Singapore",
+    "Eastern Cape",
+    "Komani",
+    "Cobh",
+    "Tasmania",
+    "HDB"
+   ],
+   "garde_si": [
+    "Otago",
+    "New Zealand",
+    "ski",
+    "Wakatipu"
+   ]
+  },
+  {
+   "mot": "All Blacks",
+   "langues": [
+    "*"
+   ],
+   "sens": "équipe de rugby, sujet sportif, et surnom d'autres équipes",
+   "ecarte_si": [
+    "test",
+    "match",
+    "coupe du monde",
+    "Rugby Championship",
+    "selector",
+    "haka"
+   ],
+   "garde_si": [
+    "government",
+    "parliament",
+    "Wellington",
+    "minister"
+   ]
+  }
+ ],
+ "voisins": [
+  "AU",
+  "CK"
+ ],
+ "a_part": [
+  "le rugby (All Blacks), le cricket et la voile",
+  "les voyages, les paysages de tournage de films",
+  "le haka et la culture maorie hors débat politique",
+  "les séismes et volcans vus comme faits divers, les baleines échouées"
+ ]
+}

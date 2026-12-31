@@ -1,0 +1,407 @@
+{
+ "code": "CR",
+ "surs": [
+  {
+   "mot": "San José de Costa Rica",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Alajuela",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Guanacaste",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Puntarenas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Sarapiquí",
+   "langues": [
+    "*"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Talamanca de Costa Rica",
+   "langues": [
+    "es"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Turrialba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et volcan"
+  },
+  {
+   "mot": "Poás",
+   "langues": [
+    "*"
+   ],
+   "quoi": "volcan"
+  },
+  {
+   "mot": "Golfito",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port du sud"
+  },
+  {
+   "mot": "Recope",
+   "langues": [
+    "es"
+   ],
+   "quoi": "raffinerie publique"
+  },
+  {
+   "mot": "OIJ",
+   "langues": [
+    "es"
+   ],
+   "quoi": "police judiciaire"
+  },
+  {
+   "mot": "Sala Constitucional de Costa Rica",
+   "langues": [
+    "es"
+   ],
+   "quoi": "cour constitutionnelle"
+  },
+  {
+   "mot": "Partido Liberación Nacional",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Caja Costarricense de Seguro Social",
+   "langues": [
+    "es"
+   ],
+   "quoi": "sécurité sociale"
+  },
+  {
+   "mot": "Tico Times",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal local en anglais"
+  },
+  {
+   "mot": "哥斯达黎加",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "コスタリカ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Коста-Рика",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سان خوسيه كوستاريكا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kosta Rika",
+   "langues": [
+    "tr",
+    "id"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "San José",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouvernement costaricien",
+   "piege": "surtout une grande ville de Californie et bien d'autres lieux"
+  },
+  {
+   "mot": "Zapote",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence costaricienne",
+   "piege": "aussi un fruit et des lieux au Mexique"
+  },
+  {
+   "mot": "Cuesta de Moras",
+   "langues": [
+    "es"
+   ],
+   "sens": "l'ancien quartier du parlement costaricien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "San José",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "San José en Californie",
+   "ecarte_si": [
+    "California",
+    "Silicon Valley",
+    "Sharks",
+    "Earthquakes",
+    "Santa Clara",
+    "Calif."
+   ],
+   "garde_si": [
+    "Costa Rica",
+    "tico",
+    "colones",
+    "Alajuela"
+   ]
+  },
+  {
+   "mot": "San Jose",
+   "langues": [
+    "en"
+   ],
+   "sens": "San Jose aux Philippines et en Californie",
+   "ecarte_si": [
+    "Mindoro",
+    "Nueva Ecija",
+    "Antique",
+    "Calif.",
+    "SJPD"
+   ],
+   "garde_si": [
+    "Costa Rica",
+    "Alajuela",
+    "Puntarenas",
+    "Guanacaste"
+   ]
+  },
+  {
+   "mot": "San José",
+   "langues": [
+    "es"
+   ],
+   "sens": "San José de Uruguay, d'Almería, d'Ibiza ou des Cabos",
+   "ecarte_si": [
+    "Uruguay",
+    "Los Cabos",
+    "Baja California",
+    "Almería",
+    "Ibiza",
+    "día de San José"
+   ],
+   "garde_si": [
+    "Costa Rica",
+    "Alajuela",
+    "Puntarenas",
+    "Guanacaste"
+   ]
+  },
+  {
+   "mot": "Limón",
+   "langues": [
+    "es"
+   ],
+   "sens": "le citron, ou des noms de famille",
+   "ecarte_si": [
+    "jugo",
+    "limonada",
+    "cosecha de limón",
+    "precio del limón",
+    "Tucumán"
+   ],
+   "garde_si": [
+    "Puerto Limón",
+    "Moín",
+    "Costa Rica",
+    "Alajuela"
+   ]
+  },
+  {
+   "mot": "Cartago",
+   "langues": [
+    "es",
+    "it",
+    "pt",
+    "fr"
+   ],
+   "sens": "Carthage l'antique, ou Cartago en Colombie",
+   "ecarte_si": [
+    "Túnez",
+    "Roma",
+    "Valle del Cauca",
+    "Colombia"
+   ],
+   "garde_si": [
+    "Irazú",
+    "Paraíso",
+    "Costa Rica",
+    "Alajuela"
+   ]
+  },
+  {
+   "mot": "Heredia",
+   "langues": [
+    "es"
+   ],
+   "sens": "nom de famille courant",
+   "ecarte_si": [
+    "cantante",
+    "actriz",
+    "torero",
+    "escritor"
+   ],
+   "garde_si": [
+    "Belén",
+    "Barva",
+    "provincia de Heredia",
+    "Costa Rica"
+   ]
+  },
+  {
+   "mot": "Costa Rica",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "villes du Brésil et du Mexique, et quartiers ou rues de ce nom",
+   "ecarte_si": [
+    "Mato Grosso do Sul",
+    "Culiacán",
+    "calle Costa Rica",
+    "avenida"
+   ],
+   "garde_si": [
+    "San José",
+    "colones",
+    "Asamblea Legislativa",
+    "Alajuela"
+   ]
+  },
+  {
+   "mot": "tico",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "prénom, chanson « Tico-Tico » ou surnom sportif brésilien",
+   "ecarte_si": [
+    "Tico-Tico",
+    "fubá",
+    "Tico e Teco",
+    "samba"
+   ],
+   "garde_si": [
+    "Costa Rica",
+    "ticos",
+    "Alajuela",
+    "Puntarenas"
+   ]
+  },
+  {
+   "mot": "Costa",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "nom de famille ou côte en général",
+   "ecarte_si": [
+    "Costa Brava",
+    "Costa del Sol",
+    "Costa Azul",
+    "Costa Blanca"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "colón",
+   "langues": [
+    "es"
+   ],
+   "sens": "Christophe Colomb, ville du Panama ou côlon",
+   "ecarte_si": [
+    "cáncer de colon",
+    "Panamá",
+    "Teatro",
+    "colonoscopia"
+   ],
+   "garde_si": [
+    "colones",
+    "tipo de cambio",
+    "Costa Rica",
+    "Alajuela"
+   ]
+  },
+  {
+   "mot": "ICE",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "police américaine de l'immigration, et non l'Institut costaricien d'électricité",
+   "ecarte_si": [
+    "immigration",
+    "deportation",
+    "redada",
+    "agents",
+    "Minneapolis"
+   ],
+   "garde_si": [
+    "Costa Rica",
+    "electricidad",
+    "Kölbi",
+    "Alajuela"
+   ]
+  }
+ ],
+ "voisins": [
+  "PA",
+  "NI"
+ ],
+ "a_part": [
+  "l'écotourisme et les plages",
+  "les tortues et la faune",
+  "le football de la Sele",
+  "le surf",
+  "la retraite des étrangers"
+ ]
+}

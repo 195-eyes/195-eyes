@@ -1,0 +1,400 @@
+{
+ "code": "MD",
+ "surs": [
+  {
+   "mot": "Chișinău",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Chisinau",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Кишинёв",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Bălți",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Transnistrie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région séparatiste"
+  },
+  {
+   "mot": "Transnistria",
+   "langues": [
+    "en",
+    "ro",
+    "es",
+    "it"
+   ],
+   "quoi": "région séparatiste"
+  },
+  {
+   "mot": "Приднестровье",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "région séparatiste"
+  },
+  {
+   "mot": "Tiraspol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu de la Transnistrie"
+  },
+  {
+   "mot": "Găgăuzia",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "région autonome"
+  },
+  {
+   "mot": "Gagaouzie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région autonome"
+  },
+  {
+   "mot": "Comrat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu de la Gagaouzie"
+  },
+  {
+   "mot": "Banca Națională a Moldovei",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "leu moldovenesc",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "la monnaie"
+  },
+  {
+   "mot": "Partidul Acțiune și Solidaritate",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Moldovagaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie du gaz"
+  },
+  {
+   "mot": "Moldelectrica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "réseau électrique public"
+  },
+  {
+   "mot": "Молдова",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "摩尔多瓦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "مولدوفا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Μολδαβία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Chișinău",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement moldave",
+   "piege": ""
+  },
+  {
+   "mot": "Chisinau",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "le gouvernement moldave",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Moldova",
+   "langues": [
+    "ro"
+   ],
+   "sens": "la région de Moldavie en Roumanie",
+   "ecarte_si": [
+    "Iași",
+    "Suceava",
+    "Bacău",
+    "Neamț",
+    "Vaslui",
+    "Galați",
+    "Botoșani"
+   ],
+   "garde_si": [
+    "Chișinău",
+    "Republica Moldova",
+    "Transnistria",
+    "Găgăuzia"
+   ]
+  },
+  {
+   "mot": "Moldau",
+   "langues": [
+    "de"
+   ],
+   "sens": "la rivière de Prague, la Vltava",
+   "ecarte_si": [
+    "Prag",
+    "Karlsbrücke",
+    "Karlsbrücke Prag",
+    "Hochwasser",
+    "Ufer",
+    "Schifffahrt"
+   ],
+   "garde_si": [
+    "Chisinau",
+    "Republik Moldau",
+    "Transnistrien",
+    "Moldawien"
+   ]
+  },
+  {
+   "mot": "Moldova",
+   "langues": [
+    "ro"
+   ],
+   "sens": "la rivière Moldova et la ville de Moldova Nouă, en Roumanie",
+   "ecarte_si": [
+    "râul",
+    "Moldova Nouă",
+    "inundații",
+    "Caraș-Severin",
+    "Roman",
+    "debit"
+   ],
+   "garde_si": [
+    "Chișinău",
+    "guvernul de la Chișinău",
+    "Transnistria",
+    "Republica Moldova"
+   ]
+  },
+  {
+   "mot": "Maldives",
+   "langues": [
+    "*"
+   ],
+   "sens": "les Maldives, confondues avec la Moldavie (Moldavie, Moldivler, 马尔代夫)",
+   "ecarte_si": [
+    "Malé",
+    "resort",
+    "atoll",
+    "Indian Ocean",
+    "马尔代夫",
+    "المالديف"
+   ],
+   "garde_si": [
+    "Chisinau",
+    "Moldova",
+    "Moldavian",
+    "Молдова"
+   ]
+  },
+  {
+   "mot": "moldavite",
+   "langues": [
+    "*"
+   ],
+   "sens": "une pierre verte issue d'une météorite en Tchéquie",
+   "ecarte_si": [
+    "cristal",
+    "crystal",
+    "pierre",
+    "gemstone",
+    "météorite",
+    "bracelet"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Moldavia",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "sens": "la principauté historique et la région roumaine",
+   "ecarte_si": [
+    "histórico",
+    "principado",
+    "voivoda",
+    "siglo",
+    "Iași",
+    "medieval"
+   ],
+   "garde_si": [
+    "Chisináu",
+    "Transnistria",
+    "gobierno moldavo",
+    "República de Moldavia"
+   ]
+  },
+  {
+   "mot": "Молдаванка",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "sens": "un quartier d'Odessa et des villages russes",
+   "ecarte_si": [
+    "Одесса",
+    "район",
+    "Краснодарский край",
+    "Сочи",
+    "улица",
+    "двор"
+   ],
+   "garde_si": [
+    "Кишинёв",
+    "Молдова",
+    "Приднестровье",
+    "Молдавия"
+   ]
+  },
+  {
+   "mot": "Moldavanka",
+   "langues": [
+    "en"
+   ],
+   "sens": "le même quartier d'Odessa",
+   "ecarte_si": [
+    "Odesa",
+    "Odessa",
+    "district",
+    "neighbourhood",
+    "Jewish",
+    "courtyard"
+   ],
+   "garde_si": [
+    "Chisinau",
+    "Moldova",
+    "Moldovan",
+    "Moldova's"
+   ]
+  },
+  {
+   "mot": "Moldovan",
+   "langues": [
+    "en",
+    "ro"
+   ],
+   "sens": "nom de famille courant en Roumanie et aux États-Unis",
+   "ecarte_si": [
+    "coach",
+    "police",
+    "Cluj",
+    "professor",
+    "obituary",
+    "player"
+   ],
+   "garde_si": [
+    "Chisinau",
+    "Moldova's",
+    "government",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "Mordovia",
+   "langues": [
+    "en",
+    "ru"
+   ],
+   "sens": "la Mordovie, république de Russie",
+   "ecarte_si": [
+    "Saransk",
+    "Mordovian",
+    "Саранск",
+    "Мордовия",
+    "colony",
+    "prison camp"
+   ],
+   "garde_si": [
+    "Chisinau",
+    "Moldova",
+    "Молдова",
+    "Moldovan"
+   ]
+  }
+ ],
+ "voisins": [
+  "RO",
+  "UA",
+  "CZ",
+  "MV"
+ ],
+ "a_part": [
+  "le vin et les caves",
+  "les voyages",
+  "l'Eurovision",
+  "le football et les luttes",
+  "les travailleurs émigrés cités dans un fait divers ailleurs",
+  "la cuisine"
+ ]
+}

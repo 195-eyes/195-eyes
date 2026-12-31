@@ -1,0 +1,339 @@
+{
+ "code": "LT",
+ "surs": [
+  {
+   "mot": "Lietuva",
+   "langues": [
+    "lt",
+    "lv"
+   ],
+   "quoi": "le pays en lituanien"
+  },
+  {
+   "mot": "Vilnius",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Vilna",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Wilno",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "la capitale en polonais"
+  },
+  {
+   "mot": "Kaunas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Klaipėda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Klaipeda",
+   "langues": [
+    "en",
+    "de",
+    "ru"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Šiauliai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et base aérienne"
+  },
+  {
+   "mot": "Panevėžys",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Druskininkai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville thermale"
+  },
+  {
+   "mot": "Šalčininkai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district frontalier"
+  },
+  {
+   "mot": "Rūdninkai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "terrain militaire"
+  },
+  {
+   "mot": "Seimas",
+   "langues": [
+    "lt",
+    "en",
+    "de"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Lietuvos bankas",
+   "langues": [
+    "lt",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Ignitis",
+   "langues": [
+    "*"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "Litgrid",
+   "langues": [
+    "*"
+   ],
+   "quoi": "réseau électrique public"
+  },
+  {
+   "mot": "Tėvynės sąjunga",
+   "langues": [
+    "lt"
+   ],
+   "quoi": "parti de l'Union de la patrie"
+  },
+  {
+   "mot": "Литва",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "立陶宛",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "ليتوانيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Λιθουανία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Litvanya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Leedu",
+   "langues": [
+    "et"
+   ],
+   "quoi": "le nom du pays en estonien"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Vilnius",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement lituanien",
+   "piege": "sommets de l'OTAN ou de l'Union européenne tenus dans la ville"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Lettonie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "tr",
+    "ru"
+   ],
+   "sens": "la Lettonie, confondue avec la Lituanie",
+   "ecarte_si": [
+    "Riga",
+    "Latvia",
+    "Letonia",
+    "Daugavpils",
+    "Латвия",
+    "拉脱维亚",
+    "لاتفيا"
+   ],
+   "garde_si": [
+    "Vilnius",
+    "Lithuania",
+    "Литва",
+    "立陶宛",
+    "ليتوانيا",
+    "Seimas"
+   ]
+  },
+  {
+   "mot": "литьё",
+   "langues": [
+    "ru"
+   ],
+   "sens": "« fonderie », à une lettre près de « Литва » dans les fautes de saisie",
+   "ecarte_si": [
+    "литейный",
+    "металл",
+    "завод",
+    "отливка",
+    "алюминий",
+    "пластик"
+   ],
+   "garde_si": [
+    "Литва",
+    "Вильнюс",
+    "литовский",
+    "Клайпеда"
+   ]
+  },
+  {
+   "mot": "Lithuanian Jews",
+   "langues": [
+    "en",
+    "he"
+   ],
+   "sens": "les juifs « lituaniens » (Litvaks), courant religieux d'Israël",
+   "ecarte_si": [
+    "Haredi",
+    "yeshiva",
+    "rabbi",
+    "Bnei Brak",
+    "ultra-Orthodox",
+    "Ashkenazi",
+    "Degel HaTorah"
+   ],
+   "garde_si": [
+    "Vilnius",
+    "Lithuanian government",
+    "Seimas",
+    "Kaunas"
+   ]
+  },
+  {
+   "mot": "ליטאים",
+   "langues": [
+    "he"
+   ],
+   "sens": "le courant ultra-orthodoxe dit « lituanien »",
+   "ecarte_si": [
+    "חרדים",
+    "ישיבה",
+    "הרב",
+    "בני ברק",
+    "דגל התורה",
+    "אשכנזים"
+   ],
+   "garde_si": [
+    "וילנה",
+    "ממשלת ליטא",
+    "נאט״ו",
+    "קובנה"
+   ]
+  },
+  {
+   "mot": "Little Lithuania",
+   "langues": [
+    "en",
+    "de",
+    "lt"
+   ],
+   "sens": "quartiers d'émigrés et région historique aujourd'hui russe",
+   "ecarte_si": [
+    "Chicago",
+    "neighborhood",
+    "Kaliningrad",
+    "Preußisch Litauen",
+    "Tilsit",
+    "heritage festival"
+   ],
+   "garde_si": [
+    "Vilnius",
+    "Seimas",
+    "government",
+    "NATO"
+   ]
+  },
+  {
+   "mot": "litas",
+   "langues": [
+    "*"
+   ],
+   "sens": "ancienne monnaie, et « lits » ou « litas » dans d'autres langues",
+   "ecarte_si": [
+    "litas y litros",
+    "literas",
+    "matelas",
+    "hôpital",
+    "camas",
+    "crypto"
+   ],
+   "garde_si": [
+    "Lietuva",
+    "Lithuania",
+    "Vilnius",
+    "euro"
+   ]
+  }
+ ],
+ "voisins": [
+  "LV",
+  "EE",
+  "PL",
+  "BY"
+ ],
+ "a_part": [
+  "le basket",
+  "la cuisine et les soupes froides",
+  "les voyages, la colline des Croix et l'isthme de Courlande",
+  "le théâtre et la musique",
+  "les lasers et les jeunes entreprises présentés comme curiosité"
+ ]
+}

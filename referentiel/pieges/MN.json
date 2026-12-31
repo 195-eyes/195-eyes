@@ -1,0 +1,364 @@
+{
+ "code": "MN",
+ "surs": [
+  {
+   "mot": "Oulan-Bator",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ulaanbaatar",
+   "langues": [
+    "en",
+    "mn-Latn",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ulan Bator",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Улаанбаатар",
+   "langues": [
+    "mn"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Улан-Батор",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أولان باتور",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "乌兰巴托",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Erdenet",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Darkhan-Uul",
+   "langues": [
+    "en",
+    "mn-Latn"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Khövsgöl",
+   "langues": [
+    "*"
+   ],
+   "quoi": "lac et province"
+  },
+  {
+   "mot": "Ömnögovi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province du Gobi"
+  },
+  {
+   "mot": "Dornogovi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Oyu Tolgoi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande mine de cuivre"
+  },
+  {
+   "mot": "Tavan Tolgoi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand gisement de charbon"
+  },
+  {
+   "mot": "Erdenes Mongol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "holding d'État des mines"
+  },
+  {
+   "mot": "State Great Khural",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "tugrik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Монгол Улс",
+   "langues": [
+    "mn"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Монголия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "蒙古国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom de l'État, à distinguer de la région chinoise"
+  },
+  {
+   "mot": "Moğolistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Oulan-Bator",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement mongol",
+   "piege": ""
+  },
+  {
+   "mot": "Ulaanbaatar",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement mongol",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Inner Mongolia",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "la Mongolie-Intérieure, région de Chine",
+   "ecarte_si": [
+    "Hohhot",
+    "Baotou",
+    "China",
+    "autonomous region",
+    "Ordos",
+    "Intérieure"
+   ],
+   "garde_si": [
+    "Ulaanbaatar",
+    "Khural",
+    "tugrik",
+    "Mongolia government"
+   ]
+  },
+  {
+   "mot": "内蒙古",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la Mongolie-Intérieure chinoise",
+   "ecarte_si": [
+    "呼和浩特",
+    "包头",
+    "鄂尔多斯",
+    "自治区",
+    "伊利",
+    "蒙牛"
+   ],
+   "garde_si": [
+    "乌兰巴托",
+    "蒙古国",
+    "中蒙",
+    "蒙古总统"
+   ]
+  },
+  {
+   "mot": "mongol",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "l'Empire mongol en histoire",
+   "ecarte_si": [
+    "empire",
+    "XIIIe",
+    "Khan",
+    "invasion",
+    "medieval"
+   ],
+   "garde_si": [
+    "Oulan-Bator",
+    "gouvernement",
+    "mine",
+    "parlement mongol"
+   ]
+  },
+  {
+   "mot": "Mongolian",
+   "langues": [
+    "en"
+   ],
+   "sens": "le barbecue et le boeuf « mongols », plats sans lien réel",
+   "ecarte_si": [
+    "barbecue",
+    "beef",
+    "grill",
+    "recipe",
+    "restaurant",
+    "BBQ"
+   ],
+   "garde_si": [
+    "Ulaanbaatar",
+    "government",
+    "Khural",
+    "tugrik"
+   ]
+  },
+  {
+   "mot": "mongol",
+   "langues": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "sens": "insulte ancienne visant le handicap",
+   "ecarte_si": [
+    "insulto",
+    "trisomie",
+    "síndrome",
+    "ofensa"
+   ],
+   "garde_si": [
+    "Ulán Bator",
+    "Oulan-Bator",
+    "gobierno",
+    "Ulaanbaatar"
+   ]
+  },
+  {
+   "mot": "Mongols",
+   "langues": [
+    "en"
+   ],
+   "sens": "le club de motards Mongols",
+   "ecarte_si": [
+    "motorcycle",
+    "biker",
+    "gang",
+    "Hells Angels",
+    "club",
+    "indictment"
+   ],
+   "garde_si": [
+    "Ulaanbaatar",
+    "Mongolia",
+    "Khural",
+    "Naadam"
+   ]
+  },
+  {
+   "mot": "Mongolian gerbil",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "animaux et plantes dits de Mongolie, et la tache mongoloïde",
+   "ecarte_si": [
+    "gerbil",
+    "gerbille",
+    "pet",
+    "species",
+    "birthmark",
+    "oak"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Mongoli",
+   "langues": [
+    "it",
+    "sw",
+    "id"
+   ],
+   "sens": "à ne pas confondre avec les Moghols (Mughal) de l'Inde",
+   "ecarte_si": [
+    "Mughal",
+    "Moghol",
+    "Delhi",
+    "Agra",
+    "Taj"
+   ],
+   "garde_si": [
+    "Ulan Bator",
+    "Mongolia",
+    "Khural",
+    "Ulaanbaatar"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "RU",
+  "KZ"
+ ],
+ "a_part": [
+  "la lutte et le sumo",
+  "le festival du Naadam",
+  "le voyage dans la steppe et le Gobi",
+  "les fossiles de dinosaures",
+  "les groupes de musique mongols"
+ ]
+}

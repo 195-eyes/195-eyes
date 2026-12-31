@@ -1,0 +1,405 @@
+{
+ "code": "SX",
+ "surs": [
+  {
+   "mot": "Sint Maartener",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "quoi": "habitant de la partie néerlandaise"
+  },
+  {
+   "mot": "Dutch St. Maarten",
+   "langues": [
+    "en"
+   ],
+   "quoi": "la partie néerlandaise"
+  },
+  {
+   "mot": "Government of Sint Maarten",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Parliament of Sint Maarten",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Korps Politie Sint Maarten",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Port St. Maarten",
+   "langues": [
+    "en"
+   ],
+   "quoi": "port de croisière"
+  },
+  {
+   "mot": "Princess Juliana International Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Maho Beach",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "quoi": "plage au bout de la piste"
+  },
+  {
+   "mot": "Simpson Bay",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "quoi": "lagune et quartier"
+  },
+  {
+   "mot": "Cole Bay",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "quoi": "localité"
+  },
+  {
+   "mot": "Cay Hill",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "quoi": "quartier administratif"
+  },
+  {
+   "mot": "NV GEBE",
+   "langues": [
+    "en",
+    "nl"
+   ],
+   "quoi": "compagnie d'eau et d'électricité"
+  },
+  {
+   "mot": "VROMI",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ministère de l'aménagement et de l'environnement"
+  },
+  {
+   "mot": "partie néerlandaise de Saint-Martin",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "荷属圣马丁",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سينت مارتن الهولندية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Синт-Мартен",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "シント・マールテン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "신트마르턴",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Philipsburg",
+   "langues": [
+    "en",
+    "nl",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de Sint Maarten",
+   "piege": "Philipsburg existe en Pennsylvanie et au Montana, Phillipsburg au New Jersey"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Saint-Martin",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la partie française, collectivité distincte",
+   "ecarte_si": [
+    "Marigot",
+    "préfet",
+    "collectivité",
+    "Grand-Case",
+    "Saint-Barthélemy",
+    "Guadeloupe"
+   ],
+   "garde_si": [
+    "Philipsburg",
+    "partie néerlandaise",
+    "Sint Maarten",
+    "Simpson Bay"
+   ]
+  },
+  {
+   "mot": "Saint-Martin",
+   "langues": [
+    "fr"
+   ],
+   "sens": "communes, rues, canal et fête de Saint-Martin",
+   "ecarte_si": [
+    "canal Saint-Martin",
+    "porte",
+    "église",
+    "foire",
+    "-de-",
+    "été de la"
+   ],
+   "garde_si": [
+    "Sint Maarten",
+    "Philipsburg",
+    "Caraïbes",
+    "antillais"
+   ]
+  },
+  {
+   "mot": "Sint-Maarten",
+   "langues": [
+    "nl"
+   ],
+   "sens": "fête du 11 novembre et villages des Pays-Bas et de Belgique",
+   "ecarte_si": [
+    "lantaarn",
+    "optocht",
+    "11 november",
+    "Noord-Holland",
+    "snoep",
+    "kerk"
+   ],
+   "garde_si": [
+    "Philipsburg",
+    "Caribisch",
+    "Statenleden",
+    "premier"
+   ]
+  },
+  {
+   "mot": "Sankt Martin",
+   "langues": [
+    "de"
+   ],
+   "sens": "fête des lanternes en Allemagne et en Autriche",
+   "ecarte_si": [
+    "Laternenumzug",
+    "Martinsgans",
+    "Kirche",
+    "Kinder",
+    "Pfalz"
+   ],
+   "garde_si": [
+    "Philipsburg",
+    "Karibik",
+    "Sint Maarten",
+    "Insel"
+   ]
+  },
+  {
+   "mot": "San Martín",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes et régions d'Argentine et du Pérou, héros et rues",
+   "ecarte_si": [
+    "Tarapoto",
+    "Moyobamba",
+    "General San Martín",
+    "Mendoza",
+    "plaza",
+    "libertador"
+   ],
+   "garde_si": [
+    "Sint Maarten",
+    "Philipsburg",
+    "Caribe",
+    "neerlandesa"
+   ]
+  },
+  {
+   "mot": "St. Martin",
+   "langues": [
+    "en"
+   ],
+   "sens": "hôpitaux, églises, rues et personnes au nom Martin",
+   "ecarte_si": [
+    "church",
+    "in-the-Fields",
+    "lane",
+    "parish",
+    "hospital",
+    "Louisiana",
+    "house martin"
+   ],
+   "garde_si": [
+    "Philipsburg",
+    "Caribbean",
+    "Sint Maarten",
+    "Simpson Bay"
+   ]
+  },
+  {
+   "mot": "SXM",
+   "langues": [
+    "en"
+   ],
+   "sens": "la radio SiriusXM, et l'aéroport qui sert toute l'île",
+   "ecarte_si": [
+    "SiriusXM",
+    "radio",
+    "Howard Stern",
+    "subscribers",
+    "stock",
+    "channel"
+   ],
+   "garde_si": [
+    "airport",
+    "Juliana",
+    "Sint Maarten",
+    "Philipsburg"
+   ]
+  },
+  {
+   "mot": "Philipsburg",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes de Pennsylvanie, du Montana et du New Jersey",
+   "ecarte_si": [
+    "Pennsylvania",
+    "Montana",
+    "New Jersey",
+    "Centre County",
+    "Phillipsburg",
+    "high school"
+   ],
+   "garde_si": [
+    "Sint Maarten",
+    "Caribbean",
+    "cruise",
+    "Front Street"
+   ]
+  },
+  {
+   "mot": "San Marino",
+   "langues": [
+    "en",
+    "es",
+    "it"
+   ],
+   "sens": "Saint-Marin, pays d'Europe au nom proche",
+   "ecarte_si": [
+    "Italy",
+    "Rimini",
+    "Titano",
+    "Eurovision",
+    "Grand Prix",
+    "California"
+   ],
+   "garde_si": [
+    "Sint Maarten",
+    "Philipsburg",
+    "Caribbean",
+    "Marigot"
+   ]
+  },
+  {
+   "mot": "سان مارتن",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la partie française ou le général San Martín",
+   "ecarte_si": [
+    "ماريغو",
+    "الفرنسية",
+    "الأرجنتين",
+    "سان مارينو"
+   ],
+   "garde_si": [
+    "فيليبسبورغ",
+    "الهولندية",
+    "الكاريبي",
+    "سيمبسون باي"
+   ]
+  },
+  {
+   "mot": "圣马丁",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la partie française, l'île entière ou des rues de ce nom",
+   "ecarte_si": [
+    "法属",
+    "马里戈",
+    "运河",
+    "圣马丁广场"
+   ],
+   "garde_si": [
+    "荷属",
+    "菲利普斯堡",
+    "加勒比",
+    "朱莉安娜机场"
+   ]
+  }
+ ],
+ "voisins": [
+  "AW",
+  "CW",
+  "NL"
+ ],
+ "a_part": [
+  "les avions qui survolent la plage de Maho",
+  "les croisières",
+  "les casinos",
+  "le carnaval",
+  "les ouragans vus comme récit de voyage"
+ ]
+}

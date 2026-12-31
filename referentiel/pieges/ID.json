@@ -1,0 +1,394 @@
+{
+ "code": "ID",
+ "surs": [
+  {
+   "mot": "Jakarta",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "雅加达",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ジャカルタ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "자카르타",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "جاكرتا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Джакарта",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nusantara capital",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nouvelle capitale"
+  },
+  {
+   "mot": "IKN",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nouvelle capitale"
+  },
+  {
+   "mot": "Surabaya",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bandung",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sulawesi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Kalimantan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "partie indonésienne de Bornéo"
+  },
+  {
+   "mot": "Aceh",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "DPR RI",
+   "langues": [
+    "id"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "PDI-P",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Partai Golkar",
+   "langues": [
+    "id"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Pertamina",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État"
+  },
+  {
+   "mot": "rupiah",
+   "langues": [
+    "id",
+    "en",
+    "de"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Danantara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fonds d'État"
+  },
+  {
+   "mot": "印尼",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "インドネシア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "إندونيسيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Jakarta",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement indonésien",
+   "piege": "Aussi la ville et sa province, et le siège du secrétariat de l'ASEAN"
+  },
+  {
+   "mot": "Senayan",
+   "langues": [
+    "id"
+   ],
+   "sens": "le Parlement",
+   "piege": "Aussi le quartier des stades et des centres commerciaux"
+  },
+  {
+   "mot": "Istana",
+   "langues": [
+    "id"
+   ],
+   "sens": "la présidence",
+   "piege": "« istana » veut dire « palais » : sert aussi en Malaisie et à Singapour"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Java",
+   "langues": [
+    "*"
+   ],
+   "sens": "langage informatique, café, île de Géorgie et danse",
+   "ecarte_si": [
+    "Oracle",
+    "JavaScript",
+    "developer",
+    "programming",
+    "coffee",
+    "Minecraft",
+    "update",
+    "bal musette"
+   ],
+   "garde_si": [
+    "Indonesia",
+    "Jakarta",
+    "volcano",
+    "Surabaya"
+   ]
+  },
+  {
+   "mot": "Bali",
+   "langues": [
+    "*"
+   ],
+   "sens": "souvent traité comme un pays ; aussi prénom, nom, ville d'Inde, du Cameroun et de Crète",
+   "ecarte_si": [
+    "Rajasthan",
+    "Pali",
+    "Cameroon",
+    "Crete",
+    "Bali Nyonga",
+    "smoothie",
+    "actor"
+   ],
+   "garde_si": [
+    "Indonesia",
+    "Denpasar",
+    "governor",
+    "tourists"
+   ]
+  },
+  {
+   "mot": "Sumatra",
+   "langues": [
+    "en"
+   ],
+   "sens": "tigre, café et orang-outan cités pour un zoo",
+   "ecarte_si": [
+    "zoo",
+    "coffee",
+    "café",
+    "tiger born",
+    "rhino",
+    "roast"
+   ],
+   "garde_si": [
+    "Indonesia",
+    "flood",
+    "Medan",
+    "earthquake"
+   ]
+  },
+  {
+   "mot": "indo",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "préfixe : indo-pacifique, indo-européen, et surnom",
+   "ecarte_si": [
+    "Indo-Pacific",
+    "indo-europeo",
+    "Indo-Pakistani",
+    "indo-china",
+    "Indo-Fijian",
+    "Indo-Canadian"
+   ],
+   "garde_si": [
+    "Indonesia",
+    "Yakarta",
+    "Jacarta",
+    "Indonesian"
+   ]
+  },
+  {
+   "mot": "印",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "« 印尼 » commence comme l'Inde (印)",
+   "ecarte_si": [
+    "印度",
+    "中印边境",
+    "印巴",
+    "印刷",
+    "新德里"
+   ],
+   "garde_si": [
+    "印尼",
+    "雅加达",
+    "爪哇",
+    "印尼政府"
+   ]
+  },
+  {
+   "mot": "Indonesia",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "les plats et les lieux d'Indonésie ailleurs",
+   "ecarte_si": [
+    "restaurante",
+    "rijsttafel",
+    "calle Indonesia",
+    "recipe",
+    "Little Indonesia"
+   ],
+   "garde_si": [
+    "Yakarta",
+    "gobierno",
+    "government",
+    "Jakarta"
+   ]
+  },
+  {
+   "mot": "Indian",
+   "langues": [
+    "en"
+   ],
+   "sens": "proximité avec « Indonesian » et « Indian Ocean »",
+   "ecarte_si": [
+    "India",
+    "New Delhi",
+    "Mumbai",
+    "rupee"
+   ],
+   "garde_si": [
+    "Indonesia",
+    "Jakarta",
+    "rupiah",
+    "Aceh"
+   ]
+  },
+  {
+   "mot": "DPR",
+   "langues": [
+    "en",
+    "id"
+   ],
+   "sens": "République populaire de Donetsk ou Corée du Nord",
+   "ecarte_si": [
+    "Donetsk",
+    "Luhansk",
+    "DPRK",
+    "Pyongyang",
+    "Kyiv"
+   ],
+   "garde_si": [
+    "Jakarta",
+    "Senayan",
+    "anggota",
+    "komisi"
+   ]
+  },
+  {
+   "mot": "Komodo",
+   "langues": [
+    "*"
+   ],
+   "sens": "dragon de zoo, logiciel de sécurité, mascottes",
+   "ecarte_si": [
+    "zoo",
+    "Comodo",
+    "antivirus",
+    "dragon born",
+    "exhibit",
+    "enclosure"
+   ],
+   "garde_si": [
+    "Indonesia",
+    "Flores",
+    "national park",
+    "Jakarta"
+   ]
+  }
+ ],
+ "voisins": [
+  "MY",
+  "TL",
+  "PH",
+  "SG",
+  "BN"
+ ],
+ "a_part": [
+  "le tourisme à Bali",
+  "le badminton",
+  "la cuisine",
+  "les volcans vus comme simple sujet de voyage"
+ ]
+}

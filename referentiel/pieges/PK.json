@@ -1,0 +1,396 @@
+{
+ "code": "PK",
+ "surs": [
+  {
+   "mot": "Islamabad",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Исламабад",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "إسلام آباد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "اسلام آباد",
+   "langues": [
+    "ur",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "伊斯兰堡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Karachi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Карачи",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Lahore",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Rawalpindi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du quartier général de l'armée"
+  },
+  {
+   "mot": "Peshawar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Quetta",
+   "langues": [
+    "en",
+    "fr",
+    "ur",
+    "de"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Faisalabad",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Gwadar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Khyber Pakhtunkhwa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Balochistan, Pakistan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "province précisée"
+  },
+  {
+   "mot": "Pakistan Tehreek-e-Insaf",
+   "langues": [
+    "en",
+    "ur"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "PML-N",
+   "langues": [
+    "en",
+    "ur"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Pakistan International Airlines",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie aérienne d'État"
+  },
+  {
+   "mot": "پاکستان",
+   "langues": [
+    "ur",
+    "fa"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Пакистан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "巴基斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "باكستان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Islamabad",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement pakistanais",
+   "piege": "Club de cricket Islamabad United."
+  },
+  {
+   "mot": "Rawalpindi",
+   "langues": [
+    "en",
+    "ur"
+   ],
+   "sens": "l'état-major de l'armée pakistanaise",
+   "piege": "Lieu fréquent de matchs de cricket."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Punjab",
+   "langues": [
+    "*"
+   ],
+   "sens": "le Pendjab indien, État voisin",
+   "ecarte_si": [
+    "Chandigarh",
+    "Amritsar",
+    "Ludhiana",
+    "AAP",
+    "Akali",
+    "Mohali",
+    "Indian"
+   ],
+   "garde_si": [
+    "Lahore",
+    "Pakistan",
+    "Multan",
+    "Rawalpindi"
+   ]
+  },
+  {
+   "mot": "Kashmir",
+   "langues": [
+    "*"
+   ],
+   "sens": "le Cachemire indien",
+   "ecarte_si": [
+    "Srinagar",
+    "Jammu",
+    "Indian-administered",
+    "cashmere",
+    "Delhi"
+   ],
+   "garde_si": [
+    "Muzaffarabad",
+    "Islamabad",
+    "Pakistan-administered",
+    "Pakistan"
+   ]
+  },
+  {
+   "mot": "Hyderabad",
+   "langues": [
+    "*"
+   ],
+   "sens": "la grande ville indienne d'Hyderabad",
+   "ecarte_si": [
+    "Telangana",
+    "India",
+    "Cyberabad",
+    "Sunrisers",
+    "Secunderabad",
+    "Tollywood"
+   ],
+   "garde_si": [
+    "Sindh",
+    "Karachi",
+    "Pakistan",
+    "Balochistan"
+   ]
+  },
+  {
+   "mot": "Paki",
+   "langues": [
+    "en"
+   ],
+   "sens": "insulte raciste au Royaume-Uni",
+   "ecarte_si": [
+    "slur",
+    "racist",
+    "abuse",
+    "insulte",
+    "hate"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Pakistani",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "la diaspora au Royaume-Uni ou les travailleurs dans le Golfe, faits divers",
+   "ecarte_si": [
+    "Bradford",
+    "Rochdale",
+    "grooming",
+    "British Pakistani",
+    "Dubai",
+    "court"
+   ],
+   "garde_si": [
+    "Islamabad",
+    "Pakistan government",
+    "PTI",
+    "Lahore"
+   ]
+  },
+  {
+   "mot": "Peshwa",
+   "langues": [
+    "en",
+    "hi",
+    "mr"
+   ],
+   "sens": "ressemblances : les Peshwa indiens et Peshawar",
+   "ecarte_si": [
+    "Maratha",
+    "Pune",
+    "history",
+    "Islamabad"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "quettabyte",
+   "langues": [
+    "en",
+    "it",
+    "*"
+   ],
+   "sens": "unité de mesure, prénoms et cafés ; « quetta » désigne aussi la ville",
+   "ecarte_si": [
+    "prefix",
+    "metric",
+    "quettabyte",
+    "unit"
+   ],
+   "garde_si": [
+    "Balochistan",
+    "blast",
+    "Pakistan",
+    "Islamabad"
+   ]
+  },
+  {
+   "mot": "Pakistan cricket",
+   "langues": [
+    "en",
+    "ur",
+    "hi"
+   ],
+   "sens": "l'équipe de cricket, qui relève du sport",
+   "ecarte_si": [
+    "ICC",
+    "T20",
+    "wicket",
+    "innings",
+    "PCB",
+    "Test match",
+    "Asia Cup"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Baloch",
+   "langues": [
+    "*"
+   ],
+   "sens": "les Baloutches d'Iran et le Sistan-Baloutchistan",
+   "ecarte_si": [
+    "Sistan",
+    "Zahedan",
+    "Iran",
+    "Saravan",
+    "Jaish al-Adl"
+   ],
+   "garde_si": [
+    "Quetta",
+    "Gwadar",
+    "Pakistan",
+    "Islamabad"
+   ]
+  },
+  {
+   "mot": "Lahori",
+   "langues": [
+    "en",
+    "ur",
+    "hi"
+   ],
+   "sens": "plats et enseignes de Lahore hors du Pakistan",
+   "ecarte_si": [
+    "restaurant",
+    "recipe",
+    "karahi",
+    "kitchen",
+    "Delhi"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "IN",
+  "AF",
+  "IR",
+  "CN"
+ ],
+ "a_part": [
+  "le cricket et le hockey",
+  "le squash",
+  "la cuisine",
+  "l'alpinisme au K2",
+  "les séries télévisées",
+  "les faits divers visant la diaspora"
+ ]
+}

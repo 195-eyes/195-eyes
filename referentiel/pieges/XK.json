@@ -1,0 +1,336 @@
+{
+ "code": "XK",
+ "surs": [
+  {
+   "mot": "Pristina",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Prishtinë",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Priština",
+   "langues": [
+    "sr",
+    "hr",
+    "cs"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Приштина",
+   "langues": [
+    "sr",
+    "ru",
+    "bg",
+    "mk"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Priştine",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بريشتينا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "普里什蒂纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Prizren",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mitrovica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville divisée du nord"
+  },
+  {
+   "mot": "Gjakova",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ferizaj",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gjilan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Zvečan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune du nord"
+  },
+  {
+   "mot": "Leposavić",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune du nord"
+  },
+  {
+   "mot": "Vetëvendosje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Trepça",
+   "langues": [
+    "sq",
+    "en"
+   ],
+   "quoi": "complexe minier"
+  },
+  {
+   "mot": "KFOR",
+   "langues": [
+    "*"
+   ],
+   "quoi": "force de l'OTAN au Kosovo"
+  },
+  {
+   "mot": "Kosova",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "nom du pays en albanais"
+  },
+  {
+   "mot": "Косово и Метохија",
+   "langues": [
+    "sr"
+   ],
+   "quoi": "nom serbe officiel"
+  },
+  {
+   "mot": "Косово",
+   "langues": [
+    "ru",
+    "sr",
+    "bg",
+    "mk"
+   ],
+   "quoi": "nom du pays en cyrillique"
+  },
+  {
+   "mot": "科索沃",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Pristina",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement kosovar",
+   "piege": "Pristina est aussi un adjectif dans d'autres langues (pristine en anglais)."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "pristine",
+   "langues": [
+    "en"
+   ],
+   "sens": "mot anglais signifiant intact, et non Pristina",
+   "ecarte_si": [
+    "beach",
+    "condition",
+    "wilderness",
+    "waters",
+    "forest",
+    "mint"
+   ],
+   "garde_si": [
+    "Kosovo",
+    "Serbia",
+    "Pristina",
+    "KFOR"
+   ]
+  },
+  {
+   "mot": "Kosovo Polje",
+   "langues": [
+    "*"
+   ],
+   "sens": "la bataille de 1389 et la mémoire serbe, hors actualité",
+   "ecarte_si": [
+    "1389",
+    "Vidovdan",
+    "médiéval",
+    "battle",
+    "poème",
+    "Ottoman"
+   ],
+   "garde_si": [
+    "KFOR",
+    "police",
+    "gouvernement",
+    "Mitrovica"
+   ]
+  },
+  {
+   "mot": "деревня Косово",
+   "langues": [
+    "ru",
+    "pl",
+    "uk"
+   ],
+   "sens": "villages appelés Kosovo ou Kosiv en Russie, Biélorussie ou Ukraine, et adverbe « de travers »",
+   "ecarte_si": [
+    "деревня",
+    "область",
+    "косо",
+    "посмотрел",
+    "Брестская",
+    "район"
+   ],
+   "garde_si": [
+    "Приштина",
+    "Сербия",
+    "Курти",
+    "КФОР"
+   ]
+  },
+  {
+   "mot": "Kosowo",
+   "langues": [
+    "pl",
+    "de"
+   ],
+   "sens": "villages polonais appelés Kosowo",
+   "ecarte_si": [
+    "gmina",
+    "powiat",
+    "województwo",
+    "Gostyń",
+    "wieś"
+   ],
+   "garde_si": [
+    "Prisztina",
+    "Serbia",
+    "KFOR",
+    "Mitrovica"
+   ]
+  },
+  {
+   "mot": "Kosova Mahallesi",
+   "langues": [
+    "tr",
+    "sq"
+   ],
+   "sens": "nom de famille, rues et quartiers turcs appelés Kosova",
+   "ecarte_si": [
+    "mahallesi",
+    "caddesi",
+    "Konya",
+    "okulu",
+    "sokak"
+   ],
+   "garde_si": [
+    "Priştine",
+    "Sırbistan",
+    "KFOR",
+    "Mitrovica"
+   ]
+  },
+  {
+   "mot": "Kosovo",
+   "langues": [
+    "cs",
+    "sk",
+    "sl",
+    "hr"
+   ],
+   "sens": "nom de famille ou hameau appelé Kosovo",
+   "ecarte_si": [
+    "obec",
+    "selo",
+    "Zagorje",
+    "Hodonín",
+    "naselje"
+   ],
+   "garde_si": [
+    "Priština",
+    "Srbija",
+    "KFOR",
+    "Mitrovica"
+   ]
+  },
+  {
+   "mot": "Trepca",
+   "langues": [
+    "pl",
+    "sk"
+   ],
+   "sens": "le village de Trepča ou des entreprises homonymes",
+   "ecarte_si": [
+    "gmina",
+    "Sanok",
+    "obec",
+    "wieś"
+   ],
+   "garde_si": [
+    "Mitrovica",
+    "mine",
+    "Kosovo",
+    "KFOR"
+   ]
+  }
+ ],
+ "voisins": [
+  "RS",
+  "AL",
+  "MK",
+  "ME"
+ ],
+ "a_part": [
+  "le judo",
+  "le football kosovar",
+  "les chanteuses d'origine kosovare",
+  "le festival Sunny Hill",
+  "les faits divers impliquant des Kosovars à l'étranger"
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "code": "NE",
+ "surs": [
+  {
+   "mot": "Niamey",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Zinder",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Maradi",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Agadez",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Tahoua",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Diffa",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Tillabéri",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Arlit",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville minière de l'uranium"
+  },
+  {
+   "mot": "Dogondoutchi",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Agadem",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "bassin pétrolier"
+  },
+  {
+   "mot": "Somaïr",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "société d'exploitation de l'uranium"
+  },
+  {
+   "mot": "Nigelec",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "société publique d'électricité"
+  },
+  {
+   "mot": "Sonidep",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "société publique pétrolière"
+  },
+  {
+   "mot": "نيامي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Niamey"
+  },
+  {
+   "mot": "أغاديز",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Agadez"
+  },
+  {
+   "mot": "尼亚美",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Niamey"
+  },
+  {
+   "mot": "尼日尔共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Ниамей",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Niamey"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Niamey",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement nigérien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Nigeria",
+   "langues": [
+    "*"
+   ],
+   "sens": "le Nigeria, pays voisin bien plus grand",
+   "ecarte_si": [
+    "Abuja",
+    "Lagos",
+    "Tinubu",
+    "Boko Haram Borno",
+    "naira",
+    "Kano",
+    "尼日利亚",
+    "نيجيريا"
+   ],
+   "garde_si": [
+    "Niamey",
+    "Niger",
+    "Agadez",
+    "Tiani"
+   ]
+  },
+  {
+   "mot": "Nigerian",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "nigérian, du Nigeria",
+   "ecarte_si": [
+    "Abuja",
+    "Lagos",
+    "naira",
+    "Tinubu",
+    "Nollywood",
+    "Afrobeats",
+    "Super Eagles"
+   ],
+   "garde_si": [
+    "Niamey",
+    "Niger junta",
+    "Agadez",
+    "Nigerien"
+   ]
+  },
+  {
+   "mot": "Nigerien",
+   "langues": [
+    "en"
+   ],
+   "sens": "adjectif du Niger, souvent confondu avec une coquille de « Nigerian »",
+   "ecarte_si": [
+    "Abuja",
+    "Lagos",
+    "naira",
+    "Tinubu",
+    "Nollywood"
+   ],
+   "garde_si": [
+    "Niamey",
+    "junta",
+    "uranium",
+    "Tiani"
+   ]
+  },
+  {
+   "mot": "Niger Delta",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "delta pétrolier du Nigeria",
+   "ecarte_si": [
+    "oil spill",
+    "Shell",
+    "Bayelsa",
+    "Port Harcourt",
+    "Rivers State",
+    "militants",
+    "pipeline"
+   ],
+   "garde_si": [
+    "Niamey",
+    "Agadem",
+    "uranium",
+    "Niger-Benin"
+   ]
+  },
+  {
+   "mot": "Niger State",
+   "langues": [
+    "en"
+   ],
+   "sens": "État du Nigeria",
+   "ecarte_si": [
+    "Minna",
+    "Bago",
+    "Nigeria",
+    "bandits",
+    "Kontagora",
+    "Suleja"
+   ],
+   "garde_si": [
+    "Niamey",
+    "Agadez",
+    "Tiani",
+    "Republic"
+   ]
+  },
+  {
+   "mot": "River Niger",
+   "langues": [
+    "en"
+   ],
+   "sens": "le fleuve, qui traverse aussi le Mali, la Guinée et le Nigeria",
+   "ecarte_si": [
+    "Onitsha",
+    "Lokoja",
+    "Bamako",
+    "boat",
+    "Second Niger Bridge",
+    "Asaba"
+   ],
+   "garde_si": [
+    "Niamey",
+    "Niger Republic",
+    "Tillabéri",
+    "Kandadji"
+   ]
+  },
+  {
+   "mot": "niger",
+   "langues": [
+    "*"
+   ],
+   "sens": "mot latin « noir » dans les noms d'espèces, et graine de niger",
+   "ecarte_si": [
+    "Aspergillus",
+    "Hyoscyamus",
+    "seed",
+    "fungus",
+    "mould",
+    "species",
+    "oiseaux"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Ténéré",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "it"
+   ],
+   "sens": "désert, mais aussi modèle de moto Yamaha",
+   "ecarte_si": [
+    "Yamaha",
+    "moto",
+    "700",
+    "trail",
+    "rally",
+    "essai"
+   ],
+   "garde_si": [
+    "Niger",
+    "Agadez",
+    "Bilma",
+    "migrants"
+   ]
+  },
+  {
+   "mot": "Gaya",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville d'Inde (Bodh Gaya) et mot indonésien « style »",
+   "ecarte_si": [
+    "Bihar",
+    "India",
+    "Buddha",
+    "gaya hidup",
+    "Bodh",
+    "Patna"
+   ],
+   "garde_si": [
+    "Niger",
+    "Dosso",
+    "Malanville",
+    "frontière"
+   ]
+  },
+  {
+   "mot": "Нигерия",
+   "langues": [
+    "ru"
+   ],
+   "sens": "le Nigeria",
+   "ecarte_si": [
+    "Абуджа",
+    "Лагос",
+    "Тинубу",
+    "найра",
+    "Боко харам Борно"
+   ],
+   "garde_si": [
+    "Ниамей",
+    "Нигер",
+    "хунта",
+    "уран"
+   ]
+  }
+ ],
+ "voisins": [
+  "NG",
+  "ML",
+  "BF",
+  "BJ",
+  "TD",
+  "DZ",
+  "LY"
+ ],
+ "a_part": [
+  "la Cure salée et le Gerewol",
+  "le désert comme destination",
+  "les girafes de Kouré",
+  "la lutte traditionnelle",
+  "la croix d'Agadez en bijouterie"
+ ]
+}

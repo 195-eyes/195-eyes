@@ -1,0 +1,358 @@
+{
+ "code": "GI",
+ "surs": [
+  {
+   "mot": "Government of Gibraltar",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "HM Government of Gibraltar",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Gobierno de Gibraltar",
+   "langues": [
+    "es"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Gibraltar Parliament",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Royal Gibraltar Police",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Gibraltarian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant"
+  },
+  {
+   "mot": "Gibraltarians",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitants"
+  },
+  {
+   "mot": "gibraltareño",
+   "langues": [
+    "es"
+   ],
+   "quoi": "habitant"
+  },
+  {
+   "mot": "llanito",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "habitant et parler local"
+  },
+  {
+   "mot": "GSLP",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Europa Point",
+   "langues": [
+    "en"
+   ],
+   "quoi": "pointe sud du territoire"
+  },
+  {
+   "mot": "The Convent Gibraltar",
+   "langues": [
+    "en"
+   ],
+   "quoi": "résidence du gouverneur"
+  },
+  {
+   "mot": "GBC Gibraltar",
+   "langues": [
+    "en"
+   ],
+   "quoi": "audiovisuel public"
+  },
+  {
+   "mot": "Gibraltar Chronicle",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
+  },
+  {
+   "mot": "Peñón de Gibraltar",
+   "langues": [
+    "es"
+   ],
+   "quoi": "le rocher et le territoire"
+  },
+  {
+   "mot": "rocher de Gibraltar",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le rocher et le territoire"
+  },
+  {
+   "mot": "直布罗陀政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "حكومة جبل طارق",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "власти Гибралтара",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "autorités"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "The Rock",
+   "langues": [
+    "en"
+   ],
+   "sens": "Gibraltar et ses autorités",
+   "piege": "surnom d'un acteur, prison d'Alcatraz, et autres rochers"
+  },
+  {
+   "mot": "el Peñón",
+   "langues": [
+    "es"
+   ],
+   "sens": "Gibraltar",
+   "piege": "peñón désigne d'autres rochers, comme ceux de la côte du Maroc"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Strait of Gibraltar",
+   "langues": [
+    "en"
+   ],
+   "sens": "le détroit, souvent à propos du Maroc et de l'Espagne",
+   "ecarte_si": [
+    "Morocco",
+    "Tangier",
+    "migrants",
+    "ferry",
+    "orcas",
+    "Tarifa"
+   ],
+   "garde_si": [
+    "Gibraltar government",
+    "Chief Minister",
+    "Gibraltarian",
+    "Picardo"
+   ]
+  },
+  {
+   "mot": "détroit de Gibraltar",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "de"
+   ],
+   "sens": "le détroit, sous ses noms traduits",
+   "ecarte_si": [
+    "estrecho",
+    "Meerenge",
+    "stretto",
+    "estreito",
+    "Maroc",
+    "orques",
+    "pateras"
+   ],
+   "garde_si": [
+    "gouvernement de Gibraltar",
+    "Gobierno de Gibraltar",
+    "governo di Gibilterra",
+    "governo de Gibraltar"
+   ]
+  },
+  {
+   "mot": "مضيق جبل طارق",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le détroit de Gibraltar",
+   "ecarte_si": [
+    "المغرب",
+    "طنجة",
+    "المهاجرين",
+    "العبور",
+    "الملاحة"
+   ],
+   "garde_si": [
+    "حكومة جبل طارق",
+    "بريطانيا",
+    "إسبانيا",
+    "بيكاردو"
+   ]
+  },
+  {
+   "mot": "直布罗陀海峡",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le détroit de Gibraltar",
+   "ecarte_si": [
+    "摩洛哥",
+    "航运",
+    "虎鲸",
+    "海军"
+   ],
+   "garde_si": [
+    "直布罗陀政府",
+    "首席部长",
+    "直布罗陀当局",
+    "皮卡多"
+   ]
+  },
+  {
+   "mot": "Campo de Gibraltar",
+   "langues": [
+    "es"
+   ],
+   "sens": "la comarque espagnole voisine",
+   "ecarte_si": [
+    "Algeciras",
+    "La Línea",
+    "narcotráfico",
+    "Cádiz",
+    "Junta de Andalucía"
+   ],
+   "garde_si": [
+    "Picardo",
+    "Gobierno de Gibraltar",
+    "Verja",
+    "gibraltareño"
+   ]
+  },
+  {
+   "mot": "جبل طارق",
+   "langues": [
+    "ar"
+   ],
+   "sens": "nom d'une personne (le mont, ou Jabal suivi de Tariq), ou le conquérant historique",
+   "ecarte_si": [
+    "طارق بن زياد",
+    "الأندلس",
+    "الفتح",
+    "تاريخ"
+   ],
+   "garde_si": [
+    "حكومة جبل طارق",
+    "بريطانيا",
+    "إسبانيا",
+    "بيكاردو"
+   ]
+  },
+  {
+   "mot": "Rock of Gibraltar",
+   "langues": [
+    "en"
+   ],
+   "sens": "image d'une chose très solide, et un cheval de course",
+   "ecarte_si": [
+    "solid as",
+    "like the",
+    "horse",
+    "stallion",
+    "Coolmore"
+   ],
+   "garde_si": [
+    "Gibraltar government",
+    "Chief Minister",
+    "Gibraltarian",
+    "Picardo"
+   ]
+  },
+  {
+   "mot": "Gibraltar",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "nom de famille, villes et rues d'autres pays, et une entreprise américaine",
+   "ecarte_si": [
+    "Gibraltar Industries",
+    "Michigan",
+    "Road",
+    "Nasdaq",
+    "Venezuela",
+    "Zulia"
+   ],
+   "garde_si": [
+    "Spain",
+    "Brexit",
+    "Chief Minister",
+    "Peñón"
+   ]
+  },
+  {
+   "mot": "Cebelitarık Boğazı",
+   "langues": [
+    "tr"
+   ],
+   "sens": "le détroit de Gibraltar",
+   "ecarte_si": [
+    "Boğazı",
+    "Fas",
+    "gemi",
+    "göçmen"
+   ],
+   "garde_si": [
+    "hükümeti",
+    "İspanya",
+    "Cebelitarık hükümeti",
+    "Picardo"
+   ]
+  }
+ ],
+ "voisins": [
+  "ES",
+  "GB",
+  "MA"
+ ],
+ "a_part": [
+  "les jeux en ligne et les sociétés enregistrées sur place",
+  "le trafic maritime et le ravitaillement des navires",
+  "les singes du rocher",
+  "le football des petites nations",
+  "le tourisme"
+ ]
+}

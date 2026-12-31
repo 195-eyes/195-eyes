@@ -1,0 +1,346 @@
+{
+ "code": "WS",
+ "surs": [
+  {
+   "mot": "Apia, Samoa",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "阿皮亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "アピア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Апиа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أبيا، ساموا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "萨摩亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays, à distinguer de 美属萨摩亚"
+  },
+  {
+   "mot": "Upolu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Savai'i",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande île"
+  },
+  {
+   "mot": "Savaii",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande île"
+  },
+  {
+   "mot": "Salelologa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Faleolo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport international"
+  },
+  {
+   "mot": "Mulinu'u",
+   "langues": [
+    "*"
+   ],
+   "quoi": "péninsule du Parlement"
+  },
+  {
+   "mot": "Fa'atuatua i le Atua Samoa ua Tasi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique FAST"
+  },
+  {
+   "mot": "Human Rights Protection Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique HRPP"
+  },
+  {
+   "mot": "Central Bank of Samoa",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Samoa Airways",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Land and Titles Court",
+   "langues": [
+    "en"
+   ],
+   "quoi": "tribunal des terres et des titres"
+  },
+  {
+   "mot": "Vailima",
+   "langues": [
+    "*"
+   ],
+   "quoi": "résidence du chef de l'État et bière locale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Apia",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement samoan",
+   "piege": "aussi une ville de Colombie, un prénom et un nom de famille"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "American Samoa",
+   "langues": [
+    "en"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Pago Pago",
+    "Tutuila",
+    "US territory",
+    "Congress",
+    "delegate",
+    "NFL",
+    "StarKist"
+   ],
+   "garde_si": [
+    "Apia",
+    "independent Samoa",
+    "Upolu",
+    "Savai'i"
+   ]
+  },
+  {
+   "mot": "Samoa américaines",
+   "langues": [
+    "fr"
+   ],
+   "sens": "territoire des États-Unis",
+   "ecarte_si": [
+    "Pago Pago",
+    "Tutuila",
+    "américain",
+    "Washington",
+    "thon"
+   ],
+   "garde_si": [
+    "Apia",
+    "Upolu",
+    "Savai'i",
+    "indépendantes"
+   ]
+  },
+  {
+   "mot": "ساموا الأمريكية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "territoire des États-Unis",
+   "ecarte_si": [
+    "باغو باغو",
+    "الولايات المتحدة",
+    "الأمريكية",
+    "الكونغرس"
+   ],
+   "garde_si": [
+    "أبيا",
+    "أوبولو",
+    "حكومة ساموا",
+    "رئيس وزراء ساموا"
+   ]
+  },
+  {
+   "mot": "Samoa, California",
+   "langues": [
+    "en"
+   ],
+   "sens": "un village de Californie",
+   "ecarte_si": [
+    "Humboldt",
+    "Eureka",
+    "California",
+    "Arcata",
+    "cookhouse"
+   ],
+   "garde_si": [
+    "Apia",
+    "Pacific",
+    "Upolu",
+    "prime minister"
+   ]
+  },
+  {
+   "mot": "Samoas",
+   "langues": [
+    "en"
+   ],
+   "sens": "des biscuits des scouts américaines",
+   "ecarte_si": [
+    "cookies",
+    "Girl Scout",
+    "caramel",
+    "coconut",
+    "bakery"
+   ],
+   "garde_si": [
+    "Apia",
+    "islanders",
+    "government",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Samos",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "tr",
+    "de"
+   ],
+   "sens": "l'île grecque de Samos",
+   "ecarte_si": [
+    "Greece",
+    "Grèce",
+    "Aegean",
+    "migrants",
+    "Vathy",
+    "Yunan",
+    "Turquie"
+   ],
+   "garde_si": [
+    "Samoa",
+    "Apia",
+    "Pacific",
+    "Upolu"
+   ]
+  },
+  {
+   "mot": "Apia",
+   "langues": [
+    "es",
+    "it",
+    "pl"
+   ],
+   "sens": "ville de Colombie, noms latins et voie Appienne",
+   "ecarte_si": [
+    "Risaralda",
+    "Colombia",
+    "Appia",
+    "via",
+    "alcalde",
+    "apiary"
+   ],
+   "garde_si": [
+    "Samoa",
+    "Upolu",
+    "Pacific",
+    "Samoan"
+   ]
+  },
+  {
+   "mot": "tala",
+   "langues": [
+    "*"
+   ],
+   "sens": "monnaie samoane, mais mot courant (parler en suédois, prénom, plaine)",
+   "ecarte_si": [
+    "Sweden",
+    "riksdag",
+    "actress",
+    "Turkish",
+    "forest",
+    "tala om"
+   ],
+   "garde_si": [
+    "Samoa",
+    "Apia",
+    "currency",
+    "exchange rate"
+   ]
+  },
+  {
+   "mot": "Samoan",
+   "langues": [
+    "en"
+   ],
+   "sens": "personnes d'origine samoane vivant ailleurs, surtout sportifs et catcheurs",
+   "ecarte_si": [
+    "wrestler",
+    "WWE",
+    "NFL",
+    "Auckland-born",
+    "actor",
+    "Utah",
+    "Hawaii"
+   ],
+   "garde_si": [
+    "Apia",
+    "Samoa government",
+    "prime minister",
+    "parliament"
+   ]
+  }
+ ],
+ "voisins": [
+  "TO",
+  "FJ"
+ ],
+ "a_part": [
+  "le rugby (Manu Samoa) et le netball",
+  "les sportifs et catcheurs d'origine samoane",
+  "les voyages et les traditions (tatouage, fale)",
+  "les cyclones brefs"
+ ]
+}

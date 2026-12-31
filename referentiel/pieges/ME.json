@@ -1,0 +1,319 @@
+{
+ "code": "ME",
+ "surs": [
+  {
+   "mot": "Podgorica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Подгорица",
+   "langues": [
+    "sr",
+    "ru",
+    "bg",
+    "mk"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بودغوريتشا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "波德戈里察",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Cetinje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale historique"
+  },
+  {
+   "mot": "Цетиње",
+   "langues": [
+    "sr"
+   ],
+   "quoi": "capitale historique"
+  },
+  {
+   "mot": "Nikšić",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Herceg Novi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Kotor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Budva",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "Ulcinj",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Pljevlja",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Bijelo Polje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Elektroprivreda Crne Gore",
+   "langues": [
+    "cnr",
+    "sr",
+    "en"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Crna Gora",
+   "langues": [
+    "cnr",
+    "sr",
+    "hr",
+    "sl"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Црна Гора",
+   "langues": [
+    "sr",
+    "mk"
+   ],
+   "quoi": "nom du pays en cyrillique"
+  },
+  {
+   "mot": "Черногория",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Karadağ Cumhuriyeti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays précisé"
+  },
+  {
+   "mot": "黑山共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays précisé"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Podgorica",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement monténégrin",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Montenegro",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille courant en Amérique latine, en Espagne, au Portugal et en Italie",
+   "ecarte_si": [
+    "alcalde",
+    "diputado",
+    "actriz",
+    "primeiro-ministro",
+    "Portugal",
+    "PSD",
+    "Lisboa",
+    "Colombia"
+   ],
+   "garde_si": [
+    "Podgorica",
+    "Balkans",
+    "Adriatic",
+    "NATO",
+    "EU accession"
+   ]
+  },
+  {
+   "mot": "Montenegro",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "villes du même nom en Colombie et au Brésil",
+   "ecarte_si": [
+    "Quindío",
+    "Armenia",
+    "Rio Grande do Sul",
+    "município",
+    "Porto Alegre",
+    "eje cafetero"
+   ],
+   "garde_si": [
+    "Podgorica",
+    "Balcanes",
+    "Bálcãs",
+    "adhésion"
+   ]
+  },
+  {
+   "mot": "Amaro Montenegro",
+   "langues": [
+    "*"
+   ],
+   "sens": "liqueur italienne",
+   "ecarte_si": [
+    "amaro",
+    "cocktail",
+    "liqueur",
+    "Bologne",
+    "bartender",
+    "recipe"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Karadağ",
+   "langues": [
+    "tr",
+    "az"
+   ],
+   "sens": "le mont Karadag, des districts et des noms de famille turcs ou azéris",
+   "ecarte_si": [
+    "Qaradağ",
+    "Bakü",
+    "Karaman",
+    "ilçe",
+    "Konya",
+    "volkan",
+    "dağı"
+   ],
+   "garde_si": [
+    "Podgorica",
+    "Balkan",
+    "Adriyatik",
+    "AB üyeliği"
+   ]
+  },
+  {
+   "mot": "黑山",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le district de Heishan en Chine et des montagnes noires ailleurs",
+   "ecarte_si": [
+    "辽宁",
+    "锦州",
+    "黑山县",
+    "黑山羊",
+    "黑山老妖"
+   ],
+   "garde_si": [
+    "波德戈里察",
+    "巴尔干",
+    "北约",
+    "欧盟"
+   ]
+  },
+  {
+   "mot": "الجبل الأسود",
+   "langues": [
+    "ar"
+   ],
+   "sens": "toute montagne noire, au Yémen, en Arabie ou ailleurs",
+   "ecarte_si": [
+    "اليمن",
+    "السعودية",
+    "قرية",
+    "تسلق",
+    "بركان",
+    "محافظة"
+   ],
+   "garde_si": [
+    "بودغوريتشا",
+    "البلقان",
+    "الناتو",
+    "الاتحاد الأوروبي"
+   ]
+  },
+  {
+   "mot": "Black Mountain",
+   "langues": [
+    "en"
+   ],
+   "sens": "lieux, collège et entreprises appelés Black Mountain",
+   "ecarte_si": [
+    "North Carolina",
+    "Belfast",
+    "college",
+    "trail",
+    "hike",
+    "Asheville"
+   ],
+   "garde_si": [
+    "Podgorica",
+    "Balkans",
+    "Adriatic",
+    "NATO"
+   ]
+  }
+ ],
+ "voisins": [
+  "RS",
+  "BA",
+  "AL",
+  "HR",
+  "XK"
+ ],
+ "a_part": [
+  "le water-polo et le handball",
+  "le tourisme sur la côte adriatique et les bouches de Kotor",
+  "les superyachts à Porto Montenegro",
+  "les clans mafieux de Kotor jugés comme faits divers"
+ ]
+}

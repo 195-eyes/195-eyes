@@ -1,0 +1,371 @@
+{
+ "code": "MP",
+ "surs": [
+  {
+   "mot": "Northern Mariana Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Îles Mariannes du Nord",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "北马里亚纳群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "北マリアナ諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Северные Марианские острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "جزر ماريانا الشمالية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "CNMI",
+   "langues": [
+    "en"
+   ],
+   "quoi": "sigle officiel du Commonwealth"
+  },
+  {
+   "mot": "塞班",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Saipan, île principale"
+  },
+  {
+   "mot": "サイパン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "Saipan"
+  },
+  {
+   "mot": "사이판",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "Saipan"
+  },
+  {
+   "mot": "Сайпан",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Saipan"
+  },
+  {
+   "mot": "سايبان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Saipan"
+  },
+  {
+   "mot": "Tinian",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "テニアン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "île de Tinian"
+  },
+  {
+   "mot": "Garapan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centre commercial de Saipan"
+  },
+  {
+   "mot": "Susupe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "village du tribunal"
+  },
+  {
+   "mot": "Chalan Kanoa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "Kagman",
+   "langues": [
+    "*"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "Anatahan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île volcanique"
+  },
+  {
+   "mot": "Marianas Visitors Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "office public du tourisme"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Saipan",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement des Mariannes du Nord",
+   "piege": "aussi une affaire du football irlandais de 2002 et le film qui la raconte"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Saipan",
+   "langues": [
+    "en"
+   ],
+   "sens": "la querelle de l'équipe d'Irlande de 2002 et le film du même nom",
+   "ecarte_si": [
+    "Keane",
+    "Ireland",
+    "World Cup",
+    "film",
+    "movie",
+    "McCarthy",
+    "FAI"
+   ],
+   "garde_si": [
+    "Marianas",
+    "CNMI",
+    "governor",
+    "Tinian"
+   ]
+  },
+  {
+   "mot": "Rota",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "la base navale de Rota en Andalousie (île Rota aussi aux Mariannes)",
+   "ecarte_si": [
+    "Cádiz",
+    "España",
+    "Spain",
+    "destructores",
+    "Morón",
+    "base naval",
+    "Andalucía"
+   ],
+   "garde_si": [
+    "CNMI",
+    "Marianas",
+    "Saipan",
+    "Tinian"
+   ]
+  },
+  {
+   "mot": "rota",
+   "langues": [
+    "en",
+    "pt",
+    "it",
+    "es"
+   ],
+   "sens": "tour de service, route ou feuille de route",
+   "ecarte_si": [
+    "shift",
+    "staff",
+    "schedule",
+    "duty",
+    "de colisão",
+    "rodoviária",
+    "Nino"
+   ],
+   "garde_si": [
+    "CNMI",
+    "Saipan",
+    "Tinian",
+    "Marianas"
+   ]
+  },
+  {
+   "mot": "Mariana",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "ville du Brésil (rupture de barrage de 2015) et prénom",
+   "ecarte_si": [
+    "Minas Gerais",
+    "Samarco",
+    "barragem",
+    "BHP",
+    "Vale",
+    "dam",
+    "actriz",
+    "Mortágua"
+   ],
+   "garde_si": [
+    "Northern Mariana",
+    "Saipan",
+    "CNMI",
+    "Tinian"
+   ]
+  },
+  {
+   "mot": "Mariana Trench",
+   "langues": [
+    "en"
+   ],
+   "sens": "la fosse des Mariannes, sujet de science",
+   "ecarte_si": [
+    "deepest",
+    "depth",
+    "Challenger Deep",
+    "submersible",
+    "ocean floor",
+    "species",
+    "Everest"
+   ],
+   "garde_si": [
+    "Saipan",
+    "governor",
+    "CNMI",
+    "residents"
+   ]
+  },
+  {
+   "mot": "Marianas Trench",
+   "langues": [
+    "en"
+   ],
+   "sens": "un groupe de musique canadien",
+   "ecarte_si": [
+    "band",
+    "tour",
+    "album",
+    "concert",
+    "Vancouver",
+    "single"
+   ],
+   "garde_si": [
+    "Saipan",
+    "governor",
+    "CNMI",
+    "Tinian"
+   ]
+  },
+  {
+   "mot": "Marianne",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "sens": "prénom et symbole de la République française",
+   "ecarte_si": [
+    "République",
+    "buste",
+    "timbre",
+    "hebdomadaire",
+    "magazine",
+    "Mme"
+   ],
+   "garde_si": [
+    "Saipan",
+    "Mariannes du Nord",
+    "Tinian",
+    "Pacifique"
+   ]
+  },
+  {
+   "mot": "Marianas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "prénom au pluriel et communes",
+   "ecarte_si": [
+    "Las Marianas",
+    "Argentina",
+    "barrio",
+    "Puerto Rico",
+    "Maricao"
+   ],
+   "garde_si": [
+    "Saipan",
+    "Islas del Norte",
+    "CNMI",
+    "Tinian"
+   ]
+  },
+  {
+   "mot": "Pagan",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "païen, nom de famille et île du même nom",
+   "ecarte_si": [
+    "festival",
+    "witch",
+    "ritual",
+    "Wicca",
+    "Myanmar",
+    "Bagan"
+   ],
+   "garde_si": [
+    "CNMI",
+    "Marianas",
+    "volcano",
+    "Saipan"
+   ]
+  }
+ ],
+ "voisins": [
+  "GU",
+  "FM"
+ ],
+ "a_part": [
+  "le tourisme, les casinos vus comme loisirs et la plongée",
+  "la mémoire de la guerre et des avions partis de Tinian",
+  "la fosse des Mariannes, les espèces des profondeurs",
+  "les typhons brefs"
+ ]
+}

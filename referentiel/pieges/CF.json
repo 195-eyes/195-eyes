@@ -1,0 +1,382 @@
+{
+ "code": "CF",
+ "surs": [
+  {
+   "mot": "Centrafrique",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "République centrafricaine",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Zentralafrikanische Republik",
+   "langues": [
+    "de"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Berbérati",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Bambari",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Bossangoa",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bangassou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du sud-est"
+  },
+  {
+   "mot": "Kaga-Bandoro",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ndélé",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Birao",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord-est"
+  },
+  {
+   "mot": "Bozoum",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Alindao",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "M'Poko",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "aéroport et rivière de la capitale"
+  },
+  {
+   "mot": "MINUSCA",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "mission de l'ONU dans le pays"
+  },
+  {
+   "mot": "Séléka",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "coalition armée"
+  },
+  {
+   "mot": "centrafricain",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "中非共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "أفريقيا الوسطى",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom arabe courant du pays"
+  },
+  {
+   "mot": "بانغي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Bangui"
+  },
+  {
+   "mot": "班吉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Bangui"
+  },
+  {
+   "mot": "Банги",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Bangui"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bangui",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement centrafricain",
+   "piege": "Bangui est aussi une ville des Philippines."
+  },
+  {
+   "mot": "palais de la Renaissance",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence à Bangui",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Bangui",
+   "langues": [
+    "en",
+    "tl"
+   ],
+   "sens": "ville des Philippines connue pour ses éoliennes",
+   "ecarte_si": [
+    "Ilocos",
+    "windmills",
+    "Philippines",
+    "Pagudpud",
+    "wind farm"
+   ],
+   "garde_si": [
+    "Central African",
+    "MINUSCA",
+    "Touadéra",
+    "Russia"
+   ]
+  },
+  {
+   "mot": "Central Africa",
+   "langues": [
+    "en"
+   ],
+   "sens": "la région d'Afrique centrale, pas le pays",
+   "ecarte_si": [
+    "region",
+    "ECCAS",
+    "forests",
+    "Congo Basin",
+    "CEMAC",
+    "across"
+   ],
+   "garde_si": [
+    "Republic",
+    "Bangui",
+    "MINUSCA",
+    "Touadéra"
+   ]
+  },
+  {
+   "mot": "Afrique centrale",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la région, avec plusieurs pays",
+   "ecarte_si": [
+    "sous-région",
+    "CEMAC",
+    "CEEAC",
+    "BEAC",
+    "bassin du Congo",
+    "Gabon"
+   ],
+   "garde_si": [
+    "Bangui",
+    "centrafricain",
+    "Touadéra",
+    "MINUSCA"
+   ]
+  },
+  {
+   "mot": "中非",
+   "langues": [
+    "zh"
+   ],
+   "sens": "aussi « Chine-Afrique » (China et Africa)",
+   "ecarte_si": [
+    "合作论坛",
+    "中非关系",
+    "中非合作",
+    "峰会",
+    "经贸",
+    "友好"
+   ],
+   "garde_si": [
+    "班吉",
+    "图瓦德拉",
+    "维和",
+    "中非共和国"
+   ]
+  },
+  {
+   "mot": "CAR",
+   "langues": [
+    "en"
+   ],
+   "sens": "voiture, ou sigle de nombreux organismes",
+   "ecarte_si": [
+    "car bomb",
+    "electric car",
+    "driver",
+    "crash",
+    "vehicle",
+    "Toyota"
+   ],
+   "garde_si": [
+    "Bangui",
+    "MINUSCA",
+    "Touadéra",
+    "rebels"
+   ]
+  },
+  {
+   "mot": "RCA",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "it"
+   ],
+   "sens": "marque, compagnie d'électronique ou assurance auto italienne",
+   "ecarte_si": [
+    "Records",
+    "label",
+    "Sony",
+    "assurance",
+    "assicurazione",
+    "auto",
+    "cable"
+   ],
+   "garde_si": [
+    "Bangui",
+    "Touadéra",
+    "MINUSCA",
+    "Centrafrique"
+   ]
+  },
+  {
+   "mot": "República Centroafricana",
+   "langues": [
+    "es"
+   ],
+   "sens": "à distinguer de Centroamérica",
+   "ecarte_si": [
+    "Centroamérica",
+    "SICA",
+    "Guatemala",
+    "Honduras",
+    "centroamericana"
+   ],
+   "garde_si": [
+    "Bangui",
+    "Touadéra",
+    "MINUSCA",
+    "África"
+   ]
+  },
+  {
+   "mot": "ЦАР",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "sens": "le tsar, écrit en capitales dans un titre",
+   "ecarte_si": [
+    "царь",
+    "Николай",
+    "император",
+    "Романовы",
+    "Грозный"
+   ],
+   "garde_si": [
+    "Банги",
+    "Африке",
+    "миротворцы",
+    "Туадера"
+   ]
+  }
+ ],
+ "voisins": [
+  "TD",
+  "SD",
+  "SS",
+  "CD",
+  "CG",
+  "CM",
+  "PH"
+ ],
+ "a_part": [
+  "les éléphants de Dzanga-Sangha",
+  "les chants polyphoniques aka",
+  "le basket féminin",
+  "les diamants comme récit d'aventure",
+  "le bitcoin traité comme curiosité financière"
+ ]
+}

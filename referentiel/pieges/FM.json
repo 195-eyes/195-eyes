@@ -1,0 +1,345 @@
+{
+ "code": "FM",
+ "surs": [
+  {
+   "mot": "Federated States of Micronesia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "États fédérés de Micronésie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "密克罗尼西亚联邦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "ミクロネシア連邦",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Федеративные Штаты Микронезии",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "ولايات ميكرونيسيا المتحدة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Palikir",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "帕利基尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Паликир",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "باليكير",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Pohnpei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État de la capitale"
+  },
+  {
+   "mot": "Chuuk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État le plus peuplé"
+  },
+  {
+   "mot": "Kosrae",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Weno",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville principale de Chuuk"
+  },
+  {
+   "mot": "Nan Madol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site archéologique"
+  },
+  {
+   "mot": "Colonia, Yap",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chef-lieu de Yap"
+  },
+  {
+   "mot": "FSM Congress",
+   "langues": [
+    "en"
+   ],
+   "quoi": "Parlement"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Palikir",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement micronésien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Micronesia",
+   "langues": [
+    "en",
+    "es",
+    "it"
+   ],
+   "sens": "la région entière, avec Guam, Palaos, Marshall, Kiribati, Nauru et Mariannes",
+   "ecarte_si": [
+    "region",
+    "Guam",
+    "Palau",
+    "Marshall",
+    "Marianas",
+    "Melanesia",
+    "Polynesia",
+    "Micronesian Games"
+   ],
+   "garde_si": [
+    "Federated States",
+    "Pohnpei",
+    "Chuuk",
+    "Palikir",
+    "FSM"
+   ]
+  },
+  {
+   "mot": "Micronésie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la région du Pacifique, pas seulement l'État",
+   "ecarte_si": [
+    "région",
+    "Guam",
+    "Palaos",
+    "Mélanésie",
+    "Polynésie",
+    "archipels"
+   ],
+   "garde_si": [
+    "États fédérés",
+    "Palikir",
+    "Pohnpei",
+    "Chuuk"
+   ]
+  },
+  {
+   "mot": "FM",
+   "langues": [
+    "*"
+   ],
+   "sens": "la radio en modulation de fréquence et des sigles (ministre des Finances)",
+   "ecarte_si": [
+    "radio",
+    "station",
+    "MHz",
+    "frequency",
+    "finance minister",
+    "foreign minister",
+    "Football Manager"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "FSM",
+   "langues": [
+    "*"
+   ],
+   "sens": "automate fini, Monstre en spaghettis volant et autres sigles",
+   "ecarte_si": [
+    "Spaghetti Monster",
+    "finite state",
+    "Pastafarian",
+    "field service",
+    "management"
+   ],
+   "garde_si": [
+    "Pohnpei",
+    "Chuuk",
+    "Palikir",
+    "Micronesia"
+   ]
+  },
+  {
+   "mot": "Yap",
+   "langues": [
+    "en"
+   ],
+   "sens": "japper en anglais, nom de famille en Asie du Sud-Est, application de paiement",
+   "ecarte_si": [
+    "dog",
+    "Singapore",
+    "Malaysia",
+    "Datuk",
+    "app",
+    "payment",
+    "Philippines",
+    "actor"
+   ],
+   "garde_si": [
+    "Micronesia",
+    "Colonia",
+    "stone money",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Kolonia",
+   "langues": [
+    "pl",
+    "de",
+    "id",
+    "ru"
+   ],
+   "sens": "« colonie » ou Cologne dans plusieurs langues",
+   "ecarte_si": [
+    "Köln",
+    "penal",
+    "karna",
+    "kolonialisme",
+    "letnia",
+    "Kolonia Karna",
+    "Warszawa"
+   ],
+   "garde_si": [
+    "Pohnpei",
+    "Micronesia",
+    "Pacific",
+    "Palikir"
+   ]
+  },
+  {
+   "mot": "truk",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "camion en indonésien (et ancien nom de Chuuk)",
+   "ecarte_si": [
+    "kecelakaan",
+    "sopir",
+    "muatan",
+    "tol",
+    "sampah",
+    "polisi",
+    "pasir"
+   ],
+   "garde_si": [
+    "Chuuk",
+    "lagoon",
+    "Micronesia",
+    "wreck"
+   ]
+  },
+  {
+   "mot": "Chuck",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom et pièce de viande",
+   "ecarte_si": [
+    "Norris",
+    "Schumer",
+    "beef",
+    "senator",
+    "Berry",
+    "roast"
+   ],
+   "garde_si": [
+    "Chuuk",
+    "Micronesia",
+    "Weno",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Ponape",
+   "langues": [
+    "es",
+    "de",
+    "pt"
+   ],
+   "sens": "ancien nom de Pohnpei, proche de noms de commerces",
+   "ecarte_si": [
+    "restaurant",
+    "hotel",
+    "barco",
+    "Schiff",
+    "ship name"
+   ],
+   "garde_si": [
+    "Micronesia",
+    "Pohnpei",
+    "Carolinas",
+    "Karolinen"
+   ]
+  }
+ ],
+ "voisins": [
+  "PW",
+  "MH",
+  "GU"
+ ],
+ "a_part": [
+  "les épaves du lagon de Chuuk et la plongée",
+  "les monnaies de pierre de Yap, citées à propos de l'argent ou des cryptomonnaies",
+  "le site de Nan Madol comme mystère archéologique",
+  "les typhons brefs"
+ ]
+}

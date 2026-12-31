@@ -1,0 +1,303 @@
+{
+ "code": "LI",
+ "surs": [
+  {
+   "mot": "Vaduz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Fürstentum Liechtenstein",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principauté de Liechtenstein",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principality of Liechtenstein",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principado de Liechtenstein",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "إمارة ليختنشتاين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "列支敦士登公国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "Княжество Лихтенштейн",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "Schaan",
+   "langues": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "quoi": "commune principale"
+  },
+  {
+   "mot": "Triesen",
+   "langues": [
+    "de"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Triesenberg",
+   "langues": [
+    "de"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Ruggell",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Gamprin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Vaterländische Union",
+   "langues": [
+    "de"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Fortschrittliche Bürgerpartei",
+   "langues": [
+    "de"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "LGT Bank",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque de la famille princière"
+  },
+  {
+   "mot": "Liechtensteinische Landesbank",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "quoi": "banque publique"
+  },
+  {
+   "mot": "FL-Regierung",
+   "langues": [
+    "de"
+   ],
+   "quoi": "le gouvernement"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Vaduz",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement du Liechtenstein",
+   "piege": "le club FC Vaduz, qui joue dans le championnat suisse"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Lichtenstein",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille, et un peintre du pop art",
+   "ecarte_si": [
+    "painting",
+    "Roy",
+    "pop art",
+    "auction",
+    "museum",
+    "Mr",
+    "exhibition"
+   ],
+   "garde_si": [
+    "Vaduz",
+    "Fürstentum",
+    "principality",
+    "Prince Alois"
+   ]
+  },
+  {
+   "mot": "Lichtenstein",
+   "langues": [
+    "de"
+   ],
+   "sens": "ville de Saxe et château du Wurtemberg",
+   "ecarte_si": [
+    "Sachsen",
+    "Schloss Lichtenstein",
+    "Reutlingen",
+    "Landkreis",
+    "Zwickau"
+   ],
+   "garde_si": [
+    "Vaduz",
+    "Fürstentum",
+    "Erbprinz",
+    "Landtag Liechtenstein"
+   ]
+  },
+  {
+   "mot": "Liechtenstein",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "nom d'une ancienne famille et de ses palais à Vienne",
+   "ecarte_si": [
+    "Palais Liechtenstein",
+    "Wien",
+    "Vienna",
+    "Gartenpalais",
+    "museum",
+    "Mödling"
+   ],
+   "garde_si": [
+    "Vaduz",
+    "Fürstentum",
+    "principality",
+    "Erbprinz"
+   ]
+  },
+  {
+   "mot": "Liechtensteinklamm",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "gorge touristique en Autriche",
+   "ecarte_si": [
+    "Salzburg",
+    "Pongau",
+    "St. Johann",
+    "Wanderung",
+    "hike"
+   ],
+   "garde_si": [
+    "Vaduz",
+    "Fürstentum",
+    "principality",
+    "Erbprinz"
+   ]
+  },
+  {
+   "mot": "FC Vaduz",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club de football, qui joue en Suisse",
+   "ecarte_si": [
+    "Super League",
+    "Challenge League",
+    "football",
+    "Tor",
+    "match"
+   ],
+   "garde_si": [
+    "Regierung",
+    "gouvernement",
+    "government",
+    "Vaduz"
+   ]
+  },
+  {
+   "mot": "Liechtenstein",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "nom de famille porté hors du pays",
+   "ecarte_si": [
+    "professor",
+    "lawyer",
+    "Dr",
+    "author",
+    "CEO"
+   ],
+   "garde_si": [
+    "Vaduz",
+    "principality",
+    "Fürstentum",
+    "prince"
+   ]
+  },
+  {
+   "mot": "Ліхтенштейн",
+   "langues": [
+    "uk",
+    "ru"
+   ],
+   "sens": "nom de famille",
+   "ecarte_si": [
+    "профессор",
+    "художник",
+    "актёр",
+    "адвокат"
+   ],
+   "garde_si": [
+    "Вадуц",
+    "княжество",
+    "князівство",
+    "правительство Лихтенштейна"
+   ]
+  }
+ ],
+ "voisins": [
+  "CH",
+  "AT"
+ ],
+ "a_part": [
+  "les sociétés et fondations simplement enregistrées au Liechtenstein",
+  "le ski",
+  "les timbres",
+  "l'équipe nationale de football",
+  "le tourisme"
+ ]
+}

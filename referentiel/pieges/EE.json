@@ -1,0 +1,329 @@
+{
+ "code": "EE",
+ "surs": [
+  {
+   "mot": "Eesti",
+   "langues": [
+    "et",
+    "fi"
+   ],
+   "quoi": "le pays en estonien"
+  },
+  {
+   "mot": "Tallinna",
+   "langues": [
+    "et",
+    "fi"
+   ],
+   "quoi": "la capitale, forme locale"
+  },
+  {
+   "mot": "Tallinn",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Tartu Ülikool",
+   "langues": [
+    "et"
+   ],
+   "quoi": "université"
+  },
+  {
+   "mot": "Narva-Jõesuu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station balnéaire près de la frontière russe"
+  },
+  {
+   "mot": "Pärnu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville balnéaire"
+  },
+  {
+   "mot": "Saaremaa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande île"
+  },
+  {
+   "mot": "Hiiumaa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Ida-Virumaa",
+   "langues": [
+    "et",
+    "en",
+    "ru"
+   ],
+   "quoi": "région russophone"
+  },
+  {
+   "mot": "Riigikogu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Eesti Pank",
+   "langues": [
+    "et",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Kaitseliit",
+   "langues": [
+    "et",
+    "en"
+   ],
+   "quoi": "ligue de défense"
+  },
+  {
+   "mot": "Reformierakond",
+   "langues": [
+    "et"
+   ],
+   "quoi": "parti de la Réforme"
+  },
+  {
+   "mot": "Keskerakond",
+   "langues": [
+    "et"
+   ],
+   "quoi": "parti du Centre"
+  },
+  {
+   "mot": "Elering",
+   "langues": [
+    "*"
+   ],
+   "quoi": "réseau électrique public"
+  },
+  {
+   "mot": "Eesti Energia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "Эстония",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "爱沙尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "إستونيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Εσθονία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Estonya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Igaunija",
+   "langues": [
+    "lv"
+   ],
+   "quoi": "le nom du pays en letton"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tallinn",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement estonien",
+   "piege": "le Manuel de Tallinn sur le droit du cyberespace"
+  },
+  {
+   "mot": "Toompea",
+   "langues": [
+    "et",
+    "en"
+   ],
+   "sens": "le Parlement et le gouvernement",
+   "piege": ""
+  },
+  {
+   "mot": "Stenbocki maja",
+   "langues": [
+    "et"
+   ],
+   "sens": "le siège du gouvernement",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Estonia",
+   "langues": [
+    "en",
+    "sv",
+    "es"
+   ],
+   "sens": "le ferry Estonia naufragé en 1994",
+   "ecarte_si": [
+    "ferry",
+    "naufrage",
+    "wreck",
+    "sinking",
+    "Baltic disaster",
+    "färjan",
+    "haveri",
+    "survivors"
+   ],
+   "garde_si": [
+    "Tallinn",
+    "government",
+    "parliament",
+    "Riigikogu",
+    "prime minister"
+   ]
+  },
+  {
+   "mot": "Ester",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "sv"
+   ],
+   "sens": "prénom et composé chimique",
+   "ecarte_si": [
+    "señora",
+    "química",
+    "ester etílico",
+    "reina Ester",
+    "actriz",
+    "huracán"
+   ],
+   "garde_si": [
+    "Estonia",
+    "Tallin",
+    "estonio",
+    "báltico"
+   ]
+  },
+  {
+   "mot": "Austria",
+   "langues": [
+    "es",
+    "pt",
+    "en",
+    "tr",
+    "*"
+   ],
+   "sens": "l'Autriche, confondue avec l'Estonie dans les listes (Estonie, Estland et Österreich, Eastern)",
+   "ecarte_si": [
+    "Vienna",
+    "Viena",
+    "Wien",
+    "Österreich",
+    "Austrian",
+    "النمسا"
+   ],
+   "garde_si": [
+    "Tallinn",
+    "Estonia",
+    "Estland",
+    "Эстония"
+   ]
+  },
+  {
+   "mot": "Narva",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque d'ampoules et noms de rues ou de villages en Suède, en Inde et ailleurs",
+   "ecarte_si": [
+    "lamp",
+    "bulb",
+    "lighting",
+    "Narvavägen",
+    "Satara",
+    "headlight"
+   ],
+   "garde_si": [
+    "Estonia",
+    "Estonian",
+    "Estonie",
+    "border",
+    "Russia",
+    "Ivangorod"
+   ]
+  },
+  {
+   "mot": "Tartu",
+   "langues": [
+    "*"
+   ],
+   "sens": "sauce tartare et mot proche en plusieurs langues",
+   "ecarte_si": [
+    "tartare",
+    "tartufo",
+    "sauce",
+    "recette",
+    "recipe",
+    "truffle"
+   ],
+   "garde_si": [
+    "Estonia",
+    "Estonian",
+    "Tallinn",
+    "university"
+   ]
+  }
+ ],
+ "voisins": [
+  "LV",
+  "LT",
+  "FI",
+  "AT",
+  "RU"
+ ],
+ "a_part": [
+  "le numérique et la carte d'identité électronique vus comme modèle",
+  "la musique et les fêtes de chant",
+  "les voyages dans la vieille ville",
+  "le décathlon, le tennis et le rallye",
+  "les touristes étrangers en fête à la capitale"
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "code": "LC",
+ "surs": [
+  {
+   "mot": "Gros Islet",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Anse La Raye",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "Dennery",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village de la côte est"
+  },
+  {
+   "mot": "Micoud",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "Hewanorra",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "aéroport international"
+  },
+  {
+   "mot": "Gros Piton",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "quoi": "sommet emblématique"
+  },
+  {
+   "mot": "Rodney Bay",
+   "langues": [
+    "en"
+   ],
+   "quoi": "baie touristique"
+  },
+  {
+   "mot": "LUCELEC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie d'électricité"
+  },
+  {
+   "mot": "Saint Lucia Labour Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Saint Lucian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "saint-lucien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "santalucense",
+   "langues": [
+    "es"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "圣卢西亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سانت لوسيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сент-Люсия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "セントルシア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "세인트루시아",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Castries",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de Sainte-Lucie",
+   "piege": "Castries est aussi une commune de l'Hérault et un nom de famille"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Santa Lucia",
+   "langues": [
+    "it",
+    "es",
+    "en",
+    "de"
+   ],
+   "sens": "chanson napolitaine, quartier de Naples et nombreux villages",
+   "ecarte_si": [
+    "canzone",
+    "Napoli",
+    "Siracusa",
+    "borgo",
+    "chiesa",
+    "gondola"
+   ],
+   "garde_si": [
+    "Castries",
+    "Caribbean",
+    "Saint Lucian",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Santa Lucía",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes d'Uruguay, des Canaries, du Guatemala et fête",
+   "ecarte_si": [
+    "Cotzumalguapa",
+    "Canelones",
+    "Gran Canaria",
+    "fiesta",
+    "parroquia",
+    "río Santa Lucía"
+   ],
+   "garde_si": [
+    "Castries",
+    "Caribe",
+    "santalucense",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Lucia",
+   "langues": [
+    "de",
+    "sv",
+    "en",
+    "it"
+   ],
+   "sens": "fête de la Sainte-Lucie, le 13 décembre",
+   "ecarte_si": [
+    "Lucia Day",
+    "Luciafest",
+    "Schweden",
+    "Sankta",
+    "procession",
+    "candles",
+    "saffron"
+   ],
+   "garde_si": [
+    "Castries",
+    "Caribbean",
+    "Saint Lucian",
+    "Piton"
+   ]
+  },
+  {
+   "mot": "St Lucia",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier universitaire de Brisbane",
+   "ecarte_si": [
+    "Brisbane",
+    "Queensland",
+    "UQ campus",
+    "Toowong"
+   ],
+   "garde_si": [
+    "Castries",
+    "Caribbean",
+    "Pierre government",
+    "Saint Lucian"
+   ]
+  },
+  {
+   "mot": "St Lucia",
+   "langues": [
+    "en",
+    "af"
+   ],
+   "sens": "ville et estuaire d'Afrique du Sud",
+   "ecarte_si": [
+    "KwaZulu-Natal",
+    "hippo",
+    "iSimangaliso",
+    "estuary",
+    "South Africa"
+   ],
+   "garde_si": [
+    "Castries",
+    "Caribbean",
+    "Saint Lucian",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "St. Lucie",
+   "langues": [
+    "en"
+   ],
+   "sens": "comté et fleuve de Floride",
+   "ecarte_si": [
+    "Florida",
+    "Port St. Lucie",
+    "County",
+    "Mets",
+    "Treasure Coast",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Castries",
+    "Caribbean",
+    "Saint Lucian",
+    "Piton"
+   ]
+  },
+  {
+   "mot": "Castries",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "commune de l'Hérault et nom de famille",
+   "ecarte_si": [
+    "Hérault",
+    "Montpellier",
+    "château",
+    "métropole",
+    "duc de"
+   ],
+   "garde_si": [
+    "Sainte-Lucie",
+    "Caraïbes",
+    "saint-lucien",
+    "port"
+   ]
+  },
+  {
+   "mot": "Soufrière",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "volcan de Guadeloupe et volcan de Saint-Vincent",
+   "ecarte_si": [
+    "Guadeloupe",
+    "Basse-Terre",
+    "Saint-Vincent",
+    "éruption",
+    "Kingstown",
+    "Montserrat"
+   ],
+   "garde_si": [
+    "Sainte-Lucie",
+    "Pitons",
+    "Castries",
+    "Saint Lucia"
+   ]
+  },
+  {
+   "mot": "Vieux Fort",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "Vieux-Fort en Guadeloupe et au Québec",
+   "ecarte_si": [
+    "Guadeloupe",
+    "Québec",
+    "Basse-Côte-Nord",
+    "commune"
+   ],
+   "garde_si": [
+    "Saint Lucia",
+    "Castries",
+    "Hewanorra",
+    "Saint Lucian"
+   ]
+  },
+  {
+   "mot": "Canaries",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "les îles Canaries, village homonyme à Sainte-Lucie",
+   "ecarte_si": [
+    "Spain",
+    "Tenerife",
+    "Lanzarote",
+    "migrants",
+    "canari",
+    "birds"
+   ],
+   "garde_si": [
+    "Saint Lucia",
+    "Anse La Raye",
+    "Soufrière district",
+    "Castries"
+   ]
+  },
+  {
+   "mot": "Choiseul",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "nom de famille français et île des Salomon",
+   "ecarte_si": [
+    "duc",
+    "hôtel de Choiseul",
+    "Solomon Islands",
+    "Praslin"
+   ],
+   "garde_si": [
+    "Saint Lucia",
+    "Laborie",
+    "Castries",
+    "Saint Lucian"
+   ]
+  },
+  {
+   "mot": "UWP",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle d'autres partis et d'applications Windows",
+   "ecarte_si": [
+    "Windows",
+    "app",
+    "Microsoft",
+    "Universal Platform",
+    "Dominica"
+   ],
+   "garde_si": [
+    "Saint Lucia",
+    "Castries",
+    "opposition",
+    "Chastanet"
+   ]
+  }
+ ],
+ "voisins": [
+  "VC",
+  "DM",
+  "BB"
+ ],
+ "a_part": [
+  "les Pitons et les plages",
+  "les lunes de miel et l'hôtellerie",
+  "le festival de jazz",
+  "les athlètes",
+  "le cricket",
+  "les prix Nobel célébrés comme culture"
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "code": "TN",
+ "surs": [
+  {
+   "mot": "تونس العاصمة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "صفاقس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "ولاية سوسة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "القيروان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "بنزرت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "قابس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "قفصة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "bassin minier"
+  },
+  {
+   "mot": "القصرين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'intérieur"
+  },
+  {
+   "mot": "سيدي بوزيد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'intérieur"
+  },
+  {
+   "mot": "جربة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sfax",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Sousse",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Kairouan",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bizerte",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Djerba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Kasserine",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville de l'intérieur"
+  },
+  {
+   "mot": "Sidi Bouzid",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de l'intérieur"
+  },
+  {
+   "mot": "قصر قرطاج",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "الاتحاد العام التونسي للشغل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "centrale syndicale"
+  },
+  {
+   "mot": "UGTT",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "centrale syndicale"
+  },
+  {
+   "mot": "dinar tunisien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "突尼斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays et de la capitale"
+  },
+  {
+   "mot": "Тунис",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "תוניסיה",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tunis",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement tunisien",
+   "piege": "prénom et patronyme dans quelques pays"
+  },
+  {
+   "mot": "Carthage",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "la présidence tunisienne",
+   "piege": "villes américaines et cité antique"
+  },
+  {
+   "mot": "قرطاج",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence",
+   "piege": "aussi un festival et la cité antique"
+  },
+  {
+   "mot": "La Kasbah",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement tunisien",
+   "piege": "d'autres villes ont une casbah"
+  },
+  {
+   "mot": "القصبة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement tunisien",
+   "piege": "mot qui veut dire citadelle ou roseau"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Carthage",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "villes américaines, université et cité antique",
+   "ecarte_si": [
+    "Texas",
+    "Missouri",
+    "Illinois",
+    "Carthage College",
+    "Mississippi",
+    "Punic",
+    "Hannibal",
+    "county"
+   ],
+   "garde_si": [
+    "Tunisia",
+    "Tunisie",
+    "palais",
+    "présidence"
+   ]
+  },
+  {
+   "mot": "casbah",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "vieilles villes d'autres pays et noms de bars",
+   "ecarte_si": [
+    "Alger",
+    "Algiers",
+    "Tanger",
+    "Rock the Casbah",
+    "The Clash",
+    "nightclub",
+    "Oudayas",
+    "Dellys"
+   ],
+   "garde_si": [
+    "Tunis",
+    "gouvernement",
+    "Tunisie",
+    "La Kasbah"
+   ]
+  },
+  {
+   "mot": "Monastir",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville de Sardaigne, ancien nom de Bitola et mot pour monastère",
+   "ecarte_si": [
+    "Sardegna",
+    "Cagliari",
+    "Bitola",
+    "Manastır",
+    "Macedonia",
+    "monastère",
+    "monaster"
+   ],
+   "garde_si": [
+    "Tunisie",
+    "Tunisia",
+    "Sousse",
+    "aéroport"
+   ]
+  },
+  {
+   "mot": "A Night in Tunisia",
+   "langues": [
+    "en"
+   ],
+   "sens": "standard de jazz",
+   "ecarte_si": [
+    "jazz",
+    "bebop",
+    "quartet",
+    "album",
+    "saxophone",
+    "trumpet",
+    "concert",
+    "standard"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "salade tunisienne et crochet tunisien",
+   "langues": [
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "plat et technique de tricot",
+   "ecarte_si": [
+    "recette",
+    "crochet",
+    "salade",
+    "sandwich",
+    "Häkeln",
+    "tricot",
+    "ganchillo",
+    "fricassé"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Tunis",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "patronyme et prénom, et races ovines",
+   "ecarte_si": [
+    "Tunis sheep",
+    "brebis",
+    "mouton",
+    "breed",
+    "Tunis Act",
+    "Dr. Tunis"
+   ],
+   "garde_si": [
+    "Tunisia",
+    "Tunisie",
+    "Túnez",
+    "Carthage"
+   ]
+  },
+  {
+   "mot": "النهضة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "mot qui veut dire renaissance : barrage éthiopien, clubs et partis d'autres pays",
+   "ecarte_si": [
+    "سد النهضة",
+    "إثيوبيا",
+    "نادي النهضة",
+    "النهضة السعودي",
+    "عصر النهضة",
+    "ميدان النهضة",
+    "نهضة بركان"
+   ],
+   "garde_si": [
+    "تونس",
+    "التونسية",
+    "حركة النهضة التونسية",
+    "البرلمان التونسي"
+   ]
+  },
+  {
+   "mot": "thon et « tunny »",
+   "langues": [
+    "de",
+    "nl"
+   ],
+   "sens": "mots proches, thon et tonneau",
+   "ecarte_si": [
+    "Thunfisch",
+    "tuna",
+    "tonijn",
+    "recipe",
+    "Fang",
+    "Quote"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "سوسة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "charançon et carie",
+   "ecarte_si": [
+    "سوسة النخيل",
+    "النخيل الحمراء",
+    "مكافحة",
+    "آفة",
+    "المزارعين",
+    "تسوس"
+   ],
+   "garde_si": [
+    "تونس",
+    "ولاية سوسة",
+    "الساحل",
+    "المهدية"
+   ]
+  }
+ ],
+ "voisins": [
+  "DZ",
+  "LY",
+  "MA"
+ ],
+ "a_part": [
+  "le tourisme balnéaire et à Djerba",
+  "le sport, en particulier la sélection de football et le tennis",
+  "les tournages et festivals"
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "code": "FI",
+ "surs": [
+  {
+   "mot": "Suomen tasavalta",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "la république de Finlande"
+  },
+  {
+   "mot": "Eduskunta",
+   "langues": [
+    "fi",
+    "en"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Tampere",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Turku",
+   "langues": [
+    "fi",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Oulu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rovaniemi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale de la Laponie finlandaise"
+  },
+  {
+   "mot": "Espoo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville voisine de la capitale"
+  },
+  {
+   "mot": "Valtioneuvosto",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "le gouvernement"
+  },
+  {
+   "mot": "Kansaneläkelaitos",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "sécurité sociale"
+  },
+  {
+   "mot": "Suomen Pankki",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Perussuomalaiset",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "parti des Finlandais"
+  },
+  {
+   "mot": "Kokoomus",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "parti de la Coalition nationale"
+  },
+  {
+   "mot": "Puolustusvoimat",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "forces de défense"
+  },
+  {
+   "mot": "Fingrid",
+   "langues": [
+    "*"
+   ],
+   "quoi": "réseau électrique public"
+  },
+  {
+   "mot": "Fortum",
+   "langues": [
+    "*"
+   ],
+   "quoi": "énergéticien à majorité publique"
+  },
+  {
+   "mot": "Olkiluoto",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Ahvenanmaa",
+   "langues": [
+    "fi"
+   ],
+   "quoi": "les îles d'Åland"
+  },
+  {
+   "mot": "Финляндия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "芬兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "فنلندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Φινλανδία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Soome",
+   "langues": [
+    "et"
+   ],
+   "quoi": "le nom du pays en estonien"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Helsinki",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement finlandais",
+   "piege": "Acte final et commission d'Helsinki sur les droits humains"
+  },
+  {
+   "mot": "Mäntyniemi",
+   "langues": [
+    "fi"
+   ],
+   "sens": "la présidence",
+   "piege": "aussi un nom de famille et de lieux-dits"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Helsinki",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "ru"
+   ],
+   "sens": "les accords et les organisations d'Helsinki",
+   "ecarte_si": [
+    "Accords d'Helsinki",
+    "Final Act",
+    "Helsinki Commission",
+    "Helsinki Committee",
+    "OSCE",
+    "human rights group",
+    "Helsinki Watch",
+    "Déclaration d'Helsinki"
+   ],
+   "garde_si": [
+    "Finland",
+    "Finnish",
+    "Finlande",
+    "Eduskunta"
+   ]
+  },
+  {
+   "mot": "finlandisation",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "ru"
+   ],
+   "sens": "la mise sous influence d'un pays par un voisin, souvent à propos d'un autre",
+   "ecarte_si": [
+    "Ukraine",
+    "neutralité imposée",
+    "Taiwan",
+    "modèle",
+    "scénario",
+    "Géorgie"
+   ],
+   "garde_si": [
+    "Helsinki",
+    "gouvernement finlandais",
+    "Eduskunta",
+    "frontière finlandaise"
+   ]
+  },
+  {
+   "mot": "Finlandia",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de vodka, poème musical et noms de salles",
+   "ecarte_si": [
+    "vodka",
+    "poème symphonique",
+    "orchestre",
+    "symphonic",
+    "brand",
+    "Trophy",
+    "Brown-Forman"
+   ],
+   "garde_si": [
+    "Helsinki",
+    "gobierno",
+    "parlamento",
+    "Eduskunta",
+    "OTAN"
+   ]
+  },
+  {
+   "mot": "Finley",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille, prénom et villes des États-Unis",
+   "ecarte_si": [
+    "Finn",
+    "police",
+    "coach",
+    "school",
+    "North Dakota",
+    "actor",
+    "baby"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Finn",
+   "langues": [
+    "en"
+   ],
+   "sens": "prénom, et un personnage de fiction",
+   "ecarte_si": [
+    "Huckleberry",
+    "series",
+    "season",
+    "actor",
+    "character",
+    "baby name"
+   ],
+   "garde_si": [
+    "Helsinki",
+    "Finland",
+    "Finnish",
+    "Eduskunta"
+   ]
+  },
+  {
+   "mot": "Fin",
+   "langues": [
+    "fr",
+    "es",
+    "en"
+   ],
+   "sens": "« fin », « aileron » ou abréviation de « finance »",
+   "ecarte_si": [
+    "shark",
+    "fin de semana",
+    "la fin de",
+    "Fin Min",
+    "finance minister",
+    "surfboard"
+   ],
+   "garde_si": [
+    "Finland",
+    "Helsinki",
+    "Finnish",
+    "Eduskunta"
+   ]
+  },
+  {
+   "mot": "Lapland",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "la Laponie, partagée avec la Suède, la Norvège et la Russie",
+   "ecarte_si": [
+    "Kiruna",
+    "Sweden",
+    "Norway",
+    "Abisko",
+    "Murmansk",
+    "UK theme park"
+   ],
+   "garde_si": [
+    "Rovaniemi",
+    "Finland",
+    "Finnish",
+    "Finlande"
+   ]
+  },
+  {
+   "mot": "suomi",
+   "langues": [
+    "fi"
+   ],
+   "sens": "un lac et des lieux nommés Suomi au Minnesota et au Michigan",
+   "ecarte_si": [
+    "Minnesota",
+    "Michigan",
+    "college",
+    "lake resort",
+    "Ontario",
+    "Suomi NPP satellite"
+   ],
+   "garde_si": [
+    "Helsinki",
+    "hallitus",
+    "Eduskunta",
+    "Suomen"
+   ]
+  }
+ ],
+ "voisins": [
+  "SE",
+  "EE",
+  "NO",
+  "RU"
+ ],
+ "a_part": [
+  "le hockey sur glace, le rallye et la course automobile",
+  "le père Noël en Laponie et les voyages d'hiver",
+  "le sauna",
+  "le métal et l'Eurovision",
+  "les classements du bonheur et de l'école",
+  "les jeux vidéo"
+ ]
+}

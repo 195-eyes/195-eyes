@@ -1,0 +1,561 @@
+{
+ "code": "GB",
+ "surs": [
+  {
+   "mot": "Downing Street",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège du Premier ministre"
+  },
+  {
+   "mot": "唐宁街",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Downing Street"
+  },
+  {
+   "mot": "داونينغ ستريت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Downing Street"
+  },
+  {
+   "mot": "Даунинг-стрит",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Downing Street"
+  },
+  {
+   "mot": "Buckingham Palace",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "résidence royale"
+  },
+  {
+   "mot": "白金汉宫",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Buckingham Palace"
+  },
+  {
+   "mot": "Scotland Yard",
+   "langues": [
+    "*"
+   ],
+   "quoi": "police de Londres"
+  },
+  {
+   "mot": "Holyrood",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement écossais"
+  },
+  {
+   "mot": "Senedd",
+   "langues": [
+    "en",
+    "cy"
+   ],
+   "quoi": "parlement gallois"
+  },
+  {
+   "mot": "Stormont",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement d'Irlande du Nord"
+  },
+  {
+   "mot": "HMRC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "administration fiscale"
+  },
+  {
+   "mot": "Bank of England",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "livre sterling",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الجنيه الإسترليني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "英镑",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Tory",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "quoi": "parti conservateur"
+  },
+  {
+   "mot": "Plaid Cymru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti gallois"
+  },
+  {
+   "mot": "Reform UK",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "GCHQ",
+   "langues": [
+    "*"
+   ],
+   "quoi": "renseignement électronique"
+  },
+  {
+   "mot": "MI5",
+   "langues": [
+    "*"
+   ],
+   "quoi": "renseignement intérieur"
+  },
+  {
+   "mot": "Ofcom",
+   "langues": [
+    "en"
+   ],
+   "quoi": "régulateur des médias et télécoms"
+  },
+  {
+   "mot": "NHS England",
+   "langues": [
+    "en"
+   ],
+   "quoi": "service public de santé"
+  },
+  {
+   "mot": "Merseyside",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région de Liverpool"
+  },
+  {
+   "mot": "英国政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement britannique"
+  },
+  {
+   "mot": "Великобритания",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Royaume-Uni"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "London",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement britannique",
+   "piege": "London en Ontario, et la place financière"
+  },
+  {
+   "mot": "Londres",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement britannique",
+   "piege": "le traité ou la conférence de Londres, la Bourse des métaux"
+  },
+  {
+   "mot": "Westminster",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le parlement et le gouvernement",
+   "piege": "ville du Colorado, abbaye, et concours canin de Westminster à New York"
+  },
+  {
+   "mot": "Whitehall",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'administration britannique",
+   "piege": "villes des États-Unis nommées Whitehall"
+  },
+  {
+   "mot": "Downing Street",
+   "langues": [
+    "*"
+   ],
+   "sens": "le Premier ministre",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "London, Ontario",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la ville canadienne",
+   "ecarte_si": [
+    "Ontario",
+    "OPP",
+    "Western University",
+    "Middlesex",
+    "Sarnia"
+   ],
+   "garde_si": [
+    "UK",
+    "British",
+    "England",
+    "Downing Street"
+   ]
+  },
+  {
+   "mot": "New England",
+   "langues": [
+    "en"
+   ],
+   "sens": "la région du nord-est des États-Unis",
+   "ecarte_si": [
+    "Patriots",
+    "Massachusetts",
+    "Boston",
+    "Maine",
+    "NFL",
+    "Vermont"
+   ],
+   "garde_si": [
+    "England",
+    "British",
+    "Westminster",
+    "Britain"
+   ]
+  },
+  {
+   "mot": "England",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et équipes sportives",
+   "ecarte_si": [
+    "cricket",
+    "Six Nations",
+    "Three Lions",
+    "Richie",
+    "Mr",
+    "Test match"
+   ],
+   "garde_si": [
+    "government",
+    "Parliament",
+    "Prime Minister",
+    "NHS England"
+   ]
+  },
+  {
+   "mot": "Britannia",
+   "langues": [
+    "en",
+    "it",
+    "es"
+   ],
+   "sens": "navire, restaurant, et la Britannia Arms",
+   "ecarte_si": [
+    "cruise ship",
+    "P&O",
+    "restaurant",
+    "hotel",
+    "yacht"
+   ],
+   "garde_si": [
+    "government",
+    "parliament",
+    "Downing Street",
+    "Britain"
+   ]
+  },
+  {
+   "mot": "British Columbia",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la province canadienne",
+   "ecarte_si": [
+    "Vancouver",
+    "Victoria",
+    "B.C.",
+    "Premier",
+    "wildfire",
+    "Canada"
+   ],
+   "garde_si": [
+    "UK government",
+    "London",
+    "Britain",
+    "Royaume-Uni"
+   ]
+  },
+  {
+   "mot": "British Virgin Islands",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "territoire compté à part",
+   "ecarte_si": [
+    "Tortola",
+    "offshore",
+    "BVI",
+    "Road Town"
+   ],
+   "garde_si": [
+    "Downing Street",
+    "UK government",
+    "Britain",
+    "Reino Unido"
+   ]
+  },
+  {
+   "mot": "English breakfast",
+   "langues": [
+    "en"
+   ],
+   "sens": "objets « anglais » : petit déjeuner, crème, muffin",
+   "ecarte_si": [
+    "recipe",
+    "muffin",
+    "tea",
+    "crème anglaise",
+    "bulldog",
+    "English Premier League"
+   ],
+   "garde_si": [
+    "England",
+    "government",
+    "Britain",
+    "UK government"
+   ]
+  },
+  {
+   "mot": "Angleterre",
+   "langues": [
+    "fr"
+   ],
+   "sens": "nom d'hôtels, et le cap ou la « crème anglaise »",
+   "ecarte_si": [
+    "hôtel d'Angleterre",
+    "recette",
+    "crème anglaise",
+    "jardin à l'anglaise"
+   ],
+   "garde_si": [
+    "Londres",
+    "gouvernement britannique",
+    "Downing Street",
+    "Royaume-Uni"
+   ]
+  },
+  {
+   "mot": "York",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "York aux États-Unis, New York et nom de famille",
+   "ecarte_si": [
+    "New York",
+    "Pennsylvania",
+    "York County",
+    "Nebraska",
+    "Maine"
+   ],
+   "garde_si": [
+    "Yorkshire",
+    "North Yorkshire",
+    "England",
+    "Britain"
+   ]
+  },
+  {
+   "mot": "Yorkshire terrier",
+   "langues": [
+    "*"
+   ],
+   "sens": "le chien, et le pudding",
+   "ecarte_si": [
+    "dog",
+    "puppy",
+    "chien",
+    "perro",
+    "pudding",
+    "recipe"
+   ],
+   "garde_si": [
+    "England",
+    "Leeds",
+    "police",
+    "Britain"
+   ]
+  },
+  {
+   "mot": "Manchester",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville du New Hampshire, nom de clubs et adjectif",
+   "ecarte_si": [
+    "New Hampshire",
+    "Connecticut",
+    "Manchester United",
+    "transfer",
+    "Jamaica"
+   ],
+   "garde_si": [
+    "Greater Manchester",
+    "England",
+    "mayor Burnham",
+    "Britain"
+   ]
+  },
+  {
+   "mot": "Inglaterra",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "l'équipe de football ou la Nouvelle-Angleterre",
+   "ecarte_si": [
+    "Nueva Inglaterra",
+    "Nova Inglaterra",
+    "selección",
+    "seleção",
+    "Mundial",
+    "gol"
+   ],
+   "garde_si": [
+    "Londres",
+    "gobierno británico",
+    "governo britânico",
+    "Reino Unido"
+   ]
+  },
+  {
+   "mot": "Wales",
+   "langues": [
+    "en"
+   ],
+   "sens": "les baleines mal écrites, New South Wales et nom de famille",
+   "ecarte_si": [
+    "New South Wales",
+    "Sydney",
+    "NSW",
+    "Jimmy Wales",
+    "Prince of Wales Island"
+   ],
+   "garde_si": [
+    "Cardiff",
+    "Welsh",
+    "Senedd",
+    "Britain"
+   ]
+  },
+  {
+   "mot": "英国短毛猫",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le chat British shorthair",
+   "ecarte_si": [
+    "猫",
+    "宠物",
+    "喂养",
+    "品种"
+   ],
+   "garde_si": [
+    "英国政府",
+    "首相",
+    "伦敦",
+    "唐宁街"
+   ]
+  },
+  {
+   "mot": "İngiliz anahtarı",
+   "langues": [
+    "tr"
+   ],
+   "sens": "la clé à molette",
+   "ecarte_si": [
+    "tamir",
+    "alet",
+    "somun",
+    "usta"
+   ],
+   "garde_si": [
+    "İngiltere",
+    "Londra",
+    "Başbakan",
+    "Birleşik Krallık"
+   ]
+  }
+ ],
+ "voisins": [
+  "IE",
+  "IM",
+  "JE",
+  "GG",
+  "GI",
+  "FR",
+  "US"
+ ],
+ "a_part": [
+  "la Premier League et les clubs",
+  "le cricket et le rugby",
+  "la famille royale dans la presse people",
+  "la musique et les séries",
+  "les faits divers locaux",
+  "le tourisme"
+ ]
+}

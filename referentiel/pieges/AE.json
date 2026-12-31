@@ -1,0 +1,433 @@
+{
+ "code": "AE",
+ "surs": [
+  {
+   "mot": "أبوظبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "دبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "الشارقة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "عجمان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "رأس الخيمة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "الفجيرة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "أم القيوين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "Abu Dhabi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Dubaï",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Dubai",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "id"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Sharjah",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "Ras al-Khaimah",
+   "langues": [
+    "*"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "Fujairah",
+   "langues": [
+    "*"
+   ],
+   "quoi": "émirat"
+  },
+  {
+   "mot": "Jebel Ali",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "ADNOC",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Mubadala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fonds souverain"
+  },
+  {
+   "mot": "وام",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "agence de presse officielle"
+  },
+  {
+   "mot": "阿联酋",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "迪拜",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "ОАЭ",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Дубай",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "איחוד האמירויות",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Birleşik Arap Emirlikleri",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Uni Emirat Arab",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Abou Dhabi",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement des Émirats",
+   "piege": ""
+  },
+  {
+   "mot": "Abu Dhabi",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement des Émirats",
+   "piege": "désigne aussi le seul émirat et ses entreprises"
+  },
+  {
+   "mot": "أبوظبي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement des Émirats",
+   "piege": ""
+  },
+  {
+   "mot": "قصر الوطن",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le pouvoir présidentiel",
+   "piege": "sert aussi de lieu de visite"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Emirates",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "compagnie aérienne, stade et coupe de Londres",
+   "ecarte_si": [
+    "Arsenal",
+    "Emirates Stadium",
+    "FA Cup",
+    "flight",
+    "vols",
+    "airline",
+    "A380",
+    "sponsor"
+   ],
+   "garde_si": [
+    "UAE",
+    "Abu Dhabi",
+    "government",
+    "sheikh"
+   ]
+  },
+  {
+   "mot": "émirat",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "tout autre émirat, ancien ou proclamé par un groupe",
+   "ecarte_si": [
+    "émirat islamique",
+    "Talibans",
+    "Afghanistan",
+    "Caucase",
+    "califat",
+    "Cordoue",
+    "Emirat Islamic"
+   ],
+   "garde_si": [
+    "Dubaï",
+    "Abou Dhabi",
+    "Charjah",
+    "émirati"
+   ]
+  },
+  {
+   "mot": "Dubai chocolate",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "sens": "tablette à la pistache vendue partout",
+   "ecarte_si": [
+    "Schokolade",
+    "chocolat",
+    "chocolate",
+    "pistache",
+    "Pistazien",
+    "recipe",
+    "Lidl",
+    "kunafa"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "مصدر",
+   "langues": [
+    "ar"
+   ],
+   "sens": "mot qui veut dire source, et nom d'une société d'énergie",
+   "ecarte_si": [
+    "مصدر أمني",
+    "مصدر مسؤول",
+    "مصدر مطلع",
+    "وقال مصدر",
+    "كشف مصدر",
+    "مصدر طبي"
+   ],
+   "garde_si": [
+    "أبوظبي",
+    "الإماراتية",
+    "للطاقة المتجددة",
+    "الطاقة النظيفة"
+   ]
+  },
+  {
+   "mot": "الإمارات",
+   "langues": [
+    "ar"
+   ],
+   "sens": "quartiers et rues, et anciennes principautés",
+   "ecarte_si": [
+    "حي الإمارات",
+    "طيران الإمارات",
+    "استاد",
+    "شارع الإمارات",
+    "الإمارات الصليبية",
+    "الإمارة"
+   ],
+   "garde_si": [
+    "أبوظبي",
+    "دبي",
+    "الإماراتي",
+    "رئيس الدولة"
+   ]
+  },
+  {
+   "mot": "o Dubai brasileiro",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "image du luxe pour d'autres villes",
+   "ecarte_si": [
+    "the Dubai of",
+    "Dubái de",
+    "Dubai brasileira",
+    "Balneário Camboriú",
+    "like Dubai",
+    "style",
+    "próxima Dubái"
+   ],
+   "garde_si": [
+    "Emirates",
+    "UAE",
+    "sheikh",
+    "Emirados"
+   ]
+  },
+  {
+   "mot": "Al Ain",
+   "langues": [
+    "fr",
+    "en",
+    "ar"
+   ],
+   "sens": "ville des Émirats mais aussi mot arabe pour œil et source",
+   "ecarte_si": [
+    "عين الحلوة",
+    "Ain el-Hilweh",
+    "Ain Draham",
+    "Aïn",
+    "Ain département",
+    "عين شمس",
+    "رأس العين"
+   ],
+   "garde_si": [
+    "Emirates",
+    "UAE",
+    "Abu Dhabi",
+    "الإمارات"
+   ]
+  },
+  {
+   "mot": "dirham",
+   "langues": [
+    "*"
+   ],
+   "sens": "monnaie aussi du Maroc et subdivision ailleurs",
+   "ecarte_si": [
+    "Maroc",
+    "Morocco",
+    "MAD",
+    "المغربي",
+    "Bank Al-Maghrib",
+    "Libyan",
+    "Qatari",
+    "somoni"
+   ],
+   "garde_si": [
+    "UAE",
+    "AED",
+    "émirati",
+    "Dubai"
+   ]
+  },
+  {
+   "mot": "sharjah shake",
+   "langues": [
+    "en",
+    "hi"
+   ],
+   "sens": "boisson du Kerala",
+   "ecarte_si": [
+    "shake",
+    "recipe",
+    "banana",
+    "Kerala",
+    "Kozhikode",
+    "juice"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "SA",
+  "OM",
+  "QA"
+ ],
+ "a_part": [
+  "le tourisme, le luxe et les célébrités de passage",
+  "le sport accueilli à Dubaï et Abou Dhabi",
+  "les salons et conférences, vus par les participants étrangers",
+  "les expatriés dans les faits divers"
+ ]
+}

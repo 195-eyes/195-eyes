@@ -1,0 +1,396 @@
+{
+ "code": "SO",
+ "surs": [
+  {
+   "mot": "Mogadiscio",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mogadishu",
+   "langues": [
+    "en",
+    "de",
+    "id",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mogadíscio",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "مقديشو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Могадишо",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "摩加迪沙",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mogadişu",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Muqdisho",
+   "langues": [
+    "so"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kismayo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port du sud"
+  },
+  {
+   "mot": "Baidoa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Beledweyne",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Galkayo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Puntland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Garowe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale du Puntland"
+  },
+  {
+   "mot": "Bosaso",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Galmudug",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Hirshabelle",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Jubaland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État fédéré"
+  },
+  {
+   "mot": "Villa Somalia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "SONNA",
+   "langues": [
+    "en",
+    "so",
+    "ar"
+   ],
+   "quoi": "agence de presse officielle"
+  },
+  {
+   "mot": "AUSSOM",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "mission de l'Union africaine dans le pays"
+  },
+  {
+   "mot": "Soomaaliya",
+   "langues": [
+    "so"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Mogadiscio",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "sens": "le gouvernement fédéral somalien",
+   "piege": ""
+  },
+  {
+   "mot": "Mogadishu",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement fédéral somalien",
+   "piege": ""
+  },
+  {
+   "mot": "Villa Somalia",
+   "langues": [
+    "*"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  },
+  {
+   "mot": "مقديشو",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement fédéral somalien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Somaliland",
+   "langues": [
+    "*"
+   ],
+   "sens": "territoire du nord qui se dit indépendant, avec sa propre capitale (Hargeisa) ; à ne pas confondre avec la Somalie",
+   "ecarte_si": [
+    "Hargeisa",
+    "Berbera",
+    "Hargeysa",
+    "recognition",
+    "reconnaissance",
+    "independence"
+   ],
+   "garde_si": [
+    "Mogadishu",
+    "Mogadiscio",
+    "Somalia says",
+    "sovereignty",
+    "federal government"
+   ]
+  },
+  {
+   "mot": "Somali Region",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "région Somali d'Éthiopie",
+   "ecarte_si": [
+    "Jijiga",
+    "Ogaden",
+    "Ethiopia",
+    "Éthiopie",
+    "Oromia",
+    "Addis"
+   ],
+   "garde_si": [
+    "Mogadishu",
+    "Somalia",
+    "Mogadiscio",
+    "Somalie"
+   ]
+  },
+  {
+   "mot": "الشباب",
+   "langues": [
+    "ar"
+   ],
+   "sens": "« les jeunes » et de nombreux clubs sportifs nommés Al-Shabab",
+   "ecarte_si": [
+    "نادي",
+    "دوري",
+    "مباراة",
+    "وزارة الشباب",
+    "الرياض",
+    "الأهلي",
+    "بطالة"
+   ],
+   "garde_si": [
+    "الصومال",
+    "مقديشو",
+    "حركة الشباب",
+    "الصومالي"
+   ]
+  },
+  {
+   "mot": "Al-Shabab",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de"
+   ],
+   "sens": "club de football saoudien, émirati ou koweïtien ; aussi le groupe armé somalien",
+   "ecarte_si": [
+    "league",
+    "club",
+    "match",
+    "coach",
+    "transfer",
+    "Riyadh",
+    "goal",
+    "striker"
+   ],
+   "garde_si": [
+    "Somalia",
+    "Mogadishu",
+    "militants",
+    "airstrike",
+    "Kenya"
+   ]
+  },
+  {
+   "mot": "Juba",
+   "langues": [
+    "*"
+   ],
+   "sens": "capitale du Soudan du Sud ; la Juba est aussi un fleuve somalien",
+   "ecarte_si": [
+    "South Sudan",
+    "Soudan du Sud",
+    "جوبا",
+    "SPLM"
+   ],
+   "garde_si": [
+    "Jubaland",
+    "Kismayo",
+    "Somalia",
+    "Gedo"
+   ]
+  },
+  {
+   "mot": "Somali",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "chat somali, race de chat à poil long",
+   "ecarte_si": [
+    "chat",
+    "cat",
+    "breed",
+    "kitten",
+    "race",
+    "Katze"
+   ],
+   "garde_si": [
+    "Somalie",
+    "Somalia",
+    "Mogadiscio",
+    "Mogadishu"
+   ]
+  },
+  {
+   "mot": "Somali",
+   "langues": [
+    "en",
+    "sv",
+    "no",
+    "de",
+    "nl"
+   ],
+   "sens": "communauté somalienne à l'étranger (Minnesota, Suède, Royaume-Uni)",
+   "ecarte_si": [
+    "Minnesota",
+    "Minneapolis",
+    "Sweden",
+    "Ohio",
+    "London",
+    "community centre",
+    "fraud trial"
+   ],
+   "garde_si": [
+    "Somalia",
+    "Mogadishu",
+    "deportation flight",
+    "remittances"
+   ]
+  },
+  {
+   "mot": "so",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "pt"
+   ],
+   "sens": "mot très courant ; le code SO ne doit jamais être lu comme un pays",
+   "ecarte_si": [
+    "so far",
+    "so much",
+    "so what",
+    "so wird"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "DJ",
+  "ET",
+  "KE"
+ ],
+ "a_part": [
+  "pirates dans des films et des jeux",
+  "mannequins et athlètes d'origine somalienne",
+  "communauté somalienne à l'étranger dans des faits divers",
+  "cuisine somalienne"
+ ]
+}

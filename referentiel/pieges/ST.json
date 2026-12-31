@@ -1,0 +1,412 @@
+{
+ "code": "ST",
+ "surs": [
+  {
+   "mot": "São Tomé e Príncipe",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sao Tome and Principe",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Santo Tomé y Príncipe",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ساو تومي وبرينسيبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сан-Томе и Принсипи",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "圣多美和普林西比",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "santoméen",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "são-tomense",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "santomense",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "MLSTP",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Mé-Zóchi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Lembá District",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "distrito de Caué",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Pico Cão Grande",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aiguille volcanique"
+  },
+  {
+   "mot": "Ilhéu das Rolas",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "îlot sur l'équateur"
+  },
+  {
+   "mot": "Roça Sundy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plantation de l'île de Príncipe"
+  },
+  {
+   "mot": "STP-Press",
+   "langues": [
+    "*"
+   ],
+   "quoi": "agence de presse"
+  },
+  {
+   "mot": "Téla Nón",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal en ligne"
+  },
+  {
+   "mot": "STP Airways",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "dobra santoméenne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "São Tomé",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "sens": "le gouvernement santoméen",
+   "piege": "nom porté aussi par des villes du Brésil et un quartier en Inde"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "São Tomé",
+   "langues": [
+    "pt"
+   ],
+   "sens": "villes et lieux du Brésil, cap, saint Thomas",
+   "ecarte_si": [
+    "São Tomé das Letras",
+    "Cabo de São Tomé",
+    "paróquia",
+    "Minas Gerais",
+    "Paraná",
+    "Mylapore",
+    "Chennai"
+   ],
+   "garde_si": [
+    "Príncipe",
+    "Gabão",
+    "Golfo da Guiné",
+    "Luanda"
+   ]
+  },
+  {
+   "mot": "Santo Tomé",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes d'Argentine et d'Espagne, église de Tolède, saint Thomas",
+   "ecarte_si": [
+    "Santa Fe",
+    "Corrientes",
+    "Toledo",
+    "Jaén",
+    "parroquia",
+    "intendente"
+   ],
+   "garde_si": [
+    "Príncipe",
+    "Golfo de Guinea",
+    "São Tomé e Príncipe",
+    "Sao Tome and Principe"
+   ]
+  },
+  {
+   "mot": "St. Thomas",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "île des Îles Vierges, ville du Canada, université et église",
+   "ecarte_si": [
+    "Virgin Islands",
+    "Ontario",
+    "church",
+    "University",
+    "hospital"
+   ],
+   "garde_si": [
+    "Sao Tome",
+    "Principe",
+    "Gulf of Guinea",
+    "São Tomé e Príncipe"
+   ]
+  },
+  {
+   "mot": "Príncipe",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "« prince » : titre, journaux, hôpitaux, quartiers",
+   "ecarte_si": [
+    "príncipe de",
+    "Asturias",
+    "saudita",
+    "herdeiro",
+    "principe de Gales"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "Santo Tomé",
+    "Golfo da Guiné",
+    "São Tomé e Príncipe"
+   ]
+  },
+  {
+   "mot": "dobra",
+   "langues": [
+    "pl",
+    "cs",
+    "hr",
+    "sk"
+   ],
+   "sens": "« bonne » ou « bien » dans les langues slaves ; la dobra est la monnaie du pays",
+   "ecarte_si": [
+    "dobra wiadomość",
+    "dobra zmiana",
+    "Polska",
+    "Warszawa",
+    "dobra pogoda"
+   ],
+   "garde_si": [
+    "Príncipe",
+    "São Tomé",
+    "câmbio",
+    "São Tomé e Príncipe"
+   ]
+  },
+  {
+   "mot": "forro",
+   "langues": [
+    "pt",
+    "es",
+    "fr"
+   ],
+   "sens": "forró, musique du Brésil, et doublure ; les Forros sont un groupe du pays",
+   "ecarte_si": [
+    "forró",
+    "festa junina",
+    "Nordeste",
+    "banda",
+    "sanfona",
+    "doublure"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "crioulo",
+    "Príncipe",
+    "São Tomé e Príncipe"
+   ]
+  },
+  {
+   "mot": "Santana",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "nom de famille, groupe de rock, villes ; aussi un district",
+   "ecarte_si": [
+    "guitar",
+    "deputado",
+    "Santana do",
+    "album"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "Cantagalo",
+    "Príncipe",
+    "São Tomé e Príncipe"
+   ]
+  },
+  {
+   "mot": "Guadalupe",
+   "langues": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "sens": "île, sanctuaire et prénom ; aussi une localité du pays",
+   "ecarte_si": [
+    "Virgen",
+    "México",
+    "Antilles",
+    "basílica",
+    "Murcia"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "Lobata",
+    "São Tomé e Príncipe",
+    "Sao Tome and Principe"
+   ]
+  },
+  {
+   "mot": "Trindade",
+   "langues": [
+    "pt"
+   ],
+   "sens": "île brésilienne, ville et nom de famille ; Trindade est aussi une ville du pays",
+   "ecarte_si": [
+    "Goiás",
+    "Martim Vaz",
+    "metro",
+    "Porto",
+    "romaria"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "Mé-Zóchi",
+    "São Tomé e Príncipe",
+    "Sao Tome and Principe"
+   ]
+  },
+  {
+   "mot": "Porto Alegre",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "grande ville du Brésil ; aussi un village du sud de São Tomé",
+   "ecarte_si": [
+    "Rio Grande do Sul",
+    "Grêmio",
+    "Internacional",
+    "gaúcho",
+    "Guaíba"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "Caué",
+    "ilhéu",
+    "São Tomé e Príncipe"
+   ]
+  },
+  {
+   "mot": "STP",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "produit pour moteur, protocole réseau et sigles ; code courant du pays",
+   "ecarte_si": [
+    "oil treatment",
+    "Spanning Tree",
+    "protocol",
+    "station d'épuration",
+    "Stone Temple Pilots"
+   ],
+   "garde_si": [
+    "São Tomé",
+    "Príncipe",
+    "dobra",
+    "São Tomé e Príncipe"
+   ]
+  }
+ ],
+ "voisins": [
+  "GA",
+  "GQ",
+  "AO",
+  "CV"
+ ],
+ "a_part": [
+  "cacao et chocolat d'origine",
+  "écotourisme à Príncipe",
+  "expédition de l'éclipse de 1919 dans des articles de science",
+  "football lusophone"
+ ]
+}

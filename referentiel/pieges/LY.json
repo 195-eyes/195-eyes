@@ -1,0 +1,432 @@
+{
+ "code": "LY",
+ "surs": [
+  {
+   "mot": "طرابلس الغرب",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بنغازي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville de l'est"
+  },
+  {
+   "mot": "مصراتة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "مدينة سرت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "طبرق",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "الزاوية الليبية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Benghazi",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "grande ville de l'est"
+  },
+  {
+   "mot": "Misrata",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Misurata",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Sirte",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Tobrouk",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Tobruk",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Fezzan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région du sud"
+  },
+  {
+   "mot": "Cyrénaïque",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région de l'est"
+  },
+  {
+   "mot": "برقة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "région de l'est"
+  },
+  {
+   "mot": "المؤسسة الوطنية للنفط",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "مصرف ليبيا المركزي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "المجلس الرئاسي الليبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "présidence"
+  },
+  {
+   "mot": "dinar libyen",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "利比亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ливия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "לוב",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Trablusgarp",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale Tripoli de Libye"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tripoli",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de l'ouest reconnu par l'ONU",
+   "piege": "il existe une Tripoli au Liban, et un pouvoir rival siège dans l'est"
+  },
+  {
+   "mot": "طرابلس",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement de l'ouest",
+   "piege": "aussi une ville du Liban"
+  },
+  {
+   "mot": "Benghazi",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le pouvoir de l'est",
+   "piege": "en anglais, désigne aussi une polémique politique américaine"
+  },
+  {
+   "mot": "Tobrouk",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "la Chambre des représentants",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Tripoli",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du Liban, ville grecque et prénom",
+   "ecarte_si": [
+    "Lebanon",
+    "Liban",
+    "لبنان",
+    "Akkar",
+    "Beddawi",
+    "Arcadia",
+    "Tripolis Greece",
+    "Bab al-Tabbaneh"
+   ],
+   "garde_si": [
+    "Libya",
+    "Libye",
+    "ليبيا",
+    "Misrata",
+    "GNU"
+   ]
+  },
+  {
+   "mot": "Benghazi hearings",
+   "langues": [
+    "en"
+   ],
+   "sens": "polémique de politique intérieure américaine",
+   "ecarte_si": [
+    "Congress",
+    "hearing",
+    "committee",
+    "Republicans",
+    "emails",
+    "State Department scandal",
+    "Capitol"
+   ],
+   "garde_si": [
+    "Libya protests",
+    "Libyan army",
+    "LNA",
+    "Derna"
+   ]
+  },
+  {
+   "mot": "libya",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "prénom féminin Libia et parfum",
+   "ecarte_si": [
+    "Libia prénom",
+    "actriz",
+    "cantante",
+    "señora",
+    "Guanajuato",
+    "parfum",
+    "Libre YSL"
+   ],
+   "garde_si": [
+    "Trípoli",
+    "Bengasi",
+    "petróleo",
+    "Mediterráneo"
+   ]
+  },
+  {
+   "mot": "Lok Sabha et Sabha",
+   "langues": [
+    "en",
+    "hi"
+   ],
+   "sens": "assemblées indiennes, alors que Sabha est aussi une ville libyenne",
+   "ecarte_si": [
+    "Lok Sabha",
+    "Rajya Sabha",
+    "Vidhan",
+    "Gram Sabha",
+    "MLA",
+    "BJP",
+    "Congress party",
+    "polls"
+   ],
+   "garde_si": [
+    "Libya",
+    "Fezzan",
+    "Sebha",
+    "southern Libya"
+   ]
+  },
+  {
+   "mot": "désert de Libye",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "partie du Sahara qui s'étend aussi en Égypte et au Soudan",
+   "ecarte_si": [
+    "Égypte",
+    "Egypt",
+    "Siwa",
+    "Gilf Kebir",
+    "archéologie",
+    "météorite",
+    "verre libyque",
+    "Soudan"
+   ],
+   "garde_si": [
+    "Libya",
+    "Libye",
+    "Koufra",
+    "Tripoli"
+   ]
+  },
+  {
+   "mot": "الزاوية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "mot courant pour angle ou confrérie soufie",
+   "ecarte_si": [
+    "الزاوية القادرية",
+    "حجر الزاوية",
+    "الزاوية الحادة",
+    "من زاوية",
+    "الزاوية التيجانية",
+    "المغرب",
+    "ركنية",
+    "من هذه الزاوية"
+   ],
+   "garde_si": [
+    "ليبيا",
+    "طرابلس",
+    "المصفاة",
+    "اشتباكات"
+   ]
+  },
+  {
+   "mot": "سرت",
+   "langues": [
+    "ar"
+   ],
+   "sens": "forme verbale « je marchai » et mot courant",
+   "ecarte_si": [
+    "سرت في",
+    "سرت إشاعة",
+    "سرت أنباء",
+    "سرت موجة",
+    "سرت حالة"
+   ],
+   "garde_si": [
+    "ليبيا",
+    "خليج سرت",
+    "مدينة سرت",
+    "طرابلس"
+   ]
+  },
+  {
+   "mot": "Syrtes",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "sens": "golfe cité pour les traversées de migrants et les banques de sable",
+   "ecarte_si": [
+    "naufrage au large",
+    "Syrte antique",
+    "syrtes",
+    "roman",
+    "Rivage des Syrtes",
+    "littérature"
+   ],
+   "garde_si": [
+    "Libye",
+    "Libya",
+    "Tripoli",
+    "LNA"
+   ]
+  },
+  {
+   "mot": "libyque",
+   "langues": [
+    "fr"
+   ],
+   "sens": "écriture et peuple anciens d'Afrique du Nord",
+   "ecarte_si": [
+    "alphabet",
+    "inscription",
+    "berbère",
+    "amazigh",
+    "antiquité",
+    "épigraphie",
+    "numide"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "EG",
+  "TN",
+  "DZ",
+  "SD",
+  "LB"
+ ],
+ "a_part": [
+  "les traversées de la Méditerranée vues seulement depuis le pays d'arrivée",
+  "l'archéologie antique",
+  "le football"
+ ]
+}

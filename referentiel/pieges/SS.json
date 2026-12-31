@@ -1,0 +1,442 @@
+{
+ "code": "SS",
+ "surs": [
+  {
+   "mot": "South Sudan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Soudan du Sud",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sudán del Sur",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sudão do Sul",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Südsudan",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جنوب السودان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "南苏丹",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Южный Судан",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "דרום סודאן",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Güney Sudan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sudan Selatan",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sudan Kusini",
+   "langues": [
+    "sw"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Bentiu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "بانتيو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Jonglei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Rumbek",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Aweil",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Yambio",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kuajok",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bahr el-Ghazal du Nord",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "SSPDF",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée nationale"
+  },
+  {
+   "mot": "SPLM-IO",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mouvement d'opposition"
+  },
+  {
+   "mot": "South Sudanese pound",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Juba",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement sud-soudanais",
+   "piege": "fleuve de Somalie, rois antiques, prénom et danse"
+  },
+  {
+   "mot": "جوبا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement sud-soudanais",
+   "piege": "aussi un fleuve de Somalie et des rois berbères"
+  },
+  {
+   "mot": "J1",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence, du nom du palais",
+   "piege": "sigle très courant, à ne jamais prendre seul"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Juba",
+   "langues": [
+    "*"
+   ],
+   "sens": "fleuve et région de Somalie, rois de Numidie, prénom et danse",
+   "ecarte_si": [
+    "Jubaland",
+    "Juba River",
+    "Somalia",
+    "Kismayo",
+    "roi numide",
+    "Juba II",
+    "pato juba",
+    "dance"
+   ],
+   "garde_si": [
+    "South Sudan",
+    "Soudan du Sud",
+    "SPLM",
+    "Equatoria"
+   ]
+  },
+  {
+   "mot": "juba",
+   "langues": [
+    "pt"
+   ],
+   "sens": "crinière, en portugais",
+   "ecarte_si": [
+    "leão",
+    "cabelo",
+    "crina",
+    "juba do leão",
+    "cachos",
+    "corte",
+    "penteado"
+   ],
+   "garde_si": [
+    "Sudão do Sul",
+    "governo",
+    "ONU",
+    "Cartum"
+   ]
+  },
+  {
+   "mot": "Sudan",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le Soudan voisin, au nord",
+   "ecarte_si": [
+    "Khartoum",
+    "Darfur",
+    "RSF",
+    "Port Sudan",
+    "Kordofan",
+    "El-Fasher",
+    "الدعم السريع",
+    "Omdurman"
+   ],
+   "garde_si": [
+    "Juba",
+    "South Sudan",
+    "SPLM",
+    "Upper Nile"
+   ]
+  },
+  {
+   "mot": "Malakal",
+   "langues": [
+    "en"
+   ],
+   "sens": "port et île des Palaos",
+   "ecarte_si": [
+    "Palau",
+    "Koror",
+    "Micronesia",
+    "Pacific",
+    "harbor Palau",
+    "snorkeling",
+    "diving"
+   ],
+   "garde_si": [
+    "South Sudan",
+    "Upper Nile",
+    "Juba",
+    "UNMISS"
+   ]
+  },
+  {
+   "mot": "Bor",
+   "langues": [
+    "sr",
+    "ru",
+    "tr",
+    "de",
+    "es"
+   ],
+   "sens": "ville de Serbie, ville de Russie, bore en turc et patronyme",
+   "ecarte_si": [
+    "Serbia",
+    "Srbija",
+    "rudnik",
+    "Нижегородской",
+    "городской округ",
+    "bor madeni",
+    "boron",
+    "Czech"
+   ],
+   "garde_si": [
+    "South Sudan",
+    "Jonglei",
+    "Juba",
+    "Soudan du Sud"
+   ]
+  },
+  {
+   "mot": "Wau",
+   "langues": [
+    "id",
+    "ms",
+    "de",
+    "en"
+   ],
+   "sens": "cerf-volant malais, exclamation allemande et ville de Papouasie",
+   "ecarte_si": [
+    "layang",
+    "wau bulan",
+    "Kelantan",
+    "Papua New Guinea",
+    "Morobe",
+    "wow",
+    "Bulolo"
+   ],
+   "garde_si": [
+    "South Sudan",
+    "Western Bahr",
+    "Juba",
+    "Soudan du Sud"
+   ]
+  },
+  {
+   "mot": "Equatoria",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "région partagée historiquement avec l'Ouganda, et noms de navires ou d'hôtels",
+   "ecarte_si": [
+    "Lado Enclave",
+    "protectorate",
+    "colonial",
+    "Uganda history",
+    "ship",
+    "hotel",
+    "Guinea Ecuatorial"
+   ],
+   "garde_si": [
+    "Juba",
+    "South Sudan",
+    "Yei",
+    "Torit"
+   ]
+  },
+  {
+   "mot": "SPLM-N",
+   "langues": [
+    "en",
+    "ar"
+   ],
+   "sens": "mouvement actif au Soudan, et non au Soudan du Sud",
+   "ecarte_si": [
+    "Nuba",
+    "South Kordofan",
+    "Blue Nile",
+    "Kauda",
+    "Kadugli",
+    "Tasis",
+    "جنوب كردفان",
+    "النيل الأزرق"
+   ],
+   "garde_si": [
+    "Juba talks",
+    "South Sudan",
+    "Juba",
+    "UNMISS"
+   ]
+  },
+  {
+   "mot": "Unity State et Lakes State",
+   "langues": [
+    "en"
+   ],
+   "sens": "noms d'États faits de mots ordinaires",
+   "ecarte_si": [
+    "national unity",
+    "state of unity",
+    "Unity game",
+    "Lake State",
+    "Michigan",
+    "Great Lakes"
+   ],
+   "garde_si": [
+    "South Sudan",
+    "Bentiu",
+    "Rumbek",
+    "Juba"
+   ]
+  },
+  {
+   "mot": "Upper Nile",
+   "langues": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "sens": "partie haute du Nil, aussi en Ouganda ou en Égypte",
+   "ecarte_si": [
+    "Uganda",
+    "Jinja",
+    "Egypt",
+    "Upper Egypt",
+    "rafting",
+    "source of the Nile"
+   ],
+   "garde_si": [
+    "South Sudan",
+    "Malakal",
+    "Renk",
+    "White Army"
+   ]
+  }
+ ],
+ "voisins": [
+  "SD",
+  "UG",
+  "KE",
+  "ET",
+  "CF",
+  "CD",
+  "SO"
+ ],
+ "a_part": [
+  "le sport, en particulier la sélection de basket et ses joueurs",
+  "les athlètes réfugiés",
+  "l'aide humanitaire vue par les collectes faites à l'étranger"
+ ]
+}

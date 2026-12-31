@@ -1,0 +1,390 @@
+{
+ "code": "TH",
+ "surs": [
+  {
+   "mot": "กรุงเทพ",
+   "langues": [
+    "th"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "กรุงเทพมหานคร",
+   "langues": [
+    "th"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "曼谷",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "バンコク",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "방콕",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بانكوك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бангкок",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Phuket",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "ภูเก็ต",
+   "langues": [
+    "th"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Chiang Mai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "清迈",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Pattaya",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station balnéaire (aussi un plat malaisien, nasi goreng pattaya)"
+  },
+  {
+   "mot": "Pheu Thai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "พรรคเพื่อไทย",
+   "langues": [
+    "th"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "พรรคประชาชน",
+   "langues": [
+    "th"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "baht",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "泰铢",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "ไทย",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom du pays et adjectif"
+  },
+  {
+   "mot": "タイ王国",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Tailandia",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "تايلاند",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bangkok",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement thaïlandais",
+   "piege": "Aussi un simple lieu et le siège d'organismes régionaux de l'ONU"
+  },
+  {
+   "mot": "ทำเนียบรัฐบาล",
+   "langues": [
+    "th"
+   ],
+   "sens": "le siège du gouvernement",
+   "piege": ""
+  },
+  {
+   "mot": "Government House",
+   "langues": [
+    "en"
+   ],
+   "sens": "le siège du gouvernement",
+   "piege": "Nom identique à la résidence de nombreux gouverneurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "タイ",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la daurade, la cravate, l'égalité de score et « タイム »",
+   "ecarte_si": [
+    "鯛",
+    "ネクタイ",
+    "タイ記録",
+    "タイム",
+    "タイトル",
+    "タイヤ",
+    "タイプ",
+    "同点"
+   ],
+   "garde_si": [
+    "バンコク",
+    "タイ政府",
+    "タイ王国",
+    "カンボジア"
+   ]
+  },
+  {
+   "mot": "泰",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "caractère de nom de personne, de lieu (泰州, 泰山) et « paisible »",
+   "ecarte_si": [
+    "泰山",
+    "泰州",
+    "泰安",
+    "国泰",
+    "泰勒",
+    "泰晤士",
+    "安泰",
+    "泰达"
+   ],
+   "garde_si": [
+    "泰方",
+    "中泰",
+    "泰柬",
+    "泰铢",
+    "曼谷"
+   ]
+  },
+  {
+   "mot": "Thai",
+   "langues": [
+    "vi",
+    "en"
+   ],
+   "sens": "le nom Thái au Vietnam, la province de Thái Nguyên, les Tai du Vietnam",
+   "ecarte_si": [
+    "Thái Nguyên",
+    "Thái Bình",
+    "Hồng Thái",
+    "dân tộc Thái",
+    "Hanoi"
+   ],
+   "garde_si": [
+    "Bangkok",
+    "Thái Lan",
+    "baht",
+    "Phuket"
+   ]
+  },
+  {
+   "mot": "thai",
+   "langues": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "sens": "plats, massage et boxe thaïs pratiqués ailleurs",
+   "ecarte_si": [
+    "massage",
+    "curry",
+    "restaurant",
+    "pad thai",
+    "boxing",
+    "Imbiss",
+    "recipe",
+    "salon"
+   ],
+   "garde_si": [
+    "Bangkok",
+    "government",
+    "baht",
+    "Cambodia"
+   ]
+  },
+  {
+   "mot": "Siam",
+   "langues": [
+    "*"
+   ],
+   "sens": "chat siamois, frères siamois, marques et ancien nom",
+   "ecarte_si": [
+    "siamese cat",
+    "siamois",
+    "conjoined twins",
+    "siamés",
+    "Siam Park",
+    "Tenerife",
+    "restaurant"
+   ],
+   "garde_si": [
+    "Bangkok",
+    "Thailand",
+    "history",
+    "king"
+   ]
+  },
+  {
+   "mot": "siamese",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "jumeaux, chats et poissons combattants",
+   "ecarte_si": [
+    "twins",
+    "cat",
+    "fighting fish",
+    "crocodile",
+    "jumeaux",
+    "gatos"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Taj",
+   "langues": [
+    "pl"
+   ],
+   "sens": "proche de « tak », « tajny » et Taj Mahal",
+   "ecarte_si": [
+    "Taj Mahal",
+    "hotel",
+    "tajne",
+    "India",
+    "Agra",
+    "restaurant"
+   ],
+   "garde_si": [
+    "Bangkok",
+    "Tajlandia",
+    "baht",
+    "Kambodża"
+   ]
+  },
+  {
+   "mot": "Bangkok",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "titres de films, chansons et jeux de mots salaces",
+   "ecarte_si": [
+    "One Night in Bangkok",
+    "film",
+    "Hangover",
+    "album",
+    "song",
+    "roman"
+   ],
+   "garde_si": [
+    "Thailand",
+    "police",
+    "government",
+    "airport"
+   ]
+  },
+  {
+   "mot": "Tayland",
+   "langues": [
+    "tr"
+   ],
+   "sens": "en turc le pays, proche de surnoms et de massages",
+   "ecarte_si": [
+    "masaj",
+    "salonu",
+    "mutfağı",
+    "tatil turu"
+   ],
+   "garde_si": [
+    "Bangkok",
+    "hükümeti",
+    "Kamboçya",
+    "başbakan"
+   ]
+  }
+ ],
+ "voisins": [
+  "LA",
+  "KH",
+  "MM",
+  "MY",
+  "TW"
+ ],
+ "a_part": [
+  "les vacances et les plages",
+  "la boxe thaïe",
+  "la cuisine et le massage",
+  "les concours de beauté et les séries"
+ ]
+}

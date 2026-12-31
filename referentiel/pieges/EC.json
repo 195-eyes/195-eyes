@@ -1,0 +1,426 @@
+{
+ "code": "EC",
+ "surs": [
+  {
+   "mot": "Guayaquil",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville et port"
+  },
+  {
+   "mot": "Manabí",
+   "langues": [
+    "es"
+   ],
+   "quoi": "province côtière"
+  },
+  {
+   "mot": "Sucumbíos",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "province amazonienne"
+  },
+  {
+   "mot": "Portoviejo",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Machala",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Latacunga",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cotopaxi",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "volcan et province"
+  },
+  {
+   "mot": "Chimborazo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "de",
+    "pt"
+   ],
+   "quoi": "volcan et province"
+  },
+  {
+   "mot": "Petroecuador",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Conaie",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "organisation indigène"
+  },
+  {
+   "mot": "Pachakutik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Yasuní",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "parc amazonien"
+  },
+  {
+   "mot": "Revolución Ciudadana",
+   "langues": [
+    "es"
+   ],
+   "quoi": "mouvement politique"
+  },
+  {
+   "mot": "瓜亚基尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "基多",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كيتو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Кито",
+   "langues": [
+    "ru",
+    "uk",
+    "bg",
+    "sr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Гуаякиль",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "キト市",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Quito",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement équatorien",
+   "piege": "« Quito » est aussi un surnom et un mot d'autres langues ; le « protocole de Quito » peut concerner la région"
+  },
+  {
+   "mot": "Carondelet",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "la présidence équatorienne",
+   "piege": "Carondelet est aussi un quartier de Saint-Louis et une rue de La Nouvelle-Orléans"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Équateur",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ligne de l'équateur ou la province de l'Équateur en RD Congo",
+   "ecarte_si": [
+    "ligne",
+    "latitude",
+    "tropiques",
+    "Congo",
+    "Mbandaka",
+    "Kinshasa",
+    "satellite",
+    "traversée"
+   ],
+   "garde_si": [
+    "Quito",
+    "Guayaquil",
+    "équatorien",
+    "Noboa"
+   ]
+  },
+  {
+   "mot": "Ecuador",
+   "langues": [
+    "es",
+    "en",
+    "de"
+   ],
+   "sens": "la ligne équatoriale, ou un jeu de mots sur la moitié d'une durée",
+   "ecarte_si": [
+    "ecuador de la legislatura",
+    "ecuador del mandato",
+    "ecuador de la temporada",
+    "al ecuador"
+   ],
+   "garde_si": [
+    "Quito",
+    "Guayaquil",
+    "ecuatoriano",
+    "Carondelet"
+   ]
+  },
+  {
+   "mot": "Equador",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la ligne de l'équateur, ou un roman et une série portugais",
+   "ecarte_si": [
+    "linha do equador",
+    "latitude",
+    "hemisfério",
+    "romance",
+    "série",
+    "Macapá"
+   ],
+   "garde_si": [
+    "Quito",
+    "Guayaquil",
+    "equatoriano",
+    "Petroecuador"
+   ]
+  },
+  {
+   "mot": "Cuenca",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "ville d'Espagne, ou « bassin » en espagnol",
+   "ecarte_si": [
+    "cuenca del río",
+    "hidrográfica",
+    "Castilla-La Mancha",
+    "España",
+    "cuenca minera"
+   ],
+   "garde_si": [
+    "Azuay",
+    "Ecuador",
+    "Guayaquil",
+    "Quito"
+   ]
+  },
+  {
+   "mot": "Esmeraldas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "émeraudes, pierres précieuses",
+   "ecarte_si": [
+    "joyas",
+    "subasta",
+    "Muzo",
+    "contrabando de piedras",
+    "collar"
+   ],
+   "garde_si": [
+    "provincia",
+    "refinería",
+    "Ecuador",
+    "frontera norte"
+   ]
+  },
+  {
+   "mot": "El Oro",
+   "langues": [
+    "es"
+   ],
+   "sens": "« l'or » en espagnol, ou un district du Mexique",
+   "ecarte_si": [
+    "precio",
+    "onza",
+    "lingote",
+    "medalla",
+    "mercado"
+   ],
+   "garde_si": [
+    "provincia",
+    "Machala",
+    "Ecuador",
+    "Huaquillas"
+   ]
+  },
+  {
+   "mot": "Guayas",
+   "langues": [
+    "es"
+   ],
+   "sens": "Guayas est aussi un fleuve et un nom ancien ; « guaya » désigne ailleurs un câble ou un peuple",
+   "ecarte_si": [
+    "guaya",
+    "cable",
+    "Guayanas",
+    "Guayana"
+   ],
+   "garde_si": [
+    "Guayaquil",
+    "Ecuador",
+    "prefectura",
+    "Durán"
+   ]
+  },
+  {
+   "mot": "Galápagos",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "tortues d'eau douce en espagnol, film ou jeu portant ce nom",
+   "ecarte_si": [
+    "tortugas de estanque",
+    "mascota",
+    "acuario",
+    "videojuego"
+   ],
+   "garde_si": [
+    "Ecuador",
+    "islas",
+    "Santa Cruz",
+    "reserva marina"
+   ]
+  },
+  {
+   "mot": "Loja",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "ville d'Espagne ; « loja » veut dire magasin en portugais",
+   "ecarte_si": [
+    "loja de roupas",
+    "shopping",
+    "Granada",
+    "Andalucía",
+    "abre loja"
+   ],
+   "garde_si": [
+    "Ecuador",
+    "Cuenca",
+    "frontera sur",
+    "Zamora"
+   ]
+  },
+  {
+   "mot": "Durán",
+   "langues": [
+    "es"
+   ],
+   "sens": "nom de famille très courant",
+   "ecarte_si": [
+    "concejal",
+    "abogado",
+    "entrevista",
+    "España",
+    "boxeador"
+   ],
+   "garde_si": [
+    "cantón",
+    "Guayaquil",
+    "alcaldía",
+    "Ecuador"
+   ]
+  },
+  {
+   "mot": "الإكوادور وغينيا الاستوائية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "risque de confusion avec la Guinée équatoriale",
+   "ecarte_si": [
+    "غينيا الاستوائية",
+    "خط الاستواء",
+    "مالابو",
+    "أفريقيا"
+   ],
+   "garde_si": [
+    "كيتو",
+    "غواياكيل",
+    "نوبوا",
+    "غالاباغوس"
+   ]
+  }
+ ],
+ "voisins": [
+  "CO",
+  "PE"
+ ],
+ "a_part": [
+  "les îles Galápagos pour la nature",
+  "les bananes et les roses",
+  "l'équipe de football",
+  "les chapeaux dits panama",
+  "le tourisme andin"
+ ]
+}

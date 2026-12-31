@@ -1,0 +1,471 @@
+{
+ "code": "CD",
+ "surs": [
+  {
+   "mot": "Kinshasa",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Congo-Kinshasa",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "quoi": "le pays, sans ambiguïté"
+  },
+  {
+   "mot": "Lubumbashi",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Bukavu",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale du Sud-Kivu"
+  },
+  {
+   "mot": "Kisangani",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mbuji-Mayi",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville diamantifère"
+  },
+  {
+   "mot": "Kolwezi",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville du cuivre et du cobalt"
+  },
+  {
+   "mot": "Butembo",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Uvira",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du Sud-Kivu"
+  },
+  {
+   "mot": "Bunia",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "capitale de l'Ituri"
+  },
+  {
+   "mot": "Nord-Kivu",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Ituri",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Tshikapa",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gécamines",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "société minière publique"
+  },
+  {
+   "mot": "FARDC",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+   ],
+   "quoi": "armée nationale"
+  },
+  {
+   "mot": "UDPS",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "刚果（金）",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "刚果民主共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "金沙萨",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Kinshasa"
+  },
+  {
+   "mot": "الكونغو الديمقراطية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "كينشاسا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Kinshasa"
+  },
+  {
+   "mot": "Киншаса",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Kinshasa"
+  },
+  {
+   "mot": "ДР Конго",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "le pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kinshasa",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de la RD Congo",
+   "piege": ""
+  },
+  {
+   "mot": "palais de la Nation",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence à Kinshasa",
+   "piege": "La Belgique et d'autres pays ont aussi un « Palais de la Nation »."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Congo",
+   "langues": [
+    "*"
+   ],
+   "sens": "mot seul : les deux Congo sont possibles",
+   "ecarte_si": [
+    "Brazzaville",
+    "Sassou",
+    "Pointe-Noire",
+    "Congo-Brazzaville",
+    "刚果（布）"
+   ],
+   "garde_si": [
+    "Kinshasa",
+    "Tshisekedi",
+    "Goma",
+    "Kivu",
+    "M23",
+    "cobalt"
+   ]
+  },
+  {
+   "mot": "goma",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "caoutchouc, gomme ou colle, Goma est la grande ville de l'est",
+   "ecarte_si": [
+    "de goma",
+    "borracha",
+    "guar",
+    "arábiga",
+    "mascar",
+    "pneu",
+    "adhesivo"
+   ],
+   "garde_si": [
+    "Congo",
+    "RDC",
+    "M23",
+    "Kivu",
+    "Ruanda"
+   ]
+  },
+  {
+   "mot": "Beni",
+   "langues": [
+    "*"
+   ],
+   "sens": "département de Bolivie, mot arabe ou italien « biens »",
+   "ecarte_si": [
+    "Bolivia",
+    "Trinidad",
+    "beni culturali",
+    "beni confiscati",
+    "Beni Suef",
+    "Beni Mellal"
+   ],
+   "garde_si": [
+    "Congo",
+    "ADF",
+    "Nord-Kivu",
+    "Butembo"
+   ]
+  },
+  {
+   "mot": "M23",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "amas d'étoiles Messier 23, autoroute britannique, fusil ou modèle",
+   "ecarte_si": [
+    "motorway",
+    "junction",
+    "Crawley",
+    "Gatwick",
+    "Messier",
+    "nebula"
+   ],
+   "garde_si": [
+    "Congo",
+    "Rwanda",
+    "Goma",
+    "rebels",
+    "Kivu"
+   ]
+  },
+  {
+   "mot": "DRC",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle d'organismes, dont le Danish Refugee Council",
+   "ecarte_si": [
+    "Danish Refugee Council",
+    "Disaster Recovery",
+    "Dispute Resolution",
+    "Daytime Running",
+    "Data Recovery"
+   ],
+   "garde_si": [
+    "Congo",
+    "Kinshasa",
+    "Goma",
+    "Tshisekedi"
+   ]
+  },
+  {
+   "mot": "RDC",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "sigle d'entreprises et de conseils, ou rez-de-chaussée",
+   "ecarte_si": [
+    "rez-de-chaussée",
+    "appartement",
+    "Regional District",
+    "Rail Delivery",
+    "research centre"
+   ],
+   "garde_si": [
+    "Congo",
+    "Kinshasa",
+    "Kivu",
+    "Tshisekedi"
+   ]
+  },
+  {
+   "mot": "Congo red",
+   "langues": [
+    "en"
+   ],
+   "sens": "colorant de laboratoire (rouge Congo)",
+   "ecarte_si": [
+    "dye",
+    "staining",
+    "adsorption",
+    "amyloid",
+    "wastewater",
+    "photocatalytic"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Congo grey",
+   "langues": [
+    "en"
+   ],
+   "sens": "le perroquet gris du Gabon",
+   "ecarte_si": [
+    "parrot",
+    "bird",
+    "pet",
+    "aviary",
+    "talking",
+    "CITES"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Zaire",
+   "langues": [
+    "*"
+   ],
+   "sens": "ancien nom du pays, aussi province d'Angola, souche d'Ebola et prénom",
+   "ecarte_si": [
+    "Angola",
+    "M'banza",
+    "Soyo",
+    "ebolavirus",
+    "Zaire ebolavirus",
+    "Zayn"
+   ],
+   "garde_si": [
+    "Mobutu",
+    "Kinshasa",
+    "history",
+    "Congo"
+   ]
+  },
+  {
+   "mot": "Kasaï",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "région, aussi nom de personne et mot japonais",
+   "ecarte_si": [
+    "葛西",
+    "Kasai Station",
+    "Tokyo",
+    "Dr Kasai",
+    "procedure"
+   ],
+   "garde_si": [
+    "Congo",
+    "Kananga",
+    "Kinshasa",
+    "Tshikapa"
+   ]
+  },
+  {
+   "mot": "Katanga",
+   "langues": [
+    "*"
+   ],
+   "sens": "région minière, mais nom d'entreprises, de chansons et de personnes",
+   "ecarte_si": [
+    "restaurant",
+    "DJ",
+    "album",
+    "India",
+    "Delhi",
+    "Katanga market"
+   ],
+   "garde_si": [
+    "Congo",
+    "Lubumbashi",
+    "cuivre",
+    "cobalt"
+   ]
+  }
+ ],
+ "voisins": [
+  "CG",
+  "RW",
+  "UG",
+  "BI",
+  "AO",
+  "ZM",
+  "SS",
+  "CF",
+  "TZ"
+ ],
+ "a_part": [
+  "la rumba et les artistes congolais",
+  "les Léopards",
+  "les gorilles des Virunga comme destination",
+  "la sape",
+  "le combat de boxe de 1974 à Kinshasa"
+ ]
+}

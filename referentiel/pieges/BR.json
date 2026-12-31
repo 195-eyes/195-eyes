@@ -1,0 +1,571 @@
+{
+ "code": "BR",
+ "surs": [
+  {
+   "mot": "Rio de Janeiro",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "São Paulo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Belo Horizonte",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Porto Alegre",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Manaus",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville d'Amazonie"
+  },
+  {
+   "mot": "Goiânia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Curitiba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Minas Gerais",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Mato Grosso",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Pernambuco",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Petrobras",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Embraer",
+   "langues": [
+    "*"
+   ],
+   "quoi": "constructeur d'avions"
+  },
+  {
+   "mot": "Itamaraty",
+   "langues": [
+    "pt",
+    "es",
+    "en",
+    "fr"
+   ],
+   "quoi": "ministère des affaires étrangères"
+  },
+  {
+   "mot": "Bolsa Família",
+   "langues": [
+    "pt",
+    "es",
+    "en",
+    "fr"
+   ],
+   "quoi": "programme social"
+  },
+  {
+   "mot": "Ibovespa",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "BNDES",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque publique de développement"
+  },
+  {
+   "mot": "巴西利亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "圣保罗市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "برازيليا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бразилиа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "リオデジャネイロ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "상파울루",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "plus grande ville"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Brasília",
+   "langues": [
+    "pt",
+    "es",
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement brésilien",
+   "piege": "Brasilia est aussi un ancien modèle Volkswagen"
+  },
+  {
+   "mot": "Planalto",
+   "langues": [
+    "pt",
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "la présidence brésilienne",
+   "piege": "planalto veut dire plateau en portugais et nomme des villes"
+  },
+  {
+   "mot": "Itamaraty",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "la diplomatie brésilienne",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Brazil nut",
+   "langues": [
+    "en"
+   ],
+   "sens": "noix du Brésil, produite surtout en Bolivie et au Pérou",
+   "ecarte_si": [
+    "recipe",
+    "selenium",
+    "nutrition",
+    "Bolivia",
+    "snack",
+    "allergy"
+   ],
+   "garde_si": [
+    "Brasilia",
+    "Lula",
+    "Brazilian government",
+    "Pará"
+   ]
+  },
+  {
+   "mot": "Brazil",
+   "langues": [
+    "en"
+   ],
+   "sens": "film de 1985 et ville de l'Indiana",
+   "ecarte_si": [
+    "Gilliam",
+    "film",
+    "Indiana",
+    "Clay County",
+    "soundtrack"
+   ],
+   "garde_si": [
+    "Brasilia",
+    "Brazilian",
+    "Lula",
+    "Sao Paulo"
+   ]
+  },
+  {
+   "mot": "Brazilian",
+   "langues": [
+    "en"
+   ],
+   "sens": "soin d'épilation, chirurgie ou coiffure",
+   "ecarte_si": [
+    "wax",
+    "butt lift",
+    "blowout",
+    "salon",
+    "keratin",
+    "waxing"
+   ],
+   "garde_si": [
+    "Brasilia",
+    "Lula",
+    "Brazilian government",
+    "Amazon"
+   ]
+  },
+  {
+   "mot": "Brasil",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "de",
+    "fr"
+   ],
+   "sens": "nom de magasins, de rues, de bars et de marques hors du Brésil",
+   "ecarte_si": [
+    "calle Brasil",
+    "Café Brasil",
+    "avenida Brasil",
+    "restaurante",
+    "Chez",
+    "tienda"
+   ],
+   "garde_si": [
+    "Brasília",
+    "governo",
+    "brasileño",
+    "Planalto"
+   ]
+  },
+  {
+   "mot": "brasil",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "bois de braise et mot ancien",
+   "ecarte_si": [
+    "pau-brasil",
+    "madera",
+    "tinte",
+    "arco de violino",
+    "árbol"
+   ],
+   "garde_si": [
+    "Brasília",
+    "governo",
+    "brasileiro",
+    "exportação"
+   ]
+  },
+  {
+   "mot": "Amazon",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "entreprise de commerce en ligne",
+   "ecarte_si": [
+    "Bezos",
+    "AWS",
+    "Prime",
+    "warehouse",
+    "stock",
+    "delivery",
+    "Alexa"
+   ],
+   "garde_si": [
+    "rainforest",
+    "Brazil",
+    "deforestation",
+    "Manaus"
+   ]
+  },
+  {
+   "mot": "Salvador",
+   "langues": [
+    "pt",
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "Le Salvador, pays ; prénom ; « sauveur »",
+   "ecarte_si": [
+    "El Salvador",
+    "San Salvador",
+    "Bukele",
+    "Dalí",
+    "pandillas",
+    "CECOT"
+   ],
+   "garde_si": [
+    "Bahia",
+    "Brasil",
+    "Pelourinho",
+    "prefeitura"
+   ]
+  },
+  {
+   "mot": "Belém",
+   "langues": [
+    "pt"
+   ],
+   "sens": "Bethléem et le quartier de Belém à Lisbonne",
+   "ecarte_si": [
+    "Lisboa",
+    "pastéis",
+    "Palácio de Belém",
+    "Jesus",
+    "Cisjordânia",
+    "Marcelo"
+   ],
+   "garde_si": [
+    "Pará",
+    "COP",
+    "Brasil",
+    "Amazônia"
+   ]
+  },
+  {
+   "mot": "Natal",
+   "langues": [
+    "pt",
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "Noël, KwaZulu-Natal en Afrique du Sud",
+   "ecarte_si": [
+    "ceia",
+    "presentes",
+    "KwaZulu",
+    "Durban",
+    "natal care",
+    "pays natal"
+   ],
+   "garde_si": [
+    "Rio Grande do Norte",
+    "Brasil",
+    "Potiguar",
+    "prefeitura"
+   ]
+  },
+  {
+   "mot": "Santos",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "nom de famille très courant et saints",
+   "ecarte_si": [
+    "Juan Manuel",
+    "Todos los Santos",
+    "delegado",
+    "New York",
+    "congressman"
+   ],
+   "garde_si": [
+    "porto de Santos",
+    "Santos FC",
+    "Baixada Santista",
+    "Brasil"
+   ]
+  },
+  {
+   "mot": "Vitória",
+   "langues": [
+    "pt"
+   ],
+   "sens": "victoire en portugais, et Vitoria en Espagne",
+   "ecarte_si": [
+    "venceu",
+    "Gasteiz",
+    "Álava",
+    "Vitória de Guimarães",
+    "eleitoral"
+   ],
+   "garde_si": [
+    "Espírito Santo",
+    "Brasil",
+    "capixaba",
+    "prefeitura"
+   ]
+  },
+  {
+   "mot": "Brésilienne",
+   "langues": [
+    "fr"
+   ],
+   "sens": "viande séchée suisse ou pâtisserie",
+   "ecarte_si": [
+    "viande séchée",
+    "grisons",
+    "recette",
+    "noisettes",
+    "charcuterie"
+   ],
+   "garde_si": [
+    "Brasilia",
+    "Lula",
+    "gouvernement",
+    "Amazonie"
+   ]
+  },
+  {
+   "mot": "Бразилия",
+   "langues": [
+    "ru"
+   ],
+   "sens": "titre d'un film ou nom de commerces",
+   "ecarte_si": [
+    "фильм Гиллиама",
+    "ресторан",
+    "кофейня",
+    "эпиляция"
+   ],
+   "garde_si": [
+    "Бразилиа",
+    "бразильский",
+    "президент",
+    "БРИКС"
+   ]
+  },
+  {
+   "mot": "برازيلي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "café, coiffure ou viande dits brésiliens",
+   "ecarte_si": [
+    "قهوة",
+    "كيراتين",
+    "بروتين الشعر",
+    "دجاج"
+   ],
+   "garde_si": [
+    "برازيليا",
+    "الرئيس البرازيلي",
+    "البرازيلية الحكومة",
+    "الأمازون"
+   ]
+  },
+  {
+   "mot": "recife",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "un récif, et la ville de Recife s'écrit pareil",
+   "ecarte_si": [
+    "coral",
+    "corais",
+    "arrecife",
+    "mergulho",
+    "naufrágio"
+   ],
+   "garde_si": [
+    "Pernambuco",
+    "prefeitura",
+    "Olinda",
+    "Boa Viagem"
+   ]
+  }
+ ],
+ "voisins": [
+  "AR",
+  "UY",
+  "PY",
+  "BO",
+  "PE",
+  "CO",
+  "VE",
+  "GY",
+  "SR"
+ ],
+ "a_part": [
+  "le football et les joueurs à l'étranger",
+  "le carnaval et la samba",
+  "les plages de Rio pour le voyage",
+  "le jiu-jitsu brésilien",
+  "les telenovelas",
+  "la feijoada et le café"
+ ]
+}

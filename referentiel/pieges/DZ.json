@@ -1,0 +1,414 @@
+{
+ "code": "DZ",
+ "surs": [
+  {
+   "mot": "الجزائر العاصمة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "وهران",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "قسنطينة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "عنابة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "تيزي وزو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de Kabylie"
+  },
+  {
+   "mot": "بجاية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire de Kabylie"
+  },
+  {
+   "mot": "ورقلة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du Sahara"
+  },
+  {
+   "mot": "تمنراست",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du Grand Sud"
+  },
+  {
+   "mot": "Tizi Ouzou",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Kabylie"
+  },
+  {
+   "mot": "Béjaïa",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville portuaire de Kabylie"
+  },
+  {
+   "mot": "Sétif",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "ville des hauts plateaux"
+  },
+  {
+   "mot": "Tamanrasset",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du Grand Sud"
+  },
+  {
+   "mot": "Ouargla",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du Sahara"
+  },
+  {
+   "mot": "Sonatrach",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière et gazière d'État"
+  },
+  {
+   "mot": "سوناطراك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Sonelgaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique d'énergie"
+  },
+  {
+   "mot": "المجلس الشعبي الوطني الجزائري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "dinar algérien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "阿尔及利亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Алжир",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "אלג'יריה",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Cezayir Cumhurbaşkanı",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "président algérien"
+  },
+  {
+   "mot": "Aljazair",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Algerien",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Alger",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "le gouvernement algérien",
+   "piege": "patronyme en anglais et lieu de grands accords entre d'autres pays"
+  },
+  {
+   "mot": "Algiers",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement algérien",
+   "piege": "quartier de La Nouvelle-Orléans"
+  },
+  {
+   "mot": "قصر المرادية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence algérienne",
+   "piege": ""
+  },
+  {
+   "mot": "El Mouradia",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence algérienne",
+   "piege": "aussi une commune d'Alger"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Algiers",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier de La Nouvelle-Orléans et villes américaines",
+   "ecarte_si": [
+    "New Orleans",
+    "Algiers Point",
+    "Louisiana",
+    "ferry",
+    "Indiana",
+    "West Bank NOLA"
+   ],
+   "garde_si": [
+    "Algeria",
+    "Algerian",
+    "Sonatrach",
+    "Sahel"
+   ]
+  },
+  {
+   "mot": "Alger",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "patronyme et prénom",
+   "ecarte_si": [
+    "county",
+    "Michigan",
+    "Ohio",
+    "professor",
+    "coach",
+    "obituary",
+    "author",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Algeria",
+    "Algérie",
+    "Algier",
+    "Sonatrach"
+   ]
+  },
+  {
+   "mot": "accords d'Alger",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "accords signés à Alger par d'autres pays",
+   "ecarte_si": [
+    "Iran",
+    "Iraq",
+    "1975",
+    "Éthiopie",
+    "Érythrée",
+    "otages",
+    "hostage",
+    "Mali peace deal"
+   ],
+   "garde_si": [
+    "Algérie",
+    "diplomatie algérienne",
+    "Algerian mediation",
+    "Alger accueille"
+   ]
+  },
+  {
+   "mot": "Oran",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "ville argentine, villes américaines, prénom et patronyme",
+   "ecarte_si": [
+    "Orán Salta",
+    "Argentina",
+    "Missouri",
+    "professor",
+    "rabbi",
+    "Oran Park",
+    "Sydney",
+    "Turkish Oran"
+   ],
+   "garde_si": [
+    "Algérie",
+    "Algeria",
+    "Wahran",
+    "port d'Oran"
+   ]
+  },
+  {
+   "mot": "Constantine",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "empereur, ancien roi, film et patronyme",
+   "ecarte_si": [
+    "emperor",
+    "empereur",
+    "Hellblazer",
+    "film",
+    "king of Greece",
+    "Michigan",
+    "DC Comics",
+    "Byzantine"
+   ],
+   "garde_si": [
+    "Algérie",
+    "Algeria",
+    "wilaya",
+    "قسنطينة"
+   ]
+  },
+  {
+   "mot": "الجزائر",
+   "langues": [
+    "ar"
+   ],
+   "sens": "à confondre avec les îles (الجزر) et avec la chaîne Al Jazeera",
+   "ecarte_si": [
+    "الجزيرة",
+    "الجزر",
+    "جزر القمر",
+    "شارع الجزائر",
+    "حي الجزائر",
+    "ساحة الجزائر",
+    "مدرسة الجزائر"
+   ],
+   "garde_si": [
+    "الجزائري",
+    "المرادية",
+    "سوناطراك",
+    "وهران"
+   ]
+  },
+  {
+   "mot": "sauce ou crêpe algérienne",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "pâtisserie, sauce et tissu portant le nom",
+   "ecarte_si": [
+    "sauce algérienne",
+    "kebab",
+    "tacos",
+    "recette",
+    "merguez",
+    "écharpe",
+    "meringue"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Numidia",
+   "langues": [
+    "en",
+    "es",
+    "it"
+   ],
+   "sens": "royaume antique, grue et prénom",
+   "ecarte_si": [
+    "crane",
+    "demoiselle",
+    "antiquity",
+    "Numidian",
+    "horse",
+    "prénom",
+    "cantante"
+   ],
+   "garde_si": [
+    "Algeria",
+    "Algérie",
+    "archaeology",
+    "Cirta"
+   ]
+  }
+ ],
+ "voisins": [
+  "MA",
+  "TN",
+  "LY",
+  "ML",
+  "NE",
+  "MR",
+  "EH"
+ ],
+ "a_part": [
+  "la mémoire coloniale débattue ailleurs",
+  "le sport, en particulier la sélection de football",
+  "la diaspora dans les faits divers",
+  "la cuisine",
+  "les commémorations de la guerre et des massacres coloniaux dans d'autres pays"
+ ]
+}

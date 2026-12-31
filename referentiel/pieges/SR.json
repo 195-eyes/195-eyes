@@ -1,0 +1,370 @@
+{
+ "code": "SR",
+ "surs": [
+  {
+   "mot": "Paramaribo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nickerie",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "district et ville de l'ouest"
+  },
+  {
+   "mot": "Brokopondo",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "district et lac"
+  },
+  {
+   "mot": "Commewijne",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Wanica",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Sipaliwini",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "district de l'intérieur"
+  },
+  {
+   "mot": "Lelydorp",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Moengo",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Staatsolie",
+   "langues": [
+    "nl",
+    "en",
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "GranMorgu",
+   "langues": [
+    "en",
+    "nl",
+    "fr"
+   ],
+   "quoi": "projet pétrolier en mer"
+  },
+  {
+   "mot": "Surinaamse dollar",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Surinamese",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Surinaams",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "帕拉马里博",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "باراماريبو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Парамарибо",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "パラマリボ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "파라마리보",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Paramaribo",
+   "langues": [
+    "nl",
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement surinamais",
+   "piege": ""
+  },
+  {
+   "mot": "De Nationale Assemblée",
+   "langues": [
+    "nl"
+   ],
+   "sens": "le parlement du Suriname",
+   "piege": "« Assemblée nationale » existe dans beaucoup de pays ; DNA veut aussi dire ADN"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "VHP",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "sens": "organisation hindouiste indienne Vishva Hindu Parishad",
+   "ecarte_si": [
+    "India",
+    "Hindu",
+    "Ayodhya",
+    "Bajrang Dal",
+    "temple",
+    "RSS"
+   ],
+   "garde_si": [
+    "Suriname",
+    "Paramaribo",
+    "coalitie",
+    "DNA"
+   ]
+  },
+  {
+   "mot": "NDP",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "sens": "parti du Canada, parti allemand d'extrême droite ou institut indien",
+   "ecarte_si": [
+    "Canada",
+    "New Democrats",
+    "Ottawa",
+    "Singapore National Day Parade",
+    "NPD",
+    "British Columbia"
+   ],
+   "garde_si": [
+    "Suriname",
+    "Paramaribo",
+    "coalitie",
+    "verkiezingen Suriname"
+   ]
+  },
+  {
+   "mot": "Surinam cherry",
+   "langues": [
+    "en"
+   ],
+   "sens": "cerise de Cayenne, un fruit",
+   "ecarte_si": [
+    "fruit",
+    "recipe",
+    "plant",
+    "garden",
+    "pitanga"
+   ],
+   "garde_si": [
+    "Paramaribo",
+    "government",
+    "Surinamese",
+    "Staatsolie"
+   ]
+  },
+  {
+   "mot": "Surinam toad",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "crapaud pipa, un animal",
+   "ecarte_si": [
+    "toad",
+    "crapaud",
+    "amphibien",
+    "zoo",
+    "pipa"
+   ],
+   "garde_si": [
+    "Paramaribo",
+    "gouvernement",
+    "surinamais",
+    "Staatsolie"
+   ]
+  },
+  {
+   "mot": "Surinaamse",
+   "langues": [
+    "nl"
+   ],
+   "sens": "cuisine ou communauté surinamaise aux Pays-Bas",
+   "ecarte_si": [
+    "roti",
+    "restaurant",
+    "Bijlmer",
+    "Rotterdam",
+    "recept",
+    "eethuis"
+   ],
+   "garde_si": [
+    "Paramaribo",
+    "president",
+    "regering van Suriname",
+    "Staatsolie"
+   ]
+  },
+  {
+   "mot": "Albina",
+   "langues": [
+    "nl",
+    "it",
+    "es",
+    "pt"
+   ],
+   "sens": "prénom féminin, ou ville du Suriname face à la Guyane",
+   "ecarte_si": [
+    "santa",
+    "signora",
+    "albinismo",
+    "donna"
+   ],
+   "garde_si": [
+    "Marowijne",
+    "Suriname",
+    "Saint-Laurent",
+    "veerboot"
+   ]
+  },
+  {
+   "mot": "Onverwacht",
+   "langues": [
+    "nl",
+    "de",
+    "af"
+   ],
+   "sens": "« inattendu » en néerlandais, et ville d'Afrique du Sud",
+   "ecarte_si": [
+    "wending",
+    "nieuws",
+    "Gauteng",
+    "bezoek onverwacht"
+   ],
+   "garde_si": [
+    "district Para",
+    "Suriname",
+    "Paramaribo",
+    "DNA"
+   ]
+  },
+  {
+   "mot": "Marowijne",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "sens": "fleuve frontière appelé Maroni, côté français",
+   "ecarte_si": [
+    "Maroni",
+    "Saint-Laurent",
+    "Guyane",
+    "orpaillage français"
+   ],
+   "garde_si": [
+    "district",
+    "Suriname",
+    "Paramaribo",
+    "Albina"
+   ]
+  },
+  {
+   "mot": "Surin",
+   "langues": [
+    "en",
+    "fr",
+    "th"
+   ],
+   "sens": "province et plage de Thaïlande",
+   "ecarte_si": [
+    "Thailand",
+    "Phuket",
+    "elephant",
+    "beach",
+    "Buriram"
+   ],
+   "garde_si": [
+    "Suriname",
+    "Paramaribo",
+    "Surinamese",
+    "Guyana"
+   ]
+  }
+ ],
+ "voisins": [
+  "GY",
+  "BR",
+  "NL"
+ ],
+ "a_part": [
+  "les footballeurs néerlandais d'origine surinamaise",
+  "la cuisine surinamaise aux Pays-Bas",
+  "la forêt pour le voyage",
+  "la musique kaseko"
+ ]
+}

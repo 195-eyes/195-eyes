@@ -1,0 +1,390 @@
+{
+ "code": "EH",
+ "surs": [
+  {
+   "mot": "Sahara occidental",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Western Sahara",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Sáhara Occidental",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Saara Ocidental",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Westsahara",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "الصحراء الغربية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "西撒哈拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Западная Сахара",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "סהרה המערבית",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Batı Sahra",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Sahara Barat",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Front Polisario",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "mouvement indépendantiste"
+  },
+  {
+   "mot": "Polisario",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mouvement indépendantiste"
+  },
+  {
+   "mot": "جبهة البوليساريو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "mouvement indépendantiste"
+  },
+  {
+   "mot": "Полисарио",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "mouvement indépendantiste"
+  },
+  {
+   "mot": "RASD",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "république proclamée par le Polisario"
+  },
+  {
+   "mot": "SADR",
+   "langues": [
+    "en"
+   ],
+   "quoi": "république proclamée par le Polisario"
+  },
+  {
+   "mot": "الجمهورية العربية الصحراوية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "république proclamée"
+  },
+  {
+   "mot": "MINURSO",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mission de l'ONU"
+  },
+  {
+   "mot": "sahraoui",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "habitant ou relatif au territoire"
+  },
+  {
+   "mot": "saharaui",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "habitant ou relatif au territoire"
+  },
+  {
+   "mot": "Sahrawi",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant ou relatif au territoire"
+  },
+  {
+   "mot": "Sahrauis",
+   "langues": [
+    "de"
+   ],
+   "quoi": "habitants du territoire"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Rabouni",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "la direction du Polisario",
+   "piege": "le camp se trouve en Algérie"
+  },
+  {
+   "mot": "الرابوني",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la direction du Polisario",
+   "piege": "le camp se trouve en Algérie"
+  },
+  {
+   "mot": "Polisario",
+   "langues": [
+    "*"
+   ],
+   "sens": "la direction sahraouie",
+   "piege": "ne pas confondre avec le gouvernement marocain, qui administre une grande partie du territoire"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Sahara",
+   "langues": [
+    "*"
+   ],
+   "sens": "le désert entier, dans de nombreux pays",
+   "ecarte_si": [
+    "désert",
+    "desert",
+    "dust",
+    "poussière",
+    "sable",
+    "Niger",
+    "Mali",
+    "marathon des Sables",
+    "Wüstenstaub"
+   ],
+   "garde_si": [
+    "Occidental",
+    "Western",
+    "Polisario",
+    "MINURSO"
+   ]
+  },
+  {
+   "mot": "Saharan",
+   "langues": [
+    "en"
+   ],
+   "sens": "relatif au désert entier, ou aux migrants",
+   "ecarte_si": [
+    "sub-Saharan",
+    "trans-Saharan",
+    "dust",
+    "Saharan air",
+    "heatwave",
+    "gas pipeline",
+    "calima"
+   ],
+   "garde_si": [
+    "Western Sahara",
+    "Polisario",
+    "Sahrawi",
+    "autonomy plan"
+   ]
+  },
+  {
+   "mot": "الصحراوي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "veut dire désertique, et patronyme",
+   "ecarte_si": [
+    "المناخ الصحراوي",
+    "الطريق الصحراوي",
+    "الجراد الصحراوي",
+    "الظهير الصحراوي",
+    "الدكتور",
+    "زراعة"
+   ],
+   "garde_si": [
+    "البوليساريو",
+    "الصحراء الغربية",
+    "مينورسو",
+    "اللاجئين الصحراويين"
+   ]
+  },
+  {
+   "mot": "Laâyoune",
+   "langues": [
+    "fr",
+    "es",
+    "en",
+    "ar"
+   ],
+   "sens": "ville administrée par le Maroc et revendiquée par les Sahraouis, et homonymes au Maroc",
+   "ecarte_si": [
+    "Laayoune Sidi Mellouk",
+    "Oriental",
+    "Taourirt",
+    "Oujda",
+    "football"
+   ],
+   "garde_si": [
+    "Polisario",
+    "Sahara occidental",
+    "Western Sahara",
+    "MINURSO"
+   ]
+  },
+  {
+   "mot": "Dakhla",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du territoire disputé, oasis d'Égypte et camp de réfugiés",
+   "ecarte_si": [
+    "Dakhleh",
+    "New Valley",
+    "الوادي الجديد",
+    "oasis Egypt",
+    "Balat",
+    "Kharga",
+    "الداخلة المصرية"
+   ],
+   "garde_si": [
+    "Polisario",
+    "Sahara occidental",
+    "Western Sahara",
+    "Rio de Oro"
+   ]
+  },
+  {
+   "mot": "الداخلة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "veut aussi dire l'intérieur, et oasis d'Égypte",
+   "ecarte_si": [
+    "وزارة الداخلية",
+    "واحة الداخلة",
+    "الوادي الجديد",
+    "الداخلة والخارج",
+    "الجبهة الداخلية"
+   ],
+   "garde_si": [
+    "البوليساريو",
+    "الصحراء الغربية",
+    "وادي الذهب",
+    "مينورسو"
+   ]
+  },
+  {
+   "mot": "Sahara",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "sens": "marques, voitures, hôtels et casinos",
+   "ecarte_si": [
+    "Jeep",
+    "Wrangler",
+    "Force India",
+    "hotel",
+    "casino",
+    "Sahara Group",
+    "India",
+    "Las Vegas"
+   ],
+   "garde_si": [
+    "Polisario",
+    "saharaui",
+    "Marruecos",
+    "autonomía"
+   ]
+  },
+  {
+   "mot": "Sahara marocain",
+   "langues": [
+    "fr",
+    "ar",
+    "en"
+   ],
+   "sens": "appellation employée par le Maroc, à rattacher aux deux",
+   "ecarte_si": [
+    "Marathon",
+    "course",
+    "tourisme",
+    "dunes",
+    "Merzouga",
+    "Zagora",
+    "Erfoud"
+   ],
+   "garde_si": [
+    "Polisario",
+    "ONU",
+    "autonomie",
+    "souveraineté"
+   ]
+  }
+ ],
+ "voisins": [
+  "MA",
+  "DZ",
+  "MR"
+ ],
+ "a_part": [
+  "les courses et expéditions dans le désert",
+  "la poussière du Sahara dans la météo",
+  "le surf et le tourisme à Dakhla"
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "code": "CG",
+ "surs": [
+  {
+   "mot": "Brazzaville",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Congo-Brazzaville",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "le pays, sans ambiguïté"
+  },
+  {
+   "mot": "Dolisie",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nkayi",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Owando",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ouesso",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Impfondo",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Kinkala",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sibiti",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Madingou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bouenza",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Lékoumou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Likouala",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Talangaï",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "arrondissement de la capitale"
+  },
+  {
+   "mot": "Maya-Maya",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "aéroport de la capitale"
+  },
+  {
+   "mot": "刚果（布）",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "刚果共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "برازافيل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Brazzaville"
+  },
+  {
+   "mot": "布拉柴维尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Brazzaville"
+  },
+  {
+   "mot": "Браззавиль",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Brazzaville"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Brazzaville",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement du Congo",
+   "piege": "La « conférence de Brazzaville » de 1944 est un sujet d'histoire française."
+  },
+  {
+   "mot": "Mpila",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la résidence du pouvoir à Brazzaville",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Congo",
+   "langues": [
+    "*"
+   ],
+   "sens": "mot seul : les deux Congo sont possibles",
+   "ecarte_si": [
+    "Kinshasa",
+    "RDC",
+    "DRC",
+    "Goma",
+    "Kivu",
+    "M23",
+    "Tshisekedi",
+    "Katanga"
+   ],
+   "garde_si": [
+    "Brazzaville",
+    "Pointe-Noire",
+    "Sassou",
+    "Oyo"
+   ]
+  },
+  {
+   "mot": "刚果（金）",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la République démocratique du Congo",
+   "ecarte_si": [
+    "金沙萨",
+    "东部",
+    "戈马",
+    "钴",
+    "民主共和国"
+   ],
+   "garde_si": [
+    "布拉柴维尔",
+    "黑角",
+    "萨苏",
+    "刚果（布）"
+   ]
+  },
+  {
+   "mot": "Pointe-Noire",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "ville du Congo, aussi en Guadeloupe et ailleurs",
+   "ecarte_si": [
+    "Guadeloupe",
+    "Basse-Terre",
+    "Antilles",
+    "Québec",
+    "Deshaies"
+   ],
+   "garde_si": [
+    "Congo",
+    "Brazzaville",
+    "pétrole",
+    "Kouilou"
+   ]
+  },
+  {
+   "mot": "Oyo",
+   "langues": [
+    "*"
+   ],
+   "sens": "État du Nigeria, chaîne d'hôtels OYO",
+   "ecarte_si": [
+    "Nigeria",
+    "Ibadan",
+    "Makinde",
+    "hotel",
+    "rooms",
+    "IPO",
+    "India"
+   ],
+   "garde_si": [
+    "Congo",
+    "Sassou",
+    "Cuvette",
+    "Brazzaville"
+   ]
+  },
+  {
+   "mot": "Pool",
+   "langues": [
+    "*"
+   ],
+   "sens": "piscine, mot anglais ou département du Pool",
+   "ecarte_si": [
+    "swimming",
+    "piscine",
+    "billiards",
+    "car pool",
+    "pool of",
+    "Liverpool"
+   ],
+   "garde_si": [
+    "Congo",
+    "Brazzaville",
+    "Ntumi",
+    "Kinkala"
+   ]
+  },
+  {
+   "mot": "Sangha",
+   "langues": [
+    "*"
+   ],
+   "sens": "communauté bouddhiste, ou rivière et département",
+   "ecarte_si": [
+    "Buddhist",
+    "monks",
+    "bouddhiste",
+    "Thailand",
+    "Myanmar",
+    "Maha Nayaka"
+   ],
+   "garde_si": [
+    "Congo",
+    "Ouesso",
+    "Cameroun",
+    "Centrafrique"
+   ]
+  },
+  {
+   "mot": "PCT",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "Parti congolais du travail ou traité sur les brevets",
+   "ecarte_si": [
+    "patent",
+    "brevet",
+    "WIPO",
+    "percent",
+    "pct",
+    "procalcitonine"
+   ],
+   "garde_si": [
+    "Congo",
+    "Sassou",
+    "Brazzaville",
+    "député"
+   ]
+  },
+  {
+   "mot": "Congo River",
+   "langues": [
+    "en"
+   ],
+   "sens": "le fleuve, partagé par les deux Congo et d'autres",
+   "ecarte_si": [
+    "Kinshasa",
+    "basin",
+    "Inga",
+    "rainforest",
+    "boat",
+    "DRC"
+   ],
+   "garde_si": [
+    "Brazzaville",
+    "bridge to Kinshasa",
+    "Republic of the Congo",
+    "Sassou"
+   ]
+  },
+  {
+   "mot": "conga",
+   "langues": [
+    "*"
+   ],
+   "sens": "danse et tambour, proche par la forme",
+   "ecarte_si": [
+    "danse",
+    "line",
+    "drum",
+    "Cuba",
+    "salsa",
+    "tambor"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Niari",
+   "langues": [
+    "fr"
+   ],
+   "sens": "département du Congo, proche de noms d'ailleurs",
+   "ecarte_si": [
+    "Inde",
+    "Iran",
+    "family",
+    "Mr",
+    "Kalahari"
+   ],
+   "garde_si": [
+    "Congo",
+    "Dolisie",
+    "Brazzaville",
+    "potasse"
+   ]
+  }
+ ],
+ "voisins": [
+  "CD",
+  "GA",
+  "CM",
+  "CF",
+  "AO"
+ ],
+ "a_part": [
+  "la sape et les sapeurs",
+  "la rumba congolaise (partagée avec Kinshasa)",
+  "les Diables rouges",
+  "les gorilles d'Odzala comme destination",
+  "la peinture de Poto-Poto"
+ ]
+}

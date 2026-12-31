@@ -1,0 +1,436 @@
+{
+ "code": "MZ",
+ "surs": [
+  {
+   "mot": "Maputo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "مابوتو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Мапуту",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "马普托",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nampula",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Quelimane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nacala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Inhambane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Xai-Xai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Chimoio",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lichinga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cabo Delgado",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province du nord"
+  },
+  {
+   "mot": "Mocímboa da Praia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Montepuez",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district des rubis"
+  },
+  {
+   "mot": "Gorongosa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parc national et massif"
+  },
+  {
+   "mot": "Cahora Bassa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "barrage"
+  },
+  {
+   "mot": "Frelimo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Renamo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti d'opposition"
+  },
+  {
+   "mot": "metical",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Moçambique",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "موزمبيق",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Мозамбик",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "莫桑比克",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Maputo",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement mozambicain",
+   "piege": "voir le protocole de Maputo"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Protocole de Maputo",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "traité africain sur les droits des femmes",
+   "ecarte_si": [
+    "droits des femmes",
+    "women's rights",
+    "ratification",
+    "Union africaine",
+    "abortion",
+    "avortement"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Mozambique government",
+    "Mozambique",
+    "Maputo"
+   ]
+  },
+  {
+   "mot": "Beira",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "région, journaux et lieux du Portugal ; aussi une ville du Mozambique",
+   "ecarte_si": [
+    "Portugal",
+    "Beira Interior",
+    "Beira Alta",
+    "Beira Baixa",
+    "beira-mar",
+    "à beira de",
+    "Castelo Branco",
+    "Covilhã"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Mozambique",
+    "Sofala",
+    "Maputo"
+   ]
+  },
+  {
+   "mot": "Gaza",
+   "langues": [
+    "*"
+   ],
+   "sens": "bande de Gaza ; Gaza est aussi une province du Mozambique",
+   "ecarte_si": [
+    "Hamas",
+    "Israel",
+    "Palestin",
+    "غزة",
+    "ceasefire",
+    "Rafah"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Mozambique",
+    "Xai-Xai",
+    "Limpopo"
+   ]
+  },
+  {
+   "mot": "Palma",
+   "langues": [
+    "es",
+    "ca",
+    "it",
+    "de",
+    "fr"
+   ],
+   "sens": "Palma de Majorque et La Palma ; Palma est aussi une ville du Cabo Delgado",
+   "ecarte_si": [
+    "Mallorca",
+    "Majorque",
+    "Canarias",
+    "La Palma",
+    "Baleares",
+    "Mallorquín"
+   ],
+   "garde_si": [
+    "Cabo Delgado",
+    "Mozambique",
+    "Moçambique",
+    "TotalEnergies",
+    "insurgents"
+   ]
+  },
+  {
+   "mot": "Podemos",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "parti espagnol et verbe « nous pouvons » ; Podemos est aussi un parti mozambicain",
+   "ecarte_si": [
+    "Sumar",
+    "PSOE",
+    "Madrid",
+    "España",
+    "podemos ver"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Mozambique",
+    "Maputo",
+    "Frelimo"
+   ]
+  },
+  {
+   "mot": "Tete",
+   "langues": [
+    "pt",
+    "fr",
+    "id"
+   ],
+   "sens": "prénom ou surnom, « tête » mal saisi ; Tete est aussi une province",
+   "ecarte_si": [
+    "chanteur",
+    "novela",
+    "apelido",
+    "actor"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Mozambique",
+    "carvão",
+    "Zambeze"
+   ]
+  },
+  {
+   "mot": "Mozambique drill",
+   "langues": [
+    "en"
+   ],
+   "sens": "technique de tir enseignée ailleurs",
+   "ecarte_si": [
+    "shooting",
+    "pistol",
+    "drill",
+    "training",
+    "firearm"
+   ],
+   "garde_si": [
+    "Maputo",
+    "Moçambique",
+    "Mozambique",
+    "Frelimo"
+   ]
+  },
+  {
+   "mot": "tilapia du Mozambique",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "espèce de poisson présente dans de nombreux pays",
+   "ecarte_si": [
+    "tilapia",
+    "poisson",
+    "invasive",
+    "aquaculture",
+    "species"
+   ],
+   "garde_si": [
+    "Maputo",
+    "Moçambique",
+    "Mozambique",
+    "Frelimo"
+   ]
+  },
+  {
+   "mot": "Canal du Mozambique",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "bras de mer cité pour Mayotte, Madagascar ou les cyclones",
+   "ecarte_si": [
+    "Mayotte",
+    "Madagascar",
+    "Comores",
+    "îles Éparses",
+    "cyclone"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Maputo",
+    "Cabo Delgado",
+    "Mozambique"
+   ]
+  },
+  {
+   "mot": "Pemba",
+   "langues": [
+    "*"
+   ],
+   "sens": "île de Zanzibar (Tanzanie) ; aussi le chef-lieu du Cabo Delgado",
+   "ecarte_si": [
+    "Zanzibar",
+    "Tanzania",
+    "cloves",
+    "Unguja"
+   ],
+   "garde_si": [
+    "Cabo Delgado",
+    "Moçambique",
+    "Mozambique",
+    "Maputo"
+   ]
+  },
+  {
+   "mot": "Manica",
+   "langues": [
+    "en",
+    "it",
+    "pt"
+   ],
+   "sens": "« manche » en italien et nom de marques ; aussi une province",
+   "ecarte_si": [
+    "camicia",
+    "maglia",
+    "boccaccia",
+    "hockey"
+   ],
+   "garde_si": [
+    "Moçambique",
+    "Mozambique",
+    "Chimoio",
+    "Maputo"
+   ]
+  }
+ ],
+ "voisins": [
+  "TZ",
+  "MW",
+  "ZM",
+  "ZW",
+  "ZA",
+  "SZ"
+ ],
+ "a_part": [
+  "cyclones et météo dans la région",
+  "athlètes et musiciens lusophones",
+  "séjours balnéaires",
+  "projets gaziers quand l'article parle surtout de la compagnie étrangère"
+ ]
+}

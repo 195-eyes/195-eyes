@@ -1,0 +1,353 @@
+{
+ "code": "LA",
+ "surs": [
+  {
+   "mot": "Vientiane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ວຽງຈັນ",
+   "langues": [
+    "lo"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "เวียงจันทน์",
+   "langues": [
+    "th"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "万象市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ビエンチャン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "비엔티안",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "فيينتيان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Вьентьян",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Luang Prabang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "琅勃拉邦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Savannakhet",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Champasak",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Pakse",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Vang Vieng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville touristique"
+  },
+  {
+   "mot": "Boten",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville frontière et zone économique (mot courant en néerlandais)"
+  },
+  {
+   "mot": "Pathet Lao",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mouvement historique"
+  },
+  {
+   "mot": "ສປປ ລາວ",
+   "langues": [
+    "lo"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Lao PDR",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "老挝",
+   "langues": [
+    "zh-Hans"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "寮國",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ラオス",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ประเทศลาว",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Vientiane",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement laotien",
+   "piege": "Souvent le lieu d'un sommet de l'ASEAN"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Laos",
+   "langues": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "sens": "« laos » : galanga en cuisine indonésienne, et « peuples » en grec",
+   "ecarte_si": [
+    "galanga",
+    "lengkuas",
+    "bumbu",
+    "rempah",
+    "recette",
+    "Indonesian spice"
+   ],
+   "garde_si": [
+    "Vientiane",
+    "Mekong",
+    "government",
+    "ASEAN"
+   ]
+  },
+  {
+   "mot": "lao",
+   "langues": [
+    "zh",
+    "vi",
+    "es"
+   ],
+   "sens": "« vieux » en chinois transcrit, « travail » en vietnamien, « lao » en cuisine",
+   "ecarte_si": [
+    "lao động",
+    "Lao Gan Ma",
+    "lao dong",
+    "Lao Cai",
+    "Lào Cai"
+   ],
+   "garde_si": [
+    "Vientiane",
+    "Mekong",
+    "kip",
+    "Laos"
+   ]
+  },
+  {
+   "mot": "Lào",
+   "langues": [
+    "vi"
+   ],
+   "sens": "la province vietnamienne de Lào Cai et le vent d'ouest (gió Lào)",
+   "ecarte_si": [
+    "Lào Cai",
+    "gió Lào",
+    "Sa Pa",
+    "cửa khẩu Lào Cai"
+   ],
+   "garde_si": [
+    "Viêng Chăn",
+    "Thủ tướng Lào",
+    "Việt - Lào",
+    "CHDCND Lào"
+   ]
+  },
+  {
+   "mot": "ลาว",
+   "langues": [
+    "th"
+   ],
+   "sens": "habitants et plats du nord-est de la Thaïlande, injure familière",
+   "ecarte_si": [
+    "ส้มตำ",
+    "เพลง",
+    "อีสาน",
+    "ลาดพร้าว",
+    "ลาวดวงเดือน"
+   ],
+   "garde_si": [
+    "เวียงจันทน์",
+    "สปป.ลาว",
+    "เขื่อน",
+    "รัฐบาลลาว"
+   ]
+  },
+  {
+   "mot": "寮",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "dortoir, internat, et nom ancien du pays",
+   "ecarte_si": [
+    "寮舎",
+    "学生寮",
+    "社員寮",
+    "茶寮",
+    "寮生",
+    "同寮"
+   ],
+   "garde_si": [
+    "寮國",
+    "寮国",
+    "永珍",
+    "中寮"
+   ]
+  },
+  {
+   "mot": "老",
+   "langues": [
+    "zh"
+   ],
+   "sens": "« vieux », et début de 老挝",
+   "ecarte_si": [
+    "老人",
+    "老师",
+    "老虎",
+    "老板",
+    "敬老",
+    "老百姓"
+   ],
+   "garde_si": [
+    "老挝",
+    "中老铁路",
+    "万象",
+    "老中"
+   ]
+  },
+  {
+   "mot": "Kip",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "sens": "poulet en néerlandais, prénom, et unité de mesure",
+   "ecarte_si": [
+    "kippen",
+    "recept",
+    "vogelgriep",
+    "singer",
+    "kilopound"
+   ],
+   "garde_si": [
+    "Laos",
+    "Vientiane",
+    "inflation",
+    "currency"
+   ]
+  },
+  {
+   "mot": "Laotian",
+   "langues": [
+    "en"
+   ],
+   "sens": "rat des rochers et cuisine laotienne à l'étranger",
+   "ecarte_si": [
+    "restaurant",
+    "recipe",
+    "rock rat",
+    "Fresno",
+    "Minnesota",
+    "King of the Hill"
+   ],
+   "garde_si": [
+    "Vientiane",
+    "Laos",
+    "government",
+    "dam"
+   ]
+  }
+ ],
+ "voisins": [
+  "TH",
+  "VN",
+  "KH",
+  "CN",
+  "MM"
+ ],
+ "a_part": [
+  "le tourisme à Luang Prabang",
+  "la cuisine laotienne",
+  "les fêtes bouddhiques"
+ ]
+}

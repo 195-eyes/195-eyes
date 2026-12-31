@@ -1,0 +1,446 @@
+{
+ "code": "IE",
+ "surs": [
+  {
+   "mot": "Dáil Éireann",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chambre des députés"
+  },
+  {
+   "mot": "Oireachtas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Seanad Éireann",
+   "langues": [
+    "*"
+   ],
+   "quoi": "sénat"
+  },
+  {
+   "mot": "Taoiseach",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef du gouvernement"
+  },
+  {
+   "mot": "Tánaiste",
+   "langues": [
+    "*"
+   ],
+   "quoi": "vice-Premier ministre"
+  },
+  {
+   "mot": "Gardaí",
+   "langues": [
+    "en",
+    "ga"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "An Garda Síochána",
+   "langues": [
+    "*"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Fianna Fáil",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Fine Gael",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Leinster House",
+   "langues": [
+    "en"
+   ],
+   "quoi": "siège du parlement"
+  },
+  {
+   "mot": "Áras an Uachtaráin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "résidence présidentielle"
+  },
+  {
+   "mot": "RTÉ",
+   "langues": [
+    "en",
+    "ga"
+   ],
+   "quoi": "audiovisuel public"
+  },
+  {
+   "mot": "Uisce Éireann",
+   "langues": [
+    "en",
+    "ga"
+   ],
+   "quoi": "entreprise publique de l'eau"
+  },
+  {
+   "mot": "Iarnród Éireann",
+   "langues": [
+    "en",
+    "ga"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Aer Lingus",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "Connacht",
+   "langues": [
+    "en",
+    "ga"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "County Galway",
+   "langues": [
+    "en"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "County Kerry",
+   "langues": [
+    "en"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Drogheda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "爱尔兰共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "République d'Irlande"
+  },
+  {
+   "mot": "都柏林",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Dublin"
+  },
+  {
+   "mot": "دبلن",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Dublin"
+  },
+  {
+   "mot": "Дублин",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "Dublin"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Dublin",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement irlandais",
+   "piege": "Dublin en Californie et en Ohio, sièges européens d'entreprises, règlement de Dublin sur l'asile"
+  },
+  {
+   "mot": "Merrion Street",
+   "langues": [
+    "en"
+   ],
+   "sens": "les services du gouvernement",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Northern Ireland",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'Irlande du Nord, qui fait partie du Royaume-Uni",
+   "ecarte_si": [
+    "Belfast",
+    "Stormont",
+    "DUP",
+    "PSNI",
+    "Derry",
+    "Antrim"
+   ],
+   "garde_si": [
+    "Dublin",
+    "Taoiseach",
+    "Gardaí",
+    "Dáil"
+   ]
+  },
+  {
+   "mot": "Irlande du Nord",
+   "langues": [
+    "fr"
+   ],
+   "sens": "partie du Royaume-Uni",
+   "ecarte_si": [
+    "Belfast",
+    "Stormont",
+    "unionistes",
+    "Derry",
+    "Londonderry"
+   ],
+   "garde_si": [
+    "Dublin",
+    "Taoiseach",
+    "République d'Irlande",
+    "gouvernement irlandais"
+   ]
+  },
+  {
+   "mot": "أيرلندا الشمالية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "partie du Royaume-Uni",
+   "ecarte_si": [
+    "بلفاست",
+    "ستورمونت",
+    "الوحدويين",
+    "المملكة المتحدة"
+   ],
+   "garde_si": [
+    "دبلن",
+    "الحكومة الأيرلندية",
+    "جمهورية أيرلندا",
+    "رئيس الوزراء الأيرلندي"
+   ]
+  },
+  {
+   "mot": "北爱尔兰",
+   "langues": [
+    "zh"
+   ],
+   "sens": "partie du Royaume-Uni",
+   "ecarte_si": [
+    "贝尔法斯特",
+    "英国",
+    "民主统一党",
+    "新芬党"
+   ],
+   "garde_si": [
+    "都柏林",
+    "爱尔兰总理",
+    "爱尔兰政府",
+    "爱尔兰共和国"
+   ]
+  },
+  {
+   "mot": "Sinn Féin",
+   "langues": [
+    "*"
+   ],
+   "sens": "parti présent aussi en Irlande du Nord",
+   "ecarte_si": [
+    "Stormont",
+    "Belfast",
+    "O'Neill",
+    "Northern Ireland",
+    "First Minister"
+   ],
+   "garde_si": [
+    "Dáil",
+    "Dublin",
+    "Taoiseach",
+    "Irish government"
+   ]
+  },
+  {
+   "mot": "Dublin",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes des États-Unis et règlement européen sur l'asile",
+   "ecarte_si": [
+    "Ohio",
+    "California",
+    "Georgia",
+    "Dublin Regulation",
+    "Dublin III",
+    "Pleasanton"
+   ],
+   "garde_si": [
+    "Ireland",
+    "Irish",
+    "Taoiseach",
+    "Gardaí"
+   ]
+  },
+  {
+   "mot": "Irish",
+   "langues": [
+    "en"
+   ],
+   "sens": "expressions, café, race de chien et surnom d'équipe",
+   "ecarte_si": [
+    "Fighting Irish",
+    "Notre Dame",
+    "Irish coffee",
+    "setter",
+    "wolfhound",
+    "Irish Spring"
+   ],
+   "garde_si": [
+    "Ireland",
+    "Dublin",
+    "Taoiseach",
+    "Dáil"
+   ]
+  },
+  {
+   "mot": "Ireland",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et prénom",
+   "ecarte_si": [
+    "Kathy Ireland",
+    "Mr",
+    "actress",
+    "coach",
+    "Jill",
+    "obituary"
+   ],
+   "garde_si": [
+    "Dublin",
+    "Irish",
+    "Taoiseach",
+    "Dáil"
+   ]
+  },
+  {
+   "mot": "Irlanda",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "prénom féminin, et l'Irlande du Nord abrégée",
+   "ecarte_si": [
+    "señora",
+    "concejala",
+    "Irlanda del Norte",
+    "Irlanda do Norte",
+    "cantante"
+   ],
+   "garde_si": [
+    "Dublín",
+    "Dublino",
+    "Dublim",
+    "Taoiseach"
+   ]
+  },
+  {
+   "mot": "Iceland",
+   "langues": [
+    "en"
+   ],
+   "sens": "confusion avec l'Islande, et une chaîne de supermarchés britannique",
+   "ecarte_si": [
+    "Reykjavik",
+    "volcano",
+    "supermarket",
+    "Grindavik"
+   ],
+   "garde_si": [
+    "Dublin",
+    "Irish",
+    "Taoiseach",
+    "Dáil"
+   ]
+  },
+  {
+   "mot": "İrlanda usulü",
+   "langues": [
+    "tr"
+   ],
+   "sens": "objets « irlandais » : café, ragoût, setter",
+   "ecarte_si": [
+    "kahvesi",
+    "yahni",
+    "setter",
+    "tarifi"
+   ],
+   "garde_si": [
+    "Dublin",
+    "hükümeti",
+    "İrlanda hükümeti",
+    "İrlanda Başbakanı"
+   ]
+  },
+  {
+   "mot": "爱尔兰雪达犬",
+   "langues": [
+    "zh"
+   ],
+   "sens": "chien setter irlandais et café irlandais",
+   "ecarte_si": [
+    "犬",
+    "宠物",
+    "咖啡",
+    "威士忌"
+   ],
+   "garde_si": [
+    "都柏林",
+    "总理",
+    "爱尔兰总理",
+    "爱尔兰政府"
+   ]
+  }
+ ],
+ "voisins": [
+  "GB",
+  "IS",
+  "IM"
+ ],
+ "a_part": [
+  "le rugby, qui réunit toute l'île",
+  "les sports gaéliques",
+  "la Saint-Patrick dans le monde",
+  "la littérature et la musique",
+  "le whiskey et les pubs",
+  "les sièges fiscaux de multinationales"
+ ]
+}

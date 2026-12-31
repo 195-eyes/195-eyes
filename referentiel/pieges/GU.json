@@ -1,0 +1,354 @@
+{
+ "code": "GU",
+ "surs": [
+  {
+   "mot": "Territory of Guam",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "关岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "グアム",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "괌",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Хагатна",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Hagåtña",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Hagatna",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chef-lieu"
+  },
+  {
+   "mot": "Tamuning",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Dededo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune la plus peuplée"
+  },
+  {
+   "mot": "Yigo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Mangilao",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Tumon",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier des hôtels"
+  },
+  {
+   "mot": "Talofofo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Inarajan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Andersen Air Force Base",
+   "langues": [
+    "en"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "安德森空军基地",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "Naval Base Guam",
+   "langues": [
+    "en"
+   ],
+   "quoi": "base navale"
+  },
+  {
+   "mot": "CHamoru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "peuple et langue autochtones"
+  },
+  {
+   "mot": "Guåhan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du territoire en chamorro"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Hagåtña",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement de Guam",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "GUAM",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'organisation GUAM (Géorgie, Ukraine, Azerbaïdjan, Moldavie)",
+   "ecarte_si": [
+    "Moldova",
+    "Azerbaijan",
+    "Ukraine",
+    "Georgia",
+    "democracy and economic development",
+    "GUAM summit"
+   ],
+   "garde_si": [
+    "Pacific",
+    "Hagåtña",
+    "island",
+    "Andersen"
+   ]
+  },
+  {
+   "mot": "ГУАМ",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "sens": "la même organisation de quatre pays",
+   "ecarte_si": [
+    "Молдова",
+    "Азербайджан",
+    "Украина",
+    "Грузия",
+    "организация",
+    "саммит"
+   ],
+   "garde_si": [
+    "Тихий океан",
+    "остров",
+    "база",
+    "КНДР"
+   ]
+  },
+  {
+   "mot": "Guam",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "sens": "une marque italienne de soins à base d'algues",
+   "ecarte_si": [
+    "fanghi",
+    "algae",
+    "alghe",
+    "cellulite",
+    "leggings",
+    "crema",
+    "Lacote"
+   ],
+   "garde_si": [
+    "Pacific",
+    "Pacifico",
+    "base",
+    "isola"
+   ]
+  },
+  {
+   "mot": "Chamorro",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "nom de famille très courant au Nicaragua et en Espagne",
+   "ecarte_si": [
+    "Nicaragua",
+    "Managua",
+    "Violeta",
+    "Cristiana",
+    "boxeador",
+    "Ortega",
+    "Confidencial"
+   ],
+   "garde_si": [
+    "Guam",
+    "Hagåtña",
+    "Marianas",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Guamá",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "fleuve et quartier au Brésil, commune à Cuba",
+   "ecarte_si": [
+    "Belém",
+    "Pará",
+    "Cuba",
+    "Santiago de Cuba",
+    "rio",
+    "bairro"
+   ],
+   "garde_si": [
+    "Guam",
+    "Pacific",
+    "Pacífico",
+    "Andersen"
+   ]
+  },
+  {
+   "mot": "Guamúchil",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville du Mexique et arbre",
+   "ecarte_si": [
+    "Sinaloa",
+    "Salvador Alvarado",
+    "Mazatlán",
+    "Culiacán",
+    "árbol"
+   ],
+   "garde_si": [
+    "Guam",
+    "Pacífico occidental",
+    "Andersen",
+    "isla de Guam"
+   ]
+  },
+  {
+   "mot": "GU",
+   "langues": [
+    "*"
+   ],
+   "sens": "abréviation (université de Georgetown, gels de sport, Gujarat)",
+   "ecarte_si": [
+    "Georgetown",
+    "energy gel",
+    "Gujarat",
+    "University",
+    "Gu Energy"
+   ],
+   "garde_si": [
+    "Guam",
+    "Hagåtña",
+    "Andersen",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "グアバ",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la goyave, proche de グアム à la lecture",
+   "ecarte_si": [
+    "果物",
+    "ジュース",
+    "茶",
+    "葉",
+    "栽培"
+   ],
+   "garde_si": [
+    "グアム",
+    "米軍",
+    "観光",
+    "基地"
+   ]
+  },
+  {
+   "mot": "guamo",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "sens": "arbre fruitier et commune de Colombie",
+   "ecarte_si": [
+    "Tolima",
+    "árbol",
+    "fruta",
+    "café",
+    "Colombia",
+    "sombra"
+   ],
+   "garde_si": [
+    "Guam",
+    "Pacific",
+    "Andersen",
+    "base"
+   ]
+  }
+ ],
+ "voisins": [
+  "MP",
+  "FM",
+  "PH"
+ ],
+ "a_part": [
+  "les vacances des touristes japonais et coréens, les mariages et les boutiques hors taxes",
+  "le serpent brun arboricole et la nature",
+  "les sportifs et les arts martiaux",
+  "les typhons brefs et les vols détournés vers l'île"
+ ]
+}

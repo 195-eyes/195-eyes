@@ -1,0 +1,391 @@
+{
+ "code": "BM",
+ "surs": [
+  {
+   "mot": "Bermuda Monetary Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "régulateur financier"
+  },
+  {
+   "mot": "Royal Bermuda Regiment",
+   "langues": [
+    "en"
+   ],
+   "quoi": "unité militaire"
+  },
+  {
+   "mot": "Bermuda Police Service",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "One Bermuda Alliance",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Progressive Labour Party Bermuda",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Bermuda Stock Exchange",
+   "langues": [
+    "en"
+   ],
+   "quoi": "bourse"
+  },
+  {
+   "mot": "Bermuda Tourism Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "office du tourisme"
+  },
+  {
+   "mot": "Bermuda Hospitals Board",
+   "langues": [
+    "en"
+   ],
+   "quoi": "hôpitaux publics"
+  },
+  {
+   "mot": "Bermuda Government",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Government of Bermuda",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Butterfield Bank",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque locale"
+  },
+  {
+   "mot": "Sandys Parish",
+   "langues": [
+    "en"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "BELCO",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie d'électricité"
+  },
+  {
+   "mot": "Bermudian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant du territoire"
+  },
+  {
+   "mot": "Bermudien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "habitant du territoire"
+  },
+  {
+   "mot": "百慕大政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "バミューダ諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Бермудские острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "جزر برمودا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Islas Bermudas",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Bermuda Adaları",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Hamilton",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement du territoire",
+   "piege": "aussi une ville de l'Ontario, de Nouvelle-Zélande, d'Écosse et un nom de famille"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Bermuda shorts",
+   "langues": [
+    "en"
+   ],
+   "sens": "le vêtement",
+   "ecarte_si": [
+    "shorts",
+    "fashion",
+    "wear",
+    "style"
+   ],
+   "garde_si": [
+    "Hamilton",
+    "government",
+    "Bermuda",
+    "Bermudian"
+   ]
+  },
+  {
+   "mot": "bermuda",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "le short, ou la tondeuse et la coupe",
+   "ecarte_si": [
+    "short",
+    "pantalón",
+    "moda",
+    "calça",
+    "look",
+    "tenue"
+   ],
+   "garde_si": [
+    "Hamilton",
+    "ouragan",
+    "gouvernement",
+    "Bermudian"
+   ]
+  },
+  {
+   "mot": "Bermuda Triangle",
+   "langues": [
+    "en"
+   ],
+   "sens": "le triangle des Bermudes, mystère ou image de disparition",
+   "ecarte_si": [
+    "triangle",
+    "mystery",
+    "vanish",
+    "disappear",
+    "theory"
+   ],
+   "garde_si": [
+    "Hamilton",
+    "Bermuda",
+    "Bermudian",
+    "Royal Bermuda Regiment"
+   ]
+  },
+  {
+   "mot": "Triangle des Bermudes",
+   "langues": [
+    "fr"
+   ],
+   "sens": "mystère ou image d'un lieu où tout disparaît",
+   "ecarte_si": [
+    "mystère",
+    "disparition",
+    "disparaît",
+    "légende"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "百慕大三角",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le triangle légendaire",
+   "ecarte_si": [
+    "三角",
+    "神秘",
+    "失踪",
+    "沉船"
+   ],
+   "garde_si": [
+    "百慕大政府",
+    "Bermuda",
+    "Bermudian",
+    "Royal Bermuda Regiment"
+   ]
+  },
+  {
+   "mot": "مثلث برمودا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le triangle légendaire",
+   "ecarte_si": [
+    "مثلث",
+    "لغز",
+    "اختفاء",
+    "طائرات"
+   ],
+   "garde_si": [
+    "حكومة برمودا",
+    "Bermuda",
+    "Bermudian",
+    "Royal Bermuda Regiment"
+   ]
+  },
+  {
+   "mot": "Бермудский треугольник",
+   "langues": [
+    "ru"
+   ],
+   "sens": "le triangle légendaire",
+   "ecarte_si": [
+    "треугольник",
+    "тайна",
+    "исчез",
+    "загадка"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Bermudadreieck",
+   "langues": [
+    "de"
+   ],
+   "sens": "le triangle légendaire, ou un quartier de bars à Bochum et Fribourg",
+   "ecarte_si": [
+    "Bochum",
+    "Freiburg",
+    "Kneipen",
+    "verschwunden"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Bermuda grass",
+   "langues": [
+    "en"
+   ],
+   "sens": "le chiendent, une herbe à gazon",
+   "ecarte_si": [
+    "lawn",
+    "turf",
+    "grass",
+    "golf",
+    "seed"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Bermuda-based",
+   "langues": [
+    "en"
+   ],
+   "sens": "société étrangère simplement domiciliée sur place",
+   "ecarte_si": [
+    "shares",
+    "reinsurer",
+    "holdings",
+    "dividend",
+    "quarterly"
+   ],
+   "garde_si": [
+    "Bermuda Monetary Authority",
+    "premier",
+    "Bermuda",
+    "Bermudian"
+   ]
+  },
+  {
+   "mot": "Bermuda",
+   "langues": [
+    "en"
+   ],
+   "sens": "dépression ou anticyclone des Bermudes dans la météo des États-Unis",
+   "ecarte_si": [
+    "Bermuda High",
+    "heat wave",
+    "humidity",
+    "forecast"
+   ],
+   "garde_si": [
+    "Hamilton",
+    "landfall",
+    "Bermudian",
+    "Royal Bermuda Regiment"
+   ]
+  },
+  {
+   "mot": "Bermudas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "short, en espagnol et en portugais",
+   "ecarte_si": [
+    "pantalones",
+    "bermudas vaqueras",
+    "moda",
+    "calções"
+   ],
+   "garde_si": [
+    "huracán",
+    "Hamilton",
+    "Bermuda",
+    "Bermudian"
+   ]
+  }
+ ],
+ "voisins": [
+  "BS"
+ ],
+ "a_part": [
+  "la voile et les régates",
+  "le triathlon",
+  "le golf",
+  "les ouragans au large",
+  "le siège fiscal d'entreprises étrangères"
+ ]
+}

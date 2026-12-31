@@ -1,4 +1,5 @@
 """Lire Internet sans se laisser piéger : un petit serveur local joue les sites hostiles."""
+import gzip
 import itertools
 import pathlib
 import re
@@ -7,6 +8,7 @@ import sys
 import threading
 import time
 import unittest
+import zlib
 from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
@@ -111,6 +113,22 @@ class Lire(unittest.TestCase):
         self.assertEqual((contenu, tetes["etag"]), (b"bonjour", "x"))
         self.assertIn("GET /a%20b?c=%C3%A9 HTTP/1.1", s.demandes[0])
         self.assertIn("195EyesBot", s.demandes[0])
+
+    def test_un_en_tete_repete_garde_toutes_ses_valeurs(self):
+        double = reponse().replace(b"\r\n\r\n", b"\r\nX-Robots-Tag: noai\r\nX-Robots-Tag: all\r\nLocation: /a\r\nLocation: /b\r\n\r\n", 1)
+        with Serveur(double):
+            _, tetes = reseau.lire("https://exemple.test/a", essais=1)
+        self.assertEqual((tetes["x-robots-tag"], tetes["location"]), ("noai, all", "/a"))
+
+    def test_une_page_serree_malgre_nous(self):
+        nu = zlib.compressobj(wbits=-15)
+        for forme, serre in (("", b"bonjour"), ("identity", b"bonjour"), ("gzip", gzip.compress(b"bonjour")), ("Deflate", zlib.compress(b"bonjour")), ("deflate", nu.compress(b"bonjour") + nu.flush())):
+            with self.subTest(forme):
+                self.assertEqual(reseau.ouvrir(serre, {"content-encoding": forme}, 100), b"bonjour")
+        for forme, serre, raison in (("br", b"bonjour", "inconnue"), ("gzip", b"bonjour", "illisible"), ("gzip", gzip.compress(b"bonjour")[:-9], "illisible"), ("gzip", gzip.compress(b"bon") + gzip.compress(b"jour"), "illisible"), ("gzip", gzip.compress(b"0" * 10**6), "trop lourd")):
+            with self.subTest(raison), self.assertRaises(reseau.Refus) as r:
+                reseau.ouvrir(serre, {"content-encoding": forme}, 100)
+            self.assertIn(raison, str(r.exception))
 
     def test_l_adresse_demandee_est_la_bonne(self):
         """Une double barre, un accent écrit tel quel et une espace dans un renvoi ne changent pas l'adresse."""
@@ -295,7 +313,13 @@ class Adresses(unittest.TestCase):
         with mock.patch.dict(reseau._prochain, clear=True), mock.patch("time.monotonic", return_value=100.0), mock.patch("time.sleep", dodos.append):
             for s in ("a.test", "a.test", "b.test", "a.test"):
                 reseau.attendre(s)
-        self.assertEqual(dodos, [0, 1, 0, 2])
+            for s in ("www.exemple.kg", "ru.exemple.kg"):
+                reseau.attendre(s)
+        self.assertEqual(dodos, [0, 1, 0, 2, 0, 1])
+
+    def test_les_sous_domaines_attendent_ensemble(self):
+        for hote, attendu in (("ru.exemple.kg", "exemple.kg"), ("exemple.kg", "exemple.kg"), ("www.exemple.com.au", "exemple.com.au"), ("exemple.com.au", "exemple.com.au"), ("www.journal.com", "journal.com"), ("localhost", "localhost"), ("dvb.no", "dvb.no"), ("autre.dvb.no", "dvb.no"), ("a.exemple.co.uk", "exemple.co.uk")):
+            self.assertEqual(reseau._famille(hote), attendu)
 
     def test_l_heure_passee_pendant_la_connexion(self):
         """La minuterie a sonné avant que la prise existe : on ne commence pas la poignée de main."""

@@ -84,3 +84,18 @@ Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la mai
 `medias-ajoutes.json` est écrit à la main : quelques médias de pays que les listes ne connaissent presque pas (Burundi, Fidji, Maurice, Monténégro, Sierra Leone, Timor oriental, Togo, Zambie). Chacun a deux sources indépendantes et un siège prouvé. Un site exclu n'y entre pas. `medias-pays.json` porte les pays tranchés à la main.
 
 Un journal qui ne veut pas figurer sur le site l'écrit dans son `robots.txt` : voir <https://195-eyes.com/robot>.
+
+## Les flux : `flux.json`
+
+Les flux RSS que les journaux nous laissent lire. Avant d'y entrer, un site passe cinq portes : son `robots.txt`, son signal d'usage, sa réserve de fouille (TDMRep, `noai`), ses conditions, et un flux vivant. Un « peut-être » vaut non.
+
+- **Les conditions** : le programme garde leur texte entier et le pied de la page d'accueil ; quelqu'un les lit, et c'est lui qui décide. Une page de conditions vue mais illisible ferme la porte.
+- **Les liens douteux** : des « conditions » qui ne mènent nulle part, ou le mot seul au pied de la page. Le programme ne les ouvre pas ; le journal attend que quelqu'un regarde.
+- **Les renvois** : une adresse permise peut mener ailleurs. Chaque renvoi repasse par les trois premières portes et doit mener à la page demandée ; jamais à un article. Un `robots.txt` qui renvoie vers une autre page vaut un refus. Une réserve TDMRep rangée ailleurs se lit là où elle est ; si le site renvoie vers son accueil, c'est qu'il n'en a pas.
+- **Chaque lecture** repasse par les trois premières portes.
+
+`conditions` dit quelle page a été lue, `a_tenir` ce qu'elle demande, `titre_seul` qu'on n'y prend que les titres, sans les résumés.
+
+## Les langues : `langues.json`
+
+Fabriqué par `python chaine/referentiel/langues.py`, jamais modifié à la main. Il reconnaît la langue d'un titre par ses groupes de trois lettres et son écriture, parce qu'un flux dit parfois une langue et en publie une autre.

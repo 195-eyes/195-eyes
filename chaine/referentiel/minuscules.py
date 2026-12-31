@@ -22,7 +22,7 @@ from titres import LANGUES  # noqa: E402
 
 PART = 0.05  # vu sans majuscule une fois sur vingt, au moins trois fois : c'est un mot
 # Depuis la guerre, une partie de la presse ukrainienne écrit exprès « росія » sans majuscule : c'est bien le pays.
-SAUF = {"uk": ("росі", "москв")}
+SAUF = {"uk": ("росі", "москв"), "hu": ("iránt",)}  # « iránt » (envers) ne commence jamais un titre
 # « berlini », « engleski », « amerikalı » : un adjectif s'écrit toujours sans majuscule dans ces langues, et parle bien du pays.
 ADJECTIF = {"hu": "i$", "az": "l[ıiuü]$"} | dict.fromkeys(("bs", "hr", "sr", "sl", "mk", "cs", "sk", "pl", "bg", "ru", "uk", "be"), r"\w{3}(?:sk|ск|цк|ck|ćk|čk|ськ|цьк)\w{0,4}$") | {"is": r"\w{3}sk\w{0,3}$"}
 FIN = re.compile(r"[.!?:;«»„“”\"'()\[\]–—|•]\s*$")

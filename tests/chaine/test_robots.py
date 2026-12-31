@@ -204,7 +204,7 @@ class Fautes(unittest.TestCase):
         self.assertEqual(ouvertes, [])
 
     def test_signaux_mal_ecrits(self):
-        for signal in ("ai-train=no; search=no", "ai-train=no search=no", "search: no", "ai_input=no", "search = no", "search=no,ai-train=yes"):
+        for signal in ("ai-train=no; search=no", "ai-train=no search=no", "search: no", "ai_input=no", "search = no", "search=no,ai-train=yes", "ai input=no"):
             with self.subTest(signal):
                 self.assertFalse(C(f"User-agent: *\nContent-Signal: {signal}").usage)
         self.assertTrue(C("User-agent: *\nContent-Signal: ai-train=no; search=yes, ai-input=yes").usage)
@@ -214,9 +214,20 @@ class Fautes(unittest.TestCase):
                       "User-agent: *\nDisallow: /a\nAgent list\nDisallow: /", "User-agent: *\nDisallow:\n/"):
             with self.subTest(texte):
                 self.assertFalse(C(texte).permet("/rss"))
-        for refus in ("Desallow: /", "Dsallow: /", "isallow: /", "Disallow/", "Disallow: all", "Disallow: .*", "Disallow: /.*", "Disallow: ./", "Disallow: *.*"):
+        for refus in ("Desallow: /", "Dsallow: /", "isallow: /", "Disallow/", "Disallow: all", "Disallow: .*", "Disallow: /.*", "Disallow: ./", "Disallow: *.*",
+                      "Disal: /", "Not allow: /", "Disallow：/", "Disallow: \\", "Disallow: ^/.*$", "Disallow: /*/", "Disallow: %2F", "<pre>Disallow: /</pre>"):
             with self.subTest(refus):
                 self.assertFalse(C(f"User-agent: *\n{refus}").permet("/rss"))
+
+    def test_un_en_tete_abrege_ouvre_un_groupe(self):
+        for mot in ("Agent", "Agents", "Robot", "Bots", "Crawler", "AGENT ", "Web-agent"):
+            with self.subTest(mot):
+                self.assertFalse(robots.comprendre(f"User-agent: GPTBot\nDisallow: /a\n\n{mot}: *\nDisallow: /\n").permet("/rss"))
+        self.assertTrue(robots.comprendre("User-agent: GPTBot\nDisallow: /\n\nAgent: Autre\nDisallow: /\n").permet("/rss"))
+
+    def test_une_reserve_se_lit_sans_detour(self):
+        for chemin in ("/feed/", "//feed/", "/a/%2e%2e/feed/", "/a/../feed/"):
+            self.assertTrue(robots.reserve('[{"location":"/feed/","tdm-reservation":1}]', chemin), chemin)
 
     def test_un_detour_ne_passe_pas(self):
         r = C("User-agent: *\nDisallow: /feed")

@@ -101,12 +101,13 @@ def _pour_tous(noms: list[str]) -> bool:
 NOUS = "\n"  # aucun site ne peut écrire ce nom-là
 LONGUE = 4096  # une règle plus longue n'est pas une règle : on ne la lit pas, et le fichier ferme tout
 # Des retours à la ligne perdus : « User-agent: * Disallow: / » tient deux lignes en une.
-_COUPE = re.compile(r"\\[nr]|<br ?/?>|(?<=.)(?=(?:user-?agent|disallow|sitemap|crawl-delay|content-signal|content-usage) ?:)|(?<=[ */])(?<!dis )(?=allow ?:)", re.I)
+_COUPE = re.compile(r"\\[nr]|</?[a-z]{1,10} ?/?>|(?<=.)(?=(?:user-?agent|disallow|sitemap|crawl-delay|content-signal|content-usage) ?:)|(?<=[ */])(?<!dis )(?<!not )(?=allow ?:)", re.I)
 # « Disallow: all », « .* », « ./ » : des façons fausses, et claires, de dire « tout ».
-_TOUT = {"all", "any", ".*", "/.*", "./", "*.*", "/*.*", "*."}
+_TOUT = {"all", "any", "\\", "/\\", "/*/", "%2f", "/%2f", ".*", "/.*", "./", "*.*", "/*.*", "*."}
 _SITE = re.compile(r"https?://[^/]*|//[^/]+\.[^/]+", re.I)
 _BORDS = " ;,\"'“”«»"
 _TETE = re.compile(r"[A-Za-z _-]*")
+_COURTS = {"agent", "agents", "robot", "robots", "bot", "bots", "crawler", "crawlers", "spider"}
 
 
 @functools.lru_cache(4096)
@@ -119,6 +120,8 @@ def _cle(mot: str) -> str:
         return "signal"
     if not 4 < len(m) < 16:
         return ""
+    if m.startswith("disal") or m.endswith("allow"):  # « Disal », « Not allow »
+        return "disallow"
     if difflib.SequenceMatcher(None, m, "disallow").ratio() >= 0.8:
         return "disallow"
     return "agent" if difflib.SequenceMatcher(None, m, "useragent").ratio() >= 0.8 else ""
@@ -129,6 +132,8 @@ def _ligne(ligne: str) -> tuple[str, str]:
     tete = _TETE.match(ligne)[0]
     if ligne[len(tete):len(tete) + 1] in (":", "=", ";") and not (" " in tete.strip() and _cle(tete.split(" ")[0])) and (cle := _cle(tete)):
         return cle, ligne[len(tete):].lstrip(":=; ").strip(_BORDS)
+    if ligne[len(tete):len(tete) + 1] in (":", "=") and (tete.strip().lower() in _COURTS or tete.strip().lower().endswith("agent")):  # « Agent: * » ouvre un groupe pour tous : ce n'est pas la suite du groupe d'avant
+        return "agent", ligne[len(tete):].lstrip(":= ").strip(_BORDS)
     if ligne[:1] in ("/", "*"):  # une adresse seule, sous un « Disallow: » laissé vide
         return "disallow", ligne
     if ligne[len(tete):len(tete) + 1] in ("/", "*") and _cle(tete) == "disallow":
@@ -153,6 +158,8 @@ def _chemins(cle: str, val: str) -> list[str]:
     for v in (val, val.split(" ")[0], *re.split(r" ?[,;] ?(?=[/*])| (?=[/*]|https?:)", val)):
         if u := _SITE.match(v):
             v = v[u.end():]
+        if v[:1] == "^":  # une expression régulière : « ^/.*$ »
+            v = v[1:].rstrip("$")
         if v[:1] != "*":
             v = "/" + v.lstrip("/")
         r.append(v if v.strip("*") and v[1:].lower() not in _TOUT and v not in _TOUT else "/*")  # plus long que « Allow: / » : le refus l'emporte
@@ -166,7 +173,7 @@ def comprendre(texte: str) -> Regles:
     orphelins: list[tuple[str, str]] = []  # des refus écrits avant tout « User-agent » : ils visent tout le monde
     en_tete, vu = False, False
     # Un commentaire et des espaces en trop ne disent rien ; ce qui suit une coupure est un « morceau » de rang 1 ou plus.
-    propres = (" ".join(l.lstrip("\ufeff").split("#", 1)[0].split()) for l in texte.splitlines())
+    propres = (" ".join(l.lstrip("\ufeff").split("#", 1)[0].replace("：", ":").split()) for l in texte.splitlines())
     for ligne, rang in ((m, rang) for l in propres for rang, m in enumerate(_COUPE.split(l))):
         ligne = ligne.strip()
         cle, val = _ligne(ligne[:LONGUE])
@@ -197,7 +204,7 @@ def comprendre(texte: str) -> Regles:
     return Regles(
         tuple(dict.fromkeys((cle == "allow", _forme(val)) for cle, val in lignes if val and cle != "signal")),
         bool(groupes[NOUS]),
-        tuple((c.replace("_", "-"), v) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in re.split("[,; ]+", re.sub(" ?[=:] ?", "=", val.lower())))),
+        tuple((c.replace("_", "-"), v) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in re.split("[,; ]+", re.sub(r"\bai (?=input|train)", "ai-", re.sub(" ?[=:] ?", "=", val.lower()))))),
     )
 
 
@@ -234,7 +241,8 @@ def reserve(texte: str, chemin: str) -> bool:
     if not isinstance(d, list) or not all(isinstance(x, dict) for x in d):
         return True
     try:
-        return any(str(x.get("tdm-reservation")) != "0" and _colle(_forme(l if isinstance(l := x.get("location"), str) else "/"), _forme(chemin)) for x in d)
+        chemin = _forme(chemin)  # les deux écritures, comme dans « permet »
+        return any(str(x.get("tdm-reservation")) != "0" and _colle(_forme(l if isinstance(l := x.get("location"), str) else "/"), c) for x in d for c in {chemin, _droit(chemin)})
     except ValueError:
         return True  # une adresse impossible à écrire : le doute protège le site
 

@@ -124,6 +124,7 @@ def formule(t: str) -> str:
     return p.replace(" ", "") if COLLEES.search(p) else " ".join(MOT.findall(p))
 
 
+HU_ENGIN = re.compile(r"\w+-\w")  # « Orosz MiG-31-es », « Kínai Tesla-rivális » : pas une personne
 TON_FINAL = re.compile("(o|u)(a|e|y)([\u0300\u0301\u0303\u0309\u0323])(?![a-z\u0300-\u036f])")
 
 
@@ -336,6 +337,7 @@ class Juge:
                 for f in formes.split():
                     self.sigles[l][" ".join(MOT.findall(f))].add((c, "nom"))
         for (l, m), ensemble in self.paires.items():
+            self.sigles_colles.setdefault(l, set()).add(m)
             (self.colles if COLLEES.search(m) else self.mots)[l][m] = {(c, "nom") for c in ensemble}
         # Le statut de Jérusalem est disputé : le mot seul ne désigne ni Israël ni la Palestine.
         jerusalem = {f for formes in noms.get("IL", {}).get("capitale", {}).values() for f in formes}
@@ -483,7 +485,7 @@ class Juge:
                     # Pas plus que « 米ロ » (États-Unis et Russie) n'est dans « 米ロサンゼルス ».
                     if pays and ((i and KATAKANA.match(bout) and KATAKANA.match(plie, i - 1)) or (KATAKANA.match(bout[-1]) and KATAKANA.match(plie, i + n))):
                         continue
-                    if pays and langue == "zh" and n <= 4 and self.decoupe.a_cheval(plie, i, i + n):
+                    if pays and langue == "zh" and n <= 4 and self.decoupe.a_cheval(plie, i, i + n, (langue, bout) in self.paires):
                         continue
                     if pays and langue == "ja" and i and IDEOGRAMMES.match(plie, i - 1) and (bout == "中国" and plie[i + 2:i + 3] in APRES_CHINE or plie[i - 1] in MOT_EN_COURS.get(bout[0], ())):
                         continue
@@ -530,7 +532,7 @@ class Juge:
                     continue
                 ecrit = " ".join(plies[i:i + n])
                 # En hongrois, « török » (turc) n'a pas de majuscule : « Török Anna » est une personne.
-                if langue == "hu" and n == 1 and not crier and jetons[i][0][:1].isupper() and (i or (len(jetons) > 1 and jetons[1][0][:1].isupper())):
+                if langue == "hu" and n == 1 and not crier and jetons[i][0][:1].isupper() and (i or (len(jetons) > 1 and jetons[1][0][:1].isupper() and jetons[1][0][1:].islower() and not HU_ENGIN.match(texte, jetons[1][1]))):
                     pays = {(p, s) for p, s in pays if s not in ("habitant", "adjectif")}
                 r += [Indice(p, s, forme, jetons[i][1], jetons[i + n - 1][2], resume, ecrit) for p, s in pays if not self._relu(self.jamais, langue, ecrit, p)]
                 pas = n
@@ -542,7 +544,7 @@ class Juge:
         """« 中印尼 » : la Chine et l'Indonésie, pas « 中印 » et un reste. En japonais, un sigle ne suit pas un autre idéogramme."""
         for n in range(2, 9):
             suite = plie[i + 1:i + 1 + n]
-            if len(suite) == n and suite not in self.sigles_colles.get(langue, ()) and (self.colles.get(langue, {}).get(suite) or self.colles.get("*", {}).get(suite)):
+            if len(suite) == n and suite not in self.sigles_colles.get(langue, ()) and (self.colles.get(langue, {}).get(suite) or self.colles.get("*", {}).get(suite)) and not (langue == "zh" and self.decoupe.a_cheval(plie, i + 1, i + 1 + n)):
                 return False
         avant = plie[i - 1] if i else ""
         if any(x.fin == i for x in vus):

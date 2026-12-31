@@ -65,9 +65,7 @@ Relu à la main. Le mot que les journaux écrivent et que ni Wikidata ni CLDR ne
 
 ## Les mots chinois : `mots-chinois.txt.gz`
 
-Le chinois n'écrit pas d'espaces. Dans « 其中国有企业 » (« dont les entreprises publiques »), on voit « 中国 », la Chine, à cheval sur deux mots. Cette liste de 219 000 mots et de leur fréquence permet de couper la phrase. Elle vient du dictionnaire `dict.txt.big` de [jieba](https://github.com/fxsjy/jieba), copyright 2013 Sun Junyi, sous licence MIT :
-
-> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, provided that the above copyright notice and this permission notice appear in all copies. The Software is provided "as is", without warranty of any kind.
+Le chinois n'écrit pas d'espaces. Dans « 其中国有企业 » (« dont les entreprises publiques »), on voit « 中国 », la Chine, à cheval sur deux mots. Cette liste de 219 000 mots et de leur fréquence permet de couper la phrase. Elle vient du dictionnaire `dict.txt.big` de [jieba](https://github.com/fxsjy/jieba), copyright 2013 Sun Junyi, sous licence MIT (texte entier dans `LICENSES/MIT-jieba.txt`).
 
 Fabriquée par `python chaine/referentiel/mots_chinois.py <dict.txt.big>`, jamais modifiée à la main. Quelques mots de presse ajoutés sont en tête de ce script.
 

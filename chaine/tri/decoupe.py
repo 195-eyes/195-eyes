@@ -46,10 +46,14 @@ class Decoupe:
                 i += len(mot)
         return tuple(r)
 
-    def a_cheval(self, texte: str, debut: int, fin: int) -> bool:
-        """Un mot commence avant ce nom et finit dedans, ou commence dedans et finit après."""
+    def a_cheval(self, texte: str, debut: int, fin: int, paire: bool = False) -> bool:
+        """Un mot commence avant ce nom et finit dedans, ou commence dedans et finit après.
+        Deux pays en deux signes (« 韩美 ») ne sont pas non plus le début d'un mot plus long."""
+        if paire and any(a <= debut and b > fin for a, b in self.bornes(texte)):
+            return True
         return any(a < debut < b < fin or (debut < a < fin < b and not self._suite(texte, a, b, fin)) for a, b in self.bornes(texte))
 
     def _suite(self, texte: str, a: int, b: int, fin: int) -> bool:
         """« 桃園 | 市長 » : le maire de la ville de Taoyuan. « 全国 | 人大常委会 » : le comité de l'assemblée. Le nom y est bien."""
-        return (a == fin - 1 and texte[a] in VILLE and texte[fin] in CHEF) or (fin - a > 1 and texte[a:fin] in self.poids and texte[fin:b] in self.poids)
+        # « 美国务卿 » se coupe « 美 | 国务卿 » : le pays en un signe, puis son ministre. C'est le même pays que « 美国 ».
+        return (a == fin - 1 and (texte[a] in VILLE and texte[fin] in CHEF or texte[a] in "国國")) or (fin - a > 1 and texte[a:fin] in self.poids and texte[fin:b] in self.poids)

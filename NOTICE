@@ -14,6 +14,10 @@ Country names in referentiel/pays.json and referentiel/noms-cldr.json come from
 the Unicode CLDR (Unicode License v3, full text in LICENSES/Unicode-3.0.txt).
 Names in referentiel/noms/ come from Wikidata (CC0 1.0).
 
+Chinese words and their frequencies in referentiel/mots-chinois.txt.gz come from
+jieba, https://github.com/fxsjy/jieba, Copyright (c) 2013 Sun Junyi (MIT, full
+text in LICENSES/MIT-jieba.txt).
+
 The media register (referentiel/medias.json, inscrits.json) crosses independent
 open lists. It keeps facts only: domain, name, country, language, owner company.
 - Wikidata (CC0 1.0), read through QLever.

@@ -10,7 +10,7 @@ import pathlib
 import sys
 
 # Des mots de la presse que cette liste ne connaît pas, ou à peine : « 台海军演 » (manœuvres dans le détroit de Taïwan).
-AJOUTS = {"军演": 3000, "軍演": 3000, "访华": 1000, "訪華": 1000, "驻华": 500, "駐華": 500}
+AJOUTS = {"军演": 3000, "軍演": 3000, "访华": 1000, "訪華": 1000, "驻华": 500, "駐華": 500} | dict.fromkeys(("元首", "外长", "外長", "防长", "防長", "军方", "軍方"), 12000)
 SORTIE = pathlib.Path(__file__).resolve().parents[2] / "referentiel/mots-chinois.txt.gz"
 
 

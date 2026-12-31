@@ -514,7 +514,7 @@ class Relecture(unittest.TestCase):
                 self.assertEqual(surs if interdits == "*" else surs & set(interdits.split()), set())
 
     def test_titres_inventes(self):
-        """Quatorze cents titres inventés par des relecteurs neufs, en soixante langues : langue, titre, pays attendus.
+        """Deux mille titres inventés par des relecteurs neufs, en soixante langues : langue, titre, pays attendus.
         Tout pays attendu est au moins un « oui » ; aucun autre n'est sûr."""
         for ligne in (pathlib.Path(__file__).parent / "titres-inventes.tsv").read_text(encoding="utf-8").splitlines():
             langue, titre, attendus = ligne.split("\t")
@@ -528,7 +528,7 @@ class Decoupage(unittest.TestCase):
     """Le chinois n'écrit pas d'espaces : un nom à cheval sur deux mots n'y est pas."""
 
     def test_a_cheval(self):
-        for texte, nom, attendu in (("其中国有企业", "中国", True), ("中国有企业", "中国", False), ("桃園市長出席", "桃園市", False), ("全国人大常委会", "全国人大", False)):
+        for texte, nom, attendu in (("其中国有企业", "中国", True), ("中国有企业", "中国", False), ("桃園市長出席", "桃園市", False), ("美国务卿抵达", "美国", False), ("中美元首会晤", "中美", False), ("全国人大常委会", "全国人大", False)):
             i = texte.index(nom)
             self.assertEqual(JUGE.decoupe.a_cheval(texte, i, i + len(nom)), attendu, texte)
 

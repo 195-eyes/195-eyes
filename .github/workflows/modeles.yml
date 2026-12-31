@@ -1,0 +1,50 @@
+name: Modèles
+
+# Refaire notre copie figée des modèles publics : prendre l'original, vérifier son empreinte, le couper, le joindre à la version « modeles-1 ».
+# À la main seulement, le jour où la version manque ou change. Le second juge, entraîné par nous, est joint à part.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: modeles
+  cancel-in-progress: false
+
+jobs:
+  copier:
+    name: Copier (${{ matrix.modele }})
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        modele: [grand, petit]
+    permissions:
+      contents: write # joindre les morceaux à la version
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Prendre, vérifier, couper, joindre
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODELE: ${{ matrix.modele }}
+        run: |
+          python3 chaine/modeles.py "$RUNNER_TEMP/entier" "$MODELE"
+          export GH_REPO="$GITHUB_REPOSITORY"
+          gh release view modeles-1 > /dev/null || gh release create modeles-1 --latest=false --title "Modèles, copie figée 1" --notes "Les modèles dont la chaîne se sert. Origine, licence et empreintes : machine/modeles.json."
+          # Un morceau à la fois : le disque ne tient pas deux copies. Un morceau déjà bon ne se renvoie pas, car le remplacer l'efface d'abord.
+          for k in $(seq 0 20); do
+            rm -rf "$RUNNER_TEMP/morceau"
+            python3 chaine/modeles.py couper "$RUNNER_TEMP/entier" "$RUNNER_TEMP/morceau" "$MODELE:$k"
+            f=$(find "$RUNNER_TEMP/morceau" -type f)
+            [ -n "$f" ] || break
+            e="sha256:$(sha256sum "$f" | cut -d ' ' -f 1)"
+            for n in 1 2 3 4; do
+              if gh release view modeles-1 --json assets --jq '.assets[] | "\(.name) \(.digest)"' | grep -qxF "$(basename "$f") $e"; then echo "$(basename "$f") : en place"; continue 2; fi
+              [ "$n" = 4 ] || gh release upload modeles-1 "$f" --clobber || sleep 30
+            done
+            echo "::error::$(basename "$f") n'est pas arrivé"; exit 1
+          done

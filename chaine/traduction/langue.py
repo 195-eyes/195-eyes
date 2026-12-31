@@ -126,7 +126,7 @@ def poids(texte: str) -> dict[str, float]:
 
 
 # Les créoles n'ont pas de table, et leurs titres ressemblent au français ou à l'espagnol. Deux de ces petits mots, qui n'existent ni dans l'un ni dans l'autre, les trahissent.
-CREOLES = frozenset("nan ak yo yon pou ap gen mwen ayisyen peyi lapolis bann ena enn zot ta pa cu ku bo pabow awe mester hende tin dje dji pabo riba aki".split())
+CREOLES = frozenset("nan ak yo yon pou ap gen mwen ayisyen peyi lapolis premye minis prezidan gouvènman demisyon eleksyon lekòl moun fanm bann ena enn zot ta pa cu ku bo pabow awe mester hende tin dje dji pabo riba aki".split())
 
 
 def creole(titre: str) -> bool:

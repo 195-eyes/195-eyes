@@ -12,7 +12,7 @@ _INTERDITS = re.compile("[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180b-\u180
                         "\u3164\ue000-\uf8ff\ufe00-\ufe0f\ufeff\uffa0\ufff0-\uffff]|[\U000e0000-\U0010ffff]")
 _ESPACES = re.compile(r"\s+")
 _BALISES = re.compile(r"<[^<>]{0,1000}>")
-_SEPARATEUR = re.compile(r"\s+[|–—\-:·•«»]+\s+|\s*[|｜]\s*|\s*_\s*(?=[^_]+$)")
+_SEPARATEUR = re.compile(r"\s+[|–—\-:·•«»]+\s+|(?<=\w)[–—\-]\s+(?=\S+$)|\s*[|｜]\s*|\s*_\s*(?=[^_]+$)")
 
 LANGUES = {"iw": "he", "in": "id", "ji": "yi", "nn": "no", "nb": "no", "zh-hant": "zh", "zh-hans": "zh", "bh": "hi", "un": "", "mo": "ro"}
 
@@ -80,6 +80,24 @@ def _cle(t: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", t).casefold() if c.isalnum())
 
 
+# Une rubrique au bout d'un titre (« … | International », « … - Altre news ») ne dit rien de l'article. La liste est fermée : « - CNN » ou
+# « - СМИ » disent qui parle, et les couper ferait d'une affirmation un fait. « Opinion » et « Analyse » restent aussi,
+# comme les continents (« Sommet Chine - Afrique »).
+RUBRIQUES = frozenset(_cle(x) for x in """
+News, World, World News, International, International News, National, National News, Nation, Politics, Business, Business News, Company Business News, Economy,
+Latest News, Latest News Headlines, Latest News & Updates, Breaking News, Breaking News & Top Stories, Live Feed & Top Stories, Top Stories, Today News, News 24/7,
+Search Results, Topic, Latest news videos and opinion, Monde, Actualités, Politique, Économie, Société, Mundo, Noticias, Internacional, Nacional, Política, Economía, Actualidad,
+Otras noticias, Últimas noticias, Notícias, Economia, Mundo e Ciência, Últimas Notícias, Nachrichten, Nachrichten aus aller Welt, Politik, Wirtschaft, Wirtschaft Regional, Ausland, Inland, Welt, Panorama,
+Notizie, Altre news, Ultima ora, Mondo, Politica, Esteri, Cronaca, Nieuws, Buitenland, Binnenland, Nyheder, Udland, Verden, Nyheter, Utrikes, Världen, Utenriks, Uutiset, Ulkomaat, Maailma,
+Wiadomości, Świat, Polityka, Gospodarka, Zprávy, Svět, Zahraničí, Domácí, Správy, Zahraničie, Svet, Hírek, Külföld, Belföld, Világ, Știri, Externe, Lume, Internațional,
+Svijet, Vijesti, Vesti, Novice, Politika, Свет, Вести, Политика, Свят, Новини, Политика, Икономика, Світ, Політика, Економіка, В мире, Новости, Экономика, Общество, Бизнес,
+Κόσμος, Ειδήσεις, Πολιτική, Οικονομία, Διεθνή, Dünya, Dış Haberler, Gündem, Haberler, Haber, Siyaset, Ekonomi, Dunia, Berita, Internasional, Nasional, Thế giới, Thời sự, Quốc tế,
+العالم, أخبار, الأخبار, آخر الأخبار, سياسة, اقتصاد, دولي, الدولي, الوطني, عربي ودولي, عرب وعالم, اخبار, جهان, بین الملل, בעולם, חדשות, देश, विदेश, दुनिया, বিশ্ব, আন্তর্জাতিক,
+国际, 國際, 国内, 國內, 政治, 财经, 財經, 产经, 產經, 经济, 經濟, 社会, 社會, 两岸, 兩岸, 全球, 世界, 新闻, 新聞, 要闻, 要聞, 即時, 地方, 生活, 国際, 経済, 海外, ニュース, 全国のニュース, 全国・海外のニュース,
+국제, 정치, 경제, 사회, 세계, 뉴스
+""".split(","))
+
+
 def enseignes(articles: list[dict], lieux: frozenset[str] = frozenset()) -> dict[str, set[str]]:
     """Les bouts de titre qui reviennent chez un même média : « … | The Example Times ».
 
@@ -107,7 +125,7 @@ def _bouts(titre: str) -> list[str]:
 
 
 def sans_enseigne(titre: str, media: str, site: str, connus: set[str], lieux: frozenset[str] = frozenset()) -> str:
-    """Retire le nom du média au début ou à la fin du titre. Il reste toujours huit caractères, et au moins la
+    """Retire le nom du média au début ou à la fin du titre, et la rubrique à la fin. Il reste toujours huit caractères, et au moins la
     moitié du titre quand le bout n'est pas exactement le nom du média."""
     noms = {_cle(media), _cle(site), _cle(site.rsplit(".", 1)[0])} - {""}
     entier = len(titre)
@@ -115,9 +133,9 @@ def sans_enseigne(titre: str, media: str, site: str, connus: set[str], lieux: fr
         coupes = list(_SEPARATEUR.finditer(titre))
         if not coupes:
             break
-        for bout, reste in ((titre[coupes[-1].end():], titre[: coupes[-1].start()].rstrip()), (titre[: coupes[0].start()], titre[coupes[0].end():].lstrip())):
+        for fin, bout, reste in ((True, titre[coupes[-1].end():], titre[: coupes[-1].start()].rstrip()), (False, titre[: coupes[0].start()], titre[coupes[0].end():].lstrip())):
             c = _cle(bout)
-            exact = c in noms or c in connus
+            exact = c in noms or c in connus or fin and c in RUBRIQUES
             # « … | Exemple Maroc » chez « Exemple Maroc Info » est une enseigne ; « … | Maroc » est une rubrique.
             proche = len(bout) <= 45 and len(c) >= 5 and any(len(n) >= 5 and (c in n or n in c) and (not _nomme(c, lieux) or (c in n and c not in lieux and len(c) * 2 >= len(n))) for n in noms)
             if c and ((exact and len(reste) >= 8) or (proche and len(reste) * 2 >= entier)):

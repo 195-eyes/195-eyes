@@ -1,0 +1,159 @@
+"""Le programme qui traduit : ce qui sort est contrôlé, confirmé par le second modèle, et le temps est tenu."""
+import contextlib
+import pathlib
+import sys
+import threading
+import time
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
+from traduction import sens, traduire  # noqa: E402
+from tri import juge1, juge3, prive  # noqa: E402
+
+BON = {"en": "Portugal opens a new hospital in Faro", "fr": "Le Portugal ouvre un nouvel hôpital à Faro", "es": "Portugal abre un nuevo hospital en Faro",
+       "de": "Portugal eröffnet ein neues Krankenhaus in Faro", "ar": "البرتغال تفتتح مستشفى جديدا في فارو"}
+ARTICLE = {"id": "a", "l": "pt", "titre": "Portugal abre um novo hospital em Faro", "resume": ""}
+
+
+class Faux(traduire.Modele):
+    """Un modèle qui répond par cœur."""
+
+    def __init__(self, reponses, duree=0.0, votes=None, expose=0.0, sens=None, cotes=None):  # sans serveur
+        self.reponses, self.cases, self.duree, self.vus, self.verrou, self.votes, self.expose, self.sens = reponses, 4, duree, [], threading.Lock(), votes or {}, expose, sens or {}
+        self.relus, self.cotes = [], cotes or {}
+
+    def traduire(self, a, vers, case):
+        time.sleep(self.duree)
+        with self.verrou:
+            self.vus.append((a["titre"], vers))
+        return self.reponses.get(vers, "")
+
+    def voter(self, a, pays, case):
+        return (self.votes.get(pays, 0.0), self.cotes.get(pays, 0.0)) if self.votes.get(pays) is not None or pays in self.cotes else None
+
+    def exposer(self, a, _, case):
+        return self.expose
+
+    def relire(self, a, vers, texte, case):
+        with self.verrou:
+            self.relus.append((vers, texte))
+        return self.sens.get(vers, 1.0)
+
+
+class Traduire(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.juge = juge1.Juge()
+
+    def verser(self, grand, petit, articles=(ARTICLE,), minutes=1.0):
+        return traduire.verser(list(articles), lambda: contextlib.nullcontext(grand), lambda: contextlib.nullcontext(petit), minutes, self.juge)
+
+    def test_deux_modeles_d_accord(self):
+        r, = self.verser(Faux(BON), Faux(BON))
+        self.assertEqual((r["id"], r["t"], r["r"]), ("a", BON, {}))
+
+    def test_seulement_les_langues_demandees(self):
+        petit = Faux(BON)
+        r, = self.verser(Faux(BON), petit, [ARTICLE | {"vers": ["ar", "pt", "fr"]}])
+        self.assertEqual((sorted(r["t"]), sorted(v for _, v in petit.vus)), (["ar", "fr"], ["ar", "fr"]))
+        self.assertEqual(self.verser(Faux(BON), Faux(BON), [ARTICLE | {"vers": []}]), [{"id": "a", "q": 0, "t": {}, "r": {}}])
+
+    def test_le_temoin_dit_autre_chose(self):
+        r, = self.verser(Faux(BON), Faux(BON | {"fr": "Un incendie détruit la mairie de Faro"}))
+        self.assertNotIn("fr", r["t"])
+        self.assertEqual(r["r"], {"fr": "le témoin n'est pas d'accord"})
+
+    def test_les_controles_passent_avant_tout(self):
+        """Même si les deux modèles disent la même chose, et même si le grand se croit sûr."""
+        faux = BON | {"fr": "L'Espagne ouvre un nouvel hôpital à Faro", "es": ""}
+        grand = Faux(faux)
+        r, = self.verser(grand, Faux(faux | {"es": BON["es"]}))
+        self.assertEqual((sorted(r["t"]), sorted(r["r"])), (["ar", "de", "en"], ["es", "fr"]))
+        self.assertEqual(sorted(v for v, _ in grand.relus), ["ar", "de", "en"])
+
+    def test_sans_temoin_rien_ne_se_montre(self):
+        r, = self.verser(Faux(BON), Faux(BON | {"de": ""}))
+        self.assertEqual((sorted(r["t"]), r["r"]), (["ar", "en", "es", "fr"], {"de": "pas de témoin"}))
+        self.assertEqual([(x["t"], x["r"]) for x in self.verser(Faux(BON), Faux({}))], [({}, {v: "pas de témoin" for v in BON})])
+
+    def test_le_grand_modele_se_relit(self):
+        """Une traduction dont le sens est douteux, ou que personne n'a relue, ne se montre pas."""
+        grand = Faux(BON | {"es": ""}, sens={"fr": .94, "en": .95, "de": None})
+        r, = self.verser(grand, Faux(BON))
+        self.assertEqual((sorted(r["t"]), {k: r["r"][k] for k in ("fr", "de")}), (["ar", "en"], {"fr": "sens douteux", "de": "pas relu"}))
+        self.assertEqual(sorted(grand.relus), sorted((v, BON[v]) for v in ("ar", "de", "en", "fr")))  # un titre déjà refusé ne se relit pas
+
+    def test_la_lettre_du_sens(self):
+        self.assertAlmostEqual(sens.lire([{"token": " A", "logprob": -0.01}, {"token": "B", "logprob": -4.6}]), .99, 2)
+        self.assertEqual(sens.lire([{"token": "Yes", "logprob": -0.01}, {"token": "A", "logprob": -6}]), 0)
+        self.assertEqual(sens.lire([]), 0)
+        d = [sens.demande("pt", "Um título", v, "Un titre") for v in sens.LANGUES]
+        self.assertTrue(all(x.startswith(f"{sens.CONSIGNE}\n\nOriginal (pt): Um título\n") for x in d) and len(set(d)) == 6)
+
+    def test_le_temps_est_tenu(self):
+        d = time.time()
+        r = self.verser(Faux(BON, .05), Faux(BON, .05), [ARTICLE | {"id": str(i)} for i in range(400)], 0.02)
+        self.assertLess(time.time() - d, 4)
+        r = [x for x in r if x["t"] or x["r"]]
+        self.assertTrue(0 < len(r) < 400)
+        self.assertEqual([x["id"] for x in r], [str(i) for i in range(len(r))])  # les plus utiles d'abord
+
+    def test_chaque_titre_une_seule_fois(self):
+        grand = Faux(BON)
+        self.verser(grand, Faux(BON), [ARTICLE | {"id": str(i), "titre": f"Portugal abre {i + 2} hospitais em Faro"} for i in range(200)])
+        self.assertEqual(len(grand.vus), len(set(grand.vus)))
+        self.assertEqual(len(grand.vus), 1000)
+
+    def test_une_personne_privee_n_est_ni_traduite_ni_montree(self):
+        """Le pays compte quand même ; sans réponse du modèle, le titre attend la prochaine fois."""
+        for expose, q, traduit in ((.9, 1, 0), (prive.CACHE, 1, 0), (.1, 0, 5), (None, None, 0)):
+            with self.subTest(expose):
+                grand = Faux(BON, votes={"PT": .999}, expose=expose)
+                r, = self.verser(grand, Faux(BON, votes={"PT": .9}), [ARTICLE | {"pour": ["PT"]}])
+                self.assertEqual((r.get("q"), len(r["t"]), len(grand.vus), r["v"]), (q, traduit, traduit, {"PT": .999}))
+
+    def test_la_lettre_du_modele(self):
+        p = [{"token": " A", "logprob": -0.1}, {"token": "B", "logprob": -2.5}]
+        self.assertAlmostEqual(prive.lire(p), .9168, 3)
+        self.assertIsNone(prive.lire([{"token": "Hello", "logprob": -0.01}]))
+
+    def test_les_deux_modeles_votent(self):
+        """Montré seulement si le grand est sûr et que le petit ne dit pas le contraire ; un titre refusé n'est pas traduit."""
+        for grand, petit, v, traduit in ((.999, .9, .999, True), (.999, .1, 0.0, True), (.98, None, .98, False), (.999, None, None, True), (None, None, None, False)):
+            with self.subTest(f"{grand} {petit}"):
+                r = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"]}])
+                self.assertEqual([x.get("v", {}).get("PT") for x in r], [v] if traduit or v is not None else [])
+                self.assertEqual(bool(r and r[0]["t"]), traduit)
+
+    def test_a_part_demande_aussi_l_accord_du_grand(self):
+        for sur, traduit in ((.9, True), (.89, False)):
+            with self.subTest(sur):
+                petit = Faux(BON)
+                r, = self.verser(Faux(BON, cotes={"PT": sur}), petit, [ARTICLE | {"part": ["PT"]}])
+                self.assertEqual((r["w"], r.get("v"), bool(r["t"]), r.get("q"), bool(petit.vus)), ({"PT": sur}, None, traduit, 0 if traduit else None, traduit))
+
+    def test_un_pays_refuse_n_en_refuse_pas_un_autre(self):
+        r, = self.verser(Faux(BON, votes={"PT": 1.0, "ES": .2}), Faux(BON, votes={"PT": 1.0}), [ARTICLE | {"pour": ["ES", "PT"]}])
+        self.assertEqual((r["v"], r["t"]), ({"ES": .2, "PT": 1.0}, BON))
+
+    def test_la_reponse_du_troisieme_juge(self):
+        self.assertEqual(juge3.lire([{"token": "A", "logprob": -0.01}, {"token": " C", "logprob": -4.6}]), (.9899, 0))
+        self.assertEqual(juge3.lire([{"token": "A", "logprob": -3}, {"token": " b", "logprob": -0.05}]), (.0497, .9503))
+        self.assertEqual(juge3.lire([{"token": "Yes", "logprob": -0.01}, {"token": "A", "logprob": -6}]), (0, 0))
+        self.assertEqual(juge3.lire([]), (0, 0))
+        for pays in ("CD", "GE", "XK"):
+            d = juge3.demande(pays, "fr", "Un titre — son résumé")
+            self.assertTrue(d.startswith(juge3.CONSIGNE) and d.endswith("Answer A, B or C.") and "Un titre — son résumé" in d)
+
+    def test_guillemets_ajoutes(self):
+        for t, attendu in (("« Un titre »", "Un titre"), ('"A title"', "A title"), ("« Oui » et « non »", "« Oui » et « non »"), ("  Un\n titre ", "Un titre"), ("", "")):
+            self.assertEqual(traduire.nu(t), attendu)
+
+    def test_accord(self):
+        self.assertGreater(traduire.accord("Le Portugal ouvre un hôpital", "Le Portugal ouvre un nouvel hôpital"), traduire.ACCORD)
+        self.assertLess(traduire.accord("Le Portugal ouvre un hôpital", "Grève des trains à Lisbonne"), .3)
+        self.assertEqual(traduire.accord("", ""), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

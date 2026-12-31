@@ -153,6 +153,10 @@ class Traduire(unittest.TestCase):
         cas = [(b"HTTP/1.0 200 OK\r\nContent-Length: 500\r\n\r\n{", None), (b"n'importe quoi\r\n\r\n", None), (b"HTTP/1.0 500 Non\r\n\r\n", None), (b"", None)]
         cas += [(b"HTTP/1.0 200 OK\r\n\r\n" + json.dumps(x).encode(), y) for x, y in (({"choices": None}, None), ({"choices": []}, None), ({"choices": ["x"]}, None), ([], None), ({"choices": [{"message": None}]}, None),
                 ({"choices": [bon | {"message": {"content": None}}]}, None), ({"choices": [bon | {"finish_reason": "length"}]}, ""), ({"choices": [bon]}, "Un titre"))]
+        for x in (None, "A", [None], [{"token": None, "logprob": -1}], [{"logprob": -1}]):
+            m = traduire.Modele.__new__(traduire.Modele)
+            m.cases, m._demander = 4, lambda *_a, _x=x, **_k: {"logprobs": {"content": [{"top_logprobs": _x}]}}
+            self.assertIsNone(m.exposer(ARTICLE, "?", 0))
         with socket.create_server(("127.0.0.1", 0)) as s:
             m = traduire.Modele.__new__(traduire.Modele)
             m.adresse, demandes = f"http://127.0.0.1:{s.getsockname()[1]}", []

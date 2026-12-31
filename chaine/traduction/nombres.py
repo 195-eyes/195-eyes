@@ -17,7 +17,7 @@ _NOMBRE = re.compile(rf"\d{{1,3}}(?:[{_ESPACES}]\d{{3}})+(?!\d)(?:[.,٫]\d+)?|\d
 _LETTRE = r"(?:[^\W\d_]|[\u0900-\u0963\u0971-\u0dff])"
 _MOT = re.compile(rf"{_LETTRE}+(?:[-\u2010\u2011'’\u200c]{_LETTRE}+)*")
 _DATE = re.compile(r"(?<![\d.,/])(\d{1,2})([./]) ?(\d{1,2})(?:\2 ?(\d{4}|\d{2})(?!\d)|\.(?! ?\d))")
-_ROMAIN = re.compile(r"(?<![\w-])(?=[IVX]{2,6}(?!\w))(X{0,3})(IX|IV|V?I{0,3})(?!\w)")
+_ROMAIN = re.compile(r"(?<![\w-])(?=[IVX]{2,6}(?:e|ème)?(?!\w))(X{0,3})(IX|IV|V?I{0,3})(?:e|ème)?(?!\w)")
 _MOIS = re.compile(rf"[{_ESPACES}]?(?:月(?!球)|월(?![가-힣]*드컵))")
 _POURCENT = re.compile(r"[%٪﹪％]|(?<!\w)(?:pour ?cent|per ?cent|por ?ciento|por ?cento|Prozent)(?!\w)|百分之|(?:في|ب)\s?(?:ال)?(?:مئة|مائة|مية)|بالم(?:ئة|ائة|ية)", re.I)
 # Une grandeur collée à sa terminaison (« milliós », « miljoonan ») se reconnaît à son début.
@@ -42,6 +42,7 @@ def _ecrits() -> dict[str, dict[str, int]]:
     r["de"] = {"dreizehn": 13, "vierzehn": 14, "fünfzehn": 15, "sechzehn": 16, "siebzehn": 17, "achtzehn": 18, "neunzehn": 19} | {m: n for n, m in dix.items()} | {f"{de[u]}und{m}": n + u for n, m in dix.items() for u in range(1, 10)}
     r["de"] |= {f"{de[u]}hundert": 100 * u for u in range(1, 10)} | {f"{de[u]}tausend": 1000 * u for u in range(1, 10)} | {"zehntausend": 10_000, "hunderttausend": 100_000, "dreissig": 30}
     r["de"] |= {f"{x}te{f}": n for n, x in {2: "zwei", 3: "drit", 4: "vier", 5: "fünf", 6: "sechs", 7: "sieb", 8: "ach", 9: "neun", 10: "zehn", 11: "elf", 12: "zwölf"}.items() for f in ("", "n", "r", "s", "m")}
+    r["de"] |= {f"{de[h]}hundert{e}{m}": 100 * h + n for h in range(1, 10) for m, n in [*r["de"].items(), *((x, k) for k, x in enumerate("- ein zwei drei vier fünf sechs sieben acht neun zehn elf zwölf".split()) if k)] if n < 100 and m[-2:] not in ("te", "en", "er", "es", "em") for e in ("", "und")}
     r["nl"] = {"dertien": 13, "veertien": 14, "vijftien": 15, "zestien": 16, "zeventien": 17, "achttien": 18, "negentien": 19, "twintig": 20, "dertig": 30, "veertig": 40, "vijftig": 50, "zestig": 60, "zeventig": 70, "tachtig": 80, "negentig": 90}
     fr = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf".split()
     r["fr"] = {"dix-sept": 17, "dix-huit": 18, "dix-neuf": 19, "quatre-vingts": 80, "septante": 70, "nonante": 90, "soixante-et-onze": 71} | {f"soixante-{fr[n]}": 60 + n for n in range(2, 20)} | {f"quatre-vingt-{fr[n]}": 80 + n for n in range(1, 20)}
@@ -208,7 +209,8 @@ def _arabes(t: str, pris: list[tuple[int, int]]) -> list[Nombre]:
             e, _, long = _grandeur(t[fin:], "ar")
             n, fin = n * 10**e, fin + long
         elif (e := {**table["grandeurs"], **{re.sub("[أإآ]", "ا", x): y for x, y in table["grandeurs"].items()}}.get(nu)) in (2, 3):
-            n = 10**e
+            grand, _, long = _grandeur(t[fin:], "ar")  # « مئة ألف » : cent mille
+            n, fin = 10 ** (e + grand), fin + long
         if n:
             r.append(Nombre(frozenset({n * 1000}), True, t[m.start():fin]))
             pris.append((m.start(), fin))
@@ -246,7 +248,7 @@ def _lire(t: str, langue: str) -> tuple[list[Nombre], list[tuple[int, int]]]:
     for m in _ROMAIN.finditer(t):
         n = 10 * len(m[1]) + {"": 0, "I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9}[m[2]]
         r.append(Nombre(frozenset({n * 1000}), True, m[0]))
-    if langue in ("zh", "ja", "ko"):
+    if langue in ("zh", "ja"):
         for m in re.finditer(r"百分之([一二三四五六七八九十百]+)", t):
             r.append(Nombre(frozenset({_han(m[1]) * 1000}), True, m[0]))
             pris.append((m.start(), m.end()))
@@ -273,7 +275,7 @@ def _lire(t: str, langue: str) -> tuple[list[Nombre], list[tuple[int, int]]]:
             somme += v
         if not somme:
             continue
-        if dizaine and somme < 10 and m.start() - dizaine[1] <= 4 and r:
+        if dizaine and somme < (17 if langue == "fr" and dizaine[0] in (60, 80) else 10) and m.start() - dizaine[1] <= 4 and r:
             somme += dizaine[0]
             r.pop()
         e, _, lu = _grandeur(t[m.end():], langue)
@@ -316,7 +318,9 @@ def desaccord(a: str, b: str, langue: str) -> bool:
     x, y = lire(a, langue), lire(b, langue)
     un = frozenset({1000})
     seul = lambda n, liste: n.valeurs != un and not n.mois and not any(n.valeurs & z.valeurs for z in liste)  # noqa: E731
-    return any(seul(n, y) for n in x) or any(seul(n, x) for n in y)
+    a_part, b_part = [n for n in x if seul(n, y)], [n for n in y if seul(n, x)]
+    # En lettres, un mot peut être autre chose (« neuf », « segunda ») : il faut que chacun dise un nombre que l'autre n'a pas.
+    return bool(a_part and b_part) or any(not n.lettres for n in a_part + b_part)
 
 
 def ecarts(original: str, langue: str, traduction: str, vers: str) -> list[str]:

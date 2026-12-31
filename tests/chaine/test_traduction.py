@@ -30,6 +30,19 @@ BONS = [
     ("港口千亿美元市场大跌", "zh", "Plunge in the port's market worth hundreds of billions of dollars", "en"),
     ("Глава порта: с „Валмер Строй“ договориться не удалось", "ru", "Port head: no deal reached with Valmer Stroy", "en"),
     ("Drei Monate, die die Stadt veränderten", "de", "Three months that changed the city", "en"),
+    ("南非总统访问港口", "zh", "Le président sud-africain visite le port", "fr"),
+    ("货船在港口附近沉没，未成年人获救", "zh", "Un cargo coule près du port, des mineurs secourus", "fr"),
+    ("불가리아 의회, 예산안 통과", "ko", "Le parlement bulgare adopte le budget", "fr"),
+    ("不正会計で社長が辞任", "ja", "Le président démissionne pour fraude comptable", "fr"),
+    ("Hãng hàng không mở đường bay mới", "vi", "Une compagnie aérienne ouvre une nouvelle ligne", "fr"),
+    ("هجوم بطائرة بدون طيار على الميناء", "ar", "Drone attack on the port", "en"),
+    ("Drone attack on the port", "en", "هجوم بطائرة بدون طيار على الميناء", "ar"),
+    ("Le Pas-de-Calais ouvre un centre pour les sans-abri", "fr", "Northern France opens a centre for homeless people", "en"),
+    ("The port is busier than ever", "en", "Le port est plus que jamais occupé", "fr"),
+    ("The 21st century starts at the port", "en", "Le XXIe siècle commence au port", "fr"),
+    ("250 boats leave the port", "en", "Zweihundertfünfzig Boote verlassen den Hafen", "de"),
+    ("71 boats leave the port", "en", "Soixante et onze bateaux quittent le port", "fr"),
+    ("100 000 bateaux au port", "fr", "مئة ألف قارب في الميناء", "ar"),
     ("Le maire n’a pas accepté l’accord", "fr", "The mayor rejected the deal", "en"),
     ("The mayor failed to stop the project", "en", "Le maire n’a pas réussi à arrêter le projet", "fr"),
     ("Turyści nie żyją po burzy", "pl", "Turistas mueren tras la tormenta", "es"),
@@ -59,6 +72,9 @@ MAUVAIS = [
     ("港口千亿美元市场大跌", "zh", "Mercado portuário de trilhões de dólares despenca", "pt", "grandeur"),
     ("Le maire promet des millions", "fr", "The mayor promises billions", "en", "grandeur"),
     ("Le gouvernement ne fermera pas le port", "fr", "The government will close the port", "en", "négation perdue"),
+    ("세 척의 배가 항구를 떠났다", "ko", "Cinq bateaux quittent le port", "fr", "lettres"),
+    ("정부는 항구를 닫지 않는다", "ko", "Le gouvernement ferme le port", "fr", "négation perdue"),
+    ("政府は港を閉鎖しない", "ja", "Le gouvernement ferme le port", "fr", "négation perdue"),
     ("政府不会关闭港口", "zh", "Le gouvernement fermera le port", "fr", "négation perdue"),
     ("Правительство не закроет порт", "ru", "Die Regierung schließt den Hafen", "de", "négation perdue"),
     ("لن تغلق الحكومة الميناء", "ar", "O governo fechará o porto", "pt", "négation perdue"),
@@ -116,6 +132,9 @@ class Nombres(unittest.TestCase):
     def test_deux_traductions_disent_le_meme_nombre(self):
         self.assertTrue(nombres.desaccord("Trois bateaux au port", "Treize bateaux au port", "fr"))
         self.assertFalse(nombres.desaccord("Trois bateaux au port", "3 bateaux au port", "fr"))
+        self.assertFalse(nombres.desaccord("O porto reabre na segunda-feira", "O porto reabre segunda", "pt"))
+        self.assertFalse(nombres.desaccord("Un port neuf à Valmer", "Un nouveau port à Valmer", "fr"))
+        self.assertTrue(nombres.desaccord("12 bateaux au port", "Des bateaux au port", "fr"))
         self.assertFalse(nombres.desaccord("Un bateau au port", "Le bateau est au port", "fr"))
 
     def test_un_mois_peut_s_ecrire_en_lettres(self):

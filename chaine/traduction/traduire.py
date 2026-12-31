@@ -120,7 +120,7 @@ class Modele:
         choix = self._demander(case, question, max_tokens=1, logprobs=True, top_logprobs=12)
         try:
             return lire(choix["logprobs"]["content"][0]["top_logprobs"])
-        except (KeyError, IndexError, TypeError):
+        except (LookupError, TypeError, AttributeError):
             return None
 
     def voter(self, a: dict, pays: str, case: int) -> tuple[float, float] | None:

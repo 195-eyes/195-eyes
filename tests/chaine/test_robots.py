@@ -213,6 +213,9 @@ class Fautes(unittest.TestCase):
         for permission in ("Allow: /<lang>/about", "Allow: /<br>", "<p>Allow: /</p>"):
             self.assertFalse(C(f"User-agent: *\nDisallow: /\n{permission}").permet("/rss"), permission)
 
+    def test_robot_entre_chevrons(self):
+        self.assertFalse(C("User-agent: *\nDisallow: /\n\nUser-agent: <AutreRobot>\nAllow: /rss").permet("/rss"))
+
     def test_en_tete_ou_remarque(self):
         for remarque in ("Robots: noindex", "Crawler: slow", "Bots: blocked", "Block agent: yes", "Agent: AutreRobot"):
             for debut in ("User-agent: *", "User-agent: 195EyesBot"):

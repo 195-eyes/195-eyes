@@ -188,7 +188,7 @@ def comprendre(texte: str) -> Regles:
                 continue
             cle = "agent"
         elif cle == "agent":
-            doute = False
+            doute = coupee  # « User-agent: <AutreRobot> » : le nom est perdu, on ne sait plus à qui va la permission
         if cle == "agent":
             if not en_tete:
                 ouverts = {}

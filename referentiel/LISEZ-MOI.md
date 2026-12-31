@@ -63,6 +63,18 @@ Fabriqué par `python chaine/referentiel/cldr.py`, jamais modifié à la main. W
 
 Relu à la main. Le mot que les journaux écrivent et que ni Wikidata ni CLDR ne donnent : « Britain », « Bosnie », « Polsce », « 米軍 ». Rangé par pays, puis par langue. Un mot qui a plusieurs sens va aussi dans `fragiles` (« Holland », « America »), et le continent dans `avaleurs` (« Latin America »).
 
+## Les mots chinois : `mots-chinois.txt.gz`
+
+Le chinois n'écrit pas d'espaces. Dans « 其中国有企业 » (« dont les entreprises publiques »), on voit « 中国 », la Chine, à cheval sur deux mots. Cette liste de 219 000 mots et de leur fréquence permet de couper la phrase. Elle vient du dictionnaire `dict.txt.big` de [jieba](https://github.com/fxsjy/jieba), copyright 2013 Sun Junyi, sous licence MIT :
+
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, provided that the above copyright notice and this permission notice appear in all copies. The Software is provided "as is", without warranty of any kind.
+
+Fabriquée par `python chaine/referentiel/mots_chinois.py <dict.txt.big>`, jamais modifiée à la main. Quelques mots de presse ajoutés sont en tête de ce script.
+
+## Les mots courants : `mots-minuscules.json`
+
+« Кубы » : Cuba, ou des cubes. Au milieu d'une phrase, la majuscule tranche ; en tête de titre, elle ne dit rien. Cette liste donne les formes déclinées d'un lieu que la presse écrit aussi sans majuscule : en tête de titre, elles ne suffisent pas. Fabriquée par `python chaine/referentiel/minuscules.py <jours>` à partir de cinq jours de titres ; seuls des mots en sortent, jamais un titre.
+
 ## Les médias : `medias.json`, `inscrits.json`, `exclus.json`
 
 Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la main.
@@ -71,6 +83,6 @@ Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la mai
 - `inscrits.json` : les autres médias dont nous connaissons le pays. Leurs articles sont comptés, jamais montrés.
 - `exclus.json` : les sites qu'on ne lit ni ne compte. Médias interdits de diffusion par l'Union européenne, avec leurs miroirs, et réseaux de faux sites décrits par des rapports officiels. Chaque ligne porte sa source.
 
-`medias-ajoutes.json` est écrit à la main : quelques médias de pays que les listes ne connaissent presque pas (Burundi, Fidji, Sierra Leone, Timor oriental). Chacun a deux sources indépendantes et un siège prouvé. Un site exclu n'y entre pas. `medias-pays.json` porte les pays tranchés à la main.
+`medias-ajoutes.json` est écrit à la main : quelques médias de pays que les listes ne connaissent presque pas (Burundi, Fidji, Maurice, Monténégro, Sierra Leone, Timor oriental, Togo, Zambie). Chacun a deux sources indépendantes et un siège prouvé. Un site exclu n'y entre pas. `medias-pays.json` porte les pays tranchés à la main.
 
 Un journal qui ne veut pas figurer sur le site l'écrit dans son `robots.txt` : voir <https://195-eyes.com/robot>.

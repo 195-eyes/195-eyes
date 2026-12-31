@@ -25,6 +25,18 @@ def _forme(chemin: str) -> str:
     return re.sub("%([0-9A-Fa-f]{2})", lambda m: c if _LIBRES.fullmatch(c := chr(int(m[1], 16))) else m[0].upper(), code)
 
 
+def _droit(chemin: str) -> str:
+    """L'adresse sans détour : « /a/%2e%2e//feed/ » vaut « /feed/ »."""
+    avant, question, apres = chemin.partition("?")
+    r: list[str] = []
+    for m in avant.split("/"):
+        if m == "..":
+            r = r[:-1]
+        elif m and m != ".":
+            r.append(m)
+    return "/" + "/".join(r) + ("/" if r and avant.endswith(("/", "/.", "/..")) else "") + question + apres
+
+
 def _colle(motif: str, chemin: str) -> bool:
     """« * » vaut n'importe quoi, « $ » la fin. Sans expression régulière : un motif piégé ne coûte rien."""
     entier = motif.endswith("$")
@@ -58,7 +70,8 @@ class Regles:
             chemin = _forme(chemin)
         except ValueError:
             return False  # une adresse impossible à écrire
-        return max(((len(m), oui) for oui, m in self.lignes if _colle(m, chemin)), default=(0, True))[1]
+        # « //feed » et « /a/../feed » mènent au même endroit que « /feed » : il faut la permission pour les deux écritures.
+        return all(max(((len(m), oui) for oui, m in self.lignes if _colle(m, c)), default=(0, True))[1] for c in {chemin, _droit(chemin)})
 
     @property
     def usage(self) -> bool:
@@ -81,15 +94,18 @@ def _noms(val: str) -> list[str]:
 
 
 def _pour_tous(noms: list[str]) -> bool:
-    """« * », « *, GPTBot », « *bot », « all » : tout le monde, donc nous."""
-    return any(n in ("all", "any") or "*" in n and _colle(n, "195eyesbot") for n in (re.sub(r"[^a-z0-9*]", "", n.lower()) for n in noms))
+    """« * », « *, GPTBot », « *bot », « all », ou rien du tout : tout le monde, donc nous."""
+    return not any(noms) or any(n in ("all", "any") or "*" in n and _colle(n, "195eyesbot") for n in (re.sub(r"[^a-z0-9*]", "", n.lower()) for n in noms))
 
 
 NOUS = "\n"  # aucun site ne peut écrire ce nom-là
 LONGUE = 4096  # une règle plus longue n'est pas une règle : on ne la lit pas, et le fichier ferme tout
 # Des retours à la ligne perdus : « User-agent: * Disallow: / » tient deux lignes en une.
-_COUPE = re.compile(r"\\[nr]|<br ?/?>|(?<=[ */])(?=(?:user-?agent|disallow|(?<!dis )allow|sitemap|crawl-delay|content-signal|content-usage) ?:)", re.I)
+_COUPE = re.compile(r"\\[nr]|<br ?/?>|(?<=.)(?=(?:user-?agent|disallow|sitemap|crawl-delay|content-signal|content-usage) ?:)|(?<=[ */])(?<!dis )(?=allow ?:)", re.I)
+# « Disallow: all », « .* », « ./ » : des façons fausses, et claires, de dire « tout ».
+_TOUT = {"all", "any", ".*", "/.*", "./", "*.*", "/*.*", "*."}
 _SITE = re.compile(r"https?://[^/]*|//[^/]+\.[^/]+", re.I)
+_BORDS = " ;,\"'“”«»"
 _TETE = re.compile(r"[A-Za-z _-]*")
 
 
@@ -103,22 +119,26 @@ def _cle(mot: str) -> str:
         return "signal"
     if not 4 < len(m) < 16:
         return ""
-    if m[:3] in ("dis", "dia") and difflib.SequenceMatcher(None, m, "disallow").ratio() >= 0.7:
+    if difflib.SequenceMatcher(None, m, "disallow").ratio() >= 0.8:
         return "disallow"
-    return "agent" if difflib.SequenceMatcher(None, m, "useragent").ratio() >= 0.7 else ""
+    return "agent" if difflib.SequenceMatcher(None, m, "useragent").ratio() >= 0.8 else ""
 
 
 def _ligne(ligne: str) -> tuple[str, str]:
     """Le mot et sa valeur, dans une ligne aux espaces déjà réduits. « Disallow / », « Disallow = / », « User-agent 195EyesBot » se lisent : ce sont des refus, eux aussi."""
     tete = _TETE.match(ligne)[0]
     if ligne[len(tete):len(tete) + 1] in (":", "=", ";") and not (" " in tete.strip() and _cle(tete.split(" ")[0])) and (cle := _cle(tete)):
-        return cle, ligne[len(tete):].lstrip(":=; ").strip(" ;,\"'“”«»")
+        return cle, ligne[len(tete):].lstrip(":=; ").strip(_BORDS)
+    if ligne[:1] in ("/", "*"):  # une adresse seule, sous un « Disallow: » laissé vide
+        return "disallow", ligne
+    if ligne[len(tete):len(tete) + 1] in ("/", "*") and _cle(tete) == "disallow":
+        return "disallow", ligne[len(tete):].strip(_BORDS)
     mots = ligne.split(" ")
     for n in (1, 2) if mots[1:] and mots[1].isalpha() else (1,):
-        val = " ".join(mots[n:]).strip(" ;,\"'“”«»")
+        val = " ".join(mots[n:]).strip(_BORDS)
         cle = _cle("".join(mots[:n])) if val else ""
         # Sans deux-points, une phrase (« Agents below are blocked ») n'ouvre pas un groupe.
-        if cle == "disallow" or cle == "agent" and (" " not in val or _est_nous(val) or _pour_tous(_noms(val))):
+        if cle == "disallow" or cle == "agent" and (" " not in val and not val.endswith(":") or _est_nous(val) or _pour_tous(_noms(val))):
             return cle, val
     return "", ""
 
@@ -135,7 +155,7 @@ def _chemins(cle: str, val: str) -> list[str]:
             v = v[u.end():]
         if v[:1] != "*":
             v = "/" + v.lstrip("/")
-        r.append(v if v.strip("*") else "/*")  # plus long que « Allow: / » : le refus l'emporte
+        r.append(v if v.strip("*") and v[1:].lower() not in _TOUT and v not in _TOUT else "/*")  # plus long que « Allow: / » : le refus l'emporte
     return list(dict.fromkeys(r))
 
 
@@ -177,7 +197,7 @@ def comprendre(texte: str) -> Regles:
     return Regles(
         tuple(dict.fromkeys((cle == "allow", _forme(val)) for cle, val in lignes if val and cle != "signal")),
         bool(groupes[NOUS]),
-        tuple((c.strip().lower().split(" ")[-1], v.strip().lower()) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in val.split(","))),
+        tuple((c.replace("_", "-"), v) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in re.split("[,; ]+", re.sub(" ?[=:] ?", "=", val.lower())))),
     )
 
 

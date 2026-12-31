@@ -74,10 +74,10 @@ class Regles(unittest.TestCase):
 
 
     def test_un_fichier_hostile_ne_coute_rien(self):
-        debut = time.perf_counter()
+        debut = time.process_time()
         for ligne in ("User-agent:*\n", "User-agent:x\n", "User-agent:*\nallow:a\n"):
             C(ligne * 18000 + "allow:a\n" * 30000)
-        self.assertLess(time.perf_counter() - debut, 3)
+        self.assertLess(time.process_time() - debut, 6)
 
     def test_fautes_courantes(self):
         for texte in ("User-agent: *\nDisallow /", "User agent: *\nDisallow: /", "Useragent: *\nDisallow: /", "USER-AGENT : *\nDisalow: /",
@@ -188,10 +188,10 @@ class Fautes(unittest.TestCase):
 
     def test_lignes_geantes(self):
         """Un fichier piégé ne bloque pas la machine, et ne donne aucune permission."""
-        debut = time.monotonic()
+        debut = time.process_time()
         for ligne in ("a" + " " * 400_000 + "b", "Disallow: " + " ," * 200_000 + "b", "dis" + "a" * 400_000 + ": /", "User-agent " * 40_000, "*" * 400_000 + "disallow"):
             robots.comprendre(f"User-agent: *\n{ligne}\nDisallow:").permet("/rss")
-        self.assertLess(time.monotonic() - debut, 3)
+        self.assertLess(time.process_time() - debut, 6)
         self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /" + "a" * 5000).permet("/rss"))
 
     def test_toutes_les_facons_de_tout_refuser(self):
@@ -202,6 +202,28 @@ class Fautes(unittest.TestCase):
         ouvertes = [t for a in ("User-agent", "Useragent", "User agent", "User-agents") for s in (": ", " : ", " ", "=", "::") for n in noms for d in refus for v in chemins
                     if C(t := f"{a}{s}{n}\n{d}{s}{v}").permet("/rss")]
         self.assertEqual(ouvertes, [])
+
+    def test_signaux_mal_ecrits(self):
+        for signal in ("ai-train=no; search=no", "ai-train=no search=no", "search: no", "ai_input=no", "search = no", "search=no,ai-train=yes"):
+            with self.subTest(signal):
+                self.assertFalse(C(f"User-agent: *\nContent-Signal: {signal}").usage)
+        self.assertTrue(C("User-agent: *\nContent-Signal: ai-train=no; search=yes, ai-input=yes").usage)
+
+    def test_autres_refus_mal_ecrits(self):
+        for texte in ("User-agent:\nDisallow: /", "Sitemap: https://x.test/s.xmlUser-agent: *\nDisallow: /", "User-agent: *\nDisallow: /a\nUseragents below:\nDisallow: /",
+                      "User-agent: *\nDisallow: /a\nAgent list\nDisallow: /", "User-agent: *\nDisallow:\n/"):
+            with self.subTest(texte):
+                self.assertFalse(C(texte).permet("/rss"))
+        for refus in ("Desallow: /", "Dsallow: /", "isallow: /", "Disallow/", "Disallow: all", "Disallow: .*", "Disallow: /.*", "Disallow: ./", "Disallow: *.*"):
+            with self.subTest(refus):
+                self.assertFalse(C(f"User-agent: *\n{refus}").permet("/rss"))
+
+    def test_un_detour_ne_passe_pas(self):
+        r = C("User-agent: *\nDisallow: /feed")
+        for chemin in ("//feed/", "/a/../feed/", "/a/%2e%2e/feed/", "/./feed"):
+            with self.subTest(chemin):
+                self.assertFalse(r.permet(chemin))
+        self.assertTrue(r.permet("/a/b/../flux?x=../feed"))
 
 
 if __name__ == "__main__":

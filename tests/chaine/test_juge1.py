@@ -1,4 +1,5 @@
 """Les exemples du propriétaire, mot pour mot, et un essai par règle du premier juge. Tous les titres sont inventés."""
+import json
 import pathlib
 import sys
 import unittest
@@ -6,6 +7,7 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine" / "tri"))
 import juge1  # noqa: E402
 
+RACINE = pathlib.Path(__file__).resolve().parents[2]
 JUGE = juge1.Juge()
 
 
@@ -371,7 +373,7 @@ RELECTURE = [
     ("zh", "周日方可入场", "", "*"),
     ("zh", "王美军当选市长", "", "*"),
     ("zh", "李英军出任局长", "", "*"),
-    ("zh", "专访韩寒", "", "*"),
+    ("zh", "专访韩小树", "", "*"),
     ("zh", "中美外长通电话", "CN US", ""),
     ("zh", "俄乌继续谈判", "RU UA", ""),
     ("zh", "中俄签署能源协议", "CN RU", ""),
@@ -510,6 +512,39 @@ class Relecture(unittest.TestCase):
                 self.assertLessEqual(set(attendus.split()), {a.pays for a in avis if a.oui})
                 surs = {a.pays for a in avis if a.sur}
                 self.assertEqual(surs if interdits == "*" else surs & set(interdits.split()), set())
+
+    def test_titres_inventes(self):
+        """Quatorze cents titres inventés par des relecteurs neufs, en soixante langues : langue, titre, pays attendus.
+        Tout pays attendu est au moins un « oui » ; aucun autre n'est sûr."""
+        for ligne in (pathlib.Path(__file__).parent / "titres-inventes.tsv").read_text(encoding="utf-8").splitlines():
+            langue, titre, attendus = ligne.split("\t")
+            avis, attendus = JUGE.juger(titre, "", langue), set(attendus.split())
+            with self.subTest(f"{langue} {titre}"):
+                self.assertLessEqual(attendus, {a.pays for a in avis if a.oui})
+                self.assertLessEqual({a.pays for a in avis if a.sur}, attendus)
+
+
+class Decoupage(unittest.TestCase):
+    """Le chinois n'écrit pas d'espaces : un nom à cheval sur deux mots n'y est pas."""
+
+    def test_a_cheval(self):
+        for texte, nom, attendu in (("其中国有企业", "中国", True), ("中国有企业", "中国", False), ("桃園市長出席", "桃園市", False), ("全国人大常委会", "全国人大", False)):
+            i = texte.index(nom)
+            self.assertEqual(JUGE.decoupe.a_cheval(texte, i, i + len(nom)), attendu, texte)
+
+
+class MotsCourants(unittest.TestCase):
+    """En tête de titre, « Кубы и шары » (des cubes) ne dit pas Cuba ; « Берлинские », lui, dit bien Berlin."""
+
+    def test_liste(self):
+        mots = json.loads((RACINE / "referentiel/mots-minuscules.json").read_text(encoding="utf-8"))
+        for langue, mot in (("ru", "россии"), ("uk", "росії"), ("cs", "číny"), ("pl", "rosji"), ("hu", "berlini"), ("hr", "engleski"), ("uk", "москві")):
+            self.assertNotIn(mot, mots.get(langue, "").split(), "un nom de pays n'est pas un mot courant")
+        for langue, mot in (("ru", "вены"), ("cs", "činu"), ("ro", "limba")):
+            self.assertIn(mot, mots[langue].split())
+
+    def test_vietnamien_deux_facons_d_ecrire(self):
+        self.assertEqual(*({a.pays for a in JUGE.juger(t, "", "vi")} for t in ("Tỉnh Khánh Hoà họp", "Tỉnh Khánh Hòa họp")))
 
 
 if __name__ == "__main__":

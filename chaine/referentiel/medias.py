@@ -18,6 +18,7 @@ import collections
 import csv
 import dataclasses
 import datetime
+import functools
 import gzip
 import html
 import io
@@ -29,20 +30,20 @@ import subprocess
 import sys
 import time
 import unicodedata
-import urllib.error
 import urllib.parse
-import urllib.request
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE / "chaine"))
 import registre as registre_lu  # noqa: E402
+import reseau  # noqa: E402
+import robots  # noqa: E402
+from collecte import gal as gal_lu  # noqa: E402
 
 BRUT = pathlib.Path(
     os.environ.get("MEDIAS_BRUT")
     or pathlib.Path(os.environ.get("LOCALAPPDATA", pathlib.Path.home() / ".cache")) / "195-eyes" / "etat" / "medias-brut"
 )
-AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
-JETON = "195eyesbot"
+MAXIMUM = 300 * 1024 * 1024
 FRAIS = False
 
 
@@ -52,85 +53,31 @@ class Ferme(Exception):
     """Le robots.txt du site ferme cette adresse."""
 
 
-_dernier: dict[str, float] = {}
-_robots: dict[str, list] = {}
-
-
-def _attendre(hote: str, delai: float = 1.05) -> None:
-    reste = _dernier.get(hote, 0) + delai - time.monotonic()
-    if reste > 0:
-        time.sleep(reste)
-    _dernier[hote] = time.monotonic()
-
-
-def _ouvrir(url: str, donnees: bytes | None = None, entetes: dict | None = None, delai: float = 180) -> bytes:
-    hote = urllib.parse.urlsplit(url).netloc
-    _attendre(hote)
-    req = urllib.request.Request(url, data=donnees, headers={"User-Agent": AGENT, **(entetes or {})})
-    with urllib.request.urlopen(req, timeout=delai) as r:  # noqa: S310 (adresses https écrites ici)
-        return r.read()
-
-
-def _regles(hote: str) -> list[tuple[bool, str]]:
-    """Règles du robots.txt qui s'appliquent à notre agent : (autorisé, motif)."""
-    if hote in _robots:
-        return _robots[hote]
-    try:
-        texte = _ouvrir(f"https://{hote}/robots.txt", delai=30).decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        # Un fichier absent n'interdit rien ; un refus ou une panne ferme tout.
-        texte = "" if e.code in (404, 410) else "User-agent: *\nDisallow: /"
-    if "<html" in texte[:500].lower():
-        texte = ""
-    groupes, agents, en_tete = {}, [], False
-    for ligne in texte.splitlines():
-        ligne = ligne.split("#", 1)[0].strip()
-        if ":" not in ligne:
-            continue
-        cle, val = (x.strip() for x in ligne.split(":", 1))
-        cle = cle.lower()
-        if cle == "user-agent":
-            agents = agents + [val.lower()] if en_tete else [val.lower()]
-            en_tete = True
-            groupes.setdefault(val.lower(), [])
-        else:
-            en_tete = False
-            if cle in ("allow", "disallow") and val:
-                for a in agents:
-                    groupes[a].append((cle == "allow", val))
-    _robots[hote] = next((g for a, g in groupes.items() if a != "*" and a in JETON), groupes.get("*", []))
-    return _robots[hote]
+@functools.cache
+def _regles(hote: str) -> robots.Regles:
+    return robots.regles(hote)
 
 
 def permis(url: str) -> bool:
     u = urllib.parse.urlsplit(url)
-    chemin = (u.path or "/") + (f"?{u.query}" if u.query else "")
-    mieux = (-1, True)
-    for autorise, motif in _regles(u.netloc):
-        rx = "".join(".*" if c == "*" else re.escape(c) for c in motif.rstrip("$")) + ("$" if motif.endswith("$") else "")
-        if re.match(rx, chemin):
-            mieux = max(mieux, (len(motif), autorise))
-    return mieux[1]
+    return _regles(u.netloc).permet((u.path or "/") + (f"?{u.query}" if u.query else ""))
 
 
 def lire(url: str, nom: str, donnees: bytes | None = None, entetes: dict | None = None) -> bytes:
     """Rend la réponse gardée, sinon la lit en ligne si le robots.txt le permet, et la garde."""
-    f = BRUT / nom
+    f = (BRUT / nom).resolve()
+    if not f.is_relative_to(BRUT.resolve()):
+        raise ValueError(f"nom de fichier refusé : {nom}")
     if f.exists() and not FRAIS:
         return f.read_bytes()
     if not permis(url):
         raise Ferme(url)
     for essai in range(6):
         try:
-            contenu = _ouvrir(url, donnees, entetes)
+            contenu, _ = reseau.lire(url, MAXIMUM, delai=180, essais=1, entetes=entetes, donnees=donnees)
             break
-        except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504) or essai == 5:
-                raise
-            m = re.search(rb"retry in (\d+)s", e.read())
-            time.sleep(int(m[1]) + 5 if m else 20 * (essai + 1))
-        except (ConnectionError, TimeoutError):
-            if essai == 5:
+        except reseau.Refus as e:
+            if e.code not in (0, 429, 500, 502, 503, 504) or essai == 5:
                 raise
             time.sleep(30 * (essai + 1))
     f.parent.mkdir(parents=True, exist_ok=True)
@@ -139,7 +86,7 @@ def lire(url: str, nom: str, donnees: bytes | None = None, entetes: dict | None 
 
 
 def github(depot: str, chemin: str) -> str:
-    nom = f"gh/{depot.replace('/', '_')}/{chemin.replace('/', '_')}"
+    nom = f"gh/{depot.replace('/', '_')}/{re.sub(r'[^A-Za-z0-9._-]', '_', chemin)}"
     return lire(f"https://raw.githubusercontent.com/{depot}/HEAD/{urllib.parse.quote(chemin)}", nom).decode("utf-8-sig", "replace")
 
 
@@ -266,7 +213,7 @@ BASE = "?m wdt:P856 ?site . { ?m wdt:P31/wdt:P279* ?r . VALUES ?r { %s } } UNION
 
 def sparql(nom: str, requete: str) -> list[list[str]]:
     corps = urllib.parse.urlencode({"query": PREFIXES + requete}).encode()
-    t = lire(SPARQL, f"wd/{nom}.tsv", corps, {"Accept": "text/tab-separated-values"}).decode("utf-8")
+    t = lire(SPARQL, f"wd/{nom}.tsv", corps, {"Accept": "text/tab-separated-values", "Content-Type": "application/x-www-form-urlencoded"}).decode("utf-8")
     lignes = [l.split("\t") for l in t.rstrip("\n").split("\n")[1:]]
     return [[_valeur(x) for x in l] for l in lignes]
 
@@ -503,9 +450,9 @@ def relever_gal(jour: str) -> None:
         for mn in (1, 2, 16, 17, 31, 32, 46, 47):
             url = f"https://data.gdeltproject.org/gdeltv3/gal/{jour}{h:02d}{mn:02d}00.gal.json.gz"
             try:
-                _ajouter_gal(cumul, gzip.decompress(_ouvrir(url, delai=60)).decode("utf-8", "replace").splitlines())
+                _ajouter_gal(cumul, gal_lu.ouvrir(reseau.lire(url, delai=60)[0]).decode("utf-8", "replace").splitlines())
                 lus += 1
-            except urllib.error.HTTPError as e:
+            except reseau.Refus as e:
                 if e.code != 404:
                     raise
     f = BRUT / "gal" / f"{jour}.json"
@@ -537,7 +484,7 @@ def gal() -> dict:
 UE833 = "02014R0833-20261218"
 UE2642 = "02024R2642-20261116"
 ACM = "praktische-lijst-met-gesanctioneerde-websites-7-12-2026.pdf"
-CELLAR = "http://publications.europa.eu/resource/celex/"
+CELLAR = "https://publications.europa.eu/resource/celex/"
 
 # Autres noms de domaine des mêmes médias, absents de la liste du régulateur : anciens sites et éditions locales.
 MIROIRS = {

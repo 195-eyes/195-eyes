@@ -45,10 +45,10 @@ class Serveur:
                         time.sleep(0.01 if b != b"." else 0)
                 except OSError:
                     continue
-                while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
-                    recu += m
-                self.demandes.append(recu.decode("latin-1"))
                 try:
+                    while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
+                        recu += m
+                    self.demandes.append(recu.decode("latin-1"))
                     for morceau in [r] if isinstance(r, bytes) else r:
                         c.sendall(morceau)
                 except OSError:
@@ -120,10 +120,23 @@ class Lire(unittest.TestCase):
         self.assertEqual(self.attentes, ["exemple.test", "autre.test"])
 
     def test_renvoi_vers_une_adresse_interdite(self):
-        for lieu in ("http://exemple.test/", "file:///c:/x", "https://exemple.test:22/", "//u:p@exemple.test/"):
+        for lieu in ("http://exemple.test:80/", "http://u:p@exemple.test/", "file:///c:/x", "https://exemple.test:22/", "//u:p@exemple.test/"):
             with self.subTest(lieu):
                 s, _ = self.refuse(reponse(etat="302 Found", Location=lieu), reponse(b"secret"))
                 self.assertEqual(len(s.demandes), 1)
+
+    def test_renvoi_en_clair_relu_en_chiffre(self):
+        with Serveur(reponse(etat="302 Found", Location="http://autre.test/b"), reponse(b"ici")), mock.patch("reseau.verifier", side_effect=reseau.verifier) as v:
+            self.assertEqual(reseau.lire("https://exemple.test/a", essais=1)[0], b"ici")
+        self.assertEqual({x.args[0] for x in v.call_args_list}, {"https://exemple.test/a", "https://autre.test/b"})
+
+    def test_question_envoyee(self):
+        with Serveur(reponse(b"ici")) as s:
+            self.assertEqual(reseau.lire("https://exemple.test/q", essais=1, donnees=b"a=1", entetes={"Accept": "text/csv"})[0], b"ici")
+        self.assertTrue(s.demandes[0].startswith("POST /q HTTP/1.1"))
+        self.assertEqual(s.demandes[0].lower().count("accept:"), 1)
+        s, e = self.refuse(reponse(etat="302 Found", Location="/b"), reponse(b"secret"), donnees=b"a=1")
+        self.assertEqual((len(s.demandes), e.code), (1, 302))  # une question ne part jamais ailleurs que là où elle était adressée
 
     def test_renvoi_vers_une_adresse_interne(self):
         noms = {"exemple.test": PUBLIQUE, "interne.test": [(0, 0, 0, "", ("10.0.0.1", 443))]}

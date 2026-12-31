@@ -15,6 +15,7 @@ import urllib.parse
 AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
 MAXIMUM = 60 * 1024 * 1024
 RENVOIS = 5
+ADRESSES = 3
 PERMIS = "/%:=&?~#+!$,;'@()*[]"
 # IPv6 qui cachent une adresse IPv4 : leur vraie destination ne se lit pas.
 _DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32")]
@@ -66,14 +67,36 @@ def attendre(site: str) -> None:
     time.sleep(max(0.0, depart - time.monotonic()))
 
 
+def _brancher(hote: str, port: int, delai: float, fin: float) -> socket.socket:
+    """Trois adresses au plus, dans le temps qui reste : un site aux cent adresses muettes ne bloque pas la machine."""
+    panne: OSError = OSError("aucune adresse")
+    for famille, genre, protocole, _, adresse in socket.getaddrinfo(hote, port, type=socket.SOCK_STREAM)[:ADRESSES]:
+        reste = min(delai, fin - time.monotonic())
+        if reste <= 0:
+            raise TimeoutError
+        if not _publique(adresse[0]):
+            raise Refus("adresse interne")
+        prise = socket.socket(famille, genre, protocole)
+        prise.settimeout(reste)
+        try:
+            prise.connect(adresse)
+        except OSError as e:
+            prise.close()
+            panne = e
+        else:
+            return prise
+    raise panne
+
+
 class _Connexion(http.client.HTTPSConnection):
     """Contrôle l'adresse où l'on est vraiment connecté, avant de lui dire un mot : le nom a pu en changer."""
 
     prise = None  # ce que la minuterie peut couper
     expire = False
+    fin = 0.0
 
     def connect(self):
-        http.client.HTTPConnection.connect(self)
+        self.sock = _brancher(self.host, self.port, self.timeout, self.fin)
         if not _publique(self.sock.getpeername()[0]):
             self.close()
             raise Refus("adresse interne")
@@ -95,6 +118,7 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -
     p = urllib.parse.urlsplit(url)
     chemin = urllib.parse.quote((p.path or "/") + (f"?{p.query}" if p.query else ""), safe=PERMIS)
     c = _Connexion(verifier(url), 443, timeout=max(1.0, min(delai, fin - time.monotonic())))
+    c.fin = fin
     minuterie = threading.Timer(max(0.0, fin - time.monotonic()), _couper, [c])
     minuterie.daemon = True
     minuterie.start()

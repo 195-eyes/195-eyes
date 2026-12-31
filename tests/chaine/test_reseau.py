@@ -57,8 +57,8 @@ class Serveur:
     def __enter__(self):
         port = self.prise.getsockname()[1]
 
-        def brancher(connexion):
-            connexion.sock = socket.create_connection(("127.0.0.1", port), 5)
+        def brancher(*_):
+            return socket.create_connection(("127.0.0.1", port), 5)
 
         def nue(_contexte, prise, **_):
             attente = prise.gettimeout()
@@ -66,7 +66,7 @@ class Serveur:
             n.settimeout(attente)
             return n
 
-        self.patchs = [mock.patch("http.client.HTTPConnection.connect", brancher), mock.patch("ssl.SSLContext.wrap_socket", nue), mock.patch("socket.getaddrinfo", side_effect=self._noms(port))]
+        self.patchs = [mock.patch("reseau._brancher", brancher), mock.patch("ssl.SSLContext.wrap_socket", nue), mock.patch("socket.getaddrinfo", side_effect=self._noms(port))]
         for p in self.patchs:
             p.start()
         return self
@@ -212,6 +212,40 @@ class Adresses(unittest.TestCase):
             reseau.lire("https://exemple.test/", essais=1)
         self.assertEqual([d for d in s.demandes if d], [])
 
+    def test_des_adresses_muettes_ne_bloquent_pas(self):
+        """Cent adresses qui ne répondent pas : trois essais au plus, et jamais au-delà de l'heure."""
+        horloge, attentes = [100.0], []
+
+        class Muette:
+            def __init__(self, *_):
+                pass
+
+            def settimeout(self, d):
+                self.d = d
+
+            def connect(self, _):
+                attentes.append(self.d)
+                horloge[0] += self.d
+                raise TimeoutError
+
+            def close(self):
+                pass
+
+        with mock.patch("socket.getaddrinfo", return_value=PUBLIQUE * 100), mock.patch("socket.socket", Muette), mock.patch("time.monotonic", lambda: horloge[0]):
+            with self.assertRaises(TimeoutError):
+                reseau._brancher("exemple.test", 443, 40, 1000)
+            self.assertEqual(attentes, [40, 40, 40])
+            attentes.clear()
+            with self.assertRaises(TimeoutError):
+                reseau._brancher("exemple.test", 443, 40, horloge[0] + 50)
+            self.assertEqual(attentes, [40, 10])
+
+    def test_une_adresse_interne_n_est_pas_jointe(self):
+        interne = [(0, 0, 0, "", ("10.0.0.1", 443))]
+        with mock.patch("socket.getaddrinfo", return_value=interne), mock.patch("socket.socket") as prise, self.assertRaises(reseau.Refus):
+            reseau._brancher("exemple.test", 443, 1, time.monotonic() + 5)
+        prise.assert_not_called()
+
     def test_adresses(self):
         for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "2001:0:5ef5:79fd::1", "fe80::1%1", "224.0.0.1", "100.64.0.1"):
             with self.subTest(ip):
@@ -235,6 +269,16 @@ class Adresses(unittest.TestCase):
             for s in ("a.test", "a.test", "b.test", "a.test"):
                 reseau.attendre(s)
         self.assertEqual(dodos, [0, 1, 0, 2])
+
+    def test_l_heure_passee_pendant_la_connexion(self):
+        """La minuterie a sonné avant que la prise existe : on ne commence pas la poignée de main."""
+        c = reseau._Connexion("exemple.org", 443, timeout=1)
+        c._context, c.expire = mock.Mock(), True
+        prise = mock.Mock()
+        prise.getpeername.return_value = ("93.184.216.34", 443)
+        with mock.patch.object(reseau, "_brancher", return_value=prise), self.assertRaises(TimeoutError):
+            c.connect()
+        c._context.wrap_socket.return_value.do_handshake.assert_not_called()
 
 
 if __name__ == "__main__":

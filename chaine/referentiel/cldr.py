@@ -29,7 +29,9 @@ def principal() -> int:
         for local in [l, *AUTRES.get(l, [])]:
             try:
                 contenu, _ = reseau.lire(SOURCE.format(v=CLDR, l=local), maximum=2_000_000)
-            except reseau.Refus:
+            except reseau.Refus as e:
+                if e.code != 404:  # une panne n'est pas une absence : on garde le fichier d'avant
+                    raise
                 absentes.append(local)
                 continue
             t = json.loads(contenu)["main"][local]["localeDisplayNames"]["territories"]
@@ -39,7 +41,11 @@ def principal() -> int:
                     if (n := t.get(cle)) and "(" not in n and n != c and n not in noms[c].setdefault(l, []):
                         noms[c][l].append(n)
     lignes = ",\n".join(f"{json.dumps(c)}: {json.dumps({l: v for l, v in d.items() if v}, ensure_ascii=False, separators=(',', ':'))}" for c, d in noms.items())
-    (RACINE / "referentiel/noms-cldr.json").write_text("{\n" + lignes + "\n}\n", encoding="utf-8", newline="\n")
+    if any(not d.get(l) for d in noms.values() for l in ("fr", "en", "es", "pt", "ar", "de")):
+        raise SystemExit("un pays sans nom dans une des six langues : rien n'est remplacé")
+    neuf = RACINE / "referentiel/noms-cldr.json.neuf"
+    neuf.write_text("{\n" + lignes + "\n}\n", encoding="utf-8", newline="\n")
+    neuf.replace(RACINE / "referentiel/noms-cldr.json")
     print(sum(len(v) for d in noms.values() for v in d.values()), "noms ; absentes de CLDR :", " ".join(absentes) or "aucune")
     return 0
 

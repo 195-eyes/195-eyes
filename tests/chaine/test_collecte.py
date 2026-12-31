@@ -62,6 +62,12 @@ class Titres(unittest.TestCase):
         self.assertEqual(titres.sans_enseigne("Accord de gaz Niger - Algérie", "Algérie Exemple", "x.test", set(), lieux), "Accord de gaz Niger - Algérie")
         self.assertEqual(titres.sans_enseigne("Accord de gaz Niger - Algérie Exemple", "Algérie Exemple", "x.test", set(), lieux), "Accord de gaz Niger")
 
+    def test_les_noms_courts_sont_des_lieux(self):
+        connus = gal.lieux()
+        for n in ("中国", "韩国", "Chine", "China", "Schweiz"):
+            with self.subTest(n):
+                self.assertIn(titres._cle(n), connus)
+
     def test_il_reste_toujours_un_titre(self):
         self.assertEqual(titres.sans_enseigne("Pont | Le Journal", "Le Journal", "x.test", set()), "Pont | Le Journal")
         long = "Un pont | Le Journal Exemple du matin et du soir"

@@ -112,6 +112,35 @@ class Noms(unittest.TestCase):
                         ("ယူကရိန်း တံတားသစ်ဖွင့်", "my", "UA"), ("Kanalinsel Jersey meldet Sturmschäden", "de", "JE"), ("ЮАР открыла новый мост", "ru", "ZA"), ("BVI premier opens new bridge", "en", "VG")):
             with self.subTest(t):
                 self.assertIn(p, oui(t, l))
+                self.assertEqual({p}, {a.pays for a in JUGE.juger(t, "", l) if a.oui})
+
+    def test_tous_les_mots_d_un_nom_se_declinent(self):
+        for t, l, p in (("Парламент Южного Судана принял бюджет", "ru", "SS"), ("Экономика Экваториальной Гвинеи растёт", "ru", "GQ"), ("Prezydent Korei Południowej jedzie do Tokio", "pl", "KR"),
+                        ("Rząd Irlandii Północnej ogłosił budżet", "pl", "GB"), ("Vláda Nového Zélandu schválila zákon", "cs", "NZ"), ("Uuden-Seelannin hallitus erosi", "fi", "NZ")):
+            with self.subTest(t):
+                self.assertIn(p, sans_doute(t, l))
+        # « Gouvernement d'Irlande » s'arrêterait au milieu d'un nom plus long.
+        self.assertNotIn("IE", oui("Rząd Irlandii Północnej ogłosił budżet", "pl"))
+
+    def test_toute_la_terminaison_peut_tomber(self):
+        self.assertIn("SD", oui("Lietuva ir Sudano vyriausybė tarėsi", "lt"))
+        self.assertIn("LB", sans_doute("Η κυβέρνηση του Λιβάνου παραιτήθηκε", "el"))
+
+    def test_un_sigle_au_genitif(self):
+        self.assertIn("US", sans_doute("USAs president besøker Oslo", "no"))
+        self.assertNotIn("VI", oui("V.I. statue moved to the park", "en"))
+
+    def test_un_mot_plus_long_avale_le_nom(self):
+        """« 发展中国家 » (pays en développement) contient « 中国 » (Chine)."""
+        for t, l, p in (("发展中国家呼吁减债", "zh", "CN"), ("中国地方で大雨", "ja", "CN"), ("内蒙古新增铁路", "zh", "MN")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        self.assertIn("MN", sans_doute("蒙古国通过新预算", "zh"))
+
+    def test_une_forme_jamais_vue_ne_suffit_pas_seule(self):
+        """« Sudano » est juste, mais nous ne l'avons jamais vu à côté d'un autre indice : il en faut un second."""
+        self.assertNotIn("SD", sans_doute("Lietuva ir Sudano vyriausybė tarėsi", "lt"))
+        self.assertIn("CN", sans_doute("Kiinan hallitus hyväksyi budjetin", "fi"))
 
     def test_un_nom_court_sans_espaces_n_est_jamais_sur(self):
         """En thaï, rien ne sépare les mots : un nom de quatre signes se trouve aussi au milieu d'un autre."""
@@ -157,6 +186,18 @@ class Prudence(unittest.TestCase):
             with self.subTest(t):
                 self.assertIn(p, oui(t, l))
                 self.assertNotIn(p, sans_doute(t, l))
+
+    def test_le_mot_ecrit_compte_autant_que_le_nom(self):
+        """« Peste » (roumain : plus de) ressemble à une forme de « Pesta », ancien nom de Budapest."""
+        for t, l, p in (("Peste 40 de școli se închid", "ro", "HU"), ("George câștigă premiul", "ro", "GE"), ("Hatte er recht?", "de", "AE"), ("Λουκέτο στην οδό Σοφίας", "el", "BG")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        for t, l, p in (("Economia Georgiei crește din nou", "ro", "GE"), ("Turgi hinnad tõusevad", "et", "TR"), ("เช็กราคาน้ำมันวันนี้", "th", "CZ"), ("Uma nova ponte abre em Salvador", "pt", "SV")):
+            with self.subTest(t):
+                self.assertNotIn(p, sans_doute(t, l))
+
+    def test_une_banque_de_six_pays_n_est_pas_d_un_seul(self):
+        self.assertNotIn("CF", oui("Bank of Central African States raises rates", "en"))
 
     def test_un_piege_ne_mord_pas_un_bout_de_mot(self):
         """« na » est un piège de la Namibie, mais « Namíbia » n'est pas « na »."""

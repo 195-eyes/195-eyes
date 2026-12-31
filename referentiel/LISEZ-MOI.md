@@ -43,8 +43,14 @@ Les codes de langue sont ceux d'ISO 639-1. `"*"` veut dire « toutes les langues
 
 - `jamais` : ce mot ne désigne pas ce pays dans cette langue. `mot@XX` ne vise que le pays `XX` ; `"*"`, toutes les langues.
 - `fragiles` : il peut le désigner, mais pas à lui seul. Le second juge doit être plus certain.
+- `avaleurs` : des mots plus longs qui contiennent un nom de pays sans en parler. « 发展中国家 » (pays en développement) contient « 中国 » (Chine).
+- `formes_sures` : des formes déclinées justes, que la mesure n'a pas su confirmer.
 - `vagues` : des mots trop courants pour écarter ou garder un pays quand ils figurent dans un dossier de pièges.
 - `institutions_d_un_mot` : les seules institutions d'un seul mot, ou sans le nom de leur pays, que le tri accepte (« Bundestag »). « Bundesversammlung » n'y est pas : la Suisse et l'Allemagne ont la leur.
+
+## Les formes déclinées : `formes-vues.json`
+
+Fabriqué par `python chaine/referentiel/coherence.py formes <mesure.tsv>`, jamais modifié à la main. Beaucoup de langues déclinent les noms propres (« Ukrainy », « Ukrainas »). Le tri les retrouve en retirant leur terminaison, et se trompe parfois. Ce fichier garde les formes que la presse a vraiment employées à côté d'un autre indice du même pays. Les autres sont fragiles.
 
 ## Les noms courts : `noms-cldr.json`
 

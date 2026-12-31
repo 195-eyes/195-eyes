@@ -65,8 +65,10 @@ def minutes(debut: datetime.datetime, fin: datetime.datetime) -> list[datetime.d
 
 def lieux() -> frozenset[str]:
     """Les noms des pays dans toutes les langues, pour ne jamais les prendre pour le nom d'un journal."""
-    noms = set()
-    for f in (pathlib.Path(__file__).resolve().parents[2] / "referentiel/noms").glob("*.json"):
+    referentiel = pathlib.Path(__file__).resolve().parents[2] / "referentiel"
+    courts = json.loads((referentiel / "noms-cldr.json").read_text(encoding="utf-8"))
+    noms = {titres._cle(x) for langues in courts.values() for formes in langues.values() for x in formes}
+    for f in (referentiel / "noms").glob("*.json"):
         d = json.loads(f.read_text(encoding="utf-8"))
         for sorte in ("nom", "habitant", "capitale"):
             noms |= {titres._cle(x) for formes in d[sorte].values() for x in formes}

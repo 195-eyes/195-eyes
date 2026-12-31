@@ -6,9 +6,10 @@ import unicodedata
 import urllib.parse
 
 # Caractères de contrôle, d'inversion du sens de lecture, invisibles, et privés.
-_INTERDITS = re.compile("[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u00ad\u061c\u200b\u200e\u200f\u202a-\u202e\u2060-\u2069\ufeff\ufff0-\uffff\ue000-\uf8ff]")
+_INTERDITS = re.compile("[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180b-\u180f\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f"
+                        "\u3164\ud800-\udfff\ue000-\uf8ff\ufe00-\ufe0f\ufeff\uffa0\ufff0-\uffff\U000e0000-\U0010ffff]")
 _ESPACES = re.compile(r"\s+")
-_BALISES = re.compile(r"<[^<>]{0,200}>")
+_BALISES = re.compile(r"<[^<>]{0,1000}>")
 _SEPARATEUR = re.compile(r"\s+[|–—\-:·•«»]+\s+|\s*[|｜]\s*|\s*_\s*(?=[^_]+$)")
 
 LANGUES = {"iw": "he", "in": "id", "ji": "yi", "nn": "no", "nb": "no", "zh-hant": "zh", "zh-hans": "zh", "bh": "hi", "un": "", "mo": "ro"}
@@ -21,7 +22,11 @@ def propre(texte: object, maximum: int) -> str:
     t = texte[: maximum * 4]
     for _ in range(2):  # « &amp;quot; » arrive souvent codé deux fois
         t = html.unescape(t)
-    t = _BALISES.sub(" ", t)
+    for _ in range(4):
+        t, n = _BALISES.subn(" ", t)
+        if not n:
+            break
+    t = re.sub(r"[<>]", " ", t)
     t = _ESPACES.sub(" ", _INTERDITS.sub("", unicodedata.normalize("NFC", t))).strip()
     if len(t) > maximum:
         t = t[:maximum].rsplit(" ", 1)[0].rstrip(" ,;:–—-") + "…"
@@ -36,12 +41,16 @@ def langue(code: object) -> str:
 
 def domaine(hote: str) -> str:
     """Le nom du site, sans www ni majuscule, en écriture ASCII."""
+    if len(hote) > 253:
+        return ""
     h = hote.strip().strip(".").lower()
     try:
         h = h.encode("idna").decode("ascii")
     except UnicodeError:
         return ""
-    h = re.sub(r"^(www\d?|m|amp|mobile)\.(?=[^.]+\.)", "", h)
+    court = re.sub(r"^(www\d?|m|amp|mobile)\.(?=[^.]+\.)", "", h)
+    # « m.co.uk » reste entier : « co.uk » n'est le site de personne.
+    h = h if re.fullmatch(r"(co|com|org|net|gov|ac|edu|or|ne|go)\.[a-z]{2}", court) else court
     return h if re.fullmatch(r"[a-z0-9-]+(\.[a-z0-9-]+)+", h) else ""
 
 
@@ -64,10 +73,11 @@ def _cle(t: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", t).casefold() if c.isalnum())
 
 
-def enseignes(articles: list[dict]) -> dict[str, set[str]]:
+def enseignes(articles: list[dict], lieux: frozenset[str] = frozenset()) -> dict[str, set[str]]:
     """Les bouts de titre qui reviennent chez un même média : « … | The Example Times ».
 
-    Un journal qui met son nom dans ses titres ferait croire que tous parlent de son pays.
+    Un journal qui met son nom dans ses titres ferait croire que tous parlent de son pays. Mais « Maroc : … » qui
+    revient souvent est une rubrique : un bout qui nomme un pays ne part que s'il est dans presque tous les titres.
     """
     vus: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
     total: collections.Counter = collections.Counter()
@@ -75,7 +85,13 @@ def enseignes(articles: list[dict]) -> dict[str, set[str]]:
         total[a["site"]] += 1
         for bout in {_cle(b) for b in _bouts(a["titre"])}:
             vus[a["site"]][bout] += 1
-    return {s: {b for b, n in c.items() if b and n >= 3 and n >= total[s] * 0.2} for s, c in vus.items()}
+    return {s: {b for b, n in c.items() if b and (n >= 5 and n >= total[s] * 0.6 if _nomme(b, lieux) else n >= 3 and n >= total[s] * 0.2)}
+            for s, c in vus.items()}
+
+
+def _nomme(cle: str, lieux: frozenset[str]) -> bool:
+    """Ce bout de titre contient-il le nom d'un pays ? Les noms très courts doivent être seuls."""
+    return cle in lieux or any(cle[i:j] in lieux for i in range(len(cle)) for j in range(i + 5, min(len(cle), i + 24) + 1))
 
 
 def _bouts(titre: str) -> list[str]:
@@ -83,23 +99,22 @@ def _bouts(titre: str) -> list[str]:
     return [m[0], m[-1]] if len(m) > 1 else []
 
 
-def sans_enseigne(titre: str, media: str, site: str, connus: set[str]) -> str:
-    """Retire le nom du média au début ou à la fin du titre, jamais plus de la moitié du titre."""
+def sans_enseigne(titre: str, media: str, site: str, connus: set[str], lieux: frozenset[str] = frozenset()) -> str:
+    """Retire le nom du média au début ou à la fin du titre. Il reste toujours huit caractères, et au moins la
+    moitié du titre quand le bout n'est pas exactement le nom du média."""
     noms = {_cle(media), _cle(site), _cle(site.rsplit(".", 1)[0])} - {""}
+    entier = len(titre)
     for _ in range(3):
         coupes = list(_SEPARATEUR.finditer(titre))
         if not coupes:
             break
-        fin, debut = titre[coupes[-1].end():], titre[: coupes[0].start()]
-        if _est_enseigne(fin, noms, connus) and coupes[-1].start() >= 8:
-            titre = titre[: coupes[-1].start()].rstrip()
-        elif _est_enseigne(debut, noms, connus) and len(titre) - coupes[0].end() >= 8:
-            titre = titre[coupes[0].end():].lstrip()
+        for bout, reste in ((titre[coupes[-1].end():], titre[: coupes[-1].start()].rstrip()), (titre[: coupes[0].start()], titre[coupes[0].end():].lstrip())):
+            c = _cle(bout)
+            exact = c in noms or c in connus
+            proche = len(bout) <= 45 and not _nomme(c, lieux) and any(len(c) >= 5 and len(n) >= 5 and (c in n or n in c) for n in noms)
+            if c and ((exact and len(reste) >= 8) or (proche and len(reste) * 2 >= entier)):
+                titre = reste
+                break
         else:
             break
     return titre
-
-
-def _est_enseigne(bout: str, noms: set[str], connus: set[str]) -> bool:
-    c = _cle(bout)
-    return bool(c) and (c in connus or c in noms or any(len(c) >= 5 and len(n) >= 5 and (c in n or n in c) and len(bout) <= 45 for n in noms))

@@ -188,6 +188,8 @@
   }
  ],
  "pieges": [
+    {"mot": "المالي", "langues": ["ar"], "sens": "l'adjectif « financier »", "ecarte_si": [], "garde_si": [], "toujours": true},
+    {"mot": "المالية", "langues": ["ar"], "sens": "les finances, le ministère des finances", "ecarte_si": [], "garde_si": [], "toujours": true},
   {
    "mot": "mali",
    "langues": [

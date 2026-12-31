@@ -8,6 +8,7 @@ import re
 import sys
 
 RACINE = pathlib.Path(__file__).resolve().parents[2] / "referentiel"
+CACHES = re.compile("[\u0000-\u001f\u007f-\u009f\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\ud800-\uf8ff]")
 REPONSES = {"oui", "a_part", "non"}
 
 
@@ -25,9 +26,11 @@ def controler(chemin: pathlib.Path) -> list[str]:
             pb.append(f"titre {n} : champs")
             continue
         if x["r"] not in REPONSES:
-            pb.append(f"titre {n} : réponse {x['r']}")
+            pb.append(f"titre {n} : réponse {ascii(x['r'])}")
         if not re.fullmatch(r"[a-z]{2,3}", x["l"]):
-            pb.append(f"titre {n} : langue {x['l']}")
+            pb.append(f"titre {n} : langue {ascii(x['l'])}")
+        if CACHES.search(x["t"] + x.get("d", "")):
+            pb.append(f"titre {n} : caractère caché")
         if not 8 <= len(x["t"]) <= 200:
             pb.append(f"titre {n} : longueur")
         if x["r"] != "oui" and not x.get("p"):

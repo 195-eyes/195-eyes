@@ -1,0 +1,185 @@
+"""Lire Internet sans se laisser piéger : un petit serveur local joue les sites hostiles."""
+import pathlib
+import socket
+import sys
+import threading
+import time
+import unittest
+from unittest import mock
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
+import reseau  # noqa: E402
+
+PUBLIQUE = [(0, 0, 0, "", ("93.184.215.14", 443))]
+
+
+class Serveur:
+    """Répond ce qu'on lui dit, dans l'ordre, et garde les demandes reçues."""
+
+    def __init__(self, *reponses):
+        self.reponses, self.demandes = list(reponses), []
+        self.prise = socket.create_server(("127.0.0.1", 0))
+        threading.Thread(target=self._servir, daemon=True).start()
+
+    def _servir(self):
+        for r in self.reponses:
+            try:
+                c, _ = self.prise.accept()
+            except OSError:
+                return
+            with c:
+                recu = b""
+                while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
+                    recu += m
+                self.demandes.append(recu.decode("latin-1"))
+                try:
+                    for morceau in [r] if isinstance(r, bytes) else r:
+                        c.sendall(morceau)
+                except OSError:
+                    pass
+
+    def __enter__(self):
+        port = self.prise.getsockname()[1]
+
+        def brancher(connexion):
+            connexion.sock = socket.create_connection(("127.0.0.1", port), 5)
+
+        self.patchs = [mock.patch("http.client.HTTPSConnection.connect", brancher), mock.patch("socket.getaddrinfo", side_effect=self._noms(port))]
+        for p in self.patchs:
+            p.start()
+        return self
+
+    @staticmethod
+    def _noms(port):
+        vrai = socket.getaddrinfo
+        return lambda h, p, *a, **k: vrai(h, p, *a, **k) if p == port else PUBLIQUE
+
+    def __exit__(self, *_):
+        for p in self.patchs:
+            p.stop()
+        self.prise.close()
+
+
+def reponse(corps=b"bonjour", etat="200 OK", **tetes):
+    t = {"Content-Length": len(corps)} | {k.replace("_", "-"): v for k, v in tetes.items()}
+    return f"HTTP/1.1 {etat}\r\n".encode() + b"".join(f"{k}: {v}\r\n".encode() for k, v in t.items()) + b"\r\n" + corps
+
+
+class Lire(unittest.TestCase):
+    def setUp(self):
+        self.attentes = []
+        for p in (mock.patch("reseau.attendre", self.attentes.append), mock.patch("reseau._publique", lambda a: a != "10.0.0.1")):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def refuse(self, *reponses, url="https://exemple.test/a", **k):
+        with Serveur(*reponses) as s, self.assertRaises(reseau.Refus) as r:
+            reseau.lire(url, essais=1, **k)
+        return s, r.exception
+
+    def test_lecture_simple(self):
+        with Serveur(reponse(ETag="x")) as s:
+            contenu, tetes = reseau.lire("https://exemple.test/a%20b?c=é", essais=1)
+        self.assertEqual((contenu, tetes["etag"]), (b"bonjour", "x"))
+        self.assertIn("GET /a%20b?c=%C3%A9 HTTP/1.1", s.demandes[0])
+        self.assertIn("195EyesBot", s.demandes[0])
+
+    def test_renvoi_suivi_et_compte_dans_l_attente(self):
+        with Serveur(reponse(etat="301 Moved", Location="https://autre.test/b"), reponse(b"ici")):
+            self.assertEqual(reseau.lire("https://exemple.test/a", essais=1)[0], b"ici")
+        self.assertEqual(self.attentes, ["exemple.test", "autre.test"])
+
+    def test_renvoi_vers_une_adresse_interdite(self):
+        for lieu in ("http://exemple.test/", "file:///c:/x", "https://exemple.test:22/", "//u:p@exemple.test/"):
+            with self.subTest(lieu):
+                s, _ = self.refuse(reponse(etat="302 Found", Location=lieu), reponse(b"secret"))
+                self.assertEqual(len(s.demandes), 1)
+
+    def test_renvoi_vers_une_adresse_interne(self):
+        noms = {"exemple.test": PUBLIQUE, "interne.test": [(0, 0, 0, "", ("10.0.0.1", 443))]}
+        s = Serveur(reponse(etat="302 Found", Location="https://interne.test/"), reponse(b"secret"))
+        with s:
+            brancher = socket.getaddrinfo
+            with mock.patch("socket.getaddrinfo", lambda h, p, *a, **k: noms[h] if h in noms else brancher(h, p, *a, **k)), self.assertRaises(reseau.Refus):
+                reseau.lire("https://exemple.test/", essais=1)
+        self.assertEqual(len(s.demandes), 1)
+
+    def test_le_nom_est_verifie_a_chaque_connexion(self):
+        with Serveur(reponse()), mock.patch("reseau.verifier", wraps=reseau.verifier) as v:
+            reseau.lire("https://exemple.test/a", essais=1)
+        self.assertEqual(v.call_count, 2)  # avant l'attente, puis juste avant de se connecter
+
+    def test_renvois_sans_fin(self):
+        s, _ = self.refuse(*[reponse(etat="302 Found", Location="/encore")] * 9)
+        self.assertEqual(len(s.demandes), reseau.RENVOIS + 1)
+
+    def test_trop_lourd(self):
+        self.refuse(reponse(b"x" * 5000), maximum=1000)
+
+    def test_le_corps_d_un_renvoi_n_est_pas_lu(self):
+        with Serveur(reponse(b"x" * 5000, etat="302 Found", Location="/b"), reponse(b"ici")):
+            self.assertEqual(reseau.lire("https://exemple.test/a", maximum=10, essais=1)[0], b"ici")
+
+    def test_reponse_coupee(self):
+        self.refuse(b"HTTP/1.1 200 OK\r\nContent-Length: 1000\r\n\r\n" + b"x" * 400)
+
+    def test_reponse_absurde(self):
+        self.refuse(b"n'importe quoi\r\n\r\n")
+
+    def test_goutte_a_goutte(self):
+        def gouttes():
+            yield b"HTTP/1.1 200 OK\r\n\r\n"
+            while True:
+                yield b"x" * 70000
+                time.sleep(0.02)
+        depart = time.monotonic()
+        self.refuse(gouttes(), delai=0.1)
+        self.assertLess(time.monotonic() - depart, 3)
+
+    def test_le_code_absent_se_distingue(self):
+        self.assertEqual(self.refuse(reponse(etat="404 Not Found"))[1].code, 404)
+        self.assertEqual(self.refuse(reponse(etat="403 Forbidden"))[1].code, 403)
+
+    def test_un_refus_n_est_pas_redemande(self):
+        with Serveur(reponse(etat="403 Forbidden"), reponse()) as s, self.assertRaises(reseau.Refus):
+            reseau.lire("https://exemple.test/a")
+        self.assertEqual(len(s.demandes), 1)
+
+    def test_une_panne_est_redemandee(self):
+        with Serveur(reponse(etat="503 Service Unavailable"), reponse(b"ici")), mock.patch("time.sleep"):
+            self.assertEqual(reseau.lire("https://exemple.test/a")[0], b"ici")
+
+
+class Adresses(unittest.TestCase):
+    def test_la_connexion_reelle_est_controlee(self):
+        """Le nom menait à une adresse publique, puis la connexion arrive chez nous : rien n'est demandé."""
+        with Serveur(reponse(b"secret")) as s, mock.patch("reseau.attendre"), self.assertRaises(reseau.Refus):
+            reseau.lire("https://exemple.test/", essais=1)
+        self.assertEqual([d for d in s.demandes if d], [])
+
+    def test_adresses(self):
+        for ip in ("127.0.0.1", "::ffff:127.0.0.1", "::ffff:169.254.169.254", "64:ff9b::a9fe:a9fe", "::127.0.0.1", "2002:7f00:1::", "fe80::1%1", "224.0.0.1", "100.64.0.1"):
+            with self.subTest(ip):
+                self.assertFalse(reseau._publique(ip))
+        # Certaines versions de Python jugent publique une adresse IPv4 écrite en IPv6 : on lit celle de dedans.
+        with mock.patch("ipaddress.IPv6Address.is_global", True):
+            self.assertFalse(reseau._publique("::ffff:127.0.0.1"))
+        for ip in ("93.184.215.14", "2606:4700::1111", "::ffff:93.184.215.14"):
+            with self.subTest(ip):
+                self.assertTrue(reseau._publique(ip))
+
+    def test_adresse_illisible(self):
+        for u in ("https://exemple.test:abc/", "https://[::1", "https://exemple.test/\r\nX: y"):
+            with self.subTest(u), mock.patch("socket.getaddrinfo", return_value=PUBLIQUE), self.assertRaises(reseau.Refus):
+                reseau.verifier(u)
+
+    def test_une_demande_par_seconde(self):
+        dodos = []
+        with mock.patch.dict(reseau._prochain, clear=True), mock.patch("time.monotonic", return_value=100.0), mock.patch("time.sleep", dodos.append):
+            for s in ("a.test", "a.test", "b.test", "a.test"):
+                reseau.attendre(s)
+        self.assertEqual(dodos, [0, 1, 0, 2])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -10,13 +10,19 @@ import functools
 import json
 import pathlib
 import re
+import sys
 import unicodedata
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from titres import LANGUES  # noqa: E402
 
 REFERENTIEL = pathlib.Path(__file__).resolve().parents[2] / "referentiel"
 
 # Écritures sans espace entre les mots : on y cherche des suites de caractères.
 COLLEES = re.compile("[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff]")
-MOT = re.compile(r"[^\W_]+", re.UNICODE)
+# Une lettre et les signes qui s'y accrochent : sans eux, « भारत » serait coupé en morceaux.
+SIGNES = "\u0300-\u036f\u0483-\u0487\u0591-\u05bd\u05bf\u05c1\u05c2\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06dc\u07a6-\u07b0\u0900-\u0963\u0971-\u09e3\u09f0-\u0a65\u0a70-\u0ae5\u0af0-\u0b65\u0b70-\u0be5\u0bf0-\u0c65\u0c70-\u0ce5\u0cf0-\u0d65\u0d70-\u0de5\u0df0-\u0dff\u0f35-\u0fbc\u200d"
+MOT = re.compile(rf"[^\W_](?:[^\W_]|[{SIGNES}])*", re.UNICODE)
 
 # Ce que pèse un indice trouvé dans le titre.
 POIDS = {"nom": 1.0, "sur": 0.9, "variante": 0.7, "habitant": 0.8, "adjectif": 0.8, "capitale": 0.8, "metonyme": 0.8,
@@ -26,6 +32,13 @@ POIDS = {"nom": 1.0, "sur": 0.9, "variante": 0.7, "habitant": 0.8, "adjectif": 0
 RANG = {"nom": 0, "sur": 0, "capitale": 1, "metonyme": 1, "habitant": 1, "adjectif": 1, "institution": 2, "region": 3, "ville": 3, "dirigeant": 3, "variante": 4}
 DANS_LE_RESUME = 0.4
 SEUIL = 0.7
+# Seuls, ces noms-là désignent souvent autre chose : une ville du même nom, une personne, un mot courant.
+FRAGILES = {"ville", "region", "variante", "dirigeant"}
+# Le mot nu désigne deux pays : il ne compte pleinement que si le reste du texte dit lequel.
+PARTAGES = {
+    ("CD", "CG"): "congo kongo конго конга κονγκο الكونغو كونغو کنگو کانگو קונגו कांगो काँगो কঙ্গো ਕਾਂਗੋ કોંગો காங்கோ కాంగో ಕಾಂಗೋ കോംഗോ කොංගෝ คองโก ຄອງໂກ កុងហ្គោ コンゴ 刚果 剛果 콩고 კონგო կոնգո ኮንጎ".split(),
+    ("KP", "KR"): "korea corée corea coreia korea корея кореи κορέα كوريا کره کوریا קוריאה कोरिया কোরিয়া கொரியா కొరియా เกาหลี コリア kore koreja kórea koreya".split(),
+}
 
 # Terminaisons que ces langues ajoutent à un nom propre. Les autres langues n'en ont pas.
 FINALES = {
@@ -36,13 +49,16 @@ FINALES = {
     "turque": "ı i u ü a e da de ta te dan den tan ten ın in un ün nın nin nun nün ya ye yı yi yu yü lı li lu lü daki deki taki teki la le yla yle dır dir".split(),
     "coreenne": "은 는 이 가 을 를 의 에 에서 와 과 로 으로 도 만 부터 까지 측 산 인 군 계 발 행 서 간 과의 와의 에도 에게 정부 당국 대통령 총리 법원 국회".split(), "germanique": "s es n en er e isk iska iskt ske".split(), "grecque": "ς ν σ υ α ας ου ο η ης".split(),
     "albanaise": "a i ja në s së t të n ën in is it".split(), "roumaine": "ul ului ei i a e le lor".split(),
+    "bengale": "র ের এর কে তে ে য় য়ের দের".split(), "dravidienne": "யில் வில் இல் ில் யின் வின் ின் க்கு வுக்கு யுக்கு யை வை లో కు కి తో ను పై ലെ യിൽ ിൽ യുടെ ന്റെ യെ ക്ക് ದಲ್ಲಿ ಕ್ಕೆ ಯ ದ ನಲ್ಲಿ".split(),
+    "indienne": "માં ના ની નો ને થી ात ाचा ाची ाचे ाला ाने ातील मध्ये चा ची चे ला ने".split(),
     "geor": "ს ში ზე დან თან ის ით მა ად".split(), "arm": "ի ում ից ը ն ին ով".split(), "basque": "k n a ko tik ra ren an".split(),
 }
 FAMILLES = {
     "slave": "pl cs sk sl hr sr bs mk bg uk ru be", "balte": "lt lv", "finnoise": "fi et", "hongroise": "hu", "turque": "tr az tk uz kk ky tt ug",
-    "germanique": "de nl da sv no is lb fy af", "grecque": "el", "coreenne": "ko", "albanaise": "sq", "roumaine": "ro", "geor": "ka", "arm": "hy", "basque": "eu",
+    "germanique": "de nl da sv no is lb fy af", "grecque": "el", "coreenne": "ko", "albanaise": "sq", "roumaine": "ro", "bengale": "bn as", "dravidienne": "ta te ml kn", "indienne": "gu mr", "geor": "ka", "arm": "hy", "basque": "eu",
 }
-FINALES_PAR_LANGUE = {l: tuple(sorted(set(FINALES[f]), key=len, reverse=True)) for f, ls in FAMILLES.items() for l in ls.split()}
+# Les voyelles qui tombent quand une terminaison s'ajoute : « Nigeria » donne « Nigerii ».
+VOYELLES = ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ия", "ια", "α", "ja", "ia")
 # Petits mots collés devant le nom.
 DEVANT = {"ar": ("وبال", "ولل", "وال", "بال", "كال", "فال", "لل", "ال", "و", "ب", "ل", "ك", "ف"), "he": ("וה", "וב", "ול", "ומ", "שב", "שה", "ה", "ו", "ב", "ל", "מ", "ש", "כ"),
           "fa": (), "ur": ()}
@@ -52,16 +68,25 @@ MAJUSCULES = set("en es pt de it fr tr nl vi sq da ro pl et id hr bg sv fi cs hu
 
 ARABE = str.maketrans({"ٱ": "ا", "ى": "ي", "ة": "ه", "ی": "ي", "ک": "ك"})
 HANGUL = re.compile("[\uac00-\ud7a3]")
+IDEOGRAMMES = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
+KATAKANA = re.compile("[\u30a1-\u30fa\u30fc]+")
+INDE = {"bn", "as", "ta", "te", "ml", "kn", "gu", "mr"}
 # Les sigles qui désignent un pays dans la presse. Ils ne comptent qu'écrits en capitales.
 SIGLES = {
     "US": {"en": "US U.S USA", "fr": "USA", "de": "USA US", "es": "EEUU EE.UU EUA USA", "pt": "EUA USA", "it": "USA", "nl": "VS USA", "ru": "США", "uk": "США", "bg": "САЩ", "tr": "ABD",
            "el": "ΗΠΑ", "pl": "USA", "cs": "USA", "sk": "USA", "sl": "ZDA", "hr": "SAD", "sr": "SAD САД", "bs": "SAD", "mk": "САД", "ro": "SUA", "hu": "USA", "sv": "USA", "no": "USA", "da": "USA",
-           "fi": "USA", "et": "USA", "lv": "ASV", "lt": "JAV", "sq": "SHBA", "id": "AS", "ms": "AS", "vi": "Mỹ", "az": "ABŞ", "be": "ЗША", "ca": "EUA", "is": "USA", "kk": "АҚШ", "ky": "АКШ", "mn": "АНУ"},
+           "fi": "USA", "et": "USA", "lv": "ASV", "lt": "JAV", "sq": "SHBA", "vi": "Mỹ", "az": "ABŞ", "be": "ЗША", "ca": "EUA", "is": "USA", "kk": "АҚШ", "ky": "АКШ", "mn": "АНУ"},
     "GB": {"en": "UK U.K", "it": "UK", "nl": "VK"}, "AE": {"en": "UAE U.A.E", "fr": "EAU", "de": "VAE", "es": "EAU", "pt": "EAU", "it": "EAU", "ru": "ОАЭ", "uk": "ОАЕ", "tr": "BAE", "nl": "VAE", "pl": "ZEA", "ro": "EAU", "id": "UEA", "vi": "UAE"},
     "CD": {"en": "DRC DR.Congo", "fr": "RDC", "es": "RDC", "pt": "RDC", "it": "RDC"}, "CN": {"ru": "КНР", "uk": "КНР", "en": "PRC"}, "KP": {"ru": "КНДР", "uk": "КНДР", "en": "DPRK", "fr": "RPDC"},
     "RU": {"ru": "РФ", "uk": "РФ"}, "NZ": {"en": "NZ"}, "BA": {"bs": "BiH", "hr": "BiH", "sr": "BiH БиХ", "sl": "BiH", "de": "BiH"}, "CZ": {"cs": "ČR"}, "ZA": {"de": "RSA"}, "CF": {"fr": "RCA"},
-    "DE": {"de": "BRD"}, "VN": {"vi": "VN"}, "IT": {"vi": "Ý"}, "RO": {}, "SA": {"en": "KSA"},
+    "DE": {"de": "BRD"}, "VN": {"vi": "VN"}, "IT": {"vi": "nước.Ý"}, "RO": {}, "SA": {"en": "KSA"},
 }
+
+
+def formule(t: str) -> str:
+    """Le texte plié, mots séparés d'une espace : « Saint-Marc » et « saint marc » se valent."""
+    p = plier(t)
+    return p.replace(" ", "") if COLLEES.search(p) else " ".join(MOT.findall(p))
 
 
 def plier(t: str) -> str:
@@ -70,6 +95,10 @@ def plier(t: str) -> str:
     t = unicodedata.normalize("NFD", t.casefold())
     t = "".join(c for c in t if not ("\u0300" <= c <= "\u036f" or "\u064b" <= c <= "\u0655" or c == "\u0640" or "\u0591" <= c <= "\u05c7"))
     return unicodedata.normalize("NFC", t.translate(ARABE))
+
+
+# De la plus courte à la plus longue : le premier radical trouvé est le plus long.
+FINALES_PAR_LANGUE = {l: tuple(sorted({plier(x) for x in FINALES[f]}, key=len)) for f, ls in FAMILLES.items() for l in ls.split()}
 
 
 @dataclasses.dataclass(slots=True)
@@ -88,6 +117,8 @@ class Avis:
     poids: float
     indices: list[Indice]
     doutes: list[str]
+    # Un seul mot, et il a d'autres porteurs : une ville, une région, une personne, ou une capitale homonyme.
+    fragile: bool = False
 
     @property
     def oui(self) -> bool:
@@ -97,7 +128,36 @@ class Avis:
     @property
     def sur(self) -> bool:
         """Aucun piège connu ne ressemble à ce titre. Sinon, le second juge doit être plus certain."""
-        return self.oui and not self.doutes
+        return self.oui and not self.doutes and not self.fragile
+
+
+class Texte:
+    """Un titre et son résumé, prêts pour y chercher des mots entiers."""
+
+    def __init__(self, titre: str, resume: str):
+        self.titre, self.brut_titre = f" {' '.join(MOT.findall(plier(titre)))} ", plier(titre).replace(" ", "")
+        self.tout = self.titre + f"| {' '.join(MOT.findall(plier(resume)))} "
+        self.brut = self.brut_titre + "|" + plier(resume).replace(" ", "")
+
+    def titre_contient(self, mot: str) -> bool:
+        return mot in self.brut_titre if COLLEES.search(mot) else f" {mot} " in self.titre
+
+    def contient(self, mot: str) -> bool:
+        return mot in self.brut if COLLEES.search(mot) else f" {mot} " in self.tout
+
+
+def _banales(institutions: dict[str, dict[str, list[str]]]) -> set[tuple[str, str]]:
+    """Les noms d'institution qui ne disent pas le pays : « Assemblée nationale » est contenu dans celui de vingt autres."""
+    porteurs: dict[tuple[str, str], set[str]] = collections.defaultdict(set)
+    for c, langues in institutions.items():
+        for l, formes in langues.items():
+            for x in formes:
+                f = formule(x)
+                mots = f if COLLEES.search(f) else f.split(" ")
+                for i in range(len(mots)):
+                    for j in range(i + 1, min(len(mots), i + 12) + 1):
+                        porteurs[(LANGUES.get(l, l), mots[i:j] if mots is f else " ".join(mots[i:j]))].add(c)
+    return {k for k, qui in porteurs.items() if len(qui) > 1}
 
 
 class Juge:
@@ -105,16 +165,19 @@ class Juge:
         self.pays = [p["code"] for p in json.loads((racine / "pays.json").read_text(encoding="utf-8"))["pays"]]
         # mots[langue][forme pliée] = {(pays, sorte)} ; colles : la même chose pour les écritures sans espace.
         self.mots: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
-        self.colles: dict[str, set] = collections.defaultdict(set)
+        self.colles: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
         self.minuscules: set[tuple[str, str]] = set()
         self.sigles: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
         self.pieges: dict[str, list[dict]] = {}
+        # « Man » est une ville de Côte d'Ivoire et « South » une région du Cameroun : dans la presse, presque jamais.
+        f = racine / "mots-ordinaires.json"
+        self.ordinaires = {(l, m) for l, ms in json.loads(f.read_text(encoding="utf-8")).items() for m in ms} if f.exists() else set()
         f = racine / "adjectifs.json"
         adjectifs = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        noms = {c: json.loads(f.read_text(encoding="utf-8")) for c in self.pays if (f := racine / "noms" / f"{c}.json").exists()}
+        self.banales = _banales({c: d.get("institution", {}) for c, d in noms.items()})
         for c in self.pays:
-            noms = racine / "noms" / f"{c}.json"
-            if noms.exists():
-                d = json.loads(noms.read_text(encoding="utf-8"))
+            if d := noms.get(c):
                 for sorte in ("nom", "variante", "habitant", "capitale", "region", "ville", "institution", "dirigeant"):
                     for l, formes in d.get(sorte, {}).items():
                         for f in formes:
@@ -133,18 +196,41 @@ class Juge:
             for l, formes in SIGLES.get(c, {}).items():
                 for f in formes.split():
                     self.sigles[l][" ".join(MOT.findall(f))].add((c, "nom"))
+        # Le statut de Jérusalem est disputé : le mot seul ne désigne ni Israël ni la Palestine.
+        jerusalem = {f for formes in noms.get("IL", {}).get("capitale", {}).values() for f in formes}
+        for ensemble, formes in {**PARTAGES, ("IL", "PS"): sorted(jerusalem)}.items():
+            for f in formes:
+                for l in [*self.mots, *self.colles, "*"]:
+                    table, k = (self.colles[l], formule(f)) if COLLEES.search(f) else (self.mots[l], formule(f))
+                    if k in table or l == "*":
+                        table[k] = {(c, "nom") for c in ensemble}
+        # « Hamilton » : capitale des Bermudes, mais aussi une ville du Canada et de Nouvelle-Zélande.
+        self.homonymes = {(l, f) for table in (self.mots, self.colles) for l, t in table.items() for f, qui in t.items() if len({p for p, _ in qui}) > 1}
         self.long_max = 6
-        for table in (*self.mots.values(), self.colles, *self.sigles.values()):
+        for table in (*self.mots.values(), *self.colles.values(), *self.sigles.values()):
             for f, qui in table.items():
                 mieux = min(RANG[s] for _, s in qui)
                 table[f] = {(p, s) for p, s in qui if RANG[s] == mieux or any(q == p and RANG[t] == mieux for q, t in qui)}
+        # Pour aller vite : les radicaux sans leur voyelle finale, et le début des noms de plusieurs mots.
+        self.radicaux: dict[str, dict[str, str]] = {}
+        for l in FINALES_PAR_LANGUE:
+            t: dict[str, tuple[int, str]] = {}
+            for f in self.mots.get(l, ()):
+                for n, v in enumerate(VOYELLES):
+                    if f.endswith(v) and len(f) > len(v):
+                        k = f[: len(f) - len(v)]
+                        t[k] = min(t.get(k, (99, "")), (n, f))
+            self.radicaux[l] = {k: f for k, (_, f) in t.items()}
+        self.debuts = {l: {f.split(" ")[0][:3] for f in t if " " in f} for l, t in self.mots.items()}
 
     def _ajouter(self, pays: str, sorte: str, langue: str, forme: str) -> None:
-        f = " ".join(MOT.findall(plier(forme)))
+        langue = LANGUES.get(langue, langue)
+        f = formule(forme)
+        if sorte == "institution" and (langue, f) in self.banales:
+            return
         if COLLEES.search(f):
-            f = plier(forme).replace(" ", "")
             if len(f) >= 2:
-                self.colles[f].add((pays, sorte))
+                self.colles[langue][f].add((pays, sorte))
             return
         if len(f) < (2 if HANGUL.search(f) else 3) or f.isdigit():
             return
@@ -153,14 +239,17 @@ class Juge:
             return
         if sorte == "variante" and len(f) < 5 and not forme.isupper():
             return
+        if sorte in ("ville", "region", "variante", "dirigeant", "institution") and (langue, f) in self.ordinaires:
+            return
         self.mots[langue][f].add((pays, sorte))
         if forme[:1].islower() or (sorte in ("habitant", "adjectif") and langue not in ("en", "nl")):
             self.minuscules.add((langue, f))
 
     @staticmethod
     def _piege(x: dict) -> dict:
-        liste = lambda k: [plier(m) for m in x.get(k, []) if m]  # noqa: E731
-        return {"mot": plier(x["mot"]), "langues": set(x["langues"]), "sens": x["sens"], "ecarte": liste("ecarte_si"), "garde": liste("garde_si")}
+        liste = lambda k: [f for m in x.get(k, []) if (f := formule(m))]  # noqa: E731
+        return {"mot": formule(x["mot"]), "langues": {LANGUES.get(l, l) for l in x["langues"]}, "sens": x["sens"], "ecarte": liste("ecarte_si"), "garde": liste("garde_si"),
+                "toujours": bool(x.get("toujours"))}
 
     def _trouver(self, langue: str, forme: str) -> tuple[str, set] | None:
         """La forme telle quelle, sinon sans son petit mot de devant, sinon sans sa terminaison."""
@@ -177,26 +266,29 @@ class Juge:
 
     @functools.lru_cache(maxsize=200_000)  # noqa: B019
     def _sans_finale(self, langue: str, forme: str) -> tuple[str, set] | None:
-        meilleur = None
-        for fin in FINALES_PAR_LANGUE.get(langue, ()):
-            radical = forme[: -len(fin)] if forme.endswith(plier(fin)) else ""
-            if len(radical) < (2 if langue == "ko" else 4):
-                continue
-            # « Nigerii » vient de Nigeria, pas de Niger : le radical le plus long gagne.
-            for voyelle in ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ия", "ια", "α", "ja", "ia"):
-                essai = radical + voyelle
-                if essai in self.mots.get(langue, ()) and (meilleur is None or len(radical) > meilleur[2]):
-                    meilleur = (essai, self.mots[langue][essai], len(radical))
-        return meilleur and meilleur[:2]
+        """« Nigerii » vient de Nigeria, pas de Niger : le radical le plus long gagne."""
+        radicaux = self.radicaux.get(langue)
+        if not radicaux:
+            return None
+        for fin in FINALES_PAR_LANGUE[langue]:
+            if forme.endswith(fin) and len(forme) - len(fin) >= (2 if langue == "ko" else 3 if langue in INDE else 4):
+                f = radicaux.get(forme[: len(forme) - len(fin)])
+                if f:
+                    return f, self.mots[langue][f]
+        return None
 
     def indices(self, texte: str, langue: str, resume: bool = False) -> list[Indice]:
         r: list[Indice] = []
         plie = plier(texte)
         if COLLEES.search(plie):
-            i = 0
+            i, tables = 0, (self.colles.get(langue, {}), self.colles.get("*", {}))
             while i < len(plie):
                 for n in range(min(14, len(plie) - i), 1, -1):
-                    pays = self.colles.get(plie[i:i + n])
+                    bout = plie[i:i + n]
+                    pays = tables[0].get(bout) or tables[1].get(bout)
+                    # En katakana, un nom ne commence ni ne finit au milieu d'un mot : « マリ » n'est pas dans « マリン ».
+                    if pays and KATAKANA.fullmatch(bout) and ((i and KATAKANA.match(plie, i - 1)) or KATAKANA.match(plie, i + n)):
+                        continue
                     if pays:
                         r += [Indice(p, s, plie[i:i + n], i, i + n, resume) for p, s in pays]
                         i += n - 1
@@ -208,8 +300,10 @@ class Juge:
         i = 0
         while i < len(jetons):
             pas = 1
-            for n in range(min(self.long_max, len(jetons) - i), 0, -1):
-                trouve = self._trouver(langue, " ".join(plies[i:i + n]))
+            tete = plies[i][:3]
+            longs = tete in self.debuts.get(langue, ()) or tete in self.debuts.get("*", ()) or langue in DEVANT
+            for n in range(min(self.long_max if longs else 3, len(jetons) - i), 0, -1):
+                trouve = self._trouver(langue, " ".join(plies[i:i + n])) if longs or n == 1 else None
                 if not trouve and n <= 3 and not crier:
                     brut = " ".join(j[0] for j in jetons[i:i + n])
                     trouve = (plier(brut), self.sigles[langue][brut]) if brut in self.sigles.get(langue, ()) else None
@@ -228,7 +322,7 @@ class Juge:
         ind = self.indices(titre, langue) + self.indices(resume, langue, True)
         if not ind:
             return []
-        texte = plier(f"{titre} \n {resume}")
+        texte = Texte(titre, resume)
         # Un même mot donné à plusieurs pays (« Congo ») ne désigne personne tout seul.
         partage = collections.defaultdict(set)
         for x in ind:
@@ -245,8 +339,10 @@ class Juge:
                     continue
                 seul = len(partage[(x.resume, x.debut, x.fin)]) == 1
                 p = POIDS[x.sorte] * (DANS_LE_RESUME if x.resume else 1.0) * (1.0 if seul else 0.35)
+                if len(x.forme) == 2 and x.sorte in FRAGILES and IDEOGRAMMES.fullmatch(x.forme):
+                    p *= 0.5  # deux signes : « 中央 » est une région d'Uruguay, et surtout le mot « central »
                 formes[x.forme] = max(formes.get(x.forme, 0.0), p)
-            for f in self._confirmes(pays, titre, texte, langue):
+            for f in self._confirmes(pays, texte, langue):
                 formes[f] = max(formes.get(f, 0.0), POIDS["metonyme"])
             poids = sorted(formes.values(), reverse=True)
             total = sum(p * 0.6**n for n, p in enumerate(poids))
@@ -254,40 +350,33 @@ class Juge:
                 # Un doute tombe si un autre indice, sans rapport avec le mot piégé, désigne le même pays.
                 autres = [f for f in formes if f not in {d for d, _ in doutes}]
                 reste = [] if any(formes[f] >= 0.3 for f in autres) else sorted({s for _, s in doutes})
-                avis.append(Avis(pays, round(total, 3), xs, reste))
+                fragile = len(formes) < 2 and all(x.sorte in FRAGILES or (x.sorte in ("capitale", "metonyme") and (langue, x.forme) in self.homonymes) for x in xs)
+                avis.append(Avis(pays, round(total, 3), xs, reste, fragile))
         return sorted(avis, key=lambda a: -a.poids)
 
-    def _confirmes(self, pays: str, titre: str, texte: str, langue: str) -> set[str]:
+    def _confirmes(self, pays: str, texte: "Texte", langue: str) -> set[str]:
         """Les mots à plusieurs sens du titre (« Congo ») que le reste du texte rattache à ce pays (« Kinshasa »)."""
-        t = plier(titre)
-        return {g["mot"] for g in self.pieges.get(pays, ()) if ("*" in g["langues"] or langue in g["langues"]) and _contient(t, g["mot"])
-                and any(m != g["mot"] and _contient(texte, m) for m in g["garde"]) and not any(_contient(texte, m) for m in g["ecarte"])}
+        return {g["mot"] for g in self.pieges.get(pays, ()) if ("*" in g["langues"] or langue in g["langues"]) and texte.titre_contient(g["mot"])
+                and any(m != g["mot"] and texte.contient(m) for m in g["garde"]) and not any(texte.contient(m) for m in g["ecarte"])}
 
-    def _pieges_vus(self, pays: str, texte: str, langue: str, xs: list[Indice]) -> tuple[list, set[str]]:
+    def _pieges_vus(self, pays: str, texte: "Texte", langue: str, xs: list[Indice]) -> tuple[list, set[str]]:
         doutes, ecartes = [], set()
         for g in self.pieges.get(pays, ()):
             if "*" not in g["langues"] and langue not in g["langues"]:
                 continue
-            if not _contient(texte, g["mot"]):
+            if not texte.contient(g["mot"]):
                 continue
             touches = {x.forme for x in xs if x.forme in g["mot"] or g["mot"] in x.forme}
             if not touches:
                 continue
-            if any(_contient(texte, m) for m in g["garde"]):
+            if g["toujours"]:
+                ecartes |= touches
+                continue
+            if any(texte.contient(m) for m in g["garde"]):
                 continue
             # Un piège de plusieurs mots (« Paris Agreement ») se reconnaît tout seul ; un mot nu demande un signe.
-            if any(_contient(texte, m) for m in g["ecarte"]) or (" " in g["mot"] and all(g["mot"] != t for t in touches)):
+            if any(texte.contient(m) for m in g["ecarte"]) or (" " in g["mot"] and all(g["mot"] != t for t in touches)):
                 ecartes |= touches
             else:
                 doutes += [(t, g["sens"]) for t in touches]
         return doutes, ecartes
-
-
-@functools.lru_cache(maxsize=50_000)
-def _motif(mot: str) -> re.Pattern | None:
-    return None if COLLEES.search(mot) else re.compile(rf"(?<!\w){re.escape(mot)}(?!\w)")
-
-
-def _contient(texte: str, mot: str) -> bool:
-    m = _motif(mot)
-    return mot in texte if m is None else bool(m.search(texte))

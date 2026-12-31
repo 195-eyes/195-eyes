@@ -1,18 +1,21 @@
 """Lire une adresse d'Internet sans se laisser piéger.
 
-Seulement du https, jamais une adresse interne, une taille bornée, une demande par seconde et par site.
+Seulement du https, jamais une adresse interne, une taille et une durée bornées, une demande par seconde
+et par site, renvois compris.
 """
 import http.client
 import ipaddress
+import re
 import socket
 import threading
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
 
 AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
 MAXIMUM = 60 * 1024 * 1024
+RENVOIS = 5
+# IPv6 qui cachent une adresse IPv4 : leur vraie destination ne se lit pas.
+_DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32")]
 
 _verrou = threading.Lock()
 _prochain: dict[str, float] = {}
@@ -21,25 +24,33 @@ _prochain: dict[str, float] = {}
 class Refus(Exception):
     """L'adresse ne sera pas lue : interdite, trop lourde ou absente."""
 
+    def __init__(self, raison: str, code: int = 0):
+        super().__init__(raison)
+        self.code = code
+
 
 def _publique(adresse: str) -> bool:
     a = ipaddress.ip_address(adresse.split("%")[0])
     a = getattr(a, "ipv4_mapped", None) or a
-    return a.is_global and not a.is_multicast
+    return a.is_global and not a.is_multicast and not any(a in r for r in _DEGUISEES if r.version == a.version)
 
 
 def verifier(url: str) -> str:
     """Rend le nom du site, ou refuse l'adresse."""
-    p = urllib.parse.urlsplit(url)
-    if p.scheme != "https" or not p.hostname or p.username or p.password or p.port not in (None, 443):
+    try:
+        p = urllib.parse.urlsplit(url)
+        hote, port = p.hostname, p.port
+    except ValueError as e:
+        raise Refus("adresse illisible") from e
+    if p.scheme != "https" or not hote or p.username or p.password or port not in (None, 443) or re.search(r"[\x00-\x20\x7f]", url):
         raise Refus("adresse non permise")
     try:
-        adresses = {i[4][0] for i in socket.getaddrinfo(p.hostname, 443, type=socket.SOCK_STREAM)}
+        adresses = {i[4][0] for i in socket.getaddrinfo(hote, 443, type=socket.SOCK_STREAM)}
     except (OSError, UnicodeError) as e:
         raise Refus("site introuvable") from e
     if not adresses or not all(_publique(a) for a in adresses):
         raise Refus("adresse interne")
-    return p.hostname.lower()
+    return hote.lower()
 
 
 def attendre(site: str) -> None:
@@ -48,14 +59,6 @@ def attendre(site: str) -> None:
         depart = max(time.monotonic(), _prochain.get(site, 0.0))
         _prochain[site] = depart + 1.0
     time.sleep(max(0.0, depart - time.monotonic()))
-
-
-class _Renvois(urllib.request.HTTPRedirectHandler):
-    max_redirections = 5
-
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        verifier(newurl)
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 class _Connexion(http.client.HTTPSConnection):
@@ -68,31 +71,52 @@ class _Connexion(http.client.HTTPSConnection):
             raise Refus("adresse interne")
 
 
-class _Https(urllib.request.HTTPSHandler):
-    def https_open(self, req):
-        return self.do_open(_Connexion, req)
-
-
-# Ni mandataire ni autre protocole : seulement du https direct.
-_ouvrir = urllib.request.build_opener(urllib.request.ProxyHandler({}), _Https, _Renvois).open
+def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -> tuple[int, dict, bytes]:
+    p = urllib.parse.urlsplit(url)
+    chemin = urllib.parse.quote(urllib.parse.urlunsplit(("", "", p.path or "/", p.query, "")), safe="/%:=&?~#+!$,;'@()*[]")
+    c = _Connexion(verifier(url), timeout=delai)
+    try:
+        c.request("GET", chemin, headers={"user-agent": AGENT, "accept": "*/*", "connection": "close", **entetes})
+        r = c.getresponse()
+        tetes = {k.lower(): v for k, v in r.getheaders()}
+        if r.status != 200:
+            return r.status, tetes, b""  # le corps d'un renvoi ou d'une erreur n'est jamais lu
+        contenu = bytearray()
+        while morceau := r.read(65536):
+            contenu += morceau
+            if len(contenu) > maximum:
+                raise Refus("trop lourd")
+            if time.monotonic() > fin:
+                raise Refus("trop lent")
+        if r.length:
+            raise http.client.IncompleteRead(bytes(contenu), r.length)
+        return 200, tetes, bytes(contenu)
+    finally:
+        c.close()
 
 
 def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None) -> tuple[bytes, dict]:
-    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée ou trop lourde."""
+    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente."""
+    raison, code = "", 0
     for essai in range(1, essais + 1):
-        attendre(verifier(url))
+        suite, fin = url, time.monotonic() + delai * 3
         try:
-            with _ouvrir(urllib.request.Request(url, headers={"user-agent": AGENT, **(entetes or {})}), timeout=delai) as r:  # noqa: S310
-                contenu = r.read(maximum + 1)
-                if len(contenu) > maximum:
-                    raise Refus("trop lourd")
-                return contenu, {k.lower(): v for k, v in r.headers.items()}
-        except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504):
-                raise Refus(f"réponse {e.code}") from e
-            raison = f"réponse {e.code}"
-        except (OSError, ValueError) as e:
-            raison = type(e).__name__
+            for _ in range(RENVOIS + 1):
+                attendre(verifier(suite))
+                code, tetes, contenu = _demander(suite, entetes or {}, maximum, delai, fin)
+                if code == 200:
+                    return contenu, tetes
+                if code in (301, 302, 303, 307, 308) and tetes.get("location"):
+                    suite = urllib.parse.urldefrag(urllib.parse.urljoin(suite, tetes["location"]))[0]
+                    continue
+                break
+            else:
+                raise Refus("trop de renvois")
+            raison = f"réponse {code}"
+            if code not in (408, 429, 500, 502, 503, 504):
+                raise Refus(raison, code)
+        except (OSError, ValueError, http.client.HTTPException) as e:
+            raison, code = type(e).__name__, 0
         if essai < essais:
             time.sleep(2**essai)
-    raise Refus(raison)
+    raise Refus(raison, code)

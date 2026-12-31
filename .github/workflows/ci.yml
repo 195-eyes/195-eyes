@@ -33,6 +33,7 @@ jobs:
         run: |
           python3 chaine/referentiel/verifier_pieges.py
           python3 chaine/referentiel/verifier_examens.py
+          python3 chaine/referentiel/verifier_noms.py
 
   garde:
     name: Secrets, mots interdits, identité

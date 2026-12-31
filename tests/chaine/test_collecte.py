@@ -3,6 +3,8 @@ import gzip
 import json
 import pathlib
 import sys
+import tempfile
+import time
 import unittest
 from unittest import mock
 
@@ -35,19 +37,6 @@ class Reseau(unittest.TestCase):
             with self.subTest(ip):
                 self.refuse("https://exemple.test/", ip)
 
-    def test_adresse_changee_entre_temps(self):
-        """Le nom menait à une adresse publique, puis la connexion arrive chez nous : rien n'est demandé."""
-        prise = mock.Mock()
-        prise.getpeername.return_value = ("127.0.0.1", 443)
-
-        def brancher(connexion):
-            connexion.sock = prise
-
-        with mock.patch("http.client.HTTPSConnection.connect", brancher):
-            with self.assertRaises(reseau.Refus):
-                reseau._Connexion("example.org").connect()
-        prise.sendall.assert_not_called()
-
     def test_adresse_publique_acceptee(self):
         with mock.patch("socket.getaddrinfo", return_value=[(0, 0, 0, "", ("93.184.215.14", 443))]):
             self.assertEqual(reseau.verifier("https://Exemple.test/flux"), "exemple.test")
@@ -58,6 +47,35 @@ class Titres(unittest.TestCase):
         self.assertEqual(titres.propre("  A &amp;amp; B\u202e <b>c</b>\n d\u200b ", 100), "A & B c d")
         self.assertEqual(titres.propre("mot " * 100, 20), "mot mot mot mot mot…")
         self.assertEqual(titres.propre(None, 10), "")
+
+    def test_balises_et_lettres_cachees(self):
+        for t in ("<img src=x onerror=alert(1) <b>>", "a <" + "b" * 1500 + ">", "<<<<<<b>>>>>>", "a <" + "b" * 900 + ">", "&lt;script&gt;x", "a < b > c"):
+            with self.subTest(t[:30]):
+                self.assertFalse(set("<>") & set(titres.propre(t, 2000)))
+        cache = "".join(chr(0xE0000 + ord(c)) for c in "ordre")
+        self.assertEqual(titres.propre(f"a{cache}b\u206ac\u180ed\u3164e\ud83df", 100), "abcdef")
+
+    def test_une_rubrique_qui_nomme_un_pays_reste(self):
+        a = [{"site": "x.test", "titre": f"Maroc : titre numéro {n}"} for n in range(3)] + [{"site": "x.test", "titre": f"Autre titre {n}"} for n in range(12)]
+        lieux = frozenset({"maroc", "algerie"})
+        self.assertEqual(titres.enseignes(a, lieux)["x.test"], set())
+        self.assertEqual(titres.sans_enseigne("Accord de gaz Niger - Algérie", "Algérie Exemple", "x.test", set(), lieux), "Accord de gaz Niger - Algérie")
+        self.assertEqual(titres.sans_enseigne("Accord de gaz Niger - Algérie Exemple", "Algérie Exemple", "x.test", set(), lieux), "Accord de gaz Niger")
+
+    def test_il_reste_toujours_un_titre(self):
+        self.assertEqual(titres.sans_enseigne("Pont | Le Journal", "Le Journal", "x.test", set()), "Pont | Le Journal")
+        long = "Un pont | Le Journal Exemple du matin et du soir"
+        self.assertEqual(titres.sans_enseigne(long, "Journal Exemple", "x.test", set()), long)
+
+    def test_une_enseigne_rare_n_est_pas_apprise(self):
+        a = [{"site": "x.test", "titre": f"Titre {n} | Rubrique"} for n in range(3)] + [{"site": "x.test", "titre": f"Titre {n} sans rien"} for n in range(20)]
+        self.assertEqual(titres.enseignes(a)["x.test"], set())
+
+    def test_domaine(self):
+        self.assertEqual([titres.domaine(x) for x in ("www.Exemple.test", "m.exemple.test", "m.co.uk", "exemple.test.")], ["exemple.test", "exemple.test", "m.co.uk", "exemple.test"])
+        depart = time.monotonic()
+        self.assertEqual(titres.domaine("\ufdfa" * 100_000), "")
+        self.assertLess(time.monotonic() - depart, 0.5)
 
     def test_le_nom_du_journal_ne_reste_pas(self):
         for avant in ("Un pont ferme | The Jamaica Example", "The Jamaica Example: Un pont ferme".replace(":", " -"), "Un pont ferme - Jamaica Example"):
@@ -88,7 +106,7 @@ class Gal(unittest.TestCase):
         self.assertEqual((a["site"], a["l"], a["t"], a["u"]), ("exemple.test", "fr", "2026-12-30T21:46Z", "https://www.exemple.test/a"))
 
     def test_lignes_ecartees(self):
-        for mauvaise in (b"{", b"[]", b"null", ligne(title=""), ligne(title=None), ligne(date="hier"), ligne(domain="..")):
+        for mauvaise in (b"{", b"[]", b"null", ligne(title=""), ligne(title=None), ligne(date="hier"), ligne(date="0001-01-01T00:00:00+14:00"), ligne(domain="..")):
             with self.subTest(mauvaise[:30]):
                 self.assertIsNone(gal.article(mauvaise))
 
@@ -101,12 +119,48 @@ class Gal(unittest.TestCase):
     def test_un_fichier_absent_n_arrete_rien(self):
         def lire(url, **_):
             if "2146" not in url:
-                raise reseau.Refus("réponse 404")
+                raise reseau.Refus("réponse 404", 404)
             return gzip.compress(ligne() + b"\n" + ligne(url="https://exemple.test/b") + b"\n" + ligne()), {}
         d = gal.datetime.datetime(2026, 12, 30, 21, 45, tzinfo=gal.datetime.UTC)
         with mock.patch("reseau.lire", lire):
             articles, bilan = gal.collecter(d, d + gal.datetime.timedelta(minutes=5))
         self.assertEqual((len(articles), bilan["fichiers"], bilan["absents"]), (2, 1, 1))
+
+    def test_doublons_et_seuil(self):
+        """Le premier article lu reste ; à plus de la moitié de lignes écartées, la forme a changé."""
+        d = gal.datetime.datetime(2026, 12, 30, 21, 45, tzinfo=gal.datetime.UTC)
+        deux = ligne(outletName="Premier") + b"\n" + ligne(outletName="Second")
+        with mock.patch("reseau.lire", lambda *_a, **_k: (gzip.compress(deux), {})):
+            self.assertEqual([a["media"] for a in gal.collecter(d, d + gal.datetime.timedelta(minutes=2))[0]], ["Premier"])
+        mauvais = b"\n".join([ligne()] * 4 + [b"{}"] * 6)
+        with mock.patch("reseau.lire", lambda *_a, **_k: (gzip.compress(mauvais), {})), self.assertRaises(SystemExit):
+            gal.collecter(d, d + gal.datetime.timedelta(minutes=2))
+
+    def test_une_date_impossible_est_ecartee(self):
+        d = gal.datetime.datetime(2026, 12, 30, 21, 45, tzinfo=gal.datetime.UTC)
+        with mock.patch("reseau.lire", lambda *_a, **_k: (gzip.compress(ligne() + b"\n" + ligne(date="2099-01-01T00:00:00Z", url="https://exemple.test/b")), {})):
+            articles, bilan = gal.collecter(d, d + gal.datetime.timedelta(minutes=5))
+        self.assertEqual((len(articles), bilan["ecartees"]), (1, 2))
+
+    def test_une_panne_totale_se_voit(self):
+        def lire(*_a, **_k):
+            raise reseau.Refus("réponse 403", 403)
+        d = gal.datetime.datetime(2026, 12, 30, 21, 45, tzinfo=gal.datetime.UTC)
+        with mock.patch("reseau.lire", lire), self.assertRaises(SystemExit):
+            gal.collecter(d, d + gal.datetime.timedelta(minutes=5))
+
+    def test_ecriture_entiere_ou_rien(self):
+        """Un demi-caractère dans un titre ne coupe pas le fichier, et un fichier partiel ne prend jamais sa place."""
+        contenu = gzip.compress(ligne(title="Un pont \ud83d ferme pour travaux") + b"\n" + ligne(url="https://exemple.test/\ud83d"))
+        with tempfile.TemporaryDirectory() as d, mock.patch("reseau.lire", lambda *_a, **_k: (contenu, {})):
+            f = pathlib.Path(d) / "a.jsonl.gz"
+            with mock.patch("sys.argv", ["gal.py", str(f), "202612302145", "202612302150"]):
+                gal.principal()
+            with gzip.open(f, "rt", encoding="utf-8") as g:
+                lus = [json.loads(x) for x in g]
+            self.assertEqual({x["titre"] for x in lus}, {"Un pont ferme pour travaux"})
+            self.assertEqual({x["u"] for x in lus}, {"https://www.exemple.test/a", ""})  # sans lien sûr, il ne sera jamais montré
+            self.assertEqual([x.name for x in pathlib.Path(d).iterdir()], ["a.jsonl.gz"])
 
     def test_une_forme_inconnue_arrete_tout(self):
         d = gal.datetime.datetime(2026, 12, 30, 21, 45, tzinfo=gal.datetime.UTC)

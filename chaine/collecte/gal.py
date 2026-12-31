@@ -47,7 +47,7 @@ def article(ligne: bytes) -> dict | None:
     titre = titres.propre(d.get("title"), 300)
     try:
         quand = datetime.datetime.fromisoformat(str(d.get("date"))).astimezone(datetime.UTC)
-    except ValueError:
+    except (ValueError, OverflowError):
         return None
     if not site or len(titre) < 8 or not isinstance(d.get("url"), str):
         return None
@@ -63,15 +63,27 @@ def minutes(debut: datetime.datetime, fin: datetime.datetime) -> list[datetime.d
     return [d + datetime.timedelta(minutes=n) for n in range(int((fin - d).total_seconds() // 60)) if (d + datetime.timedelta(minutes=n)).minute in MINUTES]
 
 
+def lieux() -> frozenset[str]:
+    """Les noms des pays dans toutes les langues, pour ne jamais les prendre pour le nom d'un journal."""
+    noms = set()
+    for f in (pathlib.Path(__file__).resolve().parents[2] / "referentiel/noms").glob("*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for sorte in ("nom", "habitant", "capitale"):
+            noms |= {titres._cle(x) for formes in d[sorte].values() for x in formes}
+    return frozenset(n for n in noms if len(n) >= 2)
+
+
 def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[dict], dict]:
     vus: dict[str, dict] = {}
-    bilan = {"fichiers": 0, "absents": 0, "lignes": 0, "ecartees": 0}
+    bilan = {"fichiers": 0, "absents": 0, "refuses": 0, "lignes": 0, "ecartees": 0}
+    marge = datetime.timedelta(days=2)
+    fenetre = (debut - marge).strftime("%Y-%m-%dT%H:%MZ"), (fin + marge).strftime("%Y-%m-%dT%H:%MZ")
     for m in minutes(debut, fin):
         try:
             paquet, _ = reseau.lire(f"{BASE}{m:%Y%m%d%H%M}00.gal.json.gz")
             contenu = ouvrir(paquet)
-        except reseau.Refus:
-            bilan["absents"] += 1
+        except reseau.Refus as e:
+            bilan["absents" if e.code == 404 else "refuses"] += 1
             continue
         bilan["fichiers"] += 1
         for ligne in contenu.splitlines():
@@ -79,18 +91,22 @@ def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[di
                 continue
             bilan["lignes"] += 1
             a = article(ligne)
-            if a is None:
+            if a is None or not fenetre[0] <= a["t"] <= fenetre[1]:
                 bilan["ecartees"] += 1
             else:
                 vus.setdefault(a["cle"], a)
     articles = list(vus.values())
-    connus = titres.enseignes(articles)
+    tous = lieux()
+    connus = titres.enseignes(articles, tous)
     for a in articles:
-        a["titre"] = titres.sans_enseigne(a["titre"], a["media"], a["site"], connus.get(a["site"], set()))
+        a["titre"] = titres.sans_enseigne(a["titre"], a["media"], a["site"], connus.get(a["site"], set()), tous)
         del a["cle"]
     # Un fichier dont la moitié des lignes ne se lit plus a changé de forme : on ne publie pas n'importe quoi.
     if bilan["lignes"] and bilan["ecartees"] > bilan["lignes"] * 0.5:
         raise SystemExit("GDELT a changé de forme : rien n'est gardé")
+    # Une panne totale ne doit pas passer pour une journée sans nouvelles.
+    if not bilan["fichiers"]:
+        raise SystemExit(f"GDELT ne répond pas : {bilan['absents']} fichiers absents, {bilan['refuses']} refusés")
     return articles, bilan
 
 
@@ -98,11 +114,14 @@ def principal() -> int:
     sortie, debut, fin = sys.argv[1:4]
     bornes = [datetime.datetime.strptime(x, "%Y%m%d%H%M").replace(tzinfo=datetime.UTC) for x in (debut, fin)]
     articles, bilan = collecter(*bornes)
-    pathlib.Path(sortie).parent.mkdir(parents=True, exist_ok=True)
-    with gzip.open(sortie, "wt", encoding="utf-8", newline="\n") as f:
+    cible = pathlib.Path(sortie)
+    cible.parent.mkdir(parents=True, exist_ok=True)
+    essai = cible.with_name(cible.name + ".partiel")
+    with gzip.open(essai, "wt", encoding="utf-8", newline="\n") as f:
         for a in articles:
             f.write(json.dumps(a, ensure_ascii=False, separators=(",", ":")) + "\n")
-    print(f"GDELT : {bilan['fichiers']} fichiers lus, {bilan['absents']} absents, {len(articles)} articles, {bilan['ecartees']} lignes écartées")
+    essai.replace(cible)
+    print(f"GDELT : {bilan['fichiers']} fichiers lus, {bilan['absents']} absents, {bilan['refuses']} refusés, {len(articles)} articles, {bilan['ecartees']} lignes écartées")
     return 0
 
 

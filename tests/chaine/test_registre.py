@@ -5,6 +5,7 @@ import re
 import sys
 import tempfile
 import unittest
+import urllib.parse
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE / "chaine"))
@@ -47,15 +48,26 @@ class Vrai(unittest.TestCase):
 
     def test_objectifs(self):
         reconnus = [m for m in self.r.medias.values() if m.reconnu]
-        self.assertGreater(len(reconnus), 3000)
+        self.assertGreater(len(reconnus), 12_000)  # le but est 3 000 ; une fabrication qui en perd des milliers doit se voir
         self.assertGreaterEqual(len({m.pays for m in reconnus}), 185)
+
+    def test_un_media_ajoute_a_la_main_a_deux_sources(self):
+        ajoutes = json.loads((RACINE / "referentiel/medias-ajoutes.json").read_text(encoding="utf-8"))
+        self.assertEqual({m.domaine for m in self.r.medias.values() if m.listes == ("relu à la main",)} - set(ajoutes), set())
+        for d, x in ajoutes.items():
+            with self.subTest(d):
+                self.assertGreaterEqual(len({urllib.parse.urlsplit(u).hostname for u in x["sources"]}), 2)
+                self.assertTrue(x["etabli"])
+                self.assertTrue(self.r.trouver(d).reconnu)
+                self.assertEqual(self.r.trouver(d).pays, x["pays"])
 
     def test_chaque_reconnu_a_deux_listes_et_un_pays(self):
         for m in self.r.medias.values():
             self.assertIn(m.pays, PAYS, m.domaine)
             self.assertRegex(m.domaine, r"^[a-z0-9.-]+\.[a-z0-9-]{2,}$")
             if m.reconnu:
-                self.assertGreaterEqual(len(m.listes), 2, m.domaine)
+                if m.listes != ("relu à la main",):
+                    self.assertGreaterEqual(len(m.listes), 2, m.domaine)
                 self.assertTrue(m.nom, m.domaine)
 
     def test_aucun_media_interdit_sous_un_autre_nom(self):

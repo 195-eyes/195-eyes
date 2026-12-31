@@ -44,6 +44,9 @@ Les codes de langue sont ceux d'ISO 639-1. `"*"` veut dire « toutes les langues
 - `jamais` : ce mot ne désigne pas ce pays dans cette langue. `mot@XX` ne vise que le pays `XX` ; `"*"`, toutes les langues.
 - `fragiles` : il peut le désigner, mais pas à lui seul. Le second juge doit être plus certain.
 - `avaleurs` : des mots plus longs qui contiennent un nom de pays sans en parler. « 发展中国家 » (pays en développement) contient « 中国 » (Chine).
+- `communs` : des mots courants qui prennent une majuscule en tête de titre. « Газа хватит » veut dire « il y aura assez de gaz », pas « Gaza ». Au milieu d'une phrase, la majuscule prouve le nom propre.
+- `abreges` : des pays réduits à un signe (« 中方 », « 米紙 »). Ils ne comptent que s'ils sont seuls : après une ponctuation, un petit mot ou un nom de pays. `abreges_souples` : ceux qui ne se confondent qu'avec un nom de personne ou de lieu.
+- `paires` : un mot pour deux pays (« 中美 », « 한미 »). Les deux comptent.
 - `formes_sures` : des formes déclinées justes, que la mesure n'a pas su confirmer.
 - `vagues` : des mots trop courants pour écarter ou garder un pays quand ils figurent dans un dossier de pièges.
 - `institutions_d_un_mot` : les seules institutions d'un seul mot, ou sans le nom de leur pays, que le tri accepte (« Bundestag »). « Bundesversammlung » n'y est pas : la Suisse et l'Allemagne ont la leur.
@@ -67,5 +70,7 @@ Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la mai
 - `medias.json` : les médias **reconnus**. Chacun figure dans au moins deux listes indépendantes, a une rédaction identifiée, et n'est sur aucune liste d'exclusion. `pourquoi` dit comment nous le savons. `etat` dit si un État le contrôle, selon State Media Monitor. Ce sont les seuls dont le site montre les titres.
 - `inscrits.json` : les autres médias dont nous connaissons le pays. Leurs articles sont comptés, jamais montrés.
 - `exclus.json` : les sites qu'on ne lit ni ne compte. Médias interdits de diffusion par l'Union européenne, avec leurs miroirs, et réseaux de faux sites décrits par des rapports officiels. Chaque ligne porte sa source.
+
+`medias-ajoutes.json` est écrit à la main : quelques médias de pays que les listes ne connaissent presque pas (Burundi, Fidji, Sierra Leone, Timor oriental). Chacun a deux sources indépendantes et un siège prouvé. Un site exclu n'y entre pas. `medias-pays.json` porte les pays tranchés à la main.
 
 Un journal qui ne veut pas figurer sur le site l'écrit dans son `robots.txt` : voir <https://195-eyes.com/robot>.

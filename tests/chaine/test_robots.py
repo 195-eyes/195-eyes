@@ -140,5 +140,29 @@ class Reserve(unittest.TestCase):
                 self.assertEqual(robots.reserve_du_site("exemple.test", "/rss"), reserve)
 
 
+class Fautes(unittest.TestCase):
+    """Un refus mal écrit reste un refus ; une permission mal écrite n'en est pas une."""
+
+    def test_refus_mal_ecrits(self):
+        for agent in ("User-agent: Mozilla/5.0 (compatible; 195EyesBot/1.0)", 'User-agent: "*"', "User-agent:: *", "User-agents: *", "User-agent: *;", "User_agent = *"):
+            with self.subTest(agent):
+                self.assertFalse(robots.comprendre(f"{agent}\nDisallow: /").permet("/rss"))
+        for refus in ("Disallow = /", "Disallow:: /", "Disallow; /", "Disalllow: /", "Disallowed: /", 'Disallow: "/"', "Disallow: https://site.test/", "Disallow: /a, /rss", "Disallow: /a /rss", "Disallow: rss"):
+            with self.subTest(refus):
+                self.assertFalse(robots.comprendre(f"User-agent: *\n{refus}").permet("/rss"))
+        self.assertFalse(robots.comprendre("User-agent: *\nAllow: /*\n\nUser-agent: *\nDisallow: /").permet("/rss"))
+
+    def test_permissions_mal_ecrites(self):
+        self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /\nAllows: /rss").permet("/rss"))
+        self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /\nAllow: rss").permet("/rss"))
+
+    def test_un_autre_mot_ne_ferme_rien(self):
+        self.assertTrue(robots.comprendre("Discover: /\nUser-agent: *\nCrawl-delay: 5\nDisallow:").permet("/rss"))
+
+    def test_signal_du_nouveau_mot(self):
+        self.assertFalse(robots.comprendre("User-agent: *\nContent-Usage: search=n").usage)
+        self.assertTrue(robots.comprendre("User-agent: *\nContent-Usage: train-ai=n, search=y").usage)
+
+
 if __name__ == "__main__":
     unittest.main()

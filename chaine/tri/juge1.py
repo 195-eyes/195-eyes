@@ -52,7 +52,7 @@ FINALES = {
     "turque": "ə də də dən tə tən yə nı ni ga ge ka ke ning dagi dağı те та де да тен тан ден дан нын нин нун нүн дын дин дун дүн тын тин тун түн ны ни ну нү ды ди ду дү ты ти ту тү га ге го ка ке ко дагы деги тагы теги дағы тағы дык дик ı i u ü a e da de ta te dan den tan ten ın in un ün nın nin nun nün ya ye yı yi yu yü lı li lu lü daki deki taki teki la le yla yle dır dir".split(),
     "coreenne": "은 는 이 가 을 를 의 에 에서 와 과 로 으로 도 만 부터 까지 측 산 인 군 계 발 행 서 간 과의 와의 에도 에게 정부 당국 대통령 총리 법원 국회".split(), "germanique": "s es n en er e isk iska iskt ske".split(), "islandaise": "s es i u a ar um inu inum isk iska iskt".split(), "grecque": "ς ν σ υ α ας ου ο η ης".split(),
     "albanaise": "ë e ës en ve a i ja në s së t të n ën in is it".split(), "roumaine": "l lui ul ului ei i a e le lor".split(),
-    "bengale": "র ের এর কে তে ে য় য়ের দের ও ই ৰ ত লৈ ক ৰে".split(),
+    "bengale": "র ের এর কে তে ে য় য়ে য়ের দের ও ই ৰ ত লৈ ক ৰে".split(),
     "tamoule": "யில் வில் இல் ில் யின் வின் ின் க்கு வுக்கு யுக்கு ுக்கு யை வை ை ால் ுடன் வுடன் யுடன் ிலிருந்து விலிருந்து யிலிருந்து ும் வும் யும் ிலும் ிடம் விடம் து ு".split(),
     "telougou": "లో కు కి తో ను పై ని లోని నుంచి నుండి లోనూ పైన లు ే".split(),
     "malayalam": "ലെ യിൽ ിൽ യുടെ ന്റെ യെ ക്ക് ിലെ ിന് ിന്റെ ിനെ ും യും യിലെ യ്ക്ക് വിൽ വിന്റെ വിനെ വിലെ ിലും ിലേക്ക് യിലേക്ക് ുമായി യുമായി െ".split(),
@@ -74,9 +74,9 @@ VOYELLES = ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ь", "ия", "
 VOYELLES_DE = {**dict.fromkeys(("ru", "uk", "bg"), ("й",)), "lt": ("as", "is", "ys", "us"), "lv": ("s", "is", "as"), "el": ("ος", "ας", "ης")}
 # Petits mots collés devant le nom.
 DEVANT = {"ar": ("وبال", "ولل", "وال", "بال", "كال", "فال", "لل", "ال", "و", "ب", "ل", "ك", "ف"), "he": ("וה", "וב", "ול", "ומ", "שב", "שה", "ה", "ו", "ב", "ל", "מ", "ש", "כ"),
-          "fa": (), "ur": ()}
+          "am": ("ስለ", "እንደ", "ወደ", "በ", "የ", "ለ", "ከ"), "fa": (), "ur": ()}
 # Langues où un nom propre prend toujours une majuscule : « mali » en minuscules n'y est pas le Mali.
-MAJUSCULES = set("en es pt de it fr tr nl vi sq da ro pl et id hr bg sv fi cs hu sk sl lt lv no el ru uk sr be mk bs ca gl eu cy ga mt is lb sw ha yo ig so af ms tl az uz hy eo fo kl sm to fj mi qu gn".split())
+MAJUSCULES = set("en es pt de it fr tr nl vi sq da ro pl et id hr bg sv fi cs hu sk sl lt lv no el ru uk sr be mk bs ca gl eu cy ga mt is lb sw ha yo ig so af ms tl az uz hy eo fo kl sm to fj mi qu gn kk ky tt tg mn ba cv".split())
 
 
 LETTRES = str.maketrans({"ٱ": "ا", "ى": "ي", "ة": "ه", "ی": "ي", "ک": "ك", "ൻ": "ന", "ർ": "ര", "ൽ": "ല", "ൾ": "ള", "ൺ": "ണ"})
@@ -84,6 +84,15 @@ HANGUL = re.compile("[\uac00-\ud7a3]")
 IDEOGRAMMES = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
 KATAKANA = re.compile("[\u30a1-\u30fa\u30fc]+")
 JOUR = re.compile("[0-9〇一二三四五六七八九十今昨本明毎每近連连終终同翌当當即节節生平假休旧舊]")
+# « 中方 », « 米軍 » : un nom de pays réduit à un signe. Il ne compte que s'il est seul : au début, après une ponctuation, un nom de pays
+# ou un petit mot. Sinon « 高中美术 » (dessin au lycée) donne la Chine, et « 前日比 » (par rapport à la veille) les Philippines.
+AVANT_UN_SIGLE = {"zh": set("与與跟称稱指吁籲批斥及将將据據被由让讓但若因并並向致令促胁脅响響随隨望求"), "ja": set()}
+# « 美军 », « 俄乌 », « 米軍 » se confondent moins : seulement avec un prénom (« 王美军 ») ou un nom de lieu (« 久米 »).
+NOMS_DEVANT = {"zh": set("王李张張刘劉陈陳杨楊赵趙黄黃周吴吳徐孙孫胡朱高林何郭马馬罗羅梁宋郑鄭谢謝唐冯馮于董程曹袁邓鄧许許傅沈曾彭吕呂苏蘇卢盧蒋蔣蔡贾賈丁魏薛叶葉余潘杜戴夏钟鍾汪田任姜范石姚谭譚廖邹鄒熊金陆陸郝孔崔康毛邱秦江史顾顧侯邵孟龙龍万萬段雷钱錢汤湯尹易常武乔喬贺賀赖賴龚龔文建"),
+               "ja": set("久粂新玄白精古単独")}
+# « Usa l'auto aziendale » : il se sert de la voiture de l'entreprise. « Usa, il presidente » : les États-Unis.
+VERBES = {"it": re.compile(r"\W*Usa (?:l['’]|(?:il|la|lo|i|gli|le|un|una|uno|questo|questa|questi|queste|anche|sempre|troppo|troppa|solo)\b)")}
+DATE = re.compile("[0-9〇一二三四五六七八九十][日月年時]$")
 INDE = {"bn", "as", "ta", "te", "ml", "kn", "gu", "mr", "ne", "si"}
 # Sans espace ni majuscule, un nom court se trouve aussi au milieu d'un autre mot : il ne suffit jamais à être sûr.
 SANS_MOTS = {"th", "lo", "km", "my"}
@@ -107,6 +116,10 @@ def formule(t: str) -> str:
     return p.replace(" ", "") if COLLEES.search(p) else " ".join(MOT.findall(p))
 
 
+def _accents(t: str) -> str:
+    return " ".join(MOT.findall(unicodedata.normalize("NFC", t).casefold()))
+
+
 def plier(t: str) -> str:
     """Minuscules, sans accent latin ou grec, apostrophes, lettres arabes et finales malayalam ramenées à une seule forme."""
     t = t.replace("’", "'").replace("ʼ", "'").replace("ı", "i").replace("İ", "i")
@@ -124,9 +137,9 @@ FINALES_PAR_LANGUE = {l: tuple(sorted({plier(x) for x in FINALES[f]}, key=len)) 
 ACCORDS = {
     "slave": ("ь ый ий ой ая яя ое ее ые ие ы и і я ыя ія ý í á é ie",
               "ый ий ой ей ая яя ое ее ые ие ого его ому ему ым им ую юю ых их ыми ими и і ї ої ій ій ої єю ої ов ев ів їв ам ям ах ях ями ай аў ога ог ью то та те ят ът ој "
-              "ej ego emu ych ich ymi imi ih ima oj og oga omu ům em ov iju ijo iji ije ju jo ji je im och ah jem ze"),
+              "ej ego emu iho imu eho ych ich ymi imi ih ima oj og oga omu ům em ov iju ijo iji ije ju jo ji je im och ah jem ze"),
     "balte": ("a os ės is ys oji asis ā as ās e ie ai", "uose ajos ų ių ose oje oms ėse ėms omis iomis osios ojoje ąją ajai ojo ajame ajā ajai ajam ajās ajos ajiem o u īm īs iem u am"),
-    "finnoise": ("i a", "assa asta alla is ist il ilt iga sse isse issa issä ista istä iin ille illä illa ilta iksi in ia iden ien issä ides id"),
+    "finnoise": ("i a et", "assa asta alla is ist il ilt iga sse isse issa issä ista istä iin ille illä illa ilta iksi in ia iden ien issä ides id"),
     "germanique": ("e a", "s se i ar a u um"),
     "islandaise": ("e a", "s se i ar a u um"),
     "grecque": ("ες οι ος ο η α", "ων ες ους ου ο οι"),
@@ -194,18 +207,45 @@ class Avis:
 
 
 class Texte:
-    """Un titre et son résumé, prêts pour y chercher des mots entiers."""
+    """Un titre et son résumé, prêts pour y chercher des mots entiers, déclinés ou non."""
 
-    def __init__(self, titre: str, resume: str):
+    def __init__(self, titre: str, resume: str, langue: str = ""):
+        self.langue = langue
         self.titre, self.brut_titre = f" {' '.join(MOT.findall(plier(titre)))} ", plier(titre).replace(" ", "")
         self.tout = self.titre + f"| {' '.join(MOT.findall(plier(resume)))} "
         self.brut = self.brut_titre + "|" + plier(resume).replace(" ", "")
 
     def titre_contient(self, mot: str) -> bool:
-        return mot in self.brut_titre if COLLEES.search(mot) else f" {mot} " in self.titre
+        return self._contient(mot, self.titre, self.brut_titre)
 
     def contient(self, mot: str) -> bool:
+        return self._contient(mot, self.tout, self.brut)
+
+    def ecrit(self, mot: str) -> bool:
+        """Le mot tel quel, sans chercher ses formes déclinées."""
         return mot in self.brut if COLLEES.search(mot) else f" {mot} " in self.tout
+
+    def _contient(self, mot: str, texte: str, brut: str) -> bool:
+        if COLLEES.search(mot):
+            return mot in brut
+        if f" {mot} " in texte:
+            return True
+        # « Türkmenlerinden » est « Türkmen », « والتركمان » est « التركمان » : un piège se décline comme le reste.
+        cherches = mot.split(" ")
+        if len(cherches[0]) < 5 or self.langue not in TERMINAISONS and self.langue not in DEVANT:
+            return False
+        n = len(cherches)
+        jetons = texte.split()
+        return any(j[:2] == cherches[0][:2] or self.langue in DEVANT for j in jetons) and any(
+            all(self.meme(e, c) for e, c in zip(jetons[i:i + n], cherches, strict=True)) for i in range(len(jetons) - n + 1))
+
+    def meme(self, ecrit: str, mot: str) -> bool:
+        if ecrit == mot:
+            return True
+        if self.langue in DEVANT:
+            return len(ecrit) > len(mot) and any(ecrit == d + mot for d in DEVANT[self.langue])
+        # « Pakistan » n'est pas « Pakistani » décliné : une terminaison n'enlève pas une lettre au mot.
+        return self.langue in TERMINAISONS and 5 <= len(mot) <= len(ecrit) and _decline(self.langue, ecrit, mot)
 
 
 def _dans(petit: str, grand: str) -> bool:
@@ -220,6 +260,7 @@ class Juge:
         self.mots: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
         self.colles: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
         self.minuscules: set[tuple[str, str]] = set()
+        self.accents: dict[str, set[str]] = {}  # en vietnamien, « Nhất » (premier) n'est pas « Nhật » (Japon)
         self.sigles: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
         self.pieges: dict[str, list[dict]] = {}
         # « Man » est une ville de Côte d'Ivoire et « South » une région du Cameroun : dans la presse, presque jamais.
@@ -230,6 +271,13 @@ class Juge:
         relus = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
         self.jamais, self.fragiles, self.vagues = ({(l, formule(m) + a + p) for l, ms in relus.get(k, {}).items() for x in ms for m, a, p in [x.partition("@")]} for k in ("jamais", "fragiles", "vagues"))
         self.avaleurs = {l: {formule(m) for m in ms} for l, ms in relus.get("avaleurs", {}).items()}
+        self.abreges = {l: {formule(m) for m in ms} for l, ms in relus.get("abreges", {}).items()}
+        self.souples = {l: {formule(m) for m in ms} for l, ms in relus.get("abreges_souples", {}).items()}
+        self.sigles_colles = {l: self.abreges.get(l, set()) | self.souples.get(l, set()) for l in {*self.abreges, *self.souples}}
+        # « 中美 », « 한미 » : un mot, deux pays, et les deux comptent.
+        self.paires = {(l, formule(m)): tuple(p.split()) for l, ms in relus.get("paires", {}).items() for m, p in ms.items()}
+        # Au début d'un titre, la majuscule ne dit rien : « Газа хватит » (il y aura assez de gaz).
+        self.communs = {(l, formule(m)) for l, ms in relus.get("communs", {}).items() for m in ms}
         # Les formes déclinées déjà vues, dans la presse, à côté d'un autre indice du même pays (voir coherence.py).
         f = racine / "formes-vues.json"
         self.vues = {(l, m) for l, ms in json.loads(f.read_text(encoding="utf-8")).items() for m in ms.split("|")} if f.exists() else None
@@ -269,6 +317,8 @@ class Juge:
             for l, formes in SIGLES.get(c, {}).items():
                 for f in formes.split():
                     self.sigles[l][" ".join(MOT.findall(f))].add((c, "nom"))
+        for (l, m), ensemble in self.paires.items():
+            (self.colles if COLLEES.search(m) else self.mots)[l][m] = {(c, "nom") for c in ensemble}
         # Le statut de Jérusalem est disputé : le mot seul ne désigne ni Israël ni la Palestine.
         jerusalem = {f for formes in noms.get("IL", {}).get("capitale", {}).values() for f in formes}
         isoles = {l: {m for f in t if " " in f for m in f.split(" ")} for l, t in self.mots.items()}
@@ -283,13 +333,16 @@ class Juge:
             for f, qui in table.items():
                 mieux = min(RANG[s] for _, s in qui)
                 table[f] = {(p, s) for p, s in qui if RANG[s] == mieux or any(q == p and RANG[t] == mieux for q, t in qui)}
+        for l, ms in self.avaleurs.items():
+            for m in ms:
+                (self.colles if COLLEES.search(m) else self.mots)[l].setdefault(m, set())
         # Pour aller vite : les radicaux sans leur voyelle finale, et le début des noms de plusieurs mots.
         # Un adjectif ou un habitant n'en a pas : ses formes sont déjà toutes dans la liste.
         self.radicaux: dict[str, dict[str, str]] = {}
         for l in FINALES_PAR_LANGUE:
             t: dict[str, tuple[int, str]] = {}
             for f, qui in self.mots.get(l, {}).items():
-                if all(s in ("habitant", "adjectif") for _, s in qui):
+                if qui and all(s in ("habitant", "adjectif") for _, s in qui):
                     continue
                 for n, v in enumerate((*VOYELLES, *(plier(x) for x in VOYELLES_DE.get(l, ())))):
                     if f.endswith(v) and len(f) > len(v):
@@ -299,12 +352,9 @@ class Juge:
                         for a, b in MUTATIONS.get(FAMILLE[l], {}).items() if v and " " not in f else ():
                             if k.endswith(a) and len(k) >= 4:
                                 k2 = k[: len(k) - len(a)] + b
-                                for k3 in (k2, k2 + v):  # « Islanti » : « Islannin », « Islannissa »
+                                for k3 in (k2 + v,) if FAMILLE[l] == "finnoise" else (k2, k2 + v):  # « Islanti » : « Islannin », « Islannissa »
                                     t[k3] = min(t.get(k3, (99, "")), (n + 50, f))
             self.radicaux[l] = {k: f for k, (_, f) in t.items()}
-        for l, ms in self.avaleurs.items():
-            for m in ms:
-                (self.colles if COLLEES.search(m) else self.mots)[l].setdefault(m, set())
         self.composes = {l: self._composes(l) for f in DECLINES for l in FAMILLES[f].split()}
         self.debuts = {l: {f.split(" ")[0][:3] for f in t if " " in f} for l, t in self.mots.items()}
         self.long_colle = {l: min(60, max(map(len, t), default=2)) for l, t in self.colles.items()}
@@ -338,6 +388,8 @@ class Juge:
             return
         if sorte in ("ville", "region", "variante", "dirigeant", "institution") and (langue, f) in self.ordinaires:
             return
+        if langue == "vi":
+            self.accents.setdefault(f, set()).add(_accents(forme))
         self.mots[langue][f].add((pays, sorte))
         if forme[:1].islower() or (sorte in ("habitant", "adjectif") and langue not in ("en", "nl")):
             self.minuscules.add((langue, f))
@@ -410,6 +462,8 @@ class Juge:
                     # Pas plus que « 米ロ » (États-Unis et Russie) n'est dans « 米ロサンゼルス ».
                     if pays and ((i and KATAKANA.match(bout) and KATAKANA.match(plie, i - 1)) or (KATAKANA.match(bout[-1]) and KATAKANA.match(plie, i + n))):
                         continue
+                    if n == 2 and pays and bout in self.sigles_colles.get(langue, ()) and not self._sigle_seul(plie, i, langue, r):
+                        continue
                     # « 25日米国 » : le 25, puis les États-Unis. « 今日中 » : aujourd'hui.
                     if pays and bout[0] == "日" and i and JOUR.match(plie, i - 1):
                         continue
@@ -441,7 +495,12 @@ class Juge:
                 # « Rząd Irlandii Północnej » : « gouvernement d'Irlande » s'arrête au milieu d'un nom plus long.
                 if n > 1 and any(self._compose(langue, plies[i + n - 1:i + n - 1 + k]) for k in range(2, self.long_max + 1)):
                     continue
+                # « the U.S. Virgin Islands » : « the U.S. » s'arrête lui aussi au milieu d'un nom plus long.
+                if n > 1 and any(" ".join(plies[i + d:i + d + k]) in self.mots[langue] for d in range(1, n) for k in range(n - d + 1, self.long_max + 1) if i + d + k <= len(plies)):
+                    continue
                 forme, pays = trouve
+                if langue == "vi" and forme in self.accents and not (brut := _accents(" ".join(j[0] for j in jetons[i:i + n]))).isascii() and brut not in self.accents[forme]:
+                    continue
                 if langue in MAJUSCULES and not crier and jetons[i][0][:1].islower() and (langue, forme) not in self.minuscules:
                     continue
                 ecrit = " ".join(plies[i:i + n])
@@ -450,6 +509,17 @@ class Juge:
                 break
             i += pas
         return r
+
+    def _sigle_seul(self, plie: str, i: int, langue: str, vus: list[Indice]) -> bool:
+        """« 中印尼 » : la Chine et l'Indonésie, pas « 中印 » et un reste. « 其中美国 » : « dont » et les États-Unis."""
+        for n in range(2, 9):
+            suite = plie[i + 1:i + 1 + n]
+            if len(suite) == n and suite not in self.sigles_colles.get(langue, ()) and (self.colles.get(langue, {}).get(suite) or self.colles.get("*", {}).get(suite)):
+                return False
+        avant = plie[i - 1] if i else ""
+        if plie[i:i + 2] in self.souples.get(langue, ()):
+            return avant not in NOMS_DEVANT.get(langue, ()) or any(x.fin == i for x in vus)
+        return not IDEOGRAMMES.match(avant) or avant in AVANT_UN_SIGLE.get(langue, ()) or any(x.fin == i for x in vus) or bool(DATE.search(plie[:i]))
 
     def _compose(self, langue: str, plies: list[str]) -> tuple[str, set] | None:
         """Un nom de plusieurs mots, chacun avec sa terminaison à lui."""
@@ -463,7 +533,7 @@ class Juge:
         ind = self.indices(titre, langue) + self.indices(resume, langue, True)
         if not ind:
             return []
-        texte = Texte(titre, resume)
+        texte = Texte(titre, resume, langue)
         # Un même mot donné à plusieurs pays (« Congo ») ne désigne personne tout seul.
         partage = collections.defaultdict(set)
         for x in ind:
@@ -478,8 +548,10 @@ class Juge:
             for x in xs:
                 if x.forme in ecartes:
                     continue
-                seul = len(partage[(x.resume, x.debut, x.fin)]) == 1
+                seul = len(partage[(x.resume, x.debut, x.fin)]) == 1 or (langue, x.forme) in self.paires
                 p = POIDS[x.sorte] * (DANS_LE_RESUME if x.resume else 1.0) * (1.0 if seul else 0.35)
+                if self._majuscule_forcee(x, langue, titre):
+                    p *= 0.5
                 if len(x.forme) == 2 and x.sorte in FRAGILES and IDEOGRAMMES.fullmatch(x.forme):
                     p *= 0.5  # deux signes : « 中央 » est une région d'Uruguay, et surtout le mot « central »
                 formes[x.forme] = max(formes.get(x.forme, 0.0), p)
@@ -494,6 +566,19 @@ class Juge:
                 fragile = len(formes) < 2 and all(self._fragile(x, langue) for x in xs)
                 avis.append(Avis(pays, round(total, 3), xs, reste, fragile))
         return sorted(avis, key=lambda a: -a.poids)
+
+    def _majuscule_forcee(self, x: Indice, langue: str, titre: str) -> bool:
+        """« Кубы и шары » (cubes), « Činy, ne slova » (des actes) : en tête de titre ou dans un titre crié, un mot courant prend lui aussi
+        une majuscule. Une forme déclinée courte ne suffit alors pas. Au milieu d'une phrase, la majuscule prouve le nom propre."""
+        if langue not in MAJUSCULES or x.resume or " " in x.ecrit:
+            return False
+        if sum(c.isupper() for c in titre[x.debut:x.fin]) > 1 and not titre.isupper():
+            return False  # « USAs president »
+        if x.debut > len(titre) - len(titre.lstrip(" \"'«»„“”‘’([-–—•")) and not titre.isupper():
+            return False
+        if (langue, x.ecrit) in self.communs or (v := VERBES.get(langue)) and v.match(titre):
+            return True
+        return langue in FINALES_PAR_LANGUE and x.ecrit != x.forme and not titre.isupper() and ((len(x.ecrit) <= (6 if x.sorte == "capitale" else 5) and not x.ecrit.startswith(x.forme)) or (x.sorte in FRAGILES and len(x.ecrit) <= 7))
 
     def _fragile(self, x: Indice, langue: str) -> bool:
         # Un nom de plusieurs mots, reconnu mot à mot, ne se confond avec rien ; un mot seul, si.
@@ -511,9 +596,12 @@ class Juge:
         for g in self.pieges.get(pays, ()):
             if "*" not in g["langues"] and langue not in g["langues"]:
                 continue
-            if not texte.contient(g["mot"]):
+            # Un piège écrit pour cette langue se décline ; un piège écrit pour toutes (« Japon ») n'est pas « Japonya » décliné,
+            # et « Ukraine » n'est pas « Ukrain », un médicament.
+            if not (texte.contient(g["mot"]) if langue in g["langues"] else texte.ecrit(g["mot"])):
                 continue
-            touches = {x.forme for x in xs if _dans(x.forme, g["mot"]) or _dans(g["mot"], x.forme)}
+            touches = {x.forme for x in xs if _dans(x.forme, g["mot"]) or _dans(g["mot"], x.forme) or (
+                langue in g["langues"] and not x.forme.startswith(g["mot"]) and (texte.meme(x.forme, g["mot"]) or texte.meme(x.ecrit, g["mot"])))}
             if not touches:
                 continue
             if g["toujours"]:

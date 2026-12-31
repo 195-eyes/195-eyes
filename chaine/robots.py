@@ -3,6 +3,7 @@
 Un « peut-être » vaut « non » : un fichier illisible ou un site muet ferme tout ce que nous voulions y lire.
 """
 import dataclasses
+import difflib
 import json
 import re
 import urllib.parse
@@ -61,7 +62,7 @@ class Regles:
     @property
     def usage(self) -> bool:
         """Faux si le site refuse que ses contenus soient cherchés ou donnés à une machine qui lit et traduit. Seul un « yes » clair permet."""
-        return not any((cle in ("search", "ai-input") or "\ufffd" in cle) and val != "yes" for cle, val in self.signaux)
+        return not any((cle in ("search", "ai-input") or "\ufffd" in cle) and val not in ("yes", "y") for cle, val in self.signaux)
 
     @property
     def nous_refuse(self) -> bool:
@@ -70,24 +71,53 @@ class Regles:
 
 
 def _est_nous(agent: str) -> bool:
-    """« 195EyesBot/1.0 », « 195 Eyes » ou « 195-eyes.com » : on ne chipote pas sur l'orthographe d'un refus."""
-    return re.sub(r"[^a-z0-9]", "", agent.lower()).startswith("195eyes")
+    """« 195EyesBot/1.0 », « 195 Eyes » ou « Mozilla/5.0 (compatible; 195EyesBot) » : on ne chipote pas sur l'orthographe d'un refus."""
+    return "195eyes" in re.sub(r"[^a-z0-9]", "", agent.lower())
 
 
 NOUS = "\n"  # aucun site ne peut écrire ce nom-là
-_CLES = {"user-agent": "agent", "useragent": "agent", "user agent": "agent", "agent": "agent", "allow": "allow", "disallow": "disallow", "dissallow": "disallow", "disalow": "disallow", "dissalow": "disallow", "disllow": "disallow", "disallaw": "disallow", "dissallaw": "disallow",
-         "content-signal": "signal"}
+_LIGNE = re.compile(r"\s*([A-Za-z][A-Za-z _-]*?)\s*(?:[:=;]+\s*|\s+(?=[/*]))(.*)")
+
+
+def _cle(mot: str) -> str:
+    """« Dissallow », « Disalllow », « Disallowed », « User-agents » : une faute dans un refus reste un refus. Une faute dans une permission n'en est pas une."""
+    m = re.sub(r"[^a-z]", "", mot.lower())
+    if m == "allow":
+        return "allow"
+    if "agent" in m:
+        return "agent"
+    if m in ("contentsignal", "contentsignals", "contentusage"):
+        return "signal"
+    return "disallow" if m[:3] in ("dis", "dia") and difflib.SequenceMatcher(None, m, "disallow").ratio() >= 0.7 else ""
 
 
 def _ligne(ligne: str) -> tuple[str, str]:
-    """Le mot et sa valeur. Les fautes courantes (« Disallow / », « Useragent: * ») se lisent : ce sont des refus, eux aussi."""
-    ligne = ligne.lstrip("\ufeff").split("#", 1)[0]
-    cle, deux_points, val = ligne.partition(":")
-    if not deux_points:
-        cle, val = [*ligne.split(None, 1), "", ""][:2]
-        if cle.lower() == "user" and val.lower().startswith("agent"):
-            cle, val = "agent", val[5:]
-    return _CLES.get(" ".join(cle.lower().replace("_", "-").split()), ""), val.strip()
+    """Le mot et sa valeur. Les fautes courantes (« Disallow / », « Disallow = / », « Useragent: * ») se lisent : ce sont des refus, eux aussi."""
+    m = _LIGNE.fullmatch(ligne.lstrip("\ufeff").split("#", 1)[0].strip())
+    return (cle, m[2].strip(" \t;,\"'“”«»")) if m and (cle := _cle(m[1])) else ("", "")
+
+
+def _chemins(cle: str, val: str) -> list[str]:
+    """Les adresses d'une ligne. « https://site/a » vaut « /a » ; « /a, /b » en refuse deux."""
+    if not val:
+        return []
+    tous = [val]
+    if cle == "disallow":
+        tous += re.split(r"\s*[,;]\s*(?=[/*])|\s+(?=[/*]|https?:)", val)
+    r = []
+    for v in tous:
+        if u := re.match(r"https?://[^/]*(.*)", v, re.I):
+            v = u[1] or "/"
+        if v[:1] not in ("/", "*"):
+            if cle == "allow":
+                continue
+            v = "/" + v
+        if cle == "allow":
+            v = v.rstrip("*") or "/"
+        elif not v.strip("*"):
+            v = "/*"  # plus long que « Allow: / » : le refus l'emporte
+        r.append(v)
+    return list(dict.fromkeys(r))
 
 
 def comprendre(texte: str) -> Regles:
@@ -110,12 +140,10 @@ def comprendre(texte: str) -> Regles:
             # « /café » écrit dans un autre alphabet : on lit jusqu'au premier signe illisible, et la permission, elle, tombe.
             if "\ufffd" in val and cle != "signal":
                 cle, val = ("", "") if cle == "allow" else (cle, val.split("\ufffd")[0] or "/")
-            if cle == "disallow" and val == "*":
-                val = "/*"  # plus long que « Allow: / » : le refus l'emporte
             en_tete = en_tete and cle == "signal"
             for g in ouverts.values():
                 if cle:
-                    g.append((cle, val))
+                    g.extend((cle, v) for v in ([val] if cle == "signal" else _chemins(cle, val)))
     notres = groupes[NOUS] or groupes["*"]
     # Certains hébergeurs collent « Allow: / » devant le fichier du site. Si le site, lui, ferme tout, c'est lui qu'on écoute.
     ferme = any((("disallow", "/") in g or ("disallow", "/*") in g) and ("allow", "/") not in g for g in notres)
@@ -123,7 +151,7 @@ def comprendre(texte: str) -> Regles:
     return Regles(
         tuple(dict.fromkeys((cle == "allow", _forme(val)) for cle, val in lignes if val and cle != "signal")),
         bool(groupes[NOUS]),
-        tuple((c.strip().lower(), v.strip().lower()) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in val.split(","))),
+        tuple((c.strip().lower().split(" ")[-1], v.strip().lower()) for cle, val in lignes if cle == "signal" for c, _, v in (x.partition("=") for x in val.split(","))),
     )
 
 

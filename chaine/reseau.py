@@ -11,6 +11,7 @@ import socket
 import threading
 import time
 import urllib.parse
+from collections.abc import Callable
 
 AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
 MAXIMUM = 60 * 1024 * 1024
@@ -145,8 +146,12 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float, d
         c.close()
 
 
-def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None, donnees: bytes | None = None) -> tuple[bytes, dict]:
-    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer."""
+def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None, donnees: bytes | None = None,
+         refuse: Callable[[str], str] | None = None) -> tuple[bytes, dict]:
+    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer.
+
+    « refuse » reçoit chaque adresse où le site nous renvoie, avant toute demande, et dit pourquoi nous n'irons pas (rien : on y va).
+    Une adresse permise peut renvoyer vers une adresse interdite."""
     raison, code = "", 0
     for essai in range(1, essais + 1):
         suite, fin = url, time.monotonic() + delai * 3  # tout compris : connexion, renvois, attente, lecture
@@ -164,6 +169,8 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
                     suite = urllib.parse.urldefrag(urllib.parse.urljoin(suite, ou))[0]
                     if suite.startswith("http://"):
                         suite = "https" + suite[4:]  # jamais en clair : on essaie la même adresse, chiffrée
+                    if refuse and (motif := refuse(suite)):
+                        raise Refus(f"renvoi fermé : {motif}")
                     continue
                 break
             else:

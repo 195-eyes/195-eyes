@@ -131,6 +131,14 @@ class Lire(unittest.TestCase):
                 s, _ = self.refuse(reponse(etat="302 Found", Location=lieu), reponse(b"secret"))
                 self.assertEqual(len(s.demandes), 1)
 
+    def test_un_renvoi_ferme_n_est_jamais_demande(self):
+        """« /rss » est permis, mais le site renvoie vers « /feed/ », qui ne l'est pas."""
+        with Serveur(reponse(etat="301 Moved", Location="/feed/"), reponse(b"ici")) as s, self.assertRaises(reseau.Refus) as e:
+            reseau.lire("https://exemple.test/rss", essais=2, refuse=lambda u: "robots.txt" if "/feed" in u else "")
+        self.assertEqual((len(s.demandes), str(e.exception)), (1, "renvoi fermé : robots.txt"))
+        with Serveur(reponse(etat="301 Moved", Location="/b"), reponse(b"ici")):
+            self.assertEqual(reseau.lire("https://exemple.test/rss", essais=1, refuse=lambda u: "")[0], b"ici")
+
     def test_renvoi_en_clair_relu_en_chiffre(self):
         with Serveur(reponse(etat="302 Found", Location="http://autre.test/b"), reponse(b"ici")), mock.patch("reseau.verifier", side_effect=reseau.verifier) as v:
             self.assertEqual(reseau.lire("https://exemple.test/a", essais=1)[0], b"ici")

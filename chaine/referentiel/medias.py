@@ -782,6 +782,17 @@ def relu_a_la_main(d: str) -> tuple[str, str] | None:
     return PAYS_TRANCHES.get(d) or next((tuple(RELUS[p]) for p in parents(d) if RELUS.get(p, (None,))[0]), None)
 
 
+def ajoutes(interdits: dict) -> dict[str, dict]:
+    """Les médias de medias-ajoutes.json. Un site interdit ou refusé n'y entre pas, même écrit à la main."""
+    bannis, r = {x["domaine"] for x in interdits["sites"]}, {}
+    for d, x in json.loads((RACINE / "referentiel/medias-ajoutes.json").read_text(encoding="utf-8")).items():
+        if any(p in bannis or p in REFUS for p in parents(d)) or len({urllib.parse.urlsplit(u).hostname for u in x["sources"]}) < 2 or not x["etabli"]:
+            continue
+        r[d] = {"domaine": d, "nom": x["nom"], "pays": x["pays"], "langues": x["langues"], "type": x["type"], "groupe": x["groupe"], "adresse": f"https://{d}/", "flux": None, "reconnu": True,
+                "listes": ["relu à la main"], "pourquoi": f"cherché à la main, deux sources indépendantes : {', '.join(x['sources'])} ; pays : siège relu à la main ; {x['etabli']}", "etat": None, "conditions_lues_le": None}
+    return r
+
+
 def langues_des_pays() -> dict[str, set]:
     r = collections.defaultdict(set)
     for iso, l in sparql("langues-pays", "SELECT DISTINCT ?iso ?l WHERE { ?p wdt:P297 ?iso . ?p wdt:P37/wdt:P218 ?l }"):
@@ -1128,6 +1139,9 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
     inutiles = {i for i in attente if par_pays[sortie[i]["pays"]] >= 10}
     journal["ni reconnus ni lus"] = [sortie[i]["domaine"] for i in sorted(inutiles)]
     sortie = [m for i, m in enumerate(sortie) if i not in inutiles]
+    # Des pays où les listes ne connaissent presque rien : quelques médias cherchés à la main, avec deux sources indépendantes chacun.
+    deja, neufs = {m["domaine"] for m in sortie if m["reconnu"]}, ajoutes(interdits)
+    sortie = sorted([m for m in sortie if m["domaine"] in deja or m["domaine"] not in neufs] + [m for d, m in neufs.items() if d not in deja], key=lambda m: m["domaine"])
     # Une édition ou une rubrique appartient au même groupe que le site qui la porte.
     table = {m["domaine"]: m for m in sortie}
     for m in sortie:

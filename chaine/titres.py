@@ -82,19 +82,17 @@ def _cle(t: str) -> str:
 
 # Une rubrique au bout d'un titre (« … | International », « … - Altre news ») ne dit rien de l'article. La liste est fermée : « - CNN » ou
 # « - СМИ » disent qui parle, et les couper ferait d'une affirmation un fait. « Opinion » et « Analyse » restent aussi,
-# comme les continents (« Sommet Chine - Afrique »).
+# comme les continents (« Sommet Chine - Afrique »), et tout mot qui est aussi le nom d'un journal, d'un club ou d'une émission :
+# « Welt », « Vesti », « Politika », « Nacional », « Al-Akhbar », « The Nation ».
 RUBRIQUES = frozenset(_cle(x) for x in """
-News, World, World News, International, International News, National, National News, Nation, Politics, Business, Business News, Company Business News, Economy,
-Latest News, Latest News Headlines, Latest News & Updates, Breaking News, Breaking News & Top Stories, Live Feed & Top Stories, Top Stories, Today News, News 24/7,
-Search Results, Topic, Latest news videos and opinion, Monde, Actualités, Politique, Économie, Société, Mundo, Noticias, Internacional, Nacional, Política, Economía, Actualidad,
-Otras noticias, Últimas noticias, Notícias, Economia, Mundo e Ciência, Últimas Notícias, Nachrichten, Nachrichten aus aller Welt, Politik, Wirtschaft, Wirtschaft Regional, Ausland, Inland, Welt, Panorama,
-Notizie, Altre news, Ultima ora, Mondo, Politica, Esteri, Cronaca, Nieuws, Buitenland, Binnenland, Nyheder, Udland, Verden, Nyheter, Utrikes, Världen, Utenriks, Uutiset, Ulkomaat, Maailma,
-Wiadomości, Świat, Polityka, Gospodarka, Zprávy, Svět, Zahraničí, Domácí, Správy, Zahraničie, Svet, Hírek, Külföld, Belföld, Világ, Știri, Externe, Lume, Internațional,
-Svijet, Vijesti, Vesti, Novice, Politika, Свет, Вести, Политика, Свят, Новини, Политика, Икономика, Світ, Політика, Економіка, В мире, Новости, Экономика, Общество, Бизнес,
-Κόσμος, Ειδήσεις, Πολιτική, Οικονομία, Διεθνή, Dünya, Dış Haberler, Gündem, Haberler, Haber, Siyaset, Ekonomi, Dunia, Berita, Internasional, Nasional, Thế giới, Thời sự, Quốc tế,
-العالم, أخبار, الأخبار, آخر الأخبار, سياسة, اقتصاد, دولي, الدولي, الوطني, عربي ودولي, عرب وعالم, اخبار, جهان, بین الملل, בעולם, חדשות, देश, विदेश, दुनिया, বিশ্ব, আন্তর্জাতিক,
-国际, 國際, 国内, 國內, 政治, 财经, 財經, 产经, 產經, 经济, 經濟, 社会, 社會, 两岸, 兩岸, 全球, 世界, 新闻, 新聞, 要闻, 要聞, 即時, 地方, 生活, 国際, 経済, 海外, ニュース, 全国のニュース, 全国・海外のニュース,
-국제, 정치, 경제, 사회, 세계, 뉴스
+World News, International, International News, National News, Business News, Company Business News, Latest News, Latest News Headlines,
+Latest News & Updates, Breaking News, Breaking News & Top Stories, Live Feed & Top Stories, Top Stories, Today News, News 24/7, Search Results,
+Latest news videos and opinion, Actualités, Économie, Economía, Otras noticias, Últimas noticias, Mundo e Ciência, Últimas Notícias,
+Nachrichten aus aller Welt, Wirtschaft, Wirtschaft Regional, Ausland, Inland, Altre news, Ultima ora, Esteri, Cronaca, Buitenland, Binnenland, Nyheder,
+Udland, Nyheter, Utrikes, Världen, Utenriks, Uutiset, Ulkomaat, Maailma, Wiadomości, Polityka, Gospodarka, Zahraničí, Domácí, Zahraničie, Külföld,
+Belföld, Știri, Externe, Internațional, Svijet, Икономика, Економіка, В мире, Экономика, Бизнес, Ειδήσεις, Πολιτική, Οικονομία, Διεθνή, Dış Haberler,
+Siyaset, Internasional, Nasional, Thời sự, Quốc tế, آخر الأخبار, سياسة, اقتصاد, دولي, عربي ودولي, عرب وعالم, بین الملل, בעולם, विदेश, আন্তর্জাতিক, 国际,
+國際, 国内, 國內, 政治, 财经, 財經, 产经, 產經, 经济, 經濟, 社会, 社會, 两岸, 兩岸, 全球, 要闻, 要聞, 即時, 地方, 生活, 国際, 経済, 海外, 全国のニュース, 全国・海外のニュース, 국제, 정치, 경제, 사회
 """.split(","))
 
 

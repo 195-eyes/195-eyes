@@ -112,7 +112,8 @@ class Titres(unittest.TestCase):
         for avant, apres in (("Un grand pont ferme à Valmer | International", "Un grand pont ferme à Valmer"), ("Un grande ponte chiude - Altre news - Il Giornale Esempio", "Un grande ponte chiude"),
                              ("瓦尔默关闭一座大桥进行维修 | 國際", "瓦尔默关闭一座大桥进行维修"), ("A big bridge closes in Valmer- Example.test", "A big bridge closes in Valmer")):
             self.assertEqual(titres.sans_enseigne(avant, "Il Giornale Esempio", "example.test", set()), apres)
-        for t in ("Three drones hit the port - CNN", "Порт закрыт после удара - СМИ", "The bridge was a mistake | Opinion", "Sommet sur les ponts Chine - Afrique", "Verkehr: Ein- und Ausfuhr steigen", "International"):
+        for t in ("Three drones hit the port - CNN", "Порт закрыт после удара - СМИ", "The bridge was a mistake | Opinion", "Sommet sur les ponts Chine - Afrique", "Verkehr: Ein- und Ausfuhr steigen", "International", "Boote sollen den Hafen verlassen - Welt", "Мост закрыт на ремонт - Вести",
+                  "إغلاق الجسر الكبير في فالمر - الأخبار", "Sporting de Valmer - Nacional", "International | Un grand pont ferme à Valmer"):
             self.assertEqual(titres.sans_enseigne(t, "Il Giornale Esempio", "example.test", set()), t)
 
     def test_liens(self):
@@ -145,10 +146,11 @@ class Gal(unittest.TestCase):
 
     def test_quels_sites_repondent_en_https(self):
         def lire(url, *_, **__):
-            if (r := {"a.test": None, "b.test": 404, "c.test": 0, "d.test": 503}[url.split("/")[2]]) is not None:
+            if (r := {"b.test": 404, "c.test": 0, "d.test": 503}.get(url.split("/")[2])) is not None:
                 raise https.reseau.Refus("non", r)
+            return b"", {":clair": "1"} if "e.test" in url else {}
         with mock.patch.object(https.reseau, "lire", lire):
-            self.assertEqual([https.repond(f"{x}.test") for x in "abcd"], [True, True, False, False])
+            self.assertEqual([https.repond(f"{x}.test") for x in "abcde"], [True, True, False, False, False])
         with tempfile.TemporaryDirectory() as d:
             f = pathlib.Path(d) / "gal.jsonl.gz"
             with gzip.open(f, "wt", encoding="utf-8") as x:

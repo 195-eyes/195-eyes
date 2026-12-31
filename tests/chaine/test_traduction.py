@@ -30,6 +30,12 @@ BONS = [
     ("港口千亿美元市场大跌", "zh", "Plunge in the port's market worth hundreds of billions of dollars", "en"),
     ("Глава порта: с „Валмер Строй“ договориться не удалось", "ru", "Port head: no deal reached with Valmer Stroy", "en"),
     ("Drei Monate, die die Stadt veränderten", "de", "Three months that changed the city", "en"),
+    ("Le maire n’a pas accepté l’accord", "fr", "The mayor rejected the deal", "en"),
+    ("The mayor failed to stop the project", "en", "Le maire n’a pas réussi à arrêter le projet", "fr"),
+    ("Turyści nie żyją po burzy", "pl", "Turistas mueren tras la tormenta", "es"),
+    ("Port signs $5bn deal", "en", "Le port signe un accord de 5 milliards de dollars", "fr"),
+    ("港口收入增长百分之五", "zh", "Les revenus du port augmentent de 5 %", "fr"),
+    ("Le port est interdit aux moins de 13 ans", "fr", "يحظر الميناء على من هم دون سن 13 عاما", "ar"),
     ("Le maire : « nous nous retirons du projet de pont »", "fr", "Der Bürgermeister: „Wir ziehen uns aus dem Brückenprojekt zurück“", "de"),
 ]
 MAUVAIS = [
@@ -52,6 +58,23 @@ MAUVAIS = [
     ("Valmer bestreitet Schäden am Hafen", "de", "Valmer nie nie des dégâts au port", "fr", "répétition"),
     ("港口千亿美元市场大跌", "zh", "Mercado portuário de trilhões de dólares despenca", "pt", "grandeur"),
     ("Le maire promet des millions", "fr", "The mayor promises billions", "en", "grandeur"),
+    ("Le gouvernement ne fermera pas le port", "fr", "The government will close the port", "en", "négation perdue"),
+    ("政府不会关闭港口", "zh", "Le gouvernement fermera le port", "fr", "négation perdue"),
+    ("Правительство не закроет порт", "ru", "Die Regierung schließt den Hafen", "de", "négation perdue"),
+    ("لن تغلق الحكومة الميناء", "ar", "O governo fechará o porto", "pt", "négation perdue"),
+    ("The port will reopen on Monday", "en", "Le port ne rouvrira pas lundi", "fr", "négation inventée"),
+    ("Dreizehn Boote im Hafen", "de", "Trois bateaux au port", "fr", "lettres"),
+    ("五人离开港口", "zh", "Trois personnes quittent le port", "fr", "lettres"),
+    ("Two boats leave the port", "en", "Deux cents bateaux quittent le port", "fr", "lettres"),
+    ("Thirty-four boats leave the port", "en", "Quatre-vingt-dix bateaux quittent le port", "fr", "lettres"),
+    ("Port signs $5m deal", "en", "Le port signe un accord de 5 dollars", "fr", "perdu"),
+    ("Le port rouvre lundi matin", "fr", "الميناء \u202eيفتح أبوابه صباح الاثنين", "ar", "caché"),
+    ("Le port rouvre lundi matin", "fr", "The port <b>reopens</b> on Monday morning", "en", "commente"),
+    ("Le port de Rochelune rouvre lundi matin", "fr", "Port", "en", "longueur"),
+    ("Le port de Rochelune rouvre lundi matin", "fr", "The port of Rochelune reopens on Mondaй", "en", "langue"),
+    ("Le port de Rochelune rouvre lundi matin", "fr", "The port reopens on Monday, the port reopens on Monday, the port reopens on Monday", "en", "répétition"),
+    ("A cidade pecha a ponte vella durante o inverno", "gl", "A cidade pecha a ponte vella durante o inverno", "pt", "pas traduit"),
+    ("Le port gagne de l’argent", "fr", "The port earns 5% more", "en", "pour cent"),
     ("«Die Menschen in Valmer brauchen eine Brücke»", "de", "La gente en Valmer necesita un puente", "es", "citation"),
 ]
 
@@ -81,14 +104,30 @@ class Nombres(unittest.TestCase):
         self.assertEqual(self.valeurs("vingt-cinq ports", "fr"), [[25]])
         self.assertEqual(self.valeurs("5 miljoonan euron laina", "fi"), [[5_000_000]])
 
+    def test_lire_en_lettres(self):
+        for t, l, n in (("Dreizehn Boote", "de", 13), ("fünfundzwanzig Boote", "de", 25), ("Beim dritten Versuch", "de", 3), ("quatre-vingt-dix bateaux", "fr", 90), ("deux cents bateaux", "fr", 200),
+                        ("vingt et un bateaux", "fr", 21), ("trente-quatre bateaux", "fr", 34), ("Thirty-four boats", "en", 34), ("veintitrés barcos", "es", 23), ("trezentos mil barcos", "pt", 300_000),
+                        ("五人离开", "zh", 5), ("二十三人", "zh", 23), ("五万人", "zh", 50_000), ("第十二天", "zh", 12), ("百分之五", "zh", 5), ("दो नावें", "hi", 2), ("तीन नावें", "hi", 3),
+                        ("ثلاثة عشر قاربا", "ar", 13), ("خمسة وعشرين قاربا", "ar", 25), ("ملياري دولار", "ar", 2_000_000_000), ("مليونين", "ar", 2_000_000), ("ثلاثة ملايين", "ar", 3_000_000), ("اليوم الثاني عشر", "ar", 12)):
+            with self.subTest(t):
+                self.assertEqual(self.valeurs(t, l), [[n]])
+        self.assertEqual(self.valeurs("三星发布新手机", "zh"), [])  # le nom d'une entreprise
+
+    def test_deux_traductions_disent_le_meme_nombre(self):
+        self.assertTrue(nombres.desaccord("Trois bateaux au port", "Treize bateaux au port", "fr"))
+        self.assertFalse(nombres.desaccord("Trois bateaux au port", "3 bateaux au port", "fr"))
+        self.assertFalse(nombres.desaccord("Un bateau au port", "Le bateau est au port", "fr"))
+
     def test_un_mois_peut_s_ecrire_en_lettres(self):
         for t, l in (("7 月 5 日开会", "zh"), ("12 월 3일 회의", "ko")):
             self.assertEqual([n.mois for n in nombres.lire(t, l)], [True, False])
         self.assertEqual(nombres.ecarts("7 月 5 日开会", "zh", "Réunion le 5 juillet", "fr"), [])
 
     def test_abreviation_possible(self):
-        self.assertIn(5_000_000_000, self.valeurs("$5B deal", "en")[0])
-        self.assertIn(5, self.valeurs("$5B deal", "en")[0])
+        """« 5m » est peut-être cinq mètres ; « $5m », non."""
+        self.assertEqual(self.valeurs("5m wave", "en"), [[5, 5_000_000]])
+        for t in ("$5B deal", "€5bn deal", "Rs 5 bn deal"):
+            self.assertEqual(self.valeurs(t, "en"), [[5_000_000_000]])
 
     def test_entree_enorme(self):
         nombres.lire("9" * 5000 + " " + "1," * 3000, "fr")
@@ -107,6 +146,12 @@ class Pays(unittest.TestCase):
             ("Bezárják Csádban a nagykövetséget", "hu", "Die Botschaft in Tschechien wird geschlossen", "de", "pays inventé : CZ"),
             ("JAV aprobavo naują tyrimą", "lt", "Se aprobó una nueva prueba", "es", "pays perdu : US"),
         ):
+            with self.subTest(t):
+                self.assertIn(raison, controles.refus(o, l, t, v, self.juge))
+
+    def test_un_mot_de_l_autre_langue_ou_un_sigle_devine(self):
+        for o, l, t, v, raison in (("Le parti du port gagne", "fr", "Die Partei PDRV-XK gewinnt im Hafen", "de", "sigle deviné"),
+                                   ("Bezárják Csádban a nagykövetséget", "hu", "Die Botschaft in Csádban wird geschlossen", "de", "pays resté dans l'autre langue")):
             with self.subTest(t):
                 self.assertIn(raison, controles.refus(o, l, t, v, self.juge))
 

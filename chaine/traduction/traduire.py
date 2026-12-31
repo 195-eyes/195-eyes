@@ -16,20 +16,20 @@ Le journal ne montre que des nombres : jamais un titre.
 import argparse
 import collections
 import concurrent.futures
+import http.client
 import json
 import pathlib
 import re
 import subprocess
 import sys
 import time
-import urllib.error
 import urllib.request
 
 sys.path[:0] = [str(pathlib.Path(__file__).resolve().parents[1]), str(pathlib.Path(__file__).resolve().parents[1] / "tri")]
 import juge1  # noqa: E402
 import juge3  # noqa: E402
 import prive  # noqa: E402
-from traduction import controles, sens  # noqa: E402
+from traduction import controles, negation, nombres, sens  # noqa: E402
 
 LANGUES = {"en": "English", "fr": "French", "es": "Spanish (neutral, international)", "pt": "Portuguese (Brazil)", "de": "German", "ar": "Modern Standard Arabic"}
 # Mesuré le 31 décembre 2026 sur 600 titres jugés à l'aveugle, avec la relecture du sens : 99 titres montrés sur 100 sont bons, et 6 sur 10 sont gardés.
@@ -46,7 +46,7 @@ def demande(titre: str, resume: str, vers: str) -> str:
 
 def nu(texte: str) -> str:
     """Le titre sans les guillemets que le modèle ajoute autour."""
-    t = " ".join(texte.split())
+    t = " ".join(re.sub("[\u061c\u200e\u200f]", "", texte).split())  # les marques de sens de l'arabe : la page s'en charge
     if t[:1] in PAIRES and t.endswith(PAIRES[t[0]]) and not any(g in t[1:-1] for g in (t[0], t[-1])):
         return t[1:-1].strip()
     return t
@@ -94,18 +94,27 @@ class Modele:
             self.programme.kill()
         self.journal.close()
 
+    fin = float("inf")  # l'heure où ce qui n'est pas fini ne sert plus
+
     def _demander(self, case: int, texte: str, **plus) -> dict:
+        """La réponse, ou rien : une panne, une réponse coupée ou abîmée, une heure passée ne coûtent qu'un titre."""
         corps = {"messages": [{"role": "user", "content": texte}], "temperature": 0, "id_slot": case, "cache_prompt": True, "chat_template_kwargs": {"enable_thinking": False}, **plus}
         r = urllib.request.Request(f"{self.adresse}/v1/chat/completions", json.dumps(corps).encode(), {"Content-Type": "application/json"})
         try:
-            with urllib.request.urlopen(r, timeout=600) as f:  # noqa: S310 — cette machine
-                return json.load(f)["choices"][0]
-        except (OSError, ValueError, LookupError):
+            with urllib.request.urlopen(r, timeout=max(1.0, min(600.0, self.fin - time.time()))) as f:  # noqa: S310 — cette machine
+                choix = json.load(f)["choices"][0]
+            return choix if isinstance(choix, dict) else {}
+        except (OSError, ValueError, LookupError, TypeError, http.client.HTTPException):
             return {}
 
-    def traduire(self, a: dict, vers: str, case: int) -> str:
+    def traduire(self, a: dict, vers: str, case: int) -> str | None:
+        """La traduction, vide si le modèle ne s'arrête pas de lui-même. Rien s'il n'a pas répondu."""
         choix = self._demander(case, demande(a["titre"], a.get("resume") or "", vers), max_tokens=160)
-        return nu(choix["message"]["content"]) if choix.get("finish_reason") == "stop" else ""
+        message = choix.get("message")
+        texte = message.get("content") if isinstance(message, dict) else None
+        if not isinstance(texte, str):
+            return None
+        return nu(texte) if choix.get("finish_reason") == "stop" else ""
 
     def _lettre(self, case: int, question: str, lire) -> float | None:
         choix = self._demander(case, question, max_tokens=1, logprobs=True, top_logprobs=12)
@@ -130,6 +139,7 @@ class Modele:
     def tous(self, travail: list[tuple[int, dict, list[str]]], fin: float, faire) -> dict[tuple[int, str], str]:
         """Chaque case prend le titre suivant, et fait à la suite tout ce qu'il demande : ses pays, ou ses langues."""
         reste, sortie = collections.deque(travail), {}
+        self.fin = fin
 
         def file(case: int) -> None:
             while time.time() < fin:
@@ -138,6 +148,8 @@ class Modele:
                 except IndexError:
                     return
                 for v in choses:
+                    if time.time() >= fin:
+                        return
                     if (x := faire(self, a, v, case)) is not None:
                         sortie[n, v] = x
         with concurrent.futures.ThreadPoolExecutor(self.cases) as ex:
@@ -145,14 +157,16 @@ class Modele:
         return sortie
 
 
-def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, str]:
-    """La traduction à montrer, ou la raison de n'en montrer aucune. « a["temoin"] » : celles du petit modèle."""
+def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, str] | None:
+    """La traduction à montrer, ou la raison de n'en montrer aucune. Rien si le modèle n'a pas répondu. « a["temoin"] » : celles du petit modèle."""
     elle, temoin = grand.traduire(a, vers, case), a["temoin"].get(vers, "")
+    if elle is None:
+        return None
     if r := controles.refus(a["titre"], a["l"], elle, vers, juge):
         return "", r[0].split(" :")[0]
     if not temoin:
         return "", "pas de témoin"
-    if accord(elle, temoin) < ACCORD:
+    if accord(elle, temoin) < ACCORD or nombres.desaccord(elle, temoin, vers) or negation.desaccord(elle, temoin, vers):
         return "", "le témoin n'est pas d'accord"
     sur = grand.relire(a, vers, elle, case)
     if sur is None:
@@ -172,10 +186,10 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
     def exposer(modele: Modele, *x) -> float | None:
         return modele.exposer(*x)
 
-    def traduire(modele: Modele, *x) -> str:
+    def traduire(modele: Modele, *x) -> str | None:
         return modele.traduire(*x)
 
-    def dire(modele: Modele, *x) -> tuple[str, str]:
+    def dire(modele: Modele, *x) -> tuple[str, str] | None:
         return choisir(modele, *x, juge)
     demandes = [[*a.get("pour", ()), *a.get("part", ())] for a in articles]
     with ouvrir() as grand:
@@ -188,6 +202,8 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
     langues = {n: [v for v in LANGUES if v != articles[n]["l"] and v in articles[n].get("vers", LANGUES)] for n in a_dire}
     with ouvrir_temoin() as petit:
         contre = petit.tous([(n, articles[n], oui[n]) for n in a_lire if oui[n]], fin(0.28), voter)
+        # Le petit dit « non » à tous les pays du titre : il ne sera pas montré, on ne le traduit pas.
+        a_dire = [n for n in a_dire if not oui[n] or cote[n] or any(contre.get((n, p), (1, 0))[0] >= juge3.PETIT for p in oui[n])]
         seconds = petit.tous([(n, articles[n], langues[n]) for n in a_dire], fin(0.4), traduire)
     temoins = {n: {v: seconds[n, v] for v in langues[n] if (n, v) in seconds} for n in a_dire}
     with ouvrir() as grand:

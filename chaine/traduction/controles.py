@@ -14,7 +14,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from titres import sans_caches
 from traduction import langue as langues
-from traduction import nombres, pays
+from traduction import negation, nombres, pays
 
 MAXIMUM = 260
 _LARGES = re.compile(r"[\u1100-\u11ff\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff]")
@@ -89,7 +89,7 @@ def refus(original: str, langue: str, traduction: str, vers: str, juge=None) -> 
     o, t = original.strip(), traduction.strip()
     if not t:
         return ["vide"]
-    if "\n" in t or sans_caches(t) != t and vers != "ar":
+    if "\n" in t or sans_caches(t) != t:
         return ["plusieurs lignes ou caractère caché"]
     r = []
     if _BAVARD.search(t) and not _BAVARD.search(o) or _BALISE.search(t) and not _BALISE.search(o):
@@ -109,4 +109,4 @@ def refus(original: str, langue: str, traduction: str, vers: str, juge=None) -> 
         r.append("citation perdue")  # sans ses guillemets, la phrase de quelqu'un devient celle du journal
     if juge:
         r += _reste(o, langue, t, vers, juge)
-    return r + nombres.ecarts(o, langue, t, vers) + (pays.ecarts(juge, o, langue, t, vers) if juge else [])
+    return r + nombres.ecarts(o, langue, t, vers) + negation.ecarts(o, langue, t, vers) + (pays.ecarts(juge, o, langue, t, vers) if juge else [])

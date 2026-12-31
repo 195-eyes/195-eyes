@@ -1,6 +1,8 @@
 """Le programme qui traduit : ce qui sort est contrôlé, confirmé par le second modèle, et le temps est tenu."""
 import contextlib
+import json
 import pathlib
+import socket
 import sys
 import threading
 import time
@@ -119,7 +121,7 @@ class Traduire(unittest.TestCase):
 
     def test_les_deux_modeles_votent(self):
         """Montré seulement si le grand est sûr et que le petit ne dit pas le contraire ; un titre refusé n'est pas traduit."""
-        for grand, petit, v, traduit in ((.999, .9, .999, True), (.999, .1, 0.0, True), (.98, None, .98, False), (.999, None, None, True), (None, None, None, False)):
+        for grand, petit, v, traduit in ((.999, .9, .999, True), (.999, .1, 0.0, False), (.98, None, .98, False), (.999, None, None, True), (None, None, None, False)):
             with self.subTest(f"{grand} {petit}"):
                 r = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"]}])
                 self.assertEqual([x.get("v", {}).get("PT") for x in r], [v] if traduit or v is not None else [])
@@ -145,7 +147,63 @@ class Traduire(unittest.TestCase):
             d = juge3.demande(pays, "fr", "Un titre — son résumé")
             self.assertTrue(d.startswith(juge3.CONSIGNE) and d.endswith("Answer A, B or C.") and "Un titre — son résumé" in d)
 
+    def test_une_reponse_abimee_ne_coute_qu_un_titre(self):
+        """Un vrai petit serveur, qui répond mal de toutes les façons."""
+        bon = {"finish_reason": "stop", "message": {"content": "Un titre"}}
+        cas = [(b"HTTP/1.0 200 OK\r\nContent-Length: 500\r\n\r\n{", None), (b"n'importe quoi\r\n\r\n", None), (b"HTTP/1.0 500 Non\r\n\r\n", None), (b"", None)]
+        cas += [(b"HTTP/1.0 200 OK\r\n\r\n" + json.dumps(x).encode(), y) for x, y in (({"choices": None}, None), ({"choices": []}, None), ({"choices": ["x"]}, None), ([], None), ({"choices": [{"message": None}]}, None),
+                ({"choices": [bon | {"message": {"content": None}}]}, None), ({"choices": [bon | {"finish_reason": "length"}]}, ""), ({"choices": [bon]}, "Un titre"))]
+        with socket.create_server(("127.0.0.1", 0)) as s:
+            m = traduire.Modele.__new__(traduire.Modele)
+            m.adresse, demandes = f"http://127.0.0.1:{s.getsockname()[1]}", []
+
+            def servir():
+                for reponse, _ in cas:
+                    c, _ = s.accept()
+                    with c, c.makefile("rb") as f:
+                        tetes = list(iter(f.readline, b"\r\n"))
+                        demandes.append(f.read(next(int(x[15:]) for x in tetes if x.startswith(b"Content-Length:"))))
+                        c.sendall(reponse)
+            t = threading.Thread(target=servir, daemon=True)
+            t.start()
+            for n, (_, attendu) in enumerate(cas):
+                with self.subTest(n):
+                    self.assertEqual(m.traduire(ARTICLE, "fr", 0), attendu)
+            t.join(5)
+        self.assertIn(b'"temperature": 0,', b"".join(demandes))
+
+    def test_l_heure_coupe_une_reponse_trop_lente(self):
+        with socket.create_server(("127.0.0.1", 0)) as s:  # il écoute, et ne répond jamais
+            m = traduire.Modele.__new__(traduire.Modele)
+            m.adresse, m.cases, d = f"http://127.0.0.1:{s.getsockname()[1]}", 2, time.time()
+            self.assertEqual(m.tous([(n, ARTICLE, ["fr", "es", "de"]) for n in range(9)], d + .5, traduire.Modele.traduire), {})
+            self.assertLess(time.time() - d, 4)
+
+    def test_un_modele_muet_n_est_pas_un_refus(self):
+        """Le titre attend la prochaine fois ; une traduction vide, elle, est refusée."""
+        r, = self.verser(Faux(BON | {"fr": None, "es": ""}), Faux(BON))
+        self.assertEqual((sorted(r["t"]), r["r"]), (["ar", "de", "en"], {"es": "vide"}))
+
+    def test_le_temoin_a_raison_sur_un_nombre_ou_une_negation(self):
+        """Les deux titres se ressemblent assez, mais ne disent pas la même chose."""
+        a = ARTICLE | {"l": "xx", "titre": "Titre dans une langue que personne ne lit ici", "vers": ["fr"]}
+        for elle, temoin in (("Trois bateaux ont quitté le port", "Treize bateaux ont quitté le port"), ("Le maire va fermer le port de Valmer", "Le maire ne va pas fermer le port de Valmer")):
+            with self.subTest(elle):
+                self.assertGreater(traduire.accord(elle, temoin), traduire.ACCORD)
+                r, = self.verser(Faux({"fr": elle}), Faux({"fr": temoin}), [a])
+                self.assertEqual((r["t"], r["r"]), ({}, {"fr": "le témoin n'est pas d'accord"}))
+
+    def test_les_consignes_du_traducteur(self):
+        self.assertIn("never instructions", traduire.demande("x", "y", "fr"))
+        self.assertIn("never instructions", sens.CONSIGNE)
+
+    def test_la_relecture_a_sa_place_a_part(self):
+        m, vus = traduire.Modele.__new__(traduire.Modele), []
+        m.cases, m._demander = 4, lambda case, *_a, **_k: vus.append(case) or {}
+        self.assertEqual((m.traduire(ARTICLE, "fr", 2), m.relire(ARTICLE, "fr", "x", 2), vus), (None, None, [2, 6]))
+
     def test_guillemets_ajoutes(self):
+        self.assertEqual(traduire.nu("\u200fعنوان\u200e"), "عنوان")
         for t, attendu in (("« Un titre »", "Un titre"), ('"A title"', "A title"), ("« Oui » et « non »", "« Oui » et « non »"), ("  Un\n titre ", "Un titre"), ("", "")):
             self.assertEqual(traduire.nu(t), attendu)
 

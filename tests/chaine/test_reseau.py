@@ -1,4 +1,5 @@
 """Lire Internet sans se laisser piéger : un petit serveur local joue les sites hostiles."""
+import itertools
 import pathlib
 import socket
 import sys
@@ -13,11 +14,20 @@ import reseau  # noqa: E402
 PUBLIQUE = [(0, 0, 0, "", ("93.184.215.14", 443))]
 
 
+class Nue(socket.socket):
+    """Une prise sans chiffrement, qui attend quand même un bonjour (« . ») comme le ferait le vrai."""
+
+    def do_handshake(self):
+        while (m := self.recv(1)) != b".":
+            if not m:
+                raise ConnectionError
+
+
 class Serveur:
     """Répond ce qu'on lui dit, dans l'ordre, et garde les demandes reçues."""
 
-    def __init__(self, *reponses):
-        self.reponses, self.demandes = list(reponses), []
+    def __init__(self, *reponses, bonjour=(b".",)):
+        self.reponses, self.demandes, self.bonjour = list(reponses), [], bonjour
         self.prise = socket.create_server(("127.0.0.1", 0))
         threading.Thread(target=self._servir, daemon=True).start()
 
@@ -29,6 +39,12 @@ class Serveur:
                 return
             with c:
                 recu = b""
+                try:
+                    for b in self.bonjour:
+                        c.sendall(b)
+                        time.sleep(0.01 if b != b"." else 0)
+                except OSError:
+                    continue
                 while b"\r\n\r\n" not in recu and (m := c.recv(4096)):
                     recu += m
                 self.demandes.append(recu.decode("latin-1"))
@@ -44,7 +60,13 @@ class Serveur:
         def brancher(connexion):
             connexion.sock = socket.create_connection(("127.0.0.1", port), 5)
 
-        self.patchs = [mock.patch("http.client.HTTPSConnection.connect", brancher), mock.patch("socket.getaddrinfo", side_effect=self._noms(port))]
+        def nue(_contexte, prise, **_):
+            attente = prise.gettimeout()
+            n = Nue(fileno=prise.detach())
+            n.settimeout(attente)
+            return n
+
+        self.patchs = [mock.patch("http.client.HTTPConnection.connect", brancher), mock.patch("ssl.SSLContext.wrap_socket", nue), mock.patch("socket.getaddrinfo", side_effect=self._noms(port))]
         for p in self.patchs:
             p.start()
         return self
@@ -138,6 +160,22 @@ class Lire(unittest.TestCase):
                 depart = time.monotonic()
                 self.refuse(gouttes(debut, octet), delai=0.15)
                 self.assertLess(time.monotonic() - depart, 1.5)
+
+    def test_chiffrement_au_compte_gouttes(self):
+        """Le site fait durer la poignée de main : la minuterie la coupe aussi, même si elle a sonné avant."""
+        for retard in (0.0, 0.4):
+            with self.subTest(retard), Serveur(reponse(), bonjour=itertools.repeat(b"?")) as s:
+                vrai = reseau.http.client.HTTPConnection.connect
+                with mock.patch("http.client.HTTPConnection.connect", lambda c, r=retard: (time.sleep(r), vrai(c))), self.assertRaises(OSError):
+                    depart = time.monotonic()
+                    reseau._demander("https://exemple.test/a", {}, 1000, 5, depart + 0.2)
+                self.assertLess(time.monotonic() - depart, 1.5)
+                self.assertEqual(s.demandes, [])
+
+    def test_l_heure_est_relue_apres_l_attente(self):
+        with Serveur(reponse()) as s, mock.patch("reseau.attendre", lambda _s: time.sleep(0.2)), self.assertRaises(reseau.Refus):
+            reseau.lire("https://exemple.test/a", essais=1, delai=0.05)
+        self.assertEqual(s.demandes, [])
 
     def test_l_heure_passee_ne_passe_pas_pour_une_fin(self):
         """Sans longueur annoncée, une coupure ressemble à une fin normale : seule l'heure les distingue."""

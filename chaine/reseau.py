@@ -63,23 +63,28 @@ def attendre(site: str) -> None:
 
 
 class _Connexion(http.client.HTTPSConnection):
-    """Contrôle l'adresse où l'on est vraiment connecté : le nom a pu en changer depuis la vérification."""
+    """Contrôle l'adresse où l'on est vraiment connecté, avant de lui dire un mot : le nom a pu en changer."""
 
-    prise = None
+    prise = None  # ce que la minuterie peut couper
+    expire = False
 
     def connect(self):
-        super().connect()
-        self.prise = self.sock
+        http.client.HTTPConnection.connect(self)
         if not _publique(self.sock.getpeername()[0]):
             self.close()
             raise Refus("adresse interne")
+        self.prise = self.sock = self._context.wrap_socket(self.sock, server_hostname=self.host, do_handshake_on_connect=False)
+        if self.expire:
+            raise TimeoutError
+        self.sock.do_handshake()
 
 
 def _couper(c: _Connexion) -> None:
     """L'heure est passée : on ferme, même si le site envoie encore un octet de temps en temps."""
-    for s in {c.sock, c.prise} - {None}:
+    c.expire = True
+    if c.prise is not None:
         with contextlib.suppress(OSError):
-            socket.socket.shutdown(s, socket.SHUT_RDWR)
+            socket.socket.shutdown(c.prise, socket.SHUT_RDWR)
 
 
 def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -> tuple[int, dict, bytes]:
@@ -100,6 +105,8 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -
             contenu += morceau
             if len(contenu) > maximum:
                 raise Refus("trop lourd")
+            if time.monotonic() >= fin:
+                raise TimeoutError
         if time.monotonic() >= fin:  # coupé par la minuterie : ce qui est arrivé n'est pas entier
             raise TimeoutError
         if r.length:
@@ -118,6 +125,8 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
         try:
             for _ in range(RENVOIS + 1):
                 attendre(verifier(suite))
+                if time.monotonic() >= fin:
+                    raise TimeoutError
                 code, tetes, contenu = _demander(suite, entetes or {}, maximum, delai, fin)
                 if code == 200:
                     return contenu, tetes

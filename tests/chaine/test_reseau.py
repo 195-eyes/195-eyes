@@ -127,14 +127,22 @@ class Lire(unittest.TestCase):
         self.refuse(b"n'importe quoi\r\n\r\n")
 
     def test_goutte_a_goutte(self):
-        def gouttes():
-            yield b"HTTP/1.1 200 OK\r\n\r\n"
+        """Un octet de temps en temps, dans les en-têtes puis dans le corps : coupé à l'heure dite."""
+        def gouttes(debut, octet):
+            yield debut
             while True:
-                yield b"x" * 70000
+                yield octet
                 time.sleep(0.02)
-        depart = time.monotonic()
-        self.refuse(gouttes(), delai=0.1)
-        self.assertLess(time.monotonic() - depart, 3)
+        for debut, octet in ((b"HTTP/1.1 200 OK\r\nX: ", b"y"), (b"HTTP/1.1 200 OK\r\n\r\n", b"x"), (b"HTTP/1.1 200 OK\r\nContent-Length: 99999\r\n\r\n", b"x"), (b"HTTP/1.1 200 OK\r\n\r\n", b"x" * 70000)):
+            with self.subTest(debut):
+                depart = time.monotonic()
+                self.refuse(gouttes(debut, octet), delai=0.15)
+                self.assertLess(time.monotonic() - depart, 1.5)
+
+    def test_l_heure_passee_ne_passe_pas_pour_une_fin(self):
+        """Sans longueur annoncée, une coupure ressemble à une fin normale : seule l'heure les distingue."""
+        with Serveur(b"HTTP/1.1 200 OK\r\n\r\nmoitie"), mock.patch("reseau._couper"), self.assertRaises(TimeoutError):
+            reseau._demander("https://exemple.test/a", {}, 1000, 5, time.monotonic() - 1)
 
     def test_le_code_absent_se_distingue(self):
         self.assertEqual(self.refuse(reponse(etat="404 Not Found"))[1].code, 404)

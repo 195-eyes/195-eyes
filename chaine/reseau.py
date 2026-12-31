@@ -3,6 +3,7 @@
 Seulement du https, jamais une adresse interne, une taille et une durée bornées, une demande par seconde
 et par site, renvois compris.
 """
+import contextlib
 import http.client
 import ipaddress
 import re
@@ -64,17 +65,30 @@ def attendre(site: str) -> None:
 class _Connexion(http.client.HTTPSConnection):
     """Contrôle l'adresse où l'on est vraiment connecté : le nom a pu en changer depuis la vérification."""
 
+    prise = None
+
     def connect(self):
         super().connect()
+        self.prise = self.sock
         if not _publique(self.sock.getpeername()[0]):
             self.close()
             raise Refus("adresse interne")
 
 
+def _couper(c: _Connexion) -> None:
+    """L'heure est passée : on ferme, même si le site envoie encore un octet de temps en temps."""
+    for s in {c.sock, c.prise} - {None}:
+        with contextlib.suppress(OSError):
+            socket.socket.shutdown(s, socket.SHUT_RDWR)
+
+
 def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -> tuple[int, dict, bytes]:
     p = urllib.parse.urlsplit(url)
     chemin = urllib.parse.quote(urllib.parse.urlunsplit(("", "", p.path or "/", p.query, "")), safe="/%:=&?~#+!$,;'@()*[]")
-    c = _Connexion(verifier(url), timeout=delai)
+    c = _Connexion(verifier(url), timeout=max(1.0, min(delai, fin - time.monotonic())))
+    minuterie = threading.Timer(max(0.0, fin - time.monotonic()), _couper, [c])
+    minuterie.daemon = True
+    minuterie.start()
     try:
         c.request("GET", chemin, headers={"user-agent": AGENT, "accept": "*/*", "connection": "close", **entetes})
         r = c.getresponse()
@@ -82,16 +96,17 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float) -
         if r.status != 200:
             return r.status, tetes, b""  # le corps d'un renvoi ou d'une erreur n'est jamais lu
         contenu = bytearray()
-        while morceau := r.read(65536):
+        while morceau := r.read1(65536):
             contenu += morceau
             if len(contenu) > maximum:
                 raise Refus("trop lourd")
-            if time.monotonic() > fin:
-                raise Refus("trop lent")
+        if time.monotonic() >= fin:  # coupé par la minuterie : ce qui est arrivé n'est pas entier
+            raise TimeoutError
         if r.length:
             raise http.client.IncompleteRead(bytes(contenu), r.length)
         return 200, tetes, bytes(contenu)
     finally:
+        minuterie.cancel()
         c.close()
 
 
@@ -99,7 +114,7 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
     """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente."""
     raison, code = "", 0
     for essai in range(1, essais + 1):
-        suite, fin = url, time.monotonic() + delai * 3
+        suite, fin = url, time.monotonic() + delai * 3  # tout compris : connexion, renvois, attente, lecture
         try:
             for _ in range(RENVOIS + 1):
                 attendre(verifier(suite))

@@ -547,5 +547,30 @@ class MotsCourants(unittest.TestCase):
         self.assertEqual(*({a.pays for a in JUGE.juger(t, "", "vi")} for t in ("Tỉnh Khánh Hoà họp", "Tỉnh Khánh Hòa họp")))
 
 
+class Homonymes(unittest.TestCase):
+    """Un homonyme n'efface jamais un titre qui parle du pays. Titres inventés."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.juge = juge1.Juge()
+
+    def vus(self, langue, titre):
+        return {i.pays for i in self.juge.indices(titre, langue)}
+
+    def test_le_vrai_pays_reste(self):
+        for langue, titre, pays in (
+                ("zh", "伊朗日前宣布新政策", "IR"), ("zh", "沙特内政部发布公告", "SA"), ("zh", "越南国家主席访华", "VN"), ("zh", "中国李姓总理访问德国", "CN"), ("zh", "日本海关查获毒品", "JP"),
+                ("zh", "北京人口连续下降", "CN"), ("zh", "以軍空襲南黎巴嫩", "LB"), ("zh", "印度香米出口创新高", "IN"), ("ja", "日本海軍の歴史", "JP"), ("ja", "タイ科学相が辞任", "TH"),
+                ("en", "South Lebanon residents return to ruined homes", "LB"), ("en", "Indian head coach resigns after defeat", "IN"), ("en", "Indian village cut off by floods", "IN"),
+                ("it", "Panama City, proteste contro il governo", "PA"), ("fr", "Covid-19 en Suède : le rapport est publié", "SE")):
+            with self.subTest(titre):
+                self.assertIn(pays, self.vus(langue, titre))
+
+    def test_l_homonyme_s_efface(self):
+        for langue, titre, pays in (("fr", "Un navire en panne dans le golfe d'Oman", "OM"), ("en", "Fog closes the airport in New Mexico", "MX"), ("en", "A quiet day in Lake Wales", "GB"), ("en", "Japanese spider crabs in the aquarium", "JP")):
+            with self.subTest(titre):
+                self.assertNotIn(pays, self.vus(langue, titre))
+
+
 if __name__ == "__main__":
     unittest.main()

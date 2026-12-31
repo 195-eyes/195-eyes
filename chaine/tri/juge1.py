@@ -268,7 +268,7 @@ def _dans(petit: str, grand: str) -> bool:
 
 
 class Juge:
-    def __init__(self, racine: pathlib.Path = REFERENTIEL):
+    def __init__(self, racine: pathlib.Path = REFERENTIEL, homonymes: bool = True):
         self.pays = [p["code"] for p in json.loads((racine / "pays.json").read_text(encoding="utf-8"))["pays"]]
         # mots[langue][forme pliée] = {(pays, sorte)} ; colles : la même chose pour les écritures sans espace.
         self.mots: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
@@ -286,7 +286,7 @@ class Juge:
         self.jamais, self.fragiles, self.vagues = ({(l, formule(m) + a + p) for l, ms in relus.get(k, {}).items() for x in ms for m, a, p in [x.partition("@")]} for k in ("jamais", "fragiles", "vagues"))
         self.avaleurs = {l: {formule(m) for m in ms} for l, ms in relus.get("avaleurs", {}).items()}
         # Fabriqués avec Wikidata : « golfe d'Oman », « Michael Jordan », « État du Niger » (voir homonymes.py).
-        for l, ms in (json.loads(f.read_text(encoding="utf-8")) if (f := racine / "homonymes.json").exists() else {}).items():
+        for l, ms in (json.loads(f.read_text(encoding="utf-8")) if homonymes and (f := racine / "homonymes.json").exists() else {}).items():
             self.avaleurs.setdefault(l, set()).update(ms.split("|"))
         self.abreges = {l: {formule(m) for m in ms} for l, ms in relus.get("abreges", {}).items()}
         self.souples = {l: {formule(m) for m in ms} for l, ms in relus.get("abreges_souples", {}).items()}
@@ -529,7 +529,8 @@ class Juge:
                 forme, pays = trouve
                 if langue == "vi" and forme in self.accents and not (brut := _accents(" ".join(j[0] for j in jetons[i:i + n]))).isascii() and brut not in self.accents[forme]:
                     continue
-                if langue in MAJUSCULES and not crier and jetons[i][0][:1].islower() and (langue, forme) not in self.minuscules:
+                # « Le golfe d'Oman », « l'encéphalite japonaise » : un homonyme de plusieurs mots s'écrit aussi sans majuscule.
+                if langue in MAJUSCULES and not crier and jetons[i][0][:1].islower() and (langue, forme) not in self.minuscules and (pays or n == 1):
                     continue
                 ecrit = " ".join(plies[i:i + n])
                 # En hongrois, « török » (turc) n'a pas de majuscule : « Török Anna » est une personne.

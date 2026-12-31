@@ -117,6 +117,32 @@ class Lecture(unittest.TestCase):
                 r = robots.regles("exemple.test")
                 self.assertEqual((r.permet("/rss"), r.lu), (permis, lu))
 
+    def test_un_fichier_n_est_jamais_un_article(self):
+        """Le site renvoie « tdmrep.json » ou « robots.txt » vers un article qu'il nous interdit : nous n'y allons pas."""
+        for f, fichier, ferme in ((lambda: robots.reserve_du_site("exemple.test", "/feed"), "tdmrep.json", False), (lambda: not robots.regles("exemple.test").lu, "robots.txt", True)):
+            demandes = []
+
+            def lire(url, maximum, *_, refuse, vers, demandes=demandes, **__):
+                self.assertLessEqual(maximum, 4 * 1024 * 1024)
+                demandes.append(url)
+                if raison := refuse(vers):
+                    raise reseau.Refus(f"renvoi fermé : {raison}")
+                demandes.append(vers)
+                return b"[]" if "tdmrep" in vers else b"", {}
+            with self.subTest(fichier):
+                with mock.patch.object(robots.reseau, "lire", lambda *x, lire=lire, **y: lire(*x, vers="https://exemple.test/2026/12/30/un-article", **y)):
+                    self.assertEqual(f(), ferme)
+                self.assertEqual(len(demandes), 1)
+                with mock.patch.object(robots.reseau, "lire", lambda *x, lire=lire, fichier=fichier, **y: lire(*x, vers=f"https://www.exemple.test/{fichier}", **y)):
+                    self.assertFalse(f())
+                self.assertEqual(len(demandes), 3)
+
+    def test_la_taille_demandee_est_celle_que_l_on_controle(self):
+        with mock.patch.object(robots.reseau, "lire", return_value=(b"", {})) as lire:
+            robots.regles("exemple.test")
+        self.assertEqual(lire.call_args[0][1], robots.TAILLE)
+        self.assertGreaterEqual(robots.TAILLE, 500 * 1024)  # la norme demande de lire 500 Kio au moins
+
     def reponse(self, code):
         with mock.patch.object(robots.reseau, "lire", side_effect=reseau.Refus("x", code)):
             return robots.regles("exemple.test")

@@ -70,6 +70,14 @@ SUJETS = re.compile(
     r"|acordul (scris|prealabil)|permisiun|preluare|engedély|hozzájárul|idéz|\blej[eëu]|sutikim|leidim|atļauj|piekrišan|pārpublic|nõusolek|\bloata?\b|άδεια|συγκατάθεση|αναδημοσ|\bizin|\bizni|alıntı|icazə|ruxsat|рұқсат|сілтеме|уруксат|шилтеме"
     r"|إذن|موافقة|تصريح|إعادة نشر|إعادة النشر|اقتباس|اجازه|مجوز|ذکر منبع|بازنشر|רשות|שימוש אישי|tanpa izin|mengutip|kebenaran bertulis|xin phép|bằng văn bản|ghi rõ nguồn|อนุญาต|คัดลอก|授权|授權|许可|許可|转载|轉載|許諾|無断|転載|무단|전재|अनुमति|অনুমতি|ნებართვ|თანხმობ|թույլտվ|հղում", re.I)
 
+# Un lien court du bas de page qui parle de conditions sans dire l'intitulé exact : « Our terms of use », « Bases y Condiciones », « Reuse & Permission ».
+# Nous ne l'ouvrons pas, car ce pourrait être un article ; et nous n'inscrivons pas ce journal avant qu'une personne ait regardé.
+PEUT_ETRE = re.compile(
+    r"\b(terms?( of|\s*(&|and|,)|$)|conditions? (of|d['’eu]|g[ée]n)|t ?& ?cs?\b|user agreement|re-?use|permissions?|reprints?|republish|syndicat|disclaimer|legal notice|copyright polic|condiciones|t[ée]rminos|aviso legal|condiç|termos d|condizion|termini d|mentions l[ée]gales"
+    r"|nutzungsbed|nutzungsrecht|voorwaarden|vilk[åa]r|villkor|käyttöehdot|skilmál|regulamin|podm[ií][ne]|pogoji|uvjeti|uslovi|termeni|condiții|felhasználási|kushtet|s[ąa]lygos|noteikumi|tingimused|syarat|ketentuan|peraturan|terma\b|masharti|koşullar|şartlar|qaydalar|shartlari|qoidalari"
+    r"|правила (использ|користув|використ|за|сайт|на)|услови[яе] (использ|за|кори)|умови (викор|корис)|использовани[ея] материал|соглашени|пайдалан|όροι|điều khoản)"
+    r"|شروط|الشروط|شرایط|قوانین|תנאי|תקנון|ข้อกำหนด|เงื่อนไข|ข้อตกลง|条款|條款|声明|聲明|規約|이용약관|저작권|शर्तें|শর্তাবল|პირობები|պայմաններ", re.I)
+
 # La page des flux n'est pas celle des conditions : on la lit si on peut, elle ne remplace rien.
 PAGES_DE_FLUX = frozenset(titres._cle(x) for x in ("rss", "rss feeds", "rss feed", "flux rss"))
 # Les conditions des outils du site, pas du journal : « protégé par … », « propulsé par … ».
@@ -77,13 +85,16 @@ OUTILS = re.compile(r"(^|\.)(google|gstatic|facebook|instagram|twitter|x|youtube
 # Une adresse datée est celle d'un article, quoi que dise son nom : « /2026/12/30/disclaimer ».
 DATEE = re.compile(r"/(19|20)\d\d([/-]\d{1,2}){1,2}(?!\d)|/(19|20)\d{6}(?!\d)")
 ACCUEIL = re.compile(r"(/[a-z]{2,3}([-_][a-z]{2,4})?)?(/(home|index|accueil|inicio|main|default|news|portal)(\.\w{2,5})?)?", re.I)
-ADRESSE_DE_FLUX = re.compile(r"(rss|feeds?|atom|backend|syndication|index|all-?news)[\w-]{0,8}|[\w-]{1,24}\.(xml|rss|rdf|atom)|(rss|feeds?)[\w-]{0,8}\.(php|aspx?|html?)", re.I)
+ADRESSE_DE_FLUX = re.compile(r"(rss|feeds?|atom|backend|syndication|index|all-?news)([-_]?(\d{1,3}|xml|rss|atom|feeds?|all|news|latest|main|full|home|new))?|[\w-]{1,24}\.(xml|rss|rdf|atom)|(rss|feeds?)[\w-]{0,8}\.(php|aspx?|html?)", re.I)
 # Ces noms d'encodage sont des outils de programmeur, pas des écritures.
 FAUX_ENCODAGES = re.compile(r"idna|punycode|undefined|escape|utf[-_]?7|mbcs|oem|palmos", re.I)
 # Les heures locales écrites en lettres. « IST », « BST » ou « AST » ont plusieurs sens : la date ne vaut rien.
 FUSEAUX = {n: d for d, ns in {"+0000": "WET", "+0100": "CET WEST WAT", "+0200": "CEST EET SAST CAT", "+0300": "MSK EEST EAT TRT", "+0330": "IRST", "+0400": "GST GET AZT", "+0500": "PKT UZT", "+0545": "NPT",
            "+0630": "MMT", "+0700": "ICT WIB", "+0800": "HKT SGT PHT MYT WITA AWST", "+0900": "JST KST WIT", "+1000": "AEST", "+1100": "AEDT", "+1200": "NZST", "+1300": "NZDT",
            "-0300": "BRT ART UYT", "-0400": "VET BOT", "-0500": "COT PET"}.items() for n in ns.split()}
+# « CST » est l'heure de Chicago ou celle de Pékin, « AST » celle de Porto Rico ou de Riyad, « PST » celle de Los Angeles ou de Manille : seul le pays du journal le dit.
+AMERIQUE = {"AST": "-0400", "ADT": "-0300", "EST": "-0500", "EDT": "-0400", "CST": "-0600", "CDT": "-0500", "MST": "-0700", "MDT": "-0600", "PST": "-0800", "PDT": "-0700"}
+AMERICAINS = frozenset("US CA MX BM GL PM AG AI AW BB BL BQ BS CU CW DM DO GD GP HT JM KN KY LC MF MQ MS PR SX TC TT VC VG VI BZ CR GT HN NI PA SV".split())
 
 
 class _Page(html.parser.HTMLParser):
@@ -156,14 +167,14 @@ def comprendre_page(contenu: bytes, tetes: dict) -> _Page:
     return p
 
 
-def _date(texte: str | None) -> datetime.datetime | None:
+def _date(texte: str | None, pays: str = "") -> datetime.datetime | None:
     """L'heure de l'article, en temps universel. Sans fuseau, ou avec un fuseau douteux : rien, car nous montrons cette heure."""
     t = " ".join((texte or "").split())[:80]
     if m := re.search(r"\b(\d{1,2})(:\d\d(?::\d\d)?)\s*([ap])\.?m\b\.?", t, re.I):
         t = f"{t[:m.start()]}{int(m[1]) % 12 + 12 * (m[3] in 'pP'):02d}{m[2]}{t[m.end():]}"
-    t = re.sub(r"\b(?:GMT|UTC|UT)\s*(?=[+-]\d)", "", t)
+    t = re.sub(r"\b(?:GMT|UTC|UT)\s*([+-])(\d{1,2})(?::?(\d\d))?$", lambda m: f"{m[1]}{m[2]:0>2}{m[3] or '00'}", t)
     t = re.sub(r"(?<=\d) ?([+-]\d\d):?(\d\d)$", r" \1\2", t) if "," in t else t
-    t = re.sub(r"\b[A-Z]{3,4}$", lambda m: FUSEAUX.get(m[0], m[0]), t)
+    t = re.sub(r"\b[A-Z]{3,4}$", lambda m: FUSEAUX.get(m[0]) or (m[0] if m[0] not in AMERIQUE else AMERIQUE[m[0]] if pays in AMERICAINS else "?"), t)
     for lire_date in (datetime.datetime.fromisoformat, email.utils.parsedate_to_datetime):
         try:
             d = lire_date(t)
@@ -277,9 +288,11 @@ def articles_du_flux(contenu: bytes, m: Media, adresse_flux: str, maintenant: da
     """La même forme qu'un article de GDELT. Sans date sûre, sans langue sûre, trop vieux ou venu du futur : écarté."""
     annonce, bruts = comprendre_flux(contenu, tetes)
     hote = urllib.parse.urlsplit(adresse_flux).hostname
-    r = {}
-    for x in bruts:
-        quand, titre = _date(x.get("t") or x.get("maj")), titres.propre(x.get("titre"), 300)
+    r, dates = {}, [_date(x.get("t") or x.get("maj"), m.pays) for x in bruts]
+    if sum(d > maintenant + AVANCE for d in dates if d) >= max(3, len(bruts) / 5):
+        raise reseau.Refus("horloge en avance")  # quelques articles « du futur » : les autres portent la même erreur, sans qu'on la voie
+    for x, quand in zip(bruts, dates, strict=True):
+        titre = titres.propre(x.get("titre"), 300)
         if not quand or not maintenant - AGE <= quand <= maintenant + AVANCE or len(titre) < 8 or "\ufffd" in x["titre"]:
             continue
         # Beaucoup de sites laissent « en-US » par défaut : chaque titre dit lui-même dans quelle langue il est.
@@ -359,22 +372,34 @@ def _conditions(url: str, texte: str) -> bool:
     return titres._cle(fin) in CONDITIONS and chemin.count("/") <= 3 and len(texte.split()) <= 6
 
 
-def _au_pied(url: str, texte: str) -> bool:
-    """Un lien du bas de page qui commence par une formule connue, puis dit chez qui : « Conditions d'utilisation de l'agence Exemple »."""
+def _peut_etre(url: str, texte: str) -> bool:
+    """Un lien du bas de page qui parle peut-être de conditions : « Conditions d'utilisation de l'agence Exemple », « Our terms of use »."""
     mots = texte.split()
     debuts = {titres._cle(" ".join(mots[:n])) for n in range(2, len(mots))}
-    return len(mots) <= 10 and not DATEE.search(url) and urllib.parse.urlsplit(url).path.strip("/").count("/") == 0 and bool(debuts & CONDITIONS)
+    return len(mots) <= 10 and not DATEE.search(url) and urllib.parse.urlsplit(url).path.strip("/").count("/") <= 1 and bool(debuts & CONDITIONS or len(mots) <= 6 and PEUT_ETRE.search(texte))
+
+
+def _douteux(page: _Page, base: str, domaine: str) -> str:
+    """Le premier lien de conditions que nous ne savons pas lire : il ne mène nulle part, ou bien nous ne sommes pas sûrs que ce soit cela."""
+    pied = len(page.liens) * 3 // 4
+    for n, (u, t) in enumerate(page.liens):
+        a = urllib.parse.urldefrag(_lier(base, u))[0]
+        interne = not a.startswith("http") or bool(titres.adresse(a, domaine))
+        perdu = not a.startswith("http") or _chemin(a).rstrip("/") == "" or a.rstrip("/") == urllib.parse.urldefrag(base)[0].rstrip("/")
+        cle = titres._cle(t)
+        if interne and cle not in PAGES_DE_FLUX and (perdu and (cle in CONDITIONS or len(t.split()) <= 6 and PEUT_ETRE.search(t)) or not perdu and n >= pied and not _conditions(a, t) and _peut_etre(a, t)):
+            return f"{' '.join(t.split())} → {u[:120]}"
+    return ""
 
 
 def _pages_de_conditions(page: _Page, base: str, domaine: str) -> dict[str, bool]:
     """Les pages de conditions vues sur l'accueil. Vrai : il faut l'avoir lue pour lire ce journal."""
     r: dict[str, bool] = {}
-    pied = len(page.liens) * 3 // 4
-    for n, (u, t) in enumerate(page.liens):
+    for u, t in page.liens:
         a = urllib.parse.urldefrag(_lier(base, u))[0]
         a = "https" + a[4:] if a.startswith("http://") else a
         ici = bool(titres.adresse(a, domaine))
-        if not a.startswith("https://") or _chemin(a) == "/" or OUTILS.search(urllib.parse.urlsplit(a).hostname or "") or not (_conditions(a, t if ici else t or "?") or n >= pied and ici and _au_pied(a, t)):
+        if not a.startswith("https://") or _chemin(a) == "/" or OUTILS.search(urllib.parse.urlsplit(a).hostname or "") or not _conditions(a, t if ici else t or "?"):
             continue
         r[a] = r.get(a, False) or titres._cle(t) not in PAGES_DE_FLUX and titres._cle(urllib.parse.urlsplit(a).path.rstrip("/").rsplit("/", 1)[-1]) not in PAGES_DE_FLUX
     return r
@@ -395,8 +420,8 @@ def _flux_xml(contenu: bytes) -> bool:
     return bool(re.search(rb"<(rss|feed|rdf:RDF)\b", contenu[:2000]))
 
 
-def chercher(m: Media, connus: list[str], maintenant: datetime.datetime) -> dict:
-    """Tout ce qu'il faut savoir avant de lire un journal chaque jour."""
+def chercher(m: Media, connus: list[str], maintenant: datetime.datetime, vues: frozenset[str] = frozenset()) -> dict:
+    """Tout ce qu'il faut savoir avant de lire un journal chaque jour. « vues » : les journaux dont une personne a déjà regardé le lien douteux."""
     r: dict = {"domaine": m.domaine, "pays": m.pays, "nom": m.nom, "verdict": "", "flux": None, "conditions": {}, "phrases": [], "pied": ""}
     vus: dict = {}
     accueil = f"https://{m.domaine}/"
@@ -415,6 +440,8 @@ def chercher(m: Media, connus: list[str], maintenant: datetime.datetime) -> dict
         if page.reserve:
             return r | {"verdict": "réserve dans la page"}
         r["pied"] = " ".join(" ".join(page.textes).split())[-1500:]
+        if m.domaine not in vues and (doute := _douteux(page, accueil, m.domaine)):
+            return r | {"verdict": f"conditions à regarder : {doute}"}
         for n, (a, requise) in enumerate(_pages_de_conditions(page, accueil, m.domaine).items()):
             try:
                 if raison := permis(a, vus) or ("trop de pages" if n >= PAGES else ""):
@@ -432,6 +459,8 @@ def chercher(m: Media, connus: list[str], maintenant: datetime.datetime) -> dict
                 return r | {"verdict": "réserve dans les conditions"}
             r["conditions"][a] = texte[:TEXTE] + (" […] TEXTE COUPÉ" if len(texte) > TEXTE else "")
             r["phrases"] += _phrases(texte)
+        if m.domaine not in vues and not r["conditions"] and (doute := PEUT_ETRE.search(r["pied"])):
+            return r | {"verdict": f"conditions à regarder : « {doute[0]} » au pied de la page, sans page à lire"}
         essais = [_lier(accueil, u) for u in page.flux if not re.search(r"comment|/oembed|author|/tag/", u, re.I)][:3] + connus + [urllib.parse.urljoin(f"https://{urllib.parse.urlsplit(accueil).hostname}/", c) for c in ("/feed/", "/rss.xml")]
         for u in dict.fromkeys(e for e in essais if e and titres.adresse(e, m.domaine)):
             if permis(u, vus):
@@ -483,9 +512,10 @@ def principal() -> int:
             sortie = dossier / "recherche.jsonl"
             faits = {json.loads(l)["domaine"] for l in sortie.open(encoding="utf-8")} if sortie.exists() else set()
             connus = json.loads((dossier / "flux-connus.json").read_text(encoding="utf-8")) if (dossier / "flux-connus.json").exists() else {}
+            vues = frozenset(json.loads((dossier / "vues.json").read_text(encoding="utf-8"))) if (dossier / "vues.json").exists() else frozenset()
             aller = [m for m in G.medias.values() if m.reconnu and (not pays or m.pays in pays) and m.domaine not in faits and G.trouver(m.domaine)]
             with sortie.open("a", encoding="utf-8", errors="replace", newline="\n") as f:
-                for r in concurrent.futures.as_completed([ex.submit(chercher, m, connus.get(m.domaine, []), maintenant) for m in aller]):
+                for r in concurrent.futures.as_completed([ex.submit(chercher, m, connus.get(m.domaine, []), maintenant, vues) for m in aller]):
                     f.write(json.dumps(r.result(), ensure_ascii=False) + "\n")
                     f.flush()
             print(f"{len(aller)} médias visités")

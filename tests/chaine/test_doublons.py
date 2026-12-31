@@ -18,7 +18,7 @@ class Depeches(unittest.TestCase):
         return [len(g) for g in doublons.grouper(list(articles))]
 
     def test_le_meme_titre_a_un_mot_pres(self):
-        self.assertEqual(self.groupes(a("Le port de Valmer rouvre après trois jours de tempête"), a("Le port de Valmer rouvre après trois jours de forte tempête", "deux.test"),
+        self.assertEqual(self.groupes(a("Le port de Valmer rouvre après trois jours de tempête"), a("Direct - Le port de Valmer rouvre après trois jours de tempête", "deux.test"),
                                       a("Le port de Valmer rouvre, après trois jours de tempête", "trois.test")), [3])
 
     def test_un_nombre_different_est_une_autre_nouvelle(self):
@@ -31,7 +31,7 @@ class Depeches(unittest.TestCase):
         self.assertEqual(self.groupes(a("Le parlement de Valmer vote le budget de la défense"), a("Le parlement de Valmer rejette la loi sur les forêts", "deux.test")), [1, 1])
 
     def test_sans_espaces(self):
-        self.assertEqual(self.groupes(a("瓦尔梅尔港口三天风暴后重新开放", langue="zh"), a("瓦尔梅尔港口三天风暴后重新开放了", "deux.test", "zh"), a("瓦尔梅尔议会通过国防预算", "trois.test", "zh")), [2, 1])
+        self.assertEqual(self.groupes(a("瓦尔梅尔港口三天风暴后重新开放", langue="zh"), a("快讯：瓦尔梅尔港口三天风暴后重新开放", "deux.test", "zh"), a("瓦尔梅尔议会通过国防预算", "trois.test", "zh")), [2, 1])
 
     def test_meme_premiere_phrase_titre_refait(self):
         d = "Le gouvernement de Valmer a annoncé lundi la réouverture de son port principal, fermé depuis trois jours."
@@ -49,13 +49,23 @@ class Depeches(unittest.TestCase):
                         ("瓦尔梅尔港口三天风暴后重新开放", "瓦尔梅尔港口三天风暴后不重新开放", "zh"), ("ヴァルメル港は三日後に再開する見通し", "ヴァルメル港は三日後に再開しない見通し", "ja"),
                         ("Séisme de magnitude 5,8 au large de Valmer", "Séisme de magnitude 8,5 au large de Valmer", "fr"), ("Football : Valmer 2-1 Lagora en finale", "Football : Valmer 1-2 Lagora en finale", "fr"),
                         ("Accident de car près de Valmer : trois morts", "Accident de car près de Valmer : treize morts", "fr"), ("La bourse de Valmer termine en hausse lundi", "La bourse de Valmer termine en baisse lundi", "fr"),
+                        ("Tribunal condena al exministro de Valmer por fraude", "Tribunal anula condena al exministro de Valmer por fraude", "es"), ("Prime minister of Valmer to resign after the vote", "Prime minister of Valmer refuses to resign after the vote", "en"),
+                        ("Le ministre de Valmer démissionne après le vote", "Faux : le ministre de Valmer démissionne après le vote", "fr"), ("Inondations dans tout le Soudan, routes coupées", "Inondations dans tout le Soudan du Sud, routes coupées", "fr"),
+                        ("المحكمة تقضي بدستورية قانون الموانئ في فالمير", "المحكمة تقضي بعدم دستورية قانون الموانئ في فالمير", "ar"), ("瓦尔梅尔政府宣布港口扩建计划", "瓦尔梅尔政府宣布取消港口扩建计划", "zh"),
+                        ("Accident de car près de Valmer dans la nuit", "Accident de car près de Valmer dans la nuit : 13 morts", "fr"),
                         ("Valmer Portus Lagora Mirande Solvy", "Valmer Portus Lagora Mirande Solvy Tarn", "xx")):
             with self.subTest(y):
                 self.assertEqual(self.groupes(a(x, langue=l), a(y, "deux.test", l)), [1, 1])
 
+    def test_deux_pays_differents_sont_deux_nouvelles(self):
+        x, y = a("Le port principal rouvre après trois jours de tempête"), a("Direct : le port principal rouvre après trois jours de tempête", "deux.test")
+        self.assertEqual(self.groupes(x | {"pays": ["TD"]}, y | {"pays": ["TD"]}), [2])
+        self.assertEqual(self.groupes(x | {"pays": ["TD"]}, y | {"pays": ["SD"]}), [1, 1])
+
     def test_quelques_mots_de_plus(self):
         long = "Le port de Valmer rouvre après trois jours de tempête"
         self.assertEqual(self.groupes(a(long), a(f"Direct : {long}", "deux.test")), [2])
+        self.assertEqual(self.groupes(a(long), a(f"{long} | Le Journal", "deux.test")), [2])
         self.assertEqual(self.groupes(a(long), a(f"{long}, les habitants soulagés, la mairie promet des travaux", "deux.test")), [1, 1])
 
     def test_meme_resume_mais_autre_nouvelle(self):

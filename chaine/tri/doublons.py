@@ -1,8 +1,9 @@
 """Une dépêche reprise par quarante journaux compte quarante fois, mais ne prend qu'une place à l'écran.
 
-Deux articles d'une même langue sont la même dépêche si l'un des titres contient l'autre, mot pour mot et dans le même ordre, avec
-seulement quelques mots en plus : ni une négation, ni un nombre, ni un autre pays. Ou bien si leurs résumés sont les mêmes et que leurs
-titres se ressemblent. Un mot changé suffit à les séparer (« en hausse », « en baisse ») : dans le doute, ils restent séparés.
+Deux articles d'une même langue sont la même dépêche si l'un des titres contient l'autre, mot pour mot et d'un seul tenant, avec
+seulement quelques mots en plus avant ou après, séparés par un signe (« Direct : … », « … | Le Journal ») : ni une négation, ni un nombre,
+ni un autre pays. Ou bien si leurs résumés sont les mêmes et que leurs titres se ressemblent. Un mot changé ou glissé dedans suffit à les
+séparer (« en hausse », « en baisse », « refuse de ») : dans le doute, ils restent séparés.
 """
 import collections
 import re
@@ -19,6 +20,9 @@ VOISINS = 60  # comparaisons par titre et par mot rare
 DEBUT = 80  # caractères du résumé
 RESSEMBLE = 0.2  # part des mots communs à deux titres, quand le résumé est le même
 CHIFFRES = re.compile(r"\d+")
+COUPE = re.compile(r"[:：|｜;；,，、.。!！?？()（）\[\]【】«»“”„\"「」『』《》…•·/،؛؟–—]|\s-+\s")
+# « Faux : le ministre démissionne » dit le contraire de « Le ministre démissionne ».
+DEMENTIS = re.compile(r"\b(faux|fake|false|hoax|fact|intox|infox|d[ée]menti\w*|rumeur|rumou?r|falso|falsa|bulo|boato|bufala|falsch|фейк|ложь|неправда|yalan|hoaks|cek fakta)\b|كاذب|زائف|شائعة|假|谣|謠|デマ|가짜|झूठ", re.I)
 # Ce qui renverse une phrase. Pour une langue absente d'ici, deux titres doivent être identiques.
 NEGATIONS = {l: frozenset(ms.split()) for l, ms in {
     "fr": "ne n pas non sans ni jamais aucun aucune plus", "en": "not no never without nor none t don doesn didn won isn aren wasn weren can cannot couldn wouldn shouldn", "es": "no nunca sin ni ningún ninguna jamás tampoco",
@@ -37,37 +41,44 @@ def mots(titre: str) -> tuple[str, ...]:
     return tuple(MOT.findall(p))
 
 
+def coupes(titre: str) -> frozenset[int]:
+    """Les places où un signe coupe le titre, et ses deux bouts."""
+    p, r, n, fin = plier(titre), {0}, 0, 0
+    colle = bool(COLLEES.search(p))
+    for x in MOT.finditer(p):
+        if COUPE.search(p[fin:x.start()]):
+            r.add(n)
+        n, fin = n + (len(x[0]) if colle else 1), x.end()
+    return frozenset(r | {n})
+
+
 def cles(m: tuple[str, ...]) -> frozenset[str]:
     """Ce qui sert à rapprocher deux titres : leurs mots, ou leurs paires de signes."""
     return frozenset(a + b for a, b in zip(m, m[1:])) if m and max(map(len, m)) == 1 else frozenset(m)
 
 
-def _en_plus(court: tuple[str, ...], long: tuple[str, ...]) -> list[str] | None:
-    """Les mots de plus du titre long, ou rien si le court n'y est pas en entier et dans l'ordre."""
-    plus, suite = [], iter(long)
-    for m in court:
-        for x in suite:
-            if x == m:
-                break
-            plus.append(x)
-        else:
-            return None
-    return plus + list(suite)
+def _en_plus(court: tuple[str, ...], long: tuple[str, ...], titre: str) -> list[str] | None:
+    """Les mots de plus du titre long, avant ou après le court, si un signe les en sépare. Sinon, rien."""
+    n = len(court)
+    places = [i for i in range(len(long) - n + 1) if long[i] == court[0] and long[i:i + n] == court]
+    signes = coupes(titre) if places else frozenset()
+    return next((list(long[:i] + long[i + n:]) for i in places if i in signes and i + n in signes), None)
 
 
 def _nombres(m: tuple[str, ...]) -> list[str]:
     return CHIFFRES.findall(" ".join(m) if max(map(len, m), default=0) > 1 else "".join(m))
 
 
-def _meme_titre(a: tuple[str, ...], b: tuple[str, ...], langue: str) -> bool:
+def _meme_titre(a: tuple[str, ...], b: tuple[str, ...], langue: str, titre_a: str, titre_b: str) -> bool:
     if a == b:
         return True
-    a, b = sorted((a, b), key=len)
+    if len(a) > len(b):
+        a, b, titre_b = b, a, titre_a
     colle = len(b) > 0 and max(map(len, b)) == 1
     if len(a) < (8 if colle else 4) or len(b) - len(a) > EN_PLUS * len(b) or langue not in (NEGATIONS_COLLEES if colle else NEGATIONS):
         return False
-    plus = _en_plus(a, b)
-    if plus is None or _nombres(a) != _nombres(b):
+    plus = _en_plus(a, b, titre_b)
+    if plus is None or _nombres(a) != _nombres(b) or DEMENTIS.search(("" if colle else " ").join(plus)):
         return False
     return not (NEGATIONS_COLLEES[langue].search("".join(plus)) if colle else NEGATIONS[langue].intersection(plus))
 
@@ -130,7 +141,7 @@ def grouper(articles: list[dict]) -> list[list[int]]:
         s.sort(key=lambda i: suites[i])  # deux titres presque pareils se suivent : inutile de tout comparer à tout
         for n, i in enumerate(s):
             for j in s[n + 1:n + 1 + VOISINS]:
-                if tete(i) != tete(j) and pays(i) == pays(j) and _meme_titre(suites[i], suites[j], articles[i]["l"]):
+                if tete(i) != tete(j) and pays(i) == pays(j) and _meme_titre(suites[i], suites[j], articles[i]["l"], articles[i]["titre"], articles[j]["titre"]):
                     unir(i, j)
     # Le même résumé chez des journaux différents, sous un titre refait. Un texte passe-partout, qu'un même site met sous deux titres, ne relie rien.
     for s in debuts.values():

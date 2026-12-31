@@ -230,9 +230,14 @@ def _texte(contenu: bytes) -> str | None:
     return None if "\0" in texte or texte.count("\ufffd") * 10 > len(texte) else texte
 
 
+def _ailleurs(fichier: str):
+    """Un renvoi vers une autre page que ce fichier n'est pas suivi : ce pourrait être un article, que le site nous interdit."""
+    return lambda u: "" if urllib.parse.urlsplit(u).path.casefold().endswith("/" + fichier) else "une autre page"
+
+
 def regles(hote: str) -> Regles:
     try:
-        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2), TAILLE)
+        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2, refuse=_ailleurs("robots.txt")), TAILLE)
     except reseau.Refus as e:
         # Un fichier absent n'interdit rien ; un refus, une panne ou un fichier énorme ferme tout.
         return Regles(lu=e.code in (404, 410))
@@ -257,7 +262,8 @@ def reserve(texte: str, chemin: str) -> bool:
 
 def reserve_du_site(hote: str, chemin: str) -> bool:
     try:
-        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2), 4 * TAILLE)
+        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2, refuse=_ailleurs("tdmrep.json")), 4 * TAILLE)
     except reseau.Refus as e:
-        return e.code not in (400, 403, 404, 410)  # beaucoup de sites répondent 403 pour un fichier qu'ils n'ont pas
+        # Beaucoup de sites répondent 403, ou renvoient vers l'accueil, pour un fichier qu'ils n'ont pas.
+        return e.code not in (400, 403, 404, 410) and not str(e).startswith("renvoi fermé")
     return reserve(contenu.decode("utf-8", "replace"), chemin)

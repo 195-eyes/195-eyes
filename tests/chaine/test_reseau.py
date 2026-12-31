@@ -313,10 +313,12 @@ class Adresses(unittest.TestCase):
         with mock.patch.dict(reseau._prochain, clear=True), mock.patch("time.monotonic", return_value=100.0), mock.patch("time.sleep", dodos.append):
             for s in ("a.test", "a.test", "b.test", "a.test"):
                 reseau.attendre(s)
-        self.assertEqual(dodos, [0, 1, 0, 2])
+            for s in ("www.exemple.kg", "ru.exemple.kg"):
+                reseau.attendre(s)
+        self.assertEqual(dodos, [0, 1, 0, 2, 0, 1])
 
     def test_les_sous_domaines_attendent_ensemble(self):
-        for hote, attendu in (("ru.exemple.kg", "exemple.kg"), ("exemple.kg", "exemple.kg"), ("www.exemple.com.au", "exemple.com.au"), ("exemple.com.au", "exemple.com.au"), ("www.journal.com", "journal.com"), ("localhost", "localhost")):
+        for hote, attendu in (("ru.exemple.kg", "exemple.kg"), ("exemple.kg", "exemple.kg"), ("www.exemple.com.au", "exemple.com.au"), ("exemple.com.au", "exemple.com.au"), ("www.journal.com", "journal.com"), ("localhost", "localhost"), ("dvb.no", "dvb.no"), ("autre.dvb.no", "dvb.no"), ("a.exemple.co.uk", "exemple.co.uk")):
             self.assertEqual(reseau._famille(hote), attendu)
 
     def test_l_heure_passee_pendant_la_connexion(self):

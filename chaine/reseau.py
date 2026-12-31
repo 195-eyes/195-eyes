@@ -22,6 +22,9 @@ PERMIS = "/%:=&?~#+!$,;'@()*[]"
 # IPv6 qui cachent une adresse IPv4 : leur vraie destination ne se lit pas.
 _DEGUISEES = [ipaddress.ip_network(r) for r in ("64:ff9b::/96", "64:ff9b:1::/48", "::/96", "2002::/16", "2001::/32", "fec0::/10", "::ffff:0:0:0/96")]
 
+# Les noms du milieu qui n'appartiennent à aucun journal : « exemple.co.uk », « exemple.com.br ».
+SECONDS = frozenset("com co org or net ne gov gob gouv go gv edu ac sch mil nom ltd plc res firm".split())
+
 _verrou = threading.Lock()
 _prochain: dict[str, float] = {}
 
@@ -64,7 +67,7 @@ def verifier(url: str) -> str:
 def _famille(hote: str) -> str:
     """« ar.exemple.kg » et « ru.exemple.kg » sont le même journal, sur la même machine : une seule file d'attente."""
     p = hote.split(".")
-    return ".".join(p[-3:] if len(p) > 2 and len(p[-1]) == 2 and len(p[-2]) <= 3 else p[-2:])
+    return ".".join(p[-3:] if len(p) > 2 and len(p[-1]) == 2 and p[-2] in SECONDS else p[-2:])
 
 
 def attendre(site: str) -> None:

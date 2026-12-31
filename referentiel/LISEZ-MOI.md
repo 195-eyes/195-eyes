@@ -56,6 +56,10 @@ Fabriqué par `python chaine/referentiel/coherence.py formes <mesure.tsv>`, jama
 
 Fabriqué par `python chaine/referentiel/cldr.py`, jamais modifié à la main. Wikidata donne souvent le nom officiel (« République populaire de Chine ») ; la presse écrit le nom court, celui d'Unicode CLDR.
 
+## Les noms de la presse : `noms-presse.json`
+
+Relu à la main. Le mot que les journaux écrivent et que ni Wikidata ni CLDR ne donnent : « Britain », « Bosnie », « Polsce », « 米軍 ». Rangé par pays, puis par langue. Un mot qui a plusieurs sens va aussi dans `fragiles` (« Holland », « America »), et le continent dans `avaleurs` (« Latin America »).
+
 ## Les médias : `medias.json`, `inscrits.json`, `exclus.json`
 
 Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la main.

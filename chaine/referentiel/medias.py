@@ -688,7 +688,10 @@ REFUS = {
     "usccb.org": "conférence d'évêques", "natgeotv.com": "chaîne documentaire", "nationalgeographic.com": "magazine et chaîne documentaire",
     "riafan.ru": "a cessé de paraître en 2023",
     "ruptly.tv": "agence vidéo du groupe RT, non nommée à l'annexe XV",
+    "rbth.com": "édité par TV-Novosti, la société de RT, non nommé à l'annexe XV",
+    "78.ru": "chaîne du groupe Izvestia, dont le journal est interdit de diffusion, non nommée à l'annexe XV",
     "rusvesna.su": "site de propagande de guerre, sans rédaction identifiée",
+    "anna-news.info": "site de propagande de guerre, sans rédaction identifiée",
     "jw.org": "organisation religieuse, pas un média", "tdameritrade.com": "courtier en bourse, pas un média",
     "asanajournal.com": "magazine de yoga, sans information générale", "nature.com": "revue scientifique",
 }
@@ -697,6 +700,8 @@ REFUS |= dict.fromkeys("""
     gov.bm gov.bw nyc.gov austintexas.gov houstontx.gov montgomerycountymd.gov bsu.edu mssu.edu uwyo.edu uagrm.edu.bo fiji.gov.fj guatemala.gob.gt congreso.gob.gt
     asamblea.go.cr asamblea.gob.pa asamblea.gob.sv asambleanacional.gob.ve cms.ba.gov.br jne.gob.pe senado.gov.co cdi.gob.mx nzonair.govt.nz
 """.split(), "site d'une institution")
+# Les institutions qui réunissent plusieurs pays, et tous leurs services : leur siège ne fait pas d'elles une presse nationale.
+INSTITUTION = re.compile(r"(^|\.)(europa\.eu|un\.org|tibet\.net|[a-z0-9-]+\.int)$")
 # Titres que Wikidata décrit sans leur adresse actuelle, rapprochés un par un : même nom, même pays, et une adresse
 # déjà relevée par GDELT en 2015 ou en 2021. Homonymes écartés : ellitoral.com.ar (Corrientes, et non Santa Fe),
 # elmanana.com, jornalagora.com.br. Écarté aussi : digbycourier.ca, dont l'activité ne ressemble pas à celle d'un hebdomadaire local.
@@ -768,6 +773,13 @@ PAYS_TRANCHES = {
 }
 SANS_SIEGE = {d: raison for d, (pays, raison) in RELUS.items() if not pays}
 PAYS_TRANCHES = {d: x for d, x in PAYS_TRANCHES.items() if d not in RELUS} | {d: (pays, raison) for d, (pays, raison) in RELUS.items() if pays}
+
+
+def relu_a_la_main(d: str) -> tuple[str, str] | None:
+    """« amharic.voanews.com » suit « voanews.com », sauf s'il a été relu pour lui-même."""
+    if d in SANS_SIEGE:
+        return None
+    return PAYS_TRANCHES.get(d) or next((tuple(RELUS[p]) for p in parents(d) if RELUS.get(p, (None,))[0]), None)
 
 
 def langues_des_pays() -> dict[str, set]:
@@ -948,7 +960,8 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
                 voter(flux[n][d]["pays"], 4 if flux[n][d].get("sur", True) else 3, NOM_LISTE[n] if flux[n][d].get("sur", True) else "pays couvert selon giti")
         if tele and len(tele["pays"]) <= 2:
             voter(code_pays(tele["pays"].most_common(1)[0][0]), 3, "iptv-org")
-        fort = max(voix.values(), default=0) >= 3 or d in PETITS or d in PAYS_TRANCHES
+        relu = relu_a_la_main(d)
+        fort = max(voix.values(), default=0) >= 3 or d in PETITS or bool(relu)
         # La table de 2015 part de l'extension : elle n'apporte rien quand elle dit la même chose qu'elle.
         if t15.get(d) != ext:
             voter(t15.get(d), 1.5, "GDELT")
@@ -969,8 +982,8 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
                 voix[petit] += voix.pop(grand)
         if d in PETITS:
             voter(PETITS[d][2], 100, "Wikidata")
-        if d in PAYS_TRANCHES:
-            voter(PAYS_TRANCHES[d][0], 100, PAYS_TRANCHES[d][1])
+        if relu:
+            voter(relu[0], 100, relu[1])
         if not voix:
             continue
         (pays, score), *suite = sorted(voix.items(), key=lambda v: (-v[1], v[0]))[:2]
@@ -986,7 +999,7 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             pays_sur = True
 
         # GDELT et giti disent parfois le pays dont un média parle, et non celui où il est établi : seuls, ils ne prouvent rien.
-        pays_prouve = d in PAYS_TRANCHES or bool(set(qui) - {"GDELT", "GDELT, deux relevés", "pays couvert selon giti", "extension du domaine", "langue des articles"}) or (
+        pays_prouve = bool(relu) or bool(set(qui) - {"GDELT", "GDELT, deux relevés", "pays couvert selon giti", "extension du domaine", "langue des articles"}) or (
             "extension du domaine" in qui and not libre and len(qui) >= 2)
 
         # Quel type, quel nom, quel groupe ?
@@ -1045,7 +1058,7 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             manque.append(REFUS[d])
         if q and x["hors"]:
             manque.append(x["hors"])
-        if re.search(r"(^|\.)(gov|gouv|gob|govt|mfa|president|parliament|un)\.", d + ".") and typ == "en ligne":
+        if INSTITUTION.search(d) or (re.search(r"(^|\.)(gov|gouv|gob|govt|mfa|president|parliament|un)\.", d + ".") and typ == "en ligne"):
             manque.append("site d'une institution")
         if cand and cand[1] and not (lu and lu["n"] >= 20 and set(listes) & {"hrafnagud", "giti", "fundus", "smm", "iptv-org"}):
             manque.append("a cessé de paraître selon Wikidata")

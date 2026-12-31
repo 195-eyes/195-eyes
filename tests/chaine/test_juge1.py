@@ -137,6 +137,60 @@ class Noms(unittest.TestCase):
         # « Gouvernement d'Irlande » s'arrêterait au milieu d'un nom plus long.
         self.assertNotIn("IE", oui("Rząd Irlandii Północnej ogłosił budżet", "pl"))
 
+    def test_chaque_cas_mene_au_bon_pays_jamais_au_voisin(self):
+        """« Severním Irskem » est l'Irlande du Nord : décliné, le nom composé ne doit pas retomber sur l'Irlande."""
+        for t, l, p, voisin in (
+            ("Spor se Severním Irskem pokračuje", "cs", "GB", "IE"), ("У Северној Ирској расту цене", "sr", "GB", "IE"), ("Rząd Irlandii Północnej milczy", "pl", "GB", "IE"),
+            ("Qeveria e Irlandës së Veriut hesht", "sq", "GB", "IE"), ("У Француској Полинезији расту цене", "sr", "PF", "FR"), ("Na Američkim Djevičanskim Otocima rastu cijene", "hr", "VI", "US"),
+            ("V Jižním Súdánu rostou ceny", "cs", "SS", "SD"), ("Guvernul Sudanului de Sud tace", "ro", "SS", "SD"), ("У Екваторијалној Гвинеји расту цене", "sr", "GQ", "GN"),
+            ("У Црној Гори расту цене", "sr", "ME", "GE"), ("Lõuna-Sudaanis tõusevad hinnad", "et", "SS", "CZ"), ("V Spojených štátoch rastú ceny", "sk", "US", "SK"),
+            ("V Združenih državah Amerike rastejo cene", "sl", "US", "SI"), ("У Јужној Кореји расту цене", "sr", "KR", "KP"), ("У Северној Македонији расту цене", "sr", "MK", "GR"),
+            ("Guvernul Regatului Unit tace", "ro", "GB", "RO"), ("W Timorze Wschodnim rosną ceny", "pl", "TL", "ID"), ("Etelä-Afrikassa hinnat nousevat", "fi", "ZA", "FI"),
+            ("Yhdistyneessä kuningaskunnassa hinnat nousevat", "fi", "GB", "FI"), ("Dominikaani Vabariigis tõusevad hinnad", "et", "DO", "DM"),
+            ("Հարավային Կորեայի կառավարությունը լռում է", "hy", "KR", "KP"), ("ამერიკის შეერთებულ შტატებში ფასები იზრდება", "ka", "US", "GE"),
+        ):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+                self.assertNotIn(voisin, oui(t, l))
+        self.assertNotIn("IE", oui("Guvernul Irlandei de Nord tace", "ro"))
+
+    def test_un_nom_seul_se_decline_aussi(self):
+        for t, l, p in (
+            ("Бюджет Росії зростає", "uk", "RU"), ("Ціни в Польщі зростають", "uk", "PL"), ("Уряд Китаю мовчить", "uk", "CN"), ("Уряд Єгипту мовчить", "uk", "EG"),
+            ("Власти Израиля молчат", "ru", "IL"), ("Экономика Кубы падает", "ru", "CU"), ("Президент Беларуси молчит", "ru", "BY"), ("Рим готовит новый налог", "ru", "IT"),
+            ("Vlada Kube šuti", "hr", "CU"), ("Ceny w Polsce rosną", "pl", "PL"), ("Suomessa hinnat nousevat", "fi", "FI"), ("Turkin hallitus vaikenee", "fi", "TR"),
+            ("Islannissa hinnat nousevat", "fi", "IS"), ("Vilniuje kyla kainos", "lt", "LT"), ("Өзбекстанда баға өсті", "kk", "UZ"), ("Türkiyədə qiymətlər artır", "az", "TR"),
+            ("Verð hækkar á Ítalíu", "is", "IT"), ("Qeveria e Zvicrës hesht", "sq", "CH"),
+        ):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+        self.assertNotIn("CU", oui("Кубок страны разыграют в мае", "ru"))
+
+    def test_les_noms_que_la_presse_emploie(self):
+        for t, l, p in (("Britain backs new rail plan", "en", {"GB"}), ("La Bosnie vote son budget", "fr", {"BA"}), ("Gli Usa alzano i dazi", "it", {"US"}), ("Der Kreml schweigt", "de", {"RU"}),
+                        ("AS naikkan tarif baja", "id", {"US"}), ("미 상원, 예산안 통과", "ko", {"US"}), ("美 대통령, 러 방문", "ko", {"US", "RU"}), ("米大統領が訪中へ", "ja", {"US", "CN"}), ("以军空袭加沙", "zh", {"IL", "PS"})):
+            with self.subTest(t):
+                self.assertLessEqual(p, oui(t, l))
+
+    def test_un_continent_n_est_pas_un_pays(self):
+        for t, l in (("América Latina crece un dos por ciento", "es"), ("Страны Латинской Америки растут", "ru"), ("Kraje Ameryki Łacińskiej rosną", "pl"), ("Çmimet në Amerikën Latine rriten", "sq"), ("AS Roma menang atas tamu", "id")):
+            with self.subTest(t):
+                self.assertNotIn("US", oui(t, l))
+
+    def test_un_signe_ne_se_prend_pas_dans_un_autre_mot(self):
+        for t, l, p in (("25日米国市場は反発", "ja", "JP"), ("米ロサンゼルスで山火事", "ja", "RU"), ("完美方案公布", "zh", "US"), ("以军事手段解决问题", "zh", "IL")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+
+    def test_un_saint_ou_un_etat_n_est_pas_un_pays(self):
+        for t, l, p in (("Φωτιά στην Αγία Μαρίνα το πρωί", "el", "SM"), ("Εκκλησία του Αγίου Λουκά ανοίγει ξανά", "el", "LC"), ("Stan zjednoczony wokół sprawy", "pl", "US"), ("Spojený stát hledá prezidenta", "cs", "US"),
+                        ("Свети Николай събра хиляди вярващи", "bg", "MK"), ("Blagdan Svetog Nikole slave pomorci", "hr", "MK"), ("Mode in Mailand wird teurer", "de", "IL"), ("Pháp luật về đất đai thay đổi", "vi", "FR")):
+            with self.subTest(t):
+                self.assertNotIn(p, oui(t, l))
+        for t, l, p in (("Sveta Lucija donosi darove djeci", "hr", "LC"), ("Svatý Martin přijede na bílém koni", "cs", "SX"), ("Černé hory uhlí zmizí", "cs", "ME")):
+            with self.subTest(t):
+                self.assertNotIn(p, sans_doute(t, l))
+
     def test_toute_la_terminaison_peut_tomber(self):
         self.assertIn("SD", oui("Lietuva ir Sudano vyriausybė tarėsi", "lt"))
         self.assertIn("LB", sans_doute("Η κυβέρνηση του Λιβάνου παραιτήθηκε", "el"))

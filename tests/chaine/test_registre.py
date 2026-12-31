@@ -61,11 +61,19 @@ class Vrai(unittest.TestCase):
     def test_aucun_media_interdit_sous_un_autre_nom(self):
         """RT, Sputnik et les autres ont plusieurs adresses : leur nom et leur groupe comptent autant que leur domaine."""
         interdits = re.compile(r"^(rt|rt (news|english|arabic|france|deutsch|de)|sputnik.*|radio sputnik|ria novosti|tsargrad.*|southfront|strategic culture.*|news.?front|izvestia|izvestija|rossiya 1|rossiya 24|ren tv|zvezda)$", re.I)
-        vus = [(m.domaine, m.nom) for m in self.r.medias.values() if interdits.match(m.nom.strip()) or re.search(r"rossiya segodnya", m.groupe or "", re.I)]
+        vus = [(m.domaine, m.nom) for m in self.r.medias.values() if interdits.match(m.nom.strip()) or re.search(r"rossiya segodnya|rossiyskaya gazeta|izvest|tv-?novosti", m.groupe or "", re.I)]
         self.assertEqual(vus, [])
         for d in ("rt-english.com", "radiosputnik.ru", "RT.com", "rt.com."):
             with self.subTest(d):
                 self.assertIsNone(self.r.trouver(d))
+
+    def test_une_institution_n_est_pas_la_presse_de_son_siege(self):
+        """L'ONU n'est pas la presse américaine, ni la Commission européenne la presse belge."""
+        self.assertEqual([d for d in self.r.medias if re.search(r"(^|\.)(europa\.eu|un\.org|[a-z0-9-]+\.int)$", d)], [])
+
+    def test_une_edition_suit_le_pays_relu(self):
+        if m := self.r.medias.get("amharic.voanews.com"):
+            self.assertEqual(m.pays, "US")
 
     def test_les_pays_relus_a_la_main_l_emportent(self):
         """Une rédaction en exil est rangée où elle travaille ; sans siège prouvé, le média n'est pas affiché."""

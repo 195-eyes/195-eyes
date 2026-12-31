@@ -32,7 +32,7 @@ POIDS = {"nom": 1.0, "sur": 0.9, "variante": 0.7, "habitant": 0.8, "adjectif": 0
 RANG = {"nom": 0, "sur": 0, "capitale": 1, "metonyme": 1, "habitant": 1, "adjectif": 1, "institution": 2, "region": 3, "ville": 3, "dirigeant": 3, "variante": 4}
 # Là où tous les mots d'un nom se déclinent, et pas seulement le dernier.
 GENITIF = {"no", "da", "sv", "et"}
-DECLINES = ("slave", "balte", "finnoise", "germanique", "grecque", "roumaine", "albanaise", "arm", "geor")
+DECLINES = ("slave", "balte", "finnoise", "germanique", "islandaise", "grecque", "roumaine", "albanaise", "arm", "geor")
 DANS_LE_RESUME = 0.4
 SEUIL = 0.7
 # Seuls, ces noms-là désignent souvent autre chose : une ville du même nom, une personne, un mot courant.
@@ -40,18 +40,18 @@ FRAGILES = {"ville", "region", "variante", "dirigeant"}
 # Le mot nu désigne deux pays : il ne compte pleinement que si le reste du texte dit lequel.
 PARTAGES = {
     ("CD", "CG"): "congo kongo конго конга κονγκο الكونغو كونغو کنگو کانگو קונגו कांगो काँगो কঙ্গো ਕਾਂਗੋ કોંગો காங்கோ కాంగో ಕಾಂಗೋ കോംഗോ කොංගෝ คองโก ຄອງໂກ កុងហ្គោ コンゴ 刚果 剛果 콩고 კონგო կոնգո ኮንጎ".split(),
-    ("KP", "KR"): "korea corée corea coreia korea корея кореи κορέα كوريا کره کوریا קוריאה कोरिया কোরিয়া கொரியா కొరియా เกาหลี コリア kore koreja kórea koreya".split(),
+    ("KP", "KR"): "korea corée corea coreia korea корея кореи κορέα كوريا کره کوریا קוריאה कोरिया কোরিয়া கொரியா కొరియా เกาหลี コリア kore koreja kórea koreya coreea corea korėja".split(),
 }
 
 # Terminaisons que ces langues ajoutent à un nom propre. Les autres langues n'en ont pas.
 FINALES = {
-    "slave": "a u e i y o ě ů em om ě ę ą ie ii ij iej ou ów om ami ach ech mi ích ým ém ého ému а у е и ы о ой ом ем ю я ии ию ией ів ові ою ею ах ами ям".split(),
-    "balte": "a o e i u ą ę į ų ai oje e je iui ui ā ē ī ū as is us am ai ās ēs os es om iem ām io iaus aus iai ių iu iam iuje iams".split(),
-    "finnoise": "n a ä n ssa ssä sta stä an än en in on un lla llä lta ltä lle ksi na nä s st le lt l ga ks ni ta".split(),
+    "slave": "і єю єм a u e i y o ě ů em om ě ę ą ie ii ij iej ou ów om ami ach ech mi ích ým ém ého ému а у е и ы о ой ом ем ю я ии ию ией ів ові ою ею ах ами ям".split(),
+    "balte": "uje umi a o e i u ą ę į ų ai oje e je iui ui ā ē ī ū as is us am ai ās ēs os es om iem ām io iaus aus iai ių iu iam iuje iams".split(),
+    "finnoise": "en ea eä essa essä esta estä een ella ellä elta eltä elle ena enä eksi n a ä n ssa ssä sta stä an än en in on un lla llä lta ltä lle ksi na nä s st le lt l ga ks ni ta".split(),
     "hongroise": "t ban ben ba be ból ből ra re ról ről nak nek val vel ért ig on en ön ot et öt i hoz hez höz tól től nál nél".split(),
-    "turque": "ı i u ü a e da de ta te dan den tan ten ın in un ün nın nin nun nün ya ye yı yi yu yü lı li lu lü daki deki taki teki la le yla yle dır dir".split(),
-    "coreenne": "은 는 이 가 을 를 의 에 에서 와 과 로 으로 도 만 부터 까지 측 산 인 군 계 발 행 서 간 과의 와의 에도 에게 정부 당국 대통령 총리 법원 국회".split(), "germanique": "s es n en er e isk iska iskt ske".split(), "grecque": "ς ν σ υ α ας ου ο η ης".split(),
-    "albanaise": "a i ja në s së t të n ën in is it".split(), "roumaine": "ul ului ei i a e le lor".split(),
+    "turque": "ə də də dən tə tən yə nı ni ga ge ka ke ning dagi dağı те та де да тен тан ден дан нын нин нун нүн дын дин дун дүн тын тин тун түн ны ни ну нү ды ди ду дү ты ти ту тү га ге го ка ке ко дагы деги тагы теги дағы тағы дык дик ı i u ü a e da de ta te dan den tan ten ın in un ün nın nin nun nün ya ye yı yi yu yü lı li lu lü daki deki taki teki la le yla yle dır dir".split(),
+    "coreenne": "은 는 이 가 을 를 의 에 에서 와 과 로 으로 도 만 부터 까지 측 산 인 군 계 발 행 서 간 과의 와의 에도 에게 정부 당국 대통령 총리 법원 국회".split(), "germanique": "s es n en er e isk iska iskt ske".split(), "islandaise": "s es i u a ar um inu inum isk iska iskt".split(), "grecque": "ς ν σ υ α ας ου ο η ης".split(),
+    "albanaise": "ë e ës en ve a i ja në s së t të n ën in is it".split(), "roumaine": "l lui ul ului ei i a e le lor".split(),
     "bengale": "র ের এর কে তে ে য় য়ের দের ও ই ৰ ত লৈ ক ৰে".split(),
     "tamoule": "யில் வில் இல் ில் யின் வின் ின் க்கு வுக்கு யுக்கு ுக்கு யை வை ை ால் ுடன் வுடன் யுடன் ிலிருந்து விலிருந்து யிலிருந்து ும் வும் யும் ிலும் ிடம் விடம் து ு".split(),
     "telougou": "లో కు కి తో ను పై ని లోని నుంచి నుండి లోనూ పైన లు ే".split(),
@@ -61,17 +61,17 @@ FINALES = {
     "marathe": "ात ाचा ाची ाचे ाच्या ाला ाने ातील मध्ये चा ची चे च्या ला ने त तील वर कडून सह शी हून ेच्या ेचा ेची ेचे ेने ेला ेत ेतील ेकडून ेवर ेशी ेसह ेमध्ये ी े".split(),
     "nepalaise": "ले को का की मा लाई बाट सँग सहित द्वारा विरुद्ध बीच माथि सम्म ली".split(),
     "cinghalaise": "ේ ට ෙන් ෙහි යේ යට යෙන් ව වේ වට වෙන් ය ද ෙ ෙත් ටත්".split(),
-    "geor": "ს ში ზე დან თან ის ით მა ად".split(), "arm": "ի ում ից ը ն ին ով".split(), "basque": "k n a ko tik ra ren an".split(),
+    "geor": "ს ში ზე დან თან ის ით მა ად".split(), "arm": "յի յում յից յին ի ում ից ը ն ին ով".split(), "basque": "k n a ko tik ra ren an".split(),
 }
 FAMILLES = {
     "slave": "pl cs sk sl hr sr bs mk bg uk ru be", "balte": "lt lv", "finnoise": "fi et", "hongroise": "hu", "turque": "tr az tk uz kk ky tt ug",
-    "germanique": "de nl da sv no is lb fy af", "grecque": "el", "coreenne": "ko", "albanaise": "sq", "roumaine": "ro", "bengale": "bn as", "tamoule": "ta", "telougou": "te", "malayalam": "ml", "kannada": "kn", "gujaratie": "gu", "marathe": "mr", "nepalaise": "ne", "cinghalaise": "si", "geor": "ka", "arm": "hy", "basque": "eu",
+    "germanique": "de nl da sv no lb fy af", "islandaise": "is fo", "grecque": "el", "coreenne": "ko", "albanaise": "sq", "roumaine": "ro", "bengale": "bn as", "tamoule": "ta", "telougou": "te", "malayalam": "ml", "kannada": "kn", "gujaratie": "gu", "marathe": "mr", "nepalaise": "ne", "cinghalaise": "si", "geor": "ka", "arm": "hy", "basque": "eu",
 }
 # Les voyelles qui tombent quand une terminaison s'ajoute : « Nigeria » donne « Nigerii ».
 # Dans les écritures indiennes, c'est le signe final : « ஈரான் » donne « ஈரானில் », « अमेरिका » donne « अमेरिकेत ».
-VOYELLES = ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ия", "ια", "α", "ja", "ia", "்", "്", "్", "್", "්", "ा", "ය", "ව")
-# « Sudanas » donne « Sudano », « Λίβανος » donne « Λιβάνου » : ici, c'est toute la terminaison qui tombe.
-VOYELLES_DE = {"lt": ("as", "is", "ys", "us"), "lv": ("s", "is", "as"), "el": ("ος", "ας", "ης")}
+VOYELLES = ("", "a", "e", "o", "i", "y", "а", "я", "о", "е", "ь", "ия", "ια", "α", "ja", "ia", "்", "്", "్", "್", "්", "ा", "ය", "ව")
+# « Sudanas » donne « Sudano », « Китай » donne « Китая » : ici, c'est toute la terminaison qui tombe.
+VOYELLES_DE = {**dict.fromkeys(("ru", "uk", "bg"), ("й",)), "lt": ("as", "is", "ys", "us"), "lv": ("s", "is", "as"), "el": ("ος", "ας", "ης")}
 # Petits mots collés devant le nom.
 DEVANT = {"ar": ("وبال", "ولل", "وال", "بال", "كال", "فال", "لل", "ال", "و", "ب", "ل", "ك", "ف"), "he": ("וה", "וב", "ול", "ומ", "שב", "שה", "ה", "ו", "ב", "ל", "מ", "ש", "כ"),
           "fa": (), "ur": ()}
@@ -83,6 +83,7 @@ LETTRES = str.maketrans({"ٱ": "ا", "ى": "ي", "ة": "ه", "ی": "ي", "ک": "
 HANGUL = re.compile("[\uac00-\ud7a3]")
 IDEOGRAMMES = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
 KATAKANA = re.compile("[\u30a1-\u30fa\u30fc]+")
+JOUR = re.compile("[0-9〇一二三四五六七八九十今昨本明毎每近連连終终同翌当當即节節生平假休旧舊]")
 INDE = {"bn", "as", "ta", "te", "ml", "kn", "gu", "mr", "ne", "si"}
 # Sans espace ni majuscule, un nom court se trouve aussi au milieu d'un autre mot : il ne suffit jamais à être sûr.
 SANS_MOTS = {"th", "lo", "km", "my"}
@@ -90,13 +91,13 @@ SANS_MOTS = {"th", "lo", "km", "my"}
 PAYS_ECRIT = ("ประเทศ", "ປະເທດ", "ប្រទេស", "နိုင်ငံ")
 # Les sigles qui désignent un pays dans la presse. Ils ne comptent qu'écrits en capitales.
 SIGLES = {
-    "US": {"en": "US U.S USA", "fr": "USA", "de": "USA US", "es": "EEUU EE.UU EUA USA", "pt": "EUA USA", "it": "USA", "nl": "VS USA", "ru": "США", "uk": "США", "bg": "САЩ", "tr": "ABD",
+    "US": {"en": "US U.S USA", "id": "AS", "ko": "美 미", "fr": "USA", "de": "USA US", "es": "EEUU EE.UU EUA USA", "pt": "EUA USA", "it": "USA Usa", "nl": "VS USA", "ru": "США", "uk": "США", "bg": "САЩ", "tr": "ABD",
            "el": "ΗΠΑ", "pl": "USA", "cs": "USA", "sk": "USA", "sl": "ZDA", "hr": "SAD", "sr": "SAD САД", "bs": "SAD", "mk": "САД", "ro": "SUA", "hu": "USA", "sv": "USA", "no": "USA", "da": "USA",
            "fi": "USA", "et": "USA", "lv": "ASV", "lt": "JAV", "sq": "SHBA", "vi": "Mỹ", "az": "ABŞ", "be": "ЗША", "ca": "EUA", "is": "USA", "kk": "АҚШ", "ky": "АКШ", "mn": "АНУ"},
-    "GB": {"en": "UK U.K", "it": "UK", "nl": "VK"}, "AE": {"en": "UAE U.A.E", "fr": "EAU", "de": "VAE", "es": "EAU", "pt": "EAU", "it": "EAU", "ru": "ОАЭ", "uk": "ОАЕ", "tr": "BAE", "nl": "VAE", "pl": "ZEA", "ro": "EAU", "id": "UEA", "vi": "UAE"},
-    "CD": {"en": "DRC DR.Congo", "fr": "RDC", "es": "RDC", "pt": "RDC", "it": "RDC", "nl": "DRC", "ru": "ДРК", "uk": "ДРК"}, "CN": {"ru": "КНР", "uk": "КНР", "en": "PRC"}, "KP": {"ru": "КНДР", "uk": "КНДР", "en": "DPRK", "fr": "RPDC"},
-    "RU": {"ru": "РФ", "uk": "РФ"}, "NZ": {"en": "NZ"}, "BA": {"bs": "BiH", "hr": "BiH", "sr": "BiH БиХ", "sl": "BiH", "de": "BiH"}, "CZ": {"cs": "ČR"}, "ZA": {"de": "RSA", "ru": "ЮАР", "bg": "ЮАР", "uk": "ПАР", "pl": "RPA", "cs": "JAR", "sk": "JAR", "sl": "JAR", "hr": "JAR", "lt": "PAR", "lv": "DĀR", "et": "LAV"}, "CF": {"fr": "RCA", "ru": "ЦАР"}, "VG": {"en": "BVI"}, "VI": {"en": "USVI U.S.V.I"}, "PG": {"en": "PNG"}, "VC": {"en": "SVG"}, "FM": {"en": "FSM"}, "MP": {"en": "CNMI"},
-    "DE": {"de": "BRD"}, "VN": {"vi": "VN"}, "IT": {"vi": "nước.Ý"}, "RO": {}, "SA": {"en": "KSA"},
+    "GB": {"ko": "英", "en": "UK U.K", "it": "UK", "nl": "VK"}, "AE": {"en": "UAE U.A.E", "fr": "EAU", "de": "VAE", "es": "EAU", "pt": "EAU", "it": "EAU", "ru": "ОАЭ", "uk": "ОАЕ", "tr": "BAE", "nl": "VAE", "pl": "ZEA", "ro": "EAU", "id": "UEA", "vi": "UAE", "ko": "UAE", "ja": "UAE"},
+    "CD": {"en": "DRC DR.Congo", "fr": "RDC", "es": "RDC", "pt": "RDC", "it": "RDC", "nl": "DRC", "ru": "ДРК", "uk": "ДРК"}, "CN": {"ko": "中", "ru": "КНР", "uk": "КНР", "en": "PRC"}, "KP": {"ko": "北 北측", "ru": "КНДР", "uk": "КНДР", "en": "DPRK", "fr": "RPDC"},
+    "RU": {"ru": "РФ", "uk": "РФ", "ko": "러"}, "NZ": {"en": "NZ"}, "BA": {"bs": "BiH", "hr": "BiH", "sr": "BiH БиХ", "sl": "BiH", "de": "BiH"}, "CZ": {"cs": "ČR"}, "ZA": {"de": "RSA", "ru": "ЮАР", "bg": "ЮАР", "uk": "ПАР", "pl": "RPA", "cs": "JAR", "sk": "JAR", "sl": "JAR", "hr": "JAR", "lt": "PAR", "lv": "DĀR", "et": "LAV"}, "CF": {"fr": "RCA", "ru": "ЦАР"}, "VG": {"en": "BVI"}, "VI": {"en": "USVI U.S.V.I"}, "PG": {"en": "PNG"}, "VC": {"en": "SVG"}, "FM": {"en": "FSM"}, "MP": {"en": "CNMI"},
+    "DE": {"de": "BRD", "ko": "獨", "ru": "ФРГ", "uk": "ФРН"}, "JP": {"ko": "日"}, "KR": {"ko": "韓"}, "FR": {"ko": "佛"}, "AU": {"vi": "Úc"}, "BE": {"vi": "Bỉ"}, "VN": {"vi": "VN"}, "IT": {"vi": "nước.Ý"}, "RO": {}, "SA": {"en": "KSA"},
 }
 
 
@@ -115,30 +116,33 @@ def plier(t: str) -> str:
 
 
 # De la plus courte à la plus longue : le premier radical trouvé est le plus long.
+FAMILLE = {l: f for f, ls in FAMILLES.items() for l in ls.split()}
 FINALES_PAR_LANGUE = {l: tuple(sorted({plier(x) for x in FINALES[f]}, key=len)) for f, ls in FAMILLES.items() for l in ls.split()}
 
 # Dans un nom de plusieurs mots, l'adjectif se décline aussi : « Южная Корея » donne « Южной Кореи ».
 # D'abord ce qui tombe, puis ce qui le remplace.
 ACCORDS = {
     "slave": ("ь ый ий ой ая яя ое ее ые ие ы и і я ыя ія ý í á é ie",
-              "ый ий ой ей ая яя ое ее ые ие ого его ому ему ым им ую юю ых их ыми ими и і ї ої ій ій ої єю ої ов ев ів їв ам ям ах ях ями ай аў ога ог ью то та те ят ът "
-              "ej ego emu ych ich ymi imi ih ima oj og oga omu ům em ov iju ijo iji ije ju jo ji je"),
-    "balte": ("a os ės is ys oji asis ā as ās e", "ų ių ose oje oms ėse ėms omis iomis osios ojoje ąją ajai ojo ajame ajā ajai ajam ajās ajos ajiem o u īm īs iem u am"),
-    "finnoise": ("i a", "issa issä ista istä iin ille illä illa ilta iksi in ia iden ien issä ides id"),
+              "ый ий ой ей ая яя ое ее ые ие ого его ому ему ым им ую юю ых их ыми ими и і ї ої ій ій ої єю ої ов ев ів їв ам ям ах ях ями ай аў ога ог ью то та те ят ът ој "
+              "ej ego emu ych ich ymi imi ih ima oj og oga omu ům em ov iju ijo iji ije ju jo ji je im och ah jem ze"),
+    "balte": ("a os ės is ys oji asis ā as ās e ie ai", "uose ajos ų ių ose oje oms ėse ėms omis iomis osios ojoje ąją ajai ojo ajame ajā ajai ajam ajās ajos ajiem o u īm īs iem u am"),
+    "finnoise": ("i a", "assa asta alla is ist il ilt iga sse isse issa issä ista istä iin ille illä illa ilta iksi in ia iden ien issä ides id"),
     "germanique": ("e a", "s se i ar a u um"),
+    "islandaise": ("e a", "s se i ar a u um"),
     "grecque": ("ες οι ος ο η α", "ων ες ους ου ο οι"),
-    "roumaine": ("le ea a ă e", "lor ii ei i"),
+    "roumaine": ("le ea a ă e ul", "lor ii ei i ului ul"),
+    "geor": ("ი ა", ""), "arm": ("", ""),
     "albanaise": ("et a ja i", "eve ve ës isë inë"),
 }
 # Un seul exemple par langue suffit à le voir : « republika » donne « republice », « Irlanti » donne « Irlannin ».
-MUTATIONS = {"slave": {"k": "c", "g": "z", "h": "z", "ch": "s", "к": "ц", "г": "з", "х": "с"}, "finnoise": {"nt": "nn", "lt": "ll", "rt": "rr"}}
+COURTES = {plier(x) for x in "ы и і е у ой ою y i e ě u ę ą ou om o os ą ai ā as u".split()}
+MUTATIONS = {"slave": {"k": "c", "g": "z", "h": "z", "ch": "s", "к": "ц", "г": "з", "х": "с"}, "finnoise": {"nt": "nn", "lt": "ll", "rt": "rr", "nk": "ng", "kk": "k", "pp": "p", "tt": "t", "iik": "iig"}}
 # Le petit mot du milieu s'accorde aussi : « Mali i Zi » donne « Malit të Zi ».
 ARTICLES = {"sq": {"e", "i", "te", "se"}}
 
 
 def _tombe_et_vient(langue: str) -> tuple[tuple[str, ...], tuple[str, ...]]:
-    famille = next(f for f, ls in FAMILLES.items() if langue in ls.split())
-    tombe, vient = ACCORDS.get(famille, ("", ""))
+    tombe, vient = ACCORDS.get(FAMILLE[langue], ("", ""))
     return (tuple({"", *VOYELLES, *(plier(x) for x in (*VOYELLES_DE.get(langue, ()), *tombe.split()))}),
             tuple({"", *FINALES_PAR_LANGUE[langue], *(plier(x) for x in vient.split())}))
 
@@ -150,8 +154,7 @@ def _decline(langue: str, ecrit: str, mot: str) -> bool:
         return {ecrit, mot} <= ARTICLES.get(langue, set())
     tombe, vient = TERMINAISONS[langue]
     racines = {mot[: len(mot) - len(x)] for x in tombe if mot.endswith(x) and len(mot) - len(x) >= 3}
-    famille = next(f for f, ls in FAMILLES.items() if langue in ls.split())
-    for a, b in MUTATIONS.get(famille, {}).items():
+    for a, b in MUTATIONS.get(FAMILLE[langue], {}).items():
         racines |= {x[: len(x) - len(a)] + b for x in racines if x.endswith(a) and len(x) > 3}
     return any(ecrit.endswith(x) and ecrit[: len(ecrit) - len(x)] in racines for x in vient)
 
@@ -241,6 +244,10 @@ class Juge:
         for c, langues in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).items():
             for l, formes in langues.items():
                 noms.setdefault(c, {}).setdefault("nom", {}).setdefault(l, []).extend(formes)
+        # Relue à la main : les noms que la presse emploie et que ces listes n'ont pas (« Britain », « Bosnie », « 米軍 »).
+        for c, langues in (json.loads(f.read_text(encoding="utf-8")) if (f := racine / "noms-presse.json").exists() else {}).items():
+            for l, formes in langues.items():
+                noms.setdefault(c, {}).setdefault("nom", {}).setdefault(l, []).extend(formes)
         for c in self.pays:
             if d := noms.get(c):
                 d["institution"] = {l: [x for x in formes if self._dit_le_pays(x, l, d, adjectifs.get(c, {}), SIGLES.get(c, {}).get(l, "").split()) or formule(x) in self.institutions.get(c, ())] for l, formes in d.get("institution", {}).items()}
@@ -288,6 +295,12 @@ class Juge:
                     if f.endswith(v) and len(f) > len(v):
                         k = f[: len(f) - len(v)]
                         t[k] = min(t.get(k, (99, "")), (n, f))
+                        # « Polska » donne « Polsce », « Turkki » donne « Turkin ».
+                        for a, b in MUTATIONS.get(FAMILLE[l], {}).items() if v and " " not in f else ():
+                            if k.endswith(a) and len(k) >= 4:
+                                k2 = k[: len(k) - len(a)] + b
+                                for k3 in (k2, k2 + v):  # « Islanti » : « Islannin », « Islannissa »
+                                    t[k3] = min(t.get(k3, (99, "")), (n + 50, f))
             self.radicaux[l] = {k: f for k, (_, f) in t.items()}
         for l, ms in self.avaleurs.items():
             for m in ms:
@@ -376,6 +389,11 @@ class Juge:
                 f = radicaux.get(forme[: len(forme) - len(fin)])
                 if f:
                     return f, self.mots[langue][f]
+        # « Куба » donne « Кубы », « Рига » donne « Риги » : trois lettres ne suffisent que devant ces terminaisons-là.
+        if FAMILLE[langue] in ("slave", "balte") and len(forme) in (4, 5) and forme[3:] in COURTES:
+            f = radicaux.get(forme[:3])
+            if f and f[3:] in ("a", "а"):
+                return f, self.mots[langue][f]
         return None
 
     def indices(self, texte: str, langue: str, resume: bool = False) -> list[Indice]:
@@ -389,7 +407,11 @@ class Juge:
                     bout = plie[i:i + n]
                     pays = tables[0].get(bout) if bout in tables[0] else tables[1].get(bout)
                     # En katakana, un nom ne commence ni ne finit au milieu d'un mot : « マリ » n'est pas dans « マリン ».
-                    if pays and KATAKANA.fullmatch(bout) and ((i and KATAKANA.match(plie, i - 1)) or KATAKANA.match(plie, i + n)):
+                    # Pas plus que « 米ロ » (États-Unis et Russie) n'est dans « 米ロサンゼルス ».
+                    if pays and ((i and KATAKANA.match(bout) and KATAKANA.match(plie, i - 1)) or (KATAKANA.match(bout[-1]) and KATAKANA.match(plie, i + n))):
+                        continue
+                    # « 25日米国 » : le 25, puis les États-Unis. « 今日中 » : aujourd'hui.
+                    if pays and bout[0] == "日" and i and JOUR.match(plie, i - 1):
                         continue
                     if pays is not None:
                         r += [Indice(p, s, bout, i, i + n, resume, bout) for p, s in pays]
@@ -398,7 +420,8 @@ class Juge:
                 i += 1
         jetons = [(m.group(), m.start(), m.end()) for m in MOT.finditer(texte)]
         plies = [plier(j[0]) for j in jetons]
-        crier = texte.isupper()
+        # Un titre coréen qui cite « AI » n'est pas un titre crié : la plupart de ses lettres n'ont pas de capitale.
+        crier = texte.isupper() and 2 * sum(c.isupper() for c in texte) > sum(c.isalpha() for c in texte)
         i = 0
         while i < len(jetons):
             pas = 1
@@ -416,7 +439,7 @@ class Juge:
                 if not trouve:
                     continue
                 # « Rząd Irlandii Północnej » : « gouvernement d'Irlande » s'arrête au milieu d'un nom plus long.
-                if n > 1 and self._compose(langue, plies[i + n - 1:i + n + 1]):
+                if n > 1 and any(self._compose(langue, plies[i + n - 1:i + n - 1 + k]) for k in range(2, self.long_max + 1)):
                     continue
                 forme, pays = trouve
                 if langue in MAJUSCULES and not crier and jetons[i][0][:1].islower() and (langue, forme) not in self.minuscules:

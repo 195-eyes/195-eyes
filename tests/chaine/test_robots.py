@@ -67,7 +67,8 @@ class Regles(unittest.TestCase):
         self.assertLess(time.perf_counter() - debut, 3)
 
     def test_fautes_courantes(self):
-        for texte in ("User-agent: *\nDisallow /", "User agent: *\nDisallow: /", "Useragent: *\nDisallow: /", "USER-AGENT : *\nDisalow: /"):
+        for texte in ("User-agent: *\nDisallow /", "User agent: *\nDisallow: /", "Useragent: *\nDisallow: /", "USER-AGENT : *\nDisalow: /",
+                      "User-agent: *\nDisallow\t/", "User agent *\nDisallow: /", "User_agent: *\nDisallow: /", "User-agent: *\nDisllow: /", "User-agent: *, GPTBot\nDisallow: /"):
             with self.subTest(texte):
                 self.assertFalse(C(texte).permet("/rss"))
 
@@ -80,6 +81,15 @@ class Regles(unittest.TestCase):
         self.assertFalse(C("User-agent: *\nAllow: /\n\nUser-agent: *\nDisallow: /").permet("/rss"))
         self.assertTrue(C("User-agent: *\nAllow: /\nDisallow: /").permet("/rss"))  # dans un même groupe, la norme : à égalité, la permission
 
+    def test_tout_fermer_par_une_etoile(self):
+        self.assertFalse(C("User-agent: *\nAllow: /\n\nUser-agent: *\nDisallow: *").permet("/rss"))
+
+    def test_une_adresse_dans_un_autre_alphabet(self):
+        """« /café » mal écrit ferme ce qui commence comme lui, et n'ouvre rien."""
+        r = C("User-agent: *\nDisallow: /caf\ufffd\nDisallow: /b\nAllow: /b\ufffd")
+        self.assertEqual([r.permet(x) for x in ("/caf%E9", "/caf%C3%A9", "/rss", "/b1")], [False, False, True, False])
+        self.assertFalse(C("").permet("/\ud800"))
+
     def test_un_autre_robot_nomme_nous(self):
         self.assertFalse(C("User-agent: nous\nDisallow: /").nomme)
 
@@ -88,7 +98,7 @@ class Lecture(unittest.TestCase):
     def test_un_fichier_illisible_ferme_tout(self):
         refus = "User-agent: *\nDisallow: /"
         for contenu, permis, lu in ((refus.encode("utf-16"), False, True), (gzip.compress(refus.encode()), False, True), (gzip.compress(b"a" * robots.TAILLE * 3), False, False),
-                                    (b"\x1f\x8bcasse", False, False), (refus.encode("utf-16-le"), False, False), (b"\xff\xd8\xe0" * 50, False, False),
+                                    (b"\x1f\x8bcasse", False, False), (gzip.compress(b"User-agent: *\n") + gzip.compress(b"Disallow: /"), False, False), (refus.encode("utf-16-le"), False, False), (b"\xff\xd8\xe0" * 50, False, False),
                                     ("# caf\u00e9\nUser-agent: *\nDisallow: /a".encode("latin-1"), True, True), (b"", True, True)):
             with self.subTest(contenu[:20]), mock.patch.object(robots.reseau, "lire", return_value=(contenu, {})):
                 r = robots.regles("exemple.test")
@@ -106,7 +116,8 @@ class Lecture(unittest.TestCase):
 class Reserve(unittest.TestCase):
     def test_tdmrep(self):
         for texte, reserve in (('[{"location":"/","tdm-reservation":1}]', True), ('[{"location":"/","tdm-reservation":0}]', False), ('[{"location":"/images/*","tdm-reservation":1}]', False),
-                               ('[{"location":"*","tdm-reservation":"1"}]', True), ("[]", False), ('{"tdm-reservation":0}', True), ("<!doctype html>", False), ("[{", True), ("[1]", True), ("[" * 200000, True), ('[{"location":"\\ud800","tdm-reservation":1}]', True), ("\ufeff<!doctype html>", False)):
+                               ('[{"location":"*","tdm-reservation":"1"}]', True), ("[]", False), ('{"tdm-reservation":0}', True), ("<!doctype html>", False), ("[{", True), ("[1]", True), ("[" * 200000, True), ('[{"location":"\\ud800","tdm-reservation":1}]', True), ("\ufeff<!doctype html>", False),
+                               ('[{"location":null,"tdm-reservation":1}]', True), ('[{"location":["/"],"tdm-reservation":1}]', True)):
             with self.subTest(texte[:50]):
                 self.assertEqual(robots.reserve(texte, "/rss"), reserve)
 

@@ -52,7 +52,10 @@ class Regles:
         """La règle la plus longue l'emporte ; à égalité, la permission."""
         if not self.lu:
             return False
-        chemin = _forme(chemin)
+        try:
+            chemin = _forme(chemin)
+        except ValueError:
+            return False  # une adresse impossible à écrire
         return max(((len(m), oui) for oui, m in self.lignes if _colle(m, chemin)), default=(0, True))[1]
 
     @property
@@ -72,7 +75,7 @@ def _est_nous(agent: str) -> bool:
 
 
 NOUS = "\n"  # aucun site ne peut écrire ce nom-là
-_CLES = {"user-agent": "agent", "useragent": "agent", "user agent": "agent", "allow": "allow", "disallow": "disallow", "dissallow": "disallow", "disalow": "disallow", "dissalow": "disallow",
+_CLES = {"user-agent": "agent", "useragent": "agent", "user agent": "agent", "agent": "agent", "allow": "allow", "disallow": "disallow", "dissallow": "disallow", "disalow": "disallow", "dissalow": "disallow", "disllow": "disallow", "disallaw": "disallow", "dissallaw": "disallow",
          "content-signal": "signal"}
 
 
@@ -81,8 +84,10 @@ def _ligne(ligne: str) -> tuple[str, str]:
     ligne = ligne.lstrip("\ufeff").split("#", 1)[0]
     cle, deux_points, val = ligne.partition(":")
     if not deux_points:
-        cle, _, val = ligne.strip().partition(" ")
-    return _CLES.get(" ".join(cle.lower().split()), ""), val.strip()
+        cle, val = [*ligne.split(None, 1), "", ""][:2]
+        if cle.lower() == "user" and val.lower().startswith("agent"):
+            cle, val = "agent", val[5:]
+    return _CLES.get(" ".join(cle.lower().replace("_", "-").split()), ""), val.strip()
 
 
 def comprendre(texte: str) -> Regles:
@@ -96,14 +101,21 @@ def comprendre(texte: str) -> Regles:
             if not en_tete:
                 ouverts = {}
             en_tete = True
-            agent = NOUS if _est_nous(val) else val
+            noms = val.split(",")  # « User-agent: *, GPTBot »
+            agent = NOUS if any(map(_est_nous, noms)) else "*" if any(n.strip() == "*" for n in noms) else val
             if agent in groupes and agent not in ouverts:
                 ouverts[agent] = []
                 groupes[agent].append(ouverts[agent])
         elif cle:
+            # « /café » écrit dans un autre alphabet : on lit jusqu'au premier signe illisible, et la permission, elle, tombe.
+            if "\ufffd" in val:
+                cle, val = ("", "") if cle == "allow" else (cle, val.split("\ufffd")[0] or "/")
+            if cle == "disallow" and val in ("*", "/*"):
+                val = "/"
             en_tete = en_tete and cle == "signal"
             for g in ouverts.values():
-                g.append((cle, val))
+                if cle:
+                    g.append((cle, val))
     notres = groupes[NOUS] or groupes["*"]
     # Certains hébergeurs collent « Allow: / » devant le fichier du site. Si le site, lui, ferme tout, c'est lui qu'on écoute.
     ferme = any(("disallow", "/") in g and ("allow", "/") not in g for g in notres)
@@ -123,7 +135,7 @@ def _texte(contenu: bytes) -> str | None:
             contenu = z.decompress(contenu, TAILLE)
         except zlib.error:
             return None
-        if z.unconsumed_tail or not z.eof:
+        if z.unconsumed_tail or z.unused_data or not z.eof:
             return None
     texte = contenu.decode("utf-16" if contenu[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8", "replace")
     return None if "\0" in texte or texte.count("\ufffd") * 10 > len(texte) else texte
@@ -148,7 +160,7 @@ def reserve(texte: str, chemin: str) -> bool:
     if not isinstance(d, list) or not all(isinstance(x, dict) for x in d):
         return True
     try:
-        return any(str(x.get("tdm-reservation")) != "0" and _colle(_forme(str(x.get("location", "/"))), _forme(chemin)) for x in d)
+        return any(str(x.get("tdm-reservation")) != "0" and _colle(_forme(l if isinstance(l := x.get("location"), str) else "/"), _forme(chemin)) for x in d)
     except ValueError:
         return True  # une adresse impossible à écrire : le doute protège le site
 

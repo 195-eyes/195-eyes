@@ -1,6 +1,7 @@
 // Envoie un dossier de fichiers tout prêts à un Worker de Cloudflare, sans aucun code à exécuter.
 //
 //   node scripts/publier.mjs <dossier> <nom du Worker>
+//   node scripts/publier.mjs --revenir <nom du Worker>    remet en ligne la version d'avant
 //
 // CLOUDFLARE_CLE     clé limitée à ce Worker (droit « Individual Workers Editor »)
 // CLOUDFLARE_COMPTE  identifiant du compte
@@ -70,8 +71,22 @@ async function appeler(methode, url, jeton, corps) {
   }
 }
 
+const mien = (worker) => { if (!/^195-eyes[a-z0-9-]*$/.test(worker)) throw new Error('ce Worker n’appartient pas à 195 Eyes'); };
+
+/** Remet en ligne la version que la dernière publication a remplacée. Cloudflare garde les cent dernières. */
+export async function revenir(worker, { cle, compte }) {
+  mien(worker);
+  const url = `${API}/accounts/${compte}/workers/scripts/${worker}/deployments`;
+  const { deployments = [] } = await appeler('GET', url, cle);
+  const version = (d) => d?.versions?.length === 1 ? d.versions[0].version_id : '';
+  const avant = deployments.slice(1).map(version).find((v) => v && v !== version(deployments[0]));
+  if (!avant) throw new Error('aucune version d’avant');
+  await appeler('POST', url, cle, { strategy: 'percentage', versions: [{ version_id: avant, percentage: 100 }] });
+  return avant;
+}
+
 export async function publier(dossier, worker, { cle, compte }) {
-  if (!/^195-eyes[a-z0-9-]*$/.test(worker)) throw new Error('ce Worker n’appartient pas à 195 Eyes');
+  mien(worker);
   const { fichiers, reglages } = preparer(dossier);
   const base = `${API}/accounts/${compte}/workers`;
   const manifest = Object.fromEntries([...fichiers].map(([nom, f]) => [nom, { hash: f.empreinte, size: f.contenu.length }]));
@@ -110,6 +125,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const [dossier, worker] = process.argv.slice(2);
   const { CLOUDFLARE_CLE: cle, CLOUDFLARE_COMPTE: compte } = process.env;
   if (!dossier || !worker || !cle || !compte) throw new Error('usage : CLOUDFLARE_CLE, CLOUDFLARE_COMPTE, puis publier.mjs <dossier> <worker>');
+  if (dossier === '--revenir') { await revenir(worker, { cle, compte }); console.log(`${worker} : la version d'avant est de retour`); process.exit(0); }
   const r = await publier(dossier, worker, { cle, compte });
   console.log(`${worker} : ${r.fichiers} fichiers en ligne, ${r.envoyes} envoyés, ${(r.octets / 1024).toFixed(0)} Ko`);
 }

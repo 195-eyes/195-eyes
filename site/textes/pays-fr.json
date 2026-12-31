@@ -1,0 +1,1542 @@
+{
+"AD": {
+"nom": "Andorre",
+"pays": "l’Andorre",
+"du_pays": "de l’Andorre",
+"en_pays": "en Andorre",
+"presse": "la presse andorrane"
+},
+"AE": {
+"nom": "Émirats arabes unis",
+"pays": "les Émirats arabes unis",
+"du_pays": "des Émirats arabes unis",
+"en_pays": "aux Émirats arabes unis",
+"presse": "la presse émirienne"
+},
+"AF": {
+"nom": "Afghanistan",
+"pays": "l’Afghanistan",
+"du_pays": "de l’Afghanistan",
+"en_pays": "en Afghanistan",
+"presse": "la presse afghane"
+},
+"AG": {
+"nom": "Antigua-et-Barbuda",
+"pays": "Antigua-et-Barbuda",
+"du_pays": "d’Antigua-et-Barbuda",
+"en_pays": "à Antigua-et-Barbuda",
+"presse": "la presse d’Antigua-et-Barbuda"
+},
+"AL": {
+"nom": "Albanie",
+"pays": "l’Albanie",
+"du_pays": "de l’Albanie",
+"en_pays": "en Albanie",
+"presse": "la presse albanaise"
+},
+"AM": {
+"nom": "Arménie",
+"pays": "l’Arménie",
+"du_pays": "de l’Arménie",
+"en_pays": "en Arménie",
+"presse": "la presse arménienne"
+},
+"AO": {
+"nom": "Angola",
+"pays": "l’Angola",
+"du_pays": "de l’Angola",
+"en_pays": "en Angola",
+"presse": "la presse angolaise"
+},
+"AR": {
+"nom": "Argentine",
+"pays": "l’Argentine",
+"du_pays": "de l’Argentine",
+"en_pays": "en Argentine",
+"presse": "la presse argentine"
+},
+"AT": {
+"nom": "Autriche",
+"pays": "l’Autriche",
+"du_pays": "de l’Autriche",
+"en_pays": "en Autriche",
+"presse": "la presse autrichienne"
+},
+"AU": {
+"nom": "Australie",
+"pays": "l’Australie",
+"du_pays": "de l’Australie",
+"en_pays": "en Australie",
+"presse": "la presse australienne"
+},
+"AZ": {
+"nom": "Azerbaïdjan",
+"pays": "l’Azerbaïdjan",
+"du_pays": "de l’Azerbaïdjan",
+"en_pays": "en Azerbaïdjan",
+"presse": "la presse azerbaïdjanaise"
+},
+"BA": {
+"nom": "Bosnie-Herzégovine",
+"pays": "la Bosnie-Herzégovine",
+"du_pays": "de la Bosnie-Herzégovine",
+"en_pays": "en Bosnie-Herzégovine",
+"presse": "la presse bosnienne"
+},
+"BB": {
+"nom": "Barbade",
+"pays": "la Barbade",
+"du_pays": "de la Barbade",
+"en_pays": "à la Barbade",
+"presse": "la presse de la Barbade"
+},
+"BD": {
+"nom": "Bangladesh",
+"pays": "le Bangladesh",
+"du_pays": "du Bangladesh",
+"en_pays": "au Bangladesh",
+"presse": "la presse bangladaise"
+},
+"BE": {
+"nom": "Belgique",
+"pays": "la Belgique",
+"du_pays": "de la Belgique",
+"en_pays": "en Belgique",
+"presse": "la presse belge"
+},
+"BF": {
+"nom": "Burkina Faso",
+"pays": "le Burkina Faso",
+"du_pays": "du Burkina Faso",
+"en_pays": "au Burkina Faso",
+"presse": "la presse burkinabée"
+},
+"BG": {
+"nom": "Bulgarie",
+"pays": "la Bulgarie",
+"du_pays": "de la Bulgarie",
+"en_pays": "en Bulgarie",
+"presse": "la presse bulgare"
+},
+"BH": {
+"nom": "Bahreïn",
+"pays": "Bahreïn",
+"du_pays": "de Bahreïn",
+"en_pays": "à Bahreïn",
+"presse": "la presse bahreïnienne"
+},
+"BI": {
+"nom": "Burundi",
+"pays": "le Burundi",
+"du_pays": "du Burundi",
+"en_pays": "au Burundi",
+"presse": "la presse burundaise"
+},
+"BJ": {
+"nom": "Bénin",
+"pays": "le Bénin",
+"du_pays": "du Bénin",
+"en_pays": "au Bénin",
+"presse": "la presse béninoise"
+},
+"BN": {
+"nom": "Brunei",
+"pays": "le Brunei",
+"du_pays": "du Brunei",
+"en_pays": "au Brunei",
+"presse": "la presse du Brunei"
+},
+"BO": {
+"nom": "Bolivie",
+"pays": "la Bolivie",
+"du_pays": "de la Bolivie",
+"en_pays": "en Bolivie",
+"presse": "la presse bolivienne"
+},
+"BR": {
+"nom": "Brésil",
+"pays": "le Brésil",
+"du_pays": "du Brésil",
+"en_pays": "au Brésil",
+"presse": "la presse brésilienne"
+},
+"BS": {
+"nom": "Bahamas",
+"pays": "les Bahamas",
+"du_pays": "des Bahamas",
+"en_pays": "aux Bahamas",
+"presse": "la presse des Bahamas"
+},
+"BT": {
+"nom": "Bhoutan",
+"pays": "le Bhoutan",
+"du_pays": "du Bhoutan",
+"en_pays": "au Bhoutan",
+"presse": "la presse bhoutanaise"
+},
+"BW": {
+"nom": "Botswana",
+"pays": "le Botswana",
+"du_pays": "du Botswana",
+"en_pays": "au Botswana",
+"presse": "la presse botswanaise"
+},
+"BY": {
+"nom": "Biélorussie",
+"pays": "la Biélorussie",
+"du_pays": "de la Biélorussie",
+"en_pays": "en Biélorussie",
+"presse": "la presse biélorusse"
+},
+"BZ": {
+"nom": "Belize",
+"pays": "le Belize",
+"du_pays": "du Belize",
+"en_pays": "au Belize",
+"presse": "la presse du Belize"
+},
+"CA": {
+"nom": "Canada",
+"pays": "le Canada",
+"du_pays": "du Canada",
+"en_pays": "au Canada",
+"presse": "la presse canadienne"
+},
+"CD": {
+"nom": "Congo-Kinshasa",
+"pays": "le Congo-Kinshasa",
+"du_pays": "du Congo-Kinshasa",
+"en_pays": "au Congo-Kinshasa",
+"presse": "la presse du Congo-Kinshasa"
+},
+"CF": {
+"nom": "République centrafricaine",
+"pays": "la République centrafricaine",
+"du_pays": "de la République centrafricaine",
+"en_pays": "en République centrafricaine",
+"presse": "la presse centrafricaine"
+},
+"CG": {
+"nom": "Congo-Brazzaville",
+"pays": "le Congo-Brazzaville",
+"du_pays": "du Congo-Brazzaville",
+"en_pays": "au Congo-Brazzaville",
+"presse": "la presse du Congo-Brazzaville"
+},
+"CH": {
+"nom": "Suisse",
+"pays": "la Suisse",
+"du_pays": "de la Suisse",
+"en_pays": "en Suisse",
+"presse": "la presse suisse"
+},
+"CI": {
+"nom": "Côte d’Ivoire",
+"pays": "la Côte d’Ivoire",
+"du_pays": "de la Côte d’Ivoire",
+"en_pays": "en Côte d’Ivoire",
+"presse": "la presse ivoirienne"
+},
+"CL": {
+"nom": "Chili",
+"pays": "le Chili",
+"du_pays": "du Chili",
+"en_pays": "au Chili",
+"presse": "la presse chilienne"
+},
+"CM": {
+"nom": "Cameroun",
+"pays": "le Cameroun",
+"du_pays": "du Cameroun",
+"en_pays": "au Cameroun",
+"presse": "la presse camerounaise"
+},
+"CN": {
+"nom": "Chine",
+"pays": "la Chine",
+"du_pays": "de la Chine",
+"en_pays": "en Chine",
+"presse": "la presse chinoise"
+},
+"CO": {
+"nom": "Colombie",
+"pays": "la Colombie",
+"du_pays": "de la Colombie",
+"en_pays": "en Colombie",
+"presse": "la presse colombienne"
+},
+"CR": {
+"nom": "Costa Rica",
+"pays": "le Costa Rica",
+"du_pays": "du Costa Rica",
+"en_pays": "au Costa Rica",
+"presse": "la presse costaricienne"
+},
+"CU": {
+"nom": "Cuba",
+"pays": "Cuba",
+"du_pays": "de Cuba",
+"en_pays": "à Cuba",
+"presse": "la presse cubaine"
+},
+"CV": {
+"nom": "Cap-Vert",
+"pays": "le Cap-Vert",
+"du_pays": "du Cap-Vert",
+"en_pays": "au Cap-Vert",
+"presse": "la presse cap-verdienne"
+},
+"CY": {
+"nom": "Chypre",
+"pays": "Chypre",
+"du_pays": "de Chypre",
+"en_pays": "à Chypre",
+"presse": "la presse chypriote"
+},
+"CZ": {
+"nom": "Tchéquie",
+"pays": "la Tchéquie",
+"du_pays": "de la Tchéquie",
+"en_pays": "en Tchéquie",
+"presse": "la presse tchèque"
+},
+"DE": {
+"nom": "Allemagne",
+"pays": "l’Allemagne",
+"du_pays": "de l’Allemagne",
+"en_pays": "en Allemagne",
+"presse": "la presse allemande"
+},
+"DJ": {
+"nom": "Djibouti",
+"pays": "Djibouti",
+"du_pays": "de Djibouti",
+"en_pays": "à Djibouti",
+"presse": "la presse djiboutienne"
+},
+"DK": {
+"nom": "Danemark",
+"pays": "le Danemark",
+"du_pays": "du Danemark",
+"en_pays": "au Danemark",
+"presse": "la presse danoise"
+},
+"DM": {
+"nom": "Dominique",
+"pays": "la Dominique",
+"du_pays": "de la Dominique",
+"en_pays": "à la Dominique",
+"presse": "la presse de la Dominique"
+},
+"DO": {
+"nom": "République dominicaine",
+"pays": "la République dominicaine",
+"du_pays": "de la République dominicaine",
+"en_pays": "en République dominicaine",
+"presse": "la presse de la République dominicaine"
+},
+"DZ": {
+"nom": "Algérie",
+"pays": "l’Algérie",
+"du_pays": "de l’Algérie",
+"en_pays": "en Algérie",
+"presse": "la presse algérienne"
+},
+"EC": {
+"nom": "Équateur",
+"pays": "l’Équateur",
+"du_pays": "de l’Équateur",
+"en_pays": "en Équateur",
+"presse": "la presse équatorienne"
+},
+"EE": {
+"nom": "Estonie",
+"pays": "l’Estonie",
+"du_pays": "de l’Estonie",
+"en_pays": "en Estonie",
+"presse": "la presse estonienne"
+},
+"EG": {
+"nom": "Égypte",
+"pays": "l’Égypte",
+"du_pays": "de l’Égypte",
+"en_pays": "en Égypte",
+"presse": "la presse égyptienne"
+},
+"ER": {
+"nom": "Érythrée",
+"pays": "l’Érythrée",
+"du_pays": "de l’Érythrée",
+"en_pays": "en Érythrée",
+"presse": "la presse érythréenne"
+},
+"ES": {
+"nom": "Espagne",
+"pays": "l’Espagne",
+"du_pays": "de l’Espagne",
+"en_pays": "en Espagne",
+"presse": "la presse espagnole"
+},
+"ET": {
+"nom": "Éthiopie",
+"pays": "l’Éthiopie",
+"du_pays": "de l’Éthiopie",
+"en_pays": "en Éthiopie",
+"presse": "la presse éthiopienne"
+},
+"FI": {
+"nom": "Finlande",
+"pays": "la Finlande",
+"du_pays": "de la Finlande",
+"en_pays": "en Finlande",
+"presse": "la presse finlandaise"
+},
+"FJ": {
+"nom": "Fidji",
+"pays": "les Fidji",
+"du_pays": "des Fidji",
+"en_pays": "aux Fidji",
+"presse": "la presse fidjienne"
+},
+"FM": {
+"nom": "Micronésie",
+"pays": "la Micronésie",
+"du_pays": "de la Micronésie",
+"en_pays": "en Micronésie",
+"presse": "la presse de la Micronésie"
+},
+"FR": {
+"nom": "France",
+"pays": "la France",
+"du_pays": "de la France",
+"en_pays": "en France",
+"presse": "la presse française"
+},
+"GA": {
+"nom": "Gabon",
+"pays": "le Gabon",
+"du_pays": "du Gabon",
+"en_pays": "au Gabon",
+"presse": "la presse gabonaise"
+},
+"GB": {
+"nom": "Royaume-Uni",
+"pays": "le Royaume-Uni",
+"du_pays": "du Royaume-Uni",
+"en_pays": "au Royaume-Uni",
+"presse": "la presse britannique"
+},
+"GD": {
+"nom": "Grenade",
+"pays": "la Grenade",
+"du_pays": "de la Grenade",
+"en_pays": "à la Grenade",
+"presse": "la presse de la Grenade"
+},
+"GE": {
+"nom": "Géorgie",
+"pays": "la Géorgie",
+"du_pays": "de la Géorgie",
+"en_pays": "en Géorgie",
+"presse": "la presse géorgienne"
+},
+"GH": {
+"nom": "Ghana",
+"pays": "le Ghana",
+"du_pays": "du Ghana",
+"en_pays": "au Ghana",
+"presse": "la presse ghanéenne"
+},
+"GM": {
+"nom": "Gambie",
+"pays": "la Gambie",
+"du_pays": "de la Gambie",
+"en_pays": "en Gambie",
+"presse": "la presse gambienne"
+},
+"GN": {
+"nom": "Guinée",
+"pays": "la Guinée",
+"du_pays": "de la Guinée",
+"en_pays": "en Guinée",
+"presse": "la presse de la Guinée"
+},
+"GQ": {
+"nom": "Guinée équatoriale",
+"pays": "la Guinée équatoriale",
+"du_pays": "de la Guinée équatoriale",
+"en_pays": "en Guinée équatoriale",
+"presse": "la presse de la Guinée équatoriale"
+},
+"GR": {
+"nom": "Grèce",
+"pays": "la Grèce",
+"du_pays": "de la Grèce",
+"en_pays": "en Grèce",
+"presse": "la presse grecque"
+},
+"GT": {
+"nom": "Guatemala",
+"pays": "le Guatemala",
+"du_pays": "du Guatemala",
+"en_pays": "au Guatemala",
+"presse": "la presse guatémaltèque"
+},
+"GW": {
+"nom": "Guinée-Bissau",
+"pays": "la Guinée-Bissau",
+"du_pays": "de la Guinée-Bissau",
+"en_pays": "en Guinée-Bissau",
+"presse": "la presse de la Guinée-Bissau"
+},
+"GY": {
+"nom": "Guyana",
+"pays": "le Guyana",
+"du_pays": "du Guyana",
+"en_pays": "au Guyana",
+"presse": "la presse du Guyana"
+},
+"HN": {
+"nom": "Honduras",
+"pays": "le Honduras",
+"du_pays": "du Honduras",
+"en_pays": "au Honduras",
+"presse": "la presse hondurienne"
+},
+"HR": {
+"nom": "Croatie",
+"pays": "la Croatie",
+"du_pays": "de la Croatie",
+"en_pays": "en Croatie",
+"presse": "la presse croate"
+},
+"HT": {
+"nom": "Haïti",
+"pays": "Haïti",
+"du_pays": "d’Haïti",
+"en_pays": "en Haïti",
+"presse": "la presse haïtienne"
+},
+"HU": {
+"nom": "Hongrie",
+"pays": "la Hongrie",
+"du_pays": "de la Hongrie",
+"en_pays": "en Hongrie",
+"presse": "la presse hongroise"
+},
+"ID": {
+"nom": "Indonésie",
+"pays": "l’Indonésie",
+"du_pays": "de l’Indonésie",
+"en_pays": "en Indonésie",
+"presse": "la presse indonésienne"
+},
+"IE": {
+"nom": "Irlande",
+"pays": "l’Irlande",
+"du_pays": "de l’Irlande",
+"en_pays": "en Irlande",
+"presse": "la presse irlandaise"
+},
+"IL": {
+"nom": "Israël",
+"pays": "Israël",
+"du_pays": "d’Israël",
+"en_pays": "en Israël",
+"presse": "la presse israélienne"
+},
+"IN": {
+"nom": "Inde",
+"pays": "l’Inde",
+"du_pays": "de l’Inde",
+"en_pays": "en Inde",
+"presse": "la presse indienne"
+},
+"IQ": {
+"nom": "Irak",
+"pays": "l’Irak",
+"du_pays": "de l’Irak",
+"en_pays": "en Irak",
+"presse": "la presse irakienne"
+},
+"IR": {
+"nom": "Iran",
+"pays": "l’Iran",
+"du_pays": "de l’Iran",
+"en_pays": "en Iran",
+"presse": "la presse iranienne"
+},
+"IS": {
+"nom": "Islande",
+"pays": "l’Islande",
+"du_pays": "de l’Islande",
+"en_pays": "en Islande",
+"presse": "la presse islandaise"
+},
+"IT": {
+"nom": "Italie",
+"pays": "l’Italie",
+"du_pays": "de l’Italie",
+"en_pays": "en Italie",
+"presse": "la presse italienne"
+},
+"JM": {
+"nom": "Jamaïque",
+"pays": "la Jamaïque",
+"du_pays": "de la Jamaïque",
+"en_pays": "en Jamaïque",
+"presse": "la presse jamaïcaine"
+},
+"JO": {
+"nom": "Jordanie",
+"pays": "la Jordanie",
+"du_pays": "de la Jordanie",
+"en_pays": "en Jordanie",
+"presse": "la presse jordanienne"
+},
+"JP": {
+"nom": "Japon",
+"pays": "le Japon",
+"du_pays": "du Japon",
+"en_pays": "au Japon",
+"presse": "la presse japonaise"
+},
+"KE": {
+"nom": "Kenya",
+"pays": "le Kenya",
+"du_pays": "du Kenya",
+"en_pays": "au Kenya",
+"presse": "la presse kényane"
+},
+"KG": {
+"nom": "Kirghizstan",
+"pays": "le Kirghizstan",
+"du_pays": "du Kirghizstan",
+"en_pays": "au Kirghizstan",
+"presse": "la presse kirghize"
+},
+"KH": {
+"nom": "Cambodge",
+"pays": "le Cambodge",
+"du_pays": "du Cambodge",
+"en_pays": "au Cambodge",
+"presse": "la presse cambodgienne"
+},
+"KI": {
+"nom": "Kiribati",
+"pays": "les Kiribati",
+"du_pays": "des Kiribati",
+"en_pays": "aux Kiribati",
+"presse": "la presse des Kiribati"
+},
+"KM": {
+"nom": "Comores",
+"pays": "les Comores",
+"du_pays": "des Comores",
+"en_pays": "aux Comores",
+"presse": "la presse comorienne"
+},
+"KN": {
+"nom": "Saint-Christophe-et-Niévès",
+"pays": "Saint-Christophe-et-Niévès",
+"du_pays": "de Saint-Christophe-et-Niévès",
+"en_pays": "à Saint-Christophe-et-Niévès",
+"presse": "la presse de Saint-Christophe-et-Niévès"
+},
+"KP": {
+"nom": "Corée du Nord",
+"pays": "la Corée du Nord",
+"du_pays": "de la Corée du Nord",
+"en_pays": "en Corée du Nord",
+"presse": "la presse nord-coréenne"
+},
+"KR": {
+"nom": "Corée du Sud",
+"pays": "la Corée du Sud",
+"du_pays": "de la Corée du Sud",
+"en_pays": "en Corée du Sud",
+"presse": "la presse sud-coréenne"
+},
+"KW": {
+"nom": "Koweït",
+"pays": "le Koweït",
+"du_pays": "du Koweït",
+"en_pays": "au Koweït",
+"presse": "la presse koweïtienne"
+},
+"KZ": {
+"nom": "Kazakhstan",
+"pays": "le Kazakhstan",
+"du_pays": "du Kazakhstan",
+"en_pays": "au Kazakhstan",
+"presse": "la presse kazakhstanaise"
+},
+"LA": {
+"nom": "Laos",
+"pays": "le Laos",
+"du_pays": "du Laos",
+"en_pays": "au Laos",
+"presse": "la presse laotienne"
+},
+"LB": {
+"nom": "Liban",
+"pays": "le Liban",
+"du_pays": "du Liban",
+"en_pays": "au Liban",
+"presse": "la presse libanaise"
+},
+"LC": {
+"nom": "Sainte-Lucie",
+"pays": "Sainte-Lucie",
+"du_pays": "de Sainte-Lucie",
+"en_pays": "à Sainte-Lucie",
+"presse": "la presse de Sainte-Lucie"
+},
+"LI": {
+"nom": "Liechtenstein",
+"pays": "le Liechtenstein",
+"du_pays": "du Liechtenstein",
+"en_pays": "au Liechtenstein",
+"presse": "la presse du Liechtenstein"
+},
+"LK": {
+"nom": "Sri Lanka",
+"pays": "le Sri Lanka",
+"du_pays": "du Sri Lanka",
+"en_pays": "au Sri Lanka",
+"presse": "la presse sri-lankaise"
+},
+"LR": {
+"nom": "Liberia",
+"pays": "le Liberia",
+"du_pays": "du Liberia",
+"en_pays": "au Liberia",
+"presse": "la presse libérienne"
+},
+"LS": {
+"nom": "Lesotho",
+"pays": "le Lesotho",
+"du_pays": "du Lesotho",
+"en_pays": "au Lesotho",
+"presse": "la presse du Lesotho"
+},
+"LT": {
+"nom": "Lituanie",
+"pays": "la Lituanie",
+"du_pays": "de la Lituanie",
+"en_pays": "en Lituanie",
+"presse": "la presse lituanienne"
+},
+"LU": {
+"nom": "Luxembourg",
+"pays": "le Luxembourg",
+"du_pays": "du Luxembourg",
+"en_pays": "au Luxembourg",
+"presse": "la presse luxembourgeoise"
+},
+"LV": {
+"nom": "Lettonie",
+"pays": "la Lettonie",
+"du_pays": "de la Lettonie",
+"en_pays": "en Lettonie",
+"presse": "la presse lettonne"
+},
+"LY": {
+"nom": "Libye",
+"pays": "la Libye",
+"du_pays": "de la Libye",
+"en_pays": "en Libye",
+"presse": "la presse libyenne"
+},
+"MA": {
+"nom": "Maroc",
+"pays": "le Maroc",
+"du_pays": "du Maroc",
+"en_pays": "au Maroc",
+"presse": "la presse marocaine"
+},
+"MC": {
+"nom": "Monaco",
+"pays": "Monaco",
+"du_pays": "de Monaco",
+"en_pays": "à Monaco",
+"presse": "la presse monégasque"
+},
+"MD": {
+"nom": "Moldavie",
+"pays": "la Moldavie",
+"du_pays": "de la Moldavie",
+"en_pays": "en Moldavie",
+"presse": "la presse moldave"
+},
+"ME": {
+"nom": "Monténégro",
+"pays": "le Monténégro",
+"du_pays": "du Monténégro",
+"en_pays": "au Monténégro",
+"presse": "la presse monténégrine"
+},
+"MG": {
+"nom": "Madagascar",
+"pays": "Madagascar",
+"du_pays": "de Madagascar",
+"en_pays": "à Madagascar",
+"presse": "la presse malgache"
+},
+"MH": {
+"nom": "Îles Marshall",
+"pays": "les Îles Marshall",
+"du_pays": "des Îles Marshall",
+"en_pays": "aux Îles Marshall",
+"presse": "la presse des Îles Marshall"
+},
+"MK": {
+"nom": "Macédoine du Nord",
+"pays": "la Macédoine du Nord",
+"du_pays": "de la Macédoine du Nord",
+"en_pays": "en Macédoine du Nord",
+"presse": "la presse de la Macédoine du Nord"
+},
+"ML": {
+"nom": "Mali",
+"pays": "le Mali",
+"du_pays": "du Mali",
+"en_pays": "au Mali",
+"presse": "la presse malienne"
+},
+"MM": {
+"nom": "Myanmar (Birmanie)",
+"pays": "le Myanmar (Birmanie)",
+"du_pays": "du Myanmar (Birmanie)",
+"en_pays": "au Myanmar (Birmanie)",
+"presse": "la presse birmane"
+},
+"MN": {
+"nom": "Mongolie",
+"pays": "la Mongolie",
+"du_pays": "de la Mongolie",
+"en_pays": "en Mongolie",
+"presse": "la presse mongole"
+},
+"MR": {
+"nom": "Mauritanie",
+"pays": "la Mauritanie",
+"du_pays": "de la Mauritanie",
+"en_pays": "en Mauritanie",
+"presse": "la presse mauritanienne"
+},
+"MT": {
+"nom": "Malte",
+"pays": "Malte",
+"du_pays": "de Malte",
+"en_pays": "à Malte",
+"presse": "la presse maltaise"
+},
+"MU": {
+"nom": "Maurice",
+"pays": "Maurice",
+"du_pays": "de Maurice",
+"en_pays": "à Maurice",
+"presse": "la presse mauricienne"
+},
+"MV": {
+"nom": "Maldives",
+"pays": "les Maldives",
+"du_pays": "des Maldives",
+"en_pays": "aux Maldives",
+"presse": "la presse maldivienne"
+},
+"MW": {
+"nom": "Malawi",
+"pays": "le Malawi",
+"du_pays": "du Malawi",
+"en_pays": "au Malawi",
+"presse": "la presse du Malawi"
+},
+"MX": {
+"nom": "Mexique",
+"pays": "le Mexique",
+"du_pays": "du Mexique",
+"en_pays": "au Mexique",
+"presse": "la presse mexicaine"
+},
+"MY": {
+"nom": "Malaisie",
+"pays": "la Malaisie",
+"du_pays": "de la Malaisie",
+"en_pays": "en Malaisie",
+"presse": "la presse malaisienne"
+},
+"MZ": {
+"nom": "Mozambique",
+"pays": "le Mozambique",
+"du_pays": "du Mozambique",
+"en_pays": "au Mozambique",
+"presse": "la presse mozambicaine"
+},
+"NA": {
+"nom": "Namibie",
+"pays": "la Namibie",
+"du_pays": "de la Namibie",
+"en_pays": "en Namibie",
+"presse": "la presse namibienne"
+},
+"NE": {
+"nom": "Niger",
+"pays": "le Niger",
+"du_pays": "du Niger",
+"en_pays": "au Niger",
+"presse": "la presse du Niger"
+},
+"NG": {
+"nom": "Nigeria",
+"pays": "le Nigeria",
+"du_pays": "du Nigeria",
+"en_pays": "au Nigeria",
+"presse": "la presse du Nigeria"
+},
+"NI": {
+"nom": "Nicaragua",
+"pays": "le Nicaragua",
+"du_pays": "du Nicaragua",
+"en_pays": "au Nicaragua",
+"presse": "la presse nicaraguayenne"
+},
+"NL": {
+"nom": "Pays-Bas",
+"pays": "les Pays-Bas",
+"du_pays": "des Pays-Bas",
+"en_pays": "aux Pays-Bas",
+"presse": "la presse néerlandaise"
+},
+"NO": {
+"nom": "Norvège",
+"pays": "la Norvège",
+"du_pays": "de la Norvège",
+"en_pays": "en Norvège",
+"presse": "la presse norvégienne"
+},
+"NP": {
+"nom": "Népal",
+"pays": "le Népal",
+"du_pays": "du Népal",
+"en_pays": "au Népal",
+"presse": "la presse népalaise"
+},
+"NR": {
+"nom": "Nauru",
+"pays": "Nauru",
+"du_pays": "de Nauru",
+"en_pays": "à Nauru",
+"presse": "la presse de Nauru"
+},
+"NZ": {
+"nom": "Nouvelle-Zélande",
+"pays": "la Nouvelle-Zélande",
+"du_pays": "de la Nouvelle-Zélande",
+"en_pays": "en Nouvelle-Zélande",
+"presse": "la presse néo-zélandaise"
+},
+"OM": {
+"nom": "Oman",
+"pays": "Oman",
+"du_pays": "d’Oman",
+"en_pays": "à Oman",
+"presse": "la presse omanaise"
+},
+"PA": {
+"nom": "Panama",
+"pays": "le Panama",
+"du_pays": "du Panama",
+"en_pays": "au Panama",
+"presse": "la presse panaméenne"
+},
+"PE": {
+"nom": "Pérou",
+"pays": "le Pérou",
+"du_pays": "du Pérou",
+"en_pays": "au Pérou",
+"presse": "la presse péruvienne"
+},
+"PG": {
+"nom": "Papouasie-Nouvelle-Guinée",
+"pays": "la Papouasie-Nouvelle-Guinée",
+"du_pays": "de la Papouasie-Nouvelle-Guinée",
+"en_pays": "en Papouasie-Nouvelle-Guinée",
+"presse": "la presse de la Papouasie-Nouvelle-Guinée"
+},
+"PH": {
+"nom": "Philippines",
+"pays": "les Philippines",
+"du_pays": "des Philippines",
+"en_pays": "aux Philippines",
+"presse": "la presse philippine"
+},
+"PK": {
+"nom": "Pakistan",
+"pays": "le Pakistan",
+"du_pays": "du Pakistan",
+"en_pays": "au Pakistan",
+"presse": "la presse pakistanaise"
+},
+"PL": {
+"nom": "Pologne",
+"pays": "la Pologne",
+"du_pays": "de la Pologne",
+"en_pays": "en Pologne",
+"presse": "la presse polonaise"
+},
+"PT": {
+"nom": "Portugal",
+"pays": "le Portugal",
+"du_pays": "du Portugal",
+"en_pays": "au Portugal",
+"presse": "la presse portugaise"
+},
+"PW": {
+"nom": "Palaos",
+"pays": "les Palaos",
+"du_pays": "des Palaos",
+"en_pays": "aux Palaos",
+"presse": "la presse des Palaos"
+},
+"PY": {
+"nom": "Paraguay",
+"pays": "le Paraguay",
+"du_pays": "du Paraguay",
+"en_pays": "au Paraguay",
+"presse": "la presse paraguayenne"
+},
+"QA": {
+"nom": "Qatar",
+"pays": "le Qatar",
+"du_pays": "du Qatar",
+"en_pays": "au Qatar",
+"presse": "la presse qatarienne"
+},
+"RO": {
+"nom": "Roumanie",
+"pays": "la Roumanie",
+"du_pays": "de la Roumanie",
+"en_pays": "en Roumanie",
+"presse": "la presse roumaine"
+},
+"RS": {
+"nom": "Serbie",
+"pays": "la Serbie",
+"du_pays": "de la Serbie",
+"en_pays": "en Serbie",
+"presse": "la presse serbe"
+},
+"RU": {
+"nom": "Russie",
+"pays": "la Russie",
+"du_pays": "de la Russie",
+"en_pays": "en Russie",
+"presse": "la presse russe"
+},
+"RW": {
+"nom": "Rwanda",
+"pays": "le Rwanda",
+"du_pays": "du Rwanda",
+"en_pays": "au Rwanda",
+"presse": "la presse rwandaise"
+},
+"SA": {
+"nom": "Arabie saoudite",
+"pays": "l’Arabie saoudite",
+"du_pays": "de l’Arabie saoudite",
+"en_pays": "en Arabie saoudite",
+"presse": "la presse saoudienne"
+},
+"SB": {
+"nom": "Îles Salomon",
+"pays": "les Îles Salomon",
+"du_pays": "des Îles Salomon",
+"en_pays": "aux Îles Salomon",
+"presse": "la presse des Îles Salomon"
+},
+"SC": {
+"nom": "Seychelles",
+"pays": "les Seychelles",
+"du_pays": "des Seychelles",
+"en_pays": "aux Seychelles",
+"presse": "la presse seychelloise"
+},
+"SD": {
+"nom": "Soudan",
+"pays": "le Soudan",
+"du_pays": "du Soudan",
+"en_pays": "au Soudan",
+"presse": "la presse soudanaise"
+},
+"SE": {
+"nom": "Suède",
+"pays": "la Suède",
+"du_pays": "de la Suède",
+"en_pays": "en Suède",
+"presse": "la presse suédoise"
+},
+"SG": {
+"nom": "Singapour",
+"pays": "Singapour",
+"du_pays": "de Singapour",
+"en_pays": "à Singapour",
+"presse": "la presse singapourienne"
+},
+"SI": {
+"nom": "Slovénie",
+"pays": "la Slovénie",
+"du_pays": "de la Slovénie",
+"en_pays": "en Slovénie",
+"presse": "la presse slovène"
+},
+"SK": {
+"nom": "Slovaquie",
+"pays": "la Slovaquie",
+"du_pays": "de la Slovaquie",
+"en_pays": "en Slovaquie",
+"presse": "la presse slovaque"
+},
+"SL": {
+"nom": "Sierra Leone",
+"pays": "la Sierra Leone",
+"du_pays": "de la Sierra Leone",
+"en_pays": "en Sierra Leone",
+"presse": "la presse de la Sierra Leone"
+},
+"SM": {
+"nom": "Saint-Marin",
+"pays": "Saint-Marin",
+"du_pays": "de Saint-Marin",
+"en_pays": "à Saint-Marin",
+"presse": "la presse de Saint-Marin"
+},
+"SN": {
+"nom": "Sénégal",
+"pays": "le Sénégal",
+"du_pays": "du Sénégal",
+"en_pays": "au Sénégal",
+"presse": "la presse sénégalaise"
+},
+"SO": {
+"nom": "Somalie",
+"pays": "la Somalie",
+"du_pays": "de la Somalie",
+"en_pays": "en Somalie",
+"presse": "la presse somalienne"
+},
+"SR": {
+"nom": "Suriname",
+"pays": "le Suriname",
+"du_pays": "du Suriname",
+"en_pays": "au Suriname",
+"presse": "la presse du Suriname"
+},
+"SS": {
+"nom": "Soudan du Sud",
+"pays": "le Soudan du Sud",
+"du_pays": "du Soudan du Sud",
+"en_pays": "au Soudan du Sud",
+"presse": "la presse sud-soudanaise"
+},
+"ST": {
+"nom": "Sao Tomé-et-Principe",
+"pays": "Sao Tomé-et-Principe",
+"du_pays": "de Sao Tomé-et-Principe",
+"en_pays": "à Sao Tomé-et-Principe",
+"presse": "la presse de Sao Tomé-et-Principe"
+},
+"SV": {
+"nom": "Salvador",
+"pays": "le Salvador",
+"du_pays": "du Salvador",
+"en_pays": "au Salvador",
+"presse": "la presse salvadorienne"
+},
+"SY": {
+"nom": "Syrie",
+"pays": "la Syrie",
+"du_pays": "de la Syrie",
+"en_pays": "en Syrie",
+"presse": "la presse syrienne"
+},
+"SZ": {
+"nom": "Eswatini",
+"pays": "l’Eswatini",
+"du_pays": "de l’Eswatini",
+"en_pays": "en Eswatini",
+"presse": "la presse de l’Eswatini"
+},
+"TD": {
+"nom": "Tchad",
+"pays": "le Tchad",
+"du_pays": "du Tchad",
+"en_pays": "au Tchad",
+"presse": "la presse tchadienne"
+},
+"TG": {
+"nom": "Togo",
+"pays": "le Togo",
+"du_pays": "du Togo",
+"en_pays": "au Togo",
+"presse": "la presse togolaise"
+},
+"TH": {
+"nom": "Thaïlande",
+"pays": "la Thaïlande",
+"du_pays": "de la Thaïlande",
+"en_pays": "en Thaïlande",
+"presse": "la presse thaïlandaise"
+},
+"TJ": {
+"nom": "Tadjikistan",
+"pays": "le Tadjikistan",
+"du_pays": "du Tadjikistan",
+"en_pays": "au Tadjikistan",
+"presse": "la presse tadjike"
+},
+"TL": {
+"nom": "Timor oriental",
+"pays": "le Timor oriental",
+"du_pays": "du Timor oriental",
+"en_pays": "au Timor oriental",
+"presse": "la presse timoraise"
+},
+"TM": {
+"nom": "Turkménistan",
+"pays": "le Turkménistan",
+"du_pays": "du Turkménistan",
+"en_pays": "au Turkménistan",
+"presse": "la presse turkmène"
+},
+"TN": {
+"nom": "Tunisie",
+"pays": "la Tunisie",
+"du_pays": "de la Tunisie",
+"en_pays": "en Tunisie",
+"presse": "la presse tunisienne"
+},
+"TO": {
+"nom": "Tonga",
+"pays": "les Tonga",
+"du_pays": "des Tonga",
+"en_pays": "aux Tonga",
+"presse": "la presse des Tonga"
+},
+"TR": {
+"nom": "Turquie",
+"pays": "la Turquie",
+"du_pays": "de la Turquie",
+"en_pays": "en Turquie",
+"presse": "la presse turque"
+},
+"TT": {
+"nom": "Trinité-et-Tobago",
+"pays": "la Trinité-et-Tobago",
+"du_pays": "de la Trinité-et-Tobago",
+"en_pays": "à la Trinité-et-Tobago",
+"presse": "la presse de la Trinité-et-Tobago"
+},
+"TV": {
+"nom": "Tuvalu",
+"pays": "les Tuvalu",
+"du_pays": "des Tuvalu",
+"en_pays": "aux Tuvalu",
+"presse": "la presse des Tuvalu"
+},
+"TZ": {
+"nom": "Tanzanie",
+"pays": "la Tanzanie",
+"du_pays": "de la Tanzanie",
+"en_pays": "en Tanzanie",
+"presse": "la presse tanzanienne"
+},
+"UA": {
+"nom": "Ukraine",
+"pays": "l’Ukraine",
+"du_pays": "de l’Ukraine",
+"en_pays": "en Ukraine",
+"presse": "la presse ukrainienne"
+},
+"UG": {
+"nom": "Ouganda",
+"pays": "l’Ouganda",
+"du_pays": "de l’Ouganda",
+"en_pays": "en Ouganda",
+"presse": "la presse ougandaise"
+},
+"US": {
+"nom": "États-Unis",
+"pays": "les États-Unis",
+"du_pays": "des États-Unis",
+"en_pays": "aux États-Unis",
+"presse": "la presse américaine"
+},
+"UY": {
+"nom": "Uruguay",
+"pays": "l’Uruguay",
+"du_pays": "de l’Uruguay",
+"en_pays": "en Uruguay",
+"presse": "la presse uruguayenne"
+},
+"UZ": {
+"nom": "Ouzbékistan",
+"pays": "l’Ouzbékistan",
+"du_pays": "de l’Ouzbékistan",
+"en_pays": "en Ouzbékistan",
+"presse": "la presse ouzbèke"
+},
+"VC": {
+"nom": "Saint-Vincent-et-les Grenadines",
+"pays": "Saint-Vincent-et-les Grenadines",
+"du_pays": "de Saint-Vincent-et-les Grenadines",
+"en_pays": "à Saint-Vincent-et-les Grenadines",
+"presse": "la presse de Saint-Vincent-et-les Grenadines"
+},
+"VE": {
+"nom": "Venezuela",
+"pays": "le Venezuela",
+"du_pays": "du Venezuela",
+"en_pays": "au Venezuela",
+"presse": "la presse vénézuélienne"
+},
+"VN": {
+"nom": "Viêt Nam",
+"pays": "le Viêt Nam",
+"du_pays": "du Viêt Nam",
+"en_pays": "au Viêt Nam",
+"presse": "la presse vietnamienne"
+},
+"VU": {
+"nom": "Vanuatu",
+"pays": "le Vanuatu",
+"du_pays": "du Vanuatu",
+"en_pays": "au Vanuatu",
+"presse": "la presse du Vanuatu"
+},
+"WS": {
+"nom": "Samoa",
+"pays": "les Samoa",
+"du_pays": "des Samoa",
+"en_pays": "aux Samoa",
+"presse": "la presse des Samoa"
+},
+"YE": {
+"nom": "Yémen",
+"pays": "le Yémen",
+"du_pays": "du Yémen",
+"en_pays": "au Yémen",
+"presse": "la presse yéménite"
+},
+"ZA": {
+"nom": "Afrique du Sud",
+"pays": "l’Afrique du Sud",
+"du_pays": "de l’Afrique du Sud",
+"en_pays": "en Afrique du Sud",
+"presse": "la presse sud-africaine"
+},
+"ZM": {
+"nom": "Zambie",
+"pays": "la Zambie",
+"du_pays": "de la Zambie",
+"en_pays": "en Zambie",
+"presse": "la presse zambienne"
+},
+"ZW": {
+"nom": "Zimbabwe",
+"pays": "le Zimbabwe",
+"du_pays": "du Zimbabwe",
+"en_pays": "au Zimbabwe",
+"presse": "la presse zimbabwéenne"
+},
+"PS": {
+"nom": "Palestine",
+"pays": "la Palestine",
+"du_pays": "de la Palestine",
+"en_pays": "en Palestine",
+"presse": "la presse palestinienne"
+},
+"VA": {
+"nom": "État de la Cité du Vatican",
+"pays": "le Vatican",
+"du_pays": "du Vatican",
+"en_pays": "au Vatican",
+"presse": "la presse du Vatican"
+},
+"AW": {
+"nom": "Aruba",
+"pays": "Aruba",
+"du_pays": "d’Aruba",
+"en_pays": "à Aruba",
+"presse": "la presse d’Aruba"
+},
+"BM": {
+"nom": "Bermudes",
+"pays": "les Bermudes",
+"du_pays": "des Bermudes",
+"en_pays": "aux Bermudes",
+"presse": "la presse des Bermudes"
+},
+"CK": {
+"nom": "Îles Cook",
+"pays": "les Îles Cook",
+"du_pays": "des Îles Cook",
+"en_pays": "aux Îles Cook",
+"presse": "la presse des Îles Cook"
+},
+"CW": {
+"nom": "Curaçao",
+"pays": "Curaçao",
+"du_pays": "de Curaçao",
+"en_pays": "à Curaçao",
+"presse": "la presse de Curaçao"
+},
+"EH": {
+"nom": "Sahara occidental",
+"pays": "le Sahara occidental",
+"du_pays": "du Sahara occidental",
+"en_pays": "au Sahara occidental",
+"presse": "la presse du Sahara occidental"
+},
+"FO": {
+"nom": "Îles Féroé",
+"pays": "les Îles Féroé",
+"du_pays": "des Îles Féroé",
+"en_pays": "aux Îles Féroé",
+"presse": "la presse des Îles Féroé"
+},
+"GG": {
+"nom": "Guernesey",
+"pays": "Guernesey",
+"du_pays": "de Guernesey",
+"en_pays": "à Guernesey",
+"presse": "la presse de Guernesey"
+},
+"GI": {
+"nom": "Gibraltar",
+"pays": "Gibraltar",
+"du_pays": "de Gibraltar",
+"en_pays": "à Gibraltar",
+"presse": "la presse de Gibraltar"
+},
+"GL": {
+"nom": "Groenland",
+"pays": "le Groenland",
+"du_pays": "du Groenland",
+"en_pays": "au Groenland",
+"presse": "la presse groenlandaise"
+},
+"GU": {
+"nom": "Guam",
+"pays": "Guam",
+"du_pays": "de Guam",
+"en_pays": "à Guam",
+"presse": "la presse de Guam"
+},
+"HK": {
+"nom": "Hong Kong",
+"pays": "Hong Kong",
+"du_pays": "de Hong Kong",
+"en_pays": "à Hong Kong",
+"presse": "la presse hongkongaise"
+},
+"IM": {
+"nom": "Île de Man",
+"pays": "l’Île de Man",
+"du_pays": "de l’Île de Man",
+"en_pays": "à l’Île de Man",
+"presse": "la presse de l’Île de Man"
+},
+"JE": {
+"nom": "Jersey",
+"pays": "Jersey",
+"du_pays": "de Jersey",
+"en_pays": "à Jersey",
+"presse": "la presse de Jersey"
+},
+"KY": {
+"nom": "Îles Caïmans",
+"pays": "les Îles Caïmans",
+"du_pays": "des Îles Caïmans",
+"en_pays": "aux Îles Caïmans",
+"presse": "la presse des Îles Caïmans"
+},
+"MO": {
+"nom": "Macao",
+"pays": "Macao",
+"du_pays": "de Macao",
+"en_pays": "à Macao",
+"presse": "la presse de Macao"
+},
+"MP": {
+"nom": "Îles Mariannes du Nord",
+"pays": "les Îles Mariannes du Nord",
+"du_pays": "des Îles Mariannes du Nord",
+"en_pays": "aux Îles Mariannes du Nord",
+"presse": "la presse des Îles Mariannes du Nord"
+},
+"NC": {
+"nom": "Nouvelle-Calédonie",
+"pays": "la Nouvelle-Calédonie",
+"du_pays": "de la Nouvelle-Calédonie",
+"en_pays": "en Nouvelle-Calédonie",
+"presse": "la presse néo-calédonienne"
+},
+"PF": {
+"nom": "Polynésie française",
+"pays": "la Polynésie française",
+"du_pays": "de la Polynésie française",
+"en_pays": "en Polynésie française",
+"presse": "la presse de la Polynésie française"
+},
+"PR": {
+"nom": "Porto Rico",
+"pays": "Porto Rico",
+"du_pays": "de Porto Rico",
+"en_pays": "à Porto Rico",
+"presse": "la presse portoricaine"
+},
+"SX": {
+"nom": "Saint-Martin (partie néerlandaise)",
+"pays": "Saint-Martin (partie néerlandaise)",
+"du_pays": "de Saint-Martin (partie néerlandaise)",
+"en_pays": "à Saint-Martin (partie néerlandaise)",
+"presse": "la presse de Saint-Martin (partie néerlandaise)"
+},
+"TC": {
+"nom": "Îles Turques-et-Caïques",
+"pays": "les Îles Turques-et-Caïques",
+"du_pays": "des Îles Turques-et-Caïques",
+"en_pays": "aux Îles Turques-et-Caïques",
+"presse": "la presse des Îles Turques-et-Caïques"
+},
+"TW": {
+"nom": "Taïwan",
+"pays": "Taïwan",
+"du_pays": "de Taïwan",
+"en_pays": "à Taïwan",
+"presse": "la presse taïwanaise"
+},
+"VG": {
+"nom": "Îles Vierges britanniques",
+"pays": "les Îles Vierges britanniques",
+"du_pays": "des Îles Vierges britanniques",
+"en_pays": "aux Îles Vierges britanniques",
+"presse": "la presse des Îles Vierges britanniques"
+},
+"VI": {
+"nom": "Îles Vierges des États-Unis",
+"pays": "les Îles Vierges des États-Unis",
+"du_pays": "des Îles Vierges des États-Unis",
+"en_pays": "aux Îles Vierges des États-Unis",
+"presse": "la presse des Îles Vierges des États-Unis"
+},
+"XK": {
+"nom": "Kosovo",
+"pays": "le Kosovo",
+"du_pays": "du Kosovo",
+"en_pays": "au Kosovo",
+"presse": "la presse kosovare"
+}
+}

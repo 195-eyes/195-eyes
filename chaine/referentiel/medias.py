@@ -819,6 +819,18 @@ def apparier_smm(w: dict, iso: dict) -> tuple[dict, dict]:
     return direct, proprio
 
 
+def voisins_d_interdits(w: dict, bannis: set[str]) -> dict[str, str]:
+    """Les autres adresses d'une fiche Wikidata qui porte aussi une adresse interdite : souvent le même média, parfois un
+    vandalisme. On ne publie pas l'accusation : ces sites, et ce qu'ils portent, ne sont pas reconnus. Ils attendent d'être
+    relus, puis écrits dans MIROIRS."""
+    r = {}
+    for q, x in w.items():
+        ds = [d for s in x["sites"] if (d := domaine(s))]
+        if any(bannis & set(parents(d)) for d, _ in ds):
+            r |= {d: q for d, profondeur in ds if profondeur <= 1}
+    return r
+
+
 def registre(interdits: dict) -> tuple[list[dict], dict]:
     w, iptv, flux = wikidata(), liste_iptv(), liste_flux()
     t15, t21 = liste_gdelt_pays()
@@ -838,10 +850,7 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             adresses.setdefault(a.removeprefix("www."), e)
     titres = titres_wikidata()
     ecartes = {x["domaine"] for x in interdits["sites"]}
-    # Une fiche Wikidata qui porte aussi une adresse interdite : c'est souvent le même média, parfois un vandalisme.
-    # On ne publie pas l'accusation : le site n'est pas reconnu, et il attend d'être relu, puis écrit dans MIROIRS.
-    bannis = {x["domaine"] for x in interdits["sites"] if x["motif"].startswith("interdit de diffusion")}
-    voisins = {d[0]: q for q, x in w.items() if any((e := domaine(s)) and bannis & set(parents(e[0])) for s in x["sites"]) for s in x["sites"] if (d := domaine(s)) and d[1] == 0}
+    voisins = voisins_d_interdits(w, {x["domaine"] for x in interdits["sites"] if x["motif"].startswith("interdit de diffusion")})
     aujourdhui = datetime.date.today().isoformat()
 
     # Un élément de Wikidata par nom de domaine : l'adresse la plus courte, puis le plus connu.
@@ -1052,9 +1061,9 @@ def registre(interdits: dict) -> tuple[list[dict], dict]:
             manque.append("pays disputé")
         elif not pays_prouve or d in SANS_SIEGE:
             manque.append(f"pays non prouvé, {SANS_SIEGE[d]}" if d in SANS_SIEGE else "pays non prouvé")
-        if d in voisins:
+        if v := next((p for p in parents(d) if p in voisins), None):
             manque.append("même fiche Wikidata qu'un site interdit")
-            journal["à relire : même fiche qu'un site interdit"].append((d, voisins[d]))
+            journal["à relire : même fiche qu'un site interdit"].append((d, voisins[v]))
         reconnu = not manque
         if not reconnu and not (q and "wikidata" in listes) and lu and (d in t21 or d in t15):
             for k in (cle_nom(lu["nom"]), cle_nom(d.split(".")[0])):

@@ -232,7 +232,7 @@ def _texte(contenu: bytes) -> str | None:
 
 def regles(hote: str) -> Regles:
     try:
-        contenu, _ = reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2)
+        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2), TAILLE)
     except reseau.Refus as e:
         # Un fichier absent n'interdit rien ; un refus, une panne ou un fichier énorme ferme tout.
         return Regles(lu=e.code in (404, 410))
@@ -257,7 +257,7 @@ def reserve(texte: str, chemin: str) -> bool:
 
 def reserve_du_site(hote: str, chemin: str) -> bool:
     try:
-        contenu, _ = reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2)
+        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2), 4 * TAILLE)
     except reseau.Refus as e:
         return e.code not in (400, 403, 404, 410)  # beaucoup de sites répondent 403 pour un fichier qu'ils n'ont pas
     return reserve(contenu.decode("utf-8", "replace"), chemin)

@@ -1,6 +1,8 @@
 """Les dépêches reprises. Tous les titres et tous les noms sont inventés."""
+import itertools
 import pathlib
 import sys
+import time
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine/tri"))
@@ -38,6 +40,44 @@ class Depeches(unittest.TestCase):
     def test_le_texte_passe_partout_d_un_site_ne_relie_rien(self):
         d = "Toute l'actualité du jour, en direct et en continu, avec nos journalistes sur le terrain partout dans le pays."
         self.assertEqual(self.groupes(a("Le port de Valmer rouvre", resume=d), a("Le port de Lagora ferme", resume=d), a("Le port de Solvy change de nom", resume=d)), [1, 1, 1])
+
+    def test_un_seul_mot_change_tout(self):
+        for x, y, l in (("La Valmérie attaque la Lagorie au large de Solvy", "La Lagorie attaque la Valmérie au large de Solvy", "fr"),
+                        ("L'ambassade appelle ses ressortissants à quitter la Valmérie", "L'ambassade appelle ses ressortissants à quitter la Lagorie", "fr"),
+                        ("Former minister will stand trial over fraud charges", "Former minister will not stand trial over fraud charges", "en"),
+                        ("L'ancien ministre de Valmer sera jugé pour fraude", "L'ancien ministre de Valmer ne sera pas jugé pour fraude", "fr"),
+                        ("瓦尔梅尔港口三天风暴后重新开放", "瓦尔梅尔港口三天风暴后不重新开放", "zh"), ("ヴァルメル港は三日後に再開する見通し", "ヴァルメル港は三日後に再開しない見通し", "ja"),
+                        ("Séisme de magnitude 5,8 au large de Valmer", "Séisme de magnitude 8,5 au large de Valmer", "fr"), ("Football : Valmer 2-1 Lagora en finale", "Football : Valmer 1-2 Lagora en finale", "fr"),
+                        ("Accident de car près de Valmer : trois morts", "Accident de car près de Valmer : treize morts", "fr"), ("La bourse de Valmer termine en hausse lundi", "La bourse de Valmer termine en baisse lundi", "fr"),
+                        ("Valmer Portus Lagora Mirande Solvy", "Valmer Portus Lagora Mirande Solvy Tarn", "xx")):
+            with self.subTest(y):
+                self.assertEqual(self.groupes(a(x, langue=l), a(y, "deux.test", l)), [1, 1])
+
+    def test_quelques_mots_de_plus(self):
+        long = "Le port de Valmer rouvre après trois jours de tempête"
+        self.assertEqual(self.groupes(a(long), a(f"Direct : {long}", "deux.test")), [2])
+        self.assertEqual(self.groupes(a(long), a(f"{long}, les habitants soulagés, la mairie promet des travaux", "deux.test")), [1, 1])
+
+    def test_meme_resume_mais_autre_nouvelle(self):
+        d = "Le bilan s'alourdit d'heure en heure, selon les secours, qui poursuivent leurs recherches dans la nuit et demandent des renforts."
+        self.assertEqual(self.groupes(a("Inondations à Valmer : 12 morts", resume=d), a("Inondations à Lagora : 19 morts", "deux.test", resume=d)), [1, 1])
+        self.assertEqual(self.groupes(a("Inondations à Valmer", resume=d) | {"pays": ["TD"]}, a("Inondations à Lagora", "deux.test", resume=d) | {"pays": ["SD"]}), [1, 1])
+        self.assertEqual(self.groupes(a("Le maire de Valmer sera jugé", resume=d), a("Le maire de Valmer ne sera pas jugé", "deux.test", resume=d)), [1, 1])
+        self.assertEqual(self.groupes(a("Inondations à Valmer", resume=d + " Le maire parle."), a("Inondations : Valmer sous l'eau", "deux.test", resume=d + " La pluie continue.")), [1, 1])
+        self.assertEqual(self.groupes(a("Inondations à Valmer", resume=d + " Le maire parle."), a("Inondations : Valmer sous l'eau", "deux.test", resume=d[:100] + "…")), [2])
+        self.assertEqual(self.groupes(a("Inondations à Valmer", resume=d), a("Un prix littéraire remis à Lagora", "deux.test", resume=d)), [1, 1])
+
+    def test_le_texte_passe_partout_de_deux_sites_freres(self):
+        d = "Toute l'actualité du jour, en direct et en continu, avec nos journalistes sur le terrain partout dans le pays."
+        self.assertEqual(self.groupes(*[a(f"Le port de {v} change de nom", site, resume=d) for v, site in (("Valmer", "un.test"), ("Lagora", "un.test"), ("Solvy", "deux.test"), ("Mirande", "deux.test"))]), [1] * 4)
+
+    def test_beaucoup_de_titres_banals(self):
+        """Des titres faits des mêmes mots courants : le travail reste borné."""
+        noms = "port ville mairie école route pont gare place marché hôpital stade musée parc usine ferme".split()
+        xs = [a(f"Le {p} de {q} ferme le {r} de {s}", f"s{n}.test") for n, (p, q, r, s) in enumerate(itertools.islice(itertools.product(noms, repeat=4), 0, 50625, 13))]
+        depart = time.monotonic()
+        self.assertEqual(len(doublons.grouper(xs)), len(xs))
+        self.assertLess(time.monotonic() - depart, 20)
 
     def test_chaque_article_est_dans_un_seul_groupe(self):
         xs = [a(f"Titre numéro {i % 7} du journal de Valmer", f"s{i}.test") for i in range(40)] + [a(""), a("?")]

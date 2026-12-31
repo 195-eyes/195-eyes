@@ -11,6 +11,7 @@ import socket
 import threading
 import time
 import urllib.parse
+import zlib
 from collections.abc import Callable
 
 AGENT = "195EyesBot/1.0 (https://195-eyes.com/robot; contact@195-eyes.com)"
@@ -60,8 +61,15 @@ def verifier(url: str) -> str:
     return hote.lower()
 
 
+def _famille(hote: str) -> str:
+    """« ar.exemple.kg » et « ru.exemple.kg » sont le même journal, sur la même machine : une seule file d'attente."""
+    p = hote.split(".")
+    return ".".join(p[-3:] if len(p) > 2 and len(p[-1]) == 2 and len(p[-2]) <= 3 else p[-2:])
+
+
 def attendre(site: str) -> None:
-    """Une demande par seconde au plus vers un même site."""
+    """Une demande par seconde au plus vers un même site, sous-domaines compris."""
+    site = _famille(site)
     with _verrou:
         depart = max(time.monotonic(), _prochain.get(site, 0.0))
         _prochain[site] = depart + 1.0
@@ -146,9 +154,30 @@ def _demander(url: str, entetes: dict, maximum: int, delai: float, fin: float, d
         c.close()
 
 
+def ouvrir(contenu: bytes, tetes: dict, maximum: int) -> bytes:
+    """Le contenu en clair. Nous demandons du texte simple ; certains sites le serrent quand même. Une forme inconnue est un refus, pas une page vide."""
+    forme = tetes.get("content-encoding", "").strip().lower()
+    if forme in ("", "identity"):
+        return contenu
+    if forme not in ("gzip", "x-gzip", "deflate"):
+        raise Refus("compression inconnue")
+    # 47 : gzip ou zlib, selon les premiers octets ; -15 : « deflate » nu, que d'anciens serveurs envoient.
+    for forme_z in (47, -15):
+        z = zlib.decompressobj(forme_z)
+        try:
+            clair = z.decompress(contenu, maximum + 1)
+        except zlib.error:
+            continue
+        if len(clair) > maximum:
+            raise Refus("trop lourd")
+        if z.eof:
+            return clair
+    raise Refus("compression illisible")
+
+
 def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None, donnees: bytes | None = None,
          refuse: Callable[[str], str] | None = None) -> tuple[bytes, dict]:
-    """Rend (contenu, en-têtes). Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer.
+    """Rend (contenu, en-têtes), avec l'adresse vraiment lue sous « :adresse ». Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer.
 
     « refuse » reçoit chaque adresse où le site nous renvoie, avant toute demande, et dit pourquoi nous n'irons pas (rien : on y va).
     Une adresse permise peut renvoyer vers une adresse interdite."""
@@ -162,7 +191,7 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
                     raise TimeoutError
                 code, tetes, contenu = _demander(suite, entetes or {}, maximum, delai, fin, donnees)
                 if code == 200:
-                    return contenu, tetes
+                    return contenu, tetes | {":adresse": suite}
                 if donnees is None and code in (301, 302, 303, 307, 308) and tetes.get("location"):
                     # Les en-têtes arrivent lus en latin-1 : on retrouve les octets, puis on les code.
                     ou = urllib.parse.quote(tetes["location"].strip().encode("latin-1", "replace"), safe=PERMIS)

@@ -87,4 +87,14 @@ Un journal qui ne veut pas figurer sur le site l'écrit dans son `robots.txt` : 
 
 ## Les flux : `flux.json`
 
-Les flux RSS que les journaux nous laissent lire. Avant d'y entrer, un site passe cinq portes : son `robots.txt`, son signal d'usage, sa réserve de fouille (TDMRep), ses conditions, et un flux vivant. Un « peut-être » vaut non. Chaque lecture repasse par les trois premières, et chaque renvoi aussi : une adresse permise peut mener à une adresse interdite. `conditions` dit quelle page a été lue, `a_tenir` ce qu'elle demande.
+Les flux RSS que les journaux nous laissent lire. Avant d'y entrer, un site passe cinq portes : son `robots.txt`, son signal d'usage, sa réserve de fouille (TDMRep, `noai`), ses conditions, et un flux vivant. Un « peut-être » vaut non.
+
+- **Les conditions** : le programme garde leur texte entier et le pied de la page d'accueil ; quelqu'un les lit, et c'est lui qui décide. Une page de conditions vue mais illisible ferme la porte.
+- **Les renvois** : une adresse permise peut mener ailleurs. Chaque renvoi repasse par les trois premières portes et doit mener à la page demandée ; jamais à un article.
+- **Chaque lecture** repasse par les trois premières portes.
+
+`conditions` dit quelle page a été lue, `a_tenir` ce qu'elle demande, `titre_seul` qu'on n'y prend que les titres, sans les résumés.
+
+## Les langues : `langues.json`
+
+Fabriqué par `python chaine/referentiel/langues.py`, jamais modifié à la main. Il reconnaît la langue d'un titre par ses groupes de trois lettres et son écriture, parce qu'un flux dit parfois une langue et en publie une autre.

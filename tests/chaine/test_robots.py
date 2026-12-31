@@ -209,6 +209,13 @@ class Fautes(unittest.TestCase):
                 self.assertFalse(C(f"User-agent: *\nContent-Signal: {signal}").usage)
         self.assertTrue(C("User-agent: *\nContent-Signal: ai-train=no; search=yes, ai-input=yes").usage)
 
+    def test_en_tete_ou_remarque(self):
+        for remarque in ("Robots: noindex", "Crawler: slow", "Bots: blocked", "Block agent: yes", "Agent: AutreRobot"):
+            for debut in ("User-agent: *", "User-agent: 195EyesBot"):
+                self.assertFalse(C(f"{debut}\nDisallow: /admin\n{remarque}\nDisallow: /").permet("/rss"), remarque)
+                self.assertFalse(C(f"{debut}\nDisallow: /rss\n{remarque}\nAllow: /").permet("/rss"), remarque)
+                self.assertTrue(C(f"{debut}\nDisallow: /admin\n{remarque}\nAllow: /").permet("/rss"), remarque)
+
     def test_autres_refus_mal_ecrits(self):
         for texte in ("User-agent:\nDisallow: /", "Sitemap: https://x.test/s.xmlUser-agent: *\nDisallow: /", "User-agent: *\nDisallow: /a\nUseragents below:\nDisallow: /",
                       "User-agent: *\nDisallow: /a\nAgent list\nDisallow: /", "User-agent: *\nDisallow:\n/"):

@@ -48,10 +48,12 @@ class Decoupe:
 
     def a_cheval(self, texte: str, debut: int, fin: int, paire: bool = False) -> bool:
         """Un mot commence avant ce nom et finit dedans, ou commence dedans et finit après.
-        Deux pays en deux signes (« 韩美 ») ne sont pas non plus le début d'un mot plus long."""
+        Deux pays en deux signes (« 韩美 ») ne sont pas non plus le début d'un mot plus long ; « 中德 | 总理 » se lit bien, lui."""
         if paire and any(a <= debut and b > fin for a, b in self.bornes(texte)):
             return True
-        return any(a < debut < b < fin or (debut < a < fin < b and not self._suite(texte, a, b, fin)) for a, b in self.bornes(texte))
+        # « 会谈中国务卿强调 » : pendant les pourparlers, le secrétaire d'État… « 中 » collé à un autre mot peut vouloir dire « pendant ».
+        pendant = texte[debut] == "中" and debut > 0 and bool(SUITE.match(texte[debut - 1]))
+        return any(a < debut < b < fin or (debut < a < fin < b and (pendant and a == fin - 1 or not self._suite(texte, a, b, fin)) and not (paire and b - fin > 1 and texte[fin:b] in self.poids)) for a, b in self.bornes(texte))
 
     def _suite(self, texte: str, a: int, b: int, fin: int) -> bool:
         """« 桃園 | 市長 » : le maire de la ville de Taoyuan. « 全国 | 人大常委会 » : le comité de l'assemblée. Le nom y est bien."""

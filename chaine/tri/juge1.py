@@ -86,7 +86,7 @@ LETTRES = str.maketrans({"ٱ": "ا", "ى": "ي", "ة": "ه", "ی": "ي", "ک": "
 HANGUL = re.compile("[\uac00-\ud7a3]")
 IDEOGRAMMES = re.compile("[\u3400-\u4dbf\u4e00-\u9fff]+")
 KATAKANA = re.compile("[\u30a1-\u30fa\u30fc]+")
-JOUR = re.compile("[0-9〇一二三四五六七八九十今昨本明毎每近連连終终同翌当當即节節生平假休旧舊]")
+JOUR = re.compile("[0-9〇一二三四五六七八九十今昨本明毎每近連连終终同翌当當即节節周週次生平假休旧舊]")
 # Le japonais ne se découpe pas aussi bien : « 会期中国会 » (en session, le Parlement), « 備蓄米政府 » (le riz de réserve, le gouvernement),
 # « 孤独政府 » (la solitude, le gouvernement). Le signe d'avant dit qu'un autre mot est en cours.
 APRES_CHINE = set("会内際民産道債境連宝立有家交公政旗")

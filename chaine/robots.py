@@ -133,7 +133,7 @@ def _ligne(ligne: str) -> tuple[str, str]:
     if ligne[len(tete):len(tete) + 1] in (":", "=", ";") and not (" " in tete.strip() and _cle(tete.split(" ")[0])) and (cle := _cle(tete)):
         return cle, ligne[len(tete):].lstrip(":=; ").strip(_BORDS)
     if ligne[len(tete):len(tete) + 1] in (":", "=") and (tete.strip().lower() in _COURTS or tete.strip().lower().endswith("agent")):  # « Agent: * » ouvre un groupe pour tous : ce n'est pas la suite du groupe d'avant
-        return "agent", ligne[len(tete):].lstrip(":= ").strip(_BORDS)
+        return "court", ligne[len(tete):].lstrip(":= ").strip(_BORDS)
     if ligne[:1] in ("/", "*"):  # une adresse seule, sous un « Disallow: » laissé vide
         return "disallow", ligne
     if ligne[len(tete):len(tete) + 1] in ("/", "*") and _cle(tete) == "disallow":
@@ -171,7 +171,7 @@ def comprendre(texte: str) -> Regles:
     groupes: dict[str, list[list[tuple[str, str]]]] = {NOUS: [], "*": []}
     ouverts: dict[str, list[tuple[str, str]]] = {}
     orphelins: list[tuple[str, str]] = []  # des refus écrits avant tout « User-agent » : ils visent tout le monde
-    en_tete, vu = False, False
+    en_tete, vu, doute = False, False, False
     # Un commentaire et des espaces en trop ne disent rien ; ce qui suit une coupure est un « morceau » de rang 1 ou plus.
     propres = (" ".join(l.lstrip("\ufeff").split("#", 1)[0].replace("：", ":").split()) for l in texte.splitlines())
     for ligne, rang in ((m, rang) for l in propres for rang, m in enumerate(_COUPE.split(l))):
@@ -179,8 +179,16 @@ def comprendre(texte: str) -> Regles:
         cle, val = _ligne(ligne[:LONGUE])
         if cle and len(ligne) > LONGUE:
             return Regles(lu=False)
-        if cle == "allow" and (rang or not vu):
+        if cle == "allow" and (rang or doute or not vu):
             continue  # une permission mal placée n'en est pas une
+        if cle == "court":
+            # « Robots: noindex », « Crawler: slow » : est-ce un en-tête ou une remarque ? Les refus qui suivent comptent encore pour nous, plus les permissions.
+            doute = not (_est_nous(val) or _pour_tous(_noms(val)))
+            if doute:
+                continue
+            cle = "agent"
+        elif cle == "agent":
+            doute = False
         if cle == "agent":
             if not en_tete:
                 ouverts = {}

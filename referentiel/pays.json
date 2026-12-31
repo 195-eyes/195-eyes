@@ -1,0 +1,2653 @@
+{
+ "source": "Unicode CLDR 49.1.0",
+ "langues": [
+  "fr",
+  "en",
+  "es",
+  "pt",
+  "ar",
+  "de"
+ ],
+ "pays": [
+  {
+   "code": "AD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Andorre",
+    "en": "Andorra",
+    "es": "Andorra",
+    "pt": "Andorra",
+    "ar": "أندورا",
+    "de": "Andorra"
+   }
+  },
+  {
+   "code": "AE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Émirats arabes unis",
+    "en": "United Arab Emirates",
+    "es": "Emiratos Árabes Unidos",
+    "pt": "Emirados Árabes Unidos",
+    "ar": "الإمارات العربية المتحدة",
+    "de": "Vereinigte Arabische Emirate"
+   }
+  },
+  {
+   "code": "AF",
+   "statut": "onu",
+   "noms": {
+    "fr": "Afghanistan",
+    "en": "Afghanistan",
+    "es": "Afganistán",
+    "pt": "Afeganistão",
+    "ar": "أفغانستان",
+    "de": "Afghanistan"
+   }
+  },
+  {
+   "code": "AG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Antigua-et-Barbuda",
+    "en": "Antigua & Barbuda",
+    "es": "Antigua y Barbuda",
+    "pt": "Antígua e Barbuda",
+    "ar": "أنتيغوا وبربودا",
+    "de": "Antigua und Barbuda"
+   }
+  },
+  {
+   "code": "AL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Albanie",
+    "en": "Albania",
+    "es": "Albania",
+    "pt": "Albânia",
+    "ar": "ألبانيا",
+    "de": "Albanien"
+   }
+  },
+  {
+   "code": "AM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Arménie",
+    "en": "Armenia",
+    "es": "Armenia",
+    "pt": "Armênia",
+    "ar": "أرمينيا",
+    "de": "Armenien"
+   }
+  },
+  {
+   "code": "AO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Angola",
+    "en": "Angola",
+    "es": "Angola",
+    "pt": "Angola",
+    "ar": "أنغولا",
+    "de": "Angola"
+   }
+  },
+  {
+   "code": "AR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Argentine",
+    "en": "Argentina",
+    "es": "Argentina",
+    "pt": "Argentina",
+    "ar": "الأرجنتين",
+    "de": "Argentinien"
+   }
+  },
+  {
+   "code": "AT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Autriche",
+    "en": "Austria",
+    "es": "Austria",
+    "pt": "Áustria",
+    "ar": "النمسا",
+    "de": "Österreich"
+   }
+  },
+  {
+   "code": "AU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Australie",
+    "en": "Australia",
+    "es": "Australia",
+    "pt": "Austrália",
+    "ar": "أستراليا",
+    "de": "Australien"
+   }
+  },
+  {
+   "code": "AZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Azerbaïdjan",
+    "en": "Azerbaijan",
+    "es": "Azerbaiyán",
+    "pt": "Azerbaijão",
+    "ar": "أذربيجان",
+    "de": "Aserbaidschan"
+   }
+  },
+  {
+   "code": "BA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bosnie-Herzégovine",
+    "en": "Bosnia & Herzegovina",
+    "es": "Bosnia y Herzegovina",
+    "pt": "Bósnia e Herzegovina",
+    "ar": "البوسنة والهرسك",
+    "de": "Bosnien und Herzegowina"
+   }
+  },
+  {
+   "code": "BB",
+   "statut": "onu",
+   "noms": {
+    "fr": "Barbade",
+    "en": "Barbados",
+    "es": "Barbados",
+    "pt": "Barbados",
+    "ar": "بربادوس",
+    "de": "Barbados"
+   }
+  },
+  {
+   "code": "BD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bangladesh",
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "pt": "Bangladesh",
+    "ar": "بنغلاديش",
+    "de": "Bangladesch"
+   }
+  },
+  {
+   "code": "BE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Belgique",
+    "en": "Belgium",
+    "es": "Bélgica",
+    "pt": "Bélgica",
+    "ar": "بلجيكا",
+    "de": "Belgien"
+   }
+  },
+  {
+   "code": "BF",
+   "statut": "onu",
+   "noms": {
+    "fr": "Burkina Faso",
+    "en": "Burkina Faso",
+    "es": "Burkina Faso",
+    "pt": "Burquina Faso",
+    "ar": "بوركينا فاسو",
+    "de": "Burkina Faso"
+   }
+  },
+  {
+   "code": "BG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bulgarie",
+    "en": "Bulgaria",
+    "es": "Bulgaria",
+    "pt": "Bulgária",
+    "ar": "بلغاريا",
+    "de": "Bulgarien"
+   }
+  },
+  {
+   "code": "BH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bahreïn",
+    "en": "Bahrain",
+    "es": "Baréin",
+    "pt": "Barein",
+    "ar": "البحرين",
+    "de": "Bahrain"
+   }
+  },
+  {
+   "code": "BI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Burundi",
+    "en": "Burundi",
+    "es": "Burundi",
+    "pt": "Burundi",
+    "ar": "بوروندي",
+    "de": "Burundi"
+   }
+  },
+  {
+   "code": "BJ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bénin",
+    "en": "Benin",
+    "es": "Benín",
+    "pt": "Benin",
+    "ar": "بنين",
+    "de": "Benin"
+   }
+  },
+  {
+   "code": "BN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Brunei",
+    "en": "Brunei",
+    "es": "Brunéi",
+    "pt": "Brunei",
+    "ar": "بروناي",
+    "de": "Brunei Darussalam"
+   }
+  },
+  {
+   "code": "BO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bolivie",
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "pt": "Bolívia",
+    "ar": "بوليفيا",
+    "de": "Bolivien"
+   }
+  },
+  {
+   "code": "BR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Brésil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "pt": "Brasil",
+    "ar": "البرازيل",
+    "de": "Brasilien"
+   }
+  },
+  {
+   "code": "BS",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bahamas",
+    "en": "Bahamas",
+    "es": "Bahamas",
+    "pt": "Bahamas",
+    "ar": "جزر البهاما",
+    "de": "Bahamas"
+   }
+  },
+  {
+   "code": "BT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Bhoutan",
+    "en": "Bhutan",
+    "es": "Bután",
+    "pt": "Butão",
+    "ar": "بوتان",
+    "de": "Bhutan"
+   }
+  },
+  {
+   "code": "BW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Botswana",
+    "en": "Botswana",
+    "es": "Botsuana",
+    "pt": "Botsuana",
+    "ar": "بوتسوانا",
+    "de": "Botsuana"
+   }
+  },
+  {
+   "code": "BY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Biélorussie",
+    "en": "Belarus",
+    "es": "Bielorrusia",
+    "pt": "Bielorrússia",
+    "ar": "بيلاروس",
+    "de": "Belarus"
+   }
+  },
+  {
+   "code": "BZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Belize",
+    "en": "Belize",
+    "es": "Belice",
+    "pt": "Belize",
+    "ar": "بليز",
+    "de": "Belize"
+   }
+  },
+  {
+   "code": "CA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Canada",
+    "en": "Canada",
+    "es": "Canadá",
+    "pt": "Canadá",
+    "ar": "كندا",
+    "de": "Kanada"
+   }
+  },
+  {
+   "code": "CD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Congo-Kinshasa",
+    "en": "Congo - Kinshasa",
+    "es": "República Democrática del Congo",
+    "pt": "Congo - Kinshasa",
+    "ar": "الكونغو - كينشاسا",
+    "de": "Kongo-Kinshasa"
+   }
+  },
+  {
+   "code": "CF",
+   "statut": "onu",
+   "noms": {
+    "fr": "République centrafricaine",
+    "en": "Central African Republic",
+    "es": "República Centroafricana",
+    "pt": "República Centro-Africana",
+    "ar": "جمهورية أفريقيا الوسطى",
+    "de": "Zentralafrikanische Republik"
+   }
+  },
+  {
+   "code": "CG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Congo-Brazzaville",
+    "en": "Congo - Brazzaville",
+    "es": "Congo",
+    "pt": "República do Congo",
+    "ar": "الكونغو - برازافيل",
+    "de": "Kongo-Brazzaville"
+   }
+  },
+  {
+   "code": "CH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Suisse",
+    "en": "Switzerland",
+    "es": "Suiza",
+    "pt": "Suíça",
+    "ar": "سويسرا",
+    "de": "Schweiz"
+   }
+  },
+  {
+   "code": "CI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Côte d'Ivoire",
+    "en": "Côte d’Ivoire",
+    "es": "Côte d’Ivoire",
+    "pt": "Costa do Marfim",
+    "ar": "ساحل العاج",
+    "de": "Côte d’Ivoire"
+   }
+  },
+  {
+   "code": "CL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Chili",
+    "en": "Chile",
+    "es": "Chile",
+    "pt": "Chile",
+    "ar": "تشيلي",
+    "de": "Chile"
+   }
+  },
+  {
+   "code": "CM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Cameroun",
+    "en": "Cameroon",
+    "es": "Camerún",
+    "pt": "Camarões",
+    "ar": "الكاميرون",
+    "de": "Kamerun"
+   }
+  },
+  {
+   "code": "CN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Chine",
+    "en": "China",
+    "es": "China",
+    "pt": "China",
+    "ar": "الصين",
+    "de": "China"
+   }
+  },
+  {
+   "code": "CO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Colombie",
+    "en": "Colombia",
+    "es": "Colombia",
+    "pt": "Colômbia",
+    "ar": "كولومبيا",
+    "de": "Kolumbien"
+   }
+  },
+  {
+   "code": "CR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Costa Rica",
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "pt": "Costa Rica",
+    "ar": "كوستاريكا",
+    "de": "Costa Rica"
+   }
+  },
+  {
+   "code": "CU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Cuba",
+    "en": "Cuba",
+    "es": "Cuba",
+    "pt": "Cuba",
+    "ar": "كوبا",
+    "de": "Kuba"
+   }
+  },
+  {
+   "code": "CV",
+   "statut": "onu",
+   "noms": {
+    "fr": "Cap-Vert",
+    "en": "Cape Verde",
+    "es": "Cabo Verde",
+    "pt": "Cabo Verde",
+    "ar": "الرأس الأخضر",
+    "de": "Cabo Verde"
+   }
+  },
+  {
+   "code": "CY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Chypre",
+    "en": "Cyprus",
+    "es": "Chipre",
+    "pt": "Chipre",
+    "ar": "قبرص",
+    "de": "Zypern"
+   }
+  },
+  {
+   "code": "CZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tchéquie",
+    "en": "Czechia",
+    "es": "Chequia",
+    "pt": "Tchéquia",
+    "ar": "التشيك",
+    "de": "Tschechien"
+   }
+  },
+  {
+   "code": "DE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Allemagne",
+    "en": "Germany",
+    "es": "Alemania",
+    "pt": "Alemanha",
+    "ar": "ألمانيا",
+    "de": "Deutschland"
+   }
+  },
+  {
+   "code": "DJ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Djibouti",
+    "en": "Djibouti",
+    "es": "Yibuti",
+    "pt": "Djibuti",
+    "ar": "جيبوتي",
+    "de": "Dschibuti"
+   }
+  },
+  {
+   "code": "DK",
+   "statut": "onu",
+   "noms": {
+    "fr": "Danemark",
+    "en": "Denmark",
+    "es": "Dinamarca",
+    "pt": "Dinamarca",
+    "ar": "الدانمرك",
+    "de": "Dänemark"
+   }
+  },
+  {
+   "code": "DM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Dominique",
+    "en": "Dominica",
+    "es": "Dominica",
+    "pt": "Dominica",
+    "ar": "دومينيكا",
+    "de": "Dominica"
+   }
+  },
+  {
+   "code": "DO",
+   "statut": "onu",
+   "noms": {
+    "fr": "République dominicaine",
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "pt": "República Dominicana",
+    "ar": "جمهورية الدومينيكان",
+    "de": "Dominikanische Republik"
+   }
+  },
+  {
+   "code": "DZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Algérie",
+    "en": "Algeria",
+    "es": "Argelia",
+    "pt": "Argélia",
+    "ar": "الجزائر",
+    "de": "Algerien"
+   }
+  },
+  {
+   "code": "EC",
+   "statut": "onu",
+   "noms": {
+    "fr": "Équateur",
+    "en": "Ecuador",
+    "es": "Ecuador",
+    "pt": "Equador",
+    "ar": "الإكوادور",
+    "de": "Ecuador"
+   }
+  },
+  {
+   "code": "EE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Estonie",
+    "en": "Estonia",
+    "es": "Estonia",
+    "pt": "Estônia",
+    "ar": "إستونيا",
+    "de": "Estland"
+   }
+  },
+  {
+   "code": "EG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Égypte",
+    "en": "Egypt",
+    "es": "Egipto",
+    "pt": "Egito",
+    "ar": "مصر",
+    "de": "Ägypten"
+   }
+  },
+  {
+   "code": "ER",
+   "statut": "onu",
+   "noms": {
+    "fr": "Érythrée",
+    "en": "Eritrea",
+    "es": "Eritrea",
+    "pt": "Eritreia",
+    "ar": "إريتريا",
+    "de": "Eritrea"
+   }
+  },
+  {
+   "code": "ES",
+   "statut": "onu",
+   "noms": {
+    "fr": "Espagne",
+    "en": "Spain",
+    "es": "España",
+    "pt": "Espanha",
+    "ar": "إسبانيا",
+    "de": "Spanien"
+   }
+  },
+  {
+   "code": "ET",
+   "statut": "onu",
+   "noms": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "pt": "Etiópia",
+    "ar": "إثيوبيا",
+    "de": "Äthiopien"
+   }
+  },
+  {
+   "code": "FI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Finlande",
+    "en": "Finland",
+    "es": "Finlandia",
+    "pt": "Finlândia",
+    "ar": "فنلندا",
+    "de": "Finnland"
+   }
+  },
+  {
+   "code": "FJ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Fidji",
+    "en": "Fiji",
+    "es": "Fiyi",
+    "pt": "Fiji",
+    "ar": "فيجي",
+    "de": "Fidschi"
+   }
+  },
+  {
+   "code": "FM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Micronésie",
+    "en": "Micronesia",
+    "es": "Micronesia",
+    "pt": "Micronésia",
+    "ar": "ميكرونيزيا",
+    "de": "Mikronesien"
+   }
+  },
+  {
+   "code": "FR",
+   "statut": "onu",
+   "noms": {
+    "fr": "France",
+    "en": "France",
+    "es": "Francia",
+    "pt": "França",
+    "ar": "فرنسا",
+    "de": "Frankreich"
+   }
+  },
+  {
+   "code": "GA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Gabon",
+    "en": "Gabon",
+    "es": "Gabón",
+    "pt": "Gabão",
+    "ar": "الغابون",
+    "de": "Gabun"
+   }
+  },
+  {
+   "code": "GB",
+   "statut": "onu",
+   "noms": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "pt": "Reino Unido",
+    "ar": "المملكة المتحدة",
+    "de": "Vereinigtes Königreich"
+   }
+  },
+  {
+   "code": "GD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Grenade",
+    "en": "Grenada",
+    "es": "Granada",
+    "pt": "Granada",
+    "ar": "غرينادا",
+    "de": "Grenada"
+   }
+  },
+  {
+   "code": "GE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Géorgie",
+    "en": "Georgia",
+    "es": "Georgia",
+    "pt": "Geórgia",
+    "ar": "جورجيا",
+    "de": "Georgien"
+   }
+  },
+  {
+   "code": "GH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Ghana",
+    "en": "Ghana",
+    "es": "Ghana",
+    "pt": "Gana",
+    "ar": "غانا",
+    "de": "Ghana"
+   }
+  },
+  {
+   "code": "GM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Gambie",
+    "en": "Gambia",
+    "es": "Gambia",
+    "pt": "Gâmbia",
+    "ar": "غامبيا",
+    "de": "Gambia"
+   }
+  },
+  {
+   "code": "GN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Guinée",
+    "en": "Guinea",
+    "es": "Guinea",
+    "pt": "Guiné",
+    "ar": "غينيا",
+    "de": "Guinea"
+   }
+  },
+  {
+   "code": "GQ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Guinée équatoriale",
+    "en": "Equatorial Guinea",
+    "es": "Guinea Ecuatorial",
+    "pt": "Guiné Equatorial",
+    "ar": "غينيا الاستوائية",
+    "de": "Äquatorialguinea"
+   }
+  },
+  {
+   "code": "GR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Grèce",
+    "en": "Greece",
+    "es": "Grecia",
+    "pt": "Grécia",
+    "ar": "اليونان",
+    "de": "Griechenland"
+   }
+  },
+  {
+   "code": "GT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Guatemala",
+    "en": "Guatemala",
+    "es": "Guatemala",
+    "pt": "Guatemala",
+    "ar": "غواتيمالا",
+    "de": "Guatemala"
+   }
+  },
+  {
+   "code": "GW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Guinée-Bissau",
+    "en": "Guinea-Bissau",
+    "es": "Guinea-Bisáu",
+    "pt": "Guiné-Bissau",
+    "ar": "غينيا بيساو",
+    "de": "Guinea-Bissau"
+   }
+  },
+  {
+   "code": "GY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Guyana",
+    "en": "Guyana",
+    "es": "Guyana",
+    "pt": "Guiana",
+    "ar": "غيانا",
+    "de": "Guyana"
+   }
+  },
+  {
+   "code": "HN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Honduras",
+    "en": "Honduras",
+    "es": "Honduras",
+    "pt": "Honduras",
+    "ar": "هندوراس",
+    "de": "Honduras"
+   }
+  },
+  {
+   "code": "HR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Croatie",
+    "en": "Croatia",
+    "es": "Croacia",
+    "pt": "Croácia",
+    "ar": "كرواتيا",
+    "de": "Kroatien"
+   }
+  },
+  {
+   "code": "HT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Haïti",
+    "en": "Haiti",
+    "es": "Haití",
+    "pt": "Haiti",
+    "ar": "هايتي",
+    "de": "Haiti"
+   }
+  },
+  {
+   "code": "HU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Hongrie",
+    "en": "Hungary",
+    "es": "Hungría",
+    "pt": "Hungria",
+    "ar": "هنغاريا",
+    "de": "Ungarn"
+   }
+  },
+  {
+   "code": "ID",
+   "statut": "onu",
+   "noms": {
+    "fr": "Indonésie",
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "pt": "Indonésia",
+    "ar": "إندونيسيا",
+    "de": "Indonesien"
+   }
+  },
+  {
+   "code": "IE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Irlande",
+    "en": "Ireland",
+    "es": "Irlanda",
+    "pt": "Irlanda",
+    "ar": "أيرلندا",
+    "de": "Irland"
+   }
+  },
+  {
+   "code": "IL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Israël",
+    "en": "Israel",
+    "es": "Israel",
+    "pt": "Israel",
+    "ar": "إسرائيل",
+    "de": "Israel"
+   }
+  },
+  {
+   "code": "IN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Inde",
+    "en": "India",
+    "es": "India",
+    "pt": "Índia",
+    "ar": "الهند",
+    "de": "Indien"
+   }
+  },
+  {
+   "code": "IQ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Irak",
+    "en": "Iraq",
+    "es": "Irak",
+    "pt": "Iraque",
+    "ar": "العراق",
+    "de": "Irak"
+   }
+  },
+  {
+   "code": "IR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Iran",
+    "en": "Iran",
+    "es": "Irán",
+    "pt": "Irã",
+    "ar": "إيران",
+    "de": "Iran"
+   }
+  },
+  {
+   "code": "IS",
+   "statut": "onu",
+   "noms": {
+    "fr": "Islande",
+    "en": "Iceland",
+    "es": "Islandia",
+    "pt": "Islândia",
+    "ar": "آيسلندا",
+    "de": "Island"
+   }
+  },
+  {
+   "code": "IT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Italie",
+    "en": "Italy",
+    "es": "Italia",
+    "pt": "Itália",
+    "ar": "إيطاليا",
+    "de": "Italien"
+   }
+  },
+  {
+   "code": "JM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Jamaïque",
+    "en": "Jamaica",
+    "es": "Jamaica",
+    "pt": "Jamaica",
+    "ar": "جامايكا",
+    "de": "Jamaika"
+   }
+  },
+  {
+   "code": "JO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Jordanie",
+    "en": "Jordan",
+    "es": "Jordania",
+    "pt": "Jordânia",
+    "ar": "الأردن",
+    "de": "Jordanien"
+   }
+  },
+  {
+   "code": "JP",
+   "statut": "onu",
+   "noms": {
+    "fr": "Japon",
+    "en": "Japan",
+    "es": "Japón",
+    "pt": "Japão",
+    "ar": "اليابان",
+    "de": "Japan"
+   }
+  },
+  {
+   "code": "KE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Kenya",
+    "en": "Kenya",
+    "es": "Kenia",
+    "pt": "Quênia",
+    "ar": "كينيا",
+    "de": "Kenia"
+   }
+  },
+  {
+   "code": "KG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Kirghizstan",
+    "en": "Kyrgyzstan",
+    "es": "Kirguistán",
+    "pt": "Quirguistão",
+    "ar": "قيرغيزستان",
+    "de": "Kirgisistan"
+   }
+  },
+  {
+   "code": "KH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Cambodge",
+    "en": "Cambodia",
+    "es": "Camboya",
+    "pt": "Camboja",
+    "ar": "كمبوديا",
+    "de": "Kambodscha"
+   }
+  },
+  {
+   "code": "KI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Kiribati",
+    "en": "Kiribati",
+    "es": "Kiribati",
+    "pt": "Quiribati",
+    "ar": "كيريباتي",
+    "de": "Kiribati"
+   }
+  },
+  {
+   "code": "KM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Comores",
+    "en": "Comoros",
+    "es": "Comoras",
+    "pt": "Comores",
+    "ar": "جزر القمر",
+    "de": "Komoren"
+   }
+  },
+  {
+   "code": "KN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Saint-Christophe-et-Niévès",
+    "en": "St. Kitts & Nevis",
+    "es": "San Cristóbal y Nieves",
+    "pt": "São Cristóvão e Névis",
+    "ar": "سانت كيتس ونيفيس",
+    "de": "St. Kitts und Nevis"
+   }
+  },
+  {
+   "code": "KP",
+   "statut": "onu",
+   "noms": {
+    "fr": "Corée du Nord",
+    "en": "North Korea",
+    "es": "Corea del Norte",
+    "pt": "Coreia do Norte",
+    "ar": "كوريا الشمالية",
+    "de": "Nordkorea"
+   }
+  },
+  {
+   "code": "KR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Corée du Sud",
+    "en": "South Korea",
+    "es": "Corea del Sur",
+    "pt": "Coreia do Sul",
+    "ar": "كوريا الجنوبية",
+    "de": "Südkorea"
+   }
+  },
+  {
+   "code": "KW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Koweït",
+    "en": "Kuwait",
+    "es": "Kuwait",
+    "pt": "Kuwait",
+    "ar": "الكويت",
+    "de": "Kuwait"
+   }
+  },
+  {
+   "code": "KZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Kazakhstan",
+    "en": "Kazakhstan",
+    "es": "Kazajistán",
+    "pt": "Cazaquistão",
+    "ar": "كازاخستان",
+    "de": "Kasachstan"
+   }
+  },
+  {
+   "code": "LA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Laos",
+    "en": "Laos",
+    "es": "Laos",
+    "pt": "Laos",
+    "ar": "لاوس",
+    "de": "Laos"
+   }
+  },
+  {
+   "code": "LB",
+   "statut": "onu",
+   "noms": {
+    "fr": "Liban",
+    "en": "Lebanon",
+    "es": "Líbano",
+    "pt": "Líbano",
+    "ar": "لبنان",
+    "de": "Libanon"
+   }
+  },
+  {
+   "code": "LC",
+   "statut": "onu",
+   "noms": {
+    "fr": "Sainte-Lucie",
+    "en": "St. Lucia",
+    "es": "Santa Lucía",
+    "pt": "Santa Lúcia",
+    "ar": "سانت لوسيا",
+    "de": "St. Lucia"
+   }
+  },
+  {
+   "code": "LI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Liechtenstein",
+    "en": "Liechtenstein",
+    "es": "Liechtenstein",
+    "pt": "Liechtenstein",
+    "ar": "ليختنشتاين",
+    "de": "Liechtenstein"
+   }
+  },
+  {
+   "code": "LK",
+   "statut": "onu",
+   "noms": {
+    "fr": "Sri Lanka",
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "pt": "Sri Lanka",
+    "ar": "سريلانكا",
+    "de": "Sri Lanka"
+   }
+  },
+  {
+   "code": "LR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Liberia",
+    "en": "Liberia",
+    "es": "Liberia",
+    "pt": "Libéria",
+    "ar": "ليبيريا",
+    "de": "Liberia"
+   }
+  },
+  {
+   "code": "LS",
+   "statut": "onu",
+   "noms": {
+    "fr": "Lesotho",
+    "en": "Lesotho",
+    "es": "Lesoto",
+    "pt": "Lesoto",
+    "ar": "ليسوتو",
+    "de": "Lesotho"
+   }
+  },
+  {
+   "code": "LT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Lituanie",
+    "en": "Lithuania",
+    "es": "Lituania",
+    "pt": "Lituânia",
+    "ar": "ليتوانيا",
+    "de": "Litauen"
+   }
+  },
+  {
+   "code": "LU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Luxembourg",
+    "en": "Luxembourg",
+    "es": "Luxemburgo",
+    "pt": "Luxemburgo",
+    "ar": "لوكسمبورغ",
+    "de": "Luxemburg"
+   }
+  },
+  {
+   "code": "LV",
+   "statut": "onu",
+   "noms": {
+    "fr": "Lettonie",
+    "en": "Latvia",
+    "es": "Letonia",
+    "pt": "Letônia",
+    "ar": "لاتفيا",
+    "de": "Lettland"
+   }
+  },
+  {
+   "code": "LY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Libye",
+    "en": "Libya",
+    "es": "Libia",
+    "pt": "Líbia",
+    "ar": "ليبيا",
+    "de": "Libyen"
+   }
+  },
+  {
+   "code": "MA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "es": "Marruecos",
+    "pt": "Marrocos",
+    "ar": "المغرب",
+    "de": "Marokko"
+   }
+  },
+  {
+   "code": "MC",
+   "statut": "onu",
+   "noms": {
+    "fr": "Monaco",
+    "en": "Monaco",
+    "es": "Mónaco",
+    "pt": "Mônaco",
+    "ar": "موناكو",
+    "de": "Monaco"
+   }
+  },
+  {
+   "code": "MD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Moldavie",
+    "en": "Moldova",
+    "es": "Moldavia",
+    "pt": "Moldávia",
+    "ar": "مولدوفا",
+    "de": "Republik Moldau"
+   }
+  },
+  {
+   "code": "ME",
+   "statut": "onu",
+   "noms": {
+    "fr": "Monténégro",
+    "en": "Montenegro",
+    "es": "Montenegro",
+    "pt": "Montenegro",
+    "ar": "الجبل الأسود",
+    "de": "Montenegro"
+   }
+  },
+  {
+   "code": "MG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Madagascar",
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "pt": "Madagascar",
+    "ar": "مدغشقر",
+    "de": "Madagaskar"
+   }
+  },
+  {
+   "code": "MH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Îles Marshall",
+    "en": "Marshall Islands",
+    "es": "Islas Marshall",
+    "pt": "Ilhas Marshall",
+    "ar": "جزر مارشال",
+    "de": "Marshallinseln"
+   }
+  },
+  {
+   "code": "MK",
+   "statut": "onu",
+   "noms": {
+    "fr": "Macédoine du Nord",
+    "en": "North Macedonia",
+    "es": "Macedonia del Norte",
+    "pt": "Macedônia do Norte",
+    "ar": "مقدونيا الشمالية",
+    "de": "Nordmazedonien"
+   }
+  },
+  {
+   "code": "ML",
+   "statut": "onu",
+   "noms": {
+    "fr": "Mali",
+    "en": "Mali",
+    "es": "Mali",
+    "pt": "Mali",
+    "ar": "مالي",
+    "de": "Mali"
+   }
+  },
+  {
+   "code": "MM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Myanmar (Birmanie)",
+    "en": "Myanmar (Burma)",
+    "es": "Myanmar (Birmania)",
+    "pt": "Mianmar (Birmânia)",
+    "ar": "ميانمار (بورما)",
+    "de": "Myanmar"
+   }
+  },
+  {
+   "code": "MN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Mongolie",
+    "en": "Mongolia",
+    "es": "Mongolia",
+    "pt": "Mongólia",
+    "ar": "منغوليا",
+    "de": "Mongolei"
+   }
+  },
+  {
+   "code": "MR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Mauritanie",
+    "en": "Mauritania",
+    "es": "Mauritania",
+    "pt": "Mauritânia",
+    "ar": "موريتانيا",
+    "de": "Mauretanien"
+   }
+  },
+  {
+   "code": "MT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Malte",
+    "en": "Malta",
+    "es": "Malta",
+    "pt": "Malta",
+    "ar": "مالطا",
+    "de": "Malta"
+   }
+  },
+  {
+   "code": "MU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Maurice",
+    "en": "Mauritius",
+    "es": "Mauricio",
+    "pt": "Maurício",
+    "ar": "موريشيوس",
+    "de": "Mauritius"
+   }
+  },
+  {
+   "code": "MV",
+   "statut": "onu",
+   "noms": {
+    "fr": "Maldives",
+    "en": "Maldives",
+    "es": "Maldivas",
+    "pt": "Maldivas",
+    "ar": "جزر المالديف",
+    "de": "Malediven"
+   }
+  },
+  {
+   "code": "MW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Malawi",
+    "en": "Malawi",
+    "es": "Malaui",
+    "pt": "Malaui",
+    "ar": "ملاوي",
+    "de": "Malawi"
+   }
+  },
+  {
+   "code": "MX",
+   "statut": "onu",
+   "noms": {
+    "fr": "Mexique",
+    "en": "Mexico",
+    "es": "México",
+    "pt": "México",
+    "ar": "المكسيك",
+    "de": "Mexiko"
+   }
+  },
+  {
+   "code": "MY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Malaisie",
+    "en": "Malaysia",
+    "es": "Malasia",
+    "pt": "Malásia",
+    "ar": "ماليزيا",
+    "de": "Malaysia"
+   }
+  },
+  {
+   "code": "MZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Mozambique",
+    "en": "Mozambique",
+    "es": "Mozambique",
+    "pt": "Moçambique",
+    "ar": "موزمبيق",
+    "de": "Mosambik"
+   }
+  },
+  {
+   "code": "NA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Namibie",
+    "en": "Namibia",
+    "es": "Namibia",
+    "pt": "Namíbia",
+    "ar": "ناميبيا",
+    "de": "Namibia"
+   }
+  },
+  {
+   "code": "NE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Niger",
+    "en": "Niger",
+    "es": "Níger",
+    "pt": "Níger",
+    "ar": "النيجر",
+    "de": "Niger"
+   }
+  },
+  {
+   "code": "NG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Nigeria",
+    "en": "Nigeria",
+    "es": "Nigeria",
+    "pt": "Nigéria",
+    "ar": "نيجيريا",
+    "de": "Nigeria"
+   }
+  },
+  {
+   "code": "NI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Nicaragua",
+    "en": "Nicaragua",
+    "es": "Nicaragua",
+    "pt": "Nicarágua",
+    "ar": "نيكاراغوا",
+    "de": "Nicaragua"
+   }
+  },
+  {
+   "code": "NL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Pays-Bas",
+    "en": "Netherlands",
+    "es": "Países Bajos",
+    "pt": "Países Baixos",
+    "ar": "هولندا",
+    "de": "Niederlande"
+   }
+  },
+  {
+   "code": "NO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Norvège",
+    "en": "Norway",
+    "es": "Noruega",
+    "pt": "Noruega",
+    "ar": "النرويج",
+    "de": "Norwegen"
+   }
+  },
+  {
+   "code": "NP",
+   "statut": "onu",
+   "noms": {
+    "fr": "Népal",
+    "en": "Nepal",
+    "es": "Nepal",
+    "pt": "Nepal",
+    "ar": "نيبال",
+    "de": "Nepal"
+   }
+  },
+  {
+   "code": "NR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Nauru",
+    "en": "Nauru",
+    "es": "Nauru",
+    "pt": "Nauru",
+    "ar": "ناورو",
+    "de": "Nauru"
+   }
+  },
+  {
+   "code": "NZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Nouvelle-Zélande",
+    "en": "New Zealand",
+    "es": "Nueva Zelanda",
+    "pt": "Nova Zelândia",
+    "ar": "نيوزيلندا",
+    "de": "Neuseeland"
+   }
+  },
+  {
+   "code": "OM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Oman",
+    "en": "Oman",
+    "es": "Omán",
+    "pt": "Omã",
+    "ar": "عُمان",
+    "de": "Oman"
+   }
+  },
+  {
+   "code": "PA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Panama",
+    "en": "Panama",
+    "es": "Panamá",
+    "pt": "Panamá",
+    "ar": "بنما",
+    "de": "Panama"
+   }
+  },
+  {
+   "code": "PE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Pérou",
+    "en": "Peru",
+    "es": "Perú",
+    "pt": "Peru",
+    "ar": "بيرو",
+    "de": "Peru"
+   }
+  },
+  {
+   "code": "PG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Papouasie-Nouvelle-Guinée",
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "pt": "Papua-Nova Guiné",
+    "ar": "بابوا غينيا الجديدة",
+    "de": "Papua-Neuguinea"
+   }
+  },
+  {
+   "code": "PH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Philippines",
+    "en": "Philippines",
+    "es": "Filipinas",
+    "pt": "Filipinas",
+    "ar": "الفلبين",
+    "de": "Philippinen"
+   }
+  },
+  {
+   "code": "PK",
+   "statut": "onu",
+   "noms": {
+    "fr": "Pakistan",
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "pt": "Paquistão",
+    "ar": "باكستان",
+    "de": "Pakistan"
+   }
+  },
+  {
+   "code": "PL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Pologne",
+    "en": "Poland",
+    "es": "Polonia",
+    "pt": "Polônia",
+    "ar": "بولندا",
+    "de": "Polen"
+   }
+  },
+  {
+   "code": "PT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Portugal",
+    "en": "Portugal",
+    "es": "Portugal",
+    "pt": "Portugal",
+    "ar": "البرتغال",
+    "de": "Portugal"
+   }
+  },
+  {
+   "code": "PW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Palaos",
+    "en": "Palau",
+    "es": "Palaos",
+    "pt": "Palau",
+    "ar": "بالاو",
+    "de": "Palau"
+   }
+  },
+  {
+   "code": "PY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Paraguay",
+    "en": "Paraguay",
+    "es": "Paraguay",
+    "pt": "Paraguai",
+    "ar": "باراغواي",
+    "de": "Paraguay"
+   }
+  },
+  {
+   "code": "QA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Qatar",
+    "en": "Qatar",
+    "es": "Catar",
+    "pt": "Catar",
+    "ar": "قطر",
+    "de": "Katar"
+   }
+  },
+  {
+   "code": "RO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Roumanie",
+    "en": "Romania",
+    "es": "Rumanía",
+    "pt": "Romênia",
+    "ar": "رومانيا",
+    "de": "Rumänien"
+   }
+  },
+  {
+   "code": "RS",
+   "statut": "onu",
+   "noms": {
+    "fr": "Serbie",
+    "en": "Serbia",
+    "es": "Serbia",
+    "pt": "Sérvia",
+    "ar": "صربيا",
+    "de": "Serbien"
+   }
+  },
+  {
+   "code": "RU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Russie",
+    "en": "Russia",
+    "es": "Rusia",
+    "pt": "Rússia",
+    "ar": "روسيا",
+    "de": "Russland"
+   }
+  },
+  {
+   "code": "RW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Rwanda",
+    "en": "Rwanda",
+    "es": "Ruanda",
+    "pt": "Ruanda",
+    "ar": "رواندا",
+    "de": "Ruanda"
+   }
+  },
+  {
+   "code": "SA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Arabie saoudite",
+    "en": "Saudi Arabia",
+    "es": "Arabia Saudí",
+    "pt": "Arábia Saudita",
+    "ar": "المملكة العربية السعودية",
+    "de": "Saudi-Arabien"
+   }
+  },
+  {
+   "code": "SB",
+   "statut": "onu",
+   "noms": {
+    "fr": "Îles Salomon",
+    "en": "Solomon Islands",
+    "es": "Islas Salomón",
+    "pt": "Ilhas Salomão",
+    "ar": "جزر سليمان",
+    "de": "Salomonen"
+   }
+  },
+  {
+   "code": "SC",
+   "statut": "onu",
+   "noms": {
+    "fr": "Seychelles",
+    "en": "Seychelles",
+    "es": "Seychelles",
+    "pt": "Seicheles",
+    "ar": "سيشل",
+    "de": "Seychellen"
+   }
+  },
+  {
+   "code": "SD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Soudan",
+    "en": "Sudan",
+    "es": "Sudán",
+    "pt": "Sudão",
+    "ar": "السودان",
+    "de": "Sudan"
+   }
+  },
+  {
+   "code": "SE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Suède",
+    "en": "Sweden",
+    "es": "Suecia",
+    "pt": "Suécia",
+    "ar": "السويد",
+    "de": "Schweden"
+   }
+  },
+  {
+   "code": "SG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Singapour",
+    "en": "Singapore",
+    "es": "Singapur",
+    "pt": "Singapura",
+    "ar": "سنغافورة",
+    "de": "Singapur"
+   }
+  },
+  {
+   "code": "SI",
+   "statut": "onu",
+   "noms": {
+    "fr": "Slovénie",
+    "en": "Slovenia",
+    "es": "Eslovenia",
+    "pt": "Eslovênia",
+    "ar": "سلوفينيا",
+    "de": "Slowenien"
+   }
+  },
+  {
+   "code": "SK",
+   "statut": "onu",
+   "noms": {
+    "fr": "Slovaquie",
+    "en": "Slovakia",
+    "es": "Eslovaquia",
+    "pt": "Eslováquia",
+    "ar": "سلوفاكيا",
+    "de": "Slowakei"
+   }
+  },
+  {
+   "code": "SL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Sierra Leone",
+    "en": "Sierra Leone",
+    "es": "Sierra Leona",
+    "pt": "Serra Leoa",
+    "ar": "سيراليون",
+    "de": "Sierra Leone"
+   }
+  },
+  {
+   "code": "SM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Saint-Marin",
+    "en": "San Marino",
+    "es": "San Marino",
+    "pt": "San Marino",
+    "ar": "سان مارينو",
+    "de": "San Marino"
+   }
+  },
+  {
+   "code": "SN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Sénégal",
+    "en": "Senegal",
+    "es": "Senegal",
+    "pt": "Senegal",
+    "ar": "السنغال",
+    "de": "Senegal"
+   }
+  },
+  {
+   "code": "SO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Somalie",
+    "en": "Somalia",
+    "es": "Somalia",
+    "pt": "Somália",
+    "ar": "الصومال",
+    "de": "Somalia"
+   }
+  },
+  {
+   "code": "SR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Suriname",
+    "en": "Suriname",
+    "es": "Surinam",
+    "pt": "Suriname",
+    "ar": "سورينام",
+    "de": "Suriname"
+   }
+  },
+  {
+   "code": "SS",
+   "statut": "onu",
+   "noms": {
+    "fr": "Soudan du Sud",
+    "en": "South Sudan",
+    "es": "Sudán del Sur",
+    "pt": "Sudão do Sul",
+    "ar": "جنوب السودان",
+    "de": "Südsudan"
+   }
+  },
+  {
+   "code": "ST",
+   "statut": "onu",
+   "noms": {
+    "fr": "Sao Tomé-et-Principe",
+    "en": "São Tomé & Príncipe",
+    "es": "Santo Tomé y Príncipe",
+    "pt": "São Tomé e Príncipe",
+    "ar": "ساو تومي وبرينسيبي",
+    "de": "São Tomé und Príncipe"
+   }
+  },
+  {
+   "code": "SV",
+   "statut": "onu",
+   "noms": {
+    "fr": "Salvador",
+    "en": "El Salvador",
+    "es": "El Salvador",
+    "pt": "El Salvador",
+    "ar": "السلفادور",
+    "de": "El Salvador"
+   }
+  },
+  {
+   "code": "SY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Syrie",
+    "en": "Syria",
+    "es": "Siria",
+    "pt": "Síria",
+    "ar": "سوريا",
+    "de": "Syrien"
+   }
+  },
+  {
+   "code": "SZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Eswatini",
+    "en": "Eswatini",
+    "es": "Esuatini",
+    "pt": "Essuatíni",
+    "ar": "إسواتيني",
+    "de": "Eswatini"
+   }
+  },
+  {
+   "code": "TD",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tchad",
+    "en": "Chad",
+    "es": "Chad",
+    "pt": "Chade",
+    "ar": "تشاد",
+    "de": "Tschad"
+   }
+  },
+  {
+   "code": "TG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Togo",
+    "en": "Togo",
+    "es": "Togo",
+    "pt": "Togo",
+    "ar": "توغو",
+    "de": "Togo"
+   }
+  },
+  {
+   "code": "TH",
+   "statut": "onu",
+   "noms": {
+    "fr": "Thaïlande",
+    "en": "Thailand",
+    "es": "Tailandia",
+    "pt": "Tailândia",
+    "ar": "تايلاند",
+    "de": "Thailand"
+   }
+  },
+  {
+   "code": "TJ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tadjikistan",
+    "en": "Tajikistan",
+    "es": "Tayikistán",
+    "pt": "Tadjiquistão",
+    "ar": "طاجيكستان",
+    "de": "Tadschikistan"
+   }
+  },
+  {
+   "code": "TL",
+   "statut": "onu",
+   "noms": {
+    "fr": "Timor oriental",
+    "en": "Timor-Leste",
+    "es": "Timor-Leste",
+    "pt": "Timor-Leste",
+    "ar": "تيمور - ليشتي",
+    "de": "Timor-Leste"
+   }
+  },
+  {
+   "code": "TM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Turkménistan",
+    "en": "Turkmenistan",
+    "es": "Turkmenistán",
+    "pt": "Turcomenistão",
+    "ar": "تركمانستان",
+    "de": "Turkmenistan"
+   }
+  },
+  {
+   "code": "TN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tunisie",
+    "en": "Tunisia",
+    "es": "Túnez",
+    "pt": "Tunísia",
+    "ar": "تونس",
+    "de": "Tunesien"
+   }
+  },
+  {
+   "code": "TO",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tonga",
+    "en": "Tonga",
+    "es": "Tonga",
+    "pt": "Tonga",
+    "ar": "تونغا",
+    "de": "Tonga"
+   }
+  },
+  {
+   "code": "TR",
+   "statut": "onu",
+   "noms": {
+    "fr": "Turquie",
+    "en": "Türkiye",
+    "es": "Turquía",
+    "pt": "Turquia",
+    "ar": "تركيا",
+    "de": "Türkei"
+   }
+  },
+  {
+   "code": "TT",
+   "statut": "onu",
+   "noms": {
+    "fr": "Trinité-et-Tobago",
+    "en": "Trinidad & Tobago",
+    "es": "Trinidad y Tobago",
+    "pt": "Trinidad e Tobago",
+    "ar": "ترينيداد وتوباغو",
+    "de": "Trinidad und Tobago"
+   }
+  },
+  {
+   "code": "TV",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tuvalu",
+    "en": "Tuvalu",
+    "es": "Tuvalu",
+    "pt": "Tuvalu",
+    "ar": "توفالو",
+    "de": "Tuvalu"
+   }
+  },
+  {
+   "code": "TZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Tanzanie",
+    "en": "Tanzania",
+    "es": "Tanzania",
+    "pt": "Tanzânia",
+    "ar": "تنزانيا",
+    "de": "Tansania"
+   }
+  },
+  {
+   "code": "UA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Ukraine",
+    "en": "Ukraine",
+    "es": "Ucrania",
+    "pt": "Ucrânia",
+    "ar": "أوكرانيا",
+    "de": "Ukraine"
+   }
+  },
+  {
+   "code": "UG",
+   "statut": "onu",
+   "noms": {
+    "fr": "Ouganda",
+    "en": "Uganda",
+    "es": "Uganda",
+    "pt": "Uganda",
+    "ar": "أوغندا",
+    "de": "Uganda"
+   }
+  },
+  {
+   "code": "US",
+   "statut": "onu",
+   "noms": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos",
+    "ar": "الولايات المتحدة",
+    "de": "Vereinigte Staaten"
+   }
+  },
+  {
+   "code": "UY",
+   "statut": "onu",
+   "noms": {
+    "fr": "Uruguay",
+    "en": "Uruguay",
+    "es": "Uruguay",
+    "pt": "Uruguai",
+    "ar": "أورغواي",
+    "de": "Uruguay"
+   }
+  },
+  {
+   "code": "UZ",
+   "statut": "onu",
+   "noms": {
+    "fr": "Ouzbékistan",
+    "en": "Uzbekistan",
+    "es": "Uzbekistán",
+    "pt": "Uzbequistão",
+    "ar": "أوزبكستان",
+    "de": "Usbekistan"
+   }
+  },
+  {
+   "code": "VC",
+   "statut": "onu",
+   "noms": {
+    "fr": "Saint-Vincent-et-les Grenadines",
+    "en": "St. Vincent & Grenadines",
+    "es": "San Vicente y las Granadinas",
+    "pt": "São Vicente e Granadinas",
+    "ar": "سانت فنسنت وجزر غرينادين",
+    "de": "St. Vincent und die Grenadinen"
+   }
+  },
+  {
+   "code": "VE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Venezuela",
+    "en": "Venezuela",
+    "es": "Venezuela",
+    "pt": "Venezuela",
+    "ar": "فنزويلا",
+    "de": "Venezuela"
+   }
+  },
+  {
+   "code": "VN",
+   "statut": "onu",
+   "noms": {
+    "fr": "Viêt Nam",
+    "en": "Vietnam",
+    "es": "Vietnam",
+    "pt": "Vietnã",
+    "ar": "فيتنام",
+    "de": "Vietnam"
+   }
+  },
+  {
+   "code": "VU",
+   "statut": "onu",
+   "noms": {
+    "fr": "Vanuatu",
+    "en": "Vanuatu",
+    "es": "Vanuatu",
+    "pt": "Vanuatu",
+    "ar": "فانواتو",
+    "de": "Vanuatu"
+   }
+  },
+  {
+   "code": "WS",
+   "statut": "onu",
+   "noms": {
+    "fr": "Samoa",
+    "en": "Samoa",
+    "es": "Samoa",
+    "pt": "Samoa",
+    "ar": "ساموا",
+    "de": "Samoa"
+   }
+  },
+  {
+   "code": "YE",
+   "statut": "onu",
+   "noms": {
+    "fr": "Yémen",
+    "en": "Yemen",
+    "es": "Yemen",
+    "pt": "Iêmen",
+    "ar": "اليمن",
+    "de": "Jemen"
+   }
+  },
+  {
+   "code": "ZA",
+   "statut": "onu",
+   "noms": {
+    "fr": "Afrique du Sud",
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "pt": "África do Sul",
+    "ar": "جنوب أفريقيا",
+    "de": "Südafrika"
+   }
+  },
+  {
+   "code": "ZM",
+   "statut": "onu",
+   "noms": {
+    "fr": "Zambie",
+    "en": "Zambia",
+    "es": "Zambia",
+    "pt": "Zâmbia",
+    "ar": "زامبيا",
+    "de": "Sambia"
+   }
+  },
+  {
+   "code": "ZW",
+   "statut": "onu",
+   "noms": {
+    "fr": "Zimbabwe",
+    "en": "Zimbabwe",
+    "es": "Zimbabue",
+    "pt": "Zimbábue",
+    "ar": "زيمبابوي",
+    "de": "Simbabwe"
+   }
+  },
+  {
+   "code": "PS",
+   "statut": "observateur",
+   "noms": {
+    "fr": "Palestine",
+    "en": "Palestine",
+    "es": "Palestina",
+    "pt": "Palestina",
+    "ar": "فلسطين",
+    "de": "Palästina"
+   }
+  },
+  {
+   "code": "VA",
+   "statut": "observateur",
+   "noms": {
+    "fr": "État de la Cité du Vatican",
+    "en": "Vatican City",
+    "es": "Ciudad del Vaticano",
+    "pt": "Cidade do Vaticano",
+    "ar": "الفاتيكان",
+    "de": "Vatikanstadt"
+   }
+  },
+  {
+   "code": "AW",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Aruba",
+    "en": "Aruba",
+    "es": "Aruba",
+    "pt": "Aruba",
+    "ar": "أروبا",
+    "de": "Aruba"
+   }
+  },
+  {
+   "code": "BM",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Bermudes",
+    "en": "Bermuda",
+    "es": "Bermudas",
+    "pt": "Bermudas",
+    "ar": "برمودا",
+    "de": "Bermuda"
+   }
+  },
+  {
+   "code": "CK",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Cook",
+    "en": "Cook Islands",
+    "es": "Islas Cook",
+    "pt": "Ilhas Cook",
+    "ar": "جزر كوك",
+    "de": "Cookinseln"
+   }
+  },
+  {
+   "code": "CW",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Curaçao",
+    "en": "Curaçao",
+    "es": "Curazao",
+    "pt": "Curaçao",
+    "ar": "كوراساو",
+    "de": "Curaçao"
+   }
+  },
+  {
+   "code": "EH",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Sahara occidental",
+    "en": "Western Sahara",
+    "es": "Sáhara Occidental",
+    "pt": "Saara Ocidental",
+    "ar": "الصحراء الغربية",
+    "de": "Westsahara"
+   }
+  },
+  {
+   "code": "FO",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Féroé",
+    "en": "Faroe Islands",
+    "es": "Islas Feroe",
+    "pt": "Ilhas Faroé",
+    "ar": "جزر فارو",
+    "de": "Färöer"
+   }
+  },
+  {
+   "code": "GG",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Guernesey",
+    "en": "Guernsey",
+    "es": "Guernesey",
+    "pt": "Guernsey",
+    "ar": "غيرنزي",
+    "de": "Guernsey"
+   }
+  },
+  {
+   "code": "GI",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Gibraltar",
+    "en": "Gibraltar",
+    "es": "Gibraltar",
+    "pt": "Gibraltar",
+    "ar": "جبل طارق",
+    "de": "Gibraltar"
+   }
+  },
+  {
+   "code": "GL",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Groenland",
+    "en": "Greenland",
+    "es": "Groenlandia",
+    "pt": "Groenlândia",
+    "ar": "غرينلاند",
+    "de": "Grönland"
+   }
+  },
+  {
+   "code": "GU",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Guam",
+    "en": "Guam",
+    "es": "Guam",
+    "pt": "Guam",
+    "ar": "غوام",
+    "de": "Guam"
+   }
+  },
+  {
+   "code": "HK",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Hong Kong",
+    "en": "Hong Kong",
+    "es": "Hong Kong",
+    "pt": "Hong Kong",
+    "ar": "هونغ كونغ",
+    "de": "Hongkong"
+   }
+  },
+  {
+   "code": "IM",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Île de Man",
+    "en": "Isle of Man",
+    "es": "Isla de Man",
+    "pt": "Ilha de Man",
+    "ar": "جزيرة مان",
+    "de": "Isle of Man"
+   }
+  },
+  {
+   "code": "JE",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Jersey",
+    "en": "Jersey",
+    "es": "Jersey",
+    "pt": "Jersey",
+    "ar": "جيرسي",
+    "de": "Jersey"
+   }
+  },
+  {
+   "code": "KY",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Caïmans",
+    "en": "Cayman Islands",
+    "es": "Islas Caimán",
+    "pt": "Ilhas Cayman",
+    "ar": "جزر كايمان",
+    "de": "Kaimaninseln"
+   }
+  },
+  {
+   "code": "MO",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Macao",
+    "en": "Macao",
+    "es": "Macao",
+    "pt": "Macau",
+    "ar": "مكاو",
+    "de": "Macau"
+   }
+  },
+  {
+   "code": "MP",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Mariannes du Nord",
+    "en": "Northern Mariana Islands",
+    "es": "Islas Marianas del Norte",
+    "pt": "Ilhas Marianas do Norte",
+    "ar": "جزر ماريانا الشمالية",
+    "de": "Nördliche Marianen"
+   }
+  },
+  {
+   "code": "NC",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Nouvelle-Calédonie",
+    "en": "New Caledonia",
+    "es": "Nueva Caledonia",
+    "pt": "Nova Caledônia",
+    "ar": "كاليدونيا الجديدة",
+    "de": "Neukaledonien"
+   }
+  },
+  {
+   "code": "PF",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Polynésie française",
+    "en": "French Polynesia",
+    "es": "Polinesia Francesa",
+    "pt": "Polinésia Francesa",
+    "ar": "بولينيزيا الفرنسية",
+    "de": "Französisch-Polynesien"
+   }
+  },
+  {
+   "code": "PR",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Porto Rico",
+    "en": "Puerto Rico",
+    "es": "Puerto Rico",
+    "pt": "Porto Rico",
+    "ar": "بورتوريكو",
+    "de": "Puerto Rico"
+   }
+  },
+  {
+   "code": "SX",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Saint-Martin (partie néerlandaise)",
+    "en": "Sint Maarten",
+    "es": "Sint Maarten",
+    "pt": "Sint Maarten",
+    "ar": "سانت مارتن",
+    "de": "Sint Maarten"
+   }
+  },
+  {
+   "code": "TC",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Turques-et-Caïques",
+    "en": "Turks & Caicos Islands",
+    "es": "Islas Turcas y Caicos",
+    "pt": "Ilhas Turcas e Caicos",
+    "ar": "جزر توركس وكايكوس",
+    "de": "Turks- und Caicosinseln"
+   }
+  },
+  {
+   "code": "TW",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Taïwan",
+    "en": "Taiwan",
+    "es": "Taiwán",
+    "pt": "Taiwan",
+    "ar": "تايوان",
+    "de": "Taiwan"
+   }
+  },
+  {
+   "code": "VG",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Vierges britanniques",
+    "en": "British Virgin Islands",
+    "es": "Islas Vírgenes Británicas",
+    "pt": "Ilhas Virgens Britânicas",
+    "ar": "جزر فيرجن البريطانية",
+    "de": "Britische Jungferninseln"
+   }
+  },
+  {
+   "code": "VI",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Îles Vierges des États-Unis",
+    "en": "U.S. Virgin Islands",
+    "es": "Islas Vírgenes de EE. UU.",
+    "pt": "Ilhas Virgens Americanas",
+    "ar": "جزر فيرجن الأمريكية",
+    "de": "Amerikanische Jungferninseln"
+   }
+  },
+  {
+   "code": "XK",
+   "statut": "territoire",
+   "noms": {
+    "fr": "Kosovo",
+    "en": "Kosovo",
+    "es": "Kosovo",
+    "pt": "Kosovo",
+    "ar": "كوسوفو",
+    "de": "Kosovo"
+   }
+  }
+ ]
+}

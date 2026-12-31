@@ -1,0 +1,115 @@
+// Envoie un dossier de fichiers tout prêts à un Worker de Cloudflare, sans aucun code à exécuter.
+//
+//   node scripts/publier.mjs <dossier> <nom du Worker>
+//
+// CLOUDFLARE_CLE     clé limitée à ce Worker (droit « Individual Workers Editor »)
+// CLOUDFLARE_COMPTE  identifiant du compte
+//
+// Le Worker doit déjà exister : cette clé ne sait ni en créer, ni en supprimer, ni toucher aux autres.
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+const API = 'https://api.cloudflare.com/client/v4';
+const MAX_FICHIERS = 20_000;
+const MAX_OCTETS = 25 * 1024 * 1024;
+// Ces deux fichiers règlent le service : ils sont lus par Cloudflare, jamais servis.
+const REGLAGES = new Set(['_headers', '_redirects']);
+const TYPES = {
+  html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8',
+  txt: 'text/plain; charset=utf-8', xml: 'application/xml; charset=utf-8', rss: 'application/rss+xml; charset=utf-8', csv: 'text/csv; charset=utf-8',
+  webmanifest: 'application/manifest+json; charset=utf-8', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', avif: 'image/avif',
+  ico: 'image/vnd.microsoft.icon', woff2: 'font/woff2', gz: 'application/gzip',
+};
+
+export function preparer(dossier) {
+  const fichiers = new Map();
+  const reglages = {};
+  for (const e of fs.readdirSync(dossier, { recursive: true, withFileTypes: true })) {
+    if (e.isDirectory()) continue;
+    const p = path.join(e.parentPath, e.name);
+    const nom = path.relative(dossier, p).replaceAll('\\', '/');
+    if (!e.isFile()) throw new Error(`${nom} : ni un fichier ni un dossier ordinaire`);
+    const contenu = fs.readFileSync(p);
+    if (REGLAGES.has(nom)) { reglages[nom] = contenu.toString('utf8'); continue; }
+    if (contenu.length > MAX_OCTETS) throw new Error(`${nom} : plus de 25 Mio`);
+    const type = TYPES[nom.split('.').pop()];
+    if (!type) throw new Error(`${nom} : type de fichier inconnu`);
+    const empreinte = createHash('sha256').update(contenu).update(type).digest('hex').slice(0, 32);
+    fichiers.set(`/${nom}`, { contenu, type, empreinte });
+  }
+  if (!fichiers.size) throw new Error('dossier vide');
+  if (fichiers.size > MAX_FICHIERS) throw new Error(`${fichiers.size} fichiers : la limite est ${MAX_FICHIERS}`);
+  if (!reglages._headers) throw new Error('_headers absent : le site partirait sans ses protections');
+  return { fichiers, reglages };
+}
+
+async function appeler(methode, url, jeton, corps) {
+  const json = corps && !(corps instanceof FormData);
+  for (let essai = 1; ; essai++) {
+    let raison;
+    let reprise = true;
+    try {
+      const r = await fetch(url, {
+        method: methode,
+        headers: { authorization: `Bearer ${jeton}`, ...(json && { 'content-type': 'application/json' }) },
+        body: json ? JSON.stringify(corps) : corps,
+        signal: AbortSignal.timeout(120_000),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.success !== false) return d.result;
+      raison = `${r.status} ${(d.errors ?? []).map((x) => `${x.code} ${x.message}`).join(' ; ')}`;
+      reprise = r.status === 429 || r.status >= 500;
+    } catch (e) {
+      raison = e.name;
+    }
+    // L'adresse contient l'identifiant du compte : elle ne va jamais dans un journal public.
+    if (!reprise || essai === 4) throw new Error(`Cloudflare refuse (${methode}) : ${raison.replace(/[0-9a-f]{32}/g, '…')}`);
+    await new Promise((s) => setTimeout(s, 2000 * 2 ** essai));
+  }
+}
+
+export async function publier(dossier, worker, { cle, compte }) {
+  if (!/^195-eyes[a-z0-9-]*$/.test(worker)) throw new Error('ce Worker n’appartient pas à 195 Eyes');
+  const { fichiers, reglages } = preparer(dossier);
+  const base = `${API}/accounts/${compte}/workers`;
+  const manifest = Object.fromEntries([...fichiers].map(([nom, f]) => [nom, { hash: f.empreinte, size: f.contenu.length }]));
+  const session = await appeler('POST', `${base}/scripts/${worker}/assets-upload-session`, cle, { manifest });
+  const parEmpreinte = new Map([...fichiers.values()].map((f) => [f.empreinte, f]));
+
+  let jeton = session.jwt;
+  let envoyes = 0;
+  for (const lot of session.buckets ?? []) {
+    const corps = new FormData();
+    for (const h of lot) {
+      const f = parEmpreinte.get(h);
+      corps.append(h, new File([f.contenu.toString('base64')], h, { type: f.type }), h);
+      envoyes++;
+    }
+    const r = await appeler('POST', `${base}/assets/upload?base64=true`, session.jwt, corps);
+    if (r?.jwt) jeton = r.jwt;
+  }
+
+  const metadata = {
+    compatibility_date: '2026-12-01',
+    assets: { jwt: jeton, config: { html_handling: 'auto-trailing-slash', not_found_handling: '404-page', ...reglages } },
+  };
+  const corps = new FormData();
+  corps.append('metadata', new Blob([JSON.stringify(metadata)], { type: 'application/json' }));
+  await appeler('PUT', `${base}/scripts/${worker}`, cle, corps);
+
+  // Aucune adresse technique : ni workers.dev, ni préversion. On le règle et on le relit.
+  await appeler('POST', `${base}/scripts/${worker}/subdomain`, cle, { enabled: false, previews_enabled: false });
+  const s = await appeler('GET', `${base}/scripts/${worker}/subdomain`, cle);
+  if (s.enabled || s.previews_enabled) throw new Error('une adresse technique est restée ouverte');
+  return { fichiers: fichiers.size, envoyes, octets: [...fichiers.values()].reduce((n, f) => n + f.contenu.length, 0) };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const [dossier, worker] = process.argv.slice(2);
+  const { CLOUDFLARE_CLE: cle, CLOUDFLARE_COMPTE: compte } = process.env;
+  if (!dossier || !worker || !cle || !compte) throw new Error('usage : CLOUDFLARE_CLE, CLOUDFLARE_COMPTE, puis publier.mjs <dossier> <worker>');
+  const r = await publier(dossier, worker, { cle, compte });
+  console.log(`${worker} : ${r.fichiers} fichiers en ligne, ${r.envoyes} envoyés, ${(r.octets / 1024).toFixed(0)} Ko`);
+}

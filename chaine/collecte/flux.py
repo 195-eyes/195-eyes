@@ -86,8 +86,7 @@ PAGES_DE_FLUX = frozenset(titres._cle(x) for x in ("rss", "rss feeds", "rss feed
 # Les conditions des outils du site, pas du journal : « protégé par … », « propulsé par … ».
 OUTILS = re.compile(r"(^|\.)(google|gstatic|facebook|instagram|twitter|x|youtube|tiktok|telegram|whatsapp|linkedin|cloudflare|wordpress|automattic|disqus|hcaptcha|onesignal|apple|microsoft|adobe|creativecommons)\.(com|org|net|me)$")
 # Une adresse datée est celle d'un article, quoi que dise son nom : « /2026/12/30/disclaimer ».
-DATEE = re.compile(r"/(19|20)\d\d([/-]\d{1,2}){1,2}(?!\d)|/(19|20)\d{6}(?!\d)")
-ACCUEIL = re.compile(r"(/[a-z]{2,3}([-_][a-z]{2,4})?)?(/(home|index|accueil|inicio|main|default|news|portal)(\.\w{2,5})?)?", re.I)
+DATEE, ACCUEIL = robots.DATEE, robots.ACCUEIL
 ADRESSE_DE_FLUX = re.compile(r"(rss|feeds?|atom|backend|syndication|index|all-?news)([-_]?(\d{1,3}|xml|rss|atom|feeds?|all|news|latest|main|full|home|new))?|[\w-]{1,24}\.(xml|rss|rdf|atom)|(rss|feeds?)[\w-]{0,8}\.(php|aspx?|html?)", re.I)
 # Ces noms d'encodage sont des outils de programmeur, pas des écritures.
 FAUX_ENCODAGES = re.compile(r"idna|punycode|undefined|escape|utf[-_]?7|mbcs|oem|palmos", re.I)
@@ -124,8 +123,8 @@ class _Page(html.parser.HTMLParser):
                 raise reseau.Refus("trop de liens")
             self.liens.append((a["href"].strip(), ""))
             self._lien, self._dit = len(self.liens) - 1, a.get("aria-label") or a.get("title", "")
-        elif tag == "img" and self._lien is not None:
-            self._dit = self._dit or a.get("alt", "")
+        elif self._lien is not None:
+            self._dit = self._dit or a.get("alt") or a.get("aria-label") or a.get("title", "")
 
     def handle_startendtag(self, tag, attrs):
         if tag not in ("script", "style", "noscript", "template"):
@@ -136,7 +135,7 @@ class _Page(html.parser.HTMLParser):
             self._muet = max(0, self._muet - 1)
         elif tag == "a" and self._lien is not None:
             url, t = self.liens[self._lien]
-            self.liens[self._lien] = (url, " ".join((t if t.strip() else self._dit).split())[:200])  # un lien sans texte : ce qu'il dit à ceux qui ne voient pas
+            self.liens[self._lien] = (url, " ".join((t if any(map(str.isalpha, t)) else self._dit or t).split())[:200])  # un lien sans texte, ou réduit à un signe : ce qu'il dit à ceux qui ne voient pas
             self._lien = None
 
     def handle_data(self, data):
@@ -184,7 +183,9 @@ def _date(texte: str | None, pays: str = "") -> datetime.datetime | None:
     t = re.sub(r"\b(?:GMT|UTC|UT)\s*([+-])(\d{1,2})(?::?(\d\d))?$", lambda m: f"{m[1]}{m[2]:0>2}{m[3] or '00'}", t)
     t = re.sub(r"(:\d\d) ?([+-])(\d{1,2})$", lambda m: f"{m[1]} {m[2]}{m[3]:0>2}00", t)  # PHP écrit « -03 » pour São Paulo
     t = re.sub(r"(?<=\d) ?([+-]\d\d):?(\d\d)$", r" \1\2", t) if "," in t else t
-    t = re.sub(r"\b[A-Z]{3,4}$", lambda m: FUSEAUX.get(m[0]) or (m[0] if m[0] not in AMERIQUE else AMERIQUE[m[0]] if pays in AMERICAINS else "?"), t)
+    t = re.sub(r"\b[a-zA-Z]{3,4}$", lambda m: FUSEAUX.get(n := m[0].upper()) or (n if n not in AMERIQUE else AMERIQUE[n] if pays in AMERICAINS else "?"), t)
+    if re.search(r":\d\d ?[+-]\d{1,2}(?![\d:])", t):
+        return None  # « -03 » suivi d'autre chose : des heures pour le journal, des minutes pour le lecteur de dates
     for lire_date in (datetime.datetime.fromisoformat, email.utils.parsedate_to_datetime):
         try:
             d = lire_date(t)
@@ -221,7 +222,10 @@ def _analyser(contenu: str) -> ET.Element:
         if declare:
             piege()
 
-    p.StartDoctypeDeclHandler, p.EntityDeclHandler, p.AttlistDeclHandler = doctype, piege, piege
+    def saute(_nom, _parametre) -> None:
+        raise _Casse  # « &minus; » dans un flux qui nomme une grammaire : le lecteur l'effacerait sans rien dire, et « -3 % » deviendrait « 3 % »
+
+    p.StartDoctypeDeclHandler, p.EntityDeclHandler, p.AttlistDeclHandler, p.SkippedEntityHandler = doctype, piege, piege, saute
     p.StartElementHandler, p.EndElementHandler, p.CharacterDataHandler = ouvre, ferme, b.data
     p.buffer_text = True
     try:

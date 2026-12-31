@@ -22,7 +22,7 @@ class Petit(unittest.TestCase):
         (r / "medias.json").write_text(registre.compacter([{"domaine": "journal.test", "pays": "FR", "nom": "Le Journal", "reconnu": True, "langues": ["fr"], "listes": ["a", "b"], "flux": None}]), encoding="utf-8")
         (r / "inscrits.json").write_text('{"MA": "local.test autre.test"}', encoding="utf-8")
         (r / "exclus.json").write_text('{"sites": [{"domaine": "faux.journal.test"}, {"domaine": "local.test"}]}', encoding="utf-8")
-        self.r = registre.Registre(r)
+        self.dossier, self.r = r, registre.Registre(r)
 
     def test_reconnu_et_inscrit(self):
         self.assertEqual((self.r.trouver("journal.test").reconnu, self.r.trouver("journal.test").langues), (True, ("fr",)))
@@ -39,6 +39,15 @@ class Petit(unittest.TestCase):
         self.assertEqual(self.r.trouver("sport.journal.test").nom, "Le Journal")
         self.assertIsNone(self.r.trouver("pasjournal.test"))
         self.assertIsNone(self.r.trouver("test"))
+
+    def test_qui_nous_refuse_par_son_nom_n_est_plus_la(self):
+        """« refus.json » est écrit chaque jour par la machine (collecte/refus.py)."""
+        with tempfile.TemporaryDirectory() as d:
+            for f in ("medias.json", "inscrits.json", "exclus.json"):
+                (pathlib.Path(d) / f).write_text((self.dossier / f).read_text(encoding="utf-8"), encoding="utf-8")
+            self.assertIsNotNone(registre.Registre(pathlib.Path(d)).trouver("autre.test"))
+            (pathlib.Path(d) / "refus.json").write_text('{"sites": {"autre.test": "2026-12-31"}}', encoding="utf-8")
+            self.assertIsNone(registre.Registre(pathlib.Path(d)).trouver("autre.test"))
 
     def test_exclu_ainsi_que_ses_miroirs(self):
         for d in ("faux.journal.test", "www2.faux.journal.test", "local.test"):

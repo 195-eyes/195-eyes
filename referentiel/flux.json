@@ -5,7 +5,6 @@
   {"domaine": "1tv.kz", "flux": "https://1tv.kz/feed/", "lu_le": "2026-12-31", "a_tenir": "lien vers la source"},
   {"domaine": "24.kz", "flux": "https://24.kz/ru/news?format=feed", "lu_le": "2026-12-31", "a_tenir": "lien actif vers 24.kz"},
   {"domaine": "24haubenin.info", "flux": "https://www.24haubenin.info/spip.php?page=backend", "conditions": "https://www.24haubenin.info/?Mentions-Legales", "lu_le": "2026-12-31", "a_tenir": "titre seul (courte citation), avec lien vers l'article d'origine", "titre_seul": true},
-  {"domaine": "24ora.com", "flux": "https://24ora.com/feed/", "lu_le": "2026-12-31"},
   {"domaine": "263chat.com", "flux": "https://www.263chat.com/feed/", "lu_le": "2026-12-31"},
   {"domaine": "3news.com", "flux": "https://3news.com/feed.xml", "lu_le": "2026-12-31"},
   {"domaine": "abcsuriname.com", "flux": "https://abcsuriname.com/feed/", "lu_le": "2026-12-31"},

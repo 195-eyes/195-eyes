@@ -125,15 +125,27 @@ def poids(texte: str) -> dict[str, float]:
     return {l: sum(d["groupes"].get(x, d["defaut"]) for x in g) / 20 for l, d in toutes().get(table_de(e), {}).items() if e == "LATIN" or possible(l, texte)} if g else {}
 
 
+# Les créoles n'ont pas de table, et leurs titres ressemblent au français ou à l'espagnol. Deux de ces petits mots, qui n'existent ni dans l'un ni dans l'autre, les trahissent.
+CREOLES = frozenset("nan ak yo yon pou ap gen mwen ayisyen peyi lapolis bann ena enn zot ta pa cu ku bo pabow awe mester hende tin dje dji pabo riba aki".split())
+
+
+def creole(titre: str) -> bool:
+    return len(set(_HORS.split(titre.casefold())) & CREOLES) >= 2
+
+
 def du_titre(titre: str, annonce: str, connues: tuple[str, ...]) -> str:
     """La langue d'un titre, d'après ses lettres, ce que le flux annonce et ce que le registre sait du journal. Vide si l'on n'est pas sûr.
 
     Les langues attendues d'abord. Si le titre ressemble nettement plus à une autre, on se tait, sauf s'il est long et très clair."""
-    if ecriture(titre) == "LATIN" and part(titre, "LATIN") < 0.92:
-        return ""  # deux écritures mêlées : le nom du site en anglais derrière un titre en télougou
+    if part(titre, "LATIN") < 0.92 if ecriture(titre) == "LATIN" else part(titre, "LATIN") > 0.5:
+        return ""  # deux écritures mêlées : le nom du site en anglais derrière un titre en télougou, ou l'inverse
+    if creole(titre):
+        return ""
     # Beaucoup de sites laissent « en-US » par défaut : « en » ne prouve rien si le registre dit autre chose.
     siennes = {l for l in {*connues, *([annonce] if annonce and (annonce != "en" or not connues) else [])} if possible(l, titre)}
     p = poids(titre)
+    if p and annonce in siennes - p.keys():
+        return ""  # le flux annonce une langue que notre table ignore : elle ressemblerait à sa voisine
     seules = ECRITURES.get(ecriture(titre), set())
     if len(siennes) == 1 and not siennes & p.keys() and (len(seules) == 1 or seules and not p):
         return next(iter(siennes))  # une langue que notre table ignore : seule son écriture la prouve

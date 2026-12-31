@@ -216,6 +216,12 @@ def comprendre(texte: str) -> Regles:
     )
 
 
+DATEE = re.compile(r"/(19|20)\d\d([/-]\d{1,2}){1,2}(?!\d)|/(19|20)\d{6}(?!\d)")
+ACCUEIL = re.compile(r"(/[a-z]{2,3}([-_][a-z]{2,4})?)?(/(home|index|accueil|inicio|main|default|news|portal)(\.\w{2,5})?)?", re.I)
+PERDUE = re.compile(r"(^|[/_-])(4\d\d|(page-?)?not-?found|introuvable|error|erreur|fehler)\b", re.I)
+ABSENT = "pas de fichier"
+
+
 def _texte(contenu: bytes) -> str | None:
     """Le fichier en lettres. Rien s'il ne se lit pas : un refus écrit dans une forme inconnue reste un refus."""
     if contenu[:2] == b"\x1f\x8b":
@@ -230,14 +236,27 @@ def _texte(contenu: bytes) -> str | None:
     return None if "\0" in texte or texte.count("\ufffd") * 10 > len(texte) else texte
 
 
-def _ailleurs(fichier: str):
-    """Un renvoi vers une autre page que ce fichier n'est pas suivi : ce pourrait être un article, que le site nous interdit."""
-    return lambda u: "" if urllib.parse.urlsplit(u).path.casefold().endswith(fichier) else "une autre page"
+def _autre_robots(url: str) -> str:
+    """Un renvoi vers une autre page que « robots.txt » n'est pas suivi : ce pourrait être un article, que le site nous interdit."""
+    return "" if urllib.parse.urlsplit(url).path.casefold().endswith("/robots.txt") else "une autre page"
+
+
+def _autre_reserve(url: str) -> str:
+    """Où mène le renvoi de « tdmrep.json » ? À un fichier de réserve : on le lit. À l'accueil, à une page d'erreur ou à un article au nom proche : il n'y en a pas. Ailleurs : on ne sait pas."""
+    u = urllib.parse.urlsplit(url)
+    chemin, question = u.path.casefold().rstrip("/"), u.query.casefold()
+    if chemin.endswith(".json"):
+        return ""
+    if DATEE.search(chemin):
+        return "une autre page" if "tdm" in chemin else ABSENT
+    if "tdm" in chemin or "tdm" in question:
+        return ""
+    return ABSENT if ACCUEIL.fullmatch(chemin) or PERDUE.search(chemin) else "une autre page"
 
 
 def regles(hote: str) -> Regles:
     try:
-        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2, refuse=_ailleurs("/robots.txt")), TAILLE)
+        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2, refuse=_autre_robots), TAILLE)
     except reseau.Refus as e:
         # Un fichier absent n'interdit rien ; un refus, une panne ou un fichier énorme ferme tout.
         return Regles(lu=e.code in (404, 410))
@@ -262,9 +281,8 @@ def reserve(texte: str, chemin: str) -> bool:
 
 def reserve_du_site(hote: str, chemin: str) -> bool:
     try:
-        # Un renvoi vers un autre fichier « .json » se suit : c'est peut-être la réserve, rangée ailleurs. Jamais un article.
-        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2, refuse=_ailleurs(".json")), 4 * TAILLE)
+        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2, refuse=_autre_reserve), 4 * TAILLE)
     except reseau.Refus as e:
         # Beaucoup de sites répondent 403, ou renvoient vers l'accueil, pour un fichier qu'ils n'ont pas.
-        return e.code not in (400, 403, 404, 410) and not str(e).startswith("renvoi fermé")
+        return e.code not in (400, 403, 404, 410) and not str(e).endswith(ABSENT)
     return reserve(contenu.decode("utf-8", "replace"), chemin)

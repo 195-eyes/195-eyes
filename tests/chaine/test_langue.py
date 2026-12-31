@@ -65,6 +65,24 @@ class Langue(unittest.TestCase):
         self.assertEqual(langue.du_titre("Governo apresenta a sua reforma das escolas ao parlamento", "en", connues), "pt")
         self.assertEqual(langue.du_titre("Mfumo wu humesa nawu wa swikolo eka palamende namuntlha", "en", ("en", "ts")), "")
 
+    def test_une_langue_que_notre_table_ignore_ne_prend_pas_le_nom_de_sa_voisine(self):
+        """Le papiamento ressemble à l'espagnol, les créoles au français."""
+        for t, annonce, connues in (("Gobierno ta anuncia plan nobo pa scolnan", "pap", ("en", "es")), ("Gobierno ta anuncia plan nobo pa scolnan", "en", ("en", "es")), ("Gouvènman an prezante refòm lekòl yo nan palman an", "fr", ("fr",)),
+                                    ("Gouvernman prezant so reform bann lekol dan parlman ek enn budget", "en", ("en", "fr")), ("Mfumo wu humesa nawu wa swikolo eka palamende", "ts", ("ts", "en"))):
+            with self.subTest(t + annonce):
+                self.assertEqual(langue.du_titre(t, annonce, connues), "")
+
+    def test_ce_que_le_flux_annonce_aide_un_titre_clair(self):
+        """Personne ne connaît la langue du journal : il faut un écart de vingt, ou de dix si le flux l'annonce."""
+        t = "Le gouvernement réforme"
+        p = langue.poids(t)
+        ecart = p["fr"] - max(v for l, v in p.items() if l != "fr")
+        self.assertTrue(langue.ANNONCEE <= ecart < langue.SEULE, ecart)
+        self.assertEqual((langue.du_titre(t, "fr", ("fa",)), langue.du_titre(t, "", ())), ("fr", ""))
+
+    def test_un_nom_de_site_dans_une_autre_ecriture(self):
+        self.assertEqual(langue.du_titre("The government presents its reform to the parliament | Валмерские новости дня", "ru", ("ru",)), "")
+
     def test_une_langue_que_le_registre_ignore(self):
         en = "The government presents its new school reform to the parliament before the end of the year"
         self.assertEqual(langue.du_titre(en, "ar", ("ar", "fr")), "en")  # ni l'annonce ni le registre n'ont raison : le titre est clair

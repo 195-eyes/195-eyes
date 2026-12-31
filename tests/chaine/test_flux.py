@@ -3,6 +3,7 @@ import datetime
 import json
 import pathlib
 import sys
+import tempfile
 import time
 import unittest
 from unittest import mock
@@ -51,7 +52,7 @@ class Contenu(unittest.TestCase):
     def test_fuseaux(self):
         for date, heure in (("Wed, 30 Dec 2026 14:50:00 MSK", "11:50"), ("Wed, 30 Dec 2026 14:50:00 +03:00", "11:50"), ("Wed, 30 Dec 2026 14:50:00 GMT+0300", "11:50"), ("Wed, 30 Dec 2026 14:50:00 GMT+3", "11:50"), ("Wed, 30 Dec 2026 14:50:00 UTC+03:00", "11:50"), ("Wed, 30 Dec 2026 07:50:00 -03", "10:50"), ("Wed, 30 Dec 2026 14:50:00 +03", "11:50"), ("Wed, 30 Dec 2026 14:50:00+3", "11:50"), ("2026-12-30T08:50:00-03", "11:50"), ("Wed, 30 Dec 2026 07:50:00 CST", None), ("Wed, 30 Dec 2026 11:50:00 CET", "10:50"),
                             ("Wed, 30 Dec 2026 3:05:09 AM +0000", "03:05"), ("Tue, 29 Dec 2026 9:00 PM GMT", "21:00"), ("2026-12-30T14:50:00+03:00", "11:50"), ("Wed, 30 Dec 2026 11:50:00 GMT", "11:50"),
-                            ("Wed, 30 Dec 2026 11:50:00 IST", None), ("Wed, 30 Dec 2026 11:50:00", None), ("Wed, 30 Dec 2026 11:50:00 XYZ", None)):
+                            ("Wed, 30 Dec 2026 11:50:00 IST", None), ("Wed, 30 Dec 2026 14:50:00 -03 BRT", None), ("Wed, 30 Dec 2026 14:50:00 +3 GMT", None), ("Wed Dec 30 14:50:00 -03 2026", None), ("Wed, 30 Dec 2026 05:50:00 cst", None), ("Wed, 30 Dec 2026 11:50:00", None), ("Wed, 30 Dec 2026 11:50:00 XYZ", None)):
             with self.subTest(date):
                 self.assertEqual([a["t"][11:16] for a in lus(rss(article(date=date)))], [heure] if heure else [])
 
@@ -107,6 +108,8 @@ class Contenu(unittest.TestCase):
         ancien = rss(article()).replace(b"<rss", b'<!DOCTYPE rss PUBLIC "-//Netscape Communications//DTD RSS 0.91//EN" "http://my.netscape.com/publish/formats/rss-0.91.dtd"><rss', 1)
         self.assertEqual(len(lus(ancien)), 1)  # un vieux flux honnête nomme sa grammaire, sans rien déclarer
         bombe = b"<?xml version='1.0'?><!DOCTYPE x [<!ENTITY a 'aaaa'>]><rss>&a;</rss>"
+        signes = ancien.replace("Un titre".encode(), b"Hausse de &minus;3 % pour le pr&eacute;sident, 3&ndash;1, un titre", 1)
+        self.assertIn("Hausse de −3 % pour le président, 3–1", lus(signes)[0]["titre"])  # avec une grammaire nommée, le lecteur efface ces signes sans le dire
         for contenu in (bombe, b"<html><body>404</body></html>", b"", b"{}", b"<rss>" + b"<a>" * 100000):
             with self.subTest(contenu[:30]), self.assertRaises(reseau.Refus):
                 lus(contenu)
@@ -226,7 +229,7 @@ class Permissions(unittest.TestCase):
         for lien in ("<a href='/usage'>Условия использования материалов<br> агентства «Пример»</a>", "<a href='/usage'>Our terms of use</a>", "<a href='/usage'>Bases y Condiciones</a>", "<a href='/usage'>Reuse &amp; Permission</a>", "<a href='/usage'>Syarat dan Peraturan</a>",
                      "<a href='/usage'>Condiciones generales del acuerdo entre Valmer y Lagora</a>", "<a href='/'>Terms of use</a>", "<a href='#'>Terms &amp; Conditions</a>", "<a href='javascript:ouvrir()'>Mentions légales</a>", "Terms of use",
                      "<a href='/index.php'>Terms of use</a>", "<a href='/en/'>Terms of use</a>", "<a href='/?lang=fr'>Mentions légales</a>", "<a href='/usage'>Our terms\u00a0of <b>use</b></a>", "<a href='/usage'><img src='x.png' alt='Our terms of use'></a>",
-                     "<a href='/usage' aria-label='Our terms of use'><svg></svg></a>", "<a href='/impressum'>Impressum</a> <span>Terms of use</span>"):
+                     "<a href='/usage' aria-label='Our terms of use'><svg></svg></a>", "<a href='/usage'><svg aria-label='Our terms of use'></svg></a>", "<a href='/usage'><img src='x.png' title='Our terms of use'></a>", "<a href='/usage' title='Our terms of use'>§</a>", "<a href='/impressum'>Impressum</a> <span>Terms of use</span>"):
             with self.subTest(lien):
                 page = self.ACCUEIL.replace(b'<a href="/terms">Terms of use</a>', autres + lien.encode())
                 r, demandes = self.visite(self.COMPLET | {"https://journal.test/": page, "https://journal.test/usage": self.TERMES, "https://journal.test/impressum": self.TERMES})
@@ -308,6 +311,23 @@ class Permissions(unittest.TestCase):
                 self.assertEqual((articles, lu), ([], False))  # refusé avant toute demande
         for tetes in ({"tdm-reservation": "1"}, {"x-robots-tag": "noindex, noai"}, {"x-robots-tag": "noai, all"}, {"tdm-reservation": "1, 0"}):
             self.assertEqual(essai(tetes=tetes)[:2], ("réserve", []))
+
+    def test_un_journal_sans_langue_connue_prend_celle_de_son_pays(self):
+        m = Media("journal.test", "XX", "", True)
+        with mock.patch.object(flux, "permis", lambda *_: ""), mock.patch.object(flux, "_lire", lambda *_: (rss(article("Le port rouvre"), langue="en-US"), {})):
+            for siennes, garde in (((), 0), (("fr",), 1)):
+                self.assertEqual(len(flux.lire_un({"domaine": m.domaine, "flux": "https://journal.test/f"}, mock.Mock(trouver=lambda _: m, langues=lambda _, siennes=siennes: siennes), MIDI)[1]), garde)
+
+    def test_la_nouvelle_adresse_d_un_flux(self):
+        """Le médecin des flux écrit ce qu'il trouve à côté de la liste, dans « flux-sante.json »."""
+        with tempfile.TemporaryDirectory() as d:
+            liste = pathlib.Path(d) / "flux.json"
+            liste.write_text('{"flux": [{"domaine": "a.test", "flux": "https://a.test/1", "titre_seul": true}, {"domaine": "b.test", "flux": "https://b.test/1"}]}', encoding="utf-8")
+            self.assertEqual(flux.SANTE, flux.FICHIER.with_name("flux-sante.json"))
+            with mock.patch.object(flux, "FICHIER", liste), mock.patch.object(flux, "SANTE", liste.with_name("flux-sante.json")):
+                self.assertEqual([x["flux"] for x in flux.a_lire()], ["https://a.test/1", "https://b.test/1"])
+                flux.SANTE.write_text('{"a.test": {"flux": "https://a.test/2"}, "b.test": {"muet": "2026-12-01"}, "le": "2026-12-28"}', encoding="utf-8")
+                self.assertEqual(flux.a_lire(), [{"domaine": "a.test", "flux": "https://a.test/2", "titre_seul": True}, {"domaine": "b.test", "flux": "https://b.test/1"}])
 
     def test_chaque_lecture_chez_un_journal_surveille_les_renvois(self):
         """Seuls robots.txt et la réserve de fouille se lisent sans demander : ce sont eux qui disent la permission."""

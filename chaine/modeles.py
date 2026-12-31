@@ -47,7 +47,7 @@ def _bloc(adresse: str, cible: pathlib.Path, ici: int, debut: int, fin: int, lim
                     raise OSError("le serveur ne sait pas couper")
                 c.seek(ici)
                 lus = 0
-                while b := f.read1(1 << 20):  # ce qui est arrivé, sans attendre le reste : la limite se vérifie même au goutte-à-goutte
+                while b := f.read1(1 << 16):  # ce qui est arrivé, sans attendre le reste : la limite se vérifie même au goutte-à-goutte
                     if arret.is_set() or time.monotonic() > limite:
                         raise Trop
                     lus += len(b)

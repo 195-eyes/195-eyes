@@ -4,7 +4,7 @@ FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e79042
 
 ARG TARGETARCH
 RUN apt-get update \
- && apt-get install -y --no-install-recommends ca-certificates curl git libgomp1 openssl python3 python3-venv xz-utils zstd \
+ && apt-get install -y --no-install-recommends ca-certificates curl git libatomic1 libgomp1 openssl python3 python3-venv xz-utils zstd \
  && rm -rf /var/lib/apt/lists/* \
  && git config --system --add safe.directory '*'
 

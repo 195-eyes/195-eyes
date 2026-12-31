@@ -2,7 +2,10 @@ name: Machine
 
 # Fabrique l'image où tourne la chaîne, pour les deux sortes de machines, et la range à côté du dépôt.
 # Elle ne change que si machine/Dockerfile ou machine/requirements.txt change. La chaîne s'en sert par son empreinte.
+# Une PR qui la touche l'essaie sur les deux machines, sans rien ranger.
 on:
+  pull_request:
+    paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
   push:
     branches: [main]
     paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
@@ -11,16 +14,38 @@ on:
 permissions: {}
 
 concurrency:
-  group: machine
+  group: machine-${{ github.ref }}
   cancel-in-progress: false
 
 env:
   IMAGE: ghcr.io/195-eyes/machine
 
 jobs:
+  essayer:
+    name: Essayer (${{ matrix.sorte }})
+    if: github.event_name == 'pull_request'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { sorte: amd64, sur: ubuntu-24.04 }
+          - { sorte: arm64, sur: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.sur }}
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fabriquer sans ranger
+        env:
+          SORTE: ${{ matrix.sorte }}
+        run: docker build --build-arg "TARGETARCH=$SORTE" machine
+
   fabriquer:
     name: Fabriquer (${{ matrix.sorte }})
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     strategy:
       matrix:
         include:

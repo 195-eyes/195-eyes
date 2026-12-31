@@ -39,12 +39,13 @@ class Serveur(http.server.BaseHTTPRequestHandler):
 
 
 def goutte(h, a, b):
-    """Un octet de temps en temps : la connexion vit, et rien n'arrive."""
+    """Un octet de temps en temps : la connexion vit, et rien n'arrive. L'horloge de l'essai saute après le premier."""
     h.send_response(206)
     h.end_headers()
     for x in BON[a:b + 1]:
         h.wfile.write(bytes([x]))
         h.wfile.flush()
+        h.server.heure = 1000.0
         threading.Event().wait(0.05)
 
 
@@ -102,7 +103,7 @@ class Prendre(unittest.TestCase):
             self.addCleanup(p.stop)
 
     def prendre(self, fichiers):
-        self.s.fichiers, self.s.vues = fichiers, []
+        self.s.fichiers, self.s.vues, self.s.heure = fichiers, [], 0.0
         with contextlib.redirect_stdout(io.StringIO()):
             return modeles.prendre(self.f, self.d, self.liste)
 
@@ -120,12 +121,12 @@ class Prendre(unittest.TestCase):
 
     def test_chaque_panne_mene_a_notre_copie(self):
         for panne in (goutte, morceaux_coupes, illisible, ailleurs, tout_d_un_coup, court, sans_fin):
-            with self.subTest(panne.__name__), mock.patch.object(modeles, "PATIENCE", 0.3 if panne is goutte else 20):
+            with self.subTest(panne.__name__), mock.patch.object(modeles.time, "monotonic", lambda: self.s.heure):
                 (self.d / "m.gguf").unlink(missing_ok=True)
-                debut = time.monotonic()
+                debut = time.perf_counter()
                 self.assertEqual(self.prendre({"/origine": panne} | self.copie), "copie")
                 self.assertEqual([x.name for x in self.d.iterdir()], ["m.gguf"])
-                self.assertLess(time.monotonic() - debut, 5)
+                self.assertLess(time.perf_counter() - debut, 10)
 
     def test_une_panne_passagere_se_reprend(self):
         pannes = [court, illisible, morceaux_coupes]

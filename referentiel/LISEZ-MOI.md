@@ -55,3 +55,13 @@ Fabriqué par `python chaine/referentiel/coherence.py formes <mesure.tsv>`, jama
 ## Les noms courts : `noms-cldr.json`
 
 Fabriqué par `python chaine/referentiel/cldr.py`, jamais modifié à la main. Wikidata donne souvent le nom officiel (« République populaire de Chine ») ; la presse écrit le nom court, celui d'Unicode CLDR.
+
+## Les médias : `medias.json`, `inscrits.json`, `exclus.json`
+
+Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la main.
+
+- `medias.json` : les médias **reconnus**. Chacun figure dans au moins deux listes indépendantes, a une rédaction identifiée, et n'est sur aucune liste d'exclusion. `pourquoi` dit comment nous le savons. `etat` dit si un État le contrôle, selon State Media Monitor. Ce sont les seuls dont le site montre les titres.
+- `inscrits.json` : les autres médias dont nous connaissons le pays. Leurs articles sont comptés, jamais montrés.
+- `exclus.json` : les sites qu'on ne lit ni ne compte. Médias interdits de diffusion par l'Union européenne, avec leurs miroirs, et réseaux de faux sites décrits par des rapports officiels. Chaque ligne porte sa source.
+
+Un journal qui ne veut pas figurer sur le site l'écrit dans son `robots.txt` : voir <https://195-eyes.com/robot>.

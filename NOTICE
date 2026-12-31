@@ -13,3 +13,23 @@ headlines belong to their publishers and are not covered by any license here.
 Country names in referentiel/pays.json and referentiel/noms-cldr.json come from
 the Unicode CLDR (Unicode License v3, full text in LICENSES/Unicode-3.0.txt).
 Names in referentiel/noms/ come from Wikidata (CC0 1.0).
+
+The media register (referentiel/medias.json, inscrits.json) crosses independent
+open lists. It keeps facts only: domain, name, country, language, owner company.
+- Wikidata (CC0 1.0), read through QLever.
+- The GDELT Project, https://www.gdeltproject.org/ (free use with citation and link).
+- State Media Monitor, 2026 dataset, https://doi.org/10.5281/zenodo.17219014
+  (CC BY 4.0). Used, without changes, for the "state-controlled" label.
+- Lin et al., 2023, https://github.com/hauselin/domain-quality-ratings
+  (CC BY 4.0). Used only to know that a media outlet exists.
+- https://github.com/iptv-org/database (Unlicense)
+- https://github.com/codelucas/newspaper (MIT)
+- https://github.com/yinleon/LocalNewsDataset (MIT)
+- https://github.com/flairNLP/fundus (MIT)
+- https://github.com/plenaryapp/awesome-rss-feeds (CC0 1.0)
+- https://github.com/mhus/hrafnagud-catalog-rss (Apache 2.0)
+- https://github.com/gitinamalive/giti-rss-registry (data CC0 1.0)
+
+The excluded sites (referentiel/exclus.json) come from European Union law and
+from public reports by VIGINUM, EU DisinfoLab, the United States Department of
+Justice and others; each entry names its source.

@@ -33,7 +33,7 @@ class Regles(unittest.TestCase):
         self.assertLess(time.perf_counter() - debut, 1)
 
     def test_groupes(self):
-        r = C("Disallow: /\nUser-agent: autre\nUser-Agent: *\nCrawl-delay: 5\nDisallow: /x # raison\n\nUser-agent: seul\nDisallow: /\nUser-agent: *\nDisallow: /y")
+        r = C("Allow: /x\nUser-agent: autre\nUser-Agent: *\nCrawl-delay: 5\nDisallow: /x # raison\n\nUser-agent: seul\nDisallow: /\nUser-agent: *\nDisallow: /y")
         self.assertEqual([r.permet(x) for x in ("/", "/x", "/y")], [True, False, False])
         self.assertFalse(r.nomme)
 
@@ -162,6 +162,36 @@ class Fautes(unittest.TestCase):
     def test_signal_du_nouveau_mot(self):
         self.assertFalse(robots.comprendre("User-agent: *\nContent-Usage: search=n").usage)
         self.assertTrue(robots.comprendre("User-agent: *\nContent-Usage: train-ai=n, search=y").usage)
+
+    def test_sans_deux_points(self):
+        for agent in ("User-agent 195EyesBot", "User agent *", "Useragent *", "User-agent: * GPTBot", "User-agent: *bot", "User-agent: all"):
+            with self.subTest(agent):
+                self.assertFalse(robots.comprendre(f"{agent}\nDisallow: /").permet("/rss"))
+        self.assertFalse(robots.comprendre("User-agent: *\nDisallow rss").permet("/rss"))
+        self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /a\nAgents below are blocked\nDisallow: /").permet("/rss"))
+        self.assertTrue(robots.comprendre("User-agent GPTBot\nDisallow: /\n\nUser-agent: *\nDisallow: /admin").permet("/rss"))
+
+    def test_retours_a_la_ligne_perdus(self):
+        for texte in ("User-agent: * Disallow: /", "User-agent: *Disallow: /", "User-agent: *\\nDisallow: /", "User-agent: *<br>Disallow: /", "User-agent: *\nDisallow: / Allow: /rss"):
+            with self.subTest(texte):
+                self.assertFalse(robots.comprendre(texte).permet("/rss"))
+
+    def test_refus_avant_tout_nom(self):
+        self.assertFalse(robots.comprendre("Disallow: /").permet("/rss"))
+        self.assertFalse(robots.comprendre("Allow: /rss\nDisallow: /").permet("/rss"))
+        self.assertFalse(robots.comprendre("Disallow: /\nUser-agent: *\nAllow: /").permet("/rss"))
+        self.assertTrue(robots.comprendre("Disallow: /admin\nUser-agent: *\nAllow: /").permet("/rss"))
+
+    def test_permission_pour_une_autre_adresse(self):
+        self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /\nAllow: https://autre.test/rss").permet("/rss"))
+
+    def test_lignes_geantes(self):
+        """Un fichier piégé ne bloque pas la machine, et ne donne aucune permission."""
+        debut = time.monotonic()
+        for ligne in ("a" + " " * 400_000 + "b", "Disallow: " + " ," * 200_000 + "b", "dis" + "a" * 400_000 + ": /", "User-agent " * 40_000, "*" * 400_000 + "disallow"):
+            robots.comprendre(f"User-agent: *\n{ligne}\nDisallow:").permet("/rss")
+        self.assertLess(time.monotonic() - debut, 3)
+        self.assertFalse(robots.comprendre("User-agent: *\nDisallow: /" + "a" * 5000).permet("/rss"))
 
 
 if __name__ == "__main__":

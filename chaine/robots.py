@@ -75,8 +75,16 @@ def _est_nous(agent: str) -> bool:
     return "195eyes" in re.sub(r"[^a-z0-9]", "", agent.lower())
 
 
+def _pour_tous(noms: list[str]) -> bool:
+    """« * », « *, GPTBot », « *bot », « all » : tout le monde, donc nous."""
+    return any(n in ("all", "any") or "*" in n and _colle(n, "195eyesbot") for n in (re.sub(r"[^a-z0-9*]", "", n.lower()) for n in noms))
+
+
 NOUS = "\n"  # aucun site ne peut écrire ce nom-là
-_LIGNE = re.compile(r"\s*([A-Za-z][A-Za-z _-]*?)\s*(?:[:=;]+\s*|\s+(?=[/*]))(.*)")
+LONGUE = 4096  # une règle plus longue n'est pas une règle : on ne la lit pas, et le fichier ferme tout
+# Des retours à la ligne perdus : « User-agent: * Disallow: / » tient deux lignes en une.
+_COUPE = re.compile(r"\\[nr]|<br ?/?>|(?<=[ */])(?=(?:user-?agent|disallow|allow|sitemap|crawl-delay|content-signal|content-usage) ?:)", re.I)
+_TETE = re.compile(r"[A-Za-z _-]*")
 
 
 def _cle(mot: str) -> str:
@@ -84,39 +92,43 @@ def _cle(mot: str) -> str:
     m = re.sub(r"[^a-z]", "", mot.lower())
     if m == "allow":
         return "allow"
-    if "agent" in m:
-        return "agent"
     if m in ("contentsignal", "contentsignals", "contentusage"):
         return "signal"
-    return "disallow" if m[:3] in ("dis", "dia") and difflib.SequenceMatcher(None, m, "disallow").ratio() >= 0.7 else ""
+    if not 4 < len(m) < 16:
+        return ""
+    if m[:3] in ("dis", "dia") and difflib.SequenceMatcher(None, m, "disallow").ratio() >= 0.7:
+        return "disallow"
+    return "agent" if difflib.SequenceMatcher(None, m, "useragent").ratio() >= 0.7 else ""
 
 
 def _ligne(ligne: str) -> tuple[str, str]:
-    """Le mot et sa valeur. Les fautes courantes (« Disallow / », « Disallow = / », « Useragent: * ») se lisent : ce sont des refus, eux aussi."""
-    m = _LIGNE.fullmatch(ligne.lstrip("\ufeff").split("#", 1)[0].strip())
-    return (cle, m[2].strip(" \t;,\"'“”«»")) if m and (cle := _cle(m[1])) else ("", "")
+    """Le mot et sa valeur, dans une ligne aux espaces déjà réduits. « Disallow / », « Disallow = / », « User-agent 195EyesBot » se lisent : ce sont des refus, eux aussi."""
+    tete = _TETE.match(ligne)[0]
+    if ligne[len(tete):len(tete) + 1] in (":", "=", ";") and (cle := _cle(tete)):
+        return cle, ligne[len(tete):].lstrip(":=; ").strip(" ;,\"'“”«»")
+    mots = ligne.split(" ")
+    for n in (1, 2):
+        val = " ".join(mots[n:]).strip(" ;,\"'“”«»")
+        cle = _cle("".join(mots[:n])) if val else ""
+        # Sans deux-points, une phrase (« Agents below are blocked ») n'ouvre pas un groupe.
+        if cle == "disallow" or cle == "agent" and (_est_nous(val) or " " not in val):
+            return cle, val
+    return "", ""
 
 
 def _chemins(cle: str, val: str) -> list[str]:
-    """Les adresses d'une ligne. « https://site/a » vaut « /a » ; « /a, /b » en refuse deux."""
+    """Les adresses d'une ligne. Un refus se lit largement : « https://site/a » vaut « /a », « /a, /b » en refuse deux. Une permission, à la lettre."""
     if not val:
         return []
-    tous = [val]
-    if cle == "disallow":
-        tous += re.split(r"\s*[,;]\s*(?=[/*])|\s+(?=[/*]|https?:)", val)
+    if cle == "allow":
+        return [val.rstrip("*") or "/"] if val[0] in "/*" else []
     r = []
-    for v in tous:
-        if u := re.match(r"https?://[^/]*(.*)", v, re.I):
-            v = u[1] or "/"
+    for v in (val, val.split(" ")[0], *re.split(r" ?[,;] ?(?=[/*])| (?=[/*]|https?:)", val)):
+        if u := re.match(r"https?://[^/]*", v, re.I):
+            v = v[u.end():]
         if v[:1] not in ("/", "*"):
-            if cle == "allow":
-                continue
             v = "/" + v
-        if cle == "allow":
-            v = v.rstrip("*") or "/"
-        elif not v.strip("*"):
-            v = "/*"  # plus long que « Allow: / » : le refus l'emporte
-        r.append(v)
+        r.append(v if v.strip("*") else "/*")  # plus long que « Allow: / » : le refus l'emporte
     return list(dict.fromkeys(r))
 
 
@@ -124,15 +136,22 @@ def comprendre(texte: str) -> Regles:
     """Seuls comptent les groupes écrits pour nous et pour tous. Un groupe par en-tête : on les réunit à la fin."""
     groupes: dict[str, list[list[tuple[str, str]]]] = {NOUS: [], "*": []}
     ouverts: dict[str, list[tuple[str, str]]] = {}
-    en_tete = False
-    for ligne in texte.splitlines():
-        cle, val = _ligne(ligne)
+    orphelins: list[tuple[str, str]] = []  # des refus écrits avant tout « User-agent » : ils visent tout le monde
+    en_tete, vu = False, False
+    # Un commentaire et des espaces en trop ne disent rien ; ce qui suit une coupure est un « morceau » de rang 1 ou plus.
+    propres = (" ".join(l.lstrip("\ufeff").split("#", 1)[0].split()) for l in texte.splitlines())
+    for ligne, rang in ((m, rang) for l in propres for rang, m in enumerate(_COUPE.split(l))):
+        ligne = ligne.strip()
+        cle, val = _ligne(ligne[:LONGUE])
+        if cle and len(ligne) > LONGUE:
+            return Regles(lu=False)
+        if cle == "allow" and (rang or not vu):
+            continue  # une permission mal placée n'en est pas une
         if cle == "agent":
             if not en_tete:
                 ouverts = {}
-            en_tete = True
-            noms = val.split(",")  # « User-agent: *, GPTBot »
-            agent = NOUS if any(map(_est_nous, noms)) else "*" if any(n.strip() == "*" for n in noms) else val
+            en_tete = vu = True
+            agent = NOUS if _est_nous(val) else "*" if _pour_tous(re.split("[ ,;|]", val)) else val
             if agent in groupes and agent not in ouverts:
                 ouverts[agent] = []
                 groupes[agent].append(ouverts[agent])
@@ -141,10 +160,10 @@ def comprendre(texte: str) -> Regles:
             if "\ufffd" in val and cle != "signal":
                 cle, val = ("", "") if cle == "allow" else (cle, val.split("\ufffd")[0] or "/")
             en_tete = en_tete and cle == "signal"
-            for g in ouverts.values():
+            for g in ouverts.values() if vu else (orphelins,):
                 if cle:
                     g.extend((cle, v) for v in ([val] if cle == "signal" else _chemins(cle, val)))
-    notres = groupes[NOUS] or groupes["*"]
+    notres = [*(groupes[NOUS] or groupes["*"]), orphelins]
     # Certains hébergeurs collent « Allow: / » devant le fichier du site. Si le site, lui, ferme tout, c'est lui qu'on écoute.
     ferme = any((("disallow", "/") in g or ("disallow", "/*") in g) and ("allow", "/") not in g for g in notres)
     lignes = [x for g in notres for x in g if not (ferme and x == ("allow", "/"))]

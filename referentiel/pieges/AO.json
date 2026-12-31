@@ -1,0 +1,424 @@
+{
+ "code": "AO",
+ "surs": [
+  {
+   "mot": "Luanda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "لواندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Луанда",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "罗安达",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Huambo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lubango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cabinda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "enclave pétrolière"
+  },
+  {
+   "mot": "Malanje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Uíge",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Menongue",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Saurimo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Moxico",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "MPLA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Sonangol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Endiama",
+   "langues": [
+    "*"
+   ],
+   "quoi": "société diamantaire d'État"
+  },
+  {
+   "mot": "Palancas Negras",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "équipe nationale de football"
+  },
+  {
+   "mot": "Cidade Alta de Luanda",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "siège de la présidence"
+  },
+  {
+   "mot": "أنغولا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ангола",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "安哥拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Luanda",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement angolais",
+   "piege": "ville de médiation pour la crise du Congo : la nouvelle peut concerner surtout le Congo et le Rwanda"
+  },
+  {
+   "mot": "لواندا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement angolais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Angola",
+   "langues": [
+    "en"
+   ],
+   "sens": "pénitencier d'État de Louisiane, surnommé Angola",
+   "ecarte_si": [
+    "Louisiana",
+    "prison",
+    "inmate",
+    "penitentiary",
+    "rodeo",
+    "death row",
+    "warden"
+   ],
+   "garde_si": [
+    "Luanda",
+    "kwanza",
+    "MPLA",
+    "Sonangol"
+   ]
+  },
+  {
+   "mot": "Angola",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville de l'Indiana ou de l'État de New York",
+   "ecarte_si": [
+    "Indiana",
+    "Steuben",
+    "New York",
+    "Erie County",
+    "high school",
+    "Trine"
+   ],
+   "garde_si": [
+    "Luanda",
+    "MPLA",
+    "Sonangol",
+    "Huambo"
+   ]
+  },
+  {
+   "mot": "capoeira Angola",
+   "langues": [
+    "pt",
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "style de capoeira, et nation religieuse afro-brésilienne",
+   "ecarte_si": [
+    "capoeira",
+    "mestre",
+    "roda",
+    "berimbau",
+    "candomblé",
+    "Salvador",
+    "Bahia"
+   ],
+   "garde_si": [
+    "Luanda",
+    "governo de Angola",
+    "Angola",
+    "MPLA"
+   ]
+  },
+  {
+   "mot": "galinha-d'angola",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la pintade, et l'herbe capim-angola",
+   "ecarte_si": [
+    "galinha",
+    "pintade",
+    "capim",
+    "criação",
+    "ovos",
+    "receita"
+   ],
+   "garde_si": [
+    "Luanda",
+    "governo",
+    "MPLA",
+    "Angola"
+   ]
+  },
+  {
+   "mot": "angora",
+   "langues": [
+    "fr",
+    "en",
+    "tr",
+    "de",
+    "es",
+    "ja"
+   ],
+   "sens": "chèvre, lapin, chat et laine angora",
+   "ecarte_si": [
+    "laine",
+    "wool",
+    "rabbit",
+    "lapin",
+    "cat",
+    "mohair",
+    "pull"
+   ],
+   "garde_si": [
+    "Luanda",
+    "Angola",
+    "MPLA",
+    "Sonangol"
+   ]
+  },
+  {
+   "mot": "Kwanzaa",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "fête afro-américaine de fin d'année ; le kwanza est la monnaie de l'Angola",
+   "ecarte_si": [
+    "Kwanzaa",
+    "celebration",
+    "candles",
+    "kinara",
+    "holiday",
+    "December"
+   ],
+   "garde_si": [
+    "Angola",
+    "Luanda",
+    "exchange rate",
+    "MPLA"
+   ]
+  },
+  {
+   "mot": "lobito",
+   "langues": [
+    "es"
+   ],
+   "sens": "« petit loup » ; Lobito est un port et un corridor ferroviaire",
+   "ecarte_si": [
+    "lobo",
+    "cachorro",
+    "zoo",
+    "Cancún",
+    "mascota",
+    "peluche"
+   ],
+   "garde_si": [
+    "Angola",
+    "corridor",
+    "Lobito Corridor",
+    "Benguela"
+   ]
+  },
+  {
+   "mot": "courant de Benguela",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "courant marin qui touche surtout la Namibie et l'Afrique du Sud",
+   "ecarte_si": [
+    "Benguela current",
+    "courant",
+    "upwelling",
+    "Namibia",
+    "fisheries",
+    "océan"
+   ],
+   "garde_si": [
+    "Luanda",
+    "province de Benguela",
+    "Angola",
+    "MPLA"
+   ]
+  },
+  {
+   "mot": "Namibe",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "sens": "province angolaise au nom proche de la Namibie",
+   "ecarte_si": [
+    "Namibia",
+    "Namíbia",
+    "Windhoek",
+    "Swakopmund"
+   ],
+   "garde_si": [
+    "Angola",
+    "Luanda",
+    "Moçâmedes",
+    "MPLA"
+   ]
+  },
+  {
+   "mot": "Cunene",
+   "langues": [
+    "pt",
+    "en"
+   ],
+   "sens": "fleuve frontalier partagé avec la Namibie",
+   "ecarte_si": [
+    "Namibia",
+    "Windhoek",
+    "Ruacana",
+    "Etosha"
+   ],
+   "garde_si": [
+    "Angola",
+    "Ondjiva",
+    "seca",
+    "Luanda"
+   ]
+  },
+  {
+   "mot": "UNITA",
+   "langues": [
+    "it"
+   ],
+   "sens": "« unité » en italien et ancien journal l'Unità ; aussi un parti angolais",
+   "ecarte_si": [
+    "l'Unità",
+    "unità di",
+    "sanitaria",
+    "quotidiano",
+    "immobiliari",
+    "Italia"
+   ],
+   "garde_si": [
+    "Angola",
+    "Luanda",
+    "MPLA",
+    "Sonangol"
+   ]
+  }
+ ],
+ "voisins": [
+  "NA",
+  "ZM",
+  "CD",
+  "CG"
+ ],
+ "a_part": [
+  "musique kizomba et kuduro",
+  "basket et handball angolais",
+  "football (joueurs d'origine angolaise en Europe)",
+  "cuisine angolaise au Portugal et au Brésil"
+ ]
+}

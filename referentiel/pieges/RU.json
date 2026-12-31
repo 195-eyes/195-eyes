@@ -1,0 +1,463 @@
+{
+ "code": "RU",
+ "surs": [
+  {
+   "mot": "Санкт-Петербург",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Novossibirsk",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville de Sibérie"
+  },
+  {
+   "mot": "Novosibirsk",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "it"
+   ],
+   "quoi": "ville de Sibérie"
+  },
+  {
+   "mot": "Екатеринбург",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville de l'Oural"
+  },
+  {
+   "mot": "Yekaterinburg",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de l'Oural"
+  },
+  {
+   "mot": "Tatarstan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "république de la Volga"
+  },
+  {
+   "mot": "Vladivostok",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port d'Extrême-Orient"
+  },
+  {
+   "mot": "Mourmansk",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "port arctique"
+  },
+  {
+   "mot": "Nijni Novgorod",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rostov-sur-le-Don",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Kamtchatka",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Douma d'État",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "la chambre basse"
+  },
+  {
+   "mot": "Госдума",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "la chambre basse"
+  },
+  {
+   "mot": "Кремль",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "le siège du pouvoir"
+  },
+  {
+   "mot": "Gazprom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie publique du gaz"
+  },
+  {
+   "mot": "Rosneft",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie publique du pétrole"
+  },
+  {
+   "mot": "Rosatom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique du nucléaire"
+  },
+  {
+   "mot": "Roscosmos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "agence spatiale"
+  },
+  {
+   "mot": "Roskomnadzor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "autorité de censure"
+  },
+  {
+   "mot": "Россия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Росія",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "俄罗斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "روسيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Ρωσία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Rusya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Moscou",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le pouvoir russe",
+   "piege": "villes nommées Moscou aux États-Unis"
+  },
+  {
+   "mot": "Moscow",
+   "langues": [
+    "en"
+   ],
+   "sens": "le pouvoir russe",
+   "piege": "Moscow dans l'Idaho et dans le Tennessee"
+  },
+  {
+   "mot": "Kremlin",
+   "langues": [
+    "*"
+   ],
+   "sens": "la présidence russe",
+   "piege": "le Kremlin-Bicêtre près de Paris, et le mot pour toute citadelle russe"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Moscow",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes nommées Moscow aux États-Unis, surtout dans l'Idaho",
+   "ecarte_si": [
+    "Idaho",
+    "University of Idaho",
+    "Latah",
+    "Pullman",
+    "Tennessee",
+    "Pennsylvania",
+    "Vandals"
+   ],
+   "garde_si": [
+    "Russia",
+    "Russian",
+    "Kremlin",
+    "Ukraine",
+    "sanctions"
+   ]
+  },
+  {
+   "mot": "russian roulette",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "la roulette russe, image d'un grand risque",
+   "ecarte_si": [
+    "roulette",
+    "ruleta russa",
+    "gamble",
+    "risk",
+    "jeu dangereux",
+    "play"
+   ],
+   "garde_si": [
+    "Moscow",
+    "Kremlin",
+    "Russian government",
+    "Russian army"
+   ]
+  },
+  {
+   "mot": "salade russe",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "un plat",
+   "ecarte_si": [
+    "recette",
+    "mayonnaise",
+    "ensaladilla",
+    "insalata",
+    "tapas",
+    "cuisine"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Rus",
+   "langues": [
+    "ro"
+   ],
+   "sens": "nom de famille courant en Roumanie",
+   "ecarte_si": [
+    "primar",
+    "Cluj",
+    "consilier",
+    "profesor",
+    "polițist",
+    "antrenor"
+   ],
+   "garde_si": [
+    "Rusia",
+    "Moscova",
+    "Kremlin",
+    "ruș"
+   ]
+  },
+  {
+   "mot": "rusa",
+   "langues": [
+    "id",
+    "ms",
+    "es"
+   ],
+   "sens": "le cerf en indonésien et malais",
+   "ecarte_si": [
+    "daging",
+    "tanduk",
+    "penangkaran",
+    "satwa",
+    "kijang",
+    "hutan"
+   ],
+   "garde_si": [
+    "Rusia",
+    "Moskow",
+    "Putin government",
+    "Kremlin"
+   ]
+  },
+  {
+   "mot": "Rusia",
+   "langues": [
+    "es",
+    "id"
+   ],
+   "sens": "confondue avec « Prusia » et le prénom Rusia",
+   "ecarte_si": [
+    "Prusia",
+    "imperio prusiano",
+    "señora",
+    "siglo XVIII",
+    "Brandeburgo",
+    "Königsberg"
+   ],
+   "garde_si": [
+    "Moscú",
+    "Kremlin",
+    "Ucrania",
+    "Moskow"
+   ]
+  },
+  {
+   "mot": "Russia",
+   "langues": [
+    "en"
+   ],
+   "sens": "rues, villages et lieux nommés Russia aux États-Unis",
+   "ecarte_si": [
+    "Ohio",
+    "Shelby County",
+    "village",
+    "high school",
+    "township",
+    "Raiders"
+   ],
+   "garde_si": [
+    "Moscow",
+    "Kremlin",
+    "Russian",
+    "Ukraine"
+   ]
+  },
+  {
+   "mot": "Belarus",
+   "langues": [
+    "de",
+    "zh",
+    "ar"
+   ],
+   "sens": "la « Russie blanche » : la Biélorussie n'est pas la Russie",
+   "ecarte_si": [
+    "Minsk",
+    "白俄罗斯",
+    "روسيا البيضاء",
+    "Weißrussland",
+    "Беларусь",
+    "明斯克"
+   ],
+   "garde_si": [
+    "Moskau",
+    "Kreml",
+    "莫斯科",
+    "موسكو"
+   ]
+  },
+  {
+   "mot": "russet",
+   "langues": [
+    "en"
+   ],
+   "sens": "couleur, pomme de terre et pomme",
+   "ecarte_si": [
+    "potato",
+    "Burbank",
+    "apple",
+    "fries",
+    "crop",
+    "colour"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Russian River",
+   "langues": [
+    "en"
+   ],
+   "sens": "un fleuve de Californie",
+   "ecarte_si": [
+    "Sonoma",
+    "California",
+    "Guerneville",
+    "vineyard",
+    "flooding",
+    "winery"
+   ],
+   "garde_si": [
+    "Moscow",
+    "Kremlin",
+    "Siberia",
+    "Russian government"
+   ]
+  },
+  {
+   "mot": "Saint Petersburg",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "St. Petersburg en Floride",
+   "ecarte_si": [
+    "Florida",
+    "Tampa",
+    "Pinellas",
+    "Clearwater",
+    "Fla.",
+    "Rays"
+   ],
+   "garde_si": [
+    "Russia",
+    "Neva",
+    "Kremlin",
+    "Russian"
+   ]
+  }
+ ],
+ "voisins": [
+  "BY",
+  "UA"
+ ],
+ "a_part": [
+  "le sport, les joueurs de tennis, de hockey et d'échecs",
+  "le ballet, la littérature et la musique classique",
+  "la cuisine et la vodka",
+  "les météorites, les ours et les faits divers insolites",
+  "les chats et chiens de race dits russes",
+  "les missions spatiales communes"
+ ]
+}

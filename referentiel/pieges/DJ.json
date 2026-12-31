@@ -1,0 +1,346 @@
+{
+ "code": "DJ",
+ "surs": [
+  {
+   "mot": "Ali Sabieh",
+   "langues": [
+    "fr",
+    "en",
+    "so"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "علي صبيح",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Obock",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Tadjourah",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Balbala",
+   "langues": [
+    "fr",
+    "en",
+    "so"
+   ],
+   "quoi": "grand quartier de la capitale"
+  },
+  {
+   "mot": "Doraleh",
+   "langues": [
+    "fr",
+    "en",
+    "ar",
+    "zh"
+   ],
+   "quoi": "port à conteneurs"
+  },
+  {
+   "mot": "دوراليه",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "port à conteneurs"
+  },
+  {
+   "mot": "多哈雷",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "port de Doraleh"
+  },
+  {
+   "mot": "Camp Lemonnier",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "base militaire américaine"
+  },
+  {
+   "mot": "Ambouli",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "aéroport et oued de la capitale"
+  },
+  {
+   "mot": "Haramous",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "quartier du palais présidentiel"
+  },
+  {
+   "mot": "Holhol",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "localité"
+  },
+  {
+   "mot": "Yoboki",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "localité"
+  },
+  {
+   "mot": "Galafi",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "poste frontière avec l'Éthiopie"
+  },
+  {
+   "mot": "Golfe de Tadjourah",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "golfe"
+  },
+  {
+   "mot": "Goubet al-Kharab",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "baie"
+  },
+  {
+   "mot": "djiboutien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Джибути",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays et de la capitale"
+  },
+  {
+   "mot": "吉布提",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays et de la capitale"
+  },
+  {
+   "mot": "Cibuti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Djibouti",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement djiboutien",
+   "piege": "désigne aussi la ville, où se trouvent des bases étrangères : une nouvelle sur une base chinoise ou française peut concerner surtout ces pays"
+  },
+  {
+   "mot": "Haramous",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Tajoura",
+   "langues": [
+    "fr",
+    "en",
+    "it"
+   ],
+   "sens": "ville de la banlieue de Tripoli, en Libye",
+   "ecarte_si": [
+    "Tripoli",
+    "Libya",
+    "Libye",
+    "militias",
+    "migrants",
+    "detention"
+   ],
+   "garde_si": [
+    "Djibouti",
+    "Obock",
+    "Tadjourah",
+    "djiboutien"
+   ]
+  },
+  {
+   "mot": "تاجوراء",
+   "langues": [
+    "ar"
+   ],
+   "sens": "ville de Libye près de Tripoli",
+   "ecarte_si": [
+    "طرابلس",
+    "ليبيا",
+    "الليبية",
+    "ميليشيا",
+    "مهاجرين"
+   ],
+   "garde_si": [
+    "جيبوتي",
+    "أوبوك",
+    "تاجورة الجيبوتية",
+    "دوراليه"
+   ]
+  },
+  {
+   "mot": "دخيل",
+   "langues": [
+    "ar"
+   ],
+   "sens": "mot courant « intrus, étranger » ; Dikhil est une ville djiboutienne",
+   "ecarte_si": [
+    "على المجتمع",
+    "مصطلح",
+    "ظاهرة",
+    "ثقافة",
+    "فكر"
+   ],
+   "garde_si": [
+    "جيبوتي",
+    "مدينة دخيل",
+    "أوبوك",
+    "تاجورة الجيبوتية"
+   ]
+  },
+  {
+   "mot": "Arta",
+   "langues": [
+    "es",
+    "ca",
+    "el",
+    "it",
+    "id",
+    "lv"
+   ],
+   "sens": "ville de Grèce, de Majorque, mot indonésien pour l'argent ; Arta est aussi une région djiboutienne",
+   "ecarte_si": [
+    "Grèce",
+    "Ήπειρος",
+    "Mallorca",
+    "Majorque",
+    "ayuntamiento",
+    "Capdepera"
+   ],
+   "garde_si": [
+    "Djibouti",
+    "Yibuti",
+    "Djibuti",
+    "Obock"
+   ]
+  },
+  {
+   "mot": "عسل",
+   "langues": [
+    "ar"
+   ],
+   "sens": "« miel » : le lac Assal s'écrit de façon voisine (عسل)",
+   "ecarte_si": [
+    "نحل",
+    "منتجات",
+    "غذاء",
+    "شهر العسل",
+    "صحة",
+    "أسعار"
+   ],
+   "garde_si": [
+    "جيبوتي",
+    "بحيرة عسل",
+    "أوبوك",
+    "تاجورة الجيبوتية"
+   ]
+  },
+  {
+   "mot": "Bab el-Mandeb",
+   "langues": [
+    "*"
+   ],
+   "sens": "détroit partagé avec le Yémen et l'Érythrée : souvent cité sans que Djibouti soit en cause",
+   "ecarte_si": [
+    "Houthi",
+    "Yemen",
+    "Sanaa",
+    "shipping",
+    "tankers",
+    "missile"
+   ],
+   "garde_si": [
+    "Djibouti",
+    "Obock",
+    "Doraleh",
+    "Tadjourah"
+   ]
+  },
+  {
+   "mot": "Djibouti",
+   "langues": [
+    "en"
+   ],
+   "sens": "emploi en argot ou en titre d'œuvre (roman, chanson) sans rapport avec le pays",
+   "ecarte_si": [
+    "song",
+    "lyrics",
+    "novel",
+    "album",
+    "dance",
+    "twerk"
+   ],
+   "garde_si": [
+    "Horn of Africa",
+    "Red Sea",
+    "Obock",
+    "Tadjourah"
+   ]
+  }
+ ],
+ "voisins": [
+  "ER",
+  "ET",
+  "SO"
+ ],
+ "a_part": [
+  "bases militaires étrangères quand la nouvelle parle surtout du pays qui les occupe",
+  "plongée et requins-baleines",
+  "escales de navires de guerre",
+  "athlètes djiboutiens"
+ ]
+}

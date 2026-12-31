@@ -1,0 +1,367 @@
+{
+ "code": "CK",
+ "surs": [
+  {
+   "mot": "Cook Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "库克群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "クック諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Острова Кука",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جزر كوك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Kepulauan Cook",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Rarotonga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "拉罗汤加",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Раротонга",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Avarua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "阿瓦鲁阿",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Aitutaki",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Atiu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Mangaia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Mitiaro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Manihiki",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll aux perles"
+  },
+  {
+   "mot": "Rakahanga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Arorangi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Cook Islands Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Kūki 'Āirani",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du pays en maori des îles Cook"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Avarua",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement des îles Cook",
+   "piege": ""
+  },
+  {
+   "mot": "Rarotonga",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement des îles Cook",
+   "piege": "aussi la destination de vacances"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Cook",
+   "langues": [
+    "en"
+   ],
+   "sens": "cuire ou cuisinier",
+   "ecarte_si": [
+    "recipe",
+    "chef",
+    "kitchen",
+    "dinner",
+    "food",
+    "cookbook",
+    "how to"
+   ],
+   "garde_si": [
+    "Islands",
+    "Rarotonga",
+    "Avarua",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Cook",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille courant, dont le navigateur et des chefs d'entreprise",
+   "ecarte_si": [
+    "Apple",
+    "iPhone",
+    "captain",
+    "Captain Cook",
+    "statue",
+    "judge",
+    "coach"
+   ],
+   "garde_si": [
+    "Islands",
+    "Rarotonga",
+    "Avarua",
+    "Aitutaki"
+   ]
+  },
+  {
+   "mot": "Cook Strait",
+   "langues": [
+    "en"
+   ],
+   "sens": "le détroit entre les deux îles de Nouvelle-Zélande",
+   "ecarte_si": [
+    "Wellington",
+    "Picton",
+    "ferry",
+    "Interislander",
+    "Marlborough"
+   ],
+   "garde_si": [
+    "Cook Islands",
+    "Rarotonga",
+    "Avarua",
+    "Aitutaki"
+   ]
+  },
+  {
+   "mot": "Mount Cook",
+   "langues": [
+    "en"
+   ],
+   "sens": "la plus haute montagne de Nouvelle-Zélande",
+   "ecarte_si": [
+    "Aoraki",
+    "climber",
+    "Canterbury",
+    "glacier",
+    "alpine",
+    "Mackenzie"
+   ],
+   "garde_si": [
+    "Cook Islands",
+    "Rarotonga",
+    "Avarua",
+    "Aitutaki"
+   ]
+  },
+  {
+   "mot": "Cook County",
+   "langues": [
+    "en"
+   ],
+   "sens": "le comté de Chicago",
+   "ecarte_si": [
+    "Chicago",
+    "Illinois",
+    "sheriff",
+    "jail",
+    "court",
+    "assessor",
+    "Preckwinkle"
+   ],
+   "garde_si": [
+    "Rarotonga",
+    "Cook Islands",
+    "Avarua",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Cook Inlet",
+   "langues": [
+    "en"
+   ],
+   "sens": "un golfe d'Alaska",
+   "ecarte_si": [
+    "Alaska",
+    "Anchorage",
+    "beluga",
+    "gas",
+    "Kenai",
+    "salmon"
+   ],
+   "garde_si": [
+    "Rarotonga",
+    "Cook Islands",
+    "Avarua",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Thomas Cook",
+   "langues": [
+    "*"
+   ],
+   "sens": "le voyagiste",
+   "ecarte_si": [
+    "travel",
+    "tour operator",
+    "bankruptcy",
+    "voyagiste",
+    "holidays",
+    "India",
+    "forex"
+   ],
+   "garde_si": [
+    "Rarotonga",
+    "Cook Islands",
+    "Avarua",
+    "Aitutaki"
+   ]
+  },
+  {
+   "mot": "库克",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le patron d'Apple ou le navigateur",
+   "ecarte_si": [
+    "苹果",
+    "船长",
+    "首席执行官",
+    "iPhone",
+    "库克山"
+   ],
+   "garde_si": [
+    "库克群岛",
+    "拉罗汤加",
+    "太平洋",
+    "阿瓦鲁阿"
+   ]
+  },
+  {
+   "mot": "كوك",
+   "langues": [
+    "ar"
+   ],
+   "sens": "cuisinier, marque ou patronyme",
+   "ecarte_si": [
+    "آبل",
+    "تيم",
+    "طبخ",
+    "القبطان",
+    "مضيق"
+   ],
+   "garde_si": [
+    "جزر كوك",
+    "راروتونغا",
+    "المحيط الهادئ",
+    "أفاروا"
+   ]
+  }
+ ],
+ "voisins": [
+  "NZ",
+  "PF",
+  "WS"
+ ],
+ "a_part": [
+  "les vacances, les mariages et les plages d'Aitutaki",
+  "les perles noires et l'artisanat",
+  "le rugby à treize, la pirogue et le netball",
+  "les cyclones brefs"
+ ]
+}

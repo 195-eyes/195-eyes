@@ -1,0 +1,496 @@
+{
+ "code": "DE",
+ "surs": [
+  {
+   "mot": "Bundeskanzleramt Berlin",
+   "langues": [
+    "de"
+   ],
+   "quoi": "chancellerie"
+  },
+  {
+   "mot": "Bundestag",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Bundeswehr",
+   "langues": [
+    "*"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Bundesbank",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Bundesverfassungsgericht",
+   "langues": [
+    "de"
+   ],
+   "quoi": "cour constitutionnelle"
+  },
+  {
+   "mot": "BSW Bündnis",
+   "langues": [
+    "de"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Deutsche Bahn",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Nordrhein-Westfalen",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Baden-Württemberg",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Sachsen-Anhalt",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Thüringen",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Düsseldorf",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Stuttgart",
+   "langues": [
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nürnberg",
+   "langues": [
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Deutschlandticket",
+   "langues": [
+    "de"
+   ],
+   "quoi": "abonnement national de transport"
+  },
+  {
+   "mot": "البوندستاغ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Bundestag"
+  },
+  {
+   "mot": "联邦议院德国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Bundestag"
+  },
+  {
+   "mot": "Бундестаг",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "Bundestag"
+  },
+  {
+   "mot": "Бундесвер",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "慕尼黑",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Munich"
+  },
+  {
+   "mot": "ميونخ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Munich"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Berlin",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement allemand",
+   "piege": "la Berlinale, le Land de Berlin, des villes des États-Unis, un nom de famille"
+  },
+  {
+   "mot": "Berlín",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouvernement allemand",
+   "piege": ""
+  },
+  {
+   "mot": "برلين",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement allemand",
+   "piege": ""
+  },
+  {
+   "mot": "Karlsruhe",
+   "langues": [
+    "de"
+   ],
+   "sens": "la Cour constitutionnelle",
+   "piege": "la ville elle-même et son club"
+  },
+  {
+   "mot": "Kanzleramt",
+   "langues": [
+    "de"
+   ],
+   "sens": "le chancelier et ses services",
+   "piege": "l'Autriche a aussi un Bundeskanzleramt"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "German shepherd",
+   "langues": [
+    "en"
+   ],
+   "sens": "le chien berger allemand",
+   "ecarte_si": [
+    "dog",
+    "puppy",
+    "K9",
+    "breed",
+    "rescue",
+    "police dog"
+   ],
+   "garde_si": [
+    "Germany",
+    "Berlin",
+    "chancellor",
+    "Berlin government"
+   ]
+  },
+  {
+   "mot": "German",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et prénom hispanique (Germán)",
+   "ecarte_si": [
+    "Germán",
+    "Mr",
+    "coach",
+    "Germantown",
+    "cockroach",
+    "measles",
+    "chocolate cake"
+   ],
+   "garde_si": [
+    "Germany",
+    "Berlin",
+    "Bundestag",
+    "chancellor"
+   ]
+  },
+  {
+   "mot": "Germantown",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes et quartiers des États-Unis",
+   "ecarte_si": [
+    "Maryland",
+    "Tennessee",
+    "Philadelphia",
+    "Wisconsin",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Germany",
+    "Berlin",
+    "Berlin government",
+    "Bundestag"
+   ]
+  },
+  {
+   "mot": "Berlin",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes des États-Unis, chanson et personnage de série",
+   "ecarte_si": [
+    "New Hampshire",
+    "Connecticut",
+    "Wisconsin",
+    "Irving",
+    "Money Heist",
+    "La Casa de Papel"
+   ],
+   "garde_si": [
+    "Germany",
+    "German",
+    "Bundestag",
+    "chancellor"
+   ]
+  },
+  {
+   "mot": "alemán",
+   "langues": [
+    "es"
+   ],
+   "sens": "prénom Germán mal lu, et nom de famille Alemán",
+   "ecarte_si": [
+    "Arnoldo",
+    "Alemán Nicaragua",
+    "Miguel Alemán",
+    "Tamaulipas",
+    "Veracruz"
+   ],
+   "garde_si": [
+    "Alemania",
+    "Berlín",
+    "Bundestag",
+    "canciller"
+   ]
+  },
+  {
+   "mot": "Alemanha",
+   "langues": [
+    "pt"
+   ],
+   "sens": "colonies et fêtes germaniques du Brésil, et le « 7 à 1 »",
+   "ecarte_si": [
+    "Blumenau",
+    "Oktoberfest",
+    "7 a 1",
+    "Santa Catarina",
+    "colonização"
+   ],
+   "garde_si": [
+    "Berlim",
+    "chanceler",
+    "Bundestag",
+    "Deutschland"
+   ]
+  },
+  {
+   "mot": "Hamburger",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "le sandwich",
+   "ecarte_si": [
+    "recipe",
+    "beef",
+    "McDonald's",
+    "menu",
+    "burger",
+    "restaurant"
+   ],
+   "garde_si": [
+    "Hamburg",
+    "Germany",
+    "Senat",
+    "Allemagne"
+   ]
+  },
+  {
+   "mot": "Frankfurter",
+   "langues": [
+    "en"
+   ],
+   "sens": "la saucisse, et un nom de famille",
+   "ecarte_si": [
+    "sausage",
+    "hot dog",
+    "recipe",
+    "Justice Frankfurter"
+   ],
+   "garde_si": [
+    "Germany",
+    "Frankfurt",
+    "Hesse",
+    "Berlin government"
+   ]
+  },
+  {
+   "mot": "德国牧羊犬",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le berger allemand",
+   "ecarte_si": [
+    "犬",
+    "宠物",
+    "训练",
+    "警犬"
+   ],
+   "garde_si": [
+    "柏林",
+    "总理",
+    "德国政府",
+    "德国总理"
+   ]
+  },
+  {
+   "mot": "德国小蠊",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la blatte germanique",
+   "ecarte_si": [
+    "蟑螂",
+    "害虫",
+    "消杀",
+    "杀虫"
+   ],
+   "garde_si": [
+    "柏林",
+    "政府",
+    "德国政府",
+    "德国总理"
+   ]
+  },
+  {
+   "mot": "Alman usulü",
+   "langues": [
+    "tr"
+   ],
+   "sens": "partager l'addition",
+   "ecarte_si": [
+    "hesap",
+    "ödeme",
+    "restoran",
+    "arkadaş"
+   ],
+   "garde_si": [
+    "Almanya",
+    "Berlin",
+    "hükümeti",
+    "Berlin hükümeti"
+   ]
+  },
+  {
+   "mot": "jerman",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "prénom ou nom de lieu, et « Jerman » en équipe sportive",
+   "ecarte_si": [
+    "Bundesliga",
+    "Timnas",
+    "pelatih",
+    "pemain"
+   ],
+   "garde_si": [
+    "Berlin",
+    "kanselir",
+    "pemerintah",
+    "canselor"
+   ]
+  },
+  {
+   "mot": "Allemand",
+   "langues": [
+    "fr"
+   ],
+   "sens": "nom de famille, et la langue allemande",
+   "ecarte_si": [
+    "cours d'allemand",
+    "apprendre l'allemand",
+    "M. Allemand",
+    "sauce allemande"
+   ],
+   "garde_si": [
+    "Allemagne",
+    "Berlin",
+    "Bundestag",
+    "chancelier"
+   ]
+  },
+  {
+   "mot": "niemiecki",
+   "langues": [
+    "pl"
+   ],
+   "sens": "le berger ou le cours d'allemand",
+   "ecarte_si": [
+    "owczarek",
+    "język",
+    "lekcje",
+    "nauka"
+   ],
+   "garde_si": [
+    "Niemcy",
+    "Berlin",
+    "kanclerz",
+    "Bundestag"
+   ]
+  }
+ ],
+ "voisins": [
+  "AT",
+  "CH",
+  "NL",
+  "PL",
+  "FR"
+ ],
+ "a_part": [
+  "la Bundesliga et l'équipe nationale",
+  "l'Oktoberfest et la bière",
+  "les marques automobiles dans les essais de voitures",
+  "la Berlinale",
+  "le tourisme",
+  "les marchés de Noël"
+ ]
+}

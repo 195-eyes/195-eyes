@@ -1,0 +1,440 @@
+{
+ "code": "AT",
+ "surs": [
+  {
+   "mot": "Österreich",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ballhausplatz",
+   "langues": [
+    "de"
+   ],
+   "quoi": "chancellerie et présidence"
+  },
+  {
+   "mot": "Nationalrat Österreich",
+   "langues": [
+    "de"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Hofburg Wien",
+   "langues": [
+    "de"
+   ],
+   "quoi": "présidence"
+  },
+  {
+   "mot": "FPÖ",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "ÖVP",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "SPÖ",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "NEOS Österreich",
+   "langues": [
+    "de"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "ÖBB",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "ORF",
+   "langues": [
+    "de"
+   ],
+   "quoi": "audiovisuel public"
+  },
+  {
+   "mot": "Oberösterreich",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Niederösterreich",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Steiermark",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Kärnten",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Vorarlberg",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Innsbruck",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Klagenfurt",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "النمسا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Autriche"
+  },
+  {
+   "mot": "奥地利",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Autriche"
+  },
+  {
+   "mot": "Австрия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "Autriche"
+  },
+  {
+   "mot": "维也纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Vienne"
+  },
+  {
+   "mot": "Avusturya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "Autriche"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Vienne",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement autrichien",
+   "piege": "la ville et le département français, et les organisations internationales de Vienne"
+  },
+  {
+   "mot": "Vienna",
+   "langues": [
+    "en",
+    "it"
+   ],
+   "sens": "le gouvernement autrichien",
+   "piege": "AIEA, OPEP et ONU à Vienne, ville de Virginie"
+  },
+  {
+   "mot": "Wien",
+   "langues": [
+    "de"
+   ],
+   "sens": "le gouvernement autrichien",
+   "piege": "la ville et le Land de Vienne"
+  },
+  {
+   "mot": "Ballhausplatz",
+   "langues": [
+    "de"
+   ],
+   "sens": "le chancelier",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Australia",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'Australie, confondue dans de nombreuses langues",
+   "ecarte_si": [
+    "Sydney",
+    "Canberra",
+    "Melbourne",
+    "kangaroo",
+    "Australian",
+    "Albanese"
+   ],
+   "garde_si": [
+    "Austria",
+    "Vienna",
+    "Austrian",
+    "Wien"
+   ]
+  },
+  {
+   "mot": "Austria",
+   "langues": [
+    "en",
+    "es",
+    "it"
+   ],
+   "sens": "confusion avec « Australia » et nom de l'Austria Wien, un club",
+   "ecarte_si": [
+    "Austria Wien",
+    "Bundesliga",
+    "Europa League",
+    "match",
+    "gol"
+   ],
+   "garde_si": [
+    "chancellor",
+    "government",
+    "Vienna parliament",
+    "gobierno austríaco"
+   ]
+  },
+  {
+   "mot": "Vienna",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes des États-Unis et saucisse",
+   "ecarte_si": [
+    "Virginia",
+    "Fairfax",
+    "West Virginia",
+    "Georgia",
+    "sausage",
+    "Vienna Beef"
+   ],
+   "garde_si": [
+    "Austria",
+    "Austrian",
+    "chancellor",
+    "Austrian government"
+   ]
+  },
+  {
+   "mot": "Vienna",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "siège d'organisations internationales, pourparlers d'autres pays",
+   "ecarte_si": [
+    "IAEA",
+    "OPEC",
+    "UN",
+    "talks",
+    "nuclear",
+    "Iran"
+   ],
+   "garde_si": [
+    "Austria",
+    "Austrian government",
+    "Chancellor",
+    "Autriche"
+   ]
+  },
+  {
+   "mot": "Vienne",
+   "langues": [
+    "fr"
+   ],
+   "sens": "ville et département français, et la rivière Vienne",
+   "ecarte_si": [
+    "Isère",
+    "Poitiers",
+    "Haute-Vienne",
+    "préfecture",
+    "Limoges",
+    "département"
+   ],
+   "garde_si": [
+    "Autriche",
+    "autrichien",
+    "chancelier",
+    "gouvernement autrichien"
+   ]
+  },
+  {
+   "mot": "Viena",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "confusion avec le prénom ou une boulangerie viennoise",
+   "ecarte_si": [
+    "pan de Viena",
+    "café Viena",
+    "restaurante",
+    "panadería"
+   ],
+   "garde_si": [
+    "Austria",
+    "Áustria",
+    "canciller",
+    "chanceler"
+   ]
+  },
+  {
+   "mot": "Convention de Vienne",
+   "langues": [
+    "fr"
+   ],
+   "sens": "un traité international sur les diplomates ou les traités",
+   "ecarte_si": [
+    "diplomatique",
+    "consulaire",
+    "ambassade",
+    "traité",
+    "immunité"
+   ],
+   "garde_si": [
+    "Autriche",
+    "autrichien",
+    "chancelier",
+    "gouvernement autrichien"
+   ]
+  },
+  {
+   "mot": "Austrian school",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'école d'économie dite autrichienne",
+   "ecarte_si": [
+    "economics",
+    "Hayek",
+    "libertarian",
+    "Mises",
+    "Austrian economics"
+   ],
+   "garde_si": [
+    "Vienna government",
+    "Austria",
+    "Austrian government",
+    "chancellor"
+   ]
+  },
+  {
+   "mot": "Austria",
+   "langues": [
+    "es"
+   ],
+   "sens": "la maison d'Autriche, dynastie espagnole, et le Madrid des Habsbourg",
+   "ecarte_si": [
+    "Madrid de los Austrias",
+    "Juan de Austria",
+    "dinastía",
+    "siglo XVI"
+   ],
+   "garde_si": [
+    "Viena",
+    "canciller",
+    "gobierno austríaco",
+    "Österreich"
+   ]
+  },
+  {
+   "mot": "النمسا والمجر",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'ancien empire austro-hongrois",
+   "ecarte_si": [
+    "الإمبراطورية",
+    "الحرب العالمية الأولى",
+    "تاريخ",
+    "القرن التاسع عشر"
+   ],
+   "garde_si": [
+    "المستشار",
+    "فيينا الحكومة",
+    "النمسا",
+    "المستشار النمساوي"
+   ]
+  },
+  {
+   "mot": "Salzbourg",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "le club de football et le festival",
+   "ecarte_si": [
+    "Red Bull",
+    "football",
+    "Festspiele",
+    "festival",
+    "opéra"
+   ],
+   "garde_si": [
+    "gouvernement",
+    "Land",
+    "Autriche",
+    "Austria"
+   ]
+  }
+ ],
+ "voisins": [
+  "DE",
+  "CH",
+  "HU",
+  "AU",
+  "LI"
+ ],
+ "a_part": [
+  "le ski alpin",
+  "la musique classique et les festivals",
+  "la cuisine viennoise",
+  "le tourisme de montagne",
+  "le bal de l'Opéra",
+  "l'Eurovision"
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "code": "CU",
+ "surs": [
+  {
+   "mot": "La Habana",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "La Havane",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Havanna",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Гавана",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "哈瓦那",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "هافانا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ハバナ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Santiago de Cuba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Camagüey",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Holguín",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Cienfuegos",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville et province (aussi un nom de famille)"
+  },
+  {
+   "mot": "Pinar del Río",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Matanzas",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Sancti Spíritus",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Ciego de Ávila",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Las Tunas",
+   "langues": [
+    "es"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Mariel",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "port et zone spéciale"
+  },
+  {
+   "mot": "Asamblea Nacional del Poder Popular",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "MINREX",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ministère des Affaires étrangères"
+  },
+  {
+   "mot": "ETECSA",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "télécommunications publiques"
+  },
+  {
+   "mot": "Unión Eléctrica de Cuba",
+   "langues": [
+    "es"
+   ],
+   "quoi": "électricité publique"
+  },
+  {
+   "mot": "periódico Granma",
+   "langues": [
+    "es"
+   ],
+   "quoi": "journal officiel et province"
+  },
+  {
+   "mot": "古巴",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Küba",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "La Habana",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouvernement cubain",
+   "piege": "aussi le nom ancien de quartiers ou lieux ailleurs"
+  },
+  {
+   "mot": "Havana",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement cubain",
+   "piege": "aussi des bars, des villes des États-Unis et des cigares"
+  },
+  {
+   "mot": "Palacio de la Revolución",
+   "langues": [
+    "es"
+   ],
+   "sens": "le pouvoir cubain",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Cuba",
+   "langues": [
+    "es",
+    "fr",
+    "en",
+    "pt",
+    "it"
+   ],
+   "sens": "prénom ou nom de famille, notamment d'acteurs",
+   "ecarte_si": [
+    "actor",
+    "actriz",
+    "acteur",
+    "Jr.",
+    "film"
+   ],
+   "garde_si": [
+    "La Habana",
+    "Havana",
+    "bloqueo",
+    "embargo"
+   ]
+  },
+  {
+   "mot": "cuba libre",
+   "langues": [
+    "*"
+   ],
+   "sens": "le cocktail au rhum",
+   "ecarte_si": [
+    "cocktail",
+    "rhum",
+    "rum",
+    "ron",
+    "recette",
+    "Coca"
+   ],
+   "garde_si": [
+    "La Habana",
+    "Cuba",
+    "Havana",
+    "Matanzas"
+   ]
+  },
+  {
+   "mot": "cuba",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "cuve, tonneau ou fût",
+   "ecarte_si": [
+    "vino",
+    "cuba de",
+    "fermentación",
+    "bodega",
+    "barrica",
+    "cubas"
+   ],
+   "garde_si": [
+    "La Habana",
+    "Havana",
+    "Matanzas",
+    "Santiago de Cuba"
+   ]
+  },
+  {
+   "mot": "Cuba",
+   "langues": [
+    "pt"
+   ],
+   "sens": "petite ville du Portugal et villes des États-Unis",
+   "ecarte_si": [
+    "Alentejo",
+    "Beja",
+    "câmara de Cuba",
+    "New Mexico",
+    "Missouri"
+   ],
+   "garde_si": [
+    "Havana",
+    "La Habana",
+    "Matanzas",
+    "ETECSA"
+   ]
+  },
+  {
+   "mot": "Cuban",
+   "langues": [
+    "en"
+   ],
+   "sens": "sandwich, cigare, lien ou pas de danse",
+   "ecarte_si": [
+    "sandwich",
+    "cigar",
+    "Cuban link",
+    "chain",
+    "heels",
+    "salsa"
+   ],
+   "garde_si": [
+    "Havana",
+    "embargo",
+    "migrants",
+    "Cuba"
+   ]
+  },
+  {
+   "mot": "Havana",
+   "langues": [
+    "en"
+   ],
+   "sens": "bar, marque de rhum ou chanson",
+   "ecarte_si": [
+    "Havana Club",
+    "bar",
+    "nightclub",
+    "song",
+    "Havana syndrome",
+    "brown"
+   ],
+   "garde_si": [
+    "Cuba",
+    "embargo",
+    "La Habana",
+    "Matanzas"
+   ]
+  },
+  {
+   "mot": "Havana syndrome",
+   "langues": [
+    "en"
+   ],
+   "sens": "syndrome de diplomates, souvent sans actualité cubaine",
+   "ecarte_si": [
+    "CIA",
+    "diplomats",
+    "brain injury",
+    "directed energy"
+   ],
+   "garde_si": [
+    "Cuban government",
+    "La Habana",
+    "Cuba",
+    "Havana"
+   ]
+  },
+  {
+   "mot": "Santiago",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "capitale du Chili, et Saint-Jacques-de-Compostelle",
+   "ecarte_si": [
+    "Chile",
+    "Chili",
+    "La Moneda",
+    "Compostela",
+    "del Estero"
+   ],
+   "garde_si": [
+    "Santiago de Cuba",
+    "Oriente",
+    "Cuba",
+    "La Habana"
+   ]
+  },
+  {
+   "mot": "Kuba",
+   "langues": [
+    "de",
+    "pl"
+   ],
+   "sens": "diminutif de Jakub, prénom polonais et tchèque, ou ancien royaume d'Afrique",
+   "ecarte_si": [
+    "piłkarz",
+    "Jakub",
+    "Kuba royaume",
+    "Congo"
+   ],
+   "garde_si": [
+    "Havanna",
+    "Embargo",
+    "Cuba",
+    "La Habana"
+   ]
+  },
+  {
+   "mot": "كوبا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "sens": "mot confondu avec la coupe (« كوبا أمريكا »)",
+   "ecarte_si": [
+    "كوبا أمريكا",
+    "كوبا ليبرتادوريس",
+    "كأس",
+    "بطولة"
+   ],
+   "garde_si": [
+    "هافانا",
+    "الحصار الأمريكي",
+    "Cuba",
+    "La Habana"
+   ]
+  },
+  {
+   "mot": "Varadero",
+   "langues": [
+    "*"
+   ],
+   "sens": "station balnéaire citée pour le tourisme, ou cale sèche en espagnol",
+   "ecarte_si": [
+    "astillero",
+    "barco en el varadero",
+    "resort",
+    "todo incluido"
+   ],
+   "garde_si": [
+    "La Habana",
+    "apagón",
+    "Cuba",
+    "Havana"
+   ]
+  },
+  {
+   "mot": "Trinidad",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "l'île de Trinité-et-Tobago ou la ville de Bolivie",
+   "ecarte_si": [
+    "Tobago",
+    "Port of Spain",
+    "Beni",
+    "Bolivia"
+   ],
+   "garde_si": [
+    "Sancti Spíritus",
+    "Cuba",
+    "La Habana",
+    "Havana"
+   ]
+  },
+  {
+   "mot": "Granma",
+   "langues": [
+    "en"
+   ],
+   "sens": "mot familier anglais pour « grand-mère »",
+   "ecarte_si": [
+    "grandma",
+    "family",
+    "birthday",
+    "recipe"
+   ],
+   "garde_si": [
+    "Cuba",
+    "Havana",
+    "La Habana",
+    "Matanzas"
+   ]
+  }
+ ],
+ "voisins": [
+  "US",
+  "DO"
+ ],
+ "a_part": [
+  "les cigares et le rhum",
+  "la salsa et la musique",
+  "le base-ball à l'étranger",
+  "les vacances à Varadero",
+  "les vieilles voitures"
+ ]
+}

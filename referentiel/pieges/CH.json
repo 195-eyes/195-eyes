@@ -1,0 +1,473 @@
+{
+ "code": "CH",
+ "surs": [
+  {
+   "mot": "Suisse romande",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "partie francophone"
+  },
+  {
+   "mot": "Deutschschweiz",
+   "langues": [
+    "de"
+   ],
+   "quoi": "partie germanophone"
+  },
+  {
+   "mot": "Confédération helvétique",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Eidgenossenschaft",
+   "langues": [
+    "de"
+   ],
+   "quoi": "la Confédération"
+  },
+  {
+   "mot": "Bundesrätin",
+   "langues": [
+    "de"
+   ],
+   "quoi": "membre du gouvernement, forme employée en Suisse"
+  },
+  {
+   "mot": "Kanton Luzern",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Aargau",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Graubünden",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "quoi": "canton des Grisons"
+  },
+  {
+   "mot": "Valais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Thurgau",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Neuchâtel",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville et canton"
+  },
+  {
+   "mot": "伯尔尼联邦政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement fédéral"
+  },
+  {
+   "mot": "Canton Ticino",
+   "langues": [
+    "it",
+    "en",
+    "fr"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "CFF",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "SBB",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Swisscom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "télécoms à majorité publique"
+  },
+  {
+   "mot": "franc suisse",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Schweizer Franken",
+   "langues": [
+    "de"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الفرنك السويسري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "瑞士法郎",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Berne",
+   "langues": [
+    "fr",
+    "en",
+    "it"
+   ],
+   "sens": "le gouvernement fédéral suisse",
+   "piege": "nom de famille, et New Bern aux États-Unis"
+  },
+  {
+   "mot": "Bern",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "le gouvernement fédéral suisse",
+   "piege": "prénom ou surnom anglais, canton et ville hors de toute politique fédérale"
+  },
+  {
+   "mot": "Palais fédéral",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement et le parlement suisses",
+   "piege": "l'Autriche et d'autres fédérations ont des bâtiments au nom voisin"
+  },
+  {
+   "mot": "Bundeshaus",
+   "langues": [
+    "de"
+   ],
+   "sens": "le gouvernement et le parlement suisses",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Geneva Conventions",
+   "langues": [
+    "en"
+   ],
+   "sens": "les conventions sur le droit de la guerre",
+   "ecarte_si": [
+    "war crimes",
+    "Gaza",
+    "Ukraine",
+    "prisoners",
+    "humanitarian law",
+    "violation"
+   ],
+   "garde_si": [
+    "Swiss",
+    "Switzerland",
+    "Bern",
+    "depositary"
+   ]
+  },
+  {
+   "mot": "Genève",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "la ville hôte de l'ONU et de négociations entre d'autres pays",
+   "ecarte_si": [
+    "ONU",
+    "talks",
+    "pourparlers",
+    "OMS",
+    "OMC",
+    "Conseil des droits de l'homme",
+    "Iran",
+    "Ukraine"
+   ],
+   "garde_si": [
+    "Suisse",
+    "cantonal",
+    "Conseil d'État genevois",
+    "votation"
+   ]
+  },
+  {
+   "mot": "Geneva",
+   "langues": [
+    "en"
+   ],
+   "sens": "prénom et villes des États-Unis",
+   "ecarte_si": [
+    "Illinois",
+    "New York",
+    "Ohio",
+    "Alabama",
+    "Lake Geneva Wisconsin",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Switzerland",
+    "Swiss",
+    "canton",
+    "Federal Council"
+   ]
+  },
+  {
+   "mot": "Davos",
+   "langues": [
+    "*"
+   ],
+   "sens": "le Forum économique mondial",
+   "ecarte_si": [
+    "World Economic Forum",
+    "WEF",
+    "CEOs",
+    "global leaders",
+    "达沃斯"
+   ],
+   "garde_si": [
+    "Swiss",
+    "Switzerland",
+    "Graubünden",
+    "Bern"
+   ]
+  },
+  {
+   "mot": "Zurich",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "la compagnie d'assurances, et des villes d'autres pays",
+   "ecarte_si": [
+    "Insurance",
+    "assurance",
+    "seguros",
+    "insurer",
+    "Ontario",
+    "Kansas"
+   ],
+   "garde_si": [
+    "Switzerland",
+    "Swiss",
+    "canton",
+    "Suisse"
+   ]
+  },
+  {
+   "mot": "Treaty of Lausanne",
+   "langues": [
+    "en"
+   ],
+   "sens": "le traité de 1923 sur la Turquie",
+   "ecarte_si": [
+    "Turkey",
+    "Kurds",
+    "Greece",
+    "Ottoman",
+    "1923",
+    "centenary"
+   ],
+   "garde_si": [
+    "Swiss",
+    "Vaud",
+    "Switzerland",
+    "Federal Council"
+   ]
+  },
+  {
+   "mot": "Swiss roll",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gâteau roulé",
+   "ecarte_si": [
+    "recipe",
+    "cake",
+    "bake",
+    "cream",
+    "dessert"
+   ],
+   "garde_si": [
+    "Switzerland",
+    "Bern",
+    "Swiss",
+    "Federal Council"
+   ]
+  },
+  {
+   "mot": "Swiss",
+   "langues": [
+    "en"
+   ],
+   "sens": "fromage, couteau, blette, compagnie aérienne ou nom de famille",
+   "ecarte_si": [
+    "Swiss cheese model",
+    "Swiss Army knife",
+    "Swiss chard",
+    "Beatz",
+    "Swizz",
+    "Swiss cheese"
+   ],
+   "garde_si": [
+    "Switzerland",
+    "Bern",
+    "Federal Council",
+    "franc"
+   ]
+  },
+  {
+   "mot": "Switzerland of",
+   "langues": [
+    "en"
+   ],
+   "sens": "expression « la Suisse de » : un pays ou une région comparé à la Suisse",
+   "ecarte_si": [
+    "Africa",
+    "Asia",
+    "Middle East",
+    "Central America",
+    "neutral like",
+    "mini"
+   ],
+   "garde_si": [
+    "Bern",
+    "Federal Council",
+    "canton",
+    "Swiss"
+   ]
+  },
+  {
+   "mot": "Suíça",
+   "langues": [
+    "pt"
+   ],
+   "sens": "une « petite Suisse » : villes comparées à la Suisse, et un pain sucré",
+   "ecarte_si": [
+    "Suíça brasileira",
+    "Campos do Jordão",
+    "padaria",
+    "receita",
+    "Suíça baiana"
+   ],
+   "garde_si": [
+    "Berna",
+    "Genebra",
+    "Zurique",
+    "Conselho Federal"
+   ]
+  },
+  {
+   "mot": "Suiza",
+   "langues": [
+    "es"
+   ],
+   "sens": "nom de famille, et une « Suisse » d'Amérique latine",
+   "ecarte_si": [
+    "Suiza de Centroamérica",
+    "enchiladas suizas",
+    "leche",
+    "Costa Rica",
+    "Uruguay"
+   ],
+   "garde_si": [
+    "Berna",
+    "Zúrich",
+    "Ginebra",
+    "franco suizo"
+   ]
+  },
+  {
+   "mot": "瑞士卷",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le gâteau roulé",
+   "ecarte_si": [
+    "蛋糕",
+    "食谱",
+    "甜点",
+    "烘焙"
+   ],
+   "garde_si": [
+    "瑞士政府",
+    "伯尔尼",
+    "瑞士联邦",
+    "瑞士法郎"
+   ]
+  },
+  {
+   "mot": "İsviçre çakısı",
+   "langues": [
+    "tr"
+   ],
+   "sens": "le couteau suisse au sens figuré",
+   "ecarte_si": [
+    "çakı",
+    "gibi",
+    "oyuncu",
+    "joker"
+   ],
+   "garde_si": [
+    "Bern",
+    "hükümet",
+    "Zürih",
+    "İsviçre hükümeti"
+   ]
+  }
+ ],
+ "voisins": [
+  "AT",
+  "DE",
+  "LI",
+  "FR"
+ ],
+ "a_part": [
+  "les sièges d'organisations internationales à Genève",
+  "les fédérations sportives installées à Lausanne, Nyon ou Zurich",
+  "l'horlogerie et le chocolat",
+  "le ski et le tennis",
+  "le tourisme alpin"
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "code": "PE",
+ "surs": [
+  {
+   "mot": "Arequipa",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Cusco",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Iquitos",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "ville amazonienne"
+  },
+  {
+   "mot": "Chiclayo",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Juliaca",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cajamarca",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "ville et région minière"
+  },
+  {
+   "mot": "Apurímac",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Petroperú",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Fuerza Popular",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Perú Libre",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Chancay",
+   "langues": [
+    "es",
+    "en",
+    "pt",
+    "fr"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "Machu Picchu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site inca"
+  },
+  {
+   "mot": "Antamina",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "mine"
+  },
+  {
+   "mot": "Las Bambas",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "mine de cuivre"
+  },
+  {
+   "mot": "钱凯港",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "port de Chancay"
+  },
+  {
+   "mot": "利马市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ليما البيروفية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Куско",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "ville inca"
+  },
+  {
+   "mot": "アレキパ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "grande ville"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Lima",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement péruvien",
+   "piege": "lima veut dire citron vert et lime en espagnol, et existe en Ohio ; « Groupe de Lima » réunissait plusieurs pays"
+  },
+  {
+   "mot": "Palacio de Pizarro",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence péruvienne",
+   "piege": "Pizarro est aussi un nom de famille et une ville"
+  },
+  {
+   "mot": "Ayacucho",
+   "langues": [
+    "es"
+   ],
+   "sens": "la ville et la région, ou la bataille de 1824",
+   "piege": "de nombreuses rues et villes d'Amérique portent ce nom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "peru",
+   "langues": [
+    "pt"
+   ],
+   "sens": "dinde",
+   "ecarte_si": [
+    "ceia",
+    "Natal",
+    "receita",
+    "assado",
+    "forno",
+    "carne",
+    "criação",
+    "Sadia"
+   ],
+   "garde_si": [
+    "Lima",
+    "Peru e Bolívia",
+    "governo do Peru",
+    "peruano"
+   ]
+  },
+  {
+   "mot": "Peru",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes des États-Unis (Indiana, Illinois, New York)",
+   "ecarte_si": [
+    "Indiana",
+    "Illinois",
+    "Nebraska",
+    "Miami County",
+    "high school",
+    "sheriff",
+    "Kokomo"
+   ],
+   "garde_si": [
+    "Lima",
+    "Peruvian",
+    "Cusco",
+    "Andes"
+   ]
+  },
+  {
+   "mot": "Lima",
+   "langues": [
+    "es",
+    "en",
+    "pt",
+    "it"
+   ],
+   "sens": "citron vert, lime à métaux, Lima en Ohio, nom de famille portugais",
+   "ecarte_si": [
+    "Ohio",
+    "receta",
+    "limón",
+    "jugo",
+    "Allen County",
+    "delegado",
+    "futebol",
+    "lima ácida"
+   ],
+   "garde_si": [
+    "Perú",
+    "peruano",
+    "Callao",
+    "Congreso"
+   ]
+  },
+  {
+   "mot": "Trujillo",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "ville d'Espagne et du Venezuela, nom de famille courant",
+   "ecarte_si": [
+    "Cáceres",
+    "Extremadura",
+    "Venezuela",
+    "Valera",
+    "dictador",
+    "República Dominicana"
+   ],
+   "garde_si": [
+    "La Libertad",
+    "Perú",
+    "Chimbote",
+    "Chan Chan"
+   ]
+  },
+  {
+   "mot": "Callao",
+   "langues": [
+    "es"
+   ],
+   "sens": "place et station de métro de Madrid, avenue de Buenos Aires",
+   "ecarte_si": [
+    "Madrid",
+    "Gran Vía",
+    "metro",
+    "avenida Callao",
+    "Buenos Aires",
+    "cines"
+   ],
+   "garde_si": [
+    "puerto",
+    "Perú",
+    "Lima",
+    "Ventanilla"
+   ]
+  },
+  {
+   "mot": "La Libertad",
+   "langues": [
+    "es"
+   ],
+   "sens": "département du Salvador ; aussi « la liberté » en espagnol",
+   "ecarte_si": [
+    "El Salvador",
+    "playa",
+    "surf",
+    "libertad de prensa",
+    "Santa Tecla"
+   ],
+   "garde_si": [
+    "Trujillo",
+    "Pataz",
+    "Perú",
+    "minería"
+   ]
+  },
+  {
+   "mot": "Loreto",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "sens": "ville d'Italie, de Basse-Californie, sanctuaire",
+   "ecarte_si": [
+    "santuario",
+    "Marche",
+    "Baja California",
+    "Virgen",
+    "Paraguay"
+   ],
+   "garde_si": [
+    "Iquitos",
+    "Perú",
+    "Amazonía",
+    "Ucayali"
+   ]
+  },
+  {
+   "mot": "Piura",
+   "langues": [
+    "es"
+   ],
+   "sens": "mot sûr en apparence mais aussi nom de rues et de navires",
+   "ecarte_si": [
+    "calle Piura",
+    "fragata",
+    "BAP",
+    "avenida"
+   ],
+   "garde_si": [
+    "región",
+    "Sullana",
+    "Perú",
+    "Paita"
+   ]
+  },
+  {
+   "mot": "sol",
+   "langues": [
+    "es"
+   ],
+   "sens": "monnaie, mais aussi le soleil et la Puerta del Sol",
+   "ecarte_si": [
+    "eclipse",
+    "playa",
+    "Puerta del Sol",
+    "rayos",
+    "verano"
+   ],
+   "garde_si": [
+    "soles",
+    "BCRP",
+    "tipo de cambio",
+    "Perú"
+   ]
+  },
+  {
+   "mot": "بيرو",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "sens": "Beyrouth mal découpé, prénom ou mot persan proche",
+   "ecarte_si": [
+    "بيروت",
+    "لبنان",
+    "بيرو نت",
+    "إيران"
+   ],
+   "garde_si": [
+    "ليما",
+    "البيروفي",
+    "الأنديز",
+    "ماتشو بيتشو"
+   ]
+  },
+  {
+   "mot": "Pérou",
+   "langues": [
+    "fr"
+   ],
+   "sens": "expression « ce n'est pas le Pérou »",
+   "ecarte_si": [
+    "pas le Pérou",
+    "pactole",
+    "salaire",
+    "prime",
+    "petit"
+   ],
+   "garde_si": [
+    "Lima",
+    "péruvien",
+    "Cusco",
+    "Congrès péruvien"
+   ]
+  },
+  {
+   "mot": "秘鲁鱿鱼",
+   "langues": [
+    "zh"
+   ],
+   "sens": "calmar géant du Pérou vendu comme produit de la mer",
+   "ecarte_si": [
+    "价格",
+    "食品",
+    "餐厅",
+    "加工"
+   ],
+   "garde_si": [
+    "利马",
+    "渔业部",
+    "秘鲁政府",
+    "海域"
+   ]
+  }
+ ],
+ "voisins": [
+  "EC",
+  "CO",
+  "BO",
+  "CL",
+  "BR"
+ ],
+ "a_part": [
+  "la gastronomie et le ceviche",
+  "le Machu Picchu pour le voyage",
+  "les alpagas",
+  "l'équipe de football",
+  "le pisco dispute avec le Chili",
+  "l'archéologie inca et nazca"
+ ]
+}

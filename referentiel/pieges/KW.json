@@ -1,0 +1,363 @@
+{
+ "code": "KW",
+ "surs": [
+  {
+   "mot": "الكويت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays et de la capitale"
+  },
+  {
+   "mot": "مدينة الكويت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "حولي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "الفروانية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "الأحمدي الكويتية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "الجهراء",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "مجلس الأمة الكويتي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Kuwait City",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Koweït City",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ciudad de Kuwait",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Cidade do Kuwait",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kuwait-Stadt",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kuwait Petroleum Corporation",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise pétrolière d'État"
+  },
+  {
+   "mot": "Kuwait Investment Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "fonds souverain"
+  },
+  {
+   "mot": "KUNA",
+   "langues": [
+    "en",
+    "ar"
+   ],
+   "quoi": "agence de presse officielle"
+  },
+  {
+   "mot": "dinar koweïtien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الدينار الكويتي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "科威特",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Кувейт",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "כווית",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Kuveyt Devleti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "État du Koweït"
+  },
+  {
+   "mot": "कुवैत",
+   "langues": [
+    "hi"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "الكويت",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement koweïtien",
+   "piege": "désigne aussi la ville et le club sportif"
+  },
+  {
+   "mot": "قصر بيان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la direction de l'État",
+   "piege": "simple palais, employé pour les visites et réunions"
+  },
+  {
+   "mot": "قصر السيف",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la direction de l'État",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Kuveyt Türk",
+   "langues": [
+    "tr"
+   ],
+   "sens": "banque de Turquie à capitaux étrangers",
+   "ecarte_si": [
+    "banka",
+    "katılım",
+    "kredi",
+    "şube",
+    "altın",
+    "faiz",
+    "hesap",
+    "internet şubesi"
+   ],
+   "garde_si": [
+    "Kuveyt Emiri",
+    "Kuveyt Devleti",
+    "Körfez",
+    "büyükelçi"
+   ]
+  },
+  {
+   "mot": "Q8",
+   "langues": [
+    "*"
+   ],
+   "sens": "stations-service et carburants en Europe, et un modèle de voiture Audi",
+   "ecarte_si": [
+    "station",
+    "essence",
+    "carburant",
+    "Audi",
+    "SUV",
+    "e-tron",
+    "tankstation",
+    "benzina",
+    "distributore"
+   ],
+   "garde_si": [
+    "Kuwait",
+    "Koweït",
+    "KPC",
+    "OPEC"
+   ]
+  },
+  {
+   "mot": "نادي الكويت",
+   "langues": [
+    "ar"
+   ],
+   "sens": "club sportif",
+   "ecarte_si": [
+    "مباراة",
+    "الدوري",
+    "كأس",
+    "اللاعب",
+    "المدرب",
+    "فوز",
+    "القادسية",
+    "العربي الرياضي"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kuwait Finance House",
+   "langues": [
+    "en"
+   ],
+   "sens": "banque présente à Bahreïn, en Turquie et ailleurs",
+   "ecarte_si": [
+    "Bahrain branch",
+    "Turkey",
+    "Islamic banking",
+    "sukuk",
+    "quarterly profit",
+    "Malaysia"
+   ],
+   "garde_si": [
+    "Kuwait City",
+    "Boursa Kuwait",
+    "Central Bank of Kuwait",
+    "government"
+   ]
+  },
+  {
+   "mot": "الديوانية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "salon de réception koweïtien, mais aussi ville d'Irak",
+   "ecarte_si": [
+    "محافظة الديوانية",
+    "القادسية العراقية",
+    "العراق",
+    "ذي قار",
+    "الفرات الأوسط"
+   ],
+   "garde_si": [
+    "الكويت",
+    "الكويتي",
+    "نواب",
+    "مجلس"
+   ]
+  },
+  {
+   "mot": "Kuwaiti bamboo",
+   "langues": [
+    "en"
+   ],
+   "sens": "matériaux et plats portant le nom",
+   "ecarte_si": [
+    "recipe",
+    "bamboo",
+    "machboos",
+    "dates",
+    "perfume",
+    "oud"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Salmiya",
+   "langues": [
+    "en",
+    "ar"
+   ],
+   "sens": "quartier koweïtien et patronyme ou prénom ailleurs",
+   "ecarte_si": [
+    "سلمية",
+    "مدينة السلمية السورية",
+    "Syria",
+    "Hama",
+    "Syrie"
+   ],
+   "garde_si": [
+    "الكويت",
+    "Kuwait",
+    "Koweït",
+    "حولي"
+   ]
+  },
+  {
+   "mot": "Guerre du Golfe et « Kuwait » passé",
+   "langues": [
+    "*"
+   ],
+   "sens": "commémorations de 1990-1991 chez d'anciens belligérants",
+   "ecarte_si": [
+    "veteran",
+    "Desert Storm",
+    "anniversary",
+    "memorial",
+    "Gulf War illness",
+    "ancien combattant"
+   ],
+   "garde_si": [
+    "Kuwait City",
+    "Emir",
+    "Kuwaiti government",
+    "parliament"
+   ]
+  }
+ ],
+ "voisins": [
+  "IQ",
+  "SA",
+  "QA",
+  "BH"
+ ],
+ "a_part": [
+  "le sport, en particulier le football et le handball",
+  "les offres d'emploi et les travailleurs expatriés vus par leur pays d'origine",
+  "les températures record citées dans la météo"
+ ]
+}

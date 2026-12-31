@@ -1,0 +1,486 @@
+{
+ "code": "IQ",
+ "surs": [
+  {
+   "mot": "بغداد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "البصرة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville portuaire"
+  },
+  {
+   "mot": "الموصل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "أربيل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale de la région du Kurdistan irakien"
+  },
+  {
+   "mot": "Erbil",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "capitale de la région du Kurdistan"
+  },
+  {
+   "mot": "Mossoul",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Kirkouk",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "کەرکووک",
+   "langues": [
+    "ku"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "Bassora",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "النجف الأشرف",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville sainte chiite"
+  },
+  {
+   "mot": "كربلاء المقدسة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville sainte chiite"
+  },
+  {
+   "mot": "Fallujah",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Souleimaniye",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville du Kurdistan irakien"
+  },
+  {
+   "mot": "الأنبار",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "ديالى",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "الحشد الشعبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "coalition armée"
+  },
+  {
+   "mot": "Hachd al-Chaabi",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "coalition armée"
+  },
+  {
+   "mot": "dinar irakien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "SOMO Iraq",
+   "langues": [
+    "en"
+   ],
+   "quoi": "société pétrolière d'État"
+  },
+  {
+   "mot": "伊拉克",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ирак",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "עיראק",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Bağdat hükümeti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pouvoir irakien"
+  },
+  {
+   "mot": "بغداد وأربيل",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "le pouvoir central et la région"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bagdad",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement irakien",
+   "piege": "nom de cafés, de films et de villes en Amérique"
+  },
+  {
+   "mot": "Baghdad",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement irakien",
+   "piege": ""
+  },
+  {
+   "mot": "المنطقة الخضراء",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement et les ambassades à Bagdad",
+   "piege": "veut aussi dire zone verte ailleurs"
+  },
+  {
+   "mot": "Erbil",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement de la région du Kurdistan",
+   "piege": "ne parle pas pour tout l'Irak"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Bagdad Café",
+   "langues": [
+    "*"
+   ],
+   "sens": "film, restaurants et bars",
+   "ecarte_si": [
+    "film",
+    "café",
+    "bar",
+    "restaurant",
+    "chanson",
+    "Calling You",
+    "cinéma",
+    "Route 66"
+   ],
+   "garde_si": [
+    "Irak",
+    "Iraq",
+    "attentat",
+    "milices"
+   ]
+  },
+  {
+   "mot": "Bağdat Caddesi",
+   "langues": [
+    "tr"
+   ],
+   "sens": "grande avenue d'Istanbul",
+   "ecarte_si": [
+    "Caddesi",
+    "Kadıköy",
+    "İstanbul",
+    "mağaza",
+    "trafik",
+    "Fenerbahçe",
+    "Suadiye"
+   ],
+   "garde_si": [
+    "Irak",
+    "Erbil",
+    "Basra",
+    "Irak hükümeti"
+   ]
+  },
+  {
+   "mot": "Basra",
+   "langues": [
+    "tr",
+    "de",
+    "en",
+    "es"
+   ],
+   "sens": "jeu de cartes et prénom",
+   "ecarte_si": [
+    "kart oyunu",
+    "card game",
+    "Kartenspiel",
+    "iskambil",
+    "turnuvası",
+    "Pokémon"
+   ],
+   "garde_si": [
+    "Iraq",
+    "Irak",
+    "oil",
+    "port",
+    "Shatt al-Arab"
+   ]
+  },
+  {
+   "mot": "Babylon",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "série et film, boîtes de nuit et ville de l'État de New York",
+   "ecarte_si": [
+    "Berlin",
+    "Serie",
+    "film",
+    "Long Island",
+    "New York",
+    "club",
+    "Suffolk County",
+    "staffel"
+   ],
+   "garde_si": [
+    "Iraq",
+    "Irak",
+    "ruins",
+    "Hillah",
+    "UNESCO"
+   ]
+  },
+  {
+   "mot": "Samarra",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "roman et expression du rendez-vous avec la mort",
+   "ecarte_si": [
+    "appointment",
+    "rendez-vous",
+    "novel",
+    "roman",
+    "fable",
+    "theatre"
+   ],
+   "garde_si": [
+    "Iraq",
+    "Irak",
+    "Saladin province",
+    "shrine",
+    "militants"
+   ]
+  },
+  {
+   "mot": "العراقي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "patronyme dans le Golfe, au Maroc et en Égypte",
+   "ecarte_si": [
+    "الدكتور",
+    "المحامي",
+    "رجل الأعمال المغربي",
+    "الفنان",
+    "المهندس",
+    "شارع العراقي"
+   ],
+   "garde_si": [
+    "العراق",
+    "بغداد",
+    "الحكومة",
+    "النفط"
+   ]
+  },
+  {
+   "mot": "عراق",
+   "langues": [
+    "fa"
+   ],
+   "sens": "région d'Arak et ancien « Irak persan » en Iran",
+   "ecarte_si": [
+    "اراک",
+    "عراق عجم",
+    "استان مرکزی",
+    "شهرداری اراک"
+   ],
+   "garde_si": [
+    "بغداد",
+    "اربیل",
+    "مرز",
+    "دولت عراق"
+   ]
+  },
+  {
+   "mot": "Kurdistan",
+   "langues": [
+    "*"
+   ],
+   "sens": "région répartie sur quatre pays, dont une province d'Iran",
+   "ecarte_si": [
+    "Sanandaj",
+    "Iran province",
+    "PKK",
+    "Diyarbakır",
+    "Rojava",
+    "کردستان ایران",
+    "Turkish",
+    "Mahabad"
+   ],
+   "garde_si": [
+    "Erbil",
+    "Irak",
+    "Iraq",
+    "Peshmerga",
+    "Sulaimaniyah"
+   ]
+  },
+  {
+   "mot": "Mesopotamia",
+   "langues": [
+    "es",
+    "en",
+    "de",
+    "pt"
+   ],
+   "sens": "région historique, et région d'Argentine",
+   "ecarte_si": [
+    "Entre Ríos",
+    "Corrientes",
+    "Argentina",
+    "ancient",
+    "musée",
+    "archaeology",
+    "Sumer"
+   ],
+   "garde_si": [
+    "Iraq",
+    "Irak",
+    "drought",
+    "Euphrates",
+    "Baghdad"
+   ]
+  },
+  {
+   "mot": "irak",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "mot proche d'« irama » et abréviation locale, rarement le pays",
+   "ecarte_si": [
+    "irak-irik",
+    "resep",
+    "lagu",
+    "kampung",
+    "desa",
+    "irisan"
+   ],
+   "garde_si": [
+    "Baghdad",
+    "militer",
+    "minyak",
+    "Iran"
+   ]
+  },
+  {
+   "mot": "iraqi dinar revaluation",
+   "langues": [
+    "en"
+   ],
+   "sens": "arnaque et spéculation sur la monnaie",
+   "ecarte_si": [
+    "revalue",
+    "RV",
+    "guru",
+    "investment scam",
+    "exchange rumor",
+    "forum"
+   ],
+   "garde_si": [
+    "Central Bank of Iraq",
+    "Baghdad",
+    "parliament",
+    "budget"
+   ]
+  }
+ ],
+ "voisins": [
+  "SY",
+  "IR",
+  "KW",
+  "TR",
+  "SA",
+  "JO"
+ ],
+ "a_part": [
+  "l'archéologie mésopotamienne",
+  "le sport, en particulier la sélection de football",
+  "les pèlerinages",
+  "les récits d'anciens soldats étrangers"
+ ]
+}

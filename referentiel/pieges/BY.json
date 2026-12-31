@@ -1,0 +1,417 @@
+{
+ "code": "BY",
+ "surs": [
+  {
+   "mot": "Салігорск",
+   "langues": [
+    "be"
+   ],
+   "quoi": "ville de la potasse"
+  },
+  {
+   "mot": "Мінск",
+   "langues": [
+    "be"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Homiel",
+   "langues": [
+    "be",
+    "pl"
+   ],
+   "quoi": "ville du sud-est"
+  },
+  {
+   "mot": "Гомель",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "ville du sud-est"
+  },
+  {
+   "mot": "Hrodna",
+   "langues": [
+    "be",
+    "en"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Гродно",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Vitebsk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Магілёў",
+   "langues": [
+    "be"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mazyr",
+   "langues": [
+    "be",
+    "en"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "Baranavichy",
+   "langues": [
+    "en",
+    "be"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Нацбанк Беларуси",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Палата представителей Беларуси",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "la chambre basse"
+  },
+  {
+   "mot": "Belaruskali",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "producteur public de potasse"
+  },
+  {
+   "mot": "Беларуськалий",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "producteur public de potasse"
+  },
+  {
+   "mot": "БелТА",
+   "langues": [
+    "ru",
+    "be"
+   ],
+   "quoi": "agence de presse publique"
+  },
+  {
+   "mot": "Astravets",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Беларусь",
+   "langues": [
+    "ru",
+    "be",
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "白俄罗斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "بيلاروس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "روسيا البيضاء",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "« Russie blanche », autre nom du pays"
+  },
+  {
+   "mot": "Λευκορωσία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Weißrussland",
+   "langues": [
+    "de"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Białoruś",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Minsk",
+   "langues": [
+    "*"
+   ],
+   "sens": "le pouvoir biélorusse",
+   "piege": "les accords de Minsk sur l'Ukraine et le groupe de Minsk sur le Haut-Karabakh"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "accords de Minsk",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "ru",
+    "uk",
+    "*"
+   ],
+   "sens": "les accords de 2014 et 2015 sur l'est de l'Ukraine",
+   "ecarte_si": [
+    "accords",
+    "Minsk agreements",
+    "Минские соглашения",
+    "Donbass",
+    "ceasefire",
+    "Normandy format",
+    "اتفاقيات"
+   ],
+   "garde_si": [
+    "Belarus",
+    "Bélarus",
+    "Беларусь",
+    "Biélorussie",
+    "بيلاروس"
+   ]
+  },
+  {
+   "mot": "groupe de Minsk",
+   "langues": [
+    "fr",
+    "en",
+    "ru",
+    "tr"
+   ],
+   "sens": "la médiation sur le Haut-Karabakh",
+   "ecarte_si": [
+    "OSCE",
+    "Karabakh",
+    "Arménie",
+    "Azerbaijan",
+    "co-présidents",
+    "Минская группа"
+   ],
+   "garde_si": [
+    "Belarus",
+    "Biélorussie",
+    "Беларусь",
+    "بيلاروس"
+   ]
+  },
+  {
+   "mot": "Russie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "zh",
+    "ar"
+   ],
+   "sens": "la Russie, confondue avec la « Russie blanche » (白俄罗斯, روسيا البيضاء, Weißrussland)",
+   "ecarte_si": [
+    "Moscou",
+    "Kremlin",
+    "Moscow",
+    "Москва",
+    "莫斯科",
+    "موسكو"
+   ],
+   "garde_si": [
+    "Minsk",
+    "Biélorussie",
+    "白俄罗斯",
+    "بيلاروس",
+    "Weißrussland"
+   ]
+  },
+  {
+   "mot": "Мински",
+   "langues": [
+    "ru",
+    "bg",
+    "sr",
+    "mk"
+   ],
+   "sens": "nom de famille courant et adjectif de Minsk",
+   "ecarte_si": [
+    "актер",
+    "адвокат",
+    "профессор",
+    "футболист",
+    "певец",
+    "роман"
+   ],
+   "garde_si": [
+    "Минск",
+    "Беларусь",
+    "белорусский",
+    "Нацбанк"
+   ]
+  },
+  {
+   "mot": "Minsk",
+   "langues": [
+    "en",
+    "pl"
+   ],
+   "sens": "Mińsk Mazowiecki, ville polonaise",
+   "ecarte_si": [
+    "Mazowiecki",
+    "powiat",
+    "Warsaw suburb",
+    "gmina",
+    "burmistrz",
+    "Siedlce"
+   ],
+   "garde_si": [
+    "Białoruś",
+    "Belarus",
+    "Białorusi",
+    "reżim"
+   ]
+  },
+  {
+   "mot": "Minsky",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et théorie économique",
+   "ecarte_si": [
+    "moment Minsky",
+    "Minsky moment",
+    "financial crisis",
+    "bubble",
+    "economist",
+    "bulles"
+   ],
+   "garde_si": [
+    "Minsk",
+    "Belarus",
+    "Belarusian",
+    "Minsk Belarus"
+   ]
+  },
+  {
+   "mot": "bélouga",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "la baleine blanche, l'esturgeon et la vodka",
+   "ecarte_si": [
+    "baleine",
+    "whale",
+    "caviar",
+    "aquarium",
+    "sturgeon",
+    "vodka"
+   ],
+   "garde_si": [
+    "Minsk",
+    "Biélorussie",
+    "Belarus",
+    "Беларусь"
+   ]
+  },
+  {
+   "mot": "Belarus",
+   "langues": [
+    "en",
+    "ru"
+   ],
+   "sens": "la marque de tracteurs, citée dans des nouvelles agricoles d'autres pays",
+   "ecarte_si": [
+    "tractor",
+    "tracteur",
+    "трактор",
+    "МТЗ",
+    "farmer",
+    "поле"
+   ],
+   "garde_si": [
+    "Minsk",
+    "government",
+    "president",
+    "sanctions",
+    "Минск"
+   ]
+  },
+  {
+   "mot": "Белоруссия",
+   "langues": [
+    "ru"
+   ],
+   "sens": "nom d'un hôtel, d'une gare et d'une rue à Moscou",
+   "ecarte_si": [
+    "гостиница",
+    "вокзал",
+    "Белорусский вокзал",
+    "станция метро",
+    "сквер",
+    "Москве"
+   ],
+   "garde_si": [
+    "Минск",
+    "правительство",
+    "президент",
+    "граница"
+   ]
+  }
+ ],
+ "voisins": [
+  "RU",
+  "LT",
+  "PL",
+  "LV",
+  "UA"
+ ],
+ "a_part": [
+  "le hockey sur glace, la gymnastique et le tennis",
+  "la pomme de terre comme cliché de cuisine",
+  "les voyages sans visa",
+  "les tracteurs et l'industrie comme curiosité",
+  "les chanteurs à l'Eurovision"
+ ]
+}

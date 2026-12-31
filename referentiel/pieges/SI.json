@@ -1,0 +1,399 @@
+{
+ "code": "SI",
+ "surs": [
+  {
+   "mot": "Slovenija",
+   "langues": [
+    "sl",
+    "hr",
+    "sr"
+   ],
+   "quoi": "le pays en slovène"
+  },
+  {
+   "mot": "Ljubljana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Lubiana",
+   "langues": [
+    "it"
+   ],
+   "quoi": "la capitale en italien"
+  },
+  {
+   "mot": "Maribor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Celje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kranj",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Luka Koper",
+   "langues": [
+    "sl",
+    "en"
+   ],
+   "quoi": "société du port"
+  },
+  {
+   "mot": "Nova Gorica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville frontière avec l'Italie"
+  },
+  {
+   "mot": "Novo Mesto",
+   "langues": [
+    "sl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Triglavski narodni park",
+   "langues": [
+    "sl"
+   ],
+   "quoi": "parc national"
+  },
+  {
+   "mot": "Državni zbor",
+   "langues": [
+    "sl"
+   ],
+   "quoi": "l'Assemblée nationale"
+  },
+  {
+   "mot": "Banka Slovenije",
+   "langues": [
+    "sl"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Gibanje Svoboda",
+   "langues": [
+    "sl"
+   ],
+   "quoi": "parti Mouvement Liberté"
+  },
+  {
+   "mot": "Slovenska demokratska stranka",
+   "langues": [
+    "sl"
+   ],
+   "quoi": "parti démocratique"
+  },
+  {
+   "mot": "Krško",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Petrol Ljubljana",
+   "langues": [
+    "sl",
+    "en"
+   ],
+   "quoi": "énergéticien à capitaux publics"
+  },
+  {
+   "mot": "Словения",
+   "langues": [
+    "ru",
+    "bg",
+    "sr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "斯洛文尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "سلوفينيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Σλοβενία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Slovenya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Szlovénia",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ljubljana",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement slovène",
+   "piege": "la convention de Ljubljana-La Haye sur les crimes internationaux"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Slovaquie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "ru",
+    "ar",
+    "zh",
+    "tr"
+   ],
+   "sens": "la Slovaquie, confondue avec la Slovénie",
+   "ecarte_si": [
+    "Bratislava",
+    "Slovak",
+    "slovaque",
+    "Словакия",
+    "斯洛伐克",
+    "سلوفاكيا",
+    "Košice"
+   ],
+   "garde_si": [
+    "Ljubljana",
+    "Slovenian",
+    "Словения",
+    "斯洛文尼亚",
+    "سلوفينيا"
+   ]
+  },
+  {
+   "mot": "Slovenská",
+   "langues": [
+    "sk",
+    "cs"
+   ],
+   "sens": "« slovaque » au féminin",
+   "ecarte_si": [
+    "Bratislava",
+    "Slovensko",
+    "Národná",
+    "Košice",
+    "Praha",
+    "vláda SR"
+   ],
+   "garde_si": [
+    "Ljubljana",
+    "Slovenija",
+    "slovenska vlada",
+    "Slovenia"
+   ]
+  },
+  {
+   "mot": "Slavonija",
+   "langues": [
+    "hr",
+    "en",
+    "it"
+   ],
+   "sens": "la Slavonie, région de Croatie",
+   "ecarte_si": [
+    "Osijek",
+    "Hrvatska",
+    "Croatia",
+    "Vukovar",
+    "Slavonski Brod",
+    "Požega"
+   ],
+   "garde_si": [
+    "Ljubljana",
+    "Slovenija",
+    "Slovenia",
+    "slovenski"
+   ]
+  },
+  {
+   "mot": "Slovenian",
+   "langues": [
+    "en"
+   ],
+   "sens": "associations et salles d'émigrés aux États-Unis",
+   "ecarte_si": [
+    "Cleveland",
+    "Ohio",
+    "National Home",
+    "hall",
+    "polka",
+    "Pennsylvania"
+   ],
+   "garde_si": [
+    "Ljubljana",
+    "Slovenia",
+    "government",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "Triglav",
+   "langues": [
+    "sl",
+    "sr",
+    "mk",
+    "bg"
+   ],
+   "sens": "assureur présent dans les Balkans et divinité ancienne",
+   "ecarte_si": [
+    "osiguranje",
+    "insurance",
+    "polisa",
+    "zavarovalnica",
+    "осигурување",
+    "deity"
+   ],
+   "garde_si": [
+    "Slovenija",
+    "Julijske Alpe",
+    "planinci",
+    "vrh"
+   ]
+  },
+  {
+   "mot": "Gorica",
+   "langues": [
+    "hr",
+    "sr",
+    "it"
+   ],
+   "sens": "Gorizia en Italie, et de nombreux villages des Balkans",
+   "ecarte_si": [
+    "Velika Gorica",
+    "Podgorica",
+    "Gorizia",
+    "Zagreb",
+    "Montenegro",
+    "općina"
+   ],
+   "garde_si": [
+    "Nova Gorica",
+    "Slovenija",
+    "Slovenia",
+    "Ljubljana"
+   ]
+  },
+  {
+   "mot": "Koper",
+   "langues": [
+    "nl",
+    "id"
+   ],
+   "sens": "« acheteur » en néerlandais, « valise » en indonésien",
+   "ecarte_si": [
+    "huis",
+    "bod",
+    "verkoper",
+    "bagasi",
+    "bandara",
+    "tas"
+   ],
+   "garde_si": [
+    "Slovenija",
+    "Slovenia",
+    "pristanišče",
+    "port of Koper"
+   ]
+  },
+  {
+   "mot": "Lipizzaner",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "les chevaux blancs associés à l'Autriche",
+   "ecarte_si": [
+    "Vienne",
+    "Vienna",
+    "Spanish Riding School",
+    "manège",
+    "Wien",
+    "dressage"
+   ],
+   "garde_si": [
+    "Lipica",
+    "Slovenia",
+    "Slovénie",
+    "Ljubljana"
+   ]
+  },
+  {
+   "mot": "Slovenka",
+   "langues": [
+    "sk"
+   ],
+   "sens": "« femme slovaque » et un magazine de Slovaquie",
+   "ecarte_si": [
+    "časopis",
+    "Bratislava",
+    "Slovensko",
+    "modelka",
+    "Miss",
+    "recept"
+   ],
+   "garde_si": [
+    "Ljubljana",
+    "Slovenija",
+    "Slovenia",
+    "Ljubljana"
+   ]
+  }
+ ],
+ "voisins": [
+  "SK",
+  "HR",
+  "AT",
+  "IT"
+ ],
+ "a_part": [
+  "le cyclisme, le basket, le saut à ski et l'escalade",
+  "les voyages, le lac de Bled et les grottes",
+  "la cuisine et le vin",
+  "les abeilles comme curiosité",
+  "la montagne et l'alpinisme"
+ ]
+}

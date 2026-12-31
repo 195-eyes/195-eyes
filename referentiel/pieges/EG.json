@@ -1,0 +1,489 @@
+{
+ "code": "EG",
+ "surs": [
+  {
+   "mot": "القاهرة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "الإسكندرية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "الجيزة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "أسوان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "الأقصر",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "بورسعيد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "شرم الشيخ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "station de la mer Rouge"
+  },
+  {
+   "mot": "Charm el-Cheikh",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "station de la mer Rouge"
+  },
+  {
+   "mot": "Sharm el-Sheikh",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "station de la mer Rouge"
+  },
+  {
+   "mot": "Hurghada",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station de la mer Rouge"
+  },
+  {
+   "mot": "Assouan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Assiout",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "المنصورة المصرية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du delta"
+  },
+  {
+   "mot": "livre égyptienne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الجنيه المصري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الأزهر الشريف",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "institution religieuse"
+  },
+  {
+   "mot": "مجلس النواب المصري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "قناة السويس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "canal"
+  },
+  {
+   "mot": "埃及",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Египет",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "מצרים",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Mısır hükümeti",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "gouvernement égyptien"
+  },
+  {
+   "mot": "Mesir",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ägypten",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Le Caire",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement égyptien",
+   "piege": "ville qui accueille aussi des négociations entre d'autres pays"
+  },
+  {
+   "mot": "Cairo",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement égyptien",
+   "piege": "villes américaines, système et graphisme du même nom"
+  },
+  {
+   "mot": "القاهرة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement égyptien",
+   "piege": "journaux et chaînes portent ce nom"
+  },
+  {
+   "mot": "قصر الاتحادية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence égyptienne",
+   "piege": "club et quartiers du nom d'الاتحاد"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Alexandria",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "villes américaines, australiennes et roumaine, et prénom",
+   "ecarte_si": [
+    "Virginia",
+    "Louisiana",
+    "Minnesota",
+    "Potomac",
+    "Teleorman",
+    "county",
+    "sheriff",
+    "West Dunbartonshire"
+   ],
+   "garde_si": [
+    "Egypt",
+    "Egyptian",
+    "Mediterranean",
+    "Bibliotheca"
+   ]
+  },
+  {
+   "mot": "Cairo",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "villes de l'Illinois et de Géorgie, bibliothèque graphique et prénom",
+   "ecarte_si": [
+    "Illinois",
+    "Georgia",
+    "Grady County",
+    "graphics",
+    "New York Cairo",
+    "high school",
+    "Montevideo"
+   ],
+   "garde_si": [
+    "Egypt",
+    "Egyptian",
+    "Nile",
+    "Arab League"
+   ]
+  },
+  {
+   "mot": "Luxor",
+   "langues": [
+    "*"
+   ],
+   "sens": "casino de Las Vegas, cinémas et salles",
+   "ecarte_si": [
+    "Las Vegas",
+    "casino",
+    "cinéma",
+    "Kino",
+    "theatre",
+    "hotel Strip",
+    "resort Nevada"
+   ],
+   "garde_si": [
+    "Egypt",
+    "temple",
+    "Karnak",
+    "Nile"
+   ]
+  },
+  {
+   "mot": "Memphis",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du Tennessee",
+   "ecarte_si": [
+    "Tennessee",
+    "Grizzlies",
+    "FedEx",
+    "Shelby",
+    "blues",
+    "barbecue",
+    "police",
+    "Mississippi"
+   ],
+   "garde_si": [
+    "Egypt",
+    "Saqqara",
+    "pharaoh",
+    "archaeologists"
+   ]
+  },
+  {
+   "mot": "Suez",
+   "langues": [
+    "fr",
+    "es",
+    "en"
+   ],
+   "sens": "ancien groupe français de l'eau et des déchets",
+   "ecarte_si": [
+    "Veolia",
+    "eau",
+    "déchets",
+    "Suez Environnement",
+    "recyclage",
+    "water utility",
+    "OPA",
+    "assainissement"
+   ],
+   "garde_si": [
+    "canal",
+    "Egypt",
+    "Égypte",
+    "Ismailia"
+   ]
+  },
+  {
+   "mot": "مصر",
+   "langues": [
+    "ar"
+   ],
+   "sens": "mot présent dans des noms de banques et de quartiers, et « مصرّ » qui veut dire obstiné",
+   "ecarte_si": [
+    "مصرّ على",
+    "مصر على",
+    "مصرف",
+    "مصرع",
+    "بنك مصر الإمارات",
+    "مصر الجديدة"
+   ],
+   "garde_si": [
+    "القاهرة",
+    "النيل",
+    "المصري",
+    "الحكومة المصرية"
+   ]
+  },
+  {
+   "mot": "Mısır",
+   "langues": [
+    "tr"
+   ],
+   "sens": "veut dire maïs autant qu'Égypte",
+   "ecarte_si": [
+    "mısır ekimi",
+    "hasadı",
+    "tarım",
+    "patlamış",
+    "koçan",
+    "çiftçi",
+    "ton",
+    "yağı"
+   ],
+   "garde_si": [
+    "Kahire",
+    "Süveyş",
+    "Gazze",
+    "Mısır Cumhurbaşkanı"
+   ]
+  },
+  {
+   "mot": "egyptien",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "coton, chat, mythologie et arts anciens",
+   "ecarte_si": [
+    "cotton",
+    "coton",
+    "sheets",
+    "cat",
+    "Mau",
+    "pharaon",
+    "musée",
+    "exposition"
+   ],
+   "garde_si": [
+    "Cairo",
+    "Le Caire",
+    "gouvernement",
+    "Nil"
+   ]
+  },
+  {
+   "mot": "Sinai",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "hôpital Mount Sinai, mont biblique et universités",
+   "ecarte_si": [
+    "Mount Sinai",
+    "hospital",
+    "Health System",
+    "Cedars",
+    "Icahn",
+    "Bible",
+    "Grace"
+   ],
+   "garde_si": [
+    "Egypt",
+    "North Sinai",
+    "militants",
+    "Arish"
+   ]
+  },
+  {
+   "mot": "Thèbes",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "ville grecque et cité antique",
+   "ecarte_si": [
+    "Grèce",
+    "Greece",
+    "Béotie",
+    "Oedipe",
+    "Sophocle",
+    "tragédie",
+    "Thiva"
+   ],
+   "garde_si": [
+    "Louxor",
+    "Égypte",
+    "pharaon",
+    "nécropole"
+   ]
+  },
+  {
+   "mot": "Giza",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "mot argotique et nom de produits",
+   "ecarte_si": [
+    "argot",
+    "jerga",
+    "Giza Power",
+    "software",
+    "Ethernet",
+    "Gizzeh"
+   ],
+   "garde_si": [
+    "Egypt",
+    "pyramids",
+    "Cairo",
+    "museum"
+   ]
+  }
+ ],
+ "voisins": [
+  "SD",
+  "LY",
+  "IL",
+  "PS",
+  "SA",
+  "JO"
+ ],
+ "a_part": [
+  "l'égyptologie, les découvertes et les musées",
+  "le tourisme balnéaire",
+  "le football et ses joueurs expatriés",
+  "la cuisine égyptienne"
+ ]
+}

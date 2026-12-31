@@ -1,0 +1,420 @@
+{
+ "code": "SK",
+ "surs": [
+  {
+   "mot": "Slovensko",
+   "langues": [
+    "sk",
+    "cs"
+   ],
+   "quoi": "le pays en slovaque"
+  },
+  {
+   "mot": "Bratislava",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Košice",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Prešov",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Žilina",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Banská Bystrica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nitra",
+   "langues": [
+    "sk",
+    "cs"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Trenčín",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Národná rada SR",
+   "langues": [
+    "sk"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Národná banka Slovenska",
+   "langues": [
+    "sk"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Hlas-SD",
+   "langues": [
+    "sk"
+   ],
+   "quoi": "parti Voix"
+  },
+  {
+   "mot": "Smer-SD",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti de la majorité sociale-démocrate"
+  },
+  {
+   "mot": "Progresívne Slovensko",
+   "langues": [
+    "sk"
+   ],
+   "quoi": "parti d'opposition"
+  },
+  {
+   "mot": "Slovenské elektrárne",
+   "langues": [
+    "sk"
+   ],
+   "quoi": "producteur d'électricité"
+  },
+  {
+   "mot": "Mochovce",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Jaslovské Bohunice",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site nucléaire"
+  },
+  {
+   "mot": "Словакия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Словаччина",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "斯洛伐克",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "سلوفاكيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Σλοβακία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Slovakya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Szlovákia",
+   "langues": [
+    "hu"
+   ],
+   "quoi": "le nom du pays en hongrois"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bratislava",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement slovaque",
+   "piege": "sommets tenus sur place"
+  },
+  {
+   "mot": "Úrad vlády SR",
+   "langues": [
+    "sk"
+   ],
+   "sens": "le gouvernement",
+   "piege": ""
+  },
+  {
+   "mot": "Grassalkovichov palác",
+   "langues": [
+    "sk"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Slovénie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "ru",
+    "ar",
+    "zh",
+    "tr"
+   ],
+   "sens": "la Slovénie, confondue avec la Slovaquie",
+   "ecarte_si": [
+    "Ljubljana",
+    "Slovenian",
+    "slovène",
+    "Словения",
+    "斯洛文尼亚",
+    "سلوفينيا",
+    "Maribor"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovak",
+    "Словакия",
+    "斯洛伐克",
+    "سلوفاكيا"
+   ]
+  },
+  {
+   "mot": "Slovenska",
+   "langues": [
+    "sl",
+    "sr",
+    "hr"
+   ],
+   "sens": "« slovène » au féminin dans les langues du Sud",
+   "ecarte_si": [
+    "Ljubljana",
+    "Slovenija",
+    "Maribor",
+    "DZ RS",
+    "slovenska vlada",
+    "Koper"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovensko",
+    "Národná rada",
+    "Slovak"
+   ]
+  },
+  {
+   "mot": "Slavonia",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "hr"
+   ],
+   "sens": "la Slavonie, région de Croatie",
+   "ecarte_si": [
+    "Osijek",
+    "Croatia",
+    "Slavonski Brod",
+    "Croatie",
+    "Vukovar",
+    "Slavonija"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovakia",
+    "Slovak",
+    "Slovak Republic"
+   ]
+  },
+  {
+   "mot": "Slovak",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille aux États-Unis",
+   "ecarte_si": [
+    "coach",
+    "police",
+    "County",
+    "obituary",
+    "player",
+    "attorney"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovakia",
+    "government",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "slovaque",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le berger et le chien-loup dits slovaques",
+   "ecarte_si": [
+    "chien",
+    "chiot",
+    "race",
+    "élevage",
+    "berger",
+    "cuvac"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "gouvernement",
+    "parlement slovaque",
+    "Slovaquie"
+   ]
+  },
+  {
+   "mot": "Slave",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "« esclave » ou « slave », proche dans les fautes",
+   "ecarte_si": [
+    "slavery",
+    "esclavage",
+    "slave trade",
+    "slaves",
+    "âme slave",
+    "Slavic"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovaquie",
+    "Slovakia",
+    "Slovak"
+   ]
+  },
+  {
+   "mot": "Slovenská",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "sens": "adjectif présent dans des noms d'entreprises et de rues en Tchéquie",
+   "ecarte_si": [
+    "Praha",
+    "Česká",
+    "ulice",
+    "pobočka",
+    "Slovenská strela",
+    "Brno"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovenská republika",
+    "vláda SR",
+    "Slovensko"
+   ]
+  },
+  {
+   "mot": "Словения",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "sens": "la Slovénie en cyrillique, à une lettre près",
+   "ecarte_si": [
+    "Любляна",
+    "словенский",
+    "Марибор",
+    "Бохинь",
+    "Триглав",
+    "Пиран"
+   ],
+   "garde_si": [
+    "Братислава",
+    "словацкий",
+    "Татры",
+    "Кошице"
+   ]
+  },
+  {
+   "mot": "Slovan",
+   "langues": [
+    "cs",
+    "sk",
+    "sl",
+    "en"
+   ],
+   "sens": "clubs et associations « Slovan » ou « slaves », aussi en Tchéquie et en Autriche",
+   "ecarte_si": [
+    "Liberec",
+    "Ljubljana",
+    "Wien",
+    "fotbal",
+    "hockey",
+    "klub"
+   ],
+   "garde_si": [
+    "Bratislava",
+    "Slovensko",
+    "Slovakia",
+    "vláda"
+   ]
+  }
+ ],
+ "voisins": [
+  "SI",
+  "CZ",
+  "HU",
+  "PL",
+  "AT"
+ ],
+ "a_part": [
+  "le hockey sur glace, le football et le cyclisme",
+  "les voyages dans les Tatras et les châteaux",
+  "les enterrements de vie de garçon à la capitale",
+  "l'ours brun comme fait divers",
+  "la cuisine et le fromage de brebis"
+ ]
+}

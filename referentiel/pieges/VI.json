@@ -1,0 +1,386 @@
+{
+ "code": "VI",
+ "surs": [
+  {
+   "mot": "U.S. Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "US Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "USVI",
+   "langues": [
+    "en"
+   ],
+   "quoi": "sigle du territoire"
+  },
+  {
+   "mot": "Îles Vierges américaines",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Islas Vírgenes de Estados Unidos",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Ilhas Virgens Americanas",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Amerikanische Jungferninseln",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "美属维尔京群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "アメリカ領ヴァージン諸島",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Американские Виргинские острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "جزر العذراء الأمريكية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "ABD Virjin Adaları",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Charlotte Amalie",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "St. Croix, Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "St. Thomas, Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Christiansted",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Sainte-Croix"
+  },
+  {
+   "mot": "Frederiksted",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Sainte-Croix"
+  },
+  {
+   "mot": "Cruz Bay",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de Saint-Jean"
+  },
+  {
+   "mot": "Virgin Islands Water and Power Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise publique d'eau et d'électricité"
+  },
+  {
+   "mot": "Virgin Islands Daily News",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Charlotte Amalie",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement du territoire",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "St. Thomas",
+   "langues": [
+    "en"
+   ],
+   "sens": "Saint Thomas d'Aquin, universités, hôpitaux et villes du même nom",
+   "ecarte_si": [
+    "Aquinas",
+    "University",
+    "Hospital",
+    "Ontario",
+    "church",
+    "Houston"
+   ],
+   "garde_si": [
+    "Virgin Islands",
+    "USVI",
+    "Charlotte Amalie",
+    "U.S. Virgin Islands"
+   ]
+  },
+  {
+   "mot": "Saint-Thomas",
+   "langues": [
+    "fr"
+   ],
+   "sens": "église, quartier ou saint",
+   "ecarte_si": [
+    "Aquin",
+    "église",
+    "paroisse",
+    "hôpital"
+   ],
+   "garde_si": [
+    "îles Vierges",
+    "Charlotte Amalie",
+    "U.S. Virgin Islands",
+    "USVI"
+   ]
+  },
+  {
+   "mot": "St. Croix",
+   "langues": [
+    "en"
+   ],
+   "sens": "rivière et comté entre le Wisconsin et le Minnesota, et autres lieux",
+   "ecarte_si": [
+    "Wisconsin",
+    "Minnesota",
+    "River",
+    "Hudson",
+    "Maine"
+   ],
+   "garde_si": [
+    "Virgin Islands",
+    "Christiansted",
+    "U.S. Virgin Islands",
+    "USVI"
+   ]
+  },
+  {
+   "mot": "Sainte-Croix",
+   "langues": [
+    "fr"
+   ],
+   "sens": "ville de Suisse, communes du Québec et de France",
+   "ecarte_si": [
+    "Suisse",
+    "Vaud",
+    "Québec",
+    "abbaye",
+    "collège"
+   ],
+   "garde_si": [
+    "îles Vierges",
+    "U.S. Virgin Islands",
+    "USVI",
+    "Charlotte Amalie"
+   ]
+  },
+  {
+   "mot": "St. John",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes du Canada, l'apôtre et des universités",
+   "ecarte_si": [
+    "New Brunswick",
+    "Newfoundland",
+    "St. John's",
+    "University",
+    "ambulance",
+    "Red Storm"
+   ],
+   "garde_si": [
+    "Virgin Islands",
+    "Cruz Bay",
+    "U.S. Virgin Islands",
+    "USVI"
+   ]
+  },
+  {
+   "mot": "Virgin Islands",
+   "langues": [
+    "en"
+   ],
+   "sens": "les Îles Vierges britanniques",
+   "ecarte_si": [
+    "British",
+    "BVI",
+    "Tortola",
+    "Road Town"
+   ],
+   "garde_si": [
+    "U.S.",
+    "St. Thomas",
+    "St. Croix",
+    "U.S. Virgin Islands"
+   ]
+  },
+  {
+   "mot": "Virgin",
+   "langues": [
+    "en"
+   ],
+   "sens": "groupe et marques Virgin, ou le mot « vierge »",
+   "ecarte_si": [
+    "Atlantic",
+    "Media",
+    "Galactic",
+    "Money",
+    "olive oil"
+   ],
+   "garde_si": [
+    "Islands",
+    "USVI",
+    "U.S. Virgin Islands",
+    "Charlotte Amalie"
+   ]
+  },
+  {
+   "mot": "Jungferninseln",
+   "langues": [
+    "de"
+   ],
+   "sens": "les Îles Vierges britanniques, souvent pour des montages financiers",
+   "ecarte_si": [
+    "Britische",
+    "Briefkastenfirma",
+    "Tortola",
+    "Offshore",
+    "BVI"
+   ],
+   "garde_si": [
+    "Amerikanische",
+    "St. Thomas",
+    "U.S. Virgin Islands",
+    "USVI"
+   ]
+  },
+  {
+   "mot": "维尔京群岛",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le plus souvent les Îles Vierges britanniques",
+   "ecarte_si": [
+    "英属",
+    "离岸",
+    "公司",
+    "注册"
+   ],
+   "garde_si": [
+    "美属",
+    "圣托马斯",
+    "U.S. Virgin Islands",
+    "USVI"
+   ]
+  },
+  {
+   "mot": "Little St. James",
+   "langues": [
+    "en"
+   ],
+   "sens": "île privée citée dans une affaire judiciaire des États-Unis, ou rue de Londres",
+   "ecarte_si": [
+    "London",
+    "Street",
+    "Court",
+    "files",
+    "documents"
+   ],
+   "garde_si": [
+    "Virgin Islands government",
+    "Attorney General of the Virgin Islands",
+    "U.S. Virgin Islands",
+    "USVI"
+   ]
+  },
+  {
+   "mot": "VI",
+   "langues": [
+    "en"
+   ],
+   "sens": "chiffre romain six, ou l'éditeur de texte",
+   "ecarte_si": [
+    "Henry VI",
+    "chapter",
+    "phase VI",
+    "editor"
+   ],
+   "garde_si": [
+    "Virgin Islands",
+    "USVI",
+    "U.S. Virgin Islands",
+    "Charlotte Amalie"
+   ]
+  }
+ ],
+ "voisins": [
+  "VG",
+  "PR",
+  "US"
+ ],
+ "a_part": [
+  "les croisières et les plages",
+  "les ouragans comme météo",
+  "l'affaire judiciaire autour d'une île privée",
+  "le sport universitaire"
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "code": "KP",
+ "surs": [
+  {
+   "mot": "Pyongyang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "平壤",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ピョンヤン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "平壌",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "평양",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بيونغ يانغ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Пхеньян",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Pjöngjang",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "北朝鮮",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "북한",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays vu du Sud"
+  },
+  {
+   "mot": "朝鲜劳动党",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "조선로동당",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "KCNA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "agence officielle"
+  },
+  {
+   "mot": "Yongbyon",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site nucléaire"
+  },
+  {
+   "mot": "Panmunjom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "village de la frontière"
+  },
+  {
+   "mot": "Kaesong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Hwasong",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "missile (aussi une ville du Sud, Hwaseong)"
+  },
+  {
+   "mot": "조선민주주의인민공화국",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "КНДР",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "DPRK",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "sigle officiel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Pyongyang",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement nord-coréen",
+   "piege": "Aussi le nom de restaurants à l'étranger et des nouilles froides"
+  },
+  {
+   "mot": "평양",
+   "langues": [
+    "ko"
+   ],
+   "sens": "le gouvernement nord-coréen",
+   "piege": "Aussi la cuisine de Pyongyang servie au Sud"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Korea",
+   "langues": [
+    "*"
+   ],
+   "sens": "la Corée sans précision désigne presque toujours le Sud en anglais",
+   "ecarte_si": [
+    "Seoul",
+    "South",
+    "K-pop",
+    "Samsung",
+    "won",
+    "Hyundai",
+    "Busan",
+    "KOSPI"
+   ],
+   "garde_si": [
+    "North Korea",
+    "Pyongyang",
+    "DPRK",
+    "missile"
+   ]
+  },
+  {
+   "mot": "Corée",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "Corée sans précision : il faut lire le contexte",
+   "ecarte_si": [
+    "Séoul",
+    "Corée du Sud",
+    "Samsung",
+    "K-pop",
+    "Hyundai",
+    "Busan",
+    "Südkorea",
+    "Coreia do Sul"
+   ],
+   "garde_si": [
+    "Pyongyang",
+    "Corée du Nord",
+    "missile",
+    "Séoul-Pyongyang"
+   ]
+  },
+  {
+   "mot": "朝鲜",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la dynastie Joseon, et les Coréens de Chine",
+   "ecarte_si": [
+    "朝鲜族",
+    "朝鲜王朝",
+    "李氏朝鲜",
+    "延边",
+    "朝鲜半岛",
+    "朝鲜日报"
+   ],
+   "garde_si": [
+    "平壤",
+    "朝中社",
+    "导弹",
+    "朝方"
+   ]
+  },
+  {
+   "mot": "朝鮮",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la péninsule, l'époque coloniale, les écoles coréennes du Japon et un journal du Sud",
+   "ecarte_si": [
+    "朝鮮学校",
+    "朝鮮日報",
+    "朝鮮半島",
+    "朝鮮王朝",
+    "朝鮮通信使",
+    "朝鮮人参",
+    "朝鮮総督府",
+    "朝鮮戦争"
+   ],
+   "garde_si": [
+    "北朝鮮",
+    "弾道ミサイル",
+    "拉致問題",
+    "朝鮮労働党"
+   ]
+  },
+  {
+   "mot": "조선",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la dynastie Joseon, la construction navale (조선업) et un journal",
+   "ecarte_si": [
+    "조선일보",
+    "조선업",
+    "조선소",
+    "수주",
+    "조선왕조",
+    "선박"
+   ],
+   "garde_si": [
+    "평양",
+    "김정은",
+    "조선중앙통신",
+    "로동당"
+   ]
+  },
+  {
+   "mot": "North Korea",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "figure de style pour tout régime fermé",
+   "ecarte_si": [
+    "North Korea of",
+    "the next North Korea",
+    "like North Korea",
+    "comme la Corée du Nord",
+    "version norcoreana"
+   ],
+   "garde_si": [
+    "Pyongyang",
+    "missile",
+    "DPRK",
+    "KCNA"
+   ]
+  },
+  {
+   "mot": "Kuzey Kore",
+   "langues": [
+    "tr"
+   ],
+   "sens": "même figure de style, et séries coréennes",
+   "ecarte_si": [
+    "dizi",
+    "K-pop",
+    "Güney Kore",
+    "Seul",
+    "gibi"
+   ],
+   "garde_si": [
+    "Pyongyang",
+    "füze",
+    "nükleer",
+    "Pyongyang yönetimi"
+   ]
+  },
+  {
+   "mot": "DPR",
+   "langues": [
+    "en",
+    "id"
+   ],
+   "sens": "DPR est le Parlement indonésien, et une république séparatiste du Donbass",
+   "ecarte_si": [
+    "DPR RI",
+    "anggota DPR",
+    "Jakarta",
+    "Senayan",
+    "Donetsk",
+    "Komisi"
+   ],
+   "garde_si": [
+    "DPRK",
+    "Pyongyang",
+    "Korea Utara",
+    "KCNA"
+   ]
+  }
+ ],
+ "voisins": [
+  "KR",
+  "CN"
+ ],
+ "a_part": [
+  "le sport international sous ce drapeau",
+  "les circuits touristiques",
+  "les séries du Sud qui mettent en scène le Nord"
+ ]
+}

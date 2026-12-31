@@ -1,0 +1,402 @@
+{
+ "code": "CY",
+ "surs": [
+  {
+   "mot": "Κύπρος",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le pays en grec"
+  },
+  {
+   "mot": "Kıbrıs",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pays en turc"
+  },
+  {
+   "mot": "Nicosie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Λευκωσία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Lefkoşa",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Limassol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Λεμεσός",
+   "langues": [
+    "el"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Larnaca",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et aéroport"
+  },
+  {
+   "mot": "Paphos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Famagouste",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Famagusta",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Ayia Napa",
+   "langues": [
+    "en",
+    "de",
+    "ru"
+   ],
+   "quoi": "station balnéaire"
+  },
+  {
+   "mot": "Troodos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "massif montagneux"
+  },
+  {
+   "mot": "Akrotiri base",
+   "langues": [
+    "en"
+   ],
+   "quoi": "base militaire britannique dans l'île"
+  },
+  {
+   "mot": "DISY",
+   "langues": [
+    "el",
+    "en"
+   ],
+   "quoi": "parti du Rassemblement démocratique"
+  },
+  {
+   "mot": "AKEL",
+   "langues": [
+    "el",
+    "en"
+   ],
+   "quoi": "parti de gauche"
+  },
+  {
+   "mot": "Кипр",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "塞浦路斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "قبرص",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "קפריסין",
+   "langues": [
+    "he"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Zypern",
+   "langues": [
+    "de"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Siprus",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nicosie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement chypriote",
+   "piege": "la partie nord de la ville abrite les autorités chypriotes turques"
+  },
+  {
+   "mot": "Nicosia",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "le gouvernement chypriote",
+   "piege": "aussi une petite ville de Sicile"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "cyprès",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'arbre",
+   "ecarte_si": [
+    "arbre",
+    "jardin",
+    "haie",
+    "plantation",
+    "essence",
+    "cimetière"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "cypress",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'arbre, et des villes du Texas et de Californie",
+   "ecarte_si": [
+    "tree",
+    "swamp",
+    "Texas",
+    "Houston",
+    "Creek",
+    "Gardens",
+    "High School"
+   ],
+   "garde_si": [
+    "Cyprus",
+    "Cypriot",
+    "Nicosia",
+    "Limassol"
+   ]
+  },
+  {
+   "mot": "Cypress Hill",
+   "langues": [
+    "*"
+   ],
+   "sens": "un groupe de rap américain",
+   "ecarte_si": [
+    "album",
+    "rap",
+    "concert",
+    "tour",
+    "hip hop",
+    "festival"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Cyprus",
+   "langues": [
+    "en"
+   ],
+   "sens": "des rues et lieux nommés Cyprus, et une mine en Arizona",
+   "ecarte_si": [
+    "Road",
+    "Avenue",
+    "Arizona",
+    "mine",
+    "Utah",
+    "Cyprus High",
+    "Street"
+   ],
+   "garde_si": [
+    "Nicosia",
+    "Cypriot",
+    "Limassol",
+    "EU",
+    "Turkey"
+   ]
+  },
+  {
+   "mot": "Chypre",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le parfum dit « chypre », une famille d'odeurs",
+   "ecarte_si": [
+    "parfum",
+    "fragrance",
+    "note",
+    "bergamote",
+    "flacon",
+    "senteur"
+   ],
+   "garde_si": [
+    "Nicosie",
+    "gouvernement chypriote",
+    "Limassol",
+    "Union européenne"
+   ]
+  },
+  {
+   "mot": "Chipre",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "proche de « chip » et « chipre » parfum",
+   "ecarte_si": [
+    "chips",
+    "semiconductores",
+    "chip",
+    "perfume",
+    "fragancia",
+    "Nvidia"
+   ],
+   "garde_si": [
+    "Nicosia",
+    "chipriota",
+    "Limasol",
+    "Unión Europea"
+   ]
+  },
+  {
+   "mot": "TRNC",
+   "langues": [
+    "en",
+    "tr"
+   ],
+   "sens": "la « République turque de Chypre du Nord », reconnue par la seule Turquie",
+   "ecarte_si": [
+    "KKTC",
+    "Northern Cyprus",
+    "Ercan",
+    "Turkish Cypriot",
+    "KKTC government",
+    "Lefkoşa"
+   ],
+   "garde_si": [
+    "Republic of Cyprus",
+    "Nicosia government",
+    "EU presidency",
+    "Limassol"
+   ]
+  },
+  {
+   "mot": "Cipro",
+   "langues": [
+    "it"
+   ],
+   "sens": "Chypre en italien, mais aussi une station de métro de Rome et un antibiotique",
+   "ecarte_si": [
+    "metro",
+    "via Cipro",
+    "Roma",
+    "antibiotico",
+    "ciprofloxacina",
+    "Vaticano"
+   ],
+   "garde_si": [
+    "Nicosia",
+    "cipriota",
+    "Limassol",
+    "Unione europea"
+   ]
+  },
+  {
+   "mot": "Cipro",
+   "langues": [
+    "en"
+   ],
+   "sens": "un antibiotique",
+   "ecarte_si": [
+    "antibiotic",
+    "ciprofloxacin",
+    "prescription",
+    "infection",
+    "dose",
+    "FDA"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kıbrıs Şehitleri",
+   "langues": [
+    "tr"
+   ],
+   "sens": "nom de rues et d'avenues dans de nombreuses villes de Turquie",
+   "ecarte_si": [
+    "caddesi",
+    "İzmir",
+    "Alsancak",
+    "sokak",
+    "mahallesi",
+    "trafik"
+   ],
+   "garde_si": [
+    "Lefkoşa",
+    "KKTC",
+    "Rum kesimi",
+    "ada"
+   ]
+  }
+ ],
+ "voisins": [
+  "GR",
+  "TR"
+ ],
+ "a_part": [
+  "les vacances, les plages et les fêtes à Ayia Napa",
+  "les faits divers impliquant des touristes étrangers",
+  "le fromage halloumi en cuisine",
+  "l'Eurovision",
+  "le football européen des clubs",
+  "les montages de sociétés cités dans une affaire d'un autre pays"
+ ]
+}

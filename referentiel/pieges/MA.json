@@ -1,0 +1,477 @@
+{
+ "code": "MA",
+ "surs": [
+  {
+   "mot": "الرباط",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "الدار البيضاء",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "مراكش",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "فاس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "طنجة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "أكادير",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud-ouest"
+  },
+  {
+   "mot": "مكناس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "وجدة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Tanger",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Agadir",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud-ouest"
+  },
+  {
+   "mot": "Meknès",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Oujda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Al Hoceïma",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "ville du Rif"
+  },
+  {
+   "mot": "Tanger Med",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "OCP Group",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "entreprise publique des phosphates"
+  },
+  {
+   "mot": "المكتب الشريف للفوسفاط",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "entreprise des phosphates"
+  },
+  {
+   "mot": "Bank Al-Maghrib",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "المخزن المغربي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "appareil de l'État"
+  },
+  {
+   "mot": "dirham marocain",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Kénitra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "摩洛哥",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Марокко",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "מרוקו",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Maroko",
+   "langues": [
+    "id",
+    "pl"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Rabat",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement marocain",
+   "piege": "ville à Malte, et « Rabatt » veut dire remise en allemand"
+  },
+  {
+   "mot": "الرباط",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement marocain",
+   "piege": "le mot veut aussi dire lien et désigne des clubs"
+  },
+  {
+   "mot": "القصر الملكي المغربي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le pouvoir royal",
+   "piege": "d'autres monarchies arabes ont un palais royal"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Casablanca",
+   "langues": [
+    "*"
+   ],
+   "sens": "film, villes du Chili et d'ailleurs, noms de bars et de marques",
+   "ecarte_si": [
+    "film",
+    "cinéma",
+    "Valle de Casablanca",
+    "Chile",
+    "vino",
+    "wine",
+    "restaurant",
+    "fan"
+   ],
+   "garde_si": [
+    "Maroc",
+    "Morocco",
+    "Marruecos",
+    "Casablanca Finance City"
+   ]
+  },
+  {
+   "mot": "Marrakech",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "traité sur les œuvres pour aveugles et accord de commerce",
+   "ecarte_si": [
+    "Marrakesh Treaty",
+    "traité de Marrakech",
+    "OMC",
+    "WTO",
+    "copyright",
+    "visually impaired",
+    "Marrakech Express",
+    "COP22"
+   ],
+   "garde_si": [
+    "Maroc",
+    "Morocco",
+    "médina",
+    "séisme"
+   ]
+  },
+  {
+   "mot": "Rabatt",
+   "langues": [
+    "de",
+    "da",
+    "pl"
+   ],
+   "sens": "remise sur un prix",
+   "ecarte_si": [
+    "Prozent",
+    "Angebot",
+    "kaufen",
+    "Code",
+    "Aktion",
+    "Preis",
+    "Gutschein"
+   ],
+   "garde_si": [
+    "Marokko",
+    "Marokkos",
+    "König",
+    "Westsahara"
+   ]
+  },
+  {
+   "mot": "Rabat",
+   "langues": [
+    "en",
+    "it"
+   ],
+   "sens": "ville et localités de Malte",
+   "ecarte_si": [
+    "Malta",
+    "Gozo",
+    "Mdina",
+    "Maltese",
+    "Victoria Gozo"
+   ],
+   "garde_si": [
+    "Morocco",
+    "Moroccan",
+    "Marocco",
+    "Western Sahara"
+   ]
+  },
+  {
+   "mot": "maroquinerie",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "travail du cuir",
+   "ecarte_si": [
+    "sac",
+    "cuir",
+    "luxe",
+    "Hermès",
+    "atelier",
+    "artisan",
+    "marroquinería"
+   ],
+   "garde_si": [
+    "Maroc",
+    "Marruecos",
+    "Fès",
+    "Rabat"
+   ]
+  },
+  {
+   "mot": "Moroccanoil et huile du Maroc",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "marque de soins capillaires et produits de beauté",
+   "ecarte_si": [
+    "shampoo",
+    "hair",
+    "Haarpflege",
+    "cabello",
+    "argan oil",
+    "salon",
+    "beauty"
+   ],
+   "garde_si": [
+    "Morocco",
+    "Moroccan government",
+    "Rabat",
+    "cooperative"
+   ]
+  },
+  {
+   "mot": "Morocco",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville de l'Indiana et patronyme",
+   "ecarte_si": [
+    "Indiana",
+    "Newton County",
+    "Morocco Indiana",
+    "sheriff",
+    "high school",
+    "Camel"
+   ],
+   "garde_si": [
+    "Rabat",
+    "Moroccan",
+    "kingdom",
+    "Sahara"
+   ]
+  },
+  {
+   "mot": "fez",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "chapeau, et ville de Fès",
+   "ecarte_si": [
+    "hat",
+    "tarbush",
+    "sombrero",
+    "chapéu",
+    "costume",
+    "Shriners",
+    "Doctor Who"
+   ],
+   "garde_si": [
+    "Maroc",
+    "Morocco",
+    "medina",
+    "Meknes"
+   ]
+  },
+  {
+   "mot": "المغرب",
+   "langues": [
+    "ar"
+   ],
+   "sens": "veut aussi dire coucher du soleil, prière du soir et tout le Maghreb",
+   "ecarte_si": [
+    "صلاة المغرب",
+    "أذان المغرب",
+    "قبل المغرب",
+    "موعد الإفطار",
+    "مواقيت الصلاة",
+    "المغرب العربي",
+    "بعد المغرب"
+   ],
+   "garde_si": [
+    "المملكة المغربية",
+    "الرباط",
+    "العاهل المغربي",
+    "الدار البيضاء"
+   ]
+  },
+  {
+   "mot": "Ceuta et Melilla",
+   "langues": [
+    "*"
+   ],
+   "sens": "villes espagnoles en Afrique revendiquées par le Maroc",
+   "ecarte_si": [
+    "Spain",
+    "España",
+    "Espagne",
+    "Ceutí",
+    "delegado del Gobierno",
+    "Melillense",
+    "Guardia Civil"
+   ],
+   "garde_si": [
+    "Maroc",
+    "Marruecos",
+    "Morocco",
+    "frontière avec le Maroc"
+   ]
+  },
+  {
+   "mot": "moro",
+   "langues": [
+    "es",
+    "en",
+    "it",
+    "pt"
+   ],
+   "sens": "Maures, musulmans des Philippines ou patronyme",
+   "ecarte_si": [
+    "Bangsamoro",
+    "Mindanao",
+    "Moro Islamic",
+    "Moro reforma",
+    "fiesta",
+    "moros y cristianos"
+   ],
+   "garde_si": [
+    "Marruecos",
+    "Rabat",
+    "magrebí",
+    "Marocco"
+   ]
+  }
+ ],
+ "voisins": [
+  "DZ",
+  "MR",
+  "EH",
+  "ES"
+ ],
+ "a_part": [
+  "le tourisme",
+  "le sport, en particulier la sélection de football",
+  "la cuisine et l'artisanat",
+  "les tournages de films"
+ ]
+}

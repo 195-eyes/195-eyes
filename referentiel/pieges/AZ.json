@@ -1,0 +1,348 @@
+{
+ "code": "AZ",
+ "surs": [
+  {
+   "mot": "Baku",
+   "langues": [
+    "en",
+    "de",
+    "it",
+    "nl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bakou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bakú",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bakı",
+   "langues": [
+    "az",
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Баку",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "باكو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "巴库",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Sumqayit",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville industrielle"
+  },
+  {
+   "mot": "Ganja, Azerbaijan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "deuxième ville précisée"
+  },
+  {
+   "mot": "Gəncə",
+   "langues": [
+    "az"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Nakhitchevan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "république autonome"
+  },
+  {
+   "mot": "Nakhchivan",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "république autonome"
+  },
+  {
+   "mot": "Lankaran",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Shusha",
+   "langues": [
+    "en",
+    "az",
+    "fr"
+   ],
+   "quoi": "ville du Karabakh"
+  },
+  {
+   "mot": "Khankendi",
+   "langues": [
+    "en",
+    "az"
+   ],
+   "quoi": "ville du Karabakh"
+  },
+  {
+   "mot": "Milli Majlis",
+   "langues": [
+    "az",
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "SOCAR",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "manat azerbaïdjanais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Azərbaycan",
+   "langues": [
+    "az"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Азербайджан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "阿塞拜疆",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Baku",
+   "langues": [
+    "en",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement azerbaïdjanais",
+   "piege": "Baku sert aussi de lieu à des conférences comme la COP29."
+  },
+  {
+   "mot": "Bakou",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement azerbaïdjanais",
+   "piege": "Lieu de conférences internationales."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Azerbaijan",
+   "langues": [
+    "en",
+    "fa",
+    "fr"
+   ],
+   "sens": "les provinces iraniennes d'Azerbaïdjan oriental et occidental",
+   "ecarte_si": [
+    "East Azerbaijan",
+    "West Azerbaijan",
+    "Tabriz",
+    "Urmia",
+    "Iranian province",
+    "earthquake"
+   ],
+   "garde_si": [
+    "Baku",
+    "SOCAR",
+    "Caspian",
+    "باکو"
+   ]
+  },
+  {
+   "mot": "آذربایجان",
+   "langues": [
+    "fa"
+   ],
+   "sens": "les provinces iraniennes",
+   "ecarte_si": [
+    "شرقی",
+    "غربی",
+    "تبریز",
+    "ارومیه",
+    "استان"
+   ],
+   "garde_si": [
+    "باکو",
+    "جمهوری آذربایجان",
+    "قفقاز",
+    "Baku"
+   ]
+  },
+  {
+   "mot": "Azeri",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "les Azéris d'Iran, de Géorgie ou de Russie",
+   "ecarte_si": [
+    "Tabriz",
+    "Iran's",
+    "minority",
+    "Marneuli",
+    "Derbent"
+   ],
+   "garde_si": [
+    "Baku",
+    "Azerbaijan Republic",
+    "SOCAR",
+    "Caspian"
+   ]
+  },
+  {
+   "mot": "Grand Prix d'Azerbaïdjan",
+   "langues": [
+    "fr",
+    "en",
+    "*"
+   ],
+   "sens": "course de Formule 1, qui relève du sport",
+   "ecarte_si": [
+    "Formula 1",
+    "F1",
+    "qualifying",
+    "Ferrari",
+    "grid",
+    "pole"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "bahan baku",
+   "langues": [
+    "ms",
+    "id"
+   ],
+   "sens": "mot malais signifiant standard ou figé, et plats",
+   "ecarte_si": [
+    "bahasa baku",
+    "kata",
+    "bahan baku",
+    "standar"
+   ],
+   "garde_si": [
+    "Azerbaijan",
+    "Armenia",
+    "Baku Azerbaijan",
+    "Baku"
+   ]
+  },
+  {
+   "mot": "baku yokai",
+   "langues": [
+    "ja",
+    "en",
+    "de",
+    "pl"
+   ],
+   "sens": "la créature japonaise baku, prénoms et surnoms",
+   "ecarte_si": [
+    "yokai",
+    "manga",
+    "anime",
+    "dream eater",
+    "tapir"
+   ],
+   "garde_si": [
+    "Azerbaijan",
+    "COP29",
+    "Caspian",
+    "Baku"
+   ]
+  },
+  {
+   "mot": "ganja",
+   "langues": [
+    "en",
+    "fr",
+    "id",
+    "de"
+   ],
+   "sens": "le cannabis",
+   "ecarte_si": [
+    "drug",
+    "seized",
+    "police",
+    "smuggling",
+    "marijuana",
+    "trafficking"
+   ],
+   "garde_si": [
+    "Azerbaijan",
+    "Gəncə",
+    "Azerbaijan city",
+    "Baku"
+   ]
+  }
+ ],
+ "voisins": [
+  "AM",
+  "IR",
+  "GE",
+  "RU",
+  "TR"
+ ],
+ "a_part": [
+  "la Formule 1",
+  "le judo, la lutte et les échecs",
+  "l'Eurovision",
+  "le football de Qarabağ FK",
+  "le tapis et le mugham"
+ ]
+}

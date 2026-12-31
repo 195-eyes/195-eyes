@@ -1,0 +1,471 @@
+{
+ "code": "BE",
+ "surs": [
+  {
+   "mot": "Anvers",
+   "langues": [
+    "fr",
+    "nl"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Antwerpen",
+   "langues": [
+    "nl",
+    "de",
+    "id"
+   ],
+   "quoi": "Anvers"
+  },
+  {
+   "mot": "Liège-Guillemins",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande gare de Liège"
+  },
+  {
+   "mot": "Charleroi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Zeebrugge",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Wallonie",
+   "langues": [
+    "fr",
+    "de",
+    "nl"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Flandre-Occidentale",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Vlaams Belang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti flamand"
+  },
+  {
+   "mot": "N-VA",
+   "langues": [
+    "nl",
+    "fr",
+    "en"
+   ],
+   "quoi": "parti flamand"
+  },
+  {
+   "mot": "Open VLD",
+   "langues": [
+    "nl",
+    "fr",
+    "en"
+   ],
+   "quoi": "parti libéral flamand"
+  },
+  {
+   "mot": "SNCB",
+   "langues": [
+    "fr",
+    "nl"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "NMBS",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Proximus",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise de télécoms à capital public"
+  },
+  {
+   "mot": "Molenbeek",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune de Bruxelles"
+  },
+  {
+   "mot": "Schaerbeek",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune de Bruxelles"
+  },
+  {
+   "mot": "Kortrijk",
+   "langues": [
+    "nl",
+    "de"
+   ],
+   "quoi": "Courtrai"
+  },
+  {
+   "mot": "Mechelen",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "Malines"
+  },
+  {
+   "mot": "أنتويرب",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Anvers"
+  },
+  {
+   "mot": "安特卫普",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Anvers"
+  },
+  {
+   "mot": "Антверпен",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "Anvers"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bruxelles",
+   "langues": [
+    "fr",
+    "it"
+   ],
+   "sens": "le gouvernement belge",
+   "piege": "le plus souvent l'Union européenne ou l'OTAN"
+  },
+  {
+   "mot": "Brussels",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement belge",
+   "piege": "le plus souvent l'Union européenne ou l'OTAN"
+  },
+  {
+   "mot": "rue de la Loi",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement fédéral belge",
+   "piege": "la même rue abrite la Commission et le Conseil européens"
+  },
+  {
+   "mot": "Laeken",
+   "langues": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "sens": "le palais royal",
+   "piege": "le traité ou la déclaration de Laeken concernent l'Union européenne"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Bruxelles",
+   "langues": [
+    "fr",
+    "it",
+    "es",
+    "de"
+   ],
+   "sens": "l'Union européenne",
+   "ecarte_si": [
+    "Commission européenne",
+    "UE",
+    "von der Leyen",
+    "eurodéputés",
+    "sanctions",
+    "OTAN",
+    "directive"
+   ],
+   "garde_si": [
+    "Belgique",
+    "belge",
+    "fédéral",
+    "De Wever",
+    "Wallonie",
+    "Flandre"
+   ]
+  },
+  {
+   "mot": "Brussels",
+   "langues": [
+    "en",
+    "de",
+    "nl"
+   ],
+   "sens": "l'Union européenne",
+   "ecarte_si": [
+    "European Commission",
+    "EU",
+    "NATO",
+    "tariffs",
+    "sanctions",
+    "von der Leyen",
+    "MEPs"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgian",
+    "Flemish",
+    "Walloon",
+    "Antwerp"
+   ]
+  },
+  {
+   "mot": "بروكسل",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'Union européenne ou l'OTAN",
+   "ecarte_si": [
+    "الاتحاد الأوروبي",
+    "المفوضية الأوروبية",
+    "الناتو",
+    "عقوبات"
+   ],
+   "garde_si": [
+    "بلجيكا",
+    "البلجيكية",
+    "أنتويرب",
+    "الحكومة البلجيكية"
+   ]
+  },
+  {
+   "mot": "布鲁塞尔",
+   "langues": [
+    "zh"
+   ],
+   "sens": "l'Union européenne ou l'OTAN",
+   "ecarte_si": [
+    "欧盟",
+    "欧委会",
+    "北约",
+    "关税",
+    "制裁"
+   ],
+   "garde_si": [
+    "比利时",
+    "安特卫普",
+    "比利时政府",
+    "德韦弗"
+   ]
+  },
+  {
+   "mot": "Brussels sprouts",
+   "langues": [
+    "en"
+   ],
+   "sens": "le chou de Bruxelles",
+   "ecarte_si": [
+    "recipe",
+    "roasted",
+    "vegetable",
+    "Christmas",
+    "cooking",
+    "farm"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Belgian",
+    "Belgian government",
+    "Flemish"
+   ]
+  },
+  {
+   "mot": "Belgian Malinois",
+   "langues": [
+    "en"
+   ],
+   "sens": "le chien berger malinois",
+   "ecarte_si": [
+    "dog",
+    "police dog",
+    "K9",
+    "puppy",
+    "breed",
+    "officer"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Brussels",
+    "Belgian government",
+    "Flemish"
+   ]
+  },
+  {
+   "mot": "Belgian waffle",
+   "langues": [
+    "en"
+   ],
+   "sens": "la gaufre, un dessert vendu partout",
+   "ecarte_si": [
+    "recipe",
+    "breakfast",
+    "menu",
+    "diner",
+    "batter"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Liège",
+    "Brussels",
+    "Belgian government"
+   ]
+  },
+  {
+   "mot": "Belga",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "en"
+   ],
+   "sens": "une marque, un nom d'agence, ou un cheval de trait",
+   "ecarte_si": [
+    "cerveja",
+    "cerveza",
+    "caballo",
+    "cavalo"
+   ],
+   "garde_si": [
+    "Bélgica",
+    "Belgio",
+    "Bruselas",
+    "Bruxelas"
+   ]
+  },
+  {
+   "mot": "Liège",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "le liège, matière des bouchons, et Liège-Bastogne-Liège",
+   "ecarte_si": [
+    "bouchon",
+    "chêne",
+    "liégeois",
+    "Bastogne",
+    "cycliste",
+    "peloton"
+   ],
+   "garde_si": [
+    "Belgique",
+    "Wallonie",
+    "bourgmestre",
+    "Meuse"
+   ]
+  },
+  {
+   "mot": "Flanders",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et personnage de dessin animé",
+   "ecarte_si": [
+    "Ned",
+    "Simpsons",
+    "Homer",
+    "Mr",
+    "coach",
+    "poppies"
+   ],
+   "garde_si": [
+    "Belgium",
+    "Flemish",
+    "Antwerp",
+    "Brussels"
+   ]
+  },
+  {
+   "mot": "Namur",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "nom de famille, et un fossile ou un bassin géologique",
+   "ecarte_si": [
+    "geology",
+    "Carboniferous",
+    "researcher",
+    "professeur"
+   ],
+   "garde_si": [
+    "Wallonie",
+    "Meuse",
+    "Belgique",
+    "Belgian government"
+   ]
+  },
+  {
+   "mot": "比利时马犬",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le chien malinois",
+   "ecarte_si": [
+    "犬",
+    "警犬",
+    "训练",
+    "宠物"
+   ],
+   "garde_si": [
+    "布鲁塞尔",
+    "首相",
+    "政府",
+    "比利时"
+   ]
+  }
+ ],
+ "voisins": [
+  "NL",
+  "LU",
+  "FR",
+  "DE"
+ ],
+ "a_part": [
+  "les Diables rouges",
+  "le cyclisme flamand",
+  "la bière, le chocolat et les gaufres",
+  "la bande dessinée",
+  "le chien malinois",
+  "le tourisme à Bruges"
+ ]
+}

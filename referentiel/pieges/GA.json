@@ -1,0 +1,375 @@
+{
+ "code": "GA",
+ "surs": [
+  {
+   "mot": "Libreville",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Port-Gentil",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "capitale économique"
+  },
+  {
+   "mot": "Oyem",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Lambaréné",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville de l'hôpital historique"
+  },
+  {
+   "mot": "Mouila",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tchibanga",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Koulamoutou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Makokou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Owendo",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Ogooué",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "fleuve"
+  },
+  {
+   "mot": "Woleu-Ntem",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Comilog",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "société minière du manganèse"
+  },
+  {
+   "mot": "Setrag",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "exploitant du chemin de fer"
+  },
+  {
+   "mot": "Gabon Oil Company",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "compagnie pétrolière publique"
+  },
+  {
+   "mot": "gabonais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "Gabonese",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "加蓬",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "利伯维尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Libreville"
+  },
+  {
+   "mot": "ليبرفيل",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Libreville"
+  },
+  {
+   "mot": "Либревиль",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Libreville"
+  },
+  {
+   "mot": "Габон",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom russe et bulgare du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Libreville",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement gabonais",
+   "piege": ""
+  },
+  {
+   "mot": "palais du bord de mer",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence gabonaise",
+   "piege": "Expression descriptive possible ailleurs."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Gaboon viper",
+   "langues": [
+    "en"
+   ],
+   "sens": "une vipère d'Afrique, présente dans plusieurs pays",
+   "ecarte_si": [
+    "viper",
+    "snake",
+    "venom",
+    "zoo",
+    "bite",
+    "fangs"
+   ],
+   "garde_si": [
+    "Libreville",
+    "Gabonese",
+    "government",
+    "Lopé"
+   ]
+  },
+  {
+   "mot": "gabion",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "panier de pierres ou hutte de chasse",
+   "ecarte_si": [
+    "mur",
+    "wall",
+    "pierres",
+    "chasse",
+    "Mauer",
+    "stones"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "gabão",
+   "langues": [
+    "pt"
+   ],
+   "sens": "ancien manteau à capuche, c'est aussi le nom portugais du pays",
+   "ecarte_si": [
+    "traje",
+    "capote",
+    "Aveiro",
+    "moda",
+    "tradicional",
+    "vestuário"
+   ],
+   "garde_si": [
+    "Libreville",
+    "Oligui",
+    "petróleo",
+    "golpe"
+   ]
+  },
+  {
+   "mot": "gabán",
+   "langues": [
+    "es"
+   ],
+   "sens": "un pardessus",
+   "ecarte_si": [
+    "abrigo",
+    "moda",
+    "prenda",
+    "lana",
+    "ropa",
+    "estilo"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Gaborone",
+   "langues": [
+    "*"
+   ],
+   "sens": "capitale du Botswana",
+   "ecarte_si": [
+    "Botswana",
+    "Boko",
+    "Masisi",
+    "diamonds",
+    "Debswana"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Franceville",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "ville du Gabon, mais aussi noms de quartiers ailleurs",
+   "ecarte_si": [
+    "cité-jardin",
+    "Tunisie",
+    "Israël",
+    "New Hampshire",
+    "lotissement",
+    "model village"
+   ],
+   "garde_si": [
+    "Gabon",
+    "Haut-Ogooué",
+    "Mvengué",
+    "CIRMF"
+   ]
+  },
+  {
+   "mot": "Gabin",
+   "langues": [
+    "fr",
+    "it"
+   ],
+   "sens": "nom de famille et prénom",
+   "ecarte_si": [
+    "acteur",
+    "Jean",
+    "film",
+    "cinéma",
+    "prénom"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Gabun",
+   "langues": [
+    "de"
+   ],
+   "sens": "le Gabon en allemand, aussi le bois d'okoumé",
+   "ecarte_si": [
+    "Sperrholz",
+    "Furnier",
+    "Holz",
+    "Tischlerplatte",
+    "Möbel"
+   ],
+   "garde_si": [
+    "Libreville",
+    "Oligui",
+    "Putsch",
+    "Regierung"
+   ]
+  },
+  {
+   "mot": "Gamba",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du Gabon, mais jambe en italien, instrument et club d'Osaka",
+   "ecarte_si": [
+    "Osaka",
+    "viola da",
+    "gamba tesa",
+    "Jリーグ",
+    "frattura"
+   ],
+   "garde_si": [
+    "Gabon",
+    "Ndougou",
+    "pétrole",
+    "Libreville"
+   ]
+  }
+ ],
+ "voisins": [
+  "CG",
+  "CM",
+  "GQ",
+  "BW"
+ ],
+ "a_part": [
+  "les Panthères",
+  "le bwiti et l'iboga",
+  "le tourisme dans la Lopé et Loango",
+  "les éléphants et les hippopotames sur la plage",
+  "l'hôpital de Lambaréné comme récit historique"
+ ]
+}

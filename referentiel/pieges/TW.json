@@ -1,0 +1,395 @@
+{
+ "code": "TW",
+ "surs": [
+  {
+   "mot": "Taiwan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "Taïwan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "台湾",
+   "langues": [
+    "zh-Hans",
+    "ja"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "台灣",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "臺灣",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "대만",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "تايوان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "Тайвань",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "ไต้หวัน",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom usuel"
+  },
+  {
+   "mot": "Taipei",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "id"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "台北",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "臺北",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kaohsiung",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "高雄",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "Taichung",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Hsinchu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "pôle des semi-conducteurs"
+  },
+  {
+   "mot": "立法院",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "民進黨",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "國民黨",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Legislative Yuan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "TSMC",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fabricant de puces"
+  },
+  {
+   "mot": "台积电",
+   "langues": [
+    "zh-Hans"
+   ],
+   "quoi": "fabricant de puces"
+  },
+  {
+   "mot": "總統府",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "Kinmen",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île proche du continent"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Taipei",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "les autorités de Taïwan",
+   "piege": "Aussi le nom sportif « Chinese Taipei » et le simple lieu d'un salon"
+  },
+  {
+   "mot": "台北",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "les autorités de Taïwan",
+   "piege": ""
+  },
+  {
+   "mot": "總統府",
+   "langues": [
+    "zh-Hant"
+   ],
+   "sens": "la présidence",
+   "piege": "Le même terme désigne d'autres présidences dans la presse chinoise"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "台",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "estrade, chaîne de télévision, compteur de machines, typhon (台风)",
+   "ecarte_si": [
+    "台风",
+    "台風",
+    "電視台",
+    "舞台",
+    "一台",
+    "台阶",
+    "柜台",
+    "天台",
+    "仙台"
+   ],
+   "garde_si": [
+    "台海",
+    "对台",
+    "台独",
+    "两岸",
+    "台当局"
+   ]
+  },
+  {
+   "mot": "Chinese Taipei",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "nom sous lequel les équipes concourent",
+   "ecarte_si": [
+    "baseball",
+    "Olympics",
+    "badminton",
+    "tennis",
+    "volleyball",
+    "Little League"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Formosa",
+   "langues": [
+    "*"
+   ],
+   "sens": "ancien nom, province et ville d'Argentine et ville du Brésil",
+   "ecarte_si": [
+    "Argentina",
+    "gobernador",
+    "provincia",
+    "Goiás",
+    "Formosa Plastics",
+    "Ha Tinh",
+    "Vietnam"
+   ],
+   "garde_si": [
+    "Taipei",
+    "Strait",
+    "China",
+    "Taiwán"
+   ]
+  },
+  {
+   "mot": "formosa",
+   "langues": [
+    "pt"
+   ],
+   "sens": "adjectif « belle », et papaye Formosa",
+   "ecarte_si": [
+    "mamão",
+    "mulher formosa",
+    "fruta",
+    "receita",
+    "Ilha Formosa Cabo Verde"
+   ],
+   "garde_si": [
+    "Taipé",
+    "China",
+    "estreito",
+    "chips"
+   ]
+  },
+  {
+   "mot": "Tai Wan",
+   "langues": [
+    "en",
+    "zh"
+   ],
+   "sens": "quartier de Hong Kong",
+   "ecarte_si": [
+    "Sha Tin",
+    "MTR station",
+    "Hong Kong",
+    "housing estate",
+    "Kowloon"
+   ],
+   "garde_si": [
+    "Taipei",
+    "strait",
+    "chips",
+    "Kaohsiung"
+   ]
+  },
+  {
+   "mot": "Thailand",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "id"
+   ],
+   "sens": "confusion fréquente entre Taïwan et Thaïlande",
+   "ecarte_si": [
+    "Bangkok",
+    "baht",
+    "Phuket",
+    "Thai",
+    "泰国",
+    "Chiang Mai"
+   ],
+   "garde_si": [
+    "Taipei",
+    "TSMC",
+    "strait",
+    "Kaohsiung"
+   ]
+  },
+  {
+   "mot": "Republic of China",
+   "langues": [
+    "en"
+   ],
+   "sens": "se confond avec la République populaire de Chine",
+   "ecarte_si": [
+    "People's Republic",
+    "Beijing",
+    "PRC",
+    "Mainland"
+   ],
+   "garde_si": [
+    "Taipei",
+    "ROC Army",
+    "Taiwan",
+    "Kuomintang"
+   ]
+  },
+  {
+   "mot": "Matsu",
+   "langues": [
+    "en",
+    "ja"
+   ],
+   "sens": "déesse Mazu, ville d'Alaska (Mat-Su), villes japonaises",
+   "ecarte_si": [
+    "Alaska",
+    "Borough",
+    "松山市",
+    "temple pilgrimage",
+    "松江",
+    "Wasilla"
+   ],
+   "garde_si": [
+    "Kinmen",
+    "Taiwan",
+    "PLA",
+    "strait"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "JP",
+  "PH",
+  "TH"
+ ],
+ "a_part": [
+  "le thé aux perles et les marchés de nuit",
+  "le baseball",
+  "la pop taïwanaise",
+  "le tourisme"
+ ]
+}

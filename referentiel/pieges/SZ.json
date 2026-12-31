@@ -1,0 +1,365 @@
+{
+ "code": "SZ",
+ "surs": [
+  {
+   "mot": "Mbabane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale administrative"
+  },
+  {
+   "mot": "مبابان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Мбабане",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "姆巴巴内",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Lobamba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale royale et Parlement"
+  },
+  {
+   "mot": "Nhlangano",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Siteki",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Hhohho",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Shiselweni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Matsapha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "zone industrielle"
+  },
+  {
+   "mot": "Ezulwini",
+   "langues": [
+    "*"
+   ],
+   "quoi": "vallée royale"
+  },
+  {
+   "mot": "Lozitha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais royal"
+  },
+  {
+   "mot": "lilangeni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "emalangeni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie au pluriel"
+  },
+  {
+   "mot": "Tinkhundla",
+   "langues": [
+    "*"
+   ],
+   "quoi": "système politique"
+  },
+  {
+   "mot": "PUDEMO",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti d'opposition interdit"
+  },
+  {
+   "mot": "Incwala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "cérémonie royale"
+  },
+  {
+   "mot": "Swaziland",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "it",
+    "nl",
+    "id"
+   ],
+   "quoi": "ancien nom du pays"
+  },
+  {
+   "mot": "إسواتيني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سوازيلاند",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ancien nom du pays"
+  },
+  {
+   "mot": "Эсватини",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "斯威士兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Mbabane",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement eswatinien",
+   "piege": ""
+  },
+  {
+   "mot": "Lobamba",
+   "langues": [
+    "*"
+   ],
+   "sens": "la monarchie et le Parlement",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Switzerland",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "ru",
+    "zh"
+   ],
+   "sens": "la Suisse, confondue avec le Swaziland dans des traductions automatiques et des listes",
+   "ecarte_si": [
+    "Suisse",
+    "Switzerland",
+    "瑞士",
+    "Швейцария",
+    "سويسرا",
+    "Bern",
+    "franc suisse",
+    "Genève"
+   ],
+   "garde_si": [
+    "Mbabane",
+    "Eswatini",
+    "Swaziland",
+    "Lobamba"
+   ]
+  },
+  {
+   "mot": "Swazi",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "marque néo-zélandaise de vêtements de chasse et d'extérieur",
+   "ecarte_si": [
+    "jacket",
+    "anorak",
+    "hunting",
+    "New Zealand",
+    "apparel"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "Mbabane",
+    "Swaziland",
+    "Lobamba"
+   ]
+  },
+  {
+   "mot": "Swazi",
+   "langues": [
+    "en"
+   ],
+   "sens": "peuple et langue aussi présents en Afrique du Sud et au Mozambique",
+   "ecarte_si": [
+    "Mpumalanga",
+    "South Africa",
+    "Mbombela",
+    "land claim"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "Mbabane",
+    "Swaziland",
+    "Lobamba"
+   ]
+  },
+  {
+   "mot": "Manzini",
+   "langues": [
+    "it",
+    "en",
+    "fr"
+   ],
+   "sens": "nom de famille italien ; Manzini est aussi la grande ville d'Eswatini",
+   "ecarte_si": [
+    "Italia",
+    "Juventus",
+    "sindaco",
+    "professore",
+    "Roma",
+    "actor"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "Swaziland",
+    "Mbabane",
+    "Lobamba"
+   ]
+  },
+  {
+   "mot": "Big Bend",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "parc national et région du Texas ; aussi une ville d'Eswatini",
+   "ecarte_si": [
+    "Texas",
+    "national park",
+    "Rio Grande",
+    "Wisconsin",
+    "ranch"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "Swaziland",
+    "Mbabane",
+    "Lobamba"
+   ]
+  },
+  {
+   "mot": "Umhlanga",
+   "langues": [
+    "en"
+   ],
+   "sens": "station balnéaire près de Durban ; aussi la danse des roseaux",
+   "ecarte_si": [
+    "Durban",
+    "KwaZulu",
+    "beach",
+    "property",
+    "Ridge"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "reed dance",
+    "Mbabane",
+    "Swaziland"
+   ]
+  },
+  {
+   "mot": "Lubombo",
+   "langues": [
+    "*"
+   ],
+   "sens": "monts et région partagés avec l'Afrique du Sud et le Mozambique",
+   "ecarte_si": [
+    "Mozambique",
+    "KwaZulu",
+    "Lebombo",
+    "transfrontier"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "Siteki",
+    "Mbabane",
+    "Swaziland"
+   ]
+  },
+  {
+   "mot": "Sibaya",
+   "langues": [
+    "en"
+   ],
+   "sens": "casino et lac près de Durban ; le sibaya est aussi l'assemblée du peuple",
+   "ecarte_si": [
+    "casino",
+    "Durban",
+    "Sun International",
+    "lake"
+   ],
+   "garde_si": [
+    "Eswatini",
+    "Mbabane",
+    "Swaziland",
+    "Lobamba"
+   ]
+  }
+ ],
+ "voisins": [
+  "ZA",
+  "MZ",
+  "CH"
+ ],
+ "a_part": [
+  "danse des roseaux comme attraction touristique",
+  "train de vie de la famille royale dans la presse people",
+  "artisanat (bougies, verre)",
+  "safaris"
+ ]
+}

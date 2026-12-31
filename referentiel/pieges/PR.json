@@ -1,0 +1,407 @@
+{
+ "code": "PR",
+ "surs": [
+  {
+   "mot": "Gobierno de Puerto Rico",
+   "langues": [
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "gouvernement de Porto Rico",
+   "langues": [
+    "fr",
+    "pt",
+    "it"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "波多黎各",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "プエルトリコ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Пуэрто-Рико",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "بورتوريكو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Porto Riko",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "boricua",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "habitant de l'île"
+  },
+  {
+   "mot": "Borinquen",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom ancien de l'île"
+  },
+  {
+   "mot": "Bayamón",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mayagüez",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Arecibo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et radiotélescope"
+  },
+  {
+   "mot": "Caguas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Guaynabo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Vieques",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "La Fortaleza de San Juan",
+   "langues": [
+    "es"
+   ],
+   "quoi": "résidence du gouverneur"
+  },
+  {
+   "mot": "LUMA Energy",
+   "langues": [
+    "*"
+   ],
+   "quoi": "distributeur d'électricité"
+  },
+  {
+   "mot": "PREPA",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie publique d'électricité"
+  },
+  {
+   "mot": "Partido Nuevo Progresista",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Partido Popular Democrático de Puerto Rico",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "AAA Puerto Rico",
+   "langues": [
+    "es"
+   ],
+   "quoi": "compagnie publique des eaux"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "San Juan",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "le gouvernement de l'île",
+   "piege": "nom très répandu : ville d'Argentine, fête de la Saint-Jean et bien d'autres"
+  },
+  {
+   "mot": "La Fortaleza",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouverneur",
+   "piege": "aussi « la forteresse » en général, des clubs et des stades"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "San Juan",
+   "langues": [
+    "es"
+   ],
+   "sens": "province et ville d'Argentine",
+   "ecarte_si": [
+    "Argentina",
+    "sanjuanino",
+    "Cuyo",
+    "Mendoza",
+    "gobernador de San Juan"
+   ],
+   "garde_si": [
+    "Puerto Rico",
+    "boricua",
+    "LUMA",
+    "La Fortaleza"
+   ]
+  },
+  {
+   "mot": "San Juan",
+   "langues": [
+    "es"
+   ],
+   "sens": "fête de la Saint-Jean, hogueras et feux",
+   "ecarte_si": [
+    "noche de San Juan",
+    "hogueras",
+    "Alicante",
+    "fiestas",
+    "playa"
+   ],
+   "garde_si": [
+    "Puerto Rico",
+    "boricua",
+    "LUMA",
+    "La Fortaleza"
+   ]
+  },
+  {
+   "mot": "San Juan",
+   "langues": [
+    "en"
+   ],
+   "sens": "îles San Juan de l'État de Washington, Colorado et Texas",
+   "ecarte_si": [
+    "San Juan Islands",
+    "Colorado",
+    "New Mexico",
+    "San Juan County",
+    "orcas"
+   ],
+   "garde_si": [
+    "Puerto Rico",
+    "boricua",
+    "LUMA",
+    "La Fortaleza"
+   ]
+  },
+  {
+   "mot": "Puerto Rico",
+   "langues": [
+    "es"
+   ],
+   "sens": "villes et communes d'Argentine, de Colombie, de Bolivie et des Canaries",
+   "ecarte_si": [
+    "Misiones",
+    "Caquetá",
+    "Meta",
+    "Pando",
+    "Mogán",
+    "Gran Canaria"
+   ],
+   "garde_si": [
+    "San Juan",
+    "boricua",
+    "LUMA",
+    "La Fortaleza"
+   ]
+  },
+  {
+   "mot": "Puerto Rico",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "jeu de société",
+   "ecarte_si": [
+    "board game",
+    "Brettspiel",
+    "expansion",
+    "Catan"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Porto Rico",
+   "langues": [
+    "pt"
+   ],
+   "sens": "café et lieux au Brésil",
+   "ecarte_si": [
+    "Paraná",
+    "café",
+    "bairro",
+    "cafeteria"
+   ],
+   "garde_si": [
+    "San Juan",
+    "Puerto Rico",
+    "boricua",
+    "LUMA"
+   ]
+  },
+  {
+   "mot": "Puerto Rican",
+   "langues": [
+    "en"
+   ],
+   "sens": "parade ou habitants à New York et en Floride",
+   "ecarte_si": [
+    "parade",
+    "Bronx",
+    "Orlando",
+    "Chicago"
+   ],
+   "garde_si": [
+    "San Juan",
+    "Vieques",
+    "Puerto Rico",
+    "boricua"
+   ]
+  },
+  {
+   "mot": "Ponce",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "sens": "nom de famille et explorateur",
+   "ecarte_si": [
+    "León",
+    "actor",
+    "Ponce de Leon Avenue",
+    "Atlanta"
+   ],
+   "garde_si": [
+    "Puerto Rico",
+    "municipio",
+    "boricua",
+    "LUMA"
+   ]
+  },
+  {
+   "mot": "Carolina",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "États de Caroline du Nord et du Sud, ou prénom",
+   "ecarte_si": [
+    "North Carolina",
+    "South Carolina",
+    "Panthers",
+    "Hurricanes"
+   ],
+   "garde_si": [
+    "Puerto Rico",
+    "aeropuerto",
+    "boricua",
+    "LUMA"
+   ]
+  },
+  {
+   "mot": "PR",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "relations publiques, Paraná au Brésil ou demande de fusion de code",
+   "ecarte_si": [
+    "public relations",
+    "Paraná",
+    "Curitiba",
+    "pull request",
+    "agency",
+    "permanent residency"
+   ],
+   "garde_si": [
+    "Puerto Rico",
+    "San Juan",
+    "boricua",
+    "LUMA"
+   ]
+  },
+  {
+   "mot": "Culebra",
+   "langues": [
+    "es"
+   ],
+   "sens": "serpent, ou le Corte Culebra du canal de Panama",
+   "ecarte_si": [
+    "serpiente",
+    "mordedura",
+    "Corte Culebra",
+    "Canal de Panamá"
+   ],
+   "garde_si": [
+    "Vieques",
+    "Puerto Rico",
+    "boricua",
+    "LUMA"
+   ]
+  }
+ ],
+ "voisins": [
+  "US",
+  "DO",
+  "VI",
+  "CR"
+ ],
+ "a_part": [
+  "le reggaeton et les concerts",
+  "la boxe et le base-ball",
+  "les concours de beauté",
+  "les vacances et les croisières",
+  "les ouragans comme météo"
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "code": "GT",
+ "surs": [
+  {
+   "mot": "Quetzaltenango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Huehuetenango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Chimaltenango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Alta Verapaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Baja Verapaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Totonicapán",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Sololá",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Suchitepéquez",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Retalhuleu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Escuintla",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Sacatepéquez",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Puerto Barrios",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port de la côte caraïbe"
+  },
+  {
+   "mot": "Puerto Quetzal",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port du Pacifique"
+  },
+  {
+   "mot": "Banguat",
+   "langues": [
+    "es"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Movimiento Semilla",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Ciudad de Guatemala",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Guatemala City",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "غواتيمالا سيتي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Гватемала-Сити",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "危地马拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ciudad de Guatemala",
+   "langues": [
+    "es"
+   ],
+   "sens": "le gouvernement guatémaltèque",
+   "piege": "souvent le simple lieu d'un événement"
+  },
+  {
+   "mot": "Palacio Nacional de la Cultura",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence guatémaltèque",
+   "piege": "aussi un lieu de visite et de concerts"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Guatemala",
+   "langues": [
+    "es"
+   ],
+   "sens": "quartiers, rues et places d'autres pays portant ce nom",
+   "ecarte_si": [
+    "calle Guatemala",
+    "plaza Guatemala",
+    "Palermo",
+    "avenida",
+    "barrio"
+   ],
+   "garde_si": [
+    "Congreso",
+    "CICIG",
+    "quetzal",
+    "Ciudad de Guatemala"
+   ]
+  },
+  {
+   "mot": "Guatepeor",
+   "langues": [
+    "es"
+   ],
+   "sens": "jeu de mots « de Guatemala a Guatepeor », qui veut dire de mal en pis",
+   "ecarte_si": [
+    "de Guatemala a",
+    "salir de",
+    "refrán",
+    "dicho"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "quetzal",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "l'oiseau, ou la monnaie citée hors contexte",
+   "ecarte_si": [
+    "bird",
+    "oiseau",
+    "Vogel",
+    "ave",
+    "plumas",
+    "Costa Rica"
+   ],
+   "garde_si": [
+    "tipo de cambio",
+    "Banguat",
+    "Ciudad de Guatemala",
+    "departamento"
+   ]
+  },
+  {
+   "mot": "Antigua",
+   "langues": [
+    "*"
+   ],
+   "sens": "la ville d'Antigua Guatemala, ou le pays Antigua-et-Barbuda, ou « ancienne » en espagnol et portugais",
+   "ecarte_si": [
+    "Barbuda",
+    "St. John's",
+    "cricket",
+    "la antigua",
+    "antigua fábrica"
+   ],
+   "garde_si": [
+    "Sacatepéquez",
+    "Antigua Guatemala",
+    "Ciudad de Guatemala",
+    "departamento"
+   ]
+  },
+  {
+   "mot": "Izabal",
+   "langues": [
+    "es"
+   ],
+   "sens": "nom de famille basque",
+   "ecarte_si": [
+    "diputado vasco",
+    "Navarra",
+    "Euskadi",
+    "Gipuzkoa"
+   ],
+   "garde_si": [
+    "Puerto Barrios",
+    "Livingston",
+    "departamento",
+    "Ciudad de Guatemala"
+   ]
+  },
+  {
+   "mot": "Flores",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "fleurs, patronyme, île d'Indonésie ou des Açores",
+   "ecarte_si": [
+    "Indonesia",
+    "gempa",
+    "Açores",
+    "Azores",
+    "flores para",
+    "ramo"
+   ],
+   "garde_si": [
+    "Petén",
+    "Tikal",
+    "Ciudad de Guatemala",
+    "departamento"
+   ]
+  },
+  {
+   "mot": "Santa Rosa",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "villes du même nom en Californie, au Brésil, en Argentine et fête religieuse",
+   "ecarte_si": [
+    "California",
+    "Sonoma",
+    "La Pampa",
+    "Rio Grande do Sul",
+    "tormenta de Santa Rosa"
+   ],
+   "garde_si": [
+    "Cuilapa",
+    "departamento de Santa Rosa",
+    "Ciudad de Guatemala",
+    "departamento"
+   ]
+  }
+ ],
+ "voisins": [
+  "MX",
+  "HN",
+  "SV",
+  "BZ"
+ ],
+ "a_part": [
+  "les sites mayas et Tikal",
+  "les volcans et le tourisme",
+  "le café et la gastronomie",
+  "le football local",
+  "la semaine sainte d'Antigua"
+ ]
+}

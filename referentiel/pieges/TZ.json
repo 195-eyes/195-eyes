@@ -1,0 +1,439 @@
+{
+ "code": "TZ",
+ "surs": [
+  {
+   "mot": "Dodoma",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "دودوما",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Додома",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "多多马",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Arusha",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "de",
+    "pt"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Mwanza",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du lac"
+  },
+  {
+   "mot": "Mbeya",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Morogoro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kigoma",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Shinyanga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Mtwara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Geita",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région aurifère"
+  },
+  {
+   "mot": "Chadema",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti d'opposition"
+  },
+  {
+   "mot": "Chama cha Mapinduzi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Bagamoyo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et projet de port"
+  },
+  {
+   "mot": "Taifa Stars",
+   "langues": [
+    "sw",
+    "en"
+   ],
+   "quoi": "équipe nationale de football"
+  },
+  {
+   "mot": "تنزانيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Танзания",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "坦桑尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Tansania",
+   "langues": [
+    "de",
+    "sw"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Dodoma",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement tanzanien",
+   "piege": ""
+  },
+  {
+   "mot": "Dar es Salaam",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement tanzanien, dans les textes anciens ou par habitude",
+   "piege": "n'est plus la capitale officielle ; nom proche de Brunei Darussalam"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "دار السلام",
+   "langues": [
+    "ar"
+   ],
+   "sens": "« demeure de la paix » : paradis, surnom de Bagdad, Brunei Darussalam, noms de mosquées, d'écoles et de quartiers",
+   "ecarte_si": [
+    "بغداد",
+    "بروناي",
+    "مسجد",
+    "مدرسة",
+    "حي دار السلام",
+    "الجنة",
+    "جمعية"
+   ],
+   "garde_si": [
+    "تنزانيا",
+    "دودوما",
+    "زنجبار",
+    "أروشا"
+   ]
+  },
+  {
+   "mot": "Darussalam",
+   "langues": [
+    "en",
+    "id",
+    "ms"
+   ],
+   "sens": "Brunei Darussalam, et écoles ou mosquées indonésiennes",
+   "ecarte_si": [
+    "Brunei",
+    "pesantren",
+    "masjid",
+    "yayasan",
+    "sultan",
+    "Aceh"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Dodoma",
+    "Zanzibar",
+    "Tanzanie"
+   ]
+  },
+  {
+   "mot": "Zanzibar",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "it",
+    "de",
+    "ru"
+   ],
+   "sens": "archipel tanzanien, mais aussi noms de bars, parfums, chansons et plantes",
+   "ecarte_si": [
+    "bar",
+    "restaurant",
+    "parfum",
+    "gem",
+    "chanson",
+    "club",
+    "Zamioculcas"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Tanzanie",
+    "Stone Town",
+    "Pemba"
+   ]
+  },
+  {
+   "mot": "Kilimandjaro",
+   "langues": [
+    "*"
+   ],
+   "sens": "café, bière, sommet cité pour des ascensions d'étrangers, noms de films et de salles",
+   "ecarte_si": [
+    "café",
+    "bière",
+    "neiges du",
+    "expedition",
+    "charity climb",
+    "salle",
+    "coffee"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Tanzanie",
+    "Moshi",
+    "parc national"
+   ]
+  },
+  {
+   "mot": "Tanga",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "sous-vêtement ; Tanga est aussi un port tanzanien",
+   "ecarte_si": [
+    "bikini",
+    "lingerie",
+    "culotte",
+    "maillot",
+    "moda",
+    "Unterwäsche"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Tanzanie",
+    "oléoduc",
+    "EACOP"
+   ]
+  },
+  {
+   "mot": "CCM",
+   "langues": [
+    "en",
+    "fr",
+    "zh",
+    "it"
+   ],
+   "sens": "équipementier de hockey, contrôle continu et autres sigles",
+   "ecarte_si": [
+    "hockey",
+    "skates",
+    "patins",
+    "Bauer",
+    "crosse",
+    "Critical Care"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Dodoma",
+    "Zanzibar",
+    "party"
+   ]
+  },
+  {
+   "mot": "Serengeti",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de lunettes, nom de parcs et de lotissements ailleurs",
+   "ecarte_si": [
+    "sunglasses",
+    "lunettes",
+    "Serengeti-Park",
+    "Hodenhagen",
+    "resort"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Tanzanie",
+    "migration",
+    "Maasai"
+   ]
+  },
+  {
+   "mot": "tanzanite",
+   "langues": [
+    "*"
+   ],
+   "sens": "pierre précieuse et couleur, dans des articles de mode ou de produits",
+   "ecarte_si": [
+    "ring",
+    "bague",
+    "jewellery",
+    "Galaxy",
+    "colour",
+    "coloris"
+   ],
+   "garde_si": [
+    "mine",
+    "Mererani",
+    "Arusha",
+    "Tanzania"
+   ]
+  },
+  {
+   "mot": "Tasmania",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "de",
+    "id"
+   ],
+   "sens": "île australienne, confusion fréquente",
+   "ecarte_si": [
+    "Hobart",
+    "Australia",
+    "Launceston",
+    "devil"
+   ],
+   "garde_si": [
+    "Dodoma",
+    "Zanzibar",
+    "Tanzania",
+    "Tanzanie"
+   ]
+  },
+  {
+   "mot": "Pemba",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du Mozambique ; aussi une île de Zanzibar",
+   "ecarte_si": [
+    "Cabo Delgado",
+    "Mozambique",
+    "Moçambique",
+    "jihadistes",
+    "Maputo"
+   ],
+   "garde_si": [
+    "Zanzibar",
+    "Tanzania",
+    "Tanzanie",
+    "Dodoma"
+   ]
+  },
+  {
+   "mot": "Ikulu",
+   "langues": [
+    "sw"
+   ],
+   "sens": "palais présidentiel en swahili, employé aussi au Kenya et dans des noms de lieux au Nigeria",
+   "ecarte_si": [
+    "Kenya",
+    "Nairobi",
+    "Kaduna",
+    "Abuja"
+   ],
+   "garde_si": [
+    "Tanzania",
+    "Dodoma",
+    "Zanzibar",
+    "Tanzanie"
+   ]
+  }
+ ],
+ "voisins": [
+  "KE",
+  "UG",
+  "RW",
+  "BI",
+  "ZM",
+  "MW",
+  "MZ",
+  "CD"
+ ],
+ "a_part": [
+  "safaris et ascensions du Kilimandjaro",
+  "séjours à Zanzibar",
+  "musique bongo flava",
+  "athlétisme"
+ ]
+}

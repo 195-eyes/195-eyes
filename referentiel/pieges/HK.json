@@ -1,0 +1,339 @@
+{
+ "code": "HK",
+ "surs": [
+  {
+   "mot": "Hongkong",
+   "langues": [
+    "de",
+    "fr",
+    "id",
+    "es"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "香港",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "홍콩",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "هونغ كونغ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Гонконг",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "ฮ่องกง",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Kowloon",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Legco",
+   "langues": [
+    "en"
+   ],
+   "quoi": "conseil législatif"
+  },
+  {
+   "mot": "立法會",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "conseil législatif"
+  },
+  {
+   "mot": "行政長官",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "chef de l'exécutif"
+  },
+  {
+   "mot": "Hang Seng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "恒生指数",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "indice boursier"
+  },
+  {
+   "mot": "Cathay Pacific",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "港府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement du territoire"
+  },
+  {
+   "mot": "HKSAR",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région administrative"
+  },
+  {
+   "mot": "Tsim Sha Tsui",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Lantau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "MTR Corporation",
+   "langues": [
+    "en"
+   ],
+   "quoi": "métro"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "港府",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le gouvernement de Hong Kong",
+   "piege": ""
+  },
+  {
+   "mot": "Tamar",
+   "langues": [
+    "en"
+   ],
+   "sens": "le siège du gouvernement",
+   "piege": "Tamar est aussi un prénom et une rivière d'Angleterre et de Tasmanie"
+  },
+  {
+   "mot": "中环",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le quartier des affaires et du pouvoir",
+   "piege": "Aussi le nom d'un périphérique à Shanghai"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "港",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "le port, et abréviation de Hong Kong",
+   "ecarte_si": [
+    "港口",
+    "空港",
+    "港湾",
+    "漁港",
+    "入港",
+    "寄港",
+    "港区",
+    "神戸港"
+   ],
+   "garde_si": [
+    "港府",
+    "港股",
+    "港人",
+    "港警",
+    "中港",
+    "香港"
+   ]
+  },
+  {
+   "mot": "Hong Kong flu",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "grippe de 1968",
+   "ecarte_si": [
+    "grippe",
+    "flu",
+    "pandemic",
+    "1968",
+    "virus",
+    "historia"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Hong Kong",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "plats, quartiers et restaurants d'autres villes",
+   "ecarte_si": [
+    "restaurant",
+    "café style",
+    "Little Hong Kong",
+    "takeaway",
+    "Hong Kong Fooey",
+    "recipe"
+   ],
+   "garde_si": [
+    "government",
+    "police",
+    "court",
+    "Legco"
+   ]
+  },
+  {
+   "mot": "King Kong",
+   "langues": [
+    "*"
+   ],
+   "sens": "ressemble au nom, film et surnoms",
+   "ecarte_si": [
+    "film",
+    "gorilla",
+    "Godzilla",
+    "cinéma",
+    "movie",
+    "Skull Island"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kong",
+   "langues": [
+    "da",
+    "no",
+    "de"
+   ],
+   "sens": "« roi » en danois et norvégien, nom de famille répandu",
+   "ecarte_si": [
+    "Kongen",
+    "konge",
+    "Donkey Kong",
+    "Nintendo"
+   ],
+   "garde_si": [
+    "Hongkong",
+    "Legco",
+    "Peking",
+    "Kina"
+   ]
+  },
+  {
+   "mot": "Victoria Harbour",
+   "langues": [
+    "en"
+   ],
+   "sens": "port du même nom au Canada et en Australie",
+   "ecarte_si": [
+    "British Columbia",
+    "Ontario",
+    "Melbourne",
+    "Docklands",
+    "Australia"
+   ],
+   "garde_si": [
+    "Hong Kong",
+    "Kowloon",
+    "Legco",
+    "Central"
+   ]
+  },
+  {
+   "mot": "Central",
+   "langues": [
+    "en"
+   ],
+   "sens": "quartier des affaires, mot très courant",
+   "ecarte_si": [
+    "central bank",
+    "Central Asia",
+    "station",
+    "Central Coast",
+    "Central Park"
+   ],
+   "garde_si": [
+    "Hong Kong",
+    "Legco",
+    "Admiralty",
+    "Kowloon"
+   ]
+  },
+  {
+   "mot": "九龙",
+   "langues": [
+    "zh"
+   ],
+   "sens": "fleuve Jiulong, district de Chongqing, neuf dragons",
+   "ecarte_si": [
+    "九龙坡",
+    "九龙江",
+    "九龙壁",
+    "重庆",
+    "福建",
+    "漳州"
+   ],
+   "garde_si": [
+    "香港",
+    "油尖旺",
+    "港铁",
+    "港府"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "MO",
+  "TW"
+ ],
+ "a_part": [
+  "le cinéma et la cantopop",
+  "le tournoi de rugby à sept",
+  "les courses hippiques",
+  "la gastronomie"
+ ]
+}

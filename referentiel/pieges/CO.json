@@ -1,0 +1,494 @@
+{
+ "code": "CO",
+ "surs": [
+  {
+   "mot": "Barranquilla",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Bucaramanga",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Cúcuta",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "ville frontière avec le Venezuela"
+  },
+  {
+   "mot": "Cartagena de Indias",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Cundinamarca",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "département de la capitale"
+  },
+  {
+   "mot": "Chocó",
+   "langues": [
+    "es"
+   ],
+   "quoi": "département du Pacifique"
+  },
+  {
+   "mot": "Caquetá",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "département amazonien"
+  },
+  {
+   "mot": "Guaviare",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "département"
+  },
+  {
+   "mot": "Barrancabermeja",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "Magdalena Medio",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Ecopetrol",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Clan del Golfo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "it",
+    "de"
+   ],
+   "quoi": "groupe armé et criminel"
+  },
+  {
+   "mot": "Pacto Histórico",
+   "langues": [
+    "es"
+   ],
+   "quoi": "coalition politique"
+  },
+  {
+   "mot": "Registraduría",
+   "langues": [
+    "es"
+   ],
+   "quoi": "organisme électoral"
+  },
+  {
+   "mot": "peso colombiano",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "波哥大",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بوغوتا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Богота",
+   "langues": [
+    "ru",
+    "uk",
+    "bg",
+    "sr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "コロンビア政府",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "gouvernement colombien"
+  },
+  {
+   "mot": "哥伦比亚政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement colombien"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bogotá",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement colombien",
+   "piege": "Bogota est aussi une petite ville du New Jersey ; la « déclaration de Bogotá » peut concerner plusieurs pays"
+  },
+  {
+   "mot": "Casa de Nariño",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "la présidence colombienne",
+   "piege": "Nariño seul est un département et un nom de famille"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Columbia",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "université de New York, villes et marque américaines",
+   "ecarte_si": [
+    "University",
+    "South Carolina",
+    "Missouri",
+    "Sportswear",
+    "Pictures",
+    "NASA shuttle",
+    "District of Columbia",
+    "Records"
+   ],
+   "garde_si": [
+    "Bogota",
+    "Medellin",
+    "Petro government",
+    "FARC",
+    "Cali cartel"
+   ]
+  },
+  {
+   "mot": "British Columbia",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "province du Canada",
+   "ecarte_si": [
+    "Vancouver",
+    "Victoria",
+    "Canada",
+    "Ottawa",
+    "wildfire",
+    "BC Ferries"
+   ],
+   "garde_si": [
+    "Bogota",
+    "Medellin",
+    "Caracas",
+    "Colombian"
+   ]
+  },
+  {
+   "mot": "哥伦比亚大学",
+   "langues": [
+    "zh"
+   ],
+   "sens": "université Columbia de New York",
+   "ecarte_si": [
+    "纽约",
+    "学生",
+    "抗议",
+    "教授",
+    "美国",
+    "校园"
+   ],
+   "garde_si": [
+    "波哥大",
+    "麦德林",
+    "总统府",
+    "游击队"
+   ]
+  },
+  {
+   "mot": "كولومبيا البريطانية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "Colombie-Britannique, au Canada",
+   "ecarte_si": [
+    "كندا",
+    "فانكوفر",
+    "حرائق",
+    "أوتاوا"
+   ],
+   "garde_si": [
+    "بوغوتا",
+    "ميديلين",
+    "الحدود",
+    "المتمردين"
+   ]
+  },
+  {
+   "mot": "Колумбийский университет",
+   "langues": [
+    "ru"
+   ],
+   "sens": "université Columbia",
+   "ecarte_si": [
+    "Нью-Йорк",
+    "студенты",
+    "протесты",
+    "профессор"
+   ],
+   "garde_si": [
+    "Богота",
+    "Медельин",
+    "президент Колумбии",
+    "повстанцы"
+   ]
+  },
+  {
+   "mot": "Cartagena",
+   "langues": [
+    "es",
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "Carthagène en Espagne, port et base navale",
+   "ecarte_si": [
+    "Murcia",
+    "España",
+    "Navantia",
+    "Región de Murcia",
+    "Spain",
+    "Cartago"
+   ],
+   "garde_si": [
+    "de Indias",
+    "Caribe",
+    "Bolívar",
+    "Colombia",
+    "Barranquilla"
+   ]
+  },
+  {
+   "mot": "Medellín",
+   "langues": [
+    "es"
+   ],
+   "sens": "village d'Estrémadure ou ville de Cebu, aux Philippines",
+   "ecarte_si": [
+    "Badajoz",
+    "Extremadura",
+    "Cebu",
+    "teatro romano"
+   ],
+   "garde_si": [
+    "Antioquia",
+    "Colombia",
+    "paisa",
+    "Bogotá",
+    "comunas"
+   ]
+  },
+  {
+   "mot": "Antioquía",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "Antioche, en Turquie ou dans la Bible",
+   "ecarte_si": [
+    "Turquía",
+    "terremoto",
+    "Siria",
+    "Biblia",
+    "apóstol",
+    "Hatay"
+   ],
+   "garde_si": [
+    "Medellín",
+    "gobernador",
+    "Colombia",
+    "Urabá"
+   ]
+  },
+  {
+   "mot": "Cali",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it",
+    "tr"
+   ],
+   "sens": "Californie en abrégé, prénom ou mot ordinaire",
+   "ecarte_si": [
+    "California",
+    "Cali Bash",
+    "Sacramento",
+    "calibre",
+    "Cali girl"
+   ],
+   "garde_si": [
+    "Valle del Cauca",
+    "Colombia",
+    "Buenaventura",
+    "Jamundí"
+   ]
+  },
+  {
+   "mot": "Córdoba",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "Córdoba en Espagne ou en Argentine",
+   "ecarte_si": [
+    "Mezquita",
+    "Andalucía",
+    "Argentina",
+    "Talleres",
+    "Belgrano",
+    "Villa María"
+   ],
+   "garde_si": [
+    "Montería",
+    "Colombia",
+    "Sucre",
+    "Urabá"
+   ]
+  },
+  {
+   "mot": "Amazonas",
+   "langues": [
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "État du Brésil, fleuve ou département partagé",
+   "ecarte_si": [
+    "Manaus",
+    "Brasil",
+    "Pará",
+    "Loreto",
+    "Perú",
+    "Venezuela"
+   ],
+   "garde_si": [
+    "Leticia",
+    "Colombia",
+    "Gobernación",
+    "Bogotá"
+   ]
+  },
+  {
+   "mot": "Colombo",
+   "langues": [
+    "en",
+    "fr",
+    "it",
+    "pt",
+    "es",
+    "de"
+   ],
+   "sens": "capitale du Sri Lanka, nom de famille, colombo antillais",
+   "ecarte_si": [
+    "Sri Lanka",
+    "rupee",
+    "Tamil",
+    "poulet",
+    "recette",
+    "Cristoforo"
+   ],
+   "garde_si": [
+    "Bogota",
+    "Colombie",
+    "Medellin",
+    "Farc"
+   ]
+  }
+ ],
+ "voisins": [
+  "VE",
+  "EC",
+  "PE",
+  "PA",
+  "BR"
+ ],
+ "a_part": [
+  "le café colombien",
+  "les cyclistes colombiens",
+  "la cumbia et le vallenato",
+  "l'équipe de football",
+  "les séries sur les narcotrafiquants",
+  "le tourisme à Carthagène"
+ ]
+}

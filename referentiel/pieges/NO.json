@@ -1,0 +1,431 @@
+{
+ "code": "NO",
+ "surs": [
+  {
+   "mot": "Stortinget",
+   "langues": [
+    "no",
+    "sv",
+    "da"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Storting",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Trondheim",
+   "langues": [
+    "no",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Stavanger",
+   "langues": [
+    "no",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "capitale du pétrole"
+  },
+  {
+   "mot": "Tromsø",
+   "langues": [
+    "no",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "ville arctique"
+  },
+  {
+   "mot": "Kirkenes",
+   "langues": [
+    "no",
+    "en",
+    "de",
+    "ru"
+   ],
+   "quoi": "ville frontière avec la Russie"
+  },
+  {
+   "mot": "Finnmark",
+   "langues": [
+    "no",
+    "en",
+    "de"
+   ],
+   "quoi": "région du Grand Nord"
+  },
+  {
+   "mot": "Lofoten",
+   "langues": [
+    "no",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Norges Bank",
+   "langues": [
+    "no",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Equinor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière publique"
+  },
+  {
+   "mot": "Statkraft",
+   "langues": [
+    "*"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "Stortingsvalget",
+   "langues": [
+    "no"
+   ],
+   "quoi": "élections législatives"
+  },
+  {
+   "mot": "Fremskrittspartiet",
+   "langues": [
+    "no"
+   ],
+   "quoi": "parti du Progrès"
+  },
+  {
+   "mot": "Sámediggi",
+   "langues": [
+    "se",
+    "no"
+   ],
+   "quoi": "Parlement sami de Norvège"
+  },
+  {
+   "mot": "Regjeringen i Oslo",
+   "langues": [
+    "no"
+   ],
+   "quoi": "le gouvernement"
+  },
+  {
+   "mot": "Norsk rikskringkasting",
+   "langues": [
+    "no"
+   ],
+   "quoi": "audiovisuel public"
+  },
+  {
+   "mot": "Норвегия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "挪威",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "ノルウェー",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "النرويج",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Νορβηγία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Oljefondet",
+   "langues": [
+    "no"
+   ],
+   "quoi": "fonds souverain"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Oslo",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement norvégien",
+   "piege": "les accords d'Oslo entre Israéliens et Palestiniens, et une ville du Minnesota"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Oslo",
+   "langues": [
+    "*"
+   ],
+   "sens": "les accords d'Oslo sur le Proche-Orient",
+   "ecarte_si": [
+    "accords",
+    "Accords",
+    "Palestinian",
+    "Israel",
+    "اتفاق",
+    "اتفاقيات",
+    "Gaza",
+    "Cisjordanie",
+    "PLO"
+   ],
+   "garde_si": [
+    "Storting",
+    "Norwegian",
+    "norvégien",
+    "fjord",
+    "Norway"
+   ]
+  },
+  {
+   "mot": "Norway",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes nommées Norway aux États-Unis",
+   "ecarte_si": [
+    "Maine",
+    "Michigan",
+    "Iowa",
+    "county",
+    "high school",
+    "township",
+    "Wisconsin"
+   ],
+   "garde_si": [
+    "Oslo",
+    "Storting",
+    "Norwegian",
+    "fjord",
+    "NATO",
+    "Arctic"
+   ]
+  },
+  {
+   "mot": "Norwegian",
+   "langues": [
+    "en"
+   ],
+   "sens": "la compagnie de croisières et la compagnie aérienne",
+   "ecarte_si": [
+    "cruise",
+    "Cruise Line",
+    "ship",
+    "passengers",
+    "flights",
+    "airline",
+    "shares",
+    "itinerary"
+   ],
+   "garde_si": [
+    "government",
+    "Oslo",
+    "Storting",
+    "army",
+    "prime minister"
+   ]
+  },
+  {
+   "mot": "Norwegian Wood",
+   "langues": [
+    "en",
+    "ja",
+    "zh"
+   ],
+   "sens": "titre d'une chanson et d'un roman",
+   "ecarte_si": [
+    "novel",
+    "song",
+    "roman",
+    "film",
+    "album",
+    "chanson",
+    "小説"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Norfolk",
+   "langues": [
+    "*"
+   ],
+   "sens": "comté anglais et ville de Virginie, proche dans la forme",
+   "ecarte_si": [
+    "England",
+    "Virginia",
+    "naval",
+    "Norwich",
+    "county",
+    "island"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "omelette norvégienne",
+   "langues": [
+    "fr"
+   ],
+   "sens": "un dessert",
+   "ecarte_si": [
+    "recette",
+    "dessert",
+    "meringue",
+    "glace",
+    "pâtissier",
+    "cuisine"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "nórdico",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "« nordique », qui désigne aussi un duvet ou le ski",
+   "ecarte_si": [
+    "edredón",
+    "esquí",
+    "walking",
+    "saco",
+    "cama",
+    "mitología"
+   ],
+   "garde_si": [
+    "Noruega",
+    "Oslo",
+    "Storting",
+    "noruego"
+   ]
+  },
+  {
+   "mot": "Bergen",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville norvégienne, mais aussi un comté du New Jersey et « montagnes » en néerlandais et en allemand",
+   "ecarte_si": [
+    "New Jersey",
+    "County",
+    "Bergen-Belsen",
+    "Hackensack",
+    "Op Zoom",
+    "bergen en dalen",
+    "prosecutor"
+   ],
+   "garde_si": [
+    "Norway",
+    "Norwegen",
+    "Norvège",
+    "Vestland",
+    "fjord",
+    "Norwegian"
+   ]
+  },
+  {
+   "mot": "Nordland",
+   "langues": [
+    "no",
+    "de"
+   ],
+   "sens": "région norvégienne, mais nom courant d'entreprises et de navires allemands",
+   "ecarte_si": [
+    "GmbH",
+    "Reederei",
+    "Hotel",
+    "Werft",
+    "Verein",
+    "Siedlung",
+    "Fregatte"
+   ],
+   "garde_si": [
+    "Bodø",
+    "Lofoten",
+    "Norwegen",
+    "fylke",
+    "Norge"
+   ]
+  },
+  {
+   "mot": "norge",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "marque et prénom, et nom ancien d'un réfrigérateur",
+   "ecarte_si": [
+    "frigorífico",
+    "électroménager",
+    "marque",
+    "lavadora",
+    "refrigerador",
+    "señor"
+   ],
+   "garde_si": [
+    "Norway",
+    "Noreg",
+    "Stortinget",
+    "Oslo",
+    "regjeringen"
+   ]
+  }
+ ],
+ "voisins": [
+  "SE",
+  "DK",
+  "IS",
+  "FI"
+ ],
+ "a_part": [
+  "le ski de fond, le biathlon et le saut à ski",
+  "le football et les échecs",
+  "les fjords, les aurores boréales et les croisières",
+  "le saumon d'élevage en cuisine",
+  "les romans policiers",
+  "le prix de la paix remis à Oslo"
+ ]
+}

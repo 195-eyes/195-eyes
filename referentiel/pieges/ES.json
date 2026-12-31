@@ -1,0 +1,515 @@
+{
+ "code": "ES",
+ "surs": [
+  {
+   "mot": "Moncloa",
+   "langues": [
+    "es"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Palacio de la Zarzuela",
+   "langues": [
+    "es"
+   ],
+   "quoi": "résidence du roi"
+  },
+  {
+   "mot": "Comunidad Valenciana",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Castilla-La Mancha",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Castilla y León",
+   "langues": [
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Extremadura",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Euskadi",
+   "langues": [
+    "es",
+    "eu",
+    "fr"
+   ],
+   "quoi": "Pays basque espagnol"
+  },
+  {
+   "mot": "Generalitat de Catalunya",
+   "langues": [
+    "ca",
+    "es"
+   ],
+   "quoi": "gouvernement catalan"
+  },
+  {
+   "mot": "Xunta de Galicia",
+   "langues": [
+    "es",
+    "gl"
+   ],
+   "quoi": "gouvernement galicien"
+  },
+  {
+   "mot": "Alicante",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gipuzkoa",
+   "langues": [
+    "es",
+    "eu"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Bilbao",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "PSOE",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti socialiste"
+  },
+  {
+   "mot": "Unidas Podemos",
+   "langues": [
+    "es"
+   ],
+   "quoi": "coalition de partis"
+  },
+  {
+   "mot": "Renfe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Adif",
+   "langues": [
+    "es"
+   ],
+   "quoi": "gestionnaire du rail"
+  },
+  {
+   "mot": "الحكومة الإسبانية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "gouvernement espagnol"
+  },
+  {
+   "mot": "加泰罗尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Catalogne"
+  },
+  {
+   "mot": "Каталония",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Catalogne"
+  },
+  {
+   "mot": "Канарские острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "îles Canaries"
+  },
+  {
+   "mot": "جزر الكناري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "îles Canaries"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Madrid",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement espagnol",
+   "piege": "la région de Madrid, le Real Madrid ou l'Atlético"
+  },
+  {
+   "mot": "Moncloa",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "sens": "le Premier ministre et son gouvernement",
+   "piege": "quartier de Madrid"
+  },
+  {
+   "mot": "Zarzuela",
+   "langues": [
+    "es"
+   ],
+   "sens": "le roi et la maison royale",
+   "piege": "la zarzuela est aussi un genre d'opérette et un plat de poisson"
+  },
+  {
+   "mot": "Ferraz",
+   "langues": [
+    "es"
+   ],
+   "sens": "la direction du parti socialiste",
+   "piege": "nom de famille courant au Portugal et au Brésil"
+  },
+  {
+   "mot": "Génova",
+   "langues": [
+    "es"
+   ],
+   "sens": "la direction du Parti populaire",
+   "piege": "Génova est aussi la ville de Gênes en Italie"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Real Madrid",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club de football et de basket",
+   "ecarte_si": [
+    "Champions League",
+    "fichaje",
+    "gol",
+    "match",
+    "EuroLeague",
+    "Bernabéu",
+    "liga"
+   ],
+   "garde_si": [
+    "Gobierno",
+    "Moncloa",
+    "Congreso",
+    "government"
+   ]
+  },
+  {
+   "mot": "Santiago de Compostela",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "ville espagnole, mais Santiago seul désigne surtout le Chili",
+   "ecarte_si": [
+    "Chile",
+    "La Moneda",
+    "Santiago del Estero",
+    "República Dominicana",
+    "Santiago de Cuba"
+   ],
+   "garde_si": [
+    "Galicia",
+    "Xunta",
+    "España",
+    "Espanha"
+   ]
+  },
+  {
+   "mot": "Córdoba",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville et province d'Argentine, monnaie du Nicaragua",
+   "ecarte_si": [
+    "Argentina",
+    "cordobés argentino",
+    "Nicaragua",
+    "córdobas",
+    "Llaryora",
+    "Colombia",
+    "Montería"
+   ],
+   "garde_si": [
+    "España",
+    "Andalucía",
+    "Junta",
+    "Mezquita"
+   ]
+  },
+  {
+   "mot": "Valencia",
+   "langues": [
+    "es",
+    "en",
+    "it"
+   ],
+   "sens": "ville du Venezuela, orange, prénom et ville de Californie",
+   "ecarte_si": [
+    "Venezuela",
+    "Carabobo",
+    "California",
+    "Santa Clarita",
+    "orange",
+    "Enner",
+    "Ecuador"
+   ],
+   "garde_si": [
+    "España",
+    "DANA",
+    "Generalitat",
+    "Comunidad Valenciana"
+   ]
+  },
+  {
+   "mot": "Granada",
+   "langues": [
+    "es",
+    "pt",
+    "en",
+    "de"
+   ],
+   "sens": "la Grenade, l'explosif, et la ville du Nicaragua",
+   "ecarte_si": [
+    "explosión",
+    "Nicaragua",
+    "granada de mano",
+    "Caribbean",
+    "St George's",
+    "explodiu"
+   ],
+   "garde_si": [
+    "Andalucía",
+    "Alhambra",
+    "España",
+    "Espanha"
+   ]
+  },
+  {
+   "mot": "Spain",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et lieu-dit",
+   "ecarte_si": [
+    "Mr",
+    "coach",
+    "Port of Spain",
+    "judge",
+    "obituary",
+    "singer"
+   ],
+   "garde_si": [
+    "Madrid",
+    "Spanish",
+    "Sanchez government",
+    "Catalonia"
+   ]
+  },
+  {
+   "mot": "Port of Spain",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "capitale de Trinité-et-Tobago",
+   "ecarte_si": [
+    "Trinidad",
+    "Tobago",
+    "TT",
+    "Caribbean"
+   ],
+   "garde_si": [
+    "Madrid",
+    "Spanish government",
+    "Spain",
+    "España"
+   ]
+  },
+  {
+   "mot": "Spanish Town",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville de Jamaïque",
+   "ecarte_si": [
+    "Jamaica",
+    "St Catherine",
+    "Kingston",
+    "police"
+   ],
+   "garde_si": [
+    "Madrid",
+    "Spain",
+    "Spanish government",
+    "Sanchez government"
+   ]
+  },
+  {
+   "mot": "Spanish flu",
+   "langues": [
+    "en"
+   ],
+   "sens": "la grippe de 1918",
+   "ecarte_si": [
+    "pandemic",
+    "1918",
+    "influenza",
+    "virus",
+    "century"
+   ],
+   "garde_si": [
+    "Madrid",
+    "Spanish government",
+    "Spain",
+    "Sanchez government"
+   ]
+  },
+  {
+   "mot": "西班牙港",
+   "langues": [
+    "zh"
+   ],
+   "sens": "Port-d'Espagne, à Trinité",
+   "ecarte_si": [
+    "特立尼达",
+    "多巴哥",
+    "加勒比",
+    "石油"
+   ],
+   "garde_si": [
+    "马德里",
+    "西班牙政府",
+    "西班牙首相",
+    "桑切斯"
+   ]
+  },
+  {
+   "mot": "Toledo",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "ville de l'Ohio, ville du Brésil et nom de famille",
+   "ecarte_si": [
+    "Ohio",
+    "Paraná",
+    "Alejandro",
+    "expresidente peruano",
+    "Mud Hens",
+    "Lucas County"
+   ],
+   "garde_si": [
+    "Castilla-La Mancha",
+    "España",
+    "Alcázar",
+    "Spain"
+   ]
+  },
+  {
+   "mot": "León",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville du Mexique et du Nicaragua, nom de famille et lion",
+   "ecarte_si": [
+    "Guanajuato",
+    "Nicaragua",
+    "zoo",
+    "felino",
+    "Nuevo León",
+    "Messi"
+   ],
+   "garde_si": [
+    "Castilla y León",
+    "España",
+    "Junta",
+    "Gobierno de España"
+   ]
+  },
+  {
+   "mot": "La Liga",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "le championnat de football",
+   "ecarte_si": [
+    "football",
+    "transfer",
+    "goal",
+    "match",
+    "club"
+   ],
+   "garde_si": [
+    "government",
+    "Moncloa",
+    "parliament",
+    "Spain"
+   ]
+  },
+  {
+   "mot": "İspanyol paça",
+   "langues": [
+    "tr"
+   ],
+   "sens": "objets « espagnols » : coupe de pantalon, cire ou grippe",
+   "ecarte_si": [
+    "pantolon",
+    "moda",
+    "grip",
+    "merdiven"
+   ],
+   "garde_si": [
+    "Madrid",
+    "hükümeti",
+    "Sánchez",
+    "İspanya"
+   ]
+  }
+ ],
+ "voisins": [
+  "PT",
+  "AD",
+  "FR"
+ ],
+ "a_part": [
+  "la Liga et les clubs de football",
+  "la corrida et le flamenco",
+  "la cuisine espagnole",
+  "le tourisme aux Baléares et aux Canaries",
+  "le chemin de Compostelle",
+  "la loterie de Noël"
+ ]
+}

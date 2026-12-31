@@ -1,0 +1,491 @@
+{
+ "code": "SY",
+ "surs": [
+  {
+   "mot": "دمشق",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "حلب",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "إدلب",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "اللاذقية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "دير الزور",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Deir ez-Zor",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Lattaquié",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Latakia Governorate",
+   "langues": [
+    "en"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Idlib",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Tartous",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "السويداء",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "province du sud"
+  },
+  {
+   "mot": "Sweida",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "province du sud"
+  },
+  {
+   "mot": "هيئة تحرير الشام",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "organisation armée puis au pouvoir"
+  },
+  {
+   "mot": "Hayat Tahrir al-Sham",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "organisation armée puis au pouvoir"
+  },
+  {
+   "mot": "الليرة السورية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Damaskus",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Дамаск",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "大马士革",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "叙利亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "דמשק",
+   "langues": [
+    "he"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Şam yönetimi",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le pouvoir syrien"
+  },
+  {
+   "mot": "Suriah",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Qamichli",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville du nord-est"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Damas",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement syrien",
+   "piege": "Damas désigne aussi le tissu damas, le jeu de dames en espagnol et l'acier de Damas"
+  },
+  {
+   "mot": "Damascus",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement syrien",
+   "piege": "acier de Damas, rose de Damas, villes américaines"
+  },
+  {
+   "mot": "دمشق",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement syrien",
+   "piege": ""
+  },
+  {
+   "mot": "Şam",
+   "langues": [
+    "tr"
+   ],
+   "sens": "le gouvernement syrien",
+   "piege": "şam fıstığı veut dire pistache"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Damascus",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes américaines du même nom",
+   "ecarte_si": [
+    "Maryland",
+    "Oregon",
+    "Virginia",
+    "county",
+    "Arkansas",
+    "high school",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Syria",
+    "Syrian",
+    "Damascus Airport",
+    "Umayyad",
+    "Levant"
+   ]
+  },
+  {
+   "mot": "acier de Damas",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "acier à motifs pour les lames",
+   "ecarte_si": [
+    "couteau",
+    "lame",
+    "knife",
+    "blade",
+    "Messer",
+    "forge",
+    "Damaststahl",
+    "cuchillo"
+   ],
+   "garde_si": [
+    "Syrie",
+    "Syria",
+    "Syrien",
+    "Siria"
+   ]
+  },
+  {
+   "mot": "damas",
+   "langues": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "sens": "jeu de dames, tissu ou prune",
+   "ecarte_si": [
+    "tablero",
+    "juego",
+    "tissu",
+    "soie",
+    "prune",
+    "campeonato",
+    "jogo",
+    "seda"
+   ],
+   "garde_si": [
+    "Siria",
+    "Síria",
+    "Syrie",
+    "gobierno sirio"
+   ]
+  },
+  {
+   "mot": "pistache ou friandise de Şam",
+   "langues": [
+    "tr"
+   ],
+   "sens": "pistache et douceurs dites de Damas",
+   "ecarte_si": [
+    "fıstığı",
+    "tatlısı",
+    "baklava",
+    "hasadı",
+    "Gaziantep",
+    "Antep",
+    "tarifi"
+   ],
+   "garde_si": [
+    "Suriye",
+    "Esad",
+    "rejim",
+    "sınır"
+   ]
+  },
+  {
+   "mot": "Aleppo",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "poivre, savon et pin d'Alep",
+   "ecarte_si": [
+    "pepper",
+    "soap",
+    "Seife",
+    "pine",
+    "recipe",
+    "Pfeffer",
+    "flakes",
+    "Alep savon"
+   ],
+   "garde_si": [
+    "Syria",
+    "Syrien",
+    "Syrian",
+    "shelling",
+    "rebels"
+   ]
+  },
+  {
+   "mot": "Palmyra",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes américaines, atoll du Pacifique et palmier",
+   "ecarte_si": [
+    "New York",
+    "Pennsylvania",
+    "Atoll",
+    "Wisconsin",
+    "Missouri",
+    "Virginia",
+    "palm sugar"
+   ],
+   "garde_si": [
+    "Syria",
+    "Syrian",
+    "ruins",
+    "Tadmor",
+    "Islamic State"
+   ]
+  },
+  {
+   "mot": "hamster doré de Syrie",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "animal de compagnie",
+   "ecarte_si": [
+    "hamster",
+    "Goldhamster",
+    "cage",
+    "rongeur",
+    "pet",
+    "mascota",
+    "animalerie"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Golan",
+   "langues": [
+    "*"
+   ],
+   "sens": "plateau occupé et annexé par Israël, revendiqué par la Syrie",
+   "ecarte_si": [
+    "colonie",
+    "settlement",
+    "Katzrin",
+    "vin",
+    "winery",
+    "Druze",
+    "Heights"
+   ],
+   "garde_si": [
+    "Syria",
+    "Syrie",
+    "سوريا",
+    "Damas",
+    "annexion"
+   ]
+  },
+  {
+   "mot": "Homs",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "confusion avec le houmous, et ville de Libye nommée Al-Khoms",
+   "ecarte_si": [
+    "recette",
+    "hummus",
+    "houmous",
+    "pois chiches",
+    "Kichererbsen",
+    "Libya",
+    "Khoms"
+   ],
+   "garde_si": [
+    "Syria",
+    "Syrie",
+    "governorate",
+    "Syrian",
+    "bombardement"
+   ]
+  },
+  {
+   "mot": "Antioche et Églises syriaques",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "rite et patriarcat syriaques, présents en Inde et au Liban",
+   "ecarte_si": [
+    "Syrian Christian",
+    "Kerala",
+    "Malankara",
+    "Syro-Malabar",
+    "syriaque",
+    "Orthodox Church",
+    "Kottayam"
+   ],
+   "garde_si": [
+    "Damascus",
+    "Syria",
+    "Syrie",
+    "Aleppo"
+   ]
+  },
+  {
+   "mot": "Sham",
+   "langues": [
+    "en",
+    "id"
+   ],
+   "sens": "mot anglais pour imposture, ou pays du Cham au sens large",
+   "ecarte_si": [
+    "sham election",
+    "sham trial",
+    "sham marriage",
+    "fraud",
+    "scam",
+    "court",
+    "bogus"
+   ],
+   "garde_si": [
+    "Syria",
+    "Damascus",
+    "Levant",
+    "Tahrir"
+   ]
+  }
+ ],
+ "voisins": [
+  "TR",
+  "IQ",
+  "JO",
+  "LB",
+  "IL"
+ ],
+ "a_part": [
+  "la cuisine syrienne",
+  "le patrimoine archéologique",
+  "le sport",
+  "les récits de réfugiés installés ailleurs, sans lien avec la politique en Syrie"
+ ]
+}

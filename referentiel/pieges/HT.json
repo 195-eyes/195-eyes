@@ -1,0 +1,394 @@
+{
+ "code": "HT",
+ "surs": [
+  {
+   "mot": "Port-au-Prince",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Cap-Haïtien",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Gonaïves",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Pétion-Ville",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de la banlieue"
+  },
+  {
+   "mot": "Artibonite",
+   "langues": [
+    "*"
+   ],
+   "quoi": "département et fleuve"
+  },
+  {
+   "mot": "Delmas, Haïti",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "commune de la capitale"
+  },
+  {
+   "mot": "Carrefour-Feuilles",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "quartier de la capitale"
+  },
+  {
+   "mot": "Cité Soleil",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune de la capitale"
+  },
+  {
+   "mot": "Martissant",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier de la capitale"
+  },
+  {
+   "mot": "Mirebalais",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Ouanaminthe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville frontière"
+  },
+  {
+   "mot": "Viv Ansanm",
+   "langues": [
+    "*"
+   ],
+   "quoi": "coalition de gangs"
+  },
+  {
+   "mot": "Fanmi Lavalas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "gourde haïtienne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Police nationale d'Haïti",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "海地政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ハイチ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Гаити",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "هايتي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "아이티 정부",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Port-au-Prince",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement haïtien",
+   "piege": "souvent le lieu des violences plutôt que le pouvoir"
+  },
+  {
+   "mot": "Palais national",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence haïtienne",
+   "piege": "détruit en 2010 ; d'autres pays ont un palais de ce nom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "아이티",
+   "langues": [
+    "ko"
+   ],
+   "sens": "transcription de « IT », les technologies de l'information",
+   "ecarte_si": [
+    "IT",
+    "기업",
+    "산업",
+    "서비스",
+    "전문가"
+   ],
+   "garde_si": [
+    "포르토프랭스",
+    "갱",
+    "Haïti",
+    "Haiti"
+   ]
+  },
+  {
+   "mot": "Haiti",
+   "langues": [
+    "de",
+    "it",
+    "en"
+   ],
+   "sens": "nom de rues, de cafés, de plats ou de décors exotiques",
+   "ecarte_si": [
+    "café",
+    "Kaffee",
+    "chocolate",
+    "Restaurant",
+    "cocktail"
+   ],
+   "garde_si": [
+    "Port-au-Prince",
+    "Bande",
+    "gangs",
+    "Haïti"
+   ]
+  },
+  {
+   "mot": "Haitian",
+   "langues": [
+    "en"
+   ],
+   "sens": "ouragan passé, rumeur ou communauté dans un autre pays",
+   "ecarte_si": [
+    "Springfield",
+    "Ohio",
+    "TPS",
+    "eating pets"
+   ],
+   "garde_si": [
+    "Port-au-Prince",
+    "gangs",
+    "Haïti",
+    "Haiti"
+   ]
+  },
+  {
+   "mot": "Tahiti",
+   "langues": [
+    "*"
+   ],
+   "sens": "île de Polynésie, proche par l'orthographe",
+   "ecarte_si": [
+    "Papeete",
+    "Polynesia",
+    "Polynésie",
+    "surf",
+    "Teahupo'o"
+   ],
+   "garde_si": [
+    "Port-au-Prince",
+    "Haïti",
+    "Haiti",
+    "Artibonite"
+   ]
+  },
+  {
+   "mot": "Hispaniola",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'île partagée avec la République dominicaine",
+   "ecarte_si": [
+    "hurricane",
+    "tropical storm",
+    "ouragan",
+    "Dominican"
+   ],
+   "garde_si": [
+    "Haiti",
+    "Port-au-Prince",
+    "Haïti",
+    "Artibonite"
+   ]
+  },
+  {
+   "mot": "Gourde",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "récipient à boire ou courge",
+   "ecarte_si": [
+    "randonnée",
+    "eau",
+    "bottle",
+    "calebasse",
+    "squash"
+   ],
+   "garde_si": [
+    "taux de change",
+    "BRH",
+    "Haïti",
+    "Haiti"
+   ]
+  },
+  {
+   "mot": "Les Cayes",
+   "langues": [
+    "fr"
+   ],
+   "sens": "les cayes, îlots en général",
+   "ecarte_si": [
+    "cayes du Belize",
+    "récif",
+    "plongée",
+    "Belize"
+   ],
+   "garde_si": [
+    "Haïti",
+    "département du Sud",
+    "Haiti",
+    "Port-au-Prince"
+   ]
+  },
+  {
+   "mot": "vaudou",
+   "langues": [
+    "fr"
+   ],
+   "sens": "expression figurée ou culte du Bénin et de Louisiane",
+   "ecarte_si": [
+    "économie vaudou",
+    "Ouidah",
+    "Bénin",
+    "Louisiane"
+   ],
+   "garde_si": [
+    "Haïti",
+    "Haiti",
+    "Port-au-Prince",
+    "Artibonite"
+   ]
+  },
+  {
+   "mot": "voodoo",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "expression figurée, ou Louisiane et Bénin",
+   "ecarte_si": [
+    "voodoo economics",
+    "New Orleans",
+    "Benin",
+    "doll",
+    "Voodoo Fest"
+   ],
+   "garde_si": [
+    "Haiti",
+    "Haïti",
+    "Port-au-Prince",
+    "Artibonite"
+   ]
+  },
+  {
+   "mot": "Saint-Marc",
+   "langues": [
+    "fr"
+   ],
+   "sens": "place de Venise, évangile et prénom",
+   "ecarte_si": [
+    "Venise",
+    "évangile",
+    "basilique",
+    "place Saint-Marc"
+   ],
+   "garde_si": [
+    "Artibonite",
+    "Haïti",
+    "Haiti",
+    "Port-au-Prince"
+   ]
+  },
+  {
+   "mot": "海地",
+   "langues": [
+    "zh"
+   ],
+   "sens": "peut faire partie d'un mot plus long sans lien avec le pays",
+   "ecarte_si": [
+    "上海地",
+    "海地味业",
+    "地铁",
+    "大海地带"
+   ],
+   "garde_si": [
+    "太子港",
+    "帮派",
+    "Haïti",
+    "Haiti"
+   ]
+  }
+ ],
+ "voisins": [
+  "DO"
+ ],
+ "a_part": [
+  "la peinture et la musique compas",
+  "le football de la sélection",
+  "le vaudou",
+  "les migrants cités depuis d'autres pays, qui parlent surtout de ce pays d'accueil"
+ ]
+}

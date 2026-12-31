@@ -1,0 +1,344 @@
+{
+ "code": "VU",
+ "surs": [
+  {
+   "mot": "Vanuatu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "瓦努阿图",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "バヌアツ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Вануату",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Port Vila",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Port-Vila",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "维拉港",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Порт-Вила",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بورت فيلا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Luganville",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Efate",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île de la capitale"
+  },
+  {
+   "mot": "Malekula",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Ambrym",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île au volcan"
+  },
+  {
+   "mot": "Ambae",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Erromango",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Vanua'aku Pati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Air Vanuatu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Malvatumauri",
+   "langues": [
+    "*"
+   ],
+   "quoi": "conseil des chefs coutumiers"
+  },
+  {
+   "mot": "Yasur",
+   "langues": [
+    "*"
+   ],
+   "quoi": "volcan de Tanna"
+  },
+  {
+   "mot": "Tafea",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Port Vila",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement du Vanuatu",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Espírito Santo",
+   "langues": [
+    "pt",
+    "es",
+    "en"
+   ],
+   "sens": "État du Brésil, ancienne banque portugaise et famille",
+   "ecarte_si": [
+    "Brasil",
+    "Vitória",
+    "Banco",
+    "BES",
+    "Lisboa",
+    "governador",
+    "capixaba",
+    "Novo Banco"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Luganville",
+    "Port Vila",
+    "Pacífico"
+   ]
+  },
+  {
+   "mot": "Santo",
+   "langues": [
+    "*"
+   ],
+   "sens": "saint en italien, espagnol et portugais, ou Santo Domingo",
+   "ecarte_si": [
+    "Domingo",
+    "Padre",
+    "saint",
+    "São",
+    "pape",
+    "festa",
+    "Tomé"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Luganville",
+    "Sanma",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Tanna",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom, nom de famille, village en Allemagne et mot d'autres langues",
+   "ecarte_si": [
+    "Thuringia",
+    "Thüringen",
+    "actress",
+    "Talmud",
+    "leather",
+    "tanin"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Yasur",
+    "volcano",
+    "cyclone"
+   ]
+  },
+  {
+   "mot": "Pentecost",
+   "langues": [
+    "en"
+   ],
+   "sens": "la fête de la Pentecôte et un nom de famille",
+   "ecarte_si": [
+    "Sunday",
+    "church",
+    "Easter",
+    "holiday",
+    "bishop",
+    "Spirit"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "land diving",
+    "island",
+    "Port Vila"
+   ]
+  },
+  {
+   "mot": "Vanua Levu",
+   "langues": [
+    "*"
+   ],
+   "sens": "une île des Fidji",
+   "ecarte_si": [
+    "Fiji",
+    "Labasa",
+    "Savusavu",
+    "Suva",
+    "Fidji"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Port Vila",
+    "Efate",
+    "Malekula"
+   ]
+  },
+  {
+   "mot": "Vatu",
+   "langues": [
+    "*"
+   ],
+   "sens": "monnaie du Vanuatu, mais aussi village, prénom et mot d'autres langues",
+   "ecarte_si": [
+    "Romania",
+    "village",
+    "Finnish",
+    "Gujarat",
+    "surname",
+    "temple"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "currency",
+    "Port Vila",
+    "exchange"
+   ]
+  },
+  {
+   "mot": "Vila",
+   "langues": [
+    "pt",
+    "es",
+    "ca"
+   ],
+   "sens": "petite ville ou village au Portugal, en Catalogne, quartier",
+   "ecarte_si": [
+    "Nova",
+    "Real",
+    "Madalena",
+    "Belmiro",
+    "São Paulo",
+    "Olímpica",
+    "ayuntamiento"
+   ],
+   "garde_si": [
+    "Port Vila",
+    "Vanuatu",
+    "Efate",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "New Hebrides",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "ancien nom du pays, à ne pas confondre avec les Hébrides d'Écosse",
+   "ecarte_si": [
+    "Scotland",
+    "Outer Hebrides",
+    "Skye",
+    "Stornoway",
+    "Écosse",
+    "1800s"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Port Vila",
+    "condominium",
+    "Pacific"
+   ]
+  }
+ ],
+ "voisins": [
+  "FJ",
+  "SB",
+  "NC"
+ ],
+ "a_part": [
+  "le saut du gol à Pentecôte et les coutumes",
+  "les cyclones, séismes et volcans brefs sans suite politique",
+  "les voyages, la plongée et le kava",
+  "les vendeurs de passeports dans des faits divers étrangers, qui ne parlent que d'une personne"
+ ]
+}

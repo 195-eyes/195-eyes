@@ -1,0 +1,446 @@
+{
+ "code": "DK",
+ "surs": [
+  {
+   "mot": "Aarhus",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Odense",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "ville de l'île de Fionie"
+  },
+  {
+   "mot": "Aalborg",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "ville du Jutland"
+  },
+  {
+   "mot": "Esbjerg",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "port de la mer du Nord"
+  },
+  {
+   "mot": "Jylland",
+   "langues": [
+    "da",
+    "sv",
+    "no"
+   ],
+   "quoi": "la péninsule du Jutland"
+  },
+  {
+   "mot": "Sjælland",
+   "langues": [
+    "da",
+    "no"
+   ],
+   "quoi": "île de Copenhague"
+  },
+  {
+   "mot": "Folketing",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Amalienborg",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "palais royal"
+  },
+  {
+   "mot": "Rigsrevisionen",
+   "langues": [
+    "da"
+   ],
+   "quoi": "Cour des comptes"
+  },
+  {
+   "mot": "Dansk Folkeparti",
+   "langues": [
+    "da",
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Socialdemokratiet",
+   "langues": [
+    "da"
+   ],
+   "quoi": "parti au nom propre à la forme danoise"
+  },
+  {
+   "mot": "Danmarks Nationalbank",
+   "langues": [
+    "da",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Energinet",
+   "langues": [
+    "da",
+    "en"
+   ],
+   "quoi": "gestionnaire public des réseaux d'énergie"
+  },
+  {
+   "mot": "Bornholm",
+   "langues": [
+    "da",
+    "en",
+    "de",
+    "pl",
+    "sv"
+   ],
+   "quoi": "île de la Baltique"
+  },
+  {
+   "mot": "Storebælt",
+   "langues": [
+    "da"
+   ],
+   "quoi": "détroit du Grand Belt"
+  },
+  {
+   "mot": "Københavns Politi",
+   "langues": [
+    "da"
+   ],
+   "quoi": "police de la capitale"
+  },
+  {
+   "mot": "Forsvarets Efterretningstjeneste",
+   "langues": [
+    "da"
+   ],
+   "quoi": "renseignement militaire"
+  },
+  {
+   "mot": "Копенгаген",
+   "langues": [
+    "ru",
+    "uk",
+    "bg"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "哥本哈根",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "كوبنهاغن",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Δανία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays en grec"
+  },
+  {
+   "mot": "丹麦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays en chinois"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Copenhague",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement danois",
+   "piege": "sommets et accords tenus dans la ville"
+  },
+  {
+   "mot": "Copenhagen",
+   "langues": [
+    "en",
+    "de",
+    "it",
+    "nl",
+    "id"
+   ],
+   "sens": "le gouvernement danois",
+   "piege": "aussi un tabac à mâcher américain et un village de l'État de New York"
+  },
+  {
+   "mot": "Christiansborg",
+   "langues": [
+    "da",
+    "en"
+   ],
+   "sens": "le Parlement et le gouvernement",
+   "piege": "aussi un ancien fort danois à Accra, au Ghana"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Great Dane",
+   "langues": [
+    "en"
+   ],
+   "sens": "le dogue allemand, une race de chien",
+   "ecarte_si": [
+    "dog",
+    "puppy",
+    "breed",
+    "kennel",
+    "owner",
+    "bite",
+    "shelter"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "danois",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le dogue danois, un chien",
+   "ecarte_si": [
+    "chien",
+    "chiot",
+    "dogue",
+    "race",
+    "élevage",
+    "refuge",
+    "maître"
+   ],
+   "garde_si": [
+    "Copenhague",
+    "gouvernement",
+    "Folketing",
+    "royaume",
+    "Groenland",
+    "ministre"
+   ]
+  },
+  {
+   "mot": "Danish",
+   "langues": [
+    "en"
+   ],
+   "sens": "la viennoiserie",
+   "ecarte_si": [
+    "pastry",
+    "bakery",
+    "breakfast",
+    "coffee",
+    "recipe",
+    "dough",
+    "cinnamon"
+   ],
+   "garde_si": [
+    "Copenhagen",
+    "government",
+    "Folketing",
+    "Greenland",
+    "prime minister",
+    "kingdom"
+   ]
+  },
+  {
+   "mot": "Danish",
+   "langues": [
+    "en",
+    "ur",
+    "hi"
+   ],
+   "sens": "prénom courant au Pakistan et en Inde",
+   "ecarte_si": [
+    "police",
+    "Karachi",
+    "Lahore",
+    "Delhi",
+    "cricket",
+    "accused",
+    "actor",
+    "family"
+   ],
+   "garde_si": [
+    "Copenhagen",
+    "Folketing",
+    "Greenland",
+    "kingdom",
+    "government"
+   ]
+  },
+  {
+   "mot": "دانش",
+   "langues": [
+    "ar",
+    "fa",
+    "ur"
+   ],
+   "sens": "le mot « savoir » et un prénom",
+   "ecarte_si": [
+    "دانشگاه",
+    "علم",
+    "دانشجو",
+    "استاد",
+    "پاکستان",
+    "کرکٹ",
+    "فناوری"
+   ],
+   "garde_si": [
+    "كوبنهاغن",
+    "کپنهاگ",
+    "دانمارک",
+    "غرينلاند"
+   ]
+  },
+  {
+   "mot": "Denmark",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes et lieux nommés Denmark aux États-Unis et en Australie",
+   "ecarte_si": [
+    "South Carolina",
+    "Wisconsin",
+    "Western Australia",
+    "Maine",
+    "county",
+    "high school",
+    "Albany",
+    "Iowa"
+   ],
+   "garde_si": [
+    "Copenhagen",
+    "Folketing",
+    "Greenland",
+    "Danish",
+    "kingdom",
+    "NATO"
+   ]
+  },
+  {
+   "mot": "Dinamarca",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "nom de famille et nom de rues en Amérique latine",
+   "ecarte_si": [
+    "calle",
+    "colonia",
+    "avenida",
+    "rua",
+    "bairro",
+    "diputado",
+    "alcalde",
+    "barrio"
+   ],
+   "garde_si": [
+    "Copenhague",
+    "gobierno danés",
+    "Groenlandia",
+    "Folketing",
+    "reino"
+   ]
+  },
+  {
+   "mot": "dane",
+   "langues": [
+    "pl"
+   ],
+   "sens": "« données » en polonais",
+   "ecarte_si": [
+    "osobowe",
+    "wyciek",
+    "RODO",
+    "statystyczne",
+    "GUS",
+    "klientów",
+    "baza",
+    "ochrona"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Dane",
+   "langues": [
+    "en"
+   ],
+   "sens": "prénom, et un comté du Wisconsin",
+   "ecarte_si": [
+    "County",
+    "Madison",
+    "Wisconsin",
+    "sheriff",
+    "coach",
+    "quarterback",
+    "actor"
+   ],
+   "garde_si": [
+    "Copenhagen",
+    "Folketing",
+    "Greenland",
+    "Danish government"
+   ]
+  }
+ ],
+ "voisins": [
+  "NO",
+  "SE",
+  "NL",
+  "GL",
+  "FO"
+ ],
+ "a_part": [
+  "le handball et le badminton",
+  "le football et le cyclisme (Tour de France, départ danois)",
+  "le hygge et la cuisine nordique",
+  "les jouets Lego et le parc Legoland",
+  "le design et le mobilier",
+  "les voyages à Copenhague"
+ ]
+}

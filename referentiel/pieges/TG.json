@@ -1,0 +1,330 @@
+{
+ "code": "TG",
+ "surs": [
+  {
+   "mot": "Sokodé",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Kpalimé",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Atakpamé",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Dapaong",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Tsévié",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Aného",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Notsé",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sotouboua",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Niamtougou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Togocom",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "opérateur de télécommunications"
+  },
+  {
+   "mot": "togolais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "Togolese",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "توغولي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "多哥",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "洛美",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Lomé"
+  },
+  {
+   "mot": "Ломе",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Lomé"
+  },
+  {
+   "mot": "لومي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Lomé"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Lomé",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement togolais",
+   "piege": "Les conventions de Lomé liaient l'Europe et les pays ACP."
+  },
+  {
+   "mot": "Lomé II",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le palais présidentiel",
+   "piege": "Lomé II fut aussi le nom d'une convention commerciale."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Togo",
+   "langues": [
+    "en"
+   ],
+   "sens": "à emporter (to go) ou formes collées",
+   "ecarte_si": [
+    "coffee",
+    "food to go",
+    "order",
+    "takeaway",
+    "restaurant",
+    "to-go"
+   ],
+   "garde_si": [
+    "Lomé",
+    "government",
+    "West Africa",
+    "Gnassingbé"
+   ]
+  },
+  {
+   "mot": "Togo",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "chien de traîneau du film « Togo »",
+   "ecarte_si": [
+    "sled",
+    "dog",
+    "Disney",
+    "film",
+    "Alaska",
+    "Balto",
+    "husky"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "東郷",
+   "langues": [
+    "ja"
+   ],
+   "sens": "nom de famille et de lieux japonais (Tōgō)",
+   "ecarte_si": [
+    "神社",
+    "町",
+    "愛知",
+    "元帥",
+    "鳥取",
+    "先生"
+   ],
+   "garde_si": [
+    "アフリカ",
+    "ロメ",
+    "大統領",
+    "西アフリカ"
+   ]
+  },
+  {
+   "mot": "toga",
+   "langues": [
+    "*"
+   ],
+   "sens": "la toge romaine ou de diplômé",
+   "ecarte_si": [
+    "robe",
+    "graduation",
+    "party",
+    "Roman",
+    "laurea",
+    "birrete"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Tonga",
+   "langues": [
+    "*"
+   ],
+   "sens": "le royaume du Pacifique",
+   "ecarte_si": [
+    "Nuku'alofa",
+    "Pacific",
+    "volcano",
+    "tsunami",
+    "rugby",
+    "Polynesian"
+   ],
+   "garde_si": [
+    "Lomé",
+    "Gnassingbé",
+    "Africa",
+    "Afrique"
+   ]
+  },
+  {
+   "mot": "Togg",
+   "langues": [
+    "tr",
+    "en",
+    "de"
+   ],
+   "sens": "constructeur turc de voitures électriques",
+   "ecarte_si": [
+    "otomobil",
+    "elektrikli",
+    "SUV",
+    "Gemlik",
+    "T10X",
+    "araç"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kara",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom, nom, mer de Kara ou « noir » en turc",
+   "ecarte_si": [
+    "Kara Deniz",
+    "Kara Sea",
+    "Arctic",
+    "kara para",
+    "actress",
+    "Swisher"
+   ],
+   "garde_si": [
+    "Togo",
+    "Lomé",
+    "Kozah",
+    "Kabyè"
+   ]
+  },
+  {
+   "mot": "mango",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "la mangue, Mango est aussi une ville togolaise et une marque de vêtements",
+   "ecarte_si": [
+    "fruit",
+    "fashion",
+    "retailer",
+    "recipe",
+    "Isak Andic",
+    "store"
+   ],
+   "garde_si": [
+    "Togo",
+    "Oti",
+    "Savanes",
+    "Dapaong"
+   ]
+  }
+ ],
+ "voisins": [
+  "GH",
+  "BJ",
+  "BF",
+  "TO"
+ ],
+ "a_part": [
+  "les Éperviers",
+  "la lutte evala",
+  "le marché des Nana-Benz",
+  "les pratiques vodun",
+  "le tourisme à Togoville"
+ ]
+}

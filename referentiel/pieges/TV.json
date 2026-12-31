@@ -1,0 +1,346 @@
+{
+ "code": "TV",
+ "surs": [
+  {
+   "mot": "Tuvalu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "图瓦卢",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ツバル",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Тувалу",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "توفالو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Funafuti",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll capitale"
+  },
+  {
+   "mot": "富纳富提",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Фунафути",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Fongafale",
+   "langues": [
+    "*"
+   ],
+   "quoi": "îlot principal"
+  },
+  {
+   "mot": "Vaiaku",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Nanumea",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Nukufetau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Vaitupu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Nanumanga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Niutao",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Nukulaelae",
+   "langues": [
+    "*"
+   ],
+   "quoi": "atoll"
+  },
+  {
+   "mot": "Falepili Union",
+   "langues": [
+    "en"
+   ],
+   "quoi": "traité avec l'Australie"
+  },
+  {
+   "mot": "Tuvalu Trust Fund",
+   "langues": [
+    "en"
+   ],
+   "quoi": "fonds souverain"
+  },
+  {
+   "mot": "National Bank of Tuvalu",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque publique"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Funafuti",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement tuvaluan",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "TV",
+   "langues": [
+    "*"
+   ],
+   "sens": "la télévision",
+   "ecarte_si": [
+    "channel",
+    "chaîne",
+    "show",
+    "broadcast",
+    "series",
+    "screen",
+    "Samsung",
+    "téléviseur"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": ".tv",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'extension internet, employée par des sites de vidéo du monde entier",
+   "ecarte_si": [
+    "Twitch",
+    "streaming",
+    "website",
+    "domain",
+    "Pluto.tv",
+    "site"
+   ],
+   "garde_si": [
+    "Funafuti",
+    "revenue",
+    "government",
+    "Tuvaluan"
+   ]
+  },
+  {
+   "mot": "Тува",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la Touva, république de Russie",
+   "ecarte_si": [
+    "Кызыл",
+    "тувинский",
+    "Шойгу",
+    "Россия",
+    "Сибирь",
+    "Красноярск"
+   ],
+   "garde_si": [
+    "Тувалу",
+    "Фунафути",
+    "океан",
+    "Австралия"
+   ]
+  },
+  {
+   "mot": "Tuva",
+   "langues": [
+    "en",
+    "no",
+    "sv"
+   ],
+   "sens": "la Touva de Russie ou un prénom nordique",
+   "ecarte_si": [
+    "Kyzyl",
+    "Russia",
+    "Siberia",
+    "throat singing",
+    "Norway",
+    "Sweden"
+   ],
+   "garde_si": [
+    "Tuvalu",
+    "Funafuti",
+    "Pacific",
+    "atoll"
+   ]
+  },
+  {
+   "mot": "tuval",
+   "langues": [
+    "tr"
+   ],
+   "sens": "la toile du peintre en turc",
+   "ecarte_si": [
+    "sanat",
+    "ressam",
+    "sergi",
+    "yağlı boya",
+    "resim",
+    "galeri"
+   ],
+   "garde_si": [
+    "Tuvalu",
+    "Funafuti",
+    "Pasifik",
+    "ada"
+   ]
+  },
+  {
+   "mot": "图瓦",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la Touva, république de Russie",
+   "ecarte_si": [
+    "俄罗斯",
+    "西伯利亚",
+    "克孜勒",
+    "呼麦",
+    "唐努"
+   ],
+   "garde_si": [
+    "图瓦卢",
+    "富纳富提",
+    "太平洋",
+    "气候"
+   ]
+  },
+  {
+   "mot": "Tubalu",
+   "langues": [
+    "*"
+   ],
+   "sens": "graphies proches : Tubal (Bible), Tuvalu écorché",
+   "ecarte_si": [
+    "Tubal",
+    "Genesis",
+    "Bible",
+    "Cain",
+    "Jubal"
+   ],
+   "garde_si": [
+    "Funafuti",
+    "Pacific",
+    "atoll",
+    "sea level"
+   ]
+  },
+  {
+   "mot": "Ellice Islands",
+   "langues": [
+    "en"
+   ],
+   "sens": "ancien nom du pays, proche d'Ellis Island à New York",
+   "ecarte_si": [
+    "Ellis Island",
+    "New York",
+    "immigrants",
+    "museum",
+    "Statue of Liberty"
+   ],
+   "garde_si": [
+    "Tuvalu",
+    "Funafuti",
+    "Gilbert",
+    "colony"
+   ]
+  },
+  {
+   "mot": "Nui",
+   "langues": [
+    "*"
+   ],
+   "sens": "atoll, mais mot courant en vietnamien, hawaïen et maori",
+   "ecarte_si": [
+    "Vietnam",
+    "núi",
+    "Maui",
+    "Aloha",
+    "Māori",
+    "Nui Dat"
+   ],
+   "garde_si": [
+    "Tuvalu",
+    "Funafuti",
+    "atoll",
+    "cyclone"
+   ]
+  }
+ ],
+ "voisins": [
+  "KI",
+  "WS",
+  "FJ"
+ ],
+ "a_part": [
+  "la montée des eaux citée en simple exemple sans rien sur le pays",
+  "la vente du nom de domaine .tv à des sites de vidéo",
+  "le football et les Jeux du Pacifique",
+  "les voyages vers le pays le moins visité"
+ ]
+}

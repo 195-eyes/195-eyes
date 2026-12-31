@@ -1,0 +1,395 @@
+{
+ "code": "BB",
+ "surs": [
+  {
+   "mot": "Speightstown",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Holetown",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville de la côte ouest"
+  },
+  {
+   "mot": "Oistins",
+   "langues": [
+    "en"
+   ],
+   "quoi": "port de pêche"
+  },
+  {
+   "mot": "Ilaro Court",
+   "langues": [
+    "en"
+   ],
+   "quoi": "résidence du premier ministre"
+  },
+  {
+   "mot": "Bajan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "habitant et parler du pays"
+  },
+  {
+   "mot": "Barbadian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "barbadien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Bridgetown Initiative",
+   "langues": [
+    "en"
+   ],
+   "quoi": "proposition du pays sur la finance du climat"
+  },
+  {
+   "mot": "Initiative de Bridgetown",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "proposition du pays sur la finance du climat"
+  },
+  {
+   "mot": "Iniciativa de Bridgetown",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "proposition du pays sur la finance du climat"
+  },
+  {
+   "mot": "Crop Over",
+   "langues": [
+    "en"
+   ],
+   "quoi": "festival national"
+  },
+  {
+   "mot": "Barbados Labour Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Barbados Defence Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "布里奇敦",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بريدجتاون",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бриджтаун",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "バルバドス政府",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "바베이도스",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bridgetown",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de la Barbade",
+   "piege": "Bridgetown est aussi une ville d'Australie-Occidentale et un quartier du Cap en anglais"
+  },
+  {
+   "mot": "Ilaro Court",
+   "langues": [
+    "en"
+   ],
+   "sens": "le bureau du premier ministre",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Barbados",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "« barbus » en espagnol et en portugais",
+   "ecarte_si": [
+    "hombres barbados",
+    "homens barbados",
+    "barbeiro",
+    "barba",
+    "vello"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "Mottley",
+    "Caribe",
+    "barbadense"
+   ]
+  },
+  {
+   "mot": "Barbados cherry",
+   "langues": [
+    "en"
+   ],
+   "sens": "acérola, un fruit",
+   "ecarte_si": [
+    "fruit",
+    "recipe",
+    "vitamin C",
+    "plant",
+    "acerola",
+    "garden"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "government",
+    "Barbadian",
+    "Mottley"
+   ]
+  },
+  {
+   "mot": "Barbados sheep",
+   "langues": [
+    "en"
+   ],
+   "sens": "race de mouton à poil, élevée au Texas",
+   "ecarte_si": [
+    "sheep",
+    "ram",
+    "hunting",
+    "ranch",
+    "Texas",
+    "Blackbelly"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "government",
+    "Barbadian",
+    "Ministry of Agriculture"
+   ]
+  },
+  {
+   "mot": "Barbados sugar",
+   "langues": [
+    "en"
+   ],
+   "sens": "sucre muscovado",
+   "ecarte_si": [
+    "recipe",
+    "baking",
+    "muscovado",
+    "brown sugar"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "government",
+    "Barbadian",
+    "factory in Barbados"
+   ]
+  },
+  {
+   "mot": "Bridgetown",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville d'Australie-Occidentale et quartiers ailleurs",
+   "ecarte_si": [
+    "Western Australia",
+    "Greenbushes",
+    "Perth",
+    "Cape Town",
+    "Ohio",
+    "Nova Scotia"
+   ],
+   "garde_si": [
+    "Barbados",
+    "Bajan",
+    "Mottley",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "Democratic Labour Party",
+   "langues": [
+    "en"
+   ],
+   "sens": "partis d'Australie et d'ailleurs au même nom",
+   "ecarte_si": [
+    "Australia",
+    "Victoria",
+    "DLP senator",
+    "Trinidad"
+   ],
+   "garde_si": [
+    "Barbados",
+    "Bridgetown",
+    "Bajan",
+    "opposition"
+   ]
+  },
+  {
+   "mot": "Mount Gay",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "marque de rhum",
+   "ecarte_si": [
+    "rum",
+    "cocktail",
+    "rhum",
+    "bottle",
+    "Rémy Cointreau",
+    "regatta"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "government",
+    "St. Lucy",
+    "Barbadian"
+   ]
+  },
+  {
+   "mot": "Kensington Oval",
+   "langues": [
+    "en"
+   ],
+   "sens": "terrains de cricket d'Adélaïde ou de Dunedin",
+   "ecarte_si": [
+    "Adelaide",
+    "Dunedin",
+    "South Australia",
+    "Otago"
+   ],
+   "garde_si": [
+    "Barbados",
+    "Bridgetown",
+    "West Indies",
+    "Bajan"
+   ]
+  },
+  {
+   "mot": "Barbade",
+   "langues": [
+    "fr"
+   ],
+   "sens": "à ne pas confondre avec la barbe ou les barbades d'un coq",
+   "ecarte_si": [
+    "barbe",
+    "coq",
+    "barbier",
+    "mors",
+    "cheval"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "barbadien",
+    "Mottley",
+    "Caraïbes"
+   ]
+  },
+  {
+   "mot": "Bathsheba",
+   "langues": [
+    "en"
+   ],
+   "sens": "Bethsabée, personnage biblique et prénom",
+   "ecarte_si": [
+    "Bible",
+    "David",
+    "painting",
+    "Rembrandt",
+    "opera"
+   ],
+   "garde_si": [
+    "Barbados",
+    "Bajan",
+    "surf",
+    "east coast"
+   ]
+  },
+  {
+   "mot": "Barbuda",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "île d'Antigua-et-Barbuda, au nom proche",
+   "ecarte_si": [
+    "Antigua",
+    "Codrington",
+    "St. John's",
+    "Barbuda Council"
+   ],
+   "garde_si": [
+    "Bridgetown",
+    "Bajan",
+    "Mottley",
+    "Barbados"
+   ]
+  }
+ ],
+ "voisins": [
+  "AG",
+  "LC",
+  "VC",
+  "GD",
+  "TT"
+ ],
+ "a_part": [
+  "le cricket",
+  "la chanteuse et les vedettes originaires de l'île",
+  "les plages et l'hôtellerie de luxe",
+  "le rhum",
+  "le festival Crop Over"
+ ]
+}

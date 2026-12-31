@@ -1,0 +1,346 @@
+{
+ "code": "CV",
+ "surs": [
+  {
+   "mot": "Cabo Verde",
+   "langues": [
+    "pt",
+    "es",
+    "en",
+    "de"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Cape Verde",
+   "langues": [
+    "en"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Kap Verde",
+   "langues": [
+    "de"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "佛得角",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "الرأس الأخضر",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom arabe du pays"
+  },
+  {
+   "mot": "Кабо-Верде",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  },
+  {
+   "mot": "Assomada",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "ville de l'île de Santiago"
+  },
+  {
+   "mot": "Tarrafal",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sal Rei",
+   "langues": [
+    "pt",
+    "en"
+   ],
+   "quoi": "chef-lieu de Boa Vista"
+  },
+  {
+   "mot": "Pico do Fogo",
+   "langues": [
+    "pt",
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "volcan"
+  },
+  {
+   "mot": "Chã das Caldeiras",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "village dans le volcan"
+  },
+  {
+   "mot": "Pedra Badejo",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "PAICV",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "TACV",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Enapor",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "entreprise publique des ports"
+  },
+  {
+   "mot": "cabo-verdiano",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "caboverdiano",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "cap-verdien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Praia",
+   "langues": [
+    "pt",
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "le gouvernement cap-verdien",
+   "piege": "En portugais, « praia » veut dire plage."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "praia",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la plage, ou le nom de nombreuses villes (Praia Grande, Praia da Vitória)",
+   "ecarte_si": [
+    "na praia",
+    "Praia Grande",
+    "Vitória",
+    "Algarve",
+    "banhistas",
+    "areia",
+    "Azores",
+    "litoral"
+   ],
+   "garde_si": [
+    "Cabo Verde",
+    "cabo-verdiano",
+    "Santiago",
+    "Governo da Praia"
+   ]
+  },
+  {
+   "mot": "Cap-Vert",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le pays, mais aussi la presqu'île qui porte Dakar au Sénégal",
+   "ecarte_si": [
+    "Dakar",
+    "Sénégal",
+    "Pikine",
+    "Almadies",
+    "presqu'île"
+   ],
+   "garde_si": [
+    "archipel",
+    "Praia",
+    "cap-verdien",
+    "Mindelo"
+   ]
+  },
+  {
+   "mot": "Mindelo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "ville du Cap-Vert, mais aussi ville du Portugal",
+   "ecarte_si": [
+    "Vila do Conde",
+    "Porto",
+    "Portugal",
+    "Matosinhos",
+    "freguesia"
+   ],
+   "garde_si": [
+    "Cabo Verde",
+    "São Vicente",
+    "Mindelense",
+    "morna"
+   ]
+  },
+  {
+   "mot": "Santiago",
+   "langues": [
+    "*"
+   ],
+   "sens": "Santiago du Chili, de Compostelle et de nombreux autres",
+   "ecarte_si": [
+    "Chile",
+    "Compostela",
+    "Cuba",
+    "Dominicana",
+    "Bernabéu",
+    "del Estero",
+    "peregrinos"
+   ],
+   "garde_si": [
+    "Cabo Verde",
+    "Praia",
+    "Assomada",
+    "Cap-Vert"
+   ]
+  },
+  {
+   "mot": "Boa Vista",
+   "langues": [
+    "pt",
+    "en"
+   ],
+   "sens": "capitale du Roraima au Brésil",
+   "ecarte_si": [
+    "Roraima",
+    "Brasil",
+    "venezuelanos",
+    "Amazônia",
+    "prefeitura"
+   ],
+   "garde_si": [
+    "Cabo Verde",
+    "Sal Rei",
+    "turistas em Cabo",
+    "ilha"
+   ]
+  },
+  {
+   "mot": "São Vicente",
+   "langues": [
+    "pt"
+   ],
+   "sens": "ville brésilienne, cap portugais ou Saint-Vincent des Caraïbes",
+   "ecarte_si": [
+    "Santos",
+    "Baixada",
+    "Grenadinas",
+    "Sagres",
+    "Madeira",
+    "Caribe"
+   ],
+   "garde_si": [
+    "Cabo Verde",
+    "Mindelo",
+    "Barlavento",
+    "Cap-Vert"
+   ]
+  },
+  {
+   "mot": "Sal",
+   "langues": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "sens": "le sel, prénom ou île, mot trop court",
+   "ecarte_si": [
+    "sel",
+    "salt",
+    "sodium",
+    "receita",
+    "Sal Khan",
+    "consumo"
+   ],
+   "garde_si": [
+    "Cabo Verde",
+    "Espargos",
+    "Santa Maria",
+    "aeroporto"
+   ]
+  },
+  {
+   "mot": "Porto Novo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "capitale du Bénin ou ville du Cap-Vert",
+   "ecarte_si": [
+    "Bénin",
+    "Benim",
+    "Cotonou",
+    "Talon",
+    "Nigéria"
+   ],
+   "garde_si": [
+    "Santo Antão",
+    "Cabo Verde",
+    "ferry",
+    "Mindelo"
+   ]
+  }
+ ],
+ "voisins": [
+  "SN",
+  "PT",
+  "BR",
+  "BJ"
+ ],
+ "a_part": [
+  "la morna et la coladeira",
+  "le tourisme balnéaire à Sal et Boa Vista",
+  "les Requins bleus",
+  "les footballeurs de la diaspora",
+  "la cachupa"
+ ]
+}

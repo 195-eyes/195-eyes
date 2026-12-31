@@ -1,0 +1,320 @@
+{
+ "code": "BT",
+ "surs": [
+  {
+   "mot": "Thimphu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Тхимпху",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "تيمفو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "廷布",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Punakha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Phuentsholing",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville frontière"
+  },
+  {
+   "mot": "Gelephu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du projet de cité de la pleine conscience"
+  },
+  {
+   "mot": "Trongsa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Bumthang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Wangdue Phodrang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Trashigang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "ngultrum",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Druk Gyalpo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "titre du roi"
+  },
+  {
+   "mot": "Tashichho Dzong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Druk Green Power",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Druk Air",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne d'État"
+  },
+  {
+   "mot": "འབྲུག་ཡུལ",
+   "langues": [
+    "dz"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "不丹",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Thimphu",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement bhoutanais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Бутан",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "sens": "le gaz butane",
+   "ecarte_si": [
+    "газ",
+    "пропан",
+    "баллон",
+    "взрыв",
+    "топливо"
+   ],
+   "garde_si": [
+    "Тхимпху",
+    "король",
+    "Гималаи",
+    "Гелепху"
+   ]
+  },
+  {
+   "mot": "Bhutan ka",
+   "langues": [
+    "hi",
+    "ur"
+   ],
+   "sens": "Bhutan confondu avec « bhootan » (fantômes) en hindi romanisé",
+   "ecarte_si": [
+    "bhoot",
+    "ghost",
+    "horror",
+    "film",
+    "song"
+   ],
+   "garde_si": [
+    "Thimphu",
+    "King",
+    "hydropower",
+    "Gelephu"
+   ]
+  },
+  {
+   "mot": "Butane",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "id"
+   ],
+   "sens": "le gaz butane",
+   "ecarte_si": [
+    "gas",
+    "lighter",
+    "cylinder",
+    "propane",
+    "bouteille",
+    "explosion"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Bután",
+   "langues": [
+    "es"
+   ],
+   "sens": "à ne pas confondre avec le butane (butano) et le nom de famille Butan",
+   "ecarte_si": [
+    "butano",
+    "bombona",
+    "gas",
+    "garrafa"
+   ],
+   "garde_si": [
+    "Timbu",
+    "Himalaya",
+    "rey",
+    "Gobierno de Bután"
+   ]
+  },
+  {
+   "mot": "Butão",
+   "langues": [
+    "pt"
+   ],
+   "sens": "à ne pas confondre avec « botão », le bouton",
+   "ecarte_si": [
+    "botão",
+    "clique",
+    "tecla",
+    "roupa",
+    "pânico"
+   ],
+   "garde_si": [
+    "Thimphu",
+    "Himalaia",
+    "rei",
+    "governo do Butão"
+   ]
+  },
+  {
+   "mot": "Bhutanese",
+   "langues": [
+    "en"
+   ],
+   "sens": "les réfugiés d'origine népalaise venus du Bhoutan, installés ailleurs",
+   "ecarte_si": [
+    "refugee",
+    "Nepali",
+    "resettled",
+    "Ohio",
+    "Pennsylvania",
+    "deport"
+   ],
+   "garde_si": [
+    "Thimphu",
+    "government",
+    "King",
+    "Gelephu"
+   ]
+  },
+  {
+   "mot": "Bhutani",
+   "langues": [
+    "en",
+    "hi",
+    "ur"
+   ],
+   "sens": "nom de famille indien Bhutani",
+   "ecarte_si": [
+    "Infra",
+    "Gurugram",
+    "Noida",
+    "builder",
+    "ED raid"
+   ],
+   "garde_si": [
+    "Thimphu",
+    "Bhutan",
+    "hydropower",
+    "King"
+   ]
+  },
+  {
+   "mot": "Bhutan",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "variétés et plats dits du Bhoutan : riz rouge, chèvres, cyprès",
+   "ecarte_si": [
+    "rice",
+    "cypress",
+    "recipe",
+    "garden",
+    "pine"
+   ],
+   "garde_si": [
+    "Thimphu",
+    "government",
+    "King",
+    "Gelephu"
+   ]
+  }
+ ],
+ "voisins": [
+  "IN",
+  "CN",
+  "NP"
+ ],
+ "a_part": [
+  "le bonheur national brut traité en reportage de voyage",
+  "le trekking et le tourisme",
+  "le tir à l'arc",
+  "les monastères",
+  "la mort ou le mariage dans la famille royale vus comme chronique mondaine"
+ ]
+}

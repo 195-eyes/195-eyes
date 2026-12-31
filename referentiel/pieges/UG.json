@@ -1,0 +1,417 @@
+{
+ "code": "UG",
+ "surs": [
+  {
+   "mot": "Kampala",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de",
+    "it",
+    "id",
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كمبالا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Кампала",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "坎帕拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mbarara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mbale",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Arua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kasese",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Soroti",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Moroto",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du Karamoja"
+  },
+  {
+   "mot": "Karamoja",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Buganda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "royaume traditionnel"
+  },
+  {
+   "mot": "Bunyoro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "royaume traditionnel"
+  },
+  {
+   "mot": "Kololo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier et terrain des cérémonies officielles"
+  },
+  {
+   "mot": "Makerere",
+   "langues": [
+    "*"
+   ],
+   "quoi": "université"
+  },
+  {
+   "mot": "UPDF",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "armée ougandaise"
+  },
+  {
+   "mot": "Uganda Cranes",
+   "langues": [
+    "en",
+    "sw"
+   ],
+   "quoi": "équipe nationale de football"
+  },
+  {
+   "mot": "أوغندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Уганда",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "乌干达",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kampala",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "pt"
+   ],
+   "sens": "le gouvernement ougandais",
+   "piege": "voir les accords et amendements qui portent le nom de la ville"
+  },
+  {
+   "mot": "كمبالا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement ougandais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Kampala amendments",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "amendements de Kampala au statut de la Cour pénale internationale sur le crime d'agression",
+   "ecarte_si": [
+    "Rome Statute",
+    "aggression",
+    "ICC",
+    "CPI",
+    "Statut de Rome",
+    "tribunal"
+   ],
+   "garde_si": [
+    "Uganda",
+    "Ouganda",
+    "Kampala",
+    "Entebbe"
+   ]
+  },
+  {
+   "mot": "Convention de Kampala",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "traité africain sur les personnes déplacées",
+   "ecarte_si": [
+    "déplacés internes",
+    "IDPs",
+    "Union africaine",
+    "ratification",
+    "convention"
+   ],
+   "garde_si": [
+    "Ouganda",
+    "Uganda",
+    "Kampala",
+    "Entebbe"
+   ]
+  },
+  {
+   "mot": "Jinja",
+   "langues": [
+    "ja",
+    "en",
+    "fr",
+    "id"
+   ],
+   "sens": "sanctuaire shinto en japonais (jinja), et sauce au gingembre",
+   "ecarte_si": [
+    "shrine",
+    "sanctuaire",
+    "Shinto",
+    "Japan",
+    "Tokyo",
+    "temple",
+    "dressing"
+   ],
+   "garde_si": [
+    "Uganda",
+    "Nile",
+    "Ouganda",
+    "Kampala"
+   ]
+  },
+  {
+   "mot": "Entebbe",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "he"
+   ],
+   "sens": "film et récit sur le raid israélien de 1976",
+   "ecarte_si": [
+    "film",
+    "movie",
+    "raid",
+    "1976",
+    "hostages",
+    "otages",
+    "Netflix"
+   ],
+   "garde_si": [
+    "Uganda",
+    "flights",
+    "aéroport",
+    "health ministry"
+   ]
+  },
+  {
+   "mot": "NRM",
+   "langues": [
+    "sv",
+    "en",
+    "de",
+    "no"
+   ],
+   "sens": "mouvement néonazi nordique, et musée d'histoire naturelle de Stockholm",
+   "ecarte_si": [
+    "Nordic Resistance",
+    "Nordiska",
+    "Sweden",
+    "neo-Nazi",
+    "Stockholm",
+    "Naturhistoriska"
+   ],
+   "garde_si": [
+    "Uganda",
+    "Kampala",
+    "party primaries",
+    "Ouganda"
+   ]
+  },
+  {
+   "mot": "NUP",
+   "langues": [
+    "en"
+   ],
+   "sens": "syndicat ou sigle ailleurs ; NUP est aussi un parti ougandais",
+   "ecarte_si": [
+    "National Union of Pharmacists",
+    "student",
+    "Portsmouth",
+    "Japan",
+    "publishing"
+   ],
+   "garde_si": [
+    "Uganda",
+    "Kampala",
+    "Ouganda",
+    "Entebbe"
+   ]
+  },
+  {
+   "mot": "Bundibugyo",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom d'une espèce de virus Ebola, citée pour des épidémies au Congo ou ailleurs",
+   "ecarte_si": [
+    "DRC",
+    "Congo",
+    "Ituri",
+    "virus strain",
+    "vaccine trial",
+    "WHO"
+   ],
+   "garde_si": [
+    "Uganda",
+    "Ouganda",
+    "Kampala",
+    "Entebbe"
+   ]
+  },
+  {
+   "mot": "lira",
+   "langues": [
+    "it",
+    "tr",
+    "en"
+   ],
+   "sens": "monnaie de Turquie ou d'Italie ; Lira est aussi une ville ougandaise",
+   "ecarte_si": [
+    "Turkish",
+    "Türk",
+    "dollar",
+    "inflation",
+    "euro",
+    "Banca",
+    "cambio"
+   ],
+   "garde_si": [
+    "Uganda",
+    "Lango",
+    "Gulu",
+    "Kampala"
+   ]
+  },
+  {
+   "mot": "Uganda Knuckles",
+   "langues": [
+    "*"
+   ],
+   "sens": "mème de jeu vidéo",
+   "ecarte_si": [
+    "meme",
+    "VRChat",
+    "Sonic",
+    "gaming",
+    "Knuckles"
+   ],
+   "garde_si": [
+    "Kampala",
+    "Uganda",
+    "Ouganda",
+    "Entebbe"
+   ]
+  },
+  {
+   "mot": "Uganda Scheme",
+   "langues": [
+    "en",
+    "he",
+    "fr"
+   ],
+   "sens": "projet historique d'un foyer juif en Afrique de l'Est, sujet d'histoire du sionisme",
+   "ecarte_si": [
+    "Zionist",
+    "1903",
+    "congress",
+    "history",
+    "sioniste"
+   ],
+   "garde_si": [
+    "Kampala",
+    "Uganda",
+    "Ouganda",
+    "Entebbe"
+   ]
+  }
+ ],
+ "voisins": [
+  "KE",
+  "TZ",
+  "RW",
+  "SS",
+  "CD"
+ ],
+ "a_part": [
+  "gorilles et voyages",
+  "athlètes de fond",
+  "musique et festivals de Kampala",
+  "rolex, plat de rue ougandais (à ne pas confondre avec la montre)"
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "code": "AF",
+ "surs": [
+  {
+   "mot": "Kaboul",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kabul",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "it",
+    "tr",
+    "id"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Cabul",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Кабул",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كابول",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "کابل پایتخت",
+   "langues": [
+    "fa",
+    "ps"
+   ],
+   "quoi": "capitale précisée"
+  },
+  {
+   "mot": "喀布尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kandahar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville du sud"
+  },
+  {
+   "mot": "Mazar-i-Sharif",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "grande ville du nord"
+  },
+  {
+   "mot": "Jalalabad, Afghanistan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville précisée"
+  },
+  {
+   "mot": "Helmand",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Nangarhar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Panjshir",
+   "langues": [
+    "*"
+   ],
+   "quoi": "vallée"
+  },
+  {
+   "mot": "Bamyan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Paktika",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Loya Jirga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande assemblée"
+  },
+  {
+   "mot": "Emirat islamique d'Afghanistan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom donné par les talibans"
+  },
+  {
+   "mot": "افغانستان",
+   "langues": [
+    "fa",
+    "ps",
+    "ar",
+    "ur"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Афганистан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "阿富汗",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Afgani afghan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kaboul",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement afghan (les talibans)",
+   "piege": ""
+  },
+  {
+   "mot": "Kabul",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement afghan (les talibans)",
+   "piege": ""
+  },
+  {
+   "mot": "Kandahar",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la direction suprême des talibans",
+   "piege": "C'est aussi une piste de ski et un film."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Afghan hound",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "le lévrier afghan",
+   "ecarte_si": [
+    "dog",
+    "breed",
+    "Westminster",
+    "kennel",
+    "puppy",
+    "chien",
+    "Crufts"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "afghan",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la couverture au crochet appelée afghan, le manteau, le biscuit néo-zélandais",
+   "ecarte_si": [
+    "crochet",
+    "knit",
+    "blanket",
+    "pattern",
+    "coat",
+    "biscuit",
+    "recipe"
+   ],
+   "garde_si": [
+    "Kabul",
+    "Taliban",
+    "Kaboul",
+    "talibans"
+   ]
+  },
+  {
+   "mot": "piste Kandahar",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "la piste de ski Kandahar en Allemagne, en France et en Suisse",
+   "ecarte_si": [
+    "ski",
+    "descente",
+    "Garmisch",
+    "Chamonix",
+    "slalom",
+    "Coupe du monde"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kabul, Israel",
+   "langues": [
+    "de",
+    "en",
+    "he"
+   ],
+   "sens": "la ville arabe de Kabul en Israël",
+   "ecarte_si": [
+    "Galilée",
+    "Israel",
+    "Acre",
+    "כאבול",
+    "village arabe"
+   ],
+   "garde_si": [
+    "Afghanistan",
+    "Taliban",
+    "Kaboul",
+    "Kandahar"
+   ]
+  },
+  {
+   "mot": "کابل",
+   "langues": [
+    "fa",
+    "ur",
+    "ar"
+   ],
+   "sens": "le câble électrique ou de télécommunication en persan",
+   "ecarte_si": [
+    "برق",
+    "اینترنت",
+    "فیبر",
+    "مترو",
+    "سرقت"
+   ],
+   "garde_si": [
+    "افغانستان",
+    "طالبان",
+    "پایتخت",
+    "کابل پایتخت"
+   ]
+  },
+  {
+   "mot": "terra de Cabul",
+   "langues": [
+    "ro",
+    "pt",
+    "es"
+   ],
+   "sens": "mots proches ou lieux dans la Bible",
+   "ecarte_si": [
+    "Bible",
+    "Galilée",
+    "Salomon",
+    "Hiram"
+   ],
+   "garde_si": [
+    "Afeganistão",
+    "Talibã",
+    "Afganistán",
+    "Cabul capital"
+   ]
+  },
+  {
+   "mot": "Afghan",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "demandeurs d'asile ou suspects afghans à l'étranger, faits divers",
+   "ecarte_si": [
+    "asylum",
+    "stabbing",
+    "suspect",
+    "migrant",
+    "Calais",
+    "court"
+   ],
+   "garde_si": [
+    "Kabul",
+    "Taliban",
+    "Afghanistan",
+    "Kandahar"
+   ]
+  },
+  {
+   "mot": "Taliban pakistanais",
+   "langues": [
+    "fr",
+    "en",
+    "ur"
+   ],
+   "sens": "les talibans du Pakistan, mouvement distinct",
+   "ecarte_si": [
+    "TTP",
+    "Tehrik",
+    "Khyber",
+    "Waziristan",
+    "Peshawar",
+    "Islamabad"
+   ],
+   "garde_si": [
+    "Kaboul",
+    "frontière",
+    "Kabul",
+    "Afghanistan"
+   ]
+  },
+  {
+   "mot": "Hérat",
+   "langues": [
+    "fr",
+    "en",
+    "tr"
+   ],
+   "sens": "nom de famille et mots proches ; la ville d'Hérat est afghane",
+   "ecarte_si": [
+    "Hérault",
+    "actor",
+    "rue",
+    "Montpellier",
+    "Herat carpet"
+   ],
+   "garde_si": [
+    "Afghanistan",
+    "Taliban",
+    "Kaboul",
+    "Herat province"
+   ]
+  }
+ ],
+ "voisins": [
+  "PK",
+  "IR",
+  "TJ",
+  "UZ",
+  "TM"
+ ],
+ "a_part": [
+  "le cricket afghan",
+  "les réfugiés afghans dans les faits divers à l'étranger",
+  "la cuisine",
+  "le lévrier et les tapis"
+ ]
+}

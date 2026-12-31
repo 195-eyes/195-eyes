@@ -1,0 +1,377 @@
+{
+ "code": "LS",
+ "surs": [
+  {
+   "mot": "Maseru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ماسيرو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Масеру",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "马塞卢",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Teyateyaneng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mafeteng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Leribe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Butha-Buthe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Thaba-Tseka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Mokhotlong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Quthing",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Hlotse",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Semonkong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "localité des chutes"
+  },
+  {
+   "mot": "Katse Dam",
+   "langues": [
+    "en"
+   ],
+   "quoi": "barrage"
+  },
+  {
+   "mot": "Polihali",
+   "langues": [
+    "*"
+   ],
+   "quoi": "barrage en construction"
+  },
+  {
+   "mot": "Lesotho Highlands Water Project",
+   "langues": [
+    "en"
+   ],
+   "quoi": "grand projet d'eau"
+  },
+  {
+   "mot": "Letšeng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mine de diamants"
+  },
+  {
+   "mot": "Basotho",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "habitants du pays"
+  },
+  {
+   "mot": "Lesoto",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ليسوتو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Лесото",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "莱索托",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Maseru",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement lesothan",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "loti",
+   "langues": [
+    "fr",
+    "it",
+    "es"
+   ],
+   "sens": "adjectif « pourvu » en français (bien loti) ; le loti est la monnaie du Lesotho",
+   "ecarte_si": [
+    "bien loti",
+    "mal loti",
+    "écrivain",
+    "roman",
+    "lotissement",
+    "Pierre"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "maloti",
+    "Basotho"
+   ]
+  },
+  {
+   "mot": "Basuto",
+   "langues": [
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "poney basuto, race de cheval élevée aussi ailleurs",
+   "ecarte_si": [
+    "pony",
+    "poney",
+    "Pferd",
+    "breed",
+    "equestrian"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho",
+    "Leribe"
+   ]
+  },
+  {
+   "mot": "ABC",
+   "langues": [
+    "*"
+   ],
+   "sens": "chaîne de télévision et sigles ; All Basotho Convention est un parti lesothan",
+   "ecarte_si": [
+    "ABC News",
+    "network",
+    "Australia",
+    "broadcast",
+    "television",
+    "Disney"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho Convention",
+    "Basotho"
+   ]
+  },
+  {
+   "mot": "RFP",
+   "langues": [
+    "en"
+   ],
+   "sens": "appel d'offres ; RFP est aussi le parti Revolution for Prosperity",
+   "ecarte_si": [
+    "request for proposal",
+    "tender",
+    "procurement",
+    "bid",
+    "vendor"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho",
+    "Leribe"
+   ]
+  },
+  {
+   "mot": "LDF",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "fonds juridique et sigles divers ; LDF est aussi l'armée du Lesotho et une coalition au Kerala",
+   "ecarte_si": [
+    "NAACP",
+    "Legal Defense",
+    "Kerala",
+    "Left Democratic",
+    "Lutte"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho",
+    "Leribe"
+   ]
+  },
+  {
+   "mot": "Maluti",
+   "langues": [
+    "en",
+    "hi",
+    "id"
+   ],
+   "sens": "variante de Maloti, montagnes partagées avec l'Afrique du Sud, et nom de lieux en Inde",
+   "ecarte_si": [
+    "Jharkhand",
+    "temple",
+    "Phuthaditjhaba",
+    "Free State"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho",
+    "Leribe"
+   ]
+  },
+  {
+   "mot": "Sesotho",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "langue aussi officielle en Afrique du Sud (sotho du Sud)",
+   "ecarte_si": [
+    "South Africa",
+    "Free State",
+    "SABC",
+    "Gauteng"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho",
+    "Leribe"
+   ]
+  },
+  {
+   "mot": "Lesbos",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "île grecque, confusion de lecture ou de correction automatique",
+   "ecarte_si": [
+    "Grèce",
+    "Greece",
+    "Moria",
+    "migrants",
+    "Mytilene"
+   ],
+   "garde_si": [
+    "Maseru",
+    "Basotho",
+    "Lesotho",
+    "Leribe"
+   ]
+  },
+  {
+   "mot": "Leso",
+   "langues": [
+    "sw",
+    "it",
+    "es"
+   ],
+   "sens": "pagne swahili et nom propre ailleurs",
+   "ecarte_si": [
+    "kanga",
+    "Mombasa",
+    "tessuto",
+    "fashion"
+   ],
+   "garde_si": [
+    "Lesotho",
+    "Maseru",
+    "Basotho",
+    "Leribe"
+   ]
+  }
+ ],
+ "voisins": [
+  "ZA",
+  "SZ"
+ ],
+ "a_part": [
+  "couvertures basotho et mode",
+  "poneys et randonnée",
+  "station de ski d'Afriski",
+  "tissus et jeans fabriqués pour des marques étrangères dans des pages de consommation"
+ ]
+}

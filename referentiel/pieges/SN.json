@@ -1,0 +1,358 @@
+{
+ "code": "SN",
+ "surs": [
+  {
+   "mot": "Ziguinchor",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville, capitale de la Casamance"
+  },
+  {
+   "mot": "Casamance",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "région du sud"
+  },
+  {
+   "mot": "Kaolack",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tambacounda",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Kédougou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région minière du sud-est"
+  },
+  {
+   "mot": "Diourbel",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Diamniadio",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville nouvelle près de la capitale"
+  },
+  {
+   "mot": "Sangomar",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "champ pétrolier en mer"
+  },
+  {
+   "mot": "Pastef",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Senelec",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Petrosen",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "compagnie publique du pétrole"
+  },
+  {
+   "mot": "Rufisque",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sédhiou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "السنغالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "adjectif « sénégalais »"
+  },
+  {
+   "mot": "زيغينشور",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Ziguinchor"
+  },
+  {
+   "mot": "卡萨芒斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Casamance"
+  },
+  {
+   "mot": "Казаманс",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Casamance"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Dakar",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement sénégalais",
+   "piege": "Le rallye Dakar se court loin du Sénégal."
+  },
+  {
+   "mot": "داكار",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement sénégalais",
+   "piege": "Sert aussi pour le rallye Dakar."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Dakar",
+   "langues": [
+    "*"
+   ],
+   "sens": "le rallye-raid Dakar, couru en Arabie saoudite",
+   "ecarte_si": [
+    "rallye",
+    "rally",
+    "étape",
+    "stage",
+    "Saudi",
+    "السعودية",
+    "Etappe",
+    "etapa",
+    "moto",
+    "Dacia",
+    "达喀尔拉力赛",
+    "ралли"
+   ],
+   "garde_si": [
+    "gouvernement",
+    "président",
+    "Sénégal",
+    "Senegal",
+    "Assemblée",
+    "port",
+    "السنغال"
+   ]
+  },
+  {
+   "mot": "Saint-Louis",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "la ville américaine de Saint-Louis et d'autres",
+   "ecarte_si": [
+    "Missouri",
+    "Cardinals",
+    "Blues",
+    "Alsace",
+    "Maurice",
+    "Haut-Rhin",
+    "Mississippi"
+   ],
+   "garde_si": [
+    "Sénégal",
+    "fleuve Sénégal",
+    "Langue de Barbarie",
+    "pêcheurs",
+    "Gandiol"
+   ]
+  },
+  {
+   "mot": "Sénégal",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le fleuve partagé avec le Mali, la Mauritanie et la Guinée",
+   "ecarte_si": [
+    "fleuve",
+    "river",
+    "OMVS",
+    "Mauritanie",
+    "crue",
+    "Manantali",
+    "bassin",
+    "rivière"
+   ],
+   "garde_si": [
+    "Dakar",
+    "gouvernement",
+    "président",
+    "Casamance",
+    "Pastef"
+   ]
+  },
+  {
+   "mot": "Senegal",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "un arbre ou une plante (Acacia senegal, gomme arabique, galago du Sénégal)",
+   "ecarte_si": [
+    "Acacia",
+    "gum arabic",
+    "goma arábiga",
+    "Gummi arabicum",
+    "galago",
+    "parrot",
+    "bushbaby",
+    "Senegalia"
+   ],
+   "garde_si": [
+    "Dakar",
+    "government",
+    "president",
+    "gobierno",
+    "Regierung"
+   ]
+  },
+  {
+   "mot": "Téranga",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "nom de restaurants et de marques à l'étranger",
+   "ecarte_si": [
+    "restaurant",
+    "menu",
+    "chef",
+    "Brooklyn",
+    "recette",
+    "hotel"
+   ],
+   "garde_si": [
+    "Lions",
+    "Dakar",
+    "Sénégal",
+    "accueil"
+   ]
+  },
+  {
+   "mot": "Touba",
+   "langues": [
+    "en",
+    "pt",
+    "it"
+   ],
+   "sens": "mot ou nom ailleurs (ville en Côte d'Ivoire et en Guinée)",
+   "ecarte_si": [
+    "Bafing",
+    "Côte d'Ivoire",
+    "Guinea",
+    "Gaoual",
+    "Ivorian"
+   ],
+   "garde_si": [
+    "mouride",
+    "Magal",
+    "khalife",
+    "Sénégal"
+   ]
+  },
+  {
+   "mot": "Diallo",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille courant en Afrique de l'Ouest, pas un signe du Sénégal",
+   "ecarte_si": [
+    "Guinée",
+    "Conakry",
+    "Mali",
+    "footballeur",
+    "transfert",
+    "Manchester"
+   ],
+   "garde_si": [
+    "Dakar",
+    "Sénégal",
+    "sénégalais",
+    "Casamance"
+   ]
+  }
+ ],
+ "voisins": [
+  "MR",
+  "ML",
+  "GN",
+  "GW",
+  "GM"
+ ],
+ "a_part": [
+  "les Lions de la Teranga",
+  "la lutte sénégalaise",
+  "le rallye Dakar",
+  "la cuisine (thiéboudiène)",
+  "la Biennale de Dakar",
+  "le tourisme à Saly et Gorée"
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "code": "ZA",
+ "surs": [
+  {
+   "mot": "Johannesburg",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Joanesburgo",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Johannesburgo",
+   "langues": [
+    "es"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "جوهانسبرغ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Йоханнесбург",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "约翰内斯堡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Pretoria",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale administrative"
+  },
+  {
+   "mot": "Претория",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Soweto",
+   "langues": [
+    "*"
+   ],
+   "quoi": "agglomération de Johannesburg"
+  },
+  {
+   "mot": "Gauteng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "KwaZulu-Natal",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Mpumalanga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Gqeberha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bloemfontein",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale judiciaire"
+  },
+  {
+   "mot": "Polokwane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tshwane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "municipalité de Pretoria"
+  },
+  {
+   "mot": "Eskom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie d'électricité publique"
+  },
+  {
+   "mot": "Transnet",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique de transport"
+  },
+  {
+   "mot": "Springboks",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "it"
+   ],
+   "quoi": "équipe nationale de rugby"
+  },
+  {
+   "mot": "Bafana Bafana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "équipe nationale de football"
+  },
+  {
+   "mot": "Umkhonto weSizwe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "جنوب أفريقيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "南非",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ЮАР",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Pretoria",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement sud-africain",
+   "piege": ""
+  },
+  {
+   "mot": "Le Cap",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le Parlement sud-africain",
+   "piege": "« le Cap » désigne aussi Cap-Haïtien et d'autres caps"
+  },
+  {
+   "mot": "Union Buildings",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence sud-africaine",
+   "piege": ""
+  },
+  {
+   "mot": "بريتوريا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement sud-africain",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "southern Africa",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "Afrique australe, la région et non le pays",
+   "ecarte_si": [
+    "southern Africa",
+    "Afrique australe",
+    "SADC",
+    "África austral",
+    "região",
+    "region-wide"
+   ],
+   "garde_si": [
+    "South Africa",
+    "Pretoria",
+    "Johannesburg",
+    "Afrique du Sud"
+   ]
+  },
+  {
+   "mot": "rand",
+   "langues": [
+    "de",
+    "en",
+    "nl"
+   ],
+   "sens": "« bord, marge » en allemand, et RAND Corporation",
+   "ecarte_si": [
+    "am Rande",
+    "Stadtrand",
+    "RAND Corporation",
+    "think tank",
+    "Rande des"
+   ],
+   "garde_si": [
+    "South African",
+    "Johannesburg",
+    "Reserve Bank",
+    "devise"
+   ]
+  },
+  {
+   "mot": "Natal",
+   "langues": [
+    "pt",
+    "es",
+    "fr"
+   ],
+   "sens": "ville du Brésil et « Noël » en portugais",
+   "ecarte_si": [
+    "Rio Grande do Norte",
+    "Brasil",
+    "Feliz Natal",
+    "véspera",
+    "ceia",
+    "compras"
+   ],
+   "garde_si": [
+    "África do Sul",
+    "Durban",
+    "KwaZulu",
+    "South Africa"
+   ]
+  },
+  {
+   "mot": "ANC",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "soins prénataux, associations et sigles divers hors parti sud-africain",
+   "ecarte_si": [
+    "antenatal",
+    "Anaheim",
+    "Armenian National Committee",
+    "noise cancelling",
+    "casque"
+   ],
+   "garde_si": [
+    "South Africa",
+    "Pretoria",
+    "Afrique du Sud",
+    "Johannesburg"
+   ]
+  },
+  {
+   "mot": "EFF",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "fondation de défense des libertés numériques",
+   "ecarte_si": [
+    "Electronic Frontier",
+    "privacy",
+    "encryption",
+    "digital rights",
+    "lawsuit"
+   ],
+   "garde_si": [
+    "South Africa",
+    "Pretoria",
+    "Johannesburg",
+    "Afrique du Sud"
+   ]
+  },
+  {
+   "mot": "DA",
+   "langues": [
+    "en",
+    "it",
+    "de"
+   ],
+   "sens": "procureur aux États-Unis et mot très courant",
+   "ecarte_si": [
+    "district attorney",
+    "prosecutor",
+    "indictment",
+    "da Vinci"
+   ],
+   "garde_si": [
+    "South Africa",
+    "Cape Town",
+    "coalition",
+    "Pretoria"
+   ]
+  },
+  {
+   "mot": "Durban",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "conférence de l'ONU contre le racisme dite de Durban, et nom de famille",
+   "ecarte_si": [
+    "antisemitism",
+    "Durban Declaration",
+    "boycott",
+    "Durban Review",
+    "Senator"
+   ],
+   "garde_si": [
+    "South Africa",
+    "KwaZulu",
+    "Pretoria",
+    "Johannesburg"
+   ]
+  },
+  {
+   "mot": "Cape",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "Cap-Vert, Cape Cod, Cape Canaveral : « Cape » seul n'est pas Le Cap",
+   "ecarte_si": [
+    "Cape Cod",
+    "Cape Verde",
+    "Canaveral",
+    "Breton",
+    "York",
+    "Horn"
+   ],
+   "garde_si": [
+    "Cape Town",
+    "South Africa",
+    "Western Cape",
+    "Pretoria"
+   ]
+  },
+  {
+   "mot": "MK",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "Macédoine du Nord (code), Milton Keynes et sigles ; aussi un parti sud-africain",
+   "ecarte_si": [
+    "Milton Keynes",
+    "Skopje",
+    "MK Dons",
+    "Mortal Kombat"
+   ],
+   "garde_si": [
+    "South Africa",
+    "KwaZulu",
+    "Pretoria",
+    "Johannesburg"
+   ]
+  },
+  {
+   "mot": "Springbok",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "antilope, villes et équipes amatrices ailleurs",
+   "ecarte_si": [
+    "zoo",
+    "recipe",
+    "biltong",
+    "Alberta",
+    "Hatmakers"
+   ],
+   "garde_si": [
+    "South Africa",
+    "Pretoria",
+    "Johannesburg",
+    "Afrique du Sud"
+   ]
+  },
+  {
+   "mot": "Sun City",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "villes de retraités aux États-Unis et chansons",
+   "ecarte_si": [
+    "Arizona",
+    "Florida",
+    "retirement",
+    "California",
+    "album"
+   ],
+   "garde_si": [
+    "South Africa",
+    "North West",
+    "Rustenburg",
+    "Pretoria"
+   ]
+  },
+  {
+   "mot": "Limpopo",
+   "langues": [
+    "*"
+   ],
+   "sens": "fleuve partagé avec le Mozambique, le Botswana et le Zimbabwe ; aussi contes russes (Лимпопо)",
+   "ecarte_si": [
+    "Мойдодыр",
+    "сказка",
+    "Айболит",
+    "Gaza province",
+    "Xai-Xai"
+   ],
+   "garde_si": [
+    "South Africa",
+    "Polokwane",
+    "Pretoria",
+    "Johannesburg"
+   ]
+  }
+ ],
+ "voisins": [
+  "NA",
+  "BW",
+  "ZW",
+  "MZ",
+  "LS",
+  "SZ"
+ ],
+ "a_part": [
+  "rugby, cricket et football",
+  "vins sud-africains",
+  "safaris au parc Kruger",
+  "séjours au Cap",
+  "faits divers impliquant des touristes"
+ ]
+}

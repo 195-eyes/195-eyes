@@ -1,0 +1,476 @@
+{
+ "code": "CA",
+ "surs": [
+  {
+   "mot": "Ottawa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Toronto",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Montréal",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Montreal",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Calgary",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Edmonton",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale de l'Alberta"
+  },
+  {
+   "mot": "Winnipeg",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale du Manitoba"
+  },
+  {
+   "mot": "Saskatchewan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Manitoba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Alberta",
+   "langues": [
+    "en"
+   ],
+   "quoi": "province (aussi prénom en italien et espagnol)"
+  },
+  {
+   "mot": "Nunavut",
+   "langues": [
+    "*"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Yukon",
+   "langues": [
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "territoire et fleuve partagé avec l'Alaska"
+  },
+  {
+   "mot": "Bloc Québécois",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Parti québécois",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Hydro-Québec",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Royal Canadian Mounted Police",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police fédérale"
+  },
+  {
+   "mot": "Gendarmerie royale du Canada",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "police fédérale"
+  },
+  {
+   "mot": "Bank of Canada",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Оттава",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "渥太华",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أوتاوا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "トロント",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "plus grande ville"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ottawa",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement canadien",
+   "piege": "aussi l'équipe de hockey des Senators et des villes des États-Unis"
+  },
+  {
+   "mot": "Parliament Hill",
+   "langues": [
+    "en"
+   ],
+   "sens": "le parlement canadien",
+   "piege": "aussi une colline et un quartier de Londres"
+  },
+  {
+   "mot": "Rideau Hall",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le gouverneur général du Canada",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "CA",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle de la Californie, d'un « chartered accountant » ou d'un chiffre d'affaires",
+   "ecarte_si": [
+    "Calif.",
+    "Los Angeles",
+    "chiffre d'affaires",
+    "accountant",
+    "CA Foundation"
+   ],
+   "garde_si": [
+    "Ottawa",
+    "Canadian",
+    "tariffs",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "ca",
+   "langues": [
+    "fr",
+    "it",
+    "de"
+   ],
+   "sens": "abréviation de « circa » ou de chiffre d'affaires, ou « ça » sans cédille",
+   "ecarte_si": [
+    "circa",
+    "environ",
+    "millions",
+    "Umsatz"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Canada Goose",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'oiseau (bernache) ou la marque de vêtements",
+   "ecarte_si": [
+    "geese",
+    "flock",
+    "jacket",
+    "parka",
+    "shares",
+    "wildlife"
+   ],
+   "garde_si": [
+    "Ottawa",
+    "Toronto",
+    "Canada",
+    "Ontario"
+   ]
+  },
+  {
+   "mot": "Canada Dry",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de boisson",
+   "ecarte_si": [
+    "soda",
+    "ginger ale",
+    "drink",
+    "Keurig"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kanada",
+   "langues": [
+    "de",
+    "pl"
+   ],
+   "sens": "mot japonais ou indien sans lien, ou la langue kannada mal transcrite",
+   "ecarte_si": [
+    "Kannada",
+    "Karnataka",
+    "Bengaluru",
+    "कन्नड़"
+   ],
+   "garde_si": [
+    "Ottawa",
+    "Toronto",
+    "Zölle",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "Cañada",
+   "langues": [
+    "es"
+   ],
+   "sens": "ravin ou voie de transhumance, et de nombreux lieux d'Espagne",
+   "ecarte_si": [
+    "Cañada Real",
+    "barrio",
+    "Galiana",
+    "incendio",
+    "Madrid"
+   ],
+   "garde_si": [
+    "Ottawa",
+    "Toronto",
+    "arancel",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "London",
+   "langues": [
+    "en"
+   ],
+   "sens": "London en Ontario, à ne pas confondre avec Londres",
+   "ecarte_si": [
+    "Westminster",
+    "Downing Street",
+    "England",
+    "Thames"
+   ],
+   "garde_si": [
+    "Ontario",
+    "Ont.",
+    "Ottawa",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "Victoria",
+   "langues": [
+    "*"
+   ],
+   "sens": "capitale de la Colombie-Britannique, mais aussi un État australien, un prénom et un lac",
+   "ecarte_si": [
+    "Melbourne",
+    "Australia",
+    "Lake Victoria",
+    "Seychelles",
+    "Queen"
+   ],
+   "garde_si": [
+    "British Columbia",
+    "B.C.",
+    "Ottawa",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "Vancouver",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "ville de l'État de Washington du même nom",
+   "ecarte_si": [
+    "Wash.",
+    "Washington state",
+    "Clark County",
+    "Portland"
+   ],
+   "garde_si": [
+    "British Columbia",
+    "B.C.",
+    "Canada",
+    "Ottawa"
+   ]
+  },
+  {
+   "mot": "Hamilton",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville de l'Ontario, mais aussi capitale des Bermudes, ville de Nouvelle-Zélande et nom de famille",
+   "ecarte_si": [
+    "Bermuda",
+    "Waikato",
+    "Formula 1",
+    "Mercedes",
+    "Ferrari",
+    "musical"
+   ],
+   "garde_si": [
+    "Ontario",
+    "Ont.",
+    "Ottawa",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "Quebec",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "mot du code radio, ou rues et lieux portant ce nom",
+   "ecarte_si": [
+    "calle Quebec",
+    "alphabet",
+    "Quebec Street",
+    "Alfa Bravo"
+   ],
+   "garde_si": [
+    "Montreal",
+    "Ottawa",
+    "Canadá",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "Halifax",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville anglaise et banque britannique",
+   "ecarte_si": [
+    "mortgage",
+    "house prices",
+    "Yorkshire",
+    "Calderdale",
+    "lender"
+   ],
+   "garde_si": [
+    "Nova Scotia",
+    "N.S.",
+    "Ottawa",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "Canadien",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'équipe de hockey de Montréal, ou le Canadien, affluent aux États-Unis",
+   "ecarte_si": [
+    "hockey",
+    "LNH",
+    "match",
+    "séries",
+    "gardien"
+   ],
+   "garde_si": [
+    "Ottawa",
+    "gouvernement",
+    "tarifs",
+    "Canada"
+   ]
+  },
+  {
+   "mot": "加拿大",
+   "langues": [
+    "zh"
+   ],
+   "sens": "nom de marques ou de produits, comme le homard ou le vin, sans actualité du pays",
+   "ecarte_si": [
+    "加拿大龙虾",
+    "加拿大鹅",
+    "羽绒服",
+    "加拿大鹅绒"
+   ],
+   "garde_si": [
+    "渥太华",
+    "关税",
+    "总理",
+    "Ottawa"
+   ]
+  }
+ ],
+ "voisins": [
+  "US"
+ ],
+ "a_part": [
+  "la LNH et le hockey",
+  "le curling",
+  "le Grand Prix de Montréal",
+  "les festivals de cinéma et d'humour",
+  "les voyages dans les Rocheuses",
+  "les faits divers locaux"
+ ]
+}

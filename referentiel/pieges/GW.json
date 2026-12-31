@@ -1,0 +1,287 @@
+{
+ "code": "GW",
+ "surs": [
+  {
+   "mot": "Bissau",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bafatá",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cacheu",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Bolama",
+   "langues": [
+    "pt",
+    "fr"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Bijagós",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Bissagos",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Canchungo",
+   "langues": [
+    "pt",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bubaque",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "île et ville"
+  },
+  {
+   "mot": "PAIGC",
+   "langues": [
+    "pt",
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "parti historique"
+  },
+  {
+   "mot": "Madem-G15",
+   "langues": [
+    "pt",
+    "fr",
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Bissorã",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "bissau-guinéen",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "guineense-bissau",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "比绍",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Bissau"
+  },
+  {
+   "mot": "Бисау",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Bissau"
+  },
+  {
+   "mot": "بيساو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Bissau"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bissau",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement bissau-guinéen",
+   "piege": "Sert aussi à nommer le pays dans « Guinea-Bissau »."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Guiné",
+   "langues": [
+    "pt"
+   ],
+   "sens": "en portugais, peut désigner la Guinée voisine",
+   "ecarte_si": [
+    "Conacri",
+    "Conakry",
+    "Equatorial",
+    "Doumbouya",
+    "Simandou",
+    "Nova Guiné"
+   ],
+   "garde_si": [
+    "Bissau",
+    "Bijagós",
+    "PAIGC",
+    "CEDEAO"
+   ]
+  },
+  {
+   "mot": "Guinea",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "it"
+   ],
+   "sens": "la Guinée-Conakry ou la Guinée équatoriale, pas Bissau",
+   "ecarte_si": [
+    "Conakry",
+    "Simandou",
+    "Malabo",
+    "Ecuatorial",
+    "Equatorial",
+    "bauxite",
+    "pig"
+   ],
+   "garde_si": [
+    "Bissau",
+    "Bijagos",
+    "cashew",
+    "PAIGC"
+   ]
+  },
+  {
+   "mot": "Papua New Guinea",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Papouasie-Nouvelle-Guinée",
+   "ecarte_si": [
+    "Port Moresby",
+    "Papua",
+    "Pacific",
+    "Bougainville",
+    "Highlands"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "bissap",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "boisson à l'hibiscus, proche par la forme",
+   "ecarte_si": [
+    "recette",
+    "jus",
+    "hibiscus",
+    "boisson",
+    "infusion",
+    "sirop"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Guinée",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Guinée voisine, quand le mot est seul",
+   "ecarte_si": [
+    "Conakry",
+    "Doumbouya",
+    "Simandou",
+    "CNRD",
+    "bauxite",
+    "équatoriale"
+   ],
+   "garde_si": [
+    "Bissau",
+    "Bijagós",
+    "PAIGC",
+    "bissau-guinéen"
+   ]
+  },
+  {
+   "mot": "caju",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la noix de cajou seule, produite aussi au Brésil",
+   "ecarte_si": [
+    "Brasil",
+    "Ceará",
+    "Piauí",
+    "receita",
+    "suco",
+    "Aracaju"
+   ],
+   "garde_si": [
+    "Bissau",
+    "campanha",
+    "exportação",
+    "guineense"
+   ]
+  }
+ ],
+ "voisins": [
+  "GN",
+  "SN",
+  "GQ",
+  "PG"
+ ],
+ "a_part": [
+  "la noix de cajou en cuisine",
+  "le carnaval de Bissau",
+  "le tourisme dans les Bijagós",
+  "la musique gumbé",
+  "les footballeurs nés à Bissau jouant ailleurs"
+ ]
+}

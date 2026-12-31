@@ -1,0 +1,312 @@
+{
+ "code": "BH",
+ "surs": [
+  {
+   "mot": "المنامة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Manama",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "المحرق",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "الرفاع",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "سترة البحرينية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "île et ville"
+  },
+  {
+   "mot": "مملكة البحرين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Kingdom of Bahrain",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Royaume de Bahreïn",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Alba Bahrain",
+   "langues": [
+    "en"
+   ],
+   "quoi": "société d'aluminium"
+  },
+  {
+   "mot": "Bapco",
+   "langues": [
+    "*"
+   ],
+   "quoi": "société pétrolière d'État"
+  },
+  {
+   "mot": "Mumtalakat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fonds souverain"
+  },
+  {
+   "mot": "dinar bahreïni",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الدينار البحريني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Al-Wefaq",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "parti d'opposition dissous"
+  },
+  {
+   "mot": "جمعية الوفاق",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parti d'opposition dissous"
+  },
+  {
+   "mot": "Sakhir",
+   "langues": [
+    "*"
+   ],
+   "quoi": "lieu du palais et du circuit"
+  },
+  {
+   "mot": "巴林王国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Бахрейн",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "בחריין",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Bahreyn",
+   "langues": [
+    "tr",
+    "fa"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Manama",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement bahreïnien",
+   "piege": ""
+  },
+  {
+   "mot": "المنامة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement bahreïnien",
+   "piege": "le mot veut aussi dire lieu où l'on dort"
+  },
+  {
+   "mot": "قصر الصخير",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le pouvoir royal",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Grand Prix de Bahreïn",
+   "langues": [
+    "*"
+   ],
+   "sens": "course automobile",
+   "ecarte_si": [
+    "Grand Prix",
+    "Formula 1",
+    "qualifying",
+    "pole",
+    "podium",
+    "essais",
+    "Pirelli",
+    "GP"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "البحرين",
+   "langues": [
+    "ar"
+   ],
+   "sens": "veut aussi dire « les deux mers » et désigne une ancienne région de l'est arabique",
+   "ecarte_si": [
+    "مجمع البحرين",
+    "مرج البحرين",
+    "إقليم البحرين القديم",
+    "الأحساء",
+    "سورة",
+    "تفسير"
+   ],
+   "garde_si": [
+    "المنامة",
+    "مملكة البحرين",
+    "البحريني",
+    "ملك"
+   ]
+  },
+  {
+   "mot": "Barein",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "patronymes et mots proches",
+   "ecarte_si": [
+    "apellido",
+    "bar",
+    "restaurante",
+    "futbolista",
+    "Bahrein Victorious"
+   ],
+   "garde_si": [
+    "Manama",
+    "Golfo",
+    "reino",
+    "Arabia"
+   ]
+  },
+  {
+   "mot": "Bahrain Victorious",
+   "langues": [
+    "*"
+   ],
+   "sens": "équipe cycliste",
+   "ecarte_si": [
+    "cycling",
+    "Tour de France",
+    "Giro",
+    "étape",
+    "stage",
+    "peloton",
+    "sprint",
+    "Vuelta"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Muharraq SC",
+   "langues": [
+    "en",
+    "ar"
+   ],
+   "sens": "club de football",
+   "ecarte_si": [
+    "match",
+    "league",
+    "AFC Cup",
+    "coach",
+    "striker",
+    "goal"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Arad",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "quartier de Muharraq, mais aussi ville de Roumanie et d'Israël",
+   "ecarte_si": [
+    "Romania",
+    "România",
+    "Negev",
+    "Timișoara",
+    "județul",
+    "UTA",
+    "Israel",
+    "Rumänien"
+   ],
+   "garde_si": [
+    "Bahrain",
+    "Muharraq",
+    "Manama",
+    "Bahreïn"
+   ]
+  }
+ ],
+ "voisins": [
+  "SA",
+  "QA",
+  "KW"
+ ],
+ "a_part": [
+  "la Formule 1 et le circuit de Sakhir",
+  "le cyclisme sous les couleurs du pays",
+  "les salons aéronautiques, vus par les exposants étrangers"
+ ]
+}

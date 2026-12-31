@@ -1,0 +1,395 @@
+{
+ "code": "BJ",
+ "surs": [
+  {
+   "mot": "Cotonou",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Parakou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Abomey-Calavi",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ouidah",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Natitingou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Djougou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bohicon",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lokossa",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sèmè-Kpodji",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Malanville",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville frontière avec le Niger"
+  },
+  {
+   "mot": "Glo-Djigbé",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "zone industrielle"
+  },
+  {
+   "mot": "Ganvié",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "cité lacustre"
+  },
+  {
+   "mot": "Tanguiéta",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "béninois",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "Beninese",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "贝宁共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "كوتونو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Cotonou"
+  },
+  {
+   "mot": "科托努",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Cotonou"
+  },
+  {
+   "mot": "Котону",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Cotonou"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Cotonou",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement béninois",
+   "piege": "La capitale officielle est Porto-Novo. L'accord de Cotonou lie l'UE et les pays ACP."
+  },
+  {
+   "mot": "La Marina",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le palais présidentiel à Cotonou",
+   "piege": "« Marina » est un mot et un prénom ordinaires."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Benin City",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "ville du Nigeria, capitale de l'État d'Edo",
+   "ecarte_si": [
+    "Edo",
+    "Nigeria",
+    "Oba",
+    "Obaseki",
+    "Okpebholo",
+    "Delta State"
+   ],
+   "garde_si": [
+    "Cotonou",
+    "Porto-Novo",
+    "Talon",
+    "béninois"
+   ]
+  },
+  {
+   "mot": "Benin Bronzes",
+   "langues": [
+    "en"
+   ],
+   "sens": "bronzes pillés au royaume du Bénin, dans l'actuel Nigeria",
+   "ecarte_si": [
+    "bronzes",
+    "Oba",
+    "Nigeria",
+    "British Museum",
+    "restitution",
+    "1897"
+   ],
+   "garde_si": [
+    "Cotonou",
+    "Abomey",
+    "Dahomey",
+    "Ouidah"
+   ]
+  },
+  {
+   "mot": "bronzes du Bénin",
+   "langues": [
+    "fr"
+   ],
+   "sens": "œuvres de l'ancien royaume situé au Nigeria",
+   "ecarte_si": [
+    "Oba",
+    "Nigeria",
+    "British Museum",
+    "Edo",
+    "1897",
+    "Benin City"
+   ],
+   "garde_si": [
+    "Abomey",
+    "Dahomey",
+    "Cotonou",
+    "béninois"
+   ]
+  },
+  {
+   "mot": "贝宁城",
+   "langues": [
+    "zh"
+   ],
+   "sens": "Benin City au Nigeria",
+   "ecarte_si": [
+    "尼日利亚",
+    "埃多州",
+    "青铜器",
+    "奥巴"
+   ],
+   "garde_si": [
+    "科托努",
+    "塔隆",
+    "波多诺伏",
+    "贝宁共和国"
+   ]
+  },
+  {
+   "mot": "Benin-Bronzen",
+   "langues": [
+    "de"
+   ],
+   "sens": "bronzes de Benin City au Nigeria",
+   "ecarte_si": [
+    "Nigeria",
+    "Humboldt Forum",
+    "Oba",
+    "Rückgabe",
+    "Edo"
+   ],
+   "garde_si": [
+    "Cotonou",
+    "Porto-Novo",
+    "Abomey",
+    "Talon"
+   ]
+  },
+  {
+   "mot": "Bight of Benin",
+   "langues": [
+    "en"
+   ],
+   "sens": "le golfe du Bénin, qui borde plusieurs pays",
+   "ecarte_si": [
+    "Nigeria",
+    "Lagos",
+    "Togo",
+    "offshore",
+    "maritime",
+    "piracy"
+   ],
+   "garde_si": [
+    "Cotonou",
+    "Porto-Novo",
+    "Beninese",
+    "Sèmè"
+   ]
+  },
+  {
+   "mot": "Porto-Novo",
+   "langues": [
+    "*"
+   ],
+   "sens": "aussi une ville du Cap-Vert et des lieux au Portugal, Brésil, Italie",
+   "ecarte_si": [
+    "Santo Antão",
+    "Cabo Verde",
+    "Cap-Vert",
+    "Ribeira",
+    "Portugal",
+    "Brasil"
+   ],
+   "garde_si": [
+    "Bénin",
+    "Benin",
+    "Cotonou",
+    "Assemblée"
+   ]
+  },
+  {
+   "mot": "Benin",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille ou prénom",
+   "ecarte_si": [
+    "Paul Benin",
+    "actor",
+    "professor",
+    "Mr",
+    "family"
+   ],
+   "garde_si": [
+    "Cotonou",
+    "Porto-Novo",
+    "government",
+    "Talon",
+    "Africa"
+   ]
+  },
+  {
+   "mot": "Benigni",
+   "langues": [
+    "it",
+    "en",
+    "fr"
+   ],
+   "sens": "nom proche par la forme",
+   "ecarte_si": [
+    "film",
+    "attore",
+    "Vita è bella",
+    "comico",
+    "Oscar"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Dahomey",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "titre d'un film et ancien nom du royaume",
+   "ecarte_si": [
+    "film",
+    "Berlinale",
+    "Ours d'or",
+    "Mati Diop",
+    "The Woman King",
+    "Netflix"
+   ],
+   "garde_si": [
+    "Cotonou",
+    "gouvernement",
+    "restitution",
+    "Abomey"
+   ]
+  }
+ ],
+ "voisins": [
+  "NG",
+  "TG",
+  "NE",
+  "BF"
+ ],
+ "a_part": [
+  "le vodun et les Vodun Days",
+  "les Guépards",
+  "le tourisme à Ganvié et Ouidah",
+  "le musée d'Abomey",
+  "Angélique et les artistes de la diaspora"
+ ]
+}

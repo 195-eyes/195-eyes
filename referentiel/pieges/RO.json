@@ -1,0 +1,413 @@
+{
+ "code": "RO",
+ "surs": [
+  {
+   "mot": "Bucarest",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "ro"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bucharest",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "București",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бухарест",
+   "langues": [
+    "ru",
+    "uk",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بوخارست",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "布加勒斯特",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bukarest",
+   "langues": [
+    "de",
+    "hu",
+    "sv"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Cluj-Napoca",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Timișoara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Iași",
+   "langues": [
+    "ro",
+    "en",
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Constanța",
+   "langues": [
+    "ro",
+    "en"
+   ],
+   "quoi": "port sur la mer Noire"
+  },
+  {
+   "mot": "Brașov",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Transylvanie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Transylvania",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Dobrogea",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Cotroceni",
+   "langues": [
+    "ro",
+    "en",
+    "fr"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "Hidroelectrica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État d'électricité"
+  },
+  {
+   "mot": "Romgaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État de gaz"
+  },
+  {
+   "mot": "Nuclearelectrica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État nucléaire"
+  },
+  {
+   "mot": "румынский",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "adjectif roumain"
+  },
+  {
+   "mot": "رومانيا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "罗马尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bucarest",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "sens": "le gouvernement roumain",
+   "piege": "Peut n'être que le lieu d'une réunion internationale."
+  },
+  {
+   "mot": "Cotroceni",
+   "langues": [
+    "ro",
+    "en"
+   ],
+   "sens": "la présidence roumaine",
+   "piege": "Cotroceni est aussi un quartier de Bucarest."
+  },
+  {
+   "mot": "Victoria Palace",
+   "langues": [
+    "en",
+    "ro"
+   ],
+   "sens": "le gouvernement roumain",
+   "piege": "Nom porté par des hôtels et des théâtres ailleurs."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Roma",
+   "langues": [
+    "ro",
+    "en",
+    "es",
+    "it",
+    "pt",
+    "de",
+    "*"
+   ],
+   "sens": "le peuple rom, ou la ville de Rome, confondus avec la Roumanie",
+   "ecarte_si": [
+    "minority",
+    "gitans",
+    "discrimination",
+    "Lazio",
+    "Vatican",
+    "Serie A",
+    "Colisée"
+   ],
+   "garde_si": [
+    "București",
+    "român",
+    "Bucharest",
+    "Romanian"
+   ]
+  },
+  {
+   "mot": "Romanian deadlift",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "exercice de musculation",
+   "ecarte_si": [
+    "workout",
+    "glutes",
+    "hamstrings",
+    "dumbbell",
+    "reps",
+    "gym"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "romaine",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la laitue romaine, ou ce qui vient de la Rome antique",
+   "ecarte_si": [
+    "lettuce",
+    "salade",
+    "E. coli",
+    "recall",
+    "empire",
+    "César",
+    "antique"
+   ],
+   "garde_si": [
+    "Bucarest",
+    "Bucharest",
+    "Moldavie",
+    "Danube"
+   ]
+  },
+  {
+   "mot": "Romanian",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "à ne pas confondre avec la langue romanche (Romansh) ou les Roms",
+   "ecarte_si": [
+    "Romansh",
+    "Rumantsch",
+    "Graubünden",
+    "Grisons",
+    "Suisse"
+   ],
+   "garde_si": [
+    "Bucharest",
+    "Romania",
+    "Danube",
+    "Carpathians"
+   ]
+  },
+  {
+   "mot": "Dacia",
+   "langues": [
+    "*"
+   ],
+   "sens": "la marque de voitures (filiale de Renault)",
+   "ecarte_si": [
+    "Duster",
+    "Sandero",
+    "SUV",
+    "Renault",
+    "essai",
+    "Jogger",
+    "ventes",
+    "Spring"
+   ],
+   "garde_si": [
+    "Mioveni",
+    "Pitești",
+    "grève",
+    "usine roumaine"
+   ]
+  },
+  {
+   "mot": "Rumänien",
+   "langues": [
+    "de"
+   ],
+   "sens": "à ne pas confondre avec la Roumélie ou Rûm, anciens noms ottomans",
+   "ecarte_si": [
+    "Rumelien",
+    "Osmanen",
+    "Rum-Seldschuken",
+    "Byzanz"
+   ],
+   "garde_si": [
+    "Bukarest",
+    "Moldau",
+    "Karpaten",
+    "Siebenbürgen"
+   ]
+  },
+  {
+   "mot": "Dracula",
+   "langues": [
+    "*"
+   ],
+   "sens": "le personnage de fiction et ses films",
+   "ecarte_si": [
+    "film",
+    "movie",
+    "Netflix",
+    "roman",
+    "Halloween",
+    "série",
+    "musical"
+   ],
+   "garde_si": [
+    "Bran",
+    "Transylvania",
+    "Romania",
+    "Roumanie"
+   ]
+  },
+  {
+   "mot": "Rumania",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "pâtisseries, noms de commerces ou rues nommés d'après le pays",
+   "ecarte_si": [
+    "calle",
+    "avenida",
+    "metro",
+    "restaurante",
+    "barrio"
+   ],
+   "garde_si": [
+    "Bucarest",
+    "gobierno",
+    "presidente",
+    "OTAN"
+   ]
+  },
+  {
+   "mot": "Craiova",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club Universitatea Craiova, qui relève du sport",
+   "ecarte_si": [
+    "Universitatea",
+    "Conference League",
+    "match",
+    "gol",
+    "transfer",
+    "scor"
+   ],
+   "garde_si": [
+    "primar",
+    "uzină",
+    "Ford",
+    "guvern"
+   ]
+  }
+ ],
+ "voisins": [
+  "MD",
+  "BG",
+  "HU"
+ ],
+ "a_part": [
+  "le football roumain",
+  "la gymnastique",
+  "le tennis",
+  "les châteaux et le tourisme en Transylvanie",
+  "le mythe de Dracula",
+  "les faits divers impliquant des Roumains à l'étranger"
+ ]
+}

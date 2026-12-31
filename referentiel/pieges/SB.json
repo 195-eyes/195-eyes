@@ -1,0 +1,410 @@
+{
+ "code": "SB",
+ "surs": [
+  {
+   "mot": "Solomon Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Honiara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "霍尼亚拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ホニアラ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Хониара",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "هونيارا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "所罗门群岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Соломоновы Острова",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Kepulauan Solomon",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Solomon Adaları",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Malaita",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île et province"
+  },
+  {
+   "mot": "Gizo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Makira",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île et province"
+  },
+  {
+   "mot": "Temotu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Tulagi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Auki, Malaita",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chef-lieu de Malaita"
+  },
+  {
+   "mot": "Royal Solomon Islands Police Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police nationale"
+  },
+  {
+   "mot": "Solomon Airlines",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Central Bank of Solomon Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Rennell",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île et province"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Honiara",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement salomonais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Solomon",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom et nom de famille courant, roi biblique",
+   "ecarte_si": [
+    "King",
+    "roi",
+    "Temple",
+    "actor",
+    "judge",
+    "wisdom",
+    "Northwestern",
+    "Jewish"
+   ],
+   "garde_si": [
+    "Islands",
+    "Honiara",
+    "Malaita",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Salomon",
+   "langues": [
+    "fr",
+    "es",
+    "de",
+    "pt"
+   ],
+   "sens": "marque d'articles de sport, roi biblique et nom de famille",
+   "ecarte_si": [
+    "ski",
+    "sneakers",
+    "chaussures",
+    "Amer Sports",
+    "trail",
+    "roi",
+    "Salomon Brothers",
+    "temple"
+   ],
+   "garde_si": [
+    "îles",
+    "islas",
+    "Honiara",
+    "Pacifique"
+   ]
+  },
+  {
+   "mot": "سليمان",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "sens": "prénom très courant, Suleiman",
+   "ecarte_si": [
+    "الملك",
+    "النبي",
+    "الرئيس",
+    "الوزير",
+    "السلطان",
+    "محمد",
+    "العطار"
+   ],
+   "garde_si": [
+    "جزر",
+    "هونيارا",
+    "المحيط الهادئ",
+    "غوادالكانال"
+   ]
+  },
+  {
+   "mot": "Süleyman",
+   "langues": [
+    "tr"
+   ],
+   "sens": "prénom turc et sultan",
+   "ecarte_si": [
+    "Sultan",
+    "Kanuni",
+    "bakan",
+    "Soylu",
+    "Demirel"
+   ],
+   "garde_si": [
+    "Adaları",
+    "Honiara",
+    "Pasifik",
+    "Çin"
+   ]
+  },
+  {
+   "mot": "Sulaiman",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "prénom courant et roi Salomon",
+   "ecarte_si": [
+    "Nabi",
+    "Sultan",
+    "Datuk",
+    "Ustaz",
+    "masjid"
+   ],
+   "garde_si": [
+    "Kepulauan",
+    "Honiara",
+    "Pasifik",
+    "Melanesia"
+   ]
+  },
+  {
+   "mot": "所罗门",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le roi Salomon, des entreprises et des œuvres",
+   "ecarte_si": [
+    "王",
+    "伪证",
+    "投资",
+    "基金",
+    "圣经",
+    "宝藏"
+   ],
+   "garde_si": [
+    "群岛",
+    "霍尼亚拉",
+    "太平洋",
+    "马莱塔"
+   ]
+  },
+  {
+   "mot": "Guadalcanal",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "ville d'Andalousie, bataille de 1942 et navires",
+   "ecarte_si": [
+    "Sevilla",
+    "Sierra Norte",
+    "1942",
+    "Marine",
+    "USS",
+    "veterano",
+    "battle",
+    "bataille"
+   ],
+   "garde_si": [
+    "Honiara",
+    "Solomon",
+    "province",
+    "premier"
+   ]
+  },
+  {
+   "mot": "Choiseul",
+   "langues": [
+    "fr"
+   ],
+   "sens": "ducs, ministre, passage et hôtels à Paris et ailleurs",
+   "ecarte_si": [
+    "duc",
+    "passage",
+    "Paris",
+    "rue",
+    "Praslin",
+    "hôtel"
+   ],
+   "garde_si": [
+    "Solomon",
+    "Salomon",
+    "Taro",
+    "province"
+   ]
+  },
+  {
+   "mot": "Santa Cruz",
+   "langues": [
+    "*"
+   ],
+   "sens": "des dizaines de villes (Bolivie, Californie, Tenerife)",
+   "ecarte_si": [
+    "Bolivia",
+    "California",
+    "Tenerife",
+    "Sierra",
+    "Argentina",
+    "Manila"
+   ],
+   "garde_si": [
+    "Solomon",
+    "Temotu",
+    "Lata",
+    "Honiara"
+   ]
+  },
+  {
+   "mot": "Isabel",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom et lieux nombreux",
+   "ecarte_si": [
+    "reina",
+    "queen",
+    "infanta",
+    "Puerto",
+    "actress",
+    "Ecuador"
+   ],
+   "garde_si": [
+    "Solomon",
+    "Buala",
+    "Honiara",
+    "province"
+   ]
+  },
+  {
+   "mot": "Western Province",
+   "langues": [
+    "en"
+   ],
+   "sens": "province de même nom en Zambie, au Sri Lanka, en Papouasie et au Kenya",
+   "ecarte_si": [
+    "Zambia",
+    "Sri Lanka",
+    "Colombo",
+    "Kenya",
+    "Mongu",
+    "Kandy"
+   ],
+   "garde_si": [
+    "Solomon",
+    "Gizo",
+    "Honiara",
+    "Munda"
+   ]
+  }
+ ],
+ "voisins": [
+  "PG",
+  "VU"
+ ],
+ "a_part": [
+  "la mémoire de la guerre du Pacifique (épaves, restes de soldats, commémorations)",
+  "les séismes et alertes au tsunami brefs",
+  "la plongée et les voyages",
+  "les Jeux du Pacifique et le football de plage"
+ ]
+}

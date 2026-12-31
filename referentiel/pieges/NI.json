@@ -1,0 +1,341 @@
+{
+ "code": "NI",
+ "surs": [
+  {
+   "mot": "Managua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Masaya",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "quoi": "ville et volcan"
+  },
+  {
+   "mot": "Matagalpa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Jinotega",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Chinandega",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de l'ouest"
+  },
+  {
+   "mot": "Estelí",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Bluefields",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de la côte caraïbe"
+  },
+  {
+   "mot": "Puerto Cabezas",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "port caraïbe"
+  },
+  {
+   "mot": "Bilwi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de la côte caraïbe"
+  },
+  {
+   "mot": "FSLN",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Frente Sandinista",
+   "langues": [
+    "es"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "sandinista",
+   "langues": [
+    "es",
+    "en",
+    "pt",
+    "it"
+   ],
+   "quoi": "mouvement au pouvoir"
+  },
+  {
+   "mot": "sandiniste",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "mouvement au pouvoir"
+  },
+  {
+   "mot": "Ometepe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île du lac Nicaragua"
+  },
+  {
+   "mot": "Río San Juan de Nicaragua",
+   "langues": [
+    "es"
+   ],
+   "quoi": "fleuve frontière"
+  },
+  {
+   "mot": "El Chipote",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "prison de Managua"
+  },
+  {
+   "mot": "马那瓜",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Манагуа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ماناغوا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "マナグア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Managua",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement nicaraguayen",
+   "piege": "souvent le simple lieu d'un événement"
+  },
+  {
+   "mot": "El Carmen",
+   "langues": [
+    "es"
+   ],
+   "sens": "la résidence du pouvoir à Managua",
+   "piege": "aussi un nom de quartiers dans tout le monde hispanique"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Granada",
+   "langues": [
+    "es",
+    "en",
+    "de"
+   ],
+   "sens": "ville et province d'Espagne",
+   "ecarte_si": [
+    "Andalucía",
+    "Alhambra",
+    "Andalusia",
+    "Sierra Nevada",
+    "Málaga",
+    "Granada CF"
+   ],
+   "garde_si": [
+    "Nicaragua",
+    "Lago Cocibolca",
+    "Managua",
+    "FSLN"
+   ]
+  },
+  {
+   "mot": "granada",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "fruit, ou arme explosive",
+   "ecarte_si": [
+    "explosión",
+    "fragmentação",
+    "zumo",
+    "policía detonó",
+    "granada de mano"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "León",
+   "langues": [
+    "es",
+    "fr"
+   ],
+   "sens": "ville d'Espagne, ville du Mexique, prénom et « lion »",
+   "ecarte_si": [
+    "Castilla y León",
+    "Guanajuato",
+    "zoo",
+    "lion",
+    "Lyon"
+   ],
+   "garde_si": [
+    "Nicaragua",
+    "UNAN",
+    "Managua",
+    "FSLN"
+   ]
+  },
+  {
+   "mot": "Rivas",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville de la banlieue de Madrid et nom de famille",
+   "ecarte_si": [
+    "Vaciamadrid",
+    "Madrid",
+    "ayuntamiento",
+    "concejal"
+   ],
+   "garde_si": [
+    "San Juan del Sur",
+    "Peñas Blancas",
+    "Managua",
+    "FSLN"
+   ]
+  },
+  {
+   "mot": "Madriz",
+   "langues": [
+    "es"
+   ],
+   "sens": "graphie familière de Madrid",
+   "ecarte_si": [
+    "Madrid",
+    "Real",
+    "Atleti",
+    "fiesta"
+   ],
+   "garde_si": [
+    "Somoto",
+    "Managua",
+    "FSLN",
+    "sandinista"
+   ]
+  },
+  {
+   "mot": "Nicaragua",
+   "langues": [
+    "es"
+   ],
+   "sens": "rues, places et barrios à ce nom ailleurs",
+   "ecarte_si": [
+    "calle Nicaragua",
+    "avenida Nicaragua",
+    "plaza Nicaragua",
+    "barrio Nicaragua"
+   ],
+   "garde_si": [
+    "Managua",
+    "Asamblea Nacional",
+    "FSLN",
+    "sandinista"
+   ]
+  },
+  {
+   "mot": "contras",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "« contre » en espagnol, ou l'ancienne guérilla citée pour des affaires américaines",
+   "ecarte_si": [
+    "pros y contras",
+    "en contra",
+    "Iran-Contra",
+    "a favor"
+   ],
+   "garde_si": [
+    "Managua",
+    "FSLN",
+    "sandinista",
+    "Matagalpa"
+   ]
+  },
+  {
+   "mot": "Sandino",
+   "langues": [
+    "es",
+    "en",
+    "it"
+   ],
+   "sens": "aéroport, club ou nom propre hors du pays, et ville de Cuba",
+   "ecarte_si": [
+    "Pinar del Río",
+    "Cuba",
+    "calle Sandino",
+    "Guane"
+   ],
+   "garde_si": [
+    "Managua",
+    "FSLN",
+    "sandinista",
+    "Matagalpa"
+   ]
+  }
+ ],
+ "voisins": [
+  "CR",
+  "HN"
+ ],
+ "a_part": [
+  "le base-ball local",
+  "le surf à San Juan del Sur",
+  "les volcans et le tourisme",
+  "les cigares d'Estelí",
+  "les fêtes religieuses"
+ ]
+}

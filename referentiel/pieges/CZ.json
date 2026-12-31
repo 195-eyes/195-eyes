@@ -1,0 +1,468 @@
+{
+ "code": "CZ",
+ "surs": [
+  {
+   "mot": "Česko",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "quoi": "le pays en tchèque"
+  },
+  {
+   "mot": "Praha",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Brno",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Ostrava",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Plzeň",
+   "langues": [
+    "cs"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Liberec",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Olomouc",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "České Budějovice",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Karlovy Vary",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville thermale"
+  },
+  {
+   "mot": "Sněmovna",
+   "langues": [
+    "cs"
+   ],
+   "quoi": "la chambre des députés"
+  },
+  {
+   "mot": "Česká národní banka",
+   "langues": [
+    "cs"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Hradní kancelář",
+   "langues": [
+    "cs"
+   ],
+   "quoi": "administration de la présidence"
+  },
+  {
+   "mot": "Občanská demokratická strana",
+   "langues": [
+    "cs"
+   ],
+   "quoi": "parti démocratique civique"
+  },
+  {
+   "mot": "hnutí ANO",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "quoi": "parti ANO"
+  },
+  {
+   "mot": "ČEZ",
+   "langues": [
+    "cs"
+   ],
+   "quoi": "électricien à majorité publique"
+  },
+  {
+   "mot": "Temelín",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Dukovany",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Чехия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Чехія",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "捷克",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "التشيك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Τσεχία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Çekya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Ceko",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Prague",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le gouvernement tchèque",
+   "piege": "le printemps de Prague, et des sommets tenus sur place"
+  },
+  {
+   "mot": "Strakova akademie",
+   "langues": [
+    "cs"
+   ],
+   "sens": "le gouvernement",
+   "piege": ""
+  },
+  {
+   "mot": "Pražský hrad",
+   "langues": [
+    "cs"
+   ],
+   "sens": "la présidence",
+   "piege": "aussi un lieu de visite"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Czech",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille aux États-Unis",
+   "ecarte_si": [
+    "County",
+    "coach",
+    "Texas",
+    "police",
+    "Nebraska",
+    "player"
+   ],
+   "garde_si": [
+    "Prague",
+    "Czech Republic",
+    "Czechia",
+    "government",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "check",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "« chèque » ou « contrôle », confondu avec « Czech »",
+   "ecarte_si": [
+    "checks",
+    "cheque",
+    "fact check",
+    "background check",
+    "paycheck",
+    "check-in"
+   ],
+   "garde_si": [
+    "Prague",
+    "Czechia",
+    "Czech government",
+    "Prague parliament"
+   ]
+  },
+  {
+   "mot": "cek",
+   "langues": [
+    "id",
+    "tr"
+   ],
+   "sens": "« vérifier » en indonésien, « chèque » en turc",
+   "ecarte_si": [
+    "cek fakta",
+    "cek harga",
+    "cek kosong",
+    "karşılıksız",
+    "saldo",
+    "hoaks"
+   ],
+   "garde_si": [
+    "Ceko",
+    "Praha",
+    "Praga",
+    "Çekya"
+   ]
+  },
+  {
+   "mot": "tchèque",
+   "langues": [
+    "fr"
+   ],
+   "sens": "« chèque » par faute de saisie et les « tchèques » d'une monnaie",
+   "ecarte_si": [
+    "chèque",
+    "banque",
+    "rejet",
+    "encaissement",
+    "paiement",
+    "fraude"
+   ],
+   "garde_si": [
+    "Prague",
+    "gouvernement",
+    "Tchéquie",
+    "couronne"
+   ]
+  },
+  {
+   "mot": "Bohemian",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "la vie de bohème et un club de San Francisco",
+   "ecarte_si": [
+    "rhapsody",
+    "lifestyle",
+    "fashion",
+    "Grove",
+    "artist",
+    "boho"
+   ],
+   "garde_si": [
+    "Prague",
+    "Czech",
+    "Bohemia",
+    "Moravia"
+   ]
+  },
+  {
+   "mot": "Praga",
+   "langues": [
+    "pl",
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "un quartier de Varsovie, et une marque de véhicules",
+   "ecarte_si": [
+    "Praga-Północ",
+    "Praga-Południe",
+    "Warszawa",
+    "dzielnica",
+    "Slavia Praga",
+    "Praga R1"
+   ],
+   "garde_si": [
+    "Czechy",
+    "Chequia",
+    "checo",
+    "República Checa"
+   ]
+  },
+  {
+   "mot": "Prague",
+   "langues": [
+    "en"
+   ],
+   "sens": "petites villes nommées Prague dans l'Oklahoma et le Nebraska",
+   "ecarte_si": [
+    "Oklahoma",
+    "Nebraska",
+    "Lincoln County",
+    "Kolache",
+    "high school",
+    "Minnesota"
+   ],
+   "garde_si": [
+    "Czech",
+    "Czechia",
+    "Czech government",
+    "Vltava"
+   ]
+  },
+  {
+   "mot": "printemps de Prague",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "*"
+   ],
+   "sens": "le mouvement de 1968 et un festival de musique",
+   "ecarte_si": [
+    "1968",
+    "Prague Spring",
+    "festival",
+    "orchestre",
+    "symphony",
+    "chars soviétiques"
+   ],
+   "garde_si": [
+    "gouvernement tchèque",
+    "Tchéquie",
+    "parlement tchèque",
+    "ministre tchèque"
+   ]
+  },
+  {
+   "mot": "Chechnya",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "la Tchétchénie, confondue avec la Tchéquie",
+   "ecarte_si": [
+    "Grozny",
+    "Chechen",
+    "tchétchène",
+    "Грозный",
+    "Чечня",
+    "車臣"
+   ],
+   "garde_si": [
+    "Prague",
+    "Czech",
+    "Чехия",
+    "捷克"
+   ]
+  },
+  {
+   "mot": "pistolet tchèque",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "des armes de marque tchèque citées dans des faits divers ailleurs",
+   "ecarte_si": [
+    "saisi",
+    "seized",
+    "police",
+    "CZ 75",
+    "pistol",
+    "trafic"
+   ],
+   "garde_si": [
+    "Prague",
+    "gouvernement tchèque",
+    "exportation",
+    "Tchéquie"
+   ]
+  },
+  {
+   "mot": "Cheque",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "« chèque », proche de « checo »",
+   "ecarte_si": [
+    "cheque sin fondos",
+    "banco",
+    "cobro",
+    "fraude",
+    "cheque-bebê",
+    "talão"
+   ],
+   "garde_si": [
+    "Chequia",
+    "checo",
+    "Praga",
+    "República Checa"
+   ]
+  }
+ ],
+ "voisins": [
+  "SK",
+  "PL",
+  "AT",
+  "DE"
+ ],
+ "a_part": [
+  "le hockey sur glace, le tennis et le football",
+  "la bière et la cuisine",
+  "les voyages et les enterrements de vie de garçon à la capitale",
+  "le verre et le cristal",
+  "le cinéma d'animation et les festivals",
+  "les courses de chevaux"
+ ]
+}

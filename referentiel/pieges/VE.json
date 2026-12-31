@@ -1,0 +1,433 @@
+{
+ "code": "VE",
+ "surs": [
+  {
+   "mot": "Maracaibo",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "grande ville et lac"
+  },
+  {
+   "mot": "Barquisimeto",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Maracay",
+   "langues": [
+    "es"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Puerto Ordaz",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "ville industrielle"
+  },
+  {
+   "mot": "Táchira",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "quoi": "État frontalier"
+  },
+  {
+   "mot": "Zulia",
+   "langues": [
+    "es"
+   ],
+   "quoi": "État pétrolier"
+  },
+  {
+   "mot": "Anzoátegui",
+   "langues": [
+    "es"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Monagas",
+   "langues": [
+    "es"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Paraguaná",
+   "langues": [
+    "es"
+   ],
+   "quoi": "péninsule et raffinerie"
+  },
+  {
+   "mot": "PDVSA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "PSUV",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Sebin",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "quoi": "service de renseignement"
+  },
+  {
+   "mot": "Faja del Orinoco",
+   "langues": [
+    "es"
+   ],
+   "quoi": "zone pétrolière"
+  },
+  {
+   "mot": "bolívar soberano",
+   "langues": [
+    "es"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "委内瑞拉石油公司",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "加拉加斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كاراكاس",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Каракас",
+   "langues": [
+    "ru",
+    "uk",
+    "bg",
+    "sr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "カラカス",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Marabino",
+   "langues": [
+    "es"
+   ],
+   "quoi": "habitant de Maracaibo"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Caracas",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "le gouvernement vénézuélien",
+   "piege": "Caracas FC est un club ; l'Université centrale ou le métro relèvent de la vie locale"
+  },
+  {
+   "mot": "Miraflores",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "la présidence vénézuélienne",
+   "piege": "Miraflores est aussi un quartier de Lima et des écluses du canal de Panama"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Tren de Aragua",
+   "langues": [
+    "es",
+    "en",
+    "pt",
+    "fr"
+   ],
+   "sens": "bande criminelle active au Chili, au Pérou, en Colombie et aux États-Unis",
+   "ecarte_si": [
+    "Chile",
+    "Perú",
+    "Santiago",
+    "Lima",
+    "deportation",
+    "New York",
+    "Texas",
+    "Alien Enemies Act"
+   ],
+   "garde_si": [
+    "Venezuela",
+    "Caracas",
+    "Tocorón",
+    "Maracay"
+   ]
+  },
+  {
+   "mot": "Aragua",
+   "langues": [
+    "es"
+   ],
+   "sens": "rivière, localités ou mot proche d'Aragon et Araguaia",
+   "ecarte_si": [
+    "Araguaia",
+    "Brasil",
+    "Aragón",
+    "Zaragoza"
+   ],
+   "garde_si": [
+    "Maracay",
+    "Venezuela",
+    "gobernador",
+    "Tocorón"
+   ]
+  },
+  {
+   "mot": "Bolívar",
+   "langues": [
+    "es",
+    "en",
+    "pt",
+    "fr"
+   ],
+   "sens": "département de Colombie, province d'Équateur, place, statue ou club",
+   "ecarte_si": [
+    "Cartagena",
+    "gobernación de Bolívar",
+    "La Paz",
+    "Club Bolívar",
+    "Guaranda",
+    "plaza",
+    "estatua"
+   ],
+   "garde_si": [
+    "Ciudad Bolívar",
+    "Arco Minero",
+    "BCV",
+    "Venezuela",
+    "devaluación"
+   ]
+  },
+  {
+   "mot": "Margarita",
+   "langues": [
+    "es",
+    "en",
+    "it",
+    "fr"
+   ],
+   "sens": "prénom, cocktail ou fleur",
+   "ecarte_si": [
+    "cocktail",
+    "tequila",
+    "pizza",
+    "recipe",
+    "Santa Margarita",
+    "flor"
+   ],
+   "garde_si": [
+    "isla",
+    "Nueva Esparta",
+    "Porlamar",
+    "Venezuela"
+   ]
+  },
+  {
+   "mot": "Mérida",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "Mérida au Mexique ou en Espagne",
+   "ecarte_si": [
+    "Yucatán",
+    "México",
+    "Extremadura",
+    "Badajoz",
+    "teatro romano"
+   ],
+   "garde_si": [
+    "Venezuela",
+    "Andes venezolanos",
+    "Táchira",
+    "ULA"
+   ]
+  },
+  {
+   "mot": "Valencia",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "pt",
+    "de",
+    "it"
+   ],
+   "sens": "Valence en Espagne",
+   "ecarte_si": [
+    "España",
+    "Generalitat",
+    "DANA",
+    "Mestalla",
+    "Fallas",
+    "orange",
+    "paella"
+   ],
+   "garde_si": [
+    "Carabobo",
+    "Venezuela",
+    "Maracay",
+    "Caracas"
+   ]
+  },
+  {
+   "mot": "Carabobo",
+   "langues": [
+    "es"
+   ],
+   "sens": "rue, place ou navire portant le nom de la bataille",
+   "ecarte_si": [
+    "calle Carabobo",
+    "Buenos Aires",
+    "Lima",
+    "fragata"
+   ],
+   "garde_si": [
+    "Valencia",
+    "gobernador",
+    "Venezuela",
+    "Puerto Cabello"
+   ]
+  },
+  {
+   "mot": "Orinoco",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "pt"
+   ],
+   "sens": "chanson, marque, crocodile ou fleuve partagé avec la Colombie",
+   "ecarte_si": [
+    "Flow",
+    "Enya",
+    "Vichada",
+    "Meta",
+    "tobacco"
+   ],
+   "garde_si": [
+    "Venezuela",
+    "Caracas",
+    "Faja",
+    "delta",
+    "PDVSA"
+   ]
+  },
+  {
+   "mot": "Little Venice",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "quartier de Londres ; « petite Venise » est le sens du nom Venezuela",
+   "ecarte_si": [
+    "London",
+    "canal boat",
+    "Paddington",
+    "Colmar"
+   ],
+   "garde_si": [
+    "Venezuela",
+    "Caracas",
+    "Maduro government",
+    "Orinoco"
+   ]
+  },
+  {
+   "mot": "فينيسيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "Venise, proche à l'oreille de Venezuela",
+   "ecarte_si": [
+    "إيطاليا",
+    "مهرجان",
+    "السينمائي",
+    "القوارب"
+   ],
+   "garde_si": [
+    "كاراكاس",
+    "النفط",
+    "العقوبات",
+    "المعارضة"
+   ]
+  }
+ ],
+ "voisins": [
+  "CO",
+  "GY",
+  "BR",
+  "TT",
+  "CW",
+  "AW"
+ ],
+ "a_part": [
+  "les Miss Venezuela",
+  "le baseball",
+  "la salsa et le joropo",
+  "les telenovelas",
+  "le saut Angel pour le voyage",
+  "le rhum et le cacao"
+ ]
+}

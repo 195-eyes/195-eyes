@@ -1,0 +1,375 @@
+{
+ "code": "GL",
+ "surs": [
+  {
+   "mot": "Grønlands Selvstyre",
+   "langues": [
+    "da"
+   ],
+   "quoi": "le gouvernement autonome"
+  },
+  {
+   "mot": "Kalaallit Nunaat",
+   "langues": [
+    "kl",
+    "da",
+    "en"
+   ],
+   "quoi": "l'île en groenlandais"
+  },
+  {
+   "mot": "Greenland government",
+   "langues": [
+    "en"
+   ],
+   "quoi": "le gouvernement autonome"
+  },
+  {
+   "mot": "Nuuk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Ilulissat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du fjord glacé"
+  },
+  {
+   "mot": "Sisimiut",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Kangerlussuaq",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Qaqortoq",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Narsaq",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site minier de terres rares"
+  },
+  {
+   "mot": "Pituffik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "base spatiale américaine"
+  },
+  {
+   "mot": "Inatsisartut",
+   "langues": [
+    "kl",
+    "da",
+    "en"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Naalakkersuisut",
+   "langues": [
+    "kl",
+    "da",
+    "en"
+   ],
+   "quoi": "le gouvernement autonome"
+  },
+  {
+   "mot": "Royal Greenland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise publique de pêche"
+  },
+  {
+   "mot": "Siumut",
+   "langues": [
+    "kl",
+    "da",
+    "en"
+   ],
+   "quoi": "parti social-démocrate"
+  },
+  {
+   "mot": "Inuit Ataqatigiit",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Kvanefjeld",
+   "langues": [
+    "*"
+   ],
+   "quoi": "gisement contesté"
+  },
+  {
+   "mot": "Гренландия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom de l'île"
+  },
+  {
+   "mot": "格陵兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom de l'île"
+  },
+  {
+   "mot": "غرينلاند",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom de l'île"
+  },
+  {
+   "mot": "Γροιλανδία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom de l'île"
+  },
+  {
+   "mot": "グリーンランド",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "le nom de l'île"
+  },
+  {
+   "mot": "Grenlandia",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "le nom de l'île"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nuuk",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement groenlandais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Greenland",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes, rues et écoles nommées Greenland aux États-Unis, en Angleterre et à la Barbade",
+   "ecarte_si": [
+    "New Hampshire",
+    "Arkansas",
+    "Barbados",
+    "Road",
+    "High School",
+    "Portsmouth",
+    "garden centre",
+    "Drive"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "Denmark",
+    "Arctic",
+    "ice sheet",
+    "Inuit",
+    "rare earths"
+   ]
+  },
+  {
+   "mot": "Greenland",
+   "langues": [
+    "en"
+   ],
+   "sens": "titre d'un film catastrophe",
+   "ecarte_si": [
+    "film",
+    "movie",
+    "trailer",
+    "box office",
+    "streaming",
+    "sequel",
+    "Migration",
+    "cast"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "Denmark",
+    "government",
+    "Inuit"
+   ]
+  },
+  {
+   "mot": "Grønland",
+   "langues": [
+    "no"
+   ],
+   "sens": "un quartier d'Oslo",
+   "ecarte_si": [
+    "Oslo",
+    "T-bane",
+    "Tøyen",
+    "bydel",
+    "politiet i Oslo",
+    "Grønlandsleiret"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "Danmark",
+    "Inatsisartut",
+    "indlandsisen",
+    "Arktis"
+   ]
+  },
+  {
+   "mot": "Green Land",
+   "langues": [
+    "en",
+    "id"
+   ],
+   "sens": "noms de projets immobiliers et d'entreprises « Green Land » ou « Greenland » en Chine et en Asie",
+   "ecarte_si": [
+    "Holdings",
+    "developer",
+    "property",
+    "shares",
+    "Shanghai",
+    "绿地",
+    "apartment"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "Denmark",
+    "Arctic",
+    "ice"
+   ]
+  },
+  {
+   "mot": "Groenlandia",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "sens": "une société de production de cinéma italienne et des rues",
+   "ecarte_si": [
+    "film",
+    "produzione",
+    "regista",
+    "calle",
+    "cinema",
+    "Rai"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "Danimarca",
+    "Dinamarca",
+    "Artico",
+    "Ártico"
+   ]
+  },
+  {
+   "mot": "Grenada",
+   "langues": [
+    "*"
+   ],
+   "sens": "la Grenade et Grenade, proches dans les fautes et les traductions",
+   "ecarte_si": [
+    "Caribbean",
+    "Caraïbes",
+    "Granada",
+    "Andalusia",
+    "St George's",
+    "spice"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "Greenland",
+    "Arctic",
+    "Denmark"
+   ]
+  },
+  {
+   "mot": "Iceland",
+   "langues": [
+    "en",
+    "zh",
+    "*"
+   ],
+   "sens": "l'Islande, confondue avec le Groenland dans les discours et les traductions",
+   "ecarte_si": [
+    "Reykjavik",
+    "Icelandic",
+    "冰岛",
+    "Islande",
+    "Keflavik",
+    "Althing"
+   ],
+   "garde_si": [
+    "Nuuk",
+    "格陵兰",
+    "Greenlandic",
+    "Denmark"
+   ]
+  },
+  {
+   "mot": "绿地",
+   "langues": [
+    "zh"
+   ],
+   "sens": "« espace vert » et un grand promoteur immobilier chinois",
+   "ecarte_si": [
+    "集团",
+    "控股",
+    "房地产",
+    "公园",
+    "绿化",
+    "上海",
+    "债务"
+   ],
+   "garde_si": [
+    "格陵兰",
+    "努克",
+    "丹麦",
+    "冰盖"
+   ]
+  }
+ ],
+ "voisins": [
+  "IS",
+  "DK",
+  "CA"
+ ],
+ "a_part": [
+  "la fonte des glaces comme sujet scientifique mondial",
+  "les voyages, les icebergs et les croisières",
+  "la faune arctique, les ours et les requins",
+  "les expéditions sportives",
+  "la cuisine et les traditions inuites",
+  "le football"
+ ]
+}

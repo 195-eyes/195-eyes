@@ -1,0 +1,393 @@
+{
+ "code": "NA",
+ "surs": [
+  {
+   "mot": "Swakopmund",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Walvis Bay",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Oshakati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Ondangwa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rundu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Katima Mulilo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lüderitz",
+   "langues": [
+    "de",
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "port du sud"
+  },
+  {
+   "mot": "Keetmanshoop",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Otjiwarongo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Omusati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Ohangwena",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Oshikoto",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Otjozondjupa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Etosha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parc national"
+  },
+  {
+   "mot": "Oranjemund",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du diamant"
+  },
+  {
+   "mot": "Swapo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "NamPower",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie d'électricité publique"
+  },
+  {
+   "mot": "Namdeb",
+   "langues": [
+    "*"
+   ],
+   "quoi": "société diamantaire"
+  },
+  {
+   "mot": "Sossusvlei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site du désert"
+  },
+  {
+   "mot": "ناميبيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Намибия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "纳米比亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Windhoek",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement namibien",
+   "piege": "voir la déclaration de Windhoek et la bière du même nom"
+  },
+  {
+   "mot": "ويندهوك",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement namibien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Windhoek",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de bière",
+   "ecarte_si": [
+    "beer",
+    "Lager",
+    "bière",
+    "Bier",
+    "brewery",
+    "bottle"
+   ],
+   "garde_si": [
+    "Namibia",
+    "Namibie",
+    "Swakopmund",
+    "Swapo"
+   ]
+  },
+  {
+   "mot": "Déclaration de Windhoek",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "texte de référence sur la liberté de la presse",
+   "ecarte_si": [
+    "liberté de la presse",
+    "press freedom",
+    "UNESCO",
+    "World Press Freedom Day",
+    "Windhoek Declaration"
+   ],
+   "garde_si": [
+    "Namibia",
+    "Windhoek",
+    "Namibie",
+    "Swakopmund"
+   ]
+  },
+  {
+   "mot": "NA",
+   "langues": [
+    "*"
+   ],
+   "sens": "abréviation « non disponible », Amérique du Nord, Assemblée nationale au Pakistan ; le code NA n'est pas un pays",
+   "ecarte_si": [
+    "N/A",
+    "North America",
+    "National Assembly",
+    "Islamabad",
+    "constituency",
+    "NA-"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "na",
+   "langues": [
+    "pt",
+    "pl",
+    "cs",
+    "sr",
+    "sw",
+    "id"
+   ],
+   "sens": "mot très courant (« dans la », « sur », « avec »)",
+   "ecarte_si": [
+    "na semana",
+    "na mesma",
+    "na Polsce",
+    "na sua"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Namibe",
+   "langues": [
+    "pt",
+    "en",
+    "fr"
+   ],
+   "sens": "province et ville d'Angola",
+   "ecarte_si": [
+    "Angola",
+    "Luanda",
+    "Huíla",
+    "Moçâmedes",
+    "porto do Namibe"
+   ],
+   "garde_si": [
+    "Namíbia",
+    "Windhoek",
+    "Namibia",
+    "Namibie"
+   ]
+  },
+  {
+   "mot": "Namib",
+   "langues": [
+    "*"
+   ],
+   "sens": "désert partagé avec l'Angola, et marques ou noms d'animaux",
+   "ecarte_si": [
+    "zoo",
+    "gecko",
+    "brand",
+    "Angola"
+   ],
+   "garde_si": [
+    "Namibia",
+    "Swakopmund",
+    "dunes",
+    "Windhoek"
+   ]
+  },
+  {
+   "mot": "Kunene",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "fleuve frontalier avec l'Angola et nom de famille en Afrique du Sud",
+   "ecarte_si": [
+    "Angola",
+    "Johannesburg",
+    "ANC",
+    "councillor",
+    "MEC"
+   ],
+   "garde_si": [
+    "Namibia",
+    "Opuwo",
+    "Windhoek",
+    "Namibie"
+   ]
+  },
+  {
+   "mot": "Luderitz",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "nom de famille, et rues contestées en Allemagne",
+   "ecarte_si": [
+    "Straße",
+    "Bremen",
+    "Umbenennung",
+    "professor"
+   ],
+   "garde_si": [
+    "Namibia",
+    "hydrogen",
+    "Windhoek",
+    "Namibie"
+   ]
+  },
+  {
+   "mot": "Nambia",
+   "langues": [
+    "en"
+   ],
+   "sens": "faute de frappe ou pays inventé, devenu un sujet de plaisanterie",
+   "ecarte_si": [
+    "gaffe",
+    "meme",
+    "covfefe",
+    "slip of the tongue"
+   ],
+   "garde_si": [
+    "Windhoek",
+    "Namibia",
+    "Namibie",
+    "Swakopmund"
+   ]
+  },
+  {
+   "mot": "Caprivi",
+   "langues": [
+    "de",
+    "it"
+   ],
+   "sens": "nom d'un ancien chancelier allemand et rues à ce nom ; aussi l'ancienne bande de Caprivi",
+   "ecarte_si": [
+    "Kanzler",
+    "Reichskanzler",
+    "Straße",
+    "1890"
+   ],
+   "garde_si": [
+    "Namibia",
+    "Zambezi Region",
+    "Katima",
+    "Windhoek"
+   ]
+  }
+ ],
+ "voisins": [
+  "AO",
+  "BW",
+  "ZA",
+  "ZM"
+ ],
+ "a_part": [
+  "tourisme dans les dunes et à Etosha",
+  "rhinocéros dans des récits de voyage",
+  "courses cyclistes et sprint",
+  "maisons et séjours de célébrités en Namibie"
+ ]
+}

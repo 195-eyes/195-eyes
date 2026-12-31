@@ -1,0 +1,384 @@
+{
+ "code": "MM",
+ "surs": [
+  {
+   "mot": "Naypyidaw",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nay Pyi Taw",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "နေပြည်တော်",
+   "langues": [
+    "my"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "内比都",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ネピドー",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "نايبيداو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Yangon",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "ရန်ကုန်",
+   "langues": [
+    "my"
+   ],
+   "quoi": "Yangon"
+  },
+  {
+   "mot": "仰光",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Yangon"
+  },
+  {
+   "mot": "ヤンゴン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "Yangon"
+  },
+  {
+   "mot": "Mandalay Region",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "မန္တလေး",
+   "langues": [
+    "my"
+   ],
+   "quoi": "Mandalay"
+  },
+  {
+   "mot": "Tatmadaw",
+   "langues": [
+    "*"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Rakhine",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Sagaing",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Arakan Army",
+   "langues": [
+    "en"
+   ],
+   "quoi": "groupe armé"
+  },
+  {
+   "mot": "kyat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "缅甸",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ミャンマー",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ميانمار",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Мьянма",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Naypyidaw",
+   "langues": [
+    "*"
+   ],
+   "sens": "le pouvoir birman",
+   "piege": ""
+  },
+  {
+   "mot": "Yangon",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "l'ancien siège du pouvoir, parfois le pays",
+   "piege": "Surtout un lieu"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Burma",
+   "langues": [
+    "en"
+   ],
+   "sens": "recettes, chats, teck et campagnes militaires anciennes",
+   "ecarte_si": [
+    "Burma Star",
+    "veterans",
+    "railway",
+    "Burma Road",
+    "teak",
+    "Burma-Shave",
+    "Trinidad",
+    "VJ Day"
+   ],
+   "garde_si": [
+    "Myanmar",
+    "junta",
+    "Yangon",
+    "Rohingya"
+   ]
+  },
+  {
+   "mot": "Burmese",
+   "langues": [
+    "en"
+   ],
+   "sens": "chat et python birmans",
+   "ecarte_si": [
+    "cat",
+    "kitten",
+    "python",
+    "Everglades",
+    "breed",
+    "Florida",
+    "mountain dog"
+   ],
+   "garde_si": [
+    "Myanmar",
+    "junta",
+    "military",
+    "refugees"
+   ]
+  },
+  {
+   "mot": "birman",
+   "langues": [
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le chat sacré de Birmanie",
+   "ecarte_si": [
+    "chat",
+    "chaton",
+    "gato",
+    "Birma-Katze",
+    "race",
+    "élevage",
+    "félin"
+   ],
+   "garde_si": [
+    "Birmanie",
+    "junte",
+    "Rangoun",
+    "Myanmar"
+   ]
+  },
+  {
+   "mot": "Mandalay",
+   "langues": [
+    "*"
+   ],
+   "sens": "casino de Las Vegas, chanson, et de nombreux hôtels",
+   "ecarte_si": [
+    "Mandalay Bay",
+    "Las Vegas",
+    "resort",
+    "nightclub",
+    "hotel"
+   ],
+   "garde_si": [
+    "Myanmar",
+    "earthquake",
+    "junta",
+    "Irrawaddy"
+   ]
+  },
+  {
+   "mot": "Birmania",
+   "langues": [
+    "es",
+    "it",
+    "pl"
+   ],
+   "sens": "proche de Birmingham, et nom de bars ou de produits",
+   "ecarte_si": [
+    "Birmingham",
+    "bar",
+    "tienda",
+    "gato",
+    "perfume"
+   ],
+   "garde_si": [
+    "junta",
+    "Rangún",
+    "Myanmar",
+    "militar"
+   ]
+  },
+  {
+   "mot": "Burma",
+   "langues": [
+    "de",
+    "sv"
+   ],
+   "sens": "colle, noms de famille, et « Burma » mot de passe de publicité",
+   "ecarte_si": [
+    "Kleber",
+    "Straße",
+    "Familie",
+    "Restaurant",
+    "Werbung"
+   ],
+   "garde_si": [
+    "Myanmar",
+    "Junta",
+    "Rangun",
+    "Militär"
+   ]
+  },
+  {
+   "mot": "缅",
+   "langues": [
+    "zh"
+   ],
+   "sens": "« se souvenir » (缅怀) et abréviation du pays",
+   "ecarte_si": [
+    "缅怀",
+    "缅想",
+    "追缅",
+    "烈士",
+    "纪念",
+    "缅因"
+   ],
+   "garde_si": [
+    "缅北",
+    "中缅",
+    "缅军",
+    "缅甸",
+    "电诈"
+   ]
+  },
+  {
+   "mot": "Rangoon",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "beignets « crab rangoon » et film",
+   "ecarte_si": [
+    "crab rangoon",
+    "recipe",
+    "appetizer",
+    "film",
+    "restaurant",
+    "creeper"
+   ],
+   "garde_si": [
+    "Myanmar",
+    "junta",
+    "Yangon",
+    "military"
+   ]
+  },
+  {
+   "mot": "Shan",
+   "langues": [
+    "*"
+   ],
+   "sens": "État shan, mais aussi prénom, nom et mot courant",
+   "ecarte_si": [
+    "Tian Shan",
+    "Shan Foods",
+    "Shan Masala",
+    "山",
+    "actor",
+    "Shan State Street"
+   ],
+   "garde_si": [
+    "Myanmar",
+    "junta",
+    "Lashio",
+    "Kokang"
+   ]
+  }
+ ],
+ "voisins": [
+  "TH",
+  "BD",
+  "CN",
+  "IN",
+  "LA"
+ ],
+ "a_part": [
+  "les temples de Bagan et le tourisme",
+  "la cuisine birmane",
+  "les concours de beauté"
+ ]
+}

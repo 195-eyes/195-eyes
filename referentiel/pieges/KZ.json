@@ -1,0 +1,374 @@
+{
+ "code": "KZ",
+ "surs": [
+  {
+   "mot": "Astana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Астана",
+   "langues": [
+    "ru",
+    "kk",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أستانا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "阿斯塔纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Almaty",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Алматы",
+   "langues": [
+    "ru",
+    "kk"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "阿拉木图",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Chymkent",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Shymkent",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Karaganda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Aktau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port sur la Caspienne"
+  },
+  {
+   "mot": "Atyrau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville pétrolière"
+  },
+  {
+   "mot": "Baïkonour",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "cosmodrome loué à la Russie"
+  },
+  {
+   "mot": "Majilis",
+   "langues": [
+    "en",
+    "fr",
+    "kk-Latn"
+   ],
+   "quoi": "chambre basse"
+  },
+  {
+   "mot": "KazMunayGas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière d'État"
+  },
+  {
+   "mot": "Kazatomprom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État de l'uranium"
+  },
+  {
+   "mot": "Samruk-Kazyna",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fonds souverain"
+  },
+  {
+   "mot": "tenge",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Қазақстан",
+   "langues": [
+    "kk"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Казахстан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "哈萨克斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "كازاخستان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Astana",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement kazakh",
+   "piege": "Le « processus d'Astana » porte sur la Syrie ; Astana est aussi une équipe cycliste."
+  },
+  {
+   "mot": "Akorda",
+   "langues": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "sens": "la présidence kazakhe",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Astana Qazaqstan Team",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'équipe cycliste Astana",
+   "ecarte_si": [
+    "Tour de France",
+    "Giro",
+    "cycling",
+    "étape",
+    "rider",
+    "sprint",
+    "peloton",
+    "XDS"
+   ],
+   "garde_si": [
+    "gouvernement",
+    "president",
+    "tenge",
+    "Astana"
+   ]
+  },
+  {
+   "mot": "processus d'Astana",
+   "langues": [
+    "fr",
+    "en",
+    "ar",
+    "tr",
+    "ru"
+   ],
+   "sens": "pourparlers sur la Syrie tenus au Kazakhstan",
+   "ecarte_si": [
+    "Syria",
+    "Syrie",
+    "Idlib",
+    "guarantors",
+    "ceasefire",
+    "مسار"
+   ],
+   "garde_si": [
+    "Kazakh",
+    "Kazakhstan",
+    "Astana",
+    "Almaty"
+   ]
+  },
+  {
+   "mot": "Cossack",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "ru"
+   ],
+   "sens": "les Cosaques, mot proche de Kazakh (казак / казах)",
+   "ecarte_si": [
+    "Zaporizhzhia",
+    "Don",
+    "Kuban",
+    "hetman",
+    "Ukraine",
+    "казачий",
+    "атаман"
+   ],
+   "garde_si": [
+    "Astana",
+    "Almaty",
+    "Kazakh",
+    "Kazakhstan"
+   ]
+  },
+  {
+   "mot": "Kazakh",
+   "langues": [
+    "zh",
+    "en"
+   ],
+   "sens": "la minorité kazakhe de Chine ou de Mongolie",
+   "ecarte_si": [
+    "Xinjiang",
+    "Ili",
+    "新疆",
+    "伊犁",
+    "Bayan-Olgii",
+    "eagle hunter"
+   ],
+   "garde_si": [
+    "Astana",
+    "Almaty",
+    "Majilis",
+    "tenge"
+   ]
+  },
+  {
+   "mot": "Казань",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la ville russe de Kazan, proche de Казахстан",
+   "ecarte_si": [
+    "Татарстан",
+    "Рубин",
+    "Иннополис",
+    "Astana"
+   ],
+   "garde_si": [
+    "Астана",
+    "Алматы",
+    "тенге",
+    "Казахстан"
+   ]
+  },
+  {
+   "mot": "lancement depuis Baïkonour",
+   "langues": [
+    "fr",
+    "en",
+    "ru"
+   ],
+   "sens": "lancements russes depuis le cosmodrome, qui parlent surtout de la Russie",
+   "ecarte_si": [
+    "Soyuz",
+    "Roscosmos",
+    "ISS",
+    "cosmonaut",
+    "launch",
+    "Progress"
+   ],
+   "garde_si": [
+    "Kazakh government",
+    "Astana",
+    "bail",
+    "retombées"
+   ]
+  },
+  {
+   "mot": "Borat",
+   "langues": [
+    "*"
+   ],
+   "sens": "le film satirique sur un faux Kazakhstan",
+   "ecarte_si": [
+    "film",
+    "movie",
+    "sequel",
+    "comedy",
+    "mankini"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Tengiz",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom géorgien ; le gisement de Tengiz est kazakh",
+   "ecarte_si": [
+    "Tbilisi",
+    "gelandewagen",
+    "actor",
+    "réalisateur"
+   ],
+   "garde_si": [
+    "Chevron",
+    "oil field",
+    "Tengizchevroil",
+    "Kazakhstan"
+   ]
+  }
+ ],
+ "voisins": [
+  "KG",
+  "UZ",
+  "TM",
+  "RU",
+  "CN"
+ ],
+ "a_part": [
+  "la boxe, l'haltérophilie et le cyclisme",
+  "le patinage artistique",
+  "la tenniswoman et le tennis",
+  "les Jeux nomades",
+  "les lancements spatiaux russes"
+ ]
+}

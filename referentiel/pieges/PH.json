@@ -1,0 +1,401 @@
+{
+ "code": "PH",
+ "surs": [
+  {
+   "mot": "马尼拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "マニラ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "마닐라",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "مانيلا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Манила",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Quezon City",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Cebu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île et ville"
+  },
+  {
+   "mot": "Davao",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mindanao",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Malacañang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "Bangko Sentral ng Pilipinas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Kamara ng mga Kinatawan",
+   "langues": [
+    "tl"
+   ],
+   "quoi": "chambre basse"
+  },
+  {
+   "mot": "PDP-Laban",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Lakas-CMD",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "菲律宾",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "フィリピン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "필리핀",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "الفلبين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Филиппины",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Pilipinas",
+   "langues": [
+    "tl"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Malacañang",
+   "langues": [
+    "*"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  },
+  {
+   "mot": "Manila",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement philippin",
+   "piege": "Aussi le papier, le chanvre et des prénoms"
+  },
+  {
+   "mot": "Batasan",
+   "langues": [
+    "tl",
+    "en"
+   ],
+   "sens": "la chambre des représentants",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "manila",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "papier kraft, chanvre et cordage",
+   "ecarte_si": [
+    "envelope",
+    "folder",
+    "rope",
+    "hemp",
+    "paper",
+    "sobre",
+    "mantón de Manila"
+   ],
+   "garde_si": [
+    "Philippines",
+    "government",
+    "Malacañang",
+    "Filipino"
+   ]
+  },
+  {
+   "mot": "Manila",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "châle de Manille et prénom ou nom",
+   "ecarte_si": [
+    "mantón",
+    "feria",
+    "flamenca",
+    "bordado",
+    "Sevilla"
+   ],
+   "garde_si": [
+    "Filipinas",
+    "gobierno",
+    "Malacañang",
+    "Senado filipino"
+   ]
+  },
+  {
+   "mot": "manille",
+   "langues": [
+    "fr"
+   ],
+   "sens": "pièce d'accastillage, jeu de cartes",
+   "ecarte_si": [
+    "bateau",
+    "chaîne",
+    "levage",
+    "belote",
+    "jeu de cartes",
+    "mousqueton"
+   ],
+   "garde_si": [
+    "Philippines",
+    "Pékin",
+    "gouvernement",
+    "Philippin"
+   ]
+  },
+  {
+   "mot": "菲",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "prénom ou transcription (菲律宾 mais aussi 菲尔, 王菲, 非洲 voisin)",
+   "ecarte_si": [
+    "芳菲",
+    "菲亚特",
+    "加菲猫",
+    "菲林",
+    "非洲"
+   ],
+   "garde_si": [
+    "中菲",
+    "菲方",
+    "菲军",
+    "仁爱礁",
+    "马尼拉"
+   ]
+  },
+  {
+   "mot": "比",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "abréviation japonaise des Philippines (比), mais « comparer », la Belgique (比利时)",
+   "ecarte_si": [
+    "比利时",
+    "比赛",
+    "比例",
+    "对比",
+    "比特币",
+    "比亚迪"
+   ],
+   "garde_si": [
+    "比国",
+    "日比",
+    "比政府",
+    "マニラ",
+    "フィリピン"
+   ]
+  },
+  {
+   "mot": "Philippine",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "sens": "prénom féminin, commune des Pays-Bas (moules)",
+   "ecarte_si": [
+    "princesse",
+    "actrice",
+    "mariage",
+    "moules",
+    "Zeeland",
+    "Mme"
+   ],
+   "garde_si": [
+    "Manille",
+    "Manila",
+    "Marine philippine",
+    "Malacañang"
+   ]
+  },
+  {
+   "mot": "Filipino",
+   "langues": [
+    "de",
+    "en"
+   ],
+   "sens": "modèles de biscuits et prénoms proches de Filippo",
+   "ecarte_si": [
+    "Filipinos galletas",
+    "biscuit",
+    "snack",
+    "cookie"
+   ],
+   "garde_si": [
+    "Manila",
+    "Senate",
+    "overseas workers",
+    "Malacañang"
+   ]
+  },
+  {
+   "mot": "Filipinas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "biscuits, rues et canards d'ailleurs",
+   "ecarte_si": [
+    "galletas",
+    "calle Filipinas",
+    "Avenida",
+    "pato",
+    "Artiach"
+   ],
+   "garde_si": [
+    "Manila",
+    "gobierno",
+    "Malacañang",
+    "Mindanao"
+   ]
+  },
+  {
+   "mot": "Luzon",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille, ville d'Espagne et détroit",
+   "ecarte_si": [
+    "Guadalajara España",
+    "actor",
+    "drag race",
+    "calle"
+   ],
+   "garde_si": [
+    "Philippines",
+    "typhoon",
+    "Manila",
+    "PAGASA"
+   ]
+  },
+  {
+   "mot": "NPA",
+   "langues": [
+    "en"
+   ],
+   "sens": "prêts non productifs, et préavis en Inde",
+   "ecarte_si": [
+    "bank",
+    "loan",
+    "bad debt",
+    "asset quality",
+    "RBI",
+    "provisioning"
+   ],
+   "garde_si": [
+    "Philippines",
+    "rebels",
+    "Mindanao",
+    "army"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "TW",
+  "VN",
+  "MY",
+  "ID"
+ ],
+ "a_part": [
+  "la boxe et le basket",
+  "les concours de beauté",
+  "les marins et travailleurs à l'étranger dans des faits divers",
+  "le tourisme"
+ ]
+}

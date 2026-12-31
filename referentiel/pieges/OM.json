@@ -1,0 +1,378 @@
+{
+ "code": "OM",
+ "surs": [
+  {
+   "mot": "سلطنة عمان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Sultanat d'Oman",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Sultanate of Oman",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "مسقط العمانية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "صلالة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Salalah",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "صحار",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Sohar",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Duqm",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port et zone économique"
+  },
+  {
+   "mot": "الدقم",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "port et zone économique"
+  },
+  {
+   "mot": "نزوى",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Nizwa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Dhofar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "ظفار",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Musandam",
+   "langues": [
+    "*"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Riyal omanais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الريال العماني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "阿曼苏丹国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Султанат Оман",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "סולטנות עומאן",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Umman Sultanlığı",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Kesultanan Oman",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nom officiel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Mascate",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement omanais",
+   "piege": "Muscat en anglais désigne aussi un cépage"
+  },
+  {
+   "mot": "Muscat",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement omanais",
+   "piege": "cépage muscat et villes américaines"
+  },
+  {
+   "mot": "مسقط",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement omanais",
+   "piege": "veut aussi dire lieu de naissance dans « مسقط رأس »"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Muscat",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "sens": "cépage, vin et raisin",
+   "ecarte_si": [
+    "wine",
+    "grape",
+    "vin",
+    "raisin",
+    "Moscato",
+    "Wein",
+    "vineyard",
+    "muscat de"
+   ],
+   "garde_si": [
+    "Oman",
+    "Omani",
+    "sultan",
+    "Gulf of Oman"
+   ]
+  },
+  {
+   "mot": "مسقط رأس",
+   "langues": [
+    "ar"
+   ],
+   "sens": "expression pour lieu de naissance",
+   "ecarte_si": [
+    "مسقط رأسه",
+    "مسقط رأسها",
+    "مسقط رأس",
+    "إسقاط",
+    "مسقط أفقي",
+    "مساقط المياه"
+   ],
+   "garde_si": [
+    "سلطنة",
+    "العماني",
+    "السلطان",
+    "عمان"
+   ]
+  },
+  {
+   "mot": "عمان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "Amman, capitale de Jordanie, écrite sans accent",
+   "ecarte_si": [
+    "الأردن",
+    "الأردني",
+    "الملك",
+    "أمانة عمان",
+    "إربد",
+    "الزرقاء",
+    "الدينار"
+   ],
+   "garde_si": [
+    "سلطنة",
+    "مسقط",
+    "العماني",
+    "السلطان"
+   ]
+  },
+  {
+   "mot": "Golfe d'Oman",
+   "langues": [
+    "*"
+   ],
+   "sens": "mer bordant plusieurs pays, citée pour des incidents",
+   "ecarte_si": [
+    "Gulf of Oman",
+    "tanker",
+    "Iran",
+    "US Navy",
+    "Fujairah",
+    "seized",
+    "drill",
+    "manoeuvres"
+   ],
+   "garde_si": [
+    "Omani",
+    "Muscat",
+    "sultanate",
+    "Oman's foreign ministry"
+   ]
+  },
+  {
+   "mot": "Oman",
+   "langues": [
+    "id"
+   ],
+   "sens": "prénom courant en Indonésie",
+   "ecarte_si": [
+    "Kang Oman",
+    "Pak Oman",
+    "warga",
+    "desa",
+    "Bandung",
+    "Sukabumi",
+    "polisi"
+   ],
+   "garde_si": [
+    "Muscat",
+    "Kesultanan",
+    "Sultan Oman",
+    "Timur Tengah"
+   ]
+  },
+  {
+   "mot": "阿曼",
+   "langues": [
+    "zh"
+   ],
+   "sens": "prénoms transcrits et mot inclus dans d'autres noms",
+   "ecarte_si": [
+    "阿曼达",
+    "阿曼多",
+    "阿曼尼",
+    "阿曼湾",
+    "阿曼西奥"
+   ],
+   "garde_si": [
+    "马斯喀特",
+    "阿曼苏丹国",
+    "苏丹",
+    "阿曼外交部"
+   ]
+  },
+  {
+   "mot": "Armani et Omani",
+   "langues": [
+    "en",
+    "it"
+   ],
+   "sens": "marque de mode et mot proche",
+   "ecarte_si": [
+    "Giorgio",
+    "fashion",
+    "mode",
+    "collection",
+    "perfume",
+    "Emporio"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Aman",
+   "langues": [
+    "tr",
+    "id",
+    "en"
+   ],
+   "sens": "mot turc et indonésien pour sécurité ou pitié, et chaîne d'hôtels",
+   "ecarte_si": [
+    "aman dikkat",
+    "situasi aman",
+    "resort",
+    "Aman Tokyo",
+    "hotel",
+    "aman Allah"
+   ],
+   "garde_si": [
+    "Umman",
+    "Maskat",
+    "Sultan",
+    "Körfez"
+   ]
+  }
+ ],
+ "voisins": [
+  "AE",
+  "YE",
+  "SA",
+  "JO"
+ ],
+ "a_part": [
+  "le tourisme et la nature",
+  "les offres d'emploi et travailleurs étrangers",
+  "les cyclones vus sous l'angle météo seulement"
+ ]
+}

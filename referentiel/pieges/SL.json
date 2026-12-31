@@ -1,0 +1,271 @@
+{
+ "code": "SL",
+ "surs": [
+  {
+   "mot": "Kenema",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Makeni",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Koidu",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville diamantifère"
+  },
+  {
+   "mot": "Kailahun",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville et district"
+  },
+  {
+   "mot": "Port Loko",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville et district"
+  },
+  {
+   "mot": "Pujehun",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Moyamba",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Tonkolili",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district minier"
+  },
+  {
+   "mot": "Koinadugu",
+   "langues": [
+    "en"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Bonthe",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville insulaire"
+  },
+  {
+   "mot": "Bumbuna",
+   "langues": [
+    "en"
+   ],
+   "quoi": "barrage"
+  },
+  {
+   "mot": "SLPP",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Sierra Leonean",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "سيراليوني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "塞拉利昂",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "Сьерра-Леоне",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Freetown",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement sierra-léonais",
+   "piege": "D'autres lieux s'appellent Freetown."
+  },
+  {
+   "mot": "State House",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence",
+   "piege": "Beaucoup de pays anglophones ont une State House."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Freetown",
+   "langues": [
+    "en",
+    "da",
+    "de"
+   ],
+   "sens": "Freetown Christiania à Copenhague ou des villes américaines",
+   "ecarte_si": [
+    "Christiania",
+    "Copenhagen",
+    "Massachusetts",
+    "Indiana",
+    "Bahamas",
+    "Kopenhagen",
+    "Freistadt"
+   ],
+   "garde_si": [
+    "Sierra Leone",
+    "Bio",
+    "Makeni",
+    "Lungi",
+    "SLPP"
+   ]
+  },
+  {
+   "mot": "Sierra",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "une chaîne de montagnes (sierra) dans de nombreux pays",
+   "ecarte_si": [
+    "Nevada",
+    "Madre",
+    "Morena",
+    "Gorda",
+    "Maestra",
+    "Tarahumara"
+   ],
+   "garde_si": [
+    "Leona",
+    "Leone",
+    "Freetown",
+    "Makeni"
+   ]
+  },
+  {
+   "mot": "Leone",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "sens": "nom de famille, prénom, lion en italien, ou la monnaie sierra-léonaise",
+   "ecarte_si": [
+    "film",
+    "regista",
+    "western",
+    "segno",
+    "zodiaco",
+    "zoo",
+    "Mostra",
+    "Venezia"
+   ],
+   "garde_si": [
+    "Sierra",
+    "Freetown",
+    "africano",
+    "diamanti",
+    "inflation",
+    "exchange rate"
+   ]
+  },
+  {
+   "mot": "Sierra Leone",
+   "langues": [
+    "en"
+   ],
+   "sens": "une entreprise, un nom de cheval ou d'artiste",
+   "ecarte_si": [
+    "Kentucky Derby",
+    "horse",
+    "jockey",
+    "Breeders' Cup",
+    "racehorse",
+    "album"
+   ],
+   "garde_si": [
+    "Freetown",
+    "government",
+    "president",
+    "Makeni",
+    "West Africa"
+   ]
+  },
+  {
+   "mot": "Kambia",
+   "langues": [
+    "en"
+   ],
+   "sens": "aussi un nom de lieu et de personne ailleurs",
+   "ecarte_si": [
+    "Cyprus",
+    "Kambia village",
+    "footballer",
+    "Greece"
+   ],
+   "garde_si": [
+    "Sierra Leone",
+    "district",
+    "Guinea border",
+    "Freetown"
+   ]
+  }
+ ],
+ "voisins": [
+  "LR",
+  "GN"
+ ],
+ "a_part": [
+  "les diamants dans les films",
+  "le tourisme des plages",
+  "le football amputé",
+  "la musique bubu",
+  "la mémoire d'Ebola dans les récits personnels"
+ ]
+}

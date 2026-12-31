@@ -1,0 +1,327 @@
+{
+ "code": "KH",
+ "surs": [
+  {
+   "mot": "Phnom Penh",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ភ្នំពេញ",
+   "langues": [
+    "km"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "金边市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "プノンペン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "프놈펜",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "พนมเปญ",
+   "langues": [
+    "th"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بنوم بنه",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Пномпень",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Siem Reap",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville d'Angkor"
+  },
+  {
+   "mot": "Sihanoukville",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "西港",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Sihanoukville"
+  },
+  {
+   "mot": "Battambang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cambodian People's Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "riel cambodgien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Preah Vihear",
+   "langues": [
+    "*"
+   ],
+   "quoi": "temple et province frontaliers"
+  },
+  {
+   "mot": "柬埔寨",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "カンボジア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "캄보디아",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "กัมพูชา",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "كمبوديا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "កម្ពុជា",
+   "langues": [
+    "km"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Phnom Penh",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement cambodgien",
+   "piege": ""
+  },
+  {
+   "mot": "Peace Palace",
+   "langues": [
+    "en"
+   ],
+   "sens": "le palais des réunions du gouvernement",
+   "piege": "Désigne surtout la Cour de La Haye"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "金边",
+   "langues": [
+    "zh"
+   ],
+   "sens": "bordure dorée (nom ordinaire)",
+   "ecarte_si": [
+    "镶金边",
+    "金边债券",
+    "金边股票",
+    "金边吊兰",
+    "金边眼镜"
+   ],
+   "garde_si": [
+    "柬埔寨",
+    "金边政府",
+    "中柬",
+    "金边当局"
+   ]
+  },
+  {
+   "mot": "Angkor",
+   "langues": [
+    "*"
+   ],
+   "sens": "bière, restaurants, parcs et jeux nommés d'après le site",
+   "ecarte_si": [
+    "restaurant",
+    "bière",
+    "beer",
+    "game",
+    "parc",
+    "hotel",
+    "Angkor Wat replica"
+   ],
+   "garde_si": [
+    "Cambodia",
+    "Siem Reap",
+    "Phnom Penh",
+    "heritage"
+   ]
+  },
+  {
+   "mot": "Cambodge",
+   "langues": [
+    "fr"
+   ],
+   "sens": "sandwich et restaurant (« Le Petit Cambodge »)",
+   "ecarte_si": [
+    "Petit Cambodge",
+    "restaurant",
+    "sandwich",
+    "Paris",
+    "attentats",
+    "recette"
+   ],
+   "garde_si": [
+    "Phnom Penh",
+    "gouvernement",
+    "frontière",
+    "Thaïlande"
+   ]
+  },
+  {
+   "mot": "Khmer Rouge",
+   "langues": [
+    "*"
+   ],
+   "sens": "comparaison politique dans d'autres pays",
+   "ecarte_si": [
+    "Khmers verts",
+    "Khmer Vert",
+    "Khmers rouges de",
+    "ayatollah",
+    "comparaison"
+   ],
+   "garde_si": [
+    "Cambodia",
+    "tribunal",
+    "Phnom Penh",
+    "genocide"
+   ]
+  },
+  {
+   "mot": "CPP",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle canadien (régime de pensions) et philippin (parti communiste)",
+   "ecarte_si": [
+    "pension",
+    "Canada Pension Plan",
+    "NPA",
+    "NDF",
+    "Manila",
+    "C++"
+   ],
+   "garde_si": [
+    "Phnom Penh",
+    "Senate Cambodia",
+    "opposition",
+    "Cambodian People's Party"
+   ]
+  },
+  {
+   "mot": "柬",
+   "langues": [
+    "zh"
+   ],
+   "sens": "lettre ou carton d'invitation (请柬)",
+   "ecarte_si": [
+    "请柬",
+    "書柬",
+    "喜柬",
+    "柬帖",
+    "书柬"
+   ],
+   "garde_si": [
+    "柬方",
+    "中柬",
+    "泰柬",
+    "柬军",
+    "柬埔寨"
+   ]
+  },
+  {
+   "mot": "riel",
+   "langues": [
+    "*"
+   ],
+   "sens": "ressemble au riyal, au réal et à un nom propre",
+   "ecarte_si": [
+    "riyal",
+    "Métis",
+    "Manitoba",
+    "cyclisme",
+    "Riel Day"
+   ],
+   "garde_si": [
+    "Phnom Penh",
+    "Cambodia",
+    "dollar",
+    "kingdom"
+   ]
+  }
+ ],
+ "voisins": [
+  "TH",
+  "VN",
+  "LA"
+ ],
+ "a_part": [
+  "le tourisme à Angkor",
+  "la cuisine khmère",
+  "la boxe kun khmer"
+ ]
+}

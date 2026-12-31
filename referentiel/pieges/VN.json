@@ -1,0 +1,376 @@
+{
+ "code": "VN",
+ "surs": [
+  {
+   "mot": "Hanoï",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Hà Nội",
+   "langues": [
+    "vi"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "河内市",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ハノイ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "하노이",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "هانوي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ханой",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ho Chi Minh City",
+   "langues": [
+    "en"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "TP.HCM",
+   "langues": [
+    "vi"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "胡志明市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Haiphong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Quốc hội Việt Nam",
+   "langues": [
+    "vi"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Đảng Cộng sản Việt Nam",
+   "langues": [
+    "vi"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "VinFast",
+   "langues": [
+    "*"
+   ],
+   "quoi": "constructeur automobile"
+  },
+  {
+   "mot": "Vingroup",
+   "langues": [
+    "*"
+   ],
+   "quoi": "conglomérat"
+  },
+  {
+   "mot": "Petrovietnam",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État"
+  },
+  {
+   "mot": "越南",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ベトナム",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "베트남",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "فيتنام",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Việt Nam",
+   "langues": [
+    "vi"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Hanoi",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement vietnamien",
+   "piege": "Aussi le lieu d'un sommet et le casse-tête des tours de Hanoï"
+  },
+  {
+   "mot": "Ba Đình",
+   "langues": [
+    "vi"
+   ],
+   "sens": "la direction de l'État",
+   "piege": "Aussi un simple arrondissement"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Vietnam",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "fr"
+   ],
+   "sens": "la guerre du Vietnam citée pour parler d'un autre pays, surtout des États-Unis",
+   "ecarte_si": [
+    "Vietnam veteran",
+    "Vietnam War",
+    "Vietnam era",
+    "draft",
+    "another Vietnam",
+    "su Vietnam",
+    "Vietnamkrieg",
+    "memorial"
+   ],
+   "garde_si": [
+    "Hanoi",
+    "government",
+    "exports",
+    "Vietnamese"
+   ]
+  },
+  {
+   "mot": "越",
+   "langues": [
+    "zh"
+   ],
+   "sens": "« dépasser », « plus... plus », Yue (Zhejiang), Guangdong (粤 voisin)",
+   "ecarte_si": [
+    "超越",
+    "越来越",
+    "越剧",
+    "穿越",
+    "跨越",
+    "优越",
+    "越野",
+    "越南街"
+   ],
+   "garde_si": [
+    "中越",
+    "越方",
+    "越共",
+    "越南",
+    "河内"
+   ]
+  },
+  {
+   "mot": "河内",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "sens": "Hanoï, mais aussi Henei, Kawachi au Japon et noms de famille",
+   "ecarte_si": [
+    "河内音頭",
+    "東大阪",
+    "河内長野",
+    "河内地方",
+    "大阪府",
+    "河内さん"
+   ],
+   "garde_si": [
+    "越南",
+    "ベトナム",
+    "越共",
+    "越方"
+   ]
+  },
+  {
+   "mot": "banh mi",
+   "langues": [
+    "*"
+   ],
+   "sens": "plats vietnamiens servis ailleurs",
+   "ecarte_si": [
+    "pho",
+    "recipe",
+    "restaurant",
+    "bakery",
+    "sandwich",
+    "banh mi shop"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Hanoi",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "les tours de Hanoï, jeu et exercice de programmation",
+   "ecarte_si": [
+    "Tower of Hanoi",
+    "Towers",
+    "puzzle",
+    "algorithm",
+    "tours de Hanoï",
+    "Türme"
+   ],
+   "garde_si": [
+    "Vietnam",
+    "government",
+    "airport",
+    "flood"
+   ]
+  },
+  {
+   "mot": "Nam",
+   "langues": [
+    "en"
+   ],
+   "sens": "argot pour la guerre du Vietnam, Namibie, prénom",
+   "ecarte_si": [
+    "vet",
+    "veteran",
+    "Namibia",
+    "singer",
+    "Korean"
+   ],
+   "garde_si": [
+    "Hanoi",
+    "Vietnamese",
+    "Saigon",
+    "Vietnam"
+   ]
+  },
+  {
+   "mot": "Saigon",
+   "langues": [
+    "*"
+   ],
+   "sens": "cannelle, restaurants, comédie musicale « Miss Saigon »",
+   "ecarte_si": [
+    "Miss Saigon",
+    "musical",
+    "cinnamon",
+    "restaurant",
+    "Fall of Saigon moment",
+    "recipe"
+   ],
+   "garde_si": [
+    "Vietnam",
+    "Ho Chi Minh City",
+    "Hanoi",
+    "port"
+   ]
+  },
+  {
+   "mot": "dong",
+   "langues": [
+    "*"
+   ],
+   "sens": "la monnaie, mais aussi « est » en chinois transcrit, noms et argot",
+   "ecarte_si": [
+    "Dong-a",
+    "Ding Dong",
+    "Dong Energy",
+    "bell",
+    "K-drama"
+   ],
+   "garde_si": [
+    "Hanoi",
+    "Vietnam",
+    "exchange rate",
+    "State Bank"
+   ]
+  },
+  {
+   "mot": "Da Nang",
+   "langues": [
+    "en"
+   ],
+   "sens": "souvenirs de soldats américains",
+   "ecarte_si": [
+    "veteran",
+    "1968",
+    "Vietnam War",
+    "Marine",
+    "Agent Orange"
+   ],
+   "garde_si": [
+    "Vietnam",
+    "tourism",
+    "APEC",
+    "government"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "LA",
+  "KH",
+  "TH"
+ ],
+ "a_part": [
+  "le tourisme en baie d'Along",
+  "la cuisine (pho)",
+  "les récits d'anciens combattants étrangers"
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "code": "MX",
+ "surs": [
+  {
+   "mot": "Tijuana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville frontalière"
+  },
+  {
+   "mot": "Monterrey",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Ciudad Juárez",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville frontalière"
+  },
+  {
+   "mot": "Culiacán",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale du Sinaloa"
+  },
+  {
+   "mot": "Acapulco",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Sinaloa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Michoacán",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Oaxaca",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Chiapas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Tamaulipas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Guanajuato",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Jalisco",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Quintana Roo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Pemex",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie pétrolière publique"
+  },
+  {
+   "mot": "Banxico",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Sedena",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ministère de la Défense"
+  },
+  {
+   "mot": "Tren Maya",
+   "langues": [
+    "es",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "chemin de fer public"
+  },
+  {
+   "mot": "CJNG",
+   "langues": [
+    "*"
+   ],
+   "quoi": "cartel de Jalisco"
+  },
+  {
+   "mot": "CDMX",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "sigle de la ville de Mexico"
+  },
+  {
+   "mot": "墨西哥城",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Мехико",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "مكسيكو سيتي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "メキシコシティ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ciudad de México",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement mexicain",
+   "piege": "désigne souvent la ville ou son administration locale"
+  },
+  {
+   "mot": "Palacio Nacional",
+   "langues": [
+    "es"
+   ],
+   "sens": "la présidence mexicaine",
+   "piege": "d'autres pays ont aussi un Palacio Nacional"
+  },
+  {
+   "mot": "Mexico",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement mexicain",
+   "piege": "en français, « Mexico » est la ville, « le Mexique » le pays"
+  },
+  {
+   "mot": "San Lázaro",
+   "langues": [
+    "es"
+   ],
+   "sens": "la Chambre des députés",
+   "piege": "aussi un saint, un hôpital et des quartiers ailleurs"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "New Mexico",
+   "langues": [
+    "en"
+   ],
+   "sens": "État des États-Unis",
+   "ecarte_si": [
+    "Albuquerque",
+    "Santa Fe",
+    "governor",
+    "Las Cruces",
+    "N.M."
+   ],
+   "garde_si": [
+    "Pemex",
+    "cartel",
+    "Ciudad de México",
+    "CDMX"
+   ]
+  },
+  {
+   "mot": "Nouveau-Mexique",
+   "langues": [
+    "fr"
+   ],
+   "sens": "État des États-Unis",
+   "ecarte_si": [
+    "Albuquerque",
+    "Santa Fe",
+    "gouverneur",
+    "Las Cruces"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Nuevo México",
+   "langues": [
+    "es"
+   ],
+   "sens": "État des États-Unis",
+   "ecarte_si": [
+    "Albuquerque",
+    "Santa Fe",
+    "gobernadora",
+    "Las Cruces"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "نيو مكسيكو",
+   "langues": [
+    "ar"
+   ],
+   "sens": "État des États-Unis",
+   "ecarte_si": [
+    "ولاية",
+    "ألبوكيرك",
+    "سانتا في",
+    "الحاكمة"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "新墨西哥",
+   "langues": [
+    "zh"
+   ],
+   "sens": "État des États-Unis",
+   "ecarte_si": [
+    "新墨西哥州",
+    "圣达菲",
+    "阿尔伯克基",
+    "州长"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Gulf of Mexico",
+   "langues": [
+    "en"
+   ],
+   "sens": "le golfe, souvent cité pour des tempêtes et le pétrole des États-Unis",
+   "ecarte_si": [
+    "hurricane",
+    "Louisiana",
+    "Florida",
+    "Texas",
+    "offshore",
+    "Gulf of America"
+   ],
+   "garde_si": [
+    "Pemex",
+    "Campeche",
+    "Veracruz",
+    "Ciudad de México"
+   ]
+  },
+  {
+   "mot": "golfe du Mexique",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le golfe, pas forcément le pays",
+   "ecarte_si": [
+    "ouragan",
+    "Louisiane",
+    "Floride",
+    "plateforme"
+   ],
+   "garde_si": [
+    "Pemex",
+    "Campeche",
+    "Ciudad de México",
+    "CDMX"
+   ]
+  },
+  {
+   "mot": "Estado de México",
+   "langues": [
+    "es"
+   ],
+   "sens": "l'un des États du Mexique, distinct de la ville et du pays dans son ensemble",
+   "ecarte_si": [
+    "municipio",
+    "Toluca",
+    "Ecatepec",
+    "Naucalpan"
+   ],
+   "garde_si": [
+    "gobierno federal",
+    "Ciudad de México",
+    "Pemex",
+    "CDMX"
+   ]
+  },
+  {
+   "mot": "Chihuahua",
+   "langues": [
+    "*"
+   ],
+   "sens": "la race de chien",
+   "ecarte_si": [
+    "dog",
+    "puppy",
+    "chien",
+    "Hund",
+    "perro",
+    "breed",
+    "adopt"
+   ],
+   "garde_si": [
+    "Ciudad Juárez",
+    "gobernadora",
+    "cartel",
+    "Sierra Tarahumara"
+   ]
+  },
+  {
+   "mot": "Puebla",
+   "langues": [
+    "es"
+   ],
+   "sens": "nom de villages en Espagne et en Argentine",
+   "ecarte_si": [
+    "Puebla de Sanabria",
+    "Puebla de Don Fadrique",
+    "Zamora",
+    "Toledo",
+    "Badajoz"
+   ],
+   "garde_si": [
+    "Cholula",
+    "BUAP",
+    "Volkswagen",
+    "Ciudad de México"
+   ]
+  },
+  {
+   "mot": "Durango",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville du Colorado, ville basque et modèle de voiture Dodge",
+   "ecarte_si": [
+    "Dodge",
+    "SUV",
+    "Colorado",
+    "Bizkaia",
+    "Vizcaya"
+   ],
+   "garde_si": [
+    "Mazatlán",
+    "Sinaloa",
+    "cartel",
+    "Ciudad de México"
+   ]
+  },
+  {
+   "mot": "Tequila",
+   "langues": [
+    "*"
+   ],
+   "sens": "la boisson, et non la ville ou le pays",
+   "ecarte_si": [
+    "cocktail",
+    "bottle",
+    "shots",
+    "margarita",
+    "distillery"
+   ],
+   "garde_si": [
+    "Jalisco",
+    "Amatitán",
+    "alcalde",
+    "Ciudad de México"
+   ]
+  },
+  {
+   "mot": "Guadalajara",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville et province d'Espagne",
+   "ecarte_si": [
+    "Castilla-La Mancha",
+    "Azuqueca",
+    "Sigüenza",
+    "Madrid",
+    "Henares"
+   ],
+   "garde_si": [
+    "Jalisco",
+    "Zapopan",
+    "cartel",
+    "Ciudad de México"
+   ]
+  },
+  {
+   "mot": "Mexican",
+   "langues": [
+    "en"
+   ],
+   "sens": "cuisine ou restaurant mexicain à l'étranger",
+   "ecarte_si": [
+    "restaurant",
+    "taco",
+    "food",
+    "wave",
+    "standoff",
+    "Mexican wave"
+   ],
+   "garde_si": [
+    "government",
+    "tariffs",
+    "border",
+    "Ciudad de México"
+   ]
+  },
+  {
+   "mot": "Mérida",
+   "langues": [
+    "es"
+   ],
+   "sens": "ville d'Espagne et ville du Venezuela",
+   "ecarte_si": [
+    "Extremadura",
+    "Badajoz",
+    "teatro romano",
+    "Venezuela",
+    "Táchira"
+   ],
+   "garde_si": [
+    "Yucatán",
+    "Campeche",
+    "Ciudad de México",
+    "Pemex"
+   ]
+  }
+ ],
+ "voisins": [
+  "US",
+  "GT",
+  "BZ"
+ ],
+ "a_part": [
+  "la Liga MX et la boxe",
+  "le Grand Prix de Mexico",
+  "la cuisine mexicaine",
+  "les plages de Cancún et la Riviera Maya",
+  "les telenovelas",
+  "le jour des morts"
+ ]
+}

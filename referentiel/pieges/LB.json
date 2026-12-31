@@ -1,0 +1,434 @@
+{
+ "code": "LB",
+ "surs": [
+  {
+   "mot": "بيروت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Beyrouth",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Beirut",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt",
+    "id"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бейрут",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "贝鲁特",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ביירות",
+   "langues": [
+    "he"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "黎巴嫩",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ливан",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "לבנון",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "حزب الله اللبناني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parti et mouvement armé"
+  },
+  {
+   "mot": "Baalbek",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "بعلبك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "صيدا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Nabatieh",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "النبطية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Zahlé",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville de la Békaa"
+  },
+  {
+   "mot": "Jounieh",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Dahiyeh",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "banlieue sud de la capitale"
+  },
+  {
+   "mot": "الضاحية الجنوبية لبيروت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "banlieue sud de la capitale"
+  },
+  {
+   "mot": "Banque du Liban",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "مصرف لبنان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "banque centrale"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Beyrouth",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement libanais",
+   "piege": "Beyrouth sert aussi d'image pour une ville en ruines"
+  },
+  {
+   "mot": "Beirut",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "le gouvernement libanais",
+   "piege": "nom d'un groupe de musique et d'un jeu à boire"
+  },
+  {
+   "mot": "بعبدا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence libanaise",
+   "piege": "Baabda est aussi un simple district"
+  },
+  {
+   "mot": "السراي الحكومي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement libanais",
+   "piege": "le mot sérail existe dans d'autres pays arabes"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Lebanon",
+   "langues": [
+    "en"
+   ],
+   "sens": "nombreuses villes américaines nommées Lebanon",
+   "ecarte_si": [
+    "Pennsylvania",
+    "Tennessee",
+    "New Hampshire",
+    "Ohio",
+    "Oregon",
+    "Missouri",
+    "county",
+    "sheriff",
+    "high school",
+    "Valley College"
+   ],
+   "garde_si": [
+    "Beirut",
+    "Hezbollah",
+    "Lebanese",
+    "Israel"
+   ]
+  },
+  {
+   "mot": "Tripoli",
+   "langues": [
+    "*"
+   ],
+   "sens": "capitale de la Libye, ou ville du nord du Liban",
+   "ecarte_si": [
+    "Libya",
+    "Libye",
+    "ليبيا",
+    "GNA",
+    "GNU",
+    "Tripolitania",
+    "Misrata",
+    "Benghazi",
+    "Tripolis Arkadia"
+   ],
+   "garde_si": [
+    "Lebanon",
+    "Liban",
+    "لبنان",
+    "Akkar",
+    "Beddawi"
+   ]
+  },
+  {
+   "mot": "tyre",
+   "langues": [
+    "en"
+   ],
+   "sens": "mot anglais pour pneu, et ville libanaise de Tyr",
+   "ecarte_si": [
+    "pneu",
+    "tyres",
+    "wheel",
+    "puncture",
+    "Michelin",
+    "rubber",
+    "car",
+    "flat tyre"
+   ],
+   "garde_si": [
+    "Lebanon",
+    "Lebanese",
+    "airstrike",
+    "UNIFIL",
+    "Sidon"
+   ]
+  },
+  {
+   "mot": "cèdre du Liban",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "arbre planté partout dans le monde",
+   "ecarte_si": [
+    "jardin",
+    "park",
+    "arbre",
+    "tree",
+    "botanique",
+    "Zeder",
+    "abattu",
+    "storm"
+   ],
+   "garde_si": [
+    "Liban",
+    "Lebanon",
+    "réserve du Chouf",
+    "forêt de Bcharré"
+   ]
+  },
+  {
+   "mot": "Byblos",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom d'hôtels, de banques, de salles et d'une ancienne police d'écriture",
+   "ecarte_si": [
+    "Saint-Tropez",
+    "hôtel",
+    "club",
+    "restaurant",
+    "Ford",
+    "Art Gallery",
+    "discothèque",
+    "Verona"
+   ],
+   "garde_si": [
+    "Liban",
+    "Lebanon",
+    "Jbeil",
+    "لبنان"
+   ]
+  },
+  {
+   "mot": "taboulé ou pain libanais",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "cuisine libanaise servie partout",
+   "ecarte_si": [
+    "recette",
+    "restaurant",
+    "Rezept",
+    "receta",
+    "traiteur",
+    "menu",
+    "food truck",
+    "mezze"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Sidon",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "nom biblique, prénom et patronyme",
+   "ecarte_si": [
+    "Bible",
+    "Gospel",
+    "sermon",
+    "church",
+    "Ubisoft",
+    "jeu",
+    "Mount Sidon",
+    "Zidon"
+   ],
+   "garde_si": [
+    "Lebanon",
+    "Liban",
+    "Saida",
+    "airstrike",
+    "Lebanese"
+   ]
+  },
+  {
+   "mot": "Hezbollah",
+   "langues": [
+    "*"
+   ],
+   "sens": "mouvements du même nom en Irak et ailleurs",
+   "ecarte_si": [
+    "Kataib",
+    "كتائب حزب الله",
+    "Iraq",
+    "Irak",
+    "Baghdad",
+    "Hijaz",
+    "Kurdish Hizbullah",
+    "Turkish Hizbullah"
+   ],
+   "garde_si": [
+    "Lebanon",
+    "Liban",
+    "Bekaa",
+    "Beirut",
+    "Israel"
+   ]
+  },
+  {
+   "mot": "لبنة ولبنان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "labneh, ou mont Liban comme nom de mosquées et de quartiers ailleurs",
+   "ecarte_si": [
+    "لبنة",
+    "وصفة",
+    "حي لبنان",
+    "شارع لبنان",
+    "ميدان لبنان",
+    "مطعم",
+    "المهندسين"
+   ],
+   "garde_si": [
+    "بيروت",
+    "حزب الله",
+    "اللبناني",
+    "الجنوب"
+   ]
+  }
+ ],
+ "voisins": [
+  "SY",
+  "IL"
+ ],
+ "a_part": [
+  "la gastronomie libanaise",
+  "la diaspora libanaise et ses commerces",
+  "la chanson et la télévision",
+  "le tourisme"
+ ]
+}

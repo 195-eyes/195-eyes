@@ -1,0 +1,311 @@
+{
+ "code": "MO",
+ "surs": [
+  {
+   "mot": "澳门",
+   "langues": [
+    "zh-Hans"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "澳門",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "マカオ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "마카오",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "ماكاو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Макао",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "มาเก๊า",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom du territoire"
+  },
+  {
+   "mot": "Cotai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier des casinos"
+  },
+  {
+   "mot": "路氹",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Cotai"
+  },
+  {
+   "mot": "Taipa",
+   "langues": [
+    "en",
+    "zh",
+    "de"
+   ],
+   "quoi": "île (le mot en portugais désigne aussi le pisé)"
+  },
+  {
+   "mot": "氹仔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "île de Taipa"
+  },
+  {
+   "mot": "Coloane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "路环",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "île de Coloane"
+  },
+  {
+   "mot": "pataca de Macau",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "MOP$",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "澳门特区",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "région administrative"
+  },
+  {
+   "mot": "Sands China",
+   "langues": [
+    "*"
+   ],
+   "quoi": "groupe de casinos"
+  },
+  {
+   "mot": "SJM Holdings",
+   "langues": [
+    "*"
+   ],
+   "quoi": "groupe de casinos"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "澳门特区政府",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le gouvernement de Macao",
+   "piege": ""
+  },
+  {
+   "mot": "Praia Grande",
+   "langues": [
+    "pt",
+    "en"
+   ],
+   "sens": "le siège du gouvernement, sur cette avenue",
+   "piege": "Ville balnéaire de l'État de São Paulo et plages portugaises"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "macaco",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "le singe",
+   "ecarte_si": [
+    "zoo",
+    "selva",
+    "fauna",
+    "primata",
+    "floresta",
+    "mono",
+    "animal",
+    "viral"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "macaw",
+   "langues": [
+    "en"
+   ],
+   "sens": "le perroquet ara",
+   "ecarte_si": [
+    "parrot",
+    "bird",
+    "zoo",
+    "rainforest",
+    "hyacinth",
+    "species",
+    "wildlife"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "macao",
+   "langues": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "sens": "ara en Amérique latine, plage dominicaine, jeu de cartes",
+   "ecarte_si": [
+    "guacamaya",
+    "ave",
+    "Punta Cana",
+    "Playa Macao",
+    "République dominicaine",
+    "juego de cartas",
+    "selva"
+   ],
+   "garde_si": [
+    "casino",
+    "China",
+    "gobierno",
+    "Cotai"
+   ]
+  },
+  {
+   "mot": "Macau",
+   "langues": [
+    "pt"
+   ],
+   "sens": "municipalité du Rio Grande do Norte et commune de Gironde",
+   "ecarte_si": [
+    "Rio Grande do Norte",
+    "RN",
+    "salinas",
+    "Natal",
+    "Médoc",
+    "Gironde",
+    "prefeitura de Macau"
+   ],
+   "garde_si": [
+    "China",
+    "Pequim",
+    "casino",
+    "Hong Kong"
+   ]
+  },
+  {
+   "mot": "MACAU",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "salon ou sigle d'entreprise, et « Macau scam » : arnaque téléphonique en Malaisie",
+   "ecarte_si": [
+    "Macau scam",
+    "Malaysia",
+    "MCMC",
+    "phone scam",
+    "victim",
+    "RM"
+   ],
+   "garde_si": [
+    "casino",
+    "Cotai",
+    "SAR government",
+    "Macau police"
+   ]
+  },
+  {
+   "mot": "澳",
+   "langues": [
+    "zh"
+   ],
+   "sens": "abréviation de l'Australie (澳洲) aussi bien que de Macao",
+   "ecarte_si": [
+    "澳洲",
+    "澳大利亚",
+    "澳网",
+    "中澳",
+    "澳元",
+    "澳大利亞"
+   ],
+   "garde_si": [
+    "港澳",
+    "澳门",
+    "澳門",
+    "赌场",
+    "博彩"
+   ]
+  },
+  {
+   "mot": "Pataca",
+   "langues": [
+    "pt",
+    "es"
+   ],
+   "sens": "ancienne pièce, pomme de terre (patata) et surnoms",
+   "ecarte_si": [
+    "moeda antiga",
+    "patata",
+    "receita",
+    "mina",
+    "Brasil Colônia"
+   ],
+   "garde_si": [
+    "Macau",
+    "China",
+    "câmbio",
+    "casino"
+   ]
+  }
+ ],
+ "voisins": [
+  "CN",
+  "HK"
+ ],
+ "a_part": [
+  "les casinos vus comme voyage",
+  "le Grand Prix automobile",
+  "les spectacles et la gastronomie"
+ ]
+}

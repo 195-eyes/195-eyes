@@ -1,0 +1,469 @@
+{
+ "code": "TR",
+ "surs": [
+  {
+   "mot": "Ankara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Анкара",
+   "langues": [
+    "ru",
+    "bg",
+    "sr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أنقرة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "安卡拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Istanbul",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "İstanbul",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Стамбул",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "إسطنبول",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "伊斯坦布尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Izmir",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Gaziantep",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Diyarbakır",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Anatolie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "AKP",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "CHP",
+   "langues": [
+    "tr",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "principal parti d'opposition"
+  },
+  {
+   "mot": "TBMM",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Türkiye",
+   "langues": [
+    "tr",
+    "en",
+    "*"
+   ],
+   "quoi": "nom officiel du pays"
+  },
+  {
+   "mot": "Турция",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "تركيا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "土耳其",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Baykar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fabricant de drones"
+  },
+  {
+   "mot": "BOTAŞ",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État du gaz"
+  },
+  {
+   "mot": "Turkish lira",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ankara",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement turc",
+   "piege": "Ankara est aussi un tissu africain imprimé."
+  },
+  {
+   "mot": "Beştepe",
+   "langues": [
+    "tr",
+    "en"
+   ],
+   "sens": "la présidence turque",
+   "piege": "Nom de quartier porté ailleurs en Turquie."
+  },
+  {
+   "mot": "Sublime Porte",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement ottoman, parfois turc",
+   "piege": "Emploi historique."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "turkey",
+   "langues": [
+    "en"
+   ],
+   "sens": "la dinde",
+   "ecarte_si": [
+    "Thanksgiving",
+    "recipe",
+    "roast",
+    "bird flu",
+    "farm",
+    "Christmas dinner",
+    "poultry",
+    "Butterball"
+   ],
+   "garde_si": [
+    "Ankara",
+    "lira",
+    "Istanbul",
+    "Syria",
+    "NATO"
+   ]
+  },
+  {
+   "mot": "ankara fabric",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le tissu wax appelé ankara au Nigeria et en Afrique de l'Ouest",
+   "ecarte_si": [
+    "fabric",
+    "styles",
+    "gown",
+    "asoebi",
+    "fashion",
+    "tailor",
+    "pagne",
+    "Lagos"
+   ],
+   "garde_si": [
+    "Turkey",
+    "government",
+    "minister",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "Turkey",
+   "langues": [
+    "en"
+   ],
+   "sens": "lieux du même nom aux États-Unis et l'expression « cold turkey »",
+   "ecarte_si": [
+    "Turkey Creek",
+    "Turkey Point",
+    "Texas",
+    "cold turkey",
+    "Wild Turkey",
+    "bowling"
+   ],
+   "garde_si": [
+    "Ankara",
+    "Turkish",
+    "lira",
+    "TBMM"
+   ]
+  },
+  {
+   "mot": "Turkic",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "ru"
+   ],
+   "sens": "les peuples et langues turciques, qui ne sont pas la Turquie",
+   "ecarte_si": [
+    "Kazakh",
+    "Uzbek",
+    "Uyghur",
+    "Tatar",
+    "Yakut",
+    "Turkic states"
+   ],
+   "garde_si": [
+    "Ankara",
+    "Turkey",
+    "TBMM",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "turc",
+   "langues": [
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "de"
+   ],
+   "sens": "expressions : tête de Turc, bain turc, café turc, toilettes à la turque",
+   "ecarte_si": [
+    "tête de",
+    "bain",
+    "hammam",
+    "café",
+    "recette",
+    "loukoum",
+    "kebab"
+   ],
+   "garde_si": [
+    "Ankara",
+    "gouvernement",
+    "lire",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "Türkischer",
+   "langues": [
+    "de"
+   ],
+   "sens": "les Turcs d'Allemagne ou les produits turcs locaux",
+   "ecarte_si": [
+    "Berlin",
+    "Köln",
+    "Gemeinde",
+    "Imbiss",
+    "Kreuzberg",
+    "Supermarkt"
+   ],
+   "garde_si": [
+    "Ankara",
+    "Regierung",
+    "Istanbul",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "火鸡",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la dinde, à distinguer de 土耳其",
+   "ecarte_si": [
+    "感恩节",
+    "禽流感",
+    "烤",
+    "养殖"
+   ],
+   "garde_si": [
+    "安卡拉",
+    "里拉",
+    "土耳其政府",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "ديك رومي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la dinde, « coq roumain »",
+   "ecarte_si": [
+    "وصفة",
+    "طبخ",
+    "لحم",
+    "مزرعة"
+   ],
+   "garde_si": [
+    "أنقرة",
+    "الليرة",
+    "إسطنبول",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "Ottoman",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le meuble repose-pieds, ou l'Empire ottoman en histoire",
+   "ecarte_si": [
+    "sofa",
+    "furniture",
+    "footstool",
+    "meuble",
+    "storage",
+    "empire",
+    "siècle"
+   ],
+   "garde_si": [
+    "Ankara",
+    "Turkish government",
+    "AKP",
+    "Turkish"
+   ]
+  },
+  {
+   "mot": "Peru",
+   "langues": [
+    "pt",
+    "ms",
+    "hi"
+   ],
+   "sens": "en portugais « peru » est la dinde ; à ne pas lier à la Turquie ni au Pérou",
+   "ecarte_si": [
+    "Natal",
+    "ceia",
+    "receita",
+    "assado",
+    "aves"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Izmir Grill",
+   "langues": [
+    "*"
+   ],
+   "sens": "modèle, produit ou restaurant portant un nom de ville turque",
+   "ecarte_si": [
+    "restaurant",
+    "kebab",
+    "grill",
+    "menu",
+    "tapis"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Galatasaray",
+   "langues": [
+    "*"
+   ],
+   "sens": "clubs sportifs turcs, qui relèvent du sport",
+   "ecarte_si": [
+    "Fenerbahçe",
+    "Beşiktaş",
+    "transfer",
+    "gol",
+    "match",
+    "Champions League"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "CY",
+  "SY",
+  "GR",
+  "AZ",
+  "TM"
+ ],
+ "a_part": [
+  "le football et les transferts",
+  "les séries télévisées turques",
+  "la cuisine",
+  "le tourisme à Antalya et en Cappadoce",
+  "les greffes de cheveux",
+  "la lutte à l'huile"
+ ]
+}

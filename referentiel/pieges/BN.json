@@ -1,0 +1,286 @@
+{
+ "code": "BN",
+ "surs": [
+  {
+   "mot": "Bandar Seri Begawan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "斯里巴加湾市",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "バンダルスリブガワン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "반다르스리브가완",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بندر سري بكاوان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бандар-Сери-Бегаван",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Brunei Darussalam",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Istana Nurul Iman",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais du sultan"
+  },
+  {
+   "mot": "Kuala Belait",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tutong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Temburong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Muara Port",
+   "langues": [
+    "en"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Legislative Council of Brunei",
+   "langues": [
+    "en"
+   ],
+   "quoi": "conseil législatif"
+  },
+  {
+   "mot": "sultan de Brunei",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le chef de l'État"
+  },
+  {
+   "mot": "ringgit Brunei",
+   "langues": [
+    "ms"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Royal Brunei Airlines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie nationale"
+  },
+  {
+   "mot": "汶萊",
+   "langues": [
+    "zh-Hant"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ブルネイ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "بروناي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Istana Nurul Iman",
+   "langues": [
+    "ms",
+    "en"
+   ],
+   "sens": "la cour et le gouvernement",
+   "piege": ""
+  },
+  {
+   "mot": "Bandar Seri Begawan",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement du Brunei",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Brunei",
+   "langues": [
+    "*"
+   ],
+   "sens": "rue et bâtiments portant ce nom, surtout à Londres",
+   "ecarte_si": [
+    "Brunei Gallery",
+    "SOAS",
+    "Brunei Lane",
+    "Brunei House",
+    "Road"
+   ],
+   "garde_si": [
+    "Sultan",
+    "Bandar Seri Begawan",
+    "Darussalam",
+    "ASEAN"
+   ]
+  },
+  {
+   "mot": "Brunel",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom proche : université et ingénieur britanniques, souvent confondu",
+   "ecarte_si": [
+    "university",
+    "Bristol",
+    "Uxbridge",
+    "engineer",
+    "bridge",
+    "museum"
+   ],
+   "garde_si": [
+    "Sultan",
+    "Bandar",
+    "Darussalam",
+    "Borneo"
+   ]
+  },
+  {
+   "mot": "sultan of Brunei",
+   "langues": [
+    "en"
+   ],
+   "sens": "surnom ou comparaison pour une grande richesse",
+   "ecarte_si": [
+    "richer than",
+    "as rich as",
+    "like the",
+    "riche comme",
+    "rico como"
+   ],
+   "garde_si": [
+    "visit",
+    "government",
+    "decree",
+    "ASEAN"
+   ]
+  },
+  {
+   "mot": "文莱",
+   "langues": [
+    "zh"
+   ],
+   "sens": "proche d'autres noms transcrits, dont 文莱 cocktail ou entreprise",
+   "ecarte_si": [
+    "文莱尼",
+    "文莱路",
+    "餐厅",
+    "酒店名"
+   ],
+   "garde_si": [
+    "斯里巴加湾",
+    "苏丹",
+    "南海",
+    "东盟"
+   ]
+  },
+  {
+   "mot": "brunette",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "mot proche : une femme brune",
+   "ecarte_si": [
+    "hair",
+    "blonde",
+    "actress",
+    "cheveux",
+    "coiffure"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Borneo",
+   "langues": [
+    "*"
+   ],
+   "sens": "île partagée avec la Malaisie et l'Indonésie",
+   "ecarte_si": [
+    "Sabah",
+    "Sarawak",
+    "Kalimantan",
+    "orangutan",
+    "Nusantara",
+    "Kota Kinabalu",
+    "rainforest"
+   ],
+   "garde_si": [
+    "Brunei",
+    "Sultan",
+    "Darussalam",
+    "Bandar"
+   ]
+  }
+ ],
+ "voisins": [
+  "MY",
+  "ID"
+ ],
+ "a_part": [
+  "la fortune et les mariages de la famille royale vus comme chronique mondaine",
+  "les voitures de collection"
+ ]
+}

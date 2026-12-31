@@ -1,0 +1,343 @@
+{
+ "code": "KG",
+ "surs": [
+  {
+   "mot": "Bichkek",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bishkek",
+   "langues": [
+    "en",
+    "pt",
+    "es",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Бишкек",
+   "langues": [
+    "ru",
+    "ky",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بيشكيك",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "比什凯克",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bişkek",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Osh, Kyrgyzstan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "deuxième ville précisée"
+  },
+  {
+   "mot": "Jalal-Abad, Kyrgyzstan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville précisée"
+  },
+  {
+   "mot": "Karakol",
+   "langues": [
+    "en",
+    "ky",
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Issyk-Kul",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "lac"
+  },
+  {
+   "mot": "Issyk-Koul",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "lac"
+  },
+  {
+   "mot": "Batken",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région frontalière"
+  },
+  {
+   "mot": "Jogorku Kenesh",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Kumtor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mine d'or nationalisée"
+  },
+  {
+   "mot": "Кумтор",
+   "langues": [
+    "ru",
+    "ky"
+   ],
+   "quoi": "mine d'or nationalisée"
+  },
+  {
+   "mot": "Кыргызстан",
+   "langues": [
+    "ky",
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Киргизия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Kırgızistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "吉尔吉斯斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "قرغيزستان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bichkek",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement kirghize",
+   "piege": ""
+  },
+  {
+   "mot": "Bishkek",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement kirghize",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Kyrgyz",
+   "langues": [
+    "zh",
+    "en",
+    "ru"
+   ],
+   "sens": "les Kirghizes de Chine, du Tadjikistan ou d'Afghanistan",
+   "ecarte_si": [
+    "Xinjiang",
+    "Kizilsu",
+    "克孜勒苏",
+    "Pamir",
+    "Murghab",
+    "Wakhan"
+   ],
+   "garde_si": [
+    "Bishkek",
+    "Kyrgyzstan",
+    "Jogorku Kenesh",
+    "Osh city"
+   ]
+  },
+  {
+   "mot": "Osh",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "mot très court : sigle américain de sécurité au travail (OSH), ville d'Oshkosh",
+   "ecarte_si": [
+    "OSHA",
+    "safety",
+    "Oshkosh",
+    "occupational",
+    "Health Act"
+   ],
+   "garde_si": [
+    "Kyrgyzstan",
+    "Bishkek",
+    "Uzbek border",
+    "Osh city"
+   ]
+  },
+  {
+   "mot": "ош",
+   "langues": [
+    "ru"
+   ],
+   "sens": "à ne pas confondre avec des fins de mots ou le plat ouzbek « ош »",
+   "ecarte_si": [
+    "плов",
+    "рецепт",
+    "ресторан",
+    "блюдо"
+   ],
+   "garde_si": [
+    "Бишкек",
+    "Кыргызстан",
+    "мэрия Оша",
+    "Bishkek"
+   ]
+  },
+  {
+   "mot": "Manas",
+   "langues": [
+    "es",
+    "pt",
+    "en",
+    "tr",
+    "hi"
+   ],
+   "sens": "le prénom, les copines en argot espagnol ou portugais, la rivière et le parc indien Manas",
+   "ecarte_si": [
+    "tiger",
+    "Assam",
+    "national park",
+    "manas e manos",
+    "amigas",
+    "Turkey"
+   ],
+   "garde_si": [
+    "Bishkek",
+    "Kyrgyz",
+    "airport",
+    "epic"
+   ]
+  },
+  {
+   "mot": "Ala-Too",
+   "langues": [
+    "en",
+    "ru",
+    "ky"
+   ],
+   "sens": "nom de montagnes et aussi d'entreprises",
+   "ecarte_si": [
+    "hotel",
+    "restaurant",
+    "ski",
+    "cinéma"
+   ],
+   "garde_si": [
+    "Bishkek",
+    "square",
+    "protest",
+    "Kyrgyz"
+   ]
+  },
+  {
+   "mot": "Naryn",
+   "langues": [
+    "ru",
+    "pl",
+    "en"
+   ],
+   "sens": "Narym ou Naryn en Russie, prénom coréen et nom de famille",
+   "ecarte_si": [
+    "Нарын-Кала",
+    "Дербент",
+    "singer",
+    "K-pop",
+    "Narym"
+   ],
+   "garde_si": [
+    "Бишкек",
+    "Кыргызстан",
+    "Kyrgyz",
+    "Ысык-Көл"
+   ]
+  },
+  {
+   "mot": "Kirghiz steppe",
+   "langues": [
+    "en",
+    "fr",
+    "ru"
+   ],
+   "sens": "ancien nom donné aux Kazakhs et à leur steppe",
+   "ecarte_si": [
+    "steppe",
+    "XIXe",
+    "Orenburg",
+    "empire",
+    "historical"
+   ],
+   "garde_si": [
+    "Bishkek",
+    "Kyrgyzstan",
+    "Kyrgyz Republic",
+    "Osh city"
+   ]
+  }
+ ],
+ "voisins": [
+  "KZ",
+  "UZ",
+  "TJ",
+  "CN"
+ ],
+ "a_part": [
+  "les Jeux nomades",
+  "la lutte",
+  "la chasse à l'aigle",
+  "la randonnée autour du lac Issyk-Koul",
+  "les travailleurs migrants dans les faits divers"
+ ]
+}

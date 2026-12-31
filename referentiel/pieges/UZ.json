@@ -1,0 +1,375 @@
+{
+ "code": "UZ",
+ "surs": [
+  {
+   "mot": "Tachkent",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tashkent",
+   "langues": [
+    "en",
+    "de",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Toshkent",
+   "langues": [
+    "uz"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ташкент",
+   "langues": [
+    "ru",
+    "uz"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "طشقند",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "塔什干",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Samarcande",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Samarkand",
+   "langues": [
+    "en",
+    "de",
+    "nl"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Boukhara",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Bukhara",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville historique"
+  },
+  {
+   "mot": "Namangan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Andijan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ferghana Valley",
+   "langues": [
+    "en"
+   ],
+   "quoi": "vallée, partagée en partie avec les voisins"
+  },
+  {
+   "mot": "Karakalpakstan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "république autonome"
+  },
+  {
+   "mot": "Navoi",
+   "langues": [
+    "en",
+    "uz",
+    "ru"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Oliy Majlis",
+   "langues": [
+    "uz",
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Uzbekneftegaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie d'État des hydrocarbures"
+  },
+  {
+   "mot": "Oʻzbekiston",
+   "langues": [
+    "uz"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Узбекистан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Özbekistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "乌兹别克斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "أوزبكستان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tachkent",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement ouzbek",
+   "piege": ""
+  },
+  {
+   "mot": "Tashkent",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement ouzbek",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Samarkand restaurant",
+   "langues": [
+    "*"
+   ],
+   "sens": "romans, restaurants et hôtels appelés Samarcande",
+   "ecarte_si": [
+    "novel",
+    "roman",
+    "restaurant",
+    "book",
+    "album",
+    "perfume"
+   ],
+   "garde_si": [
+    "Uzbekistan",
+    "summit",
+    "Tashkent",
+    "Samarkand"
+   ]
+  },
+  {
+   "mot": "Bukharan",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "restaurants, tapis et juifs boukhariotes à l'étranger",
+   "ecarte_si": [
+    "restaurant",
+    "carpet",
+    "rug",
+    "Bukharan Jews",
+    "Queens",
+    "Delhi",
+    "tapis"
+   ],
+   "garde_si": [
+    "Uzbekistan",
+    "Tashkent",
+    "governor",
+    "Samarkand"
+   ]
+  },
+  {
+   "mot": "Uzbek",
+   "langues": [
+    "en",
+    "ru",
+    "ar"
+   ],
+   "sens": "les Ouzbeks d'Afghanistan, du Kirghizstan ou du Tadjikistan",
+   "ecarte_si": [
+    "Mazar",
+    "Jowzjan",
+    "Faryab",
+    "Osh",
+    "Taliban"
+   ],
+   "garde_si": [
+    "Tashkent",
+    "Uzbekistan",
+    "Samarkand",
+    "Ташкент"
+   ]
+  },
+  {
+   "mot": "Ouzbek",
+   "langues": [
+    "fr",
+    "en",
+    "ru"
+   ],
+   "sens": "travailleurs ou suspects ouzbeks à l'étranger, faits divers",
+   "ecarte_si": [
+    "suspect",
+    "arrested",
+    "attentat",
+    "migrant",
+    "Moscou",
+    "New York"
+   ],
+   "garde_si": [
+    "Tachkent",
+    "Ouzbékistan",
+    "gouvernement",
+    "Samarcande"
+   ]
+  },
+  {
+   "mot": "Андижан",
+   "langues": [
+    "ru"
+   ],
+   "sens": "à ne pas confondre avec des noms proches en Iran ou en Russie",
+   "ecarte_si": [
+    "Андижанский переулок",
+    "улица",
+    "Астрахань",
+    "Андимешк"
+   ],
+   "garde_si": [
+    "Узбекистан",
+    "Ташкент",
+    "Фергана",
+    "Наманган"
+   ]
+  },
+  {
+   "mot": "Uzbekistan restaurant",
+   "langues": [
+    "en",
+    "de",
+    "ru"
+   ],
+   "sens": "restaurants appelés Uzbekistan, à Moscou ou ailleurs",
+   "ecarte_si": [
+    "menu",
+    "chef",
+    "restaurant",
+    "plov",
+    "review"
+   ],
+   "garde_si": [
+    "Tashkent",
+    "government",
+    "minister",
+    "Uzbekistan"
+   ]
+  },
+  {
+   "mot": "plov",
+   "langues": [
+    "en",
+    "ru",
+    "*"
+   ],
+   "sens": "le plat de riz, partagé par toute la région",
+   "ecarte_si": [
+    "recipe",
+    "рецепт",
+    "recette",
+    "restaurant",
+    "cook"
+   ],
+   "garde_si": [
+    "Tashkent",
+    "UNESCO",
+    "Uzbek",
+    "Tashkent government"
+   ]
+  },
+  {
+   "mot": "Ургенч",
+   "langues": [
+    "ru",
+    "en"
+   ],
+   "sens": "Kounia-Ourguentch est au Turkménistan, Ourguentch en Ouzbékistan",
+   "ecarte_si": [
+    "Кёнеургенч",
+    "Köneürgenç",
+    "Туркменистан",
+    "Дашогуз"
+   ],
+   "garde_si": [
+    "Хорезм",
+    "Узбекистан",
+    "Хива",
+    "Ташкент"
+   ]
+  }
+ ],
+ "voisins": [
+  "KZ",
+  "TM",
+  "TJ",
+  "KG",
+  "AF"
+ ],
+ "a_part": [
+  "la boxe, le judo et les échecs",
+  "le football des jeunes",
+  "le tourisme sur la route de la soie",
+  "la cuisine",
+  "les travailleurs migrants dans les faits divers"
+ ]
+}

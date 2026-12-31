@@ -1,0 +1,304 @@
+{
+ "code": "GG",
+ "surs": [
+  {
+   "mot": "St Peter Port",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Saint-Pierre-Port",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bailiwick of Guernsey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Bailliage de Guernesey",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "States of Guernsey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement et parlement"
+  },
+  {
+   "mot": "Guernsey Press",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
+  },
+  {
+   "mot": "Aurigny Air Services",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Castle Cornet",
+   "langues": [
+    "en"
+   ],
+   "quoi": "château"
+  },
+  {
+   "mot": "Brecqhou",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Lihou",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Guernsey Electricity",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise publique"
+  },
+  {
+   "mot": "Guernsey Post",
+   "langues": [
+    "en"
+   ],
+   "quoi": "poste publique"
+  },
+  {
+   "mot": "Guernsey Police",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Guernesiais",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "langue de l'île"
+  },
+  {
+   "mot": "根西岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Guernesey"
+  },
+  {
+   "mot": "غيرنزي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Guernesey"
+  },
+  {
+   "mot": "Гернси",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "Guernesey"
+  },
+  {
+   "mot": "Guernesey",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "St Peter Port",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le gouvernement de Guernesey",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Guernsey cow",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la race de vaches, élevée surtout ailleurs",
+   "ecarte_si": [
+    "cattle",
+    "dairy",
+    "milk",
+    "vache",
+    "breed",
+    "Wisconsin"
+   ],
+   "garde_si": [
+    "St Peter Port",
+    "States of Guernsey",
+    "Saint-Pierre-Port",
+    "Bailiwick"
+   ]
+  },
+  {
+   "mot": "Guernsey",
+   "langues": [
+    "en"
+   ],
+   "sens": "le maillot de football australien",
+   "ecarte_si": [
+    "AFL",
+    "football",
+    "jumper",
+    "debut",
+    "club",
+    "Indigenous round"
+   ],
+   "garde_si": [
+    "St Peter Port",
+    "Bailiwick",
+    "Channel Islands",
+    "Saint-Pierre-Port"
+   ]
+  },
+  {
+   "mot": "Guernsey County",
+   "langues": [
+    "en"
+   ],
+   "sens": "comté de l'Ohio",
+   "ecarte_si": [
+    "Ohio",
+    "Cambridge",
+    "sheriff",
+    "Zanesville"
+   ],
+   "garde_si": [
+    "Channel Islands",
+    "Bailiwick",
+    "St Peter Port",
+    "States of Guernsey"
+   ]
+  },
+  {
+   "mot": "guernsey",
+   "langues": [
+    "en"
+   ],
+   "sens": "le pull marin",
+   "ecarte_si": [
+    "sweater",
+    "knitting",
+    "jumper",
+    "wool",
+    "pattern"
+   ],
+   "garde_si": [
+    "States of Guernsey",
+    "St Peter Port",
+    "Bailiwick",
+    "Channel Islands"
+   ]
+  },
+  {
+   "mot": "Alderney",
+   "langues": [
+    "en"
+   ],
+   "sens": "île du Bailliage, mais aussi nom de laiteries et de rues",
+   "ecarte_si": [
+    "Alderney Dairy",
+    "Alderney Landing",
+    "Dartmouth",
+    "Nova Scotia",
+    "road",
+    "avenue"
+   ],
+   "garde_si": [
+    "Bailiwick",
+    "Channel Islands",
+    "Guernsey",
+    "St Peter Port"
+   ]
+  },
+  {
+   "mot": "Sark",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "île du Bailliage, mais aussi nom de famille et marque",
+   "ecarte_si": [
+    "Cutty Sark",
+    "whisky",
+    "ship",
+    "Sarkozy",
+    "Greenwich"
+   ],
+   "garde_si": [
+    "Bailiwick",
+    "Channel Islands",
+    "Seigneur",
+    "St Peter Port"
+   ]
+  },
+  {
+   "mot": "Herm",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "prénom, nom de famille et borne sculptée",
+   "ecarte_si": [
+    "Herm Edwards",
+    "Mr",
+    "statue",
+    "hermès",
+    "coach"
+   ],
+   "garde_si": [
+    "Guernsey",
+    "Bailiwick",
+    "island",
+    "St Peter Port"
+   ]
+  }
+ ],
+ "voisins": [
+  "JE",
+  "GB",
+  "FR"
+ ],
+ "a_part": [
+  "les sociétés et fonds simplement enregistrés à Guernesey",
+  "la vache de Guernesey",
+  "le maillot de football australien",
+  "le séjour de Victor Hugo et le tourisme"
+ ]
+}

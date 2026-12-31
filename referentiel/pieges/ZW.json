@@ -1,0 +1,385 @@
+{
+ "code": "ZW",
+ "surs": [
+  {
+   "mot": "Harare",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "هراري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Хараре",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "哈拉雷",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bulawayo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Mutare",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gweru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Masvingo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Chitungwiza",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kwekwe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Chinhoyi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Marondera",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "ZANU-PF",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Matabeleland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Mashonaland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Manicaland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Hwange",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parc national et ville minière"
+  },
+  {
+   "mot": "ZIMRA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "administration des impôts et douanes"
+  },
+  {
+   "mot": "زيمبابوي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Зимбабве",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "津巴布韦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Simbabwe",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Harare",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement zimbabwéen",
+   "piege": ""
+  },
+  {
+   "mot": "هراري",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement zimbabwéen",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Déclaration de Harare",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "texte du Commonwealth sur ses principes, cité ailleurs",
+   "ecarte_si": [
+    "Commonwealth",
+    "principles",
+    "Harare Declaration",
+    "charter",
+    "membership"
+   ],
+   "garde_si": [
+    "Zimbabwe",
+    "Harare",
+    "Bulawayo",
+    "ZANU-PF"
+   ]
+  },
+  {
+   "mot": "Zimbabwe",
+   "langues": [
+    "*"
+   ],
+   "sens": "employé comme image d'hyperinflation à propos d'un autre pays",
+   "ecarte_si": [
+    "like Zimbabwe",
+    "comme le Zimbabwe",
+    "hyperinflation",
+    "Venezuela",
+    "Weimar",
+    "become another",
+    "Argentina"
+   ],
+   "garde_si": [
+    "Harare",
+    "ZiG",
+    "Bulawayo",
+    "ZANU-PF"
+   ]
+  },
+  {
+   "mot": "Rhodesian ridgeback",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "race de chien",
+   "ecarte_si": [
+    "dog",
+    "chien",
+    "Hund",
+    "puppy",
+    "breed",
+    "ridgeback"
+   ],
+   "garde_si": [
+    "Harare",
+    "Zimbabwe",
+    "Bulawayo",
+    "ZANU-PF"
+   ]
+  },
+  {
+   "mot": "Rhodes",
+   "langues": [
+    "en",
+    "fr",
+    "el"
+   ],
+   "sens": "île grecque et nom de famille, proche de « Rhodésie »",
+   "ecarte_si": [
+    "Greece",
+    "Grèce",
+    "Ρόδος",
+    "scholarship",
+    "Scholar",
+    "island"
+   ],
+   "garde_si": [
+    "Zimbabwe",
+    "Harare",
+    "Matopos",
+    "Bulawayo"
+   ]
+  },
+  {
+   "mot": "zig",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "id"
+   ],
+   "sens": "zigzag et surnoms ; le ZiG est la monnaie du Zimbabwe",
+   "ecarte_si": [
+    "zag",
+    "zig-zag",
+    "cartoon",
+    "game",
+    "Ziggy"
+   ],
+   "garde_si": [
+    "Zimbabwe",
+    "Harare",
+    "currency",
+    "central bank"
+   ]
+  },
+  {
+   "mot": "CCC",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "zh"
+   ],
+   "sens": "certification chinoise, congrès informatique et autres sigles ; aussi un parti zimbabwéen",
+   "ecarte_si": [
+    "Chaos Computer Club",
+    "China Compulsory",
+    "certification",
+    "Climate Change Committee",
+    "Copyright"
+   ],
+   "garde_si": [
+    "Zimbabwe",
+    "Harare",
+    "Bulawayo",
+    "ZANU-PF"
+   ]
+  },
+  {
+   "mot": "Victoria Falls",
+   "langues": [
+    "*"
+   ],
+   "sens": "chutes partagées avec la Zambie, et ville zimbabwéenne",
+   "ecarte_si": [
+    "Zambia",
+    "Livingstone",
+    "Lusaka",
+    "ZMW"
+   ],
+   "garde_si": [
+    "Zimbabwe",
+    "Harare",
+    "Bulawayo",
+    "ZANU-PF"
+   ]
+  },
+  {
+   "mot": "Great Zimbabwe",
+   "langues": [
+    "en"
+   ],
+   "sens": "site médiéval, mais aussi nom d'œuvres et d'universités",
+   "ecarte_si": [
+    "album",
+    "novel",
+    "restaurant",
+    "font"
+   ],
+   "garde_si": [
+    "Masvingo",
+    "ruins",
+    "heritage",
+    "archaeology"
+   ]
+  },
+  {
+   "mot": "Shona",
+   "langues": [
+    "en"
+   ],
+   "sens": "prénom féminin courant en Écosse ; le shona est une langue du pays",
+   "ecarte_si": [
+    "she",
+    "Scotland",
+    "actress",
+    "MSP",
+    "Glasgow",
+    "her"
+   ],
+   "garde_si": [
+    "Zimbabwe",
+    "Harare",
+    "Bulawayo",
+    "ZANU-PF"
+   ]
+  }
+ ],
+ "voisins": [
+  "ZM",
+  "MZ",
+  "BW",
+  "ZA"
+ ],
+ "a_part": [
+  "matchs de cricket",
+  "safaris, lions et éléphants de Hwange",
+  "diaspora zimbabwéenne dans des faits divers au Royaume-Uni ou en Afrique du Sud",
+  "sculpture en pierre"
+ ]
+}

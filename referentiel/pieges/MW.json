@@ -1,0 +1,369 @@
+{
+ "code": "MW",
+ "surs": [
+  {
+   "mot": "Lilongwe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ليلونغوي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Лилонгве",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "利隆圭",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mzuzu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Mangochi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Karonga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Kasungu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Dedza",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Nkhotakota",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Nkhata Bay",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port sur le lac"
+  },
+  {
+   "mot": "Thyolo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Mulanje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "massif et district"
+  },
+  {
+   "mot": "Nsanje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Chikwawa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Dzaleka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "camp de réfugiés"
+  },
+  {
+   "mot": "Chichewa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "langue nationale"
+  },
+  {
+   "mot": "Malawi Congress Party",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "kwacha malawien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Малави",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "马拉维",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Lilongwe",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement malawien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Blantyre",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville d'Écosse ; aussi la deuxième ville du Malawi",
+   "ecarte_si": [
+    "Scotland",
+    "Glasgow",
+    "Lanarkshire",
+    "Hamilton",
+    "Livingstone centre"
+   ],
+   "garde_si": [
+    "Malawi",
+    "Lilongwe",
+    "Southern Region",
+    "Mzuzu"
+   ]
+  },
+  {
+   "mot": "Zomba",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "ancienne maison de disques, et mot voisin de « zombie » ; aussi une ville du Malawi",
+   "ecarte_si": [
+    "Records",
+    "Jive",
+    "label",
+    "Music Group",
+    "publishing",
+    "album"
+   ],
+   "garde_si": [
+    "Malawi",
+    "Lilongwe",
+    "plateau",
+    "Mzuzu"
+   ]
+  },
+  {
+   "mot": "Salima",
+   "langues": [
+    "fr",
+    "ar",
+    "en"
+   ],
+   "sens": "prénom féminin ; aussi un district du Malawi",
+   "ecarte_si": [
+    "actrice",
+    "chanteuse",
+    "députée",
+    "Madame",
+    "singer",
+    "her"
+   ],
+   "garde_si": [
+    "Malawi",
+    "Lilongwe",
+    "Mzuzu",
+    "Nkhata Bay"
+   ]
+  },
+  {
+   "mot": "MCP",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "zh"
+   ],
+   "sens": "protocole informatique pour l'intelligence artificielle et autres sigles",
+   "ecarte_si": [
+    "Model Context Protocol",
+    "server",
+    "AI",
+    "agent",
+    "Anthropic",
+    "API"
+   ],
+   "garde_si": [
+    "Malawi",
+    "Lilongwe",
+    "party",
+    "Mzuzu"
+   ]
+  },
+  {
+   "mot": "ملوي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "Mallawi, ville d'Égypte dans le gouvernorat de Minya",
+   "ecarte_si": [
+    "المنيا",
+    "مركز ملوي",
+    "محافظ",
+    "مصر",
+    "مدينة ملوي"
+   ],
+   "garde_si": [
+    "ليلونغوي",
+    "ملاوي",
+    "الملاوي",
+    "بلانتير"
+   ]
+  },
+  {
+   "mot": "Malawi cichlid",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "poissons d'aquarium",
+   "ecarte_si": [
+    "aquarium",
+    "cichlid",
+    "tank",
+    "Buntbarsch",
+    "aquariophilie",
+    "breeding"
+   ],
+   "garde_si": [
+    "Lilongwe",
+    "Malawi",
+    "Mzuzu",
+    "Nkhata Bay"
+   ]
+  },
+  {
+   "mot": "Mali",
+   "langues": [
+    "*"
+   ],
+   "sens": "pays d'Afrique de l'Ouest, confusion de lecture",
+   "ecarte_si": [
+    "Bamako",
+    "Sahel",
+    "JNIM",
+    "Wagner"
+   ],
+   "garde_si": [
+    "Lilongwe",
+    "Malawi",
+    "Mzuzu",
+    "Nkhata Bay"
+   ]
+  },
+  {
+   "mot": "Maravi",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "sens": "ancien royaume, et nom propre ailleurs",
+   "ecarte_si": [
+    "history",
+    "kingdom",
+    "empire",
+    "archaeology",
+    "company"
+   ],
+   "garde_si": [
+    "Malawi",
+    "Lilongwe",
+    "Mzuzu",
+    "Nkhata Bay"
+   ]
+  },
+  {
+   "mot": "DPP",
+   "langues": [
+    "en",
+    "zh"
+   ],
+   "sens": "parti démocrate-progressiste de Taïwan et directeur des poursuites publiques",
+   "ecarte_si": [
+    "Taiwan",
+    "Taipei",
+    "民进党",
+    "prosecutor",
+    "Public Prosecutions"
+   ],
+   "garde_si": [
+    "Malawi",
+    "Lilongwe",
+    "Mzuzu",
+    "Nkhata Bay"
+   ]
+  }
+ ],
+ "voisins": [
+  "ZM",
+  "MZ",
+  "TZ"
+ ],
+ "a_part": [
+  "adoptions d'enfants par des célébrités",
+  "aquariophilie (poissons du lac Malawi)",
+  "séjours au lac Malawi",
+  "cannabis dit « Malawi gold »"
+ ]
+}

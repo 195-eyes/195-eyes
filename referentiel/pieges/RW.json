@@ -1,0 +1,373 @@
+{
+ "code": "RW",
+ "surs": [
+  {
+   "mot": "Kigali",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de",
+    "it",
+    "sw"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كيغالي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Кигали",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "基加利",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Musanze",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rubavu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district frontalier"
+  },
+  {
+   "mot": "Huye",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Gisenyi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ruhengeri",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ancienne ville"
+  },
+  {
+   "mot": "Rusizi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "FPR-Inkotanyi",
+   "langues": [
+    "fr",
+    "rw"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "RPF-Inkotanyi",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Urugwiro Village",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège de la présidence"
+  },
+  {
+   "mot": "Nyungwe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "forêt et parc national"
+  },
+  {
+   "mot": "RwandAir",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "Kinyarwanda",
+   "langues": [
+    "*"
+   ],
+   "quoi": "langue nationale"
+  },
+  {
+   "mot": "franc rwandais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "رواندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Руанда",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "卢旺达",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ruanda",
+   "langues": [
+    "de",
+    "es",
+    "pt",
+    "it",
+    "pl",
+    "id"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kigali",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement rwandais",
+   "piege": "voir l'amendement de Kigali sur le climat"
+  },
+  {
+   "mot": "كيغالي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement rwandais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "amendement de Kigali",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "accord mondial sur les gaz réfrigérants (HFC), signé à Kigali",
+   "ecarte_si": [
+    "HFC",
+    "Montreal Protocol",
+    "protocole de Montréal",
+    "refrigerants",
+    "ratification",
+    "cooling",
+    "Senate"
+   ],
+   "garde_si": [
+    "Rwanda",
+    "Kigali",
+    "rwandais",
+    "Ruanda"
+   ]
+  },
+  {
+   "mot": "Hotel Rwanda",
+   "langues": [
+    "*"
+   ],
+   "sens": "film",
+   "ecarte_si": [
+    "film",
+    "movie",
+    "actor",
+    "cinema",
+    "Netflix",
+    "Oscar",
+    "película"
+   ],
+   "garde_si": [
+    "court",
+    "Kigali",
+    "extradition",
+    "Rwanda"
+   ]
+  },
+  {
+   "mot": "RDF",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "format de données du web, et combustible issu de déchets ; RDF est aussi l'armée rwandaise",
+   "ecarte_si": [
+    "semantic",
+    "SPARQL",
+    "data",
+    "refuse-derived",
+    "waste",
+    "fuel",
+    "Radio Deutschland"
+   ],
+   "garde_si": [
+    "Rwanda",
+    "M23",
+    "Congo",
+    "soldiers"
+   ]
+  },
+  {
+   "mot": "Nyanza",
+   "langues": [
+    "en",
+    "fr",
+    "sw"
+   ],
+   "sens": "ancienne province du Kenya, lieux du Burundi et du Kenya ; aussi un district rwandais",
+   "ecarte_si": [
+    "Kisumu",
+    "Kenya",
+    "Luo",
+    "Nyanza-Lac",
+    "Burundi"
+   ],
+   "garde_si": [
+    "Rwanda",
+    "Kigali",
+    "rwandais",
+    "Ruanda"
+   ]
+  },
+  {
+   "mot": "Kibuye",
+   "langues": [
+    "fr",
+    "en",
+    "sw"
+   ],
+   "sens": "localités en Ouganda et au Burundi, et ancienne ville rwandaise",
+   "ecarte_si": [
+    "Kampala",
+    "Uganda",
+    "Burundi",
+    "Gitega"
+   ],
+   "garde_si": [
+    "Rwanda",
+    "Karongi",
+    "génocide",
+    "Kigali"
+   ]
+  },
+  {
+   "mot": "Luanda",
+   "langues": [
+    "*"
+   ],
+   "sens": "capitale de l'Angola, confusion fréquente avec Ruanda dans les titres traduits",
+   "ecarte_si": [
+    "Angola",
+    "kwanza",
+    "MPLA",
+    "Benguela"
+   ],
+   "garde_si": [
+    "Kigali",
+    "Rwanda",
+    "rwandais",
+    "Ruanda"
+   ]
+  },
+  {
+   "mot": "gacaca",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "tribunaux populaires, repris comme image ailleurs",
+   "ecarte_si": [
+    "model for",
+    "comme modèle",
+    "inspired",
+    "inspiré de"
+   ],
+   "garde_si": [
+    "Rwanda",
+    "génocide",
+    "genocide",
+    "Kigali"
+   ]
+  },
+  {
+   "mot": "Virunga",
+   "langues": [
+    "*"
+   ],
+   "sens": "massif et parc surtout congolais, et film documentaire",
+   "ecarte_si": [
+    "Congo",
+    "Goma",
+    "documentary",
+    "Netflix",
+    "Nord-Kivu"
+   ],
+   "garde_si": [
+    "Rwanda",
+    "Musanze",
+    "Volcanoes",
+    "Kigali"
+   ]
+  }
+ ],
+ "voisins": [
+  "UG",
+  "TZ",
+  "BI",
+  "CD"
+ ],
+ "a_part": [
+  "gorilles de montagne et tourisme",
+  "sponsoring de clubs de football (Visit Rwanda)",
+  "cyclisme (Tour du Rwanda)",
+  "commémorations du génocide à l'étranger dans des faits divers judiciaires"
+ ]
+}

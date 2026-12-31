@@ -1,0 +1,366 @@
+{
+ "code": "ZM",
+ "surs": [
+  {
+   "mot": "Lusaka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "لوساكا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Лусака",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "卢萨卡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ndola",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Kitwe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Chingola",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Mufulira",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Solwezi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Chipata",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Luanshya",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mazabuka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "UPND",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir en 2021"
+  },
+  {
+   "mot": "ZCCM-IH",
+   "langues": [
+    "*"
+   ],
+   "quoi": "société minière publique"
+  },
+  {
+   "mot": "ZESCO",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie d'électricité publique"
+  },
+  {
+   "mot": "Konkola Copper Mines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise minière"
+  },
+  {
+   "mot": "Barotseland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région historique de l'ouest"
+  },
+  {
+   "mot": "Chipolopolo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "équipe nationale de football"
+  },
+  {
+   "mot": "زامبيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Замбия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "赞比亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Lusaka",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement zambien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Gambia",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "pt"
+   ],
+   "sens": "Gambie, confusion de lettre très fréquente",
+   "ecarte_si": [
+    "Banjul",
+    "Senegambia",
+    "West Africa",
+    "Dakar"
+   ],
+   "garde_si": [
+    "Lusaka",
+    "copper",
+    "Zambia",
+    "Zambie"
+   ]
+  },
+  {
+   "mot": "Sambia",
+   "langues": [
+    "de",
+    "ru"
+   ],
+   "sens": "presqu'île de Sambie près de Kaliningrad, et peuple Sambia de Papouasie",
+   "ecarte_si": [
+    "Kaliningrad",
+    "Samland",
+    "Ostpreußen",
+    "Papua",
+    "anthropology"
+   ],
+   "garde_si": [
+    "Lusaka",
+    "Kupfer",
+    "Zambia",
+    "Zambie"
+   ]
+  },
+  {
+   "mot": "kwacha",
+   "langues": [
+    "*"
+   ],
+   "sens": "monnaie partagée par le nom avec le Malawi",
+   "ecarte_si": [
+    "Malawi",
+    "Lilongwe",
+    "Blantyre",
+    "MWK"
+   ],
+   "garde_si": [
+    "Zambia",
+    "Lusaka",
+    "ZMW",
+    "copper"
+   ]
+  },
+  {
+   "mot": "Livingstone",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "nom de famille très courant, villes en Écosse, aux États-Unis et au Guatemala",
+   "ecarte_si": [
+    "West Lothian",
+    "FC",
+    "Guatemala",
+    "Montana",
+    "actor",
+    "professor",
+    "Daisies"
+   ],
+   "garde_si": [
+    "Zambia",
+    "Victoria Falls",
+    "Lusaka",
+    "Zambie"
+   ]
+  },
+  {
+   "mot": "Zambezia",
+   "langues": [
+    "pt",
+    "en"
+   ],
+   "sens": "province du Mozambique (Zambézia) et région du Zambèze",
+   "ecarte_si": [
+    "Quelimane",
+    "Moçambique",
+    "Mozambique",
+    "Tete"
+   ],
+   "garde_si": [
+    "Zambia",
+    "Lusaka",
+    "Zambie",
+    "Copperbelt"
+   ]
+  },
+  {
+   "mot": "zombie",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "mot proche de « Zambie » dans les erreurs de saisie",
+   "ecarte_si": [
+    "film",
+    "apocalypse",
+    "game",
+    "Halloween",
+    "série"
+   ],
+   "garde_si": [
+    "Lusaka",
+    "Zambia",
+    "Zambie",
+    "Copperbelt"
+   ]
+  },
+  {
+   "mot": "Copperbelt",
+   "langues": [
+    "en"
+   ],
+   "sens": "ceinture de cuivre partagée avec le Congo, et noms de régions minières ailleurs",
+   "ecarte_si": [
+    "Katanga",
+    "DRC",
+    "Congo",
+    "Kolwezi",
+    "Michigan",
+    "Kupferschiefer"
+   ],
+   "garde_si": [
+    "Zambia",
+    "Kitwe",
+    "Ndola",
+    "Lusaka"
+   ]
+  },
+  {
+   "mot": "Victoria Falls",
+   "langues": [
+    "*"
+   ],
+   "sens": "chutes partagées : la ville de Victoria Falls est au Zimbabwe",
+   "ecarte_si": [
+    "Zimbabwe",
+    "Harare",
+    "Hwange",
+    "Bulawayo"
+   ],
+   "garde_si": [
+    "Zambia",
+    "Livingstone",
+    "Lusaka",
+    "Zambie"
+   ]
+  },
+  {
+   "mot": "Kariba",
+   "langues": [
+    "*"
+   ],
+   "sens": "lac et barrage partagés avec le Zimbabwe ; aussi des projets de crédits carbone",
+   "ecarte_si": [
+    "Zimbabwe",
+    "Harare",
+    "carbon credits",
+    "REDD"
+   ],
+   "garde_si": [
+    "Zambia",
+    "Lusaka",
+    "Siavonga",
+    "Zambie"
+   ]
+  }
+ ],
+ "voisins": [
+  "ZW",
+  "MW",
+  "CD",
+  "TZ",
+  "AO"
+ ],
+ "a_part": [
+  "chutes Victoria et safaris",
+  "football zambien en coupe d'Afrique",
+  "émeraudes dans des articles de joaillerie",
+  "cours mondial du cuivre sans mention du pays"
+ ]
+}

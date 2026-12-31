@@ -1,0 +1,335 @@
+{
+ "code": "TM",
+ "surs": [
+  {
+   "mot": "Achgabat",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ashgabat",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Aşgabat",
+   "langues": [
+    "tk",
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ашхабад",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Asjabad",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Aschgabat",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "عشق آباد",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "阿什哈巴德",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Türkmenbaşy",
+   "langues": [
+    "tk",
+    "en"
+   ],
+   "quoi": "port sur la Caspienne"
+  },
+  {
+   "mot": "Туркменбаши",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "port sur la Caspienne"
+  },
+  {
+   "mot": "Türkmenabat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Daşoguz",
+   "langues": [
+    "tk",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Balkanabat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Darvaza",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "cratère de gaz en feu"
+  },
+  {
+   "mot": "Galkynysh",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "gisement de gaz"
+  },
+  {
+   "mot": "Türkmengaz",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État du gaz"
+  },
+  {
+   "mot": "Halk Maslahaty",
+   "langues": [
+    "tk",
+    "en"
+   ],
+   "quoi": "conseil du peuple"
+  },
+  {
+   "mot": "Türkmenistan",
+   "langues": [
+    "tk",
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Туркменистан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Туркмения",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "土库曼斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Achgabat",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement turkmène",
+   "piege": ""
+  },
+  {
+   "mot": "Ashgabat",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement turkmène",
+   "piege": "À Achkhabad en Iran ou dans des quartiers homonymes, le nom Eshqabad désigne autre chose."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Turkmen",
+   "langues": [
+    "en",
+    "ar",
+    "tr"
+   ],
+   "sens": "les Turkmènes d'Irak et de Syrie",
+   "ecarte_si": [
+    "Kirkuk",
+    "Iraq",
+    "Syria",
+    "Tal Afar",
+    "Aleppo",
+    "Latakia",
+    "front",
+    "Kerkük"
+   ],
+   "garde_si": [
+    "Ashgabat",
+    "Turkmenistan",
+    "Caspian gas",
+    "عشق آباد"
+   ]
+  },
+  {
+   "mot": "التركمان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "les Turkmènes d'Irak et de Syrie",
+   "ecarte_si": [
+    "كركوك",
+    "العراق",
+    "سوريا",
+    "تلعفر",
+    "الجبهة التركمانية"
+   ],
+   "garde_si": [
+    "عشق آباد",
+    "تركمانستان",
+    "الغاز",
+    "تركمانستاني"
+   ]
+  },
+  {
+   "mot": "Türkmen",
+   "langues": [
+    "tr",
+    "*"
+   ],
+   "sens": "nom de famille turc et Turkmènes de Turquie ou du Moyen-Orient",
+   "ecarte_si": [
+    "Suriye",
+    "Irak",
+    "Yörük",
+    "Türkmen Dağı",
+    "mahallesi",
+    "belediye"
+   ],
+   "garde_si": [
+    "Aşgabat",
+    "Türkmenistan",
+    "Türkmenbaşy",
+    "Ashgabat"
+   ]
+  },
+  {
+   "mot": "Turkoman",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "chevaux ou tapis turkomans",
+   "ecarte_si": [
+    "horse",
+    "carpet",
+    "rug",
+    "tapis",
+    "antique",
+    "breed"
+   ],
+   "garde_si": [
+    "Ashgabat",
+    "Turkmenistan",
+    "Ashgabat government",
+    "Caspian"
+   ]
+  },
+  {
+   "mot": "Eshqabad",
+   "langues": [
+    "en",
+    "fa"
+   ],
+   "sens": "ville d'Iran dont le nom ressemble à celui de la capitale",
+   "ecarte_si": [
+    "Yazd",
+    "Khorasan",
+    "استان",
+    "شهرستان",
+    "بخش"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Torkaman",
+   "langues": [
+    "fa",
+    "en"
+   ],
+   "sens": "district de Bandar-e Torkaman en Iran",
+   "ecarte_si": [
+    "Golestan",
+    "Bandar",
+    "گلستان",
+    "بندر"
+   ],
+   "garde_si": [
+    "Ashgabat",
+    "عشق آباد",
+    "ترکمنستان",
+    "Turkmenistan"
+   ]
+  },
+  {
+   "mot": "Turkmenbashi",
+   "langues": [
+    "en",
+    "ru"
+   ],
+   "sens": "titre honorifique et objets portant ce nom, ou raffinerie",
+   "ecarte_si": [
+    "statue",
+    "book",
+    "Ruhnama",
+    "cult"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "UZ",
+  "KZ",
+  "IR",
+  "AF"
+ ],
+ "a_part": [
+  "le cheval akhal-téké et le chien alabaï",
+  "le cratère de Darvaza comme curiosité de voyage",
+  "les records Guinness",
+  "les tapis"
+ ]
+}

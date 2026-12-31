@@ -1,0 +1,299 @@
+{
+ "code": "LR",
+ "surs": [
+  {
+   "mot": "Gbarnga",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Zwedru",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville du sud-est"
+  },
+  {
+   "mot": "Voinjama",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Kakata",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tubmanburg",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sanniquellie",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du Nimba"
+  },
+  {
+   "mot": "Ganta",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville frontalière"
+  },
+  {
+   "mot": "Robertsport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Grand Gedeh",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Grand Bassa",
+   "langues": [
+    "en"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Montserrado",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "comté de la capitale"
+  },
+  {
+   "mot": "Margibi",
+   "langues": [
+    "en"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Gbarpolu",
+   "langues": [
+    "en"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Sinoe",
+   "langues": [
+    "en"
+   ],
+   "quoi": "comté"
+  },
+  {
+   "mot": "Liberian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "ليبيري",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "利比里亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "Либерия",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Monrovia",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement libérien",
+   "piege": "Monrovia est aussi une ville de Californie."
+  },
+  {
+   "mot": "Capitol Hill",
+   "langues": [
+    "en"
+   ],
+   "sens": "le parlement libérien, à Monrovia",
+   "piege": "Capitol Hill désigne d'abord le Congrès des États-Unis."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Monrovia",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "ville de Californie ou de l'Indiana",
+   "ecarte_si": [
+    "California",
+    "Los Angeles",
+    "Pasadena",
+    "Arcadia",
+    "Indiana",
+    "Foothill"
+   ],
+   "garde_si": [
+    "Liberia",
+    "Boakai",
+    "ECOWAS",
+    "Montserrado"
+   ]
+  },
+  {
+   "mot": "Liberia",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "la ville de Liberia au Costa Rica, chef-lieu du Guanacaste",
+   "ecarte_si": [
+    "Guanacaste",
+    "Costa Rica",
+    "aeropuerto",
+    "Tamarindo",
+    "Nicoya",
+    "cantón"
+   ],
+   "garde_si": [
+    "Monrovia",
+    "Boakai",
+    "África",
+    "Monróvia"
+   ]
+  },
+  {
+   "mot": "Liberian-flagged",
+   "langues": [
+    "en"
+   ],
+   "sens": "un navire sous pavillon libérien, qui ne parle pas du pays",
+   "ecarte_si": [
+    "tanker",
+    "vessel",
+    "ship",
+    "Houthi",
+    "cargo",
+    "Red Sea",
+    "container",
+    "oil"
+   ],
+   "garde_si": [
+    "Monrovia",
+    "registry",
+    "government",
+    "maritime authority"
+   ]
+  },
+  {
+   "mot": "pavillon libérien",
+   "langues": [
+    "fr"
+   ],
+   "sens": "un navire immatriculé au Liberia",
+   "ecarte_si": [
+    "pétrolier",
+    "navire",
+    "cargo",
+    "Houthis",
+    "mer Rouge",
+    "porte-conteneurs"
+   ],
+   "garde_si": [
+    "Monrovia",
+    "registre",
+    "gouvernement",
+    "autorité maritime"
+   ]
+  },
+  {
+   "mot": "利比里亚籍",
+   "langues": [
+    "zh"
+   ],
+   "sens": "navire sous pavillon libérien",
+   "ecarte_si": [
+    "油轮",
+    "货轮",
+    "船只",
+    "红海",
+    "胡塞"
+   ],
+   "garde_si": [
+    "蒙罗维亚",
+    "政府",
+    "总统",
+    "使馆"
+   ]
+  },
+  {
+   "mot": "libreria",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "sens": "librairie ou bibliothèque, proche par la forme",
+   "ecarte_si": [
+    "libros",
+    "libri",
+    "editorial",
+    "autor",
+    "feria",
+    "scaffale"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "SL",
+  "GN",
+  "CI",
+  "CR",
+  "LY"
+ ],
+ "a_part": [
+  "les pavillons de complaisance",
+  "le surf à Robertsport",
+  "le football et ses anciennes gloires",
+  "l'histoire des esclaves affranchis",
+  "la mémoire d'Ebola"
+ ]
+}

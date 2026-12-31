@@ -1,0 +1,372 @@
+{
+ "code": "JE",
+ "surs": [
+  {
+   "mot": "St Helier",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Saint-Hélier",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bailiwick of Jersey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Bailliage de Jersey",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "States of Jersey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "autorités de l'île"
+  },
+  {
+   "mot": "Government of Jersey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Jersey States Assembly",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Jersey Evening Post",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
+  },
+  {
+   "mot": "Jèrriais",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "langue de l'île"
+  },
+  {
+   "mot": "Jersey Finance",
+   "langues": [
+    "en"
+   ],
+   "quoi": "organisme de la place financière"
+  },
+  {
+   "mot": "Les Écréhous",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "îlots"
+  },
+  {
+   "mot": "Les Minquiers",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "îlots"
+  },
+  {
+   "mot": "St Brelade",
+   "langues": [
+    "en"
+   ],
+   "quoi": "paroisse"
+  },
+  {
+   "mot": "泽西岛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "île de Jersey"
+  },
+  {
+   "mot": "جزيرة جيرسي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "île de Jersey"
+  },
+  {
+   "mot": "остров Джерси",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "île de Jersey"
+  },
+  {
+   "mot": "île anglo-normande de Jersey",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île de Jersey"
+  },
+  {
+   "mot": "Jersey Channel Islands",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île de Jersey"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "St Helier",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "le gouvernement de Jersey",
+   "piege": "hôpital St Helier près de Londres, et saint du même nom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "New Jersey",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'État américain",
+   "ecarte_si": [
+    "Trenton",
+    "Newark",
+    "governor",
+    "NJ",
+    "Atlantic City",
+    "Turnpike"
+   ],
+   "garde_si": [
+    "St Helier",
+    "Channel Islands",
+    "Bailiwick",
+    "States of Jersey"
+   ]
+  },
+  {
+   "mot": "Nueva Jersey",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "fr"
+   ],
+   "sens": "l'État américain, sous ses noms traduits",
+   "ecarte_si": [
+    "Nova Jersey",
+    "Nouveau-Jersey",
+    "gobernador",
+    "Newark",
+    "Trenton"
+   ],
+   "garde_si": [
+    "Saint-Hélier",
+    "islas del Canal",
+    "Saint Helier",
+    "Ilhas do Canal"
+   ]
+  },
+  {
+   "mot": "jersey",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "it"
+   ],
+   "sens": "le maillot ou le pull",
+   "ecarte_si": [
+    "shirt",
+    "retired",
+    "signed",
+    "kit",
+    "camiseta",
+    "maillot",
+    "sponsor"
+   ],
+   "garde_si": [
+    "St Helier",
+    "Channel Island",
+    "Bailiwick",
+    "Saint-Hélier"
+   ]
+  },
+  {
+   "mot": "Jersey cow",
+   "langues": [
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "la race de vaches laitières, élevée partout",
+   "ecarte_si": [
+    "cattle",
+    "dairy",
+    "milk",
+    "vache",
+    "breed",
+    "herd"
+   ],
+   "garde_si": [
+    "St Helier",
+    "States of Jersey",
+    "Saint-Hélier",
+    "Saint Helier"
+   ]
+  },
+  {
+   "mot": "Jersey City",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville du New Jersey",
+   "ecarte_si": [
+    "Hudson County",
+    "New Jersey",
+    "mayor",
+    "Newark",
+    "PATH"
+   ],
+   "garde_si": [
+    "Channel Islands",
+    "St Helier",
+    "Bailiwick",
+    "States of Jersey"
+   ]
+  },
+  {
+   "mot": "Jersey Shore",
+   "langues": [
+    "en"
+   ],
+   "sens": "la côte du New Jersey et une émission",
+   "ecarte_si": [
+    "MTV",
+    "reality",
+    "Snooki",
+    "beach",
+    "New Jersey"
+   ],
+   "garde_si": [
+    "Channel Islands",
+    "St Helier",
+    "Bailiwick",
+    "States of Jersey"
+   ]
+  },
+  {
+   "mot": "Jersey Boys",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la comédie musicale",
+   "ecarte_si": [
+    "musical",
+    "Broadway",
+    "theatre",
+    "Four Seasons"
+   ],
+   "garde_si": [
+    "Channel Islands",
+    "St Helier",
+    "Saint-Hélier",
+    "îles Anglo-Normandes"
+   ]
+  },
+  {
+   "mot": "泽西市",
+   "langues": [
+    "zh"
+   ],
+   "sens": "Jersey City et le New Jersey, dont le nom chinois contient « 泽西 »",
+   "ecarte_si": [
+    "新泽西",
+    "泽西城",
+    "纽约",
+    "州长"
+   ],
+   "garde_si": [
+    "泽西岛",
+    "海峡群岛",
+    "圣赫利尔",
+    "首席部长"
+   ]
+  },
+  {
+   "mot": "نيوجيرسي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'État américain",
+   "ecarte_si": [
+    "نيويورك",
+    "حاكم الولاية",
+    "نيوارك",
+    "الولايات المتحدة"
+   ],
+   "garde_si": [
+    "جزيرة جيرسي",
+    "جزر القنال",
+    "سانت هيلير",
+    "بيليفية"
+   ]
+  },
+  {
+   "mot": "Нью-Джерси",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "sens": "l'État américain",
+   "ecarte_si": [
+    "губернатор",
+    "Нью-Йорк",
+    "штат",
+    "США"
+   ],
+   "garde_si": [
+    "остров Джерси",
+    "Нормандские острова",
+    "острів Джерсі",
+    "Нормандські острови"
+   ]
+  }
+ ],
+ "voisins": [
+  "GG",
+  "GB",
+  "FR",
+  "US"
+ ],
+ "a_part": [
+  "les sociétés et fiducies simplement enregistrées à Jersey",
+  "la finance offshore",
+  "la vache jersiaise",
+  "le tourisme",
+  "les querelles de pêche quand elles ne concernent pas le gouvernement de l'île"
+ ]
+}

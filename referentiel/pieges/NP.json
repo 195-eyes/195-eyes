@@ -1,0 +1,312 @@
+{
+ "code": "NP",
+ "surs": [
+  {
+   "mot": "Katmandú",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "काठमाडौं",
+   "langues": [
+    "ne"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "काठमांडू",
+   "langues": [
+    "hi"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "加德满都",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "カトマンズ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كاتماندو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Катманду",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Pokhara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Biratnagar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lalitpur Metropolitan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville voisine de la capitale"
+  },
+  {
+   "mot": "Singha Durbar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "सिंहदरबार",
+   "langues": [
+    "ne"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Nepali Congress",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "CPN-UML",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Rastriya Swatantra Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Nepal Rastra Bank",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "尼泊尔",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ネパール",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "नेपाल",
+   "langues": [
+    "ne",
+    "hi"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Kathmandu",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement népalais",
+   "piege": "Aussi une marque de vêtements de plein air et le point de départ de trekkings"
+  },
+  {
+   "mot": "Singha Durbar",
+   "langues": [
+    "en",
+    "ne"
+   ],
+   "sens": "le gouvernement népalais",
+   "piege": ""
+  },
+  {
+   "mot": "Baluwatar",
+   "langues": [
+    "en",
+    "ne"
+   ],
+   "sens": "la résidence du Premier ministre",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Kathmandu",
+   "langues": [
+    "en"
+   ],
+   "sens": "marque néo-zélandaise de vêtements de plein air",
+   "ecarte_si": [
+    "jacket",
+    "sale",
+    "retailer",
+    "shares",
+    "store",
+    "outdoor gear",
+    "KMD"
+   ],
+   "garde_si": [
+    "Nepal",
+    "government",
+    "airport",
+    "protest"
+   ]
+  },
+  {
+   "mot": "Katmandou",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "titre de chansons, de films et de restaurants",
+   "ecarte_si": [
+    "chanson",
+    "album",
+    "film",
+    "restaurant",
+    "canción",
+    "parc d'attractions"
+   ],
+   "garde_si": [
+    "Népal",
+    "gouvernement",
+    "manifestation",
+    "séisme"
+   ]
+  },
+  {
+   "mot": "Everest",
+   "langues": [
+    "*"
+   ],
+   "sens": "le sommet, partagé avec la Chine, et de nombreuses marques et figures de style",
+   "ecarte_si": [
+    "Ford Everest",
+    "Group",
+    "insurance",
+    "Everest of",
+    "Tibet side",
+    "Re"
+   ],
+   "garde_si": [
+    "Nepal",
+    "sherpa",
+    "Kathmandu",
+    "climbers"
+   ]
+  },
+  {
+   "mot": "Gurkha",
+   "langues": [
+    "en"
+   ],
+   "sens": "soldats népalais d'armées étrangères, cigares et véhicules",
+   "ecarte_si": [
+    "British Army",
+    "cigar",
+    "regiment",
+    "pension",
+    "veterans",
+    "armoured vehicle",
+    "Singapore"
+   ],
+   "garde_si": [
+    "Nepal",
+    "Kathmandu",
+    "Pokhara",
+    "recruitment"
+   ]
+  },
+  {
+   "mot": "Sherpa",
+   "langues": [
+    "*"
+   ],
+   "sens": "négociateur d'un sommet, doublure polaire",
+   "ecarte_si": [
+    "G7",
+    "G20",
+    "summit",
+    "sommet",
+    "jacket",
+    "fleece",
+    "veste",
+    "negotiator"
+   ],
+   "garde_si": [
+    "Nepal",
+    "Everest",
+    "Kathmandu",
+    "mountaineering"
+   ]
+  },
+  {
+   "mot": "Nepal",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "rare prénom et nom de famille, parfum et produits",
+   "ecarte_si": [
+    "perfume",
+    "actor",
+    "street",
+    "calle",
+    "rua"
+   ],
+   "garde_si": [
+    "Kathmandu",
+    "government",
+    "minister",
+    "Himalaya"
+   ]
+  }
+ ],
+ "voisins": [
+  "IN",
+  "CN",
+  "BT"
+ ],
+ "a_part": [
+  "les ascensions et le trekking",
+  "les sherpas en montagne",
+  "les temples et le tourisme"
+ ]
+}

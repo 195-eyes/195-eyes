@@ -1,0 +1,333 @@
+{
+ "code": "BD",
+ "surs": [
+  {
+   "mot": "Dhaka",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "id"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Dacca",
+   "langues": [
+    "fr",
+    "es",
+    "it"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ঢাকা",
+   "langues": [
+    "bn"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "达卡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ダッカ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "دكا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Chittagong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "Chattogram",
+   "langues": [
+    "en"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "চট্টগ্রাম",
+   "langues": [
+    "bn"
+   ],
+   "quoi": "grand port"
+  },
+  {
+   "mot": "Cox's Bazar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et camps de réfugiés"
+  },
+  {
+   "mot": "Sylhet",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Rajshahi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et région"
+  },
+  {
+   "mot": "Jatiya Sangsad",
+   "langues": [
+    "*"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Awami League",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "আওয়ামী লীগ",
+   "langues": [
+    "bn"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Jamaat-e-Islami Bangladesh",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "বাংলাদেশ ব্যাংক",
+   "langues": [
+    "bn"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "孟加拉国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays, distinct de la région"
+  },
+  {
+   "mot": "バングラデシュ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Bhasan Char",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île d'accueil de réfugiés"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Dhaka",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "le gouvernement bangladais",
+   "piege": "Souvent simple lieu d'un accident ou d'un incendie"
+  },
+  {
+   "mot": "ঢাকা",
+   "langues": [
+    "bn"
+   ],
+   "sens": "le gouvernement bangladais",
+   "piege": "La presse en bengali s'en sert surtout comme lieu"
+  },
+  {
+   "mot": "Ganabhaban",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'ancienne résidence du chef du gouvernement",
+   "piege": "Devenu un musée : souvent un sujet de mémoire"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Bengal",
+   "langues": [
+    "en"
+   ],
+   "sens": "le Bengale indien, le golfe du Bengale, le tigre et le chat",
+   "ecarte_si": [
+    "West Bengal",
+    "Bay of Bengal",
+    "tiger",
+    "cat",
+    "Kolkata",
+    "Bengals",
+    "Cincinnati",
+    "cyclone"
+   ],
+   "garde_si": [
+    "Dhaka",
+    "Bangladesh",
+    "Chittagong",
+    "taka"
+   ]
+  },
+  {
+   "mot": "Bengals",
+   "langues": [
+    "en"
+   ],
+   "sens": "équipe de football américain de Cincinnati",
+   "ecarte_si": [
+    "NFL",
+    "Cincinnati",
+    "quarterback",
+    "touchdown",
+    "Super Bowl",
+    "draft"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "孟加拉",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le golfe ou la région du Bengale, le tigre du Bengale",
+   "ecarte_si": [
+    "孟加拉湾",
+    "老虎",
+    "西孟加拉",
+    "猫",
+    "气旋",
+    "加尔各答"
+   ],
+   "garde_si": [
+    "孟加拉国",
+    "达卡",
+    "吉大港",
+    "孟加拉政府"
+   ]
+  },
+  {
+   "mot": "Bangla",
+   "langues": [
+    "en"
+   ],
+   "sens": "la langue bengalie, ou le Bengale indien",
+   "ecarte_si": [
+    "West Bengal",
+    "Trinamool",
+    "Kolkata",
+    "Bangla Sahib",
+    "language",
+    "Punjabi song",
+    "bungalow"
+   ],
+   "garde_si": [
+    "Dhaka",
+    "Chittagong",
+    "Bangladesh",
+    "taka"
+   ]
+  },
+  {
+   "mot": "taka",
+   "langues": [
+    "*"
+   ],
+   "sens": "monnaie, mais aussi mot courant (tak en turc et slaves, chèvre ou loisirs) et tambour taiko",
+   "ecarte_si": [
+    "taka taka",
+    "taiko",
+    "Taka Boom",
+    "manga",
+    "recette",
+    "Tak"
+   ],
+   "garde_si": [
+    "Dhaka",
+    "crore",
+    "Bangladesh Bank",
+    "inflation"
+   ]
+  },
+  {
+   "mot": "BNP",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la banque BNP Paribas ou le parti nationaliste britannique",
+   "ecarte_si": [
+    "Paribas",
+    "bank",
+    "banque",
+    "bourse",
+    "British National Party",
+    "tennis",
+    "Open",
+    "GDP"
+   ],
+   "garde_si": [
+    "Dhaka",
+    "Bangladesh",
+    "Jamaat",
+    "Awami"
+   ]
+  },
+  {
+   "mot": "bungalow",
+   "langues": [
+    "*"
+   ],
+   "sens": "maison sans étage, mot venu du Bengale",
+   "ecarte_si": [
+    "maison",
+    "house",
+    "rent",
+    "villa",
+    "immobilier",
+    "property"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "IN",
+  "MM",
+  "PK"
+ ],
+ "a_part": [
+  "le cricket",
+  "les ateliers textiles vus comme simple étiquette d'un vêtement",
+  "la cuisine bengalie",
+  "les faits divers de ferry"
+ ]
+}

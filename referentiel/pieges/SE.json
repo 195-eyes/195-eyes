@@ -1,0 +1,398 @@
+{
+ "code": "SE",
+ "surs": [
+  {
+   "mot": "Riksdagen",
+   "langues": [
+    "sv",
+    "no",
+    "da"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Göteborg",
+   "langues": [
+    "sv",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Gothenburg",
+   "langues": [
+    "en"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Uppsala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville universitaire"
+  },
+  {
+   "mot": "Norrland",
+   "langues": [
+    "sv"
+   ],
+   "quoi": "le nord du pays"
+  },
+  {
+   "mot": "Kiruna",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière arctique"
+  },
+  {
+   "mot": "Gotland",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île de la Baltique"
+  },
+  {
+   "mot": "Rosenbad",
+   "langues": [
+    "sv"
+   ],
+   "quoi": "siège du gouvernement"
+  },
+  {
+   "mot": "Sveriges Riksbank",
+   "langues": [
+    "sv",
+    "en",
+    "de"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Riksbank",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Säpo",
+   "langues": [
+    "sv",
+    "en"
+   ],
+   "quoi": "police de sûreté"
+  },
+  {
+   "mot": "Sverigedemokraterna",
+   "langues": [
+    "sv"
+   ],
+   "quoi": "parti des Démocrates de Suède"
+  },
+  {
+   "mot": "Vattenfall",
+   "langues": [
+    "*"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "LKAB",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise minière publique"
+  },
+  {
+   "mot": "Systembolaget",
+   "langues": [
+    "sv",
+    "en"
+   ],
+   "quoi": "monopole public de l'alcool"
+  },
+  {
+   "mot": "Norrbotten",
+   "langues": [
+    "sv",
+    "en"
+   ],
+   "quoi": "comté du nord"
+  },
+  {
+   "mot": "Швеция",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "瑞典",
+   "langues": [
+    "zh",
+    "ja"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "السويد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Σουηδία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "İsveç",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Stockholm",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement suédois",
+   "piege": "syndrome de Stockholm, convention et institut de recherche de Stockholm"
+  },
+  {
+   "mot": "Rosenbad",
+   "langues": [
+    "sv"
+   ],
+   "sens": "le gouvernement",
+   "piege": "aussi un mot allemand pour un bain de roses et des noms d'hôtels"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "syndrome de Stockholm",
+   "langues": [
+    "fr"
+   ],
+   "sens": "une réaction psychologique",
+   "ecarte_si": [
+    "syndrome",
+    "otage",
+    "victime",
+    "emprise",
+    "psychologie",
+    "couple"
+   ],
+   "garde_si": [
+    "Suède",
+    "gouvernement suédois",
+    "Riksdag",
+    "suédois"
+   ]
+  },
+  {
+   "mot": "Stockholm syndrome",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "pt"
+   ],
+   "sens": "la même expression dans d'autres langues",
+   "ecarte_si": [
+    "syndrome",
+    "síndrome",
+    "hostage",
+    "rehén",
+    "captor",
+    "relationship",
+    "abuse"
+   ],
+   "garde_si": [
+    "Sweden",
+    "Swedish",
+    "Riksdag",
+    "Suecia"
+   ]
+  },
+  {
+   "mot": "Switzerland",
+   "langues": [
+    "en",
+    "zh",
+    "ar"
+   ],
+   "sens": "la Suisse, confondue avec la Suède (瑞士 et 瑞典, سويسرا et السويد, Swiss et Swedish)",
+   "ecarte_si": [
+    "Swiss",
+    "Bern",
+    "Zurich",
+    "Geneva",
+    "瑞士",
+    "سويسرا",
+    "franc"
+   ],
+   "garde_si": [
+    "Sweden",
+    "Stockholm",
+    "瑞典",
+    "السويد"
+   ]
+  },
+  {
+   "mot": "Swede",
+   "langues": [
+    "en"
+   ],
+   "sens": "le rutabaga",
+   "ecarte_si": [
+    "recipe",
+    "mash",
+    "vegetable",
+    "carrot",
+    "soup",
+    "roast",
+    "turnip"
+   ],
+   "garde_si": [
+    "Stockholm",
+    "Riksdag",
+    "Sweden",
+    "Swedish government"
+   ]
+  },
+  {
+   "mot": "suède",
+   "langues": [
+    "en"
+   ],
+   "sens": "le cuir velours",
+   "ecarte_si": [
+    "shoes",
+    "jacket",
+    "boots",
+    "leather",
+    "sneakers",
+    "fashion",
+    "bag"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "السويداء",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la ville et la province syriennes de Soueïda, à deux lettres de « السويد »",
+   "ecarte_si": [
+    "سوريا",
+    "درعا",
+    "دمشق",
+    "الدروز",
+    "محافظة السويداء",
+    "ريف"
+   ],
+   "garde_si": [
+    "ستوكهولم",
+    "السويدي",
+    "الحكومة السويدية",
+    "البرلمان السويدي"
+   ]
+  },
+  {
+   "mot": "Sweden",
+   "langues": [
+    "en"
+   ],
+   "sens": "chansons, lieux et « Little Sweden » aux États-Unis",
+   "ecarte_si": [
+    "Kansas",
+    "Lindsborg",
+    "Maine",
+    "New Sweden",
+    "township",
+    "festival in town"
+   ],
+   "garde_si": [
+    "Stockholm",
+    "Riksdag",
+    "Swedish government",
+    "NATO"
+   ]
+  },
+  {
+   "mot": "Stockholm",
+   "langues": [
+    "*"
+   ],
+   "sens": "petites villes du même nom aux États-Unis",
+   "ecarte_si": [
+    "Wisconsin",
+    "New Jersey",
+    "Maine",
+    "township",
+    "Pepin",
+    "county"
+   ],
+   "garde_si": [
+    "Sweden",
+    "Suède",
+    "Riksdag",
+    "Swedish",
+    "SIPRI"
+   ]
+  },
+  {
+   "mot": "suédoise",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la « suédoise » de fruits, la gym suédoise et les allumettes",
+   "ecarte_si": [
+    "recette",
+    "gelée",
+    "fruits",
+    "gymnastique",
+    "allumettes",
+    "clé",
+    "massage"
+   ],
+   "garde_si": [
+    "Stockholm",
+    "gouvernement",
+    "Riksdag",
+    "armée",
+    "OTAN"
+   ]
+  }
+ ],
+ "voisins": [
+  "NO",
+  "DK",
+  "FI",
+  "CH"
+ ],
+ "a_part": [
+  "le football, le hockey sur glace et le saut à la perche",
+  "la musique pop et l'Eurovision",
+  "les magasins de meubles en kit",
+  "les romans policiers",
+  "les boulettes de viande et la pause café",
+  "les voyages en Laponie",
+  "les prix décernés à Stockholm chaque automne"
+ ]
+}

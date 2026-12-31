@@ -1,0 +1,320 @@
+{
+ "code": "BI",
+ "surs": [
+  {
+   "mot": "Bujumbura",
+   "langues": [
+    "*"
+   ],
+   "quoi": "plus grande ville, ancienne capitale"
+  },
+  {
+   "mot": "بوجومبورا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Бужумбура",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "布琼布拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Gitega",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale politique"
+  },
+  {
+   "mot": "Rumonge",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Muyinga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kirundo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cibitoke",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bubanza",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bururi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ruyigi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Buhumuza",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Butanyerera",
+   "langues": [
+    "*"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "CNDD-FDD",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Imbonerakure",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ligue des jeunes du parti au pouvoir"
+  },
+  {
+   "mot": "Kirundi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "langue nationale"
+  },
+  {
+   "mot": "franc burundais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "بوروندي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Бурунди",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "布隆迪",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Gitega",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement burundais",
+   "piege": ""
+  },
+  {
+   "mot": "Bujumbura",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement burundais",
+   "piege": "la ville est encore le siège de beaucoup d'institutions"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Ngozi",
+   "langues": [
+    "en",
+    "ig",
+    "fr"
+   ],
+   "sens": "prénom et nom très courant au Nigeria ; Ngozi est aussi une ville burundaise",
+   "ecarte_si": [
+    "Nigeria",
+    "Lagos",
+    "Abuja",
+    "WTO",
+    "OMC",
+    "author"
+   ],
+   "garde_si": [
+    "Burundi",
+    "Bujumbura",
+    "Gitega",
+    "province"
+   ]
+  },
+  {
+   "mot": "burundanga",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "drogue (scopolamine) utilisée dans des agressions, et nom de plat ou de chanson",
+   "ecarte_si": [
+    "escopolamina",
+    "droga",
+    "víctima",
+    "robo",
+    "policía",
+    "scopolamine"
+   ],
+   "garde_si": [
+    "Bujumbura",
+    "Gitega",
+    "Burundi",
+    "burundais"
+   ]
+  },
+  {
+   "mot": "Burundi beat",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "style de percussions repris par des groupes de rock",
+   "ecarte_si": [
+    "drums",
+    "band",
+    "album",
+    "punk",
+    "new wave",
+    "music"
+   ],
+   "garde_si": [
+    "Bujumbura",
+    "Gitega",
+    "Burundi",
+    "burundais"
+   ]
+  },
+  {
+   "mot": "Brunei",
+   "langues": [
+    "*"
+   ],
+   "sens": "sultanat d'Asie, confondu avec Burundi dans des listes et des traductions",
+   "ecarte_si": [
+    "Bandar",
+    "Seri Begawan",
+    "sultan",
+    "ASEAN",
+    "Borneo"
+   ],
+   "garde_si": [
+    "Bujumbura",
+    "Gitega",
+    "Great Lakes",
+    "Burundi"
+   ]
+  },
+  {
+   "mot": "BI",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "informatique décisionnelle (business intelligence) ; le code BI n'est pas un pays",
+   "ecarte_si": [
+    "business intelligence",
+    "Power BI",
+    "data",
+    "analytics",
+    "dashboard"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Urundi",
+   "langues": [
+    "fr",
+    "en",
+    "nl",
+    "de"
+   ],
+   "sens": "ancien nom sous tutelle (Ruanda-Urundi), sujet d'histoire coloniale",
+   "ecarte_si": [
+    "belge",
+    "mandat",
+    "archives",
+    "histoire",
+    "colonial",
+    "Congo belge"
+   ],
+   "garde_si": [
+    "Bujumbura",
+    "Gitega",
+    "réparations",
+    "Burundi"
+   ]
+  }
+ ],
+ "voisins": [
+  "RW",
+  "TZ",
+  "CD"
+ ],
+ "a_part": [
+  "tambours du Burundi en tournée",
+  "réfugiés burundais dans des faits divers à l'étranger",
+  "café d'origine burundaise",
+  "athlètes de fond"
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "code": "AU",
+ "surs": [
+  {
+   "mot": "Canberra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "堪培拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "キャンベラ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Канберра",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كانبرا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Queensland",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "id",
+    "tr"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "昆士兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "État de Queensland"
+  },
+  {
+   "mot": "New South Wales",
+   "langues": [
+    "en"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "新南威尔士",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "État de Nouvelle-Galles du Sud"
+  },
+  {
+   "mot": "Nouvelle-Galles du Sud",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Tasmania",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "it",
+    "id"
+   ],
+   "quoi": "État insulaire"
+  },
+  {
+   "mot": "Western Australia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Pilbara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région minière"
+  },
+  {
+   "mot": "Uluru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site sacré au centre du pays"
+  },
+  {
+   "mot": "Great Barrier Reef",
+   "langues": [
+    "en"
+   ],
+   "quoi": "grande barrière de corail"
+  },
+  {
+   "mot": "大堡礁",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "grande barrière de corail"
+  },
+  {
+   "mot": "Australian Labor Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti travailliste"
+  },
+  {
+   "mot": "Reserve Bank of Australia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Australian Federal Police",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police fédérale"
+  },
+  {
+   "mot": "Australian Defence Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "AUKUS",
+   "langues": [
+    "*"
+   ],
+   "quoi": "alliance militaire avec Londres et Washington, dont le pays est au centre"
+  },
+  {
+   "mot": "Qantas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "Australia Post",
+   "langues": [
+    "en"
+   ],
+   "quoi": "poste publique"
+  },
+  {
+   "mot": "Wagga Wagga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Canberra",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement australien",
+   "piege": "aussi un ancien bombardier britannique, un paquebot et des navires de guerre"
+  },
+  {
+   "mot": "Kirribilli House",
+   "langues": [
+    "en"
+   ],
+   "sens": "la résidence du Premier ministre à Sydney",
+   "piege": ""
+  },
+  {
+   "mot": "Parliament House",
+   "langues": [
+    "en"
+   ],
+   "sens": "le Parlement fédéral",
+   "piege": "nom porté aussi par le Parlement d'Écosse, de Singapour et de nombreux États"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Austria",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "pl",
+    "ro",
+    "id"
+   ],
+   "sens": "l'Autriche, à une lettre près",
+   "ecarte_si": [
+    "Vienna",
+    "Wien",
+    "Viena",
+    "Salzburg",
+    "Tyrol",
+    "FPÖ",
+    "schilling",
+    "Alps"
+   ],
+   "garde_si": [
+    "Canberra",
+    "Sydney",
+    "Queensland",
+    "Melbourne",
+    "Pacific",
+    "AUKUS"
+   ]
+  },
+  {
+   "mot": "Австрия",
+   "langues": [
+    "ru",
+    "uk",
+    "bg"
+   ],
+   "sens": "l'Autriche, proche d'Австралия",
+   "ecarte_si": [
+    "Вена",
+    "Зальцбург",
+    "Альпы",
+    "ЕС",
+    "Тироль"
+   ],
+   "garde_si": [
+    "Канберра",
+    "Сидней",
+    "Мельбурн",
+    "АУКУС"
+   ]
+  },
+  {
+   "mot": "النمسا",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "sens": "l'Autriche, confondue avec أستراليا dans les traductions",
+   "ecarte_si": [
+    "فيينا",
+    "سالزبورغ",
+    "الاتحاد الأوروبي",
+    "الألب"
+   ],
+   "garde_si": [
+    "كانبرا",
+    "سيدني",
+    "ملبورن",
+    "المحيط الهادئ"
+   ]
+  },
+  {
+   "mot": "Avusturya",
+   "langues": [
+    "tr"
+   ],
+   "sens": "l'Autriche, proche d'Avustralya",
+   "ecarte_si": [
+    "Viyana",
+    "Salzburg",
+    "Alpler",
+    "AB"
+   ],
+   "garde_si": [
+    "Canberra",
+    "Sidney",
+    "Melbourne",
+    "Pasifik"
+   ]
+  },
+  {
+   "mot": "Perth",
+   "langues": [
+    "*"
+   ],
+   "sens": "Perth en Écosse",
+   "ecarte_si": [
+    "Scotland",
+    "Scottish",
+    "Kinross",
+    "Holyrood",
+    "Tayside",
+    "St Johnstone"
+   ],
+   "garde_si": [
+    "Western Australia",
+    "WA",
+    "Pilbara",
+    "Fremantle"
+   ]
+  },
+  {
+   "mot": "Sydney",
+   "langues": [
+    "*"
+   ],
+   "sens": "Sydney au Canada, prénom, ou nom de navire et de personnage",
+   "ecarte_si": [
+    "Nova Scotia",
+    "Cape Breton",
+    "actress",
+    "singer",
+    "film",
+    "Nouvelle-Écosse"
+   ],
+   "garde_si": [
+    "Australia",
+    "New South Wales",
+    "harbour",
+    "Opera House",
+    "NSW",
+    "Bondi"
+   ]
+  },
+  {
+   "mot": "Melbourne",
+   "langues": [
+    "*"
+   ],
+   "sens": "Melbourne en Floride ou en Angleterre (Derbyshire)",
+   "ecarte_si": [
+    "Florida",
+    "Brevard",
+    "Space Coast",
+    "Derbyshire",
+    "Orlando"
+   ],
+   "garde_si": [
+    "Australia",
+    "Victoria",
+    "Australian Open",
+    "tram",
+    "AFL"
+   ]
+  },
+  {
+   "mot": "Darwin",
+   "langues": [
+    "*"
+   ],
+   "sens": "le savant et sa théorie, les prix Darwin, ou le système d'Apple",
+   "ecarte_si": [
+    "evolution",
+    "évolution",
+    "species",
+    "naturalist",
+    "Galápagos",
+    "Darwin Award",
+    "macOS",
+    "kernel"
+   ],
+   "garde_si": [
+    "Northern Territory",
+    "port",
+    "Marines",
+    "cyclone",
+    "Australia"
+   ]
+  },
+  {
+   "mot": "Newcastle",
+   "langues": [
+    "*"
+   ],
+   "sens": "Newcastle en Angleterre ou en Afrique du Sud, et la maladie aviaire",
+   "ecarte_si": [
+    "United",
+    "Tyne",
+    "Premier League",
+    "Magpies",
+    "KwaZulu",
+    "poultry",
+    "maladie",
+    "disease"
+   ],
+   "garde_si": [
+    "NSW",
+    "Hunter",
+    "coal port",
+    "Knights"
+   ]
+  },
+  {
+   "mot": "Victoria",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom, reine, lac, chutes, ou capitale des Seychelles et de la Colombie-Britannique",
+   "ecarte_si": [
+    "queen",
+    "reine",
+    "Falls",
+    "Lake",
+    "Seychelles",
+    "British Columbia",
+    "Tamaulipas",
+    "Station"
+   ],
+   "garde_si": [
+    "premier",
+    "Melbourne",
+    "bushfire",
+    "Australia"
+   ]
+  },
+  {
+   "mot": "Adelaide",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom ou rue, pas la ville",
+   "ecarte_si": [
+    "Adelaide Street",
+    "Toronto",
+    "queen",
+    "Lady",
+    "princess",
+    "Adélaïde de"
+   ],
+   "garde_si": [
+    "South Australia",
+    "Australian",
+    "festival",
+    "Crows",
+    "submarine"
+   ]
+  },
+  {
+   "mot": "Aussie",
+   "langues": [
+    "en"
+   ],
+   "sens": "surnom aussi porté par un chien de berger et des commerces",
+   "ecarte_si": [
+    "Aussie shepherd",
+    "puppy",
+    "Aussie Broadband",
+    "shampoo",
+    "haircare"
+   ],
+   "garde_si": [
+    "Australian",
+    "Canberra",
+    "Sydney",
+    "diggers"
+   ]
+  },
+  {
+   "mot": "ozi",
+   "langues": [
+    "pl",
+    "sw",
+    "id",
+    "tr"
+   ],
+   "sens": "Oz, le magicien ou le surnom de l'Australie",
+   "ecarte_si": [
+    "Wizard",
+    "Magicien",
+    "Ozzy",
+    "Emerald City",
+    "Kansas"
+   ],
+   "garde_si": [
+    "Down Under",
+    "Canberra",
+    "Sydney",
+    "Australia"
+   ]
+  },
+  {
+   "mot": "South Wales",
+   "langues": [
+    "en"
+   ],
+   "sens": "le sud du pays de Galles",
+   "ecarte_si": [
+    "Cardiff",
+    "Swansea",
+    "Newport",
+    "Welsh",
+    "valleys",
+    "Senedd"
+   ],
+   "garde_si": [
+    "New South Wales",
+    "NSW",
+    "Sydney",
+    "premier"
+   ]
+  },
+  {
+   "mot": "Australasia",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la région qui réunit l'Australie et la Nouvelle-Zélande",
+   "ecarte_si": [
+    "New Zealand",
+    "region",
+    "sales",
+    "market",
+    "division",
+    "tour"
+   ],
+   "garde_si": [
+    "Canberra",
+    "Sydney",
+    "Australian government",
+    "parliament"
+   ]
+  }
+ ],
+ "voisins": [
+  "NZ",
+  "AT",
+  "PG"
+ ],
+ "a_part": [
+  "le cricket (les Ashes), le rugby, le football australien et l'Open de tennis",
+  "les animaux (kangourous, koalas, requins, serpents)",
+  "les voyages, les visas vacances-travail et les plages",
+  "les faits divers de plage et les vins"
+ ]
+}

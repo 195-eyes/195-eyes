@@ -1,0 +1,421 @@
+{
+ "code": "JO",
+ "surs": [
+  {
+   "mot": "الأردن",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "عمّان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "إربد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "الزرقاء الأردنية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "العقبة الأردنية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Aqaba",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Irbid",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Zaatari",
+   "langues": [
+    "*"
+   ],
+   "quoi": "camp de réfugiés"
+  },
+  {
+   "mot": "الزعتري للاجئين",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "camp de réfugiés"
+  },
+  {
+   "mot": "dinar jordanien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "الدينار الأردني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Royal Jordanian",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "Hachémite de Jordanie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Hashemite Kingdom of Jordan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "约旦王国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Иордания",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ירדן ממלכת",
+   "langues": [
+    "he"
+   ],
+   "quoi": "royaume de Jordanie"
+  },
+  {
+   "mot": "Ürdün",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Yordania",
+   "langues": [
+    "id"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Jordanien",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ヨルダン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Amman",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement jordanien",
+   "piege": "patronyme courant en Suisse et en Allemagne, et nom proche d'Oman"
+  },
+  {
+   "mot": "عمّان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement jordanien",
+   "piege": "sans accent, se confond avec سلطنة عُمان"
+  },
+  {
+   "mot": "الديوان الملكي الهاشمي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le palais royal jordanien",
+   "piege": "d'autres royaumes ont un cabinet royal"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Jordan",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "prénom et patronyme très courants",
+   "ecarte_si": [
+    "NBA",
+    "basketball",
+    "quarterback",
+    "singer",
+    "actor",
+    "coach",
+    "striker",
+    "rapper",
+    "senator"
+   ],
+   "garde_si": [
+    "Amman",
+    "Jordanian",
+    "Hashemite",
+    "kingdom",
+    "Aqaba"
+   ]
+  },
+  {
+   "mot": "Air Jordan",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de chaussures et de vêtements",
+   "ecarte_si": [
+    "sneaker",
+    "Nike",
+    "shoes",
+    "baskets",
+    "chaussures",
+    "zapatillas",
+    "collection",
+    "Retro",
+    "drop"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Jordan River",
+   "langues": [
+    "en"
+   ],
+   "sens": "rivières et villes de l'Utah et d'ailleurs, et fleuve partagé",
+   "ecarte_si": [
+    "Utah",
+    "West Jordan",
+    "South Jordan",
+    "Salt Lake",
+    "Jordan School District",
+    "Minnesota",
+    "baptism"
+   ],
+   "garde_si": [
+    "Jordan Valley",
+    "Amman",
+    "Israel",
+    "West Bank"
+   ]
+  },
+  {
+   "mot": "ירדן",
+   "langues": [
+    "he"
+   ],
+   "sens": "prénom courant et fleuve Jourdain",
+   "ecarte_si": [
+    "זמרת",
+    "שחקן",
+    "הכוכב",
+    "בקעת",
+    "נהר",
+    "כדורגלן",
+    "ריאליטי"
+   ],
+   "garde_si": [
+    "עמאן",
+    "ממלכת",
+    "המלך עבדאללה",
+    "גבול"
+   ]
+  },
+  {
+   "mot": "Jordanów",
+   "langues": [
+    "pl",
+    "de"
+   ],
+   "sens": "ville polonaise et familles de mots voisins",
+   "ecarte_si": [
+    "Małopolska",
+    "powiat",
+    "Jordanów Śląski",
+    "gmina",
+    "burmistrz",
+    "Zakopane"
+   ],
+   "garde_si": [
+    "Amman",
+    "Jordania",
+    "Akaba",
+    "Bliski Wschód"
+   ]
+  },
+  {
+   "mot": "Ammann",
+   "langues": [
+    "de",
+    "fr"
+   ],
+   "sens": "patronyme et fabricant suisse de machines",
+   "ecarte_si": [
+    "Ammann Group",
+    "Langenthal",
+    "Baumaschinen",
+    "asphalt",
+    "Nationalrat",
+    "Bundesrat",
+    "compactor"
+   ],
+   "garde_si": [
+    "Jordanien",
+    "Jordanie",
+    "Aqaba",
+    "Königreich"
+   ]
+  },
+  {
+   "mot": "Petra",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom féminin très courant",
+   "ecarte_si": [
+    "tennis",
+    "WTA",
+    "Bundestag",
+    "ministre tchèque",
+    "chanteuse",
+    "Wimbledon",
+    "Frau",
+    "actrice"
+   ],
+   "garde_si": [
+    "Jordan",
+    "Jordanie",
+    "Nabatéens",
+    "Wadi Musa",
+    "touristes"
+   ]
+  },
+  {
+   "mot": "Jordan almonds",
+   "langues": [
+    "en"
+   ],
+   "sens": "dragées",
+   "ecarte_si": [
+    "almonds",
+    "candy",
+    "wedding",
+    "recipe",
+    "dragées",
+    "sugared"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "الأردن شارع",
+   "langues": [
+    "ar"
+   ],
+   "sens": "noms de rues et de quartiers, et vallée du Jourdain côté palestinien",
+   "ecarte_si": [
+    "شارع الأردن",
+    "غور الأردن",
+    "الأغوار",
+    "حي الأردن",
+    "المستوطنين",
+    "الضفة"
+   ],
+   "garde_si": [
+    "عمان",
+    "الأردني",
+    "الملك",
+    "الحكومة الأردنية"
+   ]
+  },
+  {
+   "mot": "约旦河",
+   "langues": [
+    "zh"
+   ],
+   "sens": "fleuve Jourdain, souvent dit dans « rive ouest »",
+   "ecarte_si": [
+    "约旦河西岸",
+    "巴勒斯坦",
+    "定居点",
+    "以军",
+    "加沙"
+   ],
+   "garde_si": [
+    "安曼",
+    "约旦王国",
+    "约旦国王",
+    "约旦政府"
+   ]
+  }
+ ],
+ "voisins": [
+  "SY",
+  "IQ",
+  "SA",
+  "IL",
+  "PS"
+ ],
+ "a_part": [
+  "le tourisme à Pétra et au Wadi Rum",
+  "le sport, en particulier la sélection de football",
+  "les tournages de films dans le désert"
+ ]
+}

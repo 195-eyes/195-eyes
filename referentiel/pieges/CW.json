@@ -1,0 +1,396 @@
+{
+ "code": "CW",
+ "surs": [
+  {
+   "mot": "Curaçaoan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Curaçaos",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "curazoleño",
+   "langues": [
+    "es"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Kòrsou",
+   "langues": [
+    "pap"
+   ],
+   "quoi": "nom du pays en papiamento"
+  },
+  {
+   "mot": "Otrobanda",
+   "langues": [
+    "en",
+    "nl",
+    "pap"
+   ],
+   "quoi": "quartier de la capitale"
+  },
+  {
+   "mot": "Pietermaai",
+   "langues": [
+    "en",
+    "nl",
+    "pap"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Schottegat",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "port intérieur"
+  },
+  {
+   "mot": "Bullenbaai",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "terminal pétrolier"
+  },
+  {
+   "mot": "Refineria di Kòrsou",
+   "langues": [
+    "pap",
+    "nl",
+    "en"
+   ],
+   "quoi": "compagnie de la raffinerie"
+  },
+  {
+   "mot": "Aqualectra",
+   "langues": [
+    "nl",
+    "en",
+    "pap"
+   ],
+   "quoi": "compagnie d'eau et d'électricité"
+  },
+  {
+   "mot": "Selikor",
+   "langues": [
+    "nl",
+    "pap"
+   ],
+   "quoi": "service des déchets"
+  },
+  {
+   "mot": "Christoffelberg",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "plus haut sommet"
+  },
+  {
+   "mot": "MFK",
+   "langues": [
+    "nl",
+    "pap"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "库拉索政府",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "حكومة كوراساو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Виллемстад",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ウィレムスタット",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "퀴라소",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Willemstad",
+   "langues": [
+    "nl",
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement de Curaçao",
+   "piege": "Willemstad est aussi une petite ville forte du Brabant, aux Pays-Bas"
+  },
+  {
+   "mot": "Fort Amsterdam",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "sens": "le siège du gouvernement de Curaçao",
+   "piege": "plusieurs forts portent ce nom, à Sint Maarten et au Ghana"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "blue curaçao",
+   "langues": [
+    "*"
+   ],
+   "sens": "liqueur",
+   "ecarte_si": [
+    "cocktail",
+    "recette",
+    "recipe",
+    "liqueur",
+    "vodka",
+    "sirop",
+    "drink",
+    "Rezept"
+   ],
+   "garde_si": [
+    "Willemstad",
+    "gouvernement",
+    "curaçaoan",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "Curacao licence",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "fr",
+    "pt"
+   ],
+   "sens": "licence de jeux en ligne affichée par des casinos du monde entier",
+   "ecarte_si": [
+    "casino",
+    "betting",
+    "gambling",
+    "licence",
+    "bonus",
+    "crypto",
+    "Spielothek"
+   ],
+   "garde_si": [
+    "Gaming Control Board",
+    "Willemstad",
+    "LOK",
+    "minister"
+   ]
+  },
+  {
+   "mot": "curação",
+   "langues": [
+    "pt"
+   ],
+   "sens": "guérison en portugais, souvent mal écrit sans accent",
+   "ecarte_si": [
+    "curar",
+    "doença",
+    "ferida",
+    "fé",
+    "milagre",
+    "tratamento"
+   ],
+   "garde_si": [
+    "Willemstad",
+    "Caribe",
+    "Curaçao governo",
+    "Holanda"
+   ]
+  },
+  {
+   "mot": "Curaçá",
+   "langues": [
+    "pt"
+   ],
+   "sens": "commune du Brésil, dans l'État de Bahia",
+   "ecarte_si": [
+    "Bahia",
+    "Juazeiro",
+    "sertão",
+    "ararinha-azul",
+    "prefeitura"
+   ],
+   "garde_si": [
+    "Willemstad",
+    "Caribe",
+    "Holanda",
+    "Venezuela"
+   ]
+  },
+  {
+   "mot": "Willemstad",
+   "langues": [
+    "nl"
+   ],
+   "sens": "petite ville des Pays-Bas",
+   "ecarte_si": [
+    "Noord-Brabant",
+    "Moerdijk",
+    "vesting",
+    "Hollands Diep"
+   ],
+   "garde_si": [
+    "Curaçao",
+    "Punda",
+    "premier",
+    "Caribisch"
+   ]
+  },
+  {
+   "mot": "curassow",
+   "langues": [
+    "en"
+   ],
+   "sens": "hocco, un oiseau",
+   "ecarte_si": [
+    "bird",
+    "zoo",
+    "species",
+    "egg",
+    "breeding"
+   ],
+   "garde_si": [
+    "Willemstad",
+    "government",
+    "Curaçaoan",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "Cura",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "soin, traitement ou curé",
+   "ecarte_si": [
+    "cura para",
+    "párroco",
+    "salute",
+    "tratamiento",
+    "el cura"
+   ],
+   "garde_si": [
+    "Curazao",
+    "Willemstad",
+    "curazoleño",
+    "Caribe"
+   ]
+  },
+  {
+   "mot": "Caracas",
+   "langues": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "sens": "capitale du Venezuela, proche à l'oreille",
+   "ecarte_si": [
+    "Venezuela",
+    "Miraflores",
+    "Maduro",
+    "chavismo"
+   ],
+   "garde_si": [
+    "Curaçao",
+    "Willemstad",
+    "Kòrsou",
+    "Aruba"
+   ]
+  },
+  {
+   "mot": "كوراساو",
+   "langues": [
+    "ar"
+   ],
+   "sens": "liqueur ou plateforme de paris nommant Curaçao",
+   "ecarte_si": [
+    "كازينو",
+    "مراهنات",
+    "ترخيص",
+    "كوكتيل"
+   ],
+   "garde_si": [
+    "ويلمستاد",
+    "هولندا الكاريبية",
+    "حكومة",
+    "منتخب"
+   ]
+  },
+  {
+   "mot": "Punda",
+   "langues": [
+    "es",
+    "en",
+    "sw"
+   ],
+   "sens": "mot swahili pour âne et surnom ailleurs",
+   "ecarte_si": [
+    "donkey",
+    "Kenya",
+    "Tanzania",
+    "punda milia"
+   ],
+   "garde_si": [
+    "Willemstad",
+    "Curaçao",
+    "Otrobanda",
+    "Handelskade"
+   ]
+  }
+ ],
+ "voisins": [
+  "AW",
+  "SX",
+  "VE",
+  "NL"
+ ],
+ "a_part": [
+  "l'équipe de football",
+  "les baseballeurs",
+  "les plongées et les plages",
+  "la liqueur",
+  "les maisons colorées pour le voyage",
+  "le carnaval"
+ ]
+}

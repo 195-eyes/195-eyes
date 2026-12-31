@@ -1,0 +1,365 @@
+{
+ "code": "ER",
+ "surs": [
+  {
+   "mot": "Massawa",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "it",
+    "pt"
+   ],
+   "quoi": "port principal"
+  },
+  {
+   "mot": "مصوع",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "port de Massawa"
+  },
+  {
+   "mot": "ምጽዋ",
+   "langues": [
+    "ti",
+    "am"
+   ],
+   "quoi": "port de Massawa"
+  },
+  {
+   "mot": "Асмэра",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أسمرة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "አስመራ",
+   "langues": [
+    "ti",
+    "am"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "阿斯马拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mendefera",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Dekemhare",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Barentu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Agordat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tessenei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gash-Barka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Anseba",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Dahlak",
+   "langues": [
+    "*"
+   ],
+   "quoi": "archipel"
+  },
+  {
+   "mot": "Nakfa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie nationale et ville"
+  },
+  {
+   "mot": "PFDJ",
+   "langues": [
+    "en",
+    "it"
+   ],
+   "quoi": "parti unique au pouvoir"
+  },
+  {
+   "mot": "Shabait",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site officiel du ministère de l'Information"
+  },
+  {
+   "mot": "Adulis",
+   "langues": [
+    "fr",
+    "en",
+    "it",
+    "de"
+   ],
+   "quoi": "site antique près de Massawa"
+  },
+  {
+   "mot": "ኤርትራ",
+   "langues": [
+    "ti",
+    "am"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Эритрея",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "厄立特里亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Asmara",
+   "langues": [
+    "fr",
+    "en",
+    "it",
+    "de",
+    "es",
+    "pt",
+    "tr"
+   ],
+   "sens": "le gouvernement érythréen",
+   "piege": "en indonésien et en malais, « asmara » veut dire amour"
+  },
+  {
+   "mot": "أسمرة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement érythréen",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Asmara",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "amour, romance ; aussi un prénom féminin",
+   "ecarte_si": [
+    "cinta",
+    "lagu",
+    "film",
+    "romantis",
+    "kisah",
+    "sinetron",
+    "artis",
+    "pasangan"
+   ],
+   "garde_si": [
+    "Eritrea",
+    "Ethiopia",
+    "Laut Merah",
+    "Massawa"
+   ]
+  },
+  {
+   "mot": "Keren",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "adjectif « génial, stylé »",
+   "ecarte_si": [
+    "banget",
+    "foto",
+    "gaya",
+    "outfit",
+    "mobil",
+    "desain"
+   ],
+   "garde_si": [
+    "Eritrea",
+    "Asmara",
+    "Anseba",
+    "Massawa"
+   ]
+  },
+  {
+   "mot": "Keren",
+   "langues": [
+    "en",
+    "he",
+    "fr"
+   ],
+   "sens": "prénom israélien et fonds juifs (Keren Hayesod, Keren Kayemet)",
+   "ecarte_si": [
+    "Hayesod",
+    "Kayemet",
+    "Jerusalem",
+    "Tel Aviv",
+    "Knesset",
+    "actress"
+   ],
+   "garde_si": [
+    "Eritrea",
+    "Asmara",
+    "Anseba",
+    "Massawa"
+   ]
+  },
+  {
+   "mot": "Sawa",
+   "langues": [
+    "sw",
+    "ar",
+    "ja",
+    "pl"
+   ],
+   "sens": "mot swahili « d'accord », « ensemble » en arabe (سوا), nom japonais ou polonais ; Sawa est aussi le camp militaire érythréen",
+   "ecarte_si": [
+    "sawa sawa",
+    "habari",
+    "Tokyo",
+    "Warszawa",
+    "musique",
+    "chanson"
+   ],
+   "garde_si": [
+    "Eritrea",
+    "conscription",
+    "national service",
+    "military camp",
+    "Asmara"
+   ]
+  },
+  {
+   "mot": "Sibilla Eritrea",
+   "langues": [
+    "it"
+   ],
+   "sens": "la sibylle d'Érythrées, figure peinte de la Chapelle Sixtine",
+   "ecarte_si": [
+    "Sistina",
+    "affresco",
+    "restauro",
+    "museo",
+    "Vaticani",
+    "pittura"
+   ],
+   "garde_si": [
+    "Asmara",
+    "Massaua",
+    "Eritrea",
+    "Massawa"
+   ]
+  },
+  {
+   "mot": "Érythrées",
+   "langues": [
+    "fr",
+    "la",
+    "en"
+   ],
+   "sens": "cité grecque antique d'Asie Mineure (Erythrae) et « mer Érythrée » des Anciens",
+   "ecarte_si": [
+    "archéologie",
+    "Ionie",
+    "Turquie",
+    "Périple",
+    "antiquité",
+    "fouilles"
+   ],
+   "garde_si": [
+    "Asmara",
+    "Massawa",
+    "Corne de l'Afrique",
+    "Eritrea"
+   ]
+  },
+  {
+   "mot": "afar",
+   "langues": [
+    "en"
+   ],
+   "sens": "adverbe « de loin » (from afar), sans rapport avec le peuple afar",
+   "ecarte_si": [
+    "from afar",
+    "watch",
+    "admired",
+    "so afar",
+    "love"
+   ],
+   "garde_si": [
+    "Eritrea",
+    "Assab",
+    "Danakil",
+    "Ethiopia"
+   ]
+  }
+ ],
+ "voisins": [
+  "ET",
+  "DJ",
+  "SD"
+ ],
+ "a_part": [
+  "marathoniens et cyclistes érythréens",
+  "cuisine érythréenne dans les restaurants à l'étranger",
+  "demandeurs d'asile érythréens dans des faits divers",
+  "café et cérémonie du café"
+ ]
+}

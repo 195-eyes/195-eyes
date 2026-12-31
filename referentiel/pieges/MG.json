@@ -1,0 +1,399 @@
+{
+ "code": "MG",
+ "surs": [
+  {
+   "mot": "Antananarivo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أنتاناناريفو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Антананариву",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "塔那那利佛",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tananarive",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ancien nom de la capitale"
+  },
+  {
+   "mot": "Toamasina",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port principal"
+  },
+  {
+   "mot": "Antsirabe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mahajanga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Fianarantsoa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Toliara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Antsiranana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Nosy Be",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île touristique"
+  },
+  {
+   "mot": "Morondava",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sambava",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de la vanille"
+  },
+  {
+   "mot": "ariary",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Jirama",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie publique d'eau et d'électricité"
+  },
+  {
+   "mot": "Iavoloha",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais présidentiel"
+  },
+  {
+   "mot": "Ambohitsorohitra",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais de la présidence"
+  },
+  {
+   "mot": "Mahazoarivo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "palais du Premier ministre"
+  },
+  {
+   "mot": "مدغشقر",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Мадагаскар",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "马达加斯加",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Antananarivo",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement malgache",
+   "piege": ""
+  },
+  {
+   "mot": "Iavoloha",
+   "langues": [
+    "fr",
+    "mg"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Madagascar",
+   "langues": [
+    "*"
+   ],
+   "sens": "film d'animation et ses suites, jeux et spectacles tirés du film",
+   "ecarte_si": [
+    "film",
+    "DreamWorks",
+    "pingouins",
+    "penguins",
+    "animation",
+    "musical",
+    "Netflix",
+    "King Julien"
+   ],
+   "garde_si": [
+    "Antananarivo",
+    "gouvernement",
+    "cyclone",
+    "malgache"
+   ]
+  },
+  {
+   "mot": "blatte de Madagascar",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "ru"
+   ],
+   "sens": "cafard siffleur et autres animaux d'élevage portant ce nom",
+   "ecarte_si": [
+    "cockroach",
+    "blatte",
+    "cafard",
+    "terrarium",
+    "pet",
+    "Schabe"
+   ],
+   "garde_si": [
+    "Antananarivo",
+    "gouvernement",
+    "Madagascar",
+    "malgache"
+   ]
+  },
+  {
+   "mot": "pervenche de Madagascar",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "plante médicinale cultivée partout",
+   "ecarte_si": [
+    "pervenche",
+    "periwinkle",
+    "vinca",
+    "jardin",
+    "cancer drug",
+    "plante"
+   ],
+   "garde_si": [
+    "Antananarivo",
+    "exportation",
+    "Madagascar",
+    "malgache"
+   ]
+  },
+  {
+   "mot": "vanille de Madagascar",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "mention d'origine dans des recettes et des produits",
+   "ecarte_si": [
+    "recette",
+    "recipe",
+    "glace",
+    "parfum",
+    "yaourt",
+    "dessert"
+   ],
+   "garde_si": [
+    "producteurs",
+    "récolte",
+    "exportation",
+    "Sava",
+    "cours"
+   ]
+  },
+  {
+   "mot": "plan Madagascar",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "projet nazi de déportation, sujet d'histoire",
+   "ecarte_si": [
+    "nazi",
+    "1940",
+    "Shoah",
+    "Holocaust",
+    "Juden",
+    "déportation"
+   ],
+   "garde_si": [
+    "Antananarivo",
+    "malgache",
+    "Madagascar",
+    "Toamasina"
+   ]
+  },
+  {
+   "mot": "Tana",
+   "langues": [
+    "fr",
+    "en",
+    "it",
+    "es"
+   ],
+   "sens": "surnom d'Antananarivo, mais aussi fleuve du Kenya, lac d'Éthiopie et rivière de Norvège",
+   "ecarte_si": [
+    "Kenya",
+    "Ethiopia",
+    "lake Tana",
+    "Norge",
+    "Finnmark",
+    "Nile"
+   ],
+   "garde_si": [
+    "Madagascar",
+    "Antananarivo",
+    "malgache",
+    "Toamasina"
+   ]
+  },
+  {
+   "mot": "Sainte-Marie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "île malgache, mais nom de très nombreuses villes et églises",
+   "ecarte_si": [
+    "Québec",
+    "Martinique",
+    "Réunion",
+    "église",
+    "paroisse",
+    "Beauce"
+   ],
+   "garde_si": [
+    "Madagascar",
+    "baleines",
+    "Nosy Boraha",
+    "Antananarivo"
+   ]
+  },
+  {
+   "mot": "TIM",
+   "langues": [
+    "it",
+    "pt",
+    "fr"
+   ],
+   "sens": "opérateur téléphonique italien et brésilien ; TIM est aussi un parti malgache",
+   "ecarte_si": [
+    "Telecom Italia",
+    "Brasil",
+    "operadora",
+    "5G",
+    "offerta"
+   ],
+   "garde_si": [
+    "Madagascar",
+    "Antananarivo",
+    "malgache",
+    "Toamasina"
+   ]
+  },
+  {
+   "mot": "Diego",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "en"
+   ],
+   "sens": "prénom ; Diego-Suarez est l'ancien nom d'Antsiranana et Diego Garcia une île des Chagos",
+   "ecarte_si": [
+    "Garcia",
+    "Chagos",
+    "actor",
+    "gol"
+   ],
+   "garde_si": [
+    "Madagascar",
+    "Antsiranana",
+    "Diego-Suarez",
+    "Antananarivo"
+   ]
+  }
+ ],
+ "voisins": [
+  "KM",
+  "MU",
+  "SC"
+ ],
+ "a_part": [
+  "faune et lémuriens dans des documentaires",
+  "vanille, cacao et épices dans des recettes",
+  "voyages à Nosy Be",
+  "rugby et pétanque"
+ ]
+}

@@ -1,0 +1,533 @@
+{
+ "code": "IL",
+ "surs": [
+  {
+   "mot": "תל אביב",
+   "langues": [
+    "he"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Tel-Aviv",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "تل أبيب",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Тель-Авив",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "特拉维夫",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Haïfa",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "חיפה",
+   "langues": [
+    "he"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Beer-Sheva",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville du Néguev"
+  },
+  {
+   "mot": "Eilat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville portuaire du sud"
+  },
+  {
+   "mot": "Ashkelon",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Ashdod",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Knesset",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "הכנסת",
+   "langues": [
+    "he"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Кнессет",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Likoud",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "הליכוד",
+   "langues": [
+    "he"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Tsahal",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "צה״ל",
+   "langues": [
+    "he"
+   ],
+   "quoi": "armée"
+  },
+  {
+   "mot": "Shin Bet",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "service de sécurité intérieure"
+  },
+  {
+   "mot": "Mossad",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "service de renseignement extérieur"
+  },
+  {
+   "mot": "shekel",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "以色列",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Израиль",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ישראל",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "İsrail",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tel-Aviv",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement israélien",
+   "piege": "usage contesté, Israël désigne Jérusalem comme sa capitale"
+  },
+  {
+   "mot": "Jérusalem",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement israélien",
+   "piege": "ville revendiquée aussi par les Palestiniens, à ne pas prendre seule"
+  },
+  {
+   "mot": "תל אביב",
+   "langues": [
+    "he"
+   ],
+   "sens": "la ville elle-même, rarement le gouvernement",
+   "piege": "en hébreu le gouvernement se dit Jérusalem"
+  },
+  {
+   "mot": "المقاطعة الإسرائيلية",
+   "langues": [
+    "ar"
+   ],
+   "sens": "expression qui veut dire boycott ou district, pas le gouvernement",
+   "piege": "مقاطعة veut dire boycott"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Israel",
+   "langues": [
+    "es",
+    "pt",
+    "de",
+    "en"
+   ],
+   "sens": "prénom et patronyme très courant",
+   "ecarte_si": [
+    "futbolista",
+    "jugador",
+    "cantor",
+    "fighter",
+    "rugby",
+    "boxer",
+    "pastor",
+    "atleta",
+    "cantante",
+    "jogador"
+   ],
+   "garde_si": [
+    "Gaza",
+    "Knesset",
+    "Jerusalén",
+    "Tel Aviv",
+    "gobierno israelí"
+   ]
+  },
+  {
+   "mot": "Israël dans la Bible",
+   "langues": [
+    "*"
+   ],
+   "sens": "peuple et patriarche des textes religieux",
+   "ecarte_si": [
+    "Bible",
+    "psaume",
+    "sermon",
+    "Exode",
+    "Gospel",
+    "prophet",
+    "tribes",
+    "évangile",
+    "Jacob"
+   ],
+   "garde_si": [
+    "Gaza",
+    "gouvernement",
+    "armée",
+    "frontière"
+   ]
+  },
+  {
+   "mot": "Nazareth",
+   "langues": [
+    "*"
+   ],
+   "sens": "villes en Pennsylvanie et en Belgique, prénom et groupe de rock",
+   "ecarte_si": [
+    "Pennsylvania",
+    "De Pinte",
+    "Belgique",
+    "band",
+    "tour",
+    "album",
+    "Kruisem",
+    "college"
+   ],
+   "garde_si": [
+    "Israel",
+    "Israël",
+    "Galilee",
+    "Arab Israelis"
+   ]
+  },
+  {
+   "mot": "Zion",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "parc américain, ville de l'Illinois, prénom et thème religieux",
+   "ecarte_si": [
+    "National Park",
+    "Utah",
+    "Illinois",
+    "church",
+    "reggae",
+    "Lutheran",
+    "basketball",
+    "hiking"
+   ],
+   "garde_si": [
+    "Israel",
+    "Zionism",
+    "Jerusalem",
+    "Knesset"
+   ]
+  },
+  {
+   "mot": "Carmel",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "ville de Californie, ordre religieux et prénom",
+   "ecarte_si": [
+    "California",
+    "Indiana",
+    "Carmel-by-the-Sea",
+    "carmélites",
+    "couvent",
+    "mayor",
+    "high school"
+   ],
+   "garde_si": [
+    "Haifa",
+    "Israel",
+    "wildfire Haifa",
+    "Galilee"
+   ]
+  },
+  {
+   "mot": "Sharon",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "prénom féminin, fruit kaki et ville américaine",
+   "ecarte_si": [
+    "actrice",
+    "cinéma",
+    "fruit",
+    "Persimmon",
+    "Pennsylvania",
+    "Massachusetts",
+    "actress",
+    "singer"
+   ],
+   "garde_si": [
+    "Israel",
+    "Netanya",
+    "Likud",
+    "settlement"
+   ]
+  },
+  {
+   "mot": "Galilée",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "savant italien, système de navigation et région du nord d'Israël",
+   "ecarte_si": [
+    "satellite",
+    "astronome",
+    "GNSS",
+    "Galileo",
+    "lunette",
+    "lycée",
+    "constellation",
+    "Florence"
+   ],
+   "garde_si": [
+    "Israel",
+    "Israël",
+    "Liban",
+    "Hezbollah",
+    "roquettes"
+   ]
+  },
+  {
+   "mot": "Haifa",
+   "langues": [
+    "ar",
+    "en"
+   ],
+   "sens": "prénom féminin, dont celui d'une chanteuse, et nom de rue",
+   "ecarte_si": [
+    "الفنانة",
+    "هيفاء",
+    "chanteuse",
+    "singer",
+    "album",
+    "concert",
+    "Street Baghdad",
+    "شارع حيفا"
+   ],
+   "garde_si": [
+    "Israel",
+    "إسرائيل",
+    "ميناء",
+    "صواريخ"
+   ]
+  },
+  {
+   "mot": "Golan",
+   "langues": [
+    "*"
+   ],
+   "sens": "plateau revendiqué par la Syrie, et patronyme",
+   "ecarte_si": [
+    "Syria",
+    "Syrie",
+    "annexation",
+    "avocat",
+    "professor",
+    "CEO",
+    "Globus",
+    "Druze"
+   ],
+   "garde_si": [
+    "Israel",
+    "Israël",
+    "Katzrin",
+    "IDF"
+   ]
+  },
+  {
+   "mot": "couscous israélien et salade israélienne",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "plats",
+   "ecarte_si": [
+    "recipe",
+    "recette",
+    "couscous",
+    "salad",
+    "salade",
+    "cucumber",
+    "Rezept"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "इस्राइल et Israfil",
+   "langues": [
+    "id",
+    "tr",
+    "ar"
+   ],
+   "sens": "confusion avec Israfil, l'ange, et avec la sourate Al-Isra",
+   "ecarte_si": [
+    "Isra Miraj",
+    "Isra Mikraj",
+    "إسراء",
+    "Israfil",
+    "peringatan",
+    "kandili",
+    "ceramah"
+   ],
+   "garde_si": [
+    "Gaza",
+    "Tel Aviv",
+    "Palestina",
+    "militer"
+   ]
+  }
+ ],
+ "voisins": [
+  "PS",
+  "LB",
+  "SY",
+  "JO",
+  "EG"
+ ],
+ "a_part": [
+  "le sport et ses clubs",
+  "l'Eurovision",
+  "les découvertes archéologiques",
+  "le tourisme et les pèlerinages",
+  "les fêtes religieuses juives à l'étranger"
+ ]
+}

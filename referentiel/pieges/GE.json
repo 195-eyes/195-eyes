@@ -1,0 +1,423 @@
+{
+ "code": "GE",
+ "surs": [
+  {
+   "mot": "Tbilissi",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tbilisi",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "de",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "თბილისი",
+   "langues": [
+    "ka"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Тбилиси",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "تبليسي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "第比利斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Tiflis",
+   "langues": [
+    "de",
+    "es",
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Batoumi",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Batumi",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "tr"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Kutaisi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rustavi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Abkhazie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région sécessionniste"
+  },
+  {
+   "mot": "Abkhazia",
+   "langues": [
+    "en",
+    "it",
+    "es"
+   ],
+   "quoi": "région sécessionniste"
+  },
+  {
+   "mot": "Ossétie du Sud",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région sécessionniste"
+  },
+  {
+   "mot": "South Ossetia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région sécessionniste"
+  },
+  {
+   "mot": "Adjarie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "république autonome"
+  },
+  {
+   "mot": "საქართველო",
+   "langues": [
+    "ka"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Sakartvelo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "nom géorgien du pays"
+  },
+  {
+   "mot": "Грузия",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Gürcistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Georgian Dream",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "lari géorgien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "格鲁吉亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Tbilissi",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement géorgien",
+   "piege": ""
+  },
+  {
+   "mot": "Tbilisi",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "le gouvernement géorgien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Georgia",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "id"
+   ],
+   "sens": "l'État américain de Géorgie",
+   "ecarte_si": [
+    "Atlanta",
+    "Savannah",
+    "governor",
+    "Senate race",
+    "county",
+    "Republican",
+    "Bulldogs",
+    "sheriff"
+   ],
+   "garde_si": [
+    "Tbilisi",
+    "Abkhazia",
+    "South Ossetia",
+    "Caucasus",
+    "Georgian Dream",
+    "Kremlin"
+   ]
+  },
+  {
+   "mot": "Géorgie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'État américain de Géorgie",
+   "ecarte_si": [
+    "Atlanta",
+    "gouverneur",
+    "comté",
+    "républicain",
+    "démocrate",
+    "Sénat américain"
+   ],
+   "garde_si": [
+    "Tbilissi",
+    "Caucase",
+    "Abkhazie",
+    "Rêve géorgien",
+    "Russie"
+   ]
+  },
+  {
+   "mot": "جورجيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "l'État américain ou le prénom",
+   "ecarte_si": [
+    "أتلانتا",
+    "ولاية",
+    "الجمهوريين",
+    "الديمقراطيين"
+   ],
+   "garde_si": [
+    "تبليسي",
+    "القوقاز",
+    "أبخازيا",
+    "روسيا"
+   ]
+  },
+  {
+   "mot": "佐治亚",
+   "langues": [
+    "zh"
+   ],
+   "sens": "l'État américain (佐治亚州, 乔治亚)",
+   "ecarte_si": [
+    "州",
+    "亚特兰大",
+    "参议院",
+    "州长",
+    "佐治亚理工"
+   ],
+   "garde_si": [
+    "第比利斯",
+    "高加索",
+    "阿布哈兹",
+    "格鲁吉亚"
+   ]
+  },
+  {
+   "mot": "Georgia",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom féminin courant",
+   "ecarte_si": [
+    "actrice",
+    "singer",
+    "model",
+    "footballer",
+    "baby",
+    "TikTok"
+   ],
+   "garde_si": [
+    "Tbilisi",
+    "Caucasus",
+    "parliament",
+    "Abkhazia"
+   ]
+  },
+  {
+   "mot": "South Georgia",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de"
+   ],
+   "sens": "la Géorgie du Sud, île britannique de l'Atlantique sud",
+   "ecarte_si": [
+    "penguins",
+    "Falklands",
+    "Antarctic",
+    "iceberg",
+    "whales"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Georgian",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "le style georgien (rois George d'Angleterre) et la baie Georgienne",
+   "ecarte_si": [
+    "architecture",
+    "townhouse",
+    "Georgian Bay",
+    "Ontario",
+    "Bath",
+    "mansion",
+    "era"
+   ],
+   "garde_si": [
+    "Tbilisi",
+    "Georgian Dream",
+    "Caucasus",
+    "Tbilissi"
+   ]
+  },
+  {
+   "mot": "Georgien",
+   "langues": [
+    "de",
+    "fr"
+   ],
+   "sens": "à ne pas confondre avec les habitants de l'État américain (Georgier, Georgians)",
+   "ecarte_si": [
+    "Atlanta",
+    "US-Bundesstaat",
+    "Gouverneur",
+    "Wahlbetrug"
+   ],
+   "garde_si": [
+    "Tiflis",
+    "Kaukasus",
+    "Abchasien",
+    "Russland"
+   ]
+  },
+  {
+   "mot": "груз",
+   "langues": [
+    "ru"
+   ],
+   "sens": "jeux de mots avec груз, la cargaison",
+   "ecarte_si": [
+    "груз",
+    "грузовик",
+    "перевозки",
+    "контейнер"
+   ],
+   "garde_si": [
+    "Тбилиси",
+    "Кавказ",
+    "Абхазия",
+    "Грузинская мечта"
+   ]
+  },
+  {
+   "mot": "Alania",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'Ossétie du Nord russe ou la ville turque d'Alanya",
+   "ecarte_si": [
+    "Vladikavkaz",
+    "Владикавказ",
+    "Antalya",
+    "tourisme",
+    "Alanya"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "US",
+  "AM",
+  "AZ",
+  "RU",
+  "TR"
+ ],
+ "a_part": [
+  "la cuisine géorgienne et le vin",
+  "les lutteurs et le rugby géorgiens",
+  "la polyphonie",
+  "le ski et la randonnée dans le Caucase",
+  "la mafia dite géorgienne dans les faits divers"
+ ]
+}

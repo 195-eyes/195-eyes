@@ -1,0 +1,363 @@
+{
+ "code": "TO",
+ "surs": [
+  {
+   "mot": "Nuku'alofa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nukualofa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "努库阿洛法",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "ヌクアロファ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Нукуалофа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "نوكوالوفا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "汤加",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Tongatapu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Vava'u",
+   "langues": [
+    "*"
+   ],
+   "quoi": "groupe d'îles"
+  },
+  {
+   "mot": "Ha'apai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "groupe d'îles"
+  },
+  {
+   "mot": "Hunga Tonga-Hunga Ha'apai",
+   "langues": [
+    "*"
+   ],
+   "quoi": "volcan de 2022"
+  },
+  {
+   "mot": "Fua'amotu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport international"
+  },
+  {
+   "mot": "pa'anga",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Fale Alea",
+   "langues": [
+    "*"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Tonga Power",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  },
+  {
+   "mot": "Lulutai Airlines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "National Reserve Bank of Tonga",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Kingdom of Tonga",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nuku'alofa",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement tongien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "to",
+   "langues": [
+    "*"
+   ],
+   "sens": "mot anglais très courant, à ne jamais lire comme le code du pays",
+   "ecarte_si": [
+    "go to",
+    "how to",
+    "to be",
+    "according to",
+    "due to"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Tonga",
+   "langues": [
+    "en"
+   ],
+   "sens": "le peuple Tonga (ou Batonga) de Zambie, du Zimbabwe, du Malawi et du Mozambique",
+   "ecarte_si": [
+    "Zambia",
+    "Zimbabwe",
+    "Binga",
+    "Zambezi",
+    "Kariba",
+    "chief",
+    "Southern Province",
+    "Malawi"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "Pacific",
+    "Polynesian",
+    "Tongatapu"
+   ]
+  },
+  {
+   "mot": "Tonga language",
+   "langues": [
+    "en"
+   ],
+   "sens": "langues bantoues nommées tonga (Zambie, Malawi, Mozambique)",
+   "ecarte_si": [
+    "Zambia",
+    "Zimbabwe",
+    "Nkhata Bay",
+    "Bantu",
+    "Inhambane",
+    "ZBC",
+    "Shona"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "Pacific",
+    "Polynesian",
+    "king of Tonga"
+   ]
+  },
+  {
+   "mot": "tonga",
+   "langues": [
+    "hi",
+    "ur",
+    "en"
+   ],
+   "sens": "une carriole à cheval en Inde et au Pakistan",
+   "ecarte_si": [
+    "horse",
+    "cart",
+    "Lahore",
+    "Delhi",
+    "driver",
+    "ride",
+    "tongawala"
+   ],
+   "garde_si": [
+    "Pacific",
+    "Nuku'alofa",
+    "volcano",
+    "Kingdom"
+   ]
+  },
+  {
+   "mot": "Tongass",
+   "langues": [
+    "en"
+   ],
+   "sens": "la forêt nationale d'Alaska (Tongass, Tonga Narrows)",
+   "ecarte_si": [
+    "Alaska",
+    "Ketchikan",
+    "forest",
+    "logging",
+    "Forest Service",
+    "Narrows"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "Pacific",
+    "Tongatapu",
+    "Kingdom"
+   ]
+  },
+  {
+   "mot": "Tonga Trench",
+   "langues": [
+    "en"
+   ],
+   "sens": "la fosse sous-marine et la plaque, sujet de science",
+   "ecarte_si": [
+    "seismic",
+    "subduction",
+    "plate",
+    "depth",
+    "Kermadec",
+    "deep-sea"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "government",
+    "tsunami warning",
+    "residents"
+   ]
+  },
+  {
+   "mot": "fève tonka",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la fève tonka (tonga bean en anglais ancien)",
+   "ecarte_si": [
+    "recette",
+    "chocolat",
+    "parfum",
+    "vanille",
+    "tonka",
+    "bean"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "Pacifique",
+    "royaume",
+    "volcan"
+   ]
+  },
+  {
+   "mot": "Tongaat",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville et sucrier d'Afrique du Sud",
+   "ecarte_si": [
+    "Hulett",
+    "sugar",
+    "KwaZulu",
+    "Durban",
+    "mall",
+    "business rescue"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "Pacific",
+    "Kingdom",
+    "Tongatapu"
+   ]
+  },
+  {
+   "mot": "Tongan",
+   "langues": [
+    "en"
+   ],
+   "sens": "sportifs et personnes d'origine tongienne vivant ailleurs",
+   "ecarte_si": [
+    "NRL",
+    "NFL",
+    "All Blacks",
+    "wrestler",
+    "Utah",
+    "Auckland-born"
+   ],
+   "garde_si": [
+    "Nuku'alofa",
+    "Tonga government",
+    "king",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "Tong",
+   "langues": [
+    "en"
+   ],
+   "sens": "Tong, nom de famille chinois, et Tongres en Belgique",
+   "ecarte_si": [
+    "Tongeren",
+    "Tongres",
+    "Hong Kong",
+    "CEO",
+    "Limburg",
+    "Anote"
+   ],
+   "garde_si": [
+    "Tonga",
+    "Nuku'alofa",
+    "Pacific",
+    "Kingdom"
+   ]
+  }
+ ],
+ "voisins": [
+  "WS",
+  "FJ"
+ ],
+ "a_part": [
+  "le rugby à quinze et à treize (Mate Ma'a Tonga, 'Ikale Tahi)",
+  "les sportifs d'origine tongienne",
+  "les baleines et le tourisme",
+  "la science du volcan sous-marin hors effets sur le pays"
+ ]
+}

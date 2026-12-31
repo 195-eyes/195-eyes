@@ -1,0 +1,367 @@
+{
+ "code": "LU",
+ "surs": [
+  {
+   "mot": "Luxemburg-Stadt",
+   "langues": [
+    "de"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Lëtzebuerg",
+   "langues": [
+    "lb"
+   ],
+   "quoi": "nom du pays en luxembourgeois"
+  },
+  {
+   "mot": "Luxair",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "Cargolux",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie de fret aérien"
+  },
+  {
+   "mot": "Esch-sur-Alzette",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Differdange",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Dudelange",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ettelbruck",
+   "langues": [
+    "fr",
+    "de",
+    "lb"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Diekirch",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Echternach",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Plateau du Kirchberg",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "quartier des institutions"
+  },
+  {
+   "mot": "Chambre des Députés du Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Lycée de Garçons de Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "établissement public"
+  },
+  {
+   "mot": "déi gréng",
+   "langues": [
+    "lb",
+    "de",
+    "fr"
+   ],
+   "quoi": "parti écologiste"
+  },
+  {
+   "mot": "Chrëschtlech Sozial Vollekspartei",
+   "langues": [
+    "lb"
+   ],
+   "quoi": "parti chrétien-social"
+  },
+  {
+   "mot": "RTL Lëtzebuerg",
+   "langues": [
+    "lb"
+   ],
+   "quoi": "média national"
+  },
+  {
+   "mot": "غراند دوقية لوكسمبورغ",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Grand-Duché"
+  },
+  {
+   "mot": "卢森堡大公国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Grand-Duché"
+  },
+  {
+   "mot": "Великое Герцогство Люксембург",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Grand-Duché"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Luxembourg",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le gouvernement luxembourgeois",
+   "piege": "la Cour de justice de l'Union européenne siège à Luxembourg, et l'Eurogroupe s'y réunit"
+  },
+  {
+   "mot": "Luxemburg",
+   "langues": [
+    "de",
+    "nl"
+   ],
+   "sens": "le gouvernement luxembourgeois",
+   "piege": "souvent la Cour de justice de l'Union européenne"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Luxembourg court",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Cour de justice de l'Union européenne",
+   "ecarte_si": [
+    "EU court",
+    "European Court of Justice",
+    "CJEU",
+    "ruling",
+    "EFTA",
+    "judges rule",
+    "Brussels"
+   ],
+   "garde_si": [
+    "Luxembourg government",
+    "Grand Duchy",
+    "Luxembourg prime minister",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "justice de Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Cour de justice de l'Union européenne",
+   "ecarte_si": [
+    "CJUE",
+    "Union européenne",
+    "arrêt",
+    "juges européens"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "gouvernement luxembourgeois",
+    "luxembourgeois",
+    "Esch"
+   ]
+  },
+  {
+   "mot": "EuGH in Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la Cour de justice de l'Union européenne",
+   "ecarte_si": [
+    "EuGH",
+    "Urteil",
+    "EU-Richter",
+    "Klage",
+    "Kommission"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Premier Frieden",
+    "Esch"
+   ]
+  },
+  {
+   "mot": "Rosa Luxemburg",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom d'une place, d'une fondation et d'une figure historique",
+   "ecarte_si": [
+    "Stiftung",
+    "Platz",
+    "Foundation",
+    "Berlin",
+    "socialist",
+    "brigade"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "Großherzogtum",
+    "Grand Duchy",
+    "Luxembourg government"
+   ]
+  },
+  {
+   "mot": "Jardin du Luxembourg",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "sens": "le parc et le palais du Sénat à Paris",
+   "ecarte_si": [
+    "Paris",
+    "Sénat",
+    "Palais du Luxembourg",
+    "Sorbonne",
+    "Senate"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "Grand Duchy",
+    "Gran Ducado"
+   ]
+  },
+  {
+   "mot": "Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la province belge du même nom",
+   "ecarte_si": [
+    "province de Luxembourg",
+    "Arlon",
+    "Bastogne",
+    "Wallonie",
+    "Marche-en-Famenne",
+    "gouverneur"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "Esch",
+    "luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "卢森堡公园",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le jardin du Luxembourg à Paris",
+   "ecarte_si": [
+    "巴黎",
+    "参议院",
+    "公园",
+    "旅游"
+   ],
+   "garde_si": [
+    "大公国",
+    "首相",
+    "卢森堡大公国",
+    "卢森堡首相"
+   ]
+  },
+  {
+   "mot": "Luksemburg",
+   "langues": [
+    "pl",
+    "id",
+    "tr"
+   ],
+   "sens": "la Cour de justice européenne ou la figure historique",
+   "ecarte_si": [
+    "TSUE",
+    "Trybunał",
+    "Róża",
+    "mahkeme",
+    "ABAD"
+   ],
+   "garde_si": [
+    "Wielkie Księstwo",
+    "Büyük Dükalığı",
+    "Keharyapatihan",
+    "Lüksemburg hükümeti"
+   ]
+  },
+  {
+   "mot": "Luxemburgo",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "le tribunal européen, ou un nom de famille",
+   "ecarte_si": [
+    "TJUE",
+    "tribunal europeo",
+    "sentencia",
+    "Vanderlei",
+    "técnico",
+    "treinador"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "Grão-Ducado",
+    "luxemburgués",
+    "gobierno luxemburgués"
+   ]
+  }
+ ],
+ "voisins": [
+  "BE",
+  "FR",
+  "DE"
+ ],
+ "a_part": [
+  "les fonds et sociétés simplement enregistrés au Luxembourg",
+  "le cyclisme",
+  "les frontaliers au quotidien",
+  "le tourisme dans les Ardennes"
+ ]
+}

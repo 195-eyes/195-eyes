@@ -1,0 +1,516 @@
+{
+ "code": "PS",
+ "surs": [
+  {
+   "mot": "Ramallah",
+   "langues": [
+    "*"
+   ],
+   "quoi": "siège de l'Autorité palestinienne"
+  },
+  {
+   "mot": "رام الله",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "siège de l'Autorité palestinienne"
+  },
+  {
+   "mot": "רמאללה",
+   "langues": [
+    "he"
+   ],
+   "quoi": "siège de l'Autorité palestinienne"
+  },
+  {
+   "mot": "bande de Gaza",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Gaza Strip",
+   "langues": [
+    "en"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Franja de Gaza",
+   "langues": [
+    "es"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Faixa de Gaza",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Gazastreifen",
+   "langues": [
+    "de"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "قطاع غزة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "רצועת עזה",
+   "langues": [
+    "he"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "加沙地带",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "сектор Газа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Gazze Şeridi",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "territoire"
+  },
+  {
+   "mot": "Khan Younès",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "خان يونس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Deir al-Balah",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "نابلس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Jénine",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville et camp"
+  },
+  {
+   "mot": "طولكرم",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Hamas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mouvement politique et armé"
+  },
+  {
+   "mot": "حركة حماس",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "mouvement politique et armé"
+  },
+  {
+   "mot": "Autorité palestinienne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "institution"
+  },
+  {
+   "mot": "Palestinian Authority",
+   "langues": [
+    "en"
+   ],
+   "quoi": "institution"
+  },
+  {
+   "mot": "UNRWA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "agence de l'ONU pour les réfugiés palestiniens"
+  },
+  {
+   "mot": "巴勒斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Ramallah",
+   "langues": [
+    "*"
+   ],
+   "sens": "la direction de l'Autorité palestinienne",
+   "piege": ""
+  },
+  {
+   "mot": "Gaza",
+   "langues": [
+    "*"
+   ],
+   "sens": "le pouvoir du Hamas ou le territoire entier",
+   "piege": "une province du Mozambique porte le même nom"
+  },
+  {
+   "mot": "المقاطعة",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence palestinienne à Ramallah",
+   "piege": "le même mot veut dire boycott ou district"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Gaza",
+   "langues": [
+    "pt",
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "province et ancien royaume du Mozambique",
+   "ecarte_si": [
+    "Moçambique",
+    "Mozambique",
+    "Xai-Xai",
+    "Chókwè",
+    "Limpopo",
+    "cheias",
+    "Maputo",
+    "Mosambik"
+   ],
+   "garde_si": [
+    "Hamas",
+    "Israel",
+    "Palestine",
+    "Palestina",
+    "Cisjordânia"
+   ]
+  },
+  {
+   "mot": "حماس",
+   "langues": [
+    "ar",
+    "fa"
+   ],
+   "sens": "mot arabe qui veut dire enthousiasme",
+   "ecarte_si": [
+    "بحماس",
+    "الجماهير",
+    "مباراة",
+    "حماس كبير",
+    "الحماس",
+    "المشجعين",
+    "الطلاب"
+   ],
+   "garde_si": [
+    "الفلسطينية",
+    "غزة",
+    "إسرائيل",
+    "القسام"
+   ]
+  },
+  {
+   "mot": "hamasi",
+   "langues": [
+    "tr",
+    "id"
+   ],
+   "sens": "mot turc pour éloquence creuse, et prénom",
+   "ecarte_si": [
+    "hamasi",
+    "nutuk",
+    "söylem",
+    "edebiyat",
+    "şiir",
+    "hamasat",
+    "retorika"
+   ],
+   "garde_si": [
+    "Gazze",
+    "İsrail",
+    "Filistin",
+    "ateşkes"
+   ]
+  },
+  {
+   "mot": "Bethlehem",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "villes de Pennsylvanie, d'Afrique du Sud et ailleurs",
+   "ecarte_si": [
+    "Pennsylvania",
+    "Lehigh",
+    "steel",
+    "Free State",
+    "New Hampshire",
+    "Christmas market",
+    "high school",
+    "Connecticut"
+   ],
+   "garde_si": [
+    "West Bank",
+    "Palestinian",
+    "Cisjordanie",
+    "Manger Square",
+    "Church of the Nativity"
+   ]
+  },
+  {
+   "mot": "Hébron",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "Hébron ou Hebron aux États-Unis, au Canada et prénom",
+   "ecarte_si": [
+    "Kentucky",
+    "Connecticut",
+    "Nebraska",
+    "Indiana",
+    "church",
+    "school",
+    "Labrador",
+    "airport"
+   ],
+   "garde_si": [
+    "Cisjordanie",
+    "West Bank",
+    "Palestinian",
+    "colons",
+    "Ibrahimi"
+   ]
+  },
+  {
+   "mot": "Jericho",
+   "langues": [
+    "*"
+   ],
+   "sens": "missile, série télévisée, quartier d'Oxford et prénom",
+   "ecarte_si": [
+    "missile",
+    "series",
+    "Oxford",
+    "trumpets",
+    "trompettes",
+    "wrestler",
+    "Vermont",
+    "walls of"
+   ],
+   "garde_si": [
+    "West Bank",
+    "Cisjordanie",
+    "Palestinian",
+    "أريحا"
+   ]
+  },
+  {
+   "mot": "Rafah",
+   "langues": [
+    "fr",
+    "en",
+    "ar",
+    "es"
+   ],
+   "sens": "ville coupée en deux avec l'Égypte, et prénom",
+   "ecarte_si": [
+    "Egyptian side",
+    "رفح المصرية",
+    "North Sinai",
+    "شمال سيناء",
+    "Sinaï",
+    "Égypte",
+    "convoi égyptien"
+   ],
+   "garde_si": [
+    "Gaza",
+    "غزة",
+    "Palestinian",
+    "Israel"
+   ]
+  },
+  {
+   "mot": "West Bank",
+   "langues": [
+    "en"
+   ],
+   "sens": "rive ouest d'un fleuve, quartiers et entreprises",
+   "ecarte_si": [
+    "river",
+    "Mississippi",
+    "New Orleans",
+    "Minneapolis",
+    "bank holiday",
+    "Westbank",
+    "Kelowna",
+    "Jefferson Parish"
+   ],
+   "garde_si": [
+    "Palestinian",
+    "settlers",
+    "Israel",
+    "Ramallah",
+    "Jenin"
+   ]
+  },
+  {
+   "mot": "Palestine",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "villes du Texas, de l'Illinois et patronyme",
+   "ecarte_si": [
+    "Texas",
+    "Illinois",
+    "Arkansas",
+    "Anderson County",
+    "ISD",
+    "sheriff",
+    "Ohio",
+    "high school"
+   ],
+   "garde_si": [
+    "Gaza",
+    "Israel",
+    "Palestinians",
+    "Ramallah"
+   ]
+  },
+  {
+   "mot": "keffieh",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "sens": "vêtement porté et vendu partout",
+   "ecarte_si": [
+    "mode",
+    "fashion",
+    "boutique",
+    "tendance",
+    "Mode",
+    "moda",
+    "collection",
+    "défilé"
+   ],
+   "garde_si": [
+    "Gaza",
+    "Palestine",
+    "interdiction",
+    "manifestation"
+   ]
+  },
+  {
+   "mot": "gaze",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "sens": "gaze médicale, ou gaz mal orthographié",
+   "ecarte_si": [
+    "compresse",
+    "Verband",
+    "pansement",
+    "médical",
+    "tissu",
+    "wound",
+    "Mull"
+   ],
+   "garde_si": [
+    "Hamas",
+    "Israël",
+    "Palestiniens",
+    "enclave"
+   ]
+  },
+  {
+   "mot": "Jerusalem",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville revendiquée par les deux, ainsi que chanson, artichaut et villages",
+   "ecarte_si": [
+    "artichoke",
+    "cricket",
+    "danse",
+    "challenge",
+    "hymne",
+    "Jérusalem céleste",
+    "chanson"
+   ],
+   "garde_si": [
+    "Palestinian",
+    "Al-Aqsa",
+    "occupied East Jerusalem",
+    "القدس المحتلة"
+   ]
+  }
+ ],
+ "voisins": [
+  "IL",
+  "JO",
+  "EG"
+ ],
+ "a_part": [
+  "le sport",
+  "la cuisine",
+  "les pèlerinages à Bethléem",
+  "les manifestations de soutien ailleurs dans le monde, qui parlent d'abord du pays où elles ont lieu"
+ ]
+}

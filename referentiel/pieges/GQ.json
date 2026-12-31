@@ -1,0 +1,375 @@
+{
+ "code": "GQ",
+ "surs": [
+  {
+   "mot": "Guinea Ecuatorial",
+   "langues": [
+    "es"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Guinée équatoriale",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Equatorial Guinea",
+   "langues": [
+    "en"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Äquatorialguinea",
+   "langues": [
+    "de"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "赤道几内亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "غينيا الاستوائية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom arabe du pays"
+  },
+  {
+   "mot": "Экваториальная Гвинея",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  },
+  {
+   "mot": "Ekvator Ginesi",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom turc du pays"
+  },
+  {
+   "mot": "Malabo",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale historique, sur Bioko"
+  },
+  {
+   "mot": "Bioko",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Mongomo",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ebebiyín",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Djibloho",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "quoi": "province de la nouvelle capitale"
+  },
+  {
+   "mot": "Evinayong",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Annobón",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Río Muni",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "quoi": "partie continentale"
+  },
+  {
+   "mot": "PDGE",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "GEPetrol",
+   "langues": [
+    "es",
+    "en",
+    "fr"
+   ],
+   "quoi": "compagnie pétrolière publique"
+  },
+  {
+   "mot": "Sipopo",
+   "langues": [
+    "es",
+    "fr",
+    "en"
+   ],
+   "quoi": "complexe de conférences"
+  },
+  {
+   "mot": "Ecuatoguineano",
+   "langues": [
+    "es"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "马拉博",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Malabo"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Malabo",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement équato-guinéen",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Guinea",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "it"
+   ],
+   "sens": "la Guinée-Conakry ou Bissau",
+   "ecarte_si": [
+    "Conakry",
+    "Bissau",
+    "Doumbouya",
+    "Simandou",
+    "Embaló",
+    "pig",
+    "bauxite"
+   ],
+   "garde_si": [
+    "Ecuatorial",
+    "Equatorial",
+    "Malabo",
+    "Obiang"
+   ]
+  },
+  {
+   "mot": "Ecuador",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'Équateur, confusion avec « équatorial »",
+   "ecarte_si": [
+    "Quito",
+    "Guayaquil",
+    "Noboa",
+    "厄瓜多尔",
+    "Эквадор",
+    "الإكوادور"
+   ],
+   "garde_si": [
+    "Malabo",
+    "Guinea Ecuatorial",
+    "Obiang",
+    "Bioko"
+   ]
+  },
+  {
+   "mot": "Bata",
+   "langues": [
+    "*"
+   ],
+   "sens": "marque de chaussures, ville d'Inde, robe de chambre en espagnol, aussi la grande ville du pays",
+   "ecarte_si": [
+    "shoes",
+    "footwear",
+    "chaussures",
+    "zapatos",
+    "médico",
+    "blanca",
+    "batata"
+   ],
+   "garde_si": [
+    "Guinea Ecuatorial",
+    "Malabo",
+    "Obiang",
+    "puerto de Bata"
+   ]
+  },
+  {
+   "mot": "Muni",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "transport de San Francisco, mot indien, partie du nom Río Muni",
+   "ecarte_si": [
+    "San Francisco",
+    "bus",
+    "MTA",
+    "Jain",
+    "muni bonds",
+    "municipal"
+   ],
+   "garde_si": [
+    "Río Muni",
+    "Malabo",
+    "Guinea",
+    "Obiang"
+   ]
+  },
+  {
+   "mot": "ceiba",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "l'arbre kapokier ou des lieux d'Amérique",
+   "ecarte_si": [
+    "árbol",
+    "Puerto Rico",
+    "Honduras",
+    "La Ceiba",
+    "Guatemala",
+    "parque"
+   ],
+   "garde_si": [
+    "Intercontinental",
+    "Malabo",
+    "aerolínea",
+    "Obiang"
+   ]
+  },
+  {
+   "mot": "Corisco",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "île du pays, mais aussi personnage et lieux ailleurs",
+   "ecarte_si": [
+    "Brasil",
+    "cangaço",
+    "Galicia",
+    "filme",
+    "Coriscao",
+    "Alagoas"
+   ],
+   "garde_si": [
+    "Guinea Ecuatorial",
+    "Gabón",
+    "Mbañé",
+    "isla"
+   ]
+  },
+  {
+   "mot": "Guayana",
+   "langues": [
+    "es"
+   ],
+   "sens": "les Guyanes et le Guayana vénézuélien",
+   "ecarte_si": [
+    "Venezuela",
+    "Bolívar",
+    "Esequibo",
+    "Francesa",
+    "Ciudad Guayana"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Ciudad de la Paz",
+   "langues": [
+    "es"
+   ],
+   "sens": "nouvelle capitale, mais surnom aussi d'autres villes",
+   "ecarte_si": [
+    "Bolivia",
+    "La Paz",
+    "Argentina",
+    "Colombia",
+    "sede de diálogos",
+    "peregrinación"
+   ],
+   "garde_si": [
+    "Guinea Ecuatorial",
+    "Oyala",
+    "Djibloho",
+    "Malabo"
+   ]
+  }
+ ],
+ "voisins": [
+  "GN",
+  "GW",
+  "GA",
+  "CM",
+  "EC",
+  "PG"
+ ],
+ "a_part": [
+  "le Nzalang Nacional",
+  "la faune de Bioko et les primates",
+  "le tourisme naturaliste",
+  "le cacao historique dans les récits coloniaux espagnols",
+  "la littérature hispano-africaine"
+ ]
+}

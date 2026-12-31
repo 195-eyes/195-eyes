@@ -1,0 +1,451 @@
+{
+ "code": "CI",
+ "surs": [
+  {
+   "mot": "Abidjan",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale économique"
+  },
+  {
+   "mot": "Yamoussoukro",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale politique"
+  },
+  {
+   "mot": "Bouaké",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Korhogo",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Daloa",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gagnoa",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Abengourou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ferkessédougou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Grand-Bassam",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ancienne capitale"
+  },
+  {
+   "mot": "Yopougon",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "commune d'Abidjan"
+  },
+  {
+   "mot": "Cocody",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "commune d'Abidjan"
+  },
+  {
+   "mot": "Treichville",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "commune d'Abidjan"
+  },
+  {
+   "mot": "RHDP",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "PDCI",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Petroci",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "compagnie pétrolière publique"
+  },
+  {
+   "mot": "Elfenbeinküste",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom allemand du pays"
+  },
+  {
+   "mot": "科特迪瓦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "Кот-д’Ивуар",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  },
+  {
+   "mot": "Fildişi Sahili",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom turc du pays"
+  },
+  {
+   "mot": "Pantai Gading",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom indonésien et malais du pays"
+  },
+  {
+   "mot": "أبيدجان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Abidjan"
+  },
+  {
+   "mot": "阿比让",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Abidjan"
+  },
+  {
+   "mot": "Абиджан",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Abidjan"
+  },
+  {
+   "mot": "ivoirien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Abidjan",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement ivoirien",
+   "piege": "La capitale officielle est Yamoussoukro."
+  },
+  {
+   "mot": "Plateau",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le quartier des ministères et de la présidence à Abidjan",
+   "piege": "« Plateau » est un mot ordinaire."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Côte-d'Or",
+   "langues": [
+    "fr"
+   ],
+   "sens": "département français, ou marque de chocolat",
+   "ecarte_si": [
+    "Dijon",
+    "Beaune",
+    "Bourgogne",
+    "chocolat",
+    "vignoble",
+    "préfecture"
+   ],
+   "garde_si": [
+    "Abidjan",
+    "ivoirien",
+    "cacao ivoirien",
+    "Ouattara"
+   ]
+  },
+  {
+   "mot": "torre de marfil",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "la tour d'ivoire, image d'isolement",
+   "ecarte_si": [
+    "torre",
+    "torre de marfim",
+    "académico",
+    "intelectual",
+    "aislado"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "象牙",
+   "langues": [
+    "zh"
+   ],
+   "sens": "l'ivoire et son trafic",
+   "ecarte_si": [
+    "走私",
+    "象牙塔",
+    "非法贸易",
+    "查获",
+    "大象",
+    "拍卖"
+   ],
+   "garde_si": [
+    "科特迪瓦",
+    "阿比让",
+    "可可",
+    "瓦塔拉"
+   ]
+  },
+  {
+   "mot": "ivory",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'ivoire, la couleur ou la tour d'ivoire",
+   "ecarte_si": [
+    "elephant",
+    "tusk",
+    "trafficking",
+    "tower",
+    "poaching",
+    "smuggling"
+   ],
+   "garde_si": [
+    "Coast",
+    "Abidjan",
+    "Ivorian",
+    "cocoa"
+   ]
+  },
+  {
+   "mot": "Ivory Coast",
+   "langues": [
+    "en"
+   ],
+   "sens": "équipe ou nom de fantaisie, et ancien nom à ne pas confondre avec la côte d'Ivoire d'un objet",
+   "ecarte_si": [
+    "Ivory Soap",
+    "coast of Ivory",
+    "resort",
+    "wedding dress",
+    "paint colour"
+   ],
+   "garde_si": [
+    "Abidjan",
+    "government",
+    "cocoa",
+    "Ouattara",
+    "president"
+   ]
+  },
+  {
+   "mot": "Gold Coast",
+   "langues": [
+    "en"
+   ],
+   "sens": "la Gold Coast australienne ou l'ancien nom du Ghana",
+   "ecarte_si": [
+    "Queensland",
+    "Brisbane",
+    "Australia",
+    "Titans",
+    "Suns",
+    "surfers"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Côte d'Azur",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "it"
+   ],
+   "sens": "le littoral français, confusion de « Côte »",
+   "ecarte_si": [
+    "Nice",
+    "Cannes",
+    "Monaco",
+    "Marseille",
+    "Riviera"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Costa",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "mot ordinaire, nom de famille, compagnie de croisière",
+   "ecarte_si": [
+    "Costa Rica",
+    "Costa Brava",
+    "croisière",
+    "crociera",
+    "Blanca",
+    "del Sol"
+   ],
+   "garde_si": [
+    "Marfil",
+    "Marfim",
+    "Avorio",
+    "Abiyán"
+   ]
+  },
+  {
+   "mot": "Man",
+   "langues": [
+    "fr"
+   ],
+   "sens": "ville de Man, mot anglais ou île de Man",
+   "ecarte_si": [
+    "Isle of Man",
+    "île de Man",
+    "TT",
+    "police",
+    "arrested",
+    "Manchester"
+   ],
+   "garde_si": [
+    "ivoirien",
+    "Tonkpi",
+    "Côte d'Ivoire",
+    "18 Montagnes"
+   ]
+  },
+  {
+   "mot": "San-Pédro",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "port ivoirien au nom porté ailleurs",
+   "ecarte_si": [
+    "California",
+    "Honduras",
+    "Sula",
+    "Macorís",
+    "Los Angeles",
+    "Atacama",
+    "Belize"
+   ],
+   "garde_si": [
+    "port",
+    "cacao",
+    "ivoirien",
+    "Abidjan"
+   ]
+  },
+  {
+   "mot": "les Éléphants",
+   "langues": [
+    "fr"
+   ],
+   "sens": "l'équipe nationale, ou les animaux et d'autres clubs",
+   "ecarte_si": [
+    "zoo",
+    "braconnage",
+    "parc",
+    "Thaïlande",
+    "PS",
+    "Parti socialiste",
+    "cirque"
+   ],
+   "garde_si": [
+    "CAN",
+    "Côte d'Ivoire",
+    "sélection",
+    "Abidjan"
+   ]
+  }
+ ],
+ "voisins": [
+  "GH",
+  "LR",
+  "GN",
+  "ML",
+  "BF"
+ ],
+ "a_part": [
+  "les Éléphants et la CAN",
+  "le coupé-décalé et le zouglou",
+  "l'attiéké et l'alloco",
+  "le tourisme à Assinie",
+  "les joueurs ivoiriens dans les clubs européens"
+ ]
+}

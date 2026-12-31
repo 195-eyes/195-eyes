@@ -1,0 +1,392 @@
+{
+ "code": "BW",
+ "surs": [
+  {
+   "mot": "Gaborone",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "غابورون",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Габороне",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "哈博罗内",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Francistown",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Selebi-Phikwe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Lobatse",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Serowe",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Molepolole",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Palapye",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mahalapye",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Jwaneng",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mine de diamants"
+  },
+  {
+   "mot": "Orapa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "mine de diamants"
+  },
+  {
+   "mot": "Debswana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "société diamantaire publique et privée"
+  },
+  {
+   "mot": "Kasane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Ghanzi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Morupule",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale au charbon"
+  },
+  {
+   "mot": "Setswana Botswana",
+   "langues": [
+    "en"
+   ],
+   "quoi": "langue nationale"
+  },
+  {
+   "mot": "بوتسوانا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Ботсвана",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "博茨瓦纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Gaborone",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement botswanais",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Pula",
+   "langues": [
+    "hr",
+    "en",
+    "de",
+    "it",
+    "sl"
+   ],
+   "sens": "ville de Croatie ; la pula est la monnaie du Botswana et « pluie » en tswana",
+   "ecarte_si": [
+    "Croatia",
+    "Hrvatska",
+    "Istria",
+    "airport",
+    "Arena",
+    "film festival",
+    "Kroatien"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Gaborone",
+    "devaluation",
+    "BWP"
+   ]
+  },
+  {
+   "mot": "Kanye",
+   "langues": [
+    "en",
+    "fr",
+    "es"
+   ],
+   "sens": "prénom d'un rappeur célèbre ; Kanye est aussi une ville du Botswana",
+   "ecarte_si": [
+    "album",
+    "rapper",
+    "Grammy",
+    "concert",
+    "fashion",
+    "Yeezy"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Gaborone",
+    "Francistown",
+    "Debswana"
+   ]
+  },
+  {
+   "mot": "Maun",
+   "langues": [
+    "en",
+    "de",
+    "id"
+   ],
+   "sens": "nom et mot divers ; Maun est la porte du delta de l'Okavango",
+   "ecarte_si": [
+    "family",
+    "mauvais",
+    "maun ke",
+    "desa"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Okavango",
+    "Gaborone",
+    "Francistown"
+   ]
+  },
+  {
+   "mot": "Kalahari",
+   "langues": [
+    "*"
+   ],
+   "sens": "désert partagé, chaîne de parcs aquatiques aux États-Unis et marques",
+   "ecarte_si": [
+    "Resorts",
+    "waterpark",
+    "Wisconsin",
+    "Pocono",
+    "Sandusky",
+    "truffle"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Gaborone",
+    "San people",
+    "Francistown"
+   ]
+  },
+  {
+   "mot": "UDC",
+   "langues": [
+    "fr",
+    "it",
+    "es",
+    "en"
+   ],
+   "sens": "parti suisse (UDC), parti italien, sigle informatique ; aussi la coalition au pouvoir au Botswana",
+   "ecarte_si": [
+    "Suisse",
+    "Berne",
+    "votation",
+    "Italia"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Gaborone",
+    "Francistown",
+    "Debswana"
+   ]
+  },
+  {
+   "mot": "BDP",
+   "langues": [
+    "de",
+    "en",
+    "tr"
+   ],
+   "sens": "fédération allemande de psychologues, parti turc, sigle économique",
+   "ecarte_si": [
+    "Psychologen",
+    "Verband",
+    "Kurdish",
+    "Kürt",
+    "PIB",
+    "GDP"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Gaborone",
+    "Francistown",
+    "Debswana"
+   ]
+  },
+  {
+   "mot": "Chobe",
+   "langues": [
+    "*"
+   ],
+   "sens": "rivière partagée avec la Namibie et nom de lodges ; parc botswanais",
+   "ecarte_si": [
+    "Namibia",
+    "Caprivi",
+    "Zambezi Region",
+    "Katima Mulilo"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Kasane",
+    "elephants",
+    "Gaborone"
+   ]
+  },
+  {
+   "mot": "Okavango",
+   "langues": [
+    "*"
+   ],
+   "sens": "fleuve partagé avec l'Angola et la Namibie, et modèle de voiture ou de marques",
+   "ecarte_si": [
+    "Angola",
+    "Namibia",
+    "Rundu",
+    "Geely",
+    "SUV"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Maun",
+    "Gaborone",
+    "Francistown"
+   ]
+  },
+  {
+   "mot": "Bophuthatswana",
+   "langues": [
+    "*"
+   ],
+   "sens": "ancien bantoustan d'Afrique du Sud",
+   "ecarte_si": [
+    "apartheid",
+    "homeland",
+    "South Africa",
+    "Mafikeng",
+    "Mmabatho"
+   ],
+   "garde_si": [
+    "Gaborone",
+    "Botswana",
+    "Francistown",
+    "Debswana"
+   ]
+  },
+  {
+   "mot": "Tswana",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "peuple et langue surtout présents en Afrique du Sud",
+   "ecarte_si": [
+    "South Africa",
+    "North West province",
+    "Mafikeng",
+    "Pretoria"
+   ],
+   "garde_si": [
+    "Botswana",
+    "Gaborone",
+    "Francistown",
+    "Debswana"
+   ]
+  }
+ ],
+ "voisins": [
+  "NA",
+  "ZA",
+  "ZW",
+  "ZM"
+ ],
+ "a_part": [
+  "safaris dans le delta de l'Okavango",
+  "éléphants dans des récits de voyage",
+  "athlétisme (sprint)",
+  "ventes de diamants exceptionnels"
+ ]
+}

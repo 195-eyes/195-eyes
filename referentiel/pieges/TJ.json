@@ -1,0 +1,354 @@
+{
+ "code": "TJ",
+ "surs": [
+  {
+   "mot": "Douchanbé",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Dushanbe",
+   "langues": [
+    "en",
+    "pt",
+    "it"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Душанбе",
+   "langues": [
+    "ru",
+    "tg",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Duschanbe",
+   "langues": [
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Dusambé",
+   "langues": [
+    "es"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "دوشنبه پایتخت",
+   "langues": [
+    "fa"
+   ],
+   "quoi": "capitale précisée"
+  },
+  {
+   "mot": "杜尚别",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Khujand",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Худжанд",
+   "langues": [
+    "ru",
+    "tg"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Kulob",
+   "langues": [
+    "en",
+    "tg"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Bokhtar",
+   "langues": [
+    "en",
+    "tg"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Khorog",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "chef-lieu du Haut-Badakhchan"
+  },
+  {
+   "mot": "Gorno-Badakhshan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région autonome"
+  },
+  {
+   "mot": "Sughd",
+   "langues": [
+    "en",
+    "tg-Latn"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Rogun",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "grand barrage"
+  },
+  {
+   "mot": "Рогун",
+   "langues": [
+    "ru",
+    "tg"
+   ],
+   "quoi": "grand barrage"
+  },
+  {
+   "mot": "Majlisi Oli",
+   "langues": [
+    "tg-Latn",
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "somoni",
+   "langues": [
+    "*"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "Тоҷикистон",
+   "langues": [
+    "tg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Таджикистан",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "塔吉克斯坦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "طاجيكستان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Douchanbé",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement tadjik",
+   "piege": ""
+  },
+  {
+   "mot": "Dushanbe",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement tadjik",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "دوشنبه",
+   "langues": [
+    "fa"
+   ],
+   "sens": "en persan, le mot veut dire « lundi »",
+   "ecarte_si": [
+    "امروز",
+    "صبح",
+    "هفته",
+    "بورس",
+    "جلسه"
+   ],
+   "garde_si": [
+    "تاجیکستان",
+    "پایتخت",
+    "طاجیکستان",
+    "Dushanbe"
+   ]
+  },
+  {
+   "mot": "Tajik",
+   "langues": [
+    "en",
+    "fa",
+    "ru"
+   ],
+   "sens": "les Tadjiks d'Afghanistan, d'Ouzbékistan ou de Chine",
+   "ecarte_si": [
+    "Panjshir",
+    "Taliban",
+    "Samarkand",
+    "Tashkurgan",
+    "Kabul",
+    "Xinjiang"
+   ],
+   "garde_si": [
+    "Dushanbe",
+    "Tajikistan",
+    "Sughd",
+    "Khujand"
+   ]
+  },
+  {
+   "mot": "Таджик",
+   "langues": [
+    "ru"
+   ],
+   "sens": "travailleurs migrants en Russie, faits divers",
+   "ecarte_si": [
+    "мигрант",
+    "дворник",
+    "Москва",
+    "задержан",
+    "депортация"
+   ],
+   "garde_si": [
+    "Душанбе",
+    "Таджикистан",
+    "Худжанд",
+    "Dushanbe"
+   ]
+  },
+  {
+   "mot": "tajik",
+   "langues": [
+    "en",
+    "fr",
+    "pl"
+   ],
+   "sens": "à ne pas confondre avec le tajine ou le tajín (assaisonnement et site mexicain)",
+   "ecarte_si": [
+    "tagine",
+    "tajine",
+    "Tajín",
+    "Veracruz",
+    "recipe",
+    "chili"
+   ],
+   "garde_si": [
+    "Dushanbe",
+    "Tajikistan",
+    "Pamir",
+    "Khujand"
+   ]
+  },
+  {
+   "mot": "Badakhshan",
+   "langues": [
+    "*"
+   ],
+   "sens": "la province afghane du Badakhchan",
+   "ecarte_si": [
+    "Afghan",
+    "Faizabad",
+    "Taliban",
+    "Kabul",
+    "Jurm",
+    "Wakhan"
+   ],
+   "garde_si": [
+    "Khorog",
+    "Dushanbe",
+    "GBAO",
+    "Tajikistan"
+   ]
+  },
+  {
+   "mot": "Pamir",
+   "langues": [
+    "*"
+   ],
+   "sens": "montagnes partagées, avion Pamir, entreprises et navire-école",
+   "ecarte_si": [
+    "airline",
+    "Afghan",
+    "sailing ship",
+    "Wakhan",
+    "Kyrgyz",
+    "hotel"
+   ],
+   "garde_si": [
+    "Dushanbe",
+    "Gorno-Badakhshan",
+    "Tajik",
+    "Rogun"
+   ]
+  },
+  {
+   "mot": "dynastie Somoni",
+   "langues": [
+    "*"
+   ],
+   "sens": "la dynastie samanide ou des noms propres, hors monnaie",
+   "ecarte_si": [
+    "dynasty",
+    "mausoleum",
+    "Bukhara",
+    "prénom",
+    "poet"
+   ],
+   "garde_si": [
+    "currency",
+    "Dushanbe",
+    "exchange rate",
+    "Tajikistan"
+   ]
+  }
+ ],
+ "voisins": [
+  "UZ",
+  "KG",
+  "AF",
+  "CN"
+ ],
+ "a_part": [
+  "la lutte et le judo",
+  "le trekking sur la route du Pamir",
+  "Navruz",
+  "les travailleurs migrants en Russie dans les faits divers"
+ ]
+}

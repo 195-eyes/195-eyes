@@ -1,0 +1,388 @@
+{
+ "code": "MK",
+ "surs": [
+  {
+   "mot": "Skopje",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Скопје",
+   "langues": [
+    "mk"
+   ],
+   "quoi": "capitale en cyrillique"
+  },
+  {
+   "mot": "Скопье",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Skopie",
+   "langues": [
+    "es",
+    "pl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Üsküp",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Shkup",
+   "langues": [
+    "sq"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "سكوبيه",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "斯科普里",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Bitola",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Битола",
+   "langues": [
+    "mk",
+    "bg",
+    "sr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Tetovo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kumanovo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ohrid",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et lac"
+  },
+  {
+   "mot": "Gostivar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sobranie",
+   "langues": [
+    "mk",
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "VMRO-DPMNE",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "ВМРО-ДПМНЕ",
+   "langues": [
+    "mk",
+    "bg"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "SDSM",
+   "langues": [
+    "mk",
+    "en",
+    "sq"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Северна Македонија",
+   "langues": [
+    "mk"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "North Macedonia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom complet du pays"
+  },
+  {
+   "mot": "Macédoine du Nord",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom complet du pays"
+  },
+  {
+   "mot": "مقدونيا الشمالية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom complet du pays"
+  },
+  {
+   "mot": "北马其顿",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom complet du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Skopje",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement macédonien",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Macedonia",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "pt"
+   ],
+   "sens": "la région grecque de Macédoine",
+   "ecarte_si": [
+    "Thessaloniki",
+    "Salonique",
+    "Central Macedonia",
+    "Kavala",
+    "Halkidiki",
+    "Greek",
+    "Grecia"
+   ],
+   "garde_si": [
+    "Skopje",
+    "North Macedonia",
+    "Albanian",
+    "VMRO",
+    "denar"
+   ]
+  },
+  {
+   "mot": "Μακεδονία",
+   "langues": [
+    "el"
+   ],
+   "sens": "la Macédoine grecque",
+   "ecarte_si": [
+    "Θεσσαλονίκη",
+    "Κεντρική",
+    "Καβάλα",
+    "περιφέρεια",
+    "καιρός"
+   ],
+   "garde_si": [
+    "Σκόπια",
+    "Βόρεια Μακεδονία",
+    "ΒΜΡΟ",
+    "Πρέσπες"
+   ]
+  },
+  {
+   "mot": "Macedonia",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le royaume antique d'Alexandre le Grand",
+   "ecarte_si": [
+    "antique",
+    "ancient",
+    "tomb",
+    "archaeologists",
+    "Vergina"
+   ],
+   "garde_si": [
+    "Skopje",
+    "government",
+    "EU accession",
+    "Skopie",
+    "VMRO"
+   ]
+  },
+  {
+   "mot": "macedonia",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "sens": "la salade de fruits ou de légumes",
+   "ecarte_si": [
+    "receta",
+    "ricetta",
+    "fruta",
+    "frutta",
+    "verduras",
+    "postre"
+   ],
+   "garde_si": [
+    "Skopie",
+    "Skopje",
+    "gobierno",
+    "UE"
+   ]
+  },
+  {
+   "mot": "macédoine",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la salade de légumes, ou un mélange en désordre",
+   "ecarte_si": [
+    "recette",
+    "légumes",
+    "mayonnaise",
+    "fruits",
+    "conserve"
+   ],
+   "garde_si": [
+    "Skopje",
+    "gouvernement",
+    "Balkans",
+    "Bulgarie"
+   ]
+  },
+  {
+   "mot": "Macedonia",
+   "langues": [
+    "en",
+    "pt"
+   ],
+   "sens": "villes et églises du même nom aux États-Unis et au Brésil",
+   "ecarte_si": [
+    "Ohio",
+    "Cleveland",
+    "Illinois",
+    "Baptist Church",
+    "Summit County",
+    "São Paulo"
+   ],
+   "garde_si": [
+    "Skopje",
+    "Balkans",
+    "North Macedonia",
+    "VMRO"
+   ]
+  },
+  {
+   "mot": "مقدونيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la Macédoine antique ou grecque",
+   "ecarte_si": [
+    "سالونيك",
+    "اليونان",
+    "أثري",
+    "Skopje"
+   ],
+   "garde_si": [
+    "سكوبيه",
+    "الشمالية",
+    "البلقان",
+    "بلغاريا"
+   ]
+  },
+  {
+   "mot": "Makedonski",
+   "langues": [
+    "bg",
+    "mk",
+    "sr"
+   ],
+   "sens": "nom de famille et nom d'un héros littéraire bulgare",
+   "ecarte_si": [
+    "poète",
+    "улица",
+    "роман",
+    "Димитър"
+   ],
+   "garde_si": [
+    "Скопје",
+    "Скопие",
+    "Северна Македония",
+    "ВМРО"
+   ]
+  },
+  {
+   "mot": "Vardar",
+   "langues": [
+    "*"
+   ],
+   "sens": "le fleuve qui coule aussi en Grèce et le club de handball ou de football",
+   "ecarte_si": [
+    "handball",
+    "match",
+    "EHF",
+    "goal",
+    "club",
+    "Thessaloniki"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "GR",
+  "BG",
+  "RS",
+  "AL",
+  "XK"
+ ],
+ "a_part": [
+  "le handball",
+  "le tourisme au lac d'Ohrid",
+  "les querelles sur Alexandre le Grand hors actualité politique",
+  "la cuisine"
+ ]
+}

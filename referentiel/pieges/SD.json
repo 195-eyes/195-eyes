@@ -1,0 +1,488 @@
+{
+ "code": "SD",
+ "surs": [
+  {
+   "mot": "الخرطوم",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "أم درمان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "بورتسودان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "siège provisoire du gouvernement"
+  },
+  {
+   "mot": "الفاشر",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du Darfour"
+  },
+  {
+   "mot": "نيالا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du Darfour"
+  },
+  {
+   "mot": "الأبيض كردفان",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du Kordofan"
+  },
+  {
+   "mot": "ود مدني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de la Gezira"
+  },
+  {
+   "mot": "دارفور",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "région de l'ouest"
+  },
+  {
+   "mot": "Khartoum",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Хартум",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "喀土穆",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Omdurman",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Omdourman",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "Darfour",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Darfur",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Kordofan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "El-Fasher",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "ville du Darfour"
+  },
+  {
+   "mot": "Port-Soudan",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "siège provisoire du gouvernement"
+  },
+  {
+   "mot": "قوات الدعم السريع",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "force paramilitaire"
+  },
+  {
+   "mot": "Rapid Support Forces",
+   "langues": [
+    "en"
+   ],
+   "quoi": "force paramilitaire"
+  },
+  {
+   "mot": "الجنيه السوداني",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "苏丹武装部队",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "armée soudanaise"
+  },
+  {
+   "mot": "苏丹快速支援部队",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "force paramilitaire"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Khartoum",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement soudanais",
+   "piege": "le gouvernement s'est replié à Port-Soudan, et la ville est disputée"
+  },
+  {
+   "mot": "الخرطوم",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement soudanais",
+   "piege": "journaux et médias du même nom"
+  },
+  {
+   "mot": "بورتسودان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le pouvoir de l'armée",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Soudan du Sud",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de",
+    "ar"
+   ],
+   "sens": "pays distinct, indépendant depuis 2011",
+   "ecarte_si": [
+    "South Sudan",
+    "Soudan du Sud",
+    "Sudán del Sur",
+    "Sudão do Sul",
+    "Südsudan",
+    "جنوب السودان",
+    "南苏丹",
+    "Juba"
+   ],
+   "garde_si": [
+    "Khartoum",
+    "Darfur",
+    "الدعم السريع",
+    "Port-Soudan"
+   ]
+  },
+  {
+   "mot": "sudan",
+   "langues": [
+    "tr"
+   ],
+   "sens": "mot turc « sudan » qui veut dire « de l'eau », et prétexte futile ou bas prix",
+   "ecarte_si": [
+    "sudan sebeple",
+    "sudan bahane",
+    "sudan ucuz",
+    "sudan çıktı",
+    "denizden",
+    "içme suyu",
+    "baraj",
+    "fatura"
+   ],
+   "garde_si": [
+    "Hartum",
+    "Darfur",
+    "HDK",
+    "Sudan ordusu"
+   ]
+  },
+  {
+   "mot": "Sudan red",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "sens": "colorant alimentaire interdit",
+   "ecarte_si": [
+    "Sudan I",
+    "dye",
+    "colorant",
+    "Farbstoff",
+    "food recall",
+    "palm oil",
+    "chilli powder",
+    "rappel de produit"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "sorgho du Soudan",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "sens": "plante fourragère",
+   "ecarte_si": [
+    "Sudan grass",
+    "sorghum",
+    "fourrage",
+    "hay",
+    "forage",
+    "Sudangras",
+    "pasto",
+    "semis"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Sudan le rhinocéros",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de"
+   ],
+   "sens": "dernier rhinocéros blanc du Nord mâle, mort au Kenya",
+   "ecarte_si": [
+    "rhino",
+    "rhinocéros",
+    "Nashorn",
+    "rinoceronte",
+    "Ol Pejeta",
+    "conservancy",
+    "IVF"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Soudan français",
+   "langues": [
+    "fr"
+   ],
+   "sens": "ancien nom du Mali",
+   "ecarte_si": [
+    "colonial",
+    "Bamako",
+    "Mali",
+    "histoire",
+    "tirailleurs",
+    "1959",
+    "AOF"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Sudan",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "villes du Texas et patronyme, chanteuse ou région ancienne",
+   "ecarte_si": [
+    "Texas",
+    "Lamb County",
+    "Archives",
+    "violinist",
+    "Sudan Archives",
+    "concert",
+    "album"
+   ],
+   "garde_si": [
+    "Khartoum",
+    "RSF",
+    "Darfur",
+    "Nile"
+   ]
+  },
+  {
+   "mot": "السودان",
+   "langues": [
+    "ar"
+   ],
+   "sens": "au sens ancien, toute l'Afrique noire, et noms de rues",
+   "ecarte_si": [
+    "بلاد السودان",
+    "التكرور",
+    "غرب أفريقيا في العصور",
+    "شارع السودان",
+    "ميدان السودان",
+    "المهندسين"
+   ],
+   "garde_si": [
+    "الخرطوم",
+    "دارفور",
+    "الدعم السريع",
+    "الجيش السوداني"
+   ]
+  },
+  {
+   "mot": "苏丹",
+   "langues": [
+    "zh"
+   ],
+   "sens": "veut aussi dire sultan",
+   "ecarte_si": [
+    "苏丹王",
+    "苏丹国",
+    "文莱苏丹",
+    "阿曼苏丹",
+    "奥斯曼",
+    "苏丹后裔",
+    "马来西亚"
+   ],
+   "garde_si": [
+    "喀土穆",
+    "达尔富尔",
+    "快速支援部队",
+    "苏丹武装部队"
+   ]
+  },
+  {
+   "mot": "Nubie",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "région partagée avec l'Égypte",
+   "ecarte_si": [
+    "Égypte",
+    "Egypt",
+    "Aswan",
+    "Abu Simbel",
+    "Nubian village",
+    "musée",
+    "pharaons"
+   ],
+   "garde_si": [
+    "Sudan",
+    "Meroe",
+    "Kerma",
+    "Soudan"
+   ]
+  },
+  {
+   "mot": "Abyei",
+   "langues": [
+    "*"
+   ],
+   "sens": "zone disputée avec le Soudan du Sud",
+   "ecarte_si": [
+    "Juba",
+    "South Sudan",
+    "Ngok Dinka",
+    "Twic",
+    "UNISFA",
+    "Agok"
+   ],
+   "garde_si": [
+    "Khartoum",
+    "Misseriya",
+    "المسيرية",
+    "Port Sudan"
+   ]
+  },
+  {
+   "mot": "Halaïb",
+   "langues": [
+    "fr",
+    "en",
+    "ar"
+   ],
+   "sens": "triangle disputé avec l'Égypte",
+   "ecarte_si": [
+    "Egypt",
+    "Égypte",
+    "محافظة البحر الأحمر المصرية",
+    "الغردقة",
+    "Shalateen",
+    "تنمية"
+   ],
+   "garde_si": [
+    "Sudan",
+    "السودان",
+    "الخرطوم",
+    "dispute"
+   ]
+  }
+ ],
+ "voisins": [
+  "SS",
+  "EG",
+  "TD",
+  "ET",
+  "ER",
+  "LY"
+ ],
+ "a_part": [
+  "l'archéologie des pyramides de Méroé",
+  "le sport, en particulier la sélection et les athlètes réfugiés",
+  "les réfugiés installés ailleurs, sans lien avec la politique au Soudan"
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "code": "SG",
+ "surs": [
+  {
+   "mot": "Singapour",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Singapur",
+   "langues": [
+    "es",
+    "de",
+    "pl",
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Singapura",
+   "langues": [
+    "pt",
+    "ms",
+    "id"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "新加坡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "シンガポール",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "싱가포르",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سنغافورة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Сингапур",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "สิงคโปร์",
+   "langues": [
+    "th"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "சிங்கப்பூர்",
+   "langues": [
+    "ta"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Changi Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "樟宜",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Changi"
+  },
+  {
+   "mot": "Sentosa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Temasek",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fonds d'État"
+  },
+  {
+   "mot": "淡马锡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "fonds d'État"
+  },
+  {
+   "mot": "People's Action Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "人民行动党",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Monetary Authority of Singapore",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Jurong",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "CapitaLand",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Istana",
+   "langues": [
+    "en",
+    "ms"
+   ],
+   "sens": "la présidence et les bureaux du Premier ministre",
+   "piege": "« istana » veut dire « palais » en malais et indonésien : il sert aussi pour Jakarta"
+  },
+  {
+   "mot": "Singapore",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement singapourien",
+   "piege": "Aussi le siège régional d'entreprises et une place de cotation"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Singapore Sling",
+   "langues": [
+    "*"
+   ],
+   "sens": "cocktail et groupe de musique",
+   "ecarte_si": [
+    "cocktail",
+    "gin",
+    "recipe",
+    "bar",
+    "band",
+    "Raffles drink"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Singapore noodles",
+   "langues": [
+    "en"
+   ],
+   "sens": "plat cantonais et britannique",
+   "ecarte_si": [
+    "noodles",
+    "curry powder",
+    "recipe",
+    "takeaway",
+    "vermicelli"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Singapore",
+   "langues": [
+    "en"
+   ],
+   "sens": "cours de référence des matières et contrats cotés là-bas",
+   "ecarte_si": [
+    "gasoil",
+    "fuel oil",
+    "iron ore futures",
+    "SGX Nifty",
+    "Singapore-listed",
+    "oil prices"
+   ],
+   "garde_si": [
+    "government",
+    "parliament",
+    "MAS",
+    "court"
+   ]
+  },
+  {
+   "mot": "Lion City",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "surnom partagé avec d'autres villes (Lyon)",
+   "ecarte_si": [
+    "Lyon",
+    "OL",
+    "Lions",
+    "sailors",
+    "football club",
+    "zoo"
+   ],
+   "garde_si": [
+    "Singapore",
+    "PAP",
+    "HDB",
+    "MRT"
+   ]
+  },
+  {
+   "mot": "坡",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la pente, et surnom de Singapour",
+   "ecarte_si": [
+    "山坡",
+    "下坡",
+    "斜坡",
+    "坡道",
+    "吉隆坡",
+    "爬坡"
+   ],
+   "garde_si": [
+    "狮城",
+    "新国",
+    "新加坡",
+    "樟宜"
+   ]
+  },
+  {
+   "mot": "新",
+   "langues": [
+    "zh"
+   ],
+   "sens": "« nouveau », abréviation de Singapour et aussi de la Nouvelle-Zélande (新西兰) ou du Xinjiang",
+   "ecarte_si": [
+    "新闻",
+    "新年",
+    "新疆",
+    "新西兰",
+    "创新",
+    "最新",
+    "新能源",
+    "重新"
+   ],
+   "garde_si": [
+    "中新",
+    "新方",
+    "新元",
+    "新加坡"
+   ]
+  },
+  {
+   "mot": "SG",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle de Société Générale et de « secretary general »",
+   "ecarte_si": [
+    "Société Générale",
+    "SG Cowen",
+    "SG Analytics",
+    "Secretary-General",
+    "solicitor general",
+    "SG Lewis"
+   ],
+   "garde_si": [
+    "Singapore",
+    "HDB",
+    "MRT",
+    "PAP"
+   ]
+  },
+  {
+   "mot": "Raffles",
+   "langues": [
+    "en",
+    "id"
+   ],
+   "sens": "hôtels d'autres villes, tombolas, centres commerciaux",
+   "ecarte_si": [
+    "raffle",
+    "tickets",
+    "hotel Dubai",
+    "Raffles Place London",
+    "school raffle"
+   ],
+   "garde_si": [
+    "Singapore",
+    "Changi",
+    "Sentosa",
+    "HDB"
+   ]
+  }
+ ],
+ "voisins": [
+  "MY",
+  "ID",
+  "CN"
+ ],
+ "a_part": [
+  "le Grand Prix",
+  "les palmarès de gastronomie et de voyage",
+  "les classements d'aéroports"
+ ]
+}

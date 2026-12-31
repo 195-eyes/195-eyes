@@ -1,0 +1,361 @@
+{
+ "code": "FJ",
+ "surs": [
+  {
+   "mot": "Fiji",
+   "langues": [
+    "en",
+    "pt",
+    "de",
+    "id"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "斐济",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "フィジー",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Фиджи",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Viti Levu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île principale"
+  },
+  {
+   "mot": "Vanua Levu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "deuxième île"
+  },
+  {
+   "mot": "Lautoka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Labasa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sigatoka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nausori",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rotuma",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île autonome"
+  },
+  {
+   "mot": "苏瓦",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Сува",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "iTaukei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "les Fidjiens autochtones"
+  },
+  {
+   "mot": "FijiFirst",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "SODELPA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "RFMF",
+   "langues": [
+    "en"
+   ],
+   "quoi": "forces armées"
+  },
+  {
+   "mot": "Fiji Airways",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne nationale"
+  },
+  {
+   "mot": "Reserve Bank of Fiji",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Great Council of Chiefs",
+   "langues": [
+    "en"
+   ],
+   "quoi": "grand conseil des chefs"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Suva",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement fidjien",
+   "piege": "aussi l'assurance accidents suisse (Suva) et un prénom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Fuji",
+   "langues": [
+    "*"
+   ],
+   "sens": "le mont Fuji, Fujifilm, la pomme et la télévision japonaise",
+   "ecarte_si": [
+    "Mount",
+    "Mont",
+    "Japan",
+    "Tokyo",
+    "Fujifilm",
+    "apple",
+    "TV",
+    "Speedway"
+   ],
+   "garde_si": [
+    "Fiji",
+    "Suva",
+    "Pacific",
+    "Fidji"
+   ]
+  },
+  {
+   "mot": "Fiji Water",
+   "langues": [
+    "*"
+   ],
+   "sens": "une marque d'eau en bouteille",
+   "ecarte_si": [
+    "bottle",
+    "bouteille",
+    "Wonderful Company",
+    "brand",
+    "Golden Globes",
+    "sodium"
+   ],
+   "garde_si": [
+    "Suva",
+    "government",
+    "export levy",
+    "Yaqara",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "Suva",
+   "langues": [
+    "de",
+    "fr",
+    "it"
+   ],
+   "sens": "l'assurance accidents suisse",
+   "ecarte_si": [
+    "Unfall",
+    "assurance",
+    "Luzern",
+    "Lucerne",
+    "accidents",
+    "Versicherung",
+    "Suisse",
+    "Prämien"
+   ],
+   "garde_si": [
+    "Fiji",
+    "Fidji",
+    "Pacific",
+    "parliament"
+   ]
+  },
+  {
+   "mot": "Nadi",
+   "langues": [
+    "*"
+   ],
+   "sens": "rivière dans les langues de l'Inde, prénom et mot arabe pour club",
+   "ecarte_si": [
+    "river",
+    "rivière",
+    "flood in India",
+    "نادي",
+    "Ganga",
+    "actress",
+    "yoga"
+   ],
+   "garde_si": [
+    "Fiji",
+    "airport",
+    "Lautoka",
+    "Fiji Airways"
+   ]
+  },
+  {
+   "mot": "فيجي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "suite de lettres proche d'autres noms ou de marques",
+   "ecarte_si": [
+    "ماء",
+    "زجاجة",
+    "علامة تجارية",
+    "تفاح"
+   ],
+   "garde_si": [
+    "سوفا",
+    "المحيط الهادئ",
+    "جزر",
+    "حكومة"
+   ]
+  },
+  {
+   "mot": "Fidji",
+   "langues": [
+    "fr"
+   ],
+   "sens": "parfum et noms de commerces",
+   "ecarte_si": [
+    "parfum",
+    "Guy Laroche",
+    "restaurant",
+    "bar",
+    "camping"
+   ],
+   "garde_si": [
+    "Suva",
+    "Pacifique",
+    "îles",
+    "gouvernement fidjien"
+   ]
+  },
+  {
+   "mot": "Fiyi",
+   "langues": [
+    "es"
+   ],
+   "sens": "écriture espagnole à ne pas confondre avec des surnoms ou Fuji",
+   "ecarte_si": [
+    "Fuji",
+    "manzana",
+    "monte",
+    "Japón"
+   ],
+   "garde_si": [
+    "Suva",
+    "Pacífico",
+    "islas",
+    "gobierno"
+   ]
+  },
+  {
+   "mot": "fig",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "graphie fautive ou abréviation proche de Fiji",
+   "ecarte_si": [
+    "figure",
+    "fig tree",
+    "figue",
+    "Feige"
+   ],
+   "garde_si": [
+    "Fiji",
+    "Suva",
+    "Viti Levu",
+    "Pacific"
+   ]
+  },
+  {
+   "mot": "Drua",
+   "langues": [
+    "*"
+   ],
+   "sens": "pirogue double, et équipe de rugby",
+   "ecarte_si": [
+    "Super Rugby",
+    "match",
+    "franchise",
+    "fly-half",
+    "canoe"
+   ],
+   "garde_si": [
+    "government",
+    "parliament",
+    "minister",
+    "Suva"
+   ]
+  }
+ ],
+ "voisins": [
+  "VU",
+  "TO",
+  "WS"
+ ],
+ "a_part": [
+  "le rugby à sept et à quinze (Flying Fijians, Drua)",
+  "les vacances, les mariages et les hôtels de plage",
+  "le kava et les traditions",
+  "l'eau en bouteille comme produit de consommation"
+ ]
+}

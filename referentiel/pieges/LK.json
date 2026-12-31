@@ -1,0 +1,326 @@
+{
+ "code": "LK",
+ "surs": [
+  {
+   "mot": "කොළඹ",
+   "langues": [
+    "si"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "கொழும்பு",
+   "langues": [
+    "ta"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "كولومبو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "科伦坡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "コロンボ市",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "plus grande ville"
+  },
+  {
+   "mot": "Sri Jayawardenepura Kotte",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale officielle"
+  },
+  {
+   "mot": "Jaffna",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "යාපනය",
+   "langues": [
+    "si"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Trincomalee",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Hambantota",
+   "langues": [
+    "*"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Kandy City",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville centrale"
+  },
+  {
+   "mot": "මහනුවර",
+   "langues": [
+    "si"
+   ],
+   "quoi": "Kandy"
+  },
+  {
+   "mot": "Sinhala",
+   "langues": [
+    "en"
+   ],
+   "quoi": "langue et peuple"
+  },
+  {
+   "mot": "cinghalais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "peuple et langue"
+  },
+  {
+   "mot": "Janatha Vimukthi Peramuna",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "斯里兰卡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "スリランカ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "سريلانكا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Шри-Ланка",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Colombo",
+   "langues": [
+    "en",
+    "es",
+    "de",
+    "pt"
+   ],
+   "sens": "le gouvernement sri-lankais",
+   "piege": "Aussi un nom de famille italien courant et une ville au Brésil"
+  },
+  {
+   "mot": "科伦坡",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le gouvernement sri-lankais",
+   "piege": "Aussi le « plan de Colombo » et de simples lieux de conférence"
+  },
+  {
+   "mot": "Temple Trees",
+   "langues": [
+    "en"
+   ],
+   "sens": "la résidence du Premier ministre",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Colombo",
+   "langues": [
+    "it",
+    "pt",
+    "es",
+    "fr",
+    "en"
+   ],
+   "sens": "nom de famille italien, ville du Paraná et série télévisée",
+   "ecarte_si": [
+    "inspecteur",
+    "detective",
+    "série",
+    "Paraná",
+    "Milano",
+    "televisión",
+    "mafia"
+   ],
+   "garde_si": [
+    "Sri Lanka",
+    "rupee",
+    "Jaffna",
+    "port city"
+   ]
+  },
+  {
+   "mot": "Columbo",
+   "langues": [
+    "en"
+   ],
+   "sens": "série policière",
+   "ecarte_si": [
+    "detective",
+    "episode",
+    "series",
+    "TV",
+    "raincoat",
+    "rewatch"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Ceylon",
+   "langues": [
+    "en",
+    "de",
+    "es",
+    "ru"
+   ],
+   "sens": "thé et cannelle nommés d'après l'ancien nom",
+   "ecarte_si": [
+    "tea",
+    "cinnamon",
+    "Ceylon sapphire",
+    "Tee",
+    "Zimt",
+    "recipe",
+    "blend"
+   ],
+   "garde_si": [
+    "Colombo",
+    "Sri Lanka",
+    "government",
+    "port"
+   ]
+  },
+  {
+   "mot": "Ceylan",
+   "langues": [
+    "fr",
+    "tr"
+   ],
+   "sens": "nom de famille et prénom turc très courant, thé",
+   "ecarte_si": [
+    "film",
+    "oyuncu",
+    "thé",
+    "cannelle",
+    "saphir",
+    "yönetmen",
+    "futbolcu",
+    "dizi"
+   ],
+   "garde_si": [
+    "Sri Lanka",
+    "Colombo",
+    "Kolombo",
+    "Seylan"
+   ]
+  },
+  {
+   "mot": "Tiger",
+   "langues": [
+    "en"
+   ],
+   "sens": "les Tigres tamouls face aux mille autres « tigres »",
+   "ecarte_si": [
+    "zoo",
+    "golf",
+    "Detroit",
+    "wildlife",
+    "Bengal"
+   ],
+   "garde_si": [
+    "Tamil",
+    "LTTE",
+    "Jaffna",
+    "Sri Lanka"
+   ]
+  },
+  {
+   "mot": "Kandy",
+   "langues": [
+    "en"
+   ],
+   "sens": "ressemble à « candy », prénom et nom de scène",
+   "ecarte_si": [
+    "candy",
+    "sweets",
+    "Kandi",
+    "singer",
+    "shop",
+    "fashion"
+   ],
+   "garde_si": [
+    "Sri Lanka",
+    "Perahera",
+    "Colombo",
+    "temple"
+   ]
+  },
+  {
+   "mot": "Serendib",
+   "langues": [
+    "*"
+   ],
+   "sens": "ancien nom, repris par des restaurants et des entreprises",
+   "ecarte_si": [
+    "restaurant",
+    "hotel",
+    "boutique",
+    "serendipity",
+    "menu"
+   ],
+   "garde_si": []
+  }
+ ],
+ "voisins": [
+  "IN",
+  "MV"
+ ],
+ "a_part": [
+  "le cricket",
+  "le thé de Ceylan",
+  "les plages et le tourisme",
+  "les éléphants de la Perahera"
+ ]
+}

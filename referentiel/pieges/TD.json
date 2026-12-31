@@ -1,0 +1,355 @@
+{
+ "code": "TD",
+ "surs": [
+  {
+   "mot": "N'Djamena",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Ndjaména",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "capitale, autre graphie"
+  },
+  {
+   "mot": "Moundou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Abéché",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'est"
+  },
+  {
+   "mot": "Faya-Largeau",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Amdjarass",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord-est"
+  },
+  {
+   "mot": "Am Timan",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Koumra",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Baga Sola",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du lac"
+  },
+  {
+   "mot": "Ennedi",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "massif et province"
+  },
+  {
+   "mot": "Ouaddaï",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Cotontchad",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "société cotonnière"
+  },
+  {
+   "mot": "tchadien",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "Chadian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "تشادي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "انجمينا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "N'Djamena"
+  },
+  {
+   "mot": "乍得共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "恩贾梅纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "N'Djamena"
+  },
+  {
+   "mot": "Нджамена",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "N'Djamena"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "N'Djamena",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement tchadien",
+   "piege": ""
+  },
+  {
+   "mot": "palais Toumaï",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence à N'Djamena",
+   "piege": "Toumaï est aussi un fossile célèbre."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Chad",
+   "langues": [
+    "en"
+   ],
+   "sens": "prénom masculin courant, argot d'internet ou nom de cryptomonnaie",
+   "ecarte_si": [
+    "said",
+    "Jr",
+    "senator",
+    "coach",
+    "quarterback",
+    "actor",
+    "meme",
+    "gigachad",
+    "alpha",
+    "token",
+    "coin"
+   ],
+   "garde_si": [
+    "N'Djamena",
+    "Sahel",
+    "Chadian",
+    "Sudan",
+    "Déby"
+   ]
+  },
+  {
+   "mot": "hanging chad",
+   "langues": [
+    "en"
+   ],
+   "sens": "confetti de bulletin perforé",
+   "ecarte_si": [
+    "ballot",
+    "Florida",
+    "2000",
+    "recount",
+    "punch card"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Lake Chad",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "sens": "le lac partagé avec le Niger, le Nigeria et le Cameroun",
+   "ecarte_si": [
+    "Borno",
+    "Nigeria",
+    "Diffa",
+    "Cameroon",
+    "ISWAP",
+    "basin"
+   ],
+   "garde_si": [
+    "N'Djamena",
+    "Chadian",
+    "Baga Sola",
+    "Déby"
+   ]
+  },
+  {
+   "mot": "чад",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "sens": "fumée âcre, vapeurs ou frénésie",
+   "ecarte_si": [
+    "угар",
+    "дым",
+    "пожар",
+    "кутежа",
+    "газ",
+    "отравление"
+   ],
+   "garde_si": [
+    "Нджамена",
+    "Африке",
+    "Судан",
+    "Деби"
+   ]
+  },
+  {
+   "mot": "Chade",
+   "langues": [
+    "pt"
+   ],
+   "sens": "nom du pays, proche de « chá de » et de noms de personnes",
+   "ecarte_si": [
+    "chá de",
+    "Chade-Meng",
+    "receita",
+    "revelação",
+    "panela"
+   ],
+   "garde_si": [
+    "Jamena",
+    "Sahel",
+    "Sudão",
+    "Déby"
+   ]
+  },
+  {
+   "mot": "Sarh",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "ville tchadienne, proche de sigles et de noms",
+   "ecarte_si": [
+    "Sarah",
+    "SARH",
+    "Secretaría",
+    "hydraulic",
+    "Mexico"
+   ],
+   "garde_si": [
+    "Tchad",
+    "Moyen-Chari",
+    "N'Djamena",
+    "Chari"
+   ]
+  },
+  {
+   "mot": "Chad",
+   "langues": [
+    "en"
+   ],
+   "sens": "marque de jouets et lieux (Chad Valley)",
+   "ecarte_si": [
+    "toys",
+    "Chad Valley",
+    "Argos",
+    "Shropshire",
+    "Telford"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Mao",
+   "langues": [
+    "*"
+   ],
+   "sens": "Mao Zedong ou la ville tchadienne du Kanem",
+   "ecarte_si": [
+    "China",
+    "Zedong",
+    "Chinese",
+    "Beijing",
+    "maoïste",
+    "Cultural Revolution"
+   ],
+   "garde_si": [
+    "Tchad",
+    "Kanem",
+    "N'Djamena",
+    "sous-préfet"
+   ]
+  }
+ ],
+ "voisins": [
+  "SD",
+  "LY",
+  "NE",
+  "NG",
+  "CM",
+  "CF"
+ ],
+ "a_part": [
+  "la coupe et la danse des Peuls wodaabe",
+  "l'Ennedi comme destination",
+  "les Saos",
+  "les réfugiés vus sous l'angle du récit de voyage",
+  "le fossile Toumaï"
+ ]
+}

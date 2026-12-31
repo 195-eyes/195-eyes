@@ -1,0 +1,365 @@
+{
+ "code": "AG",
+ "surs": [
+  {
+   "mot": "Barbuda",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "de",
+    "it"
+   ],
+   "quoi": "seconde île du pays"
+  },
+  {
+   "mot": "Antiguan",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "antiguais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "adjectif du pays"
+  },
+  {
+   "mot": "Antigua and Barbuda Labour Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti au pouvoir"
+  },
+  {
+   "mot": "Barbuda People's Movement",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti de Barbuda"
+  },
+  {
+   "mot": "Wadadli",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom local d'Antigua"
+  },
+  {
+   "mot": "Jolly Harbour",
+   "langues": [
+    "en"
+   ],
+   "quoi": "port de plaisance"
+  },
+  {
+   "mot": "Shirley Heights",
+   "langues": [
+    "en"
+   ],
+   "quoi": "belvédère célèbre"
+  },
+  {
+   "mot": "Nelson's Dockyard",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "arsenal classé"
+  },
+  {
+   "mot": "Willikies",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "APUA",
+   "langues": [
+    "en"
+   ],
+   "quoi": "service public de l'eau et de l'électricité"
+  },
+  {
+   "mot": "安提瓜和巴布达",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "أنتيغوا وبربودا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Антигуа и Барбуда",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "アンティグア・バーブーダ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "앤티가 바부다",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "St. John's, Antigua",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement d'Antigua",
+   "piege": "St. John's est aussi la capitale de Terre-Neuve et de nombreux lieux"
+  },
+  {
+   "mot": "St. John's",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement d'Antigua",
+   "piege": "université de New York, ville du Canada, églises et écoles de ce nom"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Antigua",
+   "langues": [
+    "es",
+    "en"
+   ],
+   "sens": "ville du Guatemala",
+   "ecarte_si": [
+    "Guatemala",
+    "Sacatepéquez",
+    "Semana Santa",
+    "volcán",
+    "café",
+    "Antigua GFC"
+   ],
+   "garde_si": [
+    "Barbuda",
+    "St. John's Antigua",
+    "Antiguan",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "antigua",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "« ancienne » en espagnol",
+   "ecarte_si": [
+    "la antigua",
+    "más antigua",
+    "fábrica",
+    "ciudad antigua",
+    "tradición",
+    "carretera"
+   ],
+   "garde_si": [
+    "Barbuda",
+    "Antiguan",
+    "Saint John",
+    "Caribe"
+   ]
+  },
+  {
+   "mot": "La Antigua",
+   "langues": [
+    "es"
+   ],
+   "sens": "commune du Mexique et localités d'Espagne",
+   "ecarte_si": [
+    "Veracruz",
+    "Fuerteventura",
+    "Valladolid",
+    "León"
+   ],
+   "garde_si": [
+    "Barbuda",
+    "Caribe",
+    "antiguano",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "Antigua",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "café du Guatemala, cigares et objets à ce nom",
+   "ecarte_si": [
+    "coffee",
+    "café",
+    "beans",
+    "roast",
+    "cigar",
+    "Castelli"
+   ],
+   "garde_si": [
+    "Barbuda",
+    "Antiguan",
+    "St. John's",
+    "Browne"
+   ]
+  },
+  {
+   "mot": "St. John's",
+   "langues": [
+    "en"
+   ],
+   "sens": "Saint-Jean de Terre-Neuve et université de New York",
+   "ecarte_si": [
+    "Newfoundland",
+    "Labrador",
+    "university",
+    "Red Storm",
+    "Arizona",
+    "Michigan",
+    "cathedral"
+   ],
+   "garde_si": [
+    "Antigua",
+    "Barbuda",
+    "Antiguan",
+    "OECS"
+   ]
+  },
+  {
+   "mot": "Codrington",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille, collège de la Barbade et lieux",
+   "ecarte_si": [
+    "College",
+    "Barbados",
+    "professor",
+    "admiral",
+    "Oxford library"
+   ],
+   "garde_si": [
+    "Barbuda",
+    "lagoon",
+    "frigatebird",
+    "Council"
+   ]
+  },
+  {
+   "mot": "Redonda",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "« ronde » en espagnol, et île inhabitée du pays",
+   "ecarte_si": [
+    "mesa redonda",
+    "rueda",
+    "Logroño",
+    "fiesta"
+   ],
+   "garde_si": [
+    "Antigua",
+    "Barbuda",
+    "island",
+    "wildlife"
+   ]
+  },
+  {
+   "mot": "Barbudas",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "femmes à barbe ou oiseaux et plantes dits barbus",
+   "ecarte_si": [
+    "mujeres barbudas",
+    "aves",
+    "barbudos",
+    "peces"
+   ],
+   "garde_si": [
+    "Antigua y",
+    "antiguano",
+    "Codrington",
+    "Saint John"
+   ]
+  },
+  {
+   "mot": "Antígua",
+   "langues": [
+    "pt"
+   ],
+   "sens": "« ancienne » en portugais ancien et au Portugal dans des noms de lieux",
+   "ecarte_si": [
+    "antiga",
+    "freguesia",
+    "Guatemala",
+    "rua"
+   ],
+   "garde_si": [
+    "Barbuda",
+    "Caraíbas",
+    "antiguano",
+    "CARICOM"
+   ]
+  },
+  {
+   "mot": "UPP",
+   "langues": [
+    "en",
+    "fr",
+    "pt"
+   ],
+   "sens": "police pacificatrice de Rio et autres sigles",
+   "ecarte_si": [
+    "Rio",
+    "favela",
+    "polícia pacificadora",
+    "Upp",
+    "Peru"
+   ],
+   "garde_si": [
+    "Antigua",
+    "Barbuda",
+    "opposition",
+    "St. John's"
+   ]
+  }
+ ],
+ "voisins": [
+  "GT",
+  "BB",
+  "KN"
+ ],
+ "a_part": [
+  "le cricket et les stades",
+  "les plages et les croisières",
+  "la semaine de voile",
+  "la vente de passeports",
+  "les villas de vedettes à Barbuda"
+ ]
+}

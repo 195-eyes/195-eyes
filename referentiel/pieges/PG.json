@@ -1,0 +1,460 @@
+{
+ "code": "PG",
+ "surs": [
+  {
+   "mot": "Port Moresby",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Papua New Guinea",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "巴布亚新几内亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "パプアニューギニア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Папуа — Новая Гвинея",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Papua Nugini",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "莫尔兹比港",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Порт-Морсби",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "بورت مورسبي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Mount Hagen",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville des Hautes Terres"
+  },
+  {
+   "mot": "Enga",
+   "langues": [
+    "en"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Hela Province",
+   "langues": [
+    "en"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Madang",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et province"
+  },
+  {
+   "mot": "Goroka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Wewak",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Rabaul",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville au volcan"
+  },
+  {
+   "mot": "Kokopo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Porgera",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande mine d'or"
+  },
+  {
+   "mot": "Ok Tedi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande mine de cuivre"
+  },
+  {
+   "mot": "Kumul Petroleum",
+   "langues": [
+    "en"
+   ],
+   "quoi": "entreprise d'État du pétrole et du gaz"
+  },
+  {
+   "mot": "Pangu Pati",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Tok Pisin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "langue nationale"
+  },
+  {
+   "mot": "Autonomous Region of Bougainville",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région autonome"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Port Moresby",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement de Papouasie-Nouvelle-Guinée",
+   "piege": ""
+  },
+  {
+   "mot": "Waigani",
+   "langues": [
+    "en"
+   ],
+   "sens": "le quartier des ministères",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Papua",
+   "langues": [
+    "id",
+    "ms",
+    "en",
+    "nl"
+   ],
+   "sens": "la Papouasie indonésienne, moitié ouest de l'île",
+   "ecarte_si": [
+    "Jayapura",
+    "Indonesia",
+    "TNI",
+    "KKB",
+    "OPM",
+    "Polri",
+    "Wamena",
+    "Merauke",
+    "Jokowi"
+   ],
+   "garde_si": [
+    "Papua New Guinea",
+    "Papua Nugini",
+    "PNG",
+    "Port Moresby"
+   ]
+  },
+  {
+   "mot": "Papouasie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la Papouasie indonésienne (occidentale)",
+   "ecarte_si": [
+    "Indonésie",
+    "indonésienne",
+    "Jayapura",
+    "Jakarta",
+    "occidentale"
+   ],
+   "garde_si": [
+    "Nouvelle-Guinée",
+    "Port Moresby",
+    "Bougainville",
+    "Océanie"
+   ]
+  },
+  {
+   "mot": "Guinea",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "la Guinée d'Afrique, la Guinée-Bissau ou équatoriale",
+   "ecarte_si": [
+    "Conakry",
+    "Bissau",
+    "Equatorial",
+    "Malabo",
+    "West Africa",
+    "ECOWAS",
+    "Ebola",
+    "Gulf of Guinea"
+   ],
+   "garde_si": [
+    "Papua",
+    "Port Moresby",
+    "Pacific",
+    "Bougainville"
+   ]
+  },
+  {
+   "mot": "PNG",
+   "langues": [
+    "*"
+   ],
+   "sens": "le format d'image, le gaz naturel en tuyau en Inde, et d'autres sigles",
+   "ecarte_si": [
+    "image",
+    "file",
+    "JPEG",
+    "transparent",
+    "piped natural gas",
+    "CNG",
+    "logo",
+    "download"
+   ],
+   "garde_si": [
+    "Port Moresby",
+    "Papua",
+    "Pacific",
+    "Marape",
+    "LNG project"
+   ]
+  },
+  {
+   "mot": "Kina",
+   "langues": [
+    "sv",
+    "no",
+    "da",
+    "hr",
+    "sr"
+   ],
+   "sens": "la Chine dans plusieurs langues",
+   "ecarte_si": [
+    "Peking",
+    "Beijing",
+    "Kinas",
+    "Xi",
+    "Taiwan",
+    "Hongkong",
+    "kinesiska",
+    "Peking-regjeringen"
+   ],
+   "garde_si": [
+    "Papua",
+    "Port Moresby",
+    "valuta",
+    "PGK"
+   ]
+  },
+  {
+   "mot": "kina",
+   "langues": [
+    "id",
+    "tr",
+    "de",
+    "nl",
+    "pl"
+   ],
+   "sens": "la quinine, le quinquina, ou un mot ordinaire",
+   "ecarte_si": [
+    "quinine",
+    "pil",
+    "obat",
+    "malaria",
+    "herbal",
+    "Lillet",
+    "boisson"
+   ],
+   "garde_si": [
+    "currency",
+    "Port Moresby",
+    "Papua",
+    "central bank",
+    "exchange rate"
+   ]
+  },
+  {
+   "mot": "Bougainville",
+   "langues": [
+    "*"
+   ],
+   "sens": "le navigateur, ses navires, la fleur (bougainvillier) et des rues",
+   "ecarte_si": [
+    "navigateur",
+    "frigate",
+    "frégate",
+    "voyage",
+    "flower",
+    "fleur",
+    "rue",
+    "détroit",
+    "Louis-Antoine"
+   ],
+   "garde_si": [
+    "independence",
+    "referendum",
+    "Buka",
+    "Arawa",
+    "autonomous",
+    "Panguna"
+   ]
+  },
+  {
+   "mot": "New Britain",
+   "langues": [
+    "en"
+   ],
+   "sens": "New Britain dans le Connecticut",
+   "ecarte_si": [
+    "Connecticut",
+    "Hartford",
+    "CT",
+    "Bristol",
+    "Museum of American Art"
+   ],
+   "garde_si": [
+    "East New Britain",
+    "West New Britain",
+    "Rabaul",
+    "Kimbe",
+    "Papua"
+   ]
+  },
+  {
+   "mot": "Lae",
+   "langues": [
+    "*"
+   ],
+   "sens": "sigle ou mot d'autres langues",
+   "ecarte_si": [
+    "LAE",
+    "Latin American",
+    "logiciel",
+    "library",
+    "institute"
+   ],
+   "garde_si": [
+    "Morobe",
+    "Papua",
+    "Port Moresby",
+    "Nadzab"
+   ]
+  },
+  {
+   "mot": "Manus",
+   "langues": [
+    "*"
+   ],
+   "sens": "main en latin, prénom, entreprise d'intelligence artificielle",
+   "ecarte_si": [
+    "AI agent",
+    "startup",
+    "Meta",
+    "artificial intelligence",
+    "manus christi",
+    "Irish"
+   ],
+   "garde_si": [
+    "Papua",
+    "detention",
+    "refugees",
+    "Lorengau",
+    "asylum"
+   ]
+  },
+  {
+   "mot": "Morobe",
+   "langues": [
+    "*"
+   ],
+   "sens": "Morobe n'est que la province, mais proche de noms africains et japonais",
+   "ecarte_si": [
+    "Marabe",
+    "Nairobi",
+    "Kenya",
+    "Limpopo",
+    "chief"
+   ],
+   "garde_si": [
+    "Lae",
+    "Papua",
+    "Wau",
+    "province"
+   ]
+  }
+ ],
+ "voisins": [
+  "SB",
+  "ID",
+  "AU",
+  "FJ",
+  "VU"
+ ],
+ "a_part": [
+  "le rugby à treize (dont une équipe dans le championnat australien)",
+  "la plongée, la randonnée de la piste Kokoda et les tribus vues comme curiosité",
+  "les séismes et éruptions brefs",
+  "les nouvelles espèces animales découvertes"
+ ]
+}

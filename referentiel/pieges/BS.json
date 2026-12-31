@@ -1,0 +1,393 @@
+{
+ "code": "BS",
+ "surs": [
+  {
+   "mot": "Nassau, Bahamas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "New Providence",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île de la capitale"
+  },
+  {
+   "mot": "Grand Bahama",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île et ville de Freeport"
+  },
+  {
+   "mot": "Abaco Islands",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "quoi": "îles Abacos"
+  },
+  {
+   "mot": "Eleuthera, Bahamas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Exuma Cays",
+   "langues": [
+    "*"
+   ],
+   "quoi": "îles"
+  },
+  {
+   "mot": "Andros Island, Bahamas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Bimini, Bahamas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "îles"
+  },
+  {
+   "mot": "Inagua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Royal Bahamas Defence Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "forces armées"
+  },
+  {
+   "mot": "Royal Bahamas Police Force",
+   "langues": [
+    "en"
+   ],
+   "quoi": "police"
+  },
+  {
+   "mot": "Central Bank of The Bahamas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Progressive Liberal Party Bahamas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Free National Movement",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
+  },
+  {
+   "mot": "Bahamasair",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne publique"
+  },
+  {
+   "mot": "Sand Dollar CBDC",
+   "langues": [
+    "en"
+   ],
+   "quoi": "monnaie numérique de banque centrale"
+  },
+  {
+   "mot": "巴哈马",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "バハマ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Багамы",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "جزر البهاما",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nassau",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement bahaméen",
+   "piege": "aussi un comté de New York, un duché allemand et une famille royale"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Nassau",
+   "langues": [
+    "en"
+   ],
+   "sens": "comté de Nassau dans l'État de New York ou en Floride",
+   "ecarte_si": [
+    "Long Island",
+    "Nassau County",
+    "NY",
+    "Mineola",
+    "Hempstead",
+    "Fla."
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Grand Bahama",
+    "New Providence",
+    "Exuma"
+   ]
+  },
+  {
+   "mot": "Nassau",
+   "langues": [
+    "de",
+    "nl",
+    "fr"
+   ],
+   "sens": "région allemande et maison d'Orange-Nassau",
+   "ecarte_si": [
+    "Orange-Nassau",
+    "Hessen",
+    "Rhein-Lahn",
+    "Luxembourg"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Grand Bahama",
+    "New Providence",
+    "Exuma"
+   ]
+  },
+  {
+   "mot": "Freeport",
+   "langues": [
+    "en"
+   ],
+   "sens": "villes des États-Unis du même nom et mines de cuivre Freeport",
+   "ecarte_si": [
+    "McMoRan",
+    "copper",
+    "Illinois",
+    "Texas",
+    "Maine",
+    "Grasberg",
+    "Indonesia"
+   ],
+   "garde_si": [
+    "Grand Bahama",
+    "Bahamas",
+    "Nassau",
+    "New Providence"
+   ]
+  },
+  {
+   "mot": "Exuma",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom d'artistes ou de bateaux",
+   "ecarte_si": [
+    "album",
+    "band",
+    "yacht",
+    "tour"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Nassau",
+    "Grand Bahama",
+    "New Providence"
+   ]
+  },
+  {
+   "mot": "Andros",
+   "langues": [
+    "fr",
+    "en",
+    "el"
+   ],
+   "sens": "île grecque ou marque française de confitures",
+   "ecarte_si": [
+    "Grèce",
+    "Cyclades",
+    "compote",
+    "confiture",
+    "Ανδρος"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Nassau",
+    "Grand Bahama",
+    "New Providence"
+   ]
+  },
+  {
+   "mot": "Bahama",
+   "langues": [
+    "en"
+   ],
+   "sens": "bermuda ou chemise et marque Tommy Bahama",
+   "ecarte_si": [
+    "Tommy Bahama",
+    "shorts",
+    "mama",
+    "shirt"
+   ],
+   "garde_si": [
+    "Nassau",
+    "Bahamas",
+    "Grand Bahama",
+    "New Providence"
+   ]
+  },
+  {
+   "mot": "San Salvador",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "capitale du Salvador, homonyme d'une île des Bahamas",
+   "ecarte_si": [
+    "El Salvador",
+    "Cecot",
+    "alcaldía",
+    "Santa Tecla"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Nassau",
+    "Grand Bahama",
+    "New Providence"
+   ]
+  },
+  {
+   "mot": "Abaco",
+   "langues": [
+    "it",
+    "es",
+    "fr"
+   ],
+   "sens": "abaque, boulier ou outil de calcul",
+   "ecarte_si": [
+    "abaco",
+    "calcolo",
+    "ábaco",
+    "matemáticas"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Marsh Harbour",
+    "Nassau",
+    "Grand Bahama"
+   ]
+  },
+  {
+   "mot": "Eleuthera",
+   "langues": [
+    "en",
+    "el"
+   ],
+   "sens": "prénom ou nom de marque signifiant « libre »",
+   "ecarte_si": [
+    "school",
+    "brand",
+    "wine",
+    "boutique"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Governor's Harbour",
+    "Nassau",
+    "Grand Bahama"
+   ]
+  },
+  {
+   "mot": "Bimini",
+   "langues": [
+    "en"
+   ],
+   "sens": "toile de bateau ou prénom de scène",
+   "ecarte_si": [
+    "bimini top",
+    "boat cover",
+    "drag",
+    "sailboat"
+   ],
+   "garde_si": [
+    "Bahamas",
+    "Nassau",
+    "Grand Bahama",
+    "New Providence"
+   ]
+  },
+  {
+   "mot": "Bahamas",
+   "langues": [
+    "*"
+   ],
+   "sens": "cité comme lieu de vacances d'une célébrité ou paradis fiscal d'une entreprise étrangère",
+   "ecarte_si": [
+    "vacation",
+    "holiday",
+    "vacances",
+    "yacht",
+    "honeymoon"
+   ],
+   "garde_si": [
+    "Nassau",
+    "government",
+    "prime minister",
+    "Grand Bahama"
+   ]
+  }
+ ],
+ "voisins": [
+  "TC",
+  "US"
+ ],
+ "a_part": [
+  "les vacances et les croisières",
+  "les requins et la plongée",
+  "les séjours de célébrités",
+  "les régates",
+  "la pêche sportive"
+ ]
+}

@@ -1,0 +1,746 @@
+{
+  "code": "FR",
+  "surs": [
+    {
+      "mot": "Marseille",
+      "langues": [
+        "fr",
+        "de",
+        "it",
+        "pt"
+      ],
+      "quoi": "grande ville"
+    },
+    {
+      "mot": "مرسيليا",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "Marseille"
+    },
+    {
+      "mot": "马赛市",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "ville de Marseille"
+    },
+    {
+      "mot": "Тулуза",
+      "langues": [
+        "ru"
+      ],
+      "quoi": "Toulouse"
+    },
+    {
+      "mot": "Grenoble",
+      "langues": [
+        "*"
+      ],
+      "quoi": "ville"
+    },
+    {
+      "mot": "Clermont-Ferrand",
+      "langues": [
+        "*"
+      ],
+      "quoi": "ville"
+    },
+    {
+      "mot": "Montpellier",
+      "langues": [
+        "*"
+      ],
+      "quoi": "ville"
+    },
+    {
+      "mot": "Aix-en-Provence",
+      "langues": [
+        "*"
+      ],
+      "quoi": "ville"
+    },
+    {
+      "mot": "Occitanie",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "région"
+    },
+    {
+      "mot": "Nouvelle-Aquitaine",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "région"
+    },
+    {
+      "mot": "Auvergne-Rhône-Alpes",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "région"
+    },
+    {
+      "mot": "Hauts-de-France",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "région"
+    },
+    {
+      "mot": "La France insoumise",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "parti"
+    },
+    {
+      "mot": "Quai d'Orsay",
+      "langues": [
+        "*"
+      ],
+      "quoi": "ministère des Affaires étrangères"
+    },
+    {
+      "mot": "Palais Bourbon",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "siège de l'Assemblée nationale"
+    },
+    {
+      "mot": "SNCF",
+      "langues": [
+        "*"
+      ],
+      "quoi": "chemins de fer publics"
+    },
+    {
+      "mot": "RATP",
+      "langues": [
+        "*"
+      ],
+      "quoi": "transports publics de Paris"
+    },
+    {
+      "mot": "Sénat français",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "chambre haute"
+    },
+    {
+      "mot": "الإليزيه",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "palais de l'Élysée"
+    },
+    {
+      "mot": "爱丽舍宫",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "palais de l'Élysée"
+    },
+    {
+      "mot": "Елисейский дворец",
+      "langues": [
+        "ru"
+      ],
+      "quoi": "palais de l'Élysée"
+    },
+    {
+      "mot": "La Réunion",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "département d'outre-mer"
+    },
+    {
+      "mot": "Réunion Island",
+      "langues": [
+        "en"
+      ],
+      "quoi": "La Réunion"
+    },
+    {
+      "mot": "isla de Reunión",
+      "langues": [
+        "es"
+      ],
+      "quoi": "La Réunion"
+    },
+    {
+      "mot": "ilha da Reunião",
+      "langues": [
+        "pt"
+      ],
+      "quoi": "La Réunion"
+    },
+    {
+      "mot": "جزيرة لا ريونيون",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "La Réunion"
+    },
+    {
+      "mot": "留尼汪",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "La Réunion"
+    },
+    {
+      "mot": "Реюньон",
+      "langues": [
+        "ru"
+      ],
+      "quoi": "La Réunion"
+    },
+    {
+      "mot": "Mayotte",
+      "langues": [
+        "*"
+      ],
+      "quoi": "département d'outre-mer"
+    },
+    {
+      "mot": "مايوت",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "Mayotte"
+    },
+    {
+      "mot": "马约特",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "Mayotte"
+    },
+    {
+      "mot": "Майотта",
+      "langues": [
+        "ru"
+      ],
+      "quoi": "Mayotte"
+    },
+    {
+      "mot": "Guadeloupe",
+      "langues": [
+        "fr",
+        "en",
+        "de",
+        "it"
+      ],
+      "quoi": "département d'outre-mer"
+    },
+    {
+      "mot": "غوادلوب",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "Guadeloupe"
+    },
+    {
+      "mot": "瓜德罗普",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "Guadeloupe"
+    },
+    {
+      "mot": "Martinique",
+      "langues": [
+        "fr",
+        "en",
+        "de"
+      ],
+      "quoi": "collectivité d'outre-mer"
+    },
+    {
+      "mot": "Martinica",
+      "langues": [
+        "es",
+        "pt",
+        "it"
+      ],
+      "quoi": "Martinique"
+    },
+    {
+      "mot": "مارتينيك",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "Martinique"
+    },
+    {
+      "mot": "马提尼克",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "Martinique"
+    },
+    {
+      "mot": "Guyane française",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "collectivité d'outre-mer"
+    },
+    {
+      "mot": "French Guiana",
+      "langues": [
+        "en"
+      ],
+      "quoi": "Guyane française"
+    },
+    {
+      "mot": "Guayana Francesa",
+      "langues": [
+        "es"
+      ],
+      "quoi": "Guyane française"
+    },
+    {
+      "mot": "Guiana Francesa",
+      "langues": [
+        "pt"
+      ],
+      "quoi": "Guyane française"
+    },
+    {
+      "mot": "غويانا الفرنسية",
+      "langues": [
+        "ar"
+      ],
+      "quoi": "Guyane française"
+    },
+    {
+      "mot": "法属圭亚那",
+      "langues": [
+        "zh"
+      ],
+      "quoi": "Guyane française"
+    },
+    {
+      "mot": "Saint-Pierre-et-Miquelon",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "collectivité d'outre-mer"
+    },
+    {
+      "mot": "Wallis-et-Futuna",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "collectivité d'outre-mer"
+    },
+    {
+      "mot": "Saint-Barthélemy",
+      "langues": [
+        "fr"
+      ],
+      "quoi": "collectivité d'outre-mer"
+    }
+  ],
+  "metonymes": [
+    {
+      "mot": "Paris",
+      "langues": [
+        "*"
+      ],
+      "sens": "le gouvernement français",
+      "piege": "Paris au Texas, l'accord de Paris sur le climat, le Paris Saint-Germain, les Jeux de Paris"
+    },
+    {
+      "mot": "Élysée",
+      "langues": [
+        "fr",
+        "en",
+        "es",
+        "pt",
+        "de",
+        "it"
+      ],
+      "sens": "la présidence française",
+      "piege": "Champs-Élysées comme lieu de fête ou de course, hôtels et restaurants nommés Élysée"
+    },
+    {
+      "mot": "Matignon",
+      "langues": [
+        "fr"
+      ],
+      "sens": "le Premier ministre et ses services",
+      "piege": "Matignon est aussi une commune de Bretagne"
+    },
+    {
+      "mot": "Bercy",
+      "langues": [
+        "fr"
+      ],
+      "sens": "le ministère de l'Économie et des Finances",
+      "piege": "la salle de spectacle et de sport de Bercy"
+    }
+  ],
+  "pieges": [
+    {
+      "mot": "accord de Paris",
+      "langues": [
+        "fr"
+      ],
+      "sens": "le traité sur le climat",
+      "ecarte_si": [
+        "climat",
+        "COP",
+        "émissions",
+        "réchauffement",
+        "carbone",
+        "CO2"
+      ],
+      "garde_si": [
+        "Élysée",
+        "Matignon",
+        "gouvernement français",
+        "Assemblée nationale"
+      ]
+    },
+    {
+      "mot": "Paris Agreement",
+      "langues": [
+        "en"
+      ],
+      "sens": "le traité sur le climat",
+      "ecarte_si": [
+        "climate",
+        "emissions",
+        "COP",
+        "warming",
+        "carbon",
+        "net zero"
+      ],
+      "garde_si": [
+        "French government",
+        "Elysee",
+        "Macron government",
+        "French parliament"
+      ]
+    },
+    {
+      "mot": "Paris, Texas",
+      "langues": [
+        "en",
+        "es",
+        "pt",
+        "de"
+      ],
+      "sens": "la ville du Texas, et le film du même nom",
+      "ecarte_si": [
+        "Texas",
+        "Lamar County",
+        "sheriff",
+        "film",
+        "Wenders",
+        "Tennessee",
+        "Kentucky"
+      ],
+      "garde_si": [
+        "France",
+        "French",
+        "Seine",
+        "Elysee"
+      ]
+    },
+    {
+      "mot": "France",
+      "langues": [
+        "en",
+        "es",
+        "it",
+        "pt",
+        "de"
+      ],
+      "sens": "prénom et nom de famille",
+      "ecarte_si": [
+        "singer",
+        "actress",
+        "cantante",
+        "coach",
+        "obituary",
+        "Mrs"
+      ],
+      "garde_si": [
+        "Paris",
+        "French",
+        "Elysee",
+        "Macron",
+        "EU",
+        "Brussels"
+      ]
+    },
+    {
+      "mot": "French",
+      "langues": [
+        "en"
+      ],
+      "sens": "nom de famille, et mot des expressions comme frites ou baiser",
+      "ecarte_si": [
+        "fries",
+        "toast",
+        "kiss",
+        "bulldog",
+        "French Quarter",
+        "press",
+        "horn",
+        "French Open",
+        "Guiana"
+      ],
+      "garde_si": [
+        "France",
+        "Paris",
+        "government",
+        "minister",
+        "Elysee"
+      ]
+    },
+    {
+      "mot": "French Quarter",
+      "langues": [
+        "en"
+      ],
+      "sens": "le vieux quartier de La Nouvelle-Orléans",
+      "ecarte_si": [
+        "New Orleans",
+        "Louisiana",
+        "Bourbon Street",
+        "Mardi Gras",
+        "jazz"
+      ],
+      "garde_si": []
+    },
+    {
+      "mot": "French Polynesia",
+      "langues": [
+        "en"
+      ],
+      "sens": "la Polynésie française, territoire compté à part",
+      "ecarte_si": [
+        "Tahiti",
+        "Papeete",
+        "atoll",
+        "Bora Bora",
+        "lagoon"
+      ],
+      "garde_si": [
+        "Paris",
+        "French government",
+        "nuclear tests",
+        "overseas minister"
+      ]
+    },
+    {
+      "mot": "Francia",
+      "langues": [
+        "es",
+        "it"
+      ],
+      "sens": "prénom, nom de famille et ancien nom du royaume des Francs",
+      "ecarte_si": [
+        "Márquez",
+        "vicepresidenta",
+        "Colombia",
+        "cantante",
+        "medieval",
+        "carolingio"
+      ],
+      "garde_si": [
+        "París",
+        "Elíseo",
+        "Eliseo",
+        "Macron",
+        "francés",
+        "Bruselas"
+      ]
+    },
+    {
+      "mot": "frank",
+      "langues": [
+        "de",
+        "nl",
+        "en"
+      ],
+      "sens": "prénom, ou l'adjectif franc au sens de sincère",
+      "ecarte_si": [
+        "Mr",
+        "Anne",
+        "offen",
+        "ehrlich",
+        "speaks",
+        "talks"
+      ],
+      "garde_si": [
+        "Frankreich",
+        "Frankrijk",
+        "Paris",
+        "French"
+      ]
+    },
+    {
+      "mot": "法兰克福",
+      "langues": [
+        "zh"
+      ],
+      "sens": "Francfort, en Allemagne",
+      "ecarte_si": [
+        "德国",
+        "欧洲央行",
+        "机场",
+        "书展",
+        "股市"
+      ],
+      "garde_si": [
+        "法国",
+        "巴黎",
+        "马克龙",
+        "法国政府"
+      ]
+    },
+    {
+      "mot": "Fransa",
+      "langues": [
+        "tr",
+        "id",
+        "az"
+      ],
+      "sens": "prénom ou mot proche d'autres noms",
+      "ecarte_si": [
+        "penyanyi",
+        "şarkıcı",
+        "aktris",
+        "artis"
+      ],
+      "garde_si": [
+        "Paris",
+        "Macron",
+        "Elysee",
+        "Élysée"
+      ]
+    },
+    {
+      "mot": "Marseillaise",
+      "langues": [
+        "*"
+      ],
+      "sens": "le chant national, chanté aussi hors de France, et des clubs de pétanque",
+      "ecarte_si": [
+        "hymn",
+        "football",
+        "singing",
+        "choir",
+        "film"
+      ],
+      "garde_si": [
+        "gouvernement",
+        "Élysée",
+        "Paris",
+        "French government"
+      ]
+    },
+    {
+      "mot": "réunion",
+      "langues": [
+        "fr"
+      ],
+      "sens": "une assemblée de personnes, sans l'article La ni majuscule",
+      "ecarte_si": [
+        "ministres",
+        "comité",
+        "sommet",
+        "conseil",
+        "parents"
+      ],
+      "garde_si": [
+        "La Réunion",
+        "Saint-Denis de La Réunion",
+        "cyclone",
+        "île",
+        "Mafate"
+      ]
+    },
+    {
+      "mot": "reunión",
+      "langues": [
+        "es"
+      ],
+      "sens": "une rencontre",
+      "ecarte_si": [
+        "ministros",
+        "cumbre",
+        "comité",
+        "presidente"
+      ],
+      "garde_si": [
+        "isla",
+        "departamento francés",
+        "ciclón"
+      ]
+    },
+    {
+      "mot": "Guyane",
+      "langues": [
+        "fr"
+      ],
+      "sens": "le Guyana, pays voisin, parfois mal nommé",
+      "ecarte_si": [
+        "Georgetown",
+        "Essequibo",
+        "ExxonMobil"
+      ],
+      "garde_si": [
+        "Cayenne",
+        "Kourou",
+        "Maripasoula",
+        "orpaillage"
+      ]
+    },
+    {
+      "mot": "Saint-Martin",
+      "langues": [
+        "fr"
+      ],
+      "sens": "la partie néerlandaise, une fête ou une des nombreuses communes du même nom",
+      "ecarte_si": [
+        "Sint Maarten",
+        "Philipsburg",
+        "Belgique",
+        "fête"
+      ],
+      "garde_si": [
+        "Marigot",
+        "collectivité",
+        "Antilles françaises"
+      ]
+    }
+  ],
+  "voisins": [
+    "BE",
+    "CH",
+    "GY",
+    "MC",
+    "NC",
+    "PF",
+    "SX"
+  ],
+  "a_part": [
+    "le Tour de France",
+    "Roland-Garros et le XV de France",
+    "la cuisine et les vins français",
+    "la mode et les parfums de Paris",
+    "le Festival de Cannes",
+    "le tourisme et la tour Eiffel"
+  ]
+}

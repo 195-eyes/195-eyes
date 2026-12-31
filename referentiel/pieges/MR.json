@@ -1,0 +1,386 @@
+{
+ "code": "MR",
+ "surs": [
+  {
+   "mot": "نواكشوط",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "نواذيبو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "كيفه",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "الزويرات",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "ازويرات",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville minière, autre graphie"
+  },
+  {
+   "mot": "أطار",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville de l'Adrar"
+  },
+  {
+   "mot": "كيهيدي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ville du fleuve"
+  },
+  {
+   "mot": "Nouakchott",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Nouadhibou",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville portuaire"
+  },
+  {
+   "mot": "Zouérate",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Kaédi",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "quoi": "ville du fleuve"
+  },
+  {
+   "mot": "Chinguetti",
+   "langues": [
+    "*"
+   ],
+   "quoi": "cité historique"
+  },
+  {
+   "mot": "شنقيط",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "cité historique"
+  },
+  {
+   "mot": "Banc d'Arguin",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "parc national"
+  },
+  {
+   "mot": "SNIM",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "société minière d'État"
+  },
+  {
+   "mot": "الأوقية الموريتانية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "ouguiya",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "毛里塔尼亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Мавритания",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "מאוריטניה",
+   "langues": [
+    "he"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Moritanya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "モーリタニア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Nouakchott",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement mauritanien",
+   "piege": ""
+  },
+  {
+   "mot": "نواكشوط",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le gouvernement mauritanien",
+   "piege": ""
+  },
+  {
+   "mot": "القصر الرئاسي في نواكشوط",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Mauritius",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "l'île Maurice, au nom très proche",
+   "ecarte_si": [
+    "Port Louis",
+    "Mauritian",
+    "rupee",
+    "Indian Ocean",
+    "Chagos",
+    "Seychelles",
+    "Aapravasi Ghat",
+    "Flic en Flac"
+   ],
+   "garde_si": [
+    "Nouakchott",
+    "Mauritania",
+    "Sahel",
+    "Nouadhibou"
+   ]
+  },
+  {
+   "mot": "Mauretania",
+   "langues": [
+    "en",
+    "de",
+    "la"
+   ],
+   "sens": "province romaine antique et paquebots célèbres",
+   "ecarte_si": [
+    "Roman",
+    "liner",
+    "Cunard",
+    "Tingitana",
+    "Caesariensis",
+    "ship",
+    "shipwreck",
+    "antiquity"
+   ],
+   "garde_si": [
+    "Nouakchott",
+    "Mauritania",
+    "Mauritanie",
+    "Sahel"
+   ]
+  },
+  {
+   "mot": "maure ou mauresque",
+   "langues": [
+    "fr",
+    "es",
+    "en"
+   ],
+   "sens": "style, peuple ancien, ou restaurant",
+   "ecarte_si": [
+    "architecture",
+    "mauresque",
+    "Moorish",
+    "café maure",
+    "Alhambra",
+    "Andalusia",
+    "cocktail"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "موريشيوس وموريتانيا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "confusion avec موريشيوس, l'île Maurice",
+   "ecarte_si": [
+    "موريشيوس",
+    "بورت لويس",
+    "المحيط الهندي",
+    "تشاغوس",
+    "سيشل"
+   ],
+   "garde_si": [
+    "نواكشوط",
+    "موريتانيا",
+    "الساحل",
+    "نواذيبو"
+   ]
+  },
+  {
+   "mot": "Atar",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "mot et patronyme",
+   "ecarte_si": [
+    "Atari",
+    "console",
+    "Hapoel",
+    "Attar",
+    "perfume",
+    "atar de rosas"
+   ],
+   "garde_si": [
+    "Mauritania",
+    "Adrar",
+    "Nouakchott",
+    "Chinguetti"
+   ]
+  },
+  {
+   "mot": "Rosso",
+   "langues": [
+    "it",
+    "fr",
+    "es"
+   ],
+   "sens": "mot italien pour rouge, patronyme et ville mauritanienne",
+   "ecarte_si": [
+    "Valentino",
+    "Ferrari",
+    "vino",
+    "Stella Rossa",
+    "Rosso Corsa",
+    "Moncton",
+    "cartellino rosso"
+   ],
+   "garde_si": [
+    "Mauritanie",
+    "fleuve Sénégal",
+    "Nouakchott",
+    "bac de Rosso"
+   ]
+  },
+  {
+   "mot": "Nema",
+   "langues": [
+    "es",
+    "en",
+    "tr"
+   ],
+   "sens": "prénom, mot espagnol proche et Nemo",
+   "ecarte_si": [
+    "Finding Nemo",
+    "enzyme",
+    "nematode",
+    "Neema",
+    "Néma prénom",
+    "actrice"
+   ],
+   "garde_si": [
+    "Mauritanie",
+    "Mauritania",
+    "Hodh",
+    "Bassikounou"
+   ]
+  },
+  {
+   "mot": "Adrar",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "ville d'Algérie et région au nom berbère de montagne",
+   "ecarte_si": [
+    "Algérie",
+    "Algeria",
+    "wilaya d'Adrar",
+    "Timimoun",
+    "Maroc",
+    "massif des Ifoghas"
+   ],
+   "garde_si": [
+    "Mauritanie",
+    "Atar",
+    "Chinguetti",
+    "Mauritania"
+   ]
+  }
+ ],
+ "voisins": [
+  "SN",
+  "ML",
+  "DZ",
+  "EH",
+  "MA",
+  "MU"
+ ],
+ "a_part": [
+  "les départs de migrants vus seulement depuis l'arrivée aux Canaries",
+  "le sport, en particulier la sélection de football",
+  "les bibliothèques anciennes et le tourisme"
+ ]
+}

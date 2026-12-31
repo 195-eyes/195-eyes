@@ -1,0 +1,478 @@
+{
+ "code": "ML",
+ "surs": [
+  {
+   "mot": "Bamako",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kidal",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Mopti",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville du centre"
+  },
+  {
+   "mot": "Ségou",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sikasso",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du sud"
+  },
+  {
+   "mot": "Koulikoro",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bandiagara",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville et falaises du pays dogon"
+  },
+  {
+   "mot": "Djenné",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "ville à la grande mosquée"
+  },
+  {
+   "mot": "Taoudéni",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "région saharienne"
+  },
+  {
+   "mot": "Aguelhok",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Tessalit",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Azawad",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "de"
+   ],
+   "quoi": "nom donné au nord du Mali"
+  },
+  {
+   "mot": "Fekola",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "mine d'or"
+  },
+  {
+   "mot": "Loulo-Gounkoto",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "complexe minier aurifère"
+  },
+  {
+   "mot": "باماكو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Bamako"
+  },
+  {
+   "mot": "كيدال",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Kidal"
+  },
+  {
+   "mot": "巴马科",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Bamako"
+  },
+  {
+   "mot": "马里共和国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le pays"
+  },
+  {
+   "mot": "Бамако",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Bamako"
+  },
+  {
+   "mot": "Кидаль",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Kidal"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Bamako",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement malien",
+   "piege": "La convention de Bamako (déchets) n'a rien à voir avec le gouvernement."
+  },
+  {
+   "mot": "Koulouba",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence malienne",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "mali",
+   "langues": [
+    "sr",
+    "hr",
+    "bs",
+    "sl",
+    "pl",
+    "cs",
+    "sk"
+   ],
+   "sens": "petit ou petits en langues slaves",
+   "ecarte_si": [
+    "mali broj",
+    "mali biznis",
+    "mali gradovi",
+    "djeca",
+    "deca",
+    "zmaj",
+    "poduzetnici",
+    "Lošinj"
+   ],
+   "garde_si": [
+    "Bamako",
+    "Afriki",
+    "Africi",
+    "Sahel",
+    "hunta"
+   ]
+  },
+  {
+   "mot": "mali",
+   "langues": [
+    "tr"
+   ],
+   "sens": "financier ou fiscal en turc",
+   "ecarte_si": [
+    "kriz",
+    "yıl",
+    "müşavir",
+    "piyasalar",
+    "disiplin",
+    "tablo",
+    "destek",
+    "politika"
+   ],
+   "garde_si": [
+    "Bamako",
+    "cunta",
+    "Afrika",
+    "Sahel"
+   ]
+  },
+  {
+   "mot": "مالي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "financier (mālī), ou « mon argent »",
+   "ecarte_si": [
+    "دعم",
+    "الدعم المالي",
+    "عجز",
+    "فساد",
+    "سوق",
+    "القطاع المالي",
+    "غرامة",
+    "تمويل"
+   ],
+   "garde_si": [
+    "باماكو",
+    "الساحل",
+    "المجلس العسكري",
+    "أزواد",
+    "دولة مالي"
+   ]
+  },
+  {
+   "mot": "mali",
+   "langues": [
+    "it",
+    "sq"
+   ],
+   "sens": "les maux en italien, la montagne en albanais",
+   "ecarte_si": [
+    "mali di stagione",
+    "estremi rimedi",
+    "mal di",
+    "Mali i Zi",
+    "Dajti"
+   ],
+   "garde_si": [
+    "Bamako",
+    "Sahel",
+    "giunta",
+    "junta"
+   ]
+  },
+  {
+   "mot": "Mali",
+   "langues": [
+    "*"
+   ],
+   "sens": "prénom ou nom de famille courant",
+   "ecarte_si": [
+    "actrice",
+    "singer",
+    "album",
+    "Thai",
+    "wedding",
+    "chanteuse"
+   ],
+   "garde_si": [
+    "Bamako",
+    "Sahel",
+    "junte",
+    "junta",
+    "army"
+   ]
+  },
+  {
+   "mot": "Mali Lošinj",
+   "langues": [
+    "hr",
+    "de",
+    "it",
+    "en"
+   ],
+   "sens": "ville et île de Croatie",
+   "ecarte_si": [
+    "Lošinj",
+    "Losinj",
+    "Croatia",
+    "Kroatien",
+    "Adriatic",
+    "otok"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Mali",
+   "langues": [
+    "fr"
+   ],
+   "sens": "préfecture et ville du même nom en Guinée",
+   "ecarte_si": [
+    "Labé",
+    "Fouta",
+    "préfecture de Mali",
+    "Guinée",
+    "sous-préfet"
+   ],
+   "garde_si": [
+    "Bamako",
+    "malien",
+    "Sahel",
+    "Goïta"
+   ]
+  },
+  {
+   "mot": "Somali",
+   "langues": [
+    "*"
+   ],
+   "sens": "la Somalie et ses habitants",
+   "ecarte_si": [
+    "Mogadishu",
+    "Shabaab",
+    "pirate",
+    "Somalia",
+    "Minnesota",
+    "Somaliland"
+   ],
+   "garde_si": [
+    "Bamako",
+    "Sahel",
+    "Kidal",
+    "JNIM"
+   ]
+  },
+  {
+   "mot": "Timbuktu",
+   "langues": [
+    "en",
+    "de",
+    "es"
+   ],
+   "sens": "image d'un bout du monde, titre de film ou de roman, marque",
+   "ecarte_si": [
+    "from here to",
+    "bags",
+    "film",
+    "novel",
+    "Auster",
+    "Sissako"
+   ],
+   "garde_si": [
+    "Mali",
+    "jihadists",
+    "Sahel",
+    "Bamako",
+    "manuscripts"
+   ]
+  },
+  {
+   "mot": "Gao",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille chinois très courant",
+   "ecarte_si": [
+    "professor",
+    "China",
+    "Chinese",
+    "Beijing",
+    "university",
+    "高"
+   ],
+   "garde_si": [
+    "Mali",
+    "Sahel",
+    "Niger River",
+    "jihadist",
+    "Kidal"
+   ]
+  },
+  {
+   "mot": "马里",
+   "langues": [
+    "zh"
+   ],
+   "sens": "syllabes de noms étrangers (Mario, Marie, Mariupol, Mariana)",
+   "ecarte_si": [
+    "马里奥",
+    "马里兰",
+    "马里亚纳",
+    "马里乌波尔",
+    "圣马力诺",
+    "马里斯"
+   ],
+   "garde_si": [
+    "巴马科",
+    "萨赫勒",
+    "军政府",
+    "非洲"
+   ]
+  },
+  {
+   "mot": "Мали",
+   "langues": [
+    "ru",
+    "bg",
+    "sr"
+   ],
+   "sens": "petit en bulgare et serbe, ou conjonction « si » en bulgare",
+   "ecarte_si": [
+    "дали",
+    "мали градови",
+    "мали бизнис",
+    "деца",
+    "малко"
+   ],
+   "garde_si": [
+    "Бамако",
+    "Африке",
+    "Сахель",
+    "хунта"
+   ]
+  }
+ ],
+ "voisins": [
+  "SN",
+  "MR",
+  "DZ",
+  "NE",
+  "BF",
+  "CI",
+  "GN",
+  "SO"
+ ],
+ "a_part": [
+  "la musique (kora, blues du désert)",
+  "l'architecture de terre",
+  "le pays dogon comme destination",
+  "les Aigles du Mali",
+  "les manuscrits anciens"
+ ]
+}

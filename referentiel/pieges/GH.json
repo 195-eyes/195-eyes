@@ -1,0 +1,389 @@
+{
+ "code": "GH",
+ "surs": [
+  {
+   "mot": "Accra",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kumasi",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "deuxième ville"
+  },
+  {
+   "mot": "Takoradi",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "port pétrolier"
+  },
+  {
+   "mot": "Obuasi",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville aurifère"
+  },
+  {
+   "mot": "Koforidua",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sunyani",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bolgatanga",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Techiman",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Akosombo",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "barrage"
+  },
+  {
+   "mot": "Ashaiman",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville du grand Accra"
+  },
+  {
+   "mot": "Winneba",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville côtière"
+  },
+  {
+   "mot": "Kasoa",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cocobod",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "office public du cacao"
+  },
+  {
+   "mot": "Ghanaian",
+   "langues": [
+    "en"
+   ],
+   "quoi": "adjectif"
+  },
+  {
+   "mot": "أكرا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Accra"
+  },
+  {
+   "mot": "加纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "阿克拉",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Accra"
+  },
+  {
+   "mot": "Аккра",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Accra"
+  },
+  {
+   "mot": "Кумаси",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Kumasi"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Accra",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement ghanéen",
+   "piege": "« Accra » désigne aussi des réunions internationales tenues dans la ville."
+  },
+  {
+   "mot": "Jubilee House",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence ghanéenne",
+   "piege": "Des bâtiments britanniques portent ce nom."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Gana",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "gagne, du verbe ganar (le nom portugais du pays est le même mot)",
+   "ecarte_si": [
+    "gana el",
+    "gana a",
+    "partido",
+    "elecciones",
+    "premio",
+    "ganha",
+    "quién gana",
+    "loteria"
+   ],
+   "garde_si": [
+    "Acra",
+    "Accra",
+    "Kumasi",
+    "ganês",
+    "ghanés"
+   ]
+  },
+  {
+   "mot": "tamale",
+   "langues": [
+    "en",
+    "es"
+   ],
+   "sens": "le plat mexicain, Tamale est aussi une ville ghanéenne",
+   "ecarte_si": [
+    "recipe",
+    "Mexican",
+    "masa",
+    "food",
+    "restaurant",
+    "Christmas",
+    "receta"
+   ],
+   "garde_si": [
+    "Ghana",
+    "Northern Region",
+    "Ya-Na",
+    "Dagbon"
+   ]
+  },
+  {
+   "mot": "Tema",
+   "langues": [
+    "es",
+    "pt",
+    "it",
+    "tr",
+    "id"
+   ],
+   "sens": "thème ou sujet, Tema est aussi le port du Ghana",
+   "ecarte_si": [
+    "el tema",
+    "o tema",
+    "del giorno",
+    "tema utama",
+    "hakkında",
+    "debate"
+   ],
+   "garde_si": [
+    "Ghana",
+    "port",
+    "harbour",
+    "Accra",
+    "refinery"
+   ]
+  },
+  {
+   "mot": "Guyana",
+   "langues": [
+    "*"
+   ],
+   "sens": "la Guyana d'Amérique du Sud",
+   "ecarte_si": [
+    "Georgetown",
+    "Essequibo",
+    "Venezuela",
+    "Exxon",
+    "Caribbean",
+    "CARICOM"
+   ],
+   "garde_si": [
+    "Accra",
+    "Ghana",
+    "Kumasi",
+    "ECOWAS"
+   ]
+  },
+  {
+   "mot": "Ashanti",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "sens": "chanteuse, prénom ou nom de marque, aussi région du Ghana",
+   "ecarte_si": [
+    "singer",
+    "Nelly",
+    "album",
+    "R&B",
+    "baby",
+    "concert"
+   ],
+   "garde_si": [
+    "Kumasi",
+    "Asantehene",
+    "Region",
+    "Ghana"
+   ]
+  },
+  {
+   "mot": "Gold Coast",
+   "langues": [
+    "en"
+   ],
+   "sens": "ville australienne ou quartier de Chicago, ancien nom du pays",
+   "ecarte_si": [
+    "Queensland",
+    "Australia",
+    "Chicago",
+    "Titans",
+    "Suns",
+    "Brisbane"
+   ],
+   "garde_si": [
+    "colonial",
+    "Ghana",
+    "independence",
+    "Accra"
+   ]
+  },
+  {
+   "mot": "cedi",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la monnaie, mot qui existe aussi en italien et en polonais",
+   "ecarte_si": [
+    "cedi il passo",
+    "cedere",
+    "Polish",
+    "ti cedi",
+    "cedi alla"
+   ],
+   "garde_si": [
+    "Ghana",
+    "Bank of Ghana",
+    "exchange rate",
+    "depreciation"
+   ]
+  },
+  {
+   "mot": "Cape Coast",
+   "langues": [
+    "en"
+   ],
+   "sens": "à ne pas confondre avec d'autres caps côtiers",
+   "ecarte_si": [
+    "Cape Cod",
+    "Cape Town",
+    "Space Coast",
+    "Cape Canaveral",
+    "South Africa"
+   ],
+   "garde_si": [
+    "Ghana",
+    "castle",
+    "Central Region",
+    "slave trade"
+   ]
+  },
+  {
+   "mot": "Ghani",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille et prénom",
+   "ecarte_si": [
+    "Afghan",
+    "Kabul",
+    "Ashraf",
+    "actor",
+    "Malaysia",
+    "minister Abdul"
+   ],
+   "garde_si": [
+    "Accra",
+    "Ghana",
+    "Kumasi",
+    "cocoa"
+   ]
+  }
+ ],
+ "voisins": [
+  "CI",
+  "BF",
+  "TG",
+  "GY"
+ ],
+ "a_part": [
+  "les Black Stars",
+  "le highlife et l'afrobeats",
+  "le jollof",
+  "le tourisme mémoriel dans les forts",
+  "le kente"
+ ]
+}

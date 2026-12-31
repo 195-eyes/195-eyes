@@ -1,0 +1,355 @@
+{
+ "code": "BA",
+ "surs": [
+  {
+   "mot": "Sarajevo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Сарајево",
+   "langues": [
+    "sr",
+    "mk"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Сараево",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Saraybosna",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Sarajewo",
+   "langues": [
+    "de",
+    "pl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "سراييفو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "萨拉热窝",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Banja Luka",
+   "langues": [
+    "*"
+   ],
+   "quoi": "principale ville de la République serbe de Bosnie"
+  },
+  {
+   "mot": "Mostar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville d'Herzégovine"
+  },
+  {
+   "mot": "Tuzla Canton",
+   "langues": [
+    "en"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Zenica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville industrielle"
+  },
+  {
+   "mot": "Bihać",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Brčko",
+   "langues": [
+    "*"
+   ],
+   "quoi": "district"
+  },
+  {
+   "mot": "Srebrenica",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville, lieu du génocide de 1995"
+  },
+  {
+   "mot": "Republika Srpska",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entité serbe du pays"
+  },
+  {
+   "mot": "Republique serbe de Bosnie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "entité serbe du pays"
+  },
+  {
+   "mot": "BiH",
+   "langues": [
+    "bs",
+    "hr",
+    "sr",
+    "en"
+   ],
+   "quoi": "sigle du pays"
+  },
+  {
+   "mot": "Bosna i Hercegovina",
+   "langues": [
+    "bs",
+    "hr"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Босния",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "البوسنة",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "波黑",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom abrégé du pays"
+  },
+  {
+   "mot": "Elektroprivreda BiH",
+   "langues": [
+    "bs",
+    "en"
+   ],
+   "quoi": "entreprise publique d'électricité"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Sarajevo",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement central bosnien",
+   "piege": "Souvent cité pour l'histoire de 1914 ou de 1984."
+  },
+  {
+   "mot": "Banja Luka",
+   "langues": [
+    "*"
+   ],
+   "sens": "les autorités de la République serbe de Bosnie",
+   "piege": "Ce n'est pas le gouvernement central."
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Sarajevo 1914",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'attentat de 1914, le siège ou les Jeux de 1984 cités comme souvenir, le festival",
+   "ecarte_si": [
+    "1914",
+    "centenaire",
+    "World War I",
+    "archduke",
+    "1984",
+    "Olympics",
+    "Sarajevo Rose"
+   ],
+   "garde_si": [
+    "Bosnia",
+    "EUFOR",
+    "High Representative",
+    "Sarajevo"
+   ]
+  },
+  {
+   "mot": "Bosna",
+   "langues": [
+    "tr",
+    "sr",
+    "bs"
+   ],
+   "sens": "le club de basket Bosna, des rues et des quartiers turcs",
+   "ecarte_si": [
+    "Bosna Bulvarı",
+    "Konya",
+    "mahallesi",
+    "basketball",
+    "match",
+    "sokak"
+   ],
+   "garde_si": [
+    "Saraybosna",
+    "Hersek",
+    "Bosna-Hersek",
+    "Sarajevo"
+   ]
+  },
+  {
+   "mot": "Bosnian pine",
+   "langues": [
+    "en",
+    "de",
+    "*"
+   ],
+   "sens": "arbre, chien ou cheval dits de Bosnie",
+   "ecarte_si": [
+    "tree",
+    "pine",
+    "horse",
+    "hound",
+    "garden"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Herzegovina",
+   "langues": [
+    "*"
+   ],
+   "sens": "la région d'Herzégovine employée en histoire ou en vin, à vérifier sinon",
+   "ecarte_si": [
+    "wine",
+    "Zilavka",
+    "history",
+    "Ottoman",
+    "pèlerinage"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Medjugorje",
+   "langues": [
+    "*"
+   ],
+   "sens": "pèlerinage catholique, sujet religieux plutôt que national",
+   "ecarte_si": [
+    "apparitions",
+    "Vierge",
+    "pilgrims",
+    "Vatican",
+    "message",
+    "voyante"
+   ],
+   "garde_si": [
+    "gouvernement",
+    "police",
+    "Mostar",
+    "élection"
+   ]
+  },
+  {
+   "mot": "Boston",
+   "langues": [
+    "es",
+    "*"
+   ],
+   "sens": "ressemblance avec Bosnia dans les textes mal lus, et la race Boston",
+   "ecarte_si": [
+    "Massachusetts",
+    "Celtics",
+    "Red Sox",
+    "terrier"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Srpska",
+   "langues": [
+    "sr",
+    "hr"
+   ],
+   "sens": "adjectif « serbe » au féminin, souvent pour la Serbie ou une Église",
+   "ecarte_si": [
+    "pravoslavna crkva",
+    "Liga",
+    "akademija",
+    "Beograd",
+    "napredna stranka"
+   ],
+   "garde_si": [
+    "Banja Luka",
+    "entitet",
+    "BiH",
+    "Sarajevo"
+   ]
+  },
+  {
+   "mot": "Bosniaks",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "les Bosniaques du Sandjak serbe ou du Monténégro",
+   "ecarte_si": [
+    "Sandzak",
+    "Novi Pazar",
+    "Montenegro",
+    "Serbia",
+    "minority"
+   ],
+   "garde_si": [
+    "Sarajevo",
+    "Bosnia",
+    "Federation",
+    "Banja Luka"
+   ]
+  }
+ ],
+ "voisins": [
+  "RS",
+  "HR",
+  "ME"
+ ],
+ "a_part": [
+  "le football bosnien",
+  "le festival du film de Sarajevo",
+  "le pèlerinage de Medjugorje",
+  "le pont de Mostar et les plongeurs",
+  "les commémorations de 1914"
+ ]
+}

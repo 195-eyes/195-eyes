@@ -1,0 +1,404 @@
+{
+ "code": "HR",
+ "surs": [
+  {
+   "mot": "Hrvatska",
+   "langues": [
+    "hr",
+    "bs",
+    "sr"
+   ],
+   "quoi": "le pays en croate"
+  },
+  {
+   "mot": "Zagreb",
+   "langues": [
+    "*"
+   ],
+   "quoi": "la capitale"
+  },
+  {
+   "mot": "Luka Rijeka",
+   "langues": [
+    "hr",
+    "en"
+   ],
+   "quoi": "société du port"
+  },
+  {
+   "mot": "Osijek",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Slavonie"
+  },
+  {
+   "mot": "Zadar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville de Dalmatie"
+  },
+  {
+   "mot": "Dubrovnik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Šibenik",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Pulska arena",
+   "langues": [
+    "hr"
+   ],
+   "quoi": "amphithéâtre d'Istrie"
+  },
+  {
+   "mot": "Vukovar",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Slavonija",
+   "langues": [
+    "hr"
+   ],
+   "quoi": "région de l'est|slovenski"
+  },
+  {
+   "mot": "Pelješac",
+   "langues": [
+    "*"
+   ],
+   "quoi": "presqu'île et pont"
+  },
+  {
+   "mot": "Hrvatski sabor",
+   "langues": [
+    "hr"
+   ],
+   "quoi": "le Parlement"
+  },
+  {
+   "mot": "Hrvatska narodna banka",
+   "langues": [
+    "hr"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Domovinski pokret",
+   "langues": [
+    "hr"
+   ],
+   "quoi": "parti Mouvement pour la patrie"
+  },
+  {
+   "mot": "Hrvatska elektroprivreda",
+   "langues": [
+    "hr"
+   ],
+   "quoi": "électricien public"
+  },
+  {
+   "mot": "Janaf",
+   "langues": [
+    "hr",
+    "en"
+   ],
+   "quoi": "oléoduc public"
+  },
+  {
+   "mot": "Хорватия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "克罗地亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "كرواتيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Κροατία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Hırvatistan",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Chorwacja",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Kroasia",
+   "langues": [
+    "id"
+   ],
+   "quoi": "le nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Zagreb",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement croate",
+   "piege": ""
+  },
+  {
+   "mot": "Banski dvori",
+   "langues": [
+    "hr",
+    "sr"
+   ],
+   "sens": "le gouvernement",
+   "piege": ""
+  },
+  {
+   "mot": "Pantovčak",
+   "langues": [
+    "hr",
+    "sr"
+   ],
+   "sens": "la présidence",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "cravate",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le vêtement, dont le nom vient des Croates",
+   "ecarte_si": [
+    "costume",
+    "chemise",
+    "nœud",
+    "mode",
+    "porter",
+    "soie"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Dalmatian",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "sens": "le chien dalmatien",
+   "ecarte_si": [
+    "puppy",
+    "dog",
+    "chiot",
+    "chien",
+    "101",
+    "breeder"
+   ],
+   "garde_si": [
+    "Croatia",
+    "Split",
+    "Zagreb",
+    "Adriatic"
+   ]
+  },
+  {
+   "mot": "Split",
+   "langues": [
+    "en",
+    "*"
+   ],
+   "sens": "« séparation », « partage » : seul le contexte désigne la ville",
+   "ecarte_si": [
+    "stock split",
+    "lip-sync",
+    "split decision",
+    "couple",
+    "shares",
+    "split from"
+   ],
+   "garde_si": [
+    "Croatia",
+    "Croatian",
+    "Dalmatia",
+    "Adriatic",
+    "Hajduk"
+   ]
+  },
+  {
+   "mot": "Pula",
+   "langues": [
+    "tn",
+    "en"
+   ],
+   "sens": "la monnaie du Botswana et un mot grossier en roumain",
+   "ecarte_si": [
+    "Botswana",
+    "Gaborone",
+    "pula exchange",
+    "BWP",
+    "debswana",
+    "millions de pula"
+   ],
+   "garde_si": [
+    "Croatia",
+    "Istria",
+    "arena",
+    "Pola"
+   ]
+  },
+  {
+   "mot": "Rijeka",
+   "langues": [
+    "sr",
+    "bs"
+   ],
+   "sens": "« rivière », et de nombreux villages des Balkans",
+   "ecarte_si": [
+    "Crna rijeka",
+    "obala rijeke",
+    "poplava",
+    "Bosna",
+    "Crnojevića",
+    "vodostaj"
+   ],
+   "garde_si": [
+    "Hrvatska",
+    "Kvarner",
+    "luka Rijeka",
+    "Primorje"
+   ]
+  },
+  {
+   "mot": "Krawatte",
+   "langues": [
+    "de"
+   ],
+   "sens": "« cravate » en allemand, proche de « Kroate »",
+   "ecarte_si": [
+    "Anzug",
+    "Hemd",
+    "Krawattenknoten",
+    "Mode",
+    "tragen",
+    "Seide"
+   ],
+   "garde_si": [
+    "Zagreb",
+    "Kroatien",
+    "kroatisch",
+    "Sabor"
+   ]
+  },
+  {
+   "mot": "White Croatia",
+   "langues": [
+    "en"
+   ],
+   "sens": "région historique ancienne hors du pays actuel",
+   "ecarte_si": [
+    "medieval",
+    "tribe",
+    "Poland",
+    "Ukraine",
+    "archaeology",
+    "Slavs"
+   ],
+   "garde_si": [
+    "Zagreb",
+    "Sabor",
+    "government",
+    "European Union"
+   ]
+  },
+  {
+   "mot": "kuna",
+   "langues": [
+    "*"
+   ],
+   "sens": "l'ancienne monnaie, un peuple du Panama et un titre amérindien",
+   "ecarte_si": [
+    "Panama",
+    "Guna Yala",
+    "indígenas",
+    "Idaho",
+    "city of Kuna",
+    "fouine"
+   ],
+   "garde_si": [
+    "Hrvatska",
+    "Zagreb",
+    "euro",
+    "Croatia"
+   ]
+  },
+  {
+   "mot": "Croatan",
+   "langues": [
+    "en"
+   ],
+   "sens": "forêt et détroit de Caroline du Nord",
+   "ecarte_si": [
+    "North Carolina",
+    "National Forest",
+    "Roanoke",
+    "Outer Banks",
+    "Sound",
+    "Highway"
+   ],
+   "garde_si": [
+    "Croatia",
+    "Zagreb",
+    "Croatian",
+    "Adriatic"
+   ]
+  }
+ ],
+ "voisins": [
+  "SI",
+  "RS",
+  "BA",
+  "ME"
+ ],
+ "a_part": [
+  "le football, le handball, le water-polo et le tennis",
+  "les vacances sur la côte, les plages et les îles",
+  "les tournages de séries à Dubrovnik",
+  "la cuisine, l'huile d'olive et les truffes",
+  "les festivals d'été"
+ ]
+}

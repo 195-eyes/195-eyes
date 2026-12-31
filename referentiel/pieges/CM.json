@@ -1,0 +1,412 @@
+{
+ "code": "CM",
+ "surs": [
+  {
+   "mot": "Yaoundé",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Douala",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "quoi": "capitale économique"
+  },
+  {
+   "mot": "Garoua",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville du nord"
+  },
+  {
+   "mot": "Maroua",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'Extrême-Nord"
+  },
+  {
+   "mot": "Bamenda",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville anglophone"
+  },
+  {
+   "mot": "Bafoussam",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'Ouest"
+  },
+  {
+   "mot": "Ngaoundéré",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville de l'Adamaoua"
+  },
+  {
+   "mot": "Bertoua",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville de l'Est"
+  },
+  {
+   "mot": "Ebolowa",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville du Sud"
+  },
+  {
+   "mot": "Kribi",
+   "langues": [
+    "fr",
+    "en",
+    "es"
+   ],
+   "quoi": "port en eau profonde"
+  },
+  {
+   "mot": "Buea",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville du Sud-Ouest"
+  },
+  {
+   "mot": "Nkongsamba",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "SONARA",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "raffinerie publique"
+  },
+  {
+   "mot": "Camtel",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "opérateur public"
+  },
+  {
+   "mot": "ELECAM",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "organe électoral"
+  },
+  {
+   "mot": "Ambazonia",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "nom donné par les séparatistes anglophones"
+  },
+  {
+   "mot": "ياوندي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Yaoundé"
+  },
+  {
+   "mot": "雅温得",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Yaoundé"
+  },
+  {
+   "mot": "喀麦隆",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom chinois du pays"
+  },
+  {
+   "mot": "Яунде",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Yaoundé"
+  },
+  {
+   "mot": "Камерун",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nom russe du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Yaoundé",
+   "langues": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de"
+   ],
+   "sens": "le gouvernement camerounais",
+   "piege": ""
+  },
+  {
+   "mot": "Etoudi",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "sens": "le palais présidentiel",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "camarões",
+   "langues": [
+    "pt"
+   ],
+   "sens": "crevettes (c'est aussi le nom portugais du pays)",
+   "ecarte_si": [
+    "receita",
+    "frutos do mar",
+    "pesca de",
+    "quilo",
+    "prato",
+    "alho",
+    "cultivo",
+    "restaurante"
+   ],
+   "garde_si": [
+    "Iaundé",
+    "Yaoundé",
+    "Biya",
+    "camaronês",
+    "Duala"
+   ]
+  },
+  {
+   "mot": "camarón",
+   "langues": [
+    "es"
+   ],
+   "sens": "crevette, et surnom d'un chanteur de flamenco",
+   "ecarte_si": [
+    "receta",
+    "de la Isla",
+    "flamenco",
+    "pesca",
+    "acuicultura",
+    "Ecuador",
+    "exportación"
+   ],
+   "garde_si": [
+    "Camerún",
+    "Yaundé",
+    "Biya",
+    "camerunés"
+   ]
+  },
+  {
+   "mot": "Cameron",
+   "langues": [
+    "*"
+   ],
+   "sens": "nom de famille et prénom courant",
+   "ecarte_si": [
+    "David",
+    "James",
+    "Diaz",
+    "director",
+    "Avatar",
+    "former PM",
+    "Highlands"
+   ],
+   "garde_si": [
+    "Cameroon",
+    "Yaoundé",
+    "Douala",
+    "Biya"
+   ]
+  },
+  {
+   "mot": "Cameron Highlands",
+   "langues": [
+    "en",
+    "ms"
+   ],
+   "sens": "région de Malaisie",
+   "ecarte_si": [
+    "Malaysia",
+    "Pahang",
+    "tea",
+    "landslide",
+    "Genting"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Camerone",
+   "langues": [
+    "fr",
+    "it",
+    "es"
+   ],
+   "sens": "bataille de la Légion étrangère au Mexique, ou grande salle en italien",
+   "ecarte_si": [
+    "Légion",
+    "Aubagne",
+    "Mexique",
+    "légionnaires",
+    "commémoration"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Kamerun",
+   "langues": [
+    "pl",
+    "tr",
+    "id"
+   ],
+   "sens": "aussi un quartier, un terme de football polonais et des lieux",
+   "ecarte_si": [
+    "Kameruńska",
+    "dzielnica",
+    "osiedle",
+    "restoran",
+    "Gdańsk Kamerun"
+   ],
+   "garde_si": [
+    "Jaunde",
+    "Yaoundé",
+    "Biya",
+    "Afryce"
+   ]
+  },
+  {
+   "mot": "camera",
+   "langues": [
+    "en",
+    "it"
+   ],
+   "sens": "appareil photo ou chambre des députés",
+   "ecarte_si": [
+    "Camera dei deputati",
+    "video",
+    "CCTV",
+    "lens",
+    "fotocamera",
+    "deputati"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "Cameroon sheep",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "sens": "race de mouton",
+   "ecarte_si": [
+    "sheep",
+    "Schaf",
+    "Kamerunschaf",
+    "zoo",
+    "farm",
+    "breed"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "الكاميرا",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la caméra, proche à l'écrit du nom du pays",
+   "ecarte_si": [
+    "تصوير",
+    "فيديو",
+    "مراقبة",
+    "عدسة",
+    "هاتف"
+   ],
+   "garde_si": [
+    "الكاميرون",
+    "ياوندي",
+    "بيا",
+    "دوالا"
+   ]
+  },
+  {
+   "mot": "Limbe",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "ville du Cameroun, mais aussi du Malawi et d'Haïti",
+   "ecarte_si": [
+    "Malawi",
+    "Blantyre",
+    "Haiti",
+    "Cap-Haïtien",
+    "Limbe Leaf"
+   ],
+   "garde_si": [
+    "Cameroon",
+    "Fako",
+    "SONARA",
+    "Buea"
+   ]
+  }
+ ],
+ "voisins": [
+  "NG",
+  "TD",
+  "CF",
+  "CG",
+  "GA",
+  "GQ"
+ ],
+ "a_part": [
+  "les Lions indomptables",
+  "le makossa et le bikutsi",
+  "le ndolé",
+  "la course du mont Cameroun",
+  "les joueurs camerounais dans les clubs étrangers"
+ ]
+}

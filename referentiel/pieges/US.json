@@ -1,0 +1,523 @@
+{
+ "code": "US",
+ "surs": [
+  {
+   "mot": "Federal Reserve",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Pentagon",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "ministère de la Défense"
+  },
+  {
+   "mot": "Пентагон",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ministère de la Défense"
+  },
+  {
+   "mot": "البنتاغون",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "ministère de la Défense"
+  },
+  {
+   "mot": "五角大楼",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "ministère de la Défense"
+  },
+  {
+   "mot": "美联储",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "ФРС",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "FBI",
+   "langues": [
+    "*"
+   ],
+   "quoi": "police fédérale"
+  },
+  {
+   "mot": "CIA",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "pt",
+    "it"
+   ],
+   "quoi": "agence de renseignement"
+  },
+  {
+   "mot": "Medicaid",
+   "langues": [
+    "en"
+   ],
+   "quoi": "assurance santé publique"
+  },
+  {
+   "mot": "Wall Street",
+   "langues": [
+    "*"
+   ],
+   "quoi": "place financière de New York"
+  },
+  {
+   "mot": "Nasdaq",
+   "langues": [
+    "*"
+   ],
+   "quoi": "marché boursier"
+  },
+  {
+   "mot": "Silicon Valley",
+   "langues": [
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "quoi": "région des entreprises technologiques"
+  },
+  {
+   "mot": "Massachusetts",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Pennsylvania",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Wisconsin",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Michigan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Chicago",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grande ville"
+  },
+  {
+   "mot": "米国",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "美国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "США",
+   "langues": [
+    "ru",
+    "uk",
+    "bg"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "Amerika Serikat",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "الكونغرس الأمريكي",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parlement"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Washington",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement des États-Unis",
+   "piege": "aussi un État du nord-ouest et une ville d'Angleterre près de Sunderland"
+  },
+  {
+   "mot": "White House",
+   "langues": [
+    "en"
+   ],
+   "sens": "la présidence américaine",
+   "piege": "d'autres maisons blanches existent, dont des bâtiments et des hôtels"
+  },
+  {
+   "mot": "Maison-Blanche",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la présidence américaine",
+   "piege": "aussi une station de métro et des quartiers en France et en Algérie"
+  },
+  {
+   "mot": "البيت الأبيض",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la présidence américaine",
+   "piege": ""
+  },
+  {
+   "mot": "Белый дом",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la présidence américaine",
+   "piege": "désigne aussi le siège du gouvernement russe"
+  },
+  {
+   "mot": "Capitol Hill",
+   "langues": [
+    "en"
+   ],
+   "sens": "le Congrès américain",
+   "piege": "aussi un quartier de Seattle"
+  },
+  {
+   "mot": "Foggy Bottom",
+   "langues": [
+    "en"
+   ],
+   "sens": "le département d'État",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "US",
+   "langues": [
+    "en"
+   ],
+   "sens": "sigle ambigu avec le pronom anglais « us » dans les titres en majuscules",
+   "ecarte_si": [
+    "join us",
+    "tell us",
+    "let us",
+    "gives us",
+    "about us",
+    "with us"
+   ],
+   "garde_si": [
+    "Washington",
+    "Congress",
+    "tariffs",
+    "Pentagon",
+    "Senate"
+   ]
+  },
+  {
+   "mot": "us",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "pronom « nous » en anglais, abréviation d'usage dans d'autres langues",
+   "ecarte_si": [
+    "help us",
+    "for us",
+    "show us",
+    "join us"
+   ],
+   "garde_si": []
+  },
+  {
+   "mot": "America",
+   "langues": [
+    "en",
+    "it",
+    "es",
+    "pt"
+   ],
+   "sens": "le continent entier, Amérique latine comprise",
+   "ecarte_si": [
+    "Latin America",
+    "South America",
+    "Central America",
+    "Copa America",
+    "America's Cup",
+    "América Latina"
+   ],
+   "garde_si": [
+    "White House",
+    "Congress",
+    "Washington",
+    "tariffs"
+   ]
+  },
+  {
+   "mot": "americano",
+   "langues": [
+    "es",
+    "pt",
+    "it"
+   ],
+   "sens": "tout habitant ou chose du continent, ou le café allongé",
+   "ecarte_si": [
+    "café",
+    "coffee",
+    "sudamericano",
+    "Copa",
+    "Sudamericana",
+    "cóctel"
+   ],
+   "garde_si": [
+    "Washington",
+    "Casa Blanca",
+    "EE. UU.",
+    "dólar",
+    "arancel"
+   ]
+  },
+  {
+   "mot": "American",
+   "langues": [
+    "en"
+   ],
+   "sens": "compagnie aérienne, ou adjectif pour tout le continent",
+   "ecarte_si": [
+    "American Airlines",
+    "American Samoa",
+    "Latin American",
+    "Pan American",
+    "American football",
+    "American Express"
+   ],
+   "garde_si": [
+    "Washington",
+    "Congress",
+    "White House",
+    "embassy"
+   ]
+  },
+  {
+   "mot": "Estados Unidos",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "aussi le nom officiel du Mexique et des rues ou quartiers",
+   "ecarte_si": [
+    "Estados Unidos Mexicanos",
+    "avenida",
+    "calle",
+    "barrio"
+   ],
+   "garde_si": [
+    "Washington",
+    "Casa Blanca",
+    "Casa Branca",
+    "White House"
+   ]
+  },
+  {
+   "mot": "United States",
+   "langues": [
+    "en"
+   ],
+   "sens": "équipe nationale, ou « United States of Mexico »",
+   "ecarte_si": [
+    "United Mexican States",
+    "United States of Europe",
+    "friendly",
+    "World Cup"
+   ],
+   "garde_si": [
+    "Washington",
+    "Congress",
+    "embassy",
+    "White House"
+   ]
+  },
+  {
+   "mot": "Georgia",
+   "langues": [
+    "en",
+    "es",
+    "it",
+    "de"
+   ],
+   "sens": "l'État américain ou le pays du Caucase",
+   "ecarte_si": [
+    "Tbilisi",
+    "Abkhazia",
+    "South Ossetia",
+    "Caucasus",
+    "Georgian Dream"
+   ],
+   "garde_si": [
+    "Atlanta",
+    "Savannah",
+    "governor",
+    "Senate"
+   ]
+  },
+  {
+   "mot": "Washington",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'État de Washington ou un nom de famille",
+   "ecarte_si": [
+    "Tyne and Wear",
+    "Sunderland",
+    "Huskies",
+    "Nationals",
+    "Capitals"
+   ],
+   "garde_si": [
+    "White House",
+    "Congress",
+    "administration",
+    "sanctions"
+   ]
+  },
+  {
+   "mot": "Amerika",
+   "langues": [
+    "de",
+    "id",
+    "tr"
+   ],
+   "sens": "partie d'un nom désignant le continent, ou roman et chansons",
+   "ecarte_si": [
+    "Lateinamerika",
+    "Südamerika",
+    "Mittelamerika",
+    "Amerika Latin",
+    "Güney Amerika"
+   ],
+   "garde_si": [
+    "Washington",
+    "Weißes Haus",
+    "Gedung Putih",
+    "ABD"
+   ]
+  },
+  {
+   "mot": "ABD",
+   "langues": [
+    "tr"
+   ],
+   "sens": "sigle turc du pays, mais aussi prénom arabe translittéré ou Azerbaïdjan et autres sigles",
+   "ecarte_si": [
+    "Abd al",
+    "Abd el",
+    "Abdullah",
+    "anabilim dalı"
+   ],
+   "garde_si": [
+    "Washington",
+    "Beyaz Saray",
+    "Pentagon",
+    "White House"
+   ]
+  },
+  {
+   "mot": "美洲",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le continent américain",
+   "ecarte_si": [
+    "拉丁美洲",
+    "南美洲",
+    "美洲杯",
+    "中美洲"
+   ],
+   "garde_si": [
+    "华盛顿",
+    "白宫",
+    "Washington",
+    "White House"
+   ]
+  },
+  {
+   "mot": "USA",
+   "langues": [
+    "de",
+    "fr",
+    "en"
+   ],
+   "sens": "chanson, ou mention « made in USA » sans lien politique",
+   "ecarte_si": [
+    "Born in the USA",
+    "Miss USA",
+    "USA Today",
+    "Made in USA"
+   ],
+   "garde_si": [
+    "Washington",
+    "Zölle",
+    "Kongress",
+    "White House"
+   ]
+  }
+ ],
+ "voisins": [
+  "CA",
+  "MX",
+  "PR",
+  "VI",
+  "GE"
+ ],
+ "a_part": [
+  "la NFL, la NBA et le baseball",
+  "Hollywood et les récompenses du cinéma",
+  "les tournées de chanteurs",
+  "les parcs d'attractions et le tourisme",
+  "les faits divers locaux"
+ ]
+}

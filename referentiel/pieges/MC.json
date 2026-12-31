@@ -1,0 +1,369 @@
+{
+ "code": "MC",
+ "surs": [
+  {
+   "mot": "Monte-Carlo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "quartier célèbre"
+  },
+  {
+   "mot": "Monte Carlo Casino",
+   "langues": [
+    "en"
+   ],
+   "quoi": "le casino"
+  },
+  {
+   "mot": "摩纳哥公国",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "principauté de Monaco"
+  },
+  {
+   "mot": "蒙特卡洛赌场",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "casino"
+  },
+  {
+   "mot": "إمارة موناكو",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "Княжество Монако",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "principauté"
+  },
+  {
+   "mot": "Principauté de Monaco",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principality of Monaco",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principado de Mónaco",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Fürstentum Monaco",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Principato di Monaco",
+   "langues": [
+    "it"
+   ],
+   "quoi": "nom officiel"
+  },
+  {
+   "mot": "Monégasques",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "habitants"
+  },
+  {
+   "mot": "Monegasque",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "habitant"
+  },
+  {
+   "mot": "monegasco",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "quoi": "habitant"
+  },
+  {
+   "mot": "La Condamine-Monaco",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Fontvieille Monaco",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "Société des Bains de Mer",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "entreprise contrôlée par l'État"
+  },
+  {
+   "mot": "Monaco Telecom",
+   "langues": [
+    "*"
+   ],
+   "quoi": "opérateur de télécoms"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Monaco",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "it",
+    "pt"
+   ],
+   "sens": "le gouvernement monégasque",
+   "piege": "en italien et dans d'autres langues, peut désigner Munich"
+  },
+  {
+   "mot": "le Rocher",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le palais princier et le pouvoir monégasque",
+   "piege": "mot ordinaire ou nom d'autres lieux"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "Monaco di Baviera",
+   "langues": [
+    "it"
+   ],
+   "sens": "Munich, en Allemagne",
+   "ecarte_si": [
+    "Baviera",
+    "Germania",
+    "Oktoberfest",
+    "Bayern",
+    "aeroporto",
+    "conferenza sulla sicurezza"
+   ],
+   "garde_si": [
+    "Principato",
+    "Montecarlo",
+    "monegasco",
+    "principe Alberto"
+   ]
+  },
+  {
+   "mot": "Monaco",
+   "langues": [
+    "it"
+   ],
+   "sens": "Munich, et le mot italien pour moine",
+   "ecarte_si": [
+    "Germania",
+    "Baviera",
+    "tedesco",
+    "buddista",
+    "convento",
+    "monastero",
+    "Sinner a Monaco"
+   ],
+   "garde_si": [
+    "Principato",
+    "Montecarlo",
+    "monegasco",
+    "principe Alberto"
+   ]
+  },
+  {
+   "mot": "Mônaco",
+   "langues": [
+    "pt"
+   ],
+   "sens": "ville du Brésil ou nom de lieux, à vérifier",
+   "ecarte_si": [
+    "bairro",
+    "condomínio",
+    "prefeitura",
+    "Residencial"
+   ],
+   "garde_si": [
+    "Principado",
+    "Monte Carlo",
+    "monegasco",
+    "príncipe Alberto"
+   ]
+  },
+  {
+   "mot": "AS Monaco",
+   "langues": [
+    "*"
+   ],
+   "sens": "le club de football, qui joue en championnat de France",
+   "ecarte_si": [
+    "Ligue 1",
+    "football",
+    "match",
+    "goal",
+    "transfer",
+    "mercato",
+    "basket",
+    "EuroLeague"
+   ],
+   "garde_si": [
+    "gouvernement princier",
+    "Palais princier",
+    "Conseil national",
+    "principality"
+   ]
+  },
+  {
+   "mot": "Monaco",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille et prénom",
+   "ecarte_si": [
+    "Lisa",
+    "Mr",
+    "Ms",
+    "deputy attorney general",
+    "Franco",
+    "actor"
+   ],
+   "garde_si": [
+    "Monte Carlo",
+    "principality",
+    "Prince Albert",
+    "casino"
+   ]
+  },
+  {
+   "mot": "Monte Carlo",
+   "langues": [
+    "en",
+    "es",
+    "pt",
+    "it",
+    "fr"
+   ],
+   "sens": "méthode de calcul par tirages au hasard",
+   "ecarte_si": [
+    "simulation",
+    "method",
+    "algorithm",
+    "probabilité",
+    "modelo",
+    "Markov"
+   ],
+   "garde_si": [
+    "Monaco",
+    "casino",
+    "principauté",
+    "rallye"
+   ]
+  },
+  {
+   "mot": "Monte Carlo",
+   "langues": [
+    "es",
+    "pt",
+    "en"
+   ],
+   "sens": "villes et lieux du même nom en Argentine et au Brésil, et un biscuit",
+   "ecarte_si": [
+    "Misiones",
+    "Santa Catarina",
+    "biscuit",
+    "Arnott's",
+    "prefeito",
+    "intendente"
+   ],
+   "garde_si": [
+    "Monaco",
+    "Mónaco",
+    "principado",
+    "principality"
+   ]
+  },
+  {
+   "mot": "Monaco",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "police de caractères et noms d'hôtels ou de commerces",
+   "ecarte_si": [
+    "font",
+    "hotel Monaco",
+    "Kimpton",
+    "restaurant",
+    "Denver",
+    "Baltimore"
+   ],
+   "garde_si": [
+    "principality",
+    "principauté",
+    "Grimaldi",
+    "Prince Albert"
+   ]
+  },
+  {
+   "mot": "摩纳哥队",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le club de football",
+   "ecarte_si": [
+    "法甲",
+    "球员",
+    "进球",
+    "转会",
+    "比赛"
+   ],
+   "garde_si": [
+    "公国",
+    "亲王",
+    "政府",
+    "摩纳哥公国"
+   ]
+  }
+ ],
+ "voisins": [
+  "FR",
+  "IT"
+ ],
+ "a_part": [
+  "le Grand Prix de formule 1",
+  "le rallye de Monte-Carlo",
+  "le tournoi de tennis",
+  "le club de football",
+  "la vie mondaine et la famille princière dans la presse people",
+  "les résidents fortunés"
+ ]
+}

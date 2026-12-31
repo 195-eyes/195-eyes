@@ -1,0 +1,511 @@
+{
+ "code": "NL",
+ "surs": [
+  {
+   "mot": "Binnenhof",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "siège du parlement"
+  },
+  {
+   "mot": "Tweede Kamer",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "chambre basse"
+  },
+  {
+   "mot": "Eerste Kamer",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "sénat"
+  },
+  {
+   "mot": "Rijksoverheid",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Rijkswaterstaat",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "agence des eaux et routes"
+  },
+  {
+   "mot": "De Nederlandsche Bank",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "PVV",
+   "langues": [
+    "nl",
+    "de"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "VVD",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "GroenLinks-PvdA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "alliance de partis"
+  },
+  {
+   "mot": "BoerBurgerBeweging",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Nederlandse Spoorwegen",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "chemins de fer publics"
+  },
+  {
+   "mot": "Zuid-Holland",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Noord-Brabant",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Gelderland",
+   "langues": [
+    "nl",
+    "de"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Eindhoven",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Groningen",
+   "langues": [
+    "nl",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Утрехт",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Utrecht"
+  },
+  {
+   "mot": "鹿特丹",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Rotterdam"
+  },
+  {
+   "mot": "أمستردام",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Amsterdam"
+  },
+  {
+   "mot": "阿姆斯特丹",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Amsterdam"
+  },
+  {
+   "mot": "هولندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "Pays-Bas"
+  },
+  {
+   "mot": "荷兰",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Pays-Bas"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "La Haye",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le gouvernement néerlandais",
+   "piege": "la Cour pénale internationale et la Cour internationale de justice"
+  },
+  {
+   "mot": "The Hague",
+   "langues": [
+    "en"
+   ],
+   "sens": "le gouvernement néerlandais",
+   "piege": "les cours internationales"
+  },
+  {
+   "mot": "Den Haag",
+   "langues": [
+    "nl",
+    "de"
+   ],
+   "sens": "le gouvernement néerlandais",
+   "piege": "la ville et les cours internationales"
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "The Hague",
+   "langues": [
+    "en"
+   ],
+   "sens": "les tribunaux internationaux",
+   "ecarte_si": [
+    "ICC",
+    "ICJ",
+    "war crimes",
+    "warrant",
+    "genocide",
+    "tribunal",
+    "prosecutor"
+   ],
+   "garde_si": [
+    "Dutch government",
+    "Netherlands",
+    "coalition",
+    "Tweede Kamer"
+   ]
+  },
+  {
+   "mot": "Rotterdam",
+   "langues": [
+    "*"
+   ],
+   "sens": "la convention sur les produits chimiques, et une ville de l'État de New York",
+   "ecarte_si": [
+    "Convention",
+    "pesticides",
+    "chemicals",
+    "Schenectady",
+    "New York"
+   ],
+   "garde_si": [
+    "Netherlands",
+    "Dutch",
+    "Pays-Bas",
+    "haven"
+   ]
+  },
+  {
+   "mot": "La Haye",
+   "langues": [
+    "fr",
+    "es"
+   ],
+   "sens": "les tribunaux internationaux, et des communes de France",
+   "ecarte_si": [
+    "CPI",
+    "CIJ",
+    "mandat d'arrêt",
+    "crimes de guerre",
+    "génocide",
+    "La Haye-du-Puits"
+   ],
+   "garde_si": [
+    "Pays-Bas",
+    "néerlandais",
+    "gouvernement néerlandais",
+    "Países Bajos"
+   ]
+  },
+  {
+   "mot": "لاهاي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "les tribunaux internationaux",
+   "ecarte_si": [
+    "المحكمة الجنائية",
+    "محكمة العدل الدولية",
+    "مذكرة توقيف",
+    "إبادة"
+   ],
+   "garde_si": [
+    "هولندا",
+    "الحكومة الهولندية",
+    "الهولندي",
+    "أمستردام"
+   ]
+  },
+  {
+   "mot": "海牙",
+   "langues": [
+    "zh"
+   ],
+   "sens": "les tribunaux internationaux et les conventions de La Haye",
+   "ecarte_si": [
+    "国际法院",
+    "国际刑事法院",
+    "逮捕令",
+    "公约"
+   ],
+   "garde_si": [
+    "荷兰",
+    "首相",
+    "荷兰政府",
+    "阿姆斯特丹"
+   ]
+  },
+  {
+   "mot": "Holland",
+   "langues": [
+    "en"
+   ],
+   "sens": "nom de famille, prénom et ville du Michigan",
+   "ecarte_si": [
+    "Michigan",
+    "Tom Holland",
+    "actor",
+    "Jools",
+    "Mr",
+    "Holland America",
+    "Holland Tunnel"
+   ],
+   "garde_si": [
+    "Netherlands",
+    "Dutch",
+    "Amsterdam",
+    "Dutch government"
+   ]
+  },
+  {
+   "mot": "New Holland",
+   "langues": [
+    "en",
+    "es",
+    "pt"
+   ],
+   "sens": "marque de tracteurs et ancien nom de l'Australie",
+   "ecarte_si": [
+    "tractor",
+    "CNH",
+    "harvester",
+    "colheitadeira",
+    "cosechadora"
+   ],
+   "garde_si": [
+    "Netherlands",
+    "Dutch government",
+    "Países Bajos",
+    "Países Baixos"
+   ]
+  },
+  {
+   "mot": "Hollandaise",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "la sauce, la race de vaches et des recettes",
+   "ecarte_si": [
+    "sauce",
+    "recette",
+    "recipe",
+    "vache",
+    "Holstein",
+    "asperges"
+   ],
+   "garde_si": [
+    "Pays-Bas",
+    "Amsterdam",
+    "néerlandais",
+    "Dutch government"
+   ]
+  },
+  {
+   "mot": "Dutch",
+   "langues": [
+    "en"
+   ],
+   "sens": "expressions, four en fonte, surnom et lieux",
+   "ecarte_si": [
+    "Dutch oven",
+    "go Dutch",
+    "Dutch Harbor",
+    "Pennsylvania Dutch",
+    "Dutch Bros",
+    "double Dutch"
+   ],
+   "garde_si": [
+    "Netherlands",
+    "Amsterdam",
+    "Hague",
+    "government"
+   ]
+  },
+  {
+   "mot": "荷兰豆",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le pois mange-tout",
+   "ecarte_si": [
+    "蔬菜",
+    "食谱",
+    "炒",
+    "烹饪"
+   ],
+   "garde_si": [
+    "荷兰政府",
+    "阿姆斯特丹",
+    "荷兰首相",
+    "鹿特丹"
+   ]
+  },
+  {
+   "mot": "荷兰弟",
+   "langues": [
+    "zh"
+   ],
+   "sens": "surnom d'un acteur anglais",
+   "ecarte_si": [
+    "电影",
+    "蜘蛛侠",
+    "明星",
+    "主演"
+   ],
+   "garde_si": [
+    "阿姆斯特丹",
+    "首相",
+    "荷兰政府",
+    "荷兰首相"
+   ]
+  },
+  {
+   "mot": "holenderski",
+   "langues": [
+    "pl"
+   ],
+   "sens": "mot des tulipes, fromages ou « maladie hollandaise »",
+   "ecarte_si": [
+    "ser",
+    "tulipany",
+    "choroba holenderska",
+    "sos"
+   ],
+   "garde_si": [
+    "Holandia",
+    "Haga",
+    "rząd",
+    "niderlandzki"
+   ]
+  },
+  {
+   "mot": "الداء الهولندي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la « maladie hollandaise » en économie",
+   "ecarte_si": [
+    "النفط",
+    "الاقتصاد",
+    "العملة",
+    "الموارد"
+   ],
+   "garde_si": [
+    "أمستردام",
+    "لاهاي",
+    "الحكومة الهولندية",
+    "هولندا"
+   ]
+  },
+  {
+   "mot": "Antilles néerlandaises",
+   "langues": [
+    "fr"
+   ],
+   "sens": "les îles des Caraïbes, comptées à part",
+   "ecarte_si": [
+    "Curaçao",
+    "Aruba",
+    "Sint Maarten",
+    "Caraïbes"
+   ],
+   "garde_si": [
+    "La Haye",
+    "Pays-Bas",
+    "Amsterdam",
+    "néerlandais"
+   ]
+  },
+  {
+   "mot": "Países Bajos",
+   "langues": [
+    "es"
+   ],
+   "sens": "« pays bas » au sens de basses terres, ou les Pays-Bas historiques",
+   "ecarte_si": [
+    "partes bajas",
+    "golpe",
+    "siglo XVI",
+    "Flandes",
+    "Tercios"
+   ],
+   "garde_si": [
+    "Ámsterdam",
+    "La Haya",
+    "neerlandés",
+    "Dutch government"
+   ]
+  }
+ ],
+ "voisins": [
+  "BE",
+  "DE"
+ ],
+ "a_part": [
+  "le football et les clubs",
+  "le patinage et le cyclisme",
+  "les tulipes et le fromage",
+  "le tourisme à Amsterdam",
+  "la famille royale dans la presse people",
+  "la formule 1"
+ ]
+}

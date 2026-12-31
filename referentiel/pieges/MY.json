@@ -1,0 +1,387 @@
+{
+ "code": "MY",
+ "surs": [
+  {
+   "mot": "Kuala Lumpur",
+   "langues": [
+    "*"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "吉隆坡",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "クアラルンプール",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "كوالالمبور",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Куала-Лумпур",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Putrajaya",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centre administratif"
+  },
+  {
+   "mot": "布城",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Putrajaya"
+  },
+  {
+   "mot": "Johor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Sabah State",
+   "langues": [
+    "en"
+   ],
+   "quoi": "État de Bornéo"
+  },
+  {
+   "mot": "Sarawak",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État de Bornéo"
+  },
+  {
+   "mot": "Selangor",
+   "langues": [
+    "*"
+   ],
+   "quoi": "État"
+  },
+  {
+   "mot": "Dewan Rakyat",
+   "langues": [
+    "*"
+   ],
+   "quoi": "chambre basse"
+  },
+  {
+   "mot": "Pakatan Harapan",
+   "langues": [
+    "*"
+   ],
+   "quoi": "coalition"
+  },
+  {
+   "mot": "Perikatan Nasional",
+   "langues": [
+    "*"
+   ],
+   "quoi": "coalition"
+  },
+  {
+   "mot": "UMNO",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Petronas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise d'État"
+  },
+  {
+   "mot": "Bank Negara Malaysia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "ringgit Malaysia",
+   "langues": [
+    "ms",
+    "en"
+   ],
+   "quoi": "monnaie"
+  },
+  {
+   "mot": "马来西亚",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "マレーシア",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom du pays"
+  },
+  {
+   "mot": "ماليزيا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays"
+  }
+ ],
+ "metonymes": [
+  {
+   "mot": "Putrajaya",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement malaisien",
+   "piege": ""
+  },
+  {
+   "mot": "Kuala Lumpur",
+   "langues": [
+    "*"
+   ],
+   "sens": "le gouvernement malaisien",
+   "piege": "Aussi le siège de l'ASEAN en réunion et d'instances du football asiatique"
+  },
+  {
+   "mot": "Seri Perdana",
+   "langues": [
+    "ms"
+   ],
+   "sens": "la résidence du Premier ministre",
+   "piege": ""
+  }
+ ],
+ "pieges": [
+  {
+   "mot": "马",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le cheval, et le nom de famille Ma",
+   "ecarte_si": [
+    "马年",
+    "马拉松",
+    "马匹",
+    "赛马",
+    "马上",
+    "马车",
+    "马路"
+   ],
+   "garde_si": [
+    "马方",
+    "中马",
+    "大马",
+    "马来西亚",
+    "吉隆坡"
+   ]
+  },
+  {
+   "mot": "Malay",
+   "langues": [
+    "en"
+   ],
+   "sens": "peuple et langue présents à Singapour, Brunei, en Thaïlande et au Sri Lanka",
+   "ecarte_si": [
+    "Singapore",
+    "Brunei",
+    "Cape Malay",
+    "archipelago",
+    "Southern Thailand",
+    "Malay Peninsula"
+   ],
+   "garde_si": [
+    "Malaysia",
+    "UMNO",
+    "Kuala Lumpur",
+    "ringgit"
+   ]
+  },
+  {
+   "mot": "Malaisie",
+   "langues": [
+    "fr"
+   ],
+   "sens": "proche de « malaise » et de « Mélanésie »",
+   "ecarte_si": [
+    "malaise",
+    "Mélanésie",
+    "Malawi",
+    "vagal",
+    "Nouvelle-Calédonie"
+   ],
+   "garde_si": [
+    "Kuala Lumpur",
+    "ringgit",
+    "Premier ministre",
+    "Petronas"
+   ]
+  },
+  {
+   "mot": "Melaka",
+   "langues": [
+    "*"
+   ],
+   "sens": "Malacca : détroit partagé avec l'Indonésie et Singapour, et canne ou sac",
+   "ecarte_si": [
+    "Strait of Malacca",
+    "Selat Melaka",
+    "détroit",
+    "rattan",
+    "shipping",
+    "piracy"
+   ],
+   "garde_si": [
+    "Malaysia",
+    "state government",
+    "Johor",
+    "Putrajaya"
+   ]
+  },
+  {
+   "mot": "Sabah",
+   "langues": [
+    "tr",
+    "ar"
+   ],
+   "sens": "« matin » en turc et en arabe, quotidien turc « Sabah », prénom",
+   "ecarte_si": [
+    "صباح",
+    "sabah saatlerinde",
+    "Sabah gazetesi",
+    "bu sabah",
+    "الخير",
+    "الأحمد",
+    "Kuwait"
+   ],
+   "garde_si": [
+    "Malaysia",
+    "Kota Kinabalu",
+    "Borneo",
+    "Sarawak"
+   ]
+  },
+  {
+   "mot": "Perak",
+   "langues": [
+    "id",
+    "ms"
+   ],
+   "sens": "« argent » (métal) en malais et indonésien",
+   "ecarte_si": [
+    "medali perak",
+    "emas",
+    "perunggu",
+    "harga perak",
+    "perhiasan"
+   ],
+   "garde_si": [
+    "Ipoh",
+    "Menteri Besar",
+    "negeri Perak",
+    "Malaysia"
+   ]
+  },
+  {
+   "mot": "PAS",
+   "langues": [
+    "ms",
+    "id",
+    "*"
+   ],
+   "sens": "parti islamiste malaisien, mot courant ailleurs",
+   "ecarte_si": [
+    "pas de",
+    "pas op",
+    "Pas-de-Calais",
+    "boarding pass",
+    "PAS 68"
+   ],
+   "garde_si": [
+    "Kelantan",
+    "Terengganu",
+    "Perikatan",
+    "Malaysia"
+   ]
+  },
+  {
+   "mot": "Petronas Towers",
+   "langues": [
+    "*"
+   ],
+   "sens": "monument cité en comparaison, équipe de course",
+   "ecarte_si": [
+    "Formula One",
+    "Mercedes",
+    "Yamaha",
+    "MotoGP",
+    "Toyota Gazoo",
+    "tallest buildings"
+   ],
+   "garde_si": [
+    "Kuala Lumpur",
+    "Malaysia",
+    "government",
+    "oil"
+   ]
+  },
+  {
+   "mot": "Penang",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "sens": "curry « panang » servi ailleurs",
+   "ecarte_si": [
+    "curry",
+    "panang",
+    "Thai",
+    "recipe",
+    "restaurant",
+    "laksa"
+   ],
+   "garde_si": [
+    "Malaysia",
+    "George Town",
+    "Chief Minister",
+    "flood"
+   ]
+  }
+ ],
+ "voisins": [
+  "ID",
+  "SG",
+  "BN",
+  "TH",
+  "PH"
+ ],
+ "a_part": [
+  "le badminton",
+  "la cuisine malaisienne et le durian",
+  "le Grand Prix et le tourisme"
+ ]
+}

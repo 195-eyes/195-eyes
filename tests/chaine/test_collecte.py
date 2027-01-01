@@ -11,6 +11,7 @@ from unittest import mock
 RACINE = pathlib.Path(__file__).resolve().parents[2] / "chaine"
 sys.path[:0] = [str(RACINE), str(RACINE / "collecte")]
 import gal  # noqa: E402
+import https  # noqa: E402
 import reseau  # noqa: E402
 import titres  # noqa: E402
 
@@ -106,6 +107,15 @@ class Titres(unittest.TestCase):
         a = [{"site": "x.test", "titre": f"Titre numéro {n} | Nouvelles du Pays"} for n in range(4)]
         self.assertEqual(titres.sans_enseigne("Un pont ferme | Nouvelles du Pays", "", "x.test", titres.enseignes(a)["x.test"]), "Un pont ferme")
 
+    def test_la_rubrique_part_mais_jamais_celui_qui_parle(self):
+        """« - CNN », « - СМИ » (« selon les médias ») : les couper ferait d'une affirmation un fait."""
+        for avant, apres in (("Un grand pont ferme à Valmer | International", "Un grand pont ferme à Valmer"), ("Un grande ponte chiude - Altre news - Il Giornale Esempio", "Un grande ponte chiude"),
+                             ("瓦尔默关闭一座大桥进行维修 | 國際", "瓦尔默关闭一座大桥进行维修"), ("A big bridge closes in Valmer- Example.test", "A big bridge closes in Valmer")):
+            self.assertEqual(titres.sans_enseigne(avant, "Il Giornale Esempio", "example.test", set()), apres)
+        for t in ("Three drones hit the port - CNN", "Порт закрыт после удара - СМИ", "The bridge was a mistake | Opinion", "Sommet sur les ponts Chine - Afrique", "Verkehr: Ein- und Ausfuhr steigen", "International", "Boote sollen den Hafen verlassen - Welt", "Мост закрыт на ремонт - Вести",
+                  "إغلاق الجسر الكبير في فالمر - الأخبار", "Sporting de Valmer - Nacional", "International | Un grand pont ferme à Valmer"):
+            self.assertEqual(titres.sans_enseigne(t, "Il Giornale Esempio", "example.test", set()), t)
+
     def test_liens(self):
         self.assertTrue(titres.adresse("https://www.exemple.test/a?b=1", "exemple.test"))
         for u in ("http://exemple.test/a", "javascript:alert(1)", "https://exemple.test.pirate.test/a", "https://autre.test/a", 'https://exemple.test/"onclick', "https://u:p@exemple.test/", "https://exemple.test/a\u200bb", "https://exemple.test/a\u202eb", "https://exemple.test/a\x07b"):
@@ -125,6 +135,28 @@ class Gal(unittest.TestCase):
         for mauvaise in (b"{", b"[]", b"null", ligne(title=""), ligne(title=None), ligne(date="hier"), ligne(date="0001-01-01T00:00:00+14:00"), ligne(domain="..")):
             with self.subTest(mauvaise[:30]):
                 self.assertIsNone(gal.article(mauvaise))
+
+    def test_un_site_qui_repond_en_https_passe_en_https(self):
+        """Une adresse en clair ne se montre pas, sauf si nous savons que ce site répond aussi en « https »."""
+        with mock.patch.object(gal, "chiffres", lambda: frozenset({"www.exemple.test"})):
+            for u, attendu in (("http://www.exemple.test/a?b=1", "https://www.exemple.test/a?b=1"), ("http://WWW.exemple.test/a", "https://WWW.exemple.test/a"), ("http://exemple.test/a", ""),
+                               ("http://www.exemple.test:8080/a", ""), ("http://x@www.exemple.test/a", ""), ("https://exemple.test/a", "https://exemple.test/a"), ("ftp://www.exemple.test/a", "")):
+                with self.subTest(u):
+                    self.assertEqual(titres.adresse(gal.chiffrer(u), "exemple.test"), attendu)
+
+    def test_quels_sites_repondent_en_https(self):
+        def lire(url, *_, **__):
+            if (r := {"b.test": 404, "c.test": 0, "d.test": 503}.get(url.split("/")[2])) is not None:
+                raise https.reseau.Refus("non", r)
+            return b"", {":clair": "1"} if "e.test" in url else {}
+        with mock.patch.object(https.reseau, "lire", lire):
+            self.assertEqual([https.repond(f"{x}.test") for x in "abcde"], [True, True, False, False, False])
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "gal.jsonl.gz"
+            with gzip.open(f, "wt", encoding="utf-8") as x:
+                for u, cle, site in (("", "http://www.lemonde.fr/x", "lemonde.fr"), ("", "http://inconnu.test/x", "inconnu.test"), ("https://www.bbc.com/x", "https://www.bbc.com/x", "bbc.com"), ("", "ftp://bbc.com/x", "bbc.com")):
+                    x.write(json.dumps({"u": u, "cle": cle, "site": site}) + "\n")
+            self.assertEqual(https.hotes(f, https.Registre()), {"www.lemonde.fr"})
 
     def test_archive_piegee(self):
         with self.assertRaises(reseau.Refus):

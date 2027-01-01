@@ -358,7 +358,7 @@ class Prudence(unittest.TestCase):
 RELECTURE = [
     ("zh", "中印尼领导人会晤", "ID", "IN"),
     ("zh", "其中美国商品占一半", "US", "CN"),
-    ("zh", "家中印度香米", "IN", "CN"),
+    ("zh", "家中印度客人", "IN", "CN"),
     ("zh", "台中美食节开幕", "", "*"),
     ("zh", "高中美术老师获奖", "", "*"),
     ("zh", "人民币对美元汇率上调", "", "US"),
@@ -545,6 +545,32 @@ class MotsCourants(unittest.TestCase):
 
     def test_vietnamien_deux_facons_d_ecrire(self):
         self.assertEqual(*({a.pays for a in JUGE.juger(t, "", "vi")} for t in ("Tỉnh Khánh Hoà họp", "Tỉnh Khánh Hòa họp")))
+
+
+class Homonymes(unittest.TestCase):
+    """Un homonyme n'efface jamais un titre qui parle du pays. Titres inventés."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.juge = juge1.Juge()
+
+    def vus(self, langue, titre):
+        return {i.pays for i in self.juge.indices(titre, langue)}
+
+    def test_le_vrai_pays_reste(self):
+        for langue, titre, pays in (
+                ("zh", "伊朗日前宣布新政策", "IR"), ("zh", "沙特内政部发布公告", "SA"), ("zh", "越南国家主席访华", "VN"), ("zh", "中国李姓总理访问德国", "CN"), ("zh", "日本海关查获毒品", "JP"),
+                ("zh", "北京人口连续下降", "CN"), ("zh", "以軍空襲南黎巴嫩", "LB"), ("zh", "印度香米出口创新高", "IN"), ("ja", "日本海軍の歴史", "JP"), ("ja", "タイ科学相が辞任", "TH"),
+                ("en", "South Lebanon residents return to ruined homes", "LB"), ("en", "Indian head coach resigns after defeat", "IN"), ("en", "Indian village cut off by floods", "IN"),
+                ("vi", "Động đất mạnh ở Trung Quốc", "CN"), ("vi", "Kinh tế của Trung Quốc chậm lại", "CN"), ("vi", "Đại hội Nhật Bản khai mạc", "JP"), ("zh", "中国南海舰队举行演习", "CN"),
+                ("it", "Panama City, proteste contro il governo", "PA"), ("fr", "Covid-19 en Suède : le rapport est publié", "SE")):
+            with self.subTest(titre):
+                self.assertIn(pays, self.vus(langue, titre))
+
+    def test_l_homonyme_s_efface(self):
+        for langue, titre, pays in (("fr", "Un navire en panne dans le golfe d'Oman", "OM"), ("en", "Fog closes the airport in New Mexico", "MX"), ("en", "A quiet day in Lake Wales", "GB"), ("en", "Japanese spider crabs in the aquarium", "JP")):
+            with self.subTest(titre):
+                self.assertNotIn(pays, self.vus(langue, titre))
 
 
 if __name__ == "__main__":

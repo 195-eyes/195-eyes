@@ -68,7 +68,8 @@ class Langue(unittest.TestCase):
     def test_une_langue_que_notre_table_ignore_ne_prend_pas_le_nom_de_sa_voisine(self):
         """Le papiamento ressemble à l'espagnol, les créoles au français."""
         for t, annonce, connues in (("Gobierno ta anuncia plan nobo pa scolnan", "pap", ("en", "es")), ("Gobierno ta anuncia plan nobo pa scolnan", "en", ("en", "es")), ("Gouvènman an prezante refòm lekòl yo nan palman an", "fr", ("fr",)),
-                                    ("Gouvernman prezant so reform bann lekol dan parlman ek enn budget", "en", ("en", "fr")), ("Mfumo wu humesa nawu wa swikolo eka palamende", "ts", ("ts", "en"))):
+                                    ("Gouvernman prezant so reform bann lekol dan parlman ek enn budget", "en", ("en", "fr")), ("Mfumo wu humesa nawu wa swikolo eka palamende", "ts", ("ts", "en")), ("Premye minis la bay demisyon li", "fr", ("fr", "ht")),
+                                    ("Ame etɔ̃ ku le ʋufɔku aɖe me le Valmer", "fr", ("ee", "fr")), ("La policía detién a dos sospechosos na capital", "ast", ("es",))):
             with self.subTest(t + annonce):
                 self.assertEqual(langue.du_titre(t, annonce, connues), "")
 
@@ -79,6 +80,7 @@ class Langue(unittest.TestCase):
         ecart = p["fr"] - max(v for l, v in p.items() if l != "fr")
         self.assertTrue(langue.ANNONCEE <= ecart < langue.SEULE, ecart)
         self.assertEqual((langue.du_titre(t, "fr", ("fa",)), langue.du_titre(t, "", ())), ("fr", ""))
+        self.assertEqual(langue.du_titre("Storm warning", "en", ("fa",)), "")  # un écart de sept : « en » par défaut ne suffit pas
 
     def test_un_nom_de_site_dans_une_autre_ecriture(self):
         self.assertEqual(langue.du_titre("The government presents its reform to the parliament | Валмерские новости дня", "ru", ("ru",)), "")

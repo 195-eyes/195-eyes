@@ -183,11 +183,11 @@ def ouvrir(contenu: bytes, tetes: dict, maximum: int) -> bytes:
 
 def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, entetes: dict | None = None, donnees: bytes | None = None,
          refuse: Callable[[str], str] | None = None) -> tuple[bytes, dict]:
-    """Rend (contenu, en-têtes), avec l'adresse vraiment lue sous « :adresse ». Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer.
+    """Rend (contenu, en-têtes), avec l'adresse vraiment lue sous « :adresse », et « :clair » si un renvoi menait en « http ». Refus si l'adresse est absente, fermée, trop lourde ou trop lente. « donnees » : la question à envoyer.
 
     « refuse » reçoit chaque adresse où le site nous renvoie, avant toute demande, et dit pourquoi nous n'irons pas (rien : on y va).
     Une adresse permise peut renvoyer vers une adresse interdite."""
-    raison, code = "", 0
+    raison, code, clair = "", 0, {}
     for essai in range(1, essais + 1):
         suite, fin = url, time.monotonic() + delai * 3  # tout compris : connexion, renvois, attente, lecture
         try:
@@ -197,13 +197,13 @@ def lire(url: str, maximum: int = MAXIMUM, delai: float = 40, essais: int = 3, e
                     raise TimeoutError
                 code, tetes, contenu = _demander(suite, entetes or {}, maximum, delai, fin, donnees)
                 if code == 200:
-                    return contenu, tetes | {":adresse": suite}
+                    return contenu, tetes | {":adresse": suite} | clair
                 if donnees is None and code in (301, 302, 303, 307, 308) and tetes.get("location"):
                     # Les en-têtes arrivent lus en latin-1 : on retrouve les octets, puis on les code.
                     ou = urllib.parse.quote(tetes["location"].strip().encode("latin-1", "replace"), safe=PERMIS)
                     suite = urllib.parse.urldefrag(urllib.parse.urljoin(suite, ou))[0]
                     if suite.startswith("http://"):
-                        suite = "https" + suite[4:]  # jamais en clair : on essaie la même adresse, chiffrée
+                        suite, clair = "https" + suite[4:], {":clair": "1"}  # jamais en clair : on essaie la même adresse, chiffrée
                     if refuse and (motif := refuse(suite)):
                         raise Refus(f"renvoi fermé : {motif}")
                     continue

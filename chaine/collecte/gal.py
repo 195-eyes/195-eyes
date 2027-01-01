@@ -7,6 +7,7 @@ Une ligne par article : adresse, site, média, langue, titre, résumé (pour le 
 Le journal ne montre que des nombres : jamais un titre.
 """
 import datetime
+import functools
 import gzip
 import io
 import json
@@ -35,6 +36,21 @@ def ouvrir(paquet: bytes, maximum: int = OUVERT) -> bytes:
     return contenu
 
 
+@functools.cache
+def chiffres() -> frozenset[str]:
+    """Les sites que GDELT donne en « http » et qui répondent en « https » (collecte/https.py)."""
+    f = pathlib.Path(__file__).resolve().parents[2] / "referentiel/https.json"
+    return frozenset(json.loads(f.read_text(encoding="utf-8"))["sites"]) if f.exists() else frozenset()
+
+
+def chiffrer(url: str) -> str:
+    """La même adresse en « https », si ce site y répond : c'est ce que fait un navigateur."""
+    if not url.startswith("http://"):
+        return url
+    hote, *_ = url[7:].split("/", 1)
+    return f"https{url[4:]}" if hote.lower() in chiffres() else url
+
+
 def article(ligne: bytes) -> dict | None:
     """Une ligne de GDELT, nettoyée. Rien si elle n'a pas la forme attendue."""
     try:
@@ -52,7 +68,7 @@ def article(ligne: bytes) -> dict | None:
     if not site or len(titre) < 8 or not isinstance(d.get("url"), str):
         return None
     return {
-        "u": titres.adresse(d["url"], site), "cle": d["url"][:1500], "site": site,
+        "u": titres.adresse(chiffrer(d["url"]), site), "cle": d["url"][:1500], "site": site,
         "media": titres.propre(d.get("outletName"), 80), "l": titres.langue(d.get("lang")),
         "titre": titre, "resume": titres.propre(d.get("desc"), 400), "t": quand.strftime("%Y-%m-%dT%H:%MZ"),
     }

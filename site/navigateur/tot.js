@@ -11,6 +11,8 @@ const nom = !moi && lire(`nom.${d.lang}`);
 if (nom) for (const e of tous('[data-mon-pays]')) e.textContent = nom;
 if (moi && !lire('pays') && document.referrer === `${location.origin}/`) for (const e of tous('[data-devine]')) e.hidden = false;
 // Une mise à jour en retard de plus d'une heure se dit, même si plus rien ne tourne derrière le site.
-for (const e of tous('[data-retard]')) e.hidden = !navigator.onLine || Date.now() < Date.parse(e.dataset.retard) + 36e5;
+for (const e of tous('[data-retard]')) e.hidden = !navigator.onLine || 'copie' in d.dataset || Date.now() < Date.parse(e.dataset.retard) + 36e5;
+// Un silence fini ne s'annonce plus, même si aucune mise à jour n'est venue depuis.
+for (const e of tous('[data-tu]')) if (Date.parse(e.dataset.tu) <= Date.now()) e.hidden = true;
 // Des suivis passent devant : cette page-là attend la base avant de se montrer, quatre secondes au plus.
 if (moi && genre === 'aujourdhui' && lire('suivis') && !d.dataset.pret) { d.classList.add('attend'); setTimeout(() => d.classList.remove('attend'), 4000); }

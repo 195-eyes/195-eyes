@@ -70,10 +70,19 @@ function taire() {
     for (const [a, b] of paires) if (enSilence([[a, b]], m)) tu = Math.max(tu, Date.parse(b));
     for (const h of paires.flat().map(Date.parse)) if (h > m) suite = Math.min(suite, h);
   }
+  // Le silence que l'édition annonce elle-même compte aussi, et sa phrase s'en va quand il finit.
+  for (const e of $$('[data-tu]')) { const b = Date.parse(e.dataset.tu); if (b > m) { tu = Math.max(tu, b); suite = Math.min(suite, b); } else if (!tu) e.hidden = true; }
   // La phrase dit l'heure de Paris, partout : c'est celle de la loi.
   if (tu) for (const e of $$('[data-tu]')) { e.textContent = `${t('commun.etats.silence', { date: t.date(tu, 'Europe/Paris'), heure: t.heure(tu, 'Europe/Paris') })} ${t('commun.etats.silence_detail')}`; e.hidden = false; }
   clearTimeout(reveil);
   if (suite < Infinity) reveil = setTimeout(taire, Math.min(suite - m + 50, 2 ** 31 - 1));
+}
+
+// Une page restée ouverte toute la nuit dit qu'elle a pris du retard. Hors ligne, c'est l'autre phrase qui parle.
+let prevenir;
+function retarder() {
+  clearTimeout(prevenir);
+  for (const e of $$('[data-retard]')) { const d = Date.parse(e.dataset.retard) + 36e5 - Date.now(); e.hidden = !navigator.onLine || 'copie' in racine.dataset || d > 0; if (d > 0) prevenir = setTimeout(retarder, Math.min(d + 50, 2 ** 31 - 1)); }
 }
 
 /* ---- Les gestes ---- */
@@ -105,8 +114,13 @@ function presenter() {
   if (v) { const c = v.dataset.versVous; poser(v, c === m ? html`<a class="bouton" href="${versPays(m)}">${t('commun.phrases.aujourdhui', formes(m))}</a>` : html`<a class="bouton" href="${versPays(m)}#${c}">${t('pays.dit_de_vous', { ...formes(c), ...formes(m, '2') })}</a>`); }
 }
 
+// La seule boîte du site : un titre, « Fermer », ce qu'on veut, une liste.
+function boite(id, titre, milieu = null) {
+  $('dialog')?.remove(); const d = corps.appendChild(document.createElement('dialog')); d.setAttribute('aria-labelledby', id);
+  poser(d, html`<header><h2 id="${id}">${titre}</h2><button type="button" data-fermer>${t('commun.boutons.fermer')}</button></header>${milieu}<ul></ul>`);
+  return d;
+}
 function dialogue() {
-  const d = $('dialog') ?? corps.appendChild(document.createElement('dialog'));
   // Le nom du pays, son nom anglais, son adresse (« oesterreich ») et les noms qu'on tape sans qu'ils soient ici (« Angleterre »). Un nom qui
   // en désigne deux (« Congo ») les montre tous. L'article ne compte qu'écrit en entier : « la » seul chercherait la moitié des pays.
   const autres = t.brut('commun.autres_noms'); const m = moi();
@@ -115,8 +129,8 @@ function dialogue() {
     const s = simple(q); const r = tous.filter((p) => designe(q, p.noms) || (s.includes(' ') && p.article.startsWith(s)));
     return r.length ? r.map((p) => html`<li><button type="button" data-pays-choisi="${p.code}"${p.code === m && html` aria-current="true"`}>${p.nom}</button></li>`) : html`<li>${t('commun.choix.aucun_pays')}</li>`;
   };
-  d.setAttribute('aria-labelledby', 'choisir-titre');
-  poser(d, html`<header><h2 id="choisir-titre">${t('commun.choix.changer_pays')}</h2><button type="button" data-fermer>${t('commun.boutons.fermer')}</button></header><label for="choisir-q">${t('commun.choix.chercher_pays')}</label><input id="choisir-q" type="search" autocomplete="off" spellcheck="false"><ul>${liste('')}</ul>`);
+  const d = boite('choisir-titre', t('commun.choix.changer_pays'), html`<label for="choisir-q">${t('commun.choix.chercher_pays')}</label><input id="choisir-q" type="search" autocomplete="off" spellcheck="false">`);
+  poser($('ul', d), html`${liste('')}`);
   $('input', d).addEventListener('input', (e) => poser($('ul', d), html`${liste(e.target.value)}`));
   d.showModal();
 }
@@ -150,17 +164,16 @@ const GESTES = {
       const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(f), download: f.name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60_000);
     } catch { dire(b, t('erreurs.imprevu')); }
   },
+  // Les autres pays s'ouvrent dans la même boîte que le choix du pays : des boutons, donc rien ne part avant qu'on ait choisi.
   remplacer: (b) => {
-    const li = b.closest('[data-ligne]'); const autres = $$('.autres [data-ligne]', li.closest('.evenement'));
-    const s = document.createElement('select'); s.setAttribute('aria-label', t('comparer.remplacer_par'));
-    poser(s, html`<option value="">${t('comparer.remplacer_par')}</option>${autres.map((x, i) => html`<option value="${i}">${x.dataset.ligne}</option>`)}`);
-    s.addEventListener('change', () => {
-      if (s.value === '') return;
-      const o = autres[Number(s.value)]; const [a, c] = [$('[data-titre]', li), $('[data-titre]', o)];
-      a.replaceWith(c); o.prepend(a); [li.dataset.ligne, o.dataset.ligne] = [o.dataset.ligne, li.dataset.ligne];
-      s.replaceWith(b); b.focus();
+    const li = b.closest('[data-ligne]'); const d = boite('remplacer-titre', t('comparer.remplacer_par'));
+    poser($('ul', d), html`${$$('.autres [data-ligne]', li.closest('.evenement')).filter((x) => !$('[data-titre]', x).hidden).map((x) => html`<li><button type="button" data-par="${x.dataset.ligne}">${x.dataset.ligne}</button></li>`)}`);
+    $('ul', d).addEventListener('click', (e) => {
+      const par = e.target.closest('[data-par]')?.dataset.par; if (!par) return;
+      const o = $$('.autres [data-ligne]', li.closest('.evenement')).find((x) => x.dataset.ligne === par); const [a, c] = [$('[data-titre]', li), $('[data-titre]', o)];
+      a.replaceWith(c); o.prepend(a); [li.dataset.ligne, o.dataset.ligne] = [o.dataset.ligne, li.dataset.ligne]; d.close(); b.focus();
     });
-    b.replaceWith(s); s.focus();
+    d.showModal();
   },
 };
 const NOMS = Object.keys(GESTES).map((g) => [g, `[data-${g.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}]`]);
@@ -183,14 +196,24 @@ function montrerSuivis() {
 }
 
 presenter(); heures(document); taire(); marquerSuivis(); marquerArret(); montrerSuivis(); racine.dataset.pret = ''; racine.classList.remove('attend');
-for (const e of ['visibilitychange', 'pageshow', 'focus']) addEventListener(e, taire);
+for (const e of ['visibilitychange', 'pageshow', 'focus']) addEventListener(e, () => { taire(); retarder(); });
 const depart = $('[data-depart]');
 if (depart) {
   let z; try { z = JSON.parse($('#depart').textContent).z[Intl.DateTimeFormat().resolvedOptions().timeZone]; } catch { z = null; }
   const m = moi() ?? (pays.has(z) ? z : null);
   if (m) { const g = corps.dataset.genre; depart.textContent = t(`commun.phrases.${g}`, formes(m)); depart.removeAttribute('data-choisir'); depart.setAttribute('href', versPays(m, g)); }
 }
-const reseau = () => { for (const e of $$('[data-hors-ligne]')) e.hidden = navigator.onLine; };
+// « france#AL » : ses titres s'ouvrent ; et si ce pays ne dit rien de sûr aujourd'hui, son œil se montre et la page le dit.
+function viser() {
+  const c = location.hash.slice(1); if (!/^[A-Z]{2}$/.test(c) || corps.dataset.genre !== 'aujourdhui') return;
+  const d = document.getElementById(c)?.closest('details'); if (d) { d.open = true; return; }
+  const li = $(`[data-mur] li[data-pays="${c}"]`); if (!li?.title) return;
+  $('[data-vise]')?.remove(); const p = document.createElement('p'); p.className = 'note'; p.dataset.vise = ''; p.setAttribute('role', 'status'); p.textContent = li.title;
+  li.closest('[data-mur]').before(p); p.scrollIntoView({ block: 'center' });
+}
+addEventListener('hashchange', viser); viser();
+// `data-copie` sur <html> : le petit programme de fond a servi sa copie. L'appareil peut se croire en ligne quand le site ne répond pas.
+const reseau = () => { const copie = 'copie' in racine.dataset; for (const e of $$('[data-hors-ligne]')) e.hidden = navigator.onLine; for (const e of $$('[data-copie]')) if (e !== racine) e.hidden = !copie || !navigator.onLine; retarder(); };
 reseau(); addEventListener('online', reseau); addEventListener('offline', reseau);
 for (const m of $$('[data-mur]')) vivre(m, { arrete: () => racine.classList.contains('arret'), calme: () => Date.now() - geste > 10_000 });
 

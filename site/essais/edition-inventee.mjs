@@ -19,6 +19,7 @@ export const CAS = {
 };
 export const TITRE_HOSTILE = '<img src=x onerror=alert(1)>"\'&amp;</script><!-- \u202Eetnatropmi\u202C \u0000]]> ${alert(1)} {n}';
 export const TITRE_TU = 'Titre inventé que le silence électoral cache';
+export const TITRE_TETE_TARD = 'Titre inventé qui représente un événement et se taira plus tard';
 export const TITRE_PLUS_TARD = 'Titre inventé que le silence cachera plus tard';
 
 const SUJETS = {
@@ -99,12 +100,13 @@ export function fabriquer(dossier, { leger = false, heure = HEURE, sources = { g
   pieges.forEach((i, k) => f.parlent[des[k]].t.unshift(i)); f.cinq.unshift(pieges[0], pieges[3]);
   preuves.FR[des[3]].liste.unshift([TITRE_TU, 'Média inventé', titres[pieges[3]].u, h(30), 'fr']); preuves.FR[des[0]].liste.unshift([TITRE_HOSTILE, TITRE_HOSTILE, `https://www.${media(des[0], 2).s}/x?a=1&b="><b>`, h(20), 'fr'], ['Lien refusé', 'x', 'javascript:alert(4)', h(20), 'fr']);
   const b = vues.BR; const de0 = Object.keys(b.parlent)[0]; const tard = ajouter(de0, 'BR', 'Q35865', 1, { o: TITRE_PLUS_TARD, l: 'fr', t: Object.fromEntries(LANGUES.map((l) => [l, `${TITRE_PLUS_TARD} (${l})`])), silence: [[h(-60 * 24 * 2), h(-60 * 24 * 4)]] });
-  b.parlent[de0].t.unshift(tard); b.cinq.unshift(tard);
+  b.parlent[de0].t.unshift(tard); b.cinq.unshift(tard); preuves.BR[de0].liste.unshift([TITRE_PLUS_TARD, 'Média inventé', titres[tard].u, h(30), 'fr']);
 
   const evenements = {}; const comparer = [];
+  const plusTard = [[h(-60 * 24 * 2), h(-60 * 24 * 4)]]; // le même silence que le titre du Brésil
   for (let n = 1; n <= 14; n++) {
     const q = sujets[n % sujets.length]; const sur = connus[n % connus.length]; const qui = codes.filter((c) => lus[c] && c !== sur && hasard() < 0.35).slice(0, 60);
-    const t = qui.map((de, i) => ajouter(de, sur, q, i)); evenements[`e${n}`] = { tete: t.find((i) => LANGUES.includes(titres[i].l)) ?? t[0], sujets: [q], pays: qui, t };
+    const t = qui.map((de, i) => ajouter(de, sur, q, i, n === 2 && i === 0 ? { o: TITRE_TETE_TARD, l: 'fr', t: Object.fromEntries(LANGUES.map((l) => [l, `${TITRE_TETE_TARD} (${l})`])), silence: plusTard } : {})); evenements[`e${n}`] = { tete: n === 2 ? t[0] : t.find((i) => LANGUES.includes(titres[i].l)) ?? t[0], sujets: [q], pays: qui, t };
     if (n <= 3) comparer.push({ evenement: `e${n}`, lignes: t.slice(0, 16).map((i) => ({ t: i, mots: { o: [[0, Math.min(5, [...titres[i].o].length)]], ...(titres[i].t.fr && { fr: [[4, 12]] }) } })) });
   }
   for (const [i, c] of codes.entries()) {

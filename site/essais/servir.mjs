@@ -34,7 +34,10 @@ export function servir(dossier, port = 0) {
     if (!f && u.endsWith('/') && la(`${u.slice(0, -1)}.html`)) return vers(u.slice(0, -1));
     if (!f && !u.endsWith('/') && la(`${u}/index.html`)) return vers(`${u}/`);
     if (!f) { code = 404; for (let d = path.posix.dirname(u); !f; d = path.posix.dirname(d)) { f = la(`${d}/404.html`); if (d === '/') break; } }
-    const h = entetes(u); if (!f) { r.writeHead(404, h).end(); return; }
+    const h = entetes(u);
+    // Le moteur de Safari passe même « localhost » en https, où personne ne répond. En ligne, tout est déjà en https. Lui seul, ici seul.
+    if (process.env.NAVIGATEUR === 'webkit') h['content-security-policy'] = h['content-security-policy']?.replace('; upgrade-insecure-requests', '') ?? '';
+    if (!f) { r.writeHead(404, h).end(); return; }
     let c = fs.readFileSync(f); const ext = f.split('.').pop(); h['content-type'] = TYPES[ext] ?? 'application/octet-stream';
     if (/br/.test(q.headers['accept-encoding'] ?? '') && !/^(png|woff2)$/.test(ext)) { c = brotliCompressSync(c, { params: { [constants.BROTLI_PARAM_QUALITY]: 4 } }); h['content-encoding'] = 'br'; }
     h['content-length'] = c.length; r.writeHead(code, h).end(q.method === 'HEAD' ? undefined : c);

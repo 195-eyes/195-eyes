@@ -1,21 +1,14 @@
 // « Mes pays et mes sujets » : ce que ce navigateur garde, un lien pour l'emporter ailleurs, un code à scanner, et tout effacer.
+import { accueillir as recevoir } from '../commun/choix.js';
+
 const { $, FICHIERS, MAX, Q, charger, html, l, pays, poser, suivis, t } = globalThis.outils195;
 const place = $('[data-choix]');
 const enLien = ({ p, s }) => `${location.origin}${location.pathname}#p=${p.join('.')}&s=${s.join('.')}`;
 
-// Le lien vient d'un inconnu : seuls des codes connus passent, vingt au plus, et ils s'ajoutent sans rien effacer.
 async function accueillir() {
-  const h = new URLSearchParams(location.hash.slice(1)); if (!h.has('p') && !h.has('s')) return null;
-  history.replaceState(null, '', location.pathname);
-  const codes = (k) => (h.get(k) ?? '').slice(0, 400).split('.');
-  const x = suivis.lire(); const demandes = [...codes('p'), ...codes('s')].filter(Boolean);
-  x.p = [...new Set([...x.p, ...codes('p').filter((c) => pays.has(c))])].slice(0, MAX);
-  const nouveaux = [...new Set(codes('s').filter((q) => Q.test(q) && !x.s.includes(q)))].slice(0, MAX - x.s.length);
-  let noms = {}; try { noms = await suivis.noms(nouveaux); } catch { /* sans réseau, aucun sujet inconnu n'entre */ }
-  x.s.push(...nouveaux.filter((q) => noms[q])); Object.assign(x.noms, noms);
-  suivis.garder(x);
-  const recus = demandes.filter((c) => x.p.includes(c) || x.s.includes(c)).length;
-  return t(recus === 0 ? 'suivre.recus_rien' : recus < demandes.length ? 'suivre.recus_partie' : 'suivre.recus');
+  const r = await recevoir(location.hash, suivis.lire(), { connu: (c) => pays.has(c), noms: suivis.noms, MAX, Q }); if (!r) return null;
+  history.replaceState(null, '', location.pathname); suivis.garder(r.suivis);
+  return t(`suivre.${r.dit}`);
 }
 
 async function dessiner(message) {

@@ -131,6 +131,7 @@
    "silence": "Até {date}, às {heure}, hora de Paris, não mostramos nem contamos nenhum título sobre a eleição na França.",
    "silence_detail": "A lei francesa proíbe anunciar um resultado antes do fim da votação. Ficamos em silêncio em todos os idiomas.",
    "hors_ligne": "Este aparelho está sem internet. Veja a última página guardada nele, de {date}, às {heure}.",
+   "copie": "O site não responde. Veja a última página guardada neste aparelho, de {date}, às {heure}.",
    "hors_ligne_rien": "Este aparelho está sem internet, e não há nenhuma página guardada nele.",
    "page_ancienne": "A atualização seguinte está atrasada. Esta página é de {date}, às {heure}.",
    "pays_ancien": "Os últimos números desta página não passaram nas nossas verificações. Estes são de {date}, às {heure}.",
@@ -272,6 +273,10 @@
   "note": "Constatamos uma ausência nos meios de comunicação que lemos. Não sabemos o motivo.",
   "rien": "Hoje, não encontramos nenhum grande tema ausente {de_presse}.",
   "rien_detail": "Procuramos temas presentes em pelo menos trinta países.",
+  "sans_traduction": {
+   "one": "Encontramos {n} grande tema quase ausente {de_presse}, mas os títulos ainda esperam uma tradução confiável.",
+   "other": "Encontramos {n} grandes temas quase ausentes {de_presse}, mas os títulos ainda esperam uma tradução confiável."
+  },
   "peu_medias_detail": "Lemos {medias}. São necessários pelo menos {medias_minimum} para falar de uma ausência."
  },
  "pays": {
@@ -409,6 +414,7 @@
   "recus": "As escolhas deste link agora estão neste aparelho.",
   "recus_partie": "Uma parte deste link não foi reconhecida. O resto agora está neste aparelho.",
   "recus_rien": "Este link não contém nenhuma escolha que o site conheça.",
+  "recus_plein": "Este link passa do limite: dez países e dez temas no máximo. Retire alguns e abra o link de novo.",
   "effacer": "Apagar tudo",
   "effacer_detail": "Este botão apaga as suas escolhas, as suas preferências e a página guardada para ler sem internet, neste aparelho.",
   "efface": "Tudo foi apagado neste aparelho.",

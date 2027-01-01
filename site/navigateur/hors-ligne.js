@@ -1,8 +1,12 @@
 // Le petit programme de fond. Il ne sert qu'à relire, sans réseau, la dernière page « Aujourd'hui » ouverte. Sa copie s'efface après huit jours.
 // RIEN : la phrase « aucune page n'est gardée », dans les six langues, posée par la construction.
-const NOM = 'derniere-page'; const DUREE = 8 * 864e5; const DATE = '/hors-ligne/date';
+const NOM = 'derniere-page'; const DUREE = 8 * 864e5; const DATE = '/hors-ligne/date'; const PAGE = '/hors-ligne/page'; const OU = '/hors-ligne/adresse';
+const mot = (s) => new Response(s);
 const jeune = async (c) => { const d = await c.match(DATE); return !!d && Date.now() - Number(await d.text()) < DUREE; };
-const balayer = async () => { if (await caches.has(NOM) && !await jeune(await caches.open(NOM))) await caches.delete(NOM); };
+// Une seule chose à la fois : sinon le balayage du démarrage peut effacer la copie pendant qu'elle s'écrit.
+let file = Promise.resolve();
+const tour = (f) => { const r = file.then(f); file = r.catch(() => {}); return r; };
+const balayer = () => tour(async () => { if (await caches.has(NOM) && !await jeune(await caches.open(NOM))) await caches.delete(NOM); });
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(balayer().then(() => self.clients.claim())));
@@ -13,9 +17,15 @@ self.addEventListener('message', (e) => {
     const communs = fichiers.filter((f) => typeof f === 'string' && /^\/x\/[\w.-]+$/.test(f)).slice(0, 20);
     const [html, ...reste] = await Promise.all([page, ...communs].map((f) => fetch(f)));
     if (!html.ok || html.redirected || reste.some((r) => !r.ok)) return;
-    await caches.delete(NOM);
-    const c = await caches.open(NOM);
-    await Promise.all([c.put('/hors-ligne/page', html), ...communs.map((f, i) => c.put(f, reste[i])), c.put(DATE, new Response(String(Date.now())))]);
+    // La copie sait qu'elle en est une : la page le dira, même si l'appareil se croit en ligne.
+    const texte = (await html.text()).replace('<html ', '<html data-copie ');
+    await tour(async () => {
+      await caches.delete(NOM);
+      const c = await caches.open(NOM);
+      // La date vient en dernier : sans elle, la copie ne compte pas. Une écriture coupée ne laisse donc jamais une moitié de page.
+      await Promise.all([c.put(PAGE, new Response(texte, { headers: [...html.headers].filter(([k]) => !/^content-(encoding|length)$/.test(k)) })), c.put(OU, mot(page)), ...communs.map((f, i) => c.put(f, reste[i]))]);
+      await c.put(DATE, mot(String(Date.now())));
+    });
   })().catch(() => {}));
 });
 self.addEventListener('fetch', (e) => {
@@ -25,7 +35,11 @@ self.addEventListener('fetch', (e) => {
   if (!page && !u.pathname.startsWith('/x/')) return;
   e.respondWith(fetch(e.request).catch(async (erreur) => {
     await balayer();
-    const r = await caches.has(NOM) && await (await caches.open(NOM)).match(page ? '/hors-ligne/page' : u.pathname);
+    const c = await caches.has(NOM) && await caches.open(NOM);
+    // Une autre adresse mène à celle de la page gardée : le titre, l'adresse et le contenu parlent toujours du même pays.
+    const ou = c && page && await (await c.match(OU))?.text();
+    if (ou && u.pathname !== ou) return Response.redirect(ou, 302);
+    const r = c && await c.match(page ? PAGE : u.pathname);
     if (r) return r;
     if (page) return new Response(RIEN[u.pathname.slice(1, 3)] ?? RIEN.en, { status: 503, headers: { 'content-type': 'text/plain; charset=utf-8' } });
     throw erreur;

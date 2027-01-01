@@ -46,3 +46,25 @@ test('la page du robot est prête à partir', () => {
   const { fichiers } = preparer(new URL('../avant-ouverture', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
   assert.ok(fichiers.has('/robot.html') && fichiers.has('/404.html'));
 });
+
+// Un hébergeur imaginaire : il note l'ordre des demandes, et se conduit mal quand on le lui dit.
+function hebergeur(t, { ouverte = () => false, panne = () => false } = {}) {
+  const ordre = []; let lectures = 0; let envoye = false; t.mock.method(globalThis, 'setTimeout', (f) => { queueMicrotask(f); }); // sans attendre entre deux essais
+  t.mock.method(globalThis, 'fetch', async (u, o = {}) => {
+    const { pathname } = new URL(u); const methode = o.method ?? 'GET'; const quoi = `${methode} ${pathname.split('/scripts/')[1] ?? pathname.split('/workers/')[1] ?? pathname}`; ordre.push(quoi);
+    const bien = (result) => Response.json({ success: true, result });
+    if (quoi.endsWith('/subdomain')) { if (methode === 'POST') return bien({}); lectures++; if (panne(lectures)) throw new TypeError('réseau'); return bien({ enabled: ouverte(lectures), previews_enabled: false }); }
+    if (quoi.endsWith('/assets-upload-session')) return bien({ jwt: 'jeton', buckets: [] });
+    if (quoi.endsWith('/deployments')) return bien(methode === 'GET' ? { deployments: [{ versions: [{ version_id: 'neuve', percentage: 100 }] }, { versions: [{ version_id: 'avant', percentage: 100 }] }] } : {});
+    if (methode === 'PUT') envoye = true; return bien({ id: 'x', deployment_id: 'x', jwt: 'fin' });
+  });
+  return { ordre, parti: () => envoye };
+}
+const petit = () => dossier({ '_headers': '/*\n  X: y\n', 'a.css': 'a' }); const cles = { cle: 'x', compte: 'y' };
+test('les adresses techniques se ferment avant l’envoi : restées ouvertes, rien ne part', async (t) => {
+  const h = hebergeur(t, { ouverte: () => true }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /restée ouverte/); assert.equal(h.parti(), false);
+});
+test('une relecture en panne après l’envoi n’efface pas la publication ; une adresse rouverte ramène la version d’avant', async (t) => {
+  let h = hebergeur(t, { panne: (n) => n > 1 }); const r = await publier(petit(), '195-eyes-essai', cles); assert.equal(r.relu, null); assert.equal(h.parti(), true); assert.ok(!h.ordre.some((x) => x === 'POST 195-eyes-essai/deployments')); t.mock.restoreAll();
+  h = hebergeur(t, { ouverte: (n) => n > 1 }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /rouverte/); assert.ok(h.ordre.includes('POST 195-eyes-essai/deployments'));
+});

@@ -19,7 +19,7 @@ export const estSur = (v) => v instanceof Sur;
 
 // Ni caractère de contrôle, ni inversion du sens de lecture, ni lettre invisible. Les deux jointures (200C, 200D) restent : le persan
 // et les langues de l'Inde en ont besoin. Les accents empilés s'arrêtent à six.
-const INVISIBLES = /[\p{Cc}\p{Cs}\p{Co}\u00ad\u061c\u180e\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\ufff9-\ufffb\u{e0000}-\u{e007f}]/gu;
+const INVISIBLES = /[\p{Noncharacter_Code_Point}\p{Cc}\p{Cs}\p{Co}\u00ad\u061c\u180e\u200b\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff\ufff9-\ufffb\u{e0000}-\u{e007f}]/gu;
 export function nettoyer(s, max = 300) {
   const t = String(s ?? '').replace(/[\t\n\v\f\r\u0085\u2028\u2029]+/g, ' ').replace(INVISIBLES, '').replace(/(\p{M}{6})\p{M}+/gu, '$1').replace(/ {2,}/g, ' ').trim();
   const c = [...t];

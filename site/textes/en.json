@@ -129,6 +129,7 @@
    "silence": "Until {heure} on {date}, Paris time, we are not showing or counting any headline about the election in France.",
    "silence_detail": "French law forbids announcing a result before voting ends. We stay silent in every language.",
    "hors_ligne": "You are offline. This is the last page kept on this device, from {date} at {heure}.",
+   "copie": "The site is not responding. This is the last page kept on this device, from {date} at {heure}.",
    "hors_ligne_rien": "You are offline, and no page is kept on this device.",
    "page_ancienne": "The next update is late. This page dates from {date} at {heure}.",
    "pays_ancien": "This page’s latest figures did not pass our checks. These date from {date} at {heure}.",
@@ -270,6 +271,10 @@
   "note": "We note an absence in the outlets we read. We do not know the reason for it.",
   "rien": "Today we found no major topic missing from {presse}.",
   "rien_detail": "We look for topics reported in at least thirty countries.",
+  "sans_traduction": {
+   "one": "We found {n} major topic almost missing from {presse}, but its headlines are waiting for a translation we can trust.",
+   "other": "We found {n} major topics almost missing from {presse}, but their headlines are waiting for a translation we can trust."
+  },
   "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence."
  },
  "pays": {
@@ -407,6 +412,7 @@
   "recus": "The choices in this link are now on this device.",
   "recus_partie": "Part of this link was not recognised. The rest is now on this device.",
   "recus_rien": "This link holds no choices that the site recognises.",
+  "recus_plein": "This link goes over the limit: ten countries and ten topics at most. Remove some choices, then open it again.",
   "effacer": "Erase everything",
   "effacer_detail": "This button erases your choices, your settings and the page kept for offline reading, on this device.",
   "efface": "Everything is erased from this device.",

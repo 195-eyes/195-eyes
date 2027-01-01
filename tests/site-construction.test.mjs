@@ -81,7 +81,7 @@ test('un titre hostile ne sort jamais de son texte', () => {
 
 test('le silence électoral : le titre n’est nulle part ; celui de plus tard est caché, sans script il le reste', () => {
   for (const f of noms) if (/\.(html|xml|json|csv|txt|js)$/.test(f)) assert.ok(!lire(f).includes(TITRE_TU), f);
-  assert.match(page('/fr/france'), /data-tu>Jusqu’au 31 décembre 2026 à 20:00, heure de Paris/);
+  assert.match(page('/fr/france'), /data-tu="2026-12-31T19:00:00\.000Z">Jusqu’au 31 décembre 2026 à 20:00, heure de Paris/);
   const b = page('/fr/bresil'); const i = b.indexOf(TITRE_PLUS_TARD); assert.ok(i > 0); assert.match(b.slice(b.lastIndexOf('<article', i), i), /^<article class="titre" data-titre="\w+" hidden data-silence="2027-01-02T09:00Z\/2027-01-04T09:00Z">/);
   for (const l of LANGUES) for (const f of noms.filter((x) => x.startsWith(`${l}/flux/`))) assert.ok(!lire(f).includes(TITRE_PLUS_TARD), `${l} ${f}`);
 });

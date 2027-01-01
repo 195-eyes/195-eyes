@@ -8,6 +8,9 @@ import { formes, montrer, nomPays } from './pages/cadre.mjs';
 
 /* ---- Flux RSS ---- */
 const MAX = 30;
+// Beaucoup de lecteurs de flux lisent ces deux champs comme du HTML, une fois le XML ouvert. La description s'échappe donc deux fois ;
+// le titre, que d'autres montrent tel quel, n'a plus de chevrons.
+const sansChevrons = (s) => String(s).replaceAll('<', '‹').replaceAll('>', '›');
 function rss(site, l, { titre, detail, u, page, titres }) {
   const t = site.paroles[l]; const date = (h) => new Date(h).toUTCString();
   // Un lecteur de flux garde ce qu'il a lu et ne sait pas se taire : un titre dont un silence n'est pas fini n'y entre jamais.
@@ -23,12 +26,12 @@ function rss(site, l, { titre, detail, u, page, titres }) {
 <lastBuildDate>${date(site.heure)}</lastBuildDate>
 <ttl>180</ttl>
 ${liste.map((x) => { const traduit = x.l.split('-')[0] !== l && x.t[l]; return xml`<item>
-<title>${nomPays(site, l, x.de)}${l === 'fr' ? ' : ' : ': '}${traduit || x.o}</title>
+<title>${nomPays(site, l, x.de)}${l === 'fr' ? ' : ' : ': '}${sansChevrons(traduit || x.o)}</title>
 <link>${x.u}</link>
 <guid isPermaLink="false">195-eyes.com/${x.id}</guid>
 <pubDate>${date(x.h)}</pubDate>
 <dc:creator>${x.m}</dc:creator>
-<description>${x.m}${traduit && xml`. ${x.o}. ${t('commun.titre.automatique')}`}</description>
+<description>${`${xml`${x.m}${traduit && xml`. ${x.o}. ${t('commun.titre.automatique')}`}`}`}</description>
 </item>
 `; })}</channel>
 </rss>

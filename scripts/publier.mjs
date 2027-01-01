@@ -73,13 +73,15 @@ async function appeler(methode, url, jeton, corps) {
 
 const mien = (worker) => { if (!/^195-eyes[a-z0-9-]*$/.test(worker)) throw new Error('ce Worker n’appartient pas à 195 Eyes'); };
 
-/** Remet en ligne la version que la dernière publication a remplacée. Cloudflare garde les cent dernières. */
+/** Remet en ligne la version que celle d'aujourd'hui a remplacée, et remonte d'un cran de plus à chaque appel : deux retours de suite ne
+    ramènent jamais la version cassée. Cloudflare garde les cent dernières mises en ligne. */
 export async function revenir(worker, { cle, compte }) {
   mien(worker);
   const url = `${API}/accounts/${compte}/workers/scripts/${worker}/deployments`;
   const { deployments = [] } = await appeler('GET', url, cle);
   const version = (d) => d?.versions?.length === 1 ? d.versions[0].version_id : '';
-  const avant = deployments.slice(1).map(version).find((v) => v && v !== version(deployments[0]));
+  const suite = deployments.map(version); // de la plus récente à la plus ancienne ; un retour y fait revenir une version déjà vue
+  const avant = suite.slice(suite.lastIndexOf(suite[0]) + 1).find((v) => v && v !== suite[0]);
   if (!avant) throw new Error('aucune version d’avant');
   await appeler('POST', url, cle, { strategy: 'percentage', versions: [{ version_id: avant, percentage: 100 }] });
   return avant;
@@ -90,6 +92,11 @@ export async function publier(dossier, worker, { cle, compte }) {
   const { fichiers, reglages } = preparer(dossier);
   const base = `${API}/accounts/${compte}/workers`;
   const manifest = Object.fromEntries([...fichiers].map(([nom, f]) => [nom, { hash: f.empreinte, size: f.contenu.length }]));
+  // Aucune adresse technique : ni workers.dev, ni préversion. On le règle et on le relit avant d'envoyer : si ça échoue, rien n'est parti.
+  await appeler('POST', `${base}/scripts/${worker}/subdomain`, cle, { enabled: false, previews_enabled: false });
+  const ouverte = async () => { const s = await appeler('GET', `${base}/scripts/${worker}/subdomain`, cle); return s.enabled || s.previews_enabled; };
+  if (await ouverte()) throw new Error('une adresse technique est restée ouverte');
+
   const session = await appeler('POST', `${base}/scripts/${worker}/assets-upload-session`, cle, { manifest });
   const parEmpreinte = new Map([...fichiers.values()].map((f) => [f.empreinte, f]));
 
@@ -114,11 +121,11 @@ export async function publier(dossier, worker, { cle, compte }) {
   corps.append('metadata', new Blob([JSON.stringify(metadata)], { type: 'application/json' }));
   await appeler('PUT', `${base}/scripts/${worker}`, cle, corps);
 
-  // Aucune adresse technique : ni workers.dev, ni préversion. On le règle et on le relit.
-  await appeler('POST', `${base}/scripts/${worker}/subdomain`, cle, { enabled: false, previews_enabled: false });
-  const s = await appeler('GET', `${base}/scripts/${worker}/subdomain`, cle);
-  if (s.enabled || s.previews_enabled) throw new Error('une adresse technique est restée ouverte');
-  return { fichiers: fichiers.size, envoyes, octets: [...fichiers.values()].reduce((n, f) => n + f.contenu.length, 0) };
+  // Le site est parti. Une relecture qui échoue ne doit pas empêcher de le vérifier de l'extérieur ; une adresse rouverte, si.
+  let relu = true;
+  try { if (await ouverte()) relu = false; } catch { relu = null; }
+  if (relu === false) { await revenir(worker, { cle, compte }); throw new Error('une adresse technique s’est rouverte : la version d’avant est de retour'); }
+  return { relu, fichiers: fichiers.size, envoyes, octets: [...fichiers.values()].reduce((n, f) => n + f.contenu.length, 0) };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
@@ -127,5 +134,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (!dossier || !worker || !cle || !compte) throw new Error('usage : CLOUDFLARE_CLE, CLOUDFLARE_COMPTE, puis publier.mjs <dossier> <worker>');
   if (dossier === '--revenir') { await revenir(worker, { cle, compte }); console.log(`${worker} : la version d'avant est de retour`); process.exit(0); }
   const r = await publier(dossier, worker, { cle, compte });
+  if (r.relu === null) console.log('::warning::les adresses techniques, fermées avant l’envoi, n’ont pas pu être relues après');
   console.log(`${worker} : ${r.fichiers} fichiers en ligne, ${r.envoyes} envoyés, ${(r.octets / 1024).toFixed(0)} Ko`);
 }

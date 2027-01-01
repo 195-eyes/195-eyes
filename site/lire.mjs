@@ -15,6 +15,7 @@ const exiger = (vrai, quoi) => { if (!vrai) throw new Error(`édition refusée :
 const date = (h, quoi) => { const n = typeof h === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?Z$/.test(h) ? Date.parse(h) : NaN; exiger(n > 0, `${quoi} n'est pas une date`); return n; };
 const nombre = (x, quoi) => { exiger(typeof x === 'number' && Number.isFinite(x) && x >= 0, `${quoi} n'est pas un nombre`); return x; };
 const HEURE = 3_600_000;
+const LUS = 50; // sous ce nombre de pays lus, ce n'est pas un jour calme, c'est une panne
 
 // Les textes du site : `<langue>.json`, `pays-<langue>.json`, et les autres noms qu'on tape pour un pays. Une langue entière qui manque prend
 // l'anglais, et la construction le dit : `provisoire` empêche de publier par mégarde (construire.mjs).
@@ -74,6 +75,8 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
   // caché : la page le montre seule, et le cache seule le moment venu, même si aucune édition ne suit.
   const fin = prochaine + 3 * HEURE;
   let tus = 0; let finSilence = 0;
+  // Pendant un silence, la chaîne enlève elle-même ces titres : il n'en reste aucun ici, et c'est elle qui le dit.
+  if (e.silence) { exiger(Array.isArray(e.silence) && e.silence.length === 2, 'silence'); const [a, b] = e.silence.map((h) => date(h, 'silence')); if (a <= fin && b > heure) finSilence = b; }
   const titres = e.titres.map((x, i) => {
     const t = lireTitre(x, i, codes);
     if (t?.silence && enSilence(t.silence, heure, fin)) { tus++; for (const [a, b] of t.silence) if (Date.parse(a) <= fin) finSilence = Math.max(finSilence, Date.parse(b)); return null; }
@@ -86,6 +89,11 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
   const refuses = titres.filter((t) => !t).length - tus;
   const place = (n, quoi) => { exiger(Number.isInteger(n) && n >= 0 && n < titres.length, `${quoi} : le titre ${n} n'existe pas`); return n; };
   const places = (liste, quoi) => (liste ?? []).map((n) => place(n, quoi)).filter((n) => titres[n]);
+
+  // Une édition vide se construirait, et le site dirait « 0 pays » : elle est refusée, et la page d'avant reste.
+  const sansVue = [...codes].filter((c) => !e.vues?.[c]); exiger(!sansVue.length, `vues : ${sansVue.length} pays manquent (${sansVue.slice(0, 5).join(', ')})`);
+  exiger(Object.keys(e.lus ?? {}).filter((c) => codes.has(c)).length >= LUS, `moins de ${LUS} pays lus`);
+  exiger(Object.values(e.vues).some((v) => v.n > 0), 'aucun pays ne parle d’un autre');
 
   const lus = {};
   for (const [c, x] of Object.entries(e.lus)) if (codes.has(c) && nombre(x.articles, `lus.${c}`) >= 0 && nombre(x.medias, `lus.${c}`) > 0) lus[c] = { medias: x.medias, reconnus: nombre(x.reconnus, `lus.${c}`), articles: x.articles };
@@ -158,6 +166,6 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
   const paroles = Object.fromEntries(LANGUES.map((l) => [l, parler(l, textes[l])]));
   return {
     edition, comptages, provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
-    compte: { refuses, tus }, silence: tus ? new Date(finSilence).toISOString() : null,
+    compte: { refuses, tus }, silence: finSilence ? new Date(finSilence).toISOString() : null,
   };
 }

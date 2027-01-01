@@ -35,6 +35,36 @@ jobs:
           python3 chaine/referentiel/verifier_examens.py
           python3 chaine/referentiel/verifier_noms.py
 
+  navigateurs:
+    name: Vrai navigateur (${{ matrix.navigateur }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        # Chrome et Edge, Firefox, et le moteur de Safari.
+        navigateur: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26.15.1
+      - name: Installer Playwright, figé par empreinte
+        env:
+          NAVIGATEUR: ${{ matrix.navigateur }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/playwright"
+          "$RUNNER_TEMP/playwright/bin/pip" install --quiet --no-deps --only-binary :all: --require-hashes -r .github/playwright.txt
+          "$RUNNER_TEMP/playwright/bin/playwright" install --with-deps "$NAVIGATEUR"
+      - name: Un visiteur
+        env:
+          NAVIGATEUR: ${{ matrix.navigateur }}
+        run: PYTHON_NAVIGATEUR="$RUNNER_TEMP/playwright/bin/python" node --test tests/site-navigateur.test.mjs
+
   garde:
     name: Secrets, mots interdits, identité
     runs-on: ubuntu-24.04

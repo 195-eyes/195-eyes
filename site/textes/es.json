@@ -129,6 +129,7 @@
    "silence": "Hasta el {date} a las {heure}, hora de París, no mostramos ni contamos ningún titular sobre las elecciones en Francia.",
    "silence_detail": "La ley francesa prohíbe anunciar un resultado antes de que termine la votación. Guardamos silencio en todos los idiomas.",
    "hors_ligne": "No tiene conexión. Esta es la última página guardada en este dispositivo, del {date}, {heure}.",
+   "copie": "El sitio no responde. Esta es la última página guardada en este dispositivo, del {date}, {heure}.",
    "hors_ligne_rien": "No tiene conexión y no hay ninguna página guardada en este dispositivo.",
    "page_ancienne": "La actualización siguiente se ha retrasado. Esta página es del {date}, {heure}.",
    "pays_ancien": "Las últimas cifras de esta página no han pasado nuestros controles. Estas son del {date}, {heure}.",
@@ -270,6 +271,10 @@
   "note": "Constatamos una ausencia en los medios que leemos. No sabemos a qué se debe.",
   "rien": "Hoy no hemos encontrado ningún gran tema que falte en {presse}.",
   "rien_detail": "Buscamos temas presentes en al menos treinta países.",
+  "sans_traduction": {
+   "one": "Hemos encontrado {n} gran tema casi ausente en {presse}, pero sus titulares esperan una traducción fiable.",
+   "other": "Hemos encontrado {n} grandes temas casi ausentes en {presse}, pero sus titulares esperan una traducción fiable."
+  },
   "peu_medias_detail": "Leemos {medias}. Hacen falta al menos {medias_minimum} para hablar de una ausencia."
  },
  "pays": {
@@ -407,6 +412,7 @@
   "recus": "Las preferencias de este enlace ya están en este dispositivo.",
   "recus_partie": "No se ha reconocido una parte de este enlace. El resto ya está en este dispositivo.",
   "recus_rien": "Este enlace no contiene ninguna preferencia que el sitio conozca.",
+  "recus_plein": "Este enlace supera el límite: diez países y diez temas como máximo. Quite algunos y vuelva a abrirlo.",
   "effacer": "Borrar todo",
   "effacer_detail": "Este botón borra sus preferencias, sus ajustes y la página guardada para leer sin conexión, en este dispositivo.",
   "efface": "Se ha borrado todo en este dispositivo.",

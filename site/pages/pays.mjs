@@ -104,7 +104,9 @@ export function inapercu(site, l, c) {
       titres: montrer(site, x.t, l, 3).map((y) => titre(site, y, l)),
     };
   }).filter(Boolean);
-  return cadre(site, l, 'inapercu', { ...base, corps: { liste, mur: mur(site, l, Object.fromEntries((liste[0]?.pays ?? []).map((k) => [k, 1])), c) } });
+  // Des sujets, mais aucun titre lisible dans cette langue : dire « aucun sujet absent » serait faux.
+  const attendent = !liste.length && v.inapercu.length ? t('inapercu.sans_traduction', { n: v.inapercu.length, ...f }) : null;
+  return cadre(site, l, 'inapercu', { ...base, corps: { attendent, liste, mur: mur(site, l, Object.fromEntries((liste[0]?.pays ?? []).map((k) => [k, 1])), c) } });
 }
 
 export function fiche(site, l, c) {

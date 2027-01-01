@@ -27,7 +27,9 @@ export function parler(l, textes) {
   t.a = (cle) => { try { return phrase(cle, { n: 1 }) !== ''; } catch { return false; } };
   t.brut = (cle) => cle.split('.').reduce((o, k) => o?.[k], textes);
   t.n = n;
-  t.part = (x) => { const d = x < 0.01 ? 2 : x < 0.1 ? 1 : 0; return outil(`part${d}`, () => new Intl.NumberFormat(locale(l), { style: 'percent', maximumFractionDigits: d })).format(x); };
+  // Une part minuscule garde un chiffre : « 1 article, soit 0 % » serait faux.
+  const minime = (x) => outil('minime', () => new Intl.NumberFormat(locale(l), { style: 'percent', maximumSignificantDigits: 1 })).format(x);
+  t.part = (x) => { if (x > 0 && x < 0.00005) return minime(x); const d = x < 0.01 ? 2 : x < 0.1 ? 1 : 0; return outil(`part${d}`, () => new Intl.NumberFormat(locale(l), { style: 'percent', maximumFractionDigits: d })).format(x); };
   Object.assign(t, dater(l));
   t.jour = (j) => t.date(`${j.slice(0, 10)}T00:00Z`, 'UTC');
   Object.defineProperty(t, 'collation', { get: () => outil('collation', () => new Intl.Collator(l)) });

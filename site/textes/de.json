@@ -130,6 +130,7 @@
    "silence": "Bis zum {date} um {heure}, Pariser Zeit, zeigen wir keine Schlagzeile über die Wahl in Frankreich und zählen auch keine.",
    "silence_detail": "In Frankreich ist es gesetzlich verboten, ein Ergebnis bekannt zu geben, bevor die Wahl zu Ende ist. Wir schweigen in allen Sprachen.",
    "hors_ligne": "Sie sind offline. Hier ist die letzte Seite, die auf diesem Gerät gespeichert ist. Stand: {date}, {heure}.",
+   "copie": "Die Website antwortet nicht. Hier ist die letzte Seite, die auf diesem Gerät gespeichert ist. Stand: {date}, {heure}.",
    "hors_ligne_rien": "Sie sind offline, und auf diesem Gerät ist keine Seite gespeichert.",
    "page_ancienne": "Die nächste Aktualisierung verspätet sich. Stand dieser Seite: {date}, {heure}.",
    "pays_ancien": "Die neuesten Zahlen dieser Seite haben unsere Kontrollen nicht bestanden. Hier sind die vom {date}, {heure}.",
@@ -271,6 +272,10 @@
   "note": "Wir stellen nur fest, dass etwas in den Medien fehlt, die wir lesen. Den Grund kennen wir nicht.",
   "rien": "Heute haben wir kein großes Thema gefunden, das {dans_presse} fehlt.",
   "rien_detail": "Wir suchen Themen, die in mindestens 30 Ländern vorkommen.",
+  "sans_traduction": {
+   "one": "Wir haben {n} großes Thema gefunden, das {dans_presse} fast fehlt, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung.",
+   "other": "Wir haben {n} große Themen gefunden, die {dans_presse} fast fehlen, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung."
+  },
   "peu_medias_detail": "Wir lesen {medias}. Um zu sagen, dass etwas fehlt, brauchen wir mindestens {medias_minimum}."
  },
  "pays": {
@@ -408,6 +413,7 @@
   "recus": "Die Auswahl aus diesem Link ist jetzt auf diesem Gerät.",
   "recus_partie": "Ein Teil dieses Links wurde nicht erkannt. Der Rest ist jetzt auf diesem Gerät.",
   "recus_rien": "Dieser Link enthält nichts, was die Website kennt.",
+  "recus_plein": "Dieser Link überschreitet die Grenze: höchstens zehn Länder und zehn Themen. Entfernen Sie einige und öffnen Sie ihn dann noch einmal.",
   "effacer": "Alles löschen",
   "effacer_detail": "Diese Schaltfläche löscht auf diesem Gerät Ihre Auswahl, Ihre Einstellungen und die Seite, die zum Lesen ohne Internet gespeichert ist.",
   "efface": "Auf diesem Gerät ist alles gelöscht.",

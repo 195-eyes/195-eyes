@@ -129,6 +129,7 @@
    "silence": "Jusqu’au {date} à {heure}, heure de Paris, nous ne montrons aucun titre sur l’élection en France, et nous n’en comptons aucun.",
    "silence_detail": "La loi française interdit d’annoncer un résultat avant la fin du vote. Nous nous taisons dans toutes les langues.",
    "hors_ligne": "Vous êtes hors ligne. Voici la dernière page gardée sur cet appareil, celle du {date} à {heure}.",
+   "copie": "Le site ne répond pas. Voici la dernière page gardée sur cet appareil, celle du {date} à {heure}.",
    "hors_ligne_rien": "Vous êtes hors ligne, et aucune page n’est gardée sur cet appareil.",
    "page_ancienne": "La mise à jour suivante a pris du retard. Cette page date du {date} à {heure}.",
    "pays_ancien": "Les derniers chiffres de cette page n’ont pas passé nos contrôles. Voici ceux du {date} à {heure}.",
@@ -270,6 +271,10 @@
   "note": "Nous constatons une absence dans les médias que nous lisons. Nous n’en connaissons pas la raison.",
   "rien": "Aujourd’hui, nous n’avons trouvé aucun grand sujet absent de {presse}.",
   "rien_detail": "Nous cherchons des sujets présents dans au moins trente pays.",
+  "sans_traduction": {
+   "one": "Nous avons trouvé {n} grand sujet presque absent de {presse}, mais ses titres attendent une traduction sûre.",
+   "other": "Nous avons trouvé {n} grands sujets presque absents de {presse}, mais leurs titres attendent une traduction sûre."
+  },
   "peu_medias_detail": "Nous lisons {medias}. Il en faut au moins {medias_minimum} pour parler d’une absence."
  },
  "pays": {
@@ -407,6 +412,7 @@
   "recus": "Les choix de ce lien sont maintenant sur cet appareil.",
   "recus_partie": "Une partie de ce lien n’a pas été reconnue. Le reste est maintenant sur cet appareil.",
   "recus_rien": "Ce lien ne contient aucun choix que le site connaisse.",
+  "recus_plein": "Ce lien dépasse la limite : dix pays et dix sujets au plus. Retirez des choix, puis ouvrez-le de nouveau.",
   "effacer": "Tout effacer",
   "effacer_detail": "Ce bouton efface vos choix, vos réglages et la page gardée pour lire hors ligne, sur cet appareil.",
   "efface": "Tout est effacé sur cet appareil.",

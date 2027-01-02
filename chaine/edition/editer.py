@@ -63,7 +63,7 @@ def identite(a: dict) -> str:
 
 
 # Ce qui suit le « ? » d'une adresse. Un numéro désigne l'article ; une provenance (« source », « utm_… ») n'y change rien. Relevé sur quatre jours.
-NUMERO = re.compile(r"(?:news|article|art|story|post|doc)?_?id|[na]id|no|idx|cntn_cd")
+NUMERO = re.compile(r"(?:news|article|art|story|post|doc|s)?_?id|id_?(?:noticia|article|news)|[na]id|(?:article|art|news)?_?(?:no|num)|idx|p|cntn_cd")
 PROVENANCE = re.compile(r"(?:utm|ga|mc|ed|at)_.*|(?:fp|ifr)-.*|_|_gl|[fg]bclid|gclid|(?:d|cm)?src|source|from|ref|referr?er|referrerpost|homepageposition|ctrack|oaid|hpid|int_campaign|cmpid|tpcc|ncid"
                         r"|fm|rand|cmpt_cd|page_cd|blck_no|srs_cd|newsall|focusid|amp|output|share|lang_from")
 

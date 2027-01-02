@@ -325,3 +325,8 @@ test('une variation ne dit jamais un nombre qui ne veut rien dire', () => {
   assert.ok(!/\d/.test(dire({ sens: 'plus', fois: 92, articles: 46 }).phrase)); // l'habitude : un demi-article
   assert.match(dire({ sens: 'plus', fois: 5, articles: 50 }).phrase, / 5 fois plus/); assert.match(dire({ sens: 'moins', fois: 4, articles: 3 }).phrase, / 4 fois moins/);
 });
+
+test('la courbe dit son plus haut nombre, et rien quand tout est à zéro', () => {
+  const dire = (courbe) => { const x = lire((e) => { e.pays.JP.courbe = courbe; }); return x.voir(fiche(x.site, 'fr', 'JP')); };
+  assert.match(dire([...Array(29).fill(3), 12]), /Au plus haut\u00a0: 12 pays/); const zero = dire(Array(30).fill(0)); assert.ok(zero.includes('class="bornes') && !zero.includes('Au plus haut'));
+});

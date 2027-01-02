@@ -493,7 +493,7 @@
   "titres": {
    "titre": "Where the headlines come from",
    "p1": "First from [GDELT](gdelt), an open project that records articles from the world’s press in more than a hundred languages. Where it sees few newspapers, we add the RSS feeds that some papers provide.",
-   "p2": "We read the headline and, when there is one, a short summary. The summary is used for sorting only: it is neither shown nor kept. We never open the article page."
+   "p2": "We read the headline and, when there is one, a short summary. The summary is used for sorting and translating: it is neither shown nor kept. We never open the article page."
   },
   "medias": {
    "titre": "Which outlets",
@@ -546,7 +546,7 @@
    "titre": "Sources",
    "p1": "The first source is the [GDELT](gdelt) article list: address, headline, summary sentence, outlet, language and time. We read around {articles_jour} articles a day from it.",
    "p2": "The second is a set of {flux_lus} RSS feeds, chosen where GDELT sees little. Before reading a feed, the robot checks the site’s `robots.txt`, its text-mining opt-out and its terms. A doubt counts as a refusal.",
-   "p3": "The robot never opens an article page. The summary is used for sorting: it is neither shown nor kept."
+   "p3": "The robot never opens an article page. The summary is used for sorting and translating: it is neither shown nor kept."
   },
   "medias": {
    "titre": "Outlets",

@@ -51,8 +51,8 @@ Les gestes 3, 4 et 6 se font dans un navigateur, sans rien installer. Les menus 
 **Quand.** Un éditeur de presse demande comment le site se sert de ses publications. La loi donne trente jours ([le droit, point 1](juridique.md#1-les-titres-les-liens-et-le-droit-des-éditeurs-de-presse)). Mieux vaut répondre dans la semaine.
 
 1. Noter le jour où le message est arrivé, et le jour limite : trente jours après.
-2. Lui dire ce que fait le site : il lit l'adresse et le titre des articles ; il montre le titre, sa traduction automatique, le nom du journal et un lien, huit jours au plus ; il n'ouvre pas l'article ; il ne gagne pas d'argent.
-3. Lui donner les nombres de son journal : sa page du pays, puis la page « Données ».
+2. Lui dire ce que fait le site : il lit l'adresse, le titre et, quand il existe, un court résumé, qui sert au tri et à la traduction ; ce résumé n'est ni montré ni gardé ; il montre le titre, sa traduction automatique, le nom du journal et un lien, huit jours au plus ; il n'ouvre pas l'article ; il ne gagne pas d'argent.
+3. Lui dire ce que le site publie comme nombres : des comptes par pays, sur la page du pays et la page « Données ». Aucun compte par journal n'est publié. S'il en demande un, le dire simplement, et compter à la main les titres de son journal encore sur le site.
 4. Lui dire comment partir : les deux lignes de [la page /robot](https://195-eyes.com/robot), ou un simple oui par retour de courrier, puis le [geste 1](#1-retirer-un-média).
 5. S'il parle d'argent, d'un contrat ou d'un avocat : ne rien promettre, retirer le journal, et demander conseil avant de répondre sur ce point.
 
@@ -151,7 +151,7 @@ Puis la donner à GitHub :
 1. Sur GitHub, cliquer sur la photo du compte, puis **Your organizations**, puis **Settings** à côté de `195-eyes`.
 2. À gauche, **Developer settings**, puis **GitHub Apps**. À côté du robot, **Edit**.
 3. Ouvrir **Credentials**, puis **Key pairs**. Cliquer sur **New key** : un fichier se télécharge.
-4. Ranger ce fichier à la place de l'ancien. Il y a deux robots. « 195 Eyes Clock » relance les mises à jour : sa clé va dans le secret `CLE_APPLICATION` du Worker `195-eyes-horloge`, au format PKCS#8. L'autre écrit dans le dépôt depuis le poste du propriétaire : sa clé reste sur ce poste, dans le dossier protégé des clés, et nulle part ailleurs.
+4. Ranger ce fichier à la place de l'ancien. Il y a deux robots. « 195 Eyes Clock » relance les mises à jour : sa clé va dans le secret `CLE_APPLICATION` du Worker `195-eyes-horloge`, au format PKCS#8. GitHub donne un autre format, à changer d'abord, sur un poste sûr : `openssl pkcs8 -topk8 -nocrypt -in ancien.pem -out nouveau.pem`. L'autre écrit dans le dépôt depuis le poste du propriétaire : sa clé reste sur ce poste, dans le dossier protégé des clés, et nulle part ailleurs.
 5. Vérifier que le robot répond, puis revenir sur **Key pairs** et cliquer sur **Delete** à côté de l'ancienne clé.
 
 GitHub exige de créer la nouvelle avant de supprimer la dernière ([documentation](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps)).
@@ -169,7 +169,7 @@ Le site est un dossier de fichiers. Il marche chez tout hébergeur de fichiers, 
 
 **Avant de bouger**
 
-1. Récupérer le dossier du site. Il se construit à chaque mise à jour, dans le travail « Construire et publier » de `.github/workflows/edition.yml` : `node site/construire.mjs travail/edition sortie` l'écrit dans `sortie`. Il contient des titres : il ne se dépose jamais dans un endroit public. Le plus simple est donc d'envoyer `sortie` au nouvel hébergeur depuis ce même travail, à la place de `scripts/publier.mjs`.
+1. Récupérer le dossier du site. Il se construit à chaque mise à jour, dans le travail « Construire et publier » de `.github/workflows/edition.yml` : `node site/construire.mjs travail/edition sortie --comptages donnees/comptages` l'écrit dans `sortie`. Il contient des titres : il ne se dépose jamais dans un endroit public. Le plus simple est donc d'envoyer `sortie` au nouvel hébergeur depuis ce même travail, à la place de `scripts/publier.mjs`.
 2. Choisir un hébergeur qui accepte des fichiers simples, le https sur un nom de domaine à soi et des en-têtes de réponse réglables.
 3. Lire ses règles sur les données personnelles et relever son nom, son adresse et son téléphone.
 
@@ -235,6 +235,7 @@ Remettre le domaine au même endroit (**Add**, puis **Custom Domain**), puis ral
 | Geste | Dernier essai |
 |---|---|
 | 1. Retirer un média | Jamais |
+| 1 bis. Répondre à un éditeur | Jamais |
 | 2. Retirer un titre | Jamais |
 | 2 bis. Publier une réponse | Jamais |
 | 3. Revenir à l'édition précédente | Jamais |

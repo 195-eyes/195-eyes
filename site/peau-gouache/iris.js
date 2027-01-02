@@ -16,24 +16,24 @@ function drapeau(code) {
   const s = dessins.get(code); if (typeof s !== 'string') return s;
   const [c, g] = s.slice(2).split(':'); const teintes = c.match(/.{6}/g).map((h) => calmer([0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)))); const cases = new Uint8Array(L * H); const part = teintes.map(() => 0);
   for (let i = 0, k = 0; i < g.length; i += 2) { const n = parseInt(g[i + 1], 36); cases.fill(+g[i], k, k += n); part[+g[i]] += n; }
-  const d = { cases, teintes, fond: teintes[part.indexOf(Math.max(...part))] }; dessins.set(code, d); return d;
+  const d = { cases, rvb: new Float64Array(teintes.flat()), fond: teintes[part.indexOf(Math.max(...part))] }; dessins.set(code, d); return d;
 }
-// Un point de l'iris va chercher sa couleur sur le drapeau.
-function lire(d, x, y) {
-  const q = Math.hypot(x, y) || 1e-4; const m = Math.pow(Math.max(0, (q - TROU) / (.92 - TROU)), .86) / q; const u = .5 + x * m * .56; const v = .5 + y * m * .6;
-  return d.teintes[d.cases[Math.max(0, Math.min(H - 1, v * H | 0)) * L + Math.max(0, Math.min(L - 1, u * L | 0))]];
-}
+// Un point de l'iris va chercher sa couleur sur le drapeau, d'autant plus loin du centre qu'il est loin de la pupille. Le rapport se lit dans
+// une table, rangée par le carré du rayon : ce calcul revient neuf fois par pixel.
+const PAS = 1024; const LOIN = Float64Array.from({ length: PAS * 1.25 }, (_, i) => { const q = Math.sqrt((i + .5) / PAS); return Math.pow(Math.max(0, (q - TROU) / (.92 - TROU)), .86) / q; });
 
 export function peindreIris(x, r, code, al, tache) {
   const d = drapeau(code); if (!d) return false;
   tache(x, r, css(vers(vers(d.fond, [80, 92, 104], .5), ENCRE, .62)), al, .016);
   // Un léger tremblé donne aux bandes le bord d'un pinceau ; chaque point se lit plusieurs fois, pour que ce bord reste lisse.
   const n = Math.ceil(r); const l = n * 2; const im = new ImageData(l, l); const f = [al() * 9, al() * 9, al() * 9, al() * 9]; const m = r > 9 ? .026 : 0; const pas = r < 60 ? 3 : 2; const fois = pas * pas;
+  const droit = Float64Array.from({ length: l * pas }, (_, i) => ((i + .5) / pas - n) / r);
+  const enX = droit.map((y) => m * (Math.sin(y * 5 + f[0]) + .35 * Math.sin(y * 13 + f[1]))); const enY = droit.map((x0) => m * (Math.sin(x0 * 5 + f[2]) + .35 * Math.sin(x0 * 12 + f[3]))); const { cases, rvb } = d;
   for (let j = 0; j < l; j++) for (let i = 0; i < l; i++) {
-    if (Math.hypot(i + .5 - n, j + .5 - n) > r * .93 + 1) continue; let a = 0; let b = 0; let c = 0;
-    for (let k = 0; k < fois; k++) {
-      let X = (i + (k % pas + .5) / pas - n) / r; let Y = (j + ((k / pas | 0) + .5) / pas - n) / r;
-      X += m * (Math.sin(Y * 5 + f[0]) + .35 * Math.sin(Y * 13 + f[1])); Y += m * (Math.sin(X * 5 + f[2]) + .35 * Math.sin(X * 12 + f[3])); const t = lire(d, X, Y); a += t[0]; b += t[1]; c += t[2];
+    const cx = i + .5 - n; const cy = j + .5 - n; const bord = r * .93 + 1; if (cx * cx + cy * cy > bord * bord) continue; let a = 0; let b = 0; let c = 0;
+    for (let v = j * pas; v < (j + 1) * pas; v++) for (let u = i * pas; u < (i + 1) * pas; u++) {
+      const X = droit[u] + enX[v]; const Y = droit[v] + enY[u]; const loin = LOIN[Math.min(LOIN.length - 1, (X * X + Y * Y) * PAS | 0)];
+      const k = 3 * cases[Math.max(0, Math.min(H - 1, (.5 + Y * loin * .6) * H | 0)) * L + Math.max(0, Math.min(L - 1, (.5 + X * loin * .56) * L | 0))]; a += rvb[k]; b += rvb[k + 1]; c += rvb[k + 2];
     }
     const k = (j * l + i) * 4; im.data[k] = a / fois; im.data[k + 1] = b / fois; im.data[k + 2] = c / fois; im.data[k + 3] = 255;
   }

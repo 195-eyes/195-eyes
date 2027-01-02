@@ -81,7 +81,7 @@ La « fouille » est la lecture automatique d'un grand nombre de textes pour les
 - Le robot n'ouvre jamais la page d'un article. Chez un journal, il lit le `robots.txt`, les conditions, le flux RSS et, pour retrouver ce flux, la page d'accueil.
 - Avant de lire un flux, il cherche une opposition dans `robots.txt`, dans TDMRep et dans les conditions du journal. Un doute vaut un refus.
 - Une requête par seconde au plus sur un même site. Aucun blocage contourné.
-- Les phrases de résumé, fournies par GDELT ou par un flux, servent au tri. Elles ne sont ni affichées ni gardées d'une mise à jour à l'autre.
+- Les phrases de résumé, fournies par GDELT ou par un flux, servent au tri et à la traduction. Elles ne sont ni affichées ni gardées d'une mise à jour à l'autre.
 
 **Les sources**
 

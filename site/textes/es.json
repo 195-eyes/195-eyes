@@ -493,7 +493,7 @@
   "titres": {
    "titre": "De dónde salen los titulares",
    "p1": "Primero, de [GDELT](gdelt), un proyecto abierto que recoge artículos de la prensa mundial en más de cien idiomas. Donde ve pocos periódicos, añadimos los canales RSS que ofrecen los propios periódicos.",
-   "p2": "Leemos el titular y, cuando lo hay, un breve resumen. Ese resumen sirve para clasificar: no se muestra ni se guarda. Nunca abrimos la página del artículo."
+   "p2": "Leemos el titular y, cuando lo hay, un breve resumen. Ese resumen sirve para clasificar y traducir: no se muestra ni se guarda. Nunca abrimos la página del artículo."
   },
   "medias": {
    "titre": "Qué medios",
@@ -546,7 +546,7 @@
    "titre": "Las fuentes",
    "p1": "La primera fuente es la lista de artículos de [GDELT](gdelt): dirección, titular, frase de resumen, medio, idioma y hora. Leemos unos {articles_jour} al día.",
    "p2": "La segunda se compone de {flux_lus} canales RSS, elegidos allí donde GDELT ve poco. Antes de leer un canal, el robot comprueba el `robots.txt` del sitio, su reserva sobre la minería de textos y sus condiciones. Una duda equivale a una negativa.",
-   "p3": "El robot nunca abre la página de un artículo. El resumen sirve para clasificar: no se muestra ni se guarda."
+   "p3": "El robot nunca abre la página de un artículo. El resumen sirve para clasificar y traducir: no se muestra ni se guarda."
   },
   "medias": {
    "titre": "Los medios",

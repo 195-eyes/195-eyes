@@ -495,7 +495,7 @@
   "titres": {
    "titre": "De onde vêm os títulos",
    "p1": "Primeiro, do [GDELT](gdelt), um projeto aberto que registra os artigos da imprensa mundial em mais de cem idiomas. Onde ele vê poucos jornais, acrescentamos os feeds RSS que alguns jornais oferecem.",
-   "p2": "Lemos o título e, quando existe, um breve resumo. Esse resumo serve para a triagem: não é mostrado nem guardado. Nunca abrimos a página do artigo."
+   "p2": "Lemos o título e, quando existe, um breve resumo. Esse resumo serve para a triagem e a tradução: não é mostrado nem guardado. Nunca abrimos a página do artigo."
   },
   "medias": {
    "titre": "Que meios de comunicação",
@@ -548,7 +548,7 @@
    "titre": "As fontes",
    "p1": "A primeira fonte é a lista de artigos do [GDELT](gdelt): endereço, título, frase de resumo, meio de comunicação, idioma e hora. Lemos nela cerca de {articles_jour} artigos por dia.",
    "p2": "A segunda é formada por {flux_lus} feeds RSS, escolhidos onde o GDELT vê pouco. Antes de ler um feed, o robô verifica o `robots.txt` do site, a sua reserva quanto à mineração de textos e as suas condições de uso. Uma dúvida vale como recusa.",
-   "p3": "O robô nunca abre a página de um artigo. O resumo serve para a triagem: não é mostrado nem guardado."
+   "p3": "O robô nunca abre a página de um artigo. O resumo serve para a triagem e a tradução: não é mostrado nem guardado."
   },
   "medias": {
    "titre": "Os meios de comunicação",

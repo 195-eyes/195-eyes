@@ -3,6 +3,7 @@
 import { Yeux, graineDe, hasard } from './gouache.js';
 import { MATIERE, enMode, place, teinte } from './matiere.js';
 import { semer } from './places.js';
+import { zones } from './zones.js';
 
 const racine = document.documentElement; const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const arrete = () => racine.classList.contains('arret'); const large = () => innerWidth >= 1200; const murs = new Map(); const visages = new Map();
@@ -45,28 +46,8 @@ function composer(boite, liste) {
   return { l, h: H, yeux, regard: v ?? { x: vise, y: -260 }, vise };
 }
 
-// La place du doigt : 25 pixels au moins, et jamais l'un sur l'autre. Quand deux zones se touchent, celle d'un lien passe d'abord.
-function zones(liste, ici) {
-  const z = liste.filter((p) => ici.has(p.code)).map((p) => { const y = ici.get(p.code); return { code: p.code, x: y.x, y: y.y, l: Math.max(13, y.r * .92), h: Math.max(13, y.r * .62), lien: !!p.li.querySelector('a') }; });
-  // Deux yeux trop serrés : leurs zones s'écartent de quelques pixels, pas les yeux.
-  const liens = z.filter((q) => q.lien);
-  for (let tour = 0, bouge = true; bouge && tour < 40; tour++) {
-    bouge = false;
-    for (const [i, a] of liens.entries()) for (const b of liens.slice(i + 1)) {
-      const x = b.x - a.x; const y = b.y - a.y; const c = Math.abs(x) > Math.abs(y) ? 'x' : 'y'; const d = c === 'x' ? x : y; const manque = 24.4 - Math.abs(d); if (manque <= .1) continue;
-      const pas = (d < 0 ? -1 : 1) * manque / 2; a[c] -= pas; b[c] += pas; bouge = true;
-    }
-  }
-  for (const [i, a] of z.entries()) for (const b of z.slice(i + 1)) {
-    const x = Math.abs(a.x - b.x); const y = Math.abs(a.y - b.y); if (x >= a.l + b.l || y >= a.h + b.h) continue;
-    const c = (Math.min(x, 24.2) - Math.min(y, 24.2) || x / (a.l + b.l) - y / (a.h + b.h)) > 0 ? 'l' : 'h'; const d = c === 'l' ? x : y; const bas = (q) => (q.lien ? Math.min(12.1, d / 2) : 0);
-    const part = a.lien === b.lien ? d * a[c] / (a[c] + b[c]) : a.lien ? Math.min(a[c], d) : d - Math.min(b[c], d); const va = Math.min(Math.max(part, bas(a)), d - bas(b)); a[c] = Math.min(a[c], va); b[c] = Math.min(b[c], d - va);
-  }
-  return new Map(z.map((q) => [q.code, q]));
-}
-
 async function dresser(boite) {
-  const liste = $$('li', boite).map((li) => ({ li, code: li.dataset.pays, etat: li.dataset.etat, part: Number(li.dataset.part ?? 0), nom: li.querySelector('span').textContent }));
+  const liste = $$('li', boite).map((li) => ({ li, code: li.dataset.pays, etat: li.dataset.etat, part: Number(li.dataset.part ?? 0), nom: li.querySelector('span').textContent, lien: !!li.querySelector('a') }));
   if (!liste.length || !boite.clientWidth) return;
   const seul = boite.dataset.mur === 'seul'; try { await (seul ? prendre(liste[0].code, composer(boite, liste).yeux[0].r) : peinture()); } catch { rate(); return; }
   // Une planche arrivée trop tard : la liste est déjà là, et elle y reste.
@@ -77,12 +58,13 @@ async function dresser(boite) {
   m.poser(s.l, s.h, yeux); m.regarder(s.regard, { immediat: true, force: s.force });
   const ici = new Map(s.yeux.map((y) => [y.code, y])); const places = zones(liste, ici); const ul = boite.querySelector('ul'); ul.style.width = `${s.l}px`;
   for (const p of liste) {
-    const y = ici.get(p.code); p.li.hidden = !y; if (!y) continue; const { l: w, h: d, x, y: milieu } = places.get(p.code); const nom = y.nom ?? s.noms?.[p.code];
+    const y = ici.get(p.code); p.li.hidden = !y; if (!y) continue; const { l: w, h: d, x, y: milieu } = places.get(p.code) ?? { l: y.r, h: Math.max(13, y.r * .62), x: y.x, y: y.y }; const nom = y.nom ?? s.noms?.[p.code];
     Object.assign(p.li.style, { left: `${x - w}px`, top: `${milieu - d}px`, width: `${w * 2}px`, height: `${d * 2}px` }); p.li.classList.toggle('nomme', !!nom); if (nom) p.li.style.setProperty('--nom', `${nom - milieu + d}px`);
   }
   boite.classList.add('peint');
   // Un mur sans lien, plus large que l'écran, doit pouvoir glisser au clavier.
-  if (!boite.querySelector('a')) { if (boite.scrollWidth > boite.clientWidth + 1) boite.tabIndex = 0; else boite.removeAttribute('tabindex'); }
+  const glisse = !large() && !boite.querySelector('a') && boite.scrollWidth > boite.clientWidth + 1;
+  for (const [k, v] of [['tabindex', '0'], ['role', 'group'], ['aria-label', document.querySelector('h1')?.textContent.trim() ?? '']]) { if (glisse) boite.setAttribute(k, v); else boite.removeAttribute(k); }
   if (s.vise) boite.scrollLeft = s.vise - boite.clientWidth / 2;
 }
 

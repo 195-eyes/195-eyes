@@ -35,7 +35,7 @@ class Rafraichir(unittest.TestCase):
         self.fiches, self.r, self.accepter = {"Q45": pays("Q1"), "Q1": personne("Aurélio Inventado")}, {}, True
         self.entres = []
 
-    def examen(self, r, prets, jour):
+    def examen(self, r, prets, jour, garder):
         self.entres.append(copy.deepcopy(prets))
         for c, x in prets.items():
             if self.accepter:
@@ -64,7 +64,10 @@ class Rafraichir(unittest.TestCase):
         self.passage()
         self.fiches["Q1"] = personne("Aurélio Inventado", (*DOUZE, "sv", "da"))
         self.passage(1.1)
-        self.assertEqual(len(self.entres[0]["PT"]["dirigeant"]), 14)
+        self.assertEqual(self.entres, [{"PT": NOUVEAU}])  # seulement ce qui a été lu deux fois
+        self.passage(8)
+        self.passage(9.1)
+        self.assertEqual(len(self.entres[1]["PT"]["dirigeant"]), 14)
 
     def test_une_plaisanterie_corrigee_le_lendemain_n_entre_pas(self):
         self.passage()
@@ -88,19 +91,42 @@ class Rafraichir(unittest.TestCase):
         self.passage(9.1)
         self.assertEqual((len(self.entres), self.r["noms"]), (2, {"PT": NOUVEAU}))
 
-    def test_une_orthographe_de_plus_n_est_pas_un_nouveau_dirigeant(self):
+    def test_le_moins_connu_de_deux_chefs_change(self):
+        """Le plus connu remplit beaucoup plus de langues : il ne cache pas le départ de l'autre."""
+        self.fiches |= {"Q45": pays("Q1", "Q2"), "Q1": personne("Aurélio Inventado", tuple(dossiers.fabrique.LANGUES)), "Q2": personne("Ancienne Inventée"), "Q3": personne("Nouvelle Inventée")}
         for jours in (0, 1.1):
             self.passage(jours)
-        self.fiches["Q1"]["labels"]["ru"] = {"value": "Аурелиу Инвентаду"}
-        self.assertEqual(self.passage(8)["attend"], {})
-        self.fiches |= {"Q45": pays("Q1", "Q2"), "Q2": personne("Une autre Inventée")}  # une personne de plus, si
-        self.assertEqual(self.passage(15)["attend"]["PT"]["dirigeant"]["quoi"], ["Q1", "Q2"])
-        self.fiches["Q45"] = pays("Q1")
-        self.passage(16.1)
-        self.assertEqual(self.r["attend"], {})
+        self.fiches["Q45"] = pays("Q1", "Q3")
+        for jours in (8, 9.1):
+            self.passage(jours)
+        self.assertEqual(self.r["noms"]["PT"]["dirigeant"]["fr"], ["Aurélio Inventado", "Nouvelle Inventée"])
+
+    def test_un_faux_nom_dans_une_seule_langue_n_entre_pas_ou_s_en_va(self):
+        self.passage()
+        self.fiches["Q1"]["labels"]["fr"] = {"value": "Une Plaisanterie"}
+        self.assertNotIn("fr", self.passage(1.1)["noms"]["PT"]["dirigeant"])  # lu une seule fois
+        for jours in (8, 9.1):
+            self.passage(jours)
+        self.assertEqual(self.r["noms"]["PT"]["dirigeant"]["fr"], ["Une Plaisanterie"])  # tenu une semaine
+        self.fiches["Q1"] = personne("Aurélio Inventado")
+        for jours in (16, 17.1):
+            self.passage(jours)
+        self.assertEqual(self.r["noms"]["PT"], NOUVEAU)
+
+    def test_une_fiche_d_un_seul_nom_commun_ne_suffit_pas(self):
+        self.fiches["Q1"] = {"labels": {"mul": {"value": "Une Plaisanterie"}}, "claims": {"P31": [lien("Q5")]}}
+        self.assertEqual((self.passage()["attend"], self.r["refuses"]), ({}, {}))
+
+    def test_un_poste_vide_garde_l_ancien_nom(self):
+        for jours in (0, 1.1):
+            self.passage(jours)
+        self.fiches["Q45"] = pays()
+        for jours in (8, 9.1):
+            self.passage(jours)
+        self.assertEqual((self.r["noms"]["PT"], self.r["attend"]), (NOUVEAU, {}))
 
     def test_un_nom_commun_a_toutes_les_langues_latines(self):
-        self.fiches["Q1"] = {"labels": {"mul": {"value": "Aurélio Inventado"}, "ar": {"value": "أوريليو"}}, "claims": {"P31": [lien("Q5")]}}
+        self.fiches["Q1"] = {"labels": {"mul": {"value": "Aurélio Inventado"}} | {l: {"value": "أوريليو"} for l in ("ar", "fa", "ur", "ru", "uk", "bg", "el", "ko")}, "claims": {"P31": [lien("Q5")]}}
         for jours in (0, 1.1):
             self.passage(jours)
         d = self.entres[0]["PT"]["dirigeant"]
@@ -138,10 +164,10 @@ class Rafraichir(unittest.TestCase):
         vus = []
         with tempfile.TemporaryDirectory() as d, mock.patch.object(sys, "argv", ["", f"{d}/n.json"]), \
                 mock.patch.object(dossiers, "rafraichir", lambda r, t, garder: vus.append(r) or copy.deepcopy(dossiers.VIDE)), mock.patch("builtins.print"):
-            for abime in ("[]", "null", "{"):
+            for abime in ("[]", "null", "{", '{"noms": null, "lus": 3}'):
                 pathlib.Path(d, "n.json").write_text(abime, encoding="utf-8")
                 dossiers.principal()
-        self.assertEqual(vus, [{}] * 3)
+        self.assertEqual(vus, [{}] * 4)
         lus = []
         dossiers.rafraichir({}, T, lambda q: lus.append(q) or {}, None)
         self.assertEqual(len(lus), dossiers.PAR_PASSAGE)
@@ -180,8 +206,14 @@ class SousExamen(unittest.TestCase):
 
     def test_le_nom_d_un_autre_pays_est_refuse_dans_toutes_les_ecritures(self):
         for l, nom, c in (("fr", "Espagne", "ES"), ("zh", "西班牙", "ES"), ("th", "โตโก", "TG"), ("nb", "Tyskland", "DE")):
-            self.assertEqual(dossiers.deja_pris(self.actuel, "PT", {l: [nom]}), f"le nom {l} est déjà celui de {c}")
-        self.assertEqual(dossiers.deja_pris(self.actuel, "PT", {"fr": ["République portugaise"]}), "")
+            self.assertEqual(dossiers.deja_pris(self.actuel, "PT", {l: [nom]}), {(l, nom): c})
+        self.assertEqual(dossiers.deja_pris(self.actuel, "PT", {"fr": ["République portugaise"]}), {})
+        r = self.passer({"PT": {"nom": {"fr": ["Espagne", "Lusitanie Inventée", "Portugal"]}}})  # l'un ne retient pas l'autre
+        self.assertEqual((r["noms"], r["refuses"]["PT nom"]["raison"]), ({"PT": {"nom": {"fr": ["Lusitanie Inventée", "Portugal"]}}}, "déjà le nom d'un autre : fr ES"))
+
+    def test_le_temps_manque(self):
+        with mock.patch.object(dossiers, "EXAMEN", -1):
+            self.assertEqual(self.passer({"PT": NOUVEAU})["refuses"]["PT dirigeant"]["raison"], "le temps a manqué")
 
     def test_un_mauvais_dossier_n_arrete_pas_les_autres(self):
         notes = {(): 1, ("FR",): 1, ("PT",): 0, ("FR", "PT"): 0}

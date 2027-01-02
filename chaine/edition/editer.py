@@ -253,7 +253,7 @@ def retire(u: str) -> bool:
     hotes = {p.netloc, nu, *(f"{x}.{nu}" for x in ("www", "m", "mobile", "amp", "cdn"))}
     fins = {p.query, "", "&".join(x for x in p.query.split("&") if not PROVENANCE.fullmatch(x.partition("=")[0].lower()))}
     court = re.sub(r"/amp$", "", p.path.rstrip("/"))
-    return any(identite({"u": urllib.parse.urlunsplit(p._replace(netloc=h, query=q, path=c))}) in liste for h in hotes for q in fins for c in {p.path, *(x + y for x in (p.path.rstrip("/"), court) for y in ("", "/"))})
+    return any(identite({"u": urllib.parse.urlunsplit(p._replace(netloc=h, query=q, path=c))}) in liste for h in hotes for q in fins for c in {p.path, *(x + y for x in (p.path.rstrip("/"), court) for y in ("", "/", "/amp", "/amp/"))})
 
 
 @functools.lru_cache(1)

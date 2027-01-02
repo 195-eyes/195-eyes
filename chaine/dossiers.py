@@ -3,11 +3,12 @@
     python chaine/dossiers.py <noms-neufs.json>
 
 Ce qui est neuf n'entre que dans ces trois cas réunis :
-- il a été lu deux fois : à un jour d'écart au moins pour un dirigeant, à six jours pour un nom. Une plaisanterie ne tient pas si longtemps ;
-- un dirigeant est une personne, nommée dans huit langues au moins ; un nom de pays n'est pas celui d'un autre ;
+- il a été lu deux fois, le même mot : à un jour d'écart au moins pour un dirigeant, à six jours pour un nom. Une plaisanterie ne tient pas si longtemps ;
+- un dirigeant est une personne, et sa fiche la nomme dans huit langues au moins ; un nom de pays n'est pas celui d'un autre ;
 - aucun titre des examens, pour aucun pays, n'est moins bien jugé qu'avant par le premier juge. Les juges suivants ne font que retirer :
   si le premier ne perd rien, l'examen entier ne peut pas empirer.
-Sinon, l'ancien reste, le fichier dit pourquoi, et la question se repose chaque semaine. Un nom ajouté que Wikidata retire s'en va aussitôt.
+Sinon, l'ancien reste, le fichier dit pourquoi, et la question se repose chaque semaine. Un nom de pays ajouté que Wikidata retire s'en va
+aussitôt ; un nom de dirigeant corrigé se remplace en une semaine environ. Un poste vide, ou tenu par un conseil, garde l'ancien nom.
 
 Douze pays au plus par passage, une fiche par seconde. La machine copie ensuite le fichier dans referentiel/, à côté du dépôt ; le premier juge le lit.
 """
@@ -27,7 +28,7 @@ from referentiel import noms as fabrique  # noqa: E402
 
 SEMAINE, JOUR = datetime.timedelta(days=6), datetime.timedelta(days=1)
 DELAIS = {"dirigeant": JOUR, "nom": SEMAINE}
-PAR_PASSAGE, LECTURE = 12, 240  # pays, secondes
+PAR_PASSAGE, LECTURE, EXAMEN = 12, 240, 300  # pays, secondes, secondes
 VIDE = {"lus": {}, "attend": {}, "noms": {}, "refuses": {}}
 
 
@@ -51,7 +52,7 @@ def dirigeants(e: dict, lire=fiche) -> tuple[list[str], dict[str, list[str]]]:
     for q in dict.fromkeys(v["id"] for p in ("P35", "P6") for v in fabrique.valeurs(e, p)):
         x = lire(q)
         noms = etiquettes(x)
-        if "Q5" in [v.get("id") for v in fabrique.valeurs(x, "P31")] and len(noms) >= 8:
+        if "Q5" in [v.get("id") for v in fabrique.valeurs(x, "P31")] and len([l for l in dict(x.get("labels") or {}) if l in fabrique.LANGUES]) >= 8:  # « mul » n'en est pas une
             ids.append(q)
             for l, t in noms.items():
                 r.setdefault(l, set()).update(t)
@@ -72,6 +73,10 @@ def en_commun(a: dict[str, list[str]], b: dict[str, list[str]]) -> dict[str, lis
 
 def reunir(*tous: dict[str, list[str]]) -> dict[str, list[str]]:
     return {l: sorted({x for d in tous for x in d.get(l, ())}) for l in sorted({l for d in tous for l in d})}
+
+
+def differe(a: dict[str, list[str]], b: dict[str, list[str]]) -> bool:
+    return any(plies(a, l) != plies(b, l) for l in {*a, *b})
 
 
 def du_depot(code: str) -> dict:
@@ -101,11 +106,17 @@ def revoir(code: str, e: dict, r: dict, maintenant: datetime.datetime, lire=fich
         vus = en_commun(avant["nom"]["quoi"], plus) if "nom" in avant else {}
         if patienter("nom", vus or plus, bool(vus)):
             prets["nom"] = reunir(actuels, vus)
-    # Les dirigeants : une autre orthographe dans quelques langues n'en fait pas un nouveau.
+    # Les dirigeants : toute différence se propose, même dans une seule langue. Un chef très connu cacherait sinon le départ de l'autre.
     ids, noms = dirigeants(e, lire)
-    actuels = neufs.get("dirigeant", depot["dirigeant"])
-    if 3 * sum(plies(noms, l) != plies(actuels, l) for l in noms) > len(noms) and patienter("dirigeant", ids, avant.get("dirigeant", {}).get("quoi") == ids):
-        prets["dirigeant"] = noms
+    actuels, deja = neufs.get("dirigeant", depot["dirigeant"]), avant.get("dirigeant", {})
+    if ids and differe(noms, actuels):
+        memes = deja.get("quoi") == ids
+        surs = en_commun(noms, deja["noms"]) if memes else {}
+        if patienter("dirigeant", ids, memes):
+            if surs and differe(surs, actuels):
+                prets["dirigeant"] = surs
+        else:
+            attend["dirigeant"]["noms"] = surs or noms
     if attend:
         r["attend"][code] = attend
     if not neufs:
@@ -116,13 +127,14 @@ def revoir(code: str, e: dict, r: dict, maintenant: datetime.datetime, lire=fich
     return prets
 
 
-def deja_pris(juge: Juge, code: str, noms: dict[str, list[str]]) -> str:
-    """Un nom de pays que ce référentiel donne déjà à un autre (« Congo », « Géorgie ») ne s'ajoute pas tout seul."""
+def deja_pris(juge: Juge, code: str, noms: dict[str, list[str]]) -> dict[tuple[str, str], str]:
+    """Un nom de pays que ce référentiel donne déjà à un autre (« Congo », « Géorgie ») ne s'ajoute pas tout seul : {(langue, nom): à qui}."""
+    r = {}
     for l, xs in noms.items():
         for x in xs:
             if autres := {a.pays for a in juge.juger(x, "", l) if a.pays != code and any(i.sorte in ("nom", "sur", "variante") for i in a.indices)}:
-                return f"le nom {l} est déjà celui de {' '.join(sorted(autres))}"
-    return ""
+                r[l, x] = " ".join(sorted(autres))
+    return r
 
 
 def examiner(juge: Juge, motif: str = "*") -> dict[tuple[str, int], tuple]:
@@ -142,19 +154,25 @@ def pire(avant: dict, apres: dict) -> list[str]:
                    if ((oui, sur) > avant[c, i][1:3] if r == "non" else (oui, sur) < avant[c, i][1:3]) or autres - avant[c, i][3]})
 
 
-def passer(r: dict, prets: dict[str, dict], jour: str) -> None:
-    """Tous les changements prêts, ensemble ; si l'un d'eux abîme un examen, chacun à son tour. Un nom refusé ne retient pas un dirigeant."""
-    actuel, lots = Juge(neufs=r["noms"]), []
+def passer(r: dict, prets: dict[str, dict], jour: str, garder=lambda r: None) -> None:
+    """Tous les changements prêts, ensemble ; si l'un d'eux abîme un examen, chacun à son tour. Un nom refusé ne retient ni un autre nom, ni un dirigeant.
+    Ce qui n'a pas eu le temps se repose la semaine suivante, et ce qui est entré est gardé aussitôt."""
+    fin, actuel, lots = time.monotonic() + EXAMEN, Juge(neufs=r["noms"]), []
     for c, x in prets.items():
         for sorte, quoi in x.items():
-            if sorte == "nom" and (raison := deja_pris(actuel, c, en_plus(quoi, r["noms"].get(c, {}).get("nom") or du_depot(c)["nom"]))):
-                r["refuses"][f"{c} {sorte}"] = {"jour": jour, "raison": raison}
-            else:
-                lots.append((c, sorte, quoi))
+            if sorte == "nom" and (pris := deja_pris(actuel, c, en_plus(quoi, r["noms"].get(c, {}).get("nom") or du_depot(c)["nom"]))):
+                r["refuses"][f"{c} nom"] = {"jour": jour, "raison": "déjà le nom d'un autre : " + ", ".join(f"{l} {q}" for (l, _), q in list(pris.items())[:9])}
+                quoi = {l: n for l, xs in quoi.items() if (n := [x for x in xs if (l, x) not in pris])}  # noqa: PLW2901
+                if not en_plus(quoi, r["noms"].get(c, {}).get("nom") or du_depot(c)["nom"]):
+                    continue
+            lots.append((c, sorte, quoi))
     if not lots:
         return
     avant = examiner(actuel)
     for lot in [lots, *([x] for x in lots if len(lots) > 1)]:
+        if time.monotonic() > fin:
+            r["refuses"][" ".join(lot[0][:2])] = {"jour": jour, "raison": "le temps a manqué"}
+            continue
         essai = copy.deepcopy(r["noms"])
         for c, sorte, quoi in lot:
             essai.setdefault(c, {})[sorte] = quoi
@@ -165,7 +183,9 @@ def passer(r: dict, prets: dict[str, dict], jour: str) -> None:
             continue
         r["noms"], avant = essai, apres
         for c, sorte, _ in lot:
-            r["refuses"].pop(f"{c} {sorte}", None)
+            if not r["refuses"].get(f"{c} {sorte}", {}).get("raison", "").startswith("déjà"):
+                r["refuses"].pop(f"{c} {sorte}", None)
+        garder(r)
         if len(lot) == len(lots):
             return
 
@@ -194,7 +214,7 @@ def rafraichir(r: dict, maintenant: datetime.datetime, lire=fiche, examen=passer
             prets[c] = x
     garder(r)
     if prets:
-        examen(r, prets, maintenant.date().isoformat())
+        examen(r, prets, maintenant.date().isoformat(), garder)
     return r
 
 
@@ -207,7 +227,8 @@ def principal() -> int:
         temp = sortie.with_name(sortie.name + ".neuf")
         temp.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         temp.replace(sortie)
-    r = rafraichir(avant if isinstance(avant, dict) else {}, datetime.datetime.now(datetime.UTC).replace(microsecond=0), garder=garder)
+    avant = {k: v for k, v in avant.items() if k in VIDE and isinstance(v, dict)} if isinstance(avant, dict) else {}  # une partie abîmée se refait
+    r = rafraichir(avant, datetime.datetime.now(datetime.UTC).replace(microsecond=0), garder=garder)
     garder(r)
     print(f"{len(r['lus'])} dossiers relus, {len(r['attend'])} à confirmer, {len(r['noms'])} rafraîchis, {len(r['refuses'])} refusés ou pas lus")
     return 0

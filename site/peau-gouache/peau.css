@@ -126,8 +126,8 @@ dialog { margin: auto; inline-size: min(35rem, 100vw - 2rem); max-block-size: 80
 /* Les yeux partout : une rangée en arc au-dessus de la feuille, et un premier sujet montré. */
 .haut > [data-repos] { inline-size: 100%; } .premier { font-size: 1.25rem; } .premier a { color: var(--miel); font-weight: 620; } .premier .note { display: inline; }
 .mur[data-mur="rang"] { block-size: 236px; overflow: hidden; margin-block: 18px 0; } .rang .mur .nomme span:not(.cache) { font-size: 1rem; white-space: nowrap; }
-@media (max-width: 1199px) { .rang .mur .nomme span:not(.cache) { inline-size: var(--case); white-space: normal; line-height: 1.1; overflow-wrap: normal; } }
-@media (max-width: 359px) { .mur[data-mur="rang"] { block-size: 290px; } }
+@media (max-width: 1199px) { .rang .mur .nomme span:not(.cache) { inline-size: var(--case); min-inline-size: min-content; translate: calc(-50% + var(--glisse, 0px)); white-space: normal; line-height: 1.1; overflow-wrap: normal; } }
+@media (max-width: 419px) { .mur[data-mur="rang"] { block-size: 290px; } }
 @media (max-width: 419px) { .rang .mur .nomme span:not(.cache) { letter-spacing: -.035em; } }
 @media (min-width: 760px) { .mur[data-mur="rang"] { block-size: 300px; } }
 @media (min-width: 1200px) { .rang { --haut: 216px; } .mur[data-mur="rang"] { block-size: 216px; overflow: visible; } .avec-mur.rang { min-block-size: 0; } }

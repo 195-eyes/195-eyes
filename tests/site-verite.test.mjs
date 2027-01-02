@@ -107,6 +107,12 @@ test('une liste d’absences qui ne tient pas ne devient jamais « rien d’abse
   }
 });
 
+test('les sept pays de « Passé inaperçu » changent avec le jour de l’édition, pas avec la langue', () => {
+  const sept = (l, heure) => monde.inapercuMonde(Object.assign(Object.create(simple.site), { heure }), l).corps.liste.find((x) => x.manque.length >= 30)?.sept.map((x) => x.code).sort().join();
+  const jours = ['2027-01-01T09:00Z', '2027-01-02T09:00Z', '2027-01-03T09:00Z'].map((h) => sept('fr', h)); assert.ok(jours[0]); assert.equal(new Set(jours).size, 3);
+  assert.equal(sept('fr', '2027-01-01T21:00Z'), jours[0]); for (const l of LANGUES) assert.equal(sept(l, '2027-01-01T09:00Z'), jours[0], l);
+});
+
 test('un seuil absent ou illisible ferme « Passé inaperçu », et une raison inconnue ne s’invente pas un sens', () => {
   const x = lire((e) => { e.vues.JP.inapercu = []; e.vues.BR.inapercu = { raison: 'autre' }; }); const v = (c) => texte(x.voir(inapercu(x.site, 'fr', c))); const t = x.site.textes.fr;
   assert.ok(v('JP').includes(t.inapercu.rien.split('{')[0].trim())); const peu = t.commun.etats.peu_medias.split('{')[0].trim(); assert.ok(!v('BR').includes(peu) && !v('BR').includes(t.inapercu.rien.split('{')[0].trim()));

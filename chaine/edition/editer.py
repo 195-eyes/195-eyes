@@ -332,6 +332,25 @@ def ouvert(f: Fenetre, xs: list[dict], pays: str) -> bool:
     return any(se_montre(f, a, pays) for a in oui) or len({a["s"] for a in oui}) >= 2
 
 
+def depeche(a: dict, reprises: dict[str, tuple[int, int]]) -> int | str:
+    """Le numéro de sa dépêche ; à défaut, son adresse : ce titre n'est repris de personne."""
+    return reprises.get(a["u"], (a["u"], 1))[0]
+
+
+def qui_ouvrirait(f: Fenetre, xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]], lues: set[tuple]) -> list[dict]:
+    """Les titres à lire d'abord pour qu'un œil fermé s'ouvre vite : il en faut deux, de deux médias, où le second juge est très sûr. L'accord du petit
+    modèle suffit alors, et il répond plus vite que le grand. Rien s'il n'y en a pas assez : le chemin ordinaire s'en charge.
+
+    Deux avis séparés, sinon rien : deux copies d'une dépêche n'en font qu'un, et une dépêche déjà lue (« lues ») n'en donne pas un second.
+    Seulement des titres qui peuvent se montrer : le grand les lira ensuite, et l'œil se referme s'il les refuse."""
+    deja = {a["s"] for a in xs if a["r"] and confirme(f, a, pays)}
+    libres = [a for a in xs if a["s"] not in deja and est_net(a, pays) and (depeche(a, reprises), pays) not in lues]
+    r: dict[str, dict] = {}
+    for a in ranger_titres(libres, pays, reprises):
+        r.setdefault(a["s"], a)
+    return [*r.values()][:2 - len(deja)] if len(deja) + len(r) >= 2 else []
+
+
 def confirme_a_part(f: Fenetre, a: dict, pays: str) -> bool:
     return f.cotes.get(f"{identite(a)} {pays}", 0.0) >= juge3.A_PART
 
@@ -481,8 +500,11 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
             ou[i].add(pays)
     vus: dict[str, dict] = {}
     oui: dict[str, dict] = {}
+    ouvre: dict[str, set] = collections.defaultdict(set)
     for n, a in enumerate(plus):
         demander(a, None, (0, n))
+    severes = crans()
+    lues = {(depeche(a, reprises), p) for a in f.articles.values() if a.get("p") for i in (identite(a),) for p in a["p"] if f"{i} {p}" in f.tiers or f"{i} {p}" in f.petits}
     vides = {*parlent} - {*ouverts(f, parlent)}  # un pays dont rien n'est encore confirmé passe avant les autres : sa page attend
     for pays, par in parlent.items():
         # Une page vide reçoit d'abord un titre, du regard le plus sûr et le plus fourni ; puis un autre. Une page ouverte n'est pas pressée.
@@ -504,6 +526,10 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
                     demander(a, pays, rang(n, a), vers=())
             if any("e" in a for a in suite) and (a := next((a for a in suite if "e" not in a), None)):  # pendant un silence électoral, lui seul restera
                 demander(a, pays, rang(0, a))
+            if not ouverte and not severes.get(pays):  # un pays surveillé attend toujours le grand
+                for n, a in enumerate(qui_ouvrirait(f, libres, pays, reprises, lues)):
+                    demander(a, pays, rang(n, a), vers=())
+                    ouvre[identite(a)].add(pays)
             manque = set(LANGUES)  # les langues où ce couple n'a encore aucun titre à montrer
             for n, a in enumerate(suite[:MONTRES + RESERVE]):
                 if n < MONTRES or manque:
@@ -514,7 +540,7 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
         for de, xs in par.items():
             for a in ranger_titres([a for a in xs if not mal_compris(f, a)], pays, reprises, 2)[:1]:
                 demander(a, pays, (2.5, True, 0, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
-    resumes, hauts = resumes or {}, crans()  # un pays où l'on a constaté des erreurs : le grand y relit tout
+    resumes, hauts = resumes or {}, severes  # un pays où l'on a constaté des erreurs : le grand y relit tout
     for i in rangs:  # le petit a déjà dit oui : seul le grand doit encore répondre
         oui[i] = {p: juge3.NET for p in pour[i] if f.tiers.get(f"{i} {p}") == juge3.ATTEND and a_relire(f, vus[i], p)}
     votes = {i: (sorted(p for p in pour[i] if p in oui[i] or f"{i} {p}" not in f.tiers), sorted(p for p in cote[i] if f"{i} {p}" not in f.cotes)) for i in rangs}
@@ -522,7 +548,7 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     vers = {i: [] if f.prives.get(i) == 1 else [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
     ailleurs = {identite(a) for a in plus} | {i for i, a in vus.items() if any(se_montre(f, a, p) or confirme_a_part(f, a, p) for p in a.get("p", ()))}
     lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i],
-               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"certain": certain} if (certain := [p for p in votes[i][0] if vus[i]["p"][p][1] >= CERTAIN]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := oui[i] | {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"sur": 1} if i in ailleurs else {}), **({"q": f.prives[i]} if i in f.prives else {})}
+               **({"ouvre": o} if (o := [p for p in votes[i][0] if p in ouvre[i]]) else {}), **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"certain": certain} if (certain := [p for p in votes[i][0] if vus[i]["p"][p][1] >= CERTAIN]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := oui[i] | {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"sur": 1} if i in ailleurs else {}), **({"q": f.prives[i]} if i in f.prives else {})}
               for i in sorted(rangs, key=rangs.get) if (vers[i] or i not in f.prives or any(votes[i]))]
     # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
     connues = {x["id"]: x for x in lignes}

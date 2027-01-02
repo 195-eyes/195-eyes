@@ -238,11 +238,13 @@ jobs:
         with:
           path: modeles/grand
           key: grand-93567e57a8fe
-      # Les consignes déjà lues par les deux modèles : quatre cents mégaoctets de calculs, sans aucun titre. Elles changent avec les consignes, les modèles ou la machine.
+      # Les consignes déjà lues par les deux modèles : quatre cents mégaoctets de calculs, sans aucun titre. Quand une consigne change,
+      # les autres se reprennent quand même : chacune a l'empreinte de son texte pour nom. Un autre modèle ou une autre machine repart de zéro.
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: modeles/consignes
-          key: consignes-${{ hashFiles('chaine/tri/juge3.py', 'chaine/tri/meme.py', 'chaine/tri/prive.py', 'chaine/traduction/sens.py', 'chaine/traduction/traduire.py', 'machine/modeles.json', 'machine/Dockerfile') }}
+          key: consignes-${{ hashFiles('machine/modeles.json', 'machine/Dockerfile') }}-${{ hashFiles('chaine/tri/juge3.py', 'chaine/tri/meme.py', 'chaine/tri/prive.py', 'chaine/traduction/sens.py', 'chaine/traduction/traduire.py') }}
+          restore-keys: consignes-${{ hashFiles('machine/modeles.json', 'machine/Dockerfile') }}-
       - name: Le troisième juge, puis la traduction et son témoin
         env:
           CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}

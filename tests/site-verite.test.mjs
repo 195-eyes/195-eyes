@@ -321,7 +321,7 @@ test('un sujet sans titre à montrer n’annonce pas de titres', () => {
 
 test('une variation ne dit jamais un nombre qui ne veut rien dire', () => {
   const { site } = simple; const dire = (x) => changement(site, 'fr', { de: 'JP', sujet: null, medias: 2, ...x }, 'BR');
-  const zero = dire({ sens: 'moins', fois: 18, articles: 0, medias: 0 }); assert.match(zero.phrase, /d’habitude.*Aujourd’hui, nous n’y avons rien trouvé de sûr\.$/); assert.equal(zero.preuve, null);
+  const zero = dire({ sens: 'moins', fois: 18, articles: 0, medias: 0 }); assert.match(zero.phrase, /d’habitude.*Aujourd’hui, nous n’avons trouvé aucun article dont nous soyons sûrs\.$/); assert.equal(zero.preuve, null);
   assert.ok(!/\d/.test(dire({ sens: 'plus', fois: 92, articles: 46 }).phrase)); // l'habitude : un demi-article
   assert.match(dire({ sens: 'plus', fois: 5, articles: 50 }).phrase, / 5 fois plus/); assert.match(dire({ sens: 'moins', fois: 4, articles: 3 }).phrase, / 4 fois moins/);
 });

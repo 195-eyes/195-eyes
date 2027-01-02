@@ -185,7 +185,7 @@
    "vide": "Leerer Platz: Wir lesen keine Zeitung von dort, es hat diesmal nicht geklappt, oder wir prüfen noch.",
    "liste": "Alle Länder als Liste"
   },
-  "tri": "Zuerst die Länder, deren Presse gemessen an ihrer Größe am meisten darüber berichtet.",
+  "tri": "Zuerst die Länder, deren Presse gemessen an ihrer Größe am meisten darüber berichtet. Danach jene mit weniger als fünf Artikeln.",
   "fiche": {
    "titre": "Was {presse2} {du_pays} schreibt",
    "compte": "{articles} in {medias}, das sind {part} der Artikel, die wir dort gelesen haben.",
@@ -200,12 +200,12 @@
     "one": "Dazu 1 Artikel {autres_medias}, gezählt, aber nicht gezeigt.",
     "other": "Dazu {n} Artikel {autres_medias}, gezählt, aber nicht gezeigt."
    },
-   "sans_titre": "Artikel lesen (Schlagzeile noch nicht geprüft)",
+   "sans_titre": "Artikel lesen (Schlagzeile, die wir nicht zeigen)",
    "autres_detail": "Wir zählen alle Medien, die wir lesen. Wir zeigen nur die, die in zwei unabhängigen Listen anerkannt sind."
   },
   "change": {
    "titre": "Was sich ändert",
-   "zero": "{Presse2} berichtet sonst {du_pays}. Heute haben wir dort nichts Sicheres gefunden.",
+   "zero": "{Presse2} berichtet sonst {du_pays}. Heute haben wir keinen Artikel gefunden, bei dem wir sicher sind.",
    "plus": {
     "one": "{Presse2} berichtet öfter {du_pays} als sonst.",
     "other": "{Presse2} berichtet {n}-mal so oft {du_pays} wie sonst."
@@ -259,14 +259,13 @@
   },
   "aucun": "Dieses Thema steht in unserem Wörterbuch, aber wir haben heute nichts Sicheres gefunden.",
   "trop_rare": "Wir haben dieses Thema gefunden, aber in zu wenigen Medien, um zu sagen, dass ein Land darüber berichtet.",
-  "voir_pays": "Ein Land: sehen Sie, was andere darüber berichten",
   "inconnu": "Dieses Thema kennen wir nicht. Versuchen Sie es mit einem anderen oder einem kürzeren Wort.",
   "inconnu_detail": "Die Suche kennt Orte, Institutionen, Ereignisse und Themen. Zu Privatpersonen gibt sie keine Antwort.",
   "panne": "Die Suche hat nicht geklappt. Prüfen Sie Ihre Verbindung und versuchen Sie es noch einmal."
  },
  "comparer": {
   "intro": "Dasselbe Ereignis, in {n} Ländern erzählt. Markiert sind die Wörter, die sich unterscheiden.",
-  "intro_sans_mots": "Ein Ereignis, in {n} Ländern erzählt. Wenn zwei Länder für dieselbe Tatsache verschiedene Wörter wählen, heben wir sie hervor. Hier ist kein Unterschied sicher genug.",
+  "intro_sans_mots": "Ein Ereignis, in {n} Ländern erzählt. Wenn die Presse zweier Länder für dieselbe Tatsache verschiedene Wörter wählt, heben wir sie hervor. Hier ist kein Unterschied sicher genug.",
   "evenements": "Die Ereignisse des Tages",
   "autre_evenement": "Anderes Ereignis ansehen",
   "remplacer": "Diese Schlagzeile ersetzen",
@@ -315,6 +314,7 @@
   "part": "{part} der Artikel",
   "courbe": "Die letzten 30 Tage",
   "courbe_legende": "Wie viele Länder {du_pays} berichten, Tag für Tag",
+  "courbe_haut": "Höchstwert: {pays}",
   "courbe_manque": "Tag ohne vollständige Zahlen",
   "medias": "Die großen Medien dort",
   "medias_note": "Eine Auswahl aus den anerkannten Medien, die wir lesen. Das ist keine Rangliste.",
@@ -565,7 +565,7 @@
    "titre": "Die Medien",
    "p1": "Ein Medium ist anerkannt, wenn es in mindestens zwei unabhängigen Listen steht, wenn seine Redaktion bekannt ist und wenn es auf keiner Ausschlussliste steht. Das Verzeichnis enthält {medias_reconnus} davon, in {couverts} Ländern und Gebieten.",
    "p2": "Die anderen Medien, deren Land wir kennen, werden gezählt, aber nie gezeigt.",
-   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Führt State Media Monitor ein privates Medium unter jenen, deren Linie die Machthaber kontrollieren, lautet die Kennzeichnung „Privat, redaktionelle Linie staatlich kontrolliert“. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört oder wer es kontrolliert, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
+   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Führt State Media Monitor ein privates Medium unter jenen, deren Linie staatlich kontrolliert wird, lautet die Kennzeichnung „Privat, redaktionelle Linie staatlich kontrolliert“. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört oder wer es kontrolliert, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
    "p4": "Ganz ausgeschlossen sind Medien, deren Verbreitung die Europäische Union verboten hat, ihre Spiegelseiten und Netzwerke gefälschter Websites, die in amtlichen Berichten beschrieben sind. Diese Liste wird jede Woche mit ihrer Quelle abgeglichen."
   },
   "tri": {

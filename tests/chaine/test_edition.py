@@ -130,7 +130,13 @@ class Vingt4Heures(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:  # et la mise à jour suivante s'en souvient
             f.garder(pathlib.Path(d) / "etat.gz")
             self.assertEqual(editer.Fenetre.relire(pathlib.Path(d) / "etat.gz").ajouter([a("m.a1.de/pont-ferme")], {}), 0)
-        self.assertEqual(len(fenetre(([a(f"www.a1.de/lire.php?id={n}", "A1 Nouvelles") for n in range(3)], OUI)).articles), 3)  # le titre du site, pas celui de l'article
+        for n, titre, fins in (
+                (1, "大桥今晚关闭", ("", "?source=home", "?from=app", "?utm_source=x&utm_medium=y")),  # un titre chinois est court : la provenance n'y change rien non plus
+                (1, "Le pont inventé de Valmer ferme ce soir", ("?id=7", "?id=7&dsrc=abc", "/amp?id=7", "/?cat_id=2&id=7")),
+                (3, "A1 Nouvelles", ("?id=0", "?id=1", "?id=2")), (3, "A1 Nouvelles, toute l'actualité de Valmer", ("?nid=0", "?nid=1", "?nid=2")),  # le titre du site, pas celui de l'article
+                (2, "A1 Nouvelles", ("?ville=x", "?ville=y")), (2, "Le pont inventé de Valmer ferme ce soir", ("-a", "-b"))):
+            with self.subTest(titre, fins=fins):
+                self.assertEqual(len(fenetre(([a(f"www.a1.de/lire{x}", titre) for x in fins], OUI)).articles), n)
         f.vus = {}  # un état écrit avant cette règle
         self.assertEqual(f.ajouter([a("m.a1.de/pont-ferme")], {}), 0)
 

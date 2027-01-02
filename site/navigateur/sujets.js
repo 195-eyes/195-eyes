@@ -3,7 +3,7 @@
 import { casier, cles, convient, motsDe } from '../commun/chercher.js';
 import { reponse as repondre } from '../commun/sujet.js';
 
-const { $, $$, FICHIERS, Q, demander, formes, heures, html, l, marquerSuivis, mur, nomPays, pays, poser, reponse, suivis, t, taire } = globalThis.outils195;
+const { $, $$, FICHIERS, Q, demander, formes, heures, html, l, marquerSuivis, mur, nomPays, poser, reponse, suivis, t, taire, trouver } = globalThis.outils195;
 const { casiers, langues } = FICHIERS; const rang = langues.indexOf(l);
 const champ = $('#q'); const boite = $('[data-propositions]'); const place = $('[data-reponse]'); const lus = Number(document.body.dataset.lus);
 let trouves = []; let tour = 0;
@@ -18,8 +18,8 @@ async function proposer() {
   trouves = liste.filter(([, , noms, autres]) => convient(mots, [...noms, ...(autres ?? [])]))
     .sort((a, b) => b[2].some((s) => motsDe(s).join(' ') === exact) - a[2].some((s) => motsDe(s).join(' ') === exact) || b[1] - a[1]).slice(0, 8);
   // Un pays n'est pas un sujet : sa page répond mieux, et elle est proposée d'abord.
-  const noms = t.brut('commun.autres_noms'); const lieux = [...pays.values()].filter((p) => convient(mots, [p.nom, p.en, ...(noms[p.code] ?? [])])).slice(0, 3);
-  poser(boite, trouves.length || lieux.length ? html`${lieux.map((p) => html`<li><a href="/${l}/${p.adresse}">${p.nom}</a> <span class="note">${t('sujets.voir_pays')}</span></li>`)}${trouves.map(([q, k, noms]) => html`<li><button type="button" data-sujet-choisi="${q}"><span>${noms[rang]}</span> <span class="note">${k ? t('commun.nombres.pays', { n: k }) : ''}</span></button></li>`)}` : html`<li>${t('sujets.inconnu')} ${t('sujets.inconnu_detail')}</li>`);
+  const lieux = trouver(champ.value).slice(0, 3);
+  poser(boite, trouves.length || lieux.length ? html`${lieux.map((p) => html`<li><a href="/${l}/${p.adresse}">${p.nom}</a> <span class="note">${t('commun.onglets.pays')}</span></li>`)}${trouves.map(([q, k, noms]) => html`<li><button type="button" data-sujet-choisi="${q}"><span>${noms[rang]}</span> <span class="note">${k ? t('commun.nombres.pays', { n: k }) : ''}</span></button></li>`)}` : html`<li>${t('sujets.inconnu')} ${t('sujets.inconnu_detail')}</li>`);
 }
 
 async function montrer(q, nom) {
@@ -41,7 +41,7 @@ async function montrer(q, nom) {
 
 let attente;
 champ.addEventListener('input', () => { clearTimeout(attente); attente = setTimeout(proposer, 160); });
-$('[data-cherche]').addEventListener('submit', async (e) => { e.preventDefault(); clearTimeout(attente); await proposer(); if (trouves.length) montrer(trouves[0][0], trouves[0][2][rang]); });
+$('[data-cherche]').addEventListener('submit', async (e) => { e.preventDefault(); clearTimeout(attente); await proposer(); const p = $('a', boite); if (p) location.href = p.href; else if (trouves.length) montrer(trouves[0][0], trouves[0][2][rang]); });
 boite.addEventListener('click', (e) => { const b = e.target.closest('[data-sujet-choisi]'); if (b) montrer(b.dataset.sujetChoisi, b.querySelector('span').textContent); });
 const adresse = () => { const q = location.hash.slice(1); if (Q.test(q)) montrer(q); };
 addEventListener('hashchange', adresse); adresse();

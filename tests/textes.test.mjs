@@ -256,6 +256,8 @@ test('arabe : le nom et l’adresse sont isolés dans chaque phrase, et une adre
 test('allemand : « über », les guillemets, et « Uhr » après l’heure', () => {
   for (const [code, p] of Object.entries({ vous: TEXTES.de.commun.vous, ...lire('pays-de.json') })) { assert.match(p.du_pays, /^über \S/, code); assert.match(p.dans_presse, /^in der /, code); }
   for (const [k, x] of plat(TEXTES.de)) for (const s of chaines(x)) assert.doesNotMatch(s.replace(/„[^„“”"]*“/g, ''), /[„“”"«»]/, `${k} : guillemets`);
+  // En portugais, « a imprensa » porte déjà son article : « a {presse} » dirait « a a imprensa ».
+  for (const s of chaines(TEXTES.pt)) assert.ok(!/(^|\s)(a|à|de|em|por) \{presse/.test(s), s);
   assert.ok(chaines(TEXTES.de.sujets.depuis).every((s) => s.includes('{dans_presse2}')));
   const h = '2027-01-02T15:05Z';
   assert.deepEqual([dater('de').heure(h, 'UTC'), dater('de').heure(h, 'Europe/Paris'), dater('de').moment(h, 'Europe/Paris'), dater('es').heure(h, 'UTC'), dater('fr').heure(h, 'UTC')], ['15:05 Uhr UTC', '16:05 Uhr', '2. Januar um 16:05 Uhr', '15:05 h UTC', '15:05 UTC']);

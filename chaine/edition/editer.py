@@ -15,6 +15,7 @@ import functools
 import hashlib
 import json
 import pathlib
+import re
 import sys
 import urllib.parse
 
@@ -61,11 +62,18 @@ def identite(a: dict) -> str:
     return hashlib.blake2b(a["u"].encode(), digest_size=9).hexdigest()
 
 
+# Ce qui suit le « ? » d'une adresse. Un numéro désigne l'article ; une provenance (« source », « utm_… ») n'y change rien. Relevé sur quatre jours.
+NUMERO = re.compile(r"(?:news|article|art|story|post|doc)?_?id|[na]id|no|idx|cntn_cd")
+PROVENANCE = re.compile(r"(?:utm|ga|mc|ed|at)_.*|(?:fp|ifr)-.*|_|_gl|[fg]bclid|gclid|(?:d|cm)?src|source|from|ref|referr?er|referrerpost|homepageposition|ctrack|oaid|hpid|int_campaign|cmpid|tpcc|ncid"
+                        r"|fm|rand|cmpt_cd|page_cd|blck_no|srs_cd|newsall|focusid|amp|output|share|lang_from")
+
+
 def jumeau(a: dict) -> str:
     """Ce qui fait qu'un article est le même sous deux adresses : le média, le chemin et le titre. « www. », « m. » ou « ?source=… » n'y changent rien.
-    Un titre très court est souvent celui du site, le même partout : alors la fin de l'adresse (« ?id=12 ») compte aussi."""
+    Un numéro différent reste un autre article. Et un titre très court est souvent celui du site, le même partout : alors tout ce qui n'est pas une provenance compte."""
     p = urllib.parse.urlsplit(a["u"])
-    return hashlib.blake2b(f"{a['s']}\n{p.path.rstrip('/')}\n{a['ti']}\n{p.query if len(a['ti']) < 30 else ''}".encode(), digest_size=5).hexdigest()
+    fin = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True) if NUMERO.fullmatch(k.lower()) or (len(a["ti"]) < 30 and not PROVENANCE.fullmatch(k.lower()))]
+    return hashlib.blake2b(f"{a['s']}\n{urllib.parse.unquote(p.path).rstrip('/').removesuffix('/amp')}\n{a['ti']}\n{sorted(fin)}".encode(), digest_size=5).hexdigest()
 
 
 def noter(a: dict, notes: dict[str, list[float]]) -> dict:

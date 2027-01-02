@@ -186,7 +186,7 @@
    "vide": "Lugar vazio: não lemos nenhum jornal de lá, a leitura falhou ou ainda estamos verificando.",
    "liste": "Todos os países, em lista"
   },
-  "tri": "Primeiro, as imprensas que mais falam disso em proporção ao seu tamanho.",
+  "tri": "Primeiro, as imprensas que mais falam disso em proporção ao seu tamanho. As que têm menos de cinco artigos vêm depois.",
   "fiche": {
    "titre": "O que {presse2} diz sobre {pays}",
    "compte": "{articles} em {medias}, ou seja, {part} dos artigos lidos nessa imprensa.",
@@ -201,12 +201,12 @@
     "one": "E mais 1 artigo {autres_medias}, contado mas não mostrado.",
     "other": "E mais {n} artigos {autres_medias}, contados mas não mostrados."
    },
-   "sans_titre": "Ler o artigo (título ainda não verificado)",
+   "sans_titre": "Ler o artigo (título que não mostramos)",
    "autres_detail": "Contamos todos os meios de comunicação que lemos e mostramos só os que duas listas independentes reconhecem."
   },
   "change": {
    "titre": "O que muda",
-   "zero": "{Presse2} costuma falar {du_pays}. Hoje, não encontramos nela nada de que tenhamos certeza.",
+   "zero": "{Presse2} costuma falar {du_pays}. Hoje, não encontramos nenhum artigo de que tenhamos certeza.",
    "plus": {
     "one": "{Presse2} fala {du_pays} mais do que de costume.",
     "other": "{Presse2} fala {n} vezes mais {du_pays} do que de costume."
@@ -260,7 +260,6 @@
   },
   "aucun": "Este tema está no nosso dicionário, mas hoje não encontramos nada de que tenhamos certeza.",
   "trop_rare": "Encontramos este tema, mas em um número pequeno demais de meios de comunicação para dizer que um país fala dele.",
-  "voir_pays": "Um país: veja o que os outros dizem dele",
   "inconnu": "Não conhecemos este tema. Tente outra palavra, ou uma palavra mais curta.",
   "inconnu_detail": "A pesquisa conhece lugares, instituições, acontecimentos e temas. Ela não dá nenhuma resposta sobre pessoas que não são figuras públicas.",
   "panne": "Não foi possível fazer a pesquisa. Verifique a internet e tente de novo."
@@ -316,6 +315,7 @@
   "part": "{part} dos artigos lidos",
   "courbe": "Os últimos trinta dias",
   "courbe_legende": "Quantos países falam {du_pays}, dia a dia",
+  "courbe_haut": "Máximo: {pays}",
   "courbe_manque": "Dia sem dados completos",
   "medias": "Os grandes meios de comunicação",
   "medias_note": "Uma seleção entre os meios de comunicação reconhecidos que lemos. Não é uma classificação.",
@@ -350,7 +350,7 @@
    "premier": "Quem mais fala do assunto é {presse2}: {part} dos artigos lidos.",
    "suivants": "O assunto também é frequente {liste_en_pays}.",
    "sa_presse": "No sentido inverso, {presse} fala sobretudo {liste_du_pays}.",
-   "ses_sujets": "Quanto a {presse}, estes são os temas que mais aparecem hoje: {sujets}.",
+   "ses_sujets": "Os temas que mais aparecem hoje {dans_presse}: {sujets}.",
    "lecture": "Lemos {medias} {en_pays}."
   }
  },

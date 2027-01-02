@@ -184,7 +184,7 @@
    "vide": "Empty place: we read no newspaper from there, reading it failed, or we are still checking.",
    "liste": "All countries, as a list"
   },
-  "tri": "The presses that talk about it most, for their size, come first.",
+  "tri": "First come the presses that talk about it most, for their size. Those with fewer than five articles come after.",
   "fiche": {
    "titre": "What {presse2} says about {pays}",
    "compte": "{articles} in {medias}, or {part} of the articles we read there.",
@@ -199,12 +199,12 @@
     "one": "And 1 article {autres_medias}, counted but not shown.",
     "other": "And {n} articles {autres_medias}, counted but not shown."
    },
-   "sans_titre": "Read the article (headline not yet checked)",
+   "sans_titre": "Read the article (headline we do not show)",
    "autres_detail": "We count every outlet we read, and show only those recognised by two independent lists."
   },
   "change": {
    "titre": "What is changing",
-   "zero": "{Presse2} usually talks about {pays}. Today, we found nothing certain there.",
+   "zero": "{Presse2} usually talks about {pays}. Today, we found no article we can be sure of.",
    "plus": {
     "one": "{Presse2} is talking about {pays} more than usual.",
     "other": "{Presse2} is talking about {pays} {n} times as much as usual."
@@ -258,7 +258,6 @@
   },
   "aucun": "This topic is in our dictionary, but we found nothing we can be sure of today.",
   "trop_rare": "We found this topic, but in too few outlets to say that a country is talking about it.",
-  "voir_pays": "A country: see what others say about it",
   "inconnu": "We do not know this topic. Try another word, or a shorter one.",
   "inconnu_detail": "Search knows places, institutions, events and themes. It gives no answer about private individuals.",
   "panne": "The search did not go through. Check your connection, then try again."
@@ -314,6 +313,7 @@
   "part": "{part} of its articles",
   "courbe": "The past thirty days",
   "courbe_legende": "How many countries talk about {pays}, day by day",
+  "courbe_haut": "At its highest: {pays}",
   "courbe_manque": "Day without full figures",
   "medias": "Its main outlets",
   "medias_note": "A selection from the recognised outlets we read. It is not a ranking.",

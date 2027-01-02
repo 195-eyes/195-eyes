@@ -184,7 +184,7 @@
    "vide": "Place vide : nous n’y lisons aucun journal, la lecture a échoué, ou nous vérifions encore.",
    "liste": "Tous les pays, en liste"
   },
-  "tri": "Les presses qui en parlent le plus, pour leur taille, viennent d’abord.",
+  "tri": "D’abord les presses qui en parlent le plus, pour leur taille. Celles qui ont moins de cinq articles viennent après.",
   "fiche": {
    "titre": "Ce que {presse2} dit {du_pays}",
    "compte": "{articles} dans {medias}, soit {part} des articles lus dans cette presse.",
@@ -199,12 +199,12 @@
     "one": "Et 1 article {autres_medias}, compté mais non affiché.",
     "other": "Et {n} articles {autres_medias}, comptés mais non affichés."
    },
-   "sans_titre": "Lire l’article (titre pas encore vérifié)",
+   "sans_titre": "Lire l’article (titre que nous ne montrons pas)",
    "autres_detail": "Nous comptons tous les médias que nous lisons, et nous montrons seulement ceux que deux listes indépendantes reconnaissent."
   },
   "change": {
    "titre": "Ce qui change",
-   "zero": "{Presse2} parle d’habitude {du_pays}. Aujourd’hui, nous n’y avons rien trouvé de sûr.",
+   "zero": "{Presse2} parle d’habitude {du_pays}. Aujourd’hui, nous n’avons trouvé aucun article dont nous soyons sûrs.",
    "plus": {
     "one": "{Presse2} parle {du_pays} plus que d’habitude.",
     "other": "{Presse2} parle {du_pays} {n} fois plus que d’habitude."
@@ -258,7 +258,6 @@
   },
   "aucun": "Ce sujet est dans notre dictionnaire, mais nous n’avons rien trouvé de sûr aujourd’hui.",
   "trop_rare": "Nous avons trouvé ce sujet, mais dans trop peu de médias pour dire qu’un pays en parle.",
-  "voir_pays": "Un pays : voir ce que les autres en disent",
   "inconnu": "Nous ne connaissons pas ce sujet. Essayez un autre mot, ou un mot plus court.",
   "inconnu_detail": "La recherche connaît des lieux, des institutions, des événements et des thèmes. Elle ne répond rien sur un particulier.",
   "panne": "La recherche n’a pas pu se faire. Vérifiez votre connexion, puis réessayez."
@@ -314,6 +313,7 @@
   "part": "{part} de ses articles",
   "courbe": "Les trente derniers jours",
   "courbe_legende": "Combien de pays parlent {du_pays}, jour par jour",
+  "courbe_haut": "Au plus haut : {pays}",
   "courbe_manque": "Jour sans relevé complet",
   "medias": "Ses grands médias",
   "medias_note": "Un choix parmi les médias reconnus que nous lisons. Ce n’est pas un classement.",
@@ -348,7 +348,7 @@
    "premier": "C’est {presse2} qui en parle le plus : {part} de ses articles.",
    "suivants": "On en parle aussi beaucoup {liste_en_pays}.",
    "sa_presse": "Dans l’autre sens, {presse} parle surtout {liste_du_pays}.",
-   "ses_sujets": "{Presse}, elle, parle surtout de ces sujets : {sujets}.",
+   "ses_sujets": "Aujourd’hui, les sujets qui reviennent le plus dans {presse} : {sujets}.",
    "lecture": "Nous lisons {medias} {en_pays}."
   }
  },

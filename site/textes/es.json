@@ -184,7 +184,7 @@
    "vide": "Espacio vacío: no leemos ningún periódico de allí, la lectura ha fallado o todavía lo estamos comprobando.",
    "liste": "Todos los países, en una lista"
   },
-  "tri": "Primero, las prensas que más hablan de ello en proporción a su tamaño.",
+  "tri": "Primero, las prensas que más hablan de ello en proporción a su tamaño. Las que tienen menos de cinco artículos van después.",
   "fiche": {
    "titre": "Lo que {presse2} dice {du_pays}",
    "compte": "{articles} en {medias}, es decir, el {part} de los artículos leídos en esa prensa.",
@@ -199,12 +199,12 @@
     "one": "Y 1 artículo {autres_medias}, que entra en el recuento, pero no se muestra.",
     "other": "Y {n} artículos {autres_medias}, que entran en el recuento, pero no se muestran."
    },
-   "sans_titre": "Leer el artículo (titular aún sin comprobar)",
+   "sans_titre": "Leer el artículo (titular que no mostramos)",
    "autres_detail": "Contamos los artículos de todos los medios que leemos, pero solo mostramos los medios que reconocen dos listas independientes."
   },
   "change": {
    "titre": "Lo que cambia",
-   "zero": "{Presse2} suele hablar {du_pays}. Hoy no hemos encontrado en ella nada seguro.",
+   "zero": "{Presse2} suele hablar {du_pays}. Hoy no hemos encontrado ningún artículo del que estemos seguros.",
    "plus": {
     "one": "{Presse2} habla {du_pays} más que de costumbre.",
     "other": "{Presse2} habla {du_pays} {n} veces más que de costumbre."
@@ -258,7 +258,6 @@
   },
   "aucun": "Este tema está en nuestro diccionario, pero hoy no hemos encontrado nada que podamos dar por seguro.",
   "trop_rare": "Hemos encontrado este tema, pero no en suficientes medios para decir que un país habla de él.",
-  "voir_pays": "Un país: vea qué dicen de él los demás",
   "inconnu": "No conocemos este tema. Pruebe con otra palabra, o con una más corta.",
   "inconnu_detail": "El buscador conoce lugares, instituciones, acontecimientos y temas. No da ninguna respuesta sobre particulares.",
   "panne": "No se ha podido hacer la búsqueda. Compruebe su conexión e inténtelo de nuevo."
@@ -314,6 +313,7 @@
   "part": "{part} de sus artículos",
   "courbe": "Los últimos treinta días",
   "courbe_legende": "Cuántos países hablan {du_pays}, día a día",
+  "courbe_haut": "Máximo: {pays}",
   "courbe_manque": "Día sin datos completos",
   "medias": "Los grandes medios",
   "medias_note": "Una selección de los medios reconocidos que leemos. No es una clasificación.",

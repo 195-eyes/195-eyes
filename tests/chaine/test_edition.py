@@ -40,16 +40,9 @@ class Medias:
         return self.vus.setdefault(site, Media(site, site[-2:].upper(), f"Journal {site}", site.startswith("a"), etat={"controle": "contrôlé par l'État", "source": "State Media Monitor"} if site == "a9.de" else None))
 
 
-def setUpModule():
-    """Les langues inventées des titres inventés (« jp ») n'ont pas d'examen : ici, toutes se montrent, sauf dans l'essai qui en parle."""
-    p = mock.patch.object(editer, "langues_sures", return_value=None)
-    p.start()
-    unittest.addModuleCleanup(p.stop)
-
-
 def article(n, site, titre=None, pays=("FR",), sur=1, heure="2026-12-31T08:00Z", **plus):
     """Une ligne de tranche. Le titre est inventé, long comme un vrai."""
-    a = {"u": f"https://{site}/{n}", "s": site, "de": site[-2:].upper(), "r": int(site.startswith("a")), "l": site[-2:], "ti": titre or f"Un titre inventé numéro {n} sur {site}", "t": heure}
+    a = {"u": f"https://{site}/{n}", "s": site, "de": site[-2:].upper(), "r": int(site.startswith("a")), "l": {"jp": "ja", "br": "pt"}.get(site[-2:], site[-2:]), "ti": titre or f"Un titre inventé numéro {n} sur {site}", "t": heure}
     if pays:
         a |= {"p": {p: [sur, f"{p} ? {n}"] for p in pays}, "x": f"{a['ti']} — un résumé secret"}
     return a | plus
@@ -569,7 +562,7 @@ class Assembler(unittest.TestCase):
         self.assertEqual({u[-1]: "k" in a for u, a in f.articles.items()}, {"2": True, "1": False})
 
     def test_un_titre_trop_long_ne_se_montre_pas(self):
-        self.assertEqual([editer.court({"ti": t}) for t in ("x" * 160, "x" * 161, "un " * 25, "un " * 26, "court")], [True, False, True, False, False])
+        self.assertEqual([editer.court({"ti": t, "l": "fr"}) for t in ("x" * 160, "x" * 161, "un " * 25, "un " * 26, "court")], [True, False, True, False, False])
 
     def test_un_pays_sans_examen_reussi_ne_montre_rien(self):
         f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))

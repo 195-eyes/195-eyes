@@ -280,7 +280,9 @@
    "other": "Nous avons trouvé {n} grands sujets presque absents de {presse}, mais leurs titres attendent une traduction sûre."
   },
   "sans_titre": "Nous avons trouvé de grands sujets presque absents de {presse}, mais nous ne pouvons pas montrer leurs titres pour l’instant.",
-  "peu_medias_detail": "Nous lisons {medias}. Il en faut au moins {medias_minimum} pour parler d’une absence."
+  "peu_medias_detail": "Nous lisons {medias}. Il en faut au moins {medias_minimum} pour parler d’une absence.",
+  "pas_cherche": "Nous ne pouvons pas dire, pour l’instant, de quoi {presse} parle peu.",
+  "pas_cherche_detail": "Il nous faut deux jours entiers de lecture. S’il en manque une heure, nous préférons nous taire."
  },
  "pays": {
   "liste": "Tous les pays et territoires",
@@ -586,7 +588,7 @@
   },
   "inapercu": {
    "titre": "Les sujets passés inaperçus",
-   "p1": "Un sujet entre dans la page « Passé inaperçu » s’il est présent dans au moins trente pays et s’il occupe moins de {seuil_inapercu} des articles lus dans le pays choisi. Il nous faut au moins {medias_minimum} médias de ce pays pour le dire."
+   "p1": "Un sujet entre dans la page « Passé inaperçu » s’il est présent dans au moins trente pays et s’il occupe moins de {seuil_inapercu} des articles lus dans le pays choisi. Il nous faut au moins {medias_minimum} médias de ce pays pour le dire. Nous cherchons dans ses deux derniers jours d’articles ; si un seul titre semble en parler, le sujet n’entre pas."
   },
   "parts": {
    "titre": "Les parts et les écarts",

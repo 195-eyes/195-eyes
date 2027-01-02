@@ -58,7 +58,7 @@ function aujourdhui(v, t) {
 <p class="gestes">${suivre('pays', v.code, t)}${c.image && html`<span class="gestes" data-phrase="${c.image}">${partager(t)}</span>`}</p></header>
 <section class="suivis si-js" data-suivis hidden><h2>${t('aujourdhui.suivis')}</h2><ul></ul></section>
 ${mur(c.mur, t, (y) => `#${y.code}`)}${legende(t, f)}
-${c.cinq.length > 0 && html`<section><h2${c.cinq.some((x) => x.silence) && html` data-sans-compte="${t('aujourdhui.titres')}"`}>${c.cinq.length === 5 ? t('aujourdhui.cinq') : t('aujourdhui.moins_de_cinq', { n: c.cinq.length })}</h2>${titres(c.cinq, t)}</section>${v.suite}`}
+${c.cinq.length > 0 && html`<section><h2>${c.cinq.some((x) => x.silence) ? t('aujourdhui.titres') : c.cinq.length === 5 ? t('aujourdhui.cinq') : t('aujourdhui.moins_de_cinq', { n: c.cinq.length })}</h2>${titres(c.cinq, t)}</section>${v.suite}`}
 <section><h2>${t('aujourdhui.change.titre')}</h2>${c.change.length ? ecarts(c.change) : note(t(`aujourdhui.change.${c.recul ? 'rien' : 'attente'}`))}</section>
 ${c.parlent.length > 0 && html`<section class="parlent"><h2>${t('donnees.qui.parle_de', f)}</h2>${c.parlent.map((p) => html`<details name="pays"><summary>${p.nom} <span class="note">${p.articles}</span></summary><div id="${p.code}" data-de="${p.nom}"><h3>${p.titre}</h3><p>${p.compte}</p>${p.raison ? note(p.raison) : titres(p.titres, t)}${p.preuve && html`<p><button type="button" class="si-js" data-preuve="${p.preuve}">${t('commun.boutons.preuve')}</button></p>`}</div></details>`)}</section>`}
 ${ailleurs(c, t)}

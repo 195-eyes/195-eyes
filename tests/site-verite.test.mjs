@@ -96,6 +96,26 @@ test('une absence : ni « aucun sujet » quand les titres attendent une traducti
   const tus = lire((e) => { for (const { t, tete } of Object.values(e.evenements)) for (const i of [tete, ...t]) e.titres[i].silence = [[plus(4), plus(40)]]; }); for (const l of LANGUES) { const s = texte(tus.voir(inapercu(tus.site, l, qui))); const x = tus.site.textes[l].inapercu; assert.ok(s.includes(texte(x.sans_titre.split('}')[1])), l); assert.ok(!s.includes(x.rien.split('{')[0].trim()), l); }
 });
 
+test('une liste d’absences qui ne tient pas ne devient jamais « rien d’absent »', () => {
+  const liste = simple.site.vues.DE && Object.values(simple.site.vues).map((v) => v.inapercu).find((x) => Array.isArray(x) && x.length); assert.ok(liste);
+  const e1 = lire((e) => { for (const c of ['TV', 'PW', 'JP']) e.vues[c].inapercu = [{ evenement: c === 'JP' ? 'e999' : liste[0].evenement, n: 30, articles: 0, t: [] }]; e.vues.DE.inapercu = []; e.lus.DE.medias = 1; e.lus.DE.reconnus = 1; });
+  for (const l of LANGUES) {
+    const noms = monde.inapercuMonde(e1.site, l).corps.liste.flatMap((x) => x.manque.map((y) => y.code)); assert.ok(!noms.includes('TV') && !noms.includes('PW'), `${l} : ${noms}`);
+    for (const c of ['JP', 'DE']) assert.ok(!texte(e1.voir(inapercu(e1.site, l, c))).includes(e1.site.textes[l].inapercu.rien.split('{')[0].trim()), `${l} ${c}`);
+  }
+});
+
+test('une preuve vieille, ou de demain, n’entre pas ; une part impossible arrête tout ; un silence fini ne se dit plus', () => {
+  const { site, outils } = lire((_, preuves) => { const x = Object.values(preuves.DE)[0].liste; const [o, m, u, , l] = x[0]; x.splice(0, x.length, [o, m, u, plus(-40 * 24), l], [o, m, `${u}/b`, plus(9 * 24), l], [o, m, `${u}/c`, plus(-2), l]); });
+  const s = faire(site, ['pays', 'DE'], { peau, communs: outils() }).filter((x) => x.f.startsWith('d/preuves/')).map((x) => `${x.contenu}`).join(''); assert.ok(!s.includes(plus(-40 * 24)) && !s.includes(plus(9 * 24)) && s.includes('/c"'));
+  assert.throws(() => lire((e) => { e.pays.LI = { ...e.pays.LI, regarde_par: [['FR', 3]] }; }), /plus de cent pour cent/);
+  const fini = lire((e) => { for (const x of e.titres) delete x.silence; e.silence = [plus(-20), plus(-10)]; }).site; assert.deepEqual([fini.silence, fini.silenceEntier], [null, false]);
+});
+
+test('quand nous n’avons pas pu chercher une absence, la page ne dit pas qu’il n’y en a pas', () => {
+  const { site, voir } = lire((e) => { e.vues.JP.inapercu = { raison: 'cherche' }; }); for (const l of LANGUES) { const s = texte(voir(inapercu(site, l, 'JP'))); const t = site.textes[l].inapercu; assert.ok(s.includes(texte(t.pas_cherche_detail)), l); assert.ok(!s.includes(t.rien.split('{')[0].trim()), l); }
+});
+
 test('une absence ne se déclare jamais dans une presse que nous n’avons pas lue', () => {
   const sans = lire((e) => { delete e.vues.JP.inapercu; for (const c of ['TV', 'PW', 'VA']) delete e.vues[c].inapercu; });
   for (const { site, voir } of [simple, sans]) for (const l of LANGUES) for (const c of ['TV', 'PW', 'VA', ...(site === sans.site ? ['JP'] : [])]) {
@@ -196,7 +216,7 @@ function fond() {
   const Rep = class extends Response { static redirect(u, s) { return new Response(null, { status: s, headers: { location: u } }); } };
   runInNewContext(`const RIEN={fr:'rien ici',en:'nothing here'};\n${assembler(path.join(RACINE, 'site/navigateur/hors-ligne.js'))}`, { self, caches, fetch, Response: Rep, URL, Promise, Date: { now: () => etat.maintenant }, Number, String, Array });
   const attendre = async (k, e) => { let p; gestes[k]({ waitUntil: (x) => { p = x; }, respondWith: (x) => { p = x; }, ...e }); return p; };
-  return { etat, reserves, demarrer: () => attendre('activate', {}), garder: (data, origin = 'https://195-eyes.com') => attendre('message', { data, origin, source: data?.page && { url: new URL(data.page, 'https://195-eyes.com').href } }), demander: (u, mode = 'navigate') => attendre('fetch', { request: { url: `https://195-eyes.com${u}`, method: 'GET', mode } }) };
+  return { etat, reserves, demarrer: () => attendre('activate', {}), garder: (data, origin = 'https://195-eyes.com', qui = data?.page) => attendre('message', { data, origin, source: qui && { url: new URL(qui, 'https://195-eyes.com').href } }), demander: (u, mode = 'navigate') => attendre('fetch', { request: { url: `https://195-eyes.com${u}`, method: 'GET', mode } }) };
 }
 test('hors ligne : une seule page, à sa propre adresse, huit jours au plus', async () => {
   const f = fond(); await f.garder({ page: '/fr/france', fichiers: ['/x/a.css', 'https://mechant.example/x/b.js', '/d/secret.json'] }); assert.equal(f.etat.ordre.at(-1), '/hors-ligne/date', 'la date vient en dernier'); assert.deepEqual([...f.reserves.get('derniere-page').keys()].sort(), ['/hors-ligne/adresse', '/hors-ligne/date', '/hors-ligne/page', '/x/a.css']);
@@ -205,6 +225,8 @@ test('hors ligne : une seule page, à sa propre adresse, huit jours au plus', as
   f.etat.maintenant += 8 * 864e5 - 1; assert.equal((await f.demander('/fr/france')).status, 200); f.etat.maintenant += 1; const fin = await f.demander('/fr/france'); assert.deepEqual([fin.status, await fin.text(), f.reserves.size], [503, 'rien ici', 0]);
   // Le balayage du démarrage arrive pendant que la copie s'écrit : elle reste entière.
   const d = fond(); await Promise.all([d.garder({ page: '/fr/france', fichiers: ['/x/a.css'] }), ...Array.from({ length: 30 }, async (_, i) => { await new Promise((ok) => { setTimeout(ok, i); }); await d.demarrer(); })]); assert.equal(d.reserves.get('derniere-page')?.size, 4);
+  const h = fond(); await h.garder({ page: '/fr/france', fichiers: [] }, undefined, '/fr/japon'); h.etat.reseau = false; assert.equal((await h.demander('/fr/france')).headers.get('location'), '/fr/japon', 'la page gardée est celle qui écrit, pas celle qu’elle dit être');
+  const k = fond(); await k.garder({ page: '/fr/france', fichiers: [] }, undefined, 'https://mechant.example/fr/france'); assert.equal(k.reserves.size, 0);
   const g = fond(); for (const x of [{ page: '//mechant.example/a', fichiers: [] }, { page: '/fr/comparer/x', fichiers: [] }, { page: '/fr/france' }, null]) await g.garder(x); await g.garder({ page: '/fr/france', fichiers: [] }, 'https://mechant.example'); await g.garder({ page: '/fr/france', fichiers: ['/x/absent.js'] }); assert.equal(g.reserves.size, 0, 'rien de douteux n’est gardé');
 });
 

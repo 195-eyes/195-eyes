@@ -117,6 +117,16 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
     evenements[k] = { code: k, tete: titres[x.tete] ? x.tete : null, sujets: x.sujets ?? [], pays: (x.pays ?? []).filter((c) => codes.has(c)), t };
   }
 
+  // Les chiffres mesurés : ceux du dépôt (examens, réglages), puis ceux du jour. Une phrase dont le chiffre manque ne se montre pas.
+  const mesures = { ...essayer(path.join(referentiel, 'mesures.json'), {}), ...essayer(path.join(edition, 'mesures.json'), {}) };
+  // Une absence ne se lit que là où nous lisons assez, et jamais d'une liste dont nous ne reconnaissons rien.
+  const absences = (x, c) => {
+    if (!lus[c]) return null;
+    if (lus[c].medias < (mesures.medias_minimum ?? 0)) return { raison: 'medias' };
+    if (!Array.isArray(x)) return x ?? null; // rien d'écrit n'est pas « rien trouvé »
+    const bons = x.filter((y) => evenements[y.evenement]).map((y) => ({ evenement: y.evenement, n: nombre(y.n, `vues.${c}.inapercu`), articles: Number.isInteger(y.articles) ? y.articles : null, t: places(y.t, `vues.${c}.inapercu`).filter((n) => titres[n].de !== c) }));
+    return x.length && !bons.length ? null : bons;
+  };
   const vues = {};
   for (const [c, v] of Object.entries(e.vues)) {
     if (!codes.has(c)) continue;
@@ -134,7 +144,7 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
       cinq: Object.fromEntries(LANGUES.map((l) => [l, places((Array.isArray(v.cinq) ? v.cinq : v.cinq?.[l]) ?? [], `vues.${c}.cinq`).filter((n) => titres[n].de !== c)])),
       change: (v.change ?? []).filter((x) => codes.has(x.de) && x.de !== c && nombre(x.fois, `vues.${c}.change`) > 0),
       apart: v.apart ? { n: nombre(v.apart.n, `vues.${c}.apart`), t: places(v.apart.t, `vues.${c}.apart`).filter((n) => titres[n].de !== c) } : { n: 0, t: [] },
-      inapercu: Array.isArray(v.inapercu) ? v.inapercu.filter((x) => evenements[x.evenement]).map((x) => ({ evenement: x.evenement, n: nombre(x.n, `vues.${c}.inapercu`), articles: Number.isInteger(x.articles) ? x.articles : null, t: places(x.t, `vues.${c}.inapercu`).filter((n) => titres[n].de !== c) })) : v.inapercu ?? null, // rien d'écrit n'est pas « rien trouvé »
+      inapercu: absences(v.inapercu, c),
     };
   }
 
@@ -156,6 +166,7 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
   for (const [c, x] of Object.entries(e.pays ?? {})) {
     if (!codes.has(c)) continue;
     exiger(!x.courbe || x.courbe.length <= 31, `pays.${c}.courbe`);
+    exiger([...(x.regarde ?? []), ...(x.regarde_par ?? []).filter(Array.isArray)].every(([, p]) => p == null || nombre(p, `pays.${c}.regarde`) <= 1), `pays.${c} : une part de plus de cent pour cent`);
     fiches[c] = {
       sujets: (x.sujets ?? []).filter(([q]) => connus.has(q)), courbe: (x.courbe ?? []).map((n) => (n === null ? null : nombre(n, `pays.${c}.courbe`))),
       grands: (x.grands ?? []).filter(([d]) => lien(`https://${d}/`, d)).map(([d, m, s]) => [d, nettoyer(m, 80), codes.has(s) ? s : null]),
@@ -169,14 +180,12 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
     evenement: x.evenement, lignes: x.lignes.filter((y) => titres[place(y.t, 'comparer')]).map((y) => ({ t: y.t, mots: y.mots ?? {} })),
   })).filter((x) => x.lignes.length >= 2);
 
-  // Les chiffres mesurés : ceux du dépôt (examens, réglages), puis ceux du jour. Une phrase dont le chiffre manque ne se montre pas.
-  const mesures = { ...essayer(path.join(referentiel, 'mesures.json'), {}), ...essayer(path.join(edition, 'mesures.json'), {}) };
   const adresse = carte(pays, nommes.filter((x) => pages.includes(x.code)), Object.fromEntries(LANGUES.map((l) => [l, textes[l].seo.adresses])));
   // « Inflation » quand le nom est seul ou commence une ligne, « inflation » au milieu d'une phrase.
   const nomsSujets = Object.fromEntries(nommes.map((x) => [x.code, x.noms])); const sujetsCourants = Object.fromEntries(nommes.map((x) => [x.code, x.courants]));
   const paroles = Object.fromEntries(LANGUES.map((l) => [l, parler(l, textes[l])]));
   return {
     edition, comptages, provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
-    compte: { refuses, tus }, silence: finSilence ? new Date(finSilence).toISOString() : null, silenceEntier: !!e.silence && !tus, // la chaîne a aussi retiré ces articles des comptes
+    compte: { refuses, tus }, silence: finSilence ? new Date(finSilence).toISOString() : null, silenceEntier: !!e.silence && !!finSilence && !tus, // la chaîne a aussi retiré ces articles des comptes
   };
 }

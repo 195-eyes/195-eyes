@@ -280,7 +280,9 @@
    "other": "We found {n} major topics almost missing from {presse}, but their headlines are waiting for a translation we can trust."
   },
   "sans_titre": "We found major topics almost missing from {presse}, but we cannot show their headlines for now.",
-  "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence."
+  "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence.",
+  "pas_cherche": "For now, we cannot say what {presse} is overlooking.",
+  "pas_cherche_detail": "We need two full days of reading. If even an hour is missing, we would rather say nothing."
  },
  "pays": {
   "liste": "All countries and territories",
@@ -586,7 +588,7 @@
   },
   "inapercu": {
    "titre": "Overlooked topics",
-   "p1": "A topic appears on the “Overlooked” page if it is present in at least thirty countries and takes up less than {seuil_inapercu} of the articles read in the chosen country. We need at least {medias_minimum} outlets from that country to say so."
+   "p1": "A topic appears on the “Overlooked” page if it is present in at least thirty countries and takes up less than {seuil_inapercu} of the articles read in the chosen country. We need at least {medias_minimum} outlets from that country to say so. We search that country’s articles from the last two days; if a single headline seems to mention it, the topic is left out."
   },
   "parts": {
    "titre": "Shares and differences",

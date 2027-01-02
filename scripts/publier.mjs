@@ -136,7 +136,8 @@ export async function publier(dossier, worker, { cle, compte }) {
   let relu = true;
   try { if (await ouverte()) relu = false; } catch { relu = null; }
   if (relu === false) {
-    await revenir(worker, { cle, compte }); await fermer();
+    // L'adresse d'abord : si le retour échoue, elle est au moins refermée.
+    await fermer(); await revenir(worker, { cle, compte });
     throw new Error(`une adresse technique s’est rouverte : la version d’avant est de retour, et l’adresse est ${await ouverte() ? 'ENCORE OUVERTE' : 'refermée'}`);
   }
   return { relu, fichiers: fichiers.size, envoyes, octets: [...fichiers.values()].reduce((n, f) => n + f.contenu.length, 0) };

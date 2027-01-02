@@ -281,7 +281,9 @@
    "other": "Wir haben {n} große Themen gefunden, die {dans_presse} fast fehlen, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung."
   },
   "sans_titre": "Wir haben große Themen gefunden, die {dans_presse} fast fehlen, aber im Moment können wir ihre Schlagzeilen nicht zeigen.",
-  "peu_medias_detail": "Wir lesen {medias}. Um zu sagen, dass etwas fehlt, brauchen wir mindestens {medias_minimum}."
+  "peu_medias_detail": "Wir lesen {medias}. Um zu sagen, dass etwas fehlt, brauchen wir mindestens {medias_minimum}.",
+  "pas_cherche": "Im Moment können wir nicht sagen, worüber {presse} kaum berichtet.",
+  "pas_cherche_detail": "Wir brauchen zwei volle Tage Lektüre. Fehlt auch nur eine Stunde, sagen wir lieber nichts."
  },
  "pays": {
   "liste": "Alle Länder und Gebiete",
@@ -587,7 +589,7 @@
   },
   "inapercu": {
    "titre": "Die kaum beachteten Themen",
-   "p1": "Ein Thema kommt auf diese Seite, wenn es in mindestens 30 Ländern vorkommt und weniger als {seuil_inapercu} der gelesenen Artikel im gewählten Land ausmacht. Um das zu sagen, brauchen wir mindestens {medias_minimum} Medien aus diesem Land."
+   "p1": "Ein Thema kommt auf diese Seite, wenn es in mindestens 30 Ländern vorkommt und weniger als {seuil_inapercu} der gelesenen Artikel im gewählten Land ausmacht. Um das zu sagen, brauchen wir mindestens {medias_minimum} Medien aus diesem Land. Wir durchsuchen die Artikel dieses Landes aus den letzten zwei Tagen; scheint auch nur eine Schlagzeile davon zu handeln, kommt das Thema nicht auf die Seite."
   },
   "parts": {
    "titre": "Die Anteile und die Unterschiede",

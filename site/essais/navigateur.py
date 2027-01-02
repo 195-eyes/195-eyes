@@ -74,6 +74,15 @@ def chaque_page(nav, l):
         c.close()
 
 
+def attendre(g, quoi, secondes=10):
+    """Comme wait_for_function, sans la chaîne exécutée dans la page : notre politique de contenu la refuse, et Firefox lui obéit."""
+    for _ in range(secondes * 20):
+        if g.evaluate(quoi):
+            return
+        g.wait_for_timeout(50)
+    raise AssertionError(f"jamais arrivé : {quoi}")
+
+
 def visiteur(nav):
     # La racine : la langue et le pays de l'appareil, avant le premier affichage.
     for langue, fuseau, attendu in (("fr-FR", "Europe/Paris", "/fr/france"), ("fr-FR", "Africa/Dakar", "/fr/senegal"), ("ja-JP", "Asia/Tokyo", "/en/japan"), ("de-CH", "Europe/Zurich", "/de/"), ("en-US", "Asia/Kolkata" if NOM == "firefox" else "Asia/Calcutta", "/en/india")):
@@ -97,14 +106,14 @@ def visiteur(nav):
     g.click('[data-onglet="aujourdhui"]:not(.logo)'); g.wait_for_url("**/fr/bresil"); dire(True, "l'onglet « Aujourd'hui » mène au pays choisi")
     g.goto(BASE + "/fr/", wait_until="commit"); g.wait_for_url("**/fr/bresil"); g.wait_for_load_state("networkidle"); dire(True, "l'accueil de la langue mène au pays choisi")
     # Suivre, puis retrouver ses suivis.
-    g.click('[data-suivre="pays:BR"]'); g.goto(BASE + "/fr/sujets/inflation", wait_until="networkidle"); g.click('[data-suivre="sujet:Q35865"]'); g.wait_for_function("document.querySelector('[data-suivre]').dataset.suivi === 'true'")
+    g.click('[data-suivre="pays:BR"]'); g.goto(BASE + "/fr/sujets/inflation", wait_until="networkidle"); g.click('[data-suivre="sujet:Q35865"]'); attendre(g, "document.querySelector('[data-suivre]').dataset.suivi === 'true'")
     g.goto(BASE + "/fr/france", wait_until="networkidle"); s = g.text_content("[data-suivis]")
     dire(g.is_visible("[data-suivis]") and "Brésil" in s and "Inflation" in s, "les suivis passent en premier", s)
     g.goto(BASE + "/fr/mes-choix", wait_until="networkidle"); g.wait_for_selector("[data-code] svg")
     g.click("[data-copier-choix]"); lien = g.evaluate("window.__copie")
     dire(lien.endswith("/fr/mes-choix#p=BR&s=Q35865"), "copier mes choix : un lien, les choix après #", lien)
     propre(g, "mes choix")
-    c2, g2 = ouvrir(nav); g2.goto(lien, wait_until="networkidle"); g2.wait_for_function("document.querySelector('[data-choix]').textContent.includes('Inflation')")
+    c2, g2 = ouvrir(nav); g2.goto(lien, wait_until="networkidle"); attendre(g2, "document.querySelector('[data-choix]').textContent.includes('Inflation')")
     dire("#" not in g2.url and "Brésil" in g2.text_content("[data-choix]"), "le lien ouvert ailleurs rend les choix"); c2.close()
     c2, g2 = ouvrir(nav); g2.goto(BASE + "/fr/mes-choix#p=<img src=x>.ZZ.FR&s=Q1;alert(1).Q99999999999999", wait_until="networkidle"); g2.wait_for_selector("[data-choix] [role=status]")
     x = g2.evaluate("localStorage.getItem('195.suivis')"); dire(json.loads(x)["p"] == ["FR"] and json.loads(x)["s"] == [], "un lien piégé ne laisse passer que ce qui existe", x); propre(g2, "lien piégé"); c2.close()
@@ -178,7 +187,7 @@ def silence(nav):
         c, g = ouvrir(nav); g.add_init_script("for (const s of ['localStorage', 'sessionStorage']) Object.defineProperty(window, s, { configurable: true, get() { throw new DOMException('refusé', 'SecurityError'); } });")
         g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200); x = g.evaluate("document.body.innerText")
         dire((CAS["tard"] in x) == (jours == 0) and g.evaluate("'pret' in document.documentElement.dataset || 'pret' in document.body.dataset") and not [f for f in g.fautes if "refus" in f or "denied" in f], f"réserve refusée, {jours} jours après : la page vit, le titre est {'montré' if jours == 0 else 'caché'}", str(g.fautes)[:300])
-        dire(("Titres à lire" in x) == (jours == 3) and ("Cinq titres à lire" in x) == (jours == 0), f"{jours} jours après : le nombre de titres ne se dit que s'il est juste"); c.close()
+        dire("Titres à lire" in x and "Cinq titres à lire" not in x, f"{jours} jours après : un titre peut se taire, leur nombre ne se dit pas"); c.close()
     # Une page restée ouverte : le titre se cache à l'heure dite, sans rien toucher ; et la page dit qu'elle a vieilli.
     c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200)
     dire(CAS["tard"] in g.evaluate("document.body.innerText") and not g.is_visible("[data-retard]"), "une page fraîche ne parle pas de retard")
@@ -190,7 +199,7 @@ def hors_ligne(nav):
     """La dernière page « Aujourd'hui », et rien d'autre. Le site s'arrête pour de vrai : l'appareil, lui, se croit toujours en ligne."""
     servir = subprocess.Popen(["node", str(pathlib.Path(__file__).with_name("servir.mjs")), CAS["site"], "0"], stdout=subprocess.PIPE, text=True); ici = servir.stdout.readline().strip()
     try:
-        c, g = ouvrir(nav, sw="allow"); g.goto(ici + "/fr/france", wait_until="load"); g.wait_for_function("caches.has('derniere-page').then(async (x) => x && !!(await (await caches.open('derniere-page')).match('/hors-ligne/date')) && !!navigator.serviceWorker.controller)", timeout=15_000)
+        c, g = ouvrir(nav, sw="allow"); g.goto(ici + "/fr/france", wait_until="load"); attendre(g, "caches.has('derniere-page').then(async (x) => x && !!(await (await caches.open('derniere-page')).match('/hors-ligne/date')) && !!navigator.serviceWorker.controller)", 15)
         g.wait_for_timeout(500)  # le moteur de Safari, sans dossier à lui, perd une réserve écrite à l'instant même où l'on quitte la page
         dire(not g.is_visible("p[data-copie]"), "en ligne, la page n'est pas une copie")
         servir.kill(); servir.wait()

@@ -282,7 +282,9 @@
    "other": "Encontramos {n} grandes temas quase ausentes {de_presse}, mas os títulos ainda esperam uma tradução confiável."
   },
   "sans_titre": "Encontramos grandes temas quase ausentes {de_presse}, mas por enquanto não podemos mostrar os títulos.",
-  "peu_medias_detail": "Lemos {medias}. São necessários pelo menos {medias_minimum} para falar de uma ausência."
+  "peu_medias_detail": "Lemos {medias}. São necessários pelo menos {medias_minimum} para falar de uma ausência.",
+  "pas_cherche": "Por enquanto, não podemos dizer do que {presse} fala pouco.",
+  "pas_cherche_detail": "Precisamos de dois dias inteiros de leitura. Se faltar uma hora, preferimos não dizer nada."
  },
  "pays": {
   "liste": "Todos os países e territórios",
@@ -588,7 +590,7 @@
   },
   "inapercu": {
    "titre": "Os temas que passaram despercebidos",
-   "p1": "Um tema entra nessa página se está presente em pelo menos trinta países e se ocupa menos de {seuil_inapercu} dos artigos lidos no país escolhido. Precisamos de pelo menos {medias_minimum} meios de comunicação desse país para afirmar isso."
+   "p1": "Um tema entra nessa página se está presente em pelo menos trinta países e se ocupa menos de {seuil_inapercu} dos artigos lidos no país escolhido. Precisamos de pelo menos {medias_minimum} meios de comunicação desse país para afirmar isso. Procuramos nos artigos desse país dos últimos dois dias; se um só título parecer falar do tema, ele não entra."
   },
   "parts": {
    "titre": "As proporções e as diferenças",

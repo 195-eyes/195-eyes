@@ -17,6 +17,7 @@ Le journal ne montre que des nombres : jamais un titre.
 import argparse
 import collections
 import concurrent.futures
+import contextlib
 import http.client
 import json
 import pathlib
@@ -146,22 +147,30 @@ class Modele:
 
     def tous(self, travail: list[tuple[int, dict, list[str]]], fin: float, faire) -> dict[tuple[int, str], str]:
         """Chaque case prend le titre suivant, et fait à la suite tout ce qu'il demande : ses pays, ou ses langues."""
+        return self.suites([[x] for x in travail], fin, faire)
+
+    def suites(self, travail: list[list[tuple[int, dict, list[str]]]], fin: float, faire, cases: int | None = None) -> dict[tuple[int, str], str]:
+        """Comme « tous », mais chaque case prend d'un coup toute une suite de titres.
+
+        Mesuré le 2 janvier 2027 sur une machine ARM de GitHub : lire la consigne d'un vote prend vingt-huit secondes, et chaque case la lit
+        pour elle. Une question à une lettre va donc deux fois plus vite avec une seule case ; une traduction, avec quatre."""
+        cases = cases or self.cases
         reste, sortie = collections.deque(travail), {}
         self.fin = fin
 
         def file(case: int) -> None:
             while time.time() < fin:
                 try:
-                    n, a, choses = reste.popleft()
+                    suite = reste.popleft()
                 except IndexError:
                     return
-                for v in choses:
+                for n, a, v in ((n, a, v) for n, a, choses in suite for v in choses):
                     if time.time() >= fin:
                         return
                     if (x := faire(self, a, v, case)) is not None:
                         sortie[n, v] = x
-        with concurrent.futures.ThreadPoolExecutor(self.cases) as ex:
-            list(ex.map(file, range(self.cases)))
+        with concurrent.futures.ThreadPoolExecutor(cases) as ex:
+            list(ex.map(file, range(cases)))
         return sortie
 
 
@@ -182,15 +191,40 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
     return (elle, "") if sur >= sens.SUR else ("", "sens douteux")
 
 
-VOTES = 0.28  # la part du temps qui va aux votes, avant toute traduction
+# La part du temps où chaque étape s'arrête, avant toute traduction. Ce qu'une étape ne prend pas va aux suivantes.
+MEMES, PAYS, PERSONNES, VOTES = 0.08, 0.34, 0.42, 0.47
+TEMOIN = 0.16  # de ce qui reste, la part du petit modèle : il traduit un titre cinq fois plus vite que le grand ne le traduit et le relit
+FENETRE = 96  # autant de questions regardées d'un coup pour réunir celles du même pays
 
 
-def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, traduction: bool = True) -> list[dict]:
-    """Sans « traduction » : les votes seulement. Le site montre alors les titres dans leur langue d'origine."""
+def par_pays(demandes: list[tuple[int, dict, str]]) -> list[list[tuple[int, dict, list[str]]]]:
+    """Les questions sur un même pays à la suite : la consigne et les pièges du pays ne sont lus qu'une fois. Les plus utiles restent devant."""
+    sortie = []
+    for d in range(0, len(demandes), FENETRE):
+        suites = collections.defaultdict(list)
+        for n, a, p in demandes[d:d + FENETRE]:
+            suites[p].append((n, a, [p]))
+        sortie += suites.values()
+    return sortie
+
+
+def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, traduction: bool = True, bilan=lambda quoi, faits, voulus: None) -> list[dict]:
+    """Sans « traduction » : les votes seulement. Le site montre alors les titres dans leur langue d'origine. « bilan » reçoit le compte de chaque étape."""
     depart = time.time()
 
     def fin(part: float) -> float:
         return depart + 60 * minutes * (part if traduction else min(1.0, part / VOTES))
+
+    @contextlib.contextmanager
+    def prendre(ouvre):
+        """Le modèle, prêt. Le temps de l'ouvrir et de le fermer ne se prend pas sur celui des questions."""
+        nonlocal depart
+        avant = time.time()
+        with ouvre() as modele:
+            depart += time.time() - avant
+            yield modele
+            avant = time.time()
+        depart += time.time() - avant
 
     def voter(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x)
@@ -206,27 +240,37 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
 
     def dire(modele: Modele, *x) -> tuple[str, str] | None:
         return choisir(modele, *x, juge)
+
+    def compter(quoi: str, faits: dict, travail: list) -> dict:
+        bilan(quoi, len(faits), sum(len(x[2]) for suite in travail for x in (suite if isinstance(suite, list) else [suite])))
+        return faits
+
+    def lettres(modele: Modele, quoi: str, travail: list, part: float, faire) -> dict:
+        """Des questions à une lettre : une seule case."""
+        return compter(quoi, modele.suites(travail, fin(part), faire, 1), travail)
     demandes = [[*a.get("pour", ()), *a.get("part", ())] for a in articles]
-    with ouvrir() as grand:
-        memes = grand.tous(sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0]), fin(0.06), rapprocher)
-        votes = grand.tous([(n, a, demandes[n]) for n, a in enumerate(articles) if demandes[n]], fin(0.16), voter)
+    with prendre(ouvrir) as grand:
+        memes = lettres(grand, "même événement", [[x] for x in sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0])], MEMES, rapprocher)
+        votes = lettres(grand, "votes du grand", par_pays([(n, a, p) for n, a in enumerate(articles) for p in demandes[n]]), PAYS, voter)
         oui = {n: [p for p in a.get("pour", ()) if votes.get((n, p), (0, 0))[0] >= juge3.GRAND] for n, a in enumerate(articles)}
         cote = {n: [p for p in a.get("part", ()) if votes.get((n, p), (0, 0))[1] >= juge3.A_PART] for n, a in enumerate(articles)}
         # Ni pays à vérifier, ni langue à servir : la ligne n'était là que pour la question de l'événement.
         a_lire = [n for n, a in enumerate(articles) if oui[n] or cote[n] or (not demandes[n] and not a.get("seule"))]
-        exposes = {n: x for (n, _), x in grand.tous([(n, articles[n], ["?"]) for n in a_lire], fin(0.22), exposer).items()}
+        exposes = {n: x for (n, _), x in lettres(grand, "personnes", [[(n, articles[n], ["?"])] for n in a_lire], PERSONNES, exposer).items()}
     a_dire = [n for n in a_lire if exposes.get(n, 1) < prive.CACHE]  # sans réponse, le titre attend la prochaine fois
     langues = {n: [v for v in LANGUES if v != articles[n]["l"] and v in articles[n].get("vers", LANGUES)] for n in a_dire}
-    with ouvrir_temoin() as petit:
-        contre = petit.tous([(n, articles[n], oui[n]) for n in a_lire if oui[n]], fin(VOTES), voter)
+    with prendre(ouvrir_temoin) as petit:
+        contre = lettres(petit, "votes du petit", par_pays([(n, articles[n], p) for n in a_lire for p in oui[n]]), VOTES, voter)
         # Le petit dit « non » à tous les pays du titre : il ne sera pas montré, on ne le traduit pas.
         a_dire = [n for n in a_dire if not oui[n] or cote[n] or any(contre.get((n, p), (1, 0))[0] >= juge3.PETIT for p in oui[n])]
-        seconds = petit.tous([(n, articles[n], langues[n]) for n in a_dire], fin(0.4), traduire) if traduction else {}
+        travail = [(n, articles[n], langues[n]) for n in a_dire]
+        seconds = compter("traductions du petit", petit.tous(travail, time.time() + TEMOIN * max(0.0, fin(1) - time.time()), traduire), travail) if traduction else {}
     temoins = {n: {v: seconds[n, v] for v in langues[n] if (n, v) in seconds} for n in a_dire}
     dits = {}
     if any(temoins.values()):
-        with ouvrir() as grand:
-            dits = grand.tous([(n, articles[n] | {"temoin": temoins[n]}, langues[n]) for n in a_dire if temoins[n]], fin(1), dire)
+        with prendre(ouvrir) as grand:
+            travail = [(n, articles[n] | {"temoin": temoins[n]}, langues[n]) for n in a_dire if temoins[n]]
+            dits = compter("traductions du grand", grand.tous(travail, fin(1), dire), travail)
     sortie = []
     for n, a in enumerate(articles):
         # Le petit n'a pas eu le temps de répondre : le pays attend la prochaine mise à jour, sans réponse.
@@ -255,7 +299,8 @@ def principal() -> int:
     o = p.parse_args()
     articles = [json.loads(x) for x in pathlib.Path(o.entree).read_text(encoding="utf-8").splitlines() if x.strip()]
     depart, plus = time.time(), tuple(o.plus.split())
-    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge(), not o.sans_traduire)
+    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge(), not o.sans_traduire,
+                    lambda quoi, faits, voulus: print(f"{quoi} : {faits} sur {voulus}, à {time.time() - depart:.0f} s", flush=True))
     pathlib.Path(o.sortie).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in lignes), encoding="utf-8", newline="\n")
     raisons = collections.Counter(r for x in lignes for r in x["r"].values())
     votes = [y for x in lignes for y in x.get("v", {}).values()]

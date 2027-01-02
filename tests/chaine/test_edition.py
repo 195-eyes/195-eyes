@@ -185,6 +185,16 @@ class ATraduire(unittest.TestCase):
         self.assertEqual(len(liste), 2 * (editer.MONTRES + editer.RESERVE))
         self.assertEqual(sum(x["resume"] == "résumé" for x in liste), 1)
 
+    def test_le_partage_garde_tout_et_reunit_les_pays(self):
+        liste = [{"id": n, "pour": [f"P{n % 7}"] if n % 5 else [], "part": []} for n in range(1000)]
+        parts = editer.partager(liste, 6)
+        self.assertEqual(sorted(x["id"] for p in parts for x in p), list(range(1000)))
+        self.assertLessEqual(max(map(len, parts)) - min(map(len, parts)), 2)
+        for p in parts:
+            self.assertEqual([x["id"] // 576 for x in p], sorted(x["id"] // 576 for x in p))  # les plus utiles d'abord, chez chacune
+            self.assertLessEqual(len({x["pour"][0] for x in p[:96] if x["pour"]}), 3)
+            self.assertEqual([x["id"] for x in p[:90]], sorted(x["id"] for x in p[:90]))
+
     def test_ce_qui_est_fait_n_est_pas_redemande(self):
         f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))
         f.recevoir([{"id": i, "t": {}, "r": dict.fromkeys(("en", "es", "pt", "ar"), "sens douteux")} for i in list(f.traductions)])

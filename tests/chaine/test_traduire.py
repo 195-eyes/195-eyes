@@ -106,6 +106,22 @@ class Traduire(unittest.TestCase):
         self.assertTrue(0 < len(r) < 400)
         self.assertEqual([x["id"] for x in r], [str(i) for i in range(len(r))])  # les plus utiles d'abord
 
+    def test_ouvrir_un_modele_ne_prend_rien_aux_questions(self):
+        """Sur une vraie machine, l'ouverture durait plus longtemps que le temps des votes : pas un seul n'a été rendu."""
+        @contextlib.contextmanager
+        def lent(modele):
+            time.sleep(.5)
+            yield modele
+        grand, petit = Faux(BON, votes={"PT": 1.0}), Faux(BON, votes={"PT": 1.0})
+        r, = traduire.verser([ARTICLE | {"pour": ["PT"]}], lambda: lent(grand), lambda: lent(petit), 0.02, self.juge)
+        self.assertEqual((r["v"], len(r["t"])), ({"PT": 1.0}, 5))
+
+    def test_les_questions_d_un_meme_pays_se_suivent(self):
+        x = [(n, {}, p) for n, p in enumerate(["FR", "DE", "FR", "ES", "DE"])]
+        self.assertEqual([[(n, *p) for n, _, p in s] for s in traduire.par_pays(x)], [[(0, "FR"), (2, "FR")], [(1, "DE"), (4, "DE")], [(3, "ES")]])
+        loin = [(n, {}, "FR" if n in (0, traduire.FENETRE) else "DE") for n in range(traduire.FENETRE + 1)]
+        self.assertEqual([len(s) for s in traduire.par_pays(loin)], [1, traduire.FENETRE - 1, 1])  # les plus utiles restent devant
+
     def test_chaque_titre_une_seule_fois(self):
         grand = Faux(BON)
         self.verser(grand, Faux(BON), [ARTICLE | {"id": str(i), "titre": f"Portugal abre {i + 2} hospitais em Faro"} for i in range(200)])

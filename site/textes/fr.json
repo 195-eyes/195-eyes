@@ -493,7 +493,7 @@
   "titres": {
    "titre": "D’où viennent les titres",
    "p1": "De [GDELT](gdelt) d’abord, un projet ouvert qui relève les articles de la presse mondiale dans plus de cent langues. Là où il voit peu de journaux, nous ajoutons les flux RSS que des journaux mettent à disposition.",
-   "p2": "Nous lisons le titre et, quand il existe, un court résumé. Ce résumé sert au tri : il n’est ni montré ni gardé. Nous n’ouvrons jamais la page de l’article."
+   "p2": "Nous lisons le titre et, quand il existe, un court résumé. Ce résumé sert au tri et à la traduction : il n’est ni montré ni gardé. Nous n’ouvrons jamais la page de l’article."
   },
   "medias": {
    "titre": "Quels médias",
@@ -546,7 +546,7 @@
    "titre": "Les sources",
    "p1": "La première source est la liste d’articles de [GDELT](gdelt) : adresse, titre, phrase de résumé, média, langue et heure. Nous en lisons {articles_jour} par jour environ.",
    "p2": "La seconde est faite de {flux_lus} flux RSS, choisis là où GDELT voit peu. Avant de lire un flux, le robot vérifie le `robots.txt` du site, sa réserve de fouille de textes et ses conditions. Un doute vaut un refus.",
-   "p3": "Le robot n’ouvre jamais la page d’un article. Le résumé sert au tri : il n’est ni montré ni gardé."
+   "p3": "Le robot n’ouvre jamais la page d’un article. Le résumé sert au tri et à la traduction : il n’est ni montré ni gardé."
   },
   "medias": {
    "titre": "Les médias",

@@ -494,7 +494,7 @@
   "titres": {
    "titre": "Woher die Schlagzeilen kommen",
    "p1": "Zuerst aus [GDELT](gdelt), einem offenen Projekt, das Artikel der Weltpresse in mehr als hundert Sprachen erfasst. Wo es wenige Zeitungen sieht, nehmen wir RSS-Feeds dazu, die Zeitungen selbst anbieten.",
-   "p2": "Wir lesen die Schlagzeile und, wenn es eine gibt, eine kurze Zusammenfassung. Diese Zusammenfassung dient dem Sortieren: Sie wird weder gezeigt noch gespeichert. Die Seite des Artikels öffnen wir nie."
+   "p2": "Wir lesen die Schlagzeile und, wenn es eine gibt, eine kurze Zusammenfassung. Diese Zusammenfassung dient dem Sortieren und Übersetzen: Sie wird weder gezeigt noch gespeichert. Die Seite des Artikels öffnen wir nie."
   },
   "medias": {
    "titre": "Welche Medien",
@@ -547,7 +547,7 @@
    "titre": "Die Quellen",
    "p1": "Die erste Quelle ist die Artikelliste von [GDELT](gdelt): Adresse, Schlagzeile, ein zusammenfassender Satz, Medium, Sprache und Uhrzeit. Wir lesen daraus etwa {articles_jour} Artikel pro Tag.",
    "p2": "Die zweite sind {flux_lus} RSS-Feeds, ausgewählt für Gegenden, in denen GDELT wenig sieht. Bevor der Bot einen Feed liest, prüft er die `robots.txt` der Website, ihren Vorbehalt gegen Text und Data Mining und ihre Nutzungsbedingungen. Ein Zweifel gilt als Nein.",
-   "p3": "Die Seite eines Artikels öffnet der Bot nie. Die Zusammenfassung dient dem Sortieren: Sie wird weder gezeigt noch gespeichert."
+   "p3": "Die Seite eines Artikels öffnet der Bot nie. Die Zusammenfassung dient dem Sortieren und Übersetzen: Sie wird weder gezeigt noch gespeichert."
   },
   "medias": {
    "titre": "Die Medien",

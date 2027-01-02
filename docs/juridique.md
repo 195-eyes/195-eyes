@@ -81,7 +81,7 @@ La « fouille » est la lecture automatique d'un grand nombre de textes pour les
 - Le robot n'ouvre jamais la page d'un article. Chez un journal, il lit le `robots.txt`, les conditions, le flux RSS et, pour retrouver ce flux, la page d'accueil.
 - Avant de lire un flux, il cherche une opposition dans `robots.txt`, dans TDMRep et dans les conditions du journal. Un doute vaut un refus.
 - Une requête par seconde au plus sur un même site. Aucun blocage contourné.
-- Les phrases de résumé, fournies par GDELT ou par un flux, servent au tri. Elles ne sont ni affichées ni gardées d'une mise à jour à l'autre.
+- Les phrases de résumé, fournies par GDELT ou par un flux, servent au tri et à la traduction. Elles ne sont ni affichées ni gardées d'une mise à jour à l'autre.
 
 **Les sources**
 
@@ -408,5 +408,6 @@ Le site n'est donc pas soumis à ces obligations, d'après ces textes. Il se veu
 | Modèles de traduction : [Gemma 4 12B](https://huggingface.co/google/gemma-4-12b-it) et [Gemma 4 E4B](https://huggingface.co/google/gemma-4-e4b-it) | Apache 2.0 | Nom et licence indiqués sur la page des sources |
 | Second juge, entraîné par nous à partir de [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) | Apache 2.0 | Nom et licence indiqués. Nos modifications sont signalées si le modèle est publié |
 | [jieba](https://github.com/fxsjy/jieba) (mots chinois) | MIT | Notice de droits jointe |
+| [flag-icons](https://github.com/lipis/flag-icons) 7.9.0 (les couleurs des iris, réduites) | MIT | Notice de droits jointe, aussi sur le site (`/licences/`) |
 
 Lecture de ces pages : 31 décembre 2026.

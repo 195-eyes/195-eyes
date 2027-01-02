@@ -76,7 +76,10 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/playwright"
           "$RUNNER_TEMP/playwright/bin/pip" install --quiet --no-deps --only-binary :all: --require-hashes -r .github/playwright.txt
-          "$RUNNER_TEMP/playwright/bin/playwright" install --with-deps "$NAVIGATEUR"
+          # Un téléchargement se fige parfois : on recommence, au lieu d'attendre la fin du temps.
+          timeout -k 10 300 "$RUNNER_TEMP/playwright/bin/playwright" install-deps "$NAVIGATEUR"
+          for essai in 1 2 3; do timeout -k 10 120 "$RUNNER_TEMP/playwright/bin/playwright" install "$NAVIGATEUR" && exit 0; echo "essai $essai : pas fini"; done
+          exit 1
       - name: Un visiteur
         env:
           NAVIGATEUR: ${{ matrix.navigateur }}

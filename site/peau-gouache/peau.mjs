@@ -32,7 +32,7 @@ const tete = (v, t) => html`<a class="passer" href="#contenu">${t('commun.bouton
 <header class="tete"><a class="logo" href="${v.onglets[0].u}" data-onglet="aujourdhui"><bdi dir="ltr">${t.brut('commun.nom')}</bdi></a>
 <nav class="onglets" aria-label="${t('commun.nom')}"><ul>${v.onglets.map((o) => html`<li><a href="${o.u}" data-onglet="${o.cle}"${o.ici && html` aria-current="page"`}>${o.nom}</a></li>`)}</ul></nav>
 <div class="reglages"><a class="mon-pays" href="${v.onglets[4].u}" data-choisir>${v.moi && html`<span data-votre>${t('commun.choix.votre_pays')}</span>`} <b data-mon-pays>${v.moi ? v.f.nom : t('commun.choix.chercher_pays')}</b></a>
-<details class="langues"><summary aria-label="${t('commun.choix.changer_langue')} (${nLangue(v)})"><span class="long">${nLangue(v)}</span><span class="court">${v.l.toUpperCase()}</span></summary><ul>${v.langues.map((x) => html`<li><a href="${x.u}" hreflang="${x.l}" lang="${x.l}" dir="${x.sens}" data-langue="${x.l}"${x.l === v.l && html` aria-current="true"`}>${x.nom}</a></li>`)}</ul></details><button type="button" class="si-js mode" data-mode aria-pressed="false" aria-label="${t('commun.boutons.mode_clair')}" title="${t('commun.boutons.mode_clair')}">${soleil}</button></div></header>`;
+<details class="langues"><summary><span class="cache">${t('commun.choix.changer_langue')}</span> ${nLangue(v)}</summary><ul>${v.langues.map((x) => html`<li><a href="${x.u}" hreflang="${x.l}" lang="${x.l}" dir="${x.sens}" data-langue="${x.l}"${x.l === v.l && html` aria-current="true"`}>${x.nom}</a></li>`)}</ul></details><button type="button" class="si-js mode" data-mode aria-pressed="false" aria-label="${t('commun.boutons.mode_clair')}" title="${t('commun.boutons.mode_clair')}">${soleil}</button></div></header>`;
 
 // Sur téléphone : trois pages sous le pouce, et tout le reste dans le menu. Il s'ouvre sans script.
 const trait = (d) => html`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -157,7 +157,7 @@ export const peau = {
   polices: ['yeux-latin-simple', 'yeux-latin-etendu', 'yeux-arabe-regular', 'yeux-arabe-semibold'],
   policesDe: (l) => (l === 'ar' ? ['yeux-arabe-regular', 'yeux-arabe-semibold'] : ['yeux-latin-simple', 'yeux-latin-etendu']),
   precharger: (l) => (l === 'ar' ? ['yeux-arabe-regular', 'yeux-arabe-semibold'] : ['yeux-latin-simple']),
-  licences: ['MonaSans-OFL.txt', 'Plex-OFL.txt'],
+  licences: ['MonaSans-OFL.txt', 'Plex-OFL.txt', 'flag-icons-MIT.txt'],
   images: ['gouache', ...MAINS, 'nuit-haut', 'nuit', 'nuit-haut-tel', 'nuit-tel', 'brume', 'brume-tel'],
   peintes: ['nuit', 'gouache', ...MAINS],
   // Ce qu'un premier écran demande, et ce qui vient quand on descend. Les yeux des marges, sur grand écran seulement, viennent encore après.

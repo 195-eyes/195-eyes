@@ -42,7 +42,7 @@ class Medias:
 
 def article(n, site, titre=None, pays=("FR",), sur=1, heure="2026-12-31T08:00Z", **plus):
     """Une ligne de tranche. Le titre est inventé, long comme un vrai."""
-    a = {"u": f"https://{site}/{n}", "s": site, "de": site[-2:].upper(), "r": int(site.startswith("a")), "l": site[-2:], "ti": titre or f"Un titre inventé numéro {n} sur {site}", "t": heure}
+    a = {"u": f"https://{site}/{n}", "s": site, "de": site[-2:].upper(), "r": int(site.startswith("a")), "l": {"jp": "ja", "br": "pt"}.get(site[-2:], site[-2:]), "ti": titre or f"Un titre inventé numéro {n} sur {site}", "t": heure}
     if pays:
         a |= {"p": {p: [sur, f"{p} ? {n}"] for p in pays}, "x": f"{a['ti']} — un résumé secret"}
     return a | plus
@@ -518,6 +518,19 @@ class Assembler(unittest.TestCase):
             e, _ = self.edition(confirmer(f))
         self.assertEqual((e["vues"]["FR"]["n"], e["vues"]["FR"]["parlent"]["DE"]["t"], e["titres"]), (1, [], []))
 
+    def test_une_presse_ne_compte_pas_moins_parce_que_nous_la_traduisons_mal(self):
+        """Un seul média reconnu, et des juges très sûrs : l'œil s'ouvre comme pour une langue montrée. Le titre, lui, ne sort pas."""
+        f = fenetre(([article(0, "a1.de"), article(1, "a1.de")], OUI))
+        for montrees, titres in ((None, True), (frozenset({"fr"}), False)):
+            with self.subTest(montrees), mock.patch.object(editer, "langues_sures", return_value=montrees):
+                a = next(iter(f.articles.values()))
+                f.tiers = {f"{editer.identite(a)} FR": juge3.ATTEND}
+                self.assertTrue(editer.a_relire(f, a, "FR"))  # le grand doit encore répondre : ce n'est pas « rien »
+                f.tiers = {f"{editer.identite(x)} FR": juge3.MONTRE for x in f.articles.values()}
+                f.prives = {editer.identite(x): 0 for x in f.articles.values()}
+                self.assertTrue(editer.ouvert(f, list(f.articles.values()), "FR"))
+                self.assertEqual(editer.montrable(f, a), titres)
+
     def test_un_titre_qui_expose_quelqu_un_compte_sans_se_montrer(self):
         xs = [article(n, s) for s in ("a1.de", "a2.de") for n in range(2)]
         e, preuves = self.edition(confirmer(fenetre((xs, OUI)), prives=("https://a1.de/0",)))
@@ -562,7 +575,7 @@ class Assembler(unittest.TestCase):
         self.assertEqual({u[-1]: "k" in a for u, a in f.articles.items()}, {"2": True, "1": False})
 
     def test_un_titre_trop_long_ne_se_montre_pas(self):
-        self.assertEqual([editer.court({"ti": t}) for t in ("x" * 160, "x" * 161, "un " * 25, "un " * 26, "court")], [True, False, True, False, False])
+        self.assertEqual([editer.court({"ti": t, "l": "fr"}) for t in ("x" * 160, "x" * 161, "un " * 25, "un " * 26, "court")], [True, False, True, False, False])
 
     def test_un_pays_sans_examen_reussi_ne_montre_rien(self):
         f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))

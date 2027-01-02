@@ -52,7 +52,7 @@ def evenement():
 def fenetre(e):
     f = editer.Fenetre(e["montrer"])
     tete = editer.identite(e["montrer"][0])
-    f.memes = {f"{editer.identite(a)} {tete}": 1.0 for a in e["montrer"][1:]}
+    f.memes = {f"{editer.identite(a)} {tete}": 1.0 for a in e["montrer"][1:]} | {f"{tete} fait": 1.0}
     f.prives = {editer.identite(a): 0 for a in e["montrer"]}
     f.traductions = {editer.identite(e["montrer"][3]): {"t": {"fr": "Nordland relance la guerre à Solm"}, "r": {}}}
     return f
@@ -88,6 +88,7 @@ class Reference(unittest.TestCase):
         self.assertEqual(mots.a_demander([*"abc"], {"a b": .01, "a c": .99}), [("c", "a")])
 
 
+@mock.patch.object(editer.mots, "PROUVE", True)
 class Chaine(unittest.TestCase):
     def setUp(self):
         for cible in (mock.patch.object(editer, "montrable", lambda *_: True), mock.patch.object(editer, "langues_sures", lambda: None)):
@@ -129,6 +130,13 @@ class Chaine(unittest.TestCase):
         i = editer.identite(e["montrer"][3])
         self.assertTrue(f.mots and f.autres)
         self.assertFalse(i in f.mots or any(i in k for k in f.autres))
+
+    def test_sans_preuve_rien_ne_se_demande_ni_ne_se_surligne(self):
+        f = fenetre(e := evenement())
+        f.recevoir([traduire.surligner(Faux(), *editer.a_surligner(f, [e]), time.time() + 9)])
+        self.assertTrue(self.page(f, e))
+        with mock.patch.object(editer.mots, "PROUVE", False):
+            self.assertEqual((editer.a_surligner(fenetre(e), [e]), self.page(f, e)), ([], {}))
 
     def test_moins_de_sept_pays_ou_pas_le_meme_evenement(self):
         e = evenement()

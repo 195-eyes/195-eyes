@@ -1,14 +1,11 @@
 // Les yeux à la gouache. La paupière et le blanc sont peints d'avance (une petite planche, et un fichier par « main » pour les yeux vus de
 // près) ; l'ouverture, l'iris et les traits du pinceau fin sont tracés ici : chaque œil a son dessin, à toute taille et à toute ouverture.
-import { pigments } from './matiere.js';
+import { peindreIris } from './iris.js';
 
 const TAU = Math.PI * 2, borne = (x, a, b) => Math.min(b, Math.max(a, x)), doux = t => t * t * (3 - 2 * t), pose = t => 1 - Math.pow(1 - t, 3), mel = (a, b, t) => a + (b - a) * t;
 
 export const hasard = graine => { let a = graine >>> 0; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; };
 export const graineDe = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); h ^= h >>> 15; h = Math.imul(h, 2246822507); return (h ^ h >>> 13) >>> 0; };
-const rvb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
-const melange = (a, b, t) => { const p = rvb(a), q = rvb(b); return `rgb(${p.map((v, i) => Math.round(v + (q[i] - v) * t)).join(" ")})`; };
-
 
 // Un trait de pinceau fin : un faisceau de poils qui se resserre aux deux bouts et sèche en route. f(s) donne le chemin, w(s) la demi-largeur.
 function trait(x, f, w, couleur, al, o = {}) {
@@ -29,25 +26,11 @@ function trait(x, f, w, couleur, al, o = {}) {
 function tache(x, r, c, al, mou = .025, cx = 0, cy = 0) { const h = [al() * TAU, al() * TAU, al() * TAU]; x.beginPath(); for (let i = 0; i <= 48; i++) { const t = i / 48 * TAU, q = r * (1 + mou * (Math.sin(2 * t + h[0]) * .6 + Math.sin(3 * t + h[1]) * .5 + Math.sin(7 * t + h[2]) * .25)); x.lineTo(cx + Math.cos(t) * q, cy + Math.sin(t) * q); } x.closePath(); x.fillStyle = c; x.fill(); }
 
 const cacheIris = new Map();
-function disqueTeint(im, [sx, sy, l, h], c) { const t = document.createElement("canvas"); t.width = l; t.height = h; const x = t.getContext("2d"), pose = () => x.drawImage(im, sx, sy, l, h, 0, 0, l, h); pose(); x.globalCompositeOperation = "multiply"; x.fillStyle = c; x.fillRect(0, 0, l, h); x.globalCompositeOperation = "destination-in"; pose(); return t; }
-function iris(code, r, style, S) {
-  const peint = S && S.disque, cle = code + Math.round(r) + style.nom + (peint ? "p" : ""); if (cacheIris.has(cle)) return cacheIris.get(cle);
+function iris(code, r, style) {
+  const cle = code + Math.round(r); if (cacheIris.has(cle)) return cacheIris.get(cle);
   const n = Math.ceil(r * 1.06) + 1, t = document.createElement("canvas"); t.width = t.height = n * 2; const x = t.getContext("2d"), al = hasard(graineDe(code) ^ 77); x.translate(n, n);
-  const [A, B] = pigments(code), encre = style.pupille, clair = style.clair;
-  if (peint) {
-    const { r: q, rayon } = S.disque, d = (c, R, a) => { x.save(); x.rotate(a); const k = R / rayon; x.drawImage(disqueTeint(S.im, q, c), -q[2] * k / 2, -q[3] * k / 2, q[2] * k, q[3] * k); x.restore(); };
-    d(melange(A.h, encre, .55), r, 2.1); d(melange(A.h, clair, .16), r * .90, 0); d(melange(B.h, clair, .22), r * .59, 1.1 + al()); d(melange(encre, clair, .05), r * .43, 3); cacheIris.set(cle, t); return t;
-  }
-  tache(x, r, melange(A.h, encre, .52), al, .018); tache(x, r * .90, A.h, al, .022);
-  if (r > 26) { // des coups de pinceau qui tournent, chacun avec sa charge
-    const m = Math.round(borne(r * .5, 16, 64)); x.lineCap = "round";
-    for (let i = 0; i < m; i++) { const q = .60 + al() * .27, a = al() * TAU, e = .5 + al() * 1.5, k = al(); x.beginPath(); x.arc(0, 0, r * q, a, a + e); x.lineWidth = r * (.012 + al() * .036); x.globalAlpha = .20 + al() * .35; x.strokeStyle = k < .55 ? melange(A.h, clair, .30 + al() * .22) : melange(A.h, encre, .26); x.stroke(); }
-    x.globalAlpha = 1; x.lineCap = "butt";
-    // la lumière de la fenêtre, plus claire en haut à gauche
-    x.globalAlpha = .34; for (let i = 0; i < 5; i++) { x.beginPath(); x.arc(0, 0, r * (.64 + i * .055), Math.PI * (.98 + al() * .1), Math.PI * (1.50 + al() * .12)); x.lineWidth = r * .045; x.strokeStyle = melange(A.h, clair, .45); x.stroke(); } x.globalAlpha = 1;
-  } else { x.beginPath(); x.arc(0, 0, r * .74, Math.PI * .95, Math.PI * 1.6); x.lineWidth = r * .24; x.strokeStyle = melange(A.h, clair, .30); x.stroke(); }
-  tache(x, r * .585, melange(B.h, clair, .12), al, .03); if (r > 26) for (let i = 0; i < 12; i++) { const a = al() * TAU; x.beginPath(); x.arc(0, 0, r * (.44 + al() * .12), a, a + .8 + al()); x.lineWidth = r * .02; x.globalAlpha = .4; x.strokeStyle = melange(B.h, i % 2 ? clair : encre, .3); x.stroke(); } x.globalAlpha = 1;
-  tache(x, r * .43, encre, al, .03);
+  // Un pays sans drapeau connu garde un iris gris.
+  if (!peindreIris(x, r, code, al, tache)) { tache(x, r, "#4b555e", al, .018); tache(x, r * .90, "#8b98a3", al, .022); tache(x, r * .43, style.pupille, al, .03); }
   cacheIris.set(cle, t); return t;
 }
 
@@ -134,7 +117,7 @@ export class Yeux {
     if (o > .03) {
       const S = this.source(p); x.save(); x.beginPath(); for (let i = 0; i <= N; i++) { const u = i / N * 2 - 1; x.lineTo(Xi(u), H(u)); } for (let i = N; i >= 0; i--) { const u = i / N * 2 - 1; x.lineTo(Xi(u), B(u)); } x.closePath(); x.clip();
       x.fillStyle = m.blanc; x.fillRect(-r, -r, 2 * r, 2 * r); if (S.im) this.vignette(x, p, S, S.blanc, m.blancTeinte ? teinter(S.im, m.blancTeinte) : S.im);
-      const ri = r * (M.ri || m.iris), ix = p.gx * r * p.miroir, iy = B(0) - ri * (m.assise ?? .84) + p.gy * r, rd = Math.max(5, ri * this.d), rq = Math.pow(2, Math.ceil(Math.log2(rd) * 3 - .05) / 3), im = iris(p.code, rq, m.style, S), k = im.width / this.d * rd / rq; // peu de tailles différentes : un iris déjà peint ressert
+      const ri = r * (M.ri || m.iris), ix = p.gx * r * p.miroir, iy = B(0) - ri * (m.assise ?? .84) + p.gy * r, rd = Math.max(5, ri * this.d), rq = Math.pow(2, Math.ceil(Math.log2(rd) * 3 - .05) / 3), im = iris(p.code, rq, m.style), k = im.width / this.d * rd / rq; // peu de tailles différentes : un iris déjà peint ressert
       // Le regard tourne avec le globe : l'iris se resserre un peu sur les côtés, et la lumière reste à gauche.
       x.translate(ix, iy); x.scale(p.miroir * (1 - .55 * p.gx * p.gx), 1 / p.plat); x.drawImage(im, -k / 2, -k / 2, k, k); x.scale(p.miroir / (1 - .55 * p.gx * p.gx), p.plat); x.translate(-ix, -iy);
       // L'ombre de la paupière sur le blanc : une touche, pas un dégradé.

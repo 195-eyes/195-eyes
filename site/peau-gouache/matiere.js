@@ -13,11 +13,8 @@ const MAINS = [{hu:0.64,pu:2.1,qu:0.72,hl:0.44,pl:2.1,ql:0.72,sk:0.1,c:0.86,hb:0
 // Un regard posé : la paupière monte en rond au-dessus de l'iris, à peine de biais, sans second trait au-dessus.
 for (const m of MAINS) Object.assign(m, { bi: m.sk * .3, pt: 2.05, qt: .80, ht: Math.max(.44, Math.min(.52, m.ht)), pli: 0 });
 
-// Quatorze pigments, et c'est tout. Une couleur de drapeau devient le pigment le plus proche ; le rouge devient terre.
-const PIGMENTS = ['#3f5a93', '#4d7fae', '#6fa8bd', '#3c4f6e', '#3d7f85', '#3f8168', '#7d9a6a', '#6f7440', '#c99a3f', '#dcb45e', '#a8694a', '#9c5848', '#75597c', '#8b98a3'];
-const TEINTES = ['fumee', 'ocre', 'eau', 'mauve', 'sauge']; const GRILLES = { large: 5, longue: 9, haute: 13 };
-const fiche = new Map(Array.from({ length: PAYS_PEINTS.length / 17 }, (_, i) => PAYS_PEINTS.slice(i * 17, i * 17 + 17)).map((s) => [s.slice(0, 2), s]));
-export const pigments = (code) => [3, 4].map((i) => ({ h: PIGMENTS[parseInt(fiche.get(code)?.[i] ?? 'd', 16)] }));
+const TEINTES = ['fumee', 'ocre', 'eau', 'mauve', 'sauge']; const GRILLES = { large: 3, longue: 7, haute: 11 };
+const fiche = new Map(Array.from({ length: PAYS_PEINTS.length / 15 }, (_, i) => PAYS_PEINTS.slice(i * 15, i * 15 + 15)).map((s) => [s.slice(0, 2), s]));
 export const teinte = (code) => TEINTES[fiche.get(code)?.[2] ?? 0];
 // La place d'un pays sur une grille : près de sa vraie direction, sans carte ni frontière.
 export const place = (grille, code) => { const s = fiche.get(code); const i = GRILLES[grille]; return s ? [parseInt(s.slice(i, i + 2), 36) / 2, parseInt(s.slice(i + 2, i + 4), 36) / 2] : [0, 0]; };
@@ -28,9 +25,9 @@ const CLAIR = { palette: { fumee: '#7da3ba', ocre: '#d3ac5c', mauve: '#b294ae', 
 
 export const MATIERE = {
   colonnes: 5, cote: [160, 121], unite: 64, centre: [80, 62.7], blancs: 4, mains: MAINS, encre: '#202a33', blanc: '#e9e4d6', blancTeinte: '#f3ecdc', ombreBlanc: 'rgb(54 70 84 / .30)', lumiere: '#fbf7ea',
-  iris: .37, trait: .027, chute: .02, nez: .02, repos: .92, tourne: .05, assise: .90, style: { nom: 'nuit', pupille: '#1a2027', clair: '#f0e8d4' }, souffle: 400, saccade: 78, cran: 78, part: 13, eveil: .55, emprise: .735, emprisel: 1.01,
+  iris: .37, trait: .027, chute: .02, nez: .02, repos: .92, tourne: .05, assise: .90, style: { nom: 'nuit', pupille: '#1a2027' }, souffle: 400, saccade: 78, cran: 78, part: 13, eveil: .55, emprise: .735, emprisel: 1.01,
   get seuil() { return innerWidth < 760 ? 2.4 : 1.7; },
-  portrait: { src: (n) => IMAGES[`main-${n}`], unite: 360, lid: { r: [0, 0, 900, 684], c: [450, 352.8] }, blanc: { r: [0, 686, 680, 300], c: [340, 172.8] }, disque: { r: [682, 686, 303, 303], rayon: 138 } },
+  portrait: { src: (n) => IMAGES[`main-${n}`], unite: 360, lid: { r: [0, 0, 900, 684], c: [450, 352.8] }, blanc: { r: [0, 686, 680, 300], c: [340, 172.8] } },
   // Un pays non lu : la peinture manque. Il reste le dessous et le bord de la touche d'à côté.
   creux(x, p, y, o) { const m = MAINS[p.main]; const { r } = p; o.contour(x, m, r, .92); x.fillStyle = this.creuse[0]; x.fill(); x.save(); x.beginPath(); x.rect(-r * 1.1, r * .02, r * 2.2, r); x.clip(); o.contour(x, m, r, .92); x.lineWidth = Math.max(.8, r * .035); x.strokeStyle = this.creuse[1]; x.stroke(); x.restore(); },
 };

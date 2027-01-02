@@ -408,5 +408,6 @@ Le site n'est donc pas soumis à ces obligations, d'après ces textes. Il se veu
 | Modèles de traduction : [Gemma 4 12B](https://huggingface.co/google/gemma-4-12b-it) et [Gemma 4 E4B](https://huggingface.co/google/gemma-4-e4b-it) | Apache 2.0 | Nom et licence indiqués sur la page des sources |
 | Second juge, entraîné par nous à partir de [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) | Apache 2.0 | Nom et licence indiqués. Nos modifications sont signalées si le modèle est publié |
 | [jieba](https://github.com/fxsjy/jieba) (mots chinois) | MIT | Notice de droits jointe |
+| [flag-icons](https://github.com/lipis/flag-icons) 7.9.0 (les couleurs des iris, réduites) | MIT | Notice de droits jointe, aussi sur le site (`/licences/`) |
 
 Lecture de ces pages : 31 décembre 2026.

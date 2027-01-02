@@ -45,6 +45,26 @@ function composer(boite, liste) {
   return { l, h: H, yeux, regard: v ?? { x: vise, y: -260 }, vise };
 }
 
+// La place du doigt : 25 pixels au moins, et jamais l'un sur l'autre. Quand deux zones se touchent, celle d'un lien passe d'abord.
+function zones(liste, ici) {
+  const z = liste.filter((p) => ici.has(p.code)).map((p) => { const y = ici.get(p.code); return { code: p.code, x: y.x, y: y.y, l: Math.max(13, y.r * .92), h: Math.max(13, y.r * .62), lien: !!p.li.querySelector('a') }; });
+  // Deux yeux trop serrés : leurs zones s'écartent de quelques pixels, pas les yeux.
+  const liens = z.filter((q) => q.lien);
+  for (let tour = 0, bouge = true; bouge && tour < 40; tour++) {
+    bouge = false;
+    for (const [i, a] of liens.entries()) for (const b of liens.slice(i + 1)) {
+      const x = b.x - a.x; const y = b.y - a.y; const c = Math.abs(x) > Math.abs(y) ? 'x' : 'y'; const d = c === 'x' ? x : y; const manque = 24.4 - Math.abs(d); if (manque <= .1) continue;
+      const pas = (d < 0 ? -1 : 1) * manque / 2; a[c] -= pas; b[c] += pas; bouge = true;
+    }
+  }
+  for (const [i, a] of z.entries()) for (const b of z.slice(i + 1)) {
+    const x = Math.abs(a.x - b.x); const y = Math.abs(a.y - b.y); if (x >= a.l + b.l || y >= a.h + b.h) continue;
+    const c = (Math.min(x, 24.2) - Math.min(y, 24.2) || x / (a.l + b.l) - y / (a.h + b.h)) > 0 ? 'l' : 'h'; const d = c === 'l' ? x : y; const bas = (q) => (q.lien ? Math.min(12.1, d / 2) : 0);
+    const part = a.lien === b.lien ? d * a[c] / (a[c] + b[c]) : a.lien ? Math.min(a[c], d) : d - Math.min(b[c], d); const va = Math.min(Math.max(part, bas(a)), d - bas(b)); a[c] = Math.min(a[c], va); b[c] = Math.min(b[c], d - va);
+  }
+  return new Map(z.map((q) => [q.code, q]));
+}
+
 async function dresser(boite) {
   const liste = $$('li', boite).map((li) => ({ li, code: li.dataset.pays, etat: li.dataset.etat, part: Number(li.dataset.part ?? 0), nom: li.querySelector('span').textContent }));
   if (!liste.length || !boite.clientWidth) return;
@@ -55,12 +75,15 @@ async function dresser(boite) {
   if (!m) { m = new Yeux(boite, { matiere: MATIERE, densite: 2, arrete }); m.sansClin = boite.dataset.mur === 'manque'; murs.set(boite, m); }
   const yeux = s.yeux.filter((y) => !y.vous).map((y) => { const p = etats.get(y.code); return couleurs({ vide: p.etat === 'vide' || p.etat === 'echec', ouvert: p.etat === 'ouvert' ? (boite.dataset.mur === 'seul' ? .62 : .34 + .24 * p.part) : 0, ...y }); });
   m.poser(s.l, s.h, yeux); m.regarder(s.regard, { immediat: true, force: s.force });
-  const ici = new Map(s.yeux.map((y) => [y.code, y])); const ul = boite.querySelector('ul'); ul.style.width = `${s.l}px`;
+  const ici = new Map(s.yeux.map((y) => [y.code, y])); const places = zones(liste, ici); const ul = boite.querySelector('ul'); ul.style.width = `${s.l}px`;
   for (const p of liste) {
-    const y = ici.get(p.code); p.li.hidden = !y; if (!y) continue; const d = Math.max(12, y.r * .62); const nom = y.nom ?? s.noms?.[p.code];
-    Object.assign(p.li.style, { left: `${y.x - y.r}px`, top: `${y.y - d}px`, width: `${y.r * 2}px`, height: `${d * 2}px` }); p.li.classList.toggle('nomme', !!nom); if (nom) p.li.style.setProperty('--nom', `${nom - y.y + d}px`);
+    const y = ici.get(p.code); p.li.hidden = !y; if (!y) continue; const { l: w, h: d, x, y: milieu } = places.get(p.code); const nom = y.nom ?? s.noms?.[p.code];
+    Object.assign(p.li.style, { left: `${x - w}px`, top: `${milieu - d}px`, width: `${w * 2}px`, height: `${d * 2}px` }); p.li.classList.toggle('nomme', !!nom); if (nom) p.li.style.setProperty('--nom', `${nom - milieu + d}px`);
   }
-  boite.classList.add('peint'); if (s.vise) boite.scrollLeft = s.vise - boite.clientWidth / 2;
+  boite.classList.add('peint');
+  // Un mur sans lien, plus large que l'écran, doit pouvoir glisser au clavier.
+  if (!boite.querySelector('a')) { if (boite.scrollWidth > boite.clientWidth + 1) boite.tabIndex = 0; else boite.removeAttribute('tabindex'); }
+  if (s.vise) boite.scrollLeft = s.vise - boite.clientWidth / 2;
 }
 
 // Pour l'image à partager : les pays du mur, avec le même œil qu'à l'écran, toujours de nuit. Ils regardent le texte, en dessous.

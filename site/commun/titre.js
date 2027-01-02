@@ -24,6 +24,9 @@ export function morceaux(brut, propre, plages) {
   return nets.map(([s]) => s).join('') === propre ? nets : [[propre, false]];
 }
 
+// Qui contrôle ce média : le nom de l'État, et s'il s'agit d'un média privé dont la ligne est contrôlée (« MA* », chaine/registre.py).
+export const controle = (e, nom) => (e ? { nom: nom(e.slice(0, 2)), prive: e.endsWith('*') } : null);
+
 // Ce qu'un petit fichier garde d'un titre, dans une langue : une liste courte, sans nom de champ.
 export const plier = (x, l) => { const v = [x.id, x.u, x.m, x.de, x.h, x.l, x.o, memeLangue(x.l, l) ? 0 : x.t[l], x.reprises || 0, x.etat || 0, x.silence || 0, x.proprio || 0, x.reponse || 0]; while (!v.at(-1)) v.pop(); return v; };
 export const deplier = ([id, u, m, de, h, l, o, t, reprises, etat, silence, proprio, reponse]) => ({ id, u, m, de, h, l, o, t: t || null, reprises: reprises || 0, etat: etat || null, silence: silence || null, proprio: proprio || null, reponse: reponse || null });

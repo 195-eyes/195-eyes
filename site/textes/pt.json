@@ -47,6 +47,7 @@
    "menu_court": "Menu"
   },
   "choix": {
+   "pays_affiche": "País exibido",
    "votre_pays": "Seu país",
    "changer_pays": "Mudar de país",
    "chercher_pays": "Pesquisar um país",
@@ -110,6 +111,7 @@
     "one": "Notícia de agência publicada por um meio de comunicação",
     "other": "Notícia de agência publicada por {n} meios de comunicação"
    },
+   "etat_prive": "Privado, linha editorial controlada por um Estado",
    "etat": "Controlado por um Estado",
    "proprio": "Proprietário: {nom}",
    "reponse": "Resposta da pessoa citada",
@@ -134,7 +136,7 @@
    "verification": "As nossas fontes sobre este país ou território ainda estão em verificação.",
    "verification_detail": "Até o fim desse trabalho, não mostramos nenhum título que fale dele.",
    "sans_traduction": "{Presse2} fala {du_pays}, mas não temos uma tradução confiável dos títulos.",
-   "sans_traduction_detail": "Os títulos originais estão na lista dos artigos contados.",
+   "sans_traduction_detail": "A lista dos artigos contados traz o título original, quando conseguimos verificá-lo.",
    "tu": "{Presse2} fala {du_pays}, mas não mostramos os títulos até o fim da votação na França.",
    "sans_titre": "{Presse2} fala {du_pays}, mas por enquanto não podemos mostrar nenhum dos títulos.",
    "titre_attente": "Título à espera de uma tradução confiável.",
@@ -184,6 +186,7 @@
    "vide": "Lugar vazio: não lemos nenhum jornal de lá, a leitura falhou ou ainda estamos verificando.",
    "liste": "Todos os países, em lista"
   },
+  "tri": "Primeiro, as imprensas que mais falam disso em proporção ao seu tamanho. As que têm menos de cinco artigos vêm depois.",
   "fiche": {
    "titre": "O que {presse2} diz sobre {pays}",
    "compte": "{articles} em {medias}, ou seja, {part} dos artigos lidos nessa imprensa.",
@@ -198,11 +201,12 @@
     "one": "E mais 1 artigo {autres_medias}, contado mas não mostrado.",
     "other": "E mais {n} artigos {autres_medias}, contados mas não mostrados."
    },
-   "sans_titre": "Ler o artigo (título não mostrado)",
+   "sans_titre": "Ler o artigo (título que não mostramos)",
    "autres_detail": "Contamos todos os meios de comunicação que lemos e mostramos só os que duas listas independentes reconhecem."
   },
   "change": {
    "titre": "O que muda",
+   "zero": "{Presse2} costuma falar {du_pays}. Hoje, não encontramos nenhum artigo de que tenhamos certeza.",
    "plus": {
     "one": "{Presse2} fala {du_pays} mais do que de costume.",
     "other": "{Presse2} fala {n} vezes mais {du_pays} do que de costume."
@@ -213,6 +217,7 @@
    },
    "sujet": "Tema mais presente: {sujet}.",
    "preuve": "{articles} em {medias} hoje, em comparação com os trinta dias anteriores.",
+   "en_cours": "Vamos comparar quando todos os títulos desta atualização estiverem verificados.",
    "rien": "Hoje, nenhuma diferença clara em relação aos trinta dias anteriores.",
    "attente": "Para comparar, são necessários trinta dias de números. Ainda não os temos."
   },
@@ -222,6 +227,7 @@
     "one": "1 artigo desse tipo. Ele é contado à parte e não abre nenhum olho.",
     "other": "{n} artigos desse tipo. Eles são contados à parte e não abrem nenhum olho."
    },
+   "en_cours": "Ainda não terminamos de verificar os títulos desse tipo.",
    "vide": "Hoje, nada de que tenhamos certeza nesta parte."
   },
   "suivis": "Seus países e temas",
@@ -260,7 +266,7 @@
  },
  "comparer": {
   "intro": "Um mesmo acontecimento, contado em {n} países. As palavras destacadas são as que mudam.",
-  "intro_sans_mots": "Um mesmo acontecimento, contado em {n} países. Não destacamos nenhuma palavra: não temos certeza suficiente das diferenças.",
+  "intro_sans_mots": "Um mesmo acontecimento, contado em {n} países. Quando duas imprensas escolhem palavras diferentes para o mesmo fato, nós as destacamos. Aqui, nenhuma diferença é segura o bastante.",
   "evenements": "Os acontecimentos do dia",
   "autre_evenement": "Ver outro acontecimento",
   "remplacer": "Trocar este título",
@@ -309,6 +315,7 @@
   "part": "{part} dos artigos lidos",
   "courbe": "Os últimos trinta dias",
   "courbe_legende": "Quantos países falam {du_pays}, dia a dia",
+  "courbe_haut": "Máximo: {pays}",
   "courbe_manque": "Dia sem dados completos",
   "medias": "Os grandes meios de comunicação",
   "medias_note": "Uma seleção entre os meios de comunicação reconhecidos que lemos. Não é uma classificação.",
@@ -328,22 +335,22 @@
     "other": "É raro que a imprensa de mais de {n} países fale {du_pays} no mesmo dia."
    },
    "jour_plus": {
-    "one": "Hoje há um, mais do que de costume.",
-    "other": "Hoje são {n}, mais do que de costume."
+    "one": "Hoje encontramos um, mais do que de costume.",
+    "other": "Hoje encontramos {n}, mais do que de costume."
    },
    "jour_pareil": {
-    "one": "Hoje há um.",
-    "other": "Hoje são {n}, como de costume."
+    "one": "Hoje encontramos um.",
+    "other": "Hoje encontramos {n}, como de costume."
    },
    "jour_moins": {
-    "one": "Hoje há só um.",
-    "other": "Hoje são só {n}."
+    "one": "Hoje encontramos só um.",
+    "other": "Hoje encontramos só {n}."
    },
    "jour_zero": "Hoje não encontramos nada de que tenhamos certeza.",
    "premier": "Quem mais fala do assunto é {presse2}: {part} dos artigos lidos.",
    "suivants": "O assunto também é frequente {liste_en_pays}.",
    "sa_presse": "No sentido inverso, {presse} fala sobretudo {liste_du_pays}.",
-   "ses_sujets": "O que mais aparece hoje na imprensa local: {sujets}.",
+   "ses_sujets": "Os temas que mais aparecem hoje {dans_presse}: {sujets}.",
    "lecture": "Lemos {medias} {en_pays}."
   }
  },
@@ -358,7 +365,7 @@
    "regarde": "País de que se fala",
    "part": "Proporção dos artigos lidos",
    "articles": "Artigos",
-   "medias": "Meios de comunicação lidos",
+   "medias": "Seus meios de comunicação que lemos",
    "aujourdhui": "Hoje",
    "habitude": "De costume",
    "ecart": "Diferença",
@@ -373,7 +380,7 @@
   "non_rendus": {
    "titre": "Atenção não correspondida",
    "phrase": "Dois países: a imprensa do primeiro fala muito do segundo, e a imprensa do segundo quase não fala do primeiro.",
-   "ligne": "{Presse2} fala muito {du_pays}: {part2} dos artigos lidos. {Presse} fala pouco {du_pays2}: {part}.",
+   "ligne": "{Presse2} fala muito {du_pays}: {part2} dos artigos lidos. No outro sentido, a proporção é de {part}.",
    "vide": "Nenhuma diferença clara o bastante hoje."
   },
   "monte": {
@@ -395,7 +402,7 @@
    "bouton": "Baixar os dados",
    "jour": "Os números de {date}",
    "poids": "{format}, {taille}",
-   "anciens": "Um arquivo por dia durante quatrocentos dias, depois um arquivo por mês.",
+   "anciens": "Um arquivo por dia durante quatrocentos dias, depois um arquivo por mês. Faltam os dias 8, 26 e 28 de dezembro de 2026: eles servem para testar nossos programas.",
    "licence": "Licença [CC BY 4.0](ccby): use estes números livremente, citando o 195 Eyes.",
    "citer": "Copiar a citação do arquivo",
    "citation": "195 Eyes, “Quem fala de quem”, números de {date}. {adresse}. Licença CC BY 4.0."
@@ -409,6 +416,7 @@
    "sujets": "`sujets` (temas): para cada tema, o número de artigos por país. O tema é escrito com o seu número no [Wikidata](wikidata).",
    "absent": "Um país que não aparece em `lus` é um país do qual não lemos nenhum jornal naquele dia. Não é um zero.",
    "reste": "`reste`, no arquivo JSON: para cada país, as imprensas cujos títulos ainda esperavam a releitura. Elas faltam nos dois arquivos, e não são zeros.",
+   "csv": "O arquivo CSV tem uma linha por par de países: `pays_regarde` é o país de que se fala, e `pays_qui_regarde`, aquele cuja imprensa fala. Depois vêm `articles` (artigos), `medias` (meios de comunicação), `articles_a_part` (artigos à parte) e, por fim, `articles_lus` e `medias_lus`, os artigos e os meios lidos nesse segundo país. Um par pode aparecer sem atingir o limite do nosso método: nossa contagem de países é então menor que o número de linhas.",
    "part": "Para obter uma proporção: os artigos de `regards`, divididos pelos artigos de `lus` do país que fala.",
    "methode": "As regras de cálculo estão na página [Método](methode)."
   }
@@ -558,7 +566,7 @@
    "titre": "Os meios de comunicação",
    "p1": "Um meio de comunicação é reconhecido se aparece em pelo menos duas listas independentes, se tem uma redação identificada e se não está em nenhuma lista de exclusão. O registro reúne {medias_reconnus} deles, em {couverts} países e territórios.",
    "p2": "Os outros meios de comunicação cujo país conhecemos são contados, nunca mostrados.",
-   "p3": "A etiqueta “controlado por um Estado” vem do [State Media Monitor](smm), ou do endereço do site quando ele é reservado aos serviços de um Estado. Quando um meio de comunicação pertence a uma administração pública, a um exército, a um partido ou a um movimento político, damos o nome desse proprietário, segundo a Wikidata. Uma etiqueta diz quem possui ou controla o meio de comunicação, não a qualidade dos seus artigos. Uma agência de notícias cujo dono não conhecemos conta nos nossos números, mas não mostramos os seus títulos.",
+   "p3": "A etiqueta “controlado por um Estado” vem do [State Media Monitor](smm), ou do endereço do site quando ele é reservado aos serviços de um Estado. Quando o State Media Monitor classifica um meio de comunicação privado entre aqueles cuja linha é controlada pelo poder, a etiqueta diz “privado, linha editorial controlada por um Estado”. Quando um meio de comunicação pertence a uma administração pública, a um exército, a um partido ou a um movimento político, damos o nome desse proprietário, segundo a Wikidata. Uma etiqueta diz quem possui ou controla o meio de comunicação, não a qualidade dos seus artigos. Uma agência de notícias cujo dono não conhecemos conta nos nossos números, mas não mostramos os seus títulos.",
    "p4": "Ficam fora de tudo: os meios de comunicação cuja difusão a União Europeia proíbe, os seus sites-espelho e as redes de sites falsos descritas em relatórios oficiais. Essa lista é conferida na fonte toda semana."
   },
   "tri": {
@@ -803,7 +811,7 @@
   "inapercu": {
    "titre": "O que quase não saiu {dans_presse}",
    "titre_court": "O que passou despercebido {en_pays}",
-   "detail": "Que temas ocupam o mundo e quase não aparecem? Estão presentes em pelo menos trinta países e quase ausentes {de_presse}."
+   "detail": "De que fala o mundo sem que você veja? Temas presentes em pelo menos trinta países e quase ausentes {de_presse}."
   },
   "liste_pays": {
    "titre": "Jornais do mundo por país, e o que se diz de cada um",

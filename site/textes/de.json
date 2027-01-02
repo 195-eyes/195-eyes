@@ -47,6 +47,7 @@
    "menu_court": "Menü"
   },
   "choix": {
+   "pays_affiche": "Angezeigtes Land",
    "votre_pays": "Ihr Land",
    "changer_pays": "Land wechseln",
    "chercher_pays": "Land suchen",
@@ -109,6 +110,7 @@
     "one": "Agenturmeldung, von einem Medium übernommen",
     "other": "Agenturmeldung, von {n} Medien übernommen"
    },
+   "etat_prive": "Privat, redaktionelle Linie staatlich kontrolliert",
    "etat": "Staatlich kontrolliert",
    "proprio": "Eigentümer: {nom}",
    "reponse": "Gegendarstellung der betroffenen Person",
@@ -133,7 +135,7 @@
    "verification": "Wir prüfen noch unsere Quellen zu diesem Land oder Gebiet.",
    "verification_detail": "Solange diese Arbeit nicht fertig ist, zeigen wir dazu keine Schlagzeilen.",
    "sans_traduction": "{Presse2} berichtet {du_pays}, aber wir haben keine sichere Übersetzung der Schlagzeilen.",
-   "sans_traduction_detail": "Im Original stehen sie in der Liste der gezählten Artikel.",
+   "sans_traduction_detail": "Die Liste der gezählten Artikel zeigt die Schlagzeile im Original, sofern wir sie prüfen konnten.",
    "tu": "{Presse2} berichtet {du_pays}, aber bis zum Ende der Wahl in Frankreich zeigen wir ihre Schlagzeilen nicht.",
    "sans_titre": "{Presse2} berichtet {du_pays}, aber im Moment können wir keine ihrer Schlagzeilen zeigen.",
    "titre_attente": "Für diese Schlagzeile fehlt noch eine sichere Übersetzung.",
@@ -183,6 +185,7 @@
    "vide": "Leerer Platz: Wir lesen keine Zeitung von dort, es hat diesmal nicht geklappt, oder wir prüfen noch.",
    "liste": "Alle Länder als Liste"
   },
+  "tri": "Zuerst die Länder, deren Presse gemessen an ihrer Größe am meisten darüber berichtet. Danach jene mit weniger als fünf Artikeln.",
   "fiche": {
    "titre": "Was {presse2} {du_pays} schreibt",
    "compte": "{articles} in {medias}, das sind {part} der Artikel, die wir dort gelesen haben.",
@@ -197,11 +200,12 @@
     "one": "Dazu 1 Artikel {autres_medias}, gezählt, aber nicht gezeigt.",
     "other": "Dazu {n} Artikel {autres_medias}, gezählt, aber nicht gezeigt."
    },
-   "sans_titre": "Artikel lesen (Schlagzeile nicht gezeigt)",
+   "sans_titre": "Artikel lesen (Schlagzeile, die wir nicht zeigen)",
    "autres_detail": "Wir zählen alle Medien, die wir lesen. Wir zeigen nur die, die in zwei unabhängigen Listen anerkannt sind."
   },
   "change": {
    "titre": "Was sich ändert",
+   "zero": "{Presse2} berichtet sonst {du_pays}. Heute haben wir keinen Artikel gefunden, bei dem wir sicher sind.",
    "plus": {
     "one": "{Presse2} berichtet öfter {du_pays} als sonst.",
     "other": "{Presse2} berichtet {n}-mal so oft {du_pays} wie sonst."
@@ -212,6 +216,7 @@
    },
    "sujet": "Häufigstes Thema: {sujet}.",
    "preuve": "Heute {articles} in {medias}, verglichen mit den 30 Tagen davor.",
+   "en_cours": "Wir vergleichen, sobald alle Schlagzeilen dieser Aktualisierung geprüft sind.",
    "rien": "Heute gibt es keinen deutlichen Unterschied zu den 30 Tagen davor.",
    "attente": "Für den Vergleich brauchen wir Zahlen aus 30 Tagen. Die haben wir noch nicht."
   },
@@ -221,6 +226,7 @@
     "one": "1 Artikel dieser Art. Er wird gesondert gezählt und öffnet kein Auge.",
     "other": "{n} Artikel dieser Art. Sie werden gesondert gezählt und öffnen kein Auge."
    },
+   "en_cours": "Schlagzeilen dieser Art haben wir noch nicht alle geprüft.",
    "vide": "In diesem Bereich haben wir heute nichts Sicheres gefunden."
   },
   "suivis": "Ihre Länder und Themen",
@@ -259,7 +265,7 @@
  },
  "comparer": {
   "intro": "Dasselbe Ereignis, in {n} Ländern erzählt. Markiert sind die Wörter, die sich unterscheiden.",
-  "intro_sans_mots": "Dasselbe Ereignis, in {n} Ländern erzählt. Wir markieren keine Wörter: Die Unterschiede sind nicht sicher genug.",
+  "intro_sans_mots": "Ein Ereignis, in {n} Ländern erzählt. Wenn die Presse zweier Länder für dieselbe Tatsache verschiedene Wörter wählt, heben wir sie hervor. Hier ist kein Unterschied sicher genug.",
   "evenements": "Die Ereignisse des Tages",
   "autre_evenement": "Anderes Ereignis ansehen",
   "remplacer": "Diese Schlagzeile ersetzen",
@@ -308,6 +314,7 @@
   "part": "{part} der Artikel",
   "courbe": "Die letzten 30 Tage",
   "courbe_legende": "Wie viele Länder {du_pays} berichten, Tag für Tag",
+  "courbe_haut": "Höchstwert: {pays}",
   "courbe_manque": "Tag ohne vollständige Zahlen",
   "medias": "Die großen Medien dort",
   "medias_note": "Eine Auswahl aus den anerkannten Medien, die wir lesen. Das ist keine Rangliste.",
@@ -327,22 +334,22 @@
     "other": "Selten berichtet am selben Tag die Presse aus mehr als {n} Ländern {du_pays}."
    },
    "jour_plus": {
-    "one": "Heute ist es ein Land, und das ist mehr als sonst.",
-    "other": "Heute sind es {n}, und das ist mehr als sonst."
+    "one": "Heute haben wir ein Land gefunden, und das ist mehr als sonst.",
+    "other": "Heute haben wir {n} gefunden, und das ist mehr als sonst."
    },
    "jour_pareil": {
-    "one": "Heute ist es ein Land.",
-    "other": "Heute sind es {n}, wie so oft."
+    "one": "Heute haben wir ein Land gefunden.",
+    "other": "Heute haben wir {n} gefunden, wie so oft."
    },
    "jour_moins": {
-    "one": "Heute ist es nur ein Land.",
-    "other": "Heute sind es nur {n}."
+    "one": "Heute haben wir nur ein Land gefunden.",
+    "other": "Heute haben wir nur {n} gefunden."
    },
    "jour_zero": "Heute haben wir nichts Sicheres gefunden.",
    "premier": "Am meisten berichtet {presse2}, nämlich in {part} ihrer Artikel.",
    "suivants": "Viel berichtet wird auch {liste_en_pays}.",
    "sa_presse": "Umgekehrt berichtet {presse} vor allem über {liste_pays}.",
-   "ses_sujets": "Was in der Presse dort heute am häufigsten vorkommt: {sujets}.",
+   "ses_sujets": "{Presse} selbst berichtet heute vor allem über diese Themen: {sujets}.",
    "lecture": "Wir lesen {medias} {en_pays}."
   }
  },
@@ -357,7 +364,7 @@
    "regarde": "Land, um das es geht",
    "part": "Anteil der gelesenen Artikel",
    "articles": "Artikel",
-   "medias": "Gelesene Medien",
+   "medias": "Seine Medien, die wir lesen",
    "aujourdhui": "Heute",
    "habitude": "Sonst",
    "ecart": "Unterschied",
@@ -372,7 +379,7 @@
   "non_rendus": {
    "titre": "Einseitiges Interesse",
    "phrase": "Zwei Länder: Die Presse des ersten berichtet viel über das zweite, die Presse des zweiten kaum über das erste.",
-   "ligne": "{Presse2} berichtet viel {du_pays}: in {part2} ihrer Artikel. {Presse} berichtet wenig {du_pays2}: in {part} ihrer Artikel.",
+   "ligne": "{Presse2} berichtet viel {du_pays}: in {part2} ihrer Artikel. Umgekehrt beträgt der Anteil {part}.",
    "vide": "Heute ist kein Unterschied deutlich genug."
   },
   "monte": {
@@ -394,7 +401,7 @@
    "bouton": "Zahlen herunterladen",
    "jour": "Zahlen vom {date}",
    "poids": "{format}, {taille}",
-   "anciens": "400 Tage lang eine Datei pro Tag, danach eine Datei pro Monat.",
+   "anciens": "400 Tage lang eine Datei pro Tag, danach eine Datei pro Monat. Der 8., 26. und 28. Dezember 2026 fehlen: Mit diesen Tagen prüfen wir unsere Programme.",
    "licence": "Lizenz [CC BY 4.0](ccby): Sie dürfen diese Zahlen frei verwenden, wenn Sie 195 Eyes als Quelle nennen.",
    "citer": "Quellenangabe kopieren",
    "citation": "195 Eyes, „Wer über wen berichtet“, Zahlen vom {date}. {adresse}. Lizenz CC BY 4.0."
@@ -408,6 +415,7 @@
    "sujets": "`sujets` (Themen): für jedes Thema die Zahl der Artikel pro Land. Das Thema ist mit seiner Nummer aus [Wikidata](wikidata) angegeben.",
    "absent": "Fehlt ein Land in `lus`, haben wir an diesem Tag keine Zeitung von dort gelesen. Das ist keine Null.",
    "reste": "`reste`, in der JSON-Datei: für jedes Land die Pressen, deren Schlagzeilen noch auf ihre Prüfung warteten. Sie fehlen in beiden Dateien und sind keine Nullen.",
+   "csv": "Die CSV-Datei hat eine Zeile pro Länderpaar: `pays_regarde` ist das Land, über das berichtet wird, `pays_qui_regarde` das Land, dessen Presse berichtet. Danach folgen `articles` (Artikel), `medias` (Medien), `articles_a_part` (gesondert gezählte Artikel) und zuletzt `articles_lus` und `medias_lus`, die in diesem zweiten Land gelesenen Artikel und Medien. Ein Paar kann aufgeführt sein, ohne die Schwelle unserer Methode zu erreichen: Dann zählen wir weniger Länder, als die Datei Zeilen hat.",
    "part": "So berechnen Sie einen Anteil: die Artikel aus `regards`, geteilt durch die Artikel aus `lus` für das Land, das berichtet.",
    "methode": "Die Rechenregeln stehen in der [Methode](methode)."
   }
@@ -557,7 +565,7 @@
    "titre": "Die Medien",
    "p1": "Ein Medium ist anerkannt, wenn es in mindestens zwei unabhängigen Listen steht, wenn seine Redaktion bekannt ist und wenn es auf keiner Ausschlussliste steht. Das Verzeichnis enthält {medias_reconnus} davon, in {couverts} Ländern und Gebieten.",
    "p2": "Die anderen Medien, deren Land wir kennen, werden gezählt, aber nie gezeigt.",
-   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört oder wer es kontrolliert, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
+   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Führt State Media Monitor ein privates Medium unter jenen, deren Linie staatlich kontrolliert wird, lautet die Kennzeichnung „Privat, redaktionelle Linie staatlich kontrolliert“. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört oder wer es kontrolliert, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
    "p4": "Ganz ausgeschlossen sind Medien, deren Verbreitung die Europäische Union verboten hat, ihre Spiegelseiten und Netzwerke gefälschter Websites, die in amtlichen Berichten beschrieben sind. Diese Liste wird jede Woche mit ihrer Quelle abgeglichen."
   },
   "tri": {

@@ -78,7 +78,8 @@ function taire() {
     const [a, b] = e.dataset.prevu.split('/').map(Date.parse);
     for (const h of [a, b]) if (h > m) suite = Math.min(suite, h);
     e.hidden = m < a || m >= b || $$('[data-tu]').some((x) => Date.parse(x.dataset.tu) > m);
-    if (!e.hidden) { if (tu <= b) tu = 0; else e.hidden = true; } // un autre silence finit plus tard : une seule phrase, la sienne
+    // Un autre silence finit plus tard : une seule phrase, la sienne
+    if (!e.hidden) { if (tu <= b) tu = 0; else e.hidden = true; }
   }
   // Le silence que l'édition annonce elle-même compte aussi, et sa phrase s'en va quand il finit.
   for (const e of $$('[data-tu]')) { const b = Date.parse(e.dataset.tu); if (b > m) { tu = Math.max(tu, b); suite = Math.min(suite, b); } else if (!tu) e.hidden = true; }
@@ -124,7 +125,8 @@ function presenter() {
   for (const e of $$('[data-mon-pays]')) e.textContent = p.nom;
   for (const g of ['aujourdhui', 'inapercu']) for (const e of $$(`[data-onglet="${g}"]`)) e.setAttribute('href', versPays(m, g));
   const v = $('[data-vers-vous]');
-  if (v) { const c = v.dataset.versVous; if (c === m) v.remove(); // le premier bouton y mène déjà
+  // Le premier bouton y mène déjà
+  if (v) { const c = v.dataset.versVous; if (c === m) v.remove();
     else poser(v, html`<a class="bouton" href="${versPays(m)}#${c}">${t('pays.dit_de_vous', { ...formes(c), ...formes(m, '2') })}</a>`); }
 }
 
@@ -134,13 +136,17 @@ function boite(id, titre, milieu = null) {
   poser(d, html`<header><h2 id="${id}">${titre}</h2><button type="button" data-fermer>${t('commun.boutons.fermer')}</button></header>${milieu}<ul></ul>`);
   return d;
 }
+// Le nom du pays, son nom anglais, son adresse (« oesterreich ») et les noms qu'on tape sans qu'ils soient ici (« Angleterre »). Un nom qui
+// en désigne deux (« Congo ») les montre tous. L'article ne compte qu'écrit en entier : « la » seul chercherait la moitié des pays.
+let tous;
+const trouver = (q) => {
+  const s = simple(q); const autres = t.brut('commun.autres_noms'); tous ??= [...pays.values()].map((p) => ({ ...p, noms: preparer([p.nom, p.en, p.adresse, ...(autres[p.code] ?? [])]), article: simple(p.formes.pays) }));
+  return tous.filter((p) => designe(q, p.noms) || (s.includes(' ') && p.article.startsWith(s)));
+};
 function dialogue() {
-  // Le nom du pays, son nom anglais, son adresse (« oesterreich ») et les noms qu'on tape sans qu'ils soient ici (« Angleterre »). Un nom qui
-  // en désigne deux (« Congo ») les montre tous. L'article ne compte qu'écrit en entier : « la » seul chercherait la moitié des pays.
-  const autres = t.brut('commun.autres_noms'); const m = moi();
-  const tous = [...pays.values()].map((p) => ({ ...p, noms: preparer([p.nom, p.en, p.adresse, ...(autres[p.code] ?? [])]), article: simple(p.formes.pays) }));
+  const m = moi();
   const liste = (q) => {
-    const s = simple(q); const r = tous.filter((p) => designe(q, p.noms) || (s.includes(' ') && p.article.startsWith(s)));
+    const r = trouver(q);
     return r.length ? r.map((p) => html`<li><button type="button" data-pays-choisi="${p.code}"${p.code === m && html` aria-current="true"`}>${p.nom}</button></li>`) : html`<li>${t('commun.choix.aucun_pays')}</li>`;
   };
   const d = boite('choisir-titre', t('commun.choix.changer_pays'), html`<label for="choisir-q">${t('commun.choix.chercher_pays')}</label><input id="choisir-q" type="search" autocomplete="off" spellcheck="false">`);
@@ -149,7 +155,6 @@ function dialogue() {
   d.showModal();
 }
 
-
 const GESTES = {
   choisir: (b, e) => { e.preventDefault(); dialogue(); },
   paysChoisi: (b) => { b.closest('dialog')?.close(); choisirPays(b.dataset.paysChoisi); },
@@ -157,7 +162,7 @@ const GESTES = {
   langue: (b) => garder('langue', b.dataset.langue),
   copier: async (b) => { try { await navigator.clipboard.writeText(phraseCitation(b.closest('[data-titre]'))); dire(b, t('commun.titre.copie')); } catch { dire(b, t('partage.echec_copie')); } },
   copierTexte: async (b) => { try { await navigator.clipboard.writeText(b.dataset.copierTexte); dire(b, t('commun.titre.copie')); } catch { dire(b, t('partage.echec_copie')); } },
-  signaler: (b) => { const a = b.closest('[data-titre]'); const h = corps.dataset.edition; const texte = t('erreurs.signaler.corps', { ...(ici ? formes(ici) : t.brut('commun.vous')), adresse: `${location.origin}${location.pathname}`, date: t.date(h, 'UTC'), heure: t.heure(h, 'UTC'), titre: `${$('[data-o]', a).textContent.trim()} (${$('[data-lien]', a).href})`, media: $('[data-m]', a).textContent.trim() }); location.href = `mailto:contact@195-eyes.com?subject=${encodeURIComponent(t('erreurs.signaler.objet', { page: document.title }))}&body=${encodeURIComponent(texte)}`; },
+  signaler: (b) => { const a = b.closest('[data-titre]'); const h = corps.dataset.edition; const texte = t('erreurs.signaler.corps', { ...(ici ? formes(ici) : t.brut('commun.vous')), adresse: `${location.origin}${location.pathname}`, date: t.date(h, 'UTC'), heure: t.heure(h, 'UTC'), titre: `${$('[data-o]', a).textContent.trim()} (${$('[data-lien]', a).href})`, media: $('[data-m]', a).textContent.trim() }); location.href = `mailto:contact@195-eyes.com?subject=${encodeURIComponent(t('erreurs.signaler.objet', { page: document.title }))}&body=${encodeURIComponent(texte)}`; dire(b, 'contact@195-eyes.com'); },
   suivre: async (b) => {
     const [sorte, code] = b.dataset.suivre.split(':');
     try { if (await suivis.basculer(sorte, code)) marquerSuivis(); else dire(b, t(`suivre.limite_${sorte === 'pays' ? 'pays' : 'sujets'}`)); if (suivis.lire().p.length + suivis.lire().s.length && !lire('suivis')) dire(b, t('suivre.refuse')); } catch { dire(b, t('sujets.panne')); }
@@ -247,4 +252,4 @@ if (ici && corps.dataset.genre === 'aujourdhui' && 'serviceWorker' in navigator)
 }
 
 // Ce que les modules d'une page (recherche, choix, données) prennent ici, sans charger deux fois la même chose.
-globalThis.outils195 = { $, $$, FICHIERS, MAX, Q, charger, demander, formes, heures, html, l, marquerSuivis, mur, nomPays, pays, poser, reponse, suivis, t, taire };
+globalThis.outils195 = { $, $$, FICHIERS, MAX, Q, charger, demander, formes, heures, html, l, marquerSuivis, mur, nomPays, pays, poser, reponse, suivis, t, taire, trouver };

@@ -118,6 +118,9 @@ class Titres(unittest.TestCase):
 
     def test_liens(self):
         self.assertTrue(titres.adresse("https://www.exemple.test/a?b=1", "exemple.test"))
+        # Le même article avec et sans « :443 » n'a qu'une adresse : deux le compteraient deux fois.
+        self.assertEqual(titres.adresse("https://www.exemple.test:443/a?b=1", "exemple.test"), "https://www.exemple.test/a?b=1")
+        self.assertEqual(titres.adresse("https://www.exemple.test:8443/a", "exemple.test"), "")
         for u in ("http://exemple.test/a", "javascript:alert(1)", "https://exemple.test.pirate.test/a", "https://autre.test/a", 'https://exemple.test/"onclick', "https://u:p@exemple.test/", "https://exemple.test/a\u200bb", "https://exemple.test/a\u202eb", "https://exemple.test/a\x07b"):
             with self.subTest(u):
                 self.assertEqual(titres.adresse(u, "exemple.test"), "")

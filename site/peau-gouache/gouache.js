@@ -117,7 +117,8 @@ export class Yeux {
     if (o > .03) {
       const S = this.source(p); x.save(); x.beginPath(); for (let i = 0; i <= N; i++) { const u = i / N * 2 - 1; x.lineTo(Xi(u), H(u)); } for (let i = N; i >= 0; i--) { const u = i / N * 2 - 1; x.lineTo(Xi(u), B(u)); } x.closePath(); x.clip();
       x.fillStyle = m.blanc; x.fillRect(-r, -r, 2 * r, 2 * r); if (S.im) this.vignette(x, p, S, S.blanc, m.blancTeinte ? teinter(S.im, m.blancTeinte) : S.im);
-      const ri = r * (M.ri || m.iris), ix = p.gx * r * p.miroir, iy = B(0) - ri * (m.assise ?? .84) + p.gy * r, rd = Math.max(5, ri * this.d), rq = Math.pow(2, Math.ceil(Math.log2(rd) * 3 - .05) / 3), im = iris(p.code, rq, m.style), k = im.width / this.d * rd / rq; // peu de tailles différentes : un iris déjà peint ressert
+      // Peu de tailles différentes : un iris déjà peint ressert
+      const ri = r * (M.ri || m.iris), ix = p.gx * r * p.miroir, iy = B(0) - ri * (m.assise ?? .84) + p.gy * r, rd = Math.max(5, ri * this.d), rq = Math.pow(2, Math.ceil(Math.log2(rd) * 3 - .05) / 3), im = iris(p.code, rq, m.style), k = im.width / this.d * rd / rq;
       // Le regard tourne avec le globe : l'iris se resserre un peu sur les côtés, et la lumière reste à gauche.
       x.translate(ix, iy); x.scale(p.miroir * (1 - .55 * p.gx * p.gx), 1 / p.plat); x.drawImage(im, -k / 2, -k / 2, k, k); x.scale(p.miroir / (1 - .55 * p.gx * p.gx), p.plat); x.translate(-ix, -iy);
       // L'ombre de la paupière sur le blanc : une touche, pas un dégradé.

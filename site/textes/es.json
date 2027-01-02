@@ -47,6 +47,7 @@
    "menu_court": "Menú"
   },
   "choix": {
+   "pays_affiche": "País en pantalla",
    "votre_pays": "Su país",
    "changer_pays": "Cambiar de país",
    "chercher_pays": "Buscar un país",
@@ -108,6 +109,7 @@
     "one": "Noticia de agencia publicada por un medio",
     "other": "Noticia de agencia publicada por {n} medios"
    },
+   "etat_prive": "Privado, línea editorial controlada por un Estado",
    "etat": "Controlado por un Estado",
    "proprio": "Propietario: {nom}",
    "reponse": "Respuesta de la persona aludida",
@@ -132,7 +134,7 @@
    "verification": "Todavía estamos comprobando nuestras fuentes sobre este país o territorio.",
    "verification_detail": "Mientras no terminemos, no mostraremos ningún titular que hable de él.",
    "sans_traduction": "{Presse2} habla {du_pays}, pero no tenemos una traducción fiable de sus titulares.",
-   "sans_traduction_detail": "Los titulares originales están en la lista de artículos del recuento.",
+   "sans_traduction_detail": "La lista de artículos del recuento da su titular original, cuando hemos podido comprobarlo.",
    "tu": "{Presse2} habla {du_pays}, pero no mostramos sus titulares hasta que termine la votación en Francia.",
    "sans_titre": "{Presse2} habla {du_pays}, pero por ahora no podemos mostrar ninguno de sus titulares.",
    "titre_attente": "Titular a la espera de una traducción fiable.",
@@ -182,6 +184,7 @@
    "vide": "Espacio vacío: no leemos ningún periódico de allí, la lectura ha fallado o todavía lo estamos comprobando.",
    "liste": "Todos los países, en una lista"
   },
+  "tri": "Primero, las prensas que más hablan de ello en proporción a su tamaño. Las que tienen menos de cinco artículos van después.",
   "fiche": {
    "titre": "Lo que {presse2} dice {du_pays}",
    "compte": "{articles} en {medias}, es decir, el {part} de los artículos leídos en esa prensa.",
@@ -196,11 +199,12 @@
     "one": "Y 1 artículo {autres_medias}, que entra en el recuento, pero no se muestra.",
     "other": "Y {n} artículos {autres_medias}, que entran en el recuento, pero no se muestran."
    },
-   "sans_titre": "Leer el artículo (titular no mostrado)",
+   "sans_titre": "Leer el artículo (titular que no mostramos)",
    "autres_detail": "Contamos los artículos de todos los medios que leemos, pero solo mostramos los medios que reconocen dos listas independientes."
   },
   "change": {
    "titre": "Lo que cambia",
+   "zero": "{Presse2} suele hablar {du_pays}. Hoy no hemos encontrado ningún artículo del que estemos seguros.",
    "plus": {
     "one": "{Presse2} habla {du_pays} más que de costumbre.",
     "other": "{Presse2} habla {du_pays} {n} veces más que de costumbre."
@@ -211,6 +215,7 @@
    },
    "sujet": "Tema más frecuente: {sujet}.",
    "preuve": "{articles} en {medias} hoy, en comparación con los treinta días anteriores.",
+   "en_cours": "Compararemos cuando estén revisados todos los titulares de esta actualización.",
    "rien": "Hoy no hay ninguna diferencia clara con los treinta días anteriores.",
    "attente": "Para comparar hacen falta treinta días de cifras. Todavía no los tenemos."
   },
@@ -220,6 +225,7 @@
     "one": "1 artículo de este tipo. Se cuenta aparte y no abre ningún ojo.",
     "other": "{n} artículos de este tipo. Se cuentan aparte y no abren ningún ojo."
    },
+   "en_cours": "No hemos terminado de revisar los titulares de este tipo.",
    "vide": "Hoy no hemos encontrado nada que podamos dar por seguro en este apartado."
   },
   "suivis": "Sus países y sus temas",
@@ -258,7 +264,7 @@
  },
  "comparer": {
   "intro": "Un mismo acontecimiento, contado en {n} países. Las palabras resaltadas son las que cambian.",
-  "intro_sans_mots": "Un mismo acontecimiento, contado en {n} países. No resaltamos ninguna palabra: no estamos lo bastante seguros de las diferencias.",
+  "intro_sans_mots": "Un mismo acontecimiento, contado en {n} países. Cuando dos prensas eligen palabras distintas para el mismo hecho, las resaltamos. Aquí, ninguna diferencia es lo bastante segura.",
   "evenements": "Los acontecimientos del día",
   "autre_evenement": "Ver otro acontecimiento",
   "remplacer": "Cambiar este titular por otro",
@@ -307,6 +313,7 @@
   "part": "{part} de sus artículos",
   "courbe": "Los últimos treinta días",
   "courbe_legende": "Cuántos países hablan {du_pays}, día a día",
+  "courbe_haut": "Máximo: {pays}",
   "courbe_manque": "Día sin datos completos",
   "medias": "Los grandes medios",
   "medias_note": "Una selección de los medios reconocidos que leemos. No es una clasificación.",
@@ -326,22 +333,22 @@
     "other": "Es raro que la prensa de más de {n} países hable {du_pays} el mismo día."
    },
    "jour_plus": {
-    "one": "Hoy es uno, más que de costumbre.",
-    "other": "Hoy son {n}, más que de costumbre."
+    "one": "Hoy hemos encontrado uno, más que de costumbre.",
+    "other": "Hoy hemos encontrado {n}, más que de costumbre."
    },
    "jour_pareil": {
-    "one": "Hoy es uno.",
-    "other": "Hoy son {n}, como de costumbre."
+    "one": "Hoy hemos encontrado uno.",
+    "other": "Hoy hemos encontrado {n}, como de costumbre."
    },
    "jour_moins": {
-    "one": "Hoy es solo uno.",
-    "other": "Hoy son solo {n}."
+    "one": "Hoy solo hemos encontrado uno.",
+    "other": "Hoy solo hemos encontrado {n}."
    },
    "jour_zero": "Hoy no hemos encontrado nada que podamos dar por seguro.",
    "premier": "{Presse2} es la que más habla de ello: {part} de sus artículos.",
    "suivants": "También se habla mucho {liste_en_pays}.",
    "sa_presse": "A su vez, {presse} habla sobre todo {liste_du_pays}.",
-   "ses_sujets": "Lo que más se repite hoy en esta prensa: {sujets}.",
+   "ses_sujets": "En cuanto a {presse}, estos son los temas que más se repiten hoy: {sujets}.",
    "lecture": "Leemos {medias} {en_pays}."
   }
  },
@@ -356,7 +363,7 @@
    "regarde": "País del que se habla",
    "part": "Porcentaje de los artículos leídos",
    "articles": "Artículos",
-   "medias": "Medios leídos",
+   "medias": "Sus medios que leemos",
    "aujourdhui": "Hoy",
    "habitude": "De costumbre",
    "ecart": "Diferencia",
@@ -371,7 +378,7 @@
   "non_rendus": {
    "titre": "Atención en un solo sentido",
    "phrase": "Dos países: la prensa del primero habla mucho del segundo, y la del segundo casi no habla del primero.",
-   "ligne": "{Presse2} habla mucho {du_pays}: {part2} de sus artículos. {Presse} habla poco {du_pays2}: {part} de los suyos.",
+   "ligne": "{Presse2} habla mucho {du_pays}: {part2} de sus artículos. En el otro sentido, la proporción es de {part}.",
    "vide": "Hoy no hay ninguna diferencia lo bastante clara."
   },
   "monte": {
@@ -393,7 +400,7 @@
    "bouton": "Descargar las cifras",
    "jour": "Las cifras del {date}",
    "poids": "{format}, {taille}",
-   "anciens": "Un archivo por día durante cuatrocientos días; después, un archivo por mes.",
+   "anciens": "Un archivo por día durante cuatrocientos días; después, un archivo por mes. Faltan el 8, el 26 y el 28 de diciembre de 2026: esos días sirven para comprobar nuestros programas.",
    "licence": "Licencia [CC BY 4.0](ccby): puede reutilizar estas cifras libremente si cita 195 Eyes.",
    "citer": "Copiar la cita del archivo",
    "citation": "195 Eyes, “Quién habla de quién”, cifras del {date}. {adresse}. Licencia CC BY 4.0."
@@ -407,6 +414,7 @@
    "sujets": "`sujets` (temas): para cada tema, el número de artículos por país. El tema se escribe con su número en [Wikidata](wikidata).",
    "absent": "Un país que no aparece en `lus` es un país del que ese día no leímos ningún periódico. No es un cero.",
    "reste": "`reste`, en el archivo JSON: para cada país, las prensas cuyos titulares aún esperaban su relectura. Faltan en los dos archivos, y no son ceros.",
+   "csv": "El archivo CSV tiene una fila por cada par de países: `pays_regarde` es el país del que se habla y `pays_qui_regarde`, aquel cuya prensa habla. Después vienen `articles` (artículos), `medias` (medios), `articles_a_part` (artículos aparte) y, por último, `articles_lus` y `medias_lus`, los artículos y medios leídos en ese segundo país. Un par puede figurar sin alcanzar el umbral de nuestro método: nuestro recuento de países es entonces menor que el número de filas.",
    "part": "Para obtener un porcentaje: los artículos de `regards`, divididos entre los artículos de `lus` del país que habla.",
    "methode": "Las reglas de cálculo están en la [metodología](methode)."
   }
@@ -556,7 +564,7 @@
    "titre": "Los medios",
    "p1": "Un medio es reconocido si figura en al menos dos listas independientes, si tiene una redacción identificada y si no está en ninguna lista de exclusión. El registro contiene {medias_reconnus}, en {couverts} países y territorios.",
    "p2": "Los demás medios cuyo país conocemos se cuentan, pero nunca se muestran.",
-   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm), o de la dirección del sitio cuando está reservada a los servicios de un Estado. Cuando un medio pertenece a una administración, a un ejército, a un partido o a un movimiento político, damos el nombre de ese propietario, según Wikidata. Una etiqueta dice quién posee o controla el medio, no la calidad de sus artículos. Una agencia de noticias cuyo dueño no conocemos cuenta en nuestras cifras, pero no mostramos sus titulares.",
+   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm), o de la dirección del sitio cuando está reservada a los servicios de un Estado. Cuando State Media Monitor clasifica un medio privado entre aquellos cuya línea controla el poder, la etiqueta dice “privado, línea editorial controlada por un Estado”. Cuando un medio pertenece a una administración, a un ejército, a un partido o a un movimiento político, damos el nombre de ese propietario, según Wikidata. Una etiqueta dice quién posee o controla el medio, no la calidad de sus artículos. Una agencia de noticias cuyo dueño no conocemos cuenta en nuestras cifras, pero no mostramos sus titulares.",
    "p4": "Quedan excluidos de todo: los medios cuya difusión prohíbe la Unión Europea, sus sitios espejo y las redes de sitios falsos descritas en informes oficiales. Esta lista se vuelve a comprobar cada semana en su fuente."
   },
   "tri": {

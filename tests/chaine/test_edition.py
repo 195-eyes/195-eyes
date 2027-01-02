@@ -120,6 +120,26 @@ class Vingt4Heures(unittest.TestCase):
         self.assertEqual(f.ajouter([xs[0]], notes(xs)), 0)
         self.assertEqual(f.par_pays()["DE"], {"medias": 2, "reconnus": 1, "articles": 2})
 
+    def test_le_meme_article_sous_deux_adresses_compte_une_fois(self):
+        """GDELT donne « www. », « cdn. », « m. » ou « ?source=… » pour le même article. Le même titre à un autre chemin, ou un autre titre au même, reste un autre article."""
+        a = lambda u, ti="Le pont inventé de Valmer ferme ce soir", **x: article(1, "a1.de", ti) | {"u": f"https://{u}"} | x
+        xs = [a("cdn.a1.de/pont-ferme"), a("a1.de/pont-ferme?source=accueil"), a("www.a1.de/pont-ferme/"), a("a1.de/pont-ferme-2"), a("a1.de/pont-ferme", "Le pont inventé de Valmer rouvre demain")]
+        f = fenetre((xs, OUI))
+        self.assertEqual(list(f.articles), ["https://www.a1.de/pont-ferme/", "https://a1.de/pont-ferme-2", "https://a1.de/pont-ferme"])
+        self.assertEqual(f.par_pays()["DE"]["articles"], 3)
+        with tempfile.TemporaryDirectory() as d:  # et la mise à jour suivante s'en souvient
+            f.garder(pathlib.Path(d) / "etat.gz")
+            self.assertEqual(editer.Fenetre.relire(pathlib.Path(d) / "etat.gz").ajouter([a("m.a1.de/pont-ferme")], {}), 0)
+        for n, titre, fins in (
+                (1, "大桥今晚关闭", ("", "?source=home", "?from=app", "?utm_source=x&utm_medium=y")),  # un titre chinois est court : la provenance n'y change rien non plus
+                (1, "Le pont inventé de Valmer ferme ce soir", ("?id=7", "?id=7&dsrc=abc", "/amp?id=7", "/?cat_id=2&id=7")),
+                (3, "A1 Nouvelles", ("?id=0", "?id=1", "?id=2")), (3, "A1 Nouvelles, toute l'actualité de Valmer", ("?nid=0", "?p=1", "?p=2")),  # le titre du site, pas celui de l'article
+                (2, "A1 Nouvelles", ("?ville=x", "?ville=y")), (2, "Le pont inventé de Valmer ferme ce soir", ("-a", "-b"))):
+            with self.subTest(titre, fins=fins):
+                self.assertEqual(len(fenetre(([a(f"www.a1.de/lire{x}", titre) for x in fins], OUI)).articles), n)
+        f.vus = {}  # un état écrit avant cette règle
+        self.assertEqual(f.ajouter([a("m.a1.de/pont-ferme")], {}), 0)
+
     def test_un_flux_relu_huit_fois_ne_gonfle_rien(self):
         """Un article sans pays ni sujet n'est pas gardé : il faut pourtant se souvenir de l'avoir compté, d'une mise à jour à l'autre."""
         xs, f = [article(n, "b1.de", pays=()) for n in range(10)], editer.Fenetre()

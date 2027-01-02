@@ -33,7 +33,8 @@ class Media:
         lisible = self.groupe and self.groupe[0].isupper() and len(self.groupe) <= 90
         if lisible and (source.startswith("Wikidata, propriétaire") or "appartient à un parti ou à un mouvement" in self.pourquoi):
             return {"proprio": self.groupe}  # une administration, une armée, un parti, un mouvement : nous donnons son nom, sans rien ajouter
-        return {"etat": self.pays} if source else {}
+        # « * » : un média privé, dont State Media Monitor dit seulement que la ligne est contrôlée. Le site ne dit pas que l'État le possède.
+        return {"etat": self.pays + "*" * (self.etat.get("controle", "").startswith("privé"))} if source else {}
 
 
 def compacter(reconnus: list[dict]) -> str:

@@ -24,7 +24,7 @@ after(() => { serveur?.close(); serveur?.closeAllConnections(); fs.rmSync(D, { r
 
 // Les parties ne dépendent pas l'une de l'autre : elles passent ensemble, chacune dans son navigateur.
 test('un visiteur, dans un vrai navigateur', { skip, concurrency: 4 }, async (t) => {
-  await Promise.all(Object.entries({ telephone: 126, ordinateur: 126, visiteur: 19, parcours: 120, recherche: 19, silence: 33, 'hors-ligne': 5, protections: 4 }).map(([partie, moins]) => t.test(partie, async () => {
+  await Promise.all(Object.entries({ telephone: 126, ordinateur: 126, visiteur: 19, parcours: 120, recherche: 22, silence: 33, 'hors-ligne': 5, protections: 4 }).map(([partie, moins]) => t.test(partie, async () => {
     const p = spawn(python, [path.join(RACINE, 'site/essais/navigateur.py'), partie, serveur.adresse, cas, ...(process.env.PHOTOS ? [process.env.PHOTOS] : [])], { env: { ...process.env, PYTHONUTF8: '1' } });
     let s = ''; p.stdout.on('data', (x) => { s += x; }); p.stderr.on('data', (x) => { s += x; }); const code = await new Promise((ok) => { p.on('close', ok); }); const lignes = s.split('\n');
     assert.equal(code, 0, lignes.filter((x) => !x.startsWith('oui')).join('\n').slice(0, 6000)); const n = lignes.filter((x) => x.startsWith('oui')).length; assert.ok(n >= moins, `${n} contrôles, ${moins} attendus`);

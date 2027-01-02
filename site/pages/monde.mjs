@@ -81,7 +81,7 @@ export function inapercuMonde(site, l) {
   for (const [c, v] of Object.entries(site.vues)) if (Array.isArray(v.inapercu)) for (const x of v.inapercu) (manque[x.evenement] ??= []).push(c);
   const liste = Object.entries(manque).map(([k, cs]) => { const e = evenement(site, l, k); return e && { ...e, compte: compter(t, 'pays', e.n), manque: cs.map((c) => ({ code: c, nom: nomPays(site, l, c), u: site.adresse('inapercu', l, c) })).sort((a, b) => t.collation.compare(a.nom, b.nom)) }; })
     .filter(Boolean).map((e) => ({ ...e, sept: tirer(`${site.heure.slice(0, 10)} ${e.code}`, e.manque) })).sort((a, b) => b.n - a.n || (a.code < b.code ? -1 : 1)).slice(0, 10);
-  return cadre(site, l, 'inapercu', { seo: 'inapercu', fil: [{ nom: t('commun.onglets.inapercu'), u: site.adresse('inapercu', l) }], corps: { monde: true, liste, pays: parNom(site, l, 'inapercu') } });
+  return cadre(site, l, 'inapercu', { seo: 'inapercu', fil: [{ nom: t('commun.onglets.inapercu'), u: site.adresse('inapercu', l) }], corps: { monde: true, pasCherche: !Object.values(site.vues).some((v) => Array.isArray(v.inapercu)), liste, pays: parNom(site, l, 'inapercu') } });
 }
 
 export function pays(site, l) {

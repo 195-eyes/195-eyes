@@ -15,7 +15,9 @@ import functools
 import hashlib
 import json
 import pathlib
+import re
 import sys
+import urllib.parse
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(RACINE / "chaine"), str(RACINE / "chaine/tri")]
@@ -60,6 +62,20 @@ def identite(a: dict) -> str:
     return hashlib.blake2b(a["u"].encode(), digest_size=9).hexdigest()
 
 
+# Ce qui suit le « ? » d'une adresse. Un numéro désigne l'article ; une provenance (« source », « utm_… ») n'y change rien. Relevé sur quatre jours.
+NUMERO = re.compile(r"(?:news|article|art|story|post|doc|s)?_?id|id_?(?:noticia|article|news)|[na]id|(?:article|art|news)?_?(?:no|num)|idx|p|cntn_cd")
+PROVENANCE = re.compile(r"(?:utm|ga|mc|ed|at)_.*|(?:fp|ifr)-.*|_|_gl|[fg]bclid|gclid|(?:d|cm)?src|source|from|ref|referr?er|referrerpost|homepageposition|ctrack|oaid|hpid|int_campaign|cmpid|tpcc|ncid"
+                        r"|fm|rand|cmpt_cd|page_cd|blck_no|srs_cd|newsall|focusid|amp|output|share|lang_from")
+
+
+def jumeau(a: dict) -> str:
+    """Ce qui fait qu'un article est le même sous deux adresses : le média, le chemin et le titre. « www. », « m. » ou « ?source=… » n'y changent rien.
+    Un numéro différent reste un autre article. Et un titre très court est souvent celui du site, le même partout : alors tout ce qui n'est pas une provenance compte."""
+    p = urllib.parse.urlsplit(a["u"])
+    fin = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True) if NUMERO.fullmatch(k.lower()) or (len(a["ti"]) < 30 and not PROVENANCE.fullmatch(k.lower()))]
+    return hashlib.blake2b(f"{a['s']}\n{urllib.parse.unquote(p.path).rstrip('/').removesuffix('/amp')}\n{a['ti']}\n{sorted(fin)}".encode(), digest_size=5).hexdigest()
+
+
 def noter(a: dict, notes: dict[str, list[float]]) -> dict:
     """L'article, avec les réponses du second juge pour chaque pays nommé : [non, à part, oui]. Sans réponse, le pays disparaît."""
     p = {}
@@ -91,14 +107,15 @@ class Fenetre:
         self.quarts: list[str] = []  # les quarts d'heure de GDELT vraiment lus, sur deux jours
 
     def ajouter(self, tranche, notes: dict) -> int:
-        n, deja = 0, set().union(*self.vus.values())
-        for a in tranche:
-            i = identite(a)[:10]
-            if a["u"] in self.articles or i in deja:
+        n, deja = 0, set(map(jumeau, self.articles.values())).union(*self.vus.values())
+        # L'adresse principale d'un journal passe avant ses copies (« cdn. », « ?source=… ») : c'est elle que le lecteur ouvrira.
+        for a in sorted(tranche, key=lambda a: (urllib.parse.urlsplit(a["u"]).hostname not in (a["s"], f"www.{a['s']}"), "?" in a["u"])):
+            ici = {identite(a)[:10], jumeau(a)}
+            if a["u"] in self.articles or ici & deja:
                 continue
             n += 1
-            deja.add(i)
-            self.vus.setdefault(a["t"][:13], set()).add(i)
+            deja |= ici
+            self.vus.setdefault(a["t"][:13], set()).update(ici)
             heures = self.lus.setdefault(f"{a['de']} {a['s']} {a['r']}", {})
             heures[a["t"][:13]] = heures.get(a["t"][:13], 0) + 1
             b = noter(a, notes)

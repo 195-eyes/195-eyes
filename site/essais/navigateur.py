@@ -105,8 +105,10 @@ def parcours(nav):
             titre.locator("details.plus summary").click(); dire(titre.locator("[data-signaler]").is_visible(), f"{ici} : « Plus » s'ouvre")
             for onglet in ("sujets", "comparer", "inapercu", "pays", "donnees", "aujourdhui"):
                 avant, lien = g.url, f'[data-onglet="{onglet}"]:not(.logo)'; voulu = g.get_attribute(lien, "href"); toucher(lien); g.wait_for_url(lambda u: u != avant); g.wait_for_load_state("load"); juste(onglet)
-                if not g.url.split("#")[0].endswith(voulu) or g.locator(lien).first.get_attribute("aria-current") != "page":
+                if not g.url.split("#")[0].endswith(voulu):
                     maux.append(f"{onglet} mène à {g.url}, et non à {voulu}")
+                elif g.locator(lien).first.get_attribute("aria-current") != "page":
+                    maux.append(f"{onglet} ne se dit pas ouvert sur {g.url}")
             dire(not maux, f"{ici} : sept pages, dans la bonne langue et le bon sens, sans rien qui dépasse", " | ".join(maux)[:600]); propre(g, ici); c.close()
 
 
@@ -160,6 +162,7 @@ def visiteur(nav):
     # Arrêter les animations : le choix tient d'une page à l'autre.
     g.goto(BASE + "/fr/france", wait_until="networkidle"); g.click("[data-arret]"); g.goto(BASE + "/fr/sujets", wait_until="networkidle")
     dire(g.evaluate("document.documentElement.classList.contains('arret')") and "elancer" in g.text_content("[data-arret]"), "« Arrêter les animations » tient d'une page à l'autre")
+    vu = g.is_visible("[data-arret]"); g.emulate_media(reduced_motion="reduce"); dire(vu and not g.is_visible("[data-arret]"), "un appareil qui demande le calme ne montre pas un bouton inutile")
     c.close()
 
 

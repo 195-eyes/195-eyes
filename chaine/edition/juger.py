@@ -7,6 +7,8 @@ n'a pas de réponse : ce titre ne compte pas et ne se montre pas. Les médias re
 
 Chaque machine juge aussi des cas témoins inventés (referentiel/temoins.json), dont la réponse est connue. S'il se trompe sur l'un d'eux,
 le pays concerné est retiré de l'affichage : ils sont rendus sous « faux ».
+Le même modèle, en huit bits, ne répond pas tout à fait pareil d'un processeur à l'autre : un cas au bord accuserait un pays selon la machine.
+Un cas témoin se garde donc seulement s'il est tranché nettement sur les deux sortes de machines de GitHub et sur un ordinateur ordinaire.
 """
 import argparse
 import hashlib

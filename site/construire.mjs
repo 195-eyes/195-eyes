@@ -1,9 +1,10 @@
 // Fabrique le site : lit une édition, écrit un dossier de fichiers tout prêts.
 //
-//   node site/construire.mjs <edition> <sortie> [--fils 4] [--comptages <dossier>] [--essai]
+//   node site/construire.mjs <edition> <sortie> [--fils 4] [--comptages <dossier>] [--essai] [--sommeil]
 //
 // La même édition donne les mêmes octets. Une page trop lourde, un lien mort, un texte qui manque : tout s'arrête, et l'ancienne sortie
 // n'est pas touchée. `--essai` accepte une langue pas encore traduite ou un chiffre obligatoire absent ; sans lui, ils sont refusés.
+// `--sommeil` : sans aucun titre, pour le jour où plus rien ne se met à jour.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -72,8 +73,8 @@ async function travailler({ options, neuf }) {
   parentPort.postMessage({ pret: true });
 }
 
-export async function construire({ edition, sortie, fils = Math.min(4, os.availableParallelism()), textes, referentiel, comptages, peau = PEAU, essai = false, dire = console.log }) {
-  const debut = Date.now(); const neuf = `${sortie}.neuf`; const options = { edition, textes, referentiel, comptages, peau };
+export async function construire({ edition, sortie, fils = Math.min(4, os.availableParallelism()), textes, referentiel, comptages, peau = PEAU, essai = false, sommeil = false, dire = console.log }) {
+  const debut = Date.now(); const neuf = `${sortie}.neuf`; const options = { edition, textes, referentiel, comptages, peau, sommeil };
   const lus = lireTextes(textes);
   if (lus.provisoire.length && !essai) throw new Error(`pas de textes en ${lus.provisoire.join(', ')} : le site ne se publie pas à moitié traduit (« --essai » pour regarder quand même)`);
   if (fs.existsSync(sortie) && fs.readdirSync(sortie).length && !(fs.existsSync(path.join(sortie, '_headers')) && fs.existsSync(path.join(sortie, 'x')))) throw new Error('ce dossier de sortie contient autre chose qu’un site construit ici : je n’y touche pas');
@@ -94,7 +95,7 @@ export async function construire({ edition, sortie, fils = Math.min(4, os.availa
   })));
 
   const pages = faits.filter((x) => x.u).sort((a, b) => (a.u < b.u ? -1 : 1));
-  const suite = { ...fichiers, ...plans(site, pages), 'robots.txt': robots(site), 'llms.txt': llms(site), 'etat.json': `${JSON.stringify({ heure: site.heure, prochaine: site.prochaine })}\n`, '.well-known/security.txt': securite(site), _headers: entetes(enligne) };
+  const suite = { ...fichiers, ...plans(site, pages), 'robots.txt': robots(site), 'llms.txt': llms(site), 'etat.json': `${JSON.stringify({ heure: site.heure, prochaine: site.prochaine, ...(sommeil && { sommeil }) })}\n`, '.well-known/security.txt': securite(site), _headers: entetes(enligne) };
   for (const [f, c] of Object.entries(suite)) { ecrire(neuf, f, c); faits.push({ f, octets: Buffer.byteLength(c) }); }
 
   const bilan = verifier(site, faits, pages, communs, tus);
@@ -133,7 +134,7 @@ function raconter(site, b, dire) {
 if (!isMainThread && workerData?.yeux) await travailler(workerData);
 else if (isMainThread && process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const a = process.argv.slice(2); const option = (n) => { const i = a.indexOf(`--${n}`); return i < 0 ? undefined : a.splice(i, 2)[1]; };
-  const fils = option('fils'); const comptages = option('comptages'); const essai = a.includes('--essai'); const [edition, sortie] = a.filter((x) => !x.startsWith('--'));
+  const fils = option('fils'); const comptages = option('comptages'); const essai = a.includes('--essai'); const sommeil = a.includes('--sommeil'); const [edition, sortie] = a.filter((x) => !x.startsWith('--'));
   if (!edition || !sortie) { console.error('node site/construire.mjs <edition> <sortie> [--fils 4] [--comptages <dossier>] [--essai]'); process.exit(2); }
-  try { await construire({ edition, sortie: path.resolve(sortie), essai, comptages, ...(fils && { fils: Number(fils) }) }); } catch (e) { console.error(e.message); process.exit(1); }
+  try { await construire({ edition, sortie: path.resolve(sortie), essai, sommeil, comptages, ...(fils && { fils: Number(fils) }) }); } catch (e) { console.error(e.message); process.exit(1); }
 }

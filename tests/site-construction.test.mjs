@@ -91,6 +91,19 @@ test('un titre se montre seulement dans une langue où il existe, avec sa traduc
   for (const a of attr(page('/fr/france'), /(<article class="titre"[\s\S]*?<\/article>)/g)) if (/data-o lang="(?!fr)/.test(a)) assert.fail(`un titre étranger sans traduction : ${a.slice(0, 300)}`);
 });
 
+test('la version de sommeil ne contient plus un seul titre, ni dans une page, ni dans un fichier', async () => {
+  const sortie = path.join(D, 'sommeil'); await construire({ edition: path.join(D, 'edition'), sortie, essai: true, sommeil: true, fils: 2, dire: () => {} });
+  const adresses = new Set(); let articles = 0;
+  for (const f of fs.readdirSync(sortie, { recursive: true, withFileTypes: true })) {
+    if (!f.isFile() || /woff2|png$/.test(f.name)) continue;
+    const s = fs.readFileSync(path.join(f.parentPath, f.name), 'utf8'); articles += f.name.endsWith('.html') && s.includes('data-titre="') ? 1 : 0; for (const [u] of s.matchAll(/https:\/\/[^"<>\s\\]+/g)) adresses.add(u);
+  }
+  const { titres } = JSON.parse(fs.readFileSync(path.join(D, 'edition', 'edition.json'), 'utf8')); assert.ok(titres.length > 100);
+  assert.deepEqual(titres.filter((x) => adresses.has(x.u)).map((x) => x.u), []); assert.equal(articles, 0);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(sortie, 'etat.json'), 'utf8')).sommeil, true);
+  const s = fs.readFileSync(path.join(sortie, 'fr/france.html'), 'utf8'); assert.ok(s.includes('ne se met plus à jour') && s.includes('pays parlent') && !s.includes('Prochaine mise à jour'));
+});
+
 test('chaque absence a sa raison', () => {
   assert.ok(page('/fr/coree-du-nord').includes('Nous vérifions encore nos sources sur ce pays')); assert.ok(page('/fr/tuvalu').includes('le monde regarde ailleurs')); assert.ok(page('/fr/pays/tuvalu').includes('Nous ne lisons aucun journal de ce pays'));
   assert.ok(page('/fr/pays/palaos').includes('Nous n’avons pas pu lire la presse de ce pays')); assert.ok(page('/fr/passe-inapercu/andorre').includes('Il en faut au moins 5')); assert.ok(page('/fr/france').includes('trente jours'));

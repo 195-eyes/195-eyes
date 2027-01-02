@@ -15,7 +15,7 @@
 import { html } from '../commun/echapper.js';
 import { isoler } from '../commun/mots.js';
 import { ecrire } from '../commun/silence.js';
-import { auto, dateHeure, moment, mur, oeil, reponse, suivre, titre, titres } from './morceaux.js';
+import { auto, dateHeure, droit, moment, mur, oeil, proprio, reponse, suivre, titre, titres } from './morceaux.js';
 
 const dessins = html`<svg class="dessins" aria-hidden="true"><defs>
 ${[1, 2, 3, 4].map((n) => { const h = [3.5, 6, 8.5, 11][n - 1]; const d = `M3 17C12 ${17 - h * 1.35} 36 ${17 - h * 1.35} 45 17 36 ${17 + h * 1.35} 12 ${17 + h * 1.35} 3 17Z`; return html`<symbol id="o${n}" viewBox="0 0 48 32"><clipPath id="c${n}"><path d="${d}"/></clipPath><g class="paupiere"><path class="blanc" d="${d}"/><g clip-path="url(#c${n})"><g class="iris"><circle cx="24" cy="17" r="8.5"/><circle class="pupille" cx="24" cy="17" r="3.6"/></g></g><path class="trait" d="${d}"/></g></symbol>`; })}
@@ -40,9 +40,10 @@ const note = (s) => html`<p class="note">${s}</p>`;
 const tu = (x) => x.silence && html` hidden data-silence="${ecrire(x.silence)}"`;
 const etat = (t, k) => html`<p>${t(`commun.etats.${k}`)} ${t.a(`commun.etats.${k}_detail`) && t(`commun.etats.${k}_detail`)}</p>`;
 const silence = (v, t) => html`<p class="note" data-tu="${v.silence ?? ''}"${v.silenceEntier && html` data-entier`}${!v.silence && html` hidden`}>${v.silence && html`${t(v.silenceEntier ? 'commun.etats.silence' : 'commun.etats.silence_titres', { date: t.date(v.silence, 'Europe/Paris'), heure: t.heure(v.silence, 'Europe/Paris') })} ${t('commun.etats.silence_detail')}`}</p>`;
-const maj = (v, t) => html`<p class="maj">${t.h('commun.maj.date', dateHeure(v.heure, t))}. ${t.h('commun.maj.prochaine', { heure: moment(v.prochaine, t, 'heure') })}</p>
+const maj = (v, t) => html`<p class="maj">${t.h('commun.maj.date', dateHeure(v.heure, t))}.${!v.sommeil && html` ${t.h('commun.maj.prochaine', { heure: moment(v.prochaine, t, 'heure') })}`}</p>
+${v.sommeil && note(t('commun.etats.sommeil'))}
 ${v.heureVue && note(t.h('commun.etats.pays_ancien', dateHeure(v.heureVue, t)))}
-${['gdelt', 'flux'].map((s) => ['absent', 'partiel'].includes(v.sources[s]) && note(t(`commun.etats.${s}_${v.sources[s]}`)))}${silence(v, t)}<p class="note" data-retard="${v.prochaine}" hidden>${t.h('commun.etats.page_ancienne', dateHeure(v.heure, t))}</p><p class="note" data-hors-ligne hidden>${t.h('commun.etats.hors_ligne', dateHeure(v.heure, t))}</p><p class="note" data-copie hidden>${t.h('commun.etats.copie', dateHeure(v.heure, t))}</p>${v.tot}`;
+${['gdelt', 'flux'].map((s) => ['absent', 'partiel'].includes(v.sources[s]) && note(t(`commun.etats.${s}_${v.sources[s]}`)))}${silence(v, t)}${!v.sommeil && html`<p class="note" data-retard="${v.prochaine}" hidden>${t.h('commun.etats.page_ancienne', dateHeure(v.heure, t))}</p>`}<p class="note" data-hors-ligne hidden>${t.h('commun.etats.hors_ligne', dateHeure(v.heure, t))}</p><p class="note" data-copie hidden>${t.h('commun.etats.copie', dateHeure(v.heure, t))}</p>${v.tot}`;
 
 const legende = (t, f) => html`<ul class="legende">${[['ouvert', 0.6], ['ferme', 0], ['vide', 0]].map(([e, p]) => html`<li>${oeil(e, p)} ${t(`aujourdhui.mur.${e}`, f)}</li>`)}</ul>`;
 const classement = (xs, t) => html`<ol class="classement">${xs.map((x) => html`<li><a href="${x.u}">${x.nom}</a> <span class="note">${t(x.unite ?? 'commun.nombres.pays', { n: x.n })}</span></li>`)}</ol>`;
@@ -60,7 +61,7 @@ function aujourdhui(v, t) {
 ${mur(c.mur, t, (y) => `#${y.code}`)}${legende(t, f)}
 ${c.cinq.length > 0 && html`<section><h2>${c.cinq.some((x) => x.silence) ? t('aujourdhui.titres') : c.cinq.length === 5 ? t('aujourdhui.cinq') : t('aujourdhui.moins_de_cinq', { n: c.cinq.length })}</h2>${titres(c.cinq, t)}</section>${v.suite}`}
 <section><h2>${t('aujourdhui.change.titre')}</h2>${c.change.length ? ecarts(c.change) : note(t(`aujourdhui.change.${c.recul ? 'rien' : 'attente'}`))}</section>
-${c.parlent.length > 0 && html`<section class="parlent"><h2>${t('donnees.qui.parle_de', f)}</h2>${c.parlent.map((p) => html`<details name="pays"><summary>${p.nom} <span class="note">${p.articles}</span></summary><div id="${p.code}" data-de="${p.nom}"><h3>${p.titre}</h3><p>${p.compte}</p>${p.raison ? note(p.raison) : titres(p.titres, t)}${p.preuve && html`<p><button type="button" class="si-js" data-preuve="${p.preuve}">${t('commun.boutons.preuve')}</button></p>`}</div></details>`)}</section>`}
+${c.parlent.length > 0 && html`<section class="parlent"><h2>${t('donnees.qui.parle_de', f)}</h2>${c.parlent.map((p) => html`<details name="pays"><summary>${p.nom} <span class="note">${p.articles}</span></summary><div id="${p.code}" data-de="${p.nom}"><h3>${p.titre}</h3><p>${p.compte}</p>${p.raison ? !v.sommeil && note(p.raison) : titres(p.titres, t)}${p.preuve && html`<p><button type="button" class="si-js" data-preuve="${p.preuve}">${t('commun.boutons.preuve')}</button></p>`}</div></details>`)}</section>`}
 ${ailleurs(c, t)}
 <section><h2>${t('aujourdhui.apart.titre')}</h2>${c.apart.n ? html`${note(t('aujourdhui.apart.compte', { n: c.apart.n }))}${titres(c.apart.titres, t)}${v.suite}` : note(t('aujourdhui.apart.vide'))}</section>
 <p class="fin">${t('aujourdhui.fin')}</p>`;
@@ -107,7 +108,7 @@ ${c.sujets.length > 0 && html`<section><h2>${t('pays.parle_aujourdhui')}</h2>${c
 ${c.regarde.length > 0 && html`<section><h2>${t('pays.regarde')}</h2>${partages(c.regarde)}</section>`}
 ${c.attente ? etat(t, 'verification') : c.regardePar.length > 0 && html`<section><h2>${c.quiParle}</h2>${partages(c.regardePar)}</section>`}
 ${c.courbe.length > 0 && html`<section><h2>${t('pays.courbe')}</h2>${barres(c, t, v.heure)}</section>`}
-${c.grands.length > 0 && html`<section><h2>${t('pays.medias')}</h2>${note(t('pays.medias_note'))}<ul class="colonnes">${c.grands.map((m) => html`<li><a href="https://${m.domaine}/" target="_blank" rel="noopener nofollow"><bdi>${m.nom}</bdi></a>${m.etat && html` <span class="etat">${t('commun.titre.etat')} (${m.etat})</span>`}</li>`)}</ul></section>`}`; };
+${c.grands.length > 0 && html`<section><h2>${t('pays.medias')}</h2>${note(t('pays.medias_note'))}<ul class="colonnes">${c.grands.map((m) => html`<li><a href="https://${m.domaine}/" target="_blank" rel="noopener nofollow"><bdi>${m.nom}</bdi></a>${m.etat && html` <span class="etat">${t('commun.titre.etat')} (${m.etat})</span>`}${m.proprio && html` <span class="etat">${proprio(m.proprio, t)}</span>`}</li>`)}</ul></section>`}`; };
 
 const donnees = (v, t) => { const c = v.corps; const max = c.regardes[0]?.n ?? 1; return html`${entete(v.onglets[5].nom, v.onglets[5].phrase, maj(v, t))}
 <section><h2>${t('donnees.qui.titre')}</h2><p>${t('donnees.qui.phrase')}</p>${note(t('donnees.part_note'))}
@@ -118,7 +119,7 @@ ${table(t('aujourdhui.vide_ou'), [t('donnees.colonnes.regarde'), t('commun.ongle
 <section><h2>${t('donnees.telecharger.titre')}</h2><p>${t('donnees.telecharger.phrase')} ${c.licence}</p><ul class="colonnes">${c.fichiers.slice(0, 31).map((x) => html`<li>${x.date} <a href="${x.csv}" download>CSV</a> <a href="${x.json}" download>JSON</a></li>`)}</ul>${note(t('donnees.telecharger.anciens'))}${c.citation && html`<p><button type="button" class="si-js" data-copier-texte="${c.citation}">${t('donnees.telecharger.citer')}</button></p>`}</section>
 <section id="mode"><h2>${c.mode.titre}</h2><div class="texte">${c.mode.regles.map((s) => html`<p>${s}</p>`)}</div></section>`; };
 
-const ecrite = (v) => html`${entete(v.corps.nom)}<div class="texte">${v.corps.blocs.map((b) => (b.titre ? html`<h2>${b.titre}</h2>` : b.liste ? html`<ul>${b.liste.map((x) => html`<li>${x}</li>`)}</ul>` : b.code ? html`<pre tabindex="0"><code dir="ltr">${b.code}</code></pre>` : html`<p>${b.texte}</p>`))}</div>`;
+const ecrite = (v, t) => html`${entete(v.corps.nom)}<div class="texte">${v.corps.blocs.map((b) => (b.titre ? html`<h2>${b.titre}</h2>` : b.liste ? html`<ul>${b.liste.map((x) => html`<li>${x}</li>`)}</ul>` : b.reponses ? b.reponses.map((r) => html`<blockquote><p class="note">${t.jour(r.du)}</p>${droit(r)}</blockquote>`) : b.code ? html`<pre tabindex="0"><code dir="ltr">${b.code}</code></pre>` : html`<p>${b.texte}</p>`))}</div>`;
 const choix = (v, t) => { const c = v.corps; return html`${entete(c.nom, c.intro, html`<p>${c.prive}</p>`)}<noscript><p>${t('commun.etats.sans_js')}</p></noscript><div class="si-js" data-choix></div>
 <section class="texte"><h2>${c.accueil.titre}</h2><ul>${['android_1', 'android_2', 'iphone_1', 'iphone_2'].map((k) => html`<li>${c.accueil[k]}</li>`)}</ul>${note(c.accueil.note)}<h2>${c.flux.titre}</h2><p>${c.flux.detail}</p></section>`; };
 const perdue = (v, t) => html`${entete(t('erreurs.introuvable'), t('erreurs.introuvable_detail'))}<ul class="colonnes"><li><a href="${v.corps.accueil}" data-onglet="aujourdhui">${t('erreurs.aller_accueil')}</a></li><li><a href="${v.corps.sujets}">${t('commun.onglets.sujets')}</a></li><li><a href="${v.corps.pays}">${t('commun.onglets.pays')}</a></li></ul>`;

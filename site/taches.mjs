@@ -82,7 +82,7 @@ export function faire(site, [genre, a, b], { peau, communs }) {
 // La preuve d'un pays, coupée en petits fichiers : un appui n'en demande qu'un. `carte` : dans lequel est chaque pays qui parle.
 function lirePreuves(site, c) {
   const f = path.join(site.edition, 'preuves', `${c}.json`); const parlent = site.vues[c]?.parlent; const parties = []; const carte = {};
-  if (!parlent || !fs.existsSync(f)) return { parties, carte };
+  if (!parlent || site.sommeil || !fs.existsSync(f)) return { parties, carte };
   const brut = JSON.parse(fs.readFileSync(f, 'utf8')); let taille = Infinity;
   for (const de of Object.keys(parlent).sort()) {
     if (!brut[de]) continue;

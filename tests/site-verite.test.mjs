@@ -16,6 +16,7 @@ import { CAS, HEURE, TITRE_HOSTILE, TITRE_PLUS_TARD, TITRE_TETE_TARD, TITRE_TU, 
 import { lireEntetes, sansScripts } from '../site/essais/servir.mjs';
 import { RACINE, lireSite, lireTextes } from '../site/lire.mjs';
 import { page } from '../site/page.mjs';
+import { ecrite } from '../site/pages/ecrites.mjs';
 import * as monde from '../site/pages/monde.mjs';
 import { aujourdhui, fiche, inapercu, mur } from '../site/pages/pays.mjs';
 import { preuve, titre } from '../site/peau-provisoire/morceaux.js';
@@ -158,9 +159,20 @@ test('le mur dit la vérité : non lu, lecture ratée, rien trouvé, pays vérif
   const sien = lire((e) => { const i = e.titres.findIndex((x) => x.de === 'FR'); e.titres[i].o = 'Titre français sur la France'; e.titres[i].l = 'fr'; e.vues.FR.cinq = [i, ...e.vues.FR.cinq]; e.vues.FR.apart.t = [i]; }); assert.ok(!sien.voir(aujourdhui(sien.site, 'fr', 'FR')).includes('Titre français sur la France'));
 });
 
+test('une personne répond : sa réponse est à côté du titre, et sur la page légale même sans lui', () => {
+  const ref = path.join(D, 'ref'); fs.cpSync(new URL('../referentiel', import.meta.url), ref, { recursive: true }); const poser = (reponses) => fs.writeFileSync(path.join(ref, 'reponses.json'), JSON.stringify({ reponses }));
+  const edition = path.join(D, 'droit'); fabriquer(edition, { leger: true }); const e = JSON.parse(fs.readFileSync(path.join(edition, 'edition.json'), 'utf8')); const { id } = e.titres[e.vues.BR.cinq.fr?.[0] ?? e.vues.BR.cinq[0]];
+  const r = (plus_ = {}) => ({ id, du: HEURE.slice(0, 10), au: '2099-01-01', l: 'pt', texte: 'Ce titre se trompe. <b>\nJe n’étais pas là.', ...plus_ }); const site = () => lireSite({ edition, textes, referentiel: ref }); const voir = (s, v) => page(v, s.paroles[v.l], peau, (() => { const x = faireCommuns(s, peau); return { ...x, ...x.communs }; })());
+  poser([r(), r({ id: 'f'.repeat(18), texte: 'Une réponse dont le titre est parti.' })]); const s = site(); const p = voir(s, aujourdhui(s, 'fr', 'BR')); assert.match(p, /<details class="droit"><summary>Réponse de la personne concernée<\/summary><p lang="pt" dir="auto">Ce titre se trompe\. [^<]*<\/p><p/); assert.ok(!p.includes('titre est parti'));
+  for (const l of LANGUES) assert.ok(voir(s, ecrite(s, l, 'mentions')).includes('Une réponse dont le titre est parti.'), l);
+  poser([r({ au: '2020-01-01', du: '2020-01-01' })]); const fini = site(); assert.equal(fini.reponses.size, 0); assert.ok(!voir(fini, ecrite(fini, 'fr', 'mentions')).includes('Les réponses publiées'));
+  poser([r({ texte: 'x\n'.repeat(51) })]); assert.throws(site, /cinquante lignes/); poser([r({ id: 'Jean' })]); assert.throws(site);
+});
+
 test('un média d’État porte son étiquette, et un regard non rendu attend un compte prêt', () => {
   const etat = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].etat = e.titres[i].de; }); const s = etat.voir(aujourdhui(etat.site, 'fr', 'BR')); assert.match(s, /<span class="etat">[^<]*État[^<]*\(/);
   const g = simple.voir(fiche(simple.site, 'fr', 'JP')); assert.match(g.slice(g.indexOf(simple.site.textes.fr.pays.medias)), /<span class="etat">[^<]*État[^<]*\(Japon\)/);
+  const sien = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].proprio = 'Parti inventé <b>'; e.pays.JP.grands[0][3] = 'Ville de Nulle-Part'; }); assert.match(sien.voir(aujourdhui(sien.site, 'fr', 'BR')), /Propriétaire.: <bdi>Parti inventé [^<]*<\/bdi>/); assert.match(sien.voir(fiche(sien.site, 'ar', 'JP')), /<bdi>Ville de Nulle-Part<\/bdi>/);
   const { site } = simple; const ligne = monde.donnees(site, 'fr', []).corps.nonRendus; for (const x of ligne) assert.ok(site.vues[x.code] && !site.vues[x.code].attente);
   const [a] = ligne; if (a) { const x = lire((e) => { e.vues[a.code] = { attente: true }; }); assert.ok(!monde.donnees(x.site, 'fr', []).corps.nonRendus.some((y) => y.code === a.code), 'un compte pas prêt n’est pas un silence'); }
 });

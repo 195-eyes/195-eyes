@@ -29,7 +29,7 @@ export function titre(site, x, l, mots = {}) {
   const ici = memeLangue(x.l, l);
   return {
     id: x.id, u: x.u, ut: ici ? null : lienTraduit(x.u, l), m: x.m, de: x.de, pays: nomPays(site, l, x.de), h: x.h, l: x.l, o: x.o, t: ici ? null : x.t[l], reprises: x.reprises,
-    etat: x.etat && nomPays(site, l, x.etat), silence: x.silence,
+    etat: x.etat && nomPays(site, l, x.etat), proprio: x.proprio, reponse: site.reponses?.get(x.id) ?? null, silence: x.silence,
     mots: { o: morceaux(x.brut.o, x.o, mots.o), t: ici ? null : morceaux(x.brut[l], x.t[l], mots[l]) },
   };
 }
@@ -51,7 +51,7 @@ export function cadre(site, l, genre, { code = null, seo, titre: nom, descriptio
   const titrePage = nom ?? titrer(t, seo, { ...f, ...vars }); const detail = description ?? (seo ? t(`seo.${seo}.detail`, { ...f, ...vars }) : null);
   return {
     l, sens: l === 'ar' ? 'rtl' : 'ltr', genre, code, moi, f, u, titre: titrePage, description: detail, indexer,
-    heure: site.heure, prochaine: site.prochaine, sources: site.sources, silence: site.silence, silenceEntier: site.silenceEntier, auMoins: site.auMoins, nLus: Object.keys(site.lus).length,
+    heure: site.heure, prochaine: site.prochaine, sommeil: site.sommeil, sources: site.sources, silence: site.silence, silenceEntier: site.silenceEntier, auMoins: site.auMoins, nLus: Object.keys(site.lus).length,
     canonique: SITE + (genre === '404' ? u : va(genre, l, code)),
     langues: LANGUES.map((k) => ({ l: k, nom: site.paroles[k]('commun.langue'), sens: k === 'ar' ? 'rtl' : 'ltr', u: genre === '404' ? va('aujourdhui', k) : va(genre, k, code) })),
     parDefaut: genre === 'aujourdhui' && !code ? SITE + va('racine') : SITE + va(genre === '404' ? 'racine' : genre, 'en', code),

@@ -1,242 +1,44 @@
-{
- "code": "BA",
- "titres": [
-  {
-   "t": "Bosnia's state court upholds ban on separatist referendum",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "High Representative imposes budget law as Sarajevo deadlock drags on",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Banja Luka lawmakers defy constitutional court ruling",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Vijeće ministara BiH usvojilo strategiju za borbu protiv korupcije",
-   "l": "bs",
-   "r": "oui"
-  },
-  {
-   "t": "Rudari u Zenici stupili u štrajk zbog neisplaćenih plaća",
-   "l": "bs",
-   "r": "oui"
-  },
-  {
-   "t": "Kanton Sarajevo uvodi zabranu vožnje zbog zagađenog zraka",
-   "l": "bs",
-   "r": "oui"
-  },
-  {
-   "t": "Mostar dobio novi sustav pročišćavanja otpadnih voda",
-   "l": "hr",
-   "r": "oui"
-  },
-  {
-   "t": "Federacija BiH povećava minimalnu plaću od siječnja",
-   "l": "hr",
-   "r": "oui"
-  },
-  {
-   "t": "Скупштина Републике Српске усвојила нови изборни закон",
-   "l": "sr",
-   "r": "oui"
-  },
-  {
-   "t": "Додатне мере у Бањалуци после поплава",
-   "l": "sr",
-   "r": "oui"
-  },
-  {
-   "t": "Bosnien-Herzegowina: Streit um Staatseigentum blockiert EU-Gespräche",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Überschwemmungen bei Jablanica: Zahl der Toten steigt",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "La Bosnie-Herzégovine ouvre officiellement ses négociations d'adhésion à l'UE",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Sarajevo étouffe sous l'un des airs les plus pollués au monde",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Bosna Hersek'te yeni hükümet kurma görüşmeleri tıkandı",
-   "l": "tr",
-   "r": "oui"
-  },
-  {
-   "t": "В Боснии и Герцеговине разгорелся конфликт вокруг электросетей",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "البوسنة والهرسك تحيي ذكرى ضحايا سريبرينيتسا",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "Bosnia, migranti bloccati al gelo vicino a Bihać",
-   "l": "it",
-   "r": "oui"
-  },
-  {
-   "t": "Thousands of young Bosnians leave for jobs in Germany, census data suggest",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "El Tribunal de Sarajevo condena a un exmilitar por crímenes de guerra",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Elektroprivreda BiH bilježi veliki gubitak u prvom polugodištu",
-   "l": "bs",
-   "r": "oui"
-  },
-  {
-   "t": "Српска влада усвојила буџет за наредну годину",
-   "l": "sr",
-   "r": "non",
-   "p": "«srpska» : le gouvernement de Serbie"
-  },
-  {
-   "t": "Tuzla'da tersanede çıkan yangın korkuttu",
-   "l": "tr",
-   "r": "non",
-   "p": "Tuzla, district d'Istanbul"
-  },
-  {
-   "t": "Bosna-Würstel in Salzburg: Kultimbiss muss nach 70 Jahren schließen",
-   "l": "de",
-   "r": "non",
-   "p": "la Bosna, sandwich autrichien"
-  },
-  {
-   "t": "Turkey reopens Bosphorus to tankers after thick fog lifts",
-   "l": "en",
-   "r": "non",
-   "p": "Bosphore"
-  },
-  {
-   "t": "Liječnik upozorava: proširena zjenica može biti znak ozljede mozga",
-   "l": "hr",
-   "r": "non",
-   "p": "la pupille (zenica), pas la ville"
-  },
-  {
-   "t": "Нови мост преко Дунава отворен у Новом Саду",
-   "l": "sr",
-   "r": "non",
-   "p": "«most» (pont) proche de Mostar"
-  },
-  {
-   "t": "Herzog unveils plan to merge two Bavarian breweries",
-   "l": "en",
-   "r": "non",
-   "p": "Herzog, nom allemand et non l'Herzégovine"
-  },
-  {
-   "t": "Der Herzog von Württemberg öffnet sein Schloss für Besucher",
-   "l": "de",
-   "r": "non",
-   "p": "duc, pas l'Herzégovine"
-  },
-  {
-   "t": "В бане у соседей взорвался котел: пострадали два человека",
-   "l": "ru",
-   "r": "non",
-   "p": "«баня», le sauna"
-  },
-  {
-   "t": "Sarajevo di Fiume: residenti contro la chiusura del bar storico",
-   "l": "it",
-   "r": "non",
-   "p": "enseigne d'un café italien"
-  },
-  {
-   "t": "Tuzla: hotelierii de pe litoral se pregătesc de un sezon record",
-   "l": "ro",
-   "r": "non",
-   "p": "Tuzla, station roumaine"
-  },
-  {
-   "t": "Bośniacka kawa z kardamonem podbija kawiarnie we Wrocławiu",
-   "l": "pl",
-   "r": "non",
-   "p": "mode culinaire en Pologne"
-  },
-  {
-   "t": "Boşnak böreği tarifi: İzmir usulü nasıl yapılır",
-   "l": "tr",
-   "r": "non",
-   "p": "recette turque"
-  },
-  {
-   "t": "Санџак: Бошњачко вијеће тражи више мјеста у правосуђу Србије",
-   "l": "sr",
-   "r": "non",
-   "p": "Bosniaques de Serbie"
-  },
-  {
-   "t": "Ancient Bosnian pine in southern Italy dated at over 1,200 years",
-   "l": "en",
-   "r": "non",
-   "p": "nom d'une espèce d'arbre, en Italie"
-  },
-  {
-   "t": "Musique : « Sarajevo », le nouveau single d'un groupe lillois",
-   "l": "fr",
-   "r": "non",
-   "p": "titre d'une chanson française"
-  },
-  {
-   "t": "Željezničar preokretom slavio u gradskom derbiju",
-   "l": "bs",
-   "r": "a_part",
-   "p": "football"
-  },
-  {
-   "t": "Sarajevski filmski festival objavio takmičarski program",
-   "l": "bs",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Hiking the Via Dinarica: Bosnia's wild mountain trail",
-   "l": "en",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Mostar für Urlauber: Was man rund um die alte Brücke sehen sollte",
-   "l": "de",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Pijani vozač u Bugojnu udario u ogradu dvorišta",
-   "l": "bs",
-   "r": "a_part",
-   "p": "fait divers local"
-  },
-  {
-   "t": "BiH izbornik objavio popis za kvalifikacije",
-   "l": "hr",
-   "r": "a_part",
-   "p": "sport"
-  }
- ]
-}
+{"code": "BA", "titres": [
+  {"t": "Sarajevo traži novi zajam za obnovu cesta", "l": "hr", "r": "oui"},
+  {"t": "У Бањалуци тысяче радника најављен штрајк због плата", "l": "sr", "r": "oui"},
+  {"t": "Bosnien streitet erneut über das Wahlgesetz", "l": "de", "r": "oui"},
+  {"t": "Bosnian court jails former official over bribery", "l": "en", "r": "oui"},
+  {"t": "À Sarajevo, la présidence collégiale se divise sur l'Otan", "l": "fr", "r": "oui"},
+  {"t": "Republika Srpska droht mit Referendum gegen das Verfassungsgericht", "l": "de", "r": "oui"},
+  {"t": "Banja Luka lawmakers reject ruling of the international high representative", "l": "en", "r": "oui"},
+  {"t": "Mostar, l'aria irrespirabile spinge le scuole a chiudere le finestre", "l": "it", "r": "oui"},
+  {"t": "V Tuzli zaprli še en blok termoelektrarne", "l": "sl", "r": "oui"},
+  {"t": "Saraybosna'da hava kirliliği alarm seviyesine ulaştı", "l": "tr", "r": "oui"},
+  {"t": "В Боснии и Герцеговине наводнения разрушили десятки домов", "l": "ru", "r": "oui"},
+  {"t": "البوسنة والهرسك تتقدم خطوة في مفاوضات الانضمام إلى الاتحاد الأوروبي", "l": "ar", "r": "oui"},
+  {"t": "Los bosnios emigran en masa y los hospitales se quedan sin enfermeras", "l": "es", "r": "oui"},
+  {"t": "Les Bosniens appelés aux urnes dans un climat de tension", "l": "fr", "r": "oui"},
+  {"t": "Federacija BiH povećava mirovine od proljeća", "l": "hr", "r": "oui"},
+  {"t": "EU peacekeepers reinforce patrols around Brcko district", "l": "en", "r": "oui"},
+  {"t": "Bosnië worstelt nog altijd met duizenden landmijnen", "l": "nl", "r": "oui"},
+  {"t": "Władze w Sarajewie wprowadzają zakaz ruchu starych aut z powodu smogu", "l": "pl", "r": "oui"},
+  {"t": "Η Βοσνία υπογράφει συμφωνία για τον νέο αγωγό φυσικού αερίου", "l": "el", "r": "oui"},
+  {"t": "Zenica: Stahlwerk kündigt Hunderte Entlassungen an", "l": "de", "r": "oui"},
+  {"t": "Мостар добија новац ЕУ за пречишћавање отпадних вода", "l": "sr", "r": "oui"},
+  {"t": "Bosna mit extra Curry: Salzburger Würstelstand feiert Jubiläum", "l": "de", "r": "non", "p": "Bosna, sandwich à la saucisse autrichien"},
+  {"t": "Bosnian pine thrives in London botanical garden", "l": "en", "r": "non", "p": "le pin de Bosnie, une espèce d'arbre"},
+  {"t": "Tuzla'da tersane yangını: İstanbul trafiği felç oldu", "l": "tr", "r": "non", "p": "Tuzla, district d'Istanbul"},
+  {"t": "У острова Тузла в Керченском проливе ограничили судоходство", "l": "ru", "r": "non", "p": "île de Tuzla, près de la Crimée"},
+  {"t": "Rado bih se vratio u Irsku, kaže radnik iz Osijeka", "l": "hr", "r": "non", "p": "bih veut dire « je voudrais »"},
+  {"t": "Српска напредна странка заказала изборну конвенцију у Нишу", "l": "sr", "r": "non", "p": "Srpska = serbe"},
+  {"t": "Бошњачко веће у Новом Пазару тражи више новца за школе", "l": "sr", "r": "non", "p": "les Bosniaques de Serbie (Sandjak)"},
+  {"t": "La bosse des maths existe-t-elle vraiment ? Des chercheurs lyonnais répondent", "l": "fr", "r": "non", "p": "mot ressemblant, bosse"},
+  {"t": "Bosnia, la perra que espera familia en un refugio de Sevilla", "l": "es", "r": "non", "p": "nom d'une chienne"},
+  {"t": "Torino, lavori in corso Bosnia: traffico deviato per un mese", "l": "it", "r": "non", "p": "nom d'un boulevard de Turin"},
+  {"t": "Man from Herzegovina Street in Toronto wins lottery jackpot", "l": "en", "r": "non", "p": "nom de rue au Canada"},
+  {"t": "Drina wraca na rynek: kultowe papierosy z dawnych lat w nowym pudełku w Belgradzie", "l": "pl", "r": "non", "p": "marque de cigarettes serbe"},
+  {"t": "Bosniaken-Dackel? Züchter aus Tirol erklärt den Namen seines Zwingers", "l": "de", "r": "non", "p": "nom d'un élevage de chiens autrichien"},
+  {"t": "Sarajevo Rose bakery opens second shop in Melbourne", "l": "en", "r": "non", "p": "enseigne d'une boulangerie australienne"},
+  {"t": "À Vienne, la conférence sur le climat cite la Bosnie parmi cent pays signataires", "l": "fr", "r": "non", "p": "pays cité en passant"},
+  {"t": "Banja na Dolenjskem odpira nov bazen", "l": "sl", "r": "non", "p": "banja = bain, station thermale slovène"},
+  {"t": "Bosnia snatch late winner to stun Wales in qualifier", "l": "en", "r": "a_part", "p": "sport"},
+  {"t": "In Erzegovina tra cascate e monasteri: l'itinerario per un weekend", "l": "it", "r": "a_part", "p": "voyage"},
+  {"t": "Le festival du film de Sarajevo dévoile sa sélection", "l": "fr", "r": "a_part", "p": "culture"},
+  {"t": "Wie Ćevapi in Bosnien wirklich schmecken müssen", "l": "de", "r": "a_part", "p": "cuisine"},
+  {"t": "Mostar Köprüsü'nden atlama yarışında Türk sporcu ikinci oldu", "l": "tr", "r": "a_part", "p": "sport"}
+]}

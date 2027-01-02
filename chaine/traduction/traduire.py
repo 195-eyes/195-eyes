@@ -10,6 +10,7 @@ seule (cette question est la seule raison de lire ce titre).
 À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « m », la sûreté que l'événement est le même ; « q », 1 si le titre expose une personne privée ;
 « e », les réponses du petit qui attendent le grand ;
 « t », les traductions qui ont tout passé ; « r », la raison des refus.
+Une ligne « mots » est un événement de « Comparer » : ses titres, et ce qu'on sait déjà des mots qui changent (tri/mots.py). Elle revient complétée.
 
 Deux temps, et chaque modèle ne s'ouvre qu'une fois. Le petit dit si l'article parle vraiment du pays (tri/juge3.py), et si le titre
 n'expose personne (tri/prive.py) ; puis il traduit. Le grand tranche ce qui hésite, et traduit sans voir le petit ; les contrôles passent ;
@@ -21,6 +22,7 @@ import argparse
 import collections
 import concurrent.futures
 import contextlib
+import hashlib
 import http.client
 import json
 import os
@@ -37,6 +39,7 @@ sys.path[:0] = [str(pathlib.Path(__file__).resolve().parents[1]), str(pathlib.Pa
 import juge1  # noqa: E402
 import juge3  # noqa: E402
 import meme  # noqa: E402
+import mots  # noqa: E402
 import prive  # noqa: E402
 from traduction import controles, negation, nombres, sens  # noqa: E402
 
@@ -76,11 +79,15 @@ def accord(a: str, b: str) -> float:
 class Modele:
     """Un modèle servi sur cette machine, le temps du travail."""
 
-    def __init__(self, serveur: str, poids: str, cases: int = 4, fils: int = 4, plus: tuple[str, ...] = ()):
+    def __init__(self, serveur: str, poids: str, cases: int = 4, fils: int = 4, plus: tuple[str, ...] = (), consignes: pathlib.Path | None = None):
         with socket.socket() as s:  # un port libre : sur un port déjà pris, c'est un autre modèle qui répondrait à notre place
             s.bind(("127.0.0.1", 0))
             port = s.getsockname()[1]
         self.adresse, self.cases = f"http://127.0.0.1:{port}", cases
+        if consignes:
+            self.consignes = consignes / pathlib.Path(poids).stem
+            self.consignes.mkdir(parents=True, exist_ok=True)
+            plus = (*plus, "--slot-save-path", str(self.consignes))
         self.journal = tempfile.TemporaryFile()  # noqa: SIM115 — fermé dans __exit__ ; jamais à côté du modèle, qui part dans un cache public
         self.programme = subprocess.Popen(  # noqa: S603
             [serveur, "-m", poids, "--host", "127.0.0.1", "--port", str(port), "-t", str(fils), "-tb", str(fils), "-np", str(2 * cases), "-c", str(2048 * cases),
@@ -109,16 +116,56 @@ class Modele:
         self.journal.close()
 
     fin = float("inf")  # l'heure où ce qui n'est pas fini ne sert plus
+    consignes: pathlib.Path | None = None  # où garder les consignes déjà lues
+
+    def preparer(self, consigne: str, cases) -> None:
+        """Reprend une consigne déjà lue par ce modèle, ou la lit et la garde pour les prochaines fois. Un échec ne coûte que du temps.
+
+        Mesuré le 2 janvier 2027 sur une machine ARM de GitHub : lire une consigne prend jusqu'à vingt-huit secondes, pour chaque case ; la reprendre, une.
+        Le fichier ne contient que la consigne, jamais un titre : il va dans un cache public."""
+        if not self.consignes:
+            return
+        nom = self._nom(consigne)
+        ici = self.consignes / nom
+        for case in cases:
+            if ici.exists():
+                if self._poster(f"/slots/{case}?action=restore", {"filename": nom}):
+                    continue
+                if time.time() < self.fin:  # abîmé, et non trop tard
+                    with contextlib.suppress(OSError):
+                        ici.unlink()
+            # Écrit à côté puis renommé : une coupure ne laisse jamais une moitié de fichier, que le cache garderait.
+            if self._demander(case, consigne, max_tokens=1) and not ici.exists() and self._poster(f"/slots/{case}?action=save", {"filename": f"{nom}.neuf"}).get("n_written"):
+                with contextlib.suppress(OSError):  # un disque plein ne coûte que du temps
+                    os.replace(self.consignes / f"{nom}.neuf", ici)
+
+    def tout_preparer(self, consignes: tuple[str, ...], fin: float) -> None:
+        """Lit une fois toutes les consignes qui manquent, même celles dont cette machine n'a pas besoin : la première qui finit remplit le cache de toutes."""
+        self.fin = fin
+        for c in consignes:
+            if self.consignes and not (self.consignes / self._nom(c)).exists():
+                self.preparer(c, [0])
+
+    @staticmethod
+    def _nom(consigne: str) -> str:
+        return hashlib.sha256(consigne.encode()).hexdigest()[:16] + ".bin"
+
+    def _poster(self, ou: str, corps: dict) -> dict:
+        r = urllib.request.Request(f"{self.adresse}{ou}", json.dumps(corps).encode(), {"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(r, timeout=max(1.0, min(600.0, self.fin - time.time()))) as f:  # noqa: S310 — cette machine
+                x = json.load(f)
+            return x if isinstance(x, dict) else {}
+        except (OSError, ValueError, http.client.HTTPException):
+            return {}
 
     def _demander(self, case: int, texte: str, **plus) -> dict:
         """La réponse, ou rien : une panne, une réponse coupée ou abîmée, une heure passée ne coûtent qu'un titre."""
         corps = {"messages": [{"role": "user", "content": texte}], "temperature": 0, "id_slot": case, "cache_prompt": True, "chat_template_kwargs": {"enable_thinking": False}, **plus}
-        r = urllib.request.Request(f"{self.adresse}/v1/chat/completions", json.dumps(corps).encode(), {"Content-Type": "application/json"})
         try:
-            with urllib.request.urlopen(r, timeout=max(1.0, min(600.0, self.fin - time.time()))) as f:  # noqa: S310 — cette machine
-                choix = json.load(f)["choices"][0]
+            choix = self._poster("/v1/chat/completions", corps)["choices"][0]
             return choix if isinstance(choix, dict) else {}
-        except (OSError, ValueError, LookupError, TypeError, http.client.HTTPException):
+        except (LookupError, TypeError):
             return {}
 
     def traduire(self, a: dict, vers: str, case: int) -> str | None:
@@ -137,15 +184,33 @@ class Modele:
         except (LookupError, TypeError, AttributeError):
             return None
 
-    def voter(self, a: dict, pays: str, case: int, consigne: str = juge3.CONSIGNE) -> tuple[float, float] | None:
+    def voter(self, a: dict, pays: str, case: int, consigne: str = juge3.CONSIGNE, tous: bool = False) -> tuple[float, float] | None:
         """La sûreté de ce modèle que le titre parle vraiment de ce pays, puis qu'il en parle « à part ». Rien s'il n'a pas répondu."""
         texte = f"{a['titre']} — {a['resume'][:260]}" if a.get("resume") else a["titre"]
-        return self._lettre(case, juge3.demande(pays, a["l"], texte, consigne), juge3.lire)
+        return self._lettre(case, juge3.demande(pays, a["l"], texte, consigne, tous), juge3.lire)
 
     def rapprocher(self, a: dict, tete: str, case: int) -> float | None:
         """La sûreté que ce titre raconte le même événement qu'un autre. Rien s'il n'a pas répondu."""
         _, langue, titre = next(x for x in a["meme"] if x[0] == tete)
         return self._lettre(case, meme.demande(a["l"], a["titre"], langue, titre), meme.lire)
+
+    def copier(self, question: str, case: int) -> str | None:
+        """Quelques mots recopiés d'un titre. Rien s'il n'a pas répondu ; vide s'il ne s'arrête pas de lui-même."""
+        choix = self._demander(case, question, max_tokens=40)
+        message = choix.get("message")
+        texte = message.get("content") if isinstance(message, dict) else None
+        return None if not isinstance(texte, str) else nu(texte) if choix.get("finish_reason") == "stop" else ""
+
+    def opposer(self, x: dict, y: dict, case: int) -> float | None:
+        """La sûreté que les mots de ces deux titres ne disent pas la même chose. Rien s'il n'a pas répondu.
+        Ni A ni B : dans le doute, c'est la même chose. Redemander donnerait la même réponse, et l'événement attendrait toujours."""
+        muet = False
+
+        def lire(chances: list[dict]) -> float | None:
+            nonlocal muet
+            muet = (s := mots.lire(chances)) is None
+            return s
+        return 0.0 if (s := self._lettre(case, mots.comparer(x, y), lire)) is None and muet else s
 
     def exposer(self, a: dict, _: str, case: int) -> float | None:
         """La chance que ce titre expose une personne privée. Rien s'il n'a pas répondu."""
@@ -160,10 +225,8 @@ class Modele:
         return self.suites([[x] for x in travail], fin, faire)
 
     def suites(self, travail: list[list[tuple[int, dict, list[str]]]], fin: float, faire, cases: int | None = None) -> dict[tuple[int, str], str]:
-        """Comme « tous », mais chaque case prend d'un coup toute une suite de titres.
-
-        Mesuré le 2 janvier 2027 sur une machine ARM de GitHub : lire la consigne d'un vote prend vingt-huit secondes, et chaque case la lit
-        pour elle. Une question à une lettre va donc deux fois plus vite avec une seule case ; une traduction, avec quatre."""
+        """Comme « tous », mais chaque case prend d'un coup toute une suite de titres. Mesuré sur une machine ARM de GitHub :
+        une question à une lettre va plus vite avec une seule case, qui n'a qu'une consigne en tête ; une traduction, avec quatre."""
         cases = cases or self.cases
         reste, sortie = collections.deque(travail), {}
         self.fin = fin
@@ -202,26 +265,45 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
 
 
 # Le petit modèle passe d'abord : il répond cinq fois plus vite. Le grand ne lit que ce que le petit laisse en suspens, puis il traduit.
-# La part du temps où chaque étape s'arrête. Ce qu'une étape ne prend pas va aux suivantes.
-VOTES, PERSONNES, TEMOINS = 0.22, 0.33, 0.42  # le petit : les pays, les personnes, puis sa traduction, qui servira de témoin
-MEMES, HESITANTS, REGARDEES = 0.49, 0.70, 0.77  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
+# La part du temps où chaque étape s'arrête. Ce qu'une étape ne prend pas va aux suivantes. Le grand a la plus longue : aucun titre ne se montre sans lui.
+VOTES, PERSONNES, TEMOINS = 0.14, 0.22, 0.30  # le petit : les pays, les personnes, puis sa traduction, qui servira de témoin
+MEMES, HESITANTS, REGARDEES = 0.37, 0.69, 0.73  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
+SURLIGNES = 0.84  # le grand encore, sur la machine qui a reçu un événement de « Comparer » : les mots qui changent
 AU_COIN = 0.15  # de ce temps des pays, la part gardée pour le coin « à part ». Il prend aussi tout ce que les pays ne prennent pas
-FENETRE = 36  # autant de questions regardées d'un coup pour réunir celles du même pays : ce qu'une machine en lit à peu près par mise à jour
 
 
-def par_pays(demandes: list[tuple[int, dict, str]], fenetre: int = FENETRE) -> list[list[tuple[int, dict, list[str]]]]:
-    """Les questions sur un même pays à la suite : la consigne et les pièges du pays ne sont lus qu'une fois. Les plus utiles restent devant."""
-    sortie = []
-    for d in range(0, len(demandes), fenetre):
-        suites = collections.defaultdict(list)
-        for n, a, p in demandes[d:d + fenetre]:
-            suites[p].append((n, a, [p]))
-        sortie += suites.values()
-    return sortie
+def surligner(modele: Modele, e: dict, fin: float) -> dict:
+    """Les mots qui changent dans un événement (voir mots.py), une question après l'autre. Ce qui n'a pas eu le temps se reprend à la mise à jour suivante."""
+    modele.fin = fin
+    titres, autres = [dict(x) for x in e["mots"]], dict(e["autres"])
+    bons: dict[str, dict] = {}
+
+    def demander() -> bool:
+        """Faux dès qu'une réponse manque."""
+        for x in titres:
+            if "m" not in x:
+                if time.time() >= fin or (m := modele.copier(mots.marquer(x), 0)) is None:
+                    return False
+                x["m"] = m
+        bons.update({x["id"]: x for x in titres if mots.placer(x["ti"], x["m"])})
+        while paires := mots.a_demander([*bons], autres):
+            for a, b in paires:
+                if time.time() >= fin or (s := modele.opposer(bons[a], bons[b], 0)) is None:
+                    return False
+                autres[mots.paire(a, b)] = s
+        for a in (r := mots.reference([*bons], autres)) and r[1] and (r[0], *r[1]) or ():
+            for v in bons[a]["t"]:
+                if v not in bons[a].get("r", {}):
+                    if time.time() >= fin or (m := modele.copier(mots.rendre(bons[a], v), 0)) is None:
+                        return False
+                    bons[a]["r"] = bons[a].get("r", {}) | {v: m}
+        return True
+    demander()
+    return {"id": e["id"], "mots": {x["id"]: {k: x[k] for k in ("m", "r") if k in x} for x in titres if "m" in x}, "autres": autres, "t": {}, "r": {}}
 
 
 def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, traduction: bool = True, bilan=lambda quoi, faits, voulus: None,
-           tout: float = float("inf"), garder=lambda lignes: None) -> list[dict]:
+           tout: float = float("inf"), garder=lambda lignes: None, evenements: list[dict] = ()) -> list[dict]:
     """Sans « traduction » : les votes seulement. Le site montre alors les titres dans leur langue d'origine. « bilan » reçoit le compte de chaque étape.
 
     « tout » : les minutes à ne jamais dépasser, ouvertures comprises. « garder » reçoit les votes avant la traduction : une coupure ne les perd pas."""
@@ -249,7 +331,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         depart += time.time() - avant
 
     def voter(modele: Modele, *x) -> tuple[float, float] | None:
-        return modele.voter(*x)
+        return modele.voter(*x, tous=True)
 
     def trancher(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x, juge3.RETENUE)
@@ -273,8 +355,11 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         bilan(quoi, len(faits), sum(len(x[2]) for suite in travail for x in (suite if isinstance(suite, list) else [suite])))
         return faits
 
-    def lettres(modele: Modele, quoi: str, travail: list, heure: float, faire) -> dict:
+    def lettres(modele: Modele, quoi: str, travail: list, heure: float, faire, consigne: str) -> dict:
         """Des questions à une lettre : une seule case."""
+        if travail:
+            modele.fin = heure
+            modele.preparer(consigne, [0])
         return compter(quoi, modele.suites(travail, heure, faire, 1), travail)
     demandes = [[*a.get("pour", ()), *a.get("part", ())] for a in articles]
     exposes: dict[int, float] = {n: float(a["q"]) for n, a in enumerate(articles) if "q" in a}  # déjà lu une fois
@@ -284,21 +369,24 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     doutes = {n for n, a in enumerate(articles) if "?" in a.get("petit", {})}  # le petit n'a pas osé dire « aucun danger »
     memes: dict[tuple[int, str], float] = {}
     dits: dict[tuple[int, str], tuple[str, str]] = {}
+    marques: list[dict] = []
 
     def accord(n: int, pays: str) -> float | None:
-        """La réponse pour ce pays (voir juge3) : 0 si le petit dit non ; si le second juge et le petit sont sûrs, « attend » puis la réponse du grand ;
+        """La réponse pour ce pays (voir juge3). 0 si le petit dit non, sauf « certain » : le second juge ne peut pas être plus sûr, alors le grand tranche, et le titre compte sans se montrer ; si le second juge et le petit sont sûrs, « attend » puis la réponse du grand ;
         sinon le grand décide seul, et seulement pour compter. « haut » : un pays où l'on a constaté des erreurs, dont le grand relit tout."""
         if (n, pays) not in contre:
             return None
         if contre[n, pays][0] < juge3.PETIT:
-            return 0.0
+            if pays in articles[n].get("haut", ()) or pays not in articles[n].get("certain", ()):
+                return 0.0
+            return None if (n, pays) not in votes else juge3.COMPTE if votes[n, pays][0] >= juge3.SECOURS else votes[n, pays][0]
         net, haut = pays in articles[n].get("net", ()) and contre[n, pays][0] >= juge3.NET, pays in articles[n].get("haut", ())
         if (n, pays) not in votes:
             return juge3.ATTEND if net and not haut else None
         sur = votes[n, pays][0]
         if net and sur >= juge3.SUR:
             return juge3.COMPTE if articles[n].get("muet") else juge3.MONTRE
-        return juge3.COMPTE if sur >= (juge3.NON if net and not haut else juge3.GRAND) else sur
+        return juge3.COMPTE if sur >= (juge3.GRAND if haut else juge3.NON if net else juge3.HESITE) else sur
 
     def a_lire(sur: float = juge3.MONTRE) -> list[int]:
         """Les titres qu'on montrera peut-être : un pays au moins est confirmé, ou il n'y avait pas de pays à vérifier.
@@ -318,12 +406,13 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
             e = {p: round(contre[n, p][0], 4) for p in a.get("pour", ()) if (n, p) in contre and p not in v} | ({"?": 1} if n in doutes and n not in exposes else {})
             if v or w or t or r or q or m or e:
                 sortie.append({"id": a["id"], **({"e": e} if e else {}), **({"v": v} if v else {}), **({"w": w} if w else {}), **({"m": m} if m else {}), **q, "t": t, "r": r})
-        return sortie
+        return sortie + marques
 
     with prendre(ouvrir_temoin) as petit:
-        contre |= lettres(petit, "votes du petit", par_pays([(n, a, p) for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre], 4 * FENETRE), fin(VOTES), voter)
+        petit.tout_preparer((juge3.CONSIGNE, prive.CONSIGNE, REGLE), min(butoir, depart + 60 * minutes))
+        contre |= lettres(petit, "votes du petit", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre], fin(VOTES), voter, juge3.CONSIGNE)
         # Le petit ne décide seul que pour dire « aucun danger », et seulement s'il en est très sûr.
-        lus = lettres(petit, "personnes, par le petit", [[(n, articles[n], ["?"])] for n in a_lire(juge3.ATTEND) if n not in exposes and n not in doutes], fin(PERSONNES), exposer)
+        lus = lettres(petit, "personnes, par le petit", [[(n, articles[n], ["?"])] for n in a_lire(juge3.ATTEND) if n not in exposes and n not in doutes], fin(PERSONNES), exposer, prive.CONSIGNE)
         exposes |= {n: x for (n, _), x in lus.items() if x < prive.SUR}
         doutes |= {n for (n, _), x in lus.items() if x >= prive.SUR}
         # D'abord les titres déjà sûrs ; puis, s'il reste du temps, ceux que le grand doit encore lire : leur témoin sera prêt.
@@ -332,22 +421,34 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         surs = [n for n in sorted(montres, key=lambda n: (n not in confirmes, n)) if n in exposes]
         attente = [n for n, a in enumerate(articles) if not (n in montres and n in exposes) and (n in montres or any(contre.get((n, p), (0, 0))[0] >= juge3.NET and accord(n, p) is None for p in a.get("net", ())) or a.get("part"))]
         travail = [(n, articles[n], langues[n]) for n in surs + attente if langues[n]]
-        seconds = compter("traductions du petit", petit.tous(travail, fin(TEMOINS), traduire), travail) if traduction else {}
+        seconds = {}
+        if traduction and travail:
+            petit.fin = heure = fin(TEMOINS)
+            petit.preparer(REGLE, range(petit.cases))
+            seconds = compter("traductions du petit", petit.tous(travail, heure, traduire), travail)
     garder(rendre())
     with prendre(ouvrir) as grand:
-        memes = lettres(grand, "même événement", [[x] for x in sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0])], fin(MEMES), rapprocher)
-        hesitants = [(n, a, p) for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and (accord(n, p) is None or (accord(n, p) == juge3.ATTEND and not a.get("muet")))]
-        coins = par_pays([(n, a, p) for n, a in enumerate(articles) for p in a.get("part", ()) if p not in a.get("pour", ())])
+        grand.tout_preparer((meme.CONSIGNE, juge3.RETENUE, juge3.COIN, prive.CONSIGNE, REGLE, sens.CONSIGNE), min(butoir, depart + 60 * minutes))
+        memes = lettres(grand, "même événement", [[x] for x in sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0])], fin(MEMES), rapprocher, meme.CONSIGNE)
+        hesitants = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and (accord(n, p) is None or (accord(n, p) == juge3.ATTEND and not a.get("muet")))]
+        coins = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("part", ()) if p not in a.get("pour", ())]
         avant, heure = time.time(), fin(HESITANTS)
-        votes = lettres(grand, "votes du grand", par_pays(hesitants), heure - (heure - avant) * AU_COIN * bool(coins), trancher)
+        votes = lettres(grand, "votes du grand", hesitants, heure - (heure - avant) * AU_COIN * bool(coins), trancher, juge3.RETENUE)
         # Une autre consigne, donc à la suite : passer de l'une à l'autre ferait relire toute la consigne à chaque fois.
-        votes |= lettres(grand, "à part", coins, heure, situer)
-        exposes |= {n: x for (n, _), x in lettres(grand, "personnes, par le grand", [[(n, articles[n], ["?"])] for n in a_lire() if n not in exposes], fin(REGARDEES), exposer).items()}
+        votes |= lettres(grand, "à part", coins, heure, situer, juge3.COIN)
+        exposes |= {n: x for (n, _), x in lettres(grand, "personnes, par le grand", [[(n, articles[n], ["?"])] for n in a_lire() if n not in exposes], fin(REGARDEES), exposer, prive.CONSIGNE).items()}
+        if evenements and traduction:
+            heure = fin(SURLIGNES)
+            marques += [surligner(grand, e, heure) for e in evenements]
+            bilan("mots qui changent", sum(not mots.manque([x | r["mots"].get(x["id"], {}) for x in e["mots"]], r["autres"]) for e, r in zip(evenements, marques, strict=True)), len(evenements))
         garder(rendre())
         temoins = {n: {v: seconds[n, v] for v in langues[n] if (n, v) in seconds} for n in a_lire() if exposes.get(n, 1) < prive.CACHE}
         travail = [(n, articles[n] | {"temoin": x}, list(x)) for n, x in temoins.items() if x]
         if travail:
-            dits |= compter("traductions du grand", grand.tous(travail, fin(1), dire), travail)
+            grand.fin = heure = fin(1)
+            grand.preparer(REGLE, range(grand.cases))
+            grand.preparer(sens.CONSIGNE, range(grand.cases, 2 * grand.cases))
+            dits |= compter("traductions du grand", grand.tous(travail, heure, dire), travail)
     return rendre()
 
 
@@ -369,13 +470,15 @@ def principal() -> int:
     p.add_argument("--tout", type=float, default=float("inf"), help="les minutes à ne jamais dépasser, ouverture des modèles comprise")
     p.add_argument("--cases", type=int, default=4)
     p.add_argument("--sans-traduire", action="store_true", help="les votes seulement, quand les machines de traduction manquent")
+    p.add_argument("--consignes", type=pathlib.Path, help="le dossier où garder les consignes déjà lues, d'une mise à jour à l'autre")
     p.add_argument("--plus", default="", help="réglages de plus pour le serveur, par exemple « -ngl 99 » avec une carte graphique")
     o = p.parse_args()
     articles = [json.loads(x) for x in pathlib.Path(o.entree).read_text(encoding="utf-8").splitlines() if x.strip()]
     depart, plus = time.time(), tuple(o.plus.split())
-    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge(), not o.sans_traduire,
+    evenements, articles = [x for x in articles if "mots" in x], [x for x in articles if "mots" not in x]
+    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus, consignes=o.consignes), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus, consignes=o.consignes), o.minutes, juge1.Juge(), not o.sans_traduire,
                     lambda quoi, faits, voulus: print(f"{quoi} : {faits} sur {voulus}, à {time.time() - depart:.0f} s", flush=True),
-                    o.tout, lambda x: ecrire(pathlib.Path(o.sortie), x))
+                    o.tout, lambda x: ecrire(pathlib.Path(o.sortie), x), evenements)
     ecrire(pathlib.Path(o.sortie), lignes)
     raisons = collections.Counter(r for x in lignes for r in x["r"].values())
     votes = [y for x in lignes for y in x.get("v", {}).values()]

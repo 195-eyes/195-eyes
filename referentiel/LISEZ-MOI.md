@@ -73,6 +73,10 @@ Fabriquée par `python chaine/referentiel/mots_chinois.py <dict.txt.big>`, jamai
 
 « Кубы » : Cuba, ou des cubes. Au milieu d'une phrase, la majuscule tranche ; en tête de titre, elle ne dit rien. Cette liste donne les formes déclinées d'un lieu que la presse écrit aussi sans majuscule : en tête de titre, elles ne suffisent pas. Fabriquée par `python chaine/referentiel/minuscules.py <jours>` à partir de cinq jours de titres ; seuls des mots en sortent, jamais un titre.
 
+## Les pays plus surveillés : `seuils-examens.json`
+
+Écrit à la main après chaque tour d'examens. Un pays dont un piège est passé monte d'un cran : les juges lui demandent plus de sûreté (`SEUILS`, dans `chaine/edition/editer.py`), et le grand modèle relit tous ses titres. Le contrôle de chaque semaine tient sa propre liste, sur la branche de données ; le plus haut des deux crans compte.
+
 ## Les médias : `medias.json`, `inscrits.json`, `exclus.json`
 
 Fabriqués par `python chaine/referentiel/medias.py`, jamais modifiés à la main.

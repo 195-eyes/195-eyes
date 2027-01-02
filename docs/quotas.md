@@ -37,7 +37,7 @@ Soit **environ 17 heures de machine par jour**. Durées lues le 2 janvier 2027 s
 
 ## Hugging Face : les modèles
 
-Les machines de GitHub commencent vides. Le grand modèle pèse 7 Go et le petit 5,2 Go. Le grand est gardé dans le cache du dépôt (10 Go au plus) ; le petit et le second juge viennent de leur adresse d'origine, à une version figée et vérifiée par son empreinte. Si elle ne répond pas, notre copie prend le relais.
+Les machines de GitHub commencent vides. Le grand modèle pèse 7 Go et le petit 5,2 Go. Le grand est gardé dans le cache du dépôt (10 Go au plus), avec les consignes déjà lues par les deux modèles (environ un demi-gigaoctet, sans aucun titre) ; le petit et le second juge viennent de leur adresse d'origine, à une version figée et vérifiée par son empreinte. Si elle ne répond pas, notre copie prend le relais.
 
 ## Les journaux et GDELT
 

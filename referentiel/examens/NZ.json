@@ -1,42 +1,236 @@
-{"code": "NZ", "titres": [
-  {"t": "New Zealand's central bank slashes official cash rate", "l": "en", "r": "oui"},
-  {"t": "Wellington scraps plan for new inter-island ferries", "l": "en", "r": "oui"},
-  {"t": "Auckland water main burst leaves thousands without supply", "l": "en", "r": "oui"},
-  {"t": "Waitangi Tribunal warns bill would breach treaty obligations", "l": "en", "r": "oui"},
-  {"t": "Fonterra lifts milk price forecast for farmers", "l": "en", "r": "oui"},
-  {"t": "Christchurch mosque memorial plans approved", "l": "en", "r": "oui"},
-  {"t": "Beehive confirms cuts to public service jobs", "l": "en", "r": "oui"},
-  {"t": "Ka tū te Pāremata ki te wānanga i te pire Tiriti", "l": "mi", "r": "oui"},
-  {"t": "新西兰放宽投资移民签证门槛", "l": "zh", "r": "oui"},
-  {"t": "ニュージーランドで大規模な抗議行進、マオリの権利巡り", "l": "ja", "r": "oui"},
-  {"t": "뉴질랜드, 외국인 관광객 입장료 인상", "l": "ko", "r": "oui"},
-  {"t": "La Nouvelle-Zélande rouvre ses eaux à la prospection pétrolière", "l": "fr", "r": "oui"},
-  {"t": "Neuseeland ringt um Entschädigung für Missbrauch in Heimen", "l": "de", "r": "oui"},
-  {"t": "Nueva Zelanda endurece las condiciones del visado de trabajo", "l": "es", "r": "oui"},
-  {"t": "Новая Зеландия увеличит военные расходы почти вдвое", "l": "ru", "r": "oui"},
-  {"t": "Niu Sila faamalosia tulafono mo visa a tagata Samoa", "l": "sm", "r": "oui"},
-  {"t": "न्यूज़ीलैंड और भारत के बीच मुक्त व्यापार समझौते पर बातचीत पूरी", "l": "hi", "r": "oui"},
-  {"t": "نيوزيلندا تشدد قوانين حيازة السلاح", "l": "ar", "r": "oui"},
-  {"t": "Cook Strait quake shakes capital, buildings evacuated", "l": "en", "r": "oui"},
-  {"t": "Nuova Zelanda, frana su un campeggio: diversi dispersi", "l": "it", "r": "oui"},
-  {"t": "All Blacks name uncapped prop for Test against Springboks", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Road trip en Nouvelle-Zélande : deux semaines entre fjords et volcans", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Kiwi director's debut wins audience prize in Toronto", "l": "en", "r": "a_part", "p": "cinéma"},
-  {"t": "Hangi: So gart man in Neuseeland im Erdofen", "l": "de", "r": "a_part", "p": "cuisine"},
-  {"t": "Los Tall Blacks caen en el torneo de baloncesto", "l": "es", "r": "a_part", "p": "sport"},
-  {"t": "Zealand: nye togafgange skal binde Næstved tættere på København", "l": "da", "r": "non", "p": "Zealand, île danoise (Sjælland)"},
-  {"t": "Denmark's Zealand region to merge hospital boards", "l": "en", "r": "non", "p": "région danoise"},
-  {"t": "Zeeland vreest voor verdwijnen van laatste streekziekenhuis", "l": "nl", "r": "non", "p": "province de Zélande"},
-  {"t": "El kiwi, la fruta que más crece en los campos gallegos", "l": "es", "r": "non", "p": "fruit"},
-  {"t": "Kiwi.com faces complaints over refund delays in Europe", "l": "en", "r": "non", "p": "agence de voyages tchèque"},
-  {"t": "Beef Wellington: the trick to keeping pastry crisp", "l": "en", "r": "non", "p": "plat"},
-  {"t": "Bottes Wellington : la pluie relance les ventes en Bretagne", "l": "fr", "r": "non", "p": "bottes"},
-  {"t": "Wellington, Florida, equestrian village rejects rezoning", "l": "en", "r": "non", "p": "ville de Floride"},
-  {"t": "Auckland Castle gardens reopen in County Durham", "l": "en", "r": "non", "p": "château anglais"},
-  {"t": "Christchurch harbour flooding prompts Dorset council warning", "l": "en", "r": "non", "p": "Christchurch en Angleterre"},
-  {"t": "Neuseeländer Kaninchen büxt aus: Feuerwehr in Kassel im Einsatz", "l": "de", "r": "non", "p": "race de lapin"},
-  {"t": "Киви подорожал в российских магазинах на треть", "l": "ru", "r": "non", "p": "fruit"},
-  {"t": "猕猴桃丰收，陕西果农喜笑颜开", "l": "zh", "r": "non", "p": "kiwis chinois"},
-  {"t": "Kiwi di Latina, raccolta al via con un mese di anticipo", "l": "it", "r": "non", "p": "fruit cultivé en Italie"},
-  {"t": "Christian college in Zeeland, Michigan, marks centenary", "l": "en", "r": "non", "p": "ville du Michigan"}
-]}
+{
+ "code": "NZ",
+ "titres": [
+  {
+   "t": "New Zealand central bank cuts rates as recession bites",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Wellington tightens rules for foreign home buyers",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Auckland floods force thousands from their homes",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Fonterra lifts milk payout forecast on strong Asian demand",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Kiwi lawmakers back ban on phones in schools",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "La Nouvelle-Zélande veut rouvrir ses eaux à l'exploration pétrolière",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Wellington convoque l'ambassadeur chinois après une cyberattaque",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "À Christchurch, la reconstruction reste inachevée",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Nueva Zelanda endurece los requisitos de visado para trabajadores",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Un fuerte seísmo sacude la isla Sur cerca de Kaikoura",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Neuseeland streicht Tausende Stellen im öffentlichen Dienst",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Auckland kämpft gegen eine schwere Wasserkrise",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "新西兰乳制品对华出口创新高",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "奥克兰房价连续第三个月下跌",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "ニュージーランド政府、観光客向けの入国税を引き上げ",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Parlamento neozelandês debate direitos do povo maori",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Nuova Zelanda, il governo taglia i fondi alla ricerca sul clima",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "نيوزيلندا تعلن تعزيز إنفاقها الدفاعي",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Новая Зеландия расширила санкционный список",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "뉴질랜드, 외국인 투자이민 문턱 낮춘다",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Waikato farmers protest new emissions levy",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Kiwi, raccolto in calo nel Lazio dopo le gelate",
+   "l": "it",
+   "r": "non",
+   "p": "le fruit cultivé en Italie"
+  },
+  {
+   "t": "Chile espera una temporada récord de exportación de kiwis",
+   "l": "es",
+   "r": "non",
+   "p": "le fruit chilien"
+  },
+  {
+   "t": "Kiwi.com propouští část zaměstnanců v Brně",
+   "l": "cs",
+   "r": "non",
+   "p": "l'entreprise tchèque Kiwi.com"
+  },
+  {
+   "t": "Zeeland wil extra geld voor dijkversterking",
+   "l": "nl",
+   "r": "non",
+   "p": "la province néerlandaise"
+  },
+  {
+   "t": "Trafikkaos på Sjælland efter snestorm, melder Zealand-pendlere",
+   "l": "da",
+   "r": "non",
+   "p": "Zealand, l'île danoise"
+  },
+  {
+   "t": "Beef Wellington tops list of most requested holiday dishes",
+   "l": "en",
+   "r": "non",
+   "p": "un plat"
+  },
+  {
+   "t": "Canterbury Cathedral to raise entry fee next spring",
+   "l": "en",
+   "r": "non",
+   "p": "Canterbury en Angleterre"
+  },
+  {
+   "t": "Wellington village council approves new equestrian zoning in Florida",
+   "l": "en",
+   "r": "non",
+   "p": "la ville de Wellington en Floride"
+  },
+  {
+   "t": "Züchter zeigen Rote Neuseeländer bei der Kaninchenschau in Ulm",
+   "l": "de",
+   "r": "non",
+   "p": "une race de lapins"
+  },
+  {
+   "t": "Les bottes Wellington reviennent à la mode cet hiver",
+   "l": "fr",
+   "r": "non",
+   "p": "un objet"
+  },
+  {
+   "t": "Queenstown estate in Singapore to get new housing blocks",
+   "l": "en",
+   "r": "non",
+   "p": "Queenstown, quartier de Singapour"
+  },
+  {
+   "t": "Hamilton city council in Ontario votes to expand transit",
+   "l": "en",
+   "r": "non",
+   "p": "Hamilton au Canada"
+  },
+  {
+   "t": "Nouvelle-Calédonie : le congrès examine un budget d'urgence",
+   "l": "fr",
+   "r": "non",
+   "p": "pays voisin au nom proche"
+  },
+  {
+   "t": "Quadro do duque de Wellington é leiloado em Londres",
+   "l": "pt",
+   "r": "non",
+   "p": "le duc de Wellington"
+  },
+  {
+   "t": "Australian parliament passes visa overhaul, with no change for New Zealand citizens",
+   "l": "en",
+   "r": "non",
+   "p": "sujet australien, la Nouvelle-Zélande n'est qu'un détail"
+  },
+  {
+   "t": "El precio del betún Kiwi se dispara en las zapaterías de Bogotá",
+   "l": "es",
+   "r": "non",
+   "p": "la marque de cirage"
+  },
+  {
+   "t": "All Blacks crush Wales in Cardiff",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Rugby : les All Blacks dévoilent leur groupe pour la tournée d'automne",
+   "l": "fr",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Diez días en autocaravana por Nueva Zelanda: rutas imprescindibles",
+   "l": "es",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "ニュージーランド出身の歌手、日本公演を開催へ",
+   "l": "ja",
+   "r": "a_part",
+   "p": "spectacle"
+  },
+  {
+   "t": "Neuseeländischer Bergsteiger nach Sturz in den Alpen gerettet",
+   "l": "de",
+   "r": "a_part",
+   "p": "fait divers sans portée nationale"
+  }
+ ]
+}

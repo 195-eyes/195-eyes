@@ -1,242 +1,44 @@
-{
- "code": "EG",
- "titres": [
-  {
-   "t": "مصر ترفع أسعار الوقود للمرة الثانية هذا العام",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "القاهرة تستضيف جولة جديدة من مفاوضات الهدنة",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "البنك المركزي المصري يخفض أسعار الفائدة",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "محكمة جنايات الإسكندرية تقضي بالسجن المشدد على متهمين بالاتجار بالبشر",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "النواب المصري يقر قانون الإيجار القديم",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "Suez Canal revenue plunges as ships avoid Red Sea",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Cairo secures fresh loan package from Gulf lenders",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Sinai security operation leaves several militants dead",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Egypt's health ministry reports drop in hepatitis infections",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "L'Égypte dévalue sa monnaie sous la pression des créanciers",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Au Caire, la nouvelle capitale administrative engloutit des milliards",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Ägypten bestellt Weizen in großem Umfang in Russland",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Nil-Staudamm: Kairo warnt Äthiopien vor Alleingang",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "El Cairo refuerza la frontera de Rafah",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Egitto, scoperto un grande giacimento di gas nel Mediterraneo",
-   "l": "it",
-   "r": "oui"
-  },
-  {
-   "t": "В Египте запустили первый блок атомной станции «Эль-Дабаа»",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Mısır ile Türkiye deniz yetki alanlarını görüşecek",
-   "l": "tr",
-   "r": "oui"
-  },
-  {
-   "t": "埃及新行政首都轻轨延长线通车",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "מצרים מתנגדת לכל תוכנית להעברת תושבי עזה לשטחה",
-   "l": "he",
-   "r": "oui"
-  },
-  {
-   "t": "Το Κάιρο και η Αθήνα υπογράφουν συμφωνία για τη μεταφορά ηλεκτρικής ενέργειας",
-   "l": "el",
-   "r": "oui"
-  },
-  {
-   "t": "Alexandrie face à la montée des eaux : des quartiers entiers menacés",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Mısır fiyatları hasat öncesi yükseldi, üretici memnun",
-   "l": "tr",
-   "r": "non",
-   "p": "«mısır», le maïs"
-  },
-  {
-   "t": "الوزير مصر على موقفه رغم انتقادات المعارضة الأردنية",
-   "l": "ar",
-   "r": "non",
-   "p": "«مُصرّ» : qui persiste"
-  },
-  {
-   "t": "Suez remporte le contrat de l'eau dans l'agglomération de Lyon",
-   "l": "fr",
-   "r": "non",
-   "p": "entreprise française"
-  },
-  {
-   "t": "Cairo, Illinois, fights to keep its last grocery store",
-   "l": "en",
-   "r": "non",
-   "p": "ville américaine"
-  },
-  {
-   "t": "Alexandria city council approves new Potomac waterfront plan",
-   "l": "en",
-   "r": "non",
-   "p": "ville de Virginie"
-  },
-  {
-   "t": "Mount Sinai doctors trial new asthma treatment",
-   "l": "en",
-   "r": "non",
-   "p": "hôpital de New York"
-  },
-  {
-   "t": "Nilgänse vertreiben Enten aus Frankfurter Parks",
-   "l": "de",
-   "r": "non",
-   "p": "oie d'Égypte, oiseau en Allemagne"
-  },
-  {
-   "t": "Egyptian cotton sheets: are they really worth the price?",
-   "l": "en",
-   "r": "non",
-   "p": "un produit"
-  },
-  {
-   "t": "Luxor hotel on the Las Vegas Strip to get major makeover",
-   "l": "en",
-   "r": "non",
-   "p": "hôtel de Las Vegas"
-  },
-  {
-   "t": "Le papier Gizeh, star discrète des bureaux de tabac",
-   "l": "fr",
-   "r": "non",
-   "p": "marque allemande"
-  },
-  {
-   "t": "Little Egypt fairground in southern Illinois reopens after flood",
-   "l": "en",
-   "r": "non",
-   "p": "surnom d'une région américaine"
-  },
-  {
-   "t": "Alejandría, el pueblo de Antioquia que vive del turismo de represas",
-   "l": "es",
-   "r": "non",
-   "p": "village colombien"
-  },
-  {
-   "t": "Nil marca duas vezes e garante vitória do time gaúcho",
-   "l": "pt",
-   "r": "non",
-   "p": "prénom ou surnom, pas le Nil"
-  },
-  {
-   "t": "Memphis pyramid draws record crowds to outdoor superstore",
-   "l": "en",
-   "r": "non",
-   "p": "pyramide dans le Tennessee"
-  },
-  {
-   "t": "Концерн «Фараон» из Тулы начал выпуск новых печей",
-   "l": "ru",
-   "r": "non",
-   "p": "entreprise russe"
-  },
-  {
-   "t": "Ägyptisches Museum in Turin und Berlin streiten um Leihgabe",
-   "l": "de",
-   "r": "non",
-   "p": "deux musées européens"
-  },
-  {
-   "t": "الأهلي يتوج بلقب الدوري بعد فوز مثير على الزمالك",
-   "l": "ar",
-   "r": "a_part",
-   "p": "football"
-  },
-  {
-   "t": "مهرجان القاهرة السينمائي يكشف قائمة أفلامه",
-   "l": "ar",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "A Nile cruise from Luxor to Aswan: what to expect",
-   "l": "en",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Le koshari, le plat populaire qui conquiert les gourmets du Caire",
-   "l": "fr",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Hurghada: Deutsche Taucherin nach kurzer Suche wohlbehalten gefunden",
-   "l": "de",
-   "r": "a_part",
-   "p": "fait divers"
-  },
-  {
-   "t": "El equipo egipcio de squash arrasa en el mundial juvenil",
-   "l": "es",
-   "r": "a_part",
-   "p": "sport"
-  }
- ]
-}
+{"code": "EG", "titres": [
+  {"t": "القاهرة ترفع أسعار الوقود للمرة الثانية هذا العام", "l": "ar", "r": "oui"},
+  {"t": "مصر تجدد رفضها أي إجراء أحادي بشأن مياه النيل", "l": "ar", "r": "oui"},
+  {"t": "البنك المركزي المصري يبقي على أسعار الفائدة دون تغيير", "l": "ar", "r": "oui"},
+  {"t": "Suez Canal revenue rebounds as shipping lines return to Red Sea", "l": "en", "r": "oui"},
+  {"t": "Cairo secures new loan tranche after IMF review", "l": "en", "r": "oui"},
+  {"t": "Egypt arrests journalists over reporting on prison conditions", "l": "en", "r": "oui"},
+  {"t": "L'Égypte commande de nouveaux avions de combat", "l": "fr", "r": "oui"},
+  {"t": "Au Caire, les loyers anciens vont être libérés", "l": "fr", "r": "oui"},
+  {"t": "Il Cairo ospita nuovi colloqui per il cessate il fuoco a Gaza", "l": "it", "r": "oui"},
+  {"t": "Egipto inaugura una planta solar gigante cerca de Asuán", "l": "es", "r": "oui"},
+  {"t": "Ägypten kauft weniger Weizen aus Russland", "l": "de", "r": "oui"},
+  {"t": "Mısır ve Türkiye savunma sanayisinde iş birliğini genişletiyor", "l": "tr", "r": "oui"},
+  {"t": "מצרים מתגברת את כוחותיה בסיני", "l": "he", "r": "oui"},
+  {"t": "Египет начал загружать оборудование на первой атомной станции в Эль-Дабаа", "l": "ru", "r": "oui"},
+  {"t": "埃及新行政首都吸引中资企业加大投资", "l": "zh", "r": "oui"},
+  {"t": "Αίγυπτος: συμφωνία για υποθαλάσσιο καλώδιο ρεύματος προς την Ελλάδα", "l": "el", "r": "oui"},
+  {"t": "Alexandria's seafront homes threatened by rising Mediterranean", "l": "en", "r": "oui"},
+  {"t": "Incêndio em fábrica no delta do Nilo deixa dezenas de feridos no Egito", "l": "pt", "r": "oui"},
+  {"t": "الأزهر يصدر موقفا من استخدام الذكاء الاصطناعي في الفتوى", "l": "ar", "r": "oui"},
+  {"t": "Sinaï : le tribunal militaire prononce de lourdes peines", "l": "fr", "r": "oui"},
+  {"t": "Orascom wins contract to expand Cairo metro line", "l": "en", "r": "oui"},
+  {"t": "الوزير مصر على المضي في خطته رغم اعتراض النواب اللبنانيين", "l": "ar", "r": "non", "p": "مُصرّ = qui insiste"},
+  {"t": "Cairo, Illinois, seeks federal funds to rebuild downtown", "l": "en", "r": "non", "p": "ville américaine"},
+  {"t": "Alexandria city council votes on new school budget in Virginia", "l": "en", "r": "non", "p": "Alexandria en Virginie"},
+  {"t": "Suez décroche la gestion de l'eau d'une métropole australienne", "l": "fr", "r": "non", "p": "groupe français Suez"},
+  {"t": "Nilgänse breiten sich in Frankfurter Parks aus", "l": "de", "r": "non", "p": "oie d'Égypte, animal"},
+  {"t": "Bedding sale: are Egyptian cotton sheets worth the price?", "l": "en", "r": "non", "p": "type de coton"},
+  {"t": "Little Egypt region of southern Illinois braces for ice storm", "l": "en", "r": "non", "p": "surnom d'une région américaine"},
+  {"t": "Memphis aprueba un toque de queda para menores", "l": "es", "r": "non", "p": "ville au nom antique"},
+  {"t": "Mount Sinai hospital in New York reports data breach", "l": "en", "r": "non", "p": "hôpital Mount Sinai"},
+  {"t": "Via Egitto chiusa a Torino per lavori alle fognature", "l": "it", "r": "non", "p": "nom de rue"},
+  {"t": "Luxor casino in Las Vegas to lay off 200 staff", "l": "en", "r": "non", "p": "hôtel-casino"},
+  {"t": "Soudan : des milliers de déplacés fuient le Darfour", "l": "fr", "r": "non", "p": "voisin soudanais"},
+  {"t": "Etiopía anuncia una segunda gran presa en un afluente del Nilo", "l": "es", "r": "non", "p": "sujet éthiopien"},
+  {"t": "الأردن يفتتح مشروعا لتحلية المياه في العقبة", "l": "ar", "r": "non", "p": "autre pays arabe"},
+  {"t": "Egyptische mau wint kattenshow in Utrecht", "l": "nl", "r": "non", "p": "race de chat"},
+  {"t": "Dólar dispara e Argentina fala em praga do Egito na economia", "l": "pt", "r": "non", "p": "expression biblique"},
+  {"t": "Egypt striker's brace seals Africa Cup quarter-final place", "l": "en", "r": "a_part", "p": "football"},
+  {"t": "Louxor : une croisière sur le Nil au rythme des temples", "l": "fr", "r": "a_part", "p": "voyage"},
+  {"t": "El koshari, el plato callejero de El Cairo que conquista Madrid", "l": "es", "r": "a_part", "p": "cuisine"},
+  {"t": "Kairoer Filmfestival ehrt eine Regielegende", "l": "de", "r": "a_part", "p": "culture"},
+  {"t": "Sharm el Sheikh, turista italiano annega durante un'immersione", "l": "it", "r": "a_part", "p": "fait divers"}
+]}

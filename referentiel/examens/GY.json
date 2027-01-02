@@ -1,44 +1,236 @@
-{"code": "GY", "titres": [
-  {"t": "Guyana's National Assembly passes local content amendment", "l": "en", "r": "oui"},
-  {"t": "Exxon's offshore output lifts Guyana to record growth", "l": "en", "r": "oui"},
-  {"t": "Georgetown rejects Venezuela's claim ahead of World Court hearing", "l": "en", "r": "oui"},
-  {"t": "Essequibo residents vow they will remain Guyanese", "l": "en", "r": "oui"},
-  {"t": "GuySuCo workers strike over unpaid bonuses in Berbice", "l": "en", "r": "oui"},
-  {"t": "Linden protesters block highway over power bills", "l": "en", "r": "oui"},
-  {"t": "Venezuela denuncia ejercicios militares de Guyana junto a Estados Unidos", "l": "es", "r": "oui"},
-  {"t": "Caracas insiste en que no reconocerá el fallo de La Haya sobre el Esequibo", "l": "es", "r": "oui"},
-  {"t": "Guyana adjudica nuevos bloques petroleros en aguas en disputa", "l": "es", "r": "oui"},
-  {"t": "Guiana vira destino de brasileiros em busca de emprego no petróleo", "l": "pt", "r": "oui"},
-  {"t": "Obra de estrada entre Lethem e Georgetown avança com apoio brasileiro", "l": "pt", "r": "oui"},
-  {"t": "Le Guyana, nouvel eldorado pétrolier, peine à redistribuer sa manne", "l": "fr", "r": "oui"},
-  {"t": "Georgetown saisit de nouveau la justice internationale contre Caracas", "l": "fr", "r": "oui"},
-  {"t": "Guyana en Suriname praten over brug over de Corantijnrivier", "l": "nl", "r": "oui"},
-  {"t": "Guyana will mit Ölmilliarden Deiche gegen den Meeresspiegel bauen", "l": "de", "r": "oui"},
-  {"t": "圭亚那石油产量再创新高 中资企业参与开发", "l": "zh", "r": "oui"},
-  {"t": "Гайана отвергла требования Венесуэлы по Эссекибо", "l": "ru", "r": "oui"},
-  {"t": "गयाना ने भारत के साथ ऊर्जा सहयोग बढ़ाने पर सहमति जताई", "l": "hi", "r": "oui"},
-  {"t": "غيانا تحتج على دخول سفينة حربية فنزويلية مياهها", "l": "ar", "r": "oui"},
-  {"t": "Guyana, il boom del petrolio spinge l'inflazione", "l": "it", "r": "oui"},
-  {"t": "Bartica miners told to halt mercury use by next year", "l": "en", "r": "oui"},
-  {"t": "Guyana Amazon Warriors clinch CPL title in Providence", "l": "en", "r": "a_part", "p": "cricket"},
-  {"t": "Pepperpot: the Christmas dish every Guyanese kitchen guards", "l": "en", "r": "a_part", "p": "cuisine"},
-  {"t": "Au Guyana, les chutes de Kaieteur attirent les premiers voyagistes", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Una boxeadora guyanesa gana el título regional en Cali", "l": "es", "r": "a_part", "p": "sport"},
-  {"t": "Guyaanse chutneyzanger verovert publiek in Rotterdam", "l": "nl", "r": "a_part", "p": "spectacle"},
-  {"t": "À Cayenne, les Guyanais manifestent contre la vie chère", "l": "fr", "r": "non", "p": "Guyane française"},
-  {"t": "Guyane : un nouveau tir d'Ariane reporté à Kourou", "l": "fr", "r": "non", "p": "Guyane française"},
-  {"t": "Orpaillage illégal : les gendarmes guyanais détruisent un camp près de Maripasoula", "l": "fr", "r": "non", "p": "Guyane française"},
-  {"t": "Guiana Francesa reforça controle na ponte sobre o rio Oiapoque", "l": "pt", "r": "non", "p": "Guyane française"},
-  {"t": "Frans-Guyana scherpt grenscontroles aan op de Marowijne", "l": "nl", "r": "non", "p": "Guyane française"},
-  {"t": "Georgetown University names new law school dean", "l": "en", "r": "non", "p": "université de Washington"},
-  {"t": "George Town hawkers face new licensing rules in Penang", "l": "en", "r": "non", "p": "ville de Malaisie"},
-  {"t": "Cayman Islands: George Town port upgrade put on hold", "l": "en", "r": "non", "p": "capitale des Caïmans"},
-  {"t": "Demerara sugar shortage? UK bakers switch to muscovado after price jump", "l": "en", "r": "non", "p": "sucre roux, marché britannique"},
-  {"t": "Ghana cedi rallies as cocoa earnings surge", "l": "en", "r": "non", "p": "Ghana, nom voisin"},
-  {"t": "Ghana : Accra annonce la gratuité de l'eau pour les plus modestes", "l": "fr", "r": "non", "p": "Ghana"},
-  {"t": "Guiana Island resort plan in Antigua draws fresh objections", "l": "en", "r": "non", "p": "îlot d'Antigua"},
-  {"t": "Ciudad Guayana lleva cinco días sin agua por una avería", "l": "es", "r": "non", "p": "ville du Venezuela"},
-  {"t": "La Universidad de Guayana paraliza clases en Puerto Ordaz", "l": "es", "r": "non", "p": "Guayana vénézuélienne"},
-  {"t": "New Amsterdam: Wie aus der Kolonie New York wurde", "l": "de", "r": "non", "p": "ancien nom de New York"},
-  {"t": "Suriname signs off on offshore gas project", "l": "en", "r": "non", "p": "voisin surinamais"}
-]}
+{
+ "code": "GY",
+ "titres": [
+  {
+   "t": "Guyana's oil output hits new record",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Georgetown rejects Caracas claim over Essequibo",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Guyanese lawmakers approve sovereign wealth fund changes",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Venezuela denuncia maniobras militares de Guyana en aguas en disputa",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "La Corte de La Haya escucha los alegatos de Georgetown sobre el Esequibo",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "El crecimiento guyanés vuelve a liderar América Latina",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Guiana quer asfaltar estrada até à fronteira com Roraima",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Boom do petróleo atrai trabalhadores brasileiros para Georgetown",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Le Guyana veut devenir le grenier à céréales des Caraïbes",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Élections au Guyana : le pouvoir revendique la victoire",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Suriname en Guyana praten over brug over de Corantijn",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Ölboom in Guyana: Regierung verteilt Bargeld an die Bürger",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "圭亚那海上油田吸引多国能源公司",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Гайана получила новые доходы от нефти и снижает налоги",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "غيانا تطرح مناطق بحرية جديدة للتنقيب عن النفط",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "गयाना के साथ ऊर्जा सहयोग बढ़ाएगा भारत",
+   "l": "hi",
+   "r": "oui"
+  },
+  {
+   "t": "Exxon partners approve another project in the Stabroek block",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Berbice rice farmers say floods wiped out the crop",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Bauxite town of Linden erupts over electricity tariffs",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Il governo di Georgetown firma un accordo di difesa con Washington",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Demerara harbour bridge replacement opens to traffic",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "La Guyane réclame plus de moyens contre l'orpaillage illégal",
+   "l": "fr",
+   "r": "non",
+   "p": "la Guyane française"
+  },
+  {
+   "t": "Ariane décolle de Kourou avec deux satellites européens",
+   "l": "fr",
+   "r": "non",
+   "p": "la Guyane française"
+  },
+  {
+   "t": "Apagones en Ciudad Guayana paralizan las industrias básicas",
+   "l": "es",
+   "r": "non",
+   "p": "la ville du Venezuela"
+  },
+  {
+   "t": "Why demerara sugar makes a better crumble topping",
+   "l": "en",
+   "r": "non",
+   "p": "un sucre"
+  },
+  {
+   "t": "Georgetown University researchers unveil AI tool",
+   "l": "en",
+   "r": "non",
+   "p": "l'université de Washington"
+  },
+  {
+   "t": "George Town heritage shophouses face rising rents in Penang",
+   "l": "en",
+   "r": "non",
+   "p": "la ville de Malaisie"
+  },
+  {
+   "t": "Ghana secures fresh IMF tranche",
+   "l": "en",
+   "r": "non",
+   "p": "pays au nom voisin"
+  },
+  {
+   "t": "Stabroek wil vrachtverkeer uit dorpskern weren",
+   "l": "nl",
+   "r": "non",
+   "p": "la commune belge"
+  },
+  {
+   "t": "Guiné-Bissau adia eleições legislativas",
+   "l": "pt",
+   "r": "non",
+   "p": "pays au nom voisin"
+  },
+  {
+   "t": "Suriname e Guiana Francesa reforçam patrulhas no rio Maroni",
+   "l": "pt",
+   "r": "non",
+   "p": "les voisins"
+  },
+  {
+   "t": "Französisch-Guayana: Streik legt Raumfahrtzentrum lahm",
+   "l": "de",
+   "r": "non",
+   "p": "la Guyane française"
+  },
+  {
+   "t": "Unter den Linden wird zur Baustelle",
+   "l": "de",
+   "r": "non",
+   "p": "tilleuls, avenue de Berlin"
+  },
+  {
+   "t": "Guinea Ecuatorial traslada su capital",
+   "l": "es",
+   "r": "non",
+   "p": "pays au nom voisin"
+  },
+  {
+   "t": "几内亚西芒杜铁矿开始出口",
+   "l": "zh",
+   "r": "non",
+   "p": "la Guinée"
+  },
+  {
+   "t": "Гвинея-Бисау: военные объявили о взятии власти",
+   "l": "ru",
+   "r": "non",
+   "p": "pays au nom voisin"
+  },
+  {
+   "t": "Trinidad and Tobago declares state of emergency over gang threats",
+   "l": "en",
+   "r": "non",
+   "p": "le voisin caribéen"
+  },
+  {
+   "t": "Guyana Amazon Warriors reach cricket league final",
+   "l": "en",
+   "r": "a_part",
+   "p": "cricket"
+  },
+  {
+   "t": "Au Guyana, les chutes de Kaieteur, un spectacle loin des foules",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Pepperpot: the Christmas dish every Guyanese family makes",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Un turista desaparece en la selva de Guyana",
+   "l": "es",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Guyanese schrijfster wint Caraïbische literatuurprijs",
+   "l": "nl",
+   "r": "a_part",
+   "p": "culture"
+  }
+ ]
+}

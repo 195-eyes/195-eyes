@@ -1,45 +1,236 @@
-{"code": "NR", "titres": [
-  {"t": "Nauru signs security pact giving Canberra veto over key deals", "l": "en", "r": "oui"},
-  {"t": "Yaren government opens citizenship sales to fund climate relocation", "l": "en", "r": "oui"},
-  {"t": "First deportees from Australia arrive in Yaren under secretive deal", "l": "en", "r": "oui"},
-  {"t": "Nauru backs deep-sea mining application despite Pacific concerns", "l": "en", "r": "oui"},
-  {"t": "Speaker suspends Yaren MPs after budget row", "l": "en", "r": "oui"},
-  {"t": "Aiwo harbour upgrade to let container ships dock for the first time", "l": "en", "r": "oui"},
-  {"t": "Parliament Naoero re kaiotien bet ekegen budget", "l": "na", "r": "oui"},
-  {"t": "Le gouvernement de Yaren vend des passeports pour financer l'adaptation climatique", "l": "fr", "r": "oui"},
-  {"t": "À Yaren, le président limoge son ministre des Finances", "l": "fr", "r": "oui"},
-  {"t": "Nauru will sich offiziell in Naoero umbenennen", "l": "de", "r": "oui"},
-  {"t": "Canberra zahlt Milliarden, damit Yaren Abgeschobene aufnimmt", "l": "de", "r": "oui"},
-  {"t": "Yaren rompe con Taipéi y reconoce a Pekín", "l": "es", "r": "oui"},
-  {"t": "Nauru pede financiamento urgente contra a subida do mar", "l": "pt", "r": "oui"},
-  {"t": "Науру объявило о продаже гражданства инвесторам", "l": "ru", "r": "oui"},
-  {"t": "瑙鲁与中国复交后首批援助项目开工", "l": "zh", "r": "oui"},
-  {"t": "ナウル政府、深海鉱物の商業採掘を後押し", "l": "ja", "r": "oui"},
-  {"t": "ناورو تبيع جنسيتها لتمويل نقل السكان من السواحل", "l": "ar", "r": "oui"},
-  {"t": "나우루, 호주에서 추방된 외국인 수용 합의", "l": "ko", "r": "oui"},
-  {"t": "Nauru, l'isola dei fosfati che ora punta sui fondali marini", "l": "it", "r": "oui"},
-  {"t": "Australië sluit omstreden overeenkomst met Nauru over uitgezette migranten", "l": "nl", "r": "oui"},
-  {"t": "Buada Lagoon cleanup funded as dengue cases rise on island nation", "l": "en", "r": "oui"},
-  {"t": "Nauru weightlifter claims Commonwealth bronze", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Visiting Nauru: the least-travelled country on your list", "l": "en", "r": "a_part", "p": "voyage"},
-  {"t": "Football : Nauru dispute le premier match de son histoire", "l": "fr", "r": "a_part", "p": "sport"},
-  {"t": "Reise nach Nauru: Ein Tag rund um die Insel", "l": "de", "r": "a_part", "p": "voyage"},
-  {"t": "Coconut fish and frigatebirds: a taste of Nauruan traditions", "l": "en", "r": "a_part", "p": "cuisine et culture"},
-  {"t": "ナウル観光局のSNSアカウント、ゆるい投稿が人気", "l": "ja", "r": "a_part", "p": "divertissement"},
-  {"t": "Nehru memorial library appoints new director in New Delhi", "l": "en", "r": "non", "p": "nom indien au son voisin"},
-  {"t": "Kiribati president wins confidence vote", "l": "en", "r": "non", "p": "autre micro-État du Pacifique"},
-  {"t": "Tuvalu residents apply for Australian climate visas", "l": "en", "r": "non", "p": "autre micro-État du Pacifique"},
-  {"t": "Vanuatu : un séisme fait des dégâts à Port-Vila", "l": "fr", "r": "non", "p": "autre île du Pacifique"},
-  {"t": "Naurú, la gata del museo, se jubila a los quince años", "l": "es", "r": "non", "p": "nom d'un animal"},
-  {"t": "Nauro celebra cem anos com festa no interior de Minas", "l": "pt", "r": "non", "p": "prénom"},
-  {"t": "ナウシカ歌舞伎、来春に再演決定", "l": "ja", "r": "non", "p": "titre d'une œuvre, mot voisin"},
-  {"t": "Nauruz celebrations fill streets of Dushanbe", "l": "en", "r": "non", "p": "fête de Norouz"},
-  {"t": "В Астане отпраздновали Наурыз", "l": "ru", "r": "non", "p": "fête du Nouvel An"},
-  {"t": "Nevruz ateşi Diyarbakır'da yakıldı", "l": "tr", "r": "non", "p": "fête du Nouvel An"},
-  {"t": "Sydney man charged over Nauru Street stabbing", "l": "en", "r": "non", "p": "nom de rue australien"},
-  {"t": "Naturismo, a Capocotta torna la spiaggia attrezzata", "l": "it", "r": "non", "p": "mot voisin"},
-  {"t": "نورا تفوز بجائزة أفضل رواية للناشئين", "l": "ar", "r": "non", "p": "prénom au son voisin"},
-  {"t": "Nauen: Bahnhofsvorplatz wird umgebaut", "l": "de", "r": "non", "p": "ville du Brandebourg"},
-  {"t": "Nauru, el nombre del nuevo restaurante fusión de Bilbao", "l": "es", "r": "non", "p": "nom d'un restaurant"},
-  {"t": "Naours : la cité souterraine picarde rouvre au public", "l": "fr", "r": "non", "p": "village français au nom voisin"}
-]}
+{
+ "code": "NR",
+ "titres": [
+  {
+   "t": "Nauru signs security and banking pact with Australia",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru to change its official name after referendum",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru vend des passeports pour financer son adaptation au climat",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "À Nauru, le gouvernement mise sur les fonds marins pour survivre",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru bricht mit Taiwan und wendet sich Peking zu",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru acepta recibir a deportados a cambio de fondos",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru quer autorizar mineração no fundo do mar",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "瑙鲁总统访华，签署多项合作文件",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "ナウル、国籍販売で気候対策資金を調達へ",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Науру восстановило дипломатические отношения с Китаем",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "ناورو تبيع جنسيتها لتمويل نقل سكانها",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru, la piccola repubblica che cerca soldi vendendo la cittadinanza",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Nauruan lawmakers pass no-confidence motion",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Yaren grants new licence to deep-sea mining firm",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Australia to pay billions to resettle former detainees on Nauru",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Le président nauruan plaide à l'ONU pour les petits États insulaires",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Australiens Lager auf Nauru wieder in der Kritik",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "El Gobierno nauruano anuncia el traslado de viviendas lejos de la costa",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "나우루, 인산염 고갈 뒤 새 수입원 모색",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Doctors warn of health crisis among asylum seekers held on Nauru",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Nauru sluit akkoord over opvang van uitgezette migranten",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "NAIRU estimate revised as central bank weighs jobs market",
+   "l": "en",
+   "r": "non",
+   "p": "NAIRU, taux de chômage"
+  },
+  {
+   "t": "Les Kurdes fêtent Norouz à Diyarbakir",
+   "l": "fr",
+   "r": "non",
+   "p": "Norouz, fête"
+  },
+  {
+   "t": "Families across Central Asia celebrate Nowruz",
+   "l": "en",
+   "r": "non",
+   "p": "fête au nom proche"
+  },
+  {
+   "t": "Казахстан отмечает Наурыз массовыми гуляниями",
+   "l": "ru",
+   "r": "non",
+   "p": "fête de Nauryz"
+  },
+  {
+   "t": "Nehru museum reopens in New Delhi",
+   "l": "en",
+   "r": "non",
+   "p": "Nehru, nom ressemblant"
+  },
+  {
+   "t": "Naruto: la serie vuelve a la televisión abierta",
+   "l": "es",
+   "r": "non",
+   "p": "nom de personnage"
+  },
+  {
+   "t": "奈留島の教会群に観光客戻る",
+   "l": "ja",
+   "r": "non",
+   "p": "île japonaise de Naru"
+  },
+  {
+   "t": "Niue protège ses eaux avec une vaste réserve marine",
+   "l": "fr",
+   "r": "non",
+   "p": "autre petit État du Pacifique"
+  },
+  {
+   "t": "Tuvalu: erste Familien ziehen nach Australien um",
+   "l": "de",
+   "r": "non",
+   "p": "autre petit État du Pacifique"
+  },
+  {
+   "t": "Kiribati delays decision on fisheries observers",
+   "l": "en",
+   "r": "non",
+   "p": "voisin du Pacifique"
+  },
+  {
+   "t": "Pleasant Island residents in Maine oppose new bridge",
+   "l": "en",
+   "r": "non",
+   "p": "Pleasant Island, ancien surnom, autre lieu"
+  },
+  {
+   "t": "Naufragio al largo della Libia, decine di dispersi",
+   "l": "it",
+   "r": "non",
+   "p": "naufragio, mot ressemblant"
+  },
+  {
+   "t": "Nauta, en la Amazonía peruana, se queda sin agua potable",
+   "l": "es",
+   "r": "non",
+   "p": "ville du Pérou"
+  },
+  {
+   "t": "Nauen bekommt neuen Bahnhofsvorplatz",
+   "l": "de",
+   "r": "non",
+   "p": "ville allemande"
+  },
+  {
+   "t": "Manus Island locals seek compensation over former detention centre",
+   "l": "en",
+   "r": "non",
+   "p": "autre camp australien, en Papouasie"
+  },
+  {
+   "t": "Australian senator tells rival to 'go to Nauru' as housing debate turns ugly",
+   "l": "en",
+   "r": "non",
+   "p": "boutade de politique australienne, Nauru détail"
+  },
+  {
+   "t": "Nauru weightlifter claims Pacific Games gold",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Récit de voyage : un tour de Nauru à vélo en une matinée",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Nauru: Reise in das am seltensten besuchte Land der Welt",
+   "l": "de",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "El fútbol llega a Nauru con su primera selección",
+   "l": "es",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "ナウル政府観光局の公式SNS、ゆるい投稿が人気",
+   "l": "ja",
+   "r": "a_part",
+   "p": "divertissement"
+  }
+ ]
+}

@@ -14,13 +14,19 @@ import functools
 import json
 import math
 import pathlib
+import re
+import unicodedata
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
-GRAND, PETIT = 0.995, 0.30  # la sûreté demandée au grand modèle ; le petit doit seulement ne pas dire le contraire
+GRAND, PETIT = 0.995, 0.30  # la sûreté demandée au grand modèle dans un pays surveillé, et la limite de ce qui se garde comme accepté ; le petit doit seulement ne pas dire le contraire
 NET = 0.90  # l'accord du petit suffit pour compter, quand le second juge est lui-même très sûr (editer.NET)
 SUR = 0.99  # et la sûreté du grand pour qu'un tel titre se montre
+HESITE = 0.98  # et quand le second juge hésite, pour que le titre compte sans se montrer
 NON = 0.50  # en dessous, le grand dit non : le titre est refusé, même si les deux autres en étaient sûrs
 COMPTE, ATTEND, MONTRE = 0.998, 0.999, 1.0  # ce qui se garde d'un titre accepté
+SECOURS = 0.90  # et pour garder un titre que le petit refuse quand le second juge ne peut pas être plus sûr (editer.CERTAIN) : il compte, sans se montrer
+# Mesuré le 2 janvier 2027 sur six jours jamais ouverts, deux lecteurs séparés : 136 titres justes sur 141. Plus large, la règle ne tient pas :
+# un titre où le second juge hésitait et que le grand acceptait n'était juste que 56 fois sur 100.
 A_PART = 0.90  # pour le coin « à part », avec sa propre question (COIN)
 LETTRES = {"A": 2, "B": 1, "C": 0}
 CONSIGNE = """You label press headlines for a careful website that shows each country what the foreign press says about it. One question: is this article really about the given country?
@@ -63,16 +69,30 @@ def _noms() -> dict[str, str]:
 
 
 @functools.lru_cache(None)
-def _pieges(pays: str) -> str:
-    """Les pièges les plus nets du dossier : le modèle connaît le monde, il lui manque surtout les homonymes rares."""
-    vus = dict.fromkeys(f"{g['mot']}: {g['sens']}" for g in json.loads((RACINE / f"referentiel/pieges/{pays}.json").read_text(encoding="utf-8"))["pieges"])
-    return "; ".join(list(vus)[:6])[:420]
+def _dossier(pays: str) -> list[tuple[str, list[str]]]:
+    """Les pièges du pays, et les mots qu'il faut voir dans le titre pour que chacun serve."""
+    pieges = json.loads((RACINE / f"referentiel/pieges/{pays}.json").read_text(encoding="utf-8"))["pieges"]
+    return [(f"{g['mot']}: {g['sens']}", [m for m in re.findall(r"\w+", _plier(g["mot"])) if len(m) > 1]) for g in pieges]
 
 
-def demande(pays: str, langue: str, texte: str, consigne: str = CONSIGNE) -> str:
-    """La consigne en tête, toujours la même : le modèle ne la relit pas à chaque titre."""
-    nom = _noms()[pays]
-    return f"{consigne}\n\nCountry: {nom}\nKnown traps (in French): {_pieges(pays)}\nHeadline ({langue}): {texte}\n\nIs this article really about {nom}? Answer A, B or C."
+def _plier(texte: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", texte.casefold()) if not unicodedata.combining(c))
+
+
+def _pieges(pays: str, texte: str, tous: bool) -> str:
+    """Le modèle connaît le monde, il lui manque surtout les homonymes rares. Le petit les lit tous ; le grand, seulement ceux dont le mot est dans le titre.
+
+    Mesuré le 2 janvier 2027 sur les 1 201 titres des trois examens, avec HESITE : 98,9 titres montrés justes sur 100 au lieu de 98,6, 96,6 comptés justes comme avant,
+    et 92 bons titres gardés sur 100 au lieu de 89. Pour le grand, une question deux fois et demie plus courte. Le petit, lui, perdait de bons titres avec elle."""
+    plie = _plier(texte)
+    vus = list(dict.fromkeys(s for s, mots in _dossier(pays) if tous or (mots and all(m in plie for m in mots))))
+    return "; ".join(vus[:6 if tous else 4])[:420]
+
+
+def demande(pays: str, langue: str, texte: str, consigne: str = CONSIGNE, tous: bool = False) -> str:
+    """La consigne en tête, toujours la même : le modèle ne la relit pas à chaque titre. « tous » : les premiers pièges du dossier, présents ou non."""
+    nom, pieges = _noms()[pays], _pieges(pays, texte, tous)
+    return f"{consigne}\n\nCountry: {nom}\n" + (f"Known traps (in French): {pieges}\n" if pieges else "") + f"Headline ({langue}): {texte}\n\nIs this article really about {nom}? Answer A, B or C."
 
 
 def lire(chances: list[dict]) -> tuple[float, float] | None:

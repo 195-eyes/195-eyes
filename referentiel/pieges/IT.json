@@ -185,6 +185,637 @@
     "zh"
    ],
    "quoi": "nom courant dans la presse"
+  },
+  {
+   "mot": "Naples",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Napoli",
+   "langues": [
+    "it",
+    "de",
+    "nl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Neapel",
+   "langues": [
+    "de",
+    "sv"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nápoles",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Неаполе",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville, forme déclinée"
+  },
+  {
+   "mot": "Turin",
+   "langues": [
+    "fr",
+    "en",
+    "de",
+    "pl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Turín",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Turim",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Турин",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Genova",
+   "langues": [
+    "it"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Genoa",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Genua",
+   "langues": [
+    "de",
+    "nl",
+    "pl",
+    "sv"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Palermo",
+   "langues": [
+    "it",
+    "de",
+    "en",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Palerme",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Venise",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Venedig",
+   "langues": [
+    "de",
+    "sv"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Venezia",
+   "langues": [
+    "it"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Венеция",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Verona",
+   "langues": [
+    "it",
+    "de",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Vérone",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Trieste",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bolzano",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Catania",
+   "langues": [
+    "it",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bologne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Болонья",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Милане",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Milan, forme déclinée"
+  },
+  {
+   "mot": "Милан",
+   "langues": [
+    "ru",
+    "uk"
+   ],
+   "quoi": "Milan"
+  },
+  {
+   "mot": "Mailand",
+   "langues": [
+    "de"
+   ],
+   "quoi": "Milan"
+  },
+  {
+   "mot": "Mediolanie",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "Milan, forme déclinée"
+  },
+  {
+   "mot": "Milán",
+   "langues": [
+    "es"
+   ],
+   "quoi": "Milan"
+  },
+  {
+   "mot": "Milão",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "Milan"
+  },
+  {
+   "mot": "Firenze",
+   "langues": [
+    "it"
+   ],
+   "quoi": "Florence"
+  },
+  {
+   "mot": "Florenz",
+   "langues": [
+    "de"
+   ],
+   "quoi": "Florence"
+  },
+  {
+   "mot": "Sicily",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sicile",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sicilia",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sizilien",
+   "langues": [
+    "de"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sycylii",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "île, forme déclinée"
+  },
+  {
+   "mot": "Сицилия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Сицилии",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "île, forme déclinée"
+  },
+  {
+   "mot": "Sardinia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sardaigne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Sardinien",
+   "langues": [
+    "de",
+    "sv"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Сардиния",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Tuscany",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Toscane",
+   "langues": [
+    "fr",
+    "nl"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Toskana",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Toscana",
+   "langues": [
+    "it",
+    "es",
+    "pt"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Lombardy",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Lombardie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Lombardei",
+   "langues": [
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Veneto",
+   "langues": [
+    "it",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Calabria",
+   "langues": [
+    "it",
+    "en",
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Calabre",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Liguria",
+   "langues": [
+    "it",
+    "en",
+    "es"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Lazio",
+   "langues": [
+    "it",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Apulia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Abruzzo",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Lampedusa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Vesuvio",
+   "langues": [
+    "it",
+    "es"
+   ],
+   "quoi": "volcan"
+  },
+  {
+   "mot": "Quirinale",
+   "langues": [
+    "it",
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "présidence de la République"
+  },
+  {
+   "mot": "Palazzo Madama",
+   "langues": [
+    "it"
+   ],
+   "quoi": "Sénat"
+  },
+  {
+   "mot": "Viminale",
+   "langues": [
+    "it"
+   ],
+   "quoi": "ministère de l'Intérieur"
+  },
+  {
+   "mot": "Palais Chigi",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Palacio Chigi",
+   "langues": [
+    "es"
+   ],
+   "quoi": "gouvernement"
+  },
+  {
+   "mot": "Corte di Cassazione",
+   "langues": [
+    "it"
+   ],
+   "quoi": "cour de cassation"
+  },
+  {
+   "mot": "Bankitalia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Banca d'Italia",
+   "langues": [
+    "it",
+    "en",
+    "de",
+    "fr",
+    "es"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Confindustria",
+   "langues": [
+    "*"
+   ],
+   "quoi": "patronat"
+  },
+  {
+   "mot": "Consob",
+   "langues": [
+    "*"
+   ],
+   "quoi": "autorité boursière"
+  },
+  {
+   "mot": "Protezione Civile",
+   "langues": [
+    "it"
+   ],
+   "quoi": "protection civile"
+  },
+  {
+   "mot": "Lega Nord",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Forza Italia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Intesa Sanpaolo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "première banque"
+  },
+  {
+   "mot": "UniCredit",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque"
+  },
+  {
+   "mot": "Enel",
+   "langues": [
+    "it",
+    "en",
+    "es",
+    "de",
+    "fr"
+   ],
+   "quoi": "électricien"
+  },
+  {
+   "mot": "Fincantieri",
+   "langues": [
+    "*"
+   ],
+   "quoi": "constructeur naval"
+  },
+  {
+   "mot": "Assicurazioni Generali",
+   "langues": [
+    "*"
+   ],
+   "quoi": "assureur"
+  },
+  {
+   "mot": "Mediobanca",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque"
+  },
+  {
+   "mot": "Mediaset",
+   "langues": [
+    "it",
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "télévision"
+  },
+  {
+   "mot": "Poste Italiane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "poste"
+  },
+  {
+   "mot": "ITA Airways",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
   }
  ],
  "metonymes": [
@@ -542,6 +1173,51 @@
     "Palermo",
     "Italy",
     "Italian government"
+   ]
+  },
+  {
+   "mot": "Naples, Florida",
+   "langues": [
+    "en"
+   ],
+   "sens": "Naples, ville de Floride",
+   "ecarte_si": [
+    "Naples, Florida"
+   ],
+   "garde_si": [
+    "Italy",
+    "Italian"
+   ]
+  },
+  {
+   "mot": "Palermo Soho",
+   "langues": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "sens": "un quartier de Buenos Aires",
+   "ecarte_si": [
+    "Palermo Soho",
+    "Buenos Aires"
+   ],
+   "garde_si": [
+    "Italia",
+    "Sicilia"
+   ]
+  },
+  {
+   "mot": "Genoa City",
+   "langues": [
+    "en"
+   ],
+   "sens": "une ville du Wisconsin",
+   "ecarte_si": [
+    "Genoa City"
+   ],
+   "garde_si": [
+    "Italy",
+    "Italian"
    ]
   }
  ],

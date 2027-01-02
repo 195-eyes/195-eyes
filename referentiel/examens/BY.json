@@ -1,225 +1,44 @@
-{
- "code": "BY",
- "titres": [
-  {
-   "t": "У Гродне ўрачыста адкрылі новы корпус абласной бальніцы",
-   "l": "be",
-   "r": "oui"
-  },
-  {
-   "t": "Праваабаронцы паведамляюць пра новыя затрыманні ў Віцебску",
-   "l": "be",
-   "r": "oui"
-  },
-  {
-   "t": "Минск объявил о внезапной проверке боеготовности войск",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Беларусь повышает пенсионные выплаты с февраля",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "«Беларуськалий» ищет новый порт для экспорта удобрений",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "В Гомельской области из-за паводка отрезаны несколько деревень",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Białoruś zamyka kolejne przejście graniczne dla ciężarówek",
-   "l": "pl",
-   "r": "oui"
-  },
-  {
-   "t": "Sąd w Grodnie skazał działacza polskiej mniejszości",
-   "l": "pl",
-   "r": "oui"
-  },
-  {
-   "t": "Lietuva protestuoja: Baltarusijos sraigtasparnis pažeidė oro erdvę",
-   "l": "lt",
-   "r": "oui"
-  },
-  {
-   "t": "Astravo atominėje elektrinėje vėl sustabdytas reaktorius",
-   "l": "lt",
-   "r": "oui"
-  },
-  {
-   "t": "Latvija pastiprina Baltkrievijas robežas apsardzi",
-   "l": "lv",
-   "r": "oui"
-  },
-  {
-   "t": "Білорусь стягує техніку до південного кордону",
-   "l": "uk",
-   "r": "oui"
-  },
-  {
-   "t": "У Мінську затримали журналістів незалежного видання",
-   "l": "uk",
-   "r": "oui"
-  },
-  {
-   "t": "Belarus frees dozens of political prisoners under amnesty",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Minsk hosts Chinese delegation to discuss industrial park",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Belarus: Gericht verbietet weitere unabhängige Gewerkschaft",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Minsk weist Vorwürfe zu Migranten an der polnischen Grenze zurück",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Le Bélarus annonce accueillir de nouveaux missiles sur son sol",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Bielorrusia celebra elecciones locales sin candidatos opositores",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "白俄罗斯经济部下调全年增长预期",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "Brest : le tramway à l'arrêt après un accident place de la Liberté",
-   "l": "fr",
-   "r": "non",
-   "p": "Brest en Bretagne, homonyme de la ville biélorusse"
-  },
-  {
-   "t": "Mińsk Mazowiecki: kierowca wjechał w przystanek przy dworcu",
-   "l": "pl",
-   "r": "non",
-   "p": "une ville polonaise"
-  },
-  {
-   "t": "У Могилеві-Подільському відновили водопостачання після аварії",
-   "l": "uk",
-   "r": "non",
-   "p": "ville ukrainienne homonyme de Moguilev"
-  },
-  {
-   "t": "Станцию метро «Белорусская» в Москве закроют на выходные",
-   "l": "ru",
-   "r": "non",
-   "p": "une station de Moscou"
-  },
-  {
-   "t": "Белорусский вокзал в Москве эвакуировали из-за подозрительной сумки",
-   "l": "ru",
-   "r": "non",
-   "p": "une gare de Moscou"
-  },
-  {
-   "t": "How to make the perfect White Russian at home",
-   "l": "en",
-   "r": "non",
-   "p": "un cocktail au nom proche"
-  },
-  {
-   "t": "Białystok: miasto szuka wykonawcy nowej obwodnicy",
-   "l": "pl",
-   "r": "non",
-   "p": "ville polonaise, ressemble à Biały"
-  },
-  {
-   "t": "Puszcza Białowieska po polskiej stronie przyciąga rekordową liczbę turystów",
-   "l": "pl",
-   "r": "non",
-   "p": "la forêt côté polonais"
-  },
-  {
-   "t": "Scrapping of old aircraft carrier Minsk stirs nostalgia in China",
-   "l": "en",
-   "r": "non",
-   "p": "un porte-avions nommé Minsk"
-  },
-  {
-   "t": "Xe máy Minsk cũ được dân chơi Hà Nội săn lùng",
-   "l": "vi",
-   "r": "non",
-   "p": "une moto de marque Minsk"
-  },
-  {
-   "t": "Lietuvos pasienio miestelyje Šalčininkuose atidaryta nauja mokykla",
-   "l": "lt",
-   "r": "non",
-   "p": "ville lituanienne frontalière"
-  },
-  {
-   "t": "Россия индексирует материнский капитал с первого февраля",
-   "l": "ru",
-   "r": "non",
-   "p": "le grand voisin russe"
-  },
-  {
-   "t": "Polen baut Zaun an der Grenze zu Kaliningrad aus, Kosten wie beim Bau an der belarussischen Grenze",
-   "l": "de",
-   "r": "non",
-   "p": "frontière de Kaliningrad, le Bélarus n'est qu'une comparaison"
-  },
-  {
-   "t": "Belgorod residents told to shelter after overnight strike",
-   "l": "en",
-   "r": "non",
-   "p": "Belgorod, nom voisin"
-  },
-  {
-   "t": "La chasse au bélouga reste interdite dans l'estuaire du Saint-Laurent",
-   "l": "fr",
-   "r": "non",
-   "p": "bélouga, mot ressemblant"
-  },
-  {
-   "t": "Минское «Динамо» проиграло в овертайме и опустилось на шестое место",
-   "l": "ru",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Фестиваль «Славянский базар» в Витебске открылся концертом под дождём",
-   "l": "ru",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Беларускія драники: чаму бабуліны заўсёды смачнейшыя",
-   "l": "be",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Cycling through Belarus: castles of Mir and Nesvizh",
-   "l": "en",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Białoruska biathlonistka z brązem na mistrzostwach świata",
-   "l": "pl",
-   "r": "a_part",
-   "p": "sport"
-  }
- ]
-}
+{"code": "BY", "titres": [
+  {"t": "Belarus frees group of political prisoners", "l": "en", "r": "oui"},
+  {"t": "Минск повысил тарифы на коммунальные услуги", "l": "ru", "r": "oui"},
+  {"t": "Białoruś znów przepycha migrantów przez granicę", "l": "pl", "r": "oui"},
+  {"t": "Baltarusijos atominėje elektrinėje sustabdytas reaktorius", "l": "lt", "r": "oui"},
+  {"t": "Latvija pastiprina Baltkrievijas robežas apsardzi", "l": "lv", "r": "oui"},
+  {"t": "У Білорусі почалися раптові перевірки боєготовності", "l": "uk", "r": "oui"},
+  {"t": "Minsk lässt weitere Oppositionelle zu langen Haftstrafen verurteilen", "l": "de", "r": "oui"},
+  {"t": "La Biélorussie accueille des missiles russes sur son sol", "l": "fr", "r": "oui"},
+  {"t": "Los bielorrusos exiliados denuncian que no pueden renovar su pasaporte", "l": "es", "r": "oui"},
+  {"t": "Gomel refinery cuts output after supply disruption", "l": "en", "r": "oui"},
+  {"t": "Grodno: kolejny działacz polskiej mniejszości zatrzymany", "l": "pl", "r": "oui"},
+  {"t": "白俄罗斯与中国签署贸易合作协议", "l": "zh", "r": "oui"},
+  {"t": "بيلاروسيا تعلن إجراء مناورات عسكرية قرب حدودها الغربية", "l": "ar", "r": "oui"},
+  {"t": "Minsk annuncia il raccolto di grano peggiore degli ultimi anni", "l": "it", "r": "oui"},
+  {"t": "Minskas grasina uždaryti sieną sunkvežimiams", "l": "lt", "r": "oui"},
+  {"t": "Belarusian potash exports find new route through Russian ports", "l": "en", "r": "oui"},
+  {"t": "Weißrussland führt neue Steuer für Selbstständige ein", "l": "de", "r": "oui"},
+  {"t": "Vitebsk privée d'eau chaude après une panne géante", "l": "fr", "r": "oui"},
+  {"t": "Bělorusko vyhostilo dva diplomaty", "l": "cs", "r": "oui"},
+  {"t": "Белорусские власти ужесточают контроль за интернетом", "l": "ru", "r": "oui"},
+  {"t": "Bielorrússia e Rússia aprofundam integração econômica", "l": "pt", "r": "oui"},
+  {"t": "Brest inaugure sa nouvelle ligne de tramway vers le port", "l": "fr", "r": "non", "p": "Brest en Bretagne"},
+  {"t": "Mińsk Mazowiecki: nowy basen otwarty dla mieszkańców", "l": "pl", "r": "non", "p": "ville polonaise"},
+  {"t": "Xe máy Minsk cũ được dân chơi săn lùng ở Hà Nội", "l": "vi", "r": "non", "p": "moto de marque Minsk au Vietnam"},
+  {"t": "How to mix the perfect White Russian at home", "l": "en", "r": "non", "p": "cocktail"},
+  {"t": "Un vieux tracteur Belarus adjugé aux enchères dans le Cantal", "l": "fr", "r": "non", "p": "marque de tracteur, objet"},
+  {"t": "Белый дом объявил о новых пошлинах", "l": "ru", "r": "non", "p": "la Maison-Blanche"},
+  {"t": "Белгородская область сообщает о новом обстреле", "l": "ru", "r": "non", "p": "région russe au nom voisin"},
+  {"t": "Białystok: rusza remont głównej ulicy", "l": "pl", "r": "non", "p": "ville polonaise"},
+  {"t": "Weißrussischer Zupfkuchen: Bäckerei in Bremen verrät ihr Rezept", "l": "de", "r": "non", "p": "nom d'un gâteau fait à Brême"},
+  {"t": "Brest Arena to host French handball cup final", "l": "en", "r": "non", "p": "salle de Brest en Bretagne"},
+  {"t": "Minsk, el husky que se perdió en Bariloche y volvió solo", "l": "es", "r": "non", "p": "nom d'un chien"},
+  {"t": "Accordi di Minsk, lo storico tedesco pubblica un saggio sulla diplomazia europea", "l": "it", "r": "non", "p": "accords sur l'Ukraine, livre allemand"},
+  {"t": "Vilniuje uždaroma Minsko plento atkarpa", "l": "lt", "r": "non", "p": "route de Minsk à Vilnius"},
+  {"t": "Russia trade summit hails India ties, mentions Belarus only in closing remarks", "l": "en", "r": "non", "p": "pays cité en passant"},
+  {"t": "Бела Црква слави дан града уз бели лук и вино", "l": "sr", "r": "non", "p": "ville serbe, mot « blanc »"},
+  {"t": "Belarmino sokağında yangın: Lizbon'da iki bina boşaltıldı", "l": "tr", "r": "non", "p": "mot ressemblant, rue de Lisbonne"},
+  {"t": "Belarusian tennis player cruises into Australian semi-final", "l": "en", "r": "a_part", "p": "sport"},
+  {"t": "Le hockey biélorusse reste exclu du championnat du monde", "l": "fr", "r": "a_part", "p": "sport"},
+  {"t": "Urlaub in Weißrussland: Was Reisende über Seen und Schlösser wissen sollten", "l": "de", "r": "a_part", "p": "voyage"},
+  {"t": "Białoruska kuchnia: przepis na prawdziwe draniki", "l": "pl", "r": "a_part", "p": "cuisine"},
+  {"t": "Una compañía de ballet de Minsk llega de gira a Buenos Aires", "l": "es", "r": "a_part", "p": "spectacle"}
+]}

@@ -1,253 +1,44 @@
-{
- "code": "GR",
- "titres": [
-  {
-   "t": "Η κυβέρνηση καταθέτει στη Βουλή τον νέο προϋπολογισμό",
-   "l": "el",
-   "r": "oui"
-  },
-  {
-   "t": "Μεγάλη φωτιά στην Εύβοια, εκκενώνονται χωριά",
-   "l": "el",
-   "r": "oui"
-  },
-  {
-   "t": "Απεργία στα μέσα μεταφοράς της Θεσσαλονίκης την Πέμπτη",
-   "l": "el",
-   "r": "oui"
-  },
-  {
-   "t": "Ο Άρειος Πάγος αποφασίζει για τα δάνεια σε ελβετικό φράγκο",
-   "l": "el",
-   "r": "oui"
-  },
-  {
-   "t": "Athens to repay bailout loans ahead of schedule",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Greek parliament approves six-day working week for some sectors",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Santorini residents flee as tremors shake the island",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Piraeus dockworkers block military cargo",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "La Grèce durcit sa politique d'asile face aux arrivées en Crète",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Athènes commande de nouvelles frégates pour sa marine",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Griechenland hebt den Mindestlohn erneut an",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Athen verlangt von Berlin Gespräche über Reparationen",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Atina'dan Ege'de karasuları açıklaması",
-   "l": "tr",
-   "r": "oui"
-  },
-  {
-   "t": "Yunanistan Meriç sınırındaki çiti uzatıyor",
-   "l": "tr",
-   "r": "oui"
-  },
-  {
-   "t": "Grecia, debito pubblico ai minimi da quindici anni",
-   "l": "it",
-   "r": "oui"
-  },
-  {
-   "t": "Grecia limita los cruceros en sus islas más saturadas",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "В Греции фермеры перекрыли трассы из-за задержки субсидий",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "اليونان تنقذ عشرات المهاجرين قبالة جزيرة كريت",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "雅典加强与开罗的能源合作",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "Greqia ashpërson rregullat për punëtorët sezonalë",
-   "l": "sq",
-   "r": "oui"
-  },
-  {
-   "t": "Гърция въвежда забрана за строеж край плажовете",
-   "l": "bg",
-   "r": "oui"
-  },
-  {
-   "t": "Атина и Скопје повторно во спор околу името",
-   "l": "mk",
-   "r": "oui"
-  },
-  {
-   "t": "Greek basketball giants clinch Euroleague thriller in Piraeus",
-   "l": "en",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Dix criques secrètes des Cyclades pour l'été prochain",
-   "l": "fr",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "So gelingt die Moussaka wie in Athen",
-   "l": "de",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Ο Ολυμπιακός κέρδισε το ντέρμπι με γκολ στο τέλος",
-   "l": "el",
-   "r": "a_part",
-   "p": "football"
-  },
-  {
-   "t": "Epidauro, al teatro antico torna la tragedia sotto le stelle",
-   "l": "it",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Un actor local recorre Creta en bicicleta para su nueva serie de viajes",
-   "l": "es",
-   "r": "a_part",
-   "p": "spectacle et voyage"
-  },
-  {
-   "t": "Greece, New York, school board votes to close elementary",
-   "l": "en",
-   "r": "non",
-   "p": "ville de Greece, État de New York"
-  },
-  {
-   "t": "Grease revival wins standing ovation in West End",
-   "l": "en",
-   "r": "non",
-   "p": "comédie musicale"
-  },
-  {
-   "t": "Athens, Georgia, mayor proposes downtown parking overhaul",
-   "l": "en",
-   "r": "non",
-   "p": "Athens aux États-Unis"
-  },
-  {
-   "t": "Ohio University in Athens reports record enrollment",
-   "l": "en",
-   "r": "non",
-   "p": "Athens dans l'Ohio"
-  },
-  {
-   "t": "Greek yogurt maker to build plant in Idaho",
-   "l": "en",
-   "r": "non",
-   "p": "produit alimentaire"
-  },
-  {
-   "t": "Sparta, Wisconsin, unveils giant bicycle statue repairs",
-   "l": "en",
-   "r": "non",
-   "p": "Sparta aux États-Unis"
-  },
-  {
-   "t": "Grasse célèbre le jasmin et ses parfumeurs",
-   "l": "fr",
-   "r": "non",
-   "p": "ville de Grasse, mot proche"
-  },
-  {
-   "t": "Le fenugrec, cette épice aux vertus méconnues",
-   "l": "fr",
-   "r": "non",
-   "p": "plante dont le nom contient grec"
-  },
-  {
-   "t": "Grecia, la cantera de Alajuela que abastece a media Costa Rica",
-   "l": "es",
-   "r": "non",
-   "p": "Grecia, ville du Costa Rica"
-  },
-  {
-   "t": "Grecia, la modelo de Maracaibo que conquista la pasarela de Miami",
-   "l": "es",
-   "r": "non",
-   "p": "Grecia est un prénom"
-  },
-  {
-   "t": "Griesheim bekommt eine neue Straßenbahnlinie",
-   "l": "de",
-   "r": "non",
-   "p": "ville allemande au nom proche"
-  },
-  {
-   "t": "Vento di grecale, mareggiate sulle coste della Puglia",
-   "l": "it",
-   "r": "non",
-   "p": "grecale, vent"
-  },
-  {
-   "t": "Grecìa Salentina, la pizzica riempie le piazze di Melpignano",
-   "l": "it",
-   "r": "non",
-   "p": "aire grécophone des Pouilles"
-  },
-  {
-   "t": "Greco di Tufo, vendemmia in anticipo in Irpinia",
-   "l": "it",
-   "r": "non",
-   "p": "cépage italien"
-  },
-  {
-   "t": "Güney Kıbrıs'ta Rum lideri yeni kabineyi açıkladı",
-   "l": "tr",
-   "r": "non",
-   "p": "Chypre"
-  },
-  {
-   "t": "Грецкий орех подорожал на оптовых рынках Краснодара",
-   "l": "ru",
-   "r": "non",
-   "p": "noix"
-  },
-  {
-   "t": "Cipro e Malta discutem rota marítima",
-   "l": "pt",
-   "r": "non",
-   "p": "voisins méditerranéens"
-  }
- ]
-}
+{"code": "GR", "titres": [
+  {"t": "La Grèce instaure la semaine de six jours dans certains secteurs", "l": "fr", "r": "oui"},
+  {"t": "Greece repays bailout loans ahead of schedule", "l": "en", "r": "oui"},
+  {"t": "Griechenland ächzt unter einer neuen Hitzewelle und Waldbränden", "l": "de", "r": "oui"},
+  {"t": "Grecia endurece las penas por incendios provocados", "l": "es", "r": "oui"},
+  {"t": "Grecia, sciopero generale contro il carovita", "l": "it", "r": "oui"},
+  {"t": "Athens and Ankara agree to resume talks on maritime borders", "l": "en", "r": "oui"},
+  {"t": "Atina, Ege'de yeni deniz parkı ilan etti", "l": "tr", "r": "oui"},
+  {"t": "Yunanistan sınır duvarını uzatacak", "l": "tr", "r": "oui"},
+  {"t": "Гърция затвори за часове граничен пункт заради протести на фермери", "l": "bg", "r": "oui"},
+  {"t": "En Crète, les autorités débordées par les arrivées de migrants", "l": "fr", "r": "oui"},
+  {"t": "Santorini declares state of emergency after swarm of earthquakes", "l": "en", "r": "oui"},
+  {"t": "Die Griechen verdienen weniger als vor der Schuldenkrise", "l": "de", "r": "oui"},
+  {"t": "Grieks parlement heft verbod op privé-universiteiten op", "l": "nl", "r": "oui"},
+  {"t": "В Салониках фермеры перекрыли дороги тракторами", "l": "ru", "r": "oui"},
+  {"t": "اليونان تعلق دراسة طلبات اللجوء القادمة من شمال أفريقيا", "l": "ar", "r": "oui"},
+  {"t": "希腊比雷埃夫斯港货运量创新高", "l": "zh", "r": "oui"},
+  {"t": "Atenas prohíbe trabajar al aire libre en las horas de más calor", "l": "es", "r": "oui"},
+  {"t": "Grecy wyszli na ulice po katastrofie kolejowej", "l": "pl", "r": "oui"},
+  {"t": "Атина најављује изградњу новог гасног терминала", "l": "sr", "r": "oui"},
+  {"t": "Greek shipowners expand tanker fleet despite sanctions pressure", "l": "en", "r": "oui"},
+  {"t": "Justiça grega condena ex-dirigentes por escutas ilegais", "l": "pt", "r": "oui"},
+  {"t": "Athens, Georgia, council approves new transit plan", "l": "en", "r": "non", "p": "ville américaine"},
+  {"t": "American Greek yogurt brand to build second plant in Idaho", "l": "en", "r": "non", "p": "yaourt à la grecque, entreprise implantée aux États-Unis"},
+  {"t": "Greece, New York, school board cuts bus routes", "l": "en", "r": "non", "p": "ville de l'État de New York"},
+  {"t": "Ohio State suspends Greek life after hazing complaints", "l": "en", "r": "non", "p": "les fraternités étudiantes"},
+  {"t": "Grecia, Costa Rica, inaugura su nuevo mercado municipal", "l": "es", "r": "non", "p": "ville costaricienne"},
+  {"t": "Гречка снова дорожает в российских магазинах", "l": "ru", "r": "non", "p": "гречка veut dire sarrasin"},
+  {"t": "Le grec du coin reste le dîner préféré des étudiants lillois", "l": "fr", "r": "non", "p": "le grec, un sandwich kebab"},
+  {"t": "Sparta, Michigan, apple growers count frost damage", "l": "en", "r": "non", "p": "ville du Michigan"},
+  {"t": "Corinth, Mississippi, lands new battery factory", "l": "en", "r": "non", "p": "ville du Mississippi"},
+  {"t": "Une tortue grecque retrouvée dans un jardin de Perpignan intrigue les vétérinaires", "l": "fr", "r": "non", "p": "espèce de tortue"},
+  {"t": "Griechischer Wein läuft wieder: Schlagerabend in Wuppertal ausverkauft", "l": "de", "r": "non", "p": "titre d'une chanson allemande"},
+  {"t": "Crete, Illinois, police warn of phone scam", "l": "en", "r": "non", "p": "village de l'Illinois"},
+  {"t": "Fieno greco, boom di vendite nelle erboristerie di Bologna", "l": "it", "r": "non", "p": "le fenugrec, une plante"},
+  {"t": "El perfil griego vuelve a los quirófanos de Buenos Aires", "l": "es", "r": "non", "p": "profil de visage"},
+  {"t": "Grease fire damages diner in Albany", "l": "en", "r": "non", "p": "grease, graisse, mot ressemblant"},
+  {"t": "IMF review of Argentina draws lessons briefly from Greece", "l": "en", "r": "non", "p": "pays cité en passant"},
+  {"t": "Basket : la Grèce décroche le bronze européen", "l": "fr", "r": "a_part", "p": "sport"},
+  {"t": "Ten quiet Greek islands to visit before summer", "l": "en", "r": "a_part", "p": "voyage"},
+  {"t": "Athener Nationaltheater gastiert mit Antigone in Berlin", "l": "de", "r": "a_part", "p": "spectacle"},
+  {"t": "Grecia, la vera ricetta della moussaka secondo le nonne", "l": "it", "r": "a_part", "p": "cuisine"},
+  {"t": "Un turista alemán, rescatado tras perderse en una garganta de Creta", "l": "es", "r": "a_part", "p": "fait divers sans portée"}
+]}

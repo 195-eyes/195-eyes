@@ -27,7 +27,9 @@
    "mot": "Гомель",
    "langues": [
     "ru",
-    "uk"
+    "uk",
+    "be",
+    "bg"
    ],
    "quoi": "ville du sud-est"
   },
@@ -172,6 +174,350 @@
     "pl"
    ],
    "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Гродна",
+   "langues": [
+    "be",
+    "bg"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Віцебск",
+   "langues": [
+    "be"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Барысаў",
+   "langues": [
+    "be"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Бабруйск",
+   "langues": [
+    "be"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Баранавічы",
+   "langues": [
+    "be"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Витебск",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Вітебськ",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Могилев",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Могилёв",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Могильов",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Бобруйск",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Барановичи",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Мозырь",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville et raffinerie"
+  },
+  {
+   "mot": "Солигорск",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Новополоцк",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville et raffinerie"
+  },
+  {
+   "mot": "Полоцк",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Жлобин",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gomel",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt",
+    "ro",
+    "sv",
+    "da"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Grodno",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "pt",
+    "pl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Grodnie",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "ville, forme déclinée"
+  },
+  {
+   "mot": "Witebsk",
+   "langues": [
+    "pl",
+    "de",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mohylew",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Mogilev",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "it"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bobrujsk",
+   "langues": [
+    "pl",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Baranowicze",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Baranovichi",
+   "langues": [
+    "en",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Soligorsk",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "ville minière"
+  },
+  {
+   "mot": "Novopolotsk",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville et raffinerie"
+  },
+  {
+   "mot": "Gardinas",
+   "langues": [
+    "lt"
+   ],
+   "quoi": "Hrodna"
+  },
+  {
+   "mot": "Gomelis",
+   "langues": [
+    "lt"
+   ],
+   "quoi": "Homiel"
+  },
+  {
+   "mot": "Gomeļa",
+   "langues": [
+    "lv"
+   ],
+   "quoi": "Homiel"
+  },
+  {
+   "mot": "Grodņa",
+   "langues": [
+    "lv"
+   ],
+   "quoi": "Hrodna"
+  },
+  {
+   "mot": "Belavia",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "Белавиа",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "BelAZ",
+   "langues": [
+    "*"
+   ],
+   "quoi": "constructeur de camions"
+  },
+  {
+   "mot": "БелАЗ",
+   "langues": [
+    "ru",
+    "be",
+    "uk"
+   ],
+   "quoi": "constructeur de camions"
+  },
+  {
+   "mot": "Naftan",
+   "langues": [
+    "en",
+    "ru"
+   ],
+   "quoi": "raffinerie"
+  },
+  {
+   "mot": "Белнефтехим",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "groupe pétrochimique d'État"
+  },
+  {
+   "mot": "БелАЭС",
+   "langues": [
+    "ru",
+    "be"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Astravo",
+   "langues": [
+    "lt"
+   ],
+   "quoi": "site de la centrale nucléaire"
+  },
+  {
+   "mot": "Astraviec",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "site de la centrale nucléaire"
+  },
+  {
+   "mot": "Machulishchy",
+   "langues": [
+    "en"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "Мачулищи",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "BelTA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "agence de presse d'État"
+  },
+  {
+   "mot": "КГБ Беларуси",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "service de sécurité"
   }
  ],
  "metonymes": [

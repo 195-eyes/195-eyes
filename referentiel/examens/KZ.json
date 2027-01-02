@@ -1,46 +1,236 @@
-{"code": "KZ", "titres": [
-  {"t": "Казахстан голосует за строительство первой атомной электростанции", "l": "ru", "r": "oui"},
-  {"t": "В Астане обсудили новый налоговый кодекс", "l": "ru", "r": "oui"},
-  {"t": "Алматы вводит ограничения на въезд старых автомобилей", "l": "ru", "r": "oui"},
-  {"t": "Мажилис принял в первом чтении закон о запрете принудительного брака", "l": "ru", "r": "oui"},
-  {"t": "Парламент жаңа Салық кодексін мақұлдады", "l": "kk", "r": "oui"},
-  {"t": "Атырауда мұнай зауытында өрт шықты", "l": "kk", "r": "oui"},
-  {"t": "Kazakhstan agrees to deeper oil output cuts", "l": "en", "r": "oui"},
-  {"t": "Astana courts Western investors for rare earths", "l": "en", "r": "oui"},
-  {"t": "Tengiz oilfield expansion lifts output to record", "l": "en", "r": "oui"},
-  {"t": "哈萨克斯坦与中国签署铁路口岸合作协议", "l": "zh", "r": "oui"},
-  {"t": "Kasachstan will mehr Öl nach Schwedt liefern", "l": "de", "r": "oui"},
-  {"t": "Le Kazakhstan confie sa première centrale nucléaire à un consortium russe", "l": "fr", "r": "oui"},
-  {"t": "Kazajistán anuncia reforma para pasar a un Parlamento de una sola cámara", "l": "es", "r": "oui"},
-  {"t": "Kazakistan ile Türkiye insansız hava aracı üretecek", "l": "tr", "r": "oui"},
-  {"t": "Qozogʻiston chegarada yuk mashinalari nazoratini kuchaytirdi", "l": "uz", "r": "oui"},
-  {"t": "كازاخستان تعلن انضمامها إلى اتفاقيات إبراهيم", "l": "ar", "r": "oui"},
-  {"t": "Kazachstan przechodzi na alfabet łaciński wolniej, niż planował", "l": "pl", "r": "oui"},
-  {"t": "Baikonur launch pad damaged during crewed liftoff", "l": "en", "r": "oui"},
-  {"t": "قزاقستان صادرات گندم از مسیر ایران را افزایش می‌دهد", "l": "fa", "r": "oui"},
-  {"t": "Паводок в Атырауской области: из Кульсары эвакуируют жителей", "l": "ru", "r": "oui"},
-  {"t": "Caspio, Astana lancia l'allarme sul calo del livello dell'acqua", "l": "it", "r": "oui"},
-  {"t": "Казахстанский боксер завоевал пояс чемпиона мира", "l": "ru", "r": "a_part", "p": "sport"},
-  {"t": "Kazakh singer wows crowd at Asian song festival", "l": "en", "r": "a_part", "p": "spectacle"},
-  {"t": "À cheval dans les steppes kazakhes, récit d'un voyage", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Beschbarmak: Was in Kasachstan auf den Festtisch kommt", "l": "de", "r": "a_part", "p": "cuisine"},
-  {"t": "Ақтауда итбалық үйдің ауласына кіріп кетті", "l": "kk", "r": "a_part", "p": "fait divers sans portée nationale"},
-  {"t": "El ciclista kazajo se impone en la etapa reina", "l": "es", "r": "a_part", "p": "sport"},
-  {"t": "Казачий хор из Ростова выступил в Казани", "l": "ru", "r": "non", "p": "les Cosaques, mot voisin"},
-  {"t": "Un Cosaque à Paris : l'exposition sur les cavaliers d'Ukraine", "l": "fr", "r": "non", "p": "les Cosaques"},
-  {"t": "Kasachok-Tanzkurs in Leipzig bricht Anmelderekord", "l": "de", "r": "non", "p": "danse kazatchok"},
-  {"t": "Cossack descendants revive festival in Saskatchewan", "l": "en", "r": "non", "p": "les Cosaques"},
-  {"t": "Antique Kazak rugs from the Caucasus lead Boston carpet auction", "l": "en", "r": "non", "p": "tapis dits « kazak », du Caucase"},
-  {"t": "Сеть кофеен «Астана» открылась в центре Казани", "l": "ru", "r": "non", "p": "enseigne d'un café russe"},
-  {"t": "Astana, il nuovo bistrot di Trieste apre in piazza", "l": "it", "r": "non", "p": "nom d'un établissement"},
-  {"t": "Uzbekistan raises electricity tariffs for households", "l": "en", "r": "non", "p": "pays voisin"},
-  {"t": "В Кыргызстане заблокировали популярную соцсеть", "l": "ru", "r": "non", "p": "pays voisin"},
-  {"t": "Stan, 9, becomes Britain's youngest chess master", "l": "en", "r": "non", "p": "prénom"},
-  {"t": "Kazak modası geri döndü: bu kışın en sıcak örgüleri", "l": "tr", "r": "non", "p": "« kazak » = pull en turc"},
-  {"t": "Kazakistan değil, kazak: İzmir'de örgü festivali", "l": "tr", "r": "non", "p": "« kazak » = pull en turc"},
-  {"t": "Kozak na drodze: kierowca z Radomia pędził 200 km/h", "l": "pl", "r": "non", "p": "mot polonais (casse-cou)"},
-  {"t": "Qazax rayonunda yeni məktəb istifadəyə verildi", "l": "az", "r": "non", "p": "district de Qazakh en Azerbaïdjan"},
-  {"t": "Almaty apple cultivar thrives in Vermont orchard trial", "l": "en", "r": "non", "p": "variété de pomme aux États-Unis"},
-  {"t": "Оренбургские казаки отметили войсковой праздник", "l": "ru", "r": "non", "p": "les Cosaques"},
-  {"t": "Козацька слава: у Запоріжжі відкрили виставку старовинних шабель", "l": "uk", "r": "non", "p": "les Cosaques"}
-]}
+{
+ "code": "KZ",
+ "titres": [
+  {
+   "t": "Казахстан повышает тарифы на транзит нефти",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Kazakhstan votes to replace two-chamber parliament with one",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Астана ответила на претензии по поводу качества зерна",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "哈萨克斯坦首座核电站开工仪式在阿拉木图州举行",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Qozog'iston chegarada yuk mashinalarini tekshirishni kuchaytirdi",
+   "l": "uz",
+   "r": "oui"
+  },
+  {
+   "t": "Kazakistan Latin alfabesine geçişi erteledi",
+   "l": "tr",
+   "r": "oui"
+  },
+  {
+   "t": "Казакстан менен чек арадагы өткөрмө бекет убактылуу жабылды",
+   "l": "ky",
+   "r": "oui"
+  },
+  {
+   "t": "Kasachstan will Deutschland mehr Öl liefern",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Le Kazakhstan choisit un groupe russe pour sa première centrale nucléaire",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Tengiz oilfield output falls after fire, squeezing Kazakh budget",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Kazatomprom warns uranium production will miss target",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "В Алма-Ате произошло сильное землетрясение, жители вышли на улицы",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Kazajistán se suma a los acuerdos de Abraham",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Kazachstan zakazuje zasłaniania twarzy w miejscach publicznych",
+   "l": "pl",
+   "r": "oui"
+  },
+  {
+   "t": "Астана відмовилася визнавати окуповані території",
+   "l": "uk",
+   "r": "oui"
+  },
+  {
+   "t": "قزاقستان صادرات گندم به ایران را از سر گرفت",
+   "l": "fa",
+   "r": "oui"
+  },
+  {
+   "t": "كازاخستان تعلن خطة لزيادة إنتاج المعادن النادرة",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "カザフスタン、レアアース開発で日本と協力",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "카자흐스탄, 노동 이주 규정 강화",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Spring floods force mass evacuations across northern Kazakh steppe towns",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Карагандинская шахта: число погибших горняков растёт",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "新疆伊犁哈萨克自治州迎来秋季转场高峰",
+   "l": "zh",
+   "r": "non",
+   "p": "préfecture kazakhe en Chine"
+  },
+  {
+   "t": "Казаки Кубани проведут смотр у администрации края",
+   "l": "ru",
+   "r": "non",
+   "p": "les Cosaques"
+  },
+  {
+   "t": "В Казани открыли новую станцию метро",
+   "l": "ru",
+   "r": "non",
+   "p": "Kazan, ville russe"
+  },
+  {
+   "t": "Antique Kazak rug fetches five times its estimate at auction",
+   "l": "en",
+   "r": "non",
+   "p": "Kazak, tapis du Caucase"
+  },
+  {
+   "t": "آستانه اشرفیه میزبان جشنواره بادام زمینی شد",
+   "l": "fa",
+   "r": "non",
+   "p": "Astaneh, ville iranienne"
+  },
+  {
+   "t": "آستان قدس برنامه پذیرایی از زائران را اعلام کرد",
+   "l": "fa",
+   "r": "non",
+   "p": "astan, sanctuaire en persan"
+  },
+  {
+   "t": "Cyclisme : Astana recrute un grimpeur colombien",
+   "l": "fr",
+   "r": "a_part",
+   "p": "sport : l'équipe cycliste d'Astana"
+  },
+  {
+   "t": "Borat reruns spark fresh debate about satire on British television",
+   "l": "en",
+   "r": "non",
+   "p": "film satirique britannique"
+  },
+  {
+   "t": "Mongolia's Kazakh eagle hunters face a warming winter",
+   "l": "en",
+   "r": "non",
+   "p": "minorité kazakhe de Mongolie"
+  },
+  {
+   "t": "Козацький табір на Хортиці приймає перших відвідувачів",
+   "l": "uk",
+   "r": "non",
+   "p": "les Cosaques d'Ukraine"
+  },
+  {
+   "t": "Astrakhan opens new Caspian ferry terminal",
+   "l": "en",
+   "r": "non",
+   "p": "Astrakhan, ville russe"
+  },
+  {
+   "t": "Астаховский район получит новые автобусы",
+   "l": "ru",
+   "r": "non",
+   "p": "nom qui ressemble à Astana"
+  },
+  {
+   "t": "Kazak ören kadınlar pazarda el emeğini satıyor",
+   "l": "tr",
+   "r": "non",
+   "p": "kazak, pull-over en turc"
+  },
+  {
+   "t": "Bu kışın kazak modasında kalın örgüler öne çıkıyor",
+   "l": "tr",
+   "r": "non",
+   "p": "kazak, pull-over en turc"
+  },
+  {
+   "t": "Kozacki skok przez rzekę: strażacy ostrzegają nastolatków",
+   "l": "pl",
+   "r": "non",
+   "p": "kozacki, audacieux"
+  },
+  {
+   "t": "Кыргызстан менен Тажикстан соода келишимине кол коюшту",
+   "l": "ky",
+   "r": "non",
+   "p": "les voisins sans le Kazakhstan"
+  },
+  {
+   "t": "Kazakh boxer takes gold at Asian championships",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Казахстанский певец покорил жюри международного конкурса",
+   "l": "ru",
+   "r": "a_part",
+   "p": "spectacle"
+  },
+  {
+   "t": "Mit dem Nachtzug durch Kasachstan: eine Reise durch die Steppe",
+   "l": "de",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Beshbarmak : à la découverte du plat national kazakh",
+   "l": "fr",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "哈萨克斯坦电影周在上海开幕",
+   "l": "zh",
+   "r": "a_part",
+   "p": "cinéma"
+  }
+ ]
+}

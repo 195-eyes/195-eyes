@@ -140,6 +140,69 @@
     "*"
    ],
    "quoi": "province"
+  },
+  {
+   "mot": "Lenakel",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Isangel",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Lakatoro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Norsup",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Aneityum",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Lopevi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Vanua Lava",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Malampa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
+  },
+  {
+   "mot": "Penama",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, îles et provinces"
   }
  ],
  "metonymes": [
@@ -327,6 +390,58 @@
     "Port Vila",
     "condominium",
     "Pacific"
+   ]
+  },
+  {
+   "mot": "Port Vila Call",
+   "langues": [
+    "en"
+   ],
+   "sens": "appel pour la sortie des énergies fossiles, cité dans des réunions sans parler du pays",
+   "ecarte_si": [
+    "COP",
+    "fossil fuel",
+    "signatories",
+    "treaty"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Efate",
+    "ni-Vanuatu"
+   ]
+  },
+  {
+   "mot": "Appel de Port-Vila",
+   "langues": [
+    "fr"
+   ],
+   "sens": "le même appel, cité dans des réunions",
+   "ecarte_si": [
+    "COP",
+    "énergies fossiles",
+    "signataires",
+    "traité"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Efate"
+   ]
+  },
+  {
+   "mot": "Llamado de Port Vila",
+   "langues": [
+    "es"
+   ],
+   "sens": "le même appel, cité dans des réunions",
+   "ecarte_si": [
+    "COP",
+    "combustibles fósiles",
+    "firmantes",
+    "tratado"
+   ],
+   "garde_si": [
+    "Vanuatu",
+    "Efate"
    ]
   }
  ],

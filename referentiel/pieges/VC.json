@@ -136,6 +136,48 @@
     "en"
    ],
    "quoi": "île"
+  },
+  {
+   "mot": "Tobago Cays",
+   "langues": [
+    "*"
+   ],
+   "quoi": "parc marin des Grenadines"
+  },
+  {
+   "mot": "Petit Saint Vincent",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île et villes"
+  },
+  {
+   "mot": "Calliaqua",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île et villes"
+  },
+  {
+   "mot": "Biabou",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île et villes"
+  },
+  {
+   "mot": "Argyle International Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport international"
+  },
+  {
+   "mot": "Unity Labour Party",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parti politique"
   }
  ],
  "metonymes": [
@@ -403,6 +445,36 @@
     "Kingstown",
     "Saint-Vincent",
     "Vincentian",
+    "Bequia"
+   ]
+  },
+  {
+   "mot": "St. Vincent",
+   "langues": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "pt"
+   ],
+   "sens": "une chanteuse, des hôpitaux et des écoles",
+   "ecarte_si": [
+    "album",
+    "singer",
+    "guitarist",
+    "Grammy",
+    "hospital",
+    "medical center",
+    "High School",
+    "Indianapolis",
+    "de Paul"
+   ],
+   "garde_si": [
+    "Grenadines",
+    "Kingstown",
+    "Vincentian",
+    "CARICOM",
     "Bequia"
    ]
   }

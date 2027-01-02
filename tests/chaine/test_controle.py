@@ -85,7 +85,7 @@ class Controle(unittest.TestCase):
             def suites(self, travail, fin, faire, cases):
                 return {(n, v): x for s in travail for n, a, vs in s for v in vs if (x := faire(self, a, v, 0))}
 
-            def voter(self, a, pays, case):
+            def voter(self, a, pays, case, **_):
                 return None if a["id"] == "b" else (0.9, 0.05)
         xs = [{"id": i, "pays": "FR", "l": "de", "titre": "Un titre inventé"} for i in "ab"]
         self.assertEqual(controle.juger(xs, Muet(), 0), [["a", "FR", 0.9]])

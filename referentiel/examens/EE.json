@@ -1,44 +1,236 @@
-{"code": "EE", "titres": [
-  {"t": "Riigikogu kiitis heaks järgmise aasta riigieelarve", "l": "et", "r": "oui"},
-  {"t": "Tartu ülikool koondab kümneid töötajaid", "l": "et", "r": "oui"},
-  {"t": "Narva jõesadam suletakse piirivalve nõudel", "l": "et", "r": "oui"},
-  {"t": "Valitsus tõstab käibemaksu veel kahe protsendi võrra", "l": "et", "r": "oui"},
-  {"t": "Tallinna kiristää alkoholin etämyyntiä", "l": "fi", "r": "oui"},
-  {"t": "Viro aikoo karkottaa lisää Venäjän kansalaisia", "l": "fi", "r": "oui"},
-  {"t": "Virolaisten ostovoima laski kolmatta vuotta peräkkäin", "l": "fi", "r": "oui"},
-  {"t": "Estonia summons Russian envoy over airspace violation", "l": "en", "r": "oui"},
-  {"t": "Tallinn unveils plan to spend five percent of GDP on defence", "l": "en", "r": "oui"},
-  {"t": "Bolt to cut hundreds of jobs as Tallinn-based firm eyes listing", "l": "en", "r": "oui"},
-  {"t": "Нарва переводит школы на эстонский язык, родители протестуют", "l": "ru", "r": "oui"},
-  {"t": "Таллин запретил россиянам голосовать на местных выборах", "l": "ru", "r": "oui"},
-  {"t": "Igaunija slēdz robežpunktu uz nakti", "l": "lv", "r": "oui"},
-  {"t": "Estland bygger ny bas nära ryska gränsen", "l": "sv", "r": "oui"},
-  {"t": "Estlands Schulen setzen als erste flächendeckend auf KI-Tutoren", "l": "de", "r": "oui"},
-  {"t": "Câble sous-marin endommagé : Tallinn soupçonne un sabotage", "l": "fr", "r": "oui"},
-  {"t": "Estonia rozmieszcza nowe wyrzutnie rakiet na Saremie", "l": "pl", "r": "oui"},
-  {"t": "Estijos premjeras atsistatydino po koalicijos griūties", "l": "lt", "r": "oui"},
-  {"t": "爱沙尼亚下令拆除苏联时代纪念碑", "l": "zh", "r": "oui"},
-  {"t": "Естонія передала Україні новий пакет військової допомоги", "l": "uk", "r": "oui"},
-  {"t": "Estonia juzga a un ciudadano acusado de espiar para Moscú", "l": "es", "r": "oui"},
-  {"t": "Saaremaa ooperipäevad meelitasid tuhandeid kuulajaid", "l": "et", "r": "a_part", "p": "culture"},
-  {"t": "Estonia rally team takes stage win in Finland", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Week-end à Tallinn : la vieille ville sous la neige", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Viron saarten mustaleipä valloittaa keittiöt", "l": "fi", "r": "a_part", "p": "cuisine"},
-  {"t": "Estnischer Chor begeistert beim Festival in Bonn", "l": "de", "r": "a_part", "p": "culture"},
-  {"t": "Esti hírek: lezárták az M1-es autópályát baleset miatt", "l": "hu", "r": "non", "p": "esti, « du soir » en hongrois"},
-  {"t": "Esti mese helyett tablet: aggódnak a gyermekorvosok", "l": "hu", "r": "non", "p": "« esti » hongrois"},
-  {"t": "Talin villagers in Armenia's Aragatsotn region protest water cuts", "l": "en", "r": "non", "p": "Talin, ville d'Arménie"},
-  {"t": "В армянском Талине открыли новую школу", "l": "ru", "r": "non", "p": "ville d'Arménie"},
-  {"t": "Latvija ceļ akcīzi alkoholam, tirgotāji brīdina par kontrabandu", "l": "lv", "r": "non", "p": "voisine lettone"},
-  {"t": "Lietuva uždaro pasienio punktus su Baltarusija", "l": "lt", "r": "non", "p": "voisine lituanienne"},
-  {"t": "Livonia police seek suspect in Plymouth Road robbery", "l": "en", "r": "non", "p": "Livonia, Michigan"},
-  {"t": "Narva-Leuchten aus DDR-Zeiten werden zum Sammlerstück", "l": "de", "r": "non", "p": "marque est-allemande"},
-  {"t": "Tallinn Manual authors weigh in on US hospital hack", "l": "en", "r": "non", "p": "manuel de droit, attaque aux États-Unis"},
-  {"t": "Estorsioni a Napoli, gli estorsori arrestati in flagrante", "l": "it", "r": "non", "p": "mot ressemblant"},
-  {"t": "El «Estonio», apodo del nuevo ariete del Cádiz, nació en Jerez", "l": "es", "r": "non", "p": "surnom d'un joueur espagnol"},
-  {"t": "Est de la France : la neige paralyse les routes", "l": "fr", "r": "non", "p": "« est », point cardinal"},
-  {"t": "Saarland streicht Stellen im Schuldienst", "l": "de", "r": "non", "p": "Saar, pas Saaremaa ni l'Estonie"},
-  {"t": "Estonian Hound joins list of breeds recognised by US kennel club", "l": "en", "r": "non", "p": "race de chien, nouvelle américaine"},
-  {"t": "Estevan city council approves new water rates", "l": "en", "r": "non", "p": "Estevan, Saskatchewan"},
-  {"t": "Estônia Futebol Clube abre peneira para jovens em Belford Roxo", "l": "pt", "r": "non", "p": "club amateur brésilien"}
-]}
+{
+ "code": "EE",
+ "titres": [
+  {
+   "t": "Estonia to raise defence spending to five percent of GDP",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Tallinn summons Russian envoy over airspace violation",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Estonian parliament votes to tax company profits from next year",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Viro nostaa arvonlisäveroa, suomalaisten ostosmatkat vähenevät",
+   "l": "fi",
+   "r": "oui"
+  },
+  {
+   "t": "Tallinnan satamassa takavarikoitiin suuri huume-erä",
+   "l": "fi",
+   "r": "oui"
+  },
+  {
+   "t": "Эстония переводит все школы на государственный язык обучения",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Таллин запретил въезд грузовикам через пункт пропуска в Нарве",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "В Тарту суд приговорил блогера за оправдание агрессии",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Igaunija un Latvija kopīgi iepirks pretgaisa aizsardzības sistēmas",
+   "l": "lv",
+   "r": "oui"
+  },
+  {
+   "t": "Estlands digitale Verwaltung meldet schweren Hackerangriff",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Tallinn verlangt mehr Nato-Soldaten an der Ostgrenze",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Les Estoniens appelés aux urnes sur fond d'inflation record",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "À Narva, la frontière avec la Russie se hérisse de barrières",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Estniska regeringen spricker efter bråk om skatterna",
+   "l": "sv",
+   "r": "oui"
+  },
+  {
+   "t": "Estonia lleva la inteligencia artificial a todos sus institutos",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Estonia rozpoczyna budowę bunkrów przy granicy z Rosją",
+   "l": "pl",
+   "r": "oui"
+  },
+  {
+   "t": "Естонія передала Україні нову партію боєприпасів",
+   "l": "uk",
+   "r": "oui"
+  },
+  {
+   "t": "爱沙尼亚央行下调今年经济增长预期",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "إستونيا تحتجز ناقلة نفط يشتبه في انتمائها إلى أسطول الظل",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Tallinn avverte: interferenze al segnale GPS mettono a rischio i voli",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "エストニア、電子投票の利用者が過半数に",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Esto es lo que cambia en las pensiones a partir de enero",
+   "l": "es",
+   "r": "non",
+   "p": "esto, pronom espagnol"
+  },
+  {
+   "t": "Valle de Virú: agroexportadores peruanos alertan por falta de agua",
+   "l": "es",
+   "r": "non",
+   "p": "Virú au Pérou, comme Viru en estonien"
+  },
+  {
+   "t": "Il viro del cartografo: come cambiano i colori delle mappe antiche",
+   "l": "it",
+   "r": "non",
+   "p": "viro en italien, virage de couleur, sans rapport avec Viro"
+  },
+  {
+   "t": "Eston residents fight closure of local library near Middlesbrough",
+   "l": "en",
+   "r": "non",
+   "p": "ville anglaise"
+  },
+  {
+   "t": "Eston, Saskatchewan, celebrates record lentil harvest",
+   "l": "en",
+   "r": "non",
+   "p": "village canadien"
+  },
+  {
+   "t": "L'Estrie sous la neige : des milliers de foyers privés de courant",
+   "l": "fr",
+   "r": "non",
+   "p": "région du Québec"
+  },
+  {
+   "t": "Traditionsmarke Narva: Leuchtenhersteller meldet Insolvenz an",
+   "l": "de",
+   "r": "non",
+   "p": "marque allemande de lampes"
+  },
+  {
+   "t": "Tallinn Manual experts meet in Geneva to debate cyber rules for all states",
+   "l": "en",
+   "r": "non",
+   "p": "nom d'un manuel de droit"
+  },
+  {
+   "t": "Latvijas valdība apstiprina budžetu, deficīts pieaug",
+   "l": "lv",
+   "r": "non",
+   "p": "le pays voisin"
+  },
+  {
+   "t": "Lietuva stiprina sieną su Baltarusija",
+   "l": "lt",
+   "r": "non",
+   "p": "autre pays balte"
+  },
+  {
+   "t": "Baltic Dry Index falls for fifth session as shipping demand cools",
+   "l": "en",
+   "r": "non",
+   "p": "indice maritime"
+  },
+  {
+   "t": "El estonio, el idioma que un programador de Sevilla inventó para su videojuego, no existe en ningún mapa",
+   "l": "es",
+   "r": "non",
+   "p": "langue fictive, le sujet est un Sévillan"
+  },
+  {
+   "t": "Eslöv bygger ny station efter år av förseningar",
+   "l": "sv",
+   "r": "non",
+   "p": "ville suédoise au nom ressemblant"
+  },
+  {
+   "t": "Virossa vai Virroilla? Pirkanmaan Virrat saa uuden uimahallin",
+   "l": "fi",
+   "r": "non",
+   "p": "Virrat, ville finlandaise au nom voisin"
+  },
+  {
+   "t": "Reval-Zigaretten verschwinden aus den Regalen",
+   "l": "de",
+   "r": "non",
+   "p": "marque qui porte l'ancien nom de Tallinn"
+  },
+  {
+   "t": "Латвия закрывает последний пункт пропуска на границе с Россией",
+   "l": "ru",
+   "r": "non",
+   "p": "le pays voisin"
+  },
+  {
+   "t": "Estonian composer's choral work opens London proms season",
+   "l": "en",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Week-end à Tallinn : la vieille ville sous la neige",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Viron koripallomaajoukkue hävisi niukasti Suomelle",
+   "l": "fi",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Estnischer Rallyefahrer gewinnt in Schweden",
+   "l": "de",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "В Эстонии лось забрёл в супермаркет и разбил витрину",
+   "l": "ru",
+   "r": "a_part",
+   "p": "fait divers"
+  }
+ ]
+}

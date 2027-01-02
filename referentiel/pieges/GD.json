@@ -114,6 +114,34 @@
     "ko"
    ],
    "quoi": "nom du pays"
+  },
+  {
+   "mot": "Spice Isle of the Caribbean",
+   "langues": [
+    "en"
+   ],
+   "quoi": "périphrase"
+  },
+  {
+   "mot": "île aux épices des Caraïbes",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "périphrase"
+  },
+  {
+   "mot": "Camerhogne Park",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parc"
+  },
+  {
+   "mot": "جرينادا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nom du pays, graphie égyptienne et du Golfe"
   }
  ],
  "metonymes": [
@@ -386,6 +414,44 @@
     "Carriacou",
     "Grenadian",
     "ferry"
+   ]
+  },
+  {
+   "mot": "Spice Isle",
+   "langues": [
+    "en"
+   ],
+   "sens": "Zanzibar, Pemba ou d'autres îles aux épices",
+   "ecarte_si": [
+    "Zanzibar",
+    "Pemba",
+    "Tanzania",
+    "Maluku",
+    "Sri Lanka"
+   ],
+   "garde_si": [
+    "Grenada",
+    "Carriacou",
+    "Grenadian",
+    "Caribbean"
+   ]
+  },
+  {
+   "mot": "גרנדה",
+   "langues": [
+    "he"
+   ],
+   "sens": "Grenade, la ville andalouse",
+   "ecarte_si": [
+    "ספרד",
+    "אנדלוסיה",
+    "אלהמברה",
+    "ניקרגואה"
+   ],
+   "garde_si": [
+    "הקריביים",
+    "הקאריביים",
+    "סנט ג'ורג'"
    ]
   }
  ],

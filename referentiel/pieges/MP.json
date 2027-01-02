@@ -140,6 +140,41 @@
     "en"
    ],
    "quoi": "office public du tourisme"
+  },
+  {
+   "mot": "Saipan International Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroports, université, entreprises du territoire"
+  },
+  {
+   "mot": "Tinian International Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroports, université, entreprises du territoire"
+  },
+  {
+   "mot": "Northern Marianas College",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroports, université, entreprises du territoire"
+  },
+  {
+   "mot": "Commonwealth Utilities Corporation",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroports, université, entreprises du territoire"
+  },
+  {
+   "mot": "Imperial Pacific International",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroports, université, entreprises du territoire"
   }
  ],
  "metonymes": [
@@ -355,6 +390,29 @@
     "Marianas",
     "volcano",
     "Saipan"
+   ]
+  },
+  {
+   "mot": "Chamorro",
+   "langues": [
+    "en",
+    "es",
+    "fr",
+    "de"
+   ],
+   "sens": "le peuple chamorro, surtout associé à Guam, et un nom de famille au Nicaragua",
+   "ecarte_si": [
+    "Guam",
+    "Guåhan",
+    "Hagåtña",
+    "Nicaragua",
+    "Managua"
+   ],
+   "garde_si": [
+    "CNMI",
+    "Saipan",
+    "Tinian",
+    "Northern Mariana"
    ]
   }
  ],

@@ -133,6 +133,118 @@
     "*"
    ],
    "quoi": "nom du territoire en chamorro"
+  },
+  {
+   "mot": "Apra Harbor",
+   "langues": [
+    "en"
+   ],
+   "quoi": "port et base navale"
+  },
+  {
+   "mot": "Apra Harbour",
+   "langues": [
+    "en"
+   ],
+   "quoi": "port et base navale"
+  },
+  {
+   "mot": "アプラ港",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "阿普拉港",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Andersen AFB",
+   "langues": [
+    "en"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "アンダーセン空軍基地",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "アンダーセン基地",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "앤더슨 공군기지",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "قاعدة أندرسن الجوية",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "авиабаза Андерсен",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "タモン湾",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "baie touristique"
+  },
+  {
+   "mot": "투몬",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "quartier touristique"
+  },
+  {
+   "mot": "ハガッニャ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "哈加特纳",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Liheslatura",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Pacific Daily News",
+   "langues": [
+    "en"
+   ],
+   "quoi": "journal"
   }
  ],
  "metonymes": [
@@ -338,6 +450,16 @@
     "Andersen",
     "base"
    ]
+  },
+  {
+   "mot": "กำกวม",
+   "langues": [
+    "th"
+   ],
+   "sens": "le mot « ambigu »",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
   }
  ],
  "voisins": [

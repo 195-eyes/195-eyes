@@ -1,47 +1,236 @@
-{"code": "MT", "titres": [
-  {"t": "Malta raises minimum wage in pre-election budget", "l": "en", "r": "oui"},
-  {"t": "Valletta court freezes assets of former officials in hospital deal scandal", "l": "en", "r": "oui"},
-  {"t": "Gozo ferry strike leaves commuters stranded", "l": "en", "r": "oui"},
-  {"t": "Malta under fire over golden passport scheme ruling", "l": "en", "r": "oui"},
-  {"t": "Maltese hospitals struggle to keep foreign nurses", "l": "en", "r": "oui"},
-  {"t": "Il-Parlament japprova l-liġi l-ġdida dwar l-ippjanar", "l": "mt", "r": "oui"},
-  {"t": "Qtugħ tad-dawl fil-Mosta u l-Birkirkara minħabba s-sħana", "l": "mt", "r": "oui"},
-  {"t": "Il-Gvern iħabbar tnaqqis fit-taxxa għall-familji", "l": "mt", "r": "oui"},
-  {"t": "Malta nega l'attracco a una nave con migranti soccorsi", "l": "it", "r": "oui"},
-  {"t": "La Valletta e Roma ai ferri corti sulle zone di soccorso", "l": "it", "r": "oui"},
-  {"t": "Malte : des milliers de manifestants réclament justice pour une journaliste assassinée", "l": "fr", "r": "oui"},
-  {"t": "La Valette interdit la vente de ses passeports", "l": "fr", "r": "oui"},
-  {"t": "Malta: Regierung plant U-Bahn gegen Verkehrskollaps", "l": "de", "r": "oui"},
-  {"t": "Maltas Online-Glücksspielbranche gerät ins Visier der EU", "l": "de", "r": "oui"},
-  {"t": "Malta legaliza la interrupción del embarazo en casos graves", "l": "es", "r": "oui"},
-  {"t": "مالطا توقع اتفاقا مع ليبيا للحد من قوارب الهجرة", "l": "ar", "r": "oui"},
-  {"t": "Мальта отказала в заправке российским танкерам у своих берегов", "l": "ru", "r": "oui"},
-  {"t": "马耳他大选执政党宣布胜选", "l": "zh", "r": "oui"},
-  {"t": "Η Μάλτα ζητά ευρωπαϊκή αλληλεγγύη για το μεταναστευτικό", "l": "el", "r": "oui"},
-  {"t": "マルタ、EU議長国への準備を開始", "l": "ja", "r": "oui"},
-  {"t": "Malta endurece regras para trabalhadores estrangeiros", "l": "pt", "r": "oui"},
-  {"t": "Sliema residents take developers to tribunal over high-rise", "l": "en", "r": "oui"},
-  {"t": "Malta's best hidden coves, from Gozo to Comino", "l": "en", "r": "a_part", "p": "voyage"},
-  {"t": "Malta, festa patronale con fuochi d'artificio attira migliaia di fedeli", "l": "it", "r": "a_part", "p": "culture et tradition"},
-  {"t": "Malta held to goalless draw by San Marino in Nations League", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Le pastizz, ce chausson maltais qui mérite le détour", "l": "fr", "r": "a_part", "p": "cuisine"},
-  {"t": "Malta: Tauchtourist findet verlorenen Ehering nach Tagen wieder", "l": "de", "r": "a_part", "p": "fait divers"},
-  {"t": "El festival de cine de La Valeta premia una comedia local", "l": "es", "r": "a_part", "p": "culture"},
-  {"t": "Malta, Montana, school district hires new superintendent", "l": "en", "r": "non", "p": "ville du Montana"},
-  {"t": "Maltese puppy stolen from family garden in Leeds", "l": "en", "r": "non", "p": "race de chien"},
-  {"t": "Maltesers maker raises chocolate prices again", "l": "en", "r": "non", "p": "confiserie"},
-  {"t": "The Maltese Falcon returns to cinemas in restored print", "l": "en", "r": "non", "p": "titre d'un film"},
-  {"t": "A malta do bairro juntou-se para limpar o parque em Setúbal", "l": "pt", "r": "non", "p": "malta désigne la bande, les gens"},
-  {"t": "La malta cervecera se encarece por la sequía en Castilla", "l": "es", "r": "non", "p": "malta désigne le malt"},
-  {"t": "L'ordre de Malte distribue des repas aux sans-abri de Nantes", "l": "fr", "r": "non", "p": "organisation caritative"},
-  {"t": "Sovrano Ordine di Malta, eletto a Roma il nuovo Gran Maestro", "l": "it", "r": "non", "p": "ordre religieux basé à Rome"},
-  {"t": "Maltatal in Kärnten: Straße nach Felssturz gesperrt", "l": "de", "r": "non", "p": "vallée autrichienne"},
-  {"t": "Malteser Hilfsdienst sucht Freiwillige in Köln", "l": "de", "r": "non", "p": "organisation de secours"},
-  {"t": "Maltas pagastā pēc vētras tūkstošiem māju bez elektrības", "l": "lv", "r": "non", "p": "Malta, commune de Lettonie"},
-  {"t": "Ялта готовится к рекордному курортному сезону", "l": "ru", "r": "non", "p": "nom voisin"},
-  {"t": "Мальтийская болонка победила на выставке в Омске", "l": "ru", "r": "non", "p": "race de chien"},
-  {"t": "Malawi devalues kwacha amid fuel crisis", "l": "en", "r": "non", "p": "pays au nom voisin"},
-  {"t": "Mout en malta: kleine brouwers uit Gent kampen met dure grondstoffen", "l": "nl", "r": "non", "p": "boisson maltée"},
-  {"t": "马耳他犬成为最受欢迎的宠物之一", "l": "zh", "r": "non", "p": "race de chien"},
-  {"t": "Malta, la cachorra que ya patrulla con los bomberos de Vigo", "l": "es", "r": "non", "p": "nom d'un chien"}
-]}
+{
+ "code": "MT",
+ "titres": [
+  {
+   "t": "Malta's government unveils tax cuts for families",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Valletta rejects EU demand to scrap investor passports",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Malta nega il porto a una nave con decine di migranti",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "La Valletta e Roma litigano sulle zone di soccorso in mare",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "La Valletta, condannati gli esecutori dell'omicidio di una giornalista",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Malte épinglée pour ses lois sur les jeux en ligne",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "À La Valette, le Parlement débat de l'avortement",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Maltas Regierung will Stromnetz mit zweitem Seekabel sichern",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Gozo: Streit um Tunnel zur Nachbarinsel spaltet die Bewohner",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Los malteses, entre los europeos que más horas trabajan",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "مالطا تعيد فتح سفارتها في طرابلس",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "فاليتا تحتجز شحنة عملات متجهة إلى بنغازي",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Μάλτα: διακοπές ρεύματος προκαλούν οργή εν μέσω καύσωνα",
+   "l": "el",
+   "r": "oui"
+  },
+  {
+   "t": "Maltese toezichthouder trekt vergunning van gokbedrijf in",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Мальта прекращает выдачу «золотых паспортов»",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Malta, Libya açıklarındaki petrol arama anlaşmasına itiraz etti",
+   "l": "tr",
+   "r": "oui"
+  },
+  {
+   "t": "Malta assume presidência de organização de segurança europeia",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "马耳他与中国企业续签能源合作协议",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Malta pressas av EU efter penningtvättsskandal",
+   "l": "sv",
+   "r": "oui"
+  },
+  {
+   "t": "Maltese courts buckle under backlog of fraud cases",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Malta ogranicza liczbę pracowników spoza Unii",
+   "l": "pl",
+   "r": "oui"
+  },
+  {
+   "t": "Malta, Montana, clinic to close its maternity ward",
+   "l": "en",
+   "r": "non",
+   "p": "ville du Montana"
+  },
+  {
+   "t": "A malta do bairro juntou-se para limpar a praia de Matosinhos",
+   "l": "pt",
+   "r": "non",
+   "p": "a malta, les gens en portugais"
+  },
+  {
+   "t": "Crolla un muro in centro a Bari: sotto accusa la malta usata nei lavori",
+   "l": "it",
+   "r": "non",
+   "p": "malta, le mortier"
+  },
+  {
+   "t": "La escasez de malta encarece la cerveza artesanal",
+   "l": "es",
+   "r": "non",
+   "p": "malta, le malt"
+  },
+  {
+   "t": "Maracaibo: la malta con leche, el desayuno que resiste a la inflación",
+   "l": "es",
+   "r": "non",
+   "p": "boisson maltée"
+  },
+  {
+   "t": "Maltese terrier reunited with owner after five years",
+   "l": "en",
+   "r": "non",
+   "p": "race de chien"
+  },
+  {
+   "t": "Maltesers maker to cut sugar in chocolate range",
+   "l": "en",
+   "r": "non",
+   "p": "friandise"
+  },
+  {
+   "t": "Malteser Hilfsdienst eröffnet neue Rettungswache in Köln",
+   "l": "de",
+   "r": "non",
+   "p": "organisation caritative allemande"
+  },
+  {
+   "t": "L'Ordine di Malta invia aiuti sanitari in Ucraina",
+   "l": "it",
+   "r": "non",
+   "p": "ordre souverain, basé à Rome"
+  },
+  {
+   "t": "L'ordre de Malte recherche des bénévoles pour ses maraudes en Bretagne",
+   "l": "fr",
+   "r": "non",
+   "p": "association"
+  },
+  {
+   "t": "Maltese Cross fire station in Leeds marks centenary",
+   "l": "en",
+   "r": "non",
+   "p": "croix emblème"
+  },
+  {
+   "t": "Brist på malt hotar julölet",
+   "l": "sv",
+   "r": "non",
+   "p": "malt"
+  },
+  {
+   "t": "Maltas upe Latgalē pārplūdusi, appludināti lauki",
+   "l": "lv",
+   "r": "non",
+   "p": "rivière lettone"
+  },
+  {
+   "t": "The Maltese Falcon enters new restoration at Hollywood archive",
+   "l": "en",
+   "r": "non",
+   "p": "titre de film"
+  },
+  {
+   "t": "Maltepe'de metro inşaatı nedeniyle yollar kapatıldı",
+   "l": "tr",
+   "r": "non",
+   "p": "quartier d'Istanbul, nom voisin"
+  },
+  {
+   "t": "Lampedusa, nuovi sbarchi: l'hotspot è di nuovo al collasso",
+   "l": "it",
+   "r": "non",
+   "p": "l'île italienne voisine"
+  },
+  {
+   "t": "Malta holds Netherlands to surprise draw",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Trois jours à La Valette, entre palais et ruelles dorées",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Malta, ragazzo italiano ferito in una rissa nella movida di Paceville",
+   "l": "it",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Eurovision: Maltas Sängerin begeistert die Jury",
+   "l": "de",
+   "r": "a_part",
+   "p": "spectacle"
+  },
+  {
+   "t": "Los pastizzi, el bocado callejero que enamora en Malta",
+   "l": "es",
+   "r": "a_part",
+   "p": "cuisine"
+  }
+ ]
+}

@@ -186,6 +186,327 @@
     "zh"
    ],
    "quoi": "le nom du pays en chinois"
+  },
+  {
+   "mot": "København",
+   "langues": [
+    "da",
+    "no"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kopenhagen",
+   "langues": [
+    "de",
+    "nl",
+    "id"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Copenhague",
+   "langues": [
+    "fr",
+    "es",
+    "pt"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Copenaghen",
+   "langues": [
+    "it"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kopenhaga",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Kopenhadze",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "capitale, forme déclinée"
+  },
+  {
+   "mot": "Copenhagen",
+   "langues": [
+    "en",
+    "ms",
+    "vi",
+    "tl"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Jutland",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Jütland",
+   "langues": [
+    "de"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Jutlandia",
+   "langues": [
+    "es",
+    "it",
+    "pl"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Randers",
+   "langues": [
+    "da",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kolding",
+   "langues": [
+    "da",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Vejle",
+   "langues": [
+    "da",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Horsens",
+   "langues": [
+    "da"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Roskilde",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Helsingør",
+   "langues": [
+    "da",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Billund",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville et aéroport"
+  },
+  {
+   "mot": "Skagen",
+   "langues": [
+    "da"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Christiansborg",
+   "langues": [
+    "da",
+    "en",
+    "de"
+   ],
+   "quoi": "siège du Parlement"
+  },
+  {
+   "mot": "Folketinget",
+   "langues": [
+    "da",
+    "sv",
+    "no"
+   ],
+   "quoi": "parlement"
+  },
+  {
+   "mot": "Rigspolitiet",
+   "langues": [
+    "da"
+   ],
+   "quoi": "police nationale"
+  },
+  {
+   "mot": "Enhedslisten",
+   "langues": [
+    "da"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Konservative Folkeparti",
+   "langues": [
+    "da"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Radikale Venstre",
+   "langues": [
+    "da"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Danmarksdemokraterne",
+   "langues": [
+    "da",
+    "no",
+    "sv"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Østre Landsret",
+   "langues": [
+    "da"
+   ],
+   "quoi": "cour d'appel"
+  },
+  {
+   "mot": "Vestre Landsret",
+   "langues": [
+    "da"
+   ],
+   "quoi": "cour d'appel"
+  },
+  {
+   "mot": "Forsvarskommandoen",
+   "langues": [
+    "da"
+   ],
+   "quoi": "commandement des armées"
+  },
+  {
+   "mot": "Novo Nordisk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "première entreprise"
+  },
+  {
+   "mot": "Maersk",
+   "langues": [
+    "*"
+   ],
+   "quoi": "armateur"
+  },
+  {
+   "mot": "Mærsk",
+   "langues": [
+    "da",
+    "no"
+   ],
+   "quoi": "armateur"
+  },
+  {
+   "mot": "Ørsted",
+   "langues": [
+    "*"
+   ],
+   "quoi": "énergéticien"
+  },
+  {
+   "mot": "Vestas",
+   "langues": [
+    "*"
+   ],
+   "quoi": "éoliennes"
+  },
+  {
+   "mot": "Carlsberg",
+   "langues": [
+    "*"
+   ],
+   "quoi": "brasseur"
+  },
+  {
+   "mot": "Danske Bank",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque"
+  },
+  {
+   "mot": "Arla Foods",
+   "langues": [
+    "*"
+   ],
+   "quoi": "coopérative laitière"
+  },
+  {
+   "mot": "Novonesis",
+   "langues": [
+    "*"
+   ],
+   "quoi": "biotechnologie"
+  },
+  {
+   "mot": "Bavarian Nordic",
+   "langues": [
+    "*"
+   ],
+   "quoi": "vaccins"
+  },
+  {
+   "mot": "Копенгагене",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale, forme déclinée"
+  },
+  {
+   "mot": "Κοπεγχάγη",
+   "langues": [
+    "el"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "コペンハーゲン",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "코펜하겐",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "capitale"
   }
  ],
  "metonymes": [

@@ -144,6 +144,333 @@
     "zh"
    ],
    "quoi": "monnaie"
+  },
+  {
+   "mot": "Palais fédéral",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "siège du gouvernement suisse"
+  },
+  {
+   "mot": "Bundeshaus",
+   "langues": [
+    "de"
+   ],
+   "quoi": "siège du gouvernement suisse"
+  },
+  {
+   "mot": "Kanton Zürich",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Bern",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton St. Gallen",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Solothurn",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Schwyz",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Wallis",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Kanton Zug",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Baselland",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Basel-Stadt",
+   "langues": [
+    "de"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "canton de Vaud",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "canton de Genève",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "canton du Valais",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "canton of Zurich",
+   "langues": [
+    "en"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "canton of Geneva",
+   "langues": [
+    "en"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "canton of Valais",
+   "langues": [
+    "en"
+   ],
+   "quoi": "canton"
+  },
+  {
+   "mot": "Luzern",
+   "langues": [
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Winterthur",
+   "langues": [
+    "de",
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "St. Gallen",
+   "langues": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Lugano",
+   "langues": [
+    "it",
+    "de",
+    "en",
+    "fr",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Fribourg",
+   "langues": [
+    "fr",
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Biel/Bienne",
+   "langues": [
+    "de",
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Zermatt",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station"
+  },
+  {
+   "mot": "Crans-Montana",
+   "langues": [
+    "*"
+   ],
+   "quoi": "station"
+  },
+  {
+   "mot": "Interlaken",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "St. Moritz",
+   "langues": [
+    "de",
+    "en",
+    "it"
+   ],
+   "quoi": "station"
+  },
+  {
+   "mot": "Saint-Moritz",
+   "langues": [
+    "fr",
+    "it",
+    "es"
+   ],
+   "quoi": "station"
+  },
+  {
+   "mot": "Gotthardtunnel",
+   "langues": [
+    "de"
+   ],
+   "quoi": "tunnel"
+  },
+  {
+   "mot": "Jungfraujoch",
+   "langues": [
+    "*"
+   ],
+   "quoi": "col"
+  },
+  {
+   "mot": "FINMA",
+   "langues": [
+    "*"
+   ],
+   "quoi": "autorité des marchés"
+  },
+  {
+   "mot": "Swissmedic",
+   "langues": [
+    "*"
+   ],
+   "quoi": "autorité des médicaments"
+  },
+  {
+   "mot": "fedpol",
+   "langues": [
+    "de",
+    "fr",
+    "it"
+   ],
+   "quoi": "police fédérale"
+  },
+  {
+   "mot": "Swiss National Bank",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Banque nationale suisse",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Schweizerische Nationalbank",
+   "langues": [
+    "de"
+   ],
+   "quoi": "banque centrale"
+  },
+  {
+   "mot": "Nestlé",
+   "langues": [
+    "*"
+   ],
+   "quoi": "première entreprise alimentaire"
+  },
+  {
+   "mot": "Novartis",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise pharmaceutique"
+  },
+  {
+   "mot": "Credit Suisse",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque"
+  },
+  {
+   "mot": "Glencore",
+   "langues": [
+    "*"
+   ],
+   "quoi": "négociant établi en Suisse"
+  },
+  {
+   "mot": "Hoffmann-La Roche",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise pharmaceutique"
+  },
+  {
+   "mot": "SRG SSR",
+   "langues": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "quoi": "audiovisuel public"
+  },
+  {
+   "mot": "Цюрихе",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville, forme déclinée"
+  },
+  {
+   "mot": "Женевском озере",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "lac Léman"
   }
  ],
  "metonymes": [

@@ -1,47 +1,236 @@
-{"code": "KY", "titres": [
-  {"t": "Cayman Islands premier survives no-confidence motion", "l": "en", "r": "oui"},
-  {"t": "George Town dump fire revives calls to cap Mount Trashmore", "l": "en", "r": "oui"},
-  {"t": "Caymanians face cost of living squeeze as work permit rules tighten", "l": "en", "r": "oui"},
-  {"t": "George Town cruise port project returns to referendum debate", "l": "en", "r": "oui"},
-  {"t": "Cayman removed from anti-money laundering watch list", "l": "en", "r": "oui"},
-  {"t": "Brac residents to get new dialysis unit at Faith Hospital", "l": "en", "r": "oui"},
-  {"t": "West Bay shootings prompt police curfew", "l": "en", "r": "oui"},
-  {"t": "CIMA fines George Town fund administrator", "l": "en", "r": "oui"},
-  {"t": "Islas Caimán endurece las reglas para los fondos de criptomonedas", "l": "es", "r": "oui"},
-  {"t": "George Town deporta a balseros cubanos interceptados frente a Seven Mile", "l": "es", "r": "oui"},
-  {"t": "Les îles Caïmans acceptent un registre des bénéficiaires des sociétés", "l": "fr", "r": "oui"},
-  {"t": "Aux Caïmans, George Town refuse l'impôt sur les sociétés", "l": "fr", "r": "oui"},
-  {"t": "Kaimaninseln verschärfen Aufsicht über Hedgefonds", "l": "de", "r": "oui"},
-  {"t": "Karibisches Steuerparadies: George Town plant Mietendeckel", "l": "de", "r": "oui"},
-  {"t": "George Town apre ai dati sui conti offshore dopo le pressioni di Londra", "l": "it", "r": "oui"},
-  {"t": "Ilhas Cayman prometem mais transparência a investidores", "l": "pt", "r": "oui"},
-  {"t": "开曼群岛修订公司法，中资上市架构受关注", "l": "zh", "r": "oui"},
-  {"t": "ケイマン諸島、暗号資産事業者に免許制導入", "l": "ja", "r": "oui"},
-  {"t": "Каймановы острова раскроют владельцев компаний", "l": "ru", "r": "oui"},
-  {"t": "جزر كايمان تشدد الرقابة على صناديق الاستثمار", "l": "ar", "r": "oui"},
-  {"t": "Kaaimaneilanden beloven openheid over brievenbusfirma's", "l": "nl", "r": "oui"},
-  {"t": "케이맨제도, 가상자산 펀드 규제 강화", "l": "ko", "r": "oui"},
-  {"t": "Cayman swimmer breaks regional record", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Stingray City and beyond: a first-timer's guide to Grand Cayman", "l": "en", "r": "a_part", "p": "voyage"},
-  {"t": "Cayman Cookout draws star chefs to Seven Mile Beach", "l": "en", "r": "a_part", "p": "cuisine"},
-  {"t": "Plongée aux Caïmans : le mur de Bloody Bay fait rêver", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "El festival de piratas de George Town llena las calles de Gran Caimán", "l": "es", "r": "a_part", "p": "culture"},
-  {"t": "Caymans: Blauer Leguan legt sich auf Golfplatz schlafen", "l": "de", "r": "a_part", "p": "fait divers"},
-  {"t": "Porsche recalls 718 Cayman over fuel leak risk", "l": "en", "r": "non", "p": "modèle de voiture"},
-  {"t": "Porsche stellt die Produktion des Cayman ein", "l": "de", "r": "non", "p": "modèle de voiture"},
-  {"t": "Un caimán aparece en una piscina de Corrientes", "l": "es", "r": "non", "p": "l'animal, en Argentine"},
-  {"t": "Un caïman découvert dans un appartement de Roubaix", "l": "fr", "r": "non", "p": "l'animal"},
-  {"t": "Jacaré ou caimão? Biólogos explicam as diferenças no Pantanal", "l": "pt", "r": "non", "p": "l'animal"},
-  {"t": "George Town heritage shophouses win UNESCO praise in Penang", "l": "en", "r": "non", "p": "George Town en Malaisie"},
-  {"t": "Georgetown students protest tuition hike", "l": "en", "r": "non", "p": "université de Washington"},
-  {"t": "Georgetown y Caracas vuelven a chocar por el Esequibo", "l": "es", "r": "non", "p": "Georgetown, capitale du Guyana"},
-  {"t": "Caimano, il film che torna al cinema in versione restaurata", "l": "it", "r": "non", "p": "titre de film"},
-  {"t": "Les Caïmans de Mazamet renversent le leader en Fédérale 3", "l": "fr", "r": "non", "p": "surnom d'une équipe"},
-  {"t": "Cayman Court residents in Southampton complain of damp", "l": "en", "r": "non", "p": "immeuble en Angleterre"},
-  {"t": "Caymus Vineyards reports smaller Napa harvest", "l": "en", "r": "non", "p": "domaine viticole au nom ressemblant"},
-  {"t": "Каймановая черепаха найдена в пруду в Подмосковье", "l": "ru", "r": "non", "p": "animal en Russie"},
-  {"t": "Kaaiman uit Antwerpse zoo verhuist naar Frankrijk", "l": "nl", "r": "non", "p": "l'animal"},
-  {"t": "Cayman Drive residents in Orlando fight parking fines", "l": "en", "r": "non", "p": "nom de rue aux États-Unis"},
-  {"t": "广州男子饲养凯门鳄被警方查获", "l": "zh", "r": "non", "p": "凯门鳄, le caïman"},
-  {"t": "Kaiman im Baggersee? Feuerwehr in Neuss gibt Entwarnung", "l": "de", "r": "non", "p": "l'animal en Allemagne"}
-]}
+{
+ "code": "KY",
+ "titres": [
+  {
+   "t": "Offshore crypto exchanges face new licensing rules from George Town",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "George Town government rejects London's call for public company registry",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Grand Cayman cost of living sparks calls for higher minimum wage",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Premier in George Town survives confidence vote amid cruise port dispute",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Las Islas Caimán salen de la lista gris contra el lavado de dinero",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Gran Caimán endurece los permisos de trabajo para extranjeros",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "George Town, paradis des fonds spéculatifs, sommé de plus de transparence par Londres",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Un ouragan frappe de plein fouet Grand Cayman et coupe l'électricité",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Cayman Islands führen Mindeststeuer-Debatte mit der OECD",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Hedgefonds mit Sitz in George Town verwalten Rekordsummen",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Ilhas Cayman aceitam trocar dados bancários com Brasília",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Ilhas Cayman aprovam lei que abre os dados das empresas de fachada",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Isole Cayman, il governo blocca le nuove licenze immobiliari",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Kaaimaneilanden beloven openheid over eigenaren van brievenbusfirma's",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Каймановы острова ужесточают контроль за криптофондами",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "开曼群岛经济实质法收紧，多家中资企业重组架构",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "ケイマン諸島の投資ファンド、監督当局が規制強化",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "케이맨제도, 가상자산 업체 등록 의무화",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "جزر كايمان تشدد قواعد مكافحة غسل الأموال",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Cuban migrants' boats strain shelter on the Brac, George Town says",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "CIMA, the George Town watchdog, freezes insurer's assets",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Capturan un caimán de tres metros en el patio de una escuela",
+   "l": "es",
+   "r": "non",
+   "p": "l'animal"
+  },
+  {
+   "t": "Caimanes invaden canales de Tampico tras las lluvias",
+   "l": "es",
+   "r": "non",
+   "p": "l'animal"
+  },
+  {
+   "t": "Guyane : le caïman noir, prédateur protégé, fait son retour",
+   "l": "fr",
+   "r": "non",
+   "p": "l'animal"
+  },
+  {
+   "t": "Kaiman im Badesee gesichtet, Polizei sperrt Ufer",
+   "l": "de",
+   "r": "non",
+   "p": "l'animal"
+  },
+  {
+   "t": "Porsche to replace the Cayman with an electric coupe",
+   "l": "en",
+   "r": "non",
+   "p": "la voiture Porsche"
+  },
+  {
+   "t": "Gebrauchtwagentest: Wie zuverlässig ist der Porsche Cayman",
+   "l": "de",
+   "r": "non",
+   "p": "la voiture"
+  },
+  {
+   "t": "Nuova Porsche Cayman, ecco i primi dettagli",
+   "l": "it",
+   "r": "non",
+   "p": "la voiture"
+  },
+  {
+   "t": "Caimanera estrena malecón junto a la bahía de Guantánamo",
+   "l": "es",
+   "r": "non",
+   "p": "Caimanera, Cuba"
+  },
+  {
+   "t": "Caiman do Pantanal vira refúgio para onças",
+   "l": "pt",
+   "r": "non",
+   "p": "Caiman, domaine au Brésil"
+  },
+  {
+   "t": "George Town heritage shophouses face rising rents, Penang council says",
+   "l": "en",
+   "r": "non",
+   "p": "George Town en Malaisie"
+  },
+  {
+   "t": "Banjir kilat di George Town, jalan utama ditutup",
+   "l": "ms",
+   "r": "non",
+   "p": "George Town, Penang"
+  },
+  {
+   "t": "Georgetown, Guyana's capital, upgrades sea wall",
+   "l": "en",
+   "r": "non",
+   "p": "Georgetown, Guyana"
+  },
+  {
+   "t": "Jamaica and Cuba sign maritime search agreement",
+   "l": "en",
+   "r": "non",
+   "p": "voisins des Caraïbes"
+  },
+  {
+   "t": "Les îles Vierges britanniques sous tutelle ? Londres hésite",
+   "l": "fr",
+   "r": "non",
+   "p": "un autre territoire offshore"
+  },
+  {
+   "t": "El caimán barbudo, la revista cultural cubana, celebra aniversario",
+   "l": "es",
+   "r": "non",
+   "p": "revue cubaine"
+  },
+  {
+   "t": "海关查获走私凯门鳄幼体",
+   "l": "zh",
+   "r": "non",
+   "p": "凯门鳄, le caïman"
+  },
+  {
+   "t": "Cayman swimmer breaks regional record at Caribbean championships",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Stingray City: why Grand Cayman still charms families",
+   "l": "en",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Aux îles Caïmans, la conque se cuisine en ragoût",
+   "l": "fr",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Islas Caimán celebra su festival de los piratas",
+   "l": "es",
+   "r": "a_part",
+   "p": "fête"
+  },
+  {
+   "t": "Taucher vor Little Cayman von Hai verletzt",
+   "l": "de",
+   "r": "a_part",
+   "p": "fait divers"
+  }
+ ]
+}

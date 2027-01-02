@@ -1,43 +1,236 @@
-{"code": "CF", "titres": [
-  {"t": "Bangui annonce le recensement des électeurs avant les législatives", "l": "fr", "r": "oui"},
-  {"t": "À Birao, l'afflux de réfugiés soudanais fait craindre une crise alimentaire", "l": "fr", "r": "oui"},
-  {"t": "Centrafrique : l'Assemblée nationale adopte la loi sur les mines", "l": "fr", "r": "oui"},
-  {"t": "Les mercenaires russes renforcent leur présence autour de Bambari", "l": "fr", "r": "oui"},
-  {"t": "UN extends MINUSCA mandate for another year", "l": "en", "r": "oui"},
-  {"t": "Armed group attacks gold mining village in Central African Republic", "l": "en", "r": "oui"},
-  {"t": "Bangui court sentences former militia leader for war crimes", "l": "en", "r": "oui"},
-  {"t": "Sécurité : un couvre-feu instauré à Ndélé après des affrontements", "l": "fr", "r": "oui"},
-  {"t": "В Банги открыли новый центр подготовки центральноафриканских военных", "l": "ru", "r": "oui"},
-  {"t": "ЦАР и Россия договорились о поставках топлива", "l": "ru", "r": "oui"},
-  {"t": "أفريقيا الوسطى تغلق معبراً حدودياً مع السودان بعد هجمات مسلحة", "l": "ar", "r": "oui"},
-  {"t": "Zentralafrikanische Republik: Hilfswerke warnen vor Hunger im Osten", "l": "de", "r": "oui"},
-  {"t": "La República Centroafricana desarma a dos de los grupos rebeldes", "l": "es", "r": "oui"},
-  {"t": "Militares portugueses na República Centro-Africana respondem a ataque em Bouar", "l": "pt", "r": "oui"},
-  {"t": "Centrafrica, ucciso un operatore umanitario nei pressi di Paoua", "l": "it", "r": "oui"},
-  {"t": "中非共和国金矿发生袭击事件 中使馆提醒注意安全", "l": "zh", "r": "oui"},
-  {"t": "Berbérati privée d'électricité depuis trois semaines", "l": "fr", "r": "oui"},
-  {"t": "Le barrage de Boali remis en service après des mois de travaux", "l": "fr", "r": "oui"},
-  {"t": "Wanajeshi wa Rwanda waendelea kulinda amani Jamhuri ya Afrika ya Kati", "l": "sw", "r": "oui"},
-  {"t": "Orta Afrika Cumhuriyeti'nde devlet başkanlığı seçimi tartışması", "l": "tr", "r": "oui"},
-  {"t": "Ingabo z'u Rwanda ziri muri Santarafurika zahawe imidari", "l": "rw", "r": "oui"},
-  {"t": "Les Fauves centrafricains qualifiés pour l'Afrobasket", "l": "fr", "r": "a_part", "p": "basket"},
-  {"t": "À Bangui, le pari d'un festival de danse au bord de l'Oubangui", "l": "fr", "r": "a_part", "p": "culture"},
-  {"t": "Central African Republic women stun hosts in volleyball opener", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "La chenille, délice de saison sur les marchés de Bangui", "l": "fr", "r": "a_part", "p": "cuisine"},
-  {"t": "El canto polifónico de los pigmeos aka de Centroáfrica, en un documental", "l": "es", "r": "a_part", "p": "culture"},
-  {"t": "Bangui windmills sa Ilocos Norte, muling dinagsa ng mga turista", "l": "tl", "r": "non", "p": "Bangui, ville des Philippines"},
-  {"t": "Typhoon damages three turbines at Bangui wind farm in northern Philippines", "l": "en", "r": "non", "p": "Bangui des Philippines"},
-  {"t": "Mayor ng Bangui, namahagi ng binhi sa mga magsasaka", "l": "tl", "r": "non", "p": "municipalité philippine"},
-  {"t": "Marseille : la rue de Bangui fermée trois semaines pour travaux", "l": "fr", "r": "non", "p": "nom de rue"},
-  {"t": "Equatorial Guinea unveils new capital city plan in the heart of central Africa", "l": "en", "r": "non", "p": "Guinée équatoriale"},
-  {"t": "En RDC, le Nord-Ubangi réclame une route vers Gbadolite", "l": "fr", "r": "non", "p": "province congolaise"},
-  {"t": "Brazzaville inaugure un nouveau port sur le Congo", "l": "fr", "r": "non", "p": "voisin congolais"},
-  {"t": "Rc auto, in Italia i premi aumentano ancora: le province più care", "l": "it", "r": "non", "p": "RCA, assurance auto"},
-  {"t": "RCA Records signs teenage singer after viral hit", "l": "en", "r": "non", "p": "RCA, maison de disques"},
-  {"t": "Car bomb kills five in central African town in eastern Congo", "l": "en", "r": "non", "p": "car et Afrique centrale, mais au Congo"},
-  {"t": "Equipos de Guinea Ecuatorial y Chad disputan la Copa de África Central", "l": "es", "r": "non", "p": "région, sans la Centrafrique"},
-  {"t": "Le Tchad ferme ses frontières avec la Libye", "l": "fr", "r": "non", "p": "voisin tchadien"},
-  {"t": "Zentralafrika: Gabun verbietet den Export von Rohholz", "l": "de", "r": "non", "p": "région, parle du Gabon"},
-  {"t": "Bria launches new line of oat-based cheeses in US stores", "l": "en", "r": "non", "p": "marque ou prénom Bria"},
-  {"t": "La République dominicaine annonce un plan contre les coupures d'eau", "l": "fr", "r": "non", "p": "autre « République »"}
-]}
+{
+ "code": "CF",
+ "titres": [
+  {
+   "t": "Centrafrique : le gouvernement annonce une hausse du prix des carburants",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "À Bangui, l'opposition rejette le calendrier électoral",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Bangui réclame la levée des dernières restrictions sur les diamants",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Dans la Vakaga, des milliers de civils fuient les attaques de groupes armés",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Central African Republic rebels attack mining town, dozens dead",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "UN extends peacekeeping mission in Bangui for another year",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Bangui court sentences militia commanders for war crimes",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "La República Centroafricana aprueba una criptomoneda estatal polémica",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Bangui firma un acuerdo de seguridad con Moscú",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "República Centro-Africana: forças de paz portuguesas reforçam patrulhas",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Governo centro-africano pede ajuda contra surto de varíola dos macacos",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Власти ЦАР обсуждают с Москвой открытие военной базы",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "В Банги открыли мемориал российским инструкторам и объявили о новых контрактах",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "أفريقيا الوسطى تغلق معبرا حدوديا مع السودان",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "نزوح آلاف اللاجئين من بانغي إلى تشاد",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Zentralafrikanische Republik: Hilfswerke warnen vor Hungerkrise",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "中非共和国政府与中资矿企就金矿开采发生纠纷",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Jamhuri ya Afrika ya Kati yaomba msaada wa dharura baada ya mafuriko",
+   "l": "sw",
+   "r": "oui"
+  },
+  {
+   "t": "Centrafrica, missionari denunciano violenze contro i civili a Bossangoa",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Les réfugiés centrafricains rentrent du Cameroun au compte-gouttes",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Central African president visits Kigali to sign farming deal",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Bangui wind farm in Ilocos Norte shuts turbines ahead of typhoon",
+   "l": "en",
+   "r": "non",
+   "p": "Bangui, aux Philippines"
+  },
+  {
+   "t": "Central African states agree on common passport at summit in Yaounde",
+   "l": "en",
+   "r": "non",
+   "p": "la région Afrique centrale"
+  },
+  {
+   "t": "Le franc CFA d'Afrique centrale au cœur des débats à Libreville",
+   "l": "fr",
+   "r": "non",
+   "p": "la zone monétaire, pas le pays"
+  },
+  {
+   "t": "République dominicaine : le gouvernement renforce la frontière avec Haïti",
+   "l": "fr",
+   "r": "non",
+   "p": "autre République"
+  },
+  {
+   "t": "South African court blocks coal mine near protected wetland",
+   "l": "en",
+   "r": "non",
+   "p": "Afrique du Sud"
+  },
+  {
+   "t": "Centroamérica se prepara para una temporada de huracanes intensa",
+   "l": "es",
+   "r": "non",
+   "p": "Amérique centrale"
+  },
+  {
+   "t": "Central African Federation archives opened to historians in Harare",
+   "l": "en",
+   "r": "non",
+   "p": "ancienne fédération de Rhodésie"
+  },
+  {
+   "t": "RDC : la crue de l'Oubangui inonde des quartiers de Gbadolite",
+   "l": "fr",
+   "r": "non",
+   "p": "le fleuve côté congolais"
+  },
+  {
+   "t": "Zentralafrikanischer Graben: Forscher messen neue Erdbewegungen in Tansania",
+   "l": "de",
+   "r": "non",
+   "p": "terme géologique"
+  },
+  {
+   "t": "República Checa aprova novo pacote de defesa",
+   "l": "pt",
+   "r": "non",
+   "p": "autre République"
+  },
+  {
+   "t": "Как жил царь: в архивах нашли меню придворных обедов",
+   "l": "ru",
+   "r": "non",
+   "p": "царь, le tsar, proche du sigle russe du pays"
+  },
+  {
+   "t": "Paris : la place de la République rouvre au centre de la capitale",
+   "l": "fr",
+   "r": "non",
+   "p": "mots République et centre"
+  },
+  {
+   "t": "دول وسط أفريقيا تبحث خطة مشتركة لحماية الغابات في برازافيل",
+   "l": "ar",
+   "r": "non",
+   "p": "la région"
+  },
+  {
+   "t": "Central Africa rainforest loses less cover than feared, Congo basin study says",
+   "l": "en",
+   "r": "non",
+   "p": "la région"
+  },
+  {
+   "t": "中非合作论坛在北京闭幕，多国签署贸易协议",
+   "l": "zh",
+   "r": "non",
+   "p": "中非 désigne ici la Chine et l'Afrique"
+  },
+  {
+   "t": "Tchad : N'Djamena ferme ses écoles à cause de la canicule",
+   "l": "fr",
+   "r": "non",
+   "p": "le pays voisin"
+  },
+  {
+   "t": "Afrobasket : les Fauves de Centrafrique battent le Mali au buzzer",
+   "l": "fr",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Central African Republic midfielder signs for Belgian second-tier club",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "À Bruxelles, une exposition célèbre la musique des Aka de Centrafrique",
+   "l": "fr",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Un fotógrafo español retrata a los gorilas de Dzanga-Sangha, en Centroáfrica",
+   "l": "es",
+   "r": "a_part",
+   "p": "voyage et nature"
+  },
+  {
+   "t": "Deutscher Tourist in der Zentralafrikanischen Republik von Elefanten verletzt",
+   "l": "de",
+   "r": "a_part",
+   "p": "fait divers"
+  }
+ ]
+}

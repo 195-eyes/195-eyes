@@ -77,7 +77,7 @@ def ranger(c: dict, reponses: dict, erreur: float) -> tuple[dict, dict[str, int]
 
 
 def juger(xs: list[dict], modele, fin: float) -> list[list]:
-    reponses = modele.suites([[(n, x | {"resume": ""}, [x["pays"]])] for n, x in enumerate(xs)], fin, lambda m, a, pays, case: m.voter(a, pays, case), cases=1)
+    reponses = modele.suites([[(n, x | {"resume": ""}, [x["pays"]])] for n, x in enumerate(xs)], fin, lambda m, a, pays, case: m.voter(a, pays, case, tous=True), cases=1)  # sa sûreté a été mesurée avec tous les pièges
     return [[xs[n]["id"], pays, v[0]] for (n, pays), v in sorted(reponses.items()) if v is not None]
 
 

@@ -1,43 +1,236 @@
-{"code": "ME", "titres": [
-  {"t": "Скупштина у Подгорици усвојила буџет за наредну годину", "l": "sr", "r": "oui"},
-  {"t": "Подгорица и Брисел затворили још два преговарачка поглавља", "l": "sr", "r": "oui"},
-  {"t": "Црна Гора подиже минималну плату", "l": "sr", "r": "oui"},
-  {"t": "Никшић без воде трећи дан заредом", "l": "sr", "r": "oui"},
-  {"t": "Crnogorska policija zaplijenila dvije tone kokaina u luci Bar", "l": "hr", "r": "oui"},
-  {"t": "Vlada u Podgorici najavila novu dionicu autoputa", "l": "bs", "r": "oui"},
-  {"t": "Mali i Zi mbyll negociatat për dy kapituj me BE-në", "l": "sq", "r": "oui"},
-  {"t": "Ulqin, banorët protestojnë kundër ndërtimeve në Plazhën e Madhe", "l": "sq", "r": "oui"},
-  {"t": "Montenegro edges closer to EU membership", "l": "en", "r": "oui"},
-  {"t": "Podgorica court orders extradition of crypto fugitive", "l": "en", "r": "oui"},
-  {"t": "Montenegro will 2028 der Europäischen Union beitreten", "l": "de", "r": "oui"},
-  {"t": "Le Monténégro relève l'âge de départ à la retraite", "l": "fr", "r": "oui"},
-  {"t": "Podgorica rembourse par anticipation une partie de sa dette chinoise", "l": "fr", "r": "oui"},
-  {"t": "Montenegro, accordo con l'Italia sul cavo elettrico sottomarino", "l": "it", "r": "oui"},
-  {"t": "Черногория вводит визы для россиян", "l": "ru", "r": "oui"},
-  {"t": "Karadağ hükümeti yabancılara mülk satışını sınırlıyor", "l": "tr", "r": "oui"},
-  {"t": "Το Μαυροβούνιο κλείνει νέα κεφάλαια στις ενταξιακές διαπραγματεύσεις", "l": "el", "r": "oui"},
-  {"t": "黑山南北高速公路二期工程启动", "l": "zh", "r": "oui"},
-  {"t": "Montenegro, a un paso de convertirse en el socio 28 de la UE", "l": "es", "r": "oui"},
-  {"t": "Котор уводи ограничење за крузере због гужви", "l": "sr", "r": "oui"},
-  {"t": "Črna gora zaostruje pogoje za delo tujcev", "l": "sl", "r": "oui"},
-  {"t": "Ватерполисти Црне Горе у полуфиналу Европског првенства", "l": "sr", "r": "a_part", "p": "water-polo"},
-  {"t": "Kotor Bay by kayak: a slow week on the Adriatic", "l": "en", "r": "a_part", "p": "voyage"},
-  {"t": "Njeguški pršut i sir: okusi Crne Gore", "l": "hr", "r": "a_part", "p": "cuisine"},
-  {"t": "Budva: Popstar lockt Zehntausende an den Strand", "l": "de", "r": "a_part", "p": "spectacle"},
-  {"t": "Il Montenegro ferma l'Italbasket a Podgorica", "l": "it", "r": "a_part", "p": "basket"},
-  {"t": "Amaro Montenegro, campagna pubblicitaria affidata a una nuova agenzia", "l": "it", "r": "non", "p": "liqueur italienne"},
-  {"t": "Montenegro, no Rio Grande do Sul, decreta emergência após granizo", "l": "pt", "r": "non", "p": "ville brésilienne"},
-  {"t": "Montenegro, en el Quindío, celebra sus fiestas aniversarias con desfile de yipaos", "l": "es", "r": "non", "p": "ville colombienne"},
-  {"t": "Autoridades del Quindío cierran la vía entre Armenia y Montenegro por derrumbe", "l": "es", "r": "non", "p": "ville colombienne"},
-  {"t": "Black Mountains rescue team called out twice in one night", "l": "en", "r": "non", "p": "montagnes du pays de Galles"},
-  {"t": "Black Mountain, North Carolina reopens library after floods", "l": "en", "r": "non", "p": "ville des États-Unis"},
-  {"t": "Жителите на Скопска Црна Гора бараат подобар пат", "l": "mk", "r": "non", "p": "massif de Macédoine du Nord"},
-  {"t": "La Montagne Noire privée d'électricité après la tempête", "l": "fr", "r": "non", "p": "massif du sud de la France"},
-  {"t": "Schwarzwald: Gemeinden streiten über Windräder", "l": "de", "r": "non", "p": "Forêt-Noire"},
-  {"t": "Serbia's parliament debates lithium mining ban", "l": "en", "r": "non", "p": "voisin serbe"},
-  {"t": "Mali i Dajtit, rinis funksionimi i teleferikut", "l": "sq", "r": "non", "p": "« mal », montagne près de Tirana"},
-  {"t": "Karadağ'ın eteklerindeki Karaman köylerinde don vurdu", "l": "tr", "r": "non", "p": "Karadağ, montagne turque"},
-  {"t": "El Monte Negro de Puerto Rico suma un sendero señalizado", "l": "es", "r": "non", "p": "relief local"},
-  {"t": "Czarnogórska 12: mieszkańcy kamienicy w Łodzi bez ogrzewania", "l": "pl", "r": "non", "p": "nom de rue"},
-  {"t": "Monte Carlo casino reports record winnings", "l": "en", "r": "non", "p": "Monaco, nom ressemblant"}
-]}
+{
+ "code": "ME",
+ "titres": [
+  {
+   "t": "Montenegro closes another chapter in EU accession talks",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Podgorica court jails former top judge for abuse of office",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Montenegrin police seize record cocaine shipment at port of Bar",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Crna Gora uvodi vize za državljane više zemalja",
+   "l": "sr",
+   "r": "oui"
+  },
+  {
+   "t": "Podgorica i Beograd ponovo u diplomatskom sporu zbog rezolucije",
+   "l": "sr",
+   "r": "oui"
+  },
+  {
+   "t": "Crnogorska vlada najavila povećanje penzija",
+   "l": "sr",
+   "r": "oui"
+  },
+  {
+   "t": "Crna Gora i Hrvatska ne mogu se dogovoriti oko Prevlake",
+   "l": "hr",
+   "r": "oui"
+  },
+  {
+   "t": "Nikšićka željezara ponovno pred stečajem, radnici prosvjeduju",
+   "l": "hr",
+   "r": "oui"
+  },
+  {
+   "t": "Poplave u Kolašinu odsjekle desetine sela",
+   "l": "bs",
+   "r": "oui"
+  },
+  {
+   "t": "Mali i Zi hap rrugën e re drejt kufirit me Shqipërinë",
+   "l": "sq",
+   "r": "oui"
+  },
+  {
+   "t": "Podgorica njeh të drejtat e reja gjuhësore për shqiptarët në Ulqin",
+   "l": "sq",
+   "r": "oui"
+  },
+  {
+   "t": "Montenegro, firmata l'intesa per il secondo cavo elettrico sottomarino",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Podgorica cerca investitori per completare l'autostrada verso la Serbia",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Le Monténégro, candidat le plus avancé, espère rejoindre l'Union européenne",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Montenegro will bis Jahresende alle EU-Kapitel abschließen",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Waldbrände an der montenegrinischen Küste: Dörfer evakuiert",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Podgorica extradita a un empresario buscado por fraude con criptomonedas",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Черногория отменяет безвизовый режим для россиян",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Το Μαυροβούνιο ζητεί στήριξη της Ελλάδας για την ένταξη στην ΕΕ",
+   "l": "el",
+   "r": "oui"
+  },
+  {
+   "t": "黑山政府提前偿还高速公路贷款",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Črna gora zvišuje davke na turistične nastanitve",
+   "l": "sl",
+   "r": "oui"
+  },
+  {
+   "t": "Concejales de Montenegro, en el Quindío, denuncian cortes de agua",
+   "l": "es",
+   "r": "non",
+   "p": "ville de Colombie"
+  },
+  {
+   "t": "Prefeitura de Montenegro, no Rio Grande do Sul, decreta emergência por enchente",
+   "l": "pt",
+   "r": "non",
+   "p": "ville du Brésil"
+  },
+  {
+   "t": "Montenegro, no Ceará, inaugura posto de saúde",
+   "l": "pt",
+   "r": "non",
+   "p": "localité du Brésil"
+  },
+  {
+   "t": "Câmara de Montenegro, no sul do Brasil, vota novo plano de mobilidade",
+   "l": "pt",
+   "r": "non",
+   "p": "ville du Brésil"
+  },
+  {
+   "t": "Muere en Bogotá el ladrón apodado «Montenegro» tras una persecución",
+   "l": "es",
+   "r": "non",
+   "p": "surnom"
+  },
+  {
+   "t": "Black Mountain residents in North Carolina rebuild after floods",
+   "l": "en",
+   "r": "non",
+   "p": "Black Mountain, ville américaine"
+  },
+  {
+   "t": "Nero Wolfe, detective from Montenegro, returns in a new stage play in Boston",
+   "l": "en",
+   "r": "non",
+   "p": "personnage de fiction, la pièce est à Boston"
+  },
+  {
+   "t": "La Montagne Noire privée d'eau : les maires du Tarn s'alarment",
+   "l": "fr",
+   "r": "non",
+   "p": "massif français"
+  },
+  {
+   "t": "Schwarzwald: Bürgerwehr am Schwarzenberg geplant",
+   "l": "de",
+   "r": "non",
+   "p": "montagne au nom proche"
+  },
+  {
+   "t": "Mali i Dajtit, teleferiku mbyllet për riparime",
+   "l": "sq",
+   "r": "non",
+   "p": "« mali » signifie montagne, massif albanais"
+  },
+  {
+   "t": "Amaro Montenegro, il gruppo bolognese chiude l'anno in crescita",
+   "l": "it",
+   "r": "non",
+   "p": "liqueur italienne"
+  },
+  {
+   "t": "Napoli, l'hotel Montenegro chiude dopo mezzo secolo",
+   "l": "it",
+   "r": "non",
+   "p": "nom d'un hôtel à Naples"
+  },
+  {
+   "t": "Crni vrh: protest meštana zbog vetroparka kod Žagubice",
+   "l": "sr",
+   "r": "non",
+   "p": "montagne de Serbie"
+  },
+  {
+   "t": "Serbia announces early elections amid student protests",
+   "l": "en",
+   "r": "non",
+   "p": "pays voisin"
+  },
+  {
+   "t": "Negroni of Montenegro? Amsterdamse bars kiezen hun favoriete bittertje",
+   "l": "nl",
+   "r": "non",
+   "p": "liqueur"
+  },
+  {
+   "t": "Горы Черногорье на Колыме: золотодобытчики увеличили выработку",
+   "l": "ru",
+   "r": "non",
+   "p": "lieu russe au nom proche"
+  },
+  {
+   "t": "Montenegro reach water polo final after penalty shootout",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Urlaub in Montenegro: Die schönsten Buchten rund um Kotor",
+   "l": "de",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "À Cetinje, un festival d'art investit les anciennes ambassades",
+   "l": "fr",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Budva, turista italiano ferito in una lite in discoteca",
+   "l": "it",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Njeguški pršut osvojio nagradu na sajmu hrane",
+   "l": "sr",
+   "r": "a_part",
+   "p": "cuisine"
+  }
+ ]
+}

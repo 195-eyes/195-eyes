@@ -126,6 +126,69 @@
     "*"
    ],
    "quoi": "résidence du chef de l'État et bière locale"
+  },
+  {
+   "mot": "Savaiʻi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île, péninsule et villages"
+  },
+  {
+   "mot": "Mulinuʻu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île, péninsule et villages"
+  },
+  {
+   "mot": "Vaitele",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île, péninsule et villages"
+  },
+  {
+   "mot": "Lalomanu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île, péninsule et villages"
+  },
+  {
+   "mot": "Samoa Observer",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal, entreprises, institutions et titre du chef de l'État"
+  },
+  {
+   "mot": "Vodafone Samoa",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal, entreprises, institutions et titre du chef de l'État"
+  },
+  {
+   "mot": "Samoa Tourism Authority",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal, entreprises, institutions et titre du chef de l'État"
+  },
+  {
+   "mot": "Samoa National Provident Fund",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal, entreprises, institutions et titre du chef de l'État"
+  },
+  {
+   "mot": "O le Ao o le Malo",
+   "langues": [
+    "*"
+   ],
+   "quoi": "journal, entreprises, institutions et titre du chef de l'État"
   }
  ],
  "metonymes": [
@@ -330,6 +393,185 @@
     "Samoa government",
     "prime minister",
     "parliament"
+   ]
+  },
+  {
+   "mot": "Samoa Americana",
+   "langues": [
+    "es",
+    "pt"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Samoa Americana",
+    "Pago Pago"
+   ],
+   "garde_si": [
+    "Apia",
+    "Upolu",
+    "Savai'i"
+   ]
+  },
+  {
+   "mot": "Samoa Americane",
+   "langues": [
+    "it"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Samoa Americane",
+    "Pago Pago"
+   ],
+   "garde_si": [
+    "Apia",
+    "Upolu",
+    "Savai'i"
+   ]
+  },
+  {
+   "mot": "Amerikanisch-Samoa",
+   "langues": [
+    "de"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Amerikanisch-Samoa",
+    "Pago Pago"
+   ],
+   "garde_si": [
+    "Apia",
+    "Upolu",
+    "Savai'i"
+   ]
+  },
+  {
+   "mot": "Amerikaans-Samoa",
+   "langues": [
+    "nl"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Amerikaans-Samoa",
+    "Pago Pago"
+   ],
+   "garde_si": [
+    "Apia",
+    "Upolu",
+    "Savai'i"
+   ]
+  },
+  {
+   "mot": "Samoa Amerykańskie",
+   "langues": [
+    "pl"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Samoa Amerykańskie",
+    "Pago Pago"
+   ],
+   "garde_si": [
+    "Apia",
+    "Upolu",
+    "Savai'i"
+   ]
+  },
+  {
+   "mot": "Американское Самоа",
+   "langues": [
+    "ru"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "Американское Самоа",
+    "Паго-Паго"
+   ],
+   "garde_si": [
+    "Апиа"
+   ]
+  },
+  {
+   "mot": "米領サモア",
+   "langues": [
+    "ja"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "米領",
+    "パゴパゴ"
+   ],
+   "garde_si": [
+    "アピア"
+   ]
+  },
+  {
+   "mot": "アメリカ領サモア",
+   "langues": [
+    "ja"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "アメリカ領",
+    "パゴパゴ"
+   ],
+   "garde_si": [
+    "アピア"
+   ]
+  },
+  {
+   "mot": "美属萨摩亚",
+   "langues": [
+    "zh"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "美属",
+    "帕果帕果"
+   ],
+   "garde_si": [
+    "阿皮亚"
+   ]
+  },
+  {
+   "mot": "美屬薩摩亞",
+   "langues": [
+    "zh"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "美屬",
+    "巴哥巴哥"
+   ],
+   "garde_si": [
+    "阿皮亞"
+   ]
+  },
+  {
+   "mot": "아메리칸사모아",
+   "langues": [
+    "ko"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "아메리칸사모아",
+    "파고파고"
+   ],
+   "garde_si": [
+    "아피아"
+   ]
+  },
+  {
+   "mot": "미국령 사모아",
+   "langues": [
+    "ko"
+   ],
+   "sens": "les Samoa américaines, territoire des États-Unis",
+   "ecarte_si": [
+    "미국령",
+    "파고파고"
+   ],
+   "garde_si": [
+    "아피아"
    ]
   }
  ],

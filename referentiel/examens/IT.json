@@ -1,45 +1,236 @@
-{"code": "IT", "titres": [
-  {"t": "Italy passes budget with new levy on bank profits", "l": "en", "r": "oui"},
-  {"t": "Rome court blocks transfer of migrants to Albanian centres", "l": "en", "r": "oui"},
-  {"t": "Stellantis halts Turin assembly line for three weeks", "l": "en", "r": "oui"},
-  {"t": "Il Senato approva in prima lettura la riforma della giustizia", "l": "it", "r": "oui"},
-  {"t": "Alluvione in Emilia-Romagna, migliaia di sfollati", "l": "it", "r": "oui"},
-  {"t": "Palazzo Chigi convoca i sindacati sulle pensioni", "l": "it", "r": "oui"},
-  {"t": "Napoli, sequestrati beni per cento milioni alla camorra", "l": "it", "r": "oui"},
-  {"t": "L'Italie autorise de nouveau le nucléaire", "l": "fr", "r": "oui"},
-  {"t": "Rome et Paris se disputent le contrôle d'un chantier naval", "l": "fr", "r": "oui"},
-  {"t": "Italiens Regierung will Geburtenrate mit Steuerbonus heben", "l": "de", "r": "oui"},
-  {"t": "Lampedusa: Aufnahmelager erneut überfüllt", "l": "de", "r": "oui"},
-  {"t": "Italia endurece las penas contra la ocupación de viviendas", "l": "es", "r": "oui"},
-  {"t": "Itália restringe cidadania por descendência", "l": "pt", "r": "oui"},
-  {"t": "Власти Италии не поддержали отправку войск на Украину", "l": "ru", "r": "oui"},
-  {"t": "意大利宣布退出部分能源补贴计划", "l": "zh", "r": "oui"},
-  {"t": "イタリア中部でマグニチュード5.8の地震", "l": "ja", "r": "oui"},
-  {"t": "إيطاليا توقع اتفاقا مع ليبيا للحد من الهجرة", "l": "ar", "r": "oui"},
-  {"t": "Rim i Zagreb dogovorili granice gospodarskog pojasa", "l": "hr", "r": "oui"},
-  {"t": "Milan prosecutors probe luxury brands over sweatshops", "l": "en", "r": "oui"},
-  {"t": "Etna spuwt as: luchthaven van Catania gesloten", "l": "nl", "r": "oui"},
-  {"t": "Ρώμη: γενική απεργία παραλύει τις συγκοινωνίες", "l": "el", "r": "oui"},
-  {"t": "Sanremo, la finale incorona un cantautore esordiente", "l": "it", "r": "a_part", "p": "culture"},
-  {"t": "Italy edge Ireland in Six Nations thriller", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Week-end aux Cinque Terre : nos bonnes adresses", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "So gelingt die echte Carbonara wie in Rom", "l": "de", "r": "a_part", "p": "cuisine"},
-  {"t": "El ciclista italiano gana la etapa reina en los Dolomitas", "l": "es", "r": "a_part", "p": "sport"},
-  {"t": "Cane resta chiuso in ascensore a Perugia, liberato dai vigili del fuoco", "l": "it", "r": "a_part", "p": "fait divers sans portée"},
-  {"t": "Little Italy street fair returns to Lower Manhattan", "l": "en", "r": "non", "p": "quartier de New York"},
-  {"t": "Italy, Texas, schools close early after water main break", "l": "en", "r": "non", "p": "ville du Texas"},
-  {"t": "Place d'Italie : la mairie du 13e lance les travaux", "l": "fr", "r": "non", "p": "place parisienne"},
-  {"t": "Rome, Georgia, approves new riverside trail", "l": "en", "r": "non", "p": "ville américaine"},
-  {"t": "Venice Beach vendors protest new permit rules", "l": "en", "r": "non", "p": "quartier de Los Angeles"},
-  {"t": "Italia, de 19 años, gana el concurso de talentos de su instituto", "l": "es", "r": "non", "p": "prénom"},
-  {"t": "Bairro Jardim Itália, em Chapecó, fica sem água", "l": "pt", "r": "non", "p": "quartier brésilien"},
-  {"t": "Italian greyhound tops Kennel Club registrations surge", "l": "en", "r": "non", "p": "race de chien"},
-  {"t": "Eiscafé Italia in Castrop-Rauxel schließt nach 40 Jahren", "l": "de", "r": "non", "p": "nom d'un commerce allemand"},
-  {"t": "Italique ou romain : les typographes débattent", "l": "fr", "r": "non", "p": "style d'écriture"},
-  {"t": "La letra itálica vuelve a las portadas de las revistas", "l": "es", "r": "non", "p": "style d'écriture"},
-  {"t": "Romaine lettuce recall widens across Canada", "l": "en", "r": "non", "p": "salade au nom voisin"},
-  {"t": "Итальянский двор в жилом квартале Казани благоустроят", "l": "ru", "r": "non", "p": "nom d'une cour russe"},
-  {"t": "意大利面销量在上海超市翻倍", "l": "zh", "r": "non", "p": "pâtes, un plat"},
-  {"t": "Italiaanse windhond ontsnapt op Schiphol", "l": "nl", "r": "non", "p": "race de chien"},
-  {"t": "مطعم «روما» في القاهرة يحتفل بمرور خمسين عاما", "l": "ar", "r": "non", "p": "nom d'un restaurant"}
-]}
+{
+ "code": "IT",
+ "titres": [
+  {
+   "t": "L'Italie relève l'âge du départ à la retraite",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Italy approves decree to speed up migrant returns",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Italien streitet über die Justizreform",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Italia registra la natalidad más baja de su historia",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Rome réclame à Bruxelles plus de souplesse sur le déficit",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Die Italiener zahlen Europas höchste Stromrechnungen",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Palermo rations water as Sicilian lakes dry up",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Milán limita la circulación de coches por la contaminación",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Italiaanse regering wil weer kerncentrales bouwen",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Italianos vão às urnas em referendo sobre cidadania",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "В Неаполе после подземных толчков эвакуируют жителей",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "意大利政府宣布加征银行利润税",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "إيطاليا توقع اتفاقا جديدا للغاز مع الجزائر",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Rim zaostruje nadzor na meji s Slovenijo",
+   "l": "sl",
+   "r": "oui"
+  },
+  {
+   "t": "Η Ιταλία αυξάνει τις αμυντικές δαπάνες",
+   "l": "el",
+   "r": "oui"
+  },
+  {
+   "t": "Venice raises flood barriers for record number of times",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "La mafia calabraise visée par un vaste coup de filet en Lombardie et à Reggio",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Südtirol: Bozen will Zahl der Urlauberbetten deckeln",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Carmaker in Turin to idle plant and furlough thousands",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Talijanski ribari prosvjeduju protiv novih kvota na Jadranu",
+   "l": "hr",
+   "r": "oui"
+  },
+  {
+   "t": "El Senado italiano aprueba endurecer las penas por feminicidio",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Italy, Texas, water tower gets fresh coat of paint",
+   "l": "en",
+   "r": "non",
+   "p": "ville du Texas"
+  },
+  {
+   "t": "Rome, Georgia, hospital announces layoffs",
+   "l": "en",
+   "r": "non",
+   "p": "ville américaine"
+  },
+  {
+   "t": "Naples, Florida, tops list of priciest retirement towns",
+   "l": "en",
+   "r": "non",
+   "p": "ville de Floride"
+  },
+  {
+   "t": "Venice Beach vendors fight new permit fees",
+   "l": "en",
+   "r": "non",
+   "p": "quartier de Los Angeles"
+  },
+  {
+   "t": "Little Italy festival in Cleveland draws record crowd",
+   "l": "en",
+   "r": "non",
+   "p": "quartier de Cleveland"
+  },
+  {
+   "t": "Protest al romilor din Cluj: comunitatea Roma cere locuințe",
+   "l": "ro",
+   "r": "non",
+   "p": "Roma désigne les Roms"
+  },
+  {
+   "t": "Rome Statute members meet in The Hague to elect new judges",
+   "l": "en",
+   "r": "non",
+   "p": "le Statut de Rome, traité de la Cour pénale"
+  },
+  {
+   "t": "La colonia Roma, en Ciudad de México, se queda sin agua",
+   "l": "es",
+   "r": "non",
+   "p": "quartier de Mexico"
+  },
+  {
+   "t": "Typographie : pourquoi l'italique disparaît des panneaux suisses",
+   "l": "fr",
+   "r": "non",
+   "p": "l'italique, un style de caractères"
+  },
+  {
+   "t": "Lyon rénove son théâtre à l'italienne pour deux saisons",
+   "l": "fr",
+   "r": "non",
+   "p": "type de salle"
+  },
+  {
+   "t": "Is Italian dressing losing ground in American kitchens?",
+   "l": "en",
+   "r": "non",
+   "p": "sauce américaine"
+  },
+  {
+   "t": "Italienisches Windspiel aus Kiel gewinnt Hundeschau",
+   "l": "de",
+   "r": "non",
+   "p": "race de chien"
+  },
+  {
+   "t": "Nova Veneza, em Santa Catarina, abre vagas para professores",
+   "l": "pt",
+   "r": "non",
+   "p": "ville brésilienne"
+  },
+  {
+   "t": "Florence, South Carolina, sheriff seeks public's help",
+   "l": "en",
+   "r": "non",
+   "p": "ville américaine"
+  },
+  {
+   "t": "El Estatuto de Roma de la Corte Penal, a examen: Colombia hace balance",
+   "l": "es",
+   "r": "non",
+   "p": "traité international, sujet colombien"
+  },
+  {
+   "t": "La Venise verte sous surveillance après la crue de la Sèvre niortaise",
+   "l": "fr",
+   "r": "non",
+   "p": "le Marais poitevin"
+  },
+  {
+   "t": "Cyclisme : un Italien s'impose au sommet du Ventoux",
+   "l": "fr",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "The best trattorias in Rome, according to our food writer",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Filmfestspiele Venedig: Jury vergibt den Goldenen Löwen",
+   "l": "de",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Italia arrasa en la final de voleibol femenino",
+   "l": "es",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Nederlandse wandelaar vermist geraakt in de Dolomieten",
+   "l": "nl",
+   "r": "a_part",
+   "p": "fait divers sans portée"
+  }
+ ]
+}

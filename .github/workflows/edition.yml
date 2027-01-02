@@ -1,0 +1,408 @@
+name: Édition
+
+# Toutes les trois heures : lire, trier, traduire, contrôler, assembler. Tout ce qui passe d'une machine à l'autre est chiffré.
+# Une étape qui échoue se relance seule, sans refaire les autres. Si une mise à jour saute, la suivante rattrape ses heures.
+on:
+  schedule:
+    - cron: "7 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      panne:
+        description: "Essai d'une panne : aucune, ou traduction"
+        type: choice
+        options: [aucune, traduction]
+        default: aucune
+
+permissions: {}
+
+concurrency:
+  group: edition
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  lire:
+    name: Lire
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    container: &machine
+      image: ghcr.io/195-eyes/machine@sha256:9cdf22766eca08a6d7f66989dd2363035d57231eb6bfef68e5756a91bb076d36
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      actions: read # reprendre l'état de la dernière mise à jour
+    outputs:
+      faire: ${{ steps.horaire.outputs.faire }}
+      heure: ${{ steps.horaire.outputs.heure }}
+    steps:
+      - &depot
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Reprendre où l'on s'est arrêté
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p travail
+          python3 chaine/edition/passage.py reprendre . etat
+      - id: horaire
+        name: Quelles heures lire
+        run: |
+          bash scripts/donnees.sh prendre
+          # Un état perdu n'oublie pas qui nous a dit non.
+          for f in refus https; do if [ ! -f "travail/$f.json" ] && [ -f "donnees/veille/$f.json" ]; then cp "donnees/veille/$f.json" travail/; fi; done
+          rm -f travail/quarts.json
+          python3 chaine/edition/horaire.py travail/etat.jsonl.gz donnees/veille/compteurs.json a-lire.json
+      - name: GDELT
+        if: steps.horaire.outputs.faire == 'oui'
+        env:
+          DEBUT: ${{ steps.horaire.outputs.debut }}
+          FIN: ${{ steps.horaire.outputs.fin }}
+        run: timeout 600 python3 chaine/collecte/gal.py travail/gal.jsonl.gz "$DEBUT" "$FIN" a-lire.json travail/quarts.json || echo "::warning::GDELT ne répond pas"
+      - name: Les flux des journaux
+        if: steps.horaire.outputs.faire == 'oui'
+        run: |
+          bash scripts/donnees.sh poser
+          timeout 600 python3 chaine/collecte/flux.py lire travail/flux.jsonl.gz || echo "::warning::les flux ne répondent pas"
+      - name: Les journaux qui nous disent non, chacun une fois par jour
+        if: steps.horaire.outputs.faire == 'oui'
+        run: timeout 400 python3 chaine/collecte/refus.py travail/etat.jsonl.gz travail/refus.json --lus travail/gal.jsonl.gz travail/flux.jsonl.gz --minutes 5 || echo "::warning::refus non relus"
+      - name: Les sites que GDELT donne encore en http, une fois par jour
+        if: steps.horaire.outputs.faire == 'oui'
+        run: |
+          bash scripts/donnees.sh poser
+          if [ -f travail/gal.jsonl.gz ] && timeout 300 python3 chaine/collecte/https.py travail/gal.jsonl.gz; then cp referentiel/https.json travail/; else echo "::warning::adresses en http non relues"; fi
+      - name: Nettoyer et ranger
+        if: steps.horaire.outputs.faire == 'oui'
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+        run: |
+          bash scripts/donnees.sh poser
+          [ -f travail/quarts.json ] || echo '[]' > travail/quarts.json
+          for s in gal flux; do [ -f "travail/$s.jsonl.gz" ] || printf '' | gzip > "travail/$s.jsonl.gz"; done
+          python3 chaine/edition/tranche.py travail/tranche.jsonl.gz travail/gal.jsonl.gz travail/flux.jsonl.gz
+          rm travail/gal.jsonl.gz travail/flux.jsonl.gz
+          python3 chaine/edition/passage.py fermer lu.clos travail
+      - if: steps.horaire.outputs.faire == 'oui'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lu
+          path: lu.clos
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+
+  juger:
+    name: Juger (${{ matrix.part }} sur 4)
+    needs: lire
+    if: needs.lire.outputs.faire == 'oui'
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    runs-on: ubuntu-24.04
+    container: *machine
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - *depot
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lu
+      - name: Le second juge
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          PART: ${{ matrix.part }}
+        run: |
+          python3 chaine/modeles.py modeles juge2
+          python3 chaine/edition/passage.py ouvrir . lu.clos
+          python3 chaine/edition/juger.py travail/tranche.jsonl.gz "notes-$PART.json" --modele modeles/juge2 --part "$PART/4" --minutes 25
+          python3 chaine/edition/passage.py fermer "notes-$PART.clos" "notes-$PART.json"
+      # Sans lui, le site continue : il ne compare rien et n'annonce aucune absence.
+      - name: Le sens de chaque titre, pour les événements
+        continue-on-error: true
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          PART: ${{ matrix.part }}
+        run: |
+          python3 chaine/modeles.py modeles evenements
+          python3 chaine/edition/nouvelles.py sens travail/tranche.jsonl.gz "vecteurs-$PART.npz" --modele modeles/evenements --part "$PART/4" --minutes 8
+          python3 chaine/edition/passage.py fermer "vecteurs-$PART.clos" "vecteurs-$PART.npz"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: notes-${{ matrix.part }}
+          path: |
+            notes-${{ matrix.part }}.clos
+            vecteurs-${{ matrix.part }}.clos
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+
+  editer:
+    name: Éditer
+    needs: [lire, juger]
+    runs-on: ubuntu-24.04
+    container: *machine
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read # reprendre la mémoire des événements
+    steps:
+      - *depot
+      - run: bash scripts/donnees.sh prendre
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: "{lu,notes-*}"
+          merge-multiple: true
+      - name: Ouvrir les paquets
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+        run: |
+          shopt -s nullglob
+          python3 chaine/edition/passage.py ouvrir . lu.clos notes-*.clos vecteurs-*.clos
+          echo '{"evenements":[]}' > travail/evenements.json
+      # Une mémoire perdue se refait en vingt-quatre heures pour les événements, en deux jours pour les absences ; d'ici là, le site le dit.
+      - name: Les événements du jour
+        continue-on-error: true
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+          HEURE: ${{ needs.lire.outputs.heure }}
+        run: |
+          shopt -s nullglob
+          mkdir -p memoire
+          bash scripts/donnees.sh poser
+          python3 chaine/edition/passage.py reprendre . nouvelles
+          timeout 420 python3 chaine/edition/nouvelles.py ranger memoire/nouvelles travail/tranche.jsonl.gz travail/evenements.json --heure "$HEURE" --quarts travail/quarts.json --vecteurs vecteurs-?.npz
+          python3 chaine/edition/passage.py fermer nouvelles.clos memoire
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: nouvelles
+          path: nouvelles.clos
+          if-no-files-found: ignore
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+      - name: Ce qui compte, et ce qu'il faut traduire
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          HEURE: ${{ needs.lire.outputs.heure }}
+        run: |
+          bash scripts/donnees.sh poser
+          python3 chaine/edition/editer.py travail/etat.jsonl.gz --tranche travail/tranche.jsonl.gz --notes notes-?.json --heure "$HEURE" --a-traduire a-traduire/titres.jsonl --parts 6 --comptages donnees/comptages --evenements travail/evenements.json --quarts travail/quarts.json
+          rm travail/tranche.jsonl.gz*
+          python3 chaine/edition/passage.py fermer edite.clos travail
+          python3 chaine/edition/passage.py fermer a-traduire.clos a-traduire
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: edite
+          path: edite.clos
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: a-traduire
+          path: a-traduire.clos
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+
+  traduire:
+    name: Relire et traduire (${{ matrix.part }} sur 6)
+    needs: editer
+    if: inputs.panne != 'traduction'
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-24.04-arm
+    container: *machine
+    # Une machine qui échoue ne retient pas les autres : ses titres attendent la prochaine mise à jour.
+    continue-on-error: true
+    timeout-minutes: 20 # six machines, huit fois par jour : douze heures en tout
+    permissions:
+      contents: read
+    steps:
+      - *depot
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: a-traduire
+      # Sept gigaoctets repris huit fois par jour sur six machines : le cache du dépôt ménage l'hébergeur du modèle. L'empreinte est revérifiée.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: modeles/grand
+          key: grand-93567e57a8fe
+      - name: Le troisième juge, puis la traduction et son témoin
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          PART: ${{ matrix.part }}
+        run: |
+          python3 chaine/modeles.py modeles grand petit
+          python3 chaine/edition/passage.py ouvrir . a-traduire.clos
+          python3 chaine/traduction/traduire.py "a-traduire/titres-$PART.jsonl" "traduits-$PART.jsonl" --serveur /opt/llama/llama-server --modele modeles/grand/gemma-4-12b.gguf --temoin modeles/petit/gemma-4-e4b.gguf --minutes 10
+          python3 chaine/edition/passage.py fermer "traduits-$PART.clos" "traduits-$PART.jsonl"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: traduits-${{ matrix.part }}
+          path: traduits-${{ matrix.part }}.clos
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+
+  assembler:
+    name: Assembler
+    needs: [lire, editer, traduire]
+    if: ${{ !cancelled() && needs.editer.result == 'success' }}
+    runs-on: ubuntu-24.04
+    container: *machine
+    timeout-minutes: 60
+    permissions:
+      contents: write # la branche de données : des comptages, jamais un titre
+    steps:
+      - *depot
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: "{edite,a-traduire,traduits-*}"
+          merge-multiple: true
+      # Toutes les machines de traduction ont manqué : ici, les votes seulement. Le site montre les titres dans leur langue, et il le dit.
+      - name: Sans traduction, au moins vérifier
+        continue-on-error: true
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+        run: |
+          shopt -s nullglob
+          deja=(traduits-*.clos)
+          if [ "${#deja[@]}" -gt 0 ]; then exit 0; fi
+          echo "::warning::aucune machine de traduction n'a répondu"
+          python3 chaine/modeles.py modeles grand petit
+          python3 chaine/edition/passage.py ouvrir . a-traduire.clos
+          # Les plus utiles d'abord, comme avant le partage.
+          paste -d '\n' a-traduire/titres-?.jsonl | grep . > votes.jsonl
+          timeout 2000 python3 chaine/traduction/traduire.py votes.jsonl votes-faits.jsonl --serveur /opt/llama/llama-server --modele modeles/grand/gemma-4-12b.gguf --temoin modeles/petit/gemma-4-e4b.gguf --minutes 20 --sans-traduire
+          python3 chaine/edition/passage.py fermer traduits-0.clos votes-faits.jsonl
+      - name: Les comptages des jours d'avant
+        run: bash scripts/donnees.sh prendre
+      - name: L'édition
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          HEURE: ${{ needs.lire.outputs.heure }}
+        run: |
+          shopt -s nullglob
+          python3 chaine/edition/passage.py ouvrir . edite.clos traduits-*.clos
+          bash scripts/donnees.sh poser
+          [ -d travail/edition ] && mv travail/edition avant
+          python3 chaine/edition/assembler.py travail/etat.jsonl.gz travail/edition --heure "$HEURE" --comptages donnees/comptages --avant avant --evenements travail/evenements.json --traduits traduits-*.jsonl votes-faits*.jsonl
+          python3 chaine/edition/menage.py donnees/comptages "${HEURE:0:10}"
+          for f in refus https; do if [ -f "travail/$f.json" ]; then cp "travail/$f.json" donnees/veille/; fi; done
+          python3 chaine/edition/passage.py fermer etat.clos travail
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: etat
+          path: etat.clos
+          retention-days: 3
+          compression-level: 0
+          overwrite: true
+      - name: Ranger les comptages, en un seul commit
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+          HEURE: ${{ needs.lire.outputs.heure }}
+        run: |
+          touch donnees/veille/vide
+          bash scripts/donnees.sh ranger "Comptages jusqu'au $HEURE"
+
+  publier:
+    name: Construire et publier
+    needs: [lire, assembler]
+    if: ${{ !cancelled() && needs.assembler.result == 'success' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    container: *machine
+    timeout-minutes: 20
+    environment: publication
+    permissions:
+      contents: read
+    env:
+      # Jusqu'à l'ouverture : l'adresse d'essai, fermée au public et aux moteurs.
+      ADRESSE: https://essai.195-eyes.com
+      WORKER: 195-eyes-essai
+      HEURE: ${{ needs.lire.outputs.heure }}
+    steps:
+      - *depot
+      - run: bash scripts/donnees.sh prendre
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: etat
+      - name: Construire
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          REPONSES: ${{ secrets.REPONSES }}
+        run: |
+          python3 chaine/edition/passage.py ouvrir . etat.clos
+          # Les réponses de personnes nommées : elles ne vivent pas dans le dépôt, qui garde tout pour toujours.
+          if [ -n "$REPONSES" ]; then printf '%s' "$REPONSES" > referentiel/reponses.json; fi
+          node site/construire.mjs travail/edition sortie --fils 4 --comptages donnees/comptages
+          # Le même site sans ses titres, gardé en réserve : l'horloge le met en ligne si plus rien ne se met à jour pendant sept jours.
+          case "$HEURE" in *T00:*|*T12:*) node site/construire.mjs travail/edition endormi --fils 4 --comptages donnees/comptages --sommeil;; esac
+          rm -rf travail
+      - name: Ni secret, ni mot interdit
+        env:
+          MOTS_INTERDITS: ${{ secrets.MOTS_INTERDITS }}
+        run: |
+          node scripts/garde.mjs dossier sortie
+          if [ -d endormi ]; then node scripts/garde.mjs dossier endormi; fi
+      # Si le site servi n'est pas exactement celui-ci, la version d'avant revient.
+      - name: Publier, puis regarder de l'extérieur
+        env:
+          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
+          LAISSEZ_PASSER: ${{ secrets.LAISSEZ_PASSER }}
+        run: |
+          if [ -z "$CLOUDFLARE_CLE" ]; then echo "::warning::pas encore de clé pour publier"; exit 0; fi
+          node scripts/publier.mjs sortie "$WORKER"
+          node scripts/verifier.mjs sortie "$ADRESSE" || { node scripts/publier.mjs --revenir "$WORKER"; exit 1; }
+          if [ -d endormi ]; then node scripts/publier.mjs --deposer endormi "$WORKER" || echo "::warning::version de sommeil pas déposée"; fi
+
+  veiller:
+    name: Veiller
+    needs: publier
+    # Réussie ou non : c'est surtout quand une mise à jour échoue qu'il faut regarder.
+    if: ${{ always() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    container: *machine
+    timeout-minutes: 60
+    environment: publication
+    permissions:
+      contents: write # la branche de données
+      actions: read # quand l'horloge a-t-elle lancé une mise à jour ?
+    steps:
+      - *depot
+      - run: bash scripts/donnees.sh prendre
+      - name: L'horloge, le site, l'édition, le domaine
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+          ADRESSE_ALERTE: ${{ secrets.ADRESSE_ALERTE }}
+          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
+          LAISSEZ_PASSER: ${{ secrets.LAISSEZ_PASSER }}
+          SITE: https://essai.195-eyes.com
+        run: python3 chaine/veille.py donnees/veille/alertes.json
+      - name: Les compteurs
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
+        run: python3 chaine/compteurs.py donnees/veille/compteurs.json
+      - name: Le médecin des flux, une fois par semaine
+        run: timeout 1800 python3 chaine/collecte/medecin.py donnees/veille/flux-sante.json || echo "::warning::le médecin n'a pas fini"
+      - name: Les listes officielles, une fois par semaine
+        run: timeout 900 python3 chaine/listes.py donnees/veille/listes.json || echo "::warning::listes non relues"
+      - name: Ranger
+        if: ${{ !cancelled() }}
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/donnees.sh ranger "Veille"

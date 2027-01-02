@@ -1,0 +1,256 @@
+{
+ "lu_le": "2026-12-31",
+ "quoi": "Les votes en France de 2027 à 2032, et les heures où la loi impose le silence. « silence » : des paires d'heures en temps universel, du samedi 0 h au dimanche 20 h, heure de Paris. C'est le minimum : la chaîne commence plus tôt et finit un peu plus tard. « certaine » : faux pour une date calculée ou possible. « possibles » : les dates que la loi permet, tant qu'aucune n'est fixée. À relire chaque semaine : après une dissolution, le vote peut avoir lieu au bout de vingt jours.",
+ "sources": {
+  "elysee": {
+   "titre": "Présidence de la République, communiqué du 23 décembre 2026",
+   "adresse": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+   "lu_le": "2026-12-31"
+  },
+  "service-public": {
+   "titre": "Service-Public, dates des prochaines élections, page vérifiée le 23 décembre 2026",
+   "adresse": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939",
+   "lu_le": "2026-12-31"
+  },
+  "service-public-2027": {
+   "titre": "Service-Public, dates de la présidentielle de 2027, page du 23 décembre 2026",
+   "adresse": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
+   "lu_le": "2026-12-31"
+  },
+  "constitution-7": {
+   "titre": "Constitution du 4 octobre 1958, article 7",
+   "adresse": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527466",
+   "lu_le": "2026-12-31"
+  },
+  "lo-121": {
+   "titre": "Code électoral, article LO 121",
+   "adresse": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353288",
+   "lu_le": "2026-12-31"
+  },
+  "lo-122": {
+   "titre": "Code électoral, article LO 122",
+   "adresse": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353289",
+   "lu_le": "2026-12-31"
+  },
+  "acte-1976": {
+   "titre": "Acte du 20 septembre 1976 sur l'élection du Parlement européen, articles 10 et 11",
+   "adresse": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:01976X1008(01)-20020923",
+   "lu_le": "2026-12-31"
+  },
+  "constitution-12": {
+   "titre": "Constitution du 4 octobre 1958, article 12",
+   "adresse": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527474",
+   "lu_le": "2026-12-31"
+  },
+  "loi-2021-191": {
+   "titre": "Loi n° 2021-191 du 22 février 2021, article 1",
+   "adresse": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043168851",
+   "lu_le": "2026-12-31"
+  },
+  "l-227": {
+   "titre": "Code électoral, article L. 227",
+   "adresse": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353530",
+   "lu_le": "2026-12-31"
+  },
+  "l-306": {
+   "titre": "Code électoral, article L. 306",
+   "adresse": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047088158",
+   "lu_le": "2026-12-31"
+  },
+  "l-52-2": {
+   "titre": "Code électoral, article L. 52-2, résultats",
+   "adresse": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446242",
+   "lu_le": "2026-12-31"
+  },
+  "loi-1977-11": {
+   "titre": "Loi du 19 juillet 1977, article 11, sondages",
+   "adresse": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032454547",
+   "lu_le": "2026-12-31"
+  }
+ },
+ "loi_du_silence": [
+  "l-52-2",
+  "loi-1977-11"
+ ],
+ "votes": [
+  {
+   "nom": "Présidentielle",
+   "tour": 1,
+   "date": "2027-04-11",
+   "certaine": true,
+   "silence": [
+    ["2027-04-09T22:00Z", "2027-04-11T18:00Z"]
+   ],
+   "vote_du_samedi": "2027-04-10",
+   "sources": [
+    "elysee",
+    "service-public-2027"
+   ],
+   "note": "Annoncée officiellement. Le décret qui convoque les électeurs n'était pas paru le 31 décembre 2026."
+  },
+  {
+   "nom": "Présidentielle",
+   "tour": 2,
+   "date": "2027-04-25",
+   "certaine": true,
+   "silence": [
+    ["2027-04-23T22:00Z", "2027-04-25T18:00Z"]
+   ],
+   "vote_du_samedi": "2027-04-24",
+   "sources": [
+    "elysee",
+    "service-public-2027"
+   ],
+   "note": "Même remarque."
+  },
+  {
+   "nom": "Départementales et régionales",
+   "date": null,
+   "certaine": false,
+   "silence": null,
+   "mois": "2028-03",
+   "possibles": [
+    {
+     "date": "2028-03-05",
+     "silence": [
+      ["2028-03-03T23:00Z", "2028-03-05T19:00Z"]
+     ]
+    },
+    {
+     "date": "2028-03-12",
+     "silence": [
+      ["2028-03-10T23:00Z", "2028-03-12T19:00Z"]
+     ]
+    },
+    {
+     "date": "2028-03-19",
+     "silence": [
+      ["2028-03-17T23:00Z", "2028-03-19T19:00Z"]
+     ]
+    },
+    {
+     "date": "2028-03-26",
+     "silence": [
+      ["2028-03-24T23:00Z", "2028-03-26T18:00Z"]
+     ]
+    }
+   ],
+   "sources": [
+    "loi-2021-191",
+    "service-public"
+   ],
+   "note": "Des élections générales, même si elles sont locales : l'interdiction des sondages et des résultats vaut aussi. La loi fixe le mois, pas encore le jour."
+  },
+  {
+   "nom": "Européennes",
+   "date": "2029-06-10",
+   "certaine": false,
+   "silence": [
+    ["2029-06-08T22:00Z", "2029-06-10T18:00Z"]
+   ],
+   "sources": [
+    "acte-1976",
+    "service-public"
+   ],
+   "note": "Date calculée par nous, pas encore fixée. Elle sert à ne pas être surpris : on la remplace dès que le décret paraît. Le vote a lieu du jeudi au dimanche, aux mêmes jours que cinq ans plus tôt : du 7 au 10 juin 2029. Le Conseil de l'Union peut le déplacer, au plus deux mois avant ou un mois après."
+  },
+  {
+   "nom": "Législatives",
+   "date": null,
+   "certaine": false,
+   "silence": null,
+   "entre": ["2029-04-20", "2029-06-19"],
+   "sources": [
+    "lo-121",
+    "lo-122",
+    "constitution-12",
+    "service-public"
+   ],
+   "note": "Dans les soixante jours avant le 19 juin 2029, troisième mardi de juin. Ou plus tôt : après une dissolution, entre vingt et quarante jours. Aucune date connue. Dans cette période, l'heure de Paris a deux heures d'avance sur le temps universel."
+  },
+  {
+   "nom": "Présidentielle",
+   "tour": 1,
+   "date": null,
+   "certaine": false,
+   "silence": null,
+   "possibles": [
+    {
+     "premier_tour": "2032-04-11",
+     "second_tour": "2032-04-25",
+     "silence": [
+      ["2032-04-09T22:00Z", "2032-04-11T18:00Z"],
+      ["2032-04-23T22:00Z", "2032-04-25T18:00Z"]
+     ]
+    },
+    {
+     "premier_tour": "2032-04-18",
+     "second_tour": "2032-05-02",
+     "silence": [
+      ["2032-04-16T22:00Z", "2032-04-18T18:00Z"],
+      ["2032-04-30T22:00Z", "2032-05-02T18:00Z"]
+     ]
+    }
+   ],
+   "sources": [
+    "constitution-7"
+   ],
+   "note": "Entre vingt et trente-cinq jours avant la fin du mandat, le 13 mai 2032 d'après notre calcul. Le second tour a lieu quatorze jours après le premier. Une démission ou un décès avancerait tout."
+  },
+  {
+   "nom": "Municipales",
+   "date": null,
+   "certaine": false,
+   "silence": null,
+   "mois": "2032-03",
+   "possibles": [
+    {
+     "date": "2032-03-07",
+     "silence": [
+      ["2032-03-05T23:00Z", "2032-03-07T19:00Z"]
+     ]
+    },
+    {
+     "date": "2032-03-14",
+     "silence": [
+      ["2032-03-12T23:00Z", "2032-03-14T19:00Z"]
+     ]
+    },
+    {
+     "date": "2032-03-21",
+     "silence": [
+      ["2032-03-19T23:00Z", "2032-03-21T19:00Z"]
+     ]
+    },
+    {
+     "date": "2032-03-28",
+     "silence": [
+      ["2032-03-26T23:00Z", "2032-03-28T18:00Z"]
+     ]
+    }
+   ],
+   "sources": [
+    "l-227",
+    "service-public"
+   ],
+   "note": "Des élections générales, même si elles sont locales : l'interdiction des sondages et des résultats vaut aussi."
+  }
+ ],
+ "a_part": [
+  {
+   "nom": "Sénatoriales",
+   "sources": [
+    "l-306",
+    "service-public"
+   ],
+   "note": "La dernière a eu lieu en septembre 2026. Ce sont des élus qui votent, et l'interdiction de donner un résultat (L. 52-2) n'est pas dans la liste des règles qui s'y appliquent."
+  },
+  {
+   "nom": "Référendum",
+   "sources": [
+    "loi-1977-11"
+   ],
+   "note": "Aucun annoncé au 31 décembre 2026, d'après ce que nous avons lu. S'il y en a un, le silence est le même que pour la présidentielle."
+  }
+ ]
+}

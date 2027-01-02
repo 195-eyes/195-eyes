@@ -1,0 +1,407 @@
+"""Les vingt-quatre dernières heures, d'une mise à jour à l'autre : ce qui compte, ce qui se montre, ce qu'il faut traduire.
+
+    python chaine/edition/editer.py <état.jsonl.gz> --tranche <tranche.jsonl.gz> --notes <notes.json ...> --heure 2026-12-31T09:00Z --a-traduire <fichier.jsonl> [--parts 6]
+
+Avec « --parts 6 », la liste à traduire est partagée entre six fichiers (« fichier-1.jsonl »…), les titres les plus utiles en tête de chacun.
+
+L'état garde une ligne par article utile des vingt-quatre dernières heures, avec les réponses des deux juges ; les autres ne sont
+que comptés, heure par heure. Au-delà de vingt-quatre heures, tout s'efface. Les résumés servent aux juges et n'entrent jamais dans l'état :
+un titre qui attend son tour plus d'une mise à jour est jugé sur le titre seul.
+"""
+import argparse
+import collections
+import datetime
+import functools
+import hashlib
+import json
+import pathlib
+import sys
+
+RACINE = pathlib.Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(RACINE / "chaine"), str(RACINE / "chaine/tri")]
+import doublons  # noqa: E402
+from edition import garde, quarts  # noqa: E402
+from edition.juger import empreinte  # noqa: E402
+from edition.tranche import ouvrir, ranger  # noqa: E402
+import juge3  # noqa: E402
+from juge3 import GRAND  # noqa: E402
+from registre import Registre  # noqa: E402
+
+FENETRE = datetime.timedelta(hours=24)
+HEURE = "%Y-%m-%dT%H:%MZ"
+MONTRES = 3
+RESERVE = 5  # des titres de plus, pour une langue où aucun des premiers n'a de traduction sûre
+LANGUES = ("fr", "en", "es", "pt", "ar", "de")
+LONGUEUR, MOTS = range(20, 161), 25  # un titre plus long n'est plus un « très court extrait » : il compte, et ne se montre pas
+COMPARES = 6  # événements proposés à « Comparer » ; il en restera trois au plus, une fois relus
+PEU = 8       # titres relus pour un événement qui ne sert qu'à « Passé inaperçu »
+EN_ATTENTE = {"pas relu", "pas de témoin"}  # le temps a manqué : ce n'est pas un refus
+TROUS = 8     # quarts d'heure : au-delà de deux heures qui manquent sur vingt-quatre, le site le dit
+RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres retirés à la demande de quelqu'un (scripts/retirer.py)
+# Un titre passe si le second juge est au moins aussi sûr. Le second nombre : quand le premier juge avait un doute.
+# Chaque cran (referentiel/seuils.json) monte ces seuils pour un pays, après des erreurs constatées.
+SEUILS = ((0.93, 0.95), (0.95, 0.965), (0.96, 0.97), (0.965, 0.975))
+A_PART = (0.93, 0.95, 0.96, 0.97)
+
+
+def identite(a: dict) -> str:
+    return hashlib.blake2b(a["u"].encode(), digest_size=9).hexdigest()
+
+
+def noter(a: dict, notes: dict[str, list[float]]) -> dict:
+    """L'article, avec les réponses du second juge pour chaque pays nommé : [non, à part, oui]. Sans réponse, le pays disparaît."""
+    p = {}
+    for pays, (sur, q) in a.get("p", {}).items():
+        if s := notes.get(empreinte(q, a["x"])):
+            p[pays] = [sur, round(s[2], 3), round(s[1], 3)]
+    r = {k: v for k, v in a.items() if k not in ("p", "x")}
+    return r | {"p": p} if p else r
+
+
+class Fenetre:
+    """Vingt-quatre heures de presse. « articles » : ceux qui servent. « lus » : combien on en a lu, par média et par heure."""
+
+    def __init__(self, articles: list[dict] = (), lus: dict | None = None, tiers: dict | None = None):
+        self.articles = {a["u"]: a for a in articles}
+        self.lus: dict[str, dict[str, int]] = lus or {}  # « DE exemple.de 1 » → {heure: nombre}
+        self.tiers: dict[str, float] = tiers or {}  # la réponse du troisième juge : « identité pays » → sûreté
+        self.cotes: dict[str, float] = {}  # la même chose pour « à part »
+        self.memes: dict[str, float] = {}  # « identité identité » → la sûreté que deux titres racontent le même événement
+        self.traductions: dict[str, dict] = {}  # identité → {"t": {...}, "r": {...}}
+        self.prives: dict[str, int] = {}  # identité → 1 si le titre expose une personne privée, 0 sinon
+        self.heure = ""  # la fin de la dernière tranche lue : la suivante commence là
+        self.volumes: dict[str, dict[str, float]] = {}  # source → {heure: articles par heure}, sur huit jours
+        self.faux: list[str] = []  # les pays dont un cas témoin vient d'être mal jugé
+        self.vus: dict[str, set[str]] = {}  # heure → les articles déjà comptés : un flux redonne les mêmes pendant deux jours
+        self.quarts: list[str] = []  # les quarts d'heure de GDELT vraiment lus, sur deux jours
+
+    def ajouter(self, tranche, notes: dict) -> int:
+        n, deja = 0, set().union(*self.vus.values())
+        for a in tranche:
+            i = identite(a)[:10]
+            if a["u"] in self.articles or i in deja:
+                continue
+            n += 1
+            deja.add(i)
+            self.vus.setdefault(a["t"][:13], set()).add(i)
+            heures = self.lus.setdefault(f"{a['de']} {a['s']} {a['r']}", {})
+            heures[a["t"][:13]] = heures.get(a["t"][:13], 0) + 1
+            b = noter(a, notes)
+            if "p" in b or "k" in b:
+                self.articles[a["u"]] = b
+        return n
+
+    def vieillir(self, fin: datetime.datetime) -> None:
+        debut = (fin - FENETRE).strftime(HEURE)
+        self.articles = {u: a for u, a in self.articles.items() if a["t"] >= debut}
+        gardees = {k: {h: n for h, n in hs.items() if h >= debut[:13]} for k, hs in self.lus.items()}
+        self.lus = {k: hs for k, hs in gardees.items() if hs}
+        self.vus = {h: x for h, x in self.vus.items() if h >= debut[:13]}
+        vus = {identite(a) for a in self.articles.values()}
+        self.traductions = {i: t for i, t in self.traductions.items() if i in vus}
+        self.tiers = {k: v for k, v in self.tiers.items() if k.split()[0] in vus}
+        self.cotes = {k: v for k, v in self.cotes.items() if k.split()[0] in vus}
+        self.prives = {i: q for i, q in self.prives.items() if i in vus}
+
+    def oublier_les_questions(self) -> None:
+        """Une fois les événements accueillis : les réponses qui ne servent plus à personne s'en vont."""
+        vus = {identite(a) for a in self.articles.values()}
+        self.memes = {k: v for k, v in self.memes.items() if k.split()[0] in vus}
+
+    def compter(self, sources: dict[str, int], fin: datetime.datetime, neufs: list[str] | None = None) -> None:
+        """Ce que chaque source vient de donner, ramené à une heure : une mise à jour sautée ne fausse pas la comparaison.
+        « neufs » : les quarts d'heure de GDELT lus cette fois. Les flux, eux, donnent toujours leurs deux derniers jours."""
+        debut = datetime.datetime.strptime(self.heure, HEURE).replace(tzinfo=datetime.UTC) if self.heure else fin - FENETRE
+        duree = max(1.0, min(FENETRE, fin - debut).total_seconds() / 3600)
+        for s, n in sources.items():
+            v = self.volumes.setdefault(s, {})
+            v[fin.strftime(HEURE)] = round(n / (1 if s == "flux" else len(neufs) / 4 if neufs and s == "gdelt" else duree), 2)
+            limite = (fin - datetime.timedelta(days=8)).strftime(HEURE)
+            self.volumes[s] = {h: x for h, x in v.items() if h >= limite}
+        self.heure = fin.strftime(HEURE)
+        if neufs is not None:
+            self.quarts = quarts.garder(self.quarts, neufs, fin)
+
+    def sources(self) -> dict[str, str]:
+        """Chaque source, comparée à elle-même à la même heure des jours d'avant, à une heure et demie près."""
+        ici = datetime.datetime.strptime(self.heure, HEURE)
+        r = {}
+        for s, v in sorted(self.volumes.items()):
+            ecarts = {h: (ici - datetime.datetime.strptime(h, HEURE)).total_seconds() / 3600 for h in v}
+            r[s] = garde.source(v.get(self.heure, 0), [v[h] for h, e in ecarts.items() if e > 12 and min(e % 24, 24 - e % 24) <= 1.5])
+        if r.get("gdelt") == "ok" and self.quarts and len(quarts.manquants(self.quarts, ici)) > TROUS:
+            r["gdelt"] = "partiel"
+        return r
+
+    def recevoir(self, lignes) -> int:
+        """Les réponses du troisième juge et les traductions, langue par langue. Ce que personne n'a eu le temps de confirmer sera redemandé."""
+        n = 0
+        for x in lignes:
+            self.tiers |= {f"{x['id']} {p}": v for p, v in x.get("v", {}).items()}
+            self.cotes |= {f"{x['id']} {p}": v for p, v in x.get("w", {}).items()}
+            self.memes |= {f"{x['id']} {i}": v for i, v in x.get("m", {}).items()}
+            if "q" in x:
+                self.prives[x["id"]] = x["q"]
+            refus = {l: r for l, r in x["r"].items() if r not in EN_ATTENTE}
+            if x["t"] or refus:
+                avant = self.traductions.get(x["id"], {"t": {}, "r": {}})
+                self.traductions[x["id"]] = {"t": avant["t"] | x["t"], "r": avant["r"] | refus}
+                n += 1
+        return n
+
+    def par_pays(self) -> dict[str, dict]:
+        """Ce que nous lisons de chaque pays : médias, médias reconnus, articles."""
+        r: dict[str, dict] = {}
+        for k, hs in self.lus.items():
+            de, _, reconnu = k.split()
+            x = r.setdefault(de, {"medias": 0, "reconnus": 0, "articles": 0})
+            x["medias"] += 1
+            x["reconnus"] += int(reconnu)
+            x["articles"] += sum(hs.values())
+        return r
+
+    @classmethod
+    def relire(cls, chemin: pathlib.Path) -> "Fenetre":
+        f = cls()
+        for x in ouvrir(chemin) if chemin.exists() else ():
+            if "u" in x:
+                f.articles[x["u"]] = x
+            else:
+                f.lus, f.tiers, f.traductions, f.faux = x["lus"], x["tiers"], x["traductions"], x["faux"]
+                f.prives, f.heure, f.volumes, f.cotes = x["prives"], x["heure"], x["volumes"], x.get("cotes", {})
+                f.memes, f.quarts = x.get("memes", {}), x.get("quarts", [])
+                f.vus = {h: {s[i:i + 10] for i in range(0, len(s), 10)} for h, s in x.get("vus", {}).items()}
+        return f
+
+    def quitter(self, registre) -> int:
+        """Un média que le registre ne connaît plus (exclu, ou qui vient de nous dire non) emporte tous ses articles, et n'est plus compté comme lu."""
+        avant = len(self.articles)
+        self.articles = {u: a for u, a in self.articles.items() if registre.trouver(a["s"])}
+        self.lus = {k: hs for k, hs in self.lus.items() if registre.trouver(k.split()[1])}
+        return avant - len(self.articles)
+
+    def sans_vote(self) -> "Fenetre":
+        """La même fenêtre, sans un seul article qui vise un vote en France."""
+        f = Fenetre([a for a in self.articles.values() if "e" not in a], self.lus, self.tiers)
+        f.traductions, f.prives, f.faux, f.heure, f.volumes, f.cotes = self.traductions, self.prives, self.faux, self.heure, self.volumes, self.cotes
+        f.memes, f.quarts = self.memes, self.quarts
+        return f
+
+    def garder(self, chemin: pathlib.Path) -> None:
+        ranger(chemin, [{"lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
+                         "quarts": self.quarts, "vus": {h: "".join(sorted(x)) for h, x in sorted(self.vus.items())}}, *self.articles.values()])
+
+
+@functools.lru_cache(1)
+def retraits() -> frozenset[str]:
+    return frozenset(json.loads(RETRAITS.read_text(encoding="utf-8"))["titres"]) if RETRAITS.exists() else frozenset()
+
+
+def court(a: dict) -> bool:
+    return len(a["ti"]) in LONGUEUR and len(a["ti"].split()) <= MOTS
+
+
+def montrable(f: Fenetre, a: dict) -> bool:
+    """Ce titre peut se montrer : un média reconnu, un titre court, relu, qui n'expose personne, et que personne ne nous a demandé de retirer."""
+    i = identite(a)
+    return bool(a["r"]) and court(a) and f.prives.get(i) == 0 and i not in retraits()
+
+
+def crans() -> dict[str, int]:
+    f = RACINE / "referentiel/seuils.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def est_oui(a: dict, pays: str, cran: int = 0) -> bool:
+    sur, oui, _ = a.get("p", {}).get(pays, (0, 0, 0))
+    return oui >= SEUILS[cran][0 if sur else 1]
+
+
+def est_a_part(a: dict, pays: str, cran: int = 0) -> bool:
+    return a.get("p", {}).get(pays, (0, 0, 0))[2] >= A_PART[cran]
+
+
+def regards(f: Fenetre, niveaux: dict[str, int] | None = None) -> tuple[dict, dict]:
+    """Pour chaque pays regardé, les articles de chaque pays qui en parle, et à côté ceux qui sont « à part ».
+
+    Un article que le troisième juge a refusé ne compte plus. Un pays parle d'un autre si deux de ses médias le font, dont un reconnu ;
+    ou un seul, reconnu, quand nous n'en lisons qu'un. Il reste à le confirmer : voir « ouverts »."""
+    niveaux = crans() if niveaux is None else niveaux
+    lus, oui, part = f.par_pays(), collections.defaultdict(lambda: collections.defaultdict(list)), collections.defaultdict(lambda: collections.defaultdict(list))
+    for a in f.articles.values():
+        i = identite(a) if a.get("p") else ""
+        for pays in a.get("p", ()):
+            if est_oui(a, pays, niveaux.get(pays, 0)):
+                if f.tiers.get(f"{i} {pays}", 1.0) >= GRAND:
+                    oui[pays][a["de"]].append(a)
+            elif est_a_part(a, pays, niveaux.get(pays, 0)) and f.cotes.get(f"{i} {pays}", 1.0) >= juge3.A_PART:
+                part[pays][a["de"]].append(a)
+    parlent: dict[str, dict] = {}
+    for pays, par in oui.items():
+        for de, xs in par.items():
+            medias = {a["s"] for a in xs}
+            if any(a["r"] for a in xs) and (len(medias) >= 2 or lus.get(de, {"medias": 0})["medias"] == 1):
+                parlent.setdefault(pays, {})[de] = xs
+    return parlent, {p: dict(d) for p, d in part.items()}
+
+
+def confirme(f: Fenetre, a: dict, pays: str) -> bool:
+    """Le troisième juge a lu ce titre, et il est d'accord."""
+    return f.tiers.get(f"{identite(a)} {pays}", 0.0) >= GRAND
+
+
+def confirme_a_part(f: Fenetre, a: dict, pays: str) -> bool:
+    return f.cotes.get(f"{identite(a)} {pays}", 0.0) >= juge3.A_PART
+
+
+def ouverts(f: Fenetre, parlent: dict) -> dict:
+    """Un œil ne s'ouvre que si les trois juges sont d'accord sur au moins un article d'un média reconnu. Les autres attendent."""
+    r = {pays: {de: xs for de, xs in par.items() if any(a["r"] and confirme(f, a, pays) for a in xs)} for pays, par in parlent.items()}
+    return {pays: par for pays, par in r.items() if par}
+
+
+def depeches(f: Fenetre) -> dict[str, tuple[int, int]]:
+    """Pour chaque adresse : le numéro de sa dépêche, et combien de médias l'ont reprise."""
+    xs = list(f.articles.values())
+    r = {}
+    for n, g in enumerate(doublons.grouper([{"titre": a["ti"], "site": a["s"], "l": a["l"], "pays": sorted(a.get("p", ()))} for a in xs])):
+        medias = len({xs[i]["s"] for i in g})
+        r |= {xs[i]["u"]: (n, medias) for i in g}
+    return r
+
+
+def ranger_titres(xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]], note: int = 1) -> list[dict]:
+    """Les titres montrables d'un pays sur un autre, les meilleurs d'abord : un par dépêche, de médias différents si possible."""
+    bons = [a for a in xs if a["r"] and a["u"] and court(a) and identite(a) not in retraits()]
+    bons.sort(key=lambda a: (-min(20, reprises.get(a["u"], (0, 1))[1]), -round(a["p"][pays][note], 2), a["t"], a["u"]))
+    r, vues, medias, reste = [], set(), set(), []
+    for a in bons:
+        d = reprises.get(a["u"], (a["u"], 1))[0]
+        if d in vues:
+            continue
+        vues.add(d)
+        (reste if a["s"] in medias else r).append(a)
+        medias.add(a["s"])
+    return r + reste
+
+
+def la_tete(e: dict) -> dict | None:
+    """Le titre qui représente un événement : le plus proche du centre qui ne vise pas un vote en France."""
+    return next((a for a in e["montrer"] if "e" not in a), None)
+
+
+def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tuple[dict, dict]]]:
+    """Les titres des événements entrent dans l'état. Rend ceux qu'on voudrait montrer, puis les questions : ce titre et cette tête, est-ce le même événement ?"""
+    a_dire, questions = [], []
+    debut = (datetime.datetime.strptime(f.heure, HEURE) - FENETRE).strftime(HEURE) if f.heure else ""
+    for n, e in enumerate(evenements):
+        muets, lignes = e.get("muets", {}), [a for a in e["montrer"] if "e" not in a]
+        if not lignes or not (n < COMPARES or muets):
+            continue
+        lignes = lignes if n < COMPARES else lignes[:PEU]
+        for a in (*lignes, *(a for xs in muets.values() for a in xs)):
+            # Un titre de l'avant-veille sert à chercher une absence. Il ne compte plus pour un sujet.
+            f.articles.setdefault(a["u"], {k: v for k, v in a.items() if k != "p" and (k != "k" or a["t"] >= debut)})
+        a_dire += [f.articles[a["u"]] for a in lignes if a["r"] and court(a)]
+        questions += [(f.articles[a["u"]], lignes[0]) for a in (*lignes[1:], *(a for xs in muets.values() for a in xs)) if a["u"] != lignes[0]["u"]]
+    return a_dire, [(a, tete) for a, tete in questions if f"{identite(a)} {identite(tete)}" not in f.memes]
+
+
+def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list[dict] = (), resumes: dict[str, str] | None = None, questions: list[tuple[dict, dict]] = ()) -> list[dict]:
+    """Les titres à vérifier et à traduire, les plus utiles d'abord : ceux de « plus » (événements), puis le premier titre de chaque
+    couple de pays, puis le deuxième, puis un titre « à part » par couple. « vers » : les langues qui lui manquent encore."""
+    rangs: dict[str, tuple] = {}
+    pour: dict[str, set] = collections.defaultdict(set)
+    cote: dict[str, set] = collections.defaultdict(set)
+
+    langues: dict[str, set] = collections.defaultdict(set)
+
+    def demander(a: dict, pays: str | None, rang: tuple, ou: dict[str, set] = pour, vers=LANGUES) -> None:
+        i = identite(a)
+        rangs[i] = min(rangs.get(i, rang), rang)
+        vus[i] = a
+        langues[i].update(vers)
+        if pays:
+            ou[i].add(pays)
+    vus: dict[str, dict] = {}
+    for n, a in enumerate(plus):
+        demander(a, None, (0, n))
+    for pays, par in parlent.items():
+        for de, xs in par.items():
+            suite = ranger_titres(xs, pays, reprises)
+            manque = set(LANGUES)  # les langues où ce couple n'a encore aucun titre à montrer
+            for n, a in enumerate(suite[:MONTRES + RESERVE]):
+                if n < MONTRES or manque:
+                    demander(a, pays, (1 + n, -reprises.get(a["u"], (0, 1))[1], de, pays), vers=LANGUES if n < MONTRES else manque)
+                if montrable(f, a) and confirme(f, a, pays):
+                    manque -= {a["l"], *f.traductions.get(identite(a), {}).get("t", ())}
+    for pays, par in part.items():
+        for de, xs in par.items():
+            for a in ranger_titres(xs, pays, reprises, 2)[:1]:
+                demander(a, pays, (2.5, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
+    resumes = resumes or {}
+    votes = {i: (sorted(p for p in pour[i] if f"{i} {p}" not in f.tiers), sorted(p for p in cote[i] if f"{i} {p}" not in f.cotes)) for i in rangs}
+    vers = {i: [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
+    lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i]}
+              for i in sorted(rangs, key=rangs.get) if f.prives.get(i) != 1 and (vers[i] or i not in f.prives or any(votes[i]))]
+    # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
+    connues = {x["id"]: x for x in lignes}
+    seules = []
+    for a, tete in questions:
+        i = identite(a)
+        if i not in connues:
+            seules.append(connues.setdefault(i, {"id": i, "l": a["l"], "titre": a["ti"], "pour": [], "part": [], "vers": [], "seule": 1}))
+        connues[i].setdefault("meme", []).append([identite(tete), tete["l"], tete["ti"]])
+    return seules + lignes
+
+
+def histoire(dossier: pathlib.Path, jour: str, combien: int = 30) -> list[dict | None]:
+    """Les comptages des jours d'avant, du plus ancien au plus récent ; rien à la place d'un jour qui manque."""
+    fin, r = datetime.date.fromisoformat(jour), []
+    for n in range(combien, 0, -1):
+        f = dossier / f"{fin - datetime.timedelta(days=n)}.json"
+        r.append(json.loads(f.read_text(encoding="utf-8")) if f.exists() else None)
+    return r
+
+
+def principal() -> int:
+    from edition import themes  # noqa: PLC0415 — les sujets se servent de ce programme
+    p = argparse.ArgumentParser()
+    p.add_argument("etat")
+    p.add_argument("--tranche", required=True)
+    p.add_argument("--notes", nargs="+", required=True)
+    p.add_argument("--heure", required=True)
+    p.add_argument("--a-traduire", required=True)
+    p.add_argument("--parts", type=int, default=0)
+    p.add_argument("--comptages", help="les jours d'avant : ce qui est ordinaire, et ce qui ne l'est pas")
+    p.add_argument("--evenements", help="ce que nouvelles.py a trouvé")
+    p.add_argument("--quarts", help="les quarts d'heure de GDELT lus cette fois (collecte/gal.py)")
+    o = p.parse_args()
+    f, notes, faux = Fenetre.relire(pathlib.Path(o.etat)), {}, set()
+    for n in o.notes:
+        x = json.loads(pathlib.Path(n).read_text(encoding="utf-8"))
+        notes |= x["notes"]
+        faux |= set(x["faux"])
+    f.faux = sorted(faux)
+    tranche = list(ouvrir(pathlib.Path(o.tranche)))
+    nouveaux = f.ajouter(tranche, notes)
+    f.quitter(Registre())
+    fin = datetime.datetime.strptime(o.heure, HEURE).replace(tzinfo=datetime.UTC)
+    f.vieillir(fin)
+    f.compter(json.loads(pathlib.Path(o.tranche + ".sources.json").read_text(encoding="utf-8")), fin, quarts.lire(o.quarts) if o.quarts else None)
+    parlent, part = regards(f)
+    reprises, passe = depeches(f), histoire(pathlib.Path(o.comptages), o.heure[:10]) if o.comptages else []
+    montrer, questions = accueillir(f, json.loads(pathlib.Path(o.evenements).read_text(encoding="utf-8"))["evenements"]) if o.evenements else ([], [])
+    f.oublier_les_questions()
+    liste = a_traduire(f, parlent, part, reprises, [*montrer, *themes.a_demander(f, reprises, passe)], questions=questions, resumes={a["u"]: a["x"].removeprefix(a["ti"]).removeprefix(" — ") for a in tranche if "x" in a})
+    cible = pathlib.Path(o.a_traduire)
+    cible.parent.mkdir(parents=True, exist_ok=True)
+    for n in range(max(1, o.parts)):
+        (cible.with_name(f"{cible.stem}-{n + 1}{cible.suffix}") if o.parts else cible).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in liste[n::max(1, o.parts)]), encoding="utf-8", newline="\n")
+    f.garder(pathlib.Path(o.etat))
+    print(f"{nouveaux} articles nouveaux, {len(f.articles)} gardés ; {len(parlent)} pays regardés, {sum(map(len, parlent.values()))} couples ; {len(liste)} titres à traduire")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal())

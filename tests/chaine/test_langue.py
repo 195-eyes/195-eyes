@@ -73,6 +73,18 @@ class Langue(unittest.TestCase):
             with self.subTest(t + annonce):
                 self.assertEqual(langue.du_titre(t, annonce, connues), "")
 
+    def test_gdelt_se_trompe_de_langue(self):
+        """Des titres américains notés « danois » : ni la langue du journal ni la traduction ne doivent le croire."""
+        us, clair, court = ("en",), "The governor of Valmer presents her new school reform to the parliament", "Valmer needs schools, not roads"
+        for t, dite, connues, pays, attendu in (
+                (clair, "da", ("da",), us, "en"), (clair, "da", ("da", "en"), us, "en"), (court, "da", ("da",), us, "en"), (clair, "ur", ("ur",), ("ur", "en"), "en"),
+                ("Regeringen fremlægger sin nye skolereform for Folketinget i dag", "da", ("da",), ("da",), "da"), ("Regeringen fremlægger sin nye skolereform for Folketinget", "da", (), us, "da"),
+                ("El gobierno de Valmer presenta su reforma de las escuelas", "es", ("es",), ("es",), "es"), ("Noticias de Valmer", "es", (), ("es",), "es"),  # jamais « galicien » sur un titre court
+                ("Vlada predstavlja reformu škola", "hr", ("de",), ("de",), "hr"), ("Le film « The Last Lighthouse of Valmer » ouvre le festival", "fr", ("fr",), ("fr",), "fr"),
+                ("政府公布學校改革方案", "zh", (), ("zh",), "zh"), ("政府が学校の改革案を発表", "zh", (), ("zh",), "ja"), ("Mfumo wu humesa nawu", "ts", ("ts",), ("en",), "ts")):
+            with self.subTest(t):
+                self.assertEqual(langue.corriger(t, dite, connues, pays), attendu)
+
     def test_ce_que_le_flux_annonce_aide_un_titre_clair(self):
         """Personne ne connaît la langue du journal : il faut un écart de vingt, ou de dix si le flux l'annonce."""
         t = "Le gouvernement réforme"

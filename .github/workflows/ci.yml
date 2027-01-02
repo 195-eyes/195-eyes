@@ -35,6 +35,23 @@ jobs:
           python3 chaine/referentiel/verifier_examens.py
           python3 chaine/referentiel/verifier_noms.py
 
+  machine:
+    name: La chaîne, dans sa machine
+    runs-on: ubuntu-24.04
+    container: ghcr.io/195-eyes/machine@sha256:9cdf22766eca08a6d7f66989dd2363035d57231eb6bfef68e5756a91bb076d36
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Là où la chaîne travaille vraiment : aucun essai n'a d'excuse pour se sauter.
+      - shell: bash
+        run: |
+          python3 -m unittest discover -s tests/chaine 2>&1 | tee essais.txt
+          ! grep -q "skipped=" essais.txt
+
   navigateurs:
     name: Vrai navigateur (${{ matrix.navigateur }})
     runs-on: ubuntu-24.04

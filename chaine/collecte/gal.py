@@ -1,9 +1,10 @@
 """Lire la liste mondiale des articles de GDELT (GAL).
 
-    python chaine/collecte/gal.py <sortie.jsonl.gz> <début> <fin>      # heures UTC, AAAAMMJJHHMM
+    python chaine/collecte/gal.py <sortie.jsonl.gz> <début> <fin> [a-lire.json quarts.json]      # heures UTC, AAAAMMJJHHMM
 
 GDELT publie un fichier par minute, mais seules quelques minutes de chaque quart d'heure existent.
 Une ligne par article : adresse, site, média, langue, titre, résumé (pour le tri seulement), heure.
+« a-lire.json » : les seuls quarts d'heure à demander, les plus récents d'abord, pendant huit minutes au plus. « quarts.json » : ceux qui sont arrivés.
 Le journal ne montre que des nombres : jamais un titre.
 """
 import datetime
@@ -13,15 +14,18 @@ import io
 import json
 import pathlib
 import sys
+import time
 import zlib
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import reseau  # noqa: E402
 import titres  # noqa: E402
+from edition import quarts  # noqa: E402
 
 BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv3/gal/"
 MINUTES = (1, 2, 16, 17, 31, 32, 46, 47)
 OUVERT = 200 * 1024 * 1024
+TEMPS = 480  # secondes : un GDELT qui se tait ne doit pas prendre le temps des flux
 
 
 def ouvrir(paquet: bytes, maximum: int = OUVERT) -> bytes:
@@ -74,6 +78,10 @@ def article(ligne: bytes) -> dict | None:
     }
 
 
+def quart(m: datetime.datetime) -> str:
+    return m.replace(minute=m.minute // 15 * 15).strftime(quarts.FORME)
+
+
 def minutes(debut: datetime.datetime, fin: datetime.datetime) -> list[datetime.datetime]:
     d = debut.replace(second=0, microsecond=0)
     return [d + datetime.timedelta(minutes=n) for n in range(int((fin - d).total_seconds() // 60)) if (d + datetime.timedelta(minutes=n)).minute in MINUTES]
@@ -91,18 +99,28 @@ def lieux() -> frozenset[str]:
     return frozenset(n for n in noms if len(n) >= 2)
 
 
-def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[dict], dict]:
+def collecter(debut: datetime.datetime, fin: datetime.datetime, voulus: list[str] | None = None) -> tuple[list[dict], dict]:
     vus: dict[str, dict] = {}
-    bilan = {"fichiers": 0, "absents": 0, "refuses": 0, "lignes": 0, "ecartees": 0}
+    bilan = {"fichiers": 0, "absents": 0, "refuses": 0, "lignes": 0, "ecartees": 0, "quarts": []}
+    depart, lus, casses = time.monotonic(), set(), set()
     marge = datetime.timedelta(days=2)
     fenetre = (debut - marge).strftime("%Y-%m-%dT%H:%MZ"), (fin + marge).strftime("%Y-%m-%dT%H:%MZ")
-    for m in minutes(debut, fin):
+    a_lire = minutes(debut, fin)
+    if voulus is not None:
+        a_lire = sorted((m for m in a_lire if quart(m) in set(voulus)), key=lambda m: (quart(m), -m.minute), reverse=True)
+    for m in a_lire:
+        if time.monotonic() - depart > TEMPS:
+            casses.add(quart(m))
+            continue
         try:
             paquet, _ = reseau.lire(f"{BASE}{m:%Y%m%d%H%M}00.gal.json.gz")
             contenu = ouvrir(paquet)
         except reseau.Refus as e:
             bilan["absents" if e.code == 404 else "refuses"] += 1
+            if e.code != 404:
+                casses.add(quart(m))
             continue
+        lus.add(quart(m))
         bilan["fichiers"] += 1
         for ligne in contenu.splitlines():
             if not ligne.strip():
@@ -118,7 +136,10 @@ def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[di
     connus = titres.enseignes(articles, tous)
     for a in articles:
         a["titre"] = titres.sans_enseigne(a["titre"], a["media"], a["site"], connus.get(a["site"], set()), tous)
-        del a["cle"]
+        # Sans adresse en « https », l'adresse d'origine reste : collecte/https.py demandera si ce site y répond.
+        cle = a.pop("cle")
+        if not a["u"] and cle.startswith("http://") and cle.isprintable():
+            a["cle"] = cle
     # Un fichier dont la moitié des lignes ne se lit plus a changé de forme : on ne publie pas n'importe quoi.
     if bilan["lignes"] and bilan["ecartees"] > bilan["lignes"] * 0.5:
         raise SystemExit("GDELT a changé de forme : rien n'est gardé")
@@ -126,14 +147,14 @@ def collecter(debut: datetime.datetime, fin: datetime.datetime) -> tuple[list[di
     part = bilan["fichiers"] / max(1, bilan["fichiers"] + bilan["absents"] + bilan["refuses"])
     if part < 0.1:
         raise SystemExit(f"GDELT ne répond pas : {bilan['absents']} fichiers absents, {bilan['refuses']} refusés")
-    bilan["partiel"] = part < 0.5
+    bilan["partiel"], bilan["quarts"] = part < 0.5, sorted(lus - casses)
     return articles, bilan
 
 
 def principal() -> int:
-    sortie, debut, fin = sys.argv[1:4]
+    sortie, debut, fin, *suite = sys.argv[1:]
     bornes = [datetime.datetime.strptime(x, "%Y%m%d%H%M").replace(tzinfo=datetime.UTC) for x in (debut, fin)]
-    articles, bilan = collecter(*bornes)
+    articles, bilan = collecter(*bornes, json.loads(pathlib.Path(suite[0]).read_text(encoding="utf-8")) if suite else None)
     cible = pathlib.Path(sortie)
     cible.parent.mkdir(parents=True, exist_ok=True)
     essai = cible.with_name(cible.name + ".partiel")
@@ -141,6 +162,8 @@ def principal() -> int:
         for a in articles:
             f.write(json.dumps(a, ensure_ascii=False, separators=(",", ":")) + "\n")
     essai.replace(cible)
+    if suite:
+        pathlib.Path(suite[1]).write_text(json.dumps(bilan["quarts"]), encoding="utf-8")
     print(f"GDELT : {bilan['fichiers']} fichiers lus, {bilan['absents']} absents, {bilan['refuses']} refusés, {len(articles)} articles, {bilan['ecartees']} lignes écartées{' ; PARTIEL' if bilan['partiel'] else ''}")
     return 0
 

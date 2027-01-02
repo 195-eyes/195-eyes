@@ -214,6 +214,39 @@ class Gal(unittest.TestCase):
         with mock.patch("reseau.lire", lire), self.assertRaises(SystemExit):
             gal.collecter(d, d + gal.datetime.timedelta(minutes=5))
 
+    def test_un_quart_d_heure_manque_se_redemande(self):
+        """Seuls les quarts demandés se lisent, les plus récents d'abord ; un quart abîmé à moitié n'est pas un quart lu."""
+        jour, demandes = gal.datetime.datetime(2026, 12, 30, tzinfo=gal.datetime.UTC), []
+
+        def lire(url, **_):
+            demandes.append(h := url.split("/")[-1][8:12])
+            if h in ("0516", "0931"):
+                raise reseau.Refus("panne", 404 if h == "0516" else 503)
+            return gzip.compress(ligne(url=f"https://exemple.test/{h}")), {}
+        voulus = [f"2026-12-30T{h}Z" for h in ("05:15", "09:30", "12:00")]
+        with mock.patch("reseau.lire", lire):
+            articles, bilan = gal.collecter(jour, jour + gal.datetime.timedelta(hours=13), voulus)
+        self.assertEqual(demandes, ["1201", "1202", "0931", "0932", "0516", "0517"])
+        self.assertEqual((len(articles), bilan["quarts"]), (4, ["2026-12-30T05:15Z", "2026-12-30T12:00Z"]))
+
+    def test_un_gdelt_muet_ne_prend_pas_le_temps_des_flux(self):
+        jour, heure = gal.datetime.datetime(2026, 12, 30, tzinfo=gal.datetime.UTC), [0.0]
+
+        def lire(*_a, **_k):
+            heure[0] += 130
+            return gzip.compress(ligne()), {}
+        with mock.patch("reseau.lire", lire), mock.patch.object(gal.time, "monotonic", lambda: heure[0]):
+            bilan = gal.collecter(jour, jour + gal.datetime.timedelta(hours=2), gal.quarts.entre(jour, jour + gal.datetime.timedelta(hours=2)))[1]
+        self.assertEqual((bilan["fichiers"], bilan["quarts"]), (4, ["2026-12-30T01:30Z", "2026-12-30T01:45Z"]))
+
+    def test_une_adresse_en_http_arrive_jusqu_a_sa_relecture(self):
+        xs = gzip.compress(ligne(url="http://www.lemonde.fr/x", domain="lemonde.fr") + b"\n" + ligne())
+        with tempfile.TemporaryDirectory() as t, mock.patch("reseau.lire", lambda *_a, **_k: (xs, {})), mock.patch.object(gal, "chiffres", frozenset):
+            f = pathlib.Path(t) / "gal.jsonl.gz"
+            with mock.patch("sys.argv", ["gal.py", str(f), "202612302145", "202612302150"]):
+                gal.principal()
+            self.assertEqual(https.hotes(f, https.Registre()), {"www.lemonde.fr"})
+
     def test_ecriture_entiere_ou_rien(self):
         """Un demi-caractère dans un titre ne coupe pas le fichier, et un fichier partiel ne prend jamais sa place."""
         contenu = gzip.compress(ligne(title="Un pont \ud83d ferme pour travaux") + b"\n" + ligne(url="https://exemple.test/\ud83d"))

@@ -3,8 +3,9 @@
     python chaine/traduction/traduire.py <a-traduire.jsonl> <sortie.jsonl> --serveur llama-server --modele grand.gguf --temoin petit.gguf [--minutes 40] [--cases 4]
 
 Une ligne à l'entrée : id, l (langue), titre, resume, pour (les pays dont ce titre doit parler), part (ceux dont il parle « à part »),
-vers (les langues voulues ; toutes, si la ligne ne le dit pas).
-À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « q », 1 si le titre expose une personne privée ;
+vers (les langues voulues ; toutes, si la ligne ne le dit pas), meme (des titres [id, langue, titre] : racontent-ils le même événement ?),
+seule (cette question est la seule raison de lire ce titre).
+À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « m », la sûreté que l'événement est le même ; « q », 1 si le titre expose une personne privée ;
 « t », les traductions qui ont tout passé ; « r », la raison des refus.
 
 Trois temps. Le grand modèle dit si l'article parle vraiment du pays (tri/juge3.py), et si le titre expose quelqu'un (tri/prive.py).
@@ -22,12 +23,14 @@ import pathlib
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.request
 
 sys.path[:0] = [str(pathlib.Path(__file__).resolve().parents[1]), str(pathlib.Path(__file__).resolve().parents[1] / "tri")]
 import juge1  # noqa: E402
 import juge3  # noqa: E402
+import meme  # noqa: E402
 import prive  # noqa: E402
 from traduction import controles, negation, nombres, sens  # noqa: E402
 
@@ -68,7 +71,7 @@ class Modele:
 
     def __init__(self, serveur: str, poids: str, cases: int = 4, fils: int = 4, port: int = 8195, plus: tuple[str, ...] = ()):
         self.adresse, self.cases = f"http://127.0.0.1:{port}", cases
-        self.journal = open(f"{poids}.journal", "wb")  # noqa: SIM115 — fermé dans __exit__
+        self.journal = tempfile.TemporaryFile()  # noqa: SIM115 — fermé dans __exit__ ; jamais à côté du modèle, qui part dans un cache public
         self.programme = subprocess.Popen(  # noqa: S603
             [serveur, "-m", poids, "--host", "127.0.0.1", "--port", str(port), "-t", str(fils), "-tb", str(fils), "-np", str(2 * cases), "-c", str(2048 * cases),
              "-kvu", "-cram", "0", "-ctxcp", "0", "--swa-full", "-b", "512", "-ub", "256", "--reasoning", "off", "--no-webui", "--offline", *plus],
@@ -128,6 +131,11 @@ class Modele:
         texte = f"{a['titre']} — {a['resume'][:260]}" if a.get("resume") else a["titre"]
         return self._lettre(case, juge3.demande(pays, a["l"], texte), juge3.lire)
 
+    def rapprocher(self, a: dict, tete: str, case: int) -> float | None:
+        """La sûreté que ce titre raconte le même événement qu'un autre. Rien s'il n'a pas répondu."""
+        _, langue, titre = next(x for x in a["meme"] if x[0] == tete)
+        return self._lettre(case, meme.demande(a["l"], a["titre"], langue, titre), meme.lire)
+
     def exposer(self, a: dict, _: str, case: int) -> float | None:
         """La chance que ce titre expose une personne privée. Rien s'il n'a pas répondu."""
         return self._lettre(case, prive.demande(a["l"], a["titre"]), prive.lire)
@@ -174,14 +182,21 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
     return (elle, "") if sur >= sens.SUR else ("", "sens douteux")
 
 
-def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) -> list[dict]:
+VOTES = 0.28  # la part du temps qui va aux votes, avant toute traduction
+
+
+def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, traduction: bool = True) -> list[dict]:
+    """Sans « traduction » : les votes seulement. Le site montre alors les titres dans leur langue d'origine."""
     depart = time.time()
 
     def fin(part: float) -> float:
-        return depart + 60 * minutes * part
+        return depart + 60 * minutes * (part if traduction else min(1.0, part / VOTES))
 
     def voter(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x)
+
+    def rapprocher(modele: Modele, *x) -> float | None:
+        return modele.rapprocher(*x)
 
     def exposer(modele: Modele, *x) -> float | None:
         return modele.exposer(*x)
@@ -193,21 +208,25 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
         return choisir(modele, *x, juge)
     demandes = [[*a.get("pour", ()), *a.get("part", ())] for a in articles]
     with ouvrir() as grand:
+        memes = grand.tous(sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0]), fin(0.06), rapprocher)
         votes = grand.tous([(n, a, demandes[n]) for n, a in enumerate(articles) if demandes[n]], fin(0.16), voter)
         oui = {n: [p for p in a.get("pour", ()) if votes.get((n, p), (0, 0))[0] >= juge3.GRAND] for n, a in enumerate(articles)}
         cote = {n: [p for p in a.get("part", ()) if votes.get((n, p), (0, 0))[1] >= juge3.A_PART] for n, a in enumerate(articles)}
-        a_lire = [n for n in range(len(articles)) if oui[n] or cote[n] or not demandes[n]]
+        # Ni pays à vérifier, ni langue à servir : la ligne n'était là que pour la question de l'événement.
+        a_lire = [n for n, a in enumerate(articles) if oui[n] or cote[n] or (not demandes[n] and not a.get("seule"))]
         exposes = {n: x for (n, _), x in grand.tous([(n, articles[n], ["?"]) for n in a_lire], fin(0.22), exposer).items()}
     a_dire = [n for n in a_lire if exposes.get(n, 1) < prive.CACHE]  # sans réponse, le titre attend la prochaine fois
     langues = {n: [v for v in LANGUES if v != articles[n]["l"] and v in articles[n].get("vers", LANGUES)] for n in a_dire}
     with ouvrir_temoin() as petit:
-        contre = petit.tous([(n, articles[n], oui[n]) for n in a_lire if oui[n]], fin(0.28), voter)
+        contre = petit.tous([(n, articles[n], oui[n]) for n in a_lire if oui[n]], fin(VOTES), voter)
         # Le petit dit « non » à tous les pays du titre : il ne sera pas montré, on ne le traduit pas.
         a_dire = [n for n in a_dire if not oui[n] or cote[n] or any(contre.get((n, p), (1, 0))[0] >= juge3.PETIT for p in oui[n])]
-        seconds = petit.tous([(n, articles[n], langues[n]) for n in a_dire], fin(0.4), traduire)
+        seconds = petit.tous([(n, articles[n], langues[n]) for n in a_dire], fin(0.4), traduire) if traduction else {}
     temoins = {n: {v: seconds[n, v] for v in langues[n] if (n, v) in seconds} for n in a_dire}
-    with ouvrir() as grand:
-        dits = grand.tous([(n, articles[n] | {"temoin": temoins[n]}, langues[n]) for n in a_dire if temoins[n]], fin(1), dire)
+    dits = {}
+    if any(temoins.values()):
+        with ouvrir() as grand:
+            dits = grand.tous([(n, articles[n] | {"temoin": temoins[n]}, langues[n]) for n in a_dire if temoins[n]], fin(1), dire)
     sortie = []
     for n, a in enumerate(articles):
         # Le petit n'a pas eu le temps de répondre : le pays attend la prochaine mise à jour, sans réponse.
@@ -216,8 +235,9 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
         t = {l: dits[n, l][0] for l in LANGUES if (n, l) in dits and dits[n, l][0]}
         r = {l: dits[n, l][1] for l in LANGUES if (n, l) in dits and dits[n, l][1]}
         q = {"q": int(exposes[n] >= prive.CACHE)} if n in exposes else {}
-        if v or w or t or r or q:
-            sortie.append({"id": a["id"], **({"v": v} if v else {}), **({"w": w} if w else {}), **q, "t": t, "r": r})
+        m = {x[0]: round(memes[n, x[0]], 4) for x in a.get("meme", ()) if (n, x[0]) in memes}
+        if v or w or t or r or q or m:
+            sortie.append({"id": a["id"], **({"v": v} if v else {}), **({"w": w} if w else {}), **({"m": m} if m else {}), **q, "t": t, "r": r})
     return sortie
 
 
@@ -230,11 +250,12 @@ def principal() -> int:
     p.add_argument("--temoin", required=True)
     p.add_argument("--minutes", type=float, default=40)
     p.add_argument("--cases", type=int, default=4)
+    p.add_argument("--sans-traduire", action="store_true", help="les votes seulement, quand les machines de traduction manquent")
     p.add_argument("--plus", default="", help="réglages de plus pour le serveur, par exemple « -ngl 99 » avec une carte graphique")
     o = p.parse_args()
     articles = [json.loads(x) for x in pathlib.Path(o.entree).read_text(encoding="utf-8").splitlines() if x.strip()]
     depart, plus = time.time(), tuple(o.plus.split())
-    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge())
+    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge(), not o.sans_traduire)
     pathlib.Path(o.sortie).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in lignes), encoding="utf-8", newline="\n")
     raisons = collections.Counter(r for x in lignes for r in x["r"].values())
     votes = [y for x in lignes for y in x.get("v", {}).values()]

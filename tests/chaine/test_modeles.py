@@ -42,9 +42,12 @@ def goutte(h, a, b):
     """Un octet de temps en temps : la connexion vit, et rien n'arrive. L'horloge de l'essai saute après le premier."""
     h.send_response(206)
     h.end_headers()
+    vues = h.server.vues
     for x in BON[a:b + 1]:
         h.wfile.write(bytes([x]))
         h.wfile.flush()
+        if h.server.vues is not vues:
+            return  # l'essai suivant a commencé : son horloge n'est pas la nôtre
         h.server.heure = 1000.0
         threading.Event().wait(0.05)
 
@@ -181,6 +184,8 @@ class Prendre(unittest.TestCase):
         self.assertEqual(list(self.d.iterdir()), [])
 
     def test_la_liste(self):
+        noms = [f.get("copie", f["nom"]) for m in modeles.LISTE["modeles"].values() for f in m["fichiers"]]
+        self.assertEqual(len(noms), len(set(noms)))  # notre copie range tout au même endroit
         for m in modeles.LISTE["modeles"].values():
             for f in m["fichiers"]:
                 self.assertRegex(f["sha256"], "^[0-9a-f]{64}$")

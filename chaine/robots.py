@@ -61,6 +61,7 @@ class Regles:
     nomme: bool = False  # le site a écrit une règle pour nous, par notre nom
     signaux: tuple[tuple[str, str], ...] = ()
     lu: bool = True
+    reserve: bool = False  # l'en-tête de la réponse réserve la fouille
 
     def permet(self, chemin: str) -> bool:
         """La règle la plus longue l'emporte ; à égalité, la permission."""
@@ -216,6 +217,11 @@ def comprendre(texte: str) -> Regles:
     )
 
 
+def entete_reserve(tetes: dict) -> bool:
+    """La réserve de fouille du W3C, ou « noai » : ce site ne veut pas être lu par une machine comme la nôtre."""
+    return any(x.strip() != "0" for x in tetes.get("tdm-reservation", "0").split(",")) or bool(re.search(r"\bnoai\b", tetes.get("x-robots-tag", ""), re.I))
+
+
 DATEE = re.compile(r"/(19|20)\d\d([/-]\d{1,2}){1,2}(?!\d)|/(19|20)\d{6}(?!\d)")
 ACCUEIL = re.compile(r"(/[a-z]{2,3}([-_][a-z]{2,4})?)?(/(home|index|accueil|inicio|main|default|news|portal)(\.\w{2,5})?)?", re.I)
 PERDUE = re.compile(r"(^|[/_-])(4\d\d|(page-?)?not-?found|introuvable|error|erreur|fehler)\b", re.I)
@@ -256,12 +262,13 @@ def _autre_reserve(url: str) -> str:
 
 def regles(hote: str) -> Regles:
     try:
-        contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2, refuse=_autre_robots), TAILLE)
+        brut, tetes = reseau.lire(f"https://{hote}/robots.txt", TAILLE, delai=20, essais=2, refuse=_autre_robots)
+        contenu = reseau.ouvrir(brut, tetes, TAILLE)
     except reseau.Refus as e:
         # Un fichier absent n'interdit rien ; un refus, une panne ou un fichier énorme ferme tout.
         return Regles(lu=e.code in (404, 410))
     texte = _texte(contenu)
-    return Regles(lu=False) if texte is None else comprendre(texte)
+    return dataclasses.replace(Regles(lu=False) if texte is None else comprendre(texte), reserve=entete_reserve(tetes))
 
 
 def reserve(texte: str, chemin: str) -> bool:
@@ -279,10 +286,11 @@ def reserve(texte: str, chemin: str) -> bool:
         return True  # une adresse impossible à écrire : le doute protège le site
 
 
-def reserve_du_site(hote: str, chemin: str) -> bool:
+def reserve_du_site(hote: str, chemin: str, doute: bool | None = True) -> bool | None:
+    """« doute » : la réponse quand le site est en panne. Pour lire, c'est un refus ; pour retirer un journal du site, on attend qu'il réponde."""
     try:
         contenu = reseau.ouvrir(*reseau.lire(f"https://{hote}/.well-known/tdmrep.json", 4 * TAILLE, delai=20, essais=2, refuse=_autre_reserve), 4 * TAILLE)
     except reseau.Refus as e:
         # Beaucoup de sites répondent 403, ou renvoient vers l'accueil, pour un fichier qu'ils n'ont pas.
-        return e.code not in (400, 403, 404, 410) and not str(e).endswith(ABSENT)
+        return doute if e.code not in (400, 403, 404, 410) and not str(e).endswith(ABSENT) else False
     return reserve(contenu.decode("utf-8", "replace"), chemin)

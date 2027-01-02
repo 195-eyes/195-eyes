@@ -25,6 +25,7 @@ Le dépôt est public : ses machines ordinaires sont gratuites, sans compter dan
 | Éditer | 1 | 2 | 15 min |
 | Le troisième juge et la traduction, sur ARM | 6 | 15, préparation comprise | 12 h |
 | Assembler, construire, publier, relire | 1 | 5 | 40 min |
+| Le contrôle d'un septième des pays, sur ARM, une fois par jour | 1 | 15, à mesurer | 15 min |
 
 Soit **environ 17 heures de machine par jour**. Durées lues le 2 janvier 2027 sur une vraie mise à jour (53247414216), sauf la publication, estimée.
 

@@ -265,6 +265,8 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: write # la branche de données : des comptages, jamais un titre
+    outputs:
+      controler: ${{ steps.tirage.outputs.controler }}
     steps:
       - *depot
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -307,6 +309,27 @@ jobs:
           name: etat
           path: etat.clos
           retention-days: 3
+          compression-level: 0
+          overwrite: true
+      - id: tirage
+        name: Les titres à contrôler, une fois par jour
+        continue-on-error: true
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+          HEURE: ${{ needs.lire.outputs.heure }}
+        run: |
+          python3 chaine/edition/controle.py tirer travail/etat.jsonl.gz donnees/veille/controle.json a-controler.jsonl --heure "$HEURE"
+          if [ -s a-controler.jsonl ]; then
+            python3 chaine/edition/passage.py fermer a-controler.clos a-controler.jsonl
+            echo "controler=oui" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.tirage.outputs.controler == 'oui'
+        continue-on-error: true # un contrôle manqué n'empêche pas de publier
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: a-controler
+          path: a-controler.clos
+          retention-days: 1
           compression-level: 0
           overwrite: true
       - name: Ranger les comptages, en un seul commit
@@ -368,9 +391,41 @@ jobs:
           node scripts/verifier.mjs sortie "$ADRESSE" || { node scripts/publier.mjs --revenir "$WORKER"; exit 1; }
           if [ -d endormi ]; then node scripts/publier.mjs --deposer endormi "$WORKER" || echo "::warning::version de sommeil pas déposée"; fi
 
+  # Un modèle d'une autre famille rejuge des titres montrés : chaque pays une fois par semaine, un septième des pays par jour.
+  controler:
+    name: Contrôler des titres montrés
+    needs: assembler
+    if: needs.assembler.outputs.controler == 'oui'
+    runs-on: ubuntu-24.04-arm
+    container: *machine
+    continue-on-error: true # sans lui, le site continue, et le tirage recommence à la mise à jour suivante
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - *depot
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: a-controler
+      - name: Le contrôleur
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+        run: |
+          python3 chaine/modeles.py modeles controleur
+          python3 chaine/edition/passage.py ouvrir . a-controler.clos
+          python3 chaine/edition/controle.py juger a-controler.jsonl controle-lus.json --serveur /opt/llama/llama-server --modele modeles/controleur/controleur.gguf --minutes 25
+          python3 chaine/edition/passage.py fermer controle-lus.clos controle-lus.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: controle-lus
+          path: controle-lus.clos
+          retention-days: 1
+          compression-level: 0
+          overwrite: true
+
   veiller:
     name: Veiller
-    needs: publier
+    needs: [publier, assembler, controler]
     # Réussie ou non : c'est surtout quand une mise à jour échoue qu'il faut regarder.
     if: ${{ always() && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
@@ -383,6 +438,19 @@ jobs:
     steps:
       - *depot
       - run: bash scripts/donnees.sh prendre
+      - if: needs.controler.result == 'success' && needs.assembler.outputs.controler == 'oui'
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: controle-lus
+      - name: Ce que le contrôle retire, et les pays où les juges deviennent plus sévères
+        continue-on-error: true # ni de regarder si tout vit encore
+        env:
+          CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
+        run: |
+          if [ ! -f controle-lus.clos ]; then exit 0; fi
+          python3 chaine/edition/passage.py ouvrir . controle-lus.clos
+          python3 chaine/edition/controle.py ranger donnees/veille/controle.json donnees/veille/seuils.json controle-lus.json
       - name: L'horloge, le site, l'édition, le domaine
         env:
           JETON: ${{ secrets.GITHUB_TOKEN }}

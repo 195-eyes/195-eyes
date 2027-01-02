@@ -108,6 +108,7 @@ En place, dans `.github/` et sur GitHub (réglages publics relus le 31 décembre
 - CodeQL relit le code, zizmor relit les réglages de GitHub.
 - L'environnement « publication » n'accepte que la branche `main`.
 - Aucune dépendance Node.
+- Les propositions de Dependabot ne reçoivent aucun secret, et aucune n'entre sans une personne.
 
 Hors du dépôt : les mêmes contrôles tournent sur le poste avant chaque commit et chaque envoi. Le robot GitHub travaille avec un jeton d'une heure.
 

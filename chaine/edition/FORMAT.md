@@ -23,13 +23,15 @@ Toutes les trois heures, la chaîne écrit un dossier `edition/`. Le site se con
 Un titre se montre dans une langue si `l` est cette langue ou si `t` la contient. Sinon, la page prend le suivant : les listes sont plus longues que ce qu'on montre, les meilleurs d'abord.
 
 **Une vue** (`vues.FR`) :
-- `attente` : vrai si le pays n'a pas réussi son examen. Rien d'autre n'est alors donné : « Nous vérifions encore nos sources sur ce pays. »
+- `attente` : vrai si le pays n'a pas réussi son examen, ou si des titres sur lui attendent encore leur relecture alors qu'aucun n'est confirmé. Quand tout est relu, le pays n'attend plus, même si rien n'est confirmé. La page dit alors : « Nous vérifions encore nos sources sur ce pays. » Dans le second cas, `reste`, `trouves` et `inapercu` sont donnés aussi.
 - `heure` : seulement si cette vue vient d'une édition d'avant (4.7) : son heure à elle.
 - `n` : combien de pays parlent de lui. C'est le nombre d'yeux ouverts.
-- `parlent.DE` : `t` (ses titres, trois se montrent), `articles`, `medias`, `reconnus`, `part` (des articles lus de ce pays). Si aucun titre ne peut se montrer dans une langue, l'œil reste ouvert et dit pourquoi.
+- `reste` : les autres presses qui parlent sans doute de lui, mais attendent leur relecture, avec leur part probable (`{"DE": 0.012}`). Le site écrit alors « au moins », ne dit jamais « moins que d'habitude », et ne dit pas qui en parle le plus si l'une d'elles pouvait passer devant.
+- `trouves` : combien d'articles parlent sans doute de lui, avant la relecture. Ne sert qu'au garde-fou des hausses soudaines.
+- `parlent.DE` : `t` (ses titres, trois se montrent), `articles`, `medias`, `reconnus`, `part` (des articles lus de ce pays). Si aucun titre ne peut se montrer dans une langue, l'œil reste ouvert et dit pourquoi. Un œil s'ouvre sur un titre très sûr d'un média reconnu, ou sur deux titres de deux médias reconnus qui ont fait hésiter les juges : ceux-là se comptent et ne se montrent pas.
 - `cinq` : pour chaque langue du site, les titres du jour, dans l'ordre : cinq se montrent, les suivants sont en réserve. Jamais deux fois le même pays ni la même dépêche, et trois continents quand c'est possible.
 - `change` : `de`, `fois` (5.1), `sens` (`plus` ou `moins`), `sujet`, `articles`, `medias`.
-- `apart` : `n`, et `t` : sport, culture, voyages, faits divers.
+- `apart` : `n` (des articles), et `t` : sport, culture, voyages, faits divers. Ou `{"attente": true}` : il y en a sans doute, mais aucun n'est encore relu.
 - `inapercu` : `[{"evenement": "e12", "n": 43, "t": [..]}]`, ou `{"raison": "medias"}` si nous lisons trop peu de médias de ce pays pour le dire, ou `{"raison": "cherche"}` si nous n'avons pas pu chercher : il manque des heures à nos deux jours de mémoire, ou des titres de ce pays que la machine n'a pas eu le temps de lire.
 
 **Un événement** (`evenements.e12`) : `tete` (le titre qui le représente), `sujets`, `pays` (qui en parle), `t` (un titre par pays).
@@ -43,4 +45,4 @@ Par pays qui en parle : `liste`, tous les articles des médias reconnus (`[titre
 
 ## `comptages/2026-12-31.json`
 
-Des nombres seulement, jamais un titre. `lus` : `{"DE": [articles, médias]}` ; `regards` : `{"FR": {"DE": [articles, médias, articles à part]}}` ; `sujets` : `{"Q35865": {"DE": articles}}` ; `vote` : combien d'articles étrangers parlent à la fois de la France et d'un vote (la sécurité du silence électoral). C'est aussi ce que le site donne à télécharger. Quatre cents jours, puis un fichier par mois.
+Des nombres seulement, jamais un titre. `lus` : `{"DE": [articles, médias]}` ; `regards` : `{"FR": {"DE": [articles, médias, articles à part]}}` ; `reste` : `{"FR": ["DE", "JP"]}`, les presses dont les titres sur ce pays attendaient encore leur relecture, et qui manquent donc dans `regards`. Dans le fichier d'un mois, c'est `{"FR": {"DE": 3}}`, le nombre de jours (un vieux fichier sans ce champ ne sert pas de point de comparaison) ; `sujets` : `{"Q35865": {"DE": articles}}` ; `vote` : combien d'articles étrangers parlent à la fois de la France et d'un vote (la sécurité du silence électoral). C'est aussi ce que le site donne à télécharger. Quatre cents jours, puis un fichier par mois.

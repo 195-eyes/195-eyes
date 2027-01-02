@@ -56,13 +56,15 @@ export function comparerCles(t) {
   }
 }
 
+// « l'Iran » devient « l’Iran », comme dans nos textes. Jamais dans un titre d'origine : il reste celui du journal.
+const soigner = (s, l) => (l === 'fr' ? s.replace(/(?<=\p{L})'(?=\p{L})/gu, '’') : s);
 function lireTitre(x, i, codes, heure) {
   if (!codes.has(x.de)) return null;
   const u = lien(x.u, x.s);
   const o = nettoyer(x.o); const m = nettoyer(x.m || x.s, 80);
   if (!u || !o || !m) return null;
   const silence = x.silence == null ? null : periodes(x.silence, `titres[${i}].silence`);
-  const t = Object.fromEntries(Object.entries(x.t ?? {}).filter(([l]) => LANGUES.includes(l)).map(([l, s]) => [l, nettoyer(s)]).filter(([, s]) => s));
+  const t = Object.fromEntries(Object.entries(x.t ?? {}).filter(([l]) => LANGUES.includes(l)).map(([l, s]) => [l, soigner(nettoyer(s), l)]).filter(([, s]) => s));
   const l = /^[a-z]{2,3}(-[a-z0-9]{2,8})*$/i.test(x.l ?? '') ? x.l : 'und';
   const h = date(x.h, `titres[${i}].h`); if (h > heure + HEURE || h < heure - GARDE) return null;
   return { i, id: String(x.id).replace(/[^0-9a-z]/gi, ''), u, m, s: x.s, de: x.de, h: x.h, l, o, t, brut: { o: String(x.o), ...x.t }, reprises: x.reprises ?? 0, etat: codes.has(x.etat) ? x.etat : null, proprio: x.proprio ? nettoyer(x.proprio, 90) : null, silence };
@@ -147,7 +149,8 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
   const vues = {};
   for (const [c, v] of Object.entries(e.vues)) {
     if (!codes.has(c)) continue;
-    if (v.attente) { vues[c] = { attente: true }; continue; }
+    const reste = Object.fromEntries(Object.entries(v.reste ?? {}).filter(([de]) => codes.has(de) && de !== c).map(([de, p]) => [de, nombre(p, `vues.${c}.reste`)])); // ces presses attendent leur relecture
+    if (v.attente) { vues[c] = { attente: true, reste, inapercu: absences(v.inapercu, c) }; continue; }
     const parlent = {};
     for (const [de, x] of Object.entries(v.parlent ?? {})) {
       exiger(codes.has(de) && de !== c, `vues.${c}.parlent.${de}`);
@@ -157,10 +160,10 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
     }
     exiger(v.n === Object.keys(parlent).length, `vues.${c} : ${v.n} pays annoncés, ${Object.keys(parlent).length} donnés`);
     vues[c] = {
-      n: v.n, parlent, heure: v.heure && date(v.heure, `vues.${c}.heure`) ? v.heure : null,
+      n: v.n, reste, parlent, heure: v.heure && date(v.heure, `vues.${c}.heure`) ? v.heure : null,
       cinq: Object.fromEntries(LANGUES.map((l) => [l, places((Array.isArray(v.cinq) ? v.cinq : v.cinq?.[l]) ?? [], `vues.${c}.cinq`).filter((n) => titres[n].de !== c)])),
       change: (v.change ?? []).filter((x) => codes.has(x.de) && x.de !== c && nombre(x.fois, `vues.${c}.change`) > 0),
-      apart: v.apart ? { n: nombre(v.apart.n, `vues.${c}.apart`), t: places(v.apart.t, `vues.${c}.apart`).filter((n) => titres[n].de !== c) } : { n: 0, t: [] },
+      apart: v.apart?.attente ? { n: 0, t: [], attente: true } : v.apart ? { n: nombre(v.apart.n, `vues.${c}.apart`), t: places(v.apart.t, `vues.${c}.apart`).filter((n) => titres[n].de !== c) } : { n: 0, t: [] },
       inapercu: absences(v.inapercu, c),
     };
   }
@@ -168,7 +171,7 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
   // Un sujet n'existe que si le dictionnaire lui donne un nom dans les six langues : sinon la recherche ne répond rien.
   const dico = essayer(path.join(edition, 'sujets.json'), null) ?? essayer(path.join(referentiel, 'sujets.json'), {}); // une édition d'essai apporte ses propres sujets
   const nommes = Object.entries(dico.sujets ?? dico).filter(([k, x]) => /^Q\d{1,12}$/.test(k) && LANGUES.every((l) => (x.noms ?? x.nom)?.[l]))
-    .map(([code, x]) => { const noms = Object.fromEntries(LANGUES.map((l) => [l, nettoyer((x.noms ?? x.nom)[l], 80)])); return { code, noms: Object.fromEntries(LANGUES.map((l) => [l, enTete(noms[l], l)])), courants: noms, mots: x.mots ?? {}, grand: !!x.grand }; });
+    .map(([code, x]) => { const noms = Object.fromEntries(LANGUES.map((l) => [l, soigner(nettoyer((x.noms ?? x.nom)[l], 80), l)])); return { code, noms: Object.fromEntries(LANGUES.map((l) => [l, enTete(noms[l], l)])), courants: noms, mots: x.mots ?? {}, grand: !!x.grand }; });
   const connus = new Set(nommes.map((x) => x.code));
   const sujets = {};
   for (const [q, x] of Object.entries(e.sujets ?? {})) {
@@ -191,6 +194,9 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
     };
   }
 
+  // Un dixième des regards attend encore : les classements peuvent changer, et la page le dit.
+  const compter = (f) => Object.values(vues).reduce((n, v) => n + f(v), 0);
+  const enCours = compter((v) => Object.keys(v.reste).length) * 10 > compter((v) => v.n ?? 0);
   // « Ce qui change » se compare aux trente jours d'avant : sans eux, la page le dit au lieu de répondre « rien ».
   const recul = Math.max(0, ...Object.values(fiches).map((x) => x.courbe.slice(0, -1).filter((n) => n !== null).length)) >= 24;
   const comparer = (e.comparer ?? []).filter((x) => evenements[x.evenement]?.tete != null).slice(0, 3).map((x) => ({
@@ -202,7 +208,7 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
   const nomsSujets = Object.fromEntries(nommes.map((x) => [x.code, x.noms])); const sujetsCourants = Object.fromEntries(nommes.map((x) => [x.code, x.courants]));
   const paroles = Object.fromEntries(LANGUES.map((l) => [l, parler(l, textes[l])]));
   return {
-    edition, comptages, sommeil, reponses, provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
+    edition, comptages, sommeil, reponses, provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, enCours, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
     compte: { refuses, tus }, silence: finSilence ? new Date(finSilence).toISOString() : null, silenceEntier: !!e.silence && !!finSilence && !tus, // la chaîne a aussi retiré ces articles des comptes
   };
 }

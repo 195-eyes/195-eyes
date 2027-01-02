@@ -118,7 +118,8 @@
    "ouvert": "{Presse2} berichtet {du_pays}",
    "ferme": "{nom2}: heute nichts Sicheres gefunden",
    "vide": "{nom2}: keine Zeitung gelesen",
-   "echec": "{nom2}: Presse diesmal nicht lesbar"
+   "echec": "{nom2}: Presse diesmal nicht lesbar",
+   "attente": "{nom2}: wir prüfen noch"
   },
   "etats": {
    "rien_sur": "Wir haben heute nichts Sicheres gefunden.",
@@ -127,6 +128,7 @@
    "aucun_journal_detail": "Unsere Quellen nennen keine, die wir lesen können.",
    "lecture_echouee": "Wir konnten die Presse dieses Landes oder Gebiets diesmal nicht lesen.",
    "lecture_echouee_detail": "Bei der nächsten Aktualisierung versuchen wir es wieder.",
+   "en_cours": "Wir haben die Schlagzeilen dieser Aktualisierung noch nicht alle geprüft. Diese Zahlen können noch steigen.",
    "verification": "Wir prüfen noch unsere Quellen zu diesem Land oder Gebiet.",
    "verification_detail": "Solange diese Arbeit nicht fertig ist, zeigen wir dazu keine Schlagzeilen.",
    "sans_traduction": "{Presse2} berichtet {du_pays}, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung.",
@@ -177,7 +179,7 @@
    "glisser": "Wischen Sie, um die anderen Länder zu sehen.",
    "ouvert": "Offenes Auge: Die Presse dort berichtet {du_pays}.",
    "ferme": "Geschlossenes Auge: Wir haben heute nichts Sicheres gefunden.",
-   "vide": "Leerer Platz: Wir lesen keine Zeitung von dort, oder es hat diesmal nicht geklappt.",
+   "vide": "Leerer Platz: Wir lesen keine Zeitung von dort, es hat diesmal nicht geklappt, oder wir prüfen noch.",
    "liste": "Alle Länder als Liste"
   },
   "fiche": {
@@ -305,7 +307,7 @@
   "part": "{part} der Artikel",
   "courbe": "Die letzten 30 Tage",
   "courbe_legende": "Wie viele Länder {du_pays} berichten, Tag für Tag",
-  "courbe_manque": "Tag ohne Zahlen",
+  "courbe_manque": "Tag ohne vollständige Zahlen",
   "medias": "Die großen Medien dort",
   "medias_note": "Eine Auswahl aus den anerkannten Medien, die wir lesen. Das ist keine Rangliste.",
   "medias_ouvrir": "Website von {media} öffnen",
@@ -404,6 +406,7 @@
    "regards": "`regards` (Blicke): für jedes Land, über das berichtet wird, und dann für jedes Land, das darüber berichtet, die Zahl der Artikel, die Zahl der Medien und die gesondert gezählten Artikel (Sport, Kultur, Reisen, Vermischtes).",
    "sujets": "`sujets` (Themen): für jedes Thema die Zahl der Artikel pro Land. Das Thema ist mit seiner Nummer aus [Wikidata](wikidata) angegeben.",
    "absent": "Fehlt ein Land in `lus`, haben wir an diesem Tag keine Zeitung von dort gelesen. Das ist keine Null.",
+   "reste": "`reste`, in der JSON-Datei: für jedes Land die Pressen, deren Schlagzeilen noch auf ihre Prüfung warteten. Sie fehlen in beiden Dateien und sind keine Nullen.",
    "part": "So berechnen Sie einen Anteil: die Artikel aus `regards`, geteilt durch die Artikel aus `lus` für das Land, das berichtet.",
    "methode": "Die Rechenregeln stehen in der [Methode](methode)."
   }
@@ -504,14 +507,14 @@
   "decision": {
    "titre": "Wie die Website entscheidet, um welches Land es geht",
    "p1": "Ein Wort genügt nicht. Im Englischen ist „Georgia“ ein Land, aber auch ein US-Bundesstaat. „Jordan“ ist ein Land, aber auch ein Vorname.",
-   "p2": "Deshalb lesen drei Programme die Schlagzeilen. Das erste kennt die Namen, die Städte, die Institutionen und die Verwechslungsfallen jedes Landes. Das zweite beurteilt den Sinn des Satzes. Das dritte liest noch einmal, was wir zeigen wollen. Zögert eines von ihnen, entscheidet ein viertes. Beim ersten Nein fällt die Schlagzeile weg.",
+   "p2": "Deshalb lesen drei Programme die Schlagzeilen. Das erste kennt die Namen, die Städte, die Institutionen und die Verwechslungsfallen jedes Landes. Das zweite beurteilt den Sinn des Satzes. Das dritte liest noch einmal, was wir zeigen wollen. Zögert eines von ihnen, entscheidet ein viertes. Beim ersten Nein fällt die Schlagzeile weg. Eine Schlagzeile, bei der sie gezögert haben, wird gezählt, aber auf der Seite dieses Landes nicht gezeigt.",
    "p3": "Sport, Kultur, Reisen und Vermischtes haben ihre eigene Zahl. Sie öffnen kein Auge."
   },
   "yeux": {
    "titre": "Was jedes Auge bedeutet",
    "ouvert": "Offen: In den letzten 24 Stunden haben mindestens zwei Medien aus diesem Land oder Gebiet, darunter ein anerkanntes, einen Artikel veröffentlicht, in dem es wirklich um Ihr Land geht. Wenn wir nur eines lesen, genügt es, sofern es anerkannt ist.",
    "ferme": "Geschlossen: Wir haben heute nichts Sicheres gefunden. Ein Artikel kann uns entgangen sein.",
-   "vide": "Leerer Platz: Wir lesen keine Zeitung von dort, oder es hat diesmal nicht geklappt.",
+   "vide": "Leerer Platz: Wir lesen keine Zeitung von dort, es hat diesmal nicht geklappt, oder wir prüfen noch.",
    "preuve": "Jede Zahl lässt sich öffnen: Sie sehen die Artikel der anerkannten Medien und die Zahl der übrigen."
   },
   "traduction": {
@@ -561,7 +564,7 @@
    "p1": "Für jede Schlagzeile und jedes Land gibt es drei Antworten: ja, gesondert, nein. „Gesondert“ umfasst Sport, Kultur, Reisen und Vermischtes ohne Bedeutung für das ganze Land.",
    "p2": "Der erste Prüfer hat für jedes Land eine Akte: seine Namen und die seiner Bewohner, seine Städte, Institutionen, politische Führung und Verwechslungsfallen, in vielen Sprachen. Die Namen stammen aus [Wikidata](wikidata) und CLDR, die Liste der Fallen wurde für diese Website geschrieben.",
    "p3": "Der zweite Prüfer ist ein freies Modell, {modele_juge}, trainiert mit Schlagzeilen, bei denen die Antwort schon feststand. Er liest die Schlagzeile und die Zusammenfassung und sagt, ob es wirklich um das Land geht. Der dritte, {modele_temoin}, liest die Schlagzeilen noch einmal, die gezeigt werden sollen. Sagt er Nein, fällt die Schlagzeile weg. Zögert einer dieser beiden, entscheidet das Modell, das übersetzt, {modele_traduction}.",
-   "p4": "Eine Schlagzeile zählt, wenn die ersten beiden Prüfer Ja sagen und sie beim erneuten Lesen nicht abgelehnt wurde. Gezeigt wird sie, wenn der dritte sicher ist oder wenn das Modell, das übersetzt, dafür entschieden hat. Ein Auge öffnet sich nur, wenn mindestens ein Artikel aus einem anerkannten Medium so bestätigt wurde."
+   "p4": "Eine Schlagzeile zählt, wenn die ersten beiden Prüfer Ja sagen und sie beim erneuten Lesen nicht abgelehnt wurde. Gezeigt wird sie, wenn der zweite und der dritte sehr sicher sind. Haben sie gezögert und hat dann ein vierter Ja gesagt, wird sie gezählt, aber nicht gezeigt. Das gilt auch für eine zu lange Schlagzeile oder eine Sprache, die wir schlecht übersetzen. Ein Auge öffnet sich nur, wenn eine sehr sichere Schlagzeile aus einem anerkannten Medium bestätigt wurde, oder zwei Schlagzeilen aus zwei anerkannten Medien."
   },
   "examens": {
    "titre": "Die Prüfung für jedes Land",

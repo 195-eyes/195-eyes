@@ -1,6 +1,12 @@
 """Le troisième juge : le petit modèle qui traduit lit le titre et son résumé, et dit si l'article parle vraiment du pays. S'il hésite,
 ou si le second juge hésitait, le grand tranche.
 
+Deux niveaux. Un titre se montre si le second juge et le petit modèle sont tous deux très sûrs (MONTRE). S'il a fait hésiter, puis que le grand
+a dit oui, il sert seulement à compter. Mesuré le 2 janvier 2027 sur deux examens de mille titres, sans compter deux fois le même pays : 98,9 et
+97,8 titres montrés sur 100 sont justes, contre 94,9 et 94,8 quand on montrait aussi les autres ; deux bons titres sur trois restent.
+La règle a été choisie sur ces deux examens, donc ces chiffres sont flatteurs. Un examen neuf, tiré au hasard dans ce qui se montrerait, a donné
+96,2 (marge 93,9 à 97,7) : sous le but de 98. Une règle plus sévère est à l'étude.
+
 Il ne voit que les titres que nous voulons montrer. Mesuré le 31 décembre 2026 sur 419 titres étrangers que l'on avait étiquetés :
 avec l'accord des deux modèles, 97,7 titres montrés sur 100 sont justes, contre 93,8 sans eux. Le 2 janvier 2027, sur les 1 098 titres de
 l'examen général : 94,8 sur 100 quand le grand ne lit que les hésitants, 95,0 quand il les lit tous ; et 76 vrais titres sur 100 trouvés, contre 75.
@@ -12,8 +18,9 @@ import pathlib
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 GRAND, PETIT = 0.995, 0.30  # la sûreté demandée au grand modèle ; le petit doit seulement ne pas dire le contraire
-NET = 0.90  # l'accord du petit suffit, sans le grand, quand le second juge est lui-même très sûr (editer.NET)
-A_PART = 0.90  # pour le coin « à part » : avec le second juge, 95 titres sur 100 y sont à leur place, contre 85 sans ce vote
+NET, SUR = 0.90, 0.95  # l'accord du petit suffit, sans le grand, quand le second juge est lui-même très sûr (editer.NET) : pour compter, pour montrer
+COMPTE, MONTRE = 0.999, 1.0  # ce qui se garde d'un titre accepté : « il compte », ou « il compte et il se montre »
+A_PART = 0.95  # pour le coin « à part » : sur les deux examens, 92 et 95 titres sur 100 y sont à leur place
 LETTRES = {"A": 2, "B": 1, "C": 0}
 CONSIGNE = """You label press headlines for a careful website that shows each country what the foreign press says about it. One question: is this article really about the given country?
 

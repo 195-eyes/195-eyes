@@ -64,7 +64,7 @@ class Traduire(unittest.TestCase):
     def test_sans_traduire_les_votes_restent(self):
         """Les machines de traduction manquent : le titre est vérifié, il se montrera dans sa langue, et sa traduction sera redemandée."""
         grand, petit = Faux(BON, votes={"PT": 1.0}), Faux(BON, votes={"PT": 1.0})
-        r, = traduire.verser([ARTICLE | {"pour": ["PT"]}], lambda: contextlib.nullcontext(grand), lambda: contextlib.nullcontext(petit), 1.0, self.juge, traduction=False)
+        r, = traduire.verser([ARTICLE | {"pour": ["PT"], "net": ["PT"]}], lambda: contextlib.nullcontext(grand), lambda: contextlib.nullcontext(petit), 1.0, self.juge, traduction=False)
         self.assertEqual((r, grand.vus, petit.vus), ({"id": "a", "v": {"PT": 1.0}, "q": 0, "t": {}, "r": {}}, [], []))
 
     def test_le_temoin_dit_autre_chose(self):
@@ -114,7 +114,7 @@ class Traduire(unittest.TestCase):
             time.sleep(.5)
             yield modele
         grand, petit = Faux(BON, votes={"PT": 1.0}), Faux(BON, votes={"PT": 1.0})
-        r, = traduire.verser([ARTICLE | {"pour": ["PT"]}], lambda: lent(grand), lambda: lent(petit), 0.02, self.juge)
+        r, = traduire.verser([ARTICLE | {"pour": ["PT"], "net": ["PT"]}], lambda: lent(grand), lambda: lent(petit), 0.02, self.juge)
         self.assertEqual((r["v"], len(r["t"])), ({"PT": 1.0}, 5))
 
     def test_le_temps_total_est_borne(self):
@@ -124,7 +124,7 @@ class Traduire(unittest.TestCase):
             time.sleep(.4)
             yield m
         grand, petit = Faux(BON, duree=.02, votes={"PT": 1.0}), Faux(BON, duree=.02, votes={"PT": 1.0})
-        articles = [ARTICLE | {"id": str(i), "pour": ["PT"]} for i in range(400)]
+        articles = [ARTICLE | {"id": str(i), "pour": ["PT"], "net": ["PT"]} for i in range(400)]
         avant = time.time()
         r = traduire.verser(articles, lambda: lent(grand), lambda: lent(petit), 1.0, self.juge, tout=1.5 / 60)
         self.assertLess(time.time() - avant, 2.6)
@@ -137,21 +137,21 @@ class Traduire(unittest.TestCase):
         def ouvrir():
             ouvertures.append(len(gardes))
             return contextlib.nullcontext(Faux(BON, votes={"PT": 1.0}))
-        r = traduire.verser([ARTICLE | {"pour": ["PT"]}], ouvrir, lambda: contextlib.nullcontext(Faux(BON, votes={"PT": 1.0})), 1.0, self.juge, garder=gardes.append)
+        r = traduire.verser([ARTICLE | {"pour": ["PT"], "net": ["PT"], "haut": ["PT"]}], ouvrir, lambda: contextlib.nullcontext(Faux(BON, votes={"PT": 1.0})), 1.0, self.juge, garder=gardes.append)
         self.assertEqual(gardes, [[{"id": "a", "e": {"PT": 1.0}, "t": {}, "r": {}}], [{"id": "a", "v": {"PT": 1.0}, "q": 0, "t": {}, "r": {}}]])
         self.assertEqual((ouvertures, r[0]["t"]), ([1], BON))  # le grand ne s'ouvre qu'une fois
 
     def test_le_petit_suffit_quand_le_second_juge_est_tres_sur(self):
-        """Le grand ne relit que les hésitants. Le petit dit non : personne d'autre n'est interrogé."""
+        """Le grand ne relit que les titres que le petit n'a pas suffi à départager. Le petit dit non : personne d'autre n'est interrogé."""
         class M(Faux):
             def voter(self, a, pays, case):
                 lus.append((a["id"], pays))
                 return super().voter(a, pays, case)
-        for petit, net, v, demande in ((.95, True, 1.0, False), (.95, False, .999, True), (.89, True, .999, True), (.1, True, 0.0, False)):
+        for petit, net, v, demande in ((.95, True, 1.0, False), (.92, True, .999, False), (.95, False, .999, True), (.89, True, .999, True), (.1, True, 0.0, False)):
             with self.subTest(f"{petit} {net}"):
                 lus = []
                 r, = self.verser(M(BON, votes={"PT": .999}), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"], "net": ["PT"] if net else []}])
-                self.assertEqual((r["v"]["PT"], bool(lus), bool(r["t"])), (v, demande, v > 0))
+                self.assertEqual((r["v"]["PT"], bool(lus), bool(r["t"])), (v, demande, v == juge3.MONTRE))  # un titre qui a fait hésiter compte, sans se montrer
 
     def test_le_petit_n_est_pas_redemande(self):
         """Le grand n'a pas répondu : la réponse du petit revient avec le titre, et seul le grand est interrogé la fois d'après."""
@@ -225,7 +225,7 @@ class Traduire(unittest.TestCase):
                 autres.add(case)
                 return super().traduire(a, vers, case)
         cases, autres = set(), set()
-        articles = [ARTICLE | {"id": str(i), "pour": ["PT"]} for i in range(12)]
+        articles = [ARTICLE | {"id": str(i), "pour": ["PT"], "net": ["PT"]} for i in range(12)]
         self.verser(M(BON, duree=.005, votes={"PT": 1.0}), M(BON, duree=.005, votes={"PT": 1.0}), articles)
         self.assertEqual((cases, autres), ({0}, {0, 1, 2, 3}))
 
@@ -246,8 +246,8 @@ class Traduire(unittest.TestCase):
         for expose, q, traduit in ((.9, 1, 0), (prive.CACHE, 1, 0), (.1, 0, 5), (None, None, 0)):
             with self.subTest(expose):
                 grand = Faux(BON, votes={"PT": .999}, expose=expose)
-                r, = self.verser(grand, Faux(BON, votes={"PT": .9}, expose=expose), [ARTICLE | {"pour": ["PT"]}])
-                self.assertEqual((r.get("q"), len(r["t"]), len(grand.vus), r["v"]), (q, traduit, traduit, {"PT": .999}))
+                r, = self.verser(grand, Faux(BON, votes={"PT": .96}, expose=expose), [ARTICLE | {"pour": ["PT"], "net": ["PT"]}])
+                self.assertEqual((r.get("q"), len(r["t"]), len(grand.vus), r["v"]), (q, traduit, traduit, {"PT": 1.0}))
 
     def test_la_lettre_du_modele(self):
         p = [{"token": " A", "logprob": -0.1}, {"token": "B", "logprob": -2.5}]
@@ -255,22 +255,22 @@ class Traduire(unittest.TestCase):
         self.assertIsNone(prive.lire([{"token": "Hello", "logprob": -0.01}]))
 
     def test_les_deux_modeles_votent(self):
-        """Montré seulement si le grand est sûr et que le petit ne dit pas le contraire ; un titre refusé n'est pas traduit."""
-        for grand, petit, v, traduit in ((.999, .9, .999, True), (.999, .1, 0.0, False), (.98, .9, .98, False), (.999, None, None, False), (None, .9, None, False)):
+        """Un pays où l'on a constaté des erreurs : montré seulement si les trois sont très sûrs ; un titre refusé n'est pas traduit."""
+        for grand, petit, v, traduit in ((.997, .95, 1.0, True), (.997, .9, .997, False), (1.0, .9, .999, False), (.999, .1, 0.0, False), (.98, .95, .98, False), (.999, None, None, False), (None, .95, None, False)):
             with self.subTest(f"{grand} {petit}"):
-                r = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"]}])
+                r = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"], "net": ["PT"], "haut": ["PT"]}])
                 self.assertEqual([x["v"]["PT"] for x in r if "v" in x], [v] if v is not None else [])
                 self.assertEqual(bool(r and r[0]["t"]), traduit)
 
     def test_a_part_demande_aussi_l_accord_du_grand(self):
-        for sur, traduit in ((.9, True), (.89, False)):
+        for sur, traduit in ((.95, True), (.94, False)):
             with self.subTest(sur):
                 petit = Faux(BON)
                 r, = self.verser(Faux(BON, cotes={"PT": sur}), petit, [ARTICLE | {"part": ["PT"]}])
                 self.assertEqual((r["w"], r.get("v"), bool(r["t"]), r.get("q")), ({"PT": sur}, None, traduit, 0 if traduit else None))
 
     def test_un_pays_refuse_n_en_refuse_pas_un_autre(self):
-        r, = self.verser(Faux(BON, votes={"PT": 1.0, "ES": .2}), Faux(BON, votes={"PT": 1.0, "ES": .5}), [ARTICLE | {"pour": ["ES", "PT"]}])
+        r, = self.verser(Faux(BON, votes={"PT": 1.0, "ES": .2}), Faux(BON, votes={"PT": 1.0, "ES": .5}), [ARTICLE | {"pour": ["ES", "PT"], "net": ["ES", "PT"]}])
         self.assertEqual((r["v"], r["t"]), ({"ES": .2, "PT": 1.0}, BON))
 
     def test_la_reponse_du_troisieme_juge(self):

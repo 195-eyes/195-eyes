@@ -1,6 +1,7 @@
 {
  "telephone_hebergeur": "+1 888 993 5273",
  "jours_statistiques": 31,
+ "au_moins": true,
  "medias_minimum": 5,
  "modele_juge": "bge-reranker-v2-m3",
  "modele_traduction": "Gemma 4 12B",

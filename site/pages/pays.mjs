@@ -6,11 +6,12 @@ const parPart = (parlent) => Object.entries(parlent).sort((a, b) => (b[1].articl
 const moins = (site) => (site.auMoins ? '_moins' : '');
 
 // L'état de chaque œil du mur : ouvert, fermé (« rien trouvé de sûr »), vide (« aucun journal lu »), échec, ou « moi ».
-export function mur(site, l, ouverts, moi = null) {
+// « attendent » : les presses dont les titres ne sont pas encore relus. Leur œil n'est pas fermé, leur place attend.
+export function mur(site, l, ouverts, moi = null, attendent = {}) {
   const t = site.paroles[l]; const f = formes(site, l, moi); const max = Math.max(1e-9, ...Object.values(ouverts));
   return site.pays.map(({ code, statut }) => {
-    const etat = code === moi ? 'moi' : ouverts[code] !== undefined ? 'ouvert' : site.lus[code] ? 'ferme' : site.echecs.has(code) ? 'echec' : 'vide';
-    return { code, nom: nomPays(site, l, code), territoire: statut === 'territoire', etat, dit: etat === 'moi' ? t('commun.choix.votre_pays') : moi || etat !== 'ouvert' ? t(`commun.oeil.${etat}`, { ...f, ...formes(site, l, code, '2') }) : null, part: ouverts[code] === undefined ? 0 : Math.sqrt(ouverts[code] / max) };
+    const attend = code !== moi && ouverts[code] === undefined && attendent[code] !== undefined; const etat = code === moi ? 'moi' : ouverts[code] !== undefined ? 'ouvert' : attend ? 'vide' : site.lus[code] ? 'ferme' : site.echecs.has(code) ? 'echec' : 'vide';
+    return { code, nom: nomPays(site, l, code), territoire: statut === 'territoire', etat, dit: etat === 'moi' ? t('commun.choix.votre_pays') : attend ? t('commun.oeil.attente', formes(site, l, code, '2')) : moi || etat !== 'ouvert' ? t(`commun.oeil.${etat}`, { ...f, ...formes(site, l, code, '2') }) : null, part: ouverts[code] === undefined ? 0 : Math.sqrt(ouverts[code] / max) };
   }).sort((a, b) => t.collation.compare(a.nom, b.nom));
 }
 
@@ -30,6 +31,7 @@ export const compte = (site, l, c, n) => (n ? site.paroles[l](`aujourdhui.compte
 export function introduire(site, l, c) {
   const t = site.paroles[l]; const f = formes(site, l, c); const v = site.vues[c]; const x = site.fiches[c]; const lu = site.lus[c]; const r = [];
   if (!v || v.attente) return r;
+  const attendent = Object.values(v.reste); // les presses dont les titres ne sont pas encore relus
   const jours = (x?.courbe ?? []).filter((n) => n !== null).sort((a, b) => a - b);
   if (jours.length >= 20) {
     const mediane = jours[Math.floor(jours.length / 2)]; const moitie = Object.keys(site.lus).length / 2;
@@ -37,17 +39,20 @@ export function introduire(site, l, c) {
     if (jours[0] > moitie) p('souvent');
     else {
       if (mediane <= 3) { p('rare', Math.max(1, jours[Math.ceil(jours.length * 0.9) - 1])); } else p('ordinaire', mediane);
-      if (!v.n) p('jour_zero'); else p(v.n > mediane * 1.25 ? 'jour_plus' : v.n < mediane * 0.75 ? 'jour_moins' : 'jour_pareil', v.n);
+      // Tant que des titres attendent leur relecture, le compte peut encore monter : ni « moins », ni « comme d'habitude ».
+      if (!v.n) p('jour_zero'); else if (v.n > mediane * 1.25) p('jour_plus', v.n); else if (!attendent.length) p(v.n < mediane * 0.75 ? 'jour_moins' : 'jour_pareil', v.n);
     }
   }
+  const sur = ([, y]) => !attendent.some((part) => part >= y.part); // une presse pas encore relue pouvait passer devant
   const gros = parPart(v.parlent).filter(([, y]) => y.articles >= 5);
-  if (gros.length) {
+  if (gros.length && sur(gros[0])) {
     r.push(t('pays.intro.premier', { ...f, ...formes(site, l, gros[0][0], '2'), part: t.part(gros[0][1].part) }));
     const proches = gros.slice(1, 4).filter(([, y]) => y.part >= gros[0][1].part / 3);
     if (proches.length > 1) r.push(t('pays.intro.suivants', { ...f, ...listes(site, l, proches.map(([k]) => k)) }));
   }
   if (r.length < 4 && lu) {
-    if (x?.regarde?.length) r.push(t('pays.intro.sa_presse', { ...f, ...listes(site, l, x.regarde.slice(0, 3).map(([k]) => k)) }));
+    const ailleurs = Math.max(0, ...Object.values(site.vues).map((y) => y.reste[c] ?? 0));
+    if (x?.regarde?.length && x.regarde.slice(0, 3).every(([, p]) => (p ?? 0) > ailleurs)) r.push(t('pays.intro.sa_presse', { ...f, ...listes(site, l, x.regarde.slice(0, 3).map(([k]) => k)) }));
     else if (x?.sujets?.length) r.push(t('pays.intro.ses_sujets', { ...f, sujets: lister(l, x.sujets.slice(0, 3).map(([q]) => site.sujetsCourants[q][l])) }));
     else r.push(t('pays.intro.lecture', { ...f, medias: compter(t, 'medias', lu.medias) }));
   }
@@ -59,7 +64,7 @@ const listes = (site, l, cs) => { const xs = cs.map((c) => formes(site, l, c)); 
 export function aujourdhui(site, l, c, { parPays = 3 } = {}) {
   const t = site.paroles[l]; const f = formes(site, l, c); const v = site.vues[c];
   const base = { code: c, moi: c, seo: 'pays', indexer: assez(site, c), fil: [{ nom: f.nom, u: site.adresse('aujourdhui', l, c) }], flux: site.adresse('flux', l, c) };
-  if (!v || v.attente) return cadre(site, l, 'aujourdhui', { ...base, indexer: false, corps: { attente: true, n: 0, mur: mur(site, l, {}, c), ailleurs: regardes(site, l, 10) } });
+  if (!v || v.attente) return cadre(site, l, 'aujourdhui', { ...base, indexer: false, corps: { attente: true, n: 0, mur: mur(site, l, {}, c, v?.reste), ailleurs: regardes(site, l, 10) } });
   const parlent = parPart(v.parlent).map(([de, x]) => {
     const g = formes(site, l, de, '2'); const xs = montrer(site, x.t, l, parPays);
     return {
@@ -72,8 +77,8 @@ export function aujourdhui(site, l, c, { parPays = 3 } = {}) {
     ...base, heureVue: v.heure,
     corps: {
       n: v.n, compte: compte(site, l, c, v.n), image: v.n ? t(`partage.image_phrase${moins(site)}`, { n: v.n, ...f }) : null, intro: introduire(site, l, c), parlent, cinq,
-      mur: mur(site, l, Object.fromEntries(Object.entries(v.parlent).map(([k, x]) => [k, x.part])), c),
-      recul: site.recul, change: v.change.slice(0, 3).map((x) => changement(site, l, x, c)), apart: { n: v.apart.n, titres: montrer(site, v.apart.t, l, 4).map((x) => titre(site, x, l)) },
+      mur: mur(site, l, Object.fromEntries(Object.entries(v.parlent).map(([k, x]) => [k, x.part])), c, v.reste),
+      recul: site.recul, enCours: Object.keys(v.reste).length > 0, change: v.change.slice(0, 3).map((x) => changement(site, l, x, c)), apart: { n: v.apart.n, attente: !!v.apart.attente, titres: montrer(site, v.apart.t, l, 4).map((x) => titre(site, x, l)) },
       ailleurs: v.n ? [] : regardes(site, l, 10),
       // Ce que « Vos pays » montre en premier, sans rien demander de plus au réseau.
       nombres: Object.fromEntries(Object.entries(site.vues).filter(([, x]) => x.n).map(([k, x]) => [k, x.n])),
@@ -92,7 +97,7 @@ export function changement(site, l, x, c) {
 export function inapercu(site, l, c) {
   const t = site.paroles[l]; const f = formes(site, l, c); const v = site.vues[c];
   const base = { code: c, moi: c, seo: 'inapercu', indexer: false, fil: [{ nom: t('commun.onglets.inapercu'), u: site.adresse('inapercu', l) }, { nom: f.nom, u: site.adresse('inapercu', l, c) }] };
-  if (!v || v.attente) return cadre(site, l, 'inapercu', { ...base, corps: { attente: true, liste: [], mur: mur(site, l, {}, c) } });
+  if (!v || (v.attente && v.inapercu === null)) return cadre(site, l, 'inapercu', { ...base, corps: { attente: true, liste: [], mur: mur(site, l, {}, c) } });
   if (!site.aEvenements) return cadre(site, l, 'inapercu', { ...base, corps: { absent: true, liste: [], mur: mur(site, l, {}, c) } });
   // Aucun média lu n'est pas « trop peu de médias » : le français écrirait « 1 média » pour zéro.
   const seuil = site.mesures.medias_minimum; const lu = site.lus[c]?.medias;
@@ -124,7 +129,8 @@ export function fiche(site, l, c) {
       fiche: true, territoire: site.pays.find((p) => p.code === c).statut === 'territoire', medias: lu ? t('pays.medias_lus', { n: lu.medias }) : null, echec: site.echecs.has(c), attente: !!v?.attente, u: page, phrase: t('commun.phrases.aujourdhui', f), intro: introduire(site, l, c),
       sujets: (x.sujets ?? []).slice(0, 10).map(([q, n]) => ({ code: q, nom: site.nomsSujets[q][l], n, u: site.adresse('sujet', l, q) })),
       regarde: (x.regarde ?? []).filter(([k]) => site.vues[k]?.parlent?.[c]).slice(0, 10).map((y) => vers(y, `${site.adresse('aujourdhui', l, y[0])}#${c}`)),
-      quiParle: t('pays.qui_parle', f), regardePar: parle, courbe: x.courbe ?? [], legende: t('pays.courbe_legende', f),
+      // « Qui parle le plus » est un classement : il attend que toutes les presses qui pouvaient y entrer soient relues.
+      quiParle: t(Object.values(v?.reste ?? {}).some((part) => part >= (parle.at(-1)?.part ?? 0)) ? 'donnees.qui.parle_de' : 'pays.qui_parle', f), regardePar: parle, courbe: x.courbe ?? [], legende: t('pays.courbe_legende', f),
       grands: (x.grands ?? []).map(([d, m, s, p]) => ({ domaine: d, nom: m, etat: s && nomPays(site, l, s), proprio: p })),
     },
   });

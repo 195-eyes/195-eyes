@@ -154,7 +154,7 @@ test('le mur dit la vérité : non lu, lecture ratée, rien trouvé, pays vérif
   const { site, voir } = simple; const m = new Map(mur(site, 'fr', { DE: 0.1 }, 'FR').map((x) => [x.code, x]));
   assert.deepEqual([m.get('FR').etat, m.get('DE').etat, m.get(CAS.echec[0]).etat, m.get('VA').etat, m.get('BE').etat], ['moi', 'ouvert', 'echec', 'vide', 'ferme']); assert.equal(new Set(['PW', 'VA', 'BE'].map((c) => m.get(c).dit)).size, 3, 'trois raisons, trois phrases');
   assert.ok(monde.sujets(site, 'fr').corps.muets.every((x) => x.code !== 'PW') && monde.sujets(site, 'fr').corps.muets.some((x) => x.code === 'TV'), 'une lecture ratée n’est pas un pays sans journal');
-  const attend = monde.accueil(site, 'fr').corps.mur.find((x) => x.code === 'KP'); assert.deepEqual([attend.etat, attend.dit], ['vide', site.textes.fr.commun.etats.verification]);
+  const attend = monde.accueil(site, 'fr').corps.mur.find((x) => x.code === 'KP'); assert.deepEqual([attend.etat, attend.dit], ['vide', 'Corée du Nord\u00a0: nous vérifions encore']);
   assert.match(texte(voir(aujourdhui(site, 'fr', 'KP'))), /Nous vérifions encore nos sources/); assert.ok(!/0 pays/.test(texte(voir(aujourdhui(site, 'fr', 'KP')))));
   assert.throws(() => lire((e) => { e.vues.FR.parlent.FR = e.vues.FR.parlent[Object.keys(e.vues.FR.parlent)[0]]; e.vues.FR.n++; }), /vues\.FR\.parlent\.FR/);
   const sien = lire((e) => { const i = e.titres.findIndex((x) => x.de === 'FR'); e.titres[i].o = 'Titre français sur la France'; e.titres[i].l = 'fr'; e.vues.FR.cinq = [i, ...e.vues.FR.cinq]; e.vues.FR.apart.t = [i]; }); assert.ok(!sien.voir(aujourdhui(sien.site, 'fr', 'FR')).includes('Titre français sur la France'));
@@ -187,6 +187,33 @@ test('un média d’État porte son étiquette, et un regard non rendu attend un
   const sien = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].proprio = 'Parti inventé <b>'; e.pays.JP.grands[0][3] = 'Ville de Nulle-Part'; }); assert.match(sien.voir(aujourdhui(sien.site, 'fr', 'BR')), /Propriétaire.: <bdi>Parti inventé [^<]*<\/bdi>/); assert.match(sien.voir(fiche(sien.site, 'ar', 'JP')), /<bdi>Ville de Nulle-Part<\/bdi>/);
   const { site } = simple; const ligne = monde.donnees(site, 'fr', []).corps.nonRendus; for (const x of ligne) assert.ok(site.vues[x.code] && !site.vues[x.code].attente);
   const [a] = ligne; if (a) { const x = lire((e) => { e.vues[a.code] = { attente: true }; }); assert.ok(!monde.donnees(x.site, 'fr', []).corps.nonRendus.some((y) => y.code === a.code), 'un compte pas prêt n’est pas un silence'); }
+});
+
+test('une traduction française prend l’apostrophe courbe, le titre d’origine ne change pas', () => {
+  const { site } = lire((e) => { const x = e.titres[e.vues.BR.cinq[1]]; x.t.fr = "L'accord d'hier, dit '90"; x.o = "L'accord"; }); const x = site.titres.find((y) => y?.t.fr?.startsWith('L’accord'));
+  assert.deepEqual([x?.t.fr, x?.o], ["L’accord d’hier, dit '90", "L'accord"]);
+});
+
+test('« à part » : pas encore relu ne se dit pas « rien trouvé », et la relecture en cours s’annonce sous le compte', () => {
+  const dire = (f) => { const x = lire((e) => f(e.vues.BR, e)); return x.voir(aujourdhui(x.site, 'fr', 'BR')); }; const { en_cours: cours } = simple.site.textes.fr.commun.etats; const { vide } = simple.site.textes.fr.aujourdhui.apart;
+  const attend = dire((v) => { v.apart = { attente: true }; delete v.reste; }); assert.ok(attend.includes(cours) && !attend.includes(vide));
+  const rien = dire((v) => { delete v.apart; delete v.reste; }); assert.ok(!rien.includes(cours) && rien.includes(vide));
+  // Sans trente jours de recul, c'est la seule phrase qui le dit : elle est dans l'en-tête.
+  const jeune = dire((v, e) => { v.reste = { KE: 0.01 }; delete v.parlent.KE; v.n = Object.keys(v.parlent).length; v.change = []; for (const z of Object.values(e.pays)) delete z.courbe; }); assert.ok(jeune.slice(0, jeune.indexOf('</header>', jeune.indexOf('entete compte'))).includes(cours));
+});
+
+test('tant que des titres attendent leur relecture, la page ne dit jamais « moins que d’habitude »', () => {
+  const intro = (reste, n) => { const x = lire((e) => { const v = e.vues.BR; v.parlent = Object.fromEntries(Object.entries(v.parlent).slice(0, n)); v.n = Object.keys(v.parlent).length; v.reste = reste; e.pays.BR.courbe = Array(30).fill(40); }); return x.voir(aujourdhui(x.site, 'fr', 'BR')); };
+  const dit = (n) => simple.site.paroles.fr('pays.intro.jour_moins', { n });
+  assert.ok(intro(undefined, 5).includes(dit(5))); assert.ok(!intro({ KE: 0.00001 }, 5).includes(dit(5)));
+  assert.throws(() => intro({ KE: -1 }, 5), /reste/);
+  // Et elle ne dit pas qui en parle le plus si une presse pas encore relue pouvait passer devant.
+  const premier = (reste) => { const x = lire((e) => { const v = e.vues.BR; for (const y of Object.values(v.parlent)) y.articles = 9; delete v.parlent.KE; v.n = Object.keys(v.parlent).length; v.reste = reste; }); return aujourdhui(x.site, 'fr', 'BR').corps.intro.join(' '); };
+  assert.match(premier({ KE: 0 }), /en parle le plus/); assert.doesNotMatch(premier({ KE: 1 }), /en parle le plus/);
+  // « Parle peu » : jamais d'une presse dont les titres attendent.
+  const [y] = monde.donnees(simple.site, 'fr', []).corps.nonRendus; assert.ok(y);
+  const x = lire((e) => { const v = e.vues[y.code]; delete v.parlent[y.vers]; v.n = Object.keys(v.parlent).length; v.reste = { [y.vers]: 0.1 }; }); assert.ok(!monde.donnees(x.site, 'fr', []).corps.nonRendus.some((z) => z.code === y.code && z.vers === y.vers));
+  const recent = lire((e) => { for (const z of Object.values(e.pays)) delete z.courbe; for (const v of Object.values(e.vues)) if (v.change) v.change = []; }); assert.ok(!recent.voir(monde.donnees(recent.site, 'fr', [])).includes(simple.site.textes.fr.donnees.monte.vide));
 });
 
 test('un pays sans journal lu ne promet pas ce que sa presse dit', () => {

@@ -42,7 +42,8 @@ RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres ret
 # Un titre passe si le second juge est au moins aussi sûr. Le second nombre : quand le premier juge avait un doute.
 # Chaque cran (referentiel/seuils.json) monte ces seuils pour un pays, après des erreurs constatées.
 SEUILS = ((0.93, 0.95), (0.95, 0.965), (0.96, 0.97), (0.965, 0.975))
-NET = 0.965  # au-dessus, l'accord du petit modèle suffit : 230 des 349 titres de l'examen, et la même justesse qu'avec le grand
+NET = 0.965  # au-dessus, l'accord du petit modèle suffit ; en dessous, un titre ne se montre pas
+REGLE = 2  # change quand les réponses gardées ne veulent plus dire la même chose
 A_PART = (0.93, 0.95, 0.96, 0.97)
 
 
@@ -175,6 +176,8 @@ class Fenetre:
                 f.lus, f.tiers, f.traductions, f.faux = x["lus"], x["tiers"], x["traductions"], x["faux"]
                 f.prives, f.heure, f.volumes, f.cotes = x["prives"], x["heure"], x["volumes"], x.get("cotes", {})
                 f.petits = x.get("petits", {})
+                if x.get("regle") != REGLE:  # une vieille réponse ne dit pas si le titre peut se montrer : elle se redemande
+                    f.tiers = {k: v for k, v in f.tiers.items() if v < GRAND}
                 f.memes, f.quarts = x.get("memes", {}), x.get("quarts", [])
                 f.vus = {h: {s[i:i + 10] for i in range(0, len(s), 10)} for h, s in x.get("vus", {}).items()}
         return f
@@ -194,7 +197,7 @@ class Fenetre:
         return f
 
     def garder(self, chemin: pathlib.Path) -> None:
-        ranger(chemin, [{"lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
+        ranger(chemin, [{"regle": REGLE, "lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
                          "quarts": self.quarts, "vus": {h: "".join(sorted(x)) for h, x in sorted(self.vus.items())}}, *self.articles.values()])
 
 
@@ -209,8 +212,17 @@ def refuses() -> frozenset[str]:
     return frozenset(json.loads(CONTROLE.read_text(encoding="utf-8"))["retires"]) if CONTROLE.exists() else frozenset()
 
 
+@functools.cache
+def langues_sures() -> frozenset[str] | None:
+    """Les langues de départ dont les traductions ont réussi leur examen. Sans le fichier, aucune langue n'est écartée."""
+    f = RACINE / "referentiel/langues-montrees.json"
+    return frozenset(json.loads(f.read_text(encoding="utf-8"))["montrees"]) if f.exists() else None
+
+
 def court(a: dict) -> bool:
-    return len(a["ti"]) in LONGUEUR and len(a["ti"].split()) <= MOTS
+    """Un titre assez court pour un écran, dans une langue que nous traduisons bien. Les autres sont comptés, pas montrés."""
+    sures = langues_sures()
+    return len(a["ti"]) in LONGUEUR and len(a["ti"].split()) <= MOTS and (sures is None or a.get("l") in sures)
 
 
 def montrable(f: Fenetre, a: dict) -> bool:
@@ -269,14 +281,33 @@ def confirme(f: Fenetre, a: dict, pays: str) -> bool:
     return f"{identite(a)} {pays}" not in refuses() and f.tiers.get(f"{identite(a)} {pays}", 0.0) >= GRAND
 
 
+def se_montre(f: Fenetre, a: dict, pays: str) -> bool:
+    """Le second juge et le petit modèle sont tous deux très sûrs. Un titre qui les a fait hésiter compte, mais ne se montre pas."""
+    return confirme(f, a, pays) and f.tiers[f"{identite(a)} {pays}"] >= juge3.MONTRE
+
+
+def ouvert(f: Fenetre, xs: list[dict], pays: str) -> bool:
+    """Un œil s'ouvre sur un titre très sûr, ou sur deux titres de deux médias quand ils ont fait hésiter."""
+    oui = [a for a in xs if a["r"] and confirme(f, a, pays)]
+    return any(se_montre(f, a, pays) for a in oui) or len({a["s"] for a in oui}) >= 2
+
+
 def confirme_a_part(f: Fenetre, a: dict, pays: str) -> bool:
     return f.cotes.get(f"{identite(a)} {pays}", 0.0) >= juge3.A_PART
 
 
 def ouverts(f: Fenetre, parlent: dict) -> dict:
-    """Un œil ne s'ouvre que si les trois juges sont d'accord sur au moins un article d'un média reconnu. Les autres attendent."""
-    r = {pays: {de: xs for de, xs in par.items() if any(a["r"] and confirme(f, a, pays) for a in xs)} for pays, par in parlent.items()}
+    """Un œil ne s'ouvre que si les trois juges sont d'accord sur des articles de médias reconnus. Les autres attendent."""
+    r = {pays: {de: xs for de, xs in par.items() if ouvert(f, xs, pays)} for pays, par in parlent.items()}
     return {pays: par for pays, par in r.items() if par}
+
+
+def en_suspens(f: Fenetre, parlent: dict, vus: dict) -> dict[str, set[str]]:
+    """Pour chaque pays, les presses qui parlent peut-être de lui, et dont un titre attend encore sa relecture. Ce n'est pas « rien » : on ne sait pas.
+    Quand tout est relu sans que l'œil s'ouvre, on sait : nous n'avons rien trouvé de sûr. Un titre retiré ne fait attendre personne."""
+    def attend(a: dict, pays: str) -> bool:
+        return bool(a["r"] and a["u"]) and f"{identite(a)} {pays}" not in f.tiers and identite(a) not in retraits()
+    return {pays: reste for pays, par in parlent.items() if (reste := {de for de, xs in par.items() if de not in vus.get(pays, ()) and any(attend(a, pays) for a in xs)})}
 
 
 def depeches(f: Fenetre) -> dict[str, tuple[int, int]]:
@@ -289,13 +320,14 @@ def depeches(f: Fenetre) -> dict[str, tuple[int, int]]:
     return r
 
 
-def ranger_titres(xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]], note: int = 1) -> list[dict]:
-    """Les titres montrables d'un pays sur un autre : les plus sûrs, puis les plus repris ; un par dépêche, de médias différents si possible."""
-    bons = [a for a in xs if a["r"] and a["u"] and court(a) and identite(a) not in retraits()]
+def ranger_titres(xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]], note: int = 1, tous: bool = False) -> list[dict]:
+    """Les titres montrables d'un pays sur un autre : les plus sûrs, puis les plus repris ; un par dépêche, de médias différents si possible.
+    « tous » : même ceux qui ne se montrent pas, trop longs, dans une langue que nous traduisons mal, ou repris d'une dépêche. Ils se comptent."""
+    bons = [a for a in xs if a["r"] and a["u"] and (tous or court(a)) and identite(a) not in retraits()]
     bons.sort(key=lambda a: (note == 1 and not est_net(a, pays), -min(20, reprises.get(a["u"], (0, 1))[1]), -round(a["p"][pays][note], 2), a["t"], a["u"]))
     r, vues, medias, reste = [], set(), set(), []
     for a in bons:
-        d = reprises.get(a["u"], (a["u"], 1))[0]
+        d = a["u"] if tous else reprises.get(a["u"], (a["u"], 1))[0]
         if d in vues:
             continue
         vues.add(d)
@@ -345,25 +377,39 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     vus: dict[str, dict] = {}
     for n, a in enumerate(plus):
         demander(a, None, (0, n))
+    vides = {*parlent} - {*ouverts(f, parlent)}  # un pays dont rien n'est encore confirmé passe avant les autres : sa page attend
     for pays, par in parlent.items():
         for de, xs in par.items():
             suite = ranger_titres(xs, pays, reprises)
+
+            def rang(n: int, a: dict, de=de, pays=pays) -> tuple:
+                return (1 + n, pays not in vides, -reprises.get(a["u"], (0, 1))[1], de, pays)
+            libres = [a for a in xs if "e" not in a] or xs  # pendant un silence électoral, les autres ne seront plus là pour ouvrir l'œil
+            ouverte = ouvert(f, libres, pays)
+            # Un titre déjà relu qui ne fait que compter a fini son travail. Œil ouvert, un titre qui ne se montrera jamais ne sert plus à rien.
+            suite = [a for a in suite if (se_montre(f, a, pays) if confirme(f, a, pays) else est_net(a, pays) or not ouverte)]
+            if not ouverte and not any("e" not in a or libres is xs for a in suite):  # rien à montrer, mais ce regard se compte : il faut le vérifier aussi
+                for n, a in enumerate([a for a in ranger_titres(libres, pays, reprises, tous=True) if not confirme(f, a, pays)][:2]):
+                    demander(a, pays, rang(n, a), vers=())
+            if any("e" in a for a in suite) and (a := next((a for a in suite if "e" not in a), None)):  # pendant un silence électoral, lui seul restera
+                demander(a, pays, rang(0, a))
             manque = set(LANGUES)  # les langues où ce couple n'a encore aucun titre à montrer
             for n, a in enumerate(suite[:MONTRES + RESERVE]):
                 if n < MONTRES or manque:
-                    demander(a, pays, (1 + n, -reprises.get(a["u"], (0, 1))[1], de, pays), vers=LANGUES if n < MONTRES else manque)
-                if montrable(f, a) and confirme(f, a, pays):
+                    demander(a, pays, rang(n, a), vers=LANGUES if n < MONTRES else manque)
+                if montrable(f, a) and se_montre(f, a, pays):
                     manque -= {a["l"], *f.traductions.get(identite(a), {}).get("t", ())}
     for pays, par in part.items():
         for de, xs in par.items():
             for a in ranger_titres(xs, pays, reprises, 2)[:1]:
-                demander(a, pays, (2.5, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
+                demander(a, pays, (2.5, True, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
     resumes, hauts = resumes or {}, crans()  # un pays où l'on a constaté des erreurs : le grand y relit tout
     votes = {i: (sorted(p for p in pour[i] if f"{i} {p}" not in f.tiers), sorted(p for p in cote[i] if f"{i} {p}" not in f.cotes)) for i in rangs}
-    vers = {i: [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
+    # Un titre qui expose quelqu'un ne se montre jamais, donc ne se traduit plus ; mais il compte encore pour un pays où personne ne l'a relu.
+    vers = {i: [] if f.prives.get(i) == 1 else [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
     lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i],
-               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p) and not hauts.get(p)]) else {}), **({"petit": petit} if (petit := {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({"q": 0} if f.prives.get(i) == 0 else {})}
-              for i in sorted(rangs, key=rangs.get) if f.prives.get(i) != 1 and (vers[i] or i not in f.prives or any(votes[i]))]
+               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"q": f.prives[i]} if i in f.prives else {})}
+              for i in sorted(rangs, key=rangs.get) if (vers[i] or i not in f.prives or any(votes[i]))]
     # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
     connues = {x["id"]: x for x in lignes}
     seules = []

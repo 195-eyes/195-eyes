@@ -39,7 +39,10 @@ def reduire(dossier: pathlib.Path, jour: str) -> list[str]:
             continue
         somme: dict = {}
         for f in fichiers:
-            _ajouter(somme, json.loads(f.read_text(encoding="utf-8")))
+            x = json.loads(f.read_text(encoding="utf-8"))
+            if "reste" in x:  # sur un mois : combien de jours cette presse a attendu sa relecture
+                x["reste"] = {p: dict.fromkeys(de, 1) for p, de in x["reste"].items()}
+            _ajouter(somme, x)
         (dossier / f"{m}.json").write_text(json.dumps({"jours": len(fichiers)} | somme, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         for f in fichiers:
             f.unlink()

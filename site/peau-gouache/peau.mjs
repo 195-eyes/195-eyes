@@ -78,19 +78,19 @@ const partager = (t) => html`<button type="button" class="si-js" data-image="car
 function aujourdhui(v, t) {
   const c = v.corps; const { f } = v;
   if (c.attente) return pose('', entete(f.nom, null, html`${etat(t, 'verification')}${maj(v, t)}`), ailleurs(c, t));
-  return pose('foule', html`<header class="entete compte"><h1>${compter(c.compte, f)}</h1>${c.n ? html`<p>${t('aujourdhui.sur_lus', { lus: v.nLus })}</p>` : html`<p>${t('aujourdhui.vide_detail', f)}</p>`}<p class="note si-js" data-devine hidden>${t('commun.choix.devine')}</p>${maj(v, t)}</header>
+  return pose('foule', html`<header class="entete compte"><h1>${compter(c.compte, f)}</h1>${c.n ? html`<p>${t('aujourdhui.sur_lus', { lus: v.nLus })}</p>` : html`<p>${t('aujourdhui.vide_detail', f)}</p>`}<p class="note si-js" data-devine hidden>${t('commun.choix.devine')}</p>${c.enCours && (!c.recul || c.change.length > 0) && note(t('commun.etats.en_cours'))}${maj(v, t)}</header>
 ${mur(c.mur, t, { u: (y) => `#${y.code}`, nommes: [...new Set(c.cinq.map((x) => x.de))] })}${legende(t, f)}`, html`<div class="debut">${c.intro.length > 0 && html`<p>${c.intro.join(' ')}</p>`}<p class="gestes">${suivre('pays', v.code, t)}${c.image && html`<span class="gestes" data-phrase="${c.image}">${partager(t)}</span>`}</p></div>
 <section class="suivis si-js" data-suivis hidden><h2>${t('aujourdhui.suivis')}</h2><ul></ul></section>
 ${c.cinq.length > 0 && html`<section><h2>${c.cinq.some((x) => x.silence) ? t('aujourdhui.titres') : c.cinq.length === 5 ? t('aujourdhui.cinq') : t('aujourdhui.moins_de_cinq', { n: c.cinq.length })}</h2>${titres(c.cinq, t)}</section>${v.suite}`}
-<section><h2>${t('aujourdhui.change.titre')}</h2>${c.change.length ? ecarts(c.change) : note(t(`aujourdhui.change.${c.recul ? 'rien' : 'attente'}`))}</section>
+<section><h2>${t('aujourdhui.change.titre')}</h2>${c.change.length ? ecarts(c.change) : note(t(c.recul ? (c.enCours ? 'commun.etats.en_cours' : 'aujourdhui.change.rien') : 'aujourdhui.change.attente'))}</section>
 ${c.parlent.length > 0 && html`<section class="parlent"><h2>${t('donnees.qui.parle_de', f)}</h2>${c.parlent.map((p) => html`<details name="pays"><summary>${p.nom} <span class="note">${p.articles}</span></summary><div id="${p.code}" data-de="${p.nom}"><h3>${p.titre}</h3><p>${p.compte}</p>${p.raison ? !v.sommeil && note(p.raison) : titres(p.titres, t)}${p.preuve && html`<p><button type="button" class="si-js" data-preuve="${p.preuve}">${t('commun.boutons.preuve')}</button></p>`}</div></details>`)}</section>`}
 ${ailleurs(c, t)}
-<section><h2>${t('aujourdhui.apart.titre')}</h2>${c.apart.n ? html`${note(t('aujourdhui.apart.compte', { n: c.apart.n }))}${titres(c.apart.titres, t)}${v.suite}` : note(t('aujourdhui.apart.vide'))}</section>
+<section><h2>${t('aujourdhui.apart.titre')}</h2>${c.apart.n ? html`${note(t('aujourdhui.apart.compte', { n: c.apart.n }))}${titres(c.apart.titres, t)}${v.suite}` : note(t(c.apart.attente ? 'commun.etats.en_cours' : 'aujourdhui.apart.vide'))}</section>
 <p class="fin">${t('aujourdhui.fin')}</p>`);
 }
 const choisir = (v, t) => html`<p class="gestes"><a class="bouton plein" href="${v.onglets[4].u}" data-choisir data-depart>${t('commun.choix.chercher_pays')}</a></p>`;
 const accueil = (v, t) => { const c = v.corps; const ou = new Map(c.pays.map((p) => [p.code, p.u])); return pose('foule', html`${entete(t('commun.slogan'), v.description, html`${choisir(v, t)}${maj(v, t)}`)}
-${mur(c.mur, t, { u: (y) => ou.get(y.code) })}<div class="legende">${regions(t)}<p class="note glisse">${t('aujourdhui.mur.glisser')}</p></div>`, html`<section><h2>${t('aujourdhui.vide_ou')}</h2>${classement(c.regardes, t)}</section>
+${mur(c.mur, t, { u: (y) => ou.get(y.code) })}<div class="legende">${regions(t)}<p class="note glisse">${t('aujourdhui.mur.glisser')}</p></div>`, html`<section><h2>${t('aujourdhui.vide_ou')}</h2>${classement(c.regardes, t)}${c.enCours && note(t('commun.etats.en_cours'))}</section>
 ${jour(c, t)}
 <section><h2>${t('pays.liste')}</h2><ul class="colonnes">${c.pays.map((p) => html`<li><a href="${p.u}">${p.nom}</a></li>`)}</ul></section>`); };
 
@@ -129,9 +129,9 @@ ${c.grands.length > 0 && html`<section><h2>${t('pays.medias')}</h2>${note(t('pay
 
 const donnees = (v, t) => { const c = v.corps; const max = c.regardes[0]?.n ?? 1; return pose('', entete(v.onglets[5].nom, v.onglets[5].phrase, maj(v, t)), html`<section><h2>${t('donnees.qui.titre')}</h2><p>${t('donnees.qui.phrase')}</p>${note(t('donnees.part_note'))}
 <form class="si-js" data-matrice="${c.matrice}"><label for="qui">${t('commun.choix.chercher_pays')}</label> <select id="qui"><option value=""></option>${c.regardes.map((x) => html`<option value="${x.code}">${x.nom}</option>`)}</select><div data-table></div></form>
-${table(t('aujourdhui.vide_ou'), [t('donnees.colonnes.regarde'), t('commun.onglets.pays'), t('donnees.colonnes.medias')], c.regardes.slice(0, 40).map((x) => [html`${visage(x.code, Math.sqrt(x.n / max), 'petit')} <a href="${x.u}">${x.nom}</a>`, t.n(x.n), t.n(x.medias)]))}${note(t('donnees.oeil_note'))}</section>
+${table(t('aujourdhui.vide_ou'), [t('donnees.colonnes.regarde'), t('commun.onglets.pays'), t('donnees.colonnes.medias')], c.regardes.slice(0, 40).map((x) => [html`${visage(x.code, Math.sqrt(x.n / max), 'petit')} <a href="${x.u}">${x.nom}</a>`, t.n(x.n), t.n(x.medias)]))}${note(t('donnees.oeil_note'))}${c.enCours && note(t('commun.etats.en_cours'))}</section>
 <section><h2>${t('donnees.non_rendus.titre')}</h2><p>${t('donnees.non_rendus.phrase')}</p>${c.nonRendus.length ? html`<ul class="change">${c.nonRendus.map((x) => html`<li><a href="${x.u}">${x.phrase}</a></li>`)}</ul>` : note(t('donnees.non_rendus.vide'))}</section>
-<section><h2>${t('donnees.monte.titre')}</h2><p>${t('donnees.monte.phrase')}</p>${c.monte.length ? ecarts(c.monte) : note(t('donnees.monte.vide'))}</section>
+<section><h2>${t('donnees.monte.titre')}</h2><p>${t('donnees.monte.phrase')}</p>${c.monte.length ? ecarts(c.monte) : note(t(c.recul ? (c.enCours ? 'commun.etats.en_cours' : 'donnees.monte.vide') : 'aujourdhui.change.attente'))}</section>
 <section><h2>${t('donnees.telecharger.titre')}</h2><p>${t('donnees.telecharger.phrase')} ${c.licence}</p><ul class="colonnes">${c.fichiers.slice(0, 31).map((x) => html`<li>${x.date} <a href="${x.csv}" download>CSV</a> <a href="${x.json}" download>JSON</a></li>`)}</ul>${note(t('donnees.telecharger.anciens'))}${c.citation && html`<p><button type="button" class="si-js" data-copier-texte="${c.citation}">${t('donnees.telecharger.citer')}</button></p>`}</section>
 <section id="mode"><h2>${c.mode.titre}</h2><div class="texte">${c.mode.regles.map((s) => html`<p>${s}</p>`)}</div></section>`); };
 

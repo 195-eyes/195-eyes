@@ -18,15 +18,12 @@ def source(vu: int, avant: list[int]) -> str:
     return "partiel" if len(avant) >= 3 and vu < statistics.median(avant) / 2 else "ok"
 
 
-def total(vue: dict) -> int:
-    return sum(x["articles"] for x in vue.get("parlent", {}).values())
-
-
 def emballes(edition: dict, avant: dict, medias: dict[str, int]) -> list[str]:
     """Les pays dont le compte triple d'une mise à jour à l'autre sans qu'au moins cinq médias le portent.
-    « medias » : pour chaque pays, combien de médias ont écrit les articles nouveaux."""
-    return [p for p, v in edition["vues"].items() if "n" in v and "n" in avant["vues"].get(p, {}) and total(v) >= ARTICLES
-            and total(v) > EMBALLE * max(total(avant["vues"][p]), ARTICLES / EMBALLE) and medias.get(p, 0) < MEDIAS]
+    « medias » : pour chaque pays, combien de médias ont écrit les articles nouveaux.
+    Le compte est celui d'avant la relecture (« trouves ») : des titres que nous venons seulement de relire ne sont pas un élan."""
+    return [p for p, v in edition["vues"].items() if "attente" not in v and (vu := v.get("trouves", 0)) >= ARTICLES and "trouves" in (a := avant["vues"].get(p, {}))
+            and vu > EMBALLE * max(a["trouves"], ARTICLES / EMBALLE) and medias.get(p, 0) < MEDIAS]
 
 
 def garder(edition: dict, preuves: dict, avant: dict, preuves_avant: dict, pays: list[str]) -> None:
@@ -45,10 +42,14 @@ def garder(edition: dict, preuves: dict, avant: dict, preuves_avant: dict, pays:
         heure = v.get("heure", avant["heure"])
         if heure < _moins(edition["heure"], GARDER):
             continue  # trop vieille : mieux vaut la nouvelle, dont chaque titre a passé les trois juges
+        if "attente" in v:  # la page d'avant disait « nous vérifions encore » : elle le redit
+            edition["vues"][p] = {k: v[k] for k in ("attente", "trouves", "reste") if k in v} | {"heure": heure}  # ses absences portent les numéros d'une autre édition
+            preuves.pop(p, None)
+            continue
         # Un pays dont nous ne lisons plus rien aujourd'hui n'a plus sa place dans cette vue : le site refuserait l'édition entière.
         ici = {de: x | {"t": [deplacer(n) for n in x["t"]]} for de, x in v["parlent"].items() if de in edition["lus"]}
         neuve = {"heure": heure, "n": len(ici), "parlent": ici,
-                 "cinq": {l: [deplacer(n) for n in ns] for l, ns in v["cinq"].items()}, "change": v["change"]}
+                 "cinq": {l: [deplacer(n) for n in ns] for l, ns in v["cinq"].items()}, "change": v["change"], **{k: v[k] for k in ("trouves", "reste") if k in v}}
         if "apart" in v:
             neuve["apart"] = v["apart"] | {"t": [deplacer(n) for n in v["apart"]["t"]]}
         edition["vues"][p] = neuve

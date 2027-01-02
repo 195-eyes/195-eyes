@@ -357,14 +357,29 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
 
 def partager(liste: list[dict], parts: int, fenetre: int = 96) -> list[list[dict]]:
     """La même liste entre plusieurs machines : les questions sur un même pays vont à la même, qui ne lit sa consigne qu'une fois.
+    Un titre sans question de pays (un sujet, un événement) va à la machine qui en a le moins, avec ceux du même événement.
     Par morceaux, pour que les titres les plus utiles restent en tête chez chacune."""
     sortie: list[list[dict]] = [[] for _ in range(parts)]
+    libres = [0] * parts
     for d in range(0, len(liste), fenetre * parts):
-        morceau = list(enumerate(liste[d:d + fenetre * parts]))
-        morceau.sort(key=lambda x: ([*x[1]["pour"], *x[1]["part"], ""][0], x[0]))
-        bords = [len(morceau) * n // parts for n in range(parts + 1)]
-        for n in range(parts):
-            sortie[n] += [x for _, x in sorted(morceau[bords[n]:bords[n + 1]], key=lambda x: x[0])]
+        pays, groupes = [], collections.defaultdict(list)
+        for x in enumerate(liste[d:d + fenetre * parts]):
+            if x[1]["pour"] or x[1]["part"]:
+                pays.append(x)
+            else:
+                groupes[x[1]["meme"][0][0] if x[1].get("meme") else x[0]].append(x)
+        mains: list[list[tuple[int, dict]]] = [[] for _ in range(parts)]
+        for g in groupes.values():
+            n = min(range(parts), key=lambda n: (libres[n], n))
+            libres[n] += len(g)
+            mains[n] += g
+        pays.sort(key=lambda x: ([*x[1]["pour"], *x[1]["part"]][0], x[0]))
+        for n in range(parts):  # le reste se partage également, un pays après l'autre
+            total = len(pays) + sum(map(len, mains[n:]))
+            place = max(0, -(-total // (parts - n)) - len(mains[n])) if n < parts - 1 else len(pays)
+            mains[n] += pays[:place]
+            del pays[:place]
+            sortie[n] += [x for _, x in sorted(mains[n], key=lambda x: x[0])]
     return sortie
 
 

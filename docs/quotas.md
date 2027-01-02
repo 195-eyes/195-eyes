@@ -26,9 +26,9 @@ Le dépôt est public : ses machines ordinaires sont gratuites, sans compter dan
 | Le troisième juge et la traduction, sur ARM | 6 | 15, préparation comprise | 12 h |
 | Assembler, construire, publier, relire | 1 | 10 | 1 h 20 |
 
-Soit **environ 21 heures de machine par jour**. Ce sont des estimations faites à partir de vitesses mesurées ; elles seront remplacées par les vraies durées après la première semaine.
+Soit **environ 20 heures et demie de machine par jour**. Ce sont des estimations faites à partir de vitesses mesurées ; elles seront remplacées par les vraies durées après la première semaine.
 
-- **Le plafond de la traduction** : douze heures de machine par jour, six machines, quinze minutes par mise à jour. Mesuré le 2 janvier 2027 sur une machine ARM : un vote du grand modèle prend de 5 à 7 secondes, et un titre traduit, contrôlé et relu dans cinq langues, environ 30 secondes. Cela fait, à peu près, 2 000 votes et 800 titres traduits par jour ; les autres se montrent dans leur langue, et le site le dit. Quand il y a plus de titres que de temps, chaque couple de pays reçoit d'abord un titre, puis un deuxième, puis un troisième.
+- **Le plafond de la traduction** : douze heures de machine par jour, six machines, quinze minutes par mise à jour. Une machine qui traîne est arrêtée au bout de dix-huit minutes, ce qui ferait quatorze heures et demie au pire. Mesuré le 2 janvier 2027 sur une machine ARM : un vote du grand modèle prend de 5 à 7 secondes, et un titre traduit, contrôlé et relu dans cinq langues, environ 30 secondes. Cela fait, à peu près, 1 300 votes et 500 titres traduits par jour ; les autres se montrent dans leur langue, et le site le dit. Quand il y a plus de titres que de temps, chaque couple de pays reçoit d'abord un titre, puis un deuxième, puis un troisième.
 - **Machines en même temps** : six au plus. GitHub en permet vingt à une organisation gratuite.
 - **Artefacts** : chiffrés, gardés un jour ; l'état des titres, trois jours au plus.
 - **Le dépôt** reste loin de 1 Go : la branche des comptages n'a qu'un seul commit, réécrit à chaque fois.

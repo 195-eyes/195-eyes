@@ -189,11 +189,22 @@ class ATraduire(unittest.TestCase):
         liste = [{"id": n, "pour": [f"P{n % 7}"] if n % 5 else [], "part": []} for n in range(1000)]
         parts = editer.partager(liste, 6)
         self.assertEqual(sorted(x["id"] for p in parts for x in p), list(range(1000)))
+        libres = [sum(not x["pour"] for x in p) for p in parts]
+        self.assertLessEqual(max(libres) - min(libres), 1)  # les titres sans pays ne s'entassent pas chez la première
         self.assertLessEqual(max(map(len, parts)) - min(map(len, parts)), 2)
         for p in parts:
             self.assertEqual([x["id"] // 576 for x in p], sorted(x["id"] // 576 for x in p))  # les plus utiles d'abord, chez chacune
             self.assertLessEqual(len({x["pour"][0] for x in p[:96] if x["pour"]}), 3)
             self.assertEqual([x["id"] for x in p[:90]], sorted(x["id"] for x in p[:90]))
+
+    def test_un_evenement_reste_entier(self):
+        """Les questions d'un même événement vont ensemble, et les événements se répartissent."""
+        liste = [{"id": n, "pour": [], "part": [], "meme": [[f"t{n // 10}", "fr", "Un titre"]]} for n in range(60)] + [{"id": n, "pour": ["FR"], "part": []} for n in range(60, 300)]
+        parts = editer.partager(liste, 6)
+        self.assertEqual(sorted(x["id"] for p in parts for x in p), list(range(300)))
+        self.assertEqual([len({x["meme"][0][0] for x in p if "meme" in x}) for p in parts], [1] * 6)
+        self.assertEqual([len(p) for p in parts], [50] * 6)
+        self.assertEqual(editer.partager([], 6), [[]] * 6)
 
     def test_ce_qui_est_fait_n_est_pas_redemande(self):
         f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))

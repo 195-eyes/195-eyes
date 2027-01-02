@@ -263,16 +263,18 @@ class Edition:
     def muette(self, e: dict, pays: str) -> bool | None:
         """La presse de ce pays n'en a rien dit : même ses titres les plus proches parlent d'autre chose. Une seule réponse hésite : on ne dit rien.
         Une seule manque : on ne sait pas encore, et le site le dit."""
-        notes = [self.meme(a, editer.la_tete(e)) for a in e["muets"][pays]]
-        return None if not notes or None in notes else all(s < 0.5 for s in notes)
+        tete = editer.la_tete(self.f, e)
+        notes = [self.meme(a, tete) for a in e["muets"][pays]]
+        return None if not notes or None in notes or editer.un_fait(self.f, tete) is None else all(s < meme.RIEN for s in notes)
 
     def les_evenements(self) -> tuple[dict, list[dict], dict[str, list[dict]]]:
         """Les événements qui servent, ceux qu'on compare, et ce qui est passé inaperçu dans chaque pays."""
         r, comparer, absents = {}, [], {}
         for n, e in enumerate(self.nouvelles, 1):
             xs, k = self.confirmes(e), f"e{n}"
-            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if editer.la_tete(e) else {}
-            if len(xs) < 3 and any(self.meme(a, editer.la_tete(e)) is None for a in e["montrer"] if dits):
+            tete = editer.la_tete(self.f, e)
+            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if tete else {}
+            if len(xs) < 3 and any(self.meme(a, tete) is None for a in e["montrer"] if dits):
                 dits = dict.fromkeys(dits)  # l'événement lui-même n'est pas encore relu
             self.doute |= {p for p, oui in dits.items() if oui is None}
             silences = [p for p, oui in dits.items() if oui] if len(xs) >= 3 else []
@@ -281,7 +283,7 @@ class Edition:
                 continue
             r[k] = {"tete": self.titre(xs[0]), "sujets": e["sujets"], "pays": e["pays"], "t": [self.titre(a) for a in xs]}
             if compare:
-                places = mots.surligner([editer.mots_de(self.f, a) for a in xs], self.f.autres)
+                places = mots.surligner([editer.mots_de(self.f, a) for a in xs], self.f.autres) if mots.PROUVE else {}
                 comparer.append({"evenement": k, "lignes": [{"t": self.titre(a)} | ({"mots": x} if (x := places.get(identite(a))) else {}) for a in xs]})
             for p in silences:
                 absents.setdefault(p, []).append({"evenement": k, "n": len(set(e["pays"]) - {p}), "articles": 0, "t": [self.titre(a) for a in xs if a["de"] != p][:6]})

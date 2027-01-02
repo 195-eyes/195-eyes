@@ -1326,12 +1326,11 @@
    ],
    "sens": "une race de lapin, et les peintres flamands d'autrefois",
    "ecarte_si": [
-    "Giant",
+    "Flemish Giant",
     "rabbit",
-    "masters",
-    "painting",
-    "museum",
-    "Old Master"
+    "Flemish masters",
+    "Old Master",
+    "Getty"
    ],
    "garde_si": [
     "Belgium",
@@ -1339,6 +1338,7 @@
     "Brussels",
     "Antwerp",
     "government",
+    "minister",
     "parliament"
    ]
   }

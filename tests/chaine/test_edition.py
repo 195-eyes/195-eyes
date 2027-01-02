@@ -40,6 +40,13 @@ class Medias:
         return self.vus.setdefault(site, Media(site, site[-2:].upper(), f"Journal {site}", site.startswith("a"), etat={"controle": "contrôlé par l'État", "source": "State Media Monitor"} if site == "a9.de" else None))
 
 
+def setUpModule():
+    """Les langues inventées des titres inventés (« jp ») n'ont pas d'examen : ici, toutes se montrent, sauf dans l'essai qui en parle."""
+    p = mock.patch.object(editer, "langues_sures", return_value=None)
+    p.start()
+    unittest.addModuleCleanup(p.stop)
+
+
 def article(n, site, titre=None, pays=("FR",), sur=1, heure="2026-12-31T08:00Z", **plus):
     """Une ligne de tranche. Le titre est inventé, long comme un vrai."""
     a = {"u": f"https://{site}/{n}", "s": site, "de": site[-2:].upper(), "r": int(site.startswith("a")), "l": site[-2:], "ti": titre or f"Un titre inventé numéro {n} sur {site}", "t": heure}

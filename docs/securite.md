@@ -151,7 +151,7 @@ Contrôlé en ligne le 31 décembre 2026 :
 - [x] Les bibliothèques Python du second juge figées par version et par empreinte (`machine/requirements.txt`).
 - [x] La copie durable des modèles, et la vérification de leurs empreintes avant usage (`chaine/modeles.py`).
 - [x] L'inventaire des composants et la preuve d'origine de l'image, signés par GitHub et vérifiés depuis le registre public le 2 janvier 2027 (`.github/workflows/machine.yml`). La preuve d'origine porte sur l'empreinte commune, celle d'`edition.yml`. L'inventaire porte sur l'empreinte de chaque sorte de machine (amd64, arm64), que l'image commune contient. Pour vérifier : `gh attestation verify oci://ghcr.io/195-eyes/machine@sha256:… --repo 195-eyes/195-eyes`, avec `--predicate-type https://cyclonedx.org/bom` pour l'inventaire.
-- [ ] Scorecard : à voir tourner une première fois sur `main`.
+- [x] Scorecard, chaque semaine (`.github/workflows/scorecard.yml`). Premier passage réussi le 2 janvier 2027 ; le résultat va dans l'onglet « Sécurité » et nulle part ailleurs. Six remarques restent ouvertes, et c'est voulu : le dépôt est neuf, il n'a ni badge OpenSSF ni essai par données au hasard (« fuzzing »), et aucune seconde personne n'approuve les demandes. Ici, une relecture neuve et les contrôles obligatoires remplacent cette approbation ; GitHub ne sait pas le voir.
 
 **Les titres**
 

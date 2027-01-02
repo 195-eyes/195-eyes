@@ -141,17 +141,18 @@ class Parole(unittest.TestCase):
 
     def test_une_absence_demande_toutes_les_reponses(self):
         tete, xs = a(0, "DE"), [a(n, "JP") for n in range(3)]
-        cle = [f"{editer.identite(x)} {editer.identite(tete)}" for x in xs]
+        cle, fait = [f"{editer.identite(x)} {editer.identite(tete)}" for x in xs], f"{editer.identite(tete)} fait"
         e = {"montrer": [tete], "muets": {"JP": xs}}
-        for notes, attendu in (((.01, .02, .0), True), ((.01, .6, .0), False), ((.01, .5, .0), False), ((.01, None, .0), None)):
+        for notes, attendu in (((.01, .0, .0), True), ((.01, .6, .0), False), ((.01, .02, .0), False), ((.01, None, .0), None)):
             with self.subTest(notes):
-                self.assertEqual(self.edition({c: s for c, s in zip(cle, notes, strict=True) if s is not None}).muette(e, "JP"), attendu)
+                self.assertEqual(self.edition({fait: 1.0} | {c: s for c, s in zip(cle, notes, strict=True) if s is not None}).muette(e, "JP"), attendu)
+        self.assertIsNone(self.edition(dict.fromkeys(cle, .0)).muette(e, "JP"))  # la tête n'a pas encore prouvé qu'elle raconte un fait
         self.assertIsNone(self.edition({}).muette(e | {"muets": {"JP": []}}, "JP"))
 
     def test_sans_reponse_on_ne_dit_pas_que_rien_ne_manque(self):
         """Les machines de traduction ont manqué : la question reste ouverte, pour ce pays et pour lui seul."""
         xs, muets = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))], {"JP": [a(9, "JP")], "PE": [a(8, "PE")]}
-        oui = {f"{editer.identite(x)} {editer.identite(xs[0])}": 1.0 for x in xs[1:]}
+        oui = {f"{editer.identite(xs[0])} fait": 1.0} | {f"{editer.identite(x)} {editer.identite(xs[0])}": 1.0 for x in xs[1:]}
         for memes, attendu in ((oui | {f"{editer.identite(muets['PE'][0])} {editer.identite(xs[0])}": .0}, {"JP"}), ({}, {"JP", "PE"})):
             with mock.patch.object(editer, "montrable", lambda *_: True), mock.patch.object(assembler.Edition, "titre", lambda *_: 0):
                 e = self.edition(memes)
@@ -164,15 +165,32 @@ class Parole(unittest.TestCase):
         xs = [a(0, "DE", e=1), *(a(n, de) for n, de in enumerate(("FR", "IT", "ES"), 1))]
         f = editer.Fenetre()
         _, questions = editer.accueillir(f, [{"montrer": xs, "muets": {}}])
-        self.assertEqual({t["u"] for _, t in questions}, {xs[1]["u"]})
+        self.assertEqual({t["u"] for _, t in questions if t}, {xs[1]["u"]})
+        self.assertEqual([x["u"] for x, t in questions if not t], [xs[1]["u"], xs[2]["u"]])  # un fait précis ? La tête, et celle qui la remplacerait
         with mock.patch.object(editer, "montrable", lambda *_: True):
-            self.assertEqual([x["de"] for x in self.edition({f"{editer.identite(x)} {editer.identite(t)}": 1.0 for x, t in questions}).confirmes({"montrer": xs})], ["FR", "IT", "ES"])
+            self.assertEqual([x["de"] for x in self.edition({f"{editer.identite(x)} {editer.identite(t) if t else 'fait'}": 1.0 for x, t in questions}).confirmes({"montrer": xs})], ["FR", "IT", "ES"])
+
+    def test_une_tete_trop_vague_laisse_sa_place(self):
+        xs = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES", "PT"))]
+        f, e, i = editer.Fenetre(), {"montrer": xs, "muets": {}}, editer.identite
+        f.memes = {f"{i(xs[0])} fait": .1}
+        self.assertEqual(editer.la_tete(f, e), xs[1])
+        _, questions = editer.accueillir(f, [e])
+        self.assertEqual({t["u"] for _, t in questions if t}, {xs[1]["u"]})
+        with mock.patch.object(editer, "montrable", lambda *_: True):
+            oui = {f"{i(x)} {i(xs[1])}": 1.0 for x in xs}
+            self.assertEqual(self.edition(f.memes | oui).confirmes(e), [])  # la remplaçante n'a pas encore répondu
+            self.assertEqual(len(self.edition(f.memes | oui | {f"{i(xs[1])} fait": .9}).confirmes(e)), 5)
+        f.memes |= {f"{i(x)} fait": .1 for x in xs[:3]}
+        self.assertIsNone(editer.la_tete(f, e))  # trois titres vagues : ce n'est pas un événement
+        self.assertEqual(editer.accueillir(f, [e])[1], [])
+        self.assertEqual(editer.confirmes(f, e), [])
 
     def test_un_media_qui_vient_de_dire_non_quitte_les_evenements(self):
         xs = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))]
         xs[3]["s"] = "non.example"
         with mock.patch.object(editer, "montrable", lambda *_: True):
-            self.assertEqual([x["de"] for x in self.edition({f"{editer.identite(x)} {editer.identite(xs[0])}": 1.0 for x in xs}).confirmes({"montrer": xs})], ["DE", "FR", "IT"])
+            self.assertEqual([x["de"] for x in self.edition({f"{editer.identite(xs[0])} fait": 1.0} | {f"{editer.identite(x)} {editer.identite(xs[0])}": 1.0 for x in xs}).confirmes({"montrer": xs})], ["DE", "FR", "IT"])
 
     def test_une_reponse_illisible_n_est_pas_un_non(self):
         self.assertIsNone(assembler.meme.lire([{"token": "?", "logprob": -0.01}]))
@@ -184,7 +202,7 @@ class Parole(unittest.TestCase):
         with mock.patch.object(editer, "montrable", lambda *_: True):
             for notes, attendu in (((.995, .999, .98, None), ["DE", "FR", "IT"]), ((.995, .98, .2, .1), []), ((None,) * 4, [])):
                 with self.subTest(notes):
-                    e = self.edition({c: s for c, s in zip(cle[1:], notes, strict=True) if s is not None})
+                    e = self.edition({f"{editer.identite(xs[0])} fait": 1.0} | {c: s for c, s in zip(cle[1:], notes, strict=True) if s is not None})
                     self.assertEqual([x["de"] for x in e.confirmes({"montrer": xs})], attendu)
 
 

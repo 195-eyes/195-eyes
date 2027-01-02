@@ -39,6 +39,7 @@ COMPARES = 6  # événements proposés à « Comparer » ; il en restera trois a
 SEPT, EVENEMENTS = 7, 3  # « Comparer » : sept pays, trois événements au plus
 PEU = 8       # titres relus pour un événement qui ne sert qu'à « Passé inaperçu »
 EN_ATTENTE = {"pas relu", "pas de témoin"}  # le temps a manqué : ce n'est pas un refus
+TETES, FAIT = 3, "fait"  # au plus trois titres essayés pour représenter un événement ; le nom de cette question dans l'état et dans la liste à voter
 MAL_COMPRIS = 3  # un titre refusé dans trois langues a été mal compris : ses autres traductions ne se montrent pas non plus
 # Mesuré sur 450 traductions jugées à l'aveugle : 28 justes sur 32 quand trois autres langues au moins le refusaient, 395 sur 418 sinon.
 TROUS = 8     # quarts d'heure : au-delà de deux heures qui manquent sur vingt-quatre, le site le dit
@@ -51,7 +52,7 @@ NET = 0.965  # au-dessus, l'accord du petit modèle suffit pour compter ; en des
 CERTAIN = 0.968  # le second juge ne monte guère plus haut (0,971) : le non du petit ne suffit plus, le grand tranche (juge3.SECOURS)
 REGLE = 3  # change quand les réponses gardées ne veulent plus dire la même chose
 COIN = 1  # la question posée au grand pour le coin « à part » : elle change, et toutes ses réponses se redemandent
-SURLIGNE = 1  # les questions sur les mots qui changent : de même
+SURLIGNE = 2  # les questions sur les mots qui changent : de même
 A_PART = (0.96, 0.965, 0.97, 0.975)
 
 
@@ -78,7 +79,7 @@ class Fenetre:
         self.tiers: dict[str, float] = tiers or {}  # la réponse du troisième juge : « identité pays » → sûreté
         self.cotes: dict[str, float] = {}  # la même chose pour « à part »
         self.petits: dict[str, float] = {}  # « identité pays » → ce que le petit modèle a dit, et que le grand n'a pas encore tranché
-        self.memes: dict[str, float] = {}  # « identité identité » → la sûreté que deux titres racontent le même événement
+        self.memes: dict[str, float] = {}  # « identité identité » → la sûreté que deux titres racontent le même événement ; « identité fait » → que ce titre raconte un fait précis
         self.mots: dict[str, dict] = {}  # identité → {"m": les mots qui disent ce qui s'est passé, "r": ceux de chaque traduction} (tri/mots.py)
         self.autres: dict[str, float] = {}  # « identité identité » → la sûreté que ces mots disent autre chose
         self.traductions: dict[str, dict] = {}  # identité → {"t": {...}, "r": {...}}
@@ -231,6 +232,7 @@ def refuses() -> frozenset[str]:
 
 
 @functools.cache
+@functools.cache
 def langues_sures() -> frozenset[str] | None:
     """Les langues de départ dont les traductions ont réussi leur examen. Sans le fichier, aucune langue n'est écartée."""
     f = RACINE / "referentiel/langues-montrees.json"
@@ -374,16 +376,25 @@ def ranger_titres(xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]
     return r + reste
 
 
-def la_tete(e: dict) -> dict | None:
-    """Le titre qui représente un événement : le plus proche du centre qui ne vise pas un vote en France."""
-    return next((a for a in e["montrer"] if "e" not in a), None)
+def la_tete(f: Fenetre, e: dict) -> dict | None:
+    """Le titre qui représente un événement : le plus proche du centre qui ne vise pas un vote en France et ne s'est pas montré trop vague.
+    Rien si les trois premiers le sont tous : ce n'est pas un événement, c'est un sujet."""
+    return next((a for a in [a for a in e["montrer"] if "e" not in a][:TETES] if un_fait(f, a) is not False), None)
+
+
+def un_fait(f: Fenetre, a: dict) -> bool | None:
+    """Ce titre raconte-t-il un fait précis ? Rien si le grand modèle n'a pas encore répondu."""
+    s = f.memes.get(f"{identite(a)} {FAIT}")
+    return None if s is None else s >= meme.PRECIS
 
 
 def confirmes(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
     """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît."""
-    tete = la_tete(e)
+    tete = la_tete(f, e)
+    if not tete or not un_fait(f, tete):
+        return []
     lus = [(a, s) for a in e["montrer"] if "e" not in a and connu(a["s"]) and (s := meme_evenement(f, a, tete)) is not None]
-    oui = [a for a, s in lus if s >= meme.SUR]
+    oui = sorted((a for a, s in lus if s >= meme.SUR), key=lambda a: a["u"] != tete["u"])  # celui qui représente l'événement d'abord
     return [a for a in oui if montrable(f, a) and not mal_compris(f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
 
 
@@ -394,6 +405,8 @@ def meme_evenement(f: Fenetre, a: dict, tete: dict) -> float | None:
 
 def a_surligner(f: Fenetre, evenements: list[dict]) -> list[dict]:
     """Une ligne par événement que « Comparer » montrera : ses titres, et ce que le grand a déjà dit de leurs mots. Rien à demander : pas de ligne."""
+    if not mots.PROUVE:
+        return []
     r = []
     for xs in [xs for xs in (confirmes(f, e) for e in evenements) if len({a["de"] for a in xs}) >= SEPT][:EVENEMENTS]:
         x = {"id": f"mots {identite(xs[0])}", "pour": [], "part": [], "mots": [mots_de(f, a) for a in xs]}
@@ -408,8 +421,9 @@ def mots_de(f: Fenetre, a: dict) -> dict:
     return {"id": i, "l": a["l"], "ti": a["ti"], "t": f.traductions.get(i, {}).get("t", {})} | f.mots.get(i, {})
 
 
-def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tuple[dict, dict]]]:
-    """Les titres des événements entrent dans l'état. Rend ceux qu'on voudrait montrer, puis les questions : ce titre et cette tête, est-ce le même événement ?"""
+def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tuple[dict, dict | None]]]:
+    """Les titres des événements entrent dans l'état. Rend ceux qu'on voudrait montrer, puis les questions : ce titre et cette tête, est-ce le même événement ?
+    Sans tête, la question est : ce titre raconte-t-il un fait précis ?"""
     a_dire, questions = [], []
     debut = (datetime.datetime.strptime(f.heure, HEURE) - FENETRE).strftime(HEURE) if f.heure else ""
     for n, e in enumerate(evenements):
@@ -421,11 +435,15 @@ def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tup
             # Un titre de l'avant-veille sert à chercher une absence. Il ne compte plus pour un sujet.
             f.articles.setdefault(a["u"], {k: v for k, v in a.items() if k != "p" and (k != "k" or a["t"] >= debut)})
         a_dire += [f.articles[a["u"]] for a in lignes if a["r"] and court(a)]
-        questions += [(f.articles[a["u"]], lignes[0]) for a in (*lignes[1:], *(a for xs in muets.values() for a in xs)) if a["u"] != lignes[0]["u"]]
-    return a_dire, [(a, tete) for a, tete in questions if f"{identite(a)} {identite(tete)}" not in f.memes]
+        if not (tete := la_tete(f, e)):
+            continue
+        # Le suivant est interrogé aussi : si la tête est trop vague, sa remplaçante est déjà connue.
+        questions += [(f.articles[a["u"]], None) for a in [tete, *(a for a in lignes[:TETES] if a["u"] != tete["u"])][:2] if un_fait(f, a) is None]
+        questions += [(f.articles[a["u"]], tete) for a in (*lignes, *(a for xs in muets.values() for a in xs)) if a["u"] != tete["u"]]
+    return a_dire, [(a, tete) for a, tete in questions if not tete or f"{identite(a)} {identite(tete)}" not in f.memes]
 
 
-def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list[dict] = (), resumes: dict[str, str] | None = None, questions: list[tuple[dict, dict]] = ()) -> list[dict]:
+def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list[dict] = (), resumes: dict[str, str] | None = None, questions: list[tuple[dict, dict | None]] = ()) -> list[dict]:
     """Les titres à vérifier et à traduire, les plus utiles d'abord : ceux de « plus » (événements), puis le premier titre de chaque
     couple de pays, puis le deuxième, puis un titre « à part » par couple. « vers » : les langues qui lui manquent encore."""
     rangs: dict[str, tuple] = {}
@@ -493,7 +511,10 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
         i = identite(a)
         if i not in connues:
             seules.append(connues.setdefault(i, {"id": i, "l": a["l"], "titre": a["ti"], "pour": [], "part": [], "vers": [], "seule": 1}))
-        connues[i].setdefault("meme", []).append([identite(tete), tete["l"], tete["ti"]])
+        if tete:
+            connues[i].setdefault("meme", []).append([identite(tete), tete["l"], tete["ti"]])
+        else:
+            connues[i][FAIT] = 1
     return seules + lignes
 
 
@@ -504,8 +525,8 @@ def partager(liste: list[dict], parts: int) -> list[list[dict]]:
     chez: dict[str, list[dict]] = {}
     for x in liste:
         la = min(sortie, key=len)
-        if x.get("meme"):
-            la = chez.setdefault(x["meme"][0][0], la)
+        if x.get("meme") or x.get(FAIT):
+            la = chez.setdefault(x["meme"][0][0] if x.get("meme") else x["id"], la)
         la.append(x)
     return sortie
 

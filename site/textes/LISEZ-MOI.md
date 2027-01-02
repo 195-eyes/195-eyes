@@ -50,7 +50,8 @@ Aucun n'est écrit dans les textes. S'il en manque un, sa phrase ne se montre pa
 
 | Variable | D'où vient le chiffre |
 |---|---|
-| `{justesse}`, `{marge}`, `{justesse_apart}`, `{rappel}`, `{marge_rappel}`, `{titres_mesure}`, `{langues_mesure}`, `{date_mesure}` | L'examen général. La marge est en points. |
+| `{justesse}`, `{marge}`, `{justesse_apart}`, `{titres_apart}`, `{titres_mesure}`, `{langues_mesure}`, `{date_mesure}` | L'examen des titres montrés, tirés au hasard. La marge est en points. |
+| `{rappel}`, `{marge_rappel}`, `{titres_rappel}`, `{langues_rappel}` | L'examen général : ce que nous gardons des vrais titres où le premier juge a reconnu un nom du pays. |
 | `{examens_reussis}` | Les examens des pays. |
 | `{erreur_troisieme}` | Le modèle du contrôle de chaque semaine, mesuré avant de servir : combien de titres justes il refuse, sur 100. |
 | `{controles_faits}`, `{controles_refus}`, `{date_controle}` | Ce que ce contrôle a lu et retiré depuis un mois, et le jour du dernier. Compté par la chaîne. |

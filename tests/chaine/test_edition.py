@@ -16,7 +16,7 @@ import refus  # noqa: E402
 import reseau  # noqa: E402
 import retirer  # noqa: E402
 import robots  # noqa: E402
-from edition import assembler, editer, garde, horaire, juger, menage, quarts, silence, tranche  # noqa: E402
+from edition import assembler, editer, garde, horaire, juger, menage, quarts, silence, themes, tranche  # noqa: E402
 from registre import Media, Registre  # noqa: E402
 from tri import juge3  # noqa: E402
 
@@ -216,12 +216,12 @@ class ATraduire(unittest.TestCase):
     def test_a_part_se_confirme_aussi(self):
         """Le grand modèle relit le titre « à part ». S'il refuse, le titre ne compte plus, et le suivant est demandé."""
         f, premier = fenetre(([article(n, "a1.de") for n in range(2)], A_PART)), None
-        for vote, reste in ((0.94, 1), (0.95, 1)):
+        for vote, reste in ((0.89, 1), (0.9, 1)):
             parlent, part = editer.regards(f, {})
             x, = editer.a_traduire(f, parlent, part, editer.depeches(f))
             self.assertEqual((x["pour"], x["part"]), ([], ["FR"]))
             self.assertNotEqual(x["id"], premier)
-            f.recevoir([{"id": x["id"], "w": {"FR": vote}, "q": 0, "t": dict.fromkeys(editer.LANGUES, "Une traduction") if vote >= .95 else {}, "r": {}}])
+            f.recevoir([{"id": x["id"], "w": {"FR": vote}, "q": 0, "t": dict.fromkeys(editer.LANGUES, "Une traduction") if vote >= .9 else {}, "r": {}}])
             _, part = editer.regards(f, {})
             self.assertEqual(len(part["FR"]["DE"]), reste)
             premier = x["id"]
@@ -229,6 +229,8 @@ class ATraduire(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             f.garder(pathlib.Path(d) / "e.gz")
             self.assertEqual(editer.Fenetre.relire(pathlib.Path(d) / "e.gz").cotes, f.cotes)
+            with mock.patch.object(editer, "COIN", editer.COIN + 1):  # la question a changé : tout se redemande
+                self.assertEqual(editer.Fenetre.relire(pathlib.Path(d) / "e.gz").cotes, {})
         self.assertEqual((len(f.sans_vote().cotes), [editer.confirme_a_part(f, a, "FR") for a in part["FR"]["DE"]]), (2, [True]))
 
     def test_le_temoin_manquant_se_redemande(self):
@@ -238,8 +240,10 @@ class ATraduire(unittest.TestCase):
             f.recevoir([{"id": i, "v": {"FR": 1.0}, "q": 0, "t": {"es": "Un titre"}, "r": {"fr": raison, "en": "nombre perdu"}}])
             parlent, part = editer.regards(f, {})
             self.assertEqual([x["vers"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f)) if x["id"] == i], attendu)
-        f.recevoir([{"id": i, "t": {"pt": "Um título"}, "r": {"ar": "langue"}}])  # langue après langue, rien ne se perd
-        self.assertEqual(f.traductions[i], {"t": {"es": "Un titre", "pt": "Um título"}, "r": {"en": "nombre perdu", "fr": "sens douteux", "ar": "langue"}})
+        f.recevoir([{"id": i, "t": {"pt": "Um título"}, "r": {}}])  # langue après langue, rien ne se perd
+        self.assertEqual(f.traductions[i], {"t": {"es": "Un titre", "pt": "Um título"}, "r": {"en": "nombre perdu", "fr": "sens douteux"}})
+        f.recevoir([{"id": i, "t": {}, "r": {"ar": "langue"}}])  # trois refus : le titre a été mal compris, aucune traduction ne se montre
+        self.assertEqual((f.traductions[i]["t"], {*f.traductions[i]["r"]}), ({}, {*editer.LANGUES}))
         self.assertNotIn(i, [x["id"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))])
 
     def test_un_titre_de_reserve_seulement_pour_les_langues_vides(self):
@@ -248,9 +252,29 @@ class ATraduire(unittest.TestCase):
         parlent, part = editer.regards(f, {})
         suite = editer.ranger_titres(list(f.articles.values()), "FR", editer.depeches(f))
         for n, a in enumerate(suite[:editer.MONTRES]):
-            f.recevoir([{"id": editer.identite(a), "v": {"FR": 1.0}, "q": 0, "t": {"fr": "Un titre", "en": "A title"} | ({"es": "Un título"} if n == 2 else {}), "r": {"pt": "langue", "ar": "langue"} | ({} if n == 2 else {"es": "langue"})}])
+            f.recevoir([{"id": editer.identite(a), "v": {"FR": 1.0}, "q": 0, "t": {"fr": "Un titre", "en": "A title"} | ({"es": "Un título"} if n == 2 else {}), "r": {"pt": "langue", "ar": "langue"}}])
         liste = {x["id"]: x["vers"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))}
-        self.assertEqual([liste.get(editer.identite(a)) for a in suite], [None] * editer.MONTRES + [["pt", "ar"]] * editer.RESERVE + [None] * (10 - editer.MONTRES - editer.RESERVE))
+        self.assertEqual([liste.get(editer.identite(a)) for a in suite], [["es"], ["es"], None] + [["pt", "ar"]] * editer.RESERVE + [None] * (10 - editer.MONTRES - editer.RESERVE))
+
+    def test_un_titre_mal_compris_laisse_sa_place(self):
+        """Refusé dans trois langues, il compte encore, mais les suivants sont demandés à sa place : pour un pays, un sujet, et « à part »."""
+        xs = [article(f"{s}{n}", s) for s in ("a1.de", "a2.de") for n in range(7)]
+        f = fenetre((xs, OUI))
+        suite = editer.ranger_titres(list(f.articles.values()), "FR", editer.depeches(f))
+        perdus = [editer.identite(a) for a in suite[:editer.MONTRES + editer.RESERVE]]
+        for i in perdus:
+            f.recevoir([{"id": i, "v": {"FR": 1.0}, "q": 0, "t": {"fr": "Un titre"}, "r": dict.fromkeys(("es", "pt", "ar"), "sens douteux")}])
+        liste = [x["id"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))]
+        self.assertEqual((len(liste), {*liste} & {*perdus}), (14 - len(perdus), set()))
+        self.assertEqual(editer.regards(f, {})[0]["FR"]["DE"].__len__(), 14)
+        self.assertEqual({editer.identite(a) for a in themes.titres(f, {"DE": xs}, {}, 20, False)} & {*perdus}, set())
+        g = fenetre(([article(n, "a1.de") for n in range(3)], A_PART))
+        vus = []
+        for _ in range(3):
+            x, = editer.a_traduire(g, *editer.regards(g, {}), editer.depeches(g))
+            vus.append(x["id"])
+            g.recevoir([{"id": x["id"], "w": {"FR": 1.0}, "q": 0, "t": {}, "r": dict.fromkeys(("es", "pt", "ar"), "sens douteux")}])
+        self.assertEqual(len({*vus}), 3)
 
     def test_un_titre_qui_expose_quelqu_un_n_est_pas_redemande(self):
         f = fenetre(([article(1, "a1.de"), article(2, "a2.de")], OUI))

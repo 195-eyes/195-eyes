@@ -88,7 +88,7 @@ test('le silence électoral : le titre n’est nulle part ; celui de plus tard e
 });
 
 test('un titre se montre seulement dans une langue où il existe, avec sa traduction dite', () => {
-  const s = page('/fr/italie'); assert.ok(s.includes('attendent une traduction sûre')); assert.ok(s.includes('Traduction automatique'));
+  const s = page('/fr/italie'); assert.ok(s.includes('nous n’avons pas de traduction sûre de ses titres')); assert.ok(s.includes('Traduction automatique'));
   for (const a of attr(page('/fr/france'), /(<article class="titre"[\s\S]*?<\/article>)/g)) if (/data-o lang="(?!fr)/.test(a)) assert.fail(`un titre étranger sans traduction : ${a.slice(0, 300)}`);
 });
 

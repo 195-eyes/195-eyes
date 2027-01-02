@@ -132,7 +132,7 @@
    "en_cours": "Ainda não terminamos de verificar os títulos desta atualização. Estes números ainda podem subir.",
    "verification": "As nossas fontes sobre este país ou território ainda estão em verificação.",
    "verification_detail": "Até o fim desse trabalho, não mostramos nenhum título que fale dele.",
-   "sans_traduction": "{Presse2} fala {du_pays}, mas os títulos ainda esperam uma tradução confiável.",
+   "sans_traduction": "{Presse2} fala {du_pays}, mas não temos uma tradução confiável dos títulos.",
    "sans_traduction_detail": "Os títulos originais estão na lista dos artigos contados.",
    "tu": "{Presse2} fala {du_pays}, mas não mostramos os títulos até o fim da votação na França.",
    "sans_titre": "{Presse2} fala {du_pays}, mas por enquanto não podemos mostrar nenhum dos títulos.",
@@ -288,8 +288,8 @@
   "rien": "Hoje, não encontramos nenhum grande tema ausente {de_presse}.",
   "rien_detail": "Procuramos temas presentes em pelo menos trinta países.",
   "sans_traduction": {
-   "one": "Encontramos {n} grande tema quase ausente {de_presse}, mas os títulos ainda esperam uma tradução confiável.",
-   "other": "Encontramos {n} grandes temas quase ausentes {de_presse}, mas os títulos ainda esperam uma tradução confiável."
+   "one": "Encontramos {n} grande tema quase ausente {de_presse}, mas não temos uma tradução confiável dos títulos.",
+   "other": "Encontramos {n} grandes temas quase ausentes {de_presse}, mas não temos uma tradução confiável dos títulos."
   },
   "sans_titre": "Encontramos grandes temas quase ausentes {de_presse}, mas por enquanto não podemos mostrar os títulos.",
   "peu_medias_detail": "Lemos {medias}. São necessários pelo menos {medias_minimum} para falar de uma ausência.",
@@ -526,7 +526,7 @@
   "erreurs": {
    "titre": "Quantas vezes o site erra",
    "p1": "De cada 100 títulos que mostramos como sendo sobre um país, {justesse} realmente são, com margem de {marge} para mais ou para menos. Medição de {date_mesure}, com {titres_mesure} títulos.",
-   "p2": "Também deixamos passar alguns. De cada 100 títulos que falam realmente de um país, encontramos {rappel}."
+   "p2": "Também deixamos passar alguns. Entre os títulos em que reconhecemos um nome do país e que falam realmente dele, mantemos {rappel} de cada 100, com margem de {marge_rappel} para mais ou para menos. Os outros títulos nos escapam."
   },
   "limites": {
    "titre": "O que o site não sabe fazer",
@@ -574,9 +574,10 @@
   },
   "mesures": {
    "titre": "A taxa de erro",
-   "p1": "O exame geral usa {titres_mesure} títulos reais em {langues_mesure} idiomas, vindos de todas as regiões, que os juízes nunca tinham visto.",
-   "p2": "Títulos mostrados como “sim”: {justesse} de cada 100 estão certos, com margem de {marge} para mais ou para menos. Títulos mostrados “à parte”: {justesse_apart} de cada 100.",
-   "p3": "Títulos que falam realmente de um país e que encontramos: {rappel} de cada 100, com margem de {marge_rappel} para mais ou para menos. Os números de países que mostramos tendem, portanto, a ser baixos demais, e não altos demais.",
+   "p1": "Sorteamos {titres_mesure} títulos que o site teria mostrado, em {langues_mesure} idiomas, de dois dias que os juízes nunca tinham visto.",
+   "p2": "Títulos mostrados, fora do canto “à parte”: {justesse} de cada 100 falam realmente do país, com margem de {marge} para mais ou para menos. Medição de {date_mesure}.",
+   "apart": "Canto “à parte”: {justesse_apart} títulos de cada 100 estão no lugar certo. Medição de {date_mesure}, com {titres_apart} títulos.",
+   "p3": "Títulos verdadeiros mantidos: {rappel} de cada 100, com margem de {marge_rappel} para mais ou para menos, entre aqueles em que reconhecemos um nome do país. Esse número vem de outro exame, de {titres_rappel} títulos em {langues_rappel} idiomas, feito no mesmo dia; ele também serviu para ajustar os juízes. Faltam ainda os títulos em que não reconhecemos nenhum nome. Os números de países que mostramos tendem, portanto, a ser baixos demais, e não altos demais.",
    "lecteurs": "Para cada título, a resposta certa vem de duas leituras independentes, e de uma terceira em caso de desacordo. Essas leituras são feitas por programas, não por pessoas."
   },
   "controle": {
@@ -612,7 +613,7 @@
   "traduction": {
    "titre": "A tradução dos títulos",
    "p1": "Um modelo livre, {modele_traduction}, traduz cada título. Um segundo, {modele_temoin}, também o traduz, sem ver o primeiro. Se os dois não dizem quase a mesma coisa, o título não é mostrado.",
-   "p2": "Outras verificações tratam do idioma, do tamanho, dos números, das negações, dos nomes e dos países citados.",
+   "p2": "Outras verificações tratam do idioma, do tamanho, dos números, das negações, dos nomes e dos países citados. Se a tradução é recusada em três idiomas, o título não aparece traduzido em nenhum.",
    "p3": "Em {titres_traduction} títulos de {langues_traduction} idiomas, {justesse_traduction} de cada 100 traduções mostradas tinham o sentido certo. Medição de {date_traduction}.",
    "p4": "Quando as traduções a partir de um idioma não são boas o bastante, os títulos nesse idioma são contados, mas não são mostrados."
   },
@@ -682,7 +683,8 @@
   },
   "courrier": {
    "titre": "O que nos escrevem",
-   "p1": "Uma mensagem enviada para [contact@195-eyes.com](contact) serve para tratar o seu pedido. Nós a guardamos pelo tempo necessário para isso e, depois, por um ano no máximo."
+   "p1": "Uma mensagem enviada para [contact@195-eyes.com](contact) serve para tratar o seu pedido. Nós a guardamos pelo tempo necessário para isso e, depois, por um ano no máximo.",
+   "p2": "Ela passa pela Cloudflare e chega à caixa de correio do editor. Nossa resposta é enviada pela Brevo, uma empresa francesa. Não usamos seu endereço para mais nada."
   },
   "noms": {
    "titre": "Os nomes nos títulos de imprensa",

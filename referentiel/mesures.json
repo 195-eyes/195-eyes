@@ -8,5 +8,16 @@
  "modele_temoin": "Gemma 4 E4B",
  "seuil_change": 2.5,
  "erreur_troisieme": 3,
- "modele_controle": "Qwen3 8B"
+ "modele_controle": "Qwen3 8B",
+ "justesse": 98,
+ "marge": 2,
+ "justesse_apart": 94,
+ "titres_apart": 200,
+ "titres_mesure": 400,
+ "langues_mesure": 45,
+ "date_mesure": "2027-01-02",
+ "rappel": 82,
+ "marge_rappel": 15,
+ "titres_rappel": 1000,
+ "langues_rappel": 75
 }

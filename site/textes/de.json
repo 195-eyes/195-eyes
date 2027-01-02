@@ -131,7 +131,7 @@
    "en_cours": "Wir haben die Schlagzeilen dieser Aktualisierung noch nicht alle geprüft. Diese Zahlen können noch steigen.",
    "verification": "Wir prüfen noch unsere Quellen zu diesem Land oder Gebiet.",
    "verification_detail": "Solange diese Arbeit nicht fertig ist, zeigen wir dazu keine Schlagzeilen.",
-   "sans_traduction": "{Presse2} berichtet {du_pays}, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung.",
+   "sans_traduction": "{Presse2} berichtet {du_pays}, aber wir haben keine sichere Übersetzung der Schlagzeilen.",
    "sans_traduction_detail": "Im Original stehen sie in der Liste der gezählten Artikel.",
    "tu": "{Presse2} berichtet {du_pays}, aber bis zum Ende der Wahl in Frankreich zeigen wir ihre Schlagzeilen nicht.",
    "sans_titre": "{Presse2} berichtet {du_pays}, aber im Moment können wir keine ihrer Schlagzeilen zeigen.",
@@ -287,8 +287,8 @@
   "rien": "Heute haben wir kein großes Thema gefunden, das {dans_presse} fehlt.",
   "rien_detail": "Wir suchen Themen, die in mindestens 30 Ländern vorkommen.",
   "sans_traduction": {
-   "one": "Wir haben {n} großes Thema gefunden, das {dans_presse} fast fehlt, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung.",
-   "other": "Wir haben {n} große Themen gefunden, die {dans_presse} fast fehlen, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung."
+   "one": "Wir haben {n} großes Thema gefunden, das {dans_presse} fast fehlt, aber wir haben keine sichere Übersetzung der Schlagzeilen.",
+   "other": "Wir haben {n} große Themen gefunden, die {dans_presse} fast fehlen, aber wir haben keine sichere Übersetzung der Schlagzeilen."
   },
   "sans_titre": "Wir haben große Themen gefunden, die {dans_presse} fast fehlen, aber im Moment können wir ihre Schlagzeilen nicht zeigen.",
   "peu_medias_detail": "Wir lesen {medias}. Um zu sagen, dass etwas fehlt, brauchen wir mindestens {medias_minimum}.",
@@ -525,7 +525,7 @@
   "erreurs": {
    "titre": "Wie oft sich die Website irrt",
    "p1": "Von 100 Schlagzeilen, die wir zu einem Land zeigen, geht es bei {justesse} wirklich um dieses Land, plus oder minus {marge}. Gemessen am {date_mesure} an {titres_mesure} Schlagzeilen.",
-   "p2": "Manche entgehen uns auch. Von 100 Schlagzeilen, in denen es wirklich um ein Land geht, finden wir {rappel}."
+   "p2": "Manche entgehen uns auch. Von 100 Schlagzeilen, in denen wir einen Namen des Landes erkennen und in denen es wirklich um das Land geht, behalten wir {rappel}, plus oder minus {marge_rappel}. Die anderen entgehen uns."
   },
   "limites": {
    "titre": "Was die Website nicht kann",
@@ -573,9 +573,10 @@
   },
   "mesures": {
    "titre": "Die Fehlerquote",
-   "p1": "Die allgemeine Prüfung umfasst {titres_mesure} echte Schlagzeilen in {langues_mesure} Sprachen aus allen Regionen, die die Prüfer noch nie gesehen hatten.",
-   "p2": "Als „ja“ gezeigte Schlagzeilen: {justesse} von 100 sind richtig, plus oder minus {marge}. Als „gesondert“ gezeigte Schlagzeilen: {justesse_apart} von 100.",
-   "p3": "Gefundene echte Schlagzeilen: {rappel} von 100, plus oder minus {marge_rappel}. Die angezeigten Länderzahlen sind also eher zu niedrig als zu hoch.",
+   "p1": "Wir haben {titres_mesure} Schlagzeilen ausgelost, die die Website gezeigt hätte, in {langues_mesure} Sprachen und aus zwei Tagen, die die Prüfer noch nie gesehen hatten.",
+   "p2": "Gezeigte Schlagzeilen, ohne die Ecke „gesondert“: Bei {justesse} von 100 geht es wirklich um das Land, plus oder minus {marge}. Gemessen am {date_mesure}.",
+   "apart": "Ecke „gesondert“: {justesse_apart} von 100 Schlagzeilen stehen am richtigen Platz. Gemessen am {date_mesure} an {titres_apart} Schlagzeilen.",
+   "p3": "Behaltene echte Schlagzeilen: {rappel} von 100, plus oder minus {marge_rappel}, unter denen, in denen wir einen Namen des Landes erkennen. Diese Zahl stammt aus einer anderen Prüfung vom selben Tag mit {titres_rappel} Schlagzeilen in {langues_rappel} Sprachen; sie diente auch dazu, die Prüfer einzustellen. Schlagzeilen, in denen wir keinen Namen erkennen, fehlen zusätzlich. Die angezeigten Länderzahlen sind also eher zu niedrig als zu hoch.",
    "lecteurs": "Die richtige Antwort für jede Schlagzeile ergibt sich aus zwei unabhängigen Beurteilungen und aus einer dritten, wenn die beiden sich widersprechen. Diese Beurteilungen stammen von Programmen, nicht von Menschen."
   },
   "controle": {
@@ -611,7 +612,7 @@
   "traduction": {
    "titre": "Die Übersetzung der Schlagzeilen",
    "p1": "Ein freies Modell, {modele_traduction}, übersetzt jede Schlagzeile. Ein zweites, {modele_temoin}, übersetzt sie, ohne die erste Übersetzung zu sehen. Wenn beide nicht fast dasselbe sagen, wird die Schlagzeile nicht gezeigt.",
-   "p2": "Weitere Kontrollen betreffen die Sprache, die Länge, die Zahlen, die Verneinungen, die Namen und die genannten Länder.",
+   "p2": "Weitere Kontrollen betreffen die Sprache, die Länge, die Zahlen, die Verneinungen, die Namen und die genannten Länder. Wird die Übersetzung einer Schlagzeile in drei Sprachen abgelehnt, zeigen wir sie in keiner Sprache übersetzt.",
    "p3": "Bei {titres_traduction} Schlagzeilen in {langues_traduction} Sprachen gaben {justesse_traduction} von 100 gezeigten Übersetzungen den Sinn richtig wieder. Gemessen am {date_traduction}.",
    "p4": "Sind die Übersetzungen aus einer Sprache nicht gut genug, werden die Schlagzeilen gezählt, aber nicht gezeigt."
   },
@@ -681,7 +682,8 @@
   },
   "courrier": {
    "titre": "Was Sie uns schreiben",
-   "p1": "Eine Nachricht an [contact@195-eyes.com](contact) dient dazu, Ihr Anliegen zu bearbeiten. Wir bewahren sie so lange auf, wie das dauert, danach höchstens ein Jahr."
+   "p1": "Eine Nachricht an [contact@195-eyes.com](contact) dient dazu, Ihr Anliegen zu bearbeiten. Wir bewahren sie so lange auf, wie das dauert, danach höchstens ein Jahr.",
+   "p2": "Sie läuft über Cloudflare und kommt dann im Postfach der Person an, die diese Website herausgibt. Unsere Antwort verschickt Brevo, ein französisches Unternehmen. Wir verwenden Ihre Adresse für nichts anderes."
   },
   "noms": {
    "titre": "Namen in Schlagzeilen",

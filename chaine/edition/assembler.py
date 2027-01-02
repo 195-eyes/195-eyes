@@ -216,9 +216,9 @@ class Edition:
             for a in surs[:2]:
                 poids = math.log2(1 + min(40, self.reprises.get(a["u"], (0, 1))[1])) + 1.5 * math.log2(1 + self.pays_de.get(a["u"], 1))
                 cinq.append((round(poids, 2), a))
-        a_part = [(self.reprises.get(a["u"], (0, 1))[1], a) for xs in self.part.get(pays, {}).values() for a in editer.ranger_titres(xs, pays, self.reprises, 2)[:1] if editer.montrable(self.f, a) and editer.confirme_a_part(self.f, a, pays)]
+        a_part = [(self.reprises.get(a["u"], (0, 1))[1], a) for xs in self.part.get(pays, {}).values() for a in self.un_a_part(xs, pays) if editer.montrable(self.f, a) and editer.confirme_a_part(self.f, a, pays)]
         r = {"n": len(ici), "parlent": parlent, "cinq": {l: [self.titre(a) for a in self.les_cinq(cinq, l)] for l in LANGUES}, "change": ce_qui_change(pays, ici, self.comptes["lus"], self.surs, self.suspens.get(pays, frozenset()))} | trouves
-        cotes = {de: [a for a in editer.ranger_titres(xs, pays, self.reprises, 2)[:1]] for de, xs in self.part.get(pays, {}).items()}
+        cotes = {de: self.un_a_part(xs, pays) for de, xs in self.part.get(pays, {}).items()}
         vrais = [de for de, xs in cotes.items() if any(editer.confirme_a_part(self.f, a, pays) for a in xs)]
         if not a_part and any(f"{identite(a)} {pays}" not in self.f.cotes for xs in cotes.values() for a in xs):
             r["apart"] = {"attente": True}
@@ -253,12 +253,16 @@ class Edition:
         """La sûreté que ces deux titres racontent le même événement. Rien si le grand modèle n'a pas encore répondu."""
         return 1.0 if a["u"] == tete["u"] else self.f.memes.get(f"{identite(a)} {identite(tete)}")
 
+    def un_a_part(self, xs: list[dict], pays: str) -> list[dict]:
+        """Le titre « à part » de cette presse : le même que celui qu'on a fait relire (editer.a_traduire)."""
+        return editer.ranger_titres([a for a in xs if not editer.mal_compris(self.f, a)], pays, self.reprises, 2)[:1]
+
     def confirmes(self, e: dict) -> list[dict]:
         """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît."""
         tete = editer.la_tete(e)
         lus = [(a, s) for a in e["montrer"] if "e" not in a and self.registre.trouver(a["s"]) and (s := self.meme(a, tete)) is not None]
         oui = [a for a, s in lus if s >= meme.SUR]
-        return [a for a in oui if editer.montrable(self.f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+        return [a for a in oui if editer.montrable(self.f, a) and not editer.mal_compris(self.f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
 
     def muette(self, e: dict, pays: str) -> bool | None:
         """La presse de ce pays n'en a rien dit : même ses titres les plus proches parlent d'autre chose. Une seule réponse hésite : on ne dit rien.

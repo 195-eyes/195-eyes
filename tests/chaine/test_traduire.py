@@ -31,7 +31,7 @@ class Faux(traduire.Modele):
             self.vus.append((a["titre"], vers))
         return self.reponses.get(vers, "")
 
-    def voter(self, a, pays, case, retenue=False):
+    def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
         return (self.votes.get(pays, 0.0), self.cotes.get(pays, 0.0)) if self.votes.get(pays) is not None or pays in self.cotes else None
 
     def exposer(self, a, _, case):
@@ -144,10 +144,10 @@ class Traduire(unittest.TestCase):
     def test_le_petit_suffit_quand_le_second_juge_est_tres_sur(self):
         """Le second juge et le petit sont sûrs : le titre compte déjà, et le grand dit s'il se montre. Le petit dit non : personne d'autre n'est interrogé."""
         class M(Faux):
-            def voter(self, a, pays, case, retenue=False):
-                lus.append((pays, retenue))
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+                lus.append((pays, {juge3.CONSIGNE: "large", juge3.RETENUE: "retenue", juge3.COIN: "coin"}[consigne]))
                 return super().voter(a, pays, case)
-        oui = [("PT", True)]  # avec la consigne du grand
+        oui = [("PT", "retenue")]
         for petit, grand, net, v, demande in ((.95, .99, True, juge3.MONTRE, oui), (.9, .98, True, juge3.COMPTE, oui), (.95, None, True, juge3.ATTEND, oui), (.95, 1.0, False, juge3.COMPTE, oui), (.89, 1.0, True, juge3.COMPTE, oui), (.95, .3, True, .3, oui), (.1, 1.0, True, 0.0, [])):
             with self.subTest(f"{petit} {grand} {net}"):
                 lus = []
@@ -173,7 +173,7 @@ class Traduire(unittest.TestCase):
         self.assertEqual((r["e"], r.get("v"), r["t"]), ({"PT": .6}, None, {}))
         lus = []
         class M(Faux):
-            def voter(self, a, pays, case, retenue=False):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
                 lus.append(pays)
                 return super().voter(a, pays, case)
         r, = self.verser(Faux(BON, votes={"PT": .999}), M(BON, votes={"PT": .1}), [a | {"petit": r["e"]}])
@@ -226,9 +226,9 @@ class Traduire(unittest.TestCase):
     def test_une_seule_case_pour_une_lettre(self):
         """Chaque case relit la consigne pour elle : les votes n'en prennent qu'une, la traduction les prend toutes."""
         class M(Faux):
-            def voter(self, a, pays, case, retenue=False):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
                 cases.add(case)
-                return super().voter(a, pays, case, retenue)
+                return super().voter(a, pays, case, consigne)
 
             def exposer(self, a, _, case):
                 cases.add(case)
@@ -276,10 +276,15 @@ class Traduire(unittest.TestCase):
                 self.assertEqual(bool(r and r[0]["t"]), traduit)
 
     def test_a_part_demande_aussi_l_accord_du_grand(self):
-        for sur, traduit in ((.95, True), (.94, False)):
+        class M(Faux):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+                posees.append(consigne)
+                return super().voter(a, pays, case)
+        for sur, traduit in ((.9, True), (.89, False)):
             with self.subTest(sur):
-                petit = Faux(BON)
-                r, = self.verser(Faux(BON, cotes={"PT": sur}), petit, [ARTICLE | {"part": ["PT"]}])
+                petit, posees = Faux(BON), []
+                r, = self.verser(M(BON, cotes={"PT": sur}), petit, [ARTICLE | {"part": ["PT"]}])
+                self.assertEqual(posees, [juge3.COIN])  # sa propre question
                 self.assertEqual((r["w"], r.get("v"), bool(r["t"]), r.get("q")), ({"PT": sur}, None, traduit, 0 if traduit else None))
 
     def test_un_pays_refuse_n_en_refuse_pas_un_autre(self):

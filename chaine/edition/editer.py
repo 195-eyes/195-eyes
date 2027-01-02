@@ -36,6 +36,8 @@ LONGUEUR, MOTS = range(20, 161), 25  # un titre plus long n'est plus un « très
 COMPARES = 6  # événements proposés à « Comparer » ; il en restera trois au plus, une fois relus
 PEU = 8       # titres relus pour un événement qui ne sert qu'à « Passé inaperçu »
 EN_ATTENTE = {"pas relu", "pas de témoin"}  # le temps a manqué : ce n'est pas un refus
+MAL_COMPRIS = 3  # un titre refusé dans trois langues a été mal compris : ses autres traductions ne se montrent pas non plus
+# Mesuré sur 450 traductions jugées à l'aveugle : 28 justes sur 32 quand trois autres langues au moins le refusaient, 395 sur 418 sinon.
 TROUS = 8     # quarts d'heure : au-delà de deux heures qui manquent sur vingt-quatre, le site le dit
 CONTROLE = RACINE / "referentiel/controle.json"  # ce que le contrôle de chaque semaine refuse (edition/controle.py)
 RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres retirés à la demande de quelqu'un (scripts/retirer.py)
@@ -44,6 +46,7 @@ RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres ret
 SEUILS = ((0.93, 0.95), (0.95, 0.965), (0.96, 0.97), (0.965, 0.975))
 NET = 0.965  # au-dessus, l'accord du petit modèle suffit pour compter ; en dessous, un titre ne se montre pas
 REGLE = 3  # change quand les réponses gardées ne veulent plus dire la même chose
+COIN = 1  # la question posée au grand pour le coin « à part » : elle change, et toutes ses réponses se redemandent
 A_PART = (0.96, 0.965, 0.97, 0.975)
 
 
@@ -151,7 +154,7 @@ class Fenetre:
             refus = {l: r for l, r in x["r"].items() if r not in EN_ATTENTE}
             if x["t"] or refus:
                 avant = self.traductions.get(x["id"], {"t": {}, "r": {}})
-                self.traductions[x["id"]] = {"t": avant["t"] | x["t"], "r": avant["r"] | refus}
+                self.traductions[x["id"]] = comprises(avant["t"] | x["t"], avant["r"] | refus)
                 n += 1
         return n
 
@@ -174,11 +177,11 @@ class Fenetre:
                 f.articles[x["u"]] = x
             else:
                 f.lus, f.tiers, f.traductions, f.faux = x["lus"], x["tiers"], x["traductions"], x["faux"]
-                f.prives, f.heure, f.volumes, f.cotes = x["prives"], x["heure"], x["volumes"], x.get("cotes", {})
+                f.traductions = {i: comprises(**y) for i, y in f.traductions.items()}
+                f.prives, f.heure, f.volumes, f.cotes = x["prives"], x["heure"], x["volumes"], x["cotes"] if x.get("coin") == COIN else {}  # une réponse à l'ancienne question ne vaut plus
                 f.petits = x.get("petits", {})
                 if x.get("regle") != REGLE:  # une vieille réponse ne dit pas si le titre peut se montrer : le grand doit encore le dire, ou tout se redemande
                     f.tiers = {k: juge3.ATTEND if v == juge3.MONTRE else v for k, v in f.tiers.items() if v < GRAND or v == juge3.MONTRE}
-                    f.cotes = {k: v for k, v in f.cotes.items() if v < 0.9}
                 f.memes, f.quarts = x.get("memes", {}), x.get("quarts", [])
                 f.vus = {h: {s[i:i + 10] for i in range(0, len(s), 10)} for h, s in x.get("vus", {}).items()}
         return f
@@ -198,7 +201,7 @@ class Fenetre:
         return f
 
     def garder(self, chemin: pathlib.Path) -> None:
-        ranger(chemin, [{"regle": REGLE, "lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
+        ranger(chemin, [{"regle": REGLE, "coin": COIN, "lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
                          "quarts": self.quarts, "vus": {h: "".join(sorted(x)) for h, x in sorted(self.vus.items())}}, *self.articles.values()])
 
 
@@ -224,6 +227,16 @@ def court(a: dict) -> bool:
     """Un titre assez court pour un écran, dans une langue que nous traduisons bien. Les autres sont comptés, pas montrés."""
     sures = langues_sures()
     return len(a["ti"]) in LONGUEUR and len(a["ti"].split()) <= MOTS and (sures is None or a.get("l") in sures)
+
+
+def comprises(t: dict[str, str], r: dict[str, str]) -> dict[str, dict]:
+    """Les traductions d'un titre et ses refus. Trop de refus : aucune ne se montre, et plus aucune n'est demandée."""
+    return {"t": t, "r": r} if len(r) < MAL_COMPRIS else {"t": {}, "r": dict.fromkeys(LANGUES, "mal compris ailleurs") | r}
+
+
+def mal_compris(f: Fenetre, a: dict) -> bool:
+    """Il compte toujours, et se montre dans sa langue d'origine si c'est l'une des nôtres ; mais un autre titre doit prendre sa place."""
+    return len(f.traductions.get(identite(a), {}).get("r", ())) >= MAL_COMPRIS
 
 
 def montrable(f: Fenetre, a: dict) -> bool:
@@ -397,7 +410,7 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
 
             def rang(n: int, a: dict, de=de, pays=pays) -> tuple:
                 return (1 + n, pays not in vides, -reprises.get(a["u"], (0, 1))[1], de, pays)
-            suite = [a for a in suite if est_net(a, pays) or not ouverte]  # œil ouvert, un titre qui ne se montrera jamais ne sert plus à rien
+            suite = [a for a in suite if (est_net(a, pays) or not ouverte) and not (mal_compris(f, a) and se_montre(f, a, pays))]  # œil ouvert, un titre qui ne se montrera jamais ne sert plus à rien
             if not ouverte and not any("e" not in a or libres is xs for a in suite):  # rien à montrer, mais ce regard se compte : il faut le vérifier aussi
                 restent = [[a for a in ranger_titres(ys, pays, reprises, tous=True) if a_relire(f, a, pays)] for ys in (libres, xs)]
                 for n, a in enumerate((restent[0] or restent[1])[:2]):
@@ -412,7 +425,7 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
                     manque -= {a["l"], *f.traductions.get(identite(a), {}).get("t", ())}
     for pays, par in part.items():
         for de, xs in par.items():
-            for a in ranger_titres(xs, pays, reprises, 2)[:1]:
+            for a in ranger_titres([a for a in xs if not mal_compris(f, a)], pays, reprises, 2)[:1]:
                 demander(a, pays, (2.5, True, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
     resumes, hauts = resumes or {}, crans()  # un pays où l'on a constaté des erreurs : le grand y relit tout
     for i in rangs:  # le petit a déjà dit oui : seul le grand doit encore répondre

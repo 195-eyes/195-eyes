@@ -177,7 +177,7 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 |---|---|---|---|---|---|
 | Titres de presse | Informer sur ce que dit la presse étrangère. Intérêt légitime. Source : médias publics en ligne, GDELT | Les personnes nommées dans un titre | Noms présents dans un titre | Huit jours | Le public ; Cloudflare et GitHub, États-Unis |
 | Journaux techniques de l'hébergeur | Servir le site et le protéger. Intérêt légitime | Les visiteurs | Adresse IP, page demandée, navigateur, heure | Fixée par Cloudflare, voir ci-dessous | Cloudflare, États-Unis |
-| Courrier reçu à contact@ et security@ | Répondre, retirer un titre, publier une réponse. Obligation légale ou intérêt légitime | Ceux qui écrivent | Adresse e-mail et contenu du message | Le temps de traiter la demande, puis un an au plus | L'éditeur et son service de messagerie ; Cloudflare, qui achemine le message |
+| Courrier reçu à contact@ et security@ | Répondre, retirer un titre, publier une réponse. Obligation légale ou intérêt légitime | Ceux qui écrivent | Adresse e-mail et contenu du message | Le temps de traiter la demande, puis un an au plus | L'éditeur et son service de messagerie ; Cloudflare, qui achemine le message ; Brevo, en France, qui envoie la réponse |
 | Choix du visiteur | Afficher ses pays, ses sujets et sa langue | Les visiteurs | Rien ne quitte son appareil | Jusqu'à ce qu'il efface | Personne |
 
 **La sécurité.** Il n'y a ni base, ni compte de visiteur. Les protections, et ce qui reste à faire, sont dans [la sécurité](securite.md).

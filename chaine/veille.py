@@ -77,7 +77,8 @@ def regarder(maintenant: datetime.datetime, lire=_json, jeton: str = "", passer:
 
 def message(panne: str) -> tuple[str, str]:
     sujet, passe, voient, sinon, phrase = MOTS[panne]
-    return f"195 Eyes : {sujet}", "\n\n".join((f"Ce qui se passe : {passe}", f"Ce que voient les visiteurs : {voient}", f"Si tu ne fais rien : {sinon}",
+    essai = ("Ceci est un essai : la panne est inventée, le site va bien, et il n'y a rien à faire. Voici ce que dirait le vrai message.",) if os.environ.get("ESSAI") else ()
+    return f"{'Essai. ' if essai else ''}195 Eyes : {sujet}", "\n\n".join((*essai, f"Ce qui se passe : {passe}", f"Ce que voient les visiteurs : {voient}", f"Si tu ne fais rien : {sinon}",
                                                f"Si tu as encore Claude Code, colle cette phrase dans le dossier du site : « {phrase} »", "Tu ne recevras pas d'autre message pour cette panne."))
 
 
@@ -99,6 +100,7 @@ def suivre(etat: dict[str, bool | None], alertes: dict[str, str], maintenant: da
         try:
             envoyer(*message(p))
             r[p] = maintenant.strftime("%Y-%m-%d")
+            print(f"e-mail parti : {p}")
         except (OSError, KeyError) as e:
             print(f"::warning::{p} : l'e-mail n'est pas parti ({type(e).__name__})")
     return r

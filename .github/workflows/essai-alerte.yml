@@ -1,0 +1,43 @@
+name: Essai de l'alerte
+
+# À lancer à la main : une panne inventée, un vrai e-mail. La veille passe deux fois : le message ne part qu'une fois.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: essai-alerte
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  essayer:
+    name: Une panne, un message
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: publication
+    permissions:
+      contents: read
+      actions: read # quand l'horloge a-t-elle lancé une mise à jour ?
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Deux passages devant une page qui n'existe pas
+        env:
+          JETON: ${{ secrets.GITHUB_TOKEN }}
+          ADRESSE_ALERTE: ${{ secrets.ADRESSE_ALERTE }}
+          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
+          SITE: https://195-eyes.com/essai-de-l-alerte
+          ESSAI: "1"
+        run: |
+          python3 chaine/veille.py alertes.json | tee premier.txt
+          python3 chaine/veille.py alertes.json | tee second.txt
+          [ "$(grep -c "parti : site" premier.txt)" = 1 ]
+          if grep "parti : " second.txt; then echo "::error::le même message est parti deux fois"; exit 1; fi

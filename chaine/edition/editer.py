@@ -393,15 +393,19 @@ def un_fait(f: Fenetre, a: dict) -> bool | None:
     return None if s is None else s >= meme.PRECIS
 
 
-def confirmes(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
-    """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît.
-    Le premier se montre en tête : lui aussi doit raconter un fait précis, même quand la vraie tête ne peut pas se montrer."""
+def accords(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
+    """Un titre par pays, relié à la tête par le grand modèle ; celui qui représente l'événement d'abord. Trop peu d'accords : c'était un mélange, il disparaît."""
     tete = la_tete(f, e)
     if not tete or not un_fait(f, tete):
         return []
     lus = [(a, s) for a in e["montrer"] if "e" not in a and connu(a["s"]) and (s := meme_evenement(f, a, tete)) is not None]
-    oui = sorted((a for a, s in lus if s >= meme.SUR), key=lambda a: (a["u"] != tete["u"], not un_fait(f, a)))  # celui qui représente l'événement d'abord
-    oui = [a for a in oui if montrable(f, a) and not mal_compris(f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+    oui = sorted((a for a, s in lus if s >= meme.SUR), key=lambda a: (a["u"] != tete["u"], not un_fait(f, a)))
+    return oui if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+
+
+def confirmes(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
+    """Ceux qui peuvent se montrer. Le premier se montre en tête : lui aussi doit raconter un fait précis, même quand la vraie tête ne peut pas se montrer."""
+    oui = [a for a in accords(f, e, connu) if montrable(f, a) and not mal_compris(f, a)]
     return oui if oui and un_fait(f, oui[0]) else []
 
 

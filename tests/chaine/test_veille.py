@@ -3,6 +3,7 @@ import datetime
 import pathlib
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
 import veille  # noqa: E402
@@ -46,6 +47,12 @@ class Veille(unittest.TestCase):
             sujet, texte = veille.message(p)
             self.assertEqual(texte.count("\n\n"), 4)
             self.assertNotRegex(sujet + texte, r"@|https?:|token|secret|C:\\|—|!")
+
+    def test_l_essai_dit_que_c_en_est_un(self):
+        with mock.patch.dict("os.environ", {"ESSAI": "1"}):
+            sujet, texte = veille.message("site")
+        self.assertTrue(sujet.startswith("Essai. ") and texte.startswith("Ceci est un essai"))
+        self.assertTrue(texte.endswith(veille.message("site")[1]))
 
 
 if __name__ == "__main__":

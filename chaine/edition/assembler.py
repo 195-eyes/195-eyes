@@ -274,8 +274,9 @@ class Edition:
             xs, k = self.confirmes(e), f"e{n}"
             tete = editer.la_tete(self.f, e)
             dits = {p: self.muette(e, p) for p in e.get("muets", ())} if tete else {}
-            if len(xs) < 3 and any(self.meme(a, tete) is None for a in e["montrer"] if dits):
-                dits = dict.fromkeys(dits)  # l'événement lui-même n'est pas encore relu
+            if len(xs) < 3 and dits and (any(self.meme(a, tete) is None for a in e["montrer"]) or editer.accords(self.f, e, self.registre.trouver)):
+                # L'événement n'est pas encore relu ; ou il est vrai, et trop peu de ses titres peuvent se montrer. Une absence ne s'oublie pas : on ne sait pas la dire.
+                dits = {p: oui and None for p, oui in dits.items()}
             self.doute |= {p for p, oui in dits.items() if oui is None}
             silences = [p for p, oui in dits.items() if oui] if len(xs) >= 3 else []
             compare = len(comparer) < EVENEMENTS and len({a["de"] for a in xs}) >= SEPT

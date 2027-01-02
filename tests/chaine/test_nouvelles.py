@@ -205,6 +205,18 @@ class Parole(unittest.TestCase):
         f.prives[i(xs[2])] = 1  # la tête expose quelqu'un : plus aucun titre prouvé ne peut se montrer
         self.assertEqual(ed.confirmes(e), [])
 
+    def test_une_absence_qu_on_ne_peut_pas_montrer_n_est_pas_oubliee(self):
+        """L'événement est vrai et le Japon n'en dit rien, mais la tête expose quelqu'un : le site dit qu'il ne sait pas, jamais « aucun sujet absent »."""
+        xs, i = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))], editer.identite
+        jp, pe = a(9, "JP"), a(8, "PE")
+        oui = {f"{i(xs[0])} fait": 1.0, f"{i(xs[1])} fait": .1, f"{i(xs[2])} fait": .1} | {f"{i(x)} {i(xs[0])}": 1.0 for x in xs[1:]} | {f"{i(jp)} {i(xs[0])}": .0, f"{i(pe)} {i(xs[0])}": 1.0}
+        for prive, lien, doute, absents in ((0, 1.0, set(), ["JP"]), (1, 1.0, {"JP"}, []), (1, .0, set(), [])):  # le dernier : un mélange n'est pas un événement, rien ne lui manque
+            with self.subTest((prive, lien)), mock.patch.object(assembler.Edition, "titre", lambda *_: 0):
+                e = self.edition(oui | {f"{i(x)} {i(xs[0])}": lien for x in xs[1:]})
+                e.f.prives = {i(x): 0 for x in xs} | {i(xs[0]): prive}
+                e.nouvelles = [{"montrer": xs, "muets": {"JP": [jp], "PE": [pe]}, "pays": ["DE", "FR", "IT", "ES"], "sujets": []}]
+                self.assertEqual((list(e.les_evenements()[2]), e.doute), (absents, doute))
+
     def test_un_evenement_trop_vague_ne_prend_la_place_de_personne(self):
         f, i = editer.Fenetre(), editer.identite
         es = [{"montrer": [a(10 * k + n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))], "muets": {}} for k in range(editer.COMPARES + 1)]

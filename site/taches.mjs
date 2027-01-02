@@ -6,7 +6,7 @@ import { ECRITES, LANGUES, fichier } from './adresses.mjs';
 import { casier, cles, motsDe } from './commun/chercher.js';
 import { nettoyer } from './commun/echapper.js';
 import { enSilence } from './commun/silence.js';
-import { periodes } from './lire.mjs';
+import { controleur, periodes } from './lire.mjs';
 import { page } from './page.mjs';
 import { ecrite, perdue } from './pages/ecrites.mjs';
 import * as monde from './pages/monde.mjs';
@@ -100,6 +100,6 @@ function ligne(site, de, [o, m, u, h, l, s, etat, proprio]) {
   const age = Date.parse(site.heure) - Date.parse(h); if (!(age >= -36e5 && age <= 2 * 864e5)) return null; // illisible, daté de demain, ou de plus de deux jours
   const silence = s ? periodes(s, `preuves.${de}`) : site.silences.get(u) ?? null;
   if (silence && enSilence(silence, Date.parse(site.heure), Date.parse(site.prochaine) + 3 * 36e5)) return null;
-  const v = [0, a.href, nettoyer(m, 80), de, h, /^[a-z-]{2,12}$/i.test(l) ? l : 'und', titre, 0, 0, site.codes.has(etat) ? etat : 0, silence ?? 0, proprio ? nettoyer(proprio, 90) : 0, site.reponses.get(a.href) ?? 0]; while (!v.at(-1)) v.pop();
+  const v = [0, a.href, nettoyer(m, 80), de, h, /^[a-z-]{2,12}$/i.test(l) ? l : 'und', titre, 0, 0, controleur(etat, site.codes) ?? 0, silence ?? 0, proprio ? nettoyer(proprio, 90) : 0, site.reponses.get(a.href) ?? 0]; while (!v.at(-1)) v.pop();
   return v;
 }

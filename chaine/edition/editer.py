@@ -16,6 +16,7 @@ import hashlib
 import json
 import pathlib
 import sys
+import urllib.parse
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(RACINE / "chaine"), str(RACINE / "chaine/tri")]
@@ -60,6 +61,13 @@ def identite(a: dict) -> str:
     return hashlib.blake2b(a["u"].encode(), digest_size=9).hexdigest()
 
 
+def jumeau(a: dict) -> str:
+    """Ce qui fait qu'un article est le même sous deux adresses : le média, le chemin et le titre. « www. », « m. » ou « ?source=… » n'y changent rien.
+    Un titre très court est souvent celui du site, le même partout : alors la fin de l'adresse (« ?id=12 ») compte aussi."""
+    p = urllib.parse.urlsplit(a["u"])
+    return hashlib.blake2b(f"{a['s']}\n{p.path.rstrip('/')}\n{a['ti']}\n{p.query if len(a['ti']) < 30 else ''}".encode(), digest_size=5).hexdigest()
+
+
 def noter(a: dict, notes: dict[str, list[float]]) -> dict:
     """L'article, avec les réponses du second juge pour chaque pays nommé : [non, à part, oui]. Sans réponse, le pays disparaît."""
     p = {}
@@ -91,14 +99,15 @@ class Fenetre:
         self.quarts: list[str] = []  # les quarts d'heure de GDELT vraiment lus, sur deux jours
 
     def ajouter(self, tranche, notes: dict) -> int:
-        n, deja = 0, set().union(*self.vus.values())
-        for a in tranche:
-            i = identite(a)[:10]
-            if a["u"] in self.articles or i in deja:
+        n, deja = 0, set(map(jumeau, self.articles.values())).union(*self.vus.values())
+        # L'adresse principale d'un journal passe avant ses copies (« cdn. », « ?source=… ») : c'est elle que le lecteur ouvrira.
+        for a in sorted(tranche, key=lambda a: (urllib.parse.urlsplit(a["u"]).hostname not in (a["s"], f"www.{a['s']}"), "?" in a["u"])):
+            ici = {identite(a)[:10], jumeau(a)}
+            if a["u"] in self.articles or ici & deja:
                 continue
             n += 1
-            deja.add(i)
-            self.vus.setdefault(a["t"][:13], set()).add(i)
+            deja |= ici
+            self.vus.setdefault(a["t"][:13], set()).update(ici)
             heures = self.lus.setdefault(f"{a['de']} {a['s']} {a['r']}", {})
             heures[a["t"][:13]] = heures.get(a["t"][:13], 0) + 1
             b = noter(a, notes)

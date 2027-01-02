@@ -581,6 +581,9 @@ class Homonymes(unittest.TestCase):
         for langue, titre, pays in (("fr", "Un navire en panne dans le golfe d'Oman", "OM"), ("en", "Fog closes the airport in New Mexico", "MX"), ("en", "A quiet day in Lake Wales", "GB"), ("en", "Japanese spider crabs in the aquarium", "JP")):
             with self.subTest(titre):
                 self.assertNotIn(pays, self.vus(langue, titre))
+    def test_un_poisson_n_est_pas_un_pays(self):
+        self.assertNotIn("CL", oui("Chilean sea bass prices soar in restaurants", "en"))
+        self.assertIn("CL", oui("Chile limits Chilean sea bass fishing off Patagonia", "en"))
 
 
 if __name__ == "__main__":

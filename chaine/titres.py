@@ -62,7 +62,8 @@ def domaine(hote: str) -> str:
 
 
 def adresse(url: object, site: str) -> str:
-    """L'adresse de l'article si elle est en https et mène bien au site du média, sinon rien."""
+    """L'adresse de l'article si elle est en https et mène bien au site du média, sinon rien. Le port ordinaire ne s'écrit pas :
+    GDELT donne parfois le même article avec « :443 » et sans, et il compterait deux fois."""
     if not isinstance(url, str) or len(url) > 1500 or sans_caches(url) != url or re.search(r"[\s\"'<>\\`{}]", url):
         return ""
     try:
@@ -73,7 +74,9 @@ def adresse(url: object, site: str) -> str:
     if p.scheme != "https" or not hote or p.username or p.password or port not in (None, 443):
         return ""
     d = domaine(hote)
-    return url if d and (d == site or d.endswith("." + site) or site.endswith("." + d)) else ""
+    if not d or not (d == site or d.endswith("." + site) or site.endswith("." + d)):
+        return ""
+    return url if p.netloc.lower() == hote else urllib.parse.urlunsplit(p._replace(netloc=hote))
 
 
 def _cle(t: str) -> str:

@@ -52,11 +52,12 @@ class Petit(unittest.TestCase):
     def test_qui_possede_ce_media(self):
         """Une étiquette neutre, toujours d'après une source ; une agence dont personne ne dit à qui elle est ne se montre pas."""
         smm, wd = "State Media Monitor 2026, SMM-1", "Wikidata, propriétaire ou éditeur : X"
-        M = [({"etat": {"controle": "contrôlé par l'État", "source": smm}}, True, {"etat": "FR"}), ({"etat": {"controle": "propriété publique", "source": wd}, "groupe": "Ville de Nulle-Part"}, True, {"proprio": "Ville de Nulle-Part"}),
+        M = [({"etat": {"controle": "contrôlé par l'État", "source": smm}}, True, {"etat": "FR"}), ({"etat": {"controle": "public, ligne contrôlée par le pouvoir", "source": smm}}, True, {"etat": "FR"}),
+             ({"etat": {"controle": "privé, ligne contrôlée par le pouvoir", "source": smm}}, True, {"etat": "FR*"}), ({"etat": {"controle": "propriété publique", "source": wd}, "groupe": "Ville de Nulle-Part"}, True, {"proprio": "Ville de Nulle-Part"}),
              ({"etat": {"controle": "propriété publique", "source": wd}, "groupe": "government"}, True, {"etat": "FR"}), ({"groupe": "Parti inventé", "pourquoi": "appartient à un parti ou à un mouvement politique, Parti inventé, selon Wikidata"}, True, {"proprio": "Parti inventé"}),
              ({"groupe": "Société inventée"}, True, {}), ({}, True, {}), ({"type": "agence"}, False, {}), ({"type": "agence", "groupe": "Société inventée"}, True, {}), ({"type": "agence"}, True, {}), ({"type": "agence"}, True, {"etat": "FR"})]
         (self.dossier / "medias.json").write_text(registre.compacter([{"domaine": f"m{n}.test", "pays": "FR", "nom": "M", **x} for n, (x, _, _) in enumerate(M)]), encoding="utf-8")
-        (self.dossier / "agences.json").write_text(json.dumps({"m8.test": {"source": "Wikidata, Q1, P1454", "statut": "connu"}, "m9.test": {"source": "Wikidata, Q2, P1454", "statut": "entreprise d'État"}}), encoding="utf-8")
+        (self.dossier / "agences.json").write_text(json.dumps({"m10.test": {"source": "Wikidata, Q1, P1454", "statut": "connu"}, "m11.test": {"source": "Wikidata, Q2, P1454", "statut": "entreprise d'État"}}), encoding="utf-8")
         r = registre.Registre(self.dossier)
         for n, (x, reconnu, etiquette) in enumerate(M):
             with self.subTest(x):

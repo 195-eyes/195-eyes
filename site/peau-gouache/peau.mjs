@@ -16,7 +16,7 @@
 import { html } from '../commun/echapper.js';
 import { isoler } from '../commun/mots.js';
 import { ecrire } from '../commun/silence.js';
-import { auto, dateHeure, droit, moment, mur, proprio, reponse, suivre, titre, titres, visage } from './morceaux.js';
+import { auto, dateHeure, droit, marque, moment, mur, reponse, suivre, titre, titres, visage } from './morceaux.js';
 
 const dessins = html`<svg class="dessins" aria-hidden="true"><defs>
 <symbol id="ouvert" viewBox="0 0 24 24"><path class="touche" d="M.5 13C3.5 6.5 8 4.2 12.5 4.2 17.5 4.2 21 7.5 23.5 12.5 20.5 18 16.5 20 12 20 7.5 20 3 17.5 .5 13Z"/><path fill="#efe9da" stroke="#1d262e" stroke-width=".9" d="M2.5 13C7 7.8 17 7.6 21.5 12.6 17.5 18.2 7 18.2 2.5 13Z"/><circle cx="12" cy="12.9" r="3.9" fill="#1a2027"/></symbol>
@@ -31,7 +31,7 @@ const nLangue = (v) => v.langues.find((x) => x.l === v.l).nom;
 const tete = (v, t) => html`<a class="passer" href="#contenu">${t('commun.boutons.aller_contenu')}</a>
 <header class="tete"><a class="logo" href="${v.onglets[0].u}" data-onglet="aujourdhui"><bdi dir="ltr">${t.brut('commun.nom')}</bdi></a>
 <nav class="onglets" aria-label="${t('commun.nom')}"><ul>${v.onglets.map((o) => html`<li><a href="${o.u}" data-onglet="${o.cle}"${o.ici && html` aria-current="page"`}>${o.nom}</a></li>`)}</ul></nav>
-<div class="reglages"><a class="mon-pays" href="${v.onglets[4].u}" data-choisir>${v.moi && html`<span data-votre>${t('commun.choix.votre_pays')}</span>`} <b data-mon-pays>${v.moi ? v.f.nom : t('commun.choix.chercher_pays')}</b></a>
+<div class="reglages"><a class="mon-pays" href="${v.onglets[4].u}" data-choisir>${v.moi && html`<span data-votre>${t('commun.choix.pays_affiche')}</span>`} <b data-mon-pays>${v.moi ? v.f.nom : t('commun.choix.chercher_pays')}</b></a>
 <details class="langues"><summary><span class="cache">${t('commun.choix.changer_langue')}</span> ${nLangue(v)}</summary><ul>${v.langues.map((x) => html`<li><a href="${x.u}" hreflang="${x.l}" lang="${x.l}" dir="${x.sens}" data-langue="${x.l}"${x.l === v.l && html` aria-current="true"`}>${x.nom}</a></li>`)}</ul></details><button type="button" class="si-js mode" data-mode aria-pressed="false" aria-label="${t('commun.boutons.mode_clair')}" title="${t('commun.boutons.mode_clair')}">${soleil}</button></div></header>`;
 
 // Sur téléphone : trois pages sous le pouce, et tout le reste dans le menu. Il s'ouvre sans script.
@@ -73,21 +73,21 @@ const compter = (s, f) => {
 const pose = (scene, haut, lecture) => ({ scene, haut, lecture });
 const classement = (xs, t) => html`<ol class="classement">${xs.map((x) => html`<li><a href="${x.u}">${x.nom}</a> <span class="note">${t(x.unite ?? 'commun.nombres.pays', { n: x.n })}</span></li>`)}</ol>`;
 const table = (nom, tetes, lignes) => html`<div class="tableau" tabindex="0" role="region" aria-label="${nom}"><table><caption>${nom}</caption><thead><tr>${tetes.map((x) => html`<th scope="col">${x}</th>`)}</tr></thead><tbody>${lignes.map(([a, ...r]) => html`<tr><th scope="row">${a}</th>${r.map((x) => html`<td>${x}</td>`)}</tr>`)}</tbody></table></div>`;
-const ecarts = (xs) => html`<ul class="change">${xs.map((x) => html`<li>${x.u ? html`<a href="${x.u}">${x.phrase}</a>` : x.phrase} ${x.sujet} <span class="note">${x.preuve}</span></li>`)}</ul>`;
+const ecarts = (xs) => html`<ul class="change">${xs.map((x) => html`<li>${x.u ? html`<a href="${x.u}">${x.phrase}</a>` : x.phrase} ${x.sujet} ${x.preuve && html`<span class="note">${x.preuve}</span>`}</li>`)}</ul>`;
 const ailleurs = (c, t) => c.ailleurs.length > 0 && html`<section><h2>${t('aujourdhui.vide_ou')}</h2>${classement(c.ailleurs, t)}</section>`;
 const partager = (t) => html`<button type="button" class="si-js" data-image="carre">${t('partage.image')} (${t('partage.format_carre')})</button><button type="button" class="si-js" data-image="haut">${t('partage.image')} (${t('partage.format_haut')})</button>`;
 
 function aujourdhui(v, t) {
   const c = v.corps; const { f } = v;
   if (c.attente) return pose('', entete(f.nom, null, html`${etat(t, 'verification')}${maj(v, t)}`), ailleurs(c, t));
-  return pose('foule', html`<header class="entete compte"><h1>${compter(c.compte, f)}</h1>${c.n ? html`<p>${t('aujourdhui.sur_lus', { lus: v.nLus })}</p>` : html`<p>${t('aujourdhui.vide_detail', f)}</p>`}<p class="note si-js" data-devine hidden>${t('commun.choix.devine')}</p>${c.enCours && (!c.recul || c.change.length > 0) && note(t('commun.etats.en_cours'))}${maj(v, t)}</header>
+  return pose('foule', html`<header class="entete compte"><h1>${compter(c.compte, f)}</h1>${c.n ? html`<p>${t('aujourdhui.sur_lus', { lus: v.nLus })}</p>` : html`<p>${t('aujourdhui.vide_detail', f)}</p>`}<p class="note si-js" data-devine hidden>${t('commun.choix.devine')}</p>${c.enCours && note(t('commun.etats.en_cours'))}${maj(v, t)}</header>
 ${mur(c.mur, t, { u: (y) => `#${y.code}`, nommes: [...new Set(c.cinq.map((x) => x.de))] })}${legende(t, f)}`, html`<div class="debut">${c.intro.length > 0 && html`<p>${c.intro.join(' ')}</p>`}<p class="gestes">${suivre('pays', v.code, t)}${c.image && html`<span class="gestes" data-phrase="${c.image}">${partager(t)}</span>`}</p></div>
 <section class="suivis si-js" data-suivis hidden><h2>${t('aujourdhui.suivis')}</h2><ul></ul></section>
 ${c.cinq.length > 0 && html`<section><h2>${c.cinq.some((x) => x.silence) ? t('aujourdhui.titres') : c.cinq.length === 5 ? t('aujourdhui.cinq') : t('aujourdhui.moins_de_cinq', { n: c.cinq.length })}</h2>${titres(c.cinq, t)}</section>${v.suite}`}
-<section><h2>${t('aujourdhui.change.titre')}</h2>${c.change.length ? ecarts(c.change) : note(t(c.recul ? (c.enCours ? 'commun.etats.en_cours' : 'aujourdhui.change.rien') : 'aujourdhui.change.attente'))}</section>
-${c.parlent.length > 0 && html`<section class="parlent"><h2>${t('donnees.qui.parle_de', f)}</h2>${c.parlent.map((p) => html`<details name="pays"><summary>${p.nom} <span class="note">${p.articles}</span></summary><div id="${p.code}" data-de="${p.nom}"><h3>${p.titre}</h3><p>${p.compte}</p>${p.raison ? !v.sommeil && note(p.raison) : titres(p.titres, t)}${p.preuve && html`<p><button type="button" class="si-js" data-preuve="${p.preuve}">${t('commun.boutons.preuve')}</button></p>`}</div></details>`)}</section>`}
+<section><h2>${t('aujourdhui.change.titre')}</h2>${c.change.length ? ecarts(c.change) : note(t(c.recul ? (c.enCours ? 'aujourdhui.change.en_cours' : 'aujourdhui.change.rien') : 'aujourdhui.change.attente'))}</section>
+${c.parlent.length > 0 && html`<section class="parlent"><h2>${t('donnees.qui.parle_de', f)}</h2>${note(t('aujourdhui.tri'))}${c.parlent.map((p) => html`<details name="pays"><summary>${p.nom} <span class="note">${p.articles}</span></summary><div id="${p.code}" data-de="${p.nom}"><h3>${p.titre}</h3><p>${p.compte}</p>${p.raison ? !v.sommeil && note(p.raison) : titres(p.titres, t)}${p.preuve && html`<p><button type="button" class="si-js" data-preuve="${p.preuve}">${t('commun.boutons.preuve')}</button></p>`}</div></details>`)}</section>`}
 ${ailleurs(c, t)}
-<section><h2>${t('aujourdhui.apart.titre')}</h2>${c.apart.n ? html`${note(t('aujourdhui.apart.compte', { n: c.apart.n }))}${titres(c.apart.titres, t)}${v.suite}` : note(t(c.apart.attente ? 'commun.etats.en_cours' : 'aujourdhui.apart.vide'))}</section>
+<section><h2>${t('aujourdhui.apart.titre')}</h2>${c.apart.n ? html`${note(t('aujourdhui.apart.compte', { n: c.apart.n }))}${titres(c.apart.titres, t)}${v.suite}` : note(t(c.apart.attente ? 'aujourdhui.apart.en_cours' : 'aujourdhui.apart.vide'))}</section>
 <p class="fin">${t('aujourdhui.fin')}</p>`);
 }
 const choisir = (v, t) => html`<p class="gestes"><a class="bouton plein" href="${v.onglets[4].u}" data-choisir data-depart>${t('commun.choix.chercher_pays')}</a></p>`;
@@ -109,7 +109,7 @@ ${note(t('comparer.note'))}<section><h2>${t('comparer.choix')}</h2><p>${t('compa
 
 function inapercu(v, t) {
   const c = v.corps; const { f } = v;
-  if (c.monde) return pose(c.liste.length ? 'rang' : '', html`${entete(v.onglets[3].nom, v.onglets[3].phrase, html`${choisir(v, t)}${maj(v, t)}`)}${c.liste.length > 0 && rang(c.liste[0].sept.map((m) => ({ ...m, etat: 'ferme', part: 0 })), t, c.liste[0].tete)}`, html`<p>${t('inapercu.rien_detail')}</p>
+  if (c.monde) return pose(c.liste.length ? 'rang' : '', html`${entete(v.onglets[3].nom, v.onglets[3].phrase, html`${choisir(v, t)}${maj(v, t)}`)}${c.liste.length > 0 && rang(c.liste[0].sept.map((m) => ({ ...m, etat: 'ferme', part: 0 })), t, c.liste[0].tete)}`, html`<p>${t('inapercu.rien_detail')}</p>${c.liste.length === 0 && c.pasCherche && note(t('inapercu.pas_cherche_detail'))}
 ${c.liste.map((e) => html`<section${tu(e.tete)}><h2 class="presse">${e.tete.t ?? e.tete.o}</h2><p class="gros">${e.compte}</p>${titres([e.tete], t)}${v.suite}<details><summary>${t('inapercu.manque', { n: e.manque.length })}</summary><ul class="colonnes">${e.manque.map((m) => html`<li><a href="${m.u}">${m.nom}</a></li>`)}</ul></details></section>`)}${note(t('inapercu.note'))}
 <section><h2>${t('pays.liste')}</h2><ul class="colonnes">${c.pays.map((p) => html`<li><a href="${p.u}">${p.nom}</a></li>`)}</ul></section>`);
   // « Le monde en parle. La presse française, presque pas » : seulement quand la page a de quoi le montrer.
@@ -127,7 +127,7 @@ const fiche = (v, t) => { const c = v.corps; return pose('seul', html`${mur([{ c
 ${c.regarde.length > 0 && html`<section><h2>${t('pays.regarde')}</h2>${partages(c.regarde)}</section>`}
 ${c.attente ? etat(t, 'verification') : c.regardePar.length > 0 && html`<section><h2>${c.quiParle}</h2>${partages(c.regardePar)}</section>`}
 ${c.courbe.length > 0 && html`<section><h2>${t('pays.courbe')}</h2>${barres(c, t, v.heure)}</section>`}
-${c.grands.length > 0 && html`<section><h2>${t('pays.medias')}</h2>${note(t('pays.medias_note'))}<ul class="colonnes">${c.grands.map((m) => html`<li><a href="https://${m.domaine}/" target="_blank" rel="noopener nofollow"><bdi>${m.nom}</bdi></a>${m.etat && html` <span class="etat">${t('commun.titre.etat')} (${m.etat})</span>`}${m.proprio && html` <span class="etat">${proprio(m.proprio, t)}</span>`}</li>`)}</ul></section>`}`); };
+${c.grands.length > 0 && html`<section><h2>${t('pays.medias')}</h2>${note(t('pays.medias_note'))}<ul class="colonnes">${c.grands.map((m) => html`<li><a href="https://${m.domaine}/" target="_blank" rel="noopener nofollow"><bdi>${m.nom}</bdi></a>${marque(m, t)}</li>`)}</ul></section>`}`); };
 
 const donnees = (v, t) => { const c = v.corps; const max = c.regardes[0]?.n ?? 1; return pose(c.regardes.length > 1 ? 'rang' : '', html`${entete(v.onglets[5].nom, v.onglets[5].phrase, maj(v, t))}${rang(c.regardes.slice(0, 7).map((x) => ({ code: x.code, nom: x.nom, etat: 'ouvert', part: Math.sqrt(x.n / max), u: x.u })), t)}`, html`<section><h2>${t('donnees.qui.titre')}</h2><p>${t('donnees.qui.phrase')}</p>${note(t('donnees.part_note'))}
 <form class="si-js" data-matrice="${c.matrice}"><label for="qui">${t('commun.choix.chercher_pays')}</label> <select id="qui"><option value=""></option>${c.regardes.map((x) => html`<option value="${x.code}">${x.nom}</option>`)}</select><div data-table></div></form>

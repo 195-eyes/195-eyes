@@ -3,6 +3,7 @@
 import { html } from '../commun/echapper.js';
 import { sens } from '../commun/mots.js';
 import { ecrire } from '../commun/silence.js';
+import { controle } from '../commun/titre.js';
 
 // En français, « : », « ? », « ! », « ; », « % » et les guillemets ne partent jamais seuls à la ligne.
 const coller = (s, l) => (l === 'fr' ? s.replace(/ ([:;?!»%])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : s);
@@ -26,14 +27,14 @@ export const proprio = (nom, t) => { const [a, b] = t('commun.titre.proprio', { 
 export const droit = (r) => r.texte.map((s) => html`<p lang="${r.l}" dir="auto">${s}</p>`);
 const repondu = (x, t) => x.reponse && html`<details class="droit"><summary>${t('commun.titre.reponse')}</summary>${x.reponse.map(droit)}</details>`;
 // À qui est ce média. Dans la preuve, le pays est celui de la ligne : il ne se répète pas.
-const marque = (x, t, pays = null) => html`${x.etat && html` <span class="etat">${t('commun.titre.etat')}${pays && ` (${pays})`}</span>`}${x.proprio && html` <span class="etat">${proprio(x.proprio, t)}</span>`}`;
+export const marque = (x, t, dire = true) => html`${x.etat && html` <span class="etat">${t(x.etat.prive ? 'commun.titre.etat_prive' : 'commun.titre.etat')}${dire && ` (${x.etat.nom})`}</span>`}${x.proprio && html` <span class="etat">${proprio(x.proprio, t)}</span>`}`;
 export function titre(x, t) {
   const l = t.l; const grand = x.t ? marquer(x.mots.t, l) : marquer(x.mots.o, x.l);
   return html`<article class="titre" data-titre="${x.id}"${x.de && html` data-code="${x.de}"`}${x.silence && html` hidden data-silence="${ecrire(x.silence)}"`}>
 <p class="qui"><b data-p>${x.pays}</b>${x.de && visage(x.de, null, 'petit')}</p>
 <h3><a href="${x.u}" target="_blank" rel="noopener nofollow" data-lien${x.t ? html` data-t` : html` data-o lang="${x.l}"`}>${grand}</a></h3>
 ${x.t && html`<p class="origine" lang="${x.l}" dir="${sens(x.l)}" data-o>${marquer(x.mots.o, x.l)}</p>`}
-<p class="source"><bdi data-m>${x.m}</bdi>, ${moment(x.h, t)}${marque(x, t, x.etat)}</p>
+<p class="source"><bdi data-m>${x.m}</bdi>, ${moment(x.h, t)}${marque(x, t)}</p>
 ${repondu(x, t)}
 ${x.reprises > 1 && html`<p class="reprise">${t('commun.titre.reprises', { n: x.reprises })}</p>`}
 <div class="gestes"><a href="${x.ut ?? x.u}" target="_blank" rel="noopener nofollow">${t(x.ut ? 'commun.titre.lire_traduit' : 'commun.titre.lire')}</a><details class="plus si-js"><summary>${t('commun.titre.plus')}</summary><button type="button" data-copier>${t('commun.titre.copier')}</button><button type="button" data-signaler>${t('commun.pied.signaler')}</button></details></div>
@@ -46,7 +47,7 @@ export const suivre = (sorte, code, t) => { const non = t(`suivre.suivre_${sorte
 
 // La preuve : tous les articles des médias reconnus d'un pays, puis le compte des autres.
 export function preuve({ liste, autres }, t) {
-  return html`<h3>${t('aujourdhui.preuve.titre')}</h3><ul class="preuve">${liste.map((x) => html`<li${x.silence && html` hidden data-silence="${ecrire(x.silence)}"`}><a href="${x.u}" target="_blank" rel="noopener nofollow"${x.o && html` lang="${x.l}" dir="${sens(x.l)}"`}>${x.o || t('aujourdhui.preuve.sans_titre')}</a> <span><bdi>${x.m}</bdi>, ${moment(x.h, t)}</span>${marque(x, t)}${repondu(x, t)}</li>`)}</ul>
+  return html`<h3>${t('aujourdhui.preuve.titre')}</h3><ul class="preuve">${liste.map((x) => html`<li${x.silence && html` hidden data-silence="${ecrire(x.silence)}"`}><a href="${x.u}" target="_blank" rel="noopener nofollow"${x.o && html` lang="${x.l}" dir="${sens(x.l)}"`}>${x.o || t('aujourdhui.preuve.sans_titre')}</a> <span><bdi>${x.m}</bdi>, ${moment(x.h, t)}</span>${marque({ ...x, etat: controle(x.etat, String) }, t, false)}${repondu(x, t)}</li>`)}</ul>
 ${autres?.articles > 0 && html`<p>${t('aujourdhui.preuve.autres', { n: autres.articles, autres_medias: t('commun.nombres.autres_medias', { n: autres.medias }) })}</p>`}`;
 }
 

@@ -1,4 +1,5 @@
 // Les trois pages d'un pays : ce que les autres disent de lui, ce que sa presse n'a presque pas dit, et sa fiche.
+import { controle } from '../commun/titre.js';
 import { assez, cadre, compter, formes, lister, montrer, nomPays, titre, unParPays } from './cadre.mjs';
 
 // Par part, mais une part faite de moins de cinq articles vient après : un seul article dans une petite presse ne passe pas devant tout.
@@ -88,7 +89,10 @@ export function aujourdhui(site, l, c, { parPays = 3 } = {}) {
 }
 
 export function changement(site, l, x, c) {
-  const t = site.paroles[l]; const sujet = site.sujetsCourants[x.sujet]?.[l]; const n = Math.round(x.fois * 10) / 10;
+  const t = site.paroles[l]; const sujet = site.sujetsCourants[x.sujet]?.[l];
+  // Zéro article n'est pas « 18 fois moins ». Et quand l'habitude est de moins d'un article, « 92 fois plus » ne veut rien dire : « plus que d'habitude » suffit.
+  if (!x.articles) return { phrase: t('aujourdhui.change.zero', { ...formes(site, l, c), ...formes(site, l, x.de, '2') }), sujet: null, preuve: null };
+  const n = x.sens !== 'moins' && x.articles / x.fois < 1 ? 1 : Math.round(x.fois * 10) / 10;
   return {
     phrase: t(`aujourdhui.change.${x.sens === 'moins' ? 'moins' : 'plus'}`, { n, ...formes(site, l, c), ...formes(site, l, x.de, '2') }), sujet: sujet ? t('aujourdhui.change.sujet', { sujet }) : null,
     preuve: t('aujourdhui.change.preuve', { articles: compter(t, 'articles', x.articles), medias: compter(t, 'medias', x.medias) }),
@@ -132,7 +136,7 @@ export function fiche(site, l, c) {
       regarde: (x.regarde ?? []).filter(([k]) => site.vues[k]?.parlent?.[c]).slice(0, 10).map((y) => vers(y, `${site.adresse('aujourdhui', l, y[0])}#${c}`)),
       // « Qui parle le plus » est un classement : il attend que toutes les presses qui pouvaient y entrer soient relues.
       quiParle: t(Object.values(v?.reste ?? {}).some((part) => part >= (parle.at(-1)?.part ?? 0)) ? 'donnees.qui.parle_de' : 'pays.qui_parle', f), regardePar: parle, courbe: x.courbe ?? [], legende: t('pays.courbe_legende', f),
-      grands: (x.grands ?? []).map(([d, m, s, p]) => ({ domaine: d, nom: m, etat: s && nomPays(site, l, s), proprio: p })),
+      grands: (x.grands ?? []).map(([d, m, s, p]) => ({ domaine: d, nom: m, etat: controle(s, (k) => nomPays(site, l, k)), proprio: p })),
     },
   });
 }

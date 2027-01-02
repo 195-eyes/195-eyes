@@ -1,4 +1,4 @@
-{"_":"Cas inventés, tirés des examens, que le deuxième juge tranche nettement, et de la même façon sur toutes les sortes de processeurs (sûreté au-dessus de 0,95 pour un oui, sous 0,70 pour un non). Voir chaine/edition/juger.py.","cas":[
+{"_":"Cas inventés, tirés des examens, que le deuxième juge tranche nettement, et de la même façon sur toutes les sortes de processeurs (sûreté au-dessus de 0,95 pour un oui, sous 0,75 pour un non). Voir chaine/edition/juger.py.","cas":[
 {"pays": "AD", "l": "en", "q": "Andorra ? andorra = nom ; piège possible : prénom, et une pièce de théâtre", "t": "IMF urges Andorra to broaden its tax base as growth slows", "oui": true},
 {"pays": "AD", "l": "fr", "q": "Andorra ? andorre = nom ; piège possible : col, commerces et surtout destination d'achats ou de météo", "t": "Andorre reporte une nouvelle fois le référendum sur l'accord avec l'Union européenne", "oui": true},
 {"pays": "AD", "l": "en", "q": "Andorra ? andorra = nom ; piège possible : prénom, et une pièce de théâtre", "t": "Andorra Drive closed for a week as crews replace water main in Ontario suburb", "oui": false},

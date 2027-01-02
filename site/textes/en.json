@@ -47,6 +47,7 @@
    "menu_court": "Menu"
   },
   "choix": {
+   "pays_affiche": "Country shown",
    "votre_pays": "Your country",
    "changer_pays": "Change country",
    "chercher_pays": "Search for a country",
@@ -108,6 +109,7 @@
     "one": "Agency story carried by one outlet",
     "other": "Agency story carried by {n} outlets"
    },
+   "etat_prive": "Private, editorial line state-controlled",
    "etat": "State-controlled",
    "proprio": "Owner: {nom}",
    "reponse": "Reply from the person concerned",
@@ -132,7 +134,7 @@
    "verification": "We are still checking our sources on this country or territory.",
    "verification_detail": "Until that work is done, we show no headlines about it.",
    "sans_traduction": "{Presse2} is talking about {pays}, but we have no translation of its headlines that we can trust.",
-   "sans_traduction_detail": "The original headlines are in the list of articles we counted.",
+   "sans_traduction_detail": "The list of articles we counted gives their original headline, where we have been able to check it.",
    "tu": "{Presse2} is talking about {pays}, but we are not showing its headlines until voting ends in France.",
    "sans_titre": "{Presse2} is talking about {pays}, but we cannot show any of its headlines for now.",
    "titre_attente": "Headline waiting for a translation we can trust.",
@@ -182,6 +184,7 @@
    "vide": "Empty place: we read no newspaper from there, reading it failed, or we are still checking.",
    "liste": "All countries, as a list"
   },
+  "tri": "The presses that talk about it most, for their size, come first.",
   "fiche": {
    "titre": "What {presse2} says about {pays}",
    "compte": "{articles} in {medias}, or {part} of the articles we read there.",
@@ -196,11 +199,12 @@
     "one": "And 1 article {autres_medias}, counted but not shown.",
     "other": "And {n} articles {autres_medias}, counted but not shown."
    },
-   "sans_titre": "Read the article (headline not shown)",
+   "sans_titre": "Read the article (headline not yet checked)",
    "autres_detail": "We count every outlet we read, and show only those recognised by two independent lists."
   },
   "change": {
    "titre": "What is changing",
+   "zero": "{Presse2} usually talks about {pays}. Today, we found nothing certain there.",
    "plus": {
     "one": "{Presse2} is talking about {pays} more than usual.",
     "other": "{Presse2} is talking about {pays} {n} times as much as usual."
@@ -211,6 +215,7 @@
    },
    "sujet": "Most frequent topic: {sujet}.",
    "preuve": "{articles} in {medias} today, compared with the thirty days before.",
+   "en_cours": "We will compare once every headline in this update has been checked.",
    "rien": "Today, no clear difference from the thirty days before.",
    "attente": "Comparing takes thirty days of figures. We do not have them yet."
   },
@@ -220,6 +225,7 @@
     "one": "1 article of this kind. It is counted separately and does not open an eye.",
     "other": "{n} articles of this kind. They are counted separately and do not open an eye."
    },
+   "en_cours": "We have not finished checking headlines of this kind.",
    "vide": "Nothing certain in this corner today."
   },
   "suivis": "Your countries and topics",
@@ -252,13 +258,14 @@
   },
   "aucun": "This topic is in our dictionary, but we found nothing we can be sure of today.",
   "trop_rare": "We found this topic, but in too few outlets to say that a country is talking about it.",
+  "voir_pays": "A country: see what others say about it",
   "inconnu": "We do not know this topic. Try another word, or a shorter one.",
   "inconnu_detail": "Search knows places, institutions, events and themes. It gives no answer about private individuals.",
   "panne": "The search did not go through. Check your connection, then try again."
  },
  "comparer": {
   "intro": "One event, as told in {n} countries. The highlighted words are the ones that differ.",
-  "intro_sans_mots": "One event, as told in {n} countries. We have highlighted no words: the differences are not certain enough.",
+  "intro_sans_mots": "One event, as told in {n} countries. When two presses choose different words for the same fact, we highlight them. Here, no difference is certain enough.",
   "evenements": "Today’s events",
   "autre_evenement": "See another event",
   "remplacer": "Replace this headline",
@@ -326,22 +333,22 @@
     "other": "It is rare for the press of more than {n} countries to talk about {pays} on the same day."
    },
    "jour_plus": {
-    "one": "Today one country is talking about it, which is more than usual.",
-    "other": "Today {n} countries are talking about it, which is more than usual."
+    "one": "Today we found one, which is more than usual.",
+    "other": "Today we found {n}, which is more than usual."
    },
    "jour_pareil": {
-    "one": "Today one country is talking about it.",
-    "other": "Today {n} countries are talking about it, much as usual."
+    "one": "Today we found one.",
+    "other": "Today we found {n}, much as usual."
    },
    "jour_moins": {
-    "one": "Today only one country is talking about it.",
-    "other": "Today only {n} countries are talking about it."
+    "one": "Today we found only one.",
+    "other": "Today we found only {n}."
    },
    "jour_zero": "Today we found nothing we can be sure of.",
    "premier": "{Presse2} talks about it most: {part} of its articles.",
    "suivants": "There is also a lot of coverage {liste_en_pays}.",
    "sa_presse": "In the other direction, {presse} talks mostly about {liste_pays}.",
-   "ses_sujets": "What comes up most in its press today: {sujets}.",
+   "ses_sujets": "As for {presse}, these topics come up most today: {sujets}.",
    "lecture": "We read {medias} {en_pays}."
   }
  },
@@ -356,7 +363,7 @@
    "regarde": "Country talked about",
    "part": "Share of articles read",
    "articles": "Articles",
-   "medias": "Outlets read",
+   "medias": "Its outlets that we read",
    "aujourdhui": "Today",
    "habitude": "Usually",
    "ecart": "Difference",
@@ -371,7 +378,7 @@
   "non_rendus": {
    "titre": "One-way attention",
    "phrase": "Two countries: the first one’s press talks a lot about the second, and the second one’s press hardly mentions the first.",
-   "ligne": "{Presse2} talks a lot about {pays}: {part2} of its articles. {Presse} says little about {pays2}: {part} of its own.",
+   "ligne": "{Presse2} talks a lot about {pays}: {part2} of its articles. In the other direction, the share is {part}.",
    "vide": "No gap is clear enough today."
   },
   "monte": {
@@ -393,7 +400,7 @@
    "bouton": "Download the figures",
    "jour": "Figures for {date}",
    "poids": "{format}, {taille}",
-   "anciens": "One file per day for four hundred days, then one file per month.",
+   "anciens": "One file per day for four hundred days, then one file per month. 8, 26 and 28 December 2026 are missing: we use those days to test our programs.",
    "licence": "[CC BY 4.0](ccby) licence: use these figures freely, with credit to 195 Eyes.",
    "citer": "Copy the citation for this file",
    "citation": "195 Eyes, “Who talks about whom”, figures for {date}. {adresse}. Licence CC BY 4.0."
@@ -407,6 +414,7 @@
    "sujets": "`sujets` (topics): for each topic, the number of articles per country. The topic is written as its [Wikidata](wikidata) number.",
    "absent": "A country missing from `lus` is one from which we read no newspaper that day. It is not a zero.",
    "reste": "`reste`, in the JSON file: for each country, the presses whose headlines were still waiting to be reread. They are missing from both files, and they are not zeros.",
+   "csv": "The CSV file has one row per pair of countries: `pays_regarde` is the country being talked about, `pays_qui_regarde` the one whose press is talking. Then come `articles`, `medias` (media outlets), `articles_a_part` (counted separately), and lastly `articles_lus` and `medias_lus`, the articles and outlets read in that second country. A pair can be listed without reaching the threshold set in our method: our count of countries is then smaller than the number of rows.",
    "part": "To work out a share: the articles in `regards`, divided by the articles in `lus` for the country talking.",
    "methode": "The rules behind the figures are on the [method](methode) page."
   }
@@ -556,7 +564,7 @@
    "titre": "Outlets",
    "p1": "An outlet is recognised if it appears in at least two independent lists, if its newsroom is identified, and if it is on no exclusion list. The register holds {medias_reconnus} of them, in {couverts} countries and territories.",
    "p2": "Other outlets whose country we know are counted, never shown.",
-   "p3": "The “state-controlled” label comes from [State Media Monitor](smm), or from the site’s address when it is reserved for a state’s own services. When an outlet belongs to a public authority, an army, a party or a political movement, we name that owner, according to Wikidata. A label says who owns or controls the outlet, not how good its articles are. A news agency whose owner we do not know counts in our figures, but we do not show its headlines.",
+   "p3": "The “state-controlled” label comes from [State Media Monitor](smm), or from the site’s address when it is reserved for a state’s own services. When State Media Monitor lists a private outlet among those whose editorial line is controlled by those in power, the label says “private, editorial line state-controlled”. When an outlet belongs to a public authority, an army, a party or a political movement, we name that owner, according to Wikidata. A label says who owns or controls the outlet, not how good its articles are. A news agency whose owner we do not know counts in our figures, but we do not show its headlines.",
    "p4": "Excluded from everything: outlets banned from broadcasting by the European Union, their mirror sites, and networks of fake sites described in official reports. This list is checked against its source every week."
   },
   "tri": {

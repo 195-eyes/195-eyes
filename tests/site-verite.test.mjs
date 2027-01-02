@@ -19,7 +19,7 @@ import { RACINE, lireSite, lireTextes } from '../site/lire.mjs';
 import { page } from '../site/page.mjs';
 import { ecrite } from '../site/pages/ecrites.mjs';
 import * as monde from '../site/pages/monde.mjs';
-import { aujourdhui, fiche, inapercu, mur } from '../site/pages/pays.mjs';
+import { aujourdhui, changement, fiche, inapercu, mur } from '../site/pages/pays.mjs';
 import { preuve, titre } from '../site/peau-gouache/morceaux.js';
 import { csv, entetes, flux, lireJour } from '../site/sorties.mjs';
 import { faire } from '../site/taches.mjs';
@@ -188,7 +188,10 @@ test('la traduction est en panne : les titres restent, dans leur langue, après 
 });
 
 test('un média d’État porte son étiquette, et un regard non rendu attend un compte prêt', () => {
-  const etat = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].etat = e.titres[i].de; }); const s = etat.voir(aujourdhui(etat.site, 'fr', 'BR')); assert.match(s, /<span class="etat">[^<]*État[^<]*\(/);
+  const etat = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].etat = e.titres[i].de; }); const s = etat.voir(aujourdhui(etat.site, 'fr', 'BR')); assert.match(s, /<span class="etat">Contrôlé par un État \(/);
+  // Un média privé dont la ligne est contrôlée n'appartient pas à l'État : l'étiquette ne le laisse pas croire, et un signe de trop l'efface.
+  const prive = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].etat = `${e.titres[i].de}*`; e.pays.JP.grands[0][2] = 'JP*'; }); for (const v of [aujourdhui(prive.site, 'fr', 'BR'), fiche(prive.site, 'fr', 'JP')]) assert.match(prive.voir(v), /<span class="etat">Privé, ligne contrôlée par un État \(/);
+  const faux = lire((e) => { e.titres[e.vues.BR.cinq[1]].etat = 'JP**'; }); assert.ok(faux.site.titres.every((x) => x?.etat !== 'JP**'));
   const g = simple.voir(fiche(simple.site, 'fr', 'JP')); assert.match(g.slice(g.indexOf(simple.site.textes.fr.pays.medias)), /<span class="etat">[^<]*État[^<]*\(Japon\)/);
   const sien = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].proprio = 'Parti inventé <b>'; e.pays.JP.grands[0][3] = 'Ville de Nulle-Part'; }); assert.match(sien.voir(aujourdhui(sien.site, 'fr', 'BR')), /Propriétaire.: <bdi>Parti inventé [^<]*<\/bdi>/); assert.match(sien.voir(fiche(sien.site, 'ar', 'JP')), /<bdi>Ville de Nulle-Part<\/bdi>/);
   const { site } = simple; const ligne = monde.donnees(site, 'fr', []).corps.nonRendus; for (const x of ligne) assert.ok(site.vues[x.code] && !site.vues[x.code].attente);
@@ -201,8 +204,8 @@ test('une traduction française prend l’apostrophe courbe, le titre d’origin
 });
 
 test('« à part » : pas encore relu ne se dit pas « rien trouvé », et la relecture en cours s’annonce sous le compte', () => {
-  const dire = (f) => { const x = lire((e) => f(e.vues.BR, e)); return x.voir(aujourdhui(x.site, 'fr', 'BR')); }; const { en_cours: cours } = simple.site.textes.fr.commun.etats; const { vide } = simple.site.textes.fr.aujourdhui.apart;
-  const attend = dire((v) => { v.apart = { attente: true }; delete v.reste; }); assert.ok(attend.includes(cours) && !attend.includes(vide));
+  const dire = (f) => { const x = lire((e) => f(e.vues.BR, e)); return x.voir(aujourdhui(x.site, 'fr', 'BR')); }; const { en_cours: cours } = simple.site.textes.fr.commun.etats; const { vide, en_cours: reste } = simple.site.textes.fr.aujourdhui.apart;
+  const attend = dire((v) => { v.apart = { attente: true }; delete v.reste; }); assert.ok(attend.includes(reste) && !attend.includes(vide));
   const rien = dire((v) => { delete v.apart; delete v.reste; }); assert.ok(!rien.includes(cours) && rien.includes(vide));
   // Sans trente jours de recul, c'est la seule phrase qui le dit : elle est dans l'en-tête.
   const jeune = dire((v, e) => { v.reste = { KE: 0.01 }; delete v.parlent.KE; v.n = Object.keys(v.parlent).length; v.change = []; for (const z of Object.values(e.pays)) delete z.courbe; }); assert.ok(jeune.slice(0, jeune.indexOf('</header>', jeune.indexOf('entete compte'))).includes(cours));
@@ -314,4 +317,11 @@ test('un titre traduit se dit traduit, et l’original garde son sens de lecture
 test('un sujet sans titre à montrer n’annonce pas de titres', () => {
   const t = parler('fr', simple.site.textes.fr); const q = simple.site.pages[0]; const v = monde.sujet(simple.site, 'fr', q); const nom = simple.site.textes.fr.sujets.titres; assert.ok(simple.voir(v).includes(`<h3>${nom}</h3>`));
   v.corps.reponse.titres = []; assert.ok(!simple.voir(v).includes(`<h3>${nom}</h3>`)); assert.ok(t);
+});
+
+test('une variation ne dit jamais un nombre qui ne veut rien dire', () => {
+  const { site } = simple; const dire = (x) => changement(site, 'fr', { de: 'JP', sujet: null, medias: 2, ...x }, 'BR');
+  const zero = dire({ sens: 'moins', fois: 18, articles: 0, medias: 0 }); assert.match(zero.phrase, /d’habitude.*Aujourd’hui, nous n’y avons rien trouvé de sûr\.$/); assert.equal(zero.preuve, null);
+  assert.ok(!/\d/.test(dire({ sens: 'plus', fois: 92, articles: 46 }).phrase)); // l'habitude : un demi-article
+  assert.match(dire({ sens: 'plus', fois: 5, articles: 50 }).phrase, / 5 fois plus/); assert.match(dire({ sens: 'moins', fois: 4, articles: 3 }).phrase, / 4 fois moins/);
 });

@@ -3,7 +3,7 @@
 import { ECRITES, LANGUES, ONGLETS, SITE } from '../adresses.mjs';
 import { locale } from '../commun/dates.js';
 import { etendre } from '../commun/mots.js';
-import { dansLangue, lienTraduit, memeLangue, morceaux } from '../commun/titre.js';
+import { controle, dansLangue, lienTraduit, memeLangue, morceaux } from '../commun/titre.js';
 
 // Les formes d'un pays dans une phrase, toutes celles que sa langue écrit : {pays}, {du_pays}, {presse}, {Presse}… Avec `2`, l'autre pays.
 // Sans pays, les mêmes formes disent « votre pays ».
@@ -31,7 +31,7 @@ export function titre(site, x, l, mots = {}) {
   const ici = memeLangue(x.l, l);
   return {
     id: x.id, u: x.u, ut: ici ? null : lienTraduit(x.u, l), m: x.m, de: x.de, pays: nomPays(site, l, x.de), h: x.h, l: x.l, o: x.o, t: ici ? null : x.t[l], reprises: x.reprises,
-    etat: x.etat && nomPays(site, l, x.etat), proprio: x.proprio, reponse: x.reponse, silence: x.silence,
+    etat: controle(x.etat, (c) => nomPays(site, l, c)), proprio: x.proprio, reponse: x.reponse, silence: x.silence,
     mots: { o: morceaux(x.brut.o, x.o, mots.o), t: ici ? null : morceaux(x.brut[l], x.t[l], mots[l]) },
   };
 }

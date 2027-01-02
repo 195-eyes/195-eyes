@@ -58,6 +58,8 @@ export function comparerCles(t) {
 
 // « l'Iran » devient « l’Iran », comme dans nos textes. Jamais dans un titre d'origine : il reste celui du journal.
 const soigner = (s, l) => (l === 'fr' ? s.replace(/(?<=\p{L})'(?=\p{L})/gu, '’') : s);
+// Le pays qui contrôle un média, avec « * » s'il est privé (chaine/registre.py) ; rien d'autre ne passe.
+export const controleur = (e, codes) => (typeof e === 'string' && /^..\*?$/.test(e) && codes.has(e.slice(0, 2)) ? e : null);
 function lireTitre(x, i, codes, heure) {
   if (!codes.has(x.de)) return null;
   const u = lien(x.u, x.s);
@@ -67,7 +69,7 @@ function lireTitre(x, i, codes, heure) {
   const t = Object.fromEntries(Object.entries(x.t ?? {}).filter(([l]) => LANGUES.includes(l)).map(([l, s]) => [l, soigner(nettoyer(s), l)]).filter(([, s]) => s));
   const l = /^[a-z]{2,3}(-[a-z0-9]{2,8})*$/i.test(x.l ?? '') ? x.l : 'und';
   const h = date(x.h, `titres[${i}].h`); if (h > heure + HEURE || h < heure - GARDE) return null;
-  return { i, id: String(x.id).replace(/[^0-9a-z]/gi, ''), u, m, s: x.s, de: x.de, h: x.h, l, o, t, brut: { o: String(x.o), ...x.t }, reprises: x.reprises ?? 0, etat: codes.has(x.etat) ? x.etat : null, proprio: x.proprio ? nettoyer(x.proprio, 90) : null, silence };
+  return { i, id: String(x.id).replace(/[^0-9a-z]/gi, ''), u, m, s: x.s, de: x.de, h: x.h, l, o, t, brut: { o: String(x.o), ...x.t }, reprises: x.reprises ?? 0, etat: controleur(x.etat, codes), proprio: x.proprio ? nettoyer(x.proprio, 90) : null, silence };
 }
 
 // Le droit de réponse : ce qu'une personne nommée dans un titre demande d'écrire à côté, cinquante lignes au plus. « u » est l'adresse de
@@ -189,7 +191,7 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
     exiger([...(x.regarde ?? []), ...(x.regarde_par ?? []).filter(Array.isArray)].every(([, p]) => p == null || nombre(p, `pays.${c}.regarde`) <= 1), `pays.${c} : une part de plus de cent pour cent`);
     fiches[c] = {
       sujets: (x.sujets ?? []).filter(([q]) => connus.has(q)), courbe: (x.courbe ?? []).map((n) => (n === null ? null : nombre(n, `pays.${c}.courbe`))),
-      grands: (x.grands ?? []).filter(([d]) => lien(`https://${d}/`, d)).map(([d, m, s, p]) => [d, nettoyer(m, 80), codes.has(s) ? s : null, p ? nettoyer(p, 90) : null]),
+      grands: (x.grands ?? []).filter(([d]) => lien(`https://${d}/`, d)).map(([d, m, s, p]) => [d, nettoyer(m, 80), controleur(s, codes), p ? nettoyer(p, 90) : null]),
       regarde: (x.regarde ?? []).filter(([d]) => codes.has(d)), regarde_par: (x.regarde_par ?? []).map((d) => (Array.isArray(d) ? d : [d, null])).filter(([d]) => codes.has(d)),
     };
   }

@@ -503,7 +503,7 @@
   "decision": {
    "titre": "Comment le site décide qu’un titre parle d’un pays",
    "p1": "Un mot ne suffit pas. En anglais, « Georgia » est un pays et aussi un État américain. « Jordan » est un pays et aussi un prénom.",
-   "p2": "Trois programmes lisent donc les titres. Le premier connaît les noms, les villes, les institutions et les pièges de chaque pays. Le deuxième juge le sens de la phrase. Le troisième relit les titres que nous voulons montrer. Un titre est montré si les trois disent oui.",
+   "p2": "Trois programmes lisent donc les titres. Le premier connaît les noms, les villes, les institutions et les pièges de chaque pays. Le deuxième juge le sens de la phrase. Le troisième relit les titres que nous voulons montrer. Quand l’un d’eux hésite, un quatrième tranche. Au premier non, le titre est écarté.",
    "p3": "Le sport, la culture, les voyages et les faits divers sont comptés à part. Ils n’ouvrent pas d’œil."
   },
   "yeux": {
@@ -559,8 +559,8 @@
    "titre": "Décider qu’un titre parle d’un pays",
    "p1": "Pour chaque titre et chaque pays, il y a trois réponses : oui, à part, non. « À part » réunit le sport, la culture, les voyages et les faits divers sans portée nationale.",
    "p2": "Le premier juge applique un dossier par pays : ses noms, ses habitants, ses villes, ses institutions, ses dirigeants et ses pièges, dans de nombreuses langues. Les noms viennent de [Wikidata](wikidata) et de CLDR, et la liste des pièges a été écrite pour ce site.",
-   "p3": "Le deuxième juge est un modèle libre, {modele_juge}, entraîné sur des titres étiquetés. Il lit le titre et le résumé, et dit s’ils parlent vraiment du pays. Le troisième est le modèle qui traduit, {modele_traduction} : il relit les titres choisis pour être montrés.",
-   "p4": "Un titre compte si les deux premiers juges disent oui, et si le troisième, quand il l’a relu, est d’accord. Il est montré si les trois ont dit oui. Un œil ne s’ouvre que s’ils sont d’accord tous les trois sur au moins un article d’un média reconnu."
+   "p3": "Le deuxième juge est un modèle libre, {modele_juge}, entraîné sur des titres étiquetés. Il lit le titre et le résumé, et dit s’ils parlent vraiment du pays. Le troisième, {modele_temoin}, relit les titres choisis pour être montrés. S’il dit non, le titre est écarté. Quand l’un de ces deux-là hésite, le modèle qui traduit, {modele_traduction}, tranche.",
+   "p4": "Un titre compte si les deux premiers juges disent oui, et s’il n’a pas été refusé à la relecture. Il est montré si le troisième en est sûr, ou si le modèle qui traduit a tranché pour. Un œil ne s’ouvre que si au moins un article d’un média reconnu a été confirmé ainsi."
   },
   "examens": {
    "titre": "L’examen de chaque pays",
@@ -576,7 +576,7 @@
   },
   "controle": {
    "titre": "Le contrôle de chaque semaine",
-   "p1": "Chaque semaine, la machine tire au hasard jusqu’à cinq titres montrés par pays. Un autre modèle, différent des trois juges, les rejuge. Un désaccord retire le titre.",
+   "p1": "Chaque semaine, la machine tire au hasard jusqu’à cinq titres montrés par pays. Un autre modèle, différent de tous les juges, les rejuge. Un désaccord retire le titre.",
    "p2": "Cet autre modèle se trompe aussi, {erreur_troisieme} fois sur 100, et nous en tenons compte. Au-delà de deux désaccords sur les quarante derniers titres contrôlés d’un pays, ses seuils montent d’un cran. Après quarante contrôles sans désaccord, ils redescendent."
   },
   "depeches": {

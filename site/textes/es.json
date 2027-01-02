@@ -503,7 +503,7 @@
   "decision": {
    "titre": "Cómo decide el sitio que un titular habla de un país",
    "p1": "Una palabra no basta. “Georgia” es un país y también un estado de Estados Unidos. “Granada” es un país y también una ciudad de España.",
-   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Un titular se muestra si los tres dicen que sí.",
+   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Cuando uno de ellos duda, decide un cuarto. Al primer no, el titular se descarta.",
    "p3": "Los deportes, la cultura, los viajes y los sucesos se cuentan aparte. No abren ningún ojo."
   },
   "yeux": {
@@ -559,8 +559,8 @@
    "titre": "Decidir que un titular habla de un país",
    "p1": "Para cada titular y cada país hay tres respuestas: sí, aparte, no. “Aparte” reúne los deportes, la cultura, los viajes y los sucesos sin alcance nacional.",
    "p2": "El primer juez aplica un expediente por país: sus nombres, sus habitantes, sus ciudades, sus instituciones, sus dirigentes y sus posibles confusiones, en muchos idiomas. Los nombres vienen de [Wikidata](wikidata) y de CLDR, y la lista de confusiones se escribió para este sitio.",
-   "p3": "El segundo juez es un modelo libre, {modele_juge}, entrenado con titulares etiquetados. Lee el titular y el resumen, y dice si hablan realmente del país. El tercero es el modelo que traduce, {modele_traduction}: vuelve a leer los titulares elegidos para mostrarse.",
-   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si el tercero, cuando lo ha leído, está de acuerdo. Se muestra si los tres han dicho que sí. Un ojo solo se abre si los tres coinciden en al menos un artículo de un medio reconocido."
+   "p3": "El segundo juez es un modelo libre, {modele_juge}, entrenado con titulares etiquetados. Lee el titular y el resumen, y dice si hablan realmente del país. El tercero, {modele_temoin}, vuelve a leer los titulares elegidos para mostrarse. Si dice que no, el titular se descarta. Cuando uno de estos dos duda, decide el modelo que traduce, {modele_traduction}.",
+   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si no ha sido rechazado en la relectura. Se muestra si el tercero está seguro, o si el modelo que traduce ha decidido a favor. Un ojo solo se abre si al menos un artículo de un medio reconocido se ha confirmado así."
   },
   "examens": {
    "titre": "El examen de cada país",
@@ -576,7 +576,7 @@
   },
   "controle": {
    "titre": "El control de cada semana",
-   "p1": "Cada semana, la máquina elige al azar hasta cinco titulares mostrados por país. Otro modelo, distinto de los tres jueces, los juzga de nuevo. Si no está de acuerdo, el titular se retira.",
+   "p1": "Cada semana, la máquina elige al azar hasta cinco titulares mostrados por país. Otro modelo, distinto de todos los jueces, los juzga de nuevo. Si no está de acuerdo, el titular se retira.",
    "p2": "Ese otro modelo también se equivoca, {erreur_troisieme} veces de cada 100, y lo tenemos en cuenta. Con más de dos desacuerdos en los últimos cuarenta titulares comprobados de un país, sus umbrales suben un nivel. Tras cuarenta comprobaciones sin desacuerdo, vuelven a bajar."
   },
   "depeches": {

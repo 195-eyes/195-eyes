@@ -1,7 +1,9 @@
-"""Le troisième juge : le grand modèle qui traduit lit d'abord le titre, et dit si l'article parle vraiment du pays.
+"""Le troisième juge : le petit modèle qui traduit lit le titre et son résumé, et dit si l'article parle vraiment du pays. S'il hésite,
+ou si le second juge hésitait, le grand tranche.
 
 Il ne voit que les titres que nous voulons montrer. Mesuré le 31 décembre 2026 sur 419 titres étrangers que l'on avait étiquetés :
-avec son accord, et celui du petit modèle, 97,7 titres montrés sur 100 sont justes, contre 93,8 sans eux.
+avec l'accord des deux modèles, 97,7 titres montrés sur 100 sont justes, contre 93,8 sans eux. Le 2 janvier 2027, sur les 1 098 titres de
+l'examen général : 94,8 sur 100 quand le grand ne lit que les hésitants, 95,0 quand il les lit tous ; et 76 vrais titres sur 100 trouvés, contre 75.
 """
 import functools
 import json
@@ -10,6 +12,7 @@ import pathlib
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 GRAND, PETIT = 0.995, 0.30  # la sûreté demandée au grand modèle ; le petit doit seulement ne pas dire le contraire
+NET = 0.90  # l'accord du petit suffit, sans le grand, quand le second juge est lui-même très sûr (editer.NET)
 A_PART = 0.90  # pour le coin « à part » : avec le second juge, 95 titres sur 100 y sont à leur place, contre 85 sans ce vote
 LETTRES = {"A": 2, "B": 1, "C": 0}
 CONSIGNE = """You label press headlines for a careful website that shows each country what the foreign press says about it. One question: is this article really about the given country?
@@ -39,10 +42,10 @@ def demande(pays: str, langue: str, texte: str) -> str:
     return f"{CONSIGNE}\n\nCountry: {nom}\nKnown traps (in French): {_pieges(pays)}\nHeadline ({langue}): {texte}\n\nIs this article really about {nom}? Answer A, B or C."
 
 
-def lire(chances: list[dict]) -> tuple[float, float]:
-    """La part de « A » et celle de « B » parmi A, B et C. Zéro si le modèle a répondu autre chose."""
+def lire(chances: list[dict]) -> tuple[float, float] | None:
+    """La part de « A » et celle de « B » parmi A, B et C. Rien si le modèle a répondu autre chose : la question se reposera."""
     p = [0.0, 0.0, 0.0]
     for c in chances:
         if (l := c["token"].strip().upper()) in LETTRES:
             p[LETTRES[l]] += math.exp(c["logprob"])
-    return (round(p[2] / sum(p), 4), round(p[1] / sum(p), 4)) if sum(p) > 0.2 else (0.0, 0.0)
+    return (round(p[2] / sum(p), 4), round(p[1] / sum(p), 4)) if sum(p) > 0.2 else None

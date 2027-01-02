@@ -41,6 +41,7 @@ RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres ret
 # Un titre passe si le second juge est au moins aussi sûr. Le second nombre : quand le premier juge avait un doute.
 # Chaque cran (referentiel/seuils.json) monte ces seuils pour un pays, après des erreurs constatées.
 SEUILS = ((0.93, 0.95), (0.95, 0.965), (0.96, 0.97), (0.965, 0.975))
+NET = 0.965  # au-dessus, l'accord du petit modèle suffit : 230 des 349 titres de l'examen, et la même justesse qu'avec le grand
 A_PART = (0.93, 0.95, 0.96, 0.97)
 
 
@@ -66,6 +67,7 @@ class Fenetre:
         self.lus: dict[str, dict[str, int]] = lus or {}  # « DE exemple.de 1 » → {heure: nombre}
         self.tiers: dict[str, float] = tiers or {}  # la réponse du troisième juge : « identité pays » → sûreté
         self.cotes: dict[str, float] = {}  # la même chose pour « à part »
+        self.petits: dict[str, float] = {}  # « identité pays » → ce que le petit modèle a dit, et que le grand n'a pas encore tranché
         self.memes: dict[str, float] = {}  # « identité identité » → la sûreté que deux titres racontent le même événement
         self.traductions: dict[str, dict] = {}  # identité → {"t": {...}, "r": {...}}
         self.prives: dict[str, int] = {}  # identité → 1 si le titre expose une personne privée, 0 sinon
@@ -102,6 +104,7 @@ class Fenetre:
         self.tiers = {k: v for k, v in self.tiers.items() if k.split()[0] in vus}
         self.cotes = {k: v for k, v in self.cotes.items() if k.split()[0] in vus}
         self.prives = {i: q for i, q in self.prives.items() if i in vus}
+        self.petits = {k: v for k, v in self.petits.items() if k.split()[0] in vus}
 
     def oublier_les_questions(self) -> None:
         """Une fois les événements accueillis : les réponses qui ne servent plus à personne s'en vont."""
@@ -140,6 +143,7 @@ class Fenetre:
             self.tiers |= {f"{x['id']} {p}": v for p, v in x.get("v", {}).items()}
             self.cotes |= {f"{x['id']} {p}": v for p, v in x.get("w", {}).items()}
             self.memes |= {f"{x['id']} {i}": v for i, v in x.get("m", {}).items()}
+            self.petits = {k: v for k, v in self.petits.items() if not k.startswith(f"{x['id']} ")} | {f"{x['id']} {p}": v for p, v in x.get("e", {}).items()}
             if "q" in x:
                 self.prives[x["id"]] = x["q"]
             refus = {l: r for l, r in x["r"].items() if r not in EN_ATTENTE}
@@ -169,6 +173,7 @@ class Fenetre:
             else:
                 f.lus, f.tiers, f.traductions, f.faux = x["lus"], x["tiers"], x["traductions"], x["faux"]
                 f.prives, f.heure, f.volumes, f.cotes = x["prives"], x["heure"], x["volumes"], x.get("cotes", {})
+                f.petits = x.get("petits", {})
                 f.memes, f.quarts = x.get("memes", {}), x.get("quarts", [])
                 f.vus = {h: {s[i:i + 10] for i in range(0, len(s), 10)} for h, s in x.get("vus", {}).items()}
         return f
@@ -184,11 +189,11 @@ class Fenetre:
         """La même fenêtre, sans un seul article qui vise un vote en France."""
         f = Fenetre([a for a in self.articles.values() if "e" not in a], self.lus, self.tiers)
         f.traductions, f.prives, f.faux, f.heure, f.volumes, f.cotes = self.traductions, self.prives, self.faux, self.heure, self.volumes, self.cotes
-        f.memes, f.quarts = self.memes, self.quarts
+        f.memes, f.quarts, f.petits = self.memes, self.quarts, self.petits
         return f
 
     def garder(self, chemin: pathlib.Path) -> None:
-        ranger(chemin, [{"lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
+        ranger(chemin, [{"lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
                          "quarts": self.quarts, "vus": {h: "".join(sorted(x)) for h, x in sorted(self.vus.items())}}, *self.articles.values()])
 
 
@@ -215,6 +220,11 @@ def crans() -> dict[str, int]:
 def est_oui(a: dict, pays: str, cran: int = 0) -> bool:
     sur, oui, _ = a.get("p", {}).get(pays, (0, 0, 0))
     return oui >= SEUILS[cran][0 if sur else 1]
+
+
+def est_net(a: dict, pays: str) -> bool:
+    """Le second juge est si sûr que l'accord du petit modèle suffit : le grand ne relit que les autres."""
+    return a.get("p", {}).get(pays, (0, 0, 0))[1] >= NET
 
 
 def est_a_part(a: dict, pays: str, cran: int = 0) -> bool:
@@ -271,9 +281,9 @@ def depeches(f: Fenetre) -> dict[str, tuple[int, int]]:
 
 
 def ranger_titres(xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]], note: int = 1) -> list[dict]:
-    """Les titres montrables d'un pays sur un autre, les meilleurs d'abord : un par dépêche, de médias différents si possible."""
+    """Les titres montrables d'un pays sur un autre : les plus sûrs, puis les plus repris ; un par dépêche, de médias différents si possible."""
     bons = [a for a in xs if a["r"] and a["u"] and court(a) and identite(a) not in retraits()]
-    bons.sort(key=lambda a: (-min(20, reprises.get(a["u"], (0, 1))[1]), -round(a["p"][pays][note], 2), a["t"], a["u"]))
+    bons.sort(key=lambda a: (note == 1 and not est_net(a, pays), -min(20, reprises.get(a["u"], (0, 1))[1]), -round(a["p"][pays][note], 2), a["t"], a["u"]))
     r, vues, medias, reste = [], set(), set(), []
     for a in bons:
         d = reprises.get(a["u"], (a["u"], 1))[0]
@@ -339,10 +349,11 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
         for de, xs in par.items():
             for a in ranger_titres(xs, pays, reprises, 2)[:1]:
                 demander(a, pays, (2.5, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
-    resumes = resumes or {}
+    resumes, hauts = resumes or {}, crans()  # un pays où l'on a constaté des erreurs : le grand y relit tout
     votes = {i: (sorted(p for p in pour[i] if f"{i} {p}" not in f.tiers), sorted(p for p in cote[i] if f"{i} {p}" not in f.cotes)) for i in rangs}
     vers = {i: [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
-    lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i]}
+    lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i],
+               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p) and not hauts.get(p)]) else {}), **({"petit": petit} if (petit := {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({"q": 0} if f.prives.get(i) == 0 else {})}
               for i in sorted(rangs, key=rangs.get) if f.prives.get(i) != 1 and (vers[i] or i not in f.prives or any(votes[i]))]
     # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
     connues = {x["id"]: x for x in lignes}

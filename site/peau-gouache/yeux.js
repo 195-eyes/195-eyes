@@ -85,7 +85,8 @@ async function peindre(e) {
 // Sous le premier écran, chaque titre a dans la marge l'œil du pays qui l'a écrit : d'un côté, puis de l'autre, jamais l'un sur l'autre.
 function marges() {
   for (const e of $$('.garde')) { visages.delete(e); e.remove(); } if (!large()) return;
-  const main = document.querySelector('main').getBoundingClientRect(); const col = document.querySelector('.haut')?.getBoundingClientRect(); if (!col) return;
+  // Une page qu'on quitte peut perdre son contenu avant que ce travail différé ne passe.
+  const main = document.querySelector('main')?.getBoundingClientRect(); const col = document.querySelector('.haut')?.getBoundingClientRect(); if (!main || !col) return;
   const bord = 14; const aile = Math.min(col.left, innerWidth - col.right) - bord; if (aile < 130) return; const mur = document.querySelector('.mur'); const fond = mur ? mur.getBoundingClientRect().bottom - main.top : 60; const bas = [fond, fond]; let cote = 0; const neufs = [];
   // Un titre rangé dans un bloc fermé ne se mesure pas : le demander coûterait une mise en page à chacun.
   for (const [i, a] of $$('main .titre').filter((x) => !x.closest('details:not([open])')).entries()) {

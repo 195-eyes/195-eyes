@@ -5,6 +5,7 @@
 Les parties ne dépendent pas l'une de l'autre et se lancent ensemble (tests/site-navigateur.test.mjs). NAVIGATEUR : msedge, chrome,
 chromium, firefox ou webkit. Une ligne par contrôle ; code 1 si un seul rate.
 """
+import re
 import json
 import os
 import pathlib
@@ -67,7 +68,9 @@ def chaque_page(nav, l):
         dire(m["d"] <= 0.02, f"{nom} {l} : rien ne bouge au chargement", str(m["d"]))
         dire(m["petits"] == 0, f"{nom} {l} : aucun texte sous 16 pixels", str(m["petits"]))
         dire(all(x.startswith(BASE) for x in g.demandes), f"{nom} {l} : rien ne vient d'ailleurs", str(g.demandes))
-        dire(len(g.demandes) <= (10 if "aujourdhui" in nom or nom == "accueil" else 8), f"{nom} {l} : assez peu de requêtes", str(g.demandes))
+        # Le bas du fond et les yeux des marges viennent après coup, sur grand écran : ils se comptent à part.
+        apres = [x for x in g.demandes if re.search(r"/x/(main-\d|nuit|nuit-tel" + ("|gouache" if "donnees" in nom or nom == "fiche" else "") + r")\.", x)]; d = len(g.demandes) - len(apres)
+        dire(d <= (10 if "aujourdhui" in nom or nom == "accueil" else 8) and len(apres) <= (9 if l >= 1200 else 2), f"{nom} {l} : assez peu de requêtes", f"{d} et {len(apres)} : {g.demandes}")
         propre(g, f"{nom} {l}")
         if PHOTOS:
             g.screenshot(path=str(PHOTOS / f"{nom}-{l}-{NOM}.png"), full_page=True)
@@ -140,7 +143,7 @@ def recherche(nav):
     # La preuve, la citation, l'image du jour.
     c, g = ouvrir(nav, 1440, 900); g.goto(BASE + "/fr/france", wait_until="networkidle")
     g.click(".parlent details summary"); g.click(".parlent details[open] [data-preuve]"); g.wait_for_selector(".preuve li"); dire(len(g.query_selector_all(".preuve li")) > 0, "la preuve s'ouvre d'un clic")
-    g.click("[data-copier]"); x = g.evaluate("window.__copie"); dire("https://" in x and len(x) > 40, "copier la citation", x)
+    dire(not g.locator("[data-copier]").first.is_visible(), "copier et signaler attendent sous « Plus »"); g.locator(".titre .plus summary").first.click(); g.locator("[data-copier]").first.click(); x = g.evaluate("window.__copie"); dire("https://" in x and len(x) > 40, "copier la citation", x)
     for forme in ("carre", "haut"):
         with g.expect_download() as d:
             g.click(f'[data-image="{forme}"]')

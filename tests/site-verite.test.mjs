@@ -20,12 +20,12 @@ import { page } from '../site/page.mjs';
 import { ecrite } from '../site/pages/ecrites.mjs';
 import * as monde from '../site/pages/monde.mjs';
 import { aujourdhui, fiche, inapercu, mur } from '../site/pages/pays.mjs';
-import { preuve, titre } from '../site/peau-provisoire/morceaux.js';
+import { preuve, titre } from '../site/peau-gouache/morceaux.js';
 import { csv, entetes, flux } from '../site/sorties.mjs';
 import { faire } from '../site/taches.mjs';
 
 const D = fs.mkdtempSync(path.join(os.tmpdir(), 'yeux-')); after(() => fs.rmSync(D, { recursive: true, force: true })); let n = 0;
-const textes = lireTextes(); const peau = await chargerPeau('peau-provisoire'); const plus = (h) => `${new Date(Date.parse(HEURE) + h * 36e5).toISOString().slice(0, 16)}Z`;
+const textes = lireTextes(); const peau = await chargerPeau('peau-gouache'); const plus = (h) => `${new Date(Date.parse(HEURE) + h * 36e5).toISOString().slice(0, 16)}Z`;
 // Une édition où une seule chose change, lue comme la construction la lit, et ses pages.
 function lire(change, { mesures = { medias_minimum: 5 }, ...o } = {}) {
   const edition = path.join(D, `e${n++}`); fabriquer(edition, { leger: true, change, ...o }); fs.writeFileSync(path.join(edition, 'mesures.json'), JSON.stringify(mesures));

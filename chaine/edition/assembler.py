@@ -358,7 +358,7 @@ def principal() -> int:
     for pays, x in preuves.items():
         poser(sortie / f"preuves/{pays}.json", x)
     poser(pathlib.Path(o.comptages) / f"{o.heure[:10]}.json", e.comptes)
-    print(f"{recus} titres reçus ; {len(edition['titres'])} montrables ; {sum(v.get('n', 0) > 0 for v in edition['vues'].values())} pays regardés, "
+    print(f"{recus} titres traduits ou refusés ; {len(edition['titres'])} montrables ; {sum(v.get('n', 0) > 0 for v in edition['vues'].values())} pays regardés, "
           f"{sum(v.get('n', 0) for v in edition['vues'].values())} regards ; {len(edition['lus'])} pays lus ; gardés d'avant : {' '.join(gardes) or 'aucun'} ; retirés : {' '.join(f.faux) or 'aucun'}")
     return 0
 

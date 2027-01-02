@@ -13,7 +13,7 @@ try:
     from edition import nouvelles
 except ImportError:
     numpy = None
-from edition import assembler, editer  # noqa: E402
+from edition import assembler, editer, quarts  # noqa: E402
 
 FIN = datetime.datetime(2026, 12, 31, 9)
 H = "%Y-%m-%dT%H:%MZ"
@@ -55,11 +55,23 @@ class Memoire(unittest.TestCase):
             self.assertEqual(nouvelles.Memoire.relire(pathlib.Path(d) / "absente").articles, [])
 
     def test_une_heure_manquee_n_est_pas_un_silence(self):
-        m = nouvelles.Memoire([a(n, "FR", age=n) for n in range(24)], {}, None)
+        """Les flux donnent des titres à toute heure : ce n'est pas eux qui disent que GDELT a été lu."""
+        lus = quarts.entre(FIN - datetime.timedelta(hours=24), FIN)
+        m = nouvelles.Memoire([a(n, "FR", age=n) for n in range(48)], {}, None, lus)
         self.assertTrue(m.pleine(FIN))
         self.assertFalse(m.pleine(FIN, nouvelles.MEMOIRE))
-        m.articles.pop(12)
-        self.assertFalse(m.pleine(FIN))
+        m.lus = lus[:40] + lus[48:]
+        self.assertEqual((m.pleine(FIN), m.pleine(FIN, part=nouvelles.PRESQUE)), (False, True))  # assez pour comparer, pas pour dire « pas un mot »
+        m.lus = lus[:40] + lus[64:]
+        self.assertFalse(m.pleine(FIN, part=nouvelles.PRESQUE))
+
+    def test_les_quarts_lus_suivent_la_memoire(self):
+        m = nouvelles.Memoire([], {}, numpy.zeros((0, 1), numpy.int8), ["2026-12-29T08:45Z", "2026-12-29T09:00Z"])
+        m.ajouter([a(1, "FR"), a(2, "DE")], [], FIN, ["2026-12-31T08:45Z"], lambda s: "fr" in s)
+        self.assertEqual((m.lus, [x["de"] for x in m.articles]), (["2026-12-29T09:00Z", "2026-12-31T08:45Z"], ["FR"]))  # le second nous a dit non
+        with tempfile.TemporaryDirectory() as d:
+            m.garder(pathlib.Path(d) / "m")
+            self.assertEqual(nouvelles.Memoire.relire(pathlib.Path(d) / "m").lus, m.lus)
 
 
 @unittest.skipUnless(numpy, "numpy absent")
@@ -124,17 +136,47 @@ class Parole(unittest.TestCase):
         f = editer.Fenetre()
         f.memes = memes
         e = assembler.Edition.__new__(assembler.Edition)
-        e.f = f
+        e.f, e.registre, e.attente, e.doute = f, mock.Mock(trouver=lambda s: "non" not in s), frozenset(), set()
         return e
 
     def test_une_absence_demande_toutes_les_reponses(self):
         tete, xs = a(0, "DE"), [a(n, "JP") for n in range(3)]
         cle = [f"{editer.identite(x)} {editer.identite(tete)}" for x in xs]
         e = {"montrer": [tete], "muets": {"JP": xs}}
-        for notes, attendu in (((.01, .02, .0), True), ((.01, .6, .0), False), ((.01, .5, .0), False), ((.01, None, .0), False)):
+        for notes, attendu in (((.01, .02, .0), True), ((.01, .6, .0), False), ((.01, .5, .0), False), ((.01, None, .0), None)):
             with self.subTest(notes):
                 self.assertEqual(self.edition({c: s for c, s in zip(cle, notes, strict=True) if s is not None}).muette(e, "JP"), attendu)
-        self.assertFalse(self.edition({}).muette(e | {"muets": {"JP": []}}, "JP"))
+        self.assertIsNone(self.edition({}).muette(e | {"muets": {"JP": []}}, "JP"))
+
+    def test_sans_reponse_on_ne_dit_pas_que_rien_ne_manque(self):
+        """Les machines de traduction ont manqué : la question reste ouverte, pour ce pays et pour lui seul."""
+        xs, muets = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))], {"JP": [a(9, "JP")], "PE": [a(8, "PE")]}
+        oui = {f"{editer.identite(x)} {editer.identite(xs[0])}": 1.0 for x in xs[1:]}
+        for memes, attendu in ((oui | {f"{editer.identite(muets['PE'][0])} {editer.identite(xs[0])}": .0}, {"JP"}), ({}, {"JP", "PE"})):
+            with mock.patch.object(editer, "montrable", lambda *_: True), mock.patch.object(assembler.Edition, "titre", lambda *_: 0):
+                e = self.edition(memes)
+                e.nouvelles = [{"montrer": xs, "muets": muets, "pays": ["DE", "FR", "IT", "ES"], "sujets": [], "articles": []}]
+                absents = e.les_evenements()[2]
+                self.assertEqual((e.doute, list(absents)), (attendu, ["PE"] if attendu == {"JP"} else []))
+
+    def test_le_titre_de_tete_est_le_meme_partout(self):
+        """Le premier titre vise un vote en France : la question se pose, et se relit, avec le suivant."""
+        xs = [a(0, "DE", e=1), *(a(n, de) for n, de in enumerate(("FR", "IT", "ES"), 1))]
+        f = editer.Fenetre()
+        _, questions = editer.accueillir(f, [{"montrer": xs, "muets": {}}])
+        self.assertEqual({t["u"] for _, t in questions}, {xs[1]["u"]})
+        with mock.patch.object(editer, "montrable", lambda *_: True):
+            self.assertEqual([x["de"] for x in self.edition({f"{editer.identite(x)} {editer.identite(t)}": 1.0 for x, t in questions}).confirmes({"montrer": xs})], ["FR", "IT", "ES"])
+
+    def test_un_media_qui_vient_de_dire_non_quitte_les_evenements(self):
+        xs = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))]
+        xs[3]["s"] = "non.example"
+        with mock.patch.object(editer, "montrable", lambda *_: True):
+            self.assertEqual([x["de"] for x in self.edition({f"{editer.identite(x)} {editer.identite(xs[0])}": 1.0 for x in xs}).confirmes({"montrer": xs})], ["DE", "FR", "IT"])
+
+    def test_une_reponse_illisible_n_est_pas_un_non(self):
+        self.assertIsNone(assembler.meme.lire([{"token": "?", "logprob": -0.01}]))
+        self.assertEqual(assembler.meme.lire([{"token": "B", "logprob": 0.0}]), 0.0)
 
     def test_un_titre_entre_seulement_s_il_raconte_la_meme_chose(self):
         xs = [a(n, de) for n, de in enumerate(("DE", "FR", "IT", "ES", "PT"))]

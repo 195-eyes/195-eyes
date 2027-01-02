@@ -8,16 +8,27 @@ ici="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
 case "$1" in
   prendre)
     git init -q donnees
-    if git ls-remote --exit-code "$ici" refs/heads/donnees > /dev/null; then
-      git -C donnees fetch -q --depth 1 "$ici" donnees
-      git -C donnees checkout -q FETCH_HEAD
-    else
-      echo "première fois : aucun comptage"
-    fi
+    # Seul le code 2 veut dire « cette branche n'existe pas ». Une panne n'est pas une première fois : ranger effacerait tout l'historique.
+    for n in 1 2 3 4 5; do
+      code=0
+      git ls-remote --exit-code "$ici" refs/heads/donnees > /dev/null || code=$?
+      if [ "$code" = 2 ]; then
+        echo "première fois : aucun comptage"
+        break
+      fi
+      if [ "$code" = 0 ] && git -C donnees fetch -q --depth 1 "$ici" donnees && git -C donnees checkout -q FETCH_HEAD; then
+        break
+      fi
+      if [ "$n" = 5 ]; then
+        echo "::error::la branche des données ne répond pas"
+        exit 1
+      fi
+      sleep "${ATTENTE:-$((n * 5))}"
+    done
     mkdir -p donnees/comptages donnees/veille
     ;;
   poser)
-    for f in donnees/veille/flux-sante.json donnees/veille/listes.json travail/refus.json travail/https.json; do
+    for f in donnees/veille/{flux-sante,listes,refus,https}.json travail/{refus,https}.json; do
       if [ -f "$f" ]; then cp "$f" referentiel/; fi
     done
     ;;

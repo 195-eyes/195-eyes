@@ -114,7 +114,8 @@ def varier(xs: list[tuple[float, dict]], combien: int, nouvelle=lambda a: a["u"]
 
 
 class Edition:
-    def __init__(self, f: editer.Fenetre, heure: str, passe: list[dict | None] = (), nouvelles: dict | None = None, attente: frozenset[str] = frozenset()):
+    def __init__(self, f: editer.Fenetre, heure: str, passe: list[dict | None] = (), nouvelles: dict | None = None, attente: frozenset[str] = frozenset(), traduit: bool = True):
+        self.traduit = traduit  # non : les machines de traduction ont manqué, et le site montre aussi les titres dans leur langue
         # Un vote en France : ces articles ne se montrent pas, et ne se comptent pas.
         self.visent = sum("e" in a and a["de"] not in silence.FRANCE for a in f.articles.values())
         self.silence = silence.en_cours(heure, self.visent, [j["vote"] for j in passe if j and "vote" in j])
@@ -126,12 +127,22 @@ class Edition:
         self.reprises, self.lus = editer.depeches(f), f.par_pays()
         self.comptes = comptages(f, self.ouverts, self.part) | {"vote": self.visent}
         self.nouvelles, self.cherches = (nouvelles or {}).get("evenements", []), set((nouvelles or {}).get("cherches", ()))
+        self.doute: set[str] = set()  # les pays où une absence proposée n'a pas encore eu toutes ses réponses
         self.pays_de = {u: len(e["pays"]) for e in self.nouvelles for u in e["articles"]}  # adresse → combien de pays racontent cet événement
 
     @staticmethod
     def taire(a: dict) -> list[list]:
         """Les heures pendant lesquelles cet article, qui vise un vote en France, ne se montre nulle part. Une liste vide : aucune."""
         return [heures] if "e" in a and (heures := silence.paires(a["t"])) else []
+
+    def ligne(self, a: dict, montrer: bool) -> list:
+        """Un article dans la preuve d'un chiffre. Les zéros de la fin ne s'écrivent pas."""
+        m = self.registre.trouver(a["s"])
+        e = m.etiquette if m else {}
+        r = [a["ti"] if montrer else "", m and m.nom or a["s"], a["u"], a["t"], a["l"], *(self.taire(a) or [0]), e.get("etat", 0), e.get("proprio", 0)]
+        while not r[-1]:
+            r.pop()
+        return r
 
     def titre(self, a: dict) -> int:
         """La place de ce titre dans la liste. Il n'y entre qu'une fois."""
@@ -153,6 +164,10 @@ class Edition:
         """Ce titre peut-il se lire dans cette langue ?"""
         return a["l"] == l or l in self.f.traductions.get(identite(a), {}).get("t", {})
 
+    def les_cinq(self, xs: list[tuple[float, dict]], l: str) -> list[dict]:
+        r = varier([x for x in xs if self.dit(x[1], l)], 8, self.depeche)
+        return r if self.traduit else [*r, *(a for a in varier(xs, 8, self.depeche) if a["de"] not in {b["de"] for b in r})][:8]
+
     def depeche(self, a: dict) -> int | str:
         return self.reprises.get(a["u"], (a["u"], 1))[0]
 
@@ -167,14 +182,14 @@ class Edition:
             parlent[de] = {"t": [self.titre(a) for a in surs[:TITRES]], "articles": len(xs), "medias": len(medias), "reconnus": len({a["s"] for a in reconnus}),
                            "part": round(len(xs) / max(1, self.lus[de]["articles"]), 5)}
             # La preuve d'un chiffre : qui, quand, et le lien. Le titre n'y est que s'il a passé tous les contrôles ; un titre retiré n'y est plus du tout.
-            preuves[de] = {"liste": [[a["ti"] if editer.montrable(self.f, a) and editer.confirme(self.f, a, pays) else "", (m := self.registre.trouver(a["s"])) and m.nom or a["s"], a["u"], a["t"], a["l"], *self.taire(a)]
+            preuves[de] = {"liste": [self.ligne(a, editer.montrable(self.f, a) and editer.confirme(self.f, a, pays))
                                      for a in sorted(reconnus, key=lambda a: a["t"], reverse=True) if identite(a) not in editer.retraits()],
                            "autres": {"articles": len(xs) - len(reconnus), "medias": len(medias - {a["s"] for a in reconnus})}}
             for a in surs[:2]:
                 poids = math.log2(1 + min(40, self.reprises.get(a["u"], (0, 1))[1])) + 1.5 * math.log2(1 + self.pays_de.get(a["u"], 1))
                 cinq.append((round(poids, 2), a))
         a_part = [(self.reprises.get(a["u"], (0, 1))[1], a) for xs in self.part.get(pays, {}).values() for a in editer.ranger_titres(xs, pays, self.reprises, 2)[:1] if editer.montrable(self.f, a) and editer.confirme_a_part(self.f, a, pays)]
-        r = {"n": len(ici), "parlent": parlent, "cinq": {l: [self.titre(a) for a in varier([x for x in cinq if self.dit(x[1], l)], 8, self.depeche)] for l in LANGUES}, "change": ce_qui_change(pays, ici, self.comptes["lus"], self.passe)}
+        r = {"n": len(ici), "parlent": parlent, "cinq": {l: [self.titre(a) for a in self.les_cinq(cinq, l)] for l in LANGUES}, "change": ce_qui_change(pays, ici, self.comptes["lus"], self.passe)}
         if a_part:
             r["apart"] = {"n": len(self.part[pays]), "t": [self.titre(a) for a in varier(a_part, 12, self.depeche)]}
         return r, preuves
@@ -188,8 +203,8 @@ class Edition:
         courbe = [None if j is None else sum(1 for v in j["regards"].get(pays, {}).values() if v[0]) for j in self.passe[-(COURBE - 1):]] + [len(self.ouverts.get(pays, {}))]
         r = {"sujets": sujets.most_common(12), "grands": [[m.domaine, m.nom or m.domaine, m.etiquette.get("etat"), m.etiquette.get("proprio")] for _, _, m in connus[:GRANDS]],
              "regarde": sorted(([v, round(x[pays][0] / lus["articles"], 5)] for v, x in regards.items() if lus and x.get(pays, [0])[0]), key=lambda x: (-x[1], x[0]))[:12],
-             "regarde_par": sorted(([de, round(x[0] / self.lus[de]["articles"], 5)] for de, x in regards.get(pays, {}).items() if x[0]), key=lambda x: (-x[1], x[0]))[:12],
-             "courbe": courbe if any(x is not None for x in courbe[:-1]) else []}
+             "regarde_par": [] if pays in self.attente else sorted(([de, round(x[0] / self.lus[de]["articles"], 5)] for de, x in regards.get(pays, {}).items() if x[0]), key=lambda x: (-x[1], x[0]))[:12],
+             "courbe": courbe if pays not in self.attente and any(x is not None for x in courbe[:-1]) else []}
         return {k: v for k, v in r.items() if v}
 
     def sujets(self) -> tuple[dict, list[str]]:
@@ -208,21 +223,27 @@ class Edition:
 
     def confirmes(self, e: dict) -> list[dict]:
         """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît."""
-        lus = [(a, s) for a in e["montrer"] if (s := self.meme(a, e["montrer"][0])) is not None]
-        oui = [a for a, s in lus if s >= meme.SUR and "e" not in a]
+        tete = editer.la_tete(e)
+        lus = [(a, s) for a in e["montrer"] if "e" not in a and self.registre.trouver(a["s"]) and (s := self.meme(a, tete)) is not None]
+        oui = [a for a, s in lus if s >= meme.SUR]
         return [a for a in oui if editer.montrable(self.f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
 
-    def muette(self, e: dict, pays: str) -> bool:
-        """La presse de ce pays n'en a rien dit : même ses titres les plus proches parlent d'autre chose. Une seule réponse manque, ou hésite : on ne dit rien."""
-        notes = [self.meme(a, e["montrer"][0]) for a in e["muets"][pays]]
-        return bool(notes) and all(s is not None and s < 0.5 for s in notes)
+    def muette(self, e: dict, pays: str) -> bool | None:
+        """La presse de ce pays n'en a rien dit : même ses titres les plus proches parlent d'autre chose. Une seule réponse hésite : on ne dit rien.
+        Une seule manque : on ne sait pas encore, et le site le dit."""
+        notes = [self.meme(a, editer.la_tete(e)) for a in e["muets"][pays]]
+        return None if not notes or None in notes else all(s < 0.5 for s in notes)
 
     def les_evenements(self) -> tuple[dict, list[dict], dict[str, list[dict]]]:
         """Les événements qui servent, ceux qu'on compare, et ce qui est passé inaperçu dans chaque pays."""
         r, comparer, absents = {}, [], {}
         for n, e in enumerate(self.nouvelles, 1):
             xs, k = self.confirmes(e), f"e{n}"
-            silences = [p for p in e.get("muets", ()) if self.muette(e, p)] if len(xs) >= 3 else []
+            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if editer.la_tete(e) else {}
+            if len(xs) < 3 and any(self.meme(a, editer.la_tete(e)) is None for a in e["montrer"] if dits):
+                dits = dict.fromkeys(dits)  # l'événement lui-même n'est pas encore relu
+            self.doute |= {p for p, oui in dits.items() if oui is None}
+            silences = [p for p, oui in dits.items() if oui] if len(xs) >= 3 else []
             compare = len(comparer) < EVENEMENTS and len({a["de"] for a in xs}) >= SEPT
             if not (compare or silences):
                 continue
@@ -255,7 +276,7 @@ class Edition:
             nouvelles = {"evenements": r, "comparer": comparer}
             for pays, v in vues.items():
                 if "attente" not in v:
-                    v["inapercu"] = {"raison": "medias"} if self.lus.get(pays, {"medias": 0})["medias"] < MEDIAS else absents.get(pays, []) if pays in self.cherches else {"raison": "cherche"}
+                    v["inapercu"] = {"raison": "medias"} if self.lus.get(pays, {"medias": 0})["medias"] < MEDIAS else absents[pays] if pays in absents else {"raison": "cherche"} if pays in self.doute or pays not in self.cherches else []
         suite = datetime.datetime.strptime(self.heure, HEURE) + datetime.timedelta(hours=3)
         return {"format": 1, "heure": self.heure, **({"silence": self.silence} if self.silence else {}), "prochaine": suite.strftime(HEURE), "sources": sources, "lus": self.lus, **({"echecs": x} if (x := self.echecs()) else {}), **({"au_moins": True} if _mesures().get("au_moins") else {}), "vues": vues, "sujets": sujets, "du_jour": jour, **nouvelles, "pays": {c: x for c in codes if (x := self.fiche(c))},
                 "titres": self.titres}, {c: p for c, p in preuves.items() if p}
@@ -277,13 +298,14 @@ def principal() -> int:
     p.add_argument("--avant", help="le dossier de l'édition précédente")
     o = p.parse_args()
     f = editer.Fenetre.relire(pathlib.Path(o.etat))
-    recus = sum(f.recevoir(json.loads(x) for x in pathlib.Path(t).read_text(encoding="utf-8").splitlines() if x) for t in o.traduits)
+    lignes = [json.loads(x) for t in o.traduits for x in pathlib.Path(t).read_text(encoding="utf-8").splitlines() if x]
+    recus, traduits = f.recevoir(lignes), any(x["t"] for x in lignes)
     f.quitter(registre := Registre())
     f.garder(pathlib.Path(o.etat))
     attente = RACINE / "referentiel/en-attente.json"
     e = Edition(f, o.heure, histoire(pathlib.Path(o.comptages), o.heure[:10]), json.loads(pathlib.Path(o.evenements).read_text(encoding="utf-8")) if o.evenements else None,
-                frozenset(json.loads(attente.read_text(encoding="utf-8"))["pays"]) if attente.exists() else frozenset())
-    edition, preuves = e.ecrire(f.sources())
+                frozenset(json.loads(attente.read_text(encoding="utf-8"))["pays"]) if attente.exists() else frozenset(), traduits)
+    edition, preuves = e.ecrire(f.sources() | ({} if traduits else {"traduction": "absent"}))
     sortie, gardes = pathlib.Path(o.sortie), []
     if o.avant and (vieille := pathlib.Path(o.avant) / "edition.json").exists() and (avant := json.loads(vieille.read_text(encoding="utf-8")))["format"] == edition["format"]:
         gardes = [] if e.silence else garde.emballes(edition, avant, e.elan(avant["heure"]))  # une vue d'avant le silence compterait ce qu'il tait

@@ -6,6 +6,8 @@ import json
 import pathlib
 import sys
 import tempfile
+import threading
+import time
 import unittest
 from unittest import mock
 
@@ -14,7 +16,7 @@ import refus  # noqa: E402
 import reseau  # noqa: E402
 import retirer  # noqa: E402
 import robots  # noqa: E402
-from edition import assembler, editer, garde, horaire, juger, menage, silence, tranche  # noqa: E402
+from edition import assembler, editer, garde, horaire, juger, menage, quarts, silence, tranche  # noqa: E402
 from registre import Media, Registre  # noqa: E402
 
 HEURE = "2026-12-31T09:00Z"
@@ -116,6 +118,19 @@ class Vingt4Heures(unittest.TestCase):
         f = fenetre((xs, OUI))
         self.assertEqual(f.ajouter([xs[0]], notes(xs)), 0)
         self.assertEqual(f.par_pays()["DE"], {"medias": 2, "reconnus": 1, "articles": 2})
+
+    def test_un_flux_relu_huit_fois_ne_gonfle_rien(self):
+        """Un article sans pays ni sujet n'est pas gardé : il faut pourtant se souvenir de l'avoir compté, d'une mise à jour à l'autre."""
+        xs, f = [article(n, "b1.de", pays=()) for n in range(10)], editer.Fenetre()
+        with tempfile.TemporaryDirectory() as d:
+            for _ in range(8):
+                f.ajouter(xs, {})
+                f.vieillir(MIDI)
+                f.garder(pathlib.Path(d) / "etat.gz")
+                f = editer.Fenetre.relire(pathlib.Path(d) / "etat.gz")
+        self.assertEqual(f.par_pays()["DE"]["articles"], 10)
+        f.vieillir(MIDI + datetime.timedelta(days=2))
+        self.assertEqual(f.vus, {})
 
     def test_sans_reponse_du_second_juge_rien_ne_compte(self):
         f = editer.Fenetre()
@@ -255,6 +270,7 @@ class Assembler(unittest.TestCase):
         self.assertEqual(len({t["id"] for t in e["titres"]}), len(e["titres"]))
         self.assertTrue(all(t["s"].startswith("a") and t["t"] for t in e["titres"]))  # jamais un média qui n'est pas reconnu
         self.assertEqual({t["s"]: t.get("etat") for t in e["titres"]}["a9.de"], "DE")  # le site attend un pays, pas une phrase
+        self.assertEqual({p[2].split("/")[2]: p[5:] for p in preuves["FR"]["DE"]["liste"]}["a9.de"], [0, "DE"])  # la preuve aussi dit à qui est ce média
         self.assertNotIn("secret", json.dumps([e, preuves], ensure_ascii=False))
 
     def test_un_titre_non_confirme_ne_se_montre_pas(self):
@@ -300,6 +316,13 @@ class Assembler(unittest.TestCase):
     def test_un_media_qui_nous_dit_non_emporte_ses_articles(self):
         f = fenetre(([article(n, s) for s in ("a1.de", "x.inconnu") for n in range(2)], OUI))
         self.assertEqual((f.quitter(Medias()), {a["s"] for a in f.articles.values()}, list(f.lus)), (2, {"a1.de"}, ["DE a1.de 1"]))
+
+    def test_un_titre_de_l_avant_veille_ne_compte_pour_aucun_sujet(self):
+        vieux, neuf = (article(n, "a1.de", pays=(), heure=h, k=["Q1"]) for n, h in ((1, "2026-12-29T17:00Z"), (2, HEURE)))
+        f = editer.Fenetre()
+        f.heure = HEURE
+        editer.accueillir(f, [{"montrer": [neuf], "muets": {"DE": [vieux]}}])
+        self.assertEqual({u[-1]: "k" in a for u, a in f.articles.items()}, {"2": True, "1": False})
 
     def test_un_titre_trop_long_ne_se_montre_pas(self):
         self.assertEqual([editer.court({"ti": t}) for t in ("x" * 160, "x" * 161, "un " * 25, "un " * 26, "court")], [True, False, True, False, False])
@@ -365,7 +388,7 @@ class Garde(unittest.TestCase):
 
     def edition(self, heure, n, titre, articles=40):
         t = [{"id": titre, "u": f"https://a1.de/{titre}"}]
-        return {"heure": heure, "titres": t, "vues": {"FR": {"n": n, "parlent": {"DE": {"t": [0], "articles": articles}}, "cinq": {"fr": [0]}, "change": []}, "JP": {"n": 0, "parlent": {}, "cinq": {"fr": []}, "change": []}}}
+        return {"heure": heure, "titres": t, "lus": {"DE": {}, "JP": {}}, "vues": {"FR": {"n": n, "parlent": {"DE": {"t": [0], "articles": articles}}, "cinq": {"fr": [0]}, "change": []}, "JP": {"n": 0, "parlent": {}, "cinq": {"fr": []}, "change": []}}}
 
     def test_une_source_se_compare_a_elle_meme(self):
         self.assertEqual([garde.source(*x) for x in ((0, [9, 9, 9]), (4, [9, 9, 9]), (5, [9, 9, 9]), (1, [9]))], ["absent", "partiel", "ok", "ok"])
@@ -383,6 +406,12 @@ class Garde(unittest.TestCase):
         self.assertEqual((apres["vues"]["FR"]["n"], apres["vues"]["FR"]["heure"], preuves["FR"]["DE"]), (1, "2026-12-31T06:00Z", "ancienne"))
         self.assertEqual([t["id"] for t in apres["titres"]], ["aa"])
         self.assertEqual((apres["vues"]["FR"]["cinq"], apres["vues"]["FR"]["parlent"]["DE"]["t"]), ({"fr": [0]}, [0]))
+
+    def test_une_vue_gardee_oublie_un_pays_que_l_on_ne_lit_plus(self):
+        avant, apres, preuves = self.edition("2026-12-31T06:00Z", 2, "aa"), self.edition(HEURE, 9, "bb"), {}
+        avant["vues"]["FR"]["parlent"]["MT"] = {"t": [0], "articles": 3}
+        garde.garder(apres, preuves, avant, {"FR": {"DE": "a", "MT": "b"}}, ["FR"])
+        self.assertEqual((apres["vues"]["FR"]["n"], list(apres["vues"]["FR"]["parlent"]), preuves["FR"]), (1, ["DE"], {"DE": "a"}))
 
     def test_une_vue_gardee_ne_vit_pas_plus_d_un_jour(self):
         avant, apres = self.edition("2026-12-30T06:00Z", 1, "aa"), self.edition(HEURE, 9, "bb")
@@ -514,8 +543,31 @@ class Refus(unittest.TestCase):
         self.assertEqual(r["vus"], {"garde.de": "2026-12-28", "leve.de": self.JOUR, "muet.de": "2026-12-20", "neuf.de": self.JOUR, "recent.de": "2026-12-30"})
 
     def test_sans_temps_on_garde_ce_qu_on_savait(self):
-        avant = {"sites": {"a.de": "2026-12-01"}, "raisons": {"a.de": "page"}, "vus": {"a.de": "2026-12-01"}}
+        avant = {"sites": {"a.de": "2026-12-01"}, "raisons": {"a.de": "page"}, "revus": {}, "vus": {"a.de": "2026-12-01"}}
         self.assertEqual(self.revoir({"a.de": "", "b.de": ""}, {"b.de": "page"}, avant, 0), (avant, []))
+
+    def test_un_site_qui_ne_repond_jamais_ne_retient_personne(self):
+        """Il tient sa case. Les autres passent, le programme rend la main à l'heure, et la mise à jour suivante prend la suite."""
+        rideau = threading.Event()
+        self.addCleanup(rideau.set)
+
+        def robot(d):
+            if d == "muet.de":
+                rideau.wait(20)
+            return "notre nom" if d == "non.de" else "", None
+        debut = time.monotonic()
+        r = refus.revoir(["muet.de", "non.de", "oui.de"], {}, self.JOUR, 0.02, robot, lambda *_: "")
+        self.assertLess(time.monotonic() - debut, 5)
+        self.assertEqual((list(r["sites"]), r["revus"]), (["non.de"], {"non.de": self.JOUR, "oui.de": self.JOUR}))
+        demandes = []
+        r = refus.revoir(["muet.de", "non.de", "oui.de"], r, self.JOUR, 1, lambda d: (demandes.append(d), ("tous les robots", None))[1], lambda *_: "")
+        self.assertEqual((demandes, sorted(r["sites"])), (["muet.de"], ["muet.de", "non.de"]))
+
+    def test_le_premier_jour_on_demande_a_ceux_qui_viennent_d_arriver(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "gal.jsonl.gz"
+            tranche.ranger(f, [{"site": "a1.de"}, {"site": "b1.de"}, {"site": "inconnu.test"}])
+            self.assertEqual(refus.medias(pathlib.Path(d) / "absent.gz", [f, pathlib.Path(d) / "flux.gz"], Medias()), ["a1.de"])
 
     def test_ce_que_dit_robots(self):
         for texte, raison in (("User-agent: 195EyesBot\nDisallow: /", "notre nom"), ("User-agent: *\nDisallow: /", "tous les robots"), ("User-agent: *\nContent-Signal: ai-input=no", "signal d'usage"),
@@ -564,7 +616,7 @@ class Refus(unittest.TestCase):
                 self.assertEqual(demandes, ["a1.de"])
                 vu = json.loads(sortie.read_text(encoding="utf-8"))
                 self.assertEqual(list(vu["sites"]), ["a1.de"])
-                sortie.write_text(json.dumps(vu | {"jour": "2026-01-01"}), encoding="utf-8")
+                sortie.write_text(json.dumps(vu | {"revus": {"a1.de": "2026-01-01"}}), encoding="utf-8")
                 refus.principal()
             self.assertEqual(demandes, ["a1.de", "a1.de"])
 
@@ -586,6 +638,29 @@ class Horaire(unittest.TestCase):
             with self.subTest(dernier):
                 r = horaire.horaire(dernier, MIDI + datetime.timedelta(minutes=17))
                 self.assertEqual((r["debut"], r["fin"], r["faire"]), attendu)
+
+    def test_un_trou_de_gdelt_se_redemande_et_se_dit(self):
+        f = editer.Fenetre()
+        f.compter({"gdelt": 9000}, MIDI, quarts.entre(MIDI - datetime.timedelta(hours=24), MIDI))
+        self.assertEqual((f.sources()["gdelt"], quarts.manquants(f.quarts, MIDI)), ("ok", []))
+        plus_tard = MIDI + datetime.timedelta(hours=3)
+        f.compter({"gdelt": 0}, plus_tard, [])
+        self.assertEqual((f.sources()["gdelt"], quarts.manquants(f.quarts, plus_tard)), ("absent", quarts.entre(MIDI, plus_tard)))
+        f.compter({"gdelt": 900}, plus_tard + datetime.timedelta(hours=3), quarts.entre(plus_tard, plus_tard + datetime.timedelta(hours=3)))
+        self.assertEqual(f.sources()["gdelt"], "partiel")  # elle répond de nouveau, et trois heures manquent encore
+        with tempfile.TemporaryDirectory() as d:
+            f.garder(e := pathlib.Path(d) / "etat.gz")
+            self.assertEqual(editer.Fenetre.relire(e).quarts, f.quarts)
+
+    def test_les_flux_donnent_toujours_deux_jours(self):
+        f = editer.Fenetre()
+        for jour in (4, 3, 2, 1, 0):
+            f.heure = (MIDI - datetime.timedelta(days=jour, hours=3 if jour else 9)).strftime(editer.HEURE)
+            f.compter({"flux": 5000}, MIDI - datetime.timedelta(days=jour), [])
+        self.assertEqual(f.sources()["flux"], "ok")  # deux mises à jour sautées n'y changent rien
+
+    def test_le_site_connait_le_nom_de_la_source(self):
+        self.assertEqual([tranche.source(x) for x in ("travail/gal.jsonl.gz", "travail\\flux.jsonl.gz")], ["gdelt", "flux"])
 
     def test_le_volume_d_une_source_a_la_meme_heure(self):
         """Même heure des jours d'avant, ramenée à une heure ; la nuit ne se compare pas au jour, et une mise à jour sautée ne fausse rien."""

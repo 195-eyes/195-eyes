@@ -1,6 +1,6 @@
 """Les journaux qui nous refusent, ou qui réservent la fouille de leurs textes : leurs titres quittent le site, même ceux que GDELT nous donne.
 
-    python chaine/collecte/refus.py <état.jsonl.gz> <refus.json> [--minutes 6]
+    python chaine/collecte/refus.py <état.jsonl.gz> <refus.json> [--lus <gal.jsonl.gz> <flux.jsonl.gz>] [--minutes 5]
 
 Une fois par jour, une demande à chaque média reconnu que nous venons de lire : son robots.txt. Une fois par semaine, le reste : tdmrep.json,
 l'accueil et les pages de conditions qu'il montre, si le site permet de les lire. Jamais un article.
@@ -14,6 +14,7 @@ import collections
 import concurrent.futures
 import datetime
 import json
+import os
 import pathlib
 import re
 import sys
@@ -24,9 +25,12 @@ import flux  # noqa: E402
 import reseau  # noqa: E402
 import robots  # noqa: E402
 from edition.editer import Fenetre  # noqa: E402
+from edition.tranche import ouvrir  # noqa: E402
+from registre import Registre  # noqa: E402
 
 ENSEMBLE = 48
 SEMAINE = datetime.timedelta(days=7)
+ROBOT = {"notre nom", "tous les robots", "signal d'usage", "en-tête"}  # ce que robots.txt suffit à dire
 CONDITIONS = 3  # pages de conditions lues par site
 # La fouille, nommée dans des conditions : par son nom dans la langue du journal, ou par l'article de loi qui permet de la réserver.
 FOUILLE = re.compile(
@@ -77,51 +81,83 @@ def chaque_semaine(domaine: str, regles: robots.Regles) -> str | None:
     return ""
 
 
-def revoir(domaines: list[str], avant: dict, jour: str, minutes: float = 6, robot=chaque_jour, semaine=chaque_semaine) -> dict:
-    """« sites » : chaque journal qui refuse, et le jour où nous l'avons vu. « raisons » : pourquoi. « vus » : le jour de sa dernière lecture entière.
-    « avant » : la même chose, hier. Ceux que nous n'avons jamais lus en entier, puis les plus anciens, passent d'abord ; le temps manque : ils attendent demain."""
-    refuses, raisons, vus, depart = avant.get("sites", {}), avant.get("raisons", {}), avant.get("vus", {}), time.monotonic()
-    tous = sorted({*domaines, *refuses})
-    with concurrent.futures.ThreadPoolExecutor(ENSEMBLE) as ex:
-        dits = dict(zip(tous, ex.map(robot, tous), strict=True))
-        r = {d: raison for d, (raison, _) in dits.items() if raison}
-        r |= {d: raisons.get(d, "") for d, (raison, _) in dits.items() if raison is None and d in refuses}
-        limite = (datetime.date.fromisoformat(jour) - SEMAINE).isoformat()
-        a_lire = sorted((d for d in tous if dits[d][0] == "" and vus.get(d, "") <= limite), key=lambda d: (vus.get(d, ""), d))
+def _ensemble(faire, choses: list, fin: float) -> dict:
+    """Ce qui a répondu avant cette heure. Le reste attend, et les sites muets ne retiennent personne."""
+    ex, r, file = concurrent.futures.ThreadPoolExecutor(ENSEMBLE), {}, list(choses)
 
-        def lire(d: str) -> str | None | bool:
-            return semaine(d, dits[d][1]) if time.monotonic() - depart < 60 * minutes else False
+    def tourner() -> None:
+        while time.monotonic() < fin:
+            try:
+                d = file.pop(0)
+            except IndexError:
+                return
+            x = faire(d)
+            if time.monotonic() < fin:
+                r[d] = x
+    concurrent.futures.wait([ex.submit(tourner) for _ in range(ENSEMBLE)], timeout=max(0.0, fin - time.monotonic()))
+    ex.shutdown(wait=False, cancel_futures=True)
+    return dict(r)
 
-        lus = dict(zip(a_lire, ex.map(lire, a_lire), strict=True))
-    robot_seul = {"notre nom", "tous les robots", "signal d'usage", "en-tête"}
-    for d in tous:
-        if dits[d][0] != "":
-            continue
-        if lus.get(d):
-            r[d] = lus[d]
-        elif lus.get(d, False) in (None, False) and d in refuses and raisons.get(d) not in robot_seul:
-            r[d] = raisons.get(d, "")  # il réservait la fouille à la dernière lecture : on le croit jusqu'à la suivante
-    return {"sites": {d: refuses.get(d, jour) for d in sorted(r)}, "raisons": dict(sorted(r.items())),
-            "vus": dict(sorted({d: jour if lus.get(d, False) not in (None, False) else vus[d] for d in tous if d in vus or lus.get(d, False) not in (None, False)}.items()))}
+
+def revoir(domaines: list[str], avant: dict, jour: str, minutes: float = 5, robot=chaque_jour, semaine=chaque_semaine) -> dict:
+    """« sites » : chaque journal qui refuse, et le jour où nous l'avons vu. « raisons » : pourquoi. « revus » : le jour où nous lui avons demandé
+    son robots.txt. « vus » : le jour de sa dernière lecture entière. « avant » : la même chose, à la dernière mise à jour.
+    Chaque mise à jour prend la suite de la précédente : ceux que nous n'avons pas revus aujourd'hui, les plus anciens d'abord."""
+    refuses, raisons = dict(avant.get("sites", {})), dict(avant.get("raisons", {}))
+    revus, vus, depart = dict(avant.get("revus", {})), dict(avant.get("vus", {})), time.monotonic()
+    tous = {*domaines, *refuses}
+    a_demander = sorted((d for d in tous if revus.get(d, "") < jour), key=lambda d: (revus.get(d, ""), d))
+    dits = _ensemble(robot, a_demander, depart + 60 * minutes * 0.6)
+    revus |= dict.fromkeys(dits, jour)
+    for d, (raison, _) in dits.items():
+        if raison:
+            raisons[d] = raison
+            refuses.setdefault(d, jour)
+        elif raison == "" and raisons.get(d) in ROBOT:
+            del raisons[d], refuses[d]  # il rouvre sa porte ; un site muet, lui, garde sa réponse d'avant
+    limite = (datetime.date.fromisoformat(jour) - SEMAINE).isoformat()
+    a_lire = sorted((d for d in tous if revus.get(d) == jour and raisons.get(d) not in ROBOT and vus.get(d, "") <= limite and dits.get(d, ("",))[0] == ""), key=lambda d: (vus.get(d, ""), d))
+
+    def lire(d: str) -> str | None:
+        raison, regles = dits[d] if d in dits else robot(d)
+        return semaine(d, regles) if raison == "" else None
+    for d, raison in _ensemble(lire, a_lire, depart + 60 * minutes).items():
+        if raison is None:
+            continue  # il n'a pas répondu jusqu'au bout : on le croit comme avant, et on revient
+        vus[d] = jour
+        if raison:
+            raisons[d] = raison
+            refuses.setdefault(d, jour)
+        elif d in refuses:
+            del raisons[d], refuses[d]
+    return {"sites": dict(sorted(refuses.items())), "raisons": {d: raisons.get(d, "") for d in sorted(refuses)},
+            "revus": {d: j for d, j in sorted(revus.items()) if d in tous}, "vus": {d: j for d, j in sorted(vus.items()) if d in tous}}
+
+
+def medias(etat: pathlib.Path, lus: list[pathlib.Path], registre: Registre) -> list[str]:
+    """Les médias reconnus que nous avons lus ces vingt-quatre heures, et ceux qui viennent d'arriver."""
+    r = {k.split()[1] for k in Fenetre.relire(etat).lus if k.split()[2] == "1"}
+    sites = {a.get("site", "") for f in lus if f.exists() for a in ouvrir(f)}
+    return sorted(r | {m.domaine for s in sites if (m := registre.trouver(s)) and m.reconnu})
 
 
 def principal() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("etat", type=pathlib.Path)
     p.add_argument("sortie", type=pathlib.Path)
-    p.add_argument("--minutes", type=float, default=6)
+    p.add_argument("--lus", nargs="*", type=pathlib.Path, default=[])
+    p.add_argument("--minutes", type=float, default=5)
     o = p.parse_args()
     avant, jour = json.loads(o.sortie.read_text(encoding="utf-8")) if o.sortie.exists() else {}, datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
-    if avant.get("jour") == jour:
-        print("déjà revus aujourd'hui")
-        return 0
-    domaines = sorted({k.split()[1] for k in Fenetre.relire(o.etat).lus if k.split()[2] == "1"})
+    domaines = medias(o.etat, o.lus, Registre())
     r = revoir(domaines, avant, jour, o.minutes)
-    o.sortie.write_text(json.dumps({"jour": jour} | r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    o.sortie.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     combien = ", ".join(f"{n} {k}" for k, n in collections.Counter(r["raisons"].values()).most_common())
-    print(f"{len(domaines)} médias revus, {sum(v == jour for v in r['vus'].values())} en entier ; {len(r['sites'])} refusent ({combien}), dont {len(r['sites'].keys() - avant.get('sites', {}).keys())} depuis aujourd'hui")
+    print(f"{len(domaines)} médias, {sum(v == jour for v in r['revus'].values())} revus aujourd'hui, {sum(v == jour for v in r['vus'].values())} en entier ; {len(r['sites'])} refusent ({combien}), dont {len(r['sites'].keys() - avant.get('sites', {}).keys())} de plus")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(principal())
+    principal()
+    sys.stdout.flush()
+    os._exit(0)  # des sites muets tiennent encore leur case : ils ne retiennent pas la mise à jour

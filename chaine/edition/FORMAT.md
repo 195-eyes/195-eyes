@@ -9,7 +9,7 @@ Toutes les trois heures, la chaîne écrit un dossier `edition/`. Le site se con
 | `format` | `1`. Un autre nombre : on ne publie pas. |
 | `heure`, `prochaine` | La fin des vingt-quatre heures lues ; l'heure de la suite. |
 | `silence` | Présent pendant un silence électoral : `[début, fin]`. Les titres sur ce vote n'y sont pas, et rien ne les compte. |
-| `sources` | `{"gdelt": "ok", "flux": "ok"}`. Sinon `partiel` ou `absent`, et le site le dit. |
+| `sources` | `{"gdelt": "ok", "flux": "ok"}`. Sinon `partiel` ou `absent`, et le site le dit. `"traduction": "absent"` quand aucune machine de traduction n'a répondu : les titres se montrent alors aussi dans leur langue. |
 | `lus` | Par pays : `medias` et `reconnus` (combien de médias lus en 24 h), `articles`. Un pays absent d'ici : « nous ne lisons aucun journal de ce pays ». |
 | `echecs` | Les pays que nous lisons d'habitude et dont rien n'est venu : « la lecture a échoué aujourd'hui ». |
 | `au_moins` | Vrai si nos examens montrent que nous en ratons trop : le site écrit « au moins 61 pays ». |
@@ -39,7 +39,7 @@ Un titre se montre dans une langue si `l` est cette langue ou si `t` la contient
 
 ## `preuves/FR.json`
 
-Par pays qui en parle : `liste`, tous les articles des médias reconnus (`[titre d'origine, nom du média, adresse, heure, langue]`, et en sixième les heures de silence s'il y en a ; le titre est vide s'il n'a pas passé tous les contrôles : la page montre alors le média, l'heure et le lien), et `autres` (`{"articles": 12, "medias": 9}`) : « et 12 articles de 9 autres médias, comptés mais non affichés ».
+Par pays qui en parle : `liste`, tous les articles des médias reconnus (`[titre d'origine, nom du média, adresse, heure, langue]`, puis les heures de silence, `etat` et `proprio` s'il y en a, zéro pour une place vide au milieu ; le titre est vide s'il n'a pas passé tous les contrôles : la page montre alors le média, l'heure et le lien), et `autres` (`{"articles": 12, "medias": 9}`) : « et 12 articles de 9 autres médias, comptés mais non affichés ».
 
 ## `comptages/2026-12-31.json`
 

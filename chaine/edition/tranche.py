@@ -24,6 +24,7 @@ from registre import Registre  # noqa: E402
 from traduction import langue  # noqa: E402
 
 LOT = 1500
+SOURCES = {"gal": "gdelt"}  # le nom que le site connaît, quand le fichier en a un autre
 
 
 @functools.lru_cache(1)
@@ -73,6 +74,11 @@ def ranger(chemin: pathlib.Path, lignes) -> int:
     return n
 
 
+def source(fichier: str) -> str:
+    nom = pathlib.PurePath(fichier.replace("\\", "/")).name.split("-")[0].split(".")[0]
+    return SOURCES.get(nom, nom)
+
+
 def principal() -> int:
     vus, sources = {}, collections.Counter()
     for f in map(pathlib.Path, sys.argv[2:]):
@@ -80,12 +86,12 @@ def principal() -> int:
             # Le même article dans GDELT et dans un flux : on garde le premier.
             if a["u"] and a["u"] not in vus:
                 vus[a["u"]] = a
-                sources[f.name.split("-")[0].split(".")[0]] += 1
+                sources[source(f.name)] += 1
     articles = list(vus.values())
     with concurrent.futures.ProcessPoolExecutor() as ex:
         lignes = [x for r in ex.map(_lot, [articles[i:i + LOT] for i in range(0, len(articles), LOT)]) for x in r]
     ranger(pathlib.Path(sys.argv[1]), lignes)
-    pathlib.Path(sys.argv[1] + ".sources.json").write_text(json.dumps({n: sources[n] for n in {f.split("/")[-1].split("\\")[-1].split("-")[0].split(".")[0] for f in sys.argv[2:]}}), encoding="utf-8")
+    pathlib.Path(sys.argv[1] + ".sources.json").write_text(json.dumps({n: sources[n] for n in sorted({source(f) for f in sys.argv[2:]})}), encoding="utf-8")
     print(f"{len(articles)} articles {dict(sources)} ; {len(lignes)} de médias connus, {len({x['de'] for x in lignes})} pays ; {sum(len(x.get('p', ())) for x in lignes)} fois un autre pays est nommé")
     return 0
 

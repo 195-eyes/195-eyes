@@ -60,6 +60,12 @@ class Traduire(unittest.TestCase):
         self.assertEqual((sorted(r["t"]), sorted(v for _, v in petit.vus)), (["ar", "fr"], ["ar", "fr"]))
         self.assertEqual(self.verser(Faux(BON), Faux(BON), [ARTICLE | {"vers": []}]), [{"id": "a", "q": 0, "t": {}, "r": {}}])
 
+    def test_sans_traduire_les_votes_restent(self):
+        """Les machines de traduction manquent : le titre est vérifié, il se montrera dans sa langue, et sa traduction sera redemandée."""
+        grand, petit = Faux(BON, votes={"PT": 1.0}), Faux(BON, votes={"PT": 1.0})
+        r, = traduire.verser([ARTICLE | {"pour": ["PT"]}], lambda: contextlib.nullcontext(grand), lambda: contextlib.nullcontext(petit), 1.0, self.juge, traduction=False)
+        self.assertEqual((r, grand.vus, petit.vus), ({"id": "a", "v": {"PT": 1.0}, "q": 0, "t": {}, "r": {}}, [], []))
+
     def test_le_temoin_dit_autre_chose(self):
         r, = self.verser(Faux(BON), Faux(BON | {"fr": "Un incendie détruit la mairie de Faro"}))
         self.assertNotIn("fr", r["t"])

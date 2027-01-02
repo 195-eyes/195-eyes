@@ -16,9 +16,10 @@ def demande(langue: str, titre: str, autre_langue: str, autre: str) -> str:
     return f"{CONSIGNE}\n\nHeadline 1 ({autre_langue}): {autre}\nHeadline 2 ({langue}): {titre}\n\nDo they report the same event? Answer A or B."
 
 
-def lire(chances: list[dict]) -> float:
+def lire(chances: list[dict]) -> float | None:
+    """La sûreté du « oui ». Rien si la réponse n'est ni A ni B : une réponse illisible n'est pas un « non »."""
     p = {"A": 0.0, "B": 0.0}
     for c in chances:
         if (l := c["token"].strip().upper()) in p:
             p[l] += math.exp(c["logprob"])
-    return round(p["A"] / sum(p.values()), 4) if sum(p.values()) > 0.2 else 0.0
+    return round(p["A"] / sum(p.values()), 4) if sum(p.values()) > 0.2 else None

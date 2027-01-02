@@ -42,9 +42,12 @@ def goutte(h, a, b):
     """Un octet de temps en temps : la connexion vit, et rien n'arrive. L'horloge de l'essai saute après le premier."""
     h.send_response(206)
     h.end_headers()
+    vues = h.server.vues
     for x in BON[a:b + 1]:
         h.wfile.write(bytes([x]))
         h.wfile.flush()
+        if h.server.vues is not vues:
+            return  # l'essai suivant a commencé : son horloge n'est pas la nôtre
         h.server.heure = 1000.0
         threading.Event().wait(0.05)
 

@@ -1,7 +1,7 @@
 """Les événements du jour : quels titres du monde entier racontent la même nouvelle, et quels pays n'en ont pas parlé.
 
     python chaine/edition/nouvelles.py sens <tranche.jsonl.gz> <vecteurs.npz> --modele <dossier> [--part 1/4] [--minutes 8]
-    python chaine/edition/nouvelles.py ranger <mémoire> <tranche.jsonl.gz> <evenements.json> --heure 2026-12-31T09:00Z --vecteurs <fichiers>
+    python chaine/edition/nouvelles.py ranger <mémoire> <tranche.jsonl.gz> <evenements.json> --heure 2026-12-31T09:00Z --quarts <quarts.json> --vecteurs <fichiers>
 
 « sens » donne à chaque titre une place dans un espace de sens (sujets/evenements.py) ; plusieurs machines se partagent le travail.
 « ranger » garde deux jours de titres dans sa mémoire (« <mémoire>.jsonl.gz » et « <mémoire>.npz »), groupe ceux du dernier jour, et écrit les événements.
@@ -16,7 +16,8 @@ Le fichier : « evenements », et « cherches », les pays où nous avons pu che
 Un événement : « pays », ceux qui en parlent ; « articles », leurs adresses ; « sujets » ; « montrer », quinze articles de pays différents au
 plus, le plus proche du centre d'abord ; « muets », les pays où presque rien n'y ressemble, avec tous leurs titres qui y ressemblent un peu, et
 trois au moins : le grand modèle les lira tous, et s'il voit la même nouvelle dans un seul, il n'y a pas de silence. Un pays
-dont un seul titre n'a pas pu être lu n'est jamais dit muet. Tant que la mémoire n'a pas ses vingt-quatre heures, aucun événement ; ses quarante-huit, aucune absence.
+dont un seul titre n'a pas pu être lu n'est jamais dit muet. Tant que la mémoire n'a pas lu chez GDELT les neuf dixièmes de ses vingt-quatre heures, aucun événement ;
+chaque quart d'heure des quarante-huit, aucune absence.
 """
 import argparse
 import collections
@@ -30,11 +31,14 @@ import time
 import numpy
 
 sys.path[:0] = [str(pathlib.Path(__file__).resolve().parents[1])]
+from edition import quarts  # noqa: E402
 from edition.tranche import ouvrir, ranger  # noqa: E402
+from registre import Registre  # noqa: E402
 from sujets import evenements  # noqa: E402
 
 HEURE = "%Y-%m-%dT%H:%MZ"
 JOUR, MEMOIRE = 24, 48  # heures
+PRESQUE = 0.9  # la part des vingt-quatre heures qu'il faut avoir lue pour comparer des titres ; pour une absence, il faut tout
 NE, MUR = 6, 12  # heures : né au moins six heures après le début de la mémoire, et il y a douze heures au moins
 PAQUET = 1024
 COMPTE = 8       # pays qu'il faut pour qu'un groupe soit un événement du jour
@@ -76,8 +80,8 @@ def sens(tranche, modele: pathlib.Path, part: int, parts: int, minutes: float) -
 class Memoire:
     """Deux jours de titres, avec leur vecteur."""
 
-    def __init__(self, articles: list[dict], places: dict[int, int], v: numpy.ndarray):
-        self.articles, self.places, self.v = articles, places, v
+    def __init__(self, articles: list[dict], places: dict[int, int], v: numpy.ndarray, lus: list[str] = ()):
+        self.articles, self.places, self.v, self.lus = articles, places, v, list(lus)  # « lus » : les quarts d'heure de GDELT entrés ici
 
     @classmethod
     def relire(cls, chemin: pathlib.Path) -> "Memoire":
@@ -85,10 +89,12 @@ class Memoire:
         if not (a.exists() and b.exists()):
             return cls([], {}, numpy.zeros((0, 1), numpy.int8))
         with numpy.load(b) as m:
-            return cls(list(ouvrir(a)), {int(k): n for n, k in enumerate(m["cles"])}, m["v"])
+            return cls(list(ouvrir(a)), {int(k): n for n, k in enumerate(m["cles"])}, m["v"], m["lus"].tolist() if "lus" in m else [])
 
-    def ajouter(self, tranche, lots: list[tuple[numpy.ndarray, numpy.ndarray]], fin: datetime.datetime) -> None:
-        """Les nouveaux entrent, ceux de plus de deux jours sortent. Un titre sans vecteur entre aussi : il rend son pays « sourd »."""
+    def ajouter(self, tranche, lots: list[tuple[numpy.ndarray, numpy.ndarray]], fin: datetime.datetime, neufs: list[str] = (), connu=lambda _: True) -> None:
+        """Les nouveaux entrent, ceux de plus de deux jours sortent. Un titre sans vecteur entre aussi : il rend son pays « sourd ».
+        « connu » : un média exclu, ou qui vient de nous dire non, emporte tous ses titres."""
+        self.lus = quarts.garder(self.lus, neufs, fin)
         for cles, v in lots:
             if len(cles):
                 neufs = [n for n, k in enumerate(cles.tolist()) if k not in self.places]
@@ -96,19 +102,18 @@ class Memoire:
                 self.v = numpy.concatenate((self.v, v[neufs])) if len(self.v) else v[neufs]
         debut, bout, vus = il_y_a(fin, MEMOIRE), il_y_a(fin, -1), set()
         xs = [*self.articles, *({k: a[k] for k in GARDES if k in a} | ({"p": sorted(a["p"])} if a.get("p") else {}) for a in tranche)]
-        self.articles = [a for a in xs if debut <= a["t"] <= bout and a["u"] not in vus and not vus.add(a["u"])]
+        self.articles = [a for a in xs if debut <= a["t"] <= bout and connu(a["s"]) and a["u"] not in vus and not vus.add(a["u"])]
         ordre = [k for k in dict.fromkeys(cle(a) for a in self.articles) if k in self.places]
         self.v = self.v[[self.places[k] for k in ordre]] if ordre else numpy.zeros((0, 1), numpy.int8)
         self.places = {k: n for n, k in enumerate(ordre)}
 
     def garder(self, chemin: pathlib.Path) -> None:
         ranger(chemin.with_name(chemin.name + ".jsonl.gz"), self.articles)
-        numpy.savez(chemin.with_name(chemin.name + ".npz"), cles=numpy.array(list(self.places), numpy.uint64), v=self.v)
+        numpy.savez(chemin.with_name(chemin.name + ".npz"), cles=numpy.array(list(self.places), numpy.uint64), v=self.v, lus=numpy.array(self.lus, "U17"))
 
-    def pleine(self, fin: datetime.datetime, heures: int = JOUR) -> bool:
-        """A-t-on lu chacune de ces dernières heures ? Une heure sans un seul titre est une heure manquée."""
-        lues = {a["t"][:13] for a in self.articles}
-        return all(il_y_a(fin, n)[:13] in lues for n in range(2, heures))
+    def pleine(self, fin: datetime.datetime, heures: int = JOUR, part: float = 1.0) -> bool:
+        """A-t-on lu chez GDELT cette part des dernières heures ? Les flux ne suffisent pas : ils ne sont qu'une petite partie de la presse."""
+        return len(quarts.manquants(self.lus, fin, heures)) <= (1 - part) * heures * 4
 
     def vecteurs(self) -> numpy.ndarray:
         v = numpy.zeros((len(self.articles), self.v.shape[1]), numpy.float32)
@@ -135,7 +140,8 @@ def les_evenements(articles: list[dict], v: numpy.ndarray, fin: datetime.datetim
     """Les médias reconnus forment les groupes du dernier jour. Les autres n'y ajoutent que leur voix, s'ils sont tout près du centre. Les absences
     se cherchent dans toute la mémoire ; « sourds » à rien : on n'en cherche pas. Rend aussi les pays où l'on a cherché."""
     jour = {i for i, a in enumerate(articles) if a["t"] >= il_y_a(fin, JOUR)}
-    reconnus = [i for i in sorted(jour) if articles[i]["r"]]
+    # Un titre qui vise un vote en France n'entre dans aucun groupe. Il reste dans la recherche des absences : son pays a parlé.
+    reconnus = [i for i in sorted(jour) if articles[i]["r"] and "e" not in articles[i]]
     if not reconnus:
         return [], []
     medias, lus = collections.defaultdict(set), collections.Counter()
@@ -143,7 +149,7 @@ def les_evenements(articles: list[dict], v: numpy.ndarray, fin: datetime.datetim
         medias[a["de"]].add(a["s"])
         lus[a["de"]] += 1
     retenus = []
-    autres = numpy.array([i for i in sorted(jour) if not articles[i]["r"]], int)
+    autres = numpy.array([i for i in sorted(jour) if not articles[i]["r"] and "e" not in articles[i]], int)
     for g in evenements.grouper([articles[i] for i in reconnus], v[reconnus]):
         g = [reconnus[i] for i in g]
         if len({articles[i]["de"] for i in g}) < COMPTE:
@@ -207,6 +213,7 @@ def principal() -> int:
     p.add_argument("--minutes", type=float, default=8)
     p.add_argument("--heure")
     p.add_argument("--vecteurs", nargs="*", default=[])
+    p.add_argument("--quarts", help="les quarts d'heure de GDELT lus cette fois (collecte/gal.py)")
     o = p.parse_args()
     fichiers, depart = [pathlib.Path(f) for f in o.fichiers], time.monotonic()
     if o.quoi == "sens":
@@ -219,11 +226,11 @@ def principal() -> int:
         with numpy.load(f) as m:
             lots.append((m["cles"], m["v"]))
     memoire = Memoire.relire(fichiers[0])
-    memoire.ajouter(ouvrir(fichiers[1]), lots, datetime.datetime.strptime(o.heure, HEURE))
+    fin, registre = datetime.datetime.strptime(o.heure, HEURE), Registre()
+    memoire.ajouter(ouvrir(fichiers[1]), lots, fin, quarts.lire(o.quarts), registre.trouver)
     memoire.garder(fichiers[0])
-    fin = datetime.datetime.strptime(o.heure, HEURE)
     sourds = memoire.sourds() if memoire.pleine(fin, MEMOIRE) else None
-    r, cherches = les_evenements(memoire.articles, memoire.vecteurs(), fin, sourds) if memoire.pleine(fin) and len(memoire.v) else ([], [])
+    r, cherches = les_evenements(memoire.articles, memoire.vecteurs(), fin, sourds) if memoire.pleine(fin, JOUR, PRESQUE) and len(memoire.v) else ([], [])
     fichiers[2].write_text(json.dumps({"cherches": cherches, "evenements": r}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(memoire.articles)} titres, {len(memoire.sourds())} pays lus en partie seulement, {len(r)} événements, dont {sum('muets' in x for x in r)} dans {PARTOUT} pays ou plus, {len(cherches)} pays où chercher une absence ; {time.monotonic() - depart:.0f} s")
     return 0

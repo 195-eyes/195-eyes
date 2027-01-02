@@ -4,7 +4,8 @@
     python chaine/edition/passage.py ouvrir <dossier> <paquet.clos> [...]
     python chaine/edition/passage.py reprendre <dossier> <nom>    # le dernier artefact de ce nom, fait sur main (JETON, GITHUB_REPOSITORY)
 
-« reprendre » ne trouve rien au tout premier jour, ou après huit jours d'arrêt : la chaîne repart alors de zéro, sans se plaindre.
+« reprendre » ne trouve rien au tout premier jour, ou après trois jours d'arrêt : la chaîne repart alors de zéro, sans se plaindre. Si GitHub
+ne répond pas, elle s'arrête : un état vide prendrait la place du bon, avec ses traductions et ses refus. L'horloge relancera.
 """
 import hashlib
 import hmac
@@ -15,6 +16,8 @@ import pathlib
 import subprocess
 import sys
 import tarfile
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
@@ -72,7 +75,18 @@ def ouvrir(paquet: bytes, dossier: pathlib.Path) -> list[str]:
         return t.getnames()
 
 
-def _demander(adresse: str) -> bytes:
+def _demander(adresse: str, essais: int = 5) -> bytes:
+    for n in range(essais):
+        try:
+            return _une_fois(adresse)
+        except OSError:  # une panne du réseau, ou une réponse 403, 429 ou 500
+            if n == essais - 1:
+                raise
+            time.sleep(5 * 2 ** n)
+    raise AssertionError
+
+
+def _une_fois(adresse: str) -> bytes:
     r = urllib.request.Request(adresse, headers={"Authorization": f"Bearer {os.environ['JETON']}", "Accept": "application/vnd.github+json", "User-Agent": "195EyesBot"})
     with urllib.request.build_opener(_SansJeton).open(r, timeout=120) as f:
         corps = f.read(GROS + 1)
@@ -118,7 +132,9 @@ def principal() -> int:
         try:
             paquet = reprendre(reste[0])
             print(f"repris : {len(ouvrir(paquet, pathlib.Path(cible)))} fichiers" if paquet else "rien à reprendre : on repart de zéro")
-        except (OSError, ValueError, KeyError, zipfile.BadZipFile, tarfile.TarError) as e:
+        except OSError as e:
+            raise SystemExit(f"::error::GitHub ne rend pas l'état précédent ({type(e).__name__}) : on s'arrête, sans rien écraser") from e
+        except (ValueError, KeyError, zipfile.BadZipFile, tarfile.TarError) as e:
             print(f"::warning::l'état précédent n'a pas pu être lu ({type(e).__name__}) : on repart de zéro")
     else:
         raise SystemExit(__doc__)

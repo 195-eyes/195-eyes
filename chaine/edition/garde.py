@@ -45,12 +45,14 @@ def garder(edition: dict, preuves: dict, avant: dict, preuves_avant: dict, pays:
         heure = v.get("heure", avant["heure"])
         if heure < _moins(edition["heure"], GARDER):
             continue  # trop vieille : mieux vaut la nouvelle, dont chaque titre a passé les trois juges
-        neuve = {"heure": heure, "n": v["n"], "parlent": {de: x | {"t": [deplacer(n) for n in x["t"]]} for de, x in v["parlent"].items()},
+        # Un pays dont nous ne lisons plus rien aujourd'hui n'a plus sa place dans cette vue : le site refuserait l'édition entière.
+        ici = {de: x | {"t": [deplacer(n) for n in x["t"]]} for de, x in v["parlent"].items() if de in edition["lus"]}
+        neuve = {"heure": heure, "n": len(ici), "parlent": ici,
                  "cinq": {l: [deplacer(n) for n in ns] for l, ns in v["cinq"].items()}, "change": v["change"]}
         if "apart" in v:
             neuve["apart"] = v["apart"] | {"t": [deplacer(n) for n in v["apart"]["t"]]}
         edition["vues"][p] = neuve
-        preuves[p] = preuves_avant.get(p, {})
+        preuves[p] = {de: x for de, x in preuves_avant.get(p, {}).items() if de in ici}
 
 
 def _moins(heure: str, heures: int) -> str:

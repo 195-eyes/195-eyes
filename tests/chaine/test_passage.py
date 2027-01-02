@@ -86,6 +86,18 @@ class Reprendre(unittest.TestCase):
                     passage.principal()
                 self.assertTrue((la / dossier / "a.json").exists())
 
+    def test_une_panne_n_efface_pas_la_memoire(self):
+        """GitHub ne répond pas : plusieurs essais, puis l'étape échoue. Elle ne repart jamais de zéro pour une panne."""
+        essais = []
+
+        def panne(_):
+            essais.append(1)
+            raise passage.urllib.error.URLError("panne")
+        with mock.patch.object(passage, "_une_fois", panne), mock.patch.object(passage.time, "sleep", lambda _: None), mock.patch.dict(os.environ, CLE | {"GITHUB_REPOSITORY": "a/b"}), \
+                mock.patch.object(sys, "argv", ["passage.py", "reprendre", ".", "etat"]), self.assertRaises(SystemExit) as e:
+            passage.principal()
+        self.assertEqual((len(essais), "GitHub" in str(e.exception)), (5, True))
+
     def test_le_jeton_ne_suit_pas_le_renvoi(self):
         r = passage.urllib.request.Request("https://api.github.com/x", headers={"Authorization": "Bearer j"})
         suite = passage._SansJeton().redirect_request(r, None, 302, "", {}, "https://ailleurs.test/fichier")

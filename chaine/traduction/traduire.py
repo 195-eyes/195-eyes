@@ -23,6 +23,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.request
 
@@ -70,7 +71,7 @@ class Modele:
 
     def __init__(self, serveur: str, poids: str, cases: int = 4, fils: int = 4, port: int = 8195, plus: tuple[str, ...] = ()):
         self.adresse, self.cases = f"http://127.0.0.1:{port}", cases
-        self.journal = open(f"{poids}.journal", "wb")  # noqa: SIM115 — fermé dans __exit__
+        self.journal = tempfile.TemporaryFile()  # noqa: SIM115 — fermé dans __exit__ ; jamais à côté du modèle, qui part dans un cache public
         self.programme = subprocess.Popen(  # noqa: S603
             [serveur, "-m", poids, "--host", "127.0.0.1", "--port", str(port), "-t", str(fils), "-tb", str(fils), "-np", str(2 * cases), "-c", str(2048 * cases),
              "-kvu", "-cram", "0", "-ctxcp", "0", "--swa-full", "-b", "512", "-ub", "256", "--reasoning", "off", "--no-webui", "--offline", *plus],
@@ -181,11 +182,15 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
     return (elle, "") if sur >= sens.SUR else ("", "sens douteux")
 
 
-def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) -> list[dict]:
+VOTES = 0.28  # la part du temps qui va aux votes, avant toute traduction
+
+
+def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, traduction: bool = True) -> list[dict]:
+    """Sans « traduction » : les votes seulement. Le site montre alors les titres dans leur langue d'origine."""
     depart = time.time()
 
     def fin(part: float) -> float:
-        return depart + 60 * minutes * part
+        return depart + 60 * minutes * (part if traduction else min(1.0, part / VOTES))
 
     def voter(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x)
@@ -213,13 +218,15 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
     a_dire = [n for n in a_lire if exposes.get(n, 1) < prive.CACHE]  # sans réponse, le titre attend la prochaine fois
     langues = {n: [v for v in LANGUES if v != articles[n]["l"] and v in articles[n].get("vers", LANGUES)] for n in a_dire}
     with ouvrir_temoin() as petit:
-        contre = petit.tous([(n, articles[n], oui[n]) for n in a_lire if oui[n]], fin(0.28), voter)
+        contre = petit.tous([(n, articles[n], oui[n]) for n in a_lire if oui[n]], fin(VOTES), voter)
         # Le petit dit « non » à tous les pays du titre : il ne sera pas montré, on ne le traduit pas.
         a_dire = [n for n in a_dire if not oui[n] or cote[n] or any(contre.get((n, p), (1, 0))[0] >= juge3.PETIT for p in oui[n])]
-        seconds = petit.tous([(n, articles[n], langues[n]) for n in a_dire], fin(0.4), traduire)
+        seconds = petit.tous([(n, articles[n], langues[n]) for n in a_dire], fin(0.4), traduire) if traduction else {}
     temoins = {n: {v: seconds[n, v] for v in langues[n] if (n, v) in seconds} for n in a_dire}
-    with ouvrir() as grand:
-        dits = grand.tous([(n, articles[n] | {"temoin": temoins[n]}, langues[n]) for n in a_dire if temoins[n]], fin(1), dire)
+    dits = {}
+    if any(temoins.values()):
+        with ouvrir() as grand:
+            dits = grand.tous([(n, articles[n] | {"temoin": temoins[n]}, langues[n]) for n in a_dire if temoins[n]], fin(1), dire)
     sortie = []
     for n, a in enumerate(articles):
         # Le petit n'a pas eu le temps de répondre : le pays attend la prochaine mise à jour, sans réponse.
@@ -243,11 +250,12 @@ def principal() -> int:
     p.add_argument("--temoin", required=True)
     p.add_argument("--minutes", type=float, default=40)
     p.add_argument("--cases", type=int, default=4)
+    p.add_argument("--sans-traduire", action="store_true", help="les votes seulement, quand les machines de traduction manquent")
     p.add_argument("--plus", default="", help="réglages de plus pour le serveur, par exemple « -ngl 99 » avec une carte graphique")
     o = p.parse_args()
     articles = [json.loads(x) for x in pathlib.Path(o.entree).read_text(encoding="utf-8").splitlines() if x.strip()]
     depart, plus = time.time(), tuple(o.plus.split())
-    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge())
+    lignes = verser(articles, lambda: Modele(o.serveur, o.modele, o.cases, plus=plus), lambda: Modele(o.serveur, o.temoin, o.cases, plus=plus), o.minutes, juge1.Juge(), not o.sans_traduire)
     pathlib.Path(o.sortie).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in lignes), encoding="utf-8", newline="\n")
     raisons = collections.Counter(r for x in lignes for r in x["r"].values())
     votes = [y for x in lignes for y in x.get("v", {}).values()]

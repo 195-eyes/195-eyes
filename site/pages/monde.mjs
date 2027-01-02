@@ -25,9 +25,9 @@ export function accueil(site, l) {
     seo: 'aujourdhui', vars: { lus: Object.keys(site.lus).length },
     donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: l, description: t('commun.slogan') }],
     corps: {
-      accueil: true, regardes: regardes(site, l, 12), sujets: duJour(site, l), pays: parNom(site, l),
+      accueil: true, enCours: site.enCours, regardes: regardes(site, l, 12), sujets: duJour(site, l), pays: parNom(site, l),
       // Ici, un œil ouvert veut dire : ailleurs, on parle de ce pays. Un pays encore en vérification n'a pas un œil fermé, il attend.
-      mur: mur(site, l, Object.fromEntries(Object.entries(site.vues).filter(([, v]) => v.n).map(([c, v]) => [c, v.n]))).map((y) => (site.vues[y.code]?.attente ? { ...y, etat: 'vide', dit: t('commun.etats.verification') } : y)),
+      mur: mur(site, l, Object.fromEntries(Object.entries(site.vues).filter(([, v]) => v.n).map(([c, v]) => [c, v.n]))).map((y) => (site.vues[y.code]?.attente ? { ...y, etat: 'vide', dit: t('commun.oeil.attente', formes(site, l, y.code, '2')) } : y)),
     },
   });
 }
@@ -88,7 +88,7 @@ export function donnees(site, l, jours) {
   const vus = {}; const pasTrop = ([a, b]) => { if ((vus[a] ?? 0) >= 2 || (vus[b] ?? 0) >= 2) return false; vus[a] = (vus[a] ?? 0) + 1; vus[b] = (vus[b] ?? 0) + 1; return true; };
   const part = (a, b) => site.vues[b]?.parlent?.[a]?.part ?? 0;
   // Un regard n'est « non rendu » que si le compte du premier pays est prêt : sinon, on ne sait pas.
-  const nonRendus = parts.filter(([a, b, p]) => p >= 0.002 && site.vues[a] && !site.vues[a].attente && part(b, a) < p / 10)
+  const nonRendus = parts.filter(([a, b, p]) => p >= 0.002 && site.vues[a] && !site.vues[a].attente && site.vues[a].reste[b] === undefined && part(b, a) < p / 10)
     .sort((x, y) => y[2] - x[2] || (x[0] + x[1] < y[0] + y[1] ? -1 : 1)).filter(pasTrop).slice(0, 20)
     .map(([a, b, p]) => ({ code: a, vers: b, u: `${site.adresse('aujourdhui', l, b)}#${a}`, phrase: t('donnees.non_rendus.ligne', { ...formes(site, l, b), ...formes(site, l, a, '2'), part: t.part(part(b, a)), part2: t.part(p) }) }));
   const monte = Object.entries(site.vues).flatMap(([c, v]) => (v.change ?? []).map((x) => ({ code: c, nom: nom(c), fois: x.fois, u: site.adresse('aujourdhui', l, c), ...changement(site, l, x, c) }))).sort((a, b) => b.fois - a.fois || (a.code < b.code ? -1 : 1)).slice(0, 20);
@@ -102,7 +102,7 @@ export function donnees(site, l, jours) {
       distribution: fichiers.slice(0, 1).flatMap((x) => [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: SITE + x.csv }, { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: SITE + x.json }]),
     }],
     corps: {
-      regardes: regardes(site, l, 220).map((x) => ({ ...x, medias: site.lus[x.code]?.medias ?? 0 })), nonRendus, monte, fichiers, matrice: '/d/matrice.json', licence: riche(site, l, t('donnees.telecharger.licence')),
+      regardes: regardes(site, l, 220).map((x) => ({ ...x, medias: site.lus[x.code]?.medias ?? 0 })), nonRendus, monte, recul: site.recul, enCours: site.enCours, fichiers, matrice: '/d/matrice.json', licence: riche(site, l, t('donnees.telecharger.licence')),
       citation: fichiers[0] && t('donnees.telecharger.citation', { date: fichiers[0].date, adresse: SITE + site.adresse('donnees', l) }),
       mode: { titre: titreMode, regles: Object.values(regles).map((s) => phraser(site, l, s, v)).filter(Boolean).map((s) => riche(site, l, s)) },
     },

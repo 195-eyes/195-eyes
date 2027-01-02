@@ -117,7 +117,8 @@
    "ouvert": "{Presse2} parle {du_pays}",
    "ferme": "{nom2} : rien trouvé de sûr aujourd’hui",
    "vide": "{nom2} : aucun journal lu",
-   "echec": "{nom2} : presse impossible à lire cette fois"
+   "echec": "{nom2} : presse impossible à lire cette fois",
+   "attente": "{nom2} : nous vérifions encore"
   },
   "etats": {
    "rien_sur": "Nous n’avons rien trouvé de sûr aujourd’hui.",
@@ -126,6 +127,7 @@
    "aucun_journal_detail": "Nos sources n’en donnent aucun que nous puissions lire.",
    "lecture_echouee": "Nous n’avons pas pu lire la presse de ce pays ou territoire cette fois.",
    "lecture_echouee_detail": "Nous réessaierons à la prochaine mise à jour.",
+   "en_cours": "Nous n’avons pas fini de relire les titres de cette mise à jour. Ces chiffres peuvent encore monter.",
    "verification": "Nous vérifions encore nos sources sur ce pays ou territoire.",
    "verification_detail": "Tant que ce travail n’est pas fini, nous ne montrons aucun titre qui parle de lui.",
    "sans_traduction": "{Presse2} parle {du_pays}, mais ses titres attendent une traduction sûre.",
@@ -176,7 +178,7 @@
    "glisser": "Faites glisser pour voir les autres pays.",
    "ouvert": "Œil ouvert : sa presse parle {du_pays}.",
    "ferme": "Œil fermé : nous n’avons rien trouvé de sûr aujourd’hui.",
-   "vide": "Place vide : nous n’y lisons aucun journal, ou la lecture a échoué.",
+   "vide": "Place vide : nous n’y lisons aucun journal, la lecture a échoué, ou nous vérifions encore.",
    "liste": "Tous les pays, en liste"
   },
   "fiche": {
@@ -304,7 +306,7 @@
   "part": "{part} de ses articles",
   "courbe": "Les trente derniers jours",
   "courbe_legende": "Combien de pays parlent {du_pays}, jour par jour",
-  "courbe_manque": "Jour sans relevé",
+  "courbe_manque": "Jour sans relevé complet",
   "medias": "Ses grands médias",
   "medias_note": "Un choix parmi les médias reconnus que nous lisons. Ce n’est pas un classement.",
   "medias_ouvrir": "Ouvrir le site du média {media}",
@@ -403,6 +405,7 @@
    "regards": "`regards` : pour chaque pays dont on parle, puis pour chaque pays qui en parle, le nombre d’articles, le nombre de médias, et les articles à part (sport, culture, voyages, faits divers).",
    "sujets": "`sujets` : pour chaque sujet, le nombre d’articles par pays. Le sujet est désigné par son numéro dans [Wikidata](wikidata).",
    "absent": "Un pays absent de `lus` est un pays dont nous n’avons lu aucun journal ce jour-là. Ce n’est pas un zéro.",
+   "reste": "`reste`, dans le fichier JSON : pour chaque pays, les presses dont les titres attendaient encore leur relecture. Elles manquent dans les deux fichiers, et ce ne sont pas des zéros.",
    "part": "Pour retrouver une part : les articles de `regards`, divisés par les articles de `lus` du pays qui parle.",
    "methode": "Les règles de calcul sont dans la [méthode](methode)."
   }
@@ -503,14 +506,14 @@
   "decision": {
    "titre": "Comment le site décide qu’un titre parle d’un pays",
    "p1": "Un mot ne suffit pas. En anglais, « Georgia » est un pays et aussi un État américain. « Jordan » est un pays et aussi un prénom.",
-   "p2": "Trois programmes lisent donc les titres. Le premier connaît les noms, les villes, les institutions et les pièges de chaque pays. Le deuxième juge le sens de la phrase. Le troisième relit les titres que nous voulons montrer. Quand l’un d’eux hésite, un quatrième tranche. Au premier non, le titre est écarté.",
+   "p2": "Trois programmes lisent donc les titres. Le premier connaît les noms, les villes, les institutions et les pièges de chaque pays. Le deuxième juge le sens de la phrase. Le troisième relit les titres que nous voulons montrer. Quand l’un d’eux hésite, un quatrième tranche. Au premier non, le titre est écarté. Un titre qui les a fait hésiter est compté, mais il n’est pas montré sur la page de ce pays.",
    "p3": "Le sport, la culture, les voyages et les faits divers sont comptés à part. Ils n’ouvrent pas d’œil."
   },
   "yeux": {
    "titre": "Ce que veut dire chaque œil",
    "ouvert": "Ouvert : depuis vingt-quatre heures, au moins deux médias de ce pays ou territoire, dont un reconnu, ont publié un article dont votre pays est un vrai sujet. Si nous n’en lisons qu’un, il suffit, à condition d’être reconnu.",
    "ferme": "Fermé : nous n’avons rien trouvé de sûr aujourd’hui. Un article a pu nous échapper.",
-   "vide": "Place vide : nous n’y lisons aucun journal, ou la lecture a échoué.",
+   "vide": "Place vide : nous n’y lisons aucun journal, la lecture a échoué, ou nous vérifions encore.",
    "preuve": "Chaque chiffre s’ouvre : vous voyez les articles des médias reconnus, et le nombre des autres."
   },
   "traduction": {
@@ -560,7 +563,7 @@
    "p1": "Pour chaque titre et chaque pays, il y a trois réponses : oui, à part, non. « À part » réunit le sport, la culture, les voyages et les faits divers sans portée nationale.",
    "p2": "Le premier juge applique un dossier par pays : ses noms, ses habitants, ses villes, ses institutions, ses dirigeants et ses pièges, dans de nombreuses langues. Les noms viennent de [Wikidata](wikidata) et de CLDR, et la liste des pièges a été écrite pour ce site.",
    "p3": "Le deuxième juge est un modèle libre, {modele_juge}, entraîné sur des titres étiquetés. Il lit le titre et le résumé, et dit s’ils parlent vraiment du pays. Le troisième, {modele_temoin}, relit les titres choisis pour être montrés. S’il dit non, le titre est écarté. Quand l’un de ces deux-là hésite, le modèle qui traduit, {modele_traduction}, tranche.",
-   "p4": "Un titre compte si les deux premiers juges disent oui, et s’il n’a pas été refusé à la relecture. Il est montré si le troisième en est sûr, ou si le modèle qui traduit a tranché pour. Un œil ne s’ouvre que si au moins un article d’un média reconnu a été confirmé ainsi."
+   "p4": "Un titre compte si les deux premiers juges disent oui, et s’il n’a pas été refusé à la relecture. Il est montré si le deuxième et le troisième en sont très sûrs. S’ils ont hésité, puis qu’un quatrième a dit oui, il est compté, mais pas montré. C’est aussi le cas d’un titre trop long, ou d’une langue que nous traduisons mal. Un œil ne s’ouvre que si un titre très sûr d’un média reconnu a été confirmé, ou deux titres de deux médias reconnus."
   },
   "examens": {
    "titre": "L’examen de chaque pays",

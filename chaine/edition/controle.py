@@ -40,7 +40,7 @@ def tirer(f: editer.Fenetre, c: dict, jour: str) -> list[dict]:
     parlent, _ = editer.regards(f)
     reprises, hasard, montres = editer.depeches(f), random.Random(jour), {}  # noqa: S311 — un tirage, pas un secret
     for pays, par in editer.ouverts(f, parlent).items():
-        xs = [a for de in par.values() for a in [a for a in editer.ranger_titres(de, pays, reprises) if editer.confirme(f, a, pays) and editer.montrable(f, a)][:editer.MONTRES]]
+        xs = [a for de in par.values() for a in [a for a in editer.ranger_titres(de, pays, reprises) if editer.se_montre(f, a, pays) and editer.montrable(f, a)][:editer.MONTRES]]
         if xs and c["pays"].get(pays, {}).get("le", "") <= limite:
             montres[pays] = xs
     tour = sorted(montres, key=lambda p: (c["pays"].get(p, {}).get("le", ""), hasard.random()))[:PAR_JOUR]

@@ -117,7 +117,8 @@
    "ouvert": "{Presse2} habla {du_pays}",
    "ferme": "{nom2}: hoy no hemos encontrado nada con certeza",
    "vide": "{nom2}: no leemos ningún periódico",
-   "echec": "{nom2}: esta vez no hemos podido leer la prensa"
+   "echec": "{nom2}: esta vez no hemos podido leer la prensa",
+   "attente": "{nom2}: todavía lo estamos comprobando"
   },
   "etats": {
    "rien_sur": "Hoy no hemos encontrado nada que podamos dar por seguro.",
@@ -126,6 +127,7 @@
    "aucun_journal_detail": "Nuestras fuentes no nos dan ninguno que podamos leer.",
    "lecture_echouee": "Esta vez no hemos podido leer la prensa de este país o territorio.",
    "lecture_echouee_detail": "Lo intentaremos de nuevo en la próxima actualización.",
+   "en_cours": "No hemos terminado de revisar los titulares de esta actualización. Estas cifras aún pueden subir.",
    "verification": "Todavía estamos comprobando nuestras fuentes sobre este país o territorio.",
    "verification_detail": "Mientras no terminemos, no mostraremos ningún titular que hable de él.",
    "sans_traduction": "{Presse2} habla {du_pays}, pero sus titulares esperan una traducción fiable.",
@@ -176,7 +178,7 @@
    "glisser": "Deslice para ver los demás países.",
    "ouvert": "Ojo abierto: la prensa de ese lugar habla {du_pays}.",
    "ferme": "Ojo cerrado: hoy no hemos encontrado nada que podamos dar por seguro.",
-   "vide": "Espacio vacío: no leemos ningún periódico de allí, o la lectura ha fallado.",
+   "vide": "Espacio vacío: no leemos ningún periódico de allí, la lectura ha fallado o todavía lo estamos comprobando.",
    "liste": "Todos los países, en una lista"
   },
   "fiche": {
@@ -304,7 +306,7 @@
   "part": "{part} de sus artículos",
   "courbe": "Los últimos treinta días",
   "courbe_legende": "Cuántos países hablan {du_pays}, día a día",
-  "courbe_manque": "Día sin datos",
+  "courbe_manque": "Día sin datos completos",
   "medias": "Los grandes medios",
   "medias_note": "Una selección de los medios reconocidos que leemos. No es una clasificación.",
   "medias_ouvrir": "Abrir el sitio web de {media}",
@@ -403,6 +405,7 @@
    "regards": "`regards` (miradas): para cada país del que se habla y, luego, para cada país que habla de él, el número de artículos, el número de medios y los artículos que van aparte (deportes, cultura, viajes, sucesos).",
    "sujets": "`sujets` (temas): para cada tema, el número de artículos por país. El tema se escribe con su número en [Wikidata](wikidata).",
    "absent": "Un país que no aparece en `lus` es un país del que ese día no leímos ningún periódico. No es un cero.",
+   "reste": "`reste`, en el archivo JSON: para cada país, las prensas cuyos titulares aún esperaban su relectura. Faltan en los dos archivos, y no son ceros.",
    "part": "Para obtener un porcentaje: los artículos de `regards`, divididos entre los artículos de `lus` del país que habla.",
    "methode": "Las reglas de cálculo están en la [metodología](methode)."
   }
@@ -503,14 +506,14 @@
   "decision": {
    "titre": "Cómo decide el sitio que un titular habla de un país",
    "p1": "Una palabra no basta. “Georgia” es un país y también un estado de Estados Unidos. “Granada” es un país y también una ciudad de España.",
-   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Cuando uno de ellos duda, decide un cuarto. Al primer no, el titular se descarta.",
+   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Cuando uno de ellos duda, decide un cuarto. Al primer no, el titular se descarta. Un titular que los hizo dudar se cuenta, pero no se muestra en la página de ese país.",
    "p3": "Los deportes, la cultura, los viajes y los sucesos se cuentan aparte. No abren ningún ojo."
   },
   "yeux": {
    "titre": "Qué significa cada ojo",
    "ouvert": "Abierto: en las últimas veinticuatro horas, al menos dos medios de ese país o territorio, uno de ellos reconocido, han publicado un artículo que trata realmente del país que usted ha elegido. Si solo leemos uno, basta con ese, siempre que sea reconocido.",
    "ferme": "Cerrado: hoy no hemos encontrado nada que podamos dar por seguro. Puede que se nos haya escapado un artículo.",
-   "vide": "Espacio vacío: no leemos ningún periódico de allí, o la lectura ha fallado.",
+   "vide": "Espacio vacío: no leemos ningún periódico de allí, la lectura ha fallado o todavía lo estamos comprobando.",
    "preuve": "Cada cifra se puede abrir: verá los artículos de los medios reconocidos y el número de los demás."
   },
   "traduction": {
@@ -560,7 +563,7 @@
    "p1": "Para cada titular y cada país hay tres respuestas: sí, aparte, no. “Aparte” reúne los deportes, la cultura, los viajes y los sucesos sin alcance nacional.",
    "p2": "El primer juez aplica un expediente por país: sus nombres, sus habitantes, sus ciudades, sus instituciones, sus dirigentes y sus posibles confusiones, en muchos idiomas. Los nombres vienen de [Wikidata](wikidata) y de CLDR, y la lista de confusiones se escribió para este sitio.",
    "p3": "El segundo juez es un modelo libre, {modele_juge}, entrenado con titulares etiquetados. Lee el titular y el resumen, y dice si hablan realmente del país. El tercero, {modele_temoin}, vuelve a leer los titulares elegidos para mostrarse. Si dice que no, el titular se descarta. Cuando uno de estos dos duda, decide el modelo que traduce, {modele_traduction}.",
-   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si no ha sido rechazado en la relectura. Se muestra si el tercero está seguro, o si el modelo que traduce ha decidido a favor. Un ojo solo se abre si al menos un artículo de un medio reconocido se ha confirmado así."
+   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si no ha sido rechazado en la relectura. Se muestra si el segundo y el tercero están muy seguros. Si dudaron y después un cuarto dijo que sí, se cuenta, pero no se muestra. Lo mismo ocurre con un titular demasiado largo o en un idioma que traducimos mal. Un ojo solo se abre si se ha confirmado un titular muy seguro de un medio reconocido, o dos titulares de dos medios reconocidos."
   },
   "examens": {
    "titre": "El examen de cada país",

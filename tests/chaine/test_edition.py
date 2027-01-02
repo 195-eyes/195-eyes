@@ -21,7 +21,7 @@ from registre import Media, Registre  # noqa: E402
 
 HEURE = "2026-12-31T09:00Z"
 MIDI = datetime.datetime(2026, 12, 31, 9, tzinfo=datetime.UTC)
-OUI, MOYEN, NON, A_PART = [.01, .01, .98], [.2, .2, .6], [.98, .01, .01], [.01, .98, .01]
+OUI, HESITE, MOYEN, NON, A_PART = [.01, .01, .98], [.02, .03, .95], [.2, .2, .6], [.98, .01, .01], [.01, .98, .01]
 
 
 class Medias:
@@ -215,12 +215,12 @@ class ATraduire(unittest.TestCase):
     def test_a_part_se_confirme_aussi(self):
         """Le grand modèle relit le titre « à part ». S'il refuse, le titre ne compte plus, et le suivant est demandé."""
         f, premier = fenetre(([article(n, "a1.de") for n in range(2)], A_PART)), None
-        for vote, reste in ((0.89, 1), (0.9, 1)):
+        for vote, reste in ((0.94, 1), (0.95, 1)):
             parlent, part = editer.regards(f, {})
             x, = editer.a_traduire(f, parlent, part, editer.depeches(f))
             self.assertEqual((x["pour"], x["part"]), ([], ["FR"]))
             self.assertNotEqual(x["id"], premier)
-            f.recevoir([{"id": x["id"], "w": {"FR": vote}, "q": 0, "t": dict.fromkeys(editer.LANGUES, "Une traduction") if vote >= .9 else {}, "r": {}}])
+            f.recevoir([{"id": x["id"], "w": {"FR": vote}, "q": 0, "t": dict.fromkeys(editer.LANGUES, "Une traduction") if vote >= .95 else {}, "r": {}}])
             _, part = editer.regards(f, {})
             self.assertEqual(len(part["FR"]["DE"]), reste)
             premier = x["id"]
@@ -268,7 +268,81 @@ class ATraduire(unittest.TestCase):
         self.assertEqual((x.get("net"), x.get("q"), y.get("net"), y.get("q")), (["FR"], 0, None, None))
         # Un pays où l'on a constaté des erreurs : le grand y relit tout.
         with mock.patch.object(editer, "crans", return_value={"FR": 1}):
-            self.assertEqual([z.get("net") for z in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))], [None, None])
+            self.assertEqual([(z.get("net"), z.get("haut")) for z in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))], [(["FR"], ["FR"]), (None, ["FR"])])
+
+    def test_deux_niveaux_montrer_et_compter(self):
+        """Un titre qui a fait hésiter compte, à condition qu'un autre média dise pareil. Il ne se montre pas, et ne se redemande pas."""
+        xs = [article(1, "a1.de"), article(2, "a2.de"), article(3, "a1.de")]
+        f = fenetre((xs, OUI))
+        i, j, k = (editer.identite(x) for x in xs)
+        f.prives = {i: 0, j: 0, k: 0}
+        for tiers, oeil, montre in (({i: .999}, False, False), ({i: .999, k: .999}, False, False), ({i: .999, j: .996}, True, False), ({i: 1.0}, True, True)):
+            f.tiers = {f"{n} FR": v for n, v in tiers.items()}
+            with self.subTest(str(list(tiers.values()))):
+                parlent, part = editer.regards(f, {})
+                self.assertEqual((bool(editer.ouverts(f, parlent)), editer.se_montre(f, xs[0], "FR")), (oeil, montre))
+                demandes = {x["id"]: x["pour"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))}
+                self.assertEqual(i in demandes, montre)  # pour sa traduction
+                self.assertTrue(all(demandes[n] == ["FR"] for n in (j, k) if f"{n} FR" not in f.tiers))
+
+    def finir(self, *xs, note=.999):
+        """Répond toujours pareil, jusqu'à ce que plus rien ne soit demandé."""
+        f = fenetre((list(xs), OUI))
+        for _ in range(20):
+            parlent, part = editer.regards(f, {})
+            demandes = [x for x in editer.a_traduire(f, parlent, part, editer.depeches(f)) if x["pour"]]
+            if not demandes:
+                vus = editer.ouverts(f, parlent)
+                return sorted(vus.get("FR", ())), editer.en_suspens(f, parlent, vus)
+            f.recevoir([{"id": x["id"], "v": dict.fromkeys(x["pour"], note), "q": 0, "t": {}, "r": {}} for x in demandes])
+        self.fail("les questions ne finissent pas")
+
+    def test_un_pays_n_attend_jamais_sans_fin(self):
+        """Tout est relu : l'œil est ouvert, ou il est fermé. Il n'attend plus."""
+        a1, long = article(1, "a1.de"), article(2, "a2.de") | {"ti": "Un titre " + "bien trop long " * 20}
+        meme = [article(1, s, "Le port de Marseille rouvre après trois jours de grève") for s in ("a1.de", "a2.de")]
+        for nom, xs, oeil in (("un média non reconnu", [a1, article(2, "a2.de", r=0)], []), ("un seul média", [a1, article(2, "a1.de")], []), ("la même dépêche", meme, ["DE"]), ("un titre trop long", [a1, long], ["DE"])):
+            with self.subTest(nom):
+                self.assertEqual(self.finir(*xs), (oeil, {}))
+
+    def test_pendant_un_silence_les_autres_titres_sont_demandes_aussi(self):
+        """Ceux qui visent le vote ouvrent l'œil, mais ne seront plus là : les autres doivent pouvoir l'ouvrir seuls."""
+        f = fenetre(([article(n, s, e=1) for n, s in ((1, "a1.de"), (2, "a2.de"))] + [article(3, "a3.de"), article(4, "a4.de")], HESITE))
+        for n, s in ((1, "a1.de"), (2, "a2.de")):
+            f.tiers[f"{editer.identite(article(n, s))} FR"] = .999
+        demandes = {x["id"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if x["pour"]}
+        self.assertEqual(demandes, {editer.identite(article(n, s)) for n, s in ((3, "a3.de"), (4, "a4.de"))})
+
+    def test_une_vieille_reponse_se_redemande(self):
+        with tempfile.TemporaryDirectory() as d:
+            f, c = editer.Fenetre(), pathlib.Path(d) / "e.gz"
+            f.tiers = {"a FR": 1.0, "b FR": .2}
+            f.garder(c)
+            self.assertEqual(editer.Fenetre.relire(c).tiers, f.tiers)
+            with mock.patch.object(editer, "REGLE", editer.REGLE + 1):
+                self.assertEqual(editer.Fenetre.relire(c).tiers, {"b FR": .2})
+
+    def test_un_pays_sans_rien_de_confirme_passe_devant(self):
+        f = fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)] + [article(n, s, pays=("BR",)) for s in ("a1.jp", "a2.jp") for n in (5, 6)], OUI), ([article(n, s) for s in ("a1.jp", "a2.jp") for n in (7, 8)], OUI))
+        f.tiers = {f"{editer.identite(article(n, s))} FR": 1.0 for s in ("a1.de", "a2.de") for n in range(2)}
+        demandes = [x["pour"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if x["pour"]]
+        self.assertEqual((demandes[0], ["FR"] in demandes), (["BR"], True))
+
+    def test_pendant_un_silence_un_titre_ordinaire_est_toujours_demande(self):
+        votes = [article(n, s, e=1) for s in ("a1.de", "a2.de") for n in range(5)]
+        f = fenetre(([*votes, article(9, "a3.de", heure="2026-12-31T08:30Z")], OUI))
+        for x in votes:
+            i = editer.identite(x)
+            f.tiers[f"{i} FR"], f.prives[i], f.traductions[i] = 1.0, 0, {"t": dict.fromkeys(editer.LANGUES, "x"), "r": {}}
+        self.assertIn(editer.identite(article(9, "a3.de")), [x["id"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if x["pour"]])
+
+    def test_un_titre_cache_compte_encore_pour_un_autre_pays(self):
+        """Il expose quelqu'un : jamais montré ni traduit. Mais le regard sur le Japon attend sa relecture."""
+        f = fenetre(([article(1, "a1.de", pays=("FR", "JP")), article(2, "a2.de", pays=("FR", "JP"))], OUI))
+        for n in (1, 2):
+            i = editer.identite(article(n, f"a{n}.de"))
+            f.tiers[f"{i} FR"], f.prives[i] = 1.0, 1
+        self.assertEqual([(x["pour"], x["vers"], x["q"]) for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))], [(["JP"], [], 1)] * 2)
 
     def test_la_reponse_du_petit_attend_le_grand(self):
         """Elle se garde, revient avec le titre, puis s'en va quand le grand a tranché."""
@@ -309,8 +383,8 @@ class Assembler(unittest.TestCase):
         v = e["vues"]["FR"]
         self.assertEqual((e["format"], e["prochaine"], v["n"], sorted(v["parlent"])), (1, "2026-12-31T12:00Z", 2, ["DE", "JP"]))
         self.assertEqual((v["parlent"]["DE"]["articles"], v["parlent"]["DE"]["medias"], v["parlent"]["DE"]["reconnus"], v["parlent"]["DE"]["part"]), (9, 3, 2, 1.0))
-        self.assertEqual(v["apart"]["n"], 1)
-        self.assertEqual(e["vues"]["BR"], {"n": 0, "parlent": {}, "cinq": dict.fromkeys(assembler.LANGUES, []), "change": []})
+        self.assertEqual(v["apart"]["n"], 4)  # des articles, comme la page le dit
+        self.assertEqual(e["vues"]["BR"], {"n": 0, "parlent": {}, "cinq": dict.fromkeys(assembler.LANGUES, []), "change": [], "trouves": 0})
         for p, x in v["parlent"].items():  # la preuve retombe toujours sur le chiffre
             self.assertEqual(len(preuves["FR"][p]["liste"]) + preuves["FR"][p]["autres"]["articles"], x["articles"])
         self.assertEqual(len({t["id"] for t in e["titres"]}), len(e["titres"]))
@@ -326,6 +400,46 @@ class Assembler(unittest.TestCase):
         self.assertNotIn("https://a1.de/0", [t["u"] for t in e["titres"]])
         self.assertEqual(e["vues"]["FR"]["parlent"]["DE"]["articles"], 4)
         self.assertEqual(len(preuves["FR"]["DE"]["liste"]), 4)
+
+    def test_pas_encore_relu_n_est_jamais_rien(self):
+        """Aucun titre relu sur la France : « nous vérifions encore ». Une presse relue, une autre non : « au moins »."""
+        f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de", "a1.jp", "a2.jp") for n in range(2)], OUI)))
+        tiers, f.tiers = f.tiers, {}
+        e, preuves = self.edition(f)
+        self.assertEqual((e["vues"]["FR"], "FR" in preuves, "n" in e["vues"]["BR"]), ({"attente": True, "trouves": 8, "reste": {"DE": 1.0, "JP": 1.0}}, False, True))
+        f.tiers = {k: v for k, v in tiers.items() if k in {f"{editer.identite(article(n, s))} FR" for s in ("a1.de", "a2.de") for n in range(2)}}
+        e, _ = self.edition(f)
+        v = e["vues"]["FR"]
+        self.assertEqual((v["n"], v["reste"], v["trouves"], e["au_moins"]), (1, {"JP": 1.0}, 8, True))
+        self.assertEqual(assembler.Edition(f, HEURE).comptes["reste"], {"FR": ["JP"]})
+        # Un jour passé ne sert de comparaison que s'il dit lui-même qu'il est complet, et seulement pour les pays où il l'est.
+        plein = {"regards": {"FR": {d: [9, 3, 0] for d in ("DE", "JP")}, "BR": {f"X{n}": [1, 1, 0] for n in range(20)}}, "reste": {"IE": ["DE"]}}
+        self.assertEqual([assembler.relus(j) for j in (None, plein, plein | {"reste": {"IE": list("ABCDEFGHI")}}, {"regards": plein["regards"]})], [False, True, False, False])
+        self.assertEqual([assembler.compte(c, plein) for c in ("FR", "IE", "KE")], [2, None, 0])
+
+    def test_a_part_pas_encore_relu_n_est_pas_rien(self):
+        xs = [article(n, s) for s in ("a1.de", "a1.jp") for n in range(3)]
+        f = fenetre((xs, A_PART), ([article(9, "a1.de"), article(9, "a2.de")], OUI))
+        for n in ("a1.de", "a2.de"):
+            f.tiers[f"{editer.identite(article(9, n))} FR"] = 1.0
+        self.assertEqual(self.edition(f)[0]["vues"]["FR"]["apart"], {"attente": True})
+        for n in range(3):  # la presse allemande est relue, la japonaise attend : elle ne compte pas encore
+            f.cotes[f"{editer.identite(article(n, 'a1.de'))} FR"], f.prives[editer.identite(article(n, "a1.de"))] = 1.0, 0
+        self.assertEqual(self.edition(f)[0]["vues"]["FR"]["apart"]["n"], 3)
+
+    def test_un_titre_retire_ne_fait_attendre_personne(self):
+        f = fenetre(([article(n, "a1.de") for n in range(2)] + [article(3, "b1.de")], OUI))
+        with mock.patch.object(editer, "retraits", return_value=frozenset(editer.identite(article(n, "a1.de")) for n in range(2))):
+            self.assertEqual(self.edition(f)[0]["vues"]["FR"]["n"], 0)
+
+    def test_une_langue_mal_traduite_se_compte_sans_se_montrer(self):
+        f = fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI))
+        with mock.patch.object(editer, "langues_sures", return_value=frozenset({"fr"})):
+            demandes = editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))
+            self.assertEqual([(x["pour"], x["vers"]) for x in demandes], [(["FR"], [])] * len(demandes))
+            self.assertTrue(demandes)
+            e, _ = self.edition(confirmer(f))
+        self.assertEqual((e["vues"]["FR"]["n"], e["vues"]["FR"]["parlent"]["DE"]["t"], e["titres"]), (1, [], []))
 
     def test_un_titre_qui_expose_quelqu_un_compte_sans_se_montrer(self):
         xs = [article(n, s) for s in ("a1.de", "a2.de") for n in range(2)]
@@ -381,10 +495,10 @@ class Assembler(unittest.TestCase):
     def test_les_comptages_ne_contiennent_aucun_titre(self):
         f = confirmer(fenetre(([article(n, s, k=["Q1"]) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))
         c = assembler.Edition(f, HEURE).comptes
-        self.assertEqual(c, {"lus": {"DE": [4, 2]}, "regards": {"FR": {"DE": [4, 2, 0]}}, "sujets": {"Q1": {"DE": 4}}, "vote": 0})
+        self.assertEqual(c, {"lus": {"DE": [4, 2]}, "regards": {"FR": {"DE": [4, 2, 0]}}, "reste": {}, "sujets": {"Q1": {"DE": 4}}, "vote": 0})
 
     def test_ce_qui_change(self):
-        jour = {"lus": {"DE": [1000, 20]}, "regards": {"FR": {"DE": [4, 3, 0]}}}
+        jour = {"lus": {"DE": [1000, 20]}, "regards": {"FR": {"DE": [4, 3, 0]}}, "reste": {}}
         xs = [article(n, f"a{n % 6}.de", k=["Q5"]) for n in range(20)]
         change = lambda ici, passe, medias=20: assembler.ce_qui_change("FR", {"DE": ici}, {"DE": [1000, medias]}, passe)  # noqa: E731
         self.assertEqual(change(xs, [jour] * 30), [{"de": "DE", "fois": 5.0, "sens": "plus", "articles": 20, "medias": 6, "sujet": "Q5"}])
@@ -394,6 +508,9 @@ class Assembler(unittest.TestCase):
         self.assertEqual(change(xs, [jour] * 29 + [jour | {"regards": {"FR": {"DE": [30, 9, 0]}}}]), [])  # déjà vu ce mois-ci
         beaucoup = jour | {"regards": {"FR": {"DE": [40, 9, 0]}}}
         self.assertEqual([(x["sens"], x["fois"]) for x in change(xs[:8], [beaucoup] * 30)], [("moins", 5.0)])
+        trouee = [jour] * 15 + [jour | {"regards": {"FR": {}}, "reste": {"FR": ["DE"]}}] * 15  # ces jours-là, on ne savait pas : ils ne valent pas zéro
+        self.assertEqual(change(xs[:8], trouee), [])
+        self.assertEqual(assembler.ce_qui_change("FR", {}, {"DE": [1000, 20]}, [beaucoup] * 30, {"DE"}), [])  # pas encore relue n'est pas muette
         self.assertEqual(change(xs[:8], [beaucoup] * 30, medias=4), [])
 
     def test_un_pays_lu_d_habitude_et_muet_aujourd_hui(self):
@@ -434,7 +551,7 @@ class Garde(unittest.TestCase):
 
     def edition(self, heure, n, titre, articles=40):
         t = [{"id": titre, "u": f"https://a1.de/{titre}"}]
-        return {"heure": heure, "titres": t, "lus": {"DE": {}, "JP": {}}, "vues": {"FR": {"n": n, "parlent": {"DE": {"t": [0], "articles": articles}}, "cinq": {"fr": [0]}, "change": []}, "JP": {"n": 0, "parlent": {}, "cinq": {"fr": []}, "change": []}}}
+        return {"heure": heure, "titres": t, "lus": {"DE": {}, "JP": {}}, "vues": {"FR": {"n": n, "trouves": articles, "parlent": {"DE": {"t": [0], "articles": articles}}, "cinq": {"fr": [0]}, "change": []}, "JP": {"n": 0, "parlent": {}, "cinq": {"fr": []}, "change": []}}}
 
     def test_une_source_se_compare_a_elle_meme(self):
         self.assertEqual([garde.source(*x) for x in ((0, [9, 9, 9]), (4, [9, 9, 9]), (5, [9, 9, 9]), (1, [9]))], ["absent", "partiel", "ok", "ok"])
@@ -444,6 +561,8 @@ class Garde(unittest.TestCase):
         self.assertEqual(garde.emballes(apres, avant, {"FR": 5}), [])
         self.assertEqual(garde.emballes(apres, avant, {"FR": 4}), ["FR"])
         self.assertEqual(garde.emballes(self.edition(HEURE, 9, "bb", 29), avant, {}), [])
+        del avant["vues"]["FR"]["trouves"]
+        self.assertEqual(garde.emballes(apres, avant, {"FR": 0}), [], "sans compte comparable, rien ne dit que c'est un élan")
 
     def test_un_pays_qui_s_emballe_garde_sa_vue_avec_son_heure(self):
         avant, apres, preuves = self.edition("2026-12-31T06:00Z", 1, "aa"), self.edition(HEURE, 9, "bb"), {"FR": {"DE": "neuve"}}
@@ -452,6 +571,13 @@ class Garde(unittest.TestCase):
         self.assertEqual((apres["vues"]["FR"]["n"], apres["vues"]["FR"]["heure"], preuves["FR"]["DE"]), (1, "2026-12-31T06:00Z", "ancienne"))
         self.assertEqual([t["id"] for t in apres["titres"]], ["aa"])
         self.assertEqual((apres["vues"]["FR"]["cinq"], apres["vues"]["FR"]["parlent"]["DE"]["t"]), ({"fr": [0]}, [0]))
+
+    def test_un_pays_qui_sort_d_attente_passe_aussi_devant_le_garde_fou(self):
+        avant, apres, preuves = self.edition("2026-12-31T06:00Z", 1, "aa"), self.edition(HEURE, 9, "bb", 200), {"FR": {"DE": "neuve"}}
+        avant["vues"]["FR"] = {"attente": True, "trouves": 12, "reste": {"DE": 0.1}, "inapercu": [{"evenement": "e1", "n": 40, "articles": 0, "t": [0]}]}
+        self.assertEqual(garde.emballes(apres, avant, {"FR": 2}), ["FR"])
+        garde.garder(apres, preuves, avant, {}, ["FR"])
+        self.assertEqual((apres["vues"]["FR"], preuves), ({"attente": True, "trouves": 12, "reste": {"DE": 0.1}, "heure": "2026-12-31T06:00Z"}, {}))  # jamais les absences d'une autre édition
 
     def test_une_vue_gardee_oublie_un_pays_que_l_on_ne_lit_plus(self):
         avant, apres, preuves = self.edition("2026-12-31T06:00Z", 2, "aa"), self.edition(HEURE, 9, "bb"), {}
@@ -730,7 +856,7 @@ class Horaire(unittest.TestCase):
 
 class Menage(unittest.TestCase):
     def test_un_mois_entier_se_reduit_sans_rien_perdre(self):
-        jour = {"lus": {"DE": [10, 2]}, "regards": {"FR": {"DE": [4, 3, 1]}}, "sujets": {"Q1": {"DE": 4}}, "vote": 1}
+        jour = {"lus": {"DE": [10, 2]}, "regards": {"FR": {"DE": [4, 3, 1]}}, "reste": {"FR": ["JP"]}, "sujets": {"Q1": {"DE": 4}}, "vote": 1}
         with tempfile.TemporaryDirectory() as d:
             d = pathlib.Path(d)
             for j in ("2025-10-30", "2025-10-31", "2025-11-01", "2026-12-30"):
@@ -738,7 +864,7 @@ class Menage(unittest.TestCase):
             self.assertEqual(menage.reduire(d, "2026-12-05"), [])  # le 31 octobre 2025 n'a pas encore quatre cents jours révolus
             self.assertEqual(menage.reduire(d, "2026-12-06"), ["2025-10"])
             self.assertEqual(sorted(f.stem for f in d.iterdir()), ["2025-10", "2025-11-01", "2026-12-30"])
-            self.assertEqual(json.loads((d / "2025-10.json").read_text(encoding="utf-8")), {"jours": 2, "lus": {"DE": [20, 4]}, "regards": {"FR": {"DE": [8, 6, 2]}}, "sujets": {"Q1": {"DE": 8}}, "vote": 2})
+            self.assertEqual(json.loads((d / "2025-10.json").read_text(encoding="utf-8")), {"jours": 2, "lus": {"DE": [20, 4]}, "regards": {"FR": {"DE": [8, 6, 2]}}, "reste": {"FR": {"JP": 2}}, "sujets": {"Q1": {"DE": 8}}, "vote": 2})
             self.assertEqual(menage.reduire(d, "2026-12-06"), [])
 
 

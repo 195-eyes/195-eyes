@@ -119,7 +119,8 @@
    "ouvert": "{Presse2} fala {du_pays}",
    "ferme": "{nom2}: nada de que tenhamos certeza hoje",
    "vide": "{nom2}: nenhum jornal lido",
-   "echec": "{nom2}: não conseguimos ler a imprensa desta vez"
+   "echec": "{nom2}: não conseguimos ler a imprensa desta vez",
+   "attente": "{nom2}: ainda estamos verificando"
   },
   "etats": {
    "rien_sur": "Hoje não encontramos nada de que tenhamos certeza.",
@@ -128,6 +129,7 @@
    "aucun_journal_detail": "As nossas fontes não indicam nenhum que possamos ler.",
    "lecture_echouee": "Desta vez, não conseguimos ler a imprensa deste país ou território.",
    "lecture_echouee_detail": "Vamos tentar de novo na próxima atualização.",
+   "en_cours": "Ainda não terminamos de verificar os títulos desta atualização. Estes números ainda podem subir.",
    "verification": "As nossas fontes sobre este país ou território ainda estão em verificação.",
    "verification_detail": "Até o fim desse trabalho, não mostramos nenhum título que fale dele.",
    "sans_traduction": "{Presse2} fala {du_pays}, mas os títulos ainda esperam uma tradução confiável.",
@@ -178,7 +180,7 @@
    "glisser": "Deslize para ver os outros países.",
    "ouvert": "Olho aberto: a imprensa de lá fala {du_pays}.",
    "ferme": "Olho fechado: hoje não encontramos nada de que tenhamos certeza.",
-   "vide": "Lugar vazio: não lemos nenhum jornal de lá, ou a leitura falhou.",
+   "vide": "Lugar vazio: não lemos nenhum jornal de lá, a leitura falhou ou ainda estamos verificando.",
    "liste": "Todos os países, em lista"
   },
   "fiche": {
@@ -306,7 +308,7 @@
   "part": "{part} dos artigos lidos",
   "courbe": "Os últimos trinta dias",
   "courbe_legende": "Quantos países falam {du_pays}, dia a dia",
-  "courbe_manque": "Dia sem dados",
+  "courbe_manque": "Dia sem dados completos",
   "medias": "Os grandes meios de comunicação",
   "medias_note": "Uma seleção entre os meios de comunicação reconhecidos que lemos. Não é uma classificação.",
   "medias_ouvrir": "Abrir o site de {media}",
@@ -405,6 +407,7 @@
    "regards": "`regards` (olhares): para cada país de que se fala, e depois para cada país que fala dele, o número de artigos, o número de meios de comunicação e os artigos contados à parte (esporte, cultura, viagens, crimes e acidentes locais).",
    "sujets": "`sujets` (temas): para cada tema, o número de artigos por país. O tema é escrito com o seu número no [Wikidata](wikidata).",
    "absent": "Um país que não aparece em `lus` é um país do qual não lemos nenhum jornal naquele dia. Não é um zero.",
+   "reste": "`reste`, no arquivo JSON: para cada país, as imprensas cujos títulos ainda esperavam a releitura. Elas faltam nos dois arquivos, e não são zeros.",
    "part": "Para obter uma proporção: os artigos de `regards`, divididos pelos artigos de `lus` do país que fala.",
    "methode": "As regras de cálculo estão na página [Método](methode)."
   }
@@ -505,14 +508,14 @@
   "decision": {
    "titre": "Como o site decide que um título fala de um país",
    "p1": "Uma palavra não basta. “Geórgia” é um país e também um estado americano. “Maurício” é um país e também um nome de homem.",
-   "p2": "Por isso, três programas leem os títulos. O primeiro conhece os nomes, as cidades, as instituições e as armadilhas de cada país. O segundo julga o sentido da frase. O terceiro relê os que queremos mostrar. Quando um deles hesita, um quarto decide. Ao primeiro não, o título é descartado.",
+   "p2": "Por isso, três programas leem os títulos. O primeiro conhece os nomes, as cidades, as instituições e as armadilhas de cada país. O segundo julga o sentido da frase. O terceiro relê os que queremos mostrar. Quando um deles hesita, um quarto decide. Ao primeiro não, o título é descartado. Um título que os fez hesitar é contado, mas não aparece na página desse país.",
    "p3": "Esporte, cultura, viagens, crimes e acidentes locais são contados à parte. Eles não abrem nenhum olho."
   },
   "yeux": {
    "titre": "O que cada olho quer dizer",
    "ouvert": "Aberto: nas últimas vinte e quatro horas, pelo menos dois meios de comunicação desse país ou território, um deles reconhecido, publicaram um artigo que trata realmente do seu país. Se lemos só um, ele basta, desde que seja reconhecido.",
    "ferme": "Fechado: hoje não encontramos nada de que tenhamos certeza. Algum artigo pode ter escapado.",
-   "vide": "Lugar vazio: não lemos nenhum jornal de lá, ou a leitura falhou.",
+   "vide": "Lugar vazio: não lemos nenhum jornal de lá, a leitura falhou ou ainda estamos verificando.",
    "preuve": "Cada número pode ser aberto: ele mostra os artigos dos meios de comunicação reconhecidos e a quantidade dos outros."
   },
   "traduction": {
@@ -562,7 +565,7 @@
    "p1": "Para cada título e cada país, há três respostas: sim, à parte, não. “À parte” reúne o esporte, a cultura, as viagens e os crimes e acidentes locais, sem alcance nacional.",
    "p2": "O primeiro juiz aplica uma ficha por país: os nomes, os habitantes, as cidades, as instituições, os dirigentes e as armadilhas, em muitos idiomas. Os nomes vêm do [Wikidata](wikidata) e do CLDR, e a lista das armadilhas foi escrita para este site.",
    "p3": "O segundo juiz é um modelo livre, {modele_juge}, treinado com títulos etiquetados. Ele lê o título e o resumo e diz se falam realmente do país. O terceiro, {modele_temoin}, relê os títulos escolhidos para serem mostrados. Se ele diz não, o título é descartado. Quando um desses dois hesita, quem decide é o modelo que traduz, {modele_traduction}.",
-   "p4": "Um título conta se os dois primeiros juízes dizem sim e se ele não foi recusado na releitura. Ele é mostrado se o terceiro tem certeza, ou se o modelo que traduz decidiu a favor. Um olho só se abre se pelo menos um artigo de um meio de comunicação reconhecido foi confirmado assim."
+   "p4": "Um título conta se os dois primeiros juízes dizem sim e se ele não foi recusado na releitura. Ele é mostrado se o segundo e o terceiro têm muita certeza. Se eles hesitaram e depois um quarto disse sim, ele é contado, mas não mostrado. O mesmo vale para um título longo demais ou em um idioma que traduzimos mal. Um olho só se abre se um título muito seguro de um meio de comunicação reconhecido foi confirmado, ou dois títulos de dois meios reconhecidos."
   },
   "examens": {
    "titre": "O exame de cada país",

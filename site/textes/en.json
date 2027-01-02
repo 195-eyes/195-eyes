@@ -117,7 +117,8 @@
    "ouvert": "{Presse2} is talking about {pays}",
    "ferme": "{nom2}: nothing certain today",
    "vide": "{nom2}: we read no newspaper from there",
-   "echec": "{nom2}: we could not read its press this time"
+   "echec": "{nom2}: we could not read its press this time",
+   "attente": "{nom2}: we are still checking"
   },
   "etats": {
    "rien_sur": "We found nothing we can be sure of today.",
@@ -126,6 +127,7 @@
    "aucun_journal_detail": "Our sources give us none that we are able to read.",
    "lecture_echouee": "We could not read the press of this country or territory this time.",
    "lecture_echouee_detail": "We will try again at the next update.",
+   "en_cours": "We have not finished checking the headlines of this update. These figures may still rise.",
    "verification": "We are still checking our sources on this country or territory.",
    "verification_detail": "Until that work is done, we show no headlines about it.",
    "sans_traduction": "{Presse2} is talking about {pays}, but its headlines are waiting for a translation we can trust.",
@@ -176,7 +178,7 @@
    "glisser": "Swipe to see the other countries.",
    "ouvert": "Open eye: its press is talking about {pays}.",
    "ferme": "Closed eye: we found nothing we can be sure of today.",
-   "vide": "Empty place: we read no newspaper from there, or reading it failed.",
+   "vide": "Empty place: we read no newspaper from there, reading it failed, or we are still checking.",
    "liste": "All countries, as a list"
   },
   "fiche": {
@@ -304,7 +306,7 @@
   "part": "{part} of its articles",
   "courbe": "The past thirty days",
   "courbe_legende": "How many countries talk about {pays}, day by day",
-  "courbe_manque": "Day with no figures",
+  "courbe_manque": "Day without full figures",
   "medias": "Its main outlets",
   "medias_note": "A selection from the recognised outlets we read. It is not a ranking.",
   "medias_ouvrir": "Open the website of {media}",
@@ -403,6 +405,7 @@
    "regards": "`regards` (looks): for each country talked about, then for each country talking about it, the number of articles, the number of outlets, and the articles counted separately (sport, culture, travel, local incidents).",
    "sujets": "`sujets` (topics): for each topic, the number of articles per country. The topic is written as its [Wikidata](wikidata) number.",
    "absent": "A country missing from `lus` is one from which we read no newspaper that day. It is not a zero.",
+   "reste": "`reste`, in the JSON file: for each country, the presses whose headlines were still waiting to be reread. They are missing from both files, and they are not zeros.",
    "part": "To work out a share: the articles in `regards`, divided by the articles in `lus` for the country talking.",
    "methode": "The rules behind the figures are on the [method](methode) page."
   }
@@ -503,14 +506,14 @@
   "decision": {
    "titre": "How the site decides that a headline is about a country",
    "p1": "One word is not enough. “Georgia” is a country and also a US state. “Jordan” is a country and also a first name.",
-   "p2": "So three programs read the headlines. The first knows the names, cities, institutions and traps of every country. The second judges what the sentence means. The third rereads the ones we want to show. When one of them hesitates, a fourth decides. At the first no, the headline is dropped.",
+   "p2": "So three programs read the headlines. The first knows the names, cities, institutions and traps of every country. The second judges what the sentence means. The third rereads the ones we want to show. When one of them hesitates, a fourth decides. At the first no, the headline is dropped. A headline that made them hesitate is counted, but not shown on that country’s page.",
    "p3": "Sport, culture, travel and local incidents have a count of their own. They do not open an eye."
   },
   "yeux": {
    "titre": "What each eye means",
    "ouvert": "Open: in the past twenty-four hours, at least two outlets from that country or territory, one of them recognised, have published an article genuinely about your country. If we read only one, it is enough, provided it is recognised.",
    "ferme": "Closed: we found nothing we can be sure of today. We may have missed an article.",
-   "vide": "Empty place: we read no newspaper from there, or reading it failed.",
+   "vide": "Empty place: we read no newspaper from there, reading it failed, or we are still checking.",
    "preuve": "Every figure opens up: you see the articles from recognised outlets, and how many others there are."
   },
   "traduction": {
@@ -560,7 +563,7 @@
    "p1": "For each headline and each country there are three answers: yes, separate, no. “Separate” covers sport, culture, travel and local incidents with no national reach.",
    "p2": "The first judge applies a file for each country: its names, inhabitants, cities, institutions, leaders and traps, in many languages. The names come from [Wikidata](wikidata) and CLDR, and the list of traps was written for this site.",
    "p3": "The second judge is an open model, {modele_juge}, trained on labelled headlines. It reads the headline and the summary, and says whether they are really about the country. The third, {modele_temoin}, rereads the headlines chosen for display. If it says no, the headline is dropped. When either of these two hesitates, the model that translates, {modele_traduction}, decides.",
-   "p4": "A headline is counted if the first two judges say yes and it has not been rejected on rereading. It is shown if the third is sure of it, or if the model that translates has decided in its favour. An eye opens only if at least one article from a recognised outlet has been confirmed in this way."
+   "p4": "A headline is counted if the first two judges say yes and it has not been rejected on rereading. It is shown if the second and the third are very sure of it. If they hesitated and a fourth then said yes, it is counted but not shown. The same goes for a headline that is too long, or in a language we translate poorly. An eye opens only if one very sure headline from a recognised outlet has been confirmed, or two headlines from two recognised outlets."
   },
   "examens": {
    "titre": "Each country’s exam",

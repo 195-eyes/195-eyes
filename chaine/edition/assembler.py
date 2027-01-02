@@ -13,6 +13,7 @@ import math
 import pathlib
 import statistics
 import sys
+import types
 import urllib.parse
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
@@ -62,7 +63,7 @@ def regions() -> dict[str, str]:
     return {c: r for r, cs in _json("regions.json")["regions"].items() for c in cs}
 
 
-def comptages(f: editer.Fenetre, ouverts: dict, part: dict) -> dict:
+def comptages(f: editer.Fenetre, ouverts: dict, part: dict, suspens: dict[str, set[str]] = types.MappingProxyType({})) -> dict:
     """Des nombres, jamais un titre : ce qui se garde d'un jour à l'autre, et ce que le site donne à télécharger."""
     lus = {de: [x["articles"], x["medias"]] for de, x in sorted(f.par_pays().items())}
     regards = {}
@@ -76,19 +77,20 @@ def comptages(f: editer.Fenetre, ouverts: dict, part: dict) -> dict:
         for k in a.get("k", ()):
             s = sujets.setdefault(k, {})
             s[a["de"]] = s.get(a["de"], 0) + 1
-    return {"lus": lus, "regards": regards, "sujets": {k: dict(sorted(v.items())) for k, v in sorted(sujets.items())}}
+    return {"lus": lus, "regards": regards, "reste": {p: sorted(x) for p, x in sorted(suspens.items())}, "sujets": {k: dict(sorted(v.items())) for k, v in sorted(sujets.items())}}
 
 
-def ce_qui_change(pays: str, ici: dict, lus: dict, passe: list[dict | None]) -> list[dict]:
-    """Un pays parle nettement plus, ou nettement moins, que d'habitude. Il faut trente jours de recul, ou presque, et cinq médias."""
-    jours = [j for j in passe if j]
+def ce_qui_change(pays: str, ici: dict, lus: dict, passe: list[dict | None], suspens: set[str] = frozenset()) -> list[dict]:
+    """Un pays parle nettement plus, ou nettement moins, que d'habitude. Il faut trente jours de recul, ou presque, et cinq médias.
+    « suspens » : les presses dont les titres ne sont pas encore relus. Leur silence apparent ne veut rien dire."""
+    jours = [j for j in passe if compte(pays, j) is not None]
     if len(jours) < JOURS * 0.8:
         return []
     r = []
     for de, (articles, medias) in sorted(lus.items()):
-        if de == pays or articles < 100 or medias < MEDIAS:
+        if de == pays or de in suspens or articles < 100 or medias < MEDIAS:
             continue
-        parts = [j["regards"].get(pays, {}).get(de, [0])[0] / j["lus"][de][0] for j in jours if j["lus"].get(de, [0])[0] >= 100]
+        parts = [j["regards"].get(pays, {}).get(de, [0])[0] / j["lus"][de][0] for j in jours if j["lus"].get(de, [0])[0] >= 100 and de not in j["reste"].get(pays, ())]
         if len(parts) < JOURS * 0.7:
             continue
         habitude, xs = statistics.mean(parts), ici.get(de, [])
@@ -106,6 +108,17 @@ def ce_qui_change(pays: str, ici: dict, lus: dict, passe: list[dict | None]) -> 
             ligne["sujet"] = m[0]
         sortie.append(ligne)
     return sortie
+
+
+def relus(j: dict | None) -> bool:
+    """Un jour passé dont presque tous les regards avaient été relus. Les autres ne servent pas de point de comparaison."""
+    return bool(j) and "reste" in j and sum(map(len, j["reste"].values())) * 10 <= sum(1 for par in j["regards"].values() for x in par.values() if x[0])
+
+
+def compte(pays: str, j: dict | None) -> int | None:
+    """Combien de presses parlaient de ce pays ce jour-là. Rien si trop de regards sur lui attendaient encore."""
+    n = sum(1 for x in j["regards"].get(pays, {}).values() if x[0]) if j else 0
+    return None if j is None or len(j["reste"].get(pays, ())) * 10 > n else n
 
 
 def varier(xs: list[tuple[float, dict]], combien: int, nouvelle=lambda a: a["u"]) -> list[dict]:
@@ -133,7 +146,9 @@ class Edition:
         self.parlent, self.part = editer.regards(f)
         self.ouverts = editer.ouverts(f, self.parlent)
         self.reprises, self.lus = editer.depeches(f), f.par_pays()
-        self.comptes = comptages(f, self.ouverts, self.part) | {"vote": self.visent}
+        self.suspens = editer.en_suspens(f, self.parlent, self.ouverts)
+        self.surs = [j if relus(j) else None for j in self.passe]
+        self.comptes = comptages(f, self.ouverts, self.part, self.suspens) | {"vote": self.visent}
         self.nouvelles, self.cherches = (nouvelles or {}).get("evenements", []), set((nouvelles or {}).get("cherches", ()))
         self.doute: set[str] = set()  # les pays où une absence proposée n'a pas encore eu toutes ses réponses
         self.pays_de = {u: len(e["pays"]) for e in self.nouvelles for u in e["articles"]}  # adresse → combien de pays racontent cet événement
@@ -183,23 +198,32 @@ class Edition:
         """Ce que les autres disent de ce pays, et la preuve de chaque chiffre."""
         if pays in self.attente:
             return {"attente": True}, {}
+        trouves = {"trouves": sum(map(len, self.parlent.get(pays, {}).values()))}
+        if pays in self.suspens:
+            trouves["reste"] = {de: round(len(self.parlent[pays][de]) / max(1, self.lus[de]["articles"]), 5) for de in sorted(self.suspens[pays])}
+            if pays not in self.ouverts:  # « rien trouvé » serait faux : nous n'avons pas fini de lire
+                return {"attente": True} | trouves, {}
         ici, preuves, parlent, cinq = self.ouverts.get(pays, {}), {}, {}, []
         for de, xs in sorted(ici.items()):
-            surs = [a for a in editer.ranger_titres(xs, pays, self.reprises) if editer.confirme(self.f, a, pays) and editer.montrable(self.f, a)]
+            surs = [a for a in editer.ranger_titres(xs, pays, self.reprises) if editer.se_montre(self.f, a, pays) and editer.montrable(self.f, a)]
             medias, reconnus = {a["s"] for a in xs}, [a for a in xs if a["r"]]
             parlent[de] = {"t": [self.titre(a) for a in surs[:TITRES]], "articles": len(xs), "medias": len(medias), "reconnus": len({a["s"] for a in reconnus}),
                            "part": round(len(xs) / max(1, self.lus[de]["articles"]), 5)}
             # La preuve d'un chiffre : qui, quand, et le lien. Le titre n'y est que s'il a passé tous les contrôles ; un titre retiré n'y est plus du tout.
-            preuves[de] = {"liste": [self.ligne(a, editer.montrable(self.f, a) and editer.confirme(self.f, a, pays))
+            preuves[de] = {"liste": [self.ligne(a, editer.montrable(self.f, a) and editer.se_montre(self.f, a, pays))
                                      for a in sorted(reconnus, key=lambda a: a["t"], reverse=True) if identite(a) not in editer.retraits()],
                            "autres": {"articles": len(xs) - len(reconnus), "medias": len(medias - {a["s"] for a in reconnus})}}
             for a in surs[:2]:
                 poids = math.log2(1 + min(40, self.reprises.get(a["u"], (0, 1))[1])) + 1.5 * math.log2(1 + self.pays_de.get(a["u"], 1))
                 cinq.append((round(poids, 2), a))
         a_part = [(self.reprises.get(a["u"], (0, 1))[1], a) for xs in self.part.get(pays, {}).values() for a in editer.ranger_titres(xs, pays, self.reprises, 2)[:1] if editer.montrable(self.f, a) and editer.confirme_a_part(self.f, a, pays)]
-        r = {"n": len(ici), "parlent": parlent, "cinq": {l: [self.titre(a) for a in self.les_cinq(cinq, l)] for l in LANGUES}, "change": ce_qui_change(pays, ici, self.comptes["lus"], self.passe)}
-        if a_part:
-            r["apart"] = {"n": len(self.part[pays]), "t": [self.titre(a) for a in varier(a_part, 12, self.depeche)]}
+        r = {"n": len(ici), "parlent": parlent, "cinq": {l: [self.titre(a) for a in self.les_cinq(cinq, l)] for l in LANGUES}, "change": ce_qui_change(pays, ici, self.comptes["lus"], self.surs, self.suspens.get(pays, frozenset()))} | trouves
+        cotes = {de: [a for a in editer.ranger_titres(xs, pays, self.reprises, 2)[:1]] for de, xs in self.part.get(pays, {}).items()}
+        vrais = [de for de, xs in cotes.items() if any(editer.confirme_a_part(self.f, a, pays) for a in xs)]
+        if not a_part and any(f"{identite(a)} {pays}" not in self.f.cotes for xs in cotes.values() for a in xs):
+            r["apart"] = {"attente": True}
+        elif vrais:  # seulement les presses dont un titre de ce genre a été relu
+            r["apart"] = {"n": sum(len(self.part[pays][de]) for de in vrais), "t": [self.titre(a) for a in varier(a_part, 12, self.depeche)]}
         return r, preuves
 
     def fiche(self, pays: str) -> dict:
@@ -208,7 +232,7 @@ class Edition:
         medias = collections.Counter({k.split()[1]: sum(hs.values()) for k, hs in self.f.lus.items() if k.split()[0] == pays and k.split()[2] == "1"})
         connus = sorted(((len(m.listes), n, m) for d, n in medias.items() if (m := self.registre.trouver(d))), key=lambda x: (-x[0], -x[1], x[2].domaine))
         regards = self.comptes["regards"]
-        courbe = [None if j is None else sum(1 for v in j["regards"].get(pays, {}).values() if v[0]) for j in self.passe[-(COURBE - 1):]] + [len(self.ouverts.get(pays, {}))]
+        courbe = [compte(pays, j) for j in [*self.surs[-(COURBE - 1):], self.comptes]]
         r = {"sujets": sujets.most_common(12), "grands": [[m.domaine, m.nom or m.domaine, m.etiquette.get("etat"), m.etiquette.get("proprio")] for _, _, m in connus[:GRANDS]],
              "regarde": sorted(([v, round(x[pays][0] / lus["articles"], 5)] for v, x in regards.items() if lus and x.get(pays, [0])[0]), key=lambda x: (-x[1], x[0]))[:12],
              "regarde_par": [] if pays in self.attente else sorted(([de, round(x[0] / self.lus[de]["articles"], 5)] for de, x in regards.get(pays, {}).items() if x[0]), key=lambda x: (-x[1], x[0]))[:12],
@@ -264,7 +288,7 @@ class Edition:
 
     def elan(self, depuis: str) -> dict[str, int]:
         """Pour chaque pays, combien de médias ont écrit sur lui depuis cette heure."""
-        return {p: len({a["s"] for xs in par.values() for a in xs if a["t"] > depuis}) for p, par in self.ouverts.items()}
+        return {p: len({a["s"] for xs in par.values() for a in xs if a["t"] > depuis}) for p, par in self.parlent.items()}
 
     def echecs(self) -> list[str]:
         """Les pays que nous lisons d'habitude, et dont rien n'est venu aujourd'hui : leur place dit que la lecture a échoué, pas qu'ils n'ont pas de presse."""
@@ -283,10 +307,10 @@ class Edition:
             r, comparer, absents = self.les_evenements()
             nouvelles = {"evenements": r, "comparer": comparer}
             for pays, v in vues.items():
-                if "attente" not in v:
+                if pays not in self.attente:
                     v["inapercu"] = {"raison": "medias"} if self.lus.get(pays, {"medias": 0})["medias"] < MEDIAS else absents[pays] if pays in absents else {"raison": "cherche"} if pays in self.doute or pays not in self.cherches else []
         suite = datetime.datetime.strptime(self.heure, HEURE) + datetime.timedelta(hours=3)
-        return {"format": 1, "heure": self.heure, **({"silence": self.silence} if self.silence else {}), "prochaine": suite.strftime(HEURE), "sources": sources, "lus": self.lus, **({"echecs": x} if (x := self.echecs()) else {}), **({"au_moins": True} if _mesures().get("au_moins") else {}), "vues": vues, "sujets": sujets, "du_jour": jour, **nouvelles, "pays": {c: x for c in codes if (x := self.fiche(c))},
+        return {"format": 1, "heure": self.heure, **({"silence": self.silence} if self.silence else {}), "prochaine": suite.strftime(HEURE), "sources": sources, "lus": self.lus, **({"echecs": x} if (x := self.echecs()) else {}), **({"au_moins": True} if _mesures().get("au_moins") or self.suspens else {}), "vues": vues, "sujets": sujets, "du_jour": jour, **nouvelles, "pays": {c: x for c in codes if (x := self.fiche(c))},
                 "titres": self.titres}, {c: p for c, p in preuves.items() if p}
 
 
@@ -320,7 +344,7 @@ def principal() -> int:
         anciennes = {p: json.loads(x.read_text(encoding="utf-8")) for p in gardes if (x := pathlib.Path(o.avant) / f"preuves/{p}.json").exists()}
         garde.garder(edition, preuves, avant, anciennes, gardes)
         garde.contester(edition, preuves, editer.refuses(), identite)
-        garde.oublier(edition, preuves, lambda t: t["id"] in editer.retraits() or not registre.trouver(t["s"]),
+        garde.oublier(edition, preuves, lambda t: t["id"] in editer.retraits() or not registre.trouver(t["s"]) or ((sures := editer.langues_sures()) is not None and t["l"] not in sures),
                       lambda u: identite({"u": u}) in editer.retraits() or registre.exclu(urllib.parse.urlsplit(u).hostname or ""))
     garde.retirer(edition, preuves, f.faux)
     garde.nettoyer(edition)

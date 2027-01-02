@@ -26,6 +26,7 @@ import json
 import os
 import pathlib
 import re
+import socket
 import subprocess
 import sys
 import tempfile
@@ -75,7 +76,10 @@ def accord(a: str, b: str) -> float:
 class Modele:
     """Un modèle servi sur cette machine, le temps du travail."""
 
-    def __init__(self, serveur: str, poids: str, cases: int = 4, fils: int = 4, port: int = 8195, plus: tuple[str, ...] = ()):
+    def __init__(self, serveur: str, poids: str, cases: int = 4, fils: int = 4, plus: tuple[str, ...] = ()):
+        with socket.socket() as s:  # un port libre : sur un port déjà pris, c'est un autre modèle qui répondrait à notre place
+            s.bind(("127.0.0.1", 0))
+            port = s.getsockname()[1]
         self.adresse, self.cases = f"http://127.0.0.1:{port}", cases
         self.journal = tempfile.TemporaryFile()  # noqa: SIM115 — fermé dans __exit__ ; jamais à côté du modèle, qui part dans un cache public
         self.programme = subprocess.Popen(  # noqa: S603
@@ -266,7 +270,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         """Des questions à une lettre : une seule case."""
         return compter(quoi, modele.suites(travail, fin(part), faire, 1), travail)
     demandes = [[*a.get("pour", ()), *a.get("part", ())] for a in articles]
-    exposes: dict[int, float] = {n: 0.0 for n, a in enumerate(articles) if a.get("q") == 0}  # déjà lu une fois, et sans danger
+    exposes: dict[int, float] = {n: float(a["q"]) for n, a in enumerate(articles) if "q" in a}  # déjà lu une fois
     langues = {n: [v for v in LANGUES if v != a["l"] and v in a.get("vers", LANGUES)] for n, a in enumerate(articles)}
     votes: dict[tuple[int, str], tuple[float, float]] = {}
     contre = {(n, p): (x, 0.0) for n, a in enumerate(articles) for p, x in a.get("petit", {}).items() if p != "?"}
@@ -275,20 +279,24 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     dits: dict[tuple[int, str], tuple[str, str]] = {}
 
     def accord(n: int, pays: str) -> float | None:
-        """La réponse pour ce pays : 1 si le second juge et le petit sont très sûrs, 0 si le petit dit non, celle du grand s'il a fallu la lui demander."""
+        """La réponse pour ce pays : « se montre » si le second juge et le petit sont très sûrs, 0 si le petit dit non, celle du grand s'il a fallu la lui
+        demander, qui ne vaut que pour compter. « haut » : un pays où l'on a constaté des erreurs, dont le grand relit tout."""
         if (n, pays) not in contre:
             return None
         if contre[n, pays][0] < juge3.PETIT:
             return 0.0
-        if pays in articles[n].get("net", ()) and contre[n, pays][0] >= juge3.NET:
-            return 1.0
-        return votes[n, pays][0] if (n, pays) in votes else None
+        net, haut = pays in articles[n].get("net", ()), pays in articles[n].get("haut", ())
+        if net and not haut and contre[n, pays][0] >= juge3.NET:
+            return juge3.MONTRE if contre[n, pays][0] >= juge3.SUR else juge3.COMPTE
+        if (n, pays) not in votes:
+            return None
+        return juge3.MONTRE if net and contre[n, pays][0] >= juge3.SUR and votes[n, pays][0] >= juge3.GRAND else min(juge3.COMPTE, votes[n, pays][0])
 
     def a_lire() -> list[int]:
         """Les titres qu'on montrera peut-être : un pays au moins est confirmé, ou il n'y avait pas de pays à vérifier.
-        Une ligne « seule » n'est là que pour la question de l'événement."""
-        return [n for n, a in enumerate(articles) if any((accord(n, p) or 0) >= juge3.GRAND for p in a.get("pour", ()))
-                or any(votes.get((n, p), (0, 0))[1] >= juge3.A_PART for p in a.get("part", ())) or (not demandes[n] and not a.get("seule"))]
+        Une ligne « seule » n'est là que pour la question de l'événement, une ligne « muet » que pour compter."""
+        return [n for n, a in enumerate(articles) if not a.get("muet") and (any((accord(n, p) or 0) >= juge3.MONTRE for p in a.get("pour", ()))
+                or any(votes.get((n, p), (0, 0))[1] >= juge3.A_PART for p in a.get("part", ())) or (not demandes[n] and not a.get("seule")))]
 
     def rendre() -> list[dict]:
         sortie = []

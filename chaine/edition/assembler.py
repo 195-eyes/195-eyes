@@ -205,7 +205,7 @@ class Edition:
                 return {"attente": True} | trouves, {}
         ici, preuves, parlent, cinq = self.ouverts.get(pays, {}), {}, {}, []
         for de, xs in sorted(ici.items()):
-            surs = [a for a in editer.ranger_titres(xs, pays, self.reprises) if editer.se_montre(self.f, a, pays) and editer.montrable(self.f, a)]
+            surs = editer.ranger_titres([a for a in xs if editer.se_montre(self.f, a, pays) and editer.montrable(self.f, a)], pays, self.reprises)
             medias, reconnus = {a["s"] for a in xs}, [a for a in xs if a["r"]]
             parlent[de] = {"t": [self.titre(a) for a in surs[:TITRES]], "articles": len(xs), "medias": len(medias), "reconnus": len({a["s"] for a in reconnus}),
                            "part": round(len(xs) / max(1, self.lus[de]["articles"]), 5)}

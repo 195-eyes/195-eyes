@@ -506,7 +506,7 @@
   "decision": {
    "titre": "Cómo decide el sitio que un titular habla de un país",
    "p1": "Una palabra no basta. “Georgia” es un país y también un estado de Estados Unidos. “Granada” es un país y también una ciudad de España.",
-   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Cuando uno de ellos duda, decide un cuarto. Al primer no, el titular se descarta. Un titular que los hizo dudar se cuenta, pero no se muestra en la página de ese país.",
+   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Cuando uno de ellos duda, decide un cuarto. Al primer no, el titular se descarta. Ese cuarto programa también vuelve a leer cada titular antes de que aparezca en la página de un país. Un titular que hizo dudar a uno de los tres últimos se cuenta, pero no se muestra allí.",
    "p3": "Los deportes, la cultura, los viajes y los sucesos se cuentan aparte. No abren ningún ojo."
   },
   "yeux": {
@@ -563,7 +563,7 @@
    "p1": "Para cada titular y cada país hay tres respuestas: sí, aparte, no. “Aparte” reúne los deportes, la cultura, los viajes y los sucesos sin alcance nacional.",
    "p2": "El primer juez aplica un expediente por país: sus nombres, sus habitantes, sus ciudades, sus instituciones, sus dirigentes y sus posibles confusiones, en muchos idiomas. Los nombres vienen de [Wikidata](wikidata) y de CLDR, y la lista de confusiones se escribió para este sitio.",
    "p3": "El segundo juez es un modelo libre, {modele_juge}, entrenado con titulares etiquetados. Lee el titular y el resumen, y dice si hablan realmente del país. El tercero, {modele_temoin}, vuelve a leer los titulares elegidos para mostrarse. Si dice que no, el titular se descarta. Cuando uno de estos dos duda, decide el modelo que traduce, {modele_traduction}.",
-   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si no ha sido rechazado en la relectura. Se muestra si el segundo y el tercero están muy seguros. Si dudaron y después un cuarto dijo que sí, se cuenta, pero no se muestra. Lo mismo ocurre con un titular demasiado largo o en un idioma que traducimos mal. Un ojo solo se abre si se ha confirmado un titular muy seguro de un medio reconocido, o dos titulares de dos medios reconocidos."
+   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si no ha sido rechazado en la relectura. Se muestra si el segundo y el tercero están muy seguros, y si el modelo que traduce lo vuelve a leer y lo confirma. Si hizo dudar a uno de ellos, solo se cuenta. Lo mismo ocurre con un titular demasiado largo o en un idioma que traducimos mal. Un ojo solo se abre si un titular de un medio reconocido ha pasado todos estos controles, o si dos titulares releídos y contados vienen de dos medios reconocidos."
   },
   "examens": {
    "titre": "El examen de cada país",

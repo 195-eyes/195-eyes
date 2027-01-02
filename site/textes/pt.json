@@ -508,7 +508,7 @@
   "decision": {
    "titre": "Como o site decide que um título fala de um país",
    "p1": "Uma palavra não basta. “Geórgia” é um país e também um estado americano. “Maurício” é um país e também um nome de homem.",
-   "p2": "Por isso, três programas leem os títulos. O primeiro conhece os nomes, as cidades, as instituições e as armadilhas de cada país. O segundo julga o sentido da frase. O terceiro relê os que queremos mostrar. Quando um deles hesita, um quarto decide. Ao primeiro não, o título é descartado. Um título que os fez hesitar é contado, mas não aparece na página desse país.",
+   "p2": "Por isso, três programas leem os títulos. O primeiro conhece os nomes, as cidades, as instituições e as armadilhas de cada país. O segundo julga o sentido da frase. O terceiro relê os que queremos mostrar. Quando um deles hesita, um quarto decide. Ao primeiro não, o título é descartado. Esse quarto programa também relê cada título antes que ele apareça na página de um país. Um título que fez um dos três últimos hesitar é contado, mas não aparece ali.",
    "p3": "Esporte, cultura, viagens, crimes e acidentes locais são contados à parte. Eles não abrem nenhum olho."
   },
   "yeux": {
@@ -565,7 +565,7 @@
    "p1": "Para cada título e cada país, há três respostas: sim, à parte, não. “À parte” reúne o esporte, a cultura, as viagens e os crimes e acidentes locais, sem alcance nacional.",
    "p2": "O primeiro juiz aplica uma ficha por país: os nomes, os habitantes, as cidades, as instituições, os dirigentes e as armadilhas, em muitos idiomas. Os nomes vêm do [Wikidata](wikidata) e do CLDR, e a lista das armadilhas foi escrita para este site.",
    "p3": "O segundo juiz é um modelo livre, {modele_juge}, treinado com títulos etiquetados. Ele lê o título e o resumo e diz se falam realmente do país. O terceiro, {modele_temoin}, relê os títulos escolhidos para serem mostrados. Se ele diz não, o título é descartado. Quando um desses dois hesita, quem decide é o modelo que traduz, {modele_traduction}.",
-   "p4": "Um título conta se os dois primeiros juízes dizem sim e se ele não foi recusado na releitura. Ele é mostrado se o segundo e o terceiro têm muita certeza. Se eles hesitaram e depois um quarto disse sim, ele é contado, mas não mostrado. O mesmo vale para um título longo demais ou em um idioma que traduzimos mal. Um olho só se abre se um título muito seguro de um meio de comunicação reconhecido foi confirmado, ou dois títulos de dois meios reconhecidos."
+   "p4": "Um título conta se os dois primeiros juízes dizem sim e se ele não foi recusado na releitura. Ele é mostrado se o segundo e o terceiro têm muita certeza, e se o modelo que traduz o relê e o confirma. Se ele fez um deles hesitar, é apenas contado. O mesmo vale para um título longo demais ou em um idioma que traduzimos mal. Um olho só se abre se um título de um meio de comunicação reconhecido passou por todos esses controles, ou se dois títulos relidos e contados vêm de dois meios reconhecidos."
   },
   "examens": {
    "titre": "O exame de cada país",

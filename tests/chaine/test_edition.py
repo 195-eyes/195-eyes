@@ -18,6 +18,7 @@ import retirer  # noqa: E402
 import robots  # noqa: E402
 from edition import assembler, editer, garde, horaire, juger, menage, quarts, silence, tranche  # noqa: E402
 from registre import Media, Registre  # noqa: E402
+from tri import juge3  # noqa: E402
 
 HEURE = "2026-12-31T09:00Z"
 MIDI = datetime.datetime(2026, 12, 31, 9, tzinfo=datetime.UTC)
@@ -276,17 +277,19 @@ class ATraduire(unittest.TestCase):
         f = fenetre((xs, OUI))
         i, j, k = (editer.identite(x) for x in xs)
         f.prives = {i: 0, j: 0, k: 0}
-        for tiers, oeil, montre in (({i: .999}, False, False), ({i: .999, k: .999}, False, False), ({i: .999, j: .996}, True, False), ({i: 1.0}, True, True)):
+        vu, compte = juge3.ATTEND, juge3.COMPTE  # « vu » : il compte déjà, et le grand doit encore dire s'il se montre
+        for tiers, oeil, montre, demande in (({i: vu}, False, False, True), ({i: compte}, False, False, False), ({i: compte, k: compte}, False, False, False), ({i: compte, j: vu}, True, False, False), ({i: vu, j: vu}, True, False, True), ({i: 1.0}, True, True, True)):
             f.tiers = {f"{n} FR": v for n, v in tiers.items()}
             with self.subTest(str(list(tiers.values()))):
                 parlent, part = editer.regards(f, {})
                 self.assertEqual((bool(editer.ouverts(f, parlent)), editer.se_montre(f, xs[0], "FR")), (oeil, montre))
                 demandes = {x["id"]: x["pour"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))}
-                self.assertEqual(i in demandes, montre)  # pour sa traduction
+                self.assertEqual(i in demandes, demande)  # pour la réponse du grand, puis pour sa traduction
+                self.assertEqual(demandes.get(i), {vu: ["FR"], 1.0: []}.get(tiers[i]))
                 self.assertTrue(all(demandes[n] == ["FR"] for n in (j, k) if f"{n} FR" not in f.tiers))
 
-    def finir(self, *xs, note=.999):
-        """Répond toujours pareil, jusqu'à ce que plus rien ne soit demandé."""
+    def finir(self, *xs):
+        """Le petit dit oui, le grand hésite, jusqu'à ce que plus rien ne soit demandé."""
         f = fenetre((list(xs), OUI))
         for _ in range(20):
             parlent, part = editer.regards(f, {})
@@ -294,7 +297,7 @@ class ATraduire(unittest.TestCase):
             if not demandes:
                 vus = editer.ouverts(f, parlent)
                 return sorted(vus.get("FR", ())), editer.en_suspens(f, parlent, vus)
-            f.recevoir([{"id": x["id"], "v": dict.fromkeys(x["pour"], note), "q": 0, "t": {}, "r": {}} for x in demandes])
+            f.recevoir([{"id": x["id"], "v": {p: juge3.COMPTE if p in x.get("petit", ()) else juge3.ATTEND for p in x["pour"]}, "q": 0, "t": {}, "r": {}} for x in demandes])
         self.fail("les questions ne finissent pas")
 
     def test_un_pays_n_attend_jamais_sans_fin(self):
@@ -305,22 +308,58 @@ class ATraduire(unittest.TestCase):
             with self.subTest(nom):
                 self.assertEqual(self.finir(*xs), (oeil, {}))
 
+    def test_la_copie_d_une_depeche_ne_cache_pas_celle_qui_se_montre(self):
+        """La première a fait hésiter le grand, la seconde est confirmée : c'est elle que la page montre."""
+        xs = [article(1, s, "Le port de Marseille rouvre après trois jours de grève") for s in ("a1.de", "a2.de")]
+        for premier in xs:
+            f = confirmer(fenetre((xs, OUI)))
+            f.tiers[f"{editer.identite(premier)} FR"] = juge3.COMPTE
+            e = assembler.Edition(f, HEURE).ecrire({"gdelt": "ok"})[0]
+            self.assertEqual([e["titres"][n]["u"] for n in e["vues"]["FR"]["parlent"]["DE"]["t"]], [x["u"] for x in xs if x is not premier])
+
+    def test_dix_copies_ne_se_demandent_pas_dix_fois(self):
+        xs = [article(1, f"a{n}.de", "Le port de Marseille rouvre après trois jours de grève") for n in range(9)]
+        f = fenetre((xs, OUI))
+        f.tiers = {f"{editer.identite(x)} FR": juge3.COMPTE for x in xs[:2]}
+        self.assertEqual([x for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if x["pour"]], [])
+
+    def test_un_titre_deja_confirme_ailleurs_n_attend_pas_l_autre_pays(self):
+        xs = [article(n, f"a{n}.de", pays=("FR", "JP")) for n in (1, 2)]
+        f = fenetre((xs, OUI))
+        f.tiers = {f"{editer.identite(x)} FR": 1.0 for x in xs}
+        self.assertEqual([(x["pour"], x["sur"]) for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))], [(["JP"], 1)] * 2)
+
+    def test_un_titre_qui_expose_quelqu_un_est_relu_quand_meme(self):
+        """Il ne se montrera pas, mais il peut ouvrir l'œil : une panne du grand ne doit pas en décider."""
+        f = fenetre(([article(1, "a1.de"), article(2, "a1.de")], OUI))
+        for n in (1, 2):
+            i = editer.identite(article(n, "a1.de"))
+            f.tiers[f"{i} FR"], f.prives[i] = juge3.ATTEND, 1
+        self.assertEqual([(x["pour"], x["vers"]) for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))], [(["FR"], [])] * 2)
+
+    def test_pendant_un_silence_personne_n_attend_sans_fin(self):
+        long = {"ti": "Un titre " + "bien trop long " * 20, "e": 1}
+        meme = "Le port de Marseille rouvre après trois jours de grève"
+        for xs in ([article(1, "a1.de") | long, article(2, "a1.de")], [article(1, "a1.de", meme, e=1), article(1, "a2.de", meme)]):
+            with self.subTest(xs[0]["ti"][:30]):
+                self.assertEqual(self.finir(*xs)[1], {})
+
     def test_pendant_un_silence_les_autres_titres_sont_demandes_aussi(self):
         """Ceux qui visent le vote ouvrent l'œil, mais ne seront plus là : les autres doivent pouvoir l'ouvrir seuls."""
         f = fenetre(([article(n, s, e=1) for n, s in ((1, "a1.de"), (2, "a2.de"))] + [article(3, "a3.de"), article(4, "a4.de")], HESITE))
         for n, s in ((1, "a1.de"), (2, "a2.de")):
-            f.tiers[f"{editer.identite(article(n, s))} FR"] = .999
+            f.tiers[f"{editer.identite(article(n, s))} FR"] = juge3.COMPTE
         demandes = {x["id"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if x["pour"]}
         self.assertEqual(demandes, {editer.identite(article(n, s)) for n, s in ((3, "a3.de"), (4, "a4.de"))})
 
     def test_une_vieille_reponse_se_redemande(self):
         with tempfile.TemporaryDirectory() as d:
             f, c = editer.Fenetre(), pathlib.Path(d) / "e.gz"
-            f.tiers = {"a FR": 1.0, "b FR": .2}
+            f.tiers = {"a FR": 1.0, "b FR": .2, "c FR": .999}
             f.garder(c)
             self.assertEqual(editer.Fenetre.relire(c).tiers, f.tiers)
             with mock.patch.object(editer, "REGLE", editer.REGLE + 1):
-                self.assertEqual(editer.Fenetre.relire(c).tiers, {"b FR": .2})
+                self.assertEqual(editer.Fenetre.relire(c).tiers, {"a FR": juge3.ATTEND, "b FR": .2})  # le petit en était sûr : seul le grand doit relire
 
     def test_un_pays_sans_rien_de_confirme_passe_devant(self):
         f = fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)] + [article(n, s, pays=("BR",)) for s in ("a1.jp", "a2.jp") for n in (5, 6)], OUI), ([article(n, s) for s in ("a1.jp", "a2.jp") for n in (7, 8)], OUI))

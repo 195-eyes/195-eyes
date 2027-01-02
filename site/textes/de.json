@@ -507,7 +507,7 @@
   "decision": {
    "titre": "Wie die Website entscheidet, um welches Land es geht",
    "p1": "Ein Wort genügt nicht. Im Englischen ist „Georgia“ ein Land, aber auch ein US-Bundesstaat. „Jordan“ ist ein Land, aber auch ein Vorname.",
-   "p2": "Deshalb lesen drei Programme die Schlagzeilen. Das erste kennt die Namen, die Städte, die Institutionen und die Verwechslungsfallen jedes Landes. Das zweite beurteilt den Sinn des Satzes. Das dritte liest noch einmal, was wir zeigen wollen. Zögert eines von ihnen, entscheidet ein viertes. Beim ersten Nein fällt die Schlagzeile weg. Eine Schlagzeile, bei der sie gezögert haben, wird gezählt, aber auf der Seite dieses Landes nicht gezeigt.",
+   "p2": "Deshalb lesen drei Programme die Schlagzeilen. Das erste kennt die Namen, die Städte, die Institutionen und die Verwechslungsfallen jedes Landes. Das zweite beurteilt den Sinn des Satzes. Das dritte liest noch einmal, was wir zeigen wollen. Zögert eines von ihnen, entscheidet ein viertes. Beim ersten Nein fällt die Schlagzeile weg. Dieses vierte Programm liest auch jede Schlagzeile noch einmal, bevor sie auf der Seite eines Landes erscheint. Eine Schlagzeile, bei der eines der letzten drei gezögert hat, wird gezählt, aber dort nicht gezeigt.",
    "p3": "Sport, Kultur, Reisen und Vermischtes haben ihre eigene Zahl. Sie öffnen kein Auge."
   },
   "yeux": {
@@ -564,7 +564,7 @@
    "p1": "Für jede Schlagzeile und jedes Land gibt es drei Antworten: ja, gesondert, nein. „Gesondert“ umfasst Sport, Kultur, Reisen und Vermischtes ohne Bedeutung für das ganze Land.",
    "p2": "Der erste Prüfer hat für jedes Land eine Akte: seine Namen und die seiner Bewohner, seine Städte, Institutionen, politische Führung und Verwechslungsfallen, in vielen Sprachen. Die Namen stammen aus [Wikidata](wikidata) und CLDR, die Liste der Fallen wurde für diese Website geschrieben.",
    "p3": "Der zweite Prüfer ist ein freies Modell, {modele_juge}, trainiert mit Schlagzeilen, bei denen die Antwort schon feststand. Er liest die Schlagzeile und die Zusammenfassung und sagt, ob es wirklich um das Land geht. Der dritte, {modele_temoin}, liest die Schlagzeilen noch einmal, die gezeigt werden sollen. Sagt er Nein, fällt die Schlagzeile weg. Zögert einer dieser beiden, entscheidet das Modell, das übersetzt, {modele_traduction}.",
-   "p4": "Eine Schlagzeile zählt, wenn die ersten beiden Prüfer Ja sagen und sie beim erneuten Lesen nicht abgelehnt wurde. Gezeigt wird sie, wenn der zweite und der dritte sehr sicher sind. Haben sie gezögert und hat dann ein vierter Ja gesagt, wird sie gezählt, aber nicht gezeigt. Das gilt auch für eine zu lange Schlagzeile oder eine Sprache, die wir schlecht übersetzen. Ein Auge öffnet sich nur, wenn eine sehr sichere Schlagzeile aus einem anerkannten Medium bestätigt wurde, oder zwei Schlagzeilen aus zwei anerkannten Medien."
+   "p4": "Eine Schlagzeile zählt, wenn die ersten beiden Prüfer Ja sagen und sie beim erneuten Lesen nicht abgelehnt wurde. Gezeigt wird sie, wenn der zweite und der dritte sehr sicher sind und das Modell, das übersetzt, sie noch einmal liest und bestätigt. Hat einer von ihnen gezögert, wird sie nur gezählt. Das gilt auch für eine zu lange Schlagzeile oder eine Sprache, die wir schlecht übersetzen. Ein Auge öffnet sich nur, wenn eine Schlagzeile aus einem anerkannten Medium alle diese Prüfungen bestanden hat, oder wenn zwei noch einmal gelesene und gezählte Schlagzeilen aus zwei anerkannten Medien stammen."
   },
   "examens": {
    "titre": "Die Prüfung für jedes Land",

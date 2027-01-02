@@ -4,7 +4,7 @@ Personne ne surveille 195 Eyes tous les jours. Ce dossier dit, pour chaque panne
 
 **La règle.** Le site continue avec ce qui marche encore, et il le dit. Au pire, la dernière bonne édition reste en ligne avec sa date. Il publie moins plutôt que faux.
 
-**État au 31 décembre 2026.** Le site n'est pas encore ouvert. Pour chaque panne, « Construit » veut dire : vu dans le code du dépôt. « À construire » veut dire : décidé, mais pas encore fait. Une phrase « Seul pendant un an » n'est vraie que quand tout ce qui est « à construire » au-dessus d'elle existe.
+**État au 2 janvier 2027.** Le site n'est pas encore ouvert. Pour chaque panne, « Construit » veut dire : vu dans le code du dépôt. « À construire » veut dire : décidé, mais pas encore fait. Une phrase « Seul pendant un an » n'est vraie que quand tout ce qui est « à construire » au-dessus d'elle existe.
 
 ## En un tableau
 
@@ -28,7 +28,7 @@ Personne ne surveille 195 Eyes tous les jours. Ce dossier dit, pour chaque panne
 
 - **La parade** : aucune clé avec une date de fin dans ce qui tourne. S'il en reste une, elle a un remplaçant automatique, ou elle disparaît.
 - **Construit**, hors du dépôt : le robot GitHub ne garde aucun jeton long. Il en fabrique un d'une heure. La clé privée qui les fabrique [n'expire pas](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps).
-- **À construire** : la clé de publication, créée sans date de fin et limitée au Worker du site.
+- **Construit** : la clé de publication, sans date de fin, rangée dans l'environnement `publication` de GitHub, que seule la branche `main` peut lire.
 - **Seul pendant un an** : rien ne change. Si une clé est quand même refusée, la publication échoue, un e-mail part, et l'édition en ligne reste. Le site suit alors la panne [12](#12-plus-rien-ne-se-met-à-jour).
 
 ## 2. GitHub coupe les départs après 60 jours calmes
@@ -37,7 +37,7 @@ Dans un dépôt public, GitHub [arrête les départs planifiés](https://docs.gi
 
 - **La parade** : la publication laisse une trace dans le dépôt chaque semaine au moins. Un réveil planifié chez Cloudflare relance ce que GitHub a oublié. Chacun surveille l'autre.
 - **Construit** : le départ planifié (`.github/workflows/edition.yml`), la branche des comptages réécrite à chaque mise à jour, l'horloge (`horloge/horloge.mjs`), qui rallume les départs, relance une mise à jour manquée ou ratée, et laisse en paix ce qui est coupé à la main, et la veille (`chaine/veille.py`), qui prévient si l'horloge se tait un jour entier.
-- **À construire** : la pose de l'horloge chez l'hébergeur.
+- **Construit aussi** : l'horloge est posée chez l'hébergeur, sur l'adresse d'essai. **À prouver** : une mise à jour lancée par elle, et un e-mail reçu.
 - **Seul pendant un an** : la trace de chaque semaine suffit, rien ne s'arrête. Un départ sauté est rattrapé par le réveil. Si le réveil meurt, GitHub continue, avec des retards, et prévient.
 
 ## 3. Une machine, une action ou une version de Node disparaît
@@ -69,7 +69,7 @@ GDELT donne la plupart des articles. Sans lui, beaucoup de pays se taisent.
 
 - **La parade** : les flux prennent le relais, et un contrôle de format empêche de publier n'importe quoi.
 - **Construit** : dans `chaine/collecte/gal.py`, plus de la moitié des lignes illisibles arrête la lecture, moins d'un dixième des fichiers aussi. Entre un dixième et la moitié, la lecture continue et se dit partielle. L'édition porte l'état de chaque source : `ok`, `partiel` ou `absent`.
-- **À construire** : la suite de la chaîne sans GDELT, avec les seuls flux. La phrase affichée au lecteur.
+- **Construit aussi** : la suite de la chaîne avec les seuls flux, et la phrase affichée au lecteur. **À prouver** : une mise à jour entière sans GDELT.
 - **Seul pendant un an** : le site continue avec les flux des journaux. Beaucoup de pays n'ont alors plus assez de médias lus, et leur page le dit. Les comparaisons avec le passé se taisent, car les volumes ne se comparent plus.
 
 ## 7. Le dépôt gonfle
@@ -127,7 +127,7 @@ La machine sait appliquer le refus d'un journal. Elle ne sait pas répondre à u
 
 | Demande | Délai de la loi | Ce que fait la machine |
 |---|---|---|
-| Un journal qui refuse notre robot dans son `robots.txt` | Aucun ; nous promettons 24 heures | Le retire seule (à construire pour les titres venus de GDELT) |
+| Un journal qui refuse notre robot dans son `robots.txt` | Aucun ; nous promettons 24 heures | Le retire seule, d'où que viennent ses titres (`chaine/collecte/refus.py`) |
 | Un droit de réponse | Trois jours | Rien |
 | Le retrait d'un nom | Un mois | Le titre part seul après huit jours |
 | Une question d'un éditeur de presse | Trente jours | Rien |

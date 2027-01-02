@@ -137,10 +137,10 @@ class Modele:
         except (LookupError, TypeError, AttributeError):
             return None
 
-    def voter(self, a: dict, pays: str, case: int) -> tuple[float, float] | None:
+    def voter(self, a: dict, pays: str, case: int, retenue: bool = False) -> tuple[float, float] | None:
         """La sûreté de ce modèle que le titre parle vraiment de ce pays, puis qu'il en parle « à part ». Rien s'il n'a pas répondu."""
         texte = f"{a['titre']} — {a['resume'][:260]}" if a.get("resume") else a["titre"]
-        return self._lettre(case, juge3.demande(pays, a["l"], texte), juge3.lire)
+        return self._lettre(case, juge3.demande(pays, a["l"], texte, retenue), juge3.lire)
 
     def rapprocher(self, a: dict, tete: str, case: int) -> float | None:
         """La sûreté que ce titre raconte le même événement qu'un autre. Rien s'il n'a pas répondu."""
@@ -204,7 +204,7 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
 # Le petit modèle passe d'abord : il répond cinq fois plus vite. Le grand ne lit que ce que le petit laisse en suspens, puis il traduit.
 # La part du temps où chaque étape s'arrête. Ce qu'une étape ne prend pas va aux suivantes.
 VOTES, PERSONNES, TEMOINS = 0.22, 0.33, 0.42  # le petit : les pays, les personnes, puis sa traduction, qui servira de témoin
-MEMES, HESITANTS, REGARDEES = 0.49, 0.62, 0.72  # le grand : le même événement, les pays qui hésitent, les personnes qui hésitent
+MEMES, HESITANTS, REGARDEES = 0.49, 0.68, 0.76  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
 FENETRE = 36  # autant de questions regardées d'un coup pour réunir celles du même pays : ce qu'une machine en lit à peu près par mise à jour
 
 
@@ -250,6 +250,9 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     def voter(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x)
 
+    def trancher(modele: Modele, *x) -> tuple[float, float] | None:
+        return modele.voter(*x, retenue=True)
+
     def rapprocher(modele: Modele, *x) -> float | None:
         return modele.rapprocher(*x)
 
@@ -279,23 +282,24 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     dits: dict[tuple[int, str], tuple[str, str]] = {}
 
     def accord(n: int, pays: str) -> float | None:
-        """La réponse pour ce pays : « se montre » si le second juge et le petit sont très sûrs, 0 si le petit dit non, celle du grand s'il a fallu la lui
-        demander, qui ne vaut que pour compter. « haut » : un pays où l'on a constaté des erreurs, dont le grand relit tout."""
+        """La réponse pour ce pays (voir juge3) : 0 si le petit dit non ; si le second juge et le petit sont sûrs, « attend » puis la réponse du grand ;
+        sinon le grand décide seul, et seulement pour compter. « haut » : un pays où l'on a constaté des erreurs, dont le grand relit tout."""
         if (n, pays) not in contre:
             return None
         if contre[n, pays][0] < juge3.PETIT:
             return 0.0
-        net, haut = pays in articles[n].get("net", ()), pays in articles[n].get("haut", ())
-        if net and not haut and contre[n, pays][0] >= juge3.NET:
-            return juge3.MONTRE if contre[n, pays][0] >= juge3.SUR else juge3.COMPTE
+        net, haut = pays in articles[n].get("net", ()) and contre[n, pays][0] >= juge3.NET, pays in articles[n].get("haut", ())
         if (n, pays) not in votes:
-            return None
-        return juge3.MONTRE if net and contre[n, pays][0] >= juge3.SUR and votes[n, pays][0] >= juge3.GRAND else min(juge3.COMPTE, votes[n, pays][0])
+            return juge3.ATTEND if net and not haut else None
+        sur = votes[n, pays][0]
+        if net and sur >= juge3.SUR:
+            return juge3.COMPTE if articles[n].get("muet") else juge3.MONTRE
+        return juge3.COMPTE if sur >= (juge3.NON if net and not haut else juge3.GRAND) else sur
 
-    def a_lire() -> list[int]:
+    def a_lire(sur: float = juge3.MONTRE) -> list[int]:
         """Les titres qu'on montrera peut-être : un pays au moins est confirmé, ou il n'y avait pas de pays à vérifier.
-        Une ligne « seule » n'est là que pour la question de l'événement, une ligne « muet » que pour compter."""
-        return [n for n, a in enumerate(articles) if not a.get("muet") and (any((accord(n, p) or 0) >= juge3.MONTRE for p in a.get("pour", ()))
+        Une ligne « seule » n'est là que pour la question de l'événement, une ligne « muet » que pour compter. « sur » : il se montre déjà ailleurs."""
+        return [n for n, a in enumerate(articles) if not a.get("muet") and (a.get("sur") or any((accord(n, p) or 0) >= sur for p in a.get("pour", ()))
                 or any(votes.get((n, p), (0, 0))[1] >= juge3.A_PART for p in a.get("part", ())) or (not demandes[n] and not a.get("seule")))]
 
     def rendre() -> list[dict]:
@@ -315,20 +319,21 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     with prendre(ouvrir_temoin) as petit:
         contre |= lettres(petit, "votes du petit", par_pays([(n, a, p) for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre], 4 * FENETRE), VOTES, voter)
         # Le petit ne décide seul que pour dire « aucun danger », et seulement s'il en est très sûr.
-        lus = lettres(petit, "personnes, par le petit", [[(n, articles[n], ["?"])] for n in a_lire() if n not in exposes and n not in doutes], PERSONNES, exposer)
+        lus = lettres(petit, "personnes, par le petit", [[(n, articles[n], ["?"])] for n in a_lire(juge3.ATTEND) if n not in exposes and n not in doutes], PERSONNES, exposer)
         exposes |= {n: x for (n, _), x in lus.items() if x < prive.SUR}
         doutes |= {n for (n, _), x in lus.items() if x >= prive.SUR}
         # D'abord les titres déjà sûrs ; puis, s'il reste du temps, ceux que le grand doit encore lire : leur témoin sera prêt.
-        montres = set(a_lire())
-        surs = [n for n in sorted(montres) if n in exposes]
-        attente = [n for n, a in enumerate(articles) if not (n in montres and n in exposes) and (n in montres or any((n, p) in contre and accord(n, p) is None for p in a.get("pour", ())) or a.get("part"))]
+        montres = set(a_lire(juge3.ATTEND))
+        confirmes = set(a_lire())
+        surs = [n for n in sorted(montres, key=lambda n: (n not in confirmes, n)) if n in exposes]
+        attente = [n for n, a in enumerate(articles) if not (n in montres and n in exposes) and (n in montres or any(contre.get((n, p), (0, 0))[0] >= juge3.NET and accord(n, p) is None for p in a.get("net", ())) or a.get("part"))]
         travail = [(n, articles[n], langues[n]) for n in surs + attente if langues[n]]
         seconds = compter("traductions du petit", petit.tous(travail, fin(TEMOINS), traduire), travail) if traduction else {}
     garder(rendre())
     with prendre(ouvrir) as grand:
         memes = lettres(grand, "même événement", [[x] for x in sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0])], MEMES, rapprocher)
-        hesitants = [(n, a, p) for n, a in enumerate(articles) for p in demandes[n] if p in a.get("part", ()) or ((n, p) in contre and accord(n, p) is None)]
-        votes = lettres(grand, "votes du grand", par_pays(hesitants), HESITANTS, voter)
+        hesitants = [(n, a, p) for n, a in enumerate(articles) for p in demandes[n] if p in a.get("part", ()) or ((n, p) in contre and (accord(n, p) is None or (accord(n, p) == juge3.ATTEND and not a.get("muet"))))]
+        votes = lettres(grand, "votes du grand", par_pays(hesitants), HESITANTS, trancher)
         exposes |= {n: x for (n, _), x in lettres(grand, "personnes, par le grand", [[(n, articles[n], ["?"])] for n in a_lire() if n not in exposes], REGARDEES, exposer).items()}
         garder(rendre())
         temoins = {n: {v: seconds[n, v] for v in langues[n] if (n, v) in seconds} for n in a_lire() if exposes.get(n, 1) < prive.CACHE}

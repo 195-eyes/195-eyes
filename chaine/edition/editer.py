@@ -42,9 +42,9 @@ RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres ret
 # Un titre passe si le second juge est au moins aussi sûr. Le second nombre : quand le premier juge avait un doute.
 # Chaque cran (referentiel/seuils.json) monte ces seuils pour un pays, après des erreurs constatées.
 SEUILS = ((0.93, 0.95), (0.95, 0.965), (0.96, 0.97), (0.965, 0.975))
-NET = 0.965  # au-dessus, l'accord du petit modèle suffit ; en dessous, un titre ne se montre pas
-REGLE = 2  # change quand les réponses gardées ne veulent plus dire la même chose
-A_PART = (0.93, 0.95, 0.96, 0.97)
+NET = 0.965  # au-dessus, l'accord du petit modèle suffit pour compter ; en dessous, un titre ne se montre pas
+REGLE = 3  # change quand les réponses gardées ne veulent plus dire la même chose
+A_PART = (0.96, 0.965, 0.97, 0.975)
 
 
 def identite(a: dict) -> str:
@@ -176,8 +176,9 @@ class Fenetre:
                 f.lus, f.tiers, f.traductions, f.faux = x["lus"], x["tiers"], x["traductions"], x["faux"]
                 f.prives, f.heure, f.volumes, f.cotes = x["prives"], x["heure"], x["volumes"], x.get("cotes", {})
                 f.petits = x.get("petits", {})
-                if x.get("regle") != REGLE:  # une vieille réponse ne dit pas si le titre peut se montrer : elle se redemande
-                    f.tiers = {k: v for k, v in f.tiers.items() if v < GRAND}
+                if x.get("regle") != REGLE:  # une vieille réponse ne dit pas si le titre peut se montrer : le grand doit encore le dire, ou tout se redemande
+                    f.tiers = {k: juge3.ATTEND if v == juge3.MONTRE else v for k, v in f.tiers.items() if v < GRAND or v == juge3.MONTRE}
+                    f.cotes = {k: v for k, v in f.cotes.items() if v < 0.9}
                 f.memes, f.quarts = x.get("memes", {}), x.get("quarts", [])
                 f.vus = {h: {s[i:i + 10] for i in range(0, len(s), 10)} for h, s in x.get("vus", {}).items()}
         return f
@@ -242,7 +243,7 @@ def est_oui(a: dict, pays: str, cran: int = 0) -> bool:
 
 
 def est_net(a: dict, pays: str) -> bool:
-    """Le second juge est si sûr que l'accord du petit modèle suffit : le grand ne relit que les autres."""
+    """Le second juge est si sûr que l'accord du petit modèle suffit pour compter ce titre."""
     return a.get("p", {}).get(pays, (0, 0, 0))[1] >= NET
 
 
@@ -282,8 +283,14 @@ def confirme(f: Fenetre, a: dict, pays: str) -> bool:
 
 
 def se_montre(f: Fenetre, a: dict, pays: str) -> bool:
-    """Le second juge et le petit modèle sont tous deux très sûrs. Un titre qui les a fait hésiter compte, mais ne se montre pas."""
+    """Le second juge, le petit modèle et le grand sont tous très sûrs. Un titre qui en a fait hésiter un compte, mais ne se montre pas."""
     return confirme(f, a, pays) and f.tiers[f"{identite(a)} {pays}"] >= juge3.MONTRE
+
+
+def a_relire(f: Fenetre, a: dict, pays: str) -> bool:
+    """Ce titre attend une réponse : personne ne l'a lu, ou le grand doit encore dire s'il se montre."""
+    v = f.tiers.get(f"{identite(a)} {pays}")
+    return v is None or (v == juge3.ATTEND and est_net(a, pays) and court(a))
 
 
 def ouvert(f: Fenetre, xs: list[dict], pays: str) -> bool:
@@ -306,7 +313,7 @@ def en_suspens(f: Fenetre, parlent: dict, vus: dict) -> dict[str, set[str]]:
     """Pour chaque pays, les presses qui parlent peut-être de lui, et dont un titre attend encore sa relecture. Ce n'est pas « rien » : on ne sait pas.
     Quand tout est relu sans que l'œil s'ouvre, on sait : nous n'avons rien trouvé de sûr. Un titre retiré ne fait attendre personne."""
     def attend(a: dict, pays: str) -> bool:
-        return bool(a["r"] and a["u"]) and f"{identite(a)} {pays}" not in f.tiers and identite(a) not in retraits()
+        return bool(a["r"] and a["u"]) and a_relire(f, a, pays) and identite(a) not in retraits()
     return {pays: reste for pays, par in parlent.items() if (reste := {de for de, xs in par.items() if de not in vus.get(pays, ()) and any(attend(a, pays) for a in xs)})}
 
 
@@ -375,21 +382,25 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
         if pays:
             ou[i].add(pays)
     vus: dict[str, dict] = {}
+    oui: dict[str, dict] = {}
     for n, a in enumerate(plus):
         demander(a, None, (0, n))
     vides = {*parlent} - {*ouverts(f, parlent)}  # un pays dont rien n'est encore confirmé passe avant les autres : sa page attend
     for pays, par in parlent.items():
         for de, xs in par.items():
-            suite = ranger_titres(xs, pays, reprises)
+            libres = [a for a in xs if "e" not in a] or xs  # pendant un silence électoral, les autres ne seront plus là pour ouvrir l'œil
+            ouverte = ouvert(f, libres, pays)
+            # Un titre qui n'attend plus rien et ne se montrera pas a fini son travail. La même dépêche, chez un autre média, peut prendre sa place,
+            # mais seulement si l'œil est encore fermé : sinon, dix copies demanderaient dix fois la même chose.
+            faites = {reprises.get(a["u"], (a["u"], 1))[0] for a in libres if (confirme(f, a, pays) and not a_relire(f, a, pays) if ouverte else se_montre(f, a, pays))}
+            suite = ranger_titres([a for a in xs if se_montre(f, a, pays) or (a_relire(f, a, pays) and reprises.get(a["u"], (a["u"], 1))[0] not in faites)], pays, reprises)
 
             def rang(n: int, a: dict, de=de, pays=pays) -> tuple:
                 return (1 + n, pays not in vides, -reprises.get(a["u"], (0, 1))[1], de, pays)
-            libres = [a for a in xs if "e" not in a] or xs  # pendant un silence électoral, les autres ne seront plus là pour ouvrir l'œil
-            ouverte = ouvert(f, libres, pays)
-            # Un titre déjà relu qui ne fait que compter a fini son travail. Œil ouvert, un titre qui ne se montrera jamais ne sert plus à rien.
-            suite = [a for a in suite if (se_montre(f, a, pays) if confirme(f, a, pays) else est_net(a, pays) or not ouverte)]
+            suite = [a for a in suite if est_net(a, pays) or not ouverte]  # œil ouvert, un titre qui ne se montrera jamais ne sert plus à rien
             if not ouverte and not any("e" not in a or libres is xs for a in suite):  # rien à montrer, mais ce regard se compte : il faut le vérifier aussi
-                for n, a in enumerate([a for a in ranger_titres(libres, pays, reprises, tous=True) if not confirme(f, a, pays)][:2]):
+                restent = [[a for a in ranger_titres(ys, pays, reprises, tous=True) if a_relire(f, a, pays)] for ys in (libres, xs)]
+                for n, a in enumerate((restent[0] or restent[1])[:2]):
                     demander(a, pays, rang(n, a), vers=())
             if any("e" in a for a in suite) and (a := next((a for a in suite if "e" not in a), None)):  # pendant un silence électoral, lui seul restera
                 demander(a, pays, rang(0, a))
@@ -404,11 +415,14 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
             for a in ranger_titres(xs, pays, reprises, 2)[:1]:
                 demander(a, pays, (2.5, True, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
     resumes, hauts = resumes or {}, crans()  # un pays où l'on a constaté des erreurs : le grand y relit tout
-    votes = {i: (sorted(p for p in pour[i] if f"{i} {p}" not in f.tiers), sorted(p for p in cote[i] if f"{i} {p}" not in f.cotes)) for i in rangs}
+    for i in rangs:  # le petit a déjà dit oui : seul le grand doit encore répondre
+        oui[i] = {p: juge3.NET for p in pour[i] if f.tiers.get(f"{i} {p}") == juge3.ATTEND and a_relire(f, vus[i], p)}
+    votes = {i: (sorted(p for p in pour[i] if p in oui[i] or f"{i} {p}" not in f.tiers), sorted(p for p in cote[i] if f"{i} {p}" not in f.cotes)) for i in rangs}
     # Un titre qui expose quelqu'un ne se montre jamais, donc ne se traduit plus ; mais il compte encore pour un pays où personne ne l'a relu.
     vers = {i: [] if f.prives.get(i) == 1 else [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
+    ailleurs = {identite(a) for a in plus} | {i for i, a in vus.items() if any(se_montre(f, a, p) or confirme_a_part(f, a, p) for p in a.get("p", ()))}
     lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i],
-               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"q": f.prives[i]} if i in f.prives else {})}
+               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := oui[i] | {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"sur": 1} if i in ailleurs else {}), **({"q": f.prives[i]} if i in f.prives else {})}
               for i in sorted(rangs, key=rangs.get) if (vers[i] or i not in f.prives or any(votes[i]))]
     # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
     connues = {x["id"]: x for x in lignes}

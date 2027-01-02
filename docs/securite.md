@@ -145,27 +145,27 @@ Contrôlé en ligne le 31 décembre 2026 :
 **La publication**
 
 - [ ] La clé de publication, limitée au Worker du site, rangée dans l'environnement « publication ». Essayer qu'elle échoue sur un autre Worker.
-- [ ] Le travail qui publie toutes les trois heures, avec les droits au minimum.
-- [ ] L'horloge chez Cloudflare, sans aucune adresse publique, et l'e-mail d'alerte.
-- [ ] L'image de conteneur figée par son empreinte.
-- [ ] Les bibliothèques Python du second juge figées par version et par empreinte. Aucun fichier du dépôt ne les fige.
-- [ ] La copie durable des modèles, et la vérification de leurs empreintes avant usage. `chaine/tri/figer.py` les écrit, rien ne les relit.
+- [x] Le travail qui publie toutes les trois heures, avec les droits au minimum. Prouvé le 2 janvier 2027, à l'adresse d'essai.
+- [ ] L'horloge chez Cloudflare, sans aucune adresse publique (posée), et l'e-mail d'alerte (à recevoir une fois).
+- [x] L'image de conteneur figée par son empreinte (`.github/workflows/edition.yml`).
+- [x] Les bibliothèques Python du second juge figées par version et par empreinte (`machine/requirements.txt`).
+- [x] La copie durable des modèles, et la vérification de leurs empreintes avant usage (`chaine/modeles.py`).
 - [ ] L'inventaire des composants, les attestations de provenance et Scorecard.
 
 **Les titres**
 
-- [ ] Le fichier qui garde les titres d'une mise à jour à l'autre, chiffré ou rangé ailleurs. Le dépôt est public : un fichier de travail (« artefact ») peut y être téléchargé par d'autres.
-- [ ] La relecture quotidienne des `robots.txt` de tous les médias affichés. La règle existe (`nous_refuse`, dans `chaine/robots.py`), rien ne l'appelle encore. La page `/robot` promet vingt-quatre heures.
-- [ ] La liste des titres retirés, pour qu'un titre ne revienne pas à la mise à jour suivante.
-- [ ] Les heures de silence posées sur les titres par la chaîne, à partir de `referentiel/elections-france.json`. La page sait déjà les lire.
-- [ ] Le frein sur les pays qui s'emballent.
-- [ ] L'effacement des titres au bout de huit jours, même si plus aucune mise à jour ne vient.
+- [x] Le fichier qui garde les titres d'une mise à jour à l'autre est chiffré (`chaine/edition/passage.py`). Le dépôt est public : un fichier de travail (« artefact ») peut y être téléchargé par d'autres.
+- [x] La relecture quotidienne des `robots.txt` des médias affichés (`chaine/collecte/refus.py`). La page `/robot` promet vingt-quatre heures.
+- [x] La liste des titres retirés, pour qu'un titre ne revienne pas à la mise à jour suivante (`referentiel/retraits.json`).
+- [x] Les heures de silence posées sur les titres par la chaîne (`chaine/edition/silence.py`).
+- [x] Le frein sur les pays qui s'emballent (`chaine/edition/garde.py`).
+- [ ] L'effacement des titres au bout de huit jours, même si plus aucune mise à jour ne vient (construit, à essayer une fois).
 
 **Le navigateur**
 
-- [ ] Le fichier `_headers` du vrai site : une politique sans `unsafe-inline` ni domaine tiers, avec « Trusted Types » exigé.
-- [ ] Le lien « Copier mes choix » relu comme venant d'un inconnu : des codes connus, vingt au plus, le reste ignoré.
-- [ ] La preuve qu'aucun cookie ni script n'est ajouté par l'hébergeur, dans un navigateur vierge.
+- [x] Le fichier `_headers` du vrai site : une politique sans `unsafe-inline` ni domaine tiers, avec « Trusted Types » exigé (`site/sorties.mjs`).
+- [x] Le lien « Copier mes choix » relu comme venant d'un inconnu : des codes connus, vingt au plus, le reste ignoré (`site/commun/choix.js`).
+- [x] La preuve qu'aucun cookie ni script n'est ajouté par l'hébergeur : vingt pages ouvertes dans un navigateur vierge le 2 janvier 2027, aucun cookie, aucune demande ailleurs. À refaire le jour de l'ouverture.
 - [ ] Les notes de Mozilla Observatory et de SSL Labs.
 
 **Le domaine**

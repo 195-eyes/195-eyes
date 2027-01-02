@@ -1,0 +1,34 @@
+name: Dépendances
+
+# Une fois par jour : les correctifs proposés par Dependabot entrent, si tous leurs essais sont verts (scripts/dependances.mjs).
+# Jamais lancé par une proposition : ce travail ne lit que le code de main.
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: dependances
+  cancel-in-progress: false
+
+jobs:
+  fusionner:
+    name: Fusionner les correctifs
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    container: ghcr.io/195-eyes/machine@sha256:9cdf22766eca08a6d7f66989dd2363035d57231eb6bfef68e5756a91bb076d36
+    timeout-minutes: 10
+    environment: dependances
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Lire, vérifier, fusionner
+        env:
+          ROBOT_ID: ${{ vars.ROBOT_ID }}
+          ROBOT_CLE: ${{ secrets.ROBOT_CLE }}
+        run: node scripts/dependances.mjs

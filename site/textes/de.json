@@ -577,8 +577,9 @@
   },
   "controle": {
    "titre": "Die wöchentliche Kontrolle",
-   "p1": "Jede Woche zieht das Programm zufällig bis zu fünf gezeigte Schlagzeilen pro Land. Ein anderes Modell, das nicht zu den Prüfern gehört, beurteilt sie noch einmal. Widerspricht es, wird die Schlagzeile entfernt.",
-   "p2": "Auch dieses andere Modell irrt sich, in {erreur_troisieme} von 100 Fällen, und das berücksichtigen wir. Bei mehr als zwei Widersprüchen in den letzten vierzig kontrollierten Schlagzeilen eines Landes steigen dessen Schwellenwerte um eine Stufe. Nach vierzig Kontrollen ohne Widerspruch sinken sie wieder."
+   "p1": "Jede Woche zieht das Programm zufällig bis zu fünf gezeigte Schlagzeilen pro Land. Ein anderes Modell, {modele_controle}, das nicht zu den Prüfern gehört, beurteilt sie noch einmal. Widerspricht es, wird die Schlagzeile entfernt.",
+   "p2": "Auch dieses andere Modell irrt sich: Es lehnt {erreur_troisieme} von 100 richtigen Schlagzeilen ab, und das berücksichtigen wir. Gibt es bei den letzten vierzig kontrollierten Schlagzeilen eines Landes mehr als zwei Widersprüche, die dieser Fehler nicht erklärt, steigen die Schwellenwerte dieses Landes um eine Stufe. Nach vierzig Kontrollen ohne überzähligen Widerspruch sinken sie wieder.",
+   "p3": "Im letzten Monat: {controles_faits} Schlagzeilen kontrolliert, {controles_refus} entfernt. Letzte Kontrolle: {date_controle}."
   },
   "depeches": {
    "titre": "Die Agenturmeldungen",
@@ -641,7 +642,7 @@
    "cldr": "[Unicode CLDR](cldr): die Namen der Länder und Sprachen (Unicode-Lizenz).",
    "smm": "[State Media Monitor](smm), Daten von 2026: die Kennzeichnung staatlich kontrollierter Medien (CC BY 4.0).",
    "listes": "Die übrigen Listen und Lizenzen stehen im Einzelnen in der [Datei NOTICE](notice) des Codes.",
-   "modeles": "Die Modelle: {modele_juge}, {modele_traduction} und {modele_temoin}, alle unter freier Lizenz.",
+   "modeles": "Die Modelle: {modele_juge}, {modele_traduction}, {modele_temoin} und {modele_controle}, alle unter freier Lizenz.",
    "police": "Die lateinische Schrift stammt aus [Mona Sans](mona) (SIL Open Font License)."
   }
  },

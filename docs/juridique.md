@@ -406,6 +406,7 @@ Le site n'est donc pas soumis à ces obligations, d'après ces textes. Il se veu
 | [State Media Monitor](https://doi.org/10.5281/zenodo.23863495), jeu de données 2026 | CC BY 4.0 | Auteur, titre, lien et modifications indiqués sur la page des sources |
 | [Mona Sans](https://raw.githubusercontent.com/github/mona-sans/main/LICENSE) (police) | SIL Open Font License 1.1, nom « Mona Sans » réservé | Licence jointe. Une version allégée est une version modifiée : elle porte un autre nom ([questions fréquentes de l'OFL](https://openfontlicense.org/ofl-faq/)) |
 | Modèles de traduction : [Gemma 4 12B](https://huggingface.co/google/gemma-4-12b-it) et [Gemma 4 E4B](https://huggingface.co/google/gemma-4-e4b-it) | Apache 2.0 | Nom et licence indiqués sur la page des sources |
+| Contrôle de chaque semaine : [Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B-GGUF) | Apache 2.0 | Nom et licence indiqués sur la page des sources |
 | Second juge, entraîné par nous à partir de [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) | Apache 2.0 | Nom et licence indiqués. Nos modifications sont signalées si le modèle est publié |
 | [jieba](https://github.com/fxsjy/jieba) (mots chinois) | MIT | Notice de droits jointe |
 | [flag-icons](https://github.com/lipis/flag-icons) 7.9.0 (les couleurs des iris, réduites) | MIT | Notice de droits jointe, aussi sur le site (`/licences/`) |

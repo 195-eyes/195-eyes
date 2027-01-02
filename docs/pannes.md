@@ -45,7 +45,7 @@ Dans un dépôt public, GitHub [arrête les départs planifiés](https://docs.gi
 - **La parade** : la chaîne vit dans une image de conteneur à nous, figée par son empreinte. Aucune action tierce hors du strict nécessaire.
 - **Construit** : chaque action est figée par son empreinte, la version de Node est écrite en entier, et la machine est nommée (`ubuntu-24.04`), pas « la dernière ».
 - **Construit aussi** : l'image de conteneur (`machine/Dockerfile`) et sa fabrication (`.github/workflows/machine.yml`).
-- **À construire** : son usage par la publication.
+- **Construit aussi** : toute la mise à jour, publication comprise, tourne dans cette image.
 - **Seul pendant un an** : l'image garde les mêmes outils, donc le même résultat. Le nom de la machine qui la lance finira par disparaître. Ce jour-là, la chaîne s'arrête et le site suit la panne [12](#12-plus-rien-ne-se-met-à-jour), sauf si un second nom de machine est prévu en secours.
 
 ## 4. Le modèle de traduction ou de tri disparaît
@@ -53,7 +53,7 @@ Dans un dépôt public, GitHub [arrête les départs planifiés](https://docs.gi
 - **La parade** : une copie figée chez nous, avec une empreinte par fichier.
 - **Construit** : les modèles tournent sur la machine elle-même, sans service ni clé, et sans rien télécharger pendant le travail. `chaine/tri/figer.py` écrit le second juge dans un dossier, avec l'empreinte de chaque fichier. Un titre dont la traduction n'est pas sûre n'est pas montré.
 - **Construit aussi** : `chaine/modeles.py` prend chaque modèle à son adresse d'origine, à une version figée, puis notre copie si l'origine ne répond pas ; un fichier dont l'empreinte n'est pas la bonne est effacé.
-- **À construire** : la mise en ligne de cette copie.
+- **En ligne** : cette copie, jointe à la version « modeles-1 » du dépôt, en morceaux de moins de deux gigaoctets.
 - **Seul pendant un an** : rien ne change, même si l'auteur d'un modèle le retire. Si la copie elle-même manque, les titres déjà écrits dans la langue du lecteur restent montrables. Les autres attendent, et la page le dit.
 
 ## 5. Des flux meurent en silence
@@ -83,8 +83,9 @@ GDELT donne la plupart des articles. Sans lui, beaucoup de pays se taisent.
 
 - **La parade** : très peu de dépendances. Les correctifs se fusionnent seuls, sept jours après leur sortie, si tous les essais passent. Les correctifs de sécurité aussitôt.
 - **Construit** : aucune dépendance Node. La lecture d'Internet n'utilise que la bibliothèque standard de Python. Dependabot propose les mises à jour chaque semaine, sept jours après leur sortie. Aucun code n'est exécuté chez l'hébergeur.
-- **À construire** : la fusion automatique quand les contrôles sont verts. Les versions figées de `ctranslate2`, `numpy` et `tokenizers`, qui servent au second juge, et du programme qui fait tourner les modèles.
-- **Seul pendant un an** : les correctifs entrent seuls. Un correctif qui casse un essai reste en attente. Le site publié, lui, n'est qu'un dossier de fichiers : une faille de la chaîne ne s'y exécute pas.
+- **Construit aussi** : la fusion automatique, une fois par jour (`scripts/dependances.mjs`, `.github/workflows/dependances.yml`). Elle n'accepte qu'un changement : l'empreinte d'une action déjà utilisée, vers une version plus récente du même grand numéro, et seulement si son auteur a publié cette empreinte. Tous les contrôles doivent être verts. Les bibliothèques de Python et le programme qui fait tourner les modèles sont figés dans l'image de la machine : ils ne changent que si on la refait.
+- **Attend une personne** : un nouveau grand numéro, parce qu'il peut casser une étape que les essais ne voient pas. C'est le contrôle de chaque année, dans le guide d'entretien.
+- **Seul pendant un an** : les petits correctifs entrent seuls. Un correctif qui casse un essai reste en attente. Le site publié, lui, n'est qu'un dossier de fichiers : une faille de la chaîne ne s'y exécute pas.
 
 ## 9. Un quota s'approche
 
@@ -97,7 +98,7 @@ GDELT donne la plupart des articles. Sans lui, beaucoup de pays se taisent.
 
 - **La parade** : les listes officielles relues par un robot : les médias interdits et les dates de vote chaque semaine, les noms de pays chaque mois. Après une dissolution, un vote peut avoir lieu au bout de vingt jours : une lecture par mois ne suffit pas.
 - **Construit** : les listes, chacune avec sa source et sa date de lecture (`referentiel/pays.json`, `referentiel/exclus.json`, `referentiel/elections-france.json`).
-- **À construire** : le robot qui les relit.
+- **Construit aussi** : le robot qui les relit chaque semaine (`chaine/listes.py`). Il range ce qu'il trouve dans la branche des comptages.
 - **Seul pendant un an** : un nom de pays change avec un peu de retard. Un média ajouté à la liste interdite est écarté si son nom correspond sans doute possible à un média du registre. S'il y a un doute, le média sort quand même, en attendant une réponse. Une élection décidée tard, après une dissolution par exemple, est couverte par une sécurité : si les mots « élection » et « France » montent d'un coup un dimanche, le silence s'applique jusqu'à 20 heures.
 - **Ce qui reste fragile** : une loi nouvelle qui demande autre chose qu'une liste. Aucun robot ne la verra.
 

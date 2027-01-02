@@ -37,6 +37,7 @@ COMPARES = 6  # événements proposés à « Comparer » ; il en restera trois a
 PEU = 8       # titres relus pour un événement qui ne sert qu'à « Passé inaperçu »
 EN_ATTENTE = {"pas relu", "pas de témoin"}  # le temps a manqué : ce n'est pas un refus
 TROUS = 8     # quarts d'heure : au-delà de deux heures qui manquent sur vingt-quatre, le site le dit
+CONTROLE = RACINE / "referentiel/controle.json"  # ce que le contrôle de chaque semaine refuse (edition/controle.py)
 RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres retirés à la demande de quelqu'un (scripts/retirer.py)
 # Un titre passe si le second juge est au moins aussi sûr. Le second nombre : quand le premier juge avait un doute.
 # Chaque cran (referentiel/seuils.json) monte ces seuils pour un pays, après des erreurs constatées.
@@ -202,6 +203,12 @@ def retraits() -> frozenset[str]:
     return frozenset(json.loads(RETRAITS.read_text(encoding="utf-8"))["titres"]) if RETRAITS.exists() else frozenset()
 
 
+@functools.lru_cache(1)
+def refuses() -> frozenset[str]:
+    """« identité pays » : le contrôleur n'est pas d'accord avec les juges."""
+    return frozenset(json.loads(CONTROLE.read_text(encoding="utf-8"))["retires"]) if CONTROLE.exists() else frozenset()
+
+
 def court(a: dict) -> bool:
     return len(a["ti"]) in LONGUEUR and len(a["ti"].split()) <= MOTS
 
@@ -241,6 +248,8 @@ def regards(f: Fenetre, niveaux: dict[str, int] | None = None) -> tuple[dict, di
     for a in f.articles.values():
         i = identite(a) if a.get("p") else ""
         for pays in a.get("p", ()):
+            if f"{i} {pays}" in refuses():
+                continue
             if est_oui(a, pays, niveaux.get(pays, 0)):
                 if f.tiers.get(f"{i} {pays}", 1.0) >= GRAND:
                     oui[pays][a["de"]].append(a)
@@ -256,8 +265,8 @@ def regards(f: Fenetre, niveaux: dict[str, int] | None = None) -> tuple[dict, di
 
 
 def confirme(f: Fenetre, a: dict, pays: str) -> bool:
-    """Le troisième juge a lu ce titre, et il est d'accord."""
-    return f.tiers.get(f"{identite(a)} {pays}", 0.0) >= GRAND
+    """Le troisième juge a lu ce titre, et il est d'accord. Le contrôleur n'a rien dit contre."""
+    return f"{identite(a)} {pays}" not in refuses() and f.tiers.get(f"{identite(a)} {pays}", 0.0) >= GRAND
 
 
 def confirme_a_part(f: Fenetre, a: dict, pays: str) -> bool:

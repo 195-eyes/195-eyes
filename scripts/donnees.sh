@@ -28,7 +28,7 @@ case "$1" in
     mkdir -p donnees/comptages donnees/veille
     ;;
   poser)
-    for f in donnees/veille/{flux-sante,listes,refus,https}.json travail/{refus,https}.json; do
+    for f in donnees/veille/{flux-sante,listes,refus,https,controle,seuils}.json travail/{refus,https}.json; do
       if [ -f "$f" ]; then cp "$f" referentiel/; fi
     done
     ;;

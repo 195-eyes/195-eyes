@@ -576,8 +576,9 @@
   },
   "controle": {
    "titre": "Le contrôle de chaque semaine",
-   "p1": "Chaque semaine, la machine tire au hasard jusqu’à cinq titres montrés par pays. Un autre modèle, différent de tous les juges, les rejuge. Un désaccord retire le titre.",
-   "p2": "Cet autre modèle se trompe aussi, {erreur_troisieme} fois sur 100, et nous en tenons compte. Au-delà de deux désaccords sur les quarante derniers titres contrôlés d’un pays, ses seuils montent d’un cran. Après quarante contrôles sans désaccord, ils redescendent."
+   "p1": "Chaque semaine, la machine tire au hasard jusqu’à cinq titres montrés par pays. Un autre modèle, {modele_controle}, différent de tous les juges, les rejuge. Un désaccord retire le titre.",
+   "p2": "Cet autre modèle se trompe aussi : il refuse {erreur_troisieme} titres justes sur 100, et nous en tenons compte. Au-delà de deux désaccords que son erreur n’explique pas, sur les quarante derniers titres contrôlés d’un pays, les seuils de ce pays montent d’un cran. Ils redescendent après quarante contrôles sans désaccord de trop.",
+   "p3": "Depuis un mois, {controles_faits} titres contrôlés et {controles_refus} retirés. Dernier contrôle : {date_controle}."
   },
   "depeches": {
    "titre": "Les dépêches",
@@ -640,7 +641,7 @@
    "cldr": "[Unicode CLDR](cldr) : les noms des pays et des langues (licence Unicode).",
    "smm": "[State Media Monitor](smm), données de 2026 : l’étiquette des médias contrôlés par un État (CC BY 4.0).",
    "listes": "Le détail des autres listes et des licences est dans le [fichier NOTICE](notice) du code.",
-   "modeles": "Les modèles : {modele_juge}, {modele_traduction} et {modele_temoin}, tous sous licence libre.",
+   "modeles": "Les modèles : {modele_juge}, {modele_traduction}, {modele_temoin} et {modele_controle}, tous sous licence libre.",
    "police": "La police latine vient de [Mona Sans](mona) (SIL Open Font License)."
   }
  },

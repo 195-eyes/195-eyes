@@ -576,8 +576,9 @@
   },
   "controle": {
    "titre": "The weekly check",
-   "p1": "Every week, the machine draws up to five displayed headlines per country at random. Another model, different from all the judges, judges them again. A disagreement removes the headline.",
-   "p2": "This other model makes mistakes too, {erreur_troisieme} times out of 100, and we allow for that. Beyond two disagreements in the last forty headlines checked for a country, its thresholds go up a notch. After forty checks with no disagreement, they come back down."
+   "p1": "Every week, the machine draws up to five displayed headlines per country at random. Another model, {modele_controle}, different from all the judges, judges them again. A disagreement removes the headline.",
+   "p2": "This other model makes mistakes too: it rejects {erreur_troisieme} correct headlines out of 100, and we allow for that. When the last forty headlines checked for a country show more than two disagreements that its error does not explain, that country’s thresholds go up a notch. They come back down after forty checks with no excess disagreement.",
+   "p3": "Over the past month, {controles_faits} headlines checked and {controles_refus} removed. Last check: {date_controle}."
   },
   "depeches": {
    "titre": "Agency stories",
@@ -640,7 +641,7 @@
    "cldr": "[Unicode CLDR](cldr): names of countries and languages (Unicode licence).",
    "smm": "[State Media Monitor](smm), 2026 data: the label on state-controlled outlets (CC BY 4.0).",
    "listes": "The other lists and licences are set out in the [NOTICE file](notice) of the code.",
-   "modeles": "The models: {modele_juge}, {modele_traduction} and {modele_temoin}, all under open licences.",
+   "modeles": "The models: {modele_juge}, {modele_traduction}, {modele_temoin} and {modele_controle}, all under open licences.",
    "police": "The Latin typeface comes from [Mona Sans](mona) (SIL Open Font License)."
   }
  },

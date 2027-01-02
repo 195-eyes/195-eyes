@@ -103,6 +103,19 @@
      "sha256": "011689dbd2c496d15c09ed4301c12ead2ec9a25f1bb9180dc9f7d5ecff4cdc0d"
     }
    ]
+  },
+  "controleur": {
+   "role": "contrôle de chaque semaine, d'une autre famille que les juges",
+   "licence": "Apache-2.0",
+   "de": "Qwen/Qwen3-8B-GGUF",
+   "fichiers": [
+    {
+     "nom": "controleur.gguf",
+     "octets": 5027783488,
+     "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+     "source": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/7c41481f57cb95916b40956ab2f0b139b296d974/Qwen3-8B-Q4_K_M.gguf"
+    }
+   ]
   }
  }
 }

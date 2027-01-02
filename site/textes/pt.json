@@ -578,8 +578,9 @@
   },
   "controle": {
    "titre": "O controle semanal",
-   "p1": "Toda semana, a máquina sorteia até cinco títulos mostrados por país. Outro modelo, diferente de todos os juízes, volta a julgá-los. Um desacordo retira o título.",
-   "p2": "Esse outro modelo também erra, {erreur_troisieme} vezes em 100, e levamos isso em conta. Quando há mais de dois desacordos nos últimos quarenta títulos controlados de um país, os limiares dele sobem um grau. Depois de quarenta controles sem desacordo, voltam a descer."
+   "p1": "Toda semana, a máquina sorteia até cinco títulos mostrados por país. Outro modelo, {modele_controle}, diferente de todos os juízes, volta a julgá-los. Um desacordo retira o título.",
+   "p2": "Esse outro modelo também erra: recusa {erreur_troisieme} títulos corretos em cada 100, e levamos isso em conta. Quando os últimos quarenta títulos controlados de um país têm mais de dois desacordos que esse erro não explica, os limiares do país sobem um grau. Voltam a descer depois de quarenta controles sem desacordo a mais.",
+   "p3": "No último mês, {controles_faits} títulos controlados e {controles_refus} retirados. Último controle: {date_controle}."
   },
   "depeches": {
    "titre": "As notícias de agência",
@@ -642,7 +643,7 @@
    "cldr": "[Unicode CLDR](cldr): os nomes dos países e dos idiomas (licença Unicode).",
    "smm": "[State Media Monitor](smm), dados de 2026: a etiqueta dos meios de comunicação controlados por um Estado (CC BY 4.0).",
    "listes": "O detalhe das outras listas e das licenças está no [arquivo NOTICE](notice) do código.",
-   "modeles": "Os modelos: {modele_juge}, {modele_traduction} e {modele_temoin}, todos sob licença livre.",
+   "modeles": "Os modelos: {modele_juge}, {modele_traduction}, {modele_temoin} e {modele_controle}, todos sob licença livre.",
    "police": "A fonte das letras latinas vem da [Mona Sans](mona) (SIL Open Font License)."
   }
  },

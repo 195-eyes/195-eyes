@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        modele: [grand, petit]
+        modele: [grand, petit, controleur]
     permissions:
       contents: write # joindre les morceaux à la version
     steps:

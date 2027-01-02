@@ -52,12 +52,13 @@ Aucun n'est écrit dans les textes. S'il en manque un, sa phrase ne se montre pa
 |---|---|
 | `{justesse}`, `{marge}`, `{justesse_apart}`, `{rappel}`, `{marge_rappel}`, `{titres_mesure}`, `{langues_mesure}`, `{date_mesure}` | L'examen général. La marge est en points. |
 | `{examens_reussis}` | Les examens des pays. |
-| `{erreur_troisieme}` | Le modèle du contrôle de chaque semaine, mesuré avant de servir. |
+| `{erreur_troisieme}` | Le modèle du contrôle de chaque semaine, mesuré avant de servir : combien de titres justes il refuse, sur 100. |
+| `{controles_faits}`, `{controles_refus}`, `{date_controle}` | Ce que ce contrôle a lu et retiré depuis un mois, et le jour du dernier. Compté par la chaîne. |
 | `{paires_mesure}`, `{justesse_paires}`, `{surlignages_mesure}`, `{justesse_surlignages}` | La preuve des sujets et des mots surlignés. |
 | `{titres_traduction}`, `{langues_traduction}`, `{justesse_traduction}`, `{date_traduction}` | L'essai de traduction. |
 | `{articles_jour}`, `{flux_lus}`, `{medias_reconnus}`, `{couverts}` | La collecte et le registre des médias. `{couverts}` : pays et territoires qui ont un média reconnu. |
 | `{medias_minimum}`, `{seuil_inapercu}`, `{seuil_change}` | Les réglages du calcul, lus dans le code. |
-| `{modele_juge}`, `{modele_traduction}`, `{modele_temoin}` | Le nom et la version des modèles en service. |
+| `{modele_juge}`, `{modele_traduction}`, `{modele_temoin}`, `{modele_controle}` | Le nom et la version des modèles en service. |
 | `{date_methode}` | Le dernier changement de la page « Méthode ». |
 | `{jours_statistiques}`, `{telephone_hebergeur}` | L'hébergeur, à la source officielle. |
 

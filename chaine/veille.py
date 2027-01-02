@@ -28,7 +28,7 @@ MOTS = {
     "retard": ("le site ne se met plus à jour", "L'édition en ligne a plus d'un jour.", "Le site marche, avec les titres et l'heure de ce jour-là.", "La machine continue d'essayer. Au bout de huit jours, les titres s'effacent et il reste les chiffres.",
                "Le site 195 Eyes ne se met plus à jour : lis docs/pannes.md, trouve pourquoi et répare."),
     "domaine": ("l'adresse du site va expirer", "Le nom 195-eyes.com finit dans moins de vingt jours, et Cloudflare ne l'a pas encore renouvelé. C'est souvent la carte de paiement.", "Rien pour l'instant.",
-                "À la date de fin, le site disparaît, et quelqu'un d'autre peut prendre l'adresse. Regardez la carte de paiement dans votre compte Cloudflare, puis « Domain Registration ».",
+                "À la date de fin, le site disparaît, et quelqu'un d'autre peut prendre l'adresse. Regarde la carte de paiement dans ton compte Cloudflare, puis « Domain Registration ».",
                 "Le domaine de 195 Eyes n'est pas renouvelé : dis-moi où cliquer."),
 }
 
@@ -77,8 +77,8 @@ def regarder(maintenant: datetime.datetime, lire=_json, jeton: str = "", passer:
 
 def message(panne: str) -> tuple[str, str]:
     sujet, passe, voient, sinon, phrase = MOTS[panne]
-    return f"195 Eyes : {sujet}", "\n\n".join((f"Ce qui se passe : {passe}", f"Ce que voient les visiteurs : {voient}", f"Si vous ne faites rien : {sinon}",
-                                               f"Si vous avez encore Claude Code, collez cette phrase dans le dossier du site : « {phrase} »", "Vous ne recevrez pas d'autre message pour cette panne."))
+    return f"195 Eyes : {sujet}", "\n\n".join((f"Ce qui se passe : {passe}", f"Ce que voient les visiteurs : {voient}", f"Si tu ne fais rien : {sinon}",
+                                               f"Si tu as encore Claude Code, colle cette phrase dans le dossier du site : « {phrase} »", "Tu ne recevras pas d'autre message pour cette panne."))
 
 
 def ecrire(sujet: str, texte: str) -> None:

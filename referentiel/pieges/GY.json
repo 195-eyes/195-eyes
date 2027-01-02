@@ -164,6 +164,51 @@
  ],
  "pieges": [
   {
+   "mot": "Guyana",
+   "langues": [
+    "it"
+   ],
+   "sens": "en italien, le Guyana ou la Guyane française",
+   "ecarte_si": [
+    "Parigi",
+    "francese",
+    "francesi",
+    "Cayenna",
+    "Kourou",
+    "Macron",
+    "Francia",
+    "Ariane"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Essequibo",
+    "Exxon",
+    "Venezuela"
+   ]
+  },
+  {
+   "mot": "Guyana",
+   "langues": [
+    "hu"
+   ],
+   "sens": "en hongrois, le Guyana ou la Guyane française",
+   "ecarte_si": [
+    "Párizs",
+    "francia",
+    "Franciaország",
+    "Cayenne",
+    "Kourou",
+    "Macron",
+    "Ariane"
+   ],
+   "garde_si": [
+    "Georgetown",
+    "Essequibo",
+    "Exxon",
+    "Venezuela"
+   ]
+  },
+  {
    "mot": "Guyane",
    "langues": [
     "fr"

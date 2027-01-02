@@ -274,7 +274,7 @@ class Edition:
         for n, e in enumerate(self.nouvelles, 1):
             xs, k = self.confirmes(e), f"e{n}"
             tete = editer.la_tete(self.f, e)
-            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if tete else {} if editer.candidats(e) else dict.fromkeys(e.get("muets", ()))  # aucun titre ne peut le dire : on ne sait pas
+            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if tete else {} if len(editer.candidats(e)) == editer.TETES else dict.fromkeys(e.get("muets", ()))  # moins de trois titres ont pu être essayés : on ne sait pas
             if len(xs) < 3 and tete and dits and (any(self.meme(a, tete) is None for a in relies.get(id(e), ())) or editer.accords(self.f, e, self.registre.trouver)):
                 # L'événement n'est pas encore relu ; ou il est vrai, et trop peu de ses titres peuvent se montrer. Une absence ne s'oublie pas : on ne sait pas la dire.
                 dits = {p: oui and None for p, oui in dits.items()}

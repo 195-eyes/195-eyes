@@ -85,7 +85,7 @@ def message(panne: str) -> tuple[str, str]:
 def ecrire(sujet: str, texte: str) -> None:
     corps = {"to": os.environ["ADRESSE_ALERTE"], "from": {"address": "contact@195-eyes.com", "name": "195 Eyes"}, "subject": sujet, "text": texte}
     r = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_COMPTE']}/email/sending/send", json.dumps(corps).encode(),
-                               {"Authorization": f"Bearer {os.environ['CLOUDFLARE_CLE']}", "Content-Type": "application/json"})
+                               {"Authorization": f"Bearer {os.environ['CLOUDFLARE_CLE_ALERTES']}", "Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=30) as f:  # noqa: S310 — adresse figée
         if not json.load(f).get("success"):
             raise OSError("refusé")
@@ -102,7 +102,7 @@ def suivre(etat: dict[str, bool | None], alertes: dict[str, str], maintenant: da
             r[p] = maintenant.strftime("%Y-%m-%d")
             print(f"e-mail parti : {p}")
         except (OSError, KeyError) as e:
-            print(f"::warning::{p} : l'e-mail n'est pas parti ({type(e).__name__})")
+            print(f"::warning::{p} : l'e-mail n'est pas parti ({type(e).__name__} {getattr(e, 'code', '')})")
     return r
 
 

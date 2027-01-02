@@ -145,6 +145,7 @@ Contrôlé en ligne le 31 décembre 2026 :
 **La publication**
 
 - [ ] La clé de publication, limitée au Worker du site, rangée dans l'environnement « publication ». Essayer qu'elle échoue sur un autre Worker.
+- [ ] La clé des alertes, à part : elle sait seulement envoyer un e-mail et lire des compteurs. L'offre gratuite de Cloudflare n'envoie qu'aux adresses vérifiées du compte. Créée le 2 janvier 2027, parce que la clé de publication n'a pas le droit d'écrire et ne voit pas l'horloge.
 - [x] Le travail qui publie toutes les trois heures, avec les droits au minimum. Prouvé le 2 janvier 2027, à l'adresse d'essai.
 - [ ] L'horloge chez Cloudflare, sans aucune adresse publique (posée), et l'e-mail d'alerte (à recevoir une fois).
 - [x] L'image de conteneur figée par son empreinte (`.github/workflows/edition.yml`).

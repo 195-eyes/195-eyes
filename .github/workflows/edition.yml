@@ -460,7 +460,7 @@ jobs:
         env:
           JETON: ${{ secrets.GITHUB_TOKEN }}
           ADRESSE_ALERTE: ${{ secrets.ADRESSE_ALERTE }}
-          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_CLE_ALERTES: ${{ secrets.CLOUDFLARE_CLE_ALERTES }}
           CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
           LAISSEZ_PASSER: ${{ secrets.LAISSEZ_PASSER }}
           SITE: https://essai.195-eyes.com
@@ -468,7 +468,7 @@ jobs:
       - name: Les compteurs
         env:
           JETON: ${{ secrets.GITHUB_TOKEN }}
-          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_CLE_ALERTES: ${{ secrets.CLOUDFLARE_CLE_ALERTES }}
           CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
         run: python3 chaine/compteurs.py donnees/veille/compteurs.json
       - name: Le médecin des flux, une fois par semaine

@@ -244,6 +244,12 @@ class Parole(unittest.TestCase):
         e = self.edition({})
         e.nouvelles = [{"montrer": xs, "muets": {"JP": [a(9, "JP")]}, "pays": [], "sujets": []}]
         self.assertEqual((e.les_evenements()[2], e.doute), ({}, {"JP"}))
+        for vagues, doute in ((2, {"JP"}), (3, set())):  # deux titres vagues et pas de troisième à essayer : on ne sait pas ; trois vagues : ce n'est qu'un sujet
+            ys = [a(n, "DE") for n in range(vagues)]
+            e = self.edition({f"{editer.identite(y)} fait": .1 for y in ys})
+            e.nouvelles = [{"montrer": ys + xs, "muets": {"JP": [a(9, "JP")]}, "pays": [], "sujets": []}]
+            e.les_evenements()
+            self.assertEqual(e.doute, doute)
 
     def test_un_evenement_trop_vague_ne_prend_la_place_de_personne(self):
         f, i = editer.Fenetre(), editer.identite

@@ -1,10 +1,13 @@
 """Les compteurs et la version sobre."""
+import contextlib
 import datetime
+import io
 import json
 import pathlib
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
 import compteurs  # noqa: E402
@@ -28,6 +31,16 @@ class Compteurs(unittest.TestCase):
         def ligne(nom, n):
             return {"dimensions": {"scriptName": nom}, "sum": {"requests": n}}
         self.assertEqual(compteurs.appels({"data": {"viewer": {"accounts": [{"workersInvocationsAdaptive": [ligne("195-eyes-horloge", 48), ligne("un-autre", 90000)]}]}}}), 48)
+
+    def test_zero_appel_veut_dire_non_lu(self):
+        """Une clé qui ne voit pas l'horloge répond zéro, sans erreur : ce n'est pas un feu vert."""
+        def reponse(n):
+            return lambda u, *_: {"workflow_runs": []} if "github" in u else {"data": {"viewer": {"accounts": [{"workersInvocationsAdaptive": [{"dimensions": {"scriptName": "195-eyes-horloge"}, "sum": {"requests": n}}] if n else []}]}}}
+        for n, attendu in ((0, None), (48, 48)):
+            with tempfile.TemporaryDirectory() as d, mock.patch.object(compteurs, "_json", reponse(n)), contextlib.redirect_stdout(io.StringIO()), \
+                    mock.patch.object(sys, "argv", ["compteurs.py", str(pathlib.Path(d, "c.json"))]), mock.patch.dict("os.environ", {"JETON": "x", "CLOUDFLARE_CLE_ALERTES": "x", "CLOUDFLARE_COMPTE": "x"}):
+                compteurs.principal()
+                self.assertEqual(json.loads(pathlib.Path(d, "c.json").read_text(encoding="utf-8"))["lus"]["appels calculés"], attendu)
 
     def test_la_version_sobre(self):
         def sobre(h, avant=False):

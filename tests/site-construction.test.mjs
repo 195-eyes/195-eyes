@@ -99,7 +99,7 @@ test('la version de sommeil ne contient plus un seul titre, ni dans une page, ni
   for (const f of fs.readdirSync(sortie, { recursive: true, withFileTypes: true })) {
     if (!f.isFile() || /\.(woff2|png)$/.test(f.name)) continue;
     const s = fs.readFileSync(path.join(f.parentPath, f.name), 'utf8'); articles += f.name.endsWith('.html') && s.includes('data-titre="') ? 1 : 0; for (const [u] of s.matchAll(/https:\/\/[^"<>\s\\]+/g)) adresses.add(u.replaceAll('&amp;', '&'));
-    for (const x of s.split(/[<>"]/)) { const y = x.replaceAll('&amp;', '&').replaceAll('&#39;', "'").trim(); if (mots.has(y)) restes.add(`${f.name} : ${y}`); }
+    for (const x of s.split(/[<>"]/)) { const y = x.replaceAll('&#39;', "'").replaceAll('&amp;', '&').trim(); if (mots.has(y)) restes.add(`${f.name} : ${y}`); }
   }
   assert.deepEqual([...restes], []); assert.deepEqual(titres.filter((x) => adresses.has(x.u)).map((x) => x.u), []); assert.equal(articles, 0);
   assert.equal(JSON.parse(fs.readFileSync(path.join(sortie, 'etat.json'), 'utf8')).sommeil, true);

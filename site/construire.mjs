@@ -107,7 +107,7 @@ export async function construire({ edition, sortie, fils = Math.min(4, os.availa
   return bilan;
 }
 
-function verifier(site, faits, pages, communs, tus) {
+export function verifier(site, faits, pages, communs, tus) {
   const fautes = []; const noms = new Set(); const octets = faits.reduce((n, x) => n + x.octets, 0);
   for (const x of faits) { if (noms.has(x.f)) fautes.push(`deux fichiers au même endroit : ${x.f}`); noms.add(x.f); if (x.octets > BUDGETS.octets) fautes.push(`${x.f} : ${x.octets} octets`); if (x.petit && x.gz > BUDGETS.petit) fautes.push(`${x.f} : ${Math.round(x.gz / 1024)} Ko, ${BUDGETS.petit / 1024} au plus`); }
   if (faits.length > BUDGETS.fichiers) fautes.push(`${faits.length} fichiers, ${BUDGETS.fichiers} au plus`);

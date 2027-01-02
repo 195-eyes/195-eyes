@@ -34,6 +34,8 @@ test('une édition d’avant, une page changée, un cookie, une protection absen
     [(r, u) => (u === '/fr/' ? { ...r, corps: 'accueil<script src="/cdn-cgi/x.js"></script>' } : r), /^\/fr\/ : la page servie/],
     [(r) => ({ ...r, tetes: { ...r.tetes, 'set-cookie': 'a=b' } }), /un cookie/],
     [(r) => ({ ...r, tetes: { ...r.tetes, 'content-security-policy': "default-src 'none'; script-src 'unsafe-inline'" } }), /en-tête content-security-policy/],
+    ...['strict-transport-security', 'x-content-type-options', 'referrer-policy', 'permissions-policy', 'cross-origin-opener-policy'].map((nom) => [(r) => { const { [nom]: _, ...tetes } = r.tetes; return { ...r, tetes }; }, new RegExp(`en-tête ${nom}`)]),
+    [(r) => ({ ...r, tetes: { ...r.tetes, 'strict-transport-security': 'max-age=0' } }), /en-tête strict-transport-security/],
     [(r) => ({ ...r, statut: 200 }), /une page perdue répond 200/],
     [(r, u) => (u === '/fr/sujets' ? { ...r, statut: 403 } : r), /\/fr\/sujets : réponse 403/],
     [(r, u) => (u === '/x/base-fr.js' ? { ...r, statut: 404 } : r), /\/x\/base-fr\.js : réponse 404/],

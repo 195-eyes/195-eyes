@@ -7,9 +7,9 @@ import path from 'node:path';
 import test, { after, before } from 'node:test';
 import { preparer } from '../scripts/publier.mjs';
 import { LANGUES, SITE } from '../site/adresses.mjs';
-import { construire } from '../site/construire.mjs';
+import { construire, verifier } from '../site/construire.mjs';
 import { TITRE_PLUS_TARD, TITRE_TU, fabriquer } from '../site/essais/edition-inventee.mjs';
-import { lireEntetes } from '../site/essais/servir.mjs';
+import { lireEntetes, sansScripts } from '../site/essais/servir.mjs';
 import { poserMentions } from '../site/mentions.mjs';
 import { BUDGETS } from '../site/poids.mjs';
 import { empreinteCsp } from '../site/sorties.mjs';
@@ -41,7 +41,7 @@ test('chaque page : une langue, un titre, un grand titre, une adresse', () => {
   for (const [u, { s, genre, l }] of pages) {
     const ici = (re) => (s.match(re) ?? []).length;
     assert.match(s, new RegExp(`^<!DOCTYPE html>\\n<html lang="${l}" dir="${l === 'ar' ? 'rtl' : 'ltr'}">`), u); assert.equal(ici(/<h1[ >]/g), 1, u); assert.equal(ici(/<title>[^<]+<\/title>/g), 1, u); assert.equal(ici(/<main /g), 1, u);
-    assert.ok(!/undefined|\[object|NaN|\{[a-z_]+2?\}(?!<\/(?:a|h2|title|p))/.test(s.replace(/<script[\s\S]*?<\/script>/g, '').replaceAll('{n}', '')), `${u} : une valeur manque`);
+    assert.ok(!/undefined|\[object|NaN|\{[a-z_]+2?\}(?!<\/(?:a|h2|title|p))/.test(sansScripts(s).replaceAll('{n}', '')), `${u} : une valeur manque`);
     const ids = attr(s, / id="([^"]+)"/g); assert.equal(new Set(ids).size, ids.length, `${u} : deux fois le même repère`);
     if (genre !== '404' && genre !== 'racine') for (const m of ['main', 'header', 'footer', 'nav']) assert.ok(s.includes(`<${m}`), `${u} ${m}`);
   }
@@ -68,7 +68,7 @@ test('la politique de contenu : chaque script court a son empreinte, rien d’au
   const csp = lireEntetes(lire('_headers'))('/fr/')['content-security-policy']; const vus = new Set();
   for (const [u, { s }] of pages) {
     for (const [, a, c] of s.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)) { if (/ src="\/x\/[\w.-]+\.js"/.test(a)) assert.equal(c, '', u); else if (/ type="application\/(ld\+)?json"/.test(a)) JSON.parse(c); else { assert.equal(a, '', u); vus.add(empreinteCsp(c)); } }
-    const balises = s.replace(/<script[\s\S]*?<\/script>/g, ''); assert.ok(!/<style|<iframe|<object|<embed|<base|<form[^>]* action=/i.test(balises), u); assert.ok(![...balises.matchAll(/<[a-z][^<>]*>/g)].some(([b]) => / (?:style|on[a-z]+)=/.test(b.replace(/"[^"]*"/g, '""'))), `${u} : style ou geste dans une balise`);
+    const balises = sansScripts(s); assert.ok(!/<style|<iframe|<object|<embed|<base|<form[^>]* action=/i.test(balises), u); assert.ok(![...balises.matchAll(/<[a-z][^<>]*>/g)].some(([b]) => / (?:style|on[a-z]+)=/.test(b.replace(/"[^"]*"/g, '""'))), `${u} : style ou geste dans une balise`);
     for (const x of attr(balises, /<(?:img|script|link|source|image|use)\b[^>]*? (?:src|href)="([^"]+)"/g)) assert.ok(x.startsWith('/') || x.startsWith('#') || x.startsWith(SITE), `${u} : ${x}`);
   }
   for (const e of vus) assert.ok(csp.includes(e), e); assert.equal(vus.size, 6);
@@ -97,7 +97,7 @@ test('chaque absence a sa raison', () => {
 });
 
 test('sans JavaScript, tout se lit et se parcourt', () => {
-  const s = page('/fr/france').replace(/<script[\s\S]*?<\/script>/g, '');
+  const s = sansScripts(page('/fr/france'));
   for (const x of ['pays parlent', 'Œil ouvert', 'Cinq titres à lire', 'Ce qui change', 'Lire l’article traduit']) assert.ok(s.includes(x), x);
   const yeux = attr(s, /<li data-etat="ouvert" data-pays="[A-Z]{2}"[^>]*><a href="#([A-Z]{2})"/g); assert.ok(yeux.length > 50); for (const c of yeux) assert.ok(s.includes(`<div id="${c}" data-de=`), `${c} : son œil ne mène à rien`);
   assert.equal((s.match(/<li data-etat=/g) ?? []).length, 220);
@@ -157,5 +157,9 @@ test('une faute arrête tout, et l’ancien site reste en place', async () => {
   const e = JSON.parse(fs.readFileSync(path.join(edition, 'edition.json'), 'utf8')); const essai = async (change, message) => { const x = structuredClone(e); change(x); const d = path.join(D, 'cassee'); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'edition.json'), JSON.stringify(x)); await assert.rejects(() => faire({ edition: d }), message); };
   await essai((x) => { x.format = 2; }, /format inconnu/); await essai((x) => { x.vues.FR.n++; }, /pays annoncés/); await essai((x) => { x.vues.FR.cinq = [999_999]; }, /n'existe pas/); await essai((x) => { x.titres[3].h = 'hier'; }, /pas une date/); await essai((x) => { delete x.lus[Object.keys(x.vues.FR.parlent)[0]]; }, /aucun journal/);
   const { total } = BUDGETS.autre; BUDGETS.autre.total = 1000; try { await assert.rejects(() => faire(), /total \d+, 1000 au plus/); } finally { BUDGETS.autre.total = total; }
+  // Pour publier, rien ne manque : ni une langue, ni ce que la loi demande. Et aucun lien ne mène à une page absente.
+  const moins = path.join(D, 'moins'); fs.cpSync(textes, moins, { recursive: true }); fs.rmSync(path.join(moins, 'de.json')); await assert.rejects(() => faire({ textes: moins, essai: false }), /pas de textes en de/);
+  const sansTelephone = path.join(D, 'sans-telephone'); fs.cpSync(new URL('../referentiel', import.meta.url), sansTelephone, { recursive: true }); fs.rmSync(path.join(sansTelephone, 'mesures.json'), { force: true }); fs.cpSync(edition, path.join(D, 'muette'), { recursive: true }); fs.rmSync(path.join(D, 'muette/mesures.json')); await assert.rejects(() => faire({ edition: path.join(D, 'muette'), referentiel: sansTelephone, essai: false }), /telephone_hebergeur manque/);
+  const faits = [{ f: 'fr/ici.html', octets: 1 }]; const une = { u: '/fr/ici', f: 'fr/ici.html', genre: 'pays', liens: ['/fr/ici', '/fr/nulle-part'], html: 1, total: 1, requetes: 1, js: 1 }; assert.deepEqual(verifier(null, faits, [une], { poids: {}, css: 'x' }, new Set()).fautes, ['lien mort : /fr/nulle-part, dans /fr/ici']);
   const autre = path.join(D, 'autre'); fs.mkdirSync(autre); fs.writeFileSync(path.join(autre, 'a.txt'), 'x'); await assert.rejects(() => faire({ sortie: autre }), /autre chose/); assert.deepEqual(tous(), noms);
 });

@@ -51,7 +51,7 @@ export function cadre(site, l, genre, { code = null, seo, titre: nom, descriptio
   const titrePage = nom ?? titrer(t, seo, { ...f, ...vars }); const detail = description ?? (seo ? t(`seo.${seo}.detail`, { ...f, ...vars }) : null);
   return {
     l, sens: l === 'ar' ? 'rtl' : 'ltr', genre, code, moi, f, u, titre: titrePage, description: detail, indexer,
-    heure: site.heure, prochaine: site.prochaine, sources: site.sources, silence: site.silence, auMoins: site.auMoins, nLus: Object.keys(site.lus).length,
+    heure: site.heure, prochaine: site.prochaine, sources: site.sources, silence: site.silence, silenceEntier: site.silenceEntier, auMoins: site.auMoins, nLus: Object.keys(site.lus).length,
     canonique: SITE + (genre === '404' ? u : va(genre, l, code)),
     langues: LANGUES.map((k) => ({ l: k, nom: site.paroles[k]('commun.langue'), sens: k === 'ar' ? 'rtl' : 'ltr', u: genre === '404' ? va('aujourdhui', k) : va(genre, k, code) })),
     parDefaut: genre === 'aujourdhui' && !code ? SITE + va('racine') : SITE + va(genre === '404' ? 'racine' : genre, 'en', code),

@@ -126,9 +126,12 @@
    "verification_detail": "Até o fim desse trabalho, não mostramos nenhum título que fale dele.",
    "sans_traduction": "{Presse2} fala {du_pays}, mas os títulos ainda esperam uma tradução confiável.",
    "sans_traduction_detail": "Os títulos originais estão na lista dos artigos contados.",
+   "tu": "{Presse2} fala {du_pays}, mas não mostramos os títulos até o fim da votação na França.",
+   "sans_titre": "{Presse2} fala {du_pays}, mas por enquanto não podemos mostrar nenhum dos títulos.",
    "titre_attente": "Título à espera de uma tradução confiável.",
    "peu_medias": "Os meios de comunicação que lemos {en_pays} são poucos demais para afirmar isso.",
    "silence": "Até {date}, às {heure}, hora de Paris, não mostramos nem contamos nenhum título sobre a eleição na França.",
+   "silence_titres": "Até {date}, às {heure}, hora de Paris, não mostramos nenhum título sobre a eleição na França.",
    "silence_detail": "A lei francesa proíbe anunciar um resultado antes do fim da votação. Ficamos em silêncio em todos os idiomas.",
    "hors_ligne": "Este aparelho está sem internet. Veja a última página guardada nele, de {date}, às {heure}.",
    "copie": "O site não responde. Veja a última página guardada neste aparelho, de {date}, às {heure}.",
@@ -157,6 +160,7 @@
   "vide_detail": "Não encontramos nada de que tenhamos certeza sobre {pays} na imprensa dos outros países.",
   "vide_ou": "Os países de que mais se fala",
   "cinq": "Cinco títulos para ler",
+  "titres": "Títulos para ler",
   "moins_de_cinq": {
    "one": "Um título para ler",
    "other": "{n} títulos para ler"
@@ -277,6 +281,7 @@
    "one": "Encontramos {n} grande tema quase ausente {de_presse}, mas os títulos ainda esperam uma tradução confiável.",
    "other": "Encontramos {n} grandes temas quase ausentes {de_presse}, mas os títulos ainda esperam uma tradução confiável."
   },
+  "sans_titre": "Encontramos grandes temas quase ausentes {de_presse}, mas por enquanto não podemos mostrar os títulos.",
   "peu_medias_detail": "Lemos {medias}. São necessários pelo menos {medias_minimum} para falar de uma ausência."
  },
  "pays": {
@@ -605,7 +610,7 @@
   },
   "silence": {
    "titre": "As eleições na França",
-   "p1": "Nos fins de semana de votação nacional na França, o site não mostra nem conta nenhum título sobre a eleição, em nenhum idioma. Esse silêncio começa na sexta-feira à noite e termina no domingo às 20 horas, hora de Paris. Ele segue as regras francesas sobre os resultados e as pesquisas de opinião, com uma margem."
+   "p1": "Nos fins de semana em que toda a França vota, o site não mostra nem conta nenhum título sobre a eleição, em nenhum idioma. Esse silêncio começa na sexta-feira ao meio-dia e termina no domingo às 20h05, hora de Paris. Ele vale também para as eleições locais. Ele segue as regras francesas sobre os resultados e as pesquisas de opinião, com uma margem."
   },
   "limites": {
    "titre": "Os limites e os vieses",

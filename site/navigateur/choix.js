@@ -29,7 +29,7 @@ place.addEventListener('click', async (e) => {
   const copier = e.target.closest('[data-copier-choix]'); if (copier) { try { await navigator.clipboard.writeText(enLien(suivis.lire())); copier.textContent = t('suivre.copie'); } catch { copier.textContent = t('partage.echec_copie'); } }
   if (e.target.closest('[data-tout-effacer]')) {
     // Tout : les suivis, le pays, la langue, l'arrêt des animations, et la page gardée pour lire hors ligne.
-    for (const s of [localStorage, sessionStorage]) for (const k of Object.keys(s)) if (k.startsWith('195.')) s.removeItem(k);
+    for (const s of ['localStorage', 'sessionStorage']) try { for (const k of Object.keys(window[s])) if (k.startsWith('195.')) window[s].removeItem(k); } catch { /* un navigateur qui refuse la réserve n'a rien gardé */ }
     document.documentElement.classList.remove('arret');
     await caches?.delete('derniere-page').catch(() => {});
     for (const r of await navigator.serviceWorker?.getRegistrations?.() ?? []) await r.unregister();

@@ -144,7 +144,7 @@ for (const l of LANGUES) {
         for (const n of liens(s)) assert.ok(cibles.has(n), `${k} : lien inconnu « ${n} »`);
         assert.equal((s.match(/`/g) ?? []).length % 2, 0, `${k} : code mal fermé`);
         // Ces textes sortent du site (moteurs, image, e-mail) : ni lien ni code dedans.
-        if (/^(seo|partage)\.|\.(corps|corps_page|objet)$/.test(k)) assert.doesNotMatch(s, /\]\(|`/, k);
+        if (/(?:^(?:seo|partage)\.)|(?:\.(?:corps|corps_page|objet)$)/.test(k)) assert.doesNotMatch(s, /\]\(|`/, k);
       }
     }
   });
@@ -282,7 +282,7 @@ test('anglais : article, « of » et « the press » s’accordent', () => {
   for (const [code, p] of Object.entries(lire('pays-en.json'))) {
     assert.ok(p.pays === p.nom || p.pays === `the ${p.nom}`, code);
     assert.equal(p.du_pays, `of ${p.pays}`, code);
-    assert.match(p.en_pays, new RegExp(`^(in|on) ${p.pays.replace(/[.()]/g, '\\$&')}$`), code);
+    assert.match(p.en_pays, new RegExp(`^(in|on) ${RegExp.escape(p.pays)}$`), code);
     assert.ok(/^the \S.* press$/.test(p.presse) || p.presse === `the press ${p.du_pays}`, code);
   }
 });

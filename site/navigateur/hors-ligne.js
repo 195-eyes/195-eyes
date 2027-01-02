@@ -11,10 +11,11 @@ const balayer = () => tour(async () => { if (await caches.has(NOM) && !await jeu
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(balayer().then(() => self.clients.claim())));
 self.addEventListener('message', (e) => {
-  const { page, fichiers } = e.data ?? {};
-  if (e.origin !== self.location.origin || typeof page !== 'string' || !/^\/[a-z]{2}\/[a-z0-9-]+$/.test(page) || !Array.isArray(fichiers)) return;
+  // La page est celle qui écrit, pas celle qu'elle dit être ; de ses fichiers, seuls les noms comptent.
+  const { fichiers } = e.data ?? {}; const u = new URL(e.source?.url ?? '/', self.location.origin); const page = u.pathname;
+  if (e.origin !== self.location.origin || u.origin !== self.location.origin || !/^\/[a-z]{2}\/[a-z0-9-]+$/.test(page) || !Array.isArray(fichiers)) return;
   e.waitUntil((async () => {
-    const communs = fichiers.filter((f) => typeof f === 'string' && /^\/x\/[\w.-]+$/.test(f)).slice(0, 20);
+    const communs = fichiers.map((f) => (typeof f === 'string' ? f.match(/^\/x\/([\w.-]+)$/)?.[1] : null)).filter(Boolean).slice(0, 20).map((nom) => `/x/${nom}`);
     const [html, ...reste] = await Promise.all([page, ...communs].map((f) => fetch(f)));
     if (!html.ok || html.redirected || reste.some((r) => !r.ok)) return;
     // La copie sait qu'elle en est une : la page le dira, même si l'appareil se croit en ligne.

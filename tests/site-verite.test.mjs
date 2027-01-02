@@ -13,11 +13,12 @@ import { html, nettoyer } from '../site/commun/echapper.js';
 import { parler } from '../site/commun/mots.js';
 import { chargerPeau, faireCommuns } from '../site/construire.mjs';
 import { CAS, HEURE, TITRE_HOSTILE, TITRE_PLUS_TARD, TITRE_TETE_TARD, TITRE_TU, fabriquer } from '../site/essais/edition-inventee.mjs';
-import { lireEntetes } from '../site/essais/servir.mjs';
+import { lireEntetes, sansScripts } from '../site/essais/servir.mjs';
 import { RACINE, lireSite, lireTextes } from '../site/lire.mjs';
 import { page } from '../site/page.mjs';
 import * as monde from '../site/pages/monde.mjs';
 import { aujourdhui, fiche, inapercu, mur } from '../site/pages/pays.mjs';
+import { preuve, titre } from '../site/peau-provisoire/morceaux.js';
 import { csv, entetes, flux } from '../site/sorties.mjs';
 import { faire } from '../site/taches.mjs';
 
@@ -29,12 +30,12 @@ function lire(change, o = {}) {
   const site = lireSite({ edition, textes }); let c; const outils = () => { if (!c) { const x = faireCommuns(site, peau); c = { ...x, ...x.communs }; } return c; };
   return { site, voir: (v) => page(v, site.paroles[v.l], peau, outils()), outils };
 }
-const simple = lire(); const texte = (s) => s.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+const simple = lire(); const texte = (s) => sansScripts(s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 
 // Chaque endroit où ce texte est écrit est-il dans un bloc caché qui porte ses heures ? Un petit lecteur de balises suffit.
 function montre(s, quoi) {
   const pile = []; const r = [];
-  for (const [b, t] of s.replace(/<script[\s\S]*?<\/script>/g, '').matchAll(/<[^>]*>|([^<]+)/g)) {
+  for (const [b, t] of sansScripts(s).matchAll(/<[^>]*>|([^<]+)/g)) {
     if (t) { if (t.includes(quoi) && !pile.some((x) => / hidden /.test(x) && / data-silence="\d/.test(x))) r.push(t); continue; }
     if (b.startsWith('</')) { const nom = b.slice(2, -1); while (pile.length && !new RegExp(`^<${nom}[ >]`).test(pile.pop())); } else if (!/^<(?:!|meta|link|br|input|img)|\/>$/.test(b)) pile.push(b);
   }
@@ -56,6 +57,27 @@ test('silence : annoncé par l’édition seule, quand la chaîne a déjà retir
   assert.throws(() => lire((e) => { e.silence = ['hier', 'demain']; }), /silence n'est pas une date/); assert.throws(() => lire((e) => { e.silence = [plus(1)]; }), /silence/);
 });
 
+test('silence : des heures à l’envers, ou illisibles, arrêtent tout : elles laisseraient passer le titre', () => {
+  for (const faux of [[[plus(9), plus(1)]], [['hier', 'demain']], [[plus(1)]], [], 'demain']) {
+    assert.throws(() => lire((e) => { e.titres[e.vues.BR.cinq[1]].silence = faux; }), /silence/, JSON.stringify(faux));
+    if (!faux.length || faux === 'demain') continue;
+    const { site, outils } = lire((_, preuves) => { Object.values(preuves.DE)[0].liste[0][5] = faux; }); assert.throws(() => faire(site, ['pays', 'DE'], { peau, communs: outils() }), /preuves/, JSON.stringify(faux));
+  }
+  assert.throws(() => lire((e) => { e.silence = [plus(20), plus(-2)]; }), /finit avant/);
+});
+
+test('silence, adresse cassée, traduction qui manque : chacun sa raison, et le compte ne se dit pas enlevé s’il est là', () => {
+  const t = textes.textes.fr.commun.etats; const fin = (x) => x.split('{du_pays}')[1].trim(); const pourTous = (f) => lire((e) => { for (const x of Object.values(e.vues.DE.parlent)) for (const i of x.t) f(e.titres[i]); });
+  const dit = ({ site, voir }) => texte(voir(aujourdhui(site, 'fr', 'DE')));
+  const tus = dit(pourTous((x) => { x.silence = [[plus(4), plus(40)]]; })); assert.ok(tus.includes(fin(t.tu))); assert.ok(!tus.includes(fin(t.sans_traduction))); assert.ok(tus.includes('nous ne montrons aucun titre')); assert.ok(!tus.includes('nous n’en comptons aucun'), 'les comptes sont encore là');
+  const casses = dit(lire((e) => { const [x] = Object.values(e.vues.DE.parlent); for (const i of x.t) e.titres[i].u = 'https://ailleurs.example/'; })); assert.ok(casses.includes(fin(t.sans_titre))); assert.ok(!casses.includes(fin(t.tu)));
+  const entier = lire((e) => { for (const x of e.titres) delete x.silence; e.silence = [plus(-2), plus(20)]; }); assert.ok(dit(entier).includes('nous n’en comptons aucun')); assert.match(entier.voir(aujourdhui(entier.site, 'fr', 'DE')), /data-tu="[^"]+" data-entier>/);
+});
+
+test('un titre de plus de huit jours, ou daté de demain, n’entre pas', () => {
+  for (const [h, dedans] of [[-7.9 * 24, true], [-8.1 * 24, false], [0.5, true], [24, false]]) { const { site, voir } = lire((e) => { const x = e.titres[e.vues.DE.cinq[0]]; x.h = plus(h); x.o = 'Titre à dater'; x.l = 'fr'; }); assert.equal(voir(aujourdhui(site, 'fr', 'DE')).includes('Titre à dater'), dedans, `${h} h`); }
+});
+
 test('silence : la marge de trois heures après la mise à jour suivante, dans les pages, la recherche et la preuve', () => {
   const pose = (h) => lire((e, preuves) => { const x = e.titres[e.vues.DE.cinq[0]]; Object.assign(x, { o: 'Titre au bord du silence', l: 'fr', t: Object.fromEntries(LANGUES.map((l) => [l, 'Titre au bord du silence'])), silence: [[plus(h), plus(h + 20)]] }); preuves.DE[x.de].liste.unshift([x.o, 'Média inventé', x.u, x.h, 'fr']); for (const s of Object.values(e.sujets)) s.t.unshift(e.vues.DE.cinq[0]); });
   const partout = ({ site, voir, outils }) => [voir(aujourdhui(site, 'fr', 'DE')), ...[0, 1, 2, 3].flatMap((k) => faire(site, ['sujets', 'fr', k], { peau, communs: outils() }).map((x) => x.contenu)), ...faire(site, ['pays', 'DE'], { peau, communs: outils() }).map((x) => x.contenu)].join('\n');
@@ -71,12 +93,24 @@ test('une absence : ni « aucun sujet » quand les titres attendent une traducti
   for (const [l, x] of Object.entries(dits)) { const s = texte(sans.voir(inapercu(sans.site, l, qui))); assert.ok(s.includes(x), `${l} : ${s.slice(0, 900)}`); assert.ok(!s.includes(sans.site.textes[l].inapercu.rien.split('{')[0].trim()), l); }
   assert.ok(!texte(sans.voir(inapercu(sans.site, 'en', qui))).includes('waiting for a translation we can trust'));
   const vide = lire((e) => { e.vues[qui].inapercu = []; }); assert.match(texte(vide.voir(inapercu(vide.site, 'fr', qui))), /nous n’avons trouvé aucun grand sujet absent/);
+  const tus = lire((e) => { for (const { t, tete } of Object.values(e.evenements)) for (const i of [tete, ...t]) e.titres[i].silence = [[plus(4), plus(40)]]; }); for (const l of LANGUES) { const s = texte(tus.voir(inapercu(tus.site, l, qui))); const x = tus.site.textes[l].inapercu; assert.ok(s.includes(texte(x.sans_titre.split('}')[1])), l); assert.ok(!s.includes(x.rien.split('{')[0].trim()), l); }
+});
+
+test('une absence ne se déclare jamais dans une presse que nous n’avons pas lue', () => {
+  const sans = lire((e) => { delete e.vues.JP.inapercu; for (const c of ['TV', 'PW', 'VA']) delete e.vues[c].inapercu; });
+  for (const { site, voir } of [simple, sans]) for (const l of LANGUES) for (const c of ['TV', 'PW', 'VA', ...(site === sans.site ? ['JP'] : [])]) {
+    const s = texte(voir(inapercu(site, l, c))); const { etats } = site.textes[l].commun; assert.ok(!s.includes(site.textes[l].inapercu.rien.split('{')[0].trim()), `${l} ${c}`);
+    assert.ok(s.includes(c === 'JP' ? etats.lecture_echouee_detail : c === 'PW' ? etats.lecture_echouee : etats.aucun_journal), `${l} ${c}`);
+  }
 });
 
 test('une édition vide, ou presque, est refusée : la page d’avant reste', () => {
   assert.throws(() => lire((e) => { e.vues = {}; }), /vues : 220 pays manquent/); assert.throws(() => lire((e) => { delete e.vues.LB; }), /1 pays manquent \(LB\)/); assert.throws(() => lire((e) => { delete e.vues; }), /pays manquent/);
   assert.throws(() => lire((e) => { e.lus = Object.fromEntries(Object.entries(e.lus).slice(0, 49)); }), /moins de 50 pays lus/); assert.throws(() => lire((e) => { delete e.lus; }), /moins de 50/);
-  assert.throws(() => lire((e) => { for (const c of Object.keys(e.vues)) e.vues[c] = { n: 0, parlent: {}, cinq: [] }; }), /aucun pays ne parle/);
+  assert.throws(() => lire((e) => { for (const x of Object.values(e.lus).slice(49)) x.medias = 0; }), /moins de 50 pays lus/, 'un pays à zéro média n’est pas un pays lu');
+  const unSeul = (e) => { for (const c of Object.keys(e.vues)) if (c !== 'BR') e.vues[c] = { n: 0, parlent: {}, cinq: [] }; }; assert.throws(() => lire(unSeul), /moins de 50 pays racontés ailleurs/); assert.throws(() => lire((e) => { unSeul(e); const p = e.vues.BR.parlent; e.vues.BR = { ...e.vues.BR, n: 1, parlent: Object.fromEntries(Object.entries(p).slice(0, 1)), cinq: [] }; }), /moins de 100 regards/);
+  assert.throws(() => lire((e) => { e.titres = []; }), /moins de 100 titres/); assert.throws(() => lire((e) => { for (const x of e.titres) x.u = 'javascript:1'; }), /moins de 100 titres/); assert.throws(() => lire((e) => { e.titres.forEach((x, i) => { if (i % 5 === 0) x.u = 'http://ailleurs.example/'; }); }), /titres refusés/);
+  assert.throws(() => lire((e) => { Object.values(e.vues.BR.parlent)[0].part = 3; }), /plus de cent pour cent/);
   assert.throws(() => lire((e) => { e.prochaine = plus(49); }), /prochaine/); assert.throws(() => lire((e) => { e.prochaine = plus(-1); }), /prochaine/); assert.ok(lire((e) => { e.prochaine = plus(48); }).site);
 });
 
@@ -91,6 +125,8 @@ test('une vieille édition, une vieille vue, une source absente : la page le dit
 test('le mur dit la vérité : non lu, lecture ratée, rien trouvé, pays vérifié ; et un pays ne parle jamais de lui-même', () => {
   const { site, voir } = simple; const m = new Map(mur(site, 'fr', { DE: 0.1 }, 'FR').map((x) => [x.code, x]));
   assert.deepEqual([m.get('FR').etat, m.get('DE').etat, m.get(CAS.echec[0]).etat, m.get('VA').etat, m.get('BE').etat], ['moi', 'ouvert', 'echec', 'vide', 'ferme']); assert.equal(new Set(['PW', 'VA', 'BE'].map((c) => m.get(c).dit)).size, 3, 'trois raisons, trois phrases');
+  assert.ok(monde.sujets(site, 'fr').corps.muets.every((x) => x.code !== 'PW') && monde.sujets(site, 'fr').corps.muets.some((x) => x.code === 'TV'), 'une lecture ratée n’est pas un pays sans journal');
+  const attend = monde.accueil(site, 'fr').corps.mur.find((x) => x.code === 'KP'); assert.deepEqual([attend.etat, attend.dit], ['vide', site.textes.fr.commun.etats.verification]);
   assert.match(texte(voir(aujourdhui(site, 'fr', 'KP'))), /Nous vérifions encore nos sources/); assert.ok(!/0 pays/.test(texte(voir(aujourdhui(site, 'fr', 'KP')))));
   assert.throws(() => lire((e) => { e.vues.FR.parlent.FR = e.vues.FR.parlent[Object.keys(e.vues.FR.parlent)[0]]; e.vues.FR.n++; }), /vues\.FR\.parlent\.FR/);
   const sien = lire((e) => { const i = e.titres.findIndex((x) => x.de === 'FR'); e.titres[i].o = 'Titre français sur la France'; e.titres[i].l = 'fr'; e.vues.FR.cinq = [i, ...e.vues.FR.cinq]; e.vues.FR.apart.t = [i]; }); assert.ok(!sien.voir(aujourdhui(sien.site, 'fr', 'FR')).includes('Titre français sur la France'));
@@ -98,6 +134,7 @@ test('le mur dit la vérité : non lu, lecture ratée, rien trouvé, pays vérif
 
 test('un média d’État porte son étiquette, et un regard non rendu attend un compte prêt', () => {
   const etat = lire((e) => { const i = e.vues.BR.cinq[1]; e.titres[i].etat = e.titres[i].de; }); const s = etat.voir(aujourdhui(etat.site, 'fr', 'BR')); assert.match(s, /<span class="etat">[^<]*État[^<]*\(/);
+  const g = simple.voir(fiche(simple.site, 'fr', 'JP')); assert.match(g.slice(g.indexOf(simple.site.textes.fr.pays.medias)), /<span class="etat">[^<]*État[^<]*\(Japon\)/);
   const { site } = simple; const ligne = monde.donnees(site, 'fr', []).corps.nonRendus; for (const x of ligne) assert.ok(site.vues[x.code] && !site.vues[x.code].attente);
   const [a] = ligne; if (a) { const x = lire((e) => { e.vues[a.code] = { attente: true }; }); assert.ok(!monde.donnees(x.site, 'fr', []).corps.nonRendus.some((y) => y.code === a.code), 'un compte pas prêt n’est pas un silence'); }
 });
@@ -136,9 +173,12 @@ test('la porte du HTML et du programme de fond : un texte simple et un autre scr
 
 test('les en-têtes : ni cadre, ni formulaire, ni base, ni chaîne posée comme du code', () => {
   const csp = lireEntetes(entetes({}))('/fr/france'); const regles = csp['content-security-policy'].split('; ');
-  for (const x of ["frame-ancestors 'none'", "form-action 'none'", "base-uri 'none'", "default-src 'none'", "require-trusted-types-for 'script'", 'trusted-types yeux', "connect-src 'self'"]) assert.ok(regles.includes(x), x);
-  assert.equal(csp['x-frame-options'], 'DENY'); assert.equal(csp['x-content-type-options'], 'nosniff'); assert.match(csp['strict-transport-security'], /includeSubDomains/);
-  for (const l of LANGUES) for (const [b] of simple.voir(aujourdhui(simple.site, l, 'FR')).matchAll(/<a [^>]*target="_blank"[^>]*>/g)) assert.match(b, /rel="noopener/, b);
+  for (const x of ["frame-ancestors 'none'", "form-action 'none'", "base-uri 'none'", "default-src 'none'", "require-trusted-types-for 'script'", 'trusted-types yeux', "connect-src 'self'", 'upgrade-insecure-requests']) assert.ok(regles.includes(x), x);
+  assert.equal(csp['x-frame-options'], 'DENY'); assert.equal(csp['x-content-type-options'], 'nosniff'); assert.match(csp['strict-transport-security'], /max-age=\d{8}; includeSubDomains/);
+  assert.equal(csp['cross-origin-opener-policy'], 'same-origin'); assert.equal(csp['referrer-policy'], 'strict-origin-when-cross-origin'); for (const x of ['camera=()', 'geolocation=()', 'microphone=()', 'payment=()']) assert.ok(csp['permissions-policy'].includes(x), x);
+  // Partout où un lien mène chez un média : les titres, sa fiche, la preuve.
+  const t = parler('fr', simple.site.textes.fr); const p = `${preuve({ liste: [{ u: 'https://a.example/', o: 'عنوان', l: 'ar', m: 'x', h: HEURE }], autres: null }, t)}`; assert.match(p, /lang="ar" dir="rtl"/);
+  for (const s of [...LANGUES.map((l) => simple.voir(aujourdhui(simple.site, l, 'FR'))), simple.voir(fiche(simple.site, 'fr', 'JP')), p]) { const bs = [...s.matchAll(/<a [^>]*target="_blank"[^>]*>/g)]; assert.ok(bs.length); for (const [b] of bs) assert.match(b, /rel="noopener/, b); }
 });
 
 test('un tableur n’exécute rien : une valeur qui commence une formule ne sort pas', () => {
@@ -156,7 +196,7 @@ function fond() {
   const Rep = class extends Response { static redirect(u, s) { return new Response(null, { status: s, headers: { location: u } }); } };
   runInNewContext(`const RIEN={fr:'rien ici',en:'nothing here'};\n${assembler(path.join(RACINE, 'site/navigateur/hors-ligne.js'))}`, { self, caches, fetch, Response: Rep, URL, Promise, Date: { now: () => etat.maintenant }, Number, String, Array });
   const attendre = async (k, e) => { let p; gestes[k]({ waitUntil: (x) => { p = x; }, respondWith: (x) => { p = x; }, ...e }); return p; };
-  return { etat, reserves, demarrer: () => attendre('activate', {}), garder: (data, origin = 'https://195-eyes.com') => attendre('message', { data, origin }), demander: (u, mode = 'navigate') => attendre('fetch', { request: { url: `https://195-eyes.com${u}`, method: 'GET', mode } }) };
+  return { etat, reserves, demarrer: () => attendre('activate', {}), garder: (data, origin = 'https://195-eyes.com') => attendre('message', { data, origin, source: data?.page && { url: new URL(data.page, 'https://195-eyes.com').href } }), demander: (u, mode = 'navigate') => attendre('fetch', { request: { url: `https://195-eyes.com${u}`, method: 'GET', mode } }) };
 }
 test('hors ligne : une seule page, à sa propre adresse, huit jours au plus', async () => {
   const f = fond(); await f.garder({ page: '/fr/france', fichiers: ['/x/a.css', 'https://mechant.example/x/b.js', '/d/secret.json'] }); assert.equal(f.etat.ordre.at(-1), '/hors-ligne/date', 'la date vient en dernier'); assert.deepEqual([...f.reserves.get('derniere-page').keys()].sort(), ['/hors-ligne/adresse', '/hors-ligne/date', '/hors-ligne/page', '/x/a.css']);
@@ -169,3 +209,13 @@ test('hors ligne : une seule page, à sa propre adresse, huit jours au plus', as
 });
 
 test('les fichiers des pages : chaque adresse de pays a le sien, dans chaque langue', () => { for (const l of LANGUES) assert.equal(new Set(simple.site.pays.map((p) => fichier(simple.site.adresse('aujourdhui', l, p.code)))).size, 220); });
+
+test('un titre traduit se dit traduit, et l’original garde son sens de lecture', () => {
+  const t = parler('fr', simple.site.textes.fr); const x = `${titre({ id: 'a', u: 'https://a.example/', m: 'x', pays: 'Y', h: HEURE, l: 'he', o: 'כותרת', t: 'Un titre', reprises: 0, mots: { o: [['כותרת', 0]], t: [['Un titre', 0]] } }, t)}`; assert.match(x, /<p class="origine" lang="he" dir="rtl" data-o>/);
+  const { site, voir } = simple; for (const l of LANGUES) { const s = voir(monde.comparer(site, l)); for (const b of s.split('<section class="evenement"').slice(1)) if (/class="origine"/.test(b)) assert.ok(b.includes(site.textes[l].commun.titre.automatique), l); }
+});
+
+test('un sujet sans titre à montrer n’annonce pas de titres', () => {
+  const t = parler('fr', simple.site.textes.fr); const q = simple.site.pages[0]; const v = monde.sujet(simple.site, 'fr', q); const nom = simple.site.textes.fr.sujets.titres; assert.ok(simple.voir(v).includes(`<h3>${nom}</h3>`));
+  v.corps.reponse.titres = []; assert.ok(!simple.voir(v).includes(`<h3>${nom}</h3>`)); assert.ok(t);
+});

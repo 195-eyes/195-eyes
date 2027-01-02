@@ -64,7 +64,7 @@ export function aujourdhui(site, l, c, { parPays = 3 } = {}) {
     const g = formes(site, l, de, '2'); const xs = montrer(site, x.t, l, parPays);
     return {
       code: de, nom: g.nom2, titre: t('aujourdhui.fiche.titre', { ...f, ...g }), compte: t('aujourdhui.fiche.compte', { articles: compter(t, 'articles', x.articles), medias: compter(t, 'medias', x.medias), part: t.part(x.part) }),
-      articles: compter(t, 'articles', x.articles), titres: xs.map((y) => titre(site, y, l)), raison: xs.length ? null : t('commun.etats.sans_traduction', { ...f, ...g }), part: x.part, preuve: site.preuves?.[c]?.[de] ?? null,
+      articles: compter(t, 'articles', x.articles), titres: xs.map((y) => titre(site, y, l)), raison: xs.length ? null : x.t.length ? `${t('commun.etats.sans_traduction', { ...f, ...g })} ${t('commun.etats.sans_traduction_detail')}` : t(x.tus ? 'commun.etats.tu' : 'commun.etats.sans_titre', { ...f, ...g }), part: x.part, preuve: site.preuves?.[c]?.[de] ?? null,
     };
   });
   const cinq = montrer(site, v.cinq[l], l, 5, unParPays()).map((x) => titre(site, x, l));
@@ -96,7 +96,8 @@ export function inapercu(site, l, c) {
   if (!site.aEvenements) return cadre(site, l, 'inapercu', { ...base, corps: { absent: true, liste: [], mur: mur(site, l, {}, c) } });
   // Aucun média lu n'est pas « trop peu de médias » : le français écrirait « 1 média » pour zéro.
   const seuil = site.mesures.medias_minimum; const lu = site.lus[c]?.medias;
-  if (!Array.isArray(v.inapercu)) return cadre(site, l, 'inapercu', { ...base, corps: { peu: lu ? [t('commun.etats.peu_medias', f), seuil && t('inapercu.peu_medias_detail', { medias: compter(t, 'medias', lu), medias_minimum: seuil })].filter(Boolean) : [t(`commun.etats.${site.echecs.has(c) ? 'lecture_echouee' : 'aucun_journal'}`)], liste: [], mur: mur(site, l, {}, c) } });
+  if (!lu || v.inapercu?.raison) return cadre(site, l, 'inapercu', { ...base, corps: { peu: lu ? [t('commun.etats.peu_medias', f), seuil && t('inapercu.peu_medias_detail', { medias: compter(t, 'medias', lu), medias_minimum: seuil })].filter(Boolean) : [t(`commun.etats.${site.echecs.has(c) ? 'lecture_echouee' : 'aucun_journal'}`)], liste: [], mur: mur(site, l, {}, c) } });
+  if (!Array.isArray(v.inapercu)) return cadre(site, l, 'inapercu', { ...base, corps: { absent: true, liste: [], mur: mur(site, l, {}, c) } });
   const liste = v.inapercu.map((x) => {
     const e = evenement(site, l, x.evenement); const pays = site.evenements[x.evenement].pays.filter((k) => k !== c);
     return e && {
@@ -105,7 +106,8 @@ export function inapercu(site, l, c) {
     };
   }).filter(Boolean);
   // Des sujets, mais aucun titre lisible dans cette langue : dire « aucun sujet absent » serait faux.
-  const attendent = !liste.length && v.inapercu.length ? t('inapercu.sans_traduction', { n: v.inapercu.length, ...f }) : null;
+  const attente = v.inapercu.filter(({ evenement: k }) => site.evenements[k].tete !== null || site.evenements[k].t.length).length;
+  const attendent = liste.length || !v.inapercu.length ? null : attente ? t('inapercu.sans_traduction', { n: attente, ...f }) : t('inapercu.sans_titre', f);
   return cadre(site, l, 'inapercu', { ...base, corps: { attendent, liste, mur: mur(site, l, Object.fromEntries((liste[0]?.pays ?? []).map((k) => [k, 1])), c) } });
 }
 

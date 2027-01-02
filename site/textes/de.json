@@ -125,9 +125,12 @@
    "verification_detail": "Solange diese Arbeit nicht fertig ist, zeigen wir dazu keine Schlagzeilen.",
    "sans_traduction": "{Presse2} berichtet {du_pays}, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung.",
    "sans_traduction_detail": "Im Original stehen sie in der Liste der gezählten Artikel.",
+   "tu": "{Presse2} berichtet {du_pays}, aber bis zum Ende der Wahl in Frankreich zeigen wir ihre Schlagzeilen nicht.",
+   "sans_titre": "{Presse2} berichtet {du_pays}, aber im Moment können wir keine ihrer Schlagzeilen zeigen.",
    "titre_attente": "Für diese Schlagzeile fehlt noch eine sichere Übersetzung.",
    "peu_medias": "Wir lesen zu wenige Medien {en_pays}, um das zu sagen.",
    "silence": "Bis zum {date} um {heure}, Pariser Zeit, zeigen wir keine Schlagzeile über die Wahl in Frankreich und zählen auch keine.",
+   "silence_titres": "Bis zum {date} um {heure}, Pariser Zeit, zeigen wir keine Schlagzeile über die Wahl in Frankreich.",
    "silence_detail": "In Frankreich ist es gesetzlich verboten, ein Ergebnis bekannt zu geben, bevor die Wahl zu Ende ist. Wir schweigen in allen Sprachen.",
    "hors_ligne": "Sie sind offline. Hier ist die letzte Seite, die auf diesem Gerät gespeichert ist. Stand: {date}, {heure}.",
    "copie": "Die Website antwortet nicht. Hier ist die letzte Seite, die auf diesem Gerät gespeichert ist. Stand: {date}, {heure}.",
@@ -156,6 +159,7 @@
   "vide_detail": "In der Presse anderer Länder haben wir nichts Sicheres {du_pays} gefunden.",
   "vide_ou": "Über diese Länder wird am meisten berichtet",
   "cinq": "Fünf Schlagzeilen zum Lesen",
+  "titres": "Schlagzeilen zum Lesen",
   "moins_de_cinq": {
    "one": "Eine Schlagzeile zum Lesen",
    "other": "{n} Schlagzeilen zum Lesen"
@@ -276,6 +280,7 @@
    "one": "Wir haben {n} großes Thema gefunden, das {dans_presse} fast fehlt, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung.",
    "other": "Wir haben {n} große Themen gefunden, die {dans_presse} fast fehlen, aber für die Schlagzeilen fehlt noch eine sichere Übersetzung."
   },
+  "sans_titre": "Wir haben große Themen gefunden, die {dans_presse} fast fehlen, aber im Moment können wir ihre Schlagzeilen nicht zeigen.",
   "peu_medias_detail": "Wir lesen {medias}. Um zu sagen, dass etwas fehlt, brauchen wir mindestens {medias_minimum}."
  },
  "pays": {
@@ -604,7 +609,7 @@
   },
   "silence": {
    "titre": "Wahlen in Frankreich",
-   "p1": "An Wochenenden mit landesweiten Abstimmungen in Frankreich zeigt und zählt die Website keine Schlagzeilen über die Wahl, in keiner Sprache. Dieses Schweigen beginnt am Freitagabend und endet am Sonntag um 20 Uhr, Pariser Zeit. Es folgt den französischen Regeln für Ergebnisse und Umfragen, mit etwas Reserve."
+   "p1": "An Wochenenden, an denen ganz Frankreich wählt, zeigt und zählt die Website keine Schlagzeilen über die Wahl, in keiner Sprache. Dieses Schweigen beginnt am Freitag um 12 Uhr und endet am Sonntag um 20:05 Uhr, Pariser Zeit. Es gilt auch für Kommunal- und Regionalwahlen. Es folgt den französischen Regeln für Ergebnisse und Umfragen, mit etwas Reserve."
   },
   "limites": {
    "titre": "Grenzen und Verzerrungen",

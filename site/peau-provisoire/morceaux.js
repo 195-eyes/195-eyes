@@ -50,7 +50,7 @@ export function reponse(r, t, { muets = 0 } = {}) {
   return html`<section class="reponse" aria-labelledby="reponse-nom"><h2 id="reponse-nom" tabindex="-1">${r.nom}</h2>
 <p class="gros">${t(`sujets.compte${r.auMoins ? '_moins' : ''}`, { n: r.n, lus: r.lus })}</p>
 <p>${t.h('sujets.depuis', { ...dateHeure(r.depuis, t), ...r.formes2 })}</p><p>${suivre('sujet', r.code, t)}</p>
-<h3>${t('sujets.titres')}</h3>${titres(r.titres, t)}
+${r.titres.length > 0 && html`<h3>${t('sujets.titres')}</h3>${titres(r.titres, t)}`}
 <details><summary>${t('sujets.qui')}</summary><ul class="colonnes">${r.pays.map((p) => html`<li>${p.nom} <span class="note">${t('commun.nombres.articles', { n: p.articles })}</span></li>`)}</ul></details>
 ${muets > 0 && html`<p class="note">${t('sujets.non_lus', { n: muets })}</p>`}</section>`;
 }

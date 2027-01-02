@@ -8,5 +8,5 @@
   let fuseau; try { fuseau = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch {}
   const region = voulues.map((x) => x.split('-').find((y) => /^[A-Z]{2}$/.test(y))).find((x) => a[l][x]);
   const p = a[l][lire('195.pays')] ?? a[l][z[fuseau]] ?? a[l][region] ?? '';
-  if (!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) location.replace(`/${l}/${p}`);
+  if (!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) location.replace(`/${encodeURIComponent(l)}/${encodeURIComponent(p)}`);
 }

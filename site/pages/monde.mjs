@@ -6,7 +6,8 @@ import { cadre, compter, formes, montrer, nomPays, titre, unParPays } from './ca
 import { phraser, riche, valeurs } from './ecrites.mjs';
 import { changement, evenement, mur, regardes } from './pays.mjs';
 
-const muets = (site, l) => site.pays.filter((p) => !site.lus[p.code]).map((p) => ({ code: p.code, nom: nomPays(site, l, p.code) })).sort((a, b) => site.paroles[l].collation.compare(a.nom, b.nom));
+// Un pays dont la lecture a échoué a des journaux : il ne compte pas ici, sa place sur le mur le dit.
+const muets = (site, l) => site.pays.filter((p) => !site.lus[p.code] && !site.echecs.has(p.code)).map((p) => ({ code: p.code, nom: nomPays(site, l, p.code) })).sort((a, b) => site.paroles[l].collation.compare(a.nom, b.nom));
 const duJour = (site, l) => site.duJour.map((q) => ({ code: q, nom: site.nomsSujets[q][l], n: site.sujets[q].pays.length, u: site.adresse('sujet', l, q) }));
 const parNom = (site, l, genre = 'aujourdhui') => site.pays.map((p) => ({ code: p.code, nom: nomPays(site, l, p.code), territoire: p.statut === 'territoire', medias: site.lus[p.code]?.medias ?? 0, u: site.adresse(genre, l, p.code) }))
   .sort((a, b) => site.paroles[l].collation.compare(a.nom, b.nom));

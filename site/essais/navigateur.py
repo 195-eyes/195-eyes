@@ -76,7 +76,7 @@ def chaque_page(nav, l):
 
 def visiteur(nav):
     # La racine : la langue et le pays de l'appareil, avant le premier affichage.
-    for langue, fuseau, attendu in (("fr-FR", "Europe/Paris", "/fr/france"), ("fr-FR", "Africa/Dakar", "/fr/senegal"), ("ja-JP", "Asia/Tokyo", "/en/japan"), ("de-CH", "Europe/Zurich", "/de/"), ("en-US", "Asia/Calcutta", "/en/india")):
+    for langue, fuseau, attendu in (("fr-FR", "Europe/Paris", "/fr/france"), ("fr-FR", "Africa/Dakar", "/fr/senegal"), ("ja-JP", "Asia/Tokyo", "/en/japan"), ("de-CH", "Europe/Zurich", "/de/"), ("en-US", "Asia/Kolkata" if NOM == "firefox" else "Asia/Calcutta", "/en/india")):
         c, g = ouvrir(nav, langue=langue, fuseau=fuseau)
         g.goto(BASE + "/", wait_until="commit"); g.wait_for_url(lambda u: u != BASE + "/")
         dire(g.url.startswith(BASE + attendu), f"racine {langue} {fuseau} mène à {attendu}", g.url)
@@ -109,6 +109,9 @@ def visiteur(nav):
     c2, g2 = ouvrir(nav); g2.goto(BASE + "/fr/mes-choix#p=<img src=x>.ZZ.FR&s=Q1;alert(1).Q99999999999999", wait_until="networkidle"); g2.wait_for_selector("[data-choix] [role=status]")
     x = g2.evaluate("localStorage.getItem('195.suivis')"); dire(json.loads(x)["p"] == ["FR"] and json.loads(x)["s"] == [], "un lien piégé ne laisse passer que ce qui existe", x); propre(g2, "lien piégé"); c2.close()
     g.click("[data-tout-effacer]"); g.wait_for_selector("[role=status]"); dire(g.evaluate("Object.keys(localStorage).length") == 0, "tout effacer efface tout")
+    # Lire un autre pays ne change pas le mien.
+    c2, g2 = ouvrir(nav); g2.goto(BASE + "/fr/", wait_until="networkidle"); g2.evaluate("localStorage.setItem('195.pays', 'FR')"); g2.goto(BASE + "/fr/japon", wait_until="networkidle"); g2.goto(BASE + "/fr/comparer", wait_until="networkidle")
+    dire(g2.text_content("[data-mon-pays]").strip() == "France" and g2.get_attribute('[data-onglet="aujourdhui"]', "href") == "/fr/france", "lire le Japon ne change pas « votre pays »", g2.text_content("[data-mon-pays]")); c2.close()
     # Arrêter les animations : le choix tient d'une page à l'autre.
     g.goto(BASE + "/fr/france", wait_until="networkidle"); g.click("[data-arret]"); g.goto(BASE + "/fr/sujets", wait_until="networkidle")
     dire(g.evaluate("document.documentElement.classList.contains('arret')") and "elancer" in g.text_content("[data-arret]"), "« Arrêter les animations » tient d'une page à l'autre")
@@ -170,6 +173,12 @@ def silence(nav):
     bloc = g.locator(f'.parlent [data-de]:has([data-silence])').first; g.evaluate("(c) => { document.getElementById(c).closest('details').open = true; }", bloc.get_attribute("id")); bloc.locator("[data-preuve]").click(); g.wait_for_selector(".preuve li", state="attached")
     dire(CAS["tard"] not in g.evaluate("document.body.innerText"), "silence : la preuve se tait aussi")
     dire(g.evaluate("[...document.querySelectorAll('.preuve [data-silence]')].every((e) => e.hidden)") and g.locator(".preuve [data-silence]").count() > 0, "silence : dans la preuve, la ligne est là, et cachée"); c.close()
+    # Un navigateur réglé pour refuser toute réserve : la page vit, et se tait quand même.
+    for jours in (0, 3):
+        c, g = ouvrir(nav); g.add_init_script("for (const s of ['localStorage', 'sessionStorage']) Object.defineProperty(window, s, { configurable: true, get() { throw new DOMException('refusé', 'SecurityError'); } });")
+        g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200); x = g.evaluate("document.body.innerText")
+        dire((CAS["tard"] in x) == (jours == 0) and g.evaluate("'pret' in document.documentElement.dataset || 'pret' in document.body.dataset") and not [f for f in g.fautes if "refus" in f or "denied" in f], f"réserve refusée, {jours} jours après : la page vit, le titre est {'montré' if jours == 0 else 'caché'}", str(g.fautes)[:300])
+        dire(("Titres à lire" in x) == (jours == 3) and ("Cinq titres à lire" in x) == (jours == 0), f"{jours} jours après : le nombre de titres ne se dit que s'il est juste"); c.close()
     # Une page restée ouverte : le titre se cache à l'heure dite, sans rien toucher ; et la page dit qu'elle a vieilli.
     c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200)
     dire(CAS["tard"] in g.evaluate("document.body.innerText") and not g.is_visible("[data-retard]"), "une page fraîche ne parle pas de retard")

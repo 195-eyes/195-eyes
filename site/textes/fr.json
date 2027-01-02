@@ -124,9 +124,12 @@
    "verification_detail": "Tant que ce travail n’est pas fini, nous ne montrons aucun titre qui parle de lui.",
    "sans_traduction": "{Presse2} parle {du_pays}, mais ses titres attendent une traduction sûre.",
    "sans_traduction_detail": "Les titres d’origine sont dans la liste des articles comptés.",
+   "tu": "{Presse2} parle {du_pays}, mais nous ne montrons pas ses titres avant la fin du vote en France.",
+   "sans_titre": "{Presse2} parle {du_pays}, mais nous ne pouvons montrer aucun de ses titres pour l’instant.",
    "titre_attente": "Titre en attente d’une traduction sûre.",
    "peu_medias": "Nous lisons trop peu de médias {en_pays} pour le dire.",
    "silence": "Jusqu’au {date} à {heure}, heure de Paris, nous ne montrons aucun titre sur l’élection en France, et nous n’en comptons aucun.",
+   "silence_titres": "Jusqu’au {date} à {heure}, heure de Paris, nous ne montrons aucun titre sur l’élection en France.",
    "silence_detail": "La loi française interdit d’annoncer un résultat avant la fin du vote. Nous nous taisons dans toutes les langues.",
    "hors_ligne": "Vous êtes hors ligne. Voici la dernière page gardée sur cet appareil, celle du {date} à {heure}.",
    "copie": "Le site ne répond pas. Voici la dernière page gardée sur cet appareil, celle du {date} à {heure}.",
@@ -155,6 +158,7 @@
   "vide_detail": "Nous n’avons rien trouvé de sûr sur {pays} dans la presse des autres pays.",
   "vide_ou": "Les pays dont on parle le plus",
   "cinq": "Cinq titres à lire",
+  "titres": "Titres à lire",
   "moins_de_cinq": {
    "one": "Un titre à lire",
    "other": "{n} titres à lire"
@@ -275,6 +279,7 @@
    "one": "Nous avons trouvé {n} grand sujet presque absent de {presse}, mais ses titres attendent une traduction sûre.",
    "other": "Nous avons trouvé {n} grands sujets presque absents de {presse}, mais leurs titres attendent une traduction sûre."
   },
+  "sans_titre": "Nous avons trouvé de grands sujets presque absents de {presse}, mais nous ne pouvons pas montrer leurs titres pour l’instant.",
   "peu_medias_detail": "Nous lisons {medias}. Il en faut au moins {medias_minimum} pour parler d’une absence."
  },
  "pays": {
@@ -603,7 +608,7 @@
   },
   "silence": {
    "titre": "Les élections en France",
-   "p1": "Les week-ends de vote national en France, le site ne montre ni ne compte aucun titre sur l’élection, dans aucune langue. Ce silence commence le vendredi soir et finit le dimanche à 20 heures, heure de Paris. Il suit les règles françaises sur les résultats et les sondages, avec une marge."
+   "p1": "Les week-ends où toute la France vote, le site ne montre ni ne compte aucun titre sur l’élection, dans aucune langue. Ce silence commence le vendredi à midi et finit le dimanche à 20 h 05, heure de Paris. Il vaut aussi pour les élections locales. Il suit les règles françaises sur les résultats et les sondages, avec une marge."
   },
   "limites": {
    "titre": "Les limites et les biais",

@@ -20,10 +20,11 @@ export async function poserMentions({ edition, sortie, nom, comptages, textes, r
   if (/^anonyme/i.test(editeur)) return 0;
   const site = lireSite({ edition, comptages, referentiel, textes: lireTextes(textes) }); const dessin = await chargerPeau(peau);
   const { communs, enligne, depart } = faireCommuns(site, dessin); const outils = { communs, enligne, depart, ...communs };
+  const la = new Set(fs.readdirSync(sortie, { recursive: true }).map((x) => x.replaceAll('\\', '/')));
   for (const l of LANGUES) {
     const v = ecrite(site, l, 'mentions', { editeur }); const f = path.join(sortie, fichier(v.u));
     // Mêmes fichiers communs, sinon la page demanderait un style ou un script qui n'existe pas dans ce dossier.
-    if (!fs.existsSync(f) || !fs.existsSync(path.join(sortie, communs.langues[l].base))) throw new Error(`${l} : ce dossier ne vient pas de cette édition`);
+    if (!la.has(path.relative(sortie, f).replaceAll('\\', '/')) || !la.has(communs.langues[l].base.slice(1))) throw new Error(`${l} : ce dossier ne vient pas de cette édition`);
     const s = page(v, site.paroles[l], dessin, outils);
     if (!s.includes('195') || depasse({ genre: 'mentions', ...peser(v, s, dessin, communs) }).length) throw new Error(`${l} : page des mentions refusée`);
     fs.writeFileSync(f, s);

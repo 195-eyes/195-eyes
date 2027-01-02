@@ -16,12 +16,15 @@ export function lireEntetes(s) {
   return (u) => {
     const r = { 'cache-control': 'public, max-age=0, must-revalidate' };
     for (const [motif, lignes] of blocs) {
-      if (!new RegExp(`^${motif.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace('*', '.*')}$`).test(u)) continue;
+      if (!new RegExp(`^${motif.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replaceAll('*', '.*')}$`).test(u)) continue;
       for (const l of lignes) { if (l.startsWith('! ')) { delete r[l.slice(2).toLowerCase()]; continue; } const i = l.indexOf(':'); const k = l.slice(0, i).trim().toLowerCase(); const v = l.slice(i + 1).trim(); r[k] = r[k] ? `${r[k]}, ${v}` : v; }
     }
     return r;
   };
 }
+
+// Une page sans ses scripts, pour n'en lire que le texte et les balises. Pour les essais : rien de ceci n'est affiché.
+export const sansScripts = (s) => s.split('<script').map((x, i) => (i ? x.slice(x.indexOf('</script>') + 9) : x)).join('');
 
 export function servir(dossier, port = 0) {
   // Relu à chaque demande : une nouvelle construction peut remplacer le dossier pendant qu'on regarde.

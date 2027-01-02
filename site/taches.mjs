@@ -6,6 +6,7 @@ import { ECRITES, LANGUES, fichier } from './adresses.mjs';
 import { casier, cles, motsDe } from './commun/chercher.js';
 import { nettoyer } from './commun/echapper.js';
 import { enSilence } from './commun/silence.js';
+import { periodes } from './lire.mjs';
 import { page } from './page.mjs';
 import { ecrite, perdue } from './pages/ecrites.mjs';
 import * as monde from './pages/monde.mjs';
@@ -95,7 +96,7 @@ function lirePreuves(site, c) {
 function ligne(site, de, o, m, u, h, l, s) {
   let a; try { a = new URL(u); } catch { return null; }
   const titre = nettoyer(o); if (a.protocol !== 'https:' || a.username || (o && !titre) || !(Date.parse(h) > 0)) return null;
-  const silence = s ?? site.silences.get(u) ?? null;
+  const silence = s ? periodes(s, `preuves.${de}`) : site.silences.get(u) ?? null;
   if (silence && enSilence(silence, Date.parse(site.heure), Date.parse(site.prochaine) + 3 * 36e5)) return null;
   const v = [0, a.href, nettoyer(m, 80), de, h, /^[a-z-]{2,12}$/i.test(l) ? l : 'und', titre, 0, 0, 0, silence ?? 0]; while (!v.at(-1)) v.pop();
   return v;

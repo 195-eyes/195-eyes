@@ -124,9 +124,12 @@
    "verification_detail": "Until that work is done, we show no headlines about it.",
    "sans_traduction": "{Presse2} is talking about {pays}, but its headlines are waiting for a translation we can trust.",
    "sans_traduction_detail": "The original headlines are in the list of articles we counted.",
+   "tu": "{Presse2} is talking about {pays}, but we are not showing its headlines until voting ends in France.",
+   "sans_titre": "{Presse2} is talking about {pays}, but we cannot show any of its headlines for now.",
    "titre_attente": "Headline waiting for a translation we can trust.",
    "peu_medias": "We read too few outlets {en_pays} to say.",
    "silence": "Until {heure} on {date}, Paris time, we are not showing or counting any headline about the election in France.",
+   "silence_titres": "Until {heure} on {date}, Paris time, we are not showing any headline about the election in France.",
    "silence_detail": "French law forbids announcing a result before voting ends. We stay silent in every language.",
    "hors_ligne": "You are offline. This is the last page kept on this device, from {date} at {heure}.",
    "copie": "The site is not responding. This is the last page kept on this device, from {date} at {heure}.",
@@ -155,6 +158,7 @@
   "vide_detail": "We found nothing we can be sure of about {pays} in the press of other countries.",
   "vide_ou": "The countries being talked about most",
   "cinq": "Five headlines to read",
+  "titres": "Headlines to read",
   "moins_de_cinq": {
    "one": "One headline to read",
    "other": "{n} headlines to read"
@@ -275,6 +279,7 @@
    "one": "We found {n} major topic almost missing from {presse}, but its headlines are waiting for a translation we can trust.",
    "other": "We found {n} major topics almost missing from {presse}, but their headlines are waiting for a translation we can trust."
   },
+  "sans_titre": "We found major topics almost missing from {presse}, but we cannot show their headlines for now.",
   "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence."
  },
  "pays": {
@@ -603,7 +608,7 @@
   },
   "silence": {
    "titre": "Elections in France",
-   "p1": "On national voting weekends in France, the site neither shows nor counts any headline about the election, in any language. This silence runs from Friday evening to 8 pm on Sunday, Paris time. It follows French rules on results and polls, with a margin."
+   "p1": "On weekends when all of France votes, the site neither shows nor counts any headline about the election, in any language. This silence runs from noon on Friday to 8:05 pm on Sunday, Paris time. It covers local elections too. It follows French rules on results and polls, with a margin."
   },
   "limites": {
    "titre": "Limits and biases",

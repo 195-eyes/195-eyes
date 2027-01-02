@@ -18,11 +18,13 @@ const formes = (c, suffixe) => etendre(pays.get(c).formes, suffixe);
 const nomPays = (c) => pays.get(c)?.nom ?? c;
 
 /* ---- Ce qui se garde ---- */
-const lire = (k, ou = localStorage) => { try { return ou.getItem(`195.${k}`); } catch { return null; } };
-const garder = (k, v, ou = localStorage) => { try { if (v == null) ou.removeItem(`195.${k}`); else ou.setItem(`195.${k}`, v); } catch { /* un navigateur qui ne garde rien montre quand même tout */ } };
+// Un navigateur réglé pour tout refuser lance une erreur dès qu'on nomme la réserve : elle se nomme ici, à l'abri, jamais ailleurs.
+const lire = (k, ou = 'localStorage') => { try { return window[ou].getItem(`195.${k}`); } catch { return null; } };
+const garder = (k, v, ou = 'localStorage') => { try { if (v == null) window[ou].removeItem(`195.${k}`); else window[ou].setItem(`195.${k}`, v); } catch { /* un navigateur qui ne garde rien montre quand même tout */ } };
 const ici = corps.dataset.moi;
-if (ici) garder('pays', ici, sessionStorage);
-const moi = () => [ici, lire('pays', sessionStorage), lire('pays')].find((c) => pays.has(c)) ?? null;
+if (ici) garder('pays', ici, 'sessionStorage');
+// Le pays choisi passe avant celui qu'on vient de lire : lire le Japon ne change pas « votre pays ».
+const moi = () => [ici, lire('pays'), lire('pays', 'sessionStorage')].find((c) => pays.has(c)) ?? null;
 
 // Les suivis : dix pays et dix sujets au plus. Relus à chaque fois comme s'ils venaient d'un inconnu.
 const MAX = 10; const Q = /^Q\d{1,12}$/;
@@ -73,7 +75,9 @@ function taire() {
   // Le silence que l'édition annonce elle-même compte aussi, et sa phrase s'en va quand il finit.
   for (const e of $$('[data-tu]')) { const b = Date.parse(e.dataset.tu); if (b > m) { tu = Math.max(tu, b); suite = Math.min(suite, b); } else if (!tu) e.hidden = true; }
   // La phrase dit l'heure de Paris, partout : c'est celle de la loi.
-  if (tu) for (const e of $$('[data-tu]')) { e.textContent = `${t('commun.etats.silence', { date: t.date(tu, 'Europe/Paris'), heure: t.heure(tu, 'Europe/Paris') })} ${t('commun.etats.silence_detail')}`; e.hidden = false; }
+  if (tu) for (const e of $$('[data-tu]')) { const quand = { date: t.date(tu, 'Europe/Paris'), heure: t.heure(tu, 'Europe/Paris') }; e.textContent = `${'entier' in e.dataset ? t('commun.etats.silence', quand) : t('commun.etats.silence_titres', quand)} ${t('commun.etats.silence_detail')}`; e.hidden = false; }
+  // « Cinq titres à lire » ne se dit plus quand l'un d'eux se tait.
+  for (const e of $$('[data-sans-compte]')) { e.dataset.compte ??= e.textContent; e.textContent = $('[data-silence][hidden]', e.parentElement) ? e.dataset.sansCompte : e.dataset.compte; }
   clearTimeout(reveil);
   if (suite < Infinity) reveil = setTimeout(taire, Math.min(suite - m + 50, 2 ** 31 - 1));
 }
@@ -99,7 +103,7 @@ function marquerSuivis(r = document) {
 function marquerArret() { const a = racine.classList.contains('arret'); for (const b of $$('[data-arret]')) { b.textContent = a ? b.dataset.oui : b.dataset.non; } }
 
 function choisirPays(c) {
-  garder('pays', c); garder('pays', c, sessionStorage);
+  garder('pays', c); garder('pays', c, 'sessionStorage');
   const g = corps.dataset.genre;
   if (g === 'aujourdhui' || g === 'inapercu') location.href = versPays(c, g); else presenter();
 }
@@ -222,7 +226,7 @@ if (ici && corps.dataset.genre === 'aujourdhui' && 'serviceWorker' in navigator)
     try {
       await navigator.serviceWorker.register(programme()); const { active } = await navigator.serviceWorker.ready;
       const fichiers = [...new Set(performance.getEntriesByType('resource').map((r) => new URL(r.name)).filter((u) => u.origin === location.origin && u.pathname.startsWith('/x/')).map((u) => u.pathname))];
-      if (navigator.onLine) active.postMessage({ page: location.pathname, fichiers });
+      if (navigator.onLine) active.postMessage({ fichiers });
     } catch { /* sans lui, la page marche pareil */ }
   });
 }

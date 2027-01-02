@@ -58,9 +58,13 @@ export function comparer(site, l) {
   const t = site.paroles[l];
   const evenements = site.comparer.map((x) => {
     const e = evenement(site, l, x.evenement); const garde = unParPays();
-    const lignes = x.lignes.filter((y) => montrer(site, [y.t], l, 1).length && garde(site.titres[y.t])).map((y) => titre(site, site.titres[y.t], l, y.mots));
+    const gardees = x.lignes.filter((y) => montrer(site, [y.t], l, 1).length && garde(site.titres[y.t]));
+    const faire = (avec) => gardees.map((y) => titre(site, site.titres[y.t], l, avec ? y.mots : {}));
+    // Un mot surligné seul n'a rien en face : il en faut deux, dans les titres qu'on lit, ou aucun.
+    const marque = (y) => (y.mots.t ?? y.mots.o).some(([, m]) => m);
+    let lignes = faire(true); if (lignes.slice(0, 7).filter(marque).length < 2) lignes = faire(false);
     if (!e || lignes.length < 2) return null;
-    const sept = lignes.slice(0, 7); const surligne = sept.some((y) => [...(y.mots.t ?? []), ...y.mots.o].some(([, m]) => m));
+    const sept = lignes.slice(0, 7); const surligne = sept.some(marque);
     return { ...e, intro: t(surligne ? 'comparer.intro' : 'comparer.intro_sans_mots', { n: sept.length }), compte: compter(t, 'pays', e.n), lignes: sept, autres: lignes.slice(7) };
   }).filter(Boolean);
   return cadre(site, l, 'comparer', { seo: 'comparer', fil: [{ nom: t('commun.onglets.comparer'), u: site.adresse('comparer', l) }], corps: { evenements } });

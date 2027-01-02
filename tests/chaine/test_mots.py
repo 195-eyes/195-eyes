@@ -114,9 +114,10 @@ class Chaine(unittest.TestCase):
         suite = Faux()
         f.recevoir([traduire.surligner(suite, ligne, time.time() + 9)])
         self.assertEqual(len(suite.questions), 4 + 1 + 1)  # les quatre titres qui restent, l'autre sens pour celui qui diffère, sa traduction
-        fr = "Nordland relance la guerre à Solm"
-        self.assertEqual(self.page(f, e), {TITRES[0][2]: {"o": ["beschießt"]}, TITRES[3][2]: {"o": ["relanza la guerra"], "fr": [(9, 9 + len("relance la guerre"))]}})
-        self.assertEqual(fr[9:26], "relance la guerre")
+        self.assertEqual(self.page(f, e), {TITRES[0][2]: {"o": ["beschießt"]}, TITRES[3][2]: {"o": ["relanza la guerra"]}})  # la référence n'a pas de traduction en français : rien n'y est surligné
+        f.mots[editer.identite(e["montrer"][0])]["r"] = {"fr": "pilonne"}
+        f.traductions[editer.identite(e["montrer"][0])] = {"t": {"fr": "Nordland pilonne le port de Solm"}, "r": {}}
+        self.assertEqual(self.page(f, e)[TITRES[3][2]]["fr"], [(9, 9 + len("relance la guerre"))])
         self.assertEqual(editer.a_surligner(f, [e]), [])  # plus rien à demander
 
     def test_l_etat_se_garde_et_s_oublie(self):
@@ -143,11 +144,15 @@ class Chaine(unittest.TestCase):
 
     def test_jamais_un_mot_surligne_sans_son_vis_a_vis(self):
         """En français, la référence a une traduction où ses mots ne se retrouvent pas : rien n'est surligné dans cette langue."""
-        xs = [{"id": i, "ti": ti, "m": m, "t": {"fr": fr}, "r": {"fr": r}} for i, ti, m, fr, r in (("a", "Es beschießt den Hafen", "beschießt", "Le port est bombardé", "tire"), ("b", "Es trifft den Hafen", "trifft", "Il touche le port", "touche"), ("c", "Nordland relanza la guerra en Solm", "relanza la guerra", "Nordland relance la guerre à Solm", "relance la guerre"), ("d", "Nordland bombarda il porto", "bombarda", "Nordland bombarde le port", "bombarde"))]
+        xs = [{"id": i, "l": "de", "ti": ti, "m": m, "t": {"fr": fr}, "r": {"fr": r}} for i, ti, m, fr, r in (("a", "Es beschießt den Hafen", "beschießt", "Le port est bombardé", "tire"), ("b", "Es trifft den Hafen", "trifft", "Il touche le port", "touche"), ("c", "Nordland relanza la guerra en Solm", "relanza la guerra", "Nordland relance la guerre à Solm", "relance la guerre"), ("d", "Nordland bombarda il porto", "bombarda", "Nordland bombarde le port", "bombarde"))]
         autres = {"a b": .01, "a d": .01, "a c": .99, "c a": .99}
         self.assertEqual({i: sorted(x) for i, x in mots.surligner(xs, autres).items()}, {"a": ["o"], "c": ["o"]})
         xs[0]["r"]["fr"] = "bombardé"
         self.assertEqual({i: sorted(x) for i, x in mots.surligner(xs, autres).items()}, {"a": ["fr", "o"], "c": ["fr", "o"]})
+        xs[0]["t"] = {}  # sans traduction, la référence n'est pas sur la page française, sauf si elle est en français
+        self.assertEqual(sorted(mots.surligner(xs, autres)["c"]), ["o"])
+        xs[0]["l"] = "fr"
+        self.assertEqual(sorted(mots.surligner(xs, autres)["c"]), ["fr", "o"])
 
     def test_une_reponse_illisible_ne_bloque_pas_l_evenement(self):
         m = traduire.Modele.__new__(traduire.Modele)

@@ -264,6 +264,11 @@ test('un pays qui n’a pas réussi son examen n’a aucun chiffre à téléchar
   assert.deepEqual([Object.keys(x.regards), Object.keys(x.reste)], [['FR', 'JP'], ['JP']]);
 });
 
+test('dans « Comparer », un mot n’est jamais surligné sans vis-à-vis', () => {
+  const { site } = simple; const lignes = site.comparer[0].lignes; const marques = (n) => { const v = monde.comparer({ ...site, comparer: [{ ...site.comparer[0], lignes: lignes.map((y, i) => (i < n ? y : { ...y, mots: {} })) }] }, 'fr'); return v.corps.evenements[0].lignes.filter((y) => (y.mots.t ?? y.mots.o).some(([, m]) => m)).length; };
+  assert.ok(marques(lignes.length) >= 2); assert.equal(marques(1), 0);
+});
+
 test('un tableur n’exécute rien : une valeur qui commence une formule ne sort pas', () => {
   const s = csv('2026-12-31', { lus: { FR: [1, 2] }, regards: { '=1+1': { '@x': [1, '+2', '=HYPERLINK("x")'] }, FR: { DE: [3, 2, 0] } } }); for (const x of s.split('\n').slice(1).join(',').split(',')) assert.ok(!/^[=+@\t]/.test(x), x); assert.ok(s.includes('2026-12-31,FR,DE,3,2,0,'));
 });

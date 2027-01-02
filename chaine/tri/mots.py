@@ -115,6 +115,8 @@ def surligner(titres: list[dict], autres: dict[str, float]) -> dict[str, dict[st
     places = {i: {v: placer(t, bons[i].get("r", {}).get(v, "")) for v, t in bons[i]["t"].items()} for i in (r[0], *r[1])}
 
     def face(v: str) -> bool:
-        """Dans cette langue, la référence et un titre qui en diffère montrent leurs mots. Sans traduction, c'est l'original qu'on lit, et ses mots y sont."""
-        return places[r[0]].get(v, True) is not None and any(places[i].get(v, True) is not None for i in r[1])
+        """Dans cette langue, la référence et un titre qui en diffère montrent leurs mots : dans la traduction, ou dans l'original s'il est écrit dans cette langue."""
+        def vu(i: str) -> bool:
+            return places[i].get(v) is not None or bons[i].get("l") == v
+        return vu(r[0]) and any(vu(i) for i in r[1])
     return {i: {"o": [placer(bons[i]["ti"], bons[i]["m"])]} | {v: [p] for v, p in ps.items() if p and face(v)} for i, ps in places.items()}

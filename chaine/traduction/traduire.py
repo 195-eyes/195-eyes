@@ -132,10 +132,12 @@ class Modele:
                 if self._poster(f"/slots/{case}?action=restore", {"filename": nom}):
                     continue
                 if time.time() < self.fin:  # abîmé, et non trop tard
-                    ici.unlink()
+                    with contextlib.suppress(OSError):
+                        ici.unlink()
             # Écrit à côté puis renommé : une coupure ne laisse jamais une moitié de fichier, que le cache garderait.
-            if self._demander(case, consigne, max_tokens=1) and not ici.exists() and self._poster(f"/slots/{case}?action=save", {"filename": f"{nom}.neuf"}):
-                os.replace(self.consignes / f"{nom}.neuf", ici)
+            if self._demander(case, consigne, max_tokens=1) and not ici.exists() and self._poster(f"/slots/{case}?action=save", {"filename": f"{nom}.neuf"}).get("n_written"):
+                with contextlib.suppress(OSError):  # un disque plein ne coûte que du temps
+                    os.replace(self.consignes / f"{nom}.neuf", ici)
 
     def tout_preparer(self, consignes: tuple[str, ...], fin: float) -> None:
         """Lit une fois toutes les consignes qui manquent, même celles dont cette machine n'a pas besoin : la première qui finit remplit le cache de toutes."""

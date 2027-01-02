@@ -267,7 +267,7 @@ class Traduire(unittest.TestCase):
                 appels.append(ou)
                 if "save" in ou:
                     (m.consignes / corps["filename"]).write_bytes(b"x")
-                return {"ok": 1} if "restore" not in ou or sain else {}
+                return {"n_written": 1} if "restore" not in ou or sain else {}
             m._poster, m._demander = poster, lambda case, texte, **_: appels.append(f"lire {case} {texte}") or {"message": {}}
             m.preparer("Une consigne", [0, 1])
             self.assertEqual(appels, ["lire 0 Une consigne", "/slots/0?action=save", "/slots/1?action=restore"])
@@ -283,6 +283,10 @@ class Traduire(unittest.TestCase):
             sain, m.fin = False, time.time() - 1  # trop tard n'est pas abîmé
             appels.clear()
             m.preparer("Une consigne", [0])
+            self.assertEqual(len([*m.consignes.iterdir()]), 2)
+            m.fin = time.time() + 9
+            m._poster = lambda ou, corps: {"n_written": 1}  # le serveur dit « écrit », et rien ne l'est
+            m.preparer("Une troisième", [0])
             self.assertEqual(len([*m.consignes.iterdir()]), 2)
             m.consignes = None
             appels.clear()

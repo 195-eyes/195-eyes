@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
-import { preparer, publier } from '../scripts/publier.mjs';
+import { preparer, publier, revenir } from '../scripts/publier.mjs';
 
 const racine = fs.mkdtempSync(path.join(os.tmpdir(), 'publier-'));
 after(() => fs.rmSync(racine, { recursive: true, force: true }));
@@ -45,4 +45,35 @@ test('refuse un Worker qui n’est pas à 195 Eyes', async () => {
 test('la page du robot est prête à partir', () => {
   const { fichiers } = preparer(new URL('../avant-ouverture', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
   assert.ok(fichiers.has('/robot.html') && fichiers.has('/404.html'));
+});
+
+// Un hébergeur imaginaire : il note l'ordre des demandes, et se conduit mal quand on le lui dit.
+function hebergeur(t, { ouverte = () => false, panne = () => false, ferme = () => true, envoi = () => 'bien', avant = ['avant', 'vieille'] } = {}) {
+  const ordre = []; let lectures = 0; let fermetures = 0; let envoye = false; let envois = 0; const enLigne = [...avant]; t.mock.method(globalThis, 'setTimeout', (f) => { queueMicrotask(f); }); // sans attendre entre deux essais
+  t.mock.method(globalThis, 'fetch', async (u, o = {}) => {
+    const { pathname } = new URL(u); const methode = o.method ?? 'GET'; const quoi = `${methode} ${pathname.split('/scripts/')[1] ?? pathname.split('/workers/')[1] ?? pathname}`; ordre.push(quoi);
+    const bien = (result) => Response.json({ success: true, result });
+    if (quoi.endsWith('/subdomain')) { if (methode === 'POST') return ferme(++fermetures) ? bien({}) : new Response('', { status: 503 }); lectures++; if (panne(lectures)) throw new TypeError('réseau'); return bien({ enabled: ouverte(lectures), previews_enabled: false }); }
+    if (quoi.endsWith('/assets-upload-session')) return bien({ jwt: 'jeton', buckets: [] });
+    if (quoi.endsWith('/deployments')) return bien(methode === 'GET' ? { deployments: enLigne.map((version_id) => ({ versions: [{ version_id, percentage: 100 }] })) } : enLigne.unshift(JSON.parse(o.body).versions[0].version_id));
+    if (methode === 'PUT') { const dit = envoi(++envois); if (dit !== 'perdu') { envoye = true; enLigne.unshift(`neuve-${envois}`); } if (dit !== 'bien') return new Response('', { status: 504 }); } return bien({ id: 'x', deployment_id: 'x', jwt: 'fin' });
+  });
+  return { ordre, enLigne, parti: () => envoye };
+}
+const petit = () => dossier({ '_headers': '/*\n  X: y\n', 'a.css': 'a' }); const cles = { cle: 'x', compte: 'y' };
+test('les adresses techniques se ferment avant l’envoi : restées ouvertes, rien ne part', async (t) => {
+  const h = hebergeur(t, { ouverte: () => true }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /restée ouverte/); assert.equal(h.parti(), false);
+});
+test('une relecture en panne après l’envoi n’efface pas la publication ; une adresse rouverte ramène la version d’avant', async (t) => {
+  let h = hebergeur(t, { panne: (n) => n > 1 }); const r = await publier(petit(), '195-eyes-essai', cles); assert.equal(r.relu, null); assert.equal(h.parti(), true); assert.ok(!h.ordre.some((x) => x === 'POST 195-eyes-essai/deployments')); t.mock.restoreAll();
+  h = hebergeur(t, { ouverte: (n) => n === 2 }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /rouverte.*refermée/); assert.equal(h.enLigne[0], 'avant'); assert.equal(h.ordre.filter((x) => x === 'POST 195-eyes-essai/subdomain').length, 2); assert.ok(h.ordre.lastIndexOf('POST 195-eyes-essai/subdomain') < h.ordre.indexOf('POST 195-eyes-essai/deployments'), 'l’adresse est refermée avant le retour'); t.mock.restoreAll();
+  h = hebergeur(t, { ouverte: (n) => n === 2, avant: [] }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /rouverte.*aucune version d’avant.*refermée/); assert.equal(h.ordre.filter((x) => x === 'POST 195-eyes-essai/subdomain').length, 2, 'pas de version d’avant : l’adresse est refermée quand même'); t.mock.restoreAll();
+  h = hebergeur(t, { ouverte: (n) => n === 2, ferme: (n) => n === 1 }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /avant est de retour.*ENCORE OUVERTE/); assert.equal(h.enLigne[0], 'avant', 'elle ne se referme pas : la version d’avant revient quand même'); t.mock.restoreAll();
+  hebergeur(t, { ouverte: (n) => n > 1 }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /ENCORE OUVERTE/);
+});
+test('une réponse perdue ne publie pas deux fois : revenir ramène toujours une autre version', async (t) => {
+  for (const [envoi, attendu] of [[() => 'reçu, réponse perdue', ['neuve-1', 'avant', 'vieille']], [(n) => (n < 3 ? 'perdu' : 'bien'), ['neuve-3', 'avant', 'vieille']]]) {
+    const h = hebergeur(t, { envoi }); await publier(petit(), '195-eyes-essai', cles); assert.deepEqual(h.enLigne, attendu); assert.equal(await revenir('195-eyes-essai', cles), 'avant'); t.mock.restoreAll();
+  }
+  hebergeur(t, { envoi: () => 'perdu' }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /504/);
 });

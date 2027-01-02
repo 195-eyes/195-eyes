@@ -35,8 +35,7 @@ ${!racine && peau.precharger(v.l).map((p) => html`<link rel="preload" as="font" 
 ${script('debut')}
 ${js.map((u) => html`<script type="module"${v.genre === 'choix' && html` blocking="render"`} src="${u}"></script>`)}
 <link rel="icon" type="image/svg+xml" href="${communs.icones['icone.svg']}">
-<link rel="apple-touch-icon" href="${communs.icones['icone-180.png']}">
-<link rel="manifest" href="${manifeste}">
+${v.genre === 'aujourdhui' && html`<link rel="manifest" href="${manifeste}">`}
 <meta name="theme-color" content="${peau.couleur}">
 <meta property="og:site_name" content="195 Eyes"><meta property="og:type" content="website"><meta property="og:title" content="${v.titre}">${v.description && html`<meta property="og:description" content="${v.description}">`}
 <meta property="og:url" content="${v.canonique}"><meta property="og:locale" content="${PAYS_D_ABORD[v.l]}"><meta property="og:image" content="${SITE}/partage.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">

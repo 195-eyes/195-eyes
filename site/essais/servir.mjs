@@ -7,7 +7,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { brotliCompressSync, constants } from 'node:zlib';
 
-const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', txt: 'text/plain; charset=utf-8', xml: 'application/xml; charset=utf-8', csv: 'text/csv; charset=utf-8', webmanifest: 'application/manifest+json; charset=utf-8', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2' };
+const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', txt: 'text/plain; charset=utf-8', xml: 'application/xml; charset=utf-8', csv: 'text/csv; charset=utf-8', webmanifest: 'application/manifest+json; charset=utf-8', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2', webp: 'image/webp' };
 
 export function lireEntetes(s) {
   const blocs = []; for (const l of s.split('\n')) { if (!l.trim() || l.startsWith('#')) continue; if (!/^\s/.test(l)) blocs.push([l.trim(), []]); else blocs.at(-1)[1].push(l.trim()); }
@@ -42,7 +42,7 @@ export function servir(dossier, port = 0) {
     if (process.env.NAVIGATEUR === 'webkit') h['content-security-policy'] = h['content-security-policy']?.replace('; upgrade-insecure-requests', '') ?? '';
     if (!f) { r.writeHead(404, h).end(); return; }
     let c = fs.readFileSync(f); const ext = f.split('.').pop(); h['content-type'] = TYPES[ext] ?? 'application/octet-stream';
-    if (/br/.test(q.headers['accept-encoding'] ?? '') && !/^(png|woff2)$/.test(ext)) { c = brotliCompressSync(c, { params: { [constants.BROTLI_PARAM_QUALITY]: 4 } }); h['content-encoding'] = 'br'; }
+    if (/br/.test(q.headers['accept-encoding'] ?? '') && !/^(png|webp|woff2)$/.test(ext)) { c = brotliCompressSync(c, { params: { [constants.BROTLI_PARAM_QUALITY]: 4 } }); h['content-encoding'] = 'br'; }
     h['content-length'] = c.length; r.writeHead(code, h).end(q.method === 'HEAD' ? undefined : c);
   });
   return new Promise((ok) => { s.listen(port, '127.0.0.1', () => ok(Object.assign(s, { adresse: `http://localhost:${s.address().port}` }))); });

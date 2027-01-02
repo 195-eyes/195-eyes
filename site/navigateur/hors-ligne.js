@@ -18,7 +18,7 @@ self.addEventListener('message', (e) => {
     if (u.origin !== self.location.origin || !/^\/[a-z]{2}\/[a-z0-9-]+$/.test(page)) return;
     const html = await fetch(page); if (!html.ok || html.redirected) return;
     const nommes = (s) => [...new Set(s.match(/\/x\/[\w-][\w.-]*/g) ?? [])]; const source = await html.text(); const siens = nommes(source);
-    const styles = await Promise.all(siens.filter((f) => f.endsWith('.css')).map(async (f) => (await fetch(f)).text()));
+    const styles = await Promise.all(siens.filter((f) => /\.(css|js)$/.test(f)).map(async (f) => (await fetch(f)).text()));
     const communs = [...new Set([...siens, ...nommes(styles.join('\n'))])].filter((f) => fichiers.includes(f)).slice(0, 20);
     const reste = await Promise.all(communs.map((f) => fetch(f)));
     if (reste.some((r) => !r.ok)) return;

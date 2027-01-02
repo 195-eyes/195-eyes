@@ -10,11 +10,15 @@ export const BUDGETS = {
   fichiers: 10_000, octets: 20 * KO * KO, // l'hébergeur refuse au-delà de 20 000 fichiers et de 25 Mio par fichier
 };
 
+// Ce que l'alphabet étendu couvre : la page ne demande ce fichier que si l'un de ces signes s'y trouve, comme le fait le navigateur.
+const ETENDU = /[\u0100-\u0151\u0154-\u0177\u0179-\u017f\u0192\u01a0\u01a1\u01af\u01b0\u0218-\u021b\u02c6-\u02dd\u1e80-\u1e85\u1e9e\u1ea0-\u1ef9]/;
+// Les requêtes sont celles du premier écran ; le poids compte aussi les images qui viennent quand on descend (`apres`).
 export function peser(v, s, peau, communs) {
-  const html = gzipSync(s).length;
-  const pris = new Set([communs.css, communs.icones['icone.svg'], communs.langues[v.l].manifeste, ...peau.policesDe(v.l).map((p) => communs.polices[p]), ...[...s.matchAll(/<script type="module"[^>]* src="([^"]+)"/g)].map((m) => m[1])]);
-  const js = [...pris].filter((u) => u.endsWith('.js')).reduce((n, u) => n + communs.poids[u], 0);
-  return { html, js, total: html + [...pris].reduce((n, u) => n + communs.poids[u], 0), requetes: 1 + pris.size };
+  const html = gzipSync(s).length; const images = peau.pesee?.(s) ?? { avant: [], apres: [] }; const adresse = (f) => communs.images[f];
+  const manifeste = s.includes('rel="manifest"') ? [communs.langues[v.l].manifeste] : [];
+  const pris = new Set([communs.css, communs.icones['icone.svg'], ...manifeste, ...peau.policesDe(v.l).filter((p) => !p.endsWith('etendu') || ETENDU.test(s)).map((p) => communs.polices[p]), ...images.avant.map(adresse), ...[...s.matchAll(/<script type="module"[^>]* src="([^"]+)"/g)].map((m) => m[1])]);
+  const somme = (us) => us.reduce((n, u) => n + communs.poids[u], 0); const js = somme([...pris].filter((u) => u.endsWith('.js')));
+  return { html, js, total: html + somme([...pris, ...images.apres.map(adresse)]), requetes: 1 + pris.size };
 }
 export const sorte = (x) => (x.genre === 'aujourdhui' ? 'accueil' : 'autre');
 export const depasse = (x) => { const b = BUDGETS[sorte(x)]; return ['total', 'js', 'requetes'].filter((k) => x[k] > b[k]); };

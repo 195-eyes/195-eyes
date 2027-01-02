@@ -8,6 +8,7 @@ import { enSilence, lirePaires } from '../commun/silence.js';
 import { deplier } from '../commun/titre.js';
 import { mur, preuve, reponse } from '../peau/morceaux.js';
 import { vivre } from '../peau/mur.js';
+import { tableau } from '../peau/yeux.js';
 
 const racine = document.documentElement; const corps = document.body; const l = racine.lang; const t = parler(l, TEXTES);
 const $ = (s, r = document) => r.querySelector(s); const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -100,6 +101,9 @@ function marquerSuivis(r = document) {
 }
 function marquerArret() { const a = racine.classList.contains('arret'); for (const b of $$('[data-arret]')) { b.textContent = a ? b.dataset.oui : b.dataset.non; } }
 
+// Le mode sombre est celui de départ ; le clair se choisit, et se garde dans ce navigateur. La barre du navigateur prend la couleur du fond.
+function marquerMode() { const clair = racine.dataset.mode === 'clair'; for (const b of $$('button[data-mode][aria-pressed]')) b.setAttribute('aria-pressed', clair); $('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(racine).getPropertyValue('--fond').trim()); }
+
 function choisirPays(c) {
   garder('pays', c); garder('pays', c, 'sessionStorage');
   const g = corps.dataset.genre;
@@ -113,7 +117,8 @@ function presenter() {
   for (const e of $$('[data-mon-pays]')) e.textContent = p.nom;
   for (const g of ['aujourdhui', 'inapercu']) for (const e of $$(`[data-onglet="${g}"]`)) e.setAttribute('href', versPays(m, g));
   const v = $('[data-vers-vous]');
-  if (v) { const c = v.dataset.versVous; poser(v, c === m ? html`<a class="bouton" href="${versPays(m)}">${t('commun.phrases.aujourdhui', formes(m))}</a>` : html`<a class="bouton" href="${versPays(m)}#${c}">${t('pays.dit_de_vous', { ...formes(c), ...formes(m, '2') })}</a>`); }
+  if (v) { const c = v.dataset.versVous; if (c === m) v.remove(); // le premier bouton y mène déjà
+    else poser(v, html`<a class="bouton" href="${versPays(m)}#${c}">${t('pays.dit_de_vous', { ...formes(c), ...formes(m, '2') })}</a>`); }
 }
 
 // La seule boîte du site : un titre, « Fermer », ce qu'on veut, une liste.
@@ -150,6 +155,7 @@ const GESTES = {
     const [sorte, code] = b.dataset.suivre.split(':');
     try { if (await suivis.basculer(sorte, code)) marquerSuivis(); else dire(b, t(`suivre.limite_${sorte === 'pays' ? 'pays' : 'sujets'}`)); if (suivis.lire().p.length + suivis.lire().s.length && !lire('suivis')) dire(b, t('suivre.refuse')); } catch { dire(b, t('sujets.panne')); }
   },
+  mode: () => { const clair = racine.dataset.mode !== 'clair'; if (clair) racine.dataset.mode = 'clair'; else delete racine.dataset.mode; garder('mode', clair ? 'clair' : null); marquerMode(); },
   arret: () => { const a = racine.classList.toggle('arret'); garder('arret', a ? '1' : null); marquerArret(); },
   preuve: async (b) => {
     try {
@@ -159,8 +165,8 @@ const GESTES = {
   },
   image: async (b) => {
     try {
-      const { dessiner } = await charger('image'); const mots = b.closest('[data-phrase]').dataset.phrase; const yeux = $$('[data-mur] li');
-      const image = await dessiner(b.dataset.image, { phrase: mots, date: t('partage.image_date', { date: t.date(corps.dataset.edition) }), slogan: t('commun.slogan'), rtl: racine.dir === 'rtl', ouverts: yeux.map((x) => x.dataset.etat === 'ouvert'), total: yeux.length });
+      const { dessiner } = await charger('image'); const mots = b.closest('[data-phrase]').dataset.phrase;
+      const image = await dessiner(b.dataset.image, { phrase: mots, date: t('partage.image_date', { date: t.date(corps.dataset.edition) }), slogan: t('commun.slogan'), rtl: racine.dir === 'rtl', fond: IMAGES.nuit, tableau });
       const f = new File([image], `195-eyes.com-${corps.dataset.edition.slice(0, 10)}.png`, { type: 'image/png' });
       if (navigator.canShare?.({ files: [f] }) && matchMedia('(pointer: coarse)').matches) { await navigator.share({ files: [f] }).catch(() => {}); return; }
       const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(f), download: f.name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60_000);
@@ -182,7 +188,7 @@ const NOMS = Object.keys(GESTES).map((g) => [g, `[data-${g.replace(/[A-Z]/g, (c)
 let geste = Date.now();
 document.addEventListener('click', (e) => {
   geste = Date.now();
-  for (const [g, s] of NOMS) { const b = e.target.closest?.(s); if (b && !(g === 'arret' && b === racine)) { GESTES[g](b, e); return; } }
+  for (const [g, s] of NOMS) { const b = e.target.closest?.(s); if (b && b !== racine) { GESTES[g](b, e); return; } }
   for (const d of $$('.langues[open]')) if (!d.contains(e.target)) d.open = false;
 });
 for (const g of ['scroll', 'keydown', 'pointermove']) addEventListener(g, () => { geste = Date.now(); }, { passive: true });
@@ -197,7 +203,7 @@ function montrerSuivis() {
   for (const c of [...x.p].reverse()) { const d = document.getElementById(c)?.closest('details'); if (d) d.parentElement.insertBefore(d, d.parentElement.querySelector('details')); }
 }
 
-presenter(); heures(document); taire(); marquerSuivis(); marquerArret(); montrerSuivis(); racine.dataset.pret = ''; racine.classList.remove('attend');
+presenter(); heures(document); taire(); marquerSuivis(); marquerArret(); marquerMode(); montrerSuivis(); racine.dataset.pret = ''; racine.classList.remove('attend');
 for (const e of ['visibilitychange', 'pageshow', 'focus']) addEventListener(e, () => { taire(); retarder(); });
 const depart = $('[data-depart]');
 if (depart) {

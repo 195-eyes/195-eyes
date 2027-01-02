@@ -151,7 +151,7 @@ class Edition:
         self.surs = [j if relus(j) else None for j in self.passe]
         self.comptes = comptages(f, self.ouverts, self.part, self.suspens) | {"vote": self.visent}
         self.nouvelles, self.cherches = (nouvelles or {}).get("evenements", []), set((nouvelles or {}).get("cherches", ()))
-        self.doute: set[str] = set()  # les pays où une absence proposée n'a pas encore eu toutes ses réponses
+        self.doute: set[str] = set()  # les pays où une absence proposée n'a pas eu toutes ses réponses, ou ne peut pas se montrer
         self.pays_de = {u: len(e["pays"]) for e in self.nouvelles for u in e["articles"]}  # adresse → combien de pays racontent cet événement
 
     @staticmethod
@@ -270,12 +270,14 @@ class Edition:
     def les_evenements(self) -> tuple[dict, list[dict], dict[str, list[dict]]]:
         """Les événements qui servent, ceux qu'on compare, et ce qui est passé inaperçu dans chaque pays."""
         r, comparer, absents = {}, [], {}
+        relies = {id(e): lignes for e, lignes in editer.retenus(self.f, self.nouvelles)}
         for n, e in enumerate(self.nouvelles, 1):
             xs, k = self.confirmes(e), f"e{n}"
             tete = editer.la_tete(self.f, e)
-            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if tete else {}
-            if len(xs) < 3 and any(self.meme(a, tete) is None for a in e["montrer"] if dits):
-                dits = dict.fromkeys(dits)  # l'événement lui-même n'est pas encore relu
+            dits = {p: self.muette(e, p) for p in e.get("muets", ())} if tete else {} if editer.candidats(e) else dict.fromkeys(e.get("muets", ()))  # aucun titre ne peut le dire : on ne sait pas
+            if len(xs) < 3 and tete and dits and (any(self.meme(a, tete) is None for a in relies.get(id(e), ())) or editer.accords(self.f, e, self.registre.trouver)):
+                # L'événement n'est pas encore relu ; ou il est vrai, et trop peu de ses titres peuvent se montrer. Une absence ne s'oublie pas : on ne sait pas la dire.
+                dits = {p: oui and None for p, oui in dits.items()}
             self.doute |= {p for p, oui in dits.items() if oui is None}
             silences = [p for p, oui in dits.items() if oui] if len(xs) >= 3 else []
             compare = len(comparer) < EVENEMENTS and len({a["de"] for a in xs}) >= SEPT

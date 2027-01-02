@@ -1,8 +1,12 @@
 """La veille, avec de fausses réponses."""
+import contextlib
 import datetime
+import io
 import pathlib
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
 import veille  # noqa: E402
@@ -39,13 +43,31 @@ class Veille(unittest.TestCase):
     def test_un_envoi_rate_se_reessaie(self):
         def refuse(*_):
             raise OSError
-        self.assertEqual(veille.suivre({"site": True}, {}, T, refuse), {})
+        with contextlib.redirect_stdout(io.StringIO()) as dit:
+            self.assertEqual(veille.suivre({"site": True}, {}, T, refuse), {})
+        self.assertNotIn("parti : ", dit.getvalue())  # l'essai de l'alerte compte ce mot
 
     def test_les_messages(self):
         for p in veille.MOTS:
             sujet, texte = veille.message(p)
             self.assertEqual(texte.count("\n\n"), 4)
             self.assertNotRegex(sujet + texte, r"@|https?:|token|secret|C:\\|—|!")
+
+    def test_l_essai_dit_que_c_en_est_un(self):
+        with mock.patch.dict("os.environ", {"ESSAI": "1"}):
+            sujet, texte = veille.message("site")
+        self.assertTrue(sujet.startswith("Essai. ") and texte.startswith("Ceci est un essai"))
+        self.assertTrue(texte.endswith(veille.message("site")[1]))
+
+    def test_l_essai_n_envoie_jamais_une_vraie_panne(self):
+        """L'horloge est vraiment morte ce jour-là : son message ne part pas avec le mot « essai »."""
+        vus, monde_casse = [], {"site": True, "horloge": True, "domaine": None}
+        with tempfile.TemporaryDirectory() as d:
+            for essai in ({"ESSAI": "1"}, {"ESSAI": ""}):
+                with mock.patch.dict("os.environ", essai), mock.patch.object(sys, "argv", ["veille.py", str(pathlib.Path(d, "alertes.json"))]), contextlib.redirect_stdout(io.StringIO()), \
+                        mock.patch.object(veille, "regarder", lambda *_, **__: dict(monde_casse)), mock.patch.object(veille, "suivre", lambda etat, *_: vus.append(etat) or {}):
+                    veille.principal()
+        self.assertEqual(vus, [{"site": True}, monde_casse])
 
 
 if __name__ == "__main__":

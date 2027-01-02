@@ -393,15 +393,19 @@ def un_fait(f: Fenetre, a: dict) -> bool | None:
     return None if s is None else s >= meme.PRECIS
 
 
-def confirmes(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
-    """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît.
-    Le premier se montre en tête : lui aussi doit raconter un fait précis, même quand la vraie tête ne peut pas se montrer."""
+def accords(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
+    """Un titre par pays, relié à la tête par le grand modèle ; celui qui représente l'événement d'abord. Trop peu d'accords : c'était un mélange, il disparaît."""
     tete = la_tete(f, e)
     if not tete or not un_fait(f, tete):
         return []
     lus = [(a, s) for a in e["montrer"] if "e" not in a and connu(a["s"]) and (s := meme_evenement(f, a, tete)) is not None]
-    oui = sorted((a for a, s in lus if s >= meme.SUR), key=lambda a: (a["u"] != tete["u"], not un_fait(f, a)))  # celui qui représente l'événement d'abord
-    oui = [a for a in oui if montrable(f, a) and not mal_compris(f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+    oui = sorted((a for a, s in lus if s >= meme.SUR), key=lambda a: (a["u"] != tete["u"], not un_fait(f, a)))
+    return oui if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+
+
+def confirmes(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
+    """Ceux qui peuvent se montrer. Le premier se montre en tête : lui aussi doit raconter un fait précis, même quand la vraie tête ne peut pas se montrer."""
+    oui = [a for a in accords(f, e, connu) if montrable(f, a) and not mal_compris(f, a)]
     return oui if oui and un_fait(f, oui[0]) else []
 
 
@@ -428,27 +432,33 @@ def mots_de(f: Fenetre, a: dict) -> dict:
     return {"id": i, "l": a["l"], "ti": a["ti"], "t": f.traductions.get(i, {}).get("t", {})} | f.mots.get(i, {})
 
 
+def retenus(f: Fenetre, evenements: list[dict]) -> list[tuple[dict, list[dict]]]:
+    """Les événements qu'on fait relire, et pour chacun les titres à relier à sa tête : tous pour « Comparer », quelques-uns s'il ne sert qu'à dire une absence.
+    Un événement trop vague ne prend la place de personne."""
+    r, n = [], 0
+    for e in evenements:
+        if not la_tete(f, e):
+            continue
+        n += 1
+        if n <= COMPARES or e.get("muets"):
+            essais, lignes = candidats(e), [a for a in e["montrer"] if "e" not in a]
+            r.append((e, lignes if n <= COMPARES else [a for k, a in enumerate(lignes) if k < PEU or a in essais]))
+    return r
+
+
 def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tuple[dict, dict | None]]]:
     """Les titres des événements entrent dans l'état. Rend ceux qu'on voudrait montrer, puis les questions : ce titre et cette tête, est-ce le même événement ?
     Sans tête, la question est : ce titre raconte-t-il un fait précis ?"""
     a_dire, questions = [], []
     debut = (datetime.datetime.strptime(f.heure, HEURE) - FENETRE).strftime(HEURE) if f.heure else ""
-    n = -1
-    for e in evenements:
-        muets, lignes = e.get("muets", {}), [a for a in e["montrer"] if "e" not in a]
-        if not (tete := la_tete(f, e)):  # trop vague : il ne prend la place de personne, et rien n'est à traduire
-            continue
-        n += 1
-        if not (n < COMPARES or muets):
-            continue
-        essais = candidats(e)
-        lignes = lignes if n < COMPARES else [a for k, a in enumerate(lignes) if k < PEU or a in essais]
+    for e, lignes in retenus(f, evenements):
+        tete, muets = la_tete(f, e), e.get("muets", {})
         for a in (*lignes, *(a for xs in muets.values() for a in xs)):
             # Un titre de l'avant-veille sert à chercher une absence. Il ne compte plus pour un sujet.
             f.articles.setdefault(a["u"], {k: v for k, v in a.items() if k != "p" and (k != "k" or a["t"] >= debut)})
         a_dire += [f.articles[a["u"]] for a in lignes if a["r"] and court(a)]
         # Les trois sont interrogés d'un coup : si la tête est trop vague, ou n'a pas de traduction sûre dans une langue, sa remplaçante est déjà connue.
-        questions += [(f.articles[a["u"]], None) for a in essais if un_fait(f, a) is None]
+        questions += [(f.articles[a["u"]], None) for a in candidats(e) if un_fait(f, a) is None]
         questions += [(f.articles[a["u"]], tete) for a in (*lignes, *(a for xs in muets.values() for a in xs)) if a["u"] != tete["u"]]
     return a_dire, [(a, tete) for a, tete in questions if not tete or f"{identite(a)} {identite(tete)}" not in f.memes]
 

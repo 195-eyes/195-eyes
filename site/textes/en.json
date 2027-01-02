@@ -292,7 +292,7 @@
   "sans_titre": "We found major topics almost missing from {presse}, but we cannot show their headlines for now.",
   "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence.",
   "pas_cherche": "For now, we cannot say what {presse} is overlooking.",
-  "pas_cherche_detail": "We need two full days of reading. If even an hour is missing, we would rather say nothing."
+  "pas_cherche_detail": "We need two full days of reading, and headlines we can check and show. If anything is missing, we would rather say nothing."
  },
  "pays": {
   "liste": "All countries and territories",

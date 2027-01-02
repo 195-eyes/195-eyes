@@ -109,6 +109,8 @@ def suivre(etat: dict[str, bool | None], alertes: dict[str, str], maintenant: da
 def principal() -> int:
     maintenant, f = datetime.datetime.now(datetime.UTC), pathlib.Path(sys.argv[1])
     etat = regarder(maintenant, jeton=os.environ.get("JETON", ""), passer=os.environ.get("LAISSEZ_PASSER", ""))
+    if os.environ.get("ESSAI"):
+        etat = {"site": etat["site"]}  # la seule panne inventée : une vraie ne doit pas partir sous le nom d'essai
     print(" ; ".join(f"{p} : {'on ne sait pas' if x is None else 'cassé' if x else 'bien'}" for p, x in etat.items()))
     f.write_text(json.dumps(suivre(etat, json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}, maintenant), indent=1) + "\n", encoding="utf-8")
     return 0

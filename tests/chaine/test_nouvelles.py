@@ -217,6 +217,34 @@ class Parole(unittest.TestCase):
                 e.nouvelles = [{"montrer": xs, "muets": {"JP": [jp], "PE": [pe]}, "pays": ["DE", "FR", "IT", "ES"], "sujets": []}]
                 self.assertEqual((list(e.les_evenements()[2]), e.doute), (absents, doute))
 
+    def test_un_melange_ne_met_rien_en_doute_meme_loin_dans_la_liste(self):
+        """Au septième rang, quelques titres seulement sont relus : les autres ne manquent à personne."""
+        i, jp = editer.identite, a(99, "JP")
+        es = [{"montrer": [a(20 * k + n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))], "muets": {}, "pays": [], "sujets": []} for k in range(editer.COMPARES)]
+        es.append({"montrer": [a(500 + n, "DE") for n in range(15)], "muets": {"JP": [jp]}, "pays": [], "sujets": []})
+        f = editer.Fenetre()
+        _, questions = editer.accueillir(f, es)
+        self.assertLess(sum(1 for x, t in questions if t and t["u"] == es[-1]["montrer"][0]["u"]), 14)
+        for lien, doute in ((.0, set()), (None, {"JP"})):
+            e = self.edition({f"{i(x)} {i(t) if t else 'fait'}": 1.0 if not t else .0 for x, t in questions if t is None or x["u"] == jp["u"] or lien is not None})
+            e.nouvelles = es
+            e.les_evenements()
+            self.assertEqual(e.doute, doute, lien)
+
+    def test_trop_peu_d_accords_n_est_pas_un_evenement(self):
+        xs, i = [a(n, "DE") for n in range(8)], editer.identite
+        for oui, attendu in ((2, 0), (3, 0), (4, 4)):  # avec la tête ; il en faut trois, et la moitié des réponses
+            f = editer.Fenetre()
+            f.memes = {f"{i(xs[0])} fait": 1.0} | {f"{i(x)} {i(xs[0])}": 1.0 if n < oui else .0 for n, x in enumerate(xs)}
+            self.assertEqual(len(editer.accords(f, {"montrer": xs})), attendu)
+
+    def test_aucun_titre_ne_peut_dire_l_evenement(self):
+        """Ils sont tous dans une langue que nous ne montrons pas : ce n'est pas « aucun sujet absent »."""
+        xs = [a(n, "RS") | {"l": "sr"} for n in range(4)]
+        e = self.edition({})
+        e.nouvelles = [{"montrer": xs, "muets": {"JP": [a(9, "JP")]}, "pays": [], "sujets": []}]
+        self.assertEqual((e.les_evenements()[2], e.doute), ({}, {"JP"}))
+
     def test_un_evenement_trop_vague_ne_prend_la_place_de_personne(self):
         f, i = editer.Fenetre(), editer.identite
         es = [{"montrer": [a(10 * k + n, de) for n, de in enumerate(("DE", "FR", "IT", "ES"))], "muets": {}} for k in range(editer.COMPARES + 1)]

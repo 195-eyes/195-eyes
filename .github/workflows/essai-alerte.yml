@@ -39,5 +39,5 @@ jobs:
         run: |
           python3 chaine/veille.py alertes.json | tee premier.txt
           python3 chaine/veille.py alertes.json | tee second.txt
-          [ "$(grep -c "parti : site" premier.txt)" = 1 ]
+          if [ "$(grep "parti : " premier.txt)" != "e-mail parti : site" ]; then echo "::error::il fallait un message, et un seul"; exit 1; fi
           if grep "parti : " second.txt; then echo "::error::le même message est parti deux fois"; exit 1; fi

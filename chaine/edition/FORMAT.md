@@ -32,7 +32,7 @@ Un titre se montre dans une langue si `l` est cette langue ou si `t` la contient
 - `cinq` : pour chaque langue du site, les titres du jour, dans l'ordre : cinq se montrent, les suivants sont en réserve. Jamais deux fois le même pays ni la même dépêche, et trois continents quand c'est possible.
 - `change` : `de`, `fois` (5.1), `sens` (`plus` ou `moins`), `sujet`, `articles`, `medias`.
 - `apart` : `n` (des articles), et `t` : sport, culture, voyages, faits divers. Ou `{"attente": true}` : il y en a sans doute, mais aucun n'est encore relu.
-- `inapercu` : `[{"evenement": "e12", "n": 43, "t": [..]}]`, ou `{"raison": "medias"}` si nous lisons trop peu de médias de ce pays pour le dire, ou `{"raison": "cherche"}` si nous n'avons pas pu chercher : il manque des heures à nos deux jours de mémoire, ou des titres de ce pays que la machine n'a pas eu le temps de lire.
+- `inapercu` : `[{"evenement": "e12", "n": 43, "t": [..]}]`, ou `{"raison": "medias"}` si nous lisons trop peu de médias de ce pays pour le dire, ou `{"raison": "cherche"}` si nous n'avons pas pu chercher : il manque des heures à nos deux jours de mémoire, des titres que la machine n'a pas eu le temps de lire, ou un événement vrai dont trop peu de titres peuvent se montrer.
 
 **Un événement** (`evenements.e12`) : `tete` (le titre qui le représente), `sujets`, `pays` (qui en parle), `t` (ceux de ses titres dont le fait est prouvé, trois au plus : ils prennent la place de la tête dans une langue où elle n'a pas de traduction).
 **Comparer** : `[{"evenement": "e12", "lignes": [{"t": 7, "mots": {"o": [[4, 19]], "fr": [[8, 24]]}}]}]`. Les sept premières lignes se montrent ; les autres sont pour le visiteur qui change un pays. `mots` : du caractère 4 au caractère 19, à surligner.

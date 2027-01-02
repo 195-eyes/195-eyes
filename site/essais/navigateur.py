@@ -80,6 +80,36 @@ def chaque_page(nav, l):
         c.close()
 
 
+def parcours(nav):
+    """Le même chemin dans les six langues et cinq largeurs, en touchant ce qu'un visiteur touche : changer de langue, « Plus » sous un titre, puis les six onglets."""
+    for langue, sens in (("fr", "ltr"), ("en", "ltr"), ("es", "ltr"), ("pt", "ltr"), ("ar", "rtl"), ("de", "ltr")):
+        for l in (320, 390, 768, 1280, 2560):
+            c, g = ouvrir(nav, l, 844 if l < 800 else 900, langue={"ar": "ar-EG", "pt": "pt-BR"}.get(langue, f"{langue}-{langue.upper()}")); ici = f"{langue} {l}"; maux = []
+
+            def juste(quoi):
+                m = g.evaluate("({ h: document.querySelectorAll('h1').length, l: document.documentElement.lang, d: document.documentElement.dir, c: document.documentElement.clientWidth, s: document.documentElement.scrollWidth })")
+                if m["h"] != 1 or m["l"] != langue or m["d"] != sens or m["s"] > m["c"]:
+                    maux.append(f"{quoi} {m}")
+                maux.extend(f"{quoi} : {x}" for x in g.evaluate("window.__fautes"))  # la liste repart de zéro à chaque page
+
+            def toucher(quoi):
+                """Ce qui n'est pas à l'écran est derrière « Menu », sur un téléphone."""
+                if not g.locator(quoi + ":visible").count():
+                    g.locator('[popovertarget="menu"]:visible').first.click()
+                g.locator(quoi + ":visible").first.click()
+            g.goto(BASE + ("/en/france" if langue == "fr" else "/fr/france"), wait_until="load")
+            toucher("details.langues > summary"); toucher(f'details.langues a[data-langue="{langue}"]')
+            g.wait_for_url(f"**/{langue}/**"); g.wait_for_load_state("load"); juste("la page du pays")
+            titre = g.locator("article.titre").first; lien = titre.locator("h3 a")
+            dire(lien.get_attribute("href").startswith("https://") and "noopener" in lien.get_attribute("rel") and titre.locator("time").is_visible() and titre.locator("[data-m]").is_visible(), f"{ici} : un titre mène à son article, avec son média et son heure")
+            titre.locator("details.plus summary").click(); dire(titre.locator("[data-signaler]").is_visible(), f"{ici} : « Plus » s'ouvre")
+            for onglet in ("sujets", "comparer", "inapercu", "pays", "donnees", "aujourdhui"):
+                avant, lien = g.url, f'[data-onglet="{onglet}"]:not(.logo)'; voulu = g.get_attribute(lien, "href"); toucher(lien); g.wait_for_url(lambda u: u != avant); g.wait_for_load_state("load"); juste(onglet)
+                if not g.url.split("#")[0].endswith(voulu) or g.locator(lien).first.get_attribute("aria-current") != "page":
+                    maux.append(f"{onglet} mène à {g.url}, et non à {voulu}")
+            dire(not maux, f"{ici} : sept pages, dans la bonne langue et le bon sens, sans rien qui dépasse", " | ".join(maux)[:600]); propre(g, ici); c.close()
+
+
 def attendre(g, quoi, secondes=10):
     """Comme wait_for_function, sans la chaîne exécutée dans la page : notre politique de contenu la refuse, et Firefox lui obéit."""
     for _ in range(secondes * 20):
@@ -248,7 +278,7 @@ def protections(nav):
     dire(all("presse" not in (f.evaluate("document.body?.innerText ?? ''") if f.url.startswith("http") else "") for f in g.frames[1:]), "la page refuse de s'ouvrir dans une autre"); c.close()
 
 
-PARTIES = {"telephone": lambda n: chaque_page(n, 320), "ordinateur": lambda n: chaque_page(n, 1440), "visiteur": visiteur, "recherche": recherche, "silence": silence, "hors-ligne": hors_ligne, "protections": protections}
+PARTIES = {"telephone": lambda n: chaque_page(n, 320), "ordinateur": lambda n: chaque_page(n, 1440), "visiteur": visiteur, "parcours": parcours, "recherche": recherche, "silence": silence, "hors-ligne": hors_ligne, "protections": protections}
 with sync_playwright() as p:
     moteur = p.chromium if CHROMIUM else getattr(p, NOM)
     nav = moteur.launch(headless=True, **({"channel": NOM} if NOM in ("msedge", "chrome") else {}))

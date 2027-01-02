@@ -35,6 +35,12 @@ test('une seule porte pour le HTML du dépôt, une seule pour innerHTML', () => 
   assert.ok(estSur(duDepot('x')));
 });
 
+test('un vieux téléphone lit tout le JavaScript', () => {
+  // Safari ne connaît « (?<= » et « (?<! » que depuis iOS 16.4. Un seul suffirait à lui faire refuser le fichier entier.
+  const dossiers = ['site/commun', 'site/navigateur', 'site/peau-gouache']; const vus = dossiers.flatMap((d) => fs.readdirSync(path.join(RACINE, d)).filter((f) => f.endsWith('.js')).map((f) => `${d}/${f}`)); assert.ok(vus.length > 20);
+  assert.deepEqual(vus.filter((f) => /\(\?<[=!]/.test(fs.readFileSync(path.join(RACINE, f), 'utf8').replace(/^\s*\/\/.*$/gm, ''))), []);
+});
+
 test('nettoyer enlève ce qui ne se voit pas et ce qui trompe', () => {
   assert.equal(nettoyer('a\u202Eb\u0000c\u200Bd\nе\u2066f'), 'abcd еf');
   assert.equal(nettoyer('می\u200cخواهم'), 'می\u200cخواهم');

@@ -391,6 +391,10 @@ class ATraduire(unittest.TestCase):
         self.assertTrue(voir((xs[0], juge3.ATTEND), (xs[1], juge3.ATTEND), (xs[2], juge3.ATTEND)))
         self.assertTrue(voir((xs[0], juge3.ATTEND), (xs[2], juge3.COMPTE)))
         self.assertTrue(voir((xs[0], juge3.MONTRE)))  # un seul titre très sûr suffit toujours
+        for cas in ([article(1, "a1.de", meme), article(2, "a2.de", meme, pays=("FR", "JP"))], [article(1, "a1.de", "Grève"), article(2, "a2.de", "Grève")]):  # un résumé qui nomme un pays de plus ; un titre très court
+            f = fenetre((cas, OUI))
+            self.assertFalse(voir(*((a, juge3.ATTEND) for a in cas)))
+            self.assertTrue(voir((cas[0], juge3.ATTEND), (cas[1], juge3.COMPTE)))
 
     def test_l_oeil_ouvert_d_abord_se_referme_si_le_grand_refuse(self):
         """Un titre trop long pour se montrer n'ouvre pas à la place d'un titre court : le grand ne le lirait jamais ensuite."""

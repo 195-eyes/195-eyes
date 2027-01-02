@@ -25,7 +25,7 @@ function composer(boite, liste) {
     const n = liste.length; const ordre = liste.map((_, i) => i).sort((a, b) => Math.abs(a - (n - 1) / 2) - Math.abs(b - (n - 1) / 2) || a - b); const yeux = []; const M = bureau ? Math.min(L - 60, 1380) : L - (L < 420 ? 6 : 20);
     const haut4 = bureau ? n : Math.ceil(n / 2); const R = Math.min(bureau ? 84 : 62, M / haut4 / 2.3); const case_ = (M - R * 2.2) / Math.max(1, haut4 - 1);
     liste.forEach((p, rg) => { const i = ordre[rg]; const q = bureau ? i : rg; const ligne = q < haut4 ? 0 : 1; const nb = ligne ? n - haut4 : haut4; const k = ligne ? q - haut4 : q; const u = nb > 1 ? k / (nb - 1) - .5 : 0;
-      const r = R * (p.etat === 'ouvert' ? .74 + .26 * p.part : .8); yeux.push({ code: p.code, x: L / 2 + u * (M - R * 2.2) * (ligne ? .74 : 1), y: bureau ? 62 + 46 * (2 * u) ** 2 : R * .8 + 6 + ligne * (R * 1.5 + (L < 420 ? 84 : 48)) + (L < 420 && k % 2 ? 18 : 0), r, nom: null }); if (!bureau) p.li.style.setProperty('--case', `${Math.round(case_ * (ligne ? .74 * (haut4 - 1) / Math.max(1, nb - 1) : 1)) - 6}px`); });
+      const r = R * (p.etat === 'ouvert' ? .74 + .26 * p.part : .8); yeux.push({ code: p.code, x: L / 2 + u * (M - R * 2.2) * (ligne ? .74 : 1), y: bureau ? 62 + 46 * (2 * u) ** 2 : R * .8 + 6 + ligne * (R * 1.5 + (L < 420 ? 84 : 48)) + (L < 420 && k % 2 ? 18 : 0), r, nom: null }); p.li.style.setProperty('--case', `${Math.round(case_ * (ligne ? .74 * (haut4 - 1) / Math.max(1, nb - 1) : 1)) - 6}px`); });
     for (const y of yeux) y.nom = y.y + y.r * .62;
     return { l: L, h: H, yeux, regard: { x: L / 2, y: bureau ? 420 : H + 300 } };
   }
@@ -55,12 +55,17 @@ function composer(boite, liste) {
   return { l, h: H, yeux, regard: v ?? { x: vise, y: -260 }, vise };
 }
 
+// Là où un nom trop long pour sa case peut se couper, avec un trait d'union que le navigateur n'écrit que s'il s'en sert.
+// Pas de « (?<= » dans ce qui part chez le visiteur : un iPhone d'avant iOS 16.4 refuserait le fichier entier.
+const COUPES = /(\p{L}{3})(?=(?:afrikanische|africaine|africana|kanische|mazedonien|kaledonien|guinea|inseln|stein|stadt|land|landaise|niques|dschan|[nk]ist[aáã][no]|quistão|rússia)(?!\p{L})|afrikanische)/gu;
+
 async function dresser(boite) {
   const liste = $$('li', boite).map((li) => ({ li, code: li.dataset.pays, etat: li.dataset.etat, part: Number(li.dataset.part ?? 0), nom: li.querySelector('span').textContent, lien: !!li.querySelector('a') }));
   if (!liste.length || !boite.clientWidth) return;
   const seul = boite.dataset.mur === 'seul'; try { await (seul ? prendre(liste[0].code, composer(boite, liste).yeux[0].r) : peinture()); } catch { rate(); return; }
   // Une planche arrivée trop tard : la liste est déjà là, et elle y reste.
   if (!boite.isConnected || !boite.clientWidth || racine.classList.contains('sans-yeux')) return;
+  if (boite.dataset.mur === 'rang') for (const p of liste) { const span = p.li.querySelector('span:not(.cache)'); span.textContent = span.textContent.replaceAll('\u00ad', '').replace(COUPES, '$1\u00ad'); }
   const s = composer(boite, liste); const etats = new Map(liste.map((p) => [p.code, p])); let m = murs.get(boite);
   if (!m) { m = new Yeux(boite, { matiere: MATIERE, densite: 2, arrete }); m.sansClin = boite.dataset.mur === 'manque'; murs.set(boite, m); }
   const yeux = s.yeux.filter((y) => !y.vous).map((y) => { const p = etats.get(y.code); return couleurs({ vide: p.etat === 'vide' || p.etat === 'echec', ouvert: p.etat === 'ouvert' ? (boite.dataset.mur === 'seul' ? .62 : .34 + .24 * p.part) : 0, ...y }); });
@@ -73,13 +78,13 @@ async function dresser(boite) {
   boite.classList.add('peint');
   // Un nom en un seul long mot, sous l'œil du bord, rentre dans l'écran au lieu d'y perdre sa dernière lettre.
   if (boite.dataset.mur === 'rang') {
-    const noms = liste.filter((p) => ici.has(p.code)).map((p) => { const span = p.li.querySelector('span:not(.cache)'); const { x } = ici.get(p.code); const w = span.offsetWidth / 2 + 3; return { p, span, x, w, g: 0 }; });
+    const noms = liste.filter((p) => ici.has(p.code)).map((p) => { const span = p.li.querySelector('span:not(.cache)'); return { p, span, x: ici.get(p.code).x, g: 0 }; });
     const poser = (n, g) => { n.g = Math.round(Math.min(Math.max(g, n.w - n.x), s.l - n.w - n.x)); };
     const ecrire = () => { for (const n of noms) n.p.li.style.setProperty('--glisse', `${n.g}px`); };
-    for (const n of noms) { n.p.li.style.setProperty('--glisse', '0px'); poser(n, 0); } ecrire();
-    // Deux voisins dont les lettres se touchent s'écartent un peu, chacun de son côté.
-    const lettres = noms.map((n) => { const r = document.createRange(); r.selectNodeContents(n.span); return r.getBoundingClientRect(); });
-    for (let i = 0; i < noms.length; i++) for (let j = 0; j < noms.length; j++) { const [a, c] = [lettres[i], lettres[j]]; const trop = a.right + 5 - c.left; if (noms[i].x < noms[j].x && trop > 0 && trop < 16 && Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top) > 3) { poser(noms[i], noms[i].g - trop / 2); poser(noms[j], noms[j].g + trop / 2); } }
+    ecrire(); for (const n of noms) { const r = document.createRange(); r.selectNodeContents(n.span); n.r = r.getBoundingClientRect(); n.w = n.r.width / 2 + 3; } for (const n of noms) poser(n, 0);
+    // Deux voisins dont les lettres se touchent s'écartent un peu, chacun de son côté ; en quelques passes, pour ne pas en pousser un contre le suivant.
+    const cotes = noms.flatMap((a) => noms.filter((c) => a.x < c.x && Math.min(a.r.bottom, c.r.bottom) - Math.max(a.r.top, c.r.top) > 3).map((c) => [a, c]));
+    for (let k = 0; k < 6; k++) for (const [a, c] of cotes) { const trop = a.r.right + a.g + 5 - c.r.left - c.g; if (trop > 0) { poser(a, a.g - trop / 2); poser(c, c.g + trop / 2); } }
     ecrire();
   }
   // Un mur sans lien, plus large que l'écran, doit pouvoir glisser au clavier.

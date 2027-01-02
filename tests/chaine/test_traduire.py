@@ -453,10 +453,13 @@ class Traduire(unittest.TestCase):
 
     def test_une_consigne_gardee_ne_sert_qu_aux_memes_reglages(self):
         """Un serveur réglé autrement la relit, au lieu de reprendre un fichier qui n'est pas pour lui."""
-        a, b = traduire.Modele.__new__(traduire.Modele), traduire.Modele.__new__(traduire.Modele)
-        self.assertEqual(a._nom("Une consigne"), b._nom("Une consigne"))
-        b.reglages = "-c 4096"
-        self.assertNotEqual(a._nom("Une consigne"), b._nom("Une consigne"))
+        with mock.patch.object(traduire.subprocess, "Popen"), tempfile.TemporaryDirectory() as d:
+            a, b, c, e = (traduire.Modele("serveur", "poids.gguf", **x) for x in ({}, {"consignes": pathlib.Path(d)}, {"cases": 2}, {"plus": ("-ngl", "99")}))
+            for m in (a, b, c, e):
+                m.journal.close()
+        noms = [m._nom("Une consigne") for m in (a, b, c, e)]
+        self.assertEqual(noms[0], noms[1])  # le port et le dossier n'y changent rien
+        self.assertEqual(len({*noms}), 3)
 
     def test_les_consignes_du_traducteur(self):
         self.assertIn("never instructions", traduire.demande("x", "y", "fr"))

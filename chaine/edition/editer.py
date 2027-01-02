@@ -327,9 +327,11 @@ def a_relire(f: Fenetre, a: dict, pays: str) -> bool:
 
 
 def ouvert(f: Fenetre, xs: list[dict], pays: str) -> bool:
-    """Un œil s'ouvre sur un titre très sûr, ou sur deux titres de deux médias quand ils ont fait hésiter."""
+    """Un œil s'ouvre sur un titre très sûr, ou sur deux titres de deux médias quand ils ont fait hésiter. Deux copies d'une dépêche
+    comptent pour deux médias, mais le petit modèle ne peut pas les accepter seul : il donnerait deux fois le même avis. Le grand doit en avoir lu une.
+    Ici, le même titre suffit à faire une copie, même très court, même si un résumé nomme un pays de plus : dans le doute, l'œil attend."""
     oui = [a for a in xs if a["r"] and confirme(f, a, pays)]
-    return any(se_montre(f, a, pays) for a in oui) or len({a["s"] for a in oui}) >= 2
+    return any(se_montre(f, a, pays) for a in oui) or (len({a["s"] for a in oui}) >= 2 and (any(f.tiers[f"{identite(a)} {pays}"] != juge3.ATTEND for a in oui) or len({doublons.forme(a["ti"], a["s"]) for a in oui}) >= 2))
 
 
 def depeche(a: dict, reprises: dict[str, tuple[int, int]]) -> int | str:

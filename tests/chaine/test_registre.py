@@ -49,6 +49,19 @@ class Petit(unittest.TestCase):
             (pathlib.Path(d) / "refus.json").write_text('{"sites": {"autre.test": "2026-12-31"}}', encoding="utf-8")
             self.assertIsNone(registre.Registre(pathlib.Path(d)).trouver("autre.test"))
 
+    def test_qui_possede_ce_media(self):
+        """Une étiquette neutre, toujours d'après une source ; une agence dont personne ne dit à qui elle est ne se montre pas."""
+        smm, wd = "State Media Monitor 2026, SMM-1", "Wikidata, propriétaire ou éditeur : X"
+        M = [({"etat": {"controle": "contrôlé par l'État", "source": smm}}, True, {"etat": "FR"}), ({"etat": {"controle": "propriété publique", "source": wd}, "groupe": "Ville de Nulle-Part"}, True, {"proprio": "Ville de Nulle-Part"}),
+             ({"etat": {"controle": "propriété publique", "source": wd}, "groupe": "government"}, True, {"etat": "FR"}), ({"groupe": "Parti inventé", "pourquoi": "appartient à un parti ou à un mouvement politique, Parti inventé, selon Wikidata"}, True, {"proprio": "Parti inventé"}),
+             ({"groupe": "Société inventée"}, True, {}), ({}, True, {}), ({"type": "agence"}, False, {}), ({"type": "agence", "groupe": "Société inventée"}, True, {}), ({"type": "agence"}, True, {}), ({"type": "agence"}, True, {"etat": "FR"})]
+        (self.dossier / "medias.json").write_text(registre.compacter([{"domaine": f"m{n}.test", "pays": "FR", "nom": "M", **x} for n, (x, _, _) in enumerate(M)]), encoding="utf-8")
+        (self.dossier / "agences.json").write_text(json.dumps({"m8.test": {"source": "Wikidata, Q1, P1454", "statut": "connu"}, "m9.test": {"source": "Wikidata, Q2, P1454", "statut": "entreprise d'État"}}), encoding="utf-8")
+        r = registre.Registre(self.dossier)
+        for n, (x, reconnu, etiquette) in enumerate(M):
+            with self.subTest(x):
+                self.assertEqual((r.trouver(f"m{n}.test").reconnu, r.trouver(f"m{n}.test").etiquette), (reconnu, etiquette))
+
     def test_exclu_ainsi_que_ses_miroirs(self):
         for d in ("faux.journal.test", "www2.faux.journal.test", "local.test"):
             with self.subTest(d):
@@ -61,11 +74,19 @@ class Vrai(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.r = registre.Registre()
+        cls.agences = json.loads((registre.REFERENTIEL / "agences.json").read_text(encoding="utf-8"))
 
     def test_objectifs(self):
         reconnus = [m for m in self.r.medias.values() if m.reconnu]
         self.assertGreater(len(reconnus), 12_000)  # le but est 3 000 ; une fabrication qui en perd des milliers doit se voir
         self.assertGreaterEqual(len({m.pays for m in reconnus}), 185)
+
+    def test_chaque_agence_montree_a_un_statut_et_chaque_etiquette_une_source(self):
+        for m in self.r.medias.values():
+            if m.type == "agence" and m.reconnu and not m.groupe and not m.etat:
+                self.assertIn(m.domaine, self.agences)
+            if m.etiquette:
+                self.assertTrue((m.etat or {}).get("source") or "selon Wikidata" in m.pourquoi, m.domaine)
 
     def test_un_media_ajoute_a_la_main_a_deux_sources(self):
         ajoutes = json.loads((RACINE / "referentiel/medias-ajoutes.json").read_text(encoding="utf-8"))

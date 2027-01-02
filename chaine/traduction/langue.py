@@ -98,6 +98,8 @@ _CLAVIER = str.maketrans("يك", "یک")  # un journal persan tape parfois avec 
 # Les écarts qu'il faut : entre deux langues du journal ; avec une langue qui n'est pas à lui ; pour une langue que seul le flux annonce ; que personne n'annonce.
 ENTRE_SIENNES, AILLEURS, ANNONCEE, SEULE = 4.0, 5.0, 10.0, 20.0
 SOEURS = {"bs", "hr", "sr"}  # presque la même langue : le titre seul ne dit pas laquelle
+VOISINES = (SOEURS, {"es", "gl"}, {"id", "ms"}, {"sr", "mk"})  # un titre court passe facilement pour l'autre
+NETTE = 4.0  # « trois mille fois plus probable »
 
 
 @functools.cache
@@ -160,3 +162,25 @@ def du_titre(titre: str, annonce: str, connues: tuple[str, ...]) -> str:
                 return ""  # le journal écrit aussi dans une langue que notre table ignore : il faut que celle-ci soit claire
             return x if len(proches) == 1 else annonce if annonce in proches <= SOEURS else ""
     return tete if all(p[tete] - v >= (ANNONCEE if tete == annonce else SEULE) for l, v in p.items() if l != tete) else ""
+
+
+def corriger(titre: str, dite: str, connues: tuple[str, ...], du_pays: tuple[str, ...]) -> str:
+    """La langue que GDELT donne à un titre, sauf si ses lettres disent nettement autre chose : il prend chaque jour des centaines de titres
+    américains pour du danois. « du_pays » : les langues habituelles de la presse de ce pays. Vide si l'on ne sait pas."""
+    if dite in ("zh", "ja"):
+        return "ja" if sum(unicodedata.name(c, "?").startswith(("HIRAGANA", "KATAKANA")) for c in titre) > 1 else dite
+    p, attendues = poids(titre), tuple(dict.fromkeys((*connues, *du_pays)))
+    if dite not in p:
+        return dite if dite and (not p or possible(dite, titre)) else du_titre(titre, "", attendues)
+    proches = {dite}.union(*(v for v in VOISINES if dite in v))
+    lue = du_titre(titre, dite, connues or du_pays)
+    if lue and lue not in proches and lue in {*attendues, "fr", "en", "es", "pt", "de", "ar"}:
+        return lue
+    if dite in du_pays:
+        return dite
+    d_ici = max((l for l in du_pays if l in p), key=p.get, default="")
+    if d_ici and d_ici not in proches and p[d_ici] - p[dite] >= NETTE:
+        return d_ici
+    if dite in connues and dite != "da":  # le registre aussi tient ses langues de GDELT, et le danois y est souvent faux
+        return dite
+    return dite if max(p.values()) - max(p[l] for l in proches if l in p) < NETTE else ""

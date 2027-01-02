@@ -1,0 +1,9 @@
+{
+ "telephone_hebergeur": "+1 888 993 5273",
+ "jours_statistiques": 31,
+ "medias_minimum": 5,
+ "modele_juge": "bge-reranker-v2-m3",
+ "modele_traduction": "Gemma 4 12B",
+ "modele_temoin": "Gemma 4 E4B",
+ "seuil_change": 2.5
+}

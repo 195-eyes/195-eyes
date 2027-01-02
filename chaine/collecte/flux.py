@@ -116,7 +116,7 @@ class _Page(html.parser.HTMLParser):
             self._muet += 1
         elif tag == "link" and "alternate" in a.get("rel", "").lower().split() and a.get("type", "").lower().strip() in TYPES and a.get("href"):
             self.flux.append(a["href"].strip())
-        elif tag == "meta" and _reserve({a.get("name", "").lower().replace("robots", "x-robots-tag"): a.get("content", "")}):
+        elif tag == "meta" and robots.entete_reserve({a.get("name", "").lower().replace("robots", "x-robots-tag"): a.get("content", "")}):
             self.reserve = True
         elif tag == "a" and a.get("href"):
             if len(self.liens) >= LIENS:
@@ -148,11 +148,6 @@ class _Page(html.parser.HTMLParser):
             self.textes.append(data.strip())
 
 
-def _reserve(tetes: dict) -> bool:
-    """La réserve de fouille du W3C, ou « noai » : ce site ne veut pas être lu par une machine comme la nôtre."""
-    return any(x.strip() != "0" for x in tetes.get("tdm-reservation", "0").split(",")) or bool(re.search(r"\bnoai\b", tetes.get("x-robots-tag", ""), re.I))
-
-
 def _decoder(contenu: bytes, encodage: str) -> str:
     """Le texte, quoi que le site annonce. Beaucoup disent « ISO-8859-1 » et écrivent en Windows-1252, comme les navigateurs le savent."""
     n = "cp1252" if re.fullmatch(r"(iso[-_]?8859[-_]1|latin[-_]?1|(us-)?ascii)", encodage, re.I) else "utf-8" if FAUX_ENCODAGES.search(encodage) else encodage
@@ -171,7 +166,7 @@ def _annonce(tetes: dict) -> str:
 def comprendre_page(contenu: bytes, tetes: dict) -> _Page:
     p, m = _Page(), re.search(rb"charset=[\"']?([\w-]+)", contenu[:2048], re.I)
     p.feed(_decoder(contenu, _annonce(tetes) or (m[1].decode() if m else "utf-8")))
-    p.reserve = p.reserve or _reserve(tetes)
+    p.reserve = p.reserve or robots.entete_reserve(tetes)
     return p
 
 
@@ -488,7 +483,7 @@ def chercher(m: Media, connus: list[str], maintenant: datetime.datetime, vues: f
                 continue
             try:
                 contenu, tetes = _lire(u, FLUX, vus, "flux", m.domaine, 1)
-                if _reserve(tetes):
+                if robots.entete_reserve(tetes):
                     return r | {"flux": None, "verdict": "réserve du flux"}
                 n = len(articles_du_flux(contenu, m, u, maintenant, tetes))
             except reseau.Refus:
@@ -513,7 +508,7 @@ def lire_un(x: dict, G: Registre, maintenant: datetime.datetime) -> tuple[str, l
         if raison := permis(x["flux"], vus):
             return raison, []
         contenu, tetes = _lire(x["flux"], FLUX, vus, "flux", m.domaine)
-        if _reserve(tetes):
+        if robots.entete_reserve(tetes):
             return "réserve", []
         articles = articles_du_flux(contenu, dataclasses.replace(m, langues=G.langues(m)), x["flux"], maintenant, tetes)
         return "", [a | {"resume": ""} for a in articles] if x.get("titre_seul") else articles

@@ -3,8 +3,9 @@
     python chaine/traduction/traduire.py <a-traduire.jsonl> <sortie.jsonl> --serveur llama-server --modele grand.gguf --temoin petit.gguf [--minutes 40] [--cases 4]
 
 Une ligne à l'entrée : id, l (langue), titre, resume, pour (les pays dont ce titre doit parler), part (ceux dont il parle « à part »),
-vers (les langues voulues ; toutes, si la ligne ne le dit pas).
-À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « q », 1 si le titre expose une personne privée ;
+vers (les langues voulues ; toutes, si la ligne ne le dit pas), meme (des titres [id, langue, titre] : racontent-ils le même événement ?),
+seule (cette question est la seule raison de lire ce titre).
+À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « m », la sûreté que l'événement est le même ; « q », 1 si le titre expose une personne privée ;
 « t », les traductions qui ont tout passé ; « r », la raison des refus.
 
 Trois temps. Le grand modèle dit si l'article parle vraiment du pays (tri/juge3.py), et si le titre expose quelqu'un (tri/prive.py).
@@ -28,6 +29,7 @@ import urllib.request
 sys.path[:0] = [str(pathlib.Path(__file__).resolve().parents[1]), str(pathlib.Path(__file__).resolve().parents[1] / "tri")]
 import juge1  # noqa: E402
 import juge3  # noqa: E402
+import meme  # noqa: E402
 import prive  # noqa: E402
 from traduction import controles, negation, nombres, sens  # noqa: E402
 
@@ -128,6 +130,11 @@ class Modele:
         texte = f"{a['titre']} — {a['resume'][:260]}" if a.get("resume") else a["titre"]
         return self._lettre(case, juge3.demande(pays, a["l"], texte), juge3.lire)
 
+    def rapprocher(self, a: dict, tete: str, case: int) -> float | None:
+        """La sûreté que ce titre raconte le même événement qu'un autre. Rien s'il n'a pas répondu."""
+        _, langue, titre = next(x for x in a["meme"] if x[0] == tete)
+        return self._lettre(case, meme.demande(a["l"], a["titre"], langue, titre), meme.lire)
+
     def exposer(self, a: dict, _: str, case: int) -> float | None:
         """La chance que ce titre expose une personne privée. Rien s'il n'a pas répondu."""
         return self._lettre(case, prive.demande(a["l"], a["titre"]), prive.lire)
@@ -183,6 +190,9 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
     def voter(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x)
 
+    def rapprocher(modele: Modele, *x) -> float | None:
+        return modele.rapprocher(*x)
+
     def exposer(modele: Modele, *x) -> float | None:
         return modele.exposer(*x)
 
@@ -193,10 +203,12 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
         return choisir(modele, *x, juge)
     demandes = [[*a.get("pour", ()), *a.get("part", ())] for a in articles]
     with ouvrir() as grand:
+        memes = grand.tous(sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0]), fin(0.06), rapprocher)
         votes = grand.tous([(n, a, demandes[n]) for n, a in enumerate(articles) if demandes[n]], fin(0.16), voter)
         oui = {n: [p for p in a.get("pour", ()) if votes.get((n, p), (0, 0))[0] >= juge3.GRAND] for n, a in enumerate(articles)}
         cote = {n: [p for p in a.get("part", ()) if votes.get((n, p), (0, 0))[1] >= juge3.A_PART] for n, a in enumerate(articles)}
-        a_lire = [n for n in range(len(articles)) if oui[n] or cote[n] or not demandes[n]]
+        # Ni pays à vérifier, ni langue à servir : la ligne n'était là que pour la question de l'événement.
+        a_lire = [n for n, a in enumerate(articles) if oui[n] or cote[n] or (not demandes[n] and not a.get("seule"))]
         exposes = {n: x for (n, _), x in grand.tous([(n, articles[n], ["?"]) for n in a_lire], fin(0.22), exposer).items()}
     a_dire = [n for n in a_lire if exposes.get(n, 1) < prive.CACHE]  # sans réponse, le titre attend la prochaine fois
     langues = {n: [v for v in LANGUES if v != articles[n]["l"] and v in articles[n].get("vers", LANGUES)] for n in a_dire}
@@ -216,8 +228,9 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge) ->
         t = {l: dits[n, l][0] for l in LANGUES if (n, l) in dits and dits[n, l][0]}
         r = {l: dits[n, l][1] for l in LANGUES if (n, l) in dits and dits[n, l][1]}
         q = {"q": int(exposes[n] >= prive.CACHE)} if n in exposes else {}
-        if v or w or t or r or q:
-            sortie.append({"id": a["id"], **({"v": v} if v else {}), **({"w": w} if w else {}), **q, "t": t, "r": r})
+        m = {x[0]: round(memes[n, x[0]], 4) for x in a.get("meme", ()) if (n, x[0]) in memes}
+        if v or w or t or r or q or m:
+            sortie.append({"id": a["id"], **({"v": v} if v else {}), **({"w": w} if w else {}), **({"m": m} if m else {}), **q, "t": t, "r": r})
     return sortie
 
 

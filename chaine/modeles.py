@@ -80,9 +80,9 @@ def _tout(morceaux: list[tuple[str, int, int]], cible: pathlib.Path) -> None:
 
 
 def chemins(f: dict, liste: dict = LISTE) -> list[tuple[str, list[tuple[str, int, int]]]]:
-    """Où prendre ce fichier, dans l'ordre : l'origine, puis notre copie en morceaux."""
+    """Où prendre ce fichier, dans l'ordre : l'origine, puis notre copie en morceaux. « copie » : son nom à elle, quand deux modèles ont un fichier du même nom."""
     m, n = liste["morceau"], f["octets"]
-    copie = [(f"{liste['copie']}{f['nom']}.{k:02}", k * m, min(m, n - k * m)) for k in range((n + m - 1) // m)]
+    copie = [(f"{liste['copie']}{f.get('copie', f['nom'])}.{k:02}", k * m, min(m, n - k * m)) for k in range((n + m - 1) // m)]
     return [*([("origine", [(f["source"], 0, n)])] if "source" in f else []), ("copie", copie)]
 
 
@@ -123,7 +123,7 @@ def couper(dossier: pathlib.Path, sortie: pathlib.Path, noms: list[str] = ()) ->
             with source.open("rb") as x:
                 for k in range(combien) if not seul else {int(seul)} & set(range(combien)):
                     x.seek(k * LISTE["morceau"])
-                    with (sortie / f"{f['nom']}.{k:02}").open("wb") as y:
+                    with (sortie / f"{f.get('copie', f['nom'])}.{k:02}").open("wb") as y:
                         reste = LISTE["morceau"]
                         while reste and (b := x.read(min(1 << 24, reste))):
                             y.write(b)

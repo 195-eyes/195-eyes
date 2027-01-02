@@ -2,14 +2,13 @@
 
 195 Eyes est un site français, gratuit et non commercial, édité par un particulier. Il montre des titres de la presse étrangère : le titre d'origine, sa traduction automatique, le nom du média et un lien, pendant huit jours. Il ne montre jamais le texte, le résumé, la photo ni le logo.
 
-Ce dossier dit, pour chaque sujet, ce que demande la loi, la règle que le site s'impose et la source officielle. Il ne remplace pas l'avis d'un juriste.
+Ce dossier dit, pour chaque sujet, ce que demande la loi, la règle que le site s'impose et la source officielle. Il n'est pas écrit par un juriste et ne remplace pas son avis.
 
 **Comment les textes ont été lus.** Toutes les lectures datent du 31 décembre 2026, sauf mention contraire.
 
-- Droit français : base officielle LEGI de la DILA, qui alimente Légifrance (<https://echanges.dila.gouv.fr/OPENDATA/LEGI/>), avec ses mises à jour jusqu'au 30 décembre 2026. Les liens mènent à l'article sur Légifrance.
+- Droit français : base officielle LEGI de la DILA, qui alimente Légifrance (<https://echanges.dila.gouv.fr/OPENDATA/LEGI/>), avec ses mises à jour jusqu'au 30 décembre 2026. Le Journal officiel du 24 au 31 décembre 2026 a été lu dans la base JORF de la même source. Les liens mènent à l'article sur Légifrance.
 - Droit européen : Office des publications de l'Union européenne, qui alimente EUR-Lex. Les liens mènent à EUR-Lex.
 - « Version du » donne la date d'entrée en vigueur de la version lue.
-- « Non vérifié » veut dire que la source n'a pas été lue.
 
 ## Sommaire
 
@@ -34,8 +33,11 @@ Ce dossier dit, pour chaque sujet, ce que demande la loi, la règle que le site 
 
 - Un éditeur de presse établi dans l'Union européenne peut autoriser ou interdire la reprise en ligne de ses publications, en tout ou en partie. Ce « droit voisin » dure deux ans.
 - Il ne peut pas interdire les liens, ni « l'utilisation de mots isolés ou de très courts extraits ». Cette liberté s'arrête quand l'extrait remplace la publication ou dispense de la lire.
-- Un titre original peut aussi être protégé par le droit d'auteur, comme une œuvre. Traduire une œuvre demande en principe l'accord de son auteur.
-- La loi admet les courtes citations à but d'information et les revues de presse, à condition de nommer la source.
+  La loi ne dit pas à partir de combien de mots un extrait cesse d'être « très court ».
+- **Le titre comme œuvre.** Un titre original est protégé par le droit d'auteur, comme l'œuvre elle-même. Le droit des éditeurs, lui, ne couvre pas les simples faits rapportés.
+- **La traduction.** Traduire une œuvre demande en principe l'accord de son auteur. Aucun texte lu ne prévoit de règle à part pour un titre, ni pour une machine.
+- **La citation.** La loi admet les courtes citations à but d'information et les revues de presse, si l'auteur et la source sont clairement nommés. Pour le droit des éditeurs, il suffit que la source se reconnaisse.
+- Aucune de ces libertés ne permet de nuire à l'exploitation normale de l'œuvre ou du journal.
 - Depuis le 28 novembre 2026, un service en ligne qui utilise des publications de presse doit répondre sous trente jours à l'éditeur qui lui demande des informations sur cet usage. L'Arcom peut être saisie.
 - La Cour de justice de l'Union européenne a jugé, le 12 mai 2026, qu'aucun paiement n'est dû sans une utilisation couverte par ce droit.
 
@@ -58,7 +60,7 @@ Ce dossier dit, pour chaque sujet, ce que demande la loi, la règle que le site 
 | Même code | [L. 218-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055154868), rémunération | 28/11/2026 |
 | Même code | [L. 218-4-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055151544) et suivants, informations dues aux éditeurs (loi n° 2026-1086 du 26 novembre 2026) | 28/11/2026 |
 | Même code | [L. 112-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278880), titres ; [L. 122-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278911), reproduction et traduction | 03/07/1992 |
-| Même code | [L. 122-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048603495), 3°, citations et revues de presse | 01/01/2023 |
+| Même code | [L. 122-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048603495), 3° et dernier alinéa, citations et revues de presse | 01/01/2023 |
 | Même code | [L. 211-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044365633), 3°, mêmes exceptions pour les droits voisins | 26/11/2021 |
 | Directive (UE) 2019/790 | [Article 15](https://eur-lex.europa.eu/eli/dir/2019/790/oj), considérants 57 et 58 | 17/04/2019 |
 | Cour de justice de l'Union européenne | [Affaire C-797/23](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62023CJ0797) | 12/05/2026 |
@@ -71,7 +73,7 @@ La « fouille » est la lecture automatique d'un grand nombre de textes pour les
 
 - Toute personne peut faire cette lecture, pour n'importe quel but, sur des contenus auxquels elle accède légalement.
 - L'auteur peut s'y opposer, sans donner de raison et « par tout moyen » : un signal lisible par une machine, mais aussi les conditions générales de son site.
-- Les copies faites pour la fouille sont gardées en sécurité, puis détruites.
+- Les copies faites pour la fouille sont gardées en sécurité, puis détruites. Un auteur peut demander les documents qui le prouvent.
 - Il n'existe pas encore de liste européenne officielle des signaux d'opposition. Les plus connus sont `robots.txt` et TDMRep, un protocole publié par un groupe du W3C. TDMRep peut se lire dans un fichier du site, dans un en-tête ou dans la page.
 
 **La règle du site**
@@ -79,7 +81,7 @@ La « fouille » est la lecture automatique d'un grand nombre de textes pour les
 - Le robot n'ouvre jamais la page d'un article. Chez un journal, il lit le `robots.txt`, les conditions, le flux RSS et, pour retrouver ce flux, la page d'accueil.
 - Avant de lire un flux, il cherche une opposition dans `robots.txt`, dans TDMRep et dans les conditions du journal. Un doute vaut un refus.
 - Une requête par seconde au plus sur un même site. Aucun blocage contourné.
-- Les phrases de résumé fournies par GDELT servent au tri. Elles ne sont ni affichées ni gardées.
+- Les phrases de résumé, fournies par GDELT ou par un flux, servent au tri. Elles ne sont ni affichées ni gardées d'une mise à jour à l'autre.
 
 **Les sources**
 
@@ -105,7 +107,7 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 **La règle du site**
 
 - La page « Mentions légales » suit l'une de ces deux formules. Elle existe dans les six langues.
-- Elle nomme l'hébergeur : Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis. Son numéro de téléphone est à relever sur sa page de contact : non vérifié.
+- Elle nomme l'hébergeur : Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis. Son numéro de téléphone est le (888) 993-5273, d'après ses propres déclarations à l'autorité américaine des marchés.
 - Elle nomme aussi le service qui garde les données de l'édition : GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis.
 - Elle donne une adresse de contact : contact@195-eyes.com.
 
@@ -117,6 +119,7 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 | Même loi | [Article 1-2](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568616), sanctions | 23/05/2024 |
 | Même loi | [Article 6](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054744218), rôle de l'hébergeur | 26/08/2026 |
 | Cloudflare | [Politique de confidentialité](https://www.cloudflare.com/privacypolicy/), adresse | 04/11/2025 |
+| Cloudflare | [Déclaration 8-K](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001477333/40973001-c1c6-4169-acd5-d910721db99f.pdf) déposée à la SEC, téléphone | 07/05/2026 |
 | GitHub | [Déclaration de confidentialité](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), adresse | 27/04/2026 |
 
 ## 4. Le droit de réponse
@@ -127,13 +130,15 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 - Elle a trois mois pour le demander, à partir de la mise en ligne, par lettre recommandée ou par un autre moyen qui prouve son identité et la réception.
 - La demande va au directeur de la publication. S'il est anonyme, elle va à l'hébergeur, qui la transmet.
 - La réponse paraît dans les trois jours qui suivent la réception. Un retard est puni de 3 750 euros d'amende.
-- Elle ne dépasse pas la longueur du message visé, avec un plafond de 200 lignes. Elle reste en ligne aussi longtemps que lui, et au moins un jour.
+- Le décret la limite à la longueur du message visé, et à 200 lignes. La loi de 1881 admet cinquante lignes, même pour répondre à un texte plus court. Elle reste en ligne aussi longtemps que le message, et au moins un jour.
+- Elle est présentée comme un droit de réponse, à la suite du message ou accessible depuis lui.
 - Si la personne l'accepte dans sa demande, une correction ou un retrait dans les trois jours suffit.
+- Certaines associations peuvent aussi répondre, quand un groupe de personnes est visé pour son origine, sa religion, son sexe, son orientation sexuelle ou son handicap.
 
 **La règle du site**
 
 - La page « Mentions légales » explique la démarche : écrire à contact@195-eyes.com, donner l'adresse de la page, le titre visé et la réponse souhaitée.
-- La réponse est publiée, ou le titre retiré si la personne le préfère, dans les trois jours.
+- La réponse est publiée, ou le titre retiré si la personne le préfère, dans les trois jours. Dans le doute sur la longueur, le site accepte cinquante lignes.
 - Si le titre a déjà quitté le site, la réponse paraît quand même, au moins un jour, avec le rappel du titre et de ses dates.
 
 **Les sources**
@@ -141,7 +146,7 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 | Texte | Article | Version du |
 |---|---|---|
 | Loi n° 2004-575 du 21 juin 2004 | [Article 1-1](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614), III à V | 23/05/2024 |
-| Décret n° 2007-1527 du 24 octobre 2007 | [Articles 1 et suivants](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006269123) | 26/10/2007 |
+| Décret n° 2007-1527 du 24 octobre 2007 | [Articles 1 à 6](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006269123) | 26/10/2007 |
 | Loi du 29 juillet 1881 | [Article 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419687) | 01/01/2002 |
 
 ## 5. Les données personnelles
@@ -154,7 +159,8 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 - Le droit français allège ces règles pour le journalisme exercé à titre professionnel. Le site ne s'appuie pas sur cet allègement.
 - Chacun peut demander à voir ce qui le concerne, à le corriger, à l'effacer, ou s'opposer à son usage. La réponse vient en un mois. Un refus doit s'expliquer, et la CNIL peut être saisie.
 - La liberté d'informer compte aussi. Il faut peser les deux, au cas par cas.
-- Quand prévenir chaque personne demanderait un effort démesuré, l'information peut être donnée au public, sur une page du site.
+- L'information donnée aux personnes dit qui est responsable et comment le joindre, d'où viennent les données, à quoi elles servent, combien de temps elles restent et quels sont leurs droits. Quand prévenir chaque personne demanderait un effort démesuré, cette information peut être donnée au public, sur une page du site.
+- Chacun a droit au respect de sa vie privée, même quand l'information est exacte.
 - Des données peuvent aller aux États-Unis chez une entreprise inscrite au « cadre de protection des données UE-États-Unis ». Cette décision européenne est en vigueur. Un recours contre elle est en cours devant la Cour de justice (affaire C-703/25 P).
 
 **La règle du site**
@@ -163,16 +169,18 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 - Un titre reste huit jours au plus. Il n'entre dans aucun fichier à télécharger.
 - Aucune page n'est construite autour d'une personne privée.
 - Une personne qui veut le retrait d'un titre où elle figure écrit à contact@195-eyes.com, avec l'adresse de la page et le titre. Le retrait est rapide ; un refus, s'il y en a un, est expliqué.
-- La page « Confidentialité » dit tout cela, avec l'adresse de la [CNIL](https://www.cnil.fr/fr/plaintes) pour se plaindre.
+- La page « Confidentialité » dit tout cela, qui répond des données et comment lui écrire, avec l'adresse de la [CNIL](https://www.cnil.fr/fr/plaintes) pour se plaindre.
 
 **Le registre des traitements**
 
-| Traitement | But et raison | Données | Durée | Qui les reçoit |
-|---|---|---|---|---|
-| Titres de presse | Informer sur ce que dit la presse étrangère. Intérêt légitime. Source : médias publics en ligne, GDELT | Noms présents dans un titre | Huit jours | Le public ; Cloudflare et GitHub, États-Unis |
-| Journaux techniques de l'hébergeur | Servir le site et le protéger. Intérêt légitime | Adresse IP, page demandée, navigateur, heure | Fixée par Cloudflare, voir ci-dessous | Cloudflare, États-Unis |
-| Courrier reçu à contact@ et security@ | Répondre, retirer un titre, publier une réponse. Obligation légale ou intérêt légitime | Adresse e-mail et contenu du message | Le temps de traiter la demande, puis un an au plus | L'éditeur et son service de messagerie ; Cloudflare, qui achemine le message |
-| Choix du visiteur | Afficher ses pays, ses sujets et sa langue | Rien ne quitte son appareil | Jusqu'à ce qu'il efface | Personne |
+| Traitement | But et raison | Qui est concerné | Données | Durée | Qui les reçoit |
+|---|---|---|---|---|---|
+| Titres de presse | Informer sur ce que dit la presse étrangère. Intérêt légitime. Source : médias publics en ligne, GDELT | Les personnes nommées dans un titre | Noms présents dans un titre | Huit jours | Le public ; Cloudflare et GitHub, États-Unis |
+| Journaux techniques de l'hébergeur | Servir le site et le protéger. Intérêt légitime | Les visiteurs | Adresse IP, page demandée, navigateur, heure | Fixée par Cloudflare, voir ci-dessous | Cloudflare, États-Unis |
+| Courrier reçu à contact@ et security@ | Répondre, retirer un titre, publier une réponse. Obligation légale ou intérêt légitime | Ceux qui écrivent | Adresse e-mail et contenu du message | Le temps de traiter la demande, puis un an au plus | L'éditeur et son service de messagerie ; Cloudflare, qui achemine le message |
+| Choix du visiteur | Afficher ses pays, ses sujets et sa langue | Les visiteurs | Rien ne quitte son appareil | Jusqu'à ce qu'il efface | Personne |
+
+**La sécurité.** Il n'y a ni base, ni compte de visiteur. Les protections, et ce qui reste à faire, sont dans [la sécurité](securite.md).
 
 **L'hébergeur.** Cloudflare agit comme sous-traitant, avec un contrat. L'entreprise se dit inscrite au cadre UE-États-Unis, et son contrat prévoit des clauses types européennes si ce cadre tombe. Elle annonce garder au moins 31 jours les statistiques de requêtes et les événements de sécurité d'un site en offre gratuite. Elle ne publie pas de durée précise pour ses propres journaux.
 
@@ -182,11 +190,12 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 
 | Texte | Article | Version du |
 |---|---|---|
-| Règlement (UE) 2016/679 (RGPD) | [Articles 6, 9, 10, 12, 14, 17, 21, 30, 33 et 85](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | 04/05/2016, en vigueur |
+| Règlement (UE) 2016/679 (RGPD) | [Articles 6, 9, 10, 12, 13, 14, 17, 21, 30, 33 et 85](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | 04/05/2016, en vigueur |
 | Loi n° 78-17 du 6 janvier 1978 | [Article 2](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037822959), champ de la loi | 01/06/2019 |
 | Même loi | [Article 46](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037823133), infractions et condamnations | 01/06/2019 |
 | Même loi | [Article 51](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037823120), effacement | 01/06/2019 |
 | Même loi | [Article 80](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037813972), journalisme professionnel | 01/06/2019 |
+| Code civil | [Article 9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419288), vie privée | 19/07/1970 |
 | Cour de justice de l'Union européenne | [Affaire C-345/17](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62017CJ0345), points 51 à 55, sens du mot journalisme | 14/02/2019 |
 | CNIL | [Supprimer mes données dans la presse](https://www.cnil.fr/fr/supprimer-mes-donnees-presse) | 05/08/2026 |
 | Décision (UE) 2023/1795 | [Article premier](https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj), cadre UE-États-Unis | 10/07/2023, en vigueur |
@@ -224,7 +233,9 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 **Ce que dit le texte**
 
 - Un texte publié pour informer le public sur un sujet d'intérêt général doit dire qu'une intelligence artificielle l'a produit ou modifié.
-- Cette obligation s'applique depuis le 2 août 2026. Le délai accordé jusqu'au 2 décembre 2026 ne concernait que certains fournisseurs de systèmes, pour une autre obligation.
+- **Qui est concerné.** Celui qui utilise le système et publie le texte, que le règlement appelle le « déployeur ». Une personne seule en est un, sauf si elle agit dans un cadre strictement personnel et non professionnel. Un site public en six langues ne compte pas sur cette exception.
+- **Depuis quand.** Depuis le 2 août 2026. Un texte traduit avant cette date et publié après porte aussi la mention. Le délai accordé jusqu'au 2 décembre 2026 ne concernait que certains fournisseurs de systèmes, pour une autre obligation : le marquage lisible par une machine.
+- **Le marquage lisible par une machine** vise les fournisseurs de systèmes d'IA. Les lignes directrices citent la traduction d'un texte parmi les cas où il n'est pas exigé.
 - L'information est claire, visible sans rien ouvrir, accessible à tous, et donnée au plus tard à la première lecture.
 - Il n'y a pas de mention à faire quand une personne compétente a vraiment relu le fond du texte et qu'une personne ou une fonction identifiable en porte la responsabilité. Un contrôle automatique ou une simple relecture de grammaire ne suffit pas.
 - Une nouvelle retouche importante par une machine, après la relecture, fait renaître l'obligation.
@@ -241,9 +252,9 @@ Ne pas respecter ces règles est puni d'un an de prison et de 75 000 euros d'ame
 
 | Texte | Article | Version du |
 |---|---|---|
-| Règlement (UE) 2024/1689 sur l'intelligence artificielle | [Article 50](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02024R1689-20260727), paragraphes 4 et 5 ; articles 111 et 113 | 27/07/2026 |
+| Règlement (UE) 2024/1689 sur l'intelligence artificielle | [Article 50](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02024R1689-20260727), paragraphes 2, 4 et 5 ; articles 2, 3, 111 et 113 | 27/07/2026 |
 | Règlement (UE) 2026/1744 | [Texte modificatif](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | 08/07/2026 |
-| Commission européenne | [Lignes directrices C/2026/6005](https://eur-lex.europa.eu/eli/C/2026/6005/oj), points 92, 131 à 138, 142, 143, 153 et 154 | Journal officiel du 12/11/2026 |
+| Commission européenne | [Lignes directrices C/2026/6005](https://eur-lex.europa.eu/eli/C/2026/6005/oj), points 10 à 12, 19, 20, 91, 92, 131 à 138, 142, 143, 153 et 154 | Journal officiel du 12/11/2026 |
 
 ## 8. Les médias interdits de diffusion
 
@@ -279,28 +290,34 @@ Seule la liste publiée au Journal officiel fait foi.
 
 **Ce que dit le texte**
 
-- **Résultats.** Lors d'un vote national à circonscription unique, comme la présidentielle, aucun résultat, même partiel, ne peut être communiqué au public avant la fermeture du dernier bureau de vote en métropole. Amende : 75 000 euros.
-- **Sondages.** Aucun sondage électoral ne peut être publié, diffusé ou commenté à partir du samedi à zéro heure et jusqu'à la même fermeture. Un sondage déjà publié peut rester en ligne avec sa date, son média et son institut. Amende : 75 000 euros.
+- **Résultats.** Aucun résultat, même partiel, ne peut être communiqué au public « par quelque moyen que ce soit » avant la fermeture du dernier bureau de vote en métropole. Pour la présidentielle et les européennes, où le pays entier forme une seule circonscription, l'interdiction vaut partout. Pour les autres élections générales, elle vaut en métropole, et chaque département d'outre-mer a sa propre heure. Amende : 75 000 euros.
+- **Sondages.** La veille et le jour du vote, aucun sondage électoral ne peut être publié, diffusé ou commenté. Pour la présidentielle, les législatives, les européennes et un référendum national, l'interdiction commence le samedi à zéro heure sur tout le territoire. Elle finit à la fermeture du dernier bureau en métropole. Amende : 75 000 euros.
+- **Un ancien sondage** peut rester en ligne s'il a paru avant la veille du vote, avec sa date, son média et son institut.
 - **Propagande.** Dès la veille du vote à zéro heure, aucun message de propagande électorale ne peut être diffusé en ligne.
+- **Les votes locaux** sont concernés aussi. La loi oppose les élections générales aux élections partielles : le renouvellement des départements, des régions ou des communes est une élection générale. Les sénatoriales ne figurent pas parmi celles où l'interdiction de donner un résultat s'applique.
 - **Heures.** Pour la présidentielle, les bureaux ouvrent à 8 heures et ferment à 19 heures, ou plus tard sur décision locale, mais jamais après 20 heures.
 - **Outre-mer.** Le vote a lieu le samedi en Guadeloupe, en Guyane, en Martinique, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, en Polynésie française et dans les consulats du continent américain.
 - Les autorités rappellent que ces règles valent aussi pour les sites et les réseaux sociaux.
 
-**Les dates de 2027**
+**Les dates**
+
+Toutes les dates connues ou possibles jusqu'en 2032, avec les heures de silence en temps universel, sont dans [`referentiel/elections-france.json`](../referentiel/elections-france.json).
 
 | Vote | Métropole | Votes du samedi | État au 31 décembre 2026 |
 |---|---|---|---|
 | Présidentielle, premier tour | Dimanche 11 avril 2027 | Samedi 10 avril 2027 | Annoncé officiellement le 23 décembre 2026 |
 | Présidentielle, second tour | Dimanche 25 avril 2027 | Samedi 24 avril 2027 | Annoncé officiellement le 23 décembre 2026 |
 
-Le décret qui convoque les électeurs n'était pas paru au Journal officiel lu jusqu'au 30 décembre 2026. Aucune autre date de vote national en 2027 n'a été trouvée. Des législatives après une dissolution ou un référendum restent possibles : non vérifié.
+Le décret qui convoque les électeurs n'était pas paru au Journal officiel, lu du 24 au 31 décembre 2026. Aucune autre date de vote national en 2027 n'a été trouvée.
+
+Après une dissolution, les législatives ont lieu entre vingt et quarante jours plus tard. Une date peut donc apparaître et passer en moins d'un mois.
 
 **La règle du site**
 
-- Les week-ends de vote national, le site ne montre aucun titre sur cette élection, dans aucune langue. Il le dit en une phrase.
-- Le silence commence dès le vendredi, avant l'heure légale, et finit le dimanche après 20 heures, heure de Paris.
+- Les week-ends de vote national, le site ne montre aucun titre sur cette élection, dans aucune langue. Il le dit en une phrase. Il fait de même pour les élections locales générales.
+- Le silence commence le vendredi à midi, avant l'heure légale, et finit le dimanche à 20 h 05, heure de Paris.
 - Il vaut partout : pages, recherche, chiffres, image du jour, flux RSS et copie hors ligne.
-- Les dates sont relues chaque mois à la source officielle.
+- Les dates sont relues chaque semaine à la source officielle, à cause du délai de vingt jours.
 
 **Les sources**
 
@@ -309,9 +326,12 @@ Le décret qui convoque les électeurs n'était pas paru au Journal officiel lu 
 | Code électoral | [L. 52-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446242), résultats | 30/06/2020 |
 | Même code | [L. 90-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032454519), amende | 27/04/2016 |
 | Même code | [L. 49](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446215), propagande | 30/06/2020 |
+| Même code | [L. 173](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353414), [L. 192](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027433726), [L. 227](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353530), [L. 306](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047088158) et [L. 335](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030128795), dates et règles des autres votes | 2007, 2015, 2003, 2023 et 2015 |
+| Loi n° 77-729 du 7 juillet 1977 | [Articles 2](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037103523) et [4](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037103462), européennes | 27/06/2018 |
+| Constitution | [Articles 7](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527466) et [12](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527474), présidentielle et dissolution | 29/03/2003 et 05/08/1995 |
 | Loi n° 77-808 du 19 juillet 1977 | [Article 11](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032454547), sondages ; [article 12](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032454543), amende | 27/04/2016 |
 | Loi n° 62-1292 du 6 novembre 1962 | [Article 3](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052081106), vote du samedi et heures ; [version suivante](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043304942) | 01/01/2026, puis 01/01/2027 |
-| Service-Public | [Dates de la présidentielle de 2027](https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr) | 23/12/2026 |
+| Service-Public | [Dates de la présidentielle de 2027](https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr) ; [prochaines élections](https://www.service-public.gouv.fr/particuliers/vosdroits/F1939) | 23/12/2026 |
 | Arcom | [Présidentielle 2027](https://www.arcom.fr/temps-parole/election/presidentielle/2027) ; [questions fréquentes](https://www.arcom.fr/assistance/faq/pluralisme-deontologie-information) | pages sans date |
 | Commission nationale de contrôle de la campagne présidentielle | [Communiqué n° 8](https://www.cnccep.fr/pdf-cp8.html), règles rappelées en 2022 | 04/04/2022 |
 | Conseil constitutionnel | [Sondages et résultats partiels](https://presidentielle2017.conseil-constitutionnel.fr/tout-savoir/le-jour-du-vote/on-communiquer-sondages-lissue-scrutin-resultats-partiels-cloture-dernier-bureau-de-vote/index.html), règles rappelées en 2017 | 2017 |
@@ -323,14 +343,16 @@ Le décret qui convoque les électeurs n'était pas paru au Journal officiel lu 
 
 - Attribuer à une personne un fait qui porte atteinte à son honneur est une diffamation, même sous forme de doute, et même si la personne est seulement reconnaissable.
 - Reprendre le propos d'un autre compte aussi : la loi vise la publication « directe ou par voie de reproduction ». Citer la source ne suffit donc pas toujours.
+- Un simple lien n'est pas une reprise. La Cour européenne des droits de l'homme demande de regarder chaque cas : l'éditeur a-t-il approuvé le propos, l'a-t-il répété, savait-il qu'il était illicite, était-il de bonne foi ? Répéter le propos à côté du lien peut engager sa responsabilité.
 - L'amende est de 12 000 euros. Elle est plus lourde, avec une peine de prison possible, quand le propos vise une origine, une religion, un sexe, une orientation sexuelle ou un handicap.
 - Le directeur de la publication répond le premier. L'action s'éteint trois mois après la publication.
+- **La présomption d'innocence.** Une personne ne peut pas être présentée publiquement comme coupable avant d'être condamnée. Un juge peut ordonner en urgence une rectification, aux frais du responsable.
 
 **La règle du site**
 
 - Le site montre un titre déjà publié, avec le nom de son média et son lien. Il ne qualifie jamais une personne ni un pays.
-- Une traduction qui échoue aux contrôles sur les noms, les nombres ou les négations n'est pas montrée. Le titre d'origine reste visible.
-- Un titre signalé est vérifié vite, et retiré en cas de doute sérieux.
+- Une traduction qui échoue aux contrôles n'est pas montrée. Les contrôles portent sur les pays, les nombres, la longueur et la langue, et sur l'accord de deux modèles.
+- Un titre signalé est vérifié vite, et retiré en cas de doute sérieux. Un suspect présenté comme coupable en est un.
 
 **Les sources**
 
@@ -340,15 +362,15 @@ Le décret qui convoque les électeurs n'était pas paru au Journal officiel lu 
 | Même loi | [Article 32](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038313312), peines | 24/03/2020 |
 | Même loi | [Article 42](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419807), qui répond | 27/03/1952 |
 | Même loi | [Article 65](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006419866), délai de trois mois | 05/01/1993, jusqu'au 01/01/2029 |
-
-La présomption d'innocence (article 9-1 du code civil) : non vérifié.
+| Cour européenne des droits de l'homme | [Magyar Jeti Zrt c. Hongrie](https://hudoc.echr.coe.int/fre?i=001-187930), n° 11257/16, points 73 à 80, lu en anglais | 04/12/2018 |
+| Code civil | [Article 9-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419316), présomption d'innocence | 16/06/2000 |
 
 ## 11. L'accessibilité
 
 **Ce que dit le texte**
 
-- L'obligation française vise les organismes publics, ceux qui assurent un service public et les entreprises au-delà d'un certain chiffre d'affaires. Un particulier n'y figure pas. Le montant du seuil, fixé par décret : non vérifié.
-- La directive européenne vise des produits et des services précis : communications, accès aux médias audiovisuels, transports, banque, livres numériques, commerce en ligne. Un site gratuit de titres de presse n'est pas dans cette liste. Les articles du code de la consommation qui la reprennent : non vérifié.
+- L'obligation française vise les organismes publics, ceux qui assurent un service public et les entreprises dont le chiffre d'affaires dépasse 250 millions d'euros. Un particulier n'y figure pas.
+- La directive européenne vise des produits et des services précis : communications, accès aux médias audiovisuels, transports, banque, livres numériques, commerce en ligne. Le code de la consommation reprend la même liste. Un site gratuit de titres de presse n'y est pas.
 
 **La règle du site**
 
@@ -359,6 +381,8 @@ Le site n'est donc pas soumis à ces obligations, d'après ces textes. Il se veu
 | Texte | Article | Version du |
 |---|---|---|
 | Loi n° 2005-102 du 11 février 2005 | [Article 47](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048050213) | 08/09/2023 |
+| Décret n° 2019-768 du 24 juillet 2019 | [Article 2](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038956842), seuil | 26/07/2019 |
+| Code de la consommation | [L. 412-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047284913) et [D. 412-50](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048180184), produits et services concernés | 11/03/2023 et 11/10/2023 |
 | Directive (UE) 2019/882 | [Article 2](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02019L0882-20190607) | 07/06/2019 |
 
 ## 12. Les licences
@@ -381,6 +405,8 @@ Le site n'est donc pas soumis à ces obligations, d'après ces textes. Il se veu
 | [CLDR](https://www.unicode.org/license.txt) (noms des pays et des langues) | Licence Unicode V3 | Notice de droits jointe |
 | [State Media Monitor](https://doi.org/10.5281/zenodo.23863495), jeu de données 2026 | CC BY 4.0 | Auteur, titre, lien et modifications indiqués sur la page des sources |
 | [Mona Sans](https://raw.githubusercontent.com/github/mona-sans/main/LICENSE) (police) | SIL Open Font License 1.1, nom « Mona Sans » réservé | Licence jointe. Une version allégée est une version modifiée : elle porte un autre nom ([questions fréquentes de l'OFL](https://openfontlicense.org/ofl-faq/)) |
-| Modèle de traduction | Selon le modèle. [MADLAD-400 3B](https://huggingface.co/google/madlad400-3b-mt) est sous Apache 2.0 | Nom et licence du modèle indiqués sur la page des sources |
+| Modèles de traduction : [Gemma 4 12B](https://huggingface.co/google/gemma-4-12b-it) et [Gemma 4 E4B](https://huggingface.co/google/gemma-4-e4b-it) | Apache 2.0 | Nom et licence indiqués sur la page des sources |
+| Second juge, entraîné par nous à partir de [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) | Apache 2.0 | Nom et licence indiqués. Nos modifications sont signalées si le modèle est publié |
+| [jieba](https://github.com/fxsjy/jieba) (mots chinois) | MIT | Notice de droits jointe |
 
 Lecture de ces pages : 31 décembre 2026.

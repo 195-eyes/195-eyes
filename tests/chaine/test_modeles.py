@@ -181,6 +181,8 @@ class Prendre(unittest.TestCase):
         self.assertEqual(list(self.d.iterdir()), [])
 
     def test_la_liste(self):
+        noms = [f.get("copie", f["nom"]) for m in modeles.LISTE["modeles"].values() for f in m["fichiers"]]
+        self.assertEqual(len(noms), len(set(noms)))  # notre copie range tout au même endroit
         for m in modeles.LISTE["modeles"].values():
             for f in m["fichiers"]:
                 self.assertRegex(f["sha256"], "^[0-9a-f]{64}$")

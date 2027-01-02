@@ -60,6 +60,49 @@
      "sha256": "e9885072227e8744b6ff237135a9aa7485b3ffd69e21908876781b35b5c9e037"
     }
    ]
+  },
+  "evenements": {
+   "role": "rapprocher les titres qui racontent la même nouvelle, entraîné par nous",
+   "licence": "MIT",
+   "de": "intfloat/multilingual-e5-small, version 614241f622f53c4eeff9890bdc4f31cfecc418b3",
+   "fichiers": [
+    {
+     "nom": "config.json",
+     "copie": "evenements-config.json",
+     "octets": 206,
+     "sha256": "4c87e3362d192d723449247b0c70053fa31f5ffaa9509edb7a69876c1147211e"
+    },
+    {
+     "nom": "langues.npz",
+     "copie": "evenements-langues.npz",
+     "octets": 101428,
+     "sha256": "996ecc75c63bcd38286e7076393c9481fa7f06bffb3b91cfabdefba325830a10"
+    },
+    {
+     "nom": "model.bin",
+     "copie": "evenements-model.bin",
+     "octets": 119605729,
+     "sha256": "b0382b0b8527af414f2d724ce482807ee3a927a6ea5d7d65e0b62e8581ef097b"
+    },
+    {
+     "nom": "rubriques.npz",
+     "copie": "evenements-rubriques.npz",
+     "octets": 2050,
+     "sha256": "263191575bfe52f207dc2b911860be85f3afafa663beaad5e64d78e9c50b7137"
+    },
+    {
+     "nom": "tokenizer.json",
+     "copie": "evenements-tokenizer.json",
+     "octets": 17082987,
+     "sha256": "255f5e32cb320b4dc2b31e0f203832fecafe87ca4cc87c3c41eb8ccae73f441a"
+    },
+    {
+     "nom": "vocabulary.json",
+     "copie": "evenements-vocabulary.json",
+     "octets": 6990405,
+     "sha256": "011689dbd2c496d15c09ed4301c12ead2ec9a25f1bb9180dc9f7d5ecff4cdc0d"
+    }
+   ]
   }
  }
 }

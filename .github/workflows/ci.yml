@@ -38,7 +38,7 @@ jobs:
   machine:
     name: La chaîne, dans sa machine
     runs-on: ubuntu-24.04
-    container: ghcr.io/195-eyes/machine@sha256:9cdf22766eca08a6d7f66989dd2363035d57231eb6bfef68e5756a91bb076d36
+    container: ghcr.io/195-eyes/machine@sha256:ba9405a7631ce7b5f8d759a9159c9dc431ae566ff9d8068bd1436f1d12d3ac90
     timeout-minutes: 10
     permissions:
       contents: read

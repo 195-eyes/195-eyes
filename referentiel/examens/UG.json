@@ -1,236 +1,46 @@
-{
- "code": "UG",
- "titres": [
-  {
-   "t": "Uganda signs deal to take in deported migrants",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Kampala court charges opposition figure with treason",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Ugandans brace for internet shutdown ahead of vote",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "L'Ouganda envoie de nouvelles troupes dans l'est du Congo",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "À Kampala, les motos-taxis défient l'interdiction du centre-ville",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Ebola : l'Ouganda annonce la fin de l'épidémie",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Uganda na Tanzania zakubaliana kuharakisha bomba la mafuta",
-   "l": "sw",
-   "r": "oui"
-  },
-  {
-   "t": "Serikali ya Kampala yaongeza kodi ya mafuta",
-   "l": "sw",
-   "r": "oui"
-  },
-  {
-   "t": "Uganda verschärft Gesetz gegen Homosexuelle",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Uganda alberga a cientos de miles de refugiados sudaneses",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Uganda prevê exportar o primeiro petróleo no próximo ano",
-   "l": "pt",
-   "r": "oui"
-  },
-  {
-   "t": "乌干达首条石油管道建设过半",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "Уганда подала заявку на партнерство с БРИКС",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "كمبالا تعلن دعمها لموقف جنوب السودان بشأن مياه النيل",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "ኡጋንዳ ወታደሮቿን ወደ ደቡብ ሱዳን ላከች",
-   "l": "am",
-   "r": "oui"
-  },
-  {
-   "t": "Karamoja drought leaves thousands of families without food",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Entebbe airport expansion loan draws scrutiny",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Des habitants de Gulu réclament les réparations promises aux victimes de la guerre",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Alluvioni in Uganda orientale: decine di morti sulle pendici del monte Elgon",
-   "l": "it",
-   "r": "oui"
-  },
-  {
-   "t": "Oegandese legerrechtbank mag geen burgers meer berechten",
-   "l": "nl",
-   "r": "oui"
-  },
-  {
-   "t": "ウガンダ大統領選、野党が不正を主張",
-   "l": "ja",
-   "r": "oui"
-  },
-  {
-   "t": "Ugandan kob born at Czech zoo",
-   "l": "en",
-   "r": "non",
-   "p": "l'antilope, dans un zoo tchèque"
-  },
-  {
-   "t": "Rwanda hosts summit on artificial intelligence",
-   "l": "en",
-   "r": "non",
-   "p": "le pays voisin"
-  },
-  {
-   "t": "Kenya's finance bill sparks fresh protests in Nairobi",
-   "l": "en",
-   "r": "non",
-   "p": "le pays voisin"
-  },
-  {
-   "t": "Le Rwanda rompt ses relations avec la Belgique",
-   "l": "fr",
-   "r": "non",
-   "p": "pays au nom voisin"
-  },
-  {
-   "t": "CPI : trois nouveaux États ratifient les amendements de Kampala sur le crime d'agression",
-   "l": "fr",
-   "r": "non",
-   "p": "un traité portant le nom de la ville"
-  },
-  {
-   "t": "Kampala-Änderungen: Juristen streiten über Angriffskrieg",
-   "l": "de",
-   "r": "non",
-   "p": "le traité"
-  },
-  {
-   "t": "Uganda Knuckles meme returns to gaming chats",
-   "l": "en",
-   "r": "non",
-   "p": "un mème"
-  },
-  {
-   "t": "Argentina cae en el ranking de competitividad y queda detrás de Uganda",
-   "l": "es",
-   "r": "non",
-   "p": "pays cité en passant"
-  },
-  {
-   "t": "Urgenda-Urteil: Niederlande müssen Emissionen senken",
-   "l": "de",
-   "r": "non",
-   "p": "nom voisin d'une association"
-  },
-  {
-   "t": "Rwanda yafungua kiwanda kipya cha chanjo",
-   "l": "sw",
-   "r": "non",
-   "p": "le pays voisin"
-  },
-  {
-   "t": "Kampala restaurant in Leeds wins hygiene award",
-   "l": "en",
-   "r": "non",
-   "p": "un restaurant anglais"
-  },
-  {
-   "t": "南苏丹首都发生交火，局势紧张",
-   "l": "zh",
-   "r": "non",
-   "p": "le pays voisin"
-  },
-  {
-   "t": "السودان يتهم تشاد بدعم قوات الدعم السريع",
-   "l": "ar",
-   "r": "non",
-   "p": "autres pays de la région"
-  },
-  {
-   "t": "Конго и Руанда подписали мирное соглашение в Вашингтоне",
-   "l": "ru",
-   "r": "non",
-   "p": "pays voisins"
-  },
-  {
-   "t": "Tanzânia corta internet após protestos eleitorais",
-   "l": "pt",
-   "r": "non",
-   "p": "le pays voisin"
-  },
-  {
-   "t": "Burundi sluit grens met Congo",
-   "l": "nl",
-   "r": "non",
-   "p": "pays voisins"
-  },
-  {
-   "t": "Uganda's distance runners sweep the podium in Valencia",
-   "l": "en",
-   "r": "a_part",
-   "p": "athlétisme"
-  },
-  {
-   "t": "Sur la piste des gorilles dans la forêt de Bwindi, en Ouganda",
-   "l": "fr",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Regisseurin aus Kampala begeistert mit Tanzfilm",
-   "l": "de",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Rolex ugandés: la tortilla enrollada que conquista las ferias",
-   "l": "es",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "British tourist injured by hippo near Murchison Falls in Uganda",
-   "l": "en",
-   "r": "a_part",
-   "p": "fait divers"
-  }
- ]
-}
+{"code": "UG", "titres": [
+  {"t": "Kampala sends more troops to eastern Congo as rebels regroup", "l": "en", "r": "oui"},
+  {"t": "Uganda's parliament backs jail terms for undeclared foreign funding", "l": "en", "r": "oui"},
+  {"t": "Ugandan opposition says 40 supporters abducted ahead of by-election", "l": "en", "r": "oui"},
+  {"t": "Lender pulls out of Entebbe airport expansion over debt fears", "l": "en", "r": "oui"},
+  {"t": "Karamoja hunger: aid groups warn of worst season in a decade", "l": "en", "r": "oui"},
+  {"t": "Makerere University shut after student protester shot dead", "l": "en", "r": "oui"},
+  {"t": "Uganda yafunga shule kufuatia mlipuko wa Ebola", "l": "sw", "r": "oui"},
+  {"t": "Serikali ya Kampala yapandisha kodi ya mafuta, wafanyabiashara wa Mombasa walalamika", "l": "sw", "r": "oui"},
+  {"t": "Ouganda : les députés veulent prolonger le mandat présidentiel", "l": "fr", "r": "oui"},
+  {"t": "Kampala accuse Kigali d'espionner ses opposants", "l": "fr", "r": "oui"},
+  {"t": "Ebola : neuf cas confirmés à Mbarara, la frontière avec le Rwanda sous surveillance", "l": "fr", "r": "oui"},
+  {"t": "Uganda: Ölpipeline vertreibt Tausende Bauern am Albertsee", "l": "de", "r": "oui"},
+  {"t": "Uganda acoge ya a dos millones de refugiados y pide ayuda", "l": "es", "r": "oui"},
+  {"t": "Tribunal do Uganda absolve ativistas acusados de traição", "l": "pt", "r": "oui"},
+  {"t": "Uganda, frana sul monte Elgon: sepolto un villaggio", "l": "it", "r": "oui"},
+  {"t": "Nederland stopt steun aan Oegandese rechtspraak na omstreden wet", "l": "nl", "r": "oui"},
+  {"t": "أوغندا ترسل قوات إضافية إلى جنوب السودان", "l": "ar", "r": "oui"},
+  {"t": "乌干达首条输油管道投产 中国企业承建", "l": "zh", "r": "oui"},
+  {"t": "ウガンダで洪水、難民キャンプの1万人が避難", "l": "ja", "r": "oui"},
+  {"t": "युगांडा ने भारतीय दवा कंपनियों के आयात पर लगाई रोक", "l": "hi", "r": "oui"},
+  {"t": "Уганда закупит российские вертолёты для борьбы с повстанцами", "l": "ru", "r": "oui"},
+  {"t": "La lira turca tocca un nuovo minimo sul dollaro", "l": "it", "r": "non", "p": "la monnaie ; Lira est aussi une ville ougandaise"},
+  {"t": "Lira dolar karşısında değer kaybetmeye devam ediyor", "l": "tr", "r": "non", "p": "la monnaie turque ; Lira est aussi une ville ougandaise"},
+  {"t": "Jinja flaw exposes thousands of web servers, researchers warn", "l": "en", "r": "non", "p": "un outil informatique ; Jinja est aussi une ville ougandaise"},
+  {"t": "יוצאי מבצע אנטבה דורשים הכרה ממשרד הביטחון", "l": "he", "r": "non", "p": "le raid israélien de 1976, un sujet israélien"},
+  {"t": "ICC states split over wider use of Kampala amendments", "l": "en", "r": "non", "p": "des amendements au traité de la Cour pénale internationale"},
+  {"t": "Convention de Kampala : le Tchad adopte une loi sur les déplacés", "l": "fr", "r": "non", "p": "un traité africain, le sujet est le Tchad"},
+  {"t": "Kisumu fishermen count losses as weeds choke Lake Victoria", "l": "en", "r": "non", "p": "le Kenya voisin"},
+  {"t": "Wakulima wa Kagera walalamikia bei ya kahawa", "l": "sw", "r": "non", "p": "région de Tanzanie, voisine de l'Ouganda"},
+  {"t": "Luanda anuncia nova linha de metro de superfície", "l": "pt", "r": "non", "p": "la capitale de l'Angola, au nom voisin"},
+  {"t": "San Diego zoo welcomes first Uganda kob calf in a decade", "l": "en", "r": "non", "p": "une antilope"},
+  {"t": "Nairobi lender posts record profit, helped by units in Uganda and Tanzania", "l": "en", "r": "non", "p": "pays cité en passant"},
+  {"t": "Doha fog strands passengers bound for Nairobi, Entebbe and Kigali", "l": "en", "r": "non", "p": "ville citée en passant"},
+  {"t": "Un Ougandais parmi les trente passagers d'un bateau secouru au large de Lampedusa", "l": "fr", "r": "non", "p": "simple détail du titre"},
+  {"t": "Producent van Gandaham bouwt nieuwe drogerij in Destelbergen", "l": "nl", "r": "non", "p": "un jambon belge ; les Ganda sont un peuple d'Ouganda"},
+  {"t": "جنوب السودان يؤجل الانتخابات مرة أخرى", "l": "ar", "r": "non", "p": "le pays voisin"},
+  {"t": "Ruanda sperrt Grenze zum Kongo nach Gefechten bei Goma", "l": "de", "r": "non", "p": "le pays voisin"},
+  {"t": "初詣の神社で屋台火災 京都、けが人なし", "l": "ja", "r": "non", "p": "« jinja », le sanctuaire japonais, homonyme d'une ville ougandaise"},
+  {"t": "Uganda Cranes draw 1-1 with Tanzania in tournament opener", "l": "en", "r": "a_part", "p": "football"},
+  {"t": "Uganda Cranes yatoka sare na Harambee Stars jijini Nairobi", "l": "sw", "r": "a_part", "p": "football"},
+  {"t": "Una atleta ugandesa gana la media maratón de Valencia", "l": "es", "r": "a_part", "p": "athlétisme"},
+  {"t": "Gorilla-Trekking in Uganda: Was die Reise kostet", "l": "de", "r": "a_part", "p": "voyage"},
+  {"t": "Ouganda : une touriste belge blessée par un hippopotame", "l": "fr", "r": "a_part", "p": "fait divers sans portée nationale"},
+  {"t": "Rolex, the Ugandan street snack, lands on London menus", "l": "en", "r": "a_part", "p": "cuisine"}
+]}

@@ -440,7 +440,7 @@ jobs:
     if: ${{ always() && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
     container: *machine
-    timeout-minutes: 60
+    timeout-minutes: 80 # une fois par semaine, trois lectures longues peuvent tomber ensemble : 55 minutes au pire
     environment: publication
     permissions:
       contents: write # la branche de données
@@ -481,7 +481,7 @@ jobs:
       - name: Les listes officielles, une fois par semaine
         run: timeout 900 python3 chaine/listes.py donnees/veille/listes.json || echo "::warning::listes non relues"
       - name: Les dossiers des pays, quelques-uns à la fois, chacun une fois par semaine
-        run: timeout 900 python3 chaine/dossiers.py donnees/veille/noms-neufs.json || echo "::warning::dossiers non relus"
+        run: timeout 600 python3 chaine/dossiers.py donnees/veille/noms-neufs.json || echo "::warning::dossiers non relus"
       - name: Ranger
         if: ${{ !cancelled() }}
         env:

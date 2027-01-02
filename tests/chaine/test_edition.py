@@ -149,6 +149,9 @@ class Vingt4Heures(unittest.TestCase):
             for u in ("https://www.a1.de/pont-ouvert", "https://www.b1.de/pont-ferme", ""):
                 self.assertFalse(editer.retire(u), u)
         self.assertFalse(editer.retire("https://www.a1.de/pont-ferme"))
+        with mock.patch.object(editer, "retraits", return_value=frozenset({editer.identite({"u": "https://a1.de/v.php?id=5"}), editer.identite({"u": "https://a1.de/x"})})):
+            for u, parti in (("https://a1.de/v.php?id=5&utm_source=x", True), ("https://a1.de/v.php?id=6", False), ("https://a1.de/v.php", False), ("https://amp.a1.de/x/amp/", True), ("https://a1.de/x/amp-hours", False)):
+                self.assertEqual(editer.retire(u), parti, u)
 
     def test_un_flux_relu_huit_fois_ne_gonfle_rien(self):
         """Un article sans pays ni sujet n'est pas gardé : il faut pourtant se souvenir de l'avoir compté, d'une mise à jour à l'autre."""

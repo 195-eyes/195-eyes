@@ -268,6 +268,14 @@ def _dans(petit: str, grand: str) -> bool:
     return petit in grand if COLLEES.search(grand) else f" {petit} " in f" {grand} "
 
 
+def noms_neufs(racine: pathlib.Path) -> dict[str, dict]:
+    """Absent ou abîmé : les dossiers du dépôt suffisent."""
+    try:
+        return {c: {str(k): dict(v) for k, v in x.items()} for c, x in json.loads((racine / "noms-neufs.json").read_text(encoding="utf-8"))["noms"].items()}
+    except (OSError, ValueError, LookupError, TypeError, AttributeError):
+        return {}
+
+
 class Juge:
     def __init__(self, racine: pathlib.Path = REFERENTIEL, homonymes: bool = True, neufs: dict[str, dict] | None = None):
         self.pays = [p["code"] for p in json.loads((racine / "pays.json").read_text(encoding="utf-8"))["pays"]]
@@ -309,7 +317,7 @@ class Juge:
         noms = {c: json.loads(f.read_text(encoding="utf-8")) for c in self.pays if (f := racine / "noms" / f"{c}.json").exists()}
         # Les dossiers que la machine a rafraîchis elle-même, chaque semaine et sous examen (chaine/dossiers.py).
         if neufs is None:
-            neufs = json.loads(f.read_text(encoding="utf-8"))["noms"] if (f := racine / "noms-neufs.json").exists() else {}
+            neufs = noms_neufs(racine)
         for c, x in neufs.items():
             if c in noms:
                 noms[c] |= json.loads(json.dumps(x))

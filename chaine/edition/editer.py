@@ -243,14 +243,17 @@ def retraits() -> frozenset[str]:
 
 
 def retire(u: str) -> bool:
-    """Ce titre a-t-il été retiré à la demande de quelqu'un ? Le même article sous une autre adresse (« www. », « m. », « ?source=… ») ne le fait pas revenir."""
+    """Ce titre a-t-il été retiré à la demande de quelqu'un ? Le même article sous une autre adresse (« www. », « m. », « /amp », « &utm_source=… ») ne le
+    fait pas revenir. Le dépôt ne garde qu'une empreinte : si l'adresse retirée portait elle-même une provenance, l'adresse nue n'est pas reconnue."""
     liste = retraits()
     if not liste or not u:
         return False
     p = urllib.parse.urlsplit(u)
     nu = re.sub(r"^(?:www|m|mobile|amp|cdn)\.", "", p.netloc)
-    return any(identite({"u": urllib.parse.urlunsplit(p._replace(netloc=h, query=q, path=c))}) in liste
-               for h in {p.netloc, nu, *(f"{x}.{nu}" for x in ("www", "m", "mobile", "amp", "cdn"))} for q in {p.query, ""} for c in {p.path, p.path.rstrip("/"), p.path.rstrip("/") + "/"})
+    hotes = {p.netloc, nu, *(f"{x}.{nu}" for x in ("www", "m", "mobile", "amp", "cdn"))}
+    fins = {p.query, "", "&".join(x for x in p.query.split("&") if not PROVENANCE.fullmatch(x.partition("=")[0].lower()))}
+    court = re.sub(r"/amp$", "", p.path.rstrip("/"))
+    return any(identite({"u": urllib.parse.urlunsplit(p._replace(netloc=h, query=q, path=c))}) in liste for h in hotes for q in fins for c in {p.path, *(x + y for x in (p.path.rstrip("/"), court) for y in ("", "/"))})
 
 
 @functools.lru_cache(1)

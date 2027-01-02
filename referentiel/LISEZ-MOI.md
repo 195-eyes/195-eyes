@@ -57,7 +57,7 @@ Fabriqué par `python chaine/referentiel/coherence.py formes <mesure.tsv>`, jama
 
 ## Les dossiers rafraîchis : `noms-neufs.json`
 
-La machine le fabrique seule et le garde dans la branche des données, pas ici. Il remplace, pour un pays, les noms ou les dirigeants de `noms/XX.json`. La règle est dans `chaine/dossiers.py`. Pour annuler un dossier rafraîchi : corriger la fiche chez Wikidata, puis retirer le pays de ce fichier.
+La machine le fabrique seule et le garde dans la branche des données, pas ici. Il remplace, pour un pays, les noms ou les dirigeants de `noms/XX.json`. La règle est dans `chaine/dossiers.py`. S'il manque ou s'il est abîmé, les dossiers du dépôt servent seuls. Pour annuler un nom faux : corriger la fiche chez Wikidata ; il s'en va à la lecture suivante, une semaine plus tard au plus.
 
 ## Les noms courts : `noms-cldr.json`
 

@@ -62,8 +62,9 @@ def principal() -> int:
     except (OSError, ValueError, KeyError):
         print("::warning::heures de machine : non lues")
     try:
-        lus["appels calculés"] = appels(_json(CLOUDFLARE, {"Authorization": f"Bearer {os.environ['CLOUDFLARE_CLE']}"},
-                                              {"query": APPELS, "variables": {"c": os.environ["CLOUDFLARE_COMPTE"], "d": (maintenant - JOUR).strftime("%Y-%m-%dT%H:%M:%SZ")}}))
+        # L'horloge appelle deux fois par heure : zéro veut dire que cette clé ne la voit pas, pas que rien ne tourne.
+        lus["appels calculés"] = appels(_json(CLOUDFLARE, {"Authorization": f"Bearer {os.environ['CLOUDFLARE_CLE_ALERTES']}"},
+                                              {"query": APPELS, "variables": {"c": os.environ["CLOUDFLARE_COMPTE"], "d": (maintenant - JOUR).strftime("%Y-%m-%dT%H:%M:%SZ")}})) or None
     except (OSError, ValueError, KeyError, TypeError, IndexError):
         print("::warning::appels calculés : non lus")
     r = bilan(lus, json.loads(f.read_text(encoding="utf-8")) if f.exists() else {})

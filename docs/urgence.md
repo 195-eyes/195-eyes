@@ -146,6 +146,10 @@ Puis la donner à GitHub :
 5. Sous **Environment secrets**, remplacer `CLOUDFLARE_CLE`. L'horloge a la même clé, sous le nom `CLE_SITE` : chez Cloudflare, Worker `195-eyes-horloge`, **Settings**, **Variables and Secrets**.
 6. Lancer une mise à jour et vérifier qu'elle est verte.
 
+### La clé qui écrit les alertes (Cloudflare)
+
+Elle s'appelle « 195 Eyes alertes ». Elle sait seulement envoyer un e-mail à une adresse vérifiée du compte, et lire des compteurs. Elle se change comme la précédente, avec **Roll**, et se range dans GitHub au même endroit, sous le nom `CLOUDFLARE_CLE_ALERTES`. Pour vérifier : onglet **Actions**, **Essai de l'alerte**, **Run workflow**. Un message marqué « Essai » doit arriver, un seul.
+
 ### La clé du robot GitHub
 
 1. Sur GitHub, cliquer sur la photo du compte, puis **Your organizations**, puis **Settings** à côté de `195-eyes`.

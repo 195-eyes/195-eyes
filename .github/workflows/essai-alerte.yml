@@ -32,7 +32,7 @@ jobs:
         env:
           JETON: ${{ secrets.GITHUB_TOKEN }}
           ADRESSE_ALERTE: ${{ secrets.ADRESSE_ALERTE }}
-          CLOUDFLARE_CLE: ${{ secrets.CLOUDFLARE_CLE }}
+          CLOUDFLARE_CLE_ALERTES: ${{ secrets.CLOUDFLARE_CLE_ALERTES }}
           CLOUDFLARE_COMPTE: ${{ secrets.CLOUDFLARE_COMPTE }}
           SITE: https://195-eyes.com/essai-de-l-alerte
           ESSAI: "1"

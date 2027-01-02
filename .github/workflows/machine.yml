@@ -1,14 +1,14 @@
 name: Machine
 
 # Fabrique l'image où tourne la chaîne, pour les deux sortes de machines, et la range à côté du dépôt.
-# Elle ne change que si machine/Dockerfile ou machine/requirements.txt change. La chaîne s'en sert par son empreinte.
+# Elle ne change que si machine/Dockerfile ou machine/requirements.txt change ; machine/composants.py en fait l'inventaire. La chaîne s'en sert par son empreinte.
 # Une PR qui la touche l'essaie sur les deux machines, sans rien ranger.
 on:
   pull_request:
-    paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
+    paths: [machine/Dockerfile, machine/requirements.txt, machine/composants.py, .github/workflows/machine.yml]
   push:
     branches: [main]
-    paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
+    paths: [machine/Dockerfile, machine/requirements.txt, machine/composants.py, .github/workflows/machine.yml]
   workflow_dispatch:
 
 permissions: {}
@@ -41,7 +41,10 @@ jobs:
       - name: Fabriquer sans ranger
         env:
           SORTE: ${{ matrix.sorte }}
-        run: docker build --build-arg "TARGETARCH=$SORTE" machine
+        run: |
+          docker build --build-arg "TARGETARCH=$SORTE" -t essai machine
+          docker run --rm --network none -v "$PWD/machine:/m:ro" essai python3 /m/composants.py > inventaire.cdx.json
+          jq -e '(.serialNumber | startswith("urn:uuid:")) and (.components | length > 200)' inventaire.cdx.json
 
   fabriquer:
     name: Fabriquer (${{ matrix.sorte }})
@@ -56,11 +59,14 @@ jobs:
     permissions:
       contents: read
       packages: write # ranger l'image
+      id-token: write # signer l'inventaire
+      attestations: write # ranger l'inventaire signé
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Fabriquer et ranger
+        id: image
         env:
           JETON: ${{ secrets.GITHUB_TOKEN }}
           SORTE: ${{ matrix.sorte }}
@@ -68,6 +74,17 @@ jobs:
           printf %s "$JETON" | docker login ghcr.io -u robot --password-stdin
           docker build --label org.opencontainers.image.source=https://github.com/195-eyes/195-eyes --build-arg "TARGETARCH=$SORTE" -t "$IMAGE:$GITHUB_SHA-$SORTE" machine
           docker push "$IMAGE:$GITHUB_SHA-$SORTE"
+          E=$(docker buildx imagetools inspect "$IMAGE:$GITHUB_SHA-$SORTE" --format '{{.Manifest.Digest}}')
+          echo "empreinte=$E" >> "$GITHUB_OUTPUT"
+          docker run --rm --network none -v "$PWD/machine:/m:ro" "$IMAGE@$E" python3 /m/composants.py > inventaire.cdx.json
+          jq -r '"\(.components | length) composants"' inventaire.cdx.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-name: ${{ env.IMAGE }}
+          subject-digest: ${{ steps.image.outputs.empreinte }}
+          sbom-path: inventaire.cdx.json
+          push-to-registry: true
+          create-storage-record: false
 
   reunir:
     name: Réunir

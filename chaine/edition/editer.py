@@ -355,6 +355,34 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     return seules + lignes
 
 
+def partager(liste: list[dict], parts: int, fenetre: int = 96) -> list[list[dict]]:
+    """La même liste entre plusieurs machines : les questions sur un même pays vont à la même, qui ne lit sa consigne qu'une fois.
+    Un titre sans question de pays (un sujet, un événement) va à la machine qui en a le moins, avec ceux du même événement.
+    Par morceaux, pour que les titres les plus utiles restent en tête chez chacune."""
+    sortie: list[list[dict]] = [[] for _ in range(parts)]
+    libres = [0] * parts
+    for d in range(0, len(liste), fenetre * parts):
+        pays, groupes = [], collections.defaultdict(list)
+        for x in enumerate(liste[d:d + fenetre * parts]):
+            if x[1]["pour"] or x[1]["part"]:
+                pays.append(x)
+            else:
+                groupes[x[1]["meme"][0][0] if x[1].get("meme") else x[0]].append(x)
+        mains: list[list[tuple[int, dict]]] = [[] for _ in range(parts)]
+        for g in groupes.values():
+            n = min(range(parts), key=lambda n: (libres[n], n))
+            libres[n] += len(g)
+            mains[n] += g
+        pays.sort(key=lambda x: ([*x[1]["pour"], *x[1]["part"]][0], x[0]))
+        for n in range(parts):  # le reste se partage également, un pays après l'autre
+            total = len(pays) + sum(map(len, mains[n:]))
+            place = max(0, -(-total // (parts - n)) - len(mains[n])) if n < parts - 1 else len(pays)
+            mains[n] += pays[:place]
+            del pays[:place]
+            sortie[n] += [x for _, x in sorted(mains[n], key=lambda x: x[0])]
+    return sortie
+
+
 def histoire(dossier: pathlib.Path, jour: str, combien: int = 30) -> list[dict | None]:
     """Les comptages des jours d'avant, du plus ancien au plus récent ; rien à la place d'un jour qui manque."""
     fin, r = datetime.date.fromisoformat(jour), []
@@ -396,8 +424,8 @@ def principal() -> int:
     liste = a_traduire(f, parlent, part, reprises, [*montrer, *themes.a_demander(f, reprises, passe)], questions=questions, resumes={a["u"]: a["x"].removeprefix(a["ti"]).removeprefix(" — ") for a in tranche if "x" in a})
     cible = pathlib.Path(o.a_traduire)
     cible.parent.mkdir(parents=True, exist_ok=True)
-    for n in range(max(1, o.parts)):
-        (cible.with_name(f"{cible.stem}-{n + 1}{cible.suffix}") if o.parts else cible).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in liste[n::max(1, o.parts)]), encoding="utf-8", newline="\n")
+    for n, part_de in enumerate(partager(liste, o.parts) if o.parts else [liste]):
+        (cible.with_name(f"{cible.stem}-{n + 1}{cible.suffix}") if o.parts else cible).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in part_de), encoding="utf-8", newline="\n")
     f.garder(pathlib.Path(o.etat))
     print(f"{nouveaux} articles nouveaux, {len(f.articles)} gardés ; {len(parlent)} pays regardés, {sum(map(len, parlent.values()))} couples ; {len(liste)} titres à traduire")
     return 0

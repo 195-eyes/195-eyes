@@ -225,7 +225,7 @@ jobs:
     container: *machine
     # Une machine qui échoue ne retient pas les autres : ses titres attendent la prochaine mise à jour.
     continue-on-error: true
-    timeout-minutes: 20 # six machines, huit fois par jour : douze heures en tout
+    timeout-minutes: 18 # quinze minutes environ, préparation comprise : avec six machines et huit mises à jour, douze heures par jour
     permissions:
       contents: read
     steps:
@@ -245,7 +245,8 @@ jobs:
         run: |
           python3 chaine/modeles.py modeles grand petit
           python3 chaine/edition/passage.py ouvrir . a-traduire.clos
-          python3 chaine/traduction/traduire.py "a-traduire/titres-$PART.jsonl" "traduits-$PART.jsonl" --serveur /opt/llama/llama-server --modele modeles/grand/gemma-4-12b.gguf --temoin modeles/petit/gemma-4-e4b.gguf --minutes 10
+          # Les votes sont écrits avant la traduction : une machine trop lente rend au moins cela.
+          timeout -k 10 870 python3 chaine/traduction/traduire.py "a-traduire/titres-$PART.jsonl" "traduits-$PART.jsonl" --serveur /opt/llama/llama-server --modele modeles/grand/gemma-4-12b.gguf --temoin modeles/petit/gemma-4-e4b.gguf --minutes 12 --tout 13.5 || test -s "traduits-$PART.jsonl"
           python3 chaine/edition/passage.py fermer "traduits-$PART.clos" "traduits-$PART.jsonl"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -346,7 +347,7 @@ jobs:
           # Les réponses de personnes nommées : elles ne vivent pas dans le dépôt, qui garde tout pour toujours.
           if [ -n "$REPONSES" ]; then printf '%s' "$REPONSES" > referentiel/reponses.json; fi
           node site/construire.mjs travail/edition sortie --fils 4 --comptages donnees/comptages
-          # Le même site sans ses titres, gardé en réserve : l'horloge le met en ligne si plus rien ne se met à jour pendant sept jours.
+          # Le même site sans ses titres, gardé en réserve : l'horloge le met en ligne si plus rien ne se met à jour pendant six jours.
           case "$HEURE" in *T00:*|*T12:*) node site/construire.mjs travail/edition endormi --fils 4 --comptages donnees/comptages --sommeil;; esac
           rm -rf travail
       - name: Ni secret, ni mot interdit

@@ -4,6 +4,7 @@ import json
 import pathlib
 import socket
 import sys
+import tempfile
 import threading
 import time
 import unittest
@@ -105,6 +106,84 @@ class Traduire(unittest.TestCase):
         r = [x for x in r if x["t"] or x["r"]]
         self.assertTrue(0 < len(r) < 400)
         self.assertEqual([x["id"] for x in r], [str(i) for i in range(len(r))])  # les plus utiles d'abord
+
+    def test_ouvrir_un_modele_ne_prend_rien_aux_questions(self):
+        """Sur une vraie machine, l'ouverture durait plus longtemps que le temps des votes : pas un seul n'a été rendu."""
+        @contextlib.contextmanager
+        def lent(modele):
+            time.sleep(.5)
+            yield modele
+        grand, petit = Faux(BON, votes={"PT": 1.0}), Faux(BON, votes={"PT": 1.0})
+        r, = traduire.verser([ARTICLE | {"pour": ["PT"]}], lambda: lent(grand), lambda: lent(petit), 0.02, self.juge)
+        self.assertEqual((r["v"], len(r["t"])), ({"PT": 1.0}, 5))
+
+    def test_le_temps_total_est_borne(self):
+        """Même si les modèles s'ouvrent lentement, le programme rend ce qu'il a avant l'heure limite."""
+        @contextlib.contextmanager
+        def lent(m):
+            time.sleep(.4)
+            yield m
+        grand, petit = Faux(BON, duree=.02, votes={"PT": 1.0}), Faux(BON, duree=.02, votes={"PT": 1.0})
+        articles = [ARTICLE | {"id": str(i), "pour": ["PT"]} for i in range(400)]
+        avant = time.time()
+        r = traduire.verser(articles, lambda: lent(grand), lambda: lent(petit), 1.0, self.juge, tout=1.5 / 60)
+        self.assertLess(time.time() - avant, 2.6)
+        self.assertTrue(r)
+
+    def test_les_votes_sont_gardes_avant_la_traduction(self):
+        """La machine est coupée pendant la traduction : les votes sont déjà écrits, sans aucune traduction."""
+        gardes, ouvertures = [], []
+
+        def ouvrir():
+            ouvertures.append(len(gardes))
+            return contextlib.nullcontext(Faux(BON, votes={"PT": 1.0}))
+        r = traduire.verser([ARTICLE | {"pour": ["PT"]}], ouvrir, lambda: contextlib.nullcontext(Faux(BON, votes={"PT": 1.0})), 1.0, self.juge, garder=gardes.append)
+        self.assertEqual(gardes, [[{"id": "a", "v": {"PT": 1.0}, "q": 0, "t": {}, "r": {}}]])
+        self.assertEqual((ouvertures, r[0]["t"]), ([0, 1], BON))
+
+    def test_ecrire_d_un_coup(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "s.jsonl"
+            for lignes in ([{"id": "a"}], [{"id": "é"}, {"id": "b"}]):
+                traduire.ecrire(f, lignes)
+                self.assertEqual([json.loads(x) for x in f.read_text(encoding="utf-8").splitlines()], lignes)
+            self.assertEqual([x.name for x in pathlib.Path(d).iterdir()], ["s.jsonl"])
+
+    def test_le_meme_evenement(self):
+        """La réponse part avec le titre ; une ligne venue pour cette seule question n'est ni vérifiée ni traduite."""
+        class M(Faux):
+            def rapprocher(self, a, tete, case):
+                return {"t1": .995, "t2": .2}[tete]
+        seule = {"id": "s", "l": "de", "titre": "Ein Titel", "pour": [], "part": [], "vers": [], "seule": 1, "meme": [["t1", "fr", "Un titre"], ["t2", "fr", "Un autre"]]}
+        grand = M(BON)
+        r = self.verser(grand, Faux(BON), [seule, ARTICLE | {"meme": [["t1", "fr", "Un titre"]]}])
+        self.assertEqual(r[0], {"id": "s", "m": {"t1": .995, "t2": .2}, "t": {}, "r": {}})
+        self.assertEqual((r[1]["m"], r[1]["t"]), ({"t1": .995}, BON))
+
+    def test_une_seule_case_pour_une_lettre(self):
+        """Chaque case relit la consigne pour elle : les votes n'en prennent qu'une, la traduction les prend toutes."""
+        class M(Faux):
+            def voter(self, a, pays, case):
+                cases.add(case)
+                return super().voter(a, pays, case)
+
+            def exposer(self, a, _, case):
+                cases.add(case)
+                return 0.0
+
+            def traduire(self, a, vers, case):
+                autres.add(case)
+                return super().traduire(a, vers, case)
+        cases, autres = set(), set()
+        articles = [ARTICLE | {"id": str(i), "pour": ["PT"]} for i in range(12)]
+        self.verser(M(BON, duree=.005, votes={"PT": 1.0}), M(BON, duree=.005, votes={"PT": 1.0}), articles)
+        self.assertEqual((cases, autres), ({0}, {0, 1, 2, 3}))
+
+    def test_les_questions_d_un_meme_pays_se_suivent(self):
+        x = [(n, {}, p) for n, p in enumerate(["FR", "DE", "FR", "ES", "DE"])]
+        self.assertEqual([[(n, *p) for n, _, p in s] for s in traduire.par_pays(x)], [[(0, "FR"), (2, "FR")], [(1, "DE"), (4, "DE")], [(3, "ES")]])
+        loin = [(n, {}, "FR" if n in (0, traduire.FENETRE) else "DE") for n in range(traduire.FENETRE + 1)]
+        self.assertEqual([len(s) for s in traduire.par_pays(loin)], [1, traduire.FENETRE - 1, 1])  # les plus utiles restent devant
 
     def test_chaque_titre_une_seule_fois(self):
         grand = Faux(BON)

@@ -212,7 +212,7 @@ class Edition:
                            "part": round(len(xs) / max(1, self.lus[de]["articles"]), 5)}
             # La preuve d'un chiffre : qui, quand, et le lien. Le titre n'y est que s'il a passé tous les contrôles ; un titre retiré n'y est plus du tout.
             preuves[de] = {"liste": [self.ligne(a, editer.montrable(self.f, a) and editer.se_montre(self.f, a, pays))
-                                     for a in sorted(reconnus, key=lambda a: a["t"], reverse=True) if identite(a) not in editer.retraits()],
+                                     for a in sorted(reconnus, key=lambda a: a["t"], reverse=True) if not editer.retire(a["u"])],
                            "autres": {"articles": len(xs) - len(reconnus), "medias": len(medias - {a["s"] for a in reconnus})}}
             for a in surs[:2]:
                 poids = math.log2(1 + min(40, self.reprises.get(a["u"], (0, 1))[1])) + 1.5 * math.log2(1 + self.pays_de.get(a["u"], 1))
@@ -349,8 +349,8 @@ def principal() -> int:
         anciennes = {p: json.loads(x.read_text(encoding="utf-8")) for p in gardes if (x := pathlib.Path(o.avant) / f"preuves/{p}.json").exists()}
         garde.garder(edition, preuves, avant, anciennes, gardes)
         garde.contester(edition, preuves, editer.refuses(), identite)
-        garde.oublier(edition, preuves, lambda t: t["id"] in editer.retraits() or not registre.trouver(t["s"]) or ((sures := editer.langues_sures()) is not None and t["l"] not in sures),
-                      lambda u: identite({"u": u}) in editer.retraits() or registre.exclu(urllib.parse.urlsplit(u).hostname or ""))
+        garde.oublier(edition, preuves, lambda t: t["id"] in editer.retraits() or editer.retire(t["u"]) or not registre.trouver(t["s"]) or ((sures := editer.langues_sures()) is not None and t["l"] not in sures),
+                      lambda u: editer.retire(u) or registre.exclu(urllib.parse.urlsplit(u).hostname or ""))
     garde.retirer(edition, preuves, f.faux)
     garde.nettoyer(edition)
     poser(sortie / "edition.json", edition)

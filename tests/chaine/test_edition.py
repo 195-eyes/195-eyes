@@ -1,9 +1,11 @@
 """De la tranche à l'édition : ce qui compte, ce qui se montre, et ce qui ne doit jamais sortir. Titres et médias inventés."""
 import contextlib
 import datetime
+import fnmatch
 import io
 import json
 import pathlib
+import re
 import sys
 import tempfile
 import threading
@@ -139,6 +141,14 @@ class Vingt4Heures(unittest.TestCase):
                 self.assertEqual(len(fenetre(([a(f"www.a1.de/lire{x}", titre) for x in fins], OUI)).articles), n)
         f.vus = {}  # un état écrit avant cette règle
         self.assertEqual(f.ajouter([a("m.a1.de/pont-ferme")], {}), 0)
+
+    def test_un_titre_retire_ne_revient_pas_sous_une_autre_adresse(self):
+        with mock.patch.object(editer, "retraits", return_value=frozenset({editer.identite({"u": "https://www.a1.de/pont-ferme"})})):
+            for u in ("https://www.a1.de/pont-ferme", "https://a1.de/pont-ferme/", "https://cdn.a1.de/pont-ferme", "https://m.a1.de/pont-ferme?source=accueil"):
+                self.assertTrue(editer.retire(u), u)
+            for u in ("https://www.a1.de/pont-ouvert", "https://www.b1.de/pont-ferme", ""):
+                self.assertFalse(editer.retire(u), u)
+        self.assertFalse(editer.retire("https://www.a1.de/pont-ferme"))
 
     def test_un_flux_relu_huit_fois_ne_gonfle_rien(self):
         """Un article sans pays ni sujet n'est pas gardé : il faut pourtant se souvenir de l'avoir compté, d'une mise à jour à l'autre."""
@@ -1001,6 +1011,15 @@ class Refus(unittest.TestCase):
 
 
 class Horaire(unittest.TestCase):
+    def test_la_version_de_secours_se_depose_chaque_jour(self):
+        """Le site sans ses titres, que l'horloge met en ligne si tout s'arrête : il doit dater de la veille au plus, quel que soit le retard des départs."""
+        motifs = re.search(r'case "\$HEURE" in (\S+)\) node site/construire\.mjs travail/edition endormi', (editer.RACINE / ".github/workflows/edition.yml").read_text(encoding="utf-8"))[1].split("|")
+        for pas, premier in ((3, 0), (6, 0), (6, 3)):
+            for retard in range(0, 100, 5):
+                debuts = [datetime.datetime(2027, 1, 2, h, 7, tzinfo=datetime.UTC) + datetime.timedelta(minutes=retard) for h in range(premier, 24, pas)]
+                heures = [horaire.horaire("", d)["heure"] for d in debuts]
+                self.assertTrue(any(fnmatch.fnmatchcase(h, m) for h in heures for m in motifs), (pas, premier, retard, heures))
+
     def test_la_suite_commence_ou_la_derniere_finit(self):
         for dernier, attendu in (("2026-12-31T06:00Z", ("202612310600", "202612310900", "oui")), ("", ("202612300900", "202612310900", "oui")),
                                  ("2026-12-31T08:15Z", ("202612310815", "202612310900", "non")), ("2026-12-20T06:00Z", ("202612300900", "202612310900", "oui")), ("2027-01-01T00:00Z", ("202701010000", "202612310900", "non"))):

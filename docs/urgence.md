@@ -4,7 +4,7 @@ Pour quelqu'un qui n'a jamais ouvert ce dépôt. Chaque geste dit quand s'en ser
 
 **En cas d'hésitation : [tout arrêter](#6-tout-arrêter).** Rien n'est perdu, et tout se relance.
 
-**État au 2 janvier 2027.** Le site n'est pas encore ouvert. Aucun de ces gestes n'a été essayé : chacun s'essaie une fois avant l'ouverture, et la date de l'essai s'écrit ici.
+**État au 2 janvier 2027.** Le site n'est pas encore ouvert. Chaque geste s'essaie une fois avant l'ouverture ; la date de l'essai s'écrit dans [le tableau de la fin](#après-chaque-urgence).
 
 | Que se passe-t-il ? | Geste | Délai |
 |---|---|---|
@@ -114,7 +114,7 @@ Avec ce dépôt et Python sur un poste, les étapes 2 et 3 se font d'un coup : `
 
 Cloudflare garde les cent dernières versions, et peut effacer celles de plus de trente jours ([sa documentation](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/)).
 
-**Vérifier.** Ouvrir le site dans une fenêtre privée et lire l'heure de l'édition. Elle doit être celle d'avant.
+**Vérifier.** Ouvrir le site dans une fenêtre privée et lire l'heure de l'édition. Elle doit être celle d'avant. Pendant une minute environ, les deux éditions peuvent encore s'afficher tour à tour.
 
 **Attention.** Une ancienne édition peut remontrer un titre retiré depuis. Un week-end d'élection, elle peut aussi montrer ce que le silence électoral interdit. Dans ces deux cas, préférer le [geste 6](#6-tout-arrêter).
 
@@ -238,11 +238,11 @@ Remettre le domaine au même endroit (**Add**, puis **Custom Domain**), puis ral
 
 | Geste | Dernier essai |
 |---|---|
-| 1. Retirer un média | Jamais |
+| 1. Retirer un média | 2 janvier 2027, en local, sur une vraie journée : 204 articles du média avant, aucun après, aucun autre média touché. Pas essayé en ligne, pour ne pas inscrire sans raison un vrai journal dans une liste publique d'exclus |
 | 1 bis. Répondre à un éditeur | Jamais |
 | 2. Retirer un titre | Jamais |
 | 2 bis. Publier une réponse | Jamais |
-| 3. Revenir à l'édition précédente | Jamais |
-| 4. Changer une clé | Jamais |
-| 5. Déménager | Jamais |
-| 6. Tout arrêter | Jamais |
+| 3. Revenir à l'édition précédente | 2 janvier 2027, à l'adresse d'essai, aller et retour. Fait par l'interface de programmation de Cloudflare, pas par ses menus |
+| 4. Changer une clé | 2 janvier 2027, pour la clé des alertes : valeur changée, rangée dans GitHub, active. Fait par l'interface de programmation, pas par les menus. Les deux autres clés n'ont pas été changées |
+| 5. Déménager | Jamais en entier. À chaque contrôle, le dossier du site est servi et parcouru par un autre serveur que celui de Cloudflare |
+| 6. Tout arrêter | 2 janvier 2027, à l'adresse d'essai : mises à jour coupées puis rallumées, adresse retirée puis remise. Retirée en moins de trente secondes, revenue en vingt ; le courrier n'a pas bougé. Fait par les interfaces de programmation, pas par les menus |

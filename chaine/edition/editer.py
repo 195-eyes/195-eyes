@@ -242,6 +242,17 @@ def retraits() -> frozenset[str]:
     return frozenset(json.loads(RETRAITS.read_text(encoding="utf-8"))["titres"]) if RETRAITS.exists() else frozenset()
 
 
+def retire(u: str) -> bool:
+    """Ce titre a-t-il été retiré à la demande de quelqu'un ? Le même article sous une autre adresse (« www. », « m. », « ?source=… ») ne le fait pas revenir."""
+    liste = retraits()
+    if not liste or not u:
+        return False
+    p = urllib.parse.urlsplit(u)
+    nu = re.sub(r"^(?:www|m|mobile|amp|cdn)\.", "", p.netloc)
+    return any(identite({"u": urllib.parse.urlunsplit(p._replace(netloc=h, query=q, path=c))}) in liste
+               for h in {p.netloc, nu, *(f"{x}.{nu}" for x in ("www", "m", "mobile", "amp", "cdn"))} for q in {p.query, ""} for c in {p.path, p.path.rstrip("/"), p.path.rstrip("/") + "/"})
+
+
 @functools.lru_cache(1)
 def refuses() -> frozenset[str]:
     """« identité pays » : le contrôleur n'est pas d'accord avec les juges."""
@@ -274,7 +285,7 @@ def mal_compris(f: Fenetre, a: dict) -> bool:
 def montrable(f: Fenetre, a: dict) -> bool:
     """Ce titre peut se montrer : un média reconnu, un titre court, relu, qui n'expose personne, et que personne ne nous a demandé de retirer."""
     i = identite(a)
-    return bool(a["r"]) and court(a) and f.prives.get(i) == 0 and i not in retraits()
+    return bool(a["r"]) and court(a) and f.prives.get(i) == 0 and not retire(a["u"])
 
 
 def crans() -> dict[str, int]:
@@ -384,7 +395,7 @@ def en_suspens(f: Fenetre, parlent: dict, vus: dict) -> dict[str, set[str]]:
     """Pour chaque pays, les presses qui parlent peut-être de lui, et dont un titre attend encore sa relecture. Ce n'est pas « rien » : on ne sait pas.
     Quand tout est relu sans que l'œil s'ouvre, on sait : nous n'avons rien trouvé de sûr. Un titre retiré ne fait attendre personne."""
     def attend(a: dict, pays: str) -> bool:
-        return bool(a["r"] and a["u"]) and a_relire(f, a, pays) and identite(a) not in retraits()
+        return bool(a["r"] and a["u"]) and a_relire(f, a, pays) and not retire(a["u"])
     return {pays: reste for pays, par in parlent.items() if (reste := {de for de, xs in par.items() if de not in vus.get(pays, ()) and any(attend(a, pays) for a in xs)})}
 
 
@@ -401,7 +412,7 @@ def depeches(f: Fenetre) -> dict[str, tuple[int, int]]:
 def ranger_titres(xs: list[dict], pays: str, reprises: dict[str, tuple[int, int]], note: int = 1, tous: bool = False) -> list[dict]:
     """Les titres montrables d'un pays sur un autre : les plus sûrs, puis les plus repris ; un par dépêche, de médias différents si possible.
     « tous » : même ceux qui ne se montrent pas, trop longs, dans une langue que nous traduisons mal, ou repris d'une dépêche. Ils se comptent."""
-    bons = [a for a in xs if a["r"] and a["u"] and (tous or court(a)) and identite(a) not in retraits()]
+    bons = [a for a in xs if a["r"] and a["u"] and (tous or court(a)) and not retire(a["u"])]
     bons.sort(key=lambda a: (note == 1 and not est_net(a, pays), -min(20, reprises.get(a["u"], (0, 1))[1]), -round(a["p"][pays][note], 2), a["t"], a["u"]))
     r, vues, medias, reste = [], set(), set(), []
     for a in bons:

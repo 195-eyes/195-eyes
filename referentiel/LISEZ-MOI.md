@@ -55,6 +55,10 @@ Les codes de langue sont ceux d'ISO 639-1. `"*"` veut dire « toutes les langues
 
 Fabriqué par `python chaine/referentiel/coherence.py formes <mesure.tsv>`, jamais modifié à la main. Beaucoup de langues déclinent les noms propres (« Ukrainy », « Ukrainas »). Le tri les retrouve en retirant leur terminaison, et se trompe parfois. Ce fichier garde les formes que la presse a vraiment employées à côté d'un autre indice du même pays. Les autres sont fragiles.
 
+## Les dossiers rafraîchis : `noms-neufs.json`
+
+La machine le fabrique seule et le garde dans la branche des données, pas ici. Il remplace, pour un pays, les noms ou les dirigeants de `noms/XX.json`. La règle est dans `chaine/dossiers.py`. Pour annuler un dossier rafraîchi : corriger la fiche chez Wikidata, puis retirer le pays de ce fichier.
+
 ## Les noms courts : `noms-cldr.json`
 
 Fabriqué par `python chaine/referentiel/cldr.py`, jamais modifié à la main. Wikidata donne souvent le nom officiel (« République populaire de Chine ») ; la presse écrit le nom court, celui d'Unicode CLDR.

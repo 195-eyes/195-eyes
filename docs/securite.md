@@ -133,7 +133,7 @@ Contrôlé en ligne le 31 décembre 2026 :
 ## Ce qu'on accepte
 
 - **L'hébergeur voit les visiteurs.** Cloudflare reçoit leur adresse IP. Sans lui, pas de site gratuit.
-- **Le compte est partagé.** Une clé de ce compte trop large mettrait les autres projets en danger. D'où une clé limitée à un seul Worker, et le refus de toute autre.
+- **Le compte est partagé.** Une clé de ce compte trop large mettrait les autres projets en danger. D'où une clé limitée à nos Workers pour publier. La clé des alertes, elle, porte sur tout le compte, faute de mieux chez Cloudflare : elle ne peut toucher à aucun site, mais elle peut lire des compteurs qui ne sont pas les nôtres et écrire dans le service d'envoi d'e-mails. Elle ne sert que dans les travaux de `main`.
 - **Un vrai journal peut mentir.** Nous montrons ce qu'il a titré, avec son nom et son lien. Nous ne jugeons pas s'il dit vrai.
 - **Une traduction peut être fausse** malgré les contrôles. Le titre d'origine reste dessous, et la mention « traduction automatique » le dit.
 - **Un administrateur peut passer outre** les règles de l'environnement « publication ». Le propriétaire est seul : personne d'autre ne peut réparer.
@@ -145,7 +145,7 @@ Contrôlé en ligne le 31 décembre 2026 :
 **La publication**
 
 - [ ] La clé de publication, limitée au Worker du site, rangée dans l'environnement « publication ». Essayer qu'elle échoue sur un autre Worker.
-- [ ] La clé des alertes, à part : elle sait seulement envoyer un e-mail et lire des compteurs. L'offre gratuite de Cloudflare n'envoie qu'aux adresses vérifiées du compte. Créée le 2 janvier 2027, parce que la clé de publication n'a pas le droit d'écrire et ne voit pas l'horloge.
+- [ ] La clé des alertes, à part : elle a deux droits, l'envoi d'e-mails et la lecture des compteurs, sur tout le compte. L'offre gratuite de Cloudflare n'envoie qu'aux adresses vérifiées du compte. Créée le 2 janvier 2027, parce que la clé de publication n'a pas le droit d'écrire un e-mail et ne voit pas l'horloge.
 - [x] Le travail qui publie toutes les trois heures, avec les droits au minimum. Prouvé le 2 janvier 2027, à l'adresse d'essai.
 - [ ] L'horloge chez Cloudflare, sans aucune adresse publique (posée), et l'e-mail d'alerte (à recevoir une fois).
 - [x] L'image de conteneur figée par son empreinte (`.github/workflows/edition.yml`).

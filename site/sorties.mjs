@@ -173,6 +173,11 @@ export function entetes(enligne) {
   Cross-Origin-Resource-Policy: cross-origin
   ! Cache-Control
   Cache-Control: public, max-age=86400
+/p/*
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
 /x/*
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable

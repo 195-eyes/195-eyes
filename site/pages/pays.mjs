@@ -7,11 +7,12 @@ const moins = (site) => (site.auMoins ? '_moins' : '');
 
 // L'état de chaque œil du mur : ouvert, fermé (« rien trouvé de sûr »), vide (« aucun journal lu »), échec, ou « moi ».
 // « attendent » : les presses dont les titres ne sont pas encore relus. Leur œil n'est pas fermé, leur place attend.
-export function mur(site, l, ouverts, moi = null, attendent = {}) {
+// `sujet` : ici, un œil ouvert parle d'un sujet, pas du pays choisi. Ce n'est pas la même phrase.
+export function mur(site, l, ouverts, moi = null, attendent = {}, sujet = false) {
   const t = site.paroles[l]; const f = formes(site, l, moi); const max = Math.max(1e-9, ...Object.values(ouverts));
   return site.pays.map(({ code, statut }) => {
     const attend = code !== moi && ouverts[code] === undefined && attendent[code] !== undefined; const etat = code === moi ? 'moi' : ouverts[code] !== undefined ? 'ouvert' : attend ? 'vide' : site.lus[code] ? 'ferme' : site.echecs.has(code) ? 'echec' : 'vide';
-    return { code, nom: nomPays(site, l, code), territoire: statut === 'territoire', etat, dit: etat === 'moi' ? t('commun.choix.votre_pays') : attend ? t('commun.oeil.attente', formes(site, l, code, '2')) : moi || etat !== 'ouvert' ? t(`commun.oeil.${etat}`, { ...f, ...formes(site, l, code, '2') }) : null, part: ouverts[code] === undefined ? 0 : Math.sqrt(ouverts[code] / max) };
+    return { code, nom: nomPays(site, l, code), territoire: statut === 'territoire', etat, dit: etat === 'moi' ? t('commun.choix.votre_pays') : attend ? t('commun.oeil.attente', formes(site, l, code, '2')) : moi || etat !== 'ouvert' ? t(`commun.oeil.${etat === 'ouvert' && sujet ? 'en_parle' : etat}`, { ...f, ...formes(site, l, code, '2') }) : null, part: ouverts[code] === undefined ? 0 : Math.sqrt(ouverts[code] / max) };
   }).sort((a, b) => t.collation.compare(a.nom, b.nom));
 }
 
@@ -114,7 +115,7 @@ export function inapercu(site, l, c) {
   // Des sujets, mais aucun titre lisible dans cette langue : dire « aucun sujet absent » serait faux.
   const attente = v.inapercu.filter(({ evenement: k }) => site.evenements[k].tete !== null || site.evenements[k].t.length).length;
   const attendent = liste.length || !v.inapercu.length ? null : attente ? t('inapercu.sans_traduction', { n: attente, ...f }) : t('inapercu.sans_titre', f);
-  return cadre(site, l, 'inapercu', { ...base, corps: { attendent, liste, mur: mur(site, l, Object.fromEntries((liste[0]?.pays ?? []).map((k) => [k, 1])), c) } });
+  return cadre(site, l, 'inapercu', { ...base, corps: { attendent, liste, mur: mur(site, l, Object.fromEntries((liste[0]?.pays ?? []).map((k) => [k, 1])), c, {}, true) } });
 }
 
 export function fiche(site, l, c) {

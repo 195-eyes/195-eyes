@@ -10,6 +10,7 @@ import { LANGUES, SITE } from '../site/adresses.mjs';
 import { nettoyer } from '../site/commun/echapper.js';
 import { construire, verifier } from '../site/construire.mjs';
 import { TITRE_PLUS_TARD, TITRE_TU, fabriquer } from '../site/essais/edition-inventee.mjs';
+import { tirer } from '../site/pages/monde.mjs';
 import { lireEntetes, sansScripts } from '../site/essais/servir.mjs';
 import { poserMentions } from '../site/mentions.mjs';
 import { BUDGETS } from '../site/poids.mjs';
@@ -20,13 +21,14 @@ const D = fs.mkdtempSync(path.join(os.tmpdir(), 'yeux-')); const edition = path.
 const textesLus = new Map(); const lire = (f) => { if (!textesLus.has(f)) textesLus.set(f, fs.readFileSync(path.join(sortie, f), 'utf8')); return textesLus.get(f); }; const tous = (d = sortie) => fs.readdirSync(d, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => path.relative(d, path.join(e.parentPath, e.name)).replaceAll('\\', '/')).sort();
 const sha = (x) => createHash('sha256').update(x).digest('hex');
 // Une copie des textes : ils peuvent changer pendant que ces essais tournent.
-const textes = path.join(D, 'textes'); const faire = (plus = {}) => construire({ edition, sortie, textes, fils: 2, essai: true, dire: () => {}, ...plus });
+const textes = path.join(D, 'textes'); const faire = (plus = {}) => construire({ edition, sortie, textes, partage: path.join(D, 'partage'), fils: 2, essai: true, dire: () => {}, ...plus });
 const attr = (s, re) => [...s.matchAll(re)].map((m) => m[1]);
 const page = (u) => pages.get(u).s;
 
 before(async () => {
   fs.cpSync(new URL('../site/textes', import.meta.url), textes, { recursive: true }); fabriquer(edition, { leger: true });
   fs.writeFileSync(path.join(edition, 'mesures.json'), JSON.stringify({ medias_minimum: 5, justesse: 97.7, telephone_hebergeur: '+1 000 000 0000' }));
+  for (const l of LANGUES) { fs.mkdirSync(path.join(D, 'partage', l), { recursive: true }); for (const k of ['FR', 'aujourdhui', 'sujets']) fs.writeFileSync(path.join(D, 'partage', l, `${k}.jpg`), `${l} ${k}`); }
   bilan = await faire(); noms = tous(); for (const p of bilan.pages) pages.set(p.u, { ...p, s: lire(p.f) });
 });
 after(() => fs.rmSync(D, { recursive: true, force: true }));
@@ -34,7 +36,7 @@ after(() => fs.rmSync(D, { recursive: true, force: true }));
 test('toutes les pages sont là, dans les six langues, sous dix mille fichiers', () => {
   assert.ok(bilan.pages.length >= 220 * 3 * 6 + 6 * 14 && bilan.fichiers < 10_000, `${bilan.pages.length} pages, ${bilan.fichiers} fichiers`); assert.equal(noms.length, bilan.fichiers);
   const par = (l) => bilan.pages.filter((p) => p.u.startsWith(`/${l}/`)).length; for (const l of LANGUES) assert.equal(par(l), par('fr'), l);
-  for (const f of ['index.html', '404.html', 'robot.html', 'robots.txt', 'llms.txt', '.well-known/security.txt', 'plan.xml', 'hors-ligne.js', 'apple-touch-icon.png', 'partage.png', '_headers', ...LANGUES.map((l) => `${l}/404.html`)]) assert.ok(fs.existsSync(path.join(sortie, f)), f);
+  for (const f of ['index.html', '404.html', 'robot.html', 'robots.txt', 'llms.txt', '.well-known/security.txt', 'plan.xml', 'hors-ligne.js', 'apple-touch-icon.png', 'favicon.ico', 'logo.png', 'partage.png', '_headers', ...LANGUES.map((l) => `${l}/404.html`)]) assert.ok(fs.existsSync(path.join(sortie, f)), f);
   assert.ok(preparer(sortie).fichiers.size >= bilan.fichiers - 1, 'l’envoi accepte ce dossier');
 });
 
@@ -65,14 +67,51 @@ test('hors des moteurs : les pays trop pauvres, les réglages, les mentions, les
   const plan = LANGUES.flatMap((l) => attr(lire(`plan-${l}.xml`), /<loc>https:\/\/195-eyes\.com([^<]+)<\/loc>/g)); assert.deepEqual(plan.sort(), [...pages.values()].filter((p) => p.indexer && p.u !== '/').map((p) => p.u).sort());
 });
 
+test('l’image de partage : celle du pays, sinon de l’onglet, sinon du site ; et elle existe', () => {
+  const image = (u) => attr(page(u), /<meta property="og:image" content="([^"]+)"/g)[0].slice(SITE.length + 1);
+  for (const [u, f] of [['/fr/france', 'p/fr/FR.jpg'], ['/ar/countries/france', 'p/ar/FR.jpg'], ['/fr/', 'p/fr/aujourdhui.jpg'], ['/de/methode', 'p/de/aujourdhui.jpg'], ['/ar/topics', 'p/ar/sujets.jpg'], ['/fr/passe-inapercu/france', 'partage.png'], ['/fr/allemagne', 'partage.png']]) assert.equal(image(u), f, u);
+  for (const u of pages.keys()) assert.ok(noms.includes(image(u)), `${u} : ${image(u)}`);
+  const sujets = [...pages.keys()].filter((u) => u.startsWith('/ar/topics/')); assert.ok(sujets.length); for (const u of sujets) assert.equal(image(u), 'p/ar/sujets.jpg', u);
+  assert.equal(lire('p/ar/FR.jpg'), 'ar FR');
+});
+
+// La seule adresse « data: » permise dans une page : notre icône, au signe près.
+const ICONE = `data:image/svg+xml,${fs.readFileSync('site/peau-gouache/icones/icone.svg', 'utf8').trim().replace(/["#%<>]/g, encodeURIComponent)}`;
+test('l’icône : un vrai fichier à l’accueil, pour les moteurs ; ailleurs, elle tient dans la page', () => {
+  const icone = (f) => /<link rel="icon" type="image\/svg\+xml" href="([^"]+)">/.exec(lire(f))[1];
+  for (const f of ['index.html', 'fr/index.html']) assert.match(icone(f), /^\/x\/icone\.[0-9a-f]+\.svg$/, f);
+  for (const f of ['fr/donnees.html', 'ar/topics.html']) assert.equal(icone(f), ICONE, f);
+});
+
 test('la politique de contenu : chaque script court a son empreinte, rien d’autre n’est permis', () => {
   const csp = lireEntetes(lire('_headers'))('/fr/')['content-security-policy']; const vus = new Set();
   for (const [u, { s }] of pages) {
     for (const [, a, c] of s.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)) { if (/ src="\/x\/[\w.-]+\.js"/.test(a)) assert.equal(c, '', u); else if (/ type="application\/(ld\+)?json"/.test(a)) JSON.parse(c); else { assert.equal(a, '', u); vus.add(empreinteCsp(c)); } }
     const balises = sansScripts(s); assert.ok(!/<style|<iframe|<object|<embed|<base|<form[^>]* action=/i.test(balises), u); assert.ok(![...balises.matchAll(/<[a-z][^<>]*>/g)].some(([b]) => / (?:style|on[a-z]+)=/.test(b.replace(/"[^"]*"/g, '""'))), `${u} : style ou geste dans une balise`);
-    for (const x of attr(balises, /<(?:img|script|link|source|image|use)\b[^>]*? (?:src|href)="([^"]+)"/g)) assert.ok(x.startsWith('/') || x.startsWith('#') || x.startsWith(SITE), `${u} : ${x}`);
+    for (const x of attr(balises, /<(?:img|script|link|source|image|use)\b[^>]*? (?:src|href)="([^"]+)"/g)) assert.ok(x.startsWith('/') || x.startsWith('#') || x.startsWith(SITE) || x === ICONE, `${u} : ${x}`);
   }
   for (const e of vus) assert.ok(csp.includes(e), e); assert.equal(vus.size, 6);
+});
+
+test('un lien mène toujours quelque part, même dans la page', () => {
+  for (const [u, { s }] of pages) {
+    const ids = new Set(attr(s, / id="([^"]+)"/g)); const liens = attr(sansScripts(s), / href="([^"]*)"/g);
+    assert.ok(!liens.includes(''), `${u} : un lien vide`); for (const x of liens) if (x.startsWith('#')) assert.ok(ids.has(x.slice(1)), `${u} : ${x}`);
+  }
+});
+
+test('« Passé inaperçu » : un œil ouvert parle du sujet, jamais du pays choisi', () => {
+  const mur = attr(page('/fr/passe-inapercu/allemagne'), /data-etat="ouvert"[^>]* title="([^"]+)"/g); assert.ok(mur.length >= 30);
+  for (const x of mur) assert.match(x, / en parle$/); for (const x of attr(page('/fr/allemagne'), /data-etat="ouvert"[^>]* title="([^"]+)"/g)) assert.match(x, / parle de l’Allemagne$/);
+});
+
+test('« Passé inaperçu » montre les mêmes sept pays dans les six langues', () => {
+  const sept = [...pages].filter(([u, { s }]) => u.split('/').length === 3 && s.includes('data-genre="inapercu"') && s.includes('data-mur="rang"')).map(([, { s }]) => attr(s, /<li data-etat="ferme" data-pays="([A-Z]{2})"/g).sort().join());
+  assert.ok(sept.length >= 2); assert.ok(sept[0].split(',').length === 7); assert.equal(new Set(sept).size, 1);
+  // Le premier événement s'appelle toujours « e1 » : le tirage change quand même chaque jour, et presque tous les pays y passent en un an.
+  const tous = Array.from({ length: 220 }, (_, i) => ({ code: `${String.fromCharCode(65 + Math.floor(i / 26))}${String.fromCharCode(65 + (i % 26))}` })); const fois = new Map();
+  for (let j = 0; j < 365; j++) { const r = tirer(`${new Date(Date.UTC(2027, 0, 1 + j)).toISOString().slice(0, 10)} e1`, tous); assert.equal(r.length, 7); for (const { code } of r) fois.set(code, (fois.get(code) ?? 0) + 1); }
+  assert.ok(fois.size >= 215, `${fois.size} pays tirés`); assert.ok(Math.max(...fois.values()) <= 30, 'un pays revient trop souvent');
 });
 
 test('un titre hostile ne sort jamais de son texte', () => {
@@ -83,6 +122,7 @@ test('un titre hostile ne sort jamais de son texte', () => {
 test('le silence électoral : le titre n’est nulle part ; celui de plus tard est caché, sans script il le reste', () => {
   for (const f of noms) if (/\.(html|xml|json|csv|txt|js)$/.test(f)) assert.ok(!lire(f).includes(TITRE_TU), f);
   assert.match(page('/fr/france'), /data-tu="2026-12-31T19:00:00\.000Z">Jusqu’au 31 décembre 2026 à 20:00, heure de Paris/);
+  for (const u of ['/fr/bresil', '/fr/comparer']) assert.match(page(u), /data-prevu="2027-01-02T09:00Z\/2027-01-04T09:00Z" hidden>Jusqu’au 4 janvier 2027 à 10:00, heure de Paris/, `${u} : la phrase du silence à venir`);
   const b = page('/fr/bresil'); const i = b.indexOf(TITRE_PLUS_TARD); assert.ok(i > 0); assert.match(b.slice(b.lastIndexOf('<article', i), i), /^<article class="titre" data-titre="\w+" data-code="[A-Z]{2}" hidden data-silence="2027-01-02T09:00Z\/2027-01-04T09:00Z">/);
   for (const l of LANGUES) for (const f of noms.filter((x) => x.startsWith(`${l}/flux/`))) assert.ok(!lire(f).includes(TITRE_PLUS_TARD), `${l} ${f}`);
 });

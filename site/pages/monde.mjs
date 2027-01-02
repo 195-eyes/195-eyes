@@ -1,8 +1,9 @@
 // Les pages qui ne dépendent d'aucun pays : l'accueil d'une langue, les sujets, « Comparer », la liste des pays, les données.
+import { createHash } from 'node:crypto';
 import { LANGUES, SITE } from '../adresses.mjs';
 import { reponse } from '../commun/sujet.js';
 import { plier } from '../commun/titre.js';
-import { cadre, compter, formes, montrer, nomPays, titre, unParPays } from './cadre.mjs';
+import { EDITEUR, cadre, compter, formes, montrer, nomPays, titre, unParPays } from './cadre.mjs';
 import { phraser, riche, valeurs } from './ecrites.mjs';
 import { changement, evenement, mur, regardes } from './pays.mjs';
 
@@ -15,7 +16,7 @@ const parNom = (site, l, genre = 'aujourdhui') => site.pays.map((p) => ({ code: 
 // La racine ne dépend d'aucune langue : un robot y trouve les six portes.
 export const racine = (site) => ({
   l: 'en', sens: 'ltr', genre: 'racine', u: '/', titre: '195 Eyes', description: site.paroles.en('commun.slogan'), indexer: true, heure: site.heure, nLus: Object.keys(site.lus).length, canonique: `${SITE}/`, parDefaut: `${SITE}/`, onglets: [], moi: null,
-  langues: LANGUES.map((l) => ({ l, u: site.adresse('aujourdhui', l) })), donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: LANGUES }],
+  langues: LANGUES.map((l) => ({ l, u: site.adresse('aujourdhui', l) })), donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: LANGUES, publisher: EDITEUR }],
   portes: LANGUES.map((l) => ({ l, sens: l === 'ar' ? 'rtl' : 'ltr', nom: site.paroles[l]('commun.langue'), slogan: site.paroles[l]('commun.slogan'), u: site.adresse('aujourdhui', l) })), corps: {},
 });
 
@@ -23,7 +24,7 @@ export function accueil(site, l) {
   const t = site.paroles[l];
   return cadre(site, l, 'aujourdhui', {
     seo: 'aujourdhui', vars: { lus: Object.keys(site.lus).length },
-    donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: l, description: t('commun.slogan') }],
+    donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: l, description: t('commun.slogan'), publisher: EDITEUR }],
     corps: {
       accueil: true, enCours: site.enCours, regardes: regardes(site, l, 12), sujets: duJour(site, l), pays: parNom(site, l),
       // Ici, un œil ouvert veut dire : ailleurs, on parle de ce pays. Un pays encore en vérification n'a pas un œil fermé, il attend.
@@ -41,7 +42,7 @@ const ouvertsSujet = (site, q) => Object.fromEntries(site.sujets[q].pays.map(([c
 
 export function sujets(site, l) {
   const t = site.paroles[l];
-  return cadre(site, l, 'sujets', { seo: 'sujets', fil: [{ nom: t('commun.onglets.sujets'), u: site.adresse('sujets', l) }], corps: { sujets: duJour(site, l), muets: muets(site, l), mur: mur(site, l, {}) } });
+  return cadre(site, l, 'sujets', { seo: 'sujets', fil: [{ nom: t('commun.onglets.sujets'), u: site.adresse('sujets', l) }], corps: { sujets: duJour(site, l), muets: muets(site, l), mur: mur(site, l, {}), premier: (() => { const [x] = duJour(site, l); const q = x && Object.keys(site.sujets).find((k) => site.adresse('sujet', l, k) === x.u); return q && { ...x, mur: mur(site, l, ouvertsSujet(site, q)) }; })() } });
 }
 
 export function sujet(site, l, q) {
@@ -71,11 +72,15 @@ export function comparer(site, l) {
 }
 
 // Sans pays choisi : les événements dont on parle dans au moins trente pays, et quelles presses les ont presque manqués.
+// Sept pays parmi cent : un tirage que le jour et le rang de l'événement décident, le même dans les six langues. Rangés par nom, les mêmes
+// reviendraient toujours ; et le rang seul (« e1 ») donnerait chaque jour la même liste.
+const SEPT = 7; const sort = (k, c) => createHash('sha256').update(`${k} ${c}`).digest('hex');
+export const tirer = (k, xs) => { const gardes = new Set(xs.map((x) => x.code).sort((a, b) => (sort(k, a) < sort(k, b) ? -1 : 1)).slice(0, SEPT)); return xs.filter((x) => gardes.has(x.code)); };
 export function inapercuMonde(site, l) {
   const t = site.paroles[l]; const manque = {};
   for (const [c, v] of Object.entries(site.vues)) if (Array.isArray(v.inapercu)) for (const x of v.inapercu) (manque[x.evenement] ??= []).push(c);
   const liste = Object.entries(manque).map(([k, cs]) => { const e = evenement(site, l, k); return e && { ...e, compte: compter(t, 'pays', e.n), manque: cs.map((c) => ({ code: c, nom: nomPays(site, l, c), u: site.adresse('inapercu', l, c) })).sort((a, b) => t.collation.compare(a.nom, b.nom)) }; })
-    .filter(Boolean).sort((a, b) => b.n - a.n || (a.code < b.code ? -1 : 1)).slice(0, 10);
+    .filter(Boolean).map((e) => ({ ...e, sept: tirer(`${site.heure.slice(0, 10)} ${e.code}`, e.manque) })).sort((a, b) => b.n - a.n || (a.code < b.code ? -1 : 1)).slice(0, 10);
   return cadre(site, l, 'inapercu', { seo: 'inapercu', fil: [{ nom: t('commun.onglets.inapercu'), u: site.adresse('inapercu', l) }], corps: { monde: true, liste, pays: parNom(site, l, 'inapercu') } });
 }
 

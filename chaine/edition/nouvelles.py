@@ -48,6 +48,7 @@ EVENEMENTS = 60  # au plus
 LARGE = 0.40
 MEDIAS, ARTICLES = 5, 100  # assez lu dans un pays pour parler d'une absence
 MUET = 0.001     # la part de ses articles qui peut y ressembler de loin, au plus
+RARE = 0.005     # un lieu nommé dans moins d'un article sur deux cents : tout titre qui le nomme est à relire, quel que soit son sujet
 RELUS = 8        # et pas plus de titres que le grand modèle n'en relira : un titre ressemblant que personne n'a relu est un doute
 ENTENDUS = 0.6   # il faut aussi que nous reconnaissions, dans sa presse, la plupart des grands événements : sinon, c'est peut-être nous qui sommes sourds
 GARDES = ("u", "s", "de", "r", "l", "ti", "t", "k", "e")
@@ -160,19 +161,25 @@ def les_evenements(articles: list[dict], v: numpy.ndarray, fin: datetime.datetim
     retenus = sorted(retenus, key=lambda x: (-len(x[0]), -len(x[1]), x[1][0]))[:EVENEMENTS]
     assez = [p for p in sorted(medias) if len(medias[p]) >= MEDIAS and lus[p] >= ARTICLES and p not in sourds] if sourds is not None else []
     de = numpy.array([a["de"] for a in articles])
-    loin, notes, ne, a_relire = {}, {}, {}, {}  # pour chaque événement, combien d'articles de chaque pays y ressemblent, même de loin
+    nommes_partout = collections.Counter(p for a in articles for p in a.get("p") or ())
+    loin, entendus, notes, ne, a_relire = {}, {}, {}, {}, {}  # pour chaque événement, combien d'articles de chaque pays y ressemblent, même de loin
     for n, (pays, g) in enumerate(retenus):
         notes[n] = v @ centre(v, g, articles)
         proches = notes[n] >= LARGE
         proches[g] = True
+        entendus[n] = proches.copy()
         if len(pays) >= PARTOUT:  # le même sujet et le même lieu : à relire aussi, même si le modèle n'y voit pas de ressemblance
             quoi, ou = set(souvent(g, articles, "k")), set(souvent(g, articles, "p"))
             proches[[i for i, a in enumerate(articles) if not quoi.isdisjoint(a.get("k") or ()) and not ou.isdisjoint(a.get("p") or ())]] = True
+            entendus[n] = proches.copy()  # un titre qui n'a que le lieu en commun ne prouve pas que nous entendons cette presse
+            rares = {p for p in ou if nommes_partout[p] < RARE * len(articles)}
+            proches[[i for i, a in enumerate(articles) if not rares.isdisjoint(a.get("p") or ())]] = True
         a_relire[n] = numpy.flatnonzero(proches)
         loin[n] = collections.Counter(de[proches].tolist())
+        entendus[n] = set(de[entendus[n]].tolist())
         ne[n] = min(articles[i]["t"] for i in (*g, *numpy.flatnonzero(notes[n] >= evenements.CENTRE).tolist()))
     grands = [n for n, (pays, _) in enumerate(retenus) if len(pays) >= PARTOUT]
-    assez = [p for p in assez if sum(loin[n][p] > 0 for n in grands) >= ENTENDUS * len(grands)]
+    assez = [p for p in assez if sum(p in entendus[n] for n in grands) >= ENTENDUS * len(grands)]
 
     def relus(p: str, proches: numpy.ndarray, note: numpy.ndarray) -> list[dict]:
         """Tous les titres de ce pays qui peuvent en parler, et trois au moins, les plus ressemblants d'abord."""

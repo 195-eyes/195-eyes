@@ -374,9 +374,11 @@ jobs:
           python3 chaine/edition/passage.py ouvrir . etat.clos
           # Les réponses de personnes nommées : elles ne vivent pas dans le dépôt, qui garde tout pour toujours.
           if [ -n "$REPONSES" ]; then printf '%s' "$REPONSES" > referentiel/reponses.json; fi
-          node site/construire.mjs travail/edition sortie --fils 4 --comptages donnees/comptages
+          bash scripts/partage.sh images
+          if [ -d images ]; then set -- --partage images; else set --; fi
+          node site/construire.mjs travail/edition sortie --fils 4 --comptages donnees/comptages "$@"
           # Le même site sans ses titres, gardé en réserve : l'horloge le met en ligne si plus rien ne se met à jour pendant six jours.
-          case "$HEURE" in *T00:*|*T12:*) node site/construire.mjs travail/edition endormi --fils 4 --comptages donnees/comptages --sommeil;; esac
+          case "$HEURE" in *T00:*|*T12:*) node site/construire.mjs travail/edition endormi --fils 4 --comptages donnees/comptages --sommeil "$@";; esac
           rm -rf travail
       - name: Ni secret, ni mot interdit
         env:

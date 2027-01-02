@@ -7,10 +7,18 @@ export const ENLIGNE = ['debut', 'tot', 'suite', 'silence', 'racine', 'accueil']
 const MODULES = { sujets: 'sujets', choix: 'choix', donnees: 'donnees' };
 const PAYS_D_ABORD = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', pt: 'pt_BR', ar: 'ar_AR', de: 'de_DE' };
 
+// L'image qu'un réseau montre avec un lien : celle du pays, sinon celle de l'onglet, sinon celle du site. `marque/LISEZ-MOI.md` dit d'où elles viennent.
+const ONGLET = { sujets: 'sujets', sujet: 'sujets', comparer: 'comparer', inapercu: 'inapercu', pays: 'pays', donnees: 'donnees' };
+function partage(v, communs) {
+  const f = `p/${v.l}/${v.code && !['inapercu', 'sujet'].includes(v.genre) ? v.code : ONGLET[v.genre] ?? 'aujourdhui'}.jpg`;
+  return `${SITE}/${communs.partages.includes(f) ? f : 'partage.png'}`;
+}
+
 // `communs` : les fichiers communs et leurs empreintes ; `enligne` : les scripts courts ; `depart` : ce que la racine et l'accueil savent des pays.
 export function page(v, t, peau, { communs, enligne, depart }) {
   const { base, manifeste } = communs.langues[v.l]; const racine = v.genre === 'racine'; const accueil = v.genre === 'aujourdhui' && !v.code;
   const script = (nom) => html`<script>${duDepot(enligne[nom])}</script>`;
+  // Les moteurs veulent un vrai fichier d'icône, et le lisent à l'accueil ; ailleurs, l'icône tient dans la page, et c'est un fichier de moins à attendre.
   // La page se montre sans attendre la base ; sauf « Mes choix », que la base écrit presque en entier.
   const js = racine ? [] : [base, ...(MODULES[v.genre] ? [communs[MODULES[v.genre]]] : [])];
   // Un pays n'a sa page dans les moteurs que dans les six langues à la fois : les liens entre langues ne mènent jamais à une page cachée.
@@ -34,11 +42,11 @@ ${!racine && peau.precharger(v.l).map((p) => html`<link rel="preload" as="font" 
 <link rel="stylesheet" href="${communs.css}">
 ${script('debut')}
 ${js.map((u) => html`<script type="module"${v.genre === 'choix' && html` blocking="render"`} src="${u}"></script>`)}
-<link rel="icon" type="image/svg+xml" href="${communs.icones['icone.svg']}">
+<link rel="icon" type="image/svg+xml" href="${racine || accueil ? communs.icones['icone.svg'] : communs.icone}">
 ${v.genre === 'aujourdhui' && html`<link rel="manifest" href="${manifeste}">`}
 <meta name="theme-color" content="${peau.couleur}">
 <meta property="og:site_name" content="195 Eyes"><meta property="og:type" content="website"><meta property="og:title" content="${v.titre}">${v.description && html`<meta property="og:description" content="${v.description}">`}
-<meta property="og:url" content="${v.canonique}"><meta property="og:locale" content="${PAYS_D_ABORD[v.l]}"><meta property="og:image" content="${SITE}/partage.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="${v.canonique}"><meta property="og:locale" content="${PAYS_D_ABORD[v.l]}"><meta property="og:image" content="${partage(v, communs)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${v.titre}"><meta name="twitter:card" content="summary_large_image">
 ${v.indexer && v.donnees.map((d) => html`<script type="application/ld+json">${json(d)}</script>`)}
 </head>
 <body data-genre="${v.genre}" data-edition="${v.heure}" data-lus="${v.nLus}"${v.moi && html` data-moi="${v.moi}"`}${v.auMoins && html` data-au-moins`}>

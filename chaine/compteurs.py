@@ -47,7 +47,7 @@ def appels(reponse: dict) -> int:
 
 
 def bilan(lus: dict[str, float | None], avant: dict) -> dict:
-    """Un compteur illisible ne change rien : ni alarme, ni feu vert."""
+    """Un compteur illisible ne compte pas ; si aucun ne se lit, rien ne change. Sinon une panne de compteur garderait la version sobre pour toujours."""
     parts = {k: round(v / PARTS[k], 3) for k, v in lus.items() if v is not None}
     haut = max(parts.values(), default=None)
     sobre = avant.get("sobre", False) if haut is None else haut >= (NORMAL if avant.get("sobre") else SOBRE)
@@ -67,9 +67,12 @@ def principal() -> int:
                                               {"query": APPELS, "variables": {"c": os.environ["CLOUDFLARE_COMPTE"], "d": (maintenant - JOUR).strftime("%Y-%m-%dT%H:%M:%SZ")}})) or None
     except (OSError, ValueError, KeyError, TypeError, IndexError):
         print("::warning::appels calculés : non lus")
+    else:
+        if lus["appels calculés"] is None:
+            print("::warning::appels calculés : zéro, donc non lus ; cette clé ne voit sans doute pas l'horloge")
     r = bilan(lus, json.loads(f.read_text(encoding="utf-8")) if f.exists() else {})
     f.write_text(json.dumps({"le": maintenant.strftime("%Y-%m-%dT%H:%MZ")} | r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    print(" ; ".join(f"{k} : {v} ({r['parts'].get(k, 0):.0%} de notre part)" for k, v in r["lus"].items()), "; version sobre" if r["sobre"] else "")
+    print(" ; ".join(f"{k} : " + ("non lu" if v is None else f"{v} ({r['parts'][k]:.0%} de notre part)") for k, v in r["lus"].items()), "; version sobre" if r["sobre"] else "")
     return 0
 
 

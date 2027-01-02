@@ -81,9 +81,9 @@ def chaque_page(nav, l):
 
 
 def parcours(nav):
-    """Le même chemin dans les six langues et cinq largeurs, en touchant ce qu'un visiteur touche : changer de langue, « Plus » sous un titre, puis les six onglets."""
+    """Le même chemin dans les six langues et sept largeurs, en touchant ce qu'un visiteur touche : changer de langue, « Plus » sous un titre, puis les six onglets."""
     for langue, sens in (("fr", "ltr"), ("en", "ltr"), ("es", "ltr"), ("pt", "ltr"), ("ar", "rtl"), ("de", "ltr")):
-        for l in (320, 390, 768, 1280, 2560):
+        for l in (320, 360, 412, 768, 1280, 1920, 2560):
             c, g = ouvrir(nav, l, 844 if l < 800 else 900, langue={"ar": "ar-EG", "pt": "pt-BR"}.get(langue, f"{langue}-{langue.upper()}")); ici = f"{langue} {l}"; maux = []
 
             def juste(quoi):
@@ -206,6 +206,9 @@ def recherche(nav):
 
 def silence(nav):
     """Un titre dont l'heure vient se cache tout seul, partout où il est écrit, et se montre après."""
+    for u in ("/fr/comparer", "/fr/passe-inapercu", CAS["absent"]) if CHROMIUM else ():  # sur une machine lente, la page s'affiche avant la fin : ce qui se cache ne doit rien déplacer
+        c, g = ouvrir(nav, 1440, 900); c.new_cdp_session(g).send("Emulation.setCPUThrottlingRate", {"rate": 8}); g.goto(BASE + u, wait_until="networkidle"); d = g.evaluate("window.__decalage || 0")
+        dire(d <= 0.02, f"machine lente, {u} : rien ne bouge au chargement", str(d)); c.close()
     for jours, vu in ((0, True), (3, False), (5, True)):
         for u, texte in (("/fr/bresil", CAS["tard"]), ("/fr/comparer", CAS["tete"]), ("/fr/passe-inapercu", CAS["tete"]), (CAS["absent"], CAS["tete"])):
             c, g = ouvrir(nav, horloge=False); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + u, wait_until="load"); g.wait_for_timeout(200)

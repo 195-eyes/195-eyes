@@ -27,6 +27,8 @@ COMPTE, ATTEND, MONTRE = 0.998, 0.999, 1.0  # ce qui se garde d'un titre accept�
 SECOURS = 0.90  # et pour garder un titre que le petit refuse quand le second juge ne peut pas être plus sûr (editer.CERTAIN) : il compte, sans se montrer
 # Mesuré le 2 janvier 2027 sur six jours jamais ouverts, deux lecteurs séparés : 136 titres justes sur 141. Plus large, la règle ne tient pas :
 # un titre où le second juge hésitait et que le grand acceptait n'était juste que 56 fois sur 100.
+LIEU = 0.995  # la seconde chance d'un titre refusé qui nomme un lieu sans nommer son pays : le grand répond, avec ce que nos dossiers savent du lieu (lieux.py)
+# Mesuré le 2 janvier 2027 sur six jours de vrais titres, deux lecteurs séparés : 70 justes sur 71. Plus bas, la règle ne tient pas : un titre seulement compté grâce à elle n'était juste qu'environ sept fois sur dix.
 A_PART = 0.90  # pour le coin « à part », avec sa propre question (COIN)
 LETTRES = {"A": 2, "B": 1, "C": 0}
 CONSIGNE = """You label press headlines for a careful website that shows each country what the foreign press says about it. One question: is this article really about the given country?
@@ -89,10 +91,11 @@ def _pieges(pays: str, texte: str, tous: bool) -> str:
     return "; ".join(vus[:6 if tous else 4])[:420]
 
 
-def demande(pays: str, langue: str, texte: str, consigne: str = CONSIGNE, tous: bool = False) -> str:
-    """La consigne en tête, toujours la même : le modèle ne la relit pas à chaque titre. « tous » : les premiers pièges du dossier, présents ou non."""
+def demande(pays: str, langue: str, texte: str, consigne: str = CONSIGNE, tous: bool = False, lieu: str = "") -> str:
+    """La consigne en tête, toujours la même : le modèle ne la relit pas à chaque titre. « tous » : les premiers pièges du dossier, présents ou non.
+    « lieu » : ce que nos dossiers savent du lieu que le titre nomme."""
     nom, pieges = _noms()[pays], _pieges(pays, texte, tous)
-    return f"{consigne}\n\nCountry: {nom}\n" + (f"Known traps (in French): {pieges}\n" if pieges else "") + f"Headline ({langue}): {texte}\n\nIs this article really about {nom}? Answer A, B or C."
+    return f"{consigne}\n\nCountry: {nom}\n" + (f"Known traps (in French): {pieges}\n" if pieges else "") + (f"From our gazetteer of {nom}: {lieu}\n" if lieu else "") + f"Headline ({langue}): {texte}\n\nIs this article really about {nom}? Answer A, B or C."
 
 
 def lire(chances: list[dict]) -> tuple[float, float] | None:

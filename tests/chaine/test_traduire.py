@@ -13,6 +13,7 @@ from unittest import mock
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "chaine"))
 from traduction import sens, traduire  # noqa: E402
 from tri import juge1, juge3, prive  # noqa: E402
+from tri.lieux import Lieux  # noqa: E402
 
 BON = {"en": "Portugal opens a new hospital in Faro", "fr": "Le Portugal ouvre un nouvel hôpital à Faro", "es": "Portugal abre un nuevo hospital en Faro",
        "de": "Portugal eröffnet ein neues Krankenhaus in Faro", "ar": "البرتغال تفتتح مستشفى جديدا في فارو"}
@@ -178,6 +179,45 @@ class Traduire(unittest.TestCase):
             with self.subTest(f"{grand} {haut}"):
                 r = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": .1}), [ARTICLE | {"pour": ["PT"], "net": ["PT"], "certain": ["PT"]} | ({"haut": ["PT"]} if haut else {})])
                 self.assertEqual((r[0].get("v", {}).get("PT"), r[0]["t"]), (v, {}))
+
+    def test_un_lieu_sans_son_pays_a_une_seconde_chance(self):
+        """« Faro = a city » : un modèle refuse faute de connaître le lieu. Le grand répond une seconde fois, avec plus d'exigence. Ce qui était accepté ne bouge pas."""
+        oui, non, oubli = (.95, .99), (.1, .99), (.95, .3)
+        for (petit, grand), sait, net, v, demandes in ((non, .995, 1, juge3.MONTRE, 1), (oubli, .995, 1, juge3.MONTRE, 1), (non, .994, 1, 0.0, 1), (oubli, .2, 1, .3, 1),
+                                                       (non, 1.0, 0, 0.0, 0), (non, None, 1, None, 1), (oubli, None, 1, .3, 1), (oui, .1, 1, juge3.MONTRE, 0)):
+            with self.subTest(f"{petit} {grand} {sait} {net}"):
+                lus = []
+
+                class Grand(Faux):
+                    def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False, lieu="", lus=lus, sait=sait, grand=grand):
+                        if lieu:
+                            lus.append((pays, lieu, consigne == juge3.RETENUE))
+                            return None if sait is None else (sait, 0.0)
+                        return (grand, 0.0)
+                r = self.verser(Grand(BON), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"], "net": ["PT"] * net, "lieux": {"PT": "faro = a city"}}])[0]
+                self.assertEqual((r.get("v", {}).get("PT"), lus, bool(r["t"])), (v, [("PT", "faro = a city", True)] * demandes, v == juge3.MONTRE))
+                self.assertEqual(r.get("e"), {"PT": petit} if v is None else None)  # le petit n'est pas redemandé la fois d'après
+
+    def test_un_doute_du_premier_juge_ne_laisse_pas_de_seconde_chance(self):
+        """Le pays est vu, sans être nommé, et le lieu peut en être un autre : rien n'est dit au grand."""
+        for titre, pays in (("St John's Wood residents oppose tube station redevelopment", "AG"), ("Vienna sausages recalled across US over contamination fears", "AT")):
+            a = next(a for a in self.juge.juger(titre, "", "en") if a.pays == pays)
+            self.assertEqual((bool(a.doutes), Lieux(self.juge)(titre, "", "en", pays)), (True, ""), titre)
+
+    def test_un_lieu_au_double_sens_ne_se_dit_pas(self):
+        voir = Lieux(self.juge)
+        for titre, l, pays, dit in (("Steam Packet Inn in Totnes reopens after fire", "en", "IM", False), ("Steam Packet ferries cancelled for third day as storm cuts off island", "en", "IM", True),
+                                    ("Basel IV dwingt banken tot hogere buffers", "nl", "CH", False), ("Brand in Basel legt tramverkeer plat", "nl", "CH", True),
+                                    ("Pitons, cirques and remparts of Reunion Island reopen to hikers", "en", "LC", False), ("Landslide below the Pitons cuts off Soufriere, forcing hundreds from homes", "en", "LC", True)):
+            self.assertEqual(bool(voir(titre, "", l, pays)), dit, titre)
+
+    def test_ce_que_le_dossier_sait_du_lieu(self):
+        self.assertIn("\nFrom our gazetteer of Portugal: faro = a city\nHeadline (en): Faro", juge3.demande("PT", "en", "Faro shuts its port", juge3.RETENUE, lieu="faro = a city"))
+        self.assertNotIn("gazetteer", juge3.demande("PT", "en", "Faro shuts its port"))
+        voir = Lieux(self.juge)
+        self.assertEqual(voir("Kinshasa rappelle son ambassadeur à Kigali", "", "fr", "RW"), "kigali = the capital")
+        for titre, l, pays in (("Le Rwanda ferme l'aéroport de Kigali", "fr", "RW"), ("Un pont ferme", "fr", "RW"), ("Georgia lawmakers approve a map in Atlanta", "en", "GE"), ("Kosova hap një spital të ri", "sq", "XK")):
+            self.assertEqual(voir(titre, "", l, pays), "", titre)
 
     def test_un_titre_deja_sur_pour_un_pays_se_traduit_sans_attendre_l_autre(self):
         r, = self.verser(Faux(BON, votes={"PT": None}), Faux(BON, votes={"PT": .95}), [ARTICLE | {"pour": ["PT"], "net": ["PT"], "sur": 1}])

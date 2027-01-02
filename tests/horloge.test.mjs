@@ -23,6 +23,13 @@ test('une mise à jour en route est laissée tranquille, sauf si elle ne finit p
   assert.deepEqual(gestes({ courses: [course(3, { status: 'queued', conclusion: null })] }), ['arreter']);
 });
 
+test('au bord du rythme : 2 h 50 suffisent pour lancer, et ne suffisent pas pour arrêter', () => {
+  const ilya = (minutes, plus) => gestes({ courses: [course(minutes / 60, plus)] });
+  assert.deepEqual([ilya(169), ilya(170)], [[], ['lancer']]);
+  const enRoute = { status: 'in_progress', conclusion: null };
+  assert.deepEqual([ilya(170, enRoute), ilya(171, enRoute)], [[], ['arreter']]);
+});
+
 test('GitHub coupe les départs après soixante jours calmes : on rallume', () => assert.deepEqual(gestes({ etat: 'disabled_inactivity', courses: [course(4)] }), ['rallumer', 'lancer']));
 
 test('coupé à la main, ou GitHub qui répond à moitié : on ne lance rien', () => { for (const etat of ['disabled_manually', undefined]) assert.deepEqual(gestes({ etat, courses: [] }), []); });
@@ -51,6 +58,23 @@ test('les titres ne s’effacent pas : un message par jour, même si le site ne 
     for (let t = T + 7 * 24 * H; t < T + 11 * 24 * H; t += PERIODE) for (const g of decider({ maintenant: t, etat: 'active', courses: [{ ...course(0), created_at: iso(t) }, { ...course(0), updated_at: iso(T) }].map((c, i) => (i ? c : { ...c, conclusion: 'failure', run_attempt: 3 })), ...site })) if (g.quoi === 'titres') { n++; jours.add(Math.floor((t - T) / (24 * H))); }
     assert.equal(n, 4); assert.equal(jours.size, 4);
   }
+});
+
+test('chaque panne a son message', () => {
+  assert.match(message(T).subject, /ne se met plus à jour/); assert.match(message(T, 'titres').subject, /titres trop vieux/);
+});
+
+test('un e-mail qui ne part pas se tente trois fois, pas une de plus', async () => {
+  const vrai = globalThis.fetch;
+  globalThis.fetch = async (url) => (url.endsWith('etat.json') ? Response.json({ heure: iso(T - 9.2 * H) }) : new Response('non', { status: 503 }));
+  try {
+    for (const [pannes, essais] of [[0, 1], [2, 3], [9, 3]]) {
+      let n = 0;
+      const COURRIER = { send: async () => { n += 1; if (n <= pannes) throw new Error('boîte fermée'); } };
+      await horloge.scheduled({ scheduledTime: T }, { SITE: 'https://essai.test', DESTINATAIRE: 'quelqu-un@exemple.test', COURRIER }).catch(() => {});
+      assert.equal(n, essais);
+    }
+  } finally { globalThis.fetch = vrai; }
 });
 
 test('le message est simple et ne montre rien de privé', () => {

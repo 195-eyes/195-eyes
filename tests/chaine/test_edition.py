@@ -142,6 +142,16 @@ class Vingt4Heures(unittest.TestCase):
         f.vus = {}  # un état écrit avant cette règle
         self.assertEqual(f.ajouter([a("m.a1.de/pont-ferme")], {}), 0)
 
+    def test_le_lieu_part_avec_la_question(self):
+        """Seulement pour le pays que le titre ne nomme pas, et seulement si une question se pose encore."""
+        f = fenetre(([article(n, s, titre=f"Le ministre ferme le pont de la ville {fin}") for n, (s, fin) in enumerate((("a1.de", "haut"), ("a2.de", "1")))], OUI))
+        dit = lambda titre, resume, langue, pays: f"{pays} {langue}" if titre.endswith("1") else ""  # noqa: E731
+        lignes = editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f), lieux=dit)
+        self.assertEqual({(x["titre"][-1], json.dumps(x.get("lieux"))) for x in lignes}, {("t", "null"), ("1", '{"FR": "FR de"}')})
+        vus = []
+        editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f), resumes={a["u"]: "Un résumé" for a in f.articles.values()}, lieux=lambda titre, resume, langue, pays: vus.append(resume) or "")
+        self.assertEqual({*vus}, {"Un résumé"})  # sans lui, un pays nommé plus bas passerait pour absent
+
     def test_un_titre_retire_ne_revient_pas_sous_une_autre_adresse(self):
         with mock.patch.object(editer, "retraits", return_value=frozenset({editer.identite({"u": "https://www.a1.de/pont-ferme"})})):
             for u in ("https://www.a1.de/pont-ferme", "https://a1.de/pont-ferme/", "https://cdn.a1.de/pont-ferme", "https://m.a1.de/pont-ferme?source=accueil"):
@@ -329,6 +339,54 @@ class ATraduire(unittest.TestCase):
         f.recevoir([{"id": i, "v": {"FR": 1.0}, "q": 1, "t": {}, "r": {}}])
         parlent, part = editer.regards(f, {})
         self.assertNotIn(i, [x["id"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))])
+
+    def test_un_melange_n_est_pas_un_evenement(self):
+        """Trois pays d'accord au moins, tête comprise, et la moitié de ceux qui ont répondu. Sinon ce n'était pas un seul événement."""
+        xs = [article(1, f"a1.{l}") for l in ("de", "fr", "jp", "br", "es", "it", "pl")]
+        for oui, non, garde in ((3, 0, 3), (2, 0, 0), (2, 1, 0), (3, 3, 3), (3, 4, 0), (4, 3, 4)):
+            f = fenetre((xs, OUI))
+            f.memes[f"{editer.identite(xs[0])} {editer.FAIT}"] = 1.0
+            for n, a in enumerate(xs[1:oui + non], 1):  # les autres n'ont pas encore de réponse
+                f.memes[f"{editer.identite(a)} {editer.identite(xs[0])}"] = 1.0 if n < oui else 0.0
+            with self.subTest(f"{oui} oui, {non} non"):
+                self.assertEqual(len(editer.accords(f, {"montrer": xs})), garde)
+        f.memes[f"{editer.identite(xs[0])} {editer.FAIT}"] = 0.0
+        self.assertEqual(editer.accords(f, {"montrer": xs[:1]}), [])
+
+    def test_un_titre_sorti_de_la_fenetre_ne_laisse_rien(self):
+        """Vingt-quatre heures après, ses réponses et ses traductions partent avec lui ; celles des autres restent."""
+        vieux, neuf = article(1, "a1.de", heure="2026-12-30T08:00Z"), article(2, "a1.de")
+        f = fenetre(([vieux, neuf], OUI))
+        for a in (vieux, neuf):
+            i = editer.identite(a)
+            f.traductions[i], f.prives[i] = {"t": {}, "r": {}}, 0
+            for d in (f.tiers, f.cotes, f.petits):
+                d[f"{i} FR"] = 1.0
+        f.vieillir(datetime.datetime(2026, 12, 31, 9))
+        i = editer.identite(neuf)
+        self.assertEqual([*map(list, (f.articles, f.traductions, f.prives, f.tiers, f.cotes, f.petits))], [[neuf["u"]], [i], [i]] + [[f"{i} FR"]] * 3)
+
+    def test_des_medias_differents_si_possible(self):
+        """Le deuxième titre d'un même média passe après le premier de chaque autre, même s'il est plus repris."""
+        xs = [article("x", "a1.de"), article("y", "a1.de"), article("z", "a2.de")]
+        reprises = {xs[0]["u"]: (1, 9), xs[1]["u"]: (2, 8), xs[2]["u"]: (3, 1)}
+        f = fenetre((xs, OUI))
+        self.assertEqual([a["u"] for a in editer.ranger_titres(list(f.articles.values()), "FR", reprises)], [xs[0]["u"], xs[2]["u"], xs[1]["u"]])
+
+    def test_seules_les_langues_reussies_se_montrent(self):
+        """Le fichier du dépôt décide : 52 langues. Une langue qui n'y est pas se compte, sans se montrer."""
+        sures = editer.langues_sures()
+        self.assertTrue({"fr", "en", "es", "pt", "ar", "de", "zh", "ru"} <= sures and len(sures) >= 50)
+        self.assertEqual([editer.court(article(1, "a1.de", l=l)) for l in ("de", "xx")], [True, False])
+
+    def test_au_bord_des_seuils(self):
+        """La sûreté exacte demandée au second juge, sans doute puis avec un doute du premier, et un cran plus haut. Les changer demande un nouvel examen."""
+        for cran, sans, avec in ((0, .93, .95), (1, .95, .965), (2, .96, .97), (3, .965, .975)):
+            for sur, seuil in ((1, sans), (0, avec)):
+                with self.subTest(f"{cran} {sur}"):
+                    self.assertEqual([editer.est_oui({"p": {"FR": (sur, x, 0)}}, "FR", cran) for x in (seuil, seuil - .001)], [True, False])
+        self.assertEqual([editer.est_net({"p": {"FR": (1, x, 0)}}, "FR") for x in (.965, .964)], [True, False])
+        self.assertEqual([editer.est_a_part({"p": {"FR": (1, 0, x)}}, "FR") for x in (.96, .959)], [True, False])
 
     def test_le_second_juge_tres_sur_passe_devant(self):
         """Son titre vient le premier, et la ligne dit que l'accord du petit modèle suffira ; une personne déjà lue ne l'est pas deux fois."""
@@ -843,7 +901,7 @@ class Silence(unittest.TestCase):
         self.addCleanup(p.stop)
 
     def test_l_heure_de_paris(self):
-        for jour, heure, attendu in (((2027, 4, 11), 20, "2027-04-11T18:00Z"), ((2027, 1, 10), 20, "2027-01-10T19:00Z"), ((2027, 3, 28), 20, "2027-03-28T18:00Z"), ((2027, 3, 28), 0, "2027-03-27T23:00Z"), ((2027, 10, 31), 20, "2027-10-31T19:00Z"), ((2027, 10, 31), 0, "2027-10-30T22:00Z")):
+        for jour, heure, attendu in (((2027, 4, 11), 20, "2027-04-11T18:00Z"), ((2027, 1, 10), 20, "2027-01-10T19:00Z"), ((2027, 3, 28), 20, "2027-03-28T18:00Z"), ((2027, 3, 28), 0, "2027-03-27T23:00Z"), ((2027, 3, 28), 2, "2027-03-28T01:00Z"), ((2027, 3, 28), 3, "2027-03-28T01:00Z"), ((2027, 10, 31), 2, "2027-10-31T00:00Z"), ((2027, 10, 31), 3, "2027-10-31T02:00Z"), ((2027, 10, 31), 20, "2027-10-31T19:00Z"), ((2027, 10, 31), 0, "2027-10-30T22:00Z")):
             self.assertEqual(silence.paris(datetime.date(*jour), heure).strftime(silence.HEURE), attendu)
 
     def test_les_heures(self):
@@ -859,6 +917,21 @@ class Silence(unittest.TestCase):
         self.assertEqual(silence.en_cours(d, 900, [100] * 7), ["2027-06-12T22:00Z", "2027-06-13T18:05Z"])
         for heure, vus, avant in ((d, 200, [100] * 7), (d, 100, [10] * 7), ("2027-06-12T12:00Z", 900, [100] * 7), ("2027-06-13T18:05Z", 900, [100] * 7), (d, 900, [100] * 3)):
             self.assertIsNone(silence.en_cours(heure, vus, avant))
+
+    def test_au_bord_de_la_regle(self):
+        """Cent cinquante articles et trois fois la médiane suffisent, tout juste ; un de moins, non."""
+        d = "2027-06-13T12:00Z"
+        for vus, avant, tu in ((150, [50] * 7, True), (149, [10] * 7, False), (300, [100] * 7, True), (299, [100] * 7, False)):
+            with self.subTest(f"{vus} {avant[0]}"):
+                self.assertEqual(silence.en_cours(d, vus, avant) is not None, tu)
+
+    def test_les_silences_qu_un_titre_peut_croiser(self):
+        """Un titre vit huit jours : il porte chaque silence de ces jours-là, et pas ceux d'un autre mois."""
+        vote = ["2027-04-09T10:00Z", "2027-04-11T18:05Z"]
+        for heure, croise in (("2027-03-31T10:00Z", False), ("2027-03-31T10:01Z", True), ("2027-04-10T00:00Z", True), ("2027-04-12T18:04Z", True), ("2027-04-12T18:05Z", False)):
+            with self.subTest(heure):
+                self.assertEqual([x for x in silence.paires(heure) if x == vote], [vote] * croise)
+        self.assertEqual(silence.paires("2027-08-01T12:00Z"), [])
 
     def test_ce_qui_vise_le_vote(self):
         for t, l, pays, attendu in (("Frankreich wählt am Sonntag", "de", {"FR", "DE"}, True), ("Frankreich: 52,3 % nach ersten Zahlen", "de", {"FR"}, True), ("France's runoff begins", "en", {"FR"}, True), ("法国总统选举投票开始", "zh", {"FR"}, True), ("فرنسا تنتخب رئيسا", "ar", {"FR"}, True),
@@ -974,6 +1047,9 @@ class Refus(unittest.TestCase):
             with self.subTest(attendu, conditions=conditions), mock.patch.object(refus.flux, "_lire", lire), mock.patch.object(refus.robots, "reserve_du_site", lambda *_: False):
                 self.assertEqual(refus.chaque_semaine("a.fr", ouvert), attendu)
                 self.assertLessEqual(len(lus), 2)
+        for code, attendu in ((401, ""), (403, ""), (404, ""), (410, ""), (402, None), (429, None), (503, None)):  # une porte fermée n'a rien à lire ; une panne se redemande
+            with self.subTest(code), mock.patch.object(refus.flux, "_lire", mock.Mock(side_effect=reseau.Refus("non", code))), mock.patch.object(refus.robots, "reserve_du_site", lambda *_: False):
+                self.assertEqual(refus.chaque_semaine("a.fr", ouvert), attendu)
         for tdm, attendu in ((True, "tdmrep.json"), (None, None)):
             with mock.patch.object(refus.robots, "reserve_du_site", lambda *_, t=tdm: t):
                 self.assertEqual(refus.chaque_semaine("a.fr", ouvert), attendu)

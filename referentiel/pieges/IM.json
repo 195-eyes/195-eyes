@@ -206,6 +206,20 @@
     "ar"
    ],
    "quoi": "parlement"
+  },
+  {
+   "mot": "Steam Packet",
+   "langues": [
+    "en"
+   ],
+   "quoi": "compagnie de navigation de l'île"
+  },
+  {
+   "mot": "Noble's Hospital",
+   "langues": [
+    "en"
+   ],
+   "quoi": "hôpital de l'île"
   }
  ],
  "metonymes": [
@@ -372,6 +386,24 @@
     "بریتانیا",
     "دوگلاس",
     "انگلیس"
+   ]
+  },
+  {
+   "mot": "Steam Packet Inn",
+   "langues": [
+    "en"
+   ],
+   "sens": "pubs anglais nommés d'après les anciens bateaux à vapeur",
+   "ecarte_si": [
+    "Totnes",
+    "pub",
+    "landlord",
+    "brewery"
+   ],
+   "garde_si": [
+    "Isle of Man",
+    "Manx",
+    "Douglas"
    ]
   }
  ],

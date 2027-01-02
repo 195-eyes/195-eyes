@@ -4,6 +4,7 @@
 
 Une ligne à l'entrée : id, l (langue), titre, resume, pour (les pays dont ce titre doit parler), part (ceux dont il parle « à part »),
 net (parmi « pour », ceux dont le second juge est très sûr), q (0 : ce titre a déjà été lu, il n'expose personne),
+lieux (pour un pays que le titre ne nomme pas, ce que nos dossiers savent du lieu nommé : tri/lieux.py),
 petit (ce que le petit modèle a déjà répondu et que le grand n'a pas encore tranché ; « ? » : il doute qu'il n'y ait aucun danger),
 vers (les langues voulues ; toutes, si la ligne ne le dit pas), meme (des titres [id, langue, titre] : racontent-ils le même événement ?),
 fait (ce titre raconte-t-il un fait précis ?), seule (ces questions sont la seule raison de lire ce titre), muet (ce titre ne se montrera pas : trop long, ou
@@ -192,10 +193,10 @@ class Modele:
         except (LookupError, TypeError, AttributeError):
             return None
 
-    def voter(self, a: dict, pays: str, case: int, consigne: str = juge3.CONSIGNE, tous: bool = False) -> tuple[float, float] | None:
+    def voter(self, a: dict, pays: str, case: int, consigne: str = juge3.CONSIGNE, tous: bool = False, lieu: str = "") -> tuple[float, float] | None:
         """La sûreté de ce modèle que le titre parle vraiment de ce pays, puis qu'il en parle « à part ». Rien s'il n'a pas répondu."""
         texte = f"{a['titre']} — {a['resume'][:260]}" if a.get("resume") else a["titre"]
-        return self._lettre(case, juge3.demande(pays, a["l"], texte, consigne, tous), juge3.lire)
+        return self._lettre(case, juge3.demande(pays, a["l"], texte, consigne, tous, lieu), juge3.lire)
 
     def rapprocher(self, a: dict, tete: str, case: int) -> float | None:
         """La sûreté que ce titre raconte le même événement qu'un autre. Rien s'il n'a pas répondu."""
@@ -353,6 +354,9 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     def trancher(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x, juge3.RETENUE)
 
+    def reconnaitre(modele: Modele, a: dict, pays: str, case: int) -> tuple[float, float] | None:
+        return modele.voter(a, pays, case, juge3.RETENUE, lieu=a["lieux"][pays])
+
     def situer(modele: Modele, *x) -> tuple[float, float] | None:
         return modele.voter(*x, juge3.COIN)
 
@@ -385,6 +389,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     exposes: dict[int, float] = {n: float(a["q"]) for n, a in enumerate(articles) if "q" in a}  # déjà lu une fois
     langues = {n: [v for v in LANGUES if v != a["l"] and v in a.get("vers", LANGUES)] for n, a in enumerate(articles)}
     votes: dict[tuple[int, str], tuple[float, float]] = {}
+    situes: dict[tuple[int, str], tuple[float, float]] = {}
     contre = {(n, p): (x, 0.0) for n, a in enumerate(articles) for p, x in a.get("petit", {}).items() if p != "?"}
     doutes = {n for n, a in enumerate(articles) if "?" in a.get("petit", {})}  # le petit n'a pas osé dire « aucun danger »
     memes: dict[tuple[int, str], float] = {}
@@ -392,6 +397,19 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
     marques: list[dict] = []
 
     def accord(n: int, pays: str) -> float | None:
+        """La réponse pour ce pays. Un titre refusé qui nomme un de ses lieux sans le nommer, lui, a une seconde chance : la réponse du grand, qui sait alors ce qu'est ce lieu.
+        Seulement si le second juge en est très sûr (« net »), et le grand aussi : en dessous, cette chance ne vaut rien."""
+        x = reponse(n, pays)
+        if (n, pays) in situes:
+            return juge3.MONTRE if situes[n, pays][0] >= juge3.LIEU else x
+        # Le temps a manqué : le refus du petit attend la prochaine fois ; celui du grand est gardé, sinon tout se reposerait sans fin.
+        return None if a_situer(n, pays) and (n, pays) not in votes else x
+
+    def a_situer(n: int, pays: str) -> bool:
+        a, x = articles[n], reponse(n, pays)
+        return x is not None and x < juge3.COMPTE and pays in a.get("lieux", ()) and pays in a.get("net", ()) and (n, pays) not in situes
+
+    def reponse(n: int, pays: str) -> float | None:
         """La réponse pour ce pays (voir juge3). 0 si le petit dit non, sauf « certain » : le second juge ne peut pas être plus sûr, alors le grand tranche, et le titre compte sans se montrer ; si le second juge et le petit sont sûrs, « attend » puis la réponse du grand ;
         sinon le grand décide seul, et seulement pour compter. « haut » : un pays où l'on a constaté des erreurs, dont le grand relit tout."""
         if (n, pays) not in contre:
@@ -441,7 +459,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         montres = set(a_lire(juge3.ATTEND))
         confirmes = set(a_lire())
         surs = [n for n in sorted(montres, key=lambda n: (n not in confirmes, n)) if n in exposes]
-        attente = [n for n, a in enumerate(articles) if not (n in montres and n in exposes) and (n in montres or any(contre.get((n, p), (0, 0))[0] >= juge3.NET and accord(n, p) is None for p in a.get("net", ())) or a.get("part"))]
+        attente = [n for n, a in enumerate(articles) if not (n in montres and n in exposes) and (n in montres or any(contre.get((n, p), (0, 0))[0] >= juge3.NET and accord(n, p) is None or p in a.get("lieux", ()) and accord(n, p) is None for p in a.get("net", ())) or a.get("part"))]
         travail = [(n, articles[n], langues[n]) for n in surs + attente if langues[n]]
         seconds = {}
         if traduction and travail:
@@ -454,10 +472,14 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         heure = fin(MEMES)
         memes = lettres(grand, "un fait précis", [[(n, a, ["fait"])] for n, a in enumerate(articles) if a.get("fait")], heure, preciser, meme.PRECISE)
         memes |= lettres(grand, "même événement", [[x] for x in sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0])], heure, rapprocher, meme.CONSIGNE)
-        hesitants = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and accord(n, p) in (None, juge3.ATTEND)]
+        hesitants = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and reponse(n, p) in (None, juge3.ATTEND)]
         coins = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("part", ()) if p not in a.get("pour", ())]
         avant, heure = time.time(), fin(HESITANTS)
-        votes = lettres(grand, "votes du grand", hesitants, heure - (heure - avant) * AU_COIN * bool(coins), trancher, juge3.RETENUE)
+        butee = heure - (heure - avant) * AU_COIN * bool(coins)
+        lieux = lambda vus: [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("lieux", ()) if a_situer(n, p) and ((n, p) in votes) == vus]  # noqa: E731
+        situes |= lettres(grand, "lieux, après le petit", lieux(False), butee, reconnaitre, juge3.RETENUE)  # d'abord : il y en a peu, et ils attendent déjà
+        votes = lettres(grand, "votes du grand", hesitants, butee, trancher, juge3.RETENUE)
+        situes |= lettres(grand, "lieux, après le grand", lieux(True), butee, reconnaitre, juge3.RETENUE)
         # Une autre consigne, donc à la suite : passer de l'une à l'autre ferait relire toute la consigne à chaque fois.
         votes |= lettres(grand, "à part", coins, heure, situer, juge3.COIN)
         exposes |= {n: x for (n, _), x in lettres(grand, "personnes, par le grand", [[(n, articles[n], ["?"])] for n in a_lire() if n not in exposes], fin(REGARDEES), exposer, prive.CONSIGNE).items()}

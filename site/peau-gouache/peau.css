@@ -137,7 +137,7 @@ dialog { margin: auto; inline-size: min(35rem, 100vw - 2rem); max-block-size: 80
 @media (min-width: 540px) { .mur[data-mur="rang"] { block-size: 300px; } }
 @media (min-width: 1200px) { .rang { --haut: 216px; } .mur[data-mur="rang"] { block-size: 216px; overflow: visible; } .avec-mur.rang { min-block-size: 0; } }
 /* La boîte qui fait taire un mur ne compte pas dans la mise en page ; un mur tu ne laisse pas de vide. */
-.autour:not([hidden]) { display: contents; } :is(.manque, .rang):has(.autour[hidden]) { min-block-size: 0; --haut: 78px; }
+.autour { display: contents; }
 /* Les comparaisons en large. */
 @media (min-width: 1200px) {
  :is(.g-comparer, .g-donnees, .g-inapercu) .lecture > :is(section, details, .debut) { max-inline-size: min(1240px, 100% - 64px); } :is(.g-comparer, .g-donnees, .g-inapercu) .garde { display: none; }

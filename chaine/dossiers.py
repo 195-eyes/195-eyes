@@ -46,13 +46,14 @@ def etiquettes(e: dict) -> dict[str, list[str]]:
     return {l: sorted(x) for l, x in sorted(r.items())}
 
 
-def dirigeants(e: dict, lire=fiche) -> tuple[list[str], dict[str, list[str]]]:
-    """Les personnes en fonction : leurs numéros, et leurs noms dans toutes les langues. Un conseil (la Suisse) ou une fiche nommée dans peu de langues ne compte pas."""
+def dirigeants(e: dict, lire=fiche, connus: dict[str, list[str]] | None = None) -> tuple[list[str], dict[str, list[str]]]:
+    """Les personnes en fonction : leurs numéros, et leurs noms dans toutes les langues. Un conseil (la Suisse) ne compte pas, ni une fiche
+    nommée dans peu de langues, sauf si la personne est déjà au dossier : elle n'en sort que si elle quitte son poste."""
     ids, r = [], {}
     for q in dict.fromkeys(v["id"] for p in ("P35", "P6") for v in fabrique.valeurs(e, p)):
         x = lire(q)
         noms = etiquettes(x)
-        if "Q5" in [v.get("id") for v in fabrique.valeurs(x, "P31")] and len([l for l in dict(x.get("labels") or {}) if l in fabrique.LANGUES]) >= 8:  # « mul » n'en est pas une
+        if "Q5" in [v.get("id") for v in fabrique.valeurs(x, "P31")] and (len([l for l in dict(x.get("labels") or {}) if l in fabrique.LANGUES]) >= 8 or any(plies(noms, l) & plies(connus or {}, l) for l in noms)):  # « mul » n'est pas une langue
             ids.append(q)
             for l, t in noms.items():
                 r.setdefault(l, set()).update(t)
@@ -107,8 +108,8 @@ def revoir(code: str, e: dict, r: dict, maintenant: datetime.datetime, lire=fich
         if patienter("nom", vus or plus, bool(vus)):
             prets["nom"] = reunir(actuels, vus)
     # Les dirigeants : toute différence se propose, même dans une seule langue. Un chef très connu cacherait sinon le départ de l'autre.
-    ids, noms = dirigeants(e, lire)
     actuels, deja = neufs.get("dirigeant", depot["dirigeant"]), avant.get("dirigeant", {})
+    ids, noms = dirigeants(e, lire, actuels)
     if ids and differe(noms, actuels):
         memes = deja.get("quoi") == ids
         surs = en_commun(noms, deja["noms"]) if memes else {}
@@ -155,7 +156,7 @@ def pire(avant: dict, apres: dict) -> list[str]:
 
 
 def passer(r: dict, prets: dict[str, dict], jour: str, garder=lambda r: None) -> None:
-    """Tous les changements prêts, ensemble ; si l'un d'eux abîme un examen, chacun à son tour. Un nom refusé ne retient ni un autre nom, ni un dirigeant.
+    """Tous les changements prêts, ensemble ; si l'un d'eux abîme un examen, chacun à son tour. Un nom refusé ne retient pas un dirigeant, et un nom déjà pris ne retient pas les autres.
     Ce qui n'a pas eu le temps se repose la semaine suivante, et ce qui est entré est gardé aussitôt."""
     fin, actuel, lots = time.monotonic() + EXAMEN, Juge(neufs=r["noms"]), []
     for c, x in prets.items():

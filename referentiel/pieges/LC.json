@@ -50,6 +50,13 @@
    "quoi": "sommet emblématique"
   },
   {
+   "mot": "Pitons",
+   "langues": [
+    "en"
+   ],
+   "quoi": "montagnes inscrites au patrimoine mondial"
+  },
+  {
    "mot": "Rodney Bay",
    "langues": [
     "en"
@@ -397,6 +404,82 @@
     "Castries",
     "opposition",
     "Chastanet"
+   ]
+  },
+  {
+   "mot": "Pitons, cirques",
+   "langues": [
+    "en"
+   ],
+   "sens": "le site « Pitons, cirques et remparts » de La Réunion",
+   "ecarte_si": [
+    "Reunion",
+    "Réunion",
+    "remparts"
+   ],
+   "garde_si": [
+    "Soufriere",
+    "Soufrière",
+    "Lucia",
+    "Lucian",
+    "Castries"
+   ]
+  },
+  {
+   "mot": "Pitons of Reunion",
+   "langues": [
+    "en"
+   ],
+   "sens": "les montagnes de La Réunion",
+   "ecarte_si": [
+    "volcano",
+    "hikers",
+    "French"
+   ],
+   "garde_si": [
+    "Soufriere",
+    "Soufrière",
+    "Lucia",
+    "Lucian",
+    "Castries"
+   ]
+  },
+  {
+   "mot": "Climbing Pitons",
+   "langues": [
+    "en"
+   ],
+   "sens": "clous d'escalade",
+   "ecarte_si": [
+    "rock",
+    "route",
+    "ropes"
+   ],
+   "garde_si": [
+    "Soufriere",
+    "Soufrière",
+    "Lucia",
+    "Lucian",
+    "Castries"
+   ]
+  },
+  {
+   "mot": "Steel Pitons",
+   "langues": [
+    "en"
+   ],
+   "sens": "clous d'escalade",
+   "ecarte_si": [
+    "rock",
+    "route",
+    "ropes"
+   ],
+   "garde_si": [
+    "Soufriere",
+    "Soufrière",
+    "Lucia",
+    "Lucian",
+    "Castries"
    ]
   }
  ],

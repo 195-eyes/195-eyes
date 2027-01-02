@@ -372,8 +372,25 @@ class ATraduire(unittest.TestCase):
         f = fenetre((copies, OUI), ([autre], (.0, .03, .97)))  # les copies sont mieux notées : une seule passe, avec l'autre titre
         ids = ouvrent(f)
         self.assertEqual((len(ids), editer.identite(autre) in ids), (2, True))
-        f.petits[f"{editer.identite(copies[0])} FR"] = .6  # une copie est lue, l'autre ne dira rien de plus
-        self.assertEqual(ouvrent(f), [])
+        for lus, note in ((f.petits, .6), (f.tiers, juge3.ATTEND)):  # une copie est lue, par le petit ou par le grand : l'autre ne dira rien de plus
+            lus[f"{editer.identite(copies[0])} FR"] = note
+            self.assertNotIn(editer.identite(copies[1]), ouvrent(f))
+            lus.clear()
+
+    def test_deux_copies_n_ouvrent_pas_un_oeil_sans_le_grand(self):
+        """Quel que soit le chemin, et même si elles sont arrivées l'une après l'autre."""
+        meme = "Un titre inventé que deux journaux ont recopié mot pour mot"
+        xs = [article(1, "a1.de", meme), article(2, "a2.de", meme, heure="2026-12-31T07:00Z"), article(3, "a3.de")]
+        f = fenetre((xs, OUI))
+
+        def voir(*lus):
+            f.tiers = {f"{editer.identite(a)} FR": v for a, v in lus}
+            return bool(editer.ouverts(f, editer.regards(f, {})[0]))
+        self.assertFalse(voir((xs[0], juge3.ATTEND), (xs[1], juge3.ATTEND)))
+        self.assertTrue(voir((xs[0], juge3.ATTEND), (xs[1], juge3.COMPTE)))  # deux médias l'ont publiée, et le grand en a lu une
+        self.assertTrue(voir((xs[0], juge3.ATTEND), (xs[1], juge3.ATTEND), (xs[2], juge3.ATTEND)))
+        self.assertTrue(voir((xs[0], juge3.ATTEND), (xs[2], juge3.COMPTE)))
+        self.assertTrue(voir((xs[0], juge3.MONTRE)))  # un seul titre très sûr suffit toujours
 
     def test_l_oeil_ouvert_d_abord_se_referme_si_le_grand_refuse(self):
         """Un titre trop long pour se montrer n'ouvre pas à la place d'un titre court : le grand ne le lirait jamais ensuite."""

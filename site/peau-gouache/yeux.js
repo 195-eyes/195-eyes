@@ -55,12 +55,16 @@ function composer(boite, liste) {
   return { l, h: H, yeux, regard: v ?? { x: vise, y: -260 }, vise };
 }
 
+// Là où un nom trop long pour sa case peut se couper, avec un trait d'union que le navigateur n'écrit que s'il s'en sert.
+const COUPES = /(?<=\p{L}{3})(?=(?:afrikanische|africaine|africana|kanische|mazedonien|kaledonien|guinea|inseln|stein|stadt|land|landaise|niques|dschan|[nk]ist[aáã][no]|quistão|rrússia)(?!\p{L}))|(?<=\p{L}{3})(?=afrikanische)/gu;
+
 async function dresser(boite) {
   const liste = $$('li', boite).map((li) => ({ li, code: li.dataset.pays, etat: li.dataset.etat, part: Number(li.dataset.part ?? 0), nom: li.querySelector('span').textContent, lien: !!li.querySelector('a') }));
   if (!liste.length || !boite.clientWidth) return;
   const seul = boite.dataset.mur === 'seul'; try { await (seul ? prendre(liste[0].code, composer(boite, liste).yeux[0].r) : peinture()); } catch { rate(); return; }
   // Une planche arrivée trop tard : la liste est déjà là, et elle y reste.
   if (!boite.isConnected || !boite.clientWidth || racine.classList.contains('sans-yeux')) return;
+  if (boite.dataset.mur === 'rang') for (const p of liste) { const span = p.li.querySelector('span:not(.cache)'); span.textContent = span.textContent.replaceAll('\u00ad', '').replace(COUPES, '\u00ad'); }
   const s = composer(boite, liste); const etats = new Map(liste.map((p) => [p.code, p])); let m = murs.get(boite);
   if (!m) { m = new Yeux(boite, { matiere: MATIERE, densite: 2, arrete }); m.sansClin = boite.dataset.mur === 'manque'; murs.set(boite, m); }
   const yeux = s.yeux.filter((y) => !y.vous).map((y) => { const p = etats.get(y.code); return couleurs({ vide: p.etat === 'vide' || p.etat === 'echec', ouvert: p.etat === 'ouvert' ? (boite.dataset.mur === 'seul' ? .62 : .34 + .24 * p.part) : 0, ...y }); });
@@ -77,9 +81,10 @@ async function dresser(boite) {
     const poser = (n, g) => { n.g = Math.round(Math.min(Math.max(g, n.w - n.x), s.l - n.w - n.x)); };
     const ecrire = () => { for (const n of noms) n.p.li.style.setProperty('--glisse', `${n.g}px`); };
     for (const n of noms) { n.p.li.style.setProperty('--glisse', '0px'); poser(n, 0); } ecrire();
-    // Deux voisins dont les lettres se touchent s'écartent un peu, chacun de son côté.
-    const lettres = noms.map((n) => { const r = document.createRange(); r.selectNodeContents(n.span); return r.getBoundingClientRect(); });
-    for (let i = 0; i < noms.length; i++) for (let j = 0; j < noms.length; j++) { const [a, c] = [lettres[i], lettres[j]]; const trop = a.right + 5 - c.left; if (noms[i].x < noms[j].x && trop > 0 && trop < 16 && Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top) > 3) { poser(noms[i], noms[i].g - trop / 2); poser(noms[j], noms[j].g + trop / 2); } }
+    // Deux voisins dont les lettres se touchent s'écartent un peu, chacun de son côté ; en quelques passes, pour ne pas en pousser un contre le suivant.
+    for (const n of noms) { const r = document.createRange(); r.selectNodeContents(n.span); n.r = r.getBoundingClientRect(); n.d = n.g; }
+    const cotes = noms.flatMap((a) => noms.filter((c) => a.x < c.x && Math.min(a.r.bottom, c.r.bottom) - Math.max(a.r.top, c.r.top) > 3).map((c) => [a, c]));
+    for (let k = 0; k < 6; k++) for (const [a, c] of cotes) { const trop = a.r.right + a.g - a.d + 5 - (c.r.left + c.g - c.d); if (trop > 0) { poser(a, a.g - trop / 2); poser(c, c.g + trop / 2); } }
     ecrire();
   }
   // Un mur sans lien, plus large que l'écran, doit pouvoir glisser au clavier.

@@ -327,9 +327,10 @@ def a_relire(f: Fenetre, a: dict, pays: str) -> bool:
 
 
 def ouvert(f: Fenetre, xs: list[dict], pays: str) -> bool:
-    """Un œil s'ouvre sur un titre très sûr, ou sur deux titres de deux médias quand ils ont fait hésiter."""
+    """Un œil s'ouvre sur un titre très sûr, ou sur deux titres de deux médias quand ils ont fait hésiter. Deux copies d'une dépêche
+    comptent pour deux médias, mais le petit modèle ne peut pas les accepter seul : il donnerait deux fois le même avis. Le grand doit en avoir lu une."""
     oui = [a for a in xs if a["r"] and confirme(f, a, pays)]
-    return any(se_montre(f, a, pays) for a in oui) or len({a["s"] for a in oui}) >= 2
+    return any(se_montre(f, a, pays) for a in oui) or (len({a["s"] for a in oui}) >= 2 and (any(f.tiers[f"{identite(a)} {pays}"] != juge3.ATTEND for a in oui) or len(copies(oui)) >= 2))
 
 
 def depeche(a: dict, reprises: dict[str, tuple[int, int]]) -> int | str:
@@ -369,11 +370,16 @@ def en_suspens(f: Fenetre, parlent: dict, vus: dict) -> dict[str, set[str]]:
     return {pays: reste for pays, par in parlent.items() if (reste := {de for de, xs in par.items() if de not in vus.get(pays, ()) and any(attend(a, pays) for a in xs)})}
 
 
+def copies(xs: list[dict]) -> list:
+    """Les articles par groupes : ceux d'un groupe portent le titre de la même dépêche."""
+    return doublons.grouper([{"titre": a["ti"], "site": a["s"], "l": a["l"], "pays": sorted(a.get("p", ()))} for a in xs])
+
+
 def depeches(f: Fenetre) -> dict[str, tuple[int, int]]:
     """Pour chaque adresse : le numéro de sa dépêche, et combien de médias l'ont reprise."""
     xs = list(f.articles.values())
     r = {}
-    for n, g in enumerate(doublons.grouper([{"titre": a["ti"], "site": a["s"], "l": a["l"], "pays": sorted(a.get("p", ()))} for a in xs])):
+    for n, g in enumerate(copies(xs)):
         medias = len({xs[i]["s"] for i in g})
         r |= {xs[i]["u"]: (n, medias) for i in g}
     return r

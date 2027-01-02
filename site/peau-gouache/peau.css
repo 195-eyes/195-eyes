@@ -129,7 +129,8 @@ dialog { margin: auto; inline-size: min(35rem, 100vw - 2rem); max-block-size: 80
 @media (max-width: 1199px) { .rang .mur .nomme span:not(.cache) { inline-size: var(--case); min-inline-size: min-content; translate: calc(-50% + var(--glisse, 0px)); white-space: normal; line-height: 1.1; overflow-wrap: normal; } }
 @media (max-width: 419px) { .mur[data-mur="rang"] { block-size: 290px; } }
 @media (max-width: 419px) { .rang .mur .nomme span:not(.cache) { letter-spacing: -.035em; } }
-@media (min-width: 760px) { .mur[data-mur="rang"] { block-size: 300px; } }
+@media (min-width: 420px) { .mur[data-mur="rang"] { block-size: 272px; } }
+@media (min-width: 540px) { .mur[data-mur="rang"] { block-size: 300px; } }
 @media (min-width: 1200px) { .rang { --haut: 216px; } .mur[data-mur="rang"] { block-size: 216px; overflow: visible; } .avec-mur.rang { min-block-size: 0; } }
 /* La boîte qui fait taire un mur ne compte pas dans la mise en page ; un mur tu ne laisse pas de vide. */
 .autour:not([hidden]) { display: contents; } :is(.manque, .rang):has(.autour[hidden]) { min-block-size: 0; --haut: 78px; }

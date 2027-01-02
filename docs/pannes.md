@@ -37,7 +37,7 @@ Dans un dépôt public, GitHub [arrête les départs planifiés](https://docs.gi
 
 - **La parade** : la publication laisse une trace dans le dépôt chaque semaine au moins. Un réveil planifié chez Cloudflare relance ce que GitHub a oublié. Chacun surveille l'autre.
 - **Construit** : le départ planifié (`.github/workflows/edition.yml`), la branche des comptages réécrite à chaque mise à jour, l'horloge (`horloge/horloge.mjs`), qui rallume les départs, relance une mise à jour manquée ou ratée, et laisse en paix ce qui est coupé à la main, et la veille (`chaine/veille.py`), qui prévient si l'horloge se tait un jour entier.
-- **Construit aussi** : l'horloge est posée chez l'hébergeur, sur l'adresse d'essai. **À prouver** : une mise à jour lancée par elle, et un e-mail reçu.
+- **Prouvé aussi** : l'horloge, chez l'hébergeur, a lancé elle-même plusieurs mises à jour le 2 janvier 2027, et son e-mail d'alerte est parti le même jour.
 - **Seul pendant un an** : la trace de chaque semaine suffit, rien ne s'arrête. Un départ sauté est rattrapé par le réveil. Si le réveil meurt, GitHub continue, avec des retards, et prévient.
 
 ## 3. Une machine, une action ou une version de Node disparaît
@@ -139,4 +139,4 @@ La machine sait appliquer le refus d'un journal. Elle ne sait pas répondre à u
 
 Un e-mail part seulement si quelque chose casse et que la machine n'arrive pas à se réparer. Jamais deux fois pour la même chose. Il dit ce qui se passe, ce que voient les visiteurs, et ce qui arrivera si personne ne fait rien.
 
-L'horloge écrit quand le site a neuf heures de retard. La veille écrit quand l'horloge, le site ou le domaine ont un souci. Chacune a son propre envoi : si l'une meurt, l'autre parle. L'envoi reste à essayer pour de vrai.
+L'horloge écrit quand le site a neuf heures de retard. La veille écrit quand l'horloge, le site ou le domaine ont un souci. Chacune a son propre envoi : si l'une meurt, l'autre parle. Les deux envois ont été essayés pour de vrai le 2 janvier 2027.

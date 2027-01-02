@@ -141,8 +141,13 @@ class Modele:
                     os.replace(self.consignes / f"{nom}.neuf", ici)
 
     def tout_preparer(self, consignes: tuple[str, ...], fin: float) -> None:
-        """Lit une fois toutes les consignes qui manquent, même celles dont cette machine n'a pas besoin : la première qui finit remplit le cache de toutes."""
+        """Lit une fois toutes les consignes qui manquent, même celles dont cette machine n'a pas besoin : la première qui finit remplit le cache de toutes.
+        Une consigne qui ne sert plus quitte le cache."""
         self.fin = fin
+        if self.consignes:
+            for vieille in {*self.consignes.iterdir()} - {self.consignes / self._nom(c) for c in consignes}:
+                with contextlib.suppress(OSError):
+                    vieille.unlink()
         for c in consignes:
             if self.consignes and not (self.consignes / self._nom(c)).exists():
                 self.preparer(c, [0])
@@ -274,9 +279,10 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
 
 # Le petit modèle passe d'abord : il répond cinq fois plus vite. Le grand ne lit que ce que le petit laisse en suspens, puis il traduit.
 # La part du temps où chaque étape s'arrête. Ce qu'une étape ne prend pas va aux suivantes. Le grand a la plus longue : aucun titre ne se montre sans lui.
-VOTES, PERSONNES, TEMOINS = 0.14, 0.22, 0.30  # le petit : les pays, les personnes, puis sa traduction, qui servira de témoin
-MEMES, HESITANTS, REGARDEES = 0.37, 0.69, 0.73  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
-SURLIGNES = 0.84  # le grand encore, sur la machine qui a reçu un événement de « Comparer » : les mots qui changent
+OUVRIR_YEUX = 0.40  # le petit d'abord, sur les titres qui ouvrent un œil fermé (« ouvre », voir editer.qui_ouvrirait). Un jour ordinaire, il finit bien avant
+VOTES, PERSONNES, TEMOINS = 0.14, 0.47, 0.54  # puis, jusqu'à 0,14 du temps, les autres pays ; les personnes ; et sa traduction, qui servira de témoin
+MEMES, HESITANTS, REGARDEES = 0.59, 0.78, 0.81  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
+SURLIGNES = 0.88  # le grand encore, sur la machine qui a reçu un événement de « Comparer » : les mots qui changent
 AU_COIN = 0.15  # de ce temps des pays, la part gardée pour le coin « à part ». Il prend aussi tout ce que les pays ne prennent pas
 
 
@@ -421,7 +427,9 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
 
     with prendre(ouvrir_temoin) as petit:
         petit.tout_preparer((juge3.CONSIGNE, prive.CONSIGNE, REGLE), min(butoir, depart + 60 * minutes))
-        contre |= lettres(petit, "votes du petit", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre], fin(VOTES), voter, juge3.CONSIGNE)
+        avant, heure = time.time(), fin(OUVRIR_YEUX)
+        contre |= lettres(petit, "yeux à ouvrir", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("ouvre", ()) if (n, p) not in contre], heure, voter, juge3.CONSIGNE)
+        contre |= lettres(petit, "votes du petit", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre], avant + (heure - avant) * VOTES / OUVRIR_YEUX, voter, juge3.CONSIGNE)
         # Le petit ne décide seul que pour dire « aucun danger », et seulement s'il en est très sûr.
         lus = lettres(petit, "personnes, par le petit", [[(n, articles[n], ["?"])] for n in a_lire(juge3.ATTEND) if n not in exposes and n not in doutes], fin(PERSONNES), exposer, prive.CONSIGNE)
         exposes |= {n: x for (n, _), x in lus.items() if x < prive.SUR}

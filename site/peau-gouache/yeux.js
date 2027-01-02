@@ -71,6 +71,11 @@ async function dresser(boite) {
     Object.assign(p.li.style, { left: `${x - w}px`, top: `${milieu - d}px`, width: `${w * 2}px`, height: `${d * 2}px` }); p.li.classList.toggle('nomme', !!nom); if (nom) p.li.style.setProperty('--nom', `${nom - milieu + d}px`);
   }
   boite.classList.add('peint');
+  // Un nom en un seul long mot, sous l'œil du bord, rentre dans l'écran au lieu d'y perdre sa dernière lettre.
+  if (boite.dataset.mur === 'rang') {
+    const larges = liste.map((p) => [p, ici.get(p.code)?.x, p.li.querySelector('span:not(.cache)').offsetWidth / 2 + 3]);
+    for (const [p, x, w] of larges) if (x !== undefined) p.li.style.setProperty('--glisse', `${Math.round(Math.max(w - x, 0) - Math.max(x + w - s.l, 0))}px`);
+  }
   // Un mur sans lien, plus large que l'écran, doit pouvoir glisser au clavier.
   const glisse = !large() && !boite.querySelector('a') && boite.scrollWidth > boite.clientWidth + 1;
   for (const [k, v] of [['tabindex', '0'], ['role', 'group'], ['aria-label', document.querySelector('h1')?.textContent.trim() ?? '']]) { if (glisse) boite.setAttribute(k, v); else boite.removeAttribute(k); }

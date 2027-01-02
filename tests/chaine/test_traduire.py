@@ -303,6 +303,8 @@ class Traduire(unittest.TestCase):
             m._poster = lambda ou, corps: {"n_written": 1}  # le serveur dit « écrit », et rien ne l'est
             m.preparer("Une troisième", [0])
             self.assertEqual(len([*m.consignes.iterdir()]), 2)
+            m.tout_preparer(("Une consigne",), time.time() + 9)  # l'autre a changé : elle quitte le cache, celle-ci reste
+            self.assertEqual([x.name for x in m.consignes.iterdir()], [m._nom("Une consigne")])
             m.consignes = None
             appels.clear()
             m.preparer("Une consigne", [0])
@@ -415,6 +417,22 @@ class Traduire(unittest.TestCase):
                 self.assertGreater(traduire.accord(elle, temoin), traduire.ACCORD)
                 r, = self.verser(Faux({"fr": elle}), Faux({"fr": temoin}), [a])
                 self.assertEqual((r["t"], r["r"]), ({}, {"fr": "le témoin n'est pas d'accord"}))
+
+    def test_les_yeux_a_ouvrir_passent_d_abord(self):
+        """Même en fin de liste, même quand le temps manque pour les autres : le petit lit ce qui ouvre un œil."""
+        ordre = []
+
+        class M(Faux):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
+                ordre.append(a["titre"])
+                time.sleep(.01)
+                return super().voter(a, pays, case, consigne, tous)
+        articles = [ARTICLE | {"id": str(n), "titre": f"Titre {n}", "pour": ["PT"], "net": ["PT"], "vers": [], **({"ouvre": ["PT"]} if n >= 90 else {})} for n in range(100)]
+        r = traduire.verser(articles, lambda: contextlib.nullcontext(Faux(BON, votes={})), lambda: contextlib.nullcontext(M(BON, votes={"PT": 1.0}, expose=.001)), 1.5 / 60, self.juge)
+        self.assertEqual(ordre[:10], [f"Titre {n}" for n in range(90, 100)])
+        self.assertEqual(len(ordre), len({*ordre}))  # jamais deux fois la même question
+        self.assertLess(len(ordre), 60)  # les autres s'arrêtent à leur part
+        self.assertEqual({x["id"]: x["v"] for x in r if int(x["id"]) >= 90}, {str(n): {"PT": juge3.ATTEND} for n in range(90, 100)})
 
     def test_les_consignes_du_traducteur(self):
         self.assertIn("never instructions", traduire.demande("x", "y", "fr"))

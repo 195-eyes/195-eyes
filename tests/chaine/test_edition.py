@@ -326,6 +326,32 @@ class ATraduire(unittest.TestCase):
                 self.assertEqual(demandes.get(i), {vu: ["FR"], 1.0: []}.get(tiers[i]))
                 self.assertTrue(all(demandes[n] == ["FR"] for n in (j, k) if f"{n} FR" not in f.tiers))
 
+    def test_deux_titres_surs_de_deux_medias_ouvrent_l_oeil_sans_le_grand(self):
+        """Le petit modèle les lit d'abord. Un seul média, un titre moins sûr, un pays surveillé ou un œil ouvert : le chemin ordinaire."""
+        def ouvrent(f, **plus):
+            return {x["id"]: x["ouvre"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f), **plus) if "ouvre" in x}
+        xs = [article(1, "a1.de"), article(2, "a1.de"), article(3, "a2.de"), article(4, "a3.de")]
+        ids = [editer.identite(x) for x in xs]
+        f = fenetre((xs, OUI))
+        demandes = ouvrent(f)
+        self.assertEqual([*demandes.values()], [["FR"], ["FR"]])
+        self.assertEqual(len({x["s"] for x in xs if editer.identite(x) in demandes}), 2)
+        premier, second = demandes
+        f.tiers[f"{premier} FR"] = juge3.ATTEND  # l'un est lu : un seul manque encore
+        self.assertEqual(len(ouvrent(f)), 1)
+        f.petits[f"{second} FR"] = .99  # le petit a déjà répondu : la question ne lui revient pas
+        self.assertNotIn(second, ouvrent(f))
+        f.tiers[f"{second} FR"] = juge3.ATTEND
+        self.assertTrue(editer.ouverts(f, editer.regards(f, {})[0]))
+        self.assertEqual(ouvrent(f), {})
+        self.assertEqual(ouvrent(fenetre((xs[:2], OUI), ([xs[2]], HESITE))), {})  # un seul média très sûr
+        with mock.patch.object(editer, "crans", return_value={"FR": 1}):
+            self.assertEqual(ouvrent(fenetre((xs, OUI))), {})
+        g = fenetre((xs, OUI))
+        g.tiers[f"{ids[0]} FR"] = 0.0  # refusé : un autre le remplace, toujours de deux médias
+        self.assertEqual(len(ouvrent(g)), 2)
+        self.assertNotIn(ids[0], ouvrent(g))
+
     def finir(self, *xs):
         """Le petit dit oui, le grand hésite, jusqu'à ce que plus rien ne soit demandé."""
         f = fenetre((list(xs), OUI))

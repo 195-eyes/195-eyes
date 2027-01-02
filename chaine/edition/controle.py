@@ -50,6 +50,8 @@ def tirer(f: editer.Fenetre, c: dict, jour: str) -> list[dict]:
 def ranger(c: dict, reponses: dict, erreur: float) -> tuple[dict, dict[str, int]]:
     """Le nouveau contrôle et les crans des pays. « reponses » : le jour, et [identité, pays, sûreté] pour chaque titre relu."""
     jour, lus = reponses["jour"], reponses["lus"]
+    if jour <= c["le"]:  # une étape relancée : ces réponses sont déjà comptées
+        return c, {p: x["cran"] for p, x in sorted(c["pays"].items()) if x["cran"]}
     limite = (datetime.date.fromisoformat(jour) - datetime.timedelta(days=GARDE)).isoformat()
     total = (datetime.date.fromisoformat(jour) - datetime.timedelta(days=TOTAL)).isoformat()
     r = {"le": jour, "pays": {p: dict(x) for p, x in c["pays"].items()}, "retires": {k: v for k, v in c["retires"].items() if v >= limite}, "jours": {j: x for j, x in c["jours"].items() if j >= total}}
@@ -103,6 +105,8 @@ def principal() -> int:
         xs = [json.loads(x) for x in entree.read_text(encoding="utf-8").splitlines()]
         with Modele(o.serveur, o.modele) as m:
             lus = juger(xs, m, time.time() + 60 * o.minutes)
+        if not lus:
+            raise SystemExit("le contrôleur n'a répondu à rien : ce sera pour la prochaine mise à jour")
         sortie.write_text(json.dumps({"jour": xs[0]["jour"], "lus": lus}), encoding="utf-8")
         print(f"{len(lus)} titres relus sur {len(xs)}, {sum(s < REFUS for _, _, s in lus)} désaccords")
     else:

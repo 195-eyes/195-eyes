@@ -53,7 +53,7 @@ Dans un dépôt public, GitHub [arrête les départs planifiés](https://docs.gi
 - **La parade** : une copie figée chez nous, avec une empreinte par fichier.
 - **Construit** : les modèles tournent sur la machine elle-même, sans service ni clé, et sans rien télécharger pendant le travail. `chaine/tri/figer.py` écrit le second juge dans un dossier, avec l'empreinte de chaque fichier. Un titre dont la traduction n'est pas sûre n'est pas montré.
 - **Construit aussi** : `chaine/modeles.py` prend chaque modèle à son adresse d'origine, à une version figée, puis notre copie si l'origine ne répond pas ; un fichier dont l'empreinte n'est pas la bonne est effacé.
-- **En ligne** : cette copie, jointe à la version « modeles-1 » du dépôt, en morceaux de moins de deux gigaoctets.
+- **En ligne** : cette copie, contrôleur compris, jointe à la version « modeles-1 » du dépôt, en morceaux de moins de deux gigaoctets.
 - **Seul pendant un an** : rien ne change, même si l'auteur d'un modèle le retire. Si la copie elle-même manque, les titres déjà écrits dans la langue du lecteur restent montrables. Les autres attendent, et la page le dit.
 
 ## 5. Des flux meurent en silence
@@ -81,11 +81,11 @@ GDELT donne la plupart des articles. Sans lui, beaucoup de pays se taisent.
 
 ## 8. Une faille dans une dépendance
 
-- **La parade** : très peu de dépendances. Les correctifs se fusionnent seuls, sept jours après leur sortie, si tous les essais passent. Les correctifs de sécurité aussitôt.
+- **La parade** : très peu de dépendances. Les correctifs sont proposés seuls, sept jours après leur sortie, avec le résultat de tous les essais. Une personne les fusionne.
 - **Construit** : aucune dépendance Node. La lecture d'Internet n'utilise que la bibliothèque standard de Python. Dependabot propose les mises à jour chaque semaine, sept jours après leur sortie. Aucun code n'est exécuté chez l'hébergeur.
-- **Construit aussi** : la fusion automatique, une fois par jour (`scripts/dependances.mjs`, `.github/workflows/dependances.yml`). Elle n'accepte qu'un changement : l'empreinte d'une action déjà utilisée, vers une version plus récente du même grand numéro, et seulement si son auteur a publié cette empreinte. Tous les contrôles doivent être verts. Les bibliothèques de Python et le programme qui fait tourner les modèles sont figés dans l'image de la machine : ils ne changent que si on la refait.
-- **Attend une personne** : un nouveau grand numéro, parce qu'il peut casser une étape que les essais ne voient pas. C'est le contrôle de chaque année, dans le guide d'entretien.
-- **Seul pendant un an** : les petits correctifs entrent seuls. Un correctif qui casse un essai reste en attente. Le site publié, lui, n'est qu'un dossier de fichiers : une faille de la chaîne ne s'y exécute pas.
+- **Figés** : les bibliothèques de Python et le programme qui fait tourner les modèles, dans l'image de la machine. Ils ne changent que si on la refait.
+- **Attend une personne** : la fusion de ces propositions. Aucune ne s'applique seule.
+- **Seul pendant un an** : les versions figées continuent de servir. Les propositions s'accumulent, sans rien casser, jusqu'au contrôle de chaque année. Le site publié, lui, n'est qu'un dossier de fichiers : une faille de la chaîne ne s'y exécute pas.
 
 ## 9. Un quota s'approche
 

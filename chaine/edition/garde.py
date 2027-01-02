@@ -80,6 +80,18 @@ def oublier(edition: dict, preuves: dict, titre_parti, adresse_partie) -> None:
             x["liste"] = [p for p in x["liste"] if not adresse_partie(p[2])]
 
 
+def contester(edition: dict, preuves: dict, refuses: frozenset[str], identite) -> None:
+    """Un titre que le contrôle refuse pour un pays quitte la vue d'avant de ce pays, et seulement celle-là. Le lien reste dans la preuve, sans le titre."""
+    for pays, v in edition["vues"].items():
+        for l in (*(x["t"] for x in v.get("parlent", {}).values()), *v.get("cinq", {}).values(), v.get("apart", {}).get("t", [])):
+            l[:] = [n for n in l if f"{edition['titres'][n]['id']} {pays}" not in refuses]
+    for pays, par in preuves.items():
+        for x in par.values():
+            for p in x["liste"]:
+                if f"{identite({'u': p[2]})} {pays}" in refuses:
+                    p[0] = ""
+
+
 def nettoyer(edition: dict) -> None:
     """Les titres dont plus personne ne se sert s'en vont, et les places se resserrent."""
     listes = [l for v in edition["vues"].values() for l in (*(x["t"] for x in v.get("parlent", {}).values()), *v.get("cinq", {}).values(), v.get("apart", {}).get("t", []), *(i["t"] for i in v.get("inapercu", []) if isinstance(i, dict) and "t" in i))]

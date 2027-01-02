@@ -324,6 +324,7 @@ jobs:
             echo "controler=oui" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.tirage.outputs.controler == 'oui'
+        continue-on-error: true # un contrôle manqué n'empêche pas de publier
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: a-controler
@@ -443,6 +444,7 @@ jobs:
         with:
           name: controle-lus
       - name: Ce que le contrôle retire, et les pays où les juges deviennent plus sévères
+        continue-on-error: true # ni de regarder si tout vit encore
         env:
           CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
         run: |

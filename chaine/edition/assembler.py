@@ -42,18 +42,19 @@ def _mesures() -> dict:
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
-def controles() -> dict:
-    """Ce que le contrôle de chaque semaine a trouvé depuis un mois."""
-    jours = json.loads(editer.CONTROLE.read_text(encoding="utf-8"))["jours"] if editer.CONTROLE.exists() else {}
+def controles(jour: str) -> dict:
+    """Ce que le contrôle de chaque semaine a trouvé depuis un mois. S'il s'arrête, ses vieux chiffres ne restent pas sur le site."""
+    limite = (datetime.date.fromisoformat(jour) - datetime.timedelta(days=30)).isoformat()
+    jours = {j: x for j, x in json.loads(editer.CONTROLE.read_text(encoding="utf-8"))["jours"].items() if j >= limite} if editer.CONTROLE.exists() else {}
     lus, non = (sum(x[i] for x in jours.values()) for i in (0, 1))
     return {"controles_faits": lus, "controles_refus": non, "date_controle": max(jours)} if lus >= 100 else {}
 
 
-def mesures_du_jour(lus: dict, registre) -> dict:
+def mesures_du_jour(lus: dict, registre, jour: str) -> dict:
     """Les chiffres de la page « Méthode » que la machine compte elle-même. Les autres viennent des examens (referentiel/mesures.json)."""
     reconnus = [m for m in registre.medias.values() if m.reconnu]
     articles = sum(x["articles"] for x in lus.values())
-    return {"articles_jour": round(articles, 1 - len(str(articles))) if articles else 0, "flux_lus": len(_json("flux.json")["flux"]), "medias_reconnus": len(reconnus), "couverts": len({m.pays for m in reconnus})} | controles()
+    return {"articles_jour": round(articles, 1 - len(str(articles))) if articles else 0, "flux_lus": len(_json("flux.json")["flux"]), "medias_reconnus": len(reconnus), "couverts": len({m.pays for m in reconnus})} | controles(jour)
 
 
 @functools.lru_cache(1)
@@ -318,13 +319,13 @@ def principal() -> int:
         gardes = [] if e.silence else garde.emballes(edition, avant, e.elan(avant["heure"]))  # une vue d'avant le silence compterait ce qu'il tait
         anciennes = {p: json.loads(x.read_text(encoding="utf-8")) for p in gardes if (x := pathlib.Path(o.avant) / f"preuves/{p}.json").exists()}
         garde.garder(edition, preuves, avant, anciennes, gardes)
-        contestes = {k.split()[0] for k in editer.refuses()}
-        garde.oublier(edition, preuves, lambda t: t["id"] in editer.retraits() or t["id"] in contestes or not registre.trouver(t["s"]),
+        garde.contester(edition, preuves, editer.refuses(), identite)
+        garde.oublier(edition, preuves, lambda t: t["id"] in editer.retraits() or not registre.trouver(t["s"]),
                       lambda u: identite({"u": u}) in editer.retraits() or registre.exclu(urllib.parse.urlsplit(u).hostname or ""))
     garde.retirer(edition, preuves, f.faux)
     garde.nettoyer(edition)
     poser(sortie / "edition.json", edition)
-    poser(sortie / "mesures.json", mesures_du_jour(edition["lus"], registre))
+    poser(sortie / "mesures.json", mesures_du_jour(edition["lus"], registre, o.heure[:10]))
     for pays, x in preuves.items():
         poser(sortie / f"preuves/{pays}.json", x)
     poser(pathlib.Path(o.comptages) / f"{o.heure[:10]}.json", e.comptes)

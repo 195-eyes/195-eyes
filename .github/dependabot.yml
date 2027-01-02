@@ -9,6 +9,8 @@ updates:
     groups:
       actions:
         patterns: ['*']
+        update-types: [minor, patch] # un nouveau grand numéro vient seul, et attend une personne
+    open-pull-requests-limit: 20
   - package-ecosystem: npm
     directory: /
     schedule:

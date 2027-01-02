@@ -107,8 +107,8 @@ En place, dans `.github/` et sur GitHub (réglages publics relus le 31 décembre
 - Les contrôles cherchent les clés, les mots interdits, les identités et les chemins privés. Le garde-fou qui juge est celui de la version déjà approuvée, jamais celui de la demande.
 - CodeQL relit le code, zizmor relit les réglages de GitHub.
 - L'environnement « publication » n'accepte que la branche `main`.
-- L'environnement « dependances » aussi. Il garde la clé du robot, que lit un seul travail, une fois par jour, sans aucune action tierce autre que celle qui copie le dépôt. Il en tire un jeton d'une heure, pour ce dépôt seulement, sans droit sur ses réglages.
 - Aucune dépendance Node.
+- Les propositions de Dependabot ne reçoivent aucun secret, et aucune n'entre sans une personne.
 
 Hors du dépôt : les mêmes contrôles tournent sur le poste avant chaque commit et chaque envoi. Le robot GitHub travaille avec un jeton d'une heure.
 

@@ -1,0 +1,57 @@
+{
+ "lectures": {
+  "journal-officiel": {
+   "le": "2027-01-02",
+   "version": "JORF_20270101-210730.tar.gz"
+  },
+  "cldr": {
+   "le": "2027-01-02",
+   "version": "49.1.0"
+  },
+  "ue-833": {
+   "le": "2027-01-02",
+   "version": "02014R0833-20261218"
+  },
+  "ue-2642": {
+   "le": "2027-01-02",
+   "version": "02024R2642-20261116"
+  }
+ },
+ "non_lues": {},
+ "sites": {
+  "eisr.ru": {
+   "nom": "Expert Institute for Social Research (EISI)",
+   "motif": "nommé à l'annexe I du règlement (UE) 2024/2642 (gel des avoirs)",
+   "lien": "adresse du texte officiel",
+   "source": "ue-2642",
+   "depuis": "2027-01-02"
+  },
+  "readovka.news": {
+   "nom": "Readovka",
+   "motif": "nommé à l'annexe I du règlement (UE) 2024/2642 (gel des avoirs)",
+   "lien": "adresse du texte officiel",
+   "source": "ue-2642",
+   "depuis": "2027-01-02"
+  },
+  "catswhoplay.com": {
+   "nom": "Cats Who Play",
+   "motif": "nommé à l'annexe I du règlement (UE) 2024/2642 (gel des avoirs)",
+   "lien": "adresse du texte officiel",
+   "source": "ue-2642",
+   "depuis": "2027-01-02"
+  }
+ },
+ "votes": [],
+ "noms": [],
+ "disparus": {},
+ "a_relire": {
+  "journal-officiel": {},
+  "ue-833": {},
+  "ue-2642": {
+   "32026R2841 modifie le règlement 2024/2642, et ne se lit pas encore (réponse 404)": "2027-01-02",
+   "Expert Institute for Social Research (EISI) : nom nouveau, nommé à l'annexe I du règlement (UE) 2024/2642 (gel des avoirs) ; sites écartés : 1": "2027-01-02",
+   "Readovka : nom nouveau, nommé à l'annexe I du règlement (UE) 2024/2642 (gel des avoirs) ; sites écartés : 1": "2027-01-02",
+   "Cats Who Play : nom nouveau, nommé à l'annexe I du règlement (UE) 2024/2642 (gel des avoirs) ; sites écartés : 1": "2027-01-02"
+  }
+ }
+}

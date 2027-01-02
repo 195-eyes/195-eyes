@@ -6,8 +6,9 @@ Une ligne à l'entrée : id, l (langue), titre, resume, pour (les pays dont ce t
 net (parmi « pour », ceux dont le second juge est très sûr), q (0 : ce titre a déjà été lu, il n'expose personne),
 petit (ce que le petit modèle a déjà répondu et que le grand n'a pas encore tranché ; « ? » : il doute qu'il n'y ait aucun danger),
 vers (les langues voulues ; toutes, si la ligne ne le dit pas), meme (des titres [id, langue, titre] : racontent-ils le même événement ?),
-seule (cette question est la seule raison de lire ce titre).
-À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « m », la sûreté que l'événement est le même ; « q », 1 si le titre expose une personne privée ;
+fait (ce titre raconte-t-il un fait précis ?), seule (ces questions sont la seule raison de lire ce titre), muet (ce titre ne se montrera pas : trop long, ou
+dans une langue que nous traduisons mal ; les juges le lisent comme un autre, parce qu'il compte).
+À la sortie : id ; « v » et « w », la réponse du troisième juge pour chacun de ces pays ; « m », la sûreté que l'événement est le même, ou que le fait est précis ; « q », 1 si le titre expose une personne privée ;
 « e », les réponses du petit qui attendent le grand ;
 « t », les traductions qui ont tout passé ; « r », la raison des refus.
 Une ligne « mots » est un événement de « Comparer » : ses titres, et ce qu'on sait déjà des mots qui changent (tri/mots.py). Elle revient complétée.
@@ -195,8 +196,8 @@ class Modele:
         return self._lettre(case, meme.demande(a["l"], a["titre"], langue, titre), meme.lire)
 
     def preciser(self, a: dict, _: str, case: int) -> float | None:
-        """La sûreté que ce titre raconte un fait précis. Rien s'il n'a pas répondu."""
-        return self._lettre(case, meme.est_precis(a["l"], a["titre"]), meme.lire)
+        """La sûreté que ce titre raconte un fait précis. Rien s'il n'a pas répondu ; zéro si sa réponse est illisible."""
+        return self._trancher(case, meme.est_precis(a["l"], a["titre"]), meme.lire)
 
     def copier(self, question: str, case: int) -> str | None:
         """Quelques mots recopiés d'un titre. Rien s'il n'a pas répondu ; vide s'il ne s'arrête pas de lui-même."""
@@ -206,15 +207,18 @@ class Modele:
         return None if not isinstance(texte, str) else nu(texte) if choix.get("finish_reason") == "stop" else ""
 
     def opposer(self, x: dict, y: dict, case: int) -> float | None:
-        """La sûreté que les mots de ces deux titres nomment le même acte autrement. Rien s'il n'a pas répondu.
-        Ni A, ni B, ni C : dans le doute, c'est la même chose. Redemander donnerait la même réponse, et l'événement attendrait toujours."""
-        muet = False
+        """La sûreté que les mots de ces deux titres nomment le même acte autrement. Rien s'il n'a pas répondu ; zéro si sa réponse est illisible."""
+        return self._trancher(case, mots.comparer(x, y), mots.lire)
 
-        def lire(chances: list[dict]) -> float | None:
-            nonlocal muet
-            muet = (s := mots.lire(chances)) is None
+    def _trancher(self, case: int, question: str, lire) -> float | None:
+        """Comme _lettre, mais une réponse illisible vaut zéro : redemander donnerait la même, et l'événement attendrait toujours."""
+        illisible = False
+
+        def relire(chances: list[dict]) -> float | None:
+            nonlocal illisible
+            illisible = (s := lire(chances)) is None
             return s
-        return 0.0 if (s := self._lettre(case, mots.comparer(x, y), lire)) is None and muet else s
+        return 0.0 if (s := self._lettre(case, question, relire)) is None and illisible else s
 
     def exposer(self, a: dict, _: str, case: int) -> float | None:
         """La chance que ce titre expose une personne privée. Rien s'il n'a pas répondu."""
@@ -392,7 +396,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
             return juge3.ATTEND if net and not haut else None
         sur = votes[n, pays][0]
         if net and sur >= juge3.SUR:
-            return juge3.COMPTE if articles[n].get("muet") else juge3.MONTRE
+            return juge3.MONTRE
         return juge3.COMPTE if sur >= (juge3.GRAND if haut else juge3.NON if net else juge3.HESITE) else sur
 
     def a_lire(sur: float = juge3.MONTRE) -> list[int]:
@@ -439,7 +443,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         heure = fin(MEMES)
         memes = lettres(grand, "un fait précis", [[(n, a, ["fait"])] for n, a in enumerate(articles) if a.get("fait")], heure, preciser, meme.PRECISE)
         memes |= lettres(grand, "même événement", [[x] for x in sorted(((n, a, [x[0] for x in a["meme"]]) for n, a in enumerate(articles) if a.get("meme")), key=lambda x: x[1]["meme"][0][0])], heure, rapprocher, meme.CONSIGNE)
-        hesitants = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and (accord(n, p) is None or (accord(n, p) == juge3.ATTEND and not a.get("muet")))]
+        hesitants = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and accord(n, p) in (None, juge3.ATTEND)]
         coins = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("part", ()) if p not in a.get("pour", ())]
         avant, heure = time.time(), fin(HESITANTS)
         votes = lettres(grand, "votes du grand", hesitants, heure - (heure - avant) * AU_COIN * bool(coins), trancher, juge3.RETENUE)

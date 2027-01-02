@@ -281,7 +281,7 @@ class Edition:
             compare = len(comparer) < EVENEMENTS and len({a["de"] for a in xs}) >= SEPT
             if not (compare or silences):
                 continue
-            r[k] = {"tete": self.titre(xs[0]), "sujets": e["sujets"], "pays": e["pays"], "t": [self.titre(a) for a in xs]}
+            r[k] = {"tete": self.titre(xs[0]), "sujets": e["sujets"], "pays": e["pays"], "t": [self.titre(a) for a in xs if editer.un_fait(self.f, a)]}  # « t » : ceux qui peuvent prendre la place de la tête, dans une langue où elle n'a pas de traduction
             if compare:
                 places = mots.surligner([editer.mots_de(self.f, a) for a in xs], self.f.autres) if mots.PROUVE else {}
                 comparer.append({"evenement": k, "lignes": [{"t": self.titre(a)} | ({"mots": x} if (x := places.get(identite(a))) else {}) for a in xs]})

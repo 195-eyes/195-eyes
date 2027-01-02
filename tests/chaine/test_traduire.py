@@ -99,6 +99,8 @@ class Traduire(unittest.TestCase):
         self.assertEqual(sens.lire([]), 0)
         with mock.patch.object(sens, "severes", return_value=frozenset({"el"})):
             self.assertEqual([sens.seuil(*x) for x in (("fr", "en"), ("el", "en"), ("fr", "ar"))], [sens.SUR, sens.SEVERE, sens.SEVERE])
+        d = [sens.demande("pt", "Um título", v, "Un titre") for v in sens.LANGUES]
+        self.assertTrue(all(x.startswith(f"{sens.CONSIGNE}\n\nOriginal (pt): Um título\n") for x in d) and len(set(d)) == 6)
 
     def test_les_langues_montrees_ont_toutes_reussi(self):
         """referentiel/langues-montrees.json : 92 justes sur 100 au moins, sur une quarantaine de titres lus, et aucune langue sévère qui ne se montre pas."""
@@ -107,8 +109,6 @@ class Traduire(unittest.TestCase):
         for langue, (bons, lus) in x["lus"].items():
             self.assertTrue(lus >= 37 and bons / lus >= 0.92, langue)
         self.assertLessEqual(set(x["severes"]), set(x["montrees"]))
-        d = [sens.demande("pt", "Um título", v, "Un titre") for v in sens.LANGUES]
-        self.assertTrue(all(x.startswith(f"{sens.CONSIGNE}\n\nOriginal (pt): Um título\n") for x in d) and len(set(d)) == 6)
 
     def test_le_temps_est_tenu(self):
         d = time.time()
@@ -183,13 +183,13 @@ class Traduire(unittest.TestCase):
         r, = self.verser(Faux(BON, votes={"PT": None}), Faux(BON, votes={"PT": .95}), [ARTICLE | {"pour": ["PT"], "net": ["PT"], "sur": 1}])
         self.assertEqual((r["v"], r["t"]), ({"PT": juge3.ATTEND}, BON))
 
-    def test_un_titre_qui_ne_fait_que_compter_ne_derange_pas_le_grand(self):
-        """Trop long, ou dans une langue que nous traduisons mal : il compte, et personne ne perd de temps à le montrer."""
+    def test_un_titre_qui_ne_se_montrera_pas_se_juge_comme_un_autre(self):
+        """Trop long, ou dans une langue que nous traduisons mal : il compte autant, et personne ne perd de temps à le traduire."""
         grand, petit = Faux(BON, votes={"PT": 1.0}), Faux(BON, votes={"PT": .95})
         r = self.verser(grand, petit, [ARTICLE | {"pour": ["PT"], "net": ["PT"], "muet": 1, "vers": []}])
-        self.assertEqual((r, petit.vus), ([{"id": "a", "v": {"PT": juge3.ATTEND}, "t": {}, "r": {}}], []))
-        r, = self.verser(grand, petit, [ARTICLE | {"pour": ["PT"], "net": ["PT"], "haut": ["PT"], "muet": 1, "vers": []}])  # un pays surveillé : le grand le lit, il compte, rien de plus
-        self.assertEqual(r["v"], {"PT": juge3.COMPTE})
+        self.assertEqual((r, petit.vus), ([{"id": "a", "v": {"PT": juge3.MONTRE}, "t": {}, "r": {}}], []))
+        r, = self.verser(grand, petit, [ARTICLE | {"pour": ["PT"], "net": ["PT"], "haut": ["PT"], "muet": 1, "vers": []}])
+        self.assertEqual(r["v"], {"PT": juge3.MONTRE})
 
     def test_le_petit_n_est_pas_redemande(self):
         """Le grand n'a pas répondu : la réponse du petit revient avec le titre, et seul le grand est interrogé la fois d'après."""

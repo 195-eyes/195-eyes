@@ -518,6 +518,19 @@ class Assembler(unittest.TestCase):
             e, _ = self.edition(confirmer(f))
         self.assertEqual((e["vues"]["FR"]["n"], e["vues"]["FR"]["parlent"]["DE"]["t"], e["titres"]), (1, [], []))
 
+    def test_une_presse_ne_compte_pas_moins_parce_que_nous_la_traduisons_mal(self):
+        """Un seul média reconnu, et des juges très sûrs : l'œil s'ouvre comme pour une langue montrée. Le titre, lui, ne sort pas."""
+        f = fenetre(([article(0, "a1.de"), article(1, "a1.de")], OUI))
+        for montrees, titres in ((None, True), (frozenset({"fr"}), False)):
+            with self.subTest(montrees), mock.patch.object(editer, "langues_sures", return_value=montrees):
+                a = next(iter(f.articles.values()))
+                f.tiers = {f"{editer.identite(a)} FR": juge3.ATTEND}
+                self.assertTrue(editer.a_relire(f, a, "FR"))  # le grand doit encore répondre : ce n'est pas « rien »
+                f.tiers = {f"{editer.identite(x)} FR": juge3.MONTRE for x in f.articles.values()}
+                f.prives = {editer.identite(x): 0 for x in f.articles.values()}
+                self.assertTrue(editer.ouvert(f, list(f.articles.values()), "FR"))
+                self.assertEqual(editer.montrable(f, a), titres)
+
     def test_un_titre_qui_expose_quelqu_un_compte_sans_se_montrer(self):
         xs = [article(n, s) for s in ("a1.de", "a2.de") for n in range(2)]
         e, preuves = self.edition(confirmer(fenetre((xs, OUI)), prives=("https://a1.de/0",)))

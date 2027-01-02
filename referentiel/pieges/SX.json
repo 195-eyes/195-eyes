@@ -431,6 +431,34 @@
     "Philipsburg",
     "neerlandesa"
    ]
+  },
+  {
+   "mot": "Sint Maarten",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "sens": "hôpital de Malines et villages de Belgique et des Pays-Bas",
+   "ecarte_si": [
+    "Malines",
+    "Mechelen",
+    "Mecheln",
+    "Ypres",
+    "hôpital",
+    "hospital",
+    "clinique",
+    "Klinik",
+    "AZ Sint",
+    "Krankenhaus"
+   ],
+   "garde_si": [
+    "Philipsburg",
+    "Caraïbes",
+    "Caribbean",
+    "Karibik",
+    "Antilles"
+   ]
   }
  ],
  "voisins": [

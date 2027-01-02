@@ -167,6 +167,43 @@
     "uk"
    ],
    "quoi": "Dublin"
+  },
+  {
+   "mot": "Dáil",
+   "langues": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl",
+    "pt"
+   ],
+   "quoi": "chambre basse du Parlement"
+  },
+  {
+   "mot": "Garda commissioner",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chef de la police"
+  },
+  {
+   "mot": "Garda Síochána",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "police nationale"
+  },
+  {
+   "mot": "garda investigation",
+   "langues": [
+    "en"
+   ],
+   "quoi": "enquête de la police nationale"
   }
  ],
  "metonymes": [

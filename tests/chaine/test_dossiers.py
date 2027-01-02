@@ -113,6 +113,19 @@ class Rafraichir(unittest.TestCase):
             self.passage(jours)
         self.assertEqual(self.r["noms"]["PT"], NOUVEAU)
 
+    def test_une_personne_deja_au_dossier_reste_tant_qu_elle_est_en_poste(self):
+        self.fiches |= {"Q45": pays("Q1", "Q2"), "Q2": personne("Discrète Inventée")}
+        for jours in (0, 1.1):
+            self.passage(jours)
+        self.fiches["Q2"] = personne("Discrète Inventée", ("fr", "en", "es"))  # la fiche a perdu des langues
+        for jours in (8, 9.1):
+            self.passage(jours)
+        self.assertEqual(self.r["noms"]["PT"]["dirigeant"]["fr"], ["Aurélio Inventado", "Discrète Inventée"])
+        self.fiches["Q45"] = pays("Q1")
+        for jours in (16, 17.1):
+            self.passage(jours)
+        self.assertEqual(self.r["noms"]["PT"], NOUVEAU)
+
     def test_une_fiche_d_un_seul_nom_commun_ne_suffit_pas(self):
         self.fiches["Q1"] = {"labels": {"mul": {"value": "Une Plaisanterie"}}, "claims": {"P31": [lien("Q5")]}}
         self.assertEqual((self.passage()["attend"], self.r["refuses"]), ({}, {}))

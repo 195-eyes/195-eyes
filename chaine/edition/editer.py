@@ -29,6 +29,7 @@ import juge3  # noqa: E402
 import meme  # noqa: E402
 import mots  # noqa: E402
 from juge3 import GRAND  # noqa: E402
+from lieux import Lieux  # noqa: E402
 from registre import Registre  # noqa: E402
 
 FENETRE = datetime.timedelta(hours=24)
@@ -245,8 +246,13 @@ def retraits() -> frozenset[str]:
 def retire(u: str) -> bool:
     """Ce titre a-t-il été retiré à la demande de quelqu'un ? Le même article sous une autre adresse (« www. », « m. », « /amp », « &utm_source=… ») ne le
     fait pas revenir. Le dépôt ne garde qu'une empreinte : si l'adresse retirée portait elle-même une provenance, l'adresse nue n'est pas reconnue."""
-    liste = retraits()
-    if not liste or not u:
+    return bool(u) and _retire(u, retraits())
+
+
+@functools.lru_cache(None)
+def _retire(u: str, liste: frozenset[str]) -> bool:
+    """La même question revient pour chaque pays et chaque page : une seule réponse par adresse."""
+    if not liste:
         return False
     p = urllib.parse.urlsplit(u)
     nu = re.sub(r"^(?:www|m|mobile|amp|cdn)\.", "", p.netloc)
@@ -515,7 +521,7 @@ def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tup
     return a_dire, [(a, tete) for a, tete in questions if not tete or f"{identite(a)} {identite(tete)}" not in f.memes]
 
 
-def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list[dict] = (), resumes: dict[str, str] | None = None, questions: list[tuple[dict, dict | None]] = ()) -> list[dict]:
+def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list[dict] = (), resumes: dict[str, str] | None = None, questions: list[tuple[dict, dict | None]] = (), lieux=None) -> list[dict]:
     """Les titres à vérifier et à traduire, les plus utiles d'abord : ceux de « plus » (événements), puis le premier titre de chaque
     couple de pays, puis le deuxième, puis un titre « à part » par couple. « vers » : les langues qui lui manquent encore."""
     rangs: dict[str, tuple] = {}
@@ -583,6 +589,9 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i],
                **({"ouvre": o} if (o := [p for p in votes[i][0] if p in ouvre[i]]) else {}), **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"certain": certain} if (certain := [p for p in votes[i][0] if vus[i]["p"][p][1] >= CERTAIN]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := oui[i] | {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"sur": 1} if i in ailleurs else {}), **({"q": f.prives[i]} if i in f.prives else {})}
               for i in sorted(rangs, key=rangs.get) if (vers[i] or i not in f.prives or any(votes[i]))]
+    for x in lignes if lieux else ():  # ce que nos dossiers savent d'un lieu, quand le titre ne nomme pas le pays (tri/lieux.py)
+        if dits := {p: d for p in x["pour"] if (d := lieux(x["titre"], x["resume"], x["l"], p))}:
+            x["lieux"] = dits
     # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
     connues = {x["id"]: x for x in lignes}
     seules = []
@@ -649,7 +658,7 @@ def principal() -> int:
     evenements = json.loads(pathlib.Path(o.evenements).read_text(encoding="utf-8"))["evenements"] if o.evenements else []
     montrer, questions = accueillir(f, evenements)
     f.oublier_les_questions()
-    liste = a_surligner(f, evenements) + a_traduire(f, parlent, part, reprises, [*montrer, *themes.a_demander(f, reprises, passe)], questions=questions, resumes={a["u"]: a["x"].removeprefix(a["ti"]).removeprefix(" — ") for a in tranche if "x" in a})
+    liste = a_surligner(f, evenements) + a_traduire(f, parlent, part, reprises, [*montrer, *themes.a_demander(f, reprises, passe)], questions=questions, resumes={a["u"]: a["x"].removeprefix(a["ti"]).removeprefix(" — ") for a in tranche if "x" in a}, lieux=Lieux())
     cible = pathlib.Path(o.a_traduire)
     cible.parent.mkdir(parents=True, exist_ok=True)
     for n, part_de in enumerate(partager(liste, o.parts) if o.parts else [liste]):

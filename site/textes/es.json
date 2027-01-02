@@ -1,0 +1,835 @@
+{
+ "commun": {
+  "nom": "195 Eyes",
+  "slogan": "Lea las noticias con los ojos de los demás.",
+  "langue": "Español",
+  "onglets": {
+   "aujourdhui": "Hoy",
+   "sujets": "Temas",
+   "comparer": "Comparar",
+   "inapercu": "Pasó inadvertido",
+   "pays": "Países",
+   "donnees": "Datos"
+  },
+  "phrases": {
+   "aujourdhui": "Lo que otros países dicen {du_pays}.",
+   "sujets": "Escriba un tema y vea qué países hablan de él.",
+   "comparer": "El mismo acontecimiento, contado por siete países.",
+   "inapercu": "Lo que es noticia en el mundo y casi no aparece en {presse}.",
+   "pays": "La ficha de cada país: su prensa, lo que cuenta y quién habla de él.",
+   "donnees": "Quién habla de quién: cifras para leer, citar y descargar."
+  },
+  "pied": {
+   "choix": "Mis países y mis temas",
+   "comment": "Cómo funciona",
+   "methode": "Metodología",
+   "apropos": "Sobre este sitio",
+   "mentions": "Aviso legal",
+   "confidentialite": "Privacidad",
+   "signaler": "Informar de un error",
+   "robot": "Robot"
+  },
+  "boutons": {
+   "aller_contenu": "Ir al contenido",
+   "menu": "Abrir el menú",
+   "fermer": "Cerrar",
+   "retour": "Volver a la página anterior",
+   "voir_tout": "Ver toda la lista",
+   "reduire": "Acortar la lista",
+   "chercher": "Buscar",
+   "reessayer": "Intentar de nuevo",
+   "annuler": "Cancelar",
+   "preuve": "Ver los artículos del recuento",
+   "arreter": "Detener las animaciones",
+   "relancer": "Reanudar las animaciones"
+  },
+  "choix": {
+   "votre_pays": "Su país",
+   "changer_pays": "Cambiar de país",
+   "chercher_pays": "Buscar un país",
+   "aucun_pays": "Ningún país tiene ese nombre.",
+   "devine": "Hemos elegido esta página por el idioma y la zona horaria de su dispositivo. Puede cambiarla.",
+   "changer_langue": "Cambiar de idioma",
+   "territoires": "Territorios con prensa propia"
+  },
+  "vous": {
+   "nom": "su país",
+   "pays": "su país",
+   "du_pays": "de su país",
+   "en_pays": "en su país",
+   "presse": "la prensa de su país"
+  },
+  "regions": {
+   "AF": "África",
+   "AM": "América",
+   "AS": "Asia",
+   "EU": "Europa",
+   "OC": "Oceanía"
+  },
+  "maj": {
+   "date": "Actualizado el {date}, {heure}",
+   "date_utc": "Actualizado el {date}, {heure}, tiempo universal",
+   "prochaine": "Próxima actualización (hora aproximada): {heure}.",
+   "rythme": "Hay una cada tres horas."
+  },
+  "nombres": {
+   "articles": {
+    "one": "1 artículo",
+    "other": "{n} artículos"
+   },
+   "medias": {
+    "one": "1 medio",
+    "other": "{n} medios"
+   },
+   "autres_medias": {
+    "one": "de otro medio",
+    "other": "de otros {n} medios"
+   },
+   "pays": {
+    "one": "1 país",
+    "other": "{n} países"
+   }
+  },
+  "titre": {
+   "lire": "Leer el artículo",
+   "lire_traduit": "Leer el artículo traducido",
+   "lire_traduit_note": "Abre el artículo en {service}, un servicio de traducción ajeno a este sitio.",
+   "lire_note": "Se abre en el sitio web de {media}.",
+   "copier": "Copiar la cita",
+   "copie": "Cita copiada",
+   "automatique": "Traducción automática",
+   "origine": "Titular original",
+   "langue_origine": "Idioma original: {langue}",
+   "reprises": {
+    "one": "Noticia de agencia publicada por un medio",
+    "other": "Noticia de agencia publicada por {n} medios"
+   },
+   "etat": "Controlado por un Estado",
+   "proprio": "Propietario: {nom}",
+   "reponse": "Respuesta de la persona aludida",
+   "etat_detail": "Este medio está controlado por un Estado ({nom}), según [State Media Monitor](smm)."
+  },
+  "oeil": {
+   "ouvert": "{Presse2} habla {du_pays}",
+   "ferme": "{nom2}: hoy no hemos encontrado nada con certeza",
+   "vide": "{nom2}: no leemos ningún periódico",
+   "echec": "{nom2}: esta vez no hemos podido leer la prensa"
+  },
+  "etats": {
+   "rien_sur": "Hoy no hemos encontrado nada que podamos dar por seguro.",
+   "rien_sur_detail": "Puede que se nos haya escapado un artículo. Cuando dudamos, no mostramos nada.",
+   "aucun_journal": "No leemos ningún periódico de este país o territorio.",
+   "aucun_journal_detail": "Nuestras fuentes no nos dan ninguno que podamos leer.",
+   "lecture_echouee": "Esta vez no hemos podido leer la prensa de este país o territorio.",
+   "lecture_echouee_detail": "Lo intentaremos de nuevo en la próxima actualización.",
+   "verification": "Todavía estamos comprobando nuestras fuentes sobre este país o territorio.",
+   "verification_detail": "Mientras no terminemos, no mostraremos ningún titular que hable de él.",
+   "sans_traduction": "{Presse2} habla {du_pays}, pero sus titulares esperan una traducción fiable.",
+   "sans_traduction_detail": "Los titulares originales están en la lista de artículos del recuento.",
+   "tu": "{Presse2} habla {du_pays}, pero no mostramos sus titulares hasta que termine la votación en Francia.",
+   "sans_titre": "{Presse2} habla {du_pays}, pero por ahora no podemos mostrar ninguno de sus titulares.",
+   "titre_attente": "Titular a la espera de una traducción fiable.",
+   "peu_medias": "No leemos suficientes medios {en_pays} para poder decirlo.",
+   "silence": "Hasta el {date} a las {heure}, hora de París, no mostramos ni contamos ningún titular sobre las elecciones en Francia.",
+   "silence_titres": "Hasta el {date} a las {heure}, hora de París, no mostramos ningún titular sobre las elecciones en Francia.",
+   "silence_detail": "La ley francesa prohíbe anunciar un resultado antes de que termine la votación. Guardamos silencio en todos los idiomas.",
+   "hors_ligne": "No tiene conexión. Esta es la última página guardada en este dispositivo, del {date}, {heure}.",
+   "copie": "El sitio no responde. Esta es la última página guardada en este dispositivo, del {date}, {heure}.",
+   "hors_ligne_rien": "No tiene conexión y no hay ninguna página guardada en este dispositivo.",
+   "page_ancienne": "La actualización siguiente se ha retrasado. Esta página es del {date}, {heure}.",
+   "pays_ancien": "Las últimas cifras de esta página no han pasado nuestros controles. Estas son del {date}, {heure}.",
+   "langue_ancienne": "Los nuevos titulares aún no están listos en español. Estos son del {date}, {heure}.",
+   "gdelt_absent": "GDELT, nuestra fuente principal, no responde. Publicamos con los canales RSS de los periódicos: hay menos titulares que de costumbre.",
+   "gdelt_partiel": "GDELT, nuestra fuente principal, ha dado menos artículos que de costumbre. Las cifras de hoy pueden ser más bajas.",
+   "traduction_absent": "La traducción automática no ha funcionado en esta actualización. Algunos titulares quedan en su idioma y otros faltan.",
+   "flux_absent": "Los canales RSS de los periódicos no responden. Publicamos solo con GDELT: pueden faltar países pequeños.",
+   "flux_partiel": "Una parte de los canales RSS de los periódicos no responde. Pueden faltar países pequeños.",
+   "sommeil": "El sitio ya no se actualiza. Los titulares solo se quedan aquí ocho días, así que se han borrado todos. Las cifras siguen.",
+   "sans_js": "Esta página se puede leer sin JavaScript. Para buscar y para guardar sus preferencias sí hace falta."
+  }
+ },
+ "aujourdhui": {
+  "compte": {
+   "one": "Un país habla {du_pays}.",
+   "other": "{n} países hablan {du_pays}."
+  },
+  "compte_moins": {
+   "one": "Al menos un país habla {du_pays}.",
+   "other": "Al menos {n} países hablan {du_pays}."
+  },
+  "sur_lus": "De los {lus} países y territorios cuya prensa leemos, en las últimas veinticuatro horas.",
+  "vide": "Hoy el mundo tiene los ojos puestos en otro lugar.",
+  "vide_detail": "No hemos encontrado nada que podamos dar por seguro sobre {pays} en la prensa de los demás países.",
+  "vide_ou": "Los países de los que más se habla",
+  "cinq": "Cinco titulares para leer",
+  "titres": "Titulares para leer",
+  "moins_de_cinq": {
+   "one": "Un titular para leer",
+   "other": "{n} titulares para leer"
+  },
+  "mur": {
+   "aide": "Toque un ojo para leer sus titulares.",
+   "glisser": "Deslice para ver los demás países.",
+   "ouvert": "Ojo abierto: la prensa de ese lugar habla {du_pays}.",
+   "ferme": "Ojo cerrado: hoy no hemos encontrado nada que podamos dar por seguro.",
+   "vide": "Espacio vacío: no leemos ningún periódico de allí, o la lectura ha fallado.",
+   "liste": "Todos los países, en una lista"
+  },
+  "fiche": {
+   "titre": "Lo que {presse2} dice {du_pays}",
+   "compte": "{articles} en {medias}, es decir, el {part} de los artículos leídos en esa prensa.",
+   "suivant": "País siguiente",
+   "precedent": "País anterior"
+  },
+  "preuve": {
+   "titre": "Los artículos del recuento",
+   "regle": "Decimos que un país habla {du_pays} cuando al menos dos de sus medios, uno de ellos reconocido, han publicado en las últimas veinticuatro horas un artículo que trata realmente {du_pays}.",
+   "un_seul": "Allí solo leemos un medio. Es un medio reconocido, así que basta.",
+   "autres": {
+    "one": "Y 1 artículo {autres_medias}, que entra en el recuento, pero no se muestra.",
+    "other": "Y {n} artículos {autres_medias}, que entran en el recuento, pero no se muestran."
+   },
+   "sans_titre": "Leer el artículo (titular no mostrado)",
+   "autres_detail": "Contamos los artículos de todos los medios que leemos, pero solo mostramos los medios que reconocen dos listas independientes."
+  },
+  "change": {
+   "titre": "Lo que cambia",
+   "plus": {
+    "one": "{Presse2} habla {du_pays} más que de costumbre.",
+    "other": "{Presse2} habla {du_pays} {n} veces más que de costumbre."
+   },
+   "moins": {
+    "one": "{Presse2} habla {du_pays} menos que de costumbre.",
+    "other": "{Presse2} habla {du_pays} {n} veces menos que de costumbre."
+   },
+   "sujet": "Tema más frecuente: {sujet}.",
+   "preuve": "{articles} en {medias} hoy, en comparación con los treinta días anteriores.",
+   "rien": "Hoy no hay ninguna diferencia clara con los treinta días anteriores.",
+   "attente": "Para comparar hacen falta treinta días de cifras. Todavía no los tenemos."
+  },
+  "apart": {
+   "titre": "Deportes, cultura, viajes, sucesos",
+   "compte": {
+    "one": "1 artículo de este tipo. Se cuenta aparte y no abre ningún ojo.",
+    "other": "{n} artículos de este tipo. Se cuentan aparte y no abren ningún ojo."
+   },
+   "vide": "Hoy no hemos encontrado nada que podamos dar por seguro en este apartado."
+  },
+  "suivis": "Sus países y sus temas",
+  "fin": "Eso es todo en esta actualización."
+ },
+ "sujets": {
+  "question": "¿Qué tema?",
+  "exemple": "Por ejemplo: inflación",
+  "langues": "Puede escribir en cualquiera de los seis idiomas del sitio.",
+  "effacer": "Borrar la búsqueda",
+  "proposes": {
+   "one": "1 tema sugerido",
+   "other": "{n} temas sugeridos"
+  },
+  "du_jour": "Los temas del día",
+  "compte": {
+   "one": "1 de los {lus} países cuya prensa leemos habla de este tema.",
+   "other": "{n} de los {lus} países cuya prensa leemos hablan de este tema."
+  },
+  "compte_moins": {
+   "one": "Al menos 1 de los {lus} países cuya prensa leemos habla de este tema.",
+   "other": "Al menos {n} de los {lus} países cuya prensa leemos hablan de este tema."
+  },
+  "qui": "Los países que hablan de este tema",
+  "titres": "Sus titulares",
+  "depuis": "Primer artículo encontrado: {date}, {heure}, en {presse2}.",
+  "non_lus": {
+   "one": "Falta 1 país o territorio, del que no leemos ningún periódico.",
+   "other": "Faltan {n} países y territorios, de los que no leemos ningún periódico."
+  },
+  "aucun": "Este tema está en nuestro diccionario, pero hoy no hemos encontrado nada que podamos dar por seguro.",
+  "trop_rare": "Hemos encontrado este tema, pero no en suficientes medios para decir que un país habla de él.",
+  "inconnu": "No conocemos este tema. Pruebe con otra palabra, o con una más corta.",
+  "inconnu_detail": "El buscador conoce lugares, instituciones, acontecimientos y temas. No da ninguna respuesta sobre particulares.",
+  "panne": "No se ha podido hacer la búsqueda. Compruebe su conexión e inténtelo de nuevo."
+ },
+ "comparer": {
+  "intro": "Un mismo acontecimiento, contado en {n} países. Las palabras resaltadas son las que cambian.",
+  "intro_sans_mots": "Un mismo acontecimiento, contado en {n} países. No resaltamos ninguna palabra: no estamos lo bastante seguros de las diferencias.",
+  "evenements": "Los acontecimientos del día",
+  "autre_evenement": "Ver otro acontecimiento",
+  "remplacer": "Cambiar este titular por otro",
+  "remplacer_par": "Elegir otro país que hable de ello",
+  "remplacer_aucun": "No tenemos otro país que proponer para este acontecimiento.",
+  "choix": "Cómo se eligen estos acontecimientos",
+  "choix_detail": "La máquina toma acontecimientos presentes en muchos países, nunca más de tres a la vez. Para cada uno elige siete países de regiones distintas, con un titular cuya traducción es fiable.",
+  "note": "El sitio muestra las palabras de cada uno. No dice quién tiene razón.",
+  "vide": "No hay ningún acontecimiento que comparar en esta actualización.",
+  "vide_detail": "Hace falta uno que aparezca en la prensa de siete países, con titulares bien traducidos."
+ },
+ "inapercu": {
+  "titre": "El mundo habla de ello. {Presse}, casi nada.",
+  "compte": {
+   "one": "Se habla de ello en otro país.",
+   "other": "Se habla de ello en otros {n} países."
+  },
+  "manque": {
+   "one": "1 país cuya prensa casi no habla de ello",
+   "other": "{n} países cuya prensa casi no habla de ello"
+  },
+  "presse_compte": "En {presse} hemos encontrado {articles}.",
+  "presse_zero": "En {presse} no hemos encontrado ningún artículo.",
+  "rattraper": "Lo que dice de ello la prensa de otros países",
+  "note": "Constatamos una ausencia en los medios que leemos. No sabemos a qué se debe.",
+  "rien": "Hoy no hemos encontrado ningún gran tema que falte en {presse}.",
+  "rien_detail": "Buscamos temas presentes en al menos treinta países.",
+  "sans_traduction": {
+   "one": "Hemos encontrado {n} gran tema casi ausente en {presse}, pero sus titulares esperan una traducción fiable.",
+   "other": "Hemos encontrado {n} grandes temas casi ausentes en {presse}, pero sus titulares esperan una traducción fiable."
+  },
+  "sans_titre": "Hemos encontrado grandes temas casi ausentes en {presse}, pero por ahora no podemos mostrar sus titulares.",
+  "peu_medias_detail": "Leemos {medias}. Hacen falta al menos {medias_minimum} para hablar de una ausencia.",
+  "pas_cherche": "Por ahora no podemos decir de qué habla poco {presse}.",
+  "pas_cherche_detail": "Necesitamos dos días completos de lectura. Si falta una sola hora, preferimos callar."
+ },
+ "pays": {
+  "liste": "Todos los países y territorios",
+  "territoire": "Un territorio con prensa propia. Esta página no toma partido sobre su estatus.",
+  "parle_aujourdhui": "De qué habla hoy esta prensa",
+  "dit_de_vous": "Lo que esta prensa dice {du_pays2}",
+  "votre_pays": "Este es su país. Lo que los demás dicen de él está en la página [Hoy](aujourdhui).",
+  "choisir": "Elegir como mi país",
+  "qui_parle": "Quién habla más {du_pays}",
+  "regarde": "De qué países habla esta prensa",
+  "part": "{part} de sus artículos",
+  "courbe": "Los últimos treinta días",
+  "courbe_legende": "Cuántos países hablan {du_pays}, día a día",
+  "courbe_manque": "Día sin datos",
+  "medias": "Los grandes medios",
+  "medias_note": "Una selección de los medios reconocidos que leemos. No es una clasificación.",
+  "medias_ouvrir": "Abrir el sitio web de {media}",
+  "medias_lus": {
+   "one": "1 medio leído",
+   "other": "{n} medios leídos"
+  },
+  "intro": {
+   "souvent": "Desde hace treinta días, más de la mitad de los países cuya prensa leemos hablan {du_pays} cada día.",
+   "ordinaire": {
+    "one": "En un día normal, la prensa de un solo país habla {du_pays}.",
+    "other": "En un día normal, la prensa de {n} países habla {du_pays}."
+   },
+   "rare": {
+    "one": "Es raro que la prensa de más de un país hable {du_pays} el mismo día.",
+    "other": "Es raro que la prensa de más de {n} países hable {du_pays} el mismo día."
+   },
+   "jour_plus": {
+    "one": "Hoy es uno, más que de costumbre.",
+    "other": "Hoy son {n}, más que de costumbre."
+   },
+   "jour_pareil": {
+    "one": "Hoy es uno.",
+    "other": "Hoy son {n}, como de costumbre."
+   },
+   "jour_moins": {
+    "one": "Hoy es solo uno.",
+    "other": "Hoy son solo {n}."
+   },
+   "jour_zero": "Hoy no hemos encontrado nada que podamos dar por seguro.",
+   "premier": "{Presse2} es la que más habla de ello: {part} de sus artículos.",
+   "suivants": "También se habla mucho {liste_en_pays}.",
+   "sa_presse": "A su vez, {presse} habla sobre todo {liste_du_pays}.",
+   "ses_sujets": "Lo que más se repite hoy en esta prensa: {sujets}.",
+   "lecture": "Leemos {medias} {en_pays}."
+  }
+ },
+ "donnees": {
+  "part_note": "No todos los países tienen el mismo número de medios. Por eso comparamos porcentajes, nunca totales: de cada 100 artículos leídos en un país, cuántos hablan de otro.",
+  "oeil_note": "Cuanto más abierto está el ojo, mayor es el porcentaje.",
+  "peu_note": "Pocos medios leídos: esta cifra puede cambiar mucho de un día para otro.",
+  "tableau": "La tabla",
+  "trier": "Ordenar por: {colonne}",
+  "colonnes": {
+   "regarde_par": "Prensa de",
+   "regarde": "País del que se habla",
+   "part": "Porcentaje de los artículos leídos",
+   "articles": "Artículos",
+   "medias": "Medios leídos",
+   "aujourdhui": "Hoy",
+   "habitude": "De costumbre",
+   "ecart": "Diferencia",
+   "jour": "Día"
+  },
+  "qui": {
+   "titre": "Quién habla de quién",
+   "phrase": "Elija un país y vea qué prensa habla más de él y de quién habla la de ese país.",
+   "parle_de": "Quién habla {du_pays}",
+   "sa_presse": "De quién habla {presse}"
+  },
+  "non_rendus": {
+   "titre": "Atención en un solo sentido",
+   "phrase": "Dos países: la prensa del primero habla mucho del segundo, y la del segundo casi no habla del primero.",
+   "ligne": "{Presse2} habla mucho {du_pays}: {part2} de sus artículos. {Presse} habla poco {du_pays2}: {part} de los suyos.",
+   "vide": "Hoy no hay ninguna diferencia lo bastante clara."
+  },
+  "monte": {
+   "titre": "Lo que sube",
+   "phrase": "Los países de los que la prensa mundial habla de pronto más que de costumbre, o menos.",
+   "plus": {
+    "one": "Se habla {du_pays} más que de costumbre.",
+    "other": "Se habla {du_pays} {n} veces más que de costumbre."
+   },
+   "moins": {
+    "one": "Se habla {du_pays} menos que de costumbre.",
+    "other": "Se habla {du_pays} {n} veces menos que de costumbre."
+   },
+   "vide": "No hay ninguna diferencia clara con los treinta días anteriores."
+  },
+  "telecharger": {
+   "titre": "Descargar",
+   "phrase": "Las mismas cifras en archivos abiertos, uno por día. No contienen ningún titular de prensa.",
+   "bouton": "Descargar las cifras",
+   "jour": "Las cifras del {date}",
+   "poids": "{format}, {taille}",
+   "anciens": "Un archivo por día durante cuatrocientos días; después, un archivo por mes.",
+   "licence": "Licencia [CC BY 4.0](ccby): puede reutilizar estas cifras libremente si cita 195 Eyes.",
+   "citer": "Copiar la cita del archivo",
+   "citation": "195 Eyes, “Quién habla de quién”, cifras del {date}. {adresse}. Licencia CC BY 4.0."
+  },
+  "mode": {
+   "titre": "Cómo leer los archivos",
+   "codes": "Cada país se escribe con su código ISO de dos letras: FR para Francia, XK para Kosovo.",
+   "heures": "Un archivo abarca veinticuatro horas, en tiempo universal.",
+   "lus": "`lus` (leídos): para cada país, el número de artículos leídos y, después, el número de medios.",
+   "regards": "`regards` (miradas): para cada país del que se habla y, luego, para cada país que habla de él, el número de artículos, el número de medios y los artículos que van aparte (deportes, cultura, viajes, sucesos).",
+   "sujets": "`sujets` (temas): para cada tema, el número de artículos por país. El tema se escribe con su número en [Wikidata](wikidata).",
+   "absent": "Un país que no aparece en `lus` es un país del que ese día no leímos ningún periódico. No es un cero.",
+   "part": "Para obtener un porcentaje: los artículos de `regards`, divididos entre los artículos de `lus` del país que habla.",
+   "methode": "Las reglas de cálculo están en la [metodología](methode)."
+  }
+ },
+ "suivre": {
+  "titre": "Mis países y mis temas",
+  "intro": "Siga hasta diez países y diez temas. La página [Hoy](aujourdhui) los muestra primero.",
+  "prive": "Sus preferencias se quedan en este navegador. No se nos envían.",
+  "suivre_pays": "Seguir",
+  "suivre_sujet": "Seguir este tema",
+  "arreter_pays": "Dejar de seguir",
+  "arreter_sujet": "Dejar de seguir este tema",
+  "mes_pays": "Mis países",
+  "mes_sujets": "Mis temas",
+  "vide": "Por ahora no sigue nada. Abra la página de un país o de un tema y toque “Seguir”.",
+  "limite_pays": "Ya sigue diez países. Quite uno para añadir este.",
+  "limite_sujets": "Ya sigue diez temas. Quite uno para añadir este.",
+  "copier": "Copiar mis preferencias",
+  "copier_detail": "Este botón copia un enlace que contiene sus preferencias. Ábralo en otro dispositivo y las encontrará allí.",
+  "copie": "Enlace copiado",
+  "code": "O apunte a este código con la cámara del otro dispositivo.",
+  "recus": "Las preferencias de este enlace ya están en este dispositivo.",
+  "recus_partie": "No se ha reconocido una parte de este enlace. El resto ya está en este dispositivo.",
+  "recus_rien": "Este enlace no contiene ninguna preferencia que el sitio conozca.",
+  "recus_plein": "Este enlace supera el límite: diez países y diez temas como máximo. Quite algunos y vuelva a abrirlo.",
+  "effacer": "Borrar todo",
+  "effacer_detail": "Este botón borra sus preferencias, sus ajustes y la página guardada para leer sin conexión, en este dispositivo.",
+  "efface": "Se ha borrado todo en este dispositivo.",
+  "refuse": "Su navegador no deja guardar sus preferencias. Se perderán cuando cierre la página.",
+  "accueil": {
+   "titre": "Poner el sitio en la pantalla de inicio",
+   "android_1": "En Android, con Chrome: abra el menú, arriba a la derecha.",
+   "android_2": "Toque “Instalar y crear acceso directo”, “Añadir a pantalla de inicio” o “Agregar a la pantalla principal”.",
+   "iphone_1": "En iPhone, con Safari: toque “Compartir”.",
+   "iphone_2": "Toque “Añadir a pantalla de inicio” o “Agregar a Inicio”.",
+   "note": "Las palabras pueden cambiar un poco de un teléfono a otro."
+  },
+  "flux": {
+   "titre": "Seguir el sitio por RSS",
+   "detail": "Un canal RSS se abre en una aplicación de lectura, la que usted elija. Hay uno por país y otros para algunos grandes temas.",
+   "copier": "Copiar la dirección del canal",
+   "copie": "Dirección copiada",
+   "pays_titre": "195 Eyes: lo que la prensa de otros países dice {du_pays}",
+   "pays_detail": "Los titulares del día, con su medio y su enlace. Traducción automática.",
+   "sujet_titre": "195 Eyes: {sujet} en la prensa internacional"
+  }
+ },
+ "partage": {
+  "image": "Compartir la imagen",
+  "enregistrer": "Guardar la imagen",
+  "format_carre": "Formato cuadrado",
+  "format_haut": "Formato vertical",
+  "image_phrase": {
+   "one": "Hoy un país ha hablado {du_pays}.",
+   "other": "Hoy {n} países han hablado {du_pays}."
+  },
+  "image_phrase_moins": {
+   "one": "Hoy al menos un país ha hablado {du_pays}.",
+   "other": "Hoy al menos {n} países han hablado {du_pays}."
+  },
+  "image_date": "{date}, en veinticuatro horas",
+  "image_adresse": "195-eyes.com",
+  "lien": "Copiar el enlace",
+  "lien_copie": "Enlace copiado",
+  "echec_copie": "No se ha podido copiar. Seleccione el texto y cópielo.",
+  "citation": "“{traduction}” (traducción automática). Titular original: “{titre}”. {media} ({nom}), {date}. {adresse}",
+  "citation_origine": "“{titre}”. {media} ({nom}), {date}. {adresse}"
+ },
+ "erreurs": {
+  "introuvable": "Esta página no existe.",
+  "introuvable_detail": "Puede que haya un error en la dirección.",
+  "aller_accueil": "Ir a la página “Hoy”",
+  "titre_parti": "Este titular ya no está aquí. Los titulares se quedan ocho días en el sitio.",
+  "imprevu": "Esta página no se ha abierto como debía. Puede volver a cargarla.",
+  "signaler": {
+   "titre": "Informar de un error",
+   "detail": "Se abre un mensaje en su programa de correo, con la dirección de la página. Usted lo completa y lo envía.",
+   "sans_logiciel": "Si no se abre nada, escriba a [contact@195-eyes.com](contact).",
+   "reponse": "No prometemos una respuesta.",
+   "objet": "Error en 195 Eyes: {page}",
+   "corps": "Hola:\n\nHay un error en esta página: {adresse}\nActualización del {date}, {heure}.\n\nEl titular: {titre}\nEl medio: {media}\n\nQué está mal (deje una sola línea):\n1. Este titular no habla realmente {du_pays}.\n2. La traducción no dice lo mismo que el original.\n3. El medio, su país o su etiqueta no son correctos.\n4. Una cifra no es correcta.\n5. Otra cosa.\n\nExplicación:\n",
+   "corps_page": "Hola:\n\nHay un error en esta página: {adresse}\nActualización del {date}, {heure}.\n\nExplicación:\n"
+  }
+ },
+ "comment": {
+  "titre": "Cómo funciona",
+  "chapo": "Cada tres horas, una máquina recoge los titulares de la prensa mundial y busca de qué país habla cada uno. Así lo hace.",
+  "titres": {
+   "titre": "De dónde salen los titulares",
+   "p1": "Primero, de [GDELT](gdelt), un proyecto abierto que recoge artículos de la prensa mundial en más de cien idiomas. Donde ve pocos periódicos, añadimos los canales RSS que ofrecen los propios periódicos.",
+   "p2": "Leemos el titular y, cuando lo hay, un breve resumen. Ese resumen sirve para clasificar: no se muestra ni se guarda. Nunca abrimos la página del artículo."
+  },
+  "medias": {
+   "titre": "Qué medios",
+   "p1": "Contamos los artículos de todos los medios que podemos leer. Solo mostramos los medios reconocidos: figuran en al menos dos listas independientes y su redacción está identificada.",
+   "p2": "Un medio controlado por un Estado lleva una etiqueta. No se muestran ni se cuentan los medios cuya difusión prohíbe la Unión Europea, ni tampoco las redes de sitios falsos descritas en informes oficiales."
+  },
+  "decision": {
+   "titre": "Cómo decide el sitio que un titular habla de un país",
+   "p1": "Una palabra no basta. “Georgia” es un país y también un estado de Estados Unidos. “Granada” es un país y también una ciudad de España.",
+   "p2": "Por eso, tres programas leen los titulares. El primero conoce los nombres, las ciudades, las instituciones y las posibles confusiones de cada país. El segundo juzga el sentido de la frase. El tercero vuelve a leer los que queremos mostrar. Un titular se muestra si los tres dicen que sí.",
+   "p3": "Los deportes, la cultura, los viajes y los sucesos se cuentan aparte. No abren ningún ojo."
+  },
+  "yeux": {
+   "titre": "Qué significa cada ojo",
+   "ouvert": "Abierto: en las últimas veinticuatro horas, al menos dos medios de ese país o territorio, uno de ellos reconocido, han publicado un artículo que trata realmente del país que usted ha elegido. Si solo leemos uno, basta con ese, siempre que sea reconocido.",
+   "ferme": "Cerrado: hoy no hemos encontrado nada que podamos dar por seguro. Puede que se nos haya escapado un artículo.",
+   "vide": "Espacio vacío: no leemos ningún periódico de allí, o la lectura ha fallado.",
+   "preuve": "Cada cifra se puede abrir: verá los artículos de los medios reconocidos y el número de los demás."
+  },
+  "traduction": {
+   "titre": "Cómo se traducen los titulares",
+   "p1": "Los traduce una máquina y nadie revisa esas traducciones: llevan la mención “traducción automática”. El titular original está siempre debajo.",
+   "p2": "Varios controles comparan cada traducción con su original. Si uno de ellos falla, tomamos otro titular."
+  },
+  "erreurs": {
+   "titre": "Cuántas veces se equivoca el sitio",
+   "p1": "De cada 100 titulares mostrados que, según el sitio, hablan de un país, {justesse} hablan realmente de él, con un margen de error de {marge}. Medición del {date_mesure}, con {titres_mesure} titulares.",
+   "p2": "También se nos escapan algunos. De cada 100 titulares que hablan realmente de un país, encontramos {rappel}."
+  },
+  "limites": {
+   "titre": "Lo que el sitio no sabe hacer",
+   "l1": "Leer todos los periódicos. Algunos rechazan los robots y otros faltan en nuestras fuentes.",
+   "l2": "Saber lo que dice un artículo. Lee el titular y, a veces, un breve resumen.",
+   "l3": "Decir lo que piensa un país. Un periódico habla por sí mismo.",
+   "l4": "Explicar un silencio. Ve que falta un tema, sin saber por qué."
+  },
+  "suite": "Las reglas, los umbrales y los sesgos están en la [metodología](methode)."
+ },
+ "methode": {
+  "titre": "Metodología",
+  "chapo": "Esta página es para quienes quieren comprobar o rehacer nuestros cálculos. Las cifras medidas llevan su fecha.",
+  "date": "Página actualizada el {date_methode}.",
+  "definitions": {
+   "titre": "Las definiciones",
+   "p1": "Un país “habla” de otro cuando, en veinticuatro horas, al menos dos de los medios que leemos en él, uno de ellos reconocido, han publicado un artículo que trata realmente de ese otro país. Si solo leemos uno, basta con ese, si es reconocido.",
+   "p2": "El sitio sigue 220 países y territorios: los 193 Estados miembros de la ONU, sus dos Estados observadores y 25 territorios con prensa propia. Esta lista no toma partido sobre su estatus. Los nombres vienen de [Unicode CLDR](cldr).",
+   "p3": "Un artículo tiene un solo país de origen: aquel donde su medio tiene la sede. Un artículo puede hablar de varios países."
+  },
+  "sources": {
+   "titre": "Las fuentes",
+   "p1": "La primera fuente es la lista de artículos de [GDELT](gdelt): dirección, titular, frase de resumen, medio, idioma y hora. Leemos unos {articles_jour} al día.",
+   "p2": "La segunda se compone de {flux_lus} canales RSS, elegidos allí donde GDELT ve poco. Antes de leer un canal, el robot comprueba el `robots.txt` del sitio, su reserva sobre la minería de textos y sus condiciones. Una duda equivale a una negativa.",
+   "p3": "El robot nunca abre la página de un artículo. El resumen sirve para clasificar: no se muestra ni se guarda."
+  },
+  "medias": {
+   "titre": "Los medios",
+   "p1": "Un medio es reconocido si figura en al menos dos listas independientes, si tiene una redacción identificada y si no está en ninguna lista de exclusión. El registro contiene {medias_reconnus}, en {couverts} países y territorios.",
+   "p2": "Los demás medios cuyo país conocemos se cuentan, pero nunca se muestran.",
+   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm), o de la dirección del sitio cuando está reservada a los servicios de un Estado. Cuando un medio pertenece a una administración, a un ejército, a un partido o a un movimiento político, damos el nombre de ese propietario, según Wikidata. Una etiqueta dice quién posee o controla el medio, no la calidad de sus artículos. Una agencia de noticias cuyo dueño no conocemos cuenta en nuestras cifras, pero no mostramos sus titulares.",
+   "p4": "Quedan excluidos de todo: los medios cuya difusión prohíbe la Unión Europea, sus sitios espejo y las redes de sitios falsos descritas en informes oficiales. Esta lista se vuelve a comprobar cada semana en su fuente."
+  },
+  "tri": {
+   "titre": "Decidir que un titular habla de un país",
+   "p1": "Para cada titular y cada país hay tres respuestas: sí, aparte, no. “Aparte” reúne los deportes, la cultura, los viajes y los sucesos sin alcance nacional.",
+   "p2": "El primer juez aplica un expediente por país: sus nombres, sus habitantes, sus ciudades, sus instituciones, sus dirigentes y sus posibles confusiones, en muchos idiomas. Los nombres vienen de [Wikidata](wikidata) y de CLDR, y la lista de confusiones se escribió para este sitio.",
+   "p3": "El segundo juez es un modelo libre, {modele_juge}, entrenado con titulares etiquetados. Lee el titular y el resumen, y dice si hablan realmente del país. El tercero es el modelo que traduce, {modele_traduction}: vuelve a leer los titulares elegidos para mostrarse.",
+   "p4": "Un titular se cuenta si los dos primeros jueces dicen que sí y si el tercero, cuando lo ha leído, está de acuerdo. Se muestra si los tres han dicho que sí. Un ojo solo se abre si los tres coinciden en al menos un artículo de un medio reconocido."
+  },
+  "examens": {
+   "titre": "El examen de cada país",
+   "p1": "Cada país y cada territorio tiene el suyo: al menos cuarenta titulares, en al menos cinco idiomas, la mitad sobre él y la otra mitad con trampa. Lo aprueba si no pasa ningún titular con trampa y si se encuentran al menos 14 de cada 20 titulares que sí hablan de él.",
+   "p2": "En la medición del {date_mesure}, lo habían aprobado {examens_reussis} de los 220 países y territorios. En los demás, el sitio no muestra ningún titular y lo dice."
+  },
+  "mesures": {
+   "titre": "La tasa de error",
+   "p1": "El examen general se hace con {titres_mesure} titulares reales en {langues_mesure} idiomas, de todas las regiones, que los jueces nunca habían visto.",
+   "p2": "Titulares mostrados como “sí”: {justesse} de cada 100 son correctos, con un margen de error de {marge}. Titulares mostrados “aparte”: {justesse_apart} de cada 100.",
+   "p3": "Titulares que hablan realmente de un país y que hemos encontrado: {rappel} de cada 100, con un margen de error de {marge_rappel}. Por eso, el número de países que mostramos peca más por defecto que por exceso.",
+   "lecteurs": "Para cada titular, la respuesta correcta viene de dos lecturas independientes, y de una tercera si no coinciden. Esas lecturas las hacen programas, no personas."
+  },
+  "controle": {
+   "titre": "El control de cada semana",
+   "p1": "Cada semana, la máquina elige al azar hasta cinco titulares mostrados por país. Otro modelo, distinto de los tres jueces, los juzga de nuevo. Si no está de acuerdo, el titular se retira.",
+   "p2": "Ese otro modelo también se equivoca, {erreur_troisieme} veces de cada 100, y lo tenemos en cuenta. Con más de dos desacuerdos en los últimos cuarenta titulares comprobados de un país, sus umbrales suben un nivel. Tras cuarenta comprobaciones sin desacuerdo, vuelven a bajar."
+  },
+  "depeches": {
+   "titre": "Las noticias de agencia",
+   "p1": "Una noticia de agencia publicada por cuarenta periódicos cuenta como cuarenta artículos y ocupa un solo lugar en la pantalla."
+  },
+  "sujets": {
+   "titre": "Los temas",
+   "p1": "Los temas vienen de un diccionario hecho con Wikidata, en muchos idiomas. Los buscamos en los titulares originales, no en las traducciones.",
+   "p2": "Un nombre que no está en ese diccionario no es un tema. Así, ninguna página se construye en torno a un particular.",
+   "p3": "Para saber si dos titulares en idiomas distintos cuentan el mismo hecho, un modelo libre compara su sentido. Con {paires_mesure} pares de titulares, acertó {justesse_paires} veces de cada 100."
+  },
+  "comparer": {
+   "titre": "Los acontecimientos comparados",
+   "p1": "Un acontecimiento es un grupo de titulares del día que cuentan el mismo hecho. Mostramos tres como máximo, presentes en muchos países, con siete países de regiones distintas.",
+   "p2": "Las palabras resaltadas se comparan en los idiomas originales, nunca entre dos traducciones. De {surlignages_mesure} palabras resaltadas que comprobamos, {justesse_surlignages} de cada 100 eran correctas. En caso de duda, no se resalta nada."
+  },
+  "inapercu": {
+   "titre": "Los temas que pasaron inadvertidos",
+   "p1": "Un tema entra en esta página si está presente en al menos treinta países y si ocupa menos del {seuil_inapercu} de los artículos leídos en el país elegido. Necesitamos al menos {medias_minimum} medios de ese país para decirlo. Buscamos en los artículos de ese país de los dos últimos días; si un solo titular parece mencionarlo, el tema no entra."
+  },
+  "parts": {
+   "titre": "Los porcentajes y las diferencias",
+   "p1": "Un porcentaje se calcula así: los artículos de un país que hablan de otro, divididos entre todos los artículos leídos en el primero. El número de medios leídos figura siempre al lado.",
+   "p2": "“De costumbre” quiere decir: el promedio de los treinta días anteriores. Una línea de “Lo que cambia” aparece cuando el porcentaje del día es al menos {seuil_change} veces mayor o menor, y la diferencia viene de al menos cinco medios."
+  },
+  "traduction": {
+   "titre": "La traducción de los titulares",
+   "p1": "Un modelo libre, {modele_traduction}, traduce cada titular. Un segundo modelo, {modele_temoin}, lo traduce sin ver la primera versión. Si los dos no dicen casi lo mismo, el titular no se muestra.",
+   "p2": "Otros controles se ocupan del idioma, la longitud, los números, las negaciones, los nombres y los países citados.",
+   "p3": "Con {titres_traduction} titulares de {langues_traduction} idiomas, {justesse_traduction} de cada 100 traducciones mostradas tenían el sentido correcto. Medición del {date_traduction}.",
+   "p4": "Si las traducciones desde un idioma no son lo bastante buenas, sus titulares se cuentan, pero no se muestran."
+  },
+  "pannes": {
+   "titre": "Las actualizaciones y los fallos",
+   "p1": "El sitio se actualiza cada tres horas y abarca las veinticuatro horas anteriores. Si una fuente falta o da la mitad de su volumen habitual, publicamos con el resto y lo decimos.",
+   "p2": "Un país del que de pronto se habla mucho se publica si el aumento viene de al menos cinco medios. Si no, conserva su actualización anterior, con su hora.",
+   "p3": "Un titular se conserva ocho días como máximo. Los recuentos diarios se conservan cuatrocientos días y después se reúnen en un archivo por mes."
+  },
+  "silence": {
+   "titre": "Las elecciones en Francia",
+   "p1": "Los fines de semana en que vota toda Francia, el sitio no muestra ni cuenta ningún titular sobre las elecciones, en ningún idioma. Ese silencio empieza el viernes a las 12:00 h y termina el domingo a las 20:05 h, hora de París. Vale también para las elecciones locales. Sigue las reglas francesas sobre los resultados y las encuestas, con un margen."
+  },
+  "limites": {
+   "titre": "Los límites y los sesgos",
+   "l1": "Leemos titulares y resúmenes, no artículos.",
+   "l2": "La prensa en inglés pesa mucho en nuestras fuentes, y los idiomas que se escriben poco en línea faltan a menudo.",
+   "l3": "De algunos países solo leemos uno o dos medios. Sus cifras cambian deprisa y describen mal su prensa.",
+   "l4": "En algunos países, la mayoría de los medios leídos están controlados por el Estado. La etiqueta lo dice, pero el recuento no lo corrige.",
+   "l5": "Los jueces se equivocan más en los idiomas poco frecuentes y con los países cuyo nombre es también una palabra corriente.",
+   "l6": "Un recuento de artículos dice cuánto se habla de un país. No dice si es para bien o para mal."
+  },
+  "refaire": {
+   "titre": "Rehacer nuestros cálculos",
+   "p1": "Los recuentos de cada día están en la página [Datos](donnees). El código y los expedientes de los países son [abiertos](code). Los titulares de prensa no están ahí: pertenecen a sus editores."
+  },
+  "credits": {
+   "titre": "Lo que debemos a otros",
+   "gdelt": "[GDELT](gdelt): la lista de los artículos. Uso libre, citando la fuente.",
+   "wikidata": "[Wikidata](wikidata): nombres de lugares, de instituciones y de temas (CC0).",
+   "cldr": "[Unicode CLDR](cldr): los nombres de los países y de los idiomas (licencia Unicode).",
+   "smm": "[State Media Monitor](smm), datos de 2026: la etiqueta de los medios controlados por un Estado (CC BY 4.0).",
+   "listes": "El detalle de las demás listas y de las licencias está en el [archivo NOTICE](notice) del código.",
+   "modeles": "Los modelos: {modele_juge}, {modele_traduction} y {modele_temoin}, todos con licencia libre.",
+   "police": "La tipografía latina viene de [Mona Sans](mona) (SIL Open Font License)."
+  }
+ },
+ "apropos": {
+  "titre": "Sobre este sitio",
+  "p1": "195 Eyes muestra a cada persona lo que la prensa de los demás países dice del suyo.",
+  "p2": "Conocemos los periódicos de nuestro país, pero poco los de fuera. Sin embargo, esos periódicos hablan de nosotros, con otras palabras y otras prioridades. Leerlos cambia la manera de ver la propia actualidad.",
+  "p3": "Aquí encontrará titulares del día, traducidos, con su medio y un enlace al artículo. También verá quién habla de quién y qué ha cambiado en el último mes.",
+  "p4": "El nombre viene de los 195 países: los 193 miembros de la ONU y sus dos Estados observadores. También hay un ojo para 25 territorios con prensa propia.",
+  "p5": "El sitio cuenta artículos y muestra titulares. No pone nota a los países ni a los periódicos, y no dice quién tiene razón.",
+  "p6": "Es gratuito, no tiene publicidad y se lee en seis idiomas.",
+  "p7": "Para cualquier pregunta: [contact@195-eyes.com](contact)."
+ },
+ "confidentialite": {
+  "titre": "Privacidad",
+  "chapo": "El sitio no le pide ningún dato, no usa cookies y no sigue su actividad. Esto es lo demás que conviene saber.",
+  "navigateur": {
+   "titre": "Lo que guarda su navegador",
+   "p1": "Estos ajustes se quedan en su dispositivo. No se nos envían.",
+   "l1": "El idioma elegido.",
+   "l2": "El país elegido.",
+   "l3": "Los países y los temas que sigue.",
+   "l4": "Si ha detenido las animaciones.",
+   "l5": "Una copia de la última página “Hoy”, para leerla sin conexión. Se borra al cabo de ocho días.",
+   "p2": "En la página [Mis países y mis temas](choix), el botón “Borrar todo” lo elimina todo.",
+   "p3": "El enlace que crea “Copiar mis preferencias” contiene sus países y sus temas. Están escritos después del signo #, una parte de la dirección que el navegador no envía al sitio. Quien reciba ese enlace podrá leerlos."
+  },
+  "hebergeur": {
+   "titre": "Lo que registra el proveedor de alojamiento",
+   "p1": "Cloudflare, una empresa de Estados Unidos, envía las páginas del sitio. Para hacerlo y para frenar los ataques, trata su dirección IP, la página solicitada, la hora y el tipo de navegador. Es un interés legítimo en el sentido del reglamento europeo de protección de datos.",
+   "p2": "Por nuestra parte, vemos un número de visitas al día, sin saber quién viene.",
+   "p3": "Cloudflare conserva sus estadísticas al menos {jours_statistiques} días y no indica un plazo preciso para sus demás registros técnicos. Su contrato sigue el marco de protección de datos entre la Unión Europea y Estados Unidos, y prevé las cláusulas tipo europeas si ese marco deja de tener validez."
+  },
+  "courrier": {
+   "titre": "Lo que usted nos escribe",
+   "p1": "Un mensaje enviado a [contact@195-eyes.com](contact) sirve para atender su solicitud. Lo guardamos el tiempo necesario para hacerlo y, después, un año como máximo."
+  },
+  "noms": {
+   "titre": "Los nombres en los titulares de prensa",
+   "p1": "Un titular de prensa puede contener el nombre de una persona. Permanece en el sitio ocho días como máximo. No entra en ningún archivo descargable, y ninguna página se construye en torno a un particular.",
+   "p2": "Mostramos esos titulares para informar sobre lo que dice la prensa extranjera. Es un interés legítimo en el sentido del mismo reglamento. Vienen de medios en línea accesibles al público y de [GDELT](gdelt), y pasan por Cloudflare y GitHub, en Estados Unidos."
+  },
+  "droits": {
+   "titre": "Pedir que se retire un titular",
+   "p1": "Para que se retire un titular en el que aparece su nombre, escriba a [contact@195-eyes.com](contact) con la dirección de la página y el titular. También puede pedir ver, corregir o borrar los datos que se refieren a usted, u oponerse a su uso.",
+   "p2": "Recibirá una respuesta en un mes como máximo. Una negativa siempre se explica.",
+   "p3": "También puede presentar una reclamación ante la [CNIL](cnil), la autoridad francesa de protección de datos, o ante la de su país en la Unión Europea."
+  },
+  "responsable": {
+   "titre": "Quién es responsable",
+   "p1": "El editor del sitio, presentado en el [aviso legal](mentions). Puede escribirle a [contact@195-eyes.com](contact). Da su identidad a toda persona afectada por estos datos que la pida."
+  }
+ },
+ "mentions": {
+  "titre": "Aviso legal",
+  "editeur": {
+   "titre": "Editor",
+   "nomme": "195 Eyes está editado a título no profesional por {editeur}, responsable de la publicación.",
+   "anonyme": "195 Eyes está editado por un particular, a título no profesional. Como permite la ley francesa, su nombre no se publica aquí. El proveedor de alojamiento conoce su identidad.",
+   "contact": "Contacto: [contact@195-eyes.com](contact)"
+  },
+  "hebergeur": {
+   "titre": "Alojamiento",
+   "p1": "Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, Estados Unidos. Teléfono: {telephone_hebergeur}.",
+   "p2": "Los datos que sirven para elaborar el sitio los guarda GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, Estados Unidos."
+  },
+  "titres": {
+   "titre": "Los titulares de prensa",
+   "p1": "Cada titular pertenece a su editor. El sitio muestra el titular, su traducción automática, el nombre del medio y un enlace al artículo, durante ocho días como máximo. No muestra ni el texto, ni el resumen, ni la foto, ni el logotipo.",
+   "p2": "Un medio que no quiera figurar aquí encontrará los pasos que debe seguir en la página [Robot](robot). Un editor de prensa que pida información sobre el uso de sus titulares recibirá una respuesta en un plazo de treinta días.",
+   "p3": "Las traducciones las hace una máquina y nadie las revisa. En caso de duda, vale el titular original."
+  },
+  "reponse": {
+   "titre": "Derecho de réplica",
+   "p1": "Una persona nombrada o aludida en un titular puede pedir gratuitamente una réplica, una corrección o que el titular se retire. Tiene tres meses desde la publicación en línea.",
+   "p2": "Escriba a [contact@195-eyes.com](contact). Indique la dirección de la página, el titular en cuestión, la réplica que desea y algo que permita comprobar su identidad.",
+   "p3": "La réplica se publica en los tres días siguientes a la recepción de la solicitud. Si lo prefiere, el titular se retira en el mismo plazo. Esto vale aunque el titular ya no esté en el sitio.",
+   "hebergeur": "También puede dirigir esta solicitud al proveedor de alojamiento, que la transmite.",
+   "publiees": "Respuestas publicadas en este momento, a petición de las personas aludidas:"
+  },
+  "licences": {
+   "titre": "Lo que puede reutilizar",
+   "p1": "Los textos y los recuentos del sitio tienen licencia [CC BY 4.0](ccby). Cite 195 Eyes, ponga el enlace a la licencia e indique qué ha modificado.",
+   "p2": "El [código](code) tiene licencia [Apache 2.0](apache).",
+   "p3": "El nombre “195 Eyes” y el logotipo están reservados. Ninguna de estas licencias se aplica a los titulares de prensa."
+  },
+  "argent": {
+   "titre": "Financiación",
+   "p1": "El sitio es gratuito. No tiene publicidad, ni donaciones, ni enlaces de pago."
+  },
+  "acces": {
+   "titre": "Acceso para todos",
+   "p1": "El sitio debe poder leerse con el teclado, con un lector de pantalla, en letra grande y sin animaciones. Si algo se lo impide, escriba a [contact@195-eyes.com](contact)."
+  }
+ },
+ "robot": {
+  "titre": "195EyesBot, el robot de 195 Eyes",
+  "chapo": "Este robot lee canales RSS de periódicos para 195 Eyes, un sitio web gratuito y sin publicidad que muestra a cada persona lo que la prensa de los demás países dice del suyo.",
+  "lit": {
+   "titre": "Qué lee",
+   "l1": "El archivo `robots.txt` del periódico y sus condiciones.",
+   "l2": "Su canal RSS, y su página de inicio cuando hay que volver a encontrar ese canal.",
+   "p1": "Nunca abre la página de un artículo. Hace como máximo una petición por segundo a un mismo sitio y no elude ningún bloqueo."
+  },
+  "montre": {
+   "titre": "Qué muestra el sitio",
+   "p1": "Un titular, su traducción, el nombre del medio y un enlace al artículo, durante ocho días como máximo. Nunca el texto, el resumen, la foto ni el logotipo."
+  },
+  "refuser": {
+   "titre": "Cómo decirle que no",
+   "p1": "Añada estas dos líneas al archivo `robots.txt` de su sitio:",
+   "p2": "En menos de veinticuatro horas, el robot deja de leer su sitio y sus titulares salen del nuestro, incluso los que encontramos a través de [GDELT](gdelt). No tiene que hacer nada más."
+  },
+  "reconnaitre": {
+   "titre": "Cómo reconocerlo",
+   "p1": "Siempre se presenta con este nombre:",
+   "contact": "Para cualquier pregunta: [contact@195-eyes.com](contact)."
+  }
+ },
+ "seo": {
+  "adresses": {
+   "aujourdhui": "",
+   "sujets": "temas",
+   "comparer": "comparar",
+   "inapercu": "inadvertido",
+   "pays": "paises",
+   "donnees": "datos",
+   "choix": "mis-preferencias",
+   "comment": "como-funciona",
+   "methode": "metodologia",
+   "apropos": "sobre-este-sitio",
+   "mentions": "aviso-legal",
+   "confidentialite": "privacidad"
+  },
+  "aujourdhui": {
+   "titre": "195 Eyes: qué dice de su país la prensa extranjera",
+   "detail": "¿Qué se dice hoy de su país en el extranjero? Los titulares de la prensa de {lus} países y territorios, traducidos y con su fuente."
+  },
+  "sujets": {
+   "titre": "¿Qué países hablan hoy de este tema?",
+   "detail": "¿Se habla de ello en todo el mundo o solo en su país? Escriba un tema y vea en cuántos países habla de él la prensa."
+  },
+  "sujet": {
+   "titre": "{sujet} en la prensa internacional",
+   "detail": "Qué países hablan hoy de este tema, desde cuándo y con qué titulares. Los titulares extranjeros están traducidos."
+  },
+  "comparer": {
+   "titre": "La misma noticia en la prensa de siete países",
+   "detail": "¿Cómo cuentan la misma noticia los medios de distintos países? Siete titulares, uno al lado del otro, con el original y la traducción."
+  },
+  "inapercu": {
+   "titre": "Noticias que casi no salen en {presse}",
+   "titre_court": "Noticias poco vistas {en_pays}",
+   "detail": "¿De qué habla el mundo sin que usted lo vea? Los temas presentes en al menos treinta países y casi ausentes de {presse}."
+  },
+  "liste_pays": {
+   "titre": "La prensa de cada país y lo que se dice de él",
+   "detail": "Periódicos del mundo, país por país: los grandes medios, los temas del día y qué prensa extranjera habla de cada uno."
+  },
+  "pays": {
+   "titre": "Qué dice la prensa extranjera {du_pays}",
+   "titre_court": "{Pays} en la prensa extranjera",
+   "detail": "¿Cuál es hoy la imagen {du_pays} en la prensa internacional? Titulares traducidos, países que más hablan de ello y curva del mes."
+  },
+  "fiche": {
+   "titre": "{Presse}: grandes medios y temas del día",
+   "titre_court": "{Presse} hoy",
+   "detail": "¿De qué habla hoy {presse}? Los temas del día, los grandes medios y los países de los que más habla."
+  },
+  "donnees": {
+   "titre": "Qué países hablan de qué países: las cifras del día",
+   "detail": "¿De qué países habla más la prensa mundial? Cifras diarias de 220 países y territorios, para descargar libremente."
+  },
+  "jeu": {
+   "nom": "Quién habla de quién en la prensa mundial",
+   "detail": "Para cada día y cada país, el número de artículos de prensa que hablan de cada uno de los demás países, con el número de artículos y de medios leídos."
+  },
+  "comment": {
+   "titre": "Cómo funciona 195 Eyes",
+   "detail": "De dónde salen los titulares, cómo decide el sitio que un artículo habla de su país y cuántas veces se equivoca."
+  },
+  "methode": {
+   "titre": "La metodología de 195 Eyes: fuentes, umbrales y sesgos",
+   "detail": "Las definiciones, las fuentes, los umbrales, las tasas de error medidas y los límites de 195 Eyes, para comprobar o rehacer los cálculos."
+  },
+  "apropos": {
+   "titre": "Sobre 195 Eyes",
+   "detail": "195 Eyes muestra a cada persona lo que la prensa de los demás países dice del suyo. El sitio es gratuito y se lee en seis idiomas."
+  },
+  "confidentialite": {
+   "titre": "Privacidad en 195 Eyes",
+   "detail": "Sin cookies ni seguimiento. Lo que guarda su navegador, lo que registra el proveedor de alojamiento y cómo pedir que se retire un titular."
+  },
+  "llms": "195 Eyes calcula, cada tres horas, qué países hablan de qué países en su prensa. En la actualización del {date}, {heure}, leyó {articles} de {lus} países y territorios."
+ }
+}

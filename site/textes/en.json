@@ -1,0 +1,835 @@
+{
+ "commun": {
+  "nom": "195 Eyes",
+  "slogan": "Read the news with someone else’s eyes.",
+  "langue": "English",
+  "onglets": {
+   "aujourdhui": "Today",
+   "sujets": "Topics",
+   "comparer": "Compare",
+   "inapercu": "Overlooked",
+   "pays": "Countries",
+   "donnees": "Data"
+  },
+  "phrases": {
+   "aujourdhui": "What other countries are saying about {pays}.",
+   "sujets": "Type a topic and see which countries are talking about it.",
+   "comparer": "The same event, as told by seven countries.",
+   "inapercu": "The world is talking about it. {Presse} hardly is.",
+   "pays": "A page for every country: its press, what it says, and who talks about it.",
+   "donnees": "Who talks about whom: figures to read, quote and download."
+  },
+  "pied": {
+   "choix": "My countries and topics",
+   "comment": "How it works",
+   "methode": "Method",
+   "apropos": "About",
+   "mentions": "Legal notice",
+   "confidentialite": "Privacy",
+   "signaler": "Report an error",
+   "robot": "Robot"
+  },
+  "boutons": {
+   "aller_contenu": "Skip to the content",
+   "menu": "Open the menu",
+   "fermer": "Close",
+   "retour": "Go back to the previous page",
+   "voir_tout": "See the whole list",
+   "reduire": "Shorten the list",
+   "chercher": "Search",
+   "reessayer": "Try again",
+   "annuler": "Cancel",
+   "preuve": "See the articles we counted",
+   "arreter": "Stop the animations",
+   "relancer": "Start the animations again"
+  },
+  "choix": {
+   "votre_pays": "Your country",
+   "changer_pays": "Change country",
+   "chercher_pays": "Search for a country",
+   "aucun_pays": "No country has this name.",
+   "devine": "We picked this page from your device’s language and time zone. You can choose another.",
+   "changer_langue": "Change language",
+   "territoires": "Territories with a press of their own"
+  },
+  "vous": {
+   "nom": "your country",
+   "pays": "your country",
+   "du_pays": "of your country",
+   "en_pays": "in your country",
+   "presse": "your country’s press"
+  },
+  "regions": {
+   "AF": "Africa",
+   "AM": "Americas",
+   "AS": "Asia",
+   "EU": "Europe",
+   "OC": "Oceania"
+  },
+  "maj": {
+   "date": "Updated on {date} at {heure}",
+   "date_utc": "Updated on {date} at {heure}, universal time",
+   "prochaine": "Next update around {heure}.",
+   "rythme": "There is one every three hours."
+  },
+  "nombres": {
+   "articles": {
+    "one": "1 article",
+    "other": "{n} articles"
+   },
+   "medias": {
+    "one": "1 outlet",
+    "other": "{n} outlets"
+   },
+   "autres_medias": {
+    "one": "from one other outlet",
+    "other": "from {n} other outlets"
+   },
+   "pays": {
+    "one": "1 country",
+    "other": "{n} countries"
+   }
+  },
+  "titre": {
+   "lire": "Read the article",
+   "lire_traduit": "Read the translated article",
+   "lire_traduit_note": "Opens the article in {service}, a translation service outside this site.",
+   "lire_note": "Opens on the website of {media}.",
+   "copier": "Copy the citation",
+   "copie": "Citation copied",
+   "automatique": "Automatic translation",
+   "origine": "Original headline",
+   "langue_origine": "Original language: {langue}",
+   "reprises": {
+    "one": "Agency story carried by one outlet",
+    "other": "Agency story carried by {n} outlets"
+   },
+   "etat": "State-controlled",
+   "proprio": "Owner: {nom}",
+   "reponse": "Reply from the person concerned",
+   "etat_detail": "This outlet is controlled by a state ({nom}), according to [State Media Monitor](smm)."
+  },
+  "oeil": {
+   "ouvert": "{Presse2} is talking about {pays}",
+   "ferme": "{nom2}: nothing certain today",
+   "vide": "{nom2}: we read no newspaper from there",
+   "echec": "{nom2}: we could not read its press this time"
+  },
+  "etats": {
+   "rien_sur": "We found nothing we can be sure of today.",
+   "rien_sur_detail": "We may have missed an article. When in doubt, we show nothing.",
+   "aucun_journal": "We do not read any newspaper from this country or territory.",
+   "aucun_journal_detail": "Our sources give us none that we are able to read.",
+   "lecture_echouee": "We could not read the press of this country or territory this time.",
+   "lecture_echouee_detail": "We will try again at the next update.",
+   "verification": "We are still checking our sources on this country or territory.",
+   "verification_detail": "Until that work is done, we show no headlines about it.",
+   "sans_traduction": "{Presse2} is talking about {pays}, but its headlines are waiting for a translation we can trust.",
+   "sans_traduction_detail": "The original headlines are in the list of articles we counted.",
+   "tu": "{Presse2} is talking about {pays}, but we are not showing its headlines until voting ends in France.",
+   "sans_titre": "{Presse2} is talking about {pays}, but we cannot show any of its headlines for now.",
+   "titre_attente": "Headline waiting for a translation we can trust.",
+   "peu_medias": "We read too few outlets {en_pays} to say.",
+   "silence": "Until {heure} on {date}, Paris time, we are not showing or counting any headline about the election in France.",
+   "silence_titres": "Until {heure} on {date}, Paris time, we are not showing any headline about the election in France.",
+   "silence_detail": "French law forbids announcing a result before voting ends. We stay silent in every language.",
+   "hors_ligne": "You are offline. This is the last page kept on this device, from {date} at {heure}.",
+   "copie": "The site is not responding. This is the last page kept on this device, from {date} at {heure}.",
+   "hors_ligne_rien": "You are offline, and no page is kept on this device.",
+   "page_ancienne": "The next update is late. This page dates from {date} at {heure}.",
+   "pays_ancien": "This page’s latest figures did not pass our checks. These date from {date} at {heure}.",
+   "langue_ancienne": "The new headlines are not ready in English yet. These date from {date} at {heure}.",
+   "gdelt_absent": "GDELT, our main source, is not responding. We are publishing from newspaper feeds alone, so there are fewer headlines than usual.",
+   "gdelt_partiel": "GDELT, our main source, sent fewer articles than usual. Today’s figures may be lower.",
+   "traduction_absent": "Automatic translation did not work for this update. Some headlines stay in their original language, and others are missing.",
+   "flux_absent": "The newspaper feeds are not responding. We are publishing from GDELT alone, so some small countries may be missing.",
+   "flux_partiel": "Some newspaper feeds are not responding. Some small countries may be missing.",
+   "sommeil": "The site is no longer being updated. Headlines stay here for eight days only, so they are all gone. The figures remain.",
+   "sans_js": "You can read this page without JavaScript. Search and your choices need it."
+  }
+ },
+ "aujourdhui": {
+  "compte": {
+   "one": "One country is talking about {pays}.",
+   "other": "{n} countries are talking about {pays}."
+  },
+  "compte_moins": {
+   "one": "At least one country is talking about {pays}.",
+   "other": "At least {n} countries are talking about {pays}."
+  },
+  "sur_lus": "Out of {lus} countries and territories whose press we read, over the past twenty-four hours.",
+  "vide": "Today, the world is looking elsewhere.",
+  "vide_detail": "We found nothing we can be sure of about {pays} in the press of other countries.",
+  "vide_ou": "The countries being talked about most",
+  "cinq": "Five headlines to read",
+  "titres": "Headlines to read",
+  "moins_de_cinq": {
+   "one": "One headline to read",
+   "other": "{n} headlines to read"
+  },
+  "mur": {
+   "aide": "Tap an eye to read its headlines.",
+   "glisser": "Swipe to see the other countries.",
+   "ouvert": "Open eye: its press is talking about {pays}.",
+   "ferme": "Closed eye: we found nothing we can be sure of today.",
+   "vide": "Empty place: we read no newspaper from there, or reading it failed.",
+   "liste": "All countries, as a list"
+  },
+  "fiche": {
+   "titre": "What {presse2} says about {pays}",
+   "compte": "{articles} in {medias}, or {part} of the articles we read there.",
+   "suivant": "Next country",
+   "precedent": "Previous country"
+  },
+  "preuve": {
+   "titre": "The articles we counted",
+   "regle": "We say a country is talking about {pays} when at least two of its outlets, one of them recognised, have published an article genuinely about it in the past twenty-four hours.",
+   "un_seul": "We read only one outlet there. It is recognised, so it is enough.",
+   "autres": {
+    "one": "And 1 article {autres_medias}, counted but not shown.",
+    "other": "And {n} articles {autres_medias}, counted but not shown."
+   },
+   "sans_titre": "Read the article (headline not shown)",
+   "autres_detail": "We count every outlet we read, and show only those recognised by two independent lists."
+  },
+  "change": {
+   "titre": "What is changing",
+   "plus": {
+    "one": "{Presse2} is talking about {pays} more than usual.",
+    "other": "{Presse2} is talking about {pays} {n} times as much as usual."
+   },
+   "moins": {
+    "one": "{Presse2} is talking about {pays} less than usual.",
+    "other": "{Presse2} usually talks about {pays} {n} times as much as it does today."
+   },
+   "sujet": "Most frequent topic: {sujet}.",
+   "preuve": "{articles} in {medias} today, compared with the thirty days before.",
+   "rien": "Today, no clear difference from the thirty days before.",
+   "attente": "Comparing takes thirty days of figures. We do not have them yet."
+  },
+  "apart": {
+   "titre": "Sport, culture, travel, local incidents",
+   "compte": {
+    "one": "1 article of this kind. It is counted separately and does not open an eye.",
+    "other": "{n} articles of this kind. They are counted separately and do not open an eye."
+   },
+   "vide": "Nothing certain in this corner today."
+  },
+  "suivis": "Your countries and topics",
+  "fin": "That is all for this update."
+ },
+ "sujets": {
+  "question": "Which topic?",
+  "exemple": "For example: inflation",
+  "langues": "You can type in any of the site’s six languages.",
+  "effacer": "Clear the search",
+  "proposes": {
+   "one": "1 topic suggested",
+   "other": "{n} topics suggested"
+  },
+  "du_jour": "Today’s topics",
+  "compte": {
+   "one": "1 of the {lus} countries whose press we read is talking about it.",
+   "other": "{n} of the {lus} countries whose press we read are talking about it."
+  },
+  "compte_moins": {
+   "one": "At least 1 of the {lus} countries whose press we read is talking about it.",
+   "other": "At least {n} of the {lus} countries whose press we read are talking about it."
+  },
+  "qui": "The countries talking about it",
+  "titres": "Their headlines",
+  "depuis": "First article found on {date} at {heure}, in {presse2}.",
+  "non_lus": {
+   "one": "1 country or territory is missing: we read no newspaper from there.",
+   "other": "{n} countries and territories are missing: we read no newspapers from there."
+  },
+  "aucun": "This topic is in our dictionary, but we found nothing we can be sure of today.",
+  "trop_rare": "We found this topic, but in too few outlets to say that a country is talking about it.",
+  "inconnu": "We do not know this topic. Try another word, or a shorter one.",
+  "inconnu_detail": "Search knows places, institutions, events and themes. It gives no answer about private individuals.",
+  "panne": "The search did not go through. Check your connection, then try again."
+ },
+ "comparer": {
+  "intro": "One event, as told in {n} countries. The highlighted words are the ones that differ.",
+  "intro_sans_mots": "One event, as told in {n} countries. We have highlighted no words: the differences are not certain enough.",
+  "evenements": "Today’s events",
+  "autre_evenement": "See another event",
+  "remplacer": "Replace this headline",
+  "remplacer_par": "Choose another country that is talking about it",
+  "remplacer_aucun": "We have no other country to offer for this event.",
+  "choix": "How these events are chosen",
+  "choix_detail": "The machine takes events reported in many countries, never more than three at a time. For each one it picks seven countries from different regions, each with a headline whose translation we trust.",
+  "note": "The site shows the words each outlet uses. It does not say who is right.",
+  "vide": "No event to compare in this update.",
+  "vide_detail": "We need one that seven countries are reporting, with headlines we can translate well."
+ },
+ "inapercu": {
+  "titre": "The world is talking about it. {Presse} hardly is.",
+  "compte": {
+   "one": "1 other country is talking about it.",
+   "other": "{n} other countries are talking about it."
+  },
+  "manque": {
+   "one": "1 country whose press hardly mentions it",
+   "other": "{n} countries whose press hardly mentions it"
+  },
+  "presse_compte": "In {presse}, we found {articles}.",
+  "presse_zero": "In {presse}, we found no articles.",
+  "rattraper": "What the press elsewhere says about it",
+  "note": "We note an absence in the outlets we read. We do not know the reason for it.",
+  "rien": "Today we found no major topic missing from {presse}.",
+  "rien_detail": "We look for topics reported in at least thirty countries.",
+  "sans_traduction": {
+   "one": "We found {n} major topic almost missing from {presse}, but its headlines are waiting for a translation we can trust.",
+   "other": "We found {n} major topics almost missing from {presse}, but their headlines are waiting for a translation we can trust."
+  },
+  "sans_titre": "We found major topics almost missing from {presse}, but we cannot show their headlines for now.",
+  "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence.",
+  "pas_cherche": "For now, we cannot say what {presse} is overlooking.",
+  "pas_cherche_detail": "We need two full days of reading. If even an hour is missing, we would rather say nothing."
+ },
+ "pays": {
+  "liste": "All countries and territories",
+  "territoire": "A territory with a press of its own. This page takes no side on its status.",
+  "parle_aujourdhui": "What its press is talking about today",
+  "dit_de_vous": "What its press says about {pays2}",
+  "votre_pays": "This is your country. What others are saying about it is on the [Today](aujourdhui) page.",
+  "choisir": "Set as my country",
+  "qui_parle": "Who talks most about {pays}",
+  "regarde": "Which countries its press talks about",
+  "part": "{part} of its articles",
+  "courbe": "The past thirty days",
+  "courbe_legende": "How many countries talk about {pays}, day by day",
+  "courbe_manque": "Day with no figures",
+  "medias": "Its main outlets",
+  "medias_note": "A selection from the recognised outlets we read. It is not a ranking.",
+  "medias_ouvrir": "Open the website of {media}",
+  "medias_lus": {
+   "one": "1 outlet read",
+   "other": "{n} outlets read"
+  },
+  "intro": {
+   "souvent": "Every day for the past thirty days, more than half of the countries whose press we read have talked about {pays}.",
+   "ordinaire": {
+    "one": "On an ordinary day, the press of one country talks about {pays}.",
+    "other": "On an ordinary day, the press of {n} countries talks about {pays}."
+   },
+   "rare": {
+    "one": "It is rare for the press of more than one country to talk about {pays} on the same day.",
+    "other": "It is rare for the press of more than {n} countries to talk about {pays} on the same day."
+   },
+   "jour_plus": {
+    "one": "Today one country is talking about it, which is more than usual.",
+    "other": "Today {n} countries are talking about it, which is more than usual."
+   },
+   "jour_pareil": {
+    "one": "Today one country is talking about it.",
+    "other": "Today {n} countries are talking about it, much as usual."
+   },
+   "jour_moins": {
+    "one": "Today only one country is talking about it.",
+    "other": "Today only {n} countries are talking about it."
+   },
+   "jour_zero": "Today we found nothing we can be sure of.",
+   "premier": "{Presse2} talks about it most: {part} of its articles.",
+   "suivants": "There is also a lot of coverage {liste_en_pays}.",
+   "sa_presse": "In the other direction, {presse} talks mostly about {liste_pays}.",
+   "ses_sujets": "What comes up most in its press today: {sujets}.",
+   "lecture": "We read {medias} {en_pays}."
+  }
+ },
+ "donnees": {
+  "part_note": "Countries do not all have the same number of outlets. So we compare shares, never totals: out of 100 articles read in one country, how many talk about another.",
+  "oeil_note": "The wider the eye, the larger the share.",
+  "peu_note": "Few outlets read: this figure can change a lot from one day to the next.",
+  "tableau": "The table",
+  "trier": "Sort by: {colonne}",
+  "colonnes": {
+   "regarde_par": "Press of",
+   "regarde": "Country talked about",
+   "part": "Share of articles read",
+   "articles": "Articles",
+   "medias": "Outlets read",
+   "aujourdhui": "Today",
+   "habitude": "Usually",
+   "ecart": "Difference",
+   "jour": "Day"
+  },
+  "qui": {
+   "titre": "Who talks about whom",
+   "phrase": "Choose a country: see whose press talks about it most, and who its own press talks about.",
+   "parle_de": "Who talks about {pays}",
+   "sa_presse": "Who {presse} talks about"
+  },
+  "non_rendus": {
+   "titre": "One-way attention",
+   "phrase": "Two countries: the first one’s press talks a lot about the second, and the second one’s press hardly mentions the first.",
+   "ligne": "{Presse2} talks a lot about {pays}: {part2} of its articles. {Presse} says little about {pays2}: {part} of its own.",
+   "vide": "No gap is clear enough today."
+  },
+  "monte": {
+   "titre": "What is rising",
+   "phrase": "The countries the world’s press is suddenly talking about more, or less, than usual.",
+   "plus": {
+    "one": "There is more talk about {pays} than usual.",
+    "other": "There is {n} times as much talk about {pays} as usual."
+   },
+   "moins": {
+    "one": "There is less talk about {pays} than usual.",
+    "other": "There is usually {n} times as much talk about {pays} as today."
+   },
+   "vide": "No clear difference from the thirty days before."
+  },
+  "telecharger": {
+   "titre": "Download",
+   "phrase": "The same figures as open files, one per day. They contain no press headlines.",
+   "bouton": "Download the figures",
+   "jour": "Figures for {date}",
+   "poids": "{format}, {taille}",
+   "anciens": "One file per day for four hundred days, then one file per month.",
+   "licence": "[CC BY 4.0](ccby) licence: use these figures freely, with credit to 195 Eyes.",
+   "citer": "Copy the citation for this file",
+   "citation": "195 Eyes, “Who talks about whom”, figures for {date}. {adresse}. Licence CC BY 4.0."
+  },
+  "mode": {
+   "titre": "How to read the files",
+   "codes": "Each country is written as its two-letter ISO code: FR for France, XK for Kosovo.",
+   "heures": "One file covers twenty-four hours, in universal time.",
+   "lus": "`lus` (read): for each country, the number of articles read, then the number of outlets.",
+   "regards": "`regards` (looks): for each country talked about, then for each country talking about it, the number of articles, the number of outlets, and the articles counted separately (sport, culture, travel, local incidents).",
+   "sujets": "`sujets` (topics): for each topic, the number of articles per country. The topic is written as its [Wikidata](wikidata) number.",
+   "absent": "A country missing from `lus` is one from which we read no newspaper that day. It is not a zero.",
+   "part": "To work out a share: the articles in `regards`, divided by the articles in `lus` for the country talking.",
+   "methode": "The rules behind the figures are on the [method](methode) page."
+  }
+ },
+ "suivre": {
+  "titre": "My countries and topics",
+  "intro": "Follow up to ten countries and ten topics. The [Today](aujourdhui) page shows them first.",
+  "prive": "Your choices stay in this browser. They are not sent to us.",
+  "suivre_pays": "Follow",
+  "suivre_sujet": "Follow this topic",
+  "arreter_pays": "Stop following",
+  "arreter_sujet": "Stop following this topic",
+  "mes_pays": "My countries",
+  "mes_sujets": "My topics",
+  "vide": "You are not following anything yet. Open the page of a country or a topic, then tap “Follow”.",
+  "limite_pays": "You already follow ten countries. Remove one to add this one.",
+  "limite_sujets": "You already follow ten topics. Remove one to add this one.",
+  "copier": "Copy my choices",
+  "copier_detail": "This button copies a link that holds your choices. Open it on another device and they will be there.",
+  "copie": "Link copied",
+  "code": "Or point the other device’s camera at this code.",
+  "recus": "The choices in this link are now on this device.",
+  "recus_partie": "Part of this link was not recognised. The rest is now on this device.",
+  "recus_rien": "This link holds no choices that the site recognises.",
+  "recus_plein": "This link goes over the limit: ten countries and ten topics at most. Remove some choices, then open it again.",
+  "effacer": "Erase everything",
+  "effacer_detail": "This button erases your choices, your settings and the page kept for offline reading, on this device.",
+  "efface": "Everything is erased from this device.",
+  "refuse": "Your browser will not keep your choices. They will be lost when you close the page.",
+  "accueil": {
+   "titre": "Put the site on your home screen",
+   "android_1": "On Android, in Chrome: open the menu at the top right.",
+   "android_2": "Tap “Install and create shortcut” or “Add to Home screen”.",
+   "iphone_1": "On iPhone, in Safari: tap “Share”.",
+   "iphone_2": "Tap “Add to Home Screen”.",
+   "note": "The wording may differ slightly from one phone to another."
+  },
+  "flux": {
+   "titre": "Follow the site by RSS feed",
+   "detail": "An RSS feed opens in a reading app of your choice. There is one for each country, and one for a few major topics.",
+   "copier": "Copy the feed address",
+   "copie": "Address copied",
+   "pays_titre": "195 Eyes: what the press in other countries says about {pays}",
+   "pays_detail": "Today’s headlines, with their outlet and link. Automatic translation.",
+   "sujet_titre": "195 Eyes: {sujet} in the world’s press"
+  }
+ },
+ "partage": {
+  "image": "Share the image",
+  "enregistrer": "Save the image",
+  "format_carre": "Square format",
+  "format_haut": "Tall format",
+  "image_phrase": {
+   "one": "One country talked about {pays} today.",
+   "other": "{n} countries talked about {pays} today."
+  },
+  "image_phrase_moins": {
+   "one": "At least one country talked about {pays} today.",
+   "other": "At least {n} countries talked about {pays} today."
+  },
+  "image_date": "{date}, over twenty-four hours",
+  "image_adresse": "195-eyes.com",
+  "lien": "Copy the link",
+  "lien_copie": "Link copied",
+  "echec_copie": "Copying did not work. Select the text, then copy it.",
+  "citation": "“{traduction}” (automatic translation). Original headline: “{titre}”. {media} ({nom}), {date}. {adresse}",
+  "citation_origine": "“{titre}”. {media} ({nom}), {date}. {adresse}"
+ },
+ "erreurs": {
+  "introuvable": "There is no page here.",
+  "introuvable_detail": "There may be a mistake in the address.",
+  "aller_accueil": "Go to the “Today” page",
+  "titre_parti": "This headline is no longer here. Headlines stay on the site for eight days.",
+  "imprevu": "This page did not open as it should. You can reload it.",
+  "signaler": {
+   "titre": "Report an error",
+   "detail": "A message opens in your email app with the page address filled in. You complete it, then send it.",
+   "sans_logiciel": "If nothing opens, write to [contact@195-eyes.com](contact).",
+   "reponse": "We do not promise a reply.",
+   "objet": "Error on 195 Eyes: {page}",
+   "corps": "Hello,\n\nThere is an error on this page: {adresse}\nUpdate of {date} at {heure}.\n\nHeadline concerned: {titre}\nOutlet: {media}\n\nWhat is wrong (keep one line only):\n1. This headline is not really about {pays}.\n2. The translation has the wrong meaning.\n3. The outlet, its country or its label is wrong.\n4. A figure is wrong.\n5. Something else.\n\nYour explanation:\n",
+   "corps_page": "Hello,\n\nThere is an error on this page: {adresse}\nUpdate of {date} at {heure}.\n\nYour explanation:\n"
+  }
+ },
+ "comment": {
+  "titre": "How it works",
+  "chapo": "Every three hours, a machine collects headlines from the world’s press and works out which country each one is about. This is how.",
+  "titres": {
+   "titre": "Where the headlines come from",
+   "p1": "First from [GDELT](gdelt), an open project that records articles from the world’s press in more than a hundred languages. Where it sees few newspapers, we add the RSS feeds that some papers provide.",
+   "p2": "We read the headline and, when there is one, a short summary. The summary is used for sorting only: it is neither shown nor kept. We never open the article page."
+  },
+  "medias": {
+   "titre": "Which outlets",
+   "p1": "We count every outlet we are able to read. We show only recognised outlets: they appear in at least two independent lists, and their newsroom is identified.",
+   "p2": "An outlet controlled by a state carries a label. Outlets banned from broadcasting by the European Union, and networks of fake sites described in official reports, are neither shown nor counted."
+  },
+  "decision": {
+   "titre": "How the site decides that a headline is about a country",
+   "p1": "One word is not enough. “Georgia” is a country and also a US state. “Jordan” is a country and also a first name.",
+   "p2": "So three programs read the headlines. The first knows the names, cities, institutions and traps of every country. The second judges what the sentence means. The third rereads the ones we want to show. A headline is shown if all three say yes.",
+   "p3": "Sport, culture, travel and local incidents have a count of their own. They do not open an eye."
+  },
+  "yeux": {
+   "titre": "What each eye means",
+   "ouvert": "Open: in the past twenty-four hours, at least two outlets from that country or territory, one of them recognised, have published an article genuinely about your country. If we read only one, it is enough, provided it is recognised.",
+   "ferme": "Closed: we found nothing we can be sure of today. We may have missed an article.",
+   "vide": "Empty place: we read no newspaper from there, or reading it failed.",
+   "preuve": "Every figure opens up: you see the articles from recognised outlets, and how many others there are."
+  },
+  "traduction": {
+   "titre": "How headlines are translated",
+   "p1": "A machine translates them and nobody reviews these translations, so they are marked “automatic translation”. The original headline is always underneath.",
+   "p2": "Checks compare each translation with the original. If one of them fails, we use another headline."
+  },
+  "erreurs": {
+   "titre": "How often the site is wrong",
+   "p1": "Out of 100 headlines shown as being about a country, {justesse} really are, give or take {marge}. Measured on {date_mesure}, using {titres_mesure} headlines.",
+   "p2": "We also miss some. Out of 100 headlines that really are about a country, we find {rappel}."
+  },
+  "limites": {
+   "titre": "What the site cannot do",
+   "l1": "Read every newspaper. Some refuse robots, others are missing from our sources.",
+   "l2": "Know what an article says. It reads the headline, and sometimes a short summary.",
+   "l3": "Say what a country thinks. A newspaper speaks only for itself.",
+   "l4": "Explain a silence. It sees that a topic is missing, without knowing why."
+  },
+  "suite": "The rules, thresholds and biases are on the [method](methode) page."
+ },
+ "methode": {
+  "titre": "Method",
+  "chapo": "This page is for anyone who wants to check our figures or work them out again. Every measured figure carries its date.",
+  "date": "Page updated on {date_methode}.",
+  "definitions": {
+   "titre": "Definitions",
+   "p1": "A country “talks about” another when, over twenty-four hours, at least two of the outlets we read there, one of them recognised, have published an article genuinely about that other country. If we read only one, it is enough, provided it is recognised.",
+   "p2": "The site follows 220 countries and territories: the 193 member states of the UN, its two observer states, and 25 territories with a press of their own. The list takes no side on their status. Names come from [Unicode CLDR](cldr).",
+   "p3": "An article has one country of origin, the one where its outlet is based. An article can be about several countries."
+  },
+  "sources": {
+   "titre": "Sources",
+   "p1": "The first source is the [GDELT](gdelt) article list: address, headline, summary sentence, outlet, language and time. We read around {articles_jour} articles a day from it.",
+   "p2": "The second is a set of {flux_lus} RSS feeds, chosen where GDELT sees little. Before reading a feed, the robot checks the site’s `robots.txt`, its text-mining opt-out and its terms. A doubt counts as a refusal.",
+   "p3": "The robot never opens an article page. The summary is used for sorting: it is neither shown nor kept."
+  },
+  "medias": {
+   "titre": "Outlets",
+   "p1": "An outlet is recognised if it appears in at least two independent lists, if its newsroom is identified, and if it is on no exclusion list. The register holds {medias_reconnus} of them, in {couverts} countries and territories.",
+   "p2": "Other outlets whose country we know are counted, never shown.",
+   "p3": "The “state-controlled” label comes from [State Media Monitor](smm), or from the site’s address when it is reserved for a state’s own services. When an outlet belongs to a public authority, an army, a party or a political movement, we name that owner, according to Wikidata. A label says who owns or controls the outlet, not how good its articles are. A news agency whose owner we do not know counts in our figures, but we do not show its headlines.",
+   "p4": "Excluded from everything: outlets banned from broadcasting by the European Union, their mirror sites, and networks of fake sites described in official reports. This list is checked against its source every week."
+  },
+  "tri": {
+   "titre": "Deciding that a headline is about a country",
+   "p1": "For each headline and each country there are three answers: yes, separate, no. “Separate” covers sport, culture, travel and local incidents with no national reach.",
+   "p2": "The first judge applies a file for each country: its names, inhabitants, cities, institutions, leaders and traps, in many languages. The names come from [Wikidata](wikidata) and CLDR, and the list of traps was written for this site.",
+   "p3": "The second judge is an open model, {modele_juge}, trained on labelled headlines. It reads the headline and the summary, and says whether they are really about the country. The third is the model that translates, {modele_traduction}: it rereads the headlines chosen for display.",
+   "p4": "A headline is counted if the first two judges say yes and the third, when it has reread it, agrees. It is shown if all three have said yes. An eye opens only if all three agree on at least one article from a recognised outlet."
+  },
+  "examens": {
+   "titre": "Each country’s exam",
+   "p1": "Every country and territory has its own: at least forty headlines, in at least five languages, half of them about it and half of them traps. It passes if no trap gets through and at least 14 out of 20 genuine headlines are found.",
+   "p2": "As of {date_mesure}, {examens_reussis} of the 220 countries and territories have passed. For the others, the site shows no headlines and says so."
+  },
+  "mesures": {
+   "titre": "Error rate",
+   "p1": "The general exam uses {titres_mesure} real headlines in {langues_mesure} languages, from every region, that the judges had never seen.",
+   "p2": "Headlines shown as “yes”: {justesse} out of 100 are right, give or take {marge}. Headlines shown as “separate”: {justesse_apart} out of 100.",
+   "p3": "Genuine headlines found: {rappel} out of 100, give or take {marge_rappel}. So the country counts we show are more likely too low than too high.",
+   "lecteurs": "For each headline, the right answer comes from two independent readings, and a third if they disagree. These readings are done by programs, not by people."
+  },
+  "controle": {
+   "titre": "The weekly check",
+   "p1": "Every week, the machine draws up to five displayed headlines per country at random. Another model, different from the three judges, judges them again. A disagreement removes the headline.",
+   "p2": "This other model makes mistakes too, {erreur_troisieme} times out of 100, and we allow for that. Beyond two disagreements in the last forty headlines checked for a country, its thresholds go up a notch. After forty checks with no disagreement, they come back down."
+  },
+  "depeches": {
+   "titre": "Agency stories",
+   "p1": "An agency story carried by forty newspapers counts as forty articles, and takes up one place on the screen."
+  },
+  "sujets": {
+   "titre": "Topics",
+   "p1": "Topics come from a dictionary built with Wikidata, in many languages. We look for them in the original headlines, not in the translations.",
+   "p2": "A name that is not in this dictionary is not a topic. That way, no page is ever built around a private individual.",
+   "p3": "To tell whether two headlines in different languages report the same thing, an open model compares their meaning. On {paires_mesure} pairs of headlines, it was right {justesse_paires} times out of 100."
+  },
+  "comparer": {
+   "titre": "Compared events",
+   "p1": "An event is a group of the day’s headlines that report the same thing. We show three at most, present in many countries, with seven countries from different regions.",
+   "p2": "Highlighted words are compared in the original languages, never between two translations. Of {surlignages_mesure} highlights checked, {justesse_surlignages} out of 100 were right. When in doubt, nothing is highlighted."
+  },
+  "inapercu": {
+   "titre": "Overlooked topics",
+   "p1": "A topic appears on the “Overlooked” page if it is present in at least thirty countries and takes up less than {seuil_inapercu} of the articles read in the chosen country. We need at least {medias_minimum} outlets from that country to say so. We search that country’s articles from the last two days; if a single headline seems to mention it, the topic is left out."
+  },
+  "parts": {
+   "titre": "Shares and differences",
+   "p1": "A share is worked out like this: one country’s articles about another, divided by all the articles read in the first. The number of outlets read is always shown next to it.",
+   "p2": "“Usual” means the average of the thirty days before. A line appears under “What is changing” when the day’s share is at least {seuil_change} times larger or smaller, and the difference comes from at least five outlets."
+  },
+  "traduction": {
+   "titre": "Translating headlines",
+   "p1": "An open model, {modele_traduction}, translates each headline. A second one, {modele_temoin}, translates it without seeing the first. If the two do not say almost the same thing, the headline is not shown.",
+   "p2": "Other checks look at the language, the length, the numbers, the negations, the names and the countries mentioned.",
+   "p3": "On {titres_traduction} headlines in {langues_traduction} languages, {justesse_traduction} out of 100 displayed translations had the right meaning. Measured on {date_traduction}.",
+   "p4": "If translations from a language are not good enough, its headlines are counted but not shown."
+  },
+  "pannes": {
+   "titre": "Updates and failures",
+   "p1": "The site updates every three hours and covers the twenty-four hours before. If a source is missing, or sends half its usual volume, we publish with the rest and say so.",
+   "p2": "A country that is suddenly talked about a lot is published if the surge comes from at least five outlets. Otherwise it keeps its previous update, with its time.",
+   "p3": "A headline stays for eight days at most. Daily counts stay for four hundred days, then are combined into one file per month."
+  },
+  "silence": {
+   "titre": "Elections in France",
+   "p1": "On weekends when all of France votes, the site neither shows nor counts any headline about the election, in any language. This silence runs from noon on Friday to 8:05 pm on Sunday, Paris time. It covers local elections too. It follows French rules on results and polls, with a margin."
+  },
+  "limites": {
+   "titre": "Limits and biases",
+   "l1": "We read headlines and summaries, not articles.",
+   "l2": "The English-language press weighs heavily in our sources, and languages rarely written online are often missing.",
+   "l3": "Some countries have only one or two outlets that we read. Their figures move fast and give a poor picture of their press.",
+   "l4": "In some countries, most of the outlets we read are controlled by the state. The label says so, but the counts do not correct for it.",
+   "l5": "The judges are wrong more often in rare languages, and for countries whose name is also a common word.",
+   "l6": "A count of articles says how much a country is talked about. It does not say whether the coverage is favourable or not."
+  },
+  "refaire": {
+   "titre": "Working it out yourself",
+   "p1": "Each day’s counts are on the [Data](donnees) page. The code and the country files are [open](code). Press headlines are not included: they belong to their publishers."
+  },
+  "credits": {
+   "titre": "What we owe to others",
+   "gdelt": "[GDELT](gdelt): the list of articles. Free use, with credit.",
+   "wikidata": "[Wikidata](wikidata): names of places, institutions and topics (CC0).",
+   "cldr": "[Unicode CLDR](cldr): names of countries and languages (Unicode licence).",
+   "smm": "[State Media Monitor](smm), 2026 data: the label on state-controlled outlets (CC BY 4.0).",
+   "listes": "The other lists and licences are set out in the [NOTICE file](notice) of the code.",
+   "modeles": "The models: {modele_juge}, {modele_traduction} and {modele_temoin}, all under open licences.",
+   "police": "The Latin typeface comes from [Mona Sans](mona) (SIL Open Font License)."
+  }
+ },
+ "apropos": {
+  "titre": "About",
+  "p1": "195 Eyes shows people what the press in other countries is saying about their own.",
+  "p2": "Most of us know the newspapers of our own country, and few from elsewhere. Yet those newspapers write about us too, with different words and different priorities. Reading them changes how you see your own news.",
+  "p3": "Here you will find the day’s headlines, translated, with their outlet and a link to the article. You can also see who talks about whom, and what has changed over the past month.",
+  "p4": "The name comes from the 195 countries: the 193 members of the UN and its two observer states. There are also eyes for 25 territories with a press of their own.",
+  "p5": "The site counts and shows. It does not rate countries or newspapers, and does not say who is right.",
+  "p6": "It is free, carries no advertising, and can be read in six languages.",
+  "p7": "Questions: [contact@195-eyes.com](contact)."
+ },
+ "confidentialite": {
+  "titre": "Privacy",
+  "chapo": "The site asks you for no information, sets no cookies and does not track you. Here is what else there is to know.",
+  "navigateur": {
+   "titre": "What your browser keeps",
+   "p1": "These settings stay on your device. They are not sent to us.",
+   "l1": "The language you chose.",
+   "l2": "The country you chose.",
+   "l3": "The countries and topics you follow.",
+   "l4": "Whether you stopped the animations.",
+   "l5": "A copy of the last “Today” page, to read offline. It is erased after eight days.",
+   "p2": "On the [My countries and topics](choix) page, the “Erase everything” button removes all of it.",
+   "p3": "The link made by “Copy my choices” holds your countries and topics. They are written after the # sign, a part of the address that browsers do not send to the site. Anyone you give the link to can read them."
+  },
+  "hebergeur": {
+   "titre": "What the host records",
+   "p1": "Cloudflare, a company in the United States, delivers the pages of this site. To do that and to block attacks, it processes your IP address, the page requested, the time and the type of browser. This is a legitimate interest under European data protection law.",
+   "p2": "On our side, we see the number of visits per day, without knowing who the visitors are.",
+   "p3": "Cloudflare keeps its statistics for at least {jours_statistiques} days and gives no precise period for its other technical logs. Its contract follows the Data Privacy Framework between the European Union and the United States, and provides for the EU’s standard contractual clauses if that framework falls."
+  },
+  "courrier": {
+   "titre": "What you write to us",
+   "p1": "A message sent to [contact@195-eyes.com](contact) is used to deal with your request. We keep it for as long as that takes, then for one year at most."
+  },
+  "noms": {
+   "titre": "Names in press headlines",
+   "p1": "A press headline may contain a person’s name. It stays on the site for eight days at most. It is never included in a downloadable file, and no page is built around a private individual.",
+   "p2": "We show these headlines to inform people about what the foreign press is saying. This is a legitimate interest under the same law. They come from public online outlets and from [GDELT](gdelt), and pass through Cloudflare and GitHub, in the United States."
+  },
+  "droits": {
+   "titre": "Asking for a removal",
+   "p1": "To have a headline that names you removed, write to [contact@195-eyes.com](contact) with the page address and the headline. You can also ask to see the information about you, to have it corrected or erased, or object to its use.",
+   "p2": "You will get an answer within one month at most. A refusal is always explained.",
+   "p3": "You can also complain to the [CNIL](cnil), the French data protection authority, or to the authority in your own EU country."
+  },
+  "responsable": {
+   "titre": "Who is responsible",
+   "p1": "The publisher of the site, described in the [legal notice](mentions). You can reach them at [contact@195-eyes.com](contact). They give their identity to anyone concerned by this data who asks for it."
+  }
+ },
+ "mentions": {
+  "titre": "Legal notice",
+  "editeur": {
+   "titre": "Publisher",
+   "nomme": "195 Eyes is published on a non-professional basis by {editeur}, the person responsible for publication.",
+   "anonyme": "195 Eyes is published by a private individual, on a non-professional basis. As French law allows, their name is not given here. The host knows their identity.",
+   "contact": "Contact: [contact@195-eyes.com](contact)"
+  },
+  "hebergeur": {
+   "titre": "Host",
+   "p1": "Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, United States. Telephone: {telephone_hebergeur}.",
+   "p2": "The data used to build the site is stored by GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, United States."
+  },
+  "titres": {
+   "titre": "Press headlines",
+   "p1": "Each headline belongs to its publisher. The site shows the headline, its automatic translation, the name of the outlet and a link to the article, for eight days at most. It does not show the text of the article, the summary, the picture or the logo.",
+   "p2": "An outlet that does not wish to appear here will find out what to do on the [Robot](robot) page. A press publisher that asks how its headlines are used will receive an answer within thirty days.",
+   "p3": "Translations are made by a machine and are not reviewed. If in doubt, the original headline prevails."
+  },
+  "reponse": {
+   "titre": "Right of reply",
+   "p1": "Anyone named or identifiable in a headline can ask, free of charge, for a reply to be published, or for a correction or a removal. They have three months from the date the headline went online.",
+   "p2": "Write to [contact@195-eyes.com](contact). Give the page address, the headline concerned, the reply you want published and something that establishes who you are.",
+   "p3": "The reply appears within three days of your request being received. If you prefer, the headline is removed within the same time. This holds even if the headline has already left the site.",
+   "hebergeur": "You can also send this request to the host, who will pass it on.",
+   "publiees": "Replies currently published at the request of the people concerned:"
+  },
+  "licences": {
+   "titre": "What you may reuse",
+   "p1": "The site’s texts and counts are under the [CC BY 4.0](ccby) licence. Credit 195 Eyes, link to the licence and say what you changed.",
+   "p2": "The [code](code) is under the [Apache 2.0](apache) licence.",
+   "p3": "The name “195 Eyes” and the logo are reserved. Press headlines are not covered by either licence."
+  },
+  "argent": {
+   "titre": "Funding",
+   "p1": "The site is free. It has no advertising, no donations and no paid links."
+  },
+  "acces": {
+   "titre": "Access for everyone",
+   "p1": "It should be possible to use this site with a keyboard, with a screen reader, in large type and without animation. If something prevents you, write to [contact@195-eyes.com](contact)."
+  }
+ },
+ "robot": {
+  "titre": "195EyesBot, the robot of 195 Eyes",
+  "chapo": "This robot reads newspaper feeds for 195 Eyes, a free website with no advertising that shows people what the press in other countries says about their own.",
+  "lit": {
+   "titre": "What it reads",
+   "l1": "The publisher’s `robots.txt` file and terms.",
+   "l2": "Its RSS feed, and its home page when the feed has to be found again.",
+   "p1": "It never opens an article page. It makes at most one request per second to any site, and does not work around any block."
+  },
+  "montre": {
+   "titre": "What the website shows",
+   "p1": "A headline, its translation, the name of the outlet and a link to the article, for eight days at most. Never the text, the summary, the picture or the logo."
+  },
+  "refuser": {
+   "titre": "How to say no",
+   "p1": "Add these two lines to your site’s `robots.txt` file:",
+   "p2": "Within twenty-four hours, the robot stops reading your site and your headlines leave ours, including those we find through [GDELT](gdelt). There is nothing else to do."
+  },
+  "reconnaitre": {
+   "titre": "How to recognise it",
+   "p1": "It always uses this name:",
+   "contact": "Questions: [contact@195-eyes.com](contact)."
+  }
+ },
+ "seo": {
+  "adresses": {
+   "aujourdhui": "",
+   "sujets": "topics",
+   "comparer": "compare",
+   "inapercu": "overlooked",
+   "pays": "countries",
+   "donnees": "data",
+   "choix": "my-choices",
+   "comment": "how-it-works",
+   "methode": "method",
+   "apropos": "about",
+   "mentions": "legal-notice",
+   "confidentialite": "privacy"
+  },
+  "aujourdhui": {
+   "titre": "195 Eyes: what other countries are saying about yours",
+   "detail": "What is the foreign press saying about your country today? Headlines from {lus} countries and territories, translated, with their sources."
+  },
+  "sujets": {
+   "titre": "Which countries are talking about it today?",
+   "detail": "Is the whole world talking about it, or just your country? Type a topic and see how many countries have it in their news."
+  },
+  "sujet": {
+   "titre": "{sujet} in the world’s news",
+   "detail": "Which countries are covering this topic today, since when, and with what headlines. Foreign headlines are translated."
+  },
+  "comparer": {
+   "titre": "The same news story in seven countries",
+   "detail": "How do different countries cover the same news story? Seven headlines side by side, with the original and the translation."
+  },
+  "inapercu": {
+   "titre": "World news {presse} hardly covers",
+   "titre_court": "World news hardly covered {en_pays}",
+   "detail": "What is the world talking about that you may have missed? Topics covered in at least thirty countries, but hardly in {presse}."
+  },
+  "liste_pays": {
+   "titre": "Every country: its press, and what others say about it",
+   "detail": "Newspapers of the world, country by country: main outlets, topics of the day, and which other countries are talking about each one."
+  },
+  "pays": {
+   "titre": "What other countries are saying about {pays}",
+   "titre_court": "{Pays} in the foreign press",
+   "detail": "How does the foreign press see {pays} today? Translated headlines, the countries that talk about it most, and the past thirty days."
+  },
+  "fiche": {
+   "titre": "{Presse}: main outlets and topics of the day",
+   "titre_court": "{Presse} today",
+   "detail": "What is {presse} talking about today? The topics of the day, the main outlets and the countries it talks about most."
+  },
+  "donnees": {
+   "titre": "Which countries talk about which: daily figures",
+   "detail": "Which countries does the world’s press talk about most? Daily figures for 220 countries and territories, free to download."
+  },
+  "jeu": {
+   "nom": "Who talks about whom in the world’s press",
+   "detail": "For each day and each country, the number of press articles about every other country, with the number of articles and outlets read."
+  },
+  "comment": {
+   "titre": "How 195 Eyes works",
+   "detail": "Where the headlines come from, how the site decides an article is about your country, and how often it is wrong."
+  },
+  "methode": {
+   "titre": "The 195 Eyes method: sources, thresholds, biases",
+   "detail": "Definitions, sources, thresholds, measured error rates and limits of 195 Eyes, for anyone who wants to check or reproduce the figures."
+  },
+  "apropos": {
+   "titre": "About 195 Eyes",
+   "detail": "195 Eyes shows people what the press in other countries is saying about their own. The site is free and can be read in six languages."
+  },
+  "confidentialite": {
+   "titre": "Privacy on 195 Eyes",
+   "detail": "No cookies, no tracking. What your browser keeps, what the host records, and how to have a headline removed."
+  },
+  "llms": "195 Eyes counts, every three hours, which countries talk about which in their press. On {date} at {heure}, it had read {articles} from {lus} countries and territories."
+ }
+}

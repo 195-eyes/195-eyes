@@ -1,236 +1,47 @@
-{
- "code": "MP",
- "titres": [
-  {
-   "t": "Northern Marianas lawmakers weigh casino licence overhaul",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Saipan hospital warns it can no longer pay suppliers",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Tinian airfield upgrade stirs debate over US military buildup",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "CNMI governor asks Washington for emergency budget relief",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Typhoon leaves most of Saipan without power for weeks",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Tourist arrivals to the Marianas remain far below pre-pandemic levels",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "サイパン政府、観光税の引き上げを検討",
-   "l": "ja",
-   "r": "oui"
-  },
-  {
-   "t": "北マリアナ諸島で大型台風、空港が閉鎖",
-   "l": "ja",
-   "r": "oui"
-  },
-  {
-   "t": "テニアン島で米軍の滑走路整備が本格化",
-   "l": "ja",
-   "r": "oui"
-  },
-  {
-   "t": "塞班岛收紧赌场监管，投资者观望",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "北马里亚纳群岛拟调整对中国游客的免签政策",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "天宁岛军事扩建引发当地居民担忧",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "사이판 정부, 한국 관광객 유치 위해 항공 보조금 확대",
-   "l": "ko",
-   "r": "oui"
-  },
-  {
-   "t": "북마리아나 제도 재정난에 공무원 근무시간 단축",
-   "l": "ko",
-   "r": "oui"
-  },
-  {
-   "t": "Las Marianas del Norte declaran el estado de emergencia tras el paso de un supertifón",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Saipán busca trabajadores extranjeros para reconstruir su red eléctrica",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Aux îles Mariannes du Nord, l'économie peine à se relever de l'effondrement du tourisme",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "À Tinian, l'armée américaine remet en état une piste historique",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Nördliche Marianen: Gouverneur warnt vor Zahlungsunfähigkeit",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Ilhas Marianas do Norte endurecem regras para trabalhadores estrangeiros",
-   "l": "pt",
-   "r": "oui"
-  },
-  {
-   "t": "На Сайпане ввели комендантский час после разрушительного тайфуна",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Moradores de Mariana cobram indenização anos após rompimento de barragem",
-   "l": "pt",
-   "r": "non",
-   "p": "la ville brésilienne de Mariana"
-  },
-  {
-   "t": "España y Estados Unidos renuevan el acuerdo sobre la base naval de Rota",
-   "l": "es",
-   "r": "non",
-   "p": "Rota en Andalousie"
-  },
-  {
-   "t": "Companhia aérea anuncia nova rota entre Lisboa e o Recife",
-   "l": "pt",
-   "r": "non",
-   "p": "rota, la route en portugais"
-  },
-  {
-   "t": "Guam delegates press Congress for more defence housing",
-   "l": "en",
-   "r": "non",
-   "p": "Guam, territoire voisin distinct"
-  },
-  {
-   "t": "グアムへの直行便、来春から増便",
-   "l": "ja",
-   "r": "non",
-   "p": "Guam, le voisin"
-  },
-  {
-   "t": "Protesters gather on Capitol Hill as budget vote nears",
-   "l": "en",
-   "r": "non",
-   "p": "le Capitole de Washington, pas Capitol Hill de Saipan"
-  },
-  {
-   "t": "Mariana anuncia que dejará la presidencia del club de lectura del barrio",
-   "l": "es",
-   "r": "non",
-   "p": "un prénom"
-  },
-  {
-   "t": "Une nouvelle Marianne choisie pour orner les mairies",
-   "l": "fr",
-   "r": "non",
-   "p": "le symbole de la République française"
-  },
-  {
-   "t": "El precio de las galletas marías sube por tercer mes consecutivo",
-   "l": "es",
-   "r": "non",
-   "p": "un biscuit au nom voisin"
-  },
-  {
-   "t": "Rota dei turni in ospedale, i sindacati proclamano lo sciopero",
-   "l": "it",
-   "r": "non",
-   "p": "rota, le tour de service"
-  },
-  {
-   "t": "Northern Ireland ministers clash over school funding",
-   "l": "en",
-   "r": "non",
-   "p": "autre « Northern »"
-  },
-  {
-   "t": "Nurses threaten strike over new rota system at county hospitals",
-   "l": "en",
-   "r": "non",
-   "p": "rota, le planning en anglais britannique"
-  },
-  {
-   "t": "Polynésie française : les Marquises réclament une meilleure desserte maritime",
-   "l": "fr",
-   "r": "non",
-   "p": "les Marquises, nom et région voisins"
-  },
-  {
-   "t": "Marianne übernimmt den Familienbetrieb in dritter Generation",
-   "l": "de",
-   "r": "non",
-   "p": "un prénom"
-  },
-  {
-   "t": "关岛扩建军港，美军在西太平洋加码部署",
-   "l": "zh",
-   "r": "non",
-   "p": "Guam seul"
-  },
-  {
-   "t": "Мариинский театр объявил программу нового сезона",
-   "l": "ru",
-   "r": "non",
-   "p": "le théâtre Mariinsky, mot ressemblant"
-  },
-  {
-   "t": "Saipan marathon draws record field of runners",
-   "l": "en",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "サイパンの青い海を満喫、女子旅に人気のビーチ五選",
-   "l": "ja",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "사이판 가족여행, 아이와 가기 좋은 리조트 추천",
-   "l": "ko",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Rota's sweet potato festival returns with traditional Chamorro dishes",
-   "l": "en",
-   "r": "a_part",
-   "p": "fête et cuisine sur l'île de Rota"
-  },
-  {
-   "t": "塞班岛潜水攻略：蓝洞一日游体验",
-   "l": "zh",
-   "r": "a_part",
-   "p": "voyage"
-  }
- ]
-}
+{"code": "MP", "titres": [
+  {"t": "Saipan's only public hospital runs short of doctors as federal funds dry up", "l": "en", "r": "oui"},
+  {"t": "CNMI governor orders four-day work week as tourism slump deepens", "l": "en", "r": "oui"},
+  {"t": "Northern Marianas asks Washington to keep visa-free entry for Chinese visitors", "l": "en", "r": "oui"},
+  {"t": "Tinian residents question Pentagon over airfield expansion", "l": "en", "r": "oui"},
+  {"t": "Typhoon rips roofs off hundreds of homes on Tinian and Rota", "l": "en", "r": "oui"},
+  {"t": "Chamorro and Carolinian families win court ruling over land in Saipan", "l": "en", "r": "oui"},
+  {"t": "US commonwealth in the Pacific misses pension payments for second month", "l": "en", "r": "oui", "d": "Retirees in Saipan gathered outside the governor's office to demand answers."},
+  {"t": "サイパンに猛烈な台風が接近 住民に避難命令", "l": "ja", "r": "oui"},
+  {"t": "北マリアナ諸島、日本との直行便再開へ補助金", "l": "ja", "r": "oui"},
+  {"t": "태풍에 사이판 공항 폐쇄…섬 전체 정전", "l": "ko", "r": "oui"},
+  {"t": "북마리아나제도, 한국 항공사에 착륙료 감면 추진", "l": "ko", "r": "oui"},
+  {"t": "塞班岛赌场破产案：中国工人追讨欠薪获胜", "l": "zh", "r": "oui"},
+  {"t": "北马里亚纳群岛拟收紧中国公民免签政策", "l": "zh", "r": "oui"},
+  {"t": "Северные Марианские острова объявили чрезвычайное положение из-за тайфуна", "l": "ru", "r": "oui"},
+  {"t": "Les îles Mariannes du Nord en état d'urgence après le typhon", "l": "fr", "r": "oui"},
+  {"t": "Las Islas Marianas del Norte piden más fondos a Washington para reconstruir escuelas", "l": "es", "r": "oui"},
+  {"t": "Nördliche Marianen: US-Militär baut alten Weltkriegsflugplatz auf Tinian aus", "l": "de", "r": "oui"},
+  {"t": "Marianne Settentrionali, il tifone lascia Saipan senza acqua potabile", "l": "it", "r": "oui"},
+  {"t": "Ilhas Marianas do Norte elegem governadora pela primeira vez", "l": "pt", "r": "oui"},
+  {"t": "Mga manggagawang Pinoy sa Saipan, nangangambang mawalan ng permit sa trabaho", "l": "tl", "r": "oui"},
+  {"t": "جزر ماريانا الشمالية تعلن حالة الطوارئ بعد إعصار مدمر", "l": "ar", "r": "oui"},
+  {"t": "Un submarino no tripulado explora la fosa de las Marianas", "l": "es", "r": "non", "p": "la fosse océanique"},
+  {"t": "Fosse des Mariannes : une nouvelle espèce de poisson décrite par des chercheurs", "l": "fr", "r": "non", "p": "la fosse océanique"},
+  {"t": "Forscher finden Plastiktüte im Marianengraben", "l": "de", "r": "non", "p": "la fosse océanique"},
+  {"t": "中国载人潜水器在马里亚纳海沟完成第一百次下潜", "l": "zh", "r": "non", "p": "la fosse océanique"},
+  {"t": "Марианская впадина: учёные записали загадочный звук на глубине десяти километров", "l": "ru", "r": "non", "p": "la fosse océanique"},
+  {"t": "Mariana cobra mineradora por atraso nas casas dos atingidos pela barragem", "l": "pt", "r": "non", "p": "ville du Minas Gerais, au Brésil"},
+  {"t": "Polícia fecha rota de contrabando de cigarros no Paraná", "l": "pt", "r": "non", "p": "« rota » veut dire route en portugais"},
+  {"t": "Vecinos de Rota protestan por el ruido de la base naval", "l": "es", "r": "non", "p": "ville d'Andalousie"},
+  {"t": "In rotta con gli alleati, il sindaco di Rota d'Imagna lascia la giunta", "l": "it", "r": "non", "p": "village de Lombardie"},
+  {"t": "Saipan row returns to big screen as Irish football film opens in Cork", "l": "en", "r": "non", "p": "un film sur la querelle de l'équipe d'Irlande en 2002"},
+  {"t": "Guam governor asks Congress to extend deadline for war claims", "l": "en", "r": "non", "p": "Guam, le territoire voisin"},
+  {"t": "Marshall Islands takes Washington to court over nuclear waste dome", "l": "en", "r": "non", "p": "un autre archipel du Pacifique"},
+  {"t": "Marianna schools to reopen after hurricane, Florida officials say", "l": "en", "r": "non", "p": "ville de Floride"},
+  {"t": "Marianao pasa veinte horas sin luz por un nuevo apagón", "l": "es", "r": "non", "p": "quartier de La Havane"},
+  {"t": "Mariana, la niña del triple trasplante, vuelve a casa en Bogotá", "l": "es", "r": "non", "p": "le prénom"},
+  {"t": "Les Mariannes d'or récompensent dix maires de France", "l": "fr", "r": "non", "p": "un prix français"},
+  {"t": "Mariánské Lázně opraví kolonádu za sto milionů korun", "l": "cs", "r": "non", "p": "ville thermale tchèque"},
+  {"t": "マリアナ諸島近海で発生した台風、週末に沖縄へ接近か", "l": "ja", "r": "non", "p": "simple lieu de naissance d'un typhon qui menace le Japon"},
+  {"t": "겨울 휴가 어디로? 사이판 3박 4일 가족여행 코스", "l": "ko", "r": "a_part", "p": "voyage"},
+  {"t": "サイパンの「青の洞窟」を潜る 週末ダイビングの楽しみ方", "l": "ja", "r": "a_part", "p": "voyage"},
+  {"t": "Northern Mariana Islands edge Guam in beach volleyball final", "l": "en", "r": "a_part", "p": "sport"},
+  {"t": "Japanese runner wins Saipan marathon in record heat", "l": "en", "r": "a_part", "p": "course à pied"},
+  {"t": "사이판 바다서 스노클링하던 한국인 관광객 숨져", "l": "ko", "r": "a_part", "p": "fait divers sans portée nationale"},
+  {"t": "Отдых на Сайпане: пять лучших пляжей острова", "l": "ru", "r": "a_part", "p": "voyage"}
+]}

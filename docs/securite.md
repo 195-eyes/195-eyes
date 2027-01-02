@@ -150,7 +150,8 @@ Contrôlé en ligne le 31 décembre 2026 :
 - [x] L'image de conteneur figée par son empreinte (`.github/workflows/edition.yml`).
 - [x] Les bibliothèques Python du second juge figées par version et par empreinte (`machine/requirements.txt`).
 - [x] La copie durable des modèles, et la vérification de leurs empreintes avant usage (`chaine/modeles.py`).
-- [ ] L'inventaire des composants, les attestations de provenance et Scorecard.
+- [x] L'inventaire des composants et la preuve d'origine de l'image, signés par GitHub et vérifiés depuis le registre public le 2 janvier 2027 (`.github/workflows/machine.yml`). La preuve d'origine porte sur l'empreinte commune, celle d'`edition.yml`. L'inventaire porte sur l'empreinte de chaque sorte de machine (amd64, arm64), que l'image commune contient. Pour vérifier : `gh attestation verify oci://ghcr.io/195-eyes/machine@sha256:… --repo 195-eyes/195-eyes`, avec `--predicate-type https://cyclonedx.org/bom` pour l'inventaire.
+- [ ] Scorecard : à voir tourner une première fois sur `main`.
 
 **Les titres**
 

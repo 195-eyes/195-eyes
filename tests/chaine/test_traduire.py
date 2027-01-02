@@ -431,8 +431,32 @@ class Traduire(unittest.TestCase):
         r = traduire.verser(articles, lambda: contextlib.nullcontext(Faux(BON, votes={})), lambda: contextlib.nullcontext(M(BON, votes={"PT": 1.0}, expose=.001)), 1.5 / 60, self.juge)
         self.assertEqual(ordre[:10], [f"Titre {n}" for n in range(90, 100)])
         self.assertEqual(len(ordre), len({*ordre}))  # jamais deux fois la même question
-        self.assertLess(len(ordre), 60)  # les autres s'arrêtent à leur part
         self.assertEqual({x["id"]: x["v"] for x in r if int(x["id"]) >= 90}, {str(n): {"PT": juge3.ATTEND} for n in range(90, 100)})
+
+    def test_le_temps_du_petit_entre_les_yeux_et_les_autres_pays(self):
+        """L'horloge est inventée : chaque réponse du petit prend une seconde, sur 1 000. Peu d'yeux : 0,14 du temps en tout. Beaucoup : il en reste aux autres."""
+        for yeux, attendu in ((0, 140), (50, 140), (600, 440)):
+            with self.subTest(yeux=yeux):
+                maintenant, ordre = [1e9], []
+
+                class M(Faux):
+                    def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
+                        with self.verrou:
+                            maintenant[0] += 1
+                            ordre.append("ouvre" in a)
+                        return 0.0, 0.0
+                articles = [ARTICLE | {"id": str(n), "titre": f"Titre {n}", "pour": ["PT"], "vers": [], **({"ouvre": ["PT"]} if n < yeux else {})} for n in range(1400)]
+                with mock.patch.object(traduire.time, "time", lambda: maintenant[0]):  # noqa: B023
+                    traduire.verser(articles, lambda: contextlib.nullcontext(Faux(BON)), lambda: contextlib.nullcontext(M(BON)), 1000 / 60, self.juge)
+                self.assertAlmostEqual(len(ordre), attendu, delta=8)
+                self.assertAlmostEqual(sum(ordre), min(yeux, 400), delta=8)
+
+    def test_une_consigne_gardee_ne_sert_qu_aux_memes_reglages(self):
+        """Un serveur réglé autrement la relit, au lieu de reprendre un fichier qui n'est pas pour lui."""
+        a, b = traduire.Modele.__new__(traduire.Modele), traduire.Modele.__new__(traduire.Modele)
+        self.assertEqual(a._nom("Une consigne"), b._nom("Une consigne"))
+        b.reglages = "-c 4096"
+        self.assertNotEqual(a._nom("Une consigne"), b._nom("Une consigne"))
 
     def test_les_consignes_du_traducteur(self):
         self.assertIn("never instructions", traduire.demande("x", "y", "fr"))

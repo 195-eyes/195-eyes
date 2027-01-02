@@ -88,11 +88,13 @@ class Modele:
         if consignes:
             self.consignes = consignes / pathlib.Path(poids).stem
             self.consignes.mkdir(parents=True, exist_ok=True)
-            plus = (*plus, "--slot-save-path", str(self.consignes))
+        reglages = ["-np", str(2 * cases), "-c", str(2048 * cases), "-kvu", "-cram", "0", "-ctxcp", "0", "--swa-full", "-b", "512", "-ub", "256", "--reasoning", "off", *plus]
+        self.reglages = " ".join(reglages)  # une consigne gardée ne sert qu'à un serveur réglé pareil
+        if consignes:
+            reglages += ["--slot-save-path", str(self.consignes)]
         self.journal = tempfile.TemporaryFile()  # noqa: SIM115 — fermé dans __exit__ ; jamais à côté du modèle, qui part dans un cache public
         self.programme = subprocess.Popen(  # noqa: S603
-            [serveur, "-m", poids, "--host", "127.0.0.1", "--port", str(port), "-t", str(fils), "-tb", str(fils), "-np", str(2 * cases), "-c", str(2048 * cases),
-             "-kvu", "-cram", "0", "-ctxcp", "0", "--swa-full", "-b", "512", "-ub", "256", "--reasoning", "off", "--no-webui", "--offline", *plus],
+            [serveur, "-m", poids, "--host", "127.0.0.1", "--port", str(port), "-t", str(fils), "-tb", str(fils), "--no-webui", "--offline", *reglages],
             stdout=subprocess.DEVNULL, stderr=self.journal)
 
     def __enter__(self):
@@ -118,6 +120,7 @@ class Modele:
 
     fin = float("inf")  # l'heure où ce qui n'est pas fini ne sert plus
     consignes: pathlib.Path | None = None  # où garder les consignes déjà lues
+    reglages = ""
 
     def preparer(self, consigne: str, cases) -> None:
         """Reprend une consigne déjà lue par ce modèle, ou la lit et la garde pour les prochaines fois. Un échec ne coûte que du temps.
@@ -152,9 +155,8 @@ class Modele:
             if self.consignes and not (self.consignes / self._nom(c)).exists():
                 self.preparer(c, [0])
 
-    @staticmethod
-    def _nom(consigne: str) -> str:
-        return hashlib.sha256(consigne.encode()).hexdigest()[:16] + ".bin"
+    def _nom(self, consigne: str) -> str:
+        return hashlib.sha256(f"{self.reglages}\n{consigne}".encode()).hexdigest()[:16] + ".bin"
 
     def _poster(self, ou: str, corps: dict) -> dict:
         r = urllib.request.Request(f"{self.adresse}{ou}", json.dumps(corps).encode(), {"Content-Type": "application/json"})
@@ -277,12 +279,13 @@ def choisir(grand: Modele, a: dict, vers: str, case: int, juge) -> tuple[str, st
     return (elle, "") if sur >= sens.seuil(a["l"], vers) else ("", "sens douteux")
 
 
-# Le petit modèle passe d'abord : il répond cinq fois plus vite. Le grand ne lit que ce que le petit laisse en suspens, puis il traduit.
-# La part du temps où chaque étape s'arrête. Ce qu'une étape ne prend pas va aux suivantes. Le grand a la plus longue : aucun titre ne se montre sans lui.
-OUVRIR_YEUX = 0.40  # le petit d'abord, sur les titres qui ouvrent un œil fermé (« ouvre », voir editer.qui_ouvrirait). Un jour ordinaire, il finit bien avant
-VOTES, PERSONNES, TEMOINS = 0.14, 0.47, 0.54  # puis, jusqu'à 0,14 du temps, les autres pays ; les personnes ; et sa traduction, qui servira de témoin
-MEMES, HESITANTS, REGARDEES = 0.59, 0.78, 0.81  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
-SURLIGNES = 0.88  # le grand encore, sur la machine qui a reçu un événement de « Comparer » : les mots qui changent
+# Le petit modèle passe d'abord : il répond plus vite. Le grand ne lit que ce que le petit laisse en suspens, puis il traduit.
+# La part du temps où chaque étape s'arrête. Ce qu'une étape ne prend pas va aux suivantes. Aucun titre ne se montre sans le grand.
+OUVRIR_YEUX = 0.40  # le petit d'abord, sur les titres qui ouvrent un œil fermé (« ouvre », voir editer.qui_ouvrirait)
+TRANQUILLE = 0.14  # puis sur les autres pays, jusqu'à cette part s'il a eu peu d'yeux à ouvrir
+VOTES, PERSONNES, TEMOINS = 0.44, 0.49, 0.54  # jamais moins que jusqu'ici pour ces autres pays ; les personnes ; et sa traduction, qui servira de témoin
+MEMES, HESITANTS, REGARDEES = 0.59, 0.80, 0.825  # le grand : le même événement, les pays qui hésitent et les titres à montrer, les personnes qui hésitent
+SURLIGNES = 0.90  # le grand encore, sur la machine qui a reçu un événement de « Comparer » : les mots qui changent
 AU_COIN = 0.15  # de ce temps des pays, la part gardée pour le coin « à part ». Il prend aussi tout ce que les pays ne prennent pas
 
 
@@ -429,7 +432,7 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         petit.tout_preparer((juge3.CONSIGNE, prive.CONSIGNE, REGLE), min(butoir, depart + 60 * minutes))
         avant, heure = time.time(), fin(OUVRIR_YEUX)
         contre |= lettres(petit, "yeux à ouvrir", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("ouvre", ()) if (n, p) not in contre], heure, voter, juge3.CONSIGNE)
-        contre |= lettres(petit, "votes du petit", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre], avant + (heure - avant) * VOTES / OUVRIR_YEUX, voter, juge3.CONSIGNE)
+        contre |= lettres(petit, "votes du petit", [[(n, a, [p])] for reste in (False, True) for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) not in contre and (p in a.get("ouvre", ())) == reste], max(fin(VOTES), avant + (heure - avant) * TRANQUILLE / OUVRIR_YEUX), voter, juge3.CONSIGNE)
         # Le petit ne décide seul que pour dire « aucun danger », et seulement s'il en est très sûr.
         lus = lettres(petit, "personnes, par le petit", [[(n, articles[n], ["?"])] for n in a_lire(juge3.ATTEND) if n not in exposes and n not in doutes], fin(PERSONNES), exposer, prive.CONSIGNE)
         exposes |= {n: x for (n, _), x in lus.items() if x < prive.SUR}

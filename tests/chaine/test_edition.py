@@ -347,10 +347,48 @@ class ATraduire(unittest.TestCase):
         self.assertEqual(ouvrent(fenetre((xs[:2], OUI), ([xs[2]], HESITE))), {})  # un seul média très sûr
         with mock.patch.object(editer, "crans", return_value={"FR": 1}):
             self.assertEqual(ouvrent(fenetre((xs, OUI))), {})
+        # Le petit a hésité sur l'un : un autre prend sa place, et l'œil garde son tour.
+        h = fenetre((xs, OUI))
+        h.petits[f"{premier} FR"] = .6
+        self.assertEqual((len(ouvrent(h)), premier in ouvrent(h)), (2, False))
+        # a1 a déjà dit oui : son autre titre, le mieux classé de tous, n'est pas un second avis.
+        k = fenetre((xs[:1], OUI), ([xs[1]], (.0, .01, .99)), ([xs[3]], OUI))
+        k.tiers[f"{ids[0]} FR"] = juge3.ATTEND
+        self.assertEqual([*ouvrent(k)], [ids[3]])
         g = fenetre((xs, OUI))
         g.tiers[f"{ids[0]} FR"] = 0.0  # refusé : un autre le remplace, toujours de deux médias
         self.assertEqual(len(ouvrent(g)), 2)
         self.assertNotIn(ids[0], ouvrent(g))
+
+    def test_une_depeche_recopiee_ne_fait_qu_un_avis(self):
+        """Le même texte chez deux médias : le petit dirait deux fois la même chose, et une seule erreur ouvrirait l'œil."""
+        meme = "Un titre inventé que deux journaux ont recopié mot pour mot"
+
+        def ouvrent(f):
+            return [x["id"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if "ouvre" in x]
+        copies, autre = [article(1, "a1.de", meme), article(2, "a2.de", meme)], article(3, "a3.de")
+        f = fenetre((copies, OUI))
+        self.assertEqual(ouvrent(f), [])
+        f = fenetre((copies, OUI), ([autre], (.0, .03, .97)))  # les copies sont mieux notées : une seule passe, avec l'autre titre
+        ids = ouvrent(f)
+        self.assertEqual((len(ids), editer.identite(autre) in ids), (2, True))
+        f.petits[f"{editer.identite(copies[0])} FR"] = .6  # une copie est lue, l'autre ne dira rien de plus
+        self.assertEqual(ouvrent(f), [])
+
+    def test_l_oeil_ouvert_d_abord_se_referme_si_le_grand_refuse(self):
+        """Un titre trop long pour se montrer n'ouvre pas à la place d'un titre court : le grand ne le lirait jamais ensuite."""
+        longs = [article(n, f"a{n}.de", f"Un titre inventé {n} " + "beaucoup trop long pour tenir sur une page " * 9) for n in (1, 2)]
+        courts = [article(n, f"a{n}.de") for n in (3, 4)]
+        self.assertFalse(any(editer.court(x) for x in longs))
+        f = fenetre((longs, (.0, .02, .98)), (courts, (.0, .03, .97)))
+        demandes = [x for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if "ouvre" in x]
+        self.assertEqual({x["id"] for x in demandes}, {editer.identite(x) for x in courts})
+        f.tiers |= {f"{x['id']} FR": juge3.ATTEND for x in demandes}
+        self.assertTrue(editer.ouverts(f, editer.regards(f, {})[0]))
+        suite = {x["id"] for x in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f)) if x["pour"]}
+        self.assertLessEqual({x["id"] for x in demandes}, suite)  # le grand les lira
+        f.tiers |= {f"{x['id']} FR": 0.0 for x in demandes}
+        self.assertFalse(editer.ouverts(f, editer.regards(f, {})[0]))
 
     def finir(self, *xs):
         """Le petit dit oui, le grand hésite, jusqu'à ce que plus rien ne soit demandé."""

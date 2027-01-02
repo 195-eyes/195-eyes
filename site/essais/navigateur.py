@@ -37,11 +37,14 @@ Object.defineProperty(Navigator.prototype, 'clipboard', { configurable: true, ge
 """
 
 
-def ouvrir(nav, l=390, h=844, langue="fr-FR", fuseau="Europe/Paris", js=True, sw="block"):
+def ouvrir(nav, l=390, h=844, langue="fr-FR", fuseau="Europe/Paris", js=True, sw="block", horloge=True):
+    """« horloge » : la page croit être à l'heure de la journée inventée. À la vraie heure, elle vieillirait, et l'essai changerait de réponse un jour."""
     c = nav.new_context(viewport={"width": l, "height": h}, locale=langue, timezone_id=fuseau, java_script_enabled=js, service_workers=sw, accept_downloads=True)
     if js:
         c.add_init_script(ESPION)
     g = c.new_page()
+    if horloge:
+        g.clock.set_fixed_time(CAS["heure"])
     g.fautes, g.demandes = [], []
     g.on("console", lambda m: g.fautes.append(m.text) if m.type == "error" else None)
     g.on("pageerror", lambda e: g.fautes.append(str(e)))
@@ -172,7 +175,7 @@ def silence(nav):
     """Un titre dont l'heure vient se cache tout seul, partout où il est écrit, et se montre après."""
     for jours, vu in ((0, True), (3, False), (5, True)):
         for u, texte in (("/fr/bresil", CAS["tard"]), ("/fr/comparer", CAS["tete"]), ("/fr/passe-inapercu", CAS["tete"]), (CAS["absent"], CAS["tete"])):
-            c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + u, wait_until="load"); g.wait_for_timeout(200)
+            c, g = ouvrir(nav, horloge=False); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + u, wait_until="load"); g.wait_for_timeout(200)
             dire((texte in g.evaluate("document.body.innerText")) == vu, f"silence, {jours} jours après, {u} : le titre est {'montré' if vu else 'caché'}")
             x = g.locator("[data-tu]").first
             if jours == 3 and g.locator("[data-silence]").count():
@@ -184,24 +187,24 @@ def silence(nav):
     # Sept jours sans nouvelle édition : plus un seul titre de presse ne se voit, où qu'il soit écrit, même dans la preuve d'un chiffre.
     tous = [s for x in json.loads(pathlib.Path(CAS["edition"]).read_text(encoding="utf-8"))["titres"] for s in (x["o"], x["t"].get("fr")) if s]
     for u in ("/fr/bresil", "/fr/comparer", "/fr/passe-inapercu", CAS["absent"]):
-        c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(7 * 864e5); g.goto(BASE + u, wait_until="load")
+        c, g = ouvrir(nav, horloge=False); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(7 * 864e5); g.goto(BASE + u, wait_until="load")
         g.evaluate("document.querySelectorAll('details').forEach((d) => { d.open = true; })")
         if u == "/fr/bresil":
             g.evaluate("document.querySelector('[data-preuve]').click()"); g.wait_for_selector(".preuve", state="attached")
         texte = g.evaluate("document.body.innerText"); vus = [s for s in tous if s in texte]
         dire(not vus and len(texte) > 200, f"sept jours après, {u} : aucun titre ({len(vus)} encore là)"); c.close()
-    c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(3 * 864e5); g.goto(BASE + "/fr/bresil", wait_until="load")
+    c, g = ouvrir(nav, horloge=False); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(3 * 864e5); g.goto(BASE + "/fr/bresil", wait_until="load")
     bloc = g.locator(f'.parlent [data-de]:has([data-silence])').first; g.evaluate("(c) => { document.getElementById(c).closest('details').open = true; }", bloc.get_attribute("id")); bloc.locator("[data-preuve]").click(); g.wait_for_selector(".preuve li", state="attached")
     dire(CAS["tard"] not in g.evaluate("document.body.innerText"), "silence : la preuve se tait aussi")
     dire(g.evaluate("[...document.querySelectorAll('.preuve [data-silence]')].every((e) => e.hidden)") and g.locator(".preuve [data-silence]").count() > 0, "silence : dans la preuve, la ligne est là, et cachée"); c.close()
     # Un navigateur réglé pour refuser toute réserve : la page vit, et se tait quand même.
     for jours in (0, 3):
-        c, g = ouvrir(nav); g.add_init_script("for (const s of ['localStorage', 'sessionStorage']) Object.defineProperty(window, s, { configurable: true, get() { throw new DOMException('refusé', 'SecurityError'); } });")
+        c, g = ouvrir(nav, horloge=False); g.add_init_script("for (const s of ['localStorage', 'sessionStorage']) Object.defineProperty(window, s, { configurable: true, get() { throw new DOMException('refusé', 'SecurityError'); } });")
         g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200); x = g.evaluate("document.body.innerText")
         dire((CAS["tard"] in x) == (jours == 0) and g.evaluate("'pret' in document.documentElement.dataset || 'pret' in document.body.dataset") and not [f for f in g.fautes if "refus" in f or "denied" in f], f"réserve refusée, {jours} jours après : la page vit, le titre est {'montré' if jours == 0 else 'caché'}", str(g.fautes)[:300])
         dire("Titres à lire" in x and "Cinq titres à lire" not in x, f"{jours} jours après : un titre peut se taire, leur nombre ne se dit pas"); c.close()
     # Une page restée ouverte : le titre se cache à l'heure dite, sans rien toucher ; et la page dit qu'elle a vieilli.
-    c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200)
+    c, g = ouvrir(nav, horloge=False); g.clock.install(time=CAS["heure"]); g.goto(BASE + "/fr/bresil", wait_until="load"); g.wait_for_timeout(200)
     dire(CAS["tard"] in g.evaluate("document.body.innerText") and not g.is_visible("[data-retard]"), "une page fraîche ne parle pas de retard")
     g.clock.fast_forward(5 * 36e5); g.wait_for_timeout(100); dire(g.is_visible("[data-retard]"), "une page restée ouverte dit qu'elle a pris du retard")
     g.clock.fast_forward(3 * 864e5); g.wait_for_timeout(100); dire(CAS["tard"] not in g.evaluate("document.body.innerText"), "une page restée ouverte cache le titre à l'heure dite"); c.close()

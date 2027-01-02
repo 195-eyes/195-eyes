@@ -81,9 +81,9 @@ def chaque_page(nav, l):
 
 
 def parcours(nav):
-    """Le même chemin dans les six langues et cinq largeurs, en touchant ce qu'un visiteur touche : changer de langue, « Plus » sous un titre, puis les six onglets."""
+    """Le même chemin dans les six langues et sept largeurs, en touchant ce qu'un visiteur touche : changer de langue, « Plus » sous un titre, puis les six onglets."""
     for langue, sens in (("fr", "ltr"), ("en", "ltr"), ("es", "ltr"), ("pt", "ltr"), ("ar", "rtl"), ("de", "ltr")):
-        for l in (320, 390, 768, 1280, 2560):
+        for l in (320, 360, 412, 768, 1280, 1920, 2560):
             c, g = ouvrir(nav, l, 844 if l < 800 else 900, langue={"ar": "ar-EG", "pt": "pt-BR"}.get(langue, f"{langue}-{langue.upper()}")); ici = f"{langue} {l}"; maux = []
 
             def juste(quoi):

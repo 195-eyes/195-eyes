@@ -184,7 +184,7 @@ class Traduire(unittest.TestCase):
         """« Faro = a city » : un modèle refuse faute de connaître le lieu. Le grand répond une seconde fois, avec plus d'exigence. Ce qui était accepté ne bouge pas."""
         oui, non, oubli = (.95, .99), (.1, .99), (.95, .3)
         for (petit, grand), sait, net, v, demandes in ((non, .995, 1, juge3.MONTRE, 1), (oubli, .995, 1, juge3.MONTRE, 1), (non, .994, 1, 0.0, 1), (oubli, .2, 1, .3, 1),
-                                                       (non, 1.0, 0, 0.0, 0), (non, None, 1, None, 1), (oui, .1, 1, juge3.MONTRE, 0)):
+                                                       (non, 1.0, 0, 0.0, 0), (non, None, 1, None, 1), (oubli, None, 1, .3, 1), (oui, .1, 1, juge3.MONTRE, 0)):
             with self.subTest(f"{petit} {grand} {sait} {net}"):
                 lus = []
 
@@ -197,6 +197,19 @@ class Traduire(unittest.TestCase):
                 r = self.verser(Grand(BON), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"], "net": ["PT"] * net, "lieux": {"PT": "faro = a city"}}])[0]
                 self.assertEqual((r.get("v", {}).get("PT"), lus, bool(r["t"])), (v, [("PT", "faro = a city", True)] * demandes, v == juge3.MONTRE))
                 self.assertEqual(r.get("e"), {"PT": petit} if v is None else None)  # le petit n'est pas redemandé la fois d'après
+
+    def test_un_doute_du_premier_juge_ne_laisse_pas_de_seconde_chance(self):
+        """Le pays est vu, sans être nommé, et le lieu peut en être un autre : rien n'est dit au grand."""
+        for titre, pays in (("St John's Wood residents oppose tube station redevelopment", "AG"), ("Vienna sausages recalled across US over contamination fears", "AT")):
+            a = next(a for a in self.juge.juger(titre, "", "en") if a.pays == pays)
+            self.assertEqual((bool(a.doutes), Lieux(self.juge)(titre, "", "en", pays)), (True, ""), titre)
+
+    def test_un_lieu_au_double_sens_ne_se_dit_pas(self):
+        voir = Lieux(self.juge)
+        for titre, l, pays, dit in (("Steam Packet Inn in Totnes reopens after fire", "en", "IM", False), ("Steam Packet ferries cancelled for third day as storm cuts off island", "en", "IM", True),
+                                    ("Basel IV dwingt banken tot hogere buffers", "nl", "CH", False), ("Brand in Basel legt tramverkeer plat", "nl", "CH", True),
+                                    ("Pitons, cirques and remparts of Reunion Island reopen to hikers", "en", "LC", False), ("Landslide below the Pitons cuts off Soufriere, forcing hundreds from homes", "en", "LC", True)):
+            self.assertEqual(bool(voir(titre, "", l, pays)), dit, titre)
 
     def test_ce_que_le_dossier_sait_du_lieu(self):
         self.assertIn("\nFrom our gazetteer of Portugal: faro = a city\nHeadline (en): Faro", juge3.demande("PT", "en", "Faro shuts its port", juge3.RETENUE, lieu="faro = a city"))

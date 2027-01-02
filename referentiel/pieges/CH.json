@@ -480,20 +480,6 @@
    "quoi": "canton"
   },
   {
-   "mot": "Walliser",
-   "langues": [
-    "de"
-   ],
-   "quoi": "du canton du Valais"
-  },
-  {
-   "mot": "Vallese",
-   "langues": [
-    "it"
-   ],
-   "quoi": "canton"
-  },
-  {
    "mot": "Valais",
    "langues": [
     "en",
@@ -862,6 +848,122 @@
     "Stadtrat",
     "Kantonsrat",
     "Zürich"
+   ]
+  },
+  {
+   "mot": "Vallese",
+   "langues": [
+    "it"
+   ],
+   "sens": "nom de famille",
+   "ecarte_si": [
+    "signor",
+    "Andrea",
+    "Marco"
+   ],
+   "garde_si": [
+    "Svizzera",
+    "svizzero",
+    "cantone",
+    "Sion",
+    "Briga"
+   ]
+  },
+  {
+   "mot": "Walliser",
+   "langues": [
+    "de"
+   ],
+   "sens": "nom de famille, et faute courante pour « gallois »",
+   "ecarte_si": [
+    "Wales",
+    "Cardiff",
+    "Rugby"
+   ],
+   "garde_si": [
+    "Schweiz",
+    "Schweizer",
+    "Kanton",
+    "Sitten",
+    "Brig",
+    "Visp",
+    "Zermatt"
+   ]
+  },
+  {
+   "mot": "Basel III",
+   "langues": [
+    "nl",
+    "en",
+    "de"
+   ],
+   "sens": "règles internationales des banques",
+   "ecarte_si": [
+    "banken",
+    "banks",
+    "Banken"
+   ],
+   "garde_si": [
+    "Zwitserland",
+    "Switzerland",
+    "Schweiz"
+   ]
+  },
+  {
+   "mot": "Basel IV",
+   "langues": [
+    "nl",
+    "en",
+    "de"
+   ],
+   "sens": "règles internationales des banques",
+   "ecarte_si": [
+    "banken",
+    "banks",
+    "Banken"
+   ],
+   "garde_si": [
+    "Zwitserland",
+    "Switzerland",
+    "Schweiz"
+   ]
+  },
+  {
+   "mot": "Valais Blacknose",
+   "langues": [
+    "en"
+   ],
+   "sens": "race de moutons élevée partout",
+   "ecarte_si": [
+    "sheep",
+    "lamb",
+    "farm show"
+   ],
+   "garde_si": [
+    "Swiss",
+    "Switzerland",
+    "Zermatt"
+   ]
+  },
+  {
+   "mot": "Art Basel",
+   "langues": [
+    "nl",
+    "en",
+    "de"
+   ],
+   "sens": "salon d'art tenu aussi à Miami, Hong Kong et Paris",
+   "ecarte_si": [
+    "Miami",
+    "Hong Kong",
+    "Paris",
+    "Qatar"
+   ],
+   "garde_si": [
+    "Zwitserland",
+    "Switzerland",
+    "Schweiz",
+    "Messeplatz"
    ]
   }
  ],

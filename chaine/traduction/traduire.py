@@ -4,6 +4,7 @@
 
 Une ligne à l'entrée : id, l (langue), titre, resume, pour (les pays dont ce titre doit parler), part (ceux dont il parle « à part »),
 net (parmi « pour », ceux dont le second juge est très sûr), q (0 : ce titre a déjà été lu, il n'expose personne),
+lieux (pour un pays que le titre ne nomme pas, ce que nos dossiers savent du lieu nommé : tri/lieux.py),
 petit (ce que le petit modèle a déjà répondu et que le grand n'a pas encore tranché ; « ? » : il doute qu'il n'y ait aucun danger),
 vers (les langues voulues ; toutes, si la ligne ne le dit pas), meme (des titres [id, langue, titre] : racontent-ils le même événement ?),
 fait (ce titre raconte-t-il un fait précis ?), seule (ces questions sont la seule raison de lire ce titre), muet (ce titre ne se montrera pas : trop long, ou
@@ -399,12 +400,14 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         """La réponse pour ce pays. Un titre refusé qui nomme un de ses lieux sans le nommer, lui, a une seconde chance : la réponse du grand, qui sait alors ce qu'est ce lieu.
         Seulement si le second juge en est très sûr (« net »), et le grand aussi : en dessous, cette chance ne vaut rien."""
         x = reponse(n, pays)
-        if x is None or x >= juge3.COMPTE or pays not in articles[n].get("lieux", ()) or pays not in articles[n].get("net", ()):
-            return x
-        if (n, pays) not in situes:
-            return None
-        sur = situes[n, pays][0]
-        return juge3.MONTRE if sur >= juge3.LIEU else x
+        if (n, pays) in situes:
+            return juge3.MONTRE if situes[n, pays][0] >= juge3.LIEU else x
+        # Le temps a manqué : le refus du petit attend la prochaine fois ; celui du grand est gardé, sinon tout se reposerait sans fin.
+        return None if a_situer(n, pays) and (n, pays) not in votes else x
+
+    def a_situer(n: int, pays: str) -> bool:
+        a, x = articles[n], reponse(n, pays)
+        return x is not None and x < juge3.COMPTE and pays in a.get("lieux", ()) and pays in a.get("net", ()) and (n, pays) not in situes
 
     def reponse(n: int, pays: str) -> float | None:
         """La réponse pour ce pays (voir juge3). 0 si le petit dit non, sauf « certain » : le second juge ne peut pas être plus sûr, alors le grand tranche, et le titre compte sans se montrer ; si le second juge et le petit sont sûrs, « attend » puis la réponse du grand ;
@@ -472,8 +475,11 @@ def verser(articles: list[dict], ouvrir, ouvrir_temoin, minutes: float, juge, tr
         hesitants = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("pour", ()) if (n, p) in contre and reponse(n, p) in (None, juge3.ATTEND)]
         coins = [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("part", ()) if p not in a.get("pour", ())]
         avant, heure = time.time(), fin(HESITANTS)
-        votes = lettres(grand, "votes du grand", hesitants, heure - (heure - avant) * AU_COIN * bool(coins), trancher, juge3.RETENUE)
-        situes |= lettres(grand, "lieux", [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("lieux", ()) if p in a.get("net", ()) and reponse(n, p) is not None and accord(n, p) is None], heure - (heure - avant) * AU_COIN * bool(coins), reconnaitre, juge3.RETENUE)
+        butee = heure - (heure - avant) * AU_COIN * bool(coins)
+        lieux = lambda vus: [[(n, a, [p])] for n, a in enumerate(articles) for p in a.get("lieux", ()) if a_situer(n, p) and ((n, p) in votes) == vus]  # noqa: E731
+        situes |= lettres(grand, "lieux, après le petit", lieux(False), butee, reconnaitre, juge3.RETENUE)  # d'abord : il y en a peu, et ils attendent déjà
+        votes = lettres(grand, "votes du grand", hesitants, butee, trancher, juge3.RETENUE)
+        situes |= lettres(grand, "lieux, après le grand", lieux(True), butee, reconnaitre, juge3.RETENUE)
         # Une autre consigne, donc à la suite : passer de l'une à l'autre ferait relire toute la consigne à chaque fois.
         votes |= lettres(grand, "à part", coins, heure, situer, juge3.COIN)
         exposes |= {n: x for (n, _), x in lettres(grand, "personnes, par le grand", [[(n, articles[n], ["?"])] for n in a_lire() if n not in exposes], fin(REGARDEES), exposer, prive.CONSIGNE).items()}

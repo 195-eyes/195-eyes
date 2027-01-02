@@ -83,3 +83,11 @@ test('une réponse perdue ne publie pas deux fois : revenir ramène toujours une
   }
   hebergeur(t, { envoi: () => 'perdu' }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /504/);
 });
+test('une publication refusée : la version en ligne reste, un refus net ne se répète pas, et le compte ne se montre pas', async (t) => {
+  for (const [code, essais] of [[403, 1], [429, 4], [500, 4]]) {
+    const h = hebergeur(t, { envoi: () => 'bien' }); const vrai = globalThis.fetch; let n = 0; const compte = 'ab'.repeat(16);
+    t.mock.method(globalThis, 'fetch', async (u, o = {}) => { if (o.method === 'PUT') { n += 1; return Response.json({ success: false, errors: [{ code: 10000, message: `interdit pour ${compte}` }] }, { status: code }); } return vrai(u, o); });
+    await assert.rejects(publier(petit(), '195-eyes-essai', { cle: 'x', compte }), (e) => e.message.includes(`${code} 10000 interdit pour …`) && !e.message.includes(compte));
+    assert.deepEqual([n, h.enLigne], [essais, ['avant', 'vieille']]); t.mock.restoreAll();
+  }
+});

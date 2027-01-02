@@ -58,6 +58,8 @@ test('un lien mène chez le média, en https, et nulle part ailleurs', () => {
 test('le silence : du début compris à la fin non comprise', () => {
   const p = [['2027-04-10T22:00Z', '2027-04-11T18:00Z']]; const a = (h) => enSilence(p, Date.parse(h));
   assert.deepEqual([a('2027-04-10T21:59Z'), a('2027-04-10T22:00Z'), a('2027-04-11T17:59Z'), a('2027-04-11T18:00Z')], [false, true, true, false]);
+  const deux = [...p, ['2027-04-24T22:00Z', '2027-04-25T18:00Z']]; // un vote à deux tours : chaque période suffit
+  assert.deepEqual(['2027-04-11T10:00Z', '2027-04-18T10:00Z', '2027-04-25T10:00Z'].map((h) => enSilence(deux, Date.parse(h))), [true, false, true]);
   assert.ok(enSilence(p, Date.parse('2027-04-10T18:00Z'), Date.parse('2027-04-10T23:00Z')), 'une édition qui touche le silence se tait');
   assert.deepEqual(lirePaires(ecrire(p)), p);
 });

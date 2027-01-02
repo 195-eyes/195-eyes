@@ -148,6 +148,9 @@ class Vingt4Heures(unittest.TestCase):
         dit = lambda titre, resume, langue, pays: f"{pays} {langue}" if titre.endswith("1") else ""  # noqa: E731
         lignes = editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f), lieux=dit)
         self.assertEqual({(x["titre"][-1], json.dumps(x.get("lieux"))) for x in lignes}, {("t", "null"), ("1", '{"FR": "FR de"}')})
+        vus = []
+        editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f), resumes={a["u"]: "Un résumé" for a in f.articles.values()}, lieux=lambda titre, resume, langue, pays: vus.append(resume) or "")
+        self.assertEqual({*vus}, {"Un résumé"})  # sans lui, un pays nommé plus bas passerait pour absent
 
     def test_un_titre_retire_ne_revient_pas_sous_une_autre_adresse(self):
         with mock.patch.object(editer, "retraits", return_value=frozenset({editer.identite({"u": "https://www.a1.de/pont-ferme"})})):
@@ -336,6 +339,19 @@ class ATraduire(unittest.TestCase):
         f.recevoir([{"id": i, "v": {"FR": 1.0}, "q": 1, "t": {}, "r": {}}])
         parlent, part = editer.regards(f, {})
         self.assertNotIn(i, [x["id"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))])
+
+    def test_un_melange_n_est_pas_un_evenement(self):
+        """Trois pays d'accord au moins, tête comprise, et la moitié de ceux qui ont répondu. Sinon ce n'était pas un seul événement."""
+        xs = [article(1, f"a1.{l}") for l in ("de", "fr", "jp", "br", "es", "it", "pl")]
+        for oui, non, garde in ((3, 0, 3), (2, 0, 0), (2, 1, 0), (3, 3, 3), (3, 4, 0), (4, 3, 4)):
+            f = fenetre((xs, OUI))
+            f.memes[f"{editer.identite(xs[0])} {editer.FAIT}"] = 1.0
+            for n, a in enumerate(xs[1:oui + non], 1):  # les autres n'ont pas encore de réponse
+                f.memes[f"{editer.identite(a)} {editer.identite(xs[0])}"] = 1.0 if n < oui else 0.0
+            with self.subTest(f"{oui} oui, {non} non"):
+                self.assertEqual(len(editer.accords(f, {"montrer": xs})), garde)
+        f.memes[f"{editer.identite(xs[0])} {editer.FAIT}"] = 0.0
+        self.assertEqual(editer.accords(f, {"montrer": xs[:1]}), [])
 
     def test_un_titre_sorti_de_la_fenetre_ne_laisse_rien(self):
         """Vingt-quatre heures après, ses réponses et ses traductions partent avec lui ; celles des autres restent."""

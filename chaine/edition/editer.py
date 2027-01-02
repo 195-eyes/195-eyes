@@ -24,6 +24,8 @@ from edition import garde, quarts  # noqa: E402
 from edition.juger import empreinte  # noqa: E402
 from edition.tranche import ouvrir, ranger  # noqa: E402
 import juge3  # noqa: E402
+import meme  # noqa: E402
+import mots  # noqa: E402
 from juge3 import GRAND  # noqa: E402
 from registre import Registre  # noqa: E402
 
@@ -34,6 +36,7 @@ RESERVE = 5  # des titres de plus, pour une langue où aucun des premiers n'a de
 LANGUES = ("fr", "en", "es", "pt", "ar", "de")
 LONGUEUR, MOTS = range(20, 161), 25  # un titre plus long n'est plus un « très court extrait » : il compte, et ne se montre pas
 COMPARES = 6  # événements proposés à « Comparer » ; il en restera trois au plus, une fois relus
+SEPT, EVENEMENTS = 7, 3  # « Comparer » : sept pays, trois événements au plus
 PEU = 8       # titres relus pour un événement qui ne sert qu'à « Passé inaperçu »
 EN_ATTENTE = {"pas relu", "pas de témoin"}  # le temps a manqué : ce n'est pas un refus
 MAL_COMPRIS = 3  # un titre refusé dans trois langues a été mal compris : ses autres traductions ne se montrent pas non plus
@@ -42,11 +45,13 @@ TROUS = 8     # quarts d'heure : au-delà de deux heures qui manquent sur vingt-
 CONTROLE = RACINE / "referentiel/controle.json"  # ce que le contrôle de chaque semaine refuse (edition/controle.py)
 RETRAITS = RACINE / "referentiel/retraits.json"  # les empreintes des titres retirés à la demande de quelqu'un (scripts/retirer.py)
 # Un titre passe si le second juge est au moins aussi sûr. Le second nombre : quand le premier juge avait un doute.
-# Chaque cran (referentiel/seuils.json) monte ces seuils pour un pays, après des erreurs constatées.
+# Chaque cran (referentiel/seuils.json, seuils-examens.json) monte ces seuils pour un pays, après des erreurs constatées.
 SEUILS = ((0.93, 0.95), (0.95, 0.965), (0.96, 0.97), (0.965, 0.975))
 NET = 0.965  # au-dessus, l'accord du petit modèle suffit pour compter ; en dessous, un titre ne se montre pas
+CERTAIN = 0.968  # le second juge ne monte guère plus haut (0,971) : le non du petit ne suffit plus, le grand tranche (juge3.SECOURS)
 REGLE = 3  # change quand les réponses gardées ne veulent plus dire la même chose
 COIN = 1  # la question posée au grand pour le coin « à part » : elle change, et toutes ses réponses se redemandent
+SURLIGNE = 1  # les questions sur les mots qui changent : de même
 A_PART = (0.96, 0.965, 0.97, 0.975)
 
 
@@ -74,6 +79,8 @@ class Fenetre:
         self.cotes: dict[str, float] = {}  # la même chose pour « à part »
         self.petits: dict[str, float] = {}  # « identité pays » → ce que le petit modèle a dit, et que le grand n'a pas encore tranché
         self.memes: dict[str, float] = {}  # « identité identité » → la sûreté que deux titres racontent le même événement
+        self.mots: dict[str, dict] = {}  # identité → {"m": les mots qui disent ce qui s'est passé, "r": ceux de chaque traduction} (tri/mots.py)
+        self.autres: dict[str, float] = {}  # « identité identité » → la sûreté que ces mots disent autre chose
         self.traductions: dict[str, dict] = {}  # identité → {"t": {...}, "r": {...}}
         self.prives: dict[str, int] = {}  # identité → 1 si le titre expose une personne privée, 0 sinon
         self.heure = ""  # la fin de la dernière tranche lue : la suivante commence là
@@ -115,6 +122,8 @@ class Fenetre:
         """Une fois les événements accueillis : les réponses qui ne servent plus à personne s'en vont."""
         vus = {identite(a) for a in self.articles.values()}
         self.memes = {k: v for k, v in self.memes.items() if k.split()[0] in vus}
+        self.mots = {i: v for i, v in self.mots.items() if i in vus}
+        self.autres = {k: v for k, v in self.autres.items() if vus.issuperset(k.split())}
 
     def compter(self, sources: dict[str, int], fin: datetime.datetime, neufs: list[str] | None = None) -> None:
         """Ce que chaque source vient de donner, ramené à une heure : une mise à jour sautée ne fausse pas la comparaison.
@@ -145,6 +154,10 @@ class Fenetre:
         """Les réponses du troisième juge et les traductions, langue par langue. Ce que personne n'a eu le temps de confirmer sera redemandé."""
         n = 0
         for x in lignes:
+            if "mots" in x:
+                self.mots |= x["mots"]
+                self.autres |= x["autres"]
+                continue
             self.tiers |= {f"{x['id']} {p}": v for p, v in x.get("v", {}).items()}
             self.cotes |= {f"{x['id']} {p}": v for p, v in x.get("w", {}).items()}
             self.memes |= {f"{x['id']} {i}": v for i, v in x.get("m", {}).items()}
@@ -183,6 +196,7 @@ class Fenetre:
                 if x.get("regle") != REGLE:  # une vieille réponse ne dit pas si le titre peut se montrer : le grand doit encore le dire, ou tout se redemande
                     f.tiers = {k: juge3.ATTEND if v == juge3.MONTRE else v for k, v in f.tiers.items() if v < GRAND or v == juge3.MONTRE}
                 f.memes, f.quarts = x.get("memes", {}), x.get("quarts", [])
+                f.mots, f.autres = (x["mots"], x["autres"]) if x.get("surligne") == SURLIGNE else ({}, {})
                 f.vus = {h: {s[i:i + 10] for i in range(0, len(s), 10)} for h, s in x.get("vus", {}).items()}
         return f
 
@@ -197,11 +211,11 @@ class Fenetre:
         """La même fenêtre, sans un seul article qui vise un vote en France."""
         f = Fenetre([a for a in self.articles.values() if "e" not in a], self.lus, self.tiers)
         f.traductions, f.prives, f.faux, f.heure, f.volumes, f.cotes = self.traductions, self.prives, self.faux, self.heure, self.volumes, self.cotes
-        f.memes, f.quarts, f.petits = self.memes, self.quarts, self.petits
+        f.memes, f.quarts, f.petits, f.mots, f.autres = self.memes, self.quarts, self.petits, self.mots, self.autres
         return f
 
     def garder(self, chemin: pathlib.Path) -> None:
-        ranger(chemin, [{"regle": REGLE, "coin": COIN, "lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
+        ranger(chemin, [{"regle": REGLE, "coin": COIN, "lus": self.lus, "tiers": self.tiers, "cotes": self.cotes, "petits": self.petits, "memes": self.memes, "surligne": SURLIGNE, "mots": self.mots, "autres": self.autres, "traductions": self.traductions, "prives": self.prives, "faux": self.faux, "heure": self.heure, "volumes": self.volumes,
                          "quarts": self.quarts, "vus": {h: "".join(sorted(x)) for h, x in sorted(self.vus.items())}}, *self.articles.values()])
 
 
@@ -246,8 +260,12 @@ def montrable(f: Fenetre, a: dict) -> bool:
 
 
 def crans() -> dict[str, int]:
-    f = RACINE / "referentiel/seuils.json"
-    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    """De combien les juges sont plus sévères pour un pays : après un piège passé à son examen, et après des erreurs vues par le contrôle de la semaine."""
+    r: dict[str, int] = {}
+    for f in (RACINE / "referentiel/seuils-examens.json", RACINE / "referentiel/seuils.json"):
+        for pays, cran in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).items():
+            r[pays] = max(cran, r.get(pays, 0))
+    return r
 
 
 def est_oui(a: dict, pays: str, cran: int = 0) -> bool:
@@ -361,6 +379,35 @@ def la_tete(e: dict) -> dict | None:
     return next((a for a in e["montrer"] if "e" not in a), None)
 
 
+def confirmes(f: Fenetre, e: dict, connu=lambda site: True) -> list[dict]:
+    """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît."""
+    tete = la_tete(e)
+    lus = [(a, s) for a in e["montrer"] if "e" not in a and connu(a["s"]) and (s := meme_evenement(f, a, tete)) is not None]
+    oui = [a for a, s in lus if s >= meme.SUR]
+    return [a for a in oui if montrable(f, a) and not mal_compris(f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+
+
+def meme_evenement(f: Fenetre, a: dict, tete: dict) -> float | None:
+    """La sûreté que ces deux titres racontent le même événement. Rien si le grand modèle n'a pas encore répondu."""
+    return 1.0 if a["u"] == tete["u"] else f.memes.get(f"{identite(a)} {identite(tete)}")
+
+
+def a_surligner(f: Fenetre, evenements: list[dict]) -> list[dict]:
+    """Une ligne par événement que « Comparer » montrera : ses titres, et ce que le grand a déjà dit de leurs mots. Rien à demander : pas de ligne."""
+    r = []
+    for xs in [xs for xs in (confirmes(f, e) for e in evenements) if len({a["de"] for a in xs}) >= SEPT][:EVENEMENTS]:
+        x = {"id": f"mots {identite(xs[0])}", "pour": [], "part": [], "mots": [mots_de(f, a) for a in xs]}
+        x["autres"] = {k: v for k, v in f.autres.items() if {y["id"] for y in x["mots"]}.issuperset(k.split())}
+        if mots.manque(x["mots"], x["autres"]):
+            r.append(x)
+    return r
+
+
+def mots_de(f: Fenetre, a: dict) -> dict:
+    i = identite(a)
+    return {"id": i, "l": a["l"], "ti": a["ti"], "t": f.traductions.get(i, {}).get("t", {})} | f.mots.get(i, {})
+
+
 def accueillir(f: Fenetre, evenements: list[dict]) -> tuple[list[dict], list[tuple[dict, dict]]]:
     """Les titres des événements entrent dans l'état. Rend ceux qu'on voudrait montrer, puis les questions : ce titre et cette tête, est-ce le même événement ?"""
     a_dire, questions = [], []
@@ -400,6 +447,8 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
         demander(a, None, (0, n))
     vides = {*parlent} - {*ouverts(f, parlent)}  # un pays dont rien n'est encore confirmé passe avant les autres : sa page attend
     for pays, par in parlent.items():
+        # Une page vide reçoit d'abord un titre, du regard le plus sûr et le plus fourni ; puis un autre. Une page ouverte n'est pas pressée.
+        ordre = {de: k for k, de in enumerate(sorted(par, key=lambda de, par=par, pays=pays: (not any(est_net(a, pays) for a in par[de]), -len(par[de]), de)))} if pays in vides else {}
         for de, xs in par.items():
             libres = [a for a in xs if "e" not in a] or xs  # pendant un silence électoral, les autres ne seront plus là pour ouvrir l'œil
             ouverte = ouvert(f, libres, pays)
@@ -408,8 +457,8 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
             faites = {reprises.get(a["u"], (a["u"], 1))[0] for a in libres if (confirme(f, a, pays) and not a_relire(f, a, pays) if ouverte else se_montre(f, a, pays))}
             suite = ranger_titres([a for a in xs if se_montre(f, a, pays) or (a_relire(f, a, pays) and reprises.get(a["u"], (a["u"], 1))[0] not in faites)], pays, reprises)
 
-            def rang(n: int, a: dict, de=de, pays=pays) -> tuple:
-                return (1 + n, pays not in vides, -reprises.get(a["u"], (0, 1))[1], de, pays)
+            def rang(n: int, a: dict, de=de, pays=pays, ordre=ordre) -> tuple:
+                return (1 + n, pays not in vides, ordre.get(de, 0), -reprises.get(a["u"], (0, 1))[1], de, pays)
             suite = [a for a in suite if (est_net(a, pays) or not ouverte) and not (mal_compris(f, a) and se_montre(f, a, pays))]  # œil ouvert, un titre qui ne se montrera jamais ne sert plus à rien
             if not ouverte and not any("e" not in a or libres is xs for a in suite):  # rien à montrer, mais ce regard se compte : il faut le vérifier aussi
                 restent = [[a for a in ranger_titres(ys, pays, reprises, tous=True) if a_relire(f, a, pays)] for ys in (libres, xs)]
@@ -426,7 +475,7 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     for pays, par in part.items():
         for de, xs in par.items():
             for a in ranger_titres([a for a in xs if not mal_compris(f, a)], pays, reprises, 2)[:1]:
-                demander(a, pays, (2.5, True, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
+                demander(a, pays, (2.5, True, 0, -reprises.get(a["u"], (0, 1))[1], de, pays), cote)
     resumes, hauts = resumes or {}, crans()  # un pays où l'on a constaté des erreurs : le grand y relit tout
     for i in rangs:  # le petit a déjà dit oui : seul le grand doit encore répondre
         oui[i] = {p: juge3.NET for p in pour[i] if f.tiers.get(f"{i} {p}") == juge3.ATTEND and a_relire(f, vus[i], p)}
@@ -435,7 +484,7 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     vers = {i: [] if f.prives.get(i) == 1 else [l for l in LANGUES if l in langues[i] and l != vus[i]["l"] and not any(l in x for x in f.traductions.get(i, {}).values())] for i in rangs}
     ailleurs = {identite(a) for a in plus} | {i for i, a in vus.items() if any(se_montre(f, a, p) or confirme_a_part(f, a, p) for p in a.get("p", ()))}
     lignes = [{"id": i, "l": vus[i]["l"], "titre": vus[i]["ti"], "resume": resumes.get(vus[i]["u"], ""), "pour": votes[i][0], "part": votes[i][1], "vers": vers[i],
-               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := oui[i] | {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"sur": 1} if i in ailleurs else {}), **({"q": f.prives[i]} if i in f.prives else {})}
+               **({"net": net} if (net := [p for p in votes[i][0] if est_net(vus[i], p)]) else {}), **({"certain": certain} if (certain := [p for p in votes[i][0] if vus[i]["p"][p][1] >= CERTAIN]) else {}), **({"haut": haut} if (haut := [p for p in votes[i][0] if hauts.get(p)]) else {}), **({"petit": petit} if (petit := oui[i] | {p: f.petits[f"{i} {p}"] for p in [*votes[i][0], "?"] if f"{i} {p}" in f.petits}) else {}), **({} if court(vus[i]) else {"muet": 1}), **({"sur": 1} if i in ailleurs else {}), **({"q": f.prives[i]} if i in f.prives else {})}
               for i in sorted(rangs, key=rangs.get) if (vers[i] or i not in f.prives or any(votes[i]))]
     # Le même événement ? La question va avec le titre s'il est déjà dans la liste ; sinon elle vient seule, et rien n'est à traduire.
     connues = {x["id"]: x for x in lignes}
@@ -448,31 +497,16 @@ def a_traduire(f: Fenetre, parlent: dict, part: dict, reprises: dict, plus: list
     return seules + lignes
 
 
-def partager(liste: list[dict], parts: int, fenetre: int = 96) -> list[list[dict]]:
-    """La même liste entre plusieurs machines : les questions sur un même pays vont à la même, qui ne lit sa consigne qu'une fois.
-    Un titre sans question de pays (un sujet, un événement) va à la machine qui en a le moins, avec ceux du même événement.
-    Par morceaux, pour que les titres les plus utiles restent en tête chez chacune."""
+def partager(liste: list[dict], parts: int) -> list[list[dict]]:
+    """La même liste entre plusieurs machines, à tour de rôle : les titres les plus utiles sont en tête chez chacune.
+    Les questions sur un même événement vont à la même machine, qui ne relit pas la tête de l'événement à chaque fois."""
     sortie: list[list[dict]] = [[] for _ in range(parts)]
-    libres = [0] * parts
-    for d in range(0, len(liste), fenetre * parts):
-        pays, groupes = [], collections.defaultdict(list)
-        for x in enumerate(liste[d:d + fenetre * parts]):
-            if x[1]["pour"] or x[1]["part"]:
-                pays.append(x)
-            else:
-                groupes[x[1]["meme"][0][0] if x[1].get("meme") else x[0]].append(x)
-        mains: list[list[tuple[int, dict]]] = [[] for _ in range(parts)]
-        for g in groupes.values():
-            n = min(range(parts), key=lambda n: (libres[n], n))
-            libres[n] += len(g)
-            mains[n] += g
-        pays.sort(key=lambda x: ([*x[1]["pour"], *x[1]["part"]][0], x[0]))
-        for n in range(parts):  # le reste se partage également, un pays après l'autre
-            total = len(pays) + sum(map(len, mains[n:]))
-            place = max(0, -(-total // (parts - n)) - len(mains[n])) if n < parts - 1 else len(pays)
-            mains[n] += pays[:place]
-            del pays[:place]
-            sortie[n] += [x for _, x in sorted(mains[n], key=lambda x: x[0])]
+    chez: dict[str, list[dict]] = {}
+    for x in liste:
+        la = min(sortie, key=len)
+        if x.get("meme"):
+            la = chez.setdefault(x["meme"][0][0], la)
+        la.append(x)
     return sortie
 
 
@@ -512,9 +546,10 @@ def principal() -> int:
     f.compter(json.loads(pathlib.Path(o.tranche + ".sources.json").read_text(encoding="utf-8")), fin, quarts.lire(o.quarts) if o.quarts else None)
     parlent, part = regards(f)
     reprises, passe = depeches(f), histoire(pathlib.Path(o.comptages), o.heure[:10]) if o.comptages else []
-    montrer, questions = accueillir(f, json.loads(pathlib.Path(o.evenements).read_text(encoding="utf-8"))["evenements"]) if o.evenements else ([], [])
+    evenements = json.loads(pathlib.Path(o.evenements).read_text(encoding="utf-8"))["evenements"] if o.evenements else []
+    montrer, questions = accueillir(f, evenements)
     f.oublier_les_questions()
-    liste = a_traduire(f, parlent, part, reprises, [*montrer, *themes.a_demander(f, reprises, passe)], questions=questions, resumes={a["u"]: a["x"].removeprefix(a["ti"]).removeprefix(" — ") for a in tranche if "x" in a})
+    liste = a_surligner(f, evenements) + a_traduire(f, parlent, part, reprises, [*montrer, *themes.a_demander(f, reprises, passe)], questions=questions, resumes={a["u"]: a["x"].removeprefix(a["ti"]).removeprefix(" — ") for a in tranche if "x" in a})
     cible = pathlib.Path(o.a_traduire)
     cible.parent.mkdir(parents=True, exist_ok=True)
     for n, part_de in enumerate(partager(liste, o.parts) if o.parts else [liste]):

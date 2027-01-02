@@ -141,6 +141,112 @@
     "ru"
    ],
    "quoi": "Grand-Duché"
+  },
+  {
+   "mot": "Hesperange",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "commune"
+  },
+  {
+   "mot": "Bettembourg",
+   "langues": [
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Schifflange",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Esch-Belval",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "quoi": "quartier"
+  },
+  {
+   "mot": "aéroport du Findel",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Spuerkeess",
+   "langues": [
+    "fr",
+    "de",
+    "lb",
+    "en"
+   ],
+   "quoi": "banque d'État"
+  },
+  {
+   "mot": "Luxtram",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "quoi": "tramway"
+  },
+  {
+   "mot": "Encevo",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "quoi": "énergie"
+  },
+  {
+   "mot": "Statec",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "quoi": "institut de statistique"
+  },
+  {
+   "mot": "Luxemburger Wort",
+   "langues": [
+    "de",
+    "fr",
+    "en"
+   ],
+   "quoi": "journal"
+  },
+  {
+   "mot": "Rockhal",
+   "langues": [
+    "fr",
+    "de",
+    "en"
+   ],
+   "quoi": "salle de concert"
+  },
+  {
+   "mot": "Gëlle Fra",
+   "langues": [
+    "lb",
+    "fr",
+    "de"
+   ],
+   "quoi": "monument"
   }
  ],
  "metonymes": [
@@ -280,13 +386,17 @@
     "Bastogne",
     "Wallonie",
     "Marche-en-Famenne",
-    "gouverneur"
+    "gouverneur",
+    "ministres européens",
+    "ministres de l'UE",
+    "ministres des Affaires étrangères de l'UE"
    ],
    "garde_si": [
     "Grand-Duché",
     "Esch",
     "luxembourgeois",
-    "Frieden"
+    "Frieden",
+    "gouvernement luxembourgeois"
    ]
   },
   {
@@ -351,6 +461,1503 @@
     "luxemburgués",
     "gobierno luxemburgués"
    ]
+  },
+  {
+   "mot": "Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la Cour de justice de l'Union européenne",
+   "ecarte_si": [
+    "EuGH",
+    "Gericht in Luxemburg",
+    "Richter in Luxemburg",
+    "Luxemburger Richter",
+    "EU-Gericht",
+    "Gerichtshof",
+    "EU-Außenminister",
+    "EU-Minister",
+    "EU-Finanzminister",
+    "EU-Agrarminister",
+    "EU-Innenminister"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Luxemburgs Regierung",
+    "Esch",
+    "Luxemburgs",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "court in Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxembourg-based court",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxembourg judges",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "judges in Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxembourg-based European Investment Bank",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxembourg-based EIB",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxembourg-based Eurostat",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "ministers in Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "meeting in Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "talks in Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "summit in Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "cour de Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "gouvernement luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "juges de Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "gouvernement luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "juges à Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "gouvernement luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "réunis à Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "gouvernement luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "réunion à Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "gouvernement luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "sommet à Luxembourg",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grand-Duché",
+    "luxembourgeois",
+    "gouvernement luxembourgeois",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Gericht in Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Richter in Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Gerichtshof in Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Treffen in Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Ministertreffen in Luxemburg",
+   "langues": [
+    "de"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Großherzogtum",
+    "Luxemburger Regierung",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "tribunal de Luxemburgo",
+   "langues": [
+    "es"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "gobierno luxemburgués",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "justicia de Luxemburgo",
+   "langues": [
+    "es"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "gobierno luxemburgués",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "jueces de Luxemburgo",
+   "langues": [
+    "es"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "gobierno luxemburgués",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "reunidos en Luxemburgo",
+   "langues": [
+    "es"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "gobierno luxemburgués",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "reunión en Luxemburgo",
+   "langues": [
+    "es"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "gobierno luxemburgués",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Tribunal de Luxemburgo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grão-Ducado",
+    "governo luxemburguês",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "juízes do Luxemburgo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grão-Ducado",
+    "governo luxemburguês",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "reunidos no Luxemburgo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grão-Ducado",
+    "governo luxemburguês",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "reunião no Luxemburgo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Grão-Ducado",
+    "governo luxemburguês",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Corte di Lussemburgo",
+   "langues": [
+    "it"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Granducato",
+    "governo lussemburghese",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "giudici di Lussemburgo",
+   "langues": [
+    "it"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Granducato",
+    "governo lussemburghese",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "riunione a Lussemburgo",
+   "langues": [
+    "it"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Granducato",
+    "governo lussemburghese",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "vertice a Lussemburgo",
+   "langues": [
+    "it"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Granducato",
+    "governo lussemburghese",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Hof in Luxemburg",
+   "langues": [
+    "nl"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Groothertogdom",
+    "Luxemburgse regering",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "rechters in Luxemburg",
+   "langues": [
+    "nl"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Groothertogdom",
+    "Luxemburgse regering",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "overleg in Luxemburg",
+   "langues": [
+    "nl"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Groothertogdom",
+    "Luxemburgse regering",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "trybunał w Luksemburgu",
+   "langues": [
+    "pl"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Wielkie Księstwo",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "sędziowie w Luksemburgu",
+   "langues": [
+    "pl"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Wielkie Księstwo",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "spotkanie w Luksemburgu",
+   "langues": [
+    "pl"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Wielkie Księstwo",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "domstolen i Luxemburg",
+   "langues": [
+    "sv"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Storhertigdömet",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "möte i Luxemburg",
+   "langues": [
+    "sv"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Storhertigdömet",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "domstolen i Luxembourg",
+   "langues": [
+    "da"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Storhertugdømmet",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "møde i Luxembourg",
+   "langues": [
+    "da"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Storhertugdømmet",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "суд в Люксембурге",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Великое Герцогство",
+    "Фриден"
+   ]
+  },
+  {
+   "mot": "встреча в Люксембурге",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Великое Герцогство",
+    "Фриден"
+   ]
+  },
+  {
+   "mot": "встрече в Люксембурге",
+   "langues": [
+    "ru"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Великое Герцогство",
+    "Фриден"
+   ]
+  },
+  {
+   "mot": "суд у Люксембурзі",
+   "langues": [
+    "uk"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Велике герцогство",
+    "Фріден"
+   ]
+  },
+  {
+   "mot": "зустрічі у Люксембурзі",
+   "langues": [
+    "uk"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Велике герцогство",
+    "Фріден"
+   ]
+  },
+  {
+   "mot": "محكمة العدل في لوكسمبورغ",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "دوقية",
+    "الحكومة اللوكسمبورغية",
+    "فريدن"
+   ]
+  },
+  {
+   "mot": "اجتماع في لوكسمبورغ",
+   "langues": [
+    "ar"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "دوقية",
+    "الحكومة اللوكسمبورغية",
+    "فريدن"
+   ]
+  },
+  {
+   "mot": "δικαστήριο του Λουξεμβούργου",
+   "langues": [
+    "el"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Μέγα Δουκάτο",
+    "Φρίντεν"
+   ]
+  },
+  {
+   "mot": "σύνοδο στο Λουξεμβούργο",
+   "langues": [
+    "el"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Μέγα Δουκάτο",
+    "Φρίντεν"
+   ]
+  },
+  {
+   "mot": "Curtea de la Luxemburg",
+   "langues": [
+    "ro"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Marele Ducat",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "reuniune la Luxemburg",
+   "langues": [
+    "ro"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Marele Ducat",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "soud v Lucemburku",
+   "langues": [
+    "cs"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "velkovévodství",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "jednání v Lucemburku",
+   "langues": [
+    "cs"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "velkovévodství",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "sud u Luxembourgu",
+   "langues": [
+    "hr",
+    "bs",
+    "sr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Veliko Vojvodstvo",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "sastanku u Luxembourgu",
+   "langues": [
+    "hr",
+    "bs",
+    "sr"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [
+    "CJUE",
+    "CJEU",
+    "EuGH",
+    "TJUE",
+    "EU"
+   ],
+   "garde_si": [
+    "Veliko Vojvodstvo",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxembourg",
+   "langues": [
+    "en"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "EU foreign ministers",
+    "EU ministers",
+    "foreign ministers meet",
+    "EU finance ministers",
+    "EU agriculture ministers",
+    "Foreign Affairs Council"
+   ],
+   "garde_si": [
+    "Grand Duchy",
+    "Luxembourg government",
+    "Luxembourg prime minister",
+    "Luxembourg foreign minister",
+    "Luxembourgish",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxemburgo",
+   "langues": [
+    "es"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "ministros de la UE",
+    "ministros europeos",
+    "ministros de Exteriores de la UE"
+   ],
+   "garde_si": [
+    "Gran Ducado",
+    "gobierno luxemburgués",
+    "luxemburgués",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxemburgo",
+   "langues": [
+    "pt"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "ministros da UE",
+    "ministros europeus",
+    "ministros dos Negócios Estrangeiros da UE",
+    "chanceleres da UE"
+   ],
+   "garde_si": [
+    "Grão-Ducado",
+    "governo luxemburguês",
+    "luxemburguês",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Lussemburgo",
+   "langues": [
+    "it"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "ministri dell'UE",
+    "ministri europei",
+    "ministri degli Esteri dell'UE"
+   ],
+   "garde_si": [
+    "Granducato",
+    "governo lussemburghese",
+    "lussemburghese",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Luxemburg",
+   "langues": [
+    "nl"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "EU-ministers",
+    "Europese ministers",
+    "EU-buitenlandministers"
+   ],
+   "garde_si": [
+    "Groothertogdom",
+    "Luxemburgse",
+    "Frieden"
+   ]
+  },
+  {
+   "mot": "Люксембург",
+   "langues": [
+    "ru"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "министры иностранных дел ЕС",
+    "глав МИД ЕС",
+    "министров ЕС"
+   ],
+   "garde_si": [
+    "Великое Герцогство",
+    "люксембургский",
+    "Фриден"
+   ]
+  },
+  {
+   "mot": "لوكسمبورغ",
+   "langues": [
+    "ar"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "وزراء خارجية الاتحاد الأوروبي",
+    "وزراء الاتحاد الأوروبي"
+   ],
+   "garde_si": [
+    "دوقية",
+    "اللوكسمبورغي",
+    "فريدن"
+   ]
+  },
+  {
+   "mot": "卢森堡",
+   "langues": [
+    "zh"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "欧盟外长会",
+    "欧盟部长"
+   ],
+   "garde_si": [
+    "大公国",
+    "卢森堡首相",
+    "卢森堡政府",
+    "卢森堡大公"
+   ]
+  },
+  {
+   "mot": "ルクセンブルク",
+   "langues": [
+    "ja"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "EU外相理事会",
+    "EU外相会議"
+   ],
+   "garde_si": [
+    "大公国",
+    "ルクセンブルク政府",
+    "ルクセンブルクの首相"
+   ]
+  },
+  {
+   "mot": "룩셈부르크",
+   "langues": [
+    "ko"
+   ],
+   "sens": "siège de réunions et d'institutions européennes, sans que le pays soit le sujet",
+   "ecarte_si": [
+    "EU 외교장관",
+    "EU 외무장관"
+   ],
+   "garde_si": [
+    "대공국",
+    "룩셈부르크 정부",
+    "룩셈부르크 총리"
+   ]
+  },
+  {
+   "mot": "位于卢森堡的欧盟法院",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "位于卢森堡的欧洲法院",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "设在卢森堡的欧盟法院",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "总部位于卢森堡的欧洲投资银行",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "在卢森堡举行的欧盟",
+   "langues": [
+    "zh"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ルクセンブルクの欧州司法裁判所",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ルクセンブルクにある欧州司法裁判所",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ルクセンブルクのEU司法裁判所",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ルクセンブルクで開かれたEU",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ルクセンブルクで開いた外相理事会",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "룩셈부르크에 있는 유럽사법재판소",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "룩셈부르크 소재 유럽사법재판소",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "룩셈부르크에서 열린 EU",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "룩셈부르크에서 열린 유럽연합",
+   "langues": [
+    "ko"
+   ],
+   "sens": "la ville comme siège d'une institution ou d'une réunion européenne",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
   }
  ],
  "voisins": [

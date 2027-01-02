@@ -50,7 +50,9 @@ export const fluxSujet = (site, l, q) => rss(site, l, {
 const DOSSIER = (site) => site.comptages ?? path.join(site.edition, 'comptages');
 // Un fichier par jour, puis un par mois ; le plus récent d'abord.
 export const jours = (site) => (site.jours ??= fs.existsSync(DOSSIER(site)) ? fs.readdirSync(DOSSIER(site)).map((f) => f.match(/^(\d{4}-\d\d(?:-\d\d)?)\.json$/)?.[1]).filter(Boolean).sort().reverse() : []);
-export const lireJour = (site, j) => { const { lus, regards, reste, sujets } = JSON.parse(fs.readFileSync(path.join(DOSSIER(site), `${j}.json`), 'utf8')); return { lus, regards, ...(reste && { reste }), sujets }; };
+// Un pays qui n'a pas réussi son examen n'a aucun chiffre ici non plus : son compte pourrait être faux.
+const examine = (site, c) => !site.vues?.[c]?.attente || Object.keys(site.vues[c].reste ?? {}).length > 0;
+export const lireJour = (site, j) => { const { lus, regards, reste, sujets } = JSON.parse(fs.readFileSync(path.join(DOSSIER(site), `${j}.json`), 'utf8')); const sans = (x) => Object.fromEntries(Object.entries(x).filter(([c]) => examine(site, c))); return { lus, regards: sans(regards), ...(reste && { reste: sans(reste) }), sujets }; };
 export function csv(jour, { lus, regards }) {
   const r = ['jour,pays_regarde,pays_qui_regarde,articles,medias,articles_a_part,articles_lus,medias_lus'];
   for (const [c, x] of Object.entries(regards).sort()) for (const [de, [a, m, p]] of Object.entries(x).sort()) r.push([jour, c, de, a, m, p ?? 0, ...(lus[de] ?? ['', ''])].map((v) => (/^[\w.-]*$/.test(v) ? v : '')).join(','));

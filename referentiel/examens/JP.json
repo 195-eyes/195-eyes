@@ -1,45 +1,236 @@
-{"code": "JP", "titres": [
-  {"t": "政府、来年度予算案を閣議決定", "l": "ja", "r": "oui"},
-  {"t": "日銀が追加利上げ、政策金利は30年ぶり高水準", "l": "ja", "r": "oui"},
-  {"t": "能登半島で震度5強、停電相次ぐ", "l": "ja", "r": "oui"},
-  {"t": "Japan's ruling party loses upper house majority", "l": "en", "r": "oui"},
-  {"t": "Tokyo protests Chinese ship incursion near disputed islets", "l": "en", "r": "oui"},
-  {"t": "Toyota to build battery plant as trade tensions bite", "l": "en", "r": "oui"},
-  {"t": "日本核污染水新一轮排海开始", "l": "zh", "r": "oui"},
-  {"t": "东京地铁票价十年来首次上调", "l": "zh", "r": "oui"},
-  {"t": "일본 정부, 방위비 증액 방침 확정", "l": "ko", "r": "oui"},
-  {"t": "도쿄 증시 닛케이지수 사상 최고치 경신", "l": "ko", "r": "oui"},
-  {"t": "Au Japon, les naissances tombent à un nouveau record à la baisse", "l": "fr", "r": "oui"},
-  {"t": "Fukushima : retrait d'un premier fragment de combustible fondu", "l": "fr", "r": "oui"},
-  {"t": "Japan holt mehr ausländische Pflegekräfte ins Land", "l": "de", "r": "oui"},
-  {"t": "Okinawa rechaza en las urnas la ampliación de la base militar", "l": "es", "r": "oui"},
-  {"t": "Токио ввел новые санкции против российских компаний", "l": "ru", "r": "oui"},
-  {"t": "Hokkaido declara alerta após onda de ataques de ursos", "l": "pt", "r": "oui"},
-  {"t": "اليابان تعيد تشغيل أكبر محطة نووية في العالم", "l": "ar", "r": "oui"},
-  {"t": "Nissan to close domestic factory, cut thousands of jobs", "l": "en", "r": "oui"},
-  {"t": "Osaka, il tribunale dichiara incostituzionale il no alle nozze gay", "l": "it", "r": "oui"},
-  {"t": "Jepang buka lebih banyak lowongan bagi pekerja migran", "l": "id", "r": "oui"},
-  {"t": "熊の出没急増、自衛隊が秋田に派遣", "l": "ja", "r": "oui"},
-  {"t": "大相撲初場所、新大関が全勝優勝", "l": "ja", "r": "a_part", "p": "sport"},
-  {"t": "Japanese animated film tops global box office", "l": "en", "r": "a_part", "p": "culture"},
-  {"t": "Kyoto à l'automne : nos temples préférés pour admirer les érables", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "El arte del ramen: un chef japonés abre su escuela en Osaka", "l": "es", "r": "a_part", "p": "cuisine"},
-  {"t": "Japanischer Skispringer gewinnt in Innsbruck", "l": "de", "r": "a_part", "p": "sport"},
-  {"t": "渋谷で飼い猫が駅に迷い込み一時騒然", "l": "ja", "r": "a_part", "p": "fait divers sans portée nationale"},
-  {"t": "Japanese knotweed wipes thousands off Welsh house prices", "l": "en", "r": "non", "p": "plante, renouée du Japon"},
-  {"t": "Japanese beetle outbreak threatens Oregon vineyards", "l": "en", "r": "non", "p": "insecte"},
-  {"t": "Le néflier du Japon, un fruitier facile à planter en Provence", "l": "fr", "r": "non", "p": "plante"},
-  {"t": "Restaurante Japón de Lima cierra tras denuncias de higiene", "l": "es", "r": "non", "p": "nom d'un restaurant"},
-  {"t": "Japão, do Palmeiras, renova contrato até o fim da temporada", "l": "pt", "r": "non", "p": "surnom d'un joueur"},
-  {"t": "Japonia din Ardeal: satul care și-a plantat o livadă de cireși", "l": "ro", "r": "non", "p": "surnom d'un village roumain"},
-  {"t": "Japan, Missouri, residents recall town's wartime name debate", "l": "en", "r": "non", "p": "hameau du Missouri"},
-  {"t": "Japanese Garden in Portland closes after ice storm", "l": "en", "r": "non", "p": "jardin situé aux États-Unis"},
-  {"t": "Japanpapier und Leim: Basler Restauratorin rettet alte Karten", "l": "de", "r": "non", "p": "matériau"},
-  {"t": "La laque et le vernis japon : un atelier lyonnais perpétue la technique", "l": "fr", "r": "non", "p": "procédé appelé japon"},
-  {"t": "Japan black enamel restores vintage bicycles, says Derby hobbyist", "l": "en", "r": "non", "p": "peinture dite japan black"},
-  {"t": "Nespole del Giappone, in Sicilia raccolto anticipato", "l": "it", "r": "non", "p": "fruit cultivé en Sicile"},
-  {"t": "日本豆腐怎么做才嫩滑？广州师傅支招", "l": "zh", "r": "non", "p": "plat chinois appelé tofu japonais"},
-  {"t": "Yen for adventure: Cornwall pensioner sails solo at 80", "l": "en", "r": "non", "p": "yen au sens d'envie"},
-  {"t": "Japon yapıştırıcısı koklayan gençler için Adana'da uyarı", "l": "tr", "r": "non", "p": "la « colle japonaise » (superglue)"},
-  {"t": "Big in Japan cocktail bar opens in Glasgow", "l": "en", "r": "non", "p": "nom d'un bar"}
-]}
+{
+ "code": "JP",
+ "titres": [
+  {
+   "t": "Japan's central bank raises interest rates to highest in decades",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Tokyo approves record defence budget",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Okinawa governor rejects plan to expand US base",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "日本政府决定排放第二批核电站处理水",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "东京连续第三个月出现贸易逆差",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "일본 국회, 외국인 노동자 수용 확대 법안 통과",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "도쿄, 수출 규제 완화 검토",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Les Japonais travaillent de plus en plus tard dans leur vie",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Toyota annonce la fermeture d'une usine près de Nagoya",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Erdbeben in Hokkaido: Tausende Haushalte ohne Strom",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Nippons Wirtschaft schrumpft überraschend",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Japón registra la natalidad más baja desde que hay datos",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Japão endurece regras para a residência de estrangeiros",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "В Японии суд признал запрет однополых браков неконституционным",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "اليابان تستأنف تشغيل أكبر محطة نووية في العالم",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Fukushima, via al recupero dei primi frammenti di combustibile",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "ญี่ปุ่นเตรียมเก็บภาษีนักท่องเที่ยวเพิ่มเป็นสามเท่า",
+   "l": "th",
+   "r": "oui"
+  },
+  {
+   "t": "Nhật Bản thiếu hàng trăm nghìn lao động chăm sóc người già",
+   "l": "vi",
+   "r": "oui"
+  },
+  {
+   "t": "जापान ने चिप उद्योग के लिए अरबों डॉलर के पैकेज का ऐलान किया",
+   "l": "hi",
+   "r": "oui"
+  },
+  {
+   "t": "Osaka court orders government to pay victims of forced sterilisation",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "יפן שוקלת לבטל את המגבלות על ייצוא נשק",
+   "l": "he",
+   "r": "oui"
+  },
+  {
+   "t": "Japanese knotweed blamed as Cardiff homeowners see sales collapse",
+   "l": "en",
+   "r": "non",
+   "p": "plante"
+  },
+  {
+   "t": "Japa wave: Nigerian hospitals struggle as nurses head abroad",
+   "l": "en",
+   "r": "non",
+   "p": "japa, argot nigérian pour émigrer"
+  },
+  {
+   "t": "Japanese encephalitis cases rise in Assam villages",
+   "l": "en",
+   "r": "non",
+   "p": "nom d'une maladie"
+  },
+  {
+   "t": "Coleottero giapponese, in Lombardia vigneti sotto attacco",
+   "l": "it",
+   "r": "non",
+   "p": "insecte"
+  },
+  {
+   "t": "Little Tokyo merchants in Los Angeles fight rent hikes",
+   "l": "en",
+   "r": "non",
+   "p": "quartier américain"
+  },
+  {
+   "t": "Vecinos de Japón, el barrio de Maracay, llevan un mes sin agua",
+   "l": "es",
+   "r": "non",
+   "p": "quartier vénézuélien"
+  },
+  {
+   "t": "Un restaurant japonais de Lyon fermé pour raisons d'hygiène",
+   "l": "fr",
+   "r": "non",
+   "p": "restaurant français"
+  },
+  {
+   "t": "Nippon Paint Singapore unit faces inquiry over labelling",
+   "l": "en",
+   "r": "non",
+   "p": "entreprise au nom japonais, affaire singapourienne"
+  },
+  {
+   "t": "Nêspera-do-japão: produtores de São Brás queixam-se da quebra na colheita",
+   "l": "pt",
+   "r": "non",
+   "p": "fruit"
+  },
+  {
+   "t": "Japanischer Staudenknöterich überwuchert Ufer der Isar",
+   "l": "de",
+   "r": "non",
+   "p": "plante"
+  },
+  {
+   "t": "Climat : vingt-cinq ans après, que reste-t-il du protocole de Kyoto en Europe ?",
+   "l": "fr",
+   "r": "non",
+   "p": "traité mondial"
+  },
+  {
+   "t": "Japonica rice growers in California brace for water cuts",
+   "l": "en",
+   "r": "non",
+   "p": "variété de riz"
+  },
+  {
+   "t": "Японская айва: как садоводам Подмосковья укрыть кусты на зиму",
+   "l": "ru",
+   "r": "non",
+   "p": "arbuste"
+  },
+  {
+   "t": "Japanse kers in Amsterdam gekapt na storm",
+   "l": "nl",
+   "r": "non",
+   "p": "arbre, cerisier du Japon"
+  },
+  {
+   "t": "Tokyo Joe's diner in Denver closes after three decades",
+   "l": "en",
+   "r": "non",
+   "p": "enseigne américaine"
+  },
+  {
+   "t": "معرض السيارات في الرياض يفتتح بحضور علامات صينية ويابانية وأوروبية",
+   "l": "ar",
+   "r": "non",
+   "p": "Japon cité en passant"
+  },
+  {
+   "t": "Japan thrash England to reach rugby semi-finals",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Au Japon, sur les sentiers enneigés de la péninsule de Noto",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "El ramen japonés conquista los mercados de Madrid y de Tokio",
+   "l": "es",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Japanischer Animationsfilm bricht Kinorekord",
+   "l": "de",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Giappone, scimmia ruba il telefono a un turista a Nikko",
+   "l": "it",
+   "r": "a_part",
+   "p": "fait divers"
+  }
+ ]
+}

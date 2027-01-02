@@ -1,42 +1,236 @@
-{"code": "BS", "titres": [
-  {"t": "Bahamas unveils corporate tax on multinational firms", "l": "en", "r": "oui"},
-  {"t": "Nassau tightens gun laws after weekend of shootings", "l": "en", "r": "oui"},
-  {"t": "Grand Bahama hospital rebuild delayed again", "l": "en", "r": "oui"},
-  {"t": "Family Island residents complain of weeks without reliable power", "l": "en", "r": "oui"},
-  {"t": "Freeport container port expansion promises hundreds of jobs", "l": "en", "r": "oui"},
-  {"t": "Abaco shanty town demolitions halted by Supreme Court in Nassau", "l": "en", "r": "oui"},
-  {"t": "Bahamas endurece las deportaciones de migrantes haitianos", "l": "es", "r": "oui"},
-  {"t": "Nassau y La Habana discuten el límite marítimo", "l": "es", "r": "oui"},
-  {"t": "Aux Bahamas, la montée des eaux menace des îles entières", "l": "fr", "r": "oui"},
-  {"t": "Cryptomonnaies : le régulateur de Nassau saisit les avoirs d'une plateforme", "l": "fr", "r": "oui"},
-  {"t": "Bahamas: Finanzaufsicht geht gegen Briefkastenfirmen vor", "l": "de", "r": "oui"},
-  {"t": "Bahamas registam surto de dengue no arquipélago", "l": "pt", "r": "oui"},
-  {"t": "巴哈马政府批准邮轮公司私人岛屿扩建项目", "l": "zh", "r": "oui"},
-  {"t": "Багамы ввели налог на сверхприбыль международных компаний", "l": "ru", "r": "oui"},
-  {"t": "جزر البهاما تعلن حالة الطوارئ مع اقتراب الإعصار", "l": "ar", "r": "oui"},
-  {"t": "Bahamas voye plizyè santèn migran tounen ann Ayiti", "l": "ht", "r": "oui"},
-  {"t": "バハマ、中央銀行デジタル通貨の利用拡大へ", "l": "ja", "r": "oui"},
-  {"t": "Bahama's scherpen regels voor rederijen aan", "l": "nl", "r": "oui"},
-  {"t": "Exuma farmers call for duty relief on feed and fertiliser", "l": "en", "r": "oui"},
-  {"t": "Bahamas, il governo ferma il dragaggio al largo di Bimini", "l": "it", "r": "oui"},
-  {"t": "Bahamas sprinters claim relay gold", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Nager avec les cochons d'Exuma, carte postale des Bahamas", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Tauchen auf den Bahamas: Begegnung mit Tigerhaien", "l": "de", "r": "a_part", "p": "voyage"},
-  {"t": "Junkanoo groups rehearse late into the night on Bay Street", "l": "en", "r": "a_part", "p": "fête culturelle"},
-  {"t": "Recorrido gastronómico por Nassau: el caracol rosado en todas sus formas", "l": "es", "r": "a_part", "p": "cuisine"},
-  {"t": "Bahama Mama: three ways to mix the frozen classic at home", "l": "en", "r": "non", "p": "cocktail"},
-  {"t": "Nassau County police arrest suspect in Long Island carjackings", "l": "en", "r": "non", "p": "comté de Nassau, New York"},
-  {"t": "Tommy Bahama parent company cuts profit outlook", "l": "en", "r": "non", "p": "marque de vêtements"},
-  {"t": "Nassau an der Lahn saniert seine historische Brücke", "l": "de", "r": "non", "p": "ville allemande"},
-  {"t": "Huis Oranje-Nassau opent archieven voor onderzoekers", "l": "nl", "r": "non", "p": "dynastie néerlandaise"},
-  {"t": "Cómo combinar las bermudas tipo bahama en la oficina", "l": "es", "r": "non", "p": "type de short"},
-  {"t": "Freeport, Illinois, school board votes to close two campuses", "l": "en", "r": "non", "p": "Freeport dans l'Illinois"},
-  {"t": "Bahreïn accueille un sommet sur la sécurité du Golfe", "l": "fr", "r": "non", "p": "Bahreïn, nom voisin"},
-  {"t": "Bahia anuncia novo plano contra a seca no sertão", "l": "pt", "r": "non", "p": "Bahia, nom voisin"},
-  {"t": "Nassau Street traders in Dublin fear bus corridor", "l": "en", "r": "non", "p": "rue de Dublin"},
-  {"t": "Багаевский район Ростовской области остался без воды", "l": "ru", "r": "non", "p": "district russe au nom ressemblant"},
-  {"t": "纽约长岛拿骚县房价创新高", "l": "zh", "r": "non", "p": "comté de Nassau"},
-  {"t": "Une famille gagne un voyage aux Bahamas au loto : la mairie de Limoges fête ses commerçants", "l": "fr", "r": "non", "p": "Bahamas cité en passant, fête commerciale à Limoges"},
-  {"t": "Bahamut, il drago dei giochi di ruolo protagonista alla fiera di Lucca", "l": "it", "r": "non", "p": "créature fantastique au nom ressemblant"},
-  {"t": "Las Bahamas del Mediterráneo: la cala de Alicante que se llena cada agosto", "l": "es", "r": "non", "p": "surnom d'une plage espagnole"}
-]}
+{
+ "code": "BS",
+ "titres": [
+  {
+   "t": "Bahamas government raises minimum wage as food prices bite",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Nassau tightens rules for foreign buyers of island property",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Bahamian police seek US help after string of shootings",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Nassau y Washington firman un acuerdo para interceptar lanchas con migrantes",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Nassau deporta a más de un centenar de migrantes haitianos",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Aux Bahamas, le gouvernement promet de reconstruire les digues avant la saison des ouragans",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Nassau réclame un fonds climatique pour les petits États insulaires",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Bahamas verschärfen Aufsicht über Kryptobörsen",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Gericht in Nassau ordnet Beschlagnahme von Anlegergeldern an",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Grand Bahama still waiting for new hospital years after the hurricane",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Freeport container port announces major expansion",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Bahamas aprovam imposto mínimo sobre multinacionais",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Le Bahamas al voto, l'economia e il costo della vita al centro della campagna",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Bahama's willen dat rijke landen meebetalen aan orkaanschade",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "巴哈马央行扩大数字货币使用范围",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "巴哈马政府宣布加强对海域非法捕捞的打击",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Власти Багамских островов ужесточают банковский надзор",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "На Багамах объявлен режим чрезвычайной ситуации после урагана",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "حكومة جزر البهاما ترفع الضرائب على السفن السياحية",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Abaco residents protest over power cuts as utility reform stalls",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "バハマ政府、不法移民の取り締まりを強化",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Un bar llamado Bahamas reabre sus puertas en el centro de Sevilla",
+   "l": "es",
+   "r": "non",
+   "p": "nom d'un bar"
+  },
+  {
+   "t": "Key West's Bahama Village residents fight rising rents",
+   "l": "en",
+   "r": "non",
+   "p": "quartier de Floride"
+  },
+  {
+   "t": "Tommy Bahama reports weaker quarterly sales",
+   "l": "en",
+   "r": "non",
+   "p": "marque de vêtements"
+  },
+  {
+   "t": "Bahamas, le groupe de rock, annonce un nouvel album",
+   "l": "fr",
+   "r": "non",
+   "p": "nom d'un artiste"
+  },
+  {
+   "t": "Bahama-Beige bleibt die beliebteste Fliesenfarbe im Bad",
+   "l": "de",
+   "r": "non",
+   "p": "nom d'une couleur"
+  },
+  {
+   "t": "Turks and Caicos imposes curfew after wave of gun violence",
+   "l": "en",
+   "r": "non",
+   "p": "territoire voisin"
+  },
+  {
+   "t": "Cuba anuncia nuevos apagones en el oriente de la isla",
+   "l": "es",
+   "r": "non",
+   "p": "pays voisin"
+  },
+  {
+   "t": "Miami's Coconut Grove marks the history of its early Bahamian settlers' cottages with new zoning rules",
+   "l": "en",
+   "r": "non",
+   "p": "le sujet est un quartier de Miami, les Bahamas un détail d'histoire"
+  },
+  {
+   "t": "Nassau: Landrat will neue Brücke über die Lahn",
+   "l": "de",
+   "r": "non",
+   "p": "ville allemande"
+  },
+  {
+   "t": "Nassau County executive vetoes property tax increase",
+   "l": "en",
+   "r": "non",
+   "p": "comté de l'État de New York"
+  },
+  {
+   "t": "Nassau-kazerne in Breda wordt omgebouwd tot woningen",
+   "l": "nl",
+   "r": "non",
+   "p": "caserne néerlandaise portant le nom de la maison de Nassau"
+  },
+  {
+   "t": "Bahama grass is taking over Texas lawns, experts say",
+   "l": "en",
+   "r": "non",
+   "p": "nom d'une herbe"
+  },
+  {
+   "t": "Pour le prix d'un billet pour les Bahamas, Lyon pourrait rénover dix écoles, dit l'opposition",
+   "l": "fr",
+   "r": "non",
+   "p": "le pays n'est qu'une comparaison"
+  },
+  {
+   "t": "Freeport-McMoRan reduz produção de cobre na Indonésia",
+   "l": "pt",
+   "r": "non",
+   "p": "entreprise minière au nom proche de la ville"
+  },
+  {
+   "t": "Freeport, Illinois, council approves new water plant",
+   "l": "en",
+   "r": "non",
+   "p": "ville de l'Illinois"
+  },
+  {
+   "t": "Caraibi, Giamaica introduce una tassa sui sacchetti di plastica",
+   "l": "it",
+   "r": "non",
+   "p": "autre pays des Caraïbes"
+  },
+  {
+   "t": "Bahamas sprinters take relay gold in dramatic finish",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Aux Bahamas, nager avec les cochons reste l'excursion vedette",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "La receta de la ensalada de caracola que triunfa en Bahamas",
+   "l": "es",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Bahamas: Deutscher Taucher nach Haibiss vor Nassau verletzt",
+   "l": "de",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Junkanoo parade lights up Nassau on New Year's morning",
+   "l": "en",
+   "r": "a_part",
+   "p": "culture"
+  }
+ ]
+}

@@ -91,7 +91,11 @@
    "langues": [
     "fr",
     "es",
-    "pt"
+    "pt",
+    "de",
+    "en",
+    "it",
+    "nl"
    ],
    "quoi": "île de la mer Égée"
   },
@@ -180,6 +184,492 @@
     "id"
    ],
    "quoi": "le nom du pays"
+  },
+  {
+   "mot": "Crete",
+   "langues": [
+    "en"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Crète",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Kreta",
+   "langues": [
+    "de",
+    "nl",
+    "pl",
+    "id",
+    "sv",
+    "da",
+    "no"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Κρήτη",
+   "langues": [
+    "el"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Κρήτης",
+   "langues": [
+    "el"
+   ],
+   "quoi": "île, forme déclinée"
+  },
+  {
+   "mot": "Крит",
+   "langues": [
+    "ru",
+    "bg",
+    "uk",
+    "sr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Крите",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "île, forme déclinée"
+  },
+  {
+   "mot": "Girit",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "كريت",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "克里特",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Corfu",
+   "langues": [
+    "en",
+    "it",
+    "pt"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Corfou",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Korfu",
+   "langues": [
+    "de",
+    "pl",
+    "sv"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Rhodos",
+   "langues": [
+    "de",
+    "nl",
+    "sv",
+    "da",
+    "no"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Rodi",
+   "langues": [
+    "it"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Rodos",
+   "langues": [
+    "tr",
+    "pl"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Родос",
+   "langues": [
+    "ru",
+    "bg",
+    "uk"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Santorin",
+   "langues": [
+    "fr",
+    "de"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Санторини",
+   "langues": [
+    "ru",
+    "bg",
+    "sr",
+    "mk"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Chios",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Samos",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Zakynthos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Kefalonia",
+   "langues": [
+    "en",
+    "de",
+    "it"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Λέσβο",
+   "langues": [
+    "el"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "Evros",
+   "langues": [
+    "*"
+   ],
+   "quoi": "fleuve frontière"
+  },
+  {
+   "mot": "Έβρο",
+   "langues": [
+    "el"
+   ],
+   "quoi": "fleuve frontière"
+  },
+  {
+   "mot": "Peloponnese",
+   "langues": [
+    "en"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Péloponnèse",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Peloponnes",
+   "langues": [
+    "de",
+    "sv"
+   ],
+   "quoi": "péninsule"
+  },
+  {
+   "mot": "Thessaly",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Thessalie",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Piräus",
+   "langues": [
+    "de"
+   ],
+   "quoi": "port du Pirée"
+  },
+  {
+   "mot": "Pireo",
+   "langues": [
+    "es",
+    "it"
+   ],
+   "quoi": "port du Pirée"
+  },
+  {
+   "mot": "Pireu",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "port du Pirée"
+  },
+  {
+   "mot": "Пирей",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "port du Pirée"
+  },
+  {
+   "mot": "比雷埃夫斯",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "port du Pirée"
+  },
+  {
+   "mot": "Πειραιά",
+   "langues": [
+    "el"
+   ],
+   "quoi": "port du Pirée"
+  },
+  {
+   "mot": "Volos",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Kavala",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Alexandroupolis",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Alexandroupoli",
+   "langues": [
+    "it",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ioannina",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Heraklio",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Salonicco",
+   "langues": [
+    "it"
+   ],
+   "quoi": "Thessalonique"
+  },
+  {
+   "mot": "Salónica",
+   "langues": [
+    "es"
+   ],
+   "quoi": "Thessalonique"
+  },
+  {
+   "mot": "Saloniki",
+   "langues": [
+    "de",
+    "pl",
+    "fi"
+   ],
+   "quoi": "Thessalonique"
+  },
+  {
+   "mot": "Салоники",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Thessalonique"
+  },
+  {
+   "mot": "Selanik",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "Thessalonique"
+  },
+  {
+   "mot": "Gümülcine",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "Komotini"
+  },
+  {
+   "mot": "Dedeağaç",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "Alexandroupoli"
+  },
+  {
+   "mot": "Αθήνας",
+   "langues": [
+    "el"
+   ],
+   "quoi": "capitale, forme déclinée"
+  },
+  {
+   "mot": "Θεσσαλονίκης",
+   "langues": [
+    "el"
+   ],
+   "quoi": "ville, forme déclinée"
+  },
+  {
+   "mot": "Афинах",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale, forme déclinée"
+  },
+  {
+   "mot": "Maximos Mansion",
+   "langues": [
+    "en"
+   ],
+   "quoi": "siège du Premier ministre"
+  },
+  {
+   "mot": "Μέγαρο Μαξίμου",
+   "langues": [
+    "el"
+   ],
+   "quoi": "siège du Premier ministre"
+  },
+  {
+   "mot": "Άρειος Πάγος",
+   "langues": [
+    "el"
+   ],
+   "quoi": "cour de cassation"
+  },
+  {
+   "mot": "Aegean Airlines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "National Bank of Greece",
+   "langues": [
+    "en"
+   ],
+   "quoi": "banque"
+  },
+  {
+   "mot": "Hellenic Coast Guard",
+   "langues": [
+    "en"
+   ],
+   "quoi": "garde-côtes"
+  },
+  {
+   "mot": "Αιγαίο",
+   "langues": [
+    "el"
+   ],
+   "quoi": "mer Égée, côté grec"
+  },
+  {
+   "mot": "isla de Creta",
+   "langues": [
+    "es"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "isola di Creta",
+   "langues": [
+    "it"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "ilha de Creta",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "île"
+  },
+  {
+   "mot": "insula Creta",
+   "langues": [
+    "ro"
+   ],
+   "quoi": "île"
   }
  ],
  "metonymes": [

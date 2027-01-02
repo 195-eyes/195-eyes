@@ -323,6 +323,398 @@
     "et"
    ],
    "quoi": "Irlande du Nord"
+  },
+  {
+   "mot": "Edinburgh",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Édimbourg",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Edimburgo",
+   "langues": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Glasgow",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Belfast",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Cardiff",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Nottingham",
+   "langues": [
+    "*"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Leeds",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Sheffield",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Southampton",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Liverpool",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Scotland",
+   "langues": [
+    "en"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Schottland",
+   "langues": [
+    "de"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Escocia",
+   "langues": [
+    "es"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Escócia",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Scozia",
+   "langues": [
+    "it"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Szkocja",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Szkocji",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "nation du Royaume-Uni, forme déclinée"
+  },
+  {
+   "mot": "Шотландия",
+   "langues": [
+    "ru",
+    "bg"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Шотландии",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "nation du Royaume-Uni, forme déclinée"
+  },
+  {
+   "mot": "Шотландії",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "nation du Royaume-Uni, forme déclinée"
+  },
+  {
+   "mot": "Σκωτία",
+   "langues": [
+    "el"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "İskoçya",
+   "langues": [
+    "tr"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "اسكتلندا",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "nation du Royaume-Uni"
+  },
+  {
+   "mot": "Whitehall",
+   "langues": [
+    "en"
+   ],
+   "quoi": "quartier des ministères"
+  },
+  {
+   "mot": "Westminster",
+   "langues": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "Вестминстер",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "Parlement"
+  },
+  {
+   "mot": "House of Lords",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chambre haute"
+  },
+  {
+   "mot": "Chambre des lords",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "chambre haute"
+  },
+  {
+   "mot": "палата общин",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "chambre basse"
+  },
+  {
+   "mot": "Windsor Castle",
+   "langues": [
+    "en"
+   ],
+   "quoi": "château royal"
+  },
+  {
+   "mot": "Old Bailey",
+   "langues": [
+    "*"
+   ],
+   "quoi": "cour criminelle de Londres"
+  },
+  {
+   "mot": "Crown Prosecution Service",
+   "langues": [
+    "en"
+   ],
+   "quoi": "parquet"
+  },
+  {
+   "mot": "HM Treasury",
+   "langues": [
+    "en"
+   ],
+   "quoi": "Trésor"
+  },
+  {
+   "mot": "Ofgem",
+   "langues": [
+    "en"
+   ],
+   "quoi": "régulateur de l'énergie"
+  },
+  {
+   "mot": "Ofsted",
+   "langues": [
+    "en"
+   ],
+   "quoi": "inspection des écoles"
+  },
+  {
+   "mot": "Royal Air Force",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "armée de l'air"
+  },
+  {
+   "mot": "Lib Dems",
+   "langues": [
+    "en",
+    "de"
+   ],
+   "quoi": "parti"
+  },
+  {
+   "mot": "Brexit",
+   "langues": [
+    "*"
+   ],
+   "quoi": "sortie du Royaume-Uni de l'Union européenne"
+  },
+  {
+   "mot": "Brexitu",
+   "langues": [
+    "pl",
+    "cs",
+    "sk",
+    "sl"
+   ],
+   "quoi": "Brexit, forme déclinée"
+  },
+  {
+   "mot": "Брексит",
+   "langues": [
+    "ru",
+    "bg",
+    "sr",
+    "mk"
+   ],
+   "quoi": "Brexit"
+  },
+  {
+   "mot": "Брекзит",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "Brexit"
+  },
+  {
+   "mot": "Heathrow",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Gatwick",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Sellafield",
+   "langues": [
+    "*"
+   ],
+   "quoi": "site nucléaire"
+  },
+  {
+   "mot": "Faslane",
+   "langues": [
+    "*"
+   ],
+   "quoi": "base navale"
+  },
+  {
+   "mot": "Lakenheath",
+   "langues": [
+    "*"
+   ],
+   "quoi": "base aérienne"
+  },
+  {
+   "mot": "BAE Systems",
+   "langues": [
+    "*"
+   ],
+   "quoi": "industriel de défense"
+  },
+  {
+   "mot": "Barclays",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque"
+  },
+  {
+   "mot": "Tesco",
+   "langues": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "quoi": "distributeur"
+  },
+  {
+   "mot": "Лондоне",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "capitale, forme déclinée"
+  },
+  {
+   "mot": "Лондона",
+   "langues": [
+    "ru",
+    "uk",
+    "bg"
+   ],
+   "quoi": "capitale, forme déclinée"
   }
  ],
  "metonymes": [
@@ -681,6 +1073,49 @@
     "Londra",
     "Başbakan",
     "Birleşik Krallık"
+   ]
+  },
+  {
+   "mot": "Southampton Parish",
+   "langues": [
+    "en"
+   ],
+   "sens": "une paroisse des Bermudes",
+   "ecarte_si": [
+    "Southampton Parish",
+    "Bermuda"
+   ],
+   "garde_si": [
+    "England",
+    "UK"
+   ]
+  },
+  {
+   "mot": "Westminster Kennel Club",
+   "langues": [
+    "en"
+   ],
+   "sens": "un concours canin de New York",
+   "ecarte_si": [
+    "Westminster Kennel"
+   ],
+   "garde_si": [
+    "London",
+    "UK"
+   ]
+  },
+  {
+   "mot": "Glasgow, Montana",
+   "langues": [
+    "en"
+   ],
+   "sens": "une ville du Montana",
+   "ecarte_si": [
+    "Montana"
+   ],
+   "garde_si": [
+    "Scotland",
+    "UK"
    ]
   }
  ],

@@ -1,242 +1,44 @@
-{
- "code": "DJ",
- "titres": [
-  {
-   "t": "Djibouti : le gouvernement annonce une hausse du prix des carburants",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "L'Assemblée nationale supprime la limite d'âge pour la présidentielle à Djibouti",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Djibouti port operator wins London arbitration round",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "جيبوتي توقع اتفاقية مع الصين لتوسيع ميناء دوراليه",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "ጅቡቲ የወደብ አገልግሎት ክፍያ ማሻሻያ አደረገች",
-   "l": "am",
-   "r": "oui"
-  },
-  {
-   "t": "Jabuuti oo shaacisay qorshe cusub oo biyaha magaalada ah",
-   "l": "so",
-   "r": "oui"
-  },
-  {
-   "t": "Ethiopian cargo backlog at Doraleh eases after talks",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "多哈雷港集装箱吞吐量创新高，中资企业参与扩建",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "自衛隊のジブチ拠点、政府が機能強化を検討",
-   "l": "ja",
-   "r": "oui"
-  },
-  {
-   "t": "Ali-Sabieh : la sécheresse pousse des éleveurs vers la capitale",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Tadjourah inaugure un nouveau port minéralier",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "La Guardia Costera de Obock rescata a decenas de migrantes",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Gibuti, la base italiana accoglie i civili evacuati dal Sudan",
-   "l": "it",
-   "r": "oui"
-  },
-  {
-   "t": "Horn von Afrika: Camp Lemonnier wird nach Drohnensichtungen abgeriegelt",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Migrant boat sinks off Obock, dozens missing",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "وزير الخارجية الجيبوتي يدعو إلى وقف إطلاق النار في السودان",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "Cibuti'de Türk heyetiyle tarım anlaşması imzalandı",
-   "l": "tr",
-   "r": "oui"
-  },
-  {
-   "t": "Djibuti acolhe cimeira regional sobre segurança no Mar Vermelho",
-   "l": "pt",
-   "r": "oui"
-  },
-  {
-   "t": "US weighs future of Camp Lemonnier lease with Djibouti",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Balbala : un nouveau centre de santé pour le plus grand quartier populaire de Djibouti",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Джибути и Эфиопия договорились о расширении железнодорожных перевозок",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Athlétisme : un coureur djiboutien s'impose au semi-marathon de Valence",
-   "l": "fr",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Plonger avec les requins-baleines, l'atout touristique de Djibouti",
-   "l": "fr",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Djibouti's salt lake among Africa's strangest landscapes",
-   "l": "en",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "فرقة جيبوتية تشارك في مهرجان الفنون الشعبية بالقاهرة",
-   "l": "ar",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "La recette du skoudehkaris, le riz épicé de Djibouti",
-   "l": "fr",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Kooxda kubadda cagta Jabuuti oo laga badiyay",
-   "l": "so",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Djibouti Lane residents complain of potholes in Plymouth suburb",
-   "l": "en",
-   "r": "non",
-   "p": "nom de rue"
-  },
-  {
-   "t": "Djibouti, le chameau du zoo d'Amiens, fête ses vingt ans",
-   "l": "fr",
-   "r": "non",
-   "p": "nom d'un animal"
-  },
-  {
-   "t": "Jabuticaba harvest begins early in Minas Gerais",
-   "l": "en",
-   "r": "non",
-   "p": "fruit, mot ressemblant"
-  },
-  {
-   "t": "Jabuti: prêmio literário anuncia os finalistas",
-   "l": "pt",
-   "r": "non",
-   "p": "prix littéraire brésilien"
-  },
-  {
-   "t": "Jabuti é resgatado de incêndio em Goiânia",
-   "l": "pt",
-   "r": "non",
-   "p": "tortue"
-  },
-  {
-   "t": "Yibuti, el nuevo disco de un grupo sevillano",
-   "l": "es",
-   "r": "non",
-   "p": "titre d'un album"
-  },
-  {
-   "t": "Djibril, 9 ans, remporte le concours de dictée de son école",
-   "l": "fr",
-   "r": "non",
-   "p": "prénom ressemblant"
-  },
-  {
-   "t": "Gibusti, la trattoria che conquista la guida",
-   "l": "it",
-   "r": "non",
-   "p": "nom ressemblant"
-  },
-  {
-   "t": "Red Sea shipping rerouted as Yemen rebels threaten tankers",
-   "l": "en",
-   "r": "non",
-   "p": "région voisine sans Djibouti"
-  },
-  {
-   "t": "Somaliland hosts Ethiopian delegation in Hargeisa to discuss sea access",
-   "l": "en",
-   "r": "non",
-   "p": "voisins sans Djibouti"
-  },
-  {
-   "t": "الحديدة: غارات تستهدف الميناء ومحيطه",
-   "l": "ar",
-   "r": "non",
-   "p": "port yéménite en face"
-  },
-  {
-   "t": "Addis-Abeba lance la construction d'un nouvel aéroport géant",
-   "l": "fr",
-   "r": "non",
-   "p": "voisin sans Djibouti"
-  },
-  {
-   "t": "Hargeysa oo laga furay dekad cusub oo qalalan",
-   "l": "so",
-   "r": "non",
-   "p": "Somaliland"
-  },
-  {
-   "t": "Marathon runner raises funds in memory of grandfather who served in Djibouti, Kent family says",
-   "l": "en",
-   "r": "non",
-   "p": "cité en passant, histoire locale britannique"
-  },
-  {
-   "t": "Jubiläum in Dschibutistraße: Kita feiert Sommerfest",
-   "l": "de",
-   "r": "non",
-   "p": "nom de rue"
-  },
-  {
-   "t": "Eritrea reopens Assab road as relations with neighbours shift",
-   "l": "en",
-   "r": "non",
-   "p": "voisin"
-  }
- ]
-}
+{"code": "DJ", "titres": [
+  {"t": "Djibouti relève les droits de transit pour les marchandises éthiopiennes", "l": "fr", "r": "oui"},
+  {"t": "Au port de Doraleh, la grève des dockers paralyse les exportations d'Addis-Abeba", "l": "fr", "r": "oui"},
+  {"t": "China expands naval base in Djibouti with new pier", "l": "en", "r": "oui"},
+  {"t": "Lawmakers in Africa's tiny port state back new rules for foreign garrisons on the Bab el-Mandeb", "l": "en", "r": "oui"},
+  {"t": "Drought pushes thousands into Balbala's makeshift settlements, aid groups warn", "l": "en", "r": "oui"},
+  {"t": "Yibuti acoge a miles de refugiados que huyen de Yemen", "l": "es", "r": "oui"},
+  {"t": "España releva su destacamento aeronaval en Yibuti", "l": "es", "r": "oui"},
+  {"t": "Dschibuti will mit Geothermie vom Stromimport loskommen", "l": "de", "r": "oui"},
+  {"t": "Bundeswehr prüft Rückkehr an den Hafen von Doraleh", "l": "de", "r": "oui"},
+  {"t": "Gibuti, il governo raziona l'acqua dopo mesi senza pioggia", "l": "it", "r": "oui"},
+  {"t": "La base italiana a Gibuti diventa centro logistico per il Corno d'Africa", "l": "it", "r": "oui"},
+  {"t": "جيبوتي تعلن توسعة ميناء الحاويات لاستيعاب تجارة إثيوبيا", "l": "ar", "r": "oui"},
+  {"t": "زلزال يضرب منطقة تاجورة ويلحق أضرارا بعشرات المنازل", "l": "ar", "r": "oui"},
+  {"t": "የዶራሌ ወደብ የአገልግሎት ክፍያ ጨመረ", "l": "am", "r": "oui"},
+  {"t": "Jabuuti oo shaacisay miisaaniyad cusub oo lagu kordhinayo mushaharka", "l": "so", "r": "oui"},
+  {"t": "多哈雷港扩建，中资企业加大对当地自贸区投资", "l": "zh", "r": "oui"},
+  {"t": "ジブチの自衛隊拠点、邦人退避の足場に", "l": "ja", "r": "oui"},
+  {"t": "Jibuti disputa com portos vizinhos o comércio etíope", "l": "pt", "r": "oui"},
+  {"t": "Cibuti ile Ankara arasında savunma iş birliği anlaşması", "l": "tr", "r": "oui"},
+  {"t": "Джибути отказалась размещать ещё одну иностранную военную базу", "l": "ru", "r": "oui"},
+  {"t": "Boat carrying migrants capsizes off Obock, dozens missing", "l": "en", "r": "oui"},
+  {"t": "Burkina : à Djibo, le blocus des groupes armés affame les habitants", "l": "fr", "r": "non", "p": "Djibo, ville du Burkina Faso"},
+  {"t": "Militants attack military post outside Djibo, dozens killed", "l": "en", "r": "non", "p": "Djibo, Burkina Faso"},
+  {"t": "DJ booed off stage after three-hour delay at London club", "l": "en", "r": "non", "p": "DJ, disc-jockey"},
+  {"t": "Un DJ poursuit son voisin qui se plaignait du bruit", "l": "fr", "r": "non", "p": "DJ, disc-jockey"},
+  {"t": "DJ legt beim Dorffest auf, Anwohner rufen die Polizei", "l": "de", "r": "non", "p": "DJ, disc-jockey"},
+  {"t": "الحوثيون يهددون الملاحة في مضيق باب المندب", "l": "ar", "r": "non", "p": "détroit voisin, le pays n'est pas en cause"},
+  {"t": "Somalia and Ethiopia resume talks on sea access", "l": "en", "r": "non", "p": "voisins, sans Djibouti"},
+  {"t": "Eritrea, riapre dopo anni il porto di Assab", "l": "it", "r": "non", "p": "port voisin en Érythrée"},
+  {"t": "Berbera atrae inversiones y quiere ser la puerta de Etiopía al mar", "l": "es", "r": "non", "p": "port rival du Somaliland"},
+  {"t": "Guinée équatoriale : la province de Djibloho se cherche des habitants", "l": "fr", "r": "non", "p": "Djibloho, nom voisin"},
+  {"t": "Jabuti sobrevive a incêndio e é resgatado por bombeiros", "l": "pt", "r": "non", "p": "jabuti, la tortue"},
+  {"t": "Prêmio Jabuti anuncia finalistas na categoria romance", "l": "pt", "r": "non", "p": "prix littéraire Jabuti"},
+  {"t": "La cumbre de Nairobi se centra en la deuda de Kenia y Ghana, con Yibuti entre los invitados", "l": "es", "r": "non", "p": "pays seulement cité en passant"},
+  {"t": "也门局势升级，多家航运公司绕行好望角", "l": "zh", "r": "non", "p": "région voisine, pas Djibouti"},
+  {"t": "Эфиопия и Эритрея вновь стягивают войска к общей границе", "l": "ru", "r": "non", "p": "voisins"},
+  {"t": "Somali açıklarında balıkçı teknesi kaçırıldı", "l": "tr", "r": "non", "p": "voisin somalien"},
+  {"t": "Athlétisme : un coureur de Djibouti bat le record du meeting sur 3000 mètres", "l": "fr", "r": "a_part", "p": "sport"},
+  {"t": "Snorkelling with whale sharks: why Djibouti belongs on your winter list", "l": "en", "r": "a_part", "p": "voyage"},
+  {"t": "المطبخ الجيبوتي: طريقة تحضير السكودهكاريس", "l": "ar", "r": "a_part", "p": "cuisine"},
+  {"t": "El lago Assal, el paisaje de sal de Yibuti que enamora a los fotógrafos", "l": "es", "r": "a_part", "p": "voyage"},
+  {"t": "Urlauber aus Deutschland beim Tauchen vor Dschibuti vermisst", "l": "de", "r": "a_part", "p": "fait divers"}
+]}

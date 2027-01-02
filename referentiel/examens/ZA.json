@@ -1,44 +1,236 @@
-{"code": "ZA", "titres": [
-  {"t": "South Africa's coalition partners clash over budget", "l": "en", "r": "oui"},
-  {"t": "Eskom warns of higher tariffs despite end of blackouts", "l": "en", "r": "oui"},
-  {"t": "Pretoria rejects US claims over land policy", "l": "en", "r": "oui"},
-  {"t": "Cape Town dam levels fall as heatwave persists", "l": "en", "r": "oui"},
-  {"t": "Rand firms as inflation cools", "l": "en", "r": "oui"},
-  {"t": "KwaZulu-Natal floods: death toll rises", "l": "en", "r": "oui"},
-  {"t": "Kabinet in Pretoria keur nuwe grondwetwysiging goed", "l": "af", "r": "oui"},
-  {"t": "Waterkrisis in Johannesburg duur voort", "l": "af", "r": "oui"},
-  {"t": "UHulumeni uzokwandisa isibonelelo sabantu abangasebenzi", "l": "zu", "r": "oui"},
-  {"t": "Amaphoyisa aseThekwini abophe abasolwa abayisithupha", "l": "zu", "r": "oui"},
-  {"t": "Urhulumente waseMpuma Koloni uthembisa ukulungisa iindlela", "l": "xh", "r": "oui"},
-  {"t": "Pretoria saisit de nouveau la Cour internationale de justice", "l": "fr", "r": "oui"},
-  {"t": "À Johannesburg, des manifestations contre les étrangers dégénèrent", "l": "fr", "r": "oui"},
-  {"t": "Südafrika: Rekordarbeitslosigkeit setzt Regierung unter Druck", "l": "de", "r": "oui"},
-  {"t": "Sudáfrica declara estado de desastre por las inundaciones", "l": "es", "r": "oui"},
-  {"t": "Moçambicanos deportados de Joanesburgo chegam a Maputo", "l": "pt", "r": "oui"},
-  {"t": "南非总统府宣布内阁改组", "l": "zh", "r": "oui"},
-  {"t": "ЮАР отказалась участвовать в новых санкциях", "l": "ru", "r": "oui"},
-  {"t": "جنوب أفريقيا تسلم رئاسة مجموعة العشرين", "l": "ar", "r": "oui"},
-  {"t": "Zuid-Afrika wil kolencentrales later sluiten", "l": "nl", "r": "oui"},
-  {"t": "Mmuso wa Gauteng o phatlalatsa morero o motjha wa thuto", "l": "st", "r": "oui"},
-  {"t": "Springboks name unchanged side for Twickenham Test", "l": "en", "r": "a_part", "p": "rugby"},
-  {"t": "South African amapiano star sells out London arena", "l": "en", "r": "a_part", "p": "musique"},
-  {"t": "Safari dans le parc Kruger : nos conseils pour voir les Big Five", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Die beste boerewors-resepte vir jou Kersfees-braai", "l": "af", "r": "a_part", "p": "cuisine"},
-  {"t": "Great white spotted off Durban beach delights surfers", "l": "en", "r": "a_part", "p": "fait divers"},
-  {"t": "Am Rande des Gipfels: Minister streiten über Zölle", "l": "de", "r": "non", "p": "« Rande », en marge"},
-  {"t": "Aan de rand van het dorp komt een nieuwe woonwijk", "l": "nl", "r": "non", "p": "« rand », le bord"},
-  {"t": "RAND Corporation study warns of gaps in US air defences", "l": "en", "r": "non", "p": "institut américain RAND"},
-  {"t": "Rand Township board votes to repave county roads", "l": "en", "r": "non", "p": "commune américaine nommée Rand"},
-  {"t": "Natal terá ônibus extra para as compras de fim de ano", "l": "pt", "r": "non", "p": "ville de Natal au Brésil"},
-  {"t": "Durban-Corbières : le village de l'Aude privé d'eau potable", "l": "fr", "r": "non", "p": "village français"},
-  {"t": "Fire guts market in Nairobi's Soweto estate", "l": "en", "r": "non", "p": "quartier Soweto de Nairobi"},
-  {"t": "Southern Africa drought pushes Zambia to import maize", "l": "en", "r": "non", "p": "région, parle de la Zambie"},
-  {"t": "South Sudan peace talks stall in Juba", "l": "en", "r": "non", "p": "nom voisin"},
-  {"t": "Afrique centrale et australe : le Botswana mise sur ses diamants de synthèse", "l": "fr", "r": "non", "p": "voisin botswanais"},
-  {"t": "Porto Alegre: praça África do Sul ganha nova iluminação", "l": "pt", "r": "non", "p": "nom de place au Brésil"},
-  {"t": "Namibia marks independence anniversary with call for land reform", "l": "en", "r": "non", "p": "voisin namibien"},
-  {"t": "Pretoria, el pasaje de Bahía Blanca que vuelve a tener luz", "l": "es", "r": "non", "p": "rue en Argentine"},
-  {"t": "Capo di Buona Speranza, la pasticceria di Trieste compie cent'anni", "l": "it", "r": "non", "p": "enseigne italienne"},
-  {"t": "Cape Cod towns limit new short-term rentals", "l": "en", "r": "non", "p": "Cap Cod"},
-  {"t": "Lesotho's textile workers fear mass layoffs", "l": "en", "r": "non", "p": "voisin enclavé"}
-]}
+{
+ "code": "ZA",
+ "titres": [
+  {
+   "t": "South Africa's ruling coalition wobbles over budget vote",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "L'Afrique du Sud saisit l'OMC contre les droits de douane américains",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Pretoria recalls ambassador as diplomatic row deepens",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Eskom says rolling blackouts will not return this winter",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "África do Sul reforça fronteira com Moçambique contra o contrabando",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Südafrika: Korruptionsskandal erschüttert die Polizeiführung",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Sudáfrica aprueba la expropiación de tierras sin compensación",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "INingizimu Afrika imemezela izinyathelo ezintsha zokulwa nobugebengu",
+   "l": "zu",
+   "r": "oui"
+  },
+  {
+   "t": "Suid-Afrika se rentekoers bly onveranderd",
+   "l": "af",
+   "r": "oui"
+  },
+  {
+   "t": "Afrika Kusini yakabiliwa na maandamano dhidi ya wahamiaji",
+   "l": "sw",
+   "r": "oui"
+  },
+  {
+   "t": "南非宣布对华出口农产品享零关税",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "ЮАР расследует вербовку своих граждан для участия в войне",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "جنوب أفريقيا تقدم أدلة جديدة أمام محكمة العدل الدولية",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Johannesburg taps run dry for a third week",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "南ア、G20の成果を強調 米国の欠席に不満",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Transnet opens rail network to private operators",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "À Durban, des pluies diluviennes font des dizaines de morts",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Rand rallies as ratings agency upgrades Africa's most industrialised economy",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Città del Capo, la violenza delle gang spinge il governo a schierare l'esercito",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Justiça sul-africana condena antigo ministro por corrupção",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Measles outbreak in Gauteng prompts vaccination drive",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "South Sudan delays elections again",
+   "l": "en",
+   "r": "non",
+   "p": "le Soudan du Sud"
+  },
+  {
+   "t": "Le Soudan du Sud sombre dans une nouvelle crise",
+   "l": "fr",
+   "r": "non",
+   "p": "le Soudan du Sud"
+  },
+  {
+   "t": "Southern Africa braces for another drought, says UN agency",
+   "l": "en",
+   "r": "non",
+   "p": "la région, pas le pays"
+  },
+  {
+   "t": "Central African Republic signs water deal with Chad",
+   "l": "en",
+   "r": "non",
+   "p": "la Centrafrique"
+  },
+  {
+   "t": "Rand Corporation study questions drone strategy",
+   "l": "en",
+   "r": "non",
+   "p": "Rand, institut américain"
+  },
+  {
+   "t": "Am Rand der Stadt entsteht ein neues Klinikum",
+   "l": "de",
+   "r": "non",
+   "p": "Rand, bord en allemand"
+  },
+  {
+   "t": "Sudamérica negocia una moneda para el comercio regional",
+   "l": "es",
+   "r": "non",
+   "p": "l'Amérique du Sud"
+  },
+  {
+   "t": "South Korea offers African nations loans at Seoul summit",
+   "l": "en",
+   "r": "non",
+   "p": "la Corée du Sud"
+  },
+  {
+   "t": "Pretoria Avenue residents in Walthamstow fight parking charges",
+   "l": "en",
+   "r": "non",
+   "p": "rue de Londres"
+  },
+  {
+   "t": "Cape Cod towns ban new short-term rentals",
+   "l": "en",
+   "r": "non",
+   "p": "Cape Cod, aux États-Unis"
+  },
+  {
+   "t": "Namibia: Dürre zwingt Farmer zum Notverkauf ihrer Rinder",
+   "l": "de",
+   "r": "non",
+   "p": "le voisin Namibie"
+  },
+  {
+   "t": "Springbock-Apotheke in Bonn schließt nach fünfzig Jahren",
+   "l": "de",
+   "r": "non",
+   "p": "Springbok, enseigne allemande"
+  },
+  {
+   "t": "Cabo Verde lança plano para atrair turistas",
+   "l": "pt",
+   "r": "non",
+   "p": "Cabo, autre pays"
+  },
+  {
+   "t": "Le sud de la France découvre les vins d'Afrique du Nord",
+   "l": "fr",
+   "r": "non",
+   "p": "sud et Afrique, mais pas le pays"
+  },
+  {
+   "t": "Transvaalbuurt in Amsterdam krijgt een nieuw plein",
+   "l": "nl",
+   "r": "non",
+   "p": "quartier d'Amsterdam"
+  },
+  {
+   "t": "Botswana diamond slump forces spending cuts",
+   "l": "en",
+   "r": "non",
+   "p": "le voisin Botswana"
+  },
+  {
+   "t": "Springboks edge All Blacks in Wellington thriller",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Route des vins : que voir autour de Stellenbosch",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "South African amapiano star sells out London arena",
+   "l": "en",
+   "r": "a_part",
+   "p": "spectacle"
+  },
+  {
+   "t": "Bobotie: ein südafrikanisches Ofengericht zum Nachkochen",
+   "l": "de",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Turista sul-africano é resgatado após se perder numa trilha na Madeira",
+   "l": "pt",
+   "r": "a_part",
+   "p": "fait divers"
+  }
+ ]
+}

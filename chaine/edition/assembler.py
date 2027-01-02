@@ -22,6 +22,7 @@ from edition import editer, garde, silence, themes  # noqa: E402
 from edition.editer import HEURE, histoire, identite  # noqa: E402
 from registre import Registre  # noqa: E402
 import meme  # noqa: E402
+import mots  # noqa: E402
 
 TITRES = editer.MONTRES + editer.RESERVE
 ECART, BAISSE = 2.5, 0.4  # « ce qui change » : deux fois et demie plus, ou deux fois et demie moins (seuil_change, dans mesures.json)
@@ -29,7 +30,7 @@ JOURS, MEDIAS, ARTICLES = 30, 5, 8
 LANGUES = editer.LANGUES
 COURBE = 30
 GRANDS = 8
-SEPT, EVENEMENTS = 7, 3  # « Comparer » : sept pays, trois événements au plus
+SEPT, EVENEMENTS = editer.SEPT, editer.EVENEMENTS
 ABSENCES = 5
 
 
@@ -234,7 +235,7 @@ class Edition:
         regards = self.comptes["regards"]
         courbe = [compte(pays, j) for j in [*self.surs[-(COURBE - 1):], self.comptes]]
         r = {"sujets": sujets.most_common(12), "grands": [[m.domaine, m.nom or m.domaine, m.etiquette.get("etat"), m.etiquette.get("proprio")] for _, _, m in connus[:GRANDS]],
-             "regarde": sorted(([v, round(x[pays][0] / lus["articles"], 5)] for v, x in regards.items() if lus and x.get(pays, [0])[0]), key=lambda x: (-x[1], x[0]))[:12],
+             "regarde": sorted(([v, round(x[pays][0] / lus["articles"], 5)] for v, x in regards.items() if lus and v not in self.attente and x.get(pays, [0])[0]), key=lambda x: (-x[1], x[0]))[:12],
              "regarde_par": [] if pays in self.attente else sorted(([de, round(x[0] / self.lus[de]["articles"], 5)] for de, x in regards.get(pays, {}).items() if x[0]), key=lambda x: (-x[1], x[0]))[:12],
              "courbe": courbe if pays not in self.attente and any(x is not None for x in courbe[:-1]) else []}
         return {k: v for k, v in r.items() if v}
@@ -250,19 +251,14 @@ class Edition:
         return r, jour
 
     def meme(self, a: dict, tete: dict) -> float | None:
-        """La sûreté que ces deux titres racontent le même événement. Rien si le grand modèle n'a pas encore répondu."""
-        return 1.0 if a["u"] == tete["u"] else self.f.memes.get(f"{identite(a)} {identite(tete)}")
+        return editer.meme_evenement(self.f, a, tete)
 
     def un_a_part(self, xs: list[dict], pays: str) -> list[dict]:
         """Le titre « à part » de cette presse : le même que celui qu'on a fait relire (editer.a_traduire)."""
         return editer.ranger_titres([a for a in xs if not editer.mal_compris(self.f, a)], pays, self.reprises, 2)[:1]
 
     def confirmes(self, e: dict) -> list[dict]:
-        """Un titre par pays, relu par le grand modèle, qui peut se montrer. Trop peu d'accords : l'événement était un mélange, il disparaît."""
-        tete = editer.la_tete(e)
-        lus = [(a, s) for a in e["montrer"] if "e" not in a and self.registre.trouver(a["s"]) and (s := self.meme(a, tete)) is not None]
-        oui = [a for a, s in lus if s >= meme.SUR]
-        return [a for a in oui if editer.montrable(self.f, a) and not editer.mal_compris(self.f, a)] if len(oui) >= 3 and len(oui) * 2 >= len(lus) else []
+        return editer.confirmes(self.f, e, self.registre.trouver)
 
     def muette(self, e: dict, pays: str) -> bool | None:
         """La presse de ce pays n'en a rien dit : même ses titres les plus proches parlent d'autre chose. Une seule réponse hésite : on ne dit rien.
@@ -285,7 +281,8 @@ class Edition:
                 continue
             r[k] = {"tete": self.titre(xs[0]), "sujets": e["sujets"], "pays": e["pays"], "t": [self.titre(a) for a in xs]}
             if compare:
-                comparer.append({"evenement": k, "lignes": [{"t": self.titre(a)} for a in xs]})
+                places = mots.surligner([editer.mots_de(self.f, a) for a in xs], self.f.autres)
+                comparer.append({"evenement": k, "lignes": [{"t": self.titre(a)} | ({"mots": x} if (x := places.get(identite(a))) else {}) for a in xs]})
             for p in silences:
                 absents.setdefault(p, []).append({"evenement": k, "n": len(set(e["pays"]) - {p}), "articles": 0, "t": [self.titre(a) for a in xs if a["de"] != p][:6]})
         return r, comparer, {p: xs[:ABSENCES] for p, xs in absents.items()}

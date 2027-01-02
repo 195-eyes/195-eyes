@@ -1,44 +1,236 @@
-{"code": "AD", "titres": [
-  {"t": "El Consell General aprova el pressupost amb els vots de la majoria", "l": "ca", "r": "oui"},
-  {"t": "Escaldes-Engordany limitarà els pisos turístics al centre de la parròquia", "l": "ca", "r": "oui"},
-  {"t": "La CASS alerta que el fons de pensions entrarà en dèficit abans del previst", "l": "ca", "r": "oui"},
-  {"t": "El Principado endurece los requisitos para obtener la residencia pasiva", "l": "es", "r": "oui"},
-  {"t": "El Gobierno andorrano pacta con Bruselas un periodo transitorio para el tabaco", "l": "es", "r": "oui"},
-  {"t": "Colas de cinco horas para salir de Andorra tras la nevada en la frontera", "l": "es", "r": "oui"},
-  {"t": "Andorre reporte une nouvelle fois le référendum sur l'accord avec l'Union européenne", "l": "fr", "r": "oui"},
-  {"t": "Au Pas de la Casa, les commerçants redoutent la hausse des taxes sur le tabac", "l": "fr", "r": "oui"},
-  {"t": "Andorra's parliament votes to decriminalise abortion for victims of rape", "l": "en", "r": "oui"},
-  {"t": "IMF urges Andorra to broaden its tax base as growth slows", "l": "en", "r": "oui"},
-  {"t": "Andorra will Banken nach Geldwäsche-Skandal schärfer beaufsichtigen", "l": "de", "r": "oui"},
-  {"t": "Zwergstaat in den Pyrenäen führt erstmals eine Einkommensteuer für Zuzügler ein", "l": "de", "r": "oui"},
-  {"t": "Emigrantes portugueses em Andorra pedem rendas mais baixas ao Governo local", "l": "pt", "r": "oui"},
-  {"t": "Andorra abre 200 vagas para trabalhadores estrangeiros na construção", "l": "pt", "r": "oui"},
-  {"t": "Andorra, il governo vieta l'acquisto di case agli stranieri non residenti", "l": "it", "r": "oui"},
-  {"t": "Andorra verhoogt minimumloon na protest tegen dure huren", "l": "nl", "r": "oui"},
-  {"t": "Власти Андорры ужесточили правила выдачи вида на жительство инвесторам", "l": "ru", "r": "oui"},
-  {"t": "أندورا توقع اتفاقية لتبادل المعلومات الضريبية مع دول الجوار", "l": "ar", "r": "oui"},
-  {"t": "安道尔议会通过新住房法 限制外国人购房", "l": "zh", "r": "oui"},
-  {"t": "La Massana i Ordino reclamen solucions per al col·lapse a la carretera general", "l": "ca", "r": "oui"},
-  {"t": "FEDA apujarà la llum un cinc per cent a partir del gener", "l": "ca", "r": "oui"},
-  {"t": "El BC Andorra cau a la pròrroga davant el líder", "l": "ca", "r": "a_part", "p": "basket : sport"},
-  {"t": "Grandvalira annonce l'ouverture de 150 kilomètres de pistes pour le week-end", "l": "fr", "r": "a_part", "p": "ski et tourisme"},
-  {"t": "Ocho restaurantes de Andorra la Vella para probar la cocina de montaña", "l": "es", "r": "a_part", "p": "cuisine et voyage"},
-  {"t": "El Andorra cede un empate en casa y se aleja del ascenso en Segunda", "l": "es", "r": "a_part", "p": "football du club de la Principauté"},
-  {"t": "A weekend hiking the old smugglers' trails of Andorra", "l": "en", "r": "a_part", "p": "récit de voyage"},
-  {"t": "Andorra, en Teruel, pide un plan de empleo tras el cierre de la central térmica", "l": "es", "r": "non", "p": "la ville aragonaise d'Andorra"},
-  {"t": "El Ayuntamiento de Andorra reabre la piscina municipal antes de las fiestas de Teruel", "l": "es", "r": "non", "p": "ville d'Aragon"},
-  {"t": "La Semana Santa de Alcañiz y Andorra espera miles de tambores en el Bajo Aragón", "l": "es", "r": "non", "p": "ville du Bas-Aragon"},
-  {"t": "Aragón licita el parque eólico que sustituirá a las minas de Andorra", "l": "es", "r": "non", "p": "ville d'Aragon"},
-  {"t": "La Seu d'Urgell reclama que els trens de Lleida arribin a l'Alt Urgell", "l": "ca", "r": "non", "p": "voisine catalane, pas l'Andorre"},
-  {"t": "L'Ariège réclame le doublement de la nationale 20 entre Foix et Ax-les-Thermes", "l": "fr", "r": "non", "p": "voisin français"},
-  {"t": "Theater Bremen zeigt »Andorra« als Parabel über Vorurteile", "l": "de", "r": "non", "p": "titre d'une pièce, pays fictif"},
-  {"t": "Deutsch-Abitur: Schüler schwitzen über einer Szene aus »Andorra«", "l": "de", "r": "non", "p": "pièce de théâtre au programme"},
-  {"t": "Ski : un Français s'impose à Val Gardena devant un Suisse, l'Andorran seulement vingtième", "l": "fr", "r": "non", "p": "l'Andorre n'est qu'un détail"},
-  {"t": "Europe's microstates compared: why San Marino lets two heads of state rule together", "l": "en", "r": "non", "p": "parle de Saint-Marin"},
-  {"t": "Andorra Drive closed for a week as crews replace water main in Ontario suburb", "l": "en", "r": "non", "p": "nom de rue"},
-  {"t": "Liechtenstein, il principe scioglie il parlamento dopo lo scontro sul bilancio", "l": "it", "r": "non", "p": "autre micro-État"},
-  {"t": "Andorinha é vista mais cedo este ano e anuncia a primavera no Alentejo", "l": "pt", "r": "non", "p": "andorinha, l'hirondelle"},
-  {"t": "Andernos-les-Bains interdit les trottinettes sur sa jetée", "l": "fr", "r": "non", "p": "nom ressemblant, Gironde"},
-  {"t": "Els tramvies d'Andorra de Terol no arribaran: l'Aragó prioritza l'autovia", "l": "ca", "r": "non", "p": "ville aragonaise"},
-  {"t": "Teruelgo Andorra herriko meatzariak kalera atera dira berriro", "l": "eu", "r": "non", "p": "ville aragonaise"}
-]}
+{
+ "code": "AD",
+ "titres": [
+  {
+   "t": "Andorra endurece las condiciones para obtener la residencia a extranjeros",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Andorre vote une nouvelle loi pour freiner la flambée des loyers",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "El Consell General andorrà aprova el pressupost amb els vots de la majoria",
+   "l": "ca",
+   "r": "oui"
+  },
+  {
+   "t": "El Principado pacta con Bruselas un calendario para el acuerdo de asociación",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Au Pas de la Case, les commerçants redoutent la hausse des taxes sur le tabac",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Escaldes-Engordany limita els pisos turístics després de mesos de protestes",
+   "l": "ca",
+   "r": "oui"
+  },
+  {
+   "t": "Tiny Pyrenean principality raises taxes on foreign property buyers",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Governo andorrano abre novas vagas para trabalhadores portugueses na época de inverno",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Andorra will sein Bankgeheimnis endgültig begraben",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Andorra, referendum sull'accordo con l'Unione europea: il governo teme una bocciatura",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "La principauté des Pyrénées ouvre des négociations sur la double nationalité",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "La justicia andorrana sienta en el banquillo a antiguos directivos de un banco",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Андорра ужесточает правила получения вида на жительство",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "安道尔拟与欧盟签署联系协定",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "أندورا تقر قانونا جديدا لمكافحة غسل الأموال",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Miles de personas se manifiestan en Andorra la Vella por el precio de la vivienda",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Les nevades tallen l'accés a Andorra per la frontera francesa durant hores",
+   "l": "ca",
+   "r": "oui"
+  },
+  {
+   "t": "Andorra's parliament debates loosening its total ban on abortion",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Une avalanche coupe la route entre l'Ariège et Andorre, le gouvernement andorran active son plan d'urgence",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Andorra aprova aumento do salário mínimo",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Andorra voert voor het eerst een belasting op leegstaande woningen in",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Andorra, en Teruel, busca empleo tras el cierre de la central térmica",
+   "l": "es",
+   "r": "non",
+   "p": "la ville d'Andorra en Aragon"
+  },
+  {
+   "t": "El Ayuntamiento de Andorra reclama al Gobierno de Aragón un nuevo instituto",
+   "l": "es",
+   "r": "non",
+   "p": "la ville d'Andorra en Aragon"
+  },
+  {
+   "t": "Andora, la spiaggia libera resta chiusa dopo la mareggiata",
+   "l": "it",
+   "r": "non",
+   "p": "Andora, commune de Ligurie"
+  },
+  {
+   "t": "Andorinhas chegam mais cedo ao Alentejo por causa do calor",
+   "l": "pt",
+   "r": "non",
+   "p": "andorinha, l'hirondelle"
+  },
+  {
+   "t": "Andor returns for one last season and critics are thrilled",
+   "l": "en",
+   "r": "non",
+   "p": "Andor, une série"
+  },
+  {
+   "t": "Andhra Pradesh unveils plan for a new capital",
+   "l": "en",
+   "r": "non",
+   "p": "Andhra Pradesh, État indien"
+  },
+  {
+   "t": "Andor napján virággal köszöntik a férfiakat",
+   "l": "hu",
+   "r": "non",
+   "p": "Andor, prénom hongrois"
+  },
+  {
+   "t": "And or but: why children struggle with conjunctions",
+   "l": "en",
+   "r": "non",
+   "p": "les mots anglais and, or"
+  },
+  {
+   "t": "Toulouse : le restaurant L'Andorre ferme ses portes après quarante ans",
+   "l": "fr",
+   "r": "non",
+   "p": "enseigne d'un restaurant"
+  },
+  {
+   "t": "L'Ariège vote un budget en hausse pour ses routes, dont celle qui mène vers Andorre",
+   "l": "fr",
+   "r": "non",
+   "p": "Andorre n'est qu'un détail"
+  },
+  {
+   "t": "La Seu d'Urgell estrena un hospital para toda la comarca",
+   "l": "es",
+   "r": "non",
+   "p": "ville espagnole voisine"
+  },
+  {
+   "t": "Andorra kehrt ans Stadttheater zurück: Premiere der Neuinszenierung",
+   "l": "de",
+   "r": "non",
+   "p": "Andorra, une pièce de théâtre"
+  },
+  {
+   "t": "Андора: в Лигурии найдены остатки римской дороги",
+   "l": "ru",
+   "r": "non",
+   "p": "Andora en Italie"
+  },
+  {
+   "t": "Andorn, das vergessene Heilkraut, ist Arzneipflanze des Jahres",
+   "l": "de",
+   "r": "non",
+   "p": "Andorn, le marrube (plante)"
+  },
+  {
+   "t": "Calle Andorra de Zaragoza: los vecinos piden más aparcamiento",
+   "l": "es",
+   "r": "non",
+   "p": "nom d'une rue"
+  },
+  {
+   "t": "Monaco and San Marino sign cultural pact, with Liechtenstein expected to follow",
+   "l": "en",
+   "r": "non",
+   "p": "d'autres petits États"
+  },
+  {
+   "t": "Ski : les stations andorranes ouvrent avec un mètre de neige",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage et loisirs"
+  },
+  {
+   "t": "El equipo de Andorra de baloncesto gana en Valencia en la prórroga",
+   "l": "es",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Where to eat in Andorra: five mountain taverns worth the detour",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine et voyage"
+  },
+  {
+   "t": "Andorra la Vella acull una exposició d'escultura romànica",
+   "l": "ca",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Seleção de Andorra perde por quatro a zero na qualificação",
+   "l": "pt",
+   "r": "a_part",
+   "p": "sport"
+  }
+ ]
+}

@@ -1,45 +1,236 @@
-{"code": "UY", "titres": [
-  {"t": "Uruguay legalises assisted dying after Senate vote", "l": "en", "r": "oui"},
-  {"t": "Montevideo port strike disrupts grain exports", "l": "en", "r": "oui"},
-  {"t": "Uruguayan beef exports to China hit record", "l": "en", "r": "oui"},
-  {"t": "El Frente Amplio envía al Parlamento el presupuesto quinquenal", "l": "es", "r": "oui"},
-  {"t": "Montevideo: paro de ómnibus afecta a miles de usuarios", "l": "es", "r": "oui"},
-  {"t": "Sequía: OSE advierte que las reservas de agua caen en el sur", "l": "es", "r": "oui"},
-  {"t": "Ancap anuncia cambios en el precio de los combustibles", "l": "es", "r": "oui"},
-  {"t": "La Torre Ejecutiva evalúa subir impuestos a grandes patrimonios", "l": "es", "r": "oui"},
-  {"t": "Montevideo: el puerto recibe un récord de contenedores en noviembre", "l": "es", "r": "oui"},
-  {"t": "Uruguai e Brasil avançam em ponte sobre o rio Jaguarão", "l": "pt", "r": "oui"},
-  {"t": "Fronteira em Rivera registra aumento de casos de dengue", "l": "pt", "r": "oui"},
-  {"t": "L'Uruguay veut produire de l'hydrogène vert pour l'exportation", "l": "fr", "r": "oui"},
-  {"t": "Uruguay: Parlament billigt Sterbehilfe", "l": "de", "r": "oui"},
-  {"t": "L'Uruguay accoglie il vertice del Mercosur a Montevideo", "l": "it", "r": "oui"},
-  {"t": "乌拉圭总统访华，签署多项贸易协议", "l": "zh", "r": "oui"},
-  {"t": "Уругвай одним из первых ратифицировал соглашение МЕРКОСУР с Евросоюзом", "l": "ru", "r": "oui"},
-  {"t": "أوروغواي تقر قانونا يسمح بالموت الرحيم", "l": "ar", "r": "oui"},
-  {"t": "ウルグアイ、再生可能エネルギー比率が9割超に", "l": "ja", "r": "oui"},
-  {"t": "Buenos Aires y Montevideo discrepan por el dragado del Río de la Plata", "l": "es", "r": "oui"},
-  {"t": "Uruguay weigert vergunning voor omstreden waterstoffabriek", "l": "nl", "r": "oui"},
-  {"t": "Paysandu cement plant closure puts hundreds of jobs at risk", "l": "en", "r": "oui"},
-  {"t": "La Celeste vence a Chile y se acerca al Mundial", "l": "es", "r": "a_part", "p": "sport"},
-  {"t": "El carnaval montevideano arranca con récord de murgas", "l": "es", "r": "a_part", "p": "fête"},
-  {"t": "Colonia del Sacramento, o passeio perfeito de um dia a partir de Buenos Aires", "l": "pt", "r": "a_part", "p": "voyage"},
-  {"t": "Gastronomie : le chivito, sandwich roi de Montevideo", "l": "fr", "r": "a_part", "p": "cuisine"},
-  {"t": "Uruguayan striker's hat-trick sends Madrid fans wild", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Candombe: Trommeln, die Montevideo sonntags zum Beben bringen", "l": "de", "r": "a_part", "p": "culture"},
-  {"t": "Uruguaiana registra a madrugada mais fria do ano", "l": "pt", "r": "non", "p": "ville brésilienne"},
-  {"t": "Rua Uruguai, em Itajaí, terá mão única a partir de segunda", "l": "pt", "r": "non", "p": "nom de rue brésilien"},
-  {"t": "Paraguay anuncia obras en la hidrovía", "l": "es", "r": "non", "p": "pays au nom voisin"},
-  {"t": "Paraguay's soybean harvest beats forecasts", "l": "en", "r": "non", "p": "pays au nom voisin"},
-  {"t": "Calle Uruguay de Vigo: los comerciantes piden más aparcamiento", "l": "es", "r": "non", "p": "nom de rue espagnol"},
-  {"t": "Entre Ríos: Concepción del Uruguay inaugura un parque industrial", "l": "es", "r": "non", "p": "ville argentine"},
-  {"t": "Crecida del río Uruguay obliga a evacuar familias en Concordia", "l": "es", "r": "non", "p": "fleuve, côté argentin"},
-  {"t": "La Plaza Uruguaya de Asunción estrena iluminación", "l": "es", "r": "non", "p": "place du Paraguay"},
-  {"t": "Buffalo residents on Uruguay Street protest new bike lane", "l": "en", "r": "non", "p": "nom de rue américain"},
-  {"t": "Montevideo-Straße in Bremen wird zur Fahrradzone", "l": "de", "r": "non", "p": "nom de rue allemand"},
-  {"t": "Montevideo, Minnesota, celebrates annual river festival", "l": "en", "r": "non", "p": "ville du Minnesota"},
-  {"t": "Il Montevideo, hotel storico di Rimini, riapre dopo il restauro", "l": "it", "r": "non", "p": "nom d'un hôtel"},
-  {"t": "The Montevideo Maru wreck: families gather for memorial in Canberra", "l": "en", "r": "non", "p": "navire japonais coulé, mémoire australienne"},
-  {"t": "Argentina: el dólar se dispara y agita los mercados", "l": "es", "r": "non", "p": "pays voisin"},
-  {"t": "В Уругуане, штат Риу-Гранди-ду-Сул, затопило кварталы", "l": "ru", "r": "non", "p": "ville brésilienne"},
-  {"t": "阿根廷牛肉对华出口激增", "l": "zh", "r": "non", "p": "pays voisin"}
-]}
+{
+ "code": "UY",
+ "titres": [
+  {
+   "t": "Uruguay aprueba la ley de eutanasia tras años de debate",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguai assina acordo para ampliar a hidrovia com o Brasil",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Montevideo reclama a Buenos Aires por el dragado del canal",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguay pushes to join trans-Pacific trade pact",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "L'Uruguay devient un pionnier de l'électricité renouvelable",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguay: Regierung streicht Milliardenprojekt für grünen Wasserstoff",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguay, il Senato approva la tassa minima sulle multinazionali",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "El banco central uruguayo recorta la tasa ante la caída del dólar",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Governo uruguaio endurece controle na fronteira de Rivera",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Fray Bentos: cierran temporalmente la planta de celulosa por una fuga",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Уругвай вводит новые правила продажи марихуаны в аптеках",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "乌拉圭总统率团访华推动牛肉出口",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "أوروغواي تعلن الاعتراف بوثائق سفر جديدة",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "ウルグアイ、干ばつで首都の水道水に塩分",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Paro general paraliza el transporte en Montevideo",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Montevideo court orders inquiry into dictatorship-era remains",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "La otra orilla: los jubilados argentinos que cruzan a Colonia del Sacramento para tributar menos",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Montevidéu aprova reforma da previdência em plebiscito",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguay onderzoekt corruptie bij aankoop van patrouilleschepen",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguayan ranchers warn of losses after foot-and-mouth scare",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Montevideo veut accueillir le secrétariat permanent du Mercosur élargi et promet des exonérations",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Uruguaiana registra a maior temperatura do ano",
+   "l": "pt",
+   "r": "non",
+   "p": "Uruguaiana, ville du Brésil"
+  },
+  {
+   "t": "Estação Uruguai do metrô fecha no fim de semana no Rio",
+   "l": "pt",
+   "r": "non",
+   "p": "station de métro à Rio"
+  },
+  {
+   "t": "Concepción del Uruguay inaugura su nueva terminal",
+   "l": "es",
+   "r": "non",
+   "p": "ville argentine"
+  },
+  {
+   "t": "El río Uruguay crece y obliga a evacuar en Concordia",
+   "l": "es",
+   "r": "non",
+   "p": "le fleuve, ville argentine"
+  },
+  {
+   "t": "Rio Uruguai sobe e alaga cidades de Santa Catarina",
+   "l": "pt",
+   "r": "non",
+   "p": "le fleuve, au Brésil"
+  },
+  {
+   "t": "Fray Bentos pies recalled from British supermarkets",
+   "l": "en",
+   "r": "non",
+   "p": "Fray Bentos, marque britannique"
+  },
+  {
+   "t": "Why the Montevideo Convention still defines what counts as a state",
+   "l": "en",
+   "r": "non",
+   "p": "nom d'un traité"
+  },
+  {
+   "t": "Paris 16e : travaux rue de Montevideo jusqu'en mars",
+   "l": "fr",
+   "r": "non",
+   "p": "nom d'une rue"
+  },
+  {
+   "t": "Calle Uruguay: los comerciantes porteños piden más luz",
+   "l": "es",
+   "r": "non",
+   "p": "rue à Buenos Aires"
+  },
+  {
+   "t": "Paraguay firma un préstamo para su primer tren de cercanías",
+   "l": "es",
+   "r": "non",
+   "p": "le Paraguay"
+  },
+  {
+   "t": "Paraguay's Senate approves energy deal with Brazil",
+   "l": "en",
+   "r": "non",
+   "p": "le Paraguay"
+  },
+  {
+   "t": "Colonia estrena carril bus junto a la catedral alemana",
+   "l": "es",
+   "r": "non",
+   "p": "Colonia, Cologne"
+  },
+  {
+   "t": "Salto di qualità per l'industria del mobile in Brianza",
+   "l": "it",
+   "r": "non",
+   "p": "salto, saut en italien"
+  },
+  {
+   "t": "Salta endurece las multas por conducir ebrio",
+   "l": "es",
+   "r": "non",
+   "p": "Salta, province argentine"
+  },
+  {
+   "t": "Rivera, el barrio porteño que estrena polideportivo",
+   "l": "es",
+   "r": "non",
+   "p": "Rivera, autre lieu"
+  },
+  {
+   "t": "Sube el dólar y los argentinos cambian sus vacaciones en Chile, Uruguay y Brasil",
+   "l": "es",
+   "r": "non",
+   "p": "sujet argentin, Uruguay dans une liste"
+  },
+  {
+   "t": "La selección uruguaya cae ante Brasil en Maracaná",
+   "l": "es",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Punta del Este: o que fazer no verão uruguaio",
+   "l": "pt",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Chivito, Uruguay's towering steak sandwich, explained",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Le carnaval de Montevideo, le plus long du monde, ouvre ses tambours",
+   "l": "fr",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Il film uruguaiano premiato alla Mostra di Venezia",
+   "l": "it",
+   "r": "a_part",
+   "p": "cinéma"
+  }
+ ]
+}

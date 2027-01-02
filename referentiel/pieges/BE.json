@@ -14,7 +14,14 @@
    "langues": [
     "nl",
     "de",
-    "id"
+    "id",
+    "sv",
+    "da",
+    "no",
+    "ms",
+    "hu",
+    "sl",
+    "hr"
    ],
    "quoi": "Anvers"
   },
@@ -154,6 +161,305 @@
     "uk"
    ],
    "quoi": "Anvers"
+  },
+  {
+   "mot": "Antwerp",
+   "langues": [
+    "en",
+    "tl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Anversa",
+   "langues": [
+    "it"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Amberes",
+   "langues": [
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Antuérpia",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Antwerpia",
+   "langues": [
+    "pl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Antverpy",
+   "langues": [
+    "cs",
+    "sk"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Αμβέρσα",
+   "langues": [
+    "el"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "アントワープ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "안트베르펜",
+   "langues": [
+    "ko"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "安特衛普",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Антверпені",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "ville, forme déclinée"
+  },
+  {
+   "mot": "Антверпене",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "ville, forme déclinée"
+  },
+  {
+   "mot": "Ghent",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Gent",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Bruges",
+   "langues": [
+    "fr",
+    "en",
+    "it"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Brugge",
+   "langues": [
+    "nl",
+    "de",
+    "da",
+    "sv",
+    "no"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Louvain",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Leuven",
+   "langues": [
+    "en",
+    "nl",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ostende",
+   "langues": [
+    "fr",
+    "de",
+    "es"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Oostende",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Ostend",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Hasselt",
+   "langues": [
+    "nl",
+    "fr",
+    "en",
+    "de"
+   ],
+   "quoi": "ville"
+  },
+  {
+   "mot": "Anderlecht",
+   "langues": [
+    "*"
+   ],
+   "quoi": "commune de Bruxelles"
+  },
+  {
+   "mot": "Zaventem",
+   "langues": [
+    "*"
+   ],
+   "quoi": "aéroport de Bruxelles"
+  },
+  {
+   "mot": "Brussels Airlines",
+   "langues": [
+    "*"
+   ],
+   "quoi": "compagnie aérienne"
+  },
+  {
+   "mot": "Brussels Airport",
+   "langues": [
+    "en",
+    "nl",
+    "de"
+   ],
+   "quoi": "aéroport"
+  },
+  {
+   "mot": "Tihange",
+   "langues": [
+    "*"
+   ],
+   "quoi": "centrale nucléaire"
+  },
+  {
+   "mot": "Euroclear",
+   "langues": [
+    "*"
+   ],
+   "quoi": "dépositaire de titres établi à Bruxelles"
+  },
+  {
+   "mot": "Belfius",
+   "langues": [
+    "*"
+   ],
+   "quoi": "banque publique"
+  },
+  {
+   "mot": "Umicore",
+   "langues": [
+    "*"
+   ],
+   "quoi": "entreprise"
+  },
+  {
+   "mot": "Wallonia",
+   "langues": [
+    "en"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Vallonia",
+   "langues": [
+    "it",
+    "fi"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Валлония",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Валонія",
+   "langues": [
+    "uk"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Vlaanderen",
+   "langues": [
+    "nl",
+    "af"
+   ],
+   "quoi": "région flamande"
+  },
+  {
+   "mot": "Vlaamse regering",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "gouvernement flamand"
+  },
+  {
+   "mot": "Région wallonne",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "région"
+  },
+  {
+   "mot": "Flandre-Orientale",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Brabant wallon",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "province"
+  },
+  {
+   "mot": "Ostbelgien",
+   "langues": [
+    "de"
+   ],
+   "quoi": "communauté germanophone"
   }
  ],
  "metonymes": [

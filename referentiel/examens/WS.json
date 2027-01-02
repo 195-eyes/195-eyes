@@ -1,47 +1,236 @@
-{"code": "WS", "titres": [
-  {"t": "Samoa calls snap election after budget defeat", "l": "en", "r": "oui"},
-  {"t": "Apia declares water emergency as dry season bites", "l": "en", "r": "oui"},
-  {"t": "Fono passes land court reform after marathon sitting in Apia", "l": "en", "r": "oui"},
-  {"t": "Upolu power cuts to continue, utility warns", "l": "en", "r": "oui"},
-  {"t": "Savai'i villages cut off after landslides", "l": "en", "r": "oui"},
-  {"t": "Apia seeks Chinese loan talks as debt repayments loom", "l": "en", "r": "oui"},
-  {"t": "New Zealand court ruling reopens citizenship debate for Samoans", "l": "en", "r": "oui"},
-  {"t": "Dengue death toll rises in Samoa, schools on alert", "l": "en", "r": "oui"},
-  {"t": "Ua pasia e le Palemene le tala faatatau o le tupe a le malo", "l": "sm", "r": "oui"},
-  {"t": "Lapataiga a le Matagaluega o le Soifua Maloloina i le fiva dengue", "l": "sm", "r": "oui"},
-  {"t": "Ua siitia le tau o le eletise i Apia", "l": "sm", "r": "oui"},
-  {"t": "Samoa : les autorités alertent sur la montée des eaux", "l": "fr", "r": "oui"},
-  {"t": "Aux Samoa, le gouvernement interdit les réunions sur fond de crise politique", "l": "fr", "r": "oui"},
-  {"t": "Apia: Neue Regierung nach Machtkampf vereidigt", "l": "de", "r": "oui"},
-  {"t": "Apia pide en la ONU más fondos frente al cambio climático", "l": "es", "r": "oui"},
-  {"t": "萨摩亚总理表示将深化对华合作", "l": "zh", "r": "oui"},
-  {"t": "サモア、太平洋諸島首脳会議で海洋保護区を提案", "l": "ja", "r": "oui"},
-  {"t": "Самоа ввело режим чрезвычайной ситуации из-за эпидемии денге", "l": "ru", "r": "oui"},
-  {"t": "ساموا تطالب بإنصاف مناخي للدول الجزرية", "l": "ar", "r": "oui"},
-  {"t": "Samoa enfrenta crise energética e pede ajuda à Austrália", "l": "pt", "r": "oui"},
-  {"t": "사모아, 관측 사상 최악의 가뭄에 비상사태 선포", "l": "ko", "r": "oui"},
-  {"t": "Apia harbour oil leak from grounded navy ship worries fishing communities", "l": "en", "r": "oui"},
-  {"t": "Manu Samoa edge Tonga in bruising Test", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Teuila Festival brings dancers to the streets of Apia", "l": "en", "r": "a_part", "p": "culture"},
-  {"t": "Samoa : nager dans la fosse de To Sua, le voyage d'une vie", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "Ua manumalo le au lakapi a Samoa i le taaloga faauo", "l": "sm", "r": "a_part", "p": "sport"},
-  {"t": "Samoa: Palusami und Umu – so kocht man auf den Inseln", "l": "de", "r": "a_part", "p": "cuisine"},
-  {"t": "Pig wanders into Apia bank, delighting customers", "l": "en", "r": "a_part", "p": "fait divers"},
-  {"t": "American Samoa cannery workers win pay rise", "l": "en", "r": "non", "p": "Samoa américaines, territoire distinct"},
-  {"t": "Pago Pago harbour upgrade funded by Washington", "l": "en", "r": "non", "p": "capitale des Samoa américaines"},
-  {"t": "Aux Samoa américaines, la Garde côtière saisit un navire", "l": "fr", "r": "non", "p": "territoire distinct"},
-  {"t": "Girl Scout Samoas cookies are back on sale", "l": "en", "r": "non", "p": "biscuits"},
-  {"t": "Samoa, California, residents oppose offshore wind terminal", "l": "en", "r": "non", "p": "localité de Californie"},
-  {"t": "Σάμος: νέα πυρκαγιά κοντά σε χωριά του νησιού", "l": "el", "r": "non", "p": "Samos, île grecque"},
-  {"t": "Somalia drought pushes families to the brink", "l": "en", "r": "non", "p": "Somalie"},
-  {"t": "Samosa stall wins best street food award in Leicester", "l": "en", "r": "non", "p": "beignet"},
-  {"t": "Самоед Буран стал самой популярной собакой сибирского форума", "l": "ru", "r": "non", "p": "chien samoyède"},
-  {"t": "Apía, en Risaralda, celebra la cosecha cafetera", "l": "es", "r": "non", "p": "ville de Colombie"},
-  {"t": "Via Appia, riaprono i cantieri nel tratto di Terracina", "l": "it", "r": "non", "p": "voie romaine"},
-  {"t": "Samoa, l'acquapark della Riviera apre con nuovi scivoli", "l": "it", "r": "non", "p": "enseigne de parc aquatique"},
-  {"t": "沖縄の離島で「サモア風」露天風呂が人気", "l": "ja", "r": "non", "p": "établissement de style au Japon"},
-  {"t": "Samoa Bar and Grill in Leeds loses its late licence", "l": "en", "r": "non", "p": "enseigne d'un bar anglais"},
-  {"t": "Samba e samoa: bloco de Olinda escolhe tema do carnaval", "l": "pt", "r": "non", "p": "nom d'un thème de carnaval"},
-  {"t": "Somalische Gemeinde in Hamburg eröffnet Kulturzentrum", "l": "de", "r": "non", "p": "Somalie"},
-  {"t": "索马里海域再现海盗劫持事件", "l": "zh", "r": "non", "p": "索马里 (Somalie), nom voisin"}
-]}
+{
+ "code": "WS",
+ "titres": [
+  {
+   "t": "Samoa prime minister calls early election after budget defeat",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Apia court jails former officials over land fraud",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Samoan government declares emergency over power outages",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Measles vaccination drive expands across Upolu and Savai'i",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Apia harbour expansion raises debt worries",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Samoan seasonal workers boost remittances to record high",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Navy ship sinking off Upolu: Samoa demands compensation",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Les Samoa demandent réparation après le naufrage d'un navire militaire",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "À Apia, la crise de l'électricité paralyse les commerces",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Samoa declara el estado de emergencia por una epidemia de dengue",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "El Gobierno de Samoa refuerza sus lazos con Pekín",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Samoa: Regierungschefin verliert Mehrheit im Parlament",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "萨摩亚与中国签署发展合作规划",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "阿皮亚停电危机持续，政府紧急租用发电机",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "サモア、太平洋諸国で気候対策の強化を訴え",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Samoa decreta emergência sanitária após surto de dengue",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Самоа вводит чрезвычайное положение из-за нехватки электроэнергии",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "사모아, 해양보호구역 대폭 확대 선언",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "ساموا تعلن حالة الطوارئ بسبب أزمة الكهرباء",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Samoa, sciolto il Parlamento: il Paese torna alle urne",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "New Zealand apologises to Samoa over colonial-era abuses",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "American Samoa governor seeks more federal health funding",
+   "l": "en",
+   "r": "non",
+   "p": "les Samoa américaines, territoire distinct"
+  },
+  {
+   "t": "Samoa Americana: Washington revisa la situación de la ciudadanía de sus habitantes",
+   "l": "es",
+   "r": "non",
+   "p": "les Samoa américaines"
+  },
+  {
+   "t": "Girl Scouts warn of Samoas cookie shortage",
+   "l": "en",
+   "r": "non",
+   "p": "un biscuit"
+  },
+  {
+   "t": "Cão samoiedo vira atração em parque de Curitiba",
+   "l": "pt",
+   "r": "non",
+   "p": "une race de chien"
+  },
+  {
+   "t": "Le samoyède, ce chien blanc qui séduit les familles",
+   "l": "fr",
+   "r": "non",
+   "p": "une race de chien"
+  },
+  {
+   "t": "Via Appia, al via i restauri del tratto romano",
+   "l": "it",
+   "r": "non",
+   "p": "la voie Appienne"
+  },
+  {
+   "t": "APIA Leichhardt sign new coach ahead of season",
+   "l": "en",
+   "r": "non",
+   "p": "un club de football australien"
+  },
+  {
+   "t": "Apia insurance customers hit by premium rises in Queensland",
+   "l": "en",
+   "r": "non",
+   "p": "un assureur australien"
+  },
+  {
+   "t": "Σάμος: νέα ακτοπλοϊκή σύνδεση με τον Πειραιά",
+   "l": "el",
+   "r": "non",
+   "p": "l'île grecque de Samos"
+  },
+  {
+   "t": "Somalia pide ayuda internacional ante la sequía",
+   "l": "es",
+   "r": "non",
+   "p": "pays au nom proche"
+  },
+  {
+   "t": "Samosas zum Selbermachen: Das Rezept für die knusprigen Teigtaschen",
+   "l": "de",
+   "r": "non",
+   "p": "un plat"
+  },
+  {
+   "t": "Samoa, California, residents fight plan for offshore wind terminal",
+   "l": "en",
+   "r": "non",
+   "p": "la localité californienne"
+  },
+  {
+   "t": "Samos : les migrants transférés vers un nouveau centre",
+   "l": "fr",
+   "r": "non",
+   "p": "l'île grecque"
+  },
+  {
+   "t": "Auckland council candidate of Samoan heritage pledges cheaper buses",
+   "l": "en",
+   "r": "non",
+   "p": "sujet néo-zélandais"
+  },
+  {
+   "t": "Самосвал перевернулся на трассе под Тверью, движение затруднено",
+   "l": "ru",
+   "r": "non",
+   "p": "mot ressemblant"
+  },
+  {
+   "t": "サモエド犬と触れ合えるカフェ、大阪にオープン",
+   "l": "ja",
+   "r": "non",
+   "p": "une race de chien"
+  },
+  {
+   "t": "Manu Samoa edge Tonga in thrilling rugby clash",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Teuila Festival draws visitors to Apia with dance and song",
+   "l": "en",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Samoa : plages secrètes et fales au bord du lagon",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "El umu, la cocina en horno de piedras que reúne a las familias de Samoa",
+   "l": "es",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "サモア代表、ラグビーW杯に向け合宿を公開",
+   "l": "ja",
+   "r": "a_part",
+   "p": "sport"
+  }
+ ]
+}

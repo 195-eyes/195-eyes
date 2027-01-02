@@ -1,242 +1,44 @@
-{
- "code": "BE",
- "titres": [
-  {
-   "t": "La Belgique repousse encore la sortie du nucléaire",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "België verhoogt het defensiebudget fors",
-   "l": "nl",
-   "r": "oui"
-  },
-  {
-   "t": "Belgien führt Kontrollen an seinen Grenzen wieder ein",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Belgium freezes welfare indexation to plug budget hole",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Grève nationale : les trains à l'arrêt en Wallonie et à Bruxelles",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Vlaamse regering schrapt subsidies voor lokale omroepen",
-   "l": "nl",
-   "r": "oui"
-  },
-  {
-   "t": "Antwerpse haven onderschept recordlading cocaïne",
-   "l": "nl",
-   "r": "oui"
-  },
-  {
-   "t": "Liège : un incendie dans une usine chimique pousse des riverains à évacuer",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Bélgica investiga una red de espionaje en su servicio de inteligencia",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Belgio, il governo cade sulla riforma delle pensioni",
-   "l": "it",
-   "r": "oui"
-  },
-  {
-   "t": "Ook in Gent geldt voortaan een strengere lage-emissiezone",
-   "l": "nl",
-   "r": "oui"
-  },
-  {
-   "t": "La Région wallonne débloque des aides après les inondations de la Vesdre",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Lüttich und Aachen planen gemeinsame Bahnstrecke",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "Flanders moves to ban phones in all classrooms",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "بلجيكا تعتقل مشتبهاً بهم في التخطيط لهجوم إرهابي",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "Bélgica aprova semana de quatro dias para funcionários públicos",
-   "l": "pt",
-   "r": "oui"
-  },
-  {
-   "t": "De koning ontvangt de informateur op het paleis in Laken",
-   "l": "nl",
-   "r": "oui"
-  },
-  {
-   "t": "Le parquet fédéral ouvre une enquête sur un marché public de l'armée",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "В Антверпене докеры объявили забастовку",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Belgian brewer AB InBev to cut hundreds of jobs in Leuven",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "比利时政府宣布收紧庇护政策",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "België klopt Frankrijk en staat in de halve finale hockey",
-   "l": "nl",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "La frite belge candidate au patrimoine de l'humanité",
-   "l": "fr",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Weekend in Bruges: the Belgian gem beyond the crowds",
-   "l": "en",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Belgischer Radprofi gewinnt die Etappe im Sprint",
-   "l": "de",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Il fumetto belga in mostra a Milano",
-   "l": "it",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Namur : un chat coincé trois jours dans un mur secouru par les pompiers",
-   "l": "fr",
-   "r": "a_part",
-   "p": "fait divers local"
-  },
-  {
-   "t": "Brussels unveils new rules for artificial intelligence across the bloc",
-   "l": "en",
-   "r": "non",
-   "p": "Bruxelles désigne l'Union européenne"
-  },
-  {
-   "t": "Bruxelles menace Budapest de geler des milliards d'euros",
-   "l": "fr",
-   "r": "non",
-   "p": "Bruxelles désigne la Commission"
-  },
-  {
-   "t": "Brüssel legt neues Sanktionspaket gegen Moskau vor",
-   "l": "de",
-   "r": "non",
-   "p": "Bruxelles désigne l'UE"
-  },
-  {
-   "t": "Bruselas rebaja la previsión de crecimiento de España",
-   "l": "es",
-   "r": "non",
-   "p": "Bruxelles désigne la Commission"
-  },
-  {
-   "t": "Bruxelles boccia la manovra, Roma ha un mese per rispondere",
-   "l": "it",
-   "r": "non",
-   "p": "Bruxelles désigne la Commission"
-  },
-  {
-   "t": "NATO ministers meet in Brussels to discuss Ukraine aid",
-   "l": "en",
-   "r": "non",
-   "p": "la ville n'est que le lieu d'une réunion"
-  },
-  {
-   "t": "Belgian Malinois helps police sniff out drugs in Texas",
-   "l": "en",
-   "r": "non",
-   "p": "race de chien"
-  },
-  {
-   "t": "Nos choux de Bruxelles au lard, la recette qui réconcilie",
-   "l": "fr",
-   "r": "non",
-   "p": "plat"
-  },
-  {
-   "t": "Belgravia townhouse sells for record price",
-   "l": "en",
-   "r": "non",
-   "p": "quartier de Londres"
-  },
-  {
-   "t": "Bélgica, a gata que comanda uma livraria em Curitiba",
-   "l": "pt",
-   "r": "non",
-   "p": "nom d'un animal"
-  },
-  {
-   "t": "Belgrade protests swell as students march on parliament",
-   "l": "en",
-   "r": "non",
-   "p": "Belgrade, nom voisin"
-  },
-  {
-   "t": "Белгородская область сообщает о новых обстрелах",
-   "l": "ru",
-   "r": "non",
-   "p": "Belgorod, nom voisin"
-  },
-  {
-   "t": "Belgian chocolate ice cream recalled across Australia over undeclared nuts",
-   "l": "en",
-   "r": "non",
-   "p": "parfum de glace, rappel australien"
-  },
-  {
-   "t": "Nieuw België: dorp in Wisconsin viert zijn wortels met een kermis",
-   "l": "nl",
-   "r": "non",
-   "p": "village des États-Unis"
-  },
-  {
-   "t": "Muere atropellado en la calle Bélgica de Guayaquil",
-   "l": "es",
-   "r": "non",
-   "p": "nom de rue ailleurs"
-  },
-  {
-   "t": "Belgisches Viertel in Köln wird zur Fußgängerzone",
-   "l": "de",
-   "r": "non",
-   "p": "quartier de Cologne"
-  }
- ]
-}
+{"code": "BE", "titres": [
+  {"t": "La Belgique peine toujours à former un gouvernement", "l": "fr", "r": "oui"},
+  {"t": "Belgische regering schrapt fiscaal voordeel voor bedrijfswagens", "l": "nl", "r": "oui"},
+  {"t": "Belgien verlängert Laufzeit von zwei Atomreaktoren", "l": "de", "r": "oui"},
+  {"t": "Belgian unions call nationwide strike over pension reform", "l": "en", "r": "oui"},
+  {"t": "Bélgica endurece las normas de asilo", "l": "es", "r": "oui"},
+  {"t": "Anvers devient la principale porte d'entrée de la cocaïne, alertent les douanes", "l": "fr", "r": "oui"},
+  {"t": "Vlaanderen wil strengere regels voor varkenshouders", "l": "nl", "r": "oui"},
+  {"t": "Lüttich: Hochwasserschutz nach der Flut noch immer lückenhaft", "l": "de", "r": "oui"},
+  {"t": "Flanders government unveils plan to curb nitrogen emissions", "l": "en", "r": "oui"},
+  {"t": "Charleroi, sciopero dei controllori: voli cancellati", "l": "it", "r": "oui"},
+  {"t": "La Wallonie cherche des milliards pour réduire sa dette", "l": "fr", "r": "oui"},
+  {"t": "Antwerp port strike leaves hundreds of containers stranded", "l": "en", "r": "oui"},
+  {"t": "Los belgas pagarán más por la electricidad este invierno", "l": "es", "r": "oui"},
+  {"t": "Justiça belga abre inquérito sobre corrupção no Parlamento Europeu", "l": "pt", "r": "oui"},
+  {"t": "بلجيكا تعلن تعزيز الأمن بعد هجوم مسلح", "l": "ar", "r": "oui"},
+  {"t": "比利时央行下调今年经济增长预期", "l": "zh", "r": "oui"},
+  {"t": "В Антверпене полиция изъяла тонны кокаина", "l": "ru", "r": "oui"},
+  {"t": "Flämische Nationalisten fordern mehr Autonomie", "l": "de", "r": "oui"},
+  {"t": "Leuven researchers announce advance in chip manufacturing", "l": "en", "r": "oui"},
+  {"t": "Belgia: rząd zapowiada podniesienie wydatków na obronność", "l": "pl", "r": "oui"},
+  {"t": "La Sûreté de l'État belge met en garde contre l'espionnage", "l": "fr", "r": "oui"},
+  {"t": "Bruxelles propose de nouvelles règles sur le plastique pour les Vingt-Sept", "l": "fr", "r": "non", "p": "Bruxelles désigne l'Union européenne"},
+  {"t": "Brussels warns Hungary over frozen EU funds", "l": "en", "r": "non", "p": "Bruxelles désigne l'Union européenne"},
+  {"t": "Why Brussels sprouts cost more in Canada this winter", "l": "en", "r": "non", "p": "chou de Bruxelles"},
+  {"t": "El pastor belga, el perro preferido de la policía de Chile", "l": "es", "r": "non", "p": "race de chien"},
+  {"t": "Belgische Waffeln: Café in Hamburg stellt neues Rezept vor", "l": "de", "r": "non", "p": "plat, café allemand"},
+  {"t": "Le prix du liège flambe, les vignerons portugais s'inquiètent", "l": "fr", "r": "non", "p": "liège, le matériau"},
+  {"t": "Belgium, Wisconsin, votes on new water tower", "l": "en", "r": "non", "p": "village du Wisconsin"},
+  {"t": "Београд уводи нове аутобуске линије", "l": "sr", "r": "non", "p": "Belgrade, nom voisin"},
+  {"t": "В Белгороде отключили свет после удара", "l": "ru", "r": "non", "p": "Belgorod, nom voisin"},
+  {"t": "Belgio, il cavallo di razza da tiro che conquista la fiera di Verona", "l": "it", "r": "non", "p": "cheval nommé Belgio"},
+  {"t": "Avenida Bélgica será interditada para obras em Porto Alegre", "l": "pt", "r": "non", "p": "nom d'avenue au Brésil"},
+  {"t": "Waterloo council approves new cycle lanes near the university", "l": "en", "r": "non", "p": "Waterloo en Ontario"},
+  {"t": "Bélgica, la calle de Montevideo que estrena luces", "l": "es", "r": "non", "p": "nom de rue"},
+  {"t": "NATO-Gipfel in Brüssel: Deutschland sagt Ukraine neue Flugabwehr zu", "l": "de", "r": "non", "p": "lieu d'un sommet, sujet allemand"},
+  {"t": "Belga, le chat star d'une librairie de Montréal, a disparu", "l": "fr", "r": "non", "p": "nom d'un chat au Canada"},
+  {"t": "Nederlandse snackbar wint prijs voor de lekkerste Belgische frieten", "l": "nl", "r": "non", "p": "friterie néerlandaise, un plat"},
+  {"t": "Belgian cyclist takes solo victory in Italian classic", "l": "en", "r": "a_part", "p": "sport"},
+  {"t": "Week-end à Bruges : nos adresses au bord des canaux", "l": "fr", "r": "a_part", "p": "voyage"},
+  {"t": "Brüsseler Comicmuseum zeigt neue Ausstellung", "l": "de", "r": "a_part", "p": "culture"},
+  {"t": "Bélgica golea y se clasifica para la Eurocopa", "l": "es", "r": "a_part", "p": "sport"},
+  {"t": "Ardenne belghe, turista ritrovato dopo una notte nei boschi", "l": "it", "r": "a_part", "p": "fait divers sans portée"}
+]}

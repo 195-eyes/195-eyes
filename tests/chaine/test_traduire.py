@@ -31,7 +31,7 @@ class Faux(traduire.Modele):
             self.vus.append((a["titre"], vers))
         return self.reponses.get(vers, "")
 
-    def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+    def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
         return (self.votes.get(pays, 0.0), self.cotes.get(pays, 0.0)) if self.votes.get(pays) is not None or pays in self.cotes else None
 
     def exposer(self, a, _, case):
@@ -144,7 +144,7 @@ class Traduire(unittest.TestCase):
     def test_le_petit_suffit_quand_le_second_juge_est_tres_sur(self):
         """Le second juge et le petit sont sûrs : le titre compte déjà, et le grand dit s'il se montre. Le petit dit non : personne d'autre n'est interrogé."""
         class M(Faux):
-            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
                 lus.append((pays, {juge3.CONSIGNE: "large", juge3.RETENUE: "retenue", juge3.COIN: "coin"}[consigne]))
                 return super().voter(a, pays, case)
         oui = [("PT", "retenue")]
@@ -153,6 +153,20 @@ class Traduire(unittest.TestCase):
                 lus = []
                 r, = self.verser(M(BON, votes={"PT": grand}), Faux(BON, votes={"PT": petit}), [ARTICLE | {"pour": ["PT"], "net": ["PT"] if net else []}])
                 self.assertEqual((r["v"]["PT"], lus, bool(r["t"])), (v, demande, v == juge3.MONTRE))
+
+    def test_le_second_juge_hesite(self):
+        """Le grand, sûr à 98 sur 100, fait compter le titre, sans qu'il se montre. Dans un pays surveillé, il lui faut plus."""
+        for grand, haut, v in ((.98, 0, juge3.COMPTE), (1.0, 0, juge3.COMPTE), (.97, 0, .97), (.98, 1, .98), (.995, 1, juge3.COMPTE)):
+            with self.subTest(f"{grand} {haut}"):
+                r, = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": .5}), [ARTICLE | {"pour": ["PT"]} | ({"haut": ["PT"]} if haut else {})])
+                self.assertEqual((r["v"], r["t"]), ({"PT": v}, {}))
+
+    def test_le_petit_seul_contre_un_second_juge_certain(self):
+        """Le grand tranche, et le titre compte sans jamais se montrer. Un pays surveillé garde la règle la plus dure."""
+        for grand, haut, v in ((.9, 0, juge3.COMPTE), (1.0, 0, juge3.COMPTE), (.89, 0, .89), (None, 0, None), (1.0, 1, 0.0)):
+            with self.subTest(f"{grand} {haut}"):
+                r = self.verser(Faux(BON, votes={"PT": grand}), Faux(BON, votes={"PT": .1}), [ARTICLE | {"pour": ["PT"], "net": ["PT"], "certain": ["PT"]} | ({"haut": ["PT"]} if haut else {})])
+                self.assertEqual((r[0].get("v", {}).get("PT"), r[0]["t"]), (v, {}))
 
     def test_un_titre_deja_sur_pour_un_pays_se_traduit_sans_attendre_l_autre(self):
         r, = self.verser(Faux(BON, votes={"PT": None}), Faux(BON, votes={"PT": .95}), [ARTICLE | {"pour": ["PT"], "net": ["PT"], "sur": 1}])
@@ -173,7 +187,7 @@ class Traduire(unittest.TestCase):
         self.assertEqual((r["e"], r.get("v"), r["t"]), ({"PT": .6}, None, {}))
         lus = []
         class M(Faux):
-            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
                 lus.append(pays)
                 return super().voter(a, pays, case)
         r, = self.verser(Faux(BON, votes={"PT": .999}), M(BON, votes={"PT": .1}), [a | {"petit": r["e"]}])
@@ -226,7 +240,7 @@ class Traduire(unittest.TestCase):
     def test_une_seule_case_pour_une_lettre(self):
         """Chaque case relit la consigne pour elle : les votes n'en prennent qu'une, la traduction les prend toutes."""
         class M(Faux):
-            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
                 cases.add(case)
                 return super().voter(a, pays, case, consigne)
 
@@ -242,11 +256,44 @@ class Traduire(unittest.TestCase):
         self.verser(M(BON, duree=.005, votes={"PT": 1.0}), M(BON, duree=.005, votes={"PT": 1.0}), articles)
         self.assertEqual((cases, autres), ({0}, {0, 1, 2, 3}))
 
-    def test_les_questions_d_un_meme_pays_se_suivent(self):
-        x = [(n, {}, p) for n, p in enumerate(["FR", "DE", "FR", "ES", "DE"])]
-        self.assertEqual([[(n, *p) for n, _, p in s] for s in traduire.par_pays(x)], [[(0, "FR"), (2, "FR")], [(1, "DE"), (4, "DE")], [(3, "ES")]])
-        loin = [(n, {}, "FR" if n in (0, traduire.FENETRE) else "DE") for n in range(traduire.FENETRE + 1)]
-        self.assertEqual([len(s) for s in traduire.par_pays(loin)], [1, traduire.FENETRE - 1, 1])  # les plus utiles restent devant
+    def test_une_consigne_lue_se_reprend(self):
+        """La première machine la lit et la garde ; les suivantes la reprennent. Un fichier abîmé se relit."""
+        appels = []
+        with tempfile.TemporaryDirectory() as d:
+            m = traduire.Modele.__new__(traduire.Modele)
+            m.consignes, sain = pathlib.Path(d), True
+
+            def poster(ou, corps):
+                appels.append(ou)
+                if "save" in ou:
+                    (m.consignes / corps["filename"]).write_bytes(b"x")
+                return {"ok": 1} if "restore" not in ou or sain else {}
+            m._poster, m._demander = poster, lambda case, texte, **_: appels.append(f"lire {case} {texte}") or {"message": {}}
+            m.preparer("Une consigne", [0, 1])
+            self.assertEqual(appels, ["lire 0 Une consigne", "/slots/0?action=save", "/slots/1?action=restore"])
+            self.assertEqual([x.suffix for x in m.consignes.iterdir()], [".bin"])  # jamais une moitié de fichier
+            appels.clear()
+            sain = False
+            m.preparer("Une consigne", [0])
+            self.assertEqual(appels, ["/slots/0?action=restore", "lire 0 Une consigne", "/slots/0?action=save"])
+            appels.clear()
+            sain = True
+            m.tout_preparer(("Une consigne", "Une autre"), time.time() + 9)
+            self.assertEqual(appels, ["lire 0 Une autre", "/slots/0?action=save"])
+            sain, m.fin = False, time.time() - 1  # trop tard n'est pas abîmé
+            appels.clear()
+            m.preparer("Une consigne", [0])
+            self.assertEqual(len([*m.consignes.iterdir()]), 2)
+            m.consignes = None
+            appels.clear()
+            m.preparer("Une consigne", [0])
+            self.assertEqual(appels, [])
+
+    def test_les_pieges_presents_seulement(self):
+        """Un piège dont le mot n'est pas dans le titre ne fait que ralentir le modèle."""
+        self.assertIn("Known traps (in French): Georgia", juge3.demande("GE", "en", "Georgia lawmakers approve a map"))
+        self.assertNotIn("Known traps", juge3.demande("GE", "de", "Tiflis verschiebt die Reform"))
+        self.assertIn("Known traps", juge3.demande("GE", "de", "Tiflis verschiebt die Reform", tous=True))
 
     def test_chaque_titre_une_seule_fois(self):
         grand = Faux(BON)
@@ -277,7 +324,7 @@ class Traduire(unittest.TestCase):
 
     def test_a_part_demande_aussi_l_accord_du_grand(self):
         class M(Faux):
-            def voter(self, a, pays, case, consigne=juge3.CONSIGNE):
+            def voter(self, a, pays, case, consigne=juge3.CONSIGNE, tous=False):
                 posees.append(consigne)
                 return super().voter(a, pays, case)
         for sur, traduit in ((.9, True), (.89, False)):

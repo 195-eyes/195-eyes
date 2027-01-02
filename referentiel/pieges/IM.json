@@ -127,6 +127,85 @@
     "en"
    ],
    "quoi": "nom en mannois"
+  },
+  {
+   "mot": "Laxey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village et sa grande roue"
+  },
+  {
+   "mot": "Port Erin",
+   "langues": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "quoi": "port"
+  },
+  {
+   "mot": "Ballasalla",
+   "langues": [
+    "en"
+   ],
+   "quoi": "village"
+  },
+  {
+   "mot": "Jurby",
+   "langues": [
+    "en"
+   ],
+   "quoi": "paroisse et prison"
+  },
+  {
+   "mot": "Calf of Man",
+   "langues": [
+    "en"
+   ],
+   "quoi": "îlot"
+  },
+  {
+   "mot": "Snaefell Mountain Course",
+   "langues": [
+    "en"
+   ],
+   "quoi": "circuit"
+  },
+  {
+   "mot": "Lord of Mann",
+   "langues": [
+    "en"
+   ],
+   "quoi": "titre du souverain"
+  },
+  {
+   "mot": "Manx Care",
+   "langues": [
+    "en"
+   ],
+   "quoi": "service de santé"
+  },
+  {
+   "mot": "Manx Utilities",
+   "langues": [
+    "en"
+   ],
+   "quoi": "eau et électricité"
+  },
+  {
+   "mot": "Manx Gas",
+   "langues": [
+    "en"
+   ],
+   "quoi": "gaz"
+  },
+  {
+   "mot": "تينوالد",
+   "langues": [
+    "ar"
+   ],
+   "quoi": "parlement"
   }
  ],
  "metonymes": [
@@ -273,6 +352,26 @@
     "首席部长",
     "马恩岛",
     "道格拉斯"
+   ]
+  },
+  {
+   "mot": "جزیره من",
+   "langues": [
+    "fa"
+   ],
+   "sens": "« mon île »",
+   "ecarte_si": [
+    "ترانه",
+    "آهنگ",
+    "رمان",
+    "سریال",
+    "خانه",
+    "عشق"
+   ],
+   "garde_si": [
+    "بریتانیا",
+    "دوگلاس",
+    "انگلیس"
    ]
   }
  ],

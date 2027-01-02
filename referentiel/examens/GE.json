@@ -1,45 +1,236 @@
-{"code": "GE", "titres": [
-  {"t": "Tbilisi parliament passes disputed media law", "l": "en", "r": "oui"},
-  {"t": "Georgia's central bank holds rates as lari steadies", "l": "en", "r": "oui"},
-  {"t": "Thousands rally in Tbilisi for seventh night over suspended EU talks", "l": "en", "r": "oui"},
-  {"t": "Anaklia deep-sea port project gets new Chinese bidder", "l": "en", "r": "oui"},
-  {"t": "თბილისში ოპოზიციის ლიდერები დააკავეს", "l": "ka", "r": "oui"},
-  {"t": "ბათუმში ძლიერმა წვიმამ ქუჩები დატბორა", "l": "ka", "r": "oui"},
-  {"t": "მთავრობა პენსიების ზრდას აანონსებს", "l": "ka", "r": "oui"},
-  {"t": "Власти Грузии ужесточают правила выдачи видов на жительство", "l": "ru", "r": "oui"},
-  {"t": "В Тбилиси суд арестовал участников протестов", "l": "ru", "r": "oui"},
-  {"t": "Georgien: Regierungspartei will größte Oppositionsparteien verbieten", "l": "de", "r": "oui"},
-  {"t": "EU setzt Visafreiheit für georgische Diplomaten aus", "l": "de", "r": "oui"},
-  {"t": "La Géorgie s'éloigne un peu plus de l'Union européenne", "l": "fr", "r": "oui"},
-  {"t": "À Tbilissi, la présidence promulgue une loi sur les agents étrangers", "l": "fr", "r": "oui"},
-  {"t": "Gürcistan sınır kapısında tır kuyruğu kilometreleri buldu", "l": "tr", "r": "oui"},
-  {"t": "Bakı və Tbilisi qaz tranzitinə dair yeni saziş imzalayıb", "l": "az", "r": "oui"},
-  {"t": "Վրաստանը բարձրացնում է Լարսի անցակետի թողունակությունը", "l": "hy", "r": "oui"},
-  {"t": "Γεωργία: μαζικές διαδηλώσεις για τον νόμο περί ξένων πρακτόρων", "l": "el", "r": "oui"},
-  {"t": "El Gobierno georgiano reprime las protestas a las puertas del Parlamento", "l": "es", "r": "oui"},
-  {"t": "Gruzja: opozycja bojkotuje nowy parlament", "l": "pl", "r": "oui"},
-  {"t": "Грузія викликала посла України через санкційні списки", "l": "uk", "r": "oui"},
-  {"t": "Kutaisi airport traffic surges as low-cost carriers expand", "l": "en", "r": "oui"},
-  {"t": "Georgia stun Portugal to reach last sixteen of the championship", "l": "en", "r": "a_part", "p": "sport, l'équipe de Géorgie"},
-  {"t": "Rugby : les Lelos géorgiens dominent la Roumanie à Bucarest", "l": "fr", "r": "a_part", "p": "sport"},
-  {"t": "Weinreise durch Kachetien: Wo der Wein in Tonkrügen reift", "l": "de", "r": "a_part", "p": "voyage"},
-  {"t": "Khachapuri e vino in anfora, la tavola georgiana sbarca a Milano", "l": "it", "r": "a_part", "p": "cuisine"},
-  {"t": "Грузинские танцоры выступят с гастролями в Алма-Ате", "l": "ru", "r": "a_part", "p": "culture"},
-  {"t": "Trekking w Swanetii: dziesięć dni wśród kamiennych wież", "l": "pl", "r": "a_part", "p": "voyage"},
-  {"t": "Georgia lawmakers approve new district map", "l": "en", "r": "non", "p": "l'État américain"},
-  {"t": "Atlanta jury convicts two in Georgia election case", "l": "en", "r": "non", "p": "l'État américain"},
-  {"t": "Georgia ejecuta a un preso condenado por un doble asesinato", "l": "es", "r": "non", "p": "l'État américain"},
-  {"t": "Géorgie : un ouragan prive d'électricité des milliers de foyers à Savannah", "l": "fr", "r": "non", "p": "l'État américain"},
-  {"t": "Hyundai-Werk in Georgia: Razzia sorgt für Ärger", "l": "de", "r": "non", "p": "l'État américain"},
-  {"t": "Geórgia certifica vitória nas eleições para o Senado dos EUA", "l": "pt", "r": "non", "p": "l'État américain"},
-  {"t": "조지아주 현대차 공장 증설 착수", "l": "ko", "r": "non", "p": "l'État américain"},
-  {"t": "South Georgia penguin colonies hit by bird flu", "l": "en", "r": "non", "p": "île de l'Atlantique Sud"},
-  {"t": "Georgia, 24, crowned young baker of the year in Hull", "l": "en", "r": "non", "p": "prénom"},
-  {"t": "Georgia annuncia il nuovo album e il tour nei palazzetti", "l": "it", "r": "non", "p": "prénom d'une chanteuse"},
-  {"t": "Georgian townhouse in Bath sells above asking price", "l": "en", "r": "non", "p": "style architectural anglais"},
-  {"t": "Strait of Georgia ferry sailings cancelled by high winds", "l": "en", "r": "non", "p": "détroit canadien"},
-  {"t": "Georgia Tech researchers unveil cockroach-inspired robot", "l": "en", "r": "non", "p": "université américaine"},
-  {"t": "La Georgia, la fuente que se usa en todos los menús del barrio", "l": "es", "r": "non", "p": "police de caractères"},
-  {"t": "ジョージアの缶コーヒー、新味を全国発売", "l": "ja", "r": "non", "p": "marque de café japonaise"},
-  {"t": "佐治亚理工学院发布新型电池研究成果", "l": "zh", "r": "non", "p": "université américaine"}
-]}
+{
+ "code": "GE",
+ "titres": [
+  {
+   "t": "Tbilisi parliament passes disputed media law",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "В Тбилиси полиция разогнала протестующих у здания парламента",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Gürcistan sınır kapısında tır kuyruğu kilometrelerce uzadı",
+   "l": "tr",
+   "r": "oui"
+  },
+  {
+   "t": "Վրաստանը բարձրացրել է տարանցման սակագները հայկական բեռների համար",
+   "l": "hy",
+   "r": "oui"
+  },
+  {
+   "t": "Gürcüstan hökuməti Bakı ilə yeni enerji sazişi imzalayıb",
+   "l": "az",
+   "r": "oui"
+  },
+  {
+   "t": "EU legt Beitrittsprozess Georgiens auf Eis",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "La Géorgie interdit les financements étrangers aux partis",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Грузія викликала посла України через санкції",
+   "l": "uk",
+   "r": "oui"
+  },
+  {
+   "t": "Georgian court jails opposition leaders ahead of local vote",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Tiflis lässt Demonstranten zu hohen Geldstrafen verurteilen",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Batumi deep-sea port project handed to Chinese-led consortium",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Кахетия: фермеры теряют урожай винограда из-за града",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Gruzja wycofuje się z rozmów o członkostwie w Unii",
+   "l": "pl",
+   "r": "oui"
+  },
+  {
+   "t": "Georgia deporta a periodistas extranjeros tras las protestas en Tiflis",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "جورجيا تشدد شروط الإقامة للأجانب",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "گرجستان ورود مسافران ایرانی را محدود کرد",
+   "l": "fa",
+   "r": "oui"
+  },
+  {
+   "t": "格鲁吉亚加快建设中间走廊铁路",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "South Caucasus: Georgia's central bank burns through reserves to defend the lari",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Georgia, il governo di Tbilisi respinge le critiche di Bruxelles",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Tiflis yönetimi yabancıların mülk alımına sınır getiriyor",
+   "l": "tr",
+   "r": "oui"
+  },
+  {
+   "t": "Abkhazie et Ossétie du Sud : le gouvernement géorgien propose une relance du dialogue",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Georgia lawmakers approve new district map",
+   "l": "en",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "Georgia governor declares state of emergency as storm nears Atlanta",
+   "l": "en",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "Georgia: Gericht in Atlanta vertagt Wahlprozess",
+   "l": "de",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "Georgia ejecuta a un preso tras rechazar su último recurso",
+   "l": "es",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "En Géorgie, l'usine coréenne de batteries près de Savannah recrute",
+   "l": "fr",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "South Georgia penguins hit by bird flu",
+   "l": "en",
+   "r": "non",
+   "p": "l'île de Géorgie du Sud"
+  },
+  {
+   "t": "Georgian townhouse in Bath sells for record price",
+   "l": "en",
+   "r": "non",
+   "p": "style géorgien, époque anglaise"
+  },
+  {
+   "t": "Georgian Bay cottage owners fight new docking rules",
+   "l": "en",
+   "r": "non",
+   "p": "baie au Canada"
+  },
+  {
+   "t": "Strait of Georgia ferry cancellations strand holiday travellers",
+   "l": "en",
+   "r": "non",
+   "p": "détroit en Colombie-Britannique"
+  },
+  {
+   "t": "조지아 공장 단속 이후 한국 기업들 비자 대책 요구",
+   "l": "ko",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "缶コーヒー「ジョージア」が値上げへ",
+   "l": "ja",
+   "r": "non",
+   "p": "Georgia, marque de café"
+  },
+  {
+   "t": "Why designers are falling back in love with the Georgia typeface",
+   "l": "en",
+   "r": "non",
+   "p": "Georgia, police de caractères"
+  },
+  {
+   "t": "Georgia Tech researchers build robot that climbs walls",
+   "l": "en",
+   "r": "non",
+   "p": "université d'Atlanta"
+  },
+  {
+   "t": "Georgia on the rise as parents revive classic girls' names",
+   "l": "en",
+   "r": "non",
+   "p": "Georgia, prénom"
+  },
+  {
+   "t": "Geórgia: estado americano vira peça central da disputa pelo Senado",
+   "l": "pt",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "Штат Джорджия ужесточает правила голосования по почте",
+   "l": "ru",
+   "r": "non",
+   "p": "l'État américain"
+  },
+  {
+   "t": "Georgia stun rivals to reach rugby quarter-finals in Tbilisi thriller",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Khatchapouri, le pain au fromage géorgien qui séduit les Parisiens",
+   "l": "fr",
+   "r": "a_part",
+   "p": "cuisine"
+  },
+  {
+   "t": "Грузинский фильм получил приз жюри на фестивале в Карловых Варах",
+   "l": "ru",
+   "r": "a_part",
+   "p": "cinéma"
+  },
+  {
+   "t": "Wandern in Swanetien: die schönsten Touren im Kaukasus Georgiens",
+   "l": "de",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Gürcü dans topluluğu Ankara'da sahne aldı",
+   "l": "tr",
+   "r": "a_part",
+   "p": "spectacle"
+  }
+ ]
+}

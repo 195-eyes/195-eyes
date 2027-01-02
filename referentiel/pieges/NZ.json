@@ -150,13 +150,6 @@
    "quoi": "capitale"
   },
   {
-   "mot": "奥克兰",
-   "langues": [
-    "zh"
-   ],
-   "quoi": "Auckland, la plus grande ville"
-  },
-  {
    "mot": "Uuden-Seelannin",
    "langues": [
     "fi"
@@ -183,6 +176,195 @@
     "fi"
    ],
    "quoi": "nom du pays, décliné"
+  },
+  {
+   "mot": "Whangārei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Whangarei",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Palmerston North",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Porirua",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Timaru",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Whakatāne",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Manawatū",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Manawatu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Bay of Plenty",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Ruapehu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Tongariro",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Milford Sound",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Kaikōura",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Kaikoura",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Rakiura",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Whakaari",
+   "langues": [
+    "*"
+   ],
+   "quoi": "villes, régions et lieux"
+  },
+  {
+   "mot": "Tāmaki Makaurau",
+   "langues": [
+    "*"
+   ],
+   "quoi": "noms maoris des grandes villes"
+  },
+  {
+   "mot": "Ōtautahi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "noms maoris des grandes villes"
+  },
+  {
+   "mot": "Te Whanganui-a-Tara",
+   "langues": [
+    "*"
+   ],
+   "quoi": "noms maoris des grandes villes"
+  },
+  {
+   "mot": "Ngāpuhi",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grandes tribus maories"
+  },
+  {
+   "mot": "Ngāi Tahu",
+   "langues": [
+    "*"
+   ],
+   "quoi": "grandes tribus maories"
+  },
+  {
+   "mot": "Pharmac",
+   "langues": [
+    "en"
+   ],
+   "quoi": "agences publiques"
+  },
+  {
+   "mot": "Waka Kotahi",
+   "langues": [
+    "en"
+   ],
+   "quoi": "agences publiques"
+  },
+  {
+   "mot": "Te Whatu Ora",
+   "langues": [
+    "en"
+   ],
+   "quoi": "agences publiques"
+  },
+  {
+   "mot": "Oranga Tamariki",
+   "langues": [
+    "en"
+   ],
+   "quoi": "agences publiques"
+  },
+  {
+   "mot": "基督城",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "Christchurch"
+  },
+  {
+   "mot": "クライストチャーチ",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "Christchurch"
   }
  ],
  "metonymes": [
@@ -465,6 +647,42 @@
     "parliament",
     "Wellington",
     "minister"
+   ]
+  },
+  {
+   "mot": "Dunedin",
+   "langues": [
+    "*"
+   ],
+   "sens": "ville de Floride, homonyme de la ville d'Otago",
+   "ecarte_si": [
+    "Florida",
+    "Pinellas",
+    "Clearwater",
+    "Blue Jays",
+    "Tampa"
+   ],
+   "garde_si": [
+    "Otago",
+    "New Zealand",
+    "Kiwi",
+    "Māori"
+   ]
+  },
+  {
+   "mot": "加州奥克兰",
+   "langues": [
+    "zh"
+   ],
+   "sens": "Oakland, en Californie",
+   "ecarte_si": [
+    "加州"
+   ],
+   "garde_si": [
+    "新西兰",
+    "纽西兰",
+    "新西蘭",
+    "紐西蘭"
    ]
   }
  ],

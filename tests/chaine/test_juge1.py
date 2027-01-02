@@ -299,6 +299,16 @@ class Prudence(unittest.TestCase):
         self.assertIn("US", oui("Les États-Unis ouvrent un pont", "fr"))
         self.assertNotIn("CF", oui("Bank of Central African States raises key rate", "en"))
 
+    def test_une_region_seule_pose_la_question_avec_un_doute(self):
+        for t, l, p in (("Kerala votes on new fishing law", "en", "IN"), ("Inondations en Bavière : trois morts", "fr", "DE"), ("Cataluña aprueba los presupuestos", "es", "ES")):
+            with self.subTest(t):
+                self.assertIn(p, oui(t, l))
+                self.assertNotIn(p, sans_doute(t, l))
+
+    def test_la_justice_europeenne_n_est_pas_le_luxembourg(self):
+        self.assertNotIn("LU", sans_doute("Gericht in Luxemburg kippt deutsche Abgabe", "de"))
+        self.assertIn("LU", oui("Luxemburgs Regierung erhöht den Mindestlohn", "de"))
+
     def test_le_mot_pays_devant_le_nom(self):
         """La source écrit « pays Bulgarie » en thaï, la presse seulement « Bulgarie »."""
         self.assertIn("BG", oui("บัลกาเรียเปิดสะพานใหม่", "th"))

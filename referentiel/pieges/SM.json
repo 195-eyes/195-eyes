@@ -137,6 +137,65 @@
     "es"
    ],
    "quoi": "chefs de l'État"
+  },
+  {
+   "mot": "Domagnano",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "communes"
+  },
+  {
+   "mot": "Faetano",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "communes"
+  },
+  {
+   "mot": "Montegiardino",
+   "langues": [
+    "it",
+    "en"
+   ],
+   "quoi": "communes"
+  },
+  {
+   "mot": "San Marino RTV",
+   "langues": [
+    "*"
+   ],
+   "quoi": "média public"
+  },
+  {
+   "mot": "Capitaines-Régents",
+   "langues": [
+    "fr"
+   ],
+   "quoi": "chefs de l'État"
+  },
+  {
+   "mot": "Kapitänregenten",
+   "langues": [
+    "de"
+   ],
+   "quoi": "chefs de l'État"
+  },
+  {
+   "mot": "capitães-regentes",
+   "langues": [
+    "pt"
+   ],
+   "quoi": "chefs de l'État"
+  },
+  {
+   "mot": "капитаны-регенты",
+   "langues": [
+    "ru"
+   ],
+   "quoi": "chefs de l'État"
   }
  ],
  "metonymes": [
@@ -280,6 +339,25 @@
     "Libertador"
    ],
    "garde_si": []
+  },
+  {
+   "mot": "Άγιος Μαρίνος",
+   "langues": [
+    "el"
+   ],
+   "sens": "saint, églises et villages grecs de ce nom",
+   "ecarte_si": [
+    "ναός",
+    "εκκλησία",
+    "χωριό",
+    "Κρήτη",
+    "Κεφαλονιά"
+   ],
+   "garde_si": [
+    "Δημοκρατία",
+    "Eurovision",
+    "Ρίμινι"
+   ]
   }
  ],
  "voisins": [

@@ -21,7 +21,7 @@ import { ecrite } from '../site/pages/ecrites.mjs';
 import * as monde from '../site/pages/monde.mjs';
 import { aujourdhui, fiche, inapercu, mur } from '../site/pages/pays.mjs';
 import { preuve, titre } from '../site/peau-gouache/morceaux.js';
-import { csv, entetes, flux } from '../site/sorties.mjs';
+import { csv, entetes, flux, lireJour } from '../site/sorties.mjs';
 import { faire } from '../site/taches.mjs';
 
 const D = fs.mkdtempSync(path.join(os.tmpdir(), 'yeux-')); after(() => fs.rmSync(D, { recursive: true, force: true })); let n = 0;
@@ -256,6 +256,12 @@ test('les en-têtes : ni cadre, ni formulaire, ni base, ni chaîne posée comme 
   // Partout où un lien mène chez un média : les titres, sa fiche, la preuve.
   const t = parler('fr', simple.site.textes.fr); const p = `${preuve({ liste: [{ u: 'https://a.example/', o: 'عنوان', l: 'ar', m: 'x', h: HEURE }], autres: null }, t)}`; assert.match(p, /lang="ar" dir="rtl"/);
   for (const s of [...LANGUES.map((l) => simple.voir(aujourdhui(simple.site, l, 'FR'))), simple.voir(fiche(simple.site, 'fr', 'JP')), p]) { const bs = [...s.matchAll(/<a [^>]*target="_blank"[^>]*>/g)]; assert.ok(bs.length); for (const [b] of bs) assert.match(b, /rel="noopener/, b); }
+});
+
+test('un pays qui n’a pas réussi son examen n’a aucun chiffre à télécharger', () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'jours-')); fs.writeFileSync(path.join(d, '2026-12-31.json'), JSON.stringify({ lus: { DE: [9, 3] }, regards: { IT: { DE: [3, 2] }, FR: { DE: [4, 2] }, JP: { DE: [5, 2] } }, reste: { IT: {}, JP: {} }, sujets: {} }));
+  const x = lireJour({ comptages: d, vues: { IT: { attente: true, reste: {} }, JP: { attente: true, reste: { DE: 0.1 } }, FR: { reste: {} } } }, '2026-12-31');
+  assert.deepEqual([Object.keys(x.regards), Object.keys(x.reste)], [['FR', 'JP'], ['JP']]);
 });
 
 test('un tableur n’exécute rien : une valeur qui commence une formule ne sort pas', () => {

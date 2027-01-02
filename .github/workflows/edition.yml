@@ -238,6 +238,11 @@ jobs:
         with:
           path: modeles/grand
           key: grand-93567e57a8fe
+      # Les consignes déjà lues par les deux modèles : quatre cents mégaoctets de calculs, sans aucun titre. Elles changent avec les consignes, les modèles ou la machine.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: modeles/consignes
+          key: consignes-${{ hashFiles('chaine/tri/juge3.py', 'chaine/tri/meme.py', 'chaine/tri/prive.py', 'chaine/traduction/sens.py', 'chaine/traduction/traduire.py', 'machine/modeles.json', 'machine/Dockerfile') }}
       - name: Le troisième juge, puis la traduction et son témoin
         env:
           CLE_PASSAGE: ${{ secrets.CLE_PASSAGE }}
@@ -246,7 +251,7 @@ jobs:
           python3 chaine/modeles.py modeles grand petit
           python3 chaine/edition/passage.py ouvrir . a-traduire.clos
           # Les votes sont écrits avant la traduction : une machine trop lente rend au moins cela.
-          timeout -k 10 870 python3 chaine/traduction/traduire.py "a-traduire/titres-$PART.jsonl" "traduits-$PART.jsonl" --serveur /opt/llama/llama-server --modele modeles/grand/gemma-4-12b.gguf --temoin modeles/petit/gemma-4-e4b.gguf --minutes 12 --tout 13.5 || test -s "traduits-$PART.jsonl"
+          timeout -k 10 870 python3 chaine/traduction/traduire.py "a-traduire/titres-$PART.jsonl" "traduits-$PART.jsonl" --serveur /opt/llama/llama-server --modele modeles/grand/gemma-4-12b.gguf --temoin modeles/petit/gemma-4-e4b.gguf --consignes modeles/consignes --minutes 12 --tout 13.5 || test -s "traduits-$PART.jsonl"
           python3 chaine/edition/passage.py fermer "traduits-$PART.clos" "traduits-$PART.jsonl"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

@@ -142,6 +142,27 @@
     "ko"
    ],
    "quoi": "nom du pays"
+  },
+  {
+   "mot": "SXM Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport et opérateur public de télécoms"
+  },
+  {
+   "mot": "Juliana Airport",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport et opérateur public de télécoms"
+  },
+  {
+   "mot": "TelEm Group",
+   "langues": [
+    "en"
+   ],
+   "quoi": "aéroport et opérateur public de télécoms"
   }
  ],
  "metonymes": [
@@ -387,6 +408,28 @@
     "菲利普斯堡",
     "加勒比",
     "朱莉安娜机场"
+   ]
+  },
+  {
+   "mot": "São Martinho",
+   "langues": [
+    "pt"
+   ],
+   "sens": "fête de la Saint-Martin et paroisses du Portugal",
+   "ecarte_si": [
+    "magusto",
+    "castanhas",
+    "vinho",
+    "freguesia",
+    "Porto",
+    "Funchal",
+    "Sintra"
+   ],
+   "garde_si": [
+    "Sint Maarten",
+    "Caribe",
+    "Philipsburg",
+    "neerlandesa"
    ]
   }
  ],

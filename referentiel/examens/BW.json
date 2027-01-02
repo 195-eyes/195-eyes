@@ -1,44 +1,236 @@
-{"code": "BW", "titres": [
-  {"t": "Botswana cuts growth forecast as diamond sales slump", "l": "en", "r": "oui"},
-  {"t": "Gaborone water supply to be rationed from Monday", "l": "en", "r": "oui"},
-  {"t": "Debswana to scale back output at Jwaneng mine", "l": "en", "r": "oui"},
-  {"t": "Okavango Delta oil drilling licence faces court challenge", "l": "en", "r": "oui"},
-  {"t": "Le Botswana veut relever sa part dans le géant mondial du diamant", "l": "fr", "r": "oui"},
-  {"t": "Botswana droht Berlin mit der Lieferung von Elefanten", "l": "de", "r": "oui"},
-  {"t": "Puso ya Botswana e okeditse madi a bagodi", "l": "tn", "r": "oui"},
-  {"t": "Palamente e fetisitse molao o mošwa wa ditiro", "l": "tn", "r": "oui"},
-  {"t": "Botsuana declara la emergencia por un brote de fiebre aftosa", "l": "es", "r": "oui"},
-  {"t": "Botsuana e Namíbia assinam acordo para circulação sem passaporte", "l": "pt", "r": "oui"},
-  {"t": "博茨瓦纳拟修改矿业法吸引外资", "l": "zh", "r": "oui"},
-  {"t": "Francistown hospital strike leaves patients stranded", "l": "en", "r": "oui"},
-  {"t": "Botswana sluit grensposte weens oorstromings", "l": "af", "r": "oui"},
-  {"t": "Maun residents protest against rising human-wildlife conflict", "l": "en", "r": "oui"},
-  {"t": "Ботсвана начала переговоры о строительстве НПЗ", "l": "ru", "r": "oui"},
-  {"t": "بوتسوانا ترفع الحظر عن استيراد الخضروات من جنوب أفريقيا", "l": "ar", "r": "oui"},
-  {"t": "ボツワナ政府、ダイヤ依存脱却へ新計画", "l": "ja", "r": "oui"},
-  {"t": "Batswana queue for hours as HIV clinics report drug shortage", "l": "en", "r": "oui"},
-  {"t": "Gaborone ringt um Jobs für junge Menschen", "l": "de", "r": "oui"},
-  {"t": "Botswana, la siccità mette in ginocchio gli allevatori", "l": "it", "r": "oui"},
-  {"t": "Kgosi appeals to High Court over land board ruling in Serowe", "l": "en", "r": "oui"},
-  {"t": "Botswana sprinters thrill home crowd in Gaborone relay", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "Safari in Botswana: Mit dem Mokoro durchs Delta", "l": "de", "r": "a_part", "p": "voyage"},
-  {"t": "Seswaa: the slow-cooked beef at the heart of every Botswana wedding", "l": "en", "r": "a_part", "p": "cuisine"},
-  {"t": "Zebras du Botswana : la sélection surprend en qualifications", "l": "fr", "r": "a_part", "p": "sport"},
-  {"t": "Tourist injured by hippo near Kasane lodge", "l": "en", "r": "a_part", "p": "fait divers sans portée nationale"},
-  {"t": "Botswana agate necklace fetches record price at Ohio craft fair", "l": "en", "r": "non", "p": "agate, objet vendu aux États-Unis"},
-  {"t": "Kalahari Resorts announces new water park in Virginia", "l": "en", "r": "non", "p": "chaîne américaine de parcs"},
-  {"t": "Zebras crossing: Leeds council repaints faded road markings", "l": "en", "r": "non", "p": "mot zebra"},
-  {"t": "Kalahari-Salz im Test: Was taugt das teure Gewürz?", "l": "de", "r": "non", "p": "produit culinaire"},
-  {"t": "Okavango Blue cheese takes top prize in Somerset", "l": "en", "r": "non", "p": "nom d'un fromage"},
-  {"t": "Pula fishing village named Croatia's cleanest resort", "l": "en", "r": "non", "p": "Pula en Croatie, pas la monnaie"},
-  {"t": "Pula: otvorena nova obilaznica oko grada", "l": "hr", "r": "non", "p": "ville croate"},
-  {"t": "Pula, spiagge affollate nel sud della Sardegna", "l": "it", "r": "non", "p": "commune sarde"},
-  {"t": "Le sac Gaborone, nouveau succès d'un maroquinier lyonnais", "l": "fr", "r": "non", "p": "nom d'un produit"},
-  {"t": "South Africa's mines minister unveils plan, Botswana delegates among attendees", "l": "en", "r": "non", "p": "pays cité en passant"},
-  {"t": "Botsuana, la elefanta del zoo de Córdoba, cumple 30 años", "l": "es", "r": "non", "p": "prénom d'un animal"},
-  {"t": "Okawango: nowa restauracja w Krakowie przyciąga tłumy", "l": "pl", "r": "non", "p": "nom d'un restaurant"},
-  {"t": "Kalahari Oranje-wyne wen goud in Upington", "l": "af", "r": "non", "p": "vin sud-africain"},
-  {"t": "Kalahari Meerkats return to TV screens with new series", "l": "en", "r": "non", "p": "émission animalière tournée en Afrique du Sud"},
-  {"t": "Kalahari is de naam van de nieuwe zandspeeltuin in Tilburg", "l": "nl", "r": "non", "p": "nom d'une aire de jeux"},
-  {"t": "Francis Town Council approves new library in Ohio", "l": "en", "r": "non", "p": "autre lieu au nom voisin"}
-]}
+{
+ "code": "BW",
+ "titres": [
+  {
+   "t": "Botswana raises royalty demands in new diamond talks",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Gaborone seeks emergency loan as gem sales slump",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Debswana to pause two mines as stockpiles grow",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Batswana queue for hours as hospitals run short of medicine",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Le Botswana veut réduire sa dépendance aux diamants",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Gaborone rouvre le débat sur la peine de mort",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Dans le delta de l'Okavango, la sécheresse oblige le gouvernement à rationner l'eau",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Botswana droht mit Elefanten-Geschenk an europäische Länder",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Dürre in Botswana: Regierung ruft den Notstand aus",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Botsuana aprueba una reforma para proteger a las empleadas domésticas",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "El Gobierno de Gaborone busca nuevos socios para vender sus diamantes",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Botsuana e Angola estudam ligação ferroviária até ao Atlântico",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Inflação em Gaborone leva banco central a subir juros",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "博茨瓦纳宣布对钻石行业进行改革",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "哈博罗内与中国企业签署公路建设协议",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "بوتسوانا تعلن خطة لتنويع اقتصادها بعيدا عن الماس",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Власти Ботсваны разрешили отстрел слонов после жалоб фермеров",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Botswana sluit grenspos na uitbreking van bek-en-klouseer",
+   "l": "af",
+   "r": "oui"
+  },
+  {
+   "t": "Botswana yazindua mpango mpya wa kupambana na ukimwi",
+   "l": "sw",
+   "r": "oui"
+  },
+  {
+   "t": "Francistown court jails officials over tender fraud",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "À Kasane, le pont vers la Zambie relance le commerce du Botswana avec ses voisins",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Geely launches Okavango SUV in Manila showrooms",
+   "l": "en",
+   "r": "non",
+   "p": "une voiture nommée Okavango"
+  },
+  {
+   "t": "How to wear Botswana agate, the banded stone jewellers love",
+   "l": "en",
+   "r": "non",
+   "p": "une pierre"
+  },
+  {
+   "t": "Kalahari water park plans new hotel in Ohio",
+   "l": "en",
+   "r": "non",
+   "p": "un complexe de loisirs américain"
+  },
+  {
+   "t": "Setswana teachers in North West province demand better pay",
+   "l": "en",
+   "r": "non",
+   "p": "la province sud-africaine"
+  },
+  {
+   "t": "Bots now generate half of all web traffic, report warns",
+   "l": "en",
+   "r": "non",
+   "p": "les robots informatiques"
+  },
+  {
+   "t": "Noord-Kaap se Kalahari-boere kry hulp ná veldbrande",
+   "l": "af",
+   "r": "non",
+   "p": "le Kalahari sud-africain"
+  },
+  {
+   "t": "Botsing op de ring: drie gewonden",
+   "l": "nl",
+   "r": "non",
+   "p": "collision en néerlandais"
+  },
+  {
+   "t": "Namibia: Regionalrat von Kavango-East wählt neuen Vorsitz",
+   "l": "de",
+   "r": "non",
+   "p": "la région namibienne du Kavango"
+  },
+  {
+   "t": "Angola : le fleuve Okavango prend sa source dans des hauts plateaux encore minés",
+   "l": "fr",
+   "r": "non",
+   "p": "l'Angola, la source du fleuve"
+  },
+  {
+   "t": "Zimbabue endurece las penas por caza furtiva",
+   "l": "es",
+   "r": "non",
+   "p": "le pays voisin"
+  },
+  {
+   "t": "Los bots rusos inundan las redes antes de las elecciones",
+   "l": "es",
+   "r": "non",
+   "p": "les robots"
+  },
+  {
+   "t": "Moçambique, Maláui e Zâmbia discutem corredor de Nacala",
+   "l": "pt",
+   "r": "non",
+   "p": "pays voisins"
+  },
+  {
+   "t": "Le Lesotho inquiet des nouveaux droits de douane américains",
+   "l": "fr",
+   "r": "non",
+   "p": "autre petit pays d'Afrique australe"
+  },
+  {
+   "t": "南非西北省发生矿难，数十人被困",
+   "l": "zh",
+   "r": "non",
+   "p": "la province sud-africaine voisine"
+  },
+  {
+   "t": "Боты атаковали сайт избирательной комиссии в Молдавии",
+   "l": "ru",
+   "r": "non",
+   "p": "les robots"
+  },
+  {
+   "t": "أنغولا وزامبيا تتفقان على ممر تجاري جديد",
+   "l": "ar",
+   "r": "non",
+   "p": "deux pays de la région"
+  },
+  {
+   "t": "Botswana sprinters storm to relay gold",
+   "l": "en",
+   "r": "a_part",
+   "p": "athlétisme"
+  },
+  {
+   "t": "Safari au Botswana : les plus beaux camps du delta de l'Okavango",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Deutscher Tourist im Chobe-Nationalpark von Elefant verletzt",
+   "l": "de",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Una novela ambientada en Gaborone conquista a los lectores",
+   "l": "es",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "Seswaa: the slow-cooked beef dish Botswana is proud of",
+   "l": "en",
+   "r": "a_part",
+   "p": "cuisine"
+  }
+ ]
+}

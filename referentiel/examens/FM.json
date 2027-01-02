@@ -2,98 +2,83 @@
  "code": "FM",
  "titres": [
   {
-   "t": "FSM Congress passes budget boosting health spending",
+   "t": "Micronesia signs defence agreement expanding US access to its waters",
    "l": "en",
    "r": "oui"
   },
   {
-   "t": "Palikir and Washington sign new defence access arrangement",
+   "t": "Palikir protests Chinese survey ship near its reefs",
    "l": "en",
    "r": "oui"
   },
   {
-   "t": "Chuuk governor declares emergency as king tides flood villages",
+   "t": "Chuuk leaders delay independence vote again",
    "l": "en",
    "r": "oui"
   },
   {
-   "t": "Pohnpei hospital struggles with shortage of nurses",
+   "t": "Pohnpei declares emergency as drought empties reservoirs",
    "l": "en",
    "r": "oui"
   },
   {
-   "t": "Yap leaders question Chinese-backed resort and runway plans",
+   "t": "Yap residents split over plan to enlarge military runway",
    "l": "en",
    "r": "oui"
   },
   {
-   "t": "Kosrae seawall project wins climate funding",
+   "t": "Kosrae seawall project wins international climate funding",
    "l": "en",
    "r": "oui"
   },
   {
-   "t": "Federated States of Micronesia seeks tighter control of tuna fishing",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Chuukese voters weigh independence referendum once again",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Micronesia's president warns of cyber intrusions on government networks",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "FSM citizens in Guam and Hawaii face new health coverage rules",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "密克罗尼西亚联邦总统访问北京",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "美军计划在雅浦岛扩建机场跑道",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "ミクロネシア連邦に巡視船供与へ",
+   "t": "ミクロネシア連邦に巡視船を供与へ、日本政府が表明",
    "l": "ja",
    "r": "oui"
   },
   {
-   "t": "チューク州で高潮被害、日本が緊急援助",
+   "t": "ミクロネシア連邦議会、新大統領を選出",
    "l": "ja",
    "r": "oui"
   },
   {
-   "t": "Les États fédérés de Micronésie renforcent leurs liens militaires avec Washington",
+   "t": "密克罗尼西亚联邦接收中国援建的农业示范项目",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "美军拟在雅浦岛扩建机场，引发当地争议",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "La Micronésie alerte l'ONU sur la montée des eaux qui ronge ses atolls",
    "l": "fr",
    "r": "oui"
   },
   {
-   "t": "Pohnpei menacée : la montée des eaux force des familles à partir",
+   "t": "Les États fédérés de Micronésie s'opposent à l'exploitation minière des fonds marins",
    "l": "fr",
    "r": "oui"
   },
   {
-   "t": "Micronesia pide en la ONU frenar la minería submarina",
-   "l": "es",
-   "r": "oui"
-  },
-  {
-   "t": "Mikronesien verbietet Einweg-Plastiktüten",
+   "t": "Mikronesien unterstützt Klimaklage der pazifischen Nachbarn",
    "l": "de",
    "r": "oui"
   },
   {
-   "t": "Estados Federados da Micronésia declaram emergência por seca",
-   "l": "pt",
+   "t": "Mikronesien erhält neues US-Geld für Schulen und Kliniken",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Micronesia prohíbe la pesca de tiburones en toda su zona económica",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Palikir y Washington renuevan su pacto de libre asociación",
+   "l": "es",
    "r": "oui"
   },
   {
@@ -102,146 +87,150 @@
    "r": "oui"
   },
   {
-   "t": "Микронезия поддержала резолюцию ООН по климату",
+   "t": "Микронезия разрешила США строить военные объекты на своей территории",
    "l": "ru",
    "r": "oui"
   },
   {
-   "t": "ولايات ميكرونيزيا المتحدة تطالب بتمويل عاجل لمواجهة ارتفاع البحر",
-   "l": "ar",
+   "t": "Micronésia pede fundo de perdas e danos para ilhas ameaçadas",
+   "l": "pt",
    "r": "oui"
   },
   {
-   "t": "Wreck diving in Chuuk Lagoon: a guide to the ghost fleet",
+   "t": "Chuukese migrants in Guam face new rules on public housing as FSM government objects",
    "l": "en",
-   "r": "a_part",
-   "p": "plongée et voyage"
+   "r": "oui"
   },
   {
-   "t": "Pohnpei athletes bring home gold from Micro Games",
+   "t": "FSM audit finds millions in health funds unaccounted for",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Marshall Islands lawmakers reject nuclear compensation offer",
+   "l": "en",
+   "r": "non",
+   "p": "pays voisin"
+  },
+  {
+   "t": "Palau president warns of Chinese pressure on tourism",
+   "l": "en",
+   "r": "non",
+   "p": "pays voisin"
+  },
+  {
+   "t": "Kiribati reopens fishing grounds inside protected area",
+   "l": "en",
+   "r": "non",
+   "p": "pays voisin"
+  },
+  {
+   "t": "En Mélanésie, la Nouvelle-Calédonie reprend les discussions sur son statut",
+   "l": "fr",
+   "r": "non",
+   "p": "région voisine au nom proche"
+  },
+  {
+   "t": "Las Islas Marshall declaran la emergencia por sequía",
+   "l": "es",
+   "r": "non",
+   "p": "pays voisin"
+  },
+  {
+   "t": "Micronesian kingfisher chicks hatch at a Virginia zoo",
+   "l": "en",
+   "r": "non",
+   "p": "oiseau qui porte le nom de la région, élevé aux États-Unis"
+  },
+  {
+   "t": "Northern Mariana Islands governor declares typhoon emergency on Saipan",
+   "l": "en",
+   "r": "non",
+   "p": "territoire américain voisin"
+  },
+  {
+   "t": "Guam hospital faces closure over mould damage",
+   "l": "en",
+   "r": "non",
+   "p": "territoire américain voisin"
+  },
+  {
+   "t": "Mikronährstoffe: Warum vielen Senioren Zink fehlt",
+   "l": "de",
+   "r": "non",
+   "p": "mot proche, micronutriments"
+  },
+  {
+   "t": "Micronésie, le nom d'un nouveau restaurant miniature qui fait courir Nantes",
+   "l": "fr",
+   "r": "non",
+   "p": "nom d'un restaurant"
+  },
+  {
+   "t": "Yap, the Austin dog-training app, raises seed funding",
+   "l": "en",
+   "r": "non",
+   "p": "Yap, une application"
+  },
+  {
+   "t": "Truk lorry drivers in Malaysia threaten strike over diesel",
+   "l": "en",
+   "r": "non",
+   "p": "Truk, mot pour camion, pas Chuuk"
+  },
+  {
+   "t": "Polinesia francese, sciopero negli aeroporti blocca i turisti",
+   "l": "it",
+   "r": "non",
+   "p": "région du Pacifique au nom proche"
+  },
+  {
+   "t": "Microneedling populair, maar dermatologen waarschuwen voor risico's",
+   "l": "nl",
+   "r": "non",
+   "p": "mot qui ressemble"
+  },
+  {
+   "t": "メラネシアのバヌアツで大規模地震、首都に被害",
+   "l": "ja",
+   "r": "non",
+   "p": "autre région du Pacifique"
+  },
+  {
+   "t": "Indonesia celebra elecciones regionales en sus islas orientales",
+   "l": "es",
+   "r": "non",
+   "p": "autre archipel"
+  },
+  {
+   "t": "Micronesian Games open in Majuro with record team from Pohnpei",
    "l": "en",
    "r": "a_part",
    "p": "sport"
   },
   {
-   "t": "Yap's stone money draws curious travellers",
+   "t": "Divers flock to Chuuk Lagoon's wartime wrecks",
    "l": "en",
    "r": "a_part",
-   "p": "culture et tourisme"
+   "p": "voyage"
   },
   {
-   "t": "Nan Madol, la Venise du Pacifique, fascine les voyageurs",
+   "t": "À Yap, la monnaie de pierre raconte des siècles de traditions",
    "l": "fr",
-   "r": "a_part",
-   "p": "patrimoine et voyage"
-  },
-  {
-   "t": "ポンペイ島の胡椒を使った家庭料理",
-   "l": "ja",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Traditioneller Kanubau auf Yap: eine vergessene Kunst lebt auf",
-   "l": "de",
    "r": "a_part",
    "p": "culture"
   },
   {
-   "t": "Marshall Islands lawmakers debate nuclear compensation",
-   "l": "en",
-   "r": "non",
-   "p": "voisin micronésien"
-  },
-  {
-   "t": "Kiribati, largest Micronesian atoll nation, elects new leader",
-   "l": "en",
-   "r": "non",
-   "p": "autre pays de Micronésie"
-  },
-  {
-   "t": "Nauru renames itself in constitutional vote",
-   "l": "en",
-   "r": "non",
-   "p": "autre pays de Micronésie"
-  },
-  {
-   "t": "Guam braces as typhoon nears Micronesia's biggest island",
-   "l": "en",
-   "r": "non",
-   "p": "Guam, territoire américain"
-  },
-  {
-   "t": "Palau rejects deep-sea mining proposal",
-   "l": "en",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Micronesian starling spotted in Saipan nature reserve",
-   "l": "en",
-   "r": "non",
-   "p": "oiseau, Mariannes du Nord"
-  },
-  {
-   "t": "Pompeya: hallan un nuevo fresco en una casa enterrada",
-   "l": "es",
-   "r": "non",
-   "p": "Pompéi, proche de Pohnpei en graphie"
-  },
-  {
-   "t": "Pompei, record di visitatori agli scavi nel fine settimana",
-   "l": "it",
-   "r": "non",
-   "p": "Pompéi et non Pohnpei"
-  },
-  {
-   "t": "ポンペイ展が東京で開幕、壁画を公開",
-   "l": "ja",
-   "r": "non",
-   "p": "Pompéi en japonais, homonyme de Pohnpei"
-  },
-  {
-   "t": "Des micro-nations autoproclamées se réunissent à Vincennes",
-   "l": "fr",
-   "r": "non",
-   "p": "micronations, mot proche"
-  },
-  {
-   "t": "Mikronährstoffe: Was Nahrungsergänzung wirklich bringt",
+   "t": "Taucher aus Bayern in der Chuuk-Lagune vermisst",
    "l": "de",
-   "r": "non",
-   "p": "mot ressemblant"
+   "r": "a_part",
+   "p": "fait divers"
   },
   {
-   "t": "Микроэлектроника: в Зеленограде открыли новую линию",
-   "l": "ru",
-   "r": "non",
-   "p": "mot ressemblant"
-  },
-  {
-   "t": "Yap! Small dog breeds top complaints to city council",
-   "l": "en",
-   "r": "non",
-   "p": "yap, aboiement"
-  },
-  {
-   "t": "Samoa discute reforma das pensões no parlamento",
-   "l": "pt",
-   "r": "non",
-   "p": "autre pays du Pacifique"
-  },
-  {
-   "t": "Chouk : la nouvelle pâtisserie qui fait fureur à Lyon",
-   "l": "fr",
-   "r": "non",
-   "p": "nom proche de Chuuk"
-  },
-  {
-   "t": "马绍尔群岛宣布进入旱灾紧急状态",
-   "l": "zh",
-   "r": "non",
-   "p": "voisin, les Marshall"
+   "t": "ポンペイ島の伝統料理、石焼きのパンの実を味わう旅",
+   "l": "ja",
+   "r": "a_part",
+   "p": "cuisine"
   }
  ]
 }

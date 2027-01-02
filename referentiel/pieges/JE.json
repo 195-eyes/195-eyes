@@ -137,6 +137,62 @@
     "en"
    ],
    "quoi": "parlement"
+  },
+  {
+   "mot": "St. Helier",
+   "langues": [
+    "en"
+   ],
+   "quoi": "capitale"
+  },
+  {
+   "mot": "Royal Court of Jersey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "justice"
+  },
+  {
+   "mot": "Bailiff of Jersey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "chef de la justice et de l'assemblée"
+  },
+  {
+   "mot": "Jersey Financial Services Commission",
+   "langues": [
+    "en"
+   ],
+   "quoi": "régulateur financier"
+  },
+  {
+   "mot": "Jersey Electricity",
+   "langues": [
+    "en"
+   ],
+   "quoi": "électricité"
+  },
+  {
+   "mot": "Ports of Jersey",
+   "langues": [
+    "en"
+   ],
+   "quoi": "ports et aéroport"
+  },
+  {
+   "mot": "Mont Orgueil Castle",
+   "langues": [
+    "en"
+   ],
+   "quoi": "château"
+  },
+  {
+   "mot": "ジャージー代官管轄区",
+   "langues": [
+    "ja"
+   ],
+   "quoi": "nom officiel"
   }
  ],
  "metonymes": [
@@ -360,6 +416,229 @@
     "Нормандские острова",
     "острів Джерсі",
     "Нормандські острови"
+   ]
+  },
+  {
+   "mot": "St Helier Hospital",
+   "langues": [
+    "en"
+   ],
+   "sens": "l'hôpital de St Helier, dans le sud de Londres",
+   "ecarte_si": [
+    "Sutton",
+    "Epsom",
+    "Carshalton",
+    "NHS"
+   ],
+   "garde_si": [
+    "Bailiwick",
+    "States of Jersey",
+    "Channel Islands"
+   ]
+  },
+  {
+   "mot": "نيو جيرسي",
+   "langues": [
+    "ar"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ניו ג'רזי",
+   "langues": [
+    "he"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ニュージャージー",
+   "langues": [
+    "ja"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "뉴저지",
+   "langues": [
+    "ko"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "新泽西",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "新澤西",
+   "langues": [
+    "zh"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "न्यू जर्सी",
+   "langues": [
+    "hi"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "নিউ জার্সি",
+   "langues": [
+    "bn"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "Νιου Τζέρσεϊ",
+   "langues": [
+    "el"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "نیو جرسی",
+   "langues": [
+    "ur"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "نیوجرسی",
+   "langues": [
+    "fa"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "நியூ ஜெர்சி",
+   "langues": [
+    "ta"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "นิวเจอร์ซีย์",
+   "langues": [
+    "th"
+   ],
+   "sens": "le New Jersey, État américain",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ジャージー牛",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la race de vaches",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ジャージー",
+   "langues": [
+    "ja"
+   ],
+   "sens": "le survêtement ou le tissu",
+   "ecarte_si": [
+    "ジャージー姿",
+    "体操着",
+    "上下",
+    "ファッション",
+    "生地"
+   ],
+   "garde_si": [
+    "代官",
+    "英王室",
+    "英仏海峡",
+    "タックスヘイブン"
+   ]
+  },
+  {
+   "mot": "jersiaise",
+   "langues": [
+    "fr"
+   ],
+   "sens": "la race de vaches",
+   "ecarte_si": [
+    "vache",
+    "race",
+    "lait",
+    "élevage",
+    "bovin"
+   ],
+   "garde_si": [
+    "Saint-Hélier",
+    "île de Jersey",
+    "Anglo-Normandes"
+   ]
+  },
+  {
+   "mot": "jersey",
+   "langues": [
+    "id",
+    "nl",
+    "tr",
+    "vi"
+   ],
+   "sens": "le maillot de sport",
+   "ecarte_si": [
+    "klub",
+    "liga",
+    "timnas",
+    "pemain",
+    "kostum",
+    "voetbal",
+    "forma",
+    "câu lạc bộ",
+    "áo đấu"
+   ],
+   "garde_si": [
+    "St Helier",
+    "Pulau Jersey",
+    "Channel Islands"
    ]
   }
  ],

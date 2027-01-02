@@ -1,247 +1,44 @@
-{
- "code": "KG",
- "titres": [
-  {
-   "t": "Президент Киргизии подписал закон о новом налоговом режиме",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "В Бишкеке задержали бывшего чиновника по делу о взятке",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Кыргызстан и Таджикистан открыли пункты пропуска на границе",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "На юге республики селевые потоки разрушили десятки домов в Ошской области",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Жогорку Кенеш одобрил бюджет в третьем чтении",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Смог в Бишкеке: власти ограничивают топку углём",
-   "l": "ru",
-   "r": "oui"
-  },
-  {
-   "t": "Бишкекте жылуулук электр борборунда авария болду",
-   "l": "ky",
-   "r": "oui"
-  },
-  {
-   "t": "Өкмөт мугалимдердин айлыгын көтөрөт",
-   "l": "ky",
-   "r": "oui"
-  },
-  {
-   "t": "Токтогул суу сактагычында суунун көлөмү азайды",
-   "l": "ky",
-   "r": "oui"
-  },
-  {
-   "t": "Kyrgyz court upholds ban on opposition-linked media outlet",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Kumtor gold output rises as Bishkek eyes new investors",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Kyrgyzstan re-exports to Russia draw Western sanctions scrutiny",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Osh market fire leaves hundreds of traders without stalls",
-   "l": "en",
-   "r": "oui"
-  },
-  {
-   "t": "Qirg‘iziston bilan chegarada yangi savdo markazi ochiladi",
-   "l": "uz",
-   "r": "oui"
-  },
-  {
-   "t": "Бішкек пен Астана су мәселесі бойынша келісті",
-   "l": "kk",
-   "r": "oui"
-  },
-  {
-   "t": "Bişkek'te seçim hazırlıkları başladı",
-   "l": "tr",
-   "r": "oui"
-  },
-  {
-   "t": "中吉乌铁路吉尔吉斯斯坦段隧道开工",
-   "l": "zh",
-   "r": "oui"
-  },
-  {
-   "t": "Le Kirghizstan vote le rétablissement de la censure sur internet",
-   "l": "fr",
-   "r": "oui"
-  },
-  {
-   "t": "Kirgisistan will erstes Kernkraftwerk bauen",
-   "l": "de",
-   "r": "oui"
-  },
-  {
-   "t": "قرقیزستان صادرات برق را متوقف کرد",
-   "l": "fa",
-   "r": "oui"
-  },
-  {
-   "t": "キルギス、水力発電で中国企業と合意",
-   "l": "ja",
-   "r": "oui"
-  },
-  {
-   "t": "قيرغيزستان تمنع ارتداء النقاب في المؤسسات العامة",
-   "l": "ar",
-   "r": "oui"
-  },
-  {
-   "t": "Trekking the Tian Shan: yurts, horses and Song-Kol lake",
-   "l": "en",
-   "r": "a_part",
-   "p": "voyage"
-  },
-  {
-   "t": "Бишкекские борцы взяли три медали на чемпионате Азии",
-   "l": "ru",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Ысык-Көлдө көчмөндөр маданиятынын фестивалы өттү",
-   "l": "ky",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Au Kirghizstan, l'art du feutre transmis de mère en fille",
-   "l": "fr",
-   "r": "a_part",
-   "p": "culture"
-  },
-  {
-   "t": "Beschbarmak und Kymyz: Essen wie die Nomaden am Issyk-Kul",
-   "l": "de",
-   "r": "a_part",
-   "p": "cuisine"
-  },
-  {
-   "t": "Kyrgyz wrestler wins gold at Asian championships",
-   "l": "en",
-   "r": "a_part",
-   "p": "sport"
-  },
-  {
-   "t": "Казахстан повышает тарифы на электроэнергию",
-   "l": "ru",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "В Таджикистане открыли новый тоннель под Анзобским перевалом",
-   "l": "ru",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Киргиз-Мияки: в башкирском селе открыли новую школу",
-   "l": "ru",
-   "r": "non",
-   "p": "village de Bachkirie"
-  },
-  {
-   "t": "Ошибка в квитанциях: в Омске пересчитают плату за тепло",
-   "l": "ru",
-   "r": "non",
-   "p": "mot commençant comme la ville d'Och"
-  },
-  {
-   "t": "Kazakhstan to hold referendum on new parliament",
-   "l": "en",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Uzbek cotton exports fall as textile mills expand",
-   "l": "en",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Oshkosh plant to add 300 jobs",
-   "l": "en",
-   "r": "non",
-   "p": "ville du Wisconsin, nom proche d'Och"
-  },
-  {
-   "t": "Kurdistan regional parliament delays session",
-   "l": "en",
-   "r": "non",
-   "p": "nom ressemblant"
-  },
-  {
-   "t": "Usbekistan öffnet Samarkand für neue Direktflüge",
-   "l": "de",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Le Kurdistan irakien reprend ses exportations de pétrole",
-   "l": "fr",
-   "r": "non",
-   "p": "nom ressemblant"
-  },
-  {
-   "t": "Kırgız soyadlı mahalle muhtarı Konya'da yeni parkı tanıttı",
-   "l": "tr",
-   "r": "non",
-   "p": "patronyme turc"
-  },
-  {
-   "t": "Tacikistan Duşanbe'de yeni havalimanı terminali açtı",
-   "l": "tr",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "新疆柯尔克孜族牧民迁入新居",
-   "l": "zh",
-   "r": "non",
-   "p": "Kirghizes de Chine"
-  },
-  {
-   "t": "تاجیکستان واردات آرد را افزایش داد",
-   "l": "fa",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Kazajistán aumenta su producción de uranio",
-   "l": "es",
-   "r": "non",
-   "p": "voisin"
-  },
-  {
-   "t": "Узбекистан спростив візовий режим для туристів",
-   "l": "uk",
-   "r": "non",
-   "p": "voisin"
-  }
- ]
-}
+{"code": "KG", "titres": [
+  {"t": "Бишкек повышает тарифы на электроэнергию из-за маловодья", "l": "ru", "r": "oui"},
+  {"t": "В Киргизии вступил в силу закон о контроле за иностранным финансированием", "l": "ru", "r": "oui"},
+  {"t": "Депутаты Жогорку Кенеша одобрили изменения в налоговый кодекс", "l": "ru", "r": "oui"},
+  {"t": "Қырғызстан шекарадағы өткізу бекеттерін қайта ашты", "l": "kk", "r": "oui"},
+  {"t": "Қирғизистонда ҳукумат таркибида ўзгаришлар бўлди", "l": "uz", "r": "oui"},
+  {"t": "Бишкек ва Душанбе доир ба роҳи нави сарҳадӣ гуфтушунид мекунанд", "l": "tg", "r": "oui"},
+  {"t": "Kyrgyzstan tightens grip on independent media", "l": "en", "r": "oui"},
+  {"t": "Kyrgyz exports to Russia surge, raising sanctions evasion questions", "l": "en", "r": "oui"},
+  {"t": "Flash floods in Batken region destroy hundreds of homes", "l": "en", "r": "oui"},
+  {"t": "Le Kirghizistan interdit l'exploitation de l'uranium", "l": "fr", "r": "oui"},
+  {"t": "À Bichkek, la justice ordonne la dissolution d'un parti d'opposition", "l": "fr", "r": "oui"},
+  {"t": "Kirgistan verstaatlicht Goldmine und streitet mit Investoren", "l": "de", "r": "oui"},
+  {"t": "Nach Protesten in Osch lässt die Regierung das Internet drosseln", "l": "de", "r": "oui"},
+  {"t": "Kırgızistan ile Türkiye savunma sanayisinde yeni anlaşma imzaladı", "l": "tr", "r": "oui"},
+  {"t": "Bişkek yönetimi yabancı plakalı araçlara yeni vergi getiriyor", "l": "tr", "r": "oui"},
+  {"t": "中吉乌铁路吉尔吉斯斯坦段隧道开工", "l": "zh", "r": "oui"},
+  {"t": "吉尔吉斯斯坦议会通过新的矿业法", "l": "zh", "r": "oui"},
+  {"t": "قرقیزستان پوشیدن نقاب در اماکن عمومی را ممنوع کرد", "l": "fa", "r": "oui"},
+  {"t": "Kirguistán celebra elecciones con la oposición debilitada", "l": "es", "r": "oui"},
+  {"t": "キルギス、水力発電所の建設資金を国際社会に要請", "l": "ja", "r": "oui"},
+  {"t": "قيرغيزستان توقع اتفاقية لاستقطاب العمالة مع دول الخليج", "l": "ar", "r": "oui"},
+  {"t": "Тошкентда энг катта ош дамланди", "l": "uz", "r": "non", "p": "osh, le plat ouzbek"},
+  {"t": "Ош по-фергански: секреты идеального плова", "l": "ru", "r": "non", "p": "plat"},
+  {"t": "新疆克孜勒苏柯尔克孜自治州举办春耕仪式", "l": "zh", "r": "non", "p": "préfecture kirghize de Chine"},
+  {"t": "Iraqi Kurdistan resumes oil exports through Turkey", "l": "en", "r": "non", "p": "Kurdistan"},
+  {"t": "Le Kazakhstan choisit un consortium pour sa première centrale nucléaire", "l": "fr", "r": "non", "p": "pays voisin"},
+  {"t": "Kurdistan-Konflikt: Erbil und Bagdad streiten über Gehälter", "l": "de", "r": "non", "p": "Kurdistan"},
+  {"t": "Rhino count rises in Manas National Park in Assam", "l": "en", "r": "non", "p": "Manas en Inde"},
+  {"t": "Antalya'da Manas Caddesi'ndeki yol çalışması trafiği aksattı", "l": "tr", "r": "non", "p": "nom d'une rue turque"},
+  {"t": "Tajik farmers adopt drip irrigation in Sughd valley", "l": "en", "r": "non", "p": "pays voisin"},
+  {"t": "کردستان عراق فرودگاه اربیل را توسعه می‌دهد", "l": "fa", "r": "non", "p": "Kurdistan"},
+  {"t": "OshKosh unveils new airport fire truck", "l": "en", "r": "non", "p": "marque américaine"},
+  {"t": "В Таджикистане запустили новый блок гидроэлектростанции", "l": "ru", "r": "non", "p": "pays voisin"},
+  {"t": "Dans le Pamir afghan, les nomades kirghiz redoutent l'hiver", "l": "fr", "r": "non", "p": "Kirghiz d'Afghanistan"},
+  {"t": "天山天池景区冬季客流创新高", "l": "zh", "r": "non", "p": "Tian Shan côté chinois"},
+  {"t": "Uzbekistán inaugura una planta solar cerca de Samarcanda", "l": "es", "r": "non", "p": "pays voisin"},
+  {"t": "Curdistão iraquiano vai às urnas sob tensão", "l": "pt", "r": "non", "p": "Kurdistan"},
+  {"t": "Kyrgyz wrestler takes gold at Asian championships", "l": "en", "r": "a_part", "p": "lutte"},
+  {"t": "À cheval autour du lac Song-Köl, au cœur du Kirghizistan", "l": "fr", "r": "a_part", "p": "voyage"},
+  {"t": "Nomadenspiele in Kirgistan: Adlerjagd und Reiterkämpfe", "l": "de", "r": "a_part", "p": "jeux et spectacle"},
+  {"t": "Киргизский фильм получил приз на фестивале в Казани", "l": "ru", "r": "a_part", "p": "cinéma"},
+  {"t": "Isık Göl kıyısında mahsur kalan dağcı kurtarıldı", "l": "tr", "r": "a_part", "p": "fait divers"}
+]}

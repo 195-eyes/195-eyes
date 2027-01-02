@@ -1,45 +1,236 @@
-{"code": "PW", "titres": [
-  {"t": "Palau president vetoes bill on offshore drilling", "l": "en", "r": "oui"},
-  {"t": "Koror residents face water rationing as dry spell worsens", "l": "en", "r": "oui"},
-  {"t": "Ngerulmud lawmakers approve deportee agreement with Washington", "l": "en", "r": "oui"},
-  {"t": "Palauan court blocks land lease tied to foreign investors", "l": "en", "r": "oui"},
-  {"t": "US military to build radar site on Angaur", "l": "en", "r": "oui"},
-  {"t": "Babeldaob road repairs stall as funds run short", "l": "en", "r": "oui"},
-  {"t": "A Olbiil Era Kelulau a mla ngibesii a budget er a beluu", "l": "pau", "r": "oui"},
-  {"t": "A President er a Belau a milsodes er a Koror", "l": "pau", "r": "oui"},
-  {"t": "Palaos dénonce les pressions de Pékin sur son tourisme", "l": "fr", "r": "oui"},
-  {"t": "À Koror, le gouvernement interdit la pêche dans une nouvelle zone", "l": "fr", "r": "oui"},
-  {"t": "Palaos refuerza su alianza con Taiwán pese a las advertencias chinas", "l": "es", "r": "oui"},
-  {"t": "Palau verschärft Regeln gegen Sonnencreme zum Schutz der Riffe", "l": "de", "r": "oui"},
-  {"t": "パラオ政府、中国系サイバー攻撃を非難", "l": "ja", "r": "oui"},
-  {"t": "コロール州で停電相次ぐ、老朽化した発電設備が原因", "l": "ja", "r": "oui"},
-  {"t": "帕劳总统重申与台湾的邦交", "l": "zh", "r": "oui"},
-  {"t": "팔라우, 미국 추방자 수용 협정 승인", "l": "ko", "r": "oui"},
-  {"t": "Палау разрешит США разместить новые радары", "l": "ru", "r": "oui"},
-  {"t": "Palau amplia santuário marinho e limita barcos estrangeiros", "l": "pt", "r": "oui"},
-  {"t": "Palau, kukuha ng mas maraming manggagawang Pilipino", "l": "tl", "r": "oui"},
-  {"t": "بالاو ترفض عرضا صينيا لزيادة الرحلات السياحية", "l": "ar", "r": "oui"},
-  {"t": "Palau, il santuario marino riduce la pesca illegale, dice il governo di Koror", "l": "it", "r": "oui"},
-  {"t": "Diving Palau's Jellyfish Lake: what you need to know", "l": "en", "r": "a_part", "p": "voyage"},
-  {"t": "Palau wrestler wins gold at Micronesian Games", "l": "en", "r": "a_part", "p": "sport"},
-  {"t": "ペリリュー島の戦いを描く舞台、パラオの若者も出演", "l": "ja", "r": "a_part", "p": "culture"},
-  {"t": "Tauchparadies Palau: Zwischen Haien und Mantas", "l": "de", "r": "a_part", "p": "voyage"},
-  {"t": "Les contes de Palaos à l'honneur d'un festival océanien", "l": "fr", "r": "a_part", "p": "culture"},
-  {"t": "帕劳水母湖跻身潜水爱好者必游清单", "l": "zh", "r": "a_part", "p": "voyage"},
-  {"t": "Palau, traghetti per La Maddalena fermi per il maestrale", "l": "it", "r": "non", "p": "commune de Sardaigne"},
-  {"t": "Palau: turista tedesco soccorso al largo di Capo d'Orso", "l": "it", "r": "non", "p": "commune de Sardaigne"},
-  {"t": "El Palau de la Música anuncia la nova temporada", "l": "ca", "r": "non", "p": "palais en catalan"},
-  {"t": "El jutge del cas Palau fixa la data del judici", "l": "ca", "r": "non", "p": "affaire catalane du Palau de la Música"},
-  {"t": "El Palau Sant Jordi amplía su aforo para conciertos", "l": "es", "r": "non", "p": "salle de Barcelone"},
-  {"t": "El Govern traslada la reunión al Palau de la Generalitat", "l": "es", "r": "non", "p": "palais à Barcelone"},
-  {"t": "Palau-del-Vidre : la fête du verre attire les artisans", "l": "fr", "r": "non", "p": "village des Pyrénées-Orientales"},
-  {"t": "Palau-de-Cerdagne : une avalanche coupe la route", "l": "fr", "r": "non", "p": "village français"},
-  {"t": "Pfälzer Palaver um neue Windräder geht weiter", "l": "de", "r": "non", "p": "mot voisin"},
-  {"t": "Paleis Het Loo verwacht recordaantal bezoekers", "l": "nl", "r": "non", "p": "un palais, mot voisin"},
-  {"t": "Pałac Kultury zamknie taras widokowy na czas remontu", "l": "pl", "r": "non", "p": "mot signifiant palais"},
-  {"t": "Palo Alto council approves new housing towers", "l": "en", "r": "non", "p": "ville californienne au nom voisin"},
-  {"t": "Palau-sator recupera la muralla medieval", "l": "ca", "r": "non", "p": "village catalan"},
-  {"t": "Federated States of Micronesia swears in new cabinet", "l": "en", "r": "non", "p": "pays voisin"},
-  {"t": "Guam approves tax relief for typhoon victims", "l": "en", "r": "non", "p": "île voisine"},
-  {"t": "Palau-solità i Plegamans amplia la biblioteca municipal", "l": "ca", "r": "non", "p": "commune catalane"}
-]}
+{
+ "code": "PW",
+ "titres": [
+  {
+   "t": "Palau agrees to take deportees from the United States",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Koror braces for water rationing as reservoirs run dry",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "パラオ政府、観光客向けの環境税を引き上げ",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "帕劳总统府称遭中国网络攻击",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Les Palaos refusent de rompre avec Taïwan malgré les pressions de Pékin",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Palau weitet sein Fischereiverbot im Pazifik aus",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Palaos pide una moratoria sobre la minería submarina",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Palau, naghigpit sa pagpasok ng mga dayuhang manggagawa",
+   "l": "tl",
+   "r": "oui"
+  },
+  {
+   "t": "Nelayan Indonesia ditangkap otoritas Palau karena pencurian ikan",
+   "l": "id",
+   "r": "oui"
+  },
+  {
+   "t": "Pentagon builds long-range radar on Angaur as Pacific rivalry grows",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Babeldaob highway collapse cuts off Palau's international airport",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "팔라우, 선크림 규제 강화",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Палау согласилось принять высланных из США мигрантов",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "Palau alerta que subida do mar ameaça aldeias costeiras",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Palau, la Corte suprema boccia la legge sulle concessioni ai casinò",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "بالاو توقع اتفاقا أمنيا جديدا مع واشنطن",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Ngerulmud lawmakers reject plan for offshore crypto registry",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "帛琉立法機構通過年度預算",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Peleliu airfield restored by US Marines for military flights",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "パラオで大統領選、対中姿勢が争点",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Palau waarschuwt voor Chinese druk op kleine eilandstaten",
+   "l": "nl",
+   "r": "oui"
+  },
+  {
+   "t": "El Palau de la Música anuncia la nova temporada",
+   "l": "ca",
+   "r": "non",
+   "p": "palau, palais en catalan"
+  },
+  {
+   "t": "El Palau de la Generalitat obrirà les portes per Sant Jordi",
+   "l": "ca",
+   "r": "non",
+   "p": "palais à Barcelone"
+  },
+  {
+   "t": "Concierto multitudinario en el Palau Sant Jordi",
+   "l": "es",
+   "r": "non",
+   "p": "salle de Barcelone"
+  },
+  {
+   "t": "El Valencia Basket estrena su nuevo Palau",
+   "l": "es",
+   "r": "non",
+   "p": "salle de sport"
+  },
+  {
+   "t": "Palau, traghetti fermi per La Maddalena a causa del maestrale",
+   "l": "it",
+   "r": "non",
+   "p": "Palau, commune de Sardaigne"
+  },
+  {
+   "t": "Pulau kecil di Riau terancam tenggelam",
+   "l": "id",
+   "r": "non",
+   "p": "pulau, île en indonésien"
+  },
+  {
+   "t": "Pulau Pinang umum jadual baharu feri",
+   "l": "ms",
+   "r": "non",
+   "p": "pulau, île en malais"
+  },
+  {
+   "t": "Trinidad chefs compete for the best pelau",
+   "l": "en",
+   "r": "non",
+   "p": "pelau, plat de riz"
+  },
+  {
+   "t": "Palawan ranked among the world's best islands",
+   "l": "en",
+   "r": "non",
+   "p": "Palawan, aux Philippines"
+  },
+  {
+   "t": "Pilau rice recipes for a weeknight dinner",
+   "l": "en",
+   "r": "non",
+   "p": "pilau, plat"
+  },
+  {
+   "t": "Palau-del-Vidre : la fête du verre attire les curieux",
+   "l": "fr",
+   "r": "non",
+   "p": "village des Pyrénées-Orientales"
+  },
+  {
+   "t": "Pula uvodi nove cijene parkiranja",
+   "l": "hr",
+   "r": "non",
+   "p": "Pula, ville croate"
+  },
+  {
+   "t": "Palau-solità i Plegamans renova el mercat municipal",
+   "l": "ca",
+   "r": "non",
+   "p": "commune catalane"
+  },
+  {
+   "t": "Im Palais Palau beginnt die Sanierung des Festsaals",
+   "l": "de",
+   "r": "non",
+   "p": "nom d'un bâtiment"
+  },
+  {
+   "t": "Marshall Islands parliament building gutted by fire",
+   "l": "en",
+   "r": "non",
+   "p": "les îles Marshall, État voisin"
+  },
+  {
+   "t": "Bumagsak ang presyo ng palay sa Nueva Ecija",
+   "l": "tl",
+   "r": "non",
+   "p": "palay, le riz non décortiqué"
+  },
+  {
+   "t": "Diving Palau: swimming with jellyfish in a marine lake",
+   "l": "en",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "パラオで泳ぐ、ロックアイランドの旅",
+   "l": "ja",
+   "r": "a_part",
+   "p": "voyage"
+  },
+  {
+   "t": "Palau swimmers set national records at Pacific Games",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport"
+  },
+  {
+   "t": "Les récits traditionnels des Palaos exposés à Paris",
+   "l": "fr",
+   "r": "a_part",
+   "p": "culture"
+  },
+  {
+   "t": "帛琉美食之旅:在地海鮮怎麼吃",
+   "l": "zh",
+   "r": "a_part",
+   "p": "cuisine et voyage"
+  }
+ ]
+}

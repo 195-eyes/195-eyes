@@ -139,6 +139,66 @@
     "ko"
    ],
    "quoi": "nom du pays"
+  },
+  {
+   "mot": "Jan Thielbaai",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "baie"
+  },
+  {
+   "mot": "Spaanse Water",
+   "langues": [
+    "nl",
+    "en"
+   ],
+   "quoi": "lagune"
+  },
+  {
+   "mot": "Koningin Emmabrug",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "pont de la capitale"
+  },
+  {
+   "mot": "Queen Emma Bridge",
+   "langues": [
+    "en"
+   ],
+   "quoi": "pont de la capitale"
+  },
+  {
+   "mot": "Koningin Julianabrug",
+   "langues": [
+    "nl"
+   ],
+   "quoi": "pont de la capitale"
+  },
+  {
+   "mot": "Curoil",
+   "langues": [
+    "nl",
+    "en",
+    "pap"
+   ],
+   "quoi": "compagnie pétrolière publique"
+  },
+  {
+   "mot": "Yu di Kòrsou",
+   "langues": [
+    "pap"
+   ],
+   "quoi": "habitant en papiamento"
+  },
+  {
+   "mot": "库拉索总理",
+   "langues": [
+    "zh"
+   ],
+   "quoi": "premier ministre"
   }
  ],
  "metonymes": [
@@ -377,6 +437,26 @@
     "Otrobanda",
     "Handelskade"
    ]
+  },
+  {
+   "mot": "库拉索芦荟",
+   "langues": [
+    "zh"
+   ],
+   "sens": "l'aloès dit de Curaçao, ingrédient de cosmétiques",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
+  },
+  {
+   "mot": "ブルーキュラソー",
+   "langues": [
+    "ja"
+   ],
+   "sens": "la liqueur",
+   "ecarte_si": [],
+   "garde_si": [],
+   "toujours": true
   }
  ],
  "voisins": [

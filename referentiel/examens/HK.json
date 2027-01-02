@@ -1,45 +1,236 @@
-{"code": "HK", "titres": [
-  {"t": "香港立法会通过新的国家安全条例", "l": "zh", "r": "oui"},
-  {"t": "特首发表施政报告，聚焦北部都会区", "l": "zh", "r": "oui"},
-  {"t": "大埔火灾后政府成立独立委员会", "l": "zh", "r": "oui"},
-  {"t": "港股恒生指数收市急升逾三百点", "l": "zh", "r": "oui"},
-  {"t": "Hong Kong court convicts pro-democracy publisher", "l": "en", "r": "oui"},
-  {"t": "HKMA cuts base rate in step with the Fed", "l": "en", "r": "oui"},
-  {"t": "Cathay Pacific to hire thousands as traffic recovers", "l": "en", "r": "oui"},
-  {"t": "Kowloon residents face water supply disruption", "l": "en", "r": "oui"},
-  {"t": "Hong Kong : des primes offertes pour l'arrestation de militants exilés", "l": "fr", "r": "oui"},
-  {"t": "Hongkong verschärft Regeln für Kryptobörsen", "l": "de", "r": "oui"},
-  {"t": "香港の日本人学校、安全対策を強化", "l": "ja", "r": "oui"},
-  {"t": "홍콩 당국, 해외 도피 활동가 여권 취소", "l": "ko", "r": "oui"},
-  {"t": "Hong Kong disuelve el último gran partido opositor", "l": "es", "r": "oui"},
-  {"t": "Macau e Hong Kong vão coordenar resposta a tufões", "l": "pt", "r": "oui"},
-  {"t": "Гонконг стал крупнейшим центром торговли золотом в Азии", "l": "ru", "r": "oui"},
-  {"t": "هونغ كونغ تخفض سعر الفائدة الأساسي", "l": "ar", "r": "oui"},
-  {"t": "新界劏房住户盼加快上楼", "l": "zh", "r": "oui"},
-  {"t": "Hong Kong, il super tifone ferma voli e scuole", "l": "it", "r": "oui"},
-  {"t": "MTR fare freeze announced after public outcry", "l": "en", "r": "oui"},
-  {"t": "Rechtbank Hongkong wijst beroep van activisten af", "l": "nl", "r": "oui"},
-  {"t": "Pekerja migran di Hong Kong tuntut kenaikan upah minimum", "l": "id", "r": "oui"},
-  {"t": "港队剑击选手世锦赛夺金", "l": "zh", "r": "a_part", "p": "sport"},
-  {"t": "Hong Kong's neon sign makers find new audience in art galleries", "l": "en", "r": "a_part", "p": "culture"},
-  {"t": "Dim sum, trams et randonnées : trois jours à Hong Kong", "l": "fr", "r": "a_part", "p": "voyage"},
-  {"t": "深水埗老字号云吞面店结业", "l": "zh", "r": "a_part", "p": "cuisine"},
-  {"t": "野猪闯入港铁车厢，乘客虚惊一场", "l": "zh", "r": "a_part", "p": "fait divers sans portée nationale"},
-  {"t": "Hongkonger Rugby-Siebener locken Fans aus aller Welt", "l": "de", "r": "a_part", "p": "sport"},
-  {"t": "Glasgow exhibition recalls how the Hong Kong flu emptied local schools", "l": "en", "r": "non", "p": "épidémie historique racontée à Glasgow"},
-  {"t": "Grippe de Hong Kong : il y a plus de cinquante ans, Toulouse comptait ses morts", "l": "fr", "r": "non", "p": "épidémie historique en France"},
-  {"t": "King Kong musical announces Manchester dates", "l": "en", "r": "non", "p": "King Kong"},
-  {"t": "Hong Kong, el bazar chino de Vigo, cierra tras 30 años", "l": "es", "r": "non", "p": "nom d'un commerce"},
-  {"t": "Restaurant Hongkong in Husum nach Küchenbrand geschlossen", "l": "de", "r": "non", "p": "nom d'un restaurant"},
-  {"t": "Honking Kong: Bristol driver fined for gorilla costume stunt", "l": "en", "r": "non", "p": "jeu de mots"},
-  {"t": "Mong Kok-themed night market opens in Toronto", "l": "en", "r": "non", "p": "événement à Toronto"},
-  {"t": "Calçadão de Hong Kong, em Londrina, ganha nova iluminação", "l": "pt", "r": "non", "p": "surnom d'un lieu au Brésil"},
-  {"t": "Macau casino revenue beats forecasts", "l": "en", "r": "non", "p": "Macao voisin"},
-  {"t": "深圳发布房地产新政", "l": "zh", "r": "non", "p": "ville voisine de Chine continentale"},
-  {"t": "香港路小学百年校庆，青岛校友返校", "l": "zh", "r": "non", "p": "rue « Hong Kong » à Qingdao"},
-  {"t": "Кинг-Конг из шин появился во дворе в Перми", "l": "ru", "r": "non", "p": "King Kong"},
-  {"t": "Hong Kong Garden, la canzone torna in classifica a Londra", "l": "it", "r": "non", "p": "titre d'une chanson"},
-  {"t": "Rue de Hong-Kong à Rennes : les travaux prolongés d'un mois", "l": "fr", "r": "non", "p": "nom de rue"},
-  {"t": "New Donkey Kong game tops holiday sales charts", "l": "en", "r": "non", "p": "jeu vidéo"},
-  {"t": "Hongkong, het paard van een Friese fokker, wint in Zwolle", "l": "nl", "r": "non", "p": "nom d'un cheval"}
-]}
+{
+ "code": "HK",
+ "titres": [
+  {
+   "t": "Hong Kong court convicts former newspaper staff under security law",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "香港通过新例收紧网络安全监管",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "港府宣布削减公务员编制应对财赤",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "香港の高層住宅火災、当局が改修業者を捜査",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "Hong Kong offre des primes pour arrêter des militants exilés",
+   "l": "fr",
+   "r": "oui"
+  },
+  {
+   "t": "Hongkong verschärft Regeln für ausländische Gewerkschaften",
+   "l": "de",
+   "r": "oui"
+  },
+  {
+   "t": "Hong Kong celebra unas legislativas solo con candidatos leales a Pekín",
+   "l": "es",
+   "r": "oui"
+  },
+  {
+   "t": "Hang Seng slides as property developers miss bond payments",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Hồng Kông siết điều kiện cấp thị thực cho lao động nước ngoài",
+   "l": "vi",
+   "r": "oui"
+  },
+  {
+   "t": "Pemerintah Hong Kong naikkan upah minimum pekerja rumah tangga asing",
+   "l": "id",
+   "r": "oui"
+  },
+  {
+   "t": "Mga Pilipinong kasambahay sa Hong Kong, may bagong patakaran sa kontrata",
+   "l": "tl",
+   "r": "oui"
+  },
+  {
+   "t": "홍콩, 가상자산 거래소 인가 확대",
+   "l": "ko",
+   "r": "oui"
+  },
+  {
+   "t": "Kowloon landlords face crackdown over subdivided flats",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "國泰航空擴大招聘 港府放寬外勞限制",
+   "l": "zh",
+   "r": "oui"
+  },
+  {
+   "t": "Власти Гонконга запретили приложение, связанное с протестами",
+   "l": "ru",
+   "r": "oui"
+  },
+  {
+   "t": "هونغ كونغ تلغي ضريبة على مشتري العقارات الأجانب",
+   "l": "ar",
+   "r": "oui"
+  },
+  {
+   "t": "Justiça de Hong Kong decide a favor de casais do mesmo sexo em disputa sobre habitação",
+   "l": "pt",
+   "r": "oui"
+  },
+  {
+   "t": "Hong Kong lawmakers approve land sale plan for the Northern Metropolis",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "Hong Kong, allerta massima per il tifone: chiuse Borsa e scuole",
+   "l": "it",
+   "r": "oui"
+  },
+  {
+   "t": "Chek Lap Kok airport opens third runway as Hong Kong chases lost traffic",
+   "l": "en",
+   "r": "oui"
+  },
+  {
+   "t": "香港当局、海外在住の活動家の旅券を取り消し",
+   "l": "ja",
+   "r": "oui"
+  },
+  {
+   "t": "King Kong returns to the big screen with a new roar",
+   "l": "en",
+   "r": "non",
+   "p": "King Kong"
+  },
+  {
+   "t": "La grippe de Hong Kong de 1968, une pandémie oubliée racontée par les archives de Lyon",
+   "l": "fr",
+   "r": "non",
+   "p": "le nom d'une pandémie, sujet français d'histoire"
+  },
+  {
+   "t": "台北新開港式茶餐廳大排長龍",
+   "l": "zh",
+   "r": "non",
+   "p": "restaurant de style hongkongais à Taïwan"
+  },
+  {
+   "t": "Vancouver's Victoria neighbourhood bakery wins award for Hong Kong-style egg tarts",
+   "l": "en",
+   "r": "non",
+   "p": "cuisine de style hongkongais au Canada"
+  },
+  {
+   "t": "Dubai tops expat survey, ahead of Singapore, London and Hong Kong",
+   "l": "en",
+   "r": "non",
+   "p": "Dubaï en tête, Hong Kong cité dans une liste"
+  },
+  {
+   "t": "Côte d'Ivoire : à Kong, la mosquée en terre restaurée",
+   "l": "fr",
+   "r": "non",
+   "p": "Kong, ville ivoirienne"
+  },
+  {
+   "t": "Hồng Hà khai trương trung tâm thương mại mới ở Hà Nội",
+   "l": "vi",
+   "r": "non",
+   "p": "Hồng, mot vietnamien"
+  },
+  {
+   "t": "Kong Harald utskrevet fra sykehus etter kontroll",
+   "l": "no",
+   "r": "non",
+   "p": "kong veut dire roi en norvégien"
+  },
+  {
+   "t": "Kong Frederik åbner ny bro i Jylland",
+   "l": "da",
+   "r": "non",
+   "p": "kong veut dire roi en danois"
+  },
+  {
+   "t": "香港路步行街改造完工 青島市民新添好去處",
+   "l": "zh",
+   "r": "non",
+   "p": "rue de Hong Kong à Qingdao"
+  },
+  {
+   "t": "Donkey Kong fans queue overnight for new console",
+   "l": "en",
+   "r": "non",
+   "p": "Donkey Kong, jeu vidéo"
+  },
+  {
+   "t": "Macau casinos report best month in five years",
+   "l": "en",
+   "r": "non",
+   "p": "Macao, le voisin"
+  },
+  {
+   "t": "深圳前海發布新一批人工智能扶持政策",
+   "l": "zh",
+   "r": "non",
+   "p": "Shenzhen, la voisine"
+  },
+  {
+   "t": "El hongo que amenaza los olivares de Jaén",
+   "l": "es",
+   "r": "non",
+   "p": "hongo, champignon"
+  },
+  {
+   "t": "HSBC streicht Stellen in London und Frankfurt",
+   "l": "de",
+   "r": "non",
+   "p": "banque britannique au nom lié à la ville"
+  },
+  {
+   "t": "長崎の香港上海銀行旧支店、保存修理へ",
+   "l": "ja",
+   "r": "non",
+   "p": "ancienne banque à Nagasaki"
+  },
+  {
+   "t": "Hong Kong sevens: Fiji crush New Zealand in final",
+   "l": "en",
+   "r": "a_part",
+   "p": "sport joué à Hong Kong"
+  },
+  {
+   "t": "香港電影金像獎公布提名名單",
+   "l": "zh",
+   "r": "a_part",
+   "p": "cinéma"
+  },
+  {
+   "t": "Quarante-huit heures à Hong Kong : nos adresses de dim sum",
+   "l": "fr",
+   "r": "a_part",
+   "p": "voyage et cuisine"
+  },
+  {
+   "t": "香港の猫カフェで迷子の猫が一週間ぶりに発見",
+   "l": "ja",
+   "r": "a_part",
+   "p": "fait divers"
+  },
+  {
+   "t": "Art fair week brings collectors back to Hong Kong",
+   "l": "en",
+   "r": "a_part",
+   "p": "culture"
+  }
+ ]
+}

@@ -140,6 +140,15 @@ class Vingt4Heures(unittest.TestCase):
 
 
 class QuiParle(unittest.TestCase):
+    def test_le_plus_severe_des_deux_crans(self):
+        """Un pays monte après son examen, ou après le contrôle de la semaine. L'un n'efface jamais l'autre."""
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(editer, "RACINE", pathlib.Path(d)):
+            (pathlib.Path(d) / "referentiel").mkdir()
+            self.assertEqual(editer.crans(), {})
+            for nom, x in (("seuils-examens", {"LU": 1, "VU": 1}), ("seuils", {"LU": 2, "FR": 1, "VU": 0})):
+                (pathlib.Path(d) / f"referentiel/{nom}.json").write_text(json.dumps(x), encoding="utf-8")
+            self.assertEqual(editer.crans(), {"LU": 2, "VU": 1, "FR": 1})
+
     def parlent(self, *paires, crans=None):
         return {p: sorted(d) for p, d in editer.regards(fenetre(*paires), crans or {})[0].items()}
 
@@ -186,26 +195,31 @@ class ATraduire(unittest.TestCase):
         self.assertEqual(len(liste), 2 * (editer.MONTRES + editer.RESERVE))
         self.assertEqual(sum(x["resume"] == "résumé" for x in liste), 1)
 
-    def test_le_partage_garde_tout_et_reunit_les_pays(self):
+    def test_le_partage_garde_tout_et_l_ordre(self):
         liste = [{"id": n, "pour": [f"P{n % 7}"] if n % 5 else [], "part": []} for n in range(1000)]
         parts = editer.partager(liste, 6)
         self.assertEqual(sorted(x["id"] for p in parts for x in p), list(range(1000)))
-        libres = [sum(not x["pour"] for x in p) for p in parts]
-        self.assertLessEqual(max(libres) - min(libres), 1)  # les titres sans pays ne s'entassent pas chez la première
-        self.assertLessEqual(max(map(len, parts)) - min(map(len, parts)), 2)
-        for p in parts:
-            self.assertEqual([x["id"] // 576 for x in p], sorted(x["id"] // 576 for x in p))  # les plus utiles d'abord, chez chacune
-            self.assertLessEqual(len({x["pour"][0] for x in p[:96] if x["pour"]}), 3)
-            self.assertEqual([x["id"] for x in p[:90]], sorted(x["id"] for x in p[:90]))
+        self.assertLessEqual(max(map(len, parts)) - min(map(len, parts)), 1)
+        for p in parts:  # les plus utiles d'abord, chez chacune
+            self.assertEqual([x["id"] for x in p], sorted(x["id"] for x in p))
+            self.assertLess(p[9]["id"], 60)
 
     def test_un_evenement_reste_entier(self):
         """Les questions d'un même événement vont ensemble, et les événements se répartissent."""
         liste = [{"id": n, "pour": [], "part": [], "meme": [[f"t{n // 10}", "fr", "Un titre"]]} for n in range(60)] + [{"id": n, "pour": ["FR"], "part": []} for n in range(60, 300)]
         parts = editer.partager(liste, 6)
         self.assertEqual(sorted(x["id"] for p in parts for x in p), list(range(300)))
-        self.assertEqual([len({x["meme"][0][0] for x in p if "meme" in x}) for p in parts], [1] * 6)
+        tetes = [{x["meme"][0][0] for x in p if "meme" in x} for p in parts]
+        self.assertEqual(sum(map(len, tetes)), 6)
         self.assertEqual([len(p) for p in parts], [50] * 6)
         self.assertEqual(editer.partager([], 6), [[]] * 6)
+
+    def test_un_pays_vide_passe_d_abord_par_ses_regards_les_plus_fournis(self):
+        xs = [article(f"{s}{n}", s) for s, combien in (("a1.de", 1), ("a1.jp", 5)) for n in range(combien)]
+        f = fenetre((xs, OUI))
+        parlent, part = editer.regards(f, {})
+        premier = editer.a_traduire(f, parlent, part, editer.depeches(f))[0]
+        self.assertEqual({editer.identite(a): a["de"] for a in xs}[premier["id"]], "JP")
 
     def test_ce_qui_est_fait_n_est_pas_redemande(self):
         f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))
@@ -554,6 +568,8 @@ class Assembler(unittest.TestCase):
         f = confirmer(fenetre(([article(n, s) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))
         e, preuves = self.edition(f, attente=frozenset({"FR"}))
         self.assertEqual((e["vues"]["FR"], e["titres"], preuves), ({"attente": True}, [], {}))
+        self.assertIn(["FR", 1.0], self.edition(f)[0]["pays"]["DE"]["regarde"])
+        self.assertNotIn("regarde", e["pays"]["DE"])  # et la fiche des autres ne le nomme pas
 
     def test_les_comptages_ne_contiennent_aucun_titre(self):
         f = confirmer(fenetre(([article(n, s, k=["Q1"]) for s in ("a1.de", "a2.de") for n in range(2)], OUI)))

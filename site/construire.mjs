@@ -53,6 +53,8 @@ export function faireCommuns(site, peau) {
   const enligne = Object.fromEntries(ENLIGNE.map((n) => [n, enferme(nav(n))]));
   const fuseaux = JSON.parse(fs.readFileSync(path.join(ICI, 'fuseaux.json'), 'utf8'));
   const bouts = Object.fromEntries(LANGUES.map((l) => [l, Object.fromEntries(site.pays.map((p) => [p.code, site.adresse('aujourdhui', l, p.code).split('/').at(-1)]))]));
+  // À la racine, sans lien dans la page : l'iPhone la trouve là, et aucun autre navigateur ne la charge pour rien.
+  fichiers['apple-touch-icon.png'] = lire('icones/icone-180.png');
   fichiers['partage.png'] = lire(`icones/${peau.partage}`);
   fichiers['hors-ligne.js'] = `const RIEN=${JSON.stringify(Object.fromEntries(LANGUES.map((l) => [l, site.textes[l].commun.etats.hors_ligne_rien])))};\n${assembler(nav('hors-ligne'))}`;
   for (const f of peau.licences) fichiers[`licences/${f}`] = lire(`polices/${f}`);

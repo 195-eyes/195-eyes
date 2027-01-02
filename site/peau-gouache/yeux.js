@@ -49,7 +49,8 @@ async function dresser(boite) {
   const liste = $$('li', boite).map((li) => ({ li, code: li.dataset.pays, etat: li.dataset.etat, part: Number(li.dataset.part ?? 0), nom: li.querySelector('span').textContent }));
   if (!liste.length || !boite.clientWidth) return;
   const seul = boite.dataset.mur === 'seul'; try { await (seul ? prendre(liste[0].code, composer(boite, liste).yeux[0].r) : peinture()); } catch { rate(); return; }
-  if (!boite.isConnected || !boite.clientWidth) return;
+  // Une planche arrivée trop tard : la liste est déjà là, et elle y reste.
+  if (!boite.isConnected || !boite.clientWidth || racine.classList.contains('sans-yeux')) return;
   const s = composer(boite, liste); const etats = new Map(liste.map((p) => [p.code, p])); let m = murs.get(boite);
   if (!m) { m = new Yeux(boite, { matiere: MATIERE, densite: 2, arrete }); m.sansClin = boite.dataset.mur === 'manque'; murs.set(boite, m); }
   const yeux = s.yeux.filter((y) => !y.vous).map((y) => { const p = etats.get(y.code); return couleurs({ vide: p.etat === 'vide' || p.etat === 'echec', ouvert: p.etat === 'ouvert' ? (boite.dataset.mur === 'seul' ? .62 : .34 + .24 * p.part) : 0, ...y }); });
@@ -86,7 +87,8 @@ function marges() {
   for (const e of $$('.garde')) { visages.delete(e); e.remove(); } if (!large()) return;
   const main = document.querySelector('main').getBoundingClientRect(); const col = document.querySelector('.haut')?.getBoundingClientRect(); if (!col) return;
   const bord = 14; const aile = Math.min(col.left, innerWidth - col.right) - bord; if (aile < 130) return; const mur = document.querySelector('.mur'); const fond = mur ? mur.getBoundingClientRect().bottom - main.top : 60; const bas = [fond, fond]; let cote = 0; const neufs = [];
-  for (const [i, a] of $$('main .titre').entries()) {
+  // Un titre rangé dans un bloc fermé ne se mesure pas : le demander coûterait une mise en page à chacun.
+  for (const [i, a] of $$('main .titre').filter((x) => !x.closest('details:not([open])')).entries()) {
     if (!a.offsetParent || !a.dataset.code) continue; const q = a.getBoundingClientRect(); const r = Math.min(168, aile * .37) * [1, .80, .92, .74, .86][i % 5]; const y = q.top - main.top + Math.min(q.height * .42, 90);
     const d = [cote, 1 - cote].find((k) => y - r * .8 > bas[k] + 16); if (d === undefined) continue; cote = 1 - d; bas[d] = y + r * .8; neufs.push([a, d, r, y - (q.top - main.top), (d ? col.right - q.right : q.left - col.left) + bord + (aile - 2.12 * r) * [.42, .60, .30, .55, .48][i % 5]]);
   }
@@ -99,8 +101,8 @@ const tout = () => { largeur = innerWidth; hauteur = innerHeight; for (const b o
 function partir() {
   tout();
   // La recherche d'un sujet remplace le mur et les titres : ils se repeignent.
-  let attente; new MutationObserver((l) => { if (!l.some((x) => [...x.addedNodes].some((n) => n.nodeType === 1 && !n.matches('canvas, .garde') && (n.matches('[data-mur], section, .titre') || n.querySelector('[data-mur], .titre'))))) return; clearTimeout(attente); attente = setTimeout(() => { for (const [b, m] of murs) if (!b.isConnected) { m.fermer(); murs.delete(b); } for (const b of $$('[data-mur]')) if (!murs.has(b)) dresser(b); for (const e of $$('.visage')) if (!visages.has(e)) guetter(e); marges(); }, 30); }).observe(document.querySelector('main'), { childList: true, subtree: true });
-  document.addEventListener('toggle', (e) => { if (e.target.matches?.('main details')) marges(); }, true);
+  const principal = document.querySelector('main'); let attente; if (principal) new MutationObserver((l) => { if (!l.some((x) => (x.type === 'attributes' ? !x.target.hidden && (x.target.matches('[data-mur]') || x.target.querySelector('[data-mur]')) : [...x.addedNodes].some((n) => n.nodeType === 1 && !n.matches('canvas, .garde') && (n.matches('[data-mur], section, .titre') || n.querySelector('[data-mur], .titre')))))) return; clearTimeout(attente); attente = setTimeout(() => { for (const [b, m] of murs) if (!b.isConnected) { m.fermer(); murs.delete(b); } for (const b of $$('[data-mur]')) if (!murs.has(b)) dresser(b); for (const e of $$('.visage')) if (!visages.has(e)) guetter(e); marges(); }, 30); }).observe(principal, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
+  document.addEventListener('toggle', (e) => { if (e.target.matches?.('main details:not(.plus)')) marges(); }, true);
   let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { if (innerWidth !== largeur || (large() && innerHeight !== hauteur)) tout(); }, 120); });
   new MutationObserver((l) => {
     if (l.some((x) => x.attributeName === 'data-mode')) { enMode(racine.dataset.mode); for (const m of murs.values()) m.repeindre(); for (const v of visages.values()) v.tout(); }

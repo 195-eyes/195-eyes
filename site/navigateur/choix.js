@@ -30,7 +30,7 @@ place.addEventListener('click', async (e) => {
   if (e.target.closest('[data-tout-effacer]')) {
     // Tout : les suivis, le pays, la langue, l'arrêt des animations, et la page gardée pour lire hors ligne.
     for (const s of ['localStorage', 'sessionStorage']) try { for (const k of Object.keys(window[s])) if (k.startsWith('195.')) window[s].removeItem(k); } catch { /* un navigateur qui refuse la réserve n'a rien gardé */ }
-    document.documentElement.classList.remove('arret');
+    document.documentElement.classList.remove('arret'); delete document.documentElement.dataset.mode;
     await caches?.delete('derniere-page').catch(() => {});
     for (const r of await navigator.serviceWorker?.getRegistrations?.() ?? []) await r.unregister();
     dessiner(t('suivre.efface'));

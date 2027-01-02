@@ -71,7 +71,6 @@ export class Yeux {
     document.addEventListener("visibilitychange", () => { if (!document.hidden) this.reveiller(); });
   }
   get fige() { return this.o.arrete() || this.calme.matches; }
-  pres(p) { if (this.m.portrait) Yeux.portrait(this.m, p.main ?? Yeux.main(this.m, p.code)); }
   // Les mêmes yeux, peints une fois sur une toile à part : l'image à partager.
   static tableau(m, l, h, liste) {
     const [fond, vie] = [0, 1].map(() => Object.assign(document.createElement("canvas"), { width: l, height: h })); const e = Object.assign(Object.create(Yeux.prototype), { m, d: 1, o: { arrete: () => true }, places: new Map(), actifs: new Set(), xf: fond.getContext("2d"), xv: vie.getContext("2d") });
@@ -161,10 +160,6 @@ export class Yeux {
       if (immediat || this.fige || p.vide || p.o < .001 && p.but < .001 && !p.clin) { p.gx = p.bx = bx; p.gy = p.by = by; } else { p.glisse = { t0: t + this.al() * 160, d: 640 + this.al() * 200, x0: p.gx, y0: p.gy }; p.bx = bx; p.by = by; this.actifs.add(p); }
     }
     if (immediat || this.fige) this.tout(); this.reveiller();
-  }
-  ouvrir(etats, { immediat = false } = {}) {
-    const t = performance.now(); for (const p of this.places.values()) { const o = p.garde ?? etats[p.code] ?? 0; if (Math.abs(o - p.but) < .005) continue; p.but = o; if (immediat || this.fige) p.o = o; else { p.leve = { t0: t + this.al() * 420, d: o > p.o ? 620 + this.al() * 260 : 260, o0: p.o }; this.actifs.add(p); } }
-    if (immediat || this.fige) this.tout(); else this.decor(); this.reveiller();
   }
   // « Arrêter les animations » : chaque œil se pose tout de suite, dans son état final.
   arreter() { if (!this.o.arrete()) { this.reveiller(); return; } for (const p of this.places.values()) { p.clin = p.leve = p.glisse = null; p.o = p.but; p.gx = p.bx; p.gy = p.by; p.souffle = 0; } this.actifs.clear(); this.tout(); }

@@ -166,7 +166,7 @@ export const peau = {
     return { avant: ['nuit-haut', ...(mur ? ['gouache'] : []), ...(page.includes('data-mur="seul"') ? ['main-0'] : [])], apres: ['nuit', ...(petits && !mur ? ['gouache'] : [])] };
   },
   image: 'image.js',
-  icones: ['icone.svg', 'icone-180.png', 'icone-192.png', 'icone-512.png'],
+  icones: ['icone.svg', 'icone-192.png', 'icone-512.png'],
   partage: 'partage.png',
   couleur: '#2b333a',
   corps: (v, t) => v.genre === 'racine' ? racine(v) : html`${dessins}${tete(v, t)}${v.tot}${main(v, t)}${pied(v, t)}${barre(v, t)}`,

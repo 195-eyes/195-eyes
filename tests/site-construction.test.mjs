@@ -34,7 +34,7 @@ after(() => fs.rmSync(D, { recursive: true, force: true }));
 test('toutes les pages sont là, dans les six langues, sous dix mille fichiers', () => {
   assert.ok(bilan.pages.length >= 220 * 3 * 6 + 6 * 14 && bilan.fichiers < 10_000, `${bilan.pages.length} pages, ${bilan.fichiers} fichiers`); assert.equal(noms.length, bilan.fichiers);
   const par = (l) => bilan.pages.filter((p) => p.u.startsWith(`/${l}/`)).length; for (const l of LANGUES) assert.equal(par(l), par('fr'), l);
-  for (const f of ['index.html', '404.html', 'robot.html', 'robots.txt', 'llms.txt', '.well-known/security.txt', 'plan.xml', 'hors-ligne.js', 'partage.png', '_headers', ...LANGUES.map((l) => `${l}/404.html`)]) assert.ok(fs.existsSync(path.join(sortie, f)), f);
+  for (const f of ['index.html', '404.html', 'robot.html', 'robots.txt', 'llms.txt', '.well-known/security.txt', 'plan.xml', 'hors-ligne.js', 'apple-touch-icon.png', 'partage.png', '_headers', ...LANGUES.map((l) => `${l}/404.html`)]) assert.ok(fs.existsSync(path.join(sortie, f)), f);
   assert.ok(preparer(sortie).fichiers.size >= bilan.fichiers - 1, 'l’envoi accepte ce dossier');
 });
 

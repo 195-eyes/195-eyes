@@ -25,14 +25,16 @@ export function semer({ grille, tailles, boite, trou = null, fixes = [], vous = 
   // Au-dessus du texte, aucun trou : tant qu'un œil tient dans un vide, le voisin le plus proche qui dort encore sur un côté y vient.
   const combler = () => {
     if (!trou) return; const haut = (a) => a.y < trou.y0 && a.x > trou.x0 && a.x < trou.x1;
+    // Seuls les yeux de cette bande comptent : les autres sont trop loin pour y toucher.
+    const bande = yeux.filter((a) => a.y - a.r < trou.y0 && a.x + a.r > trou.x0 - 90 && a.x - a.r < trou.x1 + 90);
     for (let n = 0; n < 40; n++) {
       let mieux = 0; let cx = 0; let cy = 0;
-      for (let v = y + 10; v < trou.y0 - 8; v += 7) for (let u = trou.x0 - 20; u < trou.x1 + 20; u += 9) {
-        let d = Math.min((v - y) * plat, (trou.y0 - v) * plat); for (const a of yeux) { d = Math.min(d, Math.hypot(a.x - u, (a.y - v) * plat) - a.r); if (d <= mieux) break; } if (d > mieux) { mieux = d; cx = u; cy = v; }
+      for (let v = y + 10; v < trou.y0 - 8; v += 9) for (let u = trou.x0 - 20; u < trou.x1 + 20; u += 12) {
+        let d = Math.min((v - y) * plat, (trou.y0 - v) * plat); for (const a of bande) { d = Math.min(d, Math.hypot(a.x - u, (a.y - v) * plat) - a.r); if (d <= mieux) break; } if (d > mieux) { mieux = d; cx = u; cy = v; }
       }
       if (mieux < R * .58) return;
       const a = yeux.filter((b) => b.dur && !haut(b) && !noms[b.code] && b.r * .74 <= mieux).sort((b, c) => Math.hypot(b.x - cx, b.y - cy) - Math.hypot(c.x - cx, c.y - cy))[0]; if (!a) return;
-      a.x = cx; a.y = cy; a.r = Math.min(a.r, mieux); a.e1 = a.e2 = 0;
+      a.x = cx; a.y = cy; a.r = Math.min(a.r, mieux); a.e1 = a.e2 = 0; if (!bande.includes(a)) bande.push(a);
     }
   };
   const detendre = (fois, large) => { for (let n = 0; n < fois; n++) {

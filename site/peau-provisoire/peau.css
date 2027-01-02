@@ -10,7 +10,7 @@ html { background: var(--fond); color: var(--encre); font: 1rem/1.55 "Yeux Latin
 :root[lang="ar"] { font-family: "Yeux Arabe", system-ui, sans-serif; line-height: 1.8; }
 body { margin: 0; overflow-wrap: anywhere; } th, td { overflow-wrap: break-word; }
 .attend main { visibility: hidden; }
-[hidden], :root:not(.js) .si-js, .perime .titre { display: none !important; }
+[hidden], :root:not(.js) .si-js, .perime :is(.titre, .presse, .preuve) { display: none !important; }
 .cache { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .passer { position: absolute; inset-inline-start: -999rem; } .passer:focus { inset-inline-start: 1rem; inset-block-start: 1rem; background: var(--encre); color: var(--fond); padding: .75rem 1rem; z-index: 9; }
 h1, h2, h3, h4, p, ul, ol { margin: 0; padding: 0; } ul, ol { list-style: none; }

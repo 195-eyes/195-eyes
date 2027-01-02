@@ -43,7 +43,7 @@ const silence = (v, t) => html`<p class="note" data-tu="${v.silence ?? ''}"${v.s
 const maj = (v, t) => html`<p class="maj">${t.h('commun.maj.date', dateHeure(v.heure, t))}.${!v.sommeil && html` ${t.h('commun.maj.prochaine', { heure: moment(v.prochaine, t, 'heure') })}`}</p>
 ${v.sommeil && note(t('commun.etats.sommeil'))}
 ${v.heureVue && note(t.h('commun.etats.pays_ancien', dateHeure(v.heureVue, t)))}
-${['gdelt', 'flux'].map((s) => ['absent', 'partiel'].includes(v.sources[s]) && note(t(`commun.etats.${s}_${v.sources[s]}`)))}${silence(v, t)}${!v.sommeil && html`<p class="note" data-retard="${v.prochaine}" hidden>${t.h('commun.etats.page_ancienne', dateHeure(v.heure, t))}</p>`}<p class="note" data-hors-ligne hidden>${t.h('commun.etats.hors_ligne', dateHeure(v.heure, t))}</p><p class="note" data-copie hidden>${t.h('commun.etats.copie', dateHeure(v.heure, t))}</p>${v.tot}`;
+${['gdelt', 'flux', 'traduction'].map((s) => ['absent', 'partiel'].includes(v.sources[s]) && note(t(`commun.etats.${s}_${v.sources[s]}`)))}${silence(v, t)}${!v.sommeil && html`<p class="note" data-retard="${v.prochaine}" hidden>${t.h('commun.etats.page_ancienne', dateHeure(v.heure, t))}</p>`}<p class="note" data-hors-ligne hidden>${t.h('commun.etats.hors_ligne', dateHeure(v.heure, t))}</p><p class="note" data-copie hidden>${t.h('commun.etats.copie', dateHeure(v.heure, t))}</p>${v.tot}`;
 
 const legende = (t, f) => html`<ul class="legende">${[['ouvert', 0.6], ['ferme', 0], ['vide', 0]].map(([e, p]) => html`<li>${oeil(e, p)} ${t(`aujourdhui.mur.${e}`, f)}</li>`)}</ul>`;
 const classement = (xs, t) => html`<ol class="classement">${xs.map((x) => html`<li><a href="${x.u}">${x.nom}</a> <span class="note">${t(x.unite ?? 'commun.nombres.pays', { n: x.n })}</span></li>`)}</ol>`;
@@ -81,19 +81,19 @@ const sujets = (v, t) => html`${entete(v.onglets[1].nom, v.onglets[1].phrase, ma
 const sujet = (v, t) => html`${entete(v.titre, null, maj(v, t))}${mur(v.corps.mur, t)}${reponse(v.corps.reponse, t)}${v.suite}${nonLus(v.corps, t)}${jour(v.corps, t)}`;
 
 const comparer = (v, t) => html`${entete(v.onglets[2].nom, v.onglets[2].phrase, maj(v, t))}
-${v.corps.evenements.length === 0 && html`<p>${t('comparer.vide')} ${t('comparer.vide_detail')}</p>`}
-${v.corps.evenements.map((e) => html`<section class="evenement" id="${e.code}"${tu(e.tete)}><h2>${e.tete.t ?? e.tete.o}</h2><p>${e.intro}</p><ol class="sept">${e.lignes.map((x) => html`<li data-ligne="${x.pays}">${titre(x, t)}${e.autres.length > 0 && html`<button type="button" class="si-js" data-remplacer>${t('comparer.remplacer')}</button>`}</li>`)}</ol>${v.suite}${auto([...e.lignes, ...e.autres], t)}
+${v.corps.evenements.length === 0 && !v.sommeil && html`<p>${t('comparer.vide')} ${t('comparer.vide_detail')}</p>`}
+${v.corps.evenements.map((e) => html`<section class="evenement" id="${e.code}"${tu(e.tete)}><h2 class="presse">${e.tete.t ?? e.tete.o}</h2><p>${e.intro}</p><ol class="sept">${e.lignes.map((x) => html`<li data-ligne="${x.pays}">${titre(x, t)}${e.autres.length > 0 && html`<button type="button" class="si-js" data-remplacer>${t('comparer.remplacer')}</button>`}</li>`)}</ol>${v.suite}${auto([...e.lignes, ...e.autres], t)}
 ${e.autres.length > 0 && html`<details><summary>${t('comparer.remplacer_par')}</summary><ul class="autres">${e.autres.map((x) => html`<li data-ligne="${x.pays}">${titre(x, t)}</li>`)}</ul></details>`}</section>`)}
 ${note(t('comparer.note'))}<section><h2>${t('comparer.choix')}</h2><p>${t('comparer.choix_detail')}</p></section>`;
 
 function inapercu(v, t) {
   const c = v.corps; const { f } = v;
   if (c.monde) return html`${entete(v.onglets[3].nom, v.onglets[3].phrase, html`${choisir(v, t)}${maj(v, t)}`)}<p>${t('inapercu.rien_detail')}</p>
-${c.liste.map((e) => html`<section${tu(e.tete)}><h2>${e.tete.t ?? e.tete.o}</h2><p class="gros">${e.compte}</p>${titres([e.tete], t)}${v.suite}<details><summary>${t('inapercu.manque', { n: e.manque.length })}</summary><ul class="colonnes">${e.manque.map((m) => html`<li><a href="${m.u}">${m.nom}</a></li>`)}</ul></details></section>`)}${note(t('inapercu.note'))}
+${c.liste.map((e) => html`<section${tu(e.tete)}><h2 class="presse">${e.tete.t ?? e.tete.o}</h2><p class="gros">${e.compte}</p>${titres([e.tete], t)}${v.suite}<details><summary>${t('inapercu.manque', { n: e.manque.length })}</summary><ul class="colonnes">${e.manque.map((m) => html`<li><a href="${m.u}">${m.nom}</a></li>`)}</ul></details></section>`)}${note(t('inapercu.note'))}
 <section><h2>${t('pays.liste')}</h2><ul class="colonnes">${c.pays.map((p) => html`<li><a href="${p.u}">${p.nom}</a></li>`)}</ul></section>`;
   // « Le monde en parle. La presse française, presque pas » : seulement quand la page a de quoi le montrer.
   return html`${c.liste.length ? entete(t('inapercu.titre', f), null, maj(v, t)) : entete(v.onglets[3].nom, f.nom, maj(v, t))}
-${c.attente ? etat(t, 'verification') : c.absent ? html`<p>${t('commun.etats.lecture_echouee_detail')}</p>` : c.peu ? html`<p>${c.peu.join(' ')}</p>` : c.attendent ? html`<p>${c.attendent}</p>` : c.liste.length === 0 ? html`<p>${t('inapercu.rien', f)} ${t('inapercu.rien_detail')}</p>` : html`${c.liste.map((e, i) => html`<section${tu(e.tete)}><h2>${e.tete.t ?? e.tete.o}</h2><p class="gros">${e.compte}</p>${i === 0 && mur(c.mur, t)}${e.presse && html`<p>${e.presse}</p>`}<h3>${t('inapercu.rattraper')}</h3>${titres(e.titres, t)}${v.suite}</section>`)}${note(t('inapercu.note'))}`}`;
+${c.attente ? etat(t, 'verification') : c.absent ? html`<p>${t('commun.etats.lecture_echouee_detail')}</p>` : c.peu ? html`<p>${c.peu.join(' ')}</p>` : c.attendent ? html`<p>${c.attendent}</p>` : c.liste.length === 0 ? html`<p>${t('inapercu.rien', f)} ${t('inapercu.rien_detail')}</p>` : html`${c.liste.map((e, i) => html`<section${tu(e.tete)}><h2 class="presse">${e.tete.t ?? e.tete.o}</h2><p class="gros">${e.compte}</p>${i === 0 && mur(c.mur, t)}${e.presse && html`<p>${e.presse}</p>`}<h3>${t('inapercu.rattraper')}</h3>${titres(e.titres, t)}${v.suite}</section>`)}${note(t('inapercu.note'))}`}`;
 }
 
 const barres = (c, t, fin) => {

@@ -143,6 +143,7 @@
    "langue_ancienne": "Os novos títulos ainda não estão prontos em português. Estes são de {date}, às {heure}.",
    "gdelt_absent": "O GDELT, nossa fonte principal, não responde. Publicamos com os feeds dos jornais: há menos títulos do que de costume.",
    "gdelt_partiel": "O GDELT, nossa fonte principal, trouxe menos artigos do que de costume. Os números do dia podem estar mais baixos.",
+   "traduction_absent": "A tradução automática não funcionou nesta atualização. Alguns títulos ficam na língua original e outros faltam.",
    "flux_absent": "Os feeds dos jornais não respondem. Publicamos só com o GDELT: alguns países pequenos podem faltar.",
    "flux_partiel": "Uma parte dos feeds dos jornais não responde. Alguns países pequenos podem faltar.",
    "sommeil": "O site deixou de ser atualizado. Um título fica aqui apenas oito dias, por isso todos foram apagados. Os números continuam.",
@@ -549,7 +550,7 @@
    "titre": "Os meios de comunicação",
    "p1": "Um meio de comunicação é reconhecido se aparece em pelo menos duas listas independentes, se tem uma redação identificada e se não está em nenhuma lista de exclusão. O registro reúne {medias_reconnus} deles, em {couverts} países e territórios.",
    "p2": "Os outros meios de comunicação cujo país conhecemos são contados, nunca mostrados.",
-   "p3": "A etiqueta “controlado por um Estado” vem do [State Media Monitor](smm), ou do endereço do site quando ele é reservado aos serviços de um Estado. Quando um meio de comunicação pertence a uma administração pública, a um exército, a um partido ou a um movimento político, damos o nome desse proprietário, segundo a Wikidata. Uma etiqueta diz de quem é o meio de comunicação, não a qualidade dos seus artigos. Uma agência de notícias cujo dono não conhecemos conta nos nossos números, mas não mostramos os seus títulos.",
+   "p3": "A etiqueta “controlado por um Estado” vem do [State Media Monitor](smm), ou do endereço do site quando ele é reservado aos serviços de um Estado. Quando um meio de comunicação pertence a uma administração pública, a um exército, a um partido ou a um movimento político, damos o nome desse proprietário, segundo a Wikidata. Uma etiqueta diz quem possui ou controla o meio de comunicação, não a qualidade dos seus artigos. Uma agência de notícias cujo dono não conhecemos conta nos nossos números, mas não mostramos os seus títulos.",
    "p4": "Ficam fora de tudo: os meios de comunicação cuja difusão a União Europeia proíbe, os seus sites-espelho e as redes de sites falsos descritas em relatórios oficiais. Essa lista é conferida na fonte toda semana."
   },
   "tri": {

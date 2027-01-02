@@ -141,6 +141,7 @@
    "langue_ancienne": "The new headlines are not ready in English yet. These date from {date} at {heure}.",
    "gdelt_absent": "GDELT, our main source, is not responding. We are publishing from newspaper feeds alone, so there are fewer headlines than usual.",
    "gdelt_partiel": "GDELT, our main source, sent fewer articles than usual. Today’s figures may be lower.",
+   "traduction_absent": "Automatic translation did not work for this update. Some headlines stay in their original language, and others are missing.",
    "flux_absent": "The newspaper feeds are not responding. We are publishing from GDELT alone, so some small countries may be missing.",
    "flux_partiel": "Some newspaper feeds are not responding. Some small countries may be missing.",
    "sommeil": "The site is no longer being updated. Headlines stay here for eight days only, so they are all gone. The figures remain.",
@@ -547,7 +548,7 @@
    "titre": "Outlets",
    "p1": "An outlet is recognised if it appears in at least two independent lists, if its newsroom is identified, and if it is on no exclusion list. The register holds {medias_reconnus} of them, in {couverts} countries and territories.",
    "p2": "Other outlets whose country we know are counted, never shown.",
-   "p3": "The “state-controlled” label comes from [State Media Monitor](smm), or from the site’s address when it is reserved for a state’s own services. When an outlet belongs to a public authority, an army, a party or a political movement, we name that owner, according to Wikidata. A label says who owns the outlet, not how good its articles are. A news agency whose owner we do not know counts in our figures, but we do not show its headlines.",
+   "p3": "The “state-controlled” label comes from [State Media Monitor](smm), or from the site’s address when it is reserved for a state’s own services. When an outlet belongs to a public authority, an army, a party or a political movement, we name that owner, according to Wikidata. A label says who owns or controls the outlet, not how good its articles are. A news agency whose owner we do not know counts in our figures, but we do not show its headlines.",
    "p4": "Excluded from everything: outlets banned from broadcasting by the European Union, their mirror sites, and networks of fake sites described in official reports. This list is checked against its source every week."
   },
   "tri": {

@@ -16,7 +16,7 @@ const date = (h, quoi) => { const n = typeof h === 'string' && /^\d{4}-\d\d-\d\d
 const nombre = (x, quoi) => { exiger(typeof x === 'number' && Number.isFinite(x) && x >= 0, `${quoi} n'est pas un nombre`); return x; };
 const HEURE = 3_600_000;
 const LUS = 50; const REGARDS = 100; const TITRES = 100; const REFUSES = 0.1; // en dessous, ou au-dessus pour la part de titres refusés, ce n'est pas un jour calme, c'est une panne
-const GARDE = 8 * 24 * HEURE; // un titre vit huit jours au plus
+const GARDE = 48 * HEURE; // un titre a un jour, deux dans une vue gardée d'avant. Les six jours d'attente de l'horloge font huit jours au plus
 // Des heures de silence : des paires de dates, le début avant la fin. Une paire à l'envers laisserait passer le titre.
 export function periodes(x, quoi) {
   exiger(Array.isArray(x) && x.length > 0, quoi);
@@ -68,15 +68,16 @@ function lireTitre(x, i, codes, heure) {
   return { i, id: String(x.id).replace(/[^0-9a-z]/gi, ''), u, m, s: x.s, de: x.de, h: x.h, l, o, t, brut: { o: String(x.o), ...x.t }, reprises: x.reprises ?? 0, etat: codes.has(x.etat) ? x.etat : null, proprio: x.proprio ? nettoyer(x.proprio, 90) : null, silence };
 }
 
-// Le droit de réponse : ce qu'une personne nommée dans un titre demande d'écrire à côté, cinquante lignes au plus. « id » est celui du titre,
-// « du » et « au » les jours où la réponse se montre. Elle reste sur la page légale même si le titre a déjà quitté le site.
+// Le droit de réponse : ce qu'une personne nommée dans un titre demande d'écrire à côté, cinquante lignes au plus. « u » est l'adresse de
+// l'article, « du » et « au » les jours où la réponse se montre. Ce texte ne vit pas dans le dépôt, qui garde tout pour toujours : le secret
+// REPONSES l'apporte au moment de construire. La réponse reste sur la page légale même si le titre a déjà quitté le site.
 const LIGNES = 50; const SIGNES = 90;
 export function lireReponses(f, heure) {
   const r = essayer(f, { reponses: [] }).reponses.map((x, i) => {
-    const quoi = `reponses[${i}]`; const texte = String(x.texte ?? '').split('\n').map((s) => nettoyer(s)).filter(Boolean);
-    exiger(/^[0-9a-f]{18}$/.test(x.id) && /^\d{4}-\d\d-\d\d$/.test(x.du) && /^\d{4}-\d\d-\d\d$/.test(x.au) && x.du <= x.au, quoi);
+    const quoi = `reponses[${i}]`; const texte = String(x.texte ?? '').split('\n').map((s) => nettoyer(s, 2 * LIGNES * SIGNES)).filter(Boolean);
+    exiger(URL.canParse(x.u) && x.u.startsWith('https://') && /^\d{4}-\d\d-\d\d$/.test(x.du) && /^\d{4}-\d\d-\d\d$/.test(x.au) && x.du <= x.au, quoi);
     exiger(texte.length && texte.reduce((n, s) => n + Math.ceil([...s].length / SIGNES), 0) <= LIGNES, `${quoi} : cinquante lignes au plus`);
-    return { id: x.id, du: x.du, au: x.au, l: /^[a-z]{2,3}$/.test(x.l) ? x.l : 'und', texte };
+    return { u: new URL(x.u).href, du: x.du, au: x.au, l: /^[a-z]{2,3}$/.test(x.l) ? x.l : 'und', texte };
   });
   const jour = new Date(heure).toISOString().slice(0, 10); return r.filter((x) => x.du <= jour && jour <= x.au);
 }
@@ -98,8 +99,10 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
   // Pendant un silence, la chaîne enlève elle-même ces titres : il n'en reste aucun ici, et c'est elle qui le dit.
   if (e.silence && !sommeil) { const [a, b] = periodes([e.silence], 'silence')[0].map(Date.parse); if (a <= fin && b > heure) finSilence = b; }
   const seTaisent = new Set(); // ceux-là existent et se taisent : la page doit le dire, pas inventer une autre raison
+  const reponses = Map.groupBy(lireReponses(path.join(referentiel, 'reponses.json'), heure), (x) => x.u);
   const titres = e.titres.map((x, i) => {
     const t = sommeil ? null : lireTitre(x, i, codes, heure);
+    if (t) t.reponse = reponses.get(t.u) ?? null;
     if (t?.silence && enSilence(t.silence, heure, fin)) { tus++; seTaisent.add(i); for (const [a, b] of t.silence) if (Date.parse(a) <= fin) finSilence = Math.max(finSilence, Date.parse(b)); return null; }
     if (t?.silence) t.silence = t.silence.filter(([, b]) => Date.parse(b) > heure);
     if (t && !t.silence?.length) t.silence = null;
@@ -199,7 +202,7 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
   const nomsSujets = Object.fromEntries(nommes.map((x) => [x.code, x.noms])); const sujetsCourants = Object.fromEntries(nommes.map((x) => [x.code, x.courants]));
   const paroles = Object.fromEntries(LANGUES.map((l) => [l, parler(l, textes[l])]));
   return {
-    edition, comptages, sommeil, reponses: new Map(lireReponses(path.join(referentiel, 'reponses.json'), heure).map((x) => [x.id, x])), provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
+    edition, comptages, sommeil, reponses, provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
     compte: { refuses, tus }, silence: finSilence ? new Date(finSilence).toISOString() : null, silenceEntier: !!e.silence && !!finSilence && !tus, // la chaîne a aussi retiré ces articles des comptes
   };
 }

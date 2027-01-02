@@ -64,7 +64,7 @@ test('les mots surlignés : comptés en signes, et rien dans le doute', () => {
 });
 
 test('un titre plié se déplie pareil', () => {
-  const x = { id: 'a1', u: 'https://a.example/', m: 'M', de: 'DE', h: '2026-12-31T09:00Z', l: 'de', o: 'O', t: { fr: 'T' }, reprises: 0, etat: null, silence: null };
+  const x = { id: 'a1', u: 'https://a.example/', m: 'M', de: 'DE', h: '2026-12-31T09:00Z', l: 'de', o: 'O', t: { fr: 'T' }, reprises: 0, etat: null, silence: null, proprio: 'P', reponse: { id: 'a1', l: 'pt', texte: ['R'] } };
   assert.deepEqual(deplier(JSON.parse(JSON.stringify(plier(x, 'fr')))), { ...x, t: 'T' }); assert.equal(deplier(plier(x, 'de')).t, null);
 });
 

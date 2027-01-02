@@ -141,6 +141,7 @@
    "langue_ancienne": "Los nuevos titulares aún no están listos en español. Estos son del {date}, {heure}.",
    "gdelt_absent": "GDELT, nuestra fuente principal, no responde. Publicamos con los canales RSS de los periódicos: hay menos titulares que de costumbre.",
    "gdelt_partiel": "GDELT, nuestra fuente principal, ha dado menos artículos que de costumbre. Las cifras de hoy pueden ser más bajas.",
+   "traduction_absent": "La traducción automática no ha funcionado en esta actualización. Algunos titulares quedan en su idioma y otros faltan.",
    "flux_absent": "Los canales RSS de los periódicos no responden. Publicamos solo con GDELT: pueden faltar países pequeños.",
    "flux_partiel": "Una parte de los canales RSS de los periódicos no responde. Pueden faltar países pequeños.",
    "sommeil": "El sitio ya no se actualiza. Los titulares solo se quedan aquí ocho días, así que se han borrado todos. Las cifras siguen.",
@@ -547,7 +548,7 @@
    "titre": "Los medios",
    "p1": "Un medio es reconocido si figura en al menos dos listas independientes, si tiene una redacción identificada y si no está en ninguna lista de exclusión. El registro contiene {medias_reconnus}, en {couverts} países y territorios.",
    "p2": "Los demás medios cuyo país conocemos se cuentan, pero nunca se muestran.",
-   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm), o de la dirección del sitio cuando está reservada a los servicios de un Estado. Cuando un medio pertenece a una administración, a un ejército, a un partido o a un movimiento político, damos el nombre de ese propietario, según Wikidata. Una etiqueta dice de quién es el medio, no la calidad de sus artículos. Una agencia de noticias cuyo dueño no conocemos cuenta en nuestras cifras, pero no mostramos sus titulares.",
+   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm), o de la dirección del sitio cuando está reservada a los servicios de un Estado. Cuando un medio pertenece a una administración, a un ejército, a un partido o a un movimiento político, damos el nombre de ese propietario, según Wikidata. Una etiqueta dice quién posee o controla el medio, no la calidad de sus artículos. Una agencia de noticias cuyo dueño no conocemos cuenta en nuestras cifras, pero no mostramos sus titulares.",
    "p4": "Quedan excluidos de todo: los medios cuya difusión prohíbe la Unión Europea, sus sitios espejo y las redes de sitios falsos descritas en informes oficiales. Esta lista se vuelve a comprobar cada semana en su fuente."
   },
   "tri": {

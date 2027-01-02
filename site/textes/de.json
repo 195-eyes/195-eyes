@@ -142,6 +142,7 @@
    "langue_ancienne": "Die neuen Schlagzeilen sind auf Deutsch noch nicht fertig. Hier sind die vom {date}, {heure}.",
    "gdelt_absent": "GDELT, unsere wichtigste Quelle, antwortet nicht. Wir veröffentlichen nur, was die Feeds der Zeitungen liefern. Deshalb gibt es weniger Schlagzeilen als sonst.",
    "gdelt_partiel": "GDELT, unsere wichtigste Quelle, hat weniger Artikel geliefert als sonst. Die Zahlen von heute können niedriger sein.",
+   "traduction_absent": "Die automatische Übersetzung hat bei dieser Aktualisierung nicht funktioniert. Einige Schlagzeilen bleiben in ihrer Sprache, andere fehlen.",
    "flux_absent": "Die Feeds der Zeitungen antworten nicht. Wir veröffentlichen nur, was GDELT liefert. Kleine Länder können fehlen.",
    "flux_partiel": "Ein Teil der Zeitungsfeeds antwortet nicht. Kleine Länder können fehlen.",
    "sommeil": "Diese Seite wird nicht mehr aktualisiert. Schlagzeilen bleiben hier nur acht Tage, deshalb sind alle gelöscht. Die Zahlen bleiben.",
@@ -548,7 +549,7 @@
    "titre": "Die Medien",
    "p1": "Ein Medium ist anerkannt, wenn es in mindestens zwei unabhängigen Listen steht, wenn seine Redaktion bekannt ist und wenn es auf keiner Ausschlussliste steht. Das Verzeichnis enthält {medias_reconnus} davon, in {couverts} Ländern und Gebieten.",
    "p2": "Die anderen Medien, deren Land wir kennen, werden gezählt, aber nie gezeigt.",
-   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
+   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört oder wer es kontrolliert, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
    "p4": "Ganz ausgeschlossen sind Medien, deren Verbreitung die Europäische Union verboten hat, ihre Spiegelseiten und Netzwerke gefälschter Websites, die in amtlichen Berichten beschrieben sind. Diese Liste wird jede Woche mit ihrer Quelle abgeglichen."
   },
   "tri": {

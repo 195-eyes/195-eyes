@@ -86,7 +86,7 @@ function lirePreuves(site, c) {
   const brut = JSON.parse(fs.readFileSync(f, 'utf8')); let taille = Infinity;
   for (const de of Object.keys(parlent).sort()) {
     if (!brut[de]) continue;
-    const liste = brut[de].liste.map(([o, m, u, h, l, s]) => ligne(site, de, o, m, u, h, l, s)).filter(Boolean);
+    const liste = brut[de].liste.map((x) => ligne(site, de, x)).filter(Boolean);
     if (!liste.length && !(Number(brut[de].autres?.articles) > 0)) continue; // une preuve vide ne prouve rien : pas de bouton
     const x = { liste, autres: { articles: Number(brut[de].autres?.articles) || 0, medias: Number(brut[de].autres?.medias) || 0 } }; const n = JSON.stringify(x).length;
     if (taille + n > PREUVE) { parties.push({}); taille = 0; }
@@ -94,12 +94,12 @@ function lirePreuves(site, c) {
   }
   return { parties, carte };
 }
-function ligne(site, de, o, m, u, h, l, s) {
+function ligne(site, de, [o, m, u, h, l, s, etat, proprio]) {
   let a; try { a = new URL(u); } catch { return null; }
   const titre = nettoyer(o); if (a.protocol !== 'https:' || a.username || (o && !titre)) return null;
-  const age = Date.parse(site.heure) - Date.parse(h); if (!(age >= -36e5 && age <= 8 * 864e5)) return null; // illisible, daté de demain, ou de plus de huit jours
+  const age = Date.parse(site.heure) - Date.parse(h); if (!(age >= -36e5 && age <= 2 * 864e5)) return null; // illisible, daté de demain, ou de plus de deux jours
   const silence = s ? periodes(s, `preuves.${de}`) : site.silences.get(u) ?? null;
   if (silence && enSilence(silence, Date.parse(site.heure), Date.parse(site.prochaine) + 3 * 36e5)) return null;
-  const v = [0, a.href, nettoyer(m, 80), de, h, /^[a-z-]{2,12}$/i.test(l) ? l : 'und', titre, 0, 0, 0, silence ?? 0]; while (!v.at(-1)) v.pop();
+  const v = [0, a.href, nettoyer(m, 80), de, h, /^[a-z-]{2,12}$/i.test(l) ? l : 'und', titre, 0, 0, site.codes.has(etat) ? etat : 0, silence ?? 0, proprio ? nettoyer(proprio, 90) : 0, site.reponses.get(a.href) ?? 0]; while (!v.at(-1)) v.pop();
   return v;
 }

@@ -10,6 +10,7 @@ import { LANGUES, fichier } from '../site/adresses.mjs';
 import { assembler } from '../site/assembler.mjs';
 import { accueillir } from '../site/commun/choix.js';
 import { html, nettoyer } from '../site/commun/echapper.js';
+import { deplier } from '../site/commun/titre.js';
 import { parler } from '../site/commun/mots.js';
 import { chargerPeau, faireCommuns } from '../site/construire.mjs';
 import { CAS, HEURE, TITRE_HOSTILE, TITRE_PLUS_TARD, TITRE_TETE_TARD, TITRE_TU, fabriquer } from '../site/essais/edition-inventee.mjs';
@@ -75,8 +76,8 @@ test('silence, adresse cassée, traduction qui manque : chacun sa raison, et le 
   const entier = lire((e) => { for (const x of e.titres) delete x.silence; e.silence = [plus(-2), plus(20)]; }); assert.ok(dit(entier).includes('nous n’en comptons aucun')); assert.match(entier.voir(aujourdhui(entier.site, 'fr', 'DE')), /data-tu="[^"]+" data-entier>/);
 });
 
-test('un titre de plus de huit jours, ou daté de demain, n’entre pas', () => {
-  for (const [h, dedans] of [[-7.9 * 24, true], [-8.1 * 24, false], [0.5, true], [24, false]]) { const { site, voir } = lire((e) => { const x = e.titres[e.vues.DE.cinq[0]]; x.h = plus(h); x.o = 'Titre à dater'; x.l = 'fr'; }); assert.equal(voir(aujourdhui(site, 'fr', 'DE')).includes('Titre à dater'), dedans, `${h} h`); }
+test('un titre de plus de deux jours, ou daté de demain, n’entre pas', () => {
+  for (const [h, dedans] of [[-1.9 * 24, true], [-2.1 * 24, false], [0.5, true], [24, false]]) { const { site, voir } = lire((e) => { const x = e.titres[e.vues.DE.cinq[0]]; x.h = plus(h); x.o = 'Titre à dater'; x.l = 'fr'; }); assert.equal(voir(aujourdhui(site, 'fr', 'DE')).includes('Titre à dater'), dedans, `${h} h`); }
 });
 
 test('silence : la marge de trois heures après la mise à jour suivante, dans les pages, la recherche et la preuve', () => {
@@ -161,12 +162,23 @@ test('le mur dit la vérité : non lu, lecture ratée, rien trouvé, pays vérif
 
 test('une personne répond : sa réponse est à côté du titre, et sur la page légale même sans lui', () => {
   const ref = path.join(D, 'ref'); fs.cpSync(new URL('../referentiel', import.meta.url), ref, { recursive: true }); const poser = (reponses) => fs.writeFileSync(path.join(ref, 'reponses.json'), JSON.stringify({ reponses }));
-  const edition = path.join(D, 'droit'); fabriquer(edition, { leger: true }); const e = JSON.parse(fs.readFileSync(path.join(edition, 'edition.json'), 'utf8')); const { id } = e.titres[e.vues.BR.cinq.fr?.[0] ?? e.vues.BR.cinq[0]];
-  const r = (plus_ = {}) => ({ id, du: HEURE.slice(0, 10), au: '2099-01-01', l: 'pt', texte: 'Ce titre se trompe. <b>\nJe n’étais pas là.', ...plus_ }); const site = () => lireSite({ edition, textes, referentiel: ref }); const voir = (s, v) => page(v, s.paroles[v.l], peau, (() => { const x = faireCommuns(s, peau); return { ...x, ...x.communs }; })());
-  poser([r(), r({ id: 'f'.repeat(18), texte: 'Une réponse dont le titre est parti.' })]); const s = site(); const p = voir(s, aujourdhui(s, 'fr', 'BR')); assert.match(p, /<details class="droit"><summary>Réponse de la personne concernée<\/summary><p lang="pt" dir="auto">Ce titre se trompe\. [^<]*<\/p><p/); assert.ok(!p.includes('titre est parti'));
+  const edition = path.join(D, 'droit'); fabriquer(edition, { leger: true }); const e = JSON.parse(fs.readFileSync(path.join(edition, 'edition.json'), 'utf8')); const { u } = e.titres[e.vues.BR.cinq.fr?.[0] ?? e.vues.BR.cinq[0]];
+  const r = (plus_ = {}) => ({ u, du: HEURE.slice(0, 10), au: '2099-01-01', l: 'pt', texte: 'Ce titre se trompe. <b>\nJe n’étais pas là.', ...plus_ }); const site = () => lireSite({ edition, textes, referentiel: ref }); const voir = (s, v) => page(v, s.paroles[v.l], peau, (() => { const x = faireCommuns(s, peau); return { ...x, ...x.communs }; })());
+  poser([r(), r({ u: 'https://parti.example/a', texte: 'Une réponse dont le titre est parti.' })]); const s = site(); const p = voir(s, aujourdhui(s, 'fr', 'BR')); assert.match(p, /<details class="droit"><summary>Réponse de la personne concernée<\/summary><p lang="pt" dir="auto">Ce titre se trompe\. [^<]*<\/p><p/); assert.ok(!p.includes('titre est parti'));
+  const f = path.join(edition, 'preuves', 'BR.json'); const p2 = JSON.parse(fs.readFileSync(f, 'utf8')); const [de] = Object.keys(p2); p2[de].liste.unshift(['Un titre', 'Média', u, HEURE, 'pt', 0, 'DE', 'Parti <i>inventé'], ['Un autre', 'Média', 'https://b.example/b', HEURE, 'pt', 0, 'ZZ']); fs.writeFileSync(f, JSON.stringify(p2));
+  const c2 = faireCommuns(s, peau); const petit = JSON.parse(faire(s, ['pays', 'BR'], { peau, communs: { ...c2, ...c2.communs } }).find((x) => x.f === 'd/preuves/BR-0.json').contenu)[de]; const [un, deux] = `${preuve({ liste: petit.liste.slice(0, 2).map(deplier), autres: petit.autres }, s.paroles.fr)}`.split('</li>');
+  assert.match(un, /Contrôlé par un État<.*Propriétaire.*inventé.*<details class="droit">.*Ce titre se trompe/s); assert.ok(!un.includes('<i>') && !/class="(etat|droit)"/.test(deux));
   for (const l of LANGUES) assert.ok(voir(s, ecrite(s, l, 'mentions')).includes('Une réponse dont le titre est parti.'), l);
   poser([r({ au: '2020-01-01', du: '2020-01-01' })]); const fini = site(); assert.equal(fini.reponses.size, 0); assert.ok(!voir(fini, ecrite(fini, 'fr', 'mentions')).includes('Les réponses publiées'));
-  poser([r({ texte: 'x\n'.repeat(51) })]); assert.throws(site, /cinquante lignes/); poser([r({ id: 'Jean' })]); assert.throws(site);
+  poser([r({ texte: 'x\n'.repeat(51) })]); assert.throws(site, /cinquante lignes/); poser([r({ u: 'http://parti.example/a' })]); assert.throws(site);
+});
+
+test('la traduction est en panne : les titres restent, dans leur langue, après ceux qui se lisent', () => {
+  const casser = (e) => { const un = e.vues.BR.cinq[1]; for (const x of e.titres) { const ici = x === e.titres[un]; x.l = ici ? 'fr' : 'ja'; x.t = {}; } }; const cinq = (s) => aujourdhui(s, 'fr', 'BR').corps.cinq;
+  const { site: normal } = lire(casser); assert.equal(cinq(normal).length, 1);
+  const { site, outils } = lire((e) => { casser(e); e.sources.traduction = 'absent'; }); const xs = cinq(site); assert.deepEqual([xs[0].l, xs.length > 1, xs.slice(1).every((x) => x.l === 'ja' && !x.t)], ['fr', true, true]);
+  const s = page(aujourdhui(site, 'fr', 'BR'), site.paroles.fr, peau, outils()); assert.match(s, /La traduction automatique n’a pas marché pour cette mise à jour/); assert.match(s, /<h3><a [^>]* data-o lang="ja"/); assert.ok(!s.includes('undefined'));
+  for (const v of [monde.comparer(site, 'fr'), fiche(site, 'fr', 'BR'), inapercu(site, 'fr', 'BR')]) assert.ok(page(v, site.paroles.fr, peau, outils()).includes('</html>'));
 });
 
 test('un média d’État porte son étiquette, et un regard non rendu attend un compte prêt', () => {

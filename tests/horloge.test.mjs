@@ -7,7 +7,7 @@ const T = Date.parse('2027-01-10T12:00:00Z');
 const H = 3_600_000;
 const iso = (t) => new Date(t).toISOString();
 const course = (ilya, plus = {}) => ({ id: 7, created_at: iso(T - ilya * H), updated_at: iso(T - ilya * H + H / 3), status: 'completed', conclusion: 'success', run_attempt: 1, ...plus });
-const gestes = (x) => decider({ maintenant: T, allumee: true, courses: [course(1)], edition: T - H, ...x }).map((g) => g.geste);
+const gestes = (x) => decider({ maintenant: T, etat: 'active', courses: [course(1)], edition: T - H, ...x }).map((g) => g.geste);
 
 test('tout va bien : aucun geste', () => assert.deepEqual(gestes({}), []));
 
@@ -23,28 +23,38 @@ test('une mise à jour en route est laissée tranquille, sauf si elle ne finit p
   assert.deepEqual(gestes({ courses: [course(3, { status: 'queued', conclusion: null })] }), ['arreter']);
 });
 
-test('GitHub coupe les départs après soixante jours calmes : on rallume', () => assert.deepEqual(gestes({ allumee: false, courses: [course(4)] }), ['rallumer', 'lancer']));
+test('GitHub coupe les départs après soixante jours calmes : on rallume', () => assert.deepEqual(gestes({ etat: 'disabled_inactivity', courses: [course(4)] }), ['rallumer', 'lancer']));
 
-test('une panne, un seul message', () => {
+test('coupé à la main, ou GitHub qui répond à moitié : on ne lance rien', () => { for (const etat of ['disabled_manually', undefined]) assert.deepEqual(gestes({ etat, courses: [] }), []); });
+
+test('une panne, un message et un rappel', () => {
   const panne = T - 9 * H;
   let messages = 0;
   for (let n = -30; n < 24 * 60; n++) {
     const maintenant = T + n * PERIODE;
-    messages += decider({ maintenant, allumee: true, courses: [{ ...course(1), created_at: iso(maintenant - H), conclusion: 'failure', run_attempt: 3 }], edition: panne }).filter((g) => g.geste === 'ecrire').length;
+    messages += decider({ maintenant, etat: 'active', courses: [{ ...course(1), created_at: iso(maintenant - H), conclusion: 'failure', run_attempt: 3 }], edition: panne, dort: maintenant - panne > 150 * H }).filter((g) => g.geste === 'ecrire').length;
   }
-  assert.equal(messages, 1);
+  assert.equal(messages, 2);
   // Le site est muet : la dernière mise à jour réussie fait foi.
   assert.deepEqual(gestes({ edition: undefined, courses: [course(1, { conclusion: 'failure', run_attempt: 3 }), course(9.5)] }), ['ecrire']);
   assert.deepEqual(gestes({ edition: undefined, courses: [] }), ['lancer']);
 });
 
-test('sept jours sans édition : les titres s’effacent, une seule fois, et seulement si le site dit son âge', () => {
-  assert.ok(!gestes({ edition: T - 167 * H }).includes('endormir')); assert.ok(gestes({ edition: T - 168 * H }).includes('endormir'));
+test('six jours sans édition : les titres s’effacent, une seule fois, et seulement si le site dit son âge', () => {
+  assert.ok(!gestes({ edition: T - 143 * H }).includes('endormir')); assert.ok(gestes({ edition: T - 144 * H }).includes('endormir'));
   assert.ok(!gestes({ edition: T - 300 * H, dort: true }).includes('endormir')); assert.ok(!gestes({ edition: undefined, courses: [course(300)] }).includes('endormir'));
 });
 
+test('les titres ne s’effacent pas : un message par jour, même si le site ne dit plus son âge', () => {
+  for (const site of [{ edition: T }, { edition: undefined }]) {
+    const jours = new Set(); let n = 0;
+    for (let t = T + 7 * 24 * H; t < T + 11 * 24 * H; t += PERIODE) for (const g of decider({ maintenant: t, etat: 'active', courses: [{ ...course(0), created_at: iso(t) }, { ...course(0), updated_at: iso(T) }].map((c, i) => (i ? c : { ...c, conclusion: 'failure', run_attempt: 3 })), ...site })) if (g.quoi === 'titres') { n++; jours.add(Math.floor((t - T) / (24 * H))); }
+    assert.equal(n, 4); assert.equal(jours.size, 4);
+  }
+});
+
 test('le message est simple et ne montre rien de privé', () => {
-  const m = message(T);
+  const m = [message(T), message(T, 'titres')].reduce((a, b) => ({ subject: a.subject + b.subject, text: a.text + b.text }));
   assert.match(m.text, /10 janvier 2027/);
   assert.doesNotMatch(JSON.stringify(m), /@|https?:|token|secret|C:\\/i);
 });
@@ -84,7 +94,7 @@ test('le réveil entier, avec un faux GitHub', async () => {
       return new Response(url.endsWith('deployments') ? '{}' : 'non', { status: url.endsWith('deployments') ? 200 : 503 });
     });
     const mises = demandes.filter(([m, u]) => m === 'POST' && u.endsWith('/195-eyes-essai/deployments'));
-    assert.equal(mises.length, 1); assert.equal(JSON.parse(mises[0][3]).versions[0].version_id, 'bonne'); assert.equal(mises[0][2].authorization, 'Bearer cle-d-essai');
+    assert.equal(mises.length, 1); assert.equal(JSON.parse(mises[0][3]).versions[0].version_id, 'bonne'); assert.equal(mises[0][2].authorization, 'Bearer cle-d-essai'); assert.equal(mises[0][2]['content-type'], 'application/json');
     // Tout est muet : elle ne plante pas, et n'écrit pas sans savoir.
     await lancer(() => new Response('non', { status: 503 }));
     assert.equal(envois.length, 1);

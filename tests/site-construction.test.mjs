@@ -7,6 +7,7 @@ import path from 'node:path';
 import test, { after, before } from 'node:test';
 import { preparer } from '../scripts/publier.mjs';
 import { LANGUES, SITE } from '../site/adresses.mjs';
+import { nettoyer } from '../site/commun/echapper.js';
 import { construire, verifier } from '../site/construire.mjs';
 import { TITRE_PLUS_TARD, TITRE_TU, fabriquer } from '../site/essais/edition-inventee.mjs';
 import { lireEntetes, sansScripts } from '../site/essais/servir.mjs';
@@ -93,13 +94,14 @@ test('un titre se montre seulement dans une langue où il existe, avec sa traduc
 
 test('la version de sommeil ne contient plus un seul titre, ni dans une page, ni dans un fichier', async () => {
   const sortie = path.join(D, 'sommeil'); await construire({ edition: path.join(D, 'edition'), sortie, essai: true, sommeil: true, fils: 2, dire: () => {} });
-  const adresses = new Set(); let articles = 0;
+  const { titres } = JSON.parse(fs.readFileSync(path.join(D, 'edition', 'edition.json'), 'utf8')); assert.ok(titres.length > 100); const mots = new Set(titres.flatMap((x) => [x.o, ...Object.values(x.t)]).map((s) => nettoyer(s)).filter((s) => s.length > 15));
+  const adresses = new Set(); const restes = new Set(); let articles = 0;
   for (const f of fs.readdirSync(sortie, { recursive: true, withFileTypes: true })) {
-    if (!f.isFile() || /woff2|png$/.test(f.name)) continue;
-    const s = fs.readFileSync(path.join(f.parentPath, f.name), 'utf8'); articles += f.name.endsWith('.html') && s.includes('data-titre="') ? 1 : 0; for (const [u] of s.matchAll(/https:\/\/[^"<>\s\\]+/g)) adresses.add(u);
+    if (!f.isFile() || /\.(woff2|png)$/.test(f.name)) continue;
+    const s = fs.readFileSync(path.join(f.parentPath, f.name), 'utf8'); articles += f.name.endsWith('.html') && s.includes('data-titre="') ? 1 : 0; for (const [u] of s.matchAll(/https:\/\/[^"<>\s\\]+/g)) adresses.add(u.replaceAll('&amp;', '&'));
+    for (const x of s.split(/[<>"]/)) { const y = x.replaceAll('&amp;', '&').replaceAll('&#39;', "'").trim(); if (mots.has(y)) restes.add(`${f.name} : ${y}`); }
   }
-  const { titres } = JSON.parse(fs.readFileSync(path.join(D, 'edition', 'edition.json'), 'utf8')); assert.ok(titres.length > 100);
-  assert.deepEqual(titres.filter((x) => adresses.has(x.u)).map((x) => x.u), []); assert.equal(articles, 0);
+  assert.deepEqual([...restes], []); assert.deepEqual(titres.filter((x) => adresses.has(x.u)).map((x) => x.u), []); assert.equal(articles, 0);
   assert.equal(JSON.parse(fs.readFileSync(path.join(sortie, 'etat.json'), 'utf8')).sommeil, true);
   const s = fs.readFileSync(path.join(sortie, 'fr/france.html'), 'utf8'); assert.ok(s.includes('ne se met plus à jour') && s.includes('pays parlent') && !s.includes('Prochaine mise à jour'));
 });

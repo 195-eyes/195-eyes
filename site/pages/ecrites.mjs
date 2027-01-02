@@ -41,7 +41,7 @@ export function blocs(site, l, chemin, o, { editeur = null } = {}) {
   const sortie = (k, s) => { const p = phraser(site, l, s, v, site.silencieux); return p && riche(site, l, p); };
   for (const [k, x] of Object.entries(o)) {
     const ici = `${chemin}.${k}`;
-    if (ici === 'mentions.reponse.publiees') { if (site.reponses?.size) r.push({ texte: riche(site, l, x) }, { reponses: [...site.reponses.values()] }); continue; }
+    if (ici === 'mentions.reponse.publiees') { if (site.reponses?.size) r.push({ texte: riche(site, l, x) }, { reponses: [...site.reponses.values()].flat() }); continue; }
     if (typeof x === 'object') { const dedans = blocs(site, l, ici, x, { editeur }); if (dedans.some((b) => !b.titre)) r.push(...dedans); continue; }
     if (ici === 'mentions.editeur.nomme' && !editeur) continue;
     if (ici === 'mentions.editeur.anonyme' && editeur) continue;

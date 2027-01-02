@@ -107,6 +107,8 @@
     "other": "Notícia de agência publicada por {n} meios de comunicação"
    },
    "etat": "Controlado por um Estado",
+   "proprio": "Proprietário: {nom}",
+   "reponse": "Resposta da pessoa citada",
    "etat_detail": "Este meio de comunicação é controlado por um Estado ({nom}), segundo o [State Media Monitor](smm)."
   },
   "oeil": {
@@ -141,8 +143,10 @@
    "langue_ancienne": "Os novos títulos ainda não estão prontos em português. Estes são de {date}, às {heure}.",
    "gdelt_absent": "O GDELT, nossa fonte principal, não responde. Publicamos com os feeds dos jornais: há menos títulos do que de costume.",
    "gdelt_partiel": "O GDELT, nossa fonte principal, trouxe menos artigos do que de costume. Os números do dia podem estar mais baixos.",
+   "traduction_absent": "A tradução automática não funcionou nesta atualização. Alguns títulos ficam na língua original e outros faltam.",
    "flux_absent": "Os feeds dos jornais não respondem. Publicamos só com o GDELT: alguns países pequenos podem faltar.",
    "flux_partiel": "Uma parte dos feeds dos jornais não responde. Alguns países pequenos podem faltar.",
+   "sommeil": "O site deixou de ser atualizado. Um título fica aqui apenas oito dias, por isso todos foram apagados. Os números continuam.",
    "sans_js": "Esta página pode ser lida sem JavaScript. A pesquisa e as suas escolhas precisam dele."
   }
  },
@@ -546,7 +550,7 @@
    "titre": "Os meios de comunicação",
    "p1": "Um meio de comunicação é reconhecido se aparece em pelo menos duas listas independentes, se tem uma redação identificada e se não está em nenhuma lista de exclusão. O registro reúne {medias_reconnus} deles, em {couverts} países e territórios.",
    "p2": "Os outros meios de comunicação cujo país conhecemos são contados, nunca mostrados.",
-   "p3": "A etiqueta “controlado por um Estado” vem do [State Media Monitor](smm). Ela descreve quem controla o meio de comunicação, não a qualidade dos seus artigos.",
+   "p3": "A etiqueta “controlado por um Estado” vem do [State Media Monitor](smm), ou do endereço do site quando ele é reservado aos serviços de um Estado. Quando um meio de comunicação pertence a uma administração pública, a um exército, a um partido ou a um movimento político, damos o nome desse proprietário, segundo a Wikidata. Uma etiqueta diz quem possui ou controla o meio de comunicação, não a qualidade dos seus artigos. Uma agência de notícias cujo dono não conhecemos conta nos nossos números, mas não mostramos os seus títulos.",
    "p4": "Ficam fora de tudo: os meios de comunicação cuja difusão a União Europeia proíbe, os seus sites-espelho e as redes de sites falsos descritas em relatórios oficiais. Essa lista é conferida na fonte toda semana."
   },
   "tri": {
@@ -685,7 +689,7 @@
   },
   "responsable": {
    "titre": "Quem é o responsável",
-   "p1": "O editor do site, apresentado no [aviso legal](mentions)."
+   "p1": "O editor do site, apresentado no [aviso legal](mentions). O contato é [contact@195-eyes.com](contact). O editor informa a sua identidade a qualquer pessoa a quem estes dados digam respeito e que a peça."
   }
  },
  "mentions": {
@@ -711,8 +715,9 @@
    "titre": "Direito de resposta",
    "p1": "Uma pessoa citada ou identificável em um título pode pedir, gratuitamente, uma resposta, uma correção ou a retirada do título. O prazo é de três meses a partir da publicação no site.",
    "p2": "Escreva para [contact@195-eyes.com](contact). Informe o endereço da página, o título em questão, a resposta desejada e algo que comprove a sua identidade.",
-   "p3": "A resposta é publicada nos três dias seguintes ao recebimento do pedido. Se preferir, o título é retirado no mesmo prazo.",
-   "hebergeur": "Também é possível enviar esse pedido à empresa de hospedagem, que o encaminha."
+   "p3": "A resposta é publicada nos três dias seguintes ao recebimento do pedido. Se preferir, o título é retirado no mesmo prazo. Isso vale mesmo que o título já não esteja no site.",
+   "hebergeur": "Também é possível enviar esse pedido à empresa de hospedagem, que o encaminha.",
+   "publiees": "Respostas publicadas neste momento, a pedido das pessoas citadas:"
   },
   "licences": {
    "titre": "O que pode ser reutilizado",

@@ -105,6 +105,8 @@
     "other": "Dépêche reprise par {n} médias"
    },
    "etat": "Contrôlé par un État",
+   "proprio": "Propriétaire : {nom}",
+   "reponse": "Réponse de la personne concernée",
    "etat_detail": "Ce média est contrôlé par un État ({nom}), selon [State Media Monitor](smm)."
   },
   "oeil": {
@@ -139,8 +141,10 @@
    "langue_ancienne": "Les nouveaux titres ne sont pas encore prêts en français. Voici ceux du {date} à {heure}.",
    "gdelt_absent": "GDELT, notre source principale, ne répond pas. Nous publions avec les flux des journaux : il y a moins de titres que d’habitude.",
    "gdelt_partiel": "GDELT, notre source principale, a donné moins d’articles que d’habitude. Les chiffres du jour peuvent être plus bas.",
+   "traduction_absent": "La traduction automatique n’a pas marché pour cette mise à jour. Certains titres restent dans leur langue, et d’autres manquent.",
    "flux_absent": "Les flux des journaux ne répondent pas. Nous publions avec GDELT seul : de petits pays peuvent manquer.",
    "flux_partiel": "Une partie des flux des journaux ne répond pas. De petits pays peuvent manquer.",
+   "sommeil": "Le site ne se met plus à jour. Un titre ne reste ici que huit jours, donc ils se sont tous effacés. Les chiffres, eux, restent.",
    "sans_js": "Cette page se lit sans JavaScript. La recherche et vos choix en ont besoin."
   }
  },
@@ -544,7 +548,7 @@
    "titre": "Les médias",
    "p1": "Un média est reconnu s’il figure dans au moins deux listes indépendantes, si une rédaction est identifiée et s’il n’est sur aucune liste d’exclusion. Le registre en compte {medias_reconnus}, dans {couverts} pays et territoires.",
    "p2": "Les autres médias dont nous connaissons le pays sont comptés, jamais montrés.",
-   "p3": "L’étiquette « contrôlé par un État » vient de [State Media Monitor](smm). Elle décrit qui contrôle le média, pas la qualité de ses articles.",
+   "p3": "L’étiquette « contrôlé par un État » vient de [State Media Monitor](smm), ou de l’adresse du site quand elle est réservée aux services d’un État. Quand un média appartient à une administration, à une armée, à un parti ou à un mouvement politique, nous donnons le nom de ce propriétaire, d’après Wikidata. Une étiquette dit qui possède ou contrôle le média, pas la qualité de ses articles. Une agence de presse dont nous ne savons pas à qui elle est compte dans nos chiffres, mais nous ne montrons pas ses titres.",
    "p4": "Sont exclus de tout : les médias interdits de diffusion par l’Union européenne, leurs sites miroirs, et les réseaux de faux sites décrits par des rapports officiels. Cette liste est relue chaque semaine à sa source."
   },
   "tri": {
@@ -683,7 +687,7 @@
   },
   "responsable": {
    "titre": "Qui est responsable",
-   "p1": "L’éditeur du site, présenté dans les [mentions légales](mentions)."
+   "p1": "L’éditeur du site, présenté dans les [mentions légales](mentions). On le joint à [contact@195-eyes.com](contact). Il donne son identité à toute personne concernée par ces données qui la demande."
   }
  },
  "mentions": {
@@ -709,8 +713,9 @@
    "titre": "Droit de réponse",
    "p1": "Une personne nommée ou désignée dans un titre peut demander, gratuitement, une réponse, une correction ou un retrait. Elle a trois mois à partir de la mise en ligne.",
    "p2": "Écrivez à [contact@195-eyes.com](contact). Donnez l’adresse de la page, le titre visé, la réponse que vous souhaitez et de quoi établir votre identité.",
-   "p3": "La réponse paraît dans les trois jours qui suivent la réception de la demande. Si vous préférez, le titre est retiré dans le même délai.",
-   "hebergeur": "Vous pouvez aussi adresser cette demande à l’hébergeur, qui la transmet."
+   "p3": "La réponse paraît dans les trois jours qui suivent la réception de la demande. Si vous préférez, le titre est retiré dans le même délai. C’est vrai même si le titre a déjà quitté le site.",
+   "hebergeur": "Vous pouvez aussi adresser cette demande à l’hébergeur, qui la transmet.",
+   "publiees": "Les réponses publiées en ce moment, à la demande des personnes concernées :"
   },
   "licences": {
    "titre": "Ce que vous pouvez reprendre",

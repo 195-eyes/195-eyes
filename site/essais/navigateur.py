@@ -178,6 +178,15 @@ def silence(nav):
                 dire(not x.is_visible(), f"silence fini, {u} : la page ne l'annonce plus")
             c.close()
     # La réponse de la recherche et la preuve arrivent après le chargement : elles se taisent aussi.
+    # Sept jours sans nouvelle édition : plus un seul titre de presse ne se voit, où qu'il soit écrit, même dans la preuve d'un chiffre.
+    tous = [s for x in json.loads(pathlib.Path(CAS["edition"]).read_text(encoding="utf-8"))["titres"] for s in (x["o"], x["t"].get("fr")) if s]
+    for u in ("/fr/bresil", "/fr/comparer", "/fr/passe-inapercu", CAS["absent"]):
+        c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(7 * 864e5); g.goto(BASE + u, wait_until="load")
+        g.evaluate("document.querySelectorAll('details').forEach((d) => { d.open = true; })")
+        if u == "/fr/bresil":
+            g.evaluate("document.querySelector('[data-preuve]').click()"); g.wait_for_selector(".preuve", state="attached")
+        texte = g.evaluate("document.body.innerText"); vus = [s for s in tous if s in texte]
+        dire(not vus and len(texte) > 200, f"sept jours après, {u} : aucun titre ({len(vus)} encore là)"); c.close()
     c, g = ouvrir(nav); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(3 * 864e5); g.goto(BASE + "/fr/bresil", wait_until="load")
     bloc = g.locator(f'.parlent [data-de]:has([data-silence])').first; g.evaluate("(c) => { document.getElementById(c).closest('details').open = true; }", bloc.get_attribute("id")); bloc.locator("[data-preuve]").click(); g.wait_for_selector(".preuve li", state="attached")
     dire(CAS["tard"] not in g.evaluate("document.body.innerText"), "silence : la preuve se tait aussi")

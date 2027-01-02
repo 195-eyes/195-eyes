@@ -17,19 +17,21 @@ export const lister = (l, xs) => new Intl.ListFormat(locale(l)).format(xs);
 // Les morceaux de phrase qui portent leur propre nombre : « 12 articles », « 9 autres médias ».
 export const compter = (t, quoi, n) => t(`commun.nombres.${quoi}`, { n });
 
-// Les premiers titres qui se montrent dans cette langue. `filtre` en écarte d'autres (un seul par pays, par exemple).
+// Les premiers titres qui se montrent dans cette langue. Quand la traduction est en panne, ceux d'une autre langue viennent après, tels quels. `filtre` en écarte d'autres (un seul par pays, par exemple).
 export function montrer(site, places, l, combien, filtre = () => true) {
-  const r = [];
-  for (const n of places) { const x = site.titres[n]; if (r.length < combien && x && dansLangue(x, l) && filtre(x)) r.push(x); }
+  const r = []; const panne = site.sources.traduction === 'absent';
+  if (panne) places = [...places].sort((a, b) => dit(site.titres[b], l) - dit(site.titres[a], l));
+  for (const n of places) { const x = site.titres[n]; if (r.length < combien && x && (panne || dansLangue(x, l)) && filtre(x)) r.push(x); }
   return r;
 }
+const dit = (x, l) => +(!!x && dansLangue(x, l));
 export const unParPays = () => { const vus = new Set(); return (x) => !vus.has(x.de) && !!vus.add(x.de); };
 
 export function titre(site, x, l, mots = {}) {
   const ici = memeLangue(x.l, l);
   return {
     id: x.id, u: x.u, ut: ici ? null : lienTraduit(x.u, l), m: x.m, de: x.de, pays: nomPays(site, l, x.de), h: x.h, l: x.l, o: x.o, t: ici ? null : x.t[l], reprises: x.reprises,
-    etat: x.etat && nomPays(site, l, x.etat), silence: x.silence,
+    etat: x.etat && nomPays(site, l, x.etat), proprio: x.proprio, reponse: x.reponse, silence: x.silence,
     mots: { o: morceaux(x.brut.o, x.o, mots.o), t: ici ? null : morceaux(x.brut[l], x.t[l], mots[l]) },
   };
 }
@@ -51,7 +53,7 @@ export function cadre(site, l, genre, { code = null, seo, titre: nom, descriptio
   const titrePage = nom ?? titrer(t, seo, { ...f, ...vars }); const detail = description ?? (seo ? t(`seo.${seo}.detail`, { ...f, ...vars }) : null);
   return {
     l, sens: l === 'ar' ? 'rtl' : 'ltr', genre, code, moi, f, u, titre: titrePage, description: detail, indexer,
-    heure: site.heure, prochaine: site.prochaine, sources: site.sources, silence: site.silence, silenceEntier: site.silenceEntier, auMoins: site.auMoins, nLus: Object.keys(site.lus).length,
+    heure: site.heure, prochaine: site.prochaine, sommeil: site.sommeil, sources: site.sources, silence: site.silence, silenceEntier: site.silenceEntier, auMoins: site.auMoins, nLus: Object.keys(site.lus).length,
     canonique: SITE + (genre === '404' ? u : va(genre, l, code)),
     langues: LANGUES.map((k) => ({ l: k, nom: site.paroles[k]('commun.langue'), sens: k === 'ar' ? 'rtl' : 'ltr', u: genre === '404' ? va('aujourdhui', k) : va(genre, k, code) })),
     parDefaut: genre === 'aujourdhui' && !code ? SITE + va('racine') : SITE + va(genre === '404' ? 'racine' : genre, 'en', code),

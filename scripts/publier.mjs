@@ -2,6 +2,7 @@
 //
 //   node scripts/publier.mjs <dossier> <nom du Worker>
 //   node scripts/publier.mjs --revenir <nom du Worker>    remet en ligne la version d'avant
+//   node scripts/publier.mjs --deposer <dossier> <nom du Worker>    l'envoie sans la montrer : c'est la version de sommeil, que l'horloge saura mettre en ligne
 //
 // CLOUDFLARE_CLE     clé limitée à ce Worker (droit « Individual Workers Editor »)
 // CLOUDFLARE_COMPTE  identifiant du compte
@@ -88,20 +89,14 @@ export async function revenir(worker, { cle, compte }) {
   return avant;
 }
 
-export async function publier(dossier, worker, { cle, compte }) {
-  mien(worker);
-  const { fichiers, reglages } = preparer(dossier);
-  const base = `${API}/accounts/${compte}/workers`;
-  const manifest = Object.fromEntries([...fichiers].map(([nom, f]) => [nom, { hash: f.empreinte, size: f.contenu.length }]));
-  // Aucune adresse technique : ni workers.dev, ni préversion. On le règle et on le relit avant d'envoyer : si ça échoue, rien n'est parti.
-  const fermer = () => appeler('POST', `${base}/scripts/${worker}/subdomain`, cle, { enabled: false, previews_enabled: false });
-  await fermer();
-  const ouverte = async () => { const s = await appeler('GET', `${base}/scripts/${worker}/subdomain`, cle); return s.enabled || s.previews_enabled; };
-  if (await ouverte()) throw new Error('une adresse technique est restée ouverte');
+const racineDe = (compte) => `${API}/accounts/${compte}/workers`;
 
+/** Envoie les fichiers que Cloudflare n'a pas encore, et rend ce qui décrit la version. */
+async function envoyer({ fichiers, reglages }, worker, { cle, compte }) {
+  const base = racineDe(compte);
+  const manifest = Object.fromEntries([...fichiers].map(([nom, f]) => [nom, { hash: f.empreinte, size: f.contenu.length }]));
   const session = await appeler('POST', `${base}/scripts/${worker}/assets-upload-session`, cle, { manifest });
   const parEmpreinte = new Map([...fichiers.values()].map((f) => [f.empreinte, f]));
-
   let jeton = session.jwt;
   let envoyes = 0;
   for (const lot of session.buckets ?? []) {
@@ -114,18 +109,36 @@ export async function publier(dossier, worker, { cle, compte }) {
     const r = await appeler('POST', `${base}/assets/upload?base64=true`, session.jwt, corps);
     if (r?.jwt) jeton = r.jwt;
   }
+  return { envoyes, metadata: { compatibility_date: '2026-12-01', assets: { jwt: jeton, config: { html_handling: 'auto-trailing-slash', not_found_handling: '404-page', ...reglages } } } };
+}
+const formulaire = (metadata) => { const corps = new FormData(); corps.append('metadata', new Blob([JSON.stringify(metadata)], { type: 'application/json' })); return corps; };
 
-  const metadata = {
-    compatibility_date: '2026-12-01',
-    assets: { jwt: jeton, config: { html_handling: 'auto-trailing-slash', not_found_handling: '404-page', ...reglages } },
-  };
+/** La version de sommeil : envoyée, jamais montrée. Son étiquette permet à l'horloge de la retrouver (horloge/horloge.mjs). Un doublon ne gêne pas. */
+export const SOMMEIL = 'sommeil';
+export async function deposer(dossier, worker, cles) {
+  mien(worker);
+  // Ce dossier-là peut rester en ligne des mois : il doit dire lui-même qu'il dort, sinon l'horloge le remettrait sans fin.
+  if (JSON.parse(fs.readFileSync(path.join(dossier, 'etat.json'), 'utf8')).sommeil !== true) throw new Error('ce dossier n’est pas une version de sommeil');
+  const tout = preparer(dossier); const { envoyes, metadata } = await envoyer(tout, worker, cles);
+  const { id } = await appeler('POST', `${racineDe(cles.compte)}/scripts/${worker}/versions`, cles.cle, formulaire({ ...metadata, annotations: { 'workers/tag': SOMMEIL } }));
+  return { id, envoyes, fichiers: tout.fichiers.size };
+}
+
+export async function publier(dossier, worker, { cle, compte }) {
+  mien(worker);
+  const tout = preparer(dossier); const { fichiers } = tout; const base = racineDe(compte);
+  // Aucune adresse technique : ni workers.dev, ni préversion. On le règle et on le relit avant d'envoyer : si ça échoue, rien n'est parti.
+  const fermer = () => appeler('POST', `${base}/scripts/${worker}/subdomain`, cle, { enabled: false, previews_enabled: false });
+  await fermer();
+  const ouverte = async () => { const s = await appeler('GET', `${base}/scripts/${worker}/subdomain`, cle); return s.enabled || s.previews_enabled; };
+  if (await ouverte()) throw new Error('une adresse technique est restée ouverte');
+  const { envoyes, metadata } = await envoyer(tout, worker, { cle, compte });
+
   // Un envoi peut réussir et sa réponse se perdre. Le refaire sans regarder mettrait deux fois la même version en ligne, et « la version
   // d'avant » serait alors la même : on relit d'abord ce qui est en ligne.
   const mises = `${base}/scripts/${worker}/deployments`; const [avant] = await enLigne(mises, cle);
   for (let essai = 1; ; essai++) {
-    const corps = new FormData();
-    corps.append('metadata', new Blob([JSON.stringify(metadata)], { type: 'application/json' }));
-    try { await appeler('PUT', `${base}/scripts/${worker}`, cle, corps, 1); break; } catch (e) {
+    try { await appeler('PUT', `${base}/scripts/${worker}`, cle, formulaire(metadata), 1); break; } catch (e) {
       if (!e.reprise || essai === 4) throw e;
       await new Promise((s) => setTimeout(s, 2000 * 2 ** essai));
       if ((await enLigne(mises, cle))[0] !== avant) break;
@@ -145,10 +158,11 @@ export async function publier(dossier, worker, { cle, compte }) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const [dossier, worker] = process.argv.slice(2);
+  const a = process.argv.slice(2); const geste = a[0]?.startsWith('--') ? a.shift() : ''; const worker = a.pop(); const dossier = a.pop();
   const { CLOUDFLARE_CLE: cle, CLOUDFLARE_COMPTE: compte } = process.env;
-  if (!dossier || !worker || !cle || !compte) throw new Error('usage : CLOUDFLARE_CLE, CLOUDFLARE_COMPTE, puis publier.mjs <dossier> <worker>');
-  if (dossier === '--revenir') { await revenir(worker, { cle, compte }); console.log(`${worker} : la version d'avant est de retour`); process.exit(0); }
+  if (!['', '--revenir', '--deposer'].includes(geste) || !worker || (!dossier && geste !== '--revenir') || !cle || !compte) throw new Error('usage : CLOUDFLARE_CLE, CLOUDFLARE_COMPTE, puis publier.mjs <dossier> <worker>');
+  if (geste === '--revenir') { await revenir(worker, { cle, compte }); console.log(`${worker} : la version d'avant est de retour`); process.exit(0); }
+  if (geste === '--deposer') { const d = await deposer(dossier, worker, { cle, compte }); console.log(`${worker} : la version de sommeil est prête, ${d.fichiers} fichiers dont ${d.envoyes} envoyés`); process.exit(0); }
   const r = await publier(dossier, worker, { cle, compte });
   if (r.relu === null) console.log('::warning::les adresses techniques, fermées avant l’envoi, n’ont pas pu être relues après');
   console.log(`${worker} : ${r.fichiers} fichiers en ligne, ${r.envoyes} envoyés, ${(r.octets / 1024).toFixed(0)} Ko`);

@@ -105,6 +105,8 @@
     "other": "Noticia de agencia publicada por {n} medios"
    },
    "etat": "Controlado por un Estado",
+   "proprio": "Propietario: {nom}",
+   "reponse": "Respuesta de la persona aludida",
    "etat_detail": "Este medio está controlado por un Estado ({nom}), según [State Media Monitor](smm)."
   },
   "oeil": {
@@ -139,8 +141,10 @@
    "langue_ancienne": "Los nuevos titulares aún no están listos en español. Estos son del {date}, {heure}.",
    "gdelt_absent": "GDELT, nuestra fuente principal, no responde. Publicamos con los canales RSS de los periódicos: hay menos titulares que de costumbre.",
    "gdelt_partiel": "GDELT, nuestra fuente principal, ha dado menos artículos que de costumbre. Las cifras de hoy pueden ser más bajas.",
+   "traduction_absent": "La traducción automática no ha funcionado en esta actualización. Algunos titulares quedan en su idioma y otros faltan.",
    "flux_absent": "Los canales RSS de los periódicos no responden. Publicamos solo con GDELT: pueden faltar países pequeños.",
    "flux_partiel": "Una parte de los canales RSS de los periódicos no responde. Pueden faltar países pequeños.",
+   "sommeil": "El sitio ya no se actualiza. Los titulares solo se quedan aquí ocho días, así que se han borrado todos. Las cifras siguen.",
    "sans_js": "Esta página se puede leer sin JavaScript. Para buscar y para guardar sus preferencias sí hace falta."
   }
  },
@@ -544,7 +548,7 @@
    "titre": "Los medios",
    "p1": "Un medio es reconocido si figura en al menos dos listas independientes, si tiene una redacción identificada y si no está en ninguna lista de exclusión. El registro contiene {medias_reconnus}, en {couverts} países y territorios.",
    "p2": "Los demás medios cuyo país conocemos se cuentan, pero nunca se muestran.",
-   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm). Describe quién controla el medio, no la calidad de sus artículos.",
+   "p3": "La etiqueta “controlado por un Estado” viene de [State Media Monitor](smm), o de la dirección del sitio cuando está reservada a los servicios de un Estado. Cuando un medio pertenece a una administración, a un ejército, a un partido o a un movimiento político, damos el nombre de ese propietario, según Wikidata. Una etiqueta dice quién posee o controla el medio, no la calidad de sus artículos. Una agencia de noticias cuyo dueño no conocemos cuenta en nuestras cifras, pero no mostramos sus titulares.",
    "p4": "Quedan excluidos de todo: los medios cuya difusión prohíbe la Unión Europea, sus sitios espejo y las redes de sitios falsos descritas en informes oficiales. Esta lista se vuelve a comprobar cada semana en su fuente."
   },
   "tri": {
@@ -683,7 +687,7 @@
   },
   "responsable": {
    "titre": "Quién es responsable",
-   "p1": "El editor del sitio, presentado en el [aviso legal](mentions)."
+   "p1": "El editor del sitio, presentado en el [aviso legal](mentions). Puede escribirle a [contact@195-eyes.com](contact). Da su identidad a toda persona afectada por estos datos que la pida."
   }
  },
  "mentions": {
@@ -709,8 +713,9 @@
    "titre": "Derecho de réplica",
    "p1": "Una persona nombrada o aludida en un titular puede pedir gratuitamente una réplica, una corrección o que el titular se retire. Tiene tres meses desde la publicación en línea.",
    "p2": "Escriba a [contact@195-eyes.com](contact). Indique la dirección de la página, el titular en cuestión, la réplica que desea y algo que permita comprobar su identidad.",
-   "p3": "La réplica se publica en los tres días siguientes a la recepción de la solicitud. Si lo prefiere, el titular se retira en el mismo plazo.",
-   "hebergeur": "También puede dirigir esta solicitud al proveedor de alojamiento, que la transmite."
+   "p3": "La réplica se publica en los tres días siguientes a la recepción de la solicitud. Si lo prefiere, el titular se retira en el mismo plazo. Esto vale aunque el titular ya no esté en el sitio.",
+   "hebergeur": "También puede dirigir esta solicitud al proveedor de alojamiento, que la transmite.",
+   "publiees": "Respuestas publicadas en este momento, a petición de las personas aludidas:"
   },
   "licences": {
    "titre": "Lo que puede reutilizar",

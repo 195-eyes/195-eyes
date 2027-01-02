@@ -106,6 +106,8 @@
     "other": "Agenturmeldung, von {n} Medien übernommen"
    },
    "etat": "Staatlich kontrolliert",
+   "proprio": "Eigentümer: {nom}",
+   "reponse": "Gegendarstellung der betroffenen Person",
    "etat_detail": "Dieses Medium wird laut [State Media Monitor](smm) von einem Staat kontrolliert ({nom})."
   },
   "oeil": {
@@ -140,8 +142,10 @@
    "langue_ancienne": "Die neuen Schlagzeilen sind auf Deutsch noch nicht fertig. Hier sind die vom {date}, {heure}.",
    "gdelt_absent": "GDELT, unsere wichtigste Quelle, antwortet nicht. Wir veröffentlichen nur, was die Feeds der Zeitungen liefern. Deshalb gibt es weniger Schlagzeilen als sonst.",
    "gdelt_partiel": "GDELT, unsere wichtigste Quelle, hat weniger Artikel geliefert als sonst. Die Zahlen von heute können niedriger sein.",
+   "traduction_absent": "Die automatische Übersetzung hat bei dieser Aktualisierung nicht funktioniert. Einige Schlagzeilen bleiben in ihrer Sprache, andere fehlen.",
    "flux_absent": "Die Feeds der Zeitungen antworten nicht. Wir veröffentlichen nur, was GDELT liefert. Kleine Länder können fehlen.",
    "flux_partiel": "Ein Teil der Zeitungsfeeds antwortet nicht. Kleine Länder können fehlen.",
+   "sommeil": "Diese Seite wird nicht mehr aktualisiert. Schlagzeilen bleiben hier nur acht Tage, deshalb sind alle gelöscht. Die Zahlen bleiben.",
    "sans_js": "Diese Seite lässt sich ohne JavaScript lesen. Die Suche und Ihre Auswahl brauchen es."
   }
  },
@@ -545,7 +549,7 @@
    "titre": "Die Medien",
    "p1": "Ein Medium ist anerkannt, wenn es in mindestens zwei unabhängigen Listen steht, wenn seine Redaktion bekannt ist und wenn es auf keiner Ausschlussliste steht. Das Verzeichnis enthält {medias_reconnus} davon, in {couverts} Ländern und Gebieten.",
    "p2": "Die anderen Medien, deren Land wir kennen, werden gezählt, aber nie gezeigt.",
-   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm). Sie beschreibt, wer das Medium kontrolliert, nicht, wie gut seine Artikel sind.",
+   "p3": "Die Kennzeichnung „Staatlich kontrolliert“ stammt vom [State Media Monitor](smm) oder aus der Adresse der Website, wenn diese staatlichen Stellen vorbehalten ist. Gehört ein Medium einer Behörde, einer Armee, einer Partei oder einer politischen Bewegung, nennen wir diesen Eigentümer nach Angaben von Wikidata. Eine Kennzeichnung sagt, wem das Medium gehört oder wer es kontrolliert, nicht, wie gut seine Artikel sind. Eine Nachrichtenagentur, deren Eigentümer wir nicht kennen, zählt in unseren Zahlen mit, ihre Schlagzeilen zeigen wir aber nicht.",
    "p4": "Ganz ausgeschlossen sind Medien, deren Verbreitung die Europäische Union verboten hat, ihre Spiegelseiten und Netzwerke gefälschter Websites, die in amtlichen Berichten beschrieben sind. Diese Liste wird jede Woche mit ihrer Quelle abgeglichen."
   },
   "tri": {
@@ -684,7 +688,7 @@
   },
   "responsable": {
    "titre": "Wer verantwortlich ist",
-   "p1": "Verantwortlich ist die Person, die diese Website herausgibt. Angaben dazu stehen im [Impressum](mentions)."
+   "p1": "Verantwortlich ist die Person, die diese Website herausgibt. Angaben dazu stehen im [Impressum](mentions). Sie erreichen diese Person unter [contact@195-eyes.com](contact). Wer von diesen Daten betroffen ist, erfährt auf Anfrage ihren Namen."
   }
  },
  "mentions": {
@@ -710,8 +714,9 @@
    "titre": "Recht auf Gegendarstellung",
    "p1": "Wer in einer Schlagzeile genannt wird oder erkennbar gemeint ist, kann kostenlos eine Gegendarstellung, eine Berichtigung oder die Entfernung verlangen. Die Frist beträgt drei Monate ab dem Tag, an dem die Schlagzeile online gegangen ist.",
    "p2": "Schreiben Sie an [contact@195-eyes.com](contact). Nennen Sie die Adresse der Seite, die betroffene Schlagzeile und die gewünschte Gegendarstellung, und belegen Sie, wer Sie sind.",
-   "p3": "Die Gegendarstellung erscheint innerhalb von drei Tagen, nachdem Ihre Anfrage eingegangen ist. Wenn Ihnen das lieber ist, wird die Schlagzeile in derselben Frist entfernt.",
-   "hebergeur": "Sie können diese Anfrage auch an den Hoster richten. Er leitet sie weiter."
+   "p3": "Die Gegendarstellung erscheint innerhalb von drei Tagen, nachdem Ihre Anfrage eingegangen ist. Wenn Ihnen das lieber ist, wird die Schlagzeile in derselben Frist entfernt. Das gilt auch, wenn die Schlagzeile schon von der Website verschwunden ist.",
+   "hebergeur": "Sie können diese Anfrage auch an den Hoster richten. Er leitet sie weiter.",
+   "publiees": "Gegendarstellungen, die derzeit auf Wunsch der betroffenen Personen veröffentlicht sind:"
   },
   "licences": {
    "titre": "Was Sie übernehmen dürfen",

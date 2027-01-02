@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
-import { preparer, publier, revenir } from '../scripts/publier.mjs';
+import { deposer, preparer, publier, revenir } from '../scripts/publier.mjs';
 
 const racine = fs.mkdtempSync(path.join(os.tmpdir(), 'publier-'));
 after(() => fs.rmSync(racine, { recursive: true, force: true }));
@@ -55,12 +55,18 @@ function hebergeur(t, { ouverte = () => false, panne = () => false, ferme = () =
     const bien = (result) => Response.json({ success: true, result });
     if (quoi.endsWith('/subdomain')) { if (methode === 'POST') return ferme(++fermetures) ? bien({}) : new Response('', { status: 503 }); lectures++; if (panne(lectures)) throw new TypeError('réseau'); return bien({ enabled: ouverte(lectures), previews_enabled: false }); }
     if (quoi.endsWith('/assets-upload-session')) return bien({ jwt: 'jeton', buckets: [] });
+    if (quoi.endsWith('/versions')) return bien({ id: 'x' });
     if (quoi.endsWith('/deployments')) return bien(methode === 'GET' ? { deployments: enLigne.map((version_id) => ({ versions: [{ version_id, percentage: 100 }] })) } : enLigne.unshift(JSON.parse(o.body).versions[0].version_id));
     if (methode === 'PUT') { const dit = envoi(++envois); if (dit !== 'perdu') { envoye = true; enLigne.unshift(`neuve-${envois}`); } if (dit !== 'bien') return new Response('', { status: 504 }); } return bien({ id: 'x', deployment_id: 'x', jwt: 'fin' });
   });
   return { ordre, enLigne, parti: () => envoye };
 }
 const petit = () => dossier({ '_headers': '/*\n  X: y\n', 'a.css': 'a' }); const cles = { cle: 'x', compte: 'y' };
+test('la version de sommeil s’envoie sans se montrer, et seulement si elle se dit endormie', async (t) => {
+  const h = hebergeur(t); await assert.rejects(deposer(dossier({ _headers: '/*\n  X: y\n', 'etat.json': '{"heure":"x"}' }), '195-eyes-essai', cles), /sommeil/); assert.deepEqual(h.ordre, []);
+  const d = await deposer(dossier({ _headers: '/*\n  X: y\n', 'etat.json': '{"sommeil":true}' }), '195-eyes-essai', cles); assert.equal(d.id, 'x');
+  assert.deepEqual(h.ordre, ['POST 195-eyes-essai/assets-upload-session', 'POST 195-eyes-essai/versions']); assert.deepEqual([h.parti(), h.enLigne[0]], [false, 'avant']);
+});
 test('les adresses techniques se ferment avant l’envoi : restées ouvertes, rien ne part', async (t) => {
   const h = hebergeur(t, { ouverte: () => true }); await assert.rejects(publier(petit(), '195-eyes-essai', cles), /restée ouverte/); assert.equal(h.parti(), false);
 });

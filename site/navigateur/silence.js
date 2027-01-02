@@ -1,1 +1,2 @@
-{ const m = Date.now(); for (const e of document.querySelectorAll('[data-silence][hidden]')) if (!e.dataset.silence.split(' ').some((p) => { const [a, b] = p.split('/'); return Date.parse(a) <= m && m < Date.parse(b); })) e.hidden = false; }
+// Écrit en bas de la page : les titres qui ne sont dans aucun groupe (voir tot.js).
+globalThis.paroles195?.();

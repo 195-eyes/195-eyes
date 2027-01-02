@@ -125,7 +125,7 @@ export function fiche(site, l, c) {
       sujets: (x.sujets ?? []).slice(0, 10).map(([q, n]) => ({ code: q, nom: site.nomsSujets[q][l], n, u: site.adresse('sujet', l, q) })),
       regarde: (x.regarde ?? []).filter(([k]) => site.vues[k]?.parlent?.[c]).slice(0, 10).map((y) => vers(y, `${site.adresse('aujourdhui', l, y[0])}#${c}`)),
       quiParle: t('pays.qui_parle', f), regardePar: parle, courbe: x.courbe ?? [], legende: t('pays.courbe_legende', f),
-      grands: (x.grands ?? []).map(([d, m, s]) => ({ domaine: d, nom: m, etat: s && nomPays(site, l, s) })),
+      grands: (x.grands ?? []).map(([d, m, s, p]) => ({ domaine: d, nom: m, etat: s && nomPays(site, l, s), proprio: p })),
     },
   });
 }

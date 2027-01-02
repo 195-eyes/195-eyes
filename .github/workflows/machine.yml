@@ -5,10 +5,10 @@ name: Machine
 # Une PR qui la touche l'essaie sur les deux machines, sans rien ranger.
 on:
   pull_request:
-    paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
+    paths: [machine/Dockerfile, machine/requirements.txt, machine/composants.py, .github/workflows/machine.yml]
   push:
     branches: [main]
-    paths: [machine/Dockerfile, machine/requirements.txt, .github/workflows/machine.yml]
+    paths: [machine/Dockerfile, machine/requirements.txt, machine/composants.py, .github/workflows/machine.yml]
   workflow_dispatch:
 
 permissions: {}
@@ -41,7 +41,10 @@ jobs:
       - name: Fabriquer sans ranger
         env:
           SORTE: ${{ matrix.sorte }}
-        run: docker build --build-arg "TARGETARCH=$SORTE" machine
+        run: |
+          docker build --build-arg "TARGETARCH=$SORTE" -t essai machine
+          docker run --rm --network none -v "$PWD/machine:/m:ro" essai python3 /m/composants.py > inventaire.cdx.json
+          jq -e '.components | length > 50' inventaire.cdx.json
 
   fabriquer:
     name: Fabriquer (${{ matrix.sorte }})
@@ -75,10 +78,14 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
+      contents: read
       packages: write # ranger l'image
       id-token: write # signer la preuve d'origine
       attestations: write # ranger la preuve d'origine
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Une seule image pour les deux machines
         id: image
         env:
@@ -93,5 +100,18 @@ jobs:
         with:
           subject-name: ${{ env.IMAGE }}
           subject-digest: ${{ steps.image.outputs.empreinte }}
+          push-to-registry: true
+          create-storage-record: false
+      - name: Inventaire des composants
+        env:
+          EMPREINTE: ${{ steps.image.outputs.empreinte }}
+        run: |
+          docker run --rm --network none -v "$PWD/machine:/m:ro" "$IMAGE@$EMPREINTE" python3 /m/composants.py > inventaire.cdx.json
+          jq -r '"\(.components | length) composants"' inventaire.cdx.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-name: ${{ env.IMAGE }}
+          subject-digest: ${{ steps.image.outputs.empreinte }}
+          sbom-path: inventaire.cdx.json
           push-to-registry: true
           create-storage-record: false

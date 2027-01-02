@@ -93,7 +93,7 @@ test('une absence : ni « aucun sujet » quand les titres attendent une traducti
   const sans = lire((e) => { for (const { t, tete } of Object.values(e.evenements)) for (const i of [tete, ...t]) { e.titres[i].l = 'ja'; e.titres[i].t = { en: 'An invented title' }; } });
   const dits = { fr: 'Nous avons trouvé 3 grands sujets presque absents', es: '3 grandes temas casi ausentes', pt: '3 grandes temas quase ausentes', ar: '3 مواضيع كبيرة', de: '3 große Themen' };
   for (const [l, x] of Object.entries(dits)) { const s = texte(sans.voir(inapercu(sans.site, l, qui))); assert.ok(s.includes(x), `${l} : ${s.slice(0, 900)}`); assert.ok(!s.includes(sans.site.textes[l].inapercu.rien.split('{')[0].trim()), l); }
-  assert.ok(!texte(sans.voir(inapercu(sans.site, 'en', qui))).includes('waiting for a translation we can trust'));
+  assert.ok(!texte(sans.voir(inapercu(sans.site, 'en', qui))).includes('but we have no translation of'));
   const vide = lire((e) => { e.vues[qui].inapercu = []; }); assert.match(texte(vide.voir(inapercu(vide.site, 'fr', qui))), /nous n’avons trouvé aucun grand sujet absent/);
   const tus = lire((e) => { for (const { t, tete } of Object.values(e.evenements)) for (const i of [tete, ...t]) e.titres[i].silence = [[plus(4), plus(40)]]; }); for (const l of LANGUES) { const s = texte(tus.voir(inapercu(tus.site, l, qui))); const x = tus.site.textes[l].inapercu; assert.ok(s.includes(texte(x.sans_titre.split('}')[1])), l); assert.ok(!s.includes(x.rien.split('{')[0].trim()), l); }
 });

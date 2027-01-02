@@ -130,7 +130,7 @@
    "en_cours": "Nous n’avons pas fini de relire les titres de cette mise à jour. Ces chiffres peuvent encore monter.",
    "verification": "Nous vérifions encore nos sources sur ce pays ou territoire.",
    "verification_detail": "Tant que ce travail n’est pas fini, nous ne montrons aucun titre qui parle de lui.",
-   "sans_traduction": "{Presse2} parle {du_pays}, mais ses titres attendent une traduction sûre.",
+   "sans_traduction": "{Presse2} parle {du_pays}, mais nous n’avons pas de traduction sûre de ses titres.",
    "sans_traduction_detail": "Les titres d’origine sont dans la liste des articles comptés.",
    "tu": "{Presse2} parle {du_pays}, mais nous ne montrons pas ses titres avant la fin du vote en France.",
    "sans_titre": "{Presse2} parle {du_pays}, mais nous ne pouvons montrer aucun de ses titres pour l’instant.",
@@ -286,8 +286,8 @@
   "rien": "Aujourd’hui, nous n’avons trouvé aucun grand sujet absent de {presse}.",
   "rien_detail": "Nous cherchons des sujets présents dans au moins trente pays.",
   "sans_traduction": {
-   "one": "Nous avons trouvé {n} grand sujet presque absent de {presse}, mais ses titres attendent une traduction sûre.",
-   "other": "Nous avons trouvé {n} grands sujets presque absents de {presse}, mais leurs titres attendent une traduction sûre."
+   "one": "Nous avons trouvé {n} grand sujet presque absent de {presse}, mais nous n’avons pas de traduction sûre de ses titres.",
+   "other": "Nous avons trouvé {n} grands sujets presque absents de {presse}, mais nous n’avons pas de traduction sûre de leurs titres."
   },
   "sans_titre": "Nous avons trouvé de grands sujets presque absents de {presse}, mais nous ne pouvons pas montrer leurs titres pour l’instant.",
   "peu_medias_detail": "Nous lisons {medias}. Il en faut au moins {medias_minimum} pour parler d’une absence.",
@@ -524,7 +524,7 @@
   "erreurs": {
    "titre": "Combien de fois le site se trompe",
    "p1": "Sur 100 titres montrés comme parlant d’un pays, {justesse} en parlent vraiment, à {marge} près. Mesure du {date_mesure}, sur {titres_mesure} titres.",
-   "p2": "Nous en manquons aussi. Sur 100 titres qui parlent vraiment d’un pays, nous en retrouvons {rappel}."
+   "p2": "Nous en manquons aussi. Parmi les titres où nous reconnaissons un nom du pays et qui parlent vraiment de lui, nous en gardons {rappel} sur 100, à {marge_rappel} près. Les autres titres nous échappent."
   },
   "limites": {
    "titre": "Ce que le site ne sait pas faire",
@@ -572,9 +572,10 @@
   },
   "mesures": {
    "titre": "Le taux d’erreur",
-   "p1": "L’examen général porte sur {titres_mesure} vrais titres en {langues_mesure} langues, venus de toutes les régions, que les juges n’avaient jamais vus.",
-   "p2": "Titres montrés comme « oui » : {justesse} sur 100 sont justes, à {marge} près. Titres montrés « à part » : {justesse_apart} sur 100.",
-   "p3": "Vrais titres retrouvés : {rappel} sur 100, à {marge_rappel} près. Les nombres de pays affichés sont donc plutôt trop bas que trop hauts.",
+   "p1": "Nous avons tiré au hasard {titres_mesure} titres que le site aurait montrés, en {langues_mesure} langues, sur deux jours que les juges n’avaient jamais vus.",
+   "p2": "Titres montrés, hors du coin « à part » : {justesse} sur 100 parlent vraiment du pays, à {marge} près. Mesure du {date_mesure}.",
+   "apart": "Coin « à part » : {justesse_apart} titres sur 100 sont à leur place. Mesure du {date_mesure}, sur {titres_apart} titres.",
+   "p3": "Vrais titres gardés : {rappel} sur 100, à {marge_rappel} près, parmi ceux où nous reconnaissons un nom du pays. Ce chiffre vient d’un autre examen, de {titres_rappel} titres en {langues_rappel} langues, fait le même jour ; il a aussi servi à régler les juges. Les titres où nous ne reconnaissons aucun nom manquent en plus. Les nombres de pays affichés sont donc plutôt trop bas que trop hauts.",
    "lecteurs": "Pour chaque titre, la bonne réponse vient de deux lectures indépendantes, et d’une troisième en cas de désaccord. Ces lectures sont faites par des programmes, pas par des personnes."
   },
   "controle": {
@@ -610,7 +611,7 @@
   "traduction": {
    "titre": "La traduction des titres",
    "p1": "Un modèle libre, {modele_traduction}, traduit chaque titre. Un second, {modele_temoin}, le traduit sans voir le premier. Si les deux ne disent pas presque la même chose, le titre n’est pas montré.",
-   "p2": "D’autres contrôles portent sur la langue, la longueur, les nombres, les négations, les noms et les pays cités.",
+   "p2": "D’autres contrôles portent sur la langue, la longueur, les nombres, les négations, les noms et les pays cités. Si sa traduction est refusée dans trois langues, un titre n’est montré traduit dans aucune.",
    "p3": "Sur {titres_traduction} titres de {langues_traduction} langues, {justesse_traduction} traductions montrées sur 100 gardaient le sens d’origine. Mesure du {date_traduction}.",
    "p4": "Si les traductions depuis une langue ne sont pas assez bonnes, ses titres sont comptés, mais ne sont pas montrés."
   },
@@ -680,7 +681,8 @@
   },
   "courrier": {
    "titre": "Ce que vous nous écrivez",
-   "p1": "Un message envoyé à [contact@195-eyes.com](contact) sert à traiter votre demande. Nous le gardons le temps de le faire, puis un an au plus."
+   "p1": "Un message envoyé à [contact@195-eyes.com](contact) sert à traiter votre demande. Nous le gardons le temps de le faire, puis un an au plus.",
+   "p2": "Il passe par Cloudflare, puis arrive dans la messagerie de l’éditeur. Notre réponse est envoyée par Brevo, une entreprise française. Nous n’utilisons votre adresse pour rien d’autre."
   },
   "noms": {
    "titre": "Les noms dans les titres de presse",

@@ -74,6 +74,7 @@ def titres(f: editer.Fenetre, par: dict[str, list[dict]], reprises: dict[str, tu
     rangs = []
     for de, xs in par.items():
         bons = [a for a in xs if (editer.montrable(f, a) if prets else a["r"] and editer.court(a) and identite(a) not in editer.retraits() and f.prives.get(identite(a)) != 1)]
+        bons = [a for a in bons if not editer.mal_compris(f, a) or (prets and a["l"] in editer.LANGUES)]
         bons.sort(key=lambda a: (-min(20, reprises.get(a["u"], (0, 1))[1]), -bool(f.traductions.get(identite(a), {}).get("t")), a["t"], a["u"]))
         rangs += [(n, -min(20, reprises.get(a["u"], (0, 1))[1]), -len(xs), de, a["u"], a) for n, a in enumerate(bons[:3])]
     r, depeches = [], set()

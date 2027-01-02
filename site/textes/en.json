@@ -130,7 +130,7 @@
    "en_cours": "We have not finished checking the headlines of this update. These figures may still rise.",
    "verification": "We are still checking our sources on this country or territory.",
    "verification_detail": "Until that work is done, we show no headlines about it.",
-   "sans_traduction": "{Presse2} is talking about {pays}, but its headlines are waiting for a translation we can trust.",
+   "sans_traduction": "{Presse2} is talking about {pays}, but we have no translation of its headlines that we can trust.",
    "sans_traduction_detail": "The original headlines are in the list of articles we counted.",
    "tu": "{Presse2} is talking about {pays}, but we are not showing its headlines until voting ends in France.",
    "sans_titre": "{Presse2} is talking about {pays}, but we cannot show any of its headlines for now.",
@@ -286,8 +286,8 @@
   "rien": "Today we found no major topic missing from {presse}.",
   "rien_detail": "We look for topics reported in at least thirty countries.",
   "sans_traduction": {
-   "one": "We found {n} major topic almost missing from {presse}, but its headlines are waiting for a translation we can trust.",
-   "other": "We found {n} major topics almost missing from {presse}, but their headlines are waiting for a translation we can trust."
+   "one": "We found {n} major topic almost missing from {presse}, but we have no translation of its headlines that we can trust.",
+   "other": "We found {n} major topics almost missing from {presse}, but we have no translation of their headlines that we can trust."
   },
   "sans_titre": "We found major topics almost missing from {presse}, but we cannot show their headlines for now.",
   "peu_medias_detail": "We read {medias}. It takes at least {medias_minimum} to speak of an absence.",
@@ -524,7 +524,7 @@
   "erreurs": {
    "titre": "How often the site is wrong",
    "p1": "Out of 100 headlines shown as being about a country, {justesse} really are, give or take {marge}. Measured on {date_mesure}, using {titres_mesure} headlines.",
-   "p2": "We also miss some. Out of 100 headlines that really are about a country, we find {rappel}."
+   "p2": "We also miss some. Among headlines where we recognise a name linked to the country and that really are about it, we keep {rappel} out of 100, give or take {marge_rappel}. The other headlines escape us."
   },
   "limites": {
    "titre": "What the site cannot do",
@@ -572,9 +572,10 @@
   },
   "mesures": {
    "titre": "Error rate",
-   "p1": "The general exam uses {titres_mesure} real headlines in {langues_mesure} languages, from every region, that the judges had never seen.",
-   "p2": "Headlines shown as “yes”: {justesse} out of 100 are right, give or take {marge}. Headlines shown as “separate”: {justesse_apart} out of 100.",
-   "p3": "Genuine headlines found: {rappel} out of 100, give or take {marge_rappel}. So the country counts we show are more likely too low than too high.",
+   "p1": "We drew at random {titres_mesure} headlines the site would have shown, in {langues_mesure} languages, from two days the judges had never seen.",
+   "p2": "Headlines shown, outside the “separate” corner: {justesse} out of 100 really are about the country, give or take {marge}. Measured on {date_mesure}.",
+   "apart": "“Separate” corner: {justesse_apart} headlines out of 100 are in the right place. Measured on {date_mesure}, using {titres_apart} headlines.",
+   "p3": "Genuine headlines kept: {rappel} out of 100, give or take {marge_rappel}, among those where we recognise a name linked to the country. This figure comes from another exam, of {titres_rappel} headlines in {langues_rappel} languages, held the same day; it was also used to tune the judges. Headlines where we recognise no name are missed as well. So the country counts we show are more likely too low than too high.",
    "lecteurs": "For each headline, the right answer comes from two independent readings, and a third if they disagree. These readings are done by programs, not by people."
   },
   "controle": {
@@ -610,7 +611,7 @@
   "traduction": {
    "titre": "Translating headlines",
    "p1": "An open model, {modele_traduction}, translates each headline. A second one, {modele_temoin}, translates it without seeing the first. If the two do not say almost the same thing, the headline is not shown.",
-   "p2": "Other checks look at the language, the length, the numbers, the negations, the names and the countries mentioned.",
+   "p2": "Other checks look at the language, the length, the numbers, the negations, the names and the countries mentioned. If its translation is refused in three languages, a headline is not shown translated in any.",
    "p3": "On {titres_traduction} headlines in {langues_traduction} languages, {justesse_traduction} out of 100 displayed translations had the right meaning. Measured on {date_traduction}.",
    "p4": "If translations from a language are not good enough, its headlines are counted but not shown."
   },
@@ -680,7 +681,8 @@
   },
   "courrier": {
    "titre": "What you write to us",
-   "p1": "A message sent to [contact@195-eyes.com](contact) is used to deal with your request. We keep it for as long as that takes, then for one year at most."
+   "p1": "A message sent to [contact@195-eyes.com](contact) is used to deal with your request. We keep it for as long as that takes, then for one year at most.",
+   "p2": "It goes through Cloudflare, then arrives in the publisher’s mailbox. Our reply is sent by Brevo, a French company. We use your address for nothing else."
   },
   "noms": {
    "titre": "Names in press headlines",

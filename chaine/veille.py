@@ -102,7 +102,7 @@ def suivre(etat: dict[str, bool | None], alertes: dict[str, str], maintenant: da
             r[p] = maintenant.strftime("%Y-%m-%d")
             print(f"e-mail parti : {p}")
         except (OSError, KeyError) as e:
-            print(f"::warning::{p} : l'e-mail n'est pas parti ({type(e).__name__} {getattr(e, 'code', '')})")
+            print(f"::warning::{p} : l'e-mail n'est pas parti ({f"{type(e).__name__} {getattr(e, 'code', '')}".strip()})")
     return r
 
 

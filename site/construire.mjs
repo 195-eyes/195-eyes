@@ -1,6 +1,6 @@
 // Fabrique le site : lit une édition, écrit un dossier de fichiers tout prêts.
 //
-//   node site/construire.mjs <edition> <sortie> [--fils 4] [--comptages <dossier>] [--essai] [--sommeil]
+//   node site/construire.mjs <edition> <sortie> [--fils 4] [--comptages <dossier>] [--partage <dossier>] [--essai] [--sommeil]
 //
 // La même édition donne les mêmes octets. Une page trop lourde, un lien mort, un texte qui manque : tout s'arrête, et l'ancienne sortie
 // n'est pas touchée. `--essai` accepte une langue pas encore traduite ou un chiffre obligatoire absent ; sans lui, ils sont refusés.
@@ -28,7 +28,7 @@ const OBLIGES = ['telephone_hebergeur'];
 const empreinte = (s) => createHash('sha256').update(s).digest('hex').slice(0, 12);
 
 // Les fichiers communs à toutes les pages. Leur nom porte leur empreinte : ils se gardent un an, et changent de nom s'ils changent.
-export function faireCommuns(site, peau) {
+export function faireCommuns(site, peau, dossierPartage = null) {
   const dossier = fileURLToPath(peau.dossier); const lire = (f) => fs.readFileSync(path.join(dossier, f)); const nav = (f) => path.join(ICI, 'navigateur', `${f}.js`);
   const fichiers = {}; const poids = {};
   const poser = (nom, contenu) => {
@@ -39,6 +39,7 @@ export function faireCommuns(site, peau) {
   const images = Object.fromEntries((peau.images ?? []).filter((f) => !peau.dedans?.includes(f)).map((f) => [f, poser(`${f}.webp`, lire(`images/${f}.webp`))]));
   const css = poser(peau.css, styles(lire(peau.css).toString('utf8').replaceAll('\r', '')).replace(/url\("polices\/([\w-]+)\.woff2"\)/g, (_, p) => `url("${polices[p]}")`).replace(/url\("images\/([\w-]+)\.webp"\)/g, (_, f) => `url("${peau.dedans?.includes(f) ? `data:image/webp;base64,${lire(`images/${f}.webp`).toString('base64')}` : images[f]}")`));
   const icones = Object.fromEntries(peau.icones.map((f) => [f, poser(f, lire(`icones/${f}`))]));
+  const icone = `data:image/svg+xml,${lire('icones/icone.svg').toString('utf8').trim().replace(/["#%<>]/g, encodeURIComponent)}`;
   const scripts = { image: poser('image.js', module(path.join(dossier, peau.image), { peau: dossier })), qr: poser('qr.js', module(nav('qr'), { peau: dossier })) };
   const IMAGES = Object.fromEntries((peau.peintes ?? []).map((f) => [f, images[f]]));
   const donner = new Map(); const code = assembler(nav('base'), { peau: dossier, donner }); const suites = Object.fromEntries(modules.map((m) => [m, assembler(nav(m), { peau: dossier, pris: donner })]));
@@ -55,10 +56,14 @@ export function faireCommuns(site, peau) {
   const bouts = Object.fromEntries(LANGUES.map((l) => [l, Object.fromEntries(site.pays.map((p) => [p.code, site.adresse('aujourdhui', l, p.code).split('/').at(-1)]))]));
   // À la racine, sans lien dans la page : l'iPhone la trouve là, et aucun autre navigateur ne la charge pour rien.
   fichiers['apple-touch-icon.png'] = lire('icones/icone-180.png');
+  // Beaucoup d'outils demandent l'icône à cette adresse, sans lire la page ; les moteurs, eux, lisent le logo carré dans les données de la page.
+  fichiers['favicon.ico'] = lire('icones/favicon.ico'); fichiers['logo.png'] = lire('icones/logo-carre.png');
   fichiers['partage.png'] = lire(`icones/${peau.partage}`);
+  // Les images de partage vivent hors du dépôt, qui resterait lourd pour toujours. Sans elles, chaque page montre l'image générale.
+  const partages = dossierPartage ? LANGUES.flatMap((l) => fs.readdirSync(path.join(dossierPartage, l)).filter((x) => /^(?:[A-Z]{2}|[a-z]+)\.jpg$/.test(x)).sort().map((x) => `p/${l}/${x}`)) : [];
   fichiers['hors-ligne.js'] = `const RIEN=${JSON.stringify(Object.fromEntries(LANGUES.map((l) => [l, site.textes[l].commun.etats.hors_ligne_rien])))};\n${assembler(nav('hors-ligne'))}`;
   for (const f of peau.licences) fichiers[`licences/${f}`] = lire(`polices/${f}`);
-  return { fichiers, communs: { css, polices, icones, images, langues, poids, ...scripts }, enligne, depart: { racine: { a: bouts, z: fuseaux }, langues: bouts } };
+  return { fichiers, communs: { css, polices, icones, icone, images, langues, partages, poids, ...scripts }, enligne, depart: { racine: { a: bouts, z: fuseaux }, langues: bouts } };
 }
 
 const ecrire = (sortie, f, contenu) => { const p = path.join(sortie, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, contenu); };
@@ -66,7 +71,7 @@ const ecrire = (sortie, f, contenu) => { const p = path.join(sortie, f); fs.mkdi
 // Un fil lit l'édition une fois, puis demande du travail tant qu'il en reste. Les textes des pages ne traversent jamais d'un fil à l'autre.
 async function travailler({ options, neuf }) {
   const site = lireSite({ ...options, textes: lireTextes(options.textes) }); const peau = await chargerPeau(options.peau);
-  const { communs, enligne, depart } = faireCommuns(site, peau);
+  const { communs, enligne, depart } = faireCommuns(site, peau, options.partage);
   parentPort.on('message', (tache) => {
     if (!tache) { parentPort.close(); return; }
     try {
@@ -77,15 +82,15 @@ async function travailler({ options, neuf }) {
   parentPort.postMessage({ pret: true });
 }
 
-export async function construire({ edition, sortie, fils = Math.min(4, os.availableParallelism()), textes, referentiel, comptages, peau = PEAU, essai = false, sommeil = false, dire = console.log }) {
-  const debut = Date.now(); const neuf = `${sortie}.neuf`; const options = { edition, textes, referentiel, comptages, peau, sommeil };
+export async function construire({ edition, sortie, fils = Math.min(4, os.availableParallelism()), textes, referentiel, comptages, partage, peau = PEAU, essai = false, sommeil = false, dire = console.log }) {
+  const debut = Date.now(); const neuf = `${sortie}.neuf`; const options = { edition, textes, referentiel, comptages, partage, peau, sommeil };
   const lus = lireTextes(textes);
   if (lus.provisoire.length && !essai) throw new Error(`pas de textes en ${lus.provisoire.join(', ')} : le site ne se publie pas à moitié traduit (« --essai » pour regarder quand même)`);
   if (fs.existsSync(sortie) && fs.readdirSync(sortie).length && !(fs.existsSync(path.join(sortie, '_headers')) && fs.existsSync(path.join(sortie, 'x')))) throw new Error('ce dossier de sortie contient autre chose qu’un site construit ici : je n’y touche pas');
   fs.rmSync(neuf, { recursive: true, force: true });
   const site = lireSite({ ...options, textes: lus }); const dessin = await chargerPeau(peau);
   const absents = OBLIGES.filter((k) => !(k in site.mesures)); if (absents.length && !essai) throw new Error(`mesures.json : ${absents.join(', ')} manque, la page légale serait incomplète`);
-  const { fichiers, communs, enligne } = faireCommuns(site, dessin);
+  const { fichiers, communs, enligne } = faireCommuns(site, dessin, partage); for (const f of communs.partages) fichiers[f] = fs.readFileSync(path.join(partage, f.slice(2)));
 
   const reste = paquets(site); const faits = []; const tus = new Set();
   await Promise.all(Array.from({ length: Math.max(1, fils) }, () => new Promise((ok, non) => {
@@ -138,7 +143,7 @@ function raconter(site, b, dire) {
 if (!isMainThread && workerData?.yeux) await travailler(workerData);
 else if (isMainThread && process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const a = process.argv.slice(2); const option = (n) => { const i = a.indexOf(`--${n}`); return i < 0 ? undefined : a.splice(i, 2)[1]; };
-  const fils = option('fils'); const comptages = option('comptages'); const essai = a.includes('--essai'); const sommeil = a.includes('--sommeil'); const [edition, sortie] = a.filter((x) => !x.startsWith('--'));
+  const fils = option('fils'); const comptages = option('comptages'); const partage = option('partage'); const essai = a.includes('--essai'); const sommeil = a.includes('--sommeil'); const [edition, sortie] = a.filter((x) => !x.startsWith('--'));
   if (!edition || !sortie) { console.error('node site/construire.mjs <edition> <sortie> [--fils 4] [--comptages <dossier>] [--essai]'); process.exit(2); }
-  try { await construire({ edition, sortie: path.resolve(sortie), essai, sommeil, comptages, ...(fils && { fils: Number(fils) }) }); } catch (e) { console.error(e.message); process.exit(1); }
+  try { await construire({ edition, sortie: path.resolve(sortie), essai, sommeil, comptages, partage, ...(fils && { fils: Number(fils) }) }); } catch (e) { console.error(e.message); process.exit(1); }
 }

@@ -148,7 +148,7 @@ Puis la donner à GitHub :
 
 ### La clé qui écrit les alertes (Cloudflare)
 
-Elle s'appelle « 195 Eyes alertes ». Elle sait seulement envoyer un e-mail à une adresse vérifiée du compte, et lire des compteurs. Elle se change comme la précédente, avec **Roll**, et se range dans GitHub au même endroit, sous le nom `CLOUDFLARE_CLE_ALERTES`. Pour vérifier : onglet **Actions**, **Essai de l'alerte**, **Run workflow**. Un message marqué « Essai » doit arriver, un seul.
+Elle s'appelle « 195 Eyes alertes ». Elle a deux droits, et deux seulement : **Email Sending, Write** et **Account Analytics, Read**. Elle sert à envoyer un e-mail à une adresse vérifiée du compte, et à lire des compteurs. Ce n'est pas une clé de compte : elle se trouve sous **My Profile**, puis **API Tokens**. Là, **Roll** la change. Elle se range dans GitHub au même endroit que la précédente, sous le nom `CLOUDFLARE_CLE_ALERTES`. Pour vérifier : onglet **Actions**, **Essai de l'alerte**, **Run workflow**. Un message marqué « Essai » doit arriver, un seul.
 
 ### La clé du robot GitHub
 

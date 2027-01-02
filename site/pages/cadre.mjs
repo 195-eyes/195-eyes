@@ -45,6 +45,9 @@ export const titrer = (t, seo, v) => { const s = t(`seo.${seo}.titre`, v); retur
 
 const PIED = ['choix', ...ECRITES];
 
+// Le nom et le logo carré, pour les moteurs de recherche.
+export const EDITEUR = { '@type': 'Organization', '@id': `${SITE}/#editeur`, name: '195 Eyes', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/logo.png`, width: 512, height: 512 } };
+
 export function cadre(site, l, genre, { code = null, seo, titre: nom, description, indexer = true, moi = null, fil = [], donnees = [], adresse = null, vars = {}, ...reste }) {
   const t = site.paroles[l]; const va = site.adresse;
   const u = adresse ?? va(genre, l, code);
@@ -63,7 +66,7 @@ export function cadre(site, l, genre, { code = null, seo, titre: nom, descriptio
     pied: PIED.map((k) => ({ cle: k, nom: t(`commun.pied.${k}`), u: va(k, l) })),
     fil: chemin,
     donnees: [
-      { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${SITE}${u}`, url: SITE + u, name: titrePage, ...(detail && { description: detail }), inLanguage: l, dateModified: site.heure, isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/` } },
+      { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${SITE}${u}`, url: SITE + u, name: titrePage, ...(detail && { description: detail }), inLanguage: l, dateModified: site.heure, isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/` }, publisher: EDITEUR },
       ...(chemin.length > 1 ? [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: chemin.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.nom, item: SITE + x.u })) }] : []),
       ...donnees,
     ],

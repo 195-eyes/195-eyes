@@ -20,6 +20,15 @@ function composer(boite, liste) {
   const L = boite.clientWidth; const H = boite.clientHeight; const scene = boite.dataset.mur; const bureau = large(); const tel = L < 760;
   const la = boite.getBoundingClientRect(); const haut = document.querySelector('.haut'); const entete = haut?.querySelector('.entete'); const e = haut?.getBoundingClientRect();
   if (scene === 'seul') { const r = H / 1.34; return { l: L, h: H, yeux: [{ code: liste[0].code, x: L / 2, y: r * .78, r }], regard: { x: L / 2 + 50, y: 1600 }, force: .13 }; }
+  if (scene === 'rang') {
+    // Sept yeux en arc, posés au-dessus de la feuille ; sur un téléphone ou une tablette, quatre puis trois. Le plus important est au milieu.
+    const n = liste.length; const ordre = liste.map((_, i) => i).sort((a, b) => Math.abs(a - (n - 1) / 2) - Math.abs(b - (n - 1) / 2) || a - b); const yeux = []; const M = bureau ? Math.min(L - 60, 1380) : L - (L < 420 ? 6 : 20);
+    const haut4 = bureau ? n : Math.ceil(n / 2); const R = Math.min(bureau ? 84 : 62, M / haut4 / 2.3); const case_ = (M - R * 2.2) / Math.max(1, haut4 - 1);
+    liste.forEach((p, rg) => { const i = ordre[rg]; const q = bureau ? i : rg; const ligne = q < haut4 ? 0 : 1; const nb = ligne ? n - haut4 : haut4; const k = ligne ? q - haut4 : q; const u = nb > 1 ? k / (nb - 1) - .5 : 0;
+      const r = R * (p.etat === 'ouvert' ? .74 + .26 * p.part : .8); yeux.push({ code: p.code, x: L / 2 + u * (M - R * 2.2) * (ligne ? .74 : 1), y: bureau ? 62 + 46 * (2 * u) ** 2 : R * .8 + 6 + ligne * (R * 1.5 + 48), r, nom: null }); if (!bureau) p.li.style.setProperty('--case', `${Math.round(case_ * (ligne ? .74 * (haut4 - 1) / Math.max(1, nb - 1) : 1)) - 6}px`); });
+    for (const y of yeux) y.nom = y.y + y.r * .62;
+    return { l: L, h: H, yeux, regard: { x: L / 2, y: bureau ? 420 : H + 300 } };
+  }
   const moi = liste.find((p) => p.etat === 'moi'); const autres = liste.filter((p) => p !== moi); const rayon = moi && Math.min(74, 20 + moi.nom.length * 5.2);
   // Le texte a sa clairière : la largeur de la feuille, à partir de la hauteur du titre.
   const trou = bureau && e ? { x0: e.left - la.left - 14, x1: e.right - la.left + 14, y0: e.top - la.top - 12 } : null;

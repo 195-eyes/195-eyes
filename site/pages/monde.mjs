@@ -2,7 +2,7 @@
 import { LANGUES, SITE } from '../adresses.mjs';
 import { reponse } from '../commun/sujet.js';
 import { plier } from '../commun/titre.js';
-import { cadre, compter, formes, montrer, nomPays, titre, unParPays } from './cadre.mjs';
+import { EDITEUR, cadre, compter, formes, montrer, nomPays, titre, unParPays } from './cadre.mjs';
 import { phraser, riche, valeurs } from './ecrites.mjs';
 import { changement, evenement, mur, regardes } from './pays.mjs';
 
@@ -15,7 +15,7 @@ const parNom = (site, l, genre = 'aujourdhui') => site.pays.map((p) => ({ code: 
 // La racine ne dépend d'aucune langue : un robot y trouve les six portes.
 export const racine = (site) => ({
   l: 'en', sens: 'ltr', genre: 'racine', u: '/', titre: '195 Eyes', description: site.paroles.en('commun.slogan'), indexer: true, heure: site.heure, nLus: Object.keys(site.lus).length, canonique: `${SITE}/`, parDefaut: `${SITE}/`, onglets: [], moi: null,
-  langues: LANGUES.map((l) => ({ l, u: site.adresse('aujourdhui', l) })), donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: LANGUES }],
+  langues: LANGUES.map((l) => ({ l, u: site.adresse('aujourdhui', l) })), donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: LANGUES, publisher: EDITEUR }],
   portes: LANGUES.map((l) => ({ l, sens: l === 'ar' ? 'rtl' : 'ltr', nom: site.paroles[l]('commun.langue'), slogan: site.paroles[l]('commun.slogan'), u: site.adresse('aujourdhui', l) })), corps: {},
 });
 
@@ -23,7 +23,7 @@ export function accueil(site, l) {
   const t = site.paroles[l];
   return cadre(site, l, 'aujourdhui', {
     seo: 'aujourdhui', vars: { lus: Object.keys(site.lus).length },
-    donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: l, description: t('commun.slogan') }],
+    donnees: [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#site`, name: '195 Eyes', url: `${SITE}/`, inLanguage: l, description: t('commun.slogan'), publisher: EDITEUR }],
     corps: {
       accueil: true, enCours: site.enCours, regardes: regardes(site, l, 12), sujets: duJour(site, l), pays: parNom(site, l),
       // Ici, un œil ouvert veut dire : ailleurs, on parle de ce pays. Un pays encore en vérification n'a pas un œil fermé, il attend.
@@ -41,7 +41,7 @@ const ouvertsSujet = (site, q) => Object.fromEntries(site.sujets[q].pays.map(([c
 
 export function sujets(site, l) {
   const t = site.paroles[l];
-  return cadre(site, l, 'sujets', { seo: 'sujets', fil: [{ nom: t('commun.onglets.sujets'), u: site.adresse('sujets', l) }], corps: { sujets: duJour(site, l), muets: muets(site, l), mur: mur(site, l, {}) } });
+  return cadre(site, l, 'sujets', { seo: 'sujets', fil: [{ nom: t('commun.onglets.sujets'), u: site.adresse('sujets', l) }], corps: { sujets: duJour(site, l), muets: muets(site, l), mur: mur(site, l, {}), premier: (() => { const [x] = duJour(site, l); const q = x && Object.keys(site.sujets).find((k) => site.adresse('sujet', l, k) === x.u); return q && { ...x, mur: mur(site, l, ouvertsSujet(site, q)) }; })() } });
 }
 
 export function sujet(site, l, q) {

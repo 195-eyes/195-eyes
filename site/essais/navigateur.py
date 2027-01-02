@@ -214,7 +214,7 @@ def hors_ligne(nav):
     """La dernière page « Aujourd'hui », et rien d'autre. Le site s'arrête pour de vrai : l'appareil, lui, se croit toujours en ligne."""
     servir = subprocess.Popen(["node", str(pathlib.Path(__file__).with_name("servir.mjs")), CAS["site"], "0"], stdout=subprocess.PIPE, text=True); ici = servir.stdout.readline().strip()
     try:
-        c, g = ouvrir(nav, sw="allow"); g.goto(ici + "/fr/france", wait_until="load"); attendre(g, "caches.has('derniere-page').then(async (x) => x && !!(await (await caches.open('derniere-page')).match('/hors-ligne/date')) && !!navigator.serviceWorker.controller)", 15)
+        c, g = ouvrir(nav, sw="allow", horloge=False); g.goto(ici + "/fr/france", wait_until="load"); attendre(g, "caches.has('derniere-page').then(async (x) => x && !!(await (await caches.open('derniere-page')).match('/hors-ligne/date')) && !!navigator.serviceWorker.controller)", 15)
         g.wait_for_timeout(500)  # le moteur de Safari, sans dossier à lui, perd une réserve écrite à l'instant même où l'on quitte la page
         dire(not g.is_visible("p[data-copie]"), "en ligne, la page n'est pas une copie")
         servir.kill(); servir.wait()

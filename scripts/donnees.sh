@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # La branche « donnees » : des comptages et des dates, jamais un titre. Un seul commit, remplacé à chaque fois.
 #   scripts/donnees.sh prendre            la branche arrive dans ./donnees (vide la première fois)
-#   scripts/donnees.sh poser              ce que la veille a appris (flux morts, listes officielles, journaux qui disent non, sites qui répondent en https) va dans referentiel/
+#   scripts/donnees.sh poser              ce que la veille a appris (flux morts, listes officielles, dirigeants qui changent, journaux qui disent non, sites qui répondent en https) va dans referentiel/
 #   JETON=… scripts/donnees.sh ranger "message"
 set -euo pipefail
 ici="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
@@ -28,7 +28,7 @@ case "$1" in
     mkdir -p donnees/comptages donnees/veille
     ;;
   poser)
-    for f in donnees/veille/{flux-sante,listes,refus,https,controle,seuils}.json travail/{refus,https}.json; do
+    for f in donnees/veille/{flux-sante,listes,noms-neufs,refus,https,controle,seuils}.json travail/{refus,https}.json; do
       if [ -f "$f" ]; then cp "$f" referentiel/; fi
     done
     ;;

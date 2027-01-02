@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       panne:
-        description: "Essai d'une panne : aucune, ou traduction"
+        description: "Essai d'une panne, à l'adresse d'essai"
         type: choice
-        options: [aucune, traduction]
+        options: [aucune, traduction, gdelt, flux]
         default: aucune
 
 permissions: {}
@@ -58,13 +58,13 @@ jobs:
           rm -f travail/quarts.json
           python3 chaine/edition/horaire.py travail/etat.jsonl.gz donnees/veille/compteurs.json a-lire.json
       - name: GDELT
-        if: steps.horaire.outputs.faire == 'oui'
+        if: steps.horaire.outputs.faire == 'oui' && inputs.panne != 'gdelt'
         env:
           DEBUT: ${{ steps.horaire.outputs.debut }}
           FIN: ${{ steps.horaire.outputs.fin }}
         run: timeout 600 python3 chaine/collecte/gal.py travail/gal.jsonl.gz "$DEBUT" "$FIN" a-lire.json travail/quarts.json || echo "::warning::GDELT ne répond pas"
       - name: Les flux des journaux
-        if: steps.horaire.outputs.faire == 'oui'
+        if: steps.horaire.outputs.faire == 'oui' && inputs.panne != 'flux'
         run: |
           bash scripts/donnees.sh poser
           timeout 600 python3 chaine/collecte/flux.py lire travail/flux.jsonl.gz || echo "::warning::les flux ne répondent pas"
@@ -380,7 +380,8 @@ jobs:
           if [ -d images ]; then set -- --partage images; else set --; fi
           node site/construire.mjs travail/edition sortie --fils 4 --comptages donnees/comptages "$@"
           # Le même site sans ses titres, gardé en réserve : l'horloge le met en ligne si plus rien ne se met à jour pendant six jours.
-          case "$HEURE" in *T00:*|*T12:*) node site/construire.mjs travail/edition endormi --fils 4 --comptages donnees/comptages --sommeil "$@";; esac
+          # Deux à quatre fois par jour : toutes les six heures au plus, il y a un départ dans chacune de ces deux plages, même en retard ou en régime sobre.
+          case "$HEURE" in *T0[0-5]:*|*T1[2-7]:*) node site/construire.mjs travail/edition endormi --fils 4 --comptages donnees/comptages --sommeil "$@";; esac
           rm -rf travail
       - name: Ni secret, ni mot interdit
         env:
@@ -439,7 +440,7 @@ jobs:
     if: ${{ always() && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
     container: *machine
-    timeout-minutes: 60
+    timeout-minutes: 80 # une fois par semaine, trois lectures longues peuvent tomber ensemble : 55 minutes au pire
     environment: publication
     permissions:
       contents: write # la branche de données
@@ -479,6 +480,8 @@ jobs:
         run: timeout 1800 python3 chaine/collecte/medecin.py donnees/veille/flux-sante.json || echo "::warning::le médecin n'a pas fini"
       - name: Les listes officielles, une fois par semaine
         run: timeout 900 python3 chaine/listes.py donnees/veille/listes.json || echo "::warning::listes non relues"
+      - name: Les dossiers des pays, quelques-uns à la fois, chacun une fois par semaine
+        run: timeout 600 python3 chaine/dossiers.py donnees/veille/noms-neufs.json || echo "::warning::dossiers non relus"
       - name: Ranger
         if: ${{ !cancelled() }}
         env:

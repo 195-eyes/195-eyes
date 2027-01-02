@@ -21,10 +21,18 @@ import reseau  # noqa: E402
 LANGUES = """en es zh pt de it fr ru ar tr el nl vi ja ko sq da ro uk sr pl et id hr bg sv fi cs hu sk sl lt lv no nb he fa hi bn ta te
 ml mr gu kn pa ur ne si th my km lo ms tl az hy ka kk ky uz tg tk mn be mk bs is ga cy eu ca gl mt sw am so ti om ha yo ig zu xh st tn
 sn rw rn mg af ht ps ku ckb sd dv dz bo ug tt eo lb fo kl qu ay gn sm to fj mi zh-hans zh-hant pt-br""".split()
+# Wikidata range sous « mul » un nom écrit pareil partout, et l'enlève de chaque langue : il vaut pour celles qui s'écrivent en lettres latines.
+LATINES = frozenset("""en es pt de it fr nl vi tr sq da ro pl et id hr sv fi cs hu sk sl lt lv no nb tl bs is ga cy eu ca gl mt sw so om ha yo ig zu xh st tn
+sn rw rn mg af ht eo lb fo kl qu ay gn sm to fj mi""".split())
 LIENS = {"P36": "capitale", "P150": "region", "P35": "dirigeant", "P6": "dirigeant", "P194": "institution",
          "P208": "institution", "P209": "institution", "P1304": "institution"}
 SEMAINE, AN = 7 * 86400, 365 * 86400
 SORTES = ("nom", "variante", "habitant", "capitale", "region", "ville", "institution", "dirigeant")
+
+
+def etiquettes(e: dict) -> dict[str, str]:
+    tout = {l: v["value"] for l, v in dict(e.get("labels") or {}).items()}
+    return {**(dict.fromkeys(LATINES, tout["mul"]) if "mul" in tout else {}), **{l: t for l, t in tout.items() if l in LANGUES}}
 
 
 def fiches(ids: list[str], cache: pathlib.Path, age: int) -> dict[str, dict]:
@@ -36,7 +44,7 @@ def fiches(ids: list[str], cache: pathlib.Path, age: int) -> dict[str, dict]:
         contenu, _ = reseau.lire(f"https://www.wikidata.org/wiki/Special:EntityData/{i}.json")
         (e,) = json.loads(contenu)["entities"].values()  # une fiche fusionnée revient sous son nouveau numéro
         garde[i] = {
-            "nom": {k: v["value"] for k, v in e.get("labels", {}).items() if k in LANGUES},
+            "nom": etiquettes(e),
             "variante": {k: [x["value"] for x in v] for k, v in e.get("aliases", {}).items() if k in LANGUES},
             "habitant": [(v["language"], v["text"]) for v in valeurs(e, "P1549") if v["language"] in LANGUES],
             "liens": {p: [v["id"] for v in valeurs(e, p)] for p in LIENS},
@@ -50,7 +58,7 @@ def fiches(ids: list[str], cache: pathlib.Path, age: int) -> dict[str, dict]:
 
 def valeurs(fiche: dict, propriete: str) -> list[dict]:
     """Les valeurs en vigueur : ni périmées, ni terminées ; la préférée seule s'il y en a une."""
-    tout = [c for c in fiche.get("claims", {}).get(propriete, []) if c["rank"] != "deprecated" and "datavalue" in c["mainsnak"]]
+    tout = [c for c in dict(fiche.get("claims") or {}).get(propriete, []) if c["rank"] != "deprecated" and "datavalue" in c["mainsnak"]]
     if propriete != "P1549":
         tout = [c for c in tout if "P582" not in c.get("qualifiers", {})]
         tout = [c for c in tout if c["rank"] == "preferred"] or tout

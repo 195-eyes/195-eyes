@@ -41,7 +41,10 @@
    "annuler": "Cancelar",
    "preuve": "Ver os artigos contados",
    "arreter": "Parar as animações",
-   "relancer": "Retomar as animações"
+   "relancer": "Retomar as animações",
+   "mode_clair": "Modo claro",
+   "mode_sombre": "Modo escuro",
+   "menu_court": "Menu"
   },
   "choix": {
    "votre_pays": "Seu país",
@@ -94,6 +97,7 @@
   },
   "titre": {
    "lire": "Ler o artigo",
+   "plus": "Mais",
    "lire_traduit": "Ler o artigo traduzido",
    "lire_traduit_note": "Abre o artigo em um serviço de tradução externo ao site: {service}.",
    "lire_note": "Abre no site de {media}.",

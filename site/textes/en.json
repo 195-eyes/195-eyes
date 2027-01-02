@@ -41,7 +41,10 @@
    "annuler": "Cancel",
    "preuve": "See the articles we counted",
    "arreter": "Stop the animations",
-   "relancer": "Start the animations again"
+   "relancer": "Start the animations again",
+   "mode_clair": "Light mode",
+   "mode_sombre": "Dark mode",
+   "menu_court": "Menu"
   },
   "choix": {
    "votre_pays": "Your country",
@@ -92,6 +95,7 @@
   },
   "titre": {
    "lire": "Read the article",
+   "plus": "More",
    "lire_traduit": "Read the translated article",
    "lire_traduit_note": "Opens the article in {service}, a translation service outside this site.",
    "lire_note": "Opens on the website of {media}.",

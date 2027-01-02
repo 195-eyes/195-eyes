@@ -41,7 +41,10 @@
    "annuler": "Abbrechen",
    "preuve": "Gezählte Artikel ansehen",
    "arreter": "Animationen anhalten",
-   "relancer": "Animationen fortsetzen"
+   "relancer": "Animationen fortsetzen",
+   "mode_clair": "Helles Design",
+   "mode_sombre": "Dunkles Design",
+   "menu_court": "Menü"
   },
   "choix": {
    "votre_pays": "Ihr Land",
@@ -93,6 +96,7 @@
   },
   "titre": {
    "lire": "Artikel lesen",
+   "plus": "Mehr",
    "lire_traduit": "Artikel übersetzt lesen",
    "lire_traduit_note": "Öffnet den Artikel in {service}, einem Übersetzungsdienst außerhalb dieser Website.",
    "lire_note": "Öffnet sich auf der Website von {media}.",

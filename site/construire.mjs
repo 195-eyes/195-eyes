@@ -21,7 +21,7 @@ import { entetes, llms, manifeste, plans, robots, securite } from './sorties.mjs
 import { casiers, faire, paquets } from './taches.mjs';
 
 const ICI = path.join(RACINE, 'site');
-export const PEAU = 'peau-provisoire'; // le dossier du design ; un autre dossier qui rend le même objet `peau` le remplace
+export const PEAU = 'peau-gouache'; // le dossier du design ; un autre dossier qui rend le même objet `peau` le remplace
 export const chargerPeau = async (nom) => (await import(new URL(`./${nom}/peau.mjs`, import.meta.url))).peau;
 // La loi demande le téléphone de l'hébergeur sur la page légale : sans lui, sa phrase disparaîtrait et la page serait incomplète.
 const OBLIGES = ['telephone_hebergeur'];
@@ -33,12 +33,14 @@ export function faireCommuns(site, peau) {
   const fichiers = {}; const poids = {};
   const poser = (nom, contenu) => {
     const { name, ext } = path.parse(nom); const u = `/x/${name}.${empreinte(contenu)}${ext}`;
-    fichiers[u.slice(1)] = contenu; poids[u] = /^\.(woff2|png)$/.test(ext) ? contenu.length : gzipSync(contenu).length; return u;
+    fichiers[u.slice(1)] = contenu; poids[u] = /^\.(woff2|png|webp)$/.test(ext) ? contenu.length : gzipSync(contenu).length; return u;
   };
   const polices = Object.fromEntries(peau.polices.map((p) => [p, poser(`${p}.woff2`, lire(`polices/${p}.woff2`))]));
-  const css = poser(peau.css, styles(lire(peau.css).toString('utf8').replaceAll('\r', '')).replace(/url\("polices\/([\w-]+)\.woff2"\)/g, (_, p) => `url("${polices[p]}")`));
+  const images = Object.fromEntries((peau.images ?? []).filter((f) => !peau.dedans?.includes(f)).map((f) => [f, poser(`${f}.webp`, lire(`images/${f}.webp`))]));
+  const css = poser(peau.css, styles(lire(peau.css).toString('utf8').replaceAll('\r', '')).replace(/url\("polices\/([\w-]+)\.woff2"\)/g, (_, p) => `url("${polices[p]}")`).replace(/url\("images\/([\w-]+)\.webp"\)/g, (_, f) => `url("${peau.dedans?.includes(f) ? `data:image/webp;base64,${lire(`images/${f}.webp`).toString('base64')}` : images[f]}")`));
   const icones = Object.fromEntries(peau.icones.map((f) => [f, poser(f, lire(`icones/${f}`))]));
   const scripts = { image: poser('image.js', module(path.join(dossier, peau.image), { peau: dossier })), qr: poser('qr.js', module(nav('qr'), { peau: dossier })) };
+  const IMAGES = Object.fromEntries((peau.peintes ?? []).map((f) => [f, images[f]]));
   const donner = new Map(); const code = assembler(nav('base'), { peau: dossier, donner }); const suites = Object.fromEntries(modules.map((m) => [m, assembler(nav(m), { peau: dossier, pris: donner })]));
   for (const m of modules) scripts[m] = poser(`${m}.js`, suites[m]);
   const tout = [code, ...Object.values(suites)].join('\n');
@@ -46,7 +48,7 @@ export function faireCommuns(site, peau) {
     const utiles = textesUtiles(tout, site.textes[l]); const TEXTES = { ...utiles, commun: { ...utiles.commun, vous: site.textes[l].commun.vous } };
     const PAYS = site.pays.map((p) => [p.code, site.adresse('aujourdhui', l, p.code).split('/').at(-1), p.noms.en, site.paysDe[l][p.code]]).sort((a, b) => site.paroles[l].collation.compare(a[3].nom, b[3].nom));
     const FICHIERS = { image: scripts.image, qr: scripts.qr, inapercu: site.adresse('inapercu', l), sujets_: site.adresse('sujets', l), langues: LANGUES, casiers: casiers(site) };
-    return [l, { base: poser(`base-${l}.js`, `const TEXTES=${JSON.stringify(TEXTES)};\nconst PAYS=${JSON.stringify(PAYS)};\nconst FICHIERS=${JSON.stringify(FICHIERS)};\n${code}`), manifeste: poser(`manifeste-${l}.webmanifest`, manifeste(site, l, peau, icones)) }];
+    return [l, { base: poser(`base-${l}.js`, `const TEXTES=${JSON.stringify(TEXTES)};\nconst PAYS=${JSON.stringify(PAYS)};\nconst FICHIERS=${JSON.stringify(FICHIERS)};\nconst IMAGES=${JSON.stringify(IMAGES)};\n${code}`), manifeste: poser(`manifeste-${l}.webmanifest`, manifeste(site, l, peau, icones)) }];
   }));
   const enligne = Object.fromEntries(ENLIGNE.map((n) => [n, enferme(nav(n))]));
   const fuseaux = JSON.parse(fs.readFileSync(path.join(ICI, 'fuseaux.json'), 'utf8'));
@@ -54,7 +56,7 @@ export function faireCommuns(site, peau) {
   fichiers['partage.png'] = lire(`icones/${peau.partage}`);
   fichiers['hors-ligne.js'] = `const RIEN=${JSON.stringify(Object.fromEntries(LANGUES.map((l) => [l, site.textes[l].commun.etats.hors_ligne_rien])))};\n${assembler(nav('hors-ligne'))}`;
   for (const f of peau.licences) fichiers[`licences/${f}`] = lire(`polices/${f}`);
-  return { fichiers, communs: { css, polices, icones, langues, poids, ...scripts }, enligne, depart: { racine: { a: bouts, z: fuseaux }, langues: bouts } };
+  return { fichiers, communs: { css, polices, icones, images, langues, poids, ...scripts }, enligne, depart: { racine: { a: bouts, z: fuseaux }, langues: bouts } };
 }
 
 const ecrire = (sortie, f, contenu) => { const p = path.join(sortie, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, contenu); };

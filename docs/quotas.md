@@ -20,15 +20,15 @@ Le dépôt est public : ses machines ordinaires sont gratuites, sans compter dan
 
 | Étape d'une mise à jour | Machines | Minutes chacune | Total par jour (8 mises à jour) |
 |---|---|---|---|
-| Lire GDELT, les flux et les refus | 1 | 10 | 1 h 20 |
-| Le second juge | 4 | 10 | 5 h 20 |
-| Éditer | 1 | 3 | 25 min |
+| Lire GDELT, les flux et les refus | 1 | 8 à 15 | 2 h au plus |
+| Le second juge | 4 | 3 à 4 | 2 h |
+| Éditer | 1 | 2 | 15 min |
 | Le troisième juge et la traduction, sur ARM | 6 | 15, préparation comprise | 12 h |
-| Assembler, construire, publier, relire | 1 | 10 | 1 h 20 |
+| Assembler, construire, publier, relire | 1 | 5 | 40 min |
 
-Soit **environ 20 heures et demie de machine par jour**. Ce sont des estimations faites à partir de vitesses mesurées ; elles seront remplacées par les vraies durées après la première semaine.
+Soit **environ 17 heures de machine par jour**. Durées lues le 2 janvier 2027 sur une vraie mise à jour (53247414216), sauf la publication, estimée.
 
-- **Le plafond de la traduction** : douze heures de machine par jour, six machines, quinze minutes par mise à jour. Une machine qui traîne est arrêtée au bout de dix-huit minutes, ce qui ferait quatorze heures et demie au pire. Mesuré le 2 janvier 2027 sur une machine ARM : un vote du grand modèle prend de 5 à 7 secondes, et un titre traduit, contrôlé et relu dans cinq langues, environ 30 secondes. Cela fait, à peu près, 1 300 votes et 500 titres traduits par jour ; les autres se montrent dans leur langue, et le site le dit. Quand il y a plus de titres que de temps, chaque couple de pays reçoit d'abord un titre, puis un deuxième, puis un troisième.
+- **Le plafond de la traduction** : douze heures de machine par jour, six machines, quinze minutes par mise à jour. Une machine qui traîne est arrêtée au bout de dix-huit minutes, ce qui ferait quatorze heures et demie au pire. Mesuré sur une machine ARM : un vote du grand modèle prend de 5 à 9 secondes, celui du petit 1,2 seconde, et un titre traduit, contrôlé et relu dans cinq langues, environ 30 secondes. Le petit vote donc d'abord, et le grand ne tranche que ce qui hésite. Les titres pas encore traduits se montrent dans leur langue, et le site le dit. Quand il y a plus de titres que de temps, chaque couple de pays reçoit d'abord un titre, puis un deuxième, puis un troisième.
 - **Machines en même temps** : six au plus. GitHub en permet vingt à une organisation gratuite.
 - **Artefacts** : chiffrés, gardés un jour ; l'état des titres, trois jours au plus.
 - **Le dépôt** reste loin de 1 Go : la branche des comptages n'a qu'un seul commit, réécrit à chaque fois.

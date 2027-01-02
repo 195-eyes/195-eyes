@@ -505,7 +505,7 @@
   "decision": {
    "titre": "Como o site decide que um título fala de um país",
    "p1": "Uma palavra não basta. “Geórgia” é um país e também um estado americano. “Maurício” é um país e também um nome de homem.",
-   "p2": "Por isso, três programas leem os títulos. O primeiro conhece os nomes, as cidades, as instituições e as armadilhas de cada país. O segundo julga o sentido da frase. O terceiro relê os que queremos mostrar. Um título é mostrado se os três disserem sim.",
+   "p2": "Por isso, três programas leem os títulos. O primeiro conhece os nomes, as cidades, as instituições e as armadilhas de cada país. O segundo julga o sentido da frase. O terceiro relê os que queremos mostrar. Quando um deles hesita, um quarto decide. Ao primeiro não, o título é descartado.",
    "p3": "Esporte, cultura, viagens, crimes e acidentes locais são contados à parte. Eles não abrem nenhum olho."
   },
   "yeux": {
@@ -561,8 +561,8 @@
    "titre": "Decidir que um título fala de um país",
    "p1": "Para cada título e cada país, há três respostas: sim, à parte, não. “À parte” reúne o esporte, a cultura, as viagens e os crimes e acidentes locais, sem alcance nacional.",
    "p2": "O primeiro juiz aplica uma ficha por país: os nomes, os habitantes, as cidades, as instituições, os dirigentes e as armadilhas, em muitos idiomas. Os nomes vêm do [Wikidata](wikidata) e do CLDR, e a lista das armadilhas foi escrita para este site.",
-   "p3": "O segundo juiz é um modelo livre, {modele_juge}, treinado com títulos etiquetados. Ele lê o título e o resumo e diz se falam realmente do país. O terceiro é o modelo que traduz, {modele_traduction}: ele relê os títulos escolhidos para serem mostrados.",
-   "p4": "Um título conta se os dois primeiros juízes dizem sim e se o terceiro, quando o releu, está de acordo. Ele é mostrado se os três disseram sim. Um olho só se abre se os três estão de acordo sobre pelo menos um artigo de um meio de comunicação reconhecido."
+   "p3": "O segundo juiz é um modelo livre, {modele_juge}, treinado com títulos etiquetados. Ele lê o título e o resumo e diz se falam realmente do país. O terceiro, {modele_temoin}, relê os títulos escolhidos para serem mostrados. Se ele diz não, o título é descartado. Quando um desses dois hesita, quem decide é o modelo que traduz, {modele_traduction}.",
+   "p4": "Um título conta se os dois primeiros juízes dizem sim e se ele não foi recusado na releitura. Ele é mostrado se o terceiro tem certeza, ou se o modelo que traduz decidiu a favor. Um olho só se abre se pelo menos um artigo de um meio de comunicação reconhecido foi confirmado assim."
   },
   "examens": {
    "titre": "O exame de cada país",
@@ -578,7 +578,7 @@
   },
   "controle": {
    "titre": "O controle semanal",
-   "p1": "Toda semana, a máquina sorteia até cinco títulos mostrados por país. Outro modelo, diferente dos três juízes, volta a julgá-los. Um desacordo retira o título.",
+   "p1": "Toda semana, a máquina sorteia até cinco títulos mostrados por país. Outro modelo, diferente de todos os juízes, volta a julgá-los. Um desacordo retira o título.",
    "p2": "Esse outro modelo também erra, {erreur_troisieme} vezes em 100, e levamos isso em conta. Quando há mais de dois desacordos nos últimos quarenta títulos controlados de um país, os limiares dele sobem um grau. Depois de quarenta controles sem desacordo, voltam a descer."
   },
   "depeches": {

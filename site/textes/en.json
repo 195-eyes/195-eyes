@@ -503,7 +503,7 @@
   "decision": {
    "titre": "How the site decides that a headline is about a country",
    "p1": "One word is not enough. “Georgia” is a country and also a US state. “Jordan” is a country and also a first name.",
-   "p2": "So three programs read the headlines. The first knows the names, cities, institutions and traps of every country. The second judges what the sentence means. The third rereads the ones we want to show. A headline is shown if all three say yes.",
+   "p2": "So three programs read the headlines. The first knows the names, cities, institutions and traps of every country. The second judges what the sentence means. The third rereads the ones we want to show. When one of them hesitates, a fourth decides. At the first no, the headline is dropped.",
    "p3": "Sport, culture, travel and local incidents have a count of their own. They do not open an eye."
   },
   "yeux": {
@@ -559,8 +559,8 @@
    "titre": "Deciding that a headline is about a country",
    "p1": "For each headline and each country there are three answers: yes, separate, no. “Separate” covers sport, culture, travel and local incidents with no national reach.",
    "p2": "The first judge applies a file for each country: its names, inhabitants, cities, institutions, leaders and traps, in many languages. The names come from [Wikidata](wikidata) and CLDR, and the list of traps was written for this site.",
-   "p3": "The second judge is an open model, {modele_juge}, trained on labelled headlines. It reads the headline and the summary, and says whether they are really about the country. The third is the model that translates, {modele_traduction}: it rereads the headlines chosen for display.",
-   "p4": "A headline is counted if the first two judges say yes and the third, when it has reread it, agrees. It is shown if all three have said yes. An eye opens only if all three agree on at least one article from a recognised outlet."
+   "p3": "The second judge is an open model, {modele_juge}, trained on labelled headlines. It reads the headline and the summary, and says whether they are really about the country. The third, {modele_temoin}, rereads the headlines chosen for display. If it says no, the headline is dropped. When either of these two hesitates, the model that translates, {modele_traduction}, decides.",
+   "p4": "A headline is counted if the first two judges say yes and it has not been rejected on rereading. It is shown if the third is sure of it, or if the model that translates has decided in its favour. An eye opens only if at least one article from a recognised outlet has been confirmed in this way."
   },
   "examens": {
    "titre": "Each country’s exam",
@@ -576,7 +576,7 @@
   },
   "controle": {
    "titre": "The weekly check",
-   "p1": "Every week, the machine draws up to five displayed headlines per country at random. Another model, different from the three judges, judges them again. A disagreement removes the headline.",
+   "p1": "Every week, the machine draws up to five displayed headlines per country at random. Another model, different from all the judges, judges them again. A disagreement removes the headline.",
    "p2": "This other model makes mistakes too, {erreur_troisieme} times out of 100, and we allow for that. Beyond two disagreements in the last forty headlines checked for a country, its thresholds go up a notch. After forty checks with no disagreement, they come back down."
   },
   "depeches": {

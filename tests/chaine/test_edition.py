@@ -258,6 +258,31 @@ class ATraduire(unittest.TestCase):
         parlent, part = editer.regards(f, {})
         self.assertNotIn(i, [x["id"] for x in editer.a_traduire(f, parlent, part, editer.depeches(f))])
 
+    def test_le_second_juge_tres_sur_passe_devant(self):
+        """Son titre vient le premier, et la ligne dit que l'accord du petit modèle suffira ; une personne déjà lue ne l'est pas deux fois."""
+        sur, moins = article(0, "a1.de"), article(1, "a2.de")
+        f = fenetre(([moins], (0.0, 0.05, 0.955)), ([sur], (0.0, 0.02, 0.97)))
+        self.assertEqual([a["u"] for a in editer.ranger_titres(list(f.articles.values()), "FR", editer.depeches(f))], [sur["u"], moins["u"]])
+        f.prives[editer.identite(sur)] = 0
+        x, y = editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))
+        self.assertEqual((x.get("net"), x.get("q"), y.get("net"), y.get("q")), (["FR"], 0, None, None))
+        # Un pays où l'on a constaté des erreurs : le grand y relit tout.
+        with mock.patch.object(editer, "crans", return_value={"FR": 1}):
+            self.assertEqual([z.get("net") for z in editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))], [None, None])
+
+    def test_la_reponse_du_petit_attend_le_grand(self):
+        """Elle se garde, revient avec le titre, puis s'en va quand le grand a tranché."""
+        f = fenetre(([article(0, "a1.de")], OUI))
+        i = editer.identite(article(0, "a1.de"))
+        f.recevoir([{"id": i, "e": {"FR": .6, "?": 1}, "t": {}, "r": {}}])
+        with tempfile.TemporaryDirectory() as d:
+            f.garder(pathlib.Path(d) / "e.gz")
+            f = editer.Fenetre.relire(pathlib.Path(d) / "e.gz")
+        x, = editer.a_traduire(f, *editer.regards(f, {}), editer.depeches(f))
+        self.assertEqual((x["pour"], x["petit"]), (["FR"], {"FR": .6, "?": 1}))
+        f.recevoir([{"id": i, "v": {"FR": 1.0}, "q": 0, "t": {}, "r": {}}])
+        self.assertEqual(f.petits, {})
+
     def test_les_meilleurs_titres_d_abord(self):
         """La dépêche reprise passe devant, une seule fois ; puis un autre média ; jamais un média qui n'est pas reconnu."""
         depeche = "Le port de Marseille rouvre après trois jours de grève"

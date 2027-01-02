@@ -78,7 +78,7 @@ function taire() {
     const [a, b] = e.dataset.prevu.split('/').map(Date.parse);
     for (const h of [a, b]) if (h > m) suite = Math.min(suite, h);
     e.hidden = m < a || m >= b || $$('[data-tu]').some((x) => Date.parse(x.dataset.tu) > m);
-    if (!e.hidden && tu <= b) tu = 0;
+    if (!e.hidden) { if (tu <= b) tu = 0; else e.hidden = true; } // un autre silence finit plus tard : une seule phrase, la sienne
   }
   // Le silence que l'édition annonce elle-même compte aussi, et sa phrase s'en va quand il finit.
   for (const e of $$('[data-tu]')) { const b = Date.parse(e.dataset.tu); if (b > m) { tu = Math.max(tu, b); suite = Math.min(suite, b); } else if (!tu) e.hidden = true; }

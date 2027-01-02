@@ -72,14 +72,15 @@ export function comparer(site, l) {
 }
 
 // Sans pays choisi : les événements dont on parle dans au moins trente pays, et quelles presses les ont presque manqués.
-// Sept pays parmi cent : un tirage que l'événement décide, le même dans les six langues. Rangés par nom, les mêmes reviendraient toujours.
+// Sept pays parmi cent : un tirage que le jour et le rang de l'événement décident, le même dans les six langues. Rangés par nom, les mêmes
+// reviendraient toujours ; et le rang seul (« e1 ») donnerait chaque jour la même liste.
 const SEPT = 7; const sort = (k, c) => createHash('sha256').update(`${k} ${c}`).digest('hex');
-const tirer = (k, xs) => { const gardes = new Set(xs.map((x) => x.code).sort((a, b) => (sort(k, a) < sort(k, b) ? -1 : 1)).slice(0, SEPT)); return xs.filter((x) => gardes.has(x.code)); };
+export const tirer = (k, xs) => { const gardes = new Set(xs.map((x) => x.code).sort((a, b) => (sort(k, a) < sort(k, b) ? -1 : 1)).slice(0, SEPT)); return xs.filter((x) => gardes.has(x.code)); };
 export function inapercuMonde(site, l) {
   const t = site.paroles[l]; const manque = {};
   for (const [c, v] of Object.entries(site.vues)) if (Array.isArray(v.inapercu)) for (const x of v.inapercu) (manque[x.evenement] ??= []).push(c);
   const liste = Object.entries(manque).map(([k, cs]) => { const e = evenement(site, l, k); return e && { ...e, compte: compter(t, 'pays', e.n), manque: cs.map((c) => ({ code: c, nom: nomPays(site, l, c), u: site.adresse('inapercu', l, c) })).sort((a, b) => t.collation.compare(a.nom, b.nom)) }; })
-    .filter(Boolean).map((e) => ({ ...e, sept: tirer(e.code, e.manque) })).sort((a, b) => b.n - a.n || (a.code < b.code ? -1 : 1)).slice(0, 10);
+    .filter(Boolean).map((e) => ({ ...e, sept: tirer(`${site.heure.slice(0, 10)} ${e.code}`, e.manque) })).sort((a, b) => b.n - a.n || (a.code < b.code ? -1 : 1)).slice(0, 10);
   return cadre(site, l, 'inapercu', { seo: 'inapercu', fil: [{ nom: t('commun.onglets.inapercu'), u: site.adresse('inapercu', l) }], corps: { monde: true, liste, pays: parNom(site, l, 'inapercu') } });
 }
 

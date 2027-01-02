@@ -24,7 +24,7 @@ Le ton est celui d'une gouache de nuit : calme, peint à la main, sans rien qui 
 ## Les yeux partout, en large
 
 - **Aujourd'hui, Sujets, Pays** : la foule entoure la feuille.
-- **Comparer, Passé inaperçu, Données** : sept yeux au plus, en arc. Dans « Comparer », les sept pays de l'événement ; dans « Données », les sept dont on parle le plus ; dans « Passé inaperçu », sept tirés au sort, les mêmes dans les six langues, car un rangement par nom montrerait toujours les mêmes. Sur un téléphone ou une tablette, quatre puis trois.
+- **Comparer, Passé inaperçu, Données** : sept yeux au plus, en arc. Dans « Comparer », les sept pays de l'événement ; dans « Données », les sept dont on parle le plus ; dans « Passé inaperçu », sept tirés au sort chaque jour, les mêmes dans les six langues, car un rangement par nom montrerait toujours les mêmes. Sur un téléphone ou une tablette, quatre puis trois.
 - **Un pays absent** : ceux qui en parlent, ouverts, autour de son grand œil fermé.
 - **La page d'un pays** : son œil est posé sur le bord de la feuille, sans jamais prendre la place du texte.
 - **Comparer et Données** prennent toute la largeur d'un grand écran : on y compare, il faut voir côte à côte.

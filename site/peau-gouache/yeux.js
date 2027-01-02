@@ -25,7 +25,7 @@ function composer(boite, liste) {
     const n = liste.length; const ordre = liste.map((_, i) => i).sort((a, b) => Math.abs(a - (n - 1) / 2) - Math.abs(b - (n - 1) / 2) || a - b); const yeux = []; const M = bureau ? Math.min(L - 60, 1380) : L - (L < 420 ? 6 : 20);
     const haut4 = bureau ? n : Math.ceil(n / 2); const R = Math.min(bureau ? 84 : 62, M / haut4 / 2.3); const case_ = (M - R * 2.2) / Math.max(1, haut4 - 1);
     liste.forEach((p, rg) => { const i = ordre[rg]; const q = bureau ? i : rg; const ligne = q < haut4 ? 0 : 1; const nb = ligne ? n - haut4 : haut4; const k = ligne ? q - haut4 : q; const u = nb > 1 ? k / (nb - 1) - .5 : 0;
-      const r = R * (p.etat === 'ouvert' ? .74 + .26 * p.part : .8); yeux.push({ code: p.code, x: L / 2 + u * (M - R * 2.2) * (ligne ? .74 : 1), y: bureau ? 62 + 46 * (2 * u) ** 2 : R * .8 + 6 + ligne * (R * 1.5 + 48) + (L < 360 && k % 2 ? 18 : 0), r, nom: null }); if (!bureau) p.li.style.setProperty('--case', `${Math.round(case_ * (ligne ? .74 * (haut4 - 1) / Math.max(1, nb - 1) : 1)) - 6}px`); });
+      const r = R * (p.etat === 'ouvert' ? .74 + .26 * p.part : .8); yeux.push({ code: p.code, x: L / 2 + u * (M - R * 2.2) * (ligne ? .74 : 1), y: bureau ? 62 + 46 * (2 * u) ** 2 : R * .8 + 6 + ligne * (R * 1.5 + (L < 360 ? 84 : 48)) + (L < 360 && k % 2 ? 18 : 0), r, nom: null }); if (!bureau) p.li.style.setProperty('--case', `${Math.round(case_ * (ligne ? .74 * (haut4 - 1) / Math.max(1, nb - 1) : 1)) - 6}px`); });
     for (const y of yeux) y.nom = y.y + y.r * .62;
     return { l: L, h: H, yeux, regard: { x: L / 2, y: bureau ? 420 : H + 300 } };
   }

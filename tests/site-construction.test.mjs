@@ -10,6 +10,7 @@ import { LANGUES, SITE } from '../site/adresses.mjs';
 import { nettoyer } from '../site/commun/echapper.js';
 import { construire, verifier } from '../site/construire.mjs';
 import { TITRE_PLUS_TARD, TITRE_TU, fabriquer } from '../site/essais/edition-inventee.mjs';
+import { tirer } from '../site/pages/monde.mjs';
 import { lireEntetes, sansScripts } from '../site/essais/servir.mjs';
 import { poserMentions } from '../site/mentions.mjs';
 import { BUDGETS } from '../site/poids.mjs';
@@ -107,6 +108,10 @@ test('« Passé inaperçu » : un œil ouvert parle du sujet, jamais du pays cho
 test('« Passé inaperçu » montre les mêmes sept pays dans les six langues', () => {
   const sept = [...pages].filter(([u, { s }]) => u.split('/').length === 3 && s.includes('data-genre="inapercu"') && s.includes('data-mur="rang"')).map(([, { s }]) => attr(s, /<li data-etat="ferme" data-pays="([A-Z]{2})"/g).sort().join());
   assert.ok(sept.length >= 2); assert.ok(sept[0].split(',').length === 7); assert.equal(new Set(sept).size, 1);
+  // Le premier événement s'appelle toujours « e1 » : le tirage change quand même chaque jour, et presque tous les pays y passent en un an.
+  const tous = Array.from({ length: 220 }, (_, i) => ({ code: `${String.fromCharCode(65 + Math.floor(i / 26))}${String.fromCharCode(65 + (i % 26))}` })); const fois = new Map();
+  for (let j = 0; j < 365; j++) { const r = tirer(`${new Date(Date.UTC(2027, 0, 1 + j)).toISOString().slice(0, 10)} e1`, tous); assert.equal(r.length, 7); for (const { code } of r) fois.set(code, (fois.get(code) ?? 0) + 1); }
+  assert.ok(fois.size >= 215, `${fois.size} pays tirés`); assert.ok(Math.max(...fois.values()) <= 30, 'un pays revient trop souvent');
 });
 
 test('un titre hostile ne sort jamais de son texte', () => {

@@ -29,6 +29,9 @@ async function montrer(q, nom) {
   const parlent = new Set((x?.p ?? []).map(([c]) => c));
   if (x) { const r = repondre(x, l, nomPays, lus, 'auMoins' in document.body.dataset); poser(place, reponse({ ...r, formes2: formes(r.premier, '2') }, t, { muets: Number(place.dataset.muets) })); heures(place); taire(); marquerSuivis(place); }
   else poser(place, html`<section class="reponse"><h2 id="reponse-nom" tabindex="-1">${nom ?? t('sujets.inconnu')}</h2>${nom && html`<p class="gros">${t('sujets.aucun')}</p>`}</section>`);
+  // Les yeux changent de sujet : la ligne au-dessus d'eux aussi. Son lien descend à la réponse, et garde l'adresse du sujet.
+  const premier = $('.premier'); place.id = q;
+  if (premier) { poser(premier, html`<a href="#${q}">${$('#reponse-nom').textContent}</a> <span class="note">${parlent.size ? t('commun.nombres.pays', { n: parlent.size }) : t('sujets.aucun')}</span>`); premier.hidden = false; }
   const m = $('[data-mur]');
   if (m) { const y = $$('li', m).map((li) => ({ code: li.dataset.pays, nom: li.querySelector('span').textContent, etat: parlent.has(li.dataset.pays) ? 'ouvert' : ['vide', 'echec'].includes(li.dataset.etat) ? li.dataset.etat : 'ferme', part: 0.6 })); const d = document.createElement('div'); poser(d, mur(y, t)); m.replaceWith(d.firstElementChild); for (const r of $$('[data-repos]')) r.hidden = false; }
   $('#reponse-nom').focus({ preventScroll: true });

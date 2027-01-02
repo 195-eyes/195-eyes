@@ -114,6 +114,7 @@
    "etat_detail": "Este medio está controlado por un Estado ({nom}), según [State Media Monitor](smm)."
   },
   "oeil": {
+   "en_parle": "{Presse2} habla de ello",
    "ouvert": "{Presse2} habla {du_pays}",
    "ferme": "{nom2}: hoy no hemos encontrado nada con certeza",
    "vide": "{nom2}: no leemos ningún periódico",

@@ -73,6 +73,13 @@ function taire() {
     for (const [a, b] of paires) if (enSilence([[a, b]], m)) tu = Math.max(tu, Date.parse(b));
     for (const h of paires.flat().map(Date.parse)) if (h > m) suite = Math.min(suite, h);
   }
+  // Celui qui était annoncé d'avance a sa propre phrase, déjà écrite : elle suffit, sauf si l'édition en annonce un autre.
+  for (const e of $$('[data-prevu]')) {
+    const [a, b] = e.dataset.prevu.split('/').map(Date.parse);
+    for (const h of [a, b]) if (h > m) suite = Math.min(suite, h);
+    e.hidden = m < a || m >= b || $$('[data-tu]').some((x) => Date.parse(x.dataset.tu) > m);
+    if (!e.hidden && tu <= b) tu = 0;
+  }
   // Le silence que l'édition annonce elle-même compte aussi, et sa phrase s'en va quand il finit.
   for (const e of $$('[data-tu]')) { const b = Date.parse(e.dataset.tu); if (b > m) { tu = Math.max(tu, b); suite = Math.min(suite, b); } else if (!tu) e.hidden = true; }
   // La phrase dit l'heure de Paris, partout : c'est celle de la loi.
@@ -179,7 +186,11 @@ const GESTES = {
     $('ul', d).addEventListener('click', (e) => {
       const par = e.target.closest('[data-par]')?.dataset.par; if (!par) return;
       const o = $$('.autres [data-ligne]', li.closest('.evenement')).find((x) => x.dataset.ligne === par); const [a, c] = [$('[data-titre]', li), $('[data-titre]', o)];
-      a.replaceWith(c); o.prepend(a); [li.dataset.ligne, o.dataset.ligne] = [o.dataset.ligne, li.dataset.ligne]; d.close(); b.focus();
+      a.replaceWith(c); o.prepend(a); [li.dataset.ligne, o.dataset.ligne] = [o.dataset.ligne, li.dataset.ligne];
+      // L'œil du pays remplacé laisse sa place à celui du nouveau, et mène à son titre.
+      const e7 = li.closest('.evenement'); li.id = `${e7.id}-${c.dataset.code}`; const m = $('[data-mur="rang"]');
+      if (m && e7 === $('.evenement')) { const n = document.createElement('div'); poser(n, mur($$('.sept > li', e7).map((x) => ({ code: $('[data-titre]', x).dataset.code, nom: x.dataset.ligne, etat: 'ouvert', part: .5, u: `#${x.id}` })), t, { scene: 'rang', u: (y) => y.u })); m.replaceWith(n.firstElementChild); }
+      d.close(); b.focus();
     });
     d.showModal();
   },

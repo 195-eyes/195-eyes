@@ -124,6 +124,11 @@ class Absence(unittest.TestCase):
             with mock.patch.object(nouvelles, "RARE", rare):
                 self.assertEqual({x["ti"] for x in self.jour([-.01], 9000, p=["PE"])["muets"]["JP"]} & {"Ressemble 0"}, relus)
 
+    def test_un_lieu_rare_ne_prouve_pas_que_nous_entendons(self):
+        """Deux titres de sport qui nomment le pays ne disent rien des grandes nouvelles : c'est peut-être nous qui sommes sourds."""
+        with mock.patch.object(nouvelles, "RARE", .5):
+            self.assertEqual(self.jour([-.01, -.01], 9000, entendues=(1,), p=["PE"])["muets"], {})
+
     def test_trop_de_titres_ressemblants_pour_les_relire(self):
         self.assertEqual(self.jour([.5] * 9, 9000)["muets"], {})
         self.assertEqual(self.jour([.5] * 4)["muets"], {})  # plus d'un article sur mille

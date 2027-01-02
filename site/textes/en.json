@@ -114,6 +114,7 @@
    "etat_detail": "This outlet is controlled by a state ({nom}), according to [State Media Monitor](smm)."
   },
   "oeil": {
+   "en_parle": "{Presse2} is talking about it",
    "ouvert": "{Presse2} is talking about {pays}",
    "ferme": "{nom2}: nothing certain today",
    "vide": "{nom2}: we read no newspaper from there",

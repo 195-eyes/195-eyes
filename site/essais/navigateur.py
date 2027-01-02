@@ -177,11 +177,11 @@ def silence(nav):
         for u, texte in (("/fr/bresil", CAS["tard"]), ("/fr/comparer", CAS["tete"]), ("/fr/passe-inapercu", CAS["tete"]), (CAS["absent"], CAS["tete"])):
             c, g = ouvrir(nav, horloge=False); g.clock.install(time=CAS["heure"]); g.clock.fast_forward(jours * 864e5); g.goto(BASE + u, wait_until="load"); g.wait_for_timeout(200)
             dire((texte in g.evaluate("document.body.innerText")) == vu, f"silence, {jours} jours après, {u} : le titre est {'montré' if vu else 'caché'}")
-            x = g.locator("[data-tu]").first
+            dits = [x.text_content() for x in g.locator("[data-tu], [data-prevu]").all() if x.is_visible()]
             if jours == 3 and g.locator("[data-silence]").count():
-                dire(x.is_visible() and "élection" in x.text_content(), f"silence, {u} : la page le dit")
+                dire(len(dits) == 1 and "élection" in dits[0] and "4 janvier 2027" in dits[0], f"silence, {u} : la page le dit, une seule fois")
             if jours == 5:
-                dire(not x.is_visible(), f"silence fini, {u} : la page ne l'annonce plus")
+                dire(not dits, f"silence fini, {u} : la page ne l'annonce plus")
             c.close()
     # La réponse de la recherche et la preuve arrivent après le chargement : elles se taisent aussi.
     # Sept jours sans nouvelle édition : plus un seul titre de presse ne se voit, où qu'il soit écrit, même dans la preuve d'un chiffre.

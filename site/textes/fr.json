@@ -114,6 +114,7 @@
    "etat_detail": "Ce média est contrôlé par un État ({nom}), selon [State Media Monitor](smm)."
   },
   "oeil": {
+   "en_parle": "{Presse2} en parle",
    "ouvert": "{Presse2} parle {du_pays}",
    "ferme": "{nom2} : rien trouvé de sûr aujourd’hui",
    "vide": "{nom2} : aucun journal lu",

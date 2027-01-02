@@ -19,5 +19,7 @@ for (const e of tous('[data-retard]')) e.hidden = !navigator.onLine || 'copie' i
 for (const e of tous('[data-retard]')) if (Date.now() > Date.parse(e.dataset.retard) + 5.8 * 864e5) d.classList.add('perime');
 // Un silence fini ne s'annonce plus, même si aucune mise à jour n'est venue depuis.
 for (const e of tous('[data-tu]')) if (Date.parse(e.dataset.tu) <= Date.now()) e.hidden = true;
+// Un silence annoncé d'avance commence à son heure, sauf si un autre, déjà en cours, a sa phrase.
+for (const e of tous('[data-prevu]')) { const m = Date.now(); const [a, b] = e.dataset.prevu.split('/').map(Date.parse); e.hidden = m < a || m >= b || [...tous('[data-tu]')].some((x) => Date.parse(x.dataset.tu) > m); }
 // Des suivis passent devant : cette page-là attend la base avant de se montrer, quatre secondes au plus.
 if (moi && genre === 'aujourdhui' && lire('suivis') && !d.dataset.pret) { d.classList.add('attend'); setTimeout(() => d.classList.remove('attend'), 4000); }

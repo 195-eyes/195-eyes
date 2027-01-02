@@ -10,7 +10,7 @@ const PAYS_D_ABORD = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', pt: 'pt_BR', ar: '
 // L'image qu'un réseau montre avec un lien : celle du pays, sinon celle de l'onglet, sinon celle du site. `marque/LISEZ-MOI.md` dit d'où elles viennent.
 const ONGLET = { sujets: 'sujets', sujet: 'sujets', comparer: 'comparer', inapercu: 'inapercu', pays: 'pays', donnees: 'donnees' };
 function partage(v, communs) {
-  const f = `p/${v.l}/${v.code && v.genre !== 'inapercu' ? v.code : ONGLET[v.genre] ?? 'aujourdhui'}.jpg`;
+  const f = `p/${v.l}/${v.code && !['inapercu', 'sujet'].includes(v.genre) ? v.code : ONGLET[v.genre] ?? 'aujourdhui'}.jpg`;
   return `${SITE}/${communs.partages.includes(f) ? f : 'partage.png'}`;
 }
 

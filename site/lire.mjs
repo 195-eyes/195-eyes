@@ -209,6 +209,6 @@ export function lireSite({ edition, comptages, sommeil = false, textes: { textes
   const paroles = Object.fromEntries(LANGUES.map((l) => [l, parler(l, textes[l])]));
   return {
     edition, comptages, sommeil, reponses, provisoire, sujetsCourants, paysDe, silencieux: new Set(), silences, liens, auMoins: e.au_moins === true, enCours, mesures, heure: e.heure, prochaine: e.prochaine, sources: e.sources ?? {}, pays, codes, noms, lus, echecs, titres, vues, evenements, comparer, sujets, duJour, pages, nommes, nomsSujets, fiches, recul, aEvenements: !!e.evenements, adresse, textes, paroles,
-    compte: { refuses, tus }, silence: finSilence ? new Date(finSilence).toISOString() : null, silenceEntier: !!e.silence && !!finSilence && !tus, // la chaîne a aussi retiré ces articles des comptes
+    compte: { refuses, tus }, silencePrevu: titres.flatMap((x) => x?.silence ?? []).sort(([a], [b]) => Date.parse(a) - Date.parse(b))[0] ?? null, silence: finSilence ? new Date(finSilence).toISOString() : null, silenceEntier: !!e.silence && !!finSilence && !tus, // la chaîne a aussi retiré ces articles des comptes
   };
 }

@@ -134,6 +134,7 @@
    "etat_detail": "تخضع وسيلة الإعلام هذه لسيطرة دولة ({nom})، بحسب [State Media Monitor](smm)."
   },
   "oeil": {
+   "en_parle": "{presse2} تتحدث عنه",
    "ouvert": "{presse2} تتحدث {du_pays}",
    "ferme": "{nom2}: لا شيء مؤكد اليوم",
    "vide": "{nom2}: لا نقرأ أي صحيفة من هناك",

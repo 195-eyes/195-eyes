@@ -70,6 +70,7 @@ test('l’image de partage : celle du pays, sinon de l’onglet, sinon du site ;
   const image = (u) => attr(page(u), /<meta property="og:image" content="([^"]+)"/g)[0].slice(SITE.length + 1);
   for (const [u, f] of [['/fr/france', 'p/fr/FR.jpg'], ['/ar/countries/france', 'p/ar/FR.jpg'], ['/fr/', 'p/fr/aujourdhui.jpg'], ['/de/methode', 'p/de/aujourdhui.jpg'], ['/ar/topics', 'p/ar/sujets.jpg'], ['/fr/passe-inapercu/france', 'partage.png'], ['/fr/allemagne', 'partage.png']]) assert.equal(image(u), f, u);
   for (const u of pages.keys()) assert.ok(noms.includes(image(u)), `${u} : ${image(u)}`);
+  const sujets = [...pages.keys()].filter((u) => u.startsWith('/ar/topics/')); assert.ok(sujets.length); for (const u of sujets) assert.equal(image(u), 'p/ar/sujets.jpg', u);
   assert.equal(lire('p/ar/FR.jpg'), 'ar FR');
 });
 
@@ -91,6 +92,23 @@ test('la politique de contenu : chaque script court a son empreinte, rien d’au
   for (const e of vus) assert.ok(csp.includes(e), e); assert.equal(vus.size, 6);
 });
 
+test('un lien mène toujours quelque part, même dans la page', () => {
+  for (const [u, { s }] of pages) {
+    const ids = new Set(attr(s, / id="([^"]+)"/g)); const liens = attr(sansScripts(s), / href="([^"]*)"/g);
+    assert.ok(!liens.includes(''), `${u} : un lien vide`); for (const x of liens) if (x.startsWith('#')) assert.ok(ids.has(x.slice(1)), `${u} : ${x}`);
+  }
+});
+
+test('« Passé inaperçu » : un œil ouvert parle du sujet, jamais du pays choisi', () => {
+  const mur = attr(page('/fr/passe-inapercu/allemagne'), /data-etat="ouvert"[^>]* title="([^"]+)"/g); assert.ok(mur.length >= 30);
+  for (const x of mur) assert.match(x, / en parle$/); for (const x of attr(page('/fr/allemagne'), /data-etat="ouvert"[^>]* title="([^"]+)"/g)) assert.match(x, / parle de l’Allemagne$/);
+});
+
+test('« Passé inaperçu » montre les mêmes sept pays dans les six langues', () => {
+  const sept = [...pages].filter(([u, { s }]) => u.split('/').length === 3 && s.includes('data-genre="inapercu"') && s.includes('data-mur="rang"')).map(([, { s }]) => attr(s, /<li data-etat="ferme" data-pays="([A-Z]{2})"/g).sort().join());
+  assert.ok(sept.length >= 2); assert.ok(sept[0].split(',').length === 7); assert.equal(new Set(sept).size, 1);
+});
+
 test('un titre hostile ne sort jamais de son texte', () => {
   for (const u of ['/fr/france', '/ar/france', '/en/countries/france'].filter((x) => pages.has(x))) { const s = page(u); assert.ok(!/<img src=x|<script>alert|\u202E|\u202C|javascript:/i.test(s), u); }
   assert.ok(page('/fr/france').includes('&lt;img src=x onerror=alert(1)&gt;')); assert.ok(!noms.some((f) => /\.(html|xml|json|txt)$/.test(f) && /javascript:|mechant\.example/.test(lire(f))), 'une adresse interdite est sortie');
@@ -99,6 +117,7 @@ test('un titre hostile ne sort jamais de son texte', () => {
 test('le silence électoral : le titre n’est nulle part ; celui de plus tard est caché, sans script il le reste', () => {
   for (const f of noms) if (/\.(html|xml|json|csv|txt|js)$/.test(f)) assert.ok(!lire(f).includes(TITRE_TU), f);
   assert.match(page('/fr/france'), /data-tu="2026-12-31T19:00:00\.000Z">Jusqu’au 31 décembre 2026 à 20:00, heure de Paris/);
+  for (const u of ['/fr/bresil', '/fr/comparer']) assert.match(page(u), /data-prevu="2027-01-02T09:00Z\/2027-01-04T09:00Z" hidden>Jusqu’au 4 janvier 2027 à 10:00, heure de Paris/, `${u} : la phrase du silence à venir`);
   const b = page('/fr/bresil'); const i = b.indexOf(TITRE_PLUS_TARD); assert.ok(i > 0); assert.match(b.slice(b.lastIndexOf('<article', i), i), /^<article class="titre" data-titre="\w+" data-code="[A-Z]{2}" hidden data-silence="2027-01-02T09:00Z\/2027-01-04T09:00Z">/);
   for (const l of LANGUES) for (const f of noms.filter((x) => x.startsWith(`${l}/flux/`))) assert.ok(!lire(f).includes(TITRE_PLUS_TARD), `${l} ${f}`);
 });

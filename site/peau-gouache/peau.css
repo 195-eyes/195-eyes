@@ -131,11 +131,11 @@ dialog { margin: auto; inline-size: min(35rem, 100vw - 2rem); max-block-size: 80
 @media (min-width: 760px) { .mur[data-mur="rang"] { block-size: 300px; } }
 @media (min-width: 1200px) { .rang { --haut: 216px; } .mur[data-mur="rang"] { block-size: 216px; overflow: visible; } .avec-mur.rang { min-block-size: 0; } }
 /* La boîte qui fait taire un mur ne compte pas dans la mise en page ; un mur tu ne laisse pas de vide. */
-.autour:not([hidden]) { display: contents; } .manque:has(.autour[hidden]) { min-block-size: 0; --haut: 78px; }
+.autour:not([hidden]) { display: contents; } :is(.manque, .rang):has(.autour[hidden]) { min-block-size: 0; --haut: 78px; }
 /* Les comparaisons en large. */
 @media (min-width: 1200px) {
  :is(.g-comparer, .g-donnees, .g-inapercu) .lecture > :is(section, details, .debut) { max-inline-size: min(1240px, 100% - 64px); } :is(.g-comparer, .g-donnees, .g-inapercu) .garde { display: none; }
  .g-comparer .sept { grid-template-columns: repeat(6, 1fr); align-items: stretch; } .g-comparer .sept > li { grid-column: span 2; } .g-comparer .sept > li:first-child { grid-column: 1 / -1; } .g-comparer .sept > li:first-child h3 { font-size: 1.75rem; }
  .g-inapercu .titres { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
- .g-donnees .lecture { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; inline-size: min(1240px, 100% - 64px); margin-inline: auto; align-items: start; } .g-donnees .lecture > * { inline-size: 100% !important; max-inline-size: none !important; margin: 0 !important; } .g-donnees .lecture > :is(:first-child, #mode, .garder) { grid-column: 1 / -1; }
+ .g-donnees .lecture { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; inline-size: min(1240px, 100% - 64px); margin-inline: auto; align-items: start; } .g-donnees .lecture > * { inline-size: 100% !important; max-inline-size: none !important; margin: 0 !important; } .g-donnees .lecture > :is(:first-child, :has(+ #mode), #mode, .garder) { grid-column: 1 / -1; }
 }

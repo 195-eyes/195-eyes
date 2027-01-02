@@ -97,7 +97,7 @@ export function inapercu(site, l, c) {
   // Aucun média lu n'est pas « trop peu de médias » : le français écrirait « 1 média » pour zéro.
   const seuil = site.mesures.medias_minimum; const lu = site.lus[c]?.medias;
   if (lu && v.inapercu?.raison === 'cherche') return cadre(site, l, 'inapercu', { ...base, corps: { peu: [t('inapercu.pas_cherche', f), t('inapercu.pas_cherche_detail')], liste: [], mur: mur(site, l, {}, c) } });
-  if (!lu || v.inapercu?.raison) return cadre(site, l, 'inapercu', { ...base, corps: { peu: lu ? [t('commun.etats.peu_medias', f), seuil && t('inapercu.peu_medias_detail', { medias: compter(t, 'medias', lu), medias_minimum: seuil })].filter(Boolean) : [t(`commun.etats.${site.echecs.has(c) ? 'lecture_echouee' : 'aucun_journal'}`)], liste: [], mur: mur(site, l, {}, c) } });
+  if (!lu || v.inapercu?.raison === 'medias') return cadre(site, l, 'inapercu', { ...base, corps: { peu: lu ? [t('commun.etats.peu_medias', f), seuil && t('inapercu.peu_medias_detail', { medias: compter(t, 'medias', lu), medias_minimum: seuil })].filter(Boolean) : [t(`commun.etats.${site.echecs.has(c) ? 'lecture_echouee' : 'aucun_journal'}`)], liste: [], mur: mur(site, l, {}, c) } });
   if (!Array.isArray(v.inapercu)) return cadre(site, l, 'inapercu', { ...base, corps: { absent: true, liste: [], mur: mur(site, l, {}, c) } });
   const liste = v.inapercu.map((x) => {
     const e = evenement(site, l, x.evenement); const pays = site.evenements[x.evenement].pays.filter((k) => k !== c);

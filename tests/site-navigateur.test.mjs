@@ -16,7 +16,7 @@ const skip = !fs.existsSync(python) && 'pas de navigateur ici'; const D = fs.mkd
 
 before(async () => {
   if (skip) return;
-  fabriquer(path.join(D, 'edition'), { leger: true }); await construire({ edition: path.join(D, 'edition'), sortie: site, essai: true, dire: () => {} }); serveur = await servir(site);
+  fabriquer(path.join(D, 'edition'), { leger: true }); fs.writeFileSync(path.join(D, 'edition/mesures.json'), '{"medias_minimum":5}'); await construire({ edition: path.join(D, 'edition'), sortie: site, essai: true, dire: () => {} }); serveur = await servir(site);
   const absent = fs.readdirSync(path.join(site, 'fr/passe-inapercu')).find((f) => fs.readFileSync(path.join(site, 'fr/passe-inapercu', f), 'utf8').includes(TITRE_TETE_TARD));
   cas = JSON.stringify({ heure: new Date(Date.parse(HEURE) + 18e5).toISOString(), site, tard: TITRE_PLUS_TARD, tete: TITRE_TETE_TARD, absent: `/fr/passe-inapercu/${absent.slice(0, -5)}` });
 });

@@ -122,7 +122,7 @@ export function lireSite({ edition, comptages, textes: { textes, paysDe, liens, 
   // Une absence ne se lit que là où nous lisons assez, et jamais d'une liste dont nous ne reconnaissons rien.
   const absences = (x, c) => {
     if (!lus[c]) return null;
-    if (lus[c].medias < (mesures.medias_minimum ?? 0)) return { raison: 'medias' };
+    if (!(mesures.medias_minimum > 0 && lus[c].medias >= mesures.medias_minimum)) return { raison: 'medias' }; // un seuil qui manque ferme la porte, il ne l'ouvre pas
     if (!Array.isArray(x)) return x ?? null; // rien d'écrit n'est pas « rien trouvé »
     const bons = x.filter((y) => evenements[y.evenement]).map((y) => ({ evenement: y.evenement, n: nombre(y.n, `vues.${c}.inapercu`), articles: Number.isInteger(y.articles) ? y.articles : null, t: places(y.t, `vues.${c}.inapercu`).filter((n) => titres[n].de !== c) }));
     return x.length && !bons.length ? null : bons;

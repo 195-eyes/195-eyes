@@ -136,9 +136,10 @@ export async function publier(dossier, worker, { cle, compte }) {
   let relu = true;
   try { if (await ouverte()) relu = false; } catch { relu = null; }
   if (relu === false) {
-    // L'adresse d'abord : si le retour échoue, elle est au moins refermée.
-    await fermer(); await revenir(worker, { cle, compte });
-    throw new Error(`une adresse technique s’est rouverte : la version d’avant est de retour, et l’adresse est ${await ouverte() ? 'ENCORE OUVERTE' : 'refermée'}`);
+    // L'adresse d'abord, puis la version d'avant : l'un peut échouer sans empêcher l'autre, et le message dit les deux.
+    const ferme = await fermer().then(ouverte).then((o) => !o, () => false);
+    const retour = await revenir(worker, { cle, compte }).then(() => 'la version d’avant est de retour', (e) => `la version neuve est restée en ligne (${e.message})`);
+    throw new Error(`une adresse technique s’est rouverte : ${retour}, et l’adresse est ${ferme ? 'refermée' : 'ENCORE OUVERTE'}`);
   }
   return { relu, fichiers: fichiers.size, envoyes, octets: [...fichiers.values()].reduce((n, f) => n + f.contenu.length, 0) };
 }

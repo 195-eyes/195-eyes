@@ -87,6 +87,7 @@ function lirePreuves(site, c) {
   for (const de of Object.keys(parlent).sort()) {
     if (!brut[de]) continue;
     const liste = brut[de].liste.map(([o, m, u, h, l, s]) => ligne(site, de, o, m, u, h, l, s)).filter(Boolean);
+    if (!liste.length && !(Number(brut[de].autres?.articles) > 0)) continue; // une preuve vide ne prouve rien : pas de bouton
     const x = { liste, autres: { articles: Number(brut[de].autres?.articles) || 0, medias: Number(brut[de].autres?.medias) || 0 } }; const n = JSON.stringify(x).length;
     if (taille + n > PREUVE) { parties.push({}); taille = 0; }
     parties.at(-1)[de] = x; taille += n; carte[de] = `/d/preuves/${c}-${parties.length - 1}.json`;

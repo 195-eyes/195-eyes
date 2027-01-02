@@ -76,7 +76,6 @@ function taire() {
   for (const e of $$('[data-tu]')) { const b = Date.parse(e.dataset.tu); if (b > m) { tu = Math.max(tu, b); suite = Math.min(suite, b); } else if (!tu) e.hidden = true; }
   // La phrase dit l'heure de Paris, partout : c'est celle de la loi.
   if (tu) for (const e of $$('[data-tu]')) { const quand = { date: t.date(tu, 'Europe/Paris'), heure: t.heure(tu, 'Europe/Paris') }; e.textContent = `${'entier' in e.dataset ? t('commun.etats.silence', quand) : t('commun.etats.silence_titres', quand)} ${t('commun.etats.silence_detail')}`; e.hidden = false; }
-  // « Cinq titres à lire » ne se dit plus quand l'un d'eux se tait.
   clearTimeout(reveil);
   if (suite < Infinity) reveil = setTimeout(taire, Math.min(suite - m + 50, 2 ** 31 - 1));
 }

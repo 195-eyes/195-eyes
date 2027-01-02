@@ -25,8 +25,8 @@ import { faire } from '../site/taches.mjs';
 const D = fs.mkdtempSync(path.join(os.tmpdir(), 'yeux-')); after(() => fs.rmSync(D, { recursive: true, force: true })); let n = 0;
 const textes = lireTextes(); const peau = await chargerPeau('peau-provisoire'); const plus = (h) => `${new Date(Date.parse(HEURE) + h * 36e5).toISOString().slice(0, 16)}Z`;
 // Une édition où une seule chose change, lue comme la construction la lit, et ses pages.
-function lire(change, o = {}) {
-  const edition = path.join(D, `e${n++}`); fabriquer(edition, { leger: true, change, ...o }); fs.writeFileSync(path.join(edition, 'mesures.json'), JSON.stringify({ medias_minimum: 5 }));
+function lire(change, { mesures = { medias_minimum: 5 }, ...o } = {}) {
+  const edition = path.join(D, `e${n++}`); fabriquer(edition, { leger: true, change, ...o }); fs.writeFileSync(path.join(edition, 'mesures.json'), JSON.stringify(mesures));
   const site = lireSite({ edition, textes }); let c; const outils = () => { if (!c) { const x = faireCommuns(site, peau); c = { ...x, ...x.communs }; } return c; };
   return { site, voir: (v) => page(v, site.paroles[v.l], peau, outils()), outils };
 }
@@ -103,6 +103,12 @@ test('une liste d’absences qui ne tient pas ne devient jamais « rien d’abse
     const noms = monde.inapercuMonde(e1.site, l).corps.liste.flatMap((x) => x.manque.map((y) => y.code)); assert.ok(!noms.includes('TV') && !noms.includes('PW'), `${l} : ${noms}`);
     for (const c of ['JP', 'DE']) assert.ok(!texte(e1.voir(inapercu(e1.site, l, c))).includes(e1.site.textes[l].inapercu.rien.split('{')[0].trim()), `${l} ${c}`);
   }
+});
+
+test('un seuil absent ou illisible ferme « Passé inaperçu », et une raison inconnue ne s’invente pas un sens', () => {
+  const x = lire((e) => { e.vues.JP.inapercu = []; e.vues.BR.inapercu = { raison: 'autre' }; }); const v = (c) => texte(x.voir(inapercu(x.site, 'fr', c))); const t = x.site.textes.fr;
+  assert.ok(v('JP').includes(t.inapercu.rien.split('{')[0].trim())); const peu = t.commun.etats.peu_medias.split('{')[0].trim(); assert.ok(!v('BR').includes(peu) && !v('BR').includes(t.inapercu.rien.split('{')[0].trim()));
+  for (const seuil of [null, 'cinq', 0]) { const y = lire((e) => { e.vues.JP.inapercu = []; }, { mesures: { medias_minimum: seuil } }); const s = texte(y.voir(inapercu(y.site, 'fr', 'JP'))); assert.ok(s.includes(peu) && !s.includes(t.inapercu.rien.split('{')[0].trim()), String(seuil)); }
 });
 
 test('une preuve vieille, ou de demain, n’entre pas ; une part impossible arrête tout ; un silence fini ne se dit plus', () => {

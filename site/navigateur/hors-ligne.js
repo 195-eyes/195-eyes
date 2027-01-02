@@ -11,15 +11,18 @@ const balayer = () => tour(async () => { if (await caches.has(NOM) && !await jeu
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(balayer().then(() => self.clients.claim())));
 self.addEventListener('message', (e) => {
-  // La page est celle qui écrit, pas celle qu'elle dit être ; de ses fichiers, seuls les noms comptent.
+  // La page est celle qui écrit, pas celle qu'elle dit être. Ses fichiers se lisent dans son HTML et son style : le message dit seulement lesquels elle a pris.
   const { fichiers } = e.data ?? {}; const u = new URL(e.source?.url ?? '/', self.location.origin); const page = u.pathname;
   if (e.origin !== self.location.origin || u.origin !== self.location.origin || !/^\/[a-z]{2}\/[a-z0-9-]+$/.test(page) || !Array.isArray(fichiers)) return;
   e.waitUntil((async () => {
-    const communs = fichiers.map((f) => (typeof f === 'string' ? f.match(/^\/x\/([\w.-]+)$/)?.[1] : null)).filter(Boolean).slice(0, 20).map((nom) => `/x/${nom}`);
-    const [html, ...reste] = await Promise.all([page, ...communs].map((f) => fetch(f)));
-    if (!html.ok || html.redirected || reste.some((r) => !r.ok)) return;
+    const html = await fetch(page); if (!html.ok || html.redirected) return;
+    const nommes = (s) => [...new Set(s.match(/\/x\/[\w-][\w.-]*/g) ?? [])]; const source = await html.text(); const siens = nommes(source);
+    const styles = await Promise.all(siens.filter((f) => f.endsWith('.css')).map(async (f) => (await fetch(f)).text()));
+    const communs = [...new Set([...siens, ...nommes(styles.join('\n'))])].filter((f) => fichiers.includes(f)).slice(0, 20);
+    const reste = await Promise.all(communs.map((f) => fetch(f)));
+    if (reste.some((r) => !r.ok)) return;
     // La copie sait qu'elle en est une : la page le dira, même si l'appareil se croit en ligne.
-    const texte = (await html.text()).replace('<html ', '<html data-copie ');
+    const texte = source.replace('<html ', '<html data-copie ');
     await tour(async () => {
       await caches.delete(NOM);
       const c = await caches.open(NOM);

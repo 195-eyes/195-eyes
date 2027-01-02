@@ -11,10 +11,11 @@ const balayer = () => tour(async () => { if (await caches.has(NOM) && !await jeu
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(balayer().then(() => self.clients.claim())));
 self.addEventListener('message', (e) => {
-  // La page est celle qui écrit, pas celle qu'elle dit être. Ses fichiers se lisent dans son HTML et son style : le message dit seulement lesquels elle a pris.
-  const { fichiers } = e.data ?? {}; const u = new URL(e.source?.url ?? '/', self.location.origin); const page = u.pathname;
-  if (e.origin !== self.location.origin || u.origin !== self.location.origin || !/^\/[a-z]{2}\/[a-z0-9-]+$/.test(page) || !Array.isArray(fichiers)) return;
+  // La page est celle qui écrit, d'après le navigateur, pas celle qu'elle dit être. Ses fichiers se lisent dans son HTML et son style : le message dit seulement lesquels elle a pris.
+  const { fichiers } = e.data ?? {}; if (e.origin !== self.location.origin || !e.source?.id || !Array.isArray(fichiers)) return;
   e.waitUntil((async () => {
+    const u = new URL((await self.clients.get(e.source.id))?.url ?? '/', self.location.origin); const page = u.pathname;
+    if (u.origin !== self.location.origin || !/^\/[a-z]{2}\/[a-z0-9-]+$/.test(page)) return;
     const html = await fetch(page); if (!html.ok || html.redirected) return;
     const nommes = (s) => [...new Set(s.match(/\/x\/[\w-][\w.-]*/g) ?? [])]; const source = await html.text(); const siens = nommes(source);
     const styles = await Promise.all(siens.filter((f) => f.endsWith('.css')).map(async (f) => (await fetch(f)).text()));
